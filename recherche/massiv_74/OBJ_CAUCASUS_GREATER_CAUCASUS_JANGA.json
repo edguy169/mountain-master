@@ -1,0 +1,1868 @@
+{
+ "ziel": "OBJ_CAUCASUS_GREATER_CAUCASUS_JANGA",
+ "name": "Dschanga",
+ "hoehe": 5074,
+ "lat": 43.01832,
+ "lon": 43.05748,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Dschanga Hauptgipfel",
+   "lat": 43.01832,
+   "lon": 43.05748,
+   "z": 5074,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Janga_%28mountain%29"
+  },
+  {
+   "art": "gipfel",
+   "name": "Dschanga Westgipfel",
+   "lat": 43.01904,
+   "lon": 43.05148,
+   "z": 5059,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Janga_%28mountain%29"
+  },
+  {
+   "art": "gipfel",
+   "name": "Dschanga Ostgipfel",
+   "lat": 43.0128,
+   "lon": 43.07077,
+   "z": 5033,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://alp.org.ua/archives/73308"
+  },
+  {
+   "art": "ort",
+   "name": "Lager auf dem Chalde-Gletscher",
+   "lat": 42.998,
+   "lon": 43.063,
+   "z": 2900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64751175"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_JANGA_NORTHEAST_RIDGE_SCHWARZGRUBER_ROUTE",
+   "name": "Nordostpfeiler zum Hauptgipfel (Schwarzgruber)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1935,
+   "erstbegeher": "Rudolf Schwarzgruber, F. Poringer, H. Thaler und Gefährten",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5A (russisch)",
+   "grad_uiaa": "V-",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Biwak auf der Moräne des Bezingi-Gletschers",
+     "lat": 43.04,
+     "lon": 43.072,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostpfeilers",
+     "lat": 43.029,
+     "lon": 43.066,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager im Kessel unter der Firnschneide",
+     "lat": 43.024,
+     "lon": 43.063,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau über der Schneide",
+     "lat": 43.021,
+     "lon": 43.061,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dschanga Hauptgipfel",
+     "lat": 43.01832,
+     "lon": 43.05748,
+     "z": 5074,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher, Lawinenkegel, Randkluft und Schneehang zum Pfeiler",
+     "von_z": 3000,
+     "bis_z": 3700,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751484"
+    },
+    {
+     "name": "Felsen, 160 m brüchiger Fels, Eispfeiler und Wechtengrat",
+     "von_z": 3700,
+     "bis_z": 4350,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751484"
+    },
+    {
+     "name": "Steiler Eishang und Firnschneide",
+     "von_z": 4350,
+     "bis_z": 4700,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751484"
+    },
+    {
+     "name": "Zwei Randklüfte, Osthang und 200 m Felsen und Eis zur Gipfelkuppe",
+     "von_z": 4700,
+     "bis_z": 5074,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751484"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64751484",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2070-73%20Blackshaw%20Jangi%20Tau.pdf",
+    "https://alp.org.ua/archives/73308",
+    "https://en.wikipedia.org/wiki/Janga_%28mountain%29"
+   ],
+   "offen": "23. Juli 1935. Eine Gruppe um John Hunt versuchte 1958 diese Seite und kehrte unter dem Gipfelgrat um. Die Quellen nennen unterschiedliche Namen der Begleiter. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64751484 North-East buttress Schwarzgruber 1935",
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%2070-73%20Blackshaw%20Jangi%20Tau.pdf Schwarzgruber rib 1958",
+    "Seite geöffnet https://www.himalayanclub.org/hj/21/15/british-caucasus-expedition-1958/ 1958 attempt Schwarzgruber rib",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.31 Джанги СВ ребру 5А"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_JANGA_KHALDE_GLACIER_ROUTE_KHAZARADZE",
+   "name": "Südgrat zum Westgipfel (Chasaradse)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": "O. Chasaradse und Gruppe",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Südgrats der West-Dschanga",
+     "lat": 43.006,
+     "lon": 43.0505,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Stelle auf der linken Rippe",
+     "lat": 43.0095,
+     "lon": 43.0502,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak über dem Schneehang",
+     "lat": 43.0125,
+     "lon": 43.0508,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Südgrat",
+     "lat": 43.017,
+     "lon": 43.0512,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dschanga Westgipfel",
+     "lat": 43.01904,
+     "lon": 43.05148,
+     "z": 5059,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft, Wände und Platten, Querung auf einem Band und Winkelrinne",
+     "von_z": 3600,
+     "bis_z": 4050,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64750966"
+    },
+    {
+     "name": "Rinne, Grathang, Felsen und Platten",
+     "von_z": 4050,
+     "bis_z": 4450,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64750966"
+    },
+    {
+     "name": "Scharfer Südgrat mit Gendarmen, Turm rechts umgangen",
+     "von_z": 4450,
+     "bis_z": 4900,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64750966"
+    },
+    {
+     "name": "200 bis 250 m Felsgrat zum Gipfel",
+     "von_z": 4900,
+     "bis_z": 5059,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64750966"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64750966",
+    "https://en.wikipedia.org/wiki/Janga_%28mountain%29",
+    "https://summitx.info/en/articles/64751175"
+   ],
+   "offen": "Die Wikipedia spricht nur von einem Weg vom Chalde-Gletscher. Vier Tage mit drei Biwaks. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64750966 128 Jangitao West via South Ridge Khazaradze",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Janga_%28mountain%29 1960 Khalde Glacier Khazaradze",
+    "Seite geöffnet https://summitx.info/en/articles/64751175 1960 Western Jangi Kharadze"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_JANGA_KHALDE_GLACIER_ROUTE_REFORMATORSKI",
+   "name": "Südwand zum Westgipfel (Reformatorski)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1964,
+   "erstbegeher": "Ju. Reformatorski und Gruppe",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Schmale Rinne unter dem Hauptgipfel",
+     "lat": 43.009,
+     "lon": 43.0548,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Rand des unteren mittleren Felsaufschwungs",
+     "lat": 43.0115,
+     "lon": 43.054,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf dem Schneegrat der Südwand",
+     "lat": 43.014,
+     "lon": 43.0532,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel hinter dem Schwarzen Turm",
+     "lat": 43.016,
+     "lon": 43.0522,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Südgrat",
+     "lat": 43.017,
+     "lon": 43.0512,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dschanga Westgipfel",
+     "lat": 43.01904,
+     "lon": 43.05148,
+     "z": 5059,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisrinne und Felsen der unteren Aufschwünge",
+     "von_z": 3700,
+     "bis_z": 4100,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64750966"
+    },
+    {
+     "name": "Rechter und oberer Felsaufschwung bis zum Schneegrat",
+     "von_z": 4100,
+     "bis_z": 4500,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64750966"
+    },
+    {
+     "name": "300 m Schneehang und Rinne hinter den Schwarzen Turm",
+     "von_z": 4500,
+     "bis_z": 4750,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64750966"
+    },
+    {
+     "name": "Eisgrat und vereiste Felsrinne zum Südgrat",
+     "von_z": 4750,
+     "bis_z": 4900,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64750966"
+    },
+    {
+     "name": "Felsgrat zum Westgipfel",
+     "von_z": 4900,
+     "bis_z": 5059,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64750966"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64750966",
+    "https://en.wikipedia.org/wiki/Janga_%28mountain%29"
+   ],
+   "offen": "Es gibt eine Variante von Flejberg und Kulgap rechts der Rinne. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64750966 127 Jangitao West via South Face Reformatsky",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Janga_%28mountain%29 1964 Khalde Glacier Reformatorski",
+    "Джанги-тау по южной стене Картвелишвили 1965 маршрут; Западная Джанги с ледника Халде Хазарадзе 1960 Реформаторский 1964"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_JANGA_SOUTHWEST_FACE_KARTVELISHVILI_ROUTE",
+   "name": "Südwestwand zum Hauptgipfel (Kartwelischwili)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "erstbegeher": "Giwi Kartwelischwili, T. Bakanidse, N. Bakradse, B. Bakradse, T. Berischwili, D. Scharaschenidse",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager auf dem Gletscher",
+     "lat": 42.995,
+     "lon": 43.052,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwestwand",
+     "lat": 43.0075,
+     "lon": 43.0562,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Biwak in der Wand",
+     "lat": 43.011,
+     "lon": 43.057,
+     "z": 4340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf der mittleren Felsinsel",
+     "lat": 43.014,
+     "lon": 43.0574,
+     "z": 4630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat unter der Bastion",
+     "lat": 43.0165,
+     "lon": 43.0576,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dschanga Hauptgipfel",
+     "lat": 43.01832,
+     "lon": 43.05748,
+     "z": 5074,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zur Wand",
+     "von_z": 2750,
+     "bis_z": 3600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/dzhangi-tau-southwest-face-kartvelishvili-route-with-variant/"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 3600,
+     "bis_z": 4340,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/dzhangi-tau-southwest-face-kartvelishvili-route-with-variant/"
+    },
+    {
+     "name": "Mittlerer Wandteil mit Eis",
+     "von_z": 4340,
+     "bis_z": 4630,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/dzhangi-tau-southwest-face-kartvelishvili-route-with-variant/"
+    },
+    {
+     "name": "Am schrägen Hängegletscher links entlang und Schneerinne zum Südgrat",
+     "von_z": 4630,
+     "bis_z": 4800,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64750962"
+    },
+    {
+     "name": "Bastion links umgehen, Felsen und Schneehang zum Gipfel",
+     "von_z": 4800,
+     "bis_z": 5074,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64750962"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/dzhangi-tau-southwest-face-kartvelishvili-route-with-variant/",
+    "https://summitx.info/en/articles/64750962",
+    "https://en.wikipedia.org/wiki/Janga_%28mountain%29"
+   ],
+   "offen": "2015 mit einer neuen Variante von mindestens 150 m mit Eis bis 90 Grad wiederholt. Höhen der Biwaks aus dieser Wiederholung. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/dzhangi-tau-southwest-face-kartvelishvili-route-with-variant/ Kartvelishvili Route 1965",
+    "Seite geöffnet https://summitx.info/en/articles/64750962 126 Jangitau Main via South Face",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Janga_%28mountain%29 1965 south wall Kartvelishvili"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_JANGA_BEZENGI_WALL_RIDGE_TRAVERSE_VIA_JANGA",
+   "name": "Besingi-Mauer von Ost nach West (Belezki)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1938,
+   "erstbegeher": "Jewgeni Belezki und Leningrader Mannschaft",
+   "vor_1963": true,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Firnfeld westlich der Schchara",
+     "lat": 43.004,
+     "lon": 43.085,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schota-Rustaweli-Gipfel",
+     "lat": 43.0078,
+     "lon": 43.0717,
+     "z": 4859,
+     "genau": "belegt"
+    },
+    {
+     "name": "Dschanga Ostgipfel",
+     "lat": 43.0128,
+     "lon": 43.07077,
+     "z": 5033,
+     "genau": "belegt"
+    },
+    {
+     "name": "Dschanga Hauptgipfel",
+     "lat": 43.01832,
+     "lon": 43.05748,
+     "z": 5074,
+     "genau": "belegt"
+    },
+    {
+     "name": "Dschanga Westgipfel",
+     "lat": 43.01904,
+     "lon": 43.05148,
+     "z": 5059,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel vor dem Katyn-Tau",
+     "lat": 43.0235,
+     "lon": 43.044,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Katyn-Tau",
+     "lat": 43.0296,
+     "lon": 43.03634,
+     "z": 4979,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Schchara-Firn auf den Rustaweli-Gipfel",
+     "von_z": 4700,
+     "bis_z": 4859,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/bezengi-wall-complete-winter-traverse/"
+    },
+    {
+     "name": "Grat zur Ost-Dschanga",
+     "von_z": 4859,
+     "bis_z": 5033,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/bezengi-wall-complete-winter-traverse/"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 5033,
+     "bis_z": 5074,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/bezengi-wall-complete-winter-traverse/"
+    },
+    {
+     "name": "Grat zur West-Dschanga",
+     "von_z": 5074,
+     "bis_z": 5059,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/bezengi-wall-complete-winter-traverse/"
+    },
+    {
+     "name": "Abstieg in den Sattel",
+     "von_z": 5059,
+     "bis_z": 4750,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/bezengi-wall-complete-winter-traverse/"
+    },
+    {
+     "name": "Aufschwung zum Katyn-Tau",
+     "von_z": 4750,
+     "bis_z": 4979,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/bezengi-wall-complete-winter-traverse/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/bezengi-wall-complete-winter-traverse/",
+    "https://alp.org.ua/archives/73308",
+    "https://en.wikipedia.org/wiki/Janga_%28mountain%29"
+   ],
+   "offen": "18 Tage mit vorher angelegten Lagern, erste Sommerüberschreitung. Kein Grad genannt. Nur der Teil rund um die Dschanga ist eingetragen. Punkte und Werte geschätzt. Zwischendurch geht es ein Stück runter.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/bezengi-wall-complete-winter-traverse/ 1938 first summer traverse Beletsky",
+    "Seite geöffnet https://alp.org.ua/archives/73308 classification Janga traverses",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Janga_%28mountain%29 Janga climbing history"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_JANGA_BEZENGI_WALL_WEST_TO_EAST",
+   "name": "Besingi-Mauer von West nach Ost (Kusmin)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1953,
+   "erstbegeher": "Kirill Kusmin und Gruppe",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Katyn-Tau",
+     "lat": 43.0296,
+     "lon": 43.03634,
+     "z": 4979,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel vor dem Katyn-Tau",
+     "lat": 43.0235,
+     "lon": 43.044,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dschanga Westgipfel",
+     "lat": 43.01904,
+     "lon": 43.05148,
+     "z": 5059,
+     "genau": "belegt"
+    },
+    {
+     "name": "Dschanga Hauptgipfel",
+     "lat": 43.01832,
+     "lon": 43.05748,
+     "z": 5074,
+     "genau": "belegt"
+    },
+    {
+     "name": "Dschanga Ostgipfel",
+     "lat": 43.0128,
+     "lon": 43.07077,
+     "z": 5033,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schota-Rustaweli-Gipfel",
+     "lat": 43.0078,
+     "lon": 43.0717,
+     "z": 4859,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abstieg vom Katyn-Tau",
+     "von_z": 4979,
+     "bis_z": 4750,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/bezengi-wall-complete-winter-traverse/"
+    },
+    {
+     "name": "Aufstieg zur West-Dschanga",
+     "von_z": 4750,
+     "bis_z": 5059,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/bezengi-wall-complete-winter-traverse/"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 5059,
+     "bis_z": 5074,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/bezengi-wall-complete-winter-traverse/"
+    },
+    {
+     "name": "Grat zur Ost-Dschanga",
+     "von_z": 5074,
+     "bis_z": 5033,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/bezengi-wall-complete-winter-traverse/"
+    },
+    {
+     "name": "Grat zum Rustaweli-Gipfel",
+     "von_z": 5033,
+     "bis_z": 4859,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/bezengi-wall-complete-winter-traverse/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/bezengi-wall-complete-winter-traverse/"
+   ],
+   "offen": "Erste Überschreitung in dieser Richtung, 15 Jahre nach der ersten. Nur der Teil rund um die Dschanga ist eingetragen. Punkte und Werte geschätzt. Zwischendurch geht es ein Stück runter.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/bezengi-wall-complete-winter-traverse/ 1953 Kuzmin west to east"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_JANGA_EAST_NORTHEAST_RIDGE",
+   "name": "Nordostgrat zum Ostgipfel (Cockin)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1888,
+   "erstbegeher": "John Garford Cockin, Ulrich Almer, Christian Roth",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "4B (russisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Biwak auf dem Firnplateau unter dem Nordostgrat",
+     "lat": 43.021,
+     "lon": 43.0795,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneesattel im Nordostgrat",
+     "lat": 43.0172,
+     "lon": 43.077,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Punkt der Schneeschulter",
+     "lat": 43.0155,
+     "lon": 43.075,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwarzer Felsgendarm",
+     "lat": 43.014,
+     "lon": 43.0725,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dschanga Ostgipfel",
+     "lat": 43.0128,
+     "lon": 43.07077,
+     "z": 5033,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneerinne und leichte Felsen über den Ostsporn zum Sattel",
+     "von_z": 3700,
+     "bis_z": 4400,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751474"
+    },
+    {
+     "name": "Fels- und Schneerippe mit mittelschweren Wandstufen",
+     "von_z": 4400,
+     "bis_z": 4600,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751474"
+    },
+    {
+     "name": "Sanfter Wechtengrat zum schwarzen Gendarm",
+     "von_z": 4600,
+     "bis_z": 4900,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751474"
+    },
+    {
+     "name": "Firngrat zur Gipfelkuppe",
+     "von_z": 4900,
+     "bis_z": 5033,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751474"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64751474",
+    "https://en.wikipedia.org/wiki/Janga_%28mountain%29",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "12. September 1888. Aufstieg 10 bis 12 Stunden. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64751474 NE ridge 4B Cockin",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Janga_%28mountain%29 1888 East Janga",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.29 Джанги СВ гребню 4Б"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_JANGA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordostgrat über den Ostgipfel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "4B (russisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Biwak auf dem Firnplateau unter dem Nordostgrat",
+     "lat": 43.021,
+     "lon": 43.0795,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneesattel im Nordostgrat",
+     "lat": 43.0172,
+     "lon": 43.077,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Punkt der Schneeschulter",
+     "lat": 43.0155,
+     "lon": 43.075,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwarzer Felsgendarm",
+     "lat": 43.014,
+     "lon": 43.0725,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dschanga Ostgipfel",
+     "lat": 43.0128,
+     "lon": 43.07077,
+     "z": 5033,
+     "genau": "belegt"
+    },
+    {
+     "name": "Dschanga Hauptgipfel",
+     "lat": 43.01832,
+     "lon": 43.05748,
+     "z": 5074,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneerinne und leichte Felsen über den Ostsporn zum Sattel",
+     "von_z": 3700,
+     "bis_z": 4400,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751474"
+    },
+    {
+     "name": "Fels- und Schneerippe mit mittelschweren Wandstufen",
+     "von_z": 4400,
+     "bis_z": 4600,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751474"
+    },
+    {
+     "name": "Sanfter Wechtengrat zum schwarzen Gendarm",
+     "von_z": 4600,
+     "bis_z": 4900,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751474"
+    },
+    {
+     "name": "Firngrat zur Gipfelkuppe",
+     "von_z": 4900,
+     "bis_z": 5033,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751474"
+    },
+    {
+     "name": "Wechtengrat vom Ostgipfel über den Sattel zum Hauptgipfel",
+     "von_z": 5033,
+     "bis_z": 5074,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751484"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64751474",
+    "https://summitx.info/en/articles/64751484"
+   ],
+   "offen": "Zusammengesetzt aus dem Nordostgrat zum Ostgipfel und dem Verbindungsgrat, der als Abstieg vom Hauptgipfel beschrieben ist. Jahr gilt für den Ostgipfel.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64751474 NE ridge",
+    "Seite geöffnet https://summitx.info/en/articles/64751484 descent via East Dzhangitau"
+   ],
+   "jahr_genau": null
+  },
+  {
+   "id": "MM_NEU_JANGA_ABSTIEG",
+   "name": "Abstieg über den Ostgipfel und den Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "4B (russisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Biwak auf dem Firnplateau unter dem Nordostgrat",
+     "lat": 43.021,
+     "lon": 43.0795,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneesattel im Nordostgrat",
+     "lat": 43.0172,
+     "lon": 43.077,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Punkt der Schneeschulter",
+     "lat": 43.0155,
+     "lon": 43.075,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwarzer Felsgendarm",
+     "lat": 43.014,
+     "lon": 43.0725,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dschanga Ostgipfel",
+     "lat": 43.0128,
+     "lon": 43.07077,
+     "z": 5033,
+     "genau": "belegt"
+    },
+    {
+     "name": "Dschanga Hauptgipfel",
+     "lat": 43.01832,
+     "lon": 43.05748,
+     "z": 5074,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneerinne und leichte Felsen über den Ostsporn zum Sattel",
+     "von_z": 3700,
+     "bis_z": 4400,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751474"
+    },
+    {
+     "name": "Fels- und Schneerippe mit mittelschweren Wandstufen",
+     "von_z": 4400,
+     "bis_z": 4600,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751474"
+    },
+    {
+     "name": "Sanfter Wechtengrat zum schwarzen Gendarm",
+     "von_z": 4600,
+     "bis_z": 4900,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751474"
+    },
+    {
+     "name": "Firngrat zur Gipfelkuppe",
+     "von_z": 4900,
+     "bis_z": 5033,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751474"
+    },
+    {
+     "name": "Wechtengrat vom Ostgipfel über den Sattel zum Hauptgipfel",
+     "von_z": 5033,
+     "bis_z": 5074,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751484"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64751474",
+    "https://summitx.info/en/articles/64751484"
+   ],
+   "offen": "Umkehrung des leichtesten Weges, Abstieg 7 bis 9 Stunden.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64751484 descent",
+    "Seite geöffnet https://summitx.info/en/articles/64751474 descent by ascent route"
+   ],
+   "gleich_wie": "MM_NEU_JANGA_LEICHTESTER_WEG"
+  },
+  {
+   "id": "MM_NEU_JANGA_EAST_COUNTERFORT_SOLONNIKOV",
+   "name": "Ostpfeiler zum Ostgipfel (Solonnikow)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1966,
+   "erstbegeher": "W. Solonnikow und Gruppe",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Schneeplateau unter dem Ostpfeiler",
+     "lat": 43.0195,
+     "lon": 43.0765,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakschulter am Ostpfeiler",
+     "lat": 43.0168,
+     "lon": 43.0748,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Felspfeilers",
+     "lat": 43.015,
+     "lon": 43.073,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dschanga Ostgipfel",
+     "lat": 43.0128,
+     "lon": 43.07077,
+     "z": 5033,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kamin, Winkel und Platten im unteren Pfeiler",
+     "von_z": 3600,
+     "bis_z": 4250,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751477"
+    },
+    {
+     "name": "Oberer Pfeiler mit Überhängen",
+     "von_z": 4250,
+     "bis_z": 4650,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751477"
+    },
+    {
+     "name": "Schneegrat, Felsen, Eisrinne und Firnfeld zum Gipfel",
+     "von_z": 4650,
+     "bis_z": 5033,
+     "baustein": "Firnhang",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751477"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64751477",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "Die Klassifikation nennt 5A, der Wegbericht 5B. Erster Durchstieg drei Tage mit 36 Stunden Kletterzeit. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64751477 Eastern Counterfort 5B",
+    "Seite geöffnet https://alp.org.ua/archives/73308 2.5.30 Джанги В кф 5А 1966",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12770938/materials Vostochnaya Jangi routes"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_JANGA_EAST_SOUTH_WALL_GULBANI",
+   "name": "Südwestwand zum Ostgipfel (Gulbani)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1957,
+   "erstbegeher": "Grischa Gulbani, Giorgi Berdsenischwili, Dschokia Gugawa, Sosar Gugawa, Ilo Kawlaschwili, Suliko Chabeischwili",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager auf dem Chalde-Gletscher",
+     "lat": 42.998,
+     "lon": 43.063,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwestwand am Ostgipfel",
+     "lat": 43.007,
+     "lon": 43.069,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte unter dem Ostgipfel",
+     "lat": 43.01,
+     "lon": 43.07,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dschanga Ostgipfel",
+     "lat": 43.0128,
+     "lon": 43.07077,
+     "z": 5033,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zur Wand",
+     "von_z": 2900,
+     "bis_z": 3800,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/peaks/12770938/materials"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 3800,
+     "bis_z": 4450,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/peaks/12770938/materials"
+    },
+    {
+     "name": "Obere Wand zum Gipfel",
+     "von_z": 4450,
+     "bis_z": 5033,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/peaks/12770938/materials"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/objects/peaks/12770938/materials",
+    "https://summitx.info/en/articles/64751175",
+    "https://en.wikipedia.org/wiki/Janga_%28mountain%29"
+   ],
+   "offen": "22. August 1957. Die Wikipedia nennt für dieselben Namen eine Südwestwand, sie gilt als der schwerste Weg am Berg. Dass beides derselbe Weg ist, folgt aus den gleichen Namen. Kein Wegbericht gefunden, Linie und Werte vollständig geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12770938/materials Gulbani 22 August 1957",
+    "Seite geöffnet https://summitx.info/en/articles/64751175 Gulbani southern wall",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Janga_%28mountain%29 south-western wall Berdzenishvili",
+    "New alpine route Jangi-Tau East Gulbani 1957 southern wall Khalde glacier"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_JANGA_SOUTH_VIA_RUSTAVELI",
+   "name": "Von Süden über den Rustaweli-Gipfel zum Hauptgipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1945,
+   "erstbegeher": "Sch. Babakischwili, A. Bagrow, A. Grjasnow, G. Karawajew",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "4B (russisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager auf dem Chalde-Gletscher",
+     "lat": 42.998,
+     "lon": 43.063,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südsporns am Rustaweli",
+     "lat": 43.002,
+     "lon": 43.0712,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schota-Rustaweli-Gipfel",
+     "lat": 43.0078,
+     "lon": 43.0717,
+     "z": 4859,
+     "genau": "belegt"
+    },
+    {
+     "name": "Dschanga Ostgipfel",
+     "lat": 43.0128,
+     "lon": 43.07077,
+     "z": 5033,
+     "genau": "belegt"
+    },
+    {
+     "name": "Dschanga Hauptgipfel",
+     "lat": 43.01832,
+     "lon": 43.05748,
+     "z": 5074,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Südsporn",
+     "von_z": 2900,
+     "bis_z": 3800,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/glaciers/18246535/materials"
+    },
+    {
+     "name": "Südsporn zum Rustaweli-Gipfel",
+     "von_z": 3800,
+     "bis_z": 4859,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/glaciers/18246535/materials"
+    },
+    {
+     "name": "Grat zur Ost-Dschanga",
+     "von_z": 4859,
+     "bis_z": 5033,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/glaciers/18246535/materials"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 5033,
+     "bis_z": 5074,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/glaciers/18246535/materials"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/objects/glaciers/18246535/materials",
+    "https://alp.org.ua/archives/73308"
+   ],
+   "offen": "Oktober 1945. Nur die grobe Führung ist belegt, Einzelheiten geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/objects/glaciers/18246535/materials Main via Shota Rustaveli Peak 1945",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12977595/materials Gvalia Kvitiani Babakishvili",
+    "Shota Rustaveli Peak – Jangi-Tau Karavaev route 1945 Babakishvili summitx"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_JANGA_TRAVERSE_FROM_SHKHARA",
+   "name": "Überschreitung von der Schchara zur Ost-Dschanga (Saratow)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1964,
+   "erstbegeher": "Ju. S. Saratow, A. G. Beda, B. S. Golubkow, W. K. Daruga",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "West-Schchara",
+     "lat": 42.99887,
+     "lon": 43.0897,
+     "z": 5069,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schota-Rustaweli-Gipfel",
+     "lat": 43.0078,
+     "lon": 43.0717,
+     "z": 4859,
+     "genau": "belegt"
+    },
+    {
+     "name": "Plateau unter der Ost-Dschanga",
+     "lat": 43.0095,
+     "lon": 43.0725,
+     "z": 4780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dschanga Ostgipfel",
+     "lat": 43.0128,
+     "lon": 43.07077,
+     "z": 5033,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langer Grat mit „Säge“ zum Rustaweli-Gipfel",
+     "von_z": 5069,
+     "bis_z": 4859,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753237"
+    },
+    {
+     "name": "Auf das Plateau",
+     "von_z": 4859,
+     "bis_z": 4780,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753237"
+    },
+    {
+     "name": "Osthang, 100 m Eis und Nordostgrat zum Ostgipfel",
+     "von_z": 4780,
+     "bis_z": 5033,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64753237"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64753237"
+   ],
+   "offen": "20. bis 22. Juli 1964. Abstieg über den Ostpfeiler. Kein Grad genannt. Punkte geschätzt. Zwischendurch geht es ein Stück runter.",
+   "gesucht": [
+    "Seite geöffnet https://summitx.info/en/articles/64753237 1964 traverse Shkhara to Eastern Jangitau"
+   ],
+   "jahr_genau": "belegt"
+  }
+ ],
+ "bemerkung_fehlend": "Nicht eingetragen ist ein Weg 5A von Norden in den Nordsattel, weil auf der Übersichtsseite nur unleserliche Stichworte stehen."
+}
