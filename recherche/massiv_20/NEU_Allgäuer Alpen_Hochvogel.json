@@ -59,7 +59,7 @@
    "frei_bis_1962": true,
    "grad_original": "I",
    "grad_uiaa": "I",
-   "wert_fels": 1,
+   "wert_fels": 2,
    "wert_eis": 2,
    "mixed": null,
    "linie_art": "flanke",
@@ -72,10 +72,10 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Balkenscharte",
+     "name": "Abzweig Weg 422 unter der Balkenscharte",
      "lat": 47.386,
-     "lon": 10.4335,
-     "z": 2156,
+     "lon": 10.433,
+     "z": 2120,
      "genau": "geschätzt"
     },
     {
@@ -95,9 +95,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Weg zur Balkenscharte",
+     "name": "Weg 421 und 427 bis unter die Balkenscharte",
      "von_z": 1846,
-     "bis_z": 2156,
+     "bis_z": 2120,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
@@ -108,49 +108,66 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Hochvogel"
+     "quelle": "https://www.bergwelten.com/t/w/38620"
     },
     {
-     "name": "Schneefeld Kalter Winkel",
-     "von_z": 2156,
-     "bis_z": 2300,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 33,
+     "name": "Weg 422 an der Kreuzspitze vorbei, teils versichert",
+     "von_z": 2120,
+     "bis_z": 2250,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": false,
-     "gefahr": "rutsch",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Hochvogel"
+     "quelle": "https://www.bergwelten.com/t/w/38620"
     },
     {
-     "name": "Gipfelhang mit Schrofen, I",
-     "von_z": 2300,
+     "name": "Schneefeld im Kalten Winkel",
+     "von_z": 2250,
+     "bis_z": 2350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.via-ferrata.de/gipfeldatenbank/bergtour/hochvogel"
+    },
+    {
+     "name": "Gipfelhang mit ungesicherten Stellen (I)",
+     "von_z": 2350,
      "bis_z": 2592,
      "baustein": "Leichter Fels",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 40,
-     "griffe": 1,
+     "steil_grad": 42,
+     "griffe": 0,
      "haken": 0,
-     "fest": "brüchig",
-     "markant": true,
-     "gefahr": "stein",
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Hochvogel"
+     "quelle": "https://www.via-ferrata.de/gipfeldatenbank/bergtour/hochvogel"
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://en.wikipedia.org/wiki/Hochvogel"
+    "https://en.wikipedia.org/wiki/Hochvogel",
+    "https://www.via-ferrata.de/gipfeldatenbank/bergtour/hochvogel",
+    "https://www.bergwelten.com/t/w/38620"
    ],
-   "offen": "Etwa zweieinhalb Stunden ab Hütte. Punkte geschätzt.",
+   "offen": "Zweieinhalb Stunden ab Hütte über Balkenscharte und Kalten Winkel. Höhen der Abschnitte geschätzt.",
    "gesucht": [
-    "Hochvogel Erstbesteigung Trobitius Nordwand Südwand Route Kalter Winkel Bäumenheimer Weg Erstbegehung",
-    "Hochvogel Allgäu Erstbesteigung 1832 Normalweg Prinz-Luitpold-Haus Bäumenheimer Weg Kletterrouten Nordwand"
+    "Hochvogel Prinz-Luitpold-Haus Balkenscharte Kalter Winkel Gipfel Höhenmeter Stellen I Tourenbericht"
    ],
    "vor_1963": true
   },
@@ -165,7 +182,7 @@
    "frei_bis_1962": true,
    "grad_original": "I",
    "grad_uiaa": "I",
-   "wert_fels": 1,
+   "wert_fels": 2,
    "wert_eis": 2,
    "mixed": null,
    "linie_art": "flanke",
@@ -178,10 +195,10 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Balkenscharte",
+     "name": "Abzweig Weg 422 unter der Balkenscharte",
      "lat": 47.386,
-     "lon": 10.4335,
-     "z": 2156,
+     "lon": 10.433,
+     "z": 2120,
      "genau": "geschätzt"
     },
     {
@@ -201,9 +218,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Weg zur Balkenscharte",
+     "name": "Weg 421 und 427 bis unter die Balkenscharte",
      "von_z": 1846,
-     "bis_z": 2156,
+     "bis_z": 2120,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
@@ -214,49 +231,66 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Hochvogel"
+     "quelle": "https://www.bergwelten.com/t/w/38620"
     },
     {
-     "name": "Schneefeld Kalter Winkel",
-     "von_z": 2156,
-     "bis_z": 2300,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 33,
+     "name": "Weg 422 an der Kreuzspitze vorbei, teils versichert",
+     "von_z": 2120,
+     "bis_z": 2250,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": false,
-     "gefahr": "rutsch",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Hochvogel"
+     "quelle": "https://www.bergwelten.com/t/w/38620"
     },
     {
-     "name": "Gipfelhang mit Schrofen, I",
-     "von_z": 2300,
+     "name": "Schneefeld im Kalten Winkel",
+     "von_z": 2250,
+     "bis_z": 2350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.via-ferrata.de/gipfeldatenbank/bergtour/hochvogel"
+    },
+    {
+     "name": "Gipfelhang mit ungesicherten Stellen (I)",
+     "von_z": 2350,
      "bis_z": 2592,
      "baustein": "Leichter Fels",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 40,
-     "griffe": 1,
+     "steil_grad": 42,
+     "griffe": 0,
      "haken": 0,
-     "fest": "brüchig",
-     "markant": true,
-     "gefahr": "stein",
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Hochvogel"
+     "quelle": "https://www.via-ferrata.de/gipfeldatenbank/bergtour/hochvogel"
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://en.wikipedia.org/wiki/Hochvogel"
+    "https://en.wikipedia.org/wiki/Hochvogel",
+    "https://www.via-ferrata.de/gipfeldatenbank/bergtour/hochvogel",
+    "https://www.bergwelten.com/t/w/38620"
    ],
    "offen": "Gleich dem Normalweg.",
    "gesucht": [
-    "Hochvogel Erstbesteigung Trobitius Nordwand Südwand Route Kalter Winkel Bäumenheimer Weg Erstbegehung",
-    "Hochvogel Allgäu Erstbesteigung 1832 Normalweg Prinz-Luitpold-Haus Bäumenheimer Weg Kletterrouten Nordwand"
+    "Hochvogel Prinz-Luitpold-Haus Balkenscharte Kalter Winkel Gipfel Höhenmeter Stellen I Tourenbericht"
    ],
    "vor_1963": true,
    "gleich_wie": "MM_NEU_HOCHVOGEL_LEICHTESTER_WEG"
@@ -272,7 +306,7 @@
    "frei_bis_1962": true,
    "grad_original": "I",
    "grad_uiaa": "I",
-   "wert_fels": 2,
+   "wert_fels": 1,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "grat",
@@ -281,21 +315,28 @@
      "name": "Hinterhornbach",
      "lat": 47.3595,
      "lon": 10.455,
-     "z": 1120,
+     "z": 1101,
      "genau": "geschätzt"
     },
     {
-     "name": "Südhang",
-     "lat": 47.372,
-     "lon": 10.4385,
-     "z": 1921,
+     "name": "Schwabegg",
+     "lat": 47.366,
+     "lon": 10.446,
+     "z": 1696,
      "genau": "geschätzt"
     },
     {
-     "name": "Südschulter",
-     "lat": 47.379,
-     "lon": 10.4365,
-     "z": 2411,
+     "name": "Abzweig vor dem Fuchsensattel",
+     "lat": 47.37,
+     "lon": 10.4435,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn am Südgrat",
+     "lat": 47.3745,
+     "lon": 10.437,
+     "z": 2150,
      "genau": "geschätzt"
     },
     {
@@ -308,62 +349,94 @@
    ],
    "abschnitte": [
     {
-     "name": "Steiler Weg durch die Südhänge",
-     "von_z": 1120,
-     "bis_z": 1921,
+     "name": "Wald und Weide bis Schwabegg",
+     "von_z": 1101,
+     "bis_z": 1696,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 32,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Hochvogel"
+     "quelle": "https://hikr.org/tour/post17220.html"
     },
     {
-     "name": "Grashänge und Schrofen",
-     "von_z": 1921,
-     "bis_z": 2411,
+     "name": "Weiter zum Abzweig",
+     "von_z": 1696,
+     "bis_z": 1975,
      "baustein": "Weg und Geröll",
-     "fels": 2,
+     "fels": 1,
      "eis": 0,
-     "steil_grad": 38,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hikr.org/tour/post17220.html"
+    },
+    {
+     "name": "Fast ebene Querung durchs Roßkar",
+     "von_z": 1975,
+     "bis_z": 2150,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hikr.org/tour/post17220.html"
+    },
+    {
+     "name": "Unterer Südgrat, steil zu Wänden, Querung in eine Rinne",
+     "von_z": 2150,
+     "bis_z": 2320,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
      "griffe": 0,
      "haken": 0,
      "fest": "brüchig",
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": "Steinschlag",
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Hochvogel"
+     "quelle": "https://hikr.org/tour/post17220.html"
     },
     {
-     "name": "Grat am Gipfelspalt, I",
-     "von_z": 2411,
+     "name": "Oberer Südgrat mit Rinnen, Wandstellen und Gratstücken (I)",
+     "von_z": 2320,
      "bis_z": 2592,
      "baustein": "Felsgrat",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 40,
-     "griffe": 1,
+     "steil_grad": 42,
+     "griffe": 0,
      "haken": 0,
-     "fest": "brüchig",
+     "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Hochvogel"
+     "quelle": "https://hikr.org/tour/post17220.html"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://en.wikipedia.org/wiki/Hochvogel"
+    "https://en.wikipedia.org/wiki/Hochvogel",
+    "https://hikr.org/tour/post17220.html"
    ],
-   "offen": "Seit 2014 wegen des Gipfelspalts und Steinschlag gesperrt.",
+   "offen": "Verlauf nach einem Bericht auf hikr mit den Höhen 1101, 1696 und 1975. Seit 2014 wegen des Gipfelspalts gesperrt.",
    "gesucht": [
-    "Hochvogel Erstbesteigung Trobitius Nordwand Südwand Route Kalter Winkel Bäumenheimer Weg Erstbegehung",
-    "Hochvogel Allgäu Erstbesteigung 1832 Normalweg Prinz-Luitpold-Haus Bäumenheimer Weg Kletterrouten Nordwand"
+    "Hochvogel Bäumenheimer Weg Hinterhornbach Kalbleggspitze Gipfelspalt Beschreibung Höhenmeter"
    ],
    "vor_1963": true
   },
