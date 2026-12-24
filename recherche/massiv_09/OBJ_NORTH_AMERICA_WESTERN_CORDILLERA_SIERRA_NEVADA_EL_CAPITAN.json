@@ -7265,7 +7265,1830 @@
    ],
    "offen": "Belegt ist die Verbindung aus Salathé, Flight of the Albatross, Son of Heart und Heart Route. An welchen Stellen genau gewechselt wird, ist geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt). Zwischendurch geht es kurz runter (Pendel oder Quergang).",
    "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_FLIGHT_OF_THE_ALBATROSS",
+   "name": "Flight of the Albatross",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1993,
+   "erstbegeher": "John Middendorf, Will Oxx",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.10 A4, 28 Seillängen, rund 880 m",
+   "grad_uiaa": "VII und A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": -110,
+   "verzweigt_von": [
+    "MAGIC_MUSHROOM",
+    "SALATH_WALL",
+    "THE_SHIELD"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Einstieg Free Blast",
+     "lat": 37.72939,
+     "lon": -119.63776,
+     "z": 1331,
+     "genau": "geschätzt",
+     "saeule_m": -110
+    },
+    {
+     "name": "Half Dollar",
+     "lat": 37.72969,
+     "lon": -119.63728,
+     "z": 1500,
+     "genau": "geschätzt",
+     "saeule_m": -100
+    },
+    {
+     "name": "Mammoth Terraces",
+     "lat": 37.73001,
+     "lon": -119.63685,
+     "z": 1650,
+     "genau": "geschätzt",
+     "saeule_m": -95
+    },
+    {
+     "name": "Gray Ledges",
+     "lat": 37.73022,
+     "lon": -119.63698,
+     "z": 1800,
+     "genau": "geschätzt",
+     "saeule_m": -120
+    },
+    {
+     "name": "Whipper Will, Länge nach rechts",
+     "lat": 37.73034,
+     "lon": -119.63712,
+     "z": 1880,
+     "genau": "geschätzt",
+     "saeule_m": -140
+    },
+    {
+     "name": "Eigene Längen links vom Shield",
+     "lat": 37.73043,
+     "lon": -119.63715,
+     "z": 1960,
+     "genau": "geschätzt",
+     "saeule_m": -150
+    },
+    {
+     "name": "Walk the Plank",
+     "lat": 37.73047,
+     "lon": -119.63723,
+     "z": 2045,
+     "genau": "geschätzt",
+     "saeule_m": -158
+    },
+    {
+     "name": "Chickenhead Ledge",
+     "lat": 37.73051,
+     "lon": -119.63726,
+     "z": 2090,
+     "genau": "geschätzt",
+     "saeule_m": -165
+    },
+    {
+     "name": "Ausstieg über die Muir Wall",
+     "lat": 37.73054,
+     "lon": -119.63716,
+     "z": 2139,
+     "genau": "geschätzt",
+     "saeule_m": -160
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Free Blast, Platten und Half Dollar zu den Mammoth Terraces",
+     "von_z": 1331,
+     "bis_z": 1650,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 68,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106154042/salathe-wall",
+     "haken": 1
+    },
+    {
+     "name": "Längen der Magic Mushroom",
+     "bis_z": 1830,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/120096557/flight-of-the-albatross",
+     "haken": 1,
+     "von_z": 1650
+    },
+    {
+     "name": "Whipper Will nach rechts",
+     "bis_z": 1900,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/120096557/flight-of-the-albatross",
+     "haken": 2,
+     "von_z": 1830
+    },
+    {
+     "name": "Eigene Längen zwischen Mushroom und Shield",
+     "bis_z": 2000,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/120096557/flight-of-the-albatross",
+     "haken": 2,
+     "von_z": 1900
+    },
+    {
+     "name": "Walk the Plank und zurück zum Shield",
+     "bis_z": 2090,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 5,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/120096557/flight-of-the-albatross",
+     "haken": 3,
+     "von_z": 2000
+    },
+    {
+     "name": "Von der Chickenhead Ledge zum Ausstieg",
+     "von_z": 2090,
+     "bis_z": 2139,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107429493/the-shield",
+     "haken": 1
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/120096557/flight-of-the-albatross",
+    "https://climbing-history.org/climb/3500",
+    "https://montblanclines.com/product-page/el-capitan"
+   ],
+   "gesucht": [],
+   "offen": "Belegt: Free Blast, sechs Längen der Magic Mushroom, Whipper Will nach rechts, Lage links vom Shield, fünf eigene Längen, Ausstieg über den Shield. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_GRAPE_RACE",
+   "name": "Grape Race",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1975,
+   "erstbegeher": "Charlie Porter, Bev Johnson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "V 5.9 A2+, 12 Seillängen bis zur Nose, rund 455 m",
+   "grad_uiaa": "V+ und A2+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": -15,
+   "verzweigt_von": [
+    "THE_NOSE"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Fuß der Nose",
+     "lat": 37.72865,
+     "lon": -119.63716,
+     "z": 1294,
+     "genau": "geschätzt",
+     "saeule_m": -15
+    },
+    {
+     "name": "Sickle Ledge",
+     "lat": 37.72912,
+     "lon": -119.63692,
+     "z": 1420,
+     "genau": "geschätzt",
+     "saeule_m": -35
+    },
+    {
+     "name": "Länge 4, links aufwärts",
+     "lat": 37.72939,
+     "lon": -119.63693,
+     "z": 1470,
+     "genau": "geschätzt",
+     "saeule_m": -55
+    },
+    {
+     "name": "Nietenleitern, Länge 5 bis 7",
+     "lat": 37.72965,
+     "lon": -119.63672,
+     "z": 1560,
+     "genau": "geschätzt",
+     "saeule_m": -60
+    },
+    {
+     "name": "Teetotaler Variante, Länge 8",
+     "lat": 37.7298,
+     "lon": -119.63648,
+     "z": 1660,
+     "genau": "geschätzt",
+     "saeule_m": -55
+    },
+    {
+     "name": "Pendel in Länge 12",
+     "lat": 37.72995,
+     "lon": -119.63617,
+     "z": 1770,
+     "genau": "geschätzt",
+     "saeule_m": -45
+    },
+    {
+     "name": "Eagle Ledge nach dem King Swing",
+     "lat": 37.72997,
+     "lon": -119.636,
+     "z": 1800,
+     "genau": "geschätzt",
+     "saeule_m": -25
+    },
+    {
+     "name": "Camp IV",
+     "lat": 37.73,
+     "lon": -119.63597,
+     "z": 1895,
+     "genau": "geschätzt",
+     "saeule_m": -25
+    },
+    {
+     "name": "Great Roof",
+     "lat": 37.73007,
+     "lon": -119.63637,
+     "z": 1945,
+     "genau": "geschätzt",
+     "saeule_m": -10
+    },
+    {
+     "name": "Camp V",
+     "lat": 37.73013,
+     "lon": -119.63666,
+     "z": 2005,
+     "genau": "geschätzt",
+     "saeule_m": 0
+    },
+    {
+     "name": "Camp VI",
+     "lat": 37.7302,
+     "lon": -119.6368,
+     "z": 2065,
+     "genau": "geschätzt",
+     "saeule_m": 5
+    },
+    {
+     "name": "Changing Corners",
+     "lat": 37.73022,
+     "lon": -119.6368,
+     "z": 2095,
+     "genau": "geschätzt",
+     "saeule_m": 5
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 37.73027,
+     "lon": -119.63662,
+     "z": 2136,
+     "genau": "geschätzt",
+     "saeule_m": 0
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten und Risse zur Sickle Ledge",
+     "von_z": 1294,
+     "bis_z": 1420,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105924807/the-nose",
+     "haken": 1
+    },
+    {
+     "name": "Länge 4 mit guten Kanten",
+     "bis_z": 1500,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/117928495/grape-race",
+     "haken": 1,
+     "von_z": 1420
+    },
+    {
+     "name": "Nietenleitern",
+     "bis_z": 1600,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/117928495/grape-race",
+     "haken": 4,
+     "von_z": 1500
+    },
+    {
+     "name": "Schwach ausgeprägte Linie bis Länge 11",
+     "bis_z": 1740,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/117928495/grape-race",
+     "haken": 2,
+     "von_z": 1600
+    },
+    {
+     "name": "Nieten, Pendel und Cliffs zur Nose",
+     "bis_z": 1805,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/117928495/grape-race",
+     "haken": 2,
+     "von_z": 1740
+    },
+    {
+     "name": "Graue Bänder zu Camp IV",
+     "von_z": 1805,
+     "bis_z": 1895,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105924807/the-nose",
+     "haken": 1
+    },
+    {
+     "name": "Great Roof und Pancake Flake",
+     "von_z": 1895,
+     "bis_z": 2005,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105924807/the-nose",
+     "haken": 1
+    },
+    {
+     "name": "Glowering Spot zu Camp VI",
+     "von_z": 2005,
+     "bis_z": 2065,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105924807/the-nose",
+     "haken": 1
+    },
+    {
+     "name": "Changing Corners und Bohrhakenleiter zum Ausstieg",
+     "von_z": 2065,
+     "bis_z": 2136,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 5,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105924807/the-nose",
+     "haken": 2
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/117928495/grape-race",
+    "https://montblanclines.com/product-page/el-capitan",
+    "https://www.summitpost.org/el-capitan/150993"
+   ],
+   "gesucht": [],
+   "offen": "Beginnt mit dreieinhalb Längen der Nose und mündet nach Länge 12 wieder in sie. Darüber folgt die Nose. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_NEW_DAWN",
+   "name": "New Dawn",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": "Charlie Porter (allein)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.7 A2+, 25 Seillängen, rund 760 m",
+   "grad_uiaa": "V und A2+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": 60,
+   "verzweigt_von": [
+    "WALL_OF_EARLY_MORNING_LIGHT"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Einstieg zwischen Nose und Mescalito",
+     "lat": 37.72868,
+     "lon": -119.63642,
+     "z": 1283,
+     "genau": "geschätzt",
+     "saeule_m": 60
+    },
+    {
+     "name": "Untere Risse",
+     "lat": 37.72923,
+     "lon": -119.63667,
+     "z": 1450,
+     "genau": "geschätzt",
+     "saeule_m": 55
+    },
+    {
+     "name": "Länge 10, Quergang zur Nose möglich",
+     "lat": 37.73007,
+     "lon": -119.63709,
+     "z": 1620,
+     "genau": "geschätzt",
+     "saeule_m": 45
+    },
+    {
+     "name": "Biwak, Länge 11",
+     "lat": 37.7301,
+     "lon": -119.63693,
+     "z": 1660,
+     "genau": "geschätzt",
+     "saeule_m": 60
+    },
+    {
+     "name": "Quergang in die Wall of Early Morning Light, Länge 14",
+     "lat": 37.73004,
+     "lon": -119.63649,
+     "z": 1760,
+     "genau": "geschätzt",
+     "saeule_m": 95
+    },
+    {
+     "name": "Obere Dihedrals",
+     "lat": 37.72999,
+     "lon": -119.63612,
+     "z": 1820,
+     "genau": "geschätzt",
+     "saeule_m": 125
+    },
+    {
+     "name": "Wino Tower",
+     "lat": 37.73009,
+     "lon": -119.63627,
+     "z": 1960,
+     "genau": "geschätzt",
+     "saeule_m": 115
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 37.73019,
+     "lon": -119.63637,
+     "z": 2136,
+     "genau": "geschätzt",
+     "saeule_m": 110
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Überhängende Längen mit alten Hakenspuren",
+     "bis_z": 1600,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108170851/new-dawn",
+     "haken": 1,
+     "von_z": 1283
+    },
+    {
+     "name": "Länge 8 bis 11",
+     "bis_z": 1700,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108170851/new-dawn",
+     "haken": 1,
+     "von_z": 1600
+    },
+    {
+     "name": "Weg in die Wall of Early Morning Light",
+     "bis_z": 1820,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108170851/new-dawn",
+     "haken": 2,
+     "von_z": 1700
+    },
+    {
+     "name": "The Dihedrals",
+     "von_z": 1820,
+     "bis_z": 1960,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/4994/wall-of-early-morning-light",
+     "haken": 1
+    },
+    {
+     "name": "Vom Wino Tower zum Ausstieg",
+     "von_z": 1960,
+     "bis_z": 2136,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/4994/wall-of-early-morning-light",
+     "haken": 1
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/108170851/new-dawn",
+    "https://climbing-history.org/climb/6567",
+    "https://montblanclines.com/product-page/el-capitan"
+   ],
+   "gesucht": [],
+   "offen": "Belegt: unterer Teil eigenständig, Länge 10 nahe der Nose, ab etwa Länge 14 Übergang in die Wall of Early Morning Light und deren obere Verschneidungen. SummitPost nennt andere Erstbegeher. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_SOUTH_SEAS",
+   "name": "South Seas",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": "Charlie Row, Bill Price, Guy Thompson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.9 A3+, rund 760 m mit der oberen Pacific Ocean Wall",
+   "grad_uiaa": "V+ und A3+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": 235,
+   "verzweigt_von": [
+    "PACIFIC_OCEAN_WALL"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Einstieg aus der Nische",
+     "lat": 37.72945,
+     "lon": -119.6349,
+     "z": 1347,
+     "genau": "geschätzt",
+     "saeule_m": 235
+    },
+    {
+     "name": "Rampe, Länge 3",
+     "lat": 37.72959,
+     "lon": -119.63527,
+     "z": 1490,
+     "genau": "geschätzt",
+     "saeule_m": 232
+    },
+    {
+     "name": "The Great White Shark, Länge 7",
+     "lat": 37.72966,
+     "lon": -119.63533,
+     "z": 1640,
+     "genau": "geschätzt",
+     "saeule_m": 238
+    },
+    {
+     "name": "The Rubber Band Man, Länge 8",
+     "lat": 37.72977,
+     "lon": -119.6355,
+     "z": 1700,
+     "genau": "geschätzt",
+     "saeule_m": 243
+    },
+    {
+     "name": "Mittlere Wand",
+     "lat": 37.72989,
+     "lon": -119.63547,
+     "z": 1800,
+     "genau": "geschätzt",
+     "saeule_m": 260
+    },
+    {
+     "name": "Island in the Sky",
+     "lat": 37.72992,
+     "lon": -119.63546,
+     "z": 1950,
+     "genau": "geschätzt",
+     "saeule_m": 265
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 37.73006,
+     "lon": -119.63578,
+     "z": 2092,
+     "genau": "geschätzt",
+     "saeule_m": 270
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sehr steil aus der Nische",
+     "bis_z": 1470,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112196417/south-seas",
+     "haken": 2,
+     "von_z": 1347
+    },
+    {
+     "name": "Rampe und Kopfhaken",
+     "bis_z": 1600,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112196417/south-seas",
+     "haken": 2,
+     "von_z": 1470
+    },
+    {
+     "name": "Breiter Riss The Great White Shark",
+     "bis_z": 1660,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112196417/south-seas",
+     "haken": 0,
+     "von_z": 1600
+    },
+    {
+     "name": "Pendel und feine Risse bis zur Pacific Ocean Wall",
+     "bis_z": 1800,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112196417/south-seas",
+     "haken": 2,
+     "von_z": 1660
+    },
+    {
+     "name": "Dächer der mittleren Wand",
+     "von_z": 1800,
+     "bis_z": 1950,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 5,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/122154623/pacific-ocean-wall",
+     "haken": 3
+    },
+    {
+     "name": "Obere Wand mit breitem Riss",
+     "von_z": 1950,
+     "bis_z": 2092,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/122154623/pacific-ocean-wall",
+     "haken": 2
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/112196417/south-seas",
+    "https://montblanclines.com/product-page/el-capitan",
+    "https://www.summitpost.org/el-capitan/150993"
+   ],
+   "gesucht": [],
+   "offen": "Zehn eigene Längen belegt, danach Pacific Ocean Wall. Die Höhe der Einmündung ist geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_EL_NINO",
+   "name": "El Niño",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1998,
+   "erstbegeher": "Alexander Huber, Thomas Huber",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.13c, rund 25 Seillängen, rund 760 m",
+   "grad_uiaa": "X",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": 325,
+   "verzweigt_von": [
+    "NORTH_AMERICA_WALL"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechts am Footstool",
+     "lat": 37.7302,
+     "lon": -119.63461,
+     "z": 1390,
+     "genau": "geschätzt",
+     "saeule_m": 325
+    },
+    {
+     "name": "The Black Dike, Länge 3",
+     "lat": 37.73033,
+     "lon": -119.63473,
+     "z": 1500,
+     "genau": "geschätzt",
+     "saeule_m": 335
+    },
+    {
+     "name": "Galapagos, Länge 5",
+     "lat": 37.7304,
+     "lon": -119.63465,
+     "z": 1560,
+     "genau": "geschätzt",
+     "saeule_m": 348
+    },
+    {
+     "name": "Calaveras Ledges",
+     "lat": 37.73057,
+     "lon": -119.6343,
+     "z": 1620,
+     "genau": "geschätzt",
+     "saeule_m": 370
+    },
+    {
+     "name": "Big Sur Ledge",
+     "lat": 37.73067,
+     "lon": -119.63397,
+     "z": 1750,
+     "genau": "geschätzt",
+     "saeule_m": 400
+    },
+    {
+     "name": "Black Dihedral",
+     "lat": 37.73085,
+     "lon": -119.63367,
+     "z": 1850,
+     "genau": "geschätzt",
+     "saeule_m": 430
+    },
+    {
+     "name": "Black Cave",
+     "lat": 37.7309,
+     "lon": -119.63356,
+     "z": 1930,
+     "genau": "geschätzt",
+     "saeule_m": 440
+    },
+    {
+     "name": "Cyclops Eye",
+     "lat": 37.73097,
+     "lon": -119.63347,
+     "z": 2000,
+     "genau": "geschätzt",
+     "saeule_m": 450
+    },
+    {
+     "name": "Dolphin Chimney, Länge 20",
+     "lat": 37.73104,
+     "lon": -119.63348,
+     "z": 2045,
+     "genau": "geschätzt",
+     "saeule_m": 452
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 37.73113,
+     "lon": -119.63351,
+     "z": 2103,
+     "genau": "geschätzt",
+     "saeule_m": 452
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung am Footstool",
+     "bis_z": 1450,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/122243044/el-nino",
+     "haken": 0,
+     "von_z": 1390
+    },
+    {
+     "name": "Schwere Längen im dunklen Diorit",
+     "bis_z": 1620,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/122243044/el-nino",
+     "haken": 0,
+     "von_z": 1450
+    },
+    {
+     "name": "Calaveras Ledges bis Big Sur Ledge",
+     "bis_z": 1750,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/122243044/el-nino",
+     "haken": 0,
+     "von_z": 1620
+    },
+    {
+     "name": "Black Dihedral und Black Cave",
+     "bis_z": 1930,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/122243044/el-nino",
+     "haken": 0,
+     "von_z": 1750
+    },
+    {
+     "name": "Slalom und Dolphin Chimney",
+     "bis_z": 2045,
+     "baustein": "Kamin",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/122243044/el-nino",
+     "haken": 0,
+     "von_z": 1930
+    },
+    {
+     "name": "Leichtere Längen zum Gipfel",
+     "bis_z": 2103,
+     "baustein": "Leichter Fels",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/122243044/el-nino",
+     "haken": 0,
+     "von_z": 2045
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/122243044/el-nino",
+    "https://climbing-history.org/climb/2315",
+    "https://montblanclines.com/product-page/el-capitan"
+   ],
+   "gesucht": [],
+   "offen": "Länge für Länge belegt, frei geklettert. Gemeinsame Bänder und Höhlen wie bei der North America Wall. Lage der unteren Längen geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_CONTINENTAL_DRIFT",
+   "name": "Continental Drift",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1997,
+   "erstbegeher": "Steve Gerberding, Conrad Anker, Kevin Thaw",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.10 A4, 15 Seillängen, rund 760 m",
+   "grad_uiaa": "VII und A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": 330,
+   "verzweigt_von": null,
+   "wegpunkte": [
+    {
+     "name": "Einstieg beim Footstool",
+     "lat": 37.73025,
+     "lon": -119.63459,
+     "z": 1395,
+     "genau": "geschätzt",
+     "saeule_m": 330
+    },
+    {
+     "name": "Dunkler Diorit, Biwak Länge 6",
+     "lat": 37.73052,
+     "lon": -119.63445,
+     "z": 1650,
+     "genau": "geschätzt",
+     "saeule_m": 362
+    },
+    {
+     "name": "Biwak Länge 10",
+     "lat": 37.73062,
+     "lon": -119.63428,
+     "z": 1850,
+     "genau": "geschätzt",
+     "saeule_m": 378
+    },
+    {
+     "name": "Barcode Headwall, Biwak Länge 12",
+     "lat": 37.73066,
+     "lon": -119.63416,
+     "z": 1960,
+     "genau": "geschätzt",
+     "saeule_m": 385
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 37.7307,
+     "lon": -119.6342,
+     "z": 2138,
+     "genau": "geschätzt",
+     "saeule_m": 388
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Loser Diorit, viele gebohrte Cliffstellen",
+     "bis_z": 1800,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/125197903/continental-drift",
+     "haken": 3,
+     "von_z": 1395
+    },
+    {
+     "name": "Weg zur Headwall",
+     "bis_z": 1900,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/125197903/continental-drift",
+     "haken": 2,
+     "von_z": 1800
+    },
+    {
+     "name": "Barcode Headwall",
+     "bis_z": 2138,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/125197903/continental-drift",
+     "haken": 2,
+     "von_z": 1900
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/route/125197903/continental-drift",
+    "https://montblanclines.com/product-page/el-capitan"
+   ],
+   "gesucht": [],
+   "offen": "Belegt sind der Einstieg beim Footstool, der Weg durch den Diorit und die Barcode Headwall darüber. Seitliche Lage geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_ATLANTIC_OCEAN_WALL",
+   "name": "Atlantic Ocean Wall",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": "John Middendorf, John Barbella",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.10 A5, 24 Seillängen, rund 760 m",
+   "grad_uiaa": "VII und A5",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": 540,
+   "verzweigt_von": [
+    "TANGERINE_TRIP"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Einstieg im überhängenden Ostteil",
+     "lat": 37.73094,
+     "lon": -119.63242,
+     "z": 1430,
+     "genau": "geschätzt",
+     "saeule_m": 540
+    },
+    {
+     "name": "El Cap Tree",
+     "lat": 37.73105,
+     "lon": -119.63273,
+     "z": 1565,
+     "genau": "geschätzt",
+     "saeule_m": 518
+    },
+    {
+     "name": "Dach über dem Baum",
+     "lat": 37.7311,
+     "lon": -119.6328,
+     "z": 1630,
+     "genau": "geschätzt",
+     "saeule_m": 512
+    },
+    {
+     "name": "Boston Tea Party Ledge",
+     "lat": 37.73112,
+     "lon": -119.63298,
+     "z": 1780,
+     "genau": "geschätzt",
+     "saeule_m": 498
+    },
+    {
+     "name": "Einmündung in den New Jersey Turnpike",
+     "lat": 37.73111,
+     "lon": -119.63304,
+     "z": 1860,
+     "genau": "geschätzt",
+     "saeule_m": 490
+    },
+    {
+     "name": "Obere Längen mit Iron Hawk",
+     "lat": 37.73113,
+     "lon": -119.63304,
+     "z": 1960,
+     "genau": "geschätzt",
+     "saeule_m": 492
+    },
+    {
+     "name": "Ausstieg über Platten",
+     "lat": 37.7313,
+     "lon": -119.63303,
+     "z": 2076,
+     "genau": "geschätzt",
+     "saeule_m": 495
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anderthalb Längen des Tangerine Trip und Weg zum Baum",
+     "bis_z": 1565,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/123613063/atlantic-ocean-wall",
+     "haken": 1,
+     "von_z": 1430
+    },
+    {
+     "name": "Dach und dehnende Schuppen",
+     "bis_z": 1700,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/123613063/atlantic-ocean-wall",
+     "haken": 2,
+     "von_z": 1565
+    },
+    {
+     "name": "Lose Quergänge bis Boston Tea Party",
+     "bis_z": 1780,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/123613063/atlantic-ocean-wall",
+     "haken": 2,
+     "von_z": 1700
+    },
+    {
+     "name": "New Jersey Turnpike und Iron Hawk",
+     "bis_z": 2000,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/123613063/atlantic-ocean-wall",
+     "haken": 2,
+     "von_z": 1780
+    },
+    {
+     "name": "Kühne Platten zum Ausstieg",
+     "bis_z": 2076,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/123613063/atlantic-ocean-wall",
+     "haken": 0,
+     "von_z": 2000
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/123613063/atlantic-ocean-wall",
+    "https://publications.americanalpineclub.org/articles/12198615703",
+    "https://climbing-history.org/climb/3499"
+   ],
+   "gesucht": [],
+   "offen": "Belegt: Zustieg über Tangerine Trip zum El Cap Tree, Dach darüber, Boston Tea Party, Einmündung in den New Jersey Turnpike und Iron Hawk bis oben. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_AURORA",
+   "name": "Aurora",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1981,
+   "erstbegeher": "Greg Child, Peter Mayfield",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.8 A4, 16 Seillängen, rund 640 m",
+   "grad_uiaa": "V+ und A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": 540,
+   "verzweigt_von": [
+    "TANGERINE_TRIP"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Einstieg im überhängenden Ostteil",
+     "lat": 37.73094,
+     "lon": -119.63242,
+     "z": 1430,
+     "genau": "geschätzt",
+     "saeule_m": 540
+    },
+    {
+     "name": "Ende der gemeinsamen Längen mit Tangerine Trip",
+     "lat": 37.73108,
+     "lon": -119.63245,
+     "z": 1545,
+     "genau": "geschätzt",
+     "saeule_m": 541
+    },
+    {
+     "name": "Langer Quergang nach links zur Bat Cave",
+     "lat": 37.73116,
+     "lon": -119.63276,
+     "z": 1660,
+     "genau": "geschätzt",
+     "saeule_m": 515
+    },
+    {
+     "name": "Bat Flake",
+     "lat": 37.73118,
+     "lon": -119.63276,
+     "z": 1730,
+     "genau": "geschätzt",
+     "saeule_m": 515
+    },
+    {
+     "name": "Finger of Fate, rechts vorbei",
+     "lat": 37.73119,
+     "lon": -119.63271,
+     "z": 1850,
+     "genau": "geschätzt",
+     "saeule_m": 522
+    },
+    {
+     "name": "Zurück in den Tangerine Trip",
+     "lat": 37.73127,
+     "lon": -119.63244,
+     "z": 1940,
+     "genau": "geschätzt",
+     "saeule_m": 546
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 37.7315,
+     "lon": -119.63244,
+     "z": 2050,
+     "genau": "geschätzt",
+     "saeule_m": 550
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Dreieinhalb Längen mit Tangerine Trip",
+     "bis_z": 1545,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/126717787/aurora",
+     "haken": 1,
+     "von_z": 1430
+    },
+    {
+     "name": "Ansteigender Quergang",
+     "bis_z": 1660,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/126717787/aurora",
+     "haken": 2,
+     "von_z": 1545
+    },
+    {
+     "name": "Bat Cave und Bat Flake",
+     "bis_z": 1760,
+     "baustein": "Kamin",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/126717787/aurora",
+     "haken": 0,
+     "von_z": 1660
+    },
+    {
+     "name": "Am Finger of Fate vorbei",
+     "bis_z": 1940,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/126717787/aurora",
+     "haken": 2,
+     "von_z": 1760
+    },
+    {
+     "name": "Ausstieg mit Tangerine Trip",
+     "bis_z": 2050,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/126717787/aurora",
+     "haken": 1,
+     "von_z": 1940
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/126717787/aurora",
+    "https://montblanclines.com/product-page/el-capitan"
+   ],
+   "gesucht": [],
+   "offen": "Verlauf in der Reihenfolge der genannten Merkmale belegt, Lage geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_LOST_IN_AMERICA",
+   "name": "Lost in America",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": "Greg Child, Randy Leavitt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.10 A5, rund 820 m",
+   "grad_uiaa": "VII und A5",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": 575,
+   "verzweigt_von": null,
+   "wegpunkte": [
+    {
+     "name": "Einstieg zwischen Tangerine Trip und Zenyatta Mondatta",
+     "lat": 37.73102,
+     "lon": -119.63203,
+     "z": 1439,
+     "genau": "geschätzt",
+     "saeule_m": 575
+    },
+    {
+     "name": "The Big Country",
+     "lat": 37.73114,
+     "lon": -119.63206,
+     "z": 1520,
+     "genau": "geschätzt",
+     "saeule_m": 577
+    },
+    {
+     "name": "The Bay of Pigs, Band nach Länge 6",
+     "lat": 37.73126,
+     "lon": -119.63203,
+     "z": 1670,
+     "genau": "geschätzt",
+     "saeule_m": 580
+    },
+    {
+     "name": "Biwak auf Höhe des großen Bogens",
+     "lat": 37.73127,
+     "lon": -119.63209,
+     "z": 1780,
+     "genau": "geschätzt",
+     "saeule_m": 576
+    },
+    {
+     "name": "Fußband unter der Headwall",
+     "lat": 37.73128,
+     "lon": -119.63198,
+     "z": 1850,
+     "genau": "geschätzt",
+     "saeule_m": 585
+    },
+    {
+     "name": "Ende der Verschneidung, Übergang in Zenyatta",
+     "lat": 37.73128,
+     "lon": -119.63187,
+     "z": 1935,
+     "genau": "geschätzt",
+     "saeule_m": 595
+    },
+    {
+     "name": "Ausstieg mit Zenyatta Mondatta",
+     "lat": 37.73152,
+     "lon": -119.63187,
+     "z": 2034,
+     "genau": "geschätzt",
+     "saeule_m": 600
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glatte Wand The Big Country",
+     "bis_z": 1600,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 5,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198706000",
+     "haken": 3,
+     "von_z": 1439
+    },
+    {
+     "name": "Brüchiger Quarz und Hakenquergang",
+     "bis_z": 1850,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198706000",
+     "haken": 2,
+     "von_z": 1600
+    },
+    {
+     "name": "Überhängende Headwall mit Verschneidung",
+     "bis_z": 1935,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198706000",
+     "haken": 2,
+     "von_z": 1850
+    },
+    {
+     "name": "Letzte 300 Fuß mit Zenyatta",
+     "bis_z": 2034,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198706000",
+     "haken": 1,
+     "von_z": 1935
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198706000",
+    "https://climbing-history.org/climb/6050",
+    "https://www.mountainproject.com/route/116185557/lost-in-america"
+   ],
+   "gesucht": [],
+   "offen": "Bericht eines Erstbegehers im Jahrbuch. Genaue Lage der Zenyatta Mondatta nicht beschrieben. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_SHORTEST_STRAW",
+   "name": "The Shortest Straw",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1990,
+   "erstbegeher": "Rick Lovelace (allein)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.8 A4, 15 Seillängen, rund 550 m",
+   "grad_uiaa": "V+ und A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": 628,
+   "verzweigt_von": [
+    "ZODIAC"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Einstieg in der flachen Verschneidung links des Zodiac",
+     "lat": 37.73127,
+     "lon": -119.63152,
+     "z": 1451,
+     "genau": "geschätzt",
+     "saeule_m": 628
+    },
+    {
+     "name": "Länge 3, ansteigender Quergang",
+     "lat": 37.73127,
+     "lon": -119.63152,
+     "z": 1550,
+     "genau": "geschätzt",
+     "saeule_m": 626
+    },
+    {
+     "name": "Band in Länge 7",
+     "lat": 37.73128,
+     "lon": -119.63152,
+     "z": 1700,
+     "genau": "geschätzt",
+     "saeule_m": 624
+    },
+    {
+     "name": "Großer loser Block, Länge 10",
+     "lat": 37.73129,
+     "lon": -119.63146,
+     "z": 1820,
+     "genau": "geschätzt",
+     "saeule_m": 630
+    },
+    {
+     "name": "Dehnendes Dach, Länge 11",
+     "lat": 37.73131,
+     "lon": -119.63135,
+     "z": 1875,
+     "genau": "geschätzt",
+     "saeule_m": 642
+    },
+    {
+     "name": "Peanut Ledge",
+     "lat": 37.73132,
+     "lon": -119.63116,
+     "z": 1900,
+     "genau": "geschätzt",
+     "saeule_m": 655
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 37.73147,
+     "lon": -119.63118,
+     "z": 2004,
+     "genau": "geschätzt",
+     "saeule_m": 655
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Dach und Kopfhaken",
+     "bis_z": 1550,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107216299/the-shortest-straw",
+     "haken": 2,
+     "von_z": 1451
+    },
+    {
+     "name": "Lose Längen und Rampe",
+     "bis_z": 1700,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107216299/the-shortest-straw",
+     "haken": 2,
+     "von_z": 1550
+    },
+    {
+     "name": "Nieten, Cliffs und dehnendes Dach",
+     "bis_z": 1900,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107216299/the-shortest-straw",
+     "haken": 3,
+     "von_z": 1700
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1900,
+     "bis_z": 2004,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106152347/zodiac",
+     "haken": 1
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/107216299/the-shortest-straw",
+    "https://montblanclines.com/product-page/el-capitan"
+   ],
+   "gesucht": [],
+   "offen": "Länge für Länge belegt, mündet bei der Peanut Ledge in den Zodiac. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
   }
  ],
- "bemerkung_fehlend": "Realm of the Flying Monkeys (VI 5.10 A3, Bosque und McDevitt 1985): bekannt ist nur, dass sie an einem großen Bogen im unteren Viertel die West Face verlässt und rechts von Mr. Midwest bleibt. Ready to Go (VI A6, Jim Beyer 2018, 17 Seillängen): Verlauf steht nur auf einem Topo, das nicht lesbar ist. Controlled Burn (A4, Jim Beyer 2021): nur der Einstieg zwischen Lurking Fear und Lost World ist beschrieben. Lost World (VI 5.10 A3+, Folsom, Anderson, Warburton 1975): bekannt sind nur die gemeinsamen ersten Längen mit Squeeze Play und der gerade Riss darüber, nicht der obere Teil. Hole World (VI 5.9 A4, Eric Kohl 1990): kein Verlauf gefunden. For Your Eyes Only / Octopussy (VI 5.9 A3, Dan und Sue McDevitt 1988): kein Verlauf gefunden. Horse Play (VI A3, Grossman und Harrington 1984): Ausstiegsvariante der Horse Chute, ab Truck Stop Ledge nur als schräg links hinauf beschrieben. Winds of Change (VI 5.10 A5, Richard Jensen allein 1991): bekannt ist nur, dass sie an der Pinnacle of Hammerdom vorbeikommt. Timbuktu Left (VI 5.10 A3, Fabrizio Perlotto 1988): kein Verlauf gefunden. Jolly Roger (VI 5.11 A5, Cole und Grossman 1979, 23 Seillängen): Einstieg über Little John und eigener Ausstieg sind belegt, der Verlauf dazwischen ist nicht beschrieben."
+ "bemerkung_fehlend": "Realm of the Flying Monkeys (VI 5.10 A3, Bosque und McDevitt 1985): bekannt ist nur, dass sie an einem großen Bogen im unteren Viertel die West Face verlässt und rechts von Mr. Midwest bleibt. Ready to Go (VI A6, Jim Beyer 2018, 17 Seillängen): Verlauf steht nur auf einem Topo, das nicht lesbar ist. Controlled Burn (A4, Jim Beyer 2021): nur der Einstieg zwischen Lurking Fear und Lost World ist beschrieben. Lost World (VI 5.10 A3+, Folsom, Anderson, Warburton 1975): bekannt sind nur die gemeinsamen ersten Längen mit Squeeze Play und der gerade Riss darüber, nicht der obere Teil. Hole World (VI 5.9 A4, Eric Kohl 1990): kein Verlauf gefunden. For Your Eyes Only / Octopussy (VI 5.9 A3, Dan und Sue McDevitt 1988): kein Verlauf gefunden. Horse Play (VI A3, Grossman und Harrington 1984): Ausstiegsvariante der Horse Chute, ab Truck Stop Ledge nur als schräg links hinauf beschrieben. Winds of Change (VI 5.10 A5, Richard Jensen allein 1991): bekannt ist nur, dass sie an der Pinnacle of Hammerdom vorbeikommt. Timbuktu Left (VI 5.10 A3, Fabrizio Perlotto 1988): kein Verlauf gefunden. Jolly Roger (VI 5.11 A5, Cole und Grossman 1979, 23 Seillängen): Einstieg über Little John und eigener Ausstieg sind belegt, der Verlauf dazwischen ist nicht beschrieben. Zenyatta Mondatta (VI 5.6 A4, Bridwell, Mayfield, Row 1981, 16 Seillängen): Einstieg am El Cap Pipe links vom Zodiac belegt, der Verlauf ist nicht beschrieben. Eagle's Way (VI 5.8 A3, Chapman, Orey, Graham 1976, 14 Seillängen): Einstieg rechts vom Zodiac belegt, der Verlauf ist nicht beschrieben. Native Son (VI 5.9 A4, Johnson und Shipley 1987, 17 Seillängen): nur Einstieg zwischen Highway to Hell und El Cap Tree und einzelne Längennamen. Virginia (VI 5.8 A3, Bosque und Clance 1992, 7 Seillängen): nur eine kurze Einstiegsvariante zum Tangerine Trip. Scorched Earth (VI 5.8 A4, Leavitt und Slater 1987, 15 Seillängen): kein Verlauf beschrieben."
 }

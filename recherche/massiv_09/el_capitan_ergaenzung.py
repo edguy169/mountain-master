@@ -189,3 +189,74 @@ R('EL_CORAZON','El Corazón',2001,'Alexander Huber, Thomas Huber','VI 5.13b frei
   [Q_HERZ],stufe='C',wichtig='B')
 
 F('Jolly Roger','VI 5.11 A5, Cole und Grossman 1979, 23 Seillängen','Einstieg über Little John und eigener Ausstieg sind belegt, der Verlauf dazwischen ist nicht beschrieben')
+
+# --- zweite Runde (24.12.2026)
+CH='https://climbing-history.org/climb/'
+R('FLIGHT_OF_THE_ALBATROSS','Flight of the Albatross',1993,'John Middendorf, Will Oxx','VI 5.10 A4, 28 Seillängen, rund 880 m',"VII und A4",
+  von('SALATH_WALL',bis='Mammoth Terraces')+von('MAGIC_MUSHROOM',ab='Gray Ledges',bis='Gray Ledges')+[('Whipper Will, Länge nach rechts',-140,1880),('Eigene Längen links vom Shield',-150,1960),('Walk the Plank',-158,2045)]+von('THE_SHIELD',ab='Chickenhead'),
+  [S('Längen der Magic Mushroom',1830,'Verschneidung',8,85,3,1),S('Whipper Will nach rechts',1900,'Quergang',8,90,4,2,markant=True),S('Eigene Längen zwischen Mushroom und Shield',2000,'Steile Wand',8,92,4,2),
+   S('Walk the Plank und zurück zum Shield',2090,'Steile Wand',8,92,5,3,markant=True),S('Ausstieg über den Shield','T','Riss',8,85,3,1)],
+  [W+'120096557/flight-of-the-albatross',CH+'3500',MB],
+  'Belegt: Free Blast, sechs Längen der Magic Mushroom, Whipper Will nach rechts, Lage links vom Shield, fünf eigene Längen, Ausstieg über den Shield.',[])
+
+R('GRAPE_RACE','Grape Race',1975,'Charlie Porter, Bev Johnson','V 5.9 A2+, 12 Seillängen bis zur Nose, rund 455 m',"V+ und A2+",
+  von('THE_NOSE',bis='Sickle')+[('Länge 4, links aufwärts',-55,1470),('Nietenleitern, Länge 5 bis 7',-60,1560),('Teetotaler Variante, Länge 8',-55,1660),('Pendel in Länge 12',-45,1770)]+von('THE_NOSE',ab='Eagle Ledge'),
+  [S('Länge 4 mit guten Kanten',1500,'Steile Wand',7,85,3,1),S('Nietenleitern',1600,'Steile Wand',7,88,4,4),S('Schwach ausgeprägte Linie bis Länge 11',1740,'Riss',7,85,4,2),S('Nieten, Pendel und Cliffs zur Nose',1800,'Quergang',7,82,4,2)],
+  [W+'117928495/grape-race',MB,SP],
+  'Beginnt mit dreieinhalb Längen der Nose und mündet nach Länge 12 wieder in sie. Darüber folgt die Nose.',[],stufe='B',wichtig='C')
+
+R('NEW_DAWN','New Dawn',1972,'Charlie Porter (allein)','VI 5.7 A2+, 25 Seillängen, rund 760 m',"V und A2+",
+  [('Einstieg zwischen Nose und Mescalito',60,'F'),('Untere Risse',55,1450),('Länge 10, Quergang zur Nose möglich',45,1620),('Biwak, Länge 11',60,1660),('Quergang in die Wall of Early Morning Light, Länge 14',95,1760)]+von('WALL_OF_EARLY_MORNING_LIGHT',ab='Obere Dihedrals'),
+  [S('Überhängende Längen mit alten Hakenspuren',1600,'Riss',7,92,3,1),S('Länge 8 bis 11',1700,'Riss',7,88,3,1),S('Weg in die Wall of Early Morning Light',1820,'Quergang',7,85,3,2)],
+  [W+'108170851/new-dawn',CH+'6567',MB],
+  'Belegt: unterer Teil eigenständig, Länge 10 nahe der Nose, ab etwa Länge 14 Übergang in die Wall of Early Morning Light und deren obere Verschneidungen. SummitPost nennt andere Erstbegeher.',[],stufe='B')
+
+R('SOUTH_SEAS','South Seas',1979,'Charlie Row, Bill Price, Guy Thompson','VI 5.9 A3+, rund 760 m mit der oberen Pacific Ocean Wall',"V+ und A3+",
+  [('Einstieg aus der Nische',235,'F'),('Rampe, Länge 3',232,1490),('The Great White Shark, Länge 7',238,1640),('The Rubber Band Man, Länge 8',243,1700)]+von('PACIFIC_OCEAN_WALL',ab='Mittlere Wand'),
+  [S('Sehr steil aus der Nische',1470,'Dach und Überhang',8,100,4,2),S('Rampe und Kopfhaken',1600,'Riss',8,85,3,2),S('Breiter Riss The Great White Shark',1660,'Kamin',7,88,3,0),S('Pendel und feine Risse bis zur Pacific Ocean Wall',1800,'Riss',8,90,3,2)],
+  [W+'112196417/south-seas',MB,SP],
+  'Zehn eigene Längen belegt, danach Pacific Ocean Wall. Die Höhe der Einmündung ist geschätzt.',[],stufe='B')
+
+R('EL_NINO','El Niño',1998,'Alexander Huber, Thomas Huber','VI 5.13c, rund 25 Seillängen, rund 760 m',"X",
+  [('Einstieg rechts am Footstool',325,'F'),('The Black Dike, Länge 3',335,1500),('Galapagos, Länge 5',348,1560)]+von('NORTH_AMERICA_WALL',ab='Calaveras',bis='Cyclops')+[('Dolphin Chimney, Länge 20',452,2045),('Ausstieg',452,'T')],
+  [S('Verschneidung am Footstool',1450,'Verschneidung',5,80,3,0),S('Schwere Längen im dunklen Diorit',1620,'Steile Wand',8,92,4,0,markant=True),S('Calaveras Ledges bis Big Sur Ledge',1750,'Steile Wand',8,88,3,0),
+   S('Black Dihedral und Black Cave',1930,'Verschneidung',8,92,3,0,markant=True),S('Slalom und Dolphin Chimney',2045,'Kamin',8,88,3,0),S('Leichtere Längen zum Gipfel','T','Leichter Fels',6,60,2,0)],
+  [W+'122243044/el-nino',CH+'2315',MB],
+  'Länge für Länge belegt, frei geklettert. Gemeinsame Bänder und Höhlen wie bei der North America Wall. Lage der unteren Längen geschätzt.',[],stufe='B')
+
+R('CONTINENTAL_DRIFT','Continental Drift',1997,'Steve Gerberding, Conrad Anker, Kevin Thaw','VI 5.10 A4, 15 Seillängen, rund 760 m',"VII und A4",
+  [('Einstieg beim Footstool',330,'F'),('Dunkler Diorit, Biwak Länge 6',362,1650),('Biwak Länge 10',378,1850),('Barcode Headwall, Biwak Länge 12',385,1960),('Ausstieg',388,'T')],
+  [S('Loser Diorit, viele gebohrte Cliffstellen',1800,'Steile Wand',8,90,4,3,fest='brüchig'),S('Weg zur Headwall',1900,'Steile Wand',8,88,4,2),S('Barcode Headwall','T','Steile Wand',8,92,4,2,markant=True)],
+  [W+'125197903/continental-drift',MB],
+  'Belegt sind der Einstieg beim Footstool, der Weg durch den Diorit und die Barcode Headwall darüber. Seitliche Lage geschätzt.',[],stufe='C')
+
+R('ATLANTIC_OCEAN_WALL','Atlantic Ocean Wall',1985,'John Middendorf, John Barbella','VI 5.10 A5, 24 Seillängen, rund 760 m',"VII und A5",
+  von('TANGERINE_TRIP',bis='Einstieg')+[('El Cap Tree',518,1565),('Dach über dem Baum',512,1630),('Boston Tea Party Ledge',498,1780),('Einmündung in den New Jersey Turnpike',490,1860),('Obere Längen mit Iron Hawk',492,1960),('Ausstieg über Platten',495,'T')],
+  [S('Anderthalb Längen des Tangerine Trip und Weg zum Baum',1565,'Riss',8,85,3,1),S('Dach und dehnende Schuppen',1700,'Dach und Überhang',8,95,4,2,fest='brüchig'),S('Lose Quergänge bis Boston Tea Party',1780,'Quergang',8,92,4,2,fest='brüchig'),
+   S('New Jersey Turnpike und Iron Hawk',2000,'Riss',8,90,3,2),S('Kühne Platten zum Ausstieg','T','Platte',7,65,4,0)],
+  [W+'123613063/atlantic-ocean-wall',AAJ+'12198615703',CH+'3499'],
+  'Belegt: Zustieg über Tangerine Trip zum El Cap Tree, Dach darüber, Boston Tea Party, Einmündung in den New Jersey Turnpike und Iron Hawk bis oben.',[],stufe='B')
+
+R('AURORA','Aurora',1981,'Greg Child, Peter Mayfield','VI 5.8 A4, 16 Seillängen, rund 640 m',"V+ und A4",
+  von('TANGERINE_TRIP',bis='Einstieg')+[('Ende der gemeinsamen Längen mit Tangerine Trip',541,1545),('Langer Quergang nach links zur Bat Cave',515,1660),('Bat Flake',515,1730),('Finger of Fate, rechts vorbei',522,1850),('Zurück in den Tangerine Trip',546,1940)]+von('TANGERINE_TRIP',ab='Ausstieg'),
+  [S('Dreieinhalb Längen mit Tangerine Trip',1545,'Riss',8,95,3,1),S('Ansteigender Quergang',1660,'Quergang',8,92,4,2),S('Bat Cave und Bat Flake',1760,'Kamin',8,90,3,0,markant=True),S('Am Finger of Fate vorbei',1940,'Riss',8,90,4,2),S('Ausstieg mit Tangerine Trip','T','Verschneidung',8,85,3,1)],
+  [W+'126717787/aurora',MB],
+  'Verlauf in der Reihenfolge der genannten Merkmale belegt, Lage geschätzt.',[],stufe='B')
+
+R('LOST_IN_AMERICA','Lost in America',1985,'Greg Child, Randy Leavitt','VI 5.10 A5, rund 820 m',"VII und A5",
+  [('Einstieg zwischen Tangerine Trip und Zenyatta Mondatta',575,'F'),('The Big Country',577,1520),('The Bay of Pigs, Band nach Länge 6',580,1670),('Biwak auf Höhe des großen Bogens',576,1780),('Fußband unter der Headwall',585,1850),('Ende der Verschneidung, Übergang in Zenyatta',595,1935),('Ausstieg mit Zenyatta Mondatta',600,'T')],
+  [S('Glatte Wand The Big Country',1600,'Steile Wand',8,92,5,3),S('Brüchiger Quarz und Hakenquergang',1850,'Quergang',8,92,4,2,fest='brüchig'),S('Überhängende Headwall mit Verschneidung',1935,'Verschneidung',8,100,4,2,markant=True),S('Letzte 300 Fuß mit Zenyatta','T','Riss',8,85,3,1)],
+  [AAJ+'12198706000',CH+'6050',W+'116185557/lost-in-america'],
+  'Bericht eines Erstbegehers im Jahrbuch. Genaue Lage der Zenyatta Mondatta nicht beschrieben.',[],stufe='C')
+
+R('SHORTEST_STRAW','The Shortest Straw',1990,'Rick Lovelace (allein)','VI 5.8 A4, 15 Seillängen, rund 550 m',"V+ und A4",
+  [('Einstieg in der flachen Verschneidung links des Zodiac',628,'F'),('Länge 3, ansteigender Quergang',626,1550),('Band in Länge 7',624,1700),('Großer loser Block, Länge 10',630,1820),('Dehnendes Dach, Länge 11',642,1875)]+von('ZODIAC',ab='Peanut Ledge'),
+  [S('Dach und Kopfhaken',1550,'Dach und Überhang',8,95,4,2),S('Lose Längen und Rampe',1700,'Verschneidung',8,90,4,2,fest='brüchig'),S('Nieten, Cliffs und dehnendes Dach',1900,'Steile Wand',8,92,4,3)],
+  [W+'107216299/the-shortest-straw',MB],
+  'Länge für Länge belegt, mündet bei der Peanut Ledge in den Zodiac.',[],stufe='B')
+
+F('Zenyatta Mondatta','VI 5.6 A4, Bridwell, Mayfield, Row 1981, 16 Seillängen','Einstieg am El Cap Pipe links vom Zodiac belegt, der Verlauf ist nicht beschrieben')
+F("Eagle's Way",'VI 5.8 A3, Chapman, Orey, Graham 1976, 14 Seillängen','Einstieg rechts vom Zodiac belegt, der Verlauf ist nicht beschrieben')
+F('Native Son','VI 5.9 A4, Johnson und Shipley 1987, 17 Seillängen','nur Einstieg zwischen Highway to Hell und El Cap Tree und einzelne Längennamen')
+F('Virginia','VI 5.8 A3, Bosque und Clance 1992, 7 Seillängen','nur eine kurze Einstiegsvariante zum Tangerine Trip')
+F('Scorched Earth','VI 5.8 A4, Leavitt und Slater 1987, 15 Seillängen','kein Verlauf beschrieben')
