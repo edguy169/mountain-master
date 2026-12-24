@@ -1,0 +1,4663 @@
+{
+ "ziel": "OBJ_PAMIR_ACADEMY_OF_SCIENCES_RANGE_PEAK_OZODI",
+ "name": "Peak Ozodi",
+ "hoehe": 7105,
+ "lat": 39.05586,
+ "lon": 72.01174,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Peak Ozodi",
+   "lat": 39.05586,
+   "lon": 72.01174,
+   "z": 7105,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel",
+   "lat": 39.05586,
+   "lon": 72.01174,
+   "z": 7105,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Lager Moskwin-Wiese",
+   "lat": 39.02,
+   "lon": 71.97,
+   "z": 4200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://static.turclubmai.ru/papers/2216/43.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 5100 auf der Moräne",
+   "lat": 39.03,
+   "lon": 71.99889,
+   "z": 5100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://static.turclubmai.ru/papers/2216/43.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 5300",
+   "lat": 39.03389,
+   "lon": 72.00333,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://static.turclubmai.ru/papers/2216/43.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 5900 bei den Felsen",
+   "lat": 39.04,
+   "lon": 72.00333,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://static.turclubmai.ru/papers/2216/43.pdf"
+  },
+  {
+   "art": "sattel",
+   "name": "Südgrat-Sattel 6100",
+   "lat": 39.04222,
+   "lon": 72.00889,
+   "z": 6100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://static.turclubmai.ru/papers/2216/43.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 6400",
+   "lat": 39.04778,
+   "lon": 72.01222,
+   "z": 6400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://static.turclubmai.ru/papers/2216/43.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Fortambek-Gletscher unter dem Nordwestgrat",
+   "lat": 39.05972,
+   "lon": 71.94028,
+   "z": 4100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/pik-korzhenevskaya/150298"
+  },
+  {
+   "art": "lager",
+   "name": "Lager am Muschketow-Gletscher",
+   "lat": 39.10639,
+   "lon": 72.03278,
+   "z": 3700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64763694"
+  },
+  {
+   "art": "markant",
+   "name": "Vorgipfel 7000",
+   "lat": 39.0525,
+   "lon": 72.01667,
+   "z": 6950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Grathöcker 6550",
+   "lat": 39.04778,
+   "lon": 72.02111,
+   "z": 6550,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Fuß des Nordwestgrats",
+   "lat": 39.06472,
+   "lon": 71.95861,
+   "z": 4900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "NW-Grat 5900",
+   "lat": 39.06472,
+   "lon": 71.97556,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "NW-Grat Schulter 6400",
+   "lat": 39.06944,
+   "lon": 71.99,
+   "z": 6380,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "NW-Grat Turm 6700",
+   "lat": 39.06556,
+   "lon": 72.00306,
+   "z": 6700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "NW-Grat Vorgipfel 6800",
+   "lat": 39.06,
+   "lon": 72.01,
+   "z": 6820,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Nordostpfeiler Fuß",
+   "lat": 39.08667,
+   "lon": 72.03333,
+   "z": 4500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Nordostpfeiler Mitte",
+   "lat": 39.07306,
+   "lon": 72.01778,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Nordostgrat oben",
+   "lat": 39.06361,
+   "lon": 72.01167,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Südsporn Fuß",
+   "lat": 39.02944,
+   "lon": 72.01889,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Südsporn Mitte",
+   "lat": 39.04194,
+   "lon": 72.02139,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Östlicher Vorgipfel",
+   "lat": 39.05139,
+   "lon": 72.02361,
+   "z": 6450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Lager 5075 an der Moräne",
+   "lat": 39.02944,
+   "lon": 71.99611,
+   "z": 5075,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64763762"
+  },
+  {
+   "art": "markant",
+   "name": "Dobrowolski: Sporn Fuß",
+   "lat": 39.03944,
+   "lon": 71.99722,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Dobrowolski: Sporn oben",
+   "lat": 39.04556,
+   "lon": 72.00444,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Südgrat 6600",
+   "lat": 39.04972,
+   "lon": 72.01139,
+   "z": 6600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Ostgrat: Lager 4900",
+   "lat": 39.02139,
+   "lon": 72.02667,
+   "z": 4900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64763708"
+  },
+  {
+   "art": "lager",
+   "name": "Ostgrat: Lager 6100",
+   "lat": 39.04389,
+   "lon": 72.02444,
+   "z": 6050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64763708"
+  },
+  {
+   "art": "lager",
+   "name": "Ostgrat: Lager 6350",
+   "lat": 39.04722,
+   "lon": 72.02556,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64763708"
+  },
+  {
+   "art": "lager",
+   "name": "Westkessel über dem Eisbruch",
+   "lat": 39.0375,
+   "lon": 71.97861,
+   "z": 4700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64763828"
+  },
+  {
+   "art": "markant",
+   "name": "Chazkewitsch: Wandfuß",
+   "lat": 39.05917,
+   "lon": 71.99694,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Chazkewitsch: Wandmitte",
+   "lat": 39.06,
+   "lon": 72.00167,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Chazkewitsch: Wandende 6700",
+   "lat": 39.06167,
+   "lon": 72.00694,
+   "z": 6700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Putinzew: Pfeilerfuß",
+   "lat": 39.05444,
+   "lon": 71.995,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Putinzew: Pfeilermitte",
+   "lat": 39.05528,
+   "lon": 72.0025,
+   "z": 6100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Putinzew: Pfeilerkopf",
+   "lat": 39.05583,
+   "lon": 72.00667,
+   "z": 6700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Troschtschinenko: Lager 5500 auf der Felsinsel",
+   "lat": 39.05278,
+   "lon": 71.99444,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64763843"
+  },
+  {
+   "art": "lager",
+   "name": "Troschtschinenko: Lager 6100",
+   "lat": 39.05278,
+   "lon": 72.0025,
+   "z": 6100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64763843"
+  },
+  {
+   "art": "lager",
+   "name": "Troschtschinenko: Lager 6650",
+   "lat": 39.05389,
+   "lon": 72.00722,
+   "z": 6650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64763843"
+  },
+  {
+   "art": "markant",
+   "name": "Markelow: Gratfuß",
+   "lat": 39.02889,
+   "lon": 71.97944,
+   "z": 4500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Kontrollsteinmann 5100",
+   "lat": 39.03361,
+   "lon": 71.98972,
+   "z": 5100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64763722"
+  },
+  {
+   "art": "markant",
+   "name": "Markelow: Felsturm",
+   "lat": 39.03806,
+   "lon": 71.99806,
+   "z": 5600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Petrow: Biwak am Wandfuß 5400",
+   "lat": 39.04778,
+   "lon": 71.99222,
+   "z": 5450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64763750"
+  },
+  {
+   "art": "lager",
+   "name": "Petrow: Grotte 5800",
+   "lat": 39.04889,
+   "lon": 72.00056,
+   "z": 5800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64763750"
+  },
+  {
+   "art": "lager",
+   "name": "Petrow: Wandbiwak 6260",
+   "lat": 39.05083,
+   "lon": 72.00417,
+   "z": 6260,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64763750"
+  },
+  {
+   "art": "lager",
+   "name": "Südgrat-Mulde 6400",
+   "lat": 39.04861,
+   "lon": 72.01167,
+   "z": 6450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64763750"
+  },
+  {
+   "art": "lager",
+   "name": "Tschotschia: Biwak 5600",
+   "lat": 39.04306,
+   "lon": 71.99889,
+   "z": 5600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64763773"
+  },
+  {
+   "art": "markant",
+   "name": "Tschotschia: Wandbeginn 6150",
+   "lat": 39.04611,
+   "lon": 72.00444,
+   "z": 6150,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64763773"
+  },
+  {
+   "art": "markant",
+   "name": "Südgrat 6600",
+   "lat": 39.04972,
+   "lon": 72.01139,
+   "z": 6600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Dangadse: Wandfuß",
+   "lat": 39.0325,
+   "lon": 72.03528,
+   "z": 5400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Dangadse: Wandmitte",
+   "lat": 39.04333,
+   "lon": 72.02667,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Dangadse: Dreieck 6435",
+   "lat": 39.0475,
+   "lon": 72.02306,
+   "z": 6435,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64763807"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 4500 auf dem oberen Plateau",
+   "lat": 39.08194,
+   "lon": 72.04194,
+   "z": 4500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64763694"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 5000 im Eisbruch",
+   "lat": 39.06861,
+   "lon": 72.03556,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64763694"
+  },
+  {
+   "art": "markant",
+   "name": "Dreieck 5500",
+   "lat": 39.06306,
+   "lon": 72.02667,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64763694"
+  },
+  {
+   "art": "markant",
+   "name": "Ostwand oben 6400",
+   "lat": 39.05806,
+   "lon": 72.01917,
+   "z": 6400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Seliwanow: Hangfuß",
+   "lat": 39.02889,
+   "lon": 72.02611,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Seliwanow: Biwak 5800",
+   "lat": 39.04194,
+   "lon": 72.02639,
+   "z": 5800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64763803"
+  },
+  {
+   "art": "markant",
+   "name": "Black Ice: Bastion Fuß",
+   "lat": 39.03083,
+   "lon": 71.98583,
+   "z": 4800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Black Ice: Kopf der Bastion",
+   "lat": 39.03639,
+   "lon": 71.995,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Olcha: Lager 5030",
+   "lat": 39.03056,
+   "lon": 72.00778,
+   "z": 5030,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201214769.pdf"
+  },
+  {
+   "art": "markant",
+   "name": "Olcha: Lager 5400",
+   "lat": 39.03472,
+   "lon": 72.01111,
+   "z": 5450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Olcha: oberstes Lager 6450",
+   "lat": 39.04694,
+   "lon": 72.01611,
+   "z": 6450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201214769.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager im Aju-Dschilga-Tal",
+   "lat": 39.02056,
+   "lon": 72.09028,
+   "z": 4400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64763814"
+  },
+  {
+   "art": "markant",
+   "name": "Pik Tschetyrech",
+   "lat": 39.02306,
+   "lon": 72.05889,
+   "z": 6220,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Scharte vor dem Korschenewskaja-Kamm",
+   "lat": 39.03333,
+   "lon": 72.04667,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Nordgrat des Pik 6200",
+   "lat": 39.08194,
+   "lon": 71.99278,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Pik 6200",
+   "lat": 39.07083,
+   "lon": 71.99611,
+   "z": 6150,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "NW-Grat Turm 6700",
+   "lat": 39.06556,
+   "lon": 72.00306,
+   "z": 6700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Pik Babuschkina (Lage unsicher)",
+   "lat": 39.05611,
+   "lon": 72.04667,
+   "z": 5600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Ostgrat Ansatz",
+   "lat": 39.05083,
+   "lon": 72.02639,
+   "z": 6300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Popenko: Wandfuß",
+   "lat": 39.0375,
+   "lon": 72.03861,
+   "z": 5400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Popenko: Wandmitte",
+   "lat": 39.04778,
+   "lon": 72.02917,
+   "z": 6100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Popenko: Ausstieg",
+   "lat": 39.05194,
+   "lon": 72.02167,
+   "z": 6600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_PEAK_OZODI_NORMAL_ROUTE_PAMIR_FIRN_PLATEAU",
+   "name": "Südgrat über die Südwestflanke (Zetlin, Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "erstbegeher": "W. Zetlin und Mannschaft (Burewestnik)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A",
+   "grad_uiaa": 4,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager Moskwin-Wiese",
+     "lat": 39.02,
+     "lon": 71.97,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5100 auf der Moräne",
+     "lat": 39.03,
+     "lon": 71.99889,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5300",
+     "lat": 39.03389,
+     "lon": 72.00333,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5900 bei den Felsen",
+     "lat": 39.04,
+     "lon": 72.00333,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat-Sattel 6100",
+     "lat": 39.04222,
+     "lon": 72.00889,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 6400",
+     "lat": 39.04778,
+     "lon": 72.01222,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.05586,
+     "lon": 72.01174,
+     "z": 7105,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Schutt",
+     "von_z": 4200,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://static.turclubmai.ru/papers/2216/43.pdf"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 5100,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://static.turclubmai.ru/papers/2216/43.pdf"
+    },
+    {
+     "name": "Gletscher und Hang",
+     "von_z": 5300,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://static.turclubmai.ru/papers/2216/43.pdf"
+    },
+    {
+     "name": "Steilhang zum Sattel",
+     "von_z": 5900,
+     "bis_z": 6100,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763672"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 6100,
+     "bis_z": 6400,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763672"
+    },
+    {
+     "name": "Oberer Grat und Schneekuppe",
+     "von_z": 6400,
+     "bis_z": 7105,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763672"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64763672",
+    "https://static.turclubmai.ru/papers/2216/43.pdf",
+    "https://publications.americanalpineclub.org/articles/13201214769.pdf",
+    "https://www.summitpost.org/pik-korzhenevskaya/150298"
+   ],
+   "offen": "Erstbegehung 7. bis 11. August 1966 durch Burewestnik unter W. Zetlin, Gipfel am 10. August, 5A. Die Spieldatenbank nennt hier 1953 und das Firnplateau: 1953 war die Erstbesteigung über den Nordwestgrat, die eigene Route dafür steht unten. Das Firnplateau liegt am Nachbarberg. Lage der Lager und Werte geschätzt.",
+   "gesucht": [
+    "Peak Korzhenevskaya routes history 1953 Ugarov north ridge Tsetlin southwest face Romanov south spur",
+    "Seite geöffnet https://summitx.info/en/articles/64763672",
+    "Seite geöffnet https://static.turclubmai.ru/papers/2216/43.pdf",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201214769.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PEAK_OZODI_NORDWESTGRAT_1953",
+   "name": "Nordwestgrat vom Fortambek (Erstbesteigung 1953)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1953,
+   "erstbegeher": "A. Ugarow, B. Dimitrijew, A. Gosijew, A. Kowyrkow, L. Krassawin und weitere",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fortambek-Gletscher unter dem Nordwestgrat",
+     "lat": 39.05972,
+     "lon": 71.94028,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordwestgrats",
+     "lat": 39.06472,
+     "lon": 71.95861,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "NW-Grat 5900",
+     "lat": 39.06472,
+     "lon": 71.97556,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "NW-Grat Schulter 6400",
+     "lat": 39.06944,
+     "lon": 71.99,
+     "z": 6380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "NW-Grat Turm 6700",
+     "lat": 39.06556,
+     "lon": 72.00306,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "NW-Grat Vorgipfel 6800",
+     "lat": 39.06,
+     "lon": 72.01,
+     "z": 6820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.05586,
+     "lon": 72.01174,
+     "z": 7105,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4100,
+     "bis_z": 4900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/pik-korzhenevskaya/150298"
+    },
+    {
+     "name": "Gratfuß",
+     "von_z": 4900,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214769.pdf"
+    },
+    {
+     "name": "Unterer Firngrat",
+     "von_z": 5900,
+     "bis_z": 6380,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214769.pdf"
+    },
+    {
+     "name": "Mittlerer Grat",
+     "von_z": 6380,
+     "bis_z": 6700,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214769.pdf"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 6700,
+     "bis_z": 6820,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214769.pdf"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6820,
+     "bis_z": 7105,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214769.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/pik-korzhenevskaya/150298",
+    "https://publications.americanalpineclub.org/articles/13201214769.pdf",
+    "https://summitx.info/en/articles/64763762",
+    "https://summitx.info/en/articles/64763672",
+    "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Pik_Korsenevskaja.html"
+   ],
+   "offen": "Erstbesteigung 1953 durch acht Bergsteiger unter A. Ugarow, von Westen und Nordwesten. Selten wiederholt. Schon 1937 gab es hier einen Versuch. Lage der Gratpunkte und Werte geschätzt, ein Grad ist nicht belegt.",
+   "gesucht": [
+    "пик Корженевской 1953 Угаров первовосхождение северо-западный гребень лагеря высоты ледник Фортамбек описание",
+    "пик Корженевской 7105 все маршруты на вершину список категорий Угаров Романов Добровольский Буданов Маркелов",
+    "Seite geöffnet https://summitx.info/en/articles/64763762",
+    "Seite geöffnet https://www.summitpost.org/pik-korzhenevskaya/150298",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201214769.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PEAK_OZODI_NORTH_FACE",
+   "name": "Von Norden über den Nordostpfeiler (Siwzow 1968)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1968,
+   "erstbegeher": "B. Siwzow und Mannschaft (Donezk)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 5,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": 4,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager am Muschketow-Gletscher",
+     "lat": 39.10639,
+     "lon": 72.03278,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostpfeiler Fuß",
+     "lat": 39.08667,
+     "lon": 72.03333,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostpfeiler Mitte",
+     "lat": 39.07306,
+     "lon": 72.01778,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat oben",
+     "lat": 39.06361,
+     "lon": 72.01167,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.05586,
+     "lon": 72.01174,
+     "z": 7105,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 3700,
+     "bis_z": 4500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763694"
+    },
+    {
+     "name": "Pfeiler unten",
+     "von_z": 4500,
+     "bis_z": 5500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/peaks/12677325/materials"
+    },
+    {
+     "name": "Pfeiler oben",
+     "von_z": 5500,
+     "bis_z": 6500,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/peaks/12677325/materials"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 6500,
+     "bis_z": 7105,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/peaks/12677325/materials"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64763694",
+    "https://summitx.info/en/articles/64763814",
+    "https://summitx.info/en/objects/peaks/12677325/materials"
+   ],
+   "offen": "Die Spieldatenbank nennt eine Nordwand von 1955, dafür gibt es keinen Beleg. Hier auf die erste Route von Norden gelegt (Zuordnung von mir, bitte prüfen): Nordostpfeiler vom Muschketow-Gletscher, 1968, Donezker Mannschaft unter B. Siwzow, 5B, im selben Jahr von Usbeken wiederholt. Verlauf und Werte geschätzt.",
+   "gesucht": [
+    "Сивцев 1968 пик Корженевской по СВ гребню 5Б ледник Мушкетова донецкие альпинисты первопрохождение",
+    "wiki.risk.ru Пик Корженевской маршруты Романова 1961 южный контрфорс Угарова 1953 Сивцева 1968 восточный гребень",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12677325/materials",
+    "Seite geöffnet https://summitx.info/en/articles/64763694",
+    "Seite geöffnet https://summitx.info/en/articles/64763814"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PEAK_OZODI_SUEDSPORN_ROMANOW_1961",
+   "name": "Südsporn (Romanow 1961)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1961,
+   "erstbegeher": "B. Romanow und Mannschaft (Trud)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 5,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager Moskwin-Wiese",
+     "lat": 39.02,
+     "lon": 71.97,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südsporn Fuß",
+     "lat": 39.02944,
+     "lon": 72.01889,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südsporn Mitte",
+     "lat": 39.04194,
+     "lon": 72.02139,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Östlicher Vorgipfel",
+     "lat": 39.05139,
+     "lon": 72.02361,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel 7000",
+     "lat": 39.0525,
+     "lon": 72.01667,
+     "z": 6950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.05586,
+     "lon": 72.01174,
+     "z": 7105,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4200,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214769.pdf"
+    },
+    {
+     "name": "Sporn unten",
+     "von_z": 5200,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214769.pdf"
+    },
+    {
+     "name": "Sporn oben",
+     "von_z": 5900,
+     "bis_z": 6450,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214769.pdf"
+    },
+    {
+     "name": "Grat zum Vorgipfel",
+     "von_z": 6450,
+     "bis_z": 6950,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763672"
+    },
+    {
+     "name": "Letztes Stück",
+     "von_z": 6950,
+     "bis_z": 7105,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763672"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214769.pdf",
+    "https://summitx.info/en/articles/64763672",
+    "https://summitx.info/en/articles/64763762"
+   ],
+   "offen": "Zweite Besteigung des Berges, 1961 durch die Expedition der Gesellschaft Trud, laut AAJ unter Romanow, 5B. Ein Bericht von 1966 nennt den Südostgrat mit Ausstieg über den östlichen Vorgipfel. Lage und Werte geschätzt.",
+   "gesucht": [
+    "Романов 1961 пик Корженевской южный контрфорс 5Б Труд маршрут описание",
+    "Peak Korzhenevskaya routes history 1953 Ugarov north ridge Tsetlin southwest face Romanov south spur",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201214769.pdf",
+    "Seite geöffnet https://summitx.info/en/articles/64763672",
+    "Seite geöffnet https://summitx.info/en/articles/64763762"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PEAK_OZODI_SUEDWESTSPORN_DOBROWOLSKI_1966",
+   "name": "Südwestsporn zum Südgrat (Dobrowolski 1966)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1966,
+   "erstbegeher": "L. Dobrowolski und Mannschaft (Burewestnik)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 6,
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": 4,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager Moskwin-Wiese",
+     "lat": 39.02,
+     "lon": 71.97,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5075 an der Moräne",
+     "lat": 39.02944,
+     "lon": 71.99611,
+     "z": 5075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dobrowolski: Sporn Fuß",
+     "lat": 39.03944,
+     "lon": 71.99722,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dobrowolski: Sporn oben",
+     "lat": 39.04556,
+     "lon": 72.00444,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat 6600",
+     "lat": 39.04972,
+     "lon": 72.01139,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.05586,
+     "lon": 72.01174,
+     "z": 7105,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4200,
+     "bis_z": 5075,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763762"
+    },
+    {
+     "name": "Unterer Gletscher",
+     "von_z": 5075,
+     "bis_z": 5500,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763762"
+    },
+    {
+     "name": "Sporn",
+     "von_z": 5500,
+     "bis_z": 6200,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763762"
+    },
+    {
+     "name": "Oberer Sporn",
+     "von_z": 6200,
+     "bis_z": 6600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763762"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 6600,
+     "bis_z": 7105,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763762"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64763762",
+    "https://publications.americanalpineclub.org/articles/13201214769.pdf",
+    "https://summitx.info/en/articles/64763828"
+   ],
+   "offen": "14. bis 18. August 1966, Burewestnik (Bauman-Hochschule) unter L. Dobrowolski, 5B. Stellen bis 85 bis 90 Grad. Lage am Sporn und Werte geschätzt.",
+   "gesucht": [
+    "пик Корженевской 7105 все маршруты на вершину список категорий Угаров Романов Добровольский Буданов Маркелов",
+    "пик Корженевской 2022 левый бастион ЮЗ гребня Black Ice Поляков первопрохождение 5Б mountain.ru",
+    "Seite geöffnet https://summitx.info/en/articles/64763762",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201214769.pdf",
+    "Seite geöffnet https://summitx.info/en/articles/64763828"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PEAK_OZODI_OSTGRAT_BOSCHUKOW_1966",
+   "name": "Ostgrat oder Südrippe (Boschukow und Kusmin 1966)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1966,
+   "erstbegeher": "W. Boschukow, K. Kusmin und Mannschaft (Burewestnik)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 5,
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": 3,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager Moskwin-Wiese",
+     "lat": 39.02,
+     "lon": 71.97,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat: Lager 4900",
+     "lat": 39.02139,
+     "lon": 72.02667,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat: Lager 6100",
+     "lat": 39.04389,
+     "lon": 72.02444,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat: Lager 6350",
+     "lat": 39.04722,
+     "lon": 72.02556,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grathöcker 6550",
+     "lat": 39.04778,
+     "lon": 72.02111,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel 7000",
+     "lat": 39.0525,
+     "lon": 72.01667,
+     "z": 6950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.05586,
+     "lon": 72.01174,
+     "z": 7105,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4200,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763708"
+    },
+    {
+     "name": "Aufstieg zum Grat",
+     "von_z": 4900,
+     "bis_z": 6050,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763708"
+    },
+    {
+     "name": "Gendarmen",
+     "von_z": 6050,
+     "bis_z": 6200,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763708"
+    },
+    {
+     "name": "Grat mit Wechten",
+     "von_z": 6200,
+     "bis_z": 6550,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763708"
+    },
+    {
+     "name": "Zum Vorgipfel",
+     "von_z": 6550,
+     "bis_z": 6950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763708"
+    },
+    {
+     "name": "Letztes Stück",
+     "von_z": 6950,
+     "bis_z": 7105,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763708"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64763708",
+    "https://summitx.info/en/articles/64763694",
+    "https://publications.americanalpineclub.org/articles/13201214769.pdf"
+   ],
+   "offen": "Beginn 6. August 1966, am zehnten Tag standen Boschukow und Kusmin oben. AAJ führt 1966 eine Südrippe Boschukows mit 5B, ich halte das für dieselbe Linie. Lagerhöhen aus dem Bericht, Lage und Werte geschätzt.",
+   "gesucht": [
+    "Божуков 1966 пик Корженевской южное ребро 5Б первопрохождение",
+    "Seite geöffnet https://summitx.info/en/articles/64763708",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201214769.pdf",
+    "Seite geöffnet https://summitx.info/en/articles/64763694",
+    "wiki.risk.ru Пик Корженевской маршруты Романова 1961 южный контрфорс Угарова 1953 Сивцева 1968 восточный гребень"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PEAK_OZODI_WESTWAND_NORD_CHAZKEWITSCH_1974",
+   "name": "Nördlicher Teil der Westwand (Chazkewitsch 1974)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1974,
+   "erstbegeher": "I. Chazkewitsch und Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": 5,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager Moskwin-Wiese",
+     "lat": 39.02,
+     "lon": 71.97,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westkessel über dem Eisbruch",
+     "lat": 39.0375,
+     "lon": 71.97861,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chazkewitsch: Wandfuß",
+     "lat": 39.05917,
+     "lon": 71.99694,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chazkewitsch: Wandmitte",
+     "lat": 39.06,
+     "lon": 72.00167,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chazkewitsch: Wandende 6700",
+     "lat": 39.06167,
+     "lon": 72.00694,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.05586,
+     "lon": 72.01174,
+     "z": 7105,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4200,
+     "bis_z": 4700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763828"
+    },
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 4700,
+     "bis_z": 5700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763828"
+    },
+    {
+     "name": "Wand unten",
+     "von_z": 5700,
+     "bis_z": 6200,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763828"
+    },
+    {
+     "name": "Wand oben",
+     "von_z": 6200,
+     "bis_z": 6700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763828"
+    },
+    {
+     "name": "Grat",
+     "von_z": 6700,
+     "bis_z": 7105,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763828"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64763828",
+    "https://summitx.info/en/articles/64763854"
+   ],
+   "offen": "Sieben Bergsteiger unter I. Chazkewitsch, ab 23. Juli 1974, linker Teil der Westwand zum Nordwestgrat. Schwerste Stelle 100 m fast senkrecht. Eine Gesamtstufe nennt der Bericht nicht, je Abschnitt 4A bis 6. Lage geschätzt.",
+   "gesucht": [
+    "Хацкевич 1974 пик Корженевской северная часть западной стены команда ЦС ФиС",
+    "пик Корженевской западная стена 6А первопрохождение 1974 1980 Путинцев Башмаков Мехнат контрфорс",
+    "Seite geöffnet https://summitx.info/en/articles/64763828",
+    "Seite geöffnet https://summitx.info/en/articles/64763854",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12677325/materials"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PEAK_OZODI_WESTPFEILER_PUTINZEW_1980",
+   "name": "Zentraler Pfeiler der Westwand (Putinzew 1980)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1980,
+   "erstbegeher": "A. Putinzew und Mannschaft (Mechnat)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A",
+   "grad_uiaa": 7,
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": 5,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager Moskwin-Wiese",
+     "lat": 39.02,
+     "lon": 71.97,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westkessel über dem Eisbruch",
+     "lat": 39.0375,
+     "lon": 71.97861,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Putinzew: Pfeilerfuß",
+     "lat": 39.05444,
+     "lon": 71.995,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Putinzew: Pfeilermitte",
+     "lat": 39.05528,
+     "lon": 72.0025,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Putinzew: Pfeilerkopf",
+     "lat": 39.05583,
+     "lon": 72.00667,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.05586,
+     "lon": 72.01174,
+     "z": 7105,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4200,
+     "bis_z": 4700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763871"
+    },
+    {
+     "name": "Zum Pfeiler",
+     "von_z": 4700,
+     "bis_z": 5500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763871"
+    },
+    {
+     "name": "Verschneidung und Kamin",
+     "von_z": 5500,
+     "bis_z": 6100,
+     "baustein": "Kamin",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763871"
+    },
+    {
+     "name": "Wandgürtel",
+     "von_z": 6100,
+     "bis_z": 6700,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763871"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 6700,
+     "bis_z": 7105,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763871"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64763871",
+    "https://summitx.info/en/articles/64763854",
+    "https://publications.americanalpineclub.org/articles/12198229502/Asia-USSR-Soviet-Climbing-in-the-Pamir-Mountains-and-the-Tien-Shan-1980"
+   ],
+   "offen": "Sechs Taschkenter (Mechnat) unter A. Putinzew, Ende Juli bis Anfang August 1980, 6A, rund 450 m im sechsten Grad. 1993 wiederholt. Neigungen aus dem Bericht, Lage geschätzt.",
+   "gesucht": [
+    "пик Корженевской западная стена 6А первопрохождение 1974 1980 Путинцев Башмаков Мехнат контрфорс",
+    "Seite geöffnet https://summitx.info/en/articles/64763871",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198229502/Asia-USSR-Soviet-Climbing-in-the-Pamir-Mountains-and-the-Tien-Shan-1980",
+    "Seite geöffnet https://summitx.info/en/articles/64763854",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12677325/materials"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PEAK_OZODI_WESTWAND_MITTE_TROSCHTSCHINENKO_1980",
+   "name": "Mitte der Westwand (Troschtschinenko 1980)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1980,
+   "erstbegeher": "L. Troschtschinenko, M. Baschmakow, L. Saposchkow, I. Tulajew",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A",
+   "grad_uiaa": 7,
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": 5,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager Moskwin-Wiese",
+     "lat": 39.02,
+     "lon": 71.97,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westkessel über dem Eisbruch",
+     "lat": 39.0375,
+     "lon": 71.97861,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Troschtschinenko: Lager 5500 auf der Felsinsel",
+     "lat": 39.05278,
+     "lon": 71.99444,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Troschtschinenko: Lager 6100",
+     "lat": 39.05278,
+     "lon": 72.0025,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Troschtschinenko: Lager 6650",
+     "lat": 39.05389,
+     "lon": 72.00722,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.05586,
+     "lon": 72.01174,
+     "z": 7105,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4200,
+     "bis_z": 4700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763843"
+    },
+    {
+     "name": "Zur Felsinsel",
+     "von_z": 4700,
+     "bis_z": 5500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763843"
+    },
+    {
+     "name": "Untere Wand mit Dächern",
+     "von_z": 5500,
+     "bis_z": 6100,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763843"
+    },
+    {
+     "name": "Zentrale Wand",
+     "von_z": 6100,
+     "bis_z": 6650,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763843"
+    },
+    {
+     "name": "Couloir und Gipfelgrat",
+     "von_z": 6650,
+     "bis_z": 7105,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763843"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64763843",
+    "https://summitx.info/en/articles/64763854",
+    "https://publications.americanalpineclub.org/articles/12198229502/Asia-USSR-Soviet-Climbing-in-the-Pamir-Mountains-and-the-Tien-Shan-1980"
+   ],
+   "offen": "Vier Leningrader unter L. Troschtschinenko mit M. Baschmakow, 30. Juli bis 7. August 1980, Gipfel am 6. August, sechste Kategorie, 1200 m Wand. Lage geschätzt.",
+   "gesucht": [
+    "пик Корженевской западная стена 6А первопрохождение 1974 1980 Путинцев Башмаков Мехнат контрфорс",
+    "Seite geöffnet https://summitx.info/en/articles/64763843",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198229502/Asia-USSR-Soviet-Climbing-in-the-Pamir-Mountains-and-the-Tien-Shan-1980",
+    "Seite geöffnet https://summitx.info/en/articles/64763854",
+    "wiki.risk.ru Пик Корженевской маршруты Романова 1961 южный контрфорс Угарова 1953 Сивцева 1968 восточный гребень"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PEAK_OZODI_SUEDWESTGRAT_MARKELOW_1984",
+   "name": "Südwestgrat (Markelow 1984)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "erstbegeher": "W. Markelow und Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 6,
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": 3,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager Moskwin-Wiese",
+     "lat": 39.02,
+     "lon": 71.97,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Markelow: Gratfuß",
+     "lat": 39.02889,
+     "lon": 71.97944,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kontrollsteinmann 5100",
+     "lat": 39.03361,
+     "lon": 71.98972,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Markelow: Felsturm",
+     "lat": 39.03806,
+     "lon": 71.99806,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat-Sattel 6100",
+     "lat": 39.04222,
+     "lon": 72.00889,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 6400",
+     "lat": 39.04778,
+     "lon": 72.01222,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.05586,
+     "lon": 72.01174,
+     "z": 7105,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt zum Gratfuß",
+     "von_z": 4200,
+     "bis_z": 4500,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763722"
+    },
+    {
+     "name": "Couloir",
+     "von_z": 4500,
+     "bis_z": 5100,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763722"
+    },
+    {
+     "name": "Granitgrat",
+     "von_z": 5100,
+     "bis_z": 5600,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763722"
+    },
+    {
+     "name": "Felsturm und Kamin",
+     "von_z": 5600,
+     "bis_z": 6100,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763722"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 6100,
+     "bis_z": 6400,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763722"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 6400,
+     "bis_z": 7105,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763722"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64763722",
+    "https://summitx.info/en/articles/64763718"
+   ],
+   "offen": "17. bis 19. Juli 1984 durch eine Mannschaft des Lagers Pamir unter W. Markelow, 5B. 2009 von Sumy wiederholt. Lage und Werte geschätzt.",
+   "gesucht": [
+    "Маркелов 1984 пик Корженевской по юго-западному гребню 5Б маршрут Маркелова описание",
+    "Seite geöffnet https://summitx.info/en/articles/64763722",
+    "пик Корженевской 7105 все маршруты на вершину список категорий Угаров Романов Добровольский Буданов Маркелов",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12677325/materials",
+    "Seite geöffnet https://static.turclubmai.ru/papers/2216/43.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PEAK_OZODI_WESTWAND_DREIECK_PETROW_1988",
+   "name": "Dreieck der Westwand (Petrow 1988)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1988,
+   "erstbegeher": "N. Petrow und Mannschaft (Moskau)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 7,
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": 5,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager Moskwin-Wiese",
+     "lat": 39.02,
+     "lon": 71.97,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Petrow: Biwak am Wandfuß 5400",
+     "lat": 39.04778,
+     "lon": 71.99222,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Petrow: Grotte 5800",
+     "lat": 39.04889,
+     "lon": 72.00056,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Petrow: Wandbiwak 6260",
+     "lat": 39.05083,
+     "lon": 72.00417,
+     "z": 6260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat-Mulde 6400",
+     "lat": 39.04861,
+     "lon": 72.01167,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.05586,
+     "lon": 72.01174,
+     "z": 7105,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4200,
+     "bis_z": 5400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763750"
+    },
+    {
+     "name": "Unteres Dreieck",
+     "von_z": 5400,
+     "bis_z": 5800,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 73,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763750"
+    },
+    {
+     "name": "Mittlere Wand",
+     "von_z": 5800,
+     "bis_z": 6260,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763750"
+    },
+    {
+     "name": "Obere Wand und Querband",
+     "von_z": 6260,
+     "bis_z": 6450,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763750"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 6450,
+     "bis_z": 7105,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763750"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64763750",
+    "https://summitx.info/en/articles/64763773"
+   ],
+   "offen": "Sechs Moskauer unter N. Petrow, 18. bis 23. Juli 1988, Gipfel am 22. Juli, vorgeschlagen 5B, Stellen im sechsten Grad bis 120 Grad laut Bericht unklar angegeben. Abstieg über die Zetlin-Route. Lage geschätzt.",
+   "gesucht": [
+    "Петров 1988 пик Корженевской треугольник западной стены первопрохождение МГС",
+    "Seite geöffnet https://summitx.info/en/articles/64763750",
+    "пик Корженевской 7105 все маршруты на вершину список категорий Угаров Романов Добровольский Буданов Маркелов",
+    "Seite geöffnet https://summitx.info/en/articles/64763773",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12677325/materials"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PEAK_OZODI_WESTWAND_SUEDGRAT_TSCHOTSCHIA_1988",
+   "name": "Linker Rand der Westwand des Südgrats (Tschotschia 1988)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1988,
+   "erstbegeher": "P. Tschotschia und Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A",
+   "grad_uiaa": 7,
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": 4,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager Moskwin-Wiese",
+     "lat": 39.02,
+     "lon": 71.97,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5300",
+     "lat": 39.03389,
+     "lon": 72.00333,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tschotschia: Biwak 5600",
+     "lat": 39.04306,
+     "lon": 71.99889,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tschotschia: Wandbeginn 6150",
+     "lat": 39.04611,
+     "lon": 72.00444,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat 6600",
+     "lat": 39.04972,
+     "lon": 72.01139,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.05586,
+     "lon": 72.01174,
+     "z": 7105,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Normalweg bis 5300",
+     "von_z": 4200,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763773"
+    },
+    {
+     "name": "Pfeiler zum Biwak",
+     "von_z": 5300,
+     "bis_z": 5600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763773"
+    },
+    {
+     "name": "Grat und Eis",
+     "von_z": 5600,
+     "bis_z": 6150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763773"
+    },
+    {
+     "name": "Steile Wandmitte",
+     "von_z": 6150,
+     "bis_z": 6600,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763773"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 6600,
+     "bis_z": 7105,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763773"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64763773",
+    "https://summitx.info/en/objects/peaks/12677325/materials"
+   ],
+   "offen": "27. bis 30. Juli 1988, Mannschaft des Lagers Pamir unter P. Tschotschia, Gipfel am 29. Juli, 1800 m Höhe, vorgeschlagen 5B bis 6A. Lage geschätzt.",
+   "gesucht": [
+    "Чочиа 1988 пик Корженевской левый край западной стены южного гребня 6А",
+    "Seite geöffnet https://summitx.info/en/articles/64763773",
+    "пик Корженевской 7105 все маршруты на вершину список категорий Угаров Романов Добровольский Буданов Маркелов",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12677325/materials",
+    "пик Корженевской 2022 левый бастион ЮЗ гребня Black Ice Поляков первопрохождение 5Б mountain.ru"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PEAK_OZODI_SUEDOSTWAND_DANGADSE_1973",
+   "name": "Südostwand (Dangadse 1973)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1973,
+   "erstbegeher": "D. Dangadse und Mannschaft (Georgischer Alpenklub)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": 5,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager Moskwin-Wiese",
+     "lat": 39.02,
+     "lon": 71.97,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dangadse: Wandfuß",
+     "lat": 39.0325,
+     "lon": 72.03528,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dangadse: Wandmitte",
+     "lat": 39.04333,
+     "lon": 72.02667,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dangadse: Dreieck 6435",
+     "lat": 39.0475,
+     "lon": 72.02306,
+     "z": 6435,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel 7000",
+     "lat": 39.0525,
+     "lon": 72.01667,
+     "z": 6950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.05586,
+     "lon": 72.01174,
+     "z": 7105,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4200,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763807"
+    },
+    {
+     "name": "Wand unten",
+     "von_z": 5400,
+     "bis_z": 5900,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763807"
+    },
+    {
+     "name": "Wand oben",
+     "von_z": 5900,
+     "bis_z": 6435,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763807"
+    },
+    {
+     "name": "Grat zum Vorgipfel",
+     "von_z": 6435,
+     "bis_z": 6950,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763807"
+    },
+    {
+     "name": "Letztes Stück",
+     "von_z": 6950,
+     "bis_z": 7105,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763807"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64763807",
+    "https://summitx.info/en/objects/peaks/12677325/materials"
+   ],
+   "offen": "Neun Georgier unter D. Dangadse, 7. bis 13. August 1973, Gipfel am 13. August, rund 1600 m Wand, Felsstellen bis 85 bis 90 Grad, 126 Felshaken. Eine Stufe nennt der gelesene Teil nicht. Lage geschätzt.",
+   "gesucht": [
+    "Дангадзе 1973 грузинский альпклуб пик Корженевской юго-восточная стена маршрут",
+    "Seite geöffnet https://summitx.info/en/articles/64763807",
+    "Буданов 1966 пик Корженевской траверс Четырех с пика Ахмади Дониша юго-восточный склон 5Б Спартак Ленинград",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12677325/materials",
+    "пик Корженевской 7105 все маршруты на вершину список категорий Угаров Романов Добровольский Буданов Маркелов"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PEAK_OZODI_OSTWAND_SWIRIDENKO_1976",
+   "name": "Ostwand vom Muschketow (Swiridenko 1976)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": "W. Swiridenko, J. Kondakow, A. Wlassenko, W. Nelupow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": 4,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager am Muschketow-Gletscher",
+     "lat": 39.10639,
+     "lon": 72.03278,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4500 auf dem oberen Plateau",
+     "lat": 39.08194,
+     "lon": 72.04194,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5000 im Eisbruch",
+     "lat": 39.06861,
+     "lon": 72.03556,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dreieck 5500",
+     "lat": 39.06306,
+     "lon": 72.02667,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostwand oben 6400",
+     "lat": 39.05806,
+     "lon": 72.01917,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.05586,
+     "lon": 72.01174,
+     "z": 7105,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 3700,
+     "bis_z": 4500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763694"
+    },
+    {
+     "name": "Eisbruch",
+     "von_z": 4500,
+     "bis_z": 5500,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763694"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 5500,
+     "bis_z": 6400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763694"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 6400,
+     "bis_z": 7105,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763694"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64763694",
+    "https://summitx.info/en/objects/peaks/12677325/materials"
+   ],
+   "offen": "Vier Odessiten unter W. Swiridenko, ab 29. Juli 1976, Gipfel am 7. August, 2600 m Höhe, Abstieg über den Nordostgrat. Vorgeschlagen höchste Kategorie. 1974 hatten Usbeken die Wand wegen Steinschlag aufgegeben. Lage geschätzt.",
+   "gesucht": [
+    "Свириденко 1976 одесситы пик Корженевской восточная стена с ледника Мушкетова",
+    "Seite geöffnet https://summitx.info/en/articles/64763694",
+    "Сивцев 1968 пик Корженевской по СВ гребню 5Б ледник Мушкетова донецкие альпинисты первопрохождение",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12677325/materials",
+    "wiki.risk.ru Пик Корженевской маршруты Романова 1961 южный контрфорс Угарова 1953 Сивцева 1968 восточный гребень"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PEAK_OZODI_SUEDOSTHANG_SELIWANOW_1988",
+   "name": "Südosthang (Seliwanow 1988)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1988,
+   "erstbegeher": "M. Seliwanow und Mannschaft (Perm)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 5,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": 3,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager Moskwin-Wiese",
+     "lat": 39.02,
+     "lon": 71.97,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Seliwanow: Hangfuß",
+     "lat": 39.02889,
+     "lon": 72.02611,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Seliwanow: Biwak 5800",
+     "lat": 39.04194,
+     "lon": 72.02639,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grathöcker 6550",
+     "lat": 39.04778,
+     "lon": 72.02111,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel 7000",
+     "lat": 39.0525,
+     "lon": 72.01667,
+     "z": 6950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.05586,
+     "lon": 72.01174,
+     "z": 7105,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4200,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763803"
+    },
+    {
+     "name": "Verschneite Felsen",
+     "von_z": 5200,
+     "bis_z": 5800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763803"
+    },
+    {
+     "name": "Felsgürtel",
+     "von_z": 5800,
+     "bis_z": 6550,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763803"
+    },
+    {
+     "name": "Grat",
+     "von_z": 6550,
+     "bis_z": 6950,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763803"
+    },
+    {
+     "name": "Letztes Stück",
+     "von_z": 6950,
+     "bis_z": 7105,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763803"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64763803",
+    "https://summitx.info/en/objects/peaks/12677325/materials"
+   ],
+   "offen": "Sechs Permer unter M. Seliwanow, 5. bis 8. August 1988, 2925 m Höhe, 5B, ein Biwak auf 5800 m. Lage und Werte geschätzt.",
+   "gesucht": [
+    "Korzhenevskaya north-eastern slope 1988 Selivanov category 5B route report",
+    "Seite geöffnet https://summitx.info/en/articles/64763803",
+    "Буданов 1966 пик Корженевской траверс Четырех с пика Ахмади Дониша юго-восточный склон 5Б Спартак Ленинград",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12677325/materials",
+    "пик Корженевской 7105 все маршруты на вершину список категорий Угаров Романов Добровольский Буданов Маркелов"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PEAK_OZODI_SUEDWESTBASTION_BLACK_ICE_2022",
+   "name": "Linke Bastion des Südwestgrats (Black Ice 2022)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2022,
+   "erstbegeher": "Mannschaft Black Ice",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": 3,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager Moskwin-Wiese",
+     "lat": 39.02,
+     "lon": 71.97,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Black Ice: Bastion Fuß",
+     "lat": 39.03083,
+     "lon": 71.98583,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Black Ice: Kopf der Bastion",
+     "lat": 39.03639,
+     "lon": 71.995,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat-Sattel 6100",
+     "lat": 39.04222,
+     "lon": 72.00889,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 6400",
+     "lat": 39.04778,
+     "lon": 72.01222,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.05586,
+     "lon": 72.01174,
+     "z": 7105,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4200,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64764701"
+    },
+    {
+     "name": "Bastion",
+     "von_z": 4800,
+     "bis_z": 5500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64764701"
+    },
+    {
+     "name": "Eisflanken",
+     "von_z": 5500,
+     "bis_z": 6100,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64764701"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 6100,
+     "bis_z": 6400,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64764701"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6400,
+     "bis_z": 7105,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64764701"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64764701",
+    "https://summitx.info/en/objects/peaks/12677325/materials"
+   ],
+   "offen": "Mannschaft Black Ice, 23. bis 28. Juli 2022, Gipfel am 27. Juli, 5B. Verlauf und Zwischenhöhen geschätzt.",
+   "gesucht": [
+    "пик Корженевской 2022 левый бастион ЮЗ гребня Black Ice Поляков первопрохождение 5Б mountain.ru",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12677325/materials",
+    "Peak Korzhenevskaya routes history 1953 Ugarov north ridge Tsetlin southwest face Romanov south spur",
+    "Seite geöffnet https://summitx.info/en/articles/64763828",
+    "Seite geöffnet https://static.turclubmai.ru/papers/2216/43.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PEAK_OZODI_SUEDWAND_OLCHA_2018",
+   "name": "Südwand (Olcha, Winter 2018)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2018,
+   "erstbegeher": "S. Seliwerstow, R. Abildajew, A. Ussatych, S. Dwornitschenko",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager Moskwin-Wiese",
+     "lat": 39.02,
+     "lon": 71.97,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Olcha: Lager 5030",
+     "lat": 39.03056,
+     "lon": 72.00778,
+     "z": 5030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Olcha: Lager 5400",
+     "lat": 39.03472,
+     "lon": 72.01111,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Olcha: oberstes Lager 6450",
+     "lat": 39.04694,
+     "lon": 72.01611,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.05586,
+     "lon": 72.01174,
+     "z": 7105,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4200,
+     "bis_z": 5030,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214769.pdf"
+    },
+    {
+     "name": "Eisbrüche",
+     "von_z": 5030,
+     "bis_z": 5400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214769.pdf"
+    },
+    {
+     "name": "Südwand",
+     "von_z": 5400,
+     "bis_z": 6450,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214769.pdf"
+    },
+    {
+     "name": "Hängegletscher und Gipfel",
+     "von_z": 6450,
+     "bis_z": 7105,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214769.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214769.pdf",
+    "https://publications.americanalpineclub.org/articles/13201214769/Pik-Korzhenevskaya-South-Face-Olcha"
+   ],
+   "offen": "R. Abildajew, A. Ussatych, S. Dwornitschenko und S. Seliwerstow, Aufbruch 17. Januar 2018, Gipfel am 22. Januar. Verlauf in der Wand und Werte geschätzt, ein Grad ist nicht belegt.",
+   "gesucht": [
+    "Peak Korzhenevskaya routes history 1953 Ugarov north ridge Tsetlin southwest face Romanov south spur",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201214769.pdf",
+    "пик Корженевской 2022 левый бастион ЮЗ гребня Black Ice Поляков первопрохождение 5Б mountain.ru",
+    "Буданов 1966 пик Корженевской траверс Четырех с пика Ахмади Дониша юго-восточный склон 5Б Спартак Ленинград",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12677325/materials"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PEAK_OZODI_VERSUCH_1937",
+   "name": "Versuch am Nordwestgrat (1937)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1937,
+   "erstbegeher": "D. Guschtschin; laut anderer Quelle A. Gettje",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fortambek-Gletscher unter dem Nordwestgrat",
+     "lat": 39.05972,
+     "lon": 71.94028,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordwestgrats",
+     "lat": 39.06472,
+     "lon": 71.95861,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "NW-Grat 5900",
+     "lat": 39.06472,
+     "lon": 71.97556,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "NW-Grat Schulter 6400",
+     "lat": 39.06944,
+     "lon": 71.99,
+     "z": 6380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "NW-Grat Vorgipfel 6800",
+     "lat": 39.06,
+     "lon": 72.01,
+     "z": 6820,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4100,
+     "bis_z": 4900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Pik_Korsenevskaja.html"
+    },
+    {
+     "name": "Gratfuß",
+     "von_z": 4900,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Pik_Korsenevskaja.html"
+    },
+    {
+     "name": "Firngrat",
+     "von_z": 5900,
+     "bis_z": 6380,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Pik_Korsenevskaja.html"
+    },
+    {
+     "name": "Bis zum Vorgipfel",
+     "von_z": 6380,
+     "bis_z": 6820,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Pik_Korsenevskaja.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Pik_Korsenevskaja.html",
+    "https://summitx.info/en/articles/64763762"
+   ],
+   "offen": "1937 kam eine Gruppe unter D. Guschtschin bis zum niedrigeren Gipfel (6910 m), ein Bericht von 1966 nennt für den Versuch am Nordwestgrat A. Gettje. Verlauf geschätzt.",
+   "gesucht": [
+    "пик Корженевской 1953 Угаров первовосхождение северо-западный гребень лагеря высоты ледник Фортамбек описание",
+    "Seite geöffnet https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Pik_Korsenevskaja.html",
+    "Seite geöffnet https://summitx.info/en/articles/64763762"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PEAK_OZODI_TRAVERSE_TSCHETYRECH_BUDANOW_1966",
+   "name": "Überschreitung vom Pik Tschetyrech (Budanow 1966)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1966,
+   "erstbegeher": "P. Budanow und Mannschaft (Spartak)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager im Aju-Dschilga-Tal",
+     "lat": 39.02056,
+     "lon": 72.09028,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Tschetyrech",
+     "lat": 39.02306,
+     "lon": 72.05889,
+     "z": 6220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte vor dem Korschenewskaja-Kamm",
+     "lat": 39.03333,
+     "lon": 72.04667,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grathöcker 6550",
+     "lat": 39.04778,
+     "lon": 72.02111,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel 7000",
+     "lat": 39.0525,
+     "lon": 72.01667,
+     "z": 6950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.05586,
+     "lon": 72.01174,
+     "z": 7105,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Pik Tschetyrech",
+     "von_z": 4400,
+     "bis_z": 6220,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763814"
+    },
+    {
+     "name": "Abstieg in die Scharte",
+     "von_z": 6220,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763814"
+    },
+    {
+     "name": "Grat",
+     "von_z": 5900,
+     "bis_z": 6550,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763814"
+    },
+    {
+     "name": "Zum Vorgipfel",
+     "von_z": 6550,
+     "bis_z": 6950,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763814"
+    },
+    {
+     "name": "Letztes Stück",
+     "von_z": 6950,
+     "bis_z": 7105,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763814"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/articles/64763814",
+    "https://summitx.info/en/articles/64764624"
+   ],
+   "offen": "Erste Überschreitung des Kamms, Abstieg zum Fortambek. Nach dem Pik Tschetyrech geht es runter. Verlauf, Zwischenhöhen und Werte geschätzt.",
+   "gesucht": [
+    "пик Корженевской 7105 все маршруты на вершину список категорий Угаров Романов Добровольский Буданов Маркелов",
+    "пик Корженевской западная стена 6А первопрохождение 1974 1980 Путинцев Башмаков Мехнат контрфорс",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12677325/materials"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PEAK_OZODI_TRAVERSE_PIK_6200_SAIDLER_1969",
+   "name": "Vom Pik 6200 über den Nordwestkamm (Saidler 1969)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1969,
+   "erstbegeher": "A. Saidler und Mannschaft (Dnipropetrowsk)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 5,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Muschketow-Gletscher",
+     "lat": 39.10639,
+     "lon": 72.03278,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat des Pik 6200",
+     "lat": 39.08194,
+     "lon": 71.99278,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik 6200",
+     "lat": 39.07083,
+     "lon": 71.99611,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "NW-Grat Turm 6700",
+     "lat": 39.06556,
+     "lon": 72.00306,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "NW-Grat Vorgipfel 6800",
+     "lat": 39.06,
+     "lon": 72.01,
+     "z": 6820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.05586,
+     "lon": 72.01174,
+     "z": 7105,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 3700,
+     "bis_z": 5300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763814"
+    },
+    {
+     "name": "Nordgrat",
+     "von_z": 5300,
+     "bis_z": 6150,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763814"
+    },
+    {
+     "name": "Kamm",
+     "von_z": 6150,
+     "bis_z": 6700,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763814"
+    },
+    {
+     "name": "Vorgipfel",
+     "von_z": 6700,
+     "bis_z": 6820,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763814"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6820,
+     "bis_z": 7105,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763814"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/articles/64763814",
+    "https://summitx.info/en/objects/peaks/12677325/materials"
+   ],
+   "offen": "Erste Überschreitung von Nordwest nach Südost, Gipfel am 4. August 1969, gesamt 5B. Verlauf, Zwischenhöhen und Werte geschätzt.",
+   "gesucht": [
+    "пик Корженевской 7105 все маршруты на вершину список категорий Угаров Романов Добровольский Буданов Маркелов",
+    "пик Корженевской западная стена 6А первопрохождение 1974 1980 Путинцев Башмаков Мехнат контрфорс",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12677325/materials"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PEAK_OZODI_OSTGRAT_BABUSCHKINA_1969",
+   "name": "Über den Pik Babuschkina und den Ostgrat (1969)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1969,
+   "erstbegeher": "Gruppen aus Dnipropetrowsk und Leningrad",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Muschketow-Gletscher",
+     "lat": 39.10639,
+     "lon": 72.03278,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Babuschkina (Lage unsicher)",
+     "lat": 39.05611,
+     "lon": 72.04667,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat Ansatz",
+     "lat": 39.05083,
+     "lon": 72.02639,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grathöcker 6550",
+     "lat": 39.04778,
+     "lon": 72.02111,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel 7000",
+     "lat": 39.0525,
+     "lon": 72.01667,
+     "z": 6950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.05586,
+     "lon": 72.01174,
+     "z": 7105,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 3700,
+     "bis_z": 5600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763694"
+    },
+    {
+     "name": "Zum Ostgrat",
+     "von_z": 5600,
+     "bis_z": 6300,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763694"
+    },
+    {
+     "name": "Grat",
+     "von_z": 6300,
+     "bis_z": 6550,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763694"
+    },
+    {
+     "name": "Zum Vorgipfel",
+     "von_z": 6550,
+     "bis_z": 6950,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763694"
+    },
+    {
+     "name": "Letztes Stück",
+     "von_z": 6950,
+     "bis_z": 7105,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763694"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/articles/64763694",
+    "https://summitx.info/en/objects/peaks/12677325/materials"
+   ],
+   "offen": "Vom Muschketow-Gletscher. Verlauf, Zwischenhöhen und Werte geschätzt.",
+   "gesucht": [
+    "пик Корженевской 7105 все маршруты на вершину список категорий Угаров Романов Добровольский Буданов Маркелов",
+    "пик Корженевской западная стена 6А первопрохождение 1974 1980 Путинцев Башмаков Мехнат контрфорс",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12677325/materials"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PEAK_OZODI_OSTOSTWAND_POPENKO_1976",
+   "name": "Ost-Ost-Wand vom Moskwin (Popenko 1976)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1976,
+   "erstbegeher": "J. Popenko, W. Afanasjew und Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": 4,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager Moskwin-Wiese",
+     "lat": 39.02,
+     "lon": 71.97,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Popenko: Wandfuß",
+     "lat": 39.0375,
+     "lon": 72.03861,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Popenko: Wandmitte",
+     "lat": 39.04778,
+     "lon": 72.02917,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Popenko: Ausstieg",
+     "lat": 39.05194,
+     "lon": 72.02167,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel 7000",
+     "lat": 39.0525,
+     "lon": 72.01667,
+     "z": 6950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.05586,
+     "lon": 72.01174,
+     "z": 7105,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4200,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763812"
+    },
+    {
+     "name": "Wand unten",
+     "von_z": 5400,
+     "bis_z": 6100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763812"
+    },
+    {
+     "name": "Wand oben",
+     "von_z": 6100,
+     "bis_z": 6600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763812"
+    },
+    {
+     "name": "Grat zum Vorgipfel",
+     "von_z": 6600,
+     "bis_z": 6950,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763812"
+    },
+    {
+     "name": "Letztes Stück",
+     "von_z": 6950,
+     "bis_z": 7105,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763812"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/articles/64763812",
+    "https://summitx.info/en/objects/peaks/12677325/materials"
+   ],
+   "offen": "3. bis 10. August 1976, 1900 m Höhe, fünf Biwaks. Verlauf, Zwischenhöhen und Werte geschätzt.",
+   "gesucht": [
+    "пик Корженевской 7105 все маршруты на вершину список категорий Угаров Романов Добровольский Буданов Маркелов",
+    "пик Корженевской западная стена 6А первопрохождение 1974 1980 Путинцев Башмаков Мехнат контрфорс",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12677325/materials"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PEAK_OZODI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südgrat über die Südwestflanke (Zetlin, Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "erstbegeher": "W. Zetlin und Mannschaft (Burewestnik)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A",
+   "grad_uiaa": 4,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager Moskwin-Wiese",
+     "lat": 39.02,
+     "lon": 71.97,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5100 auf der Moräne",
+     "lat": 39.03,
+     "lon": 71.99889,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5300",
+     "lat": 39.03389,
+     "lon": 72.00333,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5900 bei den Felsen",
+     "lat": 39.04,
+     "lon": 72.00333,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat-Sattel 6100",
+     "lat": 39.04222,
+     "lon": 72.00889,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 6400",
+     "lat": 39.04778,
+     "lon": 72.01222,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.05586,
+     "lon": 72.01174,
+     "z": 7105,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Schutt",
+     "von_z": 4200,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://static.turclubmai.ru/papers/2216/43.pdf"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 5100,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://static.turclubmai.ru/papers/2216/43.pdf"
+    },
+    {
+     "name": "Gletscher und Hang",
+     "von_z": 5300,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://static.turclubmai.ru/papers/2216/43.pdf"
+    },
+    {
+     "name": "Steilhang zum Sattel",
+     "von_z": 5900,
+     "bis_z": 6100,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763672"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 6100,
+     "bis_z": 6400,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763672"
+    },
+    {
+     "name": "Oberer Grat und Schneekuppe",
+     "von_z": 6400,
+     "bis_z": 7105,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763672"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64763672",
+    "https://static.turclubmai.ru/papers/2216/43.pdf",
+    "https://publications.americanalpineclub.org/articles/13201214769.pdf",
+    "https://www.summitpost.org/pik-korzhenevskaya/150298"
+   ],
+   "offen": "Die Zetlin-Route ist der heutige Normalweg. Gleiche Linie wie die Route, auf die gleich_wie zeigt. Erstbegehung 7. bis 11. August 1966 durch Burewestnik unter W. Zetlin, Gipfel am 10. August, 5A. Die Spieldatenbank nennt hier 1953 und das Firnplateau: 1953 war die Erstbesteigung über den Nordwestgrat, die eigene Route dafür steht unten. Das Firnplateau liegt am Nachbarberg. Lage der Lager und Werte geschätzt.",
+   "gesucht": [
+    "Peak Korzhenevskaya routes history 1953 Ugarov north ridge Tsetlin southwest face Romanov south spur",
+    "Seite geöffnet https://summitx.info/en/articles/64763672",
+    "Seite geöffnet https://static.turclubmai.ru/papers/2216/43.pdf",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201214769.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_PEAK_OZODI_NORMAL_ROUTE_PAMIR_FIRN_PLATEAU"
+  },
+  {
+   "id": "MM_NEU_PEAK_OZODI_ABSTIEG",
+   "name": "Üblicher Abstieg: Südgrat über die Südwestflanke (Zetlin, Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "erstbegeher": "W. Zetlin und Mannschaft (Burewestnik)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A",
+   "grad_uiaa": 4,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager Moskwin-Wiese",
+     "lat": 39.02,
+     "lon": 71.97,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5100 auf der Moräne",
+     "lat": 39.03,
+     "lon": 71.99889,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5300",
+     "lat": 39.03389,
+     "lon": 72.00333,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5900 bei den Felsen",
+     "lat": 39.04,
+     "lon": 72.00333,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat-Sattel 6100",
+     "lat": 39.04222,
+     "lon": 72.00889,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 6400",
+     "lat": 39.04778,
+     "lon": 72.01222,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.05586,
+     "lon": 72.01174,
+     "z": 7105,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Schutt",
+     "von_z": 4200,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://static.turclubmai.ru/papers/2216/43.pdf"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 5100,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://static.turclubmai.ru/papers/2216/43.pdf"
+    },
+    {
+     "name": "Gletscher und Hang",
+     "von_z": 5300,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://static.turclubmai.ru/papers/2216/43.pdf"
+    },
+    {
+     "name": "Steilhang zum Sattel",
+     "von_z": 5900,
+     "bis_z": 6100,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763672"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 6100,
+     "bis_z": 6400,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763672"
+    },
+    {
+     "name": "Oberer Grat und Schneekuppe",
+     "von_z": 6400,
+     "bis_z": 7105,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64763672"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64763672",
+    "https://static.turclubmai.ru/papers/2216/43.pdf",
+    "https://publications.americanalpineclub.org/articles/13201214769.pdf",
+    "https://www.summitpost.org/pik-korzhenevskaya/150298"
+   ],
+   "offen": "Die Zetlin-Route ist der heutige Normalweg. Gleiche Linie wie die Route, auf die gleich_wie zeigt. Erstbegehung 7. bis 11. August 1966 durch Burewestnik unter W. Zetlin, Gipfel am 10. August, 5A. Die Spieldatenbank nennt hier 1953 und das Firnplateau: 1953 war die Erstbesteigung über den Nordwestgrat, die eigene Route dafür steht unten. Das Firnplateau liegt am Nachbarberg. Lage der Lager und Werte geschätzt.",
+   "gesucht": [
+    "Peak Korzhenevskaya routes history 1953 Ugarov north ridge Tsetlin southwest face Romanov south spur",
+    "Seite geöffnet https://summitx.info/en/articles/64763672",
+    "Seite geöffnet https://static.turclubmai.ru/papers/2216/43.pdf",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201214769.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_PEAK_OZODI_NORMAL_ROUTE_PAMIR_FIRN_PLATEAU"
+  }
+ ]
+}

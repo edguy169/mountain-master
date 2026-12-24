@@ -1171,7 +1171,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 245.1 Academy of Sciences Range (3 Ziele, 6 Einträge)
 
 - [x] Ismoil Somoni Peak (7495 m), 3, `recherche/massiv_197/OBJ_PAMIR_ACADEMY_OF_SCIENCES_RANGE_ISMOIL_SOMONI_PEAK.json`
-- [ ] Peak Ozodi (7105 m), 2, `recherche/massiv_197/OBJ_PAMIR_ACADEMY_OF_SCIENCES_RANGE_PEAK_OZODI.json`
+- [x] Peak Ozodi (7105 m), 2, `recherche/massiv_197/OBJ_PAMIR_ACADEMY_OF_SCIENCES_RANGE_PEAK_OZODI.json`
 - [ ] Mount Garmo (6595 m), 1, `recherche/massiv_197/OBJ_PAMIR_ACADEMY_OF_SCIENCES_RANGE_MOUNT_GARMO.json`
 
 ### Stück 266.1 Trans-Alay Range (1 Ziele, 4 Einträge)
