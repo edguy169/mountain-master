@@ -93557,25 +93557,6 @@
 "entry_type": "ROUTE"
 }
 ],
-"ADV_GLOBAL_HISTORIC_EXPEDITION_RECREATION_NANSEN_FRAM_ARCTIC_DRIFT_EXPEDITION": [
-{
-"id": "ROUTE_NANSEN_FRAM_ARCTIC_DRIFT_EXPEDITION_FRAM_TRANSPOLAR_DRIFT_RECREATION",
-"name": "Fram Transpolar Drift Recreation",
-"route_family": "EXPEDITION_TRAVERSE",
-"route_country": "Arctic Ocean",
-"route_status_1963": "EXISTING_BY_1963",
-"first_success_year": "1896.0",
-"research_confidence": "MEDIUM",
-"route_relevance": "core/classic",
-"route_priority": "B",
-"source_notes_from_mountain_master": "expedition histories; American Alpine Journal; Guinness/record archives; explorer biographies",
-"notes": "7R-B Rest of World first pass. | RESEARCH FINAL CLOSURE 2026-09-06: stale pending/orphan marker normalized after completed scope/FK closure.",
-"entry_type": "ROUTE",
-"erste": {
-"text": "Alter Weg, seit jeher begangen"
-}
-}
-],
 "ADV_GLOBAL_HISTORIC_EXPEDITION_RECREATION_SHACKLETON_ENDURANCE_ESCAPE_RECREATION": [
 {
 "id": "ROUTE_SHACKLETON_ENDURANCE_ESCAPE_RECREATION_ENDURANCEELEPHANT_ISLANDSOUTH_GEORGIA_RECREATION",
@@ -93593,22 +93574,6 @@
 "erste": {
 "text": "Alter Weg, seit jeher begangen"
 }
-}
-],
-"ADV_GLOBAL_POLAR_CIRCUMNAVIGATION_TRANSGLOBE_EXPEDITION": [
-{
-"id": "ROUTE_TRANSGLOBE_EXPEDITION_POLE_TO_POLE_SURFACE_CIRCUMNAVIGATION",
-"name": "Pole-to-Pole Surface Circumnavigation",
-"route_family": "EXPEDITION_TRAVERSE",
-"route_country": "Global",
-"route_status_1963": "NOT_YET_EXISTING_1963",
-"first_success_year": "1982.0",
-"research_confidence": "MEDIUM",
-"route_relevance": "core/classic",
-"route_priority": "B",
-"source_notes_from_mountain_master": "expedition histories; American Alpine Journal; Guinness/record archives; explorer biographies",
-"notes": "7R-B Rest of World first pass. | RESEARCH FINAL CLOSURE 2026-09-06: stale pending/orphan marker normalized after completed scope/FK closure.",
-"entry_type": "ROUTE"
 }
 ],
 "ADV_NORTH_AMERICA_GRAND_CANYON_GRAND_CANYON_RIM_TO_RIM_TO_RIM": [

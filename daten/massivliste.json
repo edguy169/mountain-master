@@ -18844,30 +18844,6 @@
 ]
 },
 {
-"nr": 263,
-"welle": 4,
-"bauen_als": "Global Expeditions",
-"gebiet": "Global Expeditions",
-"art": "Durchquerung",
-"land": "Global",
-"mitte": null,
-"dem": "keine",
-"ziele": [
-{
-"id": "ADV_GLOBAL_POLAR_CIRCUMNAVIGATION_TRANSGLOBE_EXPEDITION",
-"gestrichen": "P331",
-"name": "Transglobe Expedition",
-"hoehe": 0.0,
-"wichtig": "B",
-"routen": 1,
-"lat": "",
-"lon": "",
-"koord": "fehlt",
-"neu": false
-}
-]
-},
-{
 "nr": 264,
 "welle": 4,
 "bauen_als": "Gobi",
@@ -18904,30 +18880,6 @@
 "id": "ADV_GLOBAL_HISTORIC_EXPEDITION_RECREATION_SHACKLETON_ENDURANCE_ESCAPE_RECREATION",
 "nur": "Überquerung von Südgeorgien zu Fuß, die Bootsfahrt ist die Anreise (P331)",
 "name": "Shackleton Endurance Escape Recreation",
-"hoehe": 0.0,
-"wichtig": "B",
-"routen": 1,
-"lat": "",
-"lon": "",
-"koord": "fehlt",
-"neu": false
-}
-]
-},
-{
-"nr": 266,
-"welle": 4,
-"bauen_als": "Historic Expeditions",
-"gebiet": "Historic Expeditions",
-"art": "Durchquerung",
-"land": "Arctic Ocean",
-"mitte": null,
-"dem": "keine",
-"ziele": [
-{
-"id": "ADV_GLOBAL_HISTORIC_EXPEDITION_RECREATION_NANSEN_FRAM_ARCTIC_DRIFT_EXPEDITION",
-"gestrichen": "P331",
-"name": "Nansen Fram / Arctic Drift Expedition",
 "hoehe": 0.0,
 "wichtig": "B",
 "routen": 1,
