@@ -55,11 +55,11 @@
    "name": "Meitin-Grat (Westgrat) von der Cabane de Valsorey",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "vor_1963": null,
-   "erstbegeher": "nicht gelesen",
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1884,
+   "vor_1963": true,
+   "erstbegeher": "Charles Boisviel mit D. Balleys und S. Henry am 1. September 1884",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "AD, III nach SummitPost (7 Stunden von der Panossière-Hütte, 5 Stunden von der Valsorey-Hütte), III+ nach Gulliver, AD-/AD nach SummitPost, mit 40 Sicherungspunkten",
    "grad_uiaa": "Fels IV, Eis 45 Grad",
    "wert_fels": 4,
@@ -257,14 +257,18 @@
     "https://www.gulliver.it/?p=691499",
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/combin-de-valsorey-2120/alpinism",
     "https://en.wikipedia.org/wiki/Grand_Combin",
-    "https://en.wikipedia.org/wiki/Valsorey_Hut"
+    "https://en.wikipedia.org/wiki/Valsorey_Hut",
+    "https://www.sac-cas.ch/de/die-alpen/der-grand-combin-6231/"
    ],
    "gesucht": [
     "Combin de Valsorey 4184 normal route Grand Combin traverse Combin de Tsessette",
     "Combin de la Tsessette first ascent route Arête de Boussine Mauvoisin Cabane de Panossière",
-    "Combin de Valsorey première ascension Meitin arête histoire Grand Combin 1859 Deville Corridor"
+    "Combin de Valsorey première ascension Meitin arête histoire Grand Combin 1859 Deville Corridor",
+    "Combin de Valsorey arête du Meitin première ascension Westgrat Meitingrat Erstbegehung Jahr Grand Combin",
+    "Combin de Valsorey arête du Meitin première 1884 1891 première descente arête ouest Grand Combin historique whympr camptocamp"
    ],
-   "offen": "Wann und von wem der Meitin-Grat zuerst begangen wurde, steht in den gelesenen Quellen nicht. Die Erstbesteigung durch den Corridor von der Nordseite war nach SummitPost 1857 (Benjamin und Maurice Felley mit Jouvence Bruchez), die Südwestwand erstieg J.H. Isler mit Joseph Gillioz am 16. September 1872. Der Gipfel hat 4184 m bei Wikipedia, SAC und Bergwelten (4185 m), das Höhengitter liest dort rund 40 m zu tief. Die Höhen sind belegt für Hütte 3030 m, Col du Meitin 3611 m, Einstieg am Grat 3670 m (60 m über dem Col, Fatmap), die Höhe 4000 m am Ende des ersten Wulsts und 4100 m am Fuß des dritten Wulsts (Fatmap, SummitPost), alle übrigen Zwischenpunkte und die Lage der Wegpunkte sind geschätzt. Das Höhengitter liest am Col du Meitin 3497 m statt 3611 m. Der Zeitaufwand der Hütte bis zum Gipfel ist 4 bis 5 Stunden nach Gulliver, 5 Stunden nach SummitPost. Die Stufen sind III+/IV mit heiklem Fels, die Bergwelten-Quelle nennt als Schlüsselstelle eine Länge III in einer Ecke."
+   "offen": "Die Erstbesteigung durch den Corridor von der Nordseite war nach SummitPost 1857 (Benjamin und Maurice Felley mit Jouvence Bruchez), die Südwestwand erstieg J.H. Isler mit Joseph Gillioz am 16. September 1872. Der Gipfel hat 4184 m bei Wikipedia, SAC und Bergwelten (4185 m), das Höhengitter liest dort rund 40 m zu tief. Die Höhen sind belegt für Hütte 3030 m, Col du Meitin 3611 m, Einstieg am Grat 3670 m (60 m über dem Col, Fatmap), die Höhe 4000 m am Ende des ersten Wulsts und 4100 m am Fuß des dritten Wulsts (Fatmap, SummitPost), alle übrigen Zwischenpunkte und die Lage der Wegpunkte sind geschätzt. Das Höhengitter liest am Col du Meitin 3497 m statt 3611 m. Der Zeitaufwand der Hütte bis zum Gipfel ist 4 bis 5 Stunden nach Gulliver, 5 Stunden nach SummitPost. Die Stufen sind III+/IV mit heiklem Fels, die Bergwelten-Quelle nennt als Schlüsselstelle eine Länge III in einer Ecke. Nachtrag 1963. Erste Begehung des Westgrats am 1. September 1884 (SAC, Die Alpen 1948).",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_COMBIN_DE_VALSOREY_LEICHTESTER_WEG",
