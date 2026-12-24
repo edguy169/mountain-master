@@ -1470,7 +1470,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 212.1 Cordillera Darwin, Monte Darwin (1 Ziele, 2 Einträge)
 
-- [ ] Monte Darwin (2438 m), 2, `recherche/massiv_172/OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_DARWIN.json`
+- [x] Monte Darwin (2438 m), 2, `recherche/massiv_172/OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_DARWIN.json`
 
 ### Stück 211.1 Cordillera Darwin, Monte Sarmiento (1 Ziele, 4 Einträge)
 

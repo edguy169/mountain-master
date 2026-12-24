@@ -1,0 +1,652 @@
+{
+ "ziel": "OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_DARWIN",
+ "name": "Monte Darwin",
+ "hoehe": 2261,
+ "lat": -54.77333,
+ "lon": -69.45833,
+ "gestein": [
+  {
+   "was": "Gipfelgebiet",
+   "gestein": "Schiefer und Gneis (metamorph) unter Eis",
+   "fest": "brüchig",
+   "quelle": "https://par.nsf.gov/servlets/purl/10288082"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Monte Darwin",
+   "lat": -54.77333,
+   "lon": -69.45833,
+   "z": 2261,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201212981"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MONTE_DARWIN_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Erstbesteigung der Neuseeländer 1970 (Verlauf unbekannt)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1970,
+   "erstbegeher": [
+    "Mike Andrews",
+    "Nick Banks",
+    "Murray Taylor",
+    "Peter Radcliffe",
+    "Peter James",
+    "Neville Bennett",
+    "Dick Heffernan"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Tal südlich von Bahía Parry",
+     "lat": -54.722,
+     "lon": -69.383,
+     "z": 600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherzunge im Norden",
+     "lat": -54.742,
+     "lon": -69.42,
+     "z": 1080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nördliches Firnplateau",
+     "lat": -54.758,
+     "lon": -69.442,
+     "z": 1530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostgrats",
+     "lat": -54.767,
+     "lon": -69.448,
+     "z": 1716,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstufe im Nordostgrat",
+     "lat": -54.771,
+     "lon": -69.452,
+     "z": 1979,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Darwin",
+     "lat": -54.77333,
+     "lon": -69.45833,
+     "z": 2261,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherzunge",
+     "von_z": 600,
+     "bis_z": 1080,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197420201/Cordillera-Darwin-Tierra-del-Fuego-1970-71"
+    },
+    {
+     "name": "Firnplateau",
+     "von_z": 1080,
+     "bis_z": 1530,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197420201/Cordillera-Darwin-Tierra-del-Fuego-1970-71"
+    },
+    {
+     "name": "Firnflanke zum Grat",
+     "von_z": 1530,
+     "bis_z": 1979,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197420201/Cordillera-Darwin-Tierra-del-Fuego-1970-71"
+    },
+    {
+     "name": "Vereister Gipfelaufbau",
+     "von_z": 1979,
+     "bis_z": 2261,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197420201/Cordillera-Darwin-Tierra-del-Fuego-1970-71"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12197420201/Cordillera-Darwin-Tierra-del-Fuego-1970-71 list of ascents 1970-71 Cerro Darwin",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201212981 Mt. Darwin first ascent New Zealanders",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Darwin_(Andes) Mount Darwin first ascent",
+    "Monte Darwin Tierra del Fuego 1970 New Zealand expedition first ascent ridge camp glacier Beagle Channel",
+    "Monte Darwin 1970 expedición neozelandesa Tierra del Fuego cumbre 30 diciembre arista campamento Andrews Banks"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197420201/Cordillera-Darwin-Tierra-del-Fuego-1970-71",
+    "https://publications.americanalpineclub.org/articles/13201212981",
+    "https://en.wikipedia.org/wiki/Mount_Darwin_(Andes)"
+   ],
+   "offen": "Erstbesteigung am 30.12.1970 belegt. Der Verlauf steht nirgends. Da am selben Tag auch ein Gipfel nordöstlich bestiegen wurde, ist eine Linie von Norden über den Nordostgrat geschätzt. Der alte Name nannte den Nordwestgrat, ohne Beleg. Alle Punkte und Werte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MONTE_DARWIN_SOUTH_FACE_RIDGE_ROUTE",
+   "name": "Südseite vom Brazo Pía (kein Gipfelerfolg belegt)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Ufer am Brazo Pía Este",
+     "lat": -54.825,
+     "lon": -69.44,
+     "z": 20,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher im Süden",
+     "lat": -54.805,
+     "lon": -69.478,
+     "z": 1111,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt unter der Südflanke",
+     "lat": -54.787,
+     "lon": -69.47,
+     "z": 1300,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg vom Fjord zum Gletscher",
+     "von_z": 20,
+     "bis_z": 1111,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215472"
+    },
+    {
+     "name": "Anstieg unter die Südflanke",
+     "von_z": 1111,
+     "bis_z": 1300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215472"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215472 Monte Darwin zone 2019 Brazo Pia Este",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Darwin_(Andes) Mount Darwin routes south side",
+    "Monte Darwin ascent 2011 GMHM traversée Cordillère Darwin sommet mont Darwin itinéraire",
+    "Bartram Getzels Armstutz 1987 York Minster Mt. Darwin ascent AAJ 1991",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201212981 other ascents of Mt. Darwin"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215472",
+    "https://en.wikipedia.org/wiki/Mount_Darwin_(Andes)"
+   ],
+   "offen": "Für eine Besteigung über die Südseite gibt es keinen Beleg. Französische Bergsteiger erreichten 2019 nur die Gegend von Süden her. Linie, Höhen und Werte sind vollständig geschätzt. Die Meldung einer Wiederholung 1987 betraf in Wahrheit den York Minster."
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_DARWIN_VERSUCH_2002",
+   "name": "Erkundung von John Shipton 2002 über den Cuevas Gletscher",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2002,
+   "erstbegeher": [
+    "John Shipton"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Anlegestelle im Nordosten",
+     "lat": -54.7,
+     "lon": -69.36,
+     "z": 20,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cuevas Gletscher",
+     "lat": -54.73,
+     "lon": -69.405,
+     "z": 928,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel neben dem Nuevo Año",
+     "lat": -54.742,
+     "lon": -69.42,
+     "z": 1080,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wald, Moor und Moräne",
+     "von_z": 20,
+     "bis_z": 928,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/media/documents/AJ_2004_132-142_Shipton_Cord_Darwin.pdf"
+    },
+    {
+     "name": "Schneerampe zum Sattel",
+     "von_z": 928,
+     "bis_z": 1080,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/media/documents/AJ_2004_132-142_Shipton_Cord_Darwin.pdf"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.andeshandbook.org/media/documents/AJ_2004_132-142_Shipton_Cord_Darwin.pdf Monte Shipton or Monte Darwin 2002 reconnaissance",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200332902/South-America-Chile-Tierra-del-Fuego-Cordillera-Darwin-Monte-ShiptonMonte-Darwin-Naming-and-Reconnaissance naming and reconnaissance 2002",
+    "Monte Darwin Cordillera Darwin ascent history Shipton AAJ",
+    "Monte Darwin ascent history 1962 Shipton first ascent AAJ",
+    "Cordillera Darwin expedition 2002 Cuevas glacier Nuevo Año col"
+   ],
+   "quellen": [
+    "https://www.andeshandbook.org/media/documents/AJ_2004_132-142_Shipton_Cord_Darwin.pdf",
+    "https://publications.americanalpineclub.org/articles/12200332902/South-America-Chile-Tierra-del-Fuego-Cordillera-Darwin-Monte-ShiptonMonte-Darwin-Naming-and-Reconnaissance"
+   ],
+   "offen": "Die Gruppe wollte Monte Darwin und Monte Shipton erkunden und kehrte unter der Eiskappe nach einem Eisschlag um. Ort der Punkte und Höhen sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_DARWIN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Linie von 1970)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1970,
+   "erstbegeher": [
+    "Mike Andrews",
+    "Nick Banks",
+    "Murray Taylor",
+    "Peter Radcliffe",
+    "Peter James",
+    "Neville Bennett",
+    "Dick Heffernan"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Tal südlich von Bahía Parry",
+     "lat": -54.722,
+     "lon": -69.383,
+     "z": 600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherzunge im Norden",
+     "lat": -54.742,
+     "lon": -69.42,
+     "z": 1080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nördliches Firnplateau",
+     "lat": -54.758,
+     "lon": -69.442,
+     "z": 1530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostgrats",
+     "lat": -54.767,
+     "lon": -69.448,
+     "z": 1716,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstufe im Nordostgrat",
+     "lat": -54.771,
+     "lon": -69.452,
+     "z": 1979,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Darwin",
+     "lat": -54.77333,
+     "lon": -69.45833,
+     "z": 2261,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherzunge",
+     "von_z": 600,
+     "bis_z": 1080,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197420201/Cordillera-Darwin-Tierra-del-Fuego-1970-71"
+    },
+    {
+     "name": "Firnplateau",
+     "von_z": 1080,
+     "bis_z": 1530,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197420201/Cordillera-Darwin-Tierra-del-Fuego-1970-71"
+    },
+    {
+     "name": "Firnflanke zum Grat",
+     "von_z": 1530,
+     "bis_z": 1979,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197420201/Cordillera-Darwin-Tierra-del-Fuego-1970-71"
+    },
+    {
+     "name": "Vereister Gipfelaufbau",
+     "von_z": 1979,
+     "bis_z": 2261,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197420201/Cordillera-Darwin-Tierra-del-Fuego-1970-71"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12197420201/Cordillera-Darwin-Tierra-del-Fuego-1970-71 leichtester Weg Darwin",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200332902/South-America-Chile-Tierra-del-Fuego-Cordillera-Darwin-Monte-ShiptonMonte-Darwin-Naming-and-Reconnaissance spätere Besteigungen, keine seit 1970",
+    "N.Z. climbers Cerro Darwin success 1971 newspaper",
+    "Monte Darwin normal route Tierra del Fuego easiest way"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197420201/Cordillera-Darwin-Tierra-del-Fuego-1970-71",
+    "https://publications.americanalpineclub.org/articles/12200332902/South-America-Chile-Tierra-del-Fuego-Cordillera-Darwin-Monte-ShiptonMonte-Darwin-Naming-and-Reconnaissance"
+   ],
+   "offen": "Kein Weg am Berg ist leicht. Nur die Linie von 1970 ist überhaupt begangen, ihr Verlauf ist geschätzt.",
+   "gleich_wie": "ROUTE_MONTE_DARWIN_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_DARWIN_ABSTIEG",
+   "name": "Abstieg über die Linie von 1970",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1970,
+   "erstbegeher": [
+    "Mike Andrews",
+    "Nick Banks",
+    "Murray Taylor",
+    "Peter Radcliffe",
+    "Peter James",
+    "Neville Bennett",
+    "Dick Heffernan"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Tal südlich von Bahía Parry",
+     "lat": -54.722,
+     "lon": -69.383,
+     "z": 600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherzunge im Norden",
+     "lat": -54.742,
+     "lon": -69.42,
+     "z": 1080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nördliches Firnplateau",
+     "lat": -54.758,
+     "lon": -69.442,
+     "z": 1530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostgrats",
+     "lat": -54.767,
+     "lon": -69.448,
+     "z": 1716,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstufe im Nordostgrat",
+     "lat": -54.771,
+     "lon": -69.452,
+     "z": 1979,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Darwin",
+     "lat": -54.77333,
+     "lon": -69.45833,
+     "z": 2261,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherzunge",
+     "von_z": 600,
+     "bis_z": 1080,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197420201/Cordillera-Darwin-Tierra-del-Fuego-1970-71"
+    },
+    {
+     "name": "Firnplateau",
+     "von_z": 1080,
+     "bis_z": 1530,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197420201/Cordillera-Darwin-Tierra-del-Fuego-1970-71"
+    },
+    {
+     "name": "Firnflanke zum Grat",
+     "von_z": 1530,
+     "bis_z": 1979,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197420201/Cordillera-Darwin-Tierra-del-Fuego-1970-71"
+    },
+    {
+     "name": "Vereister Gipfelaufbau",
+     "von_z": 1979,
+     "bis_z": 2261,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197420201/Cordillera-Darwin-Tierra-del-Fuego-1970-71"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201212981 descent Mt. Darwin",
+    "Seite geöffnet https://www.andeshandbook.org/media/documents/AJ_2004_132-142_Shipton_Cord_Darwin.pdf descent 1970",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12197420201/Cordillera-Darwin-Tierra-del-Fuego-1970-71 return from summit 1970",
+    "Cerro Darwin 1970 descent New Zealand expedition"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197420201/Cordillera-Darwin-Tierra-del-Fuego-1970-71",
+    "https://publications.americanalpineclub.org/articles/12200332902/South-America-Chile-Tierra-del-Fuego-Cordillera-Darwin-Monte-ShiptonMonte-Darwin-Naming-and-Reconnaissance"
+   ],
+   "offen": "Kein Weg am Berg ist leicht. Nur die Linie von 1970 ist überhaupt begangen, ihr Verlauf ist geschätzt. Wird vom Gipfel runter in umgekehrter Richtung begangen.",
+   "gleich_wie": "ROUTE_MONTE_DARWIN_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}
