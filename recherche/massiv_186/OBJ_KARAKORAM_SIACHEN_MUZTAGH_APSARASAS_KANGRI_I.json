@@ -1,0 +1,573 @@
+{
+ "ziel": "OBJ_KARAKORAM_SIACHEN_MUZTAGH_APSARASAS_KANGRI_I",
+ "name": "Apsarasas Kangri I",
+ "hoehe": 7245,
+ "lat": 35.53889,
+ "lon": 77.14917,
+ "gestein": [],
+ "orte": [],
+ "routen": [
+  {
+   "id": "ROUTE_APSARASAS_KANGRI_I_NORTH_SIACHEN_GLACIER_FIRST_ASCENT_ROUTE",
+   "name": "Westgrat vom Teram-Shehr-Gletscher (Japaner 1976)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1976,
+   "erstbegeher": "Yoshio Inagaki, Katsuhisa Yabuta, Takamasa Miyomoto",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Teram-Shehr-Gletscher",
+     "lat": 35.50536,
+     "lon": 77.09033,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westgrats",
+     "lat": 35.53638,
+     "lon": 77.11394,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat Sattel",
+     "lat": 35.5417,
+     "lon": 77.12958,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat oben",
+     "lat": 35.54075,
+     "lon": 77.14063,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Apsarasas Kangri I",
+     "lat": 35.53889,
+     "lon": 77.14917,
+     "z": 7245,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Teram-Shehr-Gletscher",
+     "von_z": 5150,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/apsarasas-kangri/"
+    },
+    {
+     "name": "Flanke zum Grat",
+     "von_z": 5500,
+     "bis_z": 6100,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/apsarasas-kangri/"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 6100,
+     "bis_z": 6650,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/apsarasas-kangri/"
+    },
+    {
+     "name": "Steiler Gipfelgrat",
+     "von_z": 6650,
+     "bis_z": 7245,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/apsarasas-kangri/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Apsarasas_Kangri",
+    "https://mountainfieldguide.com/apsarasas-kangri/",
+    "https://www.himalayanclub.org/hj/55/13/saga-of-siachen/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://mountainfieldguide.com/apsarasas-kangri/ 1976 Teram Shehr west ridge",
+    "west ridge August 7 1976 (Suchtreffer https://en.wikipedia.org/wiki/Apsarasas_Kangri)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/55/13/saga-of-siachen/ 1976 Misawa Apsarasas",
+    "Apsarasas Kangri 1976 Japanese first ascent Bilafond La route west ridge; 1980 Indian army Apsarasas; Singhi Kangri 1976 first ascent north Staghar camps",
+    "American Alpine Journal 1977 Apsaras I Osaka University Inagaki west ridge camps; Singhi Kangri 1976 Saito Staghar camps summit"
+   ],
+   "offen": "Gipfel am 7.8.1976, Universität Osaka unter Hideo Misawa. Die alte Liste nennt eine Nordroute, die Berichte nennen den Westgrat. Lage geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_APSARASAS_KANGRI_I_WEST_RIDGE_SIACHEN_ROUTE",
+   "name": "Südseite (Indische Armee 1980, alter Eintrag Westgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1980,
+   "erstbegeher": "Indische Armee unter K. N. Thadani",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager am Lolofond-Zusammenfluss",
+     "lat": 35.48364,
+     "lon": 77.10163,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südlicher Wandfuß",
+     "lat": 35.51381,
+     "lon": 77.14647,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südrippe unten",
+     "lat": 35.52187,
+     "lon": 77.14734,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südrippe oben",
+     "lat": 35.53313,
+     "lon": 77.14792,
+     "z": 6850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Apsarasas Kangri I",
+     "lat": 35.53889,
+     "lon": 77.14917,
+     "z": 7245,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5100,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/apsarasas-kangri/"
+    },
+    {
+     "name": "Wandsockel",
+     "von_z": 5700,
+     "bis_z": 6300,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/apsarasas-kangri/"
+    },
+    {
+     "name": "Südrippe mit Fixseilen",
+     "von_z": 6300,
+     "bis_z": 6850,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/apsarasas-kangri/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6850,
+     "bis_z": 7245,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/apsarasas-kangri/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mountainfieldguide.com/apsarasas-kangri/",
+    "https://en.wikipedia.org/wiki/Apsarasas_Kangri",
+    "https://www.himalayanclub.org/hj/55/13/saga-of-siachen/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://mountainfieldguide.com/apsarasas-kangri/ 1980 west approach rejected southern line 12 camps",
+    "second ascent September 18 1980 (Suchtreffer https://en.wikipedia.org/wiki/Apsarasas_Kangri)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/55/13/saga-of-siachen/ 1980 Thadani",
+    "Apsarasas Kangri 1976 Japanese first ascent Bilafond La route west ridge; 1980 Indian army Apsarasas; Singhi Kangri 1976 first ascent north Staghar camps",
+    "American Alpine Journal 1977 Apsaras I Osaka University Inagaki west ridge camps; Singhi Kangri 1976 Saito Staghar camps summit"
+   ],
+   "offen": "Gipfel am 18.9.1980 mit 12 Lagern und 15 Fixseilen. Laut einer Quelle wurde der Westzugang verworfen und von Südwesten, Süden oder Südosten geklettert. Die alte Liste nennt Westgrat. Linie geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_APSARASAS_KANGRI_I_INDIEN_1988",
+   "name": "Besteigung 1988 (Indische Armee)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1988,
+   "erstbegeher": "Indische Armee",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://mountainfieldguide.com/apsarasas-kangri/",
+    "https://www.himalayanclub.org/hj/55/13/saga-of-siachen/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://mountainfieldguide.com/apsarasas-kangri/ 1988 six members July 20 and 22",
+    "Seite geöffnet https://www.himalayanclub.org/hj/55/13/saga-of-siachen/ 1988 Indian Army",
+    "Apsarasas Kangri 1976 Japanese first ascent Bilafond La route west ridge; 1980 Indian army Apsarasas; Singhi Kangri 1976 first ascent north Staghar camps"
+   ],
+   "offen": "Sechs Leute am 20. und 22.7.1988. Weg nicht beschrieben.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_APSARASAS_KANGRI_I_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Westgrat vom Teram-Shehr-Gletscher (Japaner 1976))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": "Yoshio Inagaki, Katsuhisa Yabuta, Takamasa Miyomoto",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Teram-Shehr-Gletscher",
+     "lat": 35.50536,
+     "lon": 77.09033,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westgrats",
+     "lat": 35.53638,
+     "lon": 77.11394,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat Sattel",
+     "lat": 35.5417,
+     "lon": 77.12958,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat oben",
+     "lat": 35.54075,
+     "lon": 77.14063,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Apsarasas Kangri I",
+     "lat": 35.53889,
+     "lon": 77.14917,
+     "z": 7245,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Teram-Shehr-Gletscher",
+     "von_z": 5150,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/apsarasas-kangri/"
+    },
+    {
+     "name": "Flanke zum Grat",
+     "von_z": 5500,
+     "bis_z": 6100,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/apsarasas-kangri/"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 6100,
+     "bis_z": 6650,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/apsarasas-kangri/"
+    },
+    {
+     "name": "Steiler Gipfelgrat",
+     "von_z": 6650,
+     "bis_z": 7245,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/apsarasas-kangri/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Apsarasas_Kangri",
+    "https://mountainfieldguide.com/apsarasas-kangri/",
+    "https://www.himalayanclub.org/hj/55/13/saga-of-siachen/"
+   ],
+   "gesucht": [],
+   "offen": "Als leichtester bekannter Weg gilt diese Linie, Vergleich ist geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_APSARASAS_KANGRI_I_NORTH_SIACHEN_GLACIER_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_APSARASAS_KANGRI_I_ABSTIEG",
+   "name": "Üblicher Abstieg (Westgrat vom Teram-Shehr-Gletscher (Japaner 1976))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": "Yoshio Inagaki, Katsuhisa Yabuta, Takamasa Miyomoto",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Teram-Shehr-Gletscher",
+     "lat": 35.50536,
+     "lon": 77.09033,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westgrats",
+     "lat": 35.53638,
+     "lon": 77.11394,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat Sattel",
+     "lat": 35.5417,
+     "lon": 77.12958,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat oben",
+     "lat": 35.54075,
+     "lon": 77.14063,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Apsarasas Kangri I",
+     "lat": 35.53889,
+     "lon": 77.14917,
+     "z": 7245,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Teram-Shehr-Gletscher",
+     "von_z": 5150,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/apsarasas-kangri/"
+    },
+    {
+     "name": "Flanke zum Grat",
+     "von_z": 5500,
+     "bis_z": 6100,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/apsarasas-kangri/"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 6100,
+     "bis_z": 6650,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/apsarasas-kangri/"
+    },
+    {
+     "name": "Steiler Gipfelgrat",
+     "von_z": 6650,
+     "bis_z": 7245,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/apsarasas-kangri/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Apsarasas_Kangri",
+    "https://mountainfieldguide.com/apsarasas-kangri/",
+    "https://www.himalayanclub.org/hj/55/13/saga-of-siachen/"
+   ],
+   "gesucht": [],
+   "offen": "Abstieg auf der Aufstiegslinie angenommen, geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_APSARASAS_KANGRI_I_NORTH_SIACHEN_GLACIER_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}
