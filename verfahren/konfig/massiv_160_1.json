@@ -1,0 +1,77 @@
+{
+ "nr": 126,
+ "name": "Tasmanien, Frenchmans Cap",
+ "ordner": "massiv_126_tasmanien_frenchmans_cap",
+ "stueck": "160.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  126
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32755,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "S",
+ "bild_monate": [
+  1,
+  2,
+  3
+ ],
+ "baumgrenze": 1000,
+ "schneegrenze": 9999,
+ "hauptwind_grad": 278,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Quarzit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Frenchmans Cap",
+   "lat": -42.269502,
+   "lon": 145.829695,
+   "z": 1446,
+   "id": "NEU|Tasmanien|Frenchmans Cap",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 58 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "wandform": {
+  "nur": "routen",
+  "weg_m": 60
+ },
+ "offen_punkte": [
+  "Höhen nur 30 m, die Ostwand ist zwischen Fuß und Kante senkrechter nachgeformt. Wandrouten in Reihenfolge der Recherche, Lage geschätzt. Baumgrenze 1000 m geschätzt."
+ ],
+ "orte_korrektur": {
+  "Lake Tahune Hütte": {
+   "lat": -42.2658,
+   "lon": 145.8359,
+   "z": 970
+  },
+  "North Col": {
+   "lat": -42.2651,
+   "lon": 145.8304,
+   "z": 1155
+  }
+ },
+ "wegpunkte_grund": "Hütte und Sattel nach OpenStreetMap",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}
