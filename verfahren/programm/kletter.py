@@ -41,6 +41,10 @@ def anlegen(st,zu={}):
             elif not r.get('wegpunkte') and not r['abschnitte']:K['linien'][r['id']]='ohne'
             else:hier[sig]=r['id'];K['linien'][r['id']]=dict(wand=k,bei=[])
             if len(r.get('wegpunkte') or [])-1!=len(r['abschnitte']) or r['wert_fels']!=max([a['fels'] for a in r['abschnitte']] or [0]):print('ansehen:',r['id'],'Wegpunkte',len(r.get('wegpunkte') or []),'Abschnitte',len(r['abschnitte']),'Wert',r['wert_fels'],[a['fels'] for a in r['abschnitte']])
+    for i in K['linien']:      # Abstieg über den leichtesten Weg, sonst laufen beide durch dieselben Felder
+        if i.endswith('ABSTIEG'):
+            l=next((q for q in K['linien'] if q.startswith(i[:-7]) and 'LEICHTESTER' in q),None)
+            if l:K['linien'][i]=K['linien'][l] if isinstance(K['linien'][l],str) and K['linien'][l].startswith('folgt:') else 'folgt:'+l
     import importlib;K.update(zu);q=[importlib.import_module('quellen.'+n) for n in K['scan_quellen']];K['hoehen_name']=q[0].NAME;K['hinweise_hoehen']=['%s, %s'%(m.NAME,m.LIZENZ) for m in q]      # was die Karte am Ende nicht braucht, von Hand streichen
     json.dump(K,open(f,'w',encoding='utf8'),ensure_ascii=False,indent=1);print('Angelegt',f,'| Netz',ep,'| Felsen',[(q['kurz'],q['nullpunkt']) for q in K['felsen']],'| Routen',len(K['linien']),'| nicht dabei, zu weit weg:',weit);return key
 def fels(K,n):

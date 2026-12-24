@@ -1453,13 +1453,16 @@ class Massiv:
         m=np.arange(s.nf);ok=(ziel>=0)&(m<s.n0)&(ziel<s.n0)
         # Kuppe: wuerde das Feld drumherum mit dem umschlossenen zusammen zu hoch, wird nicht zusammengelegt (das Teilen nach der Hoehe macht sonst wieder eine Kuppe im Ring).
         # Stattdessen wird das Feld drumherum durch die Mitte des umschlossenen in zwei Haelften geteilt, dann grenzt es an zwei Felder
-        F=s.F;zu=np.maximum(F['zmax'],F['zmax'][np.maximum(ziel,0)])-np.minimum(F['zmin'],F['zmin'][np.maximum(ziel,0)])>form.HOCH-5;kuppe=np.flatnonzero(ok&zu);gm=~s.maske;erledigt=set();haelften=[]
-        for e in kuppe:
+        F=s.F;zu=np.maximum(F['zmax'],F['zmax'][np.maximum(ziel,0)])-np.minimum(F['zmin'],F['zmin'][np.maximum(ziel,0)])>form.HOCH-5;kuppe=np.flatnonzero(ok&zu);gm=~s.maske;erledigt=set();haelften=[];mitte={}
+        for w in s.W if s.K.get('felsen') else []:      # kleiner Block mit Netz rundherum, der ganz in einem Gelaendefeld steht: das Feld drumherum wird ebenso durch die Mitte des Blocks geteilt
+            for e in range(w['off'],w['off']+w['n']):
+                if 0<=ziel[e]<s.n0:mitte[e]=(float(np.nanmean(w['X'])),float(np.nanmean(w['Y'])));break
+        for e in list(kuppe)+list(mitte):
             Z=int(ziel[e])
             if Z in erledigt:continue
             erledigt.add(Z);ii,jj=np.nonzero((s.lab==Z)&gm)
             if not len(ii):continue
-            quer=(jj.max()-jj.min())>=(ii.max()-ii.min());seite=(jj*s.res>F['x'][e]) if quer else (ii*s.res>F['y'][e])
+            quer=(jj.max()-jj.min())>=(ii.max()-ii.min());ex,ey=mitte.get(e,(F['x'][e],F['y'][e]));seite=(jj*s.res>ex) if quer else (ii*s.res>ey)
             if seite.any() and not seite.all():haelften.append((ii[seite],jj[seite]));n+=1
         ok&=~np.isin(ziel,list(erledigt));m[ok]=ziel[ok];n+=int(ok.sum());s.lab[gm]=m[s.lab[gm]]
         for k,(ii,jj) in enumerate(haelften):s.lab[ii,jj]=s.nf+k      # neue Nummer, nummern() zaehlt danach neu durch

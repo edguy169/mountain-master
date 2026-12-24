@@ -36,23 +36,23 @@
   {
    "id": "NEU|Pfälzer Felsenland|Asselstein",
    "name": "Asselstein",
-   "lat": 49.187833,
-   "lon": 7.959666,
-   "z": 445
+   "lat": 49.18777,
+   "lon": 7.95962,
+   "z": 450
   },
   {
    "id": "NEU|Pfälzer Felsenland|Teufelstisch",
    "name": "Teufelstisch",
-   "lat": 49.194942,
-   "lon": 7.743758,
-   "z": 301
+   "lat": 49.19497,
+   "lon": 7.74383,
+   "z": 291
   },
   {
    "id": "NEU|Pfälzer Felsenland|Trifelsfelsen",
    "name": "Trifelsfelsen",
-   "lat": 49.196231,
-   "lon": 7.978364,
-   "z": 483
+   "lat": 49.19552,
+   "lon": 7.97875,
+   "z": 495
   }
  ],
  "wege_zwischen": [
@@ -67,367 +67,19 @@
     424191,
     5448851
    ],
-   "umkreis_m": 60,
+   "umkreis_m": 90,
    "recherche": "NEU_Pfälzer Felsenland_Asselstein",
-   "netz_m": 1,
-   "feld_min_m": 10.2,
-   "breite_m": 13.5,
-   "hoehe_m": 15.4,
-   "tiefe": 78,
-   "absatz_m": 6,
+   "netz_m": 0.5,
+   "feld_min_m": 6.3,
+   "breite_m": 11,
+   "hoehe_m": 11,
+   "tiefe": 20,
+   "absatz_m": 4,
    "glatt": 5,
    "mind_hoehe": 8,
    "flanke": 2,
-   "fuss": [
-    [
-     26.3,
-     29.3
-    ],
-    [
-     21.3,
-     29.0
-    ],
-    [
-     16.5,
-     28.1
-    ],
-    [
-     12.7,
-     24.8
-    ],
-    [
-     9.1,
-     21.3
-    ],
-    [
-     5.6,
-     17.7
-    ],
-    [
-     2.2,
-     14.0
-    ],
-    [
-     -1.0,
-     10.2
-    ],
-    [
-     -4.2,
-     6.3
-    ],
-    [
-     -7.3,
-     2.3
-    ],
-    [
-     -10.6,
-     -1.4
-    ],
-    [
-     -13.9,
-     -5.2
-    ],
-    [
-     -16.8,
-     -9.2
-    ],
-    [
-     -20.5,
-     -12.6
-    ],
-    [
-     -24.5,
-     -15.7
-    ],
-    [
-     -27.9,
-     -19.4
-    ],
-    [
-     -31.1,
-     -23.2
-    ],
-    [
-     -34.6,
-     -26.9
-    ],
-    [
-     -38.2,
-     -30.3
-    ],
-    [
-     -41.1,
-     -34.4
-    ],
-    [
-     -42.5,
-     -39.2
-    ],
-    [
-     -40.6,
-     -43.7
-    ],
-    [
-     -36.0,
-     -43.1
-    ],
-    [
-     -32.1,
-     -40.0
-    ],
-    [
-     -28.9,
-     -36.1
-    ],
-    [
-     -26.0,
-     -32.0
-    ],
-    [
-     -22.8,
-     -28.2
-    ],
-    [
-     -19.2,
-     -24.7
-    ],
-    [
-     -15.4,
-     -21.4
-    ],
-    [
-     -11.6,
-     -18.1
-    ],
-    [
-     -7.7,
-     -15.0
-    ],
-    [
-     -3.4,
-     -12.4
-    ],
-    [
-     0.6,
-     -9.4
-    ],
-    [
-     4.0,
-     -5.7
-    ],
-    [
-     7.3,
-     -2.0
-    ],
-    [
-     10.8,
-     1.7
-    ],
-    [
-     14.2,
-     5.4
-    ],
-    [
-     17.2,
-     9.4
-    ],
-    [
-     20.0,
-     13.5
-    ],
-    [
-     23.2,
-     17.4
-    ],
-    [
-     26.7,
-     21.0
-    ],
-    [
-     29.9,
-     24.7
-    ],
-    [
-     28.2,
-     28.9
-    ]
-   ],
-   "oben": [
-    [
-     17.8,
-     22.4
-    ],
-    [
-     17.0,
-     22.5
-    ],
-    [
-     16.2,
-     22.1
-    ],
-    [
-     15.2,
-     21.2
-    ],
-    [
-     12.5,
-     17.9
-    ],
-    [
-     9.6,
-     13.9
-    ],
-    [
-     6.7,
-     10.7
-    ],
-    [
-     5.6,
-     9.6
-    ],
-    [
-     4.9,
-     8.8
-    ],
-    [
-     4.5,
-     8.0
-    ],
-    [
-     4.4,
-     7.6
-    ],
-    [
-     4.4,
-     7.6
-    ],
-    [
-     4.4,
-     7.6
-    ],
-    [
-     4.4,
-     7.6
-    ],
-    [
-     4.4,
-     7.6
-    ],
-    [
-     4.4,
-     7.6
-    ],
-    [
-     4.4,
-     7.6
-    ],
-    [
-     4.4,
-     7.6
-    ],
-    [
-     4.4,
-     7.6
-    ],
-    [
-     4.4,
-     7.6
-    ],
-    [
-     4.4,
-     7.5
-    ],
-    [
-     4.5,
-     7.4
-    ],
-    [
-     4.5,
-     7.4
-    ],
-    [
-     4.5,
-     7.4
-    ],
-    [
-     4.5,
-     7.4
-    ],
-    [
-     4.5,
-     7.4
-    ],
-    [
-     4.5,
-     7.4
-    ],
-    [
-     4.5,
-     7.4
-    ],
-    [
-     4.5,
-     7.4
-    ],
-    [
-     4.5,
-     7.4
-    ],
-    [
-     4.5,
-     7.4
-    ],
-    [
-     4.7,
-     7.4
-    ],
-    [
-     5.2,
-     7.6
-    ],
-    [
-     6.0,
-     8.1
-    ],
-    [
-     6.8,
-     8.8
-    ],
-    [
-     7.5,
-     9.5
-    ],
-    [
-     8.5,
-     10.5
-    ],
-    [
-     11.1,
-     13.5
-    ],
-    [
-     15.0,
-     17.3
-    ],
-    [
-     17.2,
-     19.3
-    ],
-    [
-     17.7,
-     20.1
-    ],
-    [
-     18.1,
-     21.0
-    ],
-    [
-     18.0,
-     22.0
-    ]
-   ],
-   "rund": true,
-   "umriss": "gerechnet"
+   "fuss": [],
+   "oben": []
   },
   {
    "kurz": "teufelstisch",
@@ -436,159 +88,19 @@
     408481,
     5449889
    ],
-   "umkreis_m": 60,
+   "umkreis_m": 90,
    "recherche": "NEU_Pfälzer Felsenland_Teufelstisch",
    "netz_m": 0.5,
    "feld_min_m": 6.3,
-   "breite_m": 7.5,
-   "hoehe_m": 7,
-   "tiefe": 16,
+   "breite_m": 11,
+   "hoehe_m": 11,
+   "tiefe": 20,
    "absatz_m": 4,
    "glatt": 5,
-   "mind_hoehe": 6,
+   "mind_hoehe": 8,
    "flanke": 2,
-   "fuss": [
-    [
-     -4.2,
-     4.2
-    ],
-    [
-     -6.0,
-     3.4
-    ],
-    [
-     -7.5,
-     2.1
-    ],
-    [
-     -8.5,
-     0.4
-    ],
-    [
-     -8.7,
-     -1.6
-    ],
-    [
-     -8.3,
-     -3.6
-    ],
-    [
-     -7.5,
-     -5.4
-    ],
-    [
-     -6.1,
-     -6.8
-    ],
-    [
-     -4.2,
-     -7.1
-    ],
-    [
-     -2.3,
-     -6.3
-    ],
-    [
-     -0.7,
-     -5.2
-    ],
-    [
-     0.7,
-     -3.7
-    ],
-    [
-     1.4,
-     -1.9
-    ],
-    [
-     1.1,
-     0.1
-    ],
-    [
-     0.0,
-     1.8
-    ],
-    [
-     -1.4,
-     3.2
-    ],
-    [
-     -3.2,
-     4.1
-    ]
-   ],
-   "oben": [
-    [
-     -3.8,
-     2.3
-    ],
-    [
-     -4.6,
-     1.7
-    ],
-    [
-     -5.6,
-     1.0
-    ],
-    [
-     -6.3,
-     -0.0
-    ],
-    [
-     -6.4,
-     -1.3
-    ],
-    [
-     -6.2,
-     -2.5
-    ],
-    [
-     -5.7,
-     -3.7
-    ],
-    [
-     -5.3,
-     -4.8
-    ],
-    [
-     -4.6,
-     -5.1
-    ],
-    [
-     -3.6,
-     -4.5
-    ],
-    [
-     -2.6,
-     -3.6
-    ],
-    [
-     -1.6,
-     -2.8
-    ],
-    [
-     -0.8,
-     -2.1
-    ],
-    [
-     -0.7,
-     -1.0
-    ],
-    [
-     -1.2,
-     0.1
-    ],
-    [
-     -2.1,
-     1.1
-    ],
-    [
-     -2.9,
-     1.9
-    ]
-   ],
-   "rund": true,
-   "umriss": "gerechnet"
+   "fuss": [],
+   "oben": []
   },
   {
    "kurz": "trifelsfelsen",
@@ -597,469 +109,116 @@
     425597,
     5449693
    ],
-   "umkreis_m": 60,
+   "umkreis_m": 90,
    "recherche": "NEU_Pfälzer Felsenland_Trifelsfelsen",
-   "netz_m": 1,
-   "feld_min_m": 10.2,
-   "breite_m": 9.7,
-   "hoehe_m": 15.4,
-   "tiefe": 52,
-   "absatz_m": 6,
+   "netz_m": 0.5,
+   "feld_min_m": 6.3,
+   "breite_m": 11,
+   "hoehe_m": 11,
+   "tiefe": 20,
+   "absatz_m": 4,
    "glatt": 5,
    "mind_hoehe": 8,
    "flanke": 2,
-   "fuss": [
-    [
-     -24.4,
-     43.9
-    ],
-    [
-     -23.8,
-     38.9
-    ],
-    [
-     -23.3,
-     33.9
-    ],
-    [
-     -23.5,
-     28.9
-    ],
-    [
-     -27.6,
-     26.5
-    ],
-    [
-     -31.8,
-     24.6
-    ],
-    [
-     -32.4,
-     19.7
-    ],
-    [
-     -29.7,
-     15.5
-    ],
-    [
-     -27.8,
-     10.8
-    ],
-    [
-     -24.8,
-     6.8
-    ],
-    [
-     -21.0,
-     3.5
-    ],
-    [
-     -17.2,
-     0.2
-    ],
-    [
-     -13.0,
-     -2.7
-    ],
-    [
-     -8.4,
-     -4.8
-    ],
-    [
-     -3.4,
-     -5.7
-    ],
-    [
-     1.6,
-     -5.1
-    ],
-    [
-     4.8,
-     -1.5
-    ],
-    [
-     6.7,
-     3.2
-    ],
-    [
-     7.7,
-     8.1
-    ],
-    [
-     7.6,
-     13.2
-    ],
-    [
-     6.1,
-     18.0
-    ],
-    [
-     4.7,
-     22.8
-    ],
-    [
-     2.3,
-     27.2
-    ],
-    [
-     -1.9,
-     29.9
-    ],
-    [
-     -3.5,
-     34.5
-    ],
-    [
-     -3.1,
-     41.4
-    ]
-   ],
-   "oben": [
-    [
-     -14.1,
-     65.4
-    ],
-    [
-     -13.4,
-     46.8
-    ],
-    [
-     -12.7,
-     41.7
-    ],
-    [
-     -11.2,
-     37.4
-    ],
-    [
-     -10.9,
-     36.9
-    ],
-    [
-     -10.9,
-     36.9
-    ],
-    [
-     -10.8,
-     36.9
-    ],
-    [
-     -10.2,
-     36.2
-    ],
-    [
-     -10.1,
-     36.1
-    ],
-    [
-     -9.3,
-     35.6
-    ],
-    [
-     -9.3,
-     35.6
-    ],
-    [
-     -9.3,
-     35.6
-    ],
-    [
-     -8.7,
-     35.5
-    ],
-    [
-     -8.3,
-     35.5
-    ],
-    [
-     -8.3,
-     35.5
-    ],
-    [
-     -8.3,
-     35.5
-    ],
-    [
-     -8.1,
-     35.5
-    ],
-    [
-     -7.3,
-     35.8
-    ],
-    [
-     -7.3,
-     35.8
-    ],
-    [
-     -7.3,
-     35.8
-    ],
-    [
-     -7.3,
-     35.8
-    ],
-    [
-     -7.3,
-     35.8
-    ],
-    [
-     -7.3,
-     35.8
-    ],
-    [
-     -7.3,
-     35.8
-    ],
-    [
-     -6.5,
-     36.8
-    ],
-    [
-     -3.9,
-     41.3
-    ]
-   ],
-   "umriss": "gerechnet"
+   "fuss": [],
+   "oben": []
   }
  ],
  "linien": {
   "MM_NEU_ASSELSTEIN_FRITZ_MANN_KAMIN": {
    "wand": "asselstein",
-   "bei": [
-    [
-     -19.9,
-     -12.0
-    ]
-   ]
+   "bei": []
   },
   "MM_NEU_ASSELSTEIN_WESTWAND": {
    "wand": "asselstein",
-   "bei": [
-    [
-     -30.0,
-     -21.9
-    ]
-   ]
+   "bei": []
   },
   "MM_NEU_ASSELSTEIN_PFUNDSTEIN_SCHMIDT_RISS": {
    "wand": "asselstein",
-   "bei": [
-    [
-     7.9,
-     20.0
-    ]
-   ]
+   "bei": []
   },
   "MM_NEU_ASSELSTEIN_NORDVERSCHNEIDUNG": {
    "wand": "asselstein",
-   "bei": [
-    [
-     19.3,
-     28.6
-    ]
-   ]
+   "bei": []
   },
   "MM_NEU_ASSELSTEIN_ROLFKAMIN": {
    "wand": "asselstein",
-   "bei": [
-    [
-     -14.1,
-     -20.2
-    ]
-   ]
+   "bei": []
   },
   "MM_NEU_ASSELSTEIN_OSTWAND": {
    "wand": "asselstein",
-   "bei": [
-    [
-     7.3,
-     -2.0
-    ]
-   ]
+   "bei": []
   },
   "MM_NEU_ASSELSTEIN_SUEDOSTKANTE": {
    "wand": "asselstein",
-   "bei": [
-    [
-     -2.7,
-     -11.9
-    ]
-   ]
+   "bei": []
   },
   "MM_NEU_ASSELSTEIN_SCHIFFKANTE": {
    "wand": "asselstein",
-   "bei": [
-    [
-     -24.6,
-     -30.4
-    ]
-   ]
+   "bei": []
   },
   "MM_NEU_ASSELSTEIN_UTOPIA": {
    "wand": "asselstein",
-   "bei": [
-    [
-     -1.6,
-     9.5
-    ]
-   ]
+   "bei": []
   },
   "MM_NEU_ASSELSTEIN_GEGEN_JEDE_VERNUNFT": {
    "wand": "asselstein",
-   "bei": [
-    [
-     -10.6,
-     -1.4
-    ]
-   ]
+   "bei": []
   },
   "MM_NEU_ASSELSTEIN_LEICHTESTER_WEG": {
    "wand": "asselstein",
-   "bei": [
-    [
-     16.7,
-     8.7
-    ]
-   ]
+   "bei": []
   },
-  "MM_NEU_ASSELSTEIN_ABSTIEG": {
-   "wand": "asselstein",
-   "bei": [
-    [
-     25.5,
-     19.7
-    ]
-   ]
-  },
+  "MM_NEU_ASSELSTEIN_ABSTIEG": "folgt:MM_NEU_ASSELSTEIN_LEICHTESTER_WEG",
   "MM_NEU_TEUFELSTISCH_LEICHTESTER_WEG": {
    "wand": "teufelstisch",
-   "bei": [
-    [
-     -5.1,
-     -7.0
-    ]
-   ]
+   "bei": []
   },
   "MM_NEU_TEUFELSTISCH_TEUFELSDACH": {
    "wand": "teufelstisch",
-   "bei": [
-    [
-     -2.2,
-     3.6
-    ]
-   ]
+   "bei": []
   },
   "MM_NEU_TEUFELSTISCH_DAS_VERMAECHTNIS": {
    "wand": "teufelstisch",
-   "bei": [
-    [
-     -4.2,
-     4.2
-    ]
-   ]
+   "bei": []
   },
-  "MM_NEU_TEUFELSTISCH_ABSTIEG": {
-   "wand": "teufelstisch",
-   "bei": [
-    [
-     1.0,
-     -2.8
-    ]
-   ]
-  },
+  "MM_NEU_TEUFELSTISCH_ABSTIEG": "folgt:MM_NEU_TEUFELSTISCH_LEICHTESTER_WEG",
   "MM_NEU_TRIFELS_ALTE_WESTWAND": {
    "wand": "trifelsfelsen",
-   "bei": [
-    [
-     -31.4,
-     24.8
-    ]
-   ]
+   "bei": []
   },
   "MM_NEU_TRIFELS_ALTER_PFEILERWEG": {
    "wand": "trifelsfelsen",
-   "bei": [
-    [
-     -29.9,
-     15.7
-    ]
-   ]
+   "bei": []
   },
   "MM_NEU_TRIFELS_DIAGONALE_PFEILERWEG": {
    "wand": "trifelsfelsen",
-   "bei": [
-    [
-     -24.9,
-     6.9
-    ]
-   ]
+   "bei": []
   },
   "MM_NEU_TRIFELS_NEUER_PFEILERWEG": {
    "wand": "trifelsfelsen",
-   "bei": [
-    [
-     -17.2,
-     0.2
-    ]
-   ]
+   "bei": []
   },
   "MM_NEU_TRIFELS_ABBA_ZAPPA": {
    "wand": "trifelsfelsen",
-   "bei": [
-    [
-     1.6,
-     -5.0
-    ]
-   ]
+   "bei": []
   },
   "MM_NEU_TRIFELS_KLAMOTTE": {
    "wand": "trifelsfelsen",
-   "bei": [
-    [
-     6.8,
-     3.6
-    ]
-   ]
+   "bei": []
   },
   "MM_NEU_TRIFELS_BAERBELWEG": {
    "wand": "trifelsfelsen",
-   "bei": [
-    [
-     -8.4,
-     -4.8
-    ]
-   ]
+   "bei": []
   },
   "MM_NEU_TRIFELS_ZICK_ZACK_WEG": {
    "wand": "trifelsfelsen",
-   "bei": [
-    [
-     -23.4,
-     30.2
-    ]
-   ]
+   "bei": []
   },
   "MM_NEU_TRIFELSFELSEN_LEICHTESTER_WEG": {
    "wand": "trifelsfelsen",
-   "bei": [
-    [
-     7.5,
-     13.7
-    ]
-   ]
+   "bei": []
   },
-  "MM_NEU_TRIFELSFELSEN_ABSTIEG": {
-   "wand": "trifelsfelsen",
-   "bei": [
-    [
-     4.4,
-     23.4
-    ]
-   ]
-  }
- },
- "offen_punkte": [
-  "Die Umrisse der Felsen sind aus den Höhen gerechnet. Die Routen liegen in der Reihenfolge der Recherche in der Wand, ihre genaue Linie ist geschätzt."
- ]
+  "MM_NEU_TRIFELSFELSEN_ABSTIEG": "folgt:MM_NEU_TRIFELSFELSEN_LEICHTESTER_WEG"
+ }
 }

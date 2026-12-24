@@ -369,7 +369,7 @@ def mass(w,lab=None):
     lab=w['lab'] if lab is None else lab;g=lab>=0;l=lab[g];n=int(l.max())+1;S,lo,hi=form.summen(l,w['X'][g],w['Y'][g],w['Z'][g],w['flaeche'][g],n);return form.masse(S,lo-DH/2,hi+DH/2)
 def recherche(s,W):
     """Recherche eines Felsens. Nennen mehrere Felsen dieselbe Datei, bekommt jeder nur seine Routen (linien, wand). Verweise gehen mit ihrem Ziel, Orte und Routen ohne Wand gehören zum ersten"""
-    D=json.load(open(os.path.join(WURZEL,'recherche','massiv_%02d'%s.K['nr'],W['recherche']+'.json'),encoding='utf8'));G=[q for q in s.K['felsen'] if q['recherche']==W['recherche']]
+    D=json.load(open(os.path.join(WURZEL,'recherche','massiv_%02d'%s.K['nr'],W['recherche']+'.json'),encoding='utf8'));D['ziel']=W.get('ziel',D['ziel']);G=[q for q in s.K['felsen'] if q['recherche']==W['recherche']]
     if len(G)<2:return D
     N={k:i for i,q in enumerate(G) for k in [q['kurz']]+[x.get('kurz') for x in q.get('teile',[])]};ich=next(i for i,q in enumerate(G) if q['kurz']==W['kurz']);L=s.K['linien']
     def zu(i,n=0):

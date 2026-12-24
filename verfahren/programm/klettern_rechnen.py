@@ -46,9 +46,11 @@ def umriss(Z,M,x0,y1,laenge=140.,mitte=None):
         D=ndi.distance_transform_edt(ndi.binary_fill_holes(M));steil=np.degrees(np.arctan(np.hypot(*np.gradient(ndi.gaussian_filter(Z,.7)))));innen=ndi.binary_opening(ndi.binary_fill_holes(M)&(steil<50),iterations=1);l,k=ndi.label(innen)
         if k:
             g=l==1+np.argmax(ndi.sum(innen,l,range(1,k+1)))
-            if g.sum()>=20 and Z[g].mean()>np.percentile(Z[M],70):
+            weit=lambda q:max(np.ptp(np.nonzero(q)[0]),np.ptp(np.nonzero(q)[1]))
+            if g.sum()>=20 and Z[g].mean()>np.percentile(Z[M],70) and weit(g)>.6*weit(D>0):
                 C=max(cv2.findContours(g.astype('u1'),cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE)[0],key=len)[:,0].astype(float);C=ndi.gaussian_filter1d(dicht(C,1,max(12,int(lang(C,1)))),1.5,axis=0,mode='wrap');C=C if (C[:,0]*np.roll(C[:,1],-1)-C[:,1]*np.roll(C[:,0],-1)).sum()<=0 else C[::-1];return um(K),um(C),True
-        kern=D>=max(1.,.55*D.max());l,k=ndi.label(kern);g=l==1+np.argmax([Z[l==q].max() for q in range(1,k+1)]);C=max(cv2.findContours(g.astype('u1'),cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE)[0],key=len)[:,0].astype(float)
+        kern=(D>=1)&(D>=.5*ndi.maximum_filter(D,size=2*int(max(3,D.max()))+1));l,k=ndi.label(kern,np.ones((3,3)));g=l==1+np.argmax(ndi.sum(kern,l,range(1,k+1)))      # oben: der Rücken des Felsens, auch wenn er lang und schmal ist
+       ;C=max(cv2.findContours(g.astype('u1'),cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE)[0],key=len)[:,0].astype(float)
         if len(C)<5:C=C.mean(0)+np.array([(math.cos(w),-math.sin(w)) for w in np.linspace(0,2*math.pi,16,endpoint=False)])
         C=dicht(C,1,max(12,int(lang(C,1))));C=C if (C[:,0]*np.roll(C[:,1],-1)-C[:,1]*np.roll(C[:,0],-1)).sum()<=0 else C[::-1];return um(K),um(C),True
     if tief.sum()<6:return None
