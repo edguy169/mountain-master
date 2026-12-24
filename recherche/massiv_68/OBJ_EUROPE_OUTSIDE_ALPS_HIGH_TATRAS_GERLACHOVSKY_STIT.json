@@ -1,0 +1,1499 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_GERLACHOVSKY_STIT",
+ "name": "Gerlachovský štít",
+ "hoehe": 2655,
+ "lat": 49.16403,
+ "lon": 20.13403,
+ "gestein": [
+  {
+   "was": "Gipfelwände",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://tatry.nfo.sk/stitdb.php?mobil=0180"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Gerlachovský štít",
+   "lat": 49.16403,
+   "lon": 20.13403,
+   "z": 2655,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://wikipedia.com/wiki/Gerlachov_Peak"
+  },
+  {
+   "art": "huette",
+   "name": "Sliezsky dom",
+   "lat": 49.1575,
+   "lon": 20.1565,
+   "z": 1670,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.tatry.sk/vystup-na-gerlach-2/"
+  },
+  {
+   "art": "scharte",
+   "name": "Tetmajerovo sedlo",
+   "lat": 49.16533,
+   "lon": 20.13208,
+   "z": 2593,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pl.wikipedia.org/wiki/Prze%C5%82%C4%99cz_Tetmajera"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_GERLACHOVSKY_STIT_VELICKA_PROBA_GERLACHOVSKY_KOTOL",
+   "name": "Velická próba und Gerlachovský kotol",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1874,
+   "erstbegeher": "Mór Déchy, Anton Döller, Josef Schäferling, Paul Schwartz mit Johann Still und Samuel Horvay",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "I bis II (tatryportal.sk)",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Sliezsky dom",
+     "lat": 49.1575,
+     "lon": 20.1565,
+     "z": 1670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kvetnica in der Velická dolina",
+     "lat": 49.164,
+     "lon": 20.153,
+     "z": 1815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Velická próba",
+     "lat": 49.1622,
+     "lon": 20.1475,
+     "z": 2005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sedielko nad Kotlom",
+     "lat": 49.1602,
+     "lon": 20.1412,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Štrbina pod Kotlovým über dem Gerlachovský kotol",
+     "lat": 49.1618,
+     "lon": 20.1385,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gerlachovský štít",
+     "lat": 49.16403,
+     "lon": 20.13403,
+     "z": 2655,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wanderweg in die Velická dolina",
+     "von_z": 1670,
+     "bis_z": 1815,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tatry.sk/vystup-na-gerlach-2/"
+    },
+    {
+     "name": "Pfad unter die Ostwände",
+     "von_z": 1815,
+     "bis_z": 2005,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.tatry.sk/vystup-na-gerlach-2/"
+    },
+    {
+     "name": "Velická próba, steile Stufe mit Ketten",
+     "von_z": 2005,
+     "bis_z": 2030,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://pl.wikipedia.org/wiki/Wielicka_Pr%C3%B3ba"
+    },
+    {
+     "name": "Velický žľab zum Sedielko",
+     "von_z": 2030,
+     "bis_z": 2430,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.tatryportal.sk/tury-horsky-vodca/vystup-na-gerlach-s-horskym-vodcom/"
+    },
+    {
+     "name": "Querung über dem Gerlachovský kotol",
+     "von_z": 2430,
+     "bis_z": 2550,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.tatry.sk/vystup-na-gerlach-2/"
+    },
+    {
+     "name": "Über Rippen und Rinnen zum Gipfel",
+     "von_z": 2550,
+     "bis_z": 2655,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.tatryportal.sk/tury-horsky-vodca/vystup-na-gerlach-s-horskym-vodcom/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pl.wikipedia.org/wiki/Gerlach",
+    "https://pl.wikipedia.org/wiki/Wielicka_Pr%C3%B3ba",
+    "https://www.tatry.sk/vystup-na-gerlach-2/",
+    "https://www.tatryportal.sk/tury-horsky-vodca/vystup-na-gerlach-s-horskym-vodcom/",
+    "https://www.slovakmountainguide.sk/blog/vystup-na-gerlachovsky-stit-s-horskym-vodcom"
+   ],
+   "offen": "31. August 1874. pl.wikipedia vermutet, dass Pfarrer Stolarczyk ein Jahr früher ähnlich ging. Höhen und Lage geschätzt, die Stufe liegt laut Quellen bei 1980 bis 2020 m.",
+   "gesucht": [
+    "Velická próba Gerlachovský štít výstup žľab reťaze Gerlachovský kotol popis trasy prvovýstup",
+    "Gerlach 1874 Déchy Wielicka Próba pierwsze wejście droga przez Gierlachowski Kocioł na szczyt",
+    "Mór Déchy 1874 Gerlach výstup z Velickej doliny Ján Still Horvay žľab opis"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_GERLACHOVSKY_STIT_BATIZOVSKA_PROBA_BATIZOVSKY_ZLAB",
+   "name": "Batizovská próba und Batizovský žľab",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1875,
+   "erstbegeher": "Ján Pastrnák und Ján Ruman Driečny",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "I bis II (summitpost.org)",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Batizovské pleso",
+     "lat": 49.1532,
+     "lon": 20.131,
+     "z": 1884,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schuttterrasse beim Kostolík",
+     "lat": 49.159,
+     "lon": 20.13,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Batizovská próba",
+     "lat": 49.1622,
+     "lon": 20.13,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausweitung im Batizovský žľab",
+     "lat": 49.163,
+     "lon": 20.133,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gerlachovský štít",
+     "lat": 49.16403,
+     "lon": 20.13403,
+     "z": 2655,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad in die Batizovská dolina zur Terrasse",
+     "von_z": 1884,
+     "bis_z": 2100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/through-batizovska-proba/167628"
+    },
+    {
+     "name": "Schutt und Schrofen unter die Stufe",
+     "von_z": 2100,
+     "bis_z": 2250,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/through-batizovska-proba/167628"
+    },
+    {
+     "name": "Batizovská próba, kurze Wandstufe mit Klammern",
+     "von_z": 2250,
+     "bis_z": 2265,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://pl.wikipedia.org/wiki/Baty%C5%BCowiecka_Pr%C3%B3ba"
+    },
+    {
+     "name": "Batizovský žľab",
+     "von_z": 2265,
+     "bis_z": 2450,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/through-batizovska-proba/167628"
+    },
+    {
+     "name": "Steile Felsrinne durch die Gipfelwand",
+     "von_z": 2450,
+     "bis_z": 2655,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/through-batizovska-proba/167628"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sk.wikipedia.org/wiki/Batizovsk%C3%A1_pr%C3%B3ba",
+    "https://pl.wikipedia.org/wiki/Baty%C5%BCowiecka_Pr%C3%B3ba",
+    "https://summitpost.org/through-batizovska-proba/167628",
+    "https://www.horydoly.cz/turiste/klasicky-prechod-gerlachu.html"
+   ],
+   "offen": "Erste Begehung der Stufe 1875. daten/routen.json nennt 1841, dafür fand sich keine Quelle. horydoly.cz nennt 1875 auch Viktor Lorenc, wikiwand erst 1877. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Batizovská próba Gerlachovský štít Batizovský žľab prvovýstup popis zostupu",
+    "Batizovskou próbou 1875 Pastrnák Ruman Lorenz objav najkratšej cesty na Gerlach z Batizovskej doliny",
+    "Batyżowiecka Próba droga na Gerlach żleb Batyżowiecki przebieg 1875 przewodnicy"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_GERLACHOVSKY_STIT_TATARKOVA_PROBA",
+   "name": "Tatarkova próba über das Tetmajerovo sedlo",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Vladimír Tatarka, ausgebaut mit Peter Šperka",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II bis III (sprievodca.ta3.szm.com)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Sliezsky dom",
+     "lat": 49.1575,
+     "lon": 20.1565,
+     "z": 1670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dlhé pleso, Abzweig vom Wanderweg",
+     "lat": 49.1668,
+     "lon": 20.149,
+     "z": 1929,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Tatarkova próba",
+     "lat": 49.1662,
+     "lon": 20.142,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Darmstädterrinne unter dem Sattel",
+     "lat": 49.1656,
+     "lon": 20.135,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tetmajerovo sedlo",
+     "lat": 49.16533,
+     "lon": 20.13208,
+     "z": 2593,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Gerlachovský štít",
+     "lat": 49.16403,
+     "lon": 20.13403,
+     "z": 2655,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wanderweg durch die Velická dolina",
+     "von_z": 1670,
+     "bis_z": 1929,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://dobrodruh.sk/videa/tatarkova-cesta-na-gerlach"
+    },
+    {
+     "name": "Ab in den Talgrund und unter die Stufe",
+     "von_z": 1929,
+     "bis_z": 2100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://sprievodca.ta3.szm.com/zgerlach.html"
+    },
+    {
+     "name": "Tatarkova próba mit Ketten und Stiften",
+     "von_z": 2100,
+     "bis_z": 2140,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.horydoly.cz/tragedie/smrtelny-pad-vedouciho-turisticke-skupiny-z-gerlachu.html"
+    },
+    {
+     "name": "Breite Rinne zum Sattel",
+     "von_z": 2140,
+     "bis_z": 2593,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.horydoly.cz/tragedie/smrtelny-pad-vedouciho-turisticke-skupiny-z-gerlachu.html"
+    },
+    {
+     "name": "Ausgesetzter Grat zum Gipfel",
+     "von_z": 2593,
+     "bis_z": 2655,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.horydoly.cz/tragedie/smrtelny-pad-vedouciho-turisticke-skupiny-z-gerlachu.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://dobrodruh.sk/videa/tatarkova-cesta-na-gerlach",
+    "https://www.horydoly.cz/tragedie/smrtelny-pad-vedouciho-turisticke-skupiny-z-gerlachu.html",
+    "http://sprievodca.ta3.szm.com/zgerlach.html"
+   ],
+   "offen": "Gesicherter Weg laut sprievodca.ta3.szm.com 2001 gebaut. daten/routen.json nennt 1930, das ist nicht belegt. Wann Rinne und Stufe zuerst geklettert wurden, ist offen (teils gemeinsam mit dem Weg von Darmstädter 1899). Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Tatarkova próba Gerlachovský štít prvovýstup Tatarka žľab trasa",
+    "Tatarkova próba Gipsyho ferrata kedy vznikla Vladimír Tatarka rok zaistenia história prvého výstupu cez Tetmajerovo sedlo",
+    "Przełęcz Tetmajera Gerlach pierwsze wejście z Doliny Wielickiej 1895 Chmielowski Wala droga"
+   ],
+   "vor_1963": false
+  },
+  {
+   "id": "ROUTE_GERLACHOVSKY_STIT_MARTINSKY_HREBEN_MARTINOVKA",
+   "name": "Martinovka über den Martinský hrebeň",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1905,
+   "erstbegeher": "Alfred Martin, allein",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "II bis III (summitpost.org)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sliezsky dom",
+     "lat": 49.1575,
+     "lon": 20.1565,
+     "z": 1670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Poľský hrebeň",
+     "lat": 49.1726,
+     "lon": 20.1497,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Velický štít",
+     "lat": 49.1746,
+     "lon": 20.1449,
+     "z": 2318,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Litvorový štít",
+     "lat": 49.1735,
+     "lon": 20.142,
+     "z": 2413,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat zwischen Litvorová veža und Lavínový štít",
+     "lat": 49.169,
+     "lon": 20.134,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zadný Gerlach",
+     "lat": 49.1668,
+     "lon": 20.131,
+     "z": 2616,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tetmajerovo sedlo",
+     "lat": 49.16533,
+     "lon": 20.13208,
+     "z": 2593,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Gerlachovský štít",
+     "lat": 49.16403,
+     "lon": 20.13403,
+     "z": 2655,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wanderweg zum Poľský hrebeň",
+     "von_z": 1670,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://8a.pl/8academy/?p=54041"
+    },
+    {
+     "name": "Grat auf den Velický štít",
+     "von_z": 2200,
+     "bis_z": 2318,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/martinovka-martin-s-route/466976"
+    },
+    {
+     "name": "Gratstück über Scharten zum Litvorový štít",
+     "von_z": 2318,
+     "bis_z": 2413,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/martinovka-martin-s-route/466976"
+    },
+    {
+     "name": "Grattürme und Bänder",
+     "von_z": 2413,
+     "bis_z": 2500,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/martinovka-martin-s-route/466976"
+    },
+    {
+     "name": "Ostflanke und Grat auf den Zadný Gerlach",
+     "von_z": 2500,
+     "bis_z": 2616,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/martinovka-martin-s-route/466976"
+    },
+    {
+     "name": "Hinab ins Tetmajerovo sedlo",
+     "von_z": 2616,
+     "bis_z": 2593,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://karpaty.rocks/pl/zadni-gerlach"
+    },
+    {
+     "name": "Schlussgrat zum Gipfel",
+     "von_z": 2593,
+     "bis_z": 2655,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://horolezectvo.vetroplachmagazin.sk/martinovkou-na-gerlach-394"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://horolezectvo.vetroplachmagazin.sk/martinovkou-na-gerlach-394",
+    "https://www.summitpost.org/martinovka-martin-s-route/466976",
+    "https://8a.pl/8academy/?p=54041",
+    "https://karpaty.rocks/pl/zadni-gerlach"
+   ],
+   "offen": "Erste durchgehende Begehung 15. August 1905. daten/routen.json nennt 1930. Die ursprüngliche Linie weicht teils in die Ostwände des Zadný Gerlach aus. Vom Zadný Gerlach geht es kurz runter ins Tetmajerovo sedlo. Schlussgrat schon 24. August 1895 von Chmielowski und Wala. Gratpunkte, Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Martinovka Gerlach Martinský hrebeň prvovýstup 1905 Martin vodca trasa Poľský hrebeň Zadný Gerlach",
+    "Martinówka Gerlach grań od Polskiego Grzebienia Alfred Martin 1905 opis drogi trudności",
+    "Alfred Martin 1905 Gerlsdorfer Spitze Polnischer Kamm Gratbegehung Erstbegehung Martinweg"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GERLACHOVSKY_STIT_BIRKENMAJER_KUPCZYK",
+   "name": "Ostwand, Weg von Birkenmajer und Kupczyk",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1930,
+   "erstbegeher": "W. Birkenmajer, K. Kupczyk, K. Dorawski, J. A. Szczepański",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "V (wspinanie.pl und climber.com.pl)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Sliezsky dom",
+     "lat": 49.1575,
+     "lon": 20.1565,
+     "z": 1670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Darmstädterrinne",
+     "lat": 49.166,
+     "lon": 20.141,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kessel unter der Ostwand",
+     "lat": 49.1648,
+     "lon": 20.138,
+     "z": 2355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nische neben dem Kamin",
+     "lat": 49.1645,
+     "lon": 20.1362,
+     "z": 2455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat vom Tetmajerovo sedlo",
+     "lat": 49.1644,
+     "lon": 20.1346,
+     "z": 2615,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gerlachovský štít",
+     "lat": 49.16403,
+     "lon": 20.13403,
+     "z": 2655,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg durch die Velická dolina unter die Rinne",
+     "von_z": 1670,
+     "bis_z": 2180,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climber.com.pl/?strona=post&id=410"
+    },
+    {
+     "name": "Darmstädterrinne",
+     "von_z": 2180,
+     "bis_z": 2355,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.climber.com.pl/?strona=post&id=410"
+    },
+    {
+     "name": "Verschneidungen an der Steilstufe",
+     "von_z": 2355,
+     "bis_z": 2455,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.climber.com.pl/?strona=post&id=410"
+    },
+    {
+     "name": "Glatte Platte und Senke",
+     "von_z": 2455,
+     "bis_z": 2520,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climber.com.pl/?strona=post&id=410"
+    },
+    {
+     "name": "Enger Kamin mit Überhang",
+     "von_z": 2520,
+     "bis_z": 2560,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.climber.com.pl/?strona=post&id=410"
+    },
+    {
+     "name": "Senke und links auf den Grat",
+     "von_z": 2560,
+     "bis_z": 2615,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climber.com.pl/?strona=post&id=410"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 2615,
+     "bis_z": 2655,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climber.com.pl/?strona=post&id=410"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.climber.com.pl/?strona=post&id=410",
+    "https://wspinanie.pl/2020/11/rok-1934-nowa-lancuchowka-8-scian-grzegorz_folta-dolina-batyzowiecka-13godzin/"
+   ],
+   "offen": "7. Juli 1930, am selben Tag stritt Stanisławski um die Wand. Rund 300 m Wand. climber.com.pl beschreibt eine heutige Variante (VI+) an der zweiten Stufe. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Gerlach wschodnia ściana od Doliny Wielickiej droga pierwsze przejście Dorawski 1930 opis przebiegu"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GERLACHOVSKY_STIT_KOMIN_SAWICKIEGO",
+   "name": "Westwand durch den Komin Sawickiego",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1934,
+   "erstbegeher": "Jan Sawicki und Jan Gnojek",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "IV (drytooling.pl), V (wspinanie.pl)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Batizovské pleso",
+     "lat": 49.1532,
+     "lon": 20.131,
+     "z": 1884,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg unter dem Kamin",
+     "lat": 49.1622,
+     "lon": 20.1312,
+     "z": 2220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der unteren Eisstufen",
+     "lat": 49.1628,
+     "lon": 20.1322,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Senke unter dem Vyšný Gerlachovský priechod",
+     "lat": 49.1634,
+     "lon": 20.1333,
+     "z": 2520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gerlachovský štít",
+     "lat": 49.16403,
+     "lon": 20.13403,
+     "z": 2655,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg durch die Batizovská dolina",
+     "von_z": 1884,
+     "bis_z": 2220,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/component/tags/tag/gerlach"
+    },
+    {
+     "name": "Stufen und leichteres Gelände, im Winter Eis",
+     "von_z": 2220,
+     "bis_z": 2370,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/component/tags/tag/gerlach"
+    },
+    {
+     "name": "Große Senke, gemeinsam mit anderen Westwandwegen",
+     "von_z": 2370,
+     "bis_z": 2520,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/component/tags/tag/gerlach"
+    },
+    {
+     "name": "Leichter Grat zum Gipfel",
+     "von_z": 2520,
+     "bis_z": 2655,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/component/tags/tag/gerlach"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://drytooling.pl/component/tags/tag/gerlach",
+    "https://wspinanie.pl/2020/11/rok-1934-nowa-lancuchowka-8-scian-grzegorz_folta-dolina-batyzowiecka-13godzin/"
+   ],
+   "offen": "Jahr und Namen aus wspinanie.pl erschlossen (erste Wandbegehungen über der Batizovská dolina 1934), für diesen Kamin nicht wörtlich genannt. Rund 450 m. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Gerlach ściana zachodnia Komin Sawickiego WHP 1678 pierwsze przejście opis",
+    "Komin Sawickiego Gerlach 1932 Jan Sawicki pierwsze przejście zachodniej ściany kto i kiedy",
+    "Gerlach zachodnia ściana pierwsze przejście droga Dolina Batyżowiecka wysokość ściany metrów"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_GERLACHOVSKY_STIT_GALFYHO_CESTA",
+   "name": "Westwand, Gálfyho cesta",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1953,
+   "erstbegeher": "I. Gálfy, F. Gažo, J. Koreň, J. Pikovský",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "V+ (tatry.nfo.sk), heute auch VI",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Batizovské pleso",
+     "lat": 49.1532,
+     "lon": 20.131,
+     "z": 1884,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg rechts vom Puškáš-Pfeiler",
+     "lat": 49.1624,
+     "lon": 20.132,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasboden unter der eigentlichen Wand",
+     "lat": 49.1627,
+     "lon": 20.1325,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der großen Platte",
+     "lat": 49.1632,
+     "lon": 20.1334,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus der Wand",
+     "lat": 49.1638,
+     "lon": 20.1338,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gerlachovský štít",
+     "lat": 49.16403,
+     "lon": 20.13403,
+     "z": 2655,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg durch die Batizovská dolina",
+     "von_z": 1884,
+     "bis_z": 2250,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.tatry.nfo.sk/cesta.php?obr=stity%2F%2F0156%2F%2F01561015.p"
+    },
+    {
+     "name": "Zwei Seillängen leichtes Gelände",
+     "von_z": 2250,
+     "bis_z": 2330,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.tatry.nfo.sk/cesta.php?obr=stity%2F%2F0156%2F%2F01561015.p"
+    },
+    {
+     "name": "Rinne neben der glatten Platte, unter dem roten Überhang",
+     "von_z": 2330,
+     "bis_z": 2440,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "http://www.tatry.nfo.sk/cesta.php?obr=stity%2F%2F0156%2F%2F01561015.p"
+    },
+    {
+     "name": "Gespaltener Block, Risse und Platten",
+     "von_z": 2440,
+     "bis_z": 2550,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "http://www.tatry.nfo.sk/cesta.php?obr=stity%2F%2F0156%2F%2F01561015.p"
+    },
+    {
+     "name": "Leichtere Felsen zum Gipfel",
+     "von_z": 2550,
+     "bis_z": 2655,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.tatry.nfo.sk/cesta.php?obr=stity%2F%2F0156%2F%2F01561015.p"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://www.tatry.nfo.sk/cesta.php?obr=stity%2F%2F0156%2F%2F01561015.p",
+    "https://drytooling.pl/baza/topo/tatry/1235-gerlach-brnenska-cesta",
+    "https://www.tatry.przejscia.pl/en/node/5503"
+   ],
+   "offen": "26. Juli 1953. Erste Winterbegehung 1968. Höhen und Lage geschätzt, der obere Teil ist nur grob beschrieben.",
+   "gesucht": [
+    "Gálfyho cesta Gerlachovský štít západná stena 1953 prvovýstup Gálfy popis V+ komín platne",
+    "Gerlachovský štít západná stena juhozápadná stena prvovýstup horolezecké cesty Batizovská dolina výška steny"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GERLACHOVSKY_STIT_LEICHTESTER_WEG",
+   "name": "Leichtester Weg durch den Batizovský žľab",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "I bis II (summitpost.org)",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Batizovské pleso",
+     "lat": 49.1532,
+     "lon": 20.131,
+     "z": 1884,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schuttterrasse beim Kostolík",
+     "lat": 49.159,
+     "lon": 20.13,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Batizovská próba",
+     "lat": 49.1622,
+     "lon": 20.13,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausweitung im Batizovský žľab",
+     "lat": 49.163,
+     "lon": 20.133,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gerlachovský štít",
+     "lat": 49.16403,
+     "lon": 20.13403,
+     "z": 2655,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad in die Batizovská dolina zur Terrasse",
+     "von_z": 1884,
+     "bis_z": 2100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/through-batizovska-proba/167628"
+    },
+    {
+     "name": "Schutt und Schrofen unter die Stufe",
+     "von_z": 2100,
+     "bis_z": 2250,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/through-batizovska-proba/167628"
+    },
+    {
+     "name": "Batizovská próba, kurze Wandstufe mit Klammern",
+     "von_z": 2250,
+     "bis_z": 2265,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://pl.wikipedia.org/wiki/Baty%C5%BCowiecka_Pr%C3%B3ba"
+    },
+    {
+     "name": "Batizovský žľab",
+     "von_z": 2265,
+     "bis_z": 2450,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/through-batizovska-proba/167628"
+    },
+    {
+     "name": "Steile Felsrinne durch die Gipfelwand",
+     "von_z": 2450,
+     "bis_z": 2655,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/through-batizovska-proba/167628"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/through-batizovska-proba/167628",
+    "https://pl.wikipedia.org/wiki/Baty%C5%BCowiecka_Pr%C3%B3ba"
+   ],
+   "offen": "Kürzester Weg von der Batizovská dolina, auch im Winter üblich. Heute nur mit Bergführer. Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Batizovská próba Gerlachovský štít Batizovský žľab prvovýstup popis zostupu"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_GERLACHOVSKY_STIT_BATIZOVSKA_PROBA_BATIZOVSKY_ZLAB"
+  },
+  {
+   "id": "MM_NEU_GERLACHOVSKY_STIT_ABSTIEG",
+   "name": "Abstieg über die Batizovská próba",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Batizovské pleso",
+     "lat": 49.1532,
+     "lon": 20.131,
+     "z": 1884,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schuttterrasse beim Kostolík",
+     "lat": 49.159,
+     "lon": 20.13,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Batizovská próba",
+     "lat": 49.1622,
+     "lon": 20.13,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausweitung im Batizovský žľab",
+     "lat": 49.163,
+     "lon": 20.133,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gerlachovský štít",
+     "lat": 49.16403,
+     "lon": 20.13403,
+     "z": 2655,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad in die Batizovská dolina zur Terrasse",
+     "von_z": 1884,
+     "bis_z": 2100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/through-batizovska-proba/167628"
+    },
+    {
+     "name": "Schutt und Schrofen unter die Stufe",
+     "von_z": 2100,
+     "bis_z": 2250,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/through-batizovska-proba/167628"
+    },
+    {
+     "name": "Batizovská próba, kurze Wandstufe mit Klammern",
+     "von_z": 2250,
+     "bis_z": 2265,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://pl.wikipedia.org/wiki/Baty%C5%BCowiecka_Pr%C3%B3ba"
+    },
+    {
+     "name": "Batizovský žľab",
+     "von_z": 2265,
+     "bis_z": 2450,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/through-batizovska-proba/167628"
+    },
+    {
+     "name": "Steile Felsrinne durch die Gipfelwand",
+     "von_z": 2450,
+     "bis_z": 2655,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/through-batizovska-proba/167628"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.horydoly.cz/turiste/klasicky-prechod-gerlachu.html",
+    "https://summitpost.org/through-batizovska-proba/167628"
+   ],
+   "offen": "Üblich ist Aufstieg über die Velická próba und Abstieg hier. Gleiche Linie wie ab Batizovské pleso.",
+   "gesucht": [
+    "Batizovská próba Gerlachovský štít Batizovský žľab prvovýstup popis zostupu"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_GERLACHOVSKY_STIT_BATIZOVSKA_PROBA_BATIZOVSKY_ZLAB"
+  }
+ ],
+ "bemerkung_fehlend": "Noch zu suchen: Weg von Stanisławski, Gnojek und Pawłowski (1930, IV, 550 m) am Pośredni Gerlach. Nicht einzeln gesucht: Droga Kurczaba (1962), Brnenská cesta, Puškáš-Pfeiler, weitere Ostwandwege. Erstbesteigung des Gipfels vor 1874 ist nach Weg und Jahr umstritten (1834 Still, 1855, 1872)."
+}
