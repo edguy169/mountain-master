@@ -11,7 +11,7 @@ Der Notfall ist fertig und hochgeladen. Keine Tour endet mehr mit „braucht Hil
 | Rote Prüfung | Was fehlt | Wer |
 |---|---|---|
 | `Jedes_Ereignis_hat_seinen_Platz_und_einen_Satz` | Das neue Ereignis `berg.erkundung_zurueck` aus S4e steht noch nicht in `daten/szenen.json` | S5a |
-| `Jeder_Schluessel_im_Code_hat_einen_englischen_Text…` | Die Prüfung hält sieben Wortanfänge aus dem Code für fehlende Texte (etwa `szene.du_`, `berg.will_`). Mindestens drei davon stehen in `kern/Szenen` | S5a |
+| `Jeder_Schluessel_im_Code_hat_einen_englischen_Text…` | Die Prüfung hält sieben Wortanfänge aus dem Code für fehlende Texte (etwa `szene.du_`, `berg.will_`). Alle sieben stehen in `kern/Szenen` | S5a |
 
 Nach dem Gesamtlauf habe ich den neuesten Stand geholt und nur diese beiden noch einmal laufen lassen, sie waren weiter rot. Unter Windows ist nichts gelaufen.
 
