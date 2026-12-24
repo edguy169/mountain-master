@@ -54,7 +54,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 128.1 Colombian Andes, Nevado del Huila | 1 | 113 | Copernicus 30 m |
 | [x] | 129.1 Colombian Andes, Nevado del Ruiz | 2 | 385 | Copernicus 30 m |
 | [ ] | 223.1 Central Volcanic Zone, Ojos del Salado | 5 | 983 | Copernicus 30 m |
-| [ ] | 224.1 Central Volcanic Zone, Llullaillaco | 1 | 113 | Copernicus 30 m |
+| [x] | 224.1 Central Volcanic Zone, Llullaillaco | 1 | 113 | Copernicus 30 m |
 | [ ] | 225.1 Central Volcanic Zone, Monte Pissis | 2 | 448 | Copernicus 30 m |
 | [ ] | 246.1 Cordillera Occidental | 3 | 493 | Copernicus 30 m |
 | [ ] | 228.1 Central Mexican Volcanoes, Popocatépetl | 2 | 287 | Copernicus 30 m |
