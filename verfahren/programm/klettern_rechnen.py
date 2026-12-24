@@ -50,7 +50,7 @@ def umriss(Z,M,x0,y1,laenge=140.,mitte=None):
             if g.sum()>=20 and Z[g].mean()>np.percentile(Z[M],70) and weit(g)>.6*weit(D>0):
                 C=max(cv2.findContours(g.astype('u1'),cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE)[0],key=len)[:,0].astype(float);C=ndi.gaussian_filter1d(dicht(C,1,max(12,int(lang(C,1)))),1.5,axis=0,mode='wrap');C=C if (C[:,0]*np.roll(C[:,1],-1)-C[:,1]*np.roll(C[:,0],-1)).sum()<=0 else C[::-1];return um(K),um(C),True
         kern=(D>=1)&(D>=.5*ndi.maximum_filter(D,size=2*int(max(3,D.max()))+1));l,k=ndi.label(kern,np.ones((3,3)));g=l==1+np.argmax(ndi.sum(kern,l,range(1,k+1)))      # oben: der Rücken des Felsens, auch wenn er lang und schmal ist
-       ;C=max(cv2.findContours(g.astype('u1'),cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE)[0],key=len)[:,0].astype(float)
+        C=max(cv2.findContours(g.astype('u1'),cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE)[0],key=len)[:,0].astype(float)
         if len(C)<5:C=C.mean(0)+np.array([(math.cos(w),-math.sin(w)) for w in np.linspace(0,2*math.pi,16,endpoint=False)])
         C=dicht(C,1,max(12,int(lang(C,1))));C=C if (C[:,0]*np.roll(C[:,1],-1)-C[:,1]*np.roll(C[:,0],-1)).sum()<=0 else C[::-1];return um(K),um(C),True
     if tief.sum()<6:return None
@@ -100,6 +100,7 @@ def rechnen(K,nur=None,bei=None,umkreis=None):
             for _ in range(n):v=np.maximum.accumulate(v)*.5+np.minimum.accumulate(v[::-1])[::-1]*.5
             x=np.clip(np.sort(v),lo,max(lo,ge-lo-(n-1)*ab))+np.arange(n)*ab
             for q,(_,i_) in zip(x,r_):q=min(q,s[-1]);J['linien'][i_]['bei']=[[round(float(np.interp(q,s,a[:,k])-nu[k]),1) for k in (0,1)]]
+        if n:e['streifen']=[dict(name=i_,bei=J['linien'][i_]['bei'][0]) for _,i_ in r_]      # je Route ein eigener Streifen Felder
         gm=lab==i;zz=np.where(ndi.binary_dilation(gm,iterations=4),Z,-1e9);ii,jj=np.unravel_index(np.argmax(zz),Z.shape);gp=next((q for q in J['gipfel'] if q['id']==D.get('ziel')),None)
         if gp and sum(q['recherche']==e['recherche'] for q in J['felsen'])==1:lo_,la_=TI.transform(x0+jj+.5,y1-ii-.5);gp.update(lat=round(la_,6),lon=round(lo_,6),z=round(float(Z[ii,jj])))
         mi=a.mean(0)-nu;print('%s: %s, Höhe %d m, Fuß %d m lang, Mitte %d m Ost %d m Nord vom Nullpunkt, Höhen %d bis %d, %d Routen (Abstand %.0f m)'%(e['kurz'],'Turm' if zu else 'Wand nach %d Grad'%round(math.degrees(math.atan2(*(a.mean(0)-b.mean(0))))%360),h,ge,*mi,Z[gm].min(),Z[gm].max(),n,ab),'| ACHTUNG eng, laenge_m größer oder zweiter Fels' if n and ab<7 else '')
