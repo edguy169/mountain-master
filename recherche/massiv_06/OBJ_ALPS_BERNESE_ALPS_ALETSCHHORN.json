@@ -617,8 +617,8 @@
    "wichtig": "B",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "AD II (GlobalSummitGuide), im Tourenbericht ohne Gradangabe",
    "grad_uiaa": "II",
    "wert_fels": 2,
@@ -795,9 +795,10 @@
     "https://en.wikipedia.org/wiki/Aletschhorn",
     "https://summitpost.org/konkordia-hut/266112",
     "https://jungfrauregion.swiss/en/map/detail/hollandia-hut-sac-6671cd22-22f4-4526-a1f6-7b64e0d07b8e.html",
-    "https://www.wikipedia.org/wiki/L%C3%B6tschenl%C3%BCcke"
+    "https://www.wikipedia.org/wiki/L%C3%B6tschenl%C3%BCcke",
+    "https://www.sac-cas.ch/de/die-alpen/gebirgssoldaten-in-fels-und-eis-5439/"
    ],
-   "offen": "Jahr und Erstbegeher des Westnordwestgrats sind in keiner gelesenen Quelle genannt (acht Suchen, auch auf Deutsch). Der Platzhalter 1915 in daten/routen.json („Ludwig Günther“, Quelle „gewürfelt“) ist nicht belegt, das Jahr bleibt offen. Der Verlauf ist aus dem Tourenbericht von Crauwels (2024) und GlobalSummitGuide gelegt: Hollandiahütte (3238 m) zur Lötschenlücke (Wikipedia 3153 m, runter von der Hütte, hier ist die Lötschenlücke der Start), Nordwand des Sattelhorns (Gipfel nach SummitPost und GlobalSummitGuide 3744 m), Ostgrat zum Kleinen Aletschhorn (3745 m), dann Fuß des Aletschhorns und die letzten rund 100 m gemischt mit Granit. Die Quelle nennt keine Hangneigung und keinen Grad, die Werte sind geschätzt (Nordwand 45 Grad, im Bericht lockerer Tiefschnee). Zwischen Sattelhorn und Kleinem Aletschhorn liegt im Raster eine Lücke auf rund 3470 m, dort sinkt die Höhe (runter im Wegpunkt und im Abschnitt, Höhe aus dem Raster, die Quelle nennt sie nicht). Hollandiahütte und Konkordiahütte liegen nicht auf der Strecke. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfel liest dort 4144 statt 4194 m). Die Zwischenhöhen der Abschnitte sind gleichmäßig verteilt, wo keine Quelle Höhen nennt.",
+   "offen": "Jahr und Erstbegeher des Westnordwestgrats sind in keiner gelesenen Quelle genannt (acht Suchen, auch auf Deutsch). Der Platzhalter 1915 in daten/routen.json („Ludwig Günther“, Quelle „gewürfelt“) ist nicht belegt, das Jahr bleibt offen. Der Verlauf ist aus dem Tourenbericht von Crauwels (2024) und GlobalSummitGuide gelegt: Hollandiahütte (3238 m) zur Lötschenlücke (Wikipedia 3153 m, runter von der Hütte, hier ist die Lötschenlücke der Start), Nordwand des Sattelhorns (Gipfel nach SummitPost und GlobalSummitGuide 3744 m), Ostgrat zum Kleinen Aletschhorn (3745 m), dann Fuß des Aletschhorns und die letzten rund 100 m gemischt mit Granit. Die Quelle nennt keine Hangneigung und keinen Grad, die Werte sind geschätzt (Nordwand 45 Grad, im Bericht lockerer Tiefschnee). Zwischen Sattelhorn und Kleinem Aletschhorn liegt im Raster eine Lücke auf rund 3470 m, dort sinkt die Höhe (runter im Wegpunkt und im Abschnitt, Höhe aus dem Raster, die Quelle nennt sie nicht). Hollandiahütte und Konkordiahütte liegen nicht auf der Strecke. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfel liest dort 4144 statt 4194 m). Die Zwischenhöhen der Abschnitte sind gleichmäßig verteilt, wo keine Quelle Höhen nennt. Nachtrag 1963. vor_1963 true, weil ein Bericht in Die Alpen 1940 (Bracher, Gebirgssoldaten) das Sattelhorn als einen der gängigen Aufstiege auf das Aletschhorn nennt. Das Jahr der ersten Begehung bleibt offen.",
    "gesucht": [
     "Aletschhorn Normalweg Südwestgrat Oberaletschhütte Beichpass SAC Routenportal",
     "Aletschhorn Hasler Rippe Erstbegehung Nordostgrat Konkordiahütte Geschichte",
@@ -815,9 +816,11 @@
     "Abruf https://en.wikipedia.org/wiki/Aletschhorn",
     "Abruf https://summitpost.org/konkordia-hut/266112",
     "Treffer https://jungfrauregion.swiss/en/map/detail/hollandia-hut-sac-6671cd22-22f4-4526-a1f6-7b64e0d07b8e.html",
-    "Treffer https://www.wikipedia.org/wiki/L%C3%B6tschenl%C3%BCcke"
+    "Treffer https://www.wikipedia.org/wiki/L%C3%B6tschenl%C3%BCcke",
+    "Aletschhorn Westnordwestgrat Sattelhorn Erstbegehung Jahr Aletschhorn Gratroute von der Hollandiahütte erstmals",
+    "Aletschhorn Westgrat Sattelhorn Überschreitung erstmals begangen SAC Geschichte"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
   },
   {
@@ -1233,8 +1236,8 @@
    "wichtig": "B",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "ZS, Mittel (Bergwelten), Rinne rund 45 Grad",
    "grad_uiaa": "II",
    "wert_fels": 2,
@@ -1439,9 +1442,10 @@
     "https://www.bergwelten.com/t/b/35355",
     "https://globalsummitguide.com/mountains-aletschhorn-switzerland-routes/",
     "https://en.wikipedia.org/wiki/Aletschhorn",
-    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/24/alpine_tour/66/"
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/24/alpine_tour/66/",
+    "https://www.sac-cas.ch/de/die-alpen/gebirgssoldaten-in-fels-und-eis-5439/"
    ],
-   "offen": "Jahr und Erstbegeher des Südsüdostgrats sind in keiner gelesenen Quelle genannt (Wikipedia erwähnt nur den Gendarm bei 3948 m, Bergwelten nennt den Weg ohne Geschichte). Der Platzhalter 1905 in daten/routen.json („Martin Keller“, Quelle „gewürfelt“) ist nicht belegt, das Jahr bleibt offen. Der Verlauf ist die Beschreibung von Bergwelten: von der Hütte nach Norden über Leitern und Moränen auf den Ostrand des Oberaletschgletschers, entlang der Markierungen zum Fuß der Felsen, Felsrippe zu Punkt 3101, leichtes Gelände zu Punkt 3396, dann auf dem Gletscher nach Nordosten zum großen Couloir bei Punkt 3947, über Fels oder Firn auf den Südsüdostgrat und zum Gipfel (4193 m). Schlüsselstelle ist die Schnee- oder Eisrinne (rund 45 Grad). Die Hütte liegt über dem Gletscher, deshalb sinkt die Höhe am Anfang (runter, siehe Südwestsporn). Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfel liest dort 4144 statt 4194 m). Die Zwischenhöhen der Abschnitte sind gleichmäßig verteilt, wo keine Quelle Höhen nennt.",
+   "offen": "Jahr und Erstbegeher des Südsüdostgrats sind in keiner gelesenen Quelle genannt (Wikipedia erwähnt nur den Gendarm bei 3948 m, Bergwelten nennt den Weg ohne Geschichte). Der Platzhalter 1905 in daten/routen.json („Martin Keller“, Quelle „gewürfelt“) ist nicht belegt, das Jahr bleibt offen. Der Verlauf ist die Beschreibung von Bergwelten: von der Hütte nach Norden über Leitern und Moränen auf den Ostrand des Oberaletschgletschers, entlang der Markierungen zum Fuß der Felsen, Felsrippe zu Punkt 3101, leichtes Gelände zu Punkt 3396, dann auf dem Gletscher nach Nordosten zum großen Couloir bei Punkt 3947, über Fels oder Firn auf den Südsüdostgrat und zum Gipfel (4193 m). Schlüsselstelle ist die Schnee- oder Eisrinne (rund 45 Grad). Die Hütte liegt über dem Gletscher, deshalb sinkt die Höhe am Anfang (runter, siehe Südwestsporn). Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfel liest dort 4144 statt 4194 m). Die Zwischenhöhen der Abschnitte sind gleichmäßig verteilt, wo keine Quelle Höhen nennt. Nachtrag 1963. vor_1963 true, weil ein Bericht in Die Alpen 1940 (Bracher) den Abstieg eines ganzen Militärkurses über den Südsüdostgrat nach Oberaletsch beschreibt. Der Grat war also vor 1963 begangen, das Jahr der ersten Begehung bleibt offen.",
    "gesucht": [
     "Aletschhorn Normalweg Südwestgrat Oberaletschhütte Beichpass SAC Routenportal",
     "Aletschhorn Hasler Rippe Erstbegehung Nordostgrat Konkordiahütte Geschichte",
@@ -1457,9 +1461,11 @@
     "Abruf https://www.bergwelten.com/t/b/35355",
     "Abruf https://globalsummitguide.com/mountains-aletschhorn-switzerland-routes/",
     "Abruf https://en.wikipedia.org/wiki/Aletschhorn",
-    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/24/alpine_tour/66/"
+    "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/24/alpine_tour/66/",
+    "Aletschhorn Südsüdostgrat Oberaletschhütte Erstbegehung Jahr",
+    "Aletschhorn Oberaletschhütte Aufstieg über den Südsüdostgrat Couloir P. 3947 Bericht"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
   },
   {

@@ -147,7 +147,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
 
 - [ ] Bietschhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_BIETSCHHORN.json`
   - Südostgrat (`ROUTE_BIETSCHHORN_SOUTHEAST_RIDGE`)
-- [ ] Aletschhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_ALETSCHHORN.json`
+- [x] Aletschhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_ALETSCHHORN.json`
   - Westnordwestgrat über das Sattelhorn von der Hollandiahütte (`ROUTE_ALETSCHHORN_WEST_NORTHWEST_RIDGE`)
   - Südsüdostgrat von der Oberaletschhütte (Überschreitung mit Abstieg über den Südwestgrat) (`ROUTE_ALETSCHHORN_SOUTHEAST_RIDGE`)
 - [ ] Finsteraarhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_FINSTERAARHORN.json`
