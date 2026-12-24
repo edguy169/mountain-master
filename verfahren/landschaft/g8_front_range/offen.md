@@ -7,7 +7,7 @@ Stand 24.12.2026, erster Bau (Auftrag G8). Beide Prüfungen sagen ja (`FERTIG: j
 | Was | Wert |
 |---|---|
 | Fläche des Stücks | 246,9 km² (Kartenliste 178 km², geschätzt) |
-| Felder | 67.032, davon 59.564 im Gelände und 7.468 in 426 Wandnetzen |
+| Felder | 66.965, davon 59.832 im Gelände und 7.133 in 407 Wandnetzen |
 | Routen | 19 an 2 Bergen (Longs Peak 13, Petit Grepon 6), dazu 3 Verweise. Keine fiel aus der Karte |
 | Nebengipfel | 30, alle mit Namen |
 | Datenmenge | 26,4 MB |
@@ -38,4 +38,5 @@ Stand 24.12.2026, erster Bau (Auftrag G8). Beide Prüfungen sagen ja (`FERTIG: j
 ## Fehlt
 
 - Notch Couloir, Keyhole Ridge und die übrigen Routen am Diamond stehen nicht in der Recherche.
-- Neben der Spitze des Petit Grepon und an Nachbartürmen stehen in der Ansicht noch einzelne Zacken und schmale Lücken zwischen Wand und grobem Gelände.
+- **Türme über dem Sky Pond.** Sharkstooth, Saber, Foil und Moon zeigt das Gelände mit 4 m, ohne eigene Wand von vorn. Aus der Nähe sind ihre Kanten eckig.
+- **Petit Grepon.** Die Schneide hat Stufen von 1 m, der Übergang vom Netz zum Gelände ist als feine gezackte Linie zu sehen. Aus rund 700 m steht an der Kante eine dünne dunkle Punktlinie.

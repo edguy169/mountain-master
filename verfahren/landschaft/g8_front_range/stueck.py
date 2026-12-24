@@ -227,24 +227,22 @@ def felsfarbe(M):
     c=np.clip(M.bild[um],0,1);hl=c.mean(1);c=c[hl>=np.percentile(hl,50)];return c.mean(0).tolist(),int(um.sum())
 def unterbau(M):
     """Gelaende unter einer Nadel (nur Ausgabe, Felder und Werte bleiben): das Gitter von 4 m ist dafuer zu grob, seine schraegen Dreiecke schauten als Splitter neben dem Netz heraus. Unter dem Netz liegt es
-    deshalb auf dem tiefsten Punkt im Umkreis von 12 m, an der Schneide bleibt es, wo es ist, und am Fuss reicht es genau bis zum Netz. Rueckgabe: Zeilen, Spalten, Hoehen im ganzen Raster"""
+    deshalb auf der Hoehe des Wandfusses, vor dem Fuss nie hoeher als der Fuss. Nur entlang der Schneide bleibt innen ein schmaler Ruecken knapp unter dem Netz (die Pruefung verlangt Gelaende an jedem Rand),
+    und am hinteren Ende, wo die Nadel am Berg haengt, bleibt der Fels, wie er ist. Rueckgabe: Zeilen, Spalten, Hoehen im ganzen Raster"""
     import cv2
+    from scipy.spatial import cKDTree
     z=M.z;neu=z.copy();res=M.res
+    M.ansicht_frei=[]
     for w in M.W:
         if w['W'].get('art')!='nadel':continue
-        q=np.zeros(z.shape,'u1');M.fuellen(q,w);q=(q>0)&M.maske&~M.aus;neu[q]=ndi.minimum_filter(z,7)[q];g=w['g'];nu=g.shape[1];u=np.arange(nu);un=g.argmax(0);ob=g.shape[0]-1-g[::-1].argmax(0)
-        i=np.round(w['Y'][un,u]/res).astype(int);j=np.round(w['X'][un,u]/res).astype(int);np.maximum.at(neu,(i,j),(w['h0']+un*w['dh']+.3).astype('f4'))
-        for _ in range(3):
-            r=g&~ndi.binary_erosion(g,np.ones((3,3)),border_value=0);v,u_=np.nonzero(r);h=w['h0']+v*w['dh'];i=np.floor(w['Y'][v,u_]/res).astype(int);j=np.floor(w['X'][v,u_]/res).astype(int);A=np.stack([i,i+1,i,i+1]);B_=np.stack([j,j,j+1,j+1]);qz=neu[A,B_];s_=h>qz.max(0)+w['dh']+1
-            if not s_.any():break
-            neu[A[:,s_],B_[:,s_]]=np.maximum(neu[A[:,s_],B_[:,s_]],z[A[:,s_],B_[:,s_]])
-    for _ in range(6 if (neu!=z).any() else 0):      # wo dadurch der Rand irgendeines Netzes nicht mehr am Gelaende laege, bleibt das Gelaende, wie es war
-        weg=0
-        for w in M.W:
-            g=w['g'];r=g&~ndi.binary_erosion(g,np.ones((3,3)),border_value=0);v,u_=np.nonzero(r);h=w['h0']+v*w['dh'];i=np.clip(np.floor(w['Y'][v,u_]/res).astype(int),0,M.ny-2);j=np.clip(np.floor(w['X'][v,u_]/res).astype(int),0,M.nx-2);A=np.stack([i,i+1,i,i+1]);B_=np.stack([j,j,j+1,j+1]);qz=neu[A,B_]
-            s_=((h>qz.max(0)+w['dh']+1.5)|(h<qz.min(0)-w['dh']-1.5))&(neu[A,B_]!=z[A,B_]).any(0)
-            if s_.any():neu[A[:,s_],B_[:,s_]]=z[A[:,s_],B_[:,s_]];weg+=int(s_.sum())
-        if not weg:break
+        g=w['g'];nu=g.shape[1];u=np.arange(nu);un=g.argmax(0);fx,fy=w['X'][un,u],w['Y'][un,u];fz=w['fuss_z'];q=np.zeros(z.shape,'u1');M.fuellen(q,w);q=q>0
+        i0,i1=int(np.nanmin(w['Y'])/res)-4,int(np.nanmax(w['Y'])/res)+5;j0,j1=int(np.nanmin(w['X'])/res)-4,int(np.nanmax(w['X'])/res)+5;ii,jj=np.mgrid[i0:i1,j0:j1];xy=np.stack([jj.ravel()*res,ii.ravel()*res],1);d,k=cKDTree(np.stack([fx,fy],1)).query(xy);d=d.reshape(ii.shape);k=k.reshape(ii.shape)
+        ka=cKDTree(w['achse']).query(xy)[1].reshape(ii.shape);am_ende=np.minimum(ka,nu-1-ka)*w['ds']<float(w['W'].get('ende_m',6.));M.ansicht_frei.append((i0+M.fen[0]-6,i1+M.fen[0]+6,j0+M.fen[2]-6,j1+M.fen[2]+6));inn=q[i0:i1,j0:j1]&~am_ende;vor=~q[i0:i1,j0:j1]&(d<1.3*res)&~am_ende;t=neu[i0:i1,j0:j1];t[inn]=np.minimum(t[inn],fz[k][inn]-.5);t[vor]=np.minimum(t[vor],fz[k][vor]+.4)
+        for lauf in range(4):      # Rand des Netzes: wo das Gelaende in seiner Zelle zu tief laege, kommt die Ecke, die am weitesten im Fels liegt, bis knapp unter den Rand
+            r=g&~ndi.binary_erosion(g,np.ones((3,3)),border_value=0);v,u_=np.nonzero(r);h=w['h0']+v*w['dh'];i=np.floor(w['Y'][v,u_]/res).astype(int);j=np.floor(w['X'][v,u_]/res).astype(int);A=np.stack([i,i+1,i,i+1]);B_=np.stack([j,j,j+1,j+1]);fehl=h-neu[A,B_].max(0)-w['dh']-2.7
+            for n_ in np.flatnonzero(fehl>0):
+                if h[n_]-neu[A[:,n_],B_[:,n_]].max()-w['dh']-2.7<=0:continue
+                e=np.argmin(cKDTree(w['achse']).query(np.stack([B_[:,n_]*res,A[:,n_]*res],1))[0]);neu[A[e,n_],B_[e,n_]]=h[n_]-w['dh']-2.6
     # Maske 255: die Ansicht schiebt das Gelaende 16 m in den Berg und 9 m nach unten. An einer Schneide kaeme es auf der anderen Seite wieder heraus, dort gilt 160 (gehoert zum Netz, wird nicht verschoben)
     MB=M.maske_bild;ii,jj=np.nonzero(MB>200);gy,gx=np.gradient(ndi.gaussian_filter(z,1),res);l_=np.hypot(gx,gy)+1e-6;duenn=np.zeros(len(ii),bool)
     for w_ in (8.,12.,16.,20.):duenn|=M.zbei(jj*res+gx[ii,jj]/l_[ii,jj]*w_,ii*res+gy[ii,jj]/l_[ii,jj]*w_)<z[ii,jj]-4
@@ -275,7 +273,7 @@ def bau_einheit(nr,e,nur_routen=False):
             if m.any():q['liste'].append(dict(name=a['name'],wand=w['kurz'],mitte=[round(float(w['X'][m].mean())+dx,1),round(float(w['Y'][m].mean())+dy,1),round(float(w['Z'][m].mean()),1)],blick_grad=a['blick_grad'],breite=round(float(a['s'][1]-a['s'][0]) if abs(a['s'][0])<1e8 else w['nu']*w['ds']),hoehe=round(float(w['Z'][m].max()-w['Z'][m].min())),s=a['s']))
         q['bild']=M.ansicht_bild(w,baum,aid,ast,ids.astype(np.uint32)) if (q['selbst'] and q['liste']) else None;W.append(q)
     ff=M.felsfarbe;zu_=unterbau(M)
-    E=dict(einheit=e,z_unter=zu_,fen=M.fen,n0=int(M.n0),nf=int(M.nf),F=M.F,P=M.P,Pl=M.Pl,Pdz=M.Pdz,ids=ids,maske_bild=M.maske_bild,W=W,routen=M.routen_out,raus=M.raus,verschoben=M.verschoben,orte=M.orte,dx=dx,dy=dy,felsfarbe=ff,reste=getattr(M,'reste',0),grenzreste=getattr(M,'grenzreste',[]),
+    E=dict(einheit=e,z_unter=zu_,ansicht_frei=M.ansicht_frei,fen=M.fen,n0=int(M.n0),nf=int(M.nf),F=M.F,P=M.P,Pl=M.Pl,Pdz=M.Pdz,ids=ids,maske_bild=M.maske_bild,W=W,routen=M.routen_out,raus=M.raus,verschoben=M.verschoben,orte=M.orte,dx=dx,dy=dy,felsfarbe=ff,reste=getattr(M,'reste',0),grenzreste=getattr(M,'grenzreste',[]),
         sekunden=round(time.time()-t0),speicher_mb=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024),warn=getattr(M,'routen_warn',[]),verdeckt=getattr(M,'verdeckt',[]),geraten=getattr(M,'geraten',[]),gesperrt=getattr(M,'sperren',None))
     pickle.dump(E,open(arbeit(nr)+'einheit_%02d.pkl'%e,'wb'),protocol=4);print('Einheit',e,'fertig: Felder',E['nf'],'davon Gelände',E['n0'],'Wandnetze',len(W),'Routen',len(E['routen']),'Sekunden',E['sekunden'],'Speicher MB',E['speicher_mb'],flush=True)
 def routen_verbinden(routen,P,F,raus,verschoben):
@@ -354,7 +352,7 @@ def zusammen(nr,nur=None):
     lok=lambda la,lo:(lambda X,Y:(((X-aff[2])/aff[0]-.5)*res,((Y-aff[5])/aff[4]-.5)*res))(*T.transform(lo,la));welt=lambda x,y:TI.transform((x/res+.5)*aff[0]+aff[2],(y/res+.5)*aff[4]+aff[5])[::-1]
     for d in ('gelaende','waende'):
         shutil.rmtree(O+d,ignore_errors=True);os.makedirs(O+d)
-    unter=[]      # Gelaende unter den Netzen (unterbau)
+    frei_a=[];unter=[]      # Gelaende unter den Netzen (unterbau)
     # 1. Zahlen je Einheit
     zahl={}
     for e in NE:
@@ -376,6 +374,7 @@ def zusammen(nr,nur=None):
         if E['felsfarbe']:ff.append(E['felsfarbe'])
         warn+=E['warn']
         if E.get('z_unter') is not None:unter.append(E['z_unter'])
+        frei_a+=E.get('ansicht_frei',[])
         # Wandnetze und Bilder von vorn dieser Einheit in je eine Datei
         wk=[];wb=[];wv=0;ak=[];ab=[];av=0;di=len(dateien);kz=lambda k:'e%02d%s'%(e,k)
         for w in E['W']:
@@ -459,7 +458,9 @@ def zusammen(nr,nur=None):
         inn=np.zeros(z.shape,bool);inn[max(i0+1,0):max(i1-1,0),max(j0+1,0):max(j1-1,0)]=True;ra&=~inn;del inn;ii,jj=np.nonzero(ra);z[ii,jj]=ZB[ii-i0,jj-j0];immer=np.zeros(z.shape,bool);immer[max(i0-3,0):i1+3,max(j0-3,0):j1+3]=True;immer[max(i0+2,0):max(i1-2,0),max(j0+2,0):max(j1-2,0)]=False;del ra,ZB
     for i_,j_,v_ in unter:z[i_,j_]=v_
     stufen,vorh,z0,zs,mb_,stz,anteil=PK.gelaende(O,z,ids,res,F=F,maske=MB,dom=dom,punkte=punkte,linien=linien,da=dom>0,bild=img,bild_bis=bis,bild_kb=kb,immer=immer);mb+=mb_;hat_bild=img is not None;del img
-    cv2.imwrite(O+'gelaende/maske.png',MB);cv2.imwrite(O+'gelaende/maske_ansicht.png',MB[:ny//2*2,:nx//2*2].reshape(ny//2,2,nx//2,2).max((1,3)));cv2.imwrite(O+'gelaende/gebiet.png',(drin*255).astype('u1'));zmin,zmax=float(z[dom>0].min()),float(z[dom>0].max());del z,ids
+    cv2.imwrite(O+'gelaende/maske.png',MB);MBA=MB.copy()
+    for a_,b_,c_,d_ in frei_a:MBA[a_:b_,c_:d_]=0      # um eine Nadel zeigt die Ansicht das Gelaende ganz gewoehnlich: unter dem Netz liegt es schon tiefer, und nach hinten geschoben liesse es daneben helle Schlitze offen
+    cv2.imwrite(O+'gelaende/maske_ansicht.png',MBA[:ny//2*2,:nx//2*2].reshape(ny//2,2,nx//2,2).max((1,3)));cv2.imwrite(O+'gelaende/gebiet.png',(drin*255).astype('u1'));zmin,zmax=float(z[dom>0].min()),float(z[dom>0].max());del z,ids
     # 6. Felder, Nachbarn, Routen, Orte, Kopf
     sp=[];von=0
     for f_ in ('felder.bin','nachbarn.bin','felder.mmf','nachbarn.mmn'):

@@ -217,20 +217,31 @@ class Massiv:
         for u in range(nu):
             z=Z[u];mn=np.minimum.accumulate(z);st=np.flatnonzero(z>mn+W.get('rinne_m',4.));e=int(st[0]) if len(st) else len(z);flach=np.flatnonzero((np.arange(len(z))>=16)&(z-np.r_[z[16:],np.full(16,z[-1])]<8*math.tan(math.radians(W.get('fuss_grad',45))))&(z<z.max()-W.get('fuss_tief',60)));e=min(e,int(flach[0])+1) if len(flach) else e;e=max(e,3)
             e=int(np.argmin(z[:e]))+1;h=np.maximum.accumulate(z[:e][::-1])[::-1];TT.append(h);ob[u]=h[0];un[u]=h[-1]
-        ob=np.maximum(ob,ndi.grey_closing(ob,5,mode='nearest')-1.5*dh)      # enge Kerben in der Schneide (bis 4 Säulen) nicht tiefer als drei Punkte, sonst entstehen Schlitze
-        un=ndi.grey_closing(un,15,mode='nearest');un=np.maximum(un,ndi.gaussian_filter1d(un,2.5,mode='nearest'));      # unterer Rand ohne Zipfel
-        h0=np.floor(un.min()/dh)*dh;nv=int(np.ceil((ob.max()-h0)/dh))+1;hh=h0+np.arange(nv)*dh;WX=np.full((nv,nu),np.nan,'f4');WY=WX.copy();WT=WX.copy()
+        un=ndi.grey_closing(un,15,mode='nearest');un=np.maximum(un,ndi.gaussian_filter1d(un,2.5,mode='nearest'))      # unterer Rand ohne Zipfel
+        for _ in range(nu):      # der Fuß springt von Säule zu Säule höchstens so weit, sonst steht dort ein abgeschnittener Absatz
+            m_=np.maximum(np.r_[un[1:],un[-1]],np.r_[un[0],un[:-1]])-W.get('fuss_sprung',1.5)*ds
+            if not (m_>un).any():break
+            un=np.maximum(un,m_)
+        tief=W.get('schuerze_m',3.);h0=np.floor((un.min()-tief)/dh)*dh;nv=int(np.ceil((ob.max()-h0)/dh))+2;hh=h0+np.arange(nv)*dh;WX=np.full((nv,nu),np.nan,'f4');WY=WX.copy();WT=WX.copy()
+        # Oben laufen beide Seiten auf der Schneide in denselben Punkten zusammen (auch eine Stufe hoeher, wenn die Saeule daneben hoeher ist), so ist die Spitze zu. Unten reicht das Netz als Schuerze gerade in den Boden
+        kap=np.ceil(ob/dh-1e-6)*dh;kap=np.maximum(kap,ndi.grey_closing(kap,7,mode='nearest')-2*dh);kap=ndi.maximum_filter1d(kap,3,mode='nearest')      # enge Kerben hoechstens zwei Punkte tief, sonst zaehlen sie als Schlitze
         for u in range(nu):
-            h=TT[u];sel=(hh>=un[u]-.01)&(hh<=max(ob[u]+.6*dh,un[u]+dh));k=np.interp(-np.minimum(hh[sel],h[0]),-(h-1e-4*np.arange(len(h))),tt[:len(h)]);WX[sel,u]=O[u,0]+E[u,0]*k;WY[sel,u]=O[u,1]+E[u,1]*k;WT[sel,u]=-k
+            h=TT[u];sel=(hh>=un[u]-tief)&(hh<=np.maximum(kap[u],un[u]+dh)+.01);k=np.interp(-np.clip(hh[sel],un[u],h[0]),-(h-1e-4*np.arange(len(h))),tt[:len(h)]);k[hh[sel]>=h[0]-1e-3]=0.;WX[sel,u]=O[u,0]+E[u,0]*k;WY[sel,u]=O[u,1]+E[u,1]*k;WT[sel,u]=-k
         g=np.isfinite(WX);res=s.res
         for _ in range(14):
             ii=np.clip(np.floor(np.nan_to_num(WY)/res).astype(int),0,s.ny-2);jj=np.clip(np.floor(np.nan_to_num(WX)/res).astype(int),0,s.nx-2);q4=np.stack([s.z[ii,jj],s.z[ii+1,jj],s.z[ii,jj+1],s.z[ii+1,jj+1]])
-            weg=g&~ndi.binary_erosion(g,np.ones((3,3)),border_value=0)&((hh[:,None]<q4.min(0)-dh-1)|(hh[:,None]>q4.max(0)+dh+1));g&=~weg;WX[weg]=np.nan;WY[weg]=np.nan;WT[weg]=np.nan
+            weg=g&~ndi.binary_erosion(g,np.ones((3,3)),border_value=0)&((hh[:,None]<q4.min(0)-dh-2.9)|(hh[:,None]>q4.max(0)+dh+2.9));g&=~weg;WX[weg]=np.nan;WY[weg]=np.nan;WT[weg]=np.nan
             if not weg.any():break
+        fu=g.argmax(0).astype(float)
+        for _ in range(nu):      # nach dem Randfilter noch einmal: der untere Rand springt nicht, sonst bleiben Schlitze
+            m_=np.maximum(np.r_[fu[1:],fu[-1]],np.r_[fu[0],fu[:-1]])-W.get('fuss_sprung',1.5)*ds/dh
+            if not (m_>fu).any():break
+            fu=np.maximum(fu,m_)
+        weg=g&(np.arange(nv)[:,None]<np.round(fu)[None,:]);g&=~weg;WX[weg]=np.nan;WY[weg]=np.nan;WT[weg]=np.nan;un=np.maximum(un,h0+np.round(fu)*dh+tief-dh)
         cl,nc=ndi.label(g)
         if nc>1:gr=np.bincount(cl.ravel());gr[0]=0;weg=g&(cl!=gr.argmax());g&=~weg;WX[weg]=np.nan;WY[weg]=np.nan;WT[weg]=np.nan
         nor=-E;tan=np.stack([nor[:,1],-nor[:,0]],1)
-        ss=np.arange(nu)*ds;return s.wandfertig(W,wi,WX,WY,WT,g,hh,ss,0.,tan,nor)
+        ss=np.arange(nu)*ds;w=s.wandfertig(W,wi,WX,WY,WT,g,hh,ss,0.,tan,nor);w['fuss_z']=un.astype('f4');w['achse']=O.astype('f4');w['mitte_u']=len(Q)+len(fm)//2;w['ende']=Q[-1].copy();return w
     def wandfertig(s,W,wi,WX,WY,WT,g,hh,ss,s0,tan,nor):
         res=s.res;ds=dh=float(W.get('netz_m',4.));nv,nu=WX.shape;h0=hh[0];WZ=np.broadcast_to(hh[:,None],WX.shape).astype('f4')
         # Flaechenrichtung, Steilheit und Groesse je Punkt
@@ -260,6 +271,13 @@ class Massiv:
         res=s.res;g=w['g'];q=g[:-1,:-1]&g[1:,:-1]&g[:-1,1:]&g[1:,1:];vv,uu=np.nonzero(q);px=lambda dv,du:np.stack([w['X'][vv+dv,uu+du]/res,w['Y'][vv+dv,uu+du]/res],1)
         if len(vv):cv2.fillPoly(mk,list(np.round(np.stack([px(0,0),px(0,1),px(1,1),px(1,0)],1)).astype(np.int32)),1)
         mk[np.clip(np.round(w['Y'][g]/res).astype(int),0,s.ny-1),np.clip(np.round(w['X'][g]/res).astype(int),0,s.nx-1)]=1
+    def ohne_waende(s):
+        """Gebiete der Konfig (ohne_waende: umriss, grund), in denen keine Waende selbst gesucht werden, dort zeigt das Gelaende den Fels. Fuer dicht stehende schmale Tuerme ohne Routen, an denen Netze von vorn als Platten und Splitter abstehen"""
+        if not hasattr(s,'_ohnew'):
+            q=np.zeros(s.z.shape,'u1')
+            for a in s.K.get('ohne_waende',[]):cv2.fillPoly(q,[np.array([[x/s.res,y/s.res] for x,y in (s.lokal(la,lo) for la,lo in a['umriss'])],np.int32).reshape(-1,1,2)],1)
+            s._ohnew=q>0
+        return s._ohnew
     def waende_auto(s,mk):
         """findet alle hohen Waende selbst (ab rund 70 Grad und 80 m) und legt je Wandstueck ein Wandnetz von vorn an.
         Ein Stueck ist ein zusammenhaengender Teil der Wand, der ungefaehr in eine Richtung schaut. Es wird gerade von vorn angeschaut, die Saeulen laufen also nie ineinander."""
@@ -271,7 +289,7 @@ class Massiv:
         for durchgang in range(3):
             # Blickrichtung aus der geglaetteten Flaechennormale. In den spaeteren Durchgaengen weniger geglaettet, damit auch schmale Seitenwaende ihre eigene Richtung bekommen
             gl=(6,2,1)[durchgang];gx=ndi.gaussian_filter(s.n[0],gl);gy=ndi.gaussian_filter(s.n[1],gl);ln=np.hypot(gx,gy)+1e-6;s.gnx=gx/ln;s.gny=gy/ln;win=np.degrees(np.arctan2(s.gny,s.gnx))
-            bel=mk>0;st=(s.steil>=A['steil'])&~bel&(s.boden!=7);st=ndi.binary_closing(st,np.ones((3,3)))&~bel;lab,n=ndi.label(st,np.ones((3,3)))      # die Hoehe einer Wand zaehlt ueber die Grenze der Einheit hinweg, gebaut wird nur der eigene Teil
+            bel=mk>0;st=(s.steil>=A['steil'])&~bel&(s.boden!=7)&~s.ohne_waende();st=ndi.binary_closing(st,np.ones((3,3)))&~bel;lab,n=ndi.label(st,np.ones((3,3)))      # die Hoehe einer Wand zaehlt ueber die Grenze der Einheit hinweg, gebaut wird nur der eigene Teil
             if not n:break
             idx=np.arange(1,n+1);hz=np.r_[0,ndi.maximum(s.zhi,lab,idx)-ndi.minimum(s.zlo,lab,idx)];ii,jj=np.nonzero((hz>=A['hoch'])[lab]&(lab>0)&~s.aus);angr=cv2.dilate(s.aus.astype('u1'),np.ones((5,5),'u1'))>0 if s.aus.any() else s.aus
             if not len(ii):break      # keine hohe Wand in dieser Einheit
