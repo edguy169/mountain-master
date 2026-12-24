@@ -145,6 +145,21 @@ public sealed class Texte
 
     public string Hole(TextRef t) => Hole(t.Schluessel, t.Werte);
 
+    /// <summary>Steht dieser Satz gerade auf Englisch da? Im deutschen Spiel ist das so, solange es am Berg noch keinen deutschen gibt. Dann passen auch Namen und Uhrzeit darin.</summary>
+    public bool IstEnglisch(string schluessel)
+    {
+        if (Sprache == Grundsprache) return true;
+        if (_en.ContainsKey(schluessel)) return !_de.ContainsKey(schluessel);
+        return !Berg.Satz(schluessel, out _, out string? deutsch) || deutsch is null;
+    }
+
+    /// <summary>Ein Text auf Englisch oder in der eingestellten Sprache.</summary>
+    public string HoleIn(bool englisch, string schluessel, params (string Name, object Wert)[] werte)
+    {
+        if (!englisch || Sprache == Grundsprache || !_en.TryGetValue(schluessel, out var text)) return Hole(schluessel, werte);
+        var w = Werte(werte); return Luecke.Replace(text, m => w.TryGetValue(m.Groups[1].Value, out var x) ? x : m.Value);
+    }
+
     /// <summary>
     /// Gehört der Schlüssel zu dieser Seite? Das sind seite.name (Einstellungen), seite.NAME_text für die Seiten aus S6 (der Strang steht vorn),
     /// seite.alle_text für alle diese Seiten und die allgemeinen.

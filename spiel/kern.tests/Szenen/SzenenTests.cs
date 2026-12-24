@@ -1,0 +1,160 @@
+using System.Diagnostics;
+using System.Text.Json;
+using System.Text.RegularExpressions;
+using MountainMaster.Kern;
+using MountainMaster.Kern.Bewegung;
+using MountainMaster.Kern.Entscheiden;
+using MountainMaster.Kern.Szenen;
+using MountainMaster.Kern.Welt;
+using Bergereignis = MountainMaster.Kern.Entscheiden.Bergereignis;
+
+namespace MountainMaster.Tests.Szenen;
+
+/// <summary>S5.1: Aus einer Tour wird eine Folge von Szenen, die man lesen kann.</summary>
+public static class SzenenTests
+{
+    private static readonly Regex Platzhalter = new(@"\{\w+\}|\[[a-z_]+\.[a-z0-9_]+\]", RegexOptions.Compiled);
+    private static void Sauber(string text, string wo) { var m = Platzhalter.Match(text); Ist.Wahr(!m.Success, $"kein Platzhalter {wo}: {m.Value} in {text[Math.Max(0, m.Index - 60)..Math.Min(text.Length, m.Index + 60)]}"); Ist.Wahr(!text.Contains("  ?") && !text.Contains(" ? "), "kein unbekannter Name"); }
+
+    [Pruefung("test")]
+    public static void Ganze_Touren_laufen_als_Text_durch()
+    {
+        int szenen = 0, fragen = 0, touren = 0; double laengste = 0; var kam = new SortedDictionary<string, int>(); var ausgaenge = new SortedDictionary<string, int>();
+        foreach (var t in Szenentouren.Alle)
+        {
+            if (Ort.Karte(t.Gegend) is null) { Console.WriteLine($"       {t.Name}: die Karte liegt hier nicht, ausgelassen"); continue; } int n0 = szenen, f0 = fragen, t0 = touren;
+            for (int i = 0; i < 12; i++)
+            {
+                using var k = Szenentouren.Kern(t, 100 + i, (Spielweise)(i % 4 == 2 ? 1 : i % 4 == 3 ? 2 : 0), 1 + (i + 1) % 4, t.Stufe - i % 3); if (i % 5 == 4) k.Texte.WaehleSprache("de"); var f = k.Szenen!; var uhr = new Stopwatch(); var letzte = new List<string>();
+                long gelesen = Dateizugriff.Gelesen, geschrieben = Dateizugriff.Geschrieben; Szene? s; int zaehler = 0;
+                while (true)
+                {
+                    uhr.Restart(); s = f.Weiter(); laengste = Math.Max(laengste, uhr.Elapsed.TotalSeconds); if (s is null) break; Ist.Wahr(++zaehler < 800, t.Name + " hört nicht auf"); Ist.Wahr(ReferenceEquals(s, f.Offen), "sie ist offen"); if (s.Wahlen.Any(w => w.Geht)) f.Waehle(i % 3 == 2 ? Letzter(s) : Szenentouren.Rat(s));
+                    if (f.Spielweise == Spielweise.BeiGefahr) Ist.Wahr(s.Wahlen.Count > 0 || f.ZuEnde, "gehalten wird nur mit einer Frage"); Ist.Wahr(f.Spielweise != Spielweise.Ueberspringen, "beim Überspringen kommt nichts");
+                }
+                Ist.Gleich(gelesen, Dateizugriff.Gelesen, "unterwegs wird nichts gelesen"); Ist.Gleich(geschrieben, Dateizugriff.Geschrieben, "und nichts geschrieben"); Ist.Wahr(k.Bergtour!.Fertig, "die Tour ist zu Ende gerechnet");
+                foreach (var x in f.Tagebuch)
+                {
+                    var saetze = x.Saetze.ToArray(); Ist.Wahr(saetze.Length is >= 1 and <= 4, $"höchstens vier Sätze, nicht {saetze.Length}"); Sauber(f.Kopf(x), t.Name);
+                    foreach (var y in saetze) { string text = f.Text(y); Sauber(text, t.Name + " " + y.Schluessel); Ist.Wahr(char.IsUpper(text.First(char.IsLetterOrDigit)) || char.IsDigit(text[0]), "großer Anfang: " + text); Ist.Wahr(!letzte.TakeLast(12).Contains(y.Schluessel), $"kein Satz kurz hintereinander zweimal: {y.Schluessel} in {t.Name} {i}"); letzte.Add(y.Schluessel); if (y.Kennung.Length > 0) kam[y.Kennung[5..]] = kam.GetValueOrDefault(y.Kennung[5..]) + 1; }
+                    foreach (var w in x.Wahlen) { Sauber(f.Text(w), t.Name); if (w.Meinung is { } m) Sauber(k.Texte.Hole(m), t.Name); if (w.Grund is { } g) Sauber(k.Texte.Hole(g), t.Name); }
+                    Ist.Gleich(x.Wahlen.Count(w => w.Geht), x.Wahlen.Where(w => w.Geht).Select(f.Text).Distinct().Count(), "jeder Knopf sagt etwas anderes: " + string.Join(" | ", x.Wahlen.Select(f.Text))); if (x.Wahlen.Count > 0) { fragen++; Ist.Wahr(x.Wahlen.Count(w => w.Rat) == 1, "ein Rat"); } szenen++;
+                }
+                var bericht = f.Bericht(); foreach (var z in bericht) { Sauber(k.Texte.Hole(z.Name), t.Name); Sauber(k.Texte.Hole(z.Wert), t.Name); Ist.Wahr(k.Texte.Hole(z.Wert).Length > 0, "jede Zeile sagt etwas"); } Ist.Wahr(new[] { "ausgang", "dauer", "gipfel", "verletzt", "linie" }.All(a => bericht.Any(z => z.Art == a)), "Ausgang, Dauer, Linie, Gipfel und Verletzungen stehen drin");
+                for (int z = 0; z < f.Tagebuch.Count; z++) { var zeile = f.Zeile(z); Sauber(zeile.Satz + zeile.Ort + zeile.Uhr + zeile.Wahl + zeile.Ergebnis, t.Name); } touren++; string aus = k.Texte.HoleIn(true, bericht[0].Wert.Schluessel); ausgaenge[aus] = ausgaenge.GetValueOrDefault(aus) + 1; Ist.Gleich(0, k.Texte.Fehlende.Count, "kein Text fehlt: " + string.Join(", ", k.Texte.Fehlende));
+            }
+            Console.WriteLine($"       {t.Name}: je Tour {(szenen - n0) / (double)(touren - t0):0} Szenen, davon {(fragen - f0) / (double)(touren - t0):0} mit Frage");
+        }
+        Console.WriteLine($"       längste Wartezeit {laengste:0.00} s"); Console.WriteLine("       " + string.Join(", ", ausgaenge.Select(x => $"{x.Key}: {x.Value}"))); Console.WriteLine($"       {kam.Count} Arten: " + string.Join(", ", kam.Select(x => $"{x.Key} {x.Value}")));
+    }
+    /// <summary>Einer, der immer den letzten Knopf drückt, der geht.</summary>
+    private static int Letzter(Szene s) { for (int i = s.Wahlen.Count - 1; i >= 0; i--) if (s.Wahlen[i].Geht && s.Wahlen[i].Art != Was.Umkehren) return i; return Szenentouren.Rat(s); }
+
+    [Pruefung("test")]
+    public static void Das_Erzaehlen_aendert_nichts_an_der_Tour()
+    {
+        for (int i = 0; i < 5; i++)
+        {
+            using var a = Szenentouren.Kern(Szenentouren.Alle[1 + i % 2], 20 + i, Spielweise.Ueberspringen, 1 + i % 3, szenen: false); using var b = Szenentouren.Kern(Szenentouren.Alle[1 + i % 2], 20 + i, Spielweise.Ueberspringen, 1 + i % 3);
+            a.Bergtour!.Laufe(); Ist.Wahr(b.Szenen!.Weiter() is null, "übersprungen kommt nur das Ergebnis"); Ist.Gleich(a.Bergtour.Verlauf.Speichern().ToJsonString(), b.Bergtour!.Verlauf.Speichern().ToJsonString(), "derselbe Verlauf"); Ist.Gleich(a.Wuerfel.Random(), b.Wuerfel.Random(), "der Würfel des Spiels ist nicht berührt");
+        }
+    }
+
+    [Pruefung("test")]
+    public static void Gespeichert_und_geladen_erzaehlt_es_genauso_weiter()
+    {
+        for (int i = 0; i < 6; i++)
+        {
+            var t = Szenentouren.Alle[i % 3]; var weise = i == 4 ? Spielweise.BeiGefahr : Spielweise.Selbst; using var a = Szenentouren.Kern(t, 60 + i, weise); int bis = 1 + 2 * i, n = 0; Szene? s = null; while (n++ < bis && a.Szenen!.Weiter() is { } x) { s = x; if (n < bis && x.Wahlen.Any(w => w.Geht)) a.Szenen.Waehle(Szenentouren.Rat(x)); }
+            string text = JsonSerializer.Serialize(a.Speicherstand()); using var b = KletterHilfe.Neu(1); Ist.Wahr(b.Betrete(t.Gegend).Ok, "Gegend"); b.Uebernehme(JsonSerializer.Deserialize<Spielstand>(text)!); Ist.Gleich(text, JsonSerializer.Serialize(b.Speicherstand()), "geladen und wieder gespeichert ist dasselbe");
+            Ist.Gleich(a.Szenen!.Offen?.Nr, b.Szenen!.Offen?.Nr, "dieselbe Szene ist offen"); if (a.Szenen.Offen is { } offen) { Ist.Gleich(a.Szenen.Kopf(offen) + string.Join(" ", offen.Saetze.Select(a.Szenen.Text)), b.Szenen.Kopf(b.Szenen.Offen!) + string.Join(" ", b.Szenen.Offen!.Saetze.Select(b.Szenen.Text)), "mit demselben Text"); if (offen.Wahlen.Any(w => w.Geht) && offen.Gewaehlt is null) { a.Szenen.Waehle(Szenentouren.Rat(offen)); b.Szenen.Waehle(Szenentouren.Rat(b.Szenen.Offen!)); } }
+            Ist.Gleich(Szenentouren.Lauf(a), Szenentouren.Lauf(b), $"{t.Name} geht nach {bis} Szenen genauso weiter");
+        }
+        // Ein Spielstand von früher hat noch keine Szenen
+        using var alt = Szenentouren.Kern(Szenentouren.Alle[2], 3, Spielweise.Selbst); alt.Szenen!.Weiter(); var st = alt.Speicherstand(); st.Stand.Remove("szenen"); st.Stand.Remove(Spielkern.TeileListe); using var neu = KletterHilfe.Neu(1); neu.Betrete(Ort.Eiger); neu.Uebernehme(JsonSerializer.Deserialize<Spielstand>(JsonSerializer.Serialize(st))!); Ist.Wahr(neu.Bergtour is not null && neu.Szenen is null, "die Tour ist da, erzählt wird von vorn"); neu.BeginneSzenen(); Szenentouren.Lauf(neu);
+    }
+
+    [Pruefung("test")]
+    public static void Staendiges_Speichern_aendert_den_Text_nicht()
+    {
+        using var a = Szenentouren.Kern(Szenentouren.Alle[1], 31, Spielweise.Selbst); using var b = Szenentouren.Kern(Szenentouren.Alle[1], 31, Spielweise.Selbst); int gespeichert = 0; b.Bergtour!.Speichert = () => { b.Speicherstand(); gespeichert++; };
+        Ist.Gleich(Szenentouren.Lauf(a), Szenentouren.Lauf(b, sieh: _ => b.Speicherstand()), "derselbe Text"); Ist.Wahr(gespeichert > 1, "zwischendurch wurde gespeichert");
+    }
+
+    [Pruefung("test")]
+    public static void Frag_mich_haelt_an_wenn_es_noetig_ist()
+    {
+        int fragen = 0, verletzt = 0, umkehr = 0; string allein = "";
+        for (int i = 0; i < 10; i++)
+        {
+            using var k = Szenentouren.Kern(Szenentouren.Alle[1 + i % 2], 200 + i, Spielweise.BeiGefahr, 2, 6 - i % 2); var f = k.Szenen!; while (f.Weiter() is { } s)
+            {
+                if (s.Wahlen.Count == 0) continue; fragen++; var q = k.Bergtour!.Frage!; bool wohl = q.Rat.Art == Wunschart.Gern;
+                if (wohl) { bool grund = q.Lage is Lagenart.Not or Lagenart.Umkehrzeit || q.Lage == Lagenart.Koerper && q.Gruppe.Lebende.Any(l => l.Jetzt(q.Gruppe.Jetzt).Verletzt > 0) || !q.Moeglich[q.Rat.Nr].ZumZiel; Ist.Wahr(grund, "fühlt er sich wohl, fragt er nur bei Verletzten, Not oder wenn der Plan nicht mehr geht"); if (q.Lage == Lagenart.Koerper) verletzt++; else umkehr++; }
+                f.Waehle(Szenentouren.Rat(s));
+            }
+            allein += string.Join(",", f.Alleingaenge.Select(a => a.Was + " " + a.Grund)) + " "; foreach (var a in f.Alleingaenge) Ist.Wahr(k.Texte.Gibt(a.Grund), "zu jedem Alleingang ein Grund");
+        }
+        Console.WriteLine($"       {fragen} Fragen in 10 Touren, {verletzt} wegen Verletzten, {umkehr} weil der Plan nicht mehr geht"); Ist.Wahr(fragen > 5 && umkehr > 0, "er fragt");
+        // Umschalten geht mitten in der Tour
+        using var u = Szenentouren.Kern(Szenentouren.Alle[1], 5, Spielweise.Selbst); var g = u.Szenen!; g.Weiter(); g.BisZumEnde(); Ist.Wahr(g.ZuEnde && g.Tagebuch.Count > 1 && g.Tagebuch.Skip(1).All(s => s.Uebersprungen), "der Rest ist übersprungen, aber nachzulesen"); Ist.Wahr(g.Bericht().Count > 5, "und der Bericht ist da");
+    }
+
+    [Pruefung("test")]
+    public static void Voreingestellt_ist_bei_leichten_Touren_Frag_mich()
+    {
+        using var stark = Szenentouren.Kern(Szenentouren.Alle[2], 1, Spielweise.Selbst, 2, 8); using var schwach = Szenentouren.Kern(Szenentouren.Alle[1], 1, Spielweise.Selbst, 2, 5); static Spielweise V(Spielkern k) { var g = k.Bergtour!.Gruppen[0]; return k.Voreinstellung(g.Leute[0], g.Auf, g.Ab, g.Beginn); }
+        Ist.Gleich(Spielweise.BeiGefahr, V(stark), "ein sehr Guter an der Westflanke"); Ist.Gleich(Spielweise.Selbst, V(schwach), "ein Mittlerer in der Nordwand");
+    }
+
+    [Pruefung("test")]
+    public static void Jedes_Ereignis_hat_seinen_Platz_und_einen_Satz()
+    {
+        using var k = Szenentouren.Kern(Szenentouren.Alle[1], 1, Spielweise.Selbst, 3); var r = k.Szenenregeln; var fehlt = Bergereignisse.Alle.Where(a => !r.Kennt(a.Kennung)).Select(a => a.Kennung).ToArray(); Ist.Gleich(0, fehlt.Length, "in daten/szenen.json fehlen " + string.Join(", ", fehlt));
+        var g = k.Bergtour!.Gruppen[0]; int ich = g.Leute[0].Nummer, b = g.Leute[1].Nummer, c = g.Leute[2].Nummer; var ohne = new List<string>(); var tag = DateOnly.FromDateTime(g.Beginn);
+        foreach (var a in Bergereignisse.Alle)
+        {
+            var werte = a.Werte.Select(w => w switch { "ort" => (object)0, "uhr" => 14.2, "linie" => "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE", "teil" => "pickel", "ursache" => Todesursache.Sturz, "verletzung" => Zustandsart.Beinbruch, _ => 2 }).ToArray(); int gut = 0; var arten = a.Leute.Count == 0 ? new[] { Array.Empty<int>() } : a.Leute.Count == 1 ? new[] { new[] { ich }, new[] { b } } : new[] { new[] { ich, b }, new[] { b, ich }, new[] { b, c } };
+            foreach (var leute in arten) foreach (string richtung in new[] { "auf", "ab" }) if (k.Szenen!.Erzaehler.Finde(Bergereignis.Neu(a.Kennung, tag, 14, g.Feld, leute, werte), false, richtung, Array.Empty<Satz>(), true, false, "beinbruch", "biwaksack") is { } s) { gut++; Sauber(k.Szenen.Text(s), a.Kennung); }
+            if (gut == 0) ohne.Add(a.Kennung);
+        }
+        Console.WriteLine($"       ohne Satz in dieser Lage: {string.Join(", ", ohne)}"); Ist.Wahr(ohne.All(x => x is "berg.gelaende_neu" or "berg.ans_seil" or "berg.oedem" or "berg.krank" or "berg.biwak_im_seil" or "berg.fremder_in_not"), "nur, wo der Satz an der Lage hängt");
+    }
+
+    [Pruefung("test")]
+    public static void Namen_Orte_und_Uhrzeiten_stimmen()
+    {
+        using var k = Szenentouren.Kern(Szenentouren.Alle[1], 1, Spielweise.Selbst, 3); var e = k.Szenen!.Erzaehler; var g = k.Bergtour!.Gruppen[0]; var l = g.Leute.Select(x => x.Wer).ToArray(); var G = k.Gelaende!; int O(string n) => G.Orte.First(o => o.Name.StartsWith(n)).Nr;
+        l[0].Vorname = "Toni"; l[1].Vorname = "Max"; l[2].Vorname = "Max"; Ist.Gleich("Toni", e.Name(l[0].Nummer), "Vorname"); Ist.Gleich("Max " + l[1].Nachname, e.Name(l[1].Nummer), "zwei mit demselben Vornamen heißen ganz"); Ist.Gleich("the White Spider", e.Ortsname(O("Spinne")), "englischer Name"); Ist.Gleich("the Swallow's Nest", e.Ortsname(O("Schwalbennest")), "ohne Klammer");
+        Ist.Gleich("6 am", e.Uhr(5.6), "gerundet"); Ist.Gleich("12 am", e.Uhr(23.7), "Mitternacht"); Ist.Gleich("12 pm", e.Uhr(12.2), "Mittag"); Ist.Gleich("the 1938 Heckmair Route", e.Linienname(G.Route("ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE")!.Id), "Route"); int feld = G.Route("ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE")!.Felder[0]; Ist.Enthaelt(e.Ortsname(-1 - feld), "a spot at ", "ohne Namen mit Höhe");
+        var tag = DateOnly.FromDateTime(g.Beginn); var s = new Satz("berg.markante_stelle", "berg.markante_stelle_2", tag, 14, feld, Ort: O("Spinne")); Ist.Wahr(e.Text(s).StartsWith("The White Spider. "), "am Satzanfang groß: " + e.Text(s));
+        k.Texte.WaehleSprache("de"); Ist.Gleich("6 Uhr", e.Uhr(5.6), "auf Deutsch"); Ist.Gleich("Spinne", e.Ortsname(O("Spinne")), "der Name aus der Karte"); Ist.Wahr(e.Text(s).StartsWith("The White Spider. "), "im englischen Satz bleibt der englische Name"); Ist.Wahr(e.Text(new Satz("berg.umkehrzeit", "berg.umkehrzeit_2", tag, 14, feld, Uhr: 14.1)).StartsWith("2 pm"), "und die englische Uhrzeit");
+    }
+
+    [Pruefung("test")]
+    public static void Tagebuch_und_Heute()
+    {
+        using var k = Szenentouren.Kern(Szenentouren.Alle[1], 2, Spielweise.Selbst); var f = k.Szenen!; Ist.Wirft<InvalidOperationException>(() => f.Waehle(0), "noch ist nichts zu wählen"); var s = f.Weiter()!; Ist.Wahr(s.Wahlen.Count > 1, "am Einstieg kommt eine Frage"); Ist.Wirft<InvalidOperationException>(() => f.Weiter(), "erst wählen, dann weiter"); Ist.Wirft<ArgumentOutOfRangeException>(() => f.Waehle(99), "diesen Knopf gibt es nicht");
+        int knopf = Szenentouren.Rat(s); f.Waehle(knopf); Ist.Gleich(knopf, s.Gewaehlt, "gemerkt"); f.Weiter(); var z = f.Zeile(0); Ist.Gleich(k.Texte.Hole(s.Wahlen[knopf].Was), z.Wahl, "die Wahl steht im Tagebuch"); Ist.Wahr(z.Ergebnis is { Length: > 0 }, "und was daraus wurde"); Ist.Wahr(f.Heute().Count is 1, "heute war erst eine Szene");
+        Szenentouren.Lauf(k); Ist.Wahr(f.Heute().Count <= 3, "höchstens drei"); for (int i = 1; i < f.Tagebuch.Count; i++) Ist.Wahr(f.Tagebuch[i].Zeit >= f.Tagebuch[i - 1].Zeit, "die Zeit geht nur vorwärts"); Ist.Wahr(f.Tagebuch.Select((x, i) => (x, i)).All(x => x.x.Nr == x.i), "durchnummeriert"); Ist.Wahr(k.Bergtour!.Verlauf.Stuecke.Count > 0, "die gegangene Linie ist da");
+    }
+
+    [Pruefung("test")]
+    public static void Gleich_schwere_Stellen_fragen_nur_einmal()
+    {
+        int gefragt = 0, stellen = 0, roh = 0;
+        for (int i = 0; i < 4; i++)
+        {
+            using var k = Szenentouren.Kern(Szenentouren.Alle[0], 300 + i, Spielweise.Selbst); var f = k.Szenen!; (int Wert, bool Ab, double Gefahr, Was Was)? z = null; var g = k.Bergtour!.Gruppen[0]; stellen += g.Auf.Stellen.Count(s => s.Klettern);
+            while (f.Weiter() is { } s)
+            {
+                if (s.Wahlen.Count == 0) continue; gefragt++; var q = k.Bergtour.Frage!; int nr = Szenentouren.Rat(s), tour = s.Wahlen[nr].Nr;
+                if (z is { } v && q.Lage == Lagenart.NeueStelle && v.Ab == q.Gruppe.Abwaerts && q.Gruppe.Naechste.Wert <= v.Wert && q.Gruppe.Seile.All(x => x.Fehlversuche == 0) && !s.Notfall && s.Ort < 0) { int gleich = Enumerable.Range(0, q.Moeglich.Count).FirstOrDefault(j => q.Moeglich[j].Art == v.Was, -1); Ist.Wahr(gleich < 0 || q.Gefahr[gleich] > v.Gefahr + 5, "bei gleich schweren Stellen wird nicht noch einmal gefragt"); }
+                z = q.Moeglich[tour].Art is Was.Weiter or Was.Haken or Was.Schnell or Was.Abstieg ? (q.Gruppe.Naechste.Wert, q.Gruppe.Abwaerts, q.Gefahr[tour], q.Moeglich[tour].Art) : null; f.Waehle(nr);
+            }
+        }
+        // Zum Vergleich: So oft würde die Tour ohne die Regeln für Szenen fragen
+        for (int i = 0; i < 4; i++) { using var k = Szenentouren.Kern(Szenentouren.Alle[0], 300 + i, Spielweise.Selbst, szenen: false); var t = k.Bergtour!; while (!t.Fertig) if (t.Frage is { } q) { roh++; t.Antworte(q.Rat.Nr); } else t.Schritt(); }
+        Console.WriteLine($"       The Nose: {stellen / 4} Kletterstellen, {gefragt / 4.0:0.0} Fragen je Tour, ohne die Regeln wären es {roh / 4.0:0.0}"); Ist.Wahr(gefragt < roh * .75, "deutlich weniger Fragen");
+    }
+}

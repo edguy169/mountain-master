@@ -1,0 +1,265 @@
+using System.Text.Json.Nodes;
+using MountainMaster.Kern.Bewegung;
+using Bergereignis = MountainMaster.Kern.Entscheiden.Bergereignis;
+using MountainMaster.Kern.Entscheiden;
+using MountainMaster.Kern.Welt;
+
+namespace MountainMaster.Kern.Szenen;
+
+/// <summary>
+/// Macht aus dem Verlauf einer Tour eine Folge von Szenen (S5.1, P36, P39, P167, P325). Die Tour läuft im Hintergrund Stelle für Stelle durch. Eine Szene kommt, wenn etwas passiert, wenn es wirklich etwas zu entscheiden gibt oder an einem Ort, der zählt.
+/// Alles andere steht in höchstens einem Satz in der nächsten Szene oder fällt weg. An der Tour ändert das nichts: Dieselben Entscheidungen führen mit und ohne Szenen zum selben Ende.
+/// So wird sie benutzt: <see cref="Weiter"/> gibt die nächste Szene. Hat sie eine Auswahl, kommt zuerst <see cref="Waehle"/>. Gibt Weiter nichts mehr, ist die Tour zu Ende, und <see cref="Bericht"/> steht bereit.
+/// </summary>
+public sealed partial class Szenenfolge
+{
+    private readonly Spielkern _k; private readonly Bergtour _t; private readonly Szenenregeln _r; private readonly Beobachter _b;
+    public Erzaehler Erzaehler { get; }
+    /// <summary>Das Tagebuch: alle Szenen dieser Tour der Reihe nach, auch die, die der Kletterer allein erledigt hat.</summary>
+    public List<Szene> Tagebuch { get; } = new();
+    /// <summary>Die Szene, die gerade zu sehen ist.</summary>
+    public Szene? Offen { get; private set; }
+    public bool ZuEnde { get; private set; }
+    /// <summary>Was der Kletterer ohne den Spieler entschieden hat, und warum.</summary>
+    public List<Alleingang> Alleingaenge { get; } = new();
+    public Bergtour Tour => _t;
+
+    private readonly List<Satz> _wartet = new();                                    // Sätze für die nächste Szene
+    private readonly Dictionary<string, double> _zuletzt = new(StringComparer.Ordinal);     // wann etwas zuletzt erzählt wurde, in Stunden seit dem Losgehen
+    private (Was Was, double Gefahr, int Wert, bool Ab)? _wahl;                     // was der Spieler zuletzt an einer schweren Stelle wollte
+    private readonly HashSet<int> _besucht = new();                                 // Hütten, Lager und Gipfel, an denen er schon gefragt wurde
+    private bool _selbstGewaehlt;
+
+    public Szenenfolge(Spielkern kern, Bergtour tour, Szenenregeln regeln, Bergnamen namen, int spieler)
+    {
+        (_k, _t, _r) = (kern, tour, regeln); Erzaehler = new Erzaehler(kern, regeln, namen, spieler, tour.Verlauf.Teilnehmer.Select(t => t.Kletterer)); _b = new Beobachter(kern, tour, regeln, spieler);
+    }
+
+    /// <summary>Wie der Spieler die Tour spielen will (P36). Umschalten geht jederzeit, auch mitten in der Tour.</summary>
+    public Spielweise Spielweise { get => _t.Spielweise; set => _t.Spielweise = value; }
+
+    // ---- Ablauf -------------------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Weiter bis zur nächsten Szene. null heißt, die Tour ist zu Ende.</summary>
+    public Szene? Weiter()
+    {
+        if (Offen is { Gewaehlt: null } o && o.Wahlen.Any(w => w.Geht)) throw new InvalidOperationException("Diese Szene wartet auf eine Wahl"); Offen = null;
+        while (!ZuEnde)
+        {
+            if (_b.Gruppe is not { } g) { Schluss(); break; }
+            bool erste = Tagebuch.Count == 0 && _t.Frage is null && !_b.Begonnen; if (erste) Hole();                         // der Aufbruch
+            if (_t.Frage is null && !Vorbei(g)) Tritt();
+            bool passiert = _wartet.Any(s => _r.IstSzene(s.Kennung)); if (_t.Frage is null && passiert && !Vorbei(g) && g.NeuEntscheiden) Tritt();      // sie reden gleich darüber, das gehört in dieselbe Szene
+            if (_b.Gruppe is not { } jetzt) { Schluss(); break; } g = jetzt; bool ende = Vorbei(g); var f = _t.Frage; int? wie = null;
+            if (f is not null && Spielweise == Spielweise.Ueberspringen) wie = f.Rat.Nr; else if (f is not null) wie = Nebensache(f);
+            passiert = _wartet.Any(s => _r.IstSzene(s.Kennung)); bool gefragt = f is not null && wie is null, zeigen = Spielweise switch { Spielweise.Selbst => true, Spielweise.BeiGefahr => gefragt || ende, _ => false };
+            if (gefragt || passiert || ende || Tagebuch.Count == 0)
+            {
+                var s = Baue(g, gefragt ? f : null, ende, !zeigen); Tagebuch.Add(s); if (ende) Schluss(); if (zeigen) return Offen = s;
+            }
+            else if (wie is { } nr) { _selbstGewaehlt = Spielweise == Spielweise.Selbst; Antworte(nr); }
+        }
+        return null;
+    }
+
+    /// <summary>Der Spieler nimmt einen Knopf der offenen Szene. Was daraus wird, steht am Anfang der nächsten.</summary>
+    /// <param name="knopf">Stelle in <see cref="Szene.Wahlen"/>.</param>
+    public void Waehle(int knopf)
+    {
+        if (Offen is not { Gewaehlt: null } s) throw new InvalidOperationException("Es ist nichts zu wählen"); if (knopf < 0 || knopf >= s.Wahlen.Count || !s.Wahlen[knopf].Geht) throw new ArgumentOutOfRangeException(nameof(knopf));
+        // Nach dem Laden stellt die Tour dieselbe Frage noch einmal
+        if (_t.Frage is null) { _t.Schritt(); if (_t.Frage is null) throw new InvalidOperationException("Die Tour hat keine Frage mehr"); }
+        s.Gewaehlt = knopf; var f = _t.Frage!; int nr = s.Wahlen[knopf].Nr; var m = f.Moeglich[nr]; var st = f.Gruppe.Naechste;
+        if (f.Lage is Lagenart.NeueStelle or Lagenart.Abstieg or Lagenart.Gescheitert or Lagenart.Gipfel or Lagenart.Wetter or Lagenart.Koerper) _wahl = Geht(m.Art) ? (m.Art, f.Gefahr[nr], st.Wert, f.Gruppe.Abwaerts) : null;
+        _selbstGewaehlt = true; Antworte(nr);
+    }
+
+    /// <summary>Alles auf einmal bis zum Ende, wie beim Überspringen. Offene Fragen beantwortet der Kletterer.</summary>
+    public void BisZumEnde() { if (Offen is { Gewaehlt: null } s && s.Wahlen.Any(w => w.Geht)) { int nr = s.Wahlen.ToList().FindIndex(w => w.Rat); Waehle(nr >= 0 ? nr : s.Wahlen.ToList().FindIndex(w => w.Geht)); } Spielweise = Spielweise.Ueberspringen; while (Weiter() is not null) { } }
+
+    private bool Vorbei(Berggruppe g) => g.Stand != Gruppenstand.Unterwegs || !Lebt(g); private bool Lebt(Berggruppe g) { foreach (var l in g.Leute) if (l.Nummer == Erzaehler.Spieler) return l.Lebt; return false; }
+    private void Tritt() { _t.Schritt(); Hole(); }
+    private void Antworte(int nr) { _t.Antworte(nr); Hole(); }
+
+    /// <summary>Für den Spieler ist die Tour vorbei. Sind andere noch unterwegs, rechnet sie im Hintergrund zu Ende.</summary>
+    private void Schluss()
+    {
+        ZuEnde = true; if (_t.Fertig) return; if (_t.Frage is { } f) _t.Antworte(f.Rat.Nr); var vorher = _t.Spielweise; _t.Spielweise = Spielweise.Ueberspringen; _t.Laufe(); _t.Spielweise = vorher; _t.Ereignisse.Clear(); _t.Meldungen.Clear();
+    }
+
+    // ---- Merken, was passiert ist --------------------------------------------------------------------------------------------------------------------
+
+    private double Stunden(DateTime t) => (t - _t.Verlauf.Beginn.ToDateTime(TimeOnly.MinValue)).TotalHours;
+
+    /// <summary>Holt ab, was seit dem letzten Mal passiert ist. Darf auch mitten in einem Schritt kommen, etwa beim Speichern nach jeder Entscheidung.</summary>
+    internal void Hole()
+    {
+        if (ZuEnde) return; var g = _b.Gruppe; var neu = _b.Schau(); if (g is not null) foreach (var x in neu) Merke(g, x);
+        foreach (var b in _b.Beraten) { if (_selbstGewaehlt) { _selbstGewaehlt = false; continue; } if (Grund(b) is { } a) Alleingaenge.Add(a); } _b.Beraten.Clear();
+    }
+
+    private void Merke(Berggruppe g, Beobachtung x, bool muss = false, bool gesprochen = false)
+    {
+        var e = x.E; string k = e.Kennung; var wer = e.Beteiligte.Count > 0 ? e.Beteiligte[0] : (int?)null; string schluessel = e.Art.Gruppe is Ereignisgruppe.Koerper or Ereignisgruppe.Kopf or Ereignisgruppe.Entscheidung && wer is not null ? k + "|" + wer : k == "berg.gelaende_neu" ? k + "|" + _k.Gelaende!.Baustein[e.Feld] : k;
+        double t = Stunden(e.Tag.ToDateTime(TimeOnly.MinValue).AddHours(e.Uhr)); if (_zuletzt.TryGetValue(schluessel, out double vor) && !muss && (_r.Einmal(k) || t - vor < _r.Pause(k))) return;
+        foreach (int p in e.Beteiligte) Erzaehler.Kommt(p); bool allein = g.Lebende.Count() == 1; string richtung = g.Abwaerts ? "ab" : "auf";
+        var s = Erzaehler.Finde(e, allein, richtung, _wartet, muss, gesprochen, x.Zustand, x.Unterkunft); if (s is null && _r.IstSzene(k)) s = Erzaehler.Finde(e, allein, richtung, _wartet, true, gesprochen, x.Zustand, x.Unterkunft); if (s is null) return;
+        _zuletzt[schluessel] = t; _wartet.Add(s);
+    }
+
+    private void MerkeJetzt(Berggruppe g, string kennung, int? wer = null, object[]? werte = null, bool muss = false, bool gesprochen = false)
+    {
+        var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); Merke(g, new(Bergereignis.Neu(kennung, tag, uhr, g.Feld, wer is { } w ? new[] { w } : null, werte)), muss, gesprochen);
+    }
+
+    // ---- Wann gefragt wird --------------------------------------------------------------------------------------------------------------------------
+
+    private static bool Geht(Was w) => w is Was.Weiter or Was.Haken or Was.Schnell or Was.Abstieg or Was.Abseilen or Was.Flasche;
+
+    /// <summary>
+    /// "Gefragt wird nur, wenn etwas auf dem Spiel steht. Alles andere wird in einem Satz erzählt." Gibt die Nummer, mit der es ohne Frage weitergeht, oder null, wenn der Spieler entscheiden soll.
+    /// Ohne Frage geht es, wenn das Stück leicht ist, der Kletterer sich wohlfühlt und keiner etwas anderes will. Dazu die Regel für gleich schwere Stellen: Es bleibt bei dem, was er zuletzt gewählt hat, bis es schwerer wird oder etwas schiefgeht.
+    /// </summary>
+    private int? Nebensache(Spielerfrage f)
+    {
+        var g = f.Gruppe; if (_wartet.Any(s => _r.IstSzene(s.Kennung) && _r.IstNotfall(s.Kennung))) return null;
+        // Ein Ort, der zählt: Gipfel, Hütte, Lager
+        if (f.Lage == Lagenart.Gipfel) return null; if (f.Lage is Lagenart.NeueStelle or Lagenart.Abstieg) foreach (int o in _k.Gelaende!.OrteAmFeld(g.Feld)) if (_k.Gelaende.Orte[o].Art is "huette" or "lager" && Tagebuch.Count > 0 && _besucht.Add(o)) return null;
+        int rat = f.Rat.Nr; var m = f.Moeglich[rat]; bool einig = f.Wuensche.All(w => f.Moeglich.Count > w.Will.Nr && f.Moeglich[w.Will.Nr].Art == m.Art), leicht = m.Summe is null || m.Summe >= _r.LeichtAb;
+        bool verletzt = g.Lebende.Any(l => l.Koerper.Leiden.Any(x => Koerperregeln.IstVerletzung(x.Art)));
+        if (Spielweise == Spielweise.Selbst && f.Rat.Art == Wunschart.Gern && Geht(m.Art) && leicht && einig && !m.Nacht)
+            if (f.Lage is Lagenart.NeueStelle or Lagenart.Abstieg || f.Lage == Lagenart.Wetter && m.Wetter is Bergwetter.Gut or Bergwetter.Wind || f.Lage == Lagenart.Koerper && !verletzt) return rat;
+        bool gleich = f.Lage is Lagenart.NeueStelle or Lagenart.Abstieg or Lagenart.Gescheitert || Geht(m.Art) && f.Rat.Art == Wunschart.Gern && einig && !m.Nacht && (f.Lage == Lagenart.Koerper && !verletzt || f.Lage == Lagenart.Wetter && m.Wetter is Bergwetter.Gut or Bergwetter.Wind);
+        if (!gleich || _wahl is not { } z || z.Ab != g.Abwaerts || g.Naechste.Wert > z.Wert) return null;
+        // Der erste und danach jeder dritte Fehlversuch ist wieder eine Frage wert
+        if (f.Lage == Lagenart.Gescheitert || g.Seile.Any(s => s.Fehlversuche > 0)) { int fehl = g.Seile.Count == 0 ? 0 : g.Seile.Max(s => s.Fehlversuche); if (fehl <= 1 || fehl % 3 == 0) return null; }
+        for (int i = 0; i < f.Moeglich.Count; i++) if (f.Moeglich[i].Art == z.Was) return f.Gefahr[i] <= z.Gefahr + _r.WiederFragenAb ? i : null; return null;
+    }
+
+    // ---- Eine Szene bauen -----------------------------------------------------------------------------------------------------------------------------
+
+    private static readonly (string Wenn, string[] Weg)[] Verdraengt =
+    {
+        ("berg.neue_stelle", new[] { "berg.wird_steiler", "berg.gelaende_neu", "berg.leicht_voran" }), ("berg.einstieg", new[] { "berg.wird_steiler", "berg.gelaende_neu" }), ("berg.gipfel", new[] { "berg.gipfel_nah", "berg.leicht_voran", "berg.stelle_geschafft", "berg.wird_leichter", "berg.gelaende_neu", "berg.ruhiger_moment" }),
+        ("berg.umkehr", new[] { "berg.will_umkehren", "berg.einig" }), ("berg.morgen", new[] { "berg.wird_hell" }), ("berg.sturz_gehalten", new[] { "berg.gescheitert", "berg.beinahe" }), ("berg.beinahe", new[] { "berg.gescheitert" }), ("berg.gescheitert_wieder", new[] { "berg.gescheitert" }), ("berg.umkehrzeit_gebrochen", new[] { "berg.umkehrzeit" }),
+        ("berg.absturz_seilschaft", new[] { "berg.absturz" }), ("berg.stelle_geschafft", new[] { "berg.leicht_voran" }), ("berg.wird_dunkel", new[] { "berg.dunkel_weiter" }), ("berg.leer", new[] { "berg.erschoepft", "berg.muede" }), ("berg.erschoepft", new[] { "berg.muede" }), ("berg.zustieg", new[] { "berg.leicht_voran", "berg.gelaende_neu" }),
+        ("berg.zurueck", new[] { "berg.leicht_voran", "berg.wird_leichter", "berg.gelaende_neu", "berg.heiterer_moment", "berg.ruhiger_moment" }), ("berg.zurueck_ohne", new[] { "berg.leicht_voran", "berg.wird_leichter", "berg.gelaende_neu", "berg.heiterer_moment", "berg.ruhiger_moment" }), ("berg.abstieg_lang", new[] { "berg.leicht_voran" }), ("berg.markante_stelle", new[] { "berg.gelaende_neu", "berg.leicht_voran" }), ("berg.uneinig", new[] { "berg.einig" }),
+    };
+
+    private Szene Baue(Berggruppe g, Spielerfrage? f, bool ende, bool uebersprungen)
+    {
+        var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); var gesagt = new List<Satz>();
+        if (f is not null)
+        {
+            if (f.Lage is Lagenart.NeueStelle or Lagenart.Abstieg && g.Naechste.Klettern && !(g.Abwaerts && g.Naechste.Abseilen) && f.Moeglich[f.Rat.Nr].Summe is < 3 || f.Lage == Lagenart.NeueStelle && f.Rat.Art != Wunschart.Gern) MerkeJetzt(g, g.Abwaerts ? "berg.abklettern" : "berg.neue_stelle", g.Abwaerts ? null : g.Seile.FirstOrDefault(s => !s.Drueber)?.Leute.FirstOrDefault(l => l.Lebt)?.Nummer ?? g.Lebende.First().Nummer, null, _wartet.Count == 0);
+            if (g.Naechste.Klettern) _b.Gefragt = (g.Abwaerts, g.Naechste.Wert);
+            // Was die anderen wollen, steht als ihr eigener Satz über der Auswahl. Zuerst, wer etwas anderes will als der eigene Kletterer
+            _wartet.RemoveAll(s => s.Kennung.StartsWith("berg.will_", StringComparison.Ordinal) && s.Kennung != "berg.will_nur_runter"); var rat = f.Moeglich[f.Rat.Nr].Art;
+            foreach (var (wer, will) in f.Wuensche.OrderBy(w => f.Moeglich[w.Will.Nr].Art == rat ? 1 : 0))
+            {
+                if (will.Nr >= f.Moeglich.Count || Beobachter.Wunsch(f.Moeglich[will.Nr]) is not { } k || !wer.Koerper.EntscheidetMit) continue; if (f.Moeglich[will.Nr].Art == rat && (gesagt.Count > 0 || f.Rat.Art == Wunschart.Gern && f.Moeglich.Count < 3)) continue;
+                int n = _wartet.Count; MerkeJetzt(g, k, wer.Nummer, null, f.Moeglich[will.Nr].Art != rat, true); if (_wartet.Count > n) { gesagt.Add(_wartet[^1]); _wartet.RemoveAt(_wartet.Count - 1); } if (gesagt.Count >= 1) break;
+            }
+        }
+        // Am Ende zählt nur noch, wie es ausging
+        if (ende) _wartet.RemoveAll(s => !_r.IstSzene(s.Kennung) && Bergereignisse.Hole(s.Kennung).Gruppe is Ereignisgruppe.Weg or Ereignisgruppe.Wetter or Ereignisgruppe.Gefahr or Ereignisgruppe.Seil);
+        if (_wartet.Count == 0 && g.Lebende.Any()) Notdurft(g, f, gesagt.Count > 0);
+        var da = _wartet.Select(s => s.Kennung).ToHashSet(StringComparer.Ordinal); foreach (var (wenn, weg) in Verdraengt) if (da.Contains(wenn)) foreach (string w in weg) _wartet.RemoveAll(s => s.Kennung == w);
+        // Höchstens vier Sätze, das Wichtigste zuerst. Vom Weg dorthin erzählen höchstens zwei
+        int platz = _r.Saetze - gesagt.Count, vomWeg = 0; var nimmt = new List<Satz>(); foreach (var s in _wartet.Select((s, i) => (s, i)).OrderBy(x => _r.Rang(x.s.Kennung)).ThenByDescending(x => x.i).Select(x => x.s))
+        {
+            if (nimmt.Count >= platz) break; if (nimmt.Any(x => x.Kennung == s.Kennung && (x.Wer == s.Wer || !_r.IstNotfall(s.Kennung)))) continue; bool normal = !_r.IstSzene(s.Kennung); if (normal && (s.Zeit < g.Jetzt.AddHours(-1) || nimmt.Count > 0) && ++vomWeg > _r.SaetzeVomWeg) continue; nimmt.Add(s);
+        }
+        if (nimmt.Count == 0 && gesagt.Count == 0) nimmt.Add(new Satz("", new[] { Entscheidungstexte.Schluessel(f?.Lage ?? Lagenart.Planen), Entscheidungstexte.Schluessel(Lagenart.Planen), "szene.noch_da", "szene.weiter_so" }.First(x => x == "szene.weiter_so" || !Erzaehler.EbenErst(x)), tag, uhr, g.Feld)); if (g.Stand == Gruppenstand.SitztFest) nimmt.Add(new Satz("", "szene.sitzt_fest", tag, uhr, g.Feld)); if (nimmt.Count + gesagt.Count > _r.Saetze) nimmt.RemoveAt(nimmt.Count - 2);
+        gesagt.AddRange(nimmt.Where(s => s.Gesprochen)); nimmt.RemoveAll(s => s.Gesprochen); 
+        // Erst, was bis hierher war, der Reihe nach. Dann das Neueste, das Wichtigste zuerst, und was dazu noch auffällt
+        var wann = nimmt.Where(s => _r.IstSzene(s.Kennung)).Select(s => (DateTime?)s.Zeit).Max(); bool Davor(Satz s) => wann is { } w ? s.Zeit < w.AddMinutes(-6) || s.Zeit <= w && !_r.IstSzene(s.Kennung) && Bergereignisse.Hole(s.Kennung).Gruppe is Ereignisgruppe.Weg or Ereignisgruppe.Seil : s.Zeit < g.Jetzt.AddMinutes(-15);
+        var vorher = nimmt.Where(s => s.Kennung.Length > 0 && Davor(s)).OrderBy(s => s.Zeit).ToArray(); var jetzt = nimmt.Where(s => !vorher.Contains(s)).OrderBy(s => _r.IstSzene(s.Kennung) ? _r.Rang(s.Kennung) : 1000).ThenBy(s => s.Zeit).ToArray(); if (jetzt.Length == 0 && gesagt.Count == 0) (vorher, jetzt) = (vorher[..^1], vorher[^1..]);
+        foreach (var s in vorher.Concat(jetzt).Concat(gesagt)) Erzaehler.Gelesen(s); _wartet.Clear(); var o = _k.Gelaende!.OrteAmFeld(g.Feld).Where(x => g.WarOben || _k.Gelaende.Orte[x].Art != "gipfel").OrderBy(x => nimmt.Any(s => s.Ort == x) ? 0 : 1).ToArray();
+        var ganzOben = nimmt.FirstOrDefault(s => s.Kennung == "berg.gipfel");       // von dort geht es gleich auf einem anderen Weg hinunter
+        return new Szene { Nr = Tagebuch.Count, Tag = tag, Uhr = uhr, Feld = ganzOben?.Ort is < 0 and { } z ? -1 - z : g.Feld, Ort = ganzOben?.Ort ?? (o.Length > 0 ? o[0] : -1 - g.Feld), Ergebnis = vorher, Jetzt = jetzt, Gesagt = gesagt, Notfall = vorher.Concat(jetzt).Any(s => _r.IstNotfall(s.Kennung)), Uebersprungen = uebersprungen, Wahlen = f is null ? Array.Empty<Szenenwahl>() : Knoepfe(g, f) };
+    }
+
+    /// <summary>Hat sich nichts Auffälliges geändert, steht wenigstens da, worum es gerade geht.</summary>
+    private void Notdurft(Berggruppe g, Spielerfrage? f, bool gesagt)
+    {
+        var schwach = g.Lebende.MinBy(l => l.Koerper.Energie)!; bool muss = !gesagt;
+        switch (f?.Lage)
+        {
+            case Lagenart.Koerper when schwach.Koerper.Energie < 45: MerkeJetzt(g, schwach.Koerper.Energie < 10 ? "berg.erschoepft" : "berg.muede", schwach.Nummer, null, muss); break;
+            case Lagenart.NeueStelle when g.Naechste.Klettern && !g.Abwaerts: MerkeJetzt(g, "berg.neue_stelle", g.Lebende.First().Nummer, null, muss); break;
+            case Lagenart.Gescheitert: MerkeJetzt(g, "berg.gescheitert", g.Lebende.First().Nummer, null, muss); break;
+            case Lagenart.Verirrt: MerkeJetzt(g, "berg.weg_nicht_gefunden", null, null, muss); break;
+            case Lagenart.Wetter when _t.V.Lage(g.Feld, g.Jetzt).Dunkel: MerkeJetzt(g, "berg.dunkel_weiter", null, null, muss); break;
+            case Lagenart.Wetter when _t.V.Hell(g.Jetzt).Bis is var dunkel && (dunkel - g.Jetzt).TotalHours is >= 0 and < 4: MerkeJetzt(g, "berg.wird_dunkel", null, new object[] { dunkel.TimeOfDay.TotalHours }, muss); break;
+            default: if (g.Abwaerts) MerkeJetzt(g, "berg.abstieg_lang", null, null, muss); else MerkeJetzt(g, "berg.leicht_voran", null, null, muss); break;
+        }
+    }
+
+    /// <summary>Angeboten wird, was in dieser Lage geht, mit geschätzter Dauer. Zweimal dasselbe gibt es nicht.</summary>
+    private IReadOnlyList<Szenenwahl> Knoepfe(Berggruppe g, Spielerfrage f)
+    {
+        var l = new List<Szenenwahl>(); var ich = f.Wer.Jetzt(g.Jetzt);
+        for (int i = 0; i < f.Moeglich.Count; i++)
+        {
+            var m = f.Moeglich[i]; string was = Entscheidungstexte.Schluessel(m.Art); int h = (int)Math.Round(m.Stunden, MidpointRounding.AwayFromZero); bool hinauf = m.ZumZiel && !g.Abwaerts;
+            var dauer = m.Stunden <= 0 ? null : h < 1 ? TextRef.Von(hinauf ? "szene.dauer_kurz_hinauf" : "szene.dauer_kurz_hinunter") : h == 1 ? TextRef.Von(hinauf ? "szene.dauer_eine_hinauf" : "szene.dauer_eine_hinunter") : TextRef.Von(hinauf ? "szene.dauer_hinauf" : "szene.dauer_hinunter", ("zahl", h));
+            int doppelt = l.FindIndex(x => x.Art == m.Art && x.Dauer?.Schluessel == dauer?.Schluessel && x.Dauer?.Werte.GetValueOrDefault("zahl") == dauer?.Werte.GetValueOrDefault("zahl")); if (doppelt >= 0) { if (i == f.Rat.Nr) l[doppelt] = l[doppelt] with { Nr = i, Rat = true }; continue; }
+            l.Add(new Szenenwahl(i, m.Art, was, dauer, Entscheidungstexte.Meinung(_t.E, ich, m, f.Gefahr[i], f.Grenze), i == f.Rat.Nr));
+        }
+        if (!g.Abwaerts && g.Naechste.Klettern && f.Moeglich[f.Rat.Nr].Summe is < 3 && l.All(x => x.Art != Was.Haken) && Ausstattung.Beste(g.Lebende.Select(x => x.Geher).ToArray(), Teil.Trittleitern) is null) l.Add(new Szenenwahl(-1, Was.Haken, Entscheidungstexte.Schluessel(Was.Haken), null, null, false, "szene.grund_keine_trittleitern"));
+        return l;
+    }
+
+    // ---- Warum er so entschieden hat -----------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Nur was auffällt: umkehren, umgehen, warten, biwakieren, mit Haken, eilen. Dass er weitergeht, muss er nicht erklären.</summary>
+    private Alleingang? Grund(Beratung b)
+    {
+        var e = b.Beschluss; int ich = -1; for (int i = 0; i < b.Leute.Count; i++) if (b.Leute[i].Nummer == Erzaehler.Spieler) ich = i; if (e.Plan < 0 || e.Plan >= b.Moeglich[0].Count) return null; var plan = b.Moeglich[0][e.Plan];
+        if (plan.Art is Was.Weiter or Was.Abstieg or Was.Allein or Was.Abseilen or Was.Bleiben) return null; var (tag, uhr) = Vorausschau.Zeit(b.Gruppe.Jetzt); string warum;
+        if (b.Lage == Lagenart.Umkehrzeit && plan.Art == Was.Umkehren) warum = "szene.grund_umkehrzeit";
+        else if (ich >= 0 && b.Moeglich[ich][e.Wuensche[ich].Nr].Art != plan.Art) warum = "szene.grund_andere";
+        else
+        {
+            // Was ihm am Weitergehen am meisten Sorgen macht, zählt mit den Punkten aus P170
+            var p = b.Leute[Math.Max(0, ich)]; var r = _t.E.R; var hart = b.Moeglich[Math.Max(0, ich)].Where(m => m.ZumZiel && Geht(m.Art)).OrderBy(m => _t.E.Gefahr(p, m, b.Leute)).FirstOrDefault(); if (hart is null) warum = "szene.grund_kein_weg";
+            else
+            {
+                var sorgen = new (string Was, double Punkte)[] { ("szene.grund_wetter", r.Wetter(hart.Wetter)), ("szene.grund_nacht", hart.Nacht ? r.Nacht : 0), ("szene.grund_kraft", Math.Max(r.Rueckweg(hart.Rueckweg), p.Energie < 25 ? r.Rueckweg(1) : 0)), ("szene.grund_schwer", r.JePunktZuSchwer * Math.Max(0, -(hart.Summe ?? 0)) + r.JeFehlversuch * hart.Fehlversuche + r.Chance(hart.Chance)),
+                    ("szene.grund_verletzt", r.Verletzung(p.Verletzt)), ("szene.grund_kaelte", r.Kaelte(p.Kalt)), ("szene.grund_hoehe", r.Hoehe(p.Hoehenkrank)), ("szene.grund_anderer", b.Leute.Where(x => x != p).Select(x => r.Andere(x.WieSchlimm)).DefaultIfEmpty(0).Max()), ("szene.grund_vorrat", hart.VorratKnapp ? r.VorratKnapp : 0) };
+                var groesste = sorgen.MaxBy(x => x.Punkte); warum = groesste.Punkte <= 0 ? "szene.grund_sicher" : groesste.Was;
+            }
+        }
+        return new Alleingang(tag, uhr, b.Gruppe.Feld, plan.Art, warum);
+    }
+
+    // ---- Voreinstellung (P36) --------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>
+    /// Bei leichten Touren "Frag mich, wenn es gefährlich wird", bei allen anderen "Selbst spielen". Leicht ist eine Tour, wenn der Kletterer an der schwersten Stelle auf dem Hin- und Rückweg noch drei Punkte besser ist. So viel braucht es auch, damit unterwegs keiner reden muss (P170).
+    /// </summary>
+    public static Spielweise Voreinstellung(Vorausschau v, Szenenregeln r, Mitglied spieler, Weg auf, Weg ab, DateTime wann)
+    {
+        double hoch = 0; foreach (var s in auf.Stellen) hoch = Math.Max(hoch, v.U.Rechnung.G.Z[s.FeldBis]); var (tag, uhr) = Vorausschau.Zeit(v.GuteZeit(wann, hoch).Date.AddHours(12));
+        foreach (var s in auf.Stellen) if (s.Klettern && v.U.Rechnung.Summe(spieler.Geher, s, tag, uhr).Summe < r.LeichtAb) return Spielweise.Selbst; foreach (var s in ab.Stellen) if (s.Klettern && !s.Abseilen && v.U.Rechnung.Summe(spieler.Geher, s, tag, uhr, true).Summe < r.LeichtAb) return Spielweise.Selbst; return Spielweise.BeiGefahr;
+    }
+
+    // ---- Spielstand -------------------------------------------------------------------------------------------------------------------------------------
+
+    internal JsonObject Speichern()
+    {
+        // Was die Tour in diesem Schritt schon gemeldet hat, gehört noch dazu
+        Hole(); var o = new JsonObject { ["spieler"] = Erzaehler.Spieler, ["texte"] = Erzaehler.Speichern(), ["tagebuch"] = new JsonArray(Tagebuch.Select(s => (JsonNode?)s.Speichern()).ToArray()), ["wartet"] = new JsonArray(_wartet.Select(s => (JsonNode?)s.Speichern()).ToArray()), ["zuletzt"] = new JsonObject(_zuletzt.OrderBy(x => x.Key, StringComparer.Ordinal).Select(x => KeyValuePair.Create(x.Key, (JsonNode?)x.Value))), ["besucht"] = new JsonArray(_besucht.Order().Select(x => (JsonNode?)x).ToArray()), ["allein"] = new JsonArray(Alleingaenge.Select(a => (JsonNode?)new JsonArray(a.Tag.DayNumber, a.Uhr, a.Feld, (int)a.Was, a.Grund)).ToArray()) };
+        if (Offen is { } s) o["offen"] = s.Nr; if (ZuEnde) o["ende"] = true; if (_wahl is { } w) o["wahl"] = new JsonArray((int)w.Was, w.Gefahr, w.Wert, w.Ab); if (_selbstGewaehlt) o["selbst"] = true; var b = new JsonObject { ["begonnen"] = _b.Begonnen, ["seil"] = _b.SeilJetzt, ["art"] = _b.ArtJetzt, ["tote"] = new JsonArray(_b.Verabschiedet.Select(x => (JsonNode?)x).ToArray()), ["vorhersage"] = _b.Vorhersagetag, ["morgen"] = (int)_b.FuerMorgen };
+        if (_b.Gefragt is { } q) b["gefragt"] = new JsonArray(q.Ab, q.Wert); if (_b.AlleinSeit is { } a1) b["allein_seit"] = a1; if (_b.AbSeit is { } a2) b["ab_seit"] = a2; o["blick"] = b; return o;
+    }
+
+    internal static Szenenfolge Laden(JsonObject o, Spielkern kern, Bergtour tour, Szenenregeln regeln, Bergnamen namen)
+    {
+        var f = new Szenenfolge(kern, tour, regeln, namen, o["spieler"]!.GetValue<int>()); f.Erzaehler.Laden(o["texte"]!.AsObject()); f.Tagebuch.AddRange(o["tagebuch"]!.AsArray().Select(x => Szene.Laden(x!))); f._wartet.AddRange(o["wartet"]!.AsArray().Select(x => Satz.Laden(x!))); foreach (var (k, v) in o["zuletzt"]!.AsObject()) f._zuletzt[k] = v!.GetValue<double>(); foreach (var x in o["besucht"]!.AsArray()) f._besucht.Add(x!.GetValue<int>());
+        foreach (var x in o["allein"]!.AsArray()) f.Alleingaenge.Add(new(DateOnly.FromDayNumber(x![0]!.GetValue<int>()), x[1]!.GetValue<double>(), x[2]!.GetValue<int>(), (Was)x[3]!.GetValue<int>(), x[4]!.GetValue<string>())); if (o["offen"] is { } nr) f.Offen = f.Tagebuch[nr.GetValue<int>()]; f.ZuEnde = o["ende"] is not null; if (o["wahl"] is JsonArray w) f._wahl = ((Was)w[0]!.GetValue<int>(), w[1]!.GetValue<double>(), w[2]!.GetValue<int>(), w[3]!.GetValue<bool>()); f._selbstGewaehlt = o["selbst"] is not null;
+        var b = o["blick"]!; f._b.Verabschiedet.AddRange(b["tote"]!.AsArray().Select(x => x!.GetValue<int>())); f._b.Vorhersagetag = b["vorhersage"]!.GetValue<DateTime>(); f._b.FuerMorgen = (Phase)b["morgen"]!.GetValue<int>(); if (b["gefragt"] is JsonArray q) f._b.Gefragt = (q[0]!.GetValue<bool>(), q[1]!.GetValue<int>()); f._b.AlleinSeit = b["allein_seit"]?.GetValue<DateTime>(); f._b.AbSeit = b["ab_seit"]?.GetValue<DateTime>();
+        if (b["begonnen"]!.GetValue<bool>()) f._b.Fortsetzen(b["seil"]?.GetValue<int>(), b["art"]?.GetValue<int>()); return f;
+    }
+}

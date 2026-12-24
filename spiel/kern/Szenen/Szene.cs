@@ -1,0 +1,64 @@
+using System.Text.Json.Nodes;
+using MountainMaster.Kern.Entscheiden;
+
+namespace MountainMaster.Kern.Szenen;
+
+/// <summary>Ein Knopf in einer Szene.</summary>
+/// <param name="Nr">Nummer in der Frage der Tour, -1 wenn es heute nicht geht. Dann ist der Knopf grau, und <paramref name="Grund"/> sagt warum.</param>
+/// <param name="Was">Was man tut, Schlüssel entscheiden.was_.</param>
+/// <param name="Dauer">Geschätzte Dauer in Worten.</param>
+/// <param name="Meinung">Was der eigene Kletterer davon hält.</param>
+/// <param name="Rat">Das täte er von sich aus.</param>
+public sealed record Szenenwahl(int Nr, Was Art, string Was, TextRef? Dauer, string? Meinung, bool Rat = false, string? Grund = null)
+{
+    public bool Geht => Nr >= 0;
+    internal JsonArray Speichern() => new(Nr, (int)Art, Was, Dauer?.Schluessel, Dauer?.Werte.GetValueOrDefault("zahl"), Meinung, Rat, Grund);
+    internal static Szenenwahl Laden(JsonNode n) { var a = n.AsArray(); return new(a[0]!.GetValue<int>(), (Was)a[1]!.GetValue<int>(), a[2]!.GetValue<string>(), a[3]?.GetValue<string>() is { } d ? a[4]?.GetValue<string>() is { } z ? TextRef.Von(d, ("zahl", z)) : TextRef.Von(d) : null, a[5]?.GetValue<string>(), a[6]!.GetValue<bool>(), a[7]?.GetValue<string>()); }
+}
+
+/// <summary>
+/// Eine Szene (P167): was gerade ist, höchstens vier Sätze, und was man tun kann. Ohne Auswahl geht es mit "Weiter" weiter.
+/// </summary>
+public sealed class Szene
+{
+    public required int Nr { get; init; }
+    public required DateOnly Tag { get; init; }
+    /// <summary>Uhrzeit, 0 bis unter 24. Gezeigt wird die volle Stunde (P38).</summary>
+    public required double Uhr { get; init; }
+    public required int Feld { get; init; }
+    /// <summary>Nummer eines Orts, sonst -1 minus Feld.</summary>
+    public required int Ort { get; init; }
+    /// <summary>Not am Berg, sie bekommt den roten Streifen.</summary>
+    public bool Notfall { get; init; }
+    /// <summary>Was seit der letzten Szene war und was aus der Wahl geworden ist, der Reihe nach.</summary>
+    public IReadOnlyList<Satz> Ergebnis { get; init; } = Array.Empty<Satz>();
+    /// <summary>Was jetzt ist, das Wichtigste zuerst.</summary>
+    public IReadOnlyList<Satz> Jetzt { get; init; } = Array.Empty<Satz>();
+    /// <summary>Was die anderen dazu sagen, je mit Bild über der Auswahl.</summary>
+    public IReadOnlyList<Satz> Gesagt { get; init; } = Array.Empty<Satz>();
+    public IReadOnlyList<Szenenwahl> Wahlen { get; init; } = Array.Empty<Szenenwahl>();
+    /// <summary>Hat der Kletterer sie allein erledigt, weil der Spieler überspringt?</summary>
+    public bool Uebersprungen { get; init; }
+    /// <summary>Nummer in <see cref="Wahlen"/>, was der Spieler genommen hat.</summary>
+    public int? Gewaehlt { get; internal set; }
+
+    /// <summary>Alles, was in ihr erzählt wird. Das sind höchstens vier Sätze (P39).</summary>
+    public IEnumerable<Satz> Saetze => Ergebnis.Concat(Jetzt).Concat(Gesagt);
+    public DateTime Zeit => Tag.ToDateTime(TimeOnly.MinValue).AddHours(Uhr);
+
+    private static JsonArray L(IEnumerable<Satz> s) => new(s.Select(x => (JsonNode?)x.Speichern()).ToArray());
+    private static Satz[] L(JsonNode? n) => n!.AsArray().Select(x => Satz.Laden(x!)).ToArray();
+    internal JsonObject Speichern()
+    {
+        var o = new JsonObject { ["nr"] = Nr, ["tag"] = Tag.DayNumber, ["uhr"] = Uhr, ["feld"] = Feld, ["ort"] = Ort, ["vorher"] = L(Ergebnis), ["jetzt"] = L(Jetzt), ["gesagt"] = L(Gesagt) };
+        if (Notfall) o["not"] = true; if (Uebersprungen) o["ueber"] = true; if (Gewaehlt is { } g) o["wahl"] = g; if (Wahlen.Count > 0) o["wahlen"] = new JsonArray(Wahlen.Select(w => (JsonNode?)w.Speichern()).ToArray()); return o;
+    }
+    internal static Szene Laden(JsonNode o) => new()
+    {
+        Nr = o["nr"]!.GetValue<int>(), Tag = DateOnly.FromDayNumber(o["tag"]!.GetValue<int>()), Uhr = o["uhr"]!.GetValue<double>(), Feld = o["feld"]!.GetValue<int>(), Ort = o["ort"]!.GetValue<int>(), Ergebnis = L(o["vorher"]), Jetzt = L(o["jetzt"]), Gesagt = L(o["gesagt"]),
+        Notfall = o["not"] is not null, Uebersprungen = o["ueber"] is not null, Gewaehlt = o["wahl"]?.GetValue<int>(), Wahlen = o["wahlen"] is JsonArray w ? w.Select(x => Szenenwahl.Laden(x!)).ToArray() : Array.Empty<Szenenwahl>(),
+    };
+}
+
+/// <summary>Eine Entscheidung, die der Kletterer allein getroffen hat, und warum (P36). Der Grund ist ein Schlüssel szene.grund_.</summary>
+public sealed record Alleingang(DateOnly Tag, double Uhr, int Feld, Was Was, string Grund);

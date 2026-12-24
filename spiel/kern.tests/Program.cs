@@ -26,6 +26,7 @@ try
         case "enden": MountainMaster.Tests.Linien.Linienversuch.Enden(args[1], Console.Out); return 0;   // zum Ansehen, S4.5b
         case "kurze": MountainMaster.Tests.Linien.Linienversuch.Kurze(args[1], args[2], int.Parse(args[3]), Console.Out); return 0;   // zum Ansehen, S4.5b
         case "wert": MountainMaster.Tests.Wert.TourwertungTests.Tabelle(args[1], int.Parse(args[2]), Console.Out); return 0;   // zum Ansehen, S4.5
+        case "szenen": MountainMaster.Tests.Szenen.Szenentouren.Zeige(Option("--nur") ?? "", long.Parse(Option("--saat") ?? "1"), (MountainMaster.Kern.Entscheiden.Spielweise)int.Parse(Option("--weise") ?? "0"), Console.Out, Option("--stufe") is string sst ? int.Parse(sst) : null, int.Parse(Option("--leute") ?? "2"), Option("--sprache") ?? "en"); return 0;   // zum Ansehen, S5.1
         case "blindprobe": MountainMaster.Tests.Linien.Blindprobe.Lauf(Console.Out, Option("--schreib")); return 0;   // P136, Auftrag S4
         case "bruecke-liste": Console.Write(new Spielkern(Ort.Wurzel(Option("--repo")), 1).Bruecke.Beschreibung()); return 0;
         default:
