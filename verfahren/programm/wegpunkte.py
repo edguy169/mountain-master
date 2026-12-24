@@ -68,7 +68,7 @@ def rechnen(nr):
             p=r['wegpunkte'][-1]
             if abs(p['z']-D['hoehe'])<=12 and min(abs(p['lat']-D['lat'])+abs(p['lon']-D['lon']),abs(p['lat']-zg['lat'])+abs(p['lon']-zg['lon']))<5e-3:fest[(p['name'],p['z'])]=gipfelpunkt(zg['lat'],zg['lon'],zg['z'],12)
     # Himmelsrichtung (Konfig wegpunkte_richtung, mit Grund): der Punkt kommt auf die Seite, die der Name der Route nennt. wand: vom Gipfel aus in dieser Richtung bis zur Höhe des Punkts. grat: dort auf den ausgeprägtesten Grat
-    seite={}
+    seite={};hand=set(G.K.get('wegpunkte_neu',{}))
     def richtung(zg,z,az,grat):
         i,j=gipfelpunkt(zg['lat'],zg['lon'],zg['z'],12);w=300;a=G.z[i-w-6:i+w+7,j-w-6:j+w+7];t=(a-cv2.blur(a,(13,13)))[6:-6,6:-6];a=a[6:-6,6:-6];yy,xx=np.indices(a.shape);dy,dx=w-yy,xx-w;d=np.hypot(dx,dy)*G.r;ab=np.abs((np.degrees(np.arctan2(dx,dy))-az+180)%360-180)
         if grat:k=np.abs(a-z)*6-np.clip(t,-5,25)*14+d*.12+ab*3+np.where((ab>28)|(d<25),1e6,0)
@@ -80,6 +80,27 @@ def rechnen(nr):
             for r in D['routen']:
                 for p in r['wegpunkte']:
                     if p['name']==q['name'] and q.get('route','') in r['name']:seite[(r['id'],p['name'],p['z'])]=richtung(kg[D['ziel']],p['z'],q['richtung'],q['art']=='grat')
+    # Dasselbe von selbst (seit 25.12.2026): Nennt der Name der Route eine einzige Himmelsrichtung und liegt ein Wegpunkt unter dem Gipfel auf einer anderen Seite, rückt er dorthin. Abschalten mit "richtung_selbst": false
+    selbst=[]
+    if G.K.get('richtung_selbst',True) and not os.environ.get('MM_OHNE_RICHTUNG'):
+        from lagepruefung import richtungen,diff
+        for D in RE:
+            zg=kg.get(D['ziel'])
+            if not zg or D['ziel'] in G.K.get('wegpunkte_genau',[]):continue
+            gi,gj=gipfelpunkt(zg['lat'],zg['lon'],zg['z'],12)
+            for r in D['routen']:
+                wp=r['wegpunkte'];Li=richtungen(r['name'])
+                if len(wp)<3 or len(Li)!=1 or r['id'] in hand or (wp[-1]['name'],wp[-1]['z']) not in fest:continue
+                az,art,_=Li[0]
+                for p in wp[:-1]:
+                    if p.get('zwischen') or (r['id'],p['name'],p['z']) in seite or p.get('genau')=='belegt':continue
+                    i,j=G.ij(p['lat'],p['lon']);w=math.hypot(i-gi,j-gj)*G.r;tief=zg['z']-p['z']
+                    if not 25<tief<=900 or w>2600 or tief/max(w,1)<.35:continue      # nur die Wand selbst, nicht der Zustieg
+                    if diff(math.degrees(math.atan2(j-gj,gi-i)),az)<=60:continue
+                    try:c=richtung(zg,p['z'],az,art=='grat')
+                    except (ValueError,IndexError):continue
+                    if abs(float(G.z[c])-p['z'])<=40:seite[(r['id'],p['name'],p['z'])]=c;selbst.append((D['name'],r['name'][:50],p['name'],p['z'],az))
+    print('auf die Seite gerückt, die der Name nennt: %d Punkte in %d Routen'%(len(selbst),len({q[1] for q in selbst})))
     fehlt=[(q['ziel'],q['name']) for q in G.K.get('wegpunkte_richtung',[]) if not any(k[1]==q['name'] for k in seite)]
     if fehlt:print('ohne Treffer in der Recherche',fehlt)
     for D in RE:
