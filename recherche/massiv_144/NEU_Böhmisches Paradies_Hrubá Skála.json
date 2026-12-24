@@ -1,0 +1,1030 @@
+{
+ "ziel": "NEU|Böhmisches Paradies|Hrubá Skála",
+ "name": "Hrubá Skála",
+ "hoehe": 350,
+ "lat": 50.5345,
+ "lon": 15.187,
+ "bemerkung": "Höhen der Türme geschätzt. Nur Seilschlingen und feste Ringe erlaubt, kein Klettern bei Nässe.",
+ "gestein": [
+  {
+   "was": "alle Türme",
+   "gestein": "Sandstein",
+   "fest": "normal",
+   "quelle": "https://www.skalnimesta.cz/en/bohemian-paradise/tourist-attractions/nature/hruba-skala-region"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Kapelník",
+   "lat": 50.53462,
+   "lon": 15.18704,
+   "z": 350,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.krajnaseveru.cz/clanek/vrchol-kapelnika-zdolavaji-horolezci-uz-sto-let"
+  },
+  {
+   "art": "markant",
+   "name": "Dračí věž",
+   "lat": 50.53586,
+   "lon": 15.19282,
+   "z": 350,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://lezec.cz/clanek.php?key=3164&nazev=ceske_pisky__-_hruba_skala"
+  },
+  {
+   "art": "ort",
+   "name": "Hrubá Skála",
+   "lat": 50.54092,
+   "lon": 15.19919,
+   "z": 360,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Hrub%C3%A1_Sk%C3%A1la"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_HRUBA_SKALA_KAPELNIK_NORMALNI",
+   "name": "Normální cesta (Kapelník)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI (böhmisch)",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kapelník Einstieg Normální cesta",
+     "lat": 50.5345,
+     "lon": 15.187,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kapelník Normální cesta Stand 1",
+     "lat": 50.53453,
+     "lon": 15.18701,
+     "z": 318,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kapelník Normální cesta Stand 2",
+     "lat": 50.53456,
+     "lon": 15.18702,
+     "z": 326,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kapelník Normální cesta Stand 3",
+     "lat": 50.53459,
+     "lon": 15.18703,
+     "z": 342,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kapelník",
+     "lat": 50.53462,
+     "lon": 15.18704,
+     "z": 350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kaminartige Rinne",
+     "von_z": 300,
+     "bis_z": 318,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing.place/climbing/detail/kapelnik/normalni-cesta-19385"
+    },
+    {
+     "name": "Quergang über das Band zum 2. Ring",
+     "von_z": 318,
+     "bis_z": 326,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing.place/climbing/detail/kapelnik/normalni-cesta-19385"
+    },
+    {
+     "name": "Wand zum Balkon",
+     "von_z": 326,
+     "bis_z": 342,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing.place/climbing/detail/kapelnik/normalni-cesta-19385"
+    },
+    {
+     "name": "Verschneidung zum Gipfel",
+     "von_z": 342,
+     "bis_z": 350,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing.place/climbing/detail/kapelnik/normalni-cesta-19385"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbing.place/climbing/detail/kapelnik/normalni-cesta-19385",
+    "https://lezec.cz/clanek.php?key=3164&nazev=ceske_pisky__-_hruba_skala",
+    "https://www.krajnaseveru.cz/clanek/vrchol-kapelnika-zdolavaji-horolezci-uz-sto-let"
+   ],
+   "offen": "Belegt: Kapelník, Verlauf über kaminartige Rinne, Band nach links, Wand zum Balkon und Verschneidung, Sicherungsringe. Grad VI böhmisch (Lezec), eine zweite Seite nennt 7. Jahr der Route offen (eine alte Liste nennt 1932 und VII), der Turm wurde 1920 zuerst von Kurt Nitzschmann und Carl Rau bestiegen. Lage der Türme, Höhen und Länge der Abschnitte geschätzt.",
+   "gesucht": [
+    "Kapelník \"Normální cesta\" Hrubá Skála obtížnost slanění prvovýstup"
+   ],
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "MM_NEU_HRUBA_SKALA_DRACI_ZUB_KAUSCHKA",
+   "name": "Kauschkova spára (Dračí zub)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1906,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Rudolf Kauschka, August Steinjan",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Dračí zub Einstieg Kauschkova spára",
+     "lat": 50.536,
+     "lon": 15.193,
+     "z": 310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dračí zub Kauschkova spára Stand 1",
+     "lat": 50.53603,
+     "lon": 15.19301,
+     "z": 330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dračí zub",
+     "lat": 50.53606,
+     "lon": 15.19302,
+     "z": 350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Riss unten",
+     "von_z": 310,
+     "bis_z": 330,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cs.wikipedia.org/wiki/Hruboskalsko"
+    },
+    {
+     "name": "Riss oben",
+     "von_z": 330,
+     "bis_z": 350,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cs.wikipedia.org/wiki/Hruboskalsko"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://cs.wikipedia.org/wiki/Hruboskalsko"
+   ],
+   "offen": "Belegt: Kauschka-Riss am Dračí zub, 1906, Rudolf Kauschka und August Steinjan. Grad unbekannt, Wert 5 geschätzt. Lage der Türme, Höhen und Länge der Abschnitte geschätzt.",
+   "gesucht": [
+    "\"Kauschkova spára\" Dračí zub Hrubá Skála 1906"
+   ],
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "MM_NEU_HRUBA_SKALA_TAKTOVKA_STARA",
+   "name": "Stará cesta (Taktovka)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1925,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Rudolf Hanke, H. Köckritz, R. Zillcher, E. Augustin",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VIIb (böhmisch)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Taktovka Einstieg Stará cesta",
+     "lat": 50.5343,
+     "lon": 15.1878,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Taktovka Stará cesta Stand 1",
+     "lat": 50.53433,
+     "lon": 15.18781,
+     "z": 318,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Taktovka Stará cesta Stand 2",
+     "lat": 50.53436,
+     "lon": 15.18782,
+     "z": 326,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Taktovka Stará cesta Stand 3",
+     "lat": 50.53439,
+     "lon": 15.18783,
+     "z": 334,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Taktovka",
+     "lat": 50.53442,
+     "lon": 15.18784,
+     "z": 350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 300,
+     "bis_z": 318,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.horyinfo.cz/viewcesty.php?cislocesty=2006120010"
+    },
+    {
+     "name": "Quergang links um die Kante",
+     "von_z": 318,
+     "bis_z": 326,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.horyinfo.cz/viewcesty.php?cislocesty=2006120010"
+    },
+    {
+     "name": "Wand unter dem Überhang",
+     "von_z": 326,
+     "bis_z": 334,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.horyinfo.cz/viewcesty.php?cislocesty=2006120010"
+    },
+    {
+     "name": "Gipfelteil",
+     "von_z": 334,
+     "bis_z": 350,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.horyinfo.cz/viewcesty.php?cislocesty=2006120010"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.horyinfo.cz/viewcesty.php?cislocesty=2006120010",
+    "https://lezec.cz/clanek.php?key=3164&nazev=ceske_pisky__-_hruba_skala",
+    "https://climbing.place/climbing/detail/taktovka/stara-cesta-19080"
+   ],
+   "offen": "Belegt: Taktovka, VIIb böhmisch, 50 m, Juli 1925, klassische Linie. Eine zweite Seite nennt nur 6-. Lage der Türme, Höhen und Länge der Abschnitte geschätzt.",
+   "gesucht": [
+    "Taktovka \"Stará cesta\" Hrubá Skála Hanke 1925 VIIb"
+   ],
+   "endet_unter_gipfel": false,
+   "laenge_m": 50
+  },
+  {
+   "id": "MM_NEU_HRUBA_SKALA_KAPELNIK_JESCHKE",
+   "name": "Jeschkeho stěna (Kapelník)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1934,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Erich Jeschke der Ältere, Rudolf Hanke",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII (böhmisch)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kapelník Einstieg Jeschkeho stěna",
+     "lat": 50.53465,
+     "lon": 15.1869,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kapelník Jeschkeho stěna Stand 1",
+     "lat": 50.53468,
+     "lon": 15.18691,
+     "z": 325,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kapelník Jeschkeho stěna Stand 2",
+     "lat": 50.53471,
+     "lon": 15.18692,
+     "z": 340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kapelník",
+     "lat": 50.53474,
+     "lon": 15.18693,
+     "z": 350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand zu den unteren Ringen",
+     "von_z": 300,
+     "bis_z": 325,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lezec.cz/cesta.php?key=5342"
+    },
+    {
+     "name": "Wand zum letzten Ring",
+     "von_z": 325,
+     "bis_z": 340,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lezec.cz/cesta.php?key=5342"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 340,
+     "bis_z": 350,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lezec.cz/cesta.php?key=5342"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://lezec.cz/cesta.php?key=5342"
+   ],
+   "offen": "Belegt: Kapelník, VII böhmisch, 50 m, 4 Sicherungsringe, 1934. Aufbau geschätzt. Lage der Türme, Höhen und Länge der Abschnitte geschätzt.",
+   "gesucht": [
+    "\"Jeschkeho stěna\" Kapelník 1934 Jeschke Hanke slanění z Kapelníka"
+   ],
+   "endet_unter_gipfel": false,
+   "laenge_m": 50
+  },
+  {
+   "id": "MM_NEU_HRUBA_SKALA_DOMINSTEIN_SMITKOVA",
+   "name": "Smítkova cesta (Dominstein)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1944,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Joska Smítka, H. Rácz",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VIIc (böhmisch)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Dominstein Einstieg Smítkova cesta",
+     "lat": 50.5348,
+     "lon": 15.1873,
+     "z": 310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dominstein Smítkova cesta Stand 1",
+     "lat": 50.53483,
+     "lon": 15.18731,
+     "z": 320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dominstein Smítkova cesta Stand 2",
+     "lat": 50.53486,
+     "lon": 15.18732,
+     "z": 326,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dominstein Smítkova cesta Stand 3",
+     "lat": 50.53489,
+     "lon": 15.18733,
+     "z": 340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dominstein",
+     "lat": 50.53492,
+     "lon": 15.18734,
+     "z": 350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rechts auf den Vorgipfel",
+     "von_z": 310,
+     "bis_z": 320,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.skalnioblasti.cz/5_index.asp?cmd=6&cesta_id=12090"
+    },
+    {
+     "name": "Überhang",
+     "von_z": 320,
+     "bis_z": 326,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.skalnioblasti.cz/5_index.asp?cmd=6&cesta_id=12090"
+    },
+    {
+     "name": "Wand über den Ring",
+     "von_z": 326,
+     "bis_z": 340,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.skalnioblasti.cz/5_index.asp?cmd=6&cesta_id=12090"
+    },
+    {
+     "name": "Riss zum Gipfel",
+     "von_z": 340,
+     "bis_z": 350,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.skalnioblasti.cz/5_index.asp?cmd=6&cesta_id=12090"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://www.skalnioblasti.cz/5_index.asp?cmd=6&cesta_id=12090",
+    "https://climbing.place/climbing/detail/dominstein-smitkova-vez/smitkova-cesta-19263"
+   ],
+   "offen": "Belegt: Dominstein (Smítka-Turm), VIIc böhmisch, 1944, über Vorgipfel, Überhang, Wand mit Ring, Band und Riss. Widerspruch: eine Seite nennt die Nordwand und VIIc, die andere die Südwand und 6. Lage der Türme, Höhen und Länge der Abschnitte geschätzt.",
+   "gesucht": [
+    "\"Smítkova cesta\" Dominstein 1944 Hrubá Skála výška věže"
+   ],
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "MM_NEU_HRUBA_SKALA_PODMOKELSKA_UDOLNI",
+   "name": "Údolní cesta (Podmokelská věž)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI (böhmisch)",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Podmokelská věž Einstieg Údolní cesta",
+     "lat": 50.5341,
+     "lon": 15.1864,
+     "z": 295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Podmokelská věž Údolní cesta Stand 1",
+     "lat": 50.53413,
+     "lon": 15.18641,
+     "z": 317,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Podmokelská věž Údolní cesta Stand 2",
+     "lat": 50.53416,
+     "lon": 15.18642,
+     "z": 335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Podmokelská věž",
+     "lat": 50.53419,
+     "lon": 15.18643,
+     "z": 350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 295,
+     "bis_z": 317,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lezec.cz/clanek.php?key=3164&nazev=ceske_pisky__-_hruba_skala"
+    },
+    {
+     "name": "Mittlerer Wandteil",
+     "von_z": 317,
+     "bis_z": 335,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lezec.cz/clanek.php?key=3164&nazev=ceske_pisky__-_hruba_skala"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 335,
+     "bis_z": 350,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lezec.cz/clanek.php?key=3164&nazev=ceske_pisky__-_hruba_skala"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://lezec.cz/clanek.php?key=3164&nazev=ceske_pisky__-_hruba_skala"
+   ],
+   "offen": "Belegt: Podmokelská věž, VI böhmisch, höchste Wand im Gebiet. Jahr und Erstbegeher unbekannt. Art der Kletterei geschätzt. Lage der Türme, Höhen und Länge der Abschnitte geschätzt.",
+   "gesucht": [
+    "\"Údolní cesta\" Podmokelská věž Hrubá Skála VI prvovýstup"
+   ],
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "MM_NEU_HRUBA_SKALA_DRACI_VEZ_STENA",
+   "name": "Dračí stěna (Dračí věž)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VIIb (böhmisch)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Dračí věž Einstieg Dračí stěna",
+     "lat": 50.5358,
+     "lon": 15.1928,
+     "z": 310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dračí věž Dračí stěna Stand 1",
+     "lat": 50.53583,
+     "lon": 15.19281,
+     "z": 330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dračí věž",
+     "lat": 50.53586,
+     "lon": 15.19282,
+     "z": 350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand unten",
+     "von_z": 310,
+     "bis_z": 330,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lezec.cz/clanek.php?key=3164&nazev=ceske_pisky__-_hruba_skala"
+    },
+    {
+     "name": "Wand oben",
+     "von_z": 330,
+     "bis_z": 350,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lezec.cz/clanek.php?key=3164&nazev=ceske_pisky__-_hruba_skala"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://lezec.cz/clanek.php?key=3164&nazev=ceske_pisky__-_hruba_skala"
+   ],
+   "offen": "Belegt: Dračí věž, VIIb böhmisch (Lezec). Eine zweite Seite nennt nur 6-. Jahr und Erstbegeher unbekannt. Aufbau geschätzt. Lage der Türme, Höhen und Länge der Abschnitte geschätzt.",
+   "gesucht": [
+    "\"Dračí stěna\" Dračí věž Hrubá Skála VIIb prvovýstup"
+   ],
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "MM_NEU_HRUBA_SKALA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg auf den Kapelník (Normální cesta)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI (böhmisch)",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kapelník Einstieg Normální cesta",
+     "lat": 50.5345,
+     "lon": 15.187,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kapelník Normální cesta Stand 1",
+     "lat": 50.53453,
+     "lon": 15.18701,
+     "z": 318,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kapelník Normální cesta Stand 2",
+     "lat": 50.53456,
+     "lon": 15.18702,
+     "z": 326,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kapelník Normální cesta Stand 3",
+     "lat": 50.53459,
+     "lon": 15.18703,
+     "z": 342,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kapelník",
+     "lat": 50.53462,
+     "lon": 15.18704,
+     "z": 350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kaminartige Rinne",
+     "von_z": 300,
+     "bis_z": 318,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing.place/climbing/detail/kapelnik/normalni-cesta-19385"
+    },
+    {
+     "name": "Quergang über das Band zum 2. Ring",
+     "von_z": 318,
+     "bis_z": 326,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing.place/climbing/detail/kapelnik/normalni-cesta-19385"
+    },
+    {
+     "name": "Wand zum Balkon",
+     "von_z": 326,
+     "bis_z": 342,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing.place/climbing/detail/kapelnik/normalni-cesta-19385"
+    },
+    {
+     "name": "Verschneidung zum Gipfel",
+     "von_z": 342,
+     "bis_z": 350,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing.place/climbing/detail/kapelnik/normalni-cesta-19385"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbing.place/climbing/detail/kapelnik/normalni-cesta-19385",
+    "https://lezec.cz/clanek.php?key=3164&nazev=ceske_pisky__-_hruba_skala",
+    "https://www.krajnaseveru.cz/clanek/vrchol-kapelnika-zdolavaji-horolezci-uz-sto-let"
+   ],
+   "offen": "Gleiche Linie wie die Normální cesta. Gemeint ist der übliche Weg auf den Hauptturm Kapelník, auf anderen Türmen gibt es leichtere.",
+   "gesucht": [],
+   "endet_unter_gipfel": false,
+   "gleich_wie": "MM_NEU_HRUBA_SKALA_KAPELNIK_NORMALNI"
+  },
+  {
+   "id": "MM_NEU_HRUBA_SKALA_ABSTIEG",
+   "name": "Abseilen vom Kapelník",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Kapelník",
+     "lat": 50.5344,
+     "lon": 15.1871,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseilstelle Mitte",
+     "lat": 50.53451,
+     "lon": 15.18707,
+     "z": 325,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kapelník",
+     "lat": 50.53462,
+     "lon": 15.18704,
+     "z": 350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen am festen Ring",
+     "von_z": 300,
+     "bis_z": 350,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing.place/climbing/detail/zlata-vyhlidka/normalni-cesta-19353",
+     "abseilen": true,
+     "hoehe_m": 50
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbing.place/climbing/detail/zlata-vyhlidka/normalni-cesta-19353"
+   ],
+   "offen": "Belegt: abgeseilt wird nur an fest angebrachten Ringen (Gebietsregel). Stelle und Länge am Kapelník geschätzt.",
+   "gesucht": []
+  }
+ ]
+}

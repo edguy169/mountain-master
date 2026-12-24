@@ -565,7 +565,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 178.1 Böhmisches Paradies (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Hrubá Skála, 0, `recherche/massiv_144/NEU_Böhmisches Paradies_Hrubá Skála.json`
+- [x] Hrubá Skála, 0, `recherche/massiv_144/NEU_Böhmisches Paradies_Hrubá Skála.json`
 
 ### Stück 188.1 Krakauer Jura (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
