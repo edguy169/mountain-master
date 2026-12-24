@@ -117,7 +117,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Serpentinen zum Trail Crest",
+     "name": "Serpentinen zum Trail Crest (97 Kehren)",
      "von_z": 3676,
      "bis_z": 4155,
      "baustein": "Weg und Geröll",
@@ -133,7 +133,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/whitney.html"
     },
     {
-     "name": "Weg auf der Westseite",
+     "name": "Weg auf der Westseite (Trail Crest, dann noch rund 3 km Weg)",
      "von_z": 4155,
      "bis_z": 4262,
      "baustein": "Weg und Geröll",
@@ -168,15 +168,15 @@
    "stufe": "B",
    "quellen": [
     "https://www.yosemite.ca.us/library/climbers_guide/whitney.html",
-    "https://mountainproject.com/route/112830511/the-mount-whitney-trail"
+    "https://mountainproject.com/route/112830511/the-mount-whitney-trail",
+    "https://summitpost.org/whitney-trail/156374",
+    "https://www.alanarnette.com/ca14ers/whitney.php"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Der Wanderweg kommt von Whitney Portal. Die erste Besteigung 1873 lief über die Westhänge, den Weg gab es damals noch nicht, deshalb kein Jahr.",
    "gesucht": [
-    "Mount Whitney east face wall routes list first ascents Great Book Direct East Face Hotline",
-    "Mount Whitney Hairline route 1987 first ascent Great Book 1960s Vandiver Colliver year",
-    "Direct East Face Mt Whitney first ascent Beckey Left Wing Extremist Peewee Southeast Face history",
-    "Mount Whitney west slopes first ascent 1873 Begole Johnson Lucas route",
-    "Mount Whitney Southeast Face 1941 John Ruth Mendenhall route"
+    "Mount Whitney Trail mileage Outpost Camp Trail Camp 97 switchbacks Trail Crest summit elevations",
+    "Mount Whitney Trail Beschreibung Etappen Trail Camp Trail Crest Kilometer Höhenmeter",
+    "Whitney hikers trail summit from Trail Crest Keeler Needle windows final slope description"
    ],
    "vor_1963": null
   },
@@ -268,13 +268,10 @@
     "https://www.yosemite.ca.us/library/climbers_guide/whitney.html",
     "https://en.wikipedia.org/wiki/List_of_first_ascents_in_the_Sierra_Nevada_(U.S.)"
    ],
-   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Weg der Erstbesteiger.",
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Weg der Erstbesteiger. Den Verlauf beschreibt keine gelesene Quelle genauer.",
    "gesucht": [
-    "Mount Whitney east face wall routes list first ascents Great Book Direct East Face Hotline",
-    "Mount Whitney Hairline route 1987 first ascent Great Book 1960s Vandiver Colliver year",
-    "Direct East Face Mt Whitney first ascent Beckey Left Wing Extremist Peewee Southeast Face history",
-    "Mount Whitney west slopes first ascent 1873 Begole Johnson Lucas route",
-    "Mount Whitney Southeast Face 1941 John Ruth Mendenhall route"
+    "Mount Whitney West Slope from Hitchcock Lakes scramble route class 2 first ascent route description",
+    "Mount Whitney west slopes first ascent 1873 Begole Johnson Lucas route"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -300,8 +297,8 @@
     {
      "name": "Iceberg Lake",
      "lat": 36.5815,
-     "lon": -118.2885,
-     "z": 3914,
+     "lon": -118.2864,
+     "z": 3852,
      "genau": "geschätzt"
     },
     {
@@ -328,8 +325,8 @@
    ],
    "abschnitte": [
     {
-     "name": "Ostcouloir, oft mit Firn",
-     "von_z": 3914,
+     "name": "Ostcouloir, oft mit Firn (lose Rinne, Klasse 2, rund 450 m Höhe)",
+     "von_z": 3852,
      "bis_z": 4270,
      "baustein": "Rinne",
      "fels": 2,
@@ -344,7 +341,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/whitney.html"
     },
     {
-     "name": "Steile Blöcke zum höchsten Punkt",
+     "name": "Steile Blöcke zum höchsten Punkt (Klasse 3 bis 4, oft mit Schnee)",
      "von_z": 4270,
      "bis_z": 4421,
      "baustein": "Leichter Fels",
@@ -363,15 +360,15 @@
    "stufe": "B",
    "quellen": [
     "https://www.yosemite.ca.us/library/climbers_guide/whitney.html",
-    "https://www.summitpost.org/route/155528/mountaineer-s.html"
+    "https://www.summitpost.org/route/155528/mountaineer-s.html",
+    "https://www.summitpost.org/view_object.php?object_id=155528",
+    "https://www.alanarnette.com/ca14ers/whitney.php"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. John Muirs Alleingang vom Oktober 1873.",
    "gesucht": [
-    "Mount Whitney east face wall routes list first ascents Great Book Direct East Face Hotline",
-    "Mount Whitney Hairline route 1987 first ascent Great Book 1960s Vandiver Colliver year",
-    "Direct East Face Mt Whitney first ascent Beckey Left Wing Extremist Peewee Southeast Face history",
-    "Mount Whitney west slopes first ascent 1873 Begole Johnson Lucas route",
-    "Mount Whitney Southeast Face 1941 John Ruth Mendenhall route"
+    "Mount Whitney Mountaineer's Route gully notch final 400 feet description elevations Iceberg Lake",
+    "Mountaineer's Route final 400 notch gully trip report Whitney snow class 3",
+    "Mount Whitney Mountaineers Route Beschreibung Rinne Scharte Iceberg Lake Höhenmeter"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -392,7 +389,7 @@
    "frei_bis_1962": true,
    "grad_original": "YDS 5.7",
    "grad_uiaa": "V+",
-   "wert_fels": 6,
+   "wert_fels": 5,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
@@ -428,7 +425,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Schmale Bänder und der luftige Quergang",
+     "name": "Schmale Bänder und der luftige Quergang (Turmquergang rund 40 m, 5.4 bis 5.5)",
      "von_z": 4150,
      "bis_z": 4200,
      "baustein": "Quergang",
@@ -444,7 +441,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/whitney.html"
     },
     {
-     "name": "Washboard, geneigte Rinne",
+     "name": "Washboard, geneigte Rinne (3 Seillängen, Klasse 3 bis leicht 5. Grad)",
      "von_z": 4200,
      "bis_z": 4300,
      "baustein": "Leichter Fels",
@@ -460,11 +457,11 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/whitney.html"
     },
     {
-     "name": "Kamine und Stufen der oberen Wand",
+     "name": "Kamine und Stufen der oberen Wand (luftiger Quergang, Kamine, Grand Staircase, Schlüsselstelle 5.7)",
      "von_z": 4300,
      "bis_z": 4360,
      "baustein": "Kamin",
-     "fels": 6,
+     "fels": 5,
      "eis": 0,
      "steil_grad": 70,
      "griffe": 3,
@@ -476,7 +473,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/whitney.html"
     },
     {
-     "name": "Große Blöcke zum höchsten Punkt",
+     "name": "Große Blöcke zum höchsten Punkt (3 Seillängen nach rechts, zuletzt rund 15 m Blöcke)",
      "von_z": 4360,
      "bis_z": 4421,
      "baustein": "Leichter Fels",
@@ -495,15 +492,16 @@
    "stufe": "B",
    "quellen": [
     "https://www.yosemite.ca.us/library/climbers_guide/whitney.html",
-    "https://en.wikipedia.org/wiki/East_Face_(Mount_Whitney)"
+    "https://en.wikipedia.org/wiki/East_Face_(Mount_Whitney)",
+    "https://tourofcalifornia.org/2015/08/mount-whitney.html",
+    "https://www.alpineinstitute.com/mount-whitney-a-classic-east-face-ascent/",
+    "https://www.mountainproject.com/route/105792077/east-face"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Mit Zustiegsgelände rund 300 m.",
    "gesucht": [
-    "Mount Whitney east face wall routes list first ascents Great Book Direct East Face Hotline",
-    "Mount Whitney Hairline route 1987 first ascent Great Book 1960s Vandiver Colliver year",
-    "Direct East Face Mt Whitney first ascent Beckey Left Wing Extremist Peewee Southeast Face history",
-    "Mount Whitney west slopes first ascent 1873 Begole Johnson Lucas route",
-    "Mount Whitney Southeast Face 1941 John Ruth Mendenhall route"
+    "Mount Whitney East Face route pitch by pitch Tower Traverse Washboard Grand Staircase description",
+    "Whitney East Face trip report Fresh Air Traverse chimneys Grand Staircase pitches rope length",
+    "Mount Whitney East Face Underhill 1931 first ascent line description Tower Traverse Shaky Leg Crack"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -561,7 +559,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Erster Turm",
+     "name": "Erster Turm (2 Seillängen, linksoffene Verschneidung 5.7 bis 5.8)",
      "von_z": 4140,
      "bis_z": 4270,
      "baustein": "Felsgrat",
@@ -577,11 +575,11 @@
      "quelle": "https://www.summitpost.org/view_object.php?object_id=155840"
     },
     {
-     "name": "Zweiter Turm und der große Block",
+     "name": "Zweiter Turm und der große Block (PeeWee rechts umgehen, dann rechtsoffene Verschneidung 5.7)",
      "von_z": 4270,
      "bis_z": 4340,
      "baustein": "Riss",
-     "fels": 6,
+     "fels": 5,
      "eis": 0,
      "steil_grad": 75,
      "griffe": 3,
@@ -593,7 +591,7 @@
      "quelle": "https://www.summitpost.org/view_object.php?object_id=155840"
     },
     {
-     "name": "Ausstieg durch Blöcke",
+     "name": "Ausstieg durch Blöcke (rund 90 m, Klasse 3 bis 4)",
      "von_z": 4340,
      "bis_z": 4421,
      "baustein": "Leichter Fels",
@@ -612,15 +610,15 @@
    "stufe": "B",
    "quellen": [
     "https://www.yosemite.ca.us/library/climbers_guide/whitney.html",
-    "https://www.summitpost.org/view_object.php?object_id=155840"
+    "https://www.summitpost.org/view_object.php?object_id=155840",
+    "https://www.summitpost.org/route/155840/east-buttress.html",
+    "https://www.mountainproject.com/route/105789686/east-buttress"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Die erste Begehung wich der steilen Verschneidung am ersten Turm hinten herum aus.",
    "gesucht": [
-    "Mount Whitney east face wall routes list first ascents Great Book Direct East Face Hotline",
-    "Mount Whitney Hairline route 1987 first ascent Great Book 1960s Vandiver Colliver year",
-    "Direct East Face Mt Whitney first ascent Beckey Left Wing Extremist Peewee Southeast Face history",
-    "Mount Whitney west slopes first ascent 1873 Begole Johnson Lucas route",
-    "Mount Whitney Southeast Face 1941 John Ruth Mendenhall route"
+    "Mount Whitney East Buttress pitch by pitch First Tower Second Tower Peewee description",
+    "Whitney East Buttress trip report PeeWee pitches left-facing corner Second Tower",
+    "Whitney East Buttress 5.7 Glen Dawson 1937 route length 1000 feet supertopo description"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -1451,7 +1449,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Serpentinen zum Trail Crest",
+     "name": "Serpentinen zum Trail Crest (97 Kehren)",
      "von_z": 3676,
      "bis_z": 4155,
      "baustein": "Weg und Geröll",
@@ -1467,7 +1465,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/whitney.html"
     },
     {
-     "name": "Weg auf der Westseite",
+     "name": "Weg auf der Westseite (Trail Crest, dann noch rund 3 km Weg)",
      "von_z": 4155,
      "bis_z": 4262,
      "baustein": "Weg und Geröll",
@@ -1502,15 +1500,15 @@
    "stufe": "B",
    "quellen": [
     "https://www.yosemite.ca.us/library/climbers_guide/whitney.html",
-    "https://mountainproject.com/route/112830511/the-mount-whitney-trail"
+    "https://mountainproject.com/route/112830511/the-mount-whitney-trail",
+    "https://summitpost.org/whitney-trail/156374",
+    "https://www.alanarnette.com/ca14ers/whitney.php"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Gleiche Linie wie der Mount Whitney Trail.",
    "gesucht": [
-    "Mount Whitney east face wall routes list first ascents Great Book Direct East Face Hotline",
-    "Mount Whitney Hairline route 1987 first ascent Great Book 1960s Vandiver Colliver year",
-    "Direct East Face Mt Whitney first ascent Beckey Left Wing Extremist Peewee Southeast Face history",
-    "Mount Whitney west slopes first ascent 1873 Begole Johnson Lucas route",
-    "Mount Whitney Southeast Face 1941 John Ruth Mendenhall route"
+    "Mount Whitney Trail mileage Outpost Camp Trail Camp 97 switchbacks Trail Crest summit elevations",
+    "Mount Whitney Trail Beschreibung Etappen Trail Camp Trail Crest Kilometer Höhenmeter",
+    "Whitney hikers trail summit from Trail Crest Keeler Needle windows final slope description"
    ],
    "vor_1963": null,
    "gleich_wie": "ROUTE_MOUNT_WHITNEY_MOUNT_WHITNEY_TRAIL"
@@ -1534,8 +1532,8 @@
     {
      "name": "Iceberg Lake",
      "lat": 36.5815,
-     "lon": -118.2885,
-     "z": 3914,
+     "lon": -118.2864,
+     "z": 3852,
      "genau": "geschätzt"
     },
     {
@@ -1562,8 +1560,8 @@
    ],
    "abschnitte": [
     {
-     "name": "Ostcouloir, oft mit Firn",
-     "von_z": 3914,
+     "name": "Ostcouloir, oft mit Firn (lose Rinne, Klasse 2, rund 450 m Höhe)",
+     "von_z": 3852,
      "bis_z": 4270,
      "baustein": "Rinne",
      "fels": 2,
@@ -1578,7 +1576,7 @@
      "quelle": "https://www.yosemite.ca.us/library/climbers_guide/whitney.html"
     },
     {
-     "name": "Steile Blöcke zum höchsten Punkt",
+     "name": "Steile Blöcke zum höchsten Punkt (Klasse 3 bis 4, oft mit Schnee)",
      "von_z": 4270,
      "bis_z": 4421,
      "baustein": "Leichter Fels",
@@ -1597,15 +1595,15 @@
    "stufe": "B",
    "quellen": [
     "https://www.yosemite.ca.us/library/climbers_guide/whitney.html",
-    "https://www.summitpost.org/route/155528/mountaineer-s.html"
+    "https://www.summitpost.org/route/155528/mountaineer-s.html",
+    "https://www.summitpost.org/view_object.php?object_id=155528",
+    "https://www.alanarnette.com/ca14ers/whitney.php"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Üblicher Rückweg nach den Wandrouten. Wegpunkte stehen in Aufstiegsrichtung.",
    "gesucht": [
-    "Mount Whitney east face wall routes list first ascents Great Book Direct East Face Hotline",
-    "Mount Whitney Hairline route 1987 first ascent Great Book 1960s Vandiver Colliver year",
-    "Direct East Face Mt Whitney first ascent Beckey Left Wing Extremist Peewee Southeast Face history",
-    "Mount Whitney west slopes first ascent 1873 Begole Johnson Lucas route",
-    "Mount Whitney Southeast Face 1941 John Ruth Mendenhall route"
+    "Mount Whitney Mountaineer's Route gully notch final 400 feet description elevations Iceberg Lake",
+    "Mountaineer's Route final 400 notch gully trip report Whitney snow class 3",
+    "Mount Whitney Mountaineers Route Beschreibung Rinne Scharte Iceberg Lake Höhenmeter"
    ],
    "vor_1963": null,
    "verlauf": "gelaende",
