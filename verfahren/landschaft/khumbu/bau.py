@@ -17,7 +17,7 @@ BAUSTEIN=["Weg und Geröll","Flacher Gletscher","Gletscherbruch","Randkluft","Fi
 ART=["Wanderweg","Gehgelände","Klettern","Wasser"];FEST=["fest","normal","brüchig","sehr brüchig"];HERK=["gemessen","belegt","berechnet","geschätzt"]
 f32=lambda a:np.ascontiguousarray(a,np.float32)
 SERAC=(1/2000.,1/300.,1/60.)      # Treffer je Tag durch Eisschlag fuer die drei Stufen der Anzeige, fuer alle Massive gleich
-LEICHT_ABSTIEG=('Leichtester Weg','Üblicher Abstieg','Leichteste Route')
+LEICHT_ABSTIEG=('Leichtester Weg','Üblicher Abstieg','Leichteste Route','Abstieg')
 STEIN_FEST=(.005,.025,.12,.5)      # P103: getroffen je Stunde in Prozent bei einem halben Hektar steilem Fels darueber, nach der Festigkeit (fest, normal, bruechig, sehr bruechig)
 STEIN_BREIT=25.      # Breite der Bahn in Metern, fuer die das gilt (Gitter der Eichung am Gouter in referenz/rechnung/stein.py)
 STEIN=(.01,.04,.12)   # Grenzen der drei Stufen der Anzeige in Prozent je Stunde, fuer alle Massive gleich: 3 ab dem Wert fuer bruechigen Fels unter einem halben Hektar
@@ -48,11 +48,24 @@ def gesteinsnamen(K):
 def recherche(K):
     """Recherche des Massivs, wie sie im Ordner steht, dazu die Berichtigungen der Konfig: wegpunkte_berichtigt (Name: Breite, Länge, Höhe, am gemessenen Gelände gesetzt)
     und orte_zusatz. Die Dateien der Recherche bleiben, wie sie sind. Ein bekanntes Lager ohne Angabe ist ein enger Platz (2), ein Biwak oder eine Schneehöhle ein Notbiwak (1)"""
-    R=[json.load(open(f,encoding='utf8')) for f in sorted(glob.glob(os.path.join(H,'..','..','..','recherche','massiv_%02d'%K['nr'],'*.json')))];W=K.get('wegpunkte_berichtigt',{})
+    zi={q['id'] for q in K['gipfel']};R=[]
+    for m_ in K.get('recherche',[K['nr']]):      # mehrere Ordner möglich, gelesen werden nur die Ziele des eigenen Stücks
+        for f in sorted(glob.glob(os.path.join(H,'..','..','..','recherche','massiv_%02d'%m_,'*.json'))):
+            D=json.load(open(f,encoding='utf8'))
+            if isinstance(D,dict) and D.get('ziel') in zi and D.get('routen') is not None:R.append(D)
+    fe=zi-{D['ziel'] for D in R}
+    if fe:print('Ziele ohne Recherche',sorted(fe),flush=True)
+    W=K.get('wegpunkte_berichtigt',{})
+    GP={q['id']:q for q in K['gipfel']}
     for D in R:
+        g_=GP[D['ziel']]
         for p in D.get('orte',[])+[p for r in D.get('routen',[]) for p in r.get('wegpunkte',[])]:
+            if g_.get('lage') and abs(p['lat']-D['lat'])<2e-5 and abs(p['lon']-D['lon'])<2e-5:p['lat'],p['lon'],p['_neu']=g_['lat'],g_['lon'],True      # der Gipfel ist auf seine gemessene Stelle gerückt, seine Wegpunkte gehen mit
             if p['name'] in W:p['lat'],p['lon'],p['z']=W[p['name']][:3];p['_neu']=True
         for r in D.get('routen',[]):
+            for p in r['wegpunkte']:      # Lage nur für diese eine Route: Kennung|Name
+                q=W.get(r['id']+'|'+p['name'])
+                if q:p['lat'],p['lon'],p['z']=q[:3];p['_neu']=True
             if any(p.get('_neu') for p in r['wegpunkte']):r['offen']=(r.get('offen') or '')+' %d Wegpunkte lagen in der Recherche neben ihrem Platz und sind am gemessenen Gelände neu gesetzt.'%sum(1 for p in r['wegpunkte'] if p.get('_neu'))
         for r in D.get('routen',[]):
             for q in K.get('zwischenpunkte',[]):      # Punkte zwischen zwei Wegpunkten, wo die gerade Linie durch falsches Gelände liefe
@@ -737,7 +750,8 @@ class Massiv:
                     if F['gefahr_serac'][f]<lv:F['gefahr_serac'][f]=lv;F['serac'][f]=max(float(F['serac'][f]),SERAC[lv-1]*1.05)
                 if a.get('gefahr')=='spalten' and F['gletscher'][f] and F['spalten'][f]<(3 if a.get('markant') else 1):F['spalten'][f]=3 if a.get('markant') else 1;F['h_spalten'][f]=3
                 if a.get('gefahr')=='stein':      # markante Stelle mit Steinschlag (REGELN Abschnitt 4)
-                    lv=3 if a.get('markant') else 2
+                    # Nachtrag vom 24.12.2026: hoch (3) nur bei brüchigem Fels, in einer Rinne oder wo die Beschreibung die Gefahr eigens nennt, sonst zählt die Rechnung aus dem Gelände
+                    eig=F['fest'][f]>=2 or F['baustein'][f] in (7,14) or any(w_ in (str(a.get('name',''))+' '+str(a.get('text') or a.get('beschreibung') or '')).lower() for w_ in ('steinschlag','stein','brüchig','rinne','couloir'));lv=3 if a.get('markant') and eig else 2 if eig else 0
                     if F['gefahr_stein'][f]<lv:F['gefahr_stein'][f]=lv;F['stein'][f]=max(float(F['stein'][f]),STEIN[lv-1]*1.05)
                 if we>0 and wf==0:      # reines Eis
                     if b not in (1,2,3,4,5,6,7,8,9):b=6 if st>=50 else 4
@@ -896,6 +910,7 @@ class Massiv:
             if engpass(Wm,nb,start,ziel)>=soll:continue
             st=F['steil'][m].astype('f4');g0=F['griffe'][m].astype(int);bs0=F['baustein'][m].copy();fest=(F['routen'][m]>0)|(F['h_fels'][m]==1)|(F['art'][m]!=2);L=Wm<soll
             stufen=np.stack([wert_fels(st,np.full(nn,q)) for q in range(1,6)],1).astype(int)      # Wert je Feld bei Griffen 1 bis 5
+            if soll==7:stufen[(st>60)&(st<70),4]=np.maximum(stufen[(st>60)&(st<70),4],7)      # dasselbe für 7: eine Wand um 75 Grad mit einer Kette flacherer Felder ließ sich sonst nicht sperren
             if soll>=8:stufen[(st>60)&(st<70),4]=8      # Vergleichswert 8 in einer Wand um 65 Grad: spiegelglatt ist dort drei über dem Grundwert (Konzept: Griffe verschieben um bis zu 3 schwerer), sonst gäbe es keine Sperre
             ab=np.arange(1,6)[None,:]>=np.maximum(g0,1)[:,None];flach_g=np.where((ab&(stufen>=soll)).any(1),(ab&(stufen>=soll)).argmax(1)+1,0);genau_g=np.where((ab&(stufen==soll)).any(1),(ab&(stufen==soll)).argmax(1)+1,0)
             glatt=st>=70;kann=L&~fest&(glatt|(flach_g>0));riss=np.isin(bs0,(13,14,15))

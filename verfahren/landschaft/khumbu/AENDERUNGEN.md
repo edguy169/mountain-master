@@ -33,3 +33,22 @@ Kopie des gemeinsamen Programms aus `verfahren/` (Stand 24.12.2026). Die beiden 
 | bau.py | Seen und Flüsse werden in schweren Abschnitten umgangen wie Wanderwege, ein Dach hat Fels als Boden, zwei Lager auf einem Feld behalten den besseren Platz | die Prüfungen fanden sechs solche Felder | allgemein |
 | stueck.py | Gipfelnamen in lateinischer Schrift (`lateinisch`), Umschrift in der Konfig (`namen_umschrift`), Befehl `massivliste` für die Nebengipfel | in OpenStreetMap stehen dort chinesische und nepalesische Namen, und die Trekkingberge in `daten/genehmigungen.json` schreiben sich anders | allgemein für Asien |
 | bau.py | `eisbruch_ab_grad` und `eisbruch_wert` in der Konfig: Gletscher mit sehr vielen Spalten ist ab 11 Grad überall Eis 3 | nur die Route selbst war schwer, daneben ging man zu Fuß durch den Khumbu-Eisbruch | allgemein |
+
+## Für die Karten nach dem Everest (24.12.2026)
+
+Aufruf jetzt `sh verfahren/landschaft/khumbu/bau.sh NN`, der Everest ist die 1. Eine Karte ohne neue Einträge in der Konfig wird gerechnet wie bisher, außer wo unten etwas anderes steht.
+
+| Datei | Änderung | Grund | Gilt |
+|---|---|---|---|
+| anlegen.py, k.py (neu) | Konfig einer Karte aus Kartenliste und Massivliste, Wegpunkte nach dem Bild setzen und auf ihre Höhe einrasten, Turmrouten nach der Himmelsrichtung der Wand | neun Karten nacheinander | Himalaya und Karakorum |
+| bau.py, `recherche` | Nur die Ziele der Konfig, mehrere Ordner möglich (`recherche`). Ein Gipfel, der gerückt ist, nimmt seine Wegpunkte mit. `Kennung\|Name` setzt einen Wegpunkt nur für eine Route | mehrere Stücke teilen sich eine alte Nummer | allgemein |
+| grenze.py | Stück aus der Konfig, `grenze_prom`, `grenze_dazu`, `ziel_nah_m` (Berge direkt neben einem Ziel gehören dazu) | das Ziel Chobutse fiel sonst aus dem Stück | allgemein |
+| nachbar.py, nachbar_eintragen.py (aus G3), grenze.py, laden.py, stueck.py, hoehen_putzen.py | Fertige Nachbarn stehen fest: Rand Punkt für Punkt, ihre Höhen genau übernommen, der Unterschied läuft über 200 m aus, jedes Randfeld kennt sein Nachbarfeld | P312 | allgemein |
+| hoehen_putzen.py | Ein angehobener Gipfel läuft auch über das Suchfenster hinaus sanft aus | sonst stand am Melungtse ein eckiger Block | allgemein, Fehler. Am Everest höchstens 36 m, dort ohne Folgen |
+| hoehen_putzen.py | `gipfel_dazu` (Nebengipfel anheben), `tuerme` (Felstürme nachformen) | Nameless Tower fehlte um 840 m | allgemein |
+| stueck.py | Einheiten je Berg, wenn keine Gruppen in der Konfig stehen, zwei nebeneinander, Wiederholung bei Speichermangel, Warten auf freien Speicher | Zeit und Speicher | allgemein |
+| stueck.py, zusammen | `massive/index.json` nach dem Ordner statt nach der Nummer | zwei Karten mit der 3 | allgemein |
+| bau.py, `waende_sperren` | Auch bei Vergleichswert 7 zählt spiegelglatter Fels zwischen 60 und 70 Grad als 7 (bisher nur bei 8) | eine Wand ließ sich sonst nicht sperren | allgemein |
+| bau.py | Steinschlag hoch aus der Recherche nur bei brüchigem Fels, in Rinnen oder wenn die Beschreibung ihn nennt | Nachtrag vom 24.12.2026 | allgemein |
+| seiten.py (neu) | Himmelsrichtung im Namen gegen die gebaute Linie | Nachtrag vom 24.12.2026 | allgemein |
+| gipfellage.py, gipfelliste.py, grenzbild.py, lage.py, routenbericht.py, fotos.py, bilder.py, offen.py, stand.py, veroeffentlichen.py (neu) | Prüfen, Bilder, Bericht, Veröffentlichen | | allgemein |

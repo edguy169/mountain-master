@@ -1,0 +1,555 @@
+{
+ "nr": 2,
+ "name": "Rolwaling und Cho Oyu",
+ "ordner": "massiv_02_rolwaling_cho_oyu",
+ "stueck": "1.2",
+ "art": "Massiv",
+ "welle": 1,
+ "nummer": 2,
+ "recherche": [
+  2,
+  190
+ ],
+ "massivliste_nr": 2,
+ "grenzen": null,
+ "epsg": 32645,
+ "res": 10,
+ "hoehen": "hma",
+ "hoehen_name": "NASA HMA 8 m (Kacheln 676, 677, 2002 bis 2016), Lücken Copernicus GLO-30, gerechnet auf 10 m",
+ "rgi": 15,
+ "bild_monate": [
+  10,
+  11
+ ],
+ "bild_res": 10,
+ "halbkugel": "N",
+ "hauptwind_grad": 272,
+ "baumgrenze": 4000,
+ "schneegrenze": 5600,
+ "kachel_km": 10,
+ "kachel_rand_km": 2.5,
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Cho Oyu",
+    "gestein": "Granit",
+    "fest": 1,
+    "umkreis": [
+     28.094,
+     86.661,
+     9000
+    ]
+   },
+   {
+    "name": "Gelbes Band am Cho Oyu",
+    "gestein": "Marmor (Gelbes Band)",
+    "fest": 1,
+    "umkreis": [
+     28.094,
+     86.661,
+     3000
+    ],
+    "z": [
+     7450,
+     7800
+    ]
+   },
+   {
+    "name": "Gyachung Kang",
+    "gestein": "Granit",
+    "fest": 1,
+    "umkreis": [
+     28.098,
+     86.742,
+     5000
+    ]
+   },
+   {
+    "name": "Gaurishankar und Tseringma",
+    "gestein": "Granit",
+    "fest": 2,
+    "umkreis": [
+     27.955,
+     86.338,
+     4000
+    ]
+   },
+   {
+    "name": "Melungtse",
+    "gestein": "Granit",
+    "fest": 2,
+    "umkreis": [
+     27.971,
+     86.425,
+     3500
+    ]
+   },
+   {
+    "name": "Rolwaling",
+    "gestein": "Gneis",
+    "fest": 2,
+    "umkreis": [
+     27.89,
+     86.47,
+     7000
+    ]
+   }
+  ],
+  "text": "Kreise und Höhen geschätzt nach den Gesteinsangaben der Recherche, keine geologische Karte"
+ },
+ "gipfel": [
+  {
+   "name": "Cho Oyu",
+   "lat": 28.093668,
+   "lon": 86.660874,
+   "z": 8188,
+   "id": "OBJ_HIMALAYA_MAHALANGUR_HIMAL_CHO_OYU",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 60 m neben der Kartenliste"
+  },
+  {
+   "name": "Gyachung Kang",
+   "lat": 28.09806,
+   "lon": 86.74222,
+   "z": 7952,
+   "id": "OBJ_HIMALAYA_TIBET_HIMALAYA_GYACHUNG_KANG",
+   "suche_m": 150
+  },
+  {
+   "name": "Melungtse",
+   "lat": 27.97104,
+   "lon": 86.43055,
+   "z": 7181,
+   "id": "OBJ_HIMALAYA_ROLWALING_HIMAL_MELUNGTSE",
+   "suche_m": 60,
+   "lage": "Höchste Stelle und OpenStreetMap, 680 m neben der Kartenliste"
+  },
+  {
+   "name": "Gaurishankar",
+   "lat": 27.96735,
+   "lon": 86.3345,
+   "z": 7134,
+   "id": "OBJ_HIMALAYA_ROLWALING_HIMAL_GAURISHANKAR",
+   "suche_m": 120,
+   "lage": "OpenStreetMap und Höhen: der Hauptgipfel ist die nördliche Spitze, in der Kartenliste lag er neben dem Südgipfel"
+  },
+  {
+   "name": "Kang Nachugo",
+   "lat": 27.907083,
+   "lon": 86.441354,
+   "z": 6735,
+   "id": "OBJ_HIMALAYA_ROLWALING_HIMAL_KANG_NACHUGO",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 162 m neben der Kartenliste"
+  },
+  {
+   "name": "Chobutse",
+   "lat": 27.88082,
+   "lon": 86.489542,
+   "z": 6686,
+   "id": "OBJ_HIMALAYA_ROLWALING_HIMAL_CHOBUTSE",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 286 m neben der Kartenliste"
+  },
+  {
+   "name": "Tseringma",
+   "lat": 27.94006,
+   "lon": 86.34402,
+   "z": 6333,
+   "id": "OBJ_HIMALAYA_ROLWALING_HIMAL_TSERINGMA",
+   "suche_m": 120,
+   "lage": "OpenStreetMap (Dolma Kang)"
+  }
+ ],
+ "waende": [],
+ "markant": [],
+ "leichteste_frei": {
+  "Cho Oyu, Südwestwand 3": 3,
+  "e05a056": 4
+ },
+ "grob_rand": [
+  0.12,
+  0.14,
+  0.12,
+  0.14
+ ],
+ "grenze_aussen": [
+  [
+   28.2022,
+   86.7211
+  ],
+  [
+   28.2087,
+   86.6963
+  ],
+  [
+   28.2307,
+   86.721
+  ],
+  [
+   28.2322,
+   86.7017
+  ],
+  [
+   28.2573,
+   86.664
+  ],
+  [
+   28.194,
+   86.6927
+  ],
+  [
+   28.2179,
+   86.8522
+  ],
+  [
+   28.1716,
+   86.8687
+  ],
+  [
+   28.1731,
+   86.789
+  ],
+  [
+   28.2,
+   86.635
+  ],
+  [
+   28.195,
+   86.615
+  ]
+ ],
+ "bild_teile": 5,
+ "bild_anzahl": 4,
+ "hma_kacheln": [
+  676,
+  677
+ ],
+ "grat_nachformen": [],
+ "einheit_klein_km2": 50,
+ "einheit_gross_km2": 170,
+ "einheit_km2": 170,
+ "wegpunkte_berichtigt": {
+  "Basislager 1979 Westwand": [
+   27.96537,
+   86.31458,
+   4900
+  ],
+  "Vorgeschobenes Basislager unter der Westwand": [
+   27.96213,
+   86.31734,
+   5000
+  ],
+  "Lager 1 an der Westwand": [
+   27.96135,
+   86.32314,
+   5250
+  ],
+  "Lager 2 an der Westwand": [
+   27.9648,
+   86.32739,
+   5875
+  ],
+  "Lager 3 an der Westwand": [
+   27.96707,
+   86.33104,
+   6550
+  ],
+  "Abbruchkante unter dem letzten Felsgürtel": [
+   27.96726,
+   86.33256,
+   6900
+  ],
+  "Gipfel Gaurishankar (Shankar)": [
+   27.96772,
+   86.33398,
+   7134
+  ],
+  "Basislager 1984 an der Westwand": [
+   27.96447,
+   86.31509,
+   4900
+  ],
+  "Lager 1 1984 unter der Westwand": [
+   27.96042,
+   86.31766,
+   5000
+  ],
+  "Lager 2 1984 an der Westwand": [
+   27.96282,
+   86.32842,
+   5890
+  ],
+  "Lager 3 1984 an der Westwand": [
+   27.96482,
+   86.33197,
+   6650
+  ],
+  "Rechter Ausbruch aus der Linie von 1979": [
+   27.96473,
+   86.33247,
+   6700
+  ],
+  "Steile Eisflanke unter dem Gipfelaufbau": [
+   27.96664,
+   86.33399,
+   7000
+  ],
+  "Südgipfel Gauri": [
+   27.95618,
+   86.3368,
+   6942
+  ],
+  "Neuschwanstein, Felsspitze mit Lager 2": [
+   27.94914,
+   86.31885,
+   5843
+  ],
+  "Neuschwanstein, Felsspitze auf dem Westgrat mit Lager 2": [
+   27.94914,
+   86.31885,
+   5843
+  ],
+  "Lager 3 hinter dem Felsturm Fawlty Towers": [
+   27.95006,
+   86.32301,
+   5928
+  ],
+  "Gratstück mit Pilzen und Felsnadeln": [
+   27.94921,
+   86.33328,
+   6500
+  ],
+  "Einmündung in den Südwestgrat und die Route der Briten": [
+   27.9493,
+   86.33348,
+   6500
+  ],
+  "Biwak unter den Seracs": [
+   27.95139,
+   86.3353,
+   6700
+  ],
+  "Schneehöhle auf dem Südwestgrat": [
+   27.95103,
+   86.33571,
+   6700
+  ],
+  "Hochfläche unter dem Südgipfel": [
+   27.95464,
+   86.33569,
+   6800
+  ],
+  "Südostgrat zwischen Tseringma und Südgipfel, große Felsstufe": [
+   27.95139,
+   86.33693,
+   6700
+  ],
+  "Oberes Ende der Südwand, Nebengipfel über 6800 m": [
+   27.9542,
+   86.33762,
+   6850
+  ],
+  "Vorgeschobenes Lager am Fuß des Westgrats": [
+   27.94286,
+   86.30801,
+   5300
+  ],
+  "Nid d Aigle, Lager 1 auf dem Westgrat": [
+   27.94296,
+   86.31055,
+   5500
+  ],
+  "Vorgeschobenes Lager 1992 unter der Südostwand": [
+   27.95702,
+   86.44567,
+   5150
+  ],
+  "Biwak 1992 auf 6150 m (Rast des ersten Versuchs am 18. Oktober)": [
+   27.96672,
+   86.43424,
+   6150
+  ],
+  "Höchster Punkt des ersten Versuchs am 18. Oktober": [
+   27.96798,
+   86.43311,
+   6400
+  ],
+  "Gipfel Melungtse (Hauptgipfel, Ostgipfel)": [
+   27.97113,
+   86.43055,
+   7181
+  ],
+  "Lager auf dem Kamm des Westgrats 1988": [
+   27.96534,
+   86.40689,
+   5800
+  ],
+  "Lager 1988 nach der Querung des Hängegletschers": [
+   27.96825,
+   86.41074,
+   6250
+  ],
+  "Lager 1988 auf dem Westgrat": [
+   27.96916,
+   86.41267,
+   6500
+  ],
+  "Lager 1988 an der Randkluft unter der Gipfelwand": [
+   27.9697,
+   86.41307,
+   6600
+  ],
+  "Fuß der Gipfelwand": [
+   27.97061,
+   86.41388,
+   6800
+  ],
+  "Westgipfel Melungtse II": [
+   27.97188,
+   86.41489,
+   7023
+  ],
+  "Melungtse West (Melungtse II)": [
+   27.97188,
+   86.41489,
+   7023
+  ],
+  "Vorgeschobenes Lager 2013": [
+   27.89614,
+   86.43663,
+   5200
+  ],
+  "Ostgipfel Kang Nachugo": [
+   27.90475,
+   86.4438,
+   6640
+  ],
+  "Basislager 2015 unter der Westwand": [
+   27.88166,
+   86.47389,
+   5300
+  ],
+  "Lager 2 1986 nahe der Randkluft": [
+   28.07863,
+   86.71893,
+   6250
+  ],
+  "Randkluft 1986": [
+   28.08632,
+   86.72492,
+   6500
+  ],
+  "Lager 2 1988 der Koreaner": [
+   28.0808,
+   86.72076,
+   6289
+  ],
+  "Lager 3 1988 der Koreaner": [
+   28.08948,
+   86.72746,
+   6640
+  ],
+  "Biwak 1 1986 der Basken und Amerikaner": [
+   28.08677,
+   86.72563,
+   6520
+  ],
+  "Lager 3 1986 an der Hauptstrebe": [
+   28.09392,
+   86.73559,
+   7150
+  ],
+  "Palung La, Sattel am Fuß des Nordgrats": [
+   28.12651,
+   86.65425,
+   6500
+  ],
+  "Hohes Biwak am Nordgrat": [
+   28.10341,
+   86.65738,
+   7500
+  ]
+ },
+ "orte_zusatz": [],
+ "lager_ohne_wert": 2,
+ "schnee_ab": 4800,
+ "waende_auto": {
+  "steil": 65,
+  "hoch": 80,
+  "stueck": 12
+ },
+ "hinweise_hoehen": [
+  "Höhen: High Mountain Asia 8-meter DEM Mosaics V1 (D. Shean, NASA NSIDC DAAC, 2017)",
+  "Höhen in den Lücken: Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Gletscher: Randolph Glacier Inventory (CC BY 4.0)",
+  "Fließgeschwindigkeit: NASA ITS_LIVE",
+  "Wind: NOAA/NCEP Reanalysis"
+ ],
+ "zwischenpunkte": [],
+ "lawine_faktor": 0.5,
+ "lawine_faktor_grund": "Annahme wie im Khumbu: von Oktober bis Mai trocken und windig, der meiste Schnee fällt im Monsun, wenn niemand steigt. Gilt nur für die Stufe der Anzeige, die Zahl der Hänge je Feld bleibt",
+ "luecke_glatt": [],
+ "wege_bis_z": 5200,
+ "namen_umschrift": {},
+ "eisbruch_ab_grad": 11,
+ "eisbruch_wert": 3,
+ "gipfel_dazu": [
+  {
+   "name": "Gauri, Südgipfel des Gaurishankar",
+   "lat": 27.95613,
+   "lon": 86.33688,
+   "z": 7010,
+   "suche_m": 100
+  },
+  {
+   "name": "Melungtse II",
+   "lat": 27.97172,
+   "lon": 86.41516,
+   "z": 7023,
+   "suche_m": 250
+  }
+ ],
+ "grenze_dazu": [
+  [
+   27.875,
+   86.508
+  ],
+  [
+   27.859,
+   86.553
+  ],
+  [
+   27.91,
+   86.669
+  ],
+  [
+   28.035,
+   86.759
+  ],
+  [
+   28.014,
+   86.787
+  ],
+  [
+   28.148,
+   86.684
+  ],
+  [
+   28.053,
+   86.58
+  ]
+ ],
+ "ziel_nah_m": 2500,
+ "leichteste_frei_grund": {
+  "Cho Oyu, Südwestwand 3": "Die Route „Nordwestgrat und Westflanke, Normalroute (Tichy, Jöchler, Pasang Dawa Lama 1954)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e05a056": "Die Route „Monsoon, Südwestwand zum Ostgipfel (Kastelic und Padrós 2013, nicht bis zum Hauptgipfel)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e02a017": 3,
+  "e05a056": 4
+ }
+}

@@ -54,6 +54,14 @@ def laden_stueck(nr,was=('z','eis','bild','osm')):
     json.dump(dict(ziel=list(ziel)[:6],form=list(form),B=B),open(A+'gitter.json','w'));print('Gitter',form,'Kasten',[round(v,4) for v in B],flush=True)
     if not os.path.exists(A+'dom.npy'):
         L=json.load(open(A+'grenze.json'))['linie'];xy=[T.transform(lo,la) for la,lo,_ in L];dom=rasterize([dict(type='Polygon',coordinates=[xy+[xy[0]]])],out_shape=form,transform=ziel,dtype='uint8')
+        import nachbar
+        for sn in [n_['stueck'] for n_ in st.get('nachbarn',[])]:
+            N=nachbar.lesen(sn,list(ziel)[:6],form,K['epsg'])
+            if N is None:continue
+            g=N['gebiet'];dom[g]=0;nah=ndi.distance_transform_edt(dom==0)*res;k_=int(150/res);e_=np.ones((3,3),'u1');import cv2
+            spalt=(cv2.morphologyEx(((dom>0)|g).astype('u1'),cv2.MORPH_CLOSE,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(2*k_+1,2*k_+1)))>0)&(dom==0)&~g;lab_,n_l=ndi.label(spalt);gut=np.zeros(n_l+1,bool)
+            r1=cv2.dilate((dom>0).astype('u1'),e_)>0;r2=cv2.dilate(g.astype('u1'),e_)>0;a_=np.zeros(n_l+1,bool);b_=np.zeros(n_l+1,bool);a_[np.unique(lab_[r1&spalt])]=True;b_[np.unique(lab_[r2&spalt])]=True;gut=a_&b_;gut[0]=False;dom[gut[lab_]]=1
+            lab_,_=ndi.label(dom);dom[(lab_!=np.bincount(lab_[lab_>0]).argmax())]=0;print('Nachbar',sn,'ist fertig, Spalt an der Grenze geschlossen, Punkte',int(gut[lab_ if False else ndi.label(spalt)[0]].sum()),flush=True);np.save(A+'fest.npy',g)
         k=6;kl=dom[::k,::k]>0;str_=(ndi.distance_transform_edt(~kl)*res*k<=2000)&~kl;dom[np.kron(str_,np.ones((k,k),bool))[:h,:w]&(dom==0)]=2;np.save(A+'dom.npy',dom);print('Stück km²',round(float((dom==1).sum())*res*res/1e6,1),'mit Streifen',round(float((dom>0).sum())*res*res/1e6,1),flush=True)
     if 'z' in was and not os.path.exists(A+'z.npy'):
         z=laender.schweiz(B,K['epsg'],ziel,form,res) if K.get('hoehen')=='schweiz' else hma(K,A,B,ziel,form,res);print('Höhen fehlen',int(np.isnan(z).sum()),flush=True)
@@ -70,6 +78,14 @@ def laden_stueck(nr,was=('z','eis','bild','osm')):
             info['aufnahmen']=auf_;np.save(A+'bild.npy',bi);json.dump(info,open(A+'bild.json','w'),default=str);print('Bild',getattr(bi,'shape',None),getattr(bi,'dtype',None),flush=True)
         except Exception as e_:print('Bild geht nicht',repr(e_)[:300],flush=True)
     if 'osm' in was and not os.path.exists(A+'osm.json'):
+        import time,types,requests as rq      # der OSM-Dienst bremst mit 429: warten und noch einmal, sonst fehlen ganze Kacheln
+        def holen(*a,**k_):
+            for v in range(12):
+                r=rq.get(*a,**k_)
+                if r.status_code!=429:return r
+                time.sleep(30)
+            return r
+        d.requests=types.SimpleNamespace(get=holen,post=rq.post,RequestException=rq.RequestException)
         try:
             o=d.osm_alles(*B,name='osm_%02d.json'%int(nr));json.dump(o,open(A+'osm.json','w'),default=str);print('OSM',{k_:len(v) for k_,v in o.items()},flush=True)
         except Exception as e_:print('OSM geht nicht',repr(e_)[:300],flush=True)

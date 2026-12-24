@@ -6,6 +6,26 @@ import sys,os,json,glob,pickle,math,numpy as np
 from scipy import ndimage as ndi
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H);sys.path.insert(0,os.path.join(H,'..','..','..','werkzeug'))
 from laden import konfig,arbeit
+def feste_grenze(nr,E,E0):
+    """Die Grenze zu einem fertigen Nachbarn (P312) steht fest. Was klippen, zipfel oder grenzreste dort abgegeben haben, kommt zurueck zur naechsten Einheit,
+    und im Gebiet des Nachbarn bleibt alles 0. E0 ist der Stand vor dem Verlegen"""
+    p=arbeit(nr)+'fest.npy'
+    if not os.path.exists(p):return E
+    g=np.load(p);E[g]=0;weg=(E0>0)&(E==0)&~g
+    if weg.any():
+        lab,n=ndi.label(weg,np.ones((3,3)));an=np.zeros(n+1,bool);an[np.unique(lab[ndi.binary_dilation(g,np.ones((3,3)))&weg])]=True;an[0]=False;m=an[lab];E[m]=E0[m]
+        print('An der festen Grenze zurueckgeholt',int(m.sum()),'Punkte',flush=True)
+    e3=np.ones((3,3),bool);frei=(E==0)&~g;sp=frei&ndi.binary_closing((E>0)|g,np.ones((7,7),bool))      # einzelne Punkte, die zwischen beiden uebrig sind
+    if sp.any():
+        lab,n=ndi.label(sp,e3);a=np.zeros(n+1,bool);b=np.zeros(n+1,bool);a[np.unique(lab[ndi.binary_dilation(g,e3)&sp])]=True;b[np.unique(lab[ndi.binary_dilation(E>0,e3)&sp])]=True;ok=a&b;ok[0]=False
+        for q in range(8):
+            m=ok[lab]&(E==0)
+            if not m.any():break
+            E[m]=ndi.maximum_filter(E,3)[m]
+        E[g]=0
+    dom=np.load(arbeit(nr)+'dom.npy');neu=np.where(E>0,1,np.where((dom>0)|(E0>0),2,0)).astype('u1')
+    if (neu!=dom).any():np.save(arbeit(nr)+'dom_neu.npy',neu);os.replace(arbeit(nr)+'dom_neu.npy',arbeit(nr)+'dom.npy')
+    return E
 def einheiten(nr,prom=250,klein=30.,gross=110.):
     import grenze
     from skimage.segmentation import watershed
@@ -17,13 +37,19 @@ def einheiten(nr,prom=250,klein=30.,gross=110.):
         if st[R,C]:n+=1;M[R,C]=n
     W=watershed(-zs,M,mask=st);fl=lambda:np.bincount(W.ravel(),minlength=n+1)*rg*rg/1e6
     # Einheit mit den recherchierten Bergen: alles, wo ein Wegpunkt oder Ort der Recherche liegt, ist eine Einheit
-    T=Transformer.from_crs(4326,K['epsg'],always_xy=True);pk=[]
-    for f in sorted(glob.glob(os.path.join(H,'..','..','..','recherche','massiv_%02d'%int(nr),'*.json'))):
-        D=json.load(open(f,encoding='utf8'));pk+=[(o['lat'],o['lon']) for o in D.get('orte',[])]+[(p['lat'],p['lon']) for r in D.get('routen',[]) for p in r.get('wegpunkte',[])]
-    fest=set()
-    for la,lo in pk:
-        x,y=T.transform(lo,la);r,c=int((y1-y)/rg),int((x-x0)/rg)
-        if 0<=r<z.shape[0] and 0<=c<z.shape[1] and W[r,c]>0:fest.add(int(W[r,c]))
+    T=Transformer.from_crs(4326,K['epsg'],always_xy=True);import bau;fest=set()
+    if not K.get('einheiten_gruppen'):      # je Berg: alles, wo ein Wegpunkt oder Ort liegt, wird eine Einheit, solange sie nicht zu groß wird (einheit_km2). Routen über mehrere Einheiten verbindet zusammen()
+        for D in bau.recherche(K):
+            pk=[(o['lat'],o['lon']) for o in D.get('orte',[])]+[(p['lat'],p['lon']) for r in D.get('routen',[]) for p in r.get('wegpunkte',[])];h_={}
+            for la,lo in pk:
+                x,y=T.transform(lo,la);r,c=int((y1-y)/rg),int((x-x0)/rg)
+                if 0<=r<z.shape[0] and 0<=c<z.shape[1] and W[r,c]>0:h_[int(W[r,c])]=h_.get(int(W[r,c]),0)+1
+            F=fl();e=None
+            for q in sorted(h_,key=lambda q:-h_[q]):
+                if e is None:e=q;fest.add(e);continue
+                if q in fest or F[e]+F[q]>K.get('einheit_km2',120):fest.add(q);continue
+                F[e]+=F[q];F[q]=0;W[W==q]=e
+        fest=set()
     if K.get('einheiten_gruppen'):      # Himalaya: an fast jedem Berg gibt es recherchierte Routen, alles zusammen wäre eine einzige zu große Einheit. Zusammen bleiben nur die Gruppen der Konfig, Routen über die Grenze verbindet routen_verbinden
         gz={g['name']:T.transform(g['lon'],g['lat']) for g in K['gipfel']};fest=set()
         for q_,gr_ in enumerate(K['einheiten_gruppen']):
@@ -62,7 +88,7 @@ def einheiten(nr,prom=250,klein=30.,gross=110.):
     E[dom!=1]=0;leer=(dom==1)&(E==0)
     if leer.any():      # Rand, an dem grobe und feine Grenze nicht genau aufeinanderliegen: zur nächsten Einheit
         q=4;kl=E[::q,::q];ix=ndi.distance_transform_edt(kl==0,return_distances=False,return_indices=True);i,j=np.nonzero(leer);E[i,j]=kl[ix[0][i//q,j//q],ix[1][i//q,j//q]]
-    E=zipfel(nr,klippen(nr,E));np.save(A+'einheit.npy',E);fa=np.bincount(E.ravel(),minlength=ne+1)*res*res/1e6;info=[]
+    E0=E.copy();E=feste_grenze(nr,zipfel(nr,klippen(nr,E)),E0);E=feste_grenze(nr,inseln(E),E0) if os.path.exists(A+'fest.npy') else E;np.save(A+'einheit.npy',E);fa=np.bincount(E.ravel(),minlength=ne+1)*res*res/1e6;info=[]
     for e in range(1,ne+1):
         rr=np.flatnonzero((E==e).any(1));cc=np.flatnonzero((E==e).any(0));info.append(dict(nr=e,km2=round(float(fa[e]),1),zeilen=[int(rr[0]),int(rr[-1])+1],spalten=[int(cc[0]),int(cc[-1])+1]))
     json.dump(info,open(A+'einheiten.json','w'));print('Einheiten',ne,'km²',[x['km2'] for x in info],'ohne Einheit',int(((dom==1)&(E==0)).sum()),flush=True);return info
@@ -71,13 +97,24 @@ def inseln(E):
     ny,nx=E.shape
     for lauf in range(6):
         klein=np.zeros((ny,nx),bool)
-        for e in range(1,int(E.max())+1):
-            lab,n=ndi.label(E==e)
-            if n>1:gr_=np.bincount(lab.ravel());gr_[0]=0;klein|=(lab>0)&(lab!=int(gr_.argmax()))
-        if not klein.any():break
-        ix=ndi.distance_transform_edt(klein|(E==0),return_distances=False,return_indices=True);alt=E[klein].copy();E[klein]=E[ix[0][klein],ix[1][klein]];print('Inseln von Einheiten zur Einheit daneben gelegt:',int(klein.sum()),'Punkte',flush=True)
-        if (E[klein]==alt).all():      # liegt nur noch Gelaende ausserhalb des Stuecks dazwischen, gehoert die Insel nicht mehr zum Stueck
-            E[klein]=0;print('Inseln hinter Gelände außerhalb des Stücks aus dem Stück genommen:',int(klein.sum()),'Punkte',flush=True)
+        for e in range(1,int(E.max())+1):      # fensterweise, sonst reicht bei grossen Stuecken der Speicher nicht
+            ii=np.flatnonzero((E==e).any(1));jj=np.flatnonzero((E==e).any(0))
+            if not len(ii):continue
+            sl=(slice(ii[0],ii[-1]+1),slice(jj[0],jj[-1]+1));lab,n=ndi.label(E[sl]==e)
+            if n>1:gr_=np.bincount(lab.ravel());gr_[0]=0;klein[sl]|=(lab>0)&(lab!=int(gr_.argmax()))
+        zahl=int(klein.sum())
+        if not zahl:break
+        lab,n=ndi.label(klein,np.ones((3,3)));neu=0;ziel=[]
+        for q,sl in enumerate(ndi.find_objects(lab),1):
+            sl=tuple(slice(max(a_.start-40,0),a_.stop+40) for a_ in sl);k=klein[sl];m=lab[sl]==q;frei=~k&(E[sl]>0)
+            if not frei.any():ziel.append((sl,m,None));continue
+            ix=ndi.distance_transform_edt(~frei,return_distances=False,return_indices=True);ziel.append((sl,m,E[sl][ix[0][m],ix[1][m]]))
+        aus_=0
+        for sl,m,v in ziel:
+            t=E[sl]
+            if v is None or (v==t[m]).all():t[m]=0;aus_+=int(m.sum())      # dazwischen liegt nur Gelaende ausserhalb
+            else:t[m]=v
+        print('Inseln von Einheiten zur Einheit daneben gelegt:',zahl-aus_,'Punkte, hinter fremdem Gelände, nicht mehr im Stück:',aus_,flush=True);del lab,klein
     return E
 def zipfel(nr,E,breit_m=25.,nah_m=30.):
     """Die Grenze einer Einheit läuft oft ein paar Meter neben einem Fluss oder See her. Dazwischen bleibt ein Streifen Land, der für ein Feld zu schmal ist.
@@ -180,9 +217,9 @@ def grenzreste(nr):
                 a=np.clip(i+di,0,ny-1);b=np.clip(j+dj,0,nx-1)
                 for x in E0[a,b].tolist():
                     if x!=e:h[x]=h.get(x,0)+1
-            if h:E[i,j]=max((x for x in h if x>0),key=h.get,default=0);zahl+=1
+            if any(x>0 for x in h) or (h and not os.path.exists(A+'fest.npy')):E[i,j]=max((x for x in h if x>0),key=h.get,default=0);zahl+=1      # an der festen Grenze zu einem fertigen Nachbarn kann nichts abgegeben werden
     if not zahl:return False
-    E=inseln(E);d=E!=E0
+    E=feste_grenze(nr,inseln(E),E0);d=E!=E0
     if not d.any():return False
     neu=sorted((set(np.unique(E0[d]).tolist())|set(np.unique(E[d]).tolist()))-{0});dom=np.load(A+'dom.npy');dn=np.where(E>0,1,np.where(dom>0,2,0)).astype('u1')
     if (dn!=dom).any():np.save(A+'dom_neu.npy',dn);os.replace(A+'dom_neu.npy',A+'dom.npy')
@@ -204,7 +241,7 @@ def bau_einheit(nr,e,nur_routen=False):
     import bau as B,time,resource
     from scipy.spatial import cKDTree
     t0=time.time();roh=arbeit(nr)+'roh_%02d.pkl'%e
-    if nur_routen:M,vorher=pickle.load(open(roh,'rb'));t0-=vorher;M.K=konfig(nr)
+    if nur_routen:M,vorher=pickle.load(open(roh,'rb'));t0-=vorher;M.K=konfig(nr);M.__dict__.pop('_rech',None)      # Wegpunkte immer frisch aus Konfig und Recherche
     else:
         M=B.Massiv(nr,einheit=e);M.bauen_form();M.felsfarbe=felsfarbe(M);M.felsfarbe_da=True
         for k in ('bild','n','zlo','zhi','eis','gf','weitab','richt','grat','boden','_rech','_gkarte'):M.__dict__.pop(k,None)      # nur fuer die Form gebraucht
@@ -289,6 +326,24 @@ def routen_verbinden(routen,P,F,raus,verschoben):
     for r in out:
         if r['felder']:seh.setdefault((r['ziel'],frozenset(r['felder'])),[]).append(r['name'])
     print('Gleiche Routen am selben Berg',[v for v in seh.values() if len(v)>1],flush=True);return out,sorted(set(raus)),sorted(set(verschoben))
+def winzlinge(nr,E):
+    """An der festen Grenze zu einem fertigen Nachbarn bleiben manchmal ein bis drei Punkte, die nur ueber Eck am eigenen Gelaende haengen. Sie dem Nachbarn zu geben geht nicht (er ist fertig),
+    ein eigenes Feld waere zu klein. Sie gehoeren zu dem Feld, das sie ueber Eck beruehren."""
+    p=arbeit(nr)+'fest.npy'
+    if not os.path.exists(p):return E
+    ids=E['ids'];um=np.arange(E['nf']);lab,n=ndi.label(ids>=0);gr=np.bincount(lab.ravel());kl=np.flatnonzero((gr>0)&(gr<=3));kl=kl[kl>0]      # Stuecke, die ueber keine Kante am uebrigen Gelaende haengen
+    ort=ndi.find_objects(lab) if len(kl) else []
+    for c in kl:
+        s_=ort[c-1];sl=(slice(max(s_[0].start-1,0),s_[0].stop+1),slice(max(s_[1].start-1,0),s_[1].stop+1));a=ids[sl];ich=lab[sl]==c;k=a[(a>=0)&~ich];k=k[k<E['n0']]
+        if len(k):um[np.unique(a[ich])]=np.bincount(k).argmax()
+    weg=um!=np.arange(E['nf'])
+    if not weg.any():return E
+    neu=np.cumsum(~weg)-1;m=neu[um];E=dict(E);E['ids']=np.where(ids>=0,m[np.maximum(ids,0)],-1).astype(np.int32);E['F']={k:a[~weg] for k,a in E['F'].items()};P=m[E['P']];ok=P[:,0]!=P[:,1];E['P']=P[ok];E['Pl']=E['Pl'][ok];E['Pdz']=E['Pdz'][ok];d=int(weg.sum());E['n0']-=d;W=[]
+    for w in E['W']:
+        w=dict(w,off=w['off']-d)
+        if w.get('bild') is not None:b=dict(w['bild']);fb=b['feld'].astype(np.int64);g=fb<E['nf'];fb[g]=m[fb[g]];b['feld']=fb.astype(b['feld'].dtype);w['bild']=b
+        W.append(w)
+    E['W']=W;E['routen']=[dict(r,felder=[int(m[x]) for x in r['felder']]) for r in E['routen']];E['orte']=[dict(o,feld=int(m[o['feld']])) for o in E['orte']];E['nf']-=d;print('Winzige Felder an der festen Grenze zum Feld über Eck gelegt:',d,flush=True);return E
 def zusammen(nr,nur=None):
     """setzt die Einheiten zum Stück zusammen und schreibt es nach FORMAT.md: Geländefelder aller Einheiten zuerst, dann die Wandfelder;
     Nachbarn über die Grenzen der Einheiten; Nebengipfel (P215); Randlinie und Randfelder (P312); Kacheln nur dort, wo das Stück oder sein Streifen liegt."""
@@ -305,14 +360,14 @@ def zusammen(nr,nur=None):
     for e in NE:
         zj=A+'einheit_%02d.json'%e
         if not os.path.exists(zj) or os.path.getmtime(zj)<os.path.getmtime(A+'einheit_%02d.pkl'%e):
-            E=pickle.load(open(A+'einheit_%02d.pkl'%e,'rb'));json.dump(dict(n0=E['n0'],nf=E['nf'],nw=len(E['W']),sekunden=E['sekunden'],speicher_mb=E['speicher_mb']),open(zj,'w'));del E
+            E=winzlinge(nr,pickle.load(open(A+'einheit_%02d.pkl'%e,'rb')));json.dump(dict(n0=E['n0'],nf=E['nf'],nw=len(E['W']),sekunden=E['sekunden'],speicher_mb=E['speicher_mb']),open(zj,'w'));del E
         zahl[e]=json.load(open(zj))
     N0=sum(z['n0'] for z in zahl.values());NF=sum(z['nf'] for z in zahl.values());G=np.full((ny,nx),-1,np.int32);MB=np.zeros((ny,nx),'u1');raus=[];verschoben=[];F=None;PP=[];PL=[];PZ=[];routen=[];orte=[];wk_alle=[];wl=[];ak_alle=[];dateien=[];adateien=[];avon=[];bilder=[];to=0;wo=N0;wz=0;mb=0;ff=[];namen={};warn=[];sek=0;spmax=0
     def neuname(n):      # Namen von Waenden sind im ganzen Stueck eindeutig
         if n in namen_e:return namen_e[n]
         b=re.sub(r' \d+$','',n);namen[b]=namen.get(b,0)+1;namen_e[n]=b if namen[b]==1 else '%s %d'%(b,namen[b]);return namen_e[n]
     for e in NE:
-        E=pickle.load(open(A+'einheit_%02d.pkl'%e,'rb'));n0,nf=E['n0'],E['nf'];i0,i1,j0,j1=E['fen'];dx,dy=E['dx'],E['dy'];m=np.empty(nf,np.int64);m[:n0]=to+np.arange(n0);m[n0:]=wo+np.arange(nf-n0);namen_e={};sek+=E['sekunden'];spmax=max(spmax,E['speicher_mb'])
+        E=winzlinge(nr,pickle.load(open(A+'einheit_%02d.pkl'%e,'rb')));n0,nf=E['n0'],E['nf'];i0,i1,j0,j1=E['fen'];dx,dy=E['dx'],E['dy'];m=np.empty(nf,np.int64);m[:n0]=to+np.arange(n0);m[n0:]=wo+np.arange(nf-n0);namen_e={};sek+=E['sekunden'];spmax=max(spmax,E['speicher_mb'])
         sel=E['ids']>=0;G[i0:i1,j0:j1][sel]=m[E['ids'][sel]];np.maximum(MB[i0:i1,j0:j1],E['maske_bild'],out=MB[i0:i1,j0:j1])
         if F is None:F={k:np.zeros(NF,a.dtype) for k,a in E['F'].items()}
         for k,a in E['F'].items():F[k][m]=a
@@ -366,13 +421,25 @@ def zusammen(nr,nur=None):
     rf=[];drin=dom==1
     for sl_a,sl_b in (((slice(None),slice(None,-1)),(slice(None),slice(1,None))),((slice(None),slice(1,None)),(slice(None),slice(None,-1))),((slice(None,-1),slice(None)),(slice(1,None),slice(None))),((slice(1,None),slice(None)),(slice(None,-1),slice(None)))):
         s_=drin[sl_a]&~drin[sl_b]&(G[sl_a]>=0);ii,jj=np.nonzero(s_);oi=ii+(sl_b[0].start or 0)-(sl_a[0].start or 0);oj=jj+(sl_b[1].start or 0)-(sl_a[1].start or 0);rf.append(np.stack([G[sl_a][s_],oi+(sl_a[0].start or 0),oj+(sl_a[1].start or 0)],1))
-    rf=np.concatenate(rf);_,ix=np.unique(rf[:,0],return_index=True);rf=rf[ix];la,lo=welt(rf[:,2]*res,rf[:,1]*res);wer=np.zeros(len(rf),np.int64)
-    for k,sn in enumerate(nb):      # welches Nachbarstueck liegt draussen: sein Kasten in daten/karten.json, bei mehreren das mit der naechsten Mitte
-        g_=SK[sn]['grenzen'];inn=(la>=g_[0])&(la<=g_[2])&(lo>=g_[1])&(lo<=g_[3]);d=(la-(g_[0]+g_[2])/2)**2+((lo-(g_[1]+g_[3])/2)*.69)**2
-        if k==0:best=np.full(len(rf),np.inf)
+    rf=np.concatenate(rf);import nachbar;NB=[nachbar.lesen(sn,list(aff),(ny,nx),K['epsg'],('gebiet','feld')) for sn in nb]      # fertige Nachbarn: das Feld genau auf der anderen Seite der Grenze
+    nf_=np.full(len(rf),0xFFFFFFFF,np.uint32);wn=np.zeros(len(rf),np.int64)
+    for k,N in enumerate(NB):
+        if N is None:continue
+        f_=N['feld'][rf[:,1],rf[:,2]];s_=(f_!=0xFFFFFFFF)&N['gebiet'][rf[:,1],rf[:,2]];nf_[s_]=f_[s_];wn[s_]=k+1
+    paare=[(int(rf[i,0]),int(wn[i]),int(nf_[i])) for i in np.flatnonzero(wn)]
+    o_=np.lexsort((wn==0,rf[:,0]));rf=rf[o_];nf_=nf_[o_];wn=wn[o_];_,ix=np.unique(rf[:,0],return_index=True);rf=rf[ix];nf_=nf_[ix];wn=wn[ix];la,lo=welt(rf[:,2]*res,rf[:,1]*res);wer=wn.copy()
+    hz_={}      # von mehreren Feldern gegenueber zaehlt das mit der laengsten gemeinsamen Grenze
+    for f,k,q in paare:hz_.setdefault(f,{}).setdefault((k,q),0);hz_[f][(k,q)]+=1
+    for i_,f in enumerate(rf[:,0].tolist()):
+        if f in hz_:wer[i_],nf_[i_]=max(hz_[f],key=hz_[f].get)
+    best=np.full(len(rf),np.inf)
+    for k,sn in enumerate(nb):      # Nachbarn, die es noch nicht gibt: Kasten in daten/karten.json, bei mehreren der mit der naechsten Mitte
+        if NB[k] is not None:continue
+        g_=SK[sn]['grenzen'];inn=(la>=g_[0])&(la<=g_[2])&(lo>=g_[1])&(lo<=g_[3])&(wn==0);d=(la-(g_[0]+g_[2])/2)**2+((lo-(g_[1]+g_[3])/2)*.69)**2
         s_=inn&(d<best);wer[s_]=k+1;best[s_]=d[s_]
-    rec=np.zeros(len(rf),dtype=[('feld','<u4'),('stueck','<u2'),('frei','<u2'),('nachbarfeld','<u4')]);rec['feld']=rf[:,0];rec['stueck']=wer;rec['nachbarfeld']=0xFFFFFFFF;open(O+'rand.bin','wb').write(rec.tobytes());mb+=rec.nbytes
-    gr=json.load(open(A+'grenze.json'));json.dump(dict(stueck=st,regel=gr.get('regel'),flaeche_km2=round(float(drin.sum())*res*res/1e6,1),flaeche_liste_km2=SK[st].get('km2'),streifen_km=2,linie=gr['linie'],nachbarn=[dict(stueck=sn,name=SK[sn]['name'],gebaut=False,felder=int((wer==k+1).sum())) for k,sn in enumerate(nb)],felder_ohne_nachbarstueck=int((wer==0).sum()),felder=len(rf),satz=12,hinweis='Solange ein Nachbarstück nicht gebaut ist, steht als Nachbarfeld 4294967295.'),open(O+'rand.json','w'),ensure_ascii=False)
+    gebaut=[N is not None for N in NB];del NB
+    rec=np.zeros(len(rf),dtype=[('feld','<u4'),('stueck','<u2'),('frei','<u2'),('nachbarfeld','<u4')]);rec['feld']=rf[:,0];rec['stueck']=wer;rec['nachbarfeld']=nf_;open(O+'rand.bin','wb').write(rec.tobytes());mb+=rec.nbytes
+    gr=json.load(open(A+'grenze.json'));json.dump(dict(stueck=st,regel=gr.get('regel'),flaeche_km2=round(float(drin.sum())*res*res/1e6,1),flaeche_liste_km2=SK[st].get('km2'),streifen_km=2,linie=gr['linie'],nachbarn=[dict(stueck=sn,name=SK[sn]['name'],gebaut=gebaut[k],felder=int((wer==k+1).sum())) for k,sn in enumerate(nb)],felder_ohne_nachbarstueck=int((wer==0).sum()),felder=len(rf),satz=12,hinweis='Solange ein Nachbarstück nicht gebaut ist, steht als Nachbarfeld 4294967295.'),open(O+'rand.json','w'),ensure_ascii=False)
     print('Randfelder',len(rf),'je Nachbarstueck',np.bincount(wer,minlength=len(nb)+1).tolist(),flush=True)
     # 4. Nebengipfel (P215)
     z=np.load(A+'z.npy');osm=json.load(open(A+'osm.json'));nam=[(*lok(p['la'],p['lo']),lateinisch(p,K),p.get('ele')) for p in osm['punkte'] if p.get('natural')=='peak' and p.get('name') and lateinisch(p,K)];hp=[(*lok(q['lat'],q['lon']),q['id'],q['name']) for q in K['gipfel']]
@@ -415,7 +482,7 @@ def zusammen(nr,nur=None):
         quellen=[dict(was='Höhen',name=K.get('hoehen_name','')),dict(was='Gletscher',name='Randolph Glacier Inventory 6.2'),dict(was='Bild',name='Sentinel-2 L2A (Copernicus)'),dict(was='Wege, Wasser, Namen',name='OpenStreetMap')],
         hinweise=K.get('hinweise_hoehen',[])+['Bild: enthält veränderte Copernicus-Sentinel-Daten','Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende'])
     json.dump(kopf,open(O+'massiv.json','w'),ensure_ascii=False,indent=1)
-    ixf=os.path.join(H,'..','..','..','massive','index.json');I=json.load(open(ixf)) if os.path.exists(ixf) else [];I=[e for e in I if e['nr']!=K['nr']]
+    ixf=os.path.join(H,'..','..','..','massive','index.json');I=json.load(open(ixf)) if os.path.exists(ixf) else [];I=[e for e in I if e['ordner']!=K['ordner']]
     I.append(dict(nr=K['nr'],ordner=K['ordner'],name=K['name'],art=K.get('art','Massiv'),welle=K.get('welle',1),felder=int(NF),routen=len(routen),mb=round(mb/1e6,1),version=1));I.sort(key=lambda e:e['nr']);json.dump(I,open(ixf,'w'),ensure_ascii=False,indent=1)
     print('geschrieben',O,'MB',round(mb/1e6,1),'Felder',NF,'davon Gelände',N0,'Paare',len(P),'Wandnetze',len(wk_alle),'Routen',len(routen),'Orte',len(orte),'Warnungen',warn,'Sekunden',round(time.time()-t0),flush=True)
 if __name__=='__main__':
@@ -445,7 +512,7 @@ if __name__=='__main__':
             rf=arbeit(nr)+'roh_%02d.pkl'%e;M,sek_=pickle.load(open(rf,'rb'));N=B.Massiv(nr,einheit=e);N.gelaende();N.W=M.W;N.steinlast();M.R=N.R;M.stein_felder();M.R=None;pickle.dump((M,sek_),open(rf,'wb'),protocol=4);print('Einheit',e,'Steinschlag neu, Anteil Stufe 0 bis 3',np.round(np.bincount(M.F['gefahr_stein'],minlength=4)/M.nf,3).tolist(),flush=True);del M,N
     if was=='massivliste':      # Nebengipfel als Ziele in daten/massivliste.json (P215), frühere Einträge dieses Stücks werden ersetzt (wie nachtrag.py)
         import re,unicodedata
-        p=os.path.join(H,'..','..','..','daten','massivliste.json');M=json.load(open(p,encoding='utf8'));m=next(x for x in M if x['nr']==nr);st=konfig(nr)['stueck'];m['ziele']=[z for z in m['ziele'] if not (z.get('nebengipfel_von') and z.get('stueck')==st)]
+        p=os.path.join(H,'..','..','..','daten','massivliste.json');M=json.load(open(p,encoding='utf8'));m=next(x for x in M if x['nr']==konfig(nr).get('massivliste_nr',nr));st=konfig(nr)['stueck'];m['ziele']=[z for z in m['ziele'] if not (z.get('nebengipfel_von') and z.get('stueck')==st)]
         for g in json.load(open(arbeit(nr)+'nebengipfel.json')):
             slug=re.sub(r'[^A-Z0-9]+','_',unicodedata.normalize('NFKD',g['name']).encode('ascii','ignore').decode().upper()).strip('_');m['ziele'].append(dict(id='NEBEN_%s_%s_%d'%(st.replace('.','_'),slug,g['hoehe']),name=g['name'],hoehe=float(g['hoehe']),wichtig='C',routen=0,lat=g['lat'],lon=g['lon'],koord='gut',neu=True,nebengipfel_von=g['nebengipfel_von'],schartenhoehe=g['schartenhoehe'],benannt=g['benannt'],stueck=st))
         open(p,'w',encoding='utf8').write(json.dumps(M,ensure_ascii=False,indent=0)+'\n');print('Ziele jetzt',len(m['ziele']))
@@ -454,10 +521,19 @@ if __name__=='__main__':
         import subprocess
         neu='neu' in sys.argv
         for runde in range(6):      # Zipfel an den Grenzen wechseln die Einheit, dann werden nur die betroffenen noch einmal gebaut
-            for e in range(1,len(json.load(open(arbeit(nr)+'einheiten.json')))+1):
-                if os.path.exists(arbeit(nr)+'einheit_%02d.pkl'%e) and not neu:continue
-                r=subprocess.run([sys.executable,os.path.abspath(__file__),str(nr),'bau',str(e)],stdout=open(arbeit(nr)+'bau_%02d.log'%e,'w'),stderr=subprocess.STDOUT);print('Einheit',e,'gebaut' if r.returncode==0 else 'FEHLER %d'%r.returncode,flush=True)
-                if r.returncode:sys.exit(1)
+            import time
+            L_=[e for e in range(1,len(json.load(open(arbeit(nr)+'einheiten.json')))+1) if neu or not os.path.exists(arbeit(nr)+'einheit_%02d.pkl'%e)];lauf={};par=int(os.environ.get('MM_PAR','2'))      # zwei Einheiten nebeneinander, so weit der Speicher reicht
+            while L_ or lauf:
+                frei_mb=int(next(l for l in open('/proc/meminfo') if l.startswith('MemAvailable')).split()[1])//1024
+                if L_ and len(lauf)<par and frei_mb>(2200 if not lauf else 0) and (not lauf or frei_mb>int(os.environ.get('MM_FREI','4200'))):
+                    e=L_.pop(0);lauf[e]=(subprocess.Popen([sys.executable,os.path.abspath(__file__),str(nr),'bau',str(e)],stdout=open(arbeit(nr)+'bau_%02d.log'%e,'w'),stderr=subprocess.STDOUT),time.time())
+                time.sleep(20 if len(lauf)<2 else 5)
+                for e,(p,t) in list(lauf.items()):
+                    if p.poll() is None:continue
+                    del lauf[e];print('Einheit',e,'gebaut' if p.returncode==0 else 'FEHLER %d'%p.returncode,round(time.time()-t),'s',flush=True)
+                    if p.returncode and lauf:L_.append(e);os.environ['MM_FREI']=str(int(os.environ.get('MM_FREI','4200'))+700)      # vermutlich der Speicher: einzeln noch einmal
+                    elif p.returncode==-9 and os.environ.get('MM_NOCH','')!=str(e):L_.insert(0,e);os.environ['MM_NOCH']=str(e);time.sleep(60)      # vom System wegen Speicher beendet: einmal wiederholen
+                    elif p.returncode:sys.exit(1)
             neu=False
             if not grenzreste(nr):break
         for runde in range(4):      # Wände, durch die eine echte Route führt, richten sich nach ihr

@@ -6,17 +6,22 @@ Danach werden Gipfel, denen noch Höhe fehlt, auf ihre echte Höhe gezogen (Grun
 import sys,os,json,cv2,numpy as np
 from scipy import ndimage as ndi
 from laden import konfig,arbeit
-def nasa(A,B,form,ziel,epsg,kachel):
+def eine(f,B,form,ziel,epsg):
+    """eine NASA-Datei auf dem Gitter, nan wo sie nichts misst"""
     import daten as d,rasterio
     from rasterio.warp import Resampling,transform_bounds
     from rasterio.windows import from_bounds,Window
     from rasterio.transform import Affine
+    with rasterio.open(f) as s:
+        m=.02;w=from_bounds(*transform_bounds('EPSG:4326',s.crs,B[1]-m,B[0]-m,B[3]+m,B[2]+m),s.transform).round_offsets().round_lengths()
+        try:w=w.intersection(Window(0,0,s.width,s.height))
+        except rasterio.errors.WindowError:return np.full(form,np.nan,'f4')
+        return d.auf(s.read(1,window=w).astype('f4'),s.crs,s.window_transform(w),Affine(*ziel),epsg,form,s.nodata,Resampling.average)
+def nasa(A,B,form,ziel,epsg,kachel):
+    import daten as d
     o=np.full(form,np.nan,'f4')
     for k in kachel:
-        with rasterio.open(os.path.join(d.O,'HMA_DEM8m_MOS_20170716_tile-%d.tif'%k)) as s:
-            m=.02;w=from_bounds(*transform_bounds('EPSG:4326',s.crs,B[1]-m,B[0]-m,B[3]+m,B[2]+m),s.transform).round_offsets().round_lengths().intersection(Window(0,0,s.width,s.height))
-            h=d.auf(s.read(1,window=w),s.crs,s.window_transform(w),Affine(*ziel),epsg,form,s.nodata,Resampling.average)
-        n=np.isnan(o);o[n]=h[n];del h
+        h=eine(os.path.join(d.O,'HMA_DEM8m_MOS_20170716_tile-%d.tif'%k),B,form,ziel,epsg);n=np.isnan(o);o[n]=h[n];del h
     return o
 def fuellen(d,loch):
     """Unterschied zu Copernicus in die Lücken hinein: grob nach fein gemittelt (jede Lücke bekommt den Wert ihrer Ränder, nah zählt mehr). Die groben Stufen laufen auf einem Achtel der Auflösung"""
@@ -60,13 +65,26 @@ def nachformen(nr):
         for (i0,j0,z0),(i1,j1,z1) in zip(P,P[1:]):
             l=(i1-i0)**2+(j1-j0)**2+1e-9;u=np.clip(((ii-i0)*(i1-i0)+(jj-j0)*(j1-j0))/l,0,1);d=np.hypot(ii-i0-u*(i1-i0),jj-j0-u*(j1-j0))*res;neu=np.maximum(neu,z0+(z1-z0)*u-d*t-np.maximum(0,d-60)*1.2)      # ab 60 m neben dem Kamm gilt wieder das gemessene Gelände
         S=z[r0:r1,c0:c1];m=neu>S;print('Kamm',g['name'],'angehoben',int(m.sum()),'Punkte, höchstens %.0f m'%float((neu-S)[m].max() if m.any() else 0),flush=True);S[m]=neu[m]
-    for g in K['gipfel']:
+    for g in K.get('tuerme',[]):      # freistehende Felstürme, die in groben Höhen fehlen: Name, Breite, Länge, Höhe, Neigung der Wände, Länge und Richtung des Gipfelgrats. Der Umriss ist geschätzt und leicht unregelmäßig (Pfeiler), Fuß und Umgebung bleiben gemessen
+        i0,j0=rc(g['lat'],g['lon']);r=int(g.get('umkreis_m',450)/res);a0,b0=int(round(i0))-r,int(round(j0))-r;ii,jj=np.mgrid[a0:a0+2*r+1,b0:b0+2*r+1].astype('f8');w=np.radians(g.get('grat_grad',45));ex,ey=np.sin(w),-np.cos(w);u=np.clip((jj-j0)*ex+(ii-i0)*ey,-g.get('grat_m',60)/2/res,g.get('grat_m',60)/2/res);dx,dy=jj-j0-u*ex,ii-i0-u*ey;d=np.maximum(np.hypot(dx,dy)*res-8,0);t=np.arctan2(dy,dx);ph=(g['lat']*1e4)%6.28
+        neu=g['z']-np.abs(u)*res*.12-d*np.tan(np.radians(g.get('flanke',78)))/(1+.16*np.sin(3*t+ph)+.10*np.sin(7*t+2*ph));S=z[a0:a0+2*r+1,b0:b0+2*r+1];m=neu>S;print('Turm',g['name'],'angehoben',int(m.sum()),'Punkte, höchstens %.0f m'%float((neu-S)[m].max() if m.any() else 0),flush=True);S[m]=neu[m]
+    for g in K['gipfel']+K.get('gipfel_dazu',[]):
         i,j=rc(g['lat'],g['lon']);i,j=int(round(i)),int(round(j));r=int(g.get('suche_m',300)/res);S=z[i-r:i+r+1,j-r:j+r+1]
         yy,xx=np.mgrid[-r:r+1,-r:r+1];w=S-np.where(np.hypot(yy,xx)>r,1e9,0);p,q=np.unravel_index(w.argmax(),w.shape);fehlt=g['z']-float(S[p,q])
         if fehlt>1:
-            d=np.hypot(yy-(p-r),xx-(q-r))*res;S+=fehlt*np.maximum(0,1-d/max(40.,2.5*fehlt)).astype('f4')      # nur die Spitze, nach außen sanft auslaufend
+            pi,pj=i-r+p,j-r+q;rw=int(max(40.,2.5*fehlt)/res)+2;ii,jj=np.mgrid[max(pi-rw,0):min(pi+rw+1,ny),max(pj-rw,0):min(pj+rw+1,nx)];d=np.hypot(ii-pi,jj-pj)*res;z[ii[0,0]:ii[-1,0]+1,jj[0,0]:jj[0,-1]+1]+=fehlt*np.maximum(0,1-d/max(40.,2.5*fehlt)).astype('f4')      # nur die Spitze, nach außen sanft auslaufend, auch über das Suchfenster hinaus
         print('Gipfel %-16s fehlte %4.0f m, höchster Punkt %3.0f m neben der Koordinate'%(g['name'],fehlt,np.hypot(p-r,q-r)*res),flush=True)
-    np.save(A+'z.npy',z.astype('f4'))
+    z=nachbarhoehen(K,G,z,np.load(A+'dom.npy'));np.save(A+'z.npy',z.astype('f4'))
+def nachbarhoehen(K,G,z,dom):
+    """P312: im Gebiet eines fertigen Nachbarn gelten genau dessen gespeicherte Höhen. Der Unterschied an der Grenze läuft im eigenen Gelände über rund 200 m aus, damit keine Stufe entsteht"""
+    import nachbar
+    KA=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','..','daten','karten.json')));st=next(s for g in KA['gebiete'] for s in g['stuecke'] if s['nr']==K['stueck']);res=float(K['res'])
+    for sn in [n['stueck'] for n in st.get('nachbarn',[])]:
+        N=nachbar.lesen(sn,G['ziel'],z.shape,K['epsg'],('gebiet','z'))
+        if N is None:continue
+        g=N['gebiet']&np.isfinite(N['z']);u=np.where(g,N['z']-z,0).astype('f4');rd=g&ndi.binary_dilation(dom==1,iterations=2);print('Nachbar',sn,': Höhen übernommen, Punkte',int(g.sum()),'Unterschied vorher am Rand im Mittel %.2f, höchstens %.1f m'%(float(np.abs(u[rd]).mean()),float(np.abs(u[rd]).max())) if rd.any() else 'kein Rand',flush=True)
+        ii=np.flatnonzero((dom==1).any(1));dist,ix=ndi.distance_transform_edt(~g,return_indices=True);nah=(~g)&(dist*res<800);z=z.copy();z[nah]+=u[ix[0][nah],ix[1][nah]]*np.exp(-dist[nah]*res/200).astype('f4');z[g]=N['z'][g]
+    return z
 if __name__=='__main__':
     if 'nurform' not in sys.argv:putzen(int(sys.argv[1]))
     nachformen(int(sys.argv[1]))
