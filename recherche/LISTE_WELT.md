@@ -456,7 +456,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 42.1 Tanigawa-Gebirge (2 Ziele, 3 Einträge)
 
-- [ ] Ichinokurasawa am Tanigawa (1977 m), 0, `recherche/massiv_51/NEU_Tanigawa-Gebirge_Ichinokurasawa am Tanigawa.json`
+- [x] Ichinokurasawa am Tanigawa (1977 m), 0, `recherche/massiv_51/NEU_Tanigawa-Gebirge_Ichinokurasawa am Tanigawa.json`
 - [x] Tanigawa-dake (1977 m), 3, `recherche/massiv_51/OBJ_EAST_ASIA_OCEANIA_JAPAN_TANIGAWA_DAKE.json`
 
 ### Stück 46.1 Übrige Berge in Japan, Rishiri (1 Ziele, 0 Einträge)

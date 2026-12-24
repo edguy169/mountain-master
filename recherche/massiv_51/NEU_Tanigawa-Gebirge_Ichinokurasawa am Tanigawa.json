@@ -1,0 +1,1599 @@
+{
+ "ziel": "NEU|Tanigawa-Gebirge|Ichinokurasawa am Tanigawa",
+ "name": "Ichinokurasawa am Tanigawa",
+ "hoehe": 1977,
+ "lat": 36.84694,
+ "lon": 138.92472,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Ichinokuradake",
+   "lat": 36.84694,
+   "lon": 138.92472,
+   "z": 1974,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_ICHINOKURASAWA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg zum Ichinokuradake (über den Kamm)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Leicht Tenjindaira Weg",
+     "lat": 36.8197,
+     "lon": 138.9427,
+     "z": 1366,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Huette Kumaana Weg",
+     "lat": 36.826,
+     "lon": 138.934,
+     "z": 1594,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Gratvereinigung Weg",
+     "lat": 36.83319,
+     "lon": 138.931,
+     "z": 1906,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Oki no mimi Weg",
+     "lat": 36.8372,
+     "lon": 138.9297,
+     "z": 1959,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Scharte zum Ichinokura",
+     "lat": 36.8425,
+     "lon": 138.927,
+     "z": 1859,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.84694,
+     "lon": 138.92472,
+     "z": 1977,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kammweg",
+     "von_z": 1366,
+     "bis_z": 1594,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    },
+    {
+     "name": "Steiler Rücken mit Ketten",
+     "von_z": 1594,
+     "bis_z": 1906,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    },
+    {
+     "name": "Zum Hauptgipfel",
+     "von_z": 1906,
+     "bis_z": 1959,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    },
+    {
+     "name": "Grat nach Norden",
+     "von_z": 1959,
+     "bis_z": 1859,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    },
+    {
+     "name": "Anstieg zum Ichinokuradake",
+     "von_z": 1859,
+     "bis_z": 1977,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/谷川岳",
+    "https://yamahack.com/5803"
+   ],
+   "offen": "Umgeht die Wände: über den Tenjin Grat und den Hauptkamm. Das Stück vom Hauptgipfel zum Ichinokuradake ist in keiner gelesenen Quelle beschrieben, Linie und Punkte geschätzt. Zwischen den Punkten geht es kurz runter.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/谷川岳 (一ノ倉岳)",
+    "Treffer der Websuche https://yamahack.com/5803 (天神尾根)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_ICHINOKURASAWA_ABSTIEG",
+   "name": "Abstieg über den Kamm",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Abstieg Tenjindaira Weg",
+     "lat": 36.8197,
+     "lon": 138.9427,
+     "z": 1366,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Huette Kumaana Weg",
+     "lat": 36.826,
+     "lon": 138.934,
+     "z": 1594,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Gratvereinigung Weg",
+     "lat": 36.83319,
+     "lon": 138.931,
+     "z": 1906,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Oki no mimi Weg",
+     "lat": 36.8372,
+     "lon": 138.9297,
+     "z": 1959,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Scharte zum Ichinokura",
+     "lat": 36.8425,
+     "lon": 138.927,
+     "z": 1859,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.84694,
+     "lon": 138.92472,
+     "z": 1977,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kammweg",
+     "von_z": 1366,
+     "bis_z": 1594,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    },
+    {
+     "name": "Steiler Rücken mit Ketten",
+     "von_z": 1594,
+     "bis_z": 1906,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    },
+    {
+     "name": "Zum Hauptgipfel",
+     "von_z": 1906,
+     "bis_z": 1959,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    },
+    {
+     "name": "Grat nach Norden",
+     "von_z": 1959,
+     "bis_z": 1859,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    },
+    {
+     "name": "Anstieg zum Ichinokuradake",
+     "von_z": 1859,
+     "bis_z": 1977,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/谷川岳"
+   ],
+   "offen": "Wegpunkte in Aufstiegsrichtung. Bei den Wandrouten wird oft stattdessen über den Südgrat abgeseilt. Zwischen den Punkten geht es kurz runter.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/谷川岳 (天神尾根)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_ICHINOKURASAWA_LEICHTESTER_WEG"
+  },
+  {
+   "id": "MM_NEU_ICHINOKURASAWA_TSUITATE_FRONT",
+   "name": "Stirnwand des Tsuitate (衝立岩正面, 雲稜第一)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1959,
+   "erstbegeher": [
+    "南博人",
+    "藤芳泰"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Stirnwand Stirnwand Fuss",
+     "lat": 36.8483,
+     "lon": 138.9326,
+     "z": 1325,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stirnwand Stirnwand Daecher",
+     "lat": 36.8479,
+     "lon": 138.9318,
+     "z": 1392,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stirnwand Stirnwand Ausstieg",
+     "lat": 36.8471,
+     "lon": 138.9307,
+     "z": 1456,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stirnwand Stirnwand Kopf",
+     "lat": 36.8469,
+     "lon": 138.9302,
+     "z": 1550,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 1325,
+     "bis_z": 1392,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    },
+    {
+     "name": "Dachzone mit Hakenleitern",
+     "von_z": 1392,
+     "bis_z": 1456,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 1,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    },
+    {
+     "name": "Ausstieg zum Kopf",
+     "von_z": 1456,
+     "bis_z": 1550,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/谷川岳",
+    "https://bunshun.jp/articles/-/72327"
+   ],
+   "offen": "Erstbegehung am 18.8.1959, lange als unkletterbar angesehen. Den genauen Verlauf beschreibt keine gefundene Quelle. Einteilung, Grad und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/谷川岳 (衝立岩正面壁)",
+    "Treffer der Websuche https://bunshun.jp/articles/-/72327 (衝立岩)",
+    "Websuche: 衝立岩正面壁 雲稜第一ルート ピッチ アンザイレンテラス 登攀記録",
+    "Websuche: 衝立岩正面壁 初登攀 1959年 南博人 雲稜第一ルート ハング帯 人工登攀"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ICHINOKURASAWA_KOPPU",
+   "name": "Schalenwand (コップ状岩壁, 雲稜第一)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1958,
+   "erstbegeher": [
+    "松本龍雄"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Schale Schale Fuss",
+     "lat": 36.849,
+     "lon": 138.9325,
+     "z": 1292,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schale Schale Wand",
+     "lat": 36.8487,
+     "lon": 138.9312,
+     "z": 1419,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schale Schale Ausstieg",
+     "lat": 36.8483,
+     "lon": 138.9298,
+     "z": 1592,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zur Wand",
+     "von_z": 1292,
+     "bis_z": 1419,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    },
+    {
+     "name": "Überhängender Teil",
+     "von_z": 1419,
+     "bis_z": 1592,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/谷川岳"
+   ],
+   "offen": "Erstbegehung am 21.6.1958. Verlauf in keiner Quelle gelesen, Linie und Grad geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/谷川岳 (コップ状岩壁)",
+    "Websuche: 一ノ倉沢 コップ状岩壁 雲稜第一ルート 登攀記録 ピッチ",
+    "Websuche: 谷川岳 一ノ倉沢 滝沢第三スラブ コップ状岩壁雲稜 中央カンテ 変形チムニー 登攀記録"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ICHINOKURASAWA_TAKIZAWA",
+   "name": "Takizawa Platten (滝沢スラブ)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1939,
+   "erstbegeher": [
+    "平田恭助",
+    "浅川勇夫"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Takizawa Takizawa Einstieg",
+     "lat": 36.8478,
+     "lon": 138.9305,
+     "z": 1525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Takizawa Takizawa Platten",
+     "lat": 36.8472,
+     "lon": 138.9288,
+     "z": 1709,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Takizawa Takizawa Oberteil",
+     "lat": 36.8466,
+     "lon": 138.9268,
+     "z": 1857,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Takizawa Takizawa Grat",
+     "lat": 36.8462,
+     "lon": 138.9255,
+     "z": 1921,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glatte Platten",
+     "von_z": 1525,
+     "bis_z": 1709,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    },
+    {
+     "name": "Obere Rinne",
+     "von_z": 1709,
+     "bis_z": 1857,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    },
+    {
+     "name": "Ausstieg zum Kamm",
+     "von_z": 1857,
+     "bis_z": 1921,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/谷川岳",
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+   ],
+   "offen": "Erstbegehung am 26.9.1939. Verlauf nicht beschrieben, Linie und Grad geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/谷川岳 (滝沢スラブ)",
+    "Websuche: 一ノ倉沢 滝沢第三スラブ 3ルンゼ 本谷 冬季 登攀記録 解説"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ICHINOKURASAWA_DRITTE_RINNE",
+   "name": "Dritte Rinne (3ルンゼ)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1930,
+   "erstbegeher": [
+    "小川登喜男"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Dritte Dritte Talgrund",
+     "lat": 36.8483,
+     "lon": 138.9312,
+     "z": 1432,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritte Dritte Wasserfaelle",
+     "lat": 36.8475,
+     "lon": 138.9295,
+     "z": 1639,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritte Dritte Rinne",
+     "lat": 36.8466,
+     "lon": 138.927,
+     "z": 1848,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritte Dritte Kamm",
+     "lat": 36.8461,
+     "lon": 138.9252,
+     "z": 1937,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wasserfälle im Talgrund",
+     "von_z": 1432,
+     "bis_z": 1639,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    },
+    {
+     "name": "Lange Rinne",
+     "von_z": 1639,
+     "bis_z": 1848,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    },
+    {
+     "name": "Zum Kamm",
+     "von_z": 1848,
+     "bis_z": 1937,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/谷川岳",
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+   ],
+   "offen": "Erstbegehung am 17.7.1930 durch 小川登喜男. Verlauf nicht beschrieben, Linie und Grad geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/谷川岳 (3ルンゼ)",
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (3ルンゼ 1930)",
+    "Websuche: 一ノ倉沢 滝沢第三スラブ 3ルンゼ 本谷 冬季 登攀記録 解説"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ICHINOKURASAWA_CHUO_KANTE",
+   "name": "Mittlere Kante (中央カンテ)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1958,
+   "erstbegeher": [
+    "小森康行",
+    "服部清次",
+    "鳥井義弘"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "V",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Kante Kante Einstieg",
+     "lat": 36.848,
+     "lon": 138.9314,
+     "z": 1413,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante Kante auf der Kante",
+     "lat": 36.8477,
+     "lon": 138.9307,
+     "z": 1480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante Kante Ueberhang",
+     "lat": 36.84735,
+     "lon": 138.9298,
+     "z": 1634,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante Kante Schulter",
+     "lat": 36.8471,
+     "lon": 138.929,
+     "z": 1709,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querung und Kante",
+     "von_z": 1413,
+     "bis_z": 1480,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://climbjapan.blogspot.com/2017/09/tanigawadake-chuo-kante.html"
+    },
+    {
+     "name": "Rinne, Kamin und Überhang",
+     "von_z": 1480,
+     "bis_z": 1634,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbjapan.blogspot.com/2017/09/tanigawadake-chuo-kante.html"
+    },
+    {
+     "name": "Wandstufen zur Schulter",
+     "von_z": 1634,
+     "bis_z": 1709,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbjapan.blogspot.com/2017/09/tanigawadake-chuo-kante.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbjapan.blogspot.com/2017/09/tanigawadake-chuo-kante.html"
+   ],
+   "offen": "Erstbegehung am 1.6.1958. 10 Seillängen, Gesteinsgüte laut Quelle teils zweifelhaft, wenig Haken. Abstieg durch Abseilen über den Südgrat. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://climbjapan.blogspot.com/2017/09/tanigawadake-chuo-kante.html (Chuo-Kante)",
+    "Websuche: 谷川岳 一ノ倉沢 滝沢第三スラブ コップ状岩壁雲稜 中央カンテ 変形チムニー 登攀記録"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ICHINOKURASAWA_HENKEI",
+   "name": "Schiefer Kamin (変形チムニー)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1954,
+   "erstbegeher": [
+    "古川純一",
+    "山田学"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "V+ (IV+ A1)",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kamin Kamin Einstieg",
+     "lat": 36.84815,
+     "lon": 138.9316,
+     "z": 1396,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin Kamin unter dem Kamin",
+     "lat": 36.84785,
+     "lon": 138.9308,
+     "z": 1480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin Kamin Querung",
+     "lat": 36.8474,
+     "lon": 138.9297,
+     "z": 1628,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin Kamin Schulter",
+     "lat": 36.84715,
+     "lon": 138.9289,
+     "z": 1709,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schuppe und Riss",
+     "von_z": 1396,
+     "bis_z": 1480,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://climbjapan.blogspot.com/2015/06/tanigawadake-henkei-chimney.html?m=1"
+    },
+    {
+     "name": "Überhängender Kamin",
+     "von_z": 1480,
+     "bis_z": 1628,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbjapan.blogspot.com/2015/06/tanigawadake-henkei-chimney.html?m=1"
+    },
+    {
+     "name": "Querung und zweiter Überhang",
+     "von_z": 1628,
+     "bis_z": 1709,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://climbjapan.blogspot.com/2015/06/tanigawadake-henkei-chimney.html?m=1"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbjapan.blogspot.com/2015/06/tanigawadake-henkei-chimney.html?m=1"
+   ],
+   "offen": "Erstbegehung im Mai 1954. 12 Seillängen, Schlüssel ein überhängender breiter Riss. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://climbjapan.blogspot.com/2015/06/tanigawadake-henkei-chimney.html?m=1 (Henkei Chimney)",
+    "Websuche: 谷川岳 一ノ倉沢 滝沢第三スラブ コップ状岩壁雲稜 中央カンテ 変形チムニー 登攀記録"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ICHINOKURASAWA_ICHINOSAWA",
+   "name": "Erstes Seitental (一ノ沢)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1930,
+   "erstbegeher": [
+    "出牛陽太郎"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Erstes Erstes Muendung",
+     "lat": 36.8505,
+     "lon": 138.9405,
+     "z": 1024,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Erstes Rinne",
+     "lat": 36.85,
+     "lon": 138.9345,
+     "z": 1156,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Erstes Grat",
+     "lat": 36.8495,
+     "lon": 138.93,
+     "z": 1476,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schluchtstufen",
+     "von_z": 1024,
+     "bis_z": 1156,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    },
+    {
+     "name": "Zum Grat",
+     "von_z": 1156,
+     "bis_z": 1476,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+   ],
+   "offen": "Nur Name, Jahr und Erstbegeher belegt. Grad und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (一ノ沢)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ICHINOKURASAWA_NINOSAWA",
+   "name": "Zweites Seitental links (二ノ沢左俣)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1930,
+   "erstbegeher": [
+    "松尾敏夫"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Zweites Zweites Muendung",
+     "lat": 36.8496,
+     "lon": 138.9385,
+     "z": 1065,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Zweites Gabel",
+     "lat": 36.849,
+     "lon": 138.9335,
+     "z": 1236,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Zweites Grat",
+     "lat": 36.8486,
+     "lon": 138.9295,
+     "z": 1585,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schlucht",
+     "von_z": 1065,
+     "bis_z": 1236,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    },
+    {
+     "name": "Linker Ast",
+     "von_z": 1236,
+     "bis_z": 1585,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+   ],
+   "offen": "Nur Name, Jahr und Erstbegeher belegt. Grad und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (二ノ沢左俣)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ICHINOKURASAWA_SECHSTE_RINNE",
+   "name": "Sechste Rinne rechter Ast (6ルンゼ右俣)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1933,
+   "erstbegeher": [
+    "山口清秀"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Sechste Sechste Einstieg",
+     "lat": 36.8472,
+     "lon": 138.9296,
+     "z": 1634,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sechste Sechste Ast",
+     "lat": 36.8466,
+     "lon": 138.9283,
+     "z": 1788,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sechste Sechste Grat",
+     "lat": 36.846,
+     "lon": 138.9272,
+     "z": 1798,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1634,
+     "bis_z": 1788,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    },
+    {
+     "name": "Rechter Ast",
+     "von_z": 1788,
+     "bis_z": 1798,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+   ],
+   "offen": "Nur Name, Jahr und Erstbegeher belegt. Grad und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (6ルンゼ右俣)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ICHINOKURASAWA_EBOSHI_FRONTRINNE",
+   "name": "Vordere Rinne der Eboshi Wand (烏帽子奥壁正面ルンゼ)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1940,
+   "erstbegeher": [
+    "川上晃良"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Eboshirinne Eboshirinne Einstieg",
+     "lat": 36.84775,
+     "lon": 138.9303,
+     "z": 1562,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eboshirinne Eboshirinne Mitte",
+     "lat": 36.84725,
+     "lon": 138.9294,
+     "z": 1661,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eboshirinne Eboshirinne Ausstieg",
+     "lat": 36.8469,
+     "lon": 138.9288,
+     "z": 1728,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinnenfuß",
+     "von_z": 1562,
+     "bis_z": 1661,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 1661,
+     "bis_z": 1728,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+   ],
+   "offen": "Nur Name, Jahr und Erstbegeher belegt. Grad und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (烏帽子奥壁正面ルンゼ)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ICHINOKURASAWA_YUNOSAWA_ZWEITE_RINNE",
+   "name": "Yunosawa links, zweite Rinne (幽ノ沢左俣第二ルンゼ)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1931,
+   "erstbegeher": [
+    "小川登喜男"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Yunorinne Yunorinne Tal",
+     "lat": 36.8545,
+     "lon": 138.9355,
+     "z": 1167,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yunorinne Yunorinne Gabel",
+     "lat": 36.8535,
+     "lon": 138.931,
+     "z": 1395,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yunorinne Yunorinne Kamm",
+     "lat": 36.8523,
+     "lon": 138.9265,
+     "z": 1718,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wasserfallschlucht",
+     "von_z": 1167,
+     "bis_z": 1395,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    },
+    {
+     "name": "Ausstiegsrinne",
+     "von_z": 1395,
+     "bis_z": 1718,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+   ],
+   "offen": "Nur Name, Jahr und Erstbegeher belegt. Grad und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (幽ノ沢左俣第二ルンゼ)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ICHINOKURASAWA_YUNOSAWA_LINKE_FACE",
+   "name": "Yunosawa Mittelwand, linke Seite (幽ノ沢中央壁左フェイス)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1955,
+   "erstbegeher": [
+    "古川純一",
+    "小森康行"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Yunolinks Yunolinks Fuss",
+     "lat": 36.8536,
+     "lon": 138.9312,
+     "z": 1395,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yunolinks Yunolinks Wand",
+     "lat": 36.8532,
+     "lon": 138.9298,
+     "z": 1560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yunolinks Yunolinks Ausstieg",
+     "lat": 36.8527,
+     "lon": 138.9282,
+     "z": 1658,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten unten",
+     "von_z": 1395,
+     "bis_z": 1560,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    },
+    {
+     "name": "Steiler Wandteil",
+     "von_z": 1560,
+     "bis_z": 1658,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/谷川岳"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/谷川岳",
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+   ],
+   "offen": "Erstbegehung am 4.9.1955. Verlauf nicht beschrieben, Linie und Grad geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/谷川岳 (幽ノ沢中央壁左フェイス)",
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (幽ノ沢中央壁左フェース)",
+    "Websuche: 幽ノ沢 中央壁正面フェース 左フェース V字状岩壁右ルート 登攀記録 ピッチ"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ICHINOKURASAWA_YUNOSAWA_FRONT_FACE",
+   "name": "Yunosawa Mittelwand, Stirnseite (幽ノ沢中央壁正面フェース)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1957,
+   "erstbegeher": [
+    "古川純一"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Yunofront Yunofront Fuss",
+     "lat": 36.8534,
+     "lon": 138.9318,
+     "z": 1361,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yunofront Yunofront Wand",
+     "lat": 36.85295,
+     "lon": 138.9304,
+     "z": 1488,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yunofront Yunofront Ausstieg",
+     "lat": 36.85245,
+     "lon": 138.929,
+     "z": 1586,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsriss",
+     "von_z": 1361,
+     "bis_z": 1488,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    },
+    {
+     "name": "Stirnwand",
+     "von_z": 1488,
+     "bis_z": 1586,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+   ],
+   "offen": "Nur Name, Jahr und Erstbegeher belegt. Grad und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (幽ノ沢中央壁正面フェース)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  }
+ ],
+ "bemerkung_fehlend": "Südgrat (南稜) und Mittelrippe am Tsuitate (中央稜) stehen beim Ziel Tanigawa-dake. Nicht einzeln eingetragen sind die zweite und dritte Takizawa Platte im Winter, 凹状壁, V字状岩壁, die Machiga Schlucht und viele neuere Wandrouten. Gestein nicht belegt."
+}
