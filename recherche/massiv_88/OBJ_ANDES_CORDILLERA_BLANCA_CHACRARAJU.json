@@ -1,0 +1,3821 @@
+{
+ "ziel": "OBJ_ANDES_CORDILLERA_BLANCA_CHACRARAJU",
+ "name": "Chacraraju",
+ "hoehe": 6112,
+ "lat": -8.99462,
+ "lon": -77.61561,
+ "gestein": [
+  {
+   "was": "Nordwand am Westgipfel",
+   "gestein": "Granit",
+   "fest": "normal",
+   "quelle": "https://alpinist.com/climbing-notes/chacraraju-oeste-north-face/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "ort",
+   "name": "Laguna 69",
+   "lat": -9.01172,
+   "lon": -77.61032,
+   "z": 4604,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "ort",
+   "name": "Laguna Tintacocha",
+   "lat": -8.97997,
+   "lon": -77.5805,
+   "z": 4144,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen Ost und West",
+   "lat": -8.9951,
+   "lon": -77.6126,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-chacraraju-and-taulliraju-cordillera-blanca/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Chacraraju Oeste",
+   "lat": -8.99462,
+   "lon": -77.61561,
+   "z": 6112,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Chacraraju Este",
+   "lat": -8.9954,
+   "lon": -77.61,
+   "z": 6001,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Chacraraju"
+  }
+ ],
+ "bemerkung_orte": "Lage der Seen und des Westgipfels nach OpenStreetMap, der Rest geschätzt. Das Höhenraster zeigt die Gipfel deutlich zu niedrig.",
+ "bemerkung_fehlend": "Nicht aufgenommen: ein Versuch am Hängegletscher der Nordwand (Rettungsbericht 1981) ohne Namen und Verlauf.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_CHACRARAJU_WEST_PEAK_NORTHEAST_FACE_FIRST_ASCENT_ROUTE",
+   "name": "Nordostwand und Nordostgrat (Terray, Westgipfel)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "erstbegeher": [
+    "Lionel Terray",
+    "Maurice Davaille",
+    "Claude Gaudin",
+    "Pierre Souriac",
+    "Robert Sennelier"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Huaripampa",
+     "lat": -8.974,
+     "lon": -77.593,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf dem Nordostgletscher",
+     "lat": -8.9878,
+     "lon": -77.6035,
+     "z": 5105,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 in der Nordostwand",
+     "lat": -8.9925,
+     "lon": -77.6095,
+     "z": 5486,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Ost und West",
+     "lat": -8.9951,
+     "lon": -77.6126,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felswand unter dem Gipfel",
+     "lat": -8.9948,
+     "lon": -77.6145,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chacraraju Oeste",
+     "lat": -8.99462,
+     "lon": -77.61561,
+     "z": 6112,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus der Quebrada Huaripampa",
+     "von_z": 4500,
+     "bis_z": 5105,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-chacraraju-and-taulliraju-cordillera-blanca/"
+    },
+    {
+     "name": "Nordostgletscher",
+     "von_z": 5105,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-chacraraju-and-taulliraju-cordillera-blanca/"
+    },
+    {
+     "name": "Untere Nordostwand",
+     "von_z": 5300,
+     "bis_z": 5486,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-chacraraju-and-taulliraju-cordillera-blanca/"
+    },
+    {
+     "name": "Fels und Eis zum Sattel",
+     "von_z": 5486,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-chacraraju-and-taulliraju-cordillera-blanca/"
+    },
+    {
+     "name": "Überwächteter Grat",
+     "von_z": 5900,
+     "bis_z": 6050,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-chacraraju-and-taulliraju-cordillera-blanca/"
+    },
+    {
+     "name": "Felswand unter dem Gipfel",
+     "von_z": 6050,
+     "bis_z": 6112,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-chacraraju-and-taulliraju-cordillera-blanca/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-chacraraju-and-taulliraju-cordillera-blanca/",
+    "https://explorersweb.com/a-bold-new-route-on-perus-most-difficult-peak/",
+    "https://en.wikipedia.org/wiki/Chacraraju"
+   ],
+   "offen": "31. Juli 1956, Lager auf 16.750 und 18.000 Fuß, 200 m Fixseil. Ob auch Raymond Jenny am Gipfel war, ist offen. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-chacraraju-and-taulliraju-cordillera-blanca/ Terray Northeast Face",
+    "Seite geöffnet https://explorersweb.com/a-bold-new-route-on-perus-most-difficult-peak/ Northeast face 1956",
+    "Chacraraju Este east face new route first ascent 1962 Terray northeast ridge description"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CHACRARAJU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg auf den Westgipfel (Nordostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "erstbegeher": [
+    "Lionel Terray",
+    "Maurice Davaille",
+    "Claude Gaudin",
+    "Pierre Souriac",
+    "Robert Sennelier"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "ED",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Huaripampa",
+     "lat": -8.974,
+     "lon": -77.593,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf dem Nordostgletscher",
+     "lat": -8.9878,
+     "lon": -77.6035,
+     "z": 5105,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 in der Nordostwand",
+     "lat": -8.9925,
+     "lon": -77.6095,
+     "z": 5486,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Ost und West",
+     "lat": -8.9951,
+     "lon": -77.6126,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felswand unter dem Gipfel",
+     "lat": -8.9948,
+     "lon": -77.6145,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chacraraju Oeste",
+     "lat": -8.99462,
+     "lon": -77.61561,
+     "z": 6112,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus der Quebrada Huaripampa",
+     "von_z": 4500,
+     "bis_z": 5105,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chacraraju"
+    },
+    {
+     "name": "Nordostgletscher",
+     "von_z": 5105,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chacraraju"
+    },
+    {
+     "name": "Untere Nordostwand",
+     "von_z": 5300,
+     "bis_z": 5486,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chacraraju"
+    },
+    {
+     "name": "Fels und Eis zum Sattel",
+     "von_z": 5486,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chacraraju"
+    },
+    {
+     "name": "Überwächteter Grat",
+     "von_z": 5900,
+     "bis_z": 6050,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chacraraju"
+    },
+    {
+     "name": "Felswand unter dem Gipfel",
+     "von_z": 6050,
+     "bis_z": 6112,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chacraraju"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Chacraraju",
+    "https://explorersweb.com/a-bold-new-route-on-perus-most-difficult-peak/"
+   ],
+   "offen": "Gleich wie der Weg von 1956. Laut Wikipedia der Normalweg, die leichtesten Wege gelten als ED.",
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Chacraraju normal route",
+    "Seite geöffnet https://explorersweb.com/a-bold-new-route-on-perus-most-difficult-peak/ easiest routes"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_CHACRARAJU_WEST_PEAK_NORTHEAST_FACE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_CHACRARAJU_ABSTIEG",
+   "name": "Abstieg über die Nordostwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "mit Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Huaripampa",
+     "lat": -8.974,
+     "lon": -77.593,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf dem Nordostgletscher",
+     "lat": -8.9878,
+     "lon": -77.6035,
+     "z": 5105,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Ost und West",
+     "lat": -8.9951,
+     "lon": -77.6126,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chacraraju Oeste",
+     "lat": -8.99462,
+     "lon": -77.61561,
+     "z": 6112,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zurück durch die Quebrada",
+     "von_z": 4500,
+     "bis_z": 5105,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-chacraraju-and-taulliraju-cordillera-blanca/"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 5105,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-chacraraju-and-taulliraju-cordillera-blanca/"
+    },
+    {
+     "name": "Abseilen durch die Wand",
+     "von_z": 5300,
+     "bis_z": 5900,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-chacraraju-and-taulliraju-cordillera-blanca/",
+     "abseilen": true,
+     "hoehe_m": 600
+    },
+    {
+     "name": "Abseilen vom Gipfelgrat",
+     "von_z": 5900,
+     "bis_z": 6112,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-chacraraju-and-taulliraju-cordillera-blanca/",
+     "abseilen": true,
+     "hoehe_m": 210
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-chacraraju-and-taulliraju-cordillera-blanca/"
+   ],
+   "offen": "Ablauf des Abstiegs nicht beschrieben, Abseilstrecke geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-chacraraju-and-taulliraju-cordillera-blanca/ descent"
+   ]
+  },
+  {
+   "id": "ROUTE_CHACRARAJU_EAST_PEAK_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Ostgipfel, Nordostgrat und Ostwand (Terray)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": [
+    "Lionel Terray",
+    "René Dubost",
+    "Paul Gendre",
+    "Guido Magnone",
+    "Jacques Soubis"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "ED",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Laguna Tintacocha",
+     "lat": -8.97997,
+     "lon": -77.5805,
+     "z": 4144,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter der Ostwand",
+     "lat": -8.9915,
+     "lon": -77.599,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat",
+     "lat": -8.9933,
+     "lon": -77.606,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil der Ostwand",
+     "lat": -8.9945,
+     "lon": -77.6086,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chacraraju Este",
+     "lat": -8.9954,
+     "lon": -77.61,
+     "z": 6001,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus der Quebrada zum Gletscher",
+     "von_z": 4144,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-bold-new-route-on-perus-most-difficult-peak/"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 5000,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-bold-new-route-on-perus-most-difficult-peak/"
+    },
+    {
+     "name": "Nordostgrat",
+     "von_z": 5500,
+     "bis_z": 5800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-bold-new-route-on-perus-most-difficult-peak/"
+    },
+    {
+     "name": "Obere Ostwand",
+     "von_z": 5800,
+     "bis_z": 6001,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-bold-new-route-on-perus-most-difficult-peak/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/a-bold-new-route-on-perus-most-difficult-peak/",
+    "https://en.wikipedia.org/wiki/Chacraraju"
+   ],
+   "offen": "5. August 1962. Alpinist nennt für den Grat fälschlich oder abweichend 1956. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://explorersweb.com/a-bold-new-route-on-perus-most-difficult-peak/ northeast ridge 1962",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Chacraraju Este northeast ridge",
+    "Chacraraju Este east face new route first ascent 1962 Terray northeast ridge description"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_CHACRARAJU_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Nordostgrat (doppelter Eintrag zum Ostgipfel)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1962,
+   "erstbegeher": [
+    "Lionel Terray",
+    "René Dubost",
+    "Paul Gendre",
+    "Guido Magnone",
+    "Jacques Soubis"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "ED",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter der Ostwand",
+     "lat": -8.9915,
+     "lon": -77.599,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat",
+     "lat": -8.9933,
+     "lon": -77.606,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil der Ostwand",
+     "lat": -8.9945,
+     "lon": -77.6086,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chacraraju Este",
+     "lat": -8.9954,
+     "lon": -77.61,
+     "z": 6001,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5000,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chacraraju"
+    },
+    {
+     "name": "Nordostgrat",
+     "von_z": 5500,
+     "bis_z": 5800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chacraraju"
+    },
+    {
+     "name": "Obere Ostwand",
+     "von_z": 5800,
+     "bis_z": 6001,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chacraraju"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Chacraraju",
+    "https://alpinist.com/?p=49160"
+   ],
+   "offen": "Meint nach den Quellen dieselbe Route wie der Nordostgrat am Ostgipfel. Das Jahr 1976 in der alten Liste ist nicht belegt.",
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Chacraraju Northeast Ridge",
+    "Seite geöffnet https://alpinist.com/?p=49160 Northeast Ridge",
+    "Chacraraju Este east face new route first ascent 1962 Terray northeast ridge description"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_CHACRARAJU_EAST_PEAK_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_CHACRARAJU_EAST_FACE",
+   "name": "Ostwand, The Shriek of Black Stone",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1999,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10, A2",
+   "grad_uiaa": "",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Tintacocha",
+     "lat": -8.97997,
+     "lon": -77.5805,
+     "z": 4144,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter der Ostwand",
+     "lat": -8.9915,
+     "lon": -77.599,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe am Wandfuß",
+     "lat": -8.995,
+     "lon": -77.6052,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelwand",
+     "lat": -8.9954,
+     "lon": -77.6075,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chacraraju Este",
+     "lat": -8.9954,
+     "lon": -77.61,
+     "z": 6001,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus der Quebrada zum Gletscher",
+     "von_z": 4144,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=49160"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5000,
+     "bis_z": 5450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=49160"
+    },
+    {
+     "name": "Rampe von Nord nach Süd",
+     "von_z": 5450,
+     "bis_z": 5750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=49160"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 5750,
+     "bis_z": 6001,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 7,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=49160"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=49160",
+    "https://www.up-climbing.com/en/boulder/news-boulder/alik-berg-quentin-lindfield-robert-chacraraju-este-peru/"
+   ],
+   "offen": "Slowenisches Team, sechs Tage, Namen nicht genannt. Zuordnung der alten Ostwand zu dieser Route angenommen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/?p=49160 Shriek of Black Stone",
+    "Chacraraju Este east face new route first ascent 1962 Terray northeast ridge description",
+    "Chacraraju Este east face Slovenian route 1999 Shriek of Black Stone OR southeast ridge"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CHACRARAJU_SLOWENEN_2000",
+   "name": "Ostwand, zweite slowenische Linie",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2000,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 7+, WI6, A2",
+   "grad_uiaa": "",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Tintacocha",
+     "lat": -8.97997,
+     "lon": -77.5805,
+     "z": 4144,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter der Ostwand",
+     "lat": -8.9915,
+     "lon": -77.599,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe am Wandfuß",
+     "lat": -8.9957,
+     "lon": -77.6052,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte links",
+     "lat": -8.9961,
+     "lon": -77.6072,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chacraraju Este",
+     "lat": -8.9954,
+     "lon": -77.61,
+     "z": 6001,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus der Quebrada zum Gletscher",
+     "von_z": 4144,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5000,
+     "bis_z": 5450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf"
+    },
+    {
+     "name": "Rampe und Eis",
+     "von_z": 5450,
+     "bis_z": 5750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf"
+    },
+    {
+     "name": "Senkrechter Aufschwung",
+     "von_z": 5750,
+     "bis_z": 6001,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 7,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf",
+    "https://alpinist.com/?p=49160"
+   ],
+   "offen": "Zwei Slowenen, kurz danach in Nepal gestorben. Ob es dieselbe Begehung wie 1999 ist, ist offen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf Slovenian East Face",
+    "Chacraraju Este east face Slovenian route 1999 Shriek of Black Stone OR southeast ridge"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CHACRARAJU_DEVILS_REACH",
+   "name": "Ostwand, The Devil's Reach Around",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [
+    "Alik Berg",
+    "Quentin Lindfield Roberts"
+   ],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "M6, 5.10, 90 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Tintacocha",
+     "lat": -8.97997,
+     "lon": -77.5805,
+     "z": 4144,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter der Ostwand",
+     "lat": -8.9915,
+     "lon": -77.599,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg wie Nordostgrat",
+     "lat": -8.9937,
+     "lon": -77.6056,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Gipfelwand",
+     "lat": -8.995,
+     "lon": -77.6086,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chacraraju Este",
+     "lat": -8.9954,
+     "lon": -77.61,
+     "z": 6001,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus der Quebrada zum Gletscher",
+     "von_z": 4144,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=49160"
+    },
+    {
+     "name": "Gletscher zum Einstieg",
+     "von_z": 5000,
+     "bis_z": 5450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=49160"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 5450,
+     "bis_z": 5800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=49160"
+    },
+    {
+     "name": "Mitte der Gipfelwand",
+     "von_z": 5800,
+     "bis_z": 6001,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=49160"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=49160"
+   ],
+   "offen": "Mitte Juli, zwei Tage. Jahr in den gelesenen Texten nicht sicher (eine Zusammenfassung nennt 2017). Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/?p=49160 Devils Reach Around",
+    "Chacraraju Este east face Slovenian route 1999 Shriek of Black Stone OR southeast ridge"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CHACRARAJU_COROMINAS_BARO",
+   "name": "Ostgipfel, Nordostwand und Nordostgrat (Corominas und Baró)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "Jordi Corominas",
+    "Oriol Baró"
+   ],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna Tintacocha",
+     "lat": -8.97997,
+     "lon": -77.5805,
+     "z": 4144,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter der Ostwand",
+     "lat": -8.9915,
+     "lon": -77.599,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostwand",
+     "lat": -8.9928,
+     "lon": -77.6075,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter dem Gipfel",
+     "lat": -8.9944,
+     "lon": -77.6092,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chacraraju Este",
+     "lat": -8.9954,
+     "lon": -77.61,
+     "z": 6001,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus der Quebrada Ranincuray",
+     "von_z": 4144,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2013_files/AJ 2013 302-308 Peru Notes.pdf"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 5000,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2013_files/AJ 2013 302-308 Peru Notes.pdf"
+    },
+    {
+     "name": "Nordostwand",
+     "von_z": 5400,
+     "bis_z": 5850,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2013_files/AJ 2013 302-308 Peru Notes.pdf"
+    },
+    {
+     "name": "Nordostgrat",
+     "von_z": 5850,
+     "bis_z": 6001,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_2013_files/AJ 2013 302-308 Peru Notes.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_2013_files/AJ 2013 302-308 Peru Notes.pdf"
+   ],
+   "offen": "Im Juni, Jahr 2011 oder 2012, Name nicht vollständig gelesen. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Chacraraju Oeste west face OR southwest first ascent route cara oeste"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_CHACRARAJU_SOUTH_FACE",
+   "name": "Südwand direkt (Bouchard und Meunier)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1977,
+   "erstbegeher": [
+    "John Bouchard",
+    "Marie-Odile Meunier"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna 69",
+     "lat": -9.01172,
+     "lon": -77.61032,
+     "z": 4604,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -9.004,
+     "lon": -77.6125,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft",
+     "lat": -8.9985,
+     "lon": -77.6157,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsbänder mit Eis",
+     "lat": -8.997,
+     "lon": -77.6157,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chacraraju Oeste",
+     "lat": -8.99462,
+     "lon": -77.61561,
+     "z": 6112,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Laguna 69 auf den Gletscher",
+     "von_z": 4604,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/cordillera-blanca-1977/"
+    },
+    {
+     "name": "Gletscher unter der Südwand",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/cordillera-blanca-1977/"
+    },
+    {
+     "name": "Steiles Eis",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/cordillera-blanca-1977/"
+    },
+    {
+     "name": "Fels und Eisbänder",
+     "von_z": 5700,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/cordillera-blanca-1977/"
+    },
+    {
+     "name": "Gipfelwächte",
+     "von_z": 6000,
+     "bis_z": 6112,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/cordillera-blanca-1977/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/cordillera-blanca-1977/",
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-routes-on-the-south-face-of-chacraraju/",
+    "https://aac-publications.s3.amazonaws.com/documents/aaj/1983/PDF/AAJ_1983_25_57_194a.pdf"
+   ],
+   "offen": "8. bis 10. Juli 1977, zwei Biwaks in der Wand, Abstieg mit 17 Abseilstellen. Kein Grad genannt. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/cordillera-blanca-1977/ South Face Direct",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-routes-on-the-south-face-of-chacraraju/ Bouchard Meunier",
+    "Chacraraju south face route Bouchard Meunier 1977 OR French direct first ascent grade description"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CHACRARAJU_ASTIER_1979",
+   "name": "Südwand, Rinne rechts von Bouchard (Astier)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": [
+    "Yves Astier"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Laguna 69",
+     "lat": -9.01172,
+     "lon": -77.61032,
+     "z": 4604,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -9.004,
+     "lon": -77.6125,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft",
+     "lat": -8.9985,
+     "lon": -77.6148,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne",
+     "lat": -8.997,
+     "lon": -77.615,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chacraraju Oeste",
+     "lat": -8.99462,
+     "lon": -77.61561,
+     "z": 6112,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Laguna 69 auf den Gletscher",
+     "von_z": 4604,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198217804/South-America-Peru-Chacraraju-South-Face-Solo-1976"
+    },
+    {
+     "name": "Gletscher unter der Südwand",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198217804/South-America-Peru-Chacraraju-South-Face-Solo-1976"
+    },
+    {
+     "name": "Rinne",
+     "von_z": 5300,
+     "bis_z": 5900,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198217804/South-America-Peru-Chacraraju-South-Face-Solo-1976"
+    },
+    {
+     "name": "Ausstieg zum Grat",
+     "von_z": 5900,
+     "bis_z": 6112,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198217804/South-America-Peru-Chacraraju-South-Face-Solo-1976"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198217804/South-America-Peru-Chacraraju-South-Face-Solo-1976",
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-routes-on-the-south-face-of-chacraraju/"
+   ],
+   "offen": "Allein am 24. Mai 1979. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198217804/South-America-Peru-Chacraraju-South-Face-Solo-1976 Astier solo",
+    "Chacraraju south face French Direct 1983 OR Yugoslav route 1982 OR Richey route grade"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CHACRARAJU_JUGOSLAWEN_1982",
+   "name": "Südwand, jugoslawische Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": [
+    "Knez",
+    "Frešer"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna 69",
+     "lat": -9.01172,
+     "lon": -77.61032,
+     "z": 4604,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -9.004,
+     "lon": -77.6125,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft",
+     "lat": -8.9985,
+     "lon": -77.6141,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechter Wandteil",
+     "lat": -8.997,
+     "lon": -77.6139,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Östlicher Vorgipfel",
+     "lat": -8.9943,
+     "lon": -77.6145,
+     "z": 6070,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Laguna 69 auf den Gletscher",
+     "von_z": 4604,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-routes-on-the-south-face-of-chacraraju/"
+    },
+    {
+     "name": "Gletscher unter der Südwand",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-routes-on-the-south-face-of-chacraraju/"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-routes-on-the-south-face-of-chacraraju/"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 5700,
+     "bis_z": 6070,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-routes-on-the-south-face-of-chacraraju/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-routes-on-the-south-face-of-chacraraju/"
+   ],
+   "offen": "Endete auf dem östlichen Vorgipfel. Vornamen nicht genannt. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-routes-on-the-south-face-of-chacraraju/ Knez Freser",
+    "Chacraraju south face French Direct 1983 OR Yugoslav route 1982 OR Richey route grade"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CHACRARAJU_FRENCH_DIRECT",
+   "name": "Südwand, französische Direktroute",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna 69",
+     "lat": -9.01172,
+     "lon": -77.61032,
+     "z": 4604,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -9.004,
+     "lon": -77.6125,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft",
+     "lat": -8.9985,
+     "lon": -77.6168,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linker Wandteil",
+     "lat": -8.997,
+     "lon": -77.6166,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chacraraju Oeste",
+     "lat": -8.99462,
+     "lon": -77.61561,
+     "z": 6112,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Laguna 69 auf den Gletscher",
+     "von_z": 4604,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56043"
+    },
+    {
+     "name": "Gletscher unter der Südwand",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56043"
+    },
+    {
+     "name": "Untere Eiswand",
+     "von_z": 5300,
+     "bis_z": 5650,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56043"
+    },
+    {
+     "name": "Obere Eiswand",
+     "von_z": 5650,
+     "bis_z": 6000,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56043"
+    },
+    {
+     "name": "Gipfeleis",
+     "von_z": 6000,
+     "bis_z": 6112,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56043"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=56043"
+   ],
+   "offen": "Nur mit Jahr erwähnt, Erstbegeher und Verlauf nicht gelesen. Lage links von Bouchard und Werte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/?p=56043 French Direct",
+    "Chacraraju south face route Bouchard Meunier 1977 OR French direct first ascent grade description",
+    "Chacraraju south face French Direct 1983 OR Yugoslav route 1982 OR Richey route grade"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CHACRARAJU_CHILENEN_2007",
+   "name": "Südwand, chilenische Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2007,
+   "erstbegeher": [
+    "Felipe González Donoso",
+    "Juan Henríquez",
+    "Armando Maraga"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+, 95 Grad, 850 m",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna 69",
+     "lat": -9.01172,
+     "lon": -77.61032,
+     "z": 4604,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -9.004,
+     "lon": -77.6125,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft",
+     "lat": -8.9985,
+     "lon": -77.6163,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischen Bouchard und Direktroute",
+     "lat": -8.997,
+     "lon": -77.6162,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelgrat",
+     "lat": -8.9949,
+     "lon": -77.6163,
+     "z": 6000,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Laguna 69 auf den Gletscher",
+     "von_z": 4604,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56043"
+    },
+    {
+     "name": "Gletscher unter der Südwand",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56043"
+    },
+    {
+     "name": "Eiswand",
+     "von_z": 5300,
+     "bis_z": 5750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56043"
+    },
+    {
+     "name": "Steilste Stellen",
+     "von_z": 5750,
+     "bis_z": 6000,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 7,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56043"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=56043"
+   ],
+   "offen": "Juli 2007, 23 Seillängen bis zum Gipfelgrat, Eispilze versperrten den Gipfel. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/?p=56043 Chilean Route",
+    "Chacraraju south face route Bouchard Meunier 1977 OR French direct first ascent grade description"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CHACRARAJU_VARCO_MOFFAT",
+   "name": "Südwand, Varco und Moffat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [
+    "John Varco",
+    "Steve Moffat"
+   ],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI5, 5.9, 600 m",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna 69",
+     "lat": -9.01172,
+     "lon": -77.61032,
+     "z": 4604,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -9.004,
+     "lon": -77.6125,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft",
+     "lat": -8.9985,
+     "lon": -77.6136,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechts der jugoslawischen Route",
+     "lat": -8.997,
+     "lon": -77.6134,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen den Westgipfeln",
+     "lat": -8.9942,
+     "lon": -77.6141,
+     "z": 6040,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Laguna 69 auf den Gletscher",
+     "von_z": 4604,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200230002/South-America-Peru-Cordillera-Blanca-Chacaraju-Oeste-South-Face"
+    },
+    {
+     "name": "Gletscher unter der Südwand",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200230002/South-America-Peru-Cordillera-Blanca-Chacaraju-Oeste-South-Face"
+    },
+    {
+     "name": "Gemischte Wand",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200230002/South-America-Peru-Cordillera-Blanca-Chacaraju-Oeste-South-Face"
+    },
+    {
+     "name": "Eis zum Grat",
+     "von_z": 5700,
+     "bis_z": 6040,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200230002/South-America-Peru-Cordillera-Blanca-Chacaraju-Oeste-South-Face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200230002/South-America-Peru-Cordillera-Blanca-Chacaraju-Oeste-South-Face"
+   ],
+   "offen": "Erste Augustwoche, Jahr nicht gelesen (Bericht wohl zu 2001). Kein Gipfel. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200230002/South-America-Peru-Cordillera-Blanca-Chacaraju-Oeste-South-Face Varco Moffat",
+    "Chacraraju south face French Direct 1983 OR Yugoslav route 1982 OR Richey route grade"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CHACRARAJU_SHUMAQ_WARMI",
+   "name": "Südwand, Shumaq Warmi",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [
+    "Raymond Eckland",
+    "Jon Zerain",
+    "Josue Sanchez"
+   ],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED, VI, WI4+, M5, 90 Grad, 850 m",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna 69",
+     "lat": -9.01172,
+     "lon": -77.61032,
+     "z": 4604,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -9.004,
+     "lon": -77.6125,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhle am Wandfuß",
+     "lat": -8.9985,
+     "lon": -77.6153,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisschlüsselstelle",
+     "lat": -8.9972,
+     "lon": -77.615,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter unter dem Gipfel",
+     "lat": -8.995,
+     "lon": -77.615,
+     "z": 6060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chacraraju Oeste",
+     "lat": -8.99462,
+     "lon": -77.61561,
+     "z": 6112,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Laguna 69 auf den Gletscher",
+     "von_z": 4604,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-bold-new-route-on-perus-most-difficult-peak/"
+    },
+    {
+     "name": "Gletscher unter der Südwand",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-bold-new-route-on-perus-most-difficult-peak/"
+    },
+    {
+     "name": "Untere Seillängen",
+     "von_z": 5300,
+     "bis_z": 5600,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-bold-new-route-on-perus-most-difficult-peak/"
+    },
+    {
+     "name": "Eissäule von 70 m",
+     "von_z": 5600,
+     "bis_z": 5750,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-bold-new-route-on-perus-most-difficult-peak/"
+    },
+    {
+     "name": "Gemischte Seillängen",
+     "von_z": 5750,
+     "bis_z": 6060,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-bold-new-route-on-perus-most-difficult-peak/"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 6060,
+     "bis_z": 6112,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-bold-new-route-on-perus-most-difficult-peak/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/a-bold-new-route-on-perus-most-difficult-peak/"
+   ],
+   "offen": "Beginn am 11. September, sechs Tage, 13 Abseilstellen im Abstieg. Jahr nicht sicher gelesen (eine Zusammenfassung nennt 2026). Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://explorersweb.com/a-bold-new-route-on-perus-most-difficult-peak/ Shumaq Warmi",
+    "Chacraraju Oeste west face OR southwest first ascent route cara oeste"
+   ]
+  },
+  {
+   "id": "MM_NEU_CHACRARAJU_SENOR_DE_LAS_TORRES",
+   "name": "Nordwand, El Señor de las Torres",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2004,
+   "erstbegeher": [
+    "Pavle Kozjek",
+    "Marjan Kovač",
+    "Aritza Monasterio"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+, 6a, A1, AI6, 90 Grad, 800 m",
+   "grad_uiaa": "",
+   "wert_fels": 7,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager Paria",
+     "lat": -8.974,
+     "lon": -77.618,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Nordwand",
+     "lat": -8.986,
+     "lon": -77.617,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß links vom Pfeiler",
+     "lat": -8.992,
+     "lon": -77.616,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisfeld rechts",
+     "lat": -8.9933,
+     "lon": -77.6156,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gemischter Grat",
+     "lat": -8.9942,
+     "lon": -77.615,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelgipfel",
+     "lat": -8.9944,
+     "lon": -77.615,
+     "z": 6070,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus dem Paria Tal",
+     "von_z": 4600,
+     "bis_z": 5150,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57795"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5150,
+     "bis_z": 5350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57795"
+    },
+    {
+     "name": "Vier Felsseillängen",
+     "von_z": 5350,
+     "bis_z": 5550,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/climbing-notes/chacraraju-oeste-north-face/"
+    },
+    {
+     "name": "Eisfeld",
+     "von_z": 5550,
+     "bis_z": 5750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57795"
+    },
+    {
+     "name": "Rinne mit 10 m senkrechtem Eis",
+     "von_z": 5750,
+     "bis_z": 5900,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57795"
+    },
+    {
+     "name": "Gemischter Grat zum Weg von 1956",
+     "von_z": 5900,
+     "bis_z": 6070,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57795"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=57795",
+    "https://publications.americanalpineclub.org/articles/12200526000",
+    "https://alpinist.com/climbing-notes/chacraraju-oeste-north-face/"
+   ],
+   "offen": "8. und 9. Juli 2004, 14 Stunden, bis zum Mittelgipfel. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/?p=57795 El Senor de las Torres",
+    "Seite geöffnet https://alpinist.com/climbing-notes/chacraraju-oeste-north-face/ Lord of the Towers",
+    "Chacraraju Oeste west face new route first ascent AAJ grade"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CHACRARAJU_TSCHECHEN_NORDWAND",
+   "name": "Nordwand direkt zum Nordgrat (Husička und Hapala)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [
+    "Břetislav Husička",
+    "Petr Hapala"
+   ],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Paria",
+     "lat": -8.974,
+     "lon": -77.618,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Nordwand",
+     "lat": -8.986,
+     "lon": -77.617,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Mitte",
+     "lat": -8.992,
+     "lon": -77.6168,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": -8.9933,
+     "lon": -77.617,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat",
+     "lat": -8.9937,
+     "lon": -77.6163,
+     "z": 5950,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus dem Paria Tal",
+     "von_z": 4600,
+     "bis_z": 5150,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198719103/South-America-Peru-Cordillera-Blanca-Cayesh-and-Chacraraju-Ascents-and-Tragedy"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5150,
+     "bis_z": 5350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198719103/South-America-Peru-Cordillera-Blanca-Cayesh-and-Chacraraju-Ascents-and-Tragedy"
+    },
+    {
+     "name": "Untere Nordwand",
+     "von_z": 5350,
+     "bis_z": 5650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198719103/South-America-Peru-Cordillera-Blanca-Cayesh-and-Chacraraju-Ascents-and-Tragedy"
+    },
+    {
+     "name": "Obere Nordwand",
+     "von_z": 5650,
+     "bis_z": 5950,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198719103/South-America-Peru-Cordillera-Blanca-Cayesh-and-Chacraraju-Ascents-and-Tragedy"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198719103/South-America-Peru-Cordillera-Blanca-Cayesh-and-Chacraraju-Ascents-and-Tragedy"
+   ],
+   "offen": "Nach 1984, Jahr nicht gelesen. Abstieg über die Route von 1984 in der Südwand, dabei starb Husička in einer Lawine. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198719103/South-America-Peru-Cordillera-Blanca-Cayesh-and-Chacraraju-Ascents-and-Tragedy north face direct",
+    "Chacraraju north face 1986 Husicka Hapala route"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_CHACRARAJU_WEST_FACE",
+   "name": "Westwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Westgletscher",
+     "lat": -8.9975,
+     "lon": -77.63,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand",
+     "lat": -8.9957,
+     "lon": -77.619,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": -8.9952,
+     "lon": -77.617,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Chacraraju Oeste",
+     "lat": -8.99462,
+     "lon": -77.61561,
+     "z": 6112,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Westlicher Gletscher",
+     "von_z": 4900,
+     "bis_z": 5450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chacraraju"
+    },
+    {
+     "name": "Westwand",
+     "von_z": 5450,
+     "bis_z": 5850,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chacraraju"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 5850,
+     "bis_z": 6112,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chacraraju"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Chacraraju"
+   ],
+   "offen": "Keine Begehung gefunden, Jahr 1970 aus der alten Liste nicht belegt. Nur die Wandseite ist vorgegeben, Werte und Linie ganz geschätzt.",
+   "gesucht": [
+    "Chacraraju Oeste west face new route first ascent AAJ grade",
+    "Chacraraju Oeste west face OR southwest first ascent route cara oeste",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Chacraraju west face"
+   ]
+  },
+  {
+   "id": "MM_NEU_CHACRARAJU_ESTE_JAEGER_1978",
+   "name": "Ostgipfel Südwand (Jaeger)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1978,
+   "erstbegeher": [
+    "Nicolas Jaeger"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED1",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna 69",
+     "lat": -9.01172,
+     "lon": -77.61032,
+     "z": 4604,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -9.004,
+     "lon": -77.6125,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft Ost",
+     "lat": -8.999,
+     "lon": -77.6102,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneekessel",
+     "lat": -8.9968,
+     "lon": -77.61,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chacraraju Este",
+     "lat": -8.9954,
+     "lon": -77.61,
+     "z": 6001,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Laguna 69 auf den Gletscher",
+     "von_z": 4604,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/news/item/11154/direct_finish_to_jaeger_line_on_chacraraju_east"
+    },
+    {
+     "name": "Gletscher unter der Südwand",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/news/item/11154/direct_finish_to_jaeger_line_on_chacraraju_east"
+    },
+    {
+     "name": "Anhaltend steile Wand",
+     "von_z": 5300,
+     "bis_z": 5850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/news/item/11154/direct_finish_to_jaeger_line_on_chacraraju_east"
+    },
+    {
+     "name": "Querung über Platten unter der Wächte",
+     "von_z": 5850,
+     "bis_z": 6001,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/news/item/11154/direct_finish_to_jaeger_line_on_chacraraju_east"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/news/item/11154/direct_finish_to_jaeger_line_on_chacraraju_east",
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-routes-on-the-south-face-of-chacraraju/"
+   ],
+   "offen": "Alleingang 1978. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ukclimbing.com/news/item/11154/direct_finish_to_jaeger_line_on_chacraraju_east Jaeger route",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-routes-on-the-south-face-of-chacraraju/ Jaeger",
+    "Chacraraju south face French Direct 1983 OR Yugoslav route 1982 OR Richey route grade"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CHACRARAJU_ESTE_RICHEY_BREWER_1978",
+   "name": "Ostgipfel Südwand (Richey und Brewer)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1978,
+   "erstbegeher": [
+    "Mark Richey",
+    "Brewer"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna 69",
+     "lat": -9.01172,
+     "lon": -77.61032,
+     "z": 4604,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -9.004,
+     "lon": -77.6125,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft Ost",
+     "lat": -8.999,
+     "lon": -77.611,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Eisrinnen",
+     "lat": -8.9975,
+     "lon": -77.6108,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chacraraju Este",
+     "lat": -8.9954,
+     "lon": -77.61,
+     "z": 6001,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Laguna 69 auf den Gletscher",
+     "von_z": 4604,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1983/PDF/AAJ_1983_25_57_194a.pdf"
+    },
+    {
+     "name": "Gletscher unter der Südwand",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1983/PDF/AAJ_1983_25_57_194a.pdf"
+    },
+    {
+     "name": "Eis bis 80 Grad",
+     "von_z": 5300,
+     "bis_z": 5850,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1983/PDF/AAJ_1983_25_57_194a.pdf"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 5850,
+     "bis_z": 6001,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1983/PDF/AAJ_1983_25_57_194a.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-routes-on-the-south-face-of-chacraraju/",
+    "https://aac-publications.s3.amazonaws.com/documents/aaj/1983/PDF/AAJ_1983_25_57_194a.pdf"
+   ],
+   "offen": "Über den Gipfelgrat bis oben. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://aac-publications.s3.amazonaws.com/documents/aaj/1983/PDF/AAJ_1983_25_57_194a.pdf Richey Brewer",
+    "Chacraraju south face French Direct 1983 OR Yugoslav route 1982 OR Richey route grade"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CHACRARAJU_ESTE_JAPANER_1976",
+   "name": "Ostgipfel, Südwandrinne und Südostgrat (Japaner)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": [
+    "Kondo",
+    "Yoshino"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Laguna 69",
+     "lat": -9.01172,
+     "lon": -77.61032,
+     "z": 4604,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -9.004,
+     "lon": -77.6125,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft Ost",
+     "lat": -8.999,
+     "lon": -77.6078,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelwand am Südostgrat",
+     "lat": -8.9975,
+     "lon": -77.6082,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chacraraju Este",
+     "lat": -8.9954,
+     "lon": -77.61,
+     "z": 6001,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Laguna 69 auf den Gletscher",
+     "von_z": 4604,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf"
+    },
+    {
+     "name": "Gletscher unter der Südwand",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf"
+    },
+    {
+     "name": "Eisrinne zum Südostgrat",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf"
+    },
+    {
+     "name": "Gipfelwand mit Fixseilen",
+     "von_z": 5700,
+     "bis_z": 6001,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-routes-on-the-south-face-of-chacraraju/",
+    "https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf",
+    "https://alpinist.com/?p=49160"
+   ],
+   "offen": "Viele Tage mit Fixseilen. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf Japanese 1976",
+    "Chacraraju Este east face Slovenian route 1999 Shriek of Black Stone OR southeast ridge"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CHACRARAJU_ESTE_KOCHI_TANAKA_1972",
+   "name": "Ostgipfel Südwand, Versuch Kochi und Tanaka",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1972,
+   "erstbegeher": [
+    "Kochi",
+    "Tanaka"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna 69",
+     "lat": -9.01172,
+     "lon": -77.61032,
+     "z": 4604,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -9.004,
+     "lon": -77.6125,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft Ost",
+     "lat": -8.999,
+     "lon": -77.6092,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": -8.9975,
+     "lon": -77.6093,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wächte am Gipfelgrat",
+     "lat": -8.996,
+     "lon": -77.6095,
+     "z": 5960,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Laguna 69 auf den Gletscher",
+     "von_z": 4604,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-routes-on-the-south-face-of-chacraraju/"
+    },
+    {
+     "name": "Gletscher unter der Südwand",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-routes-on-the-south-face-of-chacraraju/"
+    },
+    {
+     "name": "Südwand",
+     "von_z": 5300,
+     "bis_z": 5960,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-routes-on-the-south-face-of-chacraraju/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-routes-on-the-south-face-of-chacraraju/"
+   ],
+   "offen": "Sturz beim Wächtenbruch kurz vor dem Gipfelgrat. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-routes-on-the-south-face-of-chacraraju/ Kochi Tanaka"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CHACRARAJU_ESTE_PERU_SPANIEN_1984",
+   "name": "Ostgipfel Südwand, peruanisch spanische Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "erstbegeher": [
+    "A. García",
+    "F. J. Escolá",
+    "W. Silverio"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna 69",
+     "lat": -9.01172,
+     "lon": -77.61032,
+     "z": 4604,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -9.004,
+     "lon": -77.6125,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft Ost",
+     "lat": -8.999,
+     "lon": -77.6097,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mixedlinie im oberen Teil",
+     "lat": -8.9975,
+     "lon": -77.6096,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chacraraju Este",
+     "lat": -8.9954,
+     "lon": -77.61,
+     "z": 6001,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Laguna 69 auf den Gletscher",
+     "von_z": 4604,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf"
+    },
+    {
+     "name": "Gletscher unter der Südwand",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf"
+    },
+    {
+     "name": "Untere Südwand",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf"
+    },
+    {
+     "name": "Obere Südwand",
+     "von_z": 5700,
+     "bis_z": 6001,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf"
+   ],
+   "offen": "August 1984. Verlauf nur als Nachbarlinie zum Jaeger Ausstieg genannt. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf Peruvian Spanish 1984"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CHACRARAJU_ESTE_EN_EL_ALTO",
+   "name": "Ostgipfel Südwand, En el Alto",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "Didier Jourdain",
+    "Aymeric Clouet"
+   ],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "M6, WI5+, 800 m",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna 69",
+     "lat": -9.01172,
+     "lon": -77.61032,
+     "z": 4604,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -9.004,
+     "lon": -77.6125,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft Ost",
+     "lat": -8.999,
+     "lon": -77.6116,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linker Teil der Südwand",
+     "lat": -8.9975,
+     "lon": -77.6112,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chacraraju Este",
+     "lat": -8.9954,
+     "lon": -77.61,
+     "z": 6001,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Laguna 69 auf den Gletscher",
+     "von_z": 4604,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57915"
+    },
+    {
+     "name": "Gletscher unter der Südwand",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57915"
+    },
+    {
+     "name": "Eiswand",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57915"
+    },
+    {
+     "name": "Gemischte Wand",
+     "von_z": 5700,
+     "bis_z": 6001,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57915"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=57915"
+   ],
+   "offen": "Jahr und Verlauf nicht genannt. Lage, Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/?p=57915 En el Alto"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CHACRARAJU_ESTE_JAEGER_DIREKTAUSSTIEG",
+   "name": "Ostgipfel, neuer Ausstieg zur Jaeger Route",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2004,
+   "erstbegeher": [
+    "Nick Bullock",
+    "Adam Kovach"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Scottish VI/7, ED1",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Laguna 69",
+     "lat": -9.01172,
+     "lon": -77.61032,
+     "z": 4604,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -9.004,
+     "lon": -77.6125,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft Ost",
+     "lat": -8.999,
+     "lon": -77.6103,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneekessel",
+     "lat": -8.9968,
+     "lon": -77.61,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Ausstiegs",
+     "lat": -8.996,
+     "lon": -77.6104,
+     "z": 5940,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Laguna 69 auf den Gletscher",
+     "von_z": 4604,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf"
+    },
+    {
+     "name": "Gletscher unter der Südwand",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf"
+    },
+    {
+     "name": "Jaeger Route bis zum Kessel",
+     "von_z": 5300,
+     "bis_z": 5850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf"
+    },
+    {
+     "name": "Drei neue Seillängen",
+     "von_z": 5850,
+     "bis_z": 5940,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/news/item/11154/direct_finish_to_jaeger_line_on_chacraraju_east"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf",
+    "https://www.ukclimbing.com/news/item/11154/direct_finish_to_jaeger_line_on_chacraraju_east"
+   ],
+   "offen": "26. Juni 2004, Gipfel nicht erreicht. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ukclimbing.com/news/item/11154/direct_finish_to_jaeger_line_on_chacraraju_east direct finish",
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf direct finish"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CHACRARAJU_ESTE_SUEDOSTGRAT_2004",
+   "name": "Ostgipfel Südostgrat, Versuch Bullock und Powell",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2004,
+   "erstbegeher": [
+    "Nick Bullock",
+    "Al Powell"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Scottish V, UIAA 6",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Laguna 69",
+     "lat": -9.01172,
+     "lon": -77.61032,
+     "z": 4604,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südlicher Gletscher Ost",
+     "lat": -9.0035,
+     "lon": -77.603,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneesattel",
+     "lat": -8.999,
+     "lon": -77.6045,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf dem Grat",
+     "lat": -8.9975,
+     "lon": -77.607,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Versuchs",
+     "lat": -8.9968,
+     "lon": -77.6082,
+     "z": 5750,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Gletscher",
+     "von_z": 4604,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf"
+    },
+    {
+     "name": "Gletscher zum Sattel",
+     "von_z": 5000,
+     "bis_z": 5350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 5350,
+     "bis_z": 5650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf"
+    },
+    {
+     "name": "Grat mit Wächten",
+     "von_z": 5650,
+     "bis_z": 5750,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf"
+   ],
+   "offen": "15. und 16. Juni 2004, vor der Gipfelwand umgekehrt. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-04-09.pdf Southeast Ridge"
+   ],
+   "jahr_genau": "belegt"
+  }
+ ]
+}
