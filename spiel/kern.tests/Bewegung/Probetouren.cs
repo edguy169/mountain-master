@@ -217,19 +217,19 @@ public static class Probetouren
         return "";
     }
 
-    /// <summary>Stelle für Stelle an The Nose: was die Karte hergibt und wie die Chancen stehen.</summary>
-    public static void Blick(TextWriter aus)
+    /// <summary>Stelle für Stelle: was die Karte hergibt, wie die Chancen stehen und was dort droht. Zum Nachsehen, warum eine Tour so ausgeht.</summary>
+    public static void Blick(Tour t, TextWriter aus)
     {
-        var t = Alle[0]; var welt = BewegungHilfe.Welt(t.Gegend, t.Jahr, 1); var r = BewegungHilfe.Regeln; var g = welt.Gelaende;
-        var rechnung = new Stellenrechnung(r, new Verhaeltnisse(welt, r, JahrTests.Daten["wetter"]));
-        var u = new Unterwegs(new Gefahrenlage(rechnung, BewegungHilfe.Gefahren), rechnung, JahrTests.Daten["entscheiden_am_berg"]);
-        var tag = new DateOnly(1975, 6, 29);
-        foreach (int koennen in new[] { 6, 8 })
-        foreach (var st in Weg.Auf(g, g.Route(t.Auf)!, r).Stellen)
+        var welt = BewegungHilfe.Welt(t.Gegend, t.Jahr, 1); var r = BewegungHilfe.Regeln; var g = welt.Gelaende;
+        var u = BewegungHilfe.Unterwegs(t.Gegend, t.Jahr); var rechnung = u.Rechnung; int koennen = (int)t.Stufe;
+        var weg = Weg.Auf(g, g.Route(t.Auf)!, r); var tag = new DateOnly(t.Jahr, 8, 1); while (!Wetter.GuterTag(u.Welt.Wetter.Tag(welt.Zone, g.Z[weg.Stellen[^1].FeldBis], tag))) tag = tag.AddDays(1);
+        var werte = new Vorlage(t.Wer, t.Stufe).Werte();
+        foreach (var st in weg.Stellen)
         {
-            var l = Enumerable.Range(1, 2).Select(i => { var m = BewegungHilfe.Mensch(koennen, welt.Jahr); m.LastKg = 11; return m; }).ToArray();
-            var frei = u.Frage(l, st, new Vorgehen { Nachziehen = true }, tag, 9); var mit = u.Frage(l, st, new Vorgehen { MitHaken = true, Nachziehen = true }, tag, 9);
-            aus.WriteLine($"{koennen} {st.Nr,2} Wert {st.Wert} {st.LaengeM,4:0} m Fels {string.Join("", st.Glieder.Select(x => g.Fels[x.Feld]))} Risse {string.Join("", st.Glieder.Select(x => rechnung.Risse(x.Feld)))} frei {frei.Klappt:0.00} {frei.Stunden:0.0} h, Haken {mit.Hindernis} {mit.Klappt:0.00} {mit.Stunden:0.0} h Summe {rechnung.MitHaken(l[0], st, tag, 9).Summe:0.0}");
+            var l = Enumerable.Range(1, 2).Select(i => { var m = BewegungHilfe.Mensch(koennen, welt.Jahr); m.Wer.Koennen = (byte[])werte.Clone(); m.LastKg = t.Wand ? 11 : 7.5; return m; }).ToArray();
+            string Zeile(Seilart a, bool haken) { var x = u.Frage(l, st, new Vorgehen { Seil = a, MitHaken = haken, Nachziehen = t.Wand }, tag, 9); return x.Hindernis != Hindernis.Keins ? "geht nicht" : $"{x.Klappt:0.00} in {x.Stunden:0.0} h, schlimm {x.JeKletterer.Max(q => q.Sturz) * 1000:0.00} je 1.000"; }
+            double stein = st.Glieder.Max(x => u.Gefahren.Echt(x.Feld, tag, 9).Stein), eis = st.Glieder.Max(x => u.Gefahren.Echt(x.Feld, tag, 9) is var q ? q.Serac + q.WechteGross + q.WechteMittel : 0), serac = st.Glieder.Max(x => u.Gefahren.Echt(x.Feld, tag, 9).Serac);
+            aus.WriteLine($"{st.Nr,2} Wert {st.Wert} {g.Z[st.FeldVon]:0} m, {st.LaengeM,4:0} m, Fels {string.Join("", st.Glieder.Select(x => g.Fels[x.Feld]))} Eis {string.Join("", st.Glieder.Select(x => g.Eis[x.Feld]))} Risse {string.Join("", st.Glieder.Select(x => rechnung.Risse(x.Feld)))}, " + (st.Klettern ? $"gleichzeitig {Zeile(Seilart.Gleichzeitig, false)}, gesichert {Zeile(Seilart.Gesichert, false)}{(t.Wand ? ", Haken " + Zeile(Seilart.Gesichert, true) : "")}" : "gehen") + $", Stein {stein * 100:0.000} % und Eis {eis * 100:0.000} % je Stunde, davon Serac {serac * 100:0.000}");
         }
     }
 }
