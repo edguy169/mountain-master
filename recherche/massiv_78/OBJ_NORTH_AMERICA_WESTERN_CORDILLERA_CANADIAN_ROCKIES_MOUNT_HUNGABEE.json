@@ -1,0 +1,1354 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_HUNGABEE",
+ "name": "Mount Hungabee",
+ "hoehe": 3492,
+ "lat": 51.33365,
+ "lon": -116.28569,
+ "offen": "Fels auf allen Routen locker.",
+ "gestein": [
+  {
+   "was": "unterer Westgrat",
+   "gestein": "Quarzit",
+   "fest": "normal",
+   "quelle": "https://stevensong.com/canadian-rockies/bc-rockies/hungabee-mountain/"
+  },
+  {
+   "was": "oberer Berg",
+   "gestein": "geschichtetes Sedimentgestein mit Schieferbändern",
+   "fest": "brüchig",
+   "quelle": "https://summitpost.org/west-ridge-iii-5-4/806742"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Hungabee",
+   "lat": 51.33365,
+   "lon": -116.28569,
+   "z": 3492,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Hungabee"
+  },
+  {
+   "art": "scharte",
+   "name": "Opabin Pass",
+   "lat": 51.32913,
+   "lon": -116.30246,
+   "z": 2568,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/west-ridge-iii-5-4/806742"
+  },
+  {
+   "art": "markant",
+   "name": "Lagerplatz am unteren Westgrat",
+   "lat": 51.33182,
+   "lon": -116.29506,
+   "z": 2773,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/west-ridge-iii-5-4/806742"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen Ringrose und Hungabee",
+   "lat": 51.3392,
+   "lon": -116.2894,
+   "z": 3057,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/hungabee-mountain/806443"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_HUNGABEE_WEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Westgrat (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "vor_1963": null,
+   "grad_original": "III 5.4",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Opabin Pass",
+     "lat": 51.32913,
+     "lon": -116.30246,
+     "z": 2568,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lagerplatz am unteren Westgrat",
+     "lat": 51.33182,
+     "lon": -116.29506,
+     "z": 2773,
+     "genau": "belegt"
+    },
+    {
+     "name": "Beginn der Querung nach links",
+     "lat": 51.33319,
+     "lon": -116.29231,
+     "z": 2934,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mulde unter der hohen Wand",
+     "lat": 51.334,
+     "lon": -116.29169,
+     "z": 3006,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unterer Rand des Nordwestgletschers",
+     "lat": 51.33439,
+     "lon": -116.2903,
+     "z": 3109,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberes Ende des Gletschers",
+     "lat": 51.33391,
+     "lon": -116.28873,
+     "z": 3262,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schwarzes Schieferband",
+     "lat": 51.33423,
+     "lon": -116.28719,
+     "z": 3358,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Mount Hungabee",
+     "lat": 51.33365,
+     "lon": -116.28569,
+     "z": 3492,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfadspur auf dem unteren Grat",
+     "von_z": 2568,
+     "bis_z": 2773,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-ridge-iii-5-4/806742"
+    },
+    {
+     "name": "Quarzitrücken mit kurzen Stufen",
+     "von_z": 2773,
+     "bis_z": 2934,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stevensong.com/canadian-rockies/bc-rockies/hungabee-mountain/"
+    },
+    {
+     "name": "Querung durch die große Mulde",
+     "von_z": 2934,
+     "bis_z": 3006,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-ridge-iii-5-4/806742"
+    },
+    {
+     "name": "Schräg links zum Gletscherrand",
+     "von_z": 3006,
+     "bis_z": 3109,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-ridge-iii-5-4/806742"
+    },
+    {
+     "name": "Fester Fels zwischen Grat und Gletscher",
+     "von_z": 3109,
+     "bis_z": 3262,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-ridge-iii-5-4/806742"
+    },
+    {
+     "name": "Geröllmulden und Bänder",
+     "von_z": 3262,
+     "bis_z": 3358,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-ridge-iii-5-4/806742"
+    },
+    {
+     "name": "Kurze Verschneidung und Gipfelfels",
+     "von_z": 3358,
+     "bis_z": 3492,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-ridge-iii-5-4/806742"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Mount Hungabee west ridge first ascent 1903 Parker Kaufmann route description",
+    "Hungabee west ridge Corbett 11000ers Opabin col traverse left upper face Stanier variation",
+    "Hungabee west ridge climb trip report black band summit ridge quartzite rib Opabin Pass bivy"
+   ],
+   "quellen": [
+    "https://summitpost.org/west-ridge-iii-5-4/806742",
+    "https://stevensong.com/canadian-rockies/bc-rockies/hungabee-mountain/",
+    "https://en.wikipedia.org/wiki/Mount_Hungabee"
+   ],
+   "offen": "Linie folgt dem Weg in OpenStreetMap. Die Erstbesteigung lief laut SummitPost nicht hier, sondern über Südwestwand und Südrinnen. Im Dezember 1966 erste Winterbegehung (Greenwood, Locke, Scott) mit einer Variante durch eine Rinne.",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HUNGABEE_STANIER",
+   "name": "Westgrat direkt (Stanier-Variante)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Larry Stanier",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5. Klasse, mittlerer Bereich",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Opabin Pass",
+     "lat": 51.32913,
+     "lon": -116.30246,
+     "z": 2568,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lagerplatz am unteren Westgrat",
+     "lat": 51.33182,
+     "lon": -116.29506,
+     "z": 2773,
+     "genau": "belegt"
+    },
+    {
+     "name": "Beginn der Querung nach links",
+     "lat": 51.33319,
+     "lon": -116.29231,
+     "z": 2934,
+     "genau": "belegt"
+    },
+    {
+     "name": "Grataufschwung mit großen Steinmännern",
+     "lat": 51.33345,
+     "lon": -116.2912,
+     "z": 3040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gelbes Band",
+     "lat": 51.33385,
+     "lon": -116.2888,
+     "z": 3262,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Westgrat",
+     "lat": 51.33375,
+     "lon": -116.2872,
+     "z": 3364,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hungabee",
+     "lat": 51.33365,
+     "lon": -116.28569,
+     "z": 3492,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfadspur auf dem unteren Grat",
+     "von_z": 2568,
+     "bis_z": 2773,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-ridge-iii-5-4/806742"
+    },
+    {
+     "name": "Quarzitrücken mit kurzen Stufen",
+     "von_z": 2773,
+     "bis_z": 2934,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stevensong.com/canadian-rockies/bc-rockies/hungabee-mountain/"
+    },
+    {
+     "name": "Flache Rinne und Kamin links der Bänder",
+     "von_z": 2934,
+     "bis_z": 3040,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stevensong.com/canadian-rockies/bc-rockies/hungabee-mountain/"
+    },
+    {
+     "name": "Gratkante und Gendarm",
+     "von_z": 3040,
+     "bis_z": 3262,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stevensong.com/canadian-rockies/bc-rockies/hungabee-mountain/"
+    },
+    {
+     "name": "Gelbes und schwarzes Band",
+     "von_z": 3262,
+     "bis_z": 3364,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stevensong.com/canadian-rockies/bc-rockies/hungabee-mountain/"
+    },
+    {
+     "name": "Ausgesetzter Grat zum Gipfel",
+     "von_z": 3364,
+     "bis_z": 3492,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stevensong.com/canadian-rockies/bc-rockies/hungabee-mountain/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [],
+   "quellen": [
+    "https://stevensong.com/canadian-rockies/bc-rockies/hungabee-mountain/",
+    "https://mountainconditions.ca/reports/mount-hungabee-upper-w-face-variant"
+   ],
+   "offen": "Umgeht die steinschlägigste Zone des alten Wegs. Jahr nicht gefunden. Linie oberhalb der Abzweigung geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_HUNGABEE_SUEDWESTWAND",
+   "name": "Südwestwand und Südrinnen (Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1903,
+   "erstbegeher": "Herschel C. Parker, Hans Kaufmann, Christian Kaufmann",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwestflanke",
+     "lat": 51.32792,
+     "lon": -116.29485,
+     "z": 2508,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Rinne",
+     "lat": 51.32951,
+     "lon": -116.29124,
+     "z": 2774,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südrinnen",
+     "lat": 51.33092,
+     "lon": -116.28821,
+     "z": 3078,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberste Rinne",
+     "lat": 51.33238,
+     "lon": -116.28643,
+     "z": 3309,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hungabee",
+     "lat": 51.33365,
+     "lon": -116.28569,
+     "z": 3492,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll in die Rinnen",
+     "von_z": 2508,
+     "bis_z": 2774,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hungabee-mountain/806443"
+    },
+    {
+     "name": "Rinnen in der Südwestwand",
+     "von_z": 2774,
+     "bis_z": 3078,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hungabee-mountain/806443"
+    },
+    {
+     "name": "Steile Stufen in den Rinnen",
+     "von_z": 3078,
+     "bis_z": 3309,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hungabee-mountain/806443"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 3309,
+     "bis_z": 3492,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hungabee-mountain/806443"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [],
+   "quellen": [
+    "https://www.summitpost.org/hungabee-mountain/806443",
+    "https://publications.americanalpineclub.org/articles/12194311100"
+   ],
+   "offen": "21. Juli 1903 laut Führerbuch der Kaufmanns, SummitPost nennt August. Wird wegen Steinschlag nicht mehr begangen. Linie geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_HUNGABEE_EAST_RIDGE",
+   "name": "Südostgrat (alter Eintrag Ostgrat)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sattel nordwestlich des Wenkchemna Peak",
+     "lat": 51.3292,
+     "lon": -116.278,
+     "z": 3056,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat, erste Türme",
+     "lat": 51.33,
+     "lon": -116.2804,
+     "z": 3119,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat Mitte",
+     "lat": 51.3308,
+     "lon": -116.2825,
+     "z": 3196,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufschwung unter dem höchsten Punkt",
+     "lat": 51.3326,
+     "lon": -116.2839,
+     "z": 3327,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hungabee",
+     "lat": 51.33365,
+     "lon": -116.28569,
+     "z": 3492,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher brüchiger Grat",
+     "von_z": 3056,
+     "bis_z": 3119,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hungabee-mountain/806443"
+    },
+    {
+     "name": "Türme mit wenig Sicherung",
+     "von_z": 3119,
+     "bis_z": 3196,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hungabee-mountain/806443"
+    },
+    {
+     "name": "Aufschwung",
+     "von_z": 3196,
+     "bis_z": 3327,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hungabee-mountain/806443"
+    },
+    {
+     "name": "Steiler Gipfelgrat",
+     "von_z": 3327,
+     "bis_z": 3492,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hungabee-mountain/806443"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Mount Hungabee east ridge climb route Paradise Valley first ascent",
+    "Hungabee \"east ridge\" ascent Canadian Alpine Journal Wenkchemna first traverse",
+    "Mt Hungabee east side east ridge new route American Alpine Journal Canadian Rockies Hungabee"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/hungabee-mountain/806443",
+    "https://wikwiand-revamp.pages.dev/en/Wenkchemna_Peak"
+   ],
+   "offen": "Eine Route namens Ostgrat nicht gefunden, auf der Ostseite steht eine Wand. Gemeint ist wohl der Südostgrat (Vermutung). SummitPost nennt ihn lang und gefährlich, eine Begehung ist nicht belegt. Das alte Jahr 1950 ist nicht belegt. Linie dem Grat im Höhenraster nachgezogen."
+  },
+  {
+   "id": "MM_NEU_MOUNT_HUNGABEE_NORDGRAT",
+   "name": "Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sattel zwischen Ringrose und Hungabee",
+     "lat": 51.3392,
+     "lon": -116.2894,
+     "z": 3057,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Nordgrat",
+     "lat": 51.3374,
+     "lon": -116.2882,
+     "z": 3149,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat Mitte",
+     "lat": 51.3362,
+     "lon": -116.2882,
+     "z": 3201,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgrat",
+     "lat": 51.335,
+     "lon": -116.287,
+     "z": 3284,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hungabee",
+     "lat": 51.33365,
+     "lon": -116.28569,
+     "z": 3492,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grat aus dem Sattel",
+     "von_z": 3057,
+     "bis_z": 3149,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hungabee-mountain/806443"
+    },
+    {
+     "name": "Steiler werdender Grat",
+     "von_z": 3149,
+     "bis_z": 3201,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hungabee-mountain/806443"
+    },
+    {
+     "name": "Gratstufen",
+     "von_z": 3201,
+     "bis_z": 3284,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hungabee-mountain/806443"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3284,
+     "bis_z": 3492,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hungabee-mountain/806443"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [],
+   "quellen": [
+    "https://www.summitpost.org/hungabee-mountain/806443"
+   ],
+   "offen": "Laut SummitPost vom Sattel zum Ringrose Peak aus begangen, Fels etwas besser. Jahr und Erstbegeher nicht genannt. Linie und Werte geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_HUNGABEE_NORDOSTWAND",
+   "name": "Nordostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": "mehrere schwere Seillängen der 5. Klasse",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": 51.33779,
+     "lon": -116.27908,
+     "z": 2380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Nordostwand",
+     "lat": 51.33633,
+     "lon": -116.28142,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostwand Mitte",
+     "lat": 51.33539,
+     "lon": -116.28319,
+     "z": 2917,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordostwand",
+     "lat": 51.33455,
+     "lon": -116.28449,
+     "z": 3230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hungabee",
+     "lat": 51.33365,
+     "lon": -116.28569,
+     "z": 3492,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstieg über Bänder",
+     "von_z": 2380,
+     "bis_z": 2590,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hungabee-mountain/806443"
+    },
+    {
+     "name": "Steile Seillängen",
+     "von_z": 2590,
+     "bis_z": 2917,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hungabee-mountain/806443"
+    },
+    {
+     "name": "Wand mit Eisresten",
+     "von_z": 2917,
+     "bis_z": 3230,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hungabee-mountain/806443"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3230,
+     "bis_z": 3492,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hungabee-mountain/806443"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [],
+   "quellen": [
+    "https://www.summitpost.org/hungabee-mountain/806443"
+   ],
+   "offen": "Laut SummitPost die sportlichste bisher begangene Route. Jahr, Erstbegeher und Verlauf nicht genannt. Linie und Werte geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_HUNGABEE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Westgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "vor_1963": null,
+   "grad_original": "III 5.4",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Opabin Pass",
+     "lat": 51.32913,
+     "lon": -116.30246,
+     "z": 2568,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lagerplatz am unteren Westgrat",
+     "lat": 51.33182,
+     "lon": -116.29506,
+     "z": 2773,
+     "genau": "belegt"
+    },
+    {
+     "name": "Beginn der Querung nach links",
+     "lat": 51.33319,
+     "lon": -116.29231,
+     "z": 2934,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mulde unter der hohen Wand",
+     "lat": 51.334,
+     "lon": -116.29169,
+     "z": 3006,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unterer Rand des Nordwestgletschers",
+     "lat": 51.33439,
+     "lon": -116.2903,
+     "z": 3109,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberes Ende des Gletschers",
+     "lat": 51.33391,
+     "lon": -116.28873,
+     "z": 3262,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schwarzes Schieferband",
+     "lat": 51.33423,
+     "lon": -116.28719,
+     "z": 3358,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Mount Hungabee",
+     "lat": 51.33365,
+     "lon": -116.28569,
+     "z": 3492,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfadspur auf dem unteren Grat",
+     "von_z": 2568,
+     "bis_z": 2773,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-ridge-iii-5-4/806742"
+    },
+    {
+     "name": "Quarzitrücken mit kurzen Stufen",
+     "von_z": 2773,
+     "bis_z": 2934,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stevensong.com/canadian-rockies/bc-rockies/hungabee-mountain/"
+    },
+    {
+     "name": "Querung durch die große Mulde",
+     "von_z": 2934,
+     "bis_z": 3006,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-ridge-iii-5-4/806742"
+    },
+    {
+     "name": "Schräg links zum Gletscherrand",
+     "von_z": 3006,
+     "bis_z": 3109,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-ridge-iii-5-4/806742"
+    },
+    {
+     "name": "Fester Fels zwischen Grat und Gletscher",
+     "von_z": 3109,
+     "bis_z": 3262,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-ridge-iii-5-4/806742"
+    },
+    {
+     "name": "Geröllmulden und Bänder",
+     "von_z": 3262,
+     "bis_z": 3358,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-ridge-iii-5-4/806742"
+    },
+    {
+     "name": "Kurze Verschneidung und Gipfelfels",
+     "von_z": 3358,
+     "bis_z": 3492,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-ridge-iii-5-4/806742"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [],
+   "quellen": [
+    "https://summitpost.org/west-ridge-iii-5-4/806742",
+    "https://stevensong.com/canadian-rockies/bc-rockies/hungabee-mountain/",
+    "https://en.wikipedia.org/wiki/Mount_Hungabee"
+   ],
+   "offen": "Gleiche Linie wie der Westgrat.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MOUNT_HUNGABEE_WEST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HUNGABEE_ABSTIEG",
+   "name": "Abstieg (Westgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "vor_1963": null,
+   "grad_original": "III 5.4",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Opabin Pass",
+     "lat": 51.32913,
+     "lon": -116.30246,
+     "z": 2568,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lagerplatz am unteren Westgrat",
+     "lat": 51.33182,
+     "lon": -116.29506,
+     "z": 2773,
+     "genau": "belegt"
+    },
+    {
+     "name": "Beginn der Querung nach links",
+     "lat": 51.33319,
+     "lon": -116.29231,
+     "z": 2934,
+     "genau": "belegt"
+    },
+    {
+     "name": "Mulde unter der hohen Wand",
+     "lat": 51.334,
+     "lon": -116.29169,
+     "z": 3006,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unterer Rand des Nordwestgletschers",
+     "lat": 51.33439,
+     "lon": -116.2903,
+     "z": 3109,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberes Ende des Gletschers",
+     "lat": 51.33391,
+     "lon": -116.28873,
+     "z": 3262,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schwarzes Schieferband",
+     "lat": 51.33423,
+     "lon": -116.28719,
+     "z": 3358,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Mount Hungabee",
+     "lat": 51.33365,
+     "lon": -116.28569,
+     "z": 3492,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfadspur auf dem unteren Grat",
+     "von_z": 2568,
+     "bis_z": 2773,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-ridge-iii-5-4/806742"
+    },
+    {
+     "name": "Quarzitrücken mit kurzen Stufen",
+     "von_z": 2773,
+     "bis_z": 2934,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stevensong.com/canadian-rockies/bc-rockies/hungabee-mountain/"
+    },
+    {
+     "name": "Querung durch die große Mulde",
+     "von_z": 2934,
+     "bis_z": 3006,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-ridge-iii-5-4/806742"
+    },
+    {
+     "name": "Schräg links zum Gletscherrand",
+     "von_z": 3006,
+     "bis_z": 3109,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-ridge-iii-5-4/806742"
+    },
+    {
+     "name": "Fester Fels zwischen Grat und Gletscher",
+     "von_z": 3109,
+     "bis_z": 3262,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-ridge-iii-5-4/806742"
+    },
+    {
+     "name": "Geröllmulden und Bänder",
+     "von_z": 3262,
+     "bis_z": 3358,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-ridge-iii-5-4/806742"
+    },
+    {
+     "name": "Kurze Verschneidung und Gipfelfels",
+     "von_z": 3358,
+     "bis_z": 3492,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-ridge-iii-5-4/806742"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [],
+   "quellen": [
+    "https://summitpost.org/west-ridge-iii-5-4/806742",
+    "https://stevensong.com/canadian-rockies/bc-rockies/hungabee-mountain/",
+    "https://en.wikipedia.org/wiki/Mount_Hungabee"
+   ],
+   "offen": "Üblicher Abstieg, Wegpunkte in Aufstiegsrichtung. Oben gibt es Abseilstellen.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MOUNT_HUNGABEE_WEST_RIDGE_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}
