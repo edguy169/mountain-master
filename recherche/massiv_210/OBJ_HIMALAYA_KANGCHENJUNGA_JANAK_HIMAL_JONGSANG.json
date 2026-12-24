@@ -1,0 +1,509 @@
+{
+ "ziel": "OBJ_HIMALAYA_KANGCHENJUNGA_JANAK_HIMAL_JONGSANG",
+ "name": "Jongsang",
+ "hoehe": 7462,
+ "lat": 27.88139,
+ "lon": 88.13583,
+ "gestein": [
+  {
+   "was": "Gipfelplateau",
+   "gestein": "Fels unter Firn, Gestein in den Berichten nicht genannt",
+   "fest": "normal",
+   "quelle": "https://www.himalayanclub.org/hj/68/7/climbs-in-the-shadow-of-the-sleeping-buddha/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Lager am Gletscher nordwestlich des Berges",
+   "lat": 27.912,
+   "lon": 88.115,
+   "z": 5600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://paperspast.natlib.govt.nz/newspapers/TDN19300821.2.127"
+  },
+  {
+   "art": "lager",
+   "name": "Lager auf dem Nordwestgrat bei 6.400 m",
+   "lat": 27.89639,
+   "lon": 88.11917,
+   "z": 6400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://paperspast.natlib.govt.nz/newspapers/TDN19300821.2.127"
+  },
+  {
+   "art": "markant",
+   "name": "Nordwestgrat unter dem Gipfelaufbau",
+   "lat": 27.88556,
+   "lon": 88.12556,
+   "z": 7000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://paperspast.natlib.govt.nz/newspapers/TDN19300821.2.127"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Jongsang",
+   "lat": 27.88139,
+   "lon": 88.13583,
+   "z": 7462,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Jongsong_Peak"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_JONGSANG_SOUTHWEST_NEPAL_GAP_ROUTE",
+   "name": "Nordwestgrat und Nordgrat (Route der Erstbesteiger 1930)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "erstbegeher": "Hermann Hoerlin und Erwin Schneider am 3. Juni 1930 (Expedition Günter Oskar Dyhrenfurth)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 45 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Gletscher nordwestlich des Berges",
+     "lat": 27.912,
+     "lon": 88.115,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf dem Nordwestgrat bei 6.400 m",
+     "lat": 27.89639,
+     "lon": 88.11917,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat unter dem Gipfelaufbau",
+     "lat": 27.88556,
+     "lon": 88.12556,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jongsang",
+     "lat": 27.88139,
+     "lon": 88.13583,
+     "z": 7462,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Hang auf den Nordwestgrat",
+     "von_z": 5600,
+     "bis_z": 6400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://paperspast.natlib.govt.nz/newspapers/TDN19300821.2.127"
+    },
+    {
+     "name": "Grat, darunter eine steile Eisstufe",
+     "von_z": 6400,
+     "bis_z": 7000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://paperspast.natlib.govt.nz/newspapers/TDN19300821.2.127"
+    },
+    {
+     "name": "Nordgrat zum Gipfel",
+     "von_z": 7000,
+     "bis_z": 7462,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/remembering-gunter-oskar-dyhrenfurth/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Jongsong_Peak",
+    "https://explorersweb.com/remembering-gunter-oskar-dyhrenfurth/",
+    "https://paperspast.natlib.govt.nz/newspapers/TDN19300821.2.127",
+    "https://himalayan-database.climbing-history.org/peak/JONG"
+   ],
+   "offen": "Die Liste nennt eine Route von Südwesten über den Nepal Gap und einen anderen Namen. Die Berichte zeigen den Anstieg über den Nordwestgrat von Norden. Rang 3: Expedition mit Trägern und Hochlagern, Fixseile nicht belegt.",
+   "gesucht": [
+    "Jongsang Peak 1930 first ascent Hoerlin Schneider route north ridge Domo Peak Dome Kang climbing history southeast ridge 2012",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Kangchenjunga%201930.pdf",
+    "Abruf https://publications.americanalpineclub.org/articles/13201212295"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_JONGSANG_JONGSANGDOMO_PLATEAU_TRAVERSE",
+   "name": "Überschreitung Jongsang zum Domo (1930)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1930,
+   "erstbegeher": "Günter Oskar Dyhrenfurth und Lewa Sherpa am 8. Juni 1930",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; vom Gipfel rund eine Stunde zum Domo",
+   "grad_uiaa": "Eis bis 45 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Gletscher nordwestlich des Berges",
+     "lat": 27.912,
+     "lon": 88.115,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf dem Nordwestgrat bei 6.400 m",
+     "lat": 27.89639,
+     "lon": 88.11917,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat unter dem Gipfelaufbau",
+     "lat": 27.88556,
+     "lon": 88.12556,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jongsang",
+     "lat": 27.88139,
+     "lon": 88.13583,
+     "z": 7462,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Hang auf den Nordwestgrat",
+     "von_z": 5600,
+     "bis_z": 6400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://paperspast.natlib.govt.nz/newspapers/TDN19300821.2.127"
+    },
+    {
+     "name": "Grat, darunter eine steile Eisstufe",
+     "von_z": 6400,
+     "bis_z": 7000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://paperspast.natlib.govt.nz/newspapers/TDN19300821.2.127"
+    },
+    {
+     "name": "Nordgrat zum Jongsang, danach über das Plateau hinab zum Domo",
+     "von_z": 7000,
+     "bis_z": 7462,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/remembering-gunter-oskar-dyhrenfurth/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/remembering-gunter-oskar-dyhrenfurth/",
+    "https://en.wikipedia.org/wiki/Jongsong_Peak"
+   ],
+   "offen": "Der Weg führt über den Jongsang-Gipfel weiter hinab zum Domo, die Wegpunkte enden am höchsten Punkt.",
+   "gesucht": [
+    "Jongsang Peak 1930 first ascent Hoerlin Schneider route north ridge Domo Peak Dome Kang climbing history southeast ridge 2012",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Kangchenjunga%201930.pdf",
+    "Abruf https://publications.americanalpineclub.org/articles/13201212295"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_JONGSANG_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "erstbegeher": "Hermann Hoerlin und Erwin Schneider am 3. Juni 1930 (Expedition Günter Oskar Dyhrenfurth)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 45 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Gletscher nordwestlich des Berges",
+     "lat": 27.912,
+     "lon": 88.115,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf dem Nordwestgrat bei 6.400 m",
+     "lat": 27.89639,
+     "lon": 88.11917,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat unter dem Gipfelaufbau",
+     "lat": 27.88556,
+     "lon": 88.12556,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jongsang",
+     "lat": 27.88139,
+     "lon": 88.13583,
+     "z": 7462,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Hang auf den Nordwestgrat",
+     "von_z": 5600,
+     "bis_z": 6400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://paperspast.natlib.govt.nz/newspapers/TDN19300821.2.127"
+    },
+    {
+     "name": "Grat, darunter eine steile Eisstufe",
+     "von_z": 6400,
+     "bis_z": 7000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://paperspast.natlib.govt.nz/newspapers/TDN19300821.2.127"
+    },
+    {
+     "name": "Nordgrat zum Gipfel",
+     "von_z": 7000,
+     "bis_z": 7462,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/remembering-gunter-oskar-dyhrenfurth/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Jongsong_Peak",
+    "https://explorersweb.com/remembering-gunter-oskar-dyhrenfurth/",
+    "https://paperspast.natlib.govt.nz/newspapers/TDN19300821.2.127",
+    "https://himalayan-database.climbing-history.org/peak/JONG"
+   ],
+   "offen": "Weg der Erstbesteiger. Dass er der leichteste ist, ist eine Einschätzung.",
+   "gesucht": [
+    "Jongsang Peak 1930 first ascent Hoerlin Schneider route north ridge Domo Peak Dome Kang climbing history southeast ridge 2012",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Kangchenjunga%201930.pdf",
+    "Abruf https://publications.americanalpineclub.org/articles/13201212295"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_JONGSANG_SOUTHWEST_NEPAL_GAP_ROUTE"
+  },
+  {
+   "id": "MM_NEU_JONGSANG_ABSTIEG",
+   "name": "Abstieg: Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "erstbegeher": "Hermann Hoerlin und Erwin Schneider am 3. Juni 1930 (Expedition Günter Oskar Dyhrenfurth)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 45 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Gletscher nordwestlich des Berges",
+     "lat": 27.912,
+     "lon": 88.115,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf dem Nordwestgrat bei 6.400 m",
+     "lat": 27.89639,
+     "lon": 88.11917,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat unter dem Gipfelaufbau",
+     "lat": 27.88556,
+     "lon": 88.12556,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Jongsang",
+     "lat": 27.88139,
+     "lon": 88.13583,
+     "z": 7462,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Hang auf den Nordwestgrat",
+     "von_z": 5600,
+     "bis_z": 6400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://paperspast.natlib.govt.nz/newspapers/TDN19300821.2.127"
+    },
+    {
+     "name": "Grat, darunter eine steile Eisstufe",
+     "von_z": 6400,
+     "bis_z": 7000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://paperspast.natlib.govt.nz/newspapers/TDN19300821.2.127"
+    },
+    {
+     "name": "Nordgrat zum Gipfel",
+     "von_z": 7000,
+     "bis_z": 7462,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/remembering-gunter-oskar-dyhrenfurth/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Jongsong_Peak",
+    "https://explorersweb.com/remembering-gunter-oskar-dyhrenfurth/",
+    "https://paperspast.natlib.govt.nz/newspapers/TDN19300821.2.127",
+    "https://himalayan-database.climbing-history.org/peak/JONG"
+   ],
+   "offen": "Abstieg über den Aufstiegsweg.",
+   "gesucht": [
+    "Jongsang Peak 1930 first ascent Hoerlin Schneider route north ridge Domo Peak Dome Kang climbing history southeast ridge 2012",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Kangchenjunga%201930.pdf",
+    "Abruf https://publications.americanalpineclub.org/articles/13201212295"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_JONGSANG_SOUTHWEST_NEPAL_GAP_ROUTE"
+  }
+ ],
+ "bemerkung_orte": "Lagerhöhen stammen aus den Berichten, wo dort genannt. Die Lagen sind am Höhengitter geschätzt, nur die Gipfel haben feste Koordinaten. Baujahre gibt es nicht, es sind Lagerplätze.",
+ "bemerkung_fehlend": "Fehlt: Grade. Die Linie von 1930 ist aus kurzen Zeitungs- und Rückblicksberichten rekonstruiert."
+}

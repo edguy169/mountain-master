@@ -1,0 +1,648 @@
+{
+ "ziel": "OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_NEPAL_PEAK",
+ "name": "Nepal Peak",
+ "hoehe": 7177,
+ "lat": 27.7768,
+ "lon": 88.18293,
+ "gestein": [
+  {
+   "was": "Gipfelgrat",
+   "gestein": "Fels unter Schnee und Eis, Gestein in den Berichten nicht genannt",
+   "fest": "normal",
+   "quelle": "https://explorersweb.com/forgotten-7000ers-the-elusive-kirat-chuli-lots-of-failures-just-one-ascent/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Nepal Peak",
+   "lat": 27.7768,
+   "lon": 88.18293,
+   "z": 7177,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/peak/NEPA"
+  },
+  {
+   "art": "lager",
+   "name": "Lager auf dem Kangchenjungagletscher",
+   "lat": 27.755,
+   "lon": 88.145,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kangchenjunga%201930.pdf"
+  },
+  {
+   "art": "markant",
+   "name": "Becken westlich unter dem Südgrat",
+   "lat": 27.76056,
+   "lon": 88.17472,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/peak/NEPA"
+  },
+  {
+   "art": "scharte",
+   "name": "Südgrat unter dem Südwestgipfel",
+   "lat": 27.7725,
+   "lon": 88.17833,
+   "z": 6700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/peak/NEPA"
+  },
+  {
+   "art": "lager",
+   "name": "Lager auf dem Zemugletscher",
+   "lat": 27.75056,
+   "lon": 88.24361,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/forgotten-7000ers-the-elusive-kirat-chuli-lots-of-failures-just-one-ascent/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager unter der Ostseite",
+   "lat": 27.7725,
+   "lon": 88.19944,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/forgotten-7000ers-the-elusive-kirat-chuli-lots-of-failures-just-one-ascent/"
+  },
+  {
+   "art": "markant",
+   "name": "Ostseite unter dem Grat",
+   "lat": 27.77583,
+   "lon": 88.18861,
+   "z": 6600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/NEPA36201/1936"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_NEPAL_PEAK_SOUTHWEST_RIDGE_FROM_NEPAL_GAP",
+   "name": "Südgrat von Westen (Schneider 1930)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "erstbegeher": "Erwin Schneider allein am 24. Mai 1930",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager auf dem Kangchenjungagletscher",
+     "lat": 27.755,
+     "lon": 88.145,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Becken westlich unter dem Südgrat",
+     "lat": 27.76056,
+     "lon": 88.17472,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat unter dem Südwestgipfel",
+     "lat": 27.7725,
+     "lon": 88.17833,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nepal Peak",
+     "lat": 27.7768,
+     "lon": 88.18293,
+     "z": 7177,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Becken unter dem Grat",
+     "von_z": 5500,
+     "bis_z": 6200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/NEPA"
+    },
+    {
+     "name": "Hang auf den Südgrat",
+     "von_z": 6200,
+     "bis_z": 6700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/NEPA"
+    },
+    {
+     "name": "Südgrat über den Südwestgipfel",
+     "von_z": 6700,
+     "bis_z": 7177,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/NEPA"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/peak/NEPA",
+    "https://www.himalaya-info.org/PDF-Dateien/Kangchenjunga%201930.pdf",
+    "https://en.wikipedia.org/wiki/Nepal_Peak_(Himalayas)"
+   ],
+   "offen": "Die Himalayan Database hält für möglich, dass Schneider nur den Südwestgipfel (7.130 m) erreichte, dann wäre 1936 die erste Besteigung. Der Name in der Liste (Graham Foster) ist nicht belegt.",
+   "gesucht": [
+    "Nepal Peak 7177 first ascent 1930 Dyhrenfurth Schneider southwest ridge Kirat Chuli; later routes 1936 1937",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Kangchenjunga%201930.pdf",
+    "Abruf https://explorersweb.com/forgotten-7000ers-the-elusive-kirat-chuli-lots-of-failures-just-one-ascent/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NEPAL_PEAK_OSTSEITE_1936",
+   "name": "Ostseite vom Zemugletscher (1936)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1936,
+   "erstbegeher": "Expedition Paul Bauer, vier Leute mit Karl Wien, am 10. September 1936",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager auf dem Zemugletscher",
+     "lat": 27.75056,
+     "lon": 88.24361,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter der Ostseite",
+     "lat": 27.7725,
+     "lon": 88.19944,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostseite unter dem Grat",
+     "lat": 27.77583,
+     "lon": 88.18861,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nepal Peak",
+     "lat": 27.7768,
+     "lon": 88.18293,
+     "z": 7177,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zemugletscher",
+     "von_z": 5200,
+     "bis_z": 5900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/NEPA36201/1936"
+    },
+    {
+     "name": "Ostseite",
+     "von_z": 5900,
+     "bis_z": 6600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/NEPA36201/1936"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 6600,
+     "bis_z": 7177,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/NEPA36201/1936"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/NEPA36201/1936",
+    "https://explorersweb.com/forgotten-7000ers-the-elusive-kirat-chuli-lots-of-failures-just-one-ascent/"
+   ],
+   "offen": "Belegt sind Jahr, Tag und Seite. Linie und Grade geschätzt.",
+   "gesucht": [
+    "Nepal Peak 7177 first ascent 1930 Dyhrenfurth Schneider southwest ridge Kirat Chuli; later routes 1936 1937",
+    "Abruf https://explorersweb.com/forgotten-7000ers-the-elusive-kirat-chuli-lots-of-failures-just-one-ascent/",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Kangchenjunga%201930.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_NEPAL_PEAK_NEPAL_PEAKKIRAT_CHULI_TRAVERSE",
+   "name": "Überschreitung zum Kirat Chuli (1939)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1939,
+   "erstbegeher": "Ernst Grob, Herbert Paidar und Ludwig Schmaderer am 29. Mai 1939",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Fels III, Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager auf dem Zemugletscher",
+     "lat": 27.75056,
+     "lon": 88.24361,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter der Ostseite",
+     "lat": 27.7725,
+     "lon": 88.19944,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostseite unter dem Grat",
+     "lat": 27.77583,
+     "lon": 88.18861,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nepal Peak",
+     "lat": 27.7768,
+     "lon": 88.18293,
+     "z": 7177,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zemugletscher mit mehreren Lagern",
+     "von_z": 5200,
+     "bis_z": 5900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/forgotten-7000ers-the-elusive-kirat-chuli-lots-of-failures-just-one-ascent/"
+    },
+    {
+     "name": "Zum Südgrat",
+     "von_z": 5900,
+     "bis_z": 6600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/forgotten-7000ers-the-elusive-kirat-chuli-lots-of-failures-just-one-ascent/"
+    },
+    {
+     "name": "Technischer Grat aus Schnee und Fels über den Nepal Peak (weiter zum Kirat Chuli)",
+     "von_z": 6600,
+     "bis_z": 7177,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/forgotten-7000ers-the-elusive-kirat-chuli-lots-of-failures-just-one-ascent/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://explorersweb.com/forgotten-7000ers-the-elusive-kirat-chuli-lots-of-failures-just-one-ascent/",
+    "https://himalayan-database.climbing-history.org/peak/NEPA"
+   ],
+   "offen": "Die Liste nennt 1930 und einen anderen Namen. Die Überschreitung gelang 1939. Hier endet die Linie am Nepal Peak, der Weiterweg zum Kirat Chuli gehört zu jenem Gipfel.",
+   "gesucht": [
+    "Nepal Peak 7177 first ascent 1930 Dyhrenfurth Schneider southwest ridge Kirat Chuli; later routes 1936 1937",
+    "Abruf https://explorersweb.com/forgotten-7000ers-the-elusive-kirat-chuli-lots-of-failures-just-one-ascent/",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Kangchenjunga%201930.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NEPAL_PEAK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südgrat von Westen",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "erstbegeher": "Erwin Schneider allein am 24. Mai 1930",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager auf dem Kangchenjungagletscher",
+     "lat": 27.755,
+     "lon": 88.145,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Becken westlich unter dem Südgrat",
+     "lat": 27.76056,
+     "lon": 88.17472,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat unter dem Südwestgipfel",
+     "lat": 27.7725,
+     "lon": 88.17833,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nepal Peak",
+     "lat": 27.7768,
+     "lon": 88.18293,
+     "z": 7177,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Becken unter dem Grat",
+     "von_z": 5500,
+     "bis_z": 6200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/NEPA"
+    },
+    {
+     "name": "Hang auf den Südgrat",
+     "von_z": 6200,
+     "bis_z": 6700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/NEPA"
+    },
+    {
+     "name": "Südgrat über den Südwestgipfel",
+     "von_z": 6700,
+     "bis_z": 7177,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/NEPA"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/peak/NEPA",
+    "https://www.himalaya-info.org/PDF-Dateien/Kangchenjunga%201930.pdf",
+    "https://en.wikipedia.org/wiki/Nepal_Peak_(Himalayas)"
+   ],
+   "offen": "Weg der ersten Begehung. Dass er der leichteste ist, ist eine Einschätzung.",
+   "gesucht": [
+    "Nepal Peak 7177 first ascent 1930 Dyhrenfurth Schneider southwest ridge Kirat Chuli; later routes 1936 1937",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Kangchenjunga%201930.pdf",
+    "Abruf https://explorersweb.com/forgotten-7000ers-the-elusive-kirat-chuli-lots-of-failures-just-one-ascent/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_NEPAL_PEAK_SOUTHWEST_RIDGE_FROM_NEPAL_GAP"
+  },
+  {
+   "id": "MM_NEU_NEPAL_PEAK_ABSTIEG",
+   "name": "Abstieg: Südgrat nach Westen",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "erstbegeher": "Erwin Schneider allein am 24. Mai 1930",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager auf dem Kangchenjungagletscher",
+     "lat": 27.755,
+     "lon": 88.145,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Becken westlich unter dem Südgrat",
+     "lat": 27.76056,
+     "lon": 88.17472,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat unter dem Südwestgipfel",
+     "lat": 27.7725,
+     "lon": 88.17833,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nepal Peak",
+     "lat": 27.7768,
+     "lon": 88.18293,
+     "z": 7177,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Becken unter dem Grat",
+     "von_z": 5500,
+     "bis_z": 6200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/NEPA"
+    },
+    {
+     "name": "Hang auf den Südgrat",
+     "von_z": 6200,
+     "bis_z": 6700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/NEPA"
+    },
+    {
+     "name": "Südgrat über den Südwestgipfel",
+     "von_z": 6700,
+     "bis_z": 7177,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/NEPA"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/peak/NEPA",
+    "https://www.himalaya-info.org/PDF-Dateien/Kangchenjunga%201930.pdf",
+    "https://en.wikipedia.org/wiki/Nepal_Peak_(Himalayas)"
+   ],
+   "offen": "Abstieg über den Aufstiegsweg.",
+   "gesucht": [
+    "Nepal Peak 7177 first ascent 1930 Dyhrenfurth Schneider southwest ridge Kirat Chuli; later routes 1936 1937",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Kangchenjunga%201930.pdf",
+    "Abruf https://explorersweb.com/forgotten-7000ers-the-elusive-kirat-chuli-lots-of-failures-just-one-ascent/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_NEPAL_PEAK_SOUTHWEST_RIDGE_FROM_NEPAL_GAP"
+  }
+ ],
+ "bemerkung_orte": "Lagerhöhen stammen aus den Berichten, wo dort genannt. Die Lagen sind am Höhengitter geschätzt, nur die Gipfel haben feste Koordinaten. Baujahre gibt es nicht, es sind Lagerplätze.",
+ "bemerkung_fehlend": "Fehlt: Lagerhöhen und Grade aller drei Unternehmungen."
+}

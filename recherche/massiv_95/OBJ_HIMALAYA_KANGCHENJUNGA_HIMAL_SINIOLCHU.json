@@ -1,0 +1,916 @@
+{
+ "ziel": "OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_SINIOLCHU",
+ "name": "Siniolchu",
+ "hoehe": 6888,
+ "lat": 27.71139,
+ "lon": 88.31778,
+ "gestein": [
+  {
+   "was": "Gipfelbereich",
+   "gestein": "Fels unter steilem Eis, Gestein in den Berichten nicht genannt",
+   "fest": "normal",
+   "quelle": "https://www.himalayanclub.org/hj/53/5/the-ascent-of-siniolchu/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Siniolchu",
+   "lat": 27.71139,
+   "lon": 88.31778,
+   "z": 6888,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Siniolchu"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am Zemugletscher",
+   "lat": 27.75,
+   "lon": 88.29,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/"
+  },
+  {
+   "art": "lager",
+   "name": "Vorgeschobenes Lager an der Moräne des Siniolchugletschers",
+   "lat": 27.74,
+   "lon": 88.3,
+   "z": 4700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/53/5/the-ascent-of-siniolchu/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager unter dem oberen Eisbruch",
+   "lat": 27.731,
+   "lon": 88.305,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 auf der ersten Terrasse",
+   "lat": 27.726,
+   "lon": 88.305,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/53/5/the-ascent-of-siniolchu/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager über dem ersten Eisbruch am Fuß der Felswand",
+   "lat": 27.72167,
+   "lon": 88.31083,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 auf der zweiten Terrasse",
+   "lat": 27.71556,
+   "lon": 88.30611,
+   "z": 6000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/53/5/the-ascent-of-siniolchu/"
+  },
+  {
+   "art": "scharte",
+   "name": "Scharte zum Kleinen Siniolchu",
+   "lat": 27.71333,
+   "lon": 88.30944,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/"
+  },
+  {
+   "art": "lager",
+   "name": "Letztes Lager in der Scharte hinter dem Vorgipfel",
+   "lat": 27.71194,
+   "lon": 88.3125,
+   "z": 6450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/53/5/the-ascent-of-siniolchu/"
+  },
+  {
+   "art": "markant",
+   "name": "Nordwand des Siniolchu",
+   "lat": 27.71694,
+   "lon": 88.31528,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://harishkapadia.com/?p=5466"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_SINIOLCHU_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Nordwestgrat, Route der Erstbesteiger (1936)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "erstbegeher": "Karl Wien und Adolf Göttner am 23. September 1936 (Expedition Paul Bauer mit Günter Hepp)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "sehr steil, Eisstufen, kein Gesamtgrad",
+   "grad_uiaa": "Eis bis 65 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Zemugletscher",
+     "lat": 27.75,
+     "lon": 88.29,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter dem oberen Eisbruch",
+     "lat": 27.731,
+     "lon": 88.305,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager über dem ersten Eisbruch am Fuß der Felswand",
+     "lat": 27.72167,
+     "lon": 88.31083,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zum Kleinen Siniolchu",
+     "lat": 27.71333,
+     "lon": 88.30944,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letztes Lager in der Scharte hinter dem Vorgipfel",
+     "lat": 27.71194,
+     "lon": 88.3125,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Siniolchu",
+     "lat": 27.71139,
+     "lon": 88.31778,
+     "z": 6888,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Siniolchugletscher und Firnbecken unter der Nordwand",
+     "von_z": 4600,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/"
+    },
+    {
+     "name": "Oberer Eisbruch mit Stufenschlagen",
+     "von_z": 5000,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/"
+    },
+    {
+     "name": "Steiles Eis zur Scharte vor dem Kleinen Siniolchu",
+     "von_z": 5700,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/"
+    },
+    {
+     "name": "Steile Rinne und tiefer Schnee auf den Grat",
+     "von_z": 6200,
+     "bis_z": 6450,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/"
+    },
+    {
+     "name": "Schmaler Wechtengrat mit 60 m Eiswand und Gipfelpyramide",
+     "von_z": 6450,
+     "bis_z": 6888,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/",
+    "https://en.wikipedia.org/wiki/Siniolchu",
+    "https://www.himalayanclub.org/hj/53/5/the-ascent-of-siniolchu/"
+   ],
+   "offen": "Die Liste nennt 1963, die Erstbesteigung war 1936. Rang 4: kleine Gruppe mit zwei Biwaks am Grat, keine Fixseile im Gipfelteil belegt.",
+   "gesucht": [
+    "Siniolchu climbing history first ascent 1936 Bauer Wien northwest ridge; south face, southeast ridge, later ascents",
+    "Siniolchu 1979 Sonam Wangyal expedition route southeast face OR northwest ridge; Siniolchu 1994 Slovene ascent new route",
+    "Abruf https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_SINIOLCHU_SOUTH_SOUTHEAST_FACE",
+   "name": "Route der Inder 1979 (in der Liste als Süd und Südostwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1979,
+   "erstbegeher": "Gurme Thinley, Nima Wangchu, G. T. Bhutia, Phu Dorjee, Phendo Bhutia und Tsewang Thandup am 18. Mai 1979 (Expedition Sonam Wangyal)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Gesamtgrad, mit Fixseilen",
+   "grad_uiaa": "Eis bis 75 Grad, Fels III (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Zemugletscher",
+     "lat": 27.75,
+     "lon": 88.29,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter dem oberen Eisbruch",
+     "lat": 27.731,
+     "lon": 88.305,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf der ersten Terrasse",
+     "lat": 27.726,
+     "lon": 88.305,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf der zweiten Terrasse",
+     "lat": 27.71556,
+     "lon": 88.30611,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zum Kleinen Siniolchu",
+     "lat": 27.71333,
+     "lon": 88.30944,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letztes Lager in der Scharte hinter dem Vorgipfel",
+     "lat": 27.71194,
+     "lon": 88.3125,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Siniolchu",
+     "lat": 27.71139,
+     "lon": 88.31778,
+     "z": 6888,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch über den Gletscher",
+     "von_z": 4600,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/13/siniolchu/"
+    },
+    {
+     "name": "Eisbruch zum Schneefeld (Lager 1, 5.290 m)",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/13/siniolchu/"
+    },
+    {
+     "name": "Bis unter die Scharte",
+     "von_z": 5300,
+     "bis_z": 6000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/13/siniolchu/"
+    },
+    {
+     "name": "Eisrinne und steiler Hang, rund 360 m",
+     "von_z": 6000,
+     "bis_z": 6200,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/13/siniolchu/"
+    },
+    {
+     "name": "Geriffelte Firnwand und Wechtengrat um 75 Grad",
+     "von_z": 6200,
+     "bis_z": 6450,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/13/siniolchu/"
+    },
+    {
+     "name": "Schmaler Grat, Felsstufen, Rinne und steiler Gipfelhang",
+     "von_z": 6450,
+     "bis_z": 6888,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/13/siniolchu/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/37/13/siniolchu/",
+    "https://www.himalayanclub.org/hj/53/5/the-ascent-of-siniolchu/",
+    "https://en.wikipedia.com/wiki/Sonam_Gyatso_Mountaineering_Institute"
+   ],
+   "offen": "Die Liste nennt 1978 und die Südostwand. Der Leiter schreibt, nur die Südostwand sei möglich, der japanische Bericht (HJ 53) sagt, die Inder 1979 gingen den Nordwestgrat. Die gezeichnete Linie folgt darum grob dem Zugang von Norden.",
+   "gesucht": [
+    "Siniolchu climbing history first ascent 1936 Bauer Wien northwest ridge; south face, southeast ridge, later ascents",
+    "Siniolchu 1979 Sonam Wangyal expedition route southeast face OR northwest ridge; Siniolchu 1994 Slovene ascent new route",
+    "Siniolchu 1979 Indian expedition summit Sonam Wangyal first Indian ascent",
+    "Siniolchu southeast face climbed Sikkim Indian 1979 couloir first Indian ascent Indian Mountaineering Foundation",
+    "Siniolchu Erstbesteigung 1936 Göttner Wien spätere Begehungen Route 1979",
+    "Abruf https://www.himalayanclub.org/hj/37/13/siniolchu/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_SINIOLCHU_NORDWAND_1994",
+   "name": "Nordwand und Nordwestgrat (Slowenien 1994)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1994,
+   "erstbegeher": "Vanja Furlan und Uroš Rupar am 28. Mai 1994",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad genannt",
+   "grad_uiaa": "Eis bis 65 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Zemugletscher",
+     "lat": 27.75,
+     "lon": 88.29,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf der ersten Terrasse",
+     "lat": 27.726,
+     "lon": 88.305,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand des Siniolchu",
+     "lat": 27.71694,
+     "lon": 88.31528,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letztes Lager in der Scharte hinter dem Vorgipfel",
+     "lat": 27.71194,
+     "lon": 88.3125,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Siniolchu",
+     "lat": 27.71139,
+     "lon": 88.31778,
+     "z": 6888,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zugang vom Zemugletscher",
+     "von_z": 4600,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://harishkapadia.com/?p=5466"
+    },
+    {
+     "name": "Nordwand, unterer Teil",
+     "von_z": 5000,
+     "bis_z": 5900,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://harishkapadia.com/?p=5466"
+    },
+    {
+     "name": "Nordwand zum Nordwestgrat",
+     "von_z": 5900,
+     "bis_z": 6450,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://harishkapadia.com/?p=5466"
+    },
+    {
+     "name": "Nordwestgrat zum Gipfel",
+     "von_z": 6450,
+     "bis_z": 6888,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://harishkapadia.com/?p=5466"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://harishkapadia.com/?p=5466",
+    "https://www.himalayanclub.org/hj/53/5/the-ascent-of-siniolchu/"
+   ],
+   "offen": "Nur Jahr, Tag, Namen und Seite sind belegt. Verlauf in der Wand und Grade sind geschätzt.",
+   "gesucht": [
+    "Siniolchu 1979 Sonam Wangyal expedition route southeast face OR northwest ridge; Siniolchu 1994 Slovene ascent new route",
+    "Siniolchu climbing history first ascent 1936 Bauer Wien northwest ridge; south face, southeast ridge, later ascents",
+    "Abruf https://harishkapadia.com/?p=5466",
+    "Abruf https://www.himalayanclub.org/hj/53/5/the-ascent-of-siniolchu/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SINIOLCHU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "erstbegeher": "Karl Wien und Adolf Göttner am 23. September 1936 (Expedition Paul Bauer mit Günter Hepp)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "sehr steil, Eisstufen, kein Gesamtgrad",
+   "grad_uiaa": "Eis bis 65 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Zemugletscher",
+     "lat": 27.75,
+     "lon": 88.29,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter dem oberen Eisbruch",
+     "lat": 27.731,
+     "lon": 88.305,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager über dem ersten Eisbruch am Fuß der Felswand",
+     "lat": 27.72167,
+     "lon": 88.31083,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zum Kleinen Siniolchu",
+     "lat": 27.71333,
+     "lon": 88.30944,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letztes Lager in der Scharte hinter dem Vorgipfel",
+     "lat": 27.71194,
+     "lon": 88.3125,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Siniolchu",
+     "lat": 27.71139,
+     "lon": 88.31778,
+     "z": 6888,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Siniolchugletscher und Firnbecken unter der Nordwand",
+     "von_z": 4600,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/"
+    },
+    {
+     "name": "Oberer Eisbruch mit Stufenschlagen",
+     "von_z": 5000,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/"
+    },
+    {
+     "name": "Steiles Eis zur Scharte vor dem Kleinen Siniolchu",
+     "von_z": 5700,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/"
+    },
+    {
+     "name": "Steile Rinne und tiefer Schnee auf den Grat",
+     "von_z": 6200,
+     "bis_z": 6450,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/"
+    },
+    {
+     "name": "Schmaler Wechtengrat mit 60 m Eiswand und Gipfelpyramide",
+     "von_z": 6450,
+     "bis_z": 6888,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/",
+    "https://en.wikipedia.org/wiki/Siniolchu",
+    "https://www.himalayanclub.org/hj/53/5/the-ascent-of-siniolchu/"
+   ],
+   "offen": "Nach dem japanischen Bericht gingen fast alle Expeditionen diesen Grat.",
+   "gesucht": [
+    "Siniolchu climbing history first ascent 1936 Bauer Wien northwest ridge; south face, southeast ridge, later ascents",
+    "Siniolchu 1979 Sonam Wangyal expedition route southeast face OR northwest ridge; Siniolchu 1994 Slovene ascent new route",
+    "Abruf https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_SINIOLCHU_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_SINIOLCHU_ABSTIEG",
+   "name": "Abstieg: Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "erstbegeher": "Karl Wien und Adolf Göttner am 23. September 1936 (Expedition Paul Bauer mit Günter Hepp)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "sehr steil, Eisstufen, kein Gesamtgrad",
+   "grad_uiaa": "Eis bis 65 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Zemugletscher",
+     "lat": 27.75,
+     "lon": 88.29,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter dem oberen Eisbruch",
+     "lat": 27.731,
+     "lon": 88.305,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager über dem ersten Eisbruch am Fuß der Felswand",
+     "lat": 27.72167,
+     "lon": 88.31083,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zum Kleinen Siniolchu",
+     "lat": 27.71333,
+     "lon": 88.30944,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letztes Lager in der Scharte hinter dem Vorgipfel",
+     "lat": 27.71194,
+     "lon": 88.3125,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Siniolchu",
+     "lat": 27.71139,
+     "lon": 88.31778,
+     "z": 6888,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Siniolchugletscher und Firnbecken unter der Nordwand",
+     "von_z": 4600,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/"
+    },
+    {
+     "name": "Oberer Eisbruch mit Stufenschlagen",
+     "von_z": 5000,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/"
+    },
+    {
+     "name": "Steiles Eis zur Scharte vor dem Kleinen Siniolchu",
+     "von_z": 5700,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/"
+    },
+    {
+     "name": "Steile Rinne und tiefer Schnee auf den Grat",
+     "von_z": 6200,
+     "bis_z": 6450,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/"
+    },
+    {
+     "name": "Schmaler Wechtengrat mit 60 m Eiswand und Gipfelpyramide",
+     "von_z": 6450,
+     "bis_z": 6888,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/",
+    "https://en.wikipedia.org/wiki/Siniolchu",
+    "https://www.himalayanclub.org/hj/53/5/the-ascent-of-siniolchu/"
+   ],
+   "offen": "Abstieg über den Aufstiegsweg. Abseilstellen nicht einzeln belegt.",
+   "gesucht": [
+    "Siniolchu climbing history first ascent 1936 Bauer Wien northwest ridge; south face, southeast ridge, later ascents",
+    "Siniolchu 1979 Sonam Wangyal expedition route southeast face OR northwest ridge; Siniolchu 1994 Slovene ascent new route",
+    "Abruf https://www.himalayanclub.org/hj/9/6/the-ascent-of-siniolchu-and-simvu-north-peak/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_SINIOLCHU_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
+  }
+ ],
+ "bemerkung_orte": "Lagerhöhen stammen aus den Berichten, wo dort genannt. Die Lagen sind am Höhengitter geschätzt, nur die Gipfel haben feste Koordinaten. Baujahre gibt es nicht, es sind Lagerplätze.",
+ "bemerkung_fehlend": "Fehlt: Zahlengrade. Fehlt: Lage der Route von 1979, die Berichte widersprechen sich."
+}

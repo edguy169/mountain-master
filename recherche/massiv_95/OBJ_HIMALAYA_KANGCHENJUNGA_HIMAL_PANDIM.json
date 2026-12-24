@@ -1,0 +1,618 @@
+{
+ "ziel": "OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_PANDIM",
+ "name": "Pandim",
+ "hoehe": 6691,
+ "lat": 27.5775,
+ "lon": 88.21583,
+ "gestein": [
+  {
+   "was": "Nordgrat",
+   "gestein": "morscher, verwitterter Fels",
+   "fest": "sehr brüchig",
+   "quelle": "https://www.himalayanclub.org/hj/37/12/sikkim-himalayan-expedition-1979/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Pandim",
+   "lat": 27.5775,
+   "lon": 88.21583,
+   "z": 6691,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Pandim"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager im Prek-Chu-Tal unter der Westwand",
+   "lat": 27.57,
+   "lon": 88.185,
+   "z": 4206,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/13/10/expeditions-13"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 bei Chemathang",
+   "lat": 27.585,
+   "lon": 88.18778,
+   "z": 4540,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/37/12/sikkim-himalayan-expedition-1979/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager unter dem Guicha La",
+   "lat": 27.60028,
+   "lon": 88.19528,
+   "z": 4950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/37/12/sikkim-himalayan-expedition-1979/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 in der zweiten Rinne",
+   "lat": 27.59611,
+   "lon": 88.20722,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/37/12/sikkim-himalayan-expedition-1979/"
+  },
+  {
+   "art": "markant",
+   "name": "Umkehrpunkt kurz unter dem Sattel",
+   "lat": 27.593,
+   "lon": 88.21,
+   "z": 5944,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/37/12/sikkim-himalayan-expedition-1979/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager unter dem Südgrat",
+   "lat": 27.56083,
+   "lon": 88.20806,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/13/10/expeditions-13"
+  },
+  {
+   "art": "markant",
+   "name": "Südgrat",
+   "lat": 27.56722,
+   "lon": 88.21417,
+   "z": 5800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/13/10/expeditions-13"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Westwand",
+   "lat": 27.57528,
+   "lon": 88.20111,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/37/12/sikkim-himalayan-expedition-1979/"
+  },
+  {
+   "art": "markant",
+   "name": "Hängegletscher in der Westwand",
+   "lat": 27.57528,
+   "lon": 88.20944,
+   "z": 5800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/37/12/sikkim-himalayan-expedition-1979/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_PANDIM_NORDGRAT_VERSUCH_1979",
+   "name": "Versuch 1979 am Nordgrat",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": "Diganta Club Kalkutta unter Samarendra Nath Dhar, bis rund 5.900 m",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "bis 80 Grad, morscher Fels",
+   "grad_uiaa": "Fels V, Eis bis 80 Grad (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Prek-Chu-Tal unter der Westwand",
+     "lat": 27.57,
+     "lon": 88.185,
+     "z": 4206,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 bei Chemathang",
+     "lat": 27.585,
+     "lon": 88.18778,
+     "z": 4540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter dem Guicha La",
+     "lat": 27.60028,
+     "lon": 88.19528,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 in der zweiten Rinne",
+     "lat": 27.59611,
+     "lon": 88.20722,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt kurz unter dem Sattel",
+     "lat": 27.593,
+     "lon": 88.21,
+     "z": 5944,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talweg nach Chemathang",
+     "von_z": 4206,
+     "bis_z": 4540,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/12/sikkim-himalayan-expedition-1979/"
+    },
+    {
+     "name": "Geröll und Schnee zum Guicha La",
+     "von_z": 4540,
+     "bis_z": 4950,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/12/sikkim-himalayan-expedition-1979/"
+    },
+    {
+     "name": "Rinne, 45 Grad",
+     "von_z": 4950,
+     "bis_z": 5200,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/12/sikkim-himalayan-expedition-1979/"
+    },
+    {
+     "name": "Rinnen bis 80 Grad und schmale morsche Felsrippe",
+     "von_z": 5200,
+     "bis_z": 5944,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/12/sikkim-himalayan-expedition-1979/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/37/12/sikkim-himalayan-expedition-1979/"
+   ],
+   "offen": "Fixseil ging vor dem Sattel aus. Grade aus der Steilheit geschätzt.",
+   "gesucht": [
+    "Pandim Sikkim climbing history first ascent southeast ridge west face expedition",
+    "Mount Pandim 6691 first ascent claim southwest OR south ridge summit reached expedition",
+    "Pandim Berg Sikkim Erstbesteigung Versuch Südgrat unbestiegen heiliger Berg",
+    "Abruf https://www.himalayanclub.org/hj/37/12/sikkim-himalayan-expedition-1979/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_PANDIM_SOUTHEAST_RIDGE_NORMAL_ROUTE",
+   "name": "Südgrat, Versuch 1978 (in der Liste als Südostgrat)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1978,
+   "erstbegeher": "Durgapur Mountaineers Association, gescheitert",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Fels IV, Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Prek-Chu-Tal unter der Westwand",
+     "lat": 27.57,
+     "lon": 88.185,
+     "z": 4206,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter dem Südgrat",
+     "lat": 27.56083,
+     "lon": 88.20806,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat",
+     "lat": 27.56722,
+     "lon": 88.21417,
+     "z": 5800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch zum Fuß des Südgrats",
+     "von_z": 4206,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/13/10/expeditions-13"
+    },
+    {
+     "name": "Unterer Südgrat",
+     "von_z": 5000,
+     "bis_z": 5800,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/13/10/expeditions-13"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/37/12/sikkim-himalayan-expedition-1979/",
+    "https://himalayanclub.org/hj/13/10/expeditions-13"
+   ],
+   "offen": "Die Liste nennt eine Normalroute von 1955 mit einem Erstbegeher. Dafür gibt es keinen Beleg, der Gipfel gilt nach den gelesenen Berichten als nicht bestiegen. 1940 wurde der Südgrat als beste Möglichkeit empfohlen, 1978 scheiterte dort ein Versuch, die Höhe ist unbekannt.",
+   "gesucht": [
+    "Pandim Sikkim climbing history first ascent southeast ridge west face expedition",
+    "Mount Pandim 6691 first ascent claim southwest OR south ridge summit reached expedition",
+    "Pandim Berg Sikkim Erstbesteigung Versuch Südgrat unbestiegen heiliger Berg",
+    "Abruf https://www.himalayanclub.org/hj/37/12/sikkim-himalayan-expedition-1979/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_PANDIM_WEST_FACE",
+   "name": "Westwand (keine Begehung bekannt)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "niemand bekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keiner",
+   "grad_uiaa": "Eis bis 70 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Prek-Chu-Tal unter der Westwand",
+     "lat": 27.57,
+     "lon": 88.185,
+     "z": 4206,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand",
+     "lat": 27.57528,
+     "lon": 88.20111,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängegletscher in der Westwand",
+     "lat": 27.57528,
+     "lon": 88.20944,
+     "z": 5800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 4206,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/12/sikkim-himalayan-expedition-1979/"
+    },
+    {
+     "name": "Lawinengefegte Wand bis zum Hängegletscher (nicht geklettert)",
+     "von_z": 5000,
+     "bis_z": 5800,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/37/12/sikkim-himalayan-expedition-1979/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/37/12/sikkim-himalayan-expedition-1979/"
+   ],
+   "offen": "Die Liste nennt eine Begehung von 1965. Kein Bericht belegt eine Begehung oder auch nur einen Versuch. Die Linie ist reine Schätzung.",
+   "gesucht": [
+    "Pandim Sikkim climbing history first ascent southeast ridge west face expedition",
+    "Mount Pandim 6691 first ascent claim southwest OR south ridge summit reached expedition",
+    "Pandim Berg Sikkim Erstbesteigung Versuch Südgrat unbestiegen heiliger Berg",
+    "Abruf https://www.himalayanclub.org/hj/37/12/sikkim-himalayan-expedition-1979/",
+    "Abruf https://himalayanclub.org/hj/13/10/expeditions-13"
+   ],
+   "vor_1963": null,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PANDIM_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südgrat (noch nicht vollendet)",
+   "art": "ATTEMPT",
+   "wichtig": "A",
+   "jahr": 1978,
+   "erstbegeher": "Durgapur Mountaineers Association, gescheitert",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Fels IV, Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Prek-Chu-Tal unter der Westwand",
+     "lat": 27.57,
+     "lon": 88.185,
+     "z": 4206,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter dem Südgrat",
+     "lat": 27.56083,
+     "lon": 88.20806,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat",
+     "lat": 27.56722,
+     "lon": 88.21417,
+     "z": 5800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch zum Fuß des Südgrats",
+     "von_z": 4206,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/13/10/expeditions-13"
+    },
+    {
+     "name": "Unterer Südgrat",
+     "von_z": 5000,
+     "bis_z": 5800,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/13/10/expeditions-13"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/37/12/sikkim-himalayan-expedition-1979/",
+    "https://himalayanclub.org/hj/13/10/expeditions-13"
+   ],
+   "offen": "Kein Weg auf den Gipfel ist belegt. Der Südgrat wurde als beste Möglichkeit empfohlen.",
+   "gesucht": [
+    "Pandim Sikkim climbing history first ascent southeast ridge west face expedition",
+    "Mount Pandim 6691 first ascent claim southwest OR south ridge summit reached expedition",
+    "Pandim Berg Sikkim Erstbesteigung Versuch Südgrat unbestiegen heiliger Berg",
+    "Abruf https://www.himalayanclub.org/hj/37/12/sikkim-himalayan-expedition-1979/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true,
+   "gleich_wie": "ROUTE_PANDIM_SOUTHEAST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_PANDIM_ABSTIEG",
+   "name": "Abstieg: Südgrat",
+   "art": "ATTEMPT",
+   "wichtig": "A",
+   "jahr": 1978,
+   "erstbegeher": "Durgapur Mountaineers Association, gescheitert",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Fels IV, Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Prek-Chu-Tal unter der Westwand",
+     "lat": 27.57,
+     "lon": 88.185,
+     "z": 4206,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter dem Südgrat",
+     "lat": 27.56083,
+     "lon": 88.20806,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat",
+     "lat": 27.56722,
+     "lon": 88.21417,
+     "z": 5800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch zum Fuß des Südgrats",
+     "von_z": 4206,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/13/10/expeditions-13"
+    },
+    {
+     "name": "Unterer Südgrat",
+     "von_z": 5000,
+     "bis_z": 5800,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/13/10/expeditions-13"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/37/12/sikkim-himalayan-expedition-1979/",
+    "https://himalayanclub.org/hj/13/10/expeditions-13"
+   ],
+   "offen": "Abstieg vom Umkehrpunkt über denselben Grat.",
+   "gesucht": [
+    "Pandim Sikkim climbing history first ascent southeast ridge west face expedition",
+    "Mount Pandim 6691 first ascent claim southwest OR south ridge summit reached expedition",
+    "Pandim Berg Sikkim Erstbesteigung Versuch Südgrat unbestiegen heiliger Berg",
+    "Abruf https://www.himalayanclub.org/hj/37/12/sikkim-himalayan-expedition-1979/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true,
+   "gleich_wie": "ROUTE_PANDIM_SOUTHEAST_RIDGE_NORMAL_ROUTE"
+  }
+ ],
+ "bemerkung_orte": "Lagerhöhen stammen aus den Berichten, wo dort genannt. Die Lagen sind am Höhengitter geschätzt, nur die Gipfel haben feste Koordinaten. Baujahre gibt es nicht, es sind Lagerplätze.",
+ "bemerkung_fehlend": "Fehlt: Für den Pandim ist keine Besteigung belegt. Alle Linien sind Versuche oder ungeklettert. Fehlt: Höhepunkt des Versuchs von 1978."
+}

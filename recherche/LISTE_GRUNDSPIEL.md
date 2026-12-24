@@ -25,14 +25,14 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Kangchenjunga (8586 m), 7, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA.json`
 - [x] Yalung Kang (8505 m), 1, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_YALUNG_KANG.json`
 - [x] Kabru South (7318 m), 2, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KABRU_SOUTH.json`
-- [ ] Siniolchu (6888 m), 2, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_SINIOLCHU.json`
+- [x] Siniolchu (6888 m), 2, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_SINIOLCHU.json`
 - [x] Kangchenjunga South (8476 m), 1, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA_SOUTH.json`
 - [x] Kangchenjunga Central (8473 m), 1, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA_CENTRAL.json`
 - [x] Kabru (7412 m), 3, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KABRU.json`
-- [ ] Jongsang (7462 m), 2, `recherche/massiv_210/OBJ_HIMALAYA_KANGCHENJUNGA_JANAK_HIMAL_JONGSANG.json`
-- [ ] Domo (7447 m), 2, `recherche/massiv_210/OBJ_HIMALAYA_KANGCHENJUNGA_JANAK_HIMAL_DOMO.json`, dazu die 3 Einträge von Dome Kang, das hier als Teil von Domo zählt
-- [ ] Nepal Peak (7177 m), 2, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_NEPAL_PEAK.json`
-- [ ] Pandim (6691 m), 2, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_PANDIM.json`
+- [x] Jongsang (7462 m), 2, `recherche/massiv_210/OBJ_HIMALAYA_KANGCHENJUNGA_JANAK_HIMAL_JONGSANG.json`
+- [x] Domo (7447 m), 2, `recherche/massiv_210/OBJ_HIMALAYA_KANGCHENJUNGA_JANAK_HIMAL_DOMO.json`, dazu die 3 Einträge von Dome Kang, das hier als Teil von Domo zählt
+- [x] Nepal Peak (7177 m), 2, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_NEPAL_PEAK.json`
+- [x] Pandim (6691 m), 2, `recherche/massiv_95/OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_PANDIM.json`
 
 ## Stück 127.1 Manaslu Himal (4 Ziele, 14 Einträge)
 

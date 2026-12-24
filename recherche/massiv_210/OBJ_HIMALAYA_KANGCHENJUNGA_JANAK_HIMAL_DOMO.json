@@ -1,0 +1,1169 @@
+{
+ "ziel": "OBJ_HIMALAYA_KANGCHENJUNGA_JANAK_HIMAL_DOMO",
+ "name": "Domo",
+ "hoehe": 7447,
+ "lat": 27.87646,
+ "lon": 88.14765,
+ "gestein": [
+  {
+   "was": "Gipfelplateau",
+   "gestein": "Fels unter Firn, Gestein in den Berichten nicht genannt",
+   "fest": "normal",
+   "quelle": "https://www.himalayanclub.org/hj/68/7/climbs-in-the-shadow-of-the-sleeping-buddha/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Lager am Gletscher nordwestlich des Berges",
+   "lat": 27.912,
+   "lon": 88.115,
+   "z": 5600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://paperspast.natlib.govt.nz/newspapers/TDN19300821.2.127"
+  },
+  {
+   "art": "lager",
+   "name": "Lager auf dem Nordwestgrat bei 6.400 m",
+   "lat": 27.89639,
+   "lon": 88.11917,
+   "z": 6400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://paperspast.natlib.govt.nz/newspapers/TDN19300821.2.127"
+  },
+  {
+   "art": "markant",
+   "name": "Nordwestgrat unter dem Gipfelaufbau",
+   "lat": 27.88556,
+   "lon": 88.12556,
+   "z": 7000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://paperspast.natlib.govt.nz/newspapers/TDN19300821.2.127"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Domo",
+   "lat": 27.87646,
+   "lon": 88.14765,
+   "z": 7447,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/remembering-gunter-oskar-dyhrenfurth/"
+  },
+  {
+   "art": "markant",
+   "name": "Schulter unter dem Jongsang",
+   "lat": 27.88167,
+   "lon": 88.13694,
+   "z": 7350,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/remembering-gunter-oskar-dyhrenfurth/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Pangpema",
+   "lat": 27.8,
+   "lon": 88.135,
+   "z": 5050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12201032302"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am Jongsang-Gletscher",
+   "lat": 27.83833,
+   "lon": 88.15667,
+   "z": 5525,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201212295"
+  },
+  {
+   "art": "scharte",
+   "name": "Jongsang La",
+   "lat": 27.86083,
+   "lon": 88.17167,
+   "z": 6145,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201212295"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 auf der Westseite des Gletschers",
+   "lat": 27.85,
+   "lon": 88.1475,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12201032302"
+  },
+  {
+   "art": "markant",
+   "name": "Großes Couloir in der Südostwand",
+   "lat": 27.86861,
+   "lon": 88.15194,
+   "z": 6700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12201032302"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 auf dem Plateau",
+   "lat": 27.87472,
+   "lon": 88.15,
+   "z": 7200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12201032302"
+  },
+  {
+   "art": "gipfel",
+   "name": "Dome Kang",
+   "lat": 27.8725,
+   "lon": 88.157,
+   "z": 7264,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12201032302"
+  },
+  {
+   "art": "markant",
+   "name": "Höchstes Lager am Grat",
+   "lat": 27.866,
+   "lon": 88.166,
+   "z": 6874,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201212295"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen Dome Kang und Jongsang",
+   "lat": 27.87556,
+   "lon": 88.14917,
+   "z": 7257,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201212295"
+  },
+  {
+   "art": "markant",
+   "name": "Umkehrpunkt am Ostgrat",
+   "lat": 27.862,
+   "lon": 88.167,
+   "z": 6700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12201032302"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_DOMO_JONGSANG_PLATEAU_TRAVERSE",
+   "name": "Über den Jongsang und das Plateau (1930)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "erstbegeher": "Günter Oskar Dyhrenfurth und Lewa Sherpa am 8. Juni 1930",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 45 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Gletscher nordwestlich des Berges",
+     "lat": 27.912,
+     "lon": 88.115,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf dem Nordwestgrat bei 6.400 m",
+     "lat": 27.89639,
+     "lon": 88.11917,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat unter dem Gipfelaufbau",
+     "lat": 27.88556,
+     "lon": 88.12556,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter unter dem Jongsang",
+     "lat": 27.88167,
+     "lon": 88.13694,
+     "z": 7350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Domo",
+     "lat": 27.87646,
+     "lon": 88.14765,
+     "z": 7447,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Hang auf den Nordwestgrat",
+     "von_z": 5600,
+     "bis_z": 6400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://paperspast.natlib.govt.nz/newspapers/TDN19300821.2.127"
+    },
+    {
+     "name": "Nordwestgrat des Jongsang",
+     "von_z": 6400,
+     "bis_z": 7000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://paperspast.natlib.govt.nz/newspapers/TDN19300821.2.127"
+    },
+    {
+     "name": "Grat bis unter den Jongsang",
+     "von_z": 7000,
+     "bis_z": 7350,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/remembering-gunter-oskar-dyhrenfurth/"
+    },
+    {
+     "name": "Über das Plateau zum Domo",
+     "von_z": 7350,
+     "bis_z": 7447,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/remembering-gunter-oskar-dyhrenfurth/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/remembering-gunter-oskar-dyhrenfurth/",
+    "https://en.wikipedia.org/wiki/Jongsong_Peak"
+   ],
+   "offen": "Der Weg ging über den Jongsang-Gipfel, hier an der Schulter vorbeigezeichnet, weil die Höhe sonst wieder abfällt.",
+   "gesucht": [
+    "Jongsang Peak 1930 first ascent Hoerlin Schneider route north ridge Domo Peak Dome Kang climbing history southeast ridge 2012",
+    "Abruf https://publications.americanalpineclub.org/articles/13201212295",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Kangchenjunga%201930.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DOMO_SOUTHEAST_RIDGE",
+   "name": "Südostgrat vom Jongsang La (2012)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2012,
+   "erstbegeher": "Pradeep Sahoo, Ang Dorji Sherpa und Phurba Sherpa am 30. September 2012",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad, mit Fixseilen",
+   "grad_uiaa": "Fels V, Eis bis 55 Grad (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Jongsang-Gletscher",
+     "lat": 27.83833,
+     "lon": 88.15667,
+     "z": 5525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jongsang La",
+     "lat": 27.86083,
+     "lon": 88.17167,
+     "z": 6145,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchstes Lager am Grat",
+     "lat": 27.866,
+     "lon": 88.166,
+     "z": 6874,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Dome Kang und Jongsang",
+     "lat": 27.87556,
+     "lon": 88.14917,
+     "z": 7257,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Domo",
+     "lat": 27.87646,
+     "lon": 88.14765,
+     "z": 7447,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Jongsang La",
+     "von_z": 5525,
+     "bis_z": 6145,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212295"
+    },
+    {
+     "name": "Rinne, 200 m Bruchfels 40 bis 50 Grad und 200 m steiler, loser Felsturm",
+     "von_z": 6145,
+     "bis_z": 6874,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212295"
+    },
+    {
+     "name": "Grat zum Sattel",
+     "von_z": 6874,
+     "bis_z": 7257,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212295"
+    },
+    {
+     "name": "Messerscharfer Südostgrat",
+     "von_z": 7257,
+     "bis_z": 7447,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212295"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201212295",
+    "https://www.himalayanclub.org/hj/68/7/climbs-in-the-shadow-of-the-sleeping-buddha/",
+    "https://en.wikipedia.org/wiki/Jongsong_Peak"
+   ],
+   "offen": "Grade aus der Beschreibung geschätzt.",
+   "gesucht": [
+    "Jongsang Peak 1930 first ascent Hoerlin Schneider route north ridge Domo Peak Dome Kang climbing history southeast ridge 2012",
+    "Abruf https://publications.americanalpineclub.org/articles/13201212295",
+    "Abruf https://publications.americanalpineclub.org/articles/12201032302"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_DOME_KANG_SOUTH_CORRIDOR_TO_EAST",
+   "name": "Dome Kang über das Couloir der Südostwand (2009)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2009,
+   "erstbegeher": "Carlos Soria, Tente Lagunilla, Chang Dawa, Karma Gyalzen und Sonam am 28. April 2009",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV+ bis V",
+   "grad_uiaa": "IV+ bis V, Eis bis 65 Grad (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager Pangpema",
+     "lat": 27.8,
+     "lon": 88.135,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Basislager am Jongsang-Gletscher",
+     "lat": 27.83833,
+     "lon": 88.15667,
+     "z": 5525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf der Westseite des Gletschers",
+     "lat": 27.85,
+     "lon": 88.1475,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Couloir in der Südostwand",
+     "lat": 27.86861,
+     "lon": 88.15194,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf dem Plateau",
+     "lat": 27.87472,
+     "lon": 88.15,
+     "z": 7200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dome Kang",
+     "lat": 27.8725,
+     "lon": 88.157,
+     "z": 7264,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg vom Pangpema zum Gletscherlager",
+     "von_z": 5050,
+     "bis_z": 5525,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201032302"
+    },
+    {
+     "name": "Gletscher zum Lager 1",
+     "von_z": 5525,
+     "bis_z": 6200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201032302"
+    },
+    {
+     "name": "Großes Couloir der Südostwand, oben vereiste Mixedstellen IV+ bis V, 1.500 m Fixseil",
+     "von_z": 6200,
+     "bis_z": 7200,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201032302"
+    },
+    {
+     "name": "Über das Plateau zum Dome Kang",
+     "von_z": 7200,
+     "bis_z": 7264,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201032302"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12201032302",
+    "https://himalayan-database.climbing-history.org/expedition/DOMK09101/2009"
+   ],
+   "offen": "Das Couloir wurde nach dem Bericht zuerst 2001 von zwei Slowenen geklettert. Gipfel ist der Dome Kang, nicht der Domo.",
+   "gesucht": [
+    "Jongsang Peak 1930 first ascent Hoerlin Schneider route north ridge Domo Peak Dome Kang climbing history southeast ridge 2012",
+    "Dome Kang 2009 Carlos Soria cumbre corredor cara sureste",
+    "Dome Kang Himalayan Database expeditions 2004 2006 east ridge attempt Soria",
+    "Abruf https://publications.americanalpineclub.org/articles/12201032302"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_DOME_KANG_EAST_SOUTHEAST_RIDGE",
+   "name": "Dome Kang, Versuche am Ostsüdostgrat (2004 und 2006)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2004,
+   "erstbegeher": "Spanische Gruppe unter Carlos Soria: 2004 bis rund 6.500 m, 2006 bis rund 6.700 m",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Fels III, Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Jongsang-Gletscher",
+     "lat": 27.83833,
+     "lon": 88.15667,
+     "z": 5525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jongsang La",
+     "lat": 27.86083,
+     "lon": 88.17167,
+     "z": 6145,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt am Ostgrat",
+     "lat": 27.862,
+     "lon": 88.167,
+     "z": 6700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Jongsang La",
+     "von_z": 5525,
+     "bis_z": 6145,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201032302"
+    },
+    {
+     "name": "Ostgrat, gefährlich, Umkehr",
+     "von_z": 6145,
+     "bis_z": 6700,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201032302"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12201032302",
+    "https://himalayan-database.climbing-history.org/expedition/DOMK04101/2004"
+   ],
+   "offen": "Die spanischen Versuche erreichten den Gipfel nicht. Die Liste nennt 6.650 m, der Bericht rund 6.500 und 6.700 m.",
+   "gesucht": [
+    "Jongsang Peak 1930 first ascent Hoerlin Schneider route north ridge Domo Peak Dome Kang climbing history southeast ridge 2012",
+    "Dome Kang 2009 Carlos Soria cumbre corredor cara sureste",
+    "Dome Kang Himalayan Database expeditions 2004 2006 east ridge attempt Soria",
+    "Abruf https://publications.americanalpineclub.org/articles/12201032302"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_DOME_KANG_SOUTH_FACESOUTHEAST_RIDGE",
+   "name": "Dome Kang, Versuch von Süden (2006)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2006,
+   "erstbegeher": "ein Versuch ohne Gipfel, Einzelheiten unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Jongsang-Gletscher",
+     "lat": 27.83833,
+     "lon": 88.15667,
+     "z": 5525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf der Westseite des Gletschers",
+     "lat": 27.85,
+     "lon": 88.1475,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Couloir in der Südostwand",
+     "lat": 27.86861,
+     "lon": 88.15194,
+     "z": 6700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Lager 1",
+     "von_z": 5525,
+     "bis_z": 6200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201032302"
+    },
+    {
+     "name": "Südseite bis zum Umkehrpunkt (Höhe geschätzt)",
+     "von_z": 6200,
+     "bis_z": 6700,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201032302"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12201032302",
+    "https://himalayan-database.climbing-history.org/peak/DOMK"
+   ],
+   "offen": "Die Himalayan Database führt 2006 Südwand und Südostgrat ohne Gipfel (4. Oktober). Der spanische Bericht nennt nur den Ostgrat. Verlauf geschätzt.",
+   "gesucht": [
+    "Jongsang Peak 1930 first ascent Hoerlin Schneider route north ridge Domo Peak Dome Kang climbing history southeast ridge 2012",
+    "Dome Kang 2009 Carlos Soria cumbre corredor cara sureste",
+    "Dome Kang Himalayan Database expeditions 2004 2006 east ridge attempt Soria",
+    "Abruf https://publications.americanalpineclub.org/articles/12201032302"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_DOME_KANG_OSTSEITE_AUS_SATTEL_2012",
+   "name": "Dome Kang über den Sattel zum Jongsang (2012)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2012,
+   "erstbegeher": "Dawa Sherpa und Rajib Mondal am 29. September 2012",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad, mit Fixseilen",
+   "grad_uiaa": "Fels V, Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Jongsang-Gletscher",
+     "lat": 27.83833,
+     "lon": 88.15667,
+     "z": 5525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jongsang La",
+     "lat": 27.86083,
+     "lon": 88.17167,
+     "z": 6145,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchstes Lager am Grat",
+     "lat": 27.866,
+     "lon": 88.166,
+     "z": 6874,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Dome Kang und Jongsang",
+     "lat": 27.87556,
+     "lon": 88.14917,
+     "z": 7257,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dome Kang",
+     "lat": 27.8725,
+     "lon": 88.157,
+     "z": 7264,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Jongsang-Gletscher und Jongsang La",
+     "von_z": 5525,
+     "bis_z": 5525,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212295"
+    },
+    {
+     "name": "Rinne und loser Felsturm wie beim Domo",
+     "von_z": 5525,
+     "bis_z": 6874,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212295"
+    },
+    {
+     "name": "Grat zum Sattel",
+     "von_z": 6874,
+     "bis_z": 7257,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212295"
+    },
+    {
+     "name": "Vom Sattel nach Osten zum Dome Kang, 35 Minuten",
+     "von_z": 7257,
+     "bis_z": 7264,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212295"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201212295",
+    "https://en.wikipedia.org/wiki/Jongsong_Peak",
+    "https://himalayan-database.climbing-history.org/peak/DOMK"
+   ],
+   "offen": "Zweite Besteigung des Dome Kang auf neuem Weg. Grade aus der Beschreibung geschätzt.",
+   "gesucht": [
+    "Jongsang Peak 1930 first ascent Hoerlin Schneider route north ridge Domo Peak Dome Kang climbing history southeast ridge 2012",
+    "Dome Kang 2009 Carlos Soria cumbre corredor cara sureste",
+    "Dome Kang Himalayan Database expeditions 2004 2006 east ridge attempt Soria",
+    "Abruf https://publications.americanalpineclub.org/articles/13201212295"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_DOMO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: über den Jongsang und das Plateau",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "erstbegeher": "Günter Oskar Dyhrenfurth und Lewa Sherpa am 8. Juni 1930",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 45 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Gletscher nordwestlich des Berges",
+     "lat": 27.912,
+     "lon": 88.115,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf dem Nordwestgrat bei 6.400 m",
+     "lat": 27.89639,
+     "lon": 88.11917,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat unter dem Gipfelaufbau",
+     "lat": 27.88556,
+     "lon": 88.12556,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter unter dem Jongsang",
+     "lat": 27.88167,
+     "lon": 88.13694,
+     "z": 7350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Domo",
+     "lat": 27.87646,
+     "lon": 88.14765,
+     "z": 7447,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Hang auf den Nordwestgrat",
+     "von_z": 5600,
+     "bis_z": 6400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://paperspast.natlib.govt.nz/newspapers/TDN19300821.2.127"
+    },
+    {
+     "name": "Nordwestgrat des Jongsang",
+     "von_z": 6400,
+     "bis_z": 7000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://paperspast.natlib.govt.nz/newspapers/TDN19300821.2.127"
+    },
+    {
+     "name": "Grat bis unter den Jongsang",
+     "von_z": 7000,
+     "bis_z": 7350,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/remembering-gunter-oskar-dyhrenfurth/"
+    },
+    {
+     "name": "Über das Plateau zum Domo",
+     "von_z": 7350,
+     "bis_z": 7447,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/remembering-gunter-oskar-dyhrenfurth/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/remembering-gunter-oskar-dyhrenfurth/",
+    "https://en.wikipedia.org/wiki/Jongsong_Peak"
+   ],
+   "offen": "Weg der Erstbesteiger. Dass er der leichteste ist, ist eine Einschätzung.",
+   "gesucht": [
+    "Jongsang Peak 1930 first ascent Hoerlin Schneider route north ridge Domo Peak Dome Kang climbing history southeast ridge 2012",
+    "Abruf https://publications.americanalpineclub.org/articles/13201212295",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Kangchenjunga%201930.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_DOMO_JONGSANG_PLATEAU_TRAVERSE"
+  },
+  {
+   "id": "MM_NEU_DOMO_ABSTIEG",
+   "name": "Abstieg: Plateau und Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "erstbegeher": "Günter Oskar Dyhrenfurth und Lewa Sherpa am 8. Juni 1930",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 45 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Gletscher nordwestlich des Berges",
+     "lat": 27.912,
+     "lon": 88.115,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf dem Nordwestgrat bei 6.400 m",
+     "lat": 27.89639,
+     "lon": 88.11917,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat unter dem Gipfelaufbau",
+     "lat": 27.88556,
+     "lon": 88.12556,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter unter dem Jongsang",
+     "lat": 27.88167,
+     "lon": 88.13694,
+     "z": 7350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Domo",
+     "lat": 27.87646,
+     "lon": 88.14765,
+     "z": 7447,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Hang auf den Nordwestgrat",
+     "von_z": 5600,
+     "bis_z": 6400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://paperspast.natlib.govt.nz/newspapers/TDN19300821.2.127"
+    },
+    {
+     "name": "Nordwestgrat des Jongsang",
+     "von_z": 6400,
+     "bis_z": 7000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://paperspast.natlib.govt.nz/newspapers/TDN19300821.2.127"
+    },
+    {
+     "name": "Grat bis unter den Jongsang",
+     "von_z": 7000,
+     "bis_z": 7350,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/remembering-gunter-oskar-dyhrenfurth/"
+    },
+    {
+     "name": "Über das Plateau zum Domo",
+     "von_z": 7350,
+     "bis_z": 7447,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/remembering-gunter-oskar-dyhrenfurth/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/remembering-gunter-oskar-dyhrenfurth/",
+    "https://en.wikipedia.org/wiki/Jongsong_Peak"
+   ],
+   "offen": "Abstieg über den Aufstiegsweg.",
+   "gesucht": [
+    "Jongsang Peak 1930 first ascent Hoerlin Schneider route north ridge Domo Peak Dome Kang climbing history southeast ridge 2012",
+    "Abruf https://publications.americanalpineclub.org/articles/13201212295",
+    "Abruf https://www.himalaya-info.org/PDF-Dateien/Kangchenjunga%201930.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_DOMO_JONGSANG_PLATEAU_TRAVERSE"
+  }
+ ],
+ "bemerkung_orte": "Lagerhöhen stammen aus den Berichten, wo dort genannt. Die Lagen sind am Höhengitter geschätzt, nur die Gipfel haben feste Koordinaten. Baujahre gibt es nicht, es sind Lagerplätze.",
+ "bemerkung_fehlend": "Die drei Einträge zum Dome Kang (7.264 m) stehen hier mit, er zählt als Teil des Domo. Fehlt: Grade für 1930 und 2012."
+}
