@@ -1,0 +1,732 @@
+{
+ "ziel": "OBJ_HIMALAYA_KISHTWAR_HIMALAYA_ARJUNA",
+ "name": "Arjuna",
+ "hoehe": 6230,
+ "lat": 33.44694,
+ "lon": 76.19222,
+ "gestein": [
+  {
+   "was": "Westwand",
+   "gestein": "Fels und Eis, Gesteinsart nicht genannt",
+   "fest": "normal",
+   "quelle": "https://americanalpineclub.org/publications/aaj/arjuna-first-ascent-by-west-face/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Arjuna",
+   "lat": 33.44694,
+   "lon": 76.19222,
+   "z": 6230,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/arjuna-first-ascent-by-west-face/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 3000 m im Kijai Nala (1983)",
+   "lat": 33.35,
+   "lon": 76.12083,
+   "z": 3000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/arjuna-first-ascent-by-west-face/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 auf 3700 m (1983)",
+   "lat": 33.38,
+   "lon": 76.15028,
+   "z": 3700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/arjuna-first-ascent-by-west-face/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 auf 4600 m unter der Westwand",
+   "lat": 33.43361,
+   "lon": 76.18,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/arjuna-first-ascent-by-west-face/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 4008 m westlich am Gletscher (2017)",
+   "lat": 33.39556,
+   "lon": 76.15417,
+   "z": 4008,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/kijai-nala-peak-6038m-north-ridge-arjuna-west-face/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_ARJUNA_CENTRAL_WEST_FACE_BUTTRESS_FIRST_ASCENT_ROUTE",
+   "name": "Mittelpfeiler der Westwand (polnische Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": "Mirosław Dąsal, Jerzy Barszczewski und Zbigniew Skierski (Polen), 18. August 1983",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kamin UIAA V+ A2, 49 schwere Seillängen",
+   "grad_uiaa": "V+ A2, gerechnet VII",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager 3000 m im Kijai Nala (1983)",
+     "lat": 33.35,
+     "lon": 76.12083,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf 3700 m (1983)",
+     "lat": 33.38,
+     "lon": 76.15028,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf 4600 m unter der Westwand",
+     "lat": 33.43361,
+     "lon": 76.18,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstiegskamin des Mittelpfeilers",
+     "lat": 33.44556,
+     "lon": 76.18389,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turm auf dem Pfeiler",
+     "lat": 33.44639,
+     "lon": 76.18806,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkante mit Eis, Rissen und Platten",
+     "lat": 33.44667,
+     "lon": 76.19028,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Arjuna",
+     "lat": 33.44694,
+     "lon": 76.19222,
+     "z": 6230,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg im Kijai Nala und Gletscher bis unter die Wand",
+     "von_z": 3000,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/arjuna-first-ascent-by-west-face/"
+    },
+    {
+     "name": "Firnfeld zum Einstieg",
+     "von_z": 4600,
+     "bis_z": 4900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/arjuna-first-ascent-by-west-face/"
+    },
+    {
+     "name": "Zustiegskamin, 110 m mit Fixseil",
+     "von_z": 4900,
+     "bis_z": 5100,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/arjuna-first-ascent-by-west-face/"
+    },
+    {
+     "name": "Pfeiler bis zum Turm",
+     "von_z": 5100,
+     "bis_z": 5450,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/arjuna-first-ascent-by-west-face/"
+    },
+    {
+     "name": "Eis, Risse und Platten auf der Pfeilerkante",
+     "von_z": 5450,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/arjuna-first-ascent-by-west-face/"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 6000,
+     "bis_z": 6230,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/arjuna-first-ascent-by-west-face/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/arjuna-first-ascent-by-west-face/",
+    "https://americanalpineclub.org/publications/aaj/kijai-nala-peak-6038m-north-ridge-arjuna-west-face/",
+    "https://www.planetmountain.com/en/news/alpinism/new-climbs-in-the-kishtwar-himalaya-by-ales-cesen-marko-prezelj-urban-novak.html"
+   ],
+   "offen": "Jahr, Datum, Namen, Lagerhöhen, Kamin V+ A2 und 49 Längen belegt. Grade oberhalb des Kamins geschätzt. Parallel stiegen Bender und Przemysław Piasecki im Alpinstil nur auf den Südgipfel (rund 6100 m), dort auch der Südostgrat 1981 und der Südwestpfeiler Gandiva 2017; diese Linien enden nicht auf dem Hauptgipfel und sind nicht aufgenommen. Lage geschätzt.",
+   "gesucht": [
+    "Arjuna 6230 m Kishtwar first ascent 1983 Polish west face buttress; All or Nothing 2016; other ascents",
+    "Arjuna Kishtwar attempt west face OR north ridge 2018 2019 2022 2023 expedition main summit",
+    "Arjuna 1983 wyprawa gdańska Kiszthwar zachodnia ściana Dąsal Barszczewski filar"
+   ]
+  },
+  {
+   "id": "MM_NEU_ARJUNA_ALL_OR_NOTHING",
+   "name": "Westwand, All or Nothing (Rinne rechts vom Pfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2017,
+   "erstbegeher": "Aleš Česen, Urban Novak und Marko Prezelj (Slowenien), 16. bis 18. Juni 2017, zweite Besteigung",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+ M7+ WI5+ A0, 1400 m",
+   "grad_uiaa": "M7+ WI5+",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager 4008 m westlich am Gletscher (2017)",
+     "lat": 33.39556,
+     "lon": 76.15417,
+     "z": 4008,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Westwand",
+     "lat": 33.44222,
+     "lon": 76.18083,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne rechts vom Mittelpfeiler",
+     "lat": 33.44472,
+     "lon": 76.18583,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Biwak unter der Schlüsselstelle",
+     "lat": 33.44583,
+     "lon": 76.18861,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Biwak drei Seillängen unter dem Grat",
+     "lat": 33.44639,
+     "lon": 76.19139,
+     "z": 6080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Arjuna",
+     "lat": 33.44694,
+     "lon": 76.19222,
+     "z": 6230,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum vorgeschobenen Lager",
+     "von_z": 4008,
+     "bis_z": 4800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kijai-nala-peak-6038m-north-ridge-arjuna-west-face/"
+    },
+    {
+     "name": "Untere Rinne aus Schnee und Eis, meist seilfrei",
+     "von_z": 4800,
+     "bis_z": 5250,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kijai-nala-peak-6038m-north-ridge-arjuna-west-face/"
+    },
+    {
+     "name": "Sechs gemischte Längen mit Nassschneerutschen",
+     "von_z": 5250,
+     "bis_z": 5600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kijai-nala-peak-6038m-north-ridge-arjuna-west-face/"
+    },
+    {
+     "name": "Drei schwere Mixedlängen, die Schlüsselstelle",
+     "von_z": 5600,
+     "bis_z": 5800,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 6,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kijai-nala-peak-6038m-north-ridge-arjuna-west-face/"
+    },
+    {
+     "name": "Steile Eislänge und sieben Schneelängen in der oberen Rinne",
+     "von_z": 5800,
+     "bis_z": 6080,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kijai-nala-peak-6038m-north-ridge-arjuna-west-face/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6080,
+     "bis_z": 6230,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/kijai-nala-peak-6038m-north-ridge-arjuna-west-face/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/kijai-nala-peak-6038m-north-ridge-arjuna-west-face/",
+    "https://www.planetmountain.com/en/news/alpinism/new-climbs-in-the-kishtwar-himalaya-by-ales-cesen-marko-prezelj-urban-novak.html",
+    "https://www.himalayanclub.org/hj/73/22/major-expeditions-to-the-indian-himalaya-2017/"
+   ],
+   "offen": "Jahr, Grad, Verlauf und Biwakreihenfolge belegt, Höhen der Biwaks und Abschnitte geschätzt. 2018 versuchten Whitney Clark und Gefährtinnen die Westwand nicht mehr, Wetter und Verhältnisse.",
+   "gesucht": [
+    "Arjuna 6230 m Kishtwar first ascent 1983 Polish west face buttress; All or Nothing 2016; other ascents",
+    "Arjuna Kishtwar attempt west face OR north ridge 2018 2019 2022 2023 expedition main summit",
+    "Arjuna 1983 wyprawa gdańska Kiszthwar zachodnia ściana Dąsal Barszczewski filar"
+   ]
+  },
+  {
+   "id": "MM_NEU_ARJUNA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Mittelpfeiler der Westwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": "Mirosław Dąsal, Jerzy Barszczewski und Zbigniew Skierski (Polen), 18. August 1983",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kamin UIAA V+ A2, 49 schwere Seillängen",
+   "grad_uiaa": "V+ A2, gerechnet VII",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager 3000 m im Kijai Nala (1983)",
+     "lat": 33.35,
+     "lon": 76.12083,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf 3700 m (1983)",
+     "lat": 33.38,
+     "lon": 76.15028,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf 4600 m unter der Westwand",
+     "lat": 33.43361,
+     "lon": 76.18,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstiegskamin des Mittelpfeilers",
+     "lat": 33.44556,
+     "lon": 76.18389,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turm auf dem Pfeiler",
+     "lat": 33.44639,
+     "lon": 76.18806,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkante mit Eis, Rissen und Platten",
+     "lat": 33.44667,
+     "lon": 76.19028,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Arjuna",
+     "lat": 33.44694,
+     "lon": 76.19222,
+     "z": 6230,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg im Kijai Nala und Gletscher bis unter die Wand",
+     "von_z": 3000,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/arjuna-first-ascent-by-west-face/"
+    },
+    {
+     "name": "Firnfeld zum Einstieg",
+     "von_z": 4600,
+     "bis_z": 4900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/arjuna-first-ascent-by-west-face/"
+    },
+    {
+     "name": "Zustiegskamin, 110 m mit Fixseil",
+     "von_z": 4900,
+     "bis_z": 5100,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/arjuna-first-ascent-by-west-face/"
+    },
+    {
+     "name": "Pfeiler bis zum Turm",
+     "von_z": 5100,
+     "bis_z": 5450,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/arjuna-first-ascent-by-west-face/"
+    },
+    {
+     "name": "Eis, Risse und Platten auf der Pfeilerkante",
+     "von_z": 5450,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/arjuna-first-ascent-by-west-face/"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 6000,
+     "bis_z": 6230,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/arjuna-first-ascent-by-west-face/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/arjuna-first-ascent-by-west-face/",
+    "https://americanalpineclub.org/publications/aaj/kijai-nala-peak-6038m-north-ridge-arjuna-west-face/",
+    "https://www.planetmountain.com/en/news/alpinism/new-climbs-in-the-kishtwar-himalaya-by-ales-cesen-marko-prezelj-urban-novak.html"
+   ],
+   "offen": "Es gibt nur zwei Linien auf den Hauptgipfel, beide sehr schwer. Der Mittelpfeiler ist hier als leichtester gewählt, weil er freie Grade um V bis VI verlangt und technisch gesichert werden kann.",
+   "gesucht": [
+    "Arjuna 6230 m Kishtwar first ascent 1983 Polish west face buttress; All or Nothing 2016; other ascents",
+    "Arjuna Kishtwar attempt west face OR north ridge 2018 2019 2022 2023 expedition main summit",
+    "Arjuna 1983 wyprawa gdańska Kiszthwar zachodnia ściana Dąsal Barszczewski filar"
+   ],
+   "gleich_wie": "ROUTE_MX_ARJUNA_CENTRAL_WEST_FACE_BUTTRESS_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_ARJUNA_ABSTIEG",
+   "name": "Abstieg: Abseilen über den Mittelpfeiler",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": "Dąsal, Barszczewski und Skierski 1983",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen der Aufstiegsroute",
+   "grad_uiaa": "abseilen",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager 3000 m im Kijai Nala (1983)",
+     "lat": 33.35,
+     "lon": 76.12083,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf 3700 m (1983)",
+     "lat": 33.38,
+     "lon": 76.15028,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf 4600 m unter der Westwand",
+     "lat": 33.43361,
+     "lon": 76.18,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstiegskamin des Mittelpfeilers",
+     "lat": 33.44556,
+     "lon": 76.18389,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turm auf dem Pfeiler",
+     "lat": 33.44639,
+     "lon": 76.18806,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkante mit Eis, Rissen und Platten",
+     "lat": 33.44667,
+     "lon": 76.19028,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Arjuna",
+     "lat": 33.44694,
+     "lon": 76.19222,
+     "z": 6230,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Nala hinab",
+     "von_z": 3000,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/arjuna-first-ascent-by-west-face/"
+    },
+    {
+     "name": "Firnfeld hinab",
+     "von_z": 4600,
+     "bis_z": 4900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/arjuna-first-ascent-by-west-face/"
+    },
+    {
+     "name": "Abseilen durch Kamin und Pfeiler",
+     "von_z": 4900,
+     "bis_z": 6230,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/arjuna-first-ascent-by-west-face/",
+     "abseilen": true,
+     "hoehe_m": 1300
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/arjuna-first-ascent-by-west-face/"
+   ],
+   "offen": "Abgeseilt über die Aufstiegsroute, das Fixseil im Kamin wurde entfernt. Abseilhöhe gerechnet.",
+   "gesucht": [
+    "Arjuna 6230 m Kishtwar first ascent 1983 Polish west face buttress; All or Nothing 2016; other ascents",
+    "Arjuna Kishtwar attempt west face OR north ridge 2018 2019 2022 2023 expedition main summit",
+    "Arjuna 1983 wyprawa gdańska Kiszthwar zachodnia ściana Dąsal Barszczewski filar"
+   ]
+  }
+ ]
+}

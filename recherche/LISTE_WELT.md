@@ -202,7 +202,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Hagshu (6515 m), 2, `recherche/massiv_189/OBJ_HIMALAYA_KISHTWAR_HIMALAYA_HAGSHU.json`
 - [x] Kishtwar Kailash (6451 m), 1, `recherche/massiv_189/OBJ_HIMALAYA_KISHTWAR_HIMALAYA_KISHTWAR_KAILASH.json`
 - [x] Brammah I (6416 m), 1, `recherche/massiv_189/OBJ_HIMALAYA_KISHTWAR_HIMALAYA_BRAMMAH_I.json`
-- [ ] Arjuna (6230 m), 1, `recherche/massiv_189/OBJ_HIMALAYA_KISHTWAR_HIMALAYA_ARJUNA.json`
+- [x] Arjuna (6230 m), 1, `recherche/massiv_189/OBJ_HIMALAYA_KISHTWAR_HIMALAYA_ARJUNA.json`
 - [ ] Kishtwar Shivling (5935 m), 1, `recherche/massiv_189/OBJ_HIMALAYA_KISHTWAR_HIMALAYA_KISHTWAR_SHIVLING.json`
 - [ ] Sickle Moon Peak (6574 m), 2, `recherche/massiv_112/OBJ_HIMALAYA_KASHMIR_HIMALAYA_SICKLE_MOON_PEAK.json`
 
