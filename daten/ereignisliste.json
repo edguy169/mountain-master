@@ -1951,7 +1951,7 @@
    ],
    "beispiel": "Hier müsste ein Band sein. Hier ist kein Band",
    "kennung": "berg.verirrt",
-   "gruppe": "Weg",
+   "gruppe": "Unterwegs",
    "haeufig": false,
    "leute": [
     "wer"
@@ -1976,7 +1976,7 @@
    ],
    "beispiel": "Der Nebel reißt auf. Ihr steht zwei Rinnen zu weit links",
    "kennung": "berg.weg_gefunden",
-   "gruppe": "Weg",
+   "gruppe": "Unterwegs",
    "haeufig": false,
    "leute": [
     "wer"
@@ -4036,7 +4036,7 @@
    ],
    "beispiel": "Du legst die Hand an den Fels, als müsste man sich vorstellen",
    "kennung": "berg.einstieg",
-   "gruppe": "Weg",
+   "gruppe": "Unterwegs",
    "haeufig": true,
    "leute": [],
    "werte": [
@@ -4060,7 +4060,7 @@
    ],
    "beispiel": "Die Hände kommen aus den Taschen",
    "kennung": "berg.wird_steiler",
-   "gruppe": "Weg",
+   "gruppe": "Unterwegs",
    "haeufig": true,
    "leute": [],
    "werte": [],
@@ -4080,7 +4080,7 @@
    ],
    "beispiel": "Du stehst auf beiden Füßen und brauchst keine Hand dafür",
    "kennung": "berg.wird_leichter",
-   "gruppe": "Weg",
+   "gruppe": "Unterwegs",
    "haeufig": true,
    "leute": [],
    "werte": [],
@@ -4101,7 +4101,7 @@
    ],
    "beispiel": "Hier kann man stehen, ohne sich festzuhalten",
    "kennung": "berg.platz_erreicht",
-   "gruppe": "Weg",
+   "gruppe": "Unterwegs",
    "haeufig": true,
    "leute": [],
    "werte": [
@@ -4124,7 +4124,7 @@
    ],
    "beispiel": "Links war es nicht. Rechts war es auch nicht",
    "kennung": "berg.weg_nicht_gefunden",
-   "gruppe": "Weg",
+   "gruppe": "Unterwegs",
    "haeufig": false,
    "leute": [],
    "werte": [],
@@ -4140,7 +4140,7 @@
    "auswahl": [],
    "beispiel": "Es ist so still, dass du dein Herz hörst",
    "kennung": "berg.ruhiger_moment",
-   "gruppe": "Weg",
+   "gruppe": "Unterwegs",
    "haeufig": true,
    "leute": [],
    "werte": [
@@ -4159,7 +4159,7 @@
    "auswahl": [],
    "beispiel": "Zuhause sagen sie, wir machen Urlaub",
    "kennung": "berg.heiterer_moment",
-   "gruppe": "Weg",
+   "gruppe": "Unterwegs",
    "haeufig": false,
    "leute": [
     "wer"
@@ -8671,7 +8671,7 @@
    "auswahl": [],
    "beispiel": "Das ist sie also, die Weiße Spinne",
    "kennung": "berg.markante_stelle",
-   "gruppe": "Weg",
+   "gruppe": "Unterwegs",
    "haeufig": false,
    "leute": [],
    "werte": [
@@ -8691,7 +8691,7 @@
    "auswahl": [],
    "beispiel": "Der Berg wird größer, und das Reden wird weniger",
    "kennung": "berg.zustieg",
-   "gruppe": "Weg",
+   "gruppe": "Unterwegs",
    "haeufig": false,
    "leute": [],
    "werte": [],
@@ -8712,7 +8712,7 @@
    ],
    "beispiel": "Hier war nie der richtige Weg",
    "kennung": "berg.verstiegen",
-   "gruppe": "Weg",
+   "gruppe": "Unterwegs",
    "haeufig": false,
    "leute": [
     "wer"
@@ -8737,7 +8737,7 @@
    ],
    "beispiel": "Andere gehen jetzt hinunter",
    "kennung": "berg.ueberschreitung",
-   "gruppe": "Weg",
+   "gruppe": "Unterwegs",
    "haeufig": false,
    "leute": [],
    "werte": [
@@ -8755,7 +8755,7 @@
    "auswahl": [],
    "beispiel": "Jetzt seid ihr beide unten",
    "kennung": "berg.beide_in_der_spalte",
-   "gruppe": "Weg",
+   "gruppe": "Unterwegs",
    "haeufig": false,
    "leute": [
     "wer"

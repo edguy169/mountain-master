@@ -81,7 +81,7 @@
   "3": "Here the mountain wants something from you.",
   "4": "You stand below it and tilt your head back. Then you tilt it back a little more.",
   "5": {"leute": "gruppe", "text": "Everybody has stopped at the same place, and everybody is looking up."},
-  "6": {"gelaende": ["Fels", "Platte", "Steile Wand", "Verschneidung", "Riss", "Kamin", "Leichter Fels", "Felsgrat"], "text": "The holds get smaller from here. You blow on your fingers and look for the first one."},
+  "6": {"gelaende": ["Platte", "Steile Wand", "Verschneidung", "Riss", "Kamin", "Leichter Fels", "Felsgrat"], "text": "The holds get smaller from here. You blow on your fingers and look for the first one."},
   "7": {"gelaende": ["Eiswand", "Steiles und dünnes Eis", "Rinne"], "text": "The ice stands up in front of you. It is the kind you do not want to fall off."},
   "8": {"gelaende": ["Dach und Überhang"], "text": "The rock comes out over your heads and stays there. That is the way."},
   "9": {"gelaende": ["Fels mit Schnee und Eis"], "text": "It is not clear if this wants to be climbed as rock or as ice. Probably both, and at the same time."},
@@ -295,7 +295,8 @@
   "3": {"leute": "gruppe", "gelaende": ["Flacher Gletscher", "Gletscherbruch"], "text": "You rope up for the glacier and leave some distance between you. Friendship is measured in rope lengths here."},
   "4": {"leute": "allein", "text": "You tie in, with nobody at the other end. The rope will only help you if you help it."},
   "5": {"leute": "allein", "text": "Rope on. It is a lot of fuss for one person, and worth it."},
-  "6": {"leute": "allein", "text": "You rope up on your own. More work, twice the way, but something to hold you."}
+  "6": {"leute": "allein", "text": "You rope up on your own. More work, twice the way, but something to hold you."},
+  "7": {"leute": "gruppe", "text": "You tie in and tug at each other's knots. It is the nearest thing to a prayer you have."}
  },
  "berg.ohne_seil": {
   "1": {"person": "du", "text": "No rope. Your hands know it, and hold each thing a little longer than they must."},
@@ -360,7 +361,7 @@
  "berg.spur_weg": {
   "1": "The trail is gone. Wind and snow have wiped the slate.",
   "2": "You look for the old track with your feet. Sometimes the ground is a little harder, sometimes it is not.",
-  "3": "Yesterday there was a path here. Today there is just white."
+  "3": "There was a path here. Now there is just white."
  },
  "berg.schnee_weich": {
   "1": "The snow has gone soft. What carried you before now lets you through.",
@@ -1406,7 +1407,7 @@
  "berg.fliegt_auf": {
   "1": {"person": "du", "text": "You have been watching {wen} for a while. {wen} is ill and has not told anybody."},
   "2": {"person": "du", "text": "{wen} thinks nobody is looking. You see the hand on the forehead, the full plate, the trembling."},
-  "3": {"person": "du", "text": "You share a tent with {wen}. You cannot hide a night like that."},
+  "3": {"person": "du", "text": "You sleep next to {wen}. Nobody can hide a night like that."},
   "4": {"person": "dich", "text": "{wer} looks at you for a long time. \"How long has this been going on?\""},
   "5": {"person": "dich", "text": "{wer} has noticed. You can stop smiling now."},
   "6": {"person": "dich", "text": "{wer} puts a hand on your forehead before you can turn away. So that is out."},
@@ -1503,7 +1504,7 @@
   "6": {"person": "er", "text": "{wer} looks up the mountain, to the place where {wen} was last seen."}
  },
  "berg.allein": {
-  "1": {"person": "du", "text": "You wish yourself good morning. You answer, to be polite."},
+  "1": {"person": "du", "zeit": ["frueh", "morgen"], "text": "You wish yourself good morning. You answer, to be polite."},
   "2": {"person": "du", "text": "Nobody here. You had been looking forward to that. It is louder than you thought."},
   "3": {"person": "du", "text": "There is no one to ask and no one to blame."},
   "4": {"person": "du", "eigenschaft": ["independent", "reserved"], "text": "Nobody wants anything from you. It could go on like this for weeks."},
@@ -1767,7 +1768,7 @@
   "5": {"person": "dich", "text": "{wer} apologises, and means it. You had a speech ready. You leave it in your pocket."},
   "6": {"person": "dich", "text": "{wer} throws you half a chocolate bar without a word. You accept."},
   "7": {"person": "er", "text": "{wer} and {wen} are talking again. Everybody else pretends not to notice."},
-  "8": {"person": "er", "text": "{wer} and {wen} shake hands. The whole camp breathes out."},
+  "8": {"person": "er", "text": "{wer} and {wen} shake hands. Everybody around them breathes out."},
   "9": {"person": "er", "text": "It is all right again between {wer} and {wen}. You can tell because they are making fun of you."}
  },
  "berg.entschuldigung_abgelehnt": {
@@ -2280,7 +2281,7 @@
   "1": {"person": "du", "text": "You call it off. You had practised the sentence, and it still comes out crooked."},
   "2": {"person": "du", "text": "It is over. You say it, and nobody contradicts you. That is almost the worst part."},
   "3": {"person": "du", "text": "You have done the sum from every side. It does not come out. You go home."},
-  "4": {"person": "er", "text": "{wer} calls the whole thing off. For a moment you can hear the stove."},
+  "4": {"person": "er", "text": "{wer} calls the whole thing off. For a moment nobody finds anything to say."},
   "5": {"person": "er", "spricht": true, "text": "We're going home. I've turned it over every way I can. We're going home."},
   "6": {"person": "er", "spricht": true, "text": "That's the end of it. Thank you, all of you. It wasn't your fault."}
  },
@@ -2296,10 +2297,12 @@
   "3": "You leave the one and take the other. {ort} it is. The mountain does not care, and you nearly do not either."
  },
  "berg.andere_gesehen": {
-  "1": "Small dots, over there. They move, so they are people.",
-  "2": "You are not alone here. Somebody is climbing over there, and from here it looks easy.",
-  "3": "A light, far off in the dark. It moves. Somebody else cannot sleep either.",
-  "4": "You see them come over the ridge, one after another, like beads on a string."
+  "1": {"zeit": ["morgen", "mittag", "nachmittag", "abend"], "text": "Small dots, over there. They move, so they are people."},
+  "2": {"zeit": ["morgen", "mittag", "nachmittag", "abend"], "text": "You are not alone here. Somebody is climbing over there, and from here it looks easy."},
+  "3": {"zeit": ["nacht"], "text": "A light, far off in the dark. It moves. Somebody else cannot sleep either."},
+  "4": {"zeit": ["morgen", "mittag", "nachmittag", "abend"], "text": "You see them come over the ridge, one after another, like beads on a string."},
+  "5": "There is somebody else on this mountain. You cannot say whether you are glad about it.",
+  "6": "You are not the only ones up here. Voices, and then a clatter of metal."
  },
  "berg.andere_gruppe": {
   "1": "You meet another party. Where from, where to, how is it up there. That is all one needs to know about people.",
@@ -2389,7 +2392,8 @@
  "berg.notruf_gehoert": {
   "1": "That was a shout. You stop. There it is again.",
   "2": "Somebody is calling, a long way off. You cannot make out the words, but you understand.",
-  "3": "A light blinks over there, stops, blinks again. That is not somebody looking for a glove."
+  "3": {"zeit": ["nacht"], "text": "A light blinks over there, stops, blinks again. That is not somebody looking for a glove."},
+  "4": "Three times, then a pause, then three times again. You know what that means, and so does everybody up here."
  },
  "berg.fremder_in_not": {
   "1": "Somebody is sitting here, all alone, and should not be. You do not know the face. It looks at you.",
@@ -2748,12 +2752,12 @@
   "7": {"stelle": ["Schwalbennest (Biwakplatz)"], "text": "The Swallow's Nest. A sill under a bulge, hardly bigger than the name, and out of the line of the stones."},
   "8": {"stelle": ["Erstes Eisfeld"], "text": "The First Icefield. From the meadows it is a white handkerchief. From here it is a face of its own."},
   "9": {"stelle": ["Zweites Eisfeld"], "text": "The Second Icefield goes on and on, grey and tilted. There is no corner on it where you could hide."},
-  "10": {"stelle": ["Todesbiwak"], "text": "Death Bivouac. The place itself is not bad at all, sheltered and nearly flat. It has only been given a hard name to carry."},
+  "10": {"stelle": ["Todesbiwak"], "text": "Death Bivouac. The place itself is not bad at all, sheltered, and with a bit of a ledge to sit on. It has only been given a hard name to carry."},
   "11": {"stelle": ["Rampe"], "text": "The Ramp climbs away to the left, a great slanting groove. The wall closes behind you here."},
   "12": {"stelle": ["Götterquergang"], "text": "The Traverse of the Gods. A narrow ledge, loose stuff on it, and under your heels almost the whole face."},
-  "13": {"stelle": ["Spinne (Weisse Spinne", " Eisfeld)"], "text": "The White Spider. An icefield with legs in every crack above it, and whatever falls up there runs down one of the legs."},
+  "13": {"stelle": ["Spinne (Weisse Spinne, Eisfeld)"], "text": "The White Spider. An icefield with legs in every crack above it, and whatever falls up there runs down one of the legs."},
   "14": {"stelle": ["Ausstiegsrisse"], "text": "The Exit Cracks. Everybody down there thinks that now it is as good as done. Nobody down here does."},
-  "15": {"stelle": ["Rote Fluh (helle", " überhängende Wand)"], "text": "The Rote Fluh leans out over everything, bright and smooth. Even the snow does not find a place on it."},
+  "15": {"stelle": ["Rote Fluh (helle, überhängende Wand)"], "text": "The Rote Fluh leans out over everything, bright and smooth. Even the snow does not find a place on it."},
   "16": {"stelle": ["Stollenloch (Fenster des Bahntunnels in der Nordwand)"], "text": "A wooden door in the middle of the north face. Behind it is the railway. It is the oddest door you have ever stood in front of."},
   "17": {"stelle": ["Grosser Turm (Gendarm im Mittellegigrat)"], "text": "The Great Tower stands across the ridge like a gatekeeper. You will have to have a word with it."},
   "18": {"stelle": ["Rotbrätt (Gratturm im Nordwestgrat)"], "text": "The Rotbrätt, a red tower set on the ridge. It looks as though somebody had put it there to keep people off."},
@@ -2859,7 +2863,7 @@
   "3": "You compare what you see with what you heard. One of the two is not true, and you are standing on the other."
  },
  "berg.posten_frei": {
-  "1": "Nobody is sitting at the radio. It crackles away to itself.",
+  "1": "There is an empty place in camp where somebody ought to be working.",
   "2": "There is a job in camp that nobody is doing. Everybody has noticed, and everybody thinks somebody else will.",
   "3": "The stool is empty. Somebody has to take over there, or it will stay undone."
  },

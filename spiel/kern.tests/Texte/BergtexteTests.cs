@@ -1,0 +1,287 @@
+using System.Text.Json;
+using System.Text.RegularExpressions;
+using MountainMaster.Kern;
+using MountainMaster.Kern.Entscheiden;
+
+namespace MountainMaster.Tests.Bergsaetze;
+
+/// <summary>Die Texte der Ereignisse am Berg (S5.2, P39, P258). Liste in daten/ereignisliste.json, Sätze in spiel/texte/berg.en.json, Kennungen von S4a in Bergereignis.cs.</summary>
+public static class BergtexteTests
+{
+    private sealed record Eintrag(string Kennung, bool Haeufig, string[] Leute, string[] Werte, string[] Person, string? Nach);
+
+    private static readonly string Wurzel = Ort.Wurzel();
+    private static readonly Lazy<Spielkern> K = new(() => { var k = new Spielkern(Wurzel, 1); k.Starte(); return k; });
+    private static Bergtexte Berg => K.Value.Texte.Berg;
+    private static readonly Lazy<Dictionary<string, Eintrag>> L = new(LiesListe);
+    private static readonly Regex Luecke = new(@"\{([^}]*)\}", RegexOptions.Compiled);
+
+    private static Dictionary<string, Eintrag> LiesListe()
+    {
+        var d = new Dictionary<string, Eintrag>();
+        foreach (var e in Json("daten/ereignisliste.json").GetProperty("ereignisse").EnumerateArray())
+        {
+            if (!e.TryGetProperty("kennung", out var k)) continue;
+            string[] T(string n) => e.GetProperty(n).EnumerateArray().Select(x => x.GetString()!).ToArray();
+            Ist.Wahr(d.TryAdd(k.GetString()!, new(k.GetString()!, e.GetProperty("haeufig").GetBoolean(), T("leute"), T("werte"), T("person"), e.TryGetProperty("unterschieden_nach", out var n) ? n.GetString() : null)), "jede Kennung steht nur einmal in der Liste: " + k);
+            Ist.Wahr(T("regel").Length > 0 && e.GetProperty("wann").GetString()!.Length > 0 && e.GetProperty("beispiel").GetString()!.Length > 0, "Regel, Anlass und Beispiel sind ausgefüllt: " + k);
+        }
+        return d;
+    }
+
+    private static JsonElement Json(string datei) { using var doc = JsonDocument.Parse(File.ReadAllBytes(Path.Combine(Wurzel, datei))); return doc.RootElement.Clone(); }
+    private static string Satz(Bergfassung f) => K.Value.Texte.Hole(f.Schluessel);
+    private static IEnumerable<(string Kennung, Bergfassung F, string Text)> Alle() => Berg.Kennungen.SelectMany(k => Berg.Fassungen(k).Select(f => (k, f, Satz(f))));
+    private static void Leer(IEnumerable<string> fehler, string was) { var l = fehler.Take(12).ToList(); Ist.Wahr(l.Count == 0, was + ": " + string.Join(" / ", l)); }
+    private static IEnumerable<string?> Personen(Eintrag e) => e.Person.Length == 0 ? new string?[] { null } : e.Person;
+
+    // ---- Fehlende Texte ------------------------------------------------------------------------------------------------
+
+    [Pruefung]
+    public static void Jedes_Ereignis_am_Berg_steht_in_der_Liste_und_hat_Texte()
+    {
+        Ist.Wahr(K.Value.Bericht.Ok && !K.Value.Bericht.Meldungen.Any(m => m.Datei.Contains("berg.")), "berg.en.json ist ohne Meldung geladen: " + K.Value.Bericht);
+        Leer(Bergereignisse.Alle.Select(a => a.Kennung).Where(k => Berg.Fassungen(k).Count == 0), "Ereignisse aus Bergereignis.cs ohne Text");
+        Leer(Bergereignisse.Alle.Select(a => a.Kennung).Where(k => !L.Value.ContainsKey(k)), "Ereignisse aus Bergereignis.cs, die in daten/ereignisliste.json fehlen");
+        Leer(L.Value.Keys.Where(k => Berg.Fassungen(k).Count == 0), "Ereignisse aus daten/ereignisliste.json ohne Text");
+        Leer(Berg.Kennungen.Where(k => !L.Value.ContainsKey(k)), "Texte zu Ereignissen, die nicht in der Liste stehen");
+        Leer(Berg.Kennungen.Where(k => !Regex.IsMatch(k, @"^berg\.[a-z][a-z_]*$")), "Kennungen mit falscher Form");
+    }
+
+    [Pruefung]
+    public static void Liste_und_Bergereignis_sagen_dasselbe()
+    {
+        var fehler = new List<string>();
+        foreach (var a in Bergereignisse.Alle)
+        {
+            if (!L.Value.TryGetValue(a.Kennung, out var e)) continue;
+            if (a.Haeufig != e.Haeufig) fehler.Add(a.Kennung + " häufig");
+            if (!a.Leute.SequenceEqual(e.Leute)) fehler.Add(a.Kennung + " Leute");
+            if (!a.Werte.SequenceEqual(e.Werte)) fehler.Add(a.Kennung + " Werte");
+        }
+        Leer(fehler, "daten/ereignisliste.json und Bergereignis.cs passen nicht zusammen");
+    }
+
+    [Pruefung]
+    public static void Haeufige_haben_acht_Fassungen_und_seltene_drei()
+    {
+        var fehler = new List<string>();
+        foreach (var e in L.Value.Values)
+            foreach (string? p in Personen(e))
+            {
+                int n = Berg.Fassungen(e.Kennung).Count(f => f.Person is null || p is null || f.Person == p);
+                if (n < (e.Haeufig ? 8 : 3)) fehler.Add($"{e.Kennung} {p} hat nur {n}");
+            }
+        Leer(fehler, "Zu wenig Fassungen");
+    }
+
+    /// <summary>Egal wo, wann und bei welchem Wetter etwas passiert: Es gibt immer genug Fassungen, die dann stimmen.</summary>
+    [Pruefung]
+    public static void In_jeder_Lage_passen_genug_Fassungen()
+    {
+        var wetter = new[] { "klar", "trueb", "wind", "sturm", "schneefall", "regen", "nebel", "gewitter" };
+        var zeiten = new[] { "nacht", "frueh", "morgen", "mittag", "nachmittag", "abend" };
+        var fehler = new SortedSet<string>();
+        foreach (var e in L.Value.Values)
+            foreach (string? p in Personen(e))
+                foreach (string g in Bausteine())
+                    foreach (string w in wetter)
+                        foreach (string z in zeiten)
+                            for (int i = 0; i < 4; i++)
+                            {
+                                // Ohne Höhe, Eigenschaften und alles, was nicht jedes Ereignis mitbringt: das ist der ärmste Fall
+                                var lage = new Berglage(p, g, new[] { w }, z, Allein: (i & 1) == 0, Richtung: (i & 2) == 0 ? "auf" : "ab");
+                                int n = Berg.Passende(e.Kennung, lage).Count, soll = e.Nach is not null ? 1 : e.Haeufig ? 4 : 2;
+                                if (n < soll) fehler.Add($"{e.Kennung} {p} {(lage.Allein == true ? "allein" : "in der Gruppe")}, {lage.Richtung}: {n}");
+                            }
+        // Was sich nur nach etwas Bestimmtem unterscheidet, prüft der nächste Test
+        fehler.RemoveWhere(f => L.Value[f.Split(' ')[0]].Nach is not null);
+        Leer(fehler, "Zu wenig passende Fassungen");
+    }
+
+    [Pruefung]
+    public static void Jeder_Baustein_jede_Verletzung_jedes_Teil_und_jede_Todesursache_hat_Saetze()
+    {
+        var fehler = new List<string>();
+        void Pruefe(string kennung, IEnumerable<string> werte, Func<string, Berglage> lage, int soll)
+        {
+            foreach (string? p in Personen(L.Value[kennung]))
+                foreach (string w in werte)
+                {
+                    int n = Berg.Passende(kennung, lage(w) with { Person = p }).Count;
+                    if (n < soll) fehler.Add($"{kennung} {p} {w}: {n}");
+                }
+        }
+        foreach (string r in new[] { "auf", "ab" }) Pruefe("berg.gelaende_neu", Bausteine(), w => new(Gelaende: w, Richtung: r), 1);
+        Pruefe("berg.gelaende_neu", Bausteine(), w => new(Gelaende: w, Richtung: "auf"), 3);
+        var verletzungen = Enum.GetValues<Zustandsart>().Where(z => z <= Zustandsart.Blitz).Select(z => Koerpertexte.Schluessel(z)["koerper.zustand_".Length..]).ToList();
+        Ist.Wahr(verletzungen.Count == 15, "alle Verletzungen");
+        Pruefe("berg.verletzt_schwer", verletzungen, w => new(Zustaende: new[] { w }), 2);
+        Pruefe("berg.oedem", new[] { "lungenoedem", "hirnoedem" }, w => new(Zustaende: new[] { w }), 3);
+        Pruefe("berg.krank", new[] { "durchfall", "hoehenhusten", "lungenentzuendung", "schlaganfall", "herzinfarkt" }, w => new(Zustaende: new[] { w }), 1);
+        Pruefe("berg.tot", Enum.GetValues<Todesursache>().Where(t => t != Todesursache.Keine).Select(t => Koerpertexte.Schluessel(t)["koerper.tod_".Length..]), w => new(Ursache: w), 3);
+        Pruefe("berg.teil_kaputt", Teile(), w => new(Teil: w), 3);
+        Pruefe("berg.teil_verloren", new[] { "hammer", "handschuh", "pickel", "brille" }, w => new(Teil: w), 3);
+        Pruefe("berg.biwak_im_seil", new[] { "im_seil", "haengematte", "portaledge", "portaledge_sturm" }, w => new(Unterkunft: w), 2);
+        Pruefe("berg.ans_seil", new[] { "allein", "gruppe" }, w => new(Allein: w == "allein"), 3);
+        foreach (var e in L.Value.Values.Where(e => e.Nach is not null))
+            if (!new[] { "berg.gelaende_neu", "berg.verletzt_schwer", "berg.oedem", "berg.krank", "berg.tot", "berg.teil_kaputt", "berg.teil_verloren", "berg.biwak_im_seil", "berg.markante_stelle", "berg.ans_seil" }.Contains(e.Kennung)) fehler.Add(e.Kennung + " wird hier nicht geprüft");
+        Leer(fehler, "Es fehlen Sätze");
+    }
+
+    // ---- Platzhalter, Bedingungen, Sätze -------------------------------------------------------------------------------
+
+    [Pruefung]
+    public static void Alle_Platzhalter_sind_bekannt()
+    {
+        var fehler = new List<string>();
+        foreach (var (k, f, text) in Alle())
+        {
+            if (!L.Value.TryGetValue(k, out var e)) continue;
+            foreach (string p in Luecke.Matches(text).Select(m => m.Groups[1].Value))
+            {
+                if (!e.Leute.Contains(p) && !e.Werte.Contains(p)) fehler.Add($"{f.Schluessel} {{{p}}} liefert das Ereignis nicht");
+                else if (p == "wer" && f.Person == "du" || p == "wen" && f.Person == "dich") fehler.Add($"{f.Schluessel} {{{p}}} wäre der Spieler selbst");
+                else if (p == "wer" && f.Person is null) fehler.Add($"{f.Schluessel} {{{p}}} ohne Angabe, für wen der Satz ist");
+            }
+            if (f.Person is not null && !e.Person.Contains(f.Person)) fehler.Add($"{f.Schluessel} Person {f.Person} gibt es bei diesem Ereignis nicht");
+            if (text.Count(c => c == '{') != text.Count(c => c == '}') || text.Replace("{", "").Length + Luecke.Matches(text).Count != text.Length) fehler.Add(f.Schluessel + " Klammern");
+        }
+        Leer(fehler, "Platzhalter");
+    }
+
+    [Pruefung]
+    public static void Alle_Bedingungen_kennt_das_Spiel()
+    {
+        var t = K.Value.Texte;
+        IEnumerable<string> Hinter(string vorsilbe) => t.Schluessel.Where(k => k.StartsWith(vorsilbe)).Select(k => k[vorsilbe.Length..]);
+        var b = Json("daten/ereignisliste.json").GetProperty("am_berg").GetProperty("bedingungen");
+        HashSet<string> Worte(string n) => b.GetProperty(n).ValueKind == JsonValueKind.Array ? b.GetProperty(n).EnumerateArray().Select(x => x.GetString()!).ToHashSet() : b.GetProperty(n).EnumerateObject().Select(x => x.Name).ToHashSet();
+        var erlaubt = new Dictionary<string, HashSet<string>>
+        {
+            ["gelaende"] = Bausteine().ToHashSet(), ["boden"] = Worte("boden"), ["wetter"] = Worte("wetter"), ["zeit"] = Worte("zeit"), ["leute"] = Worte("leute"), ["richtung"] = Worte("richtung"),
+            ["schnee"] = Worte("schnee"), ["hilfe"] = Worte("hilfe"), ["eigenschaft"] = Hinter("kletterer.eig_").ToHashSet(), ["zustand"] = Hinter("koerper.zustand_").Concat(new[] { "verbunden", "geschient" }).ToHashSet(),
+            ["ursache"] = Hinter("koerper.tod_").ToHashSet(), ["unterkunft"] = Hinter("lager.unterkunft_").ToHashSet(), ["teil"] = Teile().Concat(new[] { "hammer", "handschuh", "brille" }).ToHashSet(), ["stelle"] = Stellen(),
+        };
+        Leer(Bergtexte.Bedingungen.Where(w => !b.TryGetProperty(w, out _)), "Bedingungen, die in daten/ereignisliste.json nicht erklärt sind");
+        var fehler = new List<string>();
+        foreach (var (_, f, _) in Alle())
+        {
+            foreach (var (was, werte) in f.Worte) foreach (string w in werte) if (!erlaubt[was].Contains(w)) fehler.Add($"{f.Schluessel} {was} {w}");
+            if (f.Person is not (null or "du" or "dich" or "er")) fehler.Add($"{f.Schluessel} Person {f.Person}");
+            if (f.JahrAb > int.MinValue && f.JahrAb is < 1964 or > 2020 || f.JahrBis < int.MaxValue && f.JahrBis is < 1963 or > 2019) fehler.Add(f.Schluessel + " Jahr");
+            if (f.HoeheAb > int.MinValue && f.HoeheAb is < 1000 or > 8800) fehler.Add(f.Schluessel + " Höhe");
+        }
+        Leer(fehler, "Unbekannte Bedingungen");
+    }
+
+    [Pruefung]
+    public static void Kein_Satz_kommt_doppelt_vor()
+    {
+        var da = new Dictionary<string, string>(); var fehler = new List<string>();
+        foreach (var (_, f, text) in Alle())
+        {
+            string kern = Regex.Replace(Luecke.Replace(text, ""), @"[^a-z]", "", RegexOptions.IgnoreCase).ToLowerInvariant();
+            if (!da.TryAdd(kern, f.Schluessel)) fehler.Add($"{f.Schluessel} wie {da[kern]}");
+        }
+        Leer(fehler, "Doppelte Sätze");
+        Ist.Wahr(da.Count > 1000, "mindestens 1.000 Sätze (Konzept, Ereignisse): " + da.Count);
+    }
+
+    /// <summary>Kurze ganze Sätze, keine Gedankenstriche, keine Zahlen, und nichts, was verrät, ob es eine Frau oder ein Mann ist.</summary>
+    [Pruefung]
+    public static void Die_Saetze_haben_die_richtige_Form()
+    {
+        var fehler = new List<string>();
+        foreach (var (_, f, text) in Alle())
+        {
+            if (Regex.IsMatch(text, @"[0-9–—;:\[\]]")) fehler.Add(f.Schluessel + " Zahl oder Zeichen");
+            if (!Regex.IsMatch(text, @"[.!?]""?$") || text != text.Trim() || text.Contains("  ")) fehler.Add(f.Schluessel + " Ende oder Leerzeichen");
+            if (text.Length > 190) fehler.Add(f.Schluessel + " zu lang");
+            if (Regex.IsMatch(text, @"\b(he|she|him|his|her|hers|himself|herself)\b", RegexOptions.IgnoreCase)) fehler.Add(f.Schluessel + " er oder sie");
+        }
+        Leer(fehler, "Form der Sätze");
+    }
+
+    // ---- Technik -------------------------------------------------------------------------------------------------------
+
+    [Pruefung]
+    public static void Das_deutsche_Spiel_zeigt_den_englischen_Satz_bis_es_einen_deutschen_gibt()
+    {
+        string ordner = Path.Combine(Path.GetTempPath(), "mm_berg_" + Guid.NewGuid().ToString("N")[..8]);
+        Directory.CreateDirectory(ordner);
+        try
+        {
+            File.WriteAllText(Path.Combine(ordner, "en.json"), "{\"a.eins\":\"One\"}");
+            File.WriteAllText(Path.Combine(ordner, "de.json"), "{\"a.eins\":\"Eins\"}");
+            File.WriteAllText(Path.Combine(ordner, "berg.en.json"), "{\"berg.a\":{\"1\":{\"zeit\":[\"nacht\"],\"text\":\"Night at {ort}\"},\"2\":\"At {ort}\",\"3\":{\"gibtsnicht\":1,\"text\":\"x\"},\"4\":5}}");
+            var b = new LadeBericht(); var t = Texte.Lade(ordner, b); t.WaehleSprache("de");
+            Ist.Wahr(b.Ok && b.Meldungen.Count(m => m.Schluessel == "texte.kein_text") == 2, "eine unbekannte Bedingung und ein Eintrag ohne Text werden gemeldet: " + b);
+            Ist.Gleich("Eins", t.Hole("a.eins"), "die anderen Texte bleiben, wie sie sind");
+            Ist.Gleich("At X", t.Hole("berg.a_2", ("ort", "X")), "ohne deutsche Datei der englische Satz");
+            Ist.Gleich("At X", t.Hole("berg.a", ("ort", "X")), "nur die Kennung gibt eine Fassung, die immer stimmt");
+            Ist.Gleich(2, t.Berg.Passende("berg.a", new Berglage(Zeit: "nacht")).Count, "nachts passen beide");
+            Ist.Gleich(1, t.Berg.Passende("berg.a", new Berglage(Zeit: "morgen")).Count, "morgens nur eine");
+            Ist.Gleich("[berg.b]", t.Hole("berg.b"), "was es nicht gibt, fällt auf");
+            Ist.Wahr(!t.Schluessel.Any(k => k.StartsWith("berg.")), "die Sätze gehen nicht mit jeder Seite an die Oberfläche");
+
+            File.WriteAllText(Path.Combine(ordner, "berg.de.json"), "{\"berg.a\":{\"1\":\"Nachts, {ort}\",\"2\":\"{wo}\",\"9\":\"y\"}}");
+            b = new LadeBericht(); t = Texte.Lade(ordner, b); t.WaehleSprache("de");
+            Ist.Gleich("Nachts, X", t.Hole("berg.a_1", ("ort", "X")), "der deutsche Satz");
+            Ist.Gleich("At X", t.Hole("berg.a_2", ("ort", "X")), "mit falscher Lücke gilt der englische");
+            Ist.Folge(new[] { "texte.kein_text", "texte.kein_text", "texte.luecken", "texte.unbekannter_schluessel" }, b.Meldungen.Select(m => m.Schluessel).OrderBy(x => x).ToList(), "Hinweise");
+
+            File.Delete(Path.Combine(ordner, "berg.en.json"));
+            b = new LadeBericht(); Texte.Lade(ordner, b);
+            Ist.Wahr(!b.Ok && b.Meldungen.Any(m => m.Datei == "texte/berg.en.json" && m.Schluessel == "laden.fehlt"), "fehlt die englische Datei, ist das ein Fehler: " + b);
+        }
+        finally { Ort.Aufraeumen(ordner); }
+    }
+
+    [Pruefung]
+    public static void Eine_passende_Fassung_ist_sofort_gefunden_und_liest_keine_Datei()
+    {
+        _ = Berg.Kennungen.Count;
+        var kennungen = Berg.Kennungen.ToArray();
+        long vorher = Dateizugriff.Gelesen + Dateizugriff.Geschrieben;
+        var uhr = System.Diagnostics.Stopwatch.StartNew();
+        int n = 0;
+        for (int i = 0; i < 100_000; i++)
+            n += Berg.Passende(kennungen[i % kennungen.Length], new Berglage(i % 2 == 0 ? "du" : "er", "Riss", new[] { "klar" }, "morgen", new[] { "stubborn" }, i % 3 == 0, 1975, 2000, "auf")).Count;
+        Ist.Wahr(n > 0, "gefunden");
+        Ist.Wahr(uhr.Elapsed.TotalSeconds < 2, $"100.000 Ereignisse in {uhr.Elapsed.TotalSeconds:0.00} s");
+        Ist.Gleich(vorher, Dateizugriff.Gelesen + Dateizugriff.Geschrieben, "dabei wird keine Datei gelesen oder geschrieben");
+    }
+
+    // ---- Was das Spiel kennt -------------------------------------------------------------------------------------------
+
+    private static IEnumerable<string> Karten() => Directory.GetDirectories(Path.Combine(Wurzel, "massive")).Where(d => File.Exists(Path.Combine(d, "felder.json")));
+
+    private static List<string> Bausteine()
+    {
+        var alle = Karten().Select(d =>
+        {
+            foreach (string n in new[] { "felder.json", "massiv.json" })
+            {
+                var e = Json(Path.GetRelativePath(Wurzel, Path.Combine(d, n)));
+                if (e.ValueKind == JsonValueKind.Object && e.TryGetProperty("verzeichnis", out var v) && v.TryGetProperty("baustein", out var b)) return b.EnumerateArray().Select(x => x.GetString()!).ToList();
+            }
+            throw new PruefungFehlt("kein Verzeichnis der Bausteine in " + d);
+        }).ToList();
+        var liste = alle.SelectMany(x => x).Distinct().ToList();
+        Ist.Gleich(20, liste.Count, "20 Geländebausteine");
+        return liste;
+    }
+
+    private static IEnumerable<string> Teile() => K.Value.Texte.Schluessel.Where(k => k.StartsWith("welt.teil_")).Select(k => k["welt.teil_".Length..]);
+
+    /// <summary>Namen der Orte aus den gebauten Karten. Die Karte vom Everest fehlt noch, dort zählen die Namen aus der Recherche, nach der sie gebaut wird.</summary>
+    private static HashSet<string> Stellen()
+    {
+        var s = new HashSet<string>();
+        foreach (string d in Karten()) foreach (var o in Json(Path.GetRelativePath(Wurzel, Path.Combine(d, "orte.json"))).EnumerateArray()) s.Add(o.GetProperty("name").GetString()!);
+        foreach (string f in Directory.GetFiles(Path.Combine(Wurzel, "recherche", "massiv_01"), "*MOUNT_EVEREST.json"))
+            foreach (var o in Json(Path.GetRelativePath(Wurzel, f)).GetProperty("orte").EnumerateArray()) s.Add(o.GetProperty("name").GetString()!);
+        return s;
+    }
+}

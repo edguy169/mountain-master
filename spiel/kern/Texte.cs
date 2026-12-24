@@ -32,18 +32,21 @@ public sealed class Texte
 
     public string Sprache { get; private set; } = Grundsprache;
 
+    /// <summary>Die Texte der Ereignisse am Berg aus berg.en.json, je Kennung mehrere Fassungen (S5.2).</summary>
+    public Bergtexte Berg { get; private set; } = new();
+
     /// <summary>Schlüssel, nach denen gefragt wurde, die es auf Englisch nicht gibt. Im Spiel erscheint dann [schlüssel], die Tests schlagen an.</summary>
     public IReadOnlyList<string> Fehlende => _fehlend;
 
     public IReadOnlyCollection<string> Schluessel => _en.Keys;
 
-    /// <summary>Gibt es den Schlüssel auf Englisch?</summary>
-    public bool Gibt(string schluessel) => _en.ContainsKey(schluessel);
+    /// <summary>Gibt es den Schlüssel auf Englisch? Zählt auch die Ereignisse am Berg, mit und ohne Nummer der Fassung.</summary>
+    public bool Gibt(string schluessel) => _en.ContainsKey(schluessel) || Berg.Gibt(schluessel);
 
     public static IReadOnlyDictionary<string, string> Werte(params (string Name, object Wert)[] werte) =>
         werte.ToDictionary(w => w.Name, w => Convert.ToString(w.Wert, CultureInfo.InvariantCulture) ?? "");
 
-    /// <summary>Liest en.json und de.json. Probleme kommen mit Dateiname in den Bericht, der Kern läuft trotzdem.</summary>
+    /// <summary>Liest en.json und de.json, dazu berg.en.json und, wenn es sie gibt, berg.de.json. Probleme kommen mit Dateiname in den Bericht, der Kern läuft trotzdem.</summary>
     public static Texte Lade(string ordner, LadeBericht bericht)
     {
         var t = new Texte();
@@ -63,6 +66,7 @@ public sealed class Texte
                 t._de.Remove(schluessel);
             }
         }
+        t.Berg = Bergtexte.Lade(ordner, bericht);
         return t;
     }
 
@@ -125,12 +129,13 @@ public sealed class Texte
 
     public string Hole(string schluessel, IReadOnlyDictionary<string, string> werte)
     {
-        if (!_en.TryGetValue(schluessel, out var englisch))
+        string? deutsch = null;
+        if (!_en.TryGetValue(schluessel, out var englisch) && !(schluessel.StartsWith(Bergtexte.Vorsilbe, StringComparison.Ordinal) && Berg.Satz(schluessel, out englisch, out deutsch)))
         {
             if (!_fehlend.Contains(schluessel)) _fehlend.Add(schluessel);
             return "[" + schluessel + "]";
         }
-        string text = Sprache != Grundsprache && _de.TryGetValue(schluessel, out var de) ? de : englisch;
+        string text = Sprache != Grundsprache ? _de.GetValueOrDefault(schluessel) ?? deutsch ?? englisch : englisch;
         return Luecke.Replace(text, m => werte.TryGetValue(m.Groups[1].Value, out var w) ? w : m.Value);
     }
 
@@ -153,5 +158,5 @@ public sealed class Texte
         return o;
     }
 
-    private static HashSet<string> Luecken(string text) => Luecke.Matches(text).Select(m => m.Groups[1].Value).ToHashSet();
+    internal static HashSet<string> Luecken(string text) => Luecke.Matches(text).Select(m => m.Groups[1].Value).ToHashSet();
 }
