@@ -1077,7 +1077,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 291.1 Nalakankar Himal (1 Ziele, 2 Einträge)
 
-- [ ] Gurla Mandhata (7694 m), 2, `recherche/massiv_237/OBJ_HIMALAYA_TIBET_HIMALAYA_GURLA_MANDHATA.json`
+- [x] Gurla Mandhata (7694 m), 2, `recherche/massiv_237/OBJ_HIMALAYA_TIBET_HIMALAYA_GURLA_MANDHATA.json`
 
 ### Stück 272.1 Gangdise / Kailash Range (1 Ziele, 3 Einträge)
 

@@ -1,0 +1,1424 @@
+{
+ "ziel": "OBJ_HIMALAYA_TIBET_HIMALAYA_GURLA_MANDHATA",
+ "name": "Gurla Mandhata",
+ "hoehe": 7694,
+ "lat": 30.43861,
+ "lon": 81.29639,
+ "gestein": [],
+ "orte": [],
+ "routen": [
+  {
+   "id": "ROUTE_GURLA_MANDHATA_NORTH_SIDE_FIRST_ASCENT_ROUTE",
+   "name": "Nordwestflanke (Chinesen und Japaner 1985)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1985,
+   "erstbegeher": "Gemeinsame Expedition unter Katsutoshi Hirabayashi, 13 am Gipfel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Firn, sanft",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Zunge des Zaromalangpa-Gletschers",
+     "lat": 30.47341,
+     "lon": 81.22067,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I",
+     "lat": 30.45735,
+     "lon": 81.25021,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II",
+     "lat": 30.44952,
+     "lon": 81.26611,
+     "z": 6720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III",
+     "lat": 30.44391,
+     "lon": 81.27213,
+     "z": 7240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager IV",
+     "lat": 30.44095,
+     "lon": 81.28219,
+     "z": 7420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gurla Mandhata",
+     "lat": 30.43861,
+     "lon": 81.29639,
+     "z": 7694,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum ersten Lager",
+     "von_z": 5600,
+     "bis_z": 6100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-naimonanyi-gurla-mandhata/"
+    },
+    {
+     "name": "Spaltenzone",
+     "von_z": 6100,
+     "bis_z": 6720,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-naimonanyi-gurla-mandhata/"
+    },
+    {
+     "name": "Serac-Labyrinth",
+     "von_z": 6720,
+     "bis_z": 7240,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-naimonanyi-gurla-mandhata/"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 7240,
+     "bis_z": 7420,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-naimonanyi-gurla-mandhata/"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 7420,
+     "bis_z": 7694,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-naimonanyi-gurla-mandhata/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-china-naimonanyi-gurla-mandhata/",
+    "https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/",
+    "https://en.wikipedia.org/wiki/Gurla_Mandhata"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-china-naimonanyi-gurla-mandhata/ Camps 5600 6100 6720 7240 7420",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/ editor note 1985 northwest slope",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Gurla_Mandhata first ascent 1985 north face",
+    "Gurla Mandhata climbing history 1905 Longstaff 1936 Austrian 1985 first ascent north side Japanese Chinese 1997 west face routes Loncar Slovene",
+    "Naimona'nyi 1985 first ascent Sino-Japanese northwest face camps altitudes; 1997 west face Loncar Slovenia; 2000 north ridge Japanese alpine style; 2011 southwest ridge traverse Japanese"
+   ],
+   "offen": "Erstbesteigung am 26.5.1985. Die alte Liste nennt 1972, das ist falsch. Lager mit Höhen belegt, Lage aus dem Höhenraster geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_GURLA_MANDHATA_WEST_RIDGE_WEST_FACE",
+   "name": "Westflanke über den Chaglungmlungha-Gletscher (Jahr 1982 nicht belegt)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Westseite",
+     "lat": 30.46067,
+     "lon": 81.20088,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chaglungmlungha-Gletscher",
+     "lat": 30.45662,
+     "lon": 81.21841,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westflanke unten",
+     "lat": 30.44769,
+     "lon": 81.2571,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westflanke oben",
+     "lat": 30.44531,
+     "lon": 81.26737,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Gipfelplateau West",
+     "lat": 30.44357,
+     "lon": 81.27493,
+     "z": 7300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gurla Mandhata",
+     "lat": 30.43861,
+     "lon": 81.29639,
+     "z": 7694,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg West",
+     "von_z": 5400,
+     "bis_z": 5900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 22,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gurla_Mandhata"
+    },
+    {
+     "name": "Gletscher West",
+     "von_z": 5900,
+     "bis_z": 6400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gurla_Mandhata"
+    },
+    {
+     "name": "Mittlere Westflanke",
+     "von_z": 6400,
+     "bis_z": 6900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gurla_Mandhata"
+    },
+    {
+     "name": "Obere Westflanke",
+     "von_z": 6900,
+     "bis_z": 7300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gurla_Mandhata"
+    },
+    {
+     "name": "Plateau zum Gipfel",
+     "von_z": 7300,
+     "bis_z": 7694,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gurla_Mandhata"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Gurla_Mandhata",
+    "https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Gurla_Mandhata standard route west flank Chaglung'mlungha",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/ kein Aufstieg 1982 genannt",
+    "JAC Fukuoka west side (Suchtreffer himalayanclub.org hj/57/15)",
+    "Gurla Mandhata climbing history 1905 Longstaff 1936 Austrian 1985 first ascent north side Japanese Chinese 1997 west face routes Loncar Slovene"
+   ],
+   "offen": "Die alte Liste nennt 1982. Kein Bericht belegt eine Begehung in diesem Jahr. Wikipedia nennt die Westflanke als üblichen Weg. Vermutlich überschneidet sie sich mit der Route von 1985. Linie geschätzt.",
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_GURLA_MANDHATA_LONGSTAFF_1905",
+   "name": "Unterer Westgrat (Longstaff 1905, Versuch)",
+   "art": "ATTEMPT",
+   "wichtig": "A",
+   "jahr": 1905,
+   "erstbegeher": "Tom Longstaff, Alexis und Henri Brocherel (Versuch)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Westgrats",
+     "lat": 30.44531,
+     "lon": 81.18738,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1905 bei 5800 m",
+     "lat": 30.44589,
+     "lon": 81.20626,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Westgrat",
+     "lat": 30.44423,
+     "lon": 81.22406,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat bei 6700 m",
+     "lat": 30.44343,
+     "lon": 81.24273,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt 1905",
+     "lat": 30.44102,
+     "lon": 81.26718,
+     "z": 7050,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt zum Lager",
+     "von_z": 5200,
+     "bis_z": 5800,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/News.aspx?id=5547"
+    },
+    {
+     "name": "Unterer Westgrat",
+     "von_z": 5800,
+     "bis_z": 6300,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/News.aspx?id=5547"
+    },
+    {
+     "name": "Firnrippe",
+     "von_z": 6300,
+     "bis_z": 6700,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/News.aspx?id=5547"
+    },
+    {
+     "name": "Flanke mit Lawinengefahr",
+     "von_z": 6700,
+     "bis_z": 7050,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/News.aspx?id=5547"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thebmc.co.uk/News.aspx?id=5547",
+    "https://en.wikipedia.org/wiki/Gurla_Mandhata"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://thebmc.co.uk/News.aspx?id=5547 1905 Longstaff lower west ridge 5800 7000",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Gurla_Mandhata 1905 west face avalanche fall 270 m",
+    "Gurla Mandhata climbing history 1905 Longstaff 1936 Austrian 1985 first ascent north side Japanese Chinese 1997 west face routes Loncar Slovene"
+   ],
+   "offen": "Über 7000 m erreicht, nach einem Lawinensturz von rund 270 m und Neuschnee umgekehrt. Lager bei etwa 5800 m belegt. Lage geschätzt.",
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_GURLA_MANDHATA_TICHY_1935",
+   "name": "Versuch Tichy 1935",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1935,
+   "erstbegeher": "Herbert Tichy mit dem Träger Kitar (Versuch)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Anmarsch von Nordwesten",
+     "lat": 30.46903,
+     "lon": 81.20906,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher 1935",
+     "lat": 30.45751,
+     "lon": 81.24214,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flanke 1935",
+     "lat": 30.45013,
+     "lon": 81.26332,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt 1935",
+     "lat": 30.44535,
+     "lon": 81.27705,
+     "z": 7100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll",
+     "von_z": 5300,
+     "bis_z": 5900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gurla_Mandhata"
+    },
+    {
+     "name": "Gletscheraufstieg",
+     "von_z": 5900,
+     "bis_z": 6500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gurla_Mandhata"
+    },
+    {
+     "name": "Neuschneehang",
+     "von_z": 6500,
+     "bis_z": 7100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Gurla_Mandhata"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Gurla_Mandhata",
+    "https://snowliontours.com/destination/gurla-mandhata/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Gurla_Mandhata 1935 Tichy Kitar 7100",
+    "1935 Tichy 7100 m (Suchtreffer snowliontours.com)",
+    "Gurla Mandhata climbing history 1905 Longstaff 1936 Austrian 1985 first ascent north side Japanese Chinese 1997 west face routes Loncar Slovene"
+   ],
+   "offen": "Etwa 7100 m erreicht, Neuschnee und Wetter zwangen zur Umkehr. Seite des Berges nicht belegt, Linie ganz geschätzt.",
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_GURLA_MANDHATA_NORDNORDOSTWAND_1997",
+   "name": "Nordnordostwand (Fowler 1997, Versuch)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1997,
+   "erstbegeher": "Charlie Fowler, Quinn Simons, Soren Peters (Versuch)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nordnordost",
+     "lat": 30.51619,
+     "lon": 81.32914,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Nordnordost",
+     "lat": 30.47867,
+     "lon": 81.3133,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Nordnordostwand",
+     "lat": 30.45154,
+     "lon": 81.30185,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrbereich 1997",
+     "lat": 30.44799,
+     "lon": 81.30035,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 1997",
+     "lat": 30.44664,
+     "lon": 81.29978,
+     "z": 7000,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zur Wand",
+     "von_z": 5500,
+     "bis_z": 6000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/"
+    },
+    {
+     "name": "Wandfuß",
+     "von_z": 6000,
+     "bis_z": 6400,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 6400,
+     "bis_z": 6800,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/"
+    },
+    {
+     "name": "Obere Wandzone",
+     "von_z": 6800,
+     "bis_z": 7000,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/",
+    "https://en.wikipedia.org/wiki/Gurla_Mandhata"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/ 1997 north-northeast face 6800 fall",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Gurla_Mandhata 1997 Fowler north face storms",
+    "Gurla Mandhata 2000 Japanese north ridge north-northwest face alpine style; Loncar 1997 west side new route Gurla Mandhata Slovenian ski"
+   ],
+   "offen": "Wegen Erfrierungen umgekehrt, beim Abstieg bei etwa 6800 m Sturz aller drei über 450 m. Höchster Punkt und Linie geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_GURLA_MANDHATA_NORDGRAT_2000",
+   "name": "Nordgrat und Ostwand (Japaner 2000)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2000,
+   "erstbegeher": "Furuya, Iwazaki, Nozawai",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Ostseite",
+     "lat": 30.51492,
+     "lon": 81.38489,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostzustieg",
+     "lat": 30.45826,
+     "lon": 81.31918,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufstieg auf den Nordgrat",
+     "lat": 30.44815,
+     "lon": 81.30745,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat",
+     "lat": 30.4493,
+     "lon": 81.29813,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung der Ostwand",
+     "lat": 30.44131,
+     "lon": 81.30181,
+     "z": 7300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gurla Mandhata",
+     "lat": 30.43861,
+     "lon": 81.29639,
+     "z": 7694,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher von Osten",
+     "von_z": 5600,
+     "bis_z": 6000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/"
+    },
+    {
+     "name": "Flanke zum Nordgrat",
+     "von_z": 6000,
+     "bis_z": 6300,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/"
+    },
+    {
+     "name": "Nordgrat",
+     "von_z": 6300,
+     "bis_z": 6900,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/"
+    },
+    {
+     "name": "Ostwand hinauf",
+     "von_z": 6900,
+     "bis_z": 7300,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/"
+    },
+    {
+     "name": "Gipfelfirn",
+     "von_z": 7300,
+     "bis_z": 7694,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/",
+    "https://thebmc.co.uk/News.aspx?id=5547"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/ 2000 north ridge from the east",
+    "Seite geöffnet https://thebmc.co.uk/News.aspx?id=5547 2000 north ridge north-northwest face alpine style",
+    "Gurla Mandhata 2000 Japanese north ridge north-northwest face alpine style; Loncar 1997 west side new route Gurla Mandhata Slovenian ski"
+   ],
+   "offen": "Im Alpinstil von Osten auf den Nordgrat, dann über die Ostwand. Eine Seite nennt Nordgrat und Nordnordwestwand. Linie geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GURLA_MANDHATA_SUEDWESTGRAT_2011",
+   "name": "Südwestgrat über den Südgipfel (Hiraide und Taniguchi 2011)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2011,
+   "erstbegeher": "Kazuya Hiraide, Kei Taniguchi",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Tal südwestlich",
+     "lat": 30.40971,
+     "lon": 81.25644,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 unter Punkt 6992",
+     "lat": 30.41504,
+     "lon": 81.27725,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung Südostgrat",
+     "lat": 30.42255,
+     "lon": 81.28961,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Naofeng Südgipfel",
+     "lat": 30.43083,
+     "lon": 81.29333,
+     "z": 7422,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zum Hauptgipfel",
+     "lat": 30.4353,
+     "lon": 81.2937,
+     "z": 7350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gurla Mandhata",
+     "lat": 30.43861,
+     "lon": 81.29639,
+     "z": 7694,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Gletscherband",
+     "von_z": 5500,
+     "bis_z": 6400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/"
+    },
+    {
+     "name": "Querung zum Südwestgrat",
+     "von_z": 6400,
+     "bis_z": 6900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/"
+    },
+    {
+     "name": "Langer Grat zum Südgipfel",
+     "von_z": 6900,
+     "bis_z": 7422,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/"
+    },
+    {
+     "name": "Abstieg in die Scharte",
+     "von_z": 7422,
+     "bis_z": 7350,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/",
+     "abseilen": false
+    },
+    {
+     "name": "Hauptgipfel",
+     "von_z": 7350,
+     "bis_z": 7694,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/",
+    "https://thebmc.co.uk/News.aspx?id=5547"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/ first traverse southwest ridge camps",
+    "Seite geöffnet https://thebmc.co.uk/News.aspx?id=5547 southwest ridge four bivouacs Naofeng",
+    "Naimona'nyi 1985 first ascent Sino-Japanese northwest face camps altitudes; 1997 west face Loncar Slovenia; 2000 north ridge Japanese alpine style; 2011 southwest ridge traverse Japanese"
+   ],
+   "offen": "Erste Überschreitung, vier Biwaks, Gipfel am 9.10.2011, Abstieg über die Nordwestflanke durch Seracs. Von der Scharte geht es wieder aufwärts, zwischen Südgipfel und Scharte etwas runter. Lage geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GURLA_MANDHATA_SUEDWAND_2011",
+   "name": "Südwand (Versuch 2011)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2011,
+   "erstbegeher": "Kazuya Hiraide, Kei Taniguchi (Versuch)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Südtal",
+     "lat": 30.36145,
+     "lon": 81.29639,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand",
+     "lat": 30.40111,
+     "lon": 81.29639,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem großen Serac",
+     "lat": 30.41541,
+     "lon": 81.29639,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt Südwand",
+     "lat": 30.42062,
+     "lon": 81.29639,
+     "z": 6300,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherzustieg",
+     "von_z": 5200,
+     "bis_z": 5600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/News.aspx?id=5547"
+    },
+    {
+     "name": "Südwandsockel",
+     "von_z": 5600,
+     "bis_z": 6000,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/News.aspx?id=5547"
+    },
+    {
+     "name": "Unter dem Serac",
+     "von_z": 6000,
+     "bis_z": 6300,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/News.aspx?id=5547"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://thebmc.co.uk/News.aspx?id=5547"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://thebmc.co.uk/News.aspx?id=5547 south face abandoned serac 6300"
+   ],
+   "offen": "Unter einem großen Serac bei etwa 6300 m abgebrochen. Ursprünglich war die Südostwand das Ziel. Linie geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_GURLA_MANDHATA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Nordwestflanke (Chinesen und Japaner 1985))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": "Gemeinsame Expedition unter Katsutoshi Hirabayashi, 13 am Gipfel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Firn, sanft",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Zunge des Zaromalangpa-Gletschers",
+     "lat": 30.47341,
+     "lon": 81.22067,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I",
+     "lat": 30.45735,
+     "lon": 81.25021,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II",
+     "lat": 30.44952,
+     "lon": 81.26611,
+     "z": 6720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III",
+     "lat": 30.44391,
+     "lon": 81.27213,
+     "z": 7240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager IV",
+     "lat": 30.44095,
+     "lon": 81.28219,
+     "z": 7420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gurla Mandhata",
+     "lat": 30.43861,
+     "lon": 81.29639,
+     "z": 7694,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum ersten Lager",
+     "von_z": 5600,
+     "bis_z": 6100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-naimonanyi-gurla-mandhata/"
+    },
+    {
+     "name": "Spaltenzone",
+     "von_z": 6100,
+     "bis_z": 6720,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-naimonanyi-gurla-mandhata/"
+    },
+    {
+     "name": "Serac-Labyrinth",
+     "von_z": 6720,
+     "bis_z": 7240,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-naimonanyi-gurla-mandhata/"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 7240,
+     "bis_z": 7420,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-naimonanyi-gurla-mandhata/"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 7420,
+     "bis_z": 7694,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-naimonanyi-gurla-mandhata/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-china-naimonanyi-gurla-mandhata/",
+    "https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/",
+    "https://en.wikipedia.org/wiki/Gurla_Mandhata"
+   ],
+   "gesucht": [],
+   "offen": "Die Nordwestflanke ist der übliche, technisch leichteste Weg.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_GURLA_MANDHATA_NORTH_SIDE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_GURLA_MANDHATA_ABSTIEG",
+   "name": "Üblicher Abstieg (Nordwestflanke (Chinesen und Japaner 1985))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": "Gemeinsame Expedition unter Katsutoshi Hirabayashi, 13 am Gipfel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Firn, sanft",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Zunge des Zaromalangpa-Gletschers",
+     "lat": 30.47341,
+     "lon": 81.22067,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I",
+     "lat": 30.45735,
+     "lon": 81.25021,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II",
+     "lat": 30.44952,
+     "lon": 81.26611,
+     "z": 6720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III",
+     "lat": 30.44391,
+     "lon": 81.27213,
+     "z": 7240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager IV",
+     "lat": 30.44095,
+     "lon": 81.28219,
+     "z": 7420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gurla Mandhata",
+     "lat": 30.43861,
+     "lon": 81.29639,
+     "z": 7694,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum ersten Lager",
+     "von_z": 5600,
+     "bis_z": 6100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-naimonanyi-gurla-mandhata/"
+    },
+    {
+     "name": "Spaltenzone",
+     "von_z": 6100,
+     "bis_z": 6720,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-naimonanyi-gurla-mandhata/"
+    },
+    {
+     "name": "Serac-Labyrinth",
+     "von_z": 6720,
+     "bis_z": 7240,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-naimonanyi-gurla-mandhata/"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 7240,
+     "bis_z": 7420,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-naimonanyi-gurla-mandhata/"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 7420,
+     "bis_z": 7694,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-naimonanyi-gurla-mandhata/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-china-naimonanyi-gurla-mandhata/",
+    "https://americanalpineclub.org/publications/aaj/gurla-mandhata-naimonanyi-7694m-first-traverse/",
+    "https://en.wikipedia.org/wiki/Gurla_Mandhata"
+   ],
+   "gesucht": [],
+   "offen": "Abstieg auf derselben Linie, durch das Seraclabyrinth teils mit Abseilen.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_GURLA_MANDHATA_NORTH_SIDE_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}
