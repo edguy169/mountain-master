@@ -2,7 +2,7 @@
 
 Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelten die Regeln in `verfahren/AUFTRAG_GRUNDSPIEL_KARTEN.md`. Ein Paket startet erst, wenn der Auftraggeber den Prompt abschickt und das Muster fertig ist. **Wer** ist ein Vorschlag, frei ist jeder Karten-Chat, dessen voriger Auftrag angenommen ist.
 
-- W17 baut nur der Betreuer, weil die Höhen einen NASA-Schlüssel brauchen, der nur dort liegt.
+- W17 machen seit dem 24.12.2026, 22:25 Uhr, eigene Chats (Listen M, N, O in `VERTEILUNG_NACHT.md`), weil die Höhen einen NASA-Schlüssel brauchen. Den Rakaposhi baut der Betreuer.
 - Entschieden am 24.12.2026: Gebaut wird erst mit dem gemeinsamen Bauprogramm. Wer schon mit der eigenen Kopie angefangen hat, macht die laufende Karte fertig. Fertige Karten werden deswegen nicht neu gebaut.
 - Reihenfolge im Paket: zuerst die Karten mit den bekanntesten Bergen.
 - Karten mit derselben Massivnummer werden nach dem Ordnernamen geführt.

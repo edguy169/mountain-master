@@ -1,6 +1,6 @@
 # Verteilung für die Nacht vom 24.12.2026, alle offenen Karten
 
-Freigegeben vom Auftraggeber. Zwölf Chats. **Welcher Chat welche Liste macht, ist egal**, alte wie neue. Jeder reserviert sich selbst eine freie. Himalaya, Karakorum, Hindukusch, Pamir, Tian Shan und China (W17) baut der Betreuer.
+Freigegeben vom Auftraggeber. Zwölf Chats. **Welcher Chat welche Liste macht, ist egal**, alte wie neue. Jeder reserviert sich selbst eine freie. Asien (M, N, O) machen eigene Chats mit NASA-Schlüssel, den Rakaposhi (134.1) baut der Betreuer.
 
 | Liste | Alte Karten zum Berichtigen (Regel 9) | Deine Gegend | Karten | ungefähr Stunden |
 |---|---|---|---|---|
@@ -16,6 +16,9 @@ Freigegeben vom Auftraggeber. Zwölf Chats. **Welcher Chat welche Liste macht, i
 | **J** | Großglockner, Wildspitze (G4) | Pyrenäen, Spanien, Korsika, Provence, Atlas, Großbritannien, Skandinavien | 27 | 8,5 |
 | **K** | Fränkische Schweiz, Eldorado, Front Range (G8) | Klettergärten weltweit | 21 | 7,3 |
 | **L** | Dolomiten, Drei Zinnen | Marmolada, Kalkalpen, Japan, Huangshan | 16 | 7,2 |
+| **M** | keine | Karakorum, Kaschmir, Kongur (braucht den NASA-Schlüssel) | 12 | 7,7 |
+| **N** | keine | Himalaya und China (braucht den NASA-Schlüssel) | 16 | 8,0 |
+| **O** | keine | Tian Shan, Pamir, Hindukusch (braucht den NASA-Schlüssel) | 13 | 6,2 |
 
 ## Zuerst eine Liste reservieren
 
@@ -23,7 +26,8 @@ Freigegeben vom Auftraggeber. Zwölf Chats. **Welcher Chat welche Liste macht, i
 2. Hast du die alten Karten einer freien Zeile selbst gebaut, nimm diese. Sonst irgendeine freie.
 3. Datei `verfahren/nacht/<Buchstabe>.txt` anlegen (eine Zeile mit Uhrzeit), nur sie einchecken und sofort hochladen.
 4. Meldet das Holen einen Konflikt bei dieser Datei oder liegt sie nach dem Holen schon da, war ein anderer schneller. Eigenen Eintrag zurücknehmen und die nächste freie nehmen. Gebaut wird erst, wenn die eigene Datei oben ist.
-5. Sind alle zwölf vergeben, kurz melden und nichts bauen.
+5. **M, N und O sind nur für die Asien-Chats**, deren Auftrag das ausdrücklich sagt. Die anderen nehmen A bis L.
+6. Ist keine passende Liste mehr frei, kurz melden und nichts bauen.
 
 ## So wird gearbeitet
 
@@ -310,6 +314,57 @@ Freigegeben vom Auftraggeber. Zwölf Chats. **Welcher Chat welche Liste macht, i
 - [ ] 47.1 Übrige Berge in Japan, Myōgi, 113 km²
 - [ ] 285.1 Huangshan Massif, 113 km²
 
-## Liste W17, Asien (nur der Betreuer, der NASA-Schlüssel liegt nur dort)
+## Nur für M, N und O, der NASA-Schlüssel
 
-Reihenfolge, Berühmtes zuerst: 134.1, 105.1, 106.1, 207.1, 134.2, 138.1, 2.3, 199.1, 124.1, 251.1, 2.4, 145.1, 144.1, 242.1, 243.1, 292.1, 272.1, 135.1, 136.1, 263.1, 238.1, 239.1, 87.1, 88.1, 245.1, 250.1, 259.1, 266.1, 268.1, 2.5, 107.1, 139.1, 140.1, 261.1, 262.1, 288.1, 291.1, 297.1, 220.1. Zuletzt der Hindukusch 219.1, 221.1, 222.1, dort liegen viele Gipfel in Liste oder Recherche bis 96 km falsch.
+Er steht im Auftrag des Auftraggebers. Als eine Zeile `Authorization: Bearer <Schlüssel>` in `~/.nasa.hdr` ablegen, Rechte 600. Nur an Server der NASA senden, nie ausgeben, nie in Dateien des Projekts, Berichte oder Antworten schreiben. Agenten bekommen nur den Hinweis, dass die Datei da ist, nie den Schlüssel. Fehlt er im Auftrag, einmal danach fragen und bis dahin die Lagen der ersten Karten prüfen. Landschaft ist `himalaya`, Hinweise in `verfahren/berichte/HIMALAYA_B.md`.
+
+## Liste M, Karakorum, Kaschmir, Kongur
+
+- [ ] 207.1 Panmah Muztagh, 219 km²
+- [ ] 134.2 Hispar Muztagh, Kunyang Chhish, 962 km²
+- [ ] 138.1 Batura Muztagh, 361 km²
+- [ ] 2.3 Masherbrum Mountains, K7, 209 km²
+- [ ] 2.4 Siachen Muztagh, Saltoro Kangri, 1466 km²
+- [ ] 2.5 Siachen Muztagh, Rimo I, 357 km²
+- [ ] 145.1 Kishtwar, 1355 km²
+- [ ] 144.1 Kashmir Himalaya, Nun, 170 km²
+- [ ] 251.1 Kongur Shan, Muztagh Ata, 113 km²
+- [ ] 250.1 Kongur Tagh, 221 km²
+- [ ] 139.1 Himachal Himalaya, Indrasan, 141 km²
+- [ ] 140.1 Himachal Himalaya, Hanuman Tibba, 113 km²
+
+## Liste N, Himalaya und China
+
+- [ ] 105.1 Garhwal Himalaya, Meru Peak, 1208 km², Gipfel weit weg: Kedar Dome 1,8 km
+- [ ] 106.1 Nanda Devi und Kumaon, 1126 km²
+- [ ] 107.1 Garhwal Himalaya, Panchachuli II, 113 km²
+- [ ] 242.1 Bhutan Himalaya, Gangkhar Puensum, 390 km²
+- [ ] 243.1 Bhutan Himalaya, Jomolhari, 188 km²
+- [ ] 292.1 Namcha Barwa Himal, 113 km²
+- [ ] 272.1 Gangdise / Kailash Range, 113 km²
+- [ ] 135.1 Daxue Mountains, 723 km²
+- [ ] 136.1 Qionglai Mountains, 352 km²
+- [ ] 263.1 Meili Snow Mountains, 263 km², Gipfel weit weg: Cogar Lakpa 17,7 km
+- [ ] 238.1 Ganesh und Sringi, 668 km²
+- [ ] 261.1 Gurans Himal, Api, 113 km²
+- [ ] 262.1 Gurans Himal, Saipal, 113 km²
+- [ ] 288.1 Labuche / Lapche Kang Group, 113 km²
+- [ ] 291.1 Nalakankar Himal, 113 km²
+- [ ] 297.1 Yulong Snow Mountains, 113 km²
+
+## Liste O, Tian Shan, Pamir, Hindukusch
+
+- [ ] 199.1 Pamir-Alai, 233 km², Gipfel weit weg: Rocky Ak-Su 2,9 km
+- [ ] 124.1 Central Tien Shan, 757 km²
+- [ ] 239.1 Western Kokshaal-Too, 448 km², Gipfel weit weg: Pik Sabor (Verniy) 2,2 km
+- [ ] 87.1 Ala Archa / Kyrgyz Ala-Too, 154 km²
+- [ ] 88.1 Transili-Alatau, 299 km²
+- [ ] 245.1 Academy of Sciences Range, 436 km²
+- [ ] 259.1 Shakhdara Range, 155 km²
+- [ ] 266.1 Trans-Alay Range, 113 km²
+- [ ] 268.1 Yazgulem Range, 113 km²
+- [ ] 220.1 High Hindu Kush, Baba Tangi, 113 km²
+- [ ] 219.1 High Hindu Kush, Noshaq, 1325 km², Gipfel weit weg: Urgent 35,1 km, Gipfel weit weg: Koh-e-Tez 38,5 km, Gipfel weit weg: Lunkho-i-Dosare 4,0 km, Gipfel weit weg: Lunkho-i-Hawar 62,3 km, Gipfel weit weg: Koh-i-Hevad 65,4 km, Gipfel weit weg: Koh-i-Nadir Shah 13,6 km, Gipfel weit weg: Gumbaz-e-Safed 8,1 km, Gipfel weit weg: Koh-i-Kishmi Khan 16,2 km, Gipfel weit weg: Koh-i-Mandaras 7,9 km, Gipfel weit weg: Koh-i-Warg 17,7 km, Gipfel weit weg: Koh-i-Spurditsch 18,2 km
+- [ ] 221.1 Central Hindu Kush, Koh-e-Ka-Safed, 113 km², Gipfel weit weg: Koh-i-Marchech 87,6 km, Gipfel weit weg: Koh-i-Chrebek 91,2 km, Gipfel weit weg: Koh-i-Mondi 71,8 km, Gipfel weit weg: Koh-e-Ka-Safed 96,4 km, Gipfel weit weg: Shakh-i-Khabud 83,6 km, Gipfel weit weg: Koh-i-Sisgeikh 89,3 km, Gipfel weit weg: Koh-i-Tundy Shagai Shah 77,6 km, Gipfel weit weg: Koh-i-Parshui 78,0 km, Gipfel weit weg: Koh-i-Jumi 72,3 km, Gipfel weit weg: Koh-i-Askival 90,5 km
+- [ ] 222.1 Central Hindu Kush, Koh-e Bandaka, 113 km²
+
