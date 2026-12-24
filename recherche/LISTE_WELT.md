@@ -601,7 +601,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 170.1 Mount Piddington (1 Ziele, 6 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Mount Piddington climbing area (1090 m), 6, `recherche/massiv_136/OBJ_EAST_ASIA_OCEANIA_AUSTRALIA_MOUNT_PIDDINGTON_CLIMBING_AREA.json`
+- [x] Mount Piddington climbing area (1090 m), 6, `recherche/massiv_136/OBJ_EAST_ASIA_OCEANIA_AUSTRALIA_MOUNT_PIDDINGTON_CLIMBING_AREA.json`
 
 ## Block M14 Nordamerika und Arktis 1 (Phase 2: 14 Stücke, 25 Ziele, 123 Einträge)
 

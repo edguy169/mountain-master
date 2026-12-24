@@ -1,0 +1,1719 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_AUSTRALIA_MOUNT_PIDDINGTON_CLIMBING_AREA",
+ "name": "Mount Piddington climbing area",
+ "hoehe": 1072,
+ "lat": -33.59977,
+ "lon": 150.25766,
+ "bemerkung": "Ort nach Mountain Project, die Liste lag etwa 2,8 km daneben. Zustieg von Hornes Point, 15 bis 20 Minuten.",
+ "gestein": [
+  {
+   "was": "Westwand",
+   "gestein": "Sandstein",
+   "fest": "normal",
+   "quelle": "https://mountainproject.com/area/105925602/mount-piddington"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Oberkante Mount Piddington",
+   "lat": -33.59977,
+   "lon": 150.25766,
+   "z": 1072,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://mountainproject.com/area/105925602/mount-piddington"
+  },
+  {
+   "art": "markant",
+   "name": "Hornes Point",
+   "lat": -33.59857,
+   "lon": 150.25806,
+   "z": 1072,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://mountainproject.com/area/105925602/mount-piddington"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_PIDDINGTON_CLIMBING_AREA_THE_CARTHAGINIAN",
+   "name": "The Carthaginian",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1966,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": null,
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "16 (Ewbank)",
+   "grad_uiaa": "VI-",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg The Carthaginian",
+     "lat": -33.59974,
+     "lon": 150.25736,
+     "z": 1042,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Carthaginian Stand 1",
+     "lat": -33.59974,
+     "lon": 150.257524,
+     "z": 1058,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Carthaginian Stand 2",
+     "lat": -33.59974,
+     "lon": 150.257587,
+     "z": 1065,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Carthaginian Ziel",
+     "lat": -33.59974,
+     "lon": 150.25766,
+     "z": 1072,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Saubere Verschneidung mit Riss",
+     "von_z": 1042,
+     "bis_z": 1058,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+    },
+    {
+     "name": "Kamin hinter dem Block",
+     "von_z": 1058,
+     "bis_z": 1065,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+    },
+    {
+     "name": "Wand zum Ausstieg",
+     "von_z": 1065,
+     "bis_z": 1072,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.oocities.org/yosemite/4455/mt_piddington.html",
+    "https://mountainproject.com/area/105925602/mount-piddington"
+   ],
+   "offen": "Belegt: Verschneidung mit Riss, Kamin hinter einem Block, dann Wand; 33 m, ein Sicherungshaken am Stand. Grad 15 laut Seite, 16 laut Mountain Project. Jahr aus unserer Liste, Erstbegeher unbekannt. Lage an der Wand, Höhen der Abschnitte und ihre Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://mountainproject.com/area/105925602/mount-piddington (The Carthaginian)",
+    "Seite geöffnet: https://www.oocities.org/yosemite/4455/mt_piddington.html (The Carthaginian)",
+    "\"The Carthaginian\" Mount Piddington climb first ascent 1966"
+   ],
+   "laenge_m": 33
+  },
+  {
+   "id": "ROUTE_MOUNT_PIDDINGTON_CLIMBING_AREA_FLAKE_CRACK",
+   "name": "Flake Crack",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "jahr_genau": "belegt",
+   "erstbegeher": "John Ewbank, Eric Saxby",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "17 (Ewbank)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Flake Crack",
+     "lat": -33.59952,
+     "lon": 150.25736,
+     "z": 1024,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flake Crack Stand 1",
+     "lat": -33.59952,
+     "lon": 150.257502,
+     "z": 1047,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flake Crack Stand 2",
+     "lat": -33.59952,
+     "lon": 150.257558,
+     "z": 1056,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flake Crack Ziel",
+     "lat": -33.59952,
+     "lon": 150.25766,
+     "z": 1072,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Riss bis Saxby's Flake",
+     "von_z": 1024,
+     "bis_z": 1047,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://commonclimber.com/flake-crack.html"
+    },
+    {
+     "name": "Schuppe und kleiner Überhang",
+     "von_z": 1047,
+     "bis_z": 1056,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://commonclimber.com/flake-crack.html"
+    },
+    {
+     "name": "Riss zum Ausstieg",
+     "von_z": 1056,
+     "bis_z": 1072,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://commonclimber.com/flake-crack.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://commonclimber.com/flake-crack.html",
+    "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+   ],
+   "offen": "Belegt: klassischer Riss mit Saxby's Flake und kleinem Dach, 53 m, heute meist in einer Länge; Oktober 1964, erst in drei Längen. Lage an der Wand, Höhen der Abschnitte und ihre Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://mountainproject.com/area/105925602/mount-piddington (Flake Crack)",
+    "Seite geöffnet: https://www.oocities.org/yosemite/4455/mt_piddington.html (Flake Crack)",
+    "\"Flake Crack\" Mount Piddington 1964 Ewbank climb pitches description"
+   ],
+   "laenge_m": 53
+  },
+  {
+   "id": "ROUTE_MOUNT_PIDDINGTON_CLIMBING_AREA_PSYCHOPATH",
+   "name": "Psychopath",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1966,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": null,
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "18 (Ewbank)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Psychopath",
+     "lat": -33.59971,
+     "lon": 150.25736,
+     "z": 1047,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Psychopath Stand 1",
+     "lat": -33.59971,
+     "lon": 150.25751,
+     "z": 1060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Psychopath Stand 2",
+     "lat": -33.59971,
+     "lon": 150.257574,
+     "z": 1065,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Psychopath Ziel",
+     "lat": -33.59971,
+     "lon": 150.25766,
+     "z": 1072,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anhaltender Riss",
+     "von_z": 1047,
+     "bis_z": 1060,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+    },
+    {
+     "name": "Aufschwung",
+     "von_z": 1060,
+     "bis_z": 1065,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+    },
+    {
+     "name": "Querung nach rechts zum Haken",
+     "von_z": 1065,
+     "bis_z": 1072,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.oocities.org/yosemite/4455/mt_piddington.html",
+    "https://www.mountainproject.com/route/106091452/psychopath"
+   ],
+   "offen": "Belegt: steiler Riss links um die Ecke von Eternity, ein Aufschwung, Band, dann Querung nach rechts fast zur Kante; 28 m, früher Grad 17, heute 18. Jahr aus unserer Liste, Erstbegeher unbekannt. Lage an der Wand, Höhen der Abschnitte und ihre Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://mountainproject.com/area/105925602/mount-piddington (Psychopath)",
+    "Seite geöffnet: https://www.oocities.org/yosemite/4455/mt_piddington.html (Psychopath)",
+    "\"Psychopath\" Mount Piddington grade 17 trad climb 1966"
+   ],
+   "laenge_m": 28
+  },
+  {
+   "id": "ROUTE_MOUNT_PIDDINGTON_CLIMBING_AREA_THE_ETERNITY",
+   "name": "The Eternity",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1967,
+   "jahr_genau": "belegt",
+   "erstbegeher": "John Moore, John Ewbank",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "18 (Ewbank)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg The Eternity",
+     "lat": -33.59977,
+     "lon": 150.25736,
+     "z": 1032,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Eternity Stand 1",
+     "lat": -33.59977,
+     "lon": 150.257413,
+     "z": 1039,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Eternity Stand 2",
+     "lat": -33.59977,
+     "lon": 150.257527,
+     "z": 1054,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Eternity Ziel",
+     "lat": -33.59977,
+     "lon": 150.25766,
+     "z": 1072,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schräge Rampe nach links",
+     "von_z": 1032,
+     "bis_z": 1039,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.commonclimber.com/from-yorkshire-to-eternity.html"
+    },
+    {
+     "name": "Zickzackriss in der glatten Wand",
+     "von_z": 1039,
+     "bis_z": 1054,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.commonclimber.com/from-yorkshire-to-eternity.html"
+    },
+    {
+     "name": "Zweite Länge mit Schlussverschneidung",
+     "von_z": 1054,
+     "bis_z": 1072,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.commonclimber.com/from-yorkshire-to-eternity.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.commonclimber.com/from-yorkshire-to-eternity.html",
+    "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+   ],
+   "offen": "Belegt: Rampe nach links, dann ein Zickzackriss in der steilen Wand, 2 Längen, die Schlussverschneidung gemeinsam mit Carthaginian. John Ewbank hatte die erste Länge von oben gesichert probiert, John Moore stieg sie im Februar 1967 vor. Lage an der Wand, Höhen der Abschnitte und ihre Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://mountainproject.com/area/105925602/mount-piddington (The Eternity)",
+    "Seite geöffnet: https://www.oocities.org/yosemite/4455/mt_piddington.html (The Eternity)",
+    "Seite geöffnet: https://www.commonclimber.com/from-yorkshire-to-eternity.html (The Eternity)",
+    "\"The Eternity\" Mount Piddington grade 18 classic crack John Ewbank 1967"
+   ],
+   "laenge_m": 45
+  },
+  {
+   "id": "ROUTE_MOUNT_PIDDINGTON_CLIMBING_AREA_AMEN_CORNER",
+   "name": "Amen Corner",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1966,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": null,
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "18 (Ewbank)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Amen Corner",
+     "lat": -33.59927,
+     "lon": 150.25736,
+     "z": 1045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Amen Corner Stand 1",
+     "lat": -33.59927,
+     "lon": 150.25751,
+     "z": 1058,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Amen Corner Ziel",
+     "lat": -33.59927,
+     "lon": 150.25766,
+     "z": 1072,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Verschneidung",
+     "von_z": 1045,
+     "bis_z": 1058,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+    },
+    {
+     "name": "Obere Verschneidung",
+     "von_z": 1058,
+     "bis_z": 1072,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.oocities.org/yosemite/4455/mt_piddington.html",
+    "https://mountainproject.com/area/105925602/mount-piddington"
+   ],
+   "offen": "Belegt: hohe Verschneidung mit Riss und gutem Fels, 30 m, 60-m-Seil reicht zum Abseilen. Jahr aus unserer Liste, hier nicht bestätigt. Erstbegeher unbekannt. Lage an der Wand, Höhen der Abschnitte und ihre Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://mountainproject.com/area/105925602/mount-piddington (Amen Corner)",
+    "Seite geöffnet: https://www.oocities.org/yosemite/4455/mt_piddington.html (Amen Corner)",
+    "thecrag Mount Piddington Blue Mountains routes The Eternity Flake Crack Janicepts Amen Corner description",
+    "\"Amen Corner\" Mount Piddington grade 18 corner 1966 Ewbank"
+   ],
+   "laenge_m": 30
+  },
+  {
+   "id": "ROUTE_MOUNT_PIDDINGTON_CLIMBING_AREA_JANICEPTS",
+   "name": "Janicepts",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "jahr_genau": "belegt",
+   "erstbegeher": "John Ewbank",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "21 (Ewbank)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Janicepts",
+     "lat": -33.59932,
+     "lon": 150.25736,
+     "z": 1048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Janicepts Stand 1",
+     "lat": -33.59932,
+     "lon": 150.257516,
+     "z": 1060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Janicepts Ziel",
+     "lat": -33.59932,
+     "lon": 150.25766,
+     "z": 1072,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Riss",
+     "von_z": 1048,
+     "bis_z": 1060,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/2041"
+    },
+    {
+     "name": "Oberer Riss",
+     "von_z": 1060,
+     "bis_z": 1072,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/2041"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbing-history.org/climb/2041",
+    "https://en.wikipedia.org/wiki/Mount_Piddington"
+   ],
+   "offen": "Belegt: eine Seillänge Riss; 1966 mit etwas technischer Hilfe, frei durch Mike Law (Wikipedia 1973, climbing-history 1974). Damals die schwerste Kletterei Australiens. Seite in der Wand nicht beschrieben. Lage an der Wand, Höhen der Abschnitte und ihre Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://climbing-history.org/climb/2041 (Janicepts)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Mount_Piddington (Janicepts)",
+    "\"Janicepts\" Mount Piddington climb 1966 Ewbank grade description"
+   ],
+   "laenge_m": 27
+  },
+  {
+   "id": "MM_NEU_PIDDINGTON_HOCUS_POCUS",
+   "name": "Hocus Pocus",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Trevor Westren, Margaret Hallstrom",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8 (Ewbank)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Hocus Pocus",
+     "lat": -33.59917,
+     "lon": 150.25736,
+     "z": 1028,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hocus Pocus Stand 1",
+     "lat": -33.59917,
+     "lon": 150.257513,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hocus Pocus Ziel",
+     "lat": -33.59917,
+     "lon": 150.25766,
+     "z": 1072,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lange Platte unten",
+     "von_z": 1028,
+     "bis_z": 1050,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+    },
+    {
+     "name": "Platte oben",
+     "von_z": 1050,
+     "bis_z": 1072,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.oocities.org/yosemite/4455/mt_piddington.html",
+    "https://climbinghistoryoz.blogspot.com/2005_09_21_archive.html"
+   ],
+   "offen": "Belegt: lange leichte Platte mit vielen Haken, 49 m, in zwei Längen teilbar. Juni 1964, die erste Route am Berg. Eine zweite Quelle nennt Kevin Westren. Lage an der Wand, Höhen der Abschnitte und ihre Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.oocities.org/yosemite/4455/mt_piddington.html (Hocus Pocus)",
+    "Seite geöffnet: https://climbinghistoryoz.blogspot.com/2005_09_21_archive.html (Hocus Pocus)",
+    "\"Hocus Pocus\" Mount Piddington Westren Hallstrom 1964 grade 8 slab"
+   ],
+   "laenge_m": 49
+  },
+  {
+   "id": "MM_NEU_PIDDINGTON_ANGULAR_CRACK",
+   "name": "Angular Crack",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1964,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": null,
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "11 (Ewbank)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Angular Crack",
+     "lat": -33.59947,
+     "lon": 150.25736,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Angular Crack Stand 1",
+     "lat": -33.59947,
+     "lon": 150.257552,
+     "z": 1064,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Angular Crack Ziel",
+     "lat": -33.59947,
+     "lon": 150.25766,
+     "z": 1072,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Riss unten",
+     "von_z": 1050,
+     "bis_z": 1064,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/ascents/by/davedave/in-setting/natural/with-route-gear-style/trad/"
+    },
+    {
+     "name": "Loser Block und Ausstieg",
+     "von_z": 1064,
+     "bis_z": 1072,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/ascents/by/davedave/in-setting/natural/with-route-gear-style/trad/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/ascents/by/davedave/in-setting/natural/with-route-gear-style/trad/",
+    "https://www.commonclimber.com/from-yorkshire-to-eternity.html"
+   ],
+   "offen": "Nur der Name ist belegt. Dazu Grad 11, 25 m, ein loser Block auf zwei Dritteln, 1964 eine der frühen Routen.",
+   "gesucht": [
+    "Seite geöffnet: https://www.commonclimber.com/from-yorkshire-to-eternity.html (Angular Crack)"
+   ],
+   "laenge_m": 25
+  },
+  {
+   "id": "MM_NEU_PIDDINGTON_CHARITY",
+   "name": "Charity",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "10 (Ewbank)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Charity",
+     "lat": -33.59942,
+     "lon": 150.25736,
+     "z": 1059,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Charity Stand 1",
+     "lat": -33.59942,
+     "lon": 150.257553,
+     "z": 1067,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Charity Ziel",
+     "lat": -33.59942,
+     "lon": 150.25766,
+     "z": 1072,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Riss in der Verschneidung",
+     "von_z": 1059,
+     "bis_z": 1067,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+    },
+    {
+     "name": "Querung zu den Ketten",
+     "von_z": 1067,
+     "bis_z": 1072,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+   ],
+   "offen": "Belegt: breite Verschneidung mit Riss, 14 m, oben nach rechts unten zu den Abseilketten über Hope. Grad 10, theCrag auch 13. Jahr und Erstbegeher unbekannt, wenig gesucht. Lage an der Wand, Höhen der Abschnitte und ihre Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.oocities.org/yosemite/4455/mt_piddington.html (Charity)",
+    "\"Sincerity\" \"Charity\" Mount Piddington slab wide crack first ascent"
+   ],
+   "laenge_m": 14
+  },
+  {
+   "id": "MM_NEU_PIDDINGTON_JOSEPH",
+   "name": "Joseph",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "14 (Ewbank)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Joseph",
+     "lat": -33.59997,
+     "lon": 150.25736,
+     "z": 1042,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Joseph Stand 1",
+     "lat": -33.59997,
+     "lon": 150.257524,
+     "z": 1058,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Joseph Ziel",
+     "lat": -33.59997,
+     "lon": 150.25766,
+     "z": 1072,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hand- und Faustriss",
+     "von_z": 1042,
+     "bis_z": 1058,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+    },
+    {
+     "name": "Verschneidung zum Baum",
+     "von_z": 1058,
+     "bis_z": 1072,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+   ],
+   "offen": "Belegt: Hand- und Faustriss, dann Verschneidung zu einem Baum, erste zwei Längen 33 m, ganz 46 m laut theCrag. Jahr und Erstbegeher unbekannt. Lage an der Wand, Höhen der Abschnitte und ihre Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.oocities.org/yosemite/4455/mt_piddington.html (Joseph)",
+    "\"Joseph\" grade 14 Mount Piddington crack climb first ascent",
+    "Piddington 1964 1965 first ascents Joseph Charity Faith Hope Ewbank guidebook history",
+    "thecrag \"Joseph\" 14 Mount Piddington route history FA"
+   ],
+   "laenge_m": 33
+  },
+  {
+   "id": "MM_NEU_PIDDINGTON_TOMBSTONE_WALL",
+   "name": "Tombstone Wall",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "jahr_genau": "belegt",
+   "erstbegeher": "John Ewbank, John Davis",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "15 (Ewbank)",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Tombstone Wall",
+     "lat": -33.59957,
+     "lon": 150.25736,
+     "z": 1045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tombstone Wall Stand 1",
+     "lat": -33.59957,
+     "lon": 150.25741,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tombstone Wall Stand 2",
+     "lat": -33.59957,
+     "lon": 150.25754,
+     "z": 1061,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tombstone Wall Ziel",
+     "lat": -33.59957,
+     "lon": 150.25766,
+     "z": 1072,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufschwung am Einstieg",
+     "von_z": 1045,
+     "bis_z": 1050,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.commonclimber.com/tombstone-territory.html"
+    },
+    {
+     "name": "Schräge Wand und Querung",
+     "von_z": 1050,
+     "bis_z": 1061,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.commonclimber.com/tombstone-territory.html"
+    },
+    {
+     "name": "Steile griffige Schlusswand",
+     "von_z": 1061,
+     "bis_z": 1072,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.commonclimber.com/tombstone-territory.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.commonclimber.com/tombstone-territory.html",
+    "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+   ],
+   "offen": "Belegt: Aufschwung, heikle Querung auf einem Drittel, steile griffige Schlusswand, 30 m, Februar 1965. Lage an der Wand, Höhen der Abschnitte und ihre Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.oocities.org/yosemite/4455/mt_piddington.html (Tombstone Wall)",
+    "Seite geöffnet: https://www.commonclimber.com/tombstone-territory.html (Tombstone Wall)",
+    "\"Tombstone Wall\" Mount Piddington first ascent climb commonclimber",
+    "\"Tombstone Wall\" Piddo Ewbank first ascent year piton history Blue Mountains"
+   ],
+   "laenge_m": 30
+  },
+  {
+   "id": "MM_NEU_PIDDINGTON_THE_SPARTAN",
+   "name": "The Spartan",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "16 (Ewbank)",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg The Spartan",
+     "lat": -33.60007,
+     "lon": 150.25736,
+     "z": 1027,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Spartan Stand 1",
+     "lat": -33.60007,
+     "lon": 150.257432,
+     "z": 1038,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Spartan Stand 2",
+     "lat": -33.60007,
+     "lon": 150.257612,
+     "z": 1065,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Spartan Ziel",
+     "lat": -33.60007,
+     "lon": 150.25766,
+     "z": 1072,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge",
+     "von_z": 1027,
+     "bis_z": 1038,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+    },
+    {
+     "name": "Breite Verschneidung, Dachriss, Querung",
+     "von_z": 1038,
+     "bis_z": 1065,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+    },
+    {
+     "name": "Überhang",
+     "von_z": 1065,
+     "bis_z": 1072,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.oocities.org/yosemite/4455/mt_piddington.html",
+    "https://www.thecrag.com/climbing/australia/blue-mountains/mount-piddington/nodes"
+   ],
+   "offen": "Belegt: 3 Längen (12, 30, 8 m), breite Verschneidung, Riss durch ein Dach und luftige Querung, oben ein Zug durch den Überhang. Jahr und Erstbegeher unbekannt. Lage an der Wand, Höhen der Abschnitte und ihre Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.oocities.org/yosemite/4455/mt_piddington.html (The Spartan)",
+    "Seite geöffnet: https://www.thecrag.com/climbing/australia/blue-mountains/mount-piddington/nodes (The Spartan)",
+    "\"The Spartan\" Mount Piddington grade 16 roof crack first ascent",
+    "thecrag \"The Spartan\" 16 Mount Piddington three pitches FA history"
+   ],
+   "laenge_m": 50
+  },
+  {
+   "id": "MM_NEU_PIDDINGTON_GENESIS",
+   "name": "Genesis (erste Länge)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "16 (Ewbank)",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Genesis (erste Länge)",
+     "lat": -33.59897,
+     "lon": 150.25736,
+     "z": 1012,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Genesis (erste Länge) Stand 1",
+     "lat": -33.59897,
+     "lon": 150.257469,
+     "z": 1039,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Genesis (erste Länge) Ziel",
+     "lat": -33.59897,
+     "lon": 150.25757,
+     "z": 1064,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Griffiger unterer Teil",
+     "von_z": 1012,
+     "bis_z": 1039,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+    },
+    {
+     "name": "Lange Schlüsselstelle",
+     "von_z": 1039,
+     "bis_z": 1064,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+   ],
+   "offen": "Belegt: große Griffe, dann eine anhaltende Schlüsselstelle, 58 m bis zu einem bequemen Standband; breite Klemmgeräte nötig. Jahr und Erstbegeher unbekannt. Lage an der Wand, Höhen der Abschnitte und ihre Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.oocities.org/yosemite/4455/mt_piddington.html (Genesis)",
+    "\"Genesis\" Mount Piddington Dog Face Ewbank 1969 climb",
+    "thecrag \"Genesis\" 16 Mount Piddington Hornes Point FA history"
+   ],
+   "laenge_m": 58,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PIDDINGTON_BALLRACE",
+   "name": "Ballrace",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1965,
+   "jahr_genau": "belegt",
+   "erstbegeher": "J. Davis, D. Whitham",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "17 (Ewbank)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Ballrace",
+     "lat": -33.59965,
+     "lon": 150.25736,
+     "z": 1045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ballrace Stand 1",
+     "lat": -33.59965,
+     "lon": 150.25746,
+     "z": 1054,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ballrace Ziel",
+     "lat": -33.59965,
+     "lon": 150.25766,
+     "z": 1072,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Überhängender Einstieg im gelben Fels",
+     "von_z": 1045,
+     "bis_z": 1054,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://talesofpro.blogspot.com/2019/08/tales-of-pro.html"
+    },
+    {
+     "name": "Wand darüber",
+     "von_z": 1054,
+     "bis_z": 1072,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://talesofpro.blogspot.com/2019/08/tales-of-pro.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://talesofpro.blogspot.com/2019/08/tales-of-pro.html"
+   ],
+   "offen": "Belegt: steiler, überhängender Start durch gelben Fels, 5. März 1965, erste Route Australiens mit Kugellagerringen als Sicherung. Länge und Verlauf darüber nicht beschrieben. Lage an der Wand, Höhen der Abschnitte und ihre Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://talesofpro.blogspot.com/2019/08/tales-of-pro.html (Ballrace)",
+    "\"Ballrace\" Wirindi Mt Victoria climb 1965 Davis Whitham Piddington"
+   ],
+   "laenge_m": 30
+  },
+  {
+   "id": "MM_NEU_PIDDINGTON_THE_KRAKEN",
+   "name": "The Kraken",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "21 (Ewbank)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg The Kraken",
+     "lat": -33.5993,
+     "lon": 150.25736,
+     "z": 1036,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Kraken Stand 1",
+     "lat": -33.5993,
+     "lon": 150.25751,
+     "z": 1054,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Kraken Ziel",
+     "lat": -33.5993,
+     "lon": 150.25766,
+     "z": 1072,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1036,
+     "bis_z": 1054,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/ascents/by/davedave/in-setting/natural/with-route-gear-style/trad/"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 1054,
+     "bis_z": 1072,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/ascents/by/davedave/in-setting/natural/with-route-gear-style/trad/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/ascents/by/davedave/in-setting/natural/with-route-gear-style/trad/"
+   ],
+   "offen": "Nur der Name ist belegt. Dazu Grad 21, Janicepts Area, 40 m (ein Eintrag nennt 20 m). Jahr und Erstbegeher unbekannt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/ascents/by/davedave/in-setting/natural/with-route-gear-style/trad/ (The Kraken)",
+    "\"The Kraken\" Mount Piddington grade 21 first ascent",
+    "thecrag \"The Kraken\" 21 Mount Piddington Janicepts Area FA description",
+    "\"Kraken\" Piddo crack Janicepts area grade 21 Blue Mountains trad first ascent year"
+   ],
+   "laenge_m": 40
+  },
+  {
+   "id": "MM_NEU_PIDDINGTON_SINCERITY_DIRECT",
+   "name": "Sincerity Direct Finish",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "21 (Ewbank)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Sincerity Direct Finish",
+     "lat": -33.59939,
+     "lon": 150.25736,
+     "z": 1058,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sincerity Direct Finish Stand 1",
+     "lat": -33.59939,
+     "lon": 150.257566,
+     "z": 1068,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sincerity Direct Finish Ziel",
+     "lat": -33.59939,
+     "lon": 150.25766,
+     "z": 1072,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte wie Sincerity",
+     "von_z": 1058,
+     "bis_z": 1068,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+    },
+    {
+     "name": "Weiter Zug am vierten Haken",
+     "von_z": 1068,
+     "bis_z": 1072,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+   ],
+   "offen": "Belegt: Platte mit Haken, weiter feiner Zug hinter dem vierten Haken, dann nach rechts zum Stand wie Sincerity; 16 m. Jahr und Erstbegeher unbekannt, wenig gesucht. Lage an der Wand, Höhen der Abschnitte und ihre Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.oocities.org/yosemite/4455/mt_piddington.html (Sincerity Direct Finish)",
+    "\"Sincerity\" \"Charity\" Mount Piddington slab wide crack first ascent"
+   ],
+   "laenge_m": 16
+  },
+  {
+   "id": "MM_NEU_PIDDINGTON_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Hocus Pocus)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Trevor Westren, Margaret Hallstrom",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8 (Ewbank)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Hocus Pocus",
+     "lat": -33.59917,
+     "lon": 150.25736,
+     "z": 1028,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hocus Pocus Stand 1",
+     "lat": -33.59917,
+     "lon": 150.257513,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hocus Pocus Ziel",
+     "lat": -33.59917,
+     "lon": 150.25766,
+     "z": 1072,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lange Platte unten",
+     "von_z": 1028,
+     "bis_z": 1050,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+    },
+    {
+     "name": "Platte oben",
+     "von_z": 1050,
+     "bis_z": 1072,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.oocities.org/yosemite/4455/mt_piddington.html",
+    "https://climbinghistoryoz.blogspot.com/2005_09_21_archive.html"
+   ],
+   "offen": "Gleiche Linie wie Hocus Pocus, die leichteste bekannte Kletterroute am Berg.",
+   "gesucht": [],
+   "laenge_m": 49,
+   "gleich_wie": "MM_NEU_PIDDINGTON_HOCUS_POCUS"
+  },
+  {
+   "id": "MM_NEU_PIDDINGTON_ABSTIEG",
+   "name": "Abstieg über die Abseilketten über Eternity",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß unter Eternity",
+     "lat": -33.59977,
+     "lon": 150.25736,
+     "z": 1047,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz unter den Ketten",
+     "lat": -33.59977,
+     "lon": 150.25751,
+     "z": 1060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante Mount Piddington",
+     "lat": -33.59977,
+     "lon": 150.25766,
+     "z": 1072,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen über Eternity",
+     "von_z": 1047,
+     "bis_z": 1072,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/4455/mt_piddington.html",
+     "abseilen": true,
+     "hoehe_m": 25
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.oocities.org/yosemite/4455/mt_piddington.html"
+   ],
+   "offen": "Belegt: oben vorsichtig nach rechts zu den Abseilketten über Eternity und abseilen. Lage geschätzt.",
+   "gesucht": []
+  }
+ ]
+}
