@@ -1,0 +1,2031 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_JAPAN_TSURUGI_DAKE",
+ "name": "Tsurugi-dake",
+ "hoehe": 2999,
+ "lat": 36.62333,
+ "lon": 137.61694,
+ "gestein": [
+  {
+   "was": "Berg",
+   "gestein": "Diorit und Gabbro (Hida Gebirge), von Dolerit durchzogen",
+   "fest": null,
+   "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Tsurugi-dake",
+   "lat": 36.62333,
+   "lon": 137.61694,
+   "z": 2999,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+  },
+  {
+   "art": "huette",
+   "name": "Kenzanso (früher Tsurugisawa Hütte)",
+   "lat": 36.6085,
+   "lon": 137.6172,
+   "z": 2303,
+   "genau": "geschätzt",
+   "baujahr": 1924,
+   "lager": 3,
+   "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+  },
+  {
+   "art": "huette",
+   "name": "Hayatsuki Hütte (1959 Schutzhütte)",
+   "lat": 36.6322,
+   "lon": 137.5968,
+   "z": 2200,
+   "genau": "geschätzt",
+   "baujahr": 1959,
+   "lager": 3,
+   "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+  },
+  {
+   "art": "huette",
+   "name": "Babajima Haus",
+   "lat": 36.6408,
+   "lon": 137.5557,
+   "z": 1133,
+   "genau": "geschätzt",
+   "baujahr": 1956,
+   "lager": 3,
+   "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+  },
+  {
+   "art": "markant",
+   "name": "Felsturm Chinne",
+   "lat": 36.629,
+   "lon": 137.6193,
+   "z": 2860,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_TSURUGI_DAKE_BESSAN_RIDGE_NORMAL_ROUTE",
+   "name": "Normalweg über den Betsuyama Grat (別山尾根)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1913,
+   "erstbegeher": [
+    "木暮理太郎",
+    "田部重治"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit Ketten",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Normal Hütte Kenzanso",
+     "lat": 36.6085,
+     "lon": 137.6172,
+     "z": 2303,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normal Kuppe Ippuku",
+     "lat": 36.6125,
+     "lon": 137.614,
+     "z": 2574,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normal Vorgipfel Mae Tsurugi",
+     "lat": 36.62,
+     "lon": 137.6146,
+     "z": 2813,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normal Sattel Heizo",
+     "lat": 36.6217,
+     "lon": 137.6163,
+     "z": 2817,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.62333,
+     "lon": 137.61694,
+     "z": 2999,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ketten am ersten Aufschwung",
+     "von_z": 2303,
+     "bis_z": 2574,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    },
+    {
+     "name": "Geröll und Ketten am Vorgipfel",
+     "von_z": 2574,
+     "bis_z": 2813,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    },
+    {
+     "name": "Eisensteg und ausgesetzte Querung",
+     "von_z": 2813,
+     "bis_z": 2817,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    },
+    {
+     "name": "Senkrechte Stufe Kani no Tatebai mit Bolzen",
+     "von_z": 2817,
+     "bis_z": 2999,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/剱岳",
+    "https://www.yamakei-online.com/sp/yama.php?id=496",
+    "https://yamahack.com/3829",
+    "https://www.yamakei-online.com/cl_record/detail.php?id=336919"
+   ],
+   "offen": "Der übliche Weg mit nummerierten Ketten. 1913 erstmals durch 木暮理太郎 und 田部重治 begangen. Punkte nach Gelände geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/剱岳 (別山尾根)",
+    "Treffer der Websuche https://www.yamakei-online.com/sp/yama.php?id=496 (剱岳 別山尾根)",
+    "Treffer der Websuche https://yamahack.com/3829 (別山尾根ルート)",
+    "Treffer der Websuche https://www.yamakei-online.com/cl_record/detail.php?id=336919 (別山尾根 鎖場)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_TSURUGI_DAKE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Betsuyama Grat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit Ketten",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Leicht Hütte Kenzanso",
+     "lat": 36.6085,
+     "lon": 137.6172,
+     "z": 2303,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Kuppe Ippuku",
+     "lat": 36.6125,
+     "lon": 137.614,
+     "z": 2574,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Vorgipfel Mae Tsurugi",
+     "lat": 36.62,
+     "lon": 137.6146,
+     "z": 2813,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Sattel Heizo",
+     "lat": 36.6217,
+     "lon": 137.6163,
+     "z": 2817,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.62333,
+     "lon": 137.61694,
+     "z": 2999,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ketten am ersten Aufschwung",
+     "von_z": 2303,
+     "bis_z": 2574,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    },
+    {
+     "name": "Geröll und Ketten am Vorgipfel",
+     "von_z": 2574,
+     "bis_z": 2813,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    },
+    {
+     "name": "Eisensteg und ausgesetzte Querung",
+     "von_z": 2813,
+     "bis_z": 2817,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    },
+    {
+     "name": "Senkrechte Stufe Kani no Tatebai mit Bolzen",
+     "von_z": 2817,
+     "bis_z": 2999,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/剱岳",
+    "https://www.yamakei-online.com/sp/yama.php?id=496"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg. Auch dieser ist kein leichter Weg.",
+   "gesucht": [
+    "Treffer der Websuche https://www.yamakei-online.com/sp/yama.php?id=496 (一般登山道 剱岳)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_TSURUGI_DAKE_BESSAN_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_TSURUGI_DAKE_ABSTIEG",
+   "name": "Abstieg über Kani no Yokobai und den Betsuyama Grat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit Ketten",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Abstieg Hütte Kenzanso",
+     "lat": 36.6085,
+     "lon": 137.6172,
+     "z": 2303,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Kuppe Ippuku",
+     "lat": 36.6125,
+     "lon": 137.614,
+     "z": 2574,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Vorgipfel Mae Tsurugi",
+     "lat": 36.62,
+     "lon": 137.6146,
+     "z": 2813,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Sattel Heizo",
+     "lat": 36.6213,
+     "lon": 137.6158,
+     "z": 2805,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.62333,
+     "lon": 137.61694,
+     "z": 2999,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ketten am ersten Aufschwung",
+     "von_z": 2303,
+     "bis_z": 2574,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/3829/3"
+    },
+    {
+     "name": "Geröll und Ketten am Vorgipfel",
+     "von_z": 2574,
+     "bis_z": 2813,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/3829/3"
+    },
+    {
+     "name": "Eisensteg und ausgesetzte Querung",
+     "von_z": 2813,
+     "bis_z": 2805,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/3829/3"
+    },
+    {
+     "name": "Waagrechte Stufe Kani no Yokobai und Leiter",
+     "von_z": 2805,
+     "bis_z": 2999,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamahack.com/3829/3"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://yamahack.com/3829/3",
+    "https://ja.wikipedia.org/wiki/剱岳"
+   ],
+   "offen": "Im Abstieg wird die senkrechte Stufe auf eigener Spur quer umgangen. Wegpunkte in Aufstiegsrichtung. Zwischen den Punkten geht es kurz runter.",
+   "gesucht": [
+    "Treffer der Websuche https://yamahack.com/3829/3 (カニのヨコバイ 下り)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_TSURUGI_DAKE_HAYATSUKI",
+   "name": "Von Westen über den Hayatsuki Grat (早月尾根)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1917,
+   "erstbegeher": [
+    "冠松次郎"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit Ketten",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hayatsuki Babajima",
+     "lat": 36.6408,
+     "lon": 137.5557,
+     "z": 1133,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hayatsuki Rücken auf 1400",
+     "lat": 36.6385,
+     "lon": 137.575,
+     "z": 1280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hayatsuki Hütte Hayatsuki",
+     "lat": 36.6322,
+     "lon": 137.5968,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hayatsuki Kamm auf 2600",
+     "lat": 36.626,
+     "lon": 137.6098,
+     "z": 2596,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hayatsuki Krebsschere",
+     "lat": 36.6236,
+     "lon": 137.615,
+     "z": 2875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.62333,
+     "lon": 137.61694,
+     "z": 2999,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sehr steiler Waldrücken",
+     "von_z": 1133,
+     "bis_z": 1280,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    },
+    {
+     "name": "Waldrücken mit Wurzeln",
+     "von_z": 1280,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    },
+    {
+     "name": "Offener werdender Rücken",
+     "von_z": 2200,
+     "bis_z": 2596,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    },
+    {
+     "name": "Ketten in brüchigen Rinnen",
+     "von_z": 2596,
+     "bis_z": 2875,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    },
+    {
+     "name": "Kani no Hasami und Gipfelfelsen",
+     "von_z": 2875,
+     "bis_z": 2999,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/剱岳",
+    "https://yamahack.com/1710",
+    "https://plaza.rakuten.co.jp/tanpipi730/diaryall/"
+   ],
+   "offen": "1917 durch 冠松次郎. Mit 2200 m Höhe einer der längsten Anstiege der Nordalpen. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/剱岳 (早月尾根)",
+    "Treffer der Websuche https://yamahack.com/1710 (剱岳 早月尾根コース)",
+    "Treffer der Websuche https://plaza.rakuten.co.jp/tanpipi730/diaryall/ (剱岳 早月尾根から)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_TSURUGI_DAKE_CHOJIRO",
+   "name": "Durch die Chojiro Schneeschlucht (長次郎谷)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1907,
+   "erstbegeher": [
+    "生田信"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Schnee, ohne Gradangabe",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Chojiro Chojiro Talmündung",
+     "lat": 36.6215,
+     "lon": 137.64,
+     "z": 2063,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chojiro Felsblock Kumanoiwa",
+     "lat": 36.6248,
+     "lon": 137.6245,
+     "z": 2637,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chojiro Chojiro Sattel",
+     "lat": 36.6247,
+     "lon": 137.6188,
+     "z": 2883,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.62333,
+     "lon": 137.61694,
+     "z": 2999,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langes Schneefeld",
+     "von_z": 2063,
+     "bis_z": 2637,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    },
+    {
+     "name": "Steiler Firn mit Spalten",
+     "von_z": 2637,
+     "bis_z": 2883,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    },
+    {
+     "name": "Gipfelfelsen",
+     "von_z": 2883,
+     "bis_z": 2999,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/剱岳",
+    "https://www.yamakei-online.com/sp/yama.php?id=496"
+   ],
+   "offen": "Die Quellen nennen verschieden 1907 und 1909 für diesen Anstieg (Vermessungstrupp 生田信 1907, Gruppe 吉田孫四郎 1909). Eingetragen ist 1907. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/剱岳 (長次郎谷)",
+    "Treffer der Websuche https://www.yamakei-online.com/sp/yama.php?id=496 (長次郎谷 初登頂)",
+    "Treffer der Websuche https://onehundredmountains.blogspot.com.au/2013/06/ (Tsurugi 1907 Shibasaki)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_TSURUGI_DAKE_GENJIRO_RIDGE",
+   "name": "Genjiro Grat (源次郎尾根)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Alpiner Grat, ohne Gradangabe",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Genjiro Einstieg Genjiro",
+     "lat": 36.6175,
+     "lon": 137.6295,
+     "z": 2179,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Genjiro Genjiro erster Gipfel",
+     "lat": 36.6205,
+     "lon": 137.6232,
+     "z": 2638,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Genjiro Genjiro zweiter Gipfel",
+     "lat": 36.6214,
+     "lon": 137.6212,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.62333,
+     "lon": 137.61694,
+     "z": 2999,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zwei Felsstufen, Dickicht und steiler Grat",
+     "von_z": 2179,
+     "bis_z": 2638,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/33535041"
+    },
+    {
+     "name": "Grat mit Abseilstelle",
+     "von_z": 2638,
+     "bis_z": 2720,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/33535041"
+    },
+    {
+     "name": "Blockgrat zum Gipfel",
+     "von_z": 2720,
+     "bis_z": 2999,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/33535041"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://yamap.com/activities/33535041",
+    "https://www.yamakei-online.com/cl_record/detail.php?id=160170"
+   ],
+   "offen": "Klettergrat von der Chojiro Seite. Jahr und Erstbegeher nicht belegt (alte Daten: 1913 ohne Beleg). Hinter dem zweiten Gipfel wird abgeseilt (runter). Punkte geschätzt.",
+   "gesucht": [
+    "Treffer der Websuche https://yamap.com/activities/33535041 (源次郎尾根 ソロ)",
+    "Treffer der Websuche https://www.yamakei-online.com/cl_record/detail.php?id=160170 (源次郎尾根 取り付き)",
+    "Treffer der Websuche https://yamap.com/activities/42384995 (源次郎尾根)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_TSURUGI_DAKE_KOMADO_RIDGE",
+   "name": "Komado Grat von Westen (小窓尾根)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Alpiner Grat, ohne Gradangabe",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Komado Shirahage Einstieg",
+     "lat": 36.6455,
+     "lon": 137.585,
+     "z": 1114,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Komado Grat unten",
+     "lat": 36.641,
+     "lon": 137.596,
+     "z": 1486,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Komado Kopf Dome",
+     "lat": 36.6385,
+     "lon": 137.607,
+     "z": 1995,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Komado Komado Turm",
+     "lat": 36.6357,
+     "lon": 137.6165,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Komado Scharte Sannomado",
+     "lat": 36.6298,
+     "lon": 137.617,
+     "z": 2565,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.62333,
+     "lon": 137.61694,
+     "z": 2999,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Buschrücken",
+     "von_z": 1114,
+     "bis_z": 1486,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/39624096/article"
+    },
+    {
+     "name": "Schneegrat",
+     "von_z": 1486,
+     "bis_z": 1995,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/39624096/article"
+    },
+    {
+     "name": "Felsköpfe und Schnee",
+     "von_z": 1995,
+     "bis_z": 2450,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/39624096/article"
+    },
+    {
+     "name": "Abstieg in die Scharte Sannomado",
+     "von_z": 2450,
+     "bis_z": 2565,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/39624096/article"
+    },
+    {
+     "name": "Ikenotan Rinne und Nordgrat",
+     "von_z": 2565,
+     "bis_z": 2999,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/39624096/article"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://yamap.com/activities/39624096/article",
+    "https://yamap.com/activities/48385669/article",
+    "https://yamap.com/activities/33850388/article",
+    "https://ja.wikipedia.org/wiki/剱岳"
+   ],
+   "offen": "Meist im Frühjahr begangen. Jahr und Erstbegeher nicht belegt (alte Daten: 1913 ohne Beleg). Von der Turmhöhe geht es runter in die Scharte. Punkte geschätzt.",
+   "gesucht": [
+    "Treffer der Websuche https://yamap.com/activities/39624096/article (小窓尾根)",
+    "Treffer der Websuche https://yamap.com/activities/48385669/article (小窓ノ王 北方稜線)",
+    "Treffer der Websuche https://yamap.com/activities/33850388/article (剱岳 北方稜線 小窓)",
+    "Seite geöffnet https://ja.wikipedia.org/wiki/剱岳 (小窓尾根)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_TSURUGI_DAKE_YATSUMINE",
+   "name": "Acht Türme Grat (八ツ峰主稜)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1923,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Klassische Gratkletterei",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Yatsumine Einstieg erster Turm",
+     "lat": 36.6243,
+     "lon": 137.6318,
+     "z": 2452,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yatsumine Sattel fünf und sechs",
+     "lat": 36.6266,
+     "lon": 137.6268,
+     "z": 2594,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yatsumine sechster Turm",
+     "lat": 36.6276,
+     "lon": 137.6248,
+     "z": 2713,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yatsumine achter Kopf",
+     "lat": 36.6268,
+     "lon": 137.6215,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yatsumine Ikenotan Sattel",
+     "lat": 36.6268,
+     "lon": 137.6197,
+     "z": 2821,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.62333,
+     "lon": 137.61694,
+     "z": 2999,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Türme mit Abseilstellen",
+     "von_z": 2452,
+     "bis_z": 2594,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    },
+    {
+     "name": "Sechster Turm",
+     "von_z": 2594,
+     "bis_z": 2713,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    },
+    {
+     "name": "Obere Türme",
+     "von_z": 2713,
+     "bis_z": 2850,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    },
+    {
+     "name": "Zum Sattel Ikenotan",
+     "von_z": 2850,
+     "bis_z": 2821,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    },
+    {
+     "name": "Nordgrat zum Gipfel",
+     "von_z": 2821,
+     "bis_z": 2999,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/剱岳",
+    "https://yamap.com/activities/32606271/images/449480903",
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+   ],
+   "offen": "1923 erstmals begangen (早稲田). Die Zacken gehen mehrfach runter und wieder hinauf. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/剱岳 (八ツ峰)",
+    "Treffer der Websuche https://yamap.com/activities/32606271/images/449480903 (八ツ峰主稜 上半)",
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (八ツ峰 1923)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_TSURUGI_DAKE_FACE_C",
+   "name": "Sechster Turm, C Wand, Kenryokai Weg (六峰Cフェース剣稜会ルート)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "III bis IV",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Cwand Einstieg C Wand",
+     "lat": 36.6268,
+     "lon": 137.6256,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cwand erster Stand",
+     "lat": 36.627,
+     "lon": 137.6254,
+     "z": 2530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cwand Verschneidung",
+     "lat": 36.6271,
+     "lon": 137.6253,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cwand Schrägwand",
+     "lat": 36.6273,
+     "lon": 137.6251,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cwand Gratquerung",
+     "lat": 36.6275,
+     "lon": 137.6249,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cwand Kopf C Wand",
+     "lat": 36.6276,
+     "lon": 137.6248,
+     "z": 2645,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge, 30 m",
+     "von_z": 2500,
+     "bis_z": 2530,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://dakekanba-club.com/2021/08/08/%E5%89%B1%E5%B2%B3%E5%85%AB%E3%83%84%E5%B3%B06%E5%B3%B0c%E3%83%95%E3%82%A7%E3%83%BC%E3%82%B9%E5%89%A3%E7%A8%9C%E4%BC%9A%E3%83%AB%E3%83%BC%E3%83%88%EF%BC%8B%E4%B8%8A%E5%8D%8A%E7%B8%A6%E8%B5%B0/"
+    },
+    {
+     "name": "Gestufter Grat und Mulde, 30 m",
+     "von_z": 2530,
+     "bis_z": 2560,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://dakekanba-club.com/2021/08/08/%E5%89%B1%E5%B2%B3%E5%85%AB%E3%83%84%E5%B3%B06%E5%B3%B0c%E3%83%95%E3%82%A7%E3%83%BC%E3%82%B9%E5%89%A3%E7%A8%9C%E4%BC%9A%E3%83%AB%E3%83%BC%E3%83%88%EF%BC%8B%E4%B8%8A%E5%8D%8A%E7%B8%A6%E8%B5%B0/"
+    },
+    {
+     "name": "Plattige Wand nach links, 40 m",
+     "von_z": 2560,
+     "bis_z": 2600,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://dakekanba-club.com/2021/08/08/%E5%89%B1%E5%B2%B3%E5%85%AB%E3%83%84%E5%B3%B06%E5%B3%B0c%E3%83%95%E3%82%A7%E3%83%BC%E3%82%B9%E5%89%A3%E7%A8%9C%E4%BC%9A%E3%83%AB%E3%83%BC%E3%83%88%EF%BC%8B%E4%B8%8A%E5%8D%8A%E7%B8%A6%E8%B5%B0/"
+    },
+    {
+     "name": "Waagrechte Messerschneide an den Händen, 20 m",
+     "von_z": 2600,
+     "bis_z": 2620,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://dakekanba-club.com/2021/08/08/%E5%89%B1%E5%B2%B3%E5%85%AB%E3%83%84%E5%B3%B06%E5%B3%B0c%E3%83%95%E3%82%A7%E3%83%BC%E3%82%B9%E5%89%A3%E7%A8%9C%E4%BC%9A%E3%83%AB%E3%83%BC%E3%83%88%EF%BC%8B%E4%B8%8A%E5%8D%8A%E7%B8%A6%E8%B5%B0/"
+    },
+    {
+     "name": "Rinne und leichter Grat, 25 m",
+     "von_z": 2620,
+     "bis_z": 2645,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://dakekanba-club.com/2021/08/08/%E5%89%B1%E5%B2%B3%E5%85%AB%E3%83%84%E5%B3%B06%E5%B3%B0c%E3%83%95%E3%82%A7%E3%83%BC%E3%82%B9%E5%89%A3%E7%A8%9C%E4%BC%9A%E3%83%AB%E3%83%BC%E3%83%88%EF%BC%8B%E4%B8%8A%E5%8D%8A%E7%B8%A6%E8%B5%B0/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://dakekanba-club.com/2021/08/08/%E5%89%B1%E5%B2%B3%E5%85%AB%E3%83%84%E5%B3%B06%E5%B3%B0c%E3%83%95%E3%82%A7%E3%83%BC%E3%82%B9%E5%89%A3%E7%A8%9C%E4%BC%9A%E3%83%AB%E3%83%BC%E3%83%88%EF%BC%8B%E4%B8%8A%E5%8D%8A%E7%B8%A6%E8%B5%B0/",
+    "https://nicecats.sakura.ne.jp/mountains/2023/230724.html",
+    "http://dakekanba-club.com/2003/08/vi_1.php"
+   ],
+   "offen": "Endet auf dem Turm, nicht am Gipfel. Jahr und Erstbegeher nicht gefunden, vor_1963 angenommen. Höhen geschätzt.",
+   "gesucht": [
+    "Treffer der Websuche https://dakekanba-club.com/2021/08/08/%E5%89%B1%E5%B2%B3%E5%85%AB%E3%83%84%E5%B3%B06%E5%B3%B0c%E3%83%95%E3%82%A7%E3%83%BC%E3%82%B9%E5%89%A3%E7%A8%9C%E4%BC%9A%E3%83%AB%E3%83%BC%E3%83%88%EF%BC%8B%E4%B8%8A%E5%8D%8A%E7%B8%A6%E8%B5%B0/ (六峰Cフェース剣稜会ルート)",
+    "Treffer der Websuche https://nicecats.sakura.ne.jp/mountains/2023/230724.html (Cフェース 剣稜会 ハンドトラバース)",
+    "Treffer der Websuche http://dakekanba-club.com/2003/08/vi_1.php (VI峰Cフェース 剣稜会)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TSURUGI_DAKE_FACE_A",
+   "name": "Sechster Turm, A Wand, Uozu Weg (Aフェース魚津高ルート)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1951,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Awand Einstieg A Wand",
+     "lat": 36.6273,
+     "lon": 137.6266,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Awand Wandmitte A",
+     "lat": 36.6275,
+     "lon": 137.6263,
+     "z": 2555,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Awand Kopf A Wand",
+     "lat": 36.6277,
+     "lon": 137.626,
+     "z": 2610,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 2500,
+     "bis_z": 2555,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2555,
+     "bis_z": 2610,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/剱岳",
+    "https://climb.juqcho.jp/2012/20120726.html"
+   ],
+   "offen": "1951 durch eine Gruppe der Uozu Oberschule. Verlauf in der Wand nicht beschrieben, Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/剱岳 (Aフェース魚津高ルート)",
+    "Websuche: 剱岳 六峰Cフェース剣稜会ルート Dフェース富山大ルート Aフェース魚津高ルート 登攀"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TSURUGI_DAKE_FACE_B",
+   "name": "Sechster Turm, B Wand, Stirnweg (Bフェース京府大ルート)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1959,
+   "erstbegeher": [
+    "高田直樹",
+    "木村勉"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Bwand Einstieg B Wand",
+     "lat": 36.6275,
+     "lon": 137.626,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bwand Wandmitte B",
+     "lat": 36.6277,
+     "lon": 137.6257,
+     "z": 2570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bwand Kopf B Wand",
+     "lat": 36.6279,
+     "lon": 137.6254,
+     "z": 2640,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 2500,
+     "bis_z": 2570,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2570,
+     "bis_z": 2640,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/剱岳"
+   ],
+   "offen": "1959 durch 高田直樹 und 木村勉. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/剱岳 (Bフェース京府大ルート)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TSURUGI_DAKE_CHINNE_HIDARIRYO",
+   "name": "Chinne, linke Kante (チンネ左稜線)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "erstbegeher": [
+    "山埜三郎"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "III bis V",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Chinne Einstieg Sannomado",
+     "lat": 36.6299,
+     "lon": 137.618,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chinne Mittelband",
+     "lat": 36.6297,
+     "lon": 137.6183,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chinne Terrasse T5",
+     "lat": 36.6295,
+     "lon": 137.6186,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chinne Nase",
+     "lat": 36.6294,
+     "lon": 137.6188,
+     "z": 2790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chinne Turmreihe",
+     "lat": 36.6292,
+     "lon": 137.619,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chinne Kopf Chinne",
+     "lat": 36.629,
+     "lon": 137.6193,
+     "z": 2860,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand, Band und Rinne bis zum Mittelband",
+     "von_z": 2620,
+     "bis_z": 2700,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://itadaki2009.blogspot.com/2018/07/blog-post_23.html"
+    },
+    {
+     "name": "Grat mit Zacken bis T5",
+     "von_z": 2700,
+     "bis_z": 2760,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://itadaki2009.blogspot.com/2018/07/blog-post_23.html"
+    },
+    {
+     "name": "Die Nase mit zwei kleinen Überhängen, Schlüsselstelle",
+     "von_z": 2760,
+     "bis_z": 2790,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://itadaki2009.blogspot.com/2018/07/blog-post_23.html"
+    },
+    {
+     "name": "Riss, Wand und feine Griffe",
+     "von_z": 2790,
+     "bis_z": 2830,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://itadaki2009.blogspot.com/2018/07/blog-post_23.html"
+    },
+    {
+     "name": "Waagrechter Zackengrat",
+     "von_z": 2830,
+     "bis_z": 2860,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://itadaki2009.blogspot.com/2018/07/blog-post_23.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://itadaki2009.blogspot.com/2018/07/blog-post_23.html",
+    "https://dakekanba-club.com/2025/08/17/%E3%83%81%E3%83%B3%E3%83%8D%E5%B7%A6%E7%A8%9C%E7%B7%9A%E3%80%80%EF%BD%9E%E6%A0%B8%E5%BF%83%E3%81%AF%E5%8C%97%E6%96%B9%E7%A8%9C%E7%B7%9A%E3%81%A0%E3%81%A3%E3%81%9F%EF%BD%9E%E3%80%802025-08-13-17/",
+    "https://nagoyaalpine.com/rock-climbing/%E5%89%B1%E5%B2%B3%E3%83%81%E3%83%B3%E3%83%8D%E5%B7%A6%E7%A8%9C%E7%B7%9A2019-9-6-7-8/",
+    "https://kkac.x0.com/chronicle/2016/tsurugi201608/tsurugi_201608.htm"
+   ],
+   "offen": "Etwa zwölf Seillängen, endet auf dem Felsturm Chinne. 1930 oberer Teil durch 山埜三郎. Höhen geschätzt.",
+   "gesucht": [
+    "Treffer der Websuche https://itadaki2009.blogspot.com/2018/07/blog-post_23.html (チンネ左稜線)",
+    "Treffer der Websuche https://dakekanba-club.com/2025/08/17/%E3%83%81%E3%83%B3%E3%83%8D%E5%B7%A6%E7%A8%9C%E7%B7%9A%E3%80%80%EF%BD%9E%E6%A0%B8%E5%BF%83%E3%81%AF%E5%8C%97%E6%96%B9%E7%A8%9C%E7%B7%9A%E3%81%A0%E3%81%A3%E3%81%9F%EF%BD%9E%E3%80%802025-08-13-17/ (チンネ左稜線 核心の鼻)",
+    "Treffer der Websuche https://nagoyaalpine.com/rock-climbing/%E5%89%B1%E5%B2%B3%E3%83%81%E3%83%B3%E3%83%8D%E5%B7%A6%E7%A8%9C%E7%B7%9A2019-9-6-7-8/ (チンネ左稜線 ピッチ)",
+    "Treffer der Websuche https://kkac.x0.com/chronicle/2016/tsurugi201608/tsurugi_201608.htm (チンネ左稜線)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TSURUGI_DAKE_CHINNE_RUNZE",
+   "name": "Chinne, linke Rinne (チンネ左方ルンゼ)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1927,
+   "erstbegeher": [
+    "西堀栄三郎",
+    "今西錦司",
+    "高橋健治"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Runze Fuß der linken Rinne",
+     "lat": 36.6292,
+     "lon": 137.6174,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Runze Rinne oben",
+     "lat": 36.629,
+     "lon": 137.6183,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Runze Kopf Chinne links",
+     "lat": 36.6289,
+     "lon": 137.6192,
+     "z": 2850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Rinne",
+     "von_z": 2640,
+     "bis_z": 2760,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    },
+    {
+     "name": "Obere Rinne",
+     "von_z": 2760,
+     "bis_z": 2850,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/剱岳"
+   ],
+   "offen": "1927 erstmals durch 西堀栄三郎, 今西錦司 und 高橋健治. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/剱岳 (チンネ左方ルンゼ)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TSURUGI_DAKE_TSURUGIONE",
+   "name": "Schwertgrat (剣尾根)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Schwert Fuß des Schwertgrats",
+     "lat": 36.6312,
+     "lon": 137.6075,
+     "z": 2292,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwert Felsturm Dome",
+     "lat": 36.6283,
+     "lon": 137.613,
+     "z": 2446,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwert Kopf des Schwertgrats",
+     "lat": 36.6255,
+     "lon": 137.617,
+     "z": 2766,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.62333,
+     "lon": 137.61694,
+     "z": 2999,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Felsgrat",
+     "von_z": 2292,
+     "bis_z": 2446,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    },
+    {
+     "name": "Zum Grat hinauf",
+     "von_z": 2446,
+     "bis_z": 2766,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 2766,
+     "bis_z": 2999,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/剱岳",
+    "https://www.waseda.jp/inst/athletic/club/alpine/"
+   ],
+   "offen": "1935 wurde der Dome durch eine Gruppe der 甲南 Schule erstiegen, die erste Winterbegehung des Grats schreibt sich die Universität Waseda zu (Jahr nicht genannt). Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/剱岳 (剣尾根 ドーム)",
+    "Websuche: 剱岳 剣尾根 本峰南壁A2稜 小窓尾根 登攀記録 解説"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_TSURUGI_DAKE_MINAMIKABE",
+   "name": "Südwand des Gipfels (本峰南壁)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Suedwand Oberes Heizo Schneefeld",
+     "lat": 36.6213,
+     "lon": 137.6195,
+     "z": 2786,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Suedwand Fuß der Südwand",
+     "lat": 36.6222,
+     "lon": 137.618,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.62333,
+     "lon": 137.61694,
+     "z": 2999,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schnee zum Wandfuß",
+     "von_z": 2786,
+     "bis_z": 2870,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 2870,
+     "bis_z": 2999,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/剱岳"
+   ],
+   "offen": "Nur als Klettergebiet genannt, Verlauf, Grad und Jahr nicht gefunden. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/剱岳 (本峰南壁)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_TSURUGI_DAKE_HIGASHIOTAN_G1",
+   "name": "Westseite, erste Rippe im Higashiotan (東大谷G1)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1959,
+   "erstbegeher": [
+    "高田直樹",
+    "角倉光彦"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Higashi Higashiotan Tal",
+     "lat": 36.6205,
+     "lon": 137.6085,
+     "z": 2395,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Higashi erste Rippe",
+     "lat": 36.6222,
+     "lon": 137.6125,
+     "z": 2717,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.62333,
+     "lon": 137.61694,
+     "z": 2999,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg im Talgrund",
+     "von_z": 2395,
+     "bis_z": 2717,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    },
+    {
+     "name": "Rippe zum Gipfel",
+     "von_z": 2717,
+     "bis_z": 2999,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/剱岳"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/剱岳"
+   ],
+   "offen": "Zum Jahreswechsel 1959 erste Winterbegehung durch 高田直樹 und 角倉光彦. Seit 1960 gesperrt. Lage der Rippe geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/剱岳 (東大谷 G1 冬期)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  }
+ ],
+ "bemerkung_fehlend": "Nicht einzeln belegt: D Wand des sechsten Turms (富山大ルート), Klettereien am Jandarm, Komadonoo, Nordwand, Delta Face, Ikenotan Couloirs und die Flanken am Genjiro Grat (名古屋大ルート, 中央ルンゼ, beide 1955)."
+}
