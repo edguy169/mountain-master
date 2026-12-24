@@ -1,0 +1,825 @@
+{
+ "ziel": "OBJ_PATAGONIA_CHALTEN_MASSIF_AGUJA_DE_LA_SILLA",
+ "name": "Aguja de la Silla",
+ "hoehe": 2938,
+ "lat": -49.27559,
+ "lon": -73.04798,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Granit (Kreide)",
+   "fest": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Aguja de la Silla",
+   "lat": -49.27559,
+   "lon": -73.04798,
+   "z": 2938,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12201218800"
+  },
+  {
+   "art": "scharte",
+   "name": "La Brecha de los Italianos",
+   "lat": -49.2786,
+   "lon": -73.0505,
+   "z": 2300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/Eridge.html"
+  },
+  {
+   "art": "markant",
+   "name": "La Silla (Kopf der Eisflanke)",
+   "lat": -49.2765,
+   "lon": -73.049,
+   "z": 2600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/Eridge.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Einstieg der Filo Este (Scharte zwischen kleinem Nadelturm und Hauptturm)",
+   "lat": -49.275,
+   "lon": -73.048,
+   "z": 2690,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/Eridge.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Col Puerta Blanca (Scharte zwischen Desmochada und Silla)",
+   "lat": -49.2771,
+   "lon": -73.0482,
+   "z": 2400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/elbastardo.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Nordwestkante (Destreza Criolla)",
+   "lat": -49.274,
+   "lon": -73.051,
+   "z": 2438,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/destreza.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Westwand (Bonapace Versuche)",
+   "lat": -49.2765,
+   "lon": -73.056,
+   "z": 1900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/bonapace.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der rechten Südwand (Vertical Current, Carril Rápido)",
+   "lat": -49.2768,
+   "lon": -73.0475,
+   "z": 2488,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/thevertical.html"
+  }
+ ],
+ "bemerkung_orte": "Der Gipfel steht mit 2938 m in der Massivliste und im AAJ von 2012, Pataclimb nennt ca. 2900 m. Alle anderen Höhen sind aus den Routenlängen abgeleitet oder aus den Dateien der Nachbarberge übernommen, die Koordinaten außer dem Gipfel sind geschätzt. Die Brecha de los Italianos (2300 m) und der Kopf der Eisflanke (2600 m) haben dieselben Werte wie in der Datei des Fitz Roy, der Col Puerta Blanca (2400 m) wie in der Datei der Desmochada. Der Einstieg der Filo Este liegt mit 2690 m auf den 250 m der Route, der Fuß der Südwand mit 2488 m auf den 450 m von Vertical Current und Carril Rápido, der Fuß der Nordwestkante mit 2438 m auf den 500 m der Destreza Criolla. Der Fuß der Westwand (1900 m) ist nur geschätzt, die Höchstpunkte der Versuche ergeben sich aus den Angaben 450 m und 300 m unter dem Gipfel.",
+ "bemerkung_fehlend": "Seillängen und Einzelgrade stehen bei den meisten Routen nicht auf Pataclimb, deshalb haben die Routen meist einen einzigen Abschnitt mit dem Gesamtgrad. Der Zustieg zu den Südwandrouten (über die Desmochada und den Col Puerta Blanca oder durch das Couloir Poincenot) und der Weg von der Brecha zur Filo Este sind nicht ausführlich aufgeführt. Die Wave Effect (Desmochada, Silla, Fitz Roy) ist eine Verbindung, ihr Teil an der Silla ist die Vertical Current, in der Direktvariante von 2016 El Bastardo, beide stehen als eigene Einträge. Die Seite nennt bei der Westwand die Zahl 500 m (El Bastardo), das AAJ rund 600 m Steilwand über einer leichteren Unterwand. Wikipedia wurde nicht gelesen.",
+ "routen": [
+  {
+   "id": "ROUTE_AGUJA_DE_LA_SILLA_FILO_ESTE_EAST_SPUR",
+   "name": "Filo Este (Ostgrat, erste Besteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1989,
+   "erstbegeher": "Horacio Bresba (Argentinien) und Pedro Lüthi (Schweiz), 21. Februar 1989, erste Besteigung des Berges",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "250 m, 6a C1, fünf Längen (Pataclimb)",
+   "grad_uiaa": "VI+, C1",
+   "wert_fels": 7,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "La Brecha de los Italianos",
+     "lat": -49.2786,
+     "lon": -73.0505,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "La Silla (Kopf der Eisflanke)",
+     "lat": -49.2765,
+     "lon": -73.049,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Filo Este (Scharte zwischen kleinem Nadelturm und Hauptturm)",
+     "lat": -49.275,
+     "lon": -73.048,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja de la Silla",
+     "lat": -49.27559,
+     "lon": -73.04798,
+     "z": 2938,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Rinne von der Brecha de los Italianos zum Einstieg, meist vereist, flach geneigt",
+     "von_z": 2300,
+     "bis_z": 2690,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/Eridge.html"
+    },
+    {
+     "name": "Filo Este, fünf Längen von der Nordwand auf den Ostgrat, erste Länge mit Rissen",
+     "von_z": 2690,
+     "bis_z": 2938,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/Eridge.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/Eridge.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla.html",
+    "https://publications.americanalpineclub.org/articles/12201218800"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/silla.html",
+    "pataclimb Aguja de la Silla Chaltén routes",
+    "Aguja de la Silla Filo Este Bresba Lüthi 1989 first ascent",
+    "Aguja de la Silla Destreza Criolla Carril Rapido Vertical Current El Bastardo",
+    "Aguja de la Silla new route first ascent Chaltén AAJ west face south face",
+    "Aguja de la Silla Bonapace Ponholzer Zenz attempts west face",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/Eridge.html",
+    "Abruf https://publications.americanalpineclub.org/articles/12201218800"
+   ],
+   "offen": "Zustieg nach Pataclimb von der Brecha de los Italianos zum Col de los Americanos, der technische Einstieg liegt an einer Scharte zwischen einem kleinen Nadelturm und dem Hauptturm, südlich vom Einstieg der Californiana am Fitz Roy. Die Quellen nennen keine Aufteilung der Grade, deshalb gibt es für die fünf Längen einen einzigen Abschnitt mit dem Gesamtgrad 6a C1 (Stufe 7). Belegt ist eine rund 50 m lange Länge in Rissen zu einer Nische im Grat, dann bleibt man südlich des Grats bis zu den Gipfelblöcken, erreicht nach drei leichteren Längen (Kamin an der Ostseite, breiter Riss an der Südseite). Die Haken Angabe ist angesetzt, die Seite nennt nichts zur Absicherung. Die Höhen des Zustiegs und des Einstiegs sind angesetzt und nicht gesichert. Abstieg nach Pataclimb (Seite der Vertical Current) über die Filo Este und hinüber zur Brecha de los Italianos. Lüthi gelangen auch die ersten Besteigungen der Aguja Bífida und des Südgipfels der Guillaumet.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_DE_LA_SILLA_DESTREZA_CRIOLLA",
+   "name": "Destreza Criolla (Nordwestkante)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2012,
+   "erstbegeher": "Luciano Fiorenza, Jonathan Jorzuk und Diego Simari (Argentinien), März 2012, an einem Tag hin und zurück mit einem Biwak am Wandfuß; Versuch Crystal Davis Robbins und Nico Gutierrez um 2009 (zwei Längen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "500 m, 6b+ (Pataclimb)",
+   "grad_uiaa": "VII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwestkante (Destreza Criolla)",
+     "lat": -49.274,
+     "lon": -73.051,
+     "z": 2438,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordwestkante",
+     "lat": -49.2748,
+     "lon": -73.04948,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja de la Silla",
+     "lat": -49.27559,
+     "lon": -73.04798,
+     "z": 2938,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route an der Nordwestkante, meist Stufen 3 und 4 mit kurzen Stellen bis 5+ nach Seite, Gesamtgrad 6b+",
+     "von_z": 2438,
+     "bis_z": 2938,
+     "baustein": "Felsgrat",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/destreza.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/destreza.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla.html",
+    "https://publications.americanalpineclub.org/articles/12201218800"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/silla.html",
+    "pataclimb Aguja de la Silla Chaltén routes",
+    "Aguja de la Silla Filo Este Bresba Lüthi 1989 first ascent",
+    "Aguja de la Silla Destreza Criolla Carril Rapido Vertical Current El Bastardo",
+    "Aguja de la Silla new route first ascent Chaltén AAJ west face south face",
+    "Aguja de la Silla Bonapace Ponholzer Zenz attempts west face",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/destreza.html",
+    "Abruf https://publications.americanalpineclub.org/articles/12201218800"
+   ],
+   "offen": "Zustieg über den Paso Cuadrado auf den Glaciar Fitz Roy Norte, vom Fuß der Supercanaleta nach Süden zum tiefsten Punkt des Filo del Hombre Sentado, dann nach rechts queren zu einer diagonalen Linie links neben einem Doppelriss. Die Quellen nennen keine Aufteilung, deshalb gibt es einen einzigen Abschnitt mit dem Gesamtgrad 6b+ (Stufe 8). Die ersten beiden Längen haben fragwürdigen Fels und lassen sich links umgehen, die Route selbst hat guten Fels und läuft meist diagonal. Die Haken Angabe ist angesetzt. Der Fuß liegt mit 2438 m nur auf den 500 m Länge, die Route verläuft diagonal, die Höhe ist deshalb unsicher. Abstieg nach Pataclimb durch Abseilen zum Biwakplatz am Fuß, dann nach Westen abseilen und zum Filo del Hombre Sentado queren, oder über den Ostgrat zur Brecha de los Italianos (Stahlsteigeisen, ein Eisgerät pro Person und drei Eisschrauben nötig).",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_DE_LA_SILLA_BONAPACE_VERSUCHE",
+   "name": "Versuche von Bonapace 1995 und 2000 (Westwand)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1995,
+   "erstbegeher": "Tommy Bonapace (Österreich) mit Toni Ponholzer 1995 (mehrere Versuche) und mit Christian Zenz 2000, im Alpinstil",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "23 Längen 1995, rund 450 m unter dem Gipfel, im Jahr 2000 rund 300 m unter dem Gipfel (Pataclimb)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand (Bonapace Versuche)",
+     "lat": -49.2765,
+     "lon": -73.056,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchstpunkt 1995",
+     "lat": -49.27598,
+     "lon": -73.05146,
+     "z": 2488,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchstpunkt 2000",
+     "lat": -49.27585,
+     "lon": -73.0503,
+     "z": 2638,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Linie bis zum Höchstpunkt 2000, steiler grauer Pfeiler bis 6a, darüber leichter bis 5 und Rinne",
+     "von_z": 1900,
+     "bis_z": 2638,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/bonapace.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/bonapace.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/silla.html",
+    "pataclimb Aguja de la Silla Chaltén routes",
+    "Aguja de la Silla Filo Este Bresba Lüthi 1989 first ascent",
+    "Aguja de la Silla Destreza Criolla Carril Rapido Vertical Current El Bastardo",
+    "Aguja de la Silla new route first ascent Chaltén AAJ west face south face",
+    "Aguja de la Silla Bonapace Ponholzer Zenz attempts west face",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/bonapace.html"
+   ],
+   "offen": "Die Linie beginnt an einer deutlichen Schwachstelle in Richtung der Scharte zwischen Silla und Desmochada und quert kurz davor nach links über steile Risse in die Westwand. Zustieg rund 300 m leichtes Gelände, dann steiler grauer Pfeiler (6 Längen bis 6a), leichteres Gelände (7 Längen bis 5) und eine Rinne. 1995 eine Woche in der Wand mit einem selbstgebauten Sitzband, 2000 sechs Tage. Die Quellen nennen keine Aufteilung, deshalb gibt es einen einzigen Abschnitt mit dem Grad 6a (Stufe 7). Die Höhe des Wandfußes (1900 m) und die beiden Höchstpunkte sind angesetzt und nicht gesichert. Wie sie abstiegen, sagt die Seite nicht. Quelle Gipfelstürmer (Innsbruck, 1996).",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_AGUJA_DE_LA_SILLA_IL_BASTARDO",
+   "name": "El Bastardo (Westwand und Südwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2008,
+   "erstbegeher": "Alexander und Thomas Huber (Deutschland), Mario Walder (Österreich) und Stephan Siegrist (Schweiz), 22. Januar 2008, im Alpinstil an zwei Tagen mit einem Biwak am Fuß der Steilwand, kurze Stellen mit Hakenhilfe wegen Eis; Versuch Alexander Huber und Walder 2007; erste freie Begehung Colin Haley und Alex Honnold, Anfang 2016",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "500 m, 12 Längen, 6c+ frei, bei der Erstbegehung 6b A0 (Pataclimb)",
+   "grad_uiaa": "VIII, A0",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Col Puerta Blanca (Scharte zwischen Desmochada und Silla)",
+     "lat": -49.2771,
+     "lon": -73.0482,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Rissystems der Südwand",
+     "lat": -49.27696,
+     "lon": -73.04818,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der letzten zwei Längen der Filo Este",
+     "lat": -49.27581,
+     "lon": -73.04801,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja de la Silla",
+     "lat": -49.27559,
+     "lon": -73.04798,
+     "z": 2938,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route, erste 300 m sehr steil mit Verschneidungen und langen Breitrissen, die letzten zwei Längen auf der Filo Este",
+     "von_z": 2400,
+     "bis_z": 2938,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/elbastardo.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/elbastardo.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla.html",
+    "https://americanalpineclub.org/publications/aaj/south-america-argentina-southern-patagonia-chalten-massif-la-silla-el-bastardo/",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/wave.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/silla.html",
+    "pataclimb Aguja de la Silla Chaltén routes",
+    "Aguja de la Silla Filo Este Bresba Lüthi 1989 first ascent",
+    "Aguja de la Silla Destreza Criolla Carril Rapido Vertical Current El Bastardo",
+    "Aguja de la Silla new route first ascent Chaltén AAJ west face south face",
+    "Aguja de la Silla Bonapace Ponholzer Zenz attempts west face",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/elbastardo.html",
+    "Abruf https://americanalpineclub.org/publications/aaj/south-america-argentina-southern-patagonia-chalten-massif-la-silla-el-bastardo/",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/wave.html"
+   ],
+   "offen": "Der untere Teil folgt auf der Westwand der Puerta Blanca (Desmochada, Seite sagt Westwand, die Datei der Desmochada beschreibt die Puerta Blanca von der Ostseite, die Angaben passen nicht sicher zusammen). An der Scharte zwischen den beiden Türmen quert man nach Osten zum Fuß eines großen Rissystems in der steilen Südwand. Nach dem AAJ liegt davor eine leichtere Unterwand (nicht schwerer als 5.10) und die Steilwand ist rund 600 m hoch, mit Biwak an ihrem Fuß, Pataclimb nennt 500 m. Der Eintrag nimmt den Start am Col Puerta Blanca und die 500 m Länge, die Höhen sind angesetzt. Die Quellen nennen keine Aufteilung, deshalb gibt es einen einzigen Abschnitt mit dem Gesamtgrad 6c+ (Stufe 8). Die Haken Angabe ist angesetzt, die Seite nennt nichts zur Absicherung. Zustieg von Niponino zum Col Puerta Blanca. Abstieg nach Pataclimb auf derselben Route, nach dem AAJ in langem Abseilen zum Gletscher. 2016 stiegen Haley und Honnold die Route frei und im Gleitseil in zwei Seillängen als Teil der Wave Effect Direct, in 17 Stunden vom Fuß der Desmochada bis zum Gipfel des Fitz Roy. Der alte Eintrag trug 2000, das ist nicht belegt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_AGUJA_DE_LA_SILLA_THE_VERTICAL_CURRENT",
+   "name": "The Vertical Current (Südwand rechts, Teil der Wave Effect)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2011,
+   "erstbegeher": "Whit Magro, Nate Opp und Josh Wharton (USA), Februar 2011, im Alpinstil an drei Tagen als Teil der Wave Effect",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "300 m neue Kletterei, 450 m mit der Filo Este, 6b (Pataclimb)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der rechten Südwand (Vertical Current, Carril Rápido)",
+     "lat": -49.2768,
+     "lon": -73.0475,
+     "z": 2488,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in die Filo Este",
+     "lat": -49.27626,
+     "lon": -73.04772,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja de la Silla",
+     "lat": -49.27559,
+     "lon": -73.04798,
+     "z": 2938,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sechs neue Längen auf der rechten Seite der Südwand",
+     "von_z": 2488,
+     "bis_z": 2690,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/thevertical.html"
+    },
+    {
+     "name": "Filo Este, fünf Längen von der Nordwand auf den Ostgrat, erste Länge mit Rissen",
+     "von_z": 2690,
+     "bis_z": 2938,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/thevertical.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/thevertical.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/wave.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/silla.html",
+    "pataclimb Aguja de la Silla Chaltén routes",
+    "Aguja de la Silla Filo Este Bresba Lüthi 1989 first ascent",
+    "Aguja de la Silla Destreza Criolla Carril Rapido Vertical Current El Bastardo",
+    "Aguja de la Silla new route first ascent Chaltén AAJ west face south face",
+    "Aguja de la Silla Bonapace Ponholzer Zenz attempts west face",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/thevertical.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/fitz/wave.html"
+   ],
+   "offen": "Die Seite nennt 300 m neue Kletterei und 450 m insgesamt mit dem Ende über die Filo Este, die Filo Este hat dort 250 m, die Zahlen passen nicht ganz zusammen. Der Eintrag nimmt 450 m, die Höhen sind angesetzt. Die Quellen nennen keine Aufteilung der Grade im Neuteil, er hat den Gesamtgrad 6b (Stufe 7), das Ende über die Filo Este ist wie bei der Filo Este mit Stufe 7 angesetzt. Zustieg über den Gipfel der Desmochada und den Col Puerta Blanca oder durch das Couloir Poincenot. Die Wave Effect verbindet Desmochada (Brass Parrot), Silla (diese Route) und Fitz Roy (Californiana) in 1900 m, 7b+ nach Pataclimb, ihre erste Begehung war Februar 2011 in vier Tagen. Abstieg über die Filo Este und hinüber zur Brecha de los Italianos. Die Seite wurde vor der Begehung zuletzt geändert und nennt die Wand an einer Stelle Westwand.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_DE_LA_SILLA_CARRIL_RAPIDO",
+   "name": "Carril Rápido (Südwand rechts)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2013,
+   "erstbegeher": "Tomas Kovacs, Bence Lam und Aron Urbanics (Ungarn), Januar 2013",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "250 m neue Kletterei, 450 m mit der Filo Este, 6a (Pataclimb), 5.10 (AAJ)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der rechten Südwand (Vertical Current, Carril Rápido)",
+     "lat": -49.2768,
+     "lon": -73.0475,
+     "z": 2488,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in die Filo Este",
+     "lat": -49.27626,
+     "lon": -73.04772,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja de la Silla",
+     "lat": -49.27559,
+     "lon": -73.04798,
+     "z": 2938,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sechs neue Längen auf der rechten Seite der Südwand, 5 Längen nach AAJ",
+     "von_z": 2488,
+     "bis_z": 2690,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/carril.html"
+    },
+    {
+     "name": "Filo Este, fünf Längen von der Nordwand auf den Ostgrat, erste Länge mit Rissen",
+     "von_z": 2690,
+     "bis_z": 2938,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/carril.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/carril.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla.html",
+    "https://publications.americanalpineclub.org/articles/13201212296"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/silla.html",
+    "pataclimb Aguja de la Silla Chaltén routes",
+    "Aguja de la Silla Filo Este Bresba Lüthi 1989 first ascent",
+    "Aguja de la Silla Destreza Criolla Carril Rapido Vertical Current El Bastardo",
+    "Aguja de la Silla new route first ascent Chaltén AAJ west face south face",
+    "Aguja de la Silla Bonapace Ponholzer Zenz attempts west face",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/carril.html",
+    "Abruf https://publications.americanalpineclub.org/articles/13201212296"
+   ],
+   "offen": "Die Linie läuft auf der rechten Seite der Südwand und mündet in die Filo Este, auf der sie den Gipfel erreicht (450 m insgesamt). Absicherung nach Pataclimb doppelte Friends bis Größe 3, Keile und Mikrofriends. Das AAJ nennt eine neue Linie mit fünf Längen und 5.10, Pataclimb sechs Längen. Die Quellen nennen keine Aufteilung der Grade im Neuteil, er hat den Gesamtgrad 6a (Stufe 7). Zustieg über den Gipfel der Desmochada und den Col Puerta Blanca oder durch das Couloir Poincenot, ein großer Serac auf dem Zustieg ist schon abgebrochen. Zum Abstieg sagt die Seite nichts Genaues, die Filo Este ist der übliche Weg. Die Höhen sind angesetzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AGUJA_DE_LA_SILLA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über die Filo Este",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1989,
+   "erstbegeher": "Horacio Bresba (Argentinien) und Pedro Lüthi (Schweiz), 21. Februar 1989, erste Besteigung des Berges",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "250 m, 6a C1, fünf Längen (Pataclimb)",
+   "grad_uiaa": "VI+, C1",
+   "wert_fels": 7,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "La Brecha de los Italianos",
+     "lat": -49.2786,
+     "lon": -73.0505,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "La Silla (Kopf der Eisflanke)",
+     "lat": -49.2765,
+     "lon": -73.049,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Filo Este (Scharte zwischen kleinem Nadelturm und Hauptturm)",
+     "lat": -49.275,
+     "lon": -73.048,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja de la Silla",
+     "lat": -49.27559,
+     "lon": -73.04798,
+     "z": 2938,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Rinne von der Brecha de los Italianos zum Einstieg, meist vereist, flach geneigt",
+     "von_z": 2300,
+     "bis_z": 2690,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/Eridge.html"
+    },
+    {
+     "name": "Filo Este, fünf Längen von der Nordwand auf den Ostgrat, erste Länge mit Rissen",
+     "von_z": 2690,
+     "bis_z": 2938,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/Eridge.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/Eridge.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/carril.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/silla.html",
+    "pataclimb Aguja de la Silla Chaltén routes",
+    "Aguja de la Silla Filo Este Bresba Lüthi 1989 first ascent",
+    "Aguja de la Silla Destreza Criolla Carril Rapido Vertical Current El Bastardo",
+    "Aguja de la Silla new route first ascent Chaltén AAJ west face south face",
+    "Aguja de la Silla Bonapace Ponholzer Zenz attempts west face",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/Eridge.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/carril.html"
+   ],
+   "offen": "Die Filo Este ist die kürzeste Route auf den Gipfel mit der niedrigsten angegebenen Schwierigkeit (250 m, 6a C1, Zustieg meist leichtes Gelände) und die einzige, die auch Abstieg und Zustieg zur Brecha vorsieht. Dass sie der leichteste Weg ist, ist ein Vergleich der Seiten und keine Angabe einer Quelle. Wegpunkte und Abschnitte sind dieselben wie bei der Filo Este.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_AGUJA_DE_LA_SILLA_FILO_ESTE_EAST_SPUR"
+  },
+  {
+   "id": "MM_NEU_AGUJA_DE_LA_SILLA_ABSTIEG",
+   "name": "Üblicher Abstieg über die Filo Este zur Brecha de los Italianos (Abseilen)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1989,
+   "erstbegeher": "Horacio Bresba und Pedro Lüthi (Argentinien, Schweiz), 1989, bei der ersten Besteigung (Weg der Aufstiegsroute)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen über die Filo Este, dann zur Brecha (Pataclimb)",
+   "grad_uiaa": "Fels",
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Filo Este (Scharte zwischen kleinem Nadelturm und Hauptturm)",
+     "lat": -49.275,
+     "lon": -73.048,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Filo Este",
+     "lat": -49.27529,
+     "lon": -73.04799,
+     "z": 2814,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aguja de la Silla",
+     "lat": -49.27559,
+     "lon": -73.04798,
+     "z": 2938,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen über die untere Filo Este bis zum Einstieg",
+     "von_z": 2690,
+     "bis_z": 2814,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/Eridge.html",
+     "abseilen": true,
+     "hoehe_m": 124
+    },
+    {
+     "name": "Abseilen über die obere Filo Este vom Gipfel",
+     "von_z": 2814,
+     "bis_z": 2938,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/thevertical.html",
+     "abseilen": true,
+     "hoehe_m": 124
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/Eridge.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/thevertical.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/destreza.html",
+    "https://pataclimb.com/climbingareas/chalten/fitzgroup/silla.html"
+   ],
+   "gesucht": [
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/silla.html",
+    "pataclimb Aguja de la Silla Chaltén routes",
+    "Aguja de la Silla Filo Este Bresba Lüthi 1989 first ascent",
+    "Aguja de la Silla Destreza Criolla Carril Rapido Vertical Current El Bastardo",
+    "Aguja de la Silla new route first ascent Chaltén AAJ west face south face",
+    "Aguja de la Silla Bonapace Ponholzer Zenz attempts west face",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/Eridge.html",
+    "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/silla/thevertical.html"
+   ],
+   "offen": "Die Seite der Vertical Current nennt den Abstieg über die Filo Este und hinüber zur Brecha de los Italianos, die der Destreza Criolla nennt das Abseilen über den Ostgrat und den Abstieg nach Osten zur Brecha (Stahlsteigeisen, ein Eisgerät pro Person und drei Eisschrauben nötig). Die Wegpunkte stehen von unten nach oben, der Abstieg läuft in umgekehrter Richtung. Die Zahl der Abseilstellen und die Längen sind aus den Höhen gerechnet und nicht belegt. Der Weg vom Einstieg der Filo Este hinunter zur Brecha ist nicht als Abschnitt aufgeführt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
