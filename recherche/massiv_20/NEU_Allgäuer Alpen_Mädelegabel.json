@@ -57,7 +57,7 @@
    "erstbegeher": "Otto Sendtner (sicher belegt, eine Ersteigung bei der Vermessung 1818 oder 1819 ist möglich)",
    "rang_bis_1962": 1,
    "frei_bis_1962": true,
-   "grad_original": "I",
+   "grad_original": "I bis I+",
    "grad_uiaa": "I",
    "wert_fels": 1,
    "wert_eis": 2,
@@ -69,7 +69,7 @@
      "lat": 47.311,
      "lon": 10.3108,
      "z": 1844,
-     "genau": "belegt"
+     "genau": "geschätzt"
     },
     {
      "name": "Schwarze Milz",
@@ -79,7 +79,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Abzweig am Heilbronner Weg",
+     "name": "Abzweig mit aufgemaltem M",
      "lat": 47.2985,
      "lon": 10.297,
      "z": 2450,
@@ -108,7 +108,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/M%C3%A4delegabel"
+     "quelle": "https://www.outdoor-magazin.com/wanderwege/allgaeuer-alpen-maedelegabel/"
     },
     {
      "name": "Schwarzmilzferner und Heilbronner Weg",
@@ -124,35 +124,51 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://austria-forum.org/af/AustriaWiki/M%C3%A4delegabel"
+     "quelle": "https://www.outdoor-magazin.com/wanderwege/allgaeuer-alpen-maedelegabel/"
     },
     {
-     "name": "Markierter Gipfelaufbau, I",
+     "name": "Schotter und Felsen mit roten Punkten",
      "von_z": 2450,
+     "bis_z": 2540,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdoor-magazin.com/wanderwege/allgaeuer-alpen-maedelegabel/"
+    },
+    {
+     "name": "Breiter Grat mit Kletterstellen bis I+",
+     "von_z": 2540,
      "bis_z": 2645,
      "baustein": "Leichter Fels",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 40,
-     "griffe": 1,
+     "steil_grad": 42,
+     "griffe": 0,
      "haken": 0,
-     "fest": "fest",
-     "markant": true,
-     "gefahr": "stein",
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://austria-forum.org/af/AustriaWiki/M%C3%A4delegabel"
+     "quelle": "https://planetoutdoor.de/touren/wandern/wandern-allgaeu-auf-die-maedelegabel"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://en.wikipedia.org/wiki/M%C3%A4delegabel",
-    "https://austria-forum.org/af/AustriaWiki/M%C3%A4delegabel"
+    "https://austria-forum.org/af/AustriaWiki/M%C3%A4delegabel",
+    "https://www.outdoor-magazin.com/wanderwege/allgaeuer-alpen-maedelegabel/",
+    "https://planetoutdoor.de/touren/wandern/wandern-allgaeu-auf-die-maedelegabel"
    ],
-   "offen": "Gipfelstück ab Heilbronner Weg etwa 30 Minuten. Punkte geschätzt.",
+   "offen": "Abzweig mit roten Punkten und M (outdoor-magazin), breiter Gipfelgrat bis I+ (planetoutdoor). Höhen geschätzt.",
    "gesucht": [
-    "Mädelegabel Erstbesteigung Normalweg Heilbronner Weg Schwarze Milz Nordwand Erstbegehung",
-    "Mädelegabel Nordwand Westwand Klettern Erstbegehung Allgäu 400 m",
-    "Mädelegabel Ostwand Nordostwand Südwand Kletterroute Schwierigkeit erstbegangen Alpenvereinsführer"
+    "Mädelegabel Kemptner Hütte Schwarze Milz Heilbronner Weg Gipfelaufbau Kletterstellen Tourenbericht Höhenmeter"
    ],
    "vor_1963": true
   },
@@ -165,7 +181,7 @@
    "erstbegeher": "Otto Sendtner (sicher belegt, eine Ersteigung bei der Vermessung 1818 oder 1819 ist möglich)",
    "rang_bis_1962": 1,
    "frei_bis_1962": true,
-   "grad_original": "I",
+   "grad_original": "I bis I+",
    "grad_uiaa": "I",
    "wert_fels": 1,
    "wert_eis": 2,
@@ -177,7 +193,7 @@
      "lat": 47.311,
      "lon": 10.3108,
      "z": 1844,
-     "genau": "belegt"
+     "genau": "geschätzt"
     },
     {
      "name": "Schwarze Milz",
@@ -187,7 +203,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Abzweig am Heilbronner Weg",
+     "name": "Abzweig mit aufgemaltem M",
      "lat": 47.2985,
      "lon": 10.297,
      "z": 2450,
@@ -216,7 +232,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/M%C3%A4delegabel"
+     "quelle": "https://www.outdoor-magazin.com/wanderwege/allgaeuer-alpen-maedelegabel/"
     },
     {
      "name": "Schwarzmilzferner und Heilbronner Weg",
@@ -232,35 +248,51 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://austria-forum.org/af/AustriaWiki/M%C3%A4delegabel"
+     "quelle": "https://www.outdoor-magazin.com/wanderwege/allgaeuer-alpen-maedelegabel/"
     },
     {
-     "name": "Markierter Gipfelaufbau, I",
+     "name": "Schotter und Felsen mit roten Punkten",
      "von_z": 2450,
+     "bis_z": 2540,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdoor-magazin.com/wanderwege/allgaeuer-alpen-maedelegabel/"
+    },
+    {
+     "name": "Breiter Grat mit Kletterstellen bis I+",
+     "von_z": 2540,
      "bis_z": 2645,
      "baustein": "Leichter Fels",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 40,
-     "griffe": 1,
+     "steil_grad": 42,
+     "griffe": 0,
      "haken": 0,
-     "fest": "fest",
-     "markant": true,
-     "gefahr": "stein",
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://austria-forum.org/af/AustriaWiki/M%C3%A4delegabel"
+     "quelle": "https://planetoutdoor.de/touren/wandern/wandern-allgaeu-auf-die-maedelegabel"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://en.wikipedia.org/wiki/M%C3%A4delegabel",
-    "https://austria-forum.org/af/AustriaWiki/M%C3%A4delegabel"
+    "https://austria-forum.org/af/AustriaWiki/M%C3%A4delegabel",
+    "https://www.outdoor-magazin.com/wanderwege/allgaeuer-alpen-maedelegabel/",
+    "https://planetoutdoor.de/touren/wandern/wandern-allgaeu-auf-die-maedelegabel"
    ],
    "offen": "Gleich dem Normalweg.",
    "gesucht": [
-    "Mädelegabel Erstbesteigung Normalweg Heilbronner Weg Schwarze Milz Nordwand Erstbegehung",
-    "Mädelegabel Nordwand Westwand Klettern Erstbegehung Allgäu 400 m",
-    "Mädelegabel Ostwand Nordostwand Südwand Kletterroute Schwierigkeit erstbegangen Alpenvereinsführer"
+    "Mädelegabel Kemptner Hütte Schwarze Milz Heilbronner Weg Gipfelaufbau Kletterstellen Tourenbericht Höhenmeter"
    ],
    "vor_1963": true,
    "gleich_wie": "MM_NEU_MAEDELEGABEL_LEICHTESTER_WEG"
@@ -292,14 +324,14 @@
      "name": "Grasrippe unter dem Wandabbruch",
      "lat": 47.303,
      "lon": 10.2975,
-     "z": 2330,
+     "z": 2350,
      "genau": "geschätzt"
     },
     {
-     "name": "Ausstieg der Kluft",
+     "name": "Große Schutterrasse",
      "lat": 47.3014,
      "lon": 10.2972,
-     "z": 2470,
+     "z": 2450,
      "genau": "geschätzt"
     },
     {
@@ -312,50 +344,162 @@
    ],
    "abschnitte": [
     {
-     "name": "Linke von vier Rinnen und Grasrippe",
+     "name": "Über den Lawinenkegel in die linke von vier Rinnen",
      "von_z": 2244,
-     "bis_z": 2330,
+     "bis_z": 2270,
      "baustein": "Rinne",
-     "fels": 2,
+     "fels": 1,
      "eis": 1,
-     "steil_grad": 42,
+     "steil_grad": 35,
      "griffe": 0,
      "haken": 0,
-     "fest": "brüchig",
+     "fest": "normal",
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.thecrag.com/de/klettern/germany/allgaeu/area/2136459309"
     },
     {
-     "name": "Enge Kluft durch den Wandabbruch",
-     "von_z": 2330,
-     "bis_z": 2470,
+     "name": "Linke, grasige Begrenzungsrippe bis zum Abbruch",
+     "von_z": 2270,
+     "bis_z": 2350,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/allgaeu/area/2136459309"
+    },
+    {
+     "name": "Enge tiefe Schlucht durch den rund 100 m hohen Abbruch",
+     "von_z": 2350,
+     "bis_z": 2450,
      "baustein": "Kamin",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/allgaeu/area/2136459309"
+    },
+    {
+     "name": "Große Schutterrasse bis zur Mitte queren",
+     "von_z": 2450,
+     "bis_z": 2470,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/allgaeu/area/2136459309"
+    },
+    {
+     "name": "Etwa 5 m gerade hinauf zum Überhang",
+     "von_z": 2470,
+     "bis_z": 2485,
+     "baustein": "Dach und Überhang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/allgaeu/area/2136459309"
+    },
+    {
+     "name": "Quergang rechts in kaminartigen Riss, rund 15 m",
+     "von_z": 2485,
+     "bis_z": 2515,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/allgaeu/area/2136459309"
+    },
+    {
+     "name": "Plattige Verschneidung weiter rechts",
+     "von_z": 2515,
+     "bis_z": 2535,
+     "baustein": "Verschneidung",
      "fels": 4,
      "eis": 0,
      "steil_grad": 70,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
-     "fest": "brüchig",
-     "markant": true,
-     "gefahr": "stein",
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.thecrag.com/de/klettern/germany/allgaeu/area/2136459309"
     },
     {
-     "name": "Band, Überhang, Riss und Verschneidung zum Gipfel",
-     "von_z": 2470,
-     "bis_z": 2645,
-     "baustein": "Quergang",
+     "name": "Sehr schwer auf die Felsrippe rechts",
+     "von_z": 2535,
+     "bis_z": 2565,
+     "baustein": "Felsgrat",
      "fels": 4,
      "eis": 0,
-     "steil_grad": 58,
-     "griffe": 1,
+     "steil_grad": 75,
+     "griffe": 0,
      "haken": 0,
-     "fest": "brüchig",
+     "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/allgaeu/area/2136459309"
+    },
+    {
+     "name": "Halbrechts zum Geröllplatz unter dem Gipfel",
+     "von_z": 2565,
+     "bis_z": 2620,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/allgaeu/area/2136459309"
+    },
+    {
+     "name": "Gerade hinauf zum Gipfel",
+     "von_z": 2620,
+     "bis_z": 2645,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.thecrag.com/de/klettern/germany/allgaeu/area/2136459309"
     }
@@ -365,11 +509,9 @@
     "https://www.thecrag.com/de/klettern/germany/allgaeu/area/2136459309",
     "https://en.wikipedia.org/wiki/M%C3%A4delegabel"
    ],
-   "offen": "Erstbegehung am 2. Juli 1911 nach Dülfers Beschreibung. Zustieg etwa 5 Stunden ab Spielmannsau. Punkte und Höhen der Abschnitte geschätzt.",
+   "offen": "Verlauf nach Dülfers eigener Beschreibung. Er nennt rund 100 m Abbruch, 5 m zum Überhang und 15 m im Riss, die übrigen Höhen sind geschätzt. Erstbegehung 2. Juli 1911.",
    "gesucht": [
-    "Mädelegabel Erstbesteigung Normalweg Heilbronner Weg Schwarze Milz Nordwand Erstbegehung",
-    "Mädelegabel Nordwand Westwand Klettern Erstbegehung Allgäu 400 m",
-    "Mädelegabel Ostwand Nordostwand Südwand Kletterroute Schwierigkeit erstbegangen Alpenvereinsführer"
+    "Mädelegabel Nordostwand Dülfer 1911 Trettachrinne Kamin Quergang Verschneidung Routenbeschreibung"
    ],
    "vor_1963": true
   }
