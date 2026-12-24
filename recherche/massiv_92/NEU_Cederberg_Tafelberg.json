@@ -1,0 +1,1477 @@
+{
+ "ziel": "NEU|Cederberg|Tafelberg",
+ "name": "Tafelberg",
+ "hoehe": 1969,
+ "lat": -32.41194,
+ "lon": 19.20528,
+ "gestein": [
+  {
+   "was": "Gipfelwände",
+   "gestein": "Sandstein (Tafelberg-Gruppe)",
+   "fest": "fest",
+   "quelle": "https://climbing.co.za/wiki/Tafelberg"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Tafelberg",
+   "lat": -32.41194,
+   "lon": 19.20528,
+   "z": 1969,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html"
+  },
+  {
+   "art": "ort",
+   "name": "Parkplatz Welbedacht",
+   "lat": -32.4115,
+   "lon": 19.165,
+   "z": 1056,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sites.google.com/site/mountainmeanderswiki/Home/cape-country/cederberg/tafelberg-gully-route"
+  },
+  {
+   "art": "lager",
+   "name": "Welbedacht-Höhle",
+   "lat": -32.41222,
+   "lon": 19.18083,
+   "z": 1365,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.komoot.com/highlight/5656960"
+  },
+  {
+   "art": "lager",
+   "name": "Spout-Höhle",
+   "lat": -32.40889,
+   "lon": 19.2,
+   "z": 1734,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.sa-venues.com/things-to-do/westerncape/tafelberg-and-spout-cave-trail"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen Tafelberg und Spout",
+   "lat": -32.4083,
+   "lon": 19.2007,
+   "z": 1800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_TAFELBERG_LEICHTESTER_WEG",
+   "name": "Normalweg durch die Gipfelrinne von Welbedacht",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1896,
+   "erstbegeher": [
+    "Gother Mann",
+    "Viljoen"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Scrambling Grade B, Kette am Ausstieg",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Welbedacht",
+     "lat": -32.4115,
+     "lon": 19.165,
+     "z": 1056,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Welbedacht-Höhle",
+     "lat": -32.41222,
+     "lon": 19.18083,
+     "z": 1365,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fahrspur über Welbedacht",
+     "lat": -32.41,
+     "lon": 19.19222,
+     "z": 1559,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spout-Höhle unter dem Sattel",
+     "lat": -32.40889,
+     "lon": 19.2,
+     "z": 1734,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Tafelberg und Spout",
+     "lat": -32.4083,
+     "lon": 19.2007,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelrinne bei der Pillar Box",
+     "lat": -32.4096,
+     "lon": 19.2036,
+     "z": 1885,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Rinne",
+     "lat": -32.4103,
+     "lon": 19.2042,
+     "z": 1945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tafelberg",
+     "lat": -32.41194,
+     "lon": 19.20528,
+     "z": 1969,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zickzackpfad zur Welbedacht-Höhle",
+     "von_z": 1056,
+     "bis_z": 1365,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html"
+    },
+    {
+     "name": "Aufstieg über die Fahrspur zur Spout-Höhle",
+     "von_z": 1365,
+     "bis_z": 1734,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html"
+    },
+    {
+     "name": "Geröll zum Sattel und an den Wandfuß",
+     "von_z": 1734,
+     "bis_z": 1885,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html"
+    },
+    {
+     "name": "Enge Gipfelrinne mit Spreizschritt und Kettenrinne",
+     "von_z": 1885,
+     "bis_z": 1945,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html"
+    },
+    {
+     "name": "Gipfelplatte",
+     "von_z": 1945,
+     "bis_z": 1969,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html",
+    "https://sites.google.com/site/mountainmeanderswiki/Home/cape-country/cederberg/tafelberg-gully-route",
+    "https://www.sa-venues.com/things-to-do/westerncape/tafelberg-and-spout-cave-trail",
+    "https://southafrica.co.za/cederberg-climbers-paradise.html"
+   ],
+   "offen": "Die erste Besteigung 1896 lief über eine steile Rinne hinter der Spout-Säule mit einem rund 8 m hohen Kamin, das passt zu dieser Rinne. Wegpunkte am Höhenraster geschätzt, die Lage der Rinne ist nur beschrieben. Grad geschätzt.",
+   "gesucht": [
+    "Cederberg Tafelberg 1969 m climbing routes Tafelberg Frontal Spout first ascent",
+    "Tafelberg Cederberg \"Maiden's Prayer\" OR \"Central Direct\" first ascent year route",
+    "Tafelberg Cederberg hike from Driehoek OR Welbedacht farm start Spout cave summit gully Gother Mann 1896"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_TAFELBERG_ABSTIEG",
+   "name": "Abstieg durch die Gipfelrinne",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Scrambling Grade B, Kette am Ausstieg",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Welbedacht",
+     "lat": -32.4115,
+     "lon": 19.165,
+     "z": 1056,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Welbedacht-Höhle",
+     "lat": -32.41222,
+     "lon": 19.18083,
+     "z": 1365,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fahrspur über Welbedacht",
+     "lat": -32.41,
+     "lon": 19.19222,
+     "z": 1559,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spout-Höhle unter dem Sattel",
+     "lat": -32.40889,
+     "lon": 19.2,
+     "z": 1734,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Tafelberg und Spout",
+     "lat": -32.4083,
+     "lon": 19.2007,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelrinne bei der Pillar Box",
+     "lat": -32.4096,
+     "lon": 19.2036,
+     "z": 1885,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Rinne",
+     "lat": -32.4103,
+     "lon": 19.2042,
+     "z": 1945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tafelberg",
+     "lat": -32.41194,
+     "lon": 19.20528,
+     "z": 1969,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zickzackpfad zur Welbedacht-Höhle",
+     "von_z": 1056,
+     "bis_z": 1365,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html"
+    },
+    {
+     "name": "Aufstieg über die Fahrspur zur Spout-Höhle",
+     "von_z": 1365,
+     "bis_z": 1734,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html"
+    },
+    {
+     "name": "Geröll zum Sattel und an den Wandfuß",
+     "von_z": 1734,
+     "bis_z": 1885,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html"
+    },
+    {
+     "name": "Enge Gipfelrinne mit Spreizschritt und Kettenrinne",
+     "von_z": 1885,
+     "bis_z": 1945,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html"
+    },
+    {
+     "name": "Gipfelplatte",
+     "von_z": 1945,
+     "bis_z": 1969,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://greathikes.blogspot.com/2009/12/tafelberg-ni-cederberg.html",
+    "https://sites.google.com/site/mountainmeanderswiki/Home/cape-country/cederberg/tafelberg-gully-route",
+    "https://www.sa-venues.com/things-to-do/westerncape/tafelberg-and-spout-cave-trail",
+    "https://southafrica.co.za/cederberg-climbers-paradise.html"
+   ],
+   "offen": "Üblicher Rückweg, gilt als schwieriger als der Aufstieg. Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Cederberg Tafelberg 1969 m climbing routes Tafelberg Frontal Spout first ascent",
+    "Tafelberg Cederberg \"Maiden's Prayer\" OR \"Central Direct\" first ascent year route",
+    "Tafelberg Cederberg hike from Driehoek OR Welbedacht farm start Spout cave summit gully Gother Mann 1896"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_TAFELBERG_LEICHTESTER_WEG"
+  },
+  {
+   "id": "MM_NEU_TAFELBERG_THREAD_THE_NEEDLE",
+   "name": "Thread the Needle",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1929,
+   "erstbegeher": [
+    "Frank Berrisford",
+    "R. Anson-Cook",
+    "P. Scott-Hayward",
+    "A. Bray"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "SA 10",
+   "grad_uiaa": "IV-",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Wandfuß",
+     "lat": -32.41045,
+     "lon": 19.2031,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": -32.41037,
+     "lon": 19.203219999999998,
+     "z": 1875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandrand",
+     "lat": -32.41025,
+     "lon": 19.20345,
+     "z": 1955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tafelberg",
+     "lat": -32.41194,
+     "lon": 19.20528,
+     "z": 1969,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Seillängen",
+     "von_z": 1800,
+     "bis_z": 1875,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+    },
+    {
+     "name": "Obere Seillängen mit der Schlüsselstelle",
+     "von_z": 1875,
+     "bis_z": 1955,
+     "baustein": "Riss",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+    },
+    {
+     "name": "Gipfelplatte",
+     "von_z": 1955,
+     "bis_z": 1969,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+   ],
+   "offen": "Lage am Wandfuß aus der Reihenfolge der Routenliste geschätzt, Verlauf und Höhen geschätzt.",
+   "gesucht": [
+    "Cederberg Tafelberg 1969 m climbing routes Tafelberg Frontal Spout first ascent",
+    "Tafelberg Cederberg \"Maiden's Prayer\" OR \"Central Direct\" first ascent year route",
+    "Tafelberg Cederberg hike from Driehoek OR Welbedacht farm start Spout cave summit gully Gother Mann 1896"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TAFELBERG_NORTHWEST_PILLAR",
+   "name": "Northwest Pillar",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1930,
+   "erstbegeher": [
+    "R. Barnard",
+    "R. Johnston",
+    "M. Versfeld",
+    "H. Wood"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "SA 11",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Wandfuß",
+     "lat": -32.41005,
+     "lon": 19.2029,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": -32.40997,
+     "lon": 19.20302,
+     "z": 1875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandrand",
+     "lat": -32.40985,
+     "lon": 19.20325,
+     "z": 1955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tafelberg",
+     "lat": -32.41194,
+     "lon": 19.20528,
+     "z": 1969,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Seillängen",
+     "von_z": 1800,
+     "bis_z": 1875,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+    },
+    {
+     "name": "Obere Seillängen mit der Schlüsselstelle",
+     "von_z": 1875,
+     "bis_z": 1955,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+    },
+    {
+     "name": "Gipfelplatte",
+     "von_z": 1955,
+     "bis_z": 1969,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+   ],
+   "offen": "Lage am Wandfuß aus der Reihenfolge der Routenliste geschätzt, Verlauf und Höhen geschätzt.",
+   "gesucht": [
+    "Cederberg Tafelberg 1969 m climbing routes Tafelberg Frontal Spout first ascent",
+    "Tafelberg Cederberg \"Maiden's Prayer\" OR \"Central Direct\" first ascent year route",
+    "Tafelberg Cederberg hike from Driehoek OR Welbedacht farm start Spout cave summit gully Gother Mann 1896"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TAFELBERG_PEDESTAL_CORNER",
+   "name": "Pedestal Corner",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1930,
+   "erstbegeher": [
+    "R. Johnston",
+    "M. Versfeld",
+    "H. Wood",
+    "R. Barnard"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "SA 13",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Wandfuß",
+     "lat": -32.41025,
+     "lon": 19.203,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": -32.41017,
+     "lon": 19.20312,
+     "z": 1875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandrand",
+     "lat": -32.41005,
+     "lon": 19.20335,
+     "z": 1955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tafelberg",
+     "lat": -32.41194,
+     "lon": 19.20528,
+     "z": 1969,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Seillängen",
+     "von_z": 1800,
+     "bis_z": 1875,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+    },
+    {
+     "name": "Obere Seillängen mit der Schlüsselstelle",
+     "von_z": 1875,
+     "bis_z": 1955,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+    },
+    {
+     "name": "Gipfelplatte",
+     "von_z": 1955,
+     "bis_z": 1969,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+   ],
+   "offen": "Lage am Wandfuß aus der Reihenfolge der Routenliste geschätzt, Verlauf und Höhen geschätzt.",
+   "gesucht": [
+    "Cederberg Tafelberg 1969 m climbing routes Tafelberg Frontal Spout first ascent",
+    "Tafelberg Cederberg \"Maiden's Prayer\" OR \"Central Direct\" first ascent year route",
+    "Tafelberg Cederberg hike from Driehoek OR Welbedacht farm start Spout cave summit gully Gother Mann 1896"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TAFELBERG_TAFELBERG_FRONTAL",
+   "name": "Tafelberg Frontal",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1947,
+   "erstbegeher": [
+    "E. Keen",
+    "B. Russell",
+    "H. Wong"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "SA 13, 6 Seillängen, rund 200 m",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg 30 m links vom Central Direct",
+     "lat": -32.41219,
+     "lon": 19.20429,
+     "z": 1800,
+     "genau": "belegt"
+    },
+    {
+     "name": "Stand nach dem Quergang",
+     "lat": -32.41205,
+     "lon": 19.2043,
+     "z": 1840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg des Kamins auf das breite Band",
+     "lat": -32.4119,
+     "lon": 19.2044,
+     "z": 1905,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Bandquergangs",
+     "lat": -32.4116,
+     "lon": 19.20425,
+     "z": 1915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandrand",
+     "lat": -32.4115,
+     "lon": 19.20455,
+     "z": 1958,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tafelberg",
+     "lat": -32.41194,
+     "lon": 19.20528,
+     "z": 1969,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Graue Verschneidung und Quergang",
+     "von_z": 1800,
+     "bis_z": 1840,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/tafelberg/route/14301811"
+    },
+    {
+     "name": "Linkswärts unter dem langen Dach und durch den Kamin",
+     "von_z": 1840,
+     "bis_z": 1905,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/tafelberg/route/14301811"
+    },
+    {
+     "name": "Gehen und Queren auf dem breiten Band",
+     "von_z": 1905,
+     "bis_z": 1915,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/tafelberg/route/14301811"
+    },
+    {
+     "name": "Felsfinger und tiefer Riss zum Rand",
+     "von_z": 1915,
+     "bis_z": 1958,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/tafelberg/route/14301811"
+    },
+    {
+     "name": "Gipfelplatte",
+     "von_z": 1958,
+     "bis_z": 1969,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/tafelberg/route/14301811"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/south-africa/tafelberg/route/14301811",
+    "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces",
+    "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+   ],
+   "offen": "theCrag nennt den 28.12.1947. Einstiegskoordinate von theCrag, Höhen am Raster geschätzt, die Seillängen ergeben mit den Quergängen mehr Länge als die Wandhöhe.",
+   "gesucht": [
+    "Cederberg Tafelberg 1969 m climbing routes Tafelberg Frontal Spout first ascent",
+    "Tafelberg Cederberg \"Maiden's Prayer\" OR \"Central Direct\" first ascent year route",
+    "Tafelberg Cederberg hike from Driehoek OR Welbedacht farm start Spout cave summit gully Gother Mann 1896"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TAFELBERG_WELBEDACHT_CRACK",
+   "name": "Welbedacht Crack",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1951,
+   "erstbegeher": [
+    "J. Graaff",
+    "Thomson",
+    "D. Williamson"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "SA 12",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Wandfuß",
+     "lat": -32.41095,
+     "lon": 19.2034,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": -32.41087,
+     "lon": 19.203519999999997,
+     "z": 1875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandrand",
+     "lat": -32.41075,
+     "lon": 19.20375,
+     "z": 1955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tafelberg",
+     "lat": -32.41194,
+     "lon": 19.20528,
+     "z": 1969,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Seillängen",
+     "von_z": 1800,
+     "bis_z": 1875,
+     "baustein": "Riss",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+    },
+    {
+     "name": "Obere Seillängen mit der Schlüsselstelle",
+     "von_z": 1875,
+     "bis_z": 1955,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+    },
+    {
+     "name": "Gipfelplatte",
+     "von_z": 1955,
+     "bis_z": 1969,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+   ],
+   "offen": "Lage am Wandfuß aus der Reihenfolge der Routenliste geschätzt, Verlauf und Höhen geschätzt.",
+   "gesucht": [
+    "Cederberg Tafelberg 1969 m climbing routes Tafelberg Frontal Spout first ascent",
+    "Tafelberg Cederberg \"Maiden's Prayer\" OR \"Central Direct\" first ascent year route",
+    "Tafelberg Cederberg hike from Driehoek OR Welbedacht farm start Spout cave summit gully Gother Mann 1896"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TAFELBERG_MAIDENS_PRAYER",
+   "name": "Maiden's Prayer",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1952,
+   "erstbegeher": [
+    "Mike Mamacos",
+    "F. Villa"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "SA 16",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Wandfuß",
+     "lat": -32.4116,
+     "lon": 19.2039,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": -32.41152,
+     "lon": 19.20402,
+     "z": 1875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandrand",
+     "lat": -32.4114,
+     "lon": 19.204250000000002,
+     "z": 1955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tafelberg",
+     "lat": -32.41194,
+     "lon": 19.20528,
+     "z": 1969,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Seillängen",
+     "von_z": 1800,
+     "bis_z": 1875,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+    },
+    {
+     "name": "Obere Seillängen mit der Schlüsselstelle",
+     "von_z": 1875,
+     "bis_z": 1955,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+    },
+    {
+     "name": "Gipfelplatte",
+     "von_z": 1955,
+     "bis_z": 1969,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces",
+    "https://www.climbing.co.za/2019/08/the-western-cape-fifty-selected-routes-by-dave-cheesmond/"
+   ],
+   "offen": "Lage am Wandfuß aus der Reihenfolge der Routenliste geschätzt, Verlauf und Höhen geschätzt.",
+   "gesucht": [
+    "Cederberg Tafelberg 1969 m climbing routes Tafelberg Frontal Spout first ascent",
+    "Tafelberg Cederberg \"Maiden's Prayer\" OR \"Central Direct\" first ascent year route",
+    "Tafelberg Cederberg hike from Driehoek OR Welbedacht farm start Spout cave summit gully Gother Mann 1896"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TAFELBERG_TEAPOT_WALL",
+   "name": "Teapot Wall",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1954,
+   "erstbegeher": [
+    "H. Williams",
+    "D. le Jeune"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "SA 15",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Wandfuß",
+     "lat": -32.4107,
+     "lon": 19.20325,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": -32.41062,
+     "lon": 19.20337,
+     "z": 1875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandrand",
+     "lat": -32.4105,
+     "lon": 19.2036,
+     "z": 1955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tafelberg",
+     "lat": -32.41194,
+     "lon": 19.20528,
+     "z": 1969,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Seillängen",
+     "von_z": 1800,
+     "bis_z": 1875,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+    },
+    {
+     "name": "Obere Seillängen mit der Schlüsselstelle",
+     "von_z": 1875,
+     "bis_z": 1955,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+    },
+    {
+     "name": "Gipfelplatte",
+     "von_z": 1955,
+     "bis_z": 1969,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+   ],
+   "offen": "Lage am Wandfuß aus der Reihenfolge der Routenliste geschätzt, Verlauf und Höhen geschätzt.",
+   "gesucht": [
+    "Cederberg Tafelberg 1969 m climbing routes Tafelberg Frontal Spout first ascent",
+    "Tafelberg Cederberg \"Maiden's Prayer\" OR \"Central Direct\" first ascent year route",
+    "Tafelberg Cederberg hike from Driehoek OR Welbedacht farm start Spout cave summit gully Gother Mann 1896"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TAFELBERG_COSY_CORNER",
+   "name": "Cosy Corner",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1960,
+   "erstbegeher": [
+    "H. Snijders",
+    "A. Snijders"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "SA 17",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Wandfuß",
+     "lat": -32.4113,
+     "lon": 19.20365,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": -32.41122,
+     "lon": 19.20377,
+     "z": 1875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandrand",
+     "lat": -32.4111,
+     "lon": 19.204,
+     "z": 1955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tafelberg",
+     "lat": -32.41194,
+     "lon": 19.20528,
+     "z": 1969,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Seillängen",
+     "von_z": 1800,
+     "bis_z": 1875,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+    },
+    {
+     "name": "Obere Seillängen mit der Schlüsselstelle",
+     "von_z": 1875,
+     "bis_z": 1955,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+    },
+    {
+     "name": "Gipfelplatte",
+     "von_z": 1955,
+     "bis_z": 1969,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+   ],
+   "offen": "Lage am Wandfuß aus der Reihenfolge der Routenliste geschätzt, Verlauf und Höhen geschätzt.",
+   "gesucht": [
+    "Cederberg Tafelberg 1969 m climbing routes Tafelberg Frontal Spout first ascent",
+    "Tafelberg Cederberg \"Maiden's Prayer\" OR \"Central Direct\" first ascent year route",
+    "Tafelberg Cederberg hike from Driehoek OR Welbedacht farm start Spout cave summit gully Gother Mann 1896"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TAFELBERG_CENTRAL_DIRECT",
+   "name": "Central Direct",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1969,
+   "erstbegeher": [
+    "R. Fuggle",
+    "T. Dick"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": "SA 20",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Wandfuß",
+     "lat": -32.41205,
+     "lon": 19.2042,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": -32.411970000000004,
+     "lon": 19.20432,
+     "z": 1875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandrand",
+     "lat": -32.41185,
+     "lon": 19.20455,
+     "z": 1955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tafelberg",
+     "lat": -32.41194,
+     "lon": 19.20528,
+     "z": 1969,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Seillängen",
+     "von_z": 1800,
+     "bis_z": 1875,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+    },
+    {
+     "name": "Obere Seillängen mit der Schlüsselstelle",
+     "von_z": 1875,
+     "bis_z": 1955,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+    },
+    {
+     "name": "Gipfelplatte",
+     "von_z": 1955,
+     "bis_z": 1969,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.montblanclines.com/products/tafelberg-and-the-spout-west-faces",
+    "https://climbing.co.za/wiki/Tafelberg"
+   ],
+   "offen": "Lage am Wandfuß aus der Reihenfolge der Routenliste geschätzt, Verlauf und Höhen geschätzt.",
+   "gesucht": [
+    "Cederberg Tafelberg 1969 m climbing routes Tafelberg Frontal Spout first ascent",
+    "Tafelberg Cederberg \"Maiden's Prayer\" OR \"Central Direct\" first ascent year route",
+    "Tafelberg Cederberg hike from Driehoek OR Welbedacht farm start Spout cave summit gully Gother Mann 1896"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ],
+ "bemerkung_fehlend": "Die Liste bei Montblanc Lines führt 87 Routen an Tafelberg und Spout, eingetragen sind nur die bekanntesten am Tafelberg."
+}

@@ -119,7 +119,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 103.1 Cederberg, Tafelberg (1 Ziele, 0 Einträge)
 
-- [ ] Tafelberg (1969 m), 0, `recherche/massiv_92/NEU_Cederberg_Tafelberg.json`
+- [x] Tafelberg (1969 m), 0, `recherche/massiv_92/NEU_Cederberg_Tafelberg.json`
 
 ### Stück 164.1 Damaraland / Spitzkoppe (1 Ziele, 10 Einträge)
 
