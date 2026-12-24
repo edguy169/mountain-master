@@ -1,0 +1,1437 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_RUNDLE",
+ "name": "Mount Rundle",
+ "hoehe": 2949,
+ "lat": 51.1482234,
+ "lon": -115.4931385,
+ "gestein": [
+  {
+   "was": "ganzer Kamm",
+   "gestein": "Kalk und Dolomit, oft brüchig und mit losem Schutt, an den Kletterwänden des Ostendes stellenweise besser",
+   "fest": "brüchig",
+   "quelle": "https://www.fastestknowntime.com/route/mt-rundle-traverse-ab-canada"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Westende",
+   "lat": 51.14822,
+   "lon": -115.49314,
+   "z": 2949,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_RUNDLE_WEST_END_NORMAL_SCRAMBLE",
+   "name": "West End / Normal Scramble",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1888,
+   "erstbegeher": "J. J. McArthur",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Kraxelei ohne Seil",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Spray River Weg",
+     "lat": 51.1593,
+     "lon": -115.5507,
+     "z": 1407,
+     "genau": "belegt"
+    },
+    {
+     "name": "Waldhang",
+     "lat": 51.1461,
+     "lon": -115.5264,
+     "z": 1768,
+     "genau": "belegt"
+    },
+    {
+     "name": "Querung der großen Rinne",
+     "lat": 51.143,
+     "lon": -115.5147,
+     "z": 1975,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Drachenrückens",
+     "lat": 51.1436,
+     "lon": -115.5089,
+     "z": 2216,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberer Drachenrücken",
+     "lat": 51.1457,
+     "lon": -115.5057,
+     "z": 2383,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schutthang",
+     "lat": 51.1474,
+     "lon": -115.502,
+     "z": 2543,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unter dem Kamm",
+     "lat": 51.1486,
+     "lon": -115.4979,
+     "z": 2747,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Westende",
+     "lat": 51.14822,
+     "lon": -115.49314,
+     "z": 2949,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg",
+     "von_z": 1407,
+     "bis_z": 1768,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/escalade-scrambling/rundle"
+    },
+    {
+     "name": "Weg zur Rinne",
+     "von_z": 1768,
+     "bis_z": 1975,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/escalade-scrambling/rundle"
+    },
+    {
+     "name": "Steiler Weg",
+     "von_z": 1975,
+     "bis_z": 2216,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/escalade-scrambling/rundle"
+    },
+    {
+     "name": "Drachenrücken",
+     "von_z": 2216,
+     "bis_z": 2383,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/escalade-scrambling/rundle",
+     "schluessel": true
+    },
+    {
+     "name": "Loser Schutt",
+     "von_z": 2383,
+     "bis_z": 2543,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/escalade-scrambling/rundle"
+    },
+    {
+     "name": "Schutt zum Kamm",
+     "von_z": 2543,
+     "bis_z": 2747,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/escalade-scrambling/rundle"
+    },
+    {
+     "name": "Gipfelkamm",
+     "von_z": 2747,
+     "bis_z": 2949,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/escalade-scrambling/rundle"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://parks.canada.ca/pn-np/ab/banff/activ/escalade-scrambling/rundle",
+    "https://en.wikipedia.org/wiki/Mount_Rundle",
+    "https://www.openstreetmap.org"
+   ],
+   "gesucht": [
+    "Mount Rundle first ascent 1888 J.J. McArthur scramble normal route west end Banff",
+    "Mount Rundle West End scrambler's guide Dragon's Back gully summit ridge Spray River trailhead route",
+    "J.J. McArthur 1888 ascent Mount Rundle Dominion land surveyor which summit"
+   ],
+   "offen": "1888 erste Besteigung des Bergs durch den Landvermesser McArthur, sein genauer Weg ist nicht belegt. Linie nach dem Weg in OpenStreetMap",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_MOUNT_RUNDLE_EAST_END_EEOR_ROUTE",
+   "name": "East End / EEOR Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Kraxelei ohne Seil",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Waldanfang an der Straße",
+     "lat": 51.0652,
+     "lon": -115.4173,
+     "z": 1692,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südrücken",
+     "lat": 51.068,
+     "lon": -115.4199,
+     "z": 1920,
+     "genau": "belegt"
+    },
+    {
+     "name": "Plattiger Rücken",
+     "lat": 51.0715,
+     "lon": -115.4208,
+     "z": 2054,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unter dem Gipfelaufbau",
+     "lat": 51.0749,
+     "lon": -115.4216,
+     "z": 2247,
+     "genau": "belegt"
+    },
+    {
+     "name": "Steile Stufe",
+     "lat": 51.0781,
+     "lon": -115.4214,
+     "z": 2379,
+     "genau": "belegt"
+    },
+    {
+     "name": "Ostgipfel des Rundle",
+     "lat": 51.08067,
+     "lon": -115.42108,
+     "z": 2556,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg",
+     "von_z": 1692,
+     "bis_z": 1920,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://10adventures.com/scrambling/kananaskis/east-end-of-rundle-route-eeor-scramble"
+    },
+    {
+     "name": "Südrücken",
+     "von_z": 1920,
+     "bis_z": 2054,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://10adventures.com/scrambling/kananaskis/east-end-of-rundle-route-eeor-scramble"
+    },
+    {
+     "name": "Platten am Rücken",
+     "von_z": 2054,
+     "bis_z": 2247,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://10adventures.com/scrambling/kananaskis/east-end-of-rundle-route-eeor-scramble"
+    },
+    {
+     "name": "Schutt und Stufen",
+     "von_z": 2247,
+     "bis_z": 2379,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://10adventures.com/scrambling/kananaskis/east-end-of-rundle-route-eeor-scramble"
+    },
+    {
+     "name": "Gipfelkraxelei",
+     "von_z": 2379,
+     "bis_z": 2556,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://10adventures.com/scrambling/kananaskis/east-end-of-rundle-route-eeor-scramble",
+     "schluessel": true
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://10adventures.com/scrambling/kananaskis/east-end-of-rundle-route-eeor-scramble",
+    "https://www.oocities.org/truedino/eastend.htm",
+    "https://www.openstreetmap.org"
+   ],
+   "gesucht": [
+    "East End of Rundle EEOR climbing routes first ascent history Canmore big wall",
+    "East End of Rundle scramble route description from Goat Creek parking gully west side summit EEOR",
+    "East End of Rundle first ascent history EEOR summit name who climbed first"
+   ],
+   "offen": "Endet auf dem Ostgipfel des Rundle, nicht auf dem höchsten Punkt. Jahr und Erstbegeher nicht gefunden. Linie nach OpenStreetMap",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MOUNT_RUNDLE_RUNDLE_TRAVERSE",
+   "name": "Rundle Traverse",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "III, 5.5",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ostgipfel des Rundle",
+     "lat": 51.08067,
+     "lon": -115.42108,
+     "z": 2556,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel nach dem Ostgipfel",
+     "lat": 51.0825,
+     "lon": -115.4277,
+     "z": 2508,
+     "genau": "belegt"
+    },
+    {
+     "name": "Zweiter Aufschwung von Osten",
+     "lat": 51.0848,
+     "lon": -115.4299,
+     "z": 2610,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kamm in der Mitte",
+     "lat": 51.0961,
+     "lon": -115.4416,
+     "z": 2519,
+     "genau": "belegt"
+    },
+    {
+     "name": "Turm am mittleren Kamm",
+     "lat": 51.1101,
+     "lon": -115.4541,
+     "z": 2696,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kamm vor dem Hauptaufbau",
+     "lat": 51.1217,
+     "lon": -115.4668,
+     "z": 2713,
+     "genau": "belegt"
+    },
+    {
+     "name": "Höchster Aufschwung Nummer sieben",
+     "lat": 51.1246,
+     "lon": -115.4692,
+     "z": 2962,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kamm nach dem Aufschwung",
+     "lat": 51.1324,
+     "lon": -115.4812,
+     "z": 2708,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tiefe Scharte vor dem Westende",
+     "lat": 51.14,
+     "lon": -115.4894,
+     "z": 2627,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Westende",
+     "lat": 51.14822,
+     "lon": -115.49314,
+     "z": 2949,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abstieg vom Ostgipfel",
+     "von_z": 2556,
+     "bis_z": 2508,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-rundle-traverse-iii-5-5/532490"
+    },
+    {
+     "name": "Scharfer Kamm",
+     "von_z": 2508,
+     "bis_z": 2610,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-rundle-traverse-iii-5-5/532490"
+    },
+    {
+     "name": "Kammgelände",
+     "von_z": 2610,
+     "bis_z": 2519,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-rundle-traverse-iii-5-5/532490"
+    },
+    {
+     "name": "Türme und Abstiege",
+     "von_z": 2519,
+     "bis_z": 2696,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-rundle-traverse-iii-5-5/532490"
+    },
+    {
+     "name": "Kamm zum Hauptaufbau",
+     "von_z": 2696,
+     "bis_z": 2713,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-rundle-traverse-iii-5-5/532490"
+    },
+    {
+     "name": "Hauptaufbau, Steilstufen",
+     "von_z": 2713,
+     "bis_z": 2962,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-rundle-traverse-iii-5-5/532490",
+     "schluessel": true
+    },
+    {
+     "name": "Abstieg vom Hauptaufbau mit Abseilstellen",
+     "von_z": 2962,
+     "bis_z": 2708,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-rundle-traverse-iii-5-5/532490"
+    },
+    {
+     "name": "Weiterer Kamm",
+     "von_z": 2708,
+     "bis_z": 2627,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-rundle-traverse-iii-5-5/532490"
+    },
+    {
+     "name": "Wandstufe zum Westende",
+     "von_z": 2627,
+     "bis_z": 2949,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-rundle-traverse-iii-5-5/532490"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/mount-rundle-traverse-iii-5-5/532490",
+    "https://www.fastestknowntime.com/route/mt-rundle-traverse-ab-canada",
+    "https://www.mountainproject.com/route/116746718/rundle-traverse",
+    "https://www.openstreetmap.org"
+   ],
+   "gesucht": [
+    "Mount Rundle traverse first ascent 1950s scramble all seven summits history",
+    "Mount Rundle Traverse 5.5 peak VII headwall rappel route description mountainproject",
+    "first complete traverse of Mount Rundle all eleven peaks year climbers"
+   ],
+   "offen": "Elf Gipfel von Ost nach West, geht mehrmals runter und wieder hoch. Jahr und erste Begeher nicht gefunden. Linie nach OpenStreetMap"
+  },
+  {
+   "id": "MM_NEU_MOUNT_RUNDLE_REPROBATE",
+   "name": "Reprobate",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "Brian Greenwood und Gefährten",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.7, 11 Seillängen",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß von Reprobate",
+     "lat": 51.0766,
+     "lon": -115.416,
+     "z": 1951,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Teil von Reprobate",
+     "lat": 51.0766,
+     "lon": -115.417,
+     "z": 2022,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Verschneidung",
+     "lat": 51.0766,
+     "lon": -115.4178,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg von Reprobate",
+     "lat": 51.0766,
+     "lon": -115.4188,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel des Rundle",
+     "lat": 51.08067,
+     "lon": -115.42108,
+     "z": 2556,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 1951,
+     "bis_z": 2022,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/reprobate-5-7-11-pitches/228045"
+    },
+    {
+     "name": "Weg zur Verschneidung",
+     "von_z": 2022,
+     "bis_z": 2280,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/reprobate-5-7-11-pitches/228045"
+    },
+    {
+     "name": "Große Verschneidung",
+     "von_z": 2280,
+     "bis_z": 2330,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/reprobate-5-7-11-pitches/228045",
+     "schluessel": true
+    },
+    {
+     "name": "Schrofen zum Ostgipfel",
+     "von_z": 2330,
+     "bis_z": 2556,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/reprobate-5-7-11-pitches/228045"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/reprobate-5-7-11-pitches/228045",
+    "https://gripped.com/?p=22696"
+   ],
+   "gesucht": [
+    "Reprobate EEOR 1971 Greenwood first ascent dihedral 11 pitches route description",
+    "Alt-Left EEOR 335m 5.11b new route Piche year north section of wall"
+   ],
+   "offen": "1971. Lage auf der Wand nur grob bekannt, Punkte geschätzt",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_RUNDLE_DROPOUT",
+   "name": "Dropout",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": null,
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.9, 13 Seillängen",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß von Dropout",
+     "lat": 51.0796,
+     "lon": -115.416,
+     "z": 1972,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Teil von Dropout",
+     "lat": 51.0796,
+     "lon": -115.417,
+     "z": 2076,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhang mit breitem Riss",
+     "lat": 51.0796,
+     "lon": -115.4178,
+     "z": 2364,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg von Dropout",
+     "lat": 51.0796,
+     "lon": -115.4188,
+     "z": 2416,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel des Rundle",
+     "lat": 51.08067,
+     "lon": -115.42108,
+     "z": 2556,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Durchgehende Verschneidung",
+     "von_z": 1972,
+     "bis_z": 2076,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/dropout-5-9-13-pitches/567634"
+    },
+    {
+     "name": "Ecken und brüchige Stücke",
+     "von_z": 2076,
+     "bis_z": 2364,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/dropout-5-9-13-pitches/567634"
+    },
+    {
+     "name": "Oberer Wandteil, 5.9",
+     "von_z": 2364,
+     "bis_z": 2416,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/dropout-5-9-13-pitches/567634",
+     "schluessel": true
+    },
+    {
+     "name": "Schrofen zum Ostgipfel",
+     "von_z": 2416,
+     "bis_z": 2556,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/dropout-5-9-13-pitches/567634"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/dropout-5-9-13-pitches/567634"
+   ],
+   "gesucht": [
+    "Dropout 5.9 13 pitches EEOR first ascent year corner right side of wall",
+    "East End of Rundle EEOR climbing routes first ascent history Canmore big wall"
+   ],
+   "offen": "1982, Erstbegeher nicht gelesen. Auf der rechten Wandseite, Punkte geschätzt",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_RUNDLE_THE_ALT_LEFT",
+   "name": "The Alt-Left",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2017,
+   "erstbegeher": "Steve Holeczi, Marc Piché",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "335 m, 5.11b A0, frei 5.12a",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß von The Alt-Left",
+     "lat": 51.0781,
+     "lon": -115.416,
+     "z": 1954,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Teil von The Alt-Left",
+     "lat": 51.0781,
+     "lon": -115.417,
+     "z": 2110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Technische Verschneidung",
+     "lat": 51.0781,
+     "lon": -115.4178,
+     "z": 2314,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg von The Alt-Left",
+     "lat": 51.0781,
+     "lon": -115.4188,
+     "z": 2379,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel des Rundle",
+     "lat": 51.08067,
+     "lon": -115.42108,
+     "z": 2556,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil, bis 5.10",
+     "von_z": 1954,
+     "bis_z": 2110,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=22696"
+    },
+    {
+     "name": "Schwere Seillängen, 5.11",
+     "von_z": 2110,
+     "bis_z": 2314,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=22696",
+     "schluessel": true
+    },
+    {
+     "name": "Verschneidung und Platte oben",
+     "von_z": 2314,
+     "bis_z": 2379,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=22696"
+    },
+    {
+     "name": "Schrofen zum Ostgipfel",
+     "von_z": 2379,
+     "bis_z": 2556,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=22696"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://gripped.com/?p=22696",
+    "https://pub-a978d7aad98f4f118b7dfee11f6d9a3a.r2.dev/The%20Alt%20Left%20EEOR%202019%20(Merged).pdf"
+   ],
+   "gesucht": [
+    "Alt-Left EEOR 335m 5.11b new route Piche year north section of wall",
+    "East End of Rundle EEOR climbing routes first ascent history Canmore big wall"
+   ],
+   "offen": "August 2017. Punkte geschätzt",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_RUNDLE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Westende)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1888,
+   "erstbegeher": "J. J. McArthur",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Kraxelei ohne Seil",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Spray River Weg",
+     "lat": 51.1593,
+     "lon": -115.5507,
+     "z": 1407,
+     "genau": "belegt"
+    },
+    {
+     "name": "Waldhang",
+     "lat": 51.1461,
+     "lon": -115.5264,
+     "z": 1768,
+     "genau": "belegt"
+    },
+    {
+     "name": "Querung der großen Rinne",
+     "lat": 51.143,
+     "lon": -115.5147,
+     "z": 1975,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Drachenrückens",
+     "lat": 51.1436,
+     "lon": -115.5089,
+     "z": 2216,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberer Drachenrücken",
+     "lat": 51.1457,
+     "lon": -115.5057,
+     "z": 2383,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schutthang",
+     "lat": 51.1474,
+     "lon": -115.502,
+     "z": 2543,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unter dem Kamm",
+     "lat": 51.1486,
+     "lon": -115.4979,
+     "z": 2747,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Westende",
+     "lat": 51.14822,
+     "lon": -115.49314,
+     "z": 2949,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg",
+     "von_z": 1407,
+     "bis_z": 1768,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/escalade-scrambling/rundle"
+    },
+    {
+     "name": "Weg zur Rinne",
+     "von_z": 1768,
+     "bis_z": 1975,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/escalade-scrambling/rundle"
+    },
+    {
+     "name": "Steiler Weg",
+     "von_z": 1975,
+     "bis_z": 2216,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/escalade-scrambling/rundle"
+    },
+    {
+     "name": "Drachenrücken",
+     "von_z": 2216,
+     "bis_z": 2383,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/escalade-scrambling/rundle",
+     "schluessel": true
+    },
+    {
+     "name": "Loser Schutt",
+     "von_z": 2383,
+     "bis_z": 2543,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/escalade-scrambling/rundle"
+    },
+    {
+     "name": "Schutt zum Kamm",
+     "von_z": 2543,
+     "bis_z": 2747,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/escalade-scrambling/rundle"
+    },
+    {
+     "name": "Gipfelkamm",
+     "von_z": 2747,
+     "bis_z": 2949,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/escalade-scrambling/rundle"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://parks.canada.ca/pn-np/ab/banff/activ/escalade-scrambling/rundle",
+    "https://en.wikipedia.org/wiki/Mount_Rundle",
+    "https://www.openstreetmap.org"
+   ],
+   "gesucht": [],
+   "offen": "Leichteste Route zum höchsten Punkt",
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_MOUNT_RUNDLE_WEST_END_NORMAL_SCRAMBLE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_RUNDLE_ABSTIEG",
+   "name": "Üblicher Abstieg (Westende)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1888,
+   "erstbegeher": "J. J. McArthur",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Kraxelei ohne Seil",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Spray River Weg",
+     "lat": 51.1593,
+     "lon": -115.5507,
+     "z": 1407,
+     "genau": "belegt"
+    },
+    {
+     "name": "Waldhang",
+     "lat": 51.1461,
+     "lon": -115.5264,
+     "z": 1768,
+     "genau": "belegt"
+    },
+    {
+     "name": "Querung der großen Rinne",
+     "lat": 51.143,
+     "lon": -115.5147,
+     "z": 1975,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Drachenrückens",
+     "lat": 51.1436,
+     "lon": -115.5089,
+     "z": 2216,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberer Drachenrücken",
+     "lat": 51.1457,
+     "lon": -115.5057,
+     "z": 2383,
+     "genau": "belegt"
+    },
+    {
+     "name": "Schutthang",
+     "lat": 51.1474,
+     "lon": -115.502,
+     "z": 2543,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unter dem Kamm",
+     "lat": 51.1486,
+     "lon": -115.4979,
+     "z": 2747,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Westende",
+     "lat": 51.14822,
+     "lon": -115.49314,
+     "z": 2949,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg",
+     "von_z": 1407,
+     "bis_z": 1768,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/escalade-scrambling/rundle"
+    },
+    {
+     "name": "Weg zur Rinne",
+     "von_z": 1768,
+     "bis_z": 1975,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/escalade-scrambling/rundle"
+    },
+    {
+     "name": "Steiler Weg",
+     "von_z": 1975,
+     "bis_z": 2216,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/escalade-scrambling/rundle"
+    },
+    {
+     "name": "Drachenrücken",
+     "von_z": 2216,
+     "bis_z": 2383,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/escalade-scrambling/rundle",
+     "schluessel": true
+    },
+    {
+     "name": "Loser Schutt",
+     "von_z": 2383,
+     "bis_z": 2543,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/escalade-scrambling/rundle"
+    },
+    {
+     "name": "Schutt zum Kamm",
+     "von_z": 2543,
+     "bis_z": 2747,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/escalade-scrambling/rundle"
+    },
+    {
+     "name": "Gipfelkamm",
+     "von_z": 2747,
+     "bis_z": 2949,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://parks.canada.ca/pn-np/ab/banff/activ/escalade-scrambling/rundle"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://parks.canada.ca/pn-np/ab/banff/activ/escalade-scrambling/rundle",
+    "https://en.wikipedia.org/wiki/Mount_Rundle",
+    "https://www.openstreetmap.org"
+   ],
+   "gesucht": [],
+   "offen": "Abstieg wie Aufstieg",
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_MOUNT_RUNDLE_WEST_END_NORMAL_SCRAMBLE"
+  }
+ ]
+}
