@@ -12,12 +12,12 @@ Jeder Block bekommt einen eigenen Chat mit eigenem Prompt vom Auftraggeber. Ein 
 | M5 Asien 2 | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 29 Ziele, 219 Einträge, 98 neu gefundene Routen |
 | M6 Asien 3 | `recherche/LISTE_WELT.md` |  | fertig am 24.12.2026 mit Nacharbeit Verlauf, 13 Ziele mit 96 Einträgen, 48 neu gefundene Routen (dazu je Ziel leichtester Weg und Abstieg) |
 | M7 Europa 1 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
-| M8 Europa 2 | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 23 Ziele, 190 Einträge, 63 neu gefundene Routen (ohne die Zeilen leichtester Weg und Abstieg) |
+| M8 Europa 2 | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 23 Ziele, 145 Routen, 64 neu |
 | M9 Europa 3 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
-| M10 Japan | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 18 Ziele, 182 Einträge, 124 neu gefundene Routen (ohne die Zeilen leichtester Weg und Abstieg), Linien auf der Karte geschätzt, 1 Route ohne Linie |
-| M11 Kaukasus | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026 |
+| M10 Japan | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 18 Ziele, 146 Routen, 124 neu. Offen: japanische Namen in lateinischer Schrift |
+| M11 Kaukasus | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 11 Ziele, 134 Routen, 84 neu |
 | M12 Klettergärten weltweit 1 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
-| M13 Klettergärten weltweit 2 | `recherche/LISTE_WELT.md` |  | fertig (24.12.2026): 17 Ziele, 189 Einträge, davon 136 neue Routen |
+| M13 Klettergärten weltweit 2 | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 17 Ziele, 158 Routen, 139 neu |
 | M14 Nordamerika und Arktis 1 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
 | M15 Nordamerika und Arktis 2 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
 | M16 Ozeanien | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
