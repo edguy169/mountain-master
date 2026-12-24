@@ -12,7 +12,7 @@ Jeder Block bekommt einen eigenen Chat mit eigenem Prompt vom Auftraggeber. Ein 
 | M5 Asien 2 | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 29 Ziele, 219 Einträge, 98 neu gefundene Routen |
 | M6 Asien 3 | `recherche/LISTE_WELT.md` |  | fertig am 24.12.2026 mit Nacharbeit Verlauf, 13 Ziele mit 96 Einträgen, 48 neu gefundene Routen (dazu je Ziel leichtester Weg und Abstieg) |
 | M7 Europa 1 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
-| M8 Europa 2 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M8 Europa 2 | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 23 Ziele, 190 Einträge, 63 neu gefundene Routen (ohne die Zeilen leichtester Weg und Abstieg) |
 | M9 Europa 3 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
 | M10 Japan | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
 | M11 Kaukasus | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
