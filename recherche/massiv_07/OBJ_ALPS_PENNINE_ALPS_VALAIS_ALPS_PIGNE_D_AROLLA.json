@@ -215,10 +215,10 @@
    "name": "Aufstieg von der Cabane des Dix über den Col du Brenay (Zustieg über den Pas de Chèvres)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1865,
+   "erstbegeher": "A. W. Moore und Horace Walker mit Jakob Anderegg am 9. Juli 1865",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "PD (SAC-Archiv)",
    "grad_uiaa": "II",
    "wert_fels": 0,
@@ -357,16 +357,20 @@
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/89/archive",
     "https://wikipedia.com/wiki/Pigne_d%27Arolla",
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/cabane-des-dix-cas-2147000078/mountain-hiking/from-arolla-via-pas-de-chevres-550",
-    "https://www.refuges.info/point/1568/refuge-garde/cabane-des-Dix/en/geo:46.011,7.4176"
+    "https://www.refuges.info/point/1568/refuge-garde/cabane-des-Dix/en/geo:46.011,7.4176",
+    "https://fr.wikipedia.org/wiki/Pigne_d'Arolla",
+    "https://de.m.wikipedia.org/wiki/Pigne_d%E2%80%99Arolla"
    ],
-   "offen": "Aufstieg von der Cabane des Dix über den Col du Brenay (SummitPost, Weg 2: Cheilon-Gletscher queren, am Fuß der Pointes de Tsena Réfien entlang, Tsidjiore-Nouve-Gletscher, P. 3592 sehr steil, Col de Breney, dann auf dem normalen Südgrat zum Gipfel; SAC-Archiv: von der Cabane des Dix, Westseite (Col du Brenay), PD; Wikipedia nennt den Col du Brenay mit 3633 m als Schlüsselscharte). Der Name der Platzhalter-ID spricht von einem Nordgrat und vom Pas de Chèvres. In keiner gelesenen Quelle gibt es einen Nordgrat: das SAC-Archiv führt keine Route mit diesem Namen, SummitPost nennt den Pas de Chèvres (2854 m, 30 m hohe Felswand mit Leitern, SAC) nur als Zustieg von Arolla zum Cheilon-Gletscher bei der Cabane des Dix. Die Gleichsetzung dieser ID mit dem Aufstieg von der Dix ist deshalb eine Annahme. Wer und wann zuerst, steht nicht in den gelesenen Quellen, deshalb Jahr und Begeher leer. Cabane des Dix 2928 m, Lage 46.011 / 7.4176 (refuges.info, Luftbild). Die Lagen und die Höhen 3000 m und 3300 m sowie die Lage der Scharte sind geschätzt, die Seite beschreibt den oberen Teil nur mit einem Satz.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Aufstieg von der Cabane des Dix über den Col du Brenay (SummitPost, Weg 2: Cheilon-Gletscher queren, am Fuß der Pointes de Tsena Réfien entlang, Tsidjiore-Nouve-Gletscher, P. 3592 sehr steil, Col de Breney, dann auf dem normalen Südgrat zum Gipfel; SAC-Archiv: von der Cabane des Dix, Westseite (Col du Brenay), PD; Wikipedia nennt den Col du Brenay mit 3633 m als Schlüsselscharte). Der Name der Platzhalter-ID spricht von einem Nordgrat und vom Pas de Chèvres. In keiner gelesenen Quelle gibt es einen Nordgrat: das SAC-Archiv führt keine Route mit diesem Namen, SummitPost nennt den Pas de Chèvres (2854 m, 30 m hohe Felswand mit Leitern, SAC) nur als Zustieg von Arolla zum Cheilon-Gletscher bei der Cabane des Dix. Die Gleichsetzung dieser ID mit dem Aufstieg von der Dix ist deshalb eine Annahme. Cabane des Dix 2928 m, Lage 46.011 / 7.4176 (refuges.info, Luftbild). Die Lagen und die Höhen 3000 m und 3300 m sowie die Lage der Scharte sind geschätzt, die Seite beschreibt den oberen Teil nur mit einem Satz.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. Die Erstbesteigung am 9. Juli 1865 ging über den Col du Brenay und die Westflanke, also über diesen Gipfelweg.",
    "gesucht": [
     "Pigne d'Arolla 3790 normal route Cabane des Vignettes first ascent 1865",
     "Pigne d'Arolla Pas de Chèvres north ridge route Arolla",
     "Abruf https://summitpost.org/mountain/150226",
-    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/89/archive"
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/89/archive",
+    "SAC route portal Pigne d'Arolla from Cabane des Dix history first ascent 1865 Moore Walker route Col du Brenay"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
   },
   {
    "id": "MM_NEU_PIGNE_D_AROLLA_NORDWAND_VIGNETTES",
