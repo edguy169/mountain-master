@@ -1,0 +1,1135 @@
+{
+ "nr": 102,
+ "name": "Colombian Andes, Nevado del Ruiz",
+ "ordner": "massiv_102_colombian_andes_nevado_del_ruiz",
+ "stueck": "129.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  102
+ ],
+ "landschaft": [
+  "grob",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32618,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 16,
+ "halbkugel": "N",
+ "bild_monate": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "baumgrenze": 3750,
+ "schneegrenze": 5050,
+ "gras_bis": 4650,
+ "hauptwind_grad": 88,
+ "res": 5,
+ "bild_res": 10,
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 1,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Nevado del Ruiz",
+   "lat": 4.89392,
+   "lon": -75.32368,
+   "z": 5321,
+   "id": "OBJ_ANDES_COLOMBIAN_ANDES_NEVADO_DEL_RUIZ",
+   "suche_m": 150
+  },
+  {
+   "name": "Nevado del Tolima",
+   "lat": 4.65881,
+   "lon": -75.32963,
+   "z": 5215,
+   "id": "OBJ_ANDES_COLOMBIAN_ANDES_NEVADO_DEL_TOLIMA",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [
+  "baumgrenze",
+  "schneegrenze"
+ ],
+ "bild_klar": 40,
+ "grenze_ring": {
+  "kern_m": 3000,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "eis_dazu": [
+  {
+   "linie": [
+    [
+     4.90514,
+     -75.32328
+    ],
+    [
+     4.90514,
+     -75.32279
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.90442,
+     -75.32599
+    ],
+    [
+     4.90442,
+     -75.32157
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.90369,
+     -75.3263
+    ],
+    [
+     4.9037,
+     -75.32184
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.90297,
+     -75.32707
+    ],
+    [
+     4.90297,
+     -75.3213
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.90224,
+     -75.32793
+    ],
+    [
+     4.90225,
+     -75.32319
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.90225,
+     -75.32139
+    ],
+    [
+     4.90225,
+     -75.3213
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.90152,
+     -75.32788
+    ],
+    [
+     4.90152,
+     -75.32319
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.9008,
+     -75.32707
+    ],
+    [
+     4.9008,
+     -75.32346
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.90007,
+     -75.32734
+    ],
+    [
+     4.90008,
+     -75.32319
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89935,
+     -75.32788
+    ],
+    [
+     4.89935,
+     -75.32292
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89863,
+     -75.32869
+    ],
+    [
+     4.89863,
+     -75.32211
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.8979,
+     -75.32959
+    ],
+    [
+     4.89791,
+     -75.32238
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89718,
+     -75.32923
+    ],
+    [
+     4.89718,
+     -75.32211
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89718,
+     -75.31949
+    ],
+    [
+     4.89718,
+     -75.31787
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89645,
+     -75.32923
+    ],
+    [
+     4.89646,
+     -75.32129
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89646,
+     -75.31976
+    ],
+    [
+     4.89646,
+     -75.31674
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89573,
+     -75.32896
+    ],
+    [
+     4.89573,
+     -75.32125
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89574,
+     -75.31692
+    ],
+    [
+     4.89574,
+     -75.31453
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89574,
+     -75.30961
+    ],
+    [
+     4.89574,
+     -75.30948
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89501,
+     -75.3295
+    ],
+    [
+     4.89501,
+     -75.32206
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89501,
+     -75.31606
+    ],
+    [
+     4.89501,
+     -75.31263
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89502,
+     -75.31137
+    ],
+    [
+     4.89502,
+     -75.31115
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89502,
+     -75.31011
+    ],
+    [
+     4.89502,
+     -75.30867
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89428,
+     -75.33085
+    ],
+    [
+     4.89429,
+     -75.32251
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89429,
+     -75.31561
+    ],
+    [
+     4.89429,
+     -75.30776
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89356,
+     -75.33085
+    ],
+    [
+     4.89356,
+     -75.32319
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89357,
+     -75.31534
+    ],
+    [
+     4.89357,
+     -75.30682
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89284,
+     -75.33085
+    ],
+    [
+     4.89284,
+     -75.32287
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89284,
+     -75.31529
+    ],
+    [
+     4.89285,
+     -75.30641
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89211,
+     -75.3322
+    ],
+    [
+     4.89212,
+     -75.32319
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89212,
+     -75.31534
+    ],
+    [
+     4.89212,
+     -75.30614
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89139,
+     -75.33166
+    ],
+    [
+     4.89139,
+     -75.32319
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89139,
+     -75.31556
+    ],
+    [
+     4.8914,
+     -75.30623
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89066,
+     -75.33193
+    ],
+    [
+     4.89067,
+     -75.32215
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.89067,
+     -75.31597
+    ],
+    [
+     4.89068,
+     -75.30659
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.88994,
+     -75.33545
+    ],
+    [
+     4.88994,
+     -75.3221
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.88995,
+     -75.31674
+    ],
+    [
+     4.88995,
+     -75.30722
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.88921,
+     -75.33649
+    ],
+    [
+     4.88922,
+     -75.32345
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.88922,
+     -75.32111
+    ],
+    [
+     4.88923,
+     -75.30722
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.88849,
+     -75.33676
+    ],
+    [
+     4.88849,
+     -75.33671
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.88849,
+     -75.33572
+    ],
+    [
+     4.8885,
+     -75.32318
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.8885,
+     -75.32219
+    ],
+    [
+     4.8885,
+     -75.30713
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.88777,
+     -75.33707
+    ],
+    [
+     4.88777,
+     -75.33671
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.88777,
+     -75.33572
+    ],
+    [
+     4.88778,
+     -75.30708
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.88704,
+     -75.33649
+    ],
+    [
+     4.88706,
+     -75.30672
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.88632,
+     -75.33608
+    ],
+    [
+     4.88632,
+     -75.33459
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.88632,
+     -75.33369
+    ],
+    [
+     4.88633,
+     -75.30695
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.8856,
+     -75.33225
+    ],
+    [
+     4.88561,
+     -75.3074
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.88487,
+     -75.33189
+    ],
+    [
+     4.88487,
+     -75.32968
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.88488,
+     -75.32841
+    ],
+    [
+     4.88489,
+     -75.30771
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.88415,
+     -75.33175
+    ],
+    [
+     4.88415,
+     -75.33157
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.88415,
+     -75.32706
+    ],
+    [
+     4.88416,
+     -75.3078
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.88343,
+     -75.32814
+    ],
+    [
+     4.88344,
+     -75.3074
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.8827,
+     -75.32976
+    ],
+    [
+     4.88271,
+     -75.30753
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.88198,
+     -75.32936
+    ],
+    [
+     4.88198,
+     -75.32859
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.88198,
+     -75.32733
+    ],
+    [
+     4.88199,
+     -75.30762
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.88126,
+     -75.32787
+    ],
+    [
+     4.88127,
+     -75.30717
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.88053,
+     -75.32801
+    ],
+    [
+     4.88054,
+     -75.30636
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.87981,
+     -75.32773
+    ],
+    [
+     4.87982,
+     -75.30591
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.87909,
+     -75.32787
+    ],
+    [
+     4.8791,
+     -75.30519
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.87836,
+     -75.32814
+    ],
+    [
+     4.87837,
+     -75.30473
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.87764,
+     -75.32836
+    ],
+    [
+     4.87765,
+     -75.30437
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.87691,
+     -75.32895
+    ],
+    [
+     4.87693,
+     -75.30437
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.87619,
+     -75.3294
+    ],
+    [
+     4.8762,
+     -75.30464
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.87547,
+     -75.32949
+    ],
+    [
+     4.87548,
+     -75.30527
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.87474,
+     -75.32963
+    ],
+    [
+     4.87475,
+     -75.30591
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.87402,
+     -75.32994
+    ],
+    [
+     4.87403,
+     -75.30735
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.87329,
+     -75.33017
+    ],
+    [
+     4.8733,
+     -75.31718
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.8733,
+     -75.31181
+    ],
+    [
+     4.87331,
+     -75.30825
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.87257,
+     -75.33021
+    ],
+    [
+     4.87258,
+     -75.31785
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.87258,
+     -75.31091
+    ],
+    [
+     4.87258,
+     -75.30888
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.87185,
+     -75.32999
+    ],
+    [
+     4.87185,
+     -75.31858
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.87112,
+     -75.32922
+    ],
+    [
+     4.87113,
+     -75.31808
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  },
+  {
+   "linie": [
+    [
+     4.8704,
+     -75.32575
+    ],
+    [
+     4.87041,
+     -75.31835
+    ]
+   ],
+   "breite": 80,
+   "grund": "Die Eiskappe des Ruiz liegt unter grauer Asche, das Satellitenbild erkennt sie nicht. Eingetragen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater, rund 7,6 km², das ist geschätzt."
+  }
+ ],
+ "offen_punkte": [
+  "Gletscher am Ruiz geschätzt. Das Eis liegt unter Asche und ist im Satellitenbild nicht zu erkennen. Genommen ist das Eis des Gletscherarchivs oberhalb von 5040 m ohne den Krater (rund 7,6 km²). Auf dieser Fläche rechnet das Programm keine Spalten.",
+  "Gipfel des Ruiz steht auf dem höchsten Punkt der Höhendaten am westlichen Kraterrand. Die Daten zeigen dort nur 5284 m, das Programm hat die Spitze um 37 m auf die bekannte Höhe von 5321 m angehoben."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}

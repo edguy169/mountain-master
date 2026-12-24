@@ -135,8 +135,8 @@ class Massiv:
             if 'law' in G_:
                 for q_ in range(4):s.gf['law_%d'%(q_+1)]=s.raster(G_['law'][q_],k25)
         if K.get('spalten_hoechstens') is not None and 'spalten' in s.gf:s.gf['spalten']=np.minimum(s.gf['spalten'],K['spalten_hoechstens']).astype(s.gf['spalten'].dtype)      # kleine Resteisflächen ohne Fließmessung (Konfig, mit Grund)
-        for q_ in K.get('eis_dazu',[]):      # eine Eisrinne hat keine Spalten
-            if 'spalten' in s.gf:t_=np.zeros(z.shape,'u1');cv2.polylines(t_,[np.array([[x/res,y/res] for x,y in (s.lokal(la,lo) for la,lo in q_['linie'])],np.int32).reshape(-1,1,2)],False,1,int(q_['breite']/res)+4);s.gf['spalten']=np.where(t_>0,0,s.gf['spalten']).astype(s.gf['spalten'].dtype)
+        for q_ in K.get('eis_dazu',[]):      # eine Eisrinne hat keine Spalten; Gletscher unter Asche mit "spalten": true behält sie
+            if 'spalten' in s.gf and not q_.get('spalten'):t_=np.zeros(z.shape,'u1');cv2.polylines(t_,[np.array([[x/res,y/res] for x,y in (s.lokal(la,lo) for la,lo in q_['linie'])],np.int32).reshape(-1,1,2)],False,1,int(q_['breite']/res)+4);s.gf['spalten']=np.where(t_>0,0,s.gf['spalten']).astype(s.gf['spalten'].dtype)
         s.hat_wasser=False
         if os.path.exists(s.A+'osm.json'):
             o=json.load(open(s.A+'osm.json'));pl=lambda l:np.array([[x/res,y/res] for x,y in (s.lokal(la,lo) for la,lo in l)],np.int32).reshape(-1,1,2)
