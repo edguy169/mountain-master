@@ -1,0 +1,1191 @@
+{
+ "ziel": "NEU|Übrige Berge in Japan|Rishiri",
+ "name": "Rishiri",
+ "hoehe": 1721,
+ "lat": 45.18028,
+ "lon": 141.24139,
+ "gestein": [
+  {
+   "was": "Oberer Berg",
+   "gestein": "Vulkangestein, stark bröckelnd",
+   "fest": "sehr brüchig",
+   "quelle": "https://hokkaido.env.go.jp/content/900145668.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Rishiri Südgipfel",
+   "lat": 45.1788,
+   "lon": 141.242,
+   "z": 1721,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+  },
+  {
+   "art": "gipfel",
+   "name": "Rishiri Nordgipfel",
+   "lat": 45.1803,
+   "lon": 141.2412,
+   "z": 1719,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=105765"
+  },
+  {
+   "art": "huette",
+   "name": "Nothütte Oshidomari",
+   "lat": 45.1905,
+   "lon": 141.2365,
+   "z": 1228,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.env.go.jp/park/rishiri/guide/view_3_1/o_news_20120223.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_RISHIRI_OSHIDOMARI",
+   "name": "Oshidomari Weg (鴛泊コース)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1890,
+   "erstbegeher": [
+    "天野磯次郎"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Oshidomari Zeltplatz Hokuroku",
+     "lat": 45.212,
+     "lon": 141.214,
+     "z": 357,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oshidomari Chokan Berg",
+     "lat": 45.1945,
+     "lon": 141.2335,
+     "z": 1049,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oshidomari Nothuette Oshidomari",
+     "lat": 45.1905,
+     "lon": 141.2365,
+     "z": 1228,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oshidomari neunte Station",
+     "lat": 45.1845,
+     "lon": 141.2395,
+     "z": 1478,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oshidomari Kutsugata Abzweig oben",
+     "lat": 45.1825,
+     "lon": 141.2397,
+     "z": 1568,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 45.1803,
+     "lon": 141.2412,
+     "z": 1719,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wald und Kamm",
+     "von_z": 357,
+     "bis_z": 1049,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    },
+    {
+     "name": "Zur Nothütte",
+     "von_z": 1049,
+     "bis_z": 1228,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    },
+    {
+     "name": "Kamm zur 9. Station",
+     "von_z": 1228,
+     "bis_z": 1478,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    },
+    {
+     "name": "Loser Vulkanschutt",
+     "von_z": 1478,
+     "bis_z": 1568,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    },
+    {
+     "name": "Zum Nordgipfel",
+     "von_z": 1568,
+     "bis_z": 1719,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18",
+    "https://www.env.go.jp/park/rishiri/guide/view_3_1/o_news_20120223.pdf"
+   ],
+   "offen": "Der Überlieferung nach um 1890 durch den Bergasketen 天野磯次郎 angelegt. Endet heute am Nordgipfel, der um 2 m höhere Südgipfel ist gesperrt. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18 (鴛泊コース 天野磯次郎)",
+    "Treffer der Websuche https://www.env.go.jp/park/rishiri/guide/view_3_1/o_news_20120223.pdf (利尻山鴛泊コース 登山モデル)",
+    "Websuche: 利尻山 鴛泊コース 沓形コース 鬼脇 登山道 歴史 開削 長官山 親不知子不知"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_RISHIRI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Oshidomari)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Leicht Zeltplatz Hokuroku",
+     "lat": 45.212,
+     "lon": 141.214,
+     "z": 357,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Chokan Berg",
+     "lat": 45.1945,
+     "lon": 141.2335,
+     "z": 1049,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Nothuette Oshidomari",
+     "lat": 45.1905,
+     "lon": 141.2365,
+     "z": 1228,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht neunte Station",
+     "lat": 45.1845,
+     "lon": 141.2395,
+     "z": 1478,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Kutsugata Abzweig oben",
+     "lat": 45.1825,
+     "lon": 141.2397,
+     "z": 1568,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 45.1803,
+     "lon": 141.2412,
+     "z": 1719,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wald und Kamm",
+     "von_z": 357,
+     "bis_z": 1049,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    },
+    {
+     "name": "Zur Nothütte",
+     "von_z": 1049,
+     "bis_z": 1228,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    },
+    {
+     "name": "Kamm zur 9. Station",
+     "von_z": 1228,
+     "bis_z": 1478,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    },
+    {
+     "name": "Loser Vulkanschutt",
+     "von_z": 1478,
+     "bis_z": 1568,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    },
+    {
+     "name": "Zum Nordgipfel",
+     "von_z": 1568,
+     "bis_z": 1719,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18",
+    "https://www.env.go.jp/park/rishiri/guide/view_3_1/o_news_20120223.pdf"
+   ],
+   "offen": "Gleiche Linie wie der Oshidomari Weg.",
+   "gesucht": [
+    "Seite geöffnet https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18 (鴛泊コース)",
+    "Treffer der Websuche https://www.env.go.jp/park/rishiri/guide/view_3_1/o_news_20120223.pdf (4合目 長官山 避難小屋 山頂)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_RISHIRI_OSHIDOMARI"
+  },
+  {
+   "id": "MM_NEU_RISHIRI_ABSTIEG",
+   "name": "Abstieg nach Oshidomari",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Abstieg Zeltplatz Hokuroku",
+     "lat": 45.212,
+     "lon": 141.214,
+     "z": 357,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Chokan Berg",
+     "lat": 45.1945,
+     "lon": 141.2335,
+     "z": 1049,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Nothuette Oshidomari",
+     "lat": 45.1905,
+     "lon": 141.2365,
+     "z": 1228,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg neunte Station",
+     "lat": 45.1845,
+     "lon": 141.2395,
+     "z": 1478,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Kutsugata Abzweig oben",
+     "lat": 45.1825,
+     "lon": 141.2397,
+     "z": 1568,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 45.1803,
+     "lon": 141.2412,
+     "z": 1719,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wald und Kamm",
+     "von_z": 357,
+     "bis_z": 1049,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.env.go.jp/park/rishiri/guide/view_3_1/o_news_20120223.pdf"
+    },
+    {
+     "name": "Zur Nothütte",
+     "von_z": 1049,
+     "bis_z": 1228,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.env.go.jp/park/rishiri/guide/view_3_1/o_news_20120223.pdf"
+    },
+    {
+     "name": "Kamm zur 9. Station",
+     "von_z": 1228,
+     "bis_z": 1478,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.env.go.jp/park/rishiri/guide/view_3_1/o_news_20120223.pdf"
+    },
+    {
+     "name": "Loser Vulkanschutt",
+     "von_z": 1478,
+     "bis_z": 1568,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.env.go.jp/park/rishiri/guide/view_3_1/o_news_20120223.pdf"
+    },
+    {
+     "name": "Zum Nordgipfel",
+     "von_z": 1568,
+     "bis_z": 1719,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.env.go.jp/park/rishiri/guide/view_3_1/o_news_20120223.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.env.go.jp/park/rishiri/guide/view_3_1/o_news_20120223.pdf"
+   ],
+   "offen": "Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Treffer der Websuche https://www.env.go.jp/park/rishiri/guide/view_3_1/o_news_20120223.pdf (くだり 4時間 40分)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_RISHIRI_OSHIDOMARI"
+  },
+  {
+   "id": "MM_NEU_RISHIRI_KUTSUGATA",
+   "name": "Kutsugata Weg (沓形コース)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I+",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kutsugata Aussichtsplatz Mikaeri",
+     "lat": 45.1855,
+     "lon": 141.195,
+     "z": 521,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kutsugata Nothuette Kutsugata",
+     "lat": 45.1845,
+     "lon": 141.211,
+     "z": 850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kutsugata Berg Sancho",
+     "lat": 45.1818,
+     "lon": 141.232,
+     "z": 1316,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kutsugata Kutsugata Abzweig",
+     "lat": 45.1822,
+     "lon": 141.2397,
+     "z": 1574,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 45.1803,
+     "lon": 141.2412,
+     "z": 1719,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wald bis zur Nothütte",
+     "von_z": 521,
+     "bis_z": 850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    },
+    {
+     "name": "Steiler Kamm zum Sancho",
+     "von_z": 850,
+     "bis_z": 1316,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    },
+    {
+     "name": "Querung im Schutt",
+     "von_z": 1316,
+     "bis_z": 1574,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    },
+    {
+     "name": "Zum Nordgipfel",
+     "von_z": 1574,
+     "bis_z": 1719,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18",
+    "https://www.yamakei-online.com/cl_record/detail.php?id=105765"
+   ],
+   "offen": "Schwerer Weg von Westen. Die Querung unter dem Gipfel ist die heikelste Stelle, oft lange hartes Altschneefeld. Alter nicht gefunden, vor_1963 angenommen. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18 (沓形コース)",
+    "Treffer der Websuche https://www.yamakei-online.com/cl_record/detail.php?id=105765 (沓形から鴛泊へ)",
+    "Websuche: 利尻山 鴛泊コース 沓形コース 鬼脇 登山道 歴史 開削 長官山 親不知子不知"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_RISHIRI_ONIWAKI",
+   "name": "Oniwaki Weg (鬼脇コース)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Oniwaki Ortsrand Oniwaki",
+     "lat": 45.15,
+     "lon": 141.285,
+     "z": 323,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oniwaki Ruecken Oniwaki",
+     "lat": 45.168,
+     "lon": 141.258,
+     "z": 816,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oniwaki Berg Oniwaki",
+     "lat": 45.1735,
+     "lon": 141.25,
+     "z": 1167,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oniwaki Kamm Oniwaki",
+     "lat": 45.1776,
+     "lon": 141.2447,
+     "z": 1513,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 45.1788,
+     "lon": 141.242,
+     "z": 1721,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Rücken",
+     "von_z": 323,
+     "bis_z": 816,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    },
+    {
+     "name": "Kamm",
+     "von_z": 816,
+     "bis_z": 1167,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    },
+    {
+     "name": "Brüchiger Grat",
+     "von_z": 1167,
+     "bis_z": 1513,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    },
+    {
+     "name": "Schlussaufschwung",
+     "von_z": 1513,
+     "bis_z": 1721,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+   ],
+   "offen": "Heute gesperrt, weil der obere Teil eingestürzt ist. Alter nicht gefunden, vor_1963 angenommen. Verlauf nicht beschrieben, Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18 (鬼脇コース)",
+    "Websuche: 利尻山 鴛泊コース 沓形コース 鬼脇 登山道 歴史 開削 長官山 親不知子不知",
+    "Websuche: 利尻山 仙法志稜 南稜 東稜 積雪期登攀記録 鬼脇 ヤムナイ沢"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_RISHIRI_OSTGRAT",
+   "name": "Ostgrat im Winter (東稜)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1951,
+   "erstbegeher": [
+    "川上晃良"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ostgrat Einstieg Ostgrat",
+     "lat": 45.178,
+     "lon": 141.275,
+     "z": 508,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat Grat Ost Mitte",
+     "lat": 45.1795,
+     "lon": 141.26,
+     "z": 978,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat Grat Ost oben",
+     "lat": 45.1795,
+     "lon": 141.25,
+     "z": 1263,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat Kamm unter dem Suedgipfel",
+     "lat": 45.179,
+     "lon": 141.2447,
+     "z": 1513,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 45.1788,
+     "lon": 141.242,
+     "z": 1721,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Grat",
+     "von_z": 508,
+     "bis_z": 978,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    },
+    {
+     "name": "Schmaler Grat",
+     "von_z": 978,
+     "bis_z": 1263,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    },
+    {
+     "name": "Türme",
+     "von_z": 1263,
+     "bis_z": 1513,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    },
+    {
+     "name": "Zum Südgipfel",
+     "von_z": 1513,
+     "bis_z": 1721,
+     "baustein": "Raueis und Eispilz",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+   ],
+   "offen": "Im Februar 1951 allein durch 川上晃良, damit begann das Winterklettern am Berg. Verlauf nicht beschrieben, Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18 (東稜 川上晃良)",
+    "Websuche: 利尻山 東稜 南稜 仙法志稜 積雪期 初登攀 バリエーション",
+    "Websuche: 利尻山 仙法志稜 南稜 東稜 積雪期登攀記録 鬼脇 ヤムナイ沢"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_RISHIRI_SUEDGRAT",
+   "name": "Südgrat (南稜)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Suedgrat Einstieg Suedgrat",
+     "lat": 45.168,
+     "lon": 141.242,
+     "z": 1058,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Suedgrat Zacken Suedgrat",
+     "lat": 45.174,
+     "lon": 141.2425,
+     "z": 1422,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 45.1788,
+     "lon": 141.242,
+     "z": 1721,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sägezahngrat",
+     "von_z": 1058,
+     "bis_z": 1422,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 1422,
+     "bis_z": 1721,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+   ],
+   "offen": "Ab Dezember 1950 durch 川上晃良 versucht, erste Begehung nicht gefunden. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18 (南稜)",
+    "Websuche: 利尻山 仙法志稜 南稜 東稜 積雪期登攀記録 鬼脇 ヤムナイ沢"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_RISHIRI_SENHOSHI",
+   "name": "Senhoshi Grat (仙法志稜)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Senhoshi Einstieg Senhoshi",
+     "lat": 45.168,
+     "lon": 141.226,
+     "z": 947,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senhoshi Grat Senhoshi",
+     "lat": 45.174,
+     "lon": 141.234,
+     "z": 968,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senhoshi Kamm Senhoshi",
+     "lat": 45.1776,
+     "lon": 141.2405,
+     "z": 1565,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 45.1788,
+     "lon": 141.242,
+     "z": 1721,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Grat",
+     "von_z": 947,
+     "bis_z": 968,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    },
+    {
+     "name": "Felstürme",
+     "von_z": 968,
+     "bis_z": 1565,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    },
+    {
+     "name": "Zum Südgipfel",
+     "von_z": 1565,
+     "bis_z": 1721,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+   ],
+   "offen": "Nur als sichtbarer Grat genannt, Jahr und Begeher nicht gefunden. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18 (仙法志稜)",
+    "Websuche: 利尻山 仙法志稜 南稜 東稜 積雪期登攀記録 鬼脇 ヤムナイ沢"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_RISHIRI_WESTWAND",
+   "name": "Westwand (西壁)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "IV",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Westwand Wandfuss West",
+     "lat": 45.1795,
+     "lon": 141.234,
+     "z": 1393,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand Wandmitte West",
+     "lat": 45.1798,
+     "lon": 141.2375,
+     "z": 1466,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 45.1803,
+     "lon": 141.2412,
+     "z": 1719,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 1393,
+     "bis_z": 1466,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 1466,
+     "bis_z": 1719,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18"
+   ],
+   "offen": "Rund 500 m hohe Wand. Keine Begehung in den Quellen gefunden, Linie geschätzt, ob vor 1963 geklettert ist offen.",
+   "gesucht": [
+    "Seite geöffnet https://www.yamakei-online.com/yamanavi/yama.php?yama_id=18 (西壁)",
+    "Websuche: 利尻山 仙法志稜 南稜 東稜 積雪期登攀記録 鬼脇 ヤムナイ沢"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  }
+ ],
+ "bemerkung_fehlend": "Weitere Winterlinien und Rinnen (z. B. ヤムナイ沢) sind nicht einzeln belegt."
+}

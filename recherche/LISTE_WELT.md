@@ -461,7 +461,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 46.1 Übrige Berge in Japan, Rishiri (1 Ziele, 0 Einträge)
 
-- [ ] Rishiri (1721 m), 0, `recherche/massiv_55/NEU_Übrige Berge in Japan_Rishiri.json`
+- [x] Rishiri (1721 m), 0, `recherche/massiv_55/NEU_Übrige Berge in Japan_Rishiri.json`
 
 ## Block M11 Kaukasus (Phase 2: 5 Stücke, 11 Ziele, 50 Einträge)
 
