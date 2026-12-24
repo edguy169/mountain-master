@@ -1,0 +1,144 @@
+using System.Text.Json.Nodes;
+using MountainMaster.Kern.Bewegung;
+using MountainMaster.Kern.Entscheiden;
+using MountainMaster.Kern.Leiten;
+using MountainMaster.Kern.Welt;
+using Linie = MountainMaster.Kern.Linien.Linie;
+
+namespace MountainMaster.Kern;
+
+/// <summary>Was der Rechenkern zum Leiten hält (S4.2): planen, sich einigen, eine Expedition Tag für Tag.</summary>
+public sealed partial class Spielkern
+{
+    private Umplanen? _umplanen; private Erzaehlregeln? _erzaehlregeln; private Basislagerregeln? _basislager; private Expeditionsplaner? _expeditionsplaner; private Datenbestand? _leitenAus;
+    private void LadeLeitregeln()
+    {
+        var d = Daten ?? throw new InvalidOperationException("Der Kern ist noch nicht gestartet"); if (_umplanen is not null && ReferenceEquals(d, _leitenAus)) return; var e = d["expedition"];
+        _umplanen = new Umplanen(d["leiten"], d["versuche"], d["umplanen"], Leiterregeln); _erzaehlregeln = new Erzaehlregeln(d["erzaehlen"]); _basislager = new Basislagerregeln(e);
+        _expeditionsplaner = new Expeditionsplaner(Lagerplaner, new Aufbauplaner(e), new Akklimatisierungsplaner(e, Koerperregeln), new Gipfelwahl(e), Leiterregeln); _leitenAus = d;
+    }
+    public Umplanen Umplanen { get { LadeLeitregeln(); return _umplanen!; } }
+    public Erzaehlregeln Erzaehlregeln { get { LadeLeitregeln(); return _erzaehlregeln!; } }
+    public Basislagerregeln Basislagerregeln { get { LadeLeitregeln(); return _basislager!; } }
+    public Expeditionsplaner Expeditionsplaner { get { LadeLeitregeln(); return _expeditionsplaner!; } }
+    /// <summary>Gemeinsam planen ohne Chef, in der gebauten Welt (P182).</summary>
+    public Gruppenplan Gruppenplan => new(Leiterregeln, Linienplaner, Vorausschau, Eigenschaften);
+
+    // ---- Eine Expedition planen --------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Der Plan des Leiters mit der Karte dazu.</summary>
+    public sealed record Expeditionsvorhaben(Expeditionsplan Plan, Expeditionskarte Karte, Linie Linie);
+
+    /// <summary>
+    /// Der grobe Plan für eine Expedition auf dieser Linie, so wie ihn dieser Leiter macht (P172). null, wenn es auf der Linie keinen Weg mit Schlafplätzen gibt.
+    /// </summary>
+    /// <param name="linie">Vom Basislager bis zum Gipfel.</param>
+    /// <param name="hochtraeger">Nummern derer, die als Hochträger mitgehen.</param>
+    /// <param name="zufall">Von -1 bis 1, wie weit er sich bei den Tagen verschätzt.</param>
+    public Expeditionsvorhaben? PlaneExpedition(int leiter, IReadOnlyList<Mitglied> leute, IReadOnlySet<int> hochtraeger, Linie linie, DateOnly beginn, bool flaschen = false, Reserve? reserve = null, Lagerzahl? zahl = null, int mehrRunden = 0, double zufall = 0, bool nurDieExpedition = false)
+    {
+        var v = Vorausschau; var g = Gelaende!; var chef = leute.First(l => l.Nummer == leiter); var wann = beginn.ToDateTime(new TimeOnly(9, 0)); int tag = Wetter.TagNr(beginn); var weg = linie.Weg(g, Unterwegs.Regeln, false, Welt!.Jahr.Steht); var karte = Karte(weg);
+        // Wo ein Lager sicher ist und was oben unbekannt ist, sagt ihm seine eigene Karte
+        Func<int, bool> sicher = _ => true, grau = _ => false;
+        if (chef.Karte is { } k) { var bild = Linienplaner.Bild.Lies(k, Linien.Plankopf.Von(chef.Wer, Eigenschaften), tag); var schaetzt = linie.Felder.Distinct().ToDictionary(f => f, f => (bild.Gefahr[f], bild.Grau[f])); double ruhig = Linienplaner.Regeln.GefahrRuhigBis; sicher = f => schaetzt.TryGetValue(f, out var x) && !x.Item2 && x.Item1 <= ruhig; grau = f => schaetzt.TryGetValue(f, out var x) && x.Item2; }
+        var profil = karte.Profil(leute.Min(l => l.Wer[Faehigkeit.Ausdauer]), beginn, flaschen, sicher, grau); var gut = v.GuteZeit(wann, g.Z[linie.Ziel]); var (gt, gu) = Vorausschau.Zeit(gut); var hart = weg.Stellen.Where(s => s.Klettern).ToArray();
+        var team = leute.Select(l => new Expeditionsmitglied(l.Jetzt(wann), l.Wer, hochtraeger.Contains(l.Nummer), hart.Length == 0 ? -9 : -hart.Min(s => Unterwegs.Rechnung.Summe(l.Geher, s, gt, gu, false).Summe), l.Ziel, l.Koerper.Obergrenze, Leiter: l.Nummer == leiter)).ToArray();
+        var plan = Expeditionsplaner.Plane(chef.Jetzt(wann), team, profil, beginn.Year, flaschen, zufall: zufall, reserve: reserve, zahl: zahl, mehrRunden: mehrRunden, nurDieExpedition: nurDieExpedition); if (plan is null) return null;
+        karte.Setze(plan.Lager.Select(l => karte.Stellen[l.Platz]).ToArray()); return new(plan, karte, linie);
+    }
+
+    /// <summary>Zwei gewöhnliche Leute mit Ausdauer 5, die an der schwersten Stelle nicht scheitern. Ihre Zeiten sind die der Etappen.</summary>
+    private Expeditionskarte Karte(Weg weg, IReadOnlyList<int>? lager = null)
+    {
+        int schwer = Math.Clamp(weg.Stellen.Max(s => s.Wert), 5, 10); var teile = new[] { Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, Teil.Steigklemmen, Teil.Trittleitern };
+        Mitglied[] Zwei(int ab, bool luft) => Enumerable.Range(ab, 2).Select(i => { var kl = new Kletterer { Nummer = -100 - i, Geburtstag = new DateOnly(Welt!.Jahr.Jahr - 28, 1, 1), Koennen = Enumerable.Range(0, 10).Select(f => (Faehigkeit)f is Faehigkeit.Fels or Faehigkeit.Eis ? (byte)schwer : (byte)5).ToArray() }; var ko = new Koerper(kl, Koerperregeln); if (luft) { ko.Sauerstoff.Lade(); ko.Flasche = true; } return new Mitglied(new Geher(kl, ko, Ausstattung.Neueste(Welt!.Jahr, teile)) { KenntWeg = true }, Wesen.Keines); }).ToArray();
+        return new Expeditionskarte(Vorausschau, weg, Zwei(0, false), Zwei(2, true), lager);
+    }
+
+    // ---- Die laufende Expedition ---------------------------------------------------------------------------------------------------------------------
+
+    private const string ExpeditionImStand = "expedition";
+    /// <summary>Die Expedition, die gerade läuft, null ohne.</summary>
+    public Expedition? Expedition { get; private set; }
+    private Expeditionskarte? _expeditionskarte; private Linie? _expeditionslinie; private Bergtour? _etappe; private Tagesauftrag? _etappenauftrag;
+
+    /// <summary>Sie sind im Basislager und fangen an.</summary>
+    public Expedition BeginneExpedition(Expeditionsvorhaben vorhaben, IReadOnlyList<Mitglied> leute, IReadOnlySet<int> hochtraeger, int leiter, DateOnly beginn, int tage, double gehtage = 1, bool nurDieExpedition = false)
+    {
+        var (plan, karte, linie) = vorhaben; (_expeditionskarte, _expeditionslinie) = (karte, linie); _etappe = null;
+        return Expedition = Verbinde(new Expedition(Expeditionsplaner, Koerperregeln, Gemuetsregeln, Basislagerregeln, karte, plan, leute.Select(l => new Expeditionsteilnehmer(l) { Hochtraeger = hochtraeger.Contains(l.Nummer) }), leiter, beginn, tage, karte.Feld(0), l => FeldVon(karte, l), Wuerfel) { Gipfelhoehe = Gelaende!.Z[linie.Ziel], Gehtage = gehtage, NurDieExpedition = nurDieExpedition });
+    }
+    private static int FeldVon(Expeditionskarte k, Geplant l) => l.Platz == 0 ? k.Feld(0) : k.Hinauf.Stellen[k.Stellen[l.Platz]].FeldVon;
+    public void BeendeExpedition() { Expedition = null; _expeditionskarte = null; _expeditionslinie = null; _etappe = null; _etappenauftrag = null; }
+
+    private Expedition Verbinde(Expedition x) { x.AndereRoute = SucheAndereRoute; x.Genau = NimmEtappe; return x; }
+
+    /// <summary>Eine andere Linie zum selben Gipfel, gesucht auf der Karte des Leiters (P171, P225). Er nimmt nur, was ihm bekannt genug ist, und keine, die fast dieselbe ist.</summary>
+    private Routenplan? SucheAndereRoute(Expedition x)
+    {
+        if (_expeditionslinie is not { } alt || x.Chef.M.Karte is not { } karte) return null; int tag = Wetter.TagNr(x.Heute); var kopf = Linien.Plankopf.Von(x.Chef.M.Wer, Eigenschaften); var leute = x.Da.Select(l => l.M).ToArray(); var ht = x.Da.Where(l => l.Hochtraeger).Select(l => l.Nummer).ToHashSet(); if (leute.Length == 0) return null;
+        foreach (var w in Linienplaner.Vorschlaege(karte, kopf, new[] { alt.Start }, new[] { alt.Ziel }, wieviele: 3, tag: tag))
+        {
+            if (!w.Meinung.TrautSich || w.Meinung.Zutrauen == Linien.Zutrauen.ZuSchwer || w.Linie.Felder.Count(f => alt.Platz(f) >= 0) > (1 - Linienplaner.Regeln.NeuAb) * w.Linie.Anzahl) continue;
+            if (PlaneExpedition(x.Leiter, leute, ht, w.Linie, x.Heute, x.Plan.Flaschen, x.Plan.Reserve) is not { } v) continue; var chef = x.Jetzt(x.Chef); double gefahr = 0; for (int i = 0; i < v.Karte.Lager.Length - 1; i++) { var b = v.Karte.Etappe(i, x.Heute, false); gefahr = Math.Max(gefahr, Entscheidung.Gefahr(chef, new Moeglichkeit(Was.Weiter) { Chance = b.Chance, Summe = b.Schwerste >= 3 ? chef[b.Eis ? Faehigkeit.Eis : Faehigkeit.Fels] - b.Schwerste : null })); }
+            return new Routenplan(v.Plan, v.Karte, l => { (_expeditionskarte, _expeditionslinie) = (v.Karte, v.Linie); return FeldVon(v.Karte, l); }, w.Meinung.Unbekannt > 0 ? 3 : 0, gefahr);
+        }
+        return null;
+    }
+
+    // ---- Wer mit dem Spieler geht, wird Feld für Feld gerechnet (P117, P222) ------------------------------------------------------------------------------------
+
+    /// <summary>
+    /// Muss die Gruppe des Spielers heute am Berg etwas gehen, beginnt ihre Etappe hier als normale Tour. Danach laufen lassen und Fragen beantworten wie sonst, und wenn sie fertig ist, <see cref="RechneTag"/>. null heißt, der Spieler bleibt heute, wo er ist.
+    /// </summary>
+    public Bergtour? BeginneEtappe(IReadOnlyList<Tagesauftrag>? auftraege = null)
+    {
+        var x = Expedition ?? throw new InvalidOperationException("Es läuft keine Expedition"); auftraege ??= x.Vorschlag(); _etappe = null; _etappenauftrag = null;
+        if (x.Da.FirstOrDefault(l => l.M.Spieler) is not { } ich || auftraege.FirstOrDefault(a => a.Wer == ich.Nummer) is not { Wer: > 0 } a || a.Nach == a.Von) return null; bool zurueck = a.Was is Tagwerk.LastenTragen or Tagwerk.WegVorbereiten or Tagwerk.SeilePruefen or Tagwerk.Gipfelgang; int von = Math.Min(a.Von, a.Nach), bis = Math.Max(a.Von, a.Nach);
+        var mit = auftraege.Where(b => b.Was == a.Was && b.Von == a.Von && b.Nach == a.Nach && b.Gruppe == a.Gruppe).Select(b => x.Von(b.Wer)).Where(l => l.Da).ToArray(); var f = _expeditionskarte!.Felder(von, bis, a.Was == Tagwerk.WegVorbereiten ? (x.Lager[bis].Weg + 1) / x.P.Aufbau.Wegtage(x.Berg.Etappe(von, x.Heute, false).Stunden) : 1); if (f.Length < 2) return null; var regeln = Unterwegs.Regeln;
+        var auf = Weg.Ueber(Gelaende!, f, regeln, Welt!.Jahr.Steht, "expedition"); var ab = Weg.Ueber(Gelaende!, f.Reverse().ToArray(), regeln, Welt.Jahr.Steht, "expedition"); double los = a.Was == Tagwerk.Gipfelgang ? Math.Max(0, Leiterregeln.Aufbruch(x.Jetzt(mit[0]), auf.Stellen.Sum(s => s.Minuten) / 60) ?? 3) : 7;
+        var t = NeueTour(new Tourverlauf { Gegend = Welt.Gelaende.Ordner, Beginn = x.Heute, BeginnUhr = los, Ausgangspunkt = f[0], Expedition = true }); var fuehrer = Leiterregeln.Gruppenfuehrer(mit.Select(x.Jetzt).ToArray(), auf.Stellen.Max(s => s.Wert), x.Jetzt(x.Chef)).Nummer;
+        var g = new Berggruppe { Auf = auf, Ab = ab, Art = Gruppenart.Expedition, Auftrag = true, Leiter = x.Jetzt(x.Chef), Beginn = x.Heute.ToDateTime(TimeOnly.MinValue).AddHours(los), Fuehrer = mit.First(l => l.Nummer == fuehrer).M, Gipfeltag = a.Was == Tagwerk.Gipfelgang, NurHin = !zurueck && a.Nach > a.Von, NurHinunter = a.Nach < a.Von };
+        g.Leute.AddRange(mit.Select(l => l.M)); t.Beginne(g);
+        // Wer nur für den Tag am Weg arbeitet oder trägt, dreht rechtzeitig um, auch wenn er nicht ganz hinkommt
+        if (zurueck && g.Umkehrzeit is null) { var (_, dunkel) = Vorausschau.Hell(g.Beginn); var spaet = g.Beginn.Date.AddHours(Leiterregeln.Umkehrzeit(x.Jetzt(x.Chef), (dunkel - g.Beginn.Date).TotalHours, g.PlanZurueck!.Stunden)); g.Umkehrzeit = spaet > g.Beginn.AddHours(1) ? spaet : g.Beginn.AddHours(4); }
+        _etappe = t; _etappenauftrag = a; return t;
+    }
+
+    /// <summary>
+    /// Rechnet den Tag für alle. Ist der Spieler mit einer Gruppe unterwegs, muss seine Etappe vorher zu Ende sein. Kam sie erst an einem späteren Tag an, laufen im Rest der Expedition so viele Tage weiter.
+    /// </summary>
+    public void RechneTag(IReadOnlyList<Tagesauftrag>? auftraege = null)
+    {
+        var x = Expedition ?? throw new InvalidOperationException("Es läuft keine Expedition"); if (_etappe is { Fertig: false }) throw new InvalidOperationException("Die Etappe des Spielers ist noch nicht zu Ende"); var ende = _etappe is { } t ? DateOnly.FromDateTime(t.Gruppen.Max(g => g.Jetzt).AddHours(-4)) : x.Heute;
+        var mit = _etappe?.Gruppen.SelectMany(g => g.Leute).Select(m => m.Nummer).ToHashSet() ?? new(); x.Tag(auftraege); _etappe = null; _etappenauftrag = null; if (Bergtour is { Fertig: true }) BeendeTour(); while (x.Heute <= ende && x.Stand == Expeditionsstand.Laeuft) x.Tag(x.Vorschlag().Select(q => mit.Contains(q.Wer) ? q with { Was = Tagwerk.Ruhen, Nach = q.Von, Gruppe = 0 } : q).ToArray());          // wer mit ihm unterwegs war, kommt erst an
+    }
+    private IReadOnlyList<int>? NimmEtappe(Expedition x, IReadOnlyList<Expeditionsteilnehmer> leute, Tagesauftrag a)
+    {
+        if (_etappe is not { } t || _etappenauftrag is not { } mein || a.Von != mein.Von || a.Nach != mein.Nach || leute.All(l => t.Gruppen.All(g => g.Leute.All(m => m.Nummer != l.Nummer)))) return null;
+        return t.Gruppen.Where(g => g.WarOben || g.NurHinunter && g.Stand == Gruppenstand.AmZiel).SelectMany(g => g.Leute).Where(m => m.Lebt).Select(m => m.Nummer).ToArray();
+    }
+
+    // ---- Spielstand -------------------------------------------------------------------------------------------------------------------------------------
+
+    private void SpeichereExpedition(JsonObject stand)
+    {
+        if (Expedition is not { } x) return; var o = x.Speichern(Entscheiden.Bergtour.Speichern); o["linie"] = _expeditionslinie!.Speichern(); o["stellen"] = new JsonArray(_expeditionskarte!.Lager[1..^1].Select(n => (JsonNode?)n).ToArray());
+        if (_etappenauftrag is { } a) o["etappe"] = new JsonArray(a.Wer, (int)a.Was, a.Von, a.Nach, a.Gruppe, a.Leicht ? 1 : 0); stand[ExpeditionImStand] = o;
+    }
+    /// <summary>Nach der Tour laden, denn die laufende Etappe des Spielers steht dort.</summary>
+    private void LadeExpedition(JsonObject stand, Zufall wuerfel)
+    {
+        BeendeExpedition(); if (stand[ExpeditionImStand] is not JsonObject o) return;
+        try
+        {
+            _expeditionslinie = Linie.Laden(o["linie"]!.AsObject(), Gelaende!); _expeditionskarte = Karte(_expeditionslinie.Weg(Gelaende!, Unterwegs.Regeln, false, Welt!.Jahr.Steht), o["stellen"]!.AsArray().Select(n => n!.GetValue<int>()).ToArray());
+            // Wer gerade auf einer Etappe ist, den gibt es nur einmal: Er kommt aus der Tour
+            var unterwegs = Bergtour?.Gruppen.SelectMany(g => g.Leute).GroupBy(m => m.Nummer).ToDictionary(m => m.Key, m => m.First()) ?? new();
+            Expedition = Verbinde(Leiten.Expedition.Laden(o, Expeditionsplaner, Koerperregeln, Gemuetsregeln, Basislagerregeln, _expeditionskarte, wuerfel, m => unterwegs.TryGetValue(m["nr"]!.GetValue<int>(), out var da) ? da : Entscheiden.Bergtour.LadeMitglied(m, (nr, a) => Geher(nr, a), Eigenschaften, Welt)));
+            if (o["etappe"] is JsonArray e && Bergtour is not null) { var z = e.Select(n => n!.GetValue<int>()).ToArray(); _etappenauftrag = new Tagesauftrag(z[0], (Tagwerk)z[1], z[2], z[3], z[4], z[5] == 1); _etappe = Bergtour; }
+        }
+        catch (Exception e) when (e is NullReferenceException or InvalidOperationException or FormatException or InvalidDataException or ArgumentException or KeyNotFoundException or IndexOutOfRangeException or System.Text.Json.JsonException)
+        { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }
+    }
+}

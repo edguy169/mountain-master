@@ -21,6 +21,9 @@ public sealed class Gipfelangriff
     public bool Geschafft { get; internal set; }
 }
 
+/// <summary>Ein anderer Plan samt Linie: der Berg dazu, was es kostet und auf welchem Feld welches Lager steht.</summary>
+public sealed record Routenplan(Expeditionsplan Plan, IExpeditionsberg Berg, Func<Geplant, int> Feld, double MehrTage, double Gefahr);
+
 /// <summary>
 /// Eine Expedition Tag für Tag (P67, P78, P98, P119, P175 bis P181, Vorlage expedition_probe.py). Alle Entscheidungen kommen aus <see cref="Leiterregeln"/> und <see cref="Krisenregeln"/>, die Einteilung aus <see cref="Expeditionsplaner"/>.
 /// Gerechnet wird in Etappen von Lager zu Lager mit einem Wurf je Etappe (P117), die Körper laufen mit ihren normalen Regeln mit. Wer mit dem Spieler unterwegs ist, wird Feld für Feld gerechnet, dafür gibt es <see cref="Genau"/>.
@@ -30,7 +33,7 @@ public sealed partial class Expedition
 {
     public Expeditionsplaner P { get; }
     public Leiterregeln L => P.Regeln; public Krisenregeln Krise => P.Regeln.Krise; public Entscheidung E => P.Regeln.E;
-    public Koerperregeln K { get; } public Gemuetsregeln G { get; } public Basislagerregeln Basislager { get; } public IExpeditionsberg Berg { get; }
+    public Koerperregeln K { get; } public Gemuetsregeln G { get; } public Basislagerregeln Basislager { get; } public IExpeditionsberg Berg { get; private set; }
     private readonly Zufall _w;
 
     public Expeditionsplan Plan { get; private set; }
@@ -62,13 +65,38 @@ public sealed partial class Expedition
     public Expedition(Expeditionsplaner planer, Koerperregeln koerper, Gemuetsregeln gemuet, Basislagerregeln basis, IExpeditionsberg berg, Expeditionsplan plan, IEnumerable<Expeditionsteilnehmer> leute, int leiter, DateOnly beginn, int tage, int basisfeld, Func<Geplant, int> feld, Zufall wurf)
     {
         P = planer; K = koerper; G = gemuet; Basislager = basis; Berg = berg; Leiter = leiter; Beginn = Heute = beginn; Frist = tage; _w = wurf; Leute.AddRange(leute); Reserve = planer.Lager.ReserveAnteil(plan.Reserve);
-        // ANNAHME: Wo der Weg hoch oben vorbereitet wird, liegen dafür zusätzliche Flaschen, je Mann und Tag eine zum Arbeiten und eine halbe für die Nacht
-        if (plan.Flaschen) { var be = plan.Bedarf.ToArray(); for (int i = 1; i < be.Length; i++) if (plan.Hoehen[i] > basis.FlascheAb) { double fl = Math.Ceiling(planer.Aufbau.Wegtage(berg.Etappe(i, beginn, false).Stunden) * planer.Aufbau.Vorne * 1.5); be[i - 1] = be[i - 1] with { Flaschen = be[i - 1].Flaschen + fl, Kg = be[i - 1].Kg + fl * (be[^1].Flaschen > 0 ? (be[^1].Kg - be[^1].MaterialKg - be[^1].Rationen * planer.Lager.Regeln.RationKg) / be[^1].Flaschen : 6) }; } plan = plan with { Bedarf = be }; }
-        Plan = plan;
+        Plan = plan = MitWegflaschen(plan);
         foreach (var l in Leute) if (plan.Von(l.Nummer) is { } e) (l.Rolle, l.Trupp) = (e.Rolle, e.Gruppe);
         // Unten liegt, was hinauf soll, und dazu Essen für alle bis zum Ende
         Lager.Add(new Expeditionslager { Feld = basisfeld, Hoehe = plan.Basis, Steht = true, Weg = 1, MaterialKg = plan.Bedarf.Sum(b => b.MaterialKg) * 1.5, Flaschen = Math.Ceiling(plan.Bedarf.Sum(b => b.Flaschen) * 1.5), Rationen = Leute.Count * tage * (1 + Reserve) });
         for (int i = 0; i < plan.Lager.Count; i++) Lager.Add(new Expeditionslager { Feld = feld(plan.Lager[i]), Hoehe = plan.Hoehen[i] });
+    }
+    /// <summary>ANNAHME: Wo der Weg hoch oben vorbereitet wird, liegen dafür zusätzliche Flaschen, je Mann und Tag eine zum Arbeiten und eine halbe für die Nacht.</summary>
+    private Expeditionsplan MitWegflaschen(Expeditionsplan plan)
+    {
+        if (!plan.Flaschen) return plan; var be = plan.Bedarf.ToArray(); double eine = be.Length == 0 || be[^1].Flaschen <= 0 ? 6 : (be[^1].Kg - be[^1].MaterialKg - be[^1].Rationen * P.Lager.Regeln.RationKg) / be[^1].Flaschen;
+        for (int i = 1; i < be.Length; i++) if (plan.Hoehen[i] > Basislager.FlascheAb) { double fl = Math.Ceiling(P.Aufbau.Wegtage(Berg.Etappe(i, Heute, false).Stunden) * P.Aufbau.Vorne * 1.5); be[i - 1] = be[i - 1] with { Flaschen = be[i - 1].Flaschen + fl, Kg = be[i - 1].Kg + fl * eine }; }
+        return plan with { Bedarf = be };
+    }
+
+    // ---- Umstellen (P171, P178, P225) ------------------------------------------------------------------------------------------------------------
+
+    /// <summary>
+    /// Sucht eine andere Route, für die die Tage noch reichen (P171). Gefragt wird, wenn ein Lager weg ist oder die Linie dem Leiter zu gefährlich bleibt. Ohne Karte gibt es keine.
+    /// </summary>
+    public Func<Expedition, Routenplan?>? AndereRoute { get; set; }
+
+    /// <summary>
+    /// Ab heute gilt ein anderer Plan, etwa eine andere Linie oder andere Lager. Was auf der neuen Linie schon steht, bleibt stehen. Wer in einem Lager sitzt, das nicht mehr gebraucht wird, geht ins nächste darunter, das bleibt, oder ganz hinunter.
+    /// </summary>
+    public void Umstellen(Routenplan neu)
+    {
+        Berg = neu.Berg; var plan = MitWegflaschen(neu.Plan); var alt = Lager.ToArray(); Lager.Clear(); Lager.Add(alt[0]);
+        for (int i = 0; i < plan.Lager.Count; i++) { int f = neu.Feld(plan.Lager[i]); Lager.Add(alt.Skip(1).FirstOrDefault(l => l.Feld == f) ?? new Expeditionslager { Feld = f, Hoehe = plan.Hoehen[i] }); }
+        // Wo unterwegs ein neuer Abschnitt dazwischenliegt, ist der Weg zu den Lagern darüber noch nicht vorbereitet
+        bool fehlt = false; foreach (var l in Lager.Skip(1)) { if (fehlt && l.Steht) { l.Steht = false; l.Weg = 0; } fehlt |= !l.Steht; }
+        foreach (var x in Leute) { int wo = 0; for (int i = Math.Min(x.Wo, alt.Length - 1); i > 0 && wo == 0; i--) wo = Math.Max(0, Lager.FindIndex(l => ReferenceEquals(l, alt[i]) && l.Steht)); x.Wo = wo; x.RundeZiel = -1; x.RundeNaechte = 0; }
+        Plan = plan; Angriff = null; LagerFrage = null; _zerstoert.Clear(); _ungefaehrlich = 0; foreach (var l in Leute) if (plan.Von(l.Nummer) is { } e) (l.Rolle, l.Trupp) = (e.Rolle, e.Gruppe); Melde("berg.plan_geaendert", 9, 0, new[] { Leiter });
     }
     private Expedition(Expeditionsplaner planer, Koerperregeln koerper, Gemuetsregeln gemuet, Basislagerregeln basis, IExpeditionsberg berg, Expeditionsplan plan, DateOnly beginn, int frist, double reserve, Zufall wurf) { P = planer; K = koerper; G = gemuet; Basislager = basis; Berg = berg; Plan = plan; Beginn = beginn; Frist = frist; Reserve = reserve; _w = wurf; }
 

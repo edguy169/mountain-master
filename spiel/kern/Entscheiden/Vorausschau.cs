@@ -9,7 +9,11 @@ namespace MountainMaster.Kern.Entscheiden;
 /// <param name="Draussen">Davon was von außen kommt, das Höchste aller Leute.</param>
 /// <param name="Energie">Was es jeden kostet.</param>
 /// <param name="Summe">Können minus Schwere, null wo er es nicht selbst klettern muss.</param>
-public sealed record Stellenblick(Vorgehen Wie, bool Abseilen, double Stunden, double Fehlversuche, double[] Schlimm, double Sturz, double Draussen, double[] Energie, double?[] Summe);
+public sealed record Stellenblick(Vorgehen Wie, bool Abseilen, double Stunden, double Fehlversuche, double[] Schlimm, double Sturz, double Draussen, double[] Energie, double?[] Summe)
+{
+    /// <summary>Was dem droht, für den es dort am gefährlichsten ist, nach Ursache.</summary>
+    public Bedrohung Droht { get; init; }
+}
 
 /// <summary>Alles bis zum nächsten Platz auf der Linie.</summary>
 /// <param name="Bis">Nummer der Stelle dahinter.</param>
@@ -172,11 +176,13 @@ public sealed class Vorausschau
             void Pruefe(Vorgehen v)
             {
                 var a = U.FrageNurKlettern(leute, st, v, tag, uhr, lauf); if (a.Hindernis != Hindernis.Keins) return;
-                double r = 0; foreach (var x in a.JeKletterer) r = Math.Max(r, x.Sturz);
+                double r = 0; foreach (var x in a.JeKletterer) r = Math.Max(r, 1 - (1 - x.Sturz) * (1 - x.Fixseil));
                 bool gut = r < _spuertAb, bisher = wie is not null && sturz < _spuertAb;
                 if (wie is null || gut && (!bisher || a.Stunden < zeit) || !gut && !bisher && r < sturz) (wie, b, zeit, sturz) = (v, a, a.Stunden, r);
             }
             if (st.Abseilen && abwaerts && leute.All(l => l.Koerper.KannAbseilen) && Ausstattung.Beste(leute, Teil.Seil) is not null) { }
+            // Hängt hier ein Fixseil, gehen sie daran (P69, P99)
+            else if (U.Fixseile.Liegt(st) && leute.All(l => l.Ausstattung.Hat(Teil.Steigklemmen) || abwaerts)) Pruefe(new Vorgehen { AmFixseil = true, Abwaerts = abwaerts });
             else if (mitHaken) Pruefe(new Vorgehen { MitHaken = true, Nachziehen = nachziehen, NeueLinie = neuland, Gangart = Gangart.Normal });
             else
             {
@@ -201,14 +207,14 @@ public sealed class Vorausschau
         for (int i = 0; i < n; i++) { var x = b!.JeKletterer[i]; schlimm[i] = x.Schlimm; sturz = Math.Max(sturz, x.Sturz); draussen = Math.Max(draussen, (x with { Sturz = 0 }).Schlimm); }
         var stuecke = U.Vorschau(leute, st, wie, tag, uhr, b!.Stunden, seilen); var energie = new double[n]; for (int i = 0; i < n; i++) energie[i] = K.Kosten(leute[i].Koerper, stuecke[i]) + b.Fehlversuche / n * 3;
         var summe = new double?[n];
-        if (st.Klettern && !seilen)
+        if (st.Klettern && !seilen && !wie.AmFixseil)
         {
             int vorn = 0; var p = new double[n]; bool eigene = Ausstattung.Beste(leute, Teil.Felssicherung) is not null;
             for (int i = 0; i < n; i++) { p[i] = (wie.MitHaken ? U.Rechnung.MitHaken(leute[i], st, tag, uhr, eigene) : U.Rechnung.Summe(leute[i], st, tag, uhr, abwaerts)).Summe - (lauf?.Verfehlt == true ? 1 : 0); if (p[i] > p[vorn]) vorn = i; }
             // Die anderen gehen am Seil von oben und haben einen Punkt mehr, mit Steigklemmen müssen sie gar nicht klettern
             for (int i = 0; i < n; i++) summe[i] = i == vorn || wie.Seil != Seilart.Gesichert && !wie.MitHaken ? p[i] : leute[i].Ausstattung.Hat(Teil.Steigklemmen) && !abwaerts ? null : p[i] + 1;
         }
-        return new Stellenblick(wie, seilen, b.Stunden, b.Fehlversuche, schlimm, sturz, draussen, energie, summe);
+        return new Stellenblick(wie, seilen, b.Stunden, b.Fehlversuche, schlimm, sturz, draussen, energie, summe) { Droht = b.JeKletterer.MaxBy(x => x.Schlimm) };
     }
 
     /// <summary>Was ihnen droht, wenn sie so lange hierbleiben.</summary>

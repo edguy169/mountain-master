@@ -47,7 +47,7 @@ public sealed partial class Bergtour
     /// <summary>Eine Gruppe geht los. Vorher wird die ganze Strecke einmal durchgerechnet, danach nur noch nachgesehen.</summary>
     public void Beginne(Berggruppe g)
     {
-        g.Nr = Gruppen.Count; g.Weg = g.Auf; g.Jetzt = g.Beginn; g.TagFertig = DateOnly.FromDateTime(g.Beginn).AddDays(g.Beginn.Hour < 6 ? -2 : -1); Gruppen.Add(g);
+        g.Nr = Gruppen.Count; g.Weg = g.Auf; g.Jetzt = g.Beginn; if (g.NurHinunter) { g.Weg = g.Ab; g.Abwaerts = true; } g.TagFertig = DateOnly.FromDateTime(g.Beginn).AddDays(g.Beginn.Hour < 6 ? -2 : -1); Gruppen.Add(g);
         double hoch = 0; foreach (var s in g.Auf.Stellen) hoch = Math.Max(hoch, _g.Z[s.FeldBis]);
         var gut = V.GuteZeit(g.Beginn, hoch); Plane(g, gut); g.LetztesWetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); g.LetzterKoerper = Koerperstand(g); SetzeUmkehrzeit(g);
         foreach (var l in g.Leute) if (Verlauf.Teilnehmer.All(t => t.Kletterer != l.Nummer)) Verlauf.Teilnehmer.Add(new Tourteilnehmer(l.Nummer, ReferenceEquals(l, g.Fuehrer) && g.Auftrag ? Tourrolle.Leiter : Tourrolle.Teilnehmer));
@@ -153,6 +153,7 @@ public sealed partial class Bergtour
     private void Angekommen(Berggruppe g, List<Mitglied> leute)
     {
         int feld = g.Weg.Stellen[^1].FeldBis; var (tag, uhr) = Vorausschau.Zeit(g.Jetzt);
+        if (g.NurHin && !g.Abwaerts || g.NurHinunter) { g.Stand = Gruppenstand.AmZiel; if (!g.Abwaerts) g.ObenUm = g.Jetzt; Melde(g, "berg.lager_erreicht", null, new object[] { OrtAn(feld), Uhr(g) }); foreach (var l in leute) Gemuet.InSicherheit(l.Koerper, l.Gemuet, g.Jetzt); return; }
         if (g.Abwaerts)
         {
             g.Stand = Gruppenstand.Unten; Melde(g, "berg.zurueck", null, new object[] { OrtAn(feld) });

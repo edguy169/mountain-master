@@ -1,0 +1,86 @@
+using MountainMaster.Kern.Bewegung;
+using MountainMaster.Kern.Entscheiden;
+using MountainMaster.Kern.Linien;
+using MountainMaster.Kern.Welt;
+using Linie = MountainMaster.Kern.Linien.Linie;
+
+namespace MountainMaster.Kern.Leiten;
+
+/// <summary>Was jemandem an einem Plan nicht passt (P182).</summary>
+public enum Einwand : byte { ZuSchwer, ZuGefaehrlich, ZuUnbekannt }
+
+/// <summary>Ein Weg, über den die Gruppe redet.</summary>
+/// <param name="Von">Stelle in der Gruppe, wer ihn eingebracht hat.</param>
+/// <param name="WieDieIdee">So viel davon ist dasselbe wie die Idee, 0 bis 1.</param>
+public sealed record Gruppenvorschlag(Linie Linie, int Von, double WieDieIdee);
+
+/// <summary>Was beim gemeinsamen Planen herauskommt.</summary>
+/// <param name="Planer">Stelle in der Gruppe.</param>
+/// <param name="Sicht">Je Person, je Vorschlag: wie er ihn sieht.</param>
+/// <param name="Gewaehlt">Nummer des Vorschlags.</param>
+/// <param name="Kommt">Wer mitkommt, Nummern der Kletterer.</param>
+/// <param name="Einwaende">Wem an der Idee was nicht passt.</param>
+/// <param name="Aufgaben">Wer sich um Route, Wetter und Packen kümmert, Stellen in der Gruppe. Zu zweit null.</param>
+/// <param name="Anfuehrer">Stelle in der Gruppe, -1 ohne.</param>
+public sealed record Gruppenergebnis(int Planer, IReadOnlyList<Gruppenvorschlag> Vorschlaege, IReadOnlyList<IReadOnlyList<Moeglichkeit>> Sicht, IReadOnlyList<double> Grenzen, int Gewaehlt, IReadOnlyList<int> Kommt, IReadOnlyList<int> SagtAb, IReadOnlyList<(int Wer, Einwand Was)> Einwaende,
+    (int Route, int Wetter, int Packen)? Aufgaben, int Anfuehrer);
+
+/// <summary>
+/// Eine Gruppe ohne Chef plant zusammen (P179, P182, Vorlage gruppe_probe.py und leiten.py). Jeder bringt ein, was er auf seiner eigenen Karte findet, und erklärt es den anderen. Danach schätzt jeder jeden Weg selbst, und sie einigen sich auf das, was am nächsten an der Idee bleibt.
+/// Mit dem echten Berg rechnet dabei niemand.
+/// </summary>
+public sealed class Gruppenplan
+{
+    private readonly Leiterregeln _l; private readonly Linienplaner _p; private readonly Vorausschau _v; private readonly Eigenschaften _alle;
+    public Gruppenplan(Leiterregeln l, Linienplaner planer, Vorausschau v, Eigenschaften alle) { _l = l; _p = planer; _v = v; _alle = alle; }
+
+    /// <param name="ideeVon">Stelle in der Gruppe, wer die Tour vorgeschlagen hat.</param>
+    /// <param name="idee">Die Linie, um die es geht. Ohne Angabe sucht der, der plant, selbst eine.</param>
+    /// <param name="spieler">Der Spieler hat schon gewählt: seine Nummer und der Vorschlag.</param>
+    public Gruppenergebnis Plane(IReadOnlyList<Mitglied> gruppe, int ideeVon, Linie? idee, IReadOnlyList<int> starts, IReadOnlyList<int> ziele, DateTime wann, bool hatLust = true, bool haken = true, (int Wer, int Nr)? spieler = null)
+    {
+        int tag = Wetter.TagNr(DateOnly.FromDateTime(wann)); var wer = gruppe.Select(m => m.Wer).ToArray(); var pers = gruppe.Select(m => m.Jetzt(wann)).ToArray(); int planer = Lagerplaner.WerPlant(wer, ideeVon, hatLust, pers[ideeVon].Wesen.Hat(Wesen.Verantwortungslos));
+        var v = Vorschlaege(gruppe, planer, ideeVon, idee, starts, ziele, tag, haken); Erklaere(gruppe, v);
+        var sicht = gruppe.Select((_, i) => (IReadOnlyList<Moeglichkeit>)v.Select(x => Sieht(gruppe, i, x.Linie, wann, haken)).ToArray()).ToArray(); var grenzen = pers.Select((p, i) => _l.E.Grenze(p, new Zielumstand(gruppe[i].Ziel, Familie: gruppe[i].Familie, NachScheitern: gruppe[i].NachScheitern))).ToArray();
+        var gibt = spieler is { } s ? (pers.First(p => p.Nummer == s.Wer), s.Nr) : ((Person, int)?)null; var (plan, kommt, ab, _) = _l.PlanEinigen(pers, sicht, pers[planer], grenzen, gibt);
+        var ein = new List<(int, Einwand)>(); for (int i = 0; i < gruppe.Count; i++) { var m = sicht[i][0]; if (_l.E.Gefahr(pers[i], m) > grenzen[i]) ein.Add((wer[i].Nummer, m.Summe is < -2 ? Einwand.ZuSchwer : m.WegWeit ? Einwand.ZuUnbekannt : Einwand.ZuGefaehrlich)); }
+        return new(planer, v, sicht, grenzen, plan, kommt.Select(p => p.Nummer).ToArray(), ab.Select(p => p.Nummer).ToArray(), ein, Lagerplaner.Aufgaben(wer), Lagerplaner.Anfuehrer(wer, (a, b) => pers[a].Vertrauen(pers[b])));
+    }
+
+    /// <summary>Die Idee zuerst, dahinter, was die anderen auf ihrer Karte finden, das Ähnlichste vorn. Was zu mehr als 70 % gleich ist, zählt nur einmal.</summary>
+    private List<Gruppenvorschlag> Vorschlaege(IReadOnlyList<Mitglied> gruppe, int planer, int ideeVon, Linie? idee, IReadOnlyList<int> starts, IReadOnlyList<int> ziele, int tag, bool haken)
+    {
+        var gefunden = new List<(Linie L, int Von)>(); if (idee is not null) gefunden.Add((idee, ideeVon));
+        foreach (int i in Enumerable.Range(0, gruppe.Count).OrderBy(i => i == planer ? 0 : 1))
+            if (gruppe[i].Karte is { } karte) foreach (var x in _p.Vorschlaege(karte, Kopf(gruppe[i], haken), starts, ziele, wieviele: 1, tag: tag)) if (gefunden.All(g => Gleich(x.Linie, g.L) <= 1 - _p.Regeln.NeuAb)) gefunden.Add((x.Linie, i));
+        if (gefunden.Count == 0) throw new InvalidOperationException("Keiner in der Gruppe weiß einen Weg"); var erste = gefunden[0].L;
+        return gefunden.Select((g, i) => new Gruppenvorschlag(g.L, g.Von, i == 0 ? 1 : Gleich(g.L, erste))).OrderByDescending(x => x.WieDieIdee).ToList();
+    }
+    private static double Gleich(Linie a, Linie b) { int n = 0; foreach (int f in a.Felder) if (b.Platz(f) >= 0) n++; return (double)n / a.Anzahl; }
+    private Plankopf Kopf(Mitglied m, bool haken) => Plankopf.Von(m.Wer, _alle, haken && m.Geher.Ausstattung.Hat(Teil.Trittleitern));
+
+    /// <summary>Wer einen Weg einbringt, erklärt ihn den anderen. Für sie ist er danach eine Stufe unsicherer als für ihn (P168).</summary>
+    private static void Erklaere(IReadOnlyList<Mitglied> gruppe, IReadOnlyList<Gruppenvorschlag> v)
+    {
+        foreach (var x in v) if (gruppe[x.Von].Karte is { } seine)
+            for (int i = 0; i < gruppe.Count; i++) if (i != x.Von && gruppe[i].Karte is { } k) foreach (int f in x.Linie.Felder)
+            { byte w = seine.Roh(f); int s = Math.Max(Wissen.Schwer(w) - 1, 0), g = Math.Max(Wissen.Gefahr(w) - 1, 0); if (s + g > 0) k.Lerne(f, Wissen.Packe(s, g, s > 0 && Wissen.Griffe(w), g > 0 ? Wissen.Uebersehen(w) : Gefahrenart.Keine)); }
+    }
+
+    /// <summary>Wie einer diesen Weg sieht: das gefährlichste Stück bei gutem Wetter und ausgeruht (P170), mit seiner eigenen Karte und dem Besten der anderen am Seil.</summary>
+    private Moeglichkeit Sieht(IReadOnlyList<Mitglied> gruppe, int i, Linie linie, DateTime wann, bool haken)
+    {
+        var m = gruppe[i]; var weg = linie.Weg(_v.U.Rechnung.G, _v.U.Regeln, false, _v.U.Welt.Jahr.Steht); var seil = new List<Mitglied> { m };
+        if (gruppe.Where((_, j) => j != i).MaxBy(x => x.Wer[Faehigkeit.Fels] + x.Wer[Faehigkeit.Eis]) is { } p) seil.Add(new Mitglied(p.Geher, p.Wesen) { Karte = m.Karte, Blick = m.Blick });
+        double hoch = weg.Stellen.Max(s => _v.U.Rechnung.G.Z[s.FeldBis]), stunden = 0, chance = 0; double? summe = null; double schlimmste = -1; var t = _v.GuteZeit(wann, hoch).Date.AddHours(6); var ich = m.Jetzt(t);
+        for (int k = 0; k < weg.Stellen.Count;)
+        {
+            Stueckblick? a = _v.Stueck(seil, weg, k, Technik.Ueblich, t, false, false), h = haken ? _v.Stueck(seil, weg, k, Technik.Haken, t, false, false) : null; double Gef(Stueckblick? q) => q is null ? double.PositiveInfinity : _l.E.Gefahr(ich, new Moeglichkeit(Was.Weiter) { Chance = q.Schlimm[0], Summe = q.Summe[0] });
+            double ga = Gef(a), gh = Gef(h); var b = gh < ga ? h : a; if (b is null) { stunden += weg.Stellen[k].Minuten / 60; schlimmste = double.PositiveInfinity; chance = .5; summe = -9; k++; continue; }          // darüber kommen sie nach seiner Meinung nicht
+            if (Math.Min(ga, gh) > schlimmste) { schlimmste = Math.Min(ga, gh); chance = b.Schlimm[0]; summe = b.Summe[0]; } stunden += b.Stunden; k = Math.Max(k + 1, b.Bis);
+        }
+        // Wie schwer es ist, weiß er nur von seiner Karte, und da irrt sich jeder anders
+        if (m.Karte is { } eigene) { var bild = _p.Bild.Lies(eigene, Kopf(m, haken), Wetter.TagNr(DateOnly.FromDateTime(wann))); double drueber = double.NegativeInfinity; foreach (int f in linie.Felder) if (!bild.Grau[f] && _v.U.Rechnung.G.Art[f] == Gelaende.Klettern) drueber = Math.Max(drueber, bild.Drueber(f)); summe = double.IsInfinity(drueber) ? null : -drueber; }
+        return new Moeglichkeit(Was.Weiter) { Stunden = stunden, Chance = chance, Summe = summe, WegWeit = m.Karte is { } ka && linie.AnteilUnbekannt(ka) > _v.U.Welt.Regeln.GrauHoechstens(m.Blick) };
+    }
+}

@@ -92,14 +92,16 @@ public sealed partial class Expedition
     {
         int z = _zerstoert.Max(); _zerstoert.Clear(); var chef = Jetzt(Chef); var b = Berg.Etappe(z - 1, Heute, false); double gef = E.Gefahr(chef, Sicht(b, chef, 2)); int fit = Uebrig.Leute; var wege = new List<Ausweg> { new(Auswegart.Reparieren, RestTage(), gef, 2) };
         if (Letztes > 1 && z < Letztes && b.Stunden + Berg.Etappe(z, Heute, false).Stunden <= 9 * 1.1) wege.Add(new(Auswegart.WenigerLager, RestTage(z), Math.Min(100, gef + 8), 4)); wege.Add(new(Auswegart.NurEinGipfelteam, RestTage() * .8, Math.Min(100, gef + 4), 2));
+        _andere = AndereRoute?.Invoke(this); if (_andere is { } r) wege.Add(new(Auswegart.AndereRoute, r.Plan.Aufbau.Mitte + r.MehrTage + 3, r.Gefahr, 2, AndereRoute: true));
         if (Chef.M.Spieler) { LagerFrage = (z, wege); return; }
         Waehle(z, Krise.Waehle(chef, Uebrig, wege, Chef.M.Ziel, _w.Uniform(-1, 1)).Wahl);
     }
+    private Routenplan? _andere;
     /// <summary>Ein Lager ist weg, und der Spieler leitet: Das sind die Auswege. Er entscheidet mit <see cref="Waehle"/>, null heißt Schluss.</summary>
     public (int Lager, IReadOnlyList<Ausweg> Wege)? LagerFrage { get; private set; }
     public void Waehle(int z, Ausweg? weg)
     {
-        LagerFrage = null; if (weg is null || weg.Art == Auswegart.Schluss) { Schluss(Expeditionsstand.KriseOhneAusweg); return; } Melde("berg.plan_geaendert", 9, 0, new[] { Leiter });
+        LagerFrage = null; if (weg is null || weg.Art == Auswegart.Schluss) { Schluss(Expeditionsstand.KriseOhneAusweg); return; } if (weg.Art == Auswegart.AndereRoute && (_andere ?? AndereRoute?.Invoke(this)) is { } r) { Umstellen(r); return; } Melde("berg.plan_geaendert", 9, 0, new[] { Leiter });
         if (weg.Art == Auswegart.WenigerLager) { Lager.RemoveAt(z); foreach (var x in Da) { if (x.Wo >= z) x.Wo--; if (x.RundeZiel >= z) x.RundeZiel--; } T(z); Angriff = null; }
         else if (weg.Art == Auswegart.NurEinGipfelteam) Plan = Plan with { Bedarf = Plan.Bedarf.Select((q, i) => i == Plan.Bedarf.Length - 1 ? q with { MaterialKg = q.MaterialKg * .7, Rationen = q.Rationen * .6, Flaschen = q.Flaschen * .6, Kg = q.Kg * .62 } : q).ToArray(), Gipfelgruppen = 1 };
         void T(int n) { var l = Plan.Lager.ToList(); l.RemoveAt(n - 1); var be = Plan.Bedarf.ToList(); be.RemoveAt(n - 1); var h = Plan.Hoehen.ToList(); h.RemoveAt(n - 1); Plan = Plan with { Lager = l, Bedarf = be.ToArray(), Hoehen = h.ToArray(), Gross = Math.Min(Plan.Gross >= n ? Plan.Gross - 1 : Plan.Gross, Math.Max(0, l.Count - 1)) }; }
@@ -109,7 +111,7 @@ public sealed partial class Expedition
     private void ZuGefaehrlich()
     {
         int e = Math.Min(NaechstesLager, Lager.Count) - 1; if (Chef.M.Spieler || e >= Letztes || Berg.Wetter(Heute) != Phase.Gut) return; var chef = Jetzt(Chef); chef.Energie = 80;
-        if (E.Gefahr(chef, Sicht(Berg.Etappe(e, Heute, false), chef, 2)) <= E.Grenze(chef, new Zielumstand(Chef.M.Ziel))) { _ungefaehrlich = 0; return; } _pauseBis = Math.Max(_pauseBis, TagNr + 1); if (++_ungefaehrlich >= 14) Schluss(Expeditionsstand.ZuGefaehrlich);
+        if (E.Gefahr(chef, Sicht(Berg.Etappe(e, Heute, false), chef, 2)) <= E.Grenze(chef, new Zielumstand(Chef.M.Ziel))) { _ungefaehrlich = 0; return; } _pauseBis = Math.Max(_pauseBis, TagNr + 1); if (++_ungefaehrlich < 14) return; if (AndereRoute?.Invoke(this) is { } r && r.Gefahr <= E.Grenze(chef, new Zielumstand(Chef.M.Ziel)) && (r.Plan.Aufbau.Mitte + r.MehrTage) * (1 + L.Reserve(chef)) <= TageUebrig) Umstellen(r); else Schluss(Expeditionsstand.ZuGefaehrlich);
     }
 
     // ---- Zum Gipfel (P177, P236, P237) -------------------------------------------------------------------------------------------------------------------------------

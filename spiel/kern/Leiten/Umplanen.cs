@@ -18,6 +18,9 @@ public enum Zielabsage : byte { WillHeim, KeineGenehmigung, ZuWenigTage, ZuWenig
 /// <summary>Warum es keinen weiteren Versuch gibt (P225).</summary>
 public enum Versuchsende : byte { Keines, ZeitUm, WillNicht, KoerperNicht, StelleZuSchwer }
 
+/// <summary>Unten im Basislager: Reicht das, was man über die Strecke zum nächsten Lagerplatz weiß (P171, P225)?</summary>
+public enum Untenbleiben : byte { HochgehenUndBauen, Fernglas, Zuschauen, AndereLinie }
+
 /// <summary>Was er mit einem besseren Angebot macht, obwohl schon etwas geplant ist (P227).</summary>
 public enum Angebotsantwort : byte { BeidesGeht, BleibtNichtGroesser, BleibtZuTeuer, BleibtBeimWort, Wechselt }
 
@@ -25,7 +28,7 @@ public enum Angebotsantwort : byte { BeidesGeht, BleibtNichtGroesser, BleibtZuTe
 public sealed class Umplanen
 {
     private readonly Leiterregeln _l;
-    private readonly double _heimUnter, _spassAb, _vTraining, _vSonst, _vEnergie, _vVerletzt, _vRuhe, _vSchwer, _ruhePlus, _erkunden, _wortHalb;
+    private readonly double _heimUnter, _spassAb, _vTraining, _vSonst, _vEnergie, _vVerletzt, _vRuhe, _vSchwer, _ruhePlus, _erkunden, _wortHalb, _zuschauen;
     private readonly double[] _rueckschlag, _anteil, _verlust; private readonly int _groesser; private readonly Wesen _wortTreu, _wortEgal;
 
     public Umplanen(JsonElement leiten, JsonElement versuche, JsonElement umplanen, Leiterregeln l)
@@ -33,7 +36,7 @@ public sealed class Umplanen
         _l = l; static double Z(JsonElement x, string n) => x.GetProperty(n).GetDouble(); static double O(JsonElement x, string n) => x.TryGetProperty(n, out var y) ? y.GetDouble() : 0;
         static double[] Ziel(JsonElement x) => new[] { O(x, "training"), O(x, "normal"), O(x, "gross"), O(x, "traum") }; static Wesen W(JsonElement x) => x.EnumerateArray().Aggregate(Wesen.Keines, (w, y) => w | Wesenszuege.NachName(y.GetString()!));
         var a = leiten.GetProperty("was_jetzt"); _heimUnter = Z(a, "verfassung_unter_will_heim"); _spassAb = Z(a, "nur_so_zum_spass_ab_verfassung");
-        a = versuche.GetProperty("verfassung_ab"); _vTraining = Z(a, "training"); _vSonst = Z(a, "sonst"); _vEnergie = Z(versuche, "energie_obergrenze_ab"); _vVerletzt = Z(versuche, "verletzt_hoechstens"); _vRuhe = Z(versuche, "ruhetage"); _vSchwer = Z(versuche, "zu_schwer_ab"); _rueckschlag = Ziel(versuche.GetProperty("rueckschlag")); _ruhePlus = Z(versuche, "ruhetag_plus");
+        a = versuche.GetProperty("verfassung_ab"); _vTraining = Z(a, "training"); _vSonst = Z(a, "sonst"); _vEnergie = Z(versuche, "energie_obergrenze_ab"); _vVerletzt = Z(versuche, "verletzt_hoechstens"); _vRuhe = Z(versuche, "ruhetage"); _vSchwer = Z(versuche, "zu_schwer_ab"); _zuschauen = Z(versuche, "zuschauen_hoechstens_tage"); _rueckschlag = Ziel(versuche.GetProperty("rueckschlag")); _ruhePlus = Z(versuche, "ruhetag_plus");
         _anteil = Ziel(versuche.GetProperty("ohne_plan_b").GetProperty("anteil_erspartes")); _anteil[0] = _anteil[1]; _erkunden = Z(versuche.GetProperty("erkunden"), "hoechstens_anteil_expedition");
         a = umplanen.GetProperty("angebot"); _groesser = (int)Z(a, "stufen_groesser"); _verlust = Ziel(a.GetProperty("verlust_hoechstens")); _wortTreu = W(a.GetProperty("wort_brechen_nur_fuer_traum")); _wortEgal = W(a.GetProperty("wort_egal")); _wortHalb = Z(a, "wort_halb_ab_monaten");
     }
@@ -70,6 +73,12 @@ public sealed class Umplanen
         tage < _vRuhe + tageVersuch + tageHeim ? Versuchsende.ZeitUm : p.Verfassung < (ziel == Zielgewicht.Training ? _vTraining : _vSonst) ? Versuchsende.WillNicht
         : obergrenze < _vEnergie || p.Verletzt > _vVerletzt ? Versuchsende.KoerperNicht : zuSchwer >= _vSchwer && !umwegOderHaken ? Versuchsende.StelleZuSchwer : Versuchsende.Keines;
     public double Ruhetage => _vRuhe;
+    /// <summary>Bleibt man noch unten, oder geht man hoch und baut das nächste Lager? Es zählt nur die Strecke bis dorthin, alles darüber sieht man von oben besser.</summary>
+    /// <param name="grau">Unbekannter Anteil dieser Strecke, 0 bis 1.</param>
+    /// <param name="hoechstens">So viel nimmt er hin, 5, 15 oder 30 % (P168).</param>
+    /// <param name="gefahrPasst">Liegt sie unter seiner Grenze (P170)?</param>
+    public Untenbleiben Unten(double grau, double hoechstens, bool gefahrPasst, double tageZugeschaut) =>
+        grau <= hoechstens && gefahrPasst ? Untenbleiben.HochgehenUndBauen : tageZugeschaut >= _zuschauen ? Untenbleiben.AndereLinie : grau <= hoechstens ? Untenbleiben.Zuschauen : Untenbleiben.Fernglas;
     /// <summary>So viel Verfassung bringt ein Ruhetag im Basislager.</summary>
     public double RuhetagPlus => _ruhePlus;
     /// <summary>So viel Verfassung kostet ein Versuch, der nicht geklappt hat, vor Charakter und Nerven.</summary>

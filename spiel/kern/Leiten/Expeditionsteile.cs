@@ -100,4 +100,6 @@ public interface IExpeditionsberg
     Umgebung Luft(double hoehe, DateOnly tag, double stunde);
     /// <summary>Lager, die in dieser Nacht zerstört wurden, ab 1.</summary>
     IEnumerable<int> Zerstoert(DateOnly tag, IReadOnlyList<Expeditionslager> lager, Zufall w);
+    /// <summary>Der Weg zu diesem Lager ist fertig, an den steilen Stellen hängen jetzt Seile, oder sie sind gerade ausgebessert worden.</summary>
+    void Vorbereitet(int lager, DateOnly tag) { }
 }

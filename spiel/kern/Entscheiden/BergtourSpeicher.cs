@@ -18,7 +18,7 @@ public sealed partial class Bergtour
         ["verlauf"] = Verlauf.Speichern(), ["spielweise"] = (int)Spielweise, ["rivale"] = Rivale, ["zuschauer"] = Zuschauer, ["erst_anders"] = ErstEinenAnderenWeg, ["gruppen"] = new JsonArray(Gruppen.Select(g => (JsonNode?)Speichern(g, ReferenceEquals(Frage?.Gruppe, g) ? Frage!.Lage : null)).ToArray()),
     };
 
-    private static JsonObject Speichern(Mitglied l)
+    internal static JsonObject Speichern(Mitglied l)
     {
         var o = new JsonObject { ["nr"] = l.Nummer, ["ziel"] = (int)l.Ziel, ["essen"] = l.Rationen, ["last"] = l.Geher.LastKg, ["ausruestung"] = new JsonArray(l.Geher.Ausstattung.Alle.Select(x => (JsonNode?)new JsonArray(x.Teil, x.Geraet.Modell.Id, (int)x.Geraet.Zustand, x.Geraet.Gekauft, x.Geraet.BenutztAm)).ToArray()) };
         if (l.Geher.Ausstattung.Verloren.Count > 0) o["verloren"] = Feld(l.Geher.Ausstattung.Verloren.OrderBy(x => x, StringComparer.Ordinal));
@@ -28,7 +28,8 @@ public sealed partial class Bergtour
         return o;
     }
 
-    private Mitglied LadeMitglied(JsonObject o, Func<int, Ausstattung, Geher> geher, Eigenschaften alle)
+    private Mitglied LadeMitglied(JsonObject o, Func<int, Ausstattung, Geher> geher, Eigenschaften alle) => LadeMitglied(o, geher, alle, _welt);
+    internal static Mitglied LadeMitglied(JsonObject o, Func<int, Ausstattung, Geher> geher, Eigenschaften alle, Welt.WeltAmBerg _welt)
     {
         int nr = o["nr"]!.GetValue<int>(); var a = new Ausstattung(); foreach (var x in o["ausruestung"]!.AsArray()) a[x![0]!.GetValue<string>()] = new Geraet(_welt.Ausruestung.Modell(x[1]!.GetValue<string>()), (Geraetezustand)x[2]!.GetValue<int>()) { Gekauft = x[3]?.GetValue<int>(), BenutztAm = x[4]!.GetValue<int>() }; if (o["verloren"] is JsonArray ve) foreach (var x in ve) a.MerkeVerloren(x!.GetValue<string>());
         var g = geher(nr, a); g.LastKg = o["last"]!.GetValue<double>(); g.KenntWeg = o["kennt_weg"] is not null; g.Eingeuebt = o["eingeuebt"]?.GetValue<double>() ?? 0; if (o["geuebt"] is JsonObject ue) foreach (var (route, x) in ue) g.Geuebt[route] = new Einuebung(x![0]!.GetValue<double>(), x[1]!.GetValue<bool>(), x[2]!.GetValue<bool>()); g.Zuletzt = o["seil"] is { } s ? (Seilart)s.GetValue<int>() : null;
@@ -54,7 +55,7 @@ public sealed partial class Bergtour
         var o = new JsonObject
         {
             ["leute"] = new JsonArray(g.Leute.Select(l => (JsonNode?)Speichern(l)).ToArray()), ["art"] = (int)g.Art, ["auf"] = Speichern(g.Auf), ["ab"] = Speichern(g.Ab), ["weg"] = Array.FindIndex(wege, w => ReferenceEquals(w, g.Weg)), ["stelle"] = g.Stelle, ["jetzt"] = g.Jetzt, ["beginn"] = g.Beginn, ["technik"] = (int)g.Technik, ["stand"] = (int)g.Stand,
-            ["merker"] = Feld(new[] { g.Abwaerts, g.Umgekehrt, g.Zelt, g.Frei, g.Neuland, g.Nachziehen, g.Auftrag, g.NeuEntscheiden || offen is not null, g.UmkehrGefragt, g.Kletterten, g.KartenNeu, g.Verirrt, g.VerirrtGemerkt, g.HalbeRationen, g.Gipfeltag }), ["zahlen"] = Feld(new[] { (int)(offen ?? g.Anlass), (int)g.LetztesWetter, g.LetzterKoerper, g.GefragtAn, g.TagFertig.DayNumber, g.Warten, g.Zusammengebrochen, g.OhneFortschritt - (offen is null ? 0 : 1), g.NachtFuer }), ["haken"] = g.Haken,
+            ["merker"] = Feld(new[] { g.Abwaerts, g.Umgekehrt, g.Zelt, g.Frei, g.Neuland, g.Nachziehen, g.Auftrag, g.NeuEntscheiden || offen is not null, g.UmkehrGefragt, g.Kletterten, g.KartenNeu, g.Verirrt, g.VerirrtGemerkt, g.HalbeRationen, g.Gipfeltag, g.NurHin, g.NurHinunter }), ["zahlen"] = Feld(new[] { (int)(offen ?? g.Anlass), (int)g.LetztesWetter, g.LetzterKoerper, g.GefragtAn, g.TagFertig.DayNumber, g.Warten, g.Zusammengebrochen, g.OhneFortschritt - (offen is null ? 0 : 1), g.NachtFuer }), ["haken"] = g.Haken,
             ["dunkel_gefragt"] = g.DunkelGefragt, ["gut"] = g.Gut, ["nacht"] = Feld(g.NachtBringt), ["plan"] = new JsonArray(Speichern(g.PlanAuf!), Speichern(g.PlanAb!), Speichern(g.PlanZurueck!)),
             ["schlafplatz"] = new JsonArray(wege.Select(w => (JsonNode?)string.Concat(Enumerable.Range(0, w.Stellen.Count).Select(i => g.Schlafplatz.TryGetValue((w, i), out bool ja) ? ja ? '1' : '0' : '-'))).ToArray()),
             ["seile"] = new JsonArray(g.Seile.Select(s => (JsonNode?)new JsonObject { ["wer"] = Feld(s.Leute.Select(l => l.Nummer)), ["drueber"] = s.Drueber, ["fehl"] = s.Fehlversuche, ["oben"] = Feld(s.Leute.Where(l => s.Lauf.IstOben(l.Geher)).Select(l => l.Nummer)), ["verfehlt"] = s.Lauf.Verfehlt, ["versuche"] = s.Lauf.Versuche, ["fortschritt"] = s.Lauf.Fortschritt, ["ueber_boden"] = s.Lauf.UeberBoden }).ToArray()),
@@ -71,7 +72,7 @@ public sealed partial class Bergtour
         foreach (var x in o["gruppen"]!.AsArray())
         {
             var m = x!["merker"]!.AsArray().Select(y => y!.GetValue<bool>()).ToArray(); var z = Nummern(x["zahlen"]);
-            var g = new Berggruppe { Auf = t.LadeWeg(x["auf"]!, false), Ab = t.LadeWeg(x["ab"]!, true), Art = (Gruppenart)x["art"]!.GetValue<int>(), Beginn = x["beginn"]!.GetValue<DateTime>(), Zelt = m[2], Frei = m[3], Neuland = m[4], Nachziehen = m[5], Auftrag = m[6], Gipfeltag = m[14] };
+            var g = new Berggruppe { Auf = t.LadeWeg(x["auf"]!, false), Ab = t.LadeWeg(x["ab"]!, true), Art = (Gruppenart)x["art"]!.GetValue<int>(), Beginn = x["beginn"]!.GetValue<DateTime>(), Zelt = m[2], Frei = m[3], Neuland = m[4], Nachziehen = m[5], Auftrag = m[6], Gipfeltag = m[14], NurHin = m.Length > 15 && m[15], NurHinunter = m.Length > 16 && m[16] };
             g.Nr = t.Gruppen.Count; g.Leute.AddRange(x["leute"]!.AsArray().Select(y => t.LadeMitglied(y!.AsObject(), geher, alle))); Mitglied Wer(int nr) => g.Leute.First(l => l.Nummer == nr);
             var wege = new[] { g.Auf, g.Ab, g.Auf.Zurueck() }; g.Weg = wege[x["weg"]!.GetValue<int>()]; g.Stelle = x["stelle"]!.GetValue<int>(); g.Jetzt = x["jetzt"]!.GetValue<DateTime>(); g.Technik = (Technik)x["technik"]!.GetValue<int>(); g.Stand = (Gruppenstand)x["stand"]!.GetValue<int>();
             (g.Abwaerts, g.Umgekehrt, g.NeuEntscheiden, g.UmkehrGefragt, g.Kletterten, g.KartenNeu) = (m[0], m[1], m[7], m[8], m[9], m[10]); (g.Verirrt, g.VerirrtGemerkt, g.HalbeRationen) = (m[11], m[12], m[13]); g.Anlass = (Lagenart)z[0]; g.LetztesWetter = (Bergwetter)z[1]; (g.LetzterKoerper, g.GefragtAn, g.TagFertig, g.Warten, g.Zusammengebrochen, g.OhneFortschritt, g.NachtFuer) = (z[2], z[3], DateOnly.FromDayNumber(z[4]), z[5], z[6], z[7], z[8]);

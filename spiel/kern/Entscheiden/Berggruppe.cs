@@ -14,6 +14,8 @@ public enum Gruppenstand : byte
     AlleTot,
     /// <summary>In diesem Gelände geht es für sie weder vor noch zurück.</summary>
     SitztFest,
+    /// <summary>Am Ende der Etappe, dort schlafen sie heute (P98).</summary>
+    AmZiel,
 }
 
 /// <summary>Leute an einem Seil und wie weit sie an der Stelle sind, an der die Gruppe gerade ist.</summary>
@@ -55,6 +57,10 @@ public sealed class Berggruppe
 
     public DateTime Jetzt { get; internal set; }
     public DateTime Beginn { get; init; }
+    /// <summary>Eine Etappe von Lager zu Lager: Oben ist Schluss, sie gehen nicht gleich wieder hinunter.</summary>
+    public bool NurHin { get; init; }
+    /// <summary>Eine Etappe hinunter: Sie beginnt oben, und <see cref="Ab"/> ist der ganze Weg.</summary>
+    public bool NurHinunter { get; init; }
     /// <summary>Haben sie ein Zelt dabei?</summary>
     public bool Zelt { get; init; }
     /// <summary>Wollen sie die Route frei klettern (P126)? Dann sind Haken zum Hochziehen nur eine Notlösung.</summary>

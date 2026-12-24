@@ -1,0 +1,102 @@
+using MountainMaster.Kern.Bewegung;
+using MountainMaster.Kern.Entscheiden;
+using MountainMaster.Kern.Welt;
+
+namespace MountainMaster.Kern.Leiten;
+
+/// <summary>
+/// Der echte Berg, so weit eine Expedition ihn für ihre Etappen braucht: Zeiten, Gefahren und Wetter auf einer Linie vom Basislager bis zum Gipfel (P117, P175).
+/// Gerechnet wird mit <see cref="Vorausschau"/>, also mit denselben Regeln wie Feld für Feld. Je Etappe wird höchstens einmal am Tag gerechnet.
+/// </summary>
+public sealed class Expeditionskarte : IExpeditionsberg
+{
+    private readonly Vorausschau _v; private readonly IReadOnlyList<Mitglied> _wer, _mitLuft; private readonly Gelaende _g; private readonly WeltAmBerg _welt; private readonly Wetterquelle _quelle; private readonly string _zone;
+    private readonly Dictionary<(int, bool), Etappenblick> _heute = new(); private DateOnly _tag; private double[]? _auf;
+    public Weg Hinauf { get; } public Weg Hinunter { get; }
+    /// <summary>Je Lager die Nummer der Stelle, die dort beginnt. Vorne das Basislager mit 0, hinten der Gipfel.</summary>
+    public int[] Lager { get; private set; }
+
+    /// <param name="wer">Zwei gewöhnliche Kletterer mit Ausdauer 5, für die die Route nicht zu schwer ist. Wie schnell jemand wirklich ist, rechnet die Expedition dazu.</param>
+    /// <param name="mitLuft">Dieselben mit Flasche.</param>
+    public Expeditionskarte(Vorausschau v, Weg hinauf, IReadOnlyList<Mitglied> wer, IReadOnlyList<Mitglied> mitLuft, IReadOnlyList<int>? lager = null, Wetterquelle quelle = Wetterquelle.NurHimmel)
+    {
+        _v = v; Hinauf = hinauf; Hinunter = hinauf.Zurueck(); _wer = wer; _mitLuft = mitLuft; _g = v.U.Rechnung.G; _welt = v.U.Welt; _zone = _welt.Zone; _quelle = quelle; Lager = Array.Empty<int>(); Setze(lager ?? Array.Empty<int>());
+    }
+    /// <summary>Welche Stellen Lager sind, vom untersten zum obersten.</summary>
+    public void Setze(IReadOnlyList<int> lager) { Lager = lager.Prepend(0).Append(Hinauf.Stellen.Count).ToArray(); _heute.Clear(); }
+    public int Feld(int lager) => Lager[lager] == 0 ? Hinauf.Stellen[0].FeldVon : Hinauf.Stellen[Lager[lager] - 1].FeldBis;
+    /// <summary>Die Felder einer Etappe hinauf, samt Anfang und Ende.</summary>
+    /// <param name="teil">Wer am Weg arbeitet, geht nur bis dorthin, wo er heute fertig wird, 0 bis 1.</param>
+    public int[] Felder(int von, int bis, double teil = 1)
+    {
+        double ganz = 0, bisher = 0; for (int i = Lager[von]; i < Lager[bis]; i++) ganz += Hinauf.Stellen[i].Minuten; var f = new List<int>();
+        for (int i = Lager[von]; i < Lager[bis] && (f.Count < 2 || bisher < teil * ganz - 1e-9); i++) { bisher += Hinauf.Stellen[i].Minuten; foreach (var x in Hinauf.Stellen[i].Glieder) if (f.Count == 0 || f[^1] != x.Feld) f.Add(x.Feld); }
+        return f.ToArray();
+    }
+
+    public Phase Wetter(DateOnly tag) => _welt.Vorhersage.Tagesphase(_zone, tag);
+    public IReadOnlyList<Phase> Vorhersage(DateOnly heute, int tage, double risiko) => _welt.Vorhersage.Fuer(_zone, heute, tage, _quelle, risiko);
+    public Umgebung Luft(double hoehe, DateOnly tag, double stunde) => Umgebung.Aus(_welt.Wetter, _zone, hoehe, tag, stunde);
+
+    public Etappenblick Etappe(int von, DateOnly tag, bool flasche)
+    {
+        if (tag != _tag) { _heute.Clear(); _tag = tag; } von = Math.Min(von, Lager.Length - 2); if (_heute.TryGetValue((von, flasche), out var b)) return b; bool gipfel = von == Lager.Length - 2;
+        double auf = 0, ab = 0, steil = 0, heil = 1, tot = 0, summe = 0, wert = 0; var ursache = new double[6]; int schwerste = 0; var wer = flasche ? _mitLuft : _wer; var wann = tag.ToDateTime(new TimeOnly(9, 0));
+        for (int i = Lager[von]; i < Lager[von + 1]; i++)
+        {
+            var st = Hinauf.Stellen[i]; double std = Zeit(wer, st, wann, false, !gipfel, out var h), zur = Zeit(_wer, Hinunter.Stellen[Hinunter.Stellen.Count - 1 - i], wann, true, !gipfel, out var r); auf += std; ab += zur; if (st.Klettern) steil += std; if (st.Wert > wert) (wert, schwerste) = (st.Wert, i);
+            // ANNAHME: Zwischen den Lagern liegen an den Kletterstellen Fixseile (P98), dort zählt der eigene Sturz nicht. Über dem letzten Lager zählt er ganz
+            foreach (var x in new[] { h, r }) if (x is { } d)
+            {
+                double sturz = gipfel || !st.Klettern ? d.Sturz : 0; var teile = new[] { sturz, d.Stein, d.Serac, d.Lawine, d.Spalte, d.Blitz }; double hier = 1; for (int k = 0; k < 6; k++) { ursache[k] += teile[k]; hier *= 1 - teile[k]; } hier = 1 - hier; heil *= 1 - hier; summe += hier; tot += d.Schlimm <= 0 ? 0 : hier * Math.Min(1, d.Tot / d.Schlimm);
+            }
+        }
+        int u = 0; for (int k = 1; k < 6; k++) if (ursache[k] > ursache[u]) u = k; int f = Hinauf.Stellen.Count == 0 ? 0 : Hinauf.Stellen[schwerste].FeldVon;
+        return _heute[(von, flasche)] = new(Math.Max(.1, auf), Math.Max(.05, ab), 1 - heil, summe <= 0 ? .5 : Math.Clamp(tot / summe, 0, 1), wert, _g.Fels[f] == 0, (Unfallursache)u, auf <= 0 ? 0 : steil / auf);
+    }
+    /// <param name="seil">Hängen an den Kletterstellen Fixseile? Dann zählt die Zeit am Seil.</param>
+    private double Zeit(IReadOnlyList<Mitglied> wer, Stelle st, DateTime wann, bool ab, bool seil, out Bedrohung? droht)
+    {
+        var b = _v.Stelle(wer, st, Technik.Ueblich, wann, ab) ?? (ab ? null : _v.Stelle(wer, st, Technik.Haken, wann, false)); droht = b?.Droht; if (!seil || !st.Klettern) return b?.Stunden ?? st.Minuten / 60;
+        var (d, h) = Vorausschau.Zeit(wann); return _v.U.Rechnung.FixseilStunden(wer[0].Geher, st, d, h, ab, 0);
+    }
+    /// <summary>Jetzt hängen Seile an den Kletterstellen bis zu diesem Lager, auch für alle, die Feld für Feld gehen.</summary>
+    public void Vorbereitet(int lager, DateOnly tag) { for (int i = Lager[lager - 1]; i < Lager[lager]; i++) { var st = Hinauf.Stellen[i]; if (st.Klettern && !(_v.U.Fixseile.Liegt(st) && _v.U.Fixseile.An(st, tag).All(s => s.Zustand == Geraetezustand.Gut))) _v.U.Fixseile.Lege(st, tag); } _v.Vergiss(); }
+
+    /// <summary>Ein Lager geht verloren, wenn eine Lawine oder ein Serac darüber kommt, oder wenn im Sturm die Zelte brechen. ANNAHME: Dafür müsste jedes Zelt in einer Nacht zweimal schlechter werden (P123).</summary>
+    public IEnumerable<int> Zerstoert(DateOnly tag, IReadOnlyList<Expeditionslager> lager, Zufall w)
+    {
+        var weg = new List<int>();
+        for (int i = 1; i < lager.Count; i++) if (lager[i].Steht)
+        {
+            int f = lager[i].Feld; double c = _v.U.Gefahren.LawinenJeTag(f, tag, 20) + _g.Serac[f]; var wind = _welt.Wetter.Um(_zone, _g.Z[f], tag, 22).Wind;
+            if (wind >= Windstufe.Sturm) { double z = _v.L.ZeltSchlechter(_g.Grat[f] != 0 ? Windschutz.Ausgesetzt : Windschutz.Normal, wind, tag.Year, false, true, 5); c = 1 - (1 - Math.Min(1, c)) * (1 - z * z); }
+            if (c > 0 && w.Random() < c) weg.Add(i);
+        }
+        return weg;
+    }
+
+    // ---- Zum Planen ----------------------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>
+    /// Der Berg für den Planer: alle Stellen, an denen ein Zelt stehen könnte, mit den Zeiten dazwischen. Ob ein Platz sicher ist, schätzt der Leiter.
+    /// </summary>
+    /// <param name="ausdauer">Vom Langsamsten im Team.</param>
+    /// <param name="sicher">Hält der Leiter dieses Feld für sicher genug zum Schlafen?</param>
+    public Bergprofil Profil(double ausdauer, DateOnly tag, bool flaschen, Func<int, bool> sicher, Func<int, bool> unbekannt)
+    {
+        int n = Hinauf.Stellen.Count; _auf = new double[n + 1]; var luft = new double[n + 1]; var frei = new double[n + 1]; var wann = _v.GuteZeit(tag.ToDateTime(new TimeOnly(9, 0)), _g.Z[Hinauf.Stellen[^1].FeldBis]);
+        for (int i = n - 1; i >= 0; i--) { _auf[i] = _auf[i + 1] + Zeit(_wer, Hinauf.Stellen[i], wann, false, true, out _); double h = Zeit(_wer, Hinauf.Stellen[i], wann, false, false, out _); luft[i] = luft[i + 1] + (flaschen ? Zeit(_mitLuft, Hinauf.Stellen[i], wann, false, false, out _) : h); frei[i] = frei[i + 1] + Zeit(_wer, Hinunter.Stellen[n - 1 - i], wann, true, false, out _); }
+        double langsam = 400 / (150 + 50 * Math.Max(1, ausdauer)); var stelle = new List<int> { 0 }; var pl = new List<Platzangebot>(); bool steil = false; var (d, uhr) = Vorausschau.Zeit(wann); pl.Add(new(Hinauf.Stellen[0].FeldVon, _g.Z[Hinauf.Stellen[0].FeldVon], 3, true));
+        for (int i = 1; i < n; i++)
+        {
+            int f = Hinauf.Stellen[i].FeldVon; steil |= Hinauf.Stellen[i - 1].Klettern; bool stufe = _v.L.Moeglich(_v.U.Rechnung, f, 0).Any(b => b.Was == Unterkunft.Zelt); if (_g.Lager[f] < 2 && !stufe) continue;
+            pl.Add(new(f, _g.Z[f], _g.Lager[f], sicher(f), stufe, steil)); stelle.Add(i);
+        }
+        Stellen = stelle.ToArray(); int von = stelle[^1]; bool grau = false; double schwer = 0; bool grat = false; for (int i = von; i < n; i++) { var s = Hinauf.Stellen[i]; schwer = Math.Max(schwer, s.Wert); grau |= unbekannt(s.FeldBis); grat |= _g.Grat[s.FeldBis] != 0; }
+        int hart = 0; for (int i = 1; i < n; i++) if (Hinauf.Stellen[i].Wert > Hinauf.Stellen[hart].Wert) hart = i;
+        return new Bergprofil(pl, (a, b) => (_auf[stelle[a]] - _auf[stelle[b]]) * langsam * 1.17, (a, b) => _auf[stelle[a]] - _auf[stelle[b]], a => (luft[stelle[a]] + frei[stelle[a]]) * langsam, schwer >= 3 || grau ? Gipfelgelaende.SteilOderUnbekannt : grat ? Gipfelgelaende.GratUndFirn : Gipfelgelaende.LeichterSchnee, _g.Fels[Hinauf.Stellen[hart].FeldVon] == 0);
+    }
+    /// <summary>Zu jedem Platz aus <see cref="Profil"/> die Stelle auf der Linie.</summary>
+    public int[] Stellen { get; private set; } = Array.Empty<int>();
+}
