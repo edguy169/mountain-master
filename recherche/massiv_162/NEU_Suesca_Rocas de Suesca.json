@@ -49,7 +49,7 @@
   }
  ],
  "bemerkung_orte": "Keine Hütten oder Lager in der Wand. Zugang über eine befahrene Bahnstrecke.",
- "bemerkung_fehlend": "Ziel noch nicht fertig. Noch zu suchen: LP, La Clavícula, Mañana Gris, El Gran Diedro, Puños, HI TEC, Nueva Era.",
+ "bemerkung_fehlend": "Suesca hat mehrere hundert Routen, erfasst sind 10 bekannte. Nicht erfasst sind zum Beispiel El Gran Techo, Cara a Cara, La Nariz, Sueños de un Seductor und Escaladictos.",
  "neue_ziele": [],
  "routen": [
   {
@@ -390,6 +390,686 @@
     "Suesca ruta CAEC escalada largos historia quién abrió"
    ],
    "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SUESCA_LA_CLAVICULA",
+   "name": "La Clavícula",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.6",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß am linken der zwei Risse",
+     "lat": 5.09639,
+     "lon": -73.78772,
+     "z": 2575,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand in der Ecke links",
+     "lat": 5.09628,
+     "lon": -73.78779,
+     "z": 2605,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 5.09616,
+     "lon": -73.78778,
+     "z": 2648,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Linker Riss zum Absatz und weit nach links zur Ecke",
+     "von_z": 2575,
+     "bis_z": 2605,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112876318/la-clavicula"
+    },
+    {
+     "name": "Gerade hinauf, wo passend am Riss",
+     "von_z": 2605,
+     "bis_z": 2628,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112876318/la-clavicula"
+    },
+    {
+     "name": "Große Griffe rechts oder links zum Gipfel",
+     "von_z": 2628,
+     "bis_z": 2648,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/112876318/la-clavicula"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/112876318/la-clavicula",
+    "https://www2.sgc.gov.co/Noticias/Paginas/Memorias-de-las-primeras-escaladas-de-roca-en-Colombia.aspx",
+    "https://www.mountainproject.com/area/106559913/suesca"
+   ],
+   "offen": "Erstbegeher und Jahr der Erstbegehung unbekannt. Gaviria und Alberto Castro waren 1974 in der Route, ob sie oben ankamen, ist offen. Länge laut Quelle 91 m in 3 Seillängen, Lage und Höhen geschätzt.",
+   "gesucht": [
+    "Suesca \"La Clavícula\" ruta escalada primera ascensión año"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SUESCA_LP",
+   "name": "LP",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [
+    "Antoine Fabre",
+    "Sergio Gaviria"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.7+ (Gebietsliste 5.8)",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Linksverschneidung am Gleis unterhalb eines Stauwehrs",
+     "lat": 5.09612,
+     "lon": -73.7912,
+     "z": 2566,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz unter dem zweiten Dach",
+     "lat": 5.0959,
+     "lon": -73.79118,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 5.0955,
+     "lon": -73.79116,
+     "z": 2690,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung und Riss an Blöcken vorbei zum Absatz",
+     "von_z": 2566,
+     "bis_z": 2593,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109187745/lp-details"
+    },
+    {
+     "name": "Brüchiger Fels zum Dach, darüber Handrissverschneidung",
+     "von_z": 2593,
+     "bis_z": 2620,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109187745/lp-details"
+    },
+    {
+     "name": "Zweites großes Dach, dann Riss und Wand",
+     "von_z": 2620,
+     "bis_z": 2647,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109187745/lp-details"
+    },
+    {
+     "name": "Handriss, dann Wand mit Knubbeln, oben wenig Sicherung",
+     "von_z": 2647,
+     "bis_z": 2690,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109187745/lp-details"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/109187745/lp-details",
+    "https://www.mountainproject.com/area/106559913/suesca"
+   ],
+   "offen": "Jahr unbekannt. Länge laut Quelle rund 137 m, Lage und Höhen geschätzt.",
+   "gesucht": [
+    "Suesca ruta LP escalada Antoine Fabre Gaviria qué significa LP"
+   ],
+   "vor_1963": false
+  },
+  {
+   "id": "MM_NEU_SUESCA_MANANA_GRIS",
+   "name": "Mañana Gris",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [
+    "Alberto Castro",
+    "Gonzalo Ospina"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.7",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Absatz im gebrochenen Riss links der Verschneidung",
+     "lat": 5.09605,
+     "lon": -73.79,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand nach der Querung",
+     "lat": 5.09592,
+     "lon": -73.79006,
+     "z": 2598,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 5.09568,
+     "lon": -73.79008,
+     "z": 2632,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gebrochener Riss und Querung nach links im breiten Bogenriss",
+     "von_z": 2580,
+     "bis_z": 2598,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109184451/manana-gris"
+    },
+    {
+     "name": "Schräg links über die Wand und links um ein Dach",
+     "von_z": 2598,
+     "bis_z": 2618,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109184451/manana-gris"
+    },
+    {
+     "name": "Kurzes Stück zur Kante und über eine Rampe hinaus",
+     "von_z": 2618,
+     "bis_z": 2632,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109184451/manana-gris"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/109184451/manana-gris"
+   ],
+   "offen": "Quelle nennt 2 Seillängen und rund 61 m, beschreibt aber 3. Jahr unbekannt.",
+   "gesucht": [
+    "Suesca \"Mañana Gris\" ruta Alberto Castro Gonzalo Ospina apertura"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SUESCA_EL_GRAN_DIEDRO",
+   "name": "El Gran Diedro",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11c",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß unter der großen Verschneidung",
+     "lat": 5.09611,
+     "lon": -73.7905,
+     "z": 2568,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Verschneidung",
+     "lat": 5.09595,
+     "lon": -73.79048,
+     "z": 2605,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 5.09578,
+     "lon": -73.79046,
+     "z": 2642,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil, Verlauf nicht belegt",
+     "von_z": 2568,
+     "bis_z": 2592,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/108247753/el-gran-diedro"
+    },
+    {
+     "name": "Mittlerer Teil der Verschneidung, Verlauf nicht belegt",
+     "von_z": 2592,
+     "bis_z": 2618,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/108247753/el-gran-diedro"
+    },
+    {
+     "name": "Oberer Teil, Verlauf nicht belegt",
+     "von_z": 2618,
+     "bis_z": 2642,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/108247753/el-gran-diedro"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/area/108247753/el-gran-diedro",
+    "https://www.mountainproject.com/area/106559913/suesca"
+   ],
+   "offen": "Grad 5.11c, 3 Seillängen und Klemmgeräte sind belegt. Verlauf, Jahr und Erstbegeher nicht.",
+   "gesucht": [
+    "Suesca \"El Gran Diedro\" ruta primera ascensión 5.11 tres largos"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SUESCA_PUNOS",
+   "name": "Puños",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1977,
+   "erstbegeher": [
+    "Felipe Errázuriz"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.8",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Puños",
+     "lat": 5.0973,
+     "lon": -73.785,
+     "z": 2570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 5.0972,
+     "lon": -73.78497,
+     "z": 2582,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Route",
+     "lat": 5.0971,
+     "lon": -73.78494,
+     "z": 2595,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unteres Stück, Verlauf nicht belegt",
+     "von_z": 2570,
+     "bis_z": 2582,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/view/climbingsuesca/suesca-climbing-history"
+    },
+    {
+     "name": "Oberes Stück, Verlauf nicht belegt",
+     "von_z": 2582,
+     "bis_z": 2595,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/view/climbingsuesca/suesca-climbing-history"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://sites.google.com/view/climbingsuesca/suesca-climbing-history",
+    "https://pelecanus.com.co/?p=25107"
+   ],
+   "offen": "Nur Name, Grad, Jahr und Erstbegeher sind belegt. Erste 5.8 Kolumbiens. Lage an der Wand geschätzt.",
+   "gesucht": [
+    "Suesca Puños Felipe Errázuriz 1977 ruta 5.8 escalada"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SUESCA_HI_TEC",
+   "name": "HI TEC (High Tech)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.13c (theCrag 5.13d)",
+   "grad_uiaa": "X+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß im Bereich Sueños de un Seductor",
+     "lat": 5.09742,
+     "lon": -73.7849,
+     "z": 2568,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 5.09734,
+     "lon": -73.78486,
+     "z": 2586,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umlenker unter dem Dach",
+     "lat": 5.09726,
+     "lon": -73.78482,
+     "z": 2600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil, Verlauf nicht belegt",
+     "von_z": 2568,
+     "bis_z": 2586,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/suesca/106559913"
+    },
+    {
+     "name": "Oberer Teil bis unter das Dach",
+     "von_z": 2586,
+     "bis_z": 2600,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 5,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/suesca/106559913"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/v/suesca/106559913",
+    "https://www.thecrag.com/photo/25080175",
+    "https://sites.google.com/view/climbingsuesca/suesca-climbing-history"
+   ],
+   "offen": "Erste 5.13 Kolumbiens. Jahr und Erstbegeher offen. Eine Seite nennt Arturo Saad 1995, die Zuordnung zu dieser Route ist nicht sicher. Route endet am Dachansatz.",
+   "gesucht": [
+    "Suesca HI TEC primer 5.13 Colombia ruta quién encadenó",
+    "\"High Tech\" Suesca Arturo Saad 1995 primer 5.13 Colombia Sueños de un Seductor"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SUESCA_NUEVA_ERA",
+   "name": "Nueva Era",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1984,
+   "erstbegeher": [
+    "Daniel Anker"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nueva Era",
+     "lat": 5.097,
+     "lon": -73.7858,
+     "z": 2572,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 5.09692,
+     "lon": -73.78576,
+     "z": 2584,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Route",
+     "lat": 5.09684,
+     "lon": -73.78572,
+     "z": 2596,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unteres Stück, Verlauf nicht belegt",
+     "von_z": 2572,
+     "bis_z": 2584,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/view/climbingsuesca/suesca-climbing-history"
+    },
+    {
+     "name": "Oberes Stück, Verlauf nicht belegt",
+     "von_z": 2584,
+     "bis_z": 2596,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sites.google.com/view/climbingsuesca/suesca-climbing-history"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://sites.google.com/view/climbingsuesca/suesca-climbing-history"
+   ],
+   "offen": "Nur der Name ist belegt, dazu Jahr und Erstbegeher. Erste Sportkletterroute Kolumbiens. Grad nicht angegeben, Schwierigkeit und Lage geschätzt.",
+   "gesucht": [
+    "Suesca Nueva Era Daniel Anker 1984 primera ruta deportiva Colombia"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
    "endet_unter_gipfel": true
   },
   {
