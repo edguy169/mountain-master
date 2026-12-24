@@ -1,0 +1,1789 @@
+{
+ "ziel": "OBJ_PATAGONIA_TORRES_DEL_PAINE_TORRE_CENTRAL_DEL_PAINE",
+ "name": "Torre Central del Paine",
+ "hoehe": 2460,
+ "lat": -50.9497,
+ "lon": -72.98747,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Granit (Miozän), die Kappen mancher Gipfel dunkles metamorphes Gestein",
+   "fest": null,
+   "quelle": "https://en.wikipedia.org/wiki/Cordillera_Paine"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Torre Central",
+   "lat": -50.9497,
+   "lon": -72.98747,
+   "z": 2460,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/torre-central-del-paine/713293"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Ostwand",
+   "lat": -50.9497,
+   "lon": -72.9755,
+   "z": 1260,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/torre-central-del-paine/713293"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Westwand",
+   "lat": -50.9497,
+   "lon": -72.999,
+   "z": 1740,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/torre-central-del-paine/713293"
+  },
+  {
+   "art": "scharte",
+   "name": "Col Bich (Scharte zwischen Torre Central und Torre Norte)",
+   "lat": -50.9473,
+   "lon": -72.9868,
+   "z": 1800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/knowledge/mm_en.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Col Condor (Scharte zwischen Torre Central und Torre Sur)",
+   "lat": -50.9523,
+   "lon": -72.9874,
+   "z": 1670,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/central-tower-of-paine-2/"
+  }
+ ],
+ "bemerkung_orte": "Der Gipfel steht mit 2460 m in der Massivliste und bei Planetmountain. Alle anderen Höhen und Lagen sind aus Routenlängen abgeleitet oder geschätzt. Der Fuß der Ostwand liegt mit 1260 m auf den 1200 m der großen Ostwandrouten, der Fuß der Westwand mit 1740 m auf den rund 700 m der Westwandrouten. Der Col Bich liegt mit 1800 m auf den rund 660 m der Bonington-Whillans, der Col Condor mit 1670 m auf Grundlage des AAJ (Terror Terraces rund 180 m über dem Col, Gipfel rund 600 m darüber). Die Lage der beiden Scharten ist nur geschätzt, die Koordinaten der Massivliste für die drei Türme liegen eng beieinander.",
+ "bemerkung_fehlend": "Die Quellen nennen bei fast allen Routen keine Seillängen mit Einzelgraden, deshalb haben die Routen einen einzigen Abschnitt mit dem Gesamtgrad. Der Zustieg zum Wandfuß ist nicht als Abschnitt aufgeführt. Die Seite von SummitPost ist die einzige Quelle für viele der Ost und Westwandrouten (Jahr, Grad, Länge), die Daten dort passen nicht immer zu den AAJ Berichten (Kearney-Knight steht dort mit 1986, das AAJ meldet 1981 bis 1982). Die Rolle von drei weiteren Routen an der Ostwand, die in Berichten genannt sind (zum Beispiel rechts der Una Fina Linea de Locura), ist nicht belegt. Wikipedia wurde nicht gelesen.",
+ "routen": [
+  {
+   "id": "ROUTE_TORRE_CENTRAL_DEL_PAINE_BONINGTON_WHILLANS_ROUTE",
+   "name": "Bonington-Whillans (Nordgrat, britische Route)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "erstbegeher": "Chris Bonington und Don Whillans (Großbritannien), 16. Januar 1963, erste Besteigung des Turms; erste freie Begehung Zack Smith und Steve Schneider 2002",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI A2, 600 m (SummitPost); 6b A1, 700 m, 14 Längen (theCrag); frei 5.11 (AAJ 2002)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Bonington-Whillans (Nordgrat, britische Route)",
+     "lat": -50.9473,
+     "lon": -72.9868,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Bonington-Whillans (Nordgrat, britische Route)",
+     "lat": -50.9485,
+     "lon": -72.98713,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Central",
+     "lat": -50.9497,
+     "lon": -72.98747,
+     "z": 2460,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganzer Nordgrat bis zum Gipfel, Risse und Verschneidungen (Gesamtgrad)",
+     "von_z": 1800,
+     "bis_z": 2460,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "B",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-central-del-paine/713293"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/torre-central-del-paine/713293",
+    "https://www.thecrag.com/en/climbing/chile/area/2701730226",
+    "https://www.andeshandbook.org/media/documents/328_chile_aaj2002.pdf",
+    "https://pataclimb.com/knowledge/mm_en.html",
+    "https://publications.americanalpineclub.org/articles/13201212275",
+    "https://publications.americanalpineclub.org/articles/12198817602/South-America-Argentine-Chilean-Patagonia-Central-Tower-of-Paine-South-Southwest-Face-1986"
+   ],
+   "gesucht": [
+    "Abruf https://summitpost.org/torre-central-del-paine/713293",
+    "Torre Central del Paine routes list east face west face south face",
+    "Torre Central Bonington Whillans Kearney Knight South African Riders on the Storm",
+    "Paradigm Shift Una Fina Linea de Locura El Regalo de Mwono Central Tower",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/2701730226",
+    "Abruf https://www.andeshandbook.org/media/documents/328_chile_aaj2002.pdf",
+    "Abruf https://pataclimb.com/knowledge/mm_en.html",
+    "Abruf https://publications.americanalpineclub.org/articles/13201212275"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Die Quellen nennen 600 m (SummitPost, Pataclimb) und 700 m (theCrag), der Eintrag nimmt den Col Bich als Fuß. Im AAJ 2002 steht 2500 Fuß, V 5.11 mit einer Variante links des dünnen Dachs. Holzhaken stammen noch von 1963. Zustieg von der Nordseite über den Col Bich. Abstieg durch Abseilen über dieselbe Route zum Col Bich. Die Haken Angabe und die Höhen sind angesetzt.  Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TORRE_CENTRAL_DEL_PAINE_SOUTH_AFRICAN_ROUTE",
+   "name": "South African Route (Sudafricana, Nordostverschneidung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1974,
+   "erstbegeher": "Südafrikanische Expedition (nach theCrag Paul Fatti, Roger Fuggle, Art McGarr, Mervyn Prior, Mike Scott und Richard Smithers; SummitPost nennt Scott und Smithers), 1974; erste freie Begehung Nicolas Favresse, Seán Villanueva O'Driscoll und Ben Ditto, 2. Februar 2009",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED sup VI A4, 1100 m (SummitPost); frei 5.12c, 7b+, 30 Längen, 1200 m (Planetmountain)",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg South African Route (Sudafricana, Nordostverschneidung)",
+     "lat": -50.9497,
+     "lon": -72.9755,
+     "z": 1260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte South African Route (Sudafricana, Nordostverschneidung)",
+     "lat": -50.9497,
+     "lon": -72.98148,
+     "z": 1860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Central",
+     "lat": -50.9497,
+     "lon": -72.98747,
+     "z": 2460,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Große Verschneidung durch die Ostwand, 30 Längen (Gesamtgrad)",
+     "von_z": 1260,
+     "bis_z": 2460,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "B",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/south-african-route-central-tower-east-face.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/routes/south-african-route-central-tower-east-face.html",
+    "https://publications.americanalpineclub.org/articles/12200921302",
+    "https://summitpost.org/torre-central-del-paine/713293",
+    "https://www.thecrag.com/en/climbing/chile/area/2701730226",
+    "https://pataclimb.com/knowledge/mm_en.html"
+   ],
+   "gesucht": [
+    "Abruf https://summitpost.org/torre-central-del-paine/713293",
+    "Torre Central del Paine routes list east face west face south face",
+    "Torre Central Bonington Whillans Kearney Knight South African Riders on the Storm",
+    "Paradigm Shift Una Fina Linea de Locura El Regalo de Mwono Central Tower",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/2701730226",
+    "Abruf https://www.planetmountain.com/en/routes/south-african-route-central-tower-east-face.html",
+    "Abruf https://publications.americanalpineclub.org/articles/12200921302"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. SummitPost nennt als Datum den 21. Januar 1974, theCrag nur das Jahr. Die Route folgt einer großen Verschneidung mitten durch die Ostwand. Der Eintrag nimmt den freien Gesamtgrad (5.12c). Die Haken Angabe und die Höhen sind angesetzt. ",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TORRE_CENTRAL_DEL_PAINE_RIDERS_ON_THE_STORM",
+   "name": "Riders on the Storm (Ostwand, Mitte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1991,
+   "erstbegeher": "Kurt Albert, Bernd Arnold, Norbert Bätz, Peter Dittrich und Wolfgang Güllich (Deutschland), Januar 1991; erste freie Begehung Siebe Vanhee, Seán Villanueva O'Driscoll, Nicolas Favresse und Drew Smith, 9. Februar 2024",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1300 m, 38 Längen, 7c A3, fünf Längen Hakenhilfe (AAJ); frei 7c+ (AAJ 2024)",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Riders on the Storm (Ostwand, Mitte)",
+     "lat": -50.9497,
+     "lon": -72.9755,
+     "z": 1260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Riders on the Storm (Ostwand, Mitte)",
+     "lat": -50.9497,
+     "lon": -72.98148,
+     "z": 1860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Central",
+     "lat": -50.9497,
+     "lon": -72.98747,
+     "z": 2460,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route durch die Mitte der Ostwand, 38 Längen (Gesamtgrad)",
+     "von_z": 1260,
+     "bis_z": 2460,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "B",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216891"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216891",
+    "https://www.thecrag.com/en/climbing/chile/area/2701730226",
+    "https://summitpost.org/torre-central-del-paine/713293",
+    "https://pataclimb.com/knowledge/mm_en.html",
+    "https://publications.americanalpineclub.org/articles/12199217303"
+   ],
+   "gesucht": [
+    "Abruf https://summitpost.org/torre-central-del-paine/713293",
+    "Torre Central del Paine routes list east face west face south face",
+    "Torre Central Bonington Whillans Kearney Knight South African Riders on the Storm",
+    "Paradigm Shift Una Fina Linea de Locura El Regalo de Mwono Central Tower",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/2701730226",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216891",
+    "Abruf https://publications.americanalpineclub.org/articles/13201213836"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Die Linie ist 1300 m lang, der Eintrag setzt den Fuß der Wand auf 1260 m, die zusätzliche Länge entsteht durch Querungen. Im AAJ gibt es die erste freie Begehung im Jahr 2024, Papert, Senf und Smith-Gobat hatten sie 2016 wiederholt und fast ganz frei geklettert. Die Haken Angabe und die Höhen sind angesetzt.  Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TORRE_CENTRAL_DEL_PAINE_KEARNEY_KNIGHT",
+   "name": "Kearney-Knight (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1982,
+   "erstbegeher": "Alan Kearney und Bobby Knight (USA), 31. Dezember 1981 bis 2. Januar 1982, Gipfel gegen 8 Uhr morgens, vierter Versuch",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "NCCS V F10 A3 (AAJ 1982); 850 m, 5.10 A2 (Pataclimb)",
+   "grad_uiaa": "VI+, A2",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Kearney-Knight (Südwand)",
+     "lat": -50.9523,
+     "lon": -72.9874,
+     "z": 1670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Kearney-Knight (Südwand)",
+     "lat": -50.951,
+     "lon": -72.98744,
+     "z": 2065,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Central",
+     "lat": -50.9497,
+     "lon": -72.98747,
+     "z": 2460,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Südwand über die Terror Terraces zum Gipfel (Gesamtgrad)",
+     "von_z": 1670,
+     "bis_z": 2460,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "B",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/central-tower-of-paine-2/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/central-tower-of-paine-2/",
+    "https://summitpost.org/torre-central-del-paine/713293",
+    "https://pataclimb.com/knowledge/mm_en.html",
+    "https://publications.americanalpineclub.org/articles/12198817602/South-America-Argentine-Chilean-Patagonia-Central-Tower-of-Paine-South-Southwest-Face-1986",
+    "https://publications.americanalpineclub.org/articles/12199217402"
+   ],
+   "gesucht": [
+    "Abruf https://summitpost.org/torre-central-del-paine/713293",
+    "Torre Central del Paine routes list east face west face south face",
+    "Torre Central Bonington Whillans Kearney Knight South African Riders on the Storm",
+    "Paradigm Shift Una Fina Linea de Locura El Regalo de Mwono Central Tower",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/2701730226",
+    "Abruf https://americanalpineclub.org/publications/aaj/central-tower-of-paine-2/",
+    "Abruf https://pataclimb.com/knowledge/mm_en.html"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. SummitPost nennt als Jahr 1986, das AAJ meldet die Besteigung für den Jahreswechsel 1981 bis 1982, der Eintrag folgt dem AAJ und trägt 1982. Die Route beginnt am Col Condor, erreicht nach rund 180 m die Terror Terraces (große Terrasse) und endet am Gipfel, der Abstieg dauerte nach dem AAJ rund zwölf Stunden. Pataclimb nennt sie Südwand und Südwestwand. Eine italienische Route von 1986 (Ragni di Lecco) steigt vom Col zwischen Central und Sur und quert den unteren Teil dieser Route. Die Haken Angabe und die Höhen sind angesetzt.  Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TORRE_CENTRAL_DEL_PAINE_UNA_FINA_L_NEA_DE_LOCURA",
+   "name": "Una Fina Línea de Locura (Ostwand, links der Sudafricana)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1993,
+   "erstbegeher": "Plaza, Calvo und Luro (Argentinien), 8. Januar 1993 nach SummitPost, eine Woche später Benedetti, Lloyd und Luro; erste Kapselbegehung Myles Moser und Amy Ness, 30. Dezember 2014 bis 17. Januar 2015",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "31 Längen, VII 5.12 A3, rund 1100 m (SummitPost, AAJ 2015); ursprünglich 5.10 A3",
+   "grad_uiaa": "VIII, A3",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Una Fina Línea de Locura (Ostwand, links der Sudafricana)",
+     "lat": -50.9497,
+     "lon": -72.9755,
+     "z": 1260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Una Fina Línea de Locura (Ostwand, links der Sudafricana)",
+     "lat": -50.9497,
+     "lon": -72.98148,
+     "z": 1860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Central",
+     "lat": -50.9497,
+     "lon": -72.98747,
+     "z": 2460,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route über die Ostwand bis zur Bonington Route (Gesamtgrad)",
+     "von_z": 1260,
+     "bis_z": 2460,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "B",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/central-tower-una-fina-linea-de-locura-first-capsule-style-ascent/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/central-tower-una-fina-linea-de-locura-first-capsule-style-ascent/",
+    "https://summitpost.org/torre-central-del-paine/713293",
+    "https://pataclimb.com/knowledge/mm_en.html"
+   ],
+   "gesucht": [
+    "Abruf https://summitpost.org/torre-central-del-paine/713293",
+    "Torre Central del Paine routes list east face west face south face",
+    "Torre Central Bonington Whillans Kearney Knight South African Riders on the Storm",
+    "Paradigm Shift Una Fina Linea de Locura El Regalo de Mwono Central Tower",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/2701730226",
+    "Abruf https://americanalpineclub.org/publications/aaj/central-tower-una-fina-linea-de-locura-first-capsule-style-ascent/"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Das AAJ 2015 sagt, die Erstbegeher kletterten 1994, die Quelle SummitPost nennt den 8. Januar 1993, das Jahr trägt deshalb nur die Wahrscheinlichkeit. Die Linie beginnt links der South African Route, quert sie nach rund 250 m, läuft rechts davon und trifft rund 200 m unter dem Gipfel auf die Bonington Route. Der Abstieg der Kapselbegeher war ein Abseilen in 13 Seillängen bis zum Hochlager. Die Haken Angabe und die Höhen sind angesetzt.  Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_TORRE_CENTRAL_DEL_PAINE_PARADIGM_SHIFT",
+   "name": "Paradigm Shift (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2026,
+   "erstbegeher": "Trevor Anthes, Harry Kinnard und Myles Moser (USA), 22. Januar bis 2. oder 4. März 2026, 41 Tage in Kapselstil",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1200 m, 29 eigene Längen, VII 5.12+ A2 (Planetmountain)",
+   "grad_uiaa": "VIII, A2",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Paradigm Shift (Ostwand)",
+     "lat": -50.9497,
+     "lon": -72.9755,
+     "z": 1260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Paradigm Shift (Ostwand)",
+     "lat": -50.9497,
+     "lon": -72.98148,
+     "z": 1860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Central",
+     "lat": -50.9497,
+     "lon": -72.98747,
+     "z": 2460,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route auf der Ostwand von unten bis oben (Gesamtgrad)",
+     "von_z": 1260,
+     "bis_z": 2460,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "B",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/paradigm-shift-central-tower-of-paine-torres-del-paine.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/routes/paradigm-shift-central-tower-of-paine-torres-del-paine.html",
+    "https://www.planetmountain.com/en/news/climbing/patagonia-huge-paradigm-shift-added-central-tower-torres-del-paine.html",
+    "https://summitpost.org/torre-central-del-paine/713293"
+   ],
+   "gesucht": [
+    "Abruf https://summitpost.org/torre-central-del-paine/713293",
+    "Torre Central del Paine routes list east face west face south face",
+    "Torre Central Bonington Whillans Kearney Knight South African Riders on the Storm",
+    "Paradigm Shift Una Fina Linea de Locura El Regalo de Mwono Central Tower",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/2701730226",
+    "Abruf https://www.planetmountain.com/en/routes/paradigm-shift-central-tower-of-paine-torres-del-paine.html",
+    "Abruf https://www.planetmountain.com/en/news/climbing/patagonia-huge-paradigm-shift-added-central-tower-torres-del-paine.html"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Die Route beginnt rechts der South African Route, die letzten sieben Längen teilt sie mit der Bonington-Whillans. Das Enddatum steht bei Planetmountain einmal als 2. März und einmal als 4. März. Im Vorjahr hatten Anthes und Moser mit zwei anderen einen Versuch von 30 Tagen gemacht. Die Haken Angabe und die Höhen sind angesetzt.  Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TORRE_CENTRAL_DEL_PAINE_MAGICO_EST",
+   "name": "Magico Est (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1986,
+   "erstbegeher": "Giarolli, Orlandi und Salvaterra (Italien), 31. Oktober 1986",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED sup VII A3, 1000 m (SummitPost)",
+   "grad_uiaa": "VIII, A3",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Magico Est (Ostwand)",
+     "lat": -50.9497,
+     "lon": -72.9775,
+     "z": 1460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Magico Est (Ostwand)",
+     "lat": -50.9497,
+     "lon": -72.98248,
+     "z": 1960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Central",
+     "lat": -50.9497,
+     "lon": -72.98747,
+     "z": 2460,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route durch die Ostwand (Gesamtgrad)",
+     "von_z": 1460,
+     "bis_z": 2460,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-central-del-paine/713293"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/torre-central-del-paine/713293",
+    "https://www.planetmountain.com/en/routes/page/52"
+   ],
+   "gesucht": [
+    "Abruf https://summitpost.org/torre-central-del-paine/713293",
+    "Torre Central del Paine routes list east face west face south face",
+    "Torre Central Bonington Whillans Kearney Knight South African Riders on the Storm",
+    "Paradigm Shift Una Fina Linea de Locura El Regalo de Mwono Central Tower",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/2701730226"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Nur SummitPost nennt Grad, Länge und Datum. Das AAJ von 1995 schreibt Máigica Este als Nachbarlinie einer baskischen Route. Einstieg auf 1460 m aus den 1000 m Länge abgeleitet. Die Haken Angabe und die Höhen sind angesetzt.  Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TORRE_CENTRAL_DEL_PAINE_LA_BALLENA_DE_LOS_VIENTOS",
+   "name": "La Ballena de los Vientos (Südostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1991,
+   "erstbegeher": "Eric Brand, Steve Hayward, de la Cruz, Lazkano und Tamayo, 24. November 1991",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED sup 5.10b A3+, 900 m (SummitPost)",
+   "grad_uiaa": "VI+, A3",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg La Ballena de los Vientos (Südostwand)",
+     "lat": -50.9497,
+     "lon": -72.97849,
+     "z": 1560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte La Ballena de los Vientos (Südostwand)",
+     "lat": -50.9497,
+     "lon": -72.98298,
+     "z": 2010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Central",
+     "lat": -50.9497,
+     "lon": -72.98747,
+     "z": 2460,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route an der Südostwand (Gesamtgrad)",
+     "von_z": 1560,
+     "bis_z": 2460,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-central-del-paine/713293"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/torre-central-del-paine/713293",
+    "https://publications.americanalpineclub.org/articles/12199217402"
+   ],
+   "gesucht": [
+    "Abruf https://summitpost.org/torre-central-del-paine/713293",
+    "Torre Central del Paine routes list east face west face south face",
+    "Torre Central Bonington Whillans Kearney Knight South African Riders on the Storm",
+    "Paradigm Shift Una Fina Linea de Locura El Regalo de Mwono Central Tower",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/2701730226"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. SummitPost führt sie als Route A an der Südostwand der Ostseite. Das AAJ 1992 nennt eine Gruppe um Brand und Hayward am Turm, die Linie ist dort nicht eindeutig zugeordnet. Einstieg aus den 900 m abgeleitet. Die Haken Angabe und die Höhen sind angesetzt.  Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TORRE_CENTRAL_DEL_PAINE_EL_REGALO_DE_MWONO",
+   "name": "El Regalo de Mwono (Ostwand, Rissystem)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1992,
+   "erstbegeher": "Paul Pritchard, Simon Yates, Sean Smith und Noel Craine (Großbritannien), Januar 1992; erste freie Begehung Nicolas Favresse, Seán Villanueva O'Driscoll und Siebe Vanhee, 2017",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.10 A4 (ursprünglich), 36 Längen; frei 5.13b, 26 Längen, 1200 m (AAJ 2017)",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg El Regalo de Mwono (Ostwand, Rissystem)",
+     "lat": -50.9497,
+     "lon": -72.9755,
+     "z": 1260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte El Regalo de Mwono (Ostwand, Rissystem)",
+     "lat": -50.9497,
+     "lon": -72.98148,
+     "z": 1860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Central",
+     "lat": -50.9497,
+     "lon": -72.98747,
+     "z": 2460,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganzes Rissystem durch die Ostwand (Gesamtgrad)",
+     "von_z": 1260,
+     "bis_z": 2460,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "B",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214104"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214104",
+    "https://summitpost.org/torre-central-del-paine/713293",
+    "https://publications.americanalpineclub.org/articles/13201216891",
+    "https://publications.americanalpineclub.org/articles/12199310200/Torre-Central-del-Paine-El-Regalo-de-Mwoma",
+    "https://www.planetmountain.com/en/routes/el-regalo-de-mwono-central-tower-of-paine.html"
+   ],
+   "gesucht": [
+    "Abruf https://summitpost.org/torre-central-del-paine/713293",
+    "Torre Central del Paine routes list east face west face south face",
+    "Torre Central Bonington Whillans Kearney Knight South African Riders on the Storm",
+    "Paradigm Shift Una Fina Linea de Locura El Regalo de Mwono Central Tower",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/2701730226",
+    "Abruf https://publications.americanalpineclub.org/articles/13201214104",
+    "Abruf https://www.planetmountain.com/en/routes/el-regalo-de-mwono-central-tower-of-paine.html"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. SummitPost nennt Pritchard und Smith mit dem 16. Januar 1992, Planetmountain und Alpinist nennen 1991 bis 1992 und vier Erstbegeher. Die freie Begehung ist im AAJ mit 5.13b angegeben und mit 8a im AAJ 2024. Die Linie ist ein einziges langes Rissystem von unten bis oben. Die Länge von 1200 m und der freie Gesamtgrad stehen im Eintrag. Die Haken Angabe und die Höhen sind angesetzt.  Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TORRE_CENTRAL_DEL_PAINE_INSUMISIOA",
+   "name": "Insumisioa (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1994,
+   "erstbegeher": "Melero, Sáez und Urdanoz (Spanien), Januar 1994",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED sup VI, VII A4, 1000 m (SummitPost)",
+   "grad_uiaa": "VII, A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Insumisioa (Ostwand)",
+     "lat": -50.9497,
+     "lon": -72.9775,
+     "z": 1460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Insumisioa (Ostwand)",
+     "lat": -50.9497,
+     "lon": -72.98248,
+     "z": 1960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Central",
+     "lat": -50.9497,
+     "lon": -72.98747,
+     "z": 2460,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route durch die Ostwand (Gesamtgrad)",
+     "von_z": 1460,
+     "bis_z": 2460,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-central-del-paine/713293"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/torre-central-del-paine/713293",
+    "https://publications.americanalpineclub.org/articles/12199521904/South-America-Argentina-Chilean-Patagonia-Climbing-Season-in-the-Paine-Group-1994-95"
+   ],
+   "gesucht": [
+    "Abruf https://summitpost.org/torre-central-del-paine/713293",
+    "Torre Central del Paine routes list east face west face south face",
+    "Torre Central Bonington Whillans Kearney Knight South African Riders on the Storm",
+    "Paradigm Shift Una Fina Linea de Locura El Regalo de Mwono Central Tower",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/2701730226"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Im AAJ 1995 steht, dass fünf Basken und ein Kastilier an die Ostwand zurückkehrten und eine Linie links der Máigica Este kletterten, ob das diese Route ist, steht dort nicht. Einstieg aus den 1000 m abgeleitet. Die Haken Angabe und die Höhen sind angesetzt.  Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TORRE_CENTRAL_DEL_PAINE_GOLAZO",
+   "name": "Golazo (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1999,
+   "erstbegeher": "Steve Schneider (USA), Februar 1999",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10 A4+, 1100 m (SummitPost)",
+   "grad_uiaa": "VI+, A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Golazo (Ostwand)",
+     "lat": -50.9497,
+     "lon": -72.9765,
+     "z": 1360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Golazo (Ostwand)",
+     "lat": -50.9497,
+     "lon": -72.98198,
+     "z": 1910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Central",
+     "lat": -50.9497,
+     "lon": -72.98747,
+     "z": 2460,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route durch die Ostwand (Gesamtgrad)",
+     "von_z": 1360,
+     "bis_z": 2460,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-central-del-paine/713293"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/torre-central-del-paine/713293",
+    "https://publications.americanalpineclub.org/articles/12199906700"
+   ],
+   "gesucht": [
+    "Abruf https://summitpost.org/torre-central-del-paine/713293",
+    "Torre Central del Paine routes list east face west face south face",
+    "Torre Central Bonington Whillans Kearney Knight South African Riders on the Storm",
+    "Paradigm Shift Una Fina Linea de Locura El Regalo de Mwono Central Tower",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/2701730226",
+    "Abruf https://publications.americanalpineclub.org/articles/12199906700"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Das AAJ 1999 berichtet, dass Schneider in diesem Jahr eine neue Route in der Mitte der Ostwand plante. Einstieg aus den 1100 m abgeleitet. Die Haken Angabe und die Höhen sind angesetzt.  Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TORRE_CENTRAL_DEL_PAINE_MACARONI_PORRIDGE_JUNCTION",
+   "name": "Macaroni Porridge Junction (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2000,
+   "erstbegeher": "Holecek, Silhan und Stastný (Tschechien), 2000",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grad und Länge nicht genannt (SummitPost)",
+   "grad_uiaa": "nicht hier",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Macaroni Porridge Junction (Ostwand)",
+     "lat": -50.9497,
+     "lon": -72.9755,
+     "z": 1260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Macaroni Porridge Junction (Ostwand)",
+     "lat": -50.9497,
+     "lon": -72.98148,
+     "z": 1860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster belegter Punkt Macaroni Porridge Junction (Ostwand)",
+     "lat": -50.9497,
+     "lon": -72.98747,
+     "z": 2460,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route an der Ostwand (Gesamtgrad angenommen)",
+     "von_z": 1260,
+     "bis_z": 2460,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-central-del-paine/713293"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/torre-central-del-paine/713293"
+   ],
+   "gesucht": [
+    "Abruf https://summitpost.org/torre-central-del-paine/713293",
+    "Torre Central del Paine routes list east face west face south face",
+    "Torre Central Bonington Whillans Kearney Knight South African Riders on the Storm",
+    "Paradigm Shift Una Fina Linea de Locura El Regalo de Mwono Central Tower",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/2701730226"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. SummitPost nennt weder Grad noch Länge, der Eintrag setzt eine Ostwandroute von 1200 m und Fels 8 an. Ob die Route den Gipfel erreicht, ist nicht belegt. Die Haken Angabe und die Höhen sind angesetzt.  Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TORRE_CENTRAL_DEL_PAINE_EL_GORDO_EL_FLACO_Y_L_ABUELITO",
+   "name": "El Gordo, el Flaco y l'Abuelito (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2008,
+   "erstbegeher": "Jacopo Larcher, Leoni und Orlandi (Italien), 7. Februar 2008",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7a+ A3+, 1200 m (SummitPost)",
+   "grad_uiaa": "VIII, A3",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg El Gordo, el Flaco y l'Abuelito (Ostwand)",
+     "lat": -50.9497,
+     "lon": -72.9755,
+     "z": 1260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte El Gordo, el Flaco y l'Abuelito (Ostwand)",
+     "lat": -50.9497,
+     "lon": -72.98148,
+     "z": 1860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Central",
+     "lat": -50.9497,
+     "lon": -72.98747,
+     "z": 2460,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route an der Ostwand (Gesamtgrad)",
+     "von_z": 1260,
+     "bis_z": 2460,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-central-del-paine/713293"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/torre-central-del-paine/713293"
+   ],
+   "gesucht": [
+    "Abruf https://summitpost.org/torre-central-del-paine/713293",
+    "Torre Central del Paine routes list east face west face south face",
+    "Torre Central Bonington Whillans Kearney Knight South African Riders on the Storm",
+    "Paradigm Shift Una Fina Linea de Locura El Regalo de Mwono Central Tower",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/2701730226"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Die Haken Angabe und die Höhen sind angesetzt.  Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TORRE_CENTRAL_DEL_PAINE_WAITING_FOR_GODOT",
+   "name": "Waiting for Godot (Ostwand zum Col Bich)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2010,
+   "erstbegeher": "Hansjörg Auer und Much Mayr (Österreich), Januar 2010",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7b M6, 750 m (SummitPost)",
+   "grad_uiaa": "VIII+, M6",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Waiting for Godot (Ostwand zum Col Bich)",
+     "lat": -50.9497,
+     "lon": -72.9755,
+     "z": 1260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Waiting for Godot (Ostwand zum Col Bich)",
+     "lat": -50.9497,
+     "lon": -72.97819,
+     "z": 1530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster belegter Punkt Waiting for Godot (Ostwand zum Col Bich)",
+     "lat": -50.9497,
+     "lon": -72.98089,
+     "z": 1800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route durch die Nordostseite der Ostwand bis zum Col (Gesamtgrad)",
+     "von_z": 1260,
+     "bis_z": 1800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 8,
+     "eis": 5,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-central-del-paine/713293"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/torre-central-del-paine/713293"
+   ],
+   "gesucht": [
+    "Abruf https://summitpost.org/torre-central-del-paine/713293",
+    "Torre Central del Paine routes list east face west face south face",
+    "Torre Central Bonington Whillans Kearney Knight South African Riders on the Storm",
+    "Paradigm Shift Una Fina Linea de Locura El Regalo de Mwono Central Tower",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/2701730226"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Die Route endet am Col zwischen Torre Central und Torre Norte und führt nicht auf den Gipfel. Die 750 m der Quelle und die 540 m vom Wandfuß zum Col nach den Höhen des Eintrags passen nicht ganz zusammen. Die Haken Angabe und die Höhen sind angesetzt. ",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TORRE_CENTRAL_DEL_PAINE_ROSSO_DI_SERA",
+   "name": "Rosso di Sera (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1986,
+   "erstbegeher": "Manica, Defrancesco und Stedile (Italien), 2. Januar 1986",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED sup VII A3, 700 m (SummitPost)",
+   "grad_uiaa": "VII, A3",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Rosso di Sera (Westwand)",
+     "lat": -50.9497,
+     "lon": -72.99868,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Rosso di Sera (Westwand)",
+     "lat": -50.9497,
+     "lon": -72.99307,
+     "z": 2110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Central",
+     "lat": -50.9497,
+     "lon": -72.98747,
+     "z": 2460,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route durch die Westwand (Gesamtgrad)",
+     "von_z": 1760,
+     "bis_z": 2460,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-central-del-paine/713293"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/torre-central-del-paine/713293"
+   ],
+   "gesucht": [
+    "Abruf https://summitpost.org/torre-central-del-paine/713293",
+    "Torre Central del Paine routes list east face west face south face",
+    "Torre Central Bonington Whillans Kearney Knight South African Riders on the Storm",
+    "Paradigm Shift Una Fina Linea de Locura El Regalo de Mwono Central Tower",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/2701730226",
+    "Abruf https://publications.americanalpineclub.org/articles/12199906700"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Schneider schreibt im AAJ 1999, dass er 1997 die Westwand über eine nicht wiederholte italienische Route kletterte, die Quelle nennt aber keinen Namen. Die Haken Angabe und die Höhen sind angesetzt.  Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TORRE_CENTRAL_DEL_PAINE_WILD_WILD_WEST",
+   "name": "Wild Wild West (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1991,
+   "erstbegeher": "Jay Smith und Scott Cosgrove (USA), 27. Januar 1991",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11+ A3, 700 m (SummitPost)",
+   "grad_uiaa": "VIII, A3",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Wild Wild West (Westwand)",
+     "lat": -50.9497,
+     "lon": -72.99868,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Wild Wild West (Westwand)",
+     "lat": -50.9497,
+     "lon": -72.99307,
+     "z": 2110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Central",
+     "lat": -50.9497,
+     "lon": -72.98747,
+     "z": 2460,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route durch die Westwand (Gesamtgrad)",
+     "von_z": 1760,
+     "bis_z": 2460,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-central-del-paine/713293"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/torre-central-del-paine/713293",
+    "https://publications.americanalpineclub.org/articles/12199107400/PaineTales-from-the-Dark-Side"
+   ],
+   "gesucht": [
+    "Abruf https://summitpost.org/torre-central-del-paine/713293",
+    "Torre Central del Paine routes list east face west face south face",
+    "Torre Central Bonington Whillans Kearney Knight South African Riders on the Storm",
+    "Paradigm Shift Una Fina Linea de Locura El Regalo de Mwono Central Tower",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/2701730226",
+    "Abruf https://publications.americanalpineclub.org/articles/12199107400/PaineTales-from-the-Dark-Side"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Der Bericht von Jay Smith im AAJ 1991 beschreibt eine Reise nach Paine mit Scott Cosgrove, die Linie ist dort nicht benannt. Die Haken Angabe und die Höhen sind angesetzt.  Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TORRE_CENTRAL_DEL_PAINE_VIA_DELLE_MAMME",
+   "name": "Via delle Mamme (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1992,
+   "erstbegeher": "Barbolini, De Donà, Pozzi, Rampini und Vighetti (Italien), 15. und 16. November 1992",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED sup VII A3, 750 m (SummitPost)",
+   "grad_uiaa": "VII, A3",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Via delle Mamme (Westwand)",
+     "lat": -50.9497,
+     "lon": -72.99948,
+     "z": 1710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Via delle Mamme (Westwand)",
+     "lat": -50.9497,
+     "lon": -72.99348,
+     "z": 2085,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Central",
+     "lat": -50.9497,
+     "lon": -72.98747,
+     "z": 2460,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route durch die Westwand (Gesamtgrad)",
+     "von_z": 1710,
+     "bis_z": 2460,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-central-del-paine/713293"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/torre-central-del-paine/713293"
+   ],
+   "gesucht": [
+    "Abruf https://summitpost.org/torre-central-del-paine/713293",
+    "Torre Central del Paine routes list east face west face south face",
+    "Torre Central Bonington Whillans Kearney Knight South African Riders on the Storm",
+    "Paradigm Shift Una Fina Linea de Locura El Regalo de Mwono Central Tower",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/2701730226"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Die Haken Angabe und die Höhen sind angesetzt.  Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TORRE_CENTRAL_DEL_PAINE_KANTERARIK_EZ",
+   "name": "Kanterarik Ez (Nordwestwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1991,
+   "erstbegeher": "Lazkano und de Pablos (Spanien), 27. Januar 1991",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c A3, 700 m (SummitPost)",
+   "grad_uiaa": "VII, A3",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Kanterarik Ez (Nordwestwand)",
+     "lat": -50.9497,
+     "lon": -72.99868,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Kanterarik Ez (Nordwestwand)",
+     "lat": -50.9497,
+     "lon": -72.99307,
+     "z": 2110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Central",
+     "lat": -50.9497,
+     "lon": -72.98747,
+     "z": 2460,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route durch die Nordwestwand (Gesamtgrad)",
+     "von_z": 1760,
+     "bis_z": 2460,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-central-del-paine/713293"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/torre-central-del-paine/713293"
+   ],
+   "gesucht": [
+    "Abruf https://summitpost.org/torre-central-del-paine/713293",
+    "Torre Central del Paine routes list east face west face south face",
+    "Torre Central Bonington Whillans Kearney Knight South African Riders on the Storm",
+    "Paradigm Shift Una Fina Linea de Locura El Regalo de Mwono Central Tower",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/2701730226"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Der Fuß der Nordwestwand ist hier wie der Fuß der Westwand angesetzt. Die Haken Angabe und die Höhen sind angesetzt.  Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TORRE_CENTRAL_DEL_PAINE_ANTXON_ETA_GAISKA",
+   "name": "Antxon Eta Gaiska (Nordwestwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1998,
+   "erstbegeher": "Areizaga, Rodríguez, Telletxea und Zabaleta (Spanien), Februar 1998",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10d A2, 900 m (SummitPost)",
+   "grad_uiaa": "VII, A2",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Antxon Eta Gaiska (Nordwestwand)",
+     "lat": -50.9497,
+     "lon": -73.00188,
+     "z": 1560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Antxon Eta Gaiska (Nordwestwand)",
+     "lat": -50.9497,
+     "lon": -72.99468,
+     "z": 2010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Central",
+     "lat": -50.9497,
+     "lon": -72.98747,
+     "z": 2460,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route durch die Nordwestwand (Gesamtgrad)",
+     "von_z": 1560,
+     "bis_z": 2460,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-central-del-paine/713293"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/torre-central-del-paine/713293"
+   ],
+   "gesucht": [
+    "Abruf https://summitpost.org/torre-central-del-paine/713293",
+    "Torre Central del Paine routes list east face west face south face",
+    "Torre Central Bonington Whillans Kearney Knight South African Riders on the Storm",
+    "Paradigm Shift Una Fina Linea de Locura El Regalo de Mwono Central Tower",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/2701730226"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Der Einstieg liegt mit 1560 m unter dem angenommenen Fuß der Westwand, weil die Quelle 900 m nennt. Die Haken Angabe und die Höhen sind angesetzt. ",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TORRE_CENTRAL_DEL_PAINE_RAGNI_DI_LECCO",
+   "name": "Ragni di Lecco (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1986,
+   "erstbegeher": "Ballerini, Besana, Da Pozzo, Riva und Spreafico (Italien), 24. Dezember 1986",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grad und Länge nicht genannt (SummitPost)",
+   "grad_uiaa": "nicht hier",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Ragni di Lecco (Südwand)",
+     "lat": -50.9523,
+     "lon": -72.9874,
+     "z": 1670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Ragni di Lecco (Südwand)",
+     "lat": -50.951,
+     "lon": -72.98744,
+     "z": 2065,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Central",
+     "lat": -50.9497,
+     "lon": -72.98747,
+     "z": 2460,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route durch die Südsüdwestwand (Gesamtgrad angenommen)",
+     "von_z": 1670,
+     "bis_z": 2460,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-central-del-paine/713293"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/torre-central-del-paine/713293",
+    "https://publications.americanalpineclub.org/articles/12198817602/South-America-Argentine-Chilean-Patagonia-Central-Tower-of-Paine-South-Southwest-Face-1986"
+   ],
+   "gesucht": [
+    "Abruf https://summitpost.org/torre-central-del-paine/713293",
+    "Torre Central del Paine routes list east face west face south face",
+    "Torre Central Bonington Whillans Kearney Knight South African Riders on the Storm",
+    "Paradigm Shift Una Fina Linea de Locura El Regalo de Mwono Central Tower",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/2701730226",
+    "Abruf https://publications.americanalpineclub.org/articles/12198817602/South-America-Argentine-Chilean-Patagonia-Central-Tower-of-Paine-South-Southwest-Face-1986"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Das AAJ 1988 beschreibt eine italienische Route von 1986 an der Südsüdwestwand, die vom Col zwischen Central und Sur startet und den unteren Teil der Kearney-Knight quert, ob das diese Route ist, steht dort nicht. Fels 8 und Länge sind angenommen. Die Haken Angabe und die Höhen sind angesetzt.  Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TORRE_CENTRAL_DEL_PAINE_ATTEMPT_1940_RUDOLF_WERNER",
+   "name": "Versuch 1940 (Rudolf und Werner)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1940,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Nicht bekannt",
+   "grad_uiaa": "nicht hier",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Versuch 1940 (Rudolf und Werner)",
+     "lat": -50.9523,
+     "lon": -72.9874,
+     "z": 1670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Versuch 1940 (Rudolf und Werner)",
+     "lat": -50.95192,
+     "lon": -72.98741,
+     "z": 1785,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt Versuch 1940 (Rudolf und Werner)",
+     "lat": -50.95154,
+     "lon": -72.98742,
+     "z": 1900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Angesetzter Abschnitt, Verlauf nicht belegt",
+     "von_z": 1670,
+     "bis_z": 1900,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-central-del-paine/713293"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/torre-central-del-paine/713293"
+   ],
+   "gesucht": [
+    "Abruf https://summitpost.org/torre-central-del-paine/713293",
+    "Torre Central del Paine routes list east face west face south face",
+    "Torre Central Bonington Whillans Kearney Knight South African Riders on the Storm",
+    "Paradigm Shift Una Fina Linea de Locura El Regalo de Mwono Central Tower",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/2701730226"
+   ],
+   "offen": "Nur der Name ist belegt. SummitPost nennt als wahrscheinlich ersten Versuch am Turm einen von 1940, bei dem die Deutschen Rudolf und Werner vom Sattel zwischen Central und Sur aufstiegen. Es gibt keinen Bericht. Höhen und Verlauf sind nur angesetzt.",
+   "vor_1963": true,
+   "jahr_genau": "geschätzt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TORRE_CENTRAL_DEL_PAINE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über die Bonington-Whillans",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "erstbegeher": "Chris Bonington und Don Whillans (Großbritannien), 16. Januar 1963, erste Besteigung des Turms; erste freie Begehung Zack Smith und Steve Schneider 2002",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI A2, 600 m (SummitPost); 6b A1, 700 m, 14 Längen (theCrag); frei 5.11 (AAJ 2002)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Bonington-Whillans (Nordgrat, britische Route)",
+     "lat": -50.9473,
+     "lon": -72.9868,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Bonington-Whillans (Nordgrat, britische Route)",
+     "lat": -50.9485,
+     "lon": -72.98713,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Central",
+     "lat": -50.9497,
+     "lon": -72.98747,
+     "z": 2460,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganzer Nordgrat bis zum Gipfel, Risse und Verschneidungen (Gesamtgrad)",
+     "von_z": 1800,
+     "bis_z": 2460,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "B",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/torre-central-del-paine/713293"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/torre-central-del-paine/713293",
+    "https://www.thecrag.com/en/climbing/chile/area/2701730226",
+    "https://pataclimb.com/knowledge/mm_en.html"
+   ],
+   "gesucht": [
+    "Abruf https://summitpost.org/torre-central-del-paine/713293",
+    "Torre Central del Paine routes list east face west face south face",
+    "Torre Central Bonington Whillans Kearney Knight South African Riders on the Storm",
+    "Paradigm Shift Una Fina Linea de Locura El Regalo de Mwono Central Tower",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/2701730226",
+    "Abruf https://pataclimb.com/knowledge/mm_en.html"
+   ],
+   "offen": "Die Bonington-Whillans ist die klassische Route auf den Gipfel und die kürzeste der aufgeführten Routen (600 bis 700 m), die anderen sind Wände von 700 bis 1300 m mit Hakenhilfe. Dass sie die leichteste ist, ist ein Vergleich und keine Angabe einer Quelle. Wegpunkte und Abschnitte sind dieselben wie bei der Bonington-Whillans.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_TORRE_CENTRAL_DEL_PAINE_BONINGTON_WHILLANS_ROUTE"
+  },
+  {
+   "id": "MM_NEU_TORRE_CENTRAL_DEL_PAINE_ABSTIEG",
+   "name": "Üblicher Abstieg durch Abseilen über die Bonington-Whillans zum Col Bich",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "erstbegeher": "Chris Bonington und Don Whillans (Großbritannien), 1963, Abstieg nach Pataclimb auf derselben Route",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen über 600 m zum Col Bich (Pataclimb)",
+   "grad_uiaa": "Fels",
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Col Bich (Scharte zwischen Torre Central und Torre Norte)",
+     "lat": -50.9473,
+     "lon": -72.9868,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Abseilens Bonington-Whillans",
+     "lat": -50.9485,
+     "lon": -72.98713,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Central",
+     "lat": -50.9497,
+     "lon": -72.98747,
+     "z": 2460,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen über die unteren Längen zum Col Bich",
+     "von_z": 1800,
+     "bis_z": 2130,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/knowledge/mm_en.html",
+     "abseilen": true,
+     "hoehe_m": 330
+    },
+    {
+     "name": "Abseilen über die oberen Längen vom Gipfel",
+     "von_z": 2130,
+     "bis_z": 2460,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/knowledge/mm_en.html",
+     "abseilen": true,
+     "hoehe_m": 330
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/knowledge/mm_en.html",
+    "https://publications.americanalpineclub.org/articles/13201212275",
+    "https://www.andeshandbook.org/media/documents/328_chile_aaj2002.pdf"
+   ],
+   "gesucht": [
+    "Abruf https://summitpost.org/torre-central-del-paine/713293",
+    "Torre Central del Paine routes list east face west face south face",
+    "Torre Central Bonington Whillans Kearney Knight South African Riders on the Storm",
+    "Paradigm Shift Una Fina Linea de Locura El Regalo de Mwono Central Tower",
+    "Abruf https://www.thecrag.com/en/climbing/chile/area/2701730226",
+    "Abruf https://pataclimb.com/knowledge/mm_en.html",
+    "Abruf https://publications.americanalpineclub.org/articles/13201212275"
+   ],
+   "offen": "Pataclimb beschreibt das Abseilen über die Bonington-Whillans (600 m) zum Col Bich bei den Traversen, das AAJ 2013 nennt als Abstieg auch die Kearney-Knight zum Sattel unter der Torre Sur. Die Wegpunkte stehen von unten nach oben, der Abstieg läuft in umgekehrter Richtung. Zahl der Abseilstellen und Längen sind aus den Höhen gerechnet und nicht belegt. Der Weg vom Col Bich weiter nach unten ist nicht aufgeführt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
