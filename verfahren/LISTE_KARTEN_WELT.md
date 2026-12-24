@@ -57,7 +57,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 224.1 Central Volcanic Zone, Llullaillaco | 1 | 113 | Copernicus 30 m |
 | [ ] | 225.1 Central Volcanic Zone, Monte Pissis | 2 | 448 | Copernicus 30 m |
 | [ ] | 246.1 Cordillera Occidental | 3 | 493 | Copernicus 30 m |
-| [ ] | 228.1 Central Mexican Volcanoes, Popocatépetl | 2 | 287 | Copernicus 30 m |
+| [x] | 228.1 Central Mexican Volcanoes, Popocatépetl | 2 | 287 | Copernicus 30 m |
 | [x] | 229.1 Central Mexican Volcanoes, Pico de Orizaba | 1 | 113 | Copernicus 30 m |
 | [x] | 230.1 Central Mexican Volcanoes, Nevado de Toluca | 1 | 113 | Copernicus 30 m |
 | [x] | 231.1 Central Mexican Volcanoes, La Malinche | 1 | 113 | Copernicus 30 m |
