@@ -220,7 +220,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 161.1 Devils Tower, 113 km²
 - [x] 256.1 Black Canyon of the Gunnison, 113 km², Gipfel weit weg: North Chasm View Wall 1,7 km
 - [ ] 171.1 Smith Rock State Park, Felsen
-- [ ] 164.1 Damaraland / Spitzkoppe, 113 km²
+- [x] 164.1 Damaraland / Spitzkoppe, 113 km²
 - [x] 155.1 Warrumbungles, 123 km²
 - [ ] 299.1 Hoggar / Ahaggar, 113 km²
 - [ ] 103.1 Cederberg, 250 km²
