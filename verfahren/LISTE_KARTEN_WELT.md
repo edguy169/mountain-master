@@ -298,7 +298,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 
 | | Karte | Ziele | km² | Höhen |
 |---|---|---|---|---|
-| [ ] | 48.1 Neuseeländische Alpen, Aoraki / Mount Cook | 8 | 585 | LINZ Neuseeland 1 m, wo vorhanden |
+| [x] | 48.1 Neuseeländische Alpen, Aoraki / Mount Cook | 8 | 585 | LINZ Neuseeland 1 m, wo vorhanden |
 | [x] | 49.1 Neuseeländische Alpen, Mount Aspiring | 1 | 113 | LINZ Neuseeland 1 m, wo vorhanden |
 | [x] | 50.1 Fiordland | 3 | 507 | LINZ Neuseeland 1 m, wo vorhanden |
 | [x] | 51.1 Neuseeländische Alpen, Mount Whitcombe | 2 | 155 | LINZ Neuseeland 1 m, wo vorhanden |

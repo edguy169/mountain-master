@@ -151,7 +151,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 
 ## Liste E, Neuseeland, Australien, Neuguinea
 
-- [ ] 48.1 Neuseeländische Alpen, Aoraki / Mount Cook, 585 km²
+- [x] 48.1 Neuseeländische Alpen, Aoraki / Mount Cook, 585 km²
 - [x] 49.1 Neuseeländische Alpen, Mount Aspiring, 113 km²
 - [x] 50.1 Fiordland, 507 km², Gipfel weit weg: Sabre Peak 2,2 km
 - [x] 51.1 Neuseeländische Alpen, Mount Whitcombe, 155 km²

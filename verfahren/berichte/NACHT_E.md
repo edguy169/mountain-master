@@ -7,6 +7,7 @@ G3-Chat, begonnen am 24.12.2026 um 22:20 Uhr. Höchstens drei Karten zugleich, j
 | 49.1 Neuseeländische Alpen, Mount Aspiring | 92 | 45.089 | 23, dazu 2 | 15,9 | ja, ja | Alle 23 Routen und beide Hütten neu gelegt. French Ridge Hut lag 2 km, Colin Todd Hut 1,7 km daneben. Südwandrouten lagen auf dem Gletscher vor der Wand, Coxcomb Ridge, Nordostgrat und Shipowner Ridge neben ihrem Grat. Thales liegt jetzt rechts von Shooting Star. | Linien der Südwand sind nach Beschreibung geschätzt, unsicher sind Thales, Leo Hugo und Shooting Thar. Südlich des Bonar Gletschers nur 30 m Höhen. Gipfel im Gelände 3018 m, beschriftet 3033 m. Baumgrenze und Schneegrenze geschätzt. Aspiring Hut liegt außerhalb. |
 | 50.1 Fiordland | 420 | 219.045 | 21, dazu 7 | 61,3 | ja, ja | Sabre Peak lag in der Kartenliste 2,5 km, in der Recherche 500 m falsch (auf dem Marian Peak), berichtigt. Homer Hut, Turners Biwak und der Sattel zwischen Sabre und Marian Peak nach OpenStreetMap und Gelände gesetzt, alle Routen neu auf Grate, Rinnen und Wände gelegt. | Höhen außerhalb des Laserscans aus 20 m Höhenlinien (LINZ). Baumgrenze, Wiese und Schneegrenze geschätzt. Unsicher sind Mitre Peak Nord, Süd und West sowie die Westwand am Tutoko, die Original Traverse ist nur ein Verweis auf den Westgrat. |
 | 51.1 Neuseeländische Alpen, Mount Whitcombe | 117 | 66.794 | 13, dazu 4 | 21,7 | ja, ja | Alle 13 Linien nach Laserhöhen neu gelegt. Der niedrige Gipfel am Mount Whitcombe lag 1,4 km zu weit nördlich, damit auch der Fuß von Originalroute und Leviathan. North West Ridge am Mount Evans beginnt jetzt am McKenzie Col. Smyth Hut und sechs Pässe ergänzt. | Geschätzt sind Baumgrenze 1250 m, Schneegrenze 1900 m und Grauwacke überall. Angenommen sind der Kammweg vom Low Peak zum Hauptgipfel und die Kreuzung von Leviathan mit der Originalroute. Ramsay Face Route am Mount Evans hat keine Linie. Wald an der Rakaia ist wohl Schotter. |
+| 48.1 Neuseeländische Alpen, Aoraki / Mount Cook | 634 | 344.556 | 152, dazu 15 | 91,3 | ja, ja | Fast alle Routen, die Gipfel von Low Peak, Middle Peak und Dampier sowie alle Hütten lagen 100 bis 1000 m daneben und sind berichtigt. An Sheila Face und Gunbarrels war links und rechts vertauscht. Die Grenze läuft von Hand durch die Täler. | Balfour Face, Hidden Face, Hicks Südwand und untere Caroline Face sind im Abstand geschätzt, ebenso die Schiefergrenze und das Sefton Biwak. Gledhill Buttress, Terminator, Tom and Bill haben keine Lage und fehlen in der Karte. |
 
 ## Hängt
 
@@ -17,6 +18,13 @@ Nichts.
 Noch nicht begonnen, kommt nach der Liste.
 
 ## Später nachsehen
+- 48.1, Grenze Grauwacke zu Schiefer westlich des Hauptkamms ist geschätzt, an der geologischen Karte prüfen.
+- 48.1, Lage des Sefton Biwaks (-43.6842, 170.0777) ist nach Beschreibung und Gelände geschätzt.
+- 48.1, Gledhill Buttress, Terminator, Tom and Bill am Mount Cook: Wand und Lage unbekannt, bleiben ohne Linie.
+- 48.1, Balfour Face, Hidden Face, Abel Janszoon Face am Mount Tasman: seitlicher Abstand der Routen geschätzt, Mr Curlys Big Adventure ganz geschätzt.
+- 48.1, Mount Hicks Südwand: Einstiege nach Reihenfolge verteilt, genaue Rinnen an einem Foto prüfen.
+- 48.1, Caroline Face: Lage der unteren Rippe (Clit Route) und der Schneerippe (Miroslav) geschätzt.
+- 48.1, Malte Brun South Face: Linie geschätzt, vermutlich Südwestwand.
 - 51.1, Baumgrenze 1250 m ist geschätzt, genauen Wert für Westland und Canterbury am Hauptkamm nachschlagen
 - 51.1, Schneegrenze 1900 m ist geschätzt, Gleichgewichtslinie von Ramsay Gletscher und Nachbarn nachschlagen
 - 51.1, Gestein überall Grauwacke, Übergang zum Schiefer im Westen in der geologischen Karte nachschlagen
