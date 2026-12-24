@@ -9,7 +9,7 @@ import os,json,numpy as np
 def anwenden(nr,K,A,G,z,dom):
     import quellen,nachbar,hoehen_putzen as HP
     res=float(K['res']);L=quellen.liste(K);np.save(A+'z_roh.npy',z.astype('f4'));z=z.astype('f4')
-    if L[0]=='nasa_hma':z=HP.putzen_nasa(K,A,G,z)
+    if L[0]=='nasa_hma' and os.path.exists(A+'q_nasa.npy') and os.path.exists(quellen.modul('nasa_hma').d.KEY):z=HP.putzen_nasa(K,A,G,z)
     if L[0]=='alaska':z=HP.putzen_alaska(K,A,G,z)
     if K.get('hoehen')=='copernicus_wand' or K.get('wandform') is not None:
         import wandform,cv2

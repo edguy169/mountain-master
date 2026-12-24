@@ -106,7 +106,7 @@ def orte(K,arten=('huette','scharte')):
             if (p['art']=='huette')!=(art in ('huette',)) and not (p['art']=='scharte' and art=='scharte'):continue
             if any(passt(p['name'],n) for n in na):
                 m=meter((la,lo),(a,b))
-                if best is None or m<best[0]:best=(m,na[0],a,b)
+                if best is None or m<best[0]:best=(m,next(n for n in na if passt(p['name'],n)),a,b)
         g,s=(300,150) if p['art']=='huette' else (400,200)
         if L is None:e['urteil']='ohne Netz'
         elif best is None:e['urteil']='ohne Treffer'

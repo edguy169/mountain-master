@@ -871,7 +871,7 @@ class Massiv:
                 for q in alle:
                     if any(o is not q and o[1]['id']==q[1]['id'] and o[1]['_t'][0]>q[1]['_t'][0] for o in alle):continue      # mehrere Stuecke in dieser Einheit: verglichen wird das letzte mit den Feldern aller
                     k_=(q[0]['ziel'],frozenset(f for o in alle if o[1]['id']==q[1]['id'] for f in o[2]))
-                    if k_ in seh and ((q[1]['_ganz'] and seh[k_][1]['_ganz']) or (q[1]['_fremd'] is not None and q[1]['_fremd']==seh[k_][1]['_fremd'])):paar=(seh[k_],q);break
+                    if k_ in seh and (s.K.get('ausschnitt') or (q[1]['_ganz'] and seh[k_][1]['_ganz']) or (q[1]['_fremd'] is not None and q[1]['_fremd']==seh[k_][1]['_fremd'])):paar=(seh[k_],q);break
                     seh.setdefault(k_,q)
                 if paar is None:return
                 x=max(paar,key=guete) if guete(paar[0])!=guete(paar[1]) else paar[1];o=paar[0] if x is paar[1] else paar[1];ausweichen(x,'gleiche Felder wie „%s“'%o[1]['name'])
