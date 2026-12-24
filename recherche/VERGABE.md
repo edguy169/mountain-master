@@ -7,7 +7,7 @@ Jeder Block bekommt einen eigenen Chat mit eigenem Prompt vom Auftraggeber. Ein 
 | L Abenteuer | `recherche/LISTE_ABENTEUER.md` | ohne Südpol, den macht der Chat Muster. Format „Abenteuer (P331)“, prüfen mit `recherche/pruefen_abenteuer.py` | fertig am 24.12.2026, 20 Ziele mit 20 Einträgen, 0 neu gefundene Routen |
 | M1 Europa | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
 | M2 Klettergärten weltweit | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
-| M3 Afrika und Nahost | `recherche/LISTE_WELT.md` | ohne 162.1 Wadi Rum, macht der Chat Muster | freigegeben 24.12.2026, eigener Prompt |
+| M3 Afrika und Nahost | `recherche/LISTE_WELT.md` | ohne 162.1 Wadi Rum, macht der Chat Muster | fertig 24.12.2026 ohne Wadi Rum: 12 Ziele, 112 Einträge, 51 neu gefundene Routen |
 | M4 Asien 1 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
 | M5 Asien 2 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
 | M6 Asien 3 | `recherche/LISTE_WELT.md` |  | fertig am 24.12.2026, 13 Ziele mit 92 Einträgen, 44 neu gefundene Routen (dazu je Ziel leichtester Weg und Abstieg) |
