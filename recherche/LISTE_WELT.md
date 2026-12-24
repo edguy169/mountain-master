@@ -887,7 +887,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 123.1 Principal Cordillera, Cerro Juncal (2 Ziele, 4 Einträge)
 
-- [ ] Cerro Juncal (5953 m), 2, `recherche/massiv_98/OBJ_ANDES_PRINCIPAL_CORDILLERA_CERRO_JUNCAL.json`
+- [x] Cerro Juncal (5953 m), 2, `recherche/massiv_98/OBJ_ANDES_PRINCIPAL_CORDILLERA_CERRO_JUNCAL.json`
 - [ ] Cerro El Plomo (5424 m), 2, `recherche/massiv_98/OBJ_ANDES_PRINCIPAL_CORDILLERA_CERRO_EL_PLOMO.json`
 
 ### Stück 93.1 Cordón del Plata (2 Ziele, 0 Einträge)
