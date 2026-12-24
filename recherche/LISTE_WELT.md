@@ -693,7 +693,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 84.1 Kanadische Rockies, Mount Edith Cavell (1 Ziele, 4 Einträge)
 
-- [ ] Mount Edith Cavell (3363 m), 4, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_EDITH_CAVELL.json`
+- [x] Mount Edith Cavell (3363 m), 4, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_EDITH_CAVELL.json`
 
 ### Stück 79.1 Kanadische Rockies, Mount Robson (1 Ziele, 10 Einträge)
 

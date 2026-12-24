@@ -4,7 +4,7 @@
  "hoehe": 3363,
  "lat": 52.66731,
  "lon": -118.05719,
- "offen": "Laut Mountain Project gibt es noch weitere Routen in der Nordwand, dort nicht einzeln genannt. theCrag und weitere Quellen dazu sind noch zu lesen.",
+ "offen": "Zur Wintervariante am Colorado Spur gibt es keine Angaben, sie ist nicht eingetragen. In der Liste von montblanclines.com stehen noch Routen auf Nachbarbergen.",
  "gestein": [
   {
    "was": "Ostgrat",
@@ -481,7 +481,7 @@
     "https://summitpost.org/mount-edith-cavell/151108",
     "https://www.lamountaineers.org/NAC/browserf/climbs/edithcer/beta.htm"
    ],
-   "offen": "SummitPost nennt Kain und Hickson, August 1924. lamountaineers.org nennt L. Coolidge, G. Higginson, J.E. Johnson und A. Stretch im selben Monat. Linie folgt dem kartierten Weg.",
+   "offen": "SummitPost nennt Kain und Hickson, August 1924. lamountaineers.org und montblanclines.com nennen Coolidge, Higginson, Johnson und eine vierte Person (August oder Juli 1924). Linie folgt dem kartierten Weg.",
    "jahr_genau": "belegt",
    "verlauf": "gelaende"
   },
@@ -910,6 +910,1085 @@
    "offen": "31. Juli und 1. August 1967 mit einem Biwak. Endet auf dem Ostgipfel. Linie nach dem Bericht geschätzt.",
    "jahr_genau": "belegt",
    "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_EDITH_CAVELL_OSTGRAT_VARIANTE",
+   "name": "Ostgrat, Variante",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2010,
+   "erstbegeher": "C. Geisler, E. Walsh",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "D- M5",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz unter der Nordwand",
+     "lat": 52.68069,
+     "lon": -118.04401,
+     "z": 1887,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cavell Meadows",
+     "lat": 52.67217,
+     "lon": -118.02697,
+     "z": 2097,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneehang unter dem Sattel",
+     "lat": 52.66842,
+     "lon": -118.02522,
+     "z": 2282,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostgrats",
+     "lat": 52.66785,
+     "lon": -118.03221,
+     "z": 2659,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Gratabschnitt",
+     "lat": 52.66727,
+     "lon": -118.03846,
+     "z": 2903,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler oberer Grat",
+     "lat": 52.66775,
+     "lon": -118.0479,
+     "z": 3021,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Variante am oberen Ostgrat",
+     "lat": 52.6681,
+     "lon": -118.049,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stufen unter dem Ostgipfel",
+     "lat": 52.66715,
+     "lon": -118.05072,
+     "z": 3209,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel",
+     "lat": 52.66692,
+     "lon": -118.05305,
+     "z": 3294,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Edith Cavell",
+     "lat": 52.66731,
+     "lon": -118.05719,
+     "z": 3363,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wanderweg durch die Wiesen",
+     "von_z": 1887,
+     "bis_z": 2097,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-iii-5-3/805693"
+    },
+    {
+     "name": "Moräne",
+     "von_z": 2097,
+     "bis_z": 2282,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-iii-5-3/805693"
+    },
+    {
+     "name": "Schneehang links zum Sattel",
+     "von_z": 2282,
+     "bis_z": 2659,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-iii-5-3/805693"
+    },
+    {
+     "name": "Leichte Stufen und Rinnen",
+     "von_z": 2659,
+     "bis_z": 2903,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-iii-5-3/805693"
+    },
+    {
+     "name": "Gratrücken und Band",
+     "von_z": 2903,
+     "bis_z": 3021,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-iii-5-3/805693"
+    },
+    {
+     "name": "Abzweig der Variante, Mixedlänge",
+     "von_z": 3021,
+     "bis_z": 3120,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+    },
+    {
+     "name": "Zurück auf den Grat",
+     "von_z": 3120,
+     "bis_z": 3209,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+    },
+    {
+     "name": "Schneeflecken am Grat",
+     "von_z": 3209,
+     "bis_z": 3294,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-iii-5-3/805693"
+    },
+    {
+     "name": "Wechtenwulst und breiter Gipfelgrat",
+     "von_z": 3294,
+     "bis_z": 3363,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-ridge-iii-5-3/805693"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.montblanclines.com/products/mount-edith-cavell-north-face (East Ridge Variant)"
+   ],
+   "quellen": [
+    "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+   ],
+   "offen": "Wo die Variante vom Ostgrat abweicht, steht nirgends. Die Stelle ist geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_EDITH_CAVELL_EAST_SUMMIT_VARIANTE",
+   "name": "Ostgipfel Nordwand, Variante",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1971,
+   "erstbegeher": "M. Galbraith, B. McKeith, I. Rowe, J. Sterner",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "TD 5.8",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz unter der Nordwand",
+     "lat": 52.68069,
+     "lon": -118.04401,
+     "z": 1887,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel Nordwand, Variante, Punkt 1",
+     "lat": 52.67412,
+     "lon": -118.052,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel Nordwand, Variante, Punkt 2",
+     "lat": 52.67242,
+     "lon": -118.052,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel Nordwand, Variante, Punkt 3",
+     "lat": 52.66962,
+     "lon": -118.052,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel Nordwand, Variante, Punkt 4",
+     "lat": 52.66852,
+     "lon": -118.052,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel",
+     "lat": 52.66692,
+     "lon": -118.05305,
+     "z": 3294,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen zum Wandfuß",
+     "von_z": 1887,
+     "bis_z": 2150,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+    },
+    {
+     "name": "Unterer Fels",
+     "von_z": 2150,
+     "bis_z": 2500,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+    },
+    {
+     "name": "Steiler Mittelteil",
+     "von_z": 2500,
+     "bis_z": 2900,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "von_z": 2900,
+     "bis_z": 3100,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3100,
+     "bis_z": 3294,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.montblanclines.com/products/mount-edith-cavell-north-face (East Summit Variant)"
+   ],
+   "quellen": [
+    "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+   ],
+   "offen": "Nur Name, Grad, Jahr und Namen belegt. Lage in der Wand und Abschnitte geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_EDITH_CAVELL_COLORADO_SPUR",
+   "name": "Colorado Spur",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1978,
+   "erstbegeher": "Jon Krakauer, Mark Hesse, Joe Hladock",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "V, TD 5.7, Eis bis 75 Grad",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz unter der Nordwand",
+     "lat": 52.68069,
+     "lon": -118.04401,
+     "z": 1887,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colorado Spur, Punkt 1",
+     "lat": 52.67382,
+     "lon": -118.0508,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colorado Spur, Punkt 2",
+     "lat": 52.67182,
+     "lon": -118.0508,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colorado Spur, Punkt 3",
+     "lat": 52.66992,
+     "lon": -118.0508,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colorado Spur, Punkt 4",
+     "lat": 52.66852,
+     "lon": -118.0508,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel",
+     "lat": 52.66692,
+     "lon": -118.05305,
+     "z": 3294,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen zum Wandfuß",
+     "von_z": 1887,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-edith-cavell-north-face-two-new-routes/"
+    },
+    {
+     "name": "Mittlere Eiszunge des Angel Gletschers",
+     "von_z": 2200,
+     "bis_z": 2500,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-edith-cavell-north-face-two-new-routes/"
+    },
+    {
+     "name": "Seichte Rinnen",
+     "von_z": 2500,
+     "bis_z": 2800,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-edith-cavell-north-face-two-new-routes/"
+    },
+    {
+     "name": "Eis",
+     "von_z": 2800,
+     "bis_z": 3050,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-edith-cavell-north-face-two-new-routes/"
+    },
+    {
+     "name": "Obere Wand am Seil",
+     "von_z": 3050,
+     "bis_z": 3294,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-edith-cavell-north-face-two-new-routes/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-edith-cavell-north-face-two-new-routes/ (Krakauer, Hesse, Hladock)",
+    "Seite geöffnet https://www.montblanclines.com/products/mount-edith-cavell-north-face (Colorado Spur)"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-edith-cavell-north-face-two-new-routes/",
+    "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+   ],
+   "offen": "Start links oben am Angel Gletscher, endet auf dem Ostgipfel, das ist belegt. Die genaue Linie ist geschätzt. Es gibt auch eine Wintervariante, zu der nirgends Angaben stehen.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_EDITH_CAVELL_MCKEITH_SPUR",
+   "name": "McKeith Spur",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1978,
+   "erstbegeher": "Harry Kent, Larry Bruce",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "V, 5.7, Eis 50 bis 60 Grad",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz unter der Nordwand",
+     "lat": 52.68069,
+     "lon": -118.04401,
+     "z": 1887,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "McKeith Spur, Punkt 1",
+     "lat": 52.67521,
+     "lon": -118.055,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "McKeith Spur, Punkt 2",
+     "lat": 52.67271,
+     "lon": -118.055,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "McKeith Spur, Punkt 3",
+     "lat": 52.66991,
+     "lon": -118.055,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "McKeith Spur, Punkt 4",
+     "lat": 52.66881,
+     "lon": -118.055,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "McKeith Spur, Punkt 5",
+     "lat": 52.66771,
+     "lon": -118.055,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Edith Cavell",
+     "lat": 52.66731,
+     "lon": -118.05719,
+     "z": 3363,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen zum Wandfuß",
+     "von_z": 1887,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-edith-cavell-north-face-two-new-routes/"
+    },
+    {
+     "name": "Eiszunge des Angel Gletschers",
+     "von_z": 2200,
+     "bis_z": 2500,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-edith-cavell-north-face-two-new-routes/"
+    },
+    {
+     "name": "Unteres Drittel mit Felsriegel",
+     "von_z": 2500,
+     "bis_z": 2900,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-edith-cavell-north-face-two-new-routes/"
+    },
+    {
+     "name": "Deutlicher Sporn",
+     "von_z": 2900,
+     "bis_z": 3150,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-edith-cavell-north-face-two-new-routes/"
+    },
+    {
+     "name": "Steiler Eishang, 90 Meter",
+     "von_z": 3150,
+     "bis_z": 3300,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-edith-cavell-north-face-two-new-routes/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3300,
+     "bis_z": 3363,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-edith-cavell-north-face-two-new-routes/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-edith-cavell-north-face-two-new-routes/ (McKeith Spur)",
+    "Seite geöffnet https://www.montblanclines.com/products/mount-edith-cavell-north-face (McKeith Spur)"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-edith-cavell-north-face-two-new-routes/",
+    "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+   ],
+   "offen": "Rechts der Route von 1967. Ob der Haupt- oder der Ostgipfel gemeint ist, steht nicht eindeutig da. Linie geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_EDITH_CAVELL_IWAHIBARI",
+   "name": "Iwahibari Route",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1978,
+   "erstbegeher": "S. Kamimura, S. Oda, S. Sato",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "TD 5.6",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz unter der Nordwand",
+     "lat": 52.68069,
+     "lon": -118.04401,
+     "z": 1887,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Iwahibari Route, Punkt 1",
+     "lat": 52.67491,
+     "lon": -118.054,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Iwahibari Route, Punkt 2",
+     "lat": 52.67301,
+     "lon": -118.054,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Iwahibari Route, Punkt 3",
+     "lat": 52.67051,
+     "lon": -118.054,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Iwahibari Route, Punkt 4",
+     "lat": 52.66881,
+     "lon": -118.054,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Iwahibari Route, Punkt 5",
+     "lat": 52.66771,
+     "lon": -118.054,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Edith Cavell",
+     "lat": 52.66731,
+     "lon": -118.05719,
+     "z": 3363,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen zum Wandfuß",
+     "von_z": 1887,
+     "bis_z": 2150,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+    },
+    {
+     "name": "Unterer Teil",
+     "von_z": 2150,
+     "bis_z": 2450,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+    },
+    {
+     "name": "Wandmitte",
+     "von_z": 2450,
+     "bis_z": 2800,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2800,
+     "bis_z": 3100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+    },
+    {
+     "name": "Eisfeld",
+     "von_z": 3100,
+     "bis_z": 3280,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3280,
+     "bis_z": 3363,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.montblanclines.com/products/mount-edith-cavell-north-face (Iwahibari Route)"
+   ],
+   "quellen": [
+    "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+   ],
+   "offen": "Nur Name, Grad, Jahr und Namen belegt. Lage in der Wand und Abschnitte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_EDITH_CAVELL_TOMOESQUE",
+   "name": "Tomoesque",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1991,
+   "erstbegeher": "R. Cordery-Cotter",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "TD 5.8 M5, bis 90 Grad",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz unter der Nordwand",
+     "lat": 52.68069,
+     "lon": -118.04401,
+     "z": 1887,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tomoesque, Punkt 1",
+     "lat": 52.67571,
+     "lon": -118.0563,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tomoesque, Punkt 2",
+     "lat": 52.67271,
+     "lon": -118.0563,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tomoesque, Punkt 3",
+     "lat": 52.67021,
+     "lon": -118.0563,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tomoesque, Punkt 4",
+     "lat": 52.66881,
+     "lon": -118.0563,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tomoesque, Punkt 5",
+     "lat": 52.66771,
+     "lon": -118.0563,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Edith Cavell",
+     "lat": 52.66731,
+     "lon": -118.05719,
+     "z": 3363,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen zum Wandfuß",
+     "von_z": 1887,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+    },
+    {
+     "name": "Unterer Teil",
+     "von_z": 2200,
+     "bis_z": 2500,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+    },
+    {
+     "name": "Senkrechtes Eis und Mixed",
+     "von_z": 2500,
+     "bis_z": 2850,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+    },
+    {
+     "name": "Mixed",
+     "von_z": 2850,
+     "bis_z": 3150,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+    },
+    {
+     "name": "Oberes Eisfeld",
+     "von_z": 3150,
+     "bis_z": 3300,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3300,
+     "bis_z": 3363,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.montblanclines.com/products/mount-edith-cavell-north-face (Tomoesque)"
+   ],
+   "quellen": [
+    "https://www.montblanclines.com/products/mount-edith-cavell-north-face"
+   ],
+   "offen": "Die Liste nennt September 1991, dazu in Klammern C. Grissom und N. Sanford mit 1987 und Fragezeichen. Lage in der Wand und Abschnitte geschätzt.",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_MOUNT_EDITH_CAVELL_LEICHTESTER_WEG",
