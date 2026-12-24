@@ -1,6 +1,6 @@
 # Bericht RED-C, Fehler im Code
 
-Geprüft ist der feste Stand `b8935ad`, am 24.12.2026. Zwischenstand, Punkt 9 läuft noch. Am Spiel, an den Daten und am Konzept ist nichts geändert. Jeder Fund ist wirklich ausgelöst, die eigenen Prüfprogramme liegen außerhalb des Projekts.
+Geprüft ist der feste Stand `b8935ad`, am 24.12.2026. Alle neun Punkte sind durch. Nach Punkt 8 gab es einen Zwischenstand, nicht nach jedem Punkt. Am Spiel, an den Daten und am Konzept ist nichts geändert. Jeder Fund ist wirklich ausgelöst, die eigenen Prüfprogramme liegen außerhalb des Projekts.
 
 | Schwere | Zahl der Funde |
 |---|---|
@@ -14,6 +14,7 @@ Geprüft ist der feste Stand `b8935ad`, am 24.12.2026. Zwischenstand, Punkt 9 l�
 2. **A2.** Wer in den Einstellungen das Spiel schließt oder speichert, kommt nach dem Laden nicht mehr in seine laufende Tour.
 3. **A3.** Der Windschutz von Lagern sucht auf der falschen Seite, Norden und Süden sind vertauscht. Am Eiger ist jeder fünfte Lagerplatz falsch, im Yosemite-Tal mehr als jeder vierte.
 4. **A4.** Lässt sich ein Spielstand nur halb lesen, ist danach das laufende Spiel ein Gemisch aus beiden.
+5. **Punkt 9.** Von 60 verdrehten Stellen im Code fielen 27 keiner einzigen Prüfung auf.
 
 ## A
 
@@ -22,7 +23,7 @@ Geprüft ist der feste Stand `b8935ad`, am 24.12.2026. Zwischenstand, Punkt 9 l�
 - **Eingabe** Eiger 1966, zwei Leute mit Können 5 warten ab 6 Uhr zwölf Stunden. Nach dem Treffer rufen die Überlebenden sofort wieder `Warte` auf, für einen Bruchteil einer Sekunde.
 - **Ergebnis** Feld 551 am 02.07.1966, um 15,864 Uhr Steinschlag, schwer verletzt. Beim Weitermachen um 15,864 Uhr wieder Steinschlag, schwer verletzt. So war es bei 341 von 341 Steinschlägen, 97 von 97 Eisschlägen und einer von einer Lawine von oben.
 - **Soll** Ein Stein trifft einmal.
-- **Folge** Fast jeder schwere Treffer zählt doppelt. Beim Eisschlag würfeln beim zweiten Mal alle Überlebenden neu, ob sie sterben. Das macht Steine und Eis tödlicher, als die Karte sagt.
+- **Folge** Nach jedem schweren Treffer bleiben die anderen dort, um zu helfen oder zu entscheiden. Dann trifft es sofort wieder. Beim Eisschlag würfeln dabei alle Überlebenden noch einmal, ob sie sterben. Gehen sie dagegen eine Stelle mit mehreren Feldern neu an und lag der Treffer weiter hinten, passiert es nicht.
 
 ### A2. Aus den Einstellungen gespeichert, die Tour ist nicht mehr erreichbar
 - **Stelle** `kern/Seiten/SpielkernSeiten.cs:47` und `:54`, `kern/Seiten/SeitenHilfe.cs:113` bis `120`. Gespeichert wird nur die Seite, nicht wohin „Zurück“ führt.
@@ -165,7 +166,7 @@ Geprüft ist der feste Stand `b8935ad`, am 24.12.2026. Zwischenstand, Punkt 9 l�
 | 6 Zufall gegen Chance | 44 Stellen mit 8 Arten zu gehen, je bis 3.000 Würfe, dazu Lawine, Spalte, Griff, Verirren und Abseilen einzeln mit bis zu 400.000 | Bei einem Versuch und hoher Chance stimmen Steine, Eis, Lawinen, Spalten, Wechten und Blitz für die, die vorn gehen. Abweichungen B7, C1, C3, C4 |
 | 7 Jede Route | Alle 138 Routen in beiden Karten hinauf und hinunter, 1963 und 2020 | Alle 124 mit Linie kommen durch, längste Rechnung 0,2 s. 14 haben keine Linie |
 | 8 Tempo und Speicher | 600 Touren über 30 Jahre | siehe unten |
-| 9 Prüfungen | 21 Stellen verdreht | 4 unbemerkt, siehe unten |
+| 9 Prüfungen | 60 Stellen verdreht | 27 unbemerkt, siehe unten |
 
 ### Punkt 8, Tempo und Speicher
 
@@ -181,34 +182,73 @@ Nichts wächst schneller als die Zahl der Leute. 300 Schritte am Berg fassen kei
 
 ### Punkt 9, Prüfungen, die nichts prüfen
 
-21 Stellen verdreht. 14 fielen bei den 204 Prüfungen auf, 3 nur beim Vergleich mit Python (`proben`), **4 blieben unbemerkt**.
+60 Stellen verdreht. 29 fielen bei den 204 Prüfungen auf, 4 nur beim Vergleich mit Python (`proben`), **27 blieben unbemerkt**.
 
 | Nr. | Stelle | Was verdreht wurde | Aufgefallen |
 |---|---|---|---|
 | 1 | `Welt/Schnee.cs:279` | Steiler Hang behält vollen Neuschnee | nur beim Vergleich mit Python |
-| 2 | `Welt/Wetter.cs:200` | Nacht wärmer als Tag | ja, Wetter Licht Last und Ausruestung aendern die Summe |
+| 2 | `Welt/Wetter.cs:200` | Nacht wärmer als Tag | ja, Wetter Licht Last und Ausrüstung ändern die Summe |
 | 3 | `Welt/Vorhersage.cs:51` | Risikoeinschätzung macht Vorhersage schlechter | ja, Vorhersage stimmt so oft wie im Konzept |
 | 4 | `Welt/Tageslicht.cs:11` | Sommer und Winter beim Licht vertauscht | ja, Tageslicht wie im Konzept |
-| 5 | `Welt/Umkreis.cs:46` | Umkreis 5 % zu groß | ja, In der Naehe findet dasselbe wie alles durchsehen |
+| 5 | `Welt/Umkreis.cs:46` | Umkreis 5 % zu groß | ja, In der Nähe findet dasselbe wie alles durchsehen |
 | 6 | `Welt/Sicht.cs:49` | Grat darf 60 m im Weg stehen | nur beim Vergleich mit Python |
-| 7 | `Welt/EigeneKarte.cs:159` | Erzähltes nicht eine Stufe schlechter | ja, Klettern Zuschauen Bilder und Erzaehlen |
+| 7 | `Welt/EigeneKarte.cs:159` | Erzähltes nicht eine Stufe schlechter | ja, Klettern Zuschauen Bilder und Erzählen |
 | 8 | `Welt/Lernen.cs:48` | Schlechte Sicht egal beim Klettern | **nein** |
 | 9 | `Welt/Wegsuche.cs:289` | Weniger Lager weniger gefährlich | nur beim Vergleich mit Python |
 | 10 | `Welt/Gelaende.cs:163` | Höhenunterschied rückwärts falsches Vorzeichen | ja, Nachbarn gelten in beide Richtungen |
 | 11 | `Bewegung/Bewegungsregeln.cs:154` | Kürzere Gehzeit zählt ganz | ja, Gehzeiten wie im Konzept |
 | 12 | `Bewegung/Bewegungsregeln.cs:206` | Nervenabzug verkehrt | ja, Chance an einer Stelle wie im Konzept |
-| 13 | `Bewegung/Stellenrechnung.cs:95` | Abklettern leichter | ja, Gefragt und gewuerfelt passen zusammen |
-| 14 | `Bewegung/Stellenrechnung.cs:92` | Dunkel bekannt und unbekannt vertauscht | ja, Wetter Licht Last und Ausruestung aendern die Summe |
+| 13 | `Bewegung/Stellenrechnung.cs:95` | Abklettern leichter | ja, Gefragt und gewürfelt passen zusammen |
+| 14 | `Bewegung/Stellenrechnung.cs:92` | Dunkel bekannt und unbekannt vertauscht | ja, Wetter Licht Last und Ausrüstung ändern die Summe |
 | 15 | `Bewegung/Stellenrechnung.cs:186` | Höhe halb bergauf statt bergab | ja, Tiefer Schnee und Spur am Gletscher |
-| 16 | `Bewegung/Sicherung.cs:64` | Stand hängt nur an einem Teil | ja, Alte Woche so schnell wie junge und ohne Dateien |
+| 16 | `Bewegung/Sicherung.cs:64` | Stand hängt nur an einem Teil | **nein** |
 | 17 | `Bewegung/Sicherung.cs:157` | Ohne Seil, Höhe über Boden egal | ja, Was zwischen beiden liegt |
 | 18 | `Bewegung/Unterwegs.cs:55` | Verirren nachts nicht häufiger | **nein** |
 | 19 | `Bewegung/Unterwegs.cs:127` | Ziehen bringt nichts | ja, Was zwischen beiden liegt |
 | 20 | `Bewegung/Unterwegs.cs:251` | Einzeln queren hilft in der Aussicht nicht | **nein** |
 | 21 | `Bewegung/UnterwegsWurf.cs:214` | Seil leidet nie | **nein** |
+| 22 | `Bewegung/UnterwegsWurf.cs:109` | Große Wechte reißt öfter beide mit | **nein** |
+| 23 | `Bewegung/UnterwegsWurf.cs:142` | Blitz, mittel zählt schwer | **nein** |
+| 24 | `Bewegung/UnterwegsWurf.cs:249` | Abseilen zu fünft so schnell wie zu zweit | **nein** |
+| 25 | `Bewegung/Fixseile.cs:89` | Fixseil altert im Eisbruch normal | **nein** |
+| 26 | `Gefahren/Gefahrenlage.cs:85` | Steinschlag doppelt auch am Abend | **nein** |
+| 27 | `Gefahren/Gefahrenlage.cs:94` | Randkluft zählt nicht als ganze Stelle | ja, Bruchharsch Randkluft und Wechsel der Sicherung |
+| 28 | `Gefahren/Treffer.cs:68` | Bestes statt schlechtestes Suchgerät | **nein** |
+| 29 | `Gefahren/Wechten.cs:32` | Wechte nach dem Sturm sofort wieder fest | **nein** |
+| 30 | `Gefahren/Treffer.cs:117` | Hinausklettern wird nicht schwerer | ja, Aus der Spalte kommen |
+| 31 | `Koerper/Koerperregeln.cs:176` | Fehlversuch kostet keine Kraft | ja, Gehen und Klettern kosten Energie wie in der Tabelle |
+| 32 | `Koerper/Koerperregeln.cs:248` | Ohne Essen gleiche Erholung | **nein** |
+| 33 | `Koerper/Abzuege.cs:113` | Dauerschäden am selben Teil zählen doppelt | ja, Heilen Rückfall und Dauerschaden |
+| 34 | `Koerper/Abzuege.cs:138` | Schlechte Verfassung kostet nichts | ja, Wer müde ist klettert schlechter |
+| 35 | `Koerper/Hoehe.cs:51` | Tagsüber oben zählt wie schlafen | **nein** |
+| 36 | `Koerper/Kaelte.cs:52` | Biwaksack hilft nicht gegen Frost | ja, Die Tabellen der Kälte |
+| 37 | `Koerper/Krankheiten.cs:116` | Infarkt über 8.000 m nicht häufiger | **nein** |
+| 38 | `Koerper/Krankheiten.cs:138` | Zwei Gifte nicht schlimmer | ja, Tabletten |
+| 39 | `Koerper/Verletzungen.cs:87` | Alter Helm so gut wie neuer | ja, Welche Verletzung ein Sturz oder Treffer bringt |
+| 40 | `Koerper/Verletzungen.cs:292` | Pflege heilt nicht schneller | ja, Heilen Rückfall und Dauerschaden |
+| 41 | `Koerper/Verletzungen.cs:222` | Versorgt hält nicht länger durch | ja, Sturm auf 8300 m mit einem Verletzten |
+| 42 | `Lager/Lager.cs:263` | Abdecken hilft nicht | **nein** |
+| 43 | `Lager/Lager.cs:267` | Seile im Lager altern nicht | **nein** |
+| 44 | `Lager/Lagerregeln.cs:156` | Windrichtung **berichtigt** (A3), die Prüfungen merken den Unterschied nicht | **nein** |
+| 45 | `Lager/Lagerplaner.cs:160` | Flaschen für die Nacht zu knapp | ja, Was in den Lagern liegen muss |
+| 46 | `Lager/Packliste.cs:126` | Auslaufpreis gilt nicht | **nein** |
+| 47 | `Kletterer/Teamwahl.cs:71` | Große Wand erst ab 900 m | ja, Jede Route in Yosemite bekommt ein passendes Team |
+| 48 | `Kletterer/Startregeln.cs:50` | Kader Grenze ein Jahr verschoben | **nein** |
+| 49 | `Bewegung/Steckend.cs:110` | Haken ein Jahr früher weg | ja, Beliebt und vierzig Jahre niemand |
+| 50 | `Bewegung/Seilschaften.cs:68` | Beim Seillegen tragen alle nach | nur beim Vergleich mit Python |
+| 51 | `Seiten/Formate.cs:64` | Mittag heißt 0 pm | **nein** |
+| 52 | `Koerper/Sauerstoff.cs:43` | Flasche zeigt eine Stufe zu wenig | ja, Die Flasche reicht gut fünf Stunden und geht dann aus |
+| 53 | `Gefahren/Kletternde.cs:50` | Falllinie bei Steinen von oben gespiegelt | ja, Steine von oben |
+| 54 | `Koerper/SpielkernKoerper.cs:50` | Helm kommt beim Körper nicht an | **nein** |
+| 55 | `Koerper/SpielkernKoerper.cs:50` | Wetter in doppelter Höhe | **nein** |
+| 56 | `Welt/Weltjahr.cs:89` | Hütten stehen schon vor dem Bau | ja, Orte und Hochträger nach Jahr |
+| 57 | `Bewegung/UnterwegsWurf.cs:309` | Wer sichert, steht nie still | **nein** |
+| 58 | `Koerper/Koerperregeln.cs:217` | Stunden über 8.000 m zählen nicht | **nein** |
+| 59 | `Bewegung/Stellenrechnung.cs:81` | Brüchiger Fels nicht schwerer | **nein** |
+| 60 | `Kletterer/Vorlagen.cs:36` | Frauenanteil 1980 falsch | **nein** |
 
 
-Jede unbemerkte Stelle ist eine Lücke in den Prüfungen, kein Fehler im Spiel. Gezählt sind sie hier und nicht oben in der Tabelle. A3 gehört auch dazu, dort ist der Fehler echt und keine Prüfung schlägt an.
+Jede unbemerkte Stelle ist ein Fund, eine Lücke in den Prüfungen, aber kein Fehler im Spiel. Gezählt sind sie hier und nicht oben in der Tabelle. Am dünnsten geprüft sind Zufälle am Berg (Blitz, Wechten, Seil, Suchgerät, Verirren), das Altern von Lagern und Seilen und die Übergabe vom Weg an den Körper. Dort kam nicht einmal der Helm oder das Wetter in doppelter Höhe jemandem komisch vor (Nr. 54 und 55). Prüfungen, die nur die Zeit messen, sind nicht mitgezählt, siehe C12.
 
 ## Vermutungen, nicht ausgelöst oder nicht sicher ein Fehler
 
