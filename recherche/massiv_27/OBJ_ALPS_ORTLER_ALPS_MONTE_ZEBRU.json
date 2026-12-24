@@ -83,7 +83,7 @@
    "grad_original": "PD, Fels I bis II, Eis bis 40 Grad",
    "grad_uiaa": 2,
    "wert_fels": 2,
-   "wert_eis": 3,
+   "wert_eis": 4,
    "mixed": false,
    "linie_art": "grat",
    "vor_1963": true,
@@ -93,20 +93,27 @@
      "lat": 46.48056,
      "lon": 10.54056,
      "z": 2877,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel über der Hütte",
+     "lat": 46.4822,
+     "lon": 10.5412,
+     "z": 2975,
      "genau": "geschätzt"
     },
     {
-     "name": "Zebrùferner",
+     "name": "Ende des Moränenpfads am flacheren Gletscher",
      "lat": 46.48833,
      "lon": 10.54556,
-     "z": 3189,
+     "z": 3100,
      "genau": "geschätzt"
     },
     {
-     "name": "Oberes Gletscherbecken",
+     "name": "Oberes Gletscherbecken unter dem Ortlerpass",
      "lat": 46.49306,
      "lon": 10.54278,
-     "z": 3447,
+     "z": 3380,
      "genau": "geschätzt"
     },
     {
@@ -114,13 +121,13 @@
      "lat": 46.49722,
      "lon": 10.54722,
      "z": 3527,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
-     "name": "Gratschulter am Westgrat",
+     "name": "Schulter am Westgrat",
      "lat": 46.49333,
      "lon": 10.54611,
-     "z": 3609,
+     "z": 3640,
      "genau": "geschätzt"
     },
     {
@@ -128,103 +135,137 @@
      "lat": 46.49333,
      "lon": 10.54806,
      "z": 3735,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Steig über Geröll auf den Rücken",
+     "name": "Steig nördlich der Hütte rund 100 m hinauf in einen Sattel, an der Abzweigung links",
      "von_z": 2877,
-     "bis_z": 3189,
+     "bis_z": 2975,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
      "steil_grad": 30,
-     "griffe": 1,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.planetmountain.com/Ice/cascate/itinerari/scheda.php?lang=ita&id_itinerario=1574&id_tipologia=39"
+     "quelle": "https://summitpost.org/normal-route-monte-zebr/165954"
     },
     {
-     "name": "Zebrùferner mit Spalten",
-     "von_z": 3189,
-     "bis_z": 3447,
-     "baustein": "Flacher Gletscher",
-     "fels": 0,
-     "eis": 1,
-     "steil_grad": 30,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://www.planetmountain.com/Ice/cascate/itinerari/scheda.php?lang=ita&id_itinerario=1574&id_tipologia=39"
-    },
-    {
-     "name": "Anstieg zum Hochjoch",
-     "von_z": 3447,
-     "bis_z": 3527,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 35,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://www.planetmountain.com/Ice/cascate/itinerari/scheda.php?lang=ita&id_itinerario=1574&id_tipologia=39"
-    },
-    {
-     "name": "Querung der Nordwestflanke zur Gratschulter",
-     "von_z": 3527,
-     "bis_z": 3609,
-     "baustein": "Firnhang",
+     "name": "Querung über Gletscherschliffplatten nach Norden, Steinmänner",
+     "von_z": 2975,
+     "bis_z": 2980,
+     "baustein": "Leichter Fels",
      "fels": 1,
-     "eis": 3,
-     "steil_grad": 40,
+     "eis": 0,
+     "steil_grad": 20,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.alpenvereinaktiv.com/de/tour/monte-zebru-3.735-m-ein-noch-klassiker-in-den-ortleralpen/803589994/"
+     "quelle": "https://summitpost.org/normal-route-monte-zebr/165954"
     },
     {
-     "name": "Brüchiger Westgrat mit Stellen I und II",
-     "von_z": 3609,
-     "bis_z": 3735,
-     "baustein": "Fels mit Schnee und Eis",
+     "name": "Südlichen Zebrùferner queren, hinab zur Moräne und im Zickzack auf markiertem Pfad hinauf",
+     "von_z": 2980,
+     "bis_z": 3100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-monte-zebr/165954"
+    },
+    {
+     "name": "Oberer Gletscher zwischen Spalten, unter dem Ortlerpass rechts vorbei, zum Hochjoch mit Biwak",
+     "von_z": 3100,
+     "bis_z": 3527,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-monte-zebr/165954"
+    },
+    {
+     "name": "Eisrampe nach Westen, dann steiler Hang von etwa 50 Grad über den Bergschrund zur Schulter am Westgrat",
+     "von_z": 3527,
+     "bis_z": 3640,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-monte-zebr/165954"
+    },
+    {
+     "name": "Den senkrechten Felsaufschwung südseitig über eine sehr steile lose Schuttrampe umgehen",
+     "von_z": 3640,
+     "bis_z": 3680,
+     "baustein": "Weg und Geröll",
      "fels": 2,
-     "eis": 2,
-     "steil_grad": 40,
+     "eis": 0,
+     "steil_grad": 48,
      "griffe": 2,
      "haken": 0,
      "fest": "sehr brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.alpenvereinaktiv.com/de/tour/monte-zebru-3.735-m-ein-noch-klassiker-in-den-ortleralpen/803589994/"
+     "quelle": "https://summitpost.org/normal-route-monte-zebr/165954"
+    },
+    {
+     "name": "Westgrat in Schnee mit kurzen Mischstellen (1 bis 2) zum Vorgipfel und höchsten Punkt",
+     "von_z": 3680,
+     "bis_z": 3735,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=161669"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://summitpost.org/normal-route-monte-zebr/165954",
+    "https://www.gulliver.it/?p=161669",
     "https://www.alpenvereinaktiv.com/de/tour/monte-zebru-3.735-m-ein-noch-klassiker-in-den-ortleralpen/803589994/",
     "https://www.planetmountain.com/Ice/cascate/itinerari/scheda.php?lang=ita&id_itinerario=1574&id_tipologia=39",
     "https://de.wikipedia.org/wiki/Monte_Zebr%C3%B9"
    ],
    "gesucht": [
-    "Monte Zebru Nordwand Erstbegehung 1930; Monte Zebru Normalweg Rifugio Quinto Alpini; Erstbesteigung 1866",
-    "Monte Zebru via normale parete sud-ovest Quinto Alpini; cresta sud; cresta est Hochjoch; parete nord serac 2015",
-    "Monte Zebru cresta sud-ovest, sperone sud, cresta sud-est dal Passo di Solda, prima salita parete nord Tomasson 1898"
+    "Monte Zebrù via normale rifugio Quinto Alpini relazione quota passaggi cresta ovest",
+    "Monte Zebru Normalweg Fünfte-Alpini-Hütte Hochjoch Tourenbericht Westgrat Höhen Zeiten",
+    "Monte Zebru Nordwand Erstbegehung 1930; Monte Zebru Normalweg Rifugio Quinto Alpini; Erstbesteigung 1866"
    ],
-   "offen": "29. September 1866 vom Hochjoch über die Nordwestseite. Punkte aus dem Höhenmodell geschätzt."
+   "offen": "29. September 1866 vom Hochjoch über die Nordwestseite. Der Gletscherschwund hat das Ende steiler gemacht. Ein Bericht nennt die Höhe 3740 m und als Ausweg eine kleine Nordwand mit 40 bis 45 Grad. Höhen außer Hütte, Joch und Gipfel geschätzt."
   },
   {
    "id": "MM_NEU_MONTE_ZEBRU_LEICHTESTER_WEG",
@@ -239,7 +280,7 @@
    "grad_original": "PD",
    "grad_uiaa": 2,
    "wert_fels": 2,
-   "wert_eis": 3,
+   "wert_eis": 4,
    "mixed": false,
    "linie_art": "grat",
    "vor_1963": true,
@@ -249,20 +290,27 @@
      "lat": 46.48056,
      "lon": 10.54056,
      "z": 2877,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel über der Hütte",
+     "lat": 46.4822,
+     "lon": 10.5412,
+     "z": 2975,
      "genau": "geschätzt"
     },
     {
-     "name": "Zebrùferner",
+     "name": "Ende des Moränenpfads am flacheren Gletscher",
      "lat": 46.48833,
      "lon": 10.54556,
-     "z": 3189,
+     "z": 3100,
      "genau": "geschätzt"
     },
     {
-     "name": "Oberes Gletscherbecken",
+     "name": "Oberes Gletscherbecken unter dem Ortlerpass",
      "lat": 46.49306,
      "lon": 10.54278,
-     "z": 3447,
+     "z": 3380,
      "genau": "geschätzt"
     },
     {
@@ -270,13 +318,13 @@
      "lat": 46.49722,
      "lon": 10.54722,
      "z": 3527,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
-     "name": "Gratschulter am Westgrat",
+     "name": "Schulter am Westgrat",
      "lat": 46.49333,
      "lon": 10.54611,
-     "z": 3609,
+     "z": 3640,
      "genau": "geschätzt"
     },
     {
@@ -284,100 +332,133 @@
      "lat": 46.49333,
      "lon": 10.54806,
      "z": 3735,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Steig über Geröll auf den Rücken",
+     "name": "Steig nördlich der Hütte rund 100 m hinauf in einen Sattel, an der Abzweigung links",
      "von_z": 2877,
-     "bis_z": 3189,
+     "bis_z": 2975,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
      "steil_grad": 30,
-     "griffe": 1,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.planetmountain.com/Ice/cascate/itinerari/scheda.php?lang=ita&id_itinerario=1574&id_tipologia=39"
+     "quelle": "https://summitpost.org/normal-route-monte-zebr/165954"
     },
     {
-     "name": "Zebrùferner mit Spalten",
-     "von_z": 3189,
-     "bis_z": 3447,
-     "baustein": "Flacher Gletscher",
-     "fels": 0,
-     "eis": 1,
-     "steil_grad": 30,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://www.planetmountain.com/Ice/cascate/itinerari/scheda.php?lang=ita&id_itinerario=1574&id_tipologia=39"
-    },
-    {
-     "name": "Anstieg zum Hochjoch",
-     "von_z": 3447,
-     "bis_z": 3527,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 35,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://www.planetmountain.com/Ice/cascate/itinerari/scheda.php?lang=ita&id_itinerario=1574&id_tipologia=39"
-    },
-    {
-     "name": "Querung der Nordwestflanke zur Gratschulter",
-     "von_z": 3527,
-     "bis_z": 3609,
-     "baustein": "Firnhang",
+     "name": "Querung über Gletscherschliffplatten nach Norden, Steinmänner",
+     "von_z": 2975,
+     "bis_z": 2980,
+     "baustein": "Leichter Fels",
      "fels": 1,
-     "eis": 3,
-     "steil_grad": 40,
+     "eis": 0,
+     "steil_grad": 20,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.alpenvereinaktiv.com/de/tour/monte-zebru-3.735-m-ein-noch-klassiker-in-den-ortleralpen/803589994/"
+     "quelle": "https://summitpost.org/normal-route-monte-zebr/165954"
     },
     {
-     "name": "Brüchiger Westgrat mit Stellen I und II",
-     "von_z": 3609,
-     "bis_z": 3735,
-     "baustein": "Fels mit Schnee und Eis",
+     "name": "Südlichen Zebrùferner queren, hinab zur Moräne und im Zickzack auf markiertem Pfad hinauf",
+     "von_z": 2980,
+     "bis_z": 3100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-monte-zebr/165954"
+    },
+    {
+     "name": "Oberer Gletscher zwischen Spalten, unter dem Ortlerpass rechts vorbei, zum Hochjoch mit Biwak",
+     "von_z": 3100,
+     "bis_z": 3527,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-monte-zebr/165954"
+    },
+    {
+     "name": "Eisrampe nach Westen, dann steiler Hang von etwa 50 Grad über den Bergschrund zur Schulter am Westgrat",
+     "von_z": 3527,
+     "bis_z": 3640,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-monte-zebr/165954"
+    },
+    {
+     "name": "Den senkrechten Felsaufschwung südseitig über eine sehr steile lose Schuttrampe umgehen",
+     "von_z": 3640,
+     "bis_z": 3680,
+     "baustein": "Weg und Geröll",
      "fels": 2,
-     "eis": 2,
-     "steil_grad": 40,
+     "eis": 0,
+     "steil_grad": 48,
      "griffe": 2,
      "haken": 0,
      "fest": "sehr brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.alpenvereinaktiv.com/de/tour/monte-zebru-3.735-m-ein-noch-klassiker-in-den-ortleralpen/803589994/"
+     "quelle": "https://summitpost.org/normal-route-monte-zebr/165954"
+    },
+    {
+     "name": "Westgrat in Schnee mit kurzen Mischstellen (1 bis 2) zum Vorgipfel und höchsten Punkt",
+     "von_z": 3680,
+     "bis_z": 3735,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=161669"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://summitpost.org/normal-route-monte-zebr/165954",
+    "https://www.gulliver.it/?p=161669",
     "https://www.alpenvereinaktiv.com/de/tour/monte-zebru-3.735-m-ein-noch-klassiker-in-den-ortleralpen/803589994/",
     "https://www.planetmountain.com/Ice/cascate/itinerari/scheda.php?lang=ita&id_itinerario=1574&id_tipologia=39"
    ],
    "gesucht": [
-    "Monte Zebru Nordwand Erstbegehung 1930; Monte Zebru Normalweg Rifugio Quinto Alpini; Erstbesteigung 1866",
-    "Monte Zebru via normale parete sud-ovest Quinto Alpini; cresta sud; cresta est Hochjoch; parete nord serac 2015",
-    "Monte Zebru cresta sud-ovest, sperone sud, cresta sud-est dal Passo di Solda, prima salita parete nord Tomasson 1898"
+    "Monte Zebrù via normale rifugio Quinto Alpini relazione quota passaggi cresta ovest",
+    "Monte Zebru Normalweg Fünfte-Alpini-Hütte Hochjoch Tourenbericht Westgrat Höhen Zeiten"
    ],
    "offen": "Gleiche Linie wie der Normalweg.",
    "gleich_wie": "ROUTE_MONTE_ZEBRU_NORMAL_ROUTE"
@@ -395,7 +476,7 @@
    "grad_original": "PD",
    "grad_uiaa": 2,
    "wert_fels": 2,
-   "wert_eis": 3,
+   "wert_eis": 4,
    "mixed": false,
    "linie_art": "grat",
    "vor_1963": true,
@@ -405,20 +486,27 @@
      "lat": 46.48056,
      "lon": 10.54056,
      "z": 2877,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel über der Hütte",
+     "lat": 46.4822,
+     "lon": 10.5412,
+     "z": 2975,
      "genau": "geschätzt"
     },
     {
-     "name": "Zebrùferner",
+     "name": "Ende des Moränenpfads am flacheren Gletscher",
      "lat": 46.48833,
      "lon": 10.54556,
-     "z": 3189,
+     "z": 3100,
      "genau": "geschätzt"
     },
     {
-     "name": "Oberes Gletscherbecken",
+     "name": "Oberes Gletscherbecken unter dem Ortlerpass",
      "lat": 46.49306,
      "lon": 10.54278,
-     "z": 3447,
+     "z": 3380,
      "genau": "geschätzt"
     },
     {
@@ -426,13 +514,13 @@
      "lat": 46.49722,
      "lon": 10.54722,
      "z": 3527,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
-     "name": "Gratschulter am Westgrat",
+     "name": "Schulter am Westgrat",
      "lat": 46.49333,
      "lon": 10.54611,
-     "z": 3609,
+     "z": 3640,
      "genau": "geschätzt"
     },
     {
@@ -440,101 +528,134 @@
      "lat": 46.49333,
      "lon": 10.54806,
      "z": 3735,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Steig über Geröll auf den Rücken",
+     "name": "Steig nördlich der Hütte rund 100 m hinauf in einen Sattel, an der Abzweigung links",
      "von_z": 2877,
-     "bis_z": 3189,
+     "bis_z": 2975,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
      "steil_grad": 30,
-     "griffe": 1,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.planetmountain.com/Ice/cascate/itinerari/scheda.php?lang=ita&id_itinerario=1574&id_tipologia=39"
+     "quelle": "https://summitpost.org/normal-route-monte-zebr/165954"
     },
     {
-     "name": "Zebrùferner mit Spalten",
-     "von_z": 3189,
-     "bis_z": 3447,
-     "baustein": "Flacher Gletscher",
-     "fels": 0,
-     "eis": 1,
-     "steil_grad": 30,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://www.planetmountain.com/Ice/cascate/itinerari/scheda.php?lang=ita&id_itinerario=1574&id_tipologia=39"
-    },
-    {
-     "name": "Anstieg zum Hochjoch",
-     "von_z": 3447,
-     "bis_z": 3527,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 35,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://www.planetmountain.com/Ice/cascate/itinerari/scheda.php?lang=ita&id_itinerario=1574&id_tipologia=39"
-    },
-    {
-     "name": "Querung der Nordwestflanke zur Gratschulter",
-     "von_z": 3527,
-     "bis_z": 3609,
-     "baustein": "Firnhang",
+     "name": "Querung über Gletscherschliffplatten nach Norden, Steinmänner",
+     "von_z": 2975,
+     "bis_z": 2980,
+     "baustein": "Leichter Fels",
      "fels": 1,
-     "eis": 3,
-     "steil_grad": 40,
+     "eis": 0,
+     "steil_grad": 20,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.alpenvereinaktiv.com/de/tour/monte-zebru-3.735-m-ein-noch-klassiker-in-den-ortleralpen/803589994/"
+     "quelle": "https://summitpost.org/normal-route-monte-zebr/165954"
     },
     {
-     "name": "Brüchiger Westgrat mit Stellen I und II",
-     "von_z": 3609,
-     "bis_z": 3735,
-     "baustein": "Fels mit Schnee und Eis",
+     "name": "Südlichen Zebrùferner queren, hinab zur Moräne und im Zickzack auf markiertem Pfad hinauf",
+     "von_z": 2980,
+     "bis_z": 3100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-monte-zebr/165954"
+    },
+    {
+     "name": "Oberer Gletscher zwischen Spalten, unter dem Ortlerpass rechts vorbei, zum Hochjoch mit Biwak",
+     "von_z": 3100,
+     "bis_z": 3527,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-monte-zebr/165954"
+    },
+    {
+     "name": "Eisrampe nach Westen, dann steiler Hang von etwa 50 Grad über den Bergschrund zur Schulter am Westgrat",
+     "von_z": 3527,
+     "bis_z": 3640,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-monte-zebr/165954"
+    },
+    {
+     "name": "Den senkrechten Felsaufschwung südseitig über eine sehr steile lose Schuttrampe umgehen",
+     "von_z": 3640,
+     "bis_z": 3680,
+     "baustein": "Weg und Geröll",
      "fels": 2,
-     "eis": 2,
-     "steil_grad": 40,
+     "eis": 0,
+     "steil_grad": 48,
      "griffe": 2,
      "haken": 0,
      "fest": "sehr brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.alpenvereinaktiv.com/de/tour/monte-zebru-3.735-m-ein-noch-klassiker-in-den-ortleralpen/803589994/"
+     "quelle": "https://summitpost.org/normal-route-monte-zebr/165954"
+    },
+    {
+     "name": "Westgrat in Schnee mit kurzen Mischstellen (1 bis 2) zum Vorgipfel und höchsten Punkt",
+     "von_z": 3680,
+     "bis_z": 3735,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=161669"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://summitpost.org/normal-route-monte-zebr/165954",
+    "https://www.gulliver.it/?p=161669",
     "https://www.alpenvereinaktiv.com/de/tour/monte-zebru-3.735-m-ein-noch-klassiker-in-den-ortleralpen/803589994/"
    ],
    "gesucht": [
-    "Monte Zebru Nordwand Erstbegehung 1930; Monte Zebru Normalweg Rifugio Quinto Alpini; Erstbesteigung 1866",
-    "Monte Zebru via normale parete sud-ovest Quinto Alpini; cresta sud; cresta est Hochjoch; parete nord serac 2015",
-    "Monte Zebru cresta sud-ovest, sperone sud, cresta sud-est dal Passo di Solda, prima salita parete nord Tomasson 1898"
+    "Monte Zebrù via normale rifugio Quinto Alpini relazione quota passaggi cresta ovest",
+    "Monte Zebru Normalweg Fünfte-Alpini-Hütte Hochjoch Tourenbericht Westgrat Höhen Zeiten"
    ],
-   "offen": "Wie der Aufstieg, von oben nach unten.",
+   "offen": "Wie der Aufstieg. Bei Eis seilt man an Haken vom Vorgipfel oder von der Schulter ab.",
    "gleich_wie": "ROUTE_MONTE_ZEBRU_NORMAL_ROUTE"
   },
   {
@@ -560,7 +681,7 @@
      "lat": 46.50917,
      "lon": 10.57361,
      "z": 2661,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
      "name": "Wandfuß am Suldenferner",
@@ -584,10 +705,10 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Überwächteter Grat",
+     "name": "Ausstieg auf den Gipfelgrat zwischen Ost- und Westgipfel",
      "lat": 46.49389,
      "lon": 10.54917,
-     "z": 3593,
+     "z": 3660,
      "genau": "geschätzt"
     },
     {
@@ -595,18 +716,18 @@
      "lat": 46.49333,
      "lon": 10.54806,
      "z": 3735,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Zustieg über den Suldenferner",
+     "name": "Über den Suldenferner zum Einstieg",
      "von_z": 2661,
      "bis_z": 2910,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 1,
-     "steil_grad": 25,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
@@ -616,10 +737,10 @@
      "quelle": "https://www.bergsteigen.com/touren/eisklettern/zebru-nordwand/"
     },
     {
-     "name": "Kurze Steilstufe rechts unter dem Hängegletscher",
+     "name": "Kurze Steilstufe rechts am Hängegletscher auf ein Firnfeld, oder leichter links über eine Firnzunge",
      "von_z": 2910,
-     "bis_z": 3304,
-     "baustein": "Firnhang",
+     "bis_z": 3000,
+     "baustein": "Eiswand",
      "fels": 0,
      "eis": 4,
      "steil_grad": 55,
@@ -632,13 +753,29 @@
      "quelle": "https://www.bergsteigen.com/touren/eisklettern/zebru-nordwand/"
     },
     {
-     "name": "Kurzer Felsriegel bis III-",
+     "name": "Firnfeld der ersten Wandzone",
+     "von_z": 3000,
+     "bis_z": 3304,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/zebru-nordwand/"
+    },
+    {
+     "name": "Kurzer Felsriegel, auf dem besten Weg, Stellen bis 3 minus",
      "von_z": 3304,
      "bis_z": 3450,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 3,
      "eis": 3,
-     "steil_grad": 55,
+     "steil_grad": 50,
      "griffe": 2,
      "haken": 0,
      "fest": "brüchig",
@@ -650,11 +787,11 @@
     {
      "name": "Weite Firnrinnen",
      "von_z": 3450,
-     "bis_z": 3593,
+     "bis_z": 3660,
      "baustein": "Rinne",
      "fels": 0,
-     "eis": 4,
-     "steil_grad": 55,
+     "eis": 3,
+     "steil_grad": 50,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
@@ -664,13 +801,13 @@
      "quelle": "https://www.bergsteigen.com/touren/eisklettern/zebru-nordwand/"
     },
     {
-     "name": "Überwächteter Gipfelgrat",
-     "von_z": 3593,
+     "name": "Meist stark überwächteter Gipfelgrat zum höchsten Punkt",
+     "von_z": 3660,
      "bis_z": 3735,
      "baustein": "Firngrat",
      "fels": 1,
-     "eis": 3,
-     "steil_grad": 40,
+     "eis": 2,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
@@ -687,9 +824,9 @@
     "https://www.alpenvereinaktiv.com/de/tour/monte-zebru-3.735-m-ein-noch-klassiker-in-den-ortleralpen/803589994/"
    ],
    "gesucht": [
-    "Monte Zebru Nordwand Erstbegehung 1930; Monte Zebru Normalweg Rifugio Quinto Alpini; Erstbesteigung 1866",
-    "Monte Zebru via normale parete sud-ovest Quinto Alpini; cresta sud; cresta est Hochjoch; parete nord serac 2015",
-    "Monte Zebru cresta sud-ovest, sperone sud, cresta sud-est dal Passo di Solda, prima salita parete nord Tomasson 1898"
+    "Monte Zebru Nordwand Tourenbericht Suldenferner Hängegletscher Felsriegel Rinnen Beschreibung",
+    "Monte Zebrù parete nord-est via Tomasson 1898 relazione salita seracco pendenza",
+    "Monte Zebru Nordwand Erstbegehung 1930; Monte Zebru Normalweg Rifugio Quinto Alpini; Erstbesteigung 1866"
    ],
    "offen": "1898. In unserer Liste steht 1930, die Quellen nennen für die erste Begehung 1898. An der Begehung wurde damals auch gezweifelt."
   },
@@ -831,15 +968,16 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://planetmountain.com/en/news/alpinism/serac-on-monte-zebru-by-riegler-brothers.html",
-    "https://www.bergsteigen.com/news/neuigkeiten/serac-monte-zebru/"
+    "https://www.planetmountain.com/it/notizie/alpinismo/serac-al-monte-zebru-dei-fratelli-riegler.html",
+    "https://www.bergsteigen.com/news/neuigkeiten/serac-monte-zebru/",
+    "https://planetmountain.com/en/news/alpinism/serac-on-monte-zebru-by-riegler-brothers.html"
    ],
    "gesucht": [
-    "Monte Zebru Nordwand Erstbegehung 1930; Monte Zebru Normalweg Rifugio Quinto Alpini; Erstbesteigung 1866",
-    "Monte Zebru via normale parete sud-ovest Quinto Alpini; cresta sud; cresta est Hochjoch; parete nord serac 2015",
-    "Monte Zebru cresta sud-ovest, sperone sud, cresta sud-est dal Passo di Solda, prima salita parete nord Tomasson 1898"
+    "Serac Monte Zebrù Riegler 2015 WI4 800 m tiri seracco relazione",
+    "Serac Monte Zebrù Riegler brothers WI4 line left part north face pitches next to serac",
+    "Zebrù Nordwand Serac Eisroute Riegler Seillängen Hängegletscher linker Wandteil Wiederholung"
    ],
-   "offen": "21. April 2015. Vier Seillängen hartes Eis, Höhen der Eisstufe geschätzt. Abstieg über die normale Nordwand."
+   "offen": "21. April 2015. Die Berichte nennen vier Eisseillängen (WI4) dicht neben den Seracs und darüber Hunderte Meter Eiswand ohne Seil. Höhen geschätzt. Abstieg über die normale Nordwand."
   },
   {
    "id": "MM_NEU_MONTE_ZEBRU_SUEDOSTGRAT",
@@ -853,7 +991,7 @@
    "frei_bis_1962": null,
    "grad_original": "IV+ laut Alleinbegeher, Türme III+",
    "grad_uiaa": 5,
-   "wert_fels": 5,
+   "wert_fels": 4,
    "wert_eis": 2,
    "mixed": false,
    "linie_art": "grat",
@@ -897,45 +1035,45 @@
    ],
    "abschnitte": [
     {
-     "name": "Aufstieg zum Suldenjoch",
+     "name": "Von der Hütte zum Suldenjoch",
      "von_z": 2877,
      "bis_z": 3416,
      "baustein": "Weg und Geröll",
      "fels": 1,
-     "eis": 1,
-     "steil_grad": 35,
-     "griffe": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "http://lemontagnedivertenti-diario.blogspot.com/2014/09/traversata-del-monte-zebru-m-3724-3740.html"
+     "quelle": "https://www.https-emanuele-andreozzi-alpinista.com/ortles-monte-zebru-gran-zebru-concatenamento-in-solitaria/"
     },
     {
-     "name": "Erster Turm rechts umgangen, zweiter über eine Verschneidung",
+     "name": "Letzter Felsturm über dem Joch: dunkler brüchiger Fels, Schlüsselstelle (4 plus), im Abstieg abgeseilt",
      "von_z": 3416,
-     "bis_z": 3560,
-     "baustein": "Verschneidung",
+     "bis_z": 3470,
+     "baustein": "Steile Wand",
      "fels": 4,
      "eis": 0,
-     "steil_grad": 70,
+     "steil_grad": 80,
      "griffe": 2,
-     "haken": 2,
-     "fest": "brüchig",
+     "haken": 0,
+     "fest": "sehr brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "http://lemontagnedivertenti-diario.blogspot.com/2014/09/traversata-del-monte-zebru-m-3724-3740.html"
+     "quelle": "https://www.https-emanuele-andreozzi-alpinista.com/ortles-monte-zebru-gran-zebru-concatenamento-in-solitaria/"
     },
     {
-     "name": "Langer Felsgrat mit Gendarmen",
-     "von_z": 3560,
+     "name": "Langer Dolomitgrat mit Türmen und Stellen bis 3 plus",
+     "von_z": 3470,
      "bis_z": 3714,
      "baustein": "Felsgrat",
-     "fels": 5,
+     "fels": 3,
      "eis": 0,
-     "steil_grad": 60,
+     "steil_grad": 50,
      "griffe": 2,
      "haken": 0,
      "fest": "brüchig",
@@ -945,34 +1083,33 @@
      "quelle": "https://www.https-emanuele-andreozzi-alpinista.com/ortles-monte-zebru-gran-zebru-concatenamento-in-solitaria/"
     },
     {
-     "name": "Verwächteter Firngrat zum Hauptgipfel",
+     "name": "Verbindungsgrat vom Südost- zum höchsten Gipfel",
      "von_z": 3714,
      "bis_z": 3735,
      "baustein": "Firngrat",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 35,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Monte_Zebr%C3%B9"
+     "quelle": "https://www.https-emanuele-andreozzi-alpinista.com/ortles-monte-zebru-gran-zebru-concatenamento-in-solitaria/"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "http://lemontagnedivertenti-diario.blogspot.com/2014/09/traversata-del-monte-zebru-m-3724-3740.html",
     "https://www.https-emanuele-andreozzi-alpinista.com/ortles-monte-zebru-gran-zebru-concatenamento-in-solitaria/",
+    "http://lemontagnedivertenti-diario.blogspot.com/2014/09/traversata-del-monte-zebru-m-3724-3740.html",
     "https://de.wikipedia.org/wiki/Monte_Zebr%C3%B9"
    ],
    "gesucht": [
-    "Monte Zebru Nordwand Erstbegehung 1930; Monte Zebru Normalweg Rifugio Quinto Alpini; Erstbesteigung 1866",
-    "Monte Zebru via normale parete sud-ovest Quinto Alpini; cresta sud; cresta est Hochjoch; parete nord serac 2015",
-    "Monte Zebru cresta sud-ovest, sperone sud, cresta sud-est dal Passo di Solda, prima salita parete nord Tomasson 1898"
+    "Monte Zebrù cresta sud-est dal Passo di Solda relazione torri IV diedro gendarmi Suldengrat Zebru Südostgrat",
+    "Monte Zebrù Gran Zebrù concatenamento in solitaria Andreozzi cresta sud-est Zebrù torri IV+ diedro"
    ],
-   "offen": "Jahr der ersten Begehung unbekannt, vermutlich vor 1963. Höhen der Türme geschätzt."
+   "offen": "Jahr der ersten Begehung in diese Richtung unbekannt, vermutlich vor 1963. Die Berichte beschreiben den Grat im Abstieg. Höhen der Türme geschätzt."
   }
  ],
  "bemerkung_orte": "Punkte aus dem Höhenmodell geschätzt.",
