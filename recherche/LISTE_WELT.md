@@ -903,7 +903,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 - [x] Cerro Mercedario (6720 m), 3, `recherche/massiv_98/OBJ_ANDES_PRINCIPAL_CORDILLERA_CERRO_MERCEDARIO.json`
 - [x] Cerro Ramada (6384 m), 2, `recherche/massiv_98/OBJ_ANDES_PRINCIPAL_CORDILLERA_CERRO_RAMADA.json`
-- [ ] Cerro La Mesa (6200 m), 2, `recherche/massiv_98/OBJ_ANDES_PRINCIPAL_CORDILLERA_CERRO_LA_MESA.json`
+- [x] Cerro La Mesa (6200 m), 2, `recherche/massiv_98/OBJ_ANDES_PRINCIPAL_CORDILLERA_CERRO_LA_MESA.json`
 
 ### Stück 117.1 Cordillera Real, Illimani (1 Ziele, 9 Einträge)
 
