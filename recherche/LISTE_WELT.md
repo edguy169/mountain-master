@@ -1193,7 +1193,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 242.1 Bhutan Himalaya, Gangkhar Puensum (2 Ziele, 4 Einträge)
 
-- [ ] Gangkhar Puensum (7570 m), 2, `recherche/massiv_195/OBJ_HIMALAYA_BHUTAN_HIMALAYA_GANGKHAR_PUENSUM.json`
+- [x] Gangkhar Puensum (7570 m), 2, `recherche/massiv_195/OBJ_HIMALAYA_BHUTAN_HIMALAYA_GANGKHAR_PUENSUM.json`
 - [ ] Kula Kangri (7538 m), 2, `recherche/massiv_195/OBJ_HIMALAYA_BHUTAN_HIMALAYA_KULA_KANGRI.json`
 
 ### Stück 288.1 Labuche / Lapche Kang Group (1 Ziele, 2 Einträge)

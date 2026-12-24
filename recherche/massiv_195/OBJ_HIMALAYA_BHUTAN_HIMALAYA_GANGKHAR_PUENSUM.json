@@ -1,0 +1,742 @@
+{
+ "ziel": "OBJ_HIMALAYA_BHUTAN_HIMALAYA_GANGKHAR_PUENSUM",
+ "name": "Gangkhar Puensum",
+ "hoehe": 7570,
+ "lat": 28.0475,
+ "lon": 90.45444,
+ "gestein": [
+  {
+   "was": "Gipfelbereich der Kette",
+   "gestein": "Überwiegend Granit",
+   "fest": null,
+   "quelle": "https://www.atmos.albany.edu/facstaff/wkidd/Edwards_etal99JG.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager 1986",
+   "lat": 28.0,
+   "lon": 90.44,
+   "z": 5180,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/worlds-five-highest-unclimbed-mountains-kangkar-punzum/"
+  },
+  {
+   "art": "lager",
+   "name": "Vorgeschobenes Lager 1986",
+   "lat": 28.01492,
+   "lon": 90.44411,
+   "z": 5480,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/44/7/kingdom-of-the-thunder-dragon/"
+  },
+  {
+   "art": "markant",
+   "name": "Schneedom",
+   "lat": 28.034,
+   "lon": 90.448,
+   "z": 6490,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/?p=84109"
+  },
+  {
+   "art": "markant",
+   "name": "Dinosauriergrat",
+   "lat": 28.0395,
+   "lon": 90.451,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/44/7/kingdom-of-the-thunder-dragon/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Liankang Kangri",
+   "lat": 28.06778,
+   "lon": 90.44472,
+   "z": 7534,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Gangkhar_Puensum"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Gangkhar Puensum (unbestiegen)",
+   "lat": 28.0475,
+   "lon": 90.45444,
+   "z": 7570,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Gangkhar_Puensum"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ATTEMPT_GANGKHAR_PUENSUM_1985_SOUTH_RIDGE",
+   "name": "Südgrat, japanischer Versuch bis 6880 m (1985)",
+   "art": "ATTEMPT",
+   "wichtig": "A",
+   "jahr": 1985,
+   "erstbegeher": "Japanische Expedition (Michifumi Ohuchi, Yoshio Ogata)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Umkehr um den 1. Oktober bei 6880 m",
+   "grad_uiaa": "VI- (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 (5220 m)",
+     "lat": 28.00861,
+     "lon": 90.44528,
+     "z": 5220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneedom (6490 m)",
+     "lat": 28.03444,
+     "lon": 90.44778,
+     "z": 6490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel hinter dem Dom (6370 m)",
+     "lat": 28.03667,
+     "lon": 90.44833,
+     "z": 6370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Dinosauriergrat (6450 m)",
+     "lat": 28.03833,
+     "lon": 90.45,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 über den Felsstufen (6880 m)",
+     "lat": 28.04306,
+     "lon": 90.45694,
+     "z": 6880,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Südgrat zum Schneedom",
+     "von_z": 5220,
+     "bis_z": 6490,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=84109"
+    },
+    {
+     "name": "Abstieg in den Sattel (runter)",
+     "von_z": 6490,
+     "bis_z": 6490,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=84109"
+    },
+    {
+     "name": "Sägezahngrat (Dinosauriergrat)",
+     "von_z": 6490,
+     "bis_z": 6500,
+     "baustein": "Firngrat",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=84109"
+    },
+    {
+     "name": "Zwei steile Felsstufen",
+     "von_z": 6500,
+     "bis_z": 6880,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=84109"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://explorersweb.com/?p=84109",
+    "https://explorersweb.com/worlds-five-highest-unclimbed-mountains-kangkar-punzum/",
+    "https://publications.americanalpineclub.org/articles/12198621101"
+   ],
+   "offen": "Hinter dem Schneedom geht es kurz runter in den Sattel auf 6370 m. Lage am Höhenraster geschätzt. Die Österreicher kamen 1986 auf derselben Linie (Lager 1 bei 6300 m) bis dorthin, wo der Gipfelgrat steil aufsteigt, und kehrten am 26. August um.",
+   "gesucht": [
+    "Seite geöffnet https://explorersweb.com/?p=84109 (Japaner 1985)",
+    "Seite geöffnet https://explorersweb.com/worlds-five-highest-unclimbed-mountains-kangkar-punzum/ (Japaner und Österreicher)",
+    "Gangkhar Puensum 1985 Japanese expedition south ridge camp 6880m AAJ 1986 Austrian attempt 6700"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_GANGKHAR_PUENSUM_SOUTH_RIDGE_ATTEMPT_LINE",
+   "name": "Südgrat, britisch-amerikanisch-neuseeländischer Versuch (1986)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1986,
+   "erstbegeher": "Expedition unter Steven Berry",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Umkehr bei etwa 6700 m im Oktober, starker Wind",
+   "grad_uiaa": "VI- (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager (5480 m)",
+     "lat": 28.015,
+     "lon": 90.44444,
+     "z": 5480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 im Leehang (6250 m)",
+     "lat": 28.03083,
+     "lon": 90.44861,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneedom",
+     "lat": 28.03389,
+     "lon": 90.44806,
+     "z": 6520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dinosauriergrat",
+     "lat": 28.03944,
+     "lon": 90.45083,
+     "z": 6470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 unter der ersten Felsstufe (6700 m)",
+     "lat": 28.0425,
+     "lon": 90.45333,
+     "z": 6700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg über den Grat, Umgehung der japanischen Rinne",
+     "von_z": 5480,
+     "bis_z": 6250,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-86-15.pdf"
+    },
+    {
+     "name": "Zum Schneedom",
+     "von_z": 6250,
+     "bis_z": 6520,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-86-15.pdf"
+    },
+    {
+     "name": "Dinosauriergrat, etwa 500 m scharf und verwächtet (runter und wieder hoch)",
+     "von_z": 6520,
+     "bis_z": 6520,
+     "baustein": "Firngrat",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/44/7/kingdom-of-the-thunder-dragon/"
+    },
+    {
+     "name": "Steiler Fels und Eis mit kleinem Überhang",
+     "von_z": 6520,
+     "bis_z": 6700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/44/7/kingdom-of-the-thunder-dragon/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-86-15.pdf",
+    "https://himalayanclub.org/hj/44/7/kingdom-of-the-thunder-dragon/",
+    "https://explorersweb.com/?p=84109"
+   ],
+   "offen": "Hinter dem Schneedom geht der Grat kurz runter. Über dem höchsten Punkt liegen noch zwei fast senkrechte Felsstufen. Lage geschätzt. Versuch, die Flanke links vom Grat zu queren, nach etwa 120 m Fixseil abgebrochen.",
+   "gesucht": [
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-86-15.pdf (Briten 1986)",
+    "Seite geöffnet https://himalayanclub.org/hj/44/7/kingdom-of-the-thunder-dragon/ (Berry, Südgrat)",
+    "Gangkar Punsum 1986 British Berry south ridge dinosaur camp 6700m traverse wind"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GANGKHAR_PUENSUM_LIANKANG_1999",
+   "name": "Von Tibet zum Nordgipfel Liankang Kangri (1999)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1999,
+   "erstbegeher": "Japaner unter Kiyohiko Suzuki, 9. Mai 1999",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "Eis WI3",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 auf dem Gletscher im Norden",
+     "lat": 28.095,
+     "lon": 90.43806,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 über den Seracs",
+     "lat": 28.08306,
+     "lon": 90.43806,
+     "z": 6712,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 unter der Spitze 6921 m",
+     "lat": 28.07528,
+     "lon": 90.44139,
+     "z": 6920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Liankang Kangri (Nordgipfel)",
+     "lat": 28.06778,
+     "lon": 90.44472,
+     "z": 7534,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher an Seracs und Spaltenzone vorbei",
+     "von_z": 6600,
+     "bis_z": 6712,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200039000/Gankarpunzum-Reconnaissance-and-Liankang-Kangri-First-Ascent"
+    },
+    {
+     "name": "Hang unter der Spitze 6921",
+     "von_z": 6712,
+     "bis_z": 6920,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200039000/Gankarpunzum-Reconnaissance-and-Liankang-Kangri-First-Ascent"
+    },
+    {
+     "name": "Grat zum Nordgipfel",
+     "von_z": 6920,
+     "bis_z": 7534,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200039000/Gankarpunzum-Reconnaissance-and-Liankang-Kangri-First-Ascent"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200039000/Gankarpunzum-Reconnaissance-and-Liankang-Kangri-First-Ascent",
+    "https://en.wikipedia.org/wiki/Gangkhar_Puensum"
+   ],
+   "offen": "Nur die Seite ist belegt. Erreicht den Nebengipfel, etwa 2 km vom Hauptgipfel entfernt. Der Grat hinüber sah laut den Japanern sehr ernst aus. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200039000/Gankarpunzum-Reconnaissance-and-Liankang-Kangri-First-Ascent (Liankang Kangri)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Gangkhar_Puensum (Nordgipfel)",
+    "Liankang Kangri 1999 Japanese first ascent Gangkhar Puensum North from Tibet route ridge Tamotsu Nakamura"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GANGKHAR_PUENSUM_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (unbestiegen): Südgrat bis zum Gipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Niemand, der Berg ist unbestiegen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Unbekannt",
+   "grad_uiaa": "VII- (geschätzt)",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager (5480 m)",
+     "lat": 28.015,
+     "lon": 90.44444,
+     "z": 5480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 im Leehang (6250 m)",
+     "lat": 28.03083,
+     "lon": 90.44861,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneedom",
+     "lat": 28.03389,
+     "lon": 90.44806,
+     "z": 6520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dinosauriergrat",
+     "lat": 28.03944,
+     "lon": 90.45083,
+     "z": 6470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 unter der ersten Felsstufe (6700 m)",
+     "lat": 28.0425,
+     "lon": 90.45333,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über der oberen Felsstufe",
+     "lat": 28.04389,
+     "lon": 90.45806,
+     "z": 7100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gangkhar Puensum",
+     "lat": 28.0475,
+     "lon": 90.45444,
+     "z": 7570,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg über den Grat, Umgehung der japanischen Rinne",
+     "von_z": 5480,
+     "bis_z": 6250,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-86-15.pdf"
+    },
+    {
+     "name": "Zum Schneedom",
+     "von_z": 6250,
+     "bis_z": 6520,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-86-15.pdf"
+    },
+    {
+     "name": "Dinosauriergrat, etwa 500 m scharf und verwächtet (runter und wieder hoch)",
+     "von_z": 6520,
+     "bis_z": 6520,
+     "baustein": "Firngrat",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/44/7/kingdom-of-the-thunder-dragon/"
+    },
+    {
+     "name": "Steiler Fels und Eis mit kleinem Überhang",
+     "von_z": 6520,
+     "bis_z": 6700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/44/7/kingdom-of-the-thunder-dragon/"
+    },
+    {
+     "name": "Zwei fast senkrechte Felsstufen (nie geklettert)",
+     "von_z": 6700,
+     "bis_z": 7100,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/44/7/kingdom-of-the-thunder-dragon/"
+    },
+    {
+     "name": "Steiler Gipfelgrat (nie begangen)",
+     "von_z": 7100,
+     "bis_z": 7570,
+     "baustein": "Firngrat",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/44/7/kingdom-of-the-thunder-dragon/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayanclub.org/hj/44/7/kingdom-of-the-thunder-dragon/",
+    "https://en.wikipedia.org/wiki/Gangkhar_Puensum"
+   ],
+   "offen": "Der Berg ist unbestiegen und seit 1994 beziehungsweise 2003 in Bhutan gesperrt. Unterer Teil nach dem Versuch 1986 (hinter dem Schneedom kurz runter), oberhalb von 6700 m geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Gangkhar_Puensum (Besteigungen und Verbot)"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_GANGKHAR_PUENSUM_ABSTIEG",
+   "name": "Abstieg über den Südgrat (nur bis zum höchsten erreichten Punkt belegt)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Niemand vom Gipfel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager",
+     "lat": 28.015,
+     "lon": 90.44444,
+     "z": 5480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneedom",
+     "lat": 28.03389,
+     "lon": 90.44806,
+     "z": 6520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2",
+     "lat": 28.0425,
+     "lon": 90.45333,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gangkhar Puensum",
+     "lat": 28.0475,
+     "lon": 90.45444,
+     "z": 7570,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grat zurück zum Lager",
+     "von_z": 5480,
+     "bis_z": 6520,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-86-15.pdf"
+    },
+    {
+     "name": "Dinosauriergrat zurück",
+     "von_z": 6520,
+     "bis_z": 6700,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/44/7/kingdom-of-the-thunder-dragon/"
+    },
+    {
+     "name": "Felsstufen abseilen (geschätzt, nie begangen)",
+     "von_z": 6700,
+     "bis_z": 7570,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/44/7/kingdom-of-the-thunder-dragon/",
+     "abseilen": true,
+     "hoehe_m": 400
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-86-15.pdf"
+   ],
+   "offen": "Vom Gipfel ist noch nie jemand abgestiegen. Geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-86-15.pdf (Rückzug 1986)"
+   ],
+   "vor_1963": null
+  }
+ ]
+}
