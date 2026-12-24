@@ -16,17 +16,18 @@ public sealed class Hauptfenster : Form
 
     private readonly Spielkern _kern;
     private readonly Protokoll _log;
-    private readonly string _oberflaeche;
+    /// <summary>Der Hauptordner. Unter ihm liegen spiel/oberflaeche, ansicht und massive, die Seite holt sich die Karten selbst (S6.3).</summary>
+    private readonly string _wurzel;
     private readonly string _datenOrdner;
     private readonly WebView2 _web = new() { Dock = DockStyle.Fill, DefaultBackgroundColor = Color.FromArgb(0x1D, 0x23, 0x27) };
     private readonly Stopwatch _seitenUhr = new();
     private bool _geschlossen, _anzeigeAusgefallen;
 
-    public Hauptfenster(Spielkern kern, Protokoll log, string oberflaeche, string datenOrdner)
+    public Hauptfenster(Spielkern kern, Protokoll log, string wurzel, string datenOrdner)
     {
         _kern = kern;
         _log = log;
-        _oberflaeche = oberflaeche;
+        _wurzel = wurzel;
         _datenOrdner = datenOrdner;
         BackColor = Color.FromArgb(0x1D, 0x23, 0x27);
         ClientSize = new Size(1280, 720);     // 16 zu 9, die Seite wird im Verhältnis gezogen (P325)
@@ -83,7 +84,7 @@ public sealed class Hauptfenster : Form
             cw.Settings.IsZoomControlEnabled = false;
             cw.Settings.IsStatusBarEnabled = false;
             cw.Settings.AreDefaultContextMenusEnabled = false;
-            cw.SetVirtualHostNameToFolderMapping(Host, _oberflaeche, CoreWebView2HostResourceAccessKind.Allow);
+            cw.SetVirtualHostNameToFolderMapping(Host, _wurzel, CoreWebView2HostResourceAccessKind.Allow);
             cw.WebMessageReceived += BeiNachrichtVonSeite;
             cw.NavigationCompleted += (_, e) =>
             {
@@ -92,7 +93,7 @@ public sealed class Hauptfenster : Form
             };
             _kern.Bruecke.AnOberflaeche += AnSeite;
             _seitenUhr.Restart();
-            cw.Navigate($"https://{Host}/index.html");
+            cw.Navigate($"https://{Host}/spiel/oberflaeche/index.html");
             _log.Zeit("Start bis Seite angefordert", uhr.Elapsed.TotalSeconds, Grenzen.GegendSekunden + Grenzen.SzeneSekunden);
         }
         catch (WebView2RuntimeNotFoundException)
@@ -119,12 +120,16 @@ public sealed class Hauptfenster : Form
         uhr.Stop();
         _log.NachrichtVerarbeitet(uhr.Elapsed.TotalSeconds);
         if (json.StartsWith("{\"seite\":\"gesicht\",\"art\":\"gezeichnet\"", StringComparison.Ordinal)) KopfGezeichnet(json);
+        if (json.StartsWith("{\"seite\":\"berg3d\",\"art\":\"da\"", StringComparison.Ordinal)) GegendGezeichnet(json);
         _log.Zeile($"Seite an Kern  {Kurz(json)}  {uhr.Elapsed.TotalMilliseconds:0.0} ms{(uhr.Elapsed.TotalSeconds > Grenzen.KlickSekunden ? "  ROT über 200 ms" : "")}");
         if (uhr.Elapsed.TotalSeconds > Grenzen.KlickSekunden) _log.Zeit("Klick", uhr.Elapsed.TotalSeconds, Grenzen.KlickSekunden);
     }
 
     // Ein neuer Kopf darf 0,5 s brauchen (P324).
     private void KopfGezeichnet(string json) => _log.Zeit("Kopf zeichnen", JsonNode.Parse(json)!["daten"]!["ms"]!.GetValue<double>() / 1000, Grenzen.KopfSekunden);
+
+    // Eine Gegend ist in unter 5 s da (P324), gemessen vom Öffnen, bis die 3D-Ansicht alles gezeichnet hat.
+    private void GegendGezeichnet(string json) => _log.Zeit("Gegend in 3D", JsonNode.Parse(json)!["daten"]!["ms"]!.GetValue<double>() / 1000, Grenzen.GegendSekunden);
 
     // Kern an Seite.
     private void AnSeite(string json)

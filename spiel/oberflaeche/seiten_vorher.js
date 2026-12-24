@@ -33,7 +33,7 @@
     return [
       tourkopf('ziel', 0),
       h('main', '.haupt-links.ziel', null, [
-        B.papier('', [B.bergbild(d.bild, d.titel), h('div', '.unterschrift', null, [h('h2', '', null, d.titel), h('span', '', null, d.zeit)])]),
+        B.papier('', [B.bergbild(d.bild, d.titel), h('div', '.unterschrift', null, [h('h2', '', null, d.titel), h('span', '', null, d.zeit)]), d.karte ? h('button', '.tinte.in3d', { bei: s('ziel', 'in_3d'), merk: 'in_3d' }, t('seite.alle_in_3d')) : null]),
         h('section', '.rechts-spalte', null, [
           h('div', '.kasten', null, zeilen('ziel', d.zeilen)),
           B.fuss(B.gross(t('seite.ziel_wuerfeln'), s('ziel', 'wuerfeln'), '', 'wuerfel'),

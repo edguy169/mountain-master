@@ -12,6 +12,9 @@ public sealed partial class Spielkern
     private ISeitenwerte? _werte;
     public Formate Formate { get; private set; } = null!;
     public Ablauf Ablauf { get; } = new();
+    /// <summary>Was hinter der 3D-Ansicht steht (S6.3).</summary>
+    public Bergansicht Ansicht => _ansicht ??= new Bergansicht(this);
+    private Bergansicht? _ansicht;
     public Kopfspeicher Koepfe { get; private set; } = Kopfspeicher.Lade(null);
 
     private void BaueSeiten()

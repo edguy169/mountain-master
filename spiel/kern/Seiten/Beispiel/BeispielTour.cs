@@ -39,6 +39,8 @@ public sealed class Tourstand
     /// <summary>tagebuch oder vorraete</summary>
     public string Blatt { get; set; } = "";
     public List<List<Packteil>> Packliste { get; set; } = new();
+    /// <summary>Der neue Weg, wenn man am Berg umgeplant hat.</summary>
+    public Planlinie? Linie { get; set; }
 }
 
 /// <summary>Zwei feste Beispieltouren (beispiel_tour.json): The Nose für Yosemite und den Eiger, der Südsattel für den Everest. Nichts davon ist eine Spielregel.</summary>
@@ -182,6 +184,7 @@ public sealed partial class Beispielwerte
                 })),
                 ["hier"] = ich is null ? new JsonObject() : new JsonObject { ["name"] = NS(Szene!["ort"]), ["hoehe"] = Fmt.Meter(I(Szene["hoehe"])), ["x"] = I(hier[0]), ["y"] = I(hier[1]), ["leute"] = Liste(ich.Leute.Select(Kopf)) },
                 ["gipfel"] = new JsonObject { ["name"] = NS(berg["gipfel"]!["name"]), ["hoehe"] = Fmt.Meter(I(berg["gipfel"]!["hoehe"])), ["x"] = I(berg["gipfel"]!["x"]), ["y"] = I(berg["gipfel"]!["y"]), ["dx"] = I(berg["gipfel"]!["dx"]), ["dy"] = I(berg["gipfel"]!["dy"]) },
+                ["karte"] = Berg3D is not null,
             },
             ["gruppen"] = Liste(_t.Gruppen.Select((g, i) => new JsonObject
             {
@@ -397,6 +400,7 @@ public sealed partial class Beispielwerte
         var leute = EigeneGruppe.Leute;
         var o = new JsonObject
         {
+            ["karte"] = Berg3D is not null,
             ["bild"] = S(Tour["bild"]),
             ["begangen"] = Liste(linie.Take(bis + 1).Select(p => p!.DeepClone())),
             ["offen"] = Liste(linie.Skip(bis).Select(p => p!.DeepClone())),
@@ -494,8 +498,9 @@ public sealed partial class Beispielwerte
         {
             ["titel"] = NS(Tour["titel"]),
             ["zeit"] = Fmt.MonatJahr(int.Parse(zeit[1], CultureInfo.InvariantCulture), int.Parse(zeit[0], CultureInfo.InvariantCulture)),
+            ["karte"] = Berg3D is not null,
             ["bild"] = S(b["bild"]),
-            ["zeilen"] = Liste(b["zeilen"]!.AsArray().Select(z => new JsonObject { ["name"] = T(Berichtzeilen[S(z![0])]), ["wert"] = NS(z[1]), ["art"] = S(z[2]) })),
+            ["zeilen"] = Liste(b["zeilen"]!.AsArray().Select(z => new JsonObject { ["name"] = T(Berichtzeilen[S(z![0])]), ["wert"] = NS(z[1]), ["art"] = S(z[2]) }).Concat(WertDerTour())),
         };
     }
 }

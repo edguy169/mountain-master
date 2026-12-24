@@ -7,7 +7,8 @@ public static class Seitennamen
 {
     public const string Start = "start", Ziel = "ziel", Team = "team", Heimat = "heimat", Aussehen = "aussehen", Talent = "talent",
         Charakter = "charakter", Packliste = "packliste", Einstellungen = "einstellungen", Menue = "menue", Profil = "profil", Gesicht = "gesicht",
-        Expedition = "expedition", Planung = "planung", AmBerg = "berg", Bericht = "bericht", Morgen = "morgen", Frage = "frage", Blatt = "blatt", Rueckfrage = "rueckfrage";
+        Expedition = "expedition", Planung = "planung", AmBerg = "berg", Bericht = "bericht", Morgen = "morgen", Frage = "frage", Blatt = "blatt", Rueckfrage = "rueckfrage",
+        Berg3D = "berg3d", Route = "route", Linie = "linie";
 
     public static readonly IReadOnlySet<string> Ueber = new HashSet<string> { Menue, Profil, Morgen, Frage, Blatt, Rueckfrage };
     /// <summary>Seiten, die es nur gibt, solange eine Tour läuft.</summary>
@@ -100,6 +101,7 @@ public abstract class WerteSeite : Seite
                 SeitenHilfe.SendeTexte(Kern, bruecke, Name);
             }
             bruecke.Senden(Name, "werte", Werte());
+            if (art != "start_fragen") NachWerten(bruecke);
         }
         else if (weiter.Length > 0)
         {
@@ -115,6 +117,12 @@ public abstract class WerteSeite : Seite
             bruecke.Senden(Name, "zeige", new JsonObject { ["seite"] = seite, ["ueber"] = Seitennamen.Ueber.Contains(seite) });
         }
     }
+
+    /// <summary>Was nach einer Auswahl außer den Werten noch neu ist, auf den Seiten mit 3D-Ansicht das, was über dem Berg liegt.</summary>
+    protected virtual void NachWerten(Bruecke bruecke) { }
+
+    /// <summary>Die Werte noch einmal, wenn sie sich ohne einen Klick auf dieser Seite geändert haben, zum Beispiel weil die Karte jetzt geladen ist.</summary>
+    internal void SchickeWerte(Bruecke bruecke) => bruecke.Senden(Name, "werte", Werte());
 
     /// <summary>Rückgabe für <see cref="Auswahl"/>: nichts schicken (zum Beispiel beim Beenden).</summary>
     protected const string Nichts = "";

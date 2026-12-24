@@ -38,6 +38,9 @@ public static class Tourbericht
         return z;
     }
 
+    /// <summary>Was an einem Rekord neu ist, als Satz. Null, wenn er zwar zählt, aber keine Zeile wert ist. Das braucht auch die Planung.</summary>
+    public static TextRef? Neues(Rekord r, Bergangabe berg) => r.Zaehlt && Text(r) is { } t ? TextRef.Von(t, ("berg", berg.Name)) : null;
+
     private static string? Text(Rekord r) => (r.Art, r.Stufe) switch
     {
         (Rekordart.Berg, Rekordstufe.Erster) => "wert.neu_berg",

@@ -434,7 +434,7 @@ public static class SpielstandSeitenTests
             Hoere();
             string seite = "start"; var werte = s.Werte(seite);
             double laengste = 0; string laengsteWas = "";
-            for (int i = 0; i < 6000; i++)
+            for (int i = 0; i < 12000; i++)
             {
                 var arten = s.Kern.Bruecke.Seiten.Single(x => x.Name == seite).Auswahlen.ToList();
                 var art = arten[r.Next(arten.Count)];

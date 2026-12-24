@@ -5,9 +5,9 @@ namespace MountainMaster.Kern.Seiten.Beispiel;
 
 // Die Formen von beispiel.json und gesichter_beispiel.json. Beide sind ins Programm eingebaut und werden einmal beim Start gelesen.
 
-public sealed record RouteVorgabe(string Name, int Jahr, string? Bild);
-public sealed record BergVorgabe(string Name, string Bild, List<RouteVorgabe> Routen);
-public sealed record GebietVorgabe(string Name, List<string> Start, List<string> Stil, List<BergVorgabe> Berge);
+public sealed record RouteVorgabe(string Name, int Jahr, string? Bild, string? Id);
+public sealed record BergVorgabe(string Name, string Bild, List<RouteVorgabe> Routen, string? Ziel);
+public sealed record GebietVorgabe(string Name, List<string> Start, List<string> Stil, List<BergVorgabe> Berge, string? Karte);
 public sealed record LandVorgabe(string Name, string Liste, string Typ, List<string> Orte);
 public sealed record Eintrag(string Id, string Name);
 public sealed record Teilangaben(string Name, Dictionary<string, JsonElement> Angaben);
@@ -100,6 +100,10 @@ public sealed class Zustand
     public int NeuNummer { get; set; } = -1;
     public int ProfilNummer { get; set; }
     public List<List<Packteil>> Packliste { get; set; } = new();
+    /// <summary>Eigene Linien und die Route, wenn sie in der 3D-Ansicht gewählt ist.</summary>
+    public Linienvorrat Linien { get; set; } = new();
+    /// <summary>Startzahl der Welt, aus dem Würfel abgelesen, ohne zu würfeln. 0 heißt noch keine.</summary>
+    public long Weltsaat { get; set; }
 }
 
 internal static class Vorgabedatei

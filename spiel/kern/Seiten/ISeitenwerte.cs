@@ -101,4 +101,20 @@ public interface ISeitenwerte
     JsonObject Blatt();
 
     JsonObject Bericht();
+
+    // ---- Für die 3D-Ansicht (S6.3)
+    /// <summary>Ort, Zeit und Figur für die 3D-Ansicht, null wenn es von diesem Berg noch keine Karte gibt.</summary>
+    Bergfrage? Berg3D { get; }
+    /// <summary>Wo man am Berg gerade ist, null vor der Tour.</summary>
+    Tourort? Tourort { get; }
+    Linienvorrat Linien { get; }
+    /// <summary>Welche Route der Karte gerade geplant ist, leer bei einer eigenen Linie.</summary>
+    string GeplanteRoute { get; }
+    /// <summary>Diese Route oder Linie wird geplant, am Berg ist es der neue Weg.</summary>
+    void RouteNehmen(Planlinie linie);
+    /// <summary>Wie eine Route in der gewählten Sprache heißt, null wenn nur die Karte einen Namen hat.</summary>
+    string? Routenname(string id);
+    /// <summary>Datum, Ort, Wetter und Menü links für Seiten, die es auch auf Tour gibt. Leer, solange keine Tour läuft.</summary>
+    JsonObject Leiste(string seite);
+    JsonObject EigenerKopf();
 }

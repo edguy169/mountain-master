@@ -26,7 +26,7 @@ public sealed class ExpeditionSeite : TourSeite
     public ExpeditionSeite(Spielkern kern) : base(kern, Seitennamen.Expedition, "Das Lager und die ganze Expedition auf einen Blick",
         new Angabe("kann_vorspulen", Typ.Wahrheit, "nein, solange die eigene Seilschaft am Berg ist"),
         new Angabe("jetzt", Typ.Liste, "höchstens drei Dinge, je nr, titel und knoepfe (Texte)"),
-        new Angabe("berg", Typ.Objekt, "titel, bild (Zeichnung in bild/, 716 mal 372), begangen und offen (Punkte des Wegs), lager (je name, hoehe, x, y, dx, dy, steht, vorrat, leute), hier (die eigene Seilschaft am Berg, sonst leer), gipfel"),
+        new Angabe("berg", Typ.Objekt, "titel, bild (Zeichnung in bild/, 716 mal 372), begangen und offen (Punkte des Wegs), lager (je name, hoehe, x, y, dx, dy, steht, vorrat, leute), hier (die eigene Seilschaft am Berg, sonst leer), gipfel, karte (ja, wenn es den Berg in 3D gibt)"),
         new Angabe("gruppen", Typ.Liste, "Seilschaften, je nr, ort, leute (name, text, art, gesicht) und morgen (leer, solange sie am Berg ist)"),
         new Angabe("wetterquelle", Typ.Text, "woher die Vorhersage kommt"),
         new Angabe("wetter", Typ.Liste, "fünf Tage, je tag, zeichen, grad, wort und achtung"),
@@ -37,6 +37,7 @@ public sealed class ExpeditionSeite : TourSeite
         Entscheidung("vorspulen", "Zeit vergehen lassen (Antwort zeige)", d => W.Vorspulen(Text(d, "wie")), new Angabe("wie", Typ.Text, "tag, woche oder ereignis"));
         Auswahl("aendern", "Change bei einer Seilschaft (Antwort zeige)", d => W.MorgenOeffnen(Zahl(d, "gruppe")) ? Seitennamen.Morgen : Seitennamen.Expedition, new Angabe("gruppe", Typ.Zahl, "nr der Seilschaft"));
         Auswahl("vorraete", "Alle Vorräte (Antwort zeige)", _ => { W.BlattWaehlen("vorraete"); return Seitennamen.Blatt; });
+        Auswahl("in_3d", "See it in 3D (Antwort zeige)", _ => Kern.Ansicht.Beginne(W.GeplanteRoute));
         Auswahl("plan", "Change beim Plan (Antwort zeige)", _ => Seitennamen.Planung);
     }
     protected override JsonObject Werte() => W.Expedition();
@@ -93,7 +94,8 @@ public sealed class FrageSeite : WerteSeite
 
 public sealed class BergSeite : TourSeite
 {
-    public BergSeite(Spielkern kern) : base(kern, Seitennamen.AmBerg, "Am Berg, links die Ansicht (bis S6.3 ein Standbild), rechts die Szene (P303)",
+    public BergSeite(Spielkern kern) : base(kern, Seitennamen.AmBerg, "Am Berg, links der Berg in 3D, rechts die Szene (P303)",
+        new Angabe("karte", Typ.Wahrheit, "ja, wenn es den Berg in 3D gibt. Sonst steht das Standbild da, mit Linie und Schildern"),
         new Angabe("bild", Typ.Text, "Standbild in bild/, 833 mal 816"),
         new Angabe("begangen", Typ.Liste, "Punkte der eigenen Linie bis zum eigenen Ort"),
         new Angabe("offen", Typ.Liste, "Punkte vom eigenen Ort bis zum Ende"),
@@ -114,6 +116,7 @@ public sealed class BergSeite : TourSeite
         Entscheidung("wahl", "Eine Möglichkeit (Antwort zeige)", d => W.Waehle(Zahl(d, "nr")), nr);
         Entscheidung("spielweise", "Play it all, Only danger oder Skip to the end (Antwort zeige)", d => W.SpielweiseWaehlen(Zahl(d, "nr")), nr);
         Auswahl("rucksaecke", "Backpacks (Antwort zeige mit der Packliste)", _ => Seitennamen.Packliste);
+        Auswahl("umplanen", "Change the route (Antwort zeige)", _ => { if (Kern.Ansicht.Frage is null) return null; Kern.Ansicht.Dann(Kern.Ansicht.BeginneUmplanen); return Seitennamen.Linie; });
         Auswahl("ganze_tour", "Whole trip (Antwort zeige)", _ => { W.BlattWaehlen("tagebuch"); return Seitennamen.Blatt; });
     }
     protected override JsonObject Werte() => W.AmBerg();
@@ -134,12 +137,13 @@ public sealed class BerichtSeite : WerteSeite
     public BerichtSeite(Spielkern kern) : base(kern, Seitennamen.Bericht, "Der Bericht am Ende der Tour (P325)",
         new Angabe("titel", Typ.Text, "Berg und Route"),
         new Angabe("zeit", Typ.Text, "Monat und Jahr"),
+        new Angabe("karte", Typ.Wahrheit, "ja, wenn die fertige Linie in 3D zu sehen ist"),
         new Angabe("bild", Typ.Text, "Standbild in bild/"),
         new Angabe("zeilen", Typ.Liste, "Ausgang, Dauer, Gipfel, Verletzungen, Erfrierungen und was neu ist, je name, wert und art"))
     {
         MitMenue();
         Auswahl("nachlesen", "Read again (Antwort zeige)", _ => { W.BlattWaehlen("tagebuch"); return Seitennamen.Blatt; });
-        Auswahl("neue_tour", "New climb (Antwort zeige)", _ => { W.NeueTour(); return Seitennamen.Ziel; });
+        Auswahl("neue_tour", "New climb (Antwort zeige)", _ => { W.NeueTour(); kern.Ansicht.Vergiss(); return Seitennamen.Ziel; });
     }
     protected override JsonObject Werte() => W.Bericht();
 }

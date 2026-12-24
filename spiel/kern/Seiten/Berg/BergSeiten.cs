@@ -1,0 +1,188 @@
+using System.Text.Json.Nodes;
+
+namespace MountainMaster.Kern.Seiten;
+
+// Die Seiten rund um die 3D-Ansicht (S6.3, P303, P325, P333). Alles, was dort steht, kommt fertig aus Bergansicht.
+
+/// <summary>Was Routen und Neue Linie gleich haben. Es gibt sie vor der Tour und auf Tour, dann mit dem Menü links.</summary>
+public abstract class BergplanSeite : WerteSeite
+{
+    protected BergplanSeite(Spielkern kern, string name, string text, params Angabe[] mehr) : base(kern, name, text,
+        new Angabe[]
+        {
+            new("leiste", Typ.Objekt, "wie auf den Seiten der Tour, leer vor der Tour"),
+            new("laedt", Typ.Wahrheit, "ja, solange der Kern die Gegend noch nicht betreten hat. Dann sind alle Listen leer"),
+            new("kaputt", Typ.Wahrheit, "ja, wenn sich die Karte nicht laden ließ"),
+            new("titel", Typ.Text, "Name des Bergs"),
+            new("name", Typ.Text, "Vorname der eigenen Figur"),
+            new("gesicht", Typ.Objekt, "ihr Kopf"),
+        }.Concat(mehr).ToArray())
+    {
+        MitMenue();
+        Auswahl("seite", "Ein Punkt im Menü links (Antwort zeige)", d => !W.TourLaeuft ? null : Text(d, "id") switch { Seitennamen.Planung => Seitennamen.Planung, Seitennamen.Expedition => Seitennamen.Expedition, _ => W.TourSeite }, new Angabe("id", Typ.Text, "id der Seite"));
+        Auswahl("ich", "Das eigene Bild unten links (Antwort zeige mit dem Profil)", _ => { if (!W.TourLaeuft) return null; W.EigenesProfil(); return Seitennamen.Profil; });
+    }
+
+    protected Bergansicht A => Kern.Ansicht;
+
+    protected override JsonObject Werte()
+    {
+        var q = A.Frage; bool offen = q is not null && A.Offen(q);
+        var o = offen ? Inhalt(q!) : Leer();
+        o["leiste"] = W.TourLaeuft ? W.Leiste(Name) : new JsonObject();
+        o["laedt"] = q is not null && !offen && !A.Kaputt;
+        o["kaputt"] = q is null || A.Kaputt;
+        o["titel"] = q?.Berg ?? "";
+        o["name"] = q?.Name ?? "";
+        o["gesicht"] = W.EigenerKopf();
+        return o;
+    }
+    protected abstract JsonObject Inhalt(Bergfrage q);
+    protected abstract JsonObject Leer();
+    protected override void NachWerten(Bruecke bruecke) => A.SchickeBild(bruecke, Name);
+
+    /// <summary>Tut etwas am Berg, wenn die Karte da ist. Vorher tut der Knopf nichts.</summary>
+    protected Func<JsonObject, string?> Tu(Action<Bergfrage, JsonObject> was) => d => { if (A.Frage is { } q && A.Offen(q)) was(q, d); return null; };
+}
+
+public sealed class RouteSeite : BergplanSeite
+{
+    public RouteSeite(Spielkern kern) : base(kern, Seitennamen.Route, "Der Berg in 3D mit den bekannten Routen und dem Knopf für eine neue",
+        new Angabe("routen", Typ.Liste, "je id, name, jahr, kann (schaffst du, schwer für dich, noch zu schwer), art und an"),
+        new Angabe("angaben", Typ.Liste, "zur gewählten Route, je name, wert und art"),
+        new Angabe("planen", Typ.Text, "Beschriftung des Knopfs, leer wenn man hier nichts wählen kann"),
+        new Angabe("gemerkt", Typ.Liste, "eigene Linien für später, je nr und name"))
+    {
+        Auswahl("waehlen", "Eine Route in der Liste, noch einmal hebt es auf (Antwort werte)", Tu((_, d) => A.WaehleRoute(Text(d, "id"))), new Angabe("id", Typ.Text, "id der Route"));
+        Auswahl("planen", "Die gewählte Route planen (Antwort zeige)", _ => A.Frage is { } q && A.Offen(q) && A.PlaneRoute(q) ? Seitennamen.Ziel : null);
+        Auswahl("zeichnen", "Draw a line (Antwort zeige)", _ => { A.Dann(q => { if (W.TourLaeuft) A.BeginneUmplanen(q); else A.BeginneNeu(q, true); }); return Seitennamen.Linie; });
+        Auswahl("vorschlagen", "Die Figur schlägt Linien vor (Antwort zeige)", _ => { A.Dann(A.SchlageVor); return Seitennamen.Linie; });
+        Auswahl("weiter", "An einer gemerkten Linie weitermachen (Antwort zeige)", d => { int nr = Zahl(d, "nr"); A.Dann(q => A.MacheWeiter(q, nr)); return Seitennamen.Linie; }, new Angabe("nr", Typ.Zahl, "Nummer der Linie"));
+        Auswahl("zurueck", "Der Pfeil neben dem Titel (Antwort zeige)", _ => W.TourLaeuft ? Seitennamen.Expedition : Seitennamen.Ziel);
+    }
+    protected override JsonObject Inhalt(Bergfrage q) => A.Routenseite(q);
+    protected override JsonObject Leer() => new() { ["routen"] = new JsonArray(), ["angaben"] = new JsonArray(), ["planen"] = "", ["gemerkt"] = new JsonArray() };
+}
+
+public sealed class LinieSeite : BergplanSeite
+{
+    public LinieSeite(Spielkern kern) : base(kern, Seitennamen.Linie, "Eine eigene Linie ziehen oder den Weg am Berg ändern (P333)",
+        new Angabe("felder", Typ.Text, "wie viele Felder die Linie hat, leer ohne Linie"),
+        new Angabe("zeilen", Typ.Liste, "zur Linie, je name, wert (kann leer sein) und art"),
+        new Angabe("wert", Typ.Liste, "was die Tour ungefähr wert ist, ebenso"),
+        new Angabe("meinung", Typ.Text, "was die Figur dazu sagt"),
+        new Angabe("feld", Typ.Objekt, "das zuletzt berührte Feld mit quelle und zeilen, sonst leer"),
+        new Angabe("stelle", Typ.Objekt, "die angeklickte Stelle mit titel und umwege (je nr und text), sonst leer"),
+        new Angabe("vorschlaege", Typ.Liste, "je nr, text und an"),
+        new Angabe("kann_zurueck", Typ.Wahrheit, "ja, wenn es etwas zurückzunehmen gibt"),
+        new Angabe("kann_fertig", Typ.Wahrheit, "ja, wenn die Figur die Linie zu Ende suchen kann"),
+        new Angabe("oben", Typ.Wahrheit, "ja, wenn die Linie oben ankommt"),
+        new Angabe("grund", Typ.Text, "warum man noch nicht planen kann, sonst leer"),
+        new Angabe("fertig", Typ.Text, "Beschriftung des Knopfs zum Fertigmachen"),
+        new Angabe("umplanen", Typ.Wahrheit, "ja, wenn man am Berg ist und den Weg ändert"))
+    {
+        var nr = new Angabe("nr", Typ.Zahl, "Nummer");
+        Auswahl("schritt_zurueck", "Undo (Antwort werte)", Tu((q, _) => A.Zurueck(q)));
+        Auswahl("loeschen", "Clear (Antwort werte)", Tu((q, _) => A.Loesche(q)));
+        Auswahl("zu_ende", "Die Figur macht die Linie fertig (Antwort werte)", Tu((q, _) => A.MacheFertig(q)));
+        Auswahl("vorschlag", "Eine vorgeschlagene Linie nehmen (Antwort werte)", Tu((q, d) => A.NimmVorschlag(q, Zahl(d, "nr"))), nr);
+        Auswahl("umweg", "Einen Umweg nehmen (Antwort werte)", Tu((q, d) => A.NimmUmweg(q, Zahl(d, "nr"))), nr);
+        Auswahl("merken", "Save for later (Antwort zeige)", _ => { if (A.Frage is { } q && A.Offen(q)) A.Merke(q); return W.TourLaeuft ? W.TourSeite : Seitennamen.Route; });
+        Entscheidung("planen", "Diese Linie planen (Antwort zeige)", _ => A.Frage is { } q && A.Offen(q) && A.Plane(q) ? W.TourLaeuft ? W.TourSeite : Seitennamen.Ziel : null);
+        Auswahl("zurueck", "Der Pfeil neben dem Titel (Antwort zeige)", _ => W.TourLaeuft ? W.TourSeite : Seitennamen.Route);
+    }
+    protected override JsonObject Inhalt(Bergfrage q) => A.Linienseite(q);
+    protected override JsonObject Leer() => new()
+    {
+        ["felder"] = "", ["zeilen"] = new JsonArray(), ["wert"] = new JsonArray(), ["meinung"] = "", ["feld"] = new JsonObject(), ["stelle"] = new JsonObject(), ["vorschlaege"] = new JsonArray(),
+        ["kann_zurueck"] = false, ["kann_fertig"] = false, ["oben"] = false, ["grund"] = "", ["fertig"] = "", ["umplanen"] = false,
+    };
+}
+
+/// <summary>
+/// Die 3D-Ansicht selbst. Sie ist keine eigene Seite, sondern steht auf mehreren Seiten und spricht immer hierüber mit dem Kern.
+/// Gelesen wird nur beim ersten Öffnen einer Gegend, danach kommt alles aus dem Speicher.
+/// </summary>
+public sealed class Berg3DSeite : Seite
+{
+    private readonly Spielkern _kern;
+    public Berg3DSeite(Spielkern kern) => _kern = kern;
+    public override string Name => Seitennamen.Berg3D;
+
+    private static readonly Angabe SeitenName = new("seite", Typ.Text, "Name der Seite, auf der die Ansicht steht");
+
+    public override IReadOnlyList<NachrichtenArt> Liefert { get; } = new[]
+    {
+        new NachrichtenArt("gegend", "Diese Karte zeigen. Kommt sofort, damit die Oberfläche schon lädt, während der Kern die Gegend betritt",
+            new Angabe("ordner", Typ.Text, "Ordner in massive/")),
+        new NachrichtenArt("wissen", "Was die Figur über jedes Feld weiß oder glaubt (P110), nie die Wahrheit",
+            new Angabe("stand", Typ.Text, "Kennung, die Oberfläche schickt sie bei offen wieder mit"),
+            new Angabe("daten", Typ.Text, "je Feld 4 Byte, gzip und Base64, Aufbau in spiel/BRUECKE.md")),
+        new NachrichtenArt("schnee", "Wo Neuschnee liegt", new Angabe("daten", Typ.Text, "je Feld 1 Byte (0 keiner, 255 ganz weiß), gzip und Base64, leer ohne Schnee")),
+        new NachrichtenArt("bild", "Alles, was über dem Berg liegt",
+            SeitenName,
+            new Angabe("modus", Typ.Text, "route (ansehen), linie (zeichnen, alle Felder farbig) oder tour (nur die eigene Linie)"),
+            new Angabe("zeigt", Typ.Liste, "Felder mit Farbe und Muster"),
+            new Angabe("linien", Typ.Liste, "je art (weg, route, luecke, umweg, seil, spur), felder und route (Kennung in der Karte, sonst leer)"),
+            new Angabe("ringe", Typ.Liste, "Felder, die man als Nächstes antippen kann"),
+            new Angabe("marken", Typ.Liste, "schwerste und gefährlichste Stellen, je nr, feld, art (schwer oder gefahr) und an"),
+            new Angabe("leute", Typ.Liste, "andere, je name, feld und blass (nur gehört, nicht gesehen)"),
+            new Angabe("frage", Typ.Zahl, "Feld mit Fragezeichen, wenn man merkt, dass man verirrt ist, sonst minus 1"),
+            new Angabe("ich", Typ.Objekt, "die eigene Linie und wo man ist, mit schluessel, route, felder, glied, irr (Irrwege) und sekunden (so lange wandert der Punkt), leer vor der Tour"),
+            new Angabe("schilder", Typ.Liste, "je name, art (gipfel, huette, lager, depot), feld, x, y, z und wichtig"),
+            new Angabe("licht", Typ.Objekt, "hoch und richtung der Sonne in Grad, dunkel (so viele Grad unter dem Horizont ist Nacht), halb und weg (schlechte Sicht in Metern, 0 heißt klar) und lampe in Metern"),
+            new Angabe("blick", Typ.Objekt, "wohin die Kamera schaut, mit nr (neu heißt hinfliegen), felder, wand (Kennung der Wand von vorn, sonst leer) und wandfelder (was darin in der Mitte steht)")),
+        new NachrichtenArt("feld", "Antwort auf feld, die Werte eines Felds, wie die Figur sie kennt",
+            new Angabe("feld", Typ.Zahl, "Nummer, minus 1 wenn es hier nichts zu zeigen gibt"),
+            new Angabe("quelle", Typ.Text, "wie sicher sie sich ist"),
+            new Angabe("zeilen", Typ.Liste, "je name, wert und art")),
+    };
+
+    public override IReadOnlyList<NachrichtenArt> Auswahlen { get; } = new[]
+    {
+        new NachrichtenArt("offen", "Die Ansicht ist zu sehen (Antwort gegend, wissen, schnee und bild)", SeitenName,
+            new Angabe("ordner", Typ.Text, "Karte, die sie schon hat, sonst leer"), new Angabe("stand", Typ.Text, "Wissen, das sie schon hat, sonst leer")),
+        new NachrichtenArt("feld", "Ein Klick auf ein Feld (Antwort feld, beim Zeichnen kommt es zur Linie dazu)", SeitenName, new Angabe("feld", Typ.Zahl, "Nummer des Felds")),
+        new NachrichtenArt("strich", "Eine Linie mit gedrückter Maustaste (Antwort bild)", SeitenName, new Angabe("felder", Typ.Liste, "Felder in der Reihenfolge, in der die Maus darüber ging")),
+        new NachrichtenArt("marke", "Eine markierte Stelle angeklickt (Antwort bild)", SeitenName, new Angabe("nr", Typ.Zahl, "Nummer der Stelle")),
+        new NachrichtenArt("da", "Die Gegend ist fertig gezeichnet (keine Antwort)", new Angabe("ms", Typ.Zahl, "wie lange es vom Öffnen an gedauert hat, fürs Protokoll")),
+    };
+
+    public override void BeiAuswahl(string art, JsonObject daten, Bruecke bruecke)
+    {
+        if (art == "da") return;
+        string seite = daten["seite"]!.GetValue<string>();
+        var a = _kern.Ansicht;
+        if (a.Frage is not { } q) return;
+        if (art == "offen")
+        {
+            if (daten["ordner"]!.GetValue<string>() != q.Gegend) bruecke.Senden(Name, "gegend", new JsonObject { ["ordner"] = q.Gegend });
+            bool war = a.Offen(q);
+            if (!war) { a.Oeffne(q); Neu(seite, bruecke); }
+            a.Schicke(bruecke, seite, daten["stand"]!.GetValue<string>());
+            return;
+        }
+        if (!a.Offen(q)) return;
+        switch (art)
+        {
+            case "feld":
+                int f = (int)daten["feld"]!.GetValue<double>();
+                if (seite == Seitennamen.Linie) { a.Strich(q, new[] { f }); Neu(seite, bruecke); a.SchickeBild(bruecke, seite); }
+                else bruecke.Senden(Name, "feld", a.Zeigbar(q, seite, f) ? a.Feld(q, f) : a.Feld(q, -1));
+                break;
+            case "strich":
+                a.Strich(q, daten["felder"]!.AsArray().Select(x => (int)x!.GetValue<double>()).ToArray());
+                Neu(seite, bruecke); a.SchickeBild(bruecke, seite);
+                break;
+            case "marke":
+                a.Marke(q, (int)daten["nr"]!.GetValue<double>());
+                Neu(seite, bruecke); a.SchickeBild(bruecke, seite);
+                break;
+        }
+    }
+
+    private static void Neu(string seite, Bruecke bruecke)
+    {
+        if (bruecke.Seiten.FirstOrDefault(s => s.Name == seite) is WerteSeite s) s.SchickeWerte(bruecke);
+    }
+}

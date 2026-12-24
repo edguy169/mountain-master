@@ -45,6 +45,7 @@
   function zeige(seite, ueber) {
     if (ueber) darueber = seite;
     else {
+      if (window.Berg3D) window.Berg3D.verlassen();
       if (seite !== gezeigt) unten.textContent = '';
       gezeigt = seite;
       darueber = null;

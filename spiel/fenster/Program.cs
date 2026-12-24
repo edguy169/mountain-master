@@ -18,8 +18,7 @@ internal static class Program
         log.Zeile($"Fenster gestartet, {RuntimeInformation.OSDescription}, {RuntimeInformation.FrameworkDescription}");
         log.Zeile($"Hauptordner {wurzel}");
         using var kern = new Spielkern(wurzel, null, null, datenOrdner);
-        string oberflaeche = Path.Combine(wurzel, "spiel", "oberflaeche");
-        Application.Run(new Hauptfenster(kern, log, oberflaeche, datenOrdner));
+        Application.Run(new Hauptfenster(kern, log, wurzel, datenOrdner));
         log.Schreibe();
         return 0;
     }

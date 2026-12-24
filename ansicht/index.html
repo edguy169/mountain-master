@@ -25,11 +25,12 @@ label.z{display:flex;justify-content:space-between;align-items:center;gap:8px;ma
 .route{padding:6px 4px;border-bottom:1px solid var(--li);cursor:pointer}.route:hover{background:#ffffff10}.route.an{background:#f0b24a22}.route b{display:block}.route a{color:#8fc1ff;font-size:11px;margin-right:6px}
 .stufe{display:inline-block;min-width:18px;text-align:center;border-radius:4px;padding:0 4px;font-size:11px;font-weight:700;color:#111}.sA{background:#7fd38a}.sB{background:#f0d06a}.sC{background:#e39a6a}
 #schild{position:fixed;inset:0;pointer-events:none;z-index:2;overflow:hidden}
-.ort{position:absolute;transform:translate(-50%,-100%);white-space:nowrap;font-size:12px;text-shadow:0 1px 3px #000,0 0 2px #000;padding-bottom:9px}.ort:after{content:"";position:absolute;left:50%;bottom:0;width:1px;height:8px;background:#fffc}.ort.g{font-weight:700;font-size:13px}.ort.l{color:#ffe2a8}
+.ort{position:absolute;transform:translate(-50%,-100%);white-space:nowrap;font-size:12px;text-shadow:0 1px 3px #000,0 0 2px #000;padding-bottom:9px}.ort:after{content:"";position:absolute;left:50%;bottom:0;width:1px;height:8px;background:#fffc}.ort.g{font-weight:700;font-size:13px}.ort.l{color:#ffe2a8;transform:translate(14px,-50%);padding:0}.ort.l:after{display:none}
 #lade{position:fixed;left:50%;bottom:10px;transform:translateX(-50%);z-index:6;font-size:12px;color:var(--t2);background:var(--fl);border-radius:8px;padding:3px 10px}
 #fehler{position:fixed;left:50%;top:40%;transform:translate(-50%,-50%);z-index:9;background:#5b1f1fee;border:1px solid #c66;border-radius:10px;padding:14px 18px;max-width:80%;display:none}
 #quellen{position:fixed;right:10px;bottom:6px;z-index:4;font-size:10.5px;color:#c8d2dc;text-shadow:0 1px 2px #000;text-align:right;max-width:60%}
 #wand{position:fixed;inset:0;z-index:7;background:#0d1116;display:none}#wand canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+#ebene{position:fixed;inset:0;width:100%;height:100%;z-index:7;pointer-events:none}body:not(.vorn) #ebene{z-index:1}
 #wandkopf{position:absolute;left:10px;top:10px;z-index:2;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
 #legende{display:flex;gap:2px;margin-top:8px;align-items:center;font-size:11px;color:var(--t2);flex-wrap:wrap}#legende i{display:inline-block;width:17px;height:12px;border-radius:2px;font-style:normal;text-align:center;font-size:9px;line-height:12px;color:#000a}
 #mehr{display:none}
@@ -48,8 +49,7 @@ label.z{display:flex;justify-content:space-between;align-items:center;gap:8px;ma
  <div class="kasten klapp">
   <label class="z">Farbe zeigt<select id="farbe"><option value="0">Schwierigkeit</option><option value="1">Gefahr, alle</option><option value="2">Lawinen</option><option value="3">Steinschlag</option><option value="4">Eisschlag</option><option value="5">Wechten</option><option value="6">Lagerplätze</option></select></label>
   <label class="z">Klettern<select id="haken"><option value="0">frei geklettert</option><option value="1">mit Haken</option></select></label>
-  <label class="z">Wissen<select id="wissen"><option value="0">alles bekannt</option><option value="1">mit Fernglas gesehen</option><option value="2">nur Foto</option><option value="3">nie gesehen</option></select></label>
-  <label class="z">Tageszeit<input id="zeit" type="range" min="6" max="19" step="0.25" value="15"></label>
+  <label class="z">Tageszeit<input id="zeit" type="range" min="0" max="24" step="0.25" value="14"></label>
   <label class="z">Neuschnee<input id="schnee" type="range" min="0" max="1" step="0.05" value="0"></label>
   <label class="z">Farben für Rot-Grün-Schwäche<input id="blind" type="checkbox"></label>
   <div id="legende"></div>
@@ -59,6 +59,7 @@ label.z{display:flex;justify-content:space-between;align-items:center;gap:8px;ma
 <div id="liste" class="kasten" style="display:none"></div>
 <div id="summe" class="kasten" style="display:none"></div>
 <div id="wand"><div id="wandkopf"><button id="wzu">Zurück zum Berg</button><select id="wwahl" style="width:auto"></select><span class="klein" id="winfo"></span></div><canvas id="wc"></canvas></div>
+<canvas id="ebene"></canvas>
 <div id="lade">lädt</div><div id="fehler"></div><div id="quellen"></div>
 <script type="module" src="app.js"></script>
 </body>

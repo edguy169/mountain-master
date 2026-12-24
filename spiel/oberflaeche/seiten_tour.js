@@ -31,6 +31,8 @@
     ]);
   }
 
+  B.rahmen = rahmen;
+
   /** Zustand immer mit Zeichen und Wort, nie nur Farbe. */
   function stand(z) { return h('span', '.stand.art-' + (z.art || 'ohne'), null, [B.zeichen(z.art === 'ok' ? 'ok' : 'warn', 16, 2), z.text]); }
   function kastenkopf(titel, rechts) { return h('div', '.kastenkopf', null, [h('h2', '', null, titel), rechts]); }
@@ -75,7 +77,7 @@
     return h('section', '.papier.bergkarte', null, h('div', '.blatt', null, [
       h('div', '.oben', null, [
         h('h2', '', null, b.titel),
-        h('span', '.spaeter', null, [t('seite.expedition_noch_nicht'), h('button', '.tinte.niedrig', { aus: true }, t('seite.expedition_in_3d'))])
+        h('span', '.spaeter', null, [b.karte ? null : t('seite.expedition_noch_nicht'), h('button', '.tinte.niedrig', { bei: s('expedition', 'in_3d'), aus: !b.karte, merk: 'in_3d' }, t('seite.alle_in_3d'))])
       ]),
       h('div', '.zeichnungsflaeche', null, [
         h('img', '', { src: 'bild/' + b.bild, alt: '', draggable: 'false' }),
@@ -197,6 +199,7 @@
   // ---- Am Berg ----
   var FARBEN = ['3FA84C', '7FC64C', 'C6D63F', 'F4D133', 'F79E28', 'ED6623', 'D33323', '931928', '330C1E', '0F050C'];
   function ansicht(d) {
+    if (d.karte) return h('section', '.ansicht', { id: 'ansicht' }, B.platz3d('berg', h('button', '.klein', { bei: s('berg', 'umplanen'), merk: 'umplanen' }, t('seite.alle_umplanen'))));
     var punkt = d.begangen[d.begangen.length - 1], weg = { fill: 'none', 'stroke-linejoin': 'round', 'stroke-linecap': 'round' };
     function strich(punkte, farbe, breite, deckt, stueck) {
       var a = { d: pfad(punkte), stroke: farbe, 'stroke-width': breite, 'stroke-opacity': deckt };
@@ -205,7 +208,7 @@
       return svg('path', a);
     }
     var nacht = d.nacht ? h('div', '.nacht', { stil: { '--x': punkt[0] + 'px', '--y': punkt[1] + 'px' } }) : null;
-    // Hier kommt in S6.3 die 3D-Ansicht hin, bis dahin steht ein Standbild
+    // Gibt es von diesem Berg noch keine Karte, steht ein Standbild da
     return h('section', '.ansicht', { id: 'ansicht' }, [
       h('img', '', { src: 'bild/' + d.bild, alt: '', draggable: 'false' }),
       nacht,
@@ -221,7 +224,7 @@
           h('span', '.farben', null, FARBEN.map(function (f, i) { return h('span', i > 5 ? '.hell' : '', { stil: { background: '#' + f } }, i + 1); })),
           h('span', '.muster', null), t('seite.berg_steinschlag')
         ] : null,
-        h('span', '.spaeter', null, [t('seite.berg_noch_nicht'), h('button', '.klein', { aus: true }, t('seite.berg_umplanen'))])
+        h('span', '.spaeter', null, [t('seite.berg_noch_nicht'), h('button', '.klein', { aus: true }, t('seite.alle_umplanen'))])
       ])
     ]);
   }
@@ -277,9 +280,9 @@
     return [
       B.kopf(t('seite.bericht_titel'), null, 0, s('bericht', 'menue')),
       h('main', '.haupt-links.bericht', null, [
-        B.papier('', [B.bergbild(d.bild, d.titel), h('div', '.unterschrift', null, [h('h2', '', null, d.titel), h('span', '', null, d.zeit)])]),
+        B.papier('', [d.karte ? h('div', '.bergbild', null, B.platz3d('bericht')) : B.bergbild(d.bild, d.titel), h('div', '.unterschrift', null, [h('h2', '', null, d.titel), h('span', '', null, d.zeit)])]),
         h('section', '.rechts-spalte', null, [
-          h('div', '.kasten.ergebnis', null, d.zeilen.map(function (z) {
+          h('div', d.zeilen.length > 8 ? '.kasten.ergebnis.eng' : '.kasten.ergebnis', null, d.zeilen.map(function (z) {
             return h('div', '.ergebniszeile', null, [h('span', '.name', null, z.name), z.art ? h('span', '.wert', null, stand({ art: z.art, text: z.wert })) : h('span', '.wert', null, z.wert)]);
           })),
           B.fuss(B.gross(t('seite.bericht_nachlesen'), s('bericht', 'nachlesen')), B.gross(t('seite.bericht_neue_tour'), s('bericht', 'neue_tour'), 'haupt'))

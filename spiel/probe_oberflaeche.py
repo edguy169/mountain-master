@@ -17,7 +17,7 @@ def ok(b,text):
 class Kern:
     """Der echte Kern in einem eigenen Prozess, jede Zeile ist eine Nachricht."""
     async def start(s,ordner):
-        s.p=await asyncio.create_subprocess_exec('dotnet',SPIEL+'/kern.tests/bin/Release/net10.0/MountainMaster.Tests.dll','bruecke-stdio','--repo',REPO,'--einstellungen',ordner,stdin=asyncio.subprocess.PIPE,stdout=asyncio.subprocess.PIPE,limit=1<<24);s.seiten=[]
+        s.p=await asyncio.create_subprocess_exec('dotnet',SPIEL+'/kern.tests/bin/Release/net10.0/MountainMaster.Tests.dll','bruecke-stdio','--repo',REPO,'--einstellungen',ordner,stdin=asyncio.subprocess.PIPE,stdout=asyncio.subprocess.PIPE,limit=1<<26);s.seiten=[]
         s.lauf=asyncio.create_task(s.lies())
     async def lies(s):
         while z:=await s.p.stdout.readline():
@@ -38,7 +38,7 @@ PRUEF='''()=>{
   if(!/auto|scroll/.test(c.overflowX+c.overflowY)&&c.display!=='inline'&&e.tagName!=='INPUT'&&(e.scrollWidth>e.clientWidth+1&&e.clientWidth>0||e.scrollHeight>e.clientHeight+2&&e.clientHeight>0)&&!e.hasAttribute('data-frei'))aus.push('läuft über '+name(e)+' '+[e.scrollWidth,e.clientWidth,e.scrollHeight,e.clientHeight]);
   if(!rl&&(r.left<s.left-1||r.right>s.right+1||r.top<s.top-1||r.bottom>s.bottom+1)&&!e.closest('[data-frei]'))aus.push('ragt hinaus '+name(e))}
  // 2. Texte und Knöpfe, die übereinander liegen
- const T=[];const w=document.createTreeWalker(wurzel,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){if(!n.nodeValue.trim()||!sicht(n.parentElement)||n.parentElement.closest('[data-frei]'))continue;const q=document.createRange();q.selectNodeContents(n);for(const r of q.getClientRects())T.push([r,n.parentElement])}
+ const T=[];const w=document.createTreeWalker(wurzel,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){if(!n.nodeValue.trim()||!sicht(n.parentElement)||n.parentElement.closest('[data-frei]'))continue;const q=document.createRange();q.selectNodeContents(n);let k=null;for(let p=n.parentElement;p&&p!==wurzel;p=p.parentElement)if(/auto|scroll/.test(getComputedStyle(p).overflowY)){k=p.getBoundingClientRect();break}for(const r of q.getClientRects())if(!k||r.top>=k.top-2&&r.bottom<=k.bottom+2)T.push([r,n.parentElement])}
  for(let i=0;i<T.length;i++)for(let j=i+1;j<T.length;j++){const[a,x]=T[i],[b,y]=T[j];if(x===y)continue;const u=Math.min(a.right,b.right)-Math.max(a.left,b.left),v=Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top);if(u>2*f&&v>5*f)aus.push('übereinander '+name(x)+' und '+name(y))}
  // 3. Leere Beschriftungen und Lücken, die niemand gefüllt hat
  for(const e of wurzel.querySelectorAll('button,h1,h2')){if(sicht(e)&&!e.textContent.trim()&&!e.getAttribute('aria-label'))aus.push('ohne Text '+e.outerHTML.slice(0,80))}
@@ -72,21 +72,21 @@ class Seite:
 from probe_ablauf import ABLAUF    # was geklickt wird, je Abschnitt eine Funktion
 
 async def main():
-    tmp=tempfile.mkdtemp();H=functools.partial(http.server.SimpleHTTPRequestHandler,directory=SPIEL+'/oberflaeche');H.log_message=None
+    tmp=tempfile.mkdtemp();H=functools.partial(http.server.SimpleHTTPRequestHandler,directory=REPO);H.log_message=None
     class S(http.server.SimpleHTTPRequestHandler):
-        def __init__(s,*a,**k):super().__init__(*a,directory=SPIEL+'/oberflaeche',**k)
+        def __init__(s,*a,**k):super().__init__(*a,directory=REPO,**k)
         def log_message(s,*a):pass
     sv=http.server.ThreadingHTTPServer(('127.0.0.1',0),S);threading.Thread(target=sv.serve_forever,daemon=True).start()
     async with async_playwright() as p:
         b=await p.chromium.launch(executable_path=CHROME,args=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--no-sandbox','--enable-webgl'])
         fremd=[]
-        async def neu(kern,w,h_):
+        async def neu(kern,w,h_,punkte=None):
             g=await b.new_page(viewport=dict(width=w,height=h_));fehler=[]
             g.on('pageerror',lambda e:fehler.append(str(e)));g.on('console',lambda m:fehler.append(m.text) if m.type=='error' else None)
             g.on('request',lambda r:fremd.append(r.url) if not r.url.startswith(('http://127.0.0.1','data:','blob:')) else None)
             await g.expose_function('__anKern',lambda n:kern.an(n))
             await g.add_init_script('window.__h=[];window.__vomKern=n=>window.__h.forEach(f=>f({data:n}));window.chrome=window.chrome||{};window.chrome.webview={postMessage:n=>window.__anKern(JSON.stringify(n)),addEventListener:(t,f)=>window.__h.push(f)};')
-            kern.seiten=[g];await g.goto(f'http://127.0.0.1:{sv.server_port}/index.html');s=Seite(g,kern);s.fehler=fehler;await s.steht('start');return s
+            kern.seiten=[g];await g.goto(f'http://127.0.0.1:{sv.server_port}/spiel/oberflaeche/index.html'+(f'?bildpunkte={punkte}' if punkte else ''));s=Seite(g,kern);s.fehler=fehler;await s.steht('start');return s
         for name,f in ABLAUF:
             if NUR and not any(n in name for n in NUR):continue
             print('\n== '+name,flush=True);ordner=os.path.join(tmp,name);kern=Kern();await kern.start(ordner);a=time.time()

@@ -37,4 +37,7 @@ public sealed partial class Spielkern
             return _tourwertung;
         }
     }
+
+    /// <summary>Dieselbe Rechnung mit demselben Rekordbuch, aber für Leute, die nicht in der Kartei stehen (die Beispieltouren).</summary>
+    public Tourwertung TourwertungFuer(Func<int, bool> istFrau) => new(Unterwegs, Wertregeln, Tourwertung.Buch, new Tourgefahr(Unterwegs, Wertregeln, Koerperregeln), Linienplaner.Regeln, istFrau, id => Linienbuch.Finde(id));
 }

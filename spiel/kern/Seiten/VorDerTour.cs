@@ -11,7 +11,7 @@ public sealed class StartSeite : WerteSeite
         new Angabe("daten_ok", Typ.Wahrheit, "nein, wenn beim Start eine Datei des Spiels fehlte oder kaputt war"),
         new Angabe("meldungen", Typ.Liste, "fertige Texte zu Problemen beim Start oder beim Laden, sonst leer"))
     {
-        Auswahl("neue_tour", "Single climb (Antwort zeige)", _ => { kern.Werte.NeueTour(); return Seitennamen.Ziel; });
+        Auswahl("neue_tour", "Single climb (Antwort zeige)", _ => { kern.Werte.NeueTour(); kern.Ansicht.Vergiss(); return Seitennamen.Ziel; });
         Auswahl("laden", "Load (Antwort zeige mit der Seite des Spielstands, oder werte mit einer Meldung)", _ => kern.Lade() ? kern.Ablauf.Seite : null);
         Auswahl("einstellungen", "Settings (Antwort zeige)", _ => Seitennamen.Einstellungen);
         Auswahl("beenden", "Quit, das Fenster schließt sich (keine Antwort)", _ => kern.Beende() ? Nichts : Seitennamen.Rueckfrage);
@@ -33,9 +33,11 @@ public sealed class ZielSeite : WerteSeite
         new Angabe("zeilen", Typ.Liste, SeitenHilfe.ZeilenText),
         new Angabe("titel", Typ.Text, "Berg und Route"),
         new Angabe("zeit", Typ.Text, "Monat und Jahr"),
-        new Angabe("bild", Typ.Text, "Datei des Standbilds in bild/, leer wenn es keins gibt"))
+        new Angabe("bild", Typ.Text, "Datei des Standbilds in bild/, leer wenn es keins gibt"),
+        new Angabe("karte", Typ.Wahrheit, "ja, wenn es den Berg in 3D gibt"))
     {
         MitMenue();
+        Auswahl("in_3d", "See it in 3D (Antwort zeige)", _ => kern.Ansicht.Beginne(kern.Werte.GeplanteRoute));
         Auswahl("zeile_aendern", "Ein Pfeil an einer Zeile (Antwort werte)", d => { W.ZielAendern(Text(d, "zeile"), Zahl(d, "richtung")); return null; }, SeitenHilfe.ZeileAendern);
         Auswahl("wuerfeln", "Random climb (Antwort werte)", _ => { W.ZielWuerfeln(); return null; });
         Auswahl("zurueck", "Back (Antwort zeige)", _ => Seitennamen.Start);

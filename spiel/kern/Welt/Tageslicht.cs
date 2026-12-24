@@ -12,6 +12,14 @@ public static class Tageslicht
         return Math.Asin(Math.Sin(b) * Math.Sin(d) + Math.Cos(b) * Math.Cos(d) * Math.Cos(15 * (stunde - 12) * Bogen)) * Grad;
     }
 
+    /// <summary>Wo die Sonne steht, in Grad von Norden über Osten. Nur für Licht und Schatten in der 3D-Ansicht.</summary>
+    public static double Richtung(double breite, DateOnly tag, double stunde)
+    {
+        double d = -23.44 * Math.Cos(2 * Math.PI * (tag.DayOfYear + 10) / 365) * Bogen, b = breite * Bogen, h = 15 * (stunde - 12) * Bogen;
+        double g = Math.Atan2(-Math.Cos(d) * Math.Sin(h), Math.Sin(d) * Math.Cos(b) - Math.Cos(d) * Math.Cos(h) * Math.Sin(b)) * Grad;
+        return g < 0 ? g + 360 : g;
+    }
+
     /// <summary>
     /// Von wann bis wann man ohne Lampe etwas sieht, in Stunden auf die Minute genau. (0, 24) heißt immer, null heißt nie.
     /// </summary>

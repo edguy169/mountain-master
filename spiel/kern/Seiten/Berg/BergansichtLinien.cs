@@ -1,0 +1,386 @@
+using System.Text.Json.Nodes;
+using MountainMaster.Kern.Leiten;
+using MountainMaster.Kern.Linien;
+using MountainMaster.Kern.Wert;
+using MountainMaster.Kern.Welt;
+using Linie = MountainMaster.Kern.Linien.Linie;
+
+namespace MountainMaster.Kern.Seiten;
+
+/// <summary>Routen ansehen, eine eigene Linie ziehen, Umwege, Vorschläge und was die Tour ungefähr wert ist (S6.3, P108, P333, P136, P316). Gerechnet wird alles im Linienplaner.</summary>
+public sealed partial class Bergansicht
+{
+    private readonly Dictionary<string, Linie> _aus = new(StringComparer.Ordinal);
+    private int _start = -1, _feld = -1, _stelle = -1, _gewaehlt = -1, _fest;
+    private string _route = "", _umplanen = "";
+    private bool _keiner;                          // er sollte etwas vorschlagen und wusste nichts
+    private (string Schluessel, int Glied) _war = ("", 0);
+    private IReadOnlyList<Vorschlag> _vorschlaege = Array.Empty<Vorschlag>();
+    private IReadOnlyList<Umweg> _umwege = Array.Empty<Umweg>();
+
+    private Linienvorrat Vorrat => _kern.Werte.Linien;
+    private EigeneKarte Karte(Bergfrage q) => Welt.Karte(q.Wer);
+
+    private void VergissLinie()
+    {
+        _aus.Clear(); _start = _feld = _stelle = _gewaehlt = -1; _fest = 0; _route = _umplanen = ""; _war = ("", 0);
+        _vorschlaege = Array.Empty<Vorschlag>(); _umwege = Array.Empty<Umweg>();
+    }
+
+    /// <summary>Eine neue Tour beginnt. Was vorher am Berg war, gilt nicht mehr, die Karte selbst bleibt geladen.</summary>
+    public void Vergiss() { _welt = null; _figur = ""; VergissLinie(); }
+
+    /// <summary>Aus dem, was im Spielstand steht, die Linie für den Planer. Passt sie nicht zur Karte, gibt es sie nicht.</summary>
+    private Linie Aus(Planlinie p)
+    {
+        string k = p.Eigene ? string.Join(',', p.Felder) + "|" + string.Join(',', p.Ergaenzt) : p.Route;
+        if (_aus.TryGetValue(k, out var l)) return l;
+        if (_aus.Count > 200) _aus.Clear();
+        if (!p.Eigene) return _aus[k] = Linie.Aus(G.Route(p.Route) ?? throw new InvalidDataException("Route " + p.Route));
+        var er = new bool[p.Felder.Length];
+        foreach (int i in p.Ergaenzt) if (i >= 0 && i < er.Length) er[i] = true;
+        return _aus[k] = Linie.Neu(G, _kern.Linienbuch.NeueId(), Linienart.Gezeichnet, p.Felder, er);
+    }
+
+    private Planlinie Plan(Bergfrage q, Linie l)
+    {
+        double hoch = 0;
+        for (int i = 1; i < l.Anzahl; i++) hoch += Math.Max(0, G.Z[l.Felder[i]] - G.Z[l.Felder[i - 1]]);
+        var p = new Planlinie { Route = l.Route?.Id ?? "", Name = l.Route is null ? "" : l.Route.Name, Felder = l.Route is null ? l.Felder.ToArray() : Array.Empty<int>(), Ergaenzt = l.Route is null ? Enumerable.Range(0, l.Anzahl).Where(l.Ergaenzt).ToArray() : Array.Empty<int>(), Gegend = q.Gegend, Ziel = q.Ziel, Hoehenmeter = hoch };
+        return p;
+    }
+
+    private bool Gehoert(Bergfrage q, Planlinie p) => p.Gegend == q.Gegend && p.Ziel == q.Ziel && p.Felder.All(f => f >= 0 && f < G.N);
+    private Linie? Entwurf(Bergfrage q) => Vorrat.Entwurf is { } p && Gehoert(q, p) ? Aus(p) : null;
+    private void Setze(Bergfrage q, Linie? l)
+    {
+        Vorrat.Entwurf = l is null ? null : Plan(q, l);
+        if (l is not null) _start = -1;
+        _stelle = -1; _umwege = Array.Empty<Umweg>(); _keiner = false;
+        _marken = null;
+    }
+
+    // ---- Bekannte Routen -----------------------------------------------------------------------------------------------------------------
+
+    private List<Route> Routen(Bergfrage q) => G.RoutenAmZiel(q.Ziel).Where(Welt.Jahr.Kennt).Select(r => G.Routen[r]).Where(r => !r.OhneLinie && r.GleichWie is null && r.Felder.Length > 1)
+        .OrderBy(r => r.Jahr ?? int.MaxValue).ThenBy(r => r.Nr).ToList();
+
+    private Route? GezeigteRoute(Bergfrage q) => Routen(q).FirstOrDefault(r => r.Id == _route);
+
+    public void WaehleRoute(string id) => _route = _route == id ? "" : id;
+    /// <summary>Öffnet die Seite mit den Routen, gewählt ist die, die gerade geplant ist. Ohne Karte bleibt man, wo man ist.</summary>
+    public string? Beginne(string route)
+    {
+        if (Frage is null) return null;
+        Dann(_ => _route = route);
+        return Seitennamen.Route;
+    }
+
+    private static readonly string[] Traut = { "seite.route_schafft", "seite.route_schwer", "seite.route_zu_schwer" };
+    private static readonly string[] TrautArt = { "ok", "achtung", "" };
+
+    /// <summary>Die Werte der Seite mit den bekannten Routen (Vorlage mountain.png).</summary>
+    public JsonObject Routenseite(Bergfrage q)
+    {
+        var routen = Routen(q);
+        var meinungen = Planer.Beurteile(routen.Select(Linie.Aus).ToArray(), Karte(q), q.Kopf);
+        var liste = new JsonArray(); var angaben = new JsonArray(); string plan = "";
+        for (int i = 0; i < routen.Count; i++)
+        {
+            var (r, m) = (routen[i], meinungen[i]);
+            liste.Add(new JsonObject { ["id"] = r.Id, ["name"] = Routenname(r.Id, r.Name), ["jahr"] = r.Jahr?.ToString(System.Globalization.CultureInfo.InvariantCulture) ?? "", ["kann"] = T(Traut[(int)m.Zutrauen]), ["art"] = TrautArt[(int)m.Zutrauen], ["an"] = r.Id == _route });
+            if (r.Id != _route) continue;
+            var l = Linie.Aus(r);
+            if (r.Jahr is int j) angaben.Add(Zeile(T("seite.route_zuerst"), j.ToString(System.Globalization.CultureInfo.InvariantCulture)));
+            angaben.Add(Zeile(T("seite.route_laenge"), Fmt.Meter(r.LaengeM)));
+            angaben.Add(Zeile(T("seite.route_schwerste"), Schwerste(q, l)));
+            angaben.Add(Zeile(T("seite.route_naechte"), m.Tage <= 1 ? T("seite.route_naechte_keine") : Fmt.Zahl(m.Tage - 1)));
+            foreach (var z in Wert(q, l)) angaben.Add(z);
+            plan = _kern.Werte.TourLaeuft ? "" : T("seite.route_planen", ("route", Routenname(r.Id, r.Name)));
+        }
+        return new JsonObject
+        {
+            ["routen"] = liste, ["angaben"] = angaben, ["planen"] = plan,
+            ["gemerkt"] = new JsonArray(Vorrat.Gemerkt.Select((p, i) => (p, i)).Where(x => Gehoert(q, x.p)).Select(x => (JsonNode?)new JsonObject { ["nr"] = x.i, ["name"] = Linienname(q, x.p) }).ToArray()),
+        };
+    }
+
+    private string Routenname(string id, string name) => _kern.Werte.Routenname(id) ?? Ortsname(name);
+    /// <summary>Eigene Linien heißen nach ihrer Höhe, dazu steht, ob etwas unbekannt ist.</summary>
+    private string Linienname(Bergfrage q, Planlinie p)
+    {
+        int n = Aus(p).Unbekannte(Karte(q));
+        return T(n > 0 ? "seite.feld_linie_unbekannt" : "seite.feld_linie", ("hoehe", Fmt.Meter(p.Hoehenmeter)));
+    }
+
+    // ---- Was in Worten zu einer Linie steht ---------------------------------------------------------------------------------------------------
+
+    private string Schwerste(Bergfrage q, Linie l)
+    {
+        var k = Karte(q); var bild = Planer.Bild.Lies(k, q.Kopf);
+        var da = l.Felder.Where(f => !bild.Grau[f] && G.Art[f] == Gelaende.Klettern).ToArray();
+        if (da.Length == 0) return T(l.Felder.All(f => bild.Grau[f]) ? "seite.feld_nie" : "seite.feld_gehen");
+        int f = da.MaxBy(x => bild.Schwer[x]);
+        var (_, _, von, bis) = k.Anzeige(f, q.Kopf.Blick, Welt.Regeln, bild.Schwer);
+        if (!da.Any(x => bild.MitHaken[x])) return Spanne(von, bis);
+        return T("seite.feld_mit_haken", ("frei", Spanne(von, bis)), ("haken", Fmt.Zahl(da.Where(x => bild.MitHaken[x]).Max(bild.Wert))));
+    }
+
+    private static readonly string[][] Gefahrworte =
+    {
+        new[] { "seite.feld_wenig_lawine", "seite.feld_etwas_lawine", "seite.feld_viel_lawine" },
+        new[] { "seite.feld_wenig_stein", "seite.feld_etwas_stein", "seite.feld_viel_stein" },
+        new[] { "seite.feld_wenig_eis", "seite.feld_etwas_eis", "seite.feld_viel_eis" },
+    };
+
+    private (string Text, bool Da) Schlimmste(Bergfrage q, Linie l)
+    {
+        var k = Karte(q); var bild = Planer.Bild.Lies(k, q.Kopf); int hoch = 0, art = 0;
+        foreach (int f in l.Felder) for (int a = 0; a < 3; a++) { int g = Gefahr(k, bild, f, a); if (g > hoch) (hoch, art) = (g, a); }
+        return hoch == 0 ? (T(Oft[0]), false) : (T(Gefahrworte[art][hoch - 1]), true);
+    }
+
+    /// <summary>Was die Tour ungefähr wert ist, wenn alles klappt (P316): Stufe, das erste Neue und das Ansehen. Geschätzt mit dem, was die Figur weiß.</summary>
+    private IEnumerable<JsonObject> Wert(Bergfrage q, Linie l)
+    {
+        if (l.Unbekannte(Karte(q)) == l.Anzahl) yield break;
+        var regeln = _kern.Wertregeln;
+        var w = _kern.Tourwertung.Schaetze(l, Planer.Bild.Lies(Karte(q), q.Kopf), q.Art, q.Frei, false, q.Tag, Gipfelort(q));
+        if (w is null) yield break;
+        yield return Zeile(T("wert.stufe"), Fmt.Zahl(w.Stufe));
+        if (w.Gipfel.SelectMany(g => g.Rekorde.Select(r => Tourbericht.Neues(r, g.Berg))).FirstOrDefault(t => t is not null) is { } neu) yield return Zeile(T("wert.neues"), T(neu.Schluessel, neu.Werte.Select(p => (p.Key, (object)p.Value)).ToArray()), "ok");
+        yield return Zeile(T("wert.ansehen"), T("seite.feld_etwa", ("zahl", Fmt.Zahl(w.Wert(regeln)))));
+    }
+
+    private int Gipfelort(Bergfrage q)
+    {
+        string name = _kern.Wertregeln.AngabeZu(q.Ziel)?.Name ?? q.Berg;
+        return G.Gipfel.FirstOrDefault(o => G.Orte[o].Name == name, -1);
+    }
+
+    /// <summary>
+    /// Wo eine Linie oben ankommt: auf dem Gipfel, dort, wo eine bekannte Route zu Ende ist, oder (Annahme) auf Gehgelände in deren Nähe und Höhe. An einer Wand wie dem El Capitan endet die Tour am oberen Rand.
+    /// </summary>
+    private HashSet<int> Oben(Bergfrage q)
+    {
+        var l = G.RoutenAmZiel(q.Ziel).Select(r => G.Routen[r]).Where(r => !r.Versuch && r.Felder.Length > 1 && Welt.Jahr.Kennt(r.Nr)).Select(r => r.Felder[^1]).ToHashSet();
+        int g = Gipfelort(q);
+        if (g >= 0 && G.Orte[g].Feld >= 0) l.Add(G.Orte[g].Feld);
+        return l;
+    }
+
+    private bool KommtOben(Bergfrage q, Linie l)
+    {
+        var oben = Oben(q); int f = l.Ziel;
+        if (oben.Contains(f)) return true;
+        return G.Art[f] <= Gelaende.Gehgelaende && oben.Any(o => Math.Abs(G.Z[o] - G.Z[f]) < 60 && Math.Sqrt(Math.Pow(G.X[o] - G.X[f], 2) + Math.Pow(G.Y[o] - G.Y[f], 2)) < 400);
+    }
+
+    // ---- Eine Linie ziehen (P333) -----------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Umplanen am Berg: Was schon gegangen ist, bleibt, geändert wird nur, was noch kommt.</summary>
+    public void BeginneUmplanen(Bergfrage q)
+    {
+        if (_kern.Werte.Tourort is not { } ort || ort.Vorbei) { _fest = 0; return; }
+        var l = Aus(ort.Linie); _fest = Math.Clamp(ort.Glied, 0, l.Anzahl - 1) + 1;
+        string s = $"{ort.Schluessel}|{l.Id}|{ort.Glied}";
+        if (_umplanen != s || Entwurf(q) is not { } e || !e.Felder.Take(_fest).SequenceEqual(l.Felder.Take(_fest))) { _umplanen = s; Setze(q, l); }
+        _vorschlaege = Array.Empty<Vorschlag>();
+    }
+
+    /// <summary>Eine neue Linie, ohne Umplanen.</summary>
+    public void BeginneNeu(Bergfrage q, bool behalten = false)
+    {
+        _fest = 0; _vorschlaege = Array.Empty<Vorschlag>(); _gewaehlt = -1;
+        if (!behalten) { Setze(q, null); _start = -1; }
+    }
+
+    public void MacheWeiter(Bergfrage q, int nr)
+    {
+        BeginneNeu(q, true);
+        if (nr >= 0 && nr < Vorrat.Gemerkt.Count && Gehoert(q, Vorrat.Gemerkt[nr])) Setze(q, Aus(Vorrat.Gemerkt[nr]));
+    }
+
+    /// <summary>Ein Strich mit gedrückter Maustaste oder ein einzelnes Feld. Beginnt er an der angefangenen Linie, geht es von dort weiter.</summary>
+    public void Strich(Bergfrage q, IReadOnlyList<int> felder)
+    {
+        var f = felder.Where(x => x >= 0 && x < G.N).ToList();
+        if (f.Count == 0) return;
+        _feld = f[^1]; _vorschlaege = Array.Empty<Vorschlag>(); _gewaehlt = -1;
+        var l = Entwurf(q); var davor = l;
+        if (l is null)
+        {
+            if (_start >= 0 && _start != f[0]) f.Insert(0, _start);
+            if (f.Distinct().Count() < 2) { _start = f[0]; return; }
+        }
+        else if (l.Platz(f[0]) < 0)
+        {
+            int i = l.Anzahl - 1;
+            while (i >= Math.Max(1, _fest - 1) && !G.SindNachbarn(l.Felder[i], f[0])) i--;
+            if (i >= Math.Max(1, _fest - 1) && i < l.Anzahl - 1) davor = Bis(l, i + 1);
+        }
+        var neu = Planer.AusStrich(f, Karte(q), q.Kopf, q.Wer, 0, davor);
+        if (neu is null || _fest > 0 && !neu.Felder.Take(_fest).SequenceEqual(l!.Felder.Take(_fest))) return;      // was gegangen ist, bleibt
+        Setze(q, neu);
+    }
+
+    private Linie Bis(Linie l, int n) => Linie.Neu(G, _kern.Linienbuch.NeueId(), Linienart.Gezeichnet, l.Felder.Take(n).ToArray(), Enumerable.Range(0, n).Select(l.Ergaenzt).ToArray(), l.Von);
+
+    public void Zurueck(Bergfrage q)
+    {
+        if (Entwurf(q) is not { } l) { _start = -1; return; }
+        if (l.Anzahl <= _fest) return;
+        var neu = Planer.Zuruecknehmen(l);
+        if (neu is null || neu.Anzahl < _fest) { if (_fest > 1) Setze(q, Bis(l, _fest)); else { int s = l.Start; Setze(q, null); _start = s; } }
+        else Setze(q, neu);
+    }
+
+    public void Loesche(Bergfrage q)
+    {
+        _vorschlaege = Array.Empty<Vorschlag>(); _gewaehlt = -1; _start = _feld = -1;
+        Setze(q, _fest > 1 && Entwurf(q) is { } l ? Bis(l, _fest) : null);
+    }
+
+    /// <summary>Der Kletterer macht die Linie bis oben fertig. Was er dazutut, ist als ergänzt markiert.</summary>
+    public void MacheFertig(Bergfrage q)
+    {
+        if (Entwurf(q) is not { } l || KommtOben(q, l)) return;
+        var v = Planer.Vorschlaege(Karte(q), q.Kopf, new[] { l.Ziel }, Oben(q).ToArray(), q.Wer, 1);
+        if (v.Count == 0) return;
+        var weg = v[0].Linie.Felder; var felder = l.Felder.ToList(); var er = Enumerable.Range(0, l.Anzahl).Select(l.Ergaenzt).ToList();
+        foreach (int f in weg.Skip(1)) { felder.Add(f); er.Add(true); }
+        Setze(q, Linie.Neu(G, _kern.Linienbuch.NeueId(), Linienart.Gezeichnet, felder, er, q.Wer));
+    }
+
+    /// <summary>Zwei oder drei Linien, wie die Figur sie auf ihrer Karte findet (P136). Los geht es am Fuß der Wand oder am Einstieg einer bekannten Route.</summary>
+    public void SchlageVor(Bergfrage q)
+    {
+        BeginneNeu(q);
+        var routen = Routen(q);
+        var fuss = routen.Select(r => r.Felder[0]).ToHashSet();
+        string wand = Wandkennung(Bergfelder(q));
+        if (wand.Length > 0 && G.WandNachKurz(wand) is { } netz) foreach (int f in Planer.Rand(netz.Nr).Unten) fuss.Add(f);
+        // Nur über Kletterfelder, sonst schlägt er den Wanderweg von hinten vor
+        _vorschlaege = Planer.Vorschlaege(Karte(q), q.Kopf, fuss.ToArray(), Oben(q).ToArray(), q.Wer);
+        _keiner = _vorschlaege.Count == 0;
+        if (!_keiner) NimmVorschlag(q, 0);
+    }
+
+    public void NimmVorschlag(Bergfrage q, int nr)
+    {
+        if (nr < 0 || nr >= _vorschlaege.Count) return;
+        var v = _vorschlaege; _gewaehlt = nr;
+        Setze(q, v[nr].Linie);
+    }
+
+    // ---- Markierte Stellen und Umwege ----------------------------------------------------------------------------------------------------------------
+
+    private IReadOnlyList<Markierung>? _marken;
+    private IReadOnlyList<Markierung> Marken(Bergfrage q) => _marken ??= Entwurf(q) is { } l ? Planer.Markiere(l, Karte(q), q.Kopf).Where(m => m.Von >= _fest).ToArray() : Array.Empty<Markierung>();
+
+    public void Marke(Bergfrage q, int nr)
+    {
+        var m = Marken(q);
+        if (nr < 0 || nr >= m.Count || nr == _stelle || Entwurf(q) is not { } l) { _stelle = -1; _umwege = Array.Empty<Umweg>(); return; }
+        _stelle = nr; _feld = m[nr].Feld;
+        _umwege = Planer.Umwege(l, m[nr], Karte(q), q.Kopf).Where(u => u.Von >= _fest).ToArray();
+    }
+
+    public void NimmUmweg(Bergfrage q, int nr) { if (nr >= 0 && nr < _umwege.Count) Setze(q, _umwege[nr].Linie); }
+
+    public void Merke(Bergfrage q)
+    {
+        if (Vorrat.Entwurf is not { } e || !Gehoert(q, e)) return;
+        string s = string.Join(',', e.Felder);
+        if (!Vorrat.Gemerkt.Any(p => p.Gegend == e.Gegend && p.Route == e.Route && string.Join(',', p.Felder) == s)) Vorrat.Gemerkt.Add(e);
+    }
+
+    /// <summary>Diese Linie wird geplant, vor der Tour als Route und am Berg als neuer Weg. Nein, solange sie nicht oben ankommt.</summary>
+    public bool Plane(Bergfrage q)
+    {
+        if (Entwurf(q) is not { } l || !KommtOben(q, l)) return false;
+        _kern.Werte.RouteNehmen(Vorrat.Entwurf!);
+        return true;
+    }
+
+    /// <summary>Die auf der Seite gewählte bekannte Route wird geplant.</summary>
+    public bool PlaneRoute(Bergfrage q)
+    {
+        if (GezeigteRoute(q) is not { } r) return false;
+        _kern.Werte.RouteNehmen(Plan(q, Linie.Aus(r)));
+        return true;
+    }
+
+    /// <summary>Zeichnet die Linie, die nächsten Felder, die markierten Stellen und die Umwege ein.</summary>
+    private void LinieImBild(Bergfrage q, JsonArray linien, JsonArray ringe, JsonArray marken)
+    {
+        var l = Entwurf(q);
+        for (int i = 0; i < _vorschlaege.Count; i++) if (i != _gewaehlt) linien.Add(Strich("umweg", _vorschlaege[i].Linie.Felder));
+        if (l is not null)
+        {
+            // Der helle Strich zuerst ganz, darüber die Stücke, die der Kletterer ergänzt hat
+            if (_fest > 1) linien.Add(Strich("spur", l.Felder.Take(_fest)));
+            linien.Add(Strich("weg", l.Felder.Skip(Math.Max(0, _fest - 1))));
+            foreach (var s in l.Stuecke().Where(s => (s.Merkmal & Stueckmerkmal.Ergaenzt) != 0)) linien.Add(Strich("luecke", l.Felder.Skip(Math.Max(0, s.Von - 1)).Take(s.Bis - s.Von + 3)));
+            foreach (var u in _umwege) linien.Add(Strich("umweg", u.Linie.Felder.Skip(Math.Max(0, u.Von - 1)).Take(u.Felder.Count + 2)));
+            var m = Marken(q);
+            for (int i = 0; i < m.Count; i++) marken.Add(new JsonObject { ["nr"] = i, ["feld"] = m[i].Feld, ["art"] = m[i].Art == Markierungsart.Gefahr ? "gefahr" : "schwer", ["an"] = i == _stelle });
+        }
+        int ende = l?.Ziel ?? _start;
+        if (ende >= 0)
+        {
+            if (l is null) ringe.Add(ende);
+            foreach (int n in G.Nachbarn(ende)) if (l is null || l.Platz(n) < 0) ringe.Add(n);
+        }
+    }
+
+    /// <summary>Die Werte der Seite zum Ziehen einer Linie (Vorlage new_route.png).</summary>
+    public JsonObject Linienseite(Bergfrage q)
+    {
+        var l = Entwurf(q); var zeilen = new JsonArray(); string meinung = "", grund = ""; bool oben = false; var wert = new JsonArray();
+        if (l is not null)
+        {
+            var m = Planer.Beurteile(l, Karte(q), q.Kopf);
+            var (gefahr, da) = Schlimmste(q, l); int schlaf = l.Felder.Count(f => G.Lager[f] >= 2 && !Karte(q).Grau(f)), nie = l.Unbekannte(Karte(q));
+            zeilen.Add(Zeile(T("seite.linie_hoehe"), Fmt.Meter(m.AufstiegM)));
+            zeilen.Add(Zeile(T("seite.route_schwerste"), Schwerste(q, l), TrautArt[(int)m.Zutrauen] == "ok" ? "" : "achtung"));
+            zeilen.Add(Zeile(T("seite.linie_gefahr"), gefahr, da ? "achtung" : ""));
+            zeilen.Add(Zeile(T("seite.linie_schlafplaetze"), schlaf == 0 ? T("seite.linie_noch_keine") : Fmt.Zahl(schlaf), schlaf == 0 && m.Tage > 1 ? "achtung" : ""));
+            if (nie > 0) zeilen.Add(Zeile(T(nie == 1 ? "seite.linie_nie_eins" : "seite.linie_nie", ("zahl", nie)), "", "achtung"));
+            foreach (var z in Wert(q, l)) wert.Add(z);
+            meinung = string.Join(' ', m.Saetze.Select(_kern.Texte.Hole));
+            oben = KommtOben(q, l);
+            grund = oben ? "" : T("seite.linie_nicht_oben");
+        }
+        else if (_keiner) meinung = T("seite.linie_kein_vorschlag");
+        var stelle = new JsonObject();
+        if (_stelle >= 0 && _stelle < Marken(q).Count)
+            stelle = new JsonObject
+            {
+                ["titel"] = T(Marken(q)[_stelle].Art == Markierungsart.Gefahr ? "seite.linie_stelle_gefahr" : "seite.linie_stelle_schwer"),
+                ["umwege"] = new JsonArray(_umwege.Select((u, i) => (JsonNode?)new JsonObject { ["nr"] = i, ["text"] = string.Join(' ', u.Saetze.Select(_kern.Texte.Hole)) }).ToArray()),
+            };
+        return new JsonObject
+        {
+            ["felder"] = l is null ? "" : T(l.Anzahl == 1 ? "seite.linie_ein_feld" : "seite.linie_felder", ("zahl", l.Anzahl)),
+            ["zeilen"] = zeilen, ["wert"] = wert, ["meinung"] = meinung, ["feld"] = _feld >= 0 ? Feld(q, _feld) : new JsonObject(), ["stelle"] = stelle,
+            ["vorschlaege"] = new JsonArray(_vorschlaege.Select((v, i) => (JsonNode?)new JsonObject { ["nr"] = i, ["an"] = i == _gewaehlt, ["text"] = string.Join(' ', v.Meinung.Saetze.Take(2).Select(_kern.Texte.Hole)) }).ToArray()),
+            ["kann_zurueck"] = l is not null && l.Anzahl > Math.Max(1, _fest) || _start >= 0, ["kann_fertig"] = l is not null && !oben, ["oben"] = oben, ["grund"] = grund,
+            ["fertig"] = T("seite.linie_fertig", ("name", q.Name)), ["umplanen"] = _fest > 0,
+        };
+    }
+
+    // ---- Bericht -----------------------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Was die fertige Tour wert war (Tourbericht.Zeilen, P316). Der Verlauf kommt von dem, der die Tour führt.</summary>
+    public IEnumerable<JsonObject> Berichtszeilen(Tourverlauf v, int wer, Func<int, bool> istFrau)
+    {
+        var w = _kern.TourwertungFuer(istFrau).Rechne(v).Von(wer);
+        if (w is null) yield break;
+        foreach (var z in Tourbericht.Zeilen(w, _kern.Wertregeln))
+        {
+            string wert = z.Art is "ansehen" or "ruhm" && double.TryParse(z.Wert.Werte.GetValueOrDefault("zahl"), System.Globalization.CultureInfo.InvariantCulture, out double x) ? Fmt.Zahl(x) : _kern.Texte.Hole(z.Wert);
+            yield return Zeile(_kern.Texte.Hole(z.Name), wert, z.Art == "neu" ? "ok" : "");
+        }
+    }
+}

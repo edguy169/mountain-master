@@ -237,6 +237,9 @@ public sealed class Linienplaner
     /// <summary>Was er zu einer Linie sagt, egal woher sie kommt.</summary>
     public Linienmeinung Beurteile(Linie linie, EigeneKarte karte, in Plankopf wer, int tag = 0) { _bild.Lies(karte, wer, tag); return Meinung(linie); }
 
+    /// <summary>Dasselbe für viele Linien auf einmal, etwa für die Liste der bekannten Routen. Seine Karte wird nur einmal gelesen.</summary>
+    public IReadOnlyList<Linienmeinung> Beurteile(IReadOnlyList<Linie> linien, EigeneKarte karte, in Plankopf wer, int tag = 0) { _bild.Lies(karte, wer, tag); return linien.Select(Meinung).ToArray(); }
+
     // ---- Schwerste und gefährlichste Stellen, Umwege -------------------------------------------------------------------------------------------
 
     /// <summary>Die schwersten und die gefährlichsten Stellen, wie er sie sieht (P333), jede Art für sich, die schlimmste zuerst.</summary>

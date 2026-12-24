@@ -361,3 +361,71 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .ergebniszeile .name { color: var(--hell); }
 .ergebniszeile .wert { font-weight: 600; text-align: right; }
 .ergebniszeile .stand { font-weight: 600; }
+
+/* ---- Der Berg in 3D (S6.3) ---- */
+.berg3d { position: absolute; inset: 0; display: flex; flex-direction: column; background: #181D21; color: var(--weiss); }
+.berg3d .bild { position: relative; flex: 1; min-height: 0; overflow: hidden; }
+.berg3d canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+.berg3d .ebene, .berg3d .schilder { pointer-events: none; }
+.berg3d .wand { position: absolute; inset: 0; background: #0D1116; }
+.berg3d .schilder { position: absolute; inset: 0; overflow: hidden; }
+.berg3d .ort { position: absolute; white-space: nowrap; padding: 2px 9px; border-radius: 3px; background: rgba(24, 29, 33, 0.82); font-size: 15px; font-weight: 500; line-height: 1.4; }
+.berg3d .ort.g { transform: translate(-50%, -100%) translateY(-8px); }
+.berg3d .ort.l { transform: translate(15px, -50%); }
+.berg3d .legende { position: static; flex: none; }
+.berg3d .legende > span { flex: none; }
+.muster.striche { background: repeating-linear-gradient(135deg, #CDC5B4 0 5px, #4A463D 5px 7px); }
+.steuer { position: absolute; left: 16px; right: 16px; top: 16px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; pointer-events: none; }
+.steuer .knopfreihe { display: flex; gap: 8px; }
+.steuer .zweite { width: 100%; justify-content: flex-end; }
+.wahlknopf { pointer-events: auto; height: 40px; padding: 0 14px; border-radius: 4px; border: 1px solid var(--rand); background: rgba(30, 36, 41, 0.92); font-size: 15px; font-weight: 500; white-space: nowrap; }
+.wahlknopf[aria-pressed="true"] { background: var(--sand); border-color: var(--sand); color: var(--schiefer); }
+.feldkarte { position: absolute; right: 16px; bottom: 16px; width: 330px; padding: 12px 16px; border-radius: 4px; border: 1px solid var(--kastenrand); background: rgba(28, 34, 39, 0.95); display: flex; flex-direction: column; gap: 5px; font-size: 15px; }
+.feldkarte .kopfzeile { display: flex; justify-content: space-between; gap: 12px; padding-bottom: 6px; margin-bottom: 2px; border-bottom: 1px solid var(--kastenrand); }
+.feldkarte .kopfzeile span { color: var(--leise); }
+.feldkarte .kopfzeile strong { font-family: var(--schmal); font-size: 18px; color: var(--sand); }
+.kartelaedt { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--schmal); font-size: 24px; color: var(--hell); background: #181D21; }
+.wert.art-achtung, .paar .art-achtung { font-weight: 600; }
+
+.bergplan { flex: 1; min-height: 0; padding: 20px 28px 26px; display: flex; gap: 18px; }
+.linkespalte { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
+.kopf + .bergplan { padding: 20px 56px 28px; }
+.bergplan .titel { display: flex; align-items: center; gap: 20px; flex: none; height: 44px; }
+.bergplan .titel h1 { font-size: 36px; line-height: 1.1; font-weight: 700; white-space: nowrap; }
+.bergfeld { position: relative; flex: 1; min-height: 0; border-radius: 4px; overflow: hidden; background: #181D21; }
+.rechtespalte { width: 400px; flex: none; min-height: 0; display: flex; flex-direction: column; gap: 10px; }
+.rechtespalte .kasten { padding: 16px 18px; gap: 8px; }
+.rechtespalte .paar .wert { min-width: 0; }
+.werte.kasten { gap: 4px; padding: 10px 18px 12px; }
+.werte .paar { line-height: 1.3; }
+.werte .kastenkopf { align-items: center; padding-bottom: 7px; margin-bottom: 3px; }
+.werte .kastenkopf h2 { margin-right: auto; }
+.werte .klein { height: 30px; padding: 0 10px; font-size: 14px; }
+.routen { flex: 1; min-height: 0; }
+.routen .liste { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 4px; scrollbar-width: thin; scrollbar-color: var(--rand) transparent; }
+.route { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex: none; min-height: 44px; padding: 5px 12px; border-radius: 4px; border: 1px solid transparent; background: none; text-align: left; font-size: 16px; line-height: 1.2; }
+.route[aria-pressed="true"] { background: var(--gewaehlt); border-color: var(--blau); }
+.route:focus-visible { outline-offset: -2px; }
+.route .leise { margin-left: 8px; }
+.route .kann { font-size: 15px; font-weight: 500; white-space: nowrap; }
+.route.hoch { flex-direction: column; align-items: flex-start; gap: 2px; padding: 8px 12px; }
+.route.hoch span { font-size: 15px; color: var(--hell); }
+.angaben { flex: none; display: flex; flex-direction: column; gap: 5px; padding-top: 10px; border-top: 1px solid var(--kastenrand); }
+.gross.blau { background: var(--gewaehlt); border-color: var(--blau); height: 48px; flex: none; }
+.kurz { overflow: hidden; text-overflow: ellipsis; }
+.neueroute, .meinung { flex: none; }
+.neueroute .blatt, .meinung .blatt { padding: 12px 20px 14px; gap: 9px; }
+.neueroute h2 { font-size: 26px; line-height: 1; font-weight: 700; }
+.meinung h3 { font-size: 20px; font-weight: 700; }
+.meinung .fragekopf { align-items: flex-start; }
+.meinung .hand { font-size: 17px; line-height: 1.4; }
+.zweiknoepfe { display: flex; gap: 10px; }
+.zweiknoepfe > button { flex: 1; min-width: 0; padding: 0 8px; }
+.gemerkt { display: flex; flex-direction: column; gap: 6px; max-height: 96px; overflow-y: auto; border-top: 1px solid #A59C88; padding-top: 10px; scrollbar-width: thin; }
+.gemerkt > div { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.gemerkt .hand { font-size: 17px; line-height: 1.2; }
+.in3d { position: absolute; right: 36px; top: 36px; background: rgba(224, 215, 195, 0.92); }
+.ziel .papier { position: relative; }
+.bericht div.bergbild { position: relative; }
+.ergebnis.eng { padding-top: 10px; padding-bottom: 10px; }
+.ergebnis.eng .ergebniszeile { padding-top: 15px; padding-bottom: 15px; }

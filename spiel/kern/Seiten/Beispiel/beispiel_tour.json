@@ -236,6 +236,7 @@
  "touren": {
   "wand": {
    "jahr": 1963,
+   "karte": {"gegend": "massiv_09_yosemite", "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_EL_CAPITAN", "berg": "El Capitan", "route": "ROUTE_EL_CAPITAN_THE_NOSE"},
    "leute": [
     "jack",
     "ray"
@@ -521,6 +522,7 @@
    "gegend": "El Capitan",
    "szenen": {
     "turm": {
+     "platz": "El Cap Tower", "naechster": "Camp IV",
      "datum": "1963-05-15",
      "uhr": 16,
      "ort": "El Cap Tower",
@@ -596,6 +598,7 @@
      "weg": 32
     },
     "morgen": {
+     "platz": "El Cap Tower", "naechster": "Camp IV",
      "datum": "1963-05-16",
      "uhr": 6,
      "ort": "El Cap Tower",
@@ -655,6 +658,7 @@
      "weg": 32
     },
     "sturz": {
+     "platz": "Camp IV", "davor": 2, "naechster": "Camp IV",
      "datum": "1963-05-15",
      "uhr": 20,
      "ort": "seite.bsp_ort_unter_camp4",

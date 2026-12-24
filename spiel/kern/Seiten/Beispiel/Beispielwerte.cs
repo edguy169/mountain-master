@@ -82,7 +82,7 @@ public sealed partial class Beispielwerte : ISeitenwerte
     public void NeueTour()
     {
         var s = _v.Start;
-        _z = new Zustand { Gebiet = s.Gebiet, Berg = s.Berg, Ausgangspunkt = s.Ausgangspunkt, Jahr = s.Jahr, Monat = s.Monat, Route = s.Route, Stil = s.Stil, EndgueltigerTod = true, Teams = { new TeamStand { Leute = Kopie(s.Team) } } };
+        _z = new Zustand { Gebiet = s.Gebiet, Berg = s.Berg, Ausgangspunkt = s.Ausgangspunkt, Jahr = s.Jahr, Monat = s.Monat, Route = s.Route, Stil = s.Stil, EndgueltigerTod = true, Weltsaat = Saat(), Teams = { new TeamStand { Leute = Kopie(s.Team) } } };
         _t = new Tourstand();
         NeuPacken();
     }
@@ -110,21 +110,23 @@ public sealed partial class Beispielwerte : ISeitenwerte
                 Zeile("start", "seite.ziel_start", N(g.Start[_z.Ausgangspunkt]), g.Start.Count),
                 Zeile("jahr", "seite.ziel_jahr", _z.Jahr.ToString()),
                 Zeile("monat", "seite.ziel_monat", Fmt.Monat(_z.Monat)),
-                Zeile("route", "seite.ziel_route", N(r.Name), Routen(_z.Berg).Count),
+                Zeile("route", "seite.ziel_route", Zielroute, Routen(_z.Berg).Count),
                 Zeile("stil", "seite.ziel_stil", N(g.Stil[_z.Stil]), g.Stil.Count),
                 Zeile("seil", "seite.ziel_seil", T(_z.OhneSeil ? "seite.bsp_ohne_seil" : "seite.bsp_mit_seil"), Allein ? 2 : 1),
                 Zeile("tempo", "seite.ziel_tempo", T(Tempi[_z.Tempo]), Tempi.Length),
                 Zeile("frei", "seite.ziel_frei", T(_z.Frei ? "seite.bsp_ja" : "seite.bsp_nein")),
                 Zeile("tod", "seite.ziel_tod", T(_z.EndgueltigerTod ? "seite.bsp_tod_endgueltig" : "seite.bsp_tod_frei")),
             }),
-            ["titel"] = T("seite.bsp_berg_route", ("berg", N(b.Name)), ("route", N(r.Name))),
+            ["titel"] = T("seite.bsp_berg_route", ("berg", N(b.Name)), ("route", Zielroute)),
             ["zeit"] = Fmt.MonatJahr(_z.Monat, _z.Jahr),
             ["bild"] = r.Bild ?? b.Bild,
+            ["karte"] = Berg3D is not null,
         };
     }
 
     public void ZielAendern(string zeile, int richtung)
     {
+        if (zeile is "gebiet" or "berg" or "route" || zeile == "jahr" && _z.Linien.Gewaehlt is { Eigene: false }) _z.Linien.Gewaehlt = null;
         switch (zeile)
         {
             case "gebiet": SetzeGebiet(Kreis(_z.Gebiet, richtung, _v.Gebiete.Count)); break;
@@ -166,6 +168,7 @@ public sealed partial class Beispielwerte : ISeitenwerte
 
     public void ZielWuerfeln()
     {
+        _z.Linien.Gewaehlt = null;
         SetzeGebiet(Wurf(_v.Gebiete.Count));
         _z.Jahr = (int)W.RandInt(_v.Jahre[0], _v.Jahre[1]);
         _z.Monat = (int)W.RandInt(1, 12);

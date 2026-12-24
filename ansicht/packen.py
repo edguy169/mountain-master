@@ -15,7 +15,7 @@ def rein(quelle,name):
     if name.endswith(('.mmk','.mmw','.mmf','.mmn')):als_png(gzip.decompress(open(quelle,'rb').read()),name)      # .mmf und .mmn seit Schritt 4c
     elif name.endswith('.bin'):als_png(open(quelle,'rb').read(),name)
     else:shutil.copy(quelle,Z+name);L.append({'as':name,'path':Z+name})
-for f in ('index.html','app.js','texte.js'):rein(os.path.join(H,f),f)
+for f in ('index.html','app.js','berg.js','texte.js'):rein(os.path.join(H,f),f)
 M=os.path.join(H,'..','massive');rein(os.path.join(M,'index.json'),'massive/index.json')
 for d,_,fs in os.walk(M):
     for f in sorted(fs):

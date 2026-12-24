@@ -25,6 +25,8 @@ public sealed class Spuren
     public Spuren(Schnee schnee) { _schnee = schnee; }
 
     public int Anzahl => _spur.Count;
+    /// <summary>Wo jemand durchging. Ob man davon noch etwas sieht, sagt <see cref="Stand"/>.</summary>
+    public IReadOnlyCollection<int> Felder => _spur.Keys;
 
     /// <summary>Jemand geht durch dieses Feld. Eine alte Spur ist damit wieder frisch.</summary>
     public void Tritt(int feld, DateOnly tag, double stunde)
