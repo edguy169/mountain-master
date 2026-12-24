@@ -10,7 +10,8 @@ Stand 24.12.2026. Freigegeben vom Auftraggeber. Von den 47 Karten des Grundspiel
 | G4 | 18.2 Großglockner und Zillertal, 18.1 Wildspitze und Stubai | Eiger |
 | G5 | 25.1 Bernina und Bergell, 24.1 Ortler, Adamello, Brenta | Eiger. Die Brenta ist Kalk, siehe unten |
 | G6 | 5.2 Tuolumne und Incredible Hulk, 33.1 Temple Crag, 34.1 Mount Whitney | Yosemite |
-| später | Kalkalpen und Marmolada, wenn die Dolomiten fertig sind. Alaska und Torres del Paine nach Patagonien und Everest. Klettergärten nach der Fränkischen Schweiz. Himalaya und Karakorum baut der Betreuer | |
+| G7 | Absätze an den Türmen von 6.1 berichtigen, dann 13.1 Torres del Paine. Macht der Patagonien-Chat | Patagonien |
+| später | Kalkalpen und Marmolada, wenn die Dolomiten fertig sind. Alaska nach dem Everest. Klettergärten nach der Fränkischen Schweiz. Himalaya und Karakorum baut der Betreuer | |
 
 ## Zuerst lesen
 
@@ -27,6 +28,12 @@ Stand 24.12.2026. Freigegeben vom Auftraggeber. Von den 47 Karten des Grundspiel
 7. **Brenta (24.1).** Kalkwände mit Bändern gibt es als Muster erst mit den Dolomiten. Diese Karte deshalb als letzte bauen und vorher nachsehen, ob `verfahren/landschaft/dolomiten/` schon etwas Brauchbares hat.
 8. **Vergleichsrouten.** Die Tabelle im Konzept („Vergleich mit echten Routen“, suche nach „Walkerpfeiler“) nennt Sollwerte für viele berühmte Routen. Liegt eine in der Karte, muss ihre schwerste Stelle stimmen.
 9. **Gefahr gegen die Wirklichkeit.** Berühmte gefährliche Stellen wie das Couloir du Goûter müssen gefährlich sein, beliebte Normalwege und sonnige Granitwände meist nicht.
+
+## G7, Türme (24.12.2026)
+
+- **Absätze.** Am Fuß und an den Scharten der Türme stehen waagrechte, gezackte Schneebretter, die in der Luft enden (Bild `Fitz_Roy_Ostseite_3D_v1.jpg`). Der Übergang vom Turm zum Gelände soll schräg und unregelmäßig sein, mit Schnee nur, wo er liegen bleibt. Das kommt in das Programm für Türme, damit es auch für Torres del Paine und spätere Nadeln stimmt. Fitz Roy und Cerro Torre damit neu ausgeben, beide Prüfungen und neue Bilder.
+- **Entschieden.** Torre Egger bleibt bei 2.685 m, bis eine zweite Quelle etwas anderes sagt. Die Höhen mit 2 m werden nicht benutzt. Größe des Stücks bleibt. Mermoz, Piergiorgio und Guillaumet bleiben wie gebaut.
+- **Danach 13.1 Torres del Paine** mit demselben Programm.
 
 ## Bericht
 
