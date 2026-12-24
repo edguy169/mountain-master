@@ -1053,7 +1053,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Mir Samir (5809 m), 2, `recherche/massiv_180/OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_MIR_SAMIR.json`
 - [x] Koh-i-Marchech (6450 m), 1, `recherche/massiv_180/OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_MARCHECH.json`
 - [x] Koh-i-Mondi (6234 m), 1, `recherche/massiv_180/OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_MONDI.json`
-- [ ] Shakh-i-Khabud (6190 m), 1, `recherche/massiv_180/OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_SHAKH_I_KHABUD.json`
+- [x] Shakh-i-Khabud (6190 m), 1, `recherche/massiv_180/OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_SHAKH_I_KHABUD.json`
 - [x] Koh-i-Sisgeikh (6130 m), 1, `recherche/massiv_180/OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_SISGEIKH.json`
 - [x] Koh-i-Jumi (6000 m), 1, `recherche/massiv_180/OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_JUMI.json`
 - [ ] Koh-i-Askival (5870 m), 1, `recherche/massiv_180/OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_ASKIVAL.json`
