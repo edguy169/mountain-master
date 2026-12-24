@@ -1,0 +1,882 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_SOUTHERN_CARPATHIANS_COSTILA",
+ "name": "Coștila",
+ "hoehe": 2490,
+ "lat": 45.42743,
+ "lon": 25.48524,
+ "gestein": [
+  {
+   "was": "Wände der Coștila",
+   "gestein": "Konglomerat, stellenweise Sandstein",
+   "fest": "normal",
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1993_files/AJ%201993%20273-275%20Romania.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Costila",
+   "lat": 45.42743,
+   "lon": 25.48524,
+   "z": 2490,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://peakvisor.com/peak/costila.html"
+  },
+  {
+   "art": "huette",
+   "name": "Refugiul Coștila",
+   "lat": 45.4321,
+   "lon": 25.5013,
+   "z": 1616,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://peakvisor.com/peak/costila.html"
+  },
+  {
+   "art": "huette",
+   "name": "Cabana Babele",
+   "lat": 45.4106,
+   "lon": 25.4714,
+   "z": 2209,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://gaiagps.com/hike/349386/omul-via-acces-releul-costila"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_COSTILA_FISURA_ALBASTRA",
+   "name": "Fisura Albastră (Blauer Riss, gerade Variante)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1956,
+   "erstbegeher": "Alexandru Floricioiu, Norbert Hiemesch, Roland Welkens",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "6B (rumänisch), 7-, A1",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Großer Block im Kar unter der Wand",
+     "lat": 45.424319,
+     "lon": 25.495165,
+     "z": 1870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasfleck Fußballfeld",
+     "lat": 45.4244,
+     "lon": 25.4947,
+     "z": 1940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Biwak",
+     "lat": 45.4245,
+     "lon": 25.4942,
+     "z": 2060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Biwak",
+     "lat": 45.4246,
+     "lon": 25.4937,
+     "z": 2110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Drittes Biwak",
+     "lat": 45.4247,
+     "lon": 25.4933,
+     "z": 2155,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Viertes Biwak",
+     "lat": 45.4247,
+     "lon": 25.4929,
+     "z": 2220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Grat der Valea Alba",
+     "lat": 45.4248,
+     "lon": 25.4925,
+     "z": 2265,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten und steile Rinne",
+     "von_z": 1870,
+     "bis_z": 1905,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbromania.ro/traseu/122"
+    },
+    {
+     "name": "Kamin zum Grasfleck",
+     "von_z": 1905,
+     "bis_z": 1940,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.climbromania.ro/traseu/122"
+    },
+    {
+     "name": "Grashang und Band nach links",
+     "von_z": 1940,
+     "bis_z": 1975,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbromania.ro/traseu/122"
+    },
+    {
+     "name": "Brüchiger Kamin zur Stelle La Ruine",
+     "von_z": 1975,
+     "bis_z": 2005,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.climbromania.ro/traseu/122"
+    },
+    {
+     "name": "Quergang und versteckter Riss zur großen Querung",
+     "von_z": 2005,
+     "bis_z": 2035,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.climbromania.ro/traseu/122"
+    },
+    {
+     "name": "Platte und Riss unter dem Flügel zum ersten Biwak",
+     "von_z": 2035,
+     "bis_z": 2060,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.climbromania.ro/traseu/122"
+    },
+    {
+     "name": "Riss, nasse Grotte und Überhang",
+     "von_z": 2060,
+     "bis_z": 2085,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.climbromania.ro/traseu/122"
+    },
+    {
+     "name": "Länge des Klemmholzes (Tendor) mit Quergang unter einem Dach",
+     "von_z": 2085,
+     "bis_z": 2110,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.climbromania.ro/traseu/122"
+    },
+    {
+     "name": "Ecke, Überhang und Kamin",
+     "von_z": 2110,
+     "bis_z": 2130,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.climbromania.ro/traseu/122"
+    },
+    {
+     "name": "Breiter Kamin und gebogener Riss zum dritten Biwak",
+     "von_z": 2130,
+     "bis_z": 2155,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.climbromania.ro/traseu/122"
+    },
+    {
+     "name": "Fledermausriss unter das große Dach",
+     "von_z": 2155,
+     "bis_z": 2170,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.climbromania.ro/traseu/122"
+    },
+    {
+     "name": "Querung am großen Dach, meist mit Haken",
+     "von_z": 2170,
+     "bis_z": 2185,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 8,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.climbromania.ro/traseu/122"
+    },
+    {
+     "name": "Platten und Riss zum vierten Biwak",
+     "von_z": 2185,
+     "bis_z": 2220,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.climbromania.ro/traseu/122"
+    },
+    {
+     "name": "Schlusswand, Kriechband und kleiner Kamin",
+     "von_z": 2220,
+     "bis_z": 2265,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 5,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.climbromania.ro/traseu/122"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.climbromania.ro/traseu/122",
+    "https://andrei-badea.com/2020/08/istoria-muntelui-fisura-albastra/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1993_files/AJ%201993%20273-275%20Romania.pdf",
+    "https://eclimb.ro/topo.php?crt=97&n=Fisura_Albastra_varianta_mosului_"
+   ],
+   "offen": "Das Jahr ist nicht einig: climbromania nennt 1956, das Alpine Journal 1955, andrei-badea 1955 bis 1956. Eine erste Variante (Albastra Mosului, 6A) wurde am 4. bis 6. August 1952 von Emilian Cristea und Aurel Irimia begangen, die letzten Meter zog man sie von oben hoch. Frei heute 8+. Reihenfolge und Grade der Längen aus der Quelle, Höhen und Lage geschätzt. Endet auf dem Grat unter dem Gipfel.",
+   "gesucht": [
+    "Fisura Albastră Coștila premieră alpinism traseu primii ascensioniști Peretele Văii Albe",
+    "Fisura Albastră Peretele Văii Albe 1955 Floricioiu Welkens Hiemesch traseu 6B descriere regrupări",
+    "Fisura Albastră traseul I descriere Peretele Văii Albe lungimi de coardă surplombă bivuac Floricioiu premieră"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MX_COSTILA_FISURA_PINTENULUI",
+   "name": "Fisura Pintenului Văii Albe",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1946,
+   "erstbegeher": "Niculae Baticu, Emilian Cristea (begonnen von Ionel Coman)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A (rumänisch), A1",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Band Brâul cu Jnepeni",
+     "lat": 45.425,
+     "lon": 25.4945,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Pintene-Risses",
+     "lat": 45.4251,
+     "lon": 25.4942,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grüner Kamin",
+     "lat": 45.4251,
+     "lon": 25.494,
+     "z": 2090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelchen des Pintene",
+     "lat": 45.4252,
+     "lon": 25.4937,
+     "z": 2150,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Brüchige Wand und gewaschene Stufe zum oberen Band",
+     "von_z": 1950,
+     "bis_z": 2030,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.climbromania.ro/traseu/105"
+    },
+    {
+     "name": "Riss mit Überhängen und Grotten",
+     "von_z": 2030,
+     "bis_z": 2090,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 6,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.climbromania.ro/traseu/105"
+    },
+    {
+     "name": "Grüner Kamin und rostfarbene Gipfelwand",
+     "von_z": 2090,
+     "bis_z": 2150,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.climbromania.ro/traseu/105"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.climbromania.ro/traseu/105",
+    "https://www.climbromania.ro/alpinisti/Emilian%20Cristea",
+    "https://floareadecolt.com/forum/info-montan/716-alpinism-in-bucegi-cai-de-urcare-coborare-vai"
+   ],
+   "offen": "Premiere am 4. August 1946. Etwa 8 Längen, Längenmaße fehlen in der Quelle. Höhen und Lage geschätzt, Start laut Quelle bei etwa 1950 m. Endet auf dem Pintene weit unter dem Gipfel.",
+   "gesucht": [
+    "Fisura Pintenului Coștila premieră 1946 traseu alpinism descriere Bucegi",
+    "\"Fisura Pintenului\" Văii Albe 5A prima ascensiune 1946 Emilian Cristea traseu lungimi de coardă",
+    "Fisura Pintenului Văii Albe traseu parcurgere Brâul cu Jnepeni Hornul Verde Coman 1946 poveste"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MX_COSTILA_FISURILE_CENTRALE",
+   "name": "Fisurile Centrale (Traseul Coman)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1940,
+   "erstbegeher": "Ion Coman, Oskar Schobesch",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "4A (rumänisch)",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kar unter der Wand",
+     "lat": 45.4241,
+     "lon": 25.4948,
+     "z": 1880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterste Risse",
+     "lat": 45.4242,
+     "lon": 25.4942,
+     "z": 1970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Drei Kamine",
+     "lat": 45.4243,
+     "lon": 25.4936,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Ausstieg auf den Grat",
+     "lat": 45.4245,
+     "lon": 25.4925,
+     "z": 2260,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geneigte Platte und erste Risse",
+     "von_z": 1880,
+     "bis_z": 1970,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://floareadecolt.com/forum/info-montan/716-alpinism-in-bucegi-cai-de-urcare-coborare-vai"
+    },
+    {
+     "name": "Riss mit Klemmholz als Hilfsmittel",
+     "von_z": 1970,
+     "bis_z": 2030,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://floareadecolt.com/forum/info-montan/716-alpinism-in-bucegi-cai-de-urcare-coborare-vai"
+    },
+    {
+     "name": "Drei Kamine übereinander",
+     "von_z": 2030,
+     "bis_z": 2150,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://fdocuments.net/document/monografia-orasului-statiune-turistica-de-interes-4c7b6284a6447pdfuplmonografie.html"
+    },
+    {
+     "name": "Obere Risse und Ausstieg",
+     "von_z": 2150,
+     "bis_z": 2260,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://fdocuments.net/document/monografia-orasului-statiune-turistica-de-interes-4c7b6284a6447pdfuplmonografie.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://floareadecolt.com/forum/info-montan/716-alpinism-in-bucegi-cai-de-urcare-coborare-vai",
+    "https://fdocuments.net/document/monografia-orasului-statiune-turistica-de-interes-4c7b6284a6447pdfuplmonografie.html",
+    "https://thecrag.com/routes/at/674968920/with-gear-style/trad/"
+   ],
+   "offen": "Erste Route durch die größte Wand, 17 Längen, etwa 4 Stunden. routen.json nennt 1939, der Führer (Cristea) und die Ortschronik 1940. Die Premiere war damals umstritten. Verlauf nur grob belegt, Linie und Höhen geschätzt. Endet auf dem Grat unter dem Gipfel.",
+   "gesucht": [
+    "Fisurile Centrale Peretele Coștilei premieră 1939 traseu descriere lungimi de coardă grad",
+    "\"Fisurile Centrale\" Bucegi 4A traseu alpin prima ascensiune Baticu Cristea Comănescu",
+    "Fisurile Centrale Peretele Văii Albe descriere traseu hornuri Brâul cu Jnepeni ieșire în creastă lungimi Coman Schobesch"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_COSTILA_CREASTA_GALBINELE",
+   "name": "Creasta Coștila-Gălbinele",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "3A (rumänisch), frei 6+, sonst 5- A0",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gălbinele-Tal über der zweiten Stufe",
+     "lat": 45.43,
+     "lon": 25.4975,
+     "z": 1955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Gratabsatz",
+     "lat": 45.4296,
+     "lon": 25.4955,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandstufe im Grat",
+     "lat": 45.429,
+     "lon": 25.4935,
+     "z": 2260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Grat",
+     "lat": 45.4286,
+     "lon": 25.4915,
+     "z": 2350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gras, Risse und leichte Stufen",
+     "von_z": 1955,
+     "bis_z": 2150,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/costila-galbinele-ridge/753734"
+    },
+    {
+     "name": "Schwerste Länge an der Stufe",
+     "von_z": 2150,
+     "bis_z": 2200,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://thecrag.com/en/climbing/romania/area/450710715/routes/with-grade/UIAA:6+:6+"
+    },
+    {
+     "name": "Kamin, Wand und Grat zum Ausstieg",
+     "von_z": 2200,
+     "bis_z": 2350,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/costila-galbinele-ridge/753734"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/costila-galbinele-ridge/753734",
+    "https://thecrag.com/en/climbing/romania/area/450710715/routes/with-grade/UIAA:6+:6+"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden. 510 m laut theCrag, dort 12 Längen, summitpost zählt 6. Höhen und Lage geschätzt. Endet auf dem Grat unter dem Gipfel.",
+   "gesucht": [
+    "Creasta Coștila-Gălbinele traseu alpin premieră an 5A lungimi Peretele Gălbinelelor"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_COSTILA_LEICHTESTER_WEG",
+   "name": "Fahrweg von der Cabana Babele zum Sender",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Cabana Babele",
+     "lat": 45.4106,
+     "lon": 25.4714,
+     "z": 2209,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochfläche nördlich von Babele",
+     "lat": 45.418,
+     "lon": 25.4755,
+     "z": 2314,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg unter dem Gipfel",
+     "lat": 45.424,
+     "lon": 25.482,
+     "z": 2374,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Costila",
+     "lat": 45.42743,
+     "lon": 25.48524,
+     "z": 2490,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg über die Hochfläche",
+     "von_z": 2209,
+     "bis_z": 2374,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gaiagps.com/hike/349386/omul-via-acces-releul-costila"
+    },
+    {
+     "name": "Fahrweg zum Sender auf dem Gipfel",
+     "von_z": 2374,
+     "bis_z": 2490,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.dangerousroads.org/eastern-europe/romania/9154-varful-costila.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://gaiagps.com/hike/349386/omul-via-acces-releul-costila",
+    "https://www.dangerousroads.org/eastern-europe/romania/9154-varful-costila.html",
+    "https://peakvisor.com/peak/costila.html"
+   ],
+   "offen": "Kein Kletterweg. Oben steht ein Sendeturm mit Zaun. Die Straße ist meist von Ende Oktober bis Ende Juni zu. Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Vârful Coștila 2490 m cum se ajunge cel mai ușor traseu de pe platoul Bucegi Babele releu"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_COSTILA_ABSTIEG",
+   "name": "Rückweg über die Hochfläche nach Babele",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Cabana Babele",
+     "lat": 45.4106,
+     "lon": 25.4714,
+     "z": 2209,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg unter dem Gipfel",
+     "lat": 45.424,
+     "lon": 25.482,
+     "z": 2374,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Costila",
+     "lat": 45.42743,
+     "lon": 25.48524,
+     "z": 2490,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg über die Hochfläche",
+     "von_z": 2209,
+     "bis_z": 2374,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gaiagps.com/hike/349386/omul-via-acces-releul-costila"
+    },
+    {
+     "name": "Fahrweg unter dem Sender",
+     "von_z": 2374,
+     "bis_z": 2490,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.dangerousroads.org/eastern-europe/romania/9154-varful-costila.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://gaiagps.com/hike/349386/omul-via-acces-releul-costila",
+    "https://www.dangerousroads.org/eastern-europe/romania/9154-varful-costila.html"
+   ],
+   "offen": "Üblicher Rückweg vom Gipfel. Kletterer aus der Wand steigen dagegen über Grat und Brâna Aeriană zum Refugiu Coștila ab. Im Aufstiegssinn eingetragen.",
+   "gesucht": [
+    "Vârful Coștila 2490 m cum se ajunge cel mai ușor traseu de pe platoul Bucegi Babele releu"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_COSTILA_LEICHTESTER_WEG"
+  }
+ ],
+ "bemerkung_fehlend": "An den Wänden der Coștila stehen viele weitere Kletterwege (Peretele Văii Albe 350 bis 400 m). Nicht eingetragen, weil Jahr und Verlauf noch nicht einzeln gesucht sind, etwa Traseul Central 1977, Fisura Roșie 1955, Surplomba Mare."
+}

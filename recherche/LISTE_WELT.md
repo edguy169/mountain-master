@@ -409,7 +409,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 146.1 Southern Carpathians, Coștila (1 Ziele, 3 Einträge)
 
-- [ ] Coștila (2490 m), 3, `recherche/massiv_113/OBJ_EUROPE_OUTSIDE_ALPS_SOUTHERN_CARPATHIANS_COSTILA.json`
+- [x] Coștila (2490 m), 3, `recherche/massiv_113/OBJ_EUROPE_OUTSIDE_ALPS_SOUTHERN_CARPATHIANS_COSTILA.json`
 
 ### Stück 147.1 Southern Carpathians, Moldoveanu (1 Ziele, 3 Einträge)
 
