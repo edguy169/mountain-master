@@ -1,4 +1,4 @@
-Mountain Master Konzept v445
+Mountain Master Konzept v446
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -6,7 +6,7 @@ ab dann schreiben du und die anderen Kletterer die Geschichte neu.
 
 Die Kapitel 1 bis 4 enthalten, was aus dem alten Stand unkritisch übernommen wurde und was seitdem
 entschieden ist. Nummern mit § zeigen die Fundstelle im alten Regelwerk (Living Bible), Nummern mit P
-eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P334. Bei der Ansicht (P24) steht
+eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P335. Bei der Ansicht (P24) steht
 der Berg in 3D (P106, P303), die übrigen Seiten sind gezeichnet (P304). Was aus dem alten Regelwerk
 schon übernommen ist, steht in Kapitel 5, Lücken in Kapitel 6, Oberfläche und Arbeitsregeln in Kapitel 7.
 
@@ -5568,6 +5568,10 @@ sich genauso.
     •    Die Szene lernt dazu. Eine geschaffte Route kennt nach einem halben Jahr jeder. Von einem
          Versuch weiß man nur grob, wie weit er kam. Wird jemand von einer Lawine oder einem Serac
          getroffen, kennt danach jeder die Stelle.
+    •    Was jeder kennt (P335). Wege, Pfade und Straßen von der Landkarte kennt jeder, sie sind nie
+         grau. Den leichtesten Weg auf einen Berg und den üblichen Abstieg kennt jeder, sobald der Berg
+         bestiegen ist, auch wenn in unseren Daten das Jahr fehlt. Fehlt es bei einer anderen Route, gilt
+         sie als unbekannt, bis die Recherche es nachträgt.
     •    Wer wem wie viel erzählt, entscheidet jeder selbst über seine Entscheidungen fürs Leben
          (P145). Es zählt, wie gut man sich kennt, sein Charakter und ob er dort selbst noch etwas vorhat.
          Er kann alles sagen, nur einen Teil, nichts oder etwas Falsches. Die Regeln stehen bei P238.
@@ -5589,71 +5593,73 @@ graue Felder in Kauf, normale 15 % und Abenteuerlustige 30 % (Startwerte).
 
 Gespeichert wird nicht jedes Feld für jeden Kletterer. Das Spiel merkt sich einmal, was die Szene weiß,
 und bei jedem nur, wo er war, was er angeschaut hat und wer ihm was erzählt hat. Was er weiß, wird
-erst daraus ausgerechnet, wenn er es braucht, und nur für den Berg, an dem er gerade arbeitet.
+
+
+
+
+                                                                                                     100 / 375
+erst daraus ausgerechnet, wenn er es braucht, und nur für den Berg, an dem er gerade arbeitet.
 Welcher das ist, kommt aus seinen Entscheidungen fürs Leben (P145).
 
 Wann man was lernt (P221, Startwerte). Vieles bekommt man nebenbei mit, ohne dass man etwas
 anklickt. Schwierigkeit und Gefahr lernt man immer getrennt.
 
+ Von selbst             Wann                   Schwierigkeit                   Gefahr
 
+ Auf der Route und      Sofort                 Bekannt                         Bis 300 m alle Stellen, mal
+ direkt daneben                                                                Risikoeinschätzung
 
-                                                                                                     100 / 375
-Von selbst             Wann                   Schwierigkeit                   Gefahr
+ Im Vorbeigehen bis     Nach jedem             Sucher zwei Drittel der         Für alle ein Drittel der
+ 5 km                   Abschnitt einer        sichtbaren Felder, wer neue     sichtbaren Stellen, mal
+                        Tour, bei freier       Routen mag ein Drittel, alle    Risikoeinschätzung
+                        Sicht                  anderen nichts
 
-Auf der Route und      Sofort                 Bekannt                         Bis 300 m alle Stellen, mal
-direkt daneben                                                                Risikoeinschätzung
+ Jemand erzählt         Beim Gespräch          Eine Stufe schlechter als bei   Eine Stufe schlechter als bei
+ davon                                         ihm                             ihm
 
-Im Vorbeigehen bis     Nach jedem             Sucher zwei Drittel der         Für alle ein Drittel der
-5 km                   Abschnitt einer        sichtbaren Felder, wer neue     sichtbaren Stellen, mal
-                       Tour, bei freier       Routen mag ein Drittel, alle    Risikoeinschätzung
-                       Sicht                  anderen nichts
-
-Jemand erzählt         Beim Gespräch          Eine Stufe schlechter als bei   Eine Stufe schlechter als bei
-davon                                         ihm                             ihm
-
-Ein anderer schafft    Ein halbes Jahr        Ziemlich sicher                 Ziemlich sicher
-eine Route             danach
+ Ein anderer schafft    Ein halbes Jahr        Ziemlich sicher                 Ziemlich sicher
+ eine Route             danach
 
 
 
-Nur wenn man es       Was es kostet       Schwierigkeit                       Gefahr
-macht
+ Nur wenn man es       Was es kostet       Schwierigkeit                       Gefahr
+ macht
 
-Bild kaufen und       10 M                Eine ganze Bergseite, so wie        Dasselbe, unsicher
-anschauen             (geschätzt)         man sie vom besten Platz sieht,
-                      und ein freier      unsicher
-                      Abend
+ Bild kaufen und       10 M                Eine ganze Bergseite, so wie        Dasselbe, unsicher
+ anschauen             (geschätzt)         man sie vom besten Platz sieht,
+                       und ein freier      unsicher
+                       Abend
 
-Bilder von einem      Nur ein freier      Alles, was man von seiner           Dasselbe, unsicher
-Freund anschauen      Abend               Route aus sieht, unsicher. Auch
-                                          Seiten, von denen es nichts zu
-                                          kaufen gibt
+ Bilder von einem      Nur ein freier      Alles, was man von seiner           Dasselbe, unsicher
+ Freund anschauen      Abend               Route aus sieht, unsicher. Auch
+                                           Seiten, von denen es nichts zu
+                                           kaufen gibt
 
-Mit dem Fernglas      Einen Tag im        Alles, was man von dort sieht,      Zwei Drittel der Stellen, mal
-hinschauen            Basislager          ziemlich sicher                     Risikoeinschätzung, ziemlich
-                      (P78)                                                   sicher
+ Mit dem Fernglas      Einen Tag im        Alles, was man von dort sieht,      Zwei Drittel der Stellen, mal
+ hinschauen            Basislager          ziemlich sicher                     Risikoeinschätzung, ziemlich
+                       (P78)                                                   sicher
 
-Vom Lager aus         Tage                Nichts                              Wie oft etwas kommt. Am
-zuschauen                                                                     Anfang liegt man bis zu 2
-                                                                              Stufen daneben, nach 2
-                                                                              Tagen 1, nach 14 Tagen
-                                                                              stimmt es
+ Vom Lager aus         Tage                Nichts                              Wie oft etwas kommt. Am
+ zuschauen                                                                     Anfang liegt man bis zu 2
+                                                                               Stufen daneben, nach 2
+                                                                               Tagen 1, nach 14 Tagen
+                                                                               stimmt es
 
-  •   Gewürfelt wird bei der Schwierigkeit einmal je Feld und Tour. Bei der Gefahr gilt P104, also
-      einmal je Stelle, Ort und Tag. Bei Nacht und Sturm gibt es aus der Ferne nichts.
-  •   Risikoeinschätzung. Mit 3 erkennt man die Hälfte, mit 5 zwei Drittel, mit 8 89 % und mit 10 alles
-      (P104). Mit 5 sieht man eine Steinschlagrinne im Vorbeigehen also mit 22 % je Abschnitt.
-  •   Orientierung und Risikoeinschätzung entscheiden, wie genau man schätzt (siehe Tabelle).
-  •   Sucher mit Fernglas im Rucksack schauen unterwegs von selbst durch. Ihre zwei Drittel sind
-      dann ziemlich sicher statt unsicher.
-  •   Welche Stufe man hat, steht bei P219. Wer bewusst hinschaut, sieht auf jeder Stufe gleich viel.
-  •   Bilder bekommt man nie von selbst. Wie man an sie kommt, steht bei P223.
+   •   Gewürfelt wird bei der Schwierigkeit einmal je Feld und Tour. Bei der Gefahr gilt P104, also
+       einmal je Stelle, Ort und Tag. Bei Nacht und Sturm gibt es aus der Ferne nichts.
+   •   Risikoeinschätzung. Mit 3 erkennt man die Hälfte, mit 5 zwei Drittel, mit 8 89 % und mit 10 alles
+       (P104). Mit 5 sieht man eine Steinschlagrinne im Vorbeigehen also mit 22 % je Abschnitt.
+   •   Orientierung und Risikoeinschätzung entscheiden, wie genau man schätzt (siehe Tabelle).
 
 
 
+                                                                                                          101 / 375
+      •   Sucher mit Fernglas im Rucksack schauen unterwegs von selbst durch. Ihre zwei Drittel sind
+          dann ziemlich sicher statt unsicher.
+      •   Welche Stufe man hat, steht bei P219. Wer bewusst hinschaut, sieht auf jeder Stufe gleich viel.
+      •   Bilder bekommt man nie von selbst. Wie man an sie kommt, steht bei P223.
 
-                                                                                                         101 / 375
-Wie genau man aus einem Bild lernt (P221, Startwerte). Wie oft etwas kommt, hat Stufen von 0 bis 10
+Wie genau man aus einem Bild lernt (P221, Startwerte). Wie oft etwas kommt, hat Stufen von 0 bis 10
 (P301). Auf dem Bild sieht man die ganze Bergseite, aber nicht jeden Griff und auch nicht, wie oft eine
 Lawine kommt. Das muss man schätzen, und das lernt man nur mit Erfahrung.
 
@@ -5699,7 +5705,6 @@ findet man auch auf einem Bild, winzige Griffe nicht.
       •   Bekannte Routen betrifft das nicht, da weiß man es von denen, die schon oben waren.
       •   Andere Kletterer schätzen genauso. Beim Bauen wird für jede neue Linie beides gespeichert, die
           Schätzung vom Bild und die mit dem Fernglas.
-
 
 
 
