@@ -140,13 +140,13 @@ public sealed partial class Bergtour
         {
             if (Verlauf.Vorfaelle.Any(v => v.Kletterer == m.Nummer && v.Art == Vorfallart.Tot)) return;
             Verlauf.Vorfaelle.Add(new Tourvorfall(m.Nummer, Vorfallart.Tot, g.Feld, tag, uhr, m.Koerper.Ursache)); Melde(g, "berg.tot", new[] { m.Nummer }, new object[] { m.Koerper.Ursache }); g.NeuEntscheiden = true; g.Anlass = Lagenart.Not; if (ReferenceEquals(g.Fuehrer, m)) g.Fuehrer = null;
-            Dann(() => { foreach (var l in g.Lebende.ToArray()) Erlebe(g, l, Erlebnis.TodDaneben, 0, m); });
+            Dann(() => { foreach (var l in g.Lebende.ToArray()) Erlebe(g, l, Erlebnis.TodDaneben, 0, m); SchwererTag?.Invoke(g, Tourlage.VerletztOderTot); });
         }
         else if (jetzt > vorher)
         {
             Verlauf.Vorfaelle.Add(new Tourvorfall(m.Nummer, (Vorfallart)(jetzt - 1), g.Feld, tag, uhr)); g.NeuEntscheiden = true; g.Anlass = Lagenart.Koerper; var art = m.Koerper.Leiden.Where(l => Koerperregeln.IstVerletzung(l.Art)).MaxBy(l => l.Stufe)!.Art;
             Melde(g, jetzt == 1 ? "berg.verletzt_leicht" : "berg.verletzt_schwer", new[] { m.Nummer }, new object[] { art });
-            Dann(() => { if (m.Lebt) Erlebe(g, m, Erlebnis.SelbstVerletzt, jetzt); if (jetzt >= 3) foreach (var l in g.Lebende.ToArray()) if (!ReferenceEquals(l, m)) Erlebe(g, l, Erlebnis.AndererSchwerVerletzt, 0, m); });
+            Dann(() => { if (m.Lebt) Erlebe(g, m, Erlebnis.SelbstVerletzt, jetzt); if (jetzt >= 3) foreach (var l in g.Lebende.ToArray()) if (!ReferenceEquals(l, m)) Erlebe(g, l, Erlebnis.AndererSchwerVerletzt, 0, m); if (jetzt >= 3) SchwererTag?.Invoke(g, Tourlage.VerletztOderTot); });
         }
     }
 
@@ -229,6 +229,8 @@ public sealed partial class Bergtour
                 // ANNAHME: Solange er Gas und Essen hat, hat er auch Wasser
                 _k.Tagesende(l.Koerper, new Tageslage(g.TagFertig, hoehe, Rationen: isst, Wasser: isst > 0 || _g.Z[g.Feld] < 2500, Bergtag: true), _w, Meldungen); Gemuet.Tag(l.Koerper, l.Gemuet, l.Wesen, allein, sturm && g.OhneFortschritt > 0); Pruefe(g, l, vorher, null);
             }
+            // P94: drei Sturmtage am Stück oder zu wenig Essen, und wer den Tag zusammen unterwegs war
+            if (g.Lebende.Any(l => l.Gemuet.Sturmtage >= 3)) SchwererTag?.Invoke(g, Tourlage.Sturmtage); if (g.HalbeRationen) SchwererTag?.Invoke(g, Tourlage.EssenKnapp); TagZusammen?.Invoke(g);
         }
     }
 }

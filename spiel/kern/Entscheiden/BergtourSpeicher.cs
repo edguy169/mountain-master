@@ -15,7 +15,7 @@ public sealed partial class Bergtour
 
     public JsonObject Speichern() => new()
     {
-        ["verlauf"] = Verlauf.Speichern(), ["spielweise"] = (int)Spielweise, ["rivale"] = Rivale, ["zuschauer"] = Zuschauer, ["erst_anders"] = ErstEinenAnderenWeg, ["gruppen"] = new JsonArray(Gruppen.Select(g => (JsonNode?)Speichern(g, ReferenceEquals(Frage?.Gruppe, g) ? Frage!.Lage : null)).ToArray()),
+        ["zusammenhalt"] = Zusammenhalt.Speichern(), ["verlauf"] = Verlauf.Speichern(), ["spielweise"] = (int)Spielweise, ["rivale"] = Rivale, ["zuschauer"] = Zuschauer, ["erst_anders"] = ErstEinenAnderenWeg, ["gruppen"] = new JsonArray(Gruppen.Select(g => (JsonNode?)Speichern(g, ReferenceEquals(Frage?.Gruppe, g) ? Frage!.Lage : null)).ToArray()),
     };
 
     internal static JsonObject Speichern(Mitglied l)
@@ -71,7 +71,7 @@ public sealed partial class Bergtour
     {
         var t = new Bergtour(v, e, gemuet, leiten, Tourverlauf.Laden(o["verlauf"]!.AsObject()), wurf) { Spielweise = (Spielweise)o["spielweise"]!.GetValue<int>(), Rivale = o["rivale"]!.GetValue<bool>(), Zuschauer = o["zuschauer"]!.GetValue<bool>(), ErstEinenAnderenWeg = o["erst_anders"]!.GetValue<bool>() };
         foreach (var x in o["gruppen"]!.AsArray()) t.Gruppen.Add(t.LadeGruppe(x!.AsObject(), geher, alle));
-        return t;
+        t.Zusammenhalt.Laden(o["zusammenhalt"] as JsonObject); return t;
     }
 
     private Berggruppe LadeGruppe(JsonObject x, Func<int, Ausstattung, Geher> geher, Eigenschaften alle)

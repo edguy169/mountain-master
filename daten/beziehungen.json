@@ -14,6 +14,10 @@
   "nach_tod_bleibt": 0.5
  },
  "anlaesse": {
+  "GutZusammengearbeitet": {
+   "werte": [4, 5],
+   "denkt": "beide"
+  },
   "EgoistischGehandelt": {
    "werte": [-7, -10],
    "denkt": "zu"

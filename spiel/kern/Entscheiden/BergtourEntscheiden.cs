@@ -252,6 +252,8 @@ public sealed partial class Bergtour
             if (e.Haltungen[k] == Haltung.Murrt) Melde(g, "berg.murrt", new[] { wer }); else if (e.Haltungen[k] == Haltung.Widerspricht) Melde(g, "berg.widerspricht", new[] { wer }); else if (e.Haltungen[k] == Haltung.WeigertSich) Melde(g, "berg.weigert_sich", new[] { wer });
         }
         if (e.Umgestimmt && fuehrer is not null) for (int k = 0; k < mit.Length; k++) if (e.Wuensche[k].Nr == e.Plan) { Melde(g, "berg.fuehrer_umgestimmt", new[] { fuehrer.Nummer, ps[k].Nummer }); break; }
+        // P94: Weitergehen oder umkehren. ANNAHME: Nur wenn sie sich darüber nicht einig sind
+        if (!g.Abwaerts && SchwererTag is not null && Enumerable.Range(0, mit.Length).Select(k => ms[k][e.Wuensche[k].Nr].ZumZiel).Distinct().Count() > 1) SchwererTag(g, Tourlage.WeiterOderUmkehren);
         LetzterBeschluss = e; Nachgesehen?.Invoke(new Beratung(g, b.Lage, ps, ms, gr, e));
 
         Entscheidung.Gruppenteil Teil(IReadOnlyList<int> wer, bool weiter)
@@ -268,7 +270,7 @@ public sealed partial class Bergtour
         {
             case Entscheidung.Trennung.AlleKehrenUm: WeilSichWerWeigert = !g.Abwaerts && b.Wahlen[plan >= 0 && plan < b.Wahlen.Count ? plan : 0].Was == Was.Umkehren; Fuehre(g, b, b.Wahlen.FindIndex(x => x.Was == Was.Umkehren) is var u and >= 0 ? u : plan); break;
             case Entscheidung.Trennung.Teilen:
-                Melde(g, "berg.teilt_sich", new[] { ps[weiter[0]].Nummer, ps[zurueck[0]].Nummer }); if (weiter.Count == 1) Melde(g, "berg.allein_weiter", new[] { ps[weiter[0]].Nummer });
+                Melde(g, "berg.teilt_sich", new[] { ps[weiter[0]].Nummer, ps[zurueck[0]].Nummer }); if (weiter.Count == 1) Melde(g, "berg.allein_weiter", new[] { ps[weiter[0]].Nummer }); Melde(g, "berg.treffpunkt");
                 var runter = Spalte(g, zurueck.Select(k => b.Leute[mit[k]]).Concat(b.Leute.Where((_, i) => !mit.Contains(i))).ToArray());
                 if (g.Abwaerts) { runter.NeuEntscheiden = true; runter.Anlass = Lagenart.Abstieg; } else KehreUm(runter); if (plan < b.Wahlen.Count && b.Wahlen[plan].Was != Was.Umkehren) Fuehre(g, b, plan); else if (b.Wahlen.FindIndex(x => x.Was is Was.Weiter or Was.Haken) is var hin and >= 0) Fuehre(g, b, hin); else RedetNeu(g, Lagenart.NeueStelle); break;          // gab es zusammen kein Weiter, sieht er allein neu nach
             default: Fuehre(g, b, plan); break;

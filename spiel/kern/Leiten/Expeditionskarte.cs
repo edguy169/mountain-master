@@ -79,6 +79,25 @@ public sealed class Expeditionskarte : IExpeditionsberg
     public bool SchauVon(Mitglied wer, int feld, DateOnly tag) => wer.Karte is { } k && _welt.Lernen.Fernglas(k, wer.Blick, feld, Kern.Welt.Wetter.TagNr(tag), _welt.Wetter.FreieSicht(_zone, _g.Z[feld], tag, 12)) > 0;
     public double Hoehe(int feld) => _g.Z[feld];
 
+    /// <summary>Darin stehen die Zelte mit ihrem Zustand (P118). Ohne wird der Sturm grob gewürfelt.</summary>
+    public Func<Lagerbuch>? Buch { get; init; }
+    /// <summary>Wem die Lager gehören.</summary>
+    public const int Besitzer = -1;
+    private Kern.Lager? Eigenes(int feld, DateOnly tag) { if (Buch is null) return null; foreach (var l in Buch().An(feld, tag)) if (l.Besitzer == Besitzer && l.TourLaeuft) return l; return null; }
+    private static Zeltstand Als(Kern.Lager l) => new(l.Zelte.Count(z => z == Geraetezustand.Angeschlagen), l.Zelte.Count(z => z == Geraetezustand.Kaputt), l.BrauchbareZelte, l.SchneeCm, l.Weg);
+    public Zeltstand? Zelte(int feld, DateOnly tag) => Eigenes(feld, tag) is { } l ? Als(l) : null;
+    public (Zeltstand? Vorher, Zeltstand? Danach) Nacht(int feld, DateOnly tag, IReadOnlyCollection<Koerper> bewohner, bool flach)
+    {
+        if (Buch is null) return (null, null); var b = Buch(); int braucht = Math.Max(1, (bewohner.Count + 1) / 2); var l = Eigenes(feld, tag) ?? b.Baue(feld, Besitzer, tag, braucht);
+        if (bewohner.Count > 0) { if (l.BrauchbareZelte < braucht) b.StelleZeltAuf(l, tag, braucht - l.BrauchbareZelte); b.ZiehEin(l, tag, bewohner); } else if (l.Bewohner > 0 || flach) b.ZiehAus(l, tag, flach);
+        var vor = Als(l); b.HoleNach(l, tag.AddDays(1)); return (vor, Als(l));
+    }
+    public bool FlickeZelt(int feld, double ueberleben) { if (Buch is null) return false; foreach (var l in Buch().Alle) if (l.Feld == feld && l.Besitzer == Besitzer && l.TourLaeuft) for (int i = 0; i < l.Zelte.Count; i++) if (l.Zelte[i] == Geraetezustand.Angeschlagen) return Buch().Flicke(l, i, ueberleben); return false; }
+    public (bool Beschaedigt, bool Weg) Seile(int lager, DateOnly tag)
+    {
+        bool schlecht = false, weg = false; for (int i = Lager[lager - 1]; i < Lager[lager]; i++) { var st = Hinauf.Stellen[i]; if (!st.Klettern) continue; if (!_v.U.Fixseile.Liegt(st)) { weg = true; continue; } foreach (var s in _v.U.Fixseile.An(st, tag)) { schlecht |= s.Zustand != Geraetezustand.Gut; weg |= _v.U.Fixseile.Begraben(s, tag, 9); } } return (schlecht, weg);
+    }
+
     /// <summary>Ein Lager geht verloren, wenn eine Lawine oder ein Serac darüber kommt, oder wenn im Sturm die Zelte brechen. ANNAHME: Dafür müsste jedes Zelt in einer Nacht zweimal schlechter werden (P123).</summary>
     public IEnumerable<int> Zerstoert(DateOnly tag, IReadOnlyList<Expeditionslager> lager, Zufall w)
     {
@@ -86,7 +105,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
         for (int i = 1; i < lager.Count; i++) if (lager[i].Steht)
         {
             int f = lager[i].Feld; double c = _v.U.Gefahren.LawinenJeTag(f, tag, 20) + _g.Serac[f]; var wind = _welt.Wetter.Um(_zone, _g.Z[f], tag, 22).Wind;
-            if (wind >= Windstufe.Sturm) { double z = _v.L.ZeltSchlechter(_g.Grat[f] != 0 ? Windschutz.Ausgesetzt : Windschutz.Normal, wind, tag.Year, false, true, 5); c = 1 - (1 - Math.Min(1, c)) * (1 - z * z); }
+            if (Buch is null && wind >= Windstufe.Sturm) { double z = _v.L.ZeltSchlechter(_g.Grat[f] != 0 ? Windschutz.Ausgesetzt : Windschutz.Normal, wind, tag.Year, false, true, 5); c = 1 - (1 - Math.Min(1, c)) * (1 - z * z); }
             if (c > 0 && w.Random() < c) weg.Add(i);
         }
         return weg;

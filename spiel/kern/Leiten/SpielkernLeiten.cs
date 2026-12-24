@@ -53,7 +53,7 @@ public sealed partial class Spielkern
     {
         int schwer = Math.Clamp(weg.Stellen.Max(s => s.Wert), 5, 10); var teile = new[] { Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, Teil.Steigklemmen, Teil.Trittleitern };
         Mitglied[] Zwei(int ab, bool luft) => Enumerable.Range(ab, 2).Select(i => { var kl = new Kletterer { Nummer = -100 - i, Geburtstag = new DateOnly(Welt!.Jahr.Jahr - 28, 1, 1), Koennen = Enumerable.Range(0, 10).Select(f => (Faehigkeit)f is Faehigkeit.Fels or Faehigkeit.Eis ? (byte)schwer : (byte)5).ToArray() }; var ko = new Koerper(kl, Koerperregeln); if (luft) { ko.Sauerstoff.Lade(); ko.Flasche = true; } return new Mitglied(new Geher(kl, ko, Ausstattung.Neueste(Welt!.Jahr, teile)) { KenntWeg = true }, Wesen.Keines); }).ToArray();
-        return new Expeditionskarte(Vorausschau, weg, Zwei(0, false), Zwei(2, true), lager) { Aussichten = linie is null ? null : (m, tag) => Aussicht(m, linie, linie.Start, tag) };
+        return new Expeditionskarte(Vorausschau, weg, Zwei(0, false), Zwei(2, true), lager) { Buch = () => Lagerbuch, Aussichten = linie is null ? null : (m, tag) => Aussicht(m, linie, linie.Start, tag) };
     }
 
     // ---- Die laufende Expedition ---------------------------------------------------------------------------------------------------------------------
@@ -71,7 +71,9 @@ public sealed partial class Spielkern
     }
     private static int FeldVon(Expeditionskarte k, Geplant l) => l.Platz == 0 ? k.Feld(0) : k.Hinauf.Stellen[k.Stellen[l.Platz]].FeldVon;
     /// <summary>Sie sind fertig. Die Hochträger gehen heim und werden nicht behalten (P164).</summary>
-    public void BeendeExpedition() { if (Expedition is { } alt) Entlasse(alt); VergissExpedition(); }
+    public void BeendeExpedition() => BeendeExpedition(Expedition?.Lager[0].Rationen ?? 0);
+    /// <param name="reste">So viele Rationen bleiben im Lager liegen.</param>
+    private void BeendeExpedition(double reste) { if (Expedition is { } alt) { WerNochDraussenIst(alt, reste); Entlasse(alt); } VergissExpedition(); }
     private void VergissExpedition() { Expedition = null; _expeditionskarte = null; _expeditionslinie = null; _etappe = null; _etappenauftrag = null; }
 
     private Expedition Verbinde(Expedition x) { x.AndereRoute = SucheAndereRoute; x.Genau = NimmEtappe; x.Umplanen = Umplanen; x.KleineresZiel = SucheKleineresZiel; return x; }
@@ -102,7 +104,8 @@ public sealed partial class Spielkern
         var auf = Weg.Ueber(Gelaende!, f, regeln, Welt!.Jahr.Steht, "expedition"); var ab = Weg.Ueber(Gelaende!, f.Reverse().ToArray(), regeln, Welt.Jahr.Steht, "expedition"); double los = a.Was == Tagwerk.Gipfelgang ? Math.Max(0, Leiterregeln.Aufbruch(x.Jetzt(mit[0]), auf.Stellen.Sum(s => s.Minuten) / 60) ?? 3) : 7;
         var t = NeueTour(new Tourverlauf { Gegend = Welt.Gelaende.Ordner, Beginn = x.Heute, BeginnUhr = los, Ausgangspunkt = f[0], Expedition = true }); var fuehrer = Leiterregeln.Gruppenfuehrer(mit.Select(x.Jetzt).ToArray(), auf.Stellen.Max(s => s.Wert), x.Jetzt(x.Chef)).Nummer;
         var g = new Berggruppe { Auf = auf, Ab = ab, Art = Gruppenart.Expedition, Auftrag = true, Leiter = x.Jetzt(x.Chef), Beginn = x.Heute.ToDateTime(TimeOnly.MinValue).AddHours(los), Fuehrer = mit.First(l => l.Nummer == fuehrer).M, Gipfeltag = a.Was == Tagwerk.Gipfelgang, NurHin = !zurueck && a.Nach > a.Von, NurHinunter = a.Nach < a.Von };
-        g.Leute.AddRange(mit.Select(l => l.M)); t.Beginne(g);
+        // Funk haben sie, wenn die Expedition welchen hat. ANNAHME: Aus dem Lager nehmen sie je Kopf eine Einheit Medizin mit, der Rest kommt zurück
+        g.Funk = x.Funk; g.Medizin = Math.Min(x.Lager[0].Medizin, mit.Length); x.Lager[0].Medizin -= g.Medizin; g.Leute.AddRange(mit.Select(l => l.M)); t.Beginne(g);
         // Wer nur für den Tag am Weg arbeitet oder trägt, dreht rechtzeitig um, auch wenn er nicht ganz hinkommt
         if (zurueck && g.Umkehrzeit is null) { var (_, dunkel) = Vorausschau.Hell(g.Beginn); var spaet = g.Beginn.Date.AddHours(Leiterregeln.Umkehrzeit(x.Jetzt(x.Chef), (dunkel - g.Beginn.Date).TotalHours, g.PlanZurueck!.Stunden)); g.Umkehrzeit = spaet > g.Beginn.AddHours(1) ? spaet : g.Beginn.AddHours(4); }
         _etappe = t; _etappenauftrag = a; return t;
@@ -111,11 +114,14 @@ public sealed partial class Spielkern
     /// <summary>
     /// Rechnet den Tag für alle. Ist der Spieler mit einer Gruppe unterwegs, muss seine Etappe vorher zu Ende sein. Kam sie erst an einem späteren Tag an, laufen im Rest der Expedition so viele Tage weiter.
     /// </summary>
-    public void RechneTag(IReadOnlyList<Tagesauftrag>? auftraege = null)
+    public void RechneTag(IReadOnlyList<Tagesauftrag>? auftraege = null) { RechneTagMitNotfall(auftraege); NachEntscheidung(); }
+    /// <summary>Der Tag selbst. Das ruft nur <see cref="RechneTagMitNotfall"/>, das die Liste vorher fertig macht. Gespeichert wird erst danach.</summary>
+    private void RechneTag(List<Tagesauftrag> auftraege)
     {
         var x = Expedition ?? throw new InvalidOperationException("Es läuft keine Expedition"); if (_etappe is { Fertig: false }) throw new InvalidOperationException("Die Etappe des Spielers ist noch nicht zu Ende"); var ende = _etappe is { } t ? DateOnly.FromDateTime(t.Gruppen.Max(g => g.Jetzt).AddHours(-4)) : x.Heute;
-        var mit = _etappe?.Gruppen.SelectMany(g => g.Leute).Select(m => m.Nummer).ToHashSet() ?? new(); x.Tag(auftraege); _etappe = null; _etappenauftrag = null; if (Bergtour is { Fertig: true }) BeendeTour(); while (x.Heute <= ende && x.Stand == Expeditionsstand.Laeuft) x.Tag(x.Vorschlag().Select(q => mit.Contains(q.Wer) ? q with { Was = Tagwerk.Ruhen, Nach = q.Von, Gruppe = 0 } : q).ToArray());          // wer mit ihm unterwegs war, kommt erst an
-        NachEntscheidung();
+        var mit = _etappe?.Gruppen.SelectMany(g => g.Leute).Select(m => m.Nummer).ToHashSet() ?? new(); var totgeglaubt = Totgeglaubte(_etappe); void Gilt() { foreach (var (nr, tag) in totgeglaubt) if (tag <= x.Heute) x.HaeltFuerTot(nr); }
+        x.Tag(auftraege); if (_etappe is { } fertig) x.Lager[0].Medizin += fertig.Gruppen.Sum(g => g.Medizin); _etappe = null; _etappenauftrag = null; if (Bergtour is { Fertig: true }) BeendeTour(); while (x.Heute <= ende && x.Stand == Expeditionsstand.Laeuft) { Gilt(); x.Tag(x.Vorschlag().Select(q => mit.Contains(q.Wer) ? q with { Was = Tagwerk.Ruhen, Nach = q.Von, Gruppe = 0 } : q).ToArray()); }          // wer mit ihm unterwegs war, kommt erst an
+        double reste = Math.Max(0, x.Lager[0].Rationen - x.Da.Count() * x.Gehtage); foreach (int nr in totgeglaubt.Keys) if (x.Von(nr).M.Lebt && !x.TrifftSieNoch(nr, ende)) GehtAusDemLeerenLager(x, nr, ende, ref reste);
     }
     private IReadOnlyList<int>? NimmEtappe(Expedition x, IReadOnlyList<Expeditionsteilnehmer> leute, Tagesauftrag a)
     {

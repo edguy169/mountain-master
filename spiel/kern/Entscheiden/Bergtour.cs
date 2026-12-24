@@ -35,6 +35,12 @@ public sealed partial class Bergtour
     public Action<Geher, Unterkunft, DateOnly>? NutztNachts { get; set; }
     /// <summary>Wird nach jeder Entscheidung des Spielers und nach jedem Tag gerufen, damit gespeichert werden kann (P325).</summary>
     public Action? Speichert { get; set; }
+    /// <summary>Ein schwerer Tag, an dem Leute zusammenwachsen oder sich zerstreiten (P94). Das gilt auf jeder Tour.</summary>
+    public Action<Berggruppe, Tourlage>? SchwererTag { get; set; }
+    /// <summary>Ein Tag geht zu Ende, und diese Gruppe war zusammen unterwegs (P130).</summary>
+    public Action<Berggruppe>? TagZusammen { get; set; }
+    /// <summary>Was zwischen den Leuten auf dieser Tour schon war.</summary>
+    public Zusammenhalt Zusammenhalt { get; } = new();
     /// <summary>Ein Rivale ist am selben Berg, oder jemand schaut zu (P170).</summary>
     public bool Rivale { get; set; }
     public bool Zuschauer { get; set; }

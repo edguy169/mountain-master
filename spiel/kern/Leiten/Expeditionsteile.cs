@@ -23,6 +23,8 @@ public enum Folgeart : byte
     /// <summary>Es ging gerade noch gut.</summary>
     SchlechtGefuehrt,
     PlatzBekommen, Geholfen, AufgabeZugetraut, AufgabeErledigt, EtappenzielGeschafft, ZielGeschafft, GrossesGeschafft, Zusammengewachsen, SchwererStreit, SchlechtGefuehrtLeicht, SchlechtGefuehrtSchwer, SchlechtGefuehrtFastTot, SchlechtGefuehrtTot,
+    /// <summary>An mindestens drei Tagen einer Woche im selben Trupp.</summary>
+    GutZusammengearbeitet,
 }
 /// <param name="Wer">Wer es getan oder erlebt hat. Wer von beiden danach anders denkt, steht je Anlass in den Regeln.</param>
 /// <param name="Mal">Weniger als 1, wenn einer nur dabei war.</param>
@@ -77,11 +79,13 @@ public sealed class Expeditionsteilnehmer
     public bool RatUebergangen { get; internal set; }
     /// <summary>Ihm fehlt etwas, ohne das er nicht auf den Gletscher kann, und niemand hat es übrig.</summary>
     public bool OhneAusruestung { get; internal set; }
+    /// <summary>Er kam nicht an, und niemand weiß, wo er ist. Sonst null.</summary>
+    public Vermisst? Vermisst { get; internal set; }
     /// <summary>Er ist gerade auf einer Erkundungstour, sonst null.</summary>
     public Erkundung? Erkundet { get; internal set; }
     internal int ZuletztGedrueckt = -99, Gepflegt;
     internal int ZuletztGeredet = -99, RundeZiel = -1, RundeNaechte, Mitgearbeitet; internal bool Schwieg;
-    public int Nummer => M.Nummer; public bool Da => M.Lebt && !Heim && KommtAm is null;
+    public int Nummer => M.Nummer; public bool Da => M.Lebt && !Heim && KommtAm is null && Vermisst is null;
     public Expeditionsteilnehmer(Mitglied m) { M = m; }
 
     internal JsonObject Speichern(Func<Mitglied, JsonObject> mitglied) => new()
@@ -156,4 +160,12 @@ public interface IExpeditionsberg
     /// <summary>Er steht an diesem Platz und schaut einen Tag mit dem Fernglas. Falsch bei schlechter Sicht.</summary>
     bool SchauVon(Mitglied wer, int feld, DateOnly tag) => false;
     double Hoehe(int feld) => 0;
+    /// <summary>Wie die Zelte auf diesem Lagerplatz heute dastehen, null, wenn dort keine stehen.</summary>
+    Zeltstand? Zelte(int feld, DateOnly tag) => null;
+    /// <summary>Eine Nacht für die Zelte dort (P118). Gibt den Stand davor und danach.</summary>
+    /// <param name="flach">Der Letzte hat sie flachgelegt.</param>
+    (Zeltstand? Vorher, Zeltstand? Danach) Nacht(int feld, DateOnly tag, IReadOnlyCollection<Koerper> bewohner, bool flach) => (null, null);
+    bool FlickeZelt(int feld, double ueberleben) => false;
+    /// <summary>Wie die Fixseile zu diesem Lager aussehen: Sind welche beschädigt, sind welche weg oder begraben (P99)?</summary>
+    (bool Beschaedigt, bool Weg) Seile(int lager, DateOnly tag) => (false, false);
 }

@@ -76,7 +76,7 @@ public sealed partial class Spielkern
     public Marsch BeginneRueckmarsch(Marschweg weg, double tageBisBestellt = 0)
     {
         var x = Expedition ?? throw new InvalidOperationException("Es läuft keine Expedition"); var (_, _, traeger, warten, gehen) = x.Heimweg(tageBisBestellt, x.Funk); var leute = x.Leute.Where(l => l.Da && !l.Hochtraeger).Select(l => l.M).ToArray(); if (leute.Length == 0) throw new InvalidOperationException("Niemand geht heim");
-        int leiter = leute.Any(l => l.Nummer == x.Leiter) ? x.Leiter : leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Fuehrung))!.Nummer; double essen = x.Lager[0].Rationen; var heute = x.Heute; BeendeExpedition(); return Marsch = Neu(weg, leute, leiter, heute, gehen, traeger, essen, true, warten, 0);
+        int leiter = leute.Any(l => l.Nummer == x.Leiter) ? x.Leiter : leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Fuehrung))!.Nummer; double essen = x.Lager[0].Rationen; var heute = x.Heute; /* ANNAHME: Liegen bleibt, was sie auf dem Heimweg selbst nicht essen */ BeendeExpedition(Math.Max(0, essen - leute.Length * (gehen + warten + 1))); return Marsch = Neu(weg, leute, leiter, heute, gehen, traeger, essen, true, warten, 0);
     }
     private Marsch Neu(Marschweg weg, IReadOnlyList<Mitglied> leute, int leiter, DateOnly beginn, double gehtage, int traeger, double rationen, bool heim, int warten, int? ruhetage)
     {
@@ -103,11 +103,25 @@ public sealed partial class Spielkern
     /// <param name="auftragAnnehmen">Der Auftrag von heute wird grob gerechnet. Wer ihn selbst gehen will, nimmt <see cref="BeginneEtappe"/>.</param>
     public (IReadOnlyList<Haltegrund> Gruende, int Tage) WeiterBisEtwasPassiert(bool auftragAnnehmen = false)
     {
-        var x = Expedition ?? throw new InvalidOperationException("Es läuft keine Expedition"); if (_etappe is not null) throw new InvalidOperationException("Der Spieler ist unterwegs"); x.TagVorbei = () => NachEntscheidung(); try { return x.Weiter(auftragAnnehmen); } finally { x.TagVorbei = null; }
+        var x = Expedition ?? throw new InvalidOperationException("Es läuft keine Expedition"); if (_etappe is not null) throw new InvalidOperationException("Der Spieler ist unterwegs"); x.TagRechnen = () => RechneTag(); try { return x.Weiter(auftragAnnehmen); } finally { x.TagRechnen = null; }
     }
     /// <summary>Alles, was der Spieler in der Expedition entscheidet, geht hier durch, damit danach gespeichert wird: zum Gipfel schicken, zurückrufen, einen Ausweg wählen, abbrechen, heimgehen, ablehnen.</summary>
     public T Entscheide<T>(Func<Expedition, T> was) { var r = was(Expedition ?? throw new InvalidOperationException("Es läuft keine Expedition")); NachEntscheidung(); return r; }
     public void Entscheide(Action<Expedition> was) { was(Expedition ?? throw new InvalidOperationException("Es läuft keine Expedition")); NachEntscheidung(); }
+
+    // ---- Schwere Tage auf jeder Tour (P94) ----------------------------------------------------------------------------------------------------------
+
+    /// <summary>Auf einer Etappe zählt es für die ganze Expedition, sonst für diese Tour.</summary>
+    private void SchwererTag(Berggruppe g, Tourlage lage)
+    {
+        if (Bergtour is not { } t) return; if (t.Verlauf.Expedition) { Expedition?.SchwererTagUnterwegs(lage, Dabei(g).Select(l => l.Nummer)); return; }
+        t.Zusammenhalt.Schwer(lage, Dabei(g), Beziehungsregeln, Wuerfel, (a, b, art, mal) => Trage(t, a, b, art, mal), (k, wer) => t.Melde(g, k, wer));
+    }
+    /// <summary>Auf einer Expedition zählt das schon die Einteilung in Trupps.</summary>
+    private void TagZusammen(Berggruppe g) { if (Bergtour is { Verlauf.Expedition: false } t) t.Zusammenhalt.ImTrupp(g.TagFertig, Dabei(g).Select(l => l.Nummer).ToArray(), (a, b, art, mal) => Trage(t, a, b, art, mal)); }
+    /// <summary>Wer sich einer fremden Gruppe nur angeschlossen hat und keinen Namen hat, zählt nicht mit.</summary>
+    private Mitglied[] Dabei(Berggruppe g) => g.Lebende.Where(l => l.Nummer > 0).ToArray();
+    private void Trage(Bergtour t, int a, int b, Folgeart art, double mal) => Beziehungen.Trage(new Beziehungsfolge(t.Verlauf.Beginn, a, b, art, mal), mal);
 
     // ---- Abnutzung (P139) ---------------------------------------------------------------------------------------------------------------------------
 
