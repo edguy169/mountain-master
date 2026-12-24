@@ -211,6 +211,13 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Südgrat unter der Gipfelpyramide",
+     "lat": 29.6726,
+     "lon": 101.8436,
+     "z": 6260,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Gipfel Daddomain",
      "lat": 29.67431,
      "lon": 101.84458,
@@ -220,23 +227,23 @@
    ],
    "abschnitte": [
     {
-     "name": "Talweg auf den Moränen",
+     "name": "Von der Wiese ins Gletschertal",
      "von_z": 3870,
      "bis_z": 4330,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 12,
+     "steil_grad": 15,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Gletscher hinauf zum vorgeschobenen Lager",
+     "name": "Gletscher bis zum vorgeschobenen Lager, 3 Stunden vom Basislager",
      "von_z": 4330,
      "bis_z": 4700,
      "baustein": "Flacher Gletscher",
@@ -252,30 +259,30 @@
      "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Lange brüchige Felsrinne mit losem Schnee",
+     "name": "Lose, steile Felsrinne mit haltlosem Schnee, ein Tag bis auf den Grat",
      "von_z": 4700,
      "bis_z": 5470,
      "baustein": "Rinne",
      "fels": 3,
      "eis": 4,
      "steil_grad": 50,
-     "griffe": 2,
+     "griffe": 1,
      "haken": 0,
      "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Unterer Westgrat mit weichem Schnee",
+     "name": "Westgrat bis Lager 2",
      "von_z": 5470,
      "bis_z": 5870,
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 3,
      "steil_grad": 40,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
@@ -284,7 +291,7 @@
      "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Grat auf die Schulter des Westgipfels",
+     "name": "Steiles Gelände über Lager 2 zur Schulter",
      "von_z": 5870,
      "bis_z": 6200,
      "baustein": "Firngrat",
@@ -297,10 +304,10 @@
      "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Ins Becken hinunter und darin queren",
+     "name": "Südlich unter dem Westgipfel queren und ins Becken hinunter",
      "von_z": 6200,
      "bis_z": 6120,
      "baustein": "Flacher Gletscher",
@@ -313,11 +320,27 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Schlusshang zum Hauptgipfel",
+     "name": "Breite Rinne zwischen den Gipfeln queren zum Südgrat",
      "von_z": 6120,
+     "bis_z": 6260,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
+    },
+    {
+     "name": "Steile Rampe durch die Gipfelpyramide",
+     "von_z": 6260,
      "bis_z": 6380,
      "baustein": "Firnhang",
      "fels": 0,
@@ -327,9 +350,9 @@
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     }
    ],
    "stufe": "B",
@@ -339,11 +362,11 @@
     "https://americanalpineclub.org/publications/aaj/daddomain-west-first-ascent-via-northwest-face/"
    ],
    "gesucht": [
-    "Daddomain 6380m first ascent 2004 2011 east face climbing route AAJ Lapsha",
-    "达多曼因峰 6380 登山 首登 路线 康定",
-    "Daddomain West northwest face first ascent 2020 Good-bye Happiness"
+    "Daddomain west ridge 2004 Kippax Waters rock gully camp 5470m first ascent description snow slopes west summit",
+    "嘉子峰 道多曼因 6380米 西山脊 攀登路线 营地 落石沟槽 登顶记录",
+    "Daddomain 6380 first ascent west ridge MEF report 2004 New Zealand Daxue Shan"
    ],
-   "offen": "Belegt: brüchige Felsrinne auf den Westgrat, Lager 1 bei 5470 m und Lager 2 bei 5870 m, Schulter am Westgipfel, Becken, Gipfel am 29. Oktober, Grad wie am Longemain. Lagen und übrige Höhen geschätzt. Vom Westgipfel ins Becken geht es rund 80 m runter. Die alte Kennung nennt Westnordwest, belegt ist der Westgrat",
+   "offen": "Belegt: lose Felsrinne auf den Westgrat, Lager 1 bei 5470 m und Lager 2 bei 5870 m, Querung südlich unter dem Westgipfel, Becken, breite Rinne, Südgrat, Rampe zum Gipfel am 29. Oktober um 16 Uhr, Alaska Grad 4. Vom Westgipfel ins Becken geht es rund 80 m runter. Hangneigungen und Längen nennt der Bericht nicht, sie sind geschätzt, ebenso alle Lagen. Die alte Kennung nennt Westnordwest, belegt ist der Westgrat",
    "jahr_genau": "belegt"
   },
   {
@@ -415,29 +438,13 @@
    ],
    "abschnitte": [
     {
-     "name": "Gletscher zum Wandfuß",
+     "name": "Vom vorgeschobenen Lager zur Randkluft",
      "von_z": 4100,
      "bis_z": 4400,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 25,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/daddomain-6380m-ame-ni-mo-makezu/"
-    },
-    {
-     "name": "Randkluft am Ansatz der Rinne",
-     "von_z": 4400,
-     "bis_z": 4460,
-     "baustein": "Randkluft",
-     "fels": 0,
-     "eis": 4,
-     "steil_grad": 60,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -447,24 +454,56 @@
      "quelle": "https://americanalpineclub.org/publications/aaj/daddomain-6380m-ame-ni-mo-makezu/"
     },
     {
-     "name": "Firnhänge der Mittelrinne, ohne Seil",
+     "name": "Randkluft am Fuß der Mittelrinne",
+     "von_z": 4400,
+     "bis_z": 4460,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/daddomain-6380m-ame-ni-mo-makezu/"
+    },
+    {
+     "name": "Mittelrinne ohne Seil im Schnee",
      "von_z": 4460,
      "bis_z": 5100,
      "baustein": "Rinne",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 48,
+     "steil_grad": 50,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": "stein",
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/daddomain-6380m-ame-ni-mo-makezu/"
     },
     {
-     "name": "Felsigere Stufen mit Eis, gesichert",
+     "name": "Gesicherte Seillängen mit wenig Sicherungen bis zum Sitzbiwak",
      "von_z": 5100,
+     "bis_z": 5450,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/daddomain-6380m-ame-ni-mo-makezu/"
+    },
+    {
+     "name": "Schwierigste Stellen, WI4 und M5, bis zum Biwak am langen Schneegrat",
+     "von_z": 5450,
      "bis_z": 5950,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 5,
@@ -472,32 +511,32 @@
      "steil_grad": 70,
      "griffe": 2,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/daddomain-6380m-ame-ni-mo-makezu/"
     },
     {
-     "name": "Langer schmaler Grat aus haltlosem Schnee",
+     "name": "Zum Unterschlupf unter dem Serac",
      "von_z": 5950,
      "bis_z": 6100,
      "baustein": "Firngrat",
      "fels": 0,
      "eis": 4,
-     "steil_grad": 50,
+     "steil_grad": 45,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/daddomain-6380m-ame-ni-mo-makezu/"
     },
     {
-     "name": "Hang und Gipfelgrat",
+     "name": "Schneehänge zum Gipfelgrat",
      "von_z": 6100,
-     "bis_z": 6380,
+     "bis_z": 6320,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
@@ -506,7 +545,23 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/daddomain-6380m-ame-ni-mo-makezu/"
+    },
+    {
+     "name": "Gipfelgrat zum höchsten Punkt",
+     "von_z": 6320,
+     "bis_z": 6380,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/daddomain-6380m-ame-ni-mo-makezu/"
     }
@@ -518,11 +573,11 @@
     "https://alpinist.com/?p=53544"
    ],
    "gesucht": [
-    "Daddomain 6380m first ascent 2004 2011 east face climbing route AAJ Lapsha",
-    "达多曼因峰 6380 登山 首登 路线 康定",
-    "Daddomain West northwest face first ascent 2020 Good-bye Happiness"
+    "Daddomain east face Ame ni mo Makezu 2011 Yamada Sato pitches bivouac couloir WI4 M5R",
+    "ダドメイン 東壁 雨ニモ負ケズ 2011 登攀記録 ピッチ ビバーク 氷 佐藤裕介",
+    "Daddomain East Face Ichimura Masumoto Nagato 2011"
    ],
-   "offen": "Lagerhöhen 4100, 5450, 5950, 6100 m und Randkluft bei 4400 m belegt, Lagen geschätzt. 21 Seillängen auf rund 1900 m Linie. Abstieg auf der Linie mit 15 Abseilstellen",
+   "offen": "Belegt: 1900 m, 21 Seillängen, ED1, WI4 M5R, Lager 4100 m, Randkluft 4400 m, seilfrei bis 5100 m, Biwaks 5450 und 5950 m, Halt unter einem Serac bei 6100 m, Gipfelgrat, Abstieg auf der Linie mit 15 Abseilstellen. Die einzelnen Seillängen nennt keine Quelle. Lagen geschätzt",
    "jahr_genau": "belegt"
   },
   {
@@ -587,13 +642,13 @@
    ],
    "abschnitte": [
     {
-     "name": "Talweg zum Gletscherlager",
+     "name": "Aus dem Moxi Tal zum Gletscherlager, 5 Stunden",
      "von_z": 4200,
      "bis_z": 4865,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 1,
-     "steil_grad": 18,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -603,13 +658,13 @@
      "quelle": "https://americanalpineclub.org/publications/aaj/daddomain-west-first-ascent-via-northwest-face/"
     },
     {
-     "name": "Gletscher zur Randkluft",
+     "name": "Gletscher zur Randkluft, etwa 1 Stunde",
      "von_z": 4865,
      "bis_z": 5300,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 30,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -619,24 +674,40 @@
      "quelle": "https://americanalpineclub.org/publications/aaj/daddomain-west-first-ascent-via-northwest-face/"
     },
     {
-     "name": "Randkluft links umgangen, Mixedstufe",
+     "name": "Randkluft links umgehen, M3",
      "von_z": 5300,
      "bis_z": 5380,
      "baustein": "Randkluft",
      "fels": 3,
      "eis": 4,
-     "steil_grad": 65,
-     "griffe": 2,
+     "steil_grad": 60,
+     "griffe": 1,
      "haken": 0,
      "fest": null,
-     "markant": true,
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/daddomain-west-first-ascent-via-northwest-face/"
     },
     {
-     "name": "Rinne mit dünnem hohlem Eis",
+     "name": "Untere Rinne mit haltlosem Schnee, nach oben fester",
      "von_z": 5380,
+     "bis_z": 5500,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/daddomain-west-first-ascent-via-northwest-face/"
+    },
+    {
+     "name": "Dünnes hohles Eis über Zuckerschnee, gesichert, weite Abstände",
+     "von_z": 5500,
      "bis_z": 5684,
      "baustein": "Steiles und dünnes Eis",
      "fels": 2,
@@ -646,12 +717,12 @@
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/daddomain-west-first-ascent-via-northwest-face/"
     },
     {
-     "name": "Obere Wand bis auf das Plateau",
+     "name": "Blanke Eislängen zur Schulter am Nordgrat, 10 Stunden",
      "von_z": 5684,
      "bis_z": 6200,
      "baustein": "Eiswand",
@@ -661,19 +732,19 @@
      "griffe": 0,
      "haken": 0,
      "fest": null,
-     "markant": false,
+     "markant": true,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/daddomain-west-first-ascent-via-northwest-face/"
     },
     {
-     "name": "Kurzer Gipfelhang",
+     "name": "Zwei letzte Seillängen in weichem Schnee",
      "von_z": 6200,
      "bis_z": 6296,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 40,
+     "steil_grad": 45,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -683,17 +754,17 @@
      "quelle": "https://americanalpineclub.org/publications/aaj/daddomain-west-first-ascent-via-northwest-face/"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://americanalpineclub.org/publications/aaj/daddomain-west-first-ascent-via-northwest-face/",
     "https://sichuanmountainguide.com/daxue-shan-range/mount-daddomain.html"
    ],
    "gesucht": [
-    "Daddomain 6380m first ascent 2004 2011 east face climbing route AAJ Lapsha",
-    "达多曼因峰 6380 登山 首登 路线 康定",
-    "Daddomain West northwest face first ascent 2020 Good-bye Happiness"
+    "道多曼因西峰 西北壁 Good-bye Happiness 2020 攀登路线 营地 冰壁 绳距 首登",
+    "Daddomain West northwest face Good-bye Happiness 2020 pitches bivouac rappels",
+    "Daddomain west ridge 2004 Kippax Waters rock gully camp 5470m first ascent description snow slopes west summit"
    ],
-   "offen": "Endet auf dem Westgipfel (6296 m), nicht auf dem Hauptgipfel. Biwakhöhen und Grad belegt, Lagen geschätzt. Abstieg mit 100 m Abklettern und 28 Abseilstellen",
+   "offen": "Endet auf dem Westgipfel (6296 m), nicht auf dem Hauptgipfel. Belegt: 1400 m, D+ WI3 M3 75 Grad, Biwaks 5684 und 6200 m. Abstieg mit 100 m Abklettern und 28 Abseilstellen. Lagen geschätzt",
    "endet_unter_gipfel": true,
    "jahr_genau": "belegt"
   },
@@ -764,6 +835,13 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Südgrat unter der Gipfelpyramide",
+     "lat": 29.6726,
+     "lon": 101.8436,
+     "z": 6260,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Gipfel Daddomain",
      "lat": 29.67431,
      "lon": 101.84458,
@@ -773,23 +851,23 @@
    ],
    "abschnitte": [
     {
-     "name": "Talweg auf den Moränen",
+     "name": "Von der Wiese ins Gletschertal",
      "von_z": 3870,
      "bis_z": 4330,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 12,
+     "steil_grad": 15,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Gletscher hinauf zum vorgeschobenen Lager",
+     "name": "Gletscher bis zum vorgeschobenen Lager, 3 Stunden vom Basislager",
      "von_z": 4330,
      "bis_z": 4700,
      "baustein": "Flacher Gletscher",
@@ -805,30 +883,30 @@
      "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Lange brüchige Felsrinne mit losem Schnee",
+     "name": "Lose, steile Felsrinne mit haltlosem Schnee, ein Tag bis auf den Grat",
      "von_z": 4700,
      "bis_z": 5470,
      "baustein": "Rinne",
      "fels": 3,
      "eis": 4,
      "steil_grad": 50,
-     "griffe": 2,
+     "griffe": 1,
      "haken": 0,
      "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Unterer Westgrat mit weichem Schnee",
+     "name": "Westgrat bis Lager 2",
      "von_z": 5470,
      "bis_z": 5870,
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 3,
      "steil_grad": 40,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
@@ -837,7 +915,7 @@
      "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Grat auf die Schulter des Westgipfels",
+     "name": "Steiles Gelände über Lager 2 zur Schulter",
      "von_z": 5870,
      "bis_z": 6200,
      "baustein": "Firngrat",
@@ -850,10 +928,10 @@
      "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Ins Becken hinunter und darin queren",
+     "name": "Südlich unter dem Westgipfel queren und ins Becken hinunter",
      "von_z": 6200,
      "bis_z": 6120,
      "baustein": "Flacher Gletscher",
@@ -866,11 +944,27 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Schlusshang zum Hauptgipfel",
+     "name": "Breite Rinne zwischen den Gipfeln queren zum Südgrat",
      "von_z": 6120,
+     "bis_z": 6260,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
+    },
+    {
+     "name": "Steile Rampe durch die Gipfelpyramide",
+     "von_z": 6260,
      "bis_z": 6380,
      "baustein": "Firnhang",
      "fels": 0,
@@ -880,21 +974,21 @@
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/",
     "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf",
-    "https://sichuanmountainguide.com/daxue-shan-range/mount-daddomain.html"
+    "https://americanalpineclub.org/publications/aaj/daddomain-west-first-ascent-via-northwest-face/"
    ],
    "gesucht": [
-    "Daddomain 6380m first ascent 2004 2011 east face climbing route AAJ Lapsha",
-    "达多曼因峰 6380 登山 首登 路线 康定",
-    "Daddomain West northwest face first ascent 2020 Good-bye Happiness"
+    "Daddomain west ridge 2004 Kippax Waters rock gully camp 5470m first ascent description snow slopes west summit",
+    "嘉子峰 道多曼因 6380米 西山脊 攀登路线 营地 落石沟槽 登顶记录",
+    "Daddomain 6380 first ascent west ridge MEF report 2004 New Zealand Daxue Shan"
    ],
    "offen": "Gleiche Linie wie die Erstbesteigung, als leichtester bekannter Weg angenommen. Ein Bergführerbüro nennt stattdessen den Südwestgrat. Vom Westgipfel geht es kurz runter ins Becken",
    "gleich_wie": "ROUTE_MX_DADDOMAIN_WEST_NORTHWEST_FIRST_ASCENT_LINE",
@@ -968,6 +1062,13 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Südgrat unter der Gipfelpyramide",
+     "lat": 29.6726,
+     "lon": 101.8436,
+     "z": 6260,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Gipfel Daddomain",
      "lat": 29.67431,
      "lon": 101.84458,
@@ -977,23 +1078,23 @@
    ],
    "abschnitte": [
     {
-     "name": "Talweg auf den Moränen",
+     "name": "Von der Wiese ins Gletschertal",
      "von_z": 3870,
      "bis_z": 4330,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 12,
+     "steil_grad": 15,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Gletscher hinauf zum vorgeschobenen Lager",
+     "name": "Gletscher bis zum vorgeschobenen Lager, 3 Stunden vom Basislager",
      "von_z": 4330,
      "bis_z": 4700,
      "baustein": "Flacher Gletscher",
@@ -1009,30 +1110,30 @@
      "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Lange brüchige Felsrinne mit losem Schnee",
+     "name": "Lose, steile Felsrinne mit haltlosem Schnee, ein Tag bis auf den Grat",
      "von_z": 4700,
      "bis_z": 5470,
      "baustein": "Rinne",
      "fels": 3,
      "eis": 4,
      "steil_grad": 50,
-     "griffe": 2,
+     "griffe": 1,
      "haken": 0,
      "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Unterer Westgrat mit weichem Schnee",
+     "name": "Westgrat bis Lager 2",
      "von_z": 5470,
      "bis_z": 5870,
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 3,
      "steil_grad": 40,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
@@ -1041,7 +1142,7 @@
      "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Grat auf die Schulter des Westgipfels",
+     "name": "Steiles Gelände über Lager 2 zur Schulter",
      "von_z": 5870,
      "bis_z": 6200,
      "baustein": "Firngrat",
@@ -1054,10 +1155,10 @@
      "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Ins Becken hinunter und darin queren",
+     "name": "Südlich unter dem Westgipfel queren und ins Becken hinunter",
      "von_z": 6200,
      "bis_z": 6120,
      "baustein": "Flacher Gletscher",
@@ -1070,11 +1171,27 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     },
     {
-     "name": "Schlusshang zum Hauptgipfel",
+     "name": "Breite Rinne zwischen den Gipfeln queren zum Südgrat",
      "von_z": 6120,
+     "bis_z": 6260,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
+    },
+    {
+     "name": "Steile Rampe durch die Gipfelpyramide",
+     "von_z": 6260,
      "bis_z": 6380,
      "baustein": "Firnhang",
      "fels": 0,
@@ -1084,23 +1201,23 @@
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/"
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://americanalpineclub.org/publications/aaj/asia-china-sichuan-daxue-shan-longemain-6294m-and-daddomain-6380m-first-ascents/",
     "https://www.mef.org.uk/uploads/uploads/MEF_04-11A.pdf",
-    "https://sichuanmountainguide.com/daxue-shan-range/mount-daddomain.html"
+    "https://americanalpineclub.org/publications/aaj/daddomain-west-first-ascent-via-northwest-face/"
    ],
    "gesucht": [
-    "Daddomain 6380m first ascent 2004 2011 east face climbing route AAJ Lapsha",
-    "达多曼因峰 6380 登山 首登 路线 康定",
-    "Daddomain West northwest face first ascent 2020 Good-bye Happiness"
+    "Daddomain west ridge 2004 Kippax Waters rock gully camp 5470m first ascent description snow slopes west summit",
+    "嘉子峰 道多曼因 6380米 西山脊 攀登路线 营地 落石沟槽 登顶记录",
+    "Daddomain 6380 first ascent west ridge MEF report 2004 New Zealand Daxue Shan"
    ],
-   "offen": "2004 über den Grat zurück und durch ein großes Rinnensystem mit sehr losem Fels, Standplätze zum Abseilen schwer zu finden. Punkte und Abschnitte in Aufstiegsrichtung. Ins Becken geht es im Aufstieg runter",
+   "offen": "Die Erstbesteiger stiegen am 30. Oktober über den Grat ab und dann durch ein großes Rinnensystem mit losem Fels und heiklen Abseilstellen. Die Lage dieses Rinnensystems nennt keine Quelle, hier steht die Aufstiegslinie in Aufstiegsrichtung, zwischen Westgipfel und Becken geht es rund 80 m runter",
    "gleich_wie": "ROUTE_MX_DADDOMAIN_WEST_NORTHWEST_FIRST_ASCENT_LINE",
    "verlauf": "gelaende",
    "jahr_genau": "belegt"
