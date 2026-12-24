@@ -95,7 +95,7 @@ public sealed class Bewegungsregeln
         var g = d.GetProperty("gehen");
         KletternAb = Z(g, "klettern_ab_wert"); _auf = L(g, "bergauf_m"); _eben = L(g, "eben_km"); _ab = Z(g, "bergab_mal"); _wertMal = L(g, "wert_mal"); _spuren = L(g, "spuren_mal"); _inSpur = L(g, "in_der_spur_mal");
         var b = g.GetProperty("boden_mal");
-        _boden = new[] { Z(b, "fest"), Z(b, "schutt"), Z(b, "bruchharsch"), Z(b, "blankeis"), Z(b, "sand") };
+        _boden = new[] { Z(b, "fest"), Z(b, "schutt"), Z(b, "bruchharsch"), Z(b, "blankeis"), Z(b, "sand"), Z(b, "packeis"), Z(b, "dschungel") };
         static (double, double, double, double) Misch(JsonElement e) => (Zd(e, "ausdauer"), Zd(e, "eis"), Zd(e, "orientierung"), Zd(e, "kraft"));
         _mischWeg = Misch(g.GetProperty("mischung_weg")); _mischSchnee = Misch(g.GetProperty("mischung_schnee")); _mischSeil = Misch(g.GetProperty("mischung_fixseil"));
 

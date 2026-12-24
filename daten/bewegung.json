@@ -10,7 +10,7 @@
   "mischung_fixseil": {"ausdauer": 0.7, "kraft": 0.3},
   "wert_mal": [1, 1.15, 1.3],
   "_wert_mal": "Wert 2 dauert 1,3-mal so lang (P96). ANNAHME: Wert 1 liegt in der Mitte",
-  "boden_mal": {"fest": 1, "schutt": 1.3, "bruchharsch": 1.5, "blankeis": 1.5, "sand": 1.5, "_sand": "STARTWERT vom Betreuer (24.12.2026): wie Bruchharsch, das Konzept nennt Sand ab v449"},
+  "boden_mal": {"fest": 1, "schutt": 1.3, "bruchharsch": 1.5, "blankeis": 1.5, "sand": 1.5, "packeis": 2, "dschungel": 4, "_packeis": "P344, nur in den Abenteuern", "_sand": "STARTWERT vom Betreuer (24.12.2026): wie Bruchharsch, das Konzept nennt Sand ab v449"},
   "spuren_mal": [1, 1.15, 2, 3.5, 6],
   "in_der_spur_mal": [1, 1, 1.3, 1.5, 1.8],
   "klettern_ab_wert": 3

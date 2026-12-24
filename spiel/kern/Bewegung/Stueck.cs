@@ -25,6 +25,10 @@ public enum Untergrund : byte
     Blankeis,
     /// <summary>Loser Sand. Fester Wüstenboden zählt als Schutt oder Weg.</summary>
     Sand,
+    /// <summary>Pressrücken und Rinnen auf dem Meer (P344), nur in den Abenteuern.</summary>
+    Packeis,
+    /// <summary>Dichter Wald ohne Weg (P344), nur in den Abenteuern.</summary>
+    Dschungel,
 }
 
 /// <summary>Normal, schnell oder vorsichtig (P71).</summary>

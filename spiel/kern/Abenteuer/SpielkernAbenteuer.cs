@@ -1,0 +1,89 @@
+using System.Text.Json.Nodes;
+using MountainMaster.Kern.Abenteuer;
+using MountainMaster.Kern.Bewegung;
+using MountainMaster.Kern.Entscheiden;
+using MountainMaster.Kern.Gefahren;
+using MountainMaster.Kern.Notfall;
+using MountainMaster.Kern.Welt;
+using MountainMaster.Kern.Wert;
+
+namespace MountainMaster.Kern;
+
+/// <summary>Was der Rechenkern zu den Abenteuern ohne Klettern hält (S8.1).</summary>
+public sealed partial class Spielkern
+{
+    private Abenteuerregeln? _abenteuerregeln; private Abenteuerumfeld? _abenteuerumfeld; private Datenbestand? _abenteuerAus; private IReadOnlyList<(string Ziel, string Name, string Pfad)>? _abenteuerliste; private Abenteuerbuch? _abenteuerbuch; private Abenteuerkarte? _abenteuerkarte; private long _abenteuerSaat;
+    private const string AbenteuerImStand = "abenteuer";
+
+    private void LadeAbenteuerregeln()
+    {
+        var d = Daten ?? throw new InvalidOperationException("Der Kern ist noch nicht gestartet"); if (_abenteuerregeln is not null && ReferenceEquals(d, _abenteuerAus)) return; var r = new Abenteuerregeln(d["abenteuer"], d["entscheiden_am_berg"]); double[] jahre = Jahreswerte.Zahlen(d["werte_nach_jahr"].GetProperty("jahre")), funk = Jahreswerte.Zahlen(d["werte_nach_jahr"].GetProperty("in_stufen").GetProperty("funkstation_kg"));
+        _abenteuerumfeld = new(d["wetter"]) { R = r, K = Koerperregeln, G = Gemuetsregeln, E = Entscheidung, L = Leiterregeln, Bw = new Bewegungsregeln(d["bewegung"], d["entscheiden_am_berg"]), Gefahr = new Gefahrenregeln(d["gefahren"]), Wissen = new Wissensregeln(d["wissen_und_wege"], d["wissen_lernen"]), Lager = Lagerregeln, Planer = Lagerplaner, Not = Notfallregeln, Markt = new Ausruestung(d["ausruestung"]), MutMachen = Basislagerregeln.MutMachen, FunkKg = j => Jahreswerte.InStufen(jahre.Select(x => (int)x).ToArray(), funk, j) };
+        _abenteuerregeln = r; _abenteuerAus = d; _abenteuerliste = null; _abenteuerbuch = null; _abenteuerkarte = null;
+    }
+    public Abenteuerregeln Abenteuerregeln { get { LadeAbenteuerregeln(); return _abenteuerregeln!; } }
+    public Abenteuerumfeld Abenteuerumfeld { get { LadeAbenteuerregeln(); return _abenteuerumfeld!; } }
+    /// <summary>Was auf welchem Abenteuer schon geschafft ist.</summary>
+    public Abenteuerbuch Abenteuerbuch { get { LadeAbenteuerregeln(); return _abenteuerbuch ??= new(_abenteuerregeln!); } }
+
+    /// <summary>Alle Abenteuer, deren Karte da ist. Beim ersten Mal wird dafür nachgesehen, was in den Kartenordnern liegt.</summary>
+    public IReadOnlyList<(string Ziel, string Name, string Pfad)> Abenteuerliste { get { LadeAbenteuerregeln(); return _abenteuerliste ??= Kern.Abenteuer.Abenteuerkarte.Liste(Karten.Ordner(Wurzel), _abenteuerregeln!); } }
+    /// <summary>Liest die Karte eines Abenteuers. Die zuletzt gelesene bleibt da.</summary>
+    public Abenteuerkarte Abenteuerkarte(string ziel)
+    {
+        LadeAbenteuerregeln(); if (_abenteuerkarte?.Ziel == ziel) return _abenteuerkarte; string pfad = Abenteuerliste.FirstOrDefault(x => x.Ziel == ziel).Pfad is { } da ? da : throw new ArgumentException("Von diesem Abenteuer gibt es keine Karte: " + ziel, nameof(ziel)); return _abenteuerkarte = Kern.Abenteuer.Abenteuerkarte.Lade(pfad, _abenteuerregeln!);
+    }
+
+    /// <summary>Das Abenteuer, das gerade läuft, null zuhause.</summary>
+    public Abenteuer.Abenteuer? Abenteuer { get; private set; }
+
+    private Geher AbenteuerGeher(int nummer, Ausstattung a) => new Geher(Kartei[nummer], Koerper(nummer), a).NachCharakter(Blick.Von(Kartei[nummer], Eigenschaften).Zuege, Abenteuerumfeld.Bw);
+    /// <summary>Jemand aus der Kartei, der mitgeht. Eine Welt am Berg braucht es dafür nicht.</summary>
+    /// <param name="ziel">Wie wichtig es ihm ist, danach richtet sich, wie viel er in Kauf nimmt (P183).</param>
+    public Mitglied AbenteuerMitglied(int nummer, bool spieler = false, Zielgewicht ziel = Zielgewicht.Gross, double familie = 1)
+    {
+        var g = AbenteuerGeher(nummer, new Ausstattung()); return new Mitglied(g, Wesenszuege.Von(g.Wer, Eigenschaften)) { Blick = Blick.Von(g.Wer, Eigenschaften), Spieler = spieler, Ziel = ziel, Familie = familie, Vertraut = zu => Beziehungen.Vertrauen(nummer, zu), Mag = zu => Beziehungen.Sympathie(nummer, zu) };
+    }
+
+    /// <summary>Kommt man in diesem Jahr überhaupt an den Start? null heißt ja, sonst ab welchem Jahr.</summary>
+    public int? AbenteuerAb(string ziel, int jahr) => Abenteuerkarte(ziel).AnreiseAb is { } ab && jahr < ab ? ab : null;
+
+    /// <summary>
+    /// Ein Abenteuer beginnt (P46, P344), mit oder ohne Spieler. Danach geht es mit <see cref="AbenteuerTag"/> oder <see cref="AbenteuerBisEtwasPassiert"/> weiter.
+    /// </summary>
+    /// <param name="leiter">null ist, wer am besten führt.</param>
+    /// <param name="nachschub">Orte aus <see cref="Kern.Abenteuer.Abenteuer.Bestellbar"/>, wohin sie Nachschub bestellen. null bestellt überall, wo es geht.</param>
+    /// <param name="saat">Für das Wetter, ohne Angabe wird sie ausgewürfelt.</param>
+    public Abenteuer.Abenteuer BeginneAbenteuer(string ziel, DateOnly los, IReadOnlyList<Mitglied> leute, int? leiter = null, IReadOnlyList<int>? nachschub = null, int? kamele = null, double? rationen = null, bool funk = true, long? saat = null)
+    {
+        var karte = Abenteuerkarte(ziel); _abenteuerSaat = saat ?? Wuerfel.RandInt(1, int.MaxValue); var stand = Abenteuerbuch.Von(ziel); var t = new Abenteuer.Abenteuer(karte, Abenteuerumfeld, new(new Wetter(Daten!["wetter"], _abenteuerSaat), Wetterzone(ziel)), Notfallregeln.Dienst(Notfallregeln.Region(karte.Nr), los.Year), los, stand.Begangen == 0, Wuerfel, Beziehungen) { Bezahlt = Einsaetze.Add };
+        t.Beginne(leute, leiter ?? leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Fuehrung))!.Nummer, nachschub ?? Kern.Abenteuer.Abenteuer.Bestellbar(karte, los.Year).Select(o => o.Nr).ToArray(), kamele, rationen, funk); Abenteuer = t; return t;
+    }
+    private string Wetterzone(string ziel) => new Wetter(Daten!["wetter"], 1).ZoneAmBerg(ziel) ?? throw new InvalidDataException("Wetterzone " + ziel);
+
+    /// <summary>Ein Tag, danach wird gespeichert.</summary>
+    public void AbenteuerTag(Abenteuertat? wunsch = null) { (Abenteuer ?? throw new InvalidOperationException("Es läuft kein Abenteuer")).Tag(wunsch); NachEntscheidung(); }
+    public void BeantworteAbenteuer(int wahl) { (Abenteuer ?? throw new InvalidOperationException("Es läuft kein Abenteuer")).Antworte(wahl); NachEntscheidung(); }
+    public IReadOnlyList<Abenteuerereignis> AbenteuerBisEtwasPassiert() { var r = (Abenteuer ?? throw new InvalidOperationException("Es läuft kein Abenteuer")).BisEtwasPassiert(); NachEntscheidung(); return r; }
+
+    /// <summary>Das Abenteuer ist vorbei: Es kommt ins Buch, und jeder, der am Ziel ist, bekommt seinen Wert.</summary>
+    public IReadOnlyList<Personenwert> BeendeAbenteuer()
+    {
+        var t = Abenteuer ?? throw new InvalidOperationException("Es läuft kein Abenteuer"); if (!t.Fertig) throw new InvalidOperationException("Es sind noch Leute unterwegs"); var wert = Abenteuerwert.Alle(t, Abenteuerbuch, Wertregeln); Abenteuerwert.Trage(t, Abenteuerbuch, Wertregeln); Abenteuer = null; NachEntscheidung(); return wert;
+    }
+
+    private void SpeichereAbenteuer(JsonObject stand)
+    {
+        var buch = _abenteuerbuch?.Speichern(); if (Abenteuer is null && buch is not { Count: > 0 }) return; var o = new JsonObject(); if (buch is { Count: > 0 }) o["buch"] = buch; if (Abenteuer is { } t) { o["saat"] = _abenteuerSaat; o["lauf"] = t.Speichern(); } stand[AbenteuerImStand] = o;
+    }
+    private void LadeAbenteuer(JsonObject stand, Zufall wuerfel)
+    {
+        Abenteuer = null; _abenteuerbuch = null; if (stand[AbenteuerImStand] is not JsonObject o) return;
+        try
+        {
+            _abenteuerbuch = Kern.Abenteuer.Abenteuerbuch.Laden(o["buch"] as JsonObject, Abenteuerregeln); if (o["lauf"] is not JsonObject l) return; _abenteuerSaat = o["saat"]!.GetValue<long>(); string ziel = l["ziel"]!.GetValue<string>(); var karte = Abenteuerkarte(ziel); int jahr = DateOnly.FromDayNumber(l["beginn"]!.GetValue<int>()).Year;
+            Abenteuer = Kern.Abenteuer.Abenteuer.Laden(l, karte, Abenteuerumfeld, new(new Wetter(Daten!["wetter"], _abenteuerSaat), Wetterzone(ziel)), Notfallregeln.Dienst(Notfallregeln.Region(karte.Nr), jahr), wuerfel, m => { var x = Entscheiden.Bergtour.LadeMitglied(m, AbenteuerGeher, Eigenschaften, null, Abenteuerumfeld.Markt); int nr = x.Nummer; x.Vertraut = zu => Beziehungen.Vertrauen(nr, zu); x.Mag = zu => Beziehungen.Sympathie(nr, zu); return x; }, Beziehungen); Abenteuer.Bezahlt = Einsaetze.Add;
+        }
+        catch (Exception e) when (e is NullReferenceException or InvalidOperationException or FormatException or InvalidDataException or ArgumentException or KeyNotFoundException or IndexOutOfRangeException or System.Text.Json.JsonException) { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }
+    }
+}

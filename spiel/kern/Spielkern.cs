@@ -99,6 +99,7 @@ public sealed partial class Spielkern : IDisposable
         SpeichereTour(stand);
         SpeichereExpedition(stand);
         SpeichereMarsch(stand);
+        SpeichereAbenteuer(stand);
         SpeichereHeimkehr(stand);
         SpeichereBeziehungen(stand);
         SpeichereNotfall(stand);
@@ -135,6 +136,7 @@ public sealed partial class Spielkern : IDisposable
             LadeTour(s.Stand, wuerfel);
             LadeExpedition(s.Stand, wuerfel);
             LadeMarsch(s.Stand, wuerfel);
+            LadeAbenteuer(s.Stand, wuerfel);
             LadeHeimkehr(s.Stand);
             LadeNotfall(s.Stand);
             LadeTeams(s.Stand, wuerfel);
@@ -153,7 +155,7 @@ public sealed partial class Spielkern : IDisposable
         _laedt = false;
         if (!ReferenceEquals(altesMassiv, Massiv)) altesMassiv?.Dispose();
     }
-    private static readonly string[] TeileImStand = { WeltAmBerg.ImStand, BewegungImStand, LagerImStand, LinienImStand, Kartei.ImStand, KoerperImStand, BergtourImStand, SzenenImStand, LagerszenenImStand, ExpeditionImStand, MarschImStand, HeimkehrImStand, BeziehungenImStand, NotfallImStand, TeamsImStand, "werte" };
+    private static readonly string[] TeileImStand = { WeltAmBerg.ImStand, BewegungImStand, LagerImStand, LinienImStand, Kartei.ImStand, KoerperImStand, BergtourImStand, SzenenImStand, LagerszenenImStand, ExpeditionImStand, MarschImStand, HeimkehrImStand, BeziehungenImStand, NotfallImStand, TeamsImStand, AbenteuerImStand, "werte" };
 
     /// <summary>Unter diesem Namen steht im Spielstand, welche Teile er hat.</summary>
     public const string TeileListe = "teile";

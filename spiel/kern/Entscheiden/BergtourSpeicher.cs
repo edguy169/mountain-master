@@ -29,13 +29,14 @@ public sealed partial class Bergtour
     }
 
     private Mitglied LadeMitglied(JsonObject o, Func<int, Ausstattung, Geher> geher, Eigenschaften alle) => LadeMitglied(o, geher, alle, _welt);
-    internal static Mitglied LadeMitglied(JsonObject o, Func<int, Ausstattung, Geher> geher, Eigenschaften alle, Welt.WeltAmBerg _welt)
+    internal static Mitglied LadeMitglied(JsonObject o, Func<int, Ausstattung, Geher> geher, Eigenschaften alle, Welt.WeltAmBerg? _welt, Welt.Ausruestung? markt = null)
     {
-        int nr = o["nr"]!.GetValue<int>(); var a = new Ausstattung(); foreach (var x in o["ausruestung"]!.AsArray()) a[x![0]!.GetValue<string>()] = new Geraet(_welt.Ausruestung.Modell(x[1]!.GetValue<string>()), (Geraetezustand)x[2]!.GetValue<int>()) { Gekauft = x[3]?.GetValue<int>(), BenutztAm = x[4]!.GetValue<int>(), Halb = x.AsArray().Count > 5 && x[5]!.GetValue<int>() != 0 }; if (o["verloren"] is JsonArray ve) foreach (var x in ve) a.MerkeVerloren(x!.GetValue<string>());
+        var teile = markt ?? _welt!.Ausruestung;
+        int nr = o["nr"]!.GetValue<int>(); var a = new Ausstattung(); foreach (var x in o["ausruestung"]!.AsArray()) a[x![0]!.GetValue<string>()] = new Geraet(teile.Modell(x[1]!.GetValue<string>()), (Geraetezustand)x[2]!.GetValue<int>()) { Gekauft = x[3]?.GetValue<int>(), BenutztAm = x[4]!.GetValue<int>(), Halb = x.AsArray().Count > 5 && x[5]!.GetValue<int>() != 0 }; if (o["verloren"] is JsonArray ve) foreach (var x in ve) a.MerkeVerloren(x!.GetValue<string>());
         var g = geher(nr, a); g.LastKg = o["last"]!.GetValue<double>(); g.KenntWeg = o["kennt_weg"] is not null; g.Eingeuebt = o["eingeuebt"]?.GetValue<double>() ?? 0; if (o["geuebt"] is JsonObject ue) foreach (var (route, x) in ue) g.Geuebt[route] = new Einuebung(x![0]!.GetValue<double>(), x[1]!.GetValue<bool>(), x[2]!.GetValue<bool>()); g.Zuletzt = o["seil"] is { } s ? (Seilart)s.GetValue<int>() : null;
         return new Mitglied(g, Wesenszuege.Von(g.Wer, alle))
         {
-            Blick = Welt.Blick.Von(g.Wer, alle), Karte = o["weiss_alles"] is null ? _welt.Karte(nr) : null, Gemuet = o["gemuet"] is JsonObject ge ? Entscheiden.Gemuet.Laden(ge) : new Gemuet(), Ziel = (Zielgewicht)o["ziel"]!.GetValue<int>(), Rationen = o["essen"]!.GetValue<double>(),
+            Blick = Welt.Blick.Von(g.Wer, alle), Karte = o["weiss_alles"] is null ? _welt?.Karte(nr) : null, Gemuet = o["gemuet"] is JsonObject ge ? Entscheiden.Gemuet.Laden(ge) : new Gemuet(), Ziel = (Zielgewicht)o["ziel"]!.GetValue<int>(), Rationen = o["essen"]!.GetValue<double>(),
             Spieler = o["spieler"] is not null, Flaschenplan = (Flaschenplan)(o["flasche"]?.GetValue<int>() ?? 0), FlascheAbM = o["flasche_ab"]?.GetValue<double>() ?? 7000, Familie = o["familie"]?.GetValue<double>() ?? 1, NachScheitern = o["gescheitert"] is not null, GeraetKaputt = o["geraet_kaputt"] is not null, SchmerzTag = o["schmerz_am"]?.GetValue<int>() ?? 0, GeblendetAm = o["geblendet_am"]?.GetValue<int>() ?? 0, Abgegeben = o["abgegeben"] is JsonArray ag ? (ag[0]!.GetValue<int>(), ag[1]!.GetValue<double>()) : null,
         };
     }

@@ -1,0 +1,133 @@
+using System.IO.Compression;
+using System.Text.Json;
+
+namespace MountainMaster.Kern.Abenteuer;
+
+/// <summary>Eine Gefahr in einem Abschnitt, so wie sie in route.json steht.</summary>
+/// <param name="Art">Kürzel, etwa spalten oder wind.</param>
+/// <param name="Stufe">1 leicht bis 3 schwer.</param>
+public sealed record Abschnittsgefahr(string Art, int Stufe);
+
+/// <summary>Ein Abschnitt der Route mit gleichem Boden.</summary>
+/// <param name="Boden">Wortlaut der Recherche, danach geht das Tempo.</param>
+public sealed record Abschnitt(int Nr, string Name, double Von, double Bis, string Boden, double Aufstieg, double Abstieg, IReadOnlyList<Abschnittsgefahr> Gefahren)
+{
+    public double Km => Bis - Von;
+    public bool Hat(string gefahr) { foreach (var g in Gefahren) if (g.Art == gefahr) return true; return false; }
+}
+
+/// <summary>Ein Punkt mit Namen an der Route.</summary>
+/// <param name="Art">start, punkt, depot, ziel, station oder ort.</param>
+/// <param name="Ab">Erstes Jahr, in dem es ihn gibt, null heißt schon immer.</param>
+/// <param name="Bis">Ab diesem Jahr nicht mehr da.</param>
+/// <param name="AbstandKm">So weit neben der Linie.</param>
+public sealed record Routenort(int Nr, string Name, string Art, double Km, int? Ab, int? Bis, double AbstandKm)
+{
+    public bool GibtEs(int jahr) => (Ab is not { } a || a <= jahr) && (Bis is not { } b || jahr < b);
+}
+
+/// <summary>Wer das Abenteuer zuerst geschafft hat, egal auf welcher Linie (P339).</summary>
+public sealed record Ersterfolg(int Jahr, string Wer);
+
+/// <summary>Eine Kachel des groben Geländes, 65 mal 65 Punkte. Die letzte Zeile und Spalte gehört auch der Nachbarkachel.</summary>
+public sealed record Gelaendekachel(int Spalte, int Zeile, float[] Hoehen, byte[] Boden, byte[] Spalten);
+
+/// <summary>
+/// Eine Karte für ein Abenteuer (FORMAT.md, Abschnitt Abenteuer): Kopf, Linie, Abschnitte, Stationen und das grobe Gelände. Einmal gelesen, danach nur noch nachgeschlagen, das Gelände wird erst entpackt, wenn jemand eine Kachel braucht.
+/// </summary>
+public sealed class Abenteuerkarte
+{
+    public string Ordner { get; } public string Ziel { get; } public string Kennung { get; } public string Name { get; } public int Nr { get; }
+    /// <summary>Kilometer bis zum Ende der Tour. In Grönland quer hört sie vor der Bootsfahrt auf (P344).</summary>
+    public double LaengeKm { get; }
+    public Ersterfolg? Erster { get; }
+    /// <summary>Warum niemand der Erste sein kann, wenn keiner belegt ist.</summary>
+    public string? ErsterVermerk { get; }
+    /// <summary>Erst ab diesem Jahr kommt man laut Recherche hin, null wenn keins genannt ist.</summary>
+    public int? AnreiseAb { get; }
+    public IReadOnlyList<Abschnitt> Abschnitte { get; }
+    /// <summary>Alle Punkte mit Namen nach Kilometern, der Start zuerst.</summary>
+    public IReadOnlyList<Routenort> Orte { get; }
+    public IReadOnlyList<(string Art, int? Jahr, string Wer)> Rekorde { get; }
+
+    // Die Linie, spaltenweise
+    private readonly double[] _km, _z; private readonly byte[] _spalten; private readonly int[] _abschnitt;
+    public int Punkte { get; }
+    public double Breite { get; }
+
+    public double Aufloesung { get; } public int Nx { get; } public int Ny { get; }
+    public IReadOnlyList<string> Bodenarten { get; }
+    private readonly byte[] _mma; private readonly int _anfang, _kachel; private readonly double _z0, _schritt; private readonly Dictionary<(int, int), (int Ab, int Lang)> _kacheln = new(); private readonly Dictionary<(int, int), Gelaendekachel> _offen = new();
+
+    /// <param name="endeKm">Aus daten/abenteuer.json, wenn die Tour vor dem Ende der Karte aufhört.</param>
+    private Abenteuerkarte(string ordner, JsonElement k, JsonElement r, byte[] mma, double? endeKm)
+    {
+        static double[] L(JsonElement e, string n) => e.GetProperty(n).EnumerateArray().Select(x => x.GetDouble()).ToArray(); static int? J(JsonElement e, string n) => e.TryGetProperty(n, out var v) && v.ValueKind == JsonValueKind.Number ? v.GetInt32() : null; static string? T(JsonElement e, string n) => e.TryGetProperty(n, out var v) && v.ValueKind == JsonValueKind.String ? v.GetString() : null;
+        Ordner = ordner; Ziel = k.GetProperty("ziel").GetString()!; Name = k.GetProperty("name").GetString()!; Nr = k.GetProperty("nr").GetInt32(); Kennung = r.GetProperty("kennung").GetString()!;
+        var p = r.GetProperty("punkte"); _km = L(p, "km"); _z = L(p, "z"); _spalten = L(p, "spalten").Select(x => (byte)x).ToArray(); int n = _km.Length; if (n < 2 || _z.Length != n || _spalten.Length != n) throw new InvalidDataException("punkte");
+        for (int i = 1; i < n; i++) if (_km[i] <= _km[i - 1]) throw new InvalidDataException("km"); LaengeKm = Math.Min(endeKm ?? double.MaxValue, _km[^1]); Punkte = endeKm is null ? n : Array.FindLastIndex(_km, x => x <= LaengeKm + 1e-6) + 1; Breite = L(p, "lat")[Punkte - 1];
+        var l = new List<Abschnitt>(); foreach (var a in r.GetProperty("abschnitte").EnumerateArray())
+        {
+            double von = a.GetProperty("von_km").GetDouble(), bis = a.GetProperty("bis_km").GetDouble(); if (von >= LaengeKm - 1e-6) break;
+            l.Add(new(l.Count, a.GetProperty("name").GetString()!, von, Math.Min(bis, LaengeKm), a.GetProperty("boden").GetString()!, a.GetProperty("aufstieg_m").GetDouble(), a.GetProperty("abstieg_m").GetDouble(), a.GetProperty("gefahren").EnumerateArray().Select(g => new Abschnittsgefahr(g.GetProperty("art").GetString()!, g.GetProperty("stufe").GetInt32())).ToArray()));
+        }
+        Abschnitte = l; if (l.Count == 0 || l[0].Von != 0 || Math.Abs(l[^1].Bis - LaengeKm) > .6) throw new InvalidDataException("abschnitte"); _abschnitt = new int[n]; for (int i = 0, a = 0; i < n; i++) { while (a < l.Count - 1 && _km[i] >= l[a].Bis - 1e-9) a++; _abschnitt[i] = a; }
+        var o = new List<(string Name, string Art, double Km, int? Ab, int? Bis, double Abstand)>(); foreach (var w in r.GetProperty("wegpunkte").EnumerateArray()) o.Add((w.GetProperty("name").GetString()!, w.GetProperty("art").GetString()!, w.GetProperty("km").GetDouble(), J(w, "ab_jahr"), null, 0));
+        foreach (var s in r.GetProperty("stationen").EnumerateArray()) if (s.GetProperty("an_der_route").GetBoolean()) o.Add((s.GetProperty("name").GetString()!, "station", s.GetProperty("km").GetDouble(), J(s, "baujahr"), J(s, "abriss"), s.GetProperty("abstand_m").GetDouble() / 1000));
+        o.RemoveAll(x => x.Km > LaengeKm + 1e-6); if (o.All(x => x.Art != "ziel")) { int i = o.FindLastIndex(x => x.Art == "punkt" && Math.Abs(x.Km - LaengeKm) < .6); if (i < 0) throw new InvalidDataException("ziel"); o[i] = o[i] with { Art = "ziel" }; }
+        Orte = o.OrderBy(x => x.Km).Select((x, i) => new Routenort(i, x.Name, x.Art, x.Km, x.Ab, x.Bis, x.Abstand)).ToArray();
+        if (r.TryGetProperty("erste", out var e) && e.ValueKind == JsonValueKind.Object) Erster = new(e.GetProperty("jahr").GetInt32(), e.GetProperty("wer").GetString()!); ErsterVermerk = T(r, "erste_vermerk"); if (r.TryGetProperty("anreise", out var an) && an.ValueKind == JsonValueKind.Object) AnreiseAb = J(an, "ab_jahr");
+        Rekorde = r.GetProperty("rekorde").EnumerateArray().Select(x => (x.GetProperty("art").GetString()!, J(x, "jahr"), T(x, "wer") ?? "")).ToArray();
+        var ra = k.GetProperty("raster"); Aufloesung = ra.GetProperty("res").GetDouble(); Nx = ra.GetProperty("nx").GetInt32(); Ny = ra.GetProperty("ny").GetInt32(); Bodenarten = k.GetProperty("verzeichnis").GetProperty("boden").EnumerateArray().Select(x => x.GetString()!).ToArray();
+        if (mma.Length < 8 || !mma.AsSpan(0, 4).SequenceEqual("MMA2"u8)) throw new InvalidDataException("MMA2"); int kopf = (int)BitConverter.ToUInt32(mma, 4); using var d = JsonDocument.Parse(mma.AsMemory(8, kopf)); var m = d.RootElement; _mma = mma; _anfang = 8 + kopf; _kachel = m.GetProperty("kachel").GetInt32(); _z0 = m.GetProperty("z0").GetDouble(); _schritt = m.GetProperty("zschritt").GetDouble();
+        foreach (var x in m.GetProperty("kacheln").EnumerateArray()) { var t = (x[2].GetInt32(), x[3].GetInt32()); if (t.Item1 < 0 || t.Item2 < 0 || _anfang + (long)t.Item1 + t.Item2 > mma.Length) throw new InvalidDataException("kacheln"); _kacheln[(x[0].GetInt32(), x[1].GetInt32())] = t; }
+    }
+
+    // ---- Laden --------------------------------------------------------------------------------------------------------------------------------------
+
+    /// <param name="pfad">Der Ordner abenteuer_KURZ.</param>
+    public static Abenteuerkarte Lade(string pfad, Abenteuerregeln regeln)
+    {
+        using var k = JsonDocument.Parse(Dateizugriff.LiesAlles(Path.Combine(pfad, "karte.json"))); using var r = JsonDocument.Parse(Dateizugriff.LiesAlles(Path.Combine(pfad, k.RootElement.GetProperty("route").GetString()!))); string ziel = k.RootElement.GetProperty("ziel").GetString()!;
+        return new(Path.GetFileName(Path.TrimEndingDirectorySeparator(pfad)), k.RootElement, r.RootElement, Dateizugriff.LiesAlles(Path.Combine(pfad, k.RootElement.GetProperty("gelaende").GetProperty("datei").GetString()!)), regeln.Angabe(ziel).EndeKm);
+    }
+
+    /// <summary>Alle Abenteuerkarten, die es auf diesem Rechner gibt. Was in daten/abenteuer.json gestrichen ist oder dort fehlt, gibt es nicht.</summary>
+    /// <returns>Kennung des Ziels und Pfad des Ordners.</returns>
+    public static IReadOnlyList<(string Ziel, string Name, string Pfad)> Liste(IEnumerable<string> kartenordner, Abenteuerregeln regeln)
+    {
+        var aus = new List<(string, string, string)>();
+        foreach (string o in kartenordner)
+        {
+            string datei = Path.Combine(o, "index.json"); if (!File.Exists(datei)) continue; using var ix = JsonDocument.Parse(Dateizugriff.LiesAlles(datei));
+            foreach (var e in ix.RootElement.EnumerateArray())
+            {
+                if (!e.TryGetProperty("art", out var art) || art.GetString() != "Abenteuer" || e.GetProperty("ordner").GetString() is not { } ordner) continue; string pfad = Path.Combine(o, ordner), kopf = Path.Combine(pfad, "karte.json"); if (!File.Exists(kopf)) continue;
+                using var k = JsonDocument.Parse(Dateizugriff.LiesAlles(kopf)); string ziel = k.RootElement.GetProperty("ziel").GetString()!; if (regeln.Gibt(ziel) && aus.All(x => x.Item1 != ziel)) aus.Add((ziel, k.RootElement.GetProperty("name").GetString()!, pfad));
+            }
+        }
+        return aus;
+    }
+
+    // ---- Die Linie ----------------------------------------------------------------------------------------------------------------------------------
+
+    public Abschnitt AbschnittBei(double km) => Abschnitte[_abschnitt[PunktBei(km)]];
+    /// <summary>Der letzte Punkt der Linie, den man bei diesem Kilometer erreicht hat.</summary>
+    public int PunktBei(double km) { int i = Array.BinarySearch(_km, 0, Punkte, km); return i >= 0 ? i : Math.Clamp(~i - 1, 0, Punkte - 1); }
+    public double KmVon(int punkt) => _km[punkt];
+    public double Hoehe(double km) { int i = PunktBei(km); return i >= Punkte - 1 ? _z[Punkte - 1] : _z[i] + (_z[i + 1] - _z[i]) * Math.Clamp((km - _km[i]) / (_km[i + 1] - _km[i]), 0, 1); }
+    /// <summary>Spalten auf dem Stück nach diesem Punkt, 0 keine bis 3 sehr viele.</summary>
+    public int Spalten(int punkt) => _spalten[punkt];
+
+    // ---- Das Gelände, für die Ansicht ------------------------------------------------------------------------------------------------------------------
+
+    public int Kacheln => _kacheln.Count;
+    /// <summary>null, wenn es dort keine gibt, denn die Karte reicht nur ein Stück neben die Route.</summary>
+    public Gelaendekachel? Kachel(int spalte, int zeile)
+    {
+        if (_offen.TryGetValue((spalte, zeile), out var schon)) return schon; if (!_kacheln.TryGetValue((spalte, zeile), out var wo)) return null;
+        int n = _kachel + 1, m = n * n; var roh = new byte[m * 4]; using (var strom = new GZipStream(new MemoryStream(_mma, _anfang + wo.Ab, wo.Lang, false), CompressionMode.Decompress)) strom.ReadExactly(roh);
+        var h = new float[m]; ushort sp = 0; for (int j = 0; j < n; j++) { ushort w = 0; for (int i = 0; i < n; i++) { ushort d = (ushort)(roh[j * n + i] | roh[m + j * n + i] << 8); w = unchecked((ushort)(i == 0 ? sp += d : w + d)); h[j * n + i] = (float)(_z0 + w * _schritt); } }
+        return _offen[(spalte, zeile)] = new(spalte, zeile, h, roh.AsSpan(2 * m, m).ToArray(), roh.AsSpan(3 * m, m).ToArray().Select(b => (byte)(b & 15)).ToArray());
+    }
+}

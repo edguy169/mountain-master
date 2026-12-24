@@ -9,8 +9,10 @@ namespace MountainMaster.Kern;
 public readonly record struct Umgebung(DateOnly Tag, double Hoehe, double Grad, double Gefuehlt, bool Nass = false, Himmel Himmel = Himmel.Trueb)
 {
     public static Umgebung Aus(Wetter w, string zone, double hoehe, DateOnly tag, double stunde, bool nass = false)
+        => Von(w, w.Um(zone, hoehe, tag, stunde), zone, hoehe, tag, stunde, nass);
+    /// <summary>Dasselbe, wenn das Wetter dieser acht Stunden schon nachgeschlagen ist.</summary>
+    public static Umgebung Von(Wetter w, in Wetterschritt s, string zone, double hoehe, DateOnly tag, double stunde, bool nass = false)
     {
-        var s = w.Um(zone, hoehe, tag, stunde);
         // Bei Frost ist es gleich, ob die Sonne scheint, dann wird nach dem Tageslicht gar nicht erst gefragt
         var himmel = s.RegenMm > 0 ? Himmel.Regen : s.SchneeCm > 0 ? Himmel.Schnee : s.Phase == Phase.Gut && s.Grad >= 0 && w.Hell(zone, tag) is var (von, bis) && stunde >= von && stunde < bis ? Himmel.Sonne : Himmel.Trueb;
         return new Umgebung(tag, hoehe, s.Grad, s.Gefuehlt, nass, himmel);

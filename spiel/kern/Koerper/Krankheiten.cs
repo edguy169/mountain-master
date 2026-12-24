@@ -17,6 +17,9 @@ public sealed partial class Koerperregeln
     private double[] _aufputsch = null!, _schmerz = null!;
     private Stufe[] _giftStufe = null!;
 
+    /// <summary>So viele Tagesrationen dürfen jemandem fehlen, bis der Hunger schwer wird.</summary>
+    public double HungerSchwerAb => _hungerAb[(int)Stufe.Schwer - 1];
+
     private void LiesKrankheiten(JsonElement d, JsonElement schlag)
     {
         static double Z(JsonElement o, string n) => o.GetProperty(n).GetDouble();

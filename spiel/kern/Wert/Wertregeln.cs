@@ -141,6 +141,9 @@ public sealed class Wertregeln
     /// <summary>Die höchste Stufe, die es in diesem Stil (allein, allein_winter, frei) vor diesem Jahr auf der Welt schon gab.</summary>
     public int Weltgrenze(string stil, int vorJahr) { int s = 0; foreach (var e in _preise.GetProperty("weltgrenze").GetProperty("stand").GetProperty(stil).EnumerateArray()) if (e[0].GetInt32() < vorJahr) s = Math.Max(s, e[1].GetInt32()); return s; }
 
+    /// <summary>Was ein Bergwert ohne Höhe und ohne Hauptgipfel fürs Ansehen zählt, für die Abenteuer (P344).</summary>
+    public double Szene(double bergwert) => _szene.GetProperty(((int)bergwert).ToString(CultureInfo.InvariantCulture)).GetDouble();
+
     // ---- Berge ------------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Was ein Gipfel zählt. Gleiche Namen unterscheidet die Höhe.</summary>

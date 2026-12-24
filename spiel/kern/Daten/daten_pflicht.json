@@ -2,6 +2,10 @@
  "hinweis": "Pflichtdateien in daten/. Der Kern meldet beim Start jede fehlende oder kaputte. Kommt eine Datei dazu, hier eintragen (ein Test erinnert daran).",
  "dateien": [
   {
+   "datei": "abenteuer.json",
+   "art": "objekt"
+  },
+  {
    "datei": "abgelegenheit.json",
    "art": "objekt"
   },
