@@ -1,0 +1,820 @@
+{
+ "ziel": "OBJ_KARAKORAM_BATURA_MUZTAGH_ULTAR_SAR",
+ "name": "Ultar Sar",
+ "hoehe": 7388,
+ "lat": 36.39972,
+ "lon": 74.69194,
+ "gestein": [
+  {
+   "was": "Südostpfeiler",
+   "gestein": "Fels, Gesteinsart nicht genannt",
+   "fest": "normal",
+   "quelle": "https://explorersweb.com/ultar-sar-climbers-detail-their-first-ascent-of-the-se-pillar/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Ultar Sar",
+   "lat": 36.39972,
+   "lon": 74.69194,
+   "z": 7388,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Ultar"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Bathbakor über Karimabad",
+   "lat": 36.35806,
+   "lon": 74.67417,
+   "z": 3400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Ultar_Sar"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_ULTAR_SAR_SOUTHWEST_RIDGE_SOUTH_FACE_FIRST_ASCENT_ROUTE",
+   "name": "Südwestflanke der Japaner",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1996,
+   "erstbegeher": "Akito Yamazaki und Kiyoshi Matsuoka (Japan), 11.7.1996",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad genannt",
+   "grad_uiaa": "geschätzt Eis 65 Grad, Fels IV",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Bathbakor über Karimabad",
+     "lat": 36.35806,
+     "lon": 74.67417,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ultar-Gletscher unter der Südwestflanke (4400 m)",
+     "lat": 36.37028,
+     "lon": 74.66806,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Teil der Südwestflanke (5400 m)",
+     "lat": 36.38444,
+     "lon": 74.67194,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestflanke auf 6300 m",
+     "lat": 36.39,
+     "lon": 74.67889,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Ausstieg (7000 m)",
+     "lat": 36.39722,
+     "lon": 74.6875,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ultar Sar",
+     "lat": 36.39972,
+     "lon": 74.69194,
+     "z": 7388,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg ins Basislager und auf den Gletscher",
+     "von_z": 3400,
+     "bis_z": 4400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/ultar-ii/182712"
+    },
+    {
+     "name": "Rinnen in die Südwestflanke",
+     "von_z": 4400,
+     "bis_z": 5400,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://frankwalsh.substack.com/p/open-windows-on-ultar-sar"
+    },
+    {
+     "name": "Steile Mittelflanke",
+     "von_z": 5400,
+     "bis_z": 6300,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.flickr.com/photos/67227577@N03/15758303388"
+    },
+    {
+     "name": "Obere Flanke",
+     "von_z": 6300,
+     "bis_z": 7000,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.flickr.com/photos/67227577@N03/15758303388"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 7000,
+     "bis_z": 7388,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.flickr.com/photos/67227577@N03/15758303388"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Ultar",
+    "https://frankwalsh.substack.com/p/open-windows-on-ultar-sar",
+    "https://www.flickr.com/photos/67227577@N03/15758303388"
+   ],
+   "offen": "Erstbesteigung im Alpinstil, meist nachts wegen Eis- und Steinschlag, rund 450 m Seil unten fest angebracht. Yamazaki starb nach dem Abstieg an Höhenkrankheit. Verlauf im Einzelnen geschätzt.",
+   "gesucht": [
+    "Ultar Sar 7388 routes first ascent 1996 Japanese southwest ridge camps, 2025 new route, Hunza face attempts Hasegawa",
+    "Ultar 1996 Yamazaki Matsuoka southwest ridge route camps couloir AAJ; Takahashi second ascent south ridge 1996 Hunza",
+    "Ultar Shooting the Moon southeast pillar Berman Pelletti van Haeren bivouacs headwall altitude description"
+   ]
+  },
+  {
+   "id": "ROUTE_ULTAR_SAR_SOUTHEAST_RIDGE_JAPANESE_ROUTE",
+   "name": "Südgrat der Japaner",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1996,
+   "erstbegeher": "Ken Takahashi, Masayuki Ando, Ryushi Hoshino, Wataru Saito, Nobuo Tsutsumi (Japan), 31.7.1996",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad genannt",
+   "grad_uiaa": "geschätzt Fels V, Eis 60 Grad",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Bathbakor über Karimabad",
+     "lat": 36.35806,
+     "lon": 74.67417,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Südgrat (5200 m)",
+     "lat": 36.3725,
+     "lon": 74.69806,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat auf 6000 m",
+     "lat": 36.38389,
+     "lon": 74.70583,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter (6800 m)",
+     "lat": 36.39306,
+     "lon": 74.70889,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat auf 7200 m",
+     "lat": 36.40028,
+     "lon": 74.69778,
+     "z": 7200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ultar Sar",
+     "lat": 36.39972,
+     "lon": 74.69194,
+     "z": 7388,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg zum Grat",
+     "von_z": 3400,
+     "bis_z": 5200,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/ultar-ii/182712"
+    },
+    {
+     "name": "Unterer Südgrat",
+     "von_z": 5200,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/ultar-ii/182712"
+    },
+    {
+     "name": "Gratstufen",
+     "von_z": 6000,
+     "bis_z": 6800,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/ultar-ii/182712"
+    },
+    {
+     "name": "Firngrat zur Gipfelflanke",
+     "von_z": 6800,
+     "bis_z": 7200,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/ultar-ii/182712"
+    },
+    {
+     "name": "Gipfelflanke",
+     "von_z": 7200,
+     "bis_z": 7388,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/ultar-ii/182712"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/ultar-ii/182712",
+    "https://www.flickr.com/photos/67227577@N03/15758303388",
+    "https://en.wikipedia.org/wiki/Ultar"
+   ],
+   "offen": "Zweite Besteigung. Von 5200 bis 7300 m waren 4000 m Seil fest angebracht. Der alte Bestand nennt Südostgrat, die Quellen nennen den Südgrat.",
+   "gesucht": [
+    "Ultar Sar 7388 routes first ascent 1996 Japanese southwest ridge camps, 2025 new route, Hunza face attempts Hasegawa",
+    "Ultar 1996 Yamazaki Matsuoka southwest ridge route camps couloir AAJ; Takahashi second ascent south ridge 1996 Hunza",
+    "Ultar Shooting the Moon southeast pillar Berman Pelletti van Haeren bivouacs headwall altitude description"
+   ]
+  },
+  {
+   "id": "MM_NEU_ULTAR_SAR_SUEDOSTPFEILER_SHOOTING_THE_MOON",
+   "name": "Südostpfeiler (Shooting the Moon)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2025,
+   "erstbegeher": "Ethan Berman, Sebastian Pelletti, Maarten van Haeren, 6. bis 11.6.2025",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI4 M5, 3100 m",
+   "grad_uiaa": "Eis WI4, Fels M5",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Südostpfeilers im verborgenen Tal (4300 m)",
+     "lat": 36.36528,
+     "lon": 74.73667,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eingangsfächer (5000 m)",
+     "lat": 36.375,
+     "lon": 74.72722,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dünnes Eis auf 5900 m",
+     "lat": 36.38222,
+     "lon": 74.72,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Felspfeilers (6700 m)",
+     "lat": 36.39,
+     "lon": 74.71139,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Felssperre (7200 m)",
+     "lat": 36.40028,
+     "lon": 74.69778,
+     "z": 7200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ultar Sar",
+     "lat": 36.39972,
+     "lon": 74.69194,
+     "z": 7388,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eingangsfächer",
+     "von_z": 4300,
+     "bis_z": 5000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/ultar-sar-climbers-detail-their-first-ascent-of-the-se-pillar/"
+    },
+    {
+     "name": "Dünnes Eis im unteren Pfeiler",
+     "von_z": 5000,
+     "bis_z": 5900,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/ultar-sar-climbers-detail-their-first-ascent-of-the-se-pillar/"
+    },
+    {
+     "name": "Lange Eisflanke bis zum Pfeilerfuß",
+     "von_z": 5900,
+     "bis_z": 6700,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/ultar-sar-climbers-detail-their-first-ascent-of-the-se-pillar/"
+    },
+    {
+     "name": "Felspfeiler mit Sperre",
+     "von_z": 6700,
+     "bis_z": 7200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/ultar-sar-climbers-detail-their-first-ascent-of-the-se-pillar/"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 7200,
+     "bis_z": 7388,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/ultar-sar-climbers-detail-their-first-ascent-of-the-se-pillar/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.pioletsdor.net/index.php/en/home/2026-awarded-ascents/190-ultar-sar-7-388m-pakistan-karakoram",
+    "https://explorersweb.com/ultar-sar-climbers-detail-their-first-ascent-of-the-se-pillar/"
+   ],
+   "offen": "Sechs Tage hinauf, zwei hinunter. 2024 nur bis etwa 6000 m gekommen. Verlauf auf der Karte geschätzt.",
+   "gesucht": [
+    "Ultar Sar 7388 routes first ascent 1996 Japanese southwest ridge camps, 2025 new route, Hunza face attempts Hasegawa",
+    "Ultar 1996 Yamazaki Matsuoka southwest ridge route camps couloir AAJ; Takahashi second ascent south ridge 1996 Hunza",
+    "Ultar Shooting the Moon southeast pillar Berman Pelletti van Haeren bivouacs headwall altitude description"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ULTAR_SAR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südwestflanke der Japaner",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1996,
+   "erstbegeher": "Akito Yamazaki und Kiyoshi Matsuoka (Japan), 11.7.1996",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad genannt",
+   "grad_uiaa": "geschätzt Eis 65 Grad, Fels IV",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Bathbakor über Karimabad",
+     "lat": 36.35806,
+     "lon": 74.67417,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ultar-Gletscher unter der Südwestflanke (4400 m)",
+     "lat": 36.37028,
+     "lon": 74.66806,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Teil der Südwestflanke (5400 m)",
+     "lat": 36.38444,
+     "lon": 74.67194,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestflanke auf 6300 m",
+     "lat": 36.39,
+     "lon": 74.67889,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Ausstieg (7000 m)",
+     "lat": 36.39722,
+     "lon": 74.6875,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ultar Sar",
+     "lat": 36.39972,
+     "lon": 74.69194,
+     "z": 7388,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg ins Basislager und auf den Gletscher",
+     "von_z": 3400,
+     "bis_z": 4400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/ultar-ii/182712"
+    },
+    {
+     "name": "Rinnen in die Südwestflanke",
+     "von_z": 4400,
+     "bis_z": 5400,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://frankwalsh.substack.com/p/open-windows-on-ultar-sar"
+    },
+    {
+     "name": "Steile Mittelflanke",
+     "von_z": 5400,
+     "bis_z": 6300,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.flickr.com/photos/67227577@N03/15758303388"
+    },
+    {
+     "name": "Obere Flanke",
+     "von_z": 6300,
+     "bis_z": 7000,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.flickr.com/photos/67227577@N03/15758303388"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 7000,
+     "bis_z": 7388,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.flickr.com/photos/67227577@N03/15758303388"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Ultar",
+    "https://frankwalsh.substack.com/p/open-windows-on-ultar-sar",
+    "https://www.flickr.com/photos/67227577@N03/15758303388"
+   ],
+   "offen": "Einen leichten Weg gibt es nicht. Die deutsche Wikipedia nennt die Südwestroute als Normalweg.",
+   "gesucht": [
+    "Ultar Sar 7388 routes first ascent 1996 Japanese southwest ridge camps, 2025 new route, Hunza face attempts Hasegawa",
+    "Ultar 1996 Yamazaki Matsuoka southwest ridge route camps couloir AAJ; Takahashi second ascent south ridge 1996 Hunza",
+    "Ultar Shooting the Moon southeast pillar Berman Pelletti van Haeren bivouacs headwall altitude description"
+   ],
+   "gleich_wie": "ROUTE_ULTAR_SAR_SOUTHWEST_RIDGE_SOUTH_FACE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_ULTAR_SAR_ABSTIEG",
+   "name": "Abstieg: Südwestflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1996,
+   "erstbegeher": "Linie des Aufstiegs",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "abseilen",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Bathbakor über Karimabad",
+     "lat": 36.35806,
+     "lon": 74.67417,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ultar-Gletscher unter der Südwestflanke (4400 m)",
+     "lat": 36.37028,
+     "lon": 74.66806,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Teil der Südwestflanke (5400 m)",
+     "lat": 36.38444,
+     "lon": 74.67194,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestflanke auf 6300 m",
+     "lat": 36.39,
+     "lon": 74.67889,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Ausstieg (7000 m)",
+     "lat": 36.39722,
+     "lon": 74.6875,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ultar Sar",
+     "lat": 36.39972,
+     "lon": 74.69194,
+     "z": 7388,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zurück ins Basislager",
+     "von_z": 3400,
+     "bis_z": 4400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/ultar-ii/182712"
+    },
+    {
+     "name": "Abseilen durch die Rinnen",
+     "von_z": 4400,
+     "bis_z": 5400,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.flickr.com/photos/67227577@N03/15758303388",
+     "abseilen": true,
+     "hoehe_m": 1000
+    },
+    {
+     "name": "Abseilen durch die steile Mittelflanke",
+     "von_z": 5400,
+     "bis_z": 6300,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.flickr.com/photos/67227577@N03/15758303388",
+     "abseilen": true,
+     "hoehe_m": 900
+    },
+    {
+     "name": "Abklettern in der oberen Flanke",
+     "von_z": 6300,
+     "bis_z": 7000,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.flickr.com/photos/67227577@N03/15758303388"
+    },
+    {
+     "name": "Vom Gipfel zurück in die Flanke",
+     "von_z": 7000,
+     "bis_z": 7388,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.flickr.com/photos/67227577@N03/15758303388"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.flickr.com/photos/67227577@N03/15758303388",
+    "https://frankwalsh.substack.com/p/open-windows-on-ultar-sar"
+   ],
+   "offen": "Abseilhöhen geschätzt.",
+   "gesucht": [
+    "Ultar Sar 7388 routes first ascent 1996 Japanese southwest ridge camps, 2025 new route, Hunza face attempts Hasegawa",
+    "Ultar 1996 Yamazaki Matsuoka southwest ridge route camps couloir AAJ; Takahashi second ascent south ridge 1996 Hunza",
+    "Ultar Shooting the Moon southeast pillar Berman Pelletti van Haeren bivouacs headwall altitude description"
+   ]
+  }
+ ]
+}

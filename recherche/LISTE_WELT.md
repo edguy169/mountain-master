@@ -222,7 +222,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 138.1 Batura Muztagh (4 Ziele, 7 Einträge)
 
 - [x] Batura Sar (7795 m), 2, `recherche/massiv_108/OBJ_KARAKORAM_BATURA_MUZTAGH_BATURA_SAR.json`
-- [ ] Ultar Sar (7388 m), 2, `recherche/massiv_108/OBJ_KARAKORAM_BATURA_MUZTAGH_ULTAR_SAR.json`
+- [x] Ultar Sar (7388 m), 2, `recherche/massiv_108/OBJ_KARAKORAM_BATURA_MUZTAGH_ULTAR_SAR.json`
 - [ ] Passu Sar (7476 m), 2, `recherche/massiv_108/OBJ_KARAKORAM_BATURA_MUZTAGH_PASSU_SAR.json`
 - [ ] Shispare (7611 m), 1, `recherche/massiv_108/OBJ_KARAKORAM_BATURA_MUZTAGH_SHISPARE.json`
 
