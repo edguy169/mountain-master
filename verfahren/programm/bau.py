@@ -1135,7 +1135,7 @@ class Massiv:
         while auftrag:
             D,soll_=auftrag.pop(0);gp=next((o for o in s.orte if o['art']=='gipfel' and any(g_['name']==o['name'] and g_.get('id')==D['ziel'] for g_ in s.K['gipfel'])),None)
             if gp is None:continue
-            L_=[r for r in D['routen'] if r.get('art')!='ATTEMPT' and not str(r['name']).startswith('Üblicher Abstieg') and not r.get('endet_unter_gipfel') and abs(float(r['wegpunkte'][-1]['z'])-D['hoehe'])<=15 and (r.get('wert_fels') or r.get('wert_eis'))]
+            L_=[r for r in D['routen'] if r.get('art')!='ATTEMPT' and not str(r['name']).startswith('Üblicher Abstieg') and not r.get('endet_unter_gipfel') and r.get('wegpunkte') and abs(float(r['wegpunkte'][-1]['z'])-D['hoehe'])<=15 and (r.get('wert_fels') or r.get('wert_eis'))]
             if not L_:continue
             L_+=[r for r in D['routen'] if str(r['name']).startswith(('Leichtester Weg','Leichteste Route'))];soll=min(max(int(r.get('wert_fels') or 0),int(r.get('wert_eis') or 0)) for r in L_) if soll_ is None else soll_;zi=int(gp['feld'])
             if soll_ is None and F['steil'][zi]<45 and F['fels'][zi]>soll>0 and F['fels'][zi]>=F['eis'][zi]:F['fels'][zi]=soll      # das flache Gipfelfeld ist nicht schwerer als die leichteste Route hinauf

@@ -170,7 +170,7 @@ def laden_karte(nr,was=('z','eis','bild','osm')):
         for r_ in K.get('rgi_dazu',[]):e|=d.gletscher(*B,K['epsg'],ziel,form,int(r_))      # Karte auf der Grenze zweier Gletschergegenden (Wakhan: 14 und 13)
         if not e.any():print('ACHTUNG, kein einziger Gletscher im Archiv. Gibt es dort welche, ist die Gletschergegend rgi (%s) in der Konfig falsch'%K['rgi'],flush=True)
         if K.get('eis_antarktis'):import antarktis;geduldig(d);e=antarktis.eis(K,A,B,ziel,form)
-        if (K.get('vulkan') or {}).get('eis_heute'):import vulkan;np.save(A+'eis_archiv.npy',e);print('Gletscher km² laut Archiv',km(e),flush=True);e=vulkan.eis_heute(e,np.load(A+'bild.npy'),np.load(A+'z.npy'),res)
+        if (K.get('vulkan') or {}).get('eis_heute'):import vulkan;np.save(A+'eis_archiv.npy',e);print('Gletscher km² laut Archiv',km(e),flush=True);eh=K['vulkan']['eis_heute'];e=vulkan.eis_heute(e,np.load(A+'bild.npy'),np.load(A+'z.npy'),res,**(eh if isinstance(eh,dict) else {}))
         for q in K.get('eis_dazu',[]):      # Eis, das im Gletscherarchiv fehlt (Konfig, mit Grund): Mittellinie und Breite in Metern
             import cv2
             L=np.array([[(x-ziel.c)/res-.5,(ziel.f-y)/res-.5] for x,y in (T.transform(lo,la) for la,lo in q['linie'])],np.int32).reshape(-1,1,2);m=np.zeros(form,'u1');cv2.polylines(m,[L],False,1,int(q['breite']/res));e=np.where(m>0,1,e).astype(e.dtype)

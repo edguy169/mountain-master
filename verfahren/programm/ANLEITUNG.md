@@ -132,6 +132,7 @@ Eine Datei in `quellen/` mit `NAME`, `LIZENZ` und `hoehen(B,epsg,ziel,form,res,d
 - **Antarktis.** `neu.py` setzt südlich von 60 Grad `eis_antarktis`: Dort ist alles Eis, was kein Fels ist (Felsumrisse aus OpenStreetMap, dazu Bild und Steilheit), denn das Gletscherarchiv kennt das Festland nicht. Südlich von 82,5 Grad gibt es kein Satellitenbild, die Farben sind dann gemalt (`antarktis.py`), das gehört in `offen_punkte`. Bildmonate sind Dezember und Januar.
 - `wandform` nur an wirklich senkrechten Wänden (Türme, Tafelberge). In gewöhnlichem Hochgebirge macht es die groben Höhen schlechter, das ist an vier Bergen nachgemessen.
 - Bei `rechnen` werden Berge, an denen viele Routen eng nebeneinander liegen, besser von Hand gesetzt. Danach immer das Bild ansehen.
+- Vulkane der Tropen: `vulkan.eis_heute` schneidet das Gletscherarchiv auf das heutige Eis zu. Seit dem 24.12.2026 um 23 Uhr zählen auch graue, schmutzige Zungen (`{"hell": 0.42, "zunge": [0.145, 0.84]}`), vorher fehlten bis zu ein Viertel der Fläche. Das Ergebnis immer mit dem Satellitenbild vergleichen.
 - Fertige Nachbarn legen Grenze, Netz und Höhen am Rand fest. Das neue Stück passt sich an, der Nachbar bleibt unverändert.
 - Wald endet 100 m über der Baumgrenze, Wiese bei `gras_bis` (sonst 400 m darüber). Im Himalaya und Karakorum reicht die Wiese höher, dort `gras_bis` rund 800 m über der Baumgrenze setzen.
 - Flacher Gletscher (unter 18 Grad) mitten in einem Felsabschnitt ab Fels 3 bleibt Gehgelände, als eigener Abschnitt „Flacher Gletscher dazwischen“.

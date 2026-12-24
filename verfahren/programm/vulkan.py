@@ -42,10 +42,15 @@ def formen(z,res,K,lokal):
         else:P=[lokal(la,lo) for la,lo in f['linie']];zu=False
         z,H=schaerfen(z,res,P,f['halb'],f['grad'],f['weit'],zu);B.append((f['name'],round(H)));print('Nachgeformt',f['name'],'Wandhöhe in den Daten',round(H),'m, auf',f['grad'],'Grad'+(', Radius %d bis %d m'%(R.min(),R.max()) if zu else ''),flush=True)
     return z,B
-def eis_heute(eis,bild,z,res,hell=.42,klein=20000.):
-    """eis: Umriss aus dem Gletscherarchiv, bild: Mittel der Aufnahmen (rot, grün, blau). Eis bleibt, wo beides zusammenkommt. Flecken unter klein m² fallen weg, Löcher unter 3.000 m² werden geschlossen"""
+def eis_heute(eis,bild,z,res,hell=.42,klein=20000.,zunge=(.145,.84)):
+    """eis: Umriss aus dem Gletscherarchiv, bild: Mittel der Aufnahmen (rot, grün, blau). Eis bleibt, wo beides zusammenkommt. Flecken unter klein m² fallen weg, Löcher unter 3.000 m² werden geschlossen.
+    zunge: blankes, schmutziges Eis am unteren Rand ist grau statt weiß. Es zählt mit, wenn es heller als der erste Wert ist, blau geteilt durch rot über dem zweiten liegt (Schutt und Asche sind bräunlich) und am hellen Eis hängt. None lässt es weg
+    Konfig: vulkan.eis_heute true, false oder {"hell": .42, "zunge": [.145, .84], "klein": 20000}"""
     import cv2
     b=cv2.resize(bild.astype('f4').mean(2),(eis.shape[1],eis.shape[0]),interpolation=cv2.INTER_LINEAR);m=eis&(cv2.GaussianBlur(b,(0,0),10/res)>hell);m=ndi.binary_opening(m,np.ones((5,5)))
+    if zunge:
+        G=cv2.GaussianBlur(cv2.resize(bild.astype('f4'),(eis.shape[1],eis.shape[0]),interpolation=cv2.INTER_LINEAR),(0,0),15/res);n=max(3,int(round(45/res)));zu=ndi.binary_opening(eis&(G.mean(2)>zunge[0])&(G[...,2]>zunge[1]*np.maximum(G[...,0],.01)),np.ones((n,n)));del G
+        lab,_=ndi.label(m|zu,np.ones((3,3)));ok=np.unique(lab[m]);m=np.isin(lab,ok[ok>0])
     lab,_=ndi.label(m);m&=np.bincount(lab.ravel())[lab]*res*res>=klein;lab,_=ndi.label(~m);m|=(np.bincount(lab.ravel())[lab]*res*res<3000)&(lab>0)&~m
     gy,gx=np.gradient(z,res);m&=np.hypot(gx,gy)<math.tan(math.radians(58));return m      # an den nachgeformten Wänden steht Fels
 def asche(bo,z,steil,eis,K):
