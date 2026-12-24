@@ -128,7 +128,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 
 | | Karte | Ziele | km² | Höhen |
 |---|---|---|---|---|
-| [ ] | 79.1 Kanadische Rockies, Mount Robson | 1 | 113 | Kanada HRDEM, wo vorhanden |
+| [x] | 79.1 Kanadische Rockies, Mount Robson | 1 | 113 | Kanada HRDEM, wo vorhanden |
 | [x] | 80.1 Kanadische Rockies, Mount Assiniboine | 1 | 113 | Kanada HRDEM, wo vorhanden |
 | [ ] | 81.1 Banff und Bow Valley | 3 | 551 | Kanada HRDEM, wo vorhanden |
 | [ ] | 82.1 Kanadische Rockies, Mount Temple | 5 | 337 | Kanada HRDEM, wo vorhanden |

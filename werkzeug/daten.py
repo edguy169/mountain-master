@@ -136,7 +136,24 @@ def osm_alles(la0,lo0,la1,lo1,teile=4,name=None):
     import xml.etree.ElementTree as E,time
     p=os.path.join(O,name) if name else None
     if p and os.path.exists(p):return json.load(open(p))
-    P={};W={};FL={};WL={};REL=[]
+    P={};W={};FL={};WL={};REL={}
+    def ringe(T):
+        """Ufer aus mehreren Stücken zu geschlossenen Ringen verbinden, sonst wird aus einem halben See Wiese (Berg Lake, Kinney Lake)"""
+        T=[list(map(tuple,t)) for t in T];aus=[]
+        while T:
+            l=T.pop(0);weiter=True
+            while weiter and l[0]!=l[-1]:
+                weiter=False
+                for i,t in enumerate(T):
+                    if t[0]==t[-1]:continue
+                    if t[0]==l[-1]:l=l+t[1:]
+                    elif t[-1]==l[-1]:l=l+t[::-1][1:]
+                    elif t[-1]==l[0]:l=t[:-1]+l
+                    elif t[0]==l[0]:l=t[::-1][:-1]+l
+                    else:continue
+                    T.pop(i);weiter=True;break
+            aus.append(l)
+        return aus
     WEG=('path','footway','track','bridleway','steps','cycleway','pedestrian','unclassified','residential','service','tertiary','secondary','primary','trunk','road','living_street','via_ferrata')
     def kachel(b,tiefe=0):
         for versuch in range(3):
@@ -163,11 +180,11 @@ def osm_alles(la0,lo0,la1,lo1,teile=4,name=None):
             else:FL['_'+i]=l           # vielleicht Aussenrand eines Sees, der als Relation gespeichert ist
         for q in X.findall('relation'):
             t={x.get('k'):x.get('v') for x in q.findall('tag')}
-            if t.get('natural')=='water' or t.get('water'):REL.extend('_'+m.get('ref') for m in q.findall('member') if m.get('type')=='way' and m.get('role') in('outer',''))
+            if t.get('natural')=='water' or t.get('water'):REL[q.get('id')]=['_'+m.get('ref') for m in q.findall('member') if m.get('type')=='way' and m.get('role') in('outer','')]
         time.sleep(1)
     for i in range(teile):
         for j in range(teile):kachel((lo0+(lo1-lo0)*i/teile,la0+(la1-la0)*j/teile,lo0+(lo1-lo0)*(i+1)/teile,la0+(la1-la0)*(j+1)/teile))
-    fl=[v for k,v in FL.items() if not k.startswith('_')]+[FL[k] for k in dict.fromkeys(REL) if k in FL]
+    fl=[v for k,v in FL.items() if not k.startswith('_')]+[l for M in REL.values() for l in ringe([FL[k] for k in dict.fromkeys(M) if k in FL])]
     o=dict(punkte=list(P.values()),wege=list(W.values()),wasser_flaechen=fl,wasser_linien=list(WL.values()))
     if p:json.dump(o,open(p,'w'))
     return o

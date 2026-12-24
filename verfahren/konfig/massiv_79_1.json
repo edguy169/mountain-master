@@ -1,0 +1,2646 @@
+{
+ "nr": 78,
+ "name": "Kanadische Rockies, Mount Robson",
+ "ordner": "massiv_78_kanadische_rockies_mount_robson",
+ "stueck": "79.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  78
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32611,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 2,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1950,
+ "schneegrenze": 2600,
+ "hauptwind_grad": 275,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount Robson",
+   "lat": 53.110551,
+   "lon": -119.156999,
+   "z": 3954,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_ROBSON",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 20 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "gipfel_heben": true,
+ "orte_korrektur": {
+  "Ralph Forster Hütte": {
+   "lat": 53.0918,
+   "lon": -119.1534,
+   "z": 2518
+  },
+  "Lager am Dome": {
+   "lat": 53.101,
+   "lon": -119.1345,
+   "z": 3124
+  },
+  "Sattel zwischen Robson und Helmet": {
+   "lat": 53.1127,
+   "lon": -119.1447,
+   "z": 3275
+  },
+  "Schwartz Bänder": {
+   "lat": 53.1031,
+   "lon": -119.1566,
+   "z": 3203
+  },
+  "Schwarze Türme": {
+   "lat": 53.116,
+   "lon": -119.1708,
+   "z": 3275
+  },
+  "The Helmet": {
+   "lat": 53.1156,
+   "lon": -119.143,
+   "z": 3371
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_MOUNT_ROBSON_KAIN_FACE": {
+   "punkte": [
+    [
+     "Ufer des Berg Lake",
+     53.1551,
+     -119.154,
+     1656
+    ],
+    [
+     "Punkt auf 1644 m",
+     53.1562,
+     -119.15,
+     1644
+    ],
+    [
+     "Punkt auf 1647 m",
+     53.1578,
+     -119.1425,
+     1647
+    ],
+    [
+     "Punkt auf 1661 m",
+     53.1583,
+     -119.133,
+     1661
+    ],
+    [
+     "Punkt auf 1670 m",
+     53.1575,
+     -119.127,
+     1670
+    ],
+    [
+     "Punkt auf 1676 m",
+     53.1561,
+     -119.1212,
+     1676
+    ],
+    [
+     "Punkt auf 1677 m",
+     53.1546,
+     -119.1178,
+     1677
+    ],
+    [
+     "Punkt auf 1676 m",
+     53.154,
+     -119.115,
+     1676
+    ],
+    [
+     "Punkt auf 1715 m",
+     53.15,
+     -119.1098,
+     1715
+    ],
+    [
+     "Punkt auf 1696 m",
+     53.1462,
+     -119.1072,
+     1696
+    ],
+    [
+     "Punkt auf 1736 m",
+     53.144,
+     -119.104,
+     1736
+    ],
+    [
+     "Zunge des Robson Gletschers",
+     53.1412,
+     -119.1019,
+     1766
+    ],
+    [
+     "Punkt auf 1849 m",
+     53.136,
+     -119.1012,
+     1849
+    ],
+    [
+     "Punkt auf 1995 m",
+     53.13,
+     -119.103,
+     1995
+    ],
+    [
+     "Punkt auf 2159 m",
+     53.124,
+     -119.1055,
+     2159
+    ],
+    [
+     "Mitte des Robson Gletschers",
+     53.116,
+     -119.1068,
+     2291
+    ],
+    [
+     "Punkt auf 2409 m",
+     53.1077,
+     -119.11,
+     2409
+    ],
+    [
+     "Punkt auf 2476 m",
+     53.1035,
+     -119.1158,
+     2476
+    ],
+    [
+     "Oberer Robson Gletscher",
+     53.1014,
+     -119.1195,
+     2587
+    ],
+    [
+     "Punkt auf 2823 m",
+     53.101,
+     -119.124,
+     2823
+    ],
+    [
+     "Punkt auf 3003 m",
+     53.1008,
+     -119.129,
+     3003
+    ],
+    [
+     "Lager am Dome",
+     53.101,
+     -119.1345,
+     3124
+    ],
+    [
+     "Punkt auf 3186 m",
+     53.1045,
+     -119.138,
+     3186
+    ],
+    [
+     "Punkt auf 3114 m",
+     53.1072,
+     -119.1418,
+     3114
+    ],
+    [
+     "Randkluft unter der Kain Face",
+     53.108,
+     -119.144,
+     3192
+    ],
+    [
+     "Oberkante der Kain Face",
+     53.1083,
+     -119.1488,
+     3611
+    ],
+    [
+     "Punkt auf 3715 m",
+     53.1088,
+     -119.1503,
+     3715
+    ],
+    [
+     "Dach am Südostgrat",
+     53.1092,
+     -119.1522,
+     3816
+    ],
+    [
+     "Punkt auf 3888 m",
+     53.1099,
+     -119.1545,
+     3888
+    ],
+    [
+     "Gipfel Mount Robson",
+     53.110551,
+     -119.156999,
+     3954
+    ]
+   ],
+   "enden": [
+    1766,
+    2291,
+    2587,
+    3124,
+    3192,
+    3611,
+    3816
+   ]
+  },
+  "ROUTE_MOUNT_ROBSON_FUHRER_RIDGE": {
+   "punkte": [
+    [
+     "Ufer des Berg Lake",
+     53.1551,
+     -119.154,
+     1656
+    ],
+    [
+     "Punkt auf 1644 m",
+     53.1562,
+     -119.15,
+     1644
+    ],
+    [
+     "Punkt auf 1647 m",
+     53.1578,
+     -119.1425,
+     1647
+    ],
+    [
+     "Punkt auf 1661 m",
+     53.1583,
+     -119.133,
+     1661
+    ],
+    [
+     "Punkt auf 1670 m",
+     53.1575,
+     -119.127,
+     1670
+    ],
+    [
+     "Punkt auf 1676 m",
+     53.1561,
+     -119.1212,
+     1676
+    ],
+    [
+     "Punkt auf 1677 m",
+     53.1546,
+     -119.1178,
+     1677
+    ],
+    [
+     "Punkt auf 1676 m",
+     53.154,
+     -119.115,
+     1676
+    ],
+    [
+     "Punkt auf 1715 m",
+     53.15,
+     -119.1098,
+     1715
+    ],
+    [
+     "Punkt auf 1696 m",
+     53.1462,
+     -119.1072,
+     1696
+    ],
+    [
+     "Punkt auf 1736 m",
+     53.144,
+     -119.104,
+     1736
+    ],
+    [
+     "Zunge des Robson Gletschers",
+     53.1412,
+     -119.1019,
+     1766
+    ],
+    [
+     "Punkt auf 1849 m",
+     53.136,
+     -119.1012,
+     1849
+    ],
+    [
+     "Punkt auf 1995 m",
+     53.13,
+     -119.103,
+     1995
+    ],
+    [
+     "Punkt auf 2159 m",
+     53.124,
+     -119.1055,
+     2159
+    ],
+    [
+     "Mitte des Robson Gletschers",
+     53.116,
+     -119.1068,
+     2291
+    ],
+    [
+     "Punkt auf 2409 m",
+     53.1077,
+     -119.11,
+     2409
+    ],
+    [
+     "Punkt auf 2476 m",
+     53.1035,
+     -119.1158,
+     2476
+    ],
+    [
+     "Oberer Robson Gletscher",
+     53.1014,
+     -119.1195,
+     2587
+    ],
+    [
+     "Punkt auf 2823 m",
+     53.101,
+     -119.124,
+     2823
+    ],
+    [
+     "Punkt auf 3003 m",
+     53.1008,
+     -119.129,
+     3003
+    ],
+    [
+     "Lager am Dome",
+     53.101,
+     -119.1345,
+     3124
+    ],
+    [
+     "Punkt auf 3186 m",
+     53.1045,
+     -119.138,
+     3186
+    ],
+    [
+     "Punkt auf 3105 m",
+     53.109,
+     -119.142,
+     3105
+    ],
+    [
+     "Punkt auf 3182 m",
+     53.111,
+     -119.1428,
+     3182
+    ],
+    [
+     "Sattel zwischen Robson und Helmet",
+     53.1127,
+     -119.1447,
+     3275
+    ],
+    [
+     "Punkt auf 3335 m",
+     53.1122,
+     -119.1465,
+     3335
+    ],
+    [
+     "Unterer Fuhrer Grat",
+     53.1118,
+     -119.1478,
+     3429
+    ],
+    [
+     "Senkrechtes Felsband",
+     53.1109,
+     -119.1497,
+     3650
+    ],
+    [
+     "Oberer Fuhrer Grat",
+     53.1104,
+     -119.1512,
+     3818
+    ],
+    [
+     "Punkt auf 3882 m",
+     53.1101,
+     -119.1535,
+     3882
+    ],
+    [
+     "Gipfel Mount Robson",
+     53.110551,
+     -119.156999,
+     3954
+    ]
+   ],
+   "enden": [
+    1766,
+    2291,
+    2587,
+    3124,
+    3275,
+    3429,
+    3650,
+    3818
+   ]
+  },
+  "ROUTE_MOUNT_ROBSON_EMPEROR_RIDGE": {
+   "punkte": [
+    [
+     "Ufer des Berg Lake",
+     53.1551,
+     -119.154,
+     1656
+    ],
+    [
+     "Punkt auf 1673 m",
+     53.15226,
+     -119.15985,
+     1673
+    ],
+    [
+     "Punkt auf 1652 m",
+     53.14656,
+     -119.16672,
+     1652
+    ],
+    [
+     "Punkt auf 1655 m",
+     53.14438,
+     -119.1687,
+     1655
+    ],
+    [
+     "Punkt auf 1651 m",
+     53.14318,
+     -119.17084,
+     1651
+    ],
+    [
+     "Punkt auf 1649 m",
+     53.14216,
+     -119.17194,
+     1649
+    ],
+    [
+     "Punkt auf 1646 m",
+     53.14127,
+     -119.17178,
+     1646
+    ],
+    [
+     "Punkt auf 1647 m",
+     53.14028,
+     -119.17159,
+     1647
+    ],
+    [
+     "Punkt auf 1647 m",
+     53.139,
+     -119.1722,
+     1647
+    ],
+    [
+     "Punkt auf 1645 m",
+     53.1368,
+     -119.1758,
+     1645
+    ],
+    [
+     "Punkt auf 1637 m",
+     53.1335,
+     -119.1808,
+     1637
+    ],
+    [
+     "Punkt auf 1696 m",
+     53.1312,
+     -119.183,
+     1696
+    ],
+    [
+     "Punkt auf 1954 m",
+     53.1285,
+     -119.1848,
+     1954
+    ],
+    [
+     "Punkt auf 2043 m",
+     53.1262,
+     -119.1845,
+     2043
+    ],
+    [
+     "Fuß des Nordwestgrats",
+     53.1248,
+     -119.1832,
+     2190
+    ],
+    [
+     "Punkt auf 2389 m",
+     53.124,
+     -119.1812,
+     2389
+    ],
+    [
+     "Unterer Nordwestgrat",
+     53.123,
+     -119.1795,
+     2506
+    ],
+    [
+     "Punkt auf 2646 m",
+     53.1212,
+     -119.1772,
+     2646
+    ],
+    [
+     "Punkt auf 2757 m",
+     53.1198,
+     -119.1753,
+     2757
+    ],
+    [
+     "Felsiger Gratabschnitt",
+     53.1188,
+     -119.1737,
+     2924
+    ],
+    [
+     "Punkt auf 3070 m",
+     53.1175,
+     -119.1723,
+     3070
+    ],
+    [
+     "Schwarze Türme",
+     53.116,
+     -119.1708,
+     3275
+    ],
+    [
+     "Punkt auf 3476 m",
+     53.1156,
+     -119.1694,
+     3476
+    ],
+    [
+     "Punkt auf 3582 m",
+     53.1155,
+     -119.1675,
+     3582
+    ],
+    [
+     "Oberer Emperor Grat",
+     53.1152,
+     -119.1658,
+     3662
+    ],
+    [
+     "Punkt auf 3680 m",
+     53.1147,
+     -119.1635,
+     3680
+    ],
+    [
+     "Eisgebilde auf dem Grat",
+     53.1138,
+     -119.1612,
+     3789
+    ],
+    [
+     "Punkt auf 3823 m",
+     53.113,
+     -119.1597,
+     3823
+    ],
+    [
+     "Punkt auf 3877 m",
+     53.112,
+     -119.1581,
+     3877
+    ],
+    [
+     "Gipfel Mount Robson",
+     53.110551,
+     -119.156999,
+     3954
+    ]
+   ],
+   "enden": [
+    2190,
+    2506,
+    2924,
+    3275,
+    3662,
+    3789
+   ]
+  },
+  "ROUTE_MOUNT_ROBSON_EMPEROR_FACE_CHEESMOND_DICK": {
+   "punkte": [
+    [
+     "Ufer des Berg Lake",
+     53.1551,
+     -119.154,
+     1656
+    ],
+    [
+     "Punkt auf 1673 m",
+     53.15226,
+     -119.15985,
+     1673
+    ],
+    [
+     "Punkt auf 1652 m",
+     53.14656,
+     -119.16672,
+     1652
+    ],
+    [
+     "Punkt auf 1655 m",
+     53.14438,
+     -119.1687,
+     1655
+    ],
+    [
+     "Punkt auf 1651 m",
+     53.14318,
+     -119.17084,
+     1651
+    ],
+    [
+     "Punkt auf 1649 m",
+     53.14216,
+     -119.17194,
+     1649
+    ],
+    [
+     "Punkt auf 1646 m",
+     53.14127,
+     -119.17178,
+     1646
+    ],
+    [
+     "Punkt auf 1647 m",
+     53.14028,
+     -119.17159,
+     1647
+    ],
+    [
+     "Punkt auf 1647 m",
+     53.139,
+     -119.172,
+     1647
+    ],
+    [
+     "Punkt auf 1646 m",
+     53.1376,
+     -119.1723,
+     1646
+    ],
+    [
+     "Punkt auf 1653 m",
+     53.1366,
+     -119.1711,
+     1653
+    ],
+    [
+     "Punkt auf 1697 m",
+     53.1352,
+     -119.1691,
+     1697
+    ],
+    [
+     "Punkt auf 1718 m",
+     53.1325,
+     -119.1688,
+     1718
+    ],
+    [
+     "Punkt auf 1830 m",
+     53.1305,
+     -119.1692,
+     1830
+    ],
+    [
+     "Punkt auf 1927 m",
+     53.1285,
+     -119.17,
+     1927
+    ],
+    [
+     "Punkt auf 2071 m",
+     53.1262,
+     -119.1695,
+     2071
+    ],
+    [
+     "Cheesmond-Dick, Wandfuß",
+     53.1222,
+     -119.1652,
+     2383
+    ],
+    [
+     "Cheesmond-Dick, unteres Eisfeld",
+     53.1208,
+     -119.1646,
+     2518
+    ],
+    [
+     "Cheesmond-Dick, Wandmitte",
+     53.1195,
+     -119.1643,
+     2645
+    ],
+    [
+     "Cheesmond-Dick, obere Wand",
+     53.1178,
+     -119.1642,
+     3049
+    ],
+    [
+     "Cheesmond-Dick, Ausstiegswand",
+     53.1161,
+     -119.1641,
+     3467
+    ],
+    [
+     "Kamm über Cheesmond-Dick",
+     53.1147,
+     -119.1638,
+     3680
+    ],
+    [
+     "Punkt auf 3789 m",
+     53.1138,
+     -119.1612,
+     3789
+    ],
+    [
+     "Punkt auf 3823 m",
+     53.113,
+     -119.1597,
+     3823
+    ],
+    [
+     "Punkt auf 3877 m",
+     53.112,
+     -119.1581,
+     3877
+    ],
+    [
+     "Gipfel Mount Robson",
+     53.110551,
+     -119.156999,
+     3954
+    ]
+   ],
+   "enden": [
+    2383,
+    2518,
+    2645,
+    3049,
+    3467,
+    3680
+   ]
+  },
+  "ROUTE_MOUNT_ROBSON_EMPEROR_FACE_HOUSE_HALEY": {
+   "punkte": [
+    [
+     "Ufer des Berg Lake",
+     53.1551,
+     -119.154,
+     1656
+    ],
+    [
+     "Punkt auf 1673 m",
+     53.15226,
+     -119.15985,
+     1673
+    ],
+    [
+     "Punkt auf 1652 m",
+     53.14656,
+     -119.16672,
+     1652
+    ],
+    [
+     "Punkt auf 1655 m",
+     53.14438,
+     -119.1687,
+     1655
+    ],
+    [
+     "Punkt auf 1651 m",
+     53.14318,
+     -119.17084,
+     1651
+    ],
+    [
+     "Punkt auf 1649 m",
+     53.14216,
+     -119.17194,
+     1649
+    ],
+    [
+     "Punkt auf 1646 m",
+     53.14127,
+     -119.17178,
+     1646
+    ],
+    [
+     "Punkt auf 1647 m",
+     53.14028,
+     -119.17159,
+     1647
+    ],
+    [
+     "Punkt auf 1647 m",
+     53.139,
+     -119.172,
+     1647
+    ],
+    [
+     "Punkt auf 1646 m",
+     53.1376,
+     -119.1723,
+     1646
+    ],
+    [
+     "Punkt auf 1653 m",
+     53.1366,
+     -119.1711,
+     1653
+    ],
+    [
+     "Punkt auf 1697 m",
+     53.1352,
+     -119.1691,
+     1697
+    ],
+    [
+     "Punkt auf 1718 m",
+     53.1325,
+     -119.1688,
+     1718
+    ],
+    [
+     "Punkt auf 1830 m",
+     53.1305,
+     -119.1692,
+     1830
+    ],
+    [
+     "Punkt auf 1927 m",
+     53.1285,
+     -119.17,
+     1927
+    ],
+    [
+     "Punkt auf 2071 m",
+     53.1262,
+     -119.1695,
+     2071
+    ],
+    [
+     "House-Haley, Wandfuß",
+     53.1222,
+     -119.1668,
+     2358
+    ],
+    [
+     "House-Haley, unteres Eisfeld",
+     53.1208,
+     -119.1666,
+     2491
+    ],
+    [
+     "House-Haley, Wandmitte",
+     53.1195,
+     -119.1663,
+     2662
+    ],
+    [
+     "House-Haley, obere Wand",
+     53.1178,
+     -119.1661,
+     3074
+    ],
+    [
+     "House-Haley, Ausstiegswand",
+     53.1163,
+     -119.166,
+     3418
+    ],
+    [
+     "Oberer Emperor Grat",
+     53.1152,
+     -119.1658,
+     3662
+    ],
+    [
+     "Punkt auf 3653 m",
+     53.114,
+     -119.1638,
+     3653
+    ],
+    [
+     "Querung in die Südseite",
+     53.1122,
+     -119.161,
+     3688
+    ],
+    [
+     "Oberes Ende des Wishbone",
+     53.1094,
+     -119.159,
+     3771
+    ],
+    [
+     "Gipfel Mount Robson",
+     53.110551,
+     -119.156999,
+     3954
+    ]
+   ],
+   "enden": [
+    2358,
+    2491,
+    2662,
+    3074,
+    3418,
+    3662,
+    3688,
+    3771
+   ]
+  },
+  "ROUTE_MOUNT_ROBSON_EMPEROR_FACE_LOGAN_STUMP": {
+   "punkte": [
+    [
+     "Ufer des Berg Lake",
+     53.1551,
+     -119.154,
+     1656
+    ],
+    [
+     "Punkt auf 1673 m",
+     53.15226,
+     -119.15985,
+     1673
+    ],
+    [
+     "Punkt auf 1652 m",
+     53.14656,
+     -119.16672,
+     1652
+    ],
+    [
+     "Punkt auf 1655 m",
+     53.14438,
+     -119.1687,
+     1655
+    ],
+    [
+     "Punkt auf 1651 m",
+     53.14318,
+     -119.17084,
+     1651
+    ],
+    [
+     "Punkt auf 1649 m",
+     53.14216,
+     -119.17194,
+     1649
+    ],
+    [
+     "Punkt auf 1646 m",
+     53.14127,
+     -119.17178,
+     1646
+    ],
+    [
+     "Punkt auf 1647 m",
+     53.14028,
+     -119.17159,
+     1647
+    ],
+    [
+     "Punkt auf 1647 m",
+     53.139,
+     -119.172,
+     1647
+    ],
+    [
+     "Punkt auf 1646 m",
+     53.1376,
+     -119.1723,
+     1646
+    ],
+    [
+     "Punkt auf 1653 m",
+     53.1366,
+     -119.1711,
+     1653
+    ],
+    [
+     "Punkt auf 1697 m",
+     53.1352,
+     -119.1691,
+     1697
+    ],
+    [
+     "Punkt auf 1718 m",
+     53.1325,
+     -119.1688,
+     1718
+    ],
+    [
+     "Punkt auf 1830 m",
+     53.1305,
+     -119.1692,
+     1830
+    ],
+    [
+     "Punkt auf 1927 m",
+     53.1285,
+     -119.17,
+     1927
+    ],
+    [
+     "Punkt auf 2071 m",
+     53.1262,
+     -119.1695,
+     2071
+    ],
+    [
+     "Logan-Stump, Wandfuß",
+     53.1222,
+     -119.1684,
+     2293
+    ],
+    [
+     "Logan-Stump, unteres Eisfeld",
+     53.121,
+     -119.1684,
+     2460
+    ],
+    [
+     "Logan-Stump, Wandmitte",
+     53.1197,
+     -119.1684,
+     2678
+    ],
+    [
+     "Logan-Stump, obere Wand",
+     53.1179,
+     -119.1682,
+     3053
+    ],
+    [
+     "Logan-Stump, Ausstiegswand",
+     53.1166,
+     -119.1677,
+     3376
+    ],
+    [
+     "Oberer Emperor Grat",
+     53.1152,
+     -119.1658,
+     3662
+    ]
+   ],
+   "enden": [
+    2293,
+    2460,
+    2678,
+    3053,
+    3376
+   ]
+  },
+  "MM_NEU_MOUNT_ROBSON_KRUK_WALSH": {
+   "punkte": [
+    [
+     "Ufer des Berg Lake",
+     53.1551,
+     -119.154,
+     1656
+    ],
+    [
+     "Punkt auf 1673 m",
+     53.15226,
+     -119.15985,
+     1673
+    ],
+    [
+     "Punkt auf 1652 m",
+     53.14656,
+     -119.16672,
+     1652
+    ],
+    [
+     "Punkt auf 1655 m",
+     53.14438,
+     -119.1687,
+     1655
+    ],
+    [
+     "Punkt auf 1651 m",
+     53.14318,
+     -119.17084,
+     1651
+    ],
+    [
+     "Punkt auf 1649 m",
+     53.14216,
+     -119.17194,
+     1649
+    ],
+    [
+     "Punkt auf 1646 m",
+     53.14127,
+     -119.17178,
+     1646
+    ],
+    [
+     "Punkt auf 1647 m",
+     53.14028,
+     -119.17159,
+     1647
+    ],
+    [
+     "Punkt auf 1647 m",
+     53.139,
+     -119.172,
+     1647
+    ],
+    [
+     "Punkt auf 1646 m",
+     53.1376,
+     -119.1723,
+     1646
+    ],
+    [
+     "Punkt auf 1653 m",
+     53.1366,
+     -119.1711,
+     1653
+    ],
+    [
+     "Punkt auf 1697 m",
+     53.1352,
+     -119.1691,
+     1697
+    ],
+    [
+     "Punkt auf 1718 m",
+     53.1325,
+     -119.1688,
+     1718
+    ],
+    [
+     "Punkt auf 1830 m",
+     53.1305,
+     -119.1692,
+     1830
+    ],
+    [
+     "Punkt auf 1927 m",
+     53.1285,
+     -119.17,
+     1927
+    ],
+    [
+     "Punkt auf 2071 m",
+     53.1262,
+     -119.1695,
+     2071
+    ],
+    [
+     "Kruk-Walsh, Wandfuß",
+     53.1222,
+     -119.1699,
+     2342
+    ],
+    [
+     "Kruk-Walsh, unteres Eisfeld",
+     53.121,
+     -119.17,
+     2492
+    ],
+    [
+     "Kruk-Walsh, Wandmitte",
+     53.1197,
+     -119.1696,
+     2699
+    ],
+    [
+     "Kruk-Walsh, obere Wand",
+     53.118,
+     -119.1693,
+     3052
+    ],
+    [
+     "Kruk-Walsh, Ausstieg",
+     53.1157,
+     -119.1686,
+     3510
+    ]
+   ],
+   "enden": [
+    2342,
+    2492,
+    2699,
+    3052
+   ]
+  },
+  "MM_NEU_MOUNT_ROBSON_RUNNING_IN_THE_SHADOWS": {
+   "punkte": [
+    [
+     "Ufer des Berg Lake",
+     53.1551,
+     -119.154,
+     1656
+    ],
+    [
+     "Punkt auf 1673 m",
+     53.15226,
+     -119.15985,
+     1673
+    ],
+    [
+     "Punkt auf 1652 m",
+     53.14656,
+     -119.16672,
+     1652
+    ],
+    [
+     "Punkt auf 1655 m",
+     53.14438,
+     -119.1687,
+     1655
+    ],
+    [
+     "Punkt auf 1651 m",
+     53.14318,
+     -119.17084,
+     1651
+    ],
+    [
+     "Punkt auf 1649 m",
+     53.14216,
+     -119.17194,
+     1649
+    ],
+    [
+     "Punkt auf 1646 m",
+     53.14127,
+     -119.17178,
+     1646
+    ],
+    [
+     "Punkt auf 1647 m",
+     53.14028,
+     -119.17159,
+     1647
+    ],
+    [
+     "Punkt auf 1647 m",
+     53.139,
+     -119.172,
+     1647
+    ],
+    [
+     "Punkt auf 1646 m",
+     53.1376,
+     -119.1723,
+     1646
+    ],
+    [
+     "Punkt auf 1653 m",
+     53.1366,
+     -119.1711,
+     1653
+    ],
+    [
+     "Punkt auf 1697 m",
+     53.1352,
+     -119.1691,
+     1697
+    ],
+    [
+     "Punkt auf 1718 m",
+     53.1325,
+     -119.1688,
+     1718
+    ],
+    [
+     "Punkt auf 1830 m",
+     53.1305,
+     -119.1692,
+     1830
+    ],
+    [
+     "Punkt auf 1927 m",
+     53.1285,
+     -119.17,
+     1927
+    ],
+    [
+     "Punkt auf 2071 m",
+     53.1262,
+     -119.1695,
+     2071
+    ],
+    [
+     "Running in the Shadows, Wandfuß",
+     53.1222,
+     -119.1701,
+     2351
+    ],
+    [
+     "Running in the Shadows, unteres Eisfeld",
+     53.121,
+     -119.1705,
+     2507
+    ],
+    [
+     "Running in the Shadows, Wandmitte",
+     53.1196,
+     -119.171,
+     2743
+    ],
+    [
+     "Running in the Shadows, obere Wand",
+     53.1179,
+     -119.1709,
+     3072
+    ],
+    [
+     "Running in the Shadows, Ausstieg",
+     53.116,
+     -119.1702,
+     3360
+    ]
+   ],
+   "enden": [
+    2351,
+    2507,
+    2743,
+    3072
+   ]
+  },
+  "ROUTE_MOUNT_ROBSON_EMPEROR_FACE_INFINITE_PATIENCE": {
+   "punkte": [
+    [
+     "Ufer des Berg Lake",
+     53.1551,
+     -119.154,
+     1656
+    ],
+    [
+     "Punkt auf 1673 m",
+     53.15226,
+     -119.15985,
+     1673
+    ],
+    [
+     "Punkt auf 1652 m",
+     53.14656,
+     -119.16672,
+     1652
+    ],
+    [
+     "Punkt auf 1655 m",
+     53.14438,
+     -119.1687,
+     1655
+    ],
+    [
+     "Punkt auf 1651 m",
+     53.14318,
+     -119.17084,
+     1651
+    ],
+    [
+     "Punkt auf 1649 m",
+     53.14216,
+     -119.17194,
+     1649
+    ],
+    [
+     "Punkt auf 1646 m",
+     53.14127,
+     -119.17178,
+     1646
+    ],
+    [
+     "Punkt auf 1647 m",
+     53.14028,
+     -119.17159,
+     1647
+    ],
+    [
+     "Punkt auf 1647 m",
+     53.139,
+     -119.172,
+     1647
+    ],
+    [
+     "Punkt auf 1646 m",
+     53.1376,
+     -119.1723,
+     1646
+    ],
+    [
+     "Punkt auf 1653 m",
+     53.1366,
+     -119.1711,
+     1653
+    ],
+    [
+     "Punkt auf 1697 m",
+     53.1352,
+     -119.1691,
+     1697
+    ],
+    [
+     "Punkt auf 1718 m",
+     53.1325,
+     -119.1688,
+     1718
+    ],
+    [
+     "Punkt auf 1830 m",
+     53.1305,
+     -119.1692,
+     1830
+    ],
+    [
+     "Punkt auf 1927 m",
+     53.1285,
+     -119.17,
+     1927
+    ],
+    [
+     "Punkt auf 2071 m",
+     53.1262,
+     -119.1695,
+     2071
+    ],
+    [
+     "Infinite Patience, Wandfuß",
+     53.1222,
+     -119.1719,
+     2411
+    ],
+    [
+     "Infinite Patience, unteres Eisfeld",
+     53.121,
+     -119.1721,
+     2553
+    ],
+    [
+     "Infinite Patience, Wandmitte",
+     53.1198,
+     -119.1722,
+     2754
+    ],
+    [
+     "Infinite Patience, obere Wand",
+     53.1181,
+     -119.1718,
+     3048
+    ],
+    [
+     "Grat bei den Schwarzen Türmen",
+     53.1162,
+     -119.171,
+     3245
+    ],
+    [
+     "Punkt auf 3498 m",
+     53.1154,
+     -119.1692,
+     3498
+    ],
+    [
+     "Punkt auf 3589 m",
+     53.1152,
+     -119.1675,
+     3589
+    ],
+    [
+     "Oberer Emperor Grat",
+     53.1152,
+     -119.1658,
+     3662
+    ],
+    [
+     "Punkt auf 3653 m",
+     53.114,
+     -119.1638,
+     3653
+    ],
+    [
+     "Querung in die Südseite",
+     53.1122,
+     -119.161,
+     3688
+    ],
+    [
+     "Oberes Ende des Wishbone",
+     53.1094,
+     -119.159,
+     3771
+    ],
+    [
+     "Gipfel Mount Robson",
+     53.110551,
+     -119.156999,
+     3954
+    ]
+   ],
+   "enden": [
+    2411,
+    2553,
+    2754,
+    3048,
+    3245,
+    3688,
+    3771
+   ]
+  },
+  "ROUTE_MOUNT_ROBSON_NORTH_FACE": {
+   "punkte": [
+    [
+     "Ufer des Berg Lake",
+     53.1551,
+     -119.154,
+     1656
+    ],
+    [
+     "Punkt auf 1644 m",
+     53.1553,
+     -119.15,
+     1644
+    ],
+    [
+     "Punkt auf 1644 m",
+     53.1547,
+     -119.146,
+     1644
+    ],
+    [
+     "Punkt auf 1645 m",
+     53.1542,
+     -119.1428,
+     1645
+    ],
+    [
+     "Punkt auf 1644 m",
+     53.1515,
+     -119.1438,
+     1644
+    ],
+    [
+     "Punkt auf 1657 m",
+     53.1488,
+     -119.1447,
+     1657
+    ],
+    [
+     "Punkt auf 1684 m",
+     53.1465,
+     -119.147,
+     1684
+    ],
+    [
+     "Punkt auf 1650 m",
+     53.1435,
+     -119.151,
+     1650
+    ],
+    [
+     "Punkt auf 1695 m",
+     53.1415,
+     -119.15,
+     1695
+    ],
+    [
+     "Punkt auf 1851 m",
+     53.139,
+     -119.149,
+     1851
+    ],
+    [
+     "Zunge des Berg Gletschers",
+     53.1365,
+     -119.1492,
+     1963
+    ],
+    [
+     "Punkt auf 2071 m",
+     53.1335,
+     -119.1485,
+     2071
+    ],
+    [
+     "Punkt auf 2236 m",
+     53.1305,
+     -119.1485,
+     2236
+    ],
+    [
+     "Berg Gletscher",
+     53.128,
+     -119.148,
+     2384
+    ],
+    [
+     "Punkt auf 2689 m",
+     53.124,
+     -119.149,
+     2689
+    ],
+    [
+     "Punkt auf 2942 m",
+     53.119,
+     -119.15,
+     2942
+    ],
+    [
+     "Obere Randkluft der Nordwand",
+     53.1162,
+     -119.1518,
+     3121
+    ],
+    [
+     "Mitte der Nordwand, rechts vom Felsriegel",
+     53.1151,
+     -119.1548,
+     3334
+    ],
+    [
+     "Oberes Drittel der Nordwand",
+     53.1141,
+     -119.1568,
+     3579
+    ],
+    [
+     "Ausstieg auf den Grat der Nordwand",
+     53.1131,
+     -119.1596,
+     3823
+    ],
+    [
+     "Punkt auf 3877 m",
+     53.112,
+     -119.1581,
+     3877
+    ],
+    [
+     "Gipfel Mount Robson",
+     53.110551,
+     -119.156999,
+     3954
+    ]
+   ],
+   "enden": [
+    1963,
+    3121,
+    3334,
+    3579,
+    3823
+   ]
+  },
+  "MM_NEU_MOUNT_ROBSON_BECKER_WEBSTER": {
+   "punkte": [
+    [
+     "Ufer des Berg Lake",
+     53.1551,
+     -119.154,
+     1656
+    ],
+    [
+     "Punkt auf 1644 m",
+     53.1553,
+     -119.15,
+     1644
+    ],
+    [
+     "Punkt auf 1644 m",
+     53.1547,
+     -119.146,
+     1644
+    ],
+    [
+     "Punkt auf 1645 m",
+     53.1542,
+     -119.1428,
+     1645
+    ],
+    [
+     "Punkt auf 1644 m",
+     53.1515,
+     -119.1438,
+     1644
+    ],
+    [
+     "Punkt auf 1657 m",
+     53.1488,
+     -119.1447,
+     1657
+    ],
+    [
+     "Punkt auf 1684 m",
+     53.1465,
+     -119.147,
+     1684
+    ],
+    [
+     "Punkt auf 1650 m",
+     53.1435,
+     -119.151,
+     1650
+    ],
+    [
+     "Punkt auf 1695 m",
+     53.1415,
+     -119.15,
+     1695
+    ],
+    [
+     "Punkt auf 1851 m",
+     53.139,
+     -119.149,
+     1851
+    ],
+    [
+     "Zunge des Berg Gletschers",
+     53.1365,
+     -119.1492,
+     1963
+    ],
+    [
+     "Punkt auf 2071 m",
+     53.1335,
+     -119.1485,
+     2071
+    ],
+    [
+     "Punkt auf 2236 m",
+     53.1305,
+     -119.1485,
+     2236
+    ],
+    [
+     "Berg Gletscher",
+     53.128,
+     -119.148,
+     2384
+    ],
+    [
+     "Punkt auf 2689 m",
+     53.124,
+     -119.149,
+     2689
+    ],
+    [
+     "Punkt auf 2942 m",
+     53.119,
+     -119.15,
+     2942
+    ],
+    [
+     "Obere Randkluft der Nordwand",
+     53.1162,
+     -119.1518,
+     3121
+    ],
+    [
+     "Linker Teil der Nordwand",
+     53.1141,
+     -119.1532,
+     3363
+    ],
+    [
+     "Fünf Seillängen unter dem Gipfel",
+     53.1121,
+     -119.1562,
+     3749
+    ],
+    [
+     "Gipfel Mount Robson",
+     53.110551,
+     -119.156999,
+     3954
+    ]
+   ],
+   "enden": [
+    1963,
+    3121,
+    3363,
+    3749
+   ]
+  },
+  "ROUTE_MOUNT_ROBSON_GLIDDEN_LEV_MOHLING": {
+   "punkte": [
+    [
+     "Ufer des Berg Lake",
+     53.1551,
+     -119.154,
+     1656
+    ],
+    [
+     "Punkt auf 1644 m",
+     53.1553,
+     -119.15,
+     1644
+    ],
+    [
+     "Punkt auf 1644 m",
+     53.1547,
+     -119.146,
+     1644
+    ],
+    [
+     "Punkt auf 1645 m",
+     53.1542,
+     -119.1428,
+     1645
+    ],
+    [
+     "Punkt auf 1644 m",
+     53.1515,
+     -119.1438,
+     1644
+    ],
+    [
+     "Punkt auf 1657 m",
+     53.1488,
+     -119.1447,
+     1657
+    ],
+    [
+     "Punkt auf 1684 m",
+     53.1465,
+     -119.147,
+     1684
+    ],
+    [
+     "Punkt auf 1650 m",
+     53.1435,
+     -119.151,
+     1650
+    ],
+    [
+     "Punkt auf 1695 m",
+     53.1415,
+     -119.15,
+     1695
+    ],
+    [
+     "Punkt auf 1851 m",
+     53.139,
+     -119.149,
+     1851
+    ],
+    [
+     "Zunge des Berg Gletschers",
+     53.1365,
+     -119.1492,
+     1963
+    ],
+    [
+     "Punkt auf 2071 m",
+     53.1335,
+     -119.1485,
+     2071
+    ],
+    [
+     "Punkt auf 2236 m",
+     53.1305,
+     -119.1485,
+     2236
+    ],
+    [
+     "Berg Gletscher",
+     53.128,
+     -119.148,
+     2384
+    ],
+    [
+     "Punkt auf 2689 m",
+     53.124,
+     -119.149,
+     2689
+    ],
+    [
+     "Punkt auf 2909 m",
+     53.1195,
+     -119.1525,
+     2909
+    ],
+    [
+     "Rechtes unteres Ende der Nordwand",
+     53.1172,
+     -119.156,
+     3118
+    ],
+    [
+     "Direkt in der Nordwand",
+     53.1159,
+     -119.1575,
+     3352
+    ],
+    [
+     "Oberes Drittel der Nordwand",
+     53.1148,
+     -119.1587,
+     3570
+    ],
+    [
+     "Ausstieg auf den Grat der Nordwand",
+     53.1135,
+     -119.1605,
+     3809
+    ],
+    [
+     "Punkt auf 3823 m",
+     53.113,
+     -119.1597,
+     3823
+    ],
+    [
+     "Punkt auf 3877 m",
+     53.112,
+     -119.1581,
+     3877
+    ],
+    [
+     "Gipfel Mount Robson",
+     53.110551,
+     -119.156999,
+     3954
+    ]
+   ],
+   "enden": [
+    1963,
+    3118,
+    3352,
+    3570,
+    3809
+   ]
+  },
+  "ROUTE_MOUNT_ROBSON_SLOVENIAN_ROUTE": {
+   "punkte": [
+    [
+     "Ufer des Berg Lake",
+     53.1551,
+     -119.154,
+     1656
+    ],
+    [
+     "Punkt auf 1644 m",
+     53.1553,
+     -119.15,
+     1644
+    ],
+    [
+     "Punkt auf 1644 m",
+     53.1547,
+     -119.146,
+     1644
+    ],
+    [
+     "Punkt auf 1645 m",
+     53.1542,
+     -119.1428,
+     1645
+    ],
+    [
+     "Punkt auf 1644 m",
+     53.1515,
+     -119.1438,
+     1644
+    ],
+    [
+     "Punkt auf 1657 m",
+     53.1488,
+     -119.1447,
+     1657
+    ],
+    [
+     "Punkt auf 1684 m",
+     53.1465,
+     -119.147,
+     1684
+    ],
+    [
+     "Punkt auf 1650 m",
+     53.1435,
+     -119.151,
+     1650
+    ],
+    [
+     "Punkt auf 1695 m",
+     53.1415,
+     -119.15,
+     1695
+    ],
+    [
+     "Punkt auf 1851 m",
+     53.139,
+     -119.149,
+     1851
+    ],
+    [
+     "Zunge des Berg Gletschers",
+     53.1365,
+     -119.1492,
+     1963
+    ],
+    [
+     "Punkt auf 2071 m",
+     53.1335,
+     -119.1485,
+     2071
+    ],
+    [
+     "Punkt auf 2236 m",
+     53.1305,
+     -119.1485,
+     2236
+    ],
+    [
+     "Berg Gletscher",
+     53.128,
+     -119.148,
+     2384
+    ],
+    [
+     "Punkt auf 2689 m",
+     53.124,
+     -119.149,
+     2689
+    ],
+    [
+     "Punkt auf 2886 m",
+     53.12,
+     -119.1535,
+     2886
+    ],
+    [
+     "Fuß der Slovenian Route",
+     53.1178,
+     -119.1588,
+     3009
+    ],
+    [
+     "Steilstufe der Slovenian Route",
+     53.1163,
+     -119.16,
+     3335
+    ],
+    [
+     "Oberes Eis der Slovenian Route",
+     53.1152,
+     -119.1609,
+     3579
+    ],
+    [
+     "Eisgebilde auf dem Grat",
+     53.1138,
+     -119.1614,
+     3783
+    ],
+    [
+     "Punkt auf 3823 m",
+     53.113,
+     -119.1597,
+     3823
+    ],
+    [
+     "Punkt auf 3877 m",
+     53.112,
+     -119.1581,
+     3877
+    ],
+    [
+     "Gipfel Mount Robson",
+     53.110551,
+     -119.156999,
+     3954
+    ]
+   ],
+   "enden": [
+    1963,
+    3009,
+    3335,
+    3579,
+    3783
+   ]
+  },
+  "MM_NEU_MOUNT_ROBSON_SOUTH_FACE": {
+   "punkte": [
+    [
+     "Kinney Lake",
+     53.0751,
+     -119.1844,
+     993
+    ],
+    [
+     "Punkt auf 1000 m",
+     53.07649,
+     -119.18283,
+     1000
+    ],
+    [
+     "Punkt auf 996 m",
+     53.07748,
+     -119.18171,
+     996
+    ],
+    [
+     "Punkt auf 1014 m",
+     53.07785,
+     -119.18123,
+     1014
+    ],
+    [
+     "Punkt auf 1027 m",
+     53.07877,
+     -119.18084,
+     1027
+    ],
+    [
+     "Punkt auf 1027 m",
+     53.07955,
+     -119.18029,
+     1027
+    ],
+    [
+     "Punkt auf 999 m",
+     53.08109,
+     -119.18136,
+     999
+    ],
+    [
+     "Punkt auf 1003 m",
+     53.0823,
+     -119.18175,
+     1003
+    ],
+    [
+     "Punkt auf 996 m",
+     53.08282,
+     -119.18187,
+     996
+    ],
+    [
+     "Punkt auf 1177 m",
+     53.0846,
+     -119.1795,
+     1177
+    ],
+    [
+     "Punkt auf 1473 m",
+     53.0861,
+     -119.1755,
+     1473
+    ],
+    [
+     "Punkt auf 1621 m",
+     53.0866,
+     -119.1725,
+     1621
+    ],
+    [
+     "Rippe südlich der großen Rinne",
+     53.0862,
+     -119.169,
+     1837
+    ],
+    [
+     "Punkt auf 2030 m",
+     53.0853,
+     -119.165,
+     2030
+    ],
+    [
+     "Schwarze Wand",
+     53.0851,
+     -119.1614,
+     2224
+    ],
+    [
+     "Punkt auf 2368 m",
+     53.0859,
+     -119.1592,
+     2368
+    ],
+    [
+     "Punkt auf 2377 m",
+     53.0874,
+     -119.156,
+     2377
+    ],
+    [
+     "Punkt auf 2403 m",
+     53.0891,
+     -119.1545,
+     2403
+    ],
+    [
+     "Ralph Forster Hütte",
+     53.0918,
+     -119.1534,
+     2518
+    ],
+    [
+     "Punkt auf 2621 m",
+     53.0945,
+     -119.1534,
+     2621
+    ],
+    [
+     "Punkt auf 2842 m",
+     53.0965,
+     -119.154,
+     2842
+    ],
+    [
+     "Punkt auf 2981 m",
+     53.0983,
+     -119.1543,
+     2981
+    ],
+    [
+     "Little Robson",
+     53.1003,
+     -119.1551,
+     3135
+    ],
+    [
+     "Punkt auf 3160 m",
+     53.102,
+     -119.1546,
+     3160
+    ],
+    [
+     "Schwartz Bänder",
+     53.1031,
+     -119.1566,
+     3203
+    ],
+    [
+     "Punkt auf 3349 m",
+     53.104,
+     -119.1571,
+     3349
+    ],
+    [
+     "Westseite des Dachgletschers",
+     53.1053,
+     -119.1566,
+     3478
+    ],
+    [
+     "Punkt auf 3652 m",
+     53.1075,
+     -119.1552,
+     3652
+    ],
+    [
+     "Punkt auf 3804 m",
+     53.109,
+     -119.1552,
+     3804
+    ],
+    [
+     "Gipfel Mount Robson",
+     53.110551,
+     -119.156999,
+     3954
+    ]
+   ],
+   "enden": [
+    1837,
+    2224,
+    2518,
+    3135,
+    3203,
+    3478
+   ]
+  },
+  "MM_NEU_MOUNT_ROBSON_WISHBONE_ARETE": {
+   "punkte": [
+    [
+     "Kinney Lake",
+     53.0751,
+     -119.1844,
+     993
+    ],
+    [
+     "Punkt auf 1000 m",
+     53.07649,
+     -119.18283,
+     1000
+    ],
+    [
+     "Punkt auf 996 m",
+     53.07748,
+     -119.18171,
+     996
+    ],
+    [
+     "Punkt auf 1014 m",
+     53.07785,
+     -119.18123,
+     1014
+    ],
+    [
+     "Punkt auf 1027 m",
+     53.07877,
+     -119.18084,
+     1027
+    ],
+    [
+     "Punkt auf 1027 m",
+     53.07955,
+     -119.18029,
+     1027
+    ],
+    [
+     "Punkt auf 999 m",
+     53.08109,
+     -119.18136,
+     999
+    ],
+    [
+     "Punkt auf 1003 m",
+     53.0823,
+     -119.18175,
+     1003
+    ],
+    [
+     "Punkt auf 996 m",
+     53.08282,
+     -119.18187,
+     996
+    ],
+    [
+     "Punkt auf 1177 m",
+     53.0846,
+     -119.1795,
+     1177
+    ],
+    [
+     "Punkt auf 1473 m",
+     53.0861,
+     -119.1755,
+     1473
+    ],
+    [
+     "Punkt auf 1621 m",
+     53.0866,
+     -119.1725,
+     1621
+    ],
+    [
+     "Rippe südlich der großen Rinne",
+     53.0862,
+     -119.169,
+     1837
+    ],
+    [
+     "Punkt auf 2030 m",
+     53.0853,
+     -119.165,
+     2030
+    ],
+    [
+     "Schwarze Wand",
+     53.0851,
+     -119.1614,
+     2224
+    ],
+    [
+     "Punkt auf 2368 m",
+     53.0859,
+     -119.1592,
+     2368
+    ],
+    [
+     "Punkt auf 2377 m",
+     53.0874,
+     -119.156,
+     2377
+    ],
+    [
+     "Punkt auf 2403 m",
+     53.0891,
+     -119.1545,
+     2403
+    ],
+    [
+     "Ralph Forster Hütte",
+     53.0918,
+     -119.1534,
+     2518
+    ],
+    [
+     "Punkt auf 2546 m",
+     53.094,
+     -119.1545,
+     2546
+    ],
+    [
+     "Punkt auf 2619 m",
+     53.0965,
+     -119.16,
+     2619
+    ],
+    [
+     "Punkt auf 2586 m",
+     53.0985,
+     -119.1614,
+     2586
+    ],
+    [
+     "Querung von der Hütte nach Westen",
+     53.0998,
+     -119.1642,
+     2620
+    ],
+    [
+     "Punkt auf 2654 m",
+     53.1001,
+     -119.169,
+     2654
+    ],
+    [
+     "Wishbone Grat",
+     53.1018,
+     -119.1672,
+     2929
+    ],
+    [
+     "Punkt auf 3160 m",
+     53.1035,
+     -119.1645,
+     3160
+    ],
+    [
+     "Gabelung im Wishbone",
+     53.1062,
+     -119.1622,
+     3460
+    ],
+    [
+     "Punkt auf 3601 m",
+     53.1075,
+     -119.1611,
+     3601
+    ],
+    [
+     "Eistürme am Wishbone",
+     53.1089,
+     -119.1593,
+     3744
+    ],
+    [
+     "Gipfel Mount Robson",
+     53.110551,
+     -119.156999,
+     3954
+    ]
+   ],
+   "enden": [
+    1837,
+    2224,
+    2518,
+    2620,
+    2929,
+    3460,
+    3744
+   ]
+  }
+ },
+ "wegpunkte_grund": "nach Tourenbeschreibungen, Landkarte, Satellitenbild und Gelände von Hand gelegt",
+ "gipfel_dazu": [
+  {
+   "name": "The Helmet",
+   "lat": 53.115177,
+   "lon": -119.142287,
+   "z": 3420,
+   "suche_m": 100
+  },
+  {
+   "name": "Resplendent Mountain",
+   "lat": 53.087193,
+   "lon": -119.098112,
+   "z": 3425,
+   "suche_m": 100
+  }
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "eis_dazu": [
+  {
+   "name": "Nordwand",
+   "grund": "Eis- und Firnwand laut Routenbeschreibungen, liegt im Schatten und fehlt im Gletscherarchiv",
+   "breite": 420,
+   "linie": [
+    [
+     53.115,
+     -119.158
+    ],
+    [
+     53.113,
+     -119.1548
+    ]
+   ]
+  },
+  {
+   "name": "Kain Face",
+   "grund": "Eiswand laut Routenbeschreibungen, fehlt im Gletscherarchiv",
+   "breite": 260,
+   "linie": [
+    [
+     53.1078,
+     -119.1442
+    ],
+    [
+     53.1083,
+     -119.149
+    ]
+   ]
+  }
+ ],
+ "abschnitt_korrektur": [
+  {
+   "route": "ROUTE_MOUNT_ROBSON_EMPEROR_FACE_LOGAN_STUMP",
+   "abschnitt": "Schneerippe in der Wandmitte",
+   "setze": {
+    "baustein": "Fels mit Schnee und Eis",
+    "fels": 3
+   },
+   "grund": "Die Rippe liegt mitten in der steilen Wand. Mit Fels 2 schlägt das Programm sie ganz dem schweren Abschnitt darunter zu, sie bekäme keine eigenen Felder."
+  }
+ ],
+ "offen_punkte": [
+  "Höhen: Der kanadische Höhendienst hat am Mount Robson keine feinen Daten (nachgesehen am 24.12.2026), deshalb überall Copernicus mit 30 m. Steile Wände sind dadurch etwas flacher als in Wirklichkeit.",
+  "Gestein: Kalk und dolomitischer Kalk aus dem Kambrium (https://en.wikipedia.org/wiki/Titkana_Formation und https://en.wikipedia.org/wiki/Lynx_Formation), überall als Kalk eingetragen. Brüchig nach den Berichten zu Fuhrer Ridge und Emperor Ridge.",
+  "Schneegrenze 2600 m: Die Schneelinie am Robson Gletscher lag zwischen 1987 und 2014 bei 2300 bis gut 2500 m, sicher liegen bleibt der Schnee erst über 2600 m (https://glacierchange.blog/2014/09/16/robson-glacier-retreat-alberta/).",
+  "Baumgrenze 1950 m: aus dem Satellitenbild abgelesen, keine Zahl aus der Literatur gefunden.",
+  "Alle Routen sind von Hand gelegt, nach Beschreibungen, Landkarte, Satellitenbild und Gelände. In der Recherche liefen die Zustiege quer über den Berg Lake und über den Rearguard Mountain.",
+  "Emperor Face: Reihenfolge von links nach rechts Cheesmond-Dick, House-Haley, Logan-Stump, Kruk-Walsh, Running in the Shadows, Infinite Patience. Für alle außer Cheesmond-Dick aus den Berichten belegt, die genauen Linien und Ausstiege sind geschätzt.",
+  "Infinite Patience erreicht den Grat nach dem American Alpine Journal auf rund 3290 m, dort liegt der Ausstieg jetzt bei den Schwarzen Türmen.",
+  "Running in the Shadows: Nach dem American Alpine Journal ging die Seilschaft bis zum Gipfel. Die Recherche lässt die Route am Grat enden, das ist so geblieben.",
+  "Nordwand: Im Gletscherarchiv und im Satellitenbild (Schatten) fehlt das Eis der Nordwand und der Kain Face. Beide sind als Eis dazugesetzt, der Umriss ist geschätzt.",
+  "Kain Face und Fuhrer Ridge: Der Weg vom Robson Gletscher zum Dome umgeht die steilen Eisbrüche nach Süden, sein genauer Verlauf ist geschätzt. Das Lager am Dome liegt im Gelände auf 3124 m statt 3194 m.",
+  "Ralph Forster Hütte: Keine Quelle nennt eine genaue Lage. Gesetzt auf den Südgrat bei 2518 m, passend zur Beschreibung über der Schwarzen Wand.",
+  "Berg Lake und Kinney Lake: Die Landkarte lieferte die Ufer in Stücken, dadurch wurden halbe Seen zu Wiese. Die Stücke sind für diese Karte von Hand zusammengesetzt. Wer die Rohdaten neu lädt, muss das wiederholen.",
+  "Logan-Stump: Die Schneerippe in der Wandmitte hat Fels 3 statt 2, damit sie als eigener leichterer Abschnitt in der steilen Wand erhalten bleibt."
+ ]
+}
