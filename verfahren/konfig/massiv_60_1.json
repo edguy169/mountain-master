@@ -1,0 +1,175 @@
+{
+ "nr": 66,
+ "name": "Snowdonia",
+ "ordner": "massiv_66_snowdonia",
+ "stueck": "60.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  66,
+  67
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32630,
+ "hoehen": [
+  "grossbritannien",
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 550,
+ "schneegrenze": 2250,
+ "hauptwind_grad": 256,
+ "gestein": {
+  "standard": "Rhyolith",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Snowdon",
+   "lat": 53.0685,
+   "lon": -4.0763,
+   "z": 1085,
+   "id": "OBJ_EUROPE_SNOWDONIA_SNOWDON",
+   "suche_m": 150
+  },
+  {
+   "name": "Tryfan",
+   "lat": 53.11494,
+   "lon": -3.99753,
+   "z": 917,
+   "id": "OBJ_EUROPE_SNOWDONIA_TRYFAN",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "grenze_punkte": [
+  {
+   "name": "Beddgelert",
+   "lat": 53.012,
+   "lon": -4.103,
+   "art": "tal"
+  },
+  {
+   "name": "Llyn Gwynant",
+   "lat": 53.047,
+   "lon": -4.022,
+   "art": "tal"
+  },
+  {
+   "name": "Pen-y-Gwryd",
+   "lat": 53.0825,
+   "lon": -4.002,
+   "art": "pass"
+  },
+  {
+   "name": "Capel Curig",
+   "lat": 53.104,
+   "lon": -3.916,
+   "art": "tal"
+  },
+  {
+   "name": "Ogwen, Ostende des Sees",
+   "lat": 53.122,
+   "lon": -3.992,
+   "art": "pass"
+  },
+  {
+   "name": "Nant Ffrancon",
+   "lat": 53.15,
+   "lon": -4.035,
+   "art": "tal"
+  },
+  {
+   "name": "Bethesda",
+   "lat": 53.165,
+   "lon": -4.052,
+   "art": "tal"
+  },
+  {
+   "name": "Deiniolen",
+   "lat": 53.15,
+   "lon": -4.12,
+   "art": "pass"
+  },
+  {
+   "name": "Llyn Padarn",
+   "lat": 53.135,
+   "lon": -4.15,
+   "art": "tal"
+  },
+  {
+   "name": "Bwlch y Groes",
+   "lat": 53.113,
+   "lon": -4.166,
+   "art": "pass"
+  },
+  {
+   "name": "Betws Garmon",
+   "lat": 53.092,
+   "lon": -4.185,
+   "art": "tal"
+  },
+  {
+   "name": "Llyn Cwellyn",
+   "lat": 53.066,
+   "lon": -4.14,
+   "art": "tal"
+  },
+  {
+   "name": "Pont Cae'r Gors",
+   "lat": 53.04,
+   "lon": -4.133,
+   "art": "pass"
+  }
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "wegpunkte_neu": {
+  "ROUTE_TRYFAN_THE_WRINKLED_RETAINER": {
+   "punkte": [
+    [
+     "Einstieg beim alten Baum",
+     53.121,
+     -3.9975,
+     432
+    ],
+    [
+     "Fuss der glatten Verschneidung",
+     53.12094,
+     -3.99744,
+     438
+    ],
+    [
+     "Ausstieg Wrinkled Retainer",
+     53.12078,
+     -3.99722,
+     460
+    ]
+   ],
+   "enden": [
+    438
+   ]
+  }
+ },
+ "wegpunkte_grund": "The Wrinkled Retainer neben die Direct Route gelegt, sonst lagen beide auf denselben Feldern und die Route fiel aus der Karte. Lage am Milestone Buttress geschätzt.",
+ "offen_punkte": [
+  "Die Grenze ist von Hand durch die Täler gelegt, damit Snowdon und Tryfan in einem Stück liegen (Beddgelert, Nant Gwynant, Pen-y-Gwryd, Capel Curig, Llyn Ogwen, Nant Ffrancon, Bethesda, Deiniolen, Llyn Padarn, Betws Garmon, Llyn Cwellyn). Von selbst gerechnet lag der Tryfan ausserhalb. Das Stück hat 155 km² statt 191 km² in der Liste. Vorschlag, so lassen.",
+  "Gipfel des Snowdon auf 53.0685, -4.0763 wie in der Recherche, die Kartenliste lag 1,9 km daneben.",
+  "Alle Linien hat das Programm selbst gelegt, der Verlauf in den Wänden ist geschätzt, vor allem am Clogwyn Du'r Arddu, wo zehn Routen eng nebeneinander liegen.",
+  "The Wrinkled Retainer liegt rund 55 m östlich der Direct Route am Milestone Buttress, weil beide sonst auf denselben Feldern lagen und die Route aus der Karte fiel. Die Lage ist geschätzt. Später nachsehen.",
+  "Die Lageprüfung meldet zwei Routen, beide sind richtig. West Indian Face ist ein Routenname und keine Himmelsrichtung, die Route liegt in der Nordwand des Clogwyn Du'r Arddu. Beim Crib Goch meint Ostgrat den Grat des Crib Goch, die Route folgt dem Pfad der Landkarte vom Pen-y-Pass.",
+  "Gestein Rhyolith, fest, nach der Recherche. Baumgrenze 550 m und Schneegrenze 2.250 m sind geschätzt, es gibt kein Eis."
+ ]
+}
