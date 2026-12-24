@@ -619,7 +619,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 125.1 Southern Washington Cascades, Mount Rainier (1 Ziele, 14 Einträge)
 
-- [ ] Mount Rainier (4392 m), 14, `recherche/massiv_100/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_RAINIER.json`
+- [x] Mount Rainier (4392 m), 14, `recherche/massiv_100/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_RAINIER.json`
 
 ### Stück 132.1 Central Washington Cascades, Mount Stuart (1 Ziele, 5 Einträge)
 
