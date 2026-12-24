@@ -1415,7 +1415,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 277.1 Vatnajökull / Öræfi (1 Ziele, 3 Einträge)
 
-- [ ] Hvannadalshnúkur (2110 m), 3, `recherche/massiv_225/OBJ_EUROPE_OUTSIDE_ALPS_ICELAND_HVANNADALSHNUKUR.json`
+- [x] Hvannadalshnúkur (2110 m), 3, `recherche/massiv_225/OBJ_EUROPE_OUTSIDE_ALPS_ICELAND_HVANNADALSHNUKUR.json`
 
 ### Stück 286.1 Jayawijaya Mountains, Puncak Mandala (1 Ziele, 1 Einträge)
 

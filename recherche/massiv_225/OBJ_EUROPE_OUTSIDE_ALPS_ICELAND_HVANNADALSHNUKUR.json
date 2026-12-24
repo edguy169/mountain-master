@@ -1,0 +1,1827 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_ICELAND_HVANNADALSHNUKUR",
+ "name": "Hvannadalshnúkur",
+ "hoehe": 2110,
+ "lat": 64.01389,
+ "lon": -16.67833,
+ "gestein": [
+  {
+   "was": "Gipfelbuckel",
+   "gestein": "Rhyolith",
+   "fest": "brüchig",
+   "quelle": "https://www.summitpost.org/hvannadalshnukur/152942"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Höchster Punkt",
+   "lat": 64.01389,
+   "lon": -16.67833,
+   "z": 2110,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ii.uib.no/%7Epetter/mountains/2000mtn/hvannadalshnukur.html"
+  },
+  {
+   "art": "lager",
+   "name": "Lager am Wandfuß",
+   "lat": 63.94462,
+   "lon": -16.79299,
+   "z": 97,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.ii.uib.no/%7Epetter/mountains/2000mtn/hvannadalshnukur.html"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_HVANNADALSHNUKUR_SANDFELLSLEI",
+   "name": "Sandfellsleið (über Sandfell)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1891,
+   "erstbegeher": "Frederick Howell, Páll Jónsson, Þorlákur Þorláksson",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Sandfell",
+     "lat": 63.94462,
+     "lon": -16.79299,
+     "z": 97,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sandfellsheiði",
+     "lat": 63.962,
+     "lon": -16.757,
+     "z": 791,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand des unteren Gletschers",
+     "lat": 63.975,
+     "lon": -16.725,
+     "z": 1221,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante des Kraters",
+     "lat": 63.98877,
+     "lon": -16.68477,
+     "z": 1787,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelbuckels",
+     "lat": 64.006,
+     "lon": -16.677,
+     "z": 1819,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 64.01389,
+     "lon": -16.67833,
+     "z": 2110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiniger Hang",
+     "von_z": 97,
+     "bis_z": 791,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/%7Epetter/mountains/2000mtn/hvannadalshnukur.html"
+    },
+    {
+     "name": "Unterer Gletscher",
+     "von_z": 791,
+     "bis_z": 1221,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/%7Epetter/mountains/2000mtn/hvannadalshnukur.html"
+    },
+    {
+     "name": "Langer Gletscherhang",
+     "von_z": 1221,
+     "bis_z": 1787,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/%7Epetter/mountains/2000mtn/hvannadalshnukur.html"
+    },
+    {
+     "name": "Über den Krater",
+     "von_z": 1787,
+     "bis_z": 1819,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 3,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/%7Epetter/mountains/2000mtn/hvannadalshnukur.html"
+    },
+    {
+     "name": "Gipfelhang mit Randspalte",
+     "von_z": 1819,
+     "bis_z": 2110,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/%7Epetter/mountains/2000mtn/hvannadalshnukur.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/hvannadalshnukur/152942",
+    "https://www.ii.uib.no/%7Epetter/mountains/2000mtn/hvannadalshnukur.html",
+    "https://newspapers.lib.utah.edu/details?id=5885036"
+   ],
+   "offen": "17. August 1891. Howell brach bei Sandfell auf. Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "Hvannadalshnúkur Sandfellsleið route description Sandfellsheiði altitude summit",
+    "Hvannadalshnúkur first ascent 1891 Frederick Howell Páll Jónsson route Virkisjökull",
+    "ii.uib.no Hvannadalshnukur Sandfell route elevation plateau 1800 m caldera description bergschrund",
+    "Howell 1891 ascent Oraefa Jokull Hvannadalshnukur which side Sandfell Virkisjokull account Alpine Journal Iceland"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_HVANNADALSHNUKUR_VIRKISJOKULL_ROUTE",
+   "name": "Hryggjaleið über Virkisjökull und Dyrhamar",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorfeld des Virkisjökull",
+     "lat": 63.975,
+     "lon": -16.805,
+     "z": 209,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Virkisjökull Eisbruch",
+     "lat": 63.99,
+     "lon": -16.765,
+     "z": 619,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Gletscherbecken",
+     "lat": 64.004,
+     "lon": -16.725,
+     "z": 1471,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter den Dyrhamar",
+     "lat": 64.0115,
+     "lon": -16.701,
+     "z": 1738,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Dyrhamar",
+     "lat": 64.01278,
+     "lon": -16.69222,
+     "z": 1909,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlussgrat im Westnordwesten",
+     "lat": 64.0141,
+     "lon": -16.6842,
+     "z": 2057,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 64.01389,
+     "lon": -16.67833,
+     "z": 2110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherzunge",
+     "von_z": 209,
+     "bis_z": 619,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hvannadalshnukur/152942"
+    },
+    {
+     "name": "Spaltenzone",
+     "von_z": 619,
+     "bis_z": 1471,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hvannadalshnukur/152942"
+    },
+    {
+     "name": "Zum Hryggur",
+     "von_z": 1471,
+     "bis_z": 1738,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hvannadalshnukur/152942"
+    },
+    {
+     "name": "Am Dyrhamar",
+     "von_z": 1738,
+     "bis_z": 1909,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hvannadalshnukur/152942"
+    },
+    {
+     "name": "Hvannadalshryggur",
+     "von_z": 1909,
+     "bis_z": 2057,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hvannadalshnukur/152942"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 2057,
+     "bis_z": 2110,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hvannadalshnukur/152942"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/hvannadalshnukur/152942",
+    "https://66north.com/blogs/66-blog/a-haesta-tindi-islands"
+   ],
+   "offen": "Nur bis etwa Mitte Juli begehbar. Wer zuerst ging, steht nirgends. Linie und Schwierigkeit geschätzt.",
+   "gesucht": [
+    "Hvannadalshnukur Virkisjokull route Dyrhamar climb description",
+    "Hryggjaleið Virkisjökull Hvannadalshryggur Dyrhamar route description altitude",
+    "Hvannadalshnúkur first ascent 1891 Frederick Howell Páll Jónsson route Virkisjökull"
+   ]
+  },
+  {
+   "id": "ROUTE_HVANNADALSHNUKUR_ORFAJOKULL_SUMMIT_TRAVERSE",
+   "name": "Überschreitung vom Svínafellsjökull über den Nordwestsattel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Rand des Svínafellsjökull",
+     "lat": 64.028,
+     "lon": -16.755,
+     "z": 650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Gletscher",
+     "lat": 64.031,
+     "lon": -16.732,
+     "z": 1182,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Gletscher",
+     "lat": 64.03,
+     "lon": -16.71,
+     "z": 1434,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Hnúkur und Snæbreið",
+     "lat": 64.02,
+     "lon": -16.686,
+     "z": 1787,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe im Nordwesten",
+     "lat": 64.0172,
+     "lon": -16.6815,
+     "z": 1908,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 64.01389,
+     "lon": -16.67833,
+     "z": 2110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher unten",
+     "von_z": 650,
+     "bis_z": 1182,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hvannadalshnukur/climbers-log/152942"
+    },
+    {
+     "name": "Gletscher oben",
+     "von_z": 1182,
+     "bis_z": 1434,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hvannadalshnukur/climbers-log/152942"
+    },
+    {
+     "name": "Zum Sattel",
+     "von_z": 1434,
+     "bis_z": 1787,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hvannadalshnukur/climbers-log/152942"
+    },
+    {
+     "name": "Zur Rampe",
+     "von_z": 1787,
+     "bis_z": 1908,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hvannadalshnukur/climbers-log/152942"
+    },
+    {
+     "name": "Rampe",
+     "von_z": 1908,
+     "bis_z": 2110,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hvannadalshnukur/climbers-log/152942"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/hvannadalshnukur/climbers-log/152942",
+    "https://www.summitpost.org/hvannadalshnukur/152942"
+   ],
+   "offen": "Über den Gipfel hinweg und am Sandfell hinunter. Zwei Tage. Erste Überschreitung unbekannt, Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "Öræfajökull traverse Hrutsfjallstindar Skaftafell Hnappaleið route Hvannadalshnúkur alternative routes",
+    "first traverse of Öræfajökull 1794 Sveinn Pálsson Hvannadalshnúkur 1935 Pollitzer crossing summit history",
+    "ii.uib.no Hvannadalshnukur Sandfell route elevation plateau 1800 m caldera description bergschrund"
+   ]
+  },
+  {
+   "id": "MM_NEU_HVANNADALSHNUKUR_HNAPPALEID",
+   "name": "Hnappaleið von Süden",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Gletscherrand über Hnappavellir",
+     "lat": 63.93,
+     "lon": -16.66,
+     "z": 644,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südhang",
+     "lat": 63.95,
+     "lon": -16.655,
+     "z": 1126,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südhang",
+     "lat": 63.97,
+     "lon": -16.65,
+     "z": 1621,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südlicher Kraterrand",
+     "lat": 63.985,
+     "lon": -16.66,
+     "z": 1806,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelbuckels",
+     "lat": 64.006,
+     "lon": -16.677,
+     "z": 1819,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 64.01389,
+     "lon": -16.67833,
+     "z": 2110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherzunge",
+     "von_z": 644,
+     "bis_z": 1126,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/en/crag/oraefajokull"
+    },
+    {
+     "name": "Südhang",
+     "von_z": 1126,
+     "bis_z": 1621,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/en/crag/oraefajokull"
+    },
+    {
+     "name": "Zum Kraterrand",
+     "von_z": 1621,
+     "bis_z": 1806,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 14,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/en/crag/oraefajokull"
+    },
+    {
+     "name": "Über den Krater",
+     "von_z": 1806,
+     "bis_z": 1819,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 3,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/en/crag/oraefajokull"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 1819,
+     "bis_z": 2110,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/en/crag/oraefajokull"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.isalp.is/en/problem/hnjukatheyr",
+    "https://www.isalp.is/en/problem/vesturhlid-2"
+   ],
+   "offen": "Wird als Zustieg zur Westwand genannt. Verlauf, Jahr und Erstbegeher unbekannt, Linie geschätzt.",
+   "gesucht": [
+    "Hnappaleið Öræfajökull Hnappavallaleið Hvannadalshnúkur gönguleið lýsing",
+    "Hnjúkaþeyr 2020 ísalp Hvannadalshnjúkur suðurhlíð fyrst farin leið",
+    "Öræfajökull traverse Hrutsfjallstindar Skaftafell Hnappaleið route Hvannadalshnúkur alternative routes"
+   ]
+  },
+  {
+   "id": "MM_NEU_HVANNADALSHNUKUR_VESTURHLID",
+   "name": "Vesturhlíð (erste Route der Westwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1986,
+   "erstbegeher": "Helgi Benediktsson (allein)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß unter dem Gipfel",
+     "lat": 64.01365,
+     "lon": -16.69392,
+     "z": 1742,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Westwand",
+     "lat": 64.01331,
+     "lon": -16.69099,
+     "z": 1941,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe nach links",
+     "lat": 64.01264,
+     "lon": -16.68711,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg unter der Gipfelwand",
+     "lat": 64.01315,
+     "lon": -16.68296,
+     "z": 2071,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 64.01389,
+     "lon": -16.67833,
+     "z": 2110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstieg",
+     "von_z": 1742,
+     "bis_z": 1941,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/13201215830"
+    },
+    {
+     "name": "Nach links hinauf",
+     "von_z": 1941,
+     "bis_z": 2050,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/13201215830"
+    },
+    {
+     "name": "Quergang",
+     "von_z": 2050,
+     "bis_z": 2071,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/13201215830"
+    },
+    {
+     "name": "Gipfelbuckel",
+     "von_z": 2071,
+     "bis_z": 2110,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/13201215830"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://publications.americanalpineclub.org/articles/13201215830",
+    "https://www.isalp.is/en/problem/vesturhlid-2"
+   ],
+   "offen": "28. März 1986. Schwierigkeit und Punkte geschätzt.",
+   "gesucht": [
+    "Beina brautin Hvannadalshnúkur ísklifur vesturhlíð Svínafellsjökull first ascent face route",
+    "isalp Beina Brautin Hvannadalshnjúkur alpine route first ascent",
+    "Hnjúkaþeyr 2020 ísalp Hvannadalshnjúkur suðurhlíð fyrst farin leið"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HVANNADALSHNUKUR_BEINA_BRAUTIN",
+   "name": "Beina brautin",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2010,
+   "erstbegeher": "Leifur Örn Svavarsson, Björgvin Hilmarsson",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D, WI4",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Westwand Mitte",
+     "lat": 64.01437,
+     "lon": -16.69389,
+     "z": 1672,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefeld der Westwand",
+     "lat": 64.01418,
+     "lon": -16.69104,
+     "z": 1855,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisfall unten",
+     "lat": 64.01404,
+     "lon": -16.68818,
+     "z": 1999,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisfall oben",
+     "lat": 64.01394,
+     "lon": -16.68449,
+     "z": 2064,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 64.01389,
+     "lon": -16.67833,
+     "z": 2110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstieg",
+     "von_z": 1672,
+     "bis_z": 1855,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/en/problem/beina-brautin"
+    },
+    {
+     "name": "Steiler Schnee",
+     "von_z": 1855,
+     "bis_z": 1999,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/en/problem/beina-brautin"
+    },
+    {
+     "name": "Wasserfall, 60 m",
+     "von_z": 1999,
+     "bis_z": 2064,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/en/problem/beina-brautin"
+    },
+    {
+     "name": "Gipfelbuckel",
+     "von_z": 2064,
+     "bis_z": 2110,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/en/problem/beina-brautin"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.isalp.is/en/problem/beina-brautin",
+    "http://publications.americanalpineclub.org/articles/13201215830"
+   ],
+   "offen": "22. September 2010. Punkte geschätzt.",
+   "gesucht": [
+    "Beina brautin Hvannadalshnúkur ísklifur vesturhlíð Svínafellsjökull first ascent face route",
+    "isalp Beina Brautin Hvannadalshnjúkur alpine route first ascent",
+    "isalp Vinamissir OR \"Italian Job\" Hvannadalshnjúkur FA WI"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HVANNADALSHNUKUR_HNJUKATHEYR",
+   "name": "Hnjúkaþeyr",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2020,
+   "erstbegeher": "Bjartur Týr Ólafsson, Matteo Meucci",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD, WI5-",
+   "grad_uiaa": "IV",
+   "wert_fels": 0,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Querung in die Westwand",
+     "lat": 64.01312,
+     "lon": -16.69259,
+     "z": 1865,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verbindung mit Beina brautin",
+     "lat": 64.01389,
+     "lon": -16.68859,
+     "z": 2022,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des steilen Eisfalls",
+     "lat": 64.01423,
+     "lon": -16.68568,
+     "z": 2039,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Eisfalls",
+     "lat": 64.01403,
+     "lon": -16.68283,
+     "z": 2066,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 64.01389,
+     "lon": -16.67833,
+     "z": 2110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 1865,
+     "bis_z": 2022,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/en/problem/hnjukatheyr"
+    },
+    {
+     "name": "Länge dritten Grades",
+     "von_z": 2022,
+     "bis_z": 2039,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/en/problem/hnjukatheyr"
+    },
+    {
+     "name": "Eisfall in zwei Längen",
+     "von_z": 2039,
+     "bis_z": 2066,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/en/problem/hnjukatheyr"
+    },
+    {
+     "name": "Gipfelbuckel",
+     "von_z": 2066,
+     "bis_z": 2110,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/en/problem/hnjukatheyr"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.isalp.is/en/problem/hnjukatheyr",
+    "http://publications.americanalpineclub.org/articles/13201215830"
+   ],
+   "offen": "13. Oktober 2020. Punkte nach Geländemodell geschätzt.",
+   "gesucht": [
+    "Hnjúkaþeyr 2020 ísalp Hvannadalshnjúkur suðurhlíð fyrst farin leið",
+    "Beina brautin Hvannadalshnúkur ísklifur vesturhlíð Svínafellsjökull first ascent face route",
+    "isalp Beina Brautin Hvannadalshnjúkur alpine route first ascent"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HVANNADALSHNUKUR_VINAMISSIR",
+   "name": "Vinamissir",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI3",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß links der Mitte",
+     "lat": 64.01546,
+     "lon": -16.69267,
+     "z": 1663,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne von Vinamissir",
+     "lat": 64.01486,
+     "lon": -16.68877,
+     "z": 1924,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Ausstieg",
+     "lat": 64.01459,
+     "lon": -16.68428,
+     "z": 2037,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 64.01389,
+     "lon": -16.67833,
+     "z": 2110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstieg",
+     "von_z": 1663,
+     "bis_z": 1924,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/en/crag/oraefajokull"
+    },
+    {
+     "name": "Eisrinne",
+     "von_z": 1924,
+     "bis_z": 2037,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/en/crag/oraefajokull"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2037,
+     "bis_z": 2110,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/en/crag/oraefajokull"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.isalp.is/en/crag/oraefajokull",
+    "https://www.isalp.is/en/problem/hnjukatheyr"
+   ],
+   "offen": "Nur Name und Grad bekannt. Linie geschätzt.",
+   "gesucht": [
+    "isalp Vinamissir OR \"Italian Job\" Hvannadalshnjúkur FA WI",
+    "isalp Beina Brautin Hvannadalshnjúkur alpine route first ascent",
+    "Beina brautin Hvannadalshnúkur ísklifur vesturhlíð Svínafellsjökull first ascent face route"
+   ]
+  },
+  {
+   "id": "MM_NEU_HVANNADALSHNUKUR_ITALIAN_JOB",
+   "name": "The Italian Job",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D, WI4",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß rechts",
+     "lat": 64.01215,
+     "lon": -16.69214,
+     "z": 1883,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung in die Wand",
+     "lat": 64.01305,
+     "lon": -16.68924,
+     "z": 2014,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisstufen rechts",
+     "lat": 64.01322,
+     "lon": -16.68556,
+     "z": 2062,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 64.01389,
+     "lon": -16.67833,
+     "z": 2110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Quergang in die Wand",
+     "von_z": 1883,
+     "bis_z": 2014,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/en/crag/oraefajokull"
+    },
+    {
+     "name": "Eisstufen",
+     "von_z": 2014,
+     "bis_z": 2062,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/en/crag/oraefajokull"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2062,
+     "bis_z": 2110,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/en/crag/oraefajokull"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.isalp.is/en/crag/oraefajokull",
+    "https://www.isalp.is/en/problem/hnjukatheyr"
+   ],
+   "offen": "Nur Name, Grad und Querung in die Wand bekannt. Linie geschätzt.",
+   "gesucht": [
+    "isalp Vinamissir OR \"Italian Job\" Hvannadalshnjúkur FA WI",
+    "Hnjúkaþeyr 2020 ísalp Hvannadalshnjúkur suðurhlíð fyrst farin leið",
+    "Beina brautin Hvannadalshnúkur ísklifur vesturhlíð Svínafellsjökull first ascent face route"
+   ]
+  },
+  {
+   "id": "MM_NEU_HVANNADALSHNUKUR_KATABATIC",
+   "name": "Katabatic",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2023,
+   "erstbegeher": "Kaspar Sólveigarson, Bergur Sigurðarson",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI3+",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwestecke",
+     "lat": 64.01665,
+     "lon": -16.69124,
+     "z": 1734,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Eisstufe",
+     "lat": 64.01572,
+     "lon": -16.6877,
+     "z": 1909,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Raueishang",
+     "lat": 64.01507,
+     "lon": -16.6834,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 64.01389,
+     "lon": -16.67833,
+     "z": 2110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstieg",
+     "von_z": 1734,
+     "bis_z": 1909,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/author/kaspar"
+    },
+    {
+     "name": "Eisstufen",
+     "von_z": 1909,
+     "bis_z": 2030,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/author/kaspar"
+    },
+    {
+     "name": "Raueis bis zum Gipfel",
+     "von_z": 2030,
+     "bis_z": 2110,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/author/kaspar"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.isalp.is/author/kaspar",
+    "https://www.isalp.is/en/crag/oraefajokull"
+   ],
+   "offen": "31. Oktober 2023 laut Eintrag. Lage in der Westwand geschätzt.",
+   "gesucht": [
+    "isalp Hvannadalshnúkur north face ice route first ascent winter climbing",
+    "isalp Vinamissir OR \"Italian Job\" Hvannadalshnjúkur FA WI",
+    "Beina brautin Hvannadalshnúkur ísklifur vesturhlíð Svínafellsjökull first ascent face route"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_HVANNADALSHNUKUR_OSTWAND",
+   "name": "Originalroute der Ostwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1997,
+   "erstbegeher": "Haraldur Örn Ólafsson, Guðmundur Eyjólfsson",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D, WI5",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand",
+     "lat": 64.01374,
+     "lon": -16.66848,
+     "z": 1864,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Ostwand",
+     "lat": 64.01397,
+     "lon": -16.673,
+     "z": 1894,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Ostwand",
+     "lat": 64.01389,
+     "lon": -16.67546,
+     "z": 2035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 64.01389,
+     "lon": -16.67833,
+     "z": 2110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstieg",
+     "von_z": 1864,
+     "bis_z": 1894,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/en/problem/beina-brautin"
+    },
+    {
+     "name": "Steiles Eis",
+     "von_z": 1894,
+     "bis_z": 2035,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/en/crag/oraefajokull"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2035,
+     "bis_z": 2110,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.isalp.is/en/crag/oraefajokull"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.isalp.is/en/problem/beina-brautin",
+    "https://www.isalp.is/en/crag/oraefajokull"
+   ],
+   "offen": "April 1997, erste Begehung der Ostwand. Linie geschätzt.",
+   "gesucht": [
+    "isalp Beina Brautin Hvannadalshnjúkur alpine route first ascent",
+    "isalp Hvannadalshnúkur north face ice route first ascent winter climbing",
+    "isalp Vinamissir OR \"Italian Job\" Hvannadalshnjúkur FA WI"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HVANNADALSHNUKUR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Sandfellsleið",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1891,
+   "erstbegeher": "Frederick Howell, Páll Jónsson, Þorlákur Þorláksson",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Sandfell",
+     "lat": 63.94462,
+     "lon": -16.79299,
+     "z": 97,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sandfellsheiði",
+     "lat": 63.962,
+     "lon": -16.757,
+     "z": 791,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand des unteren Gletschers",
+     "lat": 63.975,
+     "lon": -16.725,
+     "z": 1221,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante des Kraters",
+     "lat": 63.98877,
+     "lon": -16.68477,
+     "z": 1787,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelbuckels",
+     "lat": 64.006,
+     "lon": -16.677,
+     "z": 1819,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 64.01389,
+     "lon": -16.67833,
+     "z": 2110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiniger Hang",
+     "von_z": 97,
+     "bis_z": 791,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/%7Epetter/mountains/2000mtn/hvannadalshnukur.html"
+    },
+    {
+     "name": "Unterer Gletscher",
+     "von_z": 791,
+     "bis_z": 1221,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/%7Epetter/mountains/2000mtn/hvannadalshnukur.html"
+    },
+    {
+     "name": "Langer Gletscherhang",
+     "von_z": 1221,
+     "bis_z": 1787,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/%7Epetter/mountains/2000mtn/hvannadalshnukur.html"
+    },
+    {
+     "name": "Über den Krater",
+     "von_z": 1787,
+     "bis_z": 1819,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 3,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/%7Epetter/mountains/2000mtn/hvannadalshnukur.html"
+    },
+    {
+     "name": "Gipfelhang mit Randspalte",
+     "von_z": 1819,
+     "bis_z": 2110,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/%7Epetter/mountains/2000mtn/hvannadalshnukur.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/hvannadalshnukur/152942",
+    "https://www.ii.uib.no/%7Epetter/mountains/2000mtn/hvannadalshnukur.html",
+    "https://newspapers.lib.utah.edu/details?id=5885036"
+   ],
+   "offen": "Gleich wie die Sandfellsleið.",
+   "gesucht": [
+    "Hvannadalshnúkur Sandfellsleið route description Sandfellsheiði altitude summit",
+    "ii.uib.no Hvannadalshnukur Sandfell route elevation plateau 1800 m caldera description bergschrund",
+    "Öræfajökull traverse Hrutsfjallstindar Skaftafell Hnappaleið route Hvannadalshnúkur alternative routes"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_HVANNADALSHNUKUR_SANDFELLSLEI"
+  },
+  {
+   "id": "MM_NEU_HVANNADALSHNUKUR_ABSTIEG",
+   "name": "Abstieg über Sandfell",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1891,
+   "erstbegeher": "Frederick Howell, Páll Jónsson, Þorlákur Þorláksson",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Sandfell",
+     "lat": 63.94462,
+     "lon": -16.79299,
+     "z": 97,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sandfellsheiði",
+     "lat": 63.962,
+     "lon": -16.757,
+     "z": 791,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand des unteren Gletschers",
+     "lat": 63.975,
+     "lon": -16.725,
+     "z": 1221,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante des Kraters",
+     "lat": 63.98877,
+     "lon": -16.68477,
+     "z": 1787,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelbuckels",
+     "lat": 64.006,
+     "lon": -16.677,
+     "z": 1819,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 64.01389,
+     "lon": -16.67833,
+     "z": 2110,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiniger Hang",
+     "von_z": 97,
+     "bis_z": 791,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/%7Epetter/mountains/2000mtn/hvannadalshnukur.html"
+    },
+    {
+     "name": "Unterer Gletscher",
+     "von_z": 791,
+     "bis_z": 1221,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/%7Epetter/mountains/2000mtn/hvannadalshnukur.html"
+    },
+    {
+     "name": "Langer Gletscherhang",
+     "von_z": 1221,
+     "bis_z": 1787,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/%7Epetter/mountains/2000mtn/hvannadalshnukur.html"
+    },
+    {
+     "name": "Über den Krater",
+     "von_z": 1787,
+     "bis_z": 1819,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 3,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/%7Epetter/mountains/2000mtn/hvannadalshnukur.html"
+    },
+    {
+     "name": "Gipfelhang mit Randspalte",
+     "von_z": 1819,
+     "bis_z": 2110,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/%7Epetter/mountains/2000mtn/hvannadalshnukur.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/hvannadalshnukur/152942",
+    "https://www.ii.uib.no/%7Epetter/mountains/2000mtn/hvannadalshnukur.html",
+    "https://newspapers.lib.utah.edu/details?id=5885036"
+   ],
+   "offen": "Abstieg auf demselben Weg.",
+   "gesucht": [
+    "ii.uib.no Hvannadalshnukur Sandfell route elevation plateau 1800 m caldera description bergschrund",
+    "Hvannadalshnúkur Sandfellsleið route description Sandfellsheiði altitude summit",
+    "Hvannadalshnúkur first ascent 1891 Frederick Howell Páll Jónsson route Virkisjökull"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_HVANNADALSHNUKUR_SANDFELLSLEI"
+  }
+ ]
+}
