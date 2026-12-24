@@ -17,7 +17,7 @@
  ],
  "rgi": 15,
  "halbkugel": "N",
- "baumgrenze": 3800,
+ "baumgrenze": 4100,
  "schneegrenze": 5300,
  "hauptwind_grad": 271,
  "grenze_ring": {
@@ -33,19 +33,21 @@
  "gipfel": [
   {
    "name": "Jomolhari",
-   "lat": 27.82778,
-   "lon": 89.26778,
+   "lat": 27.828105,
+   "lon": 89.267731,
    "z": 7326,
    "id": "OBJ_HIMALAYA_BHUTAN_HIMALAYA_JOMOLHARI",
-   "suche_m": 150
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 41 m neben der Kartenliste"
   },
   {
    "name": "Jitchu Drake",
-   "lat": 27.84472,
-   "lon": 89.33417,
+   "lat": 27.844397,
+   "lon": 89.335069,
    "z": 6662,
    "id": "OBJ_HIMALAYA_BHUTAN_HIMALAYA_JITCHU_DRAKE",
-   "suche_m": 150
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 94 m neben der Kartenliste"
   }
  ],
  "waende": [],
@@ -54,13 +56,274 @@
  "hinweise_hoehen": [
   "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
  ],
- "zu_pruefen": [
-  "gestein",
-  "baumgrenze",
-  "schneegrenze"
- ],
  "hma_kacheln": [
   679
  ],
- "luecke_glatt": []
+ "luecke_glatt": [],
+ "gras_bis": 4900,
+ "wegpunkte_berichtigt": {
+  "Basislager am See (4300 m)": [
+   27.8045,
+   89.3497,
+   4335
+  ],
+  "Basislager 1988 am See": [
+   27.8045,
+   89.3497,
+   4335
+  ],
+  "Vorgeschobenes Lager unter der Südwand": [
+   27.826,
+   89.3405,
+   4900
+  ],
+  "Vorgeschobenes Lager": [
+   27.826,
+   89.3405,
+   4900
+  ],
+  "Lager 1 auf dem Schneeband (5486 m)": [
+   27.8326,
+   89.342,
+   5486
+  ],
+  "Plateau": [
+   27.8326,
+   89.342,
+   5471
+  ],
+  "Bergschrund": [
+   27.8379,
+   89.34,
+   5900
+  ],
+  "Ausstieg auf den Grat": [
+   27.841913,
+   89.337858,
+   6300
+  ],
+  "Gratausstieg": [
+   27.841913,
+   89.337858,
+   6300
+  ],
+  "Südgipfel": [
+   27.8423,
+   89.3362,
+   6600
+  ],
+  "Nordgipfel (höchster Punkt)": [
+   27.844398,
+   89.334968,
+   6662
+  ],
+  "Gipfel Jitchu Drake": [
+   27.844398,
+   89.334968,
+   6662
+  ],
+  "Basislager am See östlich des Ostgrats (4500 m)": [
+   27.837262,
+   89.367195,
+   4500
+  ],
+  "Basislager 1984 am Gletschersee östlich": [
+   27.837262,
+   89.367195,
+   4500
+  ],
+  "Col im Ostgrat (5300 m)": [
+   27.844553,
+   89.35771,
+   5430
+  ],
+  "Col im Ostgrat": [
+   27.845165,
+   89.35884,
+   5300
+  ],
+  "Südostgrat": [
+   27.8415,
+   89.3435,
+   5780
+  ],
+  "Gratzacken": [
+   27.8421,
+   89.34,
+   6055
+  ],
+  "Oberer Südostgrat": [
+   27.8421,
+   89.3378,
+   6314
+  ],
+  "Lager 1 (4800 m)": [
+   27.822519,
+   89.332165,
+   4800
+  ],
+  "Lager 2 (5600 m)": [
+   27.8313,
+   89.33,
+   5600
+  ],
+  "Lager 3 (6096 m)": [
+   27.8358,
+   89.3316,
+   6096
+  ],
+  "Biwak (6500 m)": [
+   27.841413,
+   89.335411,
+   6500
+  ],
+  "Basislager (4300 m)": [
+   27.847523,
+   89.384371,
+   4365
+  ],
+  "Lager 1 (4600 m)": [
+   27.844016,
+   89.383685,
+   4600
+  ],
+  "Lager 2 (5105 m)": [
+   27.8436,
+   89.3645,
+   5105
+  ],
+  "Umkehrpunkt über Lager 2": [
+   27.844558,
+   89.357406,
+   5464
+  ],
+  "Basislager Westseite": [
+   27.810133,
+   89.218645,
+   5100
+  ],
+  "Lager 2": [
+   27.8125,
+   89.2375,
+   5300
+  ],
+  "Fuß des Eisbruchs": [
+   27.8121,
+   89.2522,
+   5550
+  ],
+  "Südsattel": [
+   27.8112,
+   89.2592,
+   5850
+  ],
+  "Südgrat über den Seracs": [
+   27.8175,
+   89.267,
+   6650
+  ],
+  "Scharfer Gratteil": [
+   27.8222,
+   89.267,
+   7000
+  ],
+  "Fuß des Lawinenkegels": [
+   27.8106,
+   89.25113,
+   5500
+  ],
+  "Basislager am See unter der Nordwand": [
+   27.853522,
+   89.263996,
+   5252
+  ],
+  "Basislager am See": [
+   27.853522,
+   89.263996,
+   5252
+  ],
+  "Lager am heiligen See": [
+   27.853522,
+   89.263996,
+   5252
+  ],
+  "Biwak am Fuß der Nordwand": [
+   27.842765,
+   89.265194,
+   5500
+  ],
+  "Ende des Couloirs auf der Pfeilerschneide": [
+   27.837272,
+   89.264471,
+   5900
+  ],
+  "Felsriegel": [
+   27.833534,
+   89.266829,
+   6500
+  ],
+  "Kopf des Pfeilers": [
+   27.829481,
+   89.266339,
+   7050
+  ],
+  "Lager 5430 m": [
+   27.844,
+   89.2665,
+   5430
+  ],
+  "Lager auf dem Mischfelspfeiler": [
+   27.839787,
+   89.25965,
+   5900
+  ],
+  "Umkehrpunkt am Eiskamm": [
+   27.833305,
+   89.264287,
+   6500
+  ],
+  "Lager unter der Nordwand": [
+   27.844941,
+   89.27001,
+   5300
+  ],
+  "Einstieg ins Couloir": [
+   27.841,
+   89.2715,
+   5600
+  ],
+  "Couloirmitte": [
+   27.833704,
+   89.272923,
+   6350
+  ],
+  "Ostgrat": [
+   27.829029,
+   89.271912,
+   7100
+  ],
+  "Lager am Grat beim Fangzahn": [
+   27.803728,
+   89.279503,
+   5750
+  ]
+ },
+ "wegpunkte_grund": "nach NASA- und Copernicus-Gelände, Seen der Landkarte und Beschreibung der Recherche, alle Lagen geschätzt",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "abschnitt_korrektur": [
+  {
+   "route": "MM_NEU_JITCHU_DRAKE_OSTGRAT_1983",
+   "abschnitt": "Zu steil und schwierig, Abbruch",
+   "setze": {
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Linie sprang am Grat auf Nachbarfelder (Zacken), Schwierigkeit bleibt"
+  }
+ ],
+ "offen_punkte": [
+  "Jitchu Drake: Hauptgipfel auf dem höchsten Punkt des Geländes (27.8445, 89.3354), Südgipfel als Schulter 270 m südlich, wo Südwestgrat und Südostgrat zusammenlaufen. Die Recherche hatte den Hauptgipfel 0,6 km weiter nördlich, dort ist das Gelände 55 m niedriger. Geschätzt, später nachsehen.",
+  "Alle Lager beider Berge sind nach Gelände und Seen der Landkarte geschätzt (Basislager 1988 am See auf 4335 m am Gletscherende, Basislager 1984 am See auf 4420 m, Basislager Nordseite Jomolhari am See auf 5203 m).",
+  "Am Gipfelgrat beider Berge fehlen NASA-Höhen (rund 14 Prozent der Karte), dort Copernicus 30 m."
+ ]
 }

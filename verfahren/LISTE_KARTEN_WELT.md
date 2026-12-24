@@ -380,7 +380,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 238.1 Ganesh und Sringi | 6 | 668 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 239.1 Western Kokshaal-Too | 3 | 448 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 242.1 Bhutan Himalaya, Gangkhar Puensum | 2 | 390 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
-| [ ] | 243.1 Bhutan Himalaya, Jomolhari | 2 | 188 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
+| [x] | 243.1 Bhutan Himalaya, Jomolhari | 2 | 188 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 245.1 Academy of Sciences Range | 3 | 436 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 250.1 Kongur Tagh | 2 | 221 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 251.1 Kongur Shan, Muztagh Ata | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |

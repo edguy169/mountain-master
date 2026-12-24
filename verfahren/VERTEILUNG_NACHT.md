@@ -355,7 +355,7 @@ Er steht im Auftrag des Auftraggebers. Als eine Zeile `Authorization: Bearer <Sc
 - [ ] 106.1 Nanda Devi und Kumaon, 1126 km²
 - [x] 107.1 Garhwal Himalaya, Panchachuli II, 113 km²
 - [x] 242.1 Bhutan Himalaya, Gangkhar Puensum, 390 km²
-- [ ] 243.1 Bhutan Himalaya, Jomolhari, 188 km²
+- [x] 243.1 Bhutan Himalaya, Jomolhari, 188 km²
 - [ ] 292.1 Namcha Barwa Himal, 113 km²
 - [ ] 272.1 Gangdise / Kailash Range, 113 km²
 - [ ] 135.1 Daxue Mountains, 723 km²
