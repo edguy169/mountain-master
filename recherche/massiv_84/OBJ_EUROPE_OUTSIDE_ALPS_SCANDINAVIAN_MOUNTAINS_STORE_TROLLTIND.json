@@ -1,0 +1,1553 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_STORE_TROLLTIND",
+ "name": "Store Trolltind",
+ "hoehe": 1788,
+ "lat": 62.48626,
+ "lon": 7.71891,
+ "gestein": [
+  {
+   "was": "Trollwand",
+   "gestein": "Gneis",
+   "fest": "brüchig",
+   "quelle": "https://www.thecrag.com/en/climbing/norway/romsdal/area/5325869961"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Trollryggen",
+   "lat": 62.48032,
+   "lon": 7.73051,
+   "z": 1725,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "gipfel",
+   "name": "Nordre Trolltinden",
+   "lat": 62.49022,
+   "lon": 7.72518,
+   "z": 1482,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "scharte",
+   "name": "Stabbeskaret",
+   "lat": 62.47473,
+   "lon": 7.73757,
+   "z": 1404,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "ort",
+   "name": "Øver-Fiva",
+   "lat": 62.50051,
+   "lon": 7.76062,
+   "z": 17,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "markant",
+   "name": "Bruraskaret",
+   "lat": 62.4822,
+   "lon": 7.719,
+   "z": 1460,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.klikk.no/reportasje/guidetur-til-store-trolltind-6956904"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_STORE_TROLLTIND_NORMAL_SUMMIT_ROUTE",
+   "name": "Normalweg von Stigrøra über das Bruraskaret",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Bergtour mit leichter Kletterei",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Stigrøra am Trollstigplatået",
+     "lat": 62.4533,
+     "lon": 7.66368,
+     "z": 696,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stigbotn",
+     "lat": 62.462,
+     "lon": 7.69,
+     "z": 990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Frokostplassen",
+     "lat": 62.474,
+     "lon": 7.712,
+     "z": 1066,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bruraskaret",
+     "lat": 62.4822,
+     "lon": 7.719,
+     "z": 1460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Store Trolltinden",
+     "lat": 62.48626,
+     "lon": 7.71891,
+     "z": 1788,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Stufen und Pfad nach Stigbotn",
+     "von_z": 696,
+     "bis_z": 990,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.klikk.no/reportasje/guidetur-til-store-trolltind-6956904"
+    },
+    {
+     "name": "Grobes Geröll bis Frokostplassen",
+     "von_z": 990,
+     "bis_z": 1066,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.klikk.no/reportasje/guidetur-til-store-trolltind-6956904"
+    },
+    {
+     "name": "Geröll und ausgesetzter Weg ins Bruraskaret",
+     "von_z": 1066,
+     "bis_z": 1460,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://www.klikk.no/reportasje/guidetur-til-store-trolltind-6956904"
+    },
+    {
+     "name": "Markierte Rinne und loser Gratstein zum Gipfel",
+     "von_z": 1460,
+     "bis_z": 1788,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.klikk.no/reportasje/guidetur-til-store-trolltind-6956904"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.klikk.no/reportasje/guidetur-til-store-trolltind-6956904",
+    "https://www.jotunheimenarr.no/romsdalen/store-trolltind",
+    "https://www.villeverma.no/guiding/klatrehistorie/store-trolltind.html"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.klikk.no/reportasje/guidetur-til-store-trolltind-6956904 (Guidetur Store Trolltind)",
+    "Seite geöffnet: https://www.jotunheimenarr.no/romsdalen/store-trolltind (Normalruta)",
+    "Store Trolltind normalvei Fiva ruta Trollryggen klatring Trollveggen førstebestigning"
+   ],
+   "offen": "Rund 1160 bis 1200 Höhenmeter, 7 bis 10 Stunden. Die Erstbesteigung 1882 (Carl Hall, Mathias Soggemoen, John Venge) ging einen anderen Weg. Jahr des Normalwegs nicht gefunden."
+  },
+  {
+   "id": "ROUTE_STORE_TROLLTIND_FIVA_ROUTE",
+   "name": "Fiva-Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1931,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Arne Randers Heen, Eirik Heen",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Norwegisch 4",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Øver-Fiva",
+     "lat": 62.50051,
+     "lon": 7.76062,
+     "z": 17,
+     "genau": "belegt"
+    },
+    {
+     "name": "Grashänge und Platten",
+     "lat": 62.49,
+     "lon": 7.735,
+     "z": 515,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Rinne",
+     "lat": 62.4873,
+     "lon": 7.7265,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinnenausstieg südlich des Gipfels",
+     "lat": 62.4852,
+     "lon": 7.7195,
+     "z": 1708,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Store Trolltinden",
+     "lat": 62.48626,
+     "lon": 7.71891,
+     "z": 1788,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grasige Platten",
+     "von_z": 17,
+     "bis_z": 515,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/store-trolltind-fiva-route-first-ski-descent/"
+    },
+    {
+     "name": "Unterer Teil der großen Rinne",
+     "von_z": 515,
+     "bis_z": 1000,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/store-trolltind-fiva-route-first-ski-descent/"
+    },
+    {
+     "name": "Oberer Teil der Rinne oder die Rippen daneben",
+     "von_z": 1000,
+     "bis_z": 1708,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/store-trolltind-fiva-route-first-ski-descent/"
+    },
+    {
+     "name": "Südostgrat zum Gipfel",
+     "von_z": 1708,
+     "bis_z": 1788,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/store-trolltind-fiva-route-first-ski-descent/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/store-trolltind-fiva-route-first-ski-descent/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%20183-186%20Heen%20Trollryggen.pdf",
+    "https://www.klikk.no/reportasje/guidetur-til-store-trolltind-6956904"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/store-trolltind-fiva-route-first-ski-descent/ (Fiva Route)",
+    "Seite geöffnet: https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%20183-186%20Heen%20Trollryggen.pdf (Rinne südlich des Store Trolltind, 1931)",
+    "Seite geöffnet: https://www.klikk.no/reportasje/guidetur-til-store-trolltind-6956904 (Fiva-Rinne)",
+    "Store Trolltind normalvei Fiva ruta Trollryggen klatring Trollveggen førstebestigning"
+   ],
+   "offen": "Rund 1550 Meter, erstmals am 16. August 1931. Linie in der Rinne geschätzt."
+  },
+  {
+   "id": "ROUTE_STORE_TROLLTIND_TROLL_WALL_NORWEGIAN_ROUTE",
+   "name": "Trollwand: Norwegische Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Ole Daniel Enersen, Leif Norman Patterson, Odd Eliassen, Jon Teigland",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.9 A3",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Norweger-Einstieg",
+     "lat": 62.4828,
+     "lon": 7.7315,
+     "z": 620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneidungssystem unten",
+     "lat": 62.4822,
+     "lon": 7.7295,
+     "z": 950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinnensystem oben",
+     "lat": 62.4815,
+     "lon": 7.7285,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg nahe Trollryggen",
+     "lat": 62.48075,
+     "lon": 7.729,
+     "z": 1700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unteres Verschneidungssystem im linken Wandteil",
+     "von_z": 620,
+     "bis_z": 950,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.bigwalls.net/climb/Troll.html"
+    },
+    {
+     "name": "Verschneidungen und Rinnen in der Wandmitte",
+     "von_z": 950,
+     "bis_z": 1350,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.bigwalls.net/climb/Troll.html"
+    },
+    {
+     "name": "Oberes Rinnensystem",
+     "von_z": 1350,
+     "bis_z": 1700,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.bigwalls.net/climb/Troll.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bigwalls.net/climb/Troll.html",
+    "https://www.tinderangel.no/romsdalsalpene-trollveggen-romsdalshorn-og-norsk-klatrehistories-fodested/",
+    "https://alpinist.com/climbing-notes/trollveggen/"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.bigwalls.net/climb/Troll.html (Norwegian Route)",
+    "Seite geöffnet: https://www.tinderangel.no/romsdalsalpene-trollveggen-romsdalshorn-og-norsk-klatrehistories-fodested/ (Norskeruta)",
+    "Trollveggen Franske ruta 1967 direttissima Frenchmen first ascent line Norwegian route 1965 description pitches Great Wall",
+    "Trollveggen Norwegian route 1965 Enersen line Great Wall Traverse Rimmon route description ramp Narrow Slab"
+   ],
+   "offen": "Linker, höherer Wandteil, 1200 bis 1300 Meter, etwa 14 Tage. Einen Tag vor dem britischen Team fertig. Linie geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_STORE_TROLLTIND_TROLL_WALL_FRENCH_DIRECTISSIME",
+   "name": "Trollwand: Französische Direttissima",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1967,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Yves Boussard, Jérôme Brunet, Patrick Cordier, Claude Deck, Jean Fréhel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Norwegisch 6+ A4",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Franzosen-Einstieg",
+     "lat": 62.4836,
+     "lon": 7.731,
+     "z": 630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilster Wandteil unten",
+     "lat": 62.4829,
+     "lon": 7.7288,
+     "z": 950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Wand in der Mitte",
+     "lat": 62.4822,
+     "lon": 7.727,
+     "z": 1320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Franzosen",
+     "lat": 62.4817,
+     "lon": 7.7263,
+     "z": 1660,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel in die steile Wandmitte",
+     "von_z": 630,
+     "bis_z": 950,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12201022801/Europe-Norway-Romsdal-Trollveggen-French-Route-First-Free-Ascent"
+    },
+    {
+     "name": "Überhängende Mitte, viel künstliche Kletterei",
+     "von_z": 950,
+     "bis_z": 1320,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12201022801/Europe-Norway-Romsdal-Trollveggen-French-Route-First-Free-Ascent"
+    },
+    {
+     "name": "Obere Wand zum Grat",
+     "von_z": 1320,
+     "bis_z": 1660,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12201022801/Europe-Norway-Romsdal-Trollveggen-French-Route-First-Free-Ascent"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-north-face-direct-of-sondre-trolltind/",
+    "https://www.bigwalls.net/climb/Troll.html",
+    "https://www.nordge.fr/en/face-a-face/trollveggen-et-patrick-cordier/"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/the-north-face-direct-of-sondre-trolltind/ (French route)",
+    "Seite geöffnet: https://www.bigwalls.net/climb/Troll.html (French Route)",
+    "Trollveggen Franske ruta 1967 direttissima Frenchmen first ascent line Norwegian route 1965 description pitches Great Wall"
+   ],
+   "offen": "Gerade Linie durch den höchsten Wandteil, 37 Längen, vom 22. Juli bis 10. August 1967 mit Fixseilen. Erst Jahrzehnte später ganz frei (Sindre und Ole Johan Sæther). Linie geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_STORE_TROLLTIND_TROLL_WALL_RIMMON_ROUTE",
+   "name": "Trollwand: Rimmon-Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Tony Howard, John Amatt, Bill Tweedale",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Norwegisch 6+, ursprünglich mit künstlicher Kletterei",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rimmon-Einstieg",
+     "lat": 62.4854,
+     "lon": 7.7302,
+     "z": 630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmale Platte",
+     "lat": 62.4845,
+     "lon": 7.7285,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zentrales Becken",
+     "lat": 62.4838,
+     "lon": 7.7262,
+     "z": 1120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grauer Diedro",
+     "lat": 62.4832,
+     "lon": 7.7245,
+     "z": 1330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Westgrat",
+     "lat": 62.4828,
+     "lon": 7.7225,
+     "z": 1650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schmale Platte schräg nach oben",
+     "von_z": 630,
+     "bis_z": 900,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%2098-102%20Amatt%20Trollryggen.pdf"
+    },
+    {
+     "name": "Steile Platte im Becken, ein Seilzugquergang",
+     "von_z": 900,
+     "bis_z": 1120,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%2098-102%20Amatt%20Trollryggen.pdf"
+    },
+    {
+     "name": "Grauer Diedro, 55 Meter mit Haken",
+     "von_z": 1120,
+     "bis_z": 1330,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%2098-102%20Amatt%20Trollryggen.pdf"
+    },
+    {
+     "name": "Obere Wand und 300 Meter Gipfelrinne",
+     "von_z": 1330,
+     "bis_z": 1650,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%2098-102%20Amatt%20Trollryggen.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%2098-102%20Amatt%20Trollryggen.pdf",
+    "https://en.wikipedia.org/wiki/Troll_Wall",
+    "https://www.tinderangel.no/romsdalsalpene-trollveggen-romsdalshorn-og-norsk-klatrehistories-fodested/"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.alpinejournal.org.uk/Contents/Contents_1966_files/AJ%201966%2098-102%20Amatt%20Trollryggen.pdf (North Wall of Trollryggen, Amatt)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Troll_Wall (Rimmon Route)",
+    "Seite geöffnet: https://www.tinderangel.no/romsdalsalpene-trollveggen-romsdalshorn-og-norsk-klatrehistories-fodested/ (Rimmonruta)",
+    "Trollveggen Norwegian route 1965 Enersen line Great Wall Traverse Rimmon route description ramp Narrow Slab"
+   ],
+   "offen": "Mittlerer Wandteil, rund 950 Meter, 19. bis 24. Juli 1965. 1979 erstmals frei. Steinschlag 1998 zerstörte fünf Längen. Linie geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_STORE_TROLLTIND_TROLL_WALL_ARCH_WALL",
+   "name": "Trollwand: Arch Wall",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1972,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Ed Drummond, Hugh Drummond",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "A4+, frei 7- bis 8-",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Arch-Wall-Einstieg",
+     "lat": 62.4848,
+     "lon": 7.7308,
+     "z": 640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Bogen",
+     "lat": 62.4842,
+     "lon": 7.7282,
+     "z": 950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilwand über dem Bogen",
+     "lat": 62.4834,
+     "lon": 7.7262,
+     "z": 1300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Arch Wall",
+     "lat": 62.4826,
+     "lon": 7.724,
+     "z": 1650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse zum großen Bogen",
+     "von_z": 640,
+     "bis_z": 950,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Troll_Wall"
+    },
+    {
+     "name": "Überhängender Bogen",
+     "von_z": 950,
+     "bis_z": 1300,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Troll_Wall"
+    },
+    {
+     "name": "Obere Steilwand",
+     "von_z": 1300,
+     "bis_z": 1650,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Troll_Wall"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Troll_Wall",
+    "https://www.bigwalls.net/climb/Troll.html"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Troll_Wall (Arch Wall)",
+    "Seite geöffnet: https://www.bigwalls.net/climb/Troll.html (Arch Wall)",
+    "Trollveggen Russian route 1997 Koshelenko Ruchkin Troll Wall new route description pitches A4"
+   ],
+   "offen": "Rund 1200 Meter, 37 Längen, 20 Tage. 2010 erstmals frei. Steilster Wandteil, Linie geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_STORE_TROLLTIND_TROLL_WALL_RUSSIAN_ROUTE",
+   "name": "Trollwand: Russische Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1997,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Juri Koschelenko, Alexander Rutschkin",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.10 A4",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Russen-Einstieg",
+     "lat": 62.4842,
+     "lon": 7.731,
+     "z": 630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischen Franzosen und Arch Wall",
+     "lat": 62.4834,
+     "lon": 7.7282,
+     "z": 950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kreuzung mit den Nachbarrouten",
+     "lat": 62.4826,
+     "lon": 7.7267,
+     "z": 1310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg rechts der Französischen",
+     "lat": 62.4819,
+     "lon": 7.7252,
+     "z": 1650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse mit Gras und Moos",
+     "von_z": 630,
+     "bis_z": 950,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/europe-norway-troll-wall-the-russian-route-and-baltica/"
+    },
+    {
+     "name": "Überhängende Hauptwand",
+     "von_z": 950,
+     "bis_z": 1310,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/europe-norway-troll-wall-the-russian-route-and-baltica/"
+    },
+    {
+     "name": "Ausstiegswand",
+     "von_z": 1310,
+     "bis_z": 1650,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/europe-norway-troll-wall-the-russian-route-and-baltica/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/europe-norway-troll-wall-the-russian-route-and-baltica/",
+    "https://www.adventuretravel.ru/alex/eng/troll.html",
+    "https://www.thecrag.com/en/climbing/norway/romsdal/area/5325869961"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/europe-norway-troll-wall-the-russian-route-and-baltica/ (Russian Route)",
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/norway/romsdal/area/5325869961 (Russerruta)",
+    "Trollveggen Russian route 1997 Koshelenko Ruchkin Troll Wall new route description pitches A4"
+   ],
+   "offen": "Rund 1100 Meter, Juli 1997, achteinhalb Tage, zwischen Französischer Route und Arch Wall. Linie geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_STORE_TROLLTIND_BALTICA",
+   "name": "Trollwand: Baltica",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1997,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Alexander Odinzow, Igor Potankin",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.11- A3+",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß des linken Pfeilers",
+     "lat": 62.4824,
+     "lon": 7.732,
+     "z": 630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des 600-Meter-Pfeilers",
+     "lat": 62.4829,
+     "lon": 7.7298,
+     "z": 1220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräg nach rechts in der Hauptwand",
+     "lat": 62.4836,
+     "lon": 7.727,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Baltica",
+     "lat": 62.4831,
+     "lon": 7.7233,
+     "z": 1650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Loser Pfeiler, neun Längen",
+     "von_z": 630,
+     "bis_z": 1220,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/europe-norway-troll-wall-the-russian-route-and-baltica/"
+    },
+    {
+     "name": "Schräg nach rechts über die Norwegische Route",
+     "von_z": 1220,
+     "bis_z": 1420,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/europe-norway-troll-wall-the-russian-route-and-baltica/"
+    },
+    {
+     "name": "Obere Wand über die Arch Wall hinweg",
+     "von_z": 1420,
+     "bis_z": 1650,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/europe-norway-troll-wall-the-russian-route-and-baltica/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/europe-norway-troll-wall-the-russian-route-and-baltica/",
+    "https://alpinist.com/climbing-notes/trollveggen/"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/europe-norway-troll-wall-the-russian-route-and-baltica/ (Baltica)",
+    "Trollveggen Russian route 1997 Koshelenko Ruchkin Troll Wall new route description pitches A4"
+   ],
+   "offen": "Rund 1300 Meter, 1. bis 8. August 1997, schräg von links nach rechts. Linie geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_STORE_TROLLTIND_DOD_AT_ALLA",
+   "name": "Trollwand: Død åt Alla",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1986,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Aslak Aastorp, Øyvind Vadla, Bernt Pedersen, Øystein Bardsnes",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.11 A4",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Zustiegsrampe",
+     "lat": 62.4864,
+     "lon": 7.73,
+     "z": 640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der 400-Meter-Rampe",
+     "lat": 62.4859,
+     "lon": 7.726,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhängendes Risssystem",
+     "lat": 62.4853,
+     "lon": 7.723,
+     "z": 1330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am rechten Wandrand",
+     "lat": 62.4846,
+     "lon": 7.7205,
+     "z": 1640,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rampe zum Wandfuß",
+     "von_z": 640,
+     "bis_z": 1000,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.bigwalls.net/climb/Troll.html"
+    },
+    {
+     "name": "Überhängender Riss",
+     "von_z": 1000,
+     "bis_z": 1330,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.bigwalls.net/climb/Troll.html"
+    },
+    {
+     "name": "Verschneidungen am rechten Rand",
+     "von_z": 1330,
+     "bis_z": 1640,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.bigwalls.net/climb/Troll.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bigwalls.net/climb/Troll.html",
+    "https://www.thecrag.com/en/climbing/norway/romsdal/area/5325869961"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.bigwalls.net/climb/Troll.html (Dod At Alla)",
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/norway/romsdal/area/5325869961 (Død At Alla)"
+   ],
+   "offen": "Winter 1986, 600 Meter Wand nach 400 Meter Rampe am rechten Wandrand. Linie geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_STORE_TROLLTIND_TROLLRYGGEN",
+   "name": "Trollryggen (Ostpfeiler) von Fiva",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1958,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Arne Randers Heen, Ralph Høibakk",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Norwegisch 6 (ED)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Fiva-Hof",
+     "lat": 62.50051,
+     "lon": 7.76062,
+     "z": 17,
+     "genau": "belegt"
+    },
+    {
+     "name": "Grasband unter dem Riss",
+     "lat": 62.4845,
+     "lon": 7.743,
+     "z": 600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "8-Meter-Riss (Schlüsselstelle)",
+     "lat": 62.483,
+     "lon": 7.738,
+     "z": 800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelpfeiler mit glatten Platten",
+     "lat": 62.4817,
+     "lon": 7.7345,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegsrinne",
+     "lat": 62.4809,
+     "lon": 7.732,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Trollryggen",
+     "lat": 62.48032,
+     "lon": 7.73051,
+     "z": 1725,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Grasband",
+     "von_z": 17,
+     "bis_z": 600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%20183-186%20Heen%20Trollryggen.pdf"
+    },
+    {
+     "name": "Senkrechter Riss und Überhang",
+     "von_z": 600,
+     "bis_z": 800,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%20183-186%20Heen%20Trollryggen.pdf"
+    },
+    {
+     "name": "Grasgalerie und Fels nach links und rechts",
+     "von_z": 800,
+     "bis_z": 1150,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%20183-186%20Heen%20Trollryggen.pdf"
+    },
+    {
+     "name": "Glatte Platten am Mittelpfeiler",
+     "von_z": 1150,
+     "bis_z": 1500,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%20183-186%20Heen%20Trollryggen.pdf"
+    },
+    {
+     "name": "Rinne mit Überhang am Fuß",
+     "von_z": 1500,
+     "bis_z": 1725,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%20183-186%20Heen%20Trollryggen.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%20183-186%20Heen%20Trollryggen.pdf",
+    "https://www.tinderangel.no/romsdalsalpene-trollveggen-romsdalshorn-og-norsk-klatrehistories-fodested/"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.alpinejournal.org.uk/Contents/Contents_1959_files/AJ64%201959%20183-186%20Heen%20Trollryggen.pdf (Trollryggen from Romsdal)",
+    "Seite geöffnet: https://www.tinderangel.no/romsdalsalpene-trollveggen-romsdalshorn-og-norsk-klatrehistories-fodested/ (Trollryggen)",
+    "Trollryggen 1958 Arne Randers Heen Ralph Høibakk rute beskrivelse taulengder gradering"
+   ],
+   "offen": "Sehr langer Weg (rund 3,5 km), 2. und 3. September 1958 mit einem Biwak. Endet auf dem Trollryggen (1742 m), nicht auf dem Store Trolltind. Linie geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_STORE_TROLLTIND_LEICHTESTER_WEG",
+   "name": "Leichtester Weg von Stigrøra",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Bergtour mit leichter Kletterei",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Stigrøra am Trollstigplatået",
+     "lat": 62.4533,
+     "lon": 7.66368,
+     "z": 696,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stigbotn",
+     "lat": 62.462,
+     "lon": 7.69,
+     "z": 990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Frokostplassen",
+     "lat": 62.474,
+     "lon": 7.712,
+     "z": 1066,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bruraskaret",
+     "lat": 62.4822,
+     "lon": 7.719,
+     "z": 1460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Store Trolltinden",
+     "lat": 62.48626,
+     "lon": 7.71891,
+     "z": 1788,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Stufen und Pfad nach Stigbotn",
+     "von_z": 696,
+     "bis_z": 990,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.klikk.no/reportasje/guidetur-til-store-trolltind-6956904"
+    },
+    {
+     "name": "Grobes Geröll bis Frokostplassen",
+     "von_z": 990,
+     "bis_z": 1066,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.klikk.no/reportasje/guidetur-til-store-trolltind-6956904"
+    },
+    {
+     "name": "Geröll und ausgesetzter Weg ins Bruraskaret",
+     "von_z": 1066,
+     "bis_z": 1460,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://www.klikk.no/reportasje/guidetur-til-store-trolltind-6956904"
+    },
+    {
+     "name": "Markierte Rinne und loser Gratstein zum Gipfel",
+     "von_z": 1460,
+     "bis_z": 1788,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.klikk.no/reportasje/guidetur-til-store-trolltind-6956904"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.klikk.no/reportasje/guidetur-til-store-trolltind-6956904",
+    "https://www.jotunheimenarr.no/romsdalen/store-trolltind"
+   ],
+   "gesucht": [],
+   "offen": "Gleich wie der Normalweg.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_STORE_TROLLTIND_NORMAL_SUMMIT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_STORE_TROLLTIND_ABSTIEG",
+   "name": "Abstieg nach Stigrøra",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Stigrøra am Trollstigplatået",
+     "lat": 62.4533,
+     "lon": 7.66368,
+     "z": 696,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stigbotn",
+     "lat": 62.462,
+     "lon": 7.69,
+     "z": 990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Frokostplassen",
+     "lat": 62.474,
+     "lon": 7.712,
+     "z": 1066,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bruraskaret",
+     "lat": 62.4822,
+     "lon": 7.719,
+     "z": 1460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Store Trolltinden",
+     "lat": 62.48626,
+     "lon": 7.71891,
+     "z": 1788,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Stufen und Pfad nach Stigbotn",
+     "von_z": 696,
+     "bis_z": 990,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.klikk.no/reportasje/guidetur-til-store-trolltind-6956904"
+    },
+    {
+     "name": "Grobes Geröll bis Frokostplassen",
+     "von_z": 990,
+     "bis_z": 1066,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.klikk.no/reportasje/guidetur-til-store-trolltind-6956904"
+    },
+    {
+     "name": "Geröll und ausgesetzter Weg ins Bruraskaret",
+     "von_z": 1066,
+     "bis_z": 1460,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://www.klikk.no/reportasje/guidetur-til-store-trolltind-6956904"
+    },
+    {
+     "name": "Markierte Rinne und loser Gratstein zum Gipfel",
+     "von_z": 1460,
+     "bis_z": 1788,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.klikk.no/reportasje/guidetur-til-store-trolltind-6956904"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.klikk.no/reportasje/guidetur-til-store-trolltind-6956904"
+   ],
+   "gesucht": [],
+   "offen": "Rückweg auf dem Aufstiegsweg.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_STORE_TROLLTIND_NORMAL_SUMMIT_ROUTE"
+  }
+ ]
+}
