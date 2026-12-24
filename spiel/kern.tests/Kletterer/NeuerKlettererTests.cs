@@ -171,6 +171,37 @@ public static class NeuerKlettererTests
     }
 
     [Pruefung]
+    public static void In_Nepal_sind_zwei_von_drei_Kletterern_Sherpas()
+    {
+        // P207: 90 % von ihnen wohnen im Khumbu, der Rest in Kathmandu. In Indien wohnen sie alle in Darjeeling
+        var kern = KletterHilfe.Neu(26); var r = new Zufall(6);
+        int nepal = 0, sherpas = 0, khumbu = 0, kathmandu = 0, indien = 0, darjeeling = 0;
+        for (int i = 0; i < 400000 && nepal < 6000; i++)
+        {
+            var n = new NeuerKletterer(kern.Anlage, kern.Kartei); n.WuerfleHeimat(r);
+            if (n.Land == "INDIAN" && n.Sherpa) { indien++; if (n.Heimat == "Darjeeling") darjeeling++; }
+            if (n.Land != "NEPALESE") continue;
+            nepal++; if (!n.Sherpa) continue;
+            sherpas++; if (n.Heimat.Contains("KHUMBU")) khumbu++; if (n.Heimat == "Kathmandu") kathmandu++;
+        }
+        Ist.Wahr(Math.Abs(sherpas / (double)nepal - .67) < .025, $"zwei von drei, gefunden {sherpas} von {nepal}"); Ist.Wahr(Math.Abs(khumbu / (double)sherpas - .9) < .02, $"90 % aus dem Khumbu, gefunden {khumbu} von {sherpas}");
+        Ist.Gleich(sherpas, khumbu + kathmandu, "der Rest wohnt in Kathmandu"); Ist.Wahr(indien > 300 && darjeeling == indien, $"in Indien alle in Darjeeling, {darjeeling} von {indien}");
+    }
+
+    [Pruefung]
+    public static void Junge_Sherpas_haben_schon_30_bis_65_Punkte()
+    {
+        var a = KletterHilfe.Kern.Anlage; var r = new Zufall(7);
+        foreach (int alter in new[] { 18, 19, 20, 21, 22, 23 })
+        {
+            var zahl = Enumerable.Range(0, 4000).Select(_ => a.WuerflePunkte(r, "NEPALESE", true, alter, 1963)).GroupBy(p => p).ToDictionary(g => g.Key, g => g.Count());
+            if (alter < 20) { Ist.Folge(new[] { 20, 30 }, zahl.Keys.Order().ToArray(), $"mit {alter} 20 oder 30"); continue; }
+            Ist.Folge(new[] { 30, 40, 50, 65 }, zahl.Keys.Order().ToArray(), $"mit {alter} 30 bis 65"); Ist.Wahr(zahl[30] > zahl[40] && zahl[40] > zahl[50] && zahl[50] > zahl[65] && zahl[65] > 200, "je mehr, desto seltener");
+            Ist.Folge(new[] { 20, 30, 40, 50, 65 }, Startregeln.Punkte("NEPALESE", true, alter, 1963), "der Spieler darf auch 20 wählen (P186)");
+        }
+    }
+
+    [Pruefung]
     public static void In_Darjeeling_wird_gut_die_Haelfte_Sherpa()
     {
         var kern = KletterHilfe.Neu(25);

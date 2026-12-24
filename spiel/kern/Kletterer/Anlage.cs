@@ -58,6 +58,11 @@ public sealed class Anlage
             _ortsName[id] = name;
         }
 
+        // Orte stehen dort mit ihrem kurzen Namen, "Khumbu" ist die Region "Khumbu / Mahalangur Himal"
+        var sherpas = daten("eigenschaften_verteilung").GetProperty("sherpas"); _sherpaAnteil = sherpas.GetProperty("anteil_nepal").GetDouble();
+        var orte = sherpas.GetProperty("wohnort_nepal").EnumerateObject().ToArray();
+        _sherpaOrte = (orte.Select(o => _regionen["NEPALESE"].FirstOrDefault(x => x.Name.StartsWith(o.Name, StringComparison.Ordinal))?.Id ?? o.Name).ToArray(), orte.Select(o => o.Value.GetDouble()).ToArray());
+
         foreach (var p in daten("gesichter_auswahl").GetProperty("gesichter").EnumerateObject())
             _gesichter[p.Name] = p.Value.EnumerateArray().Select(g => (g.GetProperty("seed").GetInt64(), g.GetProperty("mager").GetDouble())).ToArray();
 
@@ -134,6 +139,20 @@ public sealed class Anlage
         return r.Choices(regionen!, regionen!.Select(x => x.Gewicht).ToList())[0].Id;
     }
 
+    /// <summary>
+    /// Wo jemand aus diesem Land herkommt und ob er Sherpa ist (P207). In Nepal steht zuerst fest, ob er Sherpa ist, zwei von drei sind es, und danach der Ort.
+    /// In Indien wohnen alle Sherpas in Darjeeling. Null heißt, hier entscheiden die Anteile am Ort.
+    /// </summary>
+    public (string Ort, bool? Sherpa) WuerfleHeimat(Zufall r, string land)
+    {
+        if (land == "NEPALESE") return r.Random() < _sherpaAnteil ? (r.Choices(_sherpaOrte.Was, _sherpaOrte.Gewichte)[0], true) : (WuerfleOrt(r, land), false);
+        string ort = WuerfleOrt(r, land);
+        return (ort, land == "INDIAN" && ort != SherpaOrtIndien ? false : null);
+    }
+    private const string SherpaOrtIndien = "Darjeeling";
+    private readonly double _sherpaAnteil;
+    private readonly (string[] Was, double[] Gewichte) _sherpaOrte;
+
     /// <summary>Talentstufe (Anteile 40, 30, 20, 9, 1) mit den Ausnahmen aus dem Konzept.</summary>
     public Talentstufe WuerfleTalentstufe(Zufall r, string land, bool sherpa, int alter, int jahr)
     {
@@ -151,6 +170,8 @@ public sealed class Anlage
         var erlaubt = Startregeln.Punkte(land, sherpa, alter, jahr);
         double Anteil(int p) => alter < 20
             ? p switch { 14 => 17, 20 => 33, 30 => 50, _ => 0 }
+            // 65 gibt es in diesem Alter nur bei Sherpas. Annahme: so oft wie sonst mit 24 bis 26 (Spalte der Tabelle, 43, 29, 14 und 9 %)
+            : sherpa ? p switch { 30 => 43, 40 => 29, 50 => 14, 65 => 9, _ => 0 }
             : p switch { 20 => 25, 30 => 38, 40 => 25, 50 => 12, _ => 0 };
         return r.Choices(erlaubt, erlaubt.Select(Anteil).ToList())[0];
     }

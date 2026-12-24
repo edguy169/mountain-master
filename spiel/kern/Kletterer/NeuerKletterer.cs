@@ -152,10 +152,11 @@ public sealed class NeuerKletterer
     public void WuerfleHeimat(Zufall r)
     {
         string land = _wieAndere ? _a.WuerfleLandNachAnteil(r, Jahr) : r.Choice(_a.Laender.Where(l => Startregeln.Aufnahme(l, Jahr)).ToList());
-        SetzeHeimat(land, _a.WuerfleOrt(r, land));
+        var (ort, sherpa) = _a.WuerfleHeimat(r, land);
+        SetzeHeimat(land, ort);
         Alter = r.Choice(AlterWahl);
         var anteile = _a.Namen.Anteile(Land, Heimat, Math.Max(Startregeln.ErstesJahr, Jahr - Alter + 18));
-        SherpaGewaehlt = anteile.TryGetValue(Namen.Sherpa, out double s) && r.Random() * anteile.Values.Sum() < s;
+        SherpaGewaehlt = sherpa ?? anteile.TryGetValue(Namen.Sherpa, out double s) && r.Random() * anteile.Values.Sum() < s;
     }
 
     /// <summary>
