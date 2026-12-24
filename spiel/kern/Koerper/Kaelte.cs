@@ -7,7 +7,7 @@ public sealed partial class Koerperregeln
 {
     private double[] _kaltUnter = null!, _frostTage = null!, _unterkuehltAb = null!;
     private double[] _frostBewegung = null!, _frostFrei = null!, _frostZelt = null!;
-    private double[][] _kuehlt = null!;
+    private double[][] _kuehlt = null!; private double _sackBisGrad, _sackJeStunde;
     private double _frostHoch, _frostHochAb, _frostErschoepft, _frostNass, _handschuh, _kunststoff, _haende, _frostGlueckVon, _frostGlueckBis, _taubAb, _warmJeStunde, _kuehltErschoepft, _kuehltNass, _warmesLager, _todBei100;
     private double[] _erfrorenAb = null!;
     private int _kunststoffAb;
@@ -31,6 +31,7 @@ public sealed partial class Koerperregeln
         _frostTage = L(d, "frost_heilt_tage"); _warmJeStunde = Z(d, "warm_werden_je_stunde");
         var k = d.GetProperty("kuehlt_je_stunde");
         _kuehlt = new[] { L(k, "unterwegs"), L(k, "biwaksack"), L(k, "im_freien"), L(k, "zelt"), Enumerable.Repeat(Z(d, "warmes_lager_je_stunde"), 5).ToArray() };
+        var sa = d.GetProperty("zelt_mit_schlafsack"); _sackBisGrad = Z(sa, "bis_grad"); _sackJeStunde = Z(sa, "je_stunde");
         var km = d.GetProperty("kuehlt_mal");
         _kuehltErschoepft = Z(km, "erschoepft"); _kuehltNass = Z(km, "nass");
         _warmesLager = Z(d, "warmes_lager_je_stunde");
@@ -45,10 +46,13 @@ public sealed partial class Koerperregeln
         return i;
     }
 
+    /// <summary>Im Zelt und in der Schneehöhle weht kein Wind, dort zählt nur, wie kalt die Luft ist (P63, entschieden 24.12.2026). Sonst zählt die gefühlte Temperatur.</summary>
+    private int ZeileAn(Kaelteort ort, in Umgebung u) => Zeile(ort == Kaelteort.Zelt ? u.Grad : u.Gefuehlt);
+
     /// <summary>Frostpunkte der Füße je Stunde, hier und jetzt. Null heißt, sie bleiben warm. Hände sammeln halb so viele, eine ohne Handschuh viermal so viele.</summary>
     public double FrostJeStunde(Koerper k, Kaelteort ort, in Umgebung u, bool flasche, bool haende = false, bool trockenerSack = false)
     {
-        int z = Zeile(u.Gefuehlt);
+        int z = ZeileAn(ort, u);
         double p = ort switch { Kaelteort.Unterwegs => _frostBewegung[z], Kaelteort.ImFreien => _frostFrei[z], Kaelteort.Biwaksack => _frostFrei[Math.Max(0, z - 1)], Kaelteort.Zelt => _frostZelt[z], _ => 0 };
         if (p == 0) return 0;
         if (u.Hoehe > _frostHochAb && !flasche) p *= _frostHoch;
@@ -60,9 +64,11 @@ public sealed partial class Koerperregeln
     }
 
     /// <summary>Wie schnell der ganze Körper auskühlt, je Stunde. Unter null wird er wärmer.</summary>
-    public double AuskuehlenJeStunde(Koerper k, Kaelteort ort, in Umgebung u, bool trockenerSack = false)
+    /// <param name="imSack">Er liegt im Zelt oder in der Schneehöhle im Schlafsack und hat Essen und Gas. Dann wird ihm bis minus 40 Grad normal warm. Einen passenden Schlafsack hat jede Expedition und Polartour dabei.</param>
+    public double AuskuehlenJeStunde(Koerper k, Kaelteort ort, in Umgebung u, bool trockenerSack = false, bool imSack = false)
     {
-        double v = _kuehlt[(int)ort][Zeile(u.Gefuehlt)];
+        if (imSack && ort == Kaelteort.Zelt && u.Grad >= _sackBisGrad) return _sackJeStunde;
+        double v = _kuehlt[(int)ort][ZeileAn(ort, u)];
         if (v <= 0) return v;
         if (k.Energie < _erschoepftUnter) v *= _kuehltErschoepft;
         if ((u.Nass || k.Durchnaesst) && !trockenerSack) v *= _kuehltNass;
@@ -82,15 +88,15 @@ public sealed partial class Koerperregeln
     private void Friere(Koerper k, double stunden, Kaelteort ort, in Umgebung u, bool flasche, List<Koerpermeldung>? m, Rastplatz? platz = null)
     {
         if (stunden <= 0 || k.Tot) return;
-        bool sack = platz?.Kunstfaser ?? false;
-        if (WirdNass(k, stunden, platz, u, m) is not { } bis) { FriereGleich(k, stunden, ort, u, flasche, sack, m); return; }
-        FriereGleich(k, bis, ort, u, flasche, sack, m);
+        bool sack = platz?.Kunstfaser ?? false, warm = platz is { Schlafsack: not Schlafsack.Keiner } && !k.OhneEssen;
+        if (WirdNass(k, stunden, platz, u, m) is not { } bis) { FriereGleich(k, stunden, ort, u, flasche, sack, warm, m); return; }
+        FriereGleich(k, bis, ort, u, flasche, sack, warm, m);
         k.Durchnaesst = !k.Durchnaesst;
         if (k.Durchnaesst && !k.Tot) m?.Add(new(k.Wer.Nummer, Koerperereignis.Durchnaesst));
-        FriereGleich(k, stunden - bis, ort, u, flasche, sack, m);
+        FriereGleich(k, stunden - bis, ort, u, flasche, sack, warm, m);
     }
 
-    private void FriereGleich(Koerper k, double stunden, Kaelteort ort, in Umgebung u, bool flasche, bool sack, List<Koerpermeldung>? m)
+    private void FriereGleich(Koerper k, double stunden, Kaelteort ort, in Umgebung u, bool flasche, bool sack, bool imSack, List<Koerpermeldung>? m)
     {
         if (stunden <= 0 || k.Tot) return;
         // Warm werden die Füße im Zelt, in der Hütte und wo es nicht kälter als minus 10 Grad ist
@@ -102,7 +108,7 @@ public sealed partial class Koerperregeln
         Erfriert(k, Zustandsart.ErfroreneZehen, vorFuss, k.FrostFuesse, m);
         Erfriert(k, Zustandsart.ErfroreneFinger, vorHand, k.FrostHaende, m);
 
-        double vor = k.Unterkuehlung, je = AuskuehlenJeStunde(k, ort, u, sack), neu = vor + je * stunden;
+        double vor = k.Unterkuehlung, je = AuskuehlenJeStunde(k, ort, u, sack, imSack), neu = vor + je * stunden;
         if (je > 0 && neu >= 100) k.StundenBei100 += stunden - (100 - vor) / je;
         else if (je == 0 && vor >= 100) k.StundenBei100 += stunden;
         k.Unterkuehlung = Math.Clamp(neu, 0, 100);

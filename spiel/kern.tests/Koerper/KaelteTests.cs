@@ -59,9 +59,47 @@ public static class KaelteTests
         var sack = Neu(9, ("angepasst", 7000)); Regeln.Raste(sack, 12, new Rastplatz(Platzart.OhneSchutz, true), u, new Zufall(1)); Ist.Gleich(Stufe.Leicht, sack.Wie(Zustandsart.Unterkuehlung), "12 Stunden Sturm im Biwaksack");
 
         void Tage(int tage, Rastplatz platz, Koerper x, Zufall r) { for (int d = 0; d < tage && !x.Tot; d++) { Regeln.SitzeFest(x, platz, u, r); Regeln.Tagesende(x, new Tageslage(Mai1963, 8300), r); } }
-        var zwei = Viele(4000, (x, r) => Tage(2, ImZelt, x, r)); Zeige("2 Tage Sturm auf 8.300 m im Zelt", zwei, "31 % leicht erfroren, der Rest taub, leicht unterkühlt");
+        var zwei = Viele(4000, (x, r) => Tage(2, ImZelt, x, r)); Zeige("2 Tage auf 8.300 m im Zelt, die Luft selbst minus 50", zwei, "31 % leicht erfroren, der Rest taub, leicht unterkühlt");
         Nah(31, zwei.Leicht, 3, "leicht erfroren"); Nah(0, zwei.Tief + zwei.Schwer + zwei.Tot, .01, "schlimmer wird es nicht"); Ist.Wahr(zwei.Kalt is >= 34 and < 60, "leichte Unterkühlung");
         var fuenf = Viele(1000, (x, r) => Tage(5, ImZelt, x, r)); Zeige("5 Tage", fuenf, "lebensgefährlich"); Ist.Wahr(fuenf.Kalt >= 82 || fuenf.Tot > 0, "fünf Tage sind lebensgefährlich");
+    }
+
+    /// <summary>Entschieden am 24.12.2026: Ins Zelt weht kein Wind, und mit Schlafsack, Essen und Gas wird einem dort bis minus 40 Grad warm.</summary>
+    [Pruefung]
+    public static void Im_Zelt_zaehlt_kein_Wind_und_mit_Schlafsack_wird_einem_warm()
+    {
+        // 25 Grad unter null, mit Sturm gefühlt minus 50
+        var u = Luft(5000, -50, grad: -25); var k = Neu(5); var ohneSack = ImZelt with { Schlafsack = Schlafsack.Keiner };
+        Nah(.1, Regeln.AuskuehlenJeStunde(k, Kaelteort.Zelt, u), 1e-9, "Tabelle bei minus 25 statt minus 50"); Nah(0, Regeln.FrostJeStunde(k, Kaelteort.Zelt, u, false), 1e-9, "die Füße erfrieren im Zelt nicht am Wind");
+        Nah(3.4, Regeln.AuskuehlenJeStunde(k, Kaelteort.Biwaksack, u), 1e-9, "im Biwaksack wie bisher"); Nah(10.2, Regeln.AuskuehlenJeStunde(k, Kaelteort.ImFreien, u), 1e-9, "im Freien wie bisher"); Nah(15, Regeln.FrostJeStunde(k, Kaelteort.ImFreien, u, false), 1e-9, "Frost im Freien wie bisher");
+        double Nach(Rastplatz p, double grad, bool essen = true, double kalt = 50) { var x = Neu(5, ("kalt", kalt)); x.OhneEssen = !essen; Regeln.Schlafe(x, 8, p, Luft(5000, -60, grad: grad), new Zufall(1)); return x.Unterkuehlung - kalt; }
+        foreach (var platz in new[] { ImZelt, new Rastplatz(Platzart.Schneehoehle), new Rastplatz(Platzart.PortaledgeSturm) })
+        {
+            Nah(-8, Nach(platz, -25), 1e-9, $"{platz.Art}: mit Schlafsack wird einem warm"); Nah(-8, Nach(platz, -40), 1e-9, "bis minus 40 Grad"); Nah(1.6, Nach(platz, -42), 1e-9, "darunter kühlt man langsam aus"); Nah(6.4, Nach(platz, -50), 1e-9, "und noch kälter schneller");
+            Nah(.8, Nach(platz, -25, essen: false), 1e-9, "ohne Essen und Gas gilt die Tabelle, aber ohne Wind"); Nah(.8, Nach(platz with { Schlafsack = Schlafsack.Keiner }, -25), 1e-9, "ohne Schlafsack auch");
+        }
+        // Hütte und Basislager waren schon immer warm, egal wie es draußen stürmt
+        foreach (var art in new[] { Platzart.Huette, Platzart.Basislager }) Nah(-8 * 1.4, Nach(new Rastplatz(art), -50), 1e-9, $"{art}");
+        // Ein kaputtes Zelt schützt wie ein Biwaksack
+        var reste = Neu(5); Regeln.LiegtInDenResten(reste, 4, ImZelt, u); Nah(4 * 3.4, reste.Unterkuehlung, 1e-9, "im kaputten Zelt zählt der Wind");
+        // Sechs Wochen am Südpol: gefühlt minus 40, in der Luft minus 30. Früher starb man nach ein paar Tagen im Zelt
+        var pol = Neu(5); for (int d = 0; d < 42; d++) { for (int i = 0; i < 8; i++) Regeln.Bewege(pol, Gang(1, 2800), Luft(2800, -40, grad: -30), new Zufall(d)); Regeln.Raste(pol, 8, ImZelt, Luft(2800, -40, grad: -30), new Zufall(d)); Regeln.Schlafe(pol, 8, ImZelt, Luft(2800, -40, grad: -30), new Zufall(d)); Regeln.Tagesende(pol, new Tageslage(Mai1963, 2800), new Zufall(d)); }
+        Ist.Wahr(!pol.Tot && pol.Wie(Zustandsart.Unterkuehlung) == Stufe.Keine, $"sechs Wochen unterwegs und nicht unterkühlt ({pol.Unterkuehlung:0})");
+    }
+
+    /// <summary>Die beiden Eichfälle aus P63 mit der Luft, die dabei wirklich herrscht (Wetter im Spiel an Sturmtagen). Seit dem 24.12.2026 zählt im Zelt der Wind nicht mehr, deshalb passen sie nicht mehr ganz. Die Zahlen stehen im Bericht FIX-W.</summary>
+    [Pruefung]
+    public static void Eichfaelle_im_Sturm_mit_echter_Luft()
+    {
+        var u = Luft(8300, -47, grad: -26); void Sturm(int tage, Koerper x, Zufall r, double hoehe, Umgebung luft, bool essen) { for (int d = 0; d < tage && !x.Tot; d++) { Regeln.SitzeFest(x, ImZelt, luft, r); Regeln.Tagesende(x, new Tageslage(Mai1963, hoehe, Rationen: essen ? 1 : 0, Wasser: essen), r); } }
+        var zwei = Viele(2000, (x, r) => Sturm(2, x, r, 8300, u, true)); Zeige("2 Tage Sturm auf 8.300 m im Zelt mit Gas", zwei, "31 % leicht erfroren, leicht unterkühlt");
+        var ohne = Viele(2000, (x, r) => Sturm(2, x, r, 8300, u, false)); Zeige("dasselbe ohne Gas", ohne, "31 % leicht erfroren, leicht unterkühlt");
+        // K2 1986: Gipfeltag, fünf Tage Sturm auf 7.900 m, das Gas ist nach zwei Tagen aus, dann im Sturm hinunter
+        var kalt = Luft(7900, -45, grad: -24); foreach (bool hinunter in new[] { false, true })
+        {
+            var k2 = Viele(2000, (x, r) => { for (int i = 0; i < 16; i++) Regeln.Bewege(x, Gang(1, 8300), Luft(8300, -35, grad: -24), r); Sturm(2, x, r, 7900, kalt, true); Sturm(3, x, r, 7900, kalt, false); if (hinunter) for (int i = 0; i < 10; i++) Regeln.Bewege(x, Gang(1, 7300), Luft(7300, -46, grad: -26), r); }, 8);
+            Zeige(hinunter ? "K2 1986 samt Abstieg" : "K2 1986, nur die Tage im Zelt", k2, "alle schwer erfroren, fünf Tage lebensgefährlich");
+        }
     }
 
     [Pruefung]

@@ -53,8 +53,8 @@ public static class NaesseTests
         // Mittendrin nass: zwei Stunden einfach, zwei Stunden doppelt. In kleinen Schritten kommt dasselbe heraus
         var regen = L(Himmel.Regen, 1, -40); var (f3, u3) = Lauf(Neu(), 4, Draussen, regen); Nah(2 * 9 + 2 * 18, f3, 1e-9, "erst ab der dritten Stunde doppelt"); Nah(3 * u1, u3, 1e-9, "auch beim Auskühlen");
         var klein = Neu(); for (int i = 0; i < 40; i++) Raste(klein, .1, Draussen, regen); Nah(f3, klein.FrostFuesse, 1e-6, "in kleinen Schritten gleich"); Nah(u3, klein.Unterkuehlung, 1e-6, "auch hier");
-        // Im Zelt bei Sturm ganz oben 0,8 je Stunde, zwölf Stunden doppelt, dann trocken
-        var (_, u4) = Lauf(Nass(), 24, ImZelt, L(Himmel.Trueb, -40, -60)); Nah(.8 * 2 * 12 + .8 * 12, u4, 1e-9, "im Zelt wird man trocken und kühlt dann langsamer aus");
+        // Im Zelt bei minus 50 Grad 0,8 je Stunde, zwölf Stunden doppelt, dann trocken
+        var (_, u4) = Lauf(Nass(), 24, ImZelt, L(Himmel.Trueb, -50, -60)); Nah(.8 * 2 * 12 + .8 * 12, u4, 1e-9, "im Zelt wird man trocken und kühlt dann langsamer aus");
         // Kunstfaser schützt im Sack, am Morgen ist man trotzdem noch nass
         var (platz, nass) = KletterHilfe.Kern.Lagerregeln.Nacht(Unterkunft.Haengematte, true, Schlafsack.Gut, true, false, kunstfaser: true); var kf = Neu(); Regeln.Schlafe(kf, 8, platz, kalt with { Nass = nass }, new Zufall(1));
         var (dp, dn) = KletterHilfe.Kern.Lagerregeln.Nacht(Unterkunft.Haengematte, true, Schlafsack.Gut, true, false); var da = Neu(); Regeln.Schlafe(da, 8, dp, kalt with { Nass = dn }, new Zufall(1));

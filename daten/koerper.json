@@ -71,6 +71,7 @@
   "frost_heilt_tage": [14, 42, 120],
   "warm_werden_je_stunde": 5,
   "kuehlt_je_stunde": {"unterwegs": [-1, -0.7, 0, 0.6, 2.8], "biwaksack": [-1, 0.1, 0.6, 1.2, 3.4], "im_freien": [-1, 0.3, 1.9, 3.5, 10.2], "zelt": [-1, -0.2, 0.1, 0.2, 0.8]},
+  "zelt_mit_schlafsack": {"_": "Im Zelt und in der Schneehöhle zählt die Luft ohne Wind. Mit Schlafsack, Essen und Gas wird einem bis zu dieser Kälte normal warm, sonst gilt die Spalte zelt", "bis_grad": -40, "je_stunde": -1},
   "kuehlt_mal": {"erschoepft": 1.2, "nass": 2, "resistent": 0.88, "empfindlich": 1.12},
   "warmes_lager_je_stunde": -1.4,
   "unterkuehlt_ab": [34, 60, 82],

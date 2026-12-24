@@ -711,7 +711,8 @@
   "3": {"person": "du", "leute": "viele", "text": "You shout, and it goes nowhere. Now it is up to the others."},
   "4": {"person": "er", "text": "{wer} is gone. Where {wer} was there is only snow, and it is very smooth."},
   "5": {"person": "er", "text": "You count heads. {wer} is missing."},
-  "6": {"person": "er", "text": "The snow lies still. No arm, no hat, no voice. {wer} is somewhere under it."}
+  "6": {"person": "er", "text": "The snow lies still. No arm, no hat, no voice. {wer} is somewhere under it."},
+  "7": {"person": "du", "text": "Everything is white, then grey, then black. Something heavy sits on your chest and does not get up."}
  },
  "berg.graben": {
   "1": "You dig with hands, axe, anything. The snow is hard as stone, and time is running through your fingers.",
@@ -776,7 +777,8 @@
   "3": {"person": "du", "text": "One step like any other, and you are in the hole. The rope holds. Good people up there."},
   "4": {"person": "er", "text": "{wer} drops out of sight. The rope goes tight and pulls you onto your face, and you hold."},
   "5": {"person": "er", "text": "Where {wer} was, there is a hole. The rope runs into it and is tight. A voice comes out of it."},
-  "6": {"person": "er", "text": "{wer} is in the crevasse, and you are lying in the snow with your heels dug in. It holds."}
+  "6": {"person": "er", "text": "{wer} is in the crevasse, and you are lying in the snow with your heels dug in. It holds."},
+  "7": {"person": "er", "text": "{wer} is walking, and then there is only the rope, dragging you forward. You dig in with everything you have, and it stops."}
  },
  "berg.in_der_spalte": {
   "1": {"person": "du", "text": "You fall, strike, fall on, and stop. Far above there is a bright line. That was the glacier."},
@@ -1981,13 +1983,19 @@
   "2": {"person": "er", "spricht": true, "text": "You've told me that one. Yesterday. And the day before."},
   "3": {"person": "er", "spricht": true, "text": "That's my corner. You've got a corner. It's that one."},
   "4": {"person": "er", "spricht": true, "eigenschaft": ["impatient"], "text": "If I have to look at this piece of cloth any longer, I'll eat it."},
-  "5": {"person": "er", "spricht": true, "eigenschaft": ["confrontational"], "text": "You breathe on purpose. Don't tell me you don't."}
+  "5": {"person": "er", "spricht": true, "eigenschaft": ["confrontational"], "text": "You breathe on purpose. Don't tell me you don't."},
+  "6": {"person": "du", "text": "You have counted the stitches in the seam above your head. Anything, as long as you do not have to listen."},
+  "7": {"person": "du", "text": "You say something about the spoon. It is not about the spoon."},
+  "8": {"person": "du", "text": "You turn to the canvas and pretend to sleep. It is three in the afternoon."}
  },
  "berg.zelt_freunde": {
   "1": {"person": "er", "spricht": true, "text": "I've lived in worse places. With worse people."},
   "2": {"person": "er", "spricht": true, "text": "Go on. What happened then?"},
   "3": {"person": "er", "spricht": true, "text": "Funny. I've known people for years and never talked this much."},
-  "4": {"person": "er", "spricht": true, "eigenschaft": ["reserved"], "text": "It's quite all right in here. With you."}
+  "4": {"person": "er", "spricht": true, "eigenschaft": ["reserved"], "text": "It's quite all right in here. With you."},
+  "5": {"person": "du", "text": "You have talked since breakfast, and nobody has asked about the weather once."},
+  "6": {"person": "du", "text": "You tell a story you have never told anyone. Outside it goes on howling, and nobody minds."},
+  "7": {"person": "du", "text": "You laugh until your ribs hurt. Later nobody can say what was so funny."}
  },
  "berg.schneehoehle": {
   "1": {"person": "du", "text": "The cave is done. From outside it is a hole, from inside it is a palace."},

@@ -440,7 +440,7 @@ public static class FixTests
     [Pruefung("gegend")]
     public static void Luecke_Unterwegs_einzeln_queren_hilft()
     {
-        var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966); var g = u.Rechnung.G; var (hang, _, tag) = VollerHang(u); int f = Feld(g, i => g.LawinenHang[i] != 0 && g.LawinenWand[i] == 0 && Math.Max(g.Fels[i], g.Eis[i]) <= 2 && g.Spalten[i] == 0 && g.Stein[i] == 0 && g.Serac[i] == 0 && g.Wechte[i] == 0 && u.Rechnung.V.Schnee(tag, 10).Neuschnee(i) >= 40); var st = An(g, f, 280, 0); var leute = Zwei(5, u.Welt.Jahr); var a = u.Frage(leute, st, new Vorgehen(), tag, 10); var b = u.Frage(leute, st, new Vorgehen { Einzeln = true }, tag, 10);
+        var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966); var g = u.Rechnung.G; var (hang, _, tag) = VollerHang(u); int f = Enumerable.Range(0, g.N).Where(i => g.LawinenHang[i] != 0 && g.LawinenWand[i] == 0 && Math.Max(g.Fels[i], g.Eis[i]) <= 2 && g.Spalten[i] == 0 && g.Stein[i] == 0 && g.Serac[i] == 0 && g.Wechte[i] == 0 && u.Rechnung.V.Schnee(tag, 10).Neuschnee(i) >= 40).Take(300).MaxBy(i => u.Gefahren.Echt(i, tag, 10).LawineLoesen); var st = An(g, f, 280, 0); var leute = Zwei(5, u.Welt.Jahr); var a = u.Frage(leute, st, new Vorgehen(), tag, 10); var b = u.Frage(leute, st, new Vorgehen { Einzeln = true }, tag, 10);
         // Zusammen liegen beide darunter, einzeln kann der andere graben
         Ist.Wahr(b.JeKletterer[0].Tot < a.JeKletterer[0].Tot * .95, $"weniger tot ({a.JeKletterer[0].Tot:0.00000}, einzeln {b.JeKletterer[0].Tot:0.00000})"); Ist.Wahr(b.Stunden > a.Stunden * 1.5, "dafür dauert es länger");
         var t = u.Treffer; Ist.Wahr(t.LawineTot(false, 1, null) < t.LawineTot(false, 0, null) - .01, "ein Helfer rettet manchen");

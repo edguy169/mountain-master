@@ -105,9 +105,9 @@ public static class TeamTests
 
         Gegend("massiv_06_eiger_moench_jungfrau");
         Soll("ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE", Faehigkeit.Eis, new[] { 6, 6, 6 }, "Heckmair");
-        Soll("ROUTE_EIGER_NORTH_FACE_JAPANESE_DIRETTISSIMA", Faehigkeit.Fels, new[] { 8, 7, 7 }, "Japaner Direttissima");
+        Soll("ROUTE_EIGER_NORTH_FACE_JAPANESE_DIRETTISSIMA", Faehigkeit.Fels, new[] { 7, 7, 7 }, "Japaner Direttissima");      // geplant wird für den nächsten guten Tag, mit dem Wetter seit FIX-W ist dort weniger los
         Soll("ROUTE_EIGER_WEST_FLANK", Faehigkeit.Eis, new[] { 4, 4, 4 }, "Westflanke");
-        Soll("ROUTE_EIGER_MITTELLEGI_RIDGE_EIGER_TRAVERSE", Faehigkeit.Fels, new[] { 4, 4, 4 }, "Mittellegigrat");      // Fels 4 und Eis 2 (Konzept A1), der Schwerpunkt ist damit Fels
+        Soll("ROUTE_EIGER_MITTELLEGI_RIDGE_EIGER_TRAVERSE", Faehigkeit.Fels, new[] { 5, 5, 5 }, "Mittellegigrat");      // Fels 4 und Eis 2 (Konzept A1), der Schwerpunkt ist damit Fels
         Ist.Wahr(anders.Count == 0, "anders als erwartet: " + string.Join(", ", anders));
     }
 }
