@@ -1,0 +1,1182 @@
+{
+ "ziel": "OBJ_ALPS_HOHE_TAUERN_HOCHALMSPITZE",
+ "name": "Hochalmspitze",
+ "hoehe": 3360,
+ "lat": 47.01583,
+ "lon": 13.32139,
+ "gestein": [
+  {
+   "was": "Gipfelbau und Südpfeiler",
+   "gestein": "Gneis",
+   "fest": "fest",
+   "quelle": "https://www.bergsteigen.com/touren/klettern/hochalmspitze-suedpfeiler/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Hochalmspitze",
+   "lat": 47.01583,
+   "lon": 13.32139,
+   "z": 3360,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Hochalmspitze"
+  },
+  {
+   "art": "huette",
+   "name": "Gießener Hütte",
+   "lat": 46.9925,
+   "lon": 13.3345,
+   "z": 2215,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mountain/151720"
+  },
+  {
+   "art": "huette",
+   "name": "Villacher Hütte",
+   "lat": 47.019,
+   "lon": 13.3659,
+   "z": 2194,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mountain/151720"
+  },
+  {
+   "art": "huette",
+   "name": "Osnabrücker Hütte",
+   "lat": 47.057,
+   "lon": 13.301,
+   "z": 2026,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mountain/151720"
+  },
+  {
+   "art": "scharte",
+   "name": "Lassacher Winkelscharte",
+   "lat": 47.005,
+   "lon": 13.312,
+   "z": 2862,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mountain/151720"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_HOCHALMSPITZE_LEICHTESTER_WEG",
+   "name": "Rudolstädter Weg über die Steinernen Mandl",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1892,
+   "erstbegeher": "Frido Kordon und Gefährten",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "I, teils versichert",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gießener Hütte",
+     "lat": 46.9925,
+     "lon": 13.3345,
+     "z": 2215,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Trippkees",
+     "lat": 47.0095,
+     "lon": 13.328,
+     "z": 2874,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steinerne Mandl am Südostgrat",
+     "lat": 47.01,
+     "lon": 13.3345,
+     "z": 3106,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochalmspitze",
+     "lat": 47.01583,
+     "lon": 13.32139,
+     "z": 3360,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hüttenweg und Blockgelände",
+     "von_z": 2215,
+     "bis_z": 2874,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochalmspitze"
+    },
+    {
+     "name": "Trippkees und versicherte Felsstufe",
+     "von_z": 2874,
+     "bis_z": 3106,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/151720"
+    },
+    {
+     "name": "Südostgrat zum Gipfel",
+     "von_z": 3106,
+     "bis_z": 3360,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochalmspitze"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Hochalmspitze",
+    "https://www.summitpost.org/mountain/151720"
+   ],
+   "offen": "Punkte geschätzt.",
+   "gesucht": [
+    "Hochalmspitze Erstbesteigung 1859 Routen Detmolder Grat Nordwand Nordostpfeiler Erstbegehung Säuleck Überschreitung",
+    "Hochalmspitze Westwand Nordwestgrat Jochspitzgrat Erstbegehung Eiswand Ankogelgruppe Klettern",
+    "Hochalmspitze Südpfeiler Traumfänger 6+/7- Erstbegehung Gussenbauerrinne"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_HOCHALMSPITZE_ABSTIEG",
+   "name": "Abstieg über den Rudolstädter Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1892,
+   "erstbegeher": "Frido Kordon und Gefährten",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "I, teils versichert",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gießener Hütte",
+     "lat": 46.9925,
+     "lon": 13.3345,
+     "z": 2215,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Trippkees",
+     "lat": 47.0095,
+     "lon": 13.328,
+     "z": 2874,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steinerne Mandl am Südostgrat",
+     "lat": 47.01,
+     "lon": 13.3345,
+     "z": 3106,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochalmspitze",
+     "lat": 47.01583,
+     "lon": 13.32139,
+     "z": 3360,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hüttenweg und Blockgelände",
+     "von_z": 2215,
+     "bis_z": 2874,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochalmspitze"
+    },
+    {
+     "name": "Trippkees und versicherte Felsstufe",
+     "von_z": 2874,
+     "bis_z": 3106,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/151720"
+    },
+    {
+     "name": "Südostgrat zum Gipfel",
+     "von_z": 3106,
+     "bis_z": 3360,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochalmspitze"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Hochalmspitze",
+    "https://www.summitpost.org/mountain/151720"
+   ],
+   "offen": "Gleich dem Normalweg, üblich nach dem Detmolder Grat.",
+   "gesucht": [
+    "Hochalmspitze Erstbesteigung 1859 Routen Detmolder Grat Nordwand Nordostpfeiler Erstbegehung Säuleck Überschreitung",
+    "Hochalmspitze Westwand Nordwestgrat Jochspitzgrat Erstbegehung Eiswand Ankogelgruppe Klettern",
+    "Hochalmspitze Südpfeiler Traumfänger 6+/7- Erstbegehung Gussenbauerrinne"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_HOCHALMSPITZE_LEICHTESTER_WEG"
+  },
+  {
+   "id": "ROUTE_HOCHALMSPITZE_NORMAL_ROUTE_VIA_DETMOLDER_GRAT",
+   "name": "Detmolder Grat (Südwestgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1877,
+   "erstbegeher": "Ottokar Chiari, Karl Dürr",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "II, versichert",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gießener Hütte",
+     "lat": 46.9925,
+     "lon": 13.3345,
+     "z": 2215,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lassacher Winkelscharte",
+     "lat": 47.005,
+     "lon": 13.312,
+     "z": 2775,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südwestgrat",
+     "lat": 47.0105,
+     "lon": 13.322,
+     "z": 2975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Südwestgrat",
+     "lat": 47.014,
+     "lon": 13.3218,
+     "z": 3138,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochalmspitze",
+     "lat": 47.01583,
+     "lon": 13.32139,
+     "z": 3360,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Scharte",
+     "von_z": 2215,
+     "bis_z": 2775,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/151720"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 2775,
+     "bis_z": 3138,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 42,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://austria-forum.org/af/AustriaWiki/Hochalmspitze"
+    },
+    {
+     "name": "Oberer Grat über den Vorgipfel",
+     "von_z": 3138,
+     "bis_z": 3360,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochalmspitze"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Hochalmspitze",
+    "https://austria-forum.org/af/AustriaWiki/Hochalmspitze",
+    "https://www.summitpost.org/mountain/151720"
+   ],
+   "offen": "Jahr 1877 laut Wikipedia und Austria-Forum. Die 1859 aus der Projektliste gehört zur Besteigung durch Grohmann.",
+   "gesucht": [
+    "Hochalmspitze Erstbesteigung 1859 Routen Detmolder Grat Nordwand Nordostpfeiler Erstbegehung Säuleck Überschreitung",
+    "Hochalmspitze Westwand Nordwestgrat Jochspitzgrat Erstbegehung Eiswand Ankogelgruppe Klettern",
+    "Hochalmspitze Südpfeiler Traumfänger 6+/7- Erstbegehung Gussenbauerrinne"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "genau"
+  },
+  {
+   "id": "ROUTE_HOCHALMSPITZE_SAULECKHOCHALMSPITZE_TRAVERSE",
+   "name": "Überschreitung Säuleck und Hochalmspitze",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "AD, II",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gießener Hütte",
+     "lat": 46.9925,
+     "lon": 13.3345,
+     "z": 2215,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Säuleck",
+     "lat": 47.0025,
+     "lon": 13.308,
+     "z": 3086,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Südwestgrat",
+     "lat": 47.014,
+     "lon": 13.3218,
+     "z": 3138,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochalmspitze",
+     "lat": 47.01583,
+     "lon": 13.32139,
+     "z": 3360,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg zum Säuleck",
+     "von_z": 2215,
+     "bis_z": 3086,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/151720"
+    },
+    {
+     "name": "Grat über die Winkelscharte",
+     "von_z": 3086,
+     "bis_z": 3138,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 42,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/151720"
+    },
+    {
+     "name": "Detmolder Grat oben",
+     "von_z": 3138,
+     "bis_z": 3360,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://austria-forum.org/af/AustriaWiki/Hochalmspitze"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/mountain/151720",
+    "https://de.wikipedia.org/wiki/Hochalmspitze"
+   ],
+   "offen": "Jahr der ersten Überschreitung nicht gefunden. Der Grat fällt zur Lassacher Winkelscharte auf etwa 2860 m ab, dieser Punkt fehlt in den Wegpunkten.",
+   "gesucht": [
+    "Hochalmspitze Erstbesteigung 1859 Routen Detmolder Grat Nordwand Nordostpfeiler Erstbegehung Säuleck Überschreitung",
+    "Hochalmspitze Westwand Nordwestgrat Jochspitzgrat Erstbegehung Eiswand Ankogelgruppe Klettern",
+    "Hochalmspitze Südpfeiler Traumfänger 6+/7- Erstbegehung Gussenbauerrinne"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_HOCHALMSPITZE_GUSSENBAUERRINNE",
+   "name": "Gussenbauerrinne",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1871,
+   "erstbegeher": "Karl Gussenbauer, J. Weichslederer, Krapfl",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Eis bis 55°",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": 3,
+   "linie_art": "couloir",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Gussenbauerrinne",
+     "lat": 47.0158,
+     "lon": 13.317,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Rinne",
+     "lat": 47.0158,
+     "lon": 13.319,
+     "z": 3220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochalmspitze",
+     "lat": 47.01583,
+     "lon": 13.32139,
+     "z": 3360,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Rinne",
+     "von_z": 3080,
+     "bis_z": 3220,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/gussenbauerrinne/"
+    },
+    {
+     "name": "Ausstieg mit Felsstellen",
+     "von_z": 3220,
+     "bis_z": 3360,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/gussenbauerrinne/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mountain/151720",
+    "https://www.bergsteigen.com/touren/eisklettern/gussenbauerrinne/"
+   ],
+   "offen": "280 m. Erstbegehung laut SummitPost. Punkte geschätzt.",
+   "gesucht": [
+    "Hochalmspitze Erstbesteigung 1859 Routen Detmolder Grat Nordwand Nordostpfeiler Erstbegehung Säuleck Überschreitung",
+    "Hochalmspitze Westwand Nordwestgrat Jochspitzgrat Erstbegehung Eiswand Ankogelgruppe Klettern",
+    "Hochalmspitze Südpfeiler Traumfänger 6+/7- Erstbegehung Gussenbauerrinne"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "genau"
+  },
+  {
+   "id": "MM_NEU_HOCHALMSPITZE_NOERDLICHSTE_RINNE",
+   "name": "Nördlichste Rinne",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Firn oder Eis bis 55°",
+   "grad_uiaa": "III",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "couloir",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nördlichste Rinne",
+     "lat": 47.018,
+     "lon": 13.3177,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nördlichsten Rinne",
+     "lat": 47.017,
+     "lon": 13.319,
+     "z": 3230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochalmspitze",
+     "lat": 47.01583,
+     "lon": 13.32139,
+     "z": 3360,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Rinne",
+     "von_z": 3100,
+     "bis_z": 3230,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/noerdlichste-rinne/"
+    },
+    {
+     "name": "Obere Rinne und Grat",
+     "von_z": 3230,
+     "bis_z": 3360,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/noerdlichste-rinne/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/eisklettern/noerdlichste-rinne/",
+    "https://www.summitpost.org/mountain/151720"
+   ],
+   "offen": "260 m. Erstbegeher unbekannt. Punkte geschätzt.",
+   "gesucht": [
+    "Hochalmspitze Erstbesteigung 1859 Routen Detmolder Grat Nordwand Nordostpfeiler Erstbegehung Säuleck Überschreitung",
+    "Hochalmspitze Westwand Nordwestgrat Jochspitzgrat Erstbegehung Eiswand Ankogelgruppe Klettern",
+    "Hochalmspitze Südpfeiler Traumfänger 6+/7- Erstbegehung Gussenbauerrinne"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_HOCHALMSPITZE_NORDANSTIEG",
+   "name": "Von der Osnabrücker Hütte über die Preimlscharte",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "Hochtour, Rinne unter der Scharte",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Osnabrücker Hütte",
+     "lat": 47.057,
+     "lon": 13.301,
+     "z": 2026,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großelendkees",
+     "lat": 47.035,
+     "lon": 13.324,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne unter der Preimlscharte",
+     "lat": 47.025,
+     "lon": 13.322,
+     "z": 2894,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Preimlscharte",
+     "lat": 47.021,
+     "lon": 13.325,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochalmspitze",
+     "lat": 47.01583,
+     "lon": 13.32139,
+     "z": 3360,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Großelendtal",
+     "von_z": 2026,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochalmspitze"
+    },
+    {
+     "name": "Großelendkees",
+     "von_z": 2700,
+     "bis_z": 2894,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochalmspitze"
+    },
+    {
+     "name": "Steile Rinne zur Scharte",
+     "von_z": 2894,
+     "bis_z": 3000,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/151720"
+    },
+    {
+     "name": "Hochalmkees und Gipfelgrat",
+     "von_z": 3000,
+     "bis_z": 3360,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochalmspitze"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Hochalmspitze",
+    "https://www.summitpost.org/mountain/151720"
+   ],
+   "offen": "Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "Hochalmspitze Erstbesteigung 1859 Routen Detmolder Grat Nordwand Nordostpfeiler Erstbegehung Säuleck Überschreitung",
+    "Hochalmspitze Westwand Nordwestgrat Jochspitzgrat Erstbegehung Eiswand Ankogelgruppe Klettern",
+    "Hochalmspitze Südpfeiler Traumfänger 6+/7- Erstbegehung Gussenbauerrinne"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_HOCHALMSPITZE_VILLACHER_HUETTE",
+   "name": "Von der Villacher Hütte über das Hochalmkees",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "Hochtour, I",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Villacher Hütte",
+     "lat": 47.019,
+     "lon": 13.3659,
+     "z": 2194,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Hochalmkees",
+     "lat": 47.015,
+     "lon": 13.345,
+     "z": 2753,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Hochalmkees",
+     "lat": 47.016,
+     "lon": 13.33,
+     "z": 3031,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochalmspitze",
+     "lat": 47.01583,
+     "lon": 13.32139,
+     "z": 3360,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Gletscher",
+     "von_z": 2194,
+     "bis_z": 2753,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mountain/151720"
+    },
+    {
+     "name": "Hochalmkees",
+     "von_z": 2753,
+     "bis_z": 3031,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochalmspitze"
+    },
+    {
+     "name": "Firn und Gipfelgrat",
+     "von_z": 3031,
+     "bis_z": 3360,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Hochalmspitze"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Hochalmspitze",
+    "https://www.summitpost.org/mountain/151720"
+   ],
+   "offen": "Laut Wikipedia oben gleich dem Normalweg. Punkte geschätzt.",
+   "gesucht": [
+    "Hochalmspitze Erstbesteigung 1859 Routen Detmolder Grat Nordwand Nordostpfeiler Erstbegehung Säuleck Überschreitung",
+    "Hochalmspitze Westwand Nordwestgrat Jochspitzgrat Erstbegehung Eiswand Ankogelgruppe Klettern",
+    "Hochalmspitze Südpfeiler Traumfänger 6+/7- Erstbegehung Gussenbauerrinne"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_HOCHALMSPITZE_SUEDPFEILER",
+   "name": "Südpfeiler",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "5",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südpfeiler",
+     "lat": 47.0137,
+     "lon": 13.3228,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilermitte Südpfeiler",
+     "lat": 47.014765,
+     "lon": 13.322095000000001,
+     "z": 3230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochalmspitze",
+     "lat": 47.01583,
+     "lon": 13.32139,
+     "z": 3360,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 3100,
+     "bis_z": 3230,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/hochalmspitze-suedpfeiler/"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "von_z": 3230,
+     "bis_z": 3360,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/hochalmspitze-suedpfeiler/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/hochalmspitze-suedpfeiler/"
+   ],
+   "offen": "280 m, fester Gneis. Erstbegehung nicht gefunden. Punkte geschätzt.",
+   "gesucht": [
+    "Hochalmspitze Erstbesteigung 1859 Routen Detmolder Grat Nordwand Nordostpfeiler Erstbegehung Säuleck Überschreitung",
+    "Hochalmspitze Westwand Nordwestgrat Jochspitzgrat Erstbegehung Eiswand Ankogelgruppe Klettern",
+    "Hochalmspitze Südpfeiler Traumfänger 6+/7- Erstbegehung Gussenbauerrinne"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_HOCHALMSPITZE_KLEINER_SUEDPFEILER",
+   "name": "Kleiner Südpfeiler",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2025,
+   "erstbegeher": "Marek Disman, Petr Disman, Tomáš Lukš",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "4+",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Kleiner Südpfeiler",
+     "lat": 47.0136,
+     "lon": 13.324,
+     "z": 3095,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilermitte Kleiner Südpfeiler",
+     "lat": 47.014714999999995,
+     "lon": 13.322695,
+     "z": 3230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochalmspitze",
+     "lat": 47.01583,
+     "lon": 13.32139,
+     "z": 3360,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 3095,
+     "bis_z": 3230,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/hochalmspitze-kleiner-suedpfeiler/"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "von_z": 3230,
+     "bis_z": 3360,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/hochalmspitze-kleiner-suedpfeiler/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/hochalmspitze-kleiner-suedpfeiler/"
+   ],
+   "offen": "270 m, ganz ohne Haken erstbegangen. Punkte geschätzt.",
+   "gesucht": [
+    "Hochalmspitze Erstbesteigung 1859 Routen Detmolder Grat Nordwand Nordostpfeiler Erstbegehung Säuleck Überschreitung",
+    "Hochalmspitze Westwand Nordwestgrat Jochspitzgrat Erstbegehung Eiswand Ankogelgruppe Klettern",
+    "Hochalmspitze Südpfeiler Traumfänger 6+/7- Erstbegehung Gussenbauerrinne"
+   ],
+   "vor_1963": false
+  },
+  {
+   "id": "MM_NEU_HOCHALMSPITZE_TRAUMFAENGER",
+   "name": "Traumfänger",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2005,
+   "erstbegeher": "W. Gugg, R. Huber (Vorarbeit M. Haas, H. Bogensperger)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6+/7-",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Traumfänger",
+     "lat": 47.0139,
+     "lon": 13.3222,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilermitte Traumfänger",
+     "lat": 47.014865,
+     "lon": 13.321795,
+     "z": 3230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochalmspitze",
+     "lat": 47.01583,
+     "lon": 13.32139,
+     "z": 3360,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 3100,
+     "bis_z": 3230,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/traumfaenger-hochalmspitze/"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "von_z": 3230,
+     "bis_z": 3360,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/traumfaenger-hochalmspitze/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/traumfaenger-hochalmspitze/"
+   ],
+   "offen": "305 m, etwa 50 m links vom alten Südpfeiler. Punkte geschätzt.",
+   "gesucht": [
+    "Hochalmspitze Erstbesteigung 1859 Routen Detmolder Grat Nordwand Nordostpfeiler Erstbegehung Säuleck Überschreitung",
+    "Hochalmspitze Westwand Nordwestgrat Jochspitzgrat Erstbegehung Eiswand Ankogelgruppe Klettern",
+    "Hochalmspitze Südpfeiler Traumfänger 6+/7- Erstbegehung Gussenbauerrinne"
+   ],
+   "vor_1963": false
+  }
+ ],
+ "bemerkung_orte": "Baujahre der Hütten nicht gefunden.",
+ "bemerkung_fehlend": "Fragments of Light (2018) endet an der Winkelspitze und ist nicht eingetragen. Keine Route durch die Südwand selbst belegt."
+}

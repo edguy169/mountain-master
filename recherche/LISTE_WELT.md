@@ -87,7 +87,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 19.1 Hohe Tauern, Hochalmspitze (1 Ziele, 2 Einträge)
 
-- [ ] Hochalmspitze (3360 m), 2, `recherche/massiv_23/OBJ_ALPS_HOHE_TAUERN_HOCHALMSPITZE.json`
+- [x] Hochalmspitze (3360 m), 2, `recherche/massiv_23/OBJ_ALPS_HOHE_TAUERN_HOCHALMSPITZE.json`
 
 ### Stück 22.1 Hochschwab (1 Ziele, 0 Einträge)
 
