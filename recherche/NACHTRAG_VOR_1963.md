@@ -50,7 +50,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Ostgrat vom Fründenjoch (`ROUTE_DOLDENHORN_EAST_RIDGE`)
 - [x] Altels, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_ALTELS.json`
   - Überschreitung vom Balmhorn zum Altels (Gratübergang von der Balmhornhütte über den Wildelsiggrat) (`ROUTE_ALTELS_SOUTHEAST_RIDGE_FROM_BALMHORN`)
-- [ ] Rinderhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_RINDERHORN.json`
+- [x] Rinderhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_RINDERHORN.json`
   - Ostgrat vom Zackenpass (`ROUTE_RINDERHORN_EAST_RIDGE`)
 - [ ] Wildhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_WILDHORN.json`
   - Normalweg von Süden ab Cabane des Audannes (Col des Eaux Froides und Glacier de Téné) (`ROUTE_WILDHORN_NORMAL_ROUTE_FROM_CABANE_DES_AUDANNES`)

@@ -220,8 +220,8 @@
    "wichtig": "B",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "S (SummitPost), 2 bis 3 Stunden ab dem Zackenpass über sehr brüchiges, loses Gestein",
    "grad_uiaa": "IV (geschätzt)",
    "wert_fels": 4,
@@ -319,16 +319,20 @@
    "quellen": [
     "https://summitpost.org/rinderhorn/151460",
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/1503/archive",
-    "https://summitpost.org/balmhorn/151467"
+    "https://summitpost.org/balmhorn/151467",
+    "https://www.hikr.org/tour/post65313.html",
+    "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/rinderhorn-1503/hochtouren/"
    ],
-   "offen": "Jahr und Erstbegeher fanden mehrere Suchen nicht. Die Angabe der alten Liste (1930, Christian Eggenberger) war gewürfelt und wird nicht übernommen. SummitPost nennt den Ostgrat mit S, 2 bis 3 Stunden ab dem Zackenpass über sehr brüchiges, loses Gestein. Der Zugang zum Zackenpass ist der des Balmhorn-Zackengrats (SummitPost Balmhorn). Zackenpass 2750 m und die Gratpunkte sind aus dem Höhengitter geschätzt, der UIAA-Wert IV ist aus S und dem losen Fels geschätzt. Abstieg über den Normalweg. vor_1963 ist offen.",
+   "offen": "Jahr und Erstbegeher fanden mehrere Suchen nicht. Die Angabe der alten Liste (1930, Christian Eggenberger) war gewürfelt und wird nicht übernommen. SummitPost nennt den Ostgrat mit S, 2 bis 3 Stunden ab dem Zackenpass über sehr brüchiges, loses Gestein. Der Zugang zum Zackenpass ist der des Balmhorn-Zackengrats (SummitPost Balmhorn). Zackenpass 2750 m und die Gratpunkte sind aus dem Höhengitter geschätzt, der UIAA-Wert IV ist aus S und dem losen Fels geschätzt. Abstieg über den Normalweg. Nachtrag 1963. vor_1963 true, weil der Ostgrat laut SAC Führer (nach einem hikr Bericht) kaum noch begangen wird und das SAC Portal die Wege neben dem Nordgrat als höchstens noch für die Alpingeschichte wichtig bezeichnet. Das ist ein Schluss, ein Jahr nennt keine Quelle.",
    "gesucht": [
     "Rinderhorn Nordgrat Rindersattel Normalweg Erstbesteigung 1854 Schwarenbach Route",
     "Rinderhorn Ostgrat Zackenpass Westgrat Route",
     "Abruf https://summitpost.org/rinderhorn/151460",
-    "Abruf https://summitpost.org/balmhorn/151467"
+    "Abruf https://summitpost.org/balmhorn/151467",
+    "SAC Tourenportal Rinderhorn Ostgrat vom Zackenpass Historisches Erstbegehung",
+    "Rinderhorn Ostgrat Zackenpass Erstbegehung Jahr erstmals begangen"
    ],
-   "vor_1963": null
+   "vor_1963": true
   },
   {
    "id": "ROUTE_RINDERHORN_WEST_RIDGE",
