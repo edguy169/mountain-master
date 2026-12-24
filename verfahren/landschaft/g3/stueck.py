@@ -226,7 +226,7 @@ def bau_einheit(nr,e,nur_routen=False):
     import bau as B,time,resource
     from scipy.spatial import cKDTree
     t0=time.time();roh=arbeit(nr)+'roh_%02d.pkl'%e
-    if nur_routen:M,vorher=pickle.load(open(roh,'rb'));t0-=vorher;M.K=konfig(nr)
+    if nur_routen:M,vorher=pickle.load(open(roh,'rb'));t0-=vorher;M.K=konfig(nr);M.__dict__.pop('_rech',None)      # Wegpunkte immer frisch aus Konfig und Recherche
     else:
         M=B.Massiv(nr,einheit=e);M.bauen_form();M.felsfarbe=felsfarbe(M);M.felsfarbe_da=True
         for k in ('bild','n','zlo','zhi','eis','gf','weitab','richt','grat','boden','_rech'):M.__dict__.pop(k,None)      # nur fuer die Form gebraucht
@@ -311,6 +311,24 @@ def routen_verbinden(routen,P,F,raus,verschoben):
     for r in out:
         if r['felder']:seh.setdefault((r['ziel'],frozenset(r['felder'])),[]).append(r['name'])
     print('Gleiche Routen am selben Berg',[v for v in seh.values() if len(v)>1],flush=True);return out,sorted(set(raus)),sorted(set(verschoben))
+def winzlinge(nr,E):
+    """An der festen Grenze zu einem fertigen Nachbarn bleiben manchmal ein bis drei Punkte, die nur ueber Eck am eigenen Gelaende haengen. Sie dem Nachbarn zu geben geht nicht (er ist fertig),
+    ein eigenes Feld waere zu klein. Sie gehoeren zu dem Feld, das sie ueber Eck beruehren."""
+    p=arbeit(nr)+'fest.npy'
+    if not os.path.exists(p):return E
+    ids=E['ids'];um=np.arange(E['nf']);lab,n=ndi.label(ids>=0);gr=np.bincount(lab.ravel());kl=np.flatnonzero((gr>0)&(gr<=3));kl=kl[kl>0]      # Stuecke, die ueber keine Kante am uebrigen Gelaende haengen
+    ort=ndi.find_objects(lab) if len(kl) else []
+    for c in kl:
+        s_=ort[c-1];sl=(slice(max(s_[0].start-1,0),s_[0].stop+1),slice(max(s_[1].start-1,0),s_[1].stop+1));a=ids[sl];ich=lab[sl]==c;k=a[(a>=0)&~ich];k=k[k<E['n0']]
+        if len(k):um[np.unique(a[ich])]=np.bincount(k).argmax()
+    weg=um!=np.arange(E['nf'])
+    if not weg.any():return E
+    neu=np.cumsum(~weg)-1;m=neu[um];E=dict(E);E['ids']=np.where(ids>=0,m[np.maximum(ids,0)],-1).astype(np.int32);E['F']={k:a[~weg] for k,a in E['F'].items()};P=m[E['P']];ok=P[:,0]!=P[:,1];E['P']=P[ok];E['Pl']=E['Pl'][ok];E['Pdz']=E['Pdz'][ok];d=int(weg.sum());E['n0']-=d;W=[]
+    for w in E['W']:
+        w=dict(w,off=w['off']-d)
+        if w.get('bild') is not None:b=dict(w['bild']);fb=b['feld'].astype(np.int64);g=fb<E['nf'];fb[g]=m[fb[g]];b['feld']=fb.astype(b['feld'].dtype);w['bild']=b
+        W.append(w)
+    E['W']=W;E['routen']=[dict(r,felder=[int(m[x]) for x in r['felder']]) for r in E['routen']];E['orte']=[dict(o,feld=int(m[o['feld']])) for o in E['orte']];E['nf']-=d;print('Winzige Felder an der festen Grenze zum Feld über Eck gelegt:',d,flush=True);return E
 def zusammen(nr,nur=None):
     """setzt die Einheiten zum Stück zusammen und schreibt es nach FORMAT.md: Geländefelder aller Einheiten zuerst, dann die Wandfelder;
     Nachbarn über die Grenzen der Einheiten; Nebengipfel (P215); Randlinie und Randfelder (P312); Kacheln nur dort, wo das Stück oder sein Streifen liegt."""
@@ -327,14 +345,14 @@ def zusammen(nr,nur=None):
     for e in NE:
         zj=A+'einheit_%02d.json'%e
         if not os.path.exists(zj) or os.path.getmtime(zj)<os.path.getmtime(A+'einheit_%02d.pkl'%e):
-            E=pickle.load(open(A+'einheit_%02d.pkl'%e,'rb'));json.dump(dict(n0=E['n0'],nf=E['nf'],nw=len(E['W']),sekunden=E['sekunden'],speicher_mb=E['speicher_mb']),open(zj,'w'));del E
+            E=winzlinge(nr,pickle.load(open(A+'einheit_%02d.pkl'%e,'rb')));json.dump(dict(n0=E['n0'],nf=E['nf'],nw=len(E['W']),sekunden=E['sekunden'],speicher_mb=E['speicher_mb']),open(zj,'w'));del E
         zahl[e]=json.load(open(zj))
     N0=sum(z['n0'] for z in zahl.values());NF=sum(z['nf'] for z in zahl.values());G=np.full((ny,nx),-1,np.int32);MB=np.zeros((ny,nx),'u1');raus=[];verschoben=[];F=None;PP=[];PL=[];PZ=[];routen=[];orte=[];wk_alle=[];wl=[];ak_alle=[];dateien=[];adateien=[];avon=[];bilder=[];to=0;wo=N0;wz=0;mb=0;ff=[];namen={};warn=[];sek=0;spmax=0
     def neuname(n):      # Namen von Waenden sind im ganzen Stueck eindeutig
         if n in namen_e:return namen_e[n]
         b=re.sub(r' \d+$','',n);namen[b]=namen.get(b,0)+1;namen_e[n]=b if namen[b]==1 else '%s %d'%(b,namen[b]);return namen_e[n]
     for e in NE:
-        E=pickle.load(open(A+'einheit_%02d.pkl'%e,'rb'));n0,nf=E['n0'],E['nf'];i0,i1,j0,j1=E['fen'];dx,dy=E['dx'],E['dy'];m=np.empty(nf,np.int64);m[:n0]=to+np.arange(n0);m[n0:]=wo+np.arange(nf-n0);namen_e={};sek+=E['sekunden'];spmax=max(spmax,E['speicher_mb'])
+        E=winzlinge(nr,pickle.load(open(A+'einheit_%02d.pkl'%e,'rb')));n0,nf=E['n0'],E['nf'];i0,i1,j0,j1=E['fen'];dx,dy=E['dx'],E['dy'];m=np.empty(nf,np.int64);m[:n0]=to+np.arange(n0);m[n0:]=wo+np.arange(nf-n0);namen_e={};sek+=E['sekunden'];spmax=max(spmax,E['speicher_mb'])
         sel=E['ids']>=0;G[i0:i1,j0:j1][sel]=m[E['ids'][sel]];np.maximum(MB[i0:i1,j0:j1],E['maske_bild'],out=MB[i0:i1,j0:j1])
         if F is None:F={k:np.zeros(NF,a.dtype) for k,a in E['F'].items()}
         for k,a in E['F'].items():F[k][m]=a
@@ -492,7 +510,7 @@ if __name__=='__main__':
                 for e,(p,t) in list(lauf.items()):
                     if p.poll() is None:continue
                     del lauf[e];print('Einheit',e,'gebaut' if p.returncode==0 else 'FEHLER %d'%p.returncode,round(time.time()-t),'s',flush=True)
-                    if p.returncode and lauf:L_.append(e);par=1      # vermutlich der Speicher: einzeln noch einmal
+                    if p.returncode and lauf:L_.append(e);os.environ['MM_FREI']=str(int(os.environ.get('MM_FREI','4200'))+700)      # vermutlich der Speicher: einzeln noch einmal
                     elif p.returncode:sys.exit(1)
             neu=False
             if not grenzreste(nr):break

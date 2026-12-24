@@ -83,8 +83,14 @@
  ],
  "waende": [],
  "markant": [],
- "leichteste_frei": {},
- "leichteste_frei_grund": {},
+ "leichteste_frei": {
+  "e02a435": 3,
+  "e14a092": 3
+ },
+ "leichteste_frei_grund": {
+  "e02a435": "Die Route „Nordgrat ab Gasteretal“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e14a092": "Die Route „Nordwestgrat über den Rothornsattel (Normalweg)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
  "kasten_rand": [
   0.12,
   0.14,
@@ -182,6 +188,13 @@
     "z": 3568,
     "grund": ""
    }
+  ],
+  "ROUTE_BLUEEMLISALPHORN_WEST_FLANK": [
+   {
+    "name": "Fuß der Westflanke unter dem Rothornsattel",
+    "weg": true,
+    "grund": "Der Punkt am Gletscherrand lag in einer Sackgasse und ist weggelassen."
+   }
   ]
  },
  "abschnitt_korrektur": {
@@ -237,5 +250,170 @@
    "lon": 7.78315
   }
  },
- "einheit_prom": 130
+ "einheit_prom": 130,
+ "leichteste_frei_netz": {
+  "e02a435": 3,
+  "e14a092": 3
+ },
+ "wegpunkte_neu": {
+  "ROUTE_DOLDENHORN_GALLETGRAT_NORTHWEST_RIDGE": {
+   "punkte": [
+    [
+     "Fründenhütte SAC",
+     46.483627,
+     7.741808,
+     2560
+    ],
+    [
+     "Punkt auf 2644 m",
+     46.479123,
+     7.743892,
+     2644
+    ],
+    [
+     "Punkt auf 2805 m",
+     46.477842,
+     7.741968,
+     2805
+    ],
+    [
+     "Beginn des Galletgrats",
+     46.477465,
+     7.740478,
+     2931
+    ],
+    [
+     "Punkt auf 3013 m",
+     46.476119,
+     7.740835,
+     3013
+    ],
+    [
+     "Punkt auf 3128 m",
+     46.474774,
+     7.741257,
+     3128
+    ],
+    [
+     "Turm im Galletgrat",
+     46.473249,
+     7.741683,
+     3241
+    ],
+    [
+     "Punkt auf 3271 m",
+     46.472444,
+     7.742157,
+     3271
+    ],
+    [
+     "Einmündung in den Ostgrat",
+     46.470921,
+     7.742779,
+     3439
+    ],
+    [
+     "Punkt auf 3474 m",
+     46.470473,
+     7.739676,
+     3474
+    ],
+    [
+     "Punkt auf 3518 m",
+     46.469736,
+     7.737335,
+     3518
+    ],
+    [
+     "Gipfel Doldenhorn",
+     46.468612,
+     7.735004,
+     3634
+    ]
+   ],
+   "enden": [
+    2931,
+    3241,
+    3271,
+    3439
+   ]
+  },
+  "ROUTE_DOLDENHORN_NORTH_FACE": {
+   "punkte": [
+    [
+     "Fründenhütte SAC",
+     46.483627,
+     7.741808,
+     2560
+    ],
+    [
+     "Felsstufe mit Drahtseilen",
+     46.479171,
+     7.740113,
+     2741
+    ],
+    [
+     "Fuß der Nordwand",
+     46.475636,
+     7.73785,
+     2973
+    ],
+    [
+     "Mitte der Nordwand, Eis",
+     46.47248,
+     7.737272,
+     3150
+    ],
+    [
+     "Ausstieg der Nordwand",
+     46.469717,
+     7.735642,
+     3503
+    ],
+    [
+     "Gipfel Doldenhorn",
+     46.468612,
+     7.735004,
+     3634
+    ]
+   ],
+   "enden": [
+    2737,
+    2973,
+    3522
+   ]
+  },
+  "ROUTE_DOLDENHORN_SOUTHEAST_WALL_DOLDORPHIN_2008": {
+   "punkte": [
+    [
+     "Fuß der Südostwand",
+     46.467242,
+     7.739737,
+     3180
+    ],
+    [
+     "Ende der drei brüchigen Einstiegsseillängen",
+     46.467592,
+     7.738818,
+     3265
+    ],
+    [
+     "Südostwand, obere Hälfte",
+     46.468155,
+     7.736851,
+     3431
+    ],
+    [
+     "Gipfel Doldenhorn",
+     46.468612,
+     7.735004,
+     3634
+    ]
+   ],
+   "enden": [
+    3265
+   ]
+  }
+ },
+ "wegpunkte_grund": "Die Lage der Wegpunkte ist nach dem Höhenmodell und der Beschreibung neu gesetzt, die geschätzten Koordinaten der Recherche lagen neben dem Grat oder der Wand."
 }

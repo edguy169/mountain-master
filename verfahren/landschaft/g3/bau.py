@@ -70,7 +70,7 @@ class Massiv:
             if kb>1:b=cv2.blur(b,(kb+1,kb+1))
             r,g,bl=b[...,0],b[...,1],b[...,2];hell=(r+g+bl)/3;exg=(2*g-r-bl)/(r+g+bl+1e-6)
             veg=exg>.03;bo[veg&(hell<np.percentile(hell[veg],60) if veg.any() else False)]=3;bo[veg&(bo==0)]=2;bo[(~veg)&(s.steil>25)&(s.steil<38)&(hell<np.percentile(hell,50))]=1
-            bo[s.steil>45]=0;bo=cv2.medianBlur(bo,5);s.bild=b
+            bg_=K.get('baumgrenze',9999);bo[(bo==3)&(z>bg_+100)]=2;bo[(bo==2)&(z>bg_+500)]=0;bo[s.steil>45]=0;bo=cv2.medianBlur(bo,5);s.bild=b
         else:s.bild=None;hell=np.zeros(z.shape,'f4')
         # Gletscher, Firn und Moraene (Gletscherumrisse aus dem Randolph Glacier Inventory, Firn ueber der Schneegrenze)
         s.eis=s.raster(np.load(s.A+'eis.npy',mmap_mode='r')).astype(bool) if os.path.exists(s.A+'eis.npy') else np.zeros(z.shape,bool);sg=K.get('schneegrenze',9999)
@@ -465,13 +465,17 @@ class Massiv:
             T=[S for S in T if S['ket']]
             if len(T)>1:T=[S for S in T if len(S['ket'])>2] or T[:1]      # ein kurzes Streifen der Nachbareinheit zaehlt nicht, die Luecke schliesst stueck.py
             for S in T:      # keine Schleifen: kommt ein Feld noch einmal, faellt der Umweg dazwischen weg
-                k2=[];t2=[];wo={}
+                k2=[];t2=[];wo={};raus_=[]
                 for f,t_ in zip(S['ket'],S['tk']):
                     if f in wo:
+                        if t_-t2[wo[f]]>.15:raus_.append((t2[wo[f]],t_))      # auch die gezeichnete Linie geht den Umweg nicht
                         for g in k2[wo[f]+1:]:del wo[g]
                         del k2[wo[f]+1:],t2[wo[f]+1:]
                     else:wo[f]=len(k2);k2.append(f);t2.append(t_)
                 S['ket'],S['tk']=k2,t2
+                if raus_ and S['lin']:
+                    ok_=[not any(u_<t_<v_ for u_,v_ in raus_) for t_ in S['tl']];ok_[0]=ok_[-1]=True
+                    for q_ in ('lin','tl','net'):S[q_]=[w_ for w_,o_ in zip(S[q_],ok_) if o_]
             return T
         def bergab(S):
             zk=F['z'][np.array(S['ket'])].astype('f8');return float(np.max(np.maximum.accumulate(zk)-zk))
