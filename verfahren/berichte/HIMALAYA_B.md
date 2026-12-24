@@ -44,7 +44,7 @@ Alle vier stecken vermutlich auch in den anderen Karten oder Kopien.
 
 ## Annahmen
 - Grenze im Süden durch die Täler gelegt, weil die Kämme dort ohne Tal auslaufen.
-- Die NASA misst an der Annapurna 65 Prozent, am Dhaulagiri nur 5. Der Rest ist Copernicus mit 30 m, in fünf Schluchten ASTER mit 30 m. Die großen Wände am Dhaulagiri sind dadurch zu weich.
+- Die NASA misst an der Annapurna 65 Prozent, am Dhaulagiri nur 5. Der Rest ist Copernicus mit 30 m, an sieben Stellen (Schluchten und eine Flanke der Annapurna II) ASTER mit 30 m. Die großen Wände am Dhaulagiri sind dadurch zu weich.
 - 20 Nebengipfel und mehrere Ziele auf ihre echte Höhe gezogen.
 - Gestein geschätzt, unten Gneis, oben Kalk. Lawinen in der Anzeige halb wie am Everest.
 - Alte Basislager liegen am richtigen Platz, aber bis 600 m tiefer als in den Berichten, weil die Gletscher eingesunken sind oder die Höhenangabe nicht passt.
