@@ -72,31 +72,45 @@
    "wegpunkte": [
     {
      "name": "Fuß der Südwand",
-     "lat": 40.27975,
-     "lon": -105.6727,
-     "z": 3465,
-     "genau": "belegt"
+     "lat": 40.2794,
+     "lon": -105.6726,
+     "z": 3426,
+     "genau": false
     },
     {
-     "name": "Kaminsystem",
+     "name": "Erste Grasterrasse",
+     "lat": 40.2798,
+     "lon": -105.67265,
+     "z": 3467,
+     "genau": false
+    },
+    {
+     "name": "Zweite Grasterrasse",
      "lat": 40.28,
      "lon": -105.6727,
-     "z": 3523,
-     "genau": "geschätzt"
+     "z": 3520,
+     "genau": false
     },
     {
-     "name": "Große Terrasse",
-     "lat": 40.28018,
-     "lon": -105.6727,
-     "z": 3590,
-     "genau": "belegt"
+     "name": "Grasband an der Ostseite",
+     "lat": 40.2802,
+     "lon": -105.6725,
+     "z": 3573,
+     "genau": false
     },
     {
      "name": "Pizza Pan Stand",
      "lat": 40.2803,
      "lon": -105.67262,
-     "z": 3630,
-     "genau": "belegt"
+     "z": 3603,
+     "genau": false
+    },
+    {
+     "name": "Schneide unter dem höchsten Punkt",
+     "lat": 40.28035,
+     "lon": -105.67268,
+     "z": 3642,
+     "genau": false
     },
     {
      "name": "Petit Grepon",
@@ -108,11 +122,11 @@
    ],
    "abschnitte": [
     {
-     "name": "Einfache Länge und untere Stufen",
-     "von_z": 3465,
-     "bis_z": 3523,
+     "name": "Verschneidung oder Kamin zur ersten Terrasse (Seillänge 1, 180 Fuß, 5.3)",
+     "von_z": 3426,
+     "bis_z": 3467,
      "baustein": "Leichter Fels",
-     "fels": 4,
+     "fels": 3,
      "eis": 0,
      "steil_grad": 55,
      "griffe": 3,
@@ -124,9 +138,9 @@
      "quelle": "https://summitpost.org/south-face-5-8/155418"
     },
     {
-     "name": "Kamine in der Wandmitte",
-     "von_z": 3523,
-     "bis_z": 3590,
+     "name": "Großer Kamin mit Klemmblock und Riss zur zweiten Terrasse (Seillängen 2 und 3, 130 und 100 Fuß, 5.6 und 5.7)",
+     "von_z": 3467,
+     "bis_z": 3520,
      "baustein": "Kamin",
      "fels": 5,
      "eis": 0,
@@ -140,9 +154,9 @@
      "quelle": "https://summitpost.org/south-face-5-8/155418"
     },
     {
-     "name": "Schlüsselseillänge",
-     "von_z": 3590,
-     "bis_z": 3615,
+     "name": "Kleiner Kamin und Schlüssellänge mit Fingerriss (Seillängen 4 und 5, 110 und 120 Fuß, bis 5.8)",
+     "von_z": 3520,
+     "bis_z": 3573,
      "baustein": "Riss",
      "fels": 6,
      "eis": 0,
@@ -156,10 +170,42 @@
      "quelle": "https://summitpost.org/south-face-5-8/155418"
     },
     {
-     "name": "Quergang an die Ostwand und oben hinauf",
-     "von_z": 3615,
-     "bis_z": 3658,
+     "name": "Lange Länge an der Ostwand zum Pizza Pan Stand (Seillänge 6, 130 Fuß, 5.7)",
+     "von_z": 3573,
+     "bis_z": 3603,
      "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-face-5-8/155418"
+    },
+    {
+     "name": "Dünner Riss und griffige Stufen zur Schneide (Seillänge 7, 170 Fuß, 5.7)",
+     "von_z": 3603,
+     "bis_z": 3642,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-face-5-8/155418"
+    },
+    {
+     "name": "Quergang am Grat zum höchsten Punkt (Seillänge 8, 70 Fuß, 5.6)",
+     "von_z": 3642,
+     "bis_z": 3658,
+     "baustein": "Felsgrat",
      "fels": 5,
      "eis": 0,
      "steil_grad": 75,
@@ -175,15 +221,15 @@
    "stufe": "B",
    "quellen": [
     "https://www.summitpost.org/mountain/150194",
-    "https://summitpost.org/south-face-5-8/155418"
+    "https://summitpost.org/south-face-5-8/155418",
+    "https://www.mountainproject.com/v/106499126",
+    "https://stephabegg.com/trip-reports/colorado/petit-grepon-south-face/"
    ],
-   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Das Raster zeigt den schmalen Turm nur mit 3632 m. Acht Seillängen. Einer der Fifty Classic Climbs of North America.",
+   "offen": "Die Wegpunkte sind auf dem Höhenraster geschätzt, die Höhen der Stände sind aus den Seillängen verteilt. Das Raster zeigt den schmalen Turm nur mit 3632 m. Acht Seillängen. Einer der Fifty Classic Climbs of North America.",
    "gesucht": [
+    "Petit Grepon South Face pitch by pitch lengths pizza pan belay 5.8 chimney",
     "Petit Grepon South Face first ascent routes Rocky Mountain National Park",
-    "Petit Grepon north face East face route first ascent Southwest Corner Sharkstooth climbing Mountain Project",
-    "\"Petit Grepon\" \"north face\" first ascent Kor climb Cathedral Spires 1960s Davidson Buckingham",
-    "Petit Grepon Neathawk Collett direct start Southwest Corner 2012",
-    "Petit Grepon East Face route climbing Sky Pond description"
+    "Petit Grepon North Face Standard Route 5.6 descent rappel Sharkstooth col pitches"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -202,38 +248,45 @@
    "frei_bis_1962": null,
    "grad_original": "III 5.9",
    "grad_uiaa": "VI",
-   "wert_fels": 7,
+   "wert_fels": 6,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "pfeiler",
    "wegpunkte": [
     {
      "name": "Einstieg an der Südwestecke",
-     "lat": 40.27978,
-     "lon": -105.67278,
-     "z": 3465,
-     "genau": "belegt"
+     "lat": 40.27942,
+     "lon": -105.67275,
+     "z": 3426,
+     "genau": false
     },
     {
-     "name": "Linksverschneidung",
-     "lat": 40.28005,
-     "lon": -105.67285,
-     "z": 3540,
-     "genau": "belegt"
+     "name": "Erste Grasterrasse",
+     "lat": 40.2798,
+     "lon": -105.67265,
+     "z": 3467,
+     "genau": false
+    },
+    {
+     "name": "Zweite Grasterrasse",
+     "lat": 40.28,
+     "lon": -105.6727,
+     "z": 3520,
+     "genau": false
     },
     {
      "name": "Schulter des Petit Grepon",
      "lat": 40.28022,
      "lon": -105.67285,
-     "z": 3595,
-     "genau": "belegt"
+     "z": 3590,
+     "genau": false
     },
     {
      "name": "Scharte unter der Gipfelschneide",
      "lat": 40.28035,
      "lon": -105.6728,
-     "z": 3628,
-     "genau": "belegt"
+     "z": 3635,
+     "genau": false
     },
     {
      "name": "Petit Grepon",
@@ -245,59 +298,59 @@
    ],
    "abschnitte": [
     {
-     "name": "Linksgeneigte Stufen und Verschneidung",
-     "von_z": 3465,
-     "bis_z": 3540,
+     "name": "Linksverschneidung zur ersten Terrasse (Seillänge 1, rund 200 Fuß, 5.4)",
+     "von_z": 3426,
+     "bis_z": 3467,
      "baustein": "Verschneidung",
-     "fels": 5,
+     "fels": 4,
      "eis": 0,
      "steil_grad": 72,
      "griffe": 3,
-     "haken": 1,
+     "haken": 0,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105754654/southwest-corner?print=1"
+     "quelle": "https://www.mountainproject.com/route/105754654/southwest-corner"
     },
     {
-     "name": "Schuppen und Risse zur Schulter",
-     "von_z": 3540,
-     "bis_z": 3595,
-     "baustein": "Riss",
+     "name": "Nach links geneigte Verschneidung zur zweiten Terrasse (Seillängen 2 und 3, 5.6 und 5.5)",
+     "von_z": 3467,
+     "bis_z": 3520,
+     "baustein": "Verschneidung",
      "fels": 5,
      "eis": 0,
      "steil_grad": 75,
      "griffe": 3,
-     "haken": 1,
+     "haken": 0,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105754654/southwest-corner?print=1"
+     "quelle": "https://www.mountainproject.com/route/105754654/southwest-corner"
     },
     {
-     "name": "Risse an der Schulter und Dach",
-     "von_z": 3595,
-     "bis_z": 3628,
-     "baustein": "Dach und Überhang",
-     "fels": 7,
+     "name": "Flache Verschneidungen, Risse und steile Platten, dann lange Kante zur Schulter (Seillängen 4 und 5, 5.7 und 5.8)",
+     "von_z": 3520,
+     "bis_z": 3590,
+     "baustein": "Riss",
+     "fels": 6,
      "eis": 0,
      "steil_grad": 88,
      "griffe": 2,
-     "haken": 1,
+     "haken": 0,
      "fest": "fest",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105754654/southwest-corner?print=1"
+     "quelle": "https://www.mountainproject.com/route/105754654/southwest-corner"
     },
     {
-     "name": "Kante zum höchsten Punkt",
-     "von_z": 3628,
-     "bis_z": 3658,
-     "baustein": "Felsgrat",
-     "fels": 5,
+     "name": "Senkrechter Riss und kleines Dach (Seillänge 6, 5.9)",
+     "von_z": 3590,
+     "bis_z": 3615,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
      "eis": 0,
      "steil_grad": 70,
      "griffe": 3,
@@ -306,21 +359,52 @@
      "markant": false,
      "gefahr": "serac",
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105754654/southwest-corner?print=1"
+     "quelle": "https://www.mountainproject.com/route/105754654/southwest-corner"
+    },
+    {
+     "name": "Kante durch eine Ausbuchtung mit Doppelrissen zur Scharte (Seillänge 7, 5.7)",
+     "von_z": 3615,
+     "bis_z": 3635,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105754654/southwest-corner"
+    },
+    {
+     "name": "Wie die Südwand zum höchsten Punkt",
+     "von_z": 3635,
+     "bis_z": 3658,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105754654/southwest-corner"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.mountainproject.com/route/105754654/southwest-corner?print=1",
-    "https://www.summitpost.org/mountain/150194"
+    "https://www.summitpost.org/mountain/150194",
+    "https://www.mountainproject.com/route/105754654/southwest-corner",
+    "https://stephabegg.com/?p=12213"
    ],
-   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Das Raster zeigt den schmalen Turm nur mit 3632 m. ",
+   "offen": "Die Wegpunkte sind auf dem Höhenraster geschätzt. Das Raster zeigt den schmalen Turm nur mit 3632 m. Die Höhen der Stände nennt keine gelesene Quelle.",
    "gesucht": [
-    "Petit Grepon South Face first ascent routes Rocky Mountain National Park",
-    "Petit Grepon north face East face route first ascent Southwest Corner Sharkstooth climbing Mountain Project",
-    "\"Petit Grepon\" \"north face\" first ascent Kor climb Cathedral Spires 1960s Davidson Buckingham",
-    "Petit Grepon Neathawk Collett direct start Southwest Corner 2012",
-    "Petit Grepon East Face route climbing Sky Pond description"
+    "Petit Grepon Southwest Corner 5.9 route pitches description",
+    "Petit Grepon north face East face route first ascent Southwest Corner Sharkstooth climbing Mountain Project"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -536,15 +620,14 @@
    "stufe": "C",
    "quellen": [
     "https://www.summitpost.org/petit-grepon/climbers-log/150194/d-5",
-    "https://www.summitpost.org/mountain/150194"
+    "https://www.summitpost.org/mountain/150194",
+    "https://summitpost.org/petit-grepon-south-face-free-solo/168586"
    ],
-   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Das Raster zeigt den schmalen Turm nur mit 3632 m. Kurze Route auf der Rückseite, auf der Seite Standard Route genannt. Verlauf und Höhen geschätzt.",
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Das Raster zeigt den schmalen Turm nur mit 3632 m. Kurze Route auf der Rückseite, auf der Seite Standard Route genannt. Verlauf und Höhen geschätzt. Den Verlauf beschreibt keine gelesene Quelle genauer.",
    "gesucht": [
-    "Petit Grepon South Face first ascent routes Rocky Mountain National Park",
-    "Petit Grepon north face East face route first ascent Southwest Corner Sharkstooth climbing Mountain Project",
-    "\"Petit Grepon\" \"north face\" first ascent Kor climb Cathedral Spires 1960s Davidson Buckingham",
-    "Petit Grepon Neathawk Collett direct start Southwest Corner 2012",
-    "Petit Grepon East Face route climbing Sky Pond description"
+    "Petit Grepon North Face Standard Route 5.6 descent rappel Sharkstooth col pitches",
+    "Petit Grepon standard route 5.6 north side from col behind spire pitches",
+    "\"Petit Grepon\" \"north face\" first ascent Kor climb Cathedral Spires 1960s Davidson Buckingham"
    ],
    "vor_1963": null
   },
@@ -739,22 +822,21 @@
    "stufe": "C",
    "quellen": [
     "https://www.summitpost.org/petit-grepon/climbers-log/150194/d-5",
-    "https://www.summitpost.org/mountain/150194"
+    "https://www.summitpost.org/mountain/150194",
+    "https://summitpost.org/petit-grepon-south-face-free-solo/168586"
    ],
    "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Das Raster zeigt den schmalen Turm nur mit 3632 m. Gleiche Linie wie die North Face.",
    "gesucht": [
-    "Petit Grepon South Face first ascent routes Rocky Mountain National Park",
-    "Petit Grepon north face East face route first ascent Southwest Corner Sharkstooth climbing Mountain Project",
-    "\"Petit Grepon\" \"north face\" first ascent Kor climb Cathedral Spires 1960s Davidson Buckingham",
-    "Petit Grepon Neathawk Collett direct start Southwest Corner 2012",
-    "Petit Grepon East Face route climbing Sky Pond description"
+    "Petit Grepon North Face Standard Route 5.6 descent rappel Sharkstooth col pitches",
+    "Petit Grepon standard route 5.6 north side from col behind spire pitches",
+    "\"Petit Grepon\" \"north face\" first ascent Kor climb Cathedral Spires 1960s Davidson Buckingham"
    ],
    "vor_1963": null,
    "gleich_wie": "ROUTE_PETIT_GREPON_NORTH_FACE"
   },
   {
    "id": "MM_NEU_PETIT_GREPON_ABSTIEG",
-   "name": "Abseilen über die Rückseite",
+   "name": "Abseilen zum Einstieg der Südwand",
    "art": "ROUTE",
    "wichtig": "B",
    "jahr": null,
@@ -769,25 +851,25 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Scharte zum Sharkstooth",
-     "lat": 40.28065,
-     "lon": -105.6728,
-     "z": 3615,
-     "genau": "belegt"
+     "name": "Fuß der Südwand",
+     "lat": 40.2794,
+     "lon": -105.6726,
+     "z": 3426,
+     "genau": false
     },
     {
-     "name": "Rückseite des Turms",
-     "lat": 40.28055,
-     "lon": -105.67275,
-     "z": 3628,
-     "genau": "belegt"
+     "name": "Erste Grasterrasse",
+     "lat": 40.2798,
+     "lon": -105.67265,
+     "z": 3467,
+     "genau": false
     },
     {
-     "name": "Unter dem höchsten Punkt",
-     "lat": 40.28048,
-     "lon": -105.67273,
-     "z": 3642,
-     "genau": "belegt"
+     "name": "Grasband an der Ostseite",
+     "lat": 40.2802,
+     "lon": -105.6725,
+     "z": 3573,
+     "genau": false
     },
     {
      "name": "Petit Grepon",
@@ -799,9 +881,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Abseilstrecke zur Scharte",
-     "von_z": 3615,
-     "bis_z": 3650,
+     "name": "Letzte Abseilstelle von der ersten Terrasse zum Boden (rund 60 m)",
+     "von_z": 3426,
+     "bis_z": 3467,
      "baustein": "Steile Wand",
      "fels": 3,
      "eis": 0,
@@ -812,39 +894,58 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mountain/150194",
+     "quelle": "https://www.mountainproject.com/v/106499126",
      "abseilen": true,
      "hoehe_m": 35
     },
     {
-     "name": "Stufen unter dem höchsten Punkt",
-     "von_z": 3650,
-     "bis_z": 3658,
-     "baustein": "Leichter Fels",
+     "name": "Abseilen über die Leere zu Haken unter einem Zacken und weiter zur ersten Terrasse (rund 55 m und mehr als 60 m)",
+     "von_z": 3467,
+     "bis_z": 3573,
+     "baustein": "Steile Wand",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 50,
+     "steil_grad": 80,
      "griffe": 3,
      "haken": 1,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/mountain/150194"
+     "quelle": "https://www.mountainproject.com/v/106499126",
+     "abseilen": true,
+     "hoehe_m": 35
+    },
+    {
+     "name": "Drei Abseilstellen vom höchsten Punkt zum großen Grasband (je rund 50 m)",
+     "von_z": 3573,
+     "bis_z": 3658,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/106499126",
+     "abseilen": true,
+     "hoehe_m": 35
     }
    ],
    "stufe": "C",
    "quellen": [
     "https://www.summitpost.org/mountain/150194",
-    "https://www.mountainproject.com/route/105754654/southwest-corner?print=1"
+    "https://www.mountainproject.com/route/105754654/southwest-corner?print=1",
+    "https://www.mountainproject.com/v/106499126",
+    "https://summitpost.org/south-face-5-8/155418"
    ],
-   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Das Raster zeigt den schmalen Turm nur mit 3632 m. Vom Gipfel wird in mehreren Stufen abgeseilt. Hier vereinfacht als eine Strecke, Wegpunkte in Aufstiegsrichtung.",
+   "offen": "Sechs Abseilstellen mit Bohrhaken, zwei 60 m Seile. Hier in Aufstiegsrichtung angegeben. Früher wurde auch von Ankern an der Nordostseite abgeseilt.",
    "gesucht": [
-    "Petit Grepon South Face first ascent routes Rocky Mountain National Park",
-    "Petit Grepon north face East face route first ascent Southwest Corner Sharkstooth climbing Mountain Project",
-    "\"Petit Grepon\" \"north face\" first ascent Kor climb Cathedral Spires 1960s Davidson Buckingham",
-    "Petit Grepon Neathawk Collett direct start Southwest Corner 2012",
-    "Petit Grepon East Face route climbing Sky Pond description"
+    "Petit Grepon South Face pitch by pitch lengths pizza pan belay 5.8 chimney",
+    "Petit Grepon North Face Standard Route 5.6 descent rappel Sharkstooth col pitches"
    ],
    "vor_1963": null,
    "verlauf": "gelaende"
