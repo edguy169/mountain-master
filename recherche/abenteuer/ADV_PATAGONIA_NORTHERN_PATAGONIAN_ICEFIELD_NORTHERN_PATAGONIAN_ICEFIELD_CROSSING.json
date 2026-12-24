@@ -1,0 +1,195 @@
+{
+ "ziel": "ADV_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_NORTHERN_PATAGONIAN_ICEFIELD_CROSSING",
+ "name": "Northern Patagonian Icefield Crossing",
+ "start": {
+  "name": "Laguna San Rafael, Gletscherfront",
+  "lat": -46.66,
+  "lon": -73.82
+ },
+ "ende": {
+  "name": "Front Glaciar Steffen",
+  "lat": -47.46,
+  "lon": -73.62
+ },
+ "laenge_km": 140.0,
+ "wegpunkte": [
+  {
+   "name": "Laguna San Rafael, Gletscherfront",
+   "lat": -46.66,
+   "lon": -73.82,
+   "z": 0,
+   "km": 0.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Rand des Plateaus am Glaciar San Rafael",
+   "lat": -46.7,
+   "lon": -73.55,
+   "z": 1100,
+   "km": 30.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Plateau südwestlich des San Valentín",
+   "lat": -46.72,
+   "lon": -73.38,
+   "z": 1400,
+   "km": 45.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Plateau Mitte",
+   "lat": -46.95,
+   "lon": -73.48,
+   "z": 1300,
+   "km": 75.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Plateau westlich des Cerro Arenales",
+   "lat": -47.18,
+   "lon": -73.52,
+   "z": 1400,
+   "km": 103.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Oberer Glaciar Steffen",
+   "lat": -47.3,
+   "lon": -73.55,
+   "z": 900,
+   "km": 118.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Front Glaciar Steffen",
+   "lat": -47.46,
+   "lon": -73.62,
+   "z": 50,
+   "km": 140.0,
+   "genau": "geschätzt"
+  }
+ ],
+ "abschnitte": [
+  {
+   "name": "Aufstieg über den Glaciar San Rafael",
+   "von_km": 0.0,
+   "bis_km": 30.0,
+   "boden": "Gletscher",
+   "hoehe_von": 0,
+   "hoehe_bis": 1100,
+   "gefahren": [
+    "Eisbruch",
+    "Spalten",
+    "kalbende Front",
+    "Regen"
+   ]
+  },
+  {
+   "name": "Plateau unter dem San Valentín",
+   "von_km": 30.0,
+   "bis_km": 45.0,
+   "boden": "Inlandeis",
+   "hoehe_von": 1100,
+   "hoehe_bis": 1400,
+   "gefahren": [
+    "Spalten",
+    "Sturm",
+    "Whiteout"
+   ]
+  },
+  {
+   "name": "Nördliches Plateau",
+   "von_km": 45.0,
+   "bis_km": 75.0,
+   "boden": "Inlandeis",
+   "hoehe_von": 1400,
+   "hoehe_bis": 1300,
+   "gefahren": [
+    "Whiteout",
+    "Sturm",
+    "nasser Schnee"
+   ]
+  },
+  {
+   "name": "Plateau zum Cerro Arenales",
+   "von_km": 75.0,
+   "bis_km": 103.0,
+   "boden": "Inlandeis",
+   "hoehe_von": 1300,
+   "hoehe_bis": 1400,
+   "gefahren": [
+    "Sturm",
+    "Spalten",
+    "Whiteout"
+   ]
+  },
+  {
+   "name": "Abstieg zum oberen Steffen",
+   "von_km": 103.0,
+   "bis_km": 118.0,
+   "boden": "Gletscher",
+   "hoehe_von": 1400,
+   "hoehe_bis": 900,
+   "gefahren": [
+    "Spalten",
+    "Eisbruch"
+   ]
+  },
+  {
+   "name": "Glaciar Steffen bis zur Front",
+   "von_km": 118.0,
+   "bis_km": 140.0,
+   "boden": "Gletscher",
+   "hoehe_von": 900,
+   "hoehe_bis": 50,
+   "gefahren": [
+    "Spalten",
+    "Schmelzwasserbäche",
+    "Moränen"
+   ]
+  }
+ ],
+ "jahreszeit": {
+  "monate": "November bis März, im Winter selten",
+  "temperatur": "geschätzt, auf dem Plateau im Sommer minus 8 bis plus 5 Grad, an der Küste 5 bis 15 Grad",
+  "wind": "stürmischer Westwind, sehr viel Regen und Schnee, Stürme über 100 km/h (geschätzt)"
+ },
+ "rekorde": [
+  {
+   "art": "erster",
+   "jahr": 1973,
+   "wer": "drei Mitglieder der britischen Joint Services Expedition (Leitung C. H. Agnew), vom Fuß des San Valentín zum Steffengletscher, als erste Querung nicht ausdrücklich belegt",
+   "quelle": "https://en.wikipedia.org/wiki/Northern_Patagonian_Ice_Field"
+  },
+  {
+   "art": "schnellster",
+   "jahr": 1993,
+   "wer": "Franco Dellatorre, Arturo Giovanoli, Romolo Nottaris, Querung ab Laguna San Rafael in 14 Tagen",
+   "quelle": "https://publications.americanalpineclub.org/articles/13201216546"
+  },
+  {
+   "art": "winter",
+   "jahr": null,
+   "wer": "Pablo Besser leitete die erste volle Winterquerung, Jahr nicht gefunden",
+   "quelle": "https://blogpatagonia.australis.com/explorers-famous-people-from-chile/"
+  }
+ ],
+ "stand_1963": "Kein belegter voller Weg von Nord nach Süd. 1952 Erstbesteigung des San Valentín vom Eisfeld aus, 1958 chilenisch japanische Unternehmung auf dem Eis. Eric Shipton querte erst im Sommer 1963/64 vom San Rafael Gletscher nach Argentinien.",
+ "anreise": {
+  "wie": "Mit dem Schiff ab Puerto Montt oder Puerto Chacabuco zur Laguna San Rafael, am Ende mit dem Boot den Río Huemules bzw. Baker Fjord hinaus (geschätzt)",
+  "ab_jahr": null,
+  "erlaubnis": "Nationalpark Laguna San Rafael, Anmeldung bei CONAF (Einzelheiten nicht nachgeprüft)"
+ },
+ "stationen": [],
+ "varianten": "Ost West Querung (Shipton 1963/64 in umgekehrter Richtung, San Rafael nach Argentinien). 2006 Längsquerung durch Pablo Besser.",
+ "quellen": [
+  "https://en.wikipedia.org/wiki/Northern_Patagonian_Ice_Field",
+  "https://publications.americanalpineclub.org/articles/13201216546",
+  "http://www.perrosalpinos.cl/imagenes/relatosdelosperros/altodelosarrieros/guias/Guia%20de%20Cerros%20de%20Patagonia.pdf",
+  "https://www.swoop-patagonia.com/regions/ice-cap",
+  "https://blogpatagonia.australis.com/explorers-famous-people-from-chile/",
+  "daten/routen.json"
+ ],
+ "bemerkung_fehlend": "Verlauf, Koordinaten, Länge, Höhen, Klima geschätzt. Kein Alleinrekord gefunden. Jahr der ersten Winterquerung offen. Keine Hütten belegt."
+}

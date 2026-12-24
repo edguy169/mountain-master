@@ -17,7 +17,7 @@ Jedes Abenteuer hat genau eine Route (P46). Stehen in `daten/routen.json` zwei E
 - [ ] Greenland East-West Crossing, 1, `recherche/abenteuer/ADV_ARCTIC_GREENLAND_ICE_SHEET_GREENLAND_EAST_WEST_CROSSING.json`.
 - [ ] Greenland Longitudinal Crossing, 1, `recherche/abenteuer/ADV_ARCTIC_GREENLAND_ICE_SHEET_GREENLAND_LONGITUDINAL_CROSSING.json`.
 - [ ] Jostedalsbreen Traverse, 2, `recherche/abenteuer/ADV_EUROPE_EUROPEAN_GLACIERS_JOSTEDALSBREEN_TRAVERSE.json`.
-- [ ] Northern Patagonian Icefield Crossing, 2, `recherche/abenteuer/ADV_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_NORTHERN_PATAGONIAN_ICEFIELD_CROSSING.json`.
+- [x] Northern Patagonian Icefield Crossing, 2, `recherche/abenteuer/ADV_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_NORTHERN_PATAGONIAN_ICEFIELD_CROSSING.json`.
 - [ ] Antarctica Transcontinental Crossing, 2, `recherche/abenteuer/ADV_ANTARCTICA_CONTINENTAL_TRAVERSE_ANTARCTICA_TRANSCONTINENTAL_CROSSING.json`. Die Varianten allein oder ohne Unterstützung sind Stile auf derselben Route, keine eigenen Abenteuer. Ihre Einträge aus `daten/routen.json` gehören hierher, vor allem für die Rekorde.
 - [ ] Gobi Longitudinal Crossing, 1, `recherche/abenteuer/ADV_ASIA_GOBI_GOBI_LONGITUDINAL_CROSSING.json`.
 - [ ] Shackleton Endurance Escape Recreation, 1, `recherche/abenteuer/ADV_GLOBAL_HISTORIC_EXPEDITION_RECREATION_SHACKLETON_ENDURANCE_ESCAPE_RECREATION.json`. Nur die Überquerung von Südgeorgien zu Fuß, die Bootsfahrt ist die Anreise (P331).
