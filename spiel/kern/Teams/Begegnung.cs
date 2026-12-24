@@ -53,23 +53,26 @@ public sealed partial class Gemeinschaft
         {
             // Was er sagt, hängt daran, ob er ihn mag und ob er dort selbst noch etwas vorhat (P238)
             var wieviel = Reden.WasErSagt(erzaehlt.Jetzt(g.Jetzt), erzaehlt.Mag?.Invoke(hoert.Nummer) ?? 50, SindKonkurrenten(wer, zu)); if (wieviel != Leiten.Erzaehlt.Nichts) zu.Tour!.Melde(b, "berg.andere_kommen_herunter", new[] { erzaehlt.Nummer });
-            if (erzaehlt.Karte is { } von) foreach (var l in b.Lebende) if (l.Karte is { } an) { Erzaehle(von, an, vor, wieviel); b.KartenNeu = true; }
+            if (erzaehlt.Karte is { } von) foreach (var l in b.Lebende) if (l.Karte is { } an) if (Erzaehle(von, an, vor, wieviel)) KarteNeu(b);
         }
         foreach (var x in wer.Gefahren)
         {
             if ((b.Jetzt - x.Wann).TotalHours is < 0 or > 24 || !x.Felder.Any(vor.Contains)) continue; zu.Tour!.Melde(b, "berg.warnung_rufen", new[] { erzaehlt.Nummer });
-            foreach (var l in b.Lebende) if (l.Karte is { } k) { k.Passiert(x.Felder, Wetter.TagNr(DateOnly.FromDateTime(x.Wann)), x.Was, _welt.Regeln); b.KartenNeu = true; } break;
+            foreach (var l in b.Lebende) if (l.Karte is { } k) { k.Passiert(x.Felder, Wetter.TagNr(DateOnly.FromDateTime(x.Wann)), x.Was, _welt.Regeln); KarteNeu(b); } break;
         }
     }
+    private void KarteNeu(Berggruppe g) { g.KartenNeu = true; _umwege.Remove(g); }
     /// <summary>Weitererzählt wird alles eine Stufe ungenauer (P168), und nur über den Weg, um den es geht.</summary>
-    private void Erzaehle(EigeneKarte von, EigeneKarte an, IEnumerable<int> felder, Erzaehlt wieviel)
+    /// <returns>Falsch, wenn er das alles schon wusste.</returns>
+    private bool Erzaehle(EigeneKarte von, EigeneKarte an, IEnumerable<int> felder, Erzaehlt wieviel)
     {
-        if (wieviel == Leiten.Erzaehlt.Nichts) return;
+        bool neu = false; if (wieviel == Leiten.Erzaehlt.Nichts) return neu;
         foreach (int f in felder)
         {
             int s = Math.Max((int)von.Schwierigkeit(f) - 1, 0), d = Math.Max((int)von.Gefahr(f) - 1, 0); if (wieviel != Leiten.Erzaehlt.Alles) { s = 0; if (_g.StufeLawine[f] < 3 && _g.StufeStein[f] < 3 && _g.StufeSerac[f] < 3) d = 0; }
-            if (s + d > 0) an.Lerne(f, Wissen.Packe(s, d, s > 0 && von.KenntGriffe(f), d > 0 ? von.Uebersehen(f) : Gefahrenart.Keine));
+            neu |= s > (int)an.Schwierigkeit(f) || d > (int)an.Gefahr(f); if (s + d > 0) an.Lerne(f, Wissen.Packe(s, d, s > 0 && von.KenntGriffe(f), d > 0 ? von.Uebersehen(f) : Gefahrenart.Keine));
         }
+        return neu;
     }
 
     // ---- Zusammen weiter (P170, P285) ------------------------------------------------------------------------------------------------------------------------
@@ -111,7 +114,7 @@ public sealed partial class Gemeinschaft
         // Fest zusammen gehen sie in der Tour des Spielers weiter, sonst bei dem, dessen Wort mehr zählt
         if (o == Spieler || t != Spieler && fest && Gewicht(o, b) > Gewicht(t, g)) (t, g, o, b) = (o, b, t, g);
         t.Tour!.Melde(g, "berg.zusammengeschlossen"); o.Tour!.Melde(b, "berg.zusammengeschlossen"); _erlaubt[(t.Nr, o.Nr)] = _erlaubt[(o.Nr, t.Nr)] = true; V.Vergiss();
-        foreach (var x in g.Lebende) foreach (var y in b.Lebende) if (x.Karte is { } k && y.Karte is { } c && !ReferenceEquals(k, c)) { var f = g.Weg.Stellen.SelectMany(s => s.Glieder).Select(z => z.Feld).ToArray(); Erzaehle(k, c, f, Leiten.Erzaehlt.Alles); Erzaehle(c, k, f, Leiten.Erzaehlt.Alles); g.KartenNeu = b.KartenNeu = true; }
+        foreach (var x in g.Lebende) foreach (var y in b.Lebende) if (x.Karte is { } k && y.Karte is { } c && !ReferenceEquals(k, c)) { var f = g.Weg.Stellen.SelectMany(s => s.Glieder).Select(z => z.Feld).ToArray(); if (Erzaehle(k, c, f, Leiten.Erzaehlt.Alles)) KarteNeu(b); if (Erzaehle(c, k, f, Leiten.Erzaehlt.Alles)) KarteNeu(g); }
         var v = new Verbund { TeamA = t, A = g, TeamB = o, B = b, Fest = fest }; var h = t.Tour.Verlauf; (v.Stuecke, v.Gipfel, v.Vorfaelle, v.Rasten) = (h.Stuecke.Count, h.Gipfel.Count, h.Vorfaelle.Count, h.Rasten.Count);
         if (fest)
         {

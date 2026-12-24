@@ -101,14 +101,14 @@ public sealed partial class Gemeinschaft
     private readonly Dictionary<Berggruppe, (Weg Weg, int Stelle, int Tag, (Weg Weg, int Stelle)? Was)> _umwege = new();
 
     /// <summary>
-    /// Ein Umweg kostet viel Rechenzeit. An derselben Stelle wird am selben Tag nur einmal gesucht. Weit weg gilt das Ergebnis, bis sie an der Stelle vorbei sind, an der er abzweigt, und hat die Suche nichts gefunden, für den Rest des Tages: Weiter oben gäbe es nur weniger davon.
+    /// Ein Umweg kostet viel Rechenzeit. Deshalb gilt das Ergebnis am selben Tag weiter, bis sie an der Stelle vorbei sind, an der er abzweigt. Hat die Suche nichts gefunden, gäbe es weiter oben nur noch weniger. Neu gesucht wird, wenn ihnen jemand etwas über den Berg erzählt hat. Für den Spieler wird immer gesucht.
     /// </summary>
     private (Weg, int)? SuchtUmweg(Berggruppe g)
     {
-        int tag = DateOnly.FromDateTime(g.Jetzt).DayNumber; bool fern = g.Leute.Count > 0 && _teamVon.GetValueOrDefault(g.Leute[0].Nummer) is { Fern: true };
+        int tag = DateOnly.FromDateTime(g.Jetzt).DayNumber;
         if (_umwege.TryGetValue(g, out var u) && ReferenceEquals(u.Weg, g.Weg) && u.Tag == tag)
         {
-            if (u.Stelle == g.Stelle) return u.Was; if (fern && u.Stelle < g.Stelle) { if (u.Was is not { } alt) return null; if (NochDavor(g, alt.Weg) is { } hier) return (alt.Weg, hier); }
+            if (u.Stelle == g.Stelle) return u.Was; if (u.Stelle < g.Stelle) { if (u.Was is not { } alt) return null; if (NochDavor(g, alt.Weg) is { } hier) return (alt.Weg, hier); }
         }
         Umwegsuchen++; var w = Umweg?.Invoke(g); _umwege[g] = (g.Weg, g.Stelle, tag, w); return w;
     }
