@@ -16,10 +16,18 @@ public static class Blattschreiber
         foreach (string d in alle)
         {
             var uhr = Stopwatch.StartNew(); var b = k.Betrete(d); double laden = uhr.Elapsed.TotalSeconds; if (k.Gelaende is null) { aus.WriteLine($"{Path.GetFileName(d)}: lädt nicht, {string.Join("; ", b.Meldungen.Take(3).Select(m => m.Schluessel))}"); schlecht++; continue; }
-            var blatt = Etappenblaetter.Baue(k, !ohneLinien); byte[] roh = Blattdatei.Schreibe(blatt); File.WriteAllBytes(Path.Combine(ziel, Path.GetFileName(d) + Blattdatei.Endung), roh); summe += roh.Length;
+            var blatt = Etappenblaetter.Baue(k, !ohneLinien, t => aus.WriteLine("   " + t)); byte[] roh = Blattdatei.Schreibe(blatt); File.WriteAllBytes(Path.Combine(ziel, Path.GetFileName(d) + Blattdatei.Endung), roh); summe += roh.Length;
             var hk = (byte[])blatt.Spalten["haken"]; if (hk.Any(x => x > 4)) aus.WriteLine($"   Haken über 4: {string.Join(", ", hk.Where(x => x > 4).GroupBy(x => x).Select(g => $"{g.Count()} mal {g.Key}"))}");
             aus.WriteLine($"{Path.GetFileName(d)}: {blatt.Routen.Count(r => r.Felder.Length > 1)} Routen, {blatt.Linien.Length} Linien, {blatt.N} von {blatt.KartenN} Feldern, {roh.Length / 1024.0:0} KB, {uhr.Elapsed.TotalSeconds:0.0} s (davon Karte laden {laden:0.0})");
         }
         aus.WriteLine($"{alle.Length - schlecht} Blätter, zusammen {summe / 1024.0 / 1024:0.0} MB, {ganz.Elapsed.TotalSeconds:0} s"); return schlecht == 0 ? 0 : 1;
+    }
+
+    /// <summary>Was in einem Blatt steht, zum Nachsehen.</summary>
+    public static void Zeige(string datei, TextWriter aus)
+    {
+        var b = Blattdatei.Lies(File.ReadAllBytes(datei)); aus.WriteLine($"{b.Name}: {b.Routen.Length} Routen, {b.Linien.Length} Linien, {b.Einblicke.Length} Einblicke, {b.N} Felder");
+        foreach (var z in b.Linien.GroupBy(l => l.Ziel).OrderBy(z => z.Key, StringComparer.Ordinal))
+            aus.WriteLine($"  {z.Key}: {z.Count()} Linien, Fels {string.Join(" ", z.GroupBy(l => Math.Max(l.Fels, l.Eis)).OrderBy(x => x.Key).Select(x => $"{x.Key}:{x.Count()}"))}, Gefahr {string.Join(" ", z.GroupBy(l => l.Gefahr).OrderBy(x => x.Key).Select(x => $"{x.Key}:{x.Count()}"))}, Höhenmeter {z.Min(l => l.Hoehenmeter):0} bis {z.Max(l => l.Hoehenmeter):0}, Stunden {z.Min(l => l.Stunden):0} bis {z.Max(l => l.Stunden):0}, in der Wand {z.Count(l => l.InDerWand)}");
     }
 }

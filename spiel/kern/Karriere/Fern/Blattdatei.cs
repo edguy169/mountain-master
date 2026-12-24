@@ -41,7 +41,9 @@ public static class Blattdatei
         }
         w.Write(b.Orte.Length); foreach (var o in b.Orte) { w.Write(o.Art); w.Write(o.Name); w.Write(o.X); w.Write(o.Y); w.Write(o.Z); w.Write(o.Feld); Vielleicht(w, o.Baujahr); Vielleicht(w, o.Lager); Text(w, o.Dienst); Text(w, o.Unterkunft); Text(w, o.NebengipfelVon); Vielleicht(w, o.Abriss); }
         w.Write(b.Linien.Length); foreach (var l in b.Linien) { w.Write(l.Id); w.Write(l.Ziel); Kette(w, l.Felder); w.Write((byte)l.Fels); w.Write((byte)l.Eis); w.Write((byte)l.Gefahr); w.Write(l.LaengeM); w.Write(l.Hoehenmeter); w.Write(l.Stunden); w.Write(l.InDerWand); w.Write(l.Von); w.Write(l.Nach); }
-        w.Write(b.Einblicke.Length); foreach (var e in b.Einblicke) { w.Write((ushort)e.Route); w.Write((ushort)e.Linie); w.Write(e.Direkt); w.Write(e.Sichtbar); }
+        w.Write(b.Einblicke.Length); int von = 0, linie = 0; foreach (var e in b.Einblicke) { w.Write7BitEncodedInt(e.Route - von); von = e.Route; }
+        foreach (var e in b.Einblicke) { int d = e.Linie - linie; w.Write7BitEncodedInt(d << 1 ^ d >> 31); linie = e.Linie; }
+        foreach (var e in b.Einblicke) w.Write((byte)Math.Round(e.Direkt * 240)); foreach (var e in b.Einblicke) w.Write((byte)Math.Round(e.Sichtbar * 240));          // auf ein Viertelprozent genau
     }
 
     private static void Texte(BinaryWriter w, string[] l) { w.Write(l.Length); foreach (string s in l) w.Write(s); }
@@ -86,7 +88,8 @@ public static class Blattdatei
         }
         var orte = new Bergort[r.ReadInt32()]; for (int i = 0; i < orte.Length; i++) { string art = r.ReadString(), name = r.ReadString(); double x = r.ReadDouble(), y = r.ReadDouble(), z = r.ReadDouble(); int feld = r.ReadInt32(); int? bau = Vielleicht(r), lager = Vielleicht(r); string? dienst = Text(r), unter = Text(r), neben = Text(r); orte[i] = new Bergort(i, art, name, x, y, z, feld, bau, lager, dienst, unter, neben, Vielleicht(r)); }
         var linien = new Blattlinie[r.ReadInt32()]; for (int i = 0; i < linien.Length; i++) linien[i] = new Blattlinie(r.ReadString(), r.ReadString(), Kette(r), r.ReadByte(), r.ReadByte(), r.ReadByte(), r.ReadDouble(), r.ReadDouble(), r.ReadDouble(), r.ReadBoolean(), r.ReadInt32(), r.ReadInt32());
-        var blicke = new Einblick[r.ReadInt32()]; for (int i = 0; i < blicke.Length; i++) blicke[i] = new Einblick(r.ReadUInt16(), r.ReadUInt16(), r.ReadSingle(), r.ReadSingle());
+        int m = r.ReadInt32(); var vonR = new int[m]; var zuL = new int[m]; for (int i = 0, x = 0; i < m; i++) vonR[i] = x += r.Read7BitEncodedInt(); for (int i = 0, x = 0; i < m; i++) { int d = r.Read7BitEncodedInt(); zuL[i] = x += (int)((uint)d >> 1) ^ -(d & 1); }
+        var direkt = r.ReadBytes(m); var sieht = r.ReadBytes(m); var blicke = new Einblick[m]; for (int i = 0; i < m; i++) blicke[i] = new Einblick(vonR[i], zuL[i], direkt[i] / 240f, sieht[i] / 240f);
         return new Etappenblatt { Ordner = kopf.Ordner, Name = kopf.Name, Kartenversion = kopf.Kartenversion, KartenN = kopf.KartenN, Stueck = stueck, Nr = nr, Suedhalbkugel = sued, HauptwindGrad = wind, Baumgrenze = baum, Schneegrenze = schnee, N = n, Hangfelder = hang, AufKarte = karte, Spalten = spalten, Schutz = schutz, WandEnden = enden, Verzeichnis = verz, Nachbarn = paare, Routen = routen, Orte = orte, Linien = linien, Einblicke = blicke };
     }
 

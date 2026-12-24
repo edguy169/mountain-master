@@ -119,6 +119,19 @@ public static class Vergleich
         Z("Gipfel", x => x.Oben ? 1 : 0); Z("Stunden", x => x.Stunden); Z("Tote", x => x.Tote); Z("schwer verletzt", x => x.Schwer); Z("schwer erfroren", x => x.Frost); aus.WriteLine($"   gleich in allem: {l.Count(x => x.Nah.Oben == x.Fern.Oben && x.Nah.Tote == x.Fern.Tote && x.Nah.Schwer == x.Fern.Schwer && Math.Abs(x.Nah.Stunden - x.Fern.Stunden) < .01)} von {l.Count}");
     }
 
+    /// <summary>Dieselbe Expedition am Everest auf der Karte und auf dem Blatt.</summary>
+    public static void Expeditionen(int zahl, int kletterer, int traeger, TextWriter aus)
+    {
+        using var haupt = Karte(Ort.Everest); var blatt = Blattdatei.Lies(Blattdatei.Schreibe(Etappenblaetter.Baue(haupt, false))); var fern = FuerBlatt(haupt, blatt, 1963, 1);
+        for (int i = 0; i < zahl; i++)
+            foreach (var (name, k) in new[] { ("nah ", haupt), ("fern", fern) })
+            {
+                if (name == "nah " && Environment.GetEnvironmentVariable("MM_NURFERN") is not null) continue; var uhr = Stopwatch.StartNew(); Kern.Leiten.Expedition e; double plan; if (name == "fern") Wuerfel(k, new Zufall(i)); else Wuerfel(k, new Zufall(i));
+                (e, _, plan) = Leiten.EverestKarte.Beginne(k, i, kletterer, traeger, 7, 1963, 75, traeger > 0); double b = uhr.Elapsed.TotalMilliseconds; int tage = 0; while (e.Stand == Kern.Leiten.Expeditionsstand.Laeuft) { k.RechneTag(); tage++; } double ms = uhr.Elapsed.TotalMilliseconds;
+                aus.WriteLine($"{i} {name}: {e.Stand} Tag {e.TagNr}, oben {e.Oben.Count}, Tote {e.Leute.Count(x => !x.M.Lebt)}, Lager bis {e.NaechstesLager - 1}; Beginn {b:0} ms, davon Plan {plan * 1000:0}, je Tag {(ms - b) / Math.Max(1, tage):0.0} ms, zusammen {ms:0} ms"); k.BeendeExpedition();
+            }
+    }
+
     /// <summary>Eine Woche im Juli, so viele Touren an allen Bergen, für die es ein Blatt gibt.</summary>
     public static void Woche(string ordner, int zahl, TextWriter aus, int runden = 3)
     {

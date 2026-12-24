@@ -8,10 +8,10 @@ namespace MountainMaster.Kern.Karriere.Fern;
 /// <param name="Gefahr">Höchste Stufe der Anzeige, 0 bis 3.</param>
 /// <param name="Stunden">Grobe Kletterzeit für einen mit 5, danach werden nur Linien verglichen.</param>
 /// <param name="InDerWand">Hört sie mitten in der Wand auf (P340)?</param>
-/// <param name="Von">Verbindet sie zwei Routen, stehen hier deren Nummern im Blatt, sonst -1.</param>
+/// <param name="Von">Verbindet sie zwei Gipfel, stehen hier ihre Nummern in der Reihe der Berge, sonst -1.</param>
 public sealed record Blattlinie(string Id, string Ziel, int[] Felder, int Fels, int Eis, int Gefahr, double LaengeM, double Hoehenmeter, double Stunden, bool InDerWand, int Von = -1, int Nach = -1);
 
-/// <summary>Was man von einer Linie weiß, wenn man eine Route geht: welcher Teil direkt daneben liegt und welchen man von dort sieht, 0 bis 1 (P222).</summary>
+/// <summary>Was man von einer Linie weiß, wenn man eine Route geht: welcher Teil direkt daneben liegt und welchen man von dort sieht, 0 bis 1 (P222). Ab der Zahl der Routen im Blatt sind bei Route die Linien gemeint.</summary>
 public readonly record struct Einblick(int Route, int Linie, float Direkt, float Sichtbar);
 
 /// <summary>

@@ -19,7 +19,7 @@ public sealed partial class Spielkern
         // Die Regeln sind einmal gebaut und gehören allen
         (_koerperregeln, _koerperregelnAus) = (haupt.Koerperregeln, Daten); (_lagerregeln, _lagerregelnAus) = (haupt.Lagerregeln, Daten); (_lagerplaner, _lagerplanerAus) = (haupt.Lagerplaner, Daten);
         (_entscheidung, _gemuetsregeln, _leiterregeln, _entscheidungAus) = (haupt.Entscheidung, haupt.Gemuetsregeln, haupt.Leiterregeln, Daten); (_notfallregeln, _notfallAus) = (haupt.Notfallregeln, Daten);
-        haupt.LadeLeitregeln(); (_umplanen, _erzaehlregeln, _basislager, _expeditionsplaner, _leitenAus) = (haupt._umplanen, haupt._erzaehlregeln, haupt._basislager, haupt._expeditionsplaner, Daten); (_teamregeln, _teamregelnAus) = (haupt.Teamregeln, Daten);
+        haupt.LadeLeitregeln(); (_umplanen, _erzaehlregeln, _basislager, _expeditionsplaner, _glaube, _leitenAus) = (haupt._umplanen, haupt._erzaehlregeln, haupt._basislager, haupt._expeditionsplaner, haupt._glaube, Daten); (_teamregeln, _teamregelnAus) = (haupt.Teamregeln, Daten);
         (_anlage, _anlageAus) = (haupt.Anlage, Daten);
         BaueWelt(jahr, saat); Fernblick = new Fernblick(Vorausschau, Entscheidung.R.KleinsteChance); Vorausschau.Schnell = Fernblick;
     }
