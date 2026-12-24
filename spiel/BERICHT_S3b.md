@@ -132,7 +132,7 @@ Alle stehen in den beiden Datendateien unter `annahme` oder im Code.
 
 ## Nachtrag S3.8, Nässe, Schneehöhle und Anpassung (24.12.2026)
 
-Punkte 1 bis 3 sind fertig. Punkt 4 (Angst, Trauer und Schreck) kommt mit S4.1.
+Punkte 1 bis 3 sind fertig. Der Gesamtlauf am Ende dauerte 2 Minuten, 195 Prüfungen und alle Proben ohne Fehler, wieder nur unter Linux. Punkt 4 (Angst, Trauer und Schreck) kommt mit S4.1.
 
 | Punkt | Was jetzt gilt | Geprüft mit |
 |---|---|---|
