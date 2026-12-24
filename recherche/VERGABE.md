@@ -14,7 +14,7 @@ Jeder Block bekommt einen eigenen Chat mit eigenem Prompt vom Auftraggeber. Ein 
 | M7 Europa 1 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
 | M8 Europa 2 | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 23 Ziele, 190 Einträge, 63 neu gefundene Routen (ohne die Zeilen leichtester Weg und Abstieg) |
 | M9 Europa 3 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
-| M10 Japan | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M10 Japan | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 18 Ziele, 182 Einträge, 124 neu gefundene Routen (ohne die Zeilen leichtester Weg und Abstieg), Linien auf der Karte geschätzt, 1 Route ohne Linie |
 | M11 Kaukasus | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
 | M12 Klettergärten weltweit 1 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
 | M13 Klettergärten weltweit 2 | `recherche/LISTE_WELT.md` |  | 16 von 17 Zielen fertig (24.12.2026), offen ist Mount Piddington |
