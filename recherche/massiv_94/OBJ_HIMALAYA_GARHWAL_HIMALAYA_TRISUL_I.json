@@ -82,36 +82,43 @@
    "grad_original": "kein Grad; Gletscher- und Schneeanstieg",
    "grad_uiaa": "Eis bis 40 Grad (geschätzt)",
    "wert_fels": 0,
-   "wert_eis": 2,
+   "wert_eis": 3,
    "mixed": null,
    "linie_art": "flanke",
    "wegpunkte": [
     {
-     "name": "Lager auf dem Trisul-Gletscher",
-     "lat": 30.368,
-     "lon": 79.829,
-     "z": 5100,
+     "name": "Wacholderlager am Gletscher",
+     "lat": 30.39927,
+     "lon": 79.83929,
+     "z": 3990,
      "genau": "geschätzt"
     },
     {
-     "name": "Höchstes Lager",
-     "lat": 30.362,
-     "lon": 79.823,
-     "z": 5390,
+     "name": "Moränenlager",
+     "lat": 30.36982,
+     "lon": 79.83262,
+     "z": 5030,
      "genau": "geschätzt"
     },
     {
-     "name": "Nordostflanke",
-     "lat": 30.34,
-     "lon": 79.795,
-     "z": 6300,
+     "name": "Lager unter den Felswänden",
+     "lat": 30.36399,
+     "lon": 79.82512,
+     "z": 5320,
      "genau": "geschätzt"
     },
     {
-     "name": "Nordgrat",
-     "lat": 30.325,
-     "lon": 79.786,
-     "z": 6690,
+     "name": "Oberes Lager",
+     "lat": 30.3451,
+     "lon": 79.80234,
+     "z": 6110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Offene Schneefelder",
+     "lat": 30.33288,
+     "lon": 79.7929,
+     "z": 6400,
      "genau": "geschätzt"
     },
     {
@@ -124,9 +131,25 @@
    ],
    "abschnitte": [
     {
-     "name": "Trisul-Gletscher",
-     "von_z": 5100,
-     "bis_z": 5390,
+     "name": "Moränen des Trisul-Gletschers",
+     "von_z": 3990,
+     "bis_z": 5030,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1908_files/AJ%201908%20Vol%2024%20107-%20133%20Longstaff%20Garhwal.pdf"
+    },
+    {
+     "name": "Gletscher zum Lager unter hohen Felswänden",
+     "von_z": 5030,
+     "bis_z": 5320,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 1,
@@ -137,29 +160,13 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2007_files/AJ%202007%20256-260%20Russell%20100YrsAgo.pdf"
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1908_files/AJ%201908%20Vol%2024%20107-%20133%20Longstaff%20Garhwal.pdf"
     },
     {
-     "name": "Nordostflanke",
-     "von_z": 5390,
-     "bis_z": 6300,
+     "name": "Links neben dem Eisbruch unter dunklen Felsen, steile Schneehänge",
+     "von_z": 5320,
+     "bis_z": 6110,
      "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 35,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Trisul"
-    },
-    {
-     "name": "Nordgrat zum Gipfel",
-     "von_z": 6300,
-     "bis_z": 7120,
-     "baustein": "Firngrat",
      "fels": 0,
      "eis": 2,
      "steil_grad": 40,
@@ -167,21 +174,53 @@
      "haken": 0,
      "fest": null,
      "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1908_files/AJ%201908%20Vol%2024%20107-%20133%20Longstaff%20Garhwal.pdf"
+    },
+    {
+     "name": "Offene Schneefelder mit Treibschnee",
+     "von_z": 6110,
+     "bis_z": 6400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1908_files/AJ%201908%20Vol%2024%20107-%20133%20Longstaff%20Garhwal.pdf"
+    },
+    {
+     "name": "Steiler Schneegrat am Westrand des dreieckigen Schneefelds der Nordostflanke",
+     "von_z": 6400,
+     "bis_z": 7120,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Trisul"
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1908_files/AJ%201908%20Vol%2024%20107-%20133%20Longstaff%20Garhwal.pdf"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://en.wikipedia.org/wiki/Trisul",
+    "https://alpinejournal.org.uk/Contents/Contents_1908_files/AJ%201908%20Vol%2024%20107-%20133%20Longstaff%20Garhwal.pdf",
     "https://www.alpinejournal.org.uk/Contents/Contents_2007_files/AJ%202007%20256-260%20Russell%20100YrsAgo.pdf",
-    "https://americanalpineclub.org/publications/aaj/trisuls-ales-kunaver-memorial-route/"
+    "https://en.wikipedia.org/wiki/Trisul"
    ],
-   "offen": "Der alte Name (Südgrat) und das Jahr 1963 waren falsch: Longstaff ging 1907 über die Nordostflanke zum Nordgrat. Höhe des höchsten Lagers je nach Quelle rund 5100 bis 5320 m. Ein Gipfeltag ohne Fixseile, mit zwei Bergführern und einem Gurkha; Ob Sauerstoff benutzt wurde, ist in den gelesenen Stellen nicht belegt. Rang 4 geschätzt. Koordinaten geschätzt.",
+   "offen": "Gipfel am 12.6.1907 in einem Tag vom Lager bei 17450 ft (5320 m), mit zwei Bergführern und einem Gurkha: 6110 m um 10 Uhr, rund 6400 m um 12 Uhr, Gipfel nach 16 Uhr. Grade geschätzt. Ob Sauerstoff benutzt wurde, belegen die gelesenen Stellen nicht. Koordinaten geschätzt.",
    "gesucht": [
-    "Trisul first ascent 1907 Longstaff route Trisul Glacier camps; 1976 Yugoslav OR 1978 west face Trisul new route",
-    "Longstaff 1907 Trisul ascent route Trisul glacier camp east flank north ridge heights \"12 June\" Himalayan Journal OR Alpine Journal",
+    "Longstaff 1907 ascent of Trisul northeast side camps Brocherel route to summit",
+    "Abruf https://alpinejournal.org.uk/Contents/Contents_1908_files/AJ%201908%20Vol%2024%20107-%20133%20Longstaff%20Garhwal.pdf",
     "Abruf https://americanalpineclub.org/publications/aaj/trisuls-ales-kunaver-memorial-route/"
    ],
    "vor_1963": true,
@@ -199,36 +238,43 @@
    "grad_original": "kein Grad; Gletscher- und Schneeanstieg",
    "grad_uiaa": "Eis bis 40 Grad (geschätzt)",
    "wert_fels": 0,
-   "wert_eis": 2,
+   "wert_eis": 3,
    "mixed": null,
    "linie_art": "flanke",
    "wegpunkte": [
     {
-     "name": "Lager auf dem Trisul-Gletscher",
-     "lat": 30.368,
-     "lon": 79.829,
-     "z": 5100,
+     "name": "Wacholderlager am Gletscher",
+     "lat": 30.39927,
+     "lon": 79.83929,
+     "z": 3990,
      "genau": "geschätzt"
     },
     {
-     "name": "Höchstes Lager",
-     "lat": 30.362,
-     "lon": 79.823,
-     "z": 5390,
+     "name": "Moränenlager",
+     "lat": 30.36982,
+     "lon": 79.83262,
+     "z": 5030,
      "genau": "geschätzt"
     },
     {
-     "name": "Nordostflanke",
-     "lat": 30.34,
-     "lon": 79.795,
-     "z": 6300,
+     "name": "Lager unter den Felswänden",
+     "lat": 30.36399,
+     "lon": 79.82512,
+     "z": 5320,
      "genau": "geschätzt"
     },
     {
-     "name": "Nordgrat",
-     "lat": 30.325,
-     "lon": 79.786,
-     "z": 6690,
+     "name": "Oberes Lager",
+     "lat": 30.3451,
+     "lon": 79.80234,
+     "z": 6110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Offene Schneefelder",
+     "lat": 30.33288,
+     "lon": 79.7929,
+     "z": 6400,
      "genau": "geschätzt"
     },
     {
@@ -241,9 +287,25 @@
    ],
    "abschnitte": [
     {
-     "name": "Trisul-Gletscher",
-     "von_z": 5100,
-     "bis_z": 5390,
+     "name": "Moränen des Trisul-Gletschers",
+     "von_z": 3990,
+     "bis_z": 5030,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1908_files/AJ%201908%20Vol%2024%20107-%20133%20Longstaff%20Garhwal.pdf"
+    },
+    {
+     "name": "Gletscher zum Lager unter hohen Felswänden",
+     "von_z": 5030,
+     "bis_z": 5320,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 1,
@@ -254,29 +316,13 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2007_files/AJ%202007%20256-260%20Russell%20100YrsAgo.pdf"
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1908_files/AJ%201908%20Vol%2024%20107-%20133%20Longstaff%20Garhwal.pdf"
     },
     {
-     "name": "Nordostflanke",
-     "von_z": 5390,
-     "bis_z": 6300,
+     "name": "Links neben dem Eisbruch unter dunklen Felsen, steile Schneehänge",
+     "von_z": 5320,
+     "bis_z": 6110,
      "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 35,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Trisul"
-    },
-    {
-     "name": "Nordgrat zum Gipfel",
-     "von_z": 6300,
-     "bis_z": 7120,
-     "baustein": "Firngrat",
      "fels": 0,
      "eis": 2,
      "steil_grad": 40,
@@ -284,21 +330,53 @@
      "haken": 0,
      "fest": null,
      "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1908_files/AJ%201908%20Vol%2024%20107-%20133%20Longstaff%20Garhwal.pdf"
+    },
+    {
+     "name": "Offene Schneefelder mit Treibschnee",
+     "von_z": 6110,
+     "bis_z": 6400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1908_files/AJ%201908%20Vol%2024%20107-%20133%20Longstaff%20Garhwal.pdf"
+    },
+    {
+     "name": "Steiler Schneegrat am Westrand des dreieckigen Schneefelds der Nordostflanke",
+     "von_z": 6400,
+     "bis_z": 7120,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Trisul"
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1908_files/AJ%201908%20Vol%2024%20107-%20133%20Longstaff%20Garhwal.pdf"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://en.wikipedia.org/wiki/Trisul",
+    "https://alpinejournal.org.uk/Contents/Contents_1908_files/AJ%201908%20Vol%2024%20107-%20133%20Longstaff%20Garhwal.pdf",
     "https://www.alpinejournal.org.uk/Contents/Contents_2007_files/AJ%202007%20256-260%20Russell%20100YrsAgo.pdf",
-    "https://americanalpineclub.org/publications/aaj/trisuls-ales-kunaver-memorial-route/"
+    "https://en.wikipedia.org/wiki/Trisul"
    ],
    "offen": "Wikipedia und das AAJ nennen die Nordseite den leichtesten und häufigsten Weg.",
    "gesucht": [
-    "Trisul first ascent 1907 Longstaff route Trisul Glacier camps; 1976 Yugoslav OR 1978 west face Trisul new route",
-    "Longstaff 1907 Trisul ascent route Trisul glacier camp east flank north ridge heights \"12 June\" Himalayan Journal OR Alpine Journal",
+    "Longstaff 1907 ascent of Trisul northeast side camps Brocherel route to summit",
+    "Abruf https://alpinejournal.org.uk/Contents/Contents_1908_files/AJ%201908%20Vol%2024%20107-%20133%20Longstaff%20Garhwal.pdf",
     "Abruf https://americanalpineclub.org/publications/aaj/trisuls-ales-kunaver-memorial-route/"
    ],
    "vor_1963": true,
@@ -317,36 +395,43 @@
    "grad_original": "kein Grad; Gletscher- und Schneeanstieg",
    "grad_uiaa": "Eis bis 40 Grad (geschätzt)",
    "wert_fels": 0,
-   "wert_eis": 2,
+   "wert_eis": 3,
    "mixed": null,
    "linie_art": "flanke",
    "wegpunkte": [
     {
-     "name": "Lager auf dem Trisul-Gletscher",
-     "lat": 30.368,
-     "lon": 79.829,
-     "z": 5100,
+     "name": "Wacholderlager am Gletscher",
+     "lat": 30.39927,
+     "lon": 79.83929,
+     "z": 3990,
      "genau": "geschätzt"
     },
     {
-     "name": "Höchstes Lager",
-     "lat": 30.362,
-     "lon": 79.823,
-     "z": 5390,
+     "name": "Moränenlager",
+     "lat": 30.36982,
+     "lon": 79.83262,
+     "z": 5030,
      "genau": "geschätzt"
     },
     {
-     "name": "Nordostflanke",
-     "lat": 30.34,
-     "lon": 79.795,
-     "z": 6300,
+     "name": "Lager unter den Felswänden",
+     "lat": 30.36399,
+     "lon": 79.82512,
+     "z": 5320,
      "genau": "geschätzt"
     },
     {
-     "name": "Nordgrat",
-     "lat": 30.325,
-     "lon": 79.786,
-     "z": 6690,
+     "name": "Oberes Lager",
+     "lat": 30.3451,
+     "lon": 79.80234,
+     "z": 6110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Offene Schneefelder",
+     "lat": 30.33288,
+     "lon": 79.7929,
+     "z": 6400,
      "genau": "geschätzt"
     },
     {
@@ -359,9 +444,25 @@
    ],
    "abschnitte": [
     {
-     "name": "Trisul-Gletscher",
-     "von_z": 5100,
-     "bis_z": 5390,
+     "name": "Moränen des Trisul-Gletschers",
+     "von_z": 3990,
+     "bis_z": 5030,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1908_files/AJ%201908%20Vol%2024%20107-%20133%20Longstaff%20Garhwal.pdf"
+    },
+    {
+     "name": "Gletscher zum Lager unter hohen Felswänden",
+     "von_z": 5030,
+     "bis_z": 5320,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 1,
@@ -372,29 +473,13 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2007_files/AJ%202007%20256-260%20Russell%20100YrsAgo.pdf"
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1908_files/AJ%201908%20Vol%2024%20107-%20133%20Longstaff%20Garhwal.pdf"
     },
     {
-     "name": "Nordostflanke",
-     "von_z": 5390,
-     "bis_z": 6300,
+     "name": "Links neben dem Eisbruch unter dunklen Felsen, steile Schneehänge",
+     "von_z": 5320,
+     "bis_z": 6110,
      "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 35,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Trisul"
-    },
-    {
-     "name": "Nordgrat zum Gipfel",
-     "von_z": 6300,
-     "bis_z": 7120,
-     "baustein": "Firngrat",
      "fels": 0,
      "eis": 2,
      "steil_grad": 40,
@@ -402,21 +487,53 @@
      "haken": 0,
      "fest": null,
      "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1908_files/AJ%201908%20Vol%2024%20107-%20133%20Longstaff%20Garhwal.pdf"
+    },
+    {
+     "name": "Offene Schneefelder mit Treibschnee",
+     "von_z": 6110,
+     "bis_z": 6400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1908_files/AJ%201908%20Vol%2024%20107-%20133%20Longstaff%20Garhwal.pdf"
+    },
+    {
+     "name": "Steiler Schneegrat am Westrand des dreieckigen Schneefelds der Nordostflanke",
+     "von_z": 6400,
+     "bis_z": 7120,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Trisul"
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1908_files/AJ%201908%20Vol%2024%20107-%20133%20Longstaff%20Garhwal.pdf"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://en.wikipedia.org/wiki/Trisul",
+    "https://alpinejournal.org.uk/Contents/Contents_1908_files/AJ%201908%20Vol%2024%20107-%20133%20Longstaff%20Garhwal.pdf",
     "https://www.alpinejournal.org.uk/Contents/Contents_2007_files/AJ%202007%20256-260%20Russell%20100YrsAgo.pdf",
-    "https://americanalpineclub.org/publications/aaj/trisuls-ales-kunaver-memorial-route/"
+    "https://en.wikipedia.org/wiki/Trisul"
    ],
    "offen": "Abstieg über die Linie der Erstbesteigung. Wegpunkte in Aufstiegsrichtung.",
    "gesucht": [
-    "Trisul first ascent 1907 Longstaff route Trisul Glacier camps; 1976 Yugoslav OR 1978 west face Trisul new route",
-    "Longstaff 1907 Trisul ascent route Trisul glacier camp east flank north ridge heights \"12 June\" Himalayan Journal OR Alpine Journal",
+    "Longstaff 1907 ascent of Trisul northeast side camps Brocherel route to summit",
+    "Abruf https://alpinejournal.org.uk/Contents/Contents_1908_files/AJ%201908%20Vol%2024%20107-%20133%20Longstaff%20Garhwal.pdf",
     "Abruf https://americanalpineclub.org/publications/aaj/trisuls-ales-kunaver-memorial-route/"
    ],
    "vor_1963": true,
@@ -448,9 +565,9 @@
     },
     {
      "name": "Fuß der Westwand",
-     "lat": 30.322,
-     "lon": 79.742,
-     "z": 4400,
+     "lat": 30.31649,
+     "lon": 79.73706,
+     "z": 4150,
      "genau": "geschätzt"
     },
     {
@@ -486,7 +603,7 @@
     {
      "name": "Zustieg",
      "von_z": 3900,
-     "bis_z": 4400,
+     "bis_z": 4150,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -497,11 +614,11 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1983_files/AJ%201983%20181-182%20Savenc%20Dhaulagiri.pdf"
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20236-240%20Connor%20Asia.pdf"
     },
     {
      "name": "Untere Stufe der Westseite",
-     "von_z": 4400,
+     "von_z": 4150,
      "bis_z": 5320,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 4,
@@ -513,7 +630,7 @@
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1983_files/AJ%201983%20181-182%20Savenc%20Dhaulagiri.pdf"
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20236-240%20Connor%20Asia.pdf"
     },
     {
      "name": "Große Westwand, Eis und Fels",
@@ -529,7 +646,7 @@
      "markant": true,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1983_files/AJ%201983%20181-182%20Savenc%20Dhaulagiri.pdf"
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20236-240%20Connor%20Asia.pdf"
     },
     {
      "name": "Gipfelbereich",
@@ -545,21 +662,22 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1983_files/AJ%201983%20181-182%20Savenc%20Dhaulagiri.pdf"
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20236-240%20Connor%20Asia.pdf"
     }
    ],
    "stufe": "C",
    "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20236-240%20Connor%20Asia.pdf",
+    "https://www.himalayanclub.org/hj/35/41/expeditions-1975-1977-2/",
     "https://www.alpinejournal.org.uk/Contents/Contents_1983_files/AJ%201983%20181-182%20Savenc%20Dhaulagiri.pdf",
-    "https://en.wikipedia.org/wiki/Trisul",
-    "https://www.himalayanclub.org/hj/35/41/expeditions-1975-1977-2/"
+    "https://en.wikipedia.org/wiki/Trisul"
    ],
-   "offen": "Dass es die Westwand war, sagt das Alpine Journal 1983; Wikipedia spricht an einer Stelle von der Südseite. Verlauf und Werte sind geschätzt. Jahr im alten Stand 1978, richtig 1976.",
+   "offen": "Keine Quelle nennt den Verlauf. Belegt sind: 3000 m hohe Westwand vom oberen Ronti-Gletscher, Leitung Tone Sazonov, Gipfel am 15.5.1976 (Gassel, Marenče) und 16.5. (Matijevec). Abschnitte grob geschätzt.",
    "gesucht": [
-    "Trisul first ascent 1907 Longstaff route Trisul Glacier camps; 1976 Yugoslav OR 1978 west face Trisul new route",
-    "1976 Yugoslav Trisul first ascent west face OR south ridge Grašelj Marenče Matijevec route",
-    "Abruf https://www.himalayanclub.org/hj/36/13/twenty-eight-days-of-trisul/",
-    "Abruf https://americanalpineclub.org/publications/aaj/trisuls-ales-kunaver-memorial-route/"
+    "Trisul west face 1976 Yugoslav Slovenian expedition camps route",
+    "Trisul zahodna stena 1976 Matijevec Gassel Marenče smer tabori",
+    "American Alpine Journal 1977 Trisul west face Yugoslav Sazonov Ronti glacier camps first ascent 3000 m",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20236-240%20Connor%20Asia.pdf"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -625,7 +743,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Moräne und Gletscher",
+     "name": "Seitenmoräne und Gletscher, rund 6,5 km bis Lager 1",
      "von_z": 4750,
      "bis_z": 5150,
      "baustein": "Weg und Geröll",
@@ -641,7 +759,7 @@
      "quelle": "https://www.himalayanclub.org/hj/36/13/twenty-eight-days-of-trisul/"
     },
     {
-     "name": "Seitengletscher zum Schneeplateau",
+     "name": "Seitengletscher zum Schneeplateau, weicher Schnee",
      "von_z": 5150,
      "bis_z": 5850,
      "baustein": "Flacher Gletscher",
@@ -657,7 +775,7 @@
      "quelle": "https://www.himalayanclub.org/hj/36/13/twenty-eight-days-of-trisul/"
     },
     {
-     "name": "Hang zum Sattel",
+     "name": "Langer Weg durch weichen Schnee mit Spalten zum Sattel",
      "von_z": 5850,
      "bis_z": 6600,
      "baustein": "Firnhang",
@@ -668,12 +786,12 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": "spalten",
      "alle_tage": null,
      "quelle": "https://www.himalayanclub.org/hj/36/13/twenty-eight-days-of-trisul/"
     },
     {
-     "name": "Südgrat mit Vorgipfeln",
+     "name": "Südgrat, 30 bis 45 Grad, teils ohne Fixseil",
      "von_z": 6600,
      "bis_z": 7000,
      "baustein": "Firngrat",
@@ -689,7 +807,7 @@
      "quelle": "https://www.himalayanclub.org/hj/36/13/twenty-eight-days-of-trisul/"
     },
     {
-     "name": "Steile Gipfelpyramide",
+     "name": "Gipfelpyramide über 7000 m, 50 bis 60 Grad",
      "von_z": 7000,
      "bis_z": 7120,
      "baustein": "Eiswand",
@@ -708,12 +826,14 @@
    "stufe": "B",
    "quellen": [
     "https://www.himalayanclub.org/hj/36/13/twenty-eight-days-of-trisul/",
+    "https://aac-publications.s3.amazonaws.com/documents/aaj/1979/PDF/AAJ_1979_22_1_286c.pdf",
     "https://en.wikipedia.org/wiki/Trisul"
    ],
-   "offen": "Die Kletterer werden im Bericht nur teilweise genannt. Koordinaten geschätzt.",
+   "offen": "Gipfel am 28.9.1978 um 10 Uhr, Aufbruch 2.30 Uhr von Lager 3. Lager 4750, 5150, 5850 und rund 6400 m, Sattel rund 6600 m. Koordinaten geschätzt.",
    "gesucht": [
-    "Trisul first ascent 1907 Longstaff route Trisul Glacier camps; 1976 Yugoslav OR 1978 west face Trisul new route",
-    "Abruf https://www.himalayanclub.org/hj/36/13/twenty-eight-days-of-trisul/"
+    "Twenty-eight days of Trisul 1978 Japanese south ridge camps col",
+    "Abruf https://www.himalayanclub.org/hj/36/13/twenty-eight-days-of-trisul/",
+    "Abruf https://aac-publications.s3.amazonaws.com/documents/aaj/1979/PDF/AAJ_1979_22_1_286c.pdf"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -743,30 +863,23 @@
     },
     {
      "name": "Fuß des unteren Wandteils",
-     "lat": 30.308,
-     "lon": 79.748,
-     "z": 4880,
+     "lat": 30.3101,
+     "lon": 79.70984,
+     "z": 4000,
      "genau": "geschätzt"
     },
     {
      "name": "Schneeplateau",
-     "lat": 30.306,
-     "lon": 79.758,
-     "z": 5790,
+     "lat": 30.30705,
+     "lon": 79.75373,
+     "z": 5500,
      "genau": "geschätzt"
     },
     {
-     "name": "Große Westwand Mitte",
-     "lat": 30.308,
-     "lon": 79.766,
-     "z": 6220,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Gedächtnisroute oben",
-     "lat": 30.31,
-     "lon": 79.772,
-     "z": 6810,
+     "name": "Schneefleck über den letzten Felsen",
+     "lat": 30.31094,
+     "lon": 79.7729,
+     "z": 6900,
      "genau": "geschätzt"
     },
     {
@@ -779,13 +892,13 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg",
+     "name": "Zustieg vom Basislager",
      "von_z": 3900,
-     "bis_z": 4880,
+     "bis_z": 4000,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 30,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -795,9 +908,9 @@
      "quelle": "https://americanalpineclub.org/publications/aaj/trisuls-ales-kunaver-memorial-route/"
     },
     {
-     "name": "Neuer Weg im unteren Teil der Westseite, rund 1500 m",
-     "von_z": 4880,
-     "bis_z": 5790,
+     "name": "Unterer Wandteil, rund 1500 m, Fels IV, Eis 45 bis 60 Grad",
+     "von_z": 4000,
+     "bis_z": 5500,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 4,
      "eis": 4,
@@ -806,14 +919,14 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": null,
+     "gefahr": "stein",
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/trisuls-ales-kunaver-memorial-route/"
     },
     {
-     "name": "Große Westwand, rund 1400 m",
-     "von_z": 5790,
-     "bis_z": 7120,
+     "name": "Hauptwand, rund 1400 m, Eis bis 65 Grad, Fels IV, oben blankes Eis mit Felsbändern",
+     "von_z": 5500,
+     "bis_z": 6900,
      "baustein": "Eiswand",
      "fels": 4,
      "eis": 5,
@@ -822,7 +935,23 @@
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/trisuls-ales-kunaver-memorial-route/"
+    },
+    {
+     "name": "Serakriegel und Schneehänge zum Gipfel",
+     "von_z": 6900,
+     "bis_z": 7120,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/trisuls-ales-kunaver-memorial-route/"
     }
@@ -832,10 +961,10 @@
     "https://americanalpineclub.org/publications/aaj/trisuls-ales-kunaver-memorial-route/",
     "https://en.wikipedia.org/wiki/Trisul"
    ],
-   "offen": "Abstieg zu zweit mit Gleitschirm, die anderen vier über Trisul II und III. Koordinaten geschätzt.",
+   "offen": "Unterer Teil am 17.5.1987 in 14 Stunden, Hauptwand ab 27.5. mit zwei Biwaks, Gipfel am 30.5.1987, knapp links der Wandmitte. Höhen von Plateau und Biwak nennt die Quelle nicht, sie sind geschätzt. Abstieg zu zweit mit Gleitschirm, die anderen über Trisul II und III.",
    "gesucht": [
-    "Trisul first ascent 1907 Longstaff route Trisul Glacier camps; 1976 Yugoslav OR 1978 west face Trisul new route",
-    "1976 Yugoslav Trisul first ascent west face OR south ridge Grašelj Marenče Matijevec route",
+    "Trisul Ales Kunaver memorial route 1987 west face bivouacs snow plateau",
+    "Kunaver Trisul 1987 zahodna stena spominska smer Marinčič Kastelec bivak",
     "Abruf https://americanalpineclub.org/publications/aaj/trisuls-ales-kunaver-memorial-route/"
    ],
    "vor_1963": false,
