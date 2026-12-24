@@ -1,0 +1,286 @@
+namespace MountainMaster.Kern;
+
+/// <summary>Die Seiten beim neuen Kletterer (P311, im Prototyp ohne "Start" und Beruf, P325).</summary>
+public enum NeuerSchritt { Heimat, Aussehen, Talent, Charakter }
+
+/// <summary>Was nicht geht und warum. <see cref="Bezug"/> ist der Textschlüssel für die Lücke {bezug}.</summary>
+public sealed record Einwand(NeuerSchritt Schritt, TextRef Text, string? Bezug = null)
+{
+    public string In(Texte t) => Bezug is null ? t.Hole(Text) : t.Hole(Text.Schluessel, new Dictionary<string, string>(Text.Werte) { ["bezug"] = t.Hole(Bezug, new Dictionary<string, string>()) });
+}
+
+public sealed class UngueltigeAngaben : Exception
+{
+    public IReadOnlyList<Einwand> Einwaende { get; }
+    public UngueltigeAngaben(IReadOnlyList<Einwand> e) : base(string.Join("; ", e.Select(x => x.Text.ToString()))) => Einwaende = e;
+}
+
+/// <summary>
+/// Der Entwurf eines neuen Kletterers. Die Oberfläche setzt die Angaben, der Kern prüft sie (<see cref="Pruefe"/>) und
+/// legt erst dann den Kletterer an (<see cref="Fertig"/>). Jede Seite hat einen eigenen Würfel.
+/// </summary>
+public sealed class NeuerKletterer
+{
+    public const int NameHoechstens = 30;
+
+    private readonly Anlage _a;
+    private readonly Kartei _kartei;
+    private string? _liste;
+
+    public int Jahr { get; }
+
+    // Heimat
+    public string Land { get; private set; } = "GERMAN";
+    public string Heimat { get; private set; }
+    public int Alter { get; set; } = 20;
+    /// <summary>Nur wirksam, wo es Sherpas gibt. In Darjeeling ist es jeder (P207).</summary>
+    public bool SherpaGewaehlt { get; set; }
+
+    // Aussehen
+    public bool Frau { get; set; }
+    public string Vorname { get; set; } = "";
+    public string Nachname { get; set; } = "";
+    public AussehenWahl Aussehen { get; set; } = new();
+
+    // Talent
+    public Talentstufe Talent { get; set; } = Talentstufe.Gut;
+    public Schwerpunkt Schwerpunkt { get; set; } = Schwerpunkt.Allrounder;
+    public int Punkte { get; set; } = 30;
+    public byte[] Werte { get; set; } = { 3, 3, 3, 3, 3, 3, 3, 3, 3, 3 };
+
+    // Charakter
+    /// <summary>Kennungen aller gewählten Eigenschaften und Vorlieben.</summary>
+    public List<string> Eigenschaften { get; } = new();
+
+    public NeuerKletterer(Anlage anlage, Kartei kartei, int jahr = Startregeln.ErstesJahr)
+    {
+        _a = anlage;
+        _kartei = kartei;
+        Jahr = jahr;
+        Heimat = anlage.Namen.Orte(Land).First();
+    }
+
+    /// <summary>Ein vollständig gewürfelter Entwurf, so geht die erste Seite auf.</summary>
+    public static NeuerKletterer Gewuerfelt(Anlage anlage, Kartei kartei, Zufall r, int jahr = Startregeln.ErstesJahr)
+    {
+        var n = new NeuerKletterer(anlage, kartei, jahr);
+        n.WuerfleHeimat(r);
+        n.Frau = false;
+        n.WuerfleName(r);
+        n.WuerfleAussehen(r);
+        n.WuerfleTalent(r);
+        n.WuerfleCharakter(r);
+        return n;
+    }
+
+    /// <summary>Trägt den Namen schon jemand? Die Vorgefertigten gibt es in jeder Welt.</summary>
+    private bool Vergeben(string name) => _kartei.Namen.Contains(name) || _a.Figurennamen.Contains(name);
+
+    public void SetzeHeimat(string land, string ort)
+    {
+        if (land != Land || ort != Heimat) _liste = null;
+        Land = land;
+        Heimat = ort;
+    }
+
+    private bool HeimatGibtEs => _a.Namen.GibtOrt(Land, Heimat);
+
+    /// <summary>Kann man hier Sherpa sein?</summary>
+    public bool SherpaMoeglich => HeimatGibtEs && _a.Namen.Anteile(Land, Heimat, Math.Max(Startregeln.ErstesJahr, Jahr - Alter + 18)).ContainsKey(Namen.Sherpa);
+    public bool SherpaImmer => Land == "INDIAN" && Heimat == "Darjeeling";
+    public bool Sherpa => SherpaImmer || (SherpaGewaehlt && SherpaMoeglich);
+
+    /// <summary>Die Namensliste: bei Sherpas die ihre, sonst die zuletzt gewürfelte, sonst die häufigste am Ort.</summary>
+    public string Namensliste
+    {
+        get
+        {
+            if (Sherpa) return Namen.Sherpa;
+            if (_liste is not null && _liste != Namen.Sherpa) return _liste;
+            if (!HeimatGibtEs) return "DEUTSCH";
+            return _a.Namen.Anteile(Land, Heimat, Math.Max(Startregeln.ErstesJahr, Jahr - Alter + 18))
+                .Where(x => x.Key != Namen.Sherpa).OrderByDescending(x => x.Value).ThenBy(x => x.Key, StringComparer.Ordinal).First().Key;
+        }
+    }
+
+    public IReadOnlyList<int> PunkteWahl => Startregeln.Punkte(Land, Sherpa, Alter, Jahr);
+    public int Hoechstwert(Faehigkeit f) => Startregeln.Hoechstwert(Punkte, Talent, Schwerpunkt, f);
+    public int PunkteVerbraucht => Startregeln.Kosten(Werte);
+
+    /// <summary>Was das Spiel vor dem Start deutlich sagt (P186).</summary>
+    public IEnumerable<TextRef> Hinweise()
+    {
+        if (Startregeln.Staatskader(Land, Jahr)) yield return TextRef.Von("kletterer.hinweis_staatskader");
+    }
+
+    // ---- Zufall je Seite ---------------------------------------------------------------------------------------------
+
+    /// <summary>Land, Ort und Alter. Jedes Land mit gleicher Chance, der Ort nach P82.</summary>
+    public void WuerfleHeimat(Zufall r)
+    {
+        var laender = _a.Laender.Where(l => Startregeln.Aufnahme(l, Jahr)).ToList();
+        string land = r.Choice(laender);
+        SetzeHeimat(land, _a.WuerfleOrt(r, land));
+        Alter = r.Choice(Startregeln.Alter(land, Jahr));
+        var anteile = _a.Namen.Anteile(Land, Heimat, Math.Max(Startregeln.ErstesJahr, Jahr - Alter + 18));
+        SherpaGewaehlt = anteile.TryGetValue(Namen.Sherpa, out double s) && r.Random() * anteile.Values.Sum() < s;
+    }
+
+    /// <summary>Ein Name aus der Heimat. Nie einer, den schon jemand trägt.</summary>
+    public void WuerfleName(Zufall r)
+    {
+        long zahl = r.RandRange(1L << 31);
+        int geboren = Jahr - Alter;
+        _liste = Sherpa ? Namen.Sherpa : _a.Namen.Kultur(zahl, Land, Heimat, geboren, l => l != Namen.Sherpa);
+        var n = _a.Namen.Wuerfle(zahl, _liste, Frau, geboren, Land, Vergeben);
+        Vorname = n.Vorname;
+        Nachname = n.Nachname;
+    }
+
+    public void WuerfleAussehen(Zufall r) => Aussehen = _a.WuerfleAussehen(r, Namensliste, Frau, Jahr);
+
+    /// <summary>Stufe, Schwerpunkt, Punkte und wie sie verteilt sind.</summary>
+    public void WuerfleTalent(Zufall r)
+    {
+        Talent = _a.WuerfleTalentstufe(r, Land, Sherpa, Alter, Jahr);
+        Schwerpunkt = _a.Eigenschaften.WuerfleSchwerpunkt(r, Startregeln.TalentRegion(Land, Namensliste));
+        Punkte = _a.WuerflePunkte(r, Land, Sherpa, Alter, Jahr);
+        VerteilePunkte(r);
+    }
+
+    /// <summary>Verteilt die gewählten Punkte nach einem Profil, das zu Region und Talent passt.</summary>
+    public void VerteilePunkte(Zufall r)
+    {
+        string profil = _a.Profile.Wuerfle(r, Startregeln.ProfilRegion(Land, Heimat), Schwerpunkt);
+        var grenzen = Enumerable.Range(0, Begriffe.AnzahlFaehigkeiten).Select(i => Hoechstwert((Faehigkeit)i)).ToArray();
+        Werte = Profile.Verteile(r, Punkte, Profile.Gewichte(profil), grenzen);
+    }
+
+    /// <summary>Körper, Charakter und Vorlieben, wie sie jeder andere beim Entstehen bekommt (P206).</summary>
+    public void WuerfleCharakter(Zufall r)
+    {
+        var e = _a.Eigenschaften;
+        Eigenschaften.Clear();
+        Eigenschaften.AddRange(e.Wuerfle(r, Startregeln.TalentRegion(Land, Namensliste), Schwerpunkt).Select(nr => e[nr].Code));
+    }
+
+    // ---- Prüfen --------------------------------------------------------------------------------------------------------
+
+    public List<Einwand> Pruefe()
+    {
+        var l = new List<Einwand>();
+        PruefeHeimat(l);
+        PruefeAussehen(l);
+        PruefeTalent(l);
+        PruefeCharakter(l);
+        return l;
+    }
+
+    private void PruefeHeimat(List<Einwand> l)
+    {
+        void Nein(TextRef t) => l.Add(new Einwand(NeuerSchritt.Heimat, t));
+        if (!_a.Laender.Contains(Land)) { Nein(TextRef.Von("kletterer.fehler_land")); return; }
+        if (!HeimatGibtEs) Nein(TextRef.Von("kletterer.fehler_ort"));
+        if (!Startregeln.Aufnahme(Land, Jahr)) Nein(TextRef.Von("kletterer.fehler_china_zu"));
+        else if (!Startregeln.Alter(Land, Jahr).Contains(Alter))
+        {
+            var a = Startregeln.Alter(Land, Jahr);
+            Nein(TextRef.Von("kletterer.fehler_alter", ("von", a[0]), ("bis", a[^1])));
+        }
+    }
+
+    private void PruefeAussehen(List<Einwand> l)
+    {
+        void Nein(string schluessel) => l.Add(new Einwand(NeuerSchritt.Aussehen, TextRef.Von(schluessel)));
+        string vor = Vorname.Trim(), nach = Nachname.Trim();
+        if (vor.Length == 0) Nein("kletterer.fehler_vorname");
+        else if (!NameGehtSo(vor) || (nach.Length > 0 && !NameGehtSo(nach))) Nein("kletterer.fehler_name_zeichen");
+        else
+        {
+            string ganz = (vor + " " + nach).Trim();
+            if (Vergeben(ganz)) Nein("kletterer.fehler_name_vergeben");
+            else if (_a.Namen.Echt(ganz)) Nein("kletterer.fehler_name_echt");
+        }
+        var w = Aussehen;
+        if (!_a.GibtGesicht(w.Typ, Frau, w.Gesicht)) Nein("kletterer.fehler_gesicht");
+        if (!_a.Frisuren(Frau, Jahr).Contains(w.Frisur)) Nein("kletterer.fehler_frisur");
+        if (!_a.Haarfarben.Contains(w.Haarfarbe)) Nein("kletterer.fehler_haarfarbe");
+        if (!AussehenWahl.Baerte.Contains(w.Bart) || (Frau && w.Bart.Length > 0)) Nein("kletterer.fehler_bart");
+        if (!AussehenWahl.Koepfe.Contains(w.Kopf)) Nein("kletterer.fehler_kopf");
+    }
+
+    private static bool NameGehtSo(string n) => n.Length <= NameHoechstens && char.IsLetter(n[0]) && n.All(c => char.IsLetter(c) || c is ' ' or '-' or '\'' or '’' or '.');
+
+    private void PruefeTalent(List<Einwand> l)
+    {
+        void Nein(TextRef t, string? bezug = null) => l.Add(new Einwand(NeuerSchritt.Talent, t, bezug));
+        if (!Enum.IsDefined(Talent) || !Enum.IsDefined(Schwerpunkt)) { Nein(TextRef.Von("kletterer.fehler_talent")); return; }
+        if (!Startregeln.TalentErlaubt(Land, Jahr, Talent)) Nein(TextRef.Von("kletterer.fehler_talent_kader"));
+        if (!PunkteWahl.Contains(Punkte)) { Nein(TextRef.Von("kletterer.fehler_punkte", ("punkte", Punkte))); return; }
+        if (Werte.Length != Begriffe.AnzahlFaehigkeiten) { Nein(TextRef.Von("kletterer.fehler_talent")); return; }
+        bool werteGehen = true;
+        for (int i = 0; i < Werte.Length; i++)
+        {
+            var f = (Faehigkeit)i;
+            if (Werte[i] < 1 || Werte[i] > Hoechstwert(f))
+            {
+                Nein(TextRef.Von("kletterer.fehler_wert", ("max", Hoechstwert(f))), Bezeichnungen.Schluessel(f));
+                werteGehen = false;
+            }
+        }
+        if (!werteGehen) return;
+        if (!Hoechstwerte.Passt(Talent, Schwerpunkt, Werte)) Nein(TextRef.Von("kletterer.fehler_neunen", ("max", Hoechstwerte.AllrounderEliteNeunen)));
+        if (PunkteVerbraucht != Punkte) Nein(TextRef.Von("kletterer.fehler_summe", ("ist", PunkteVerbraucht), ("soll", Punkte)));
+    }
+
+    private void PruefeCharakter(List<Einwand> l)
+    {
+        void Nein(TextRef t, string? bezug = null) => l.Add(new Einwand(NeuerSchritt.Charakter, t, bezug));
+        var e = _a.Eigenschaften;
+        var hat = new List<Eigenschaft>();
+        foreach (string code in Eigenschaften)
+        {
+            var x = e.Finde(code);
+            if (x is null || code == "NO_CLIMBING" || hat.Contains(x)) Nein(TextRef.Von("kletterer.fehler_eigenschaft"));
+            else hat.Add(x);
+        }
+        foreach (var x in hat)
+            if (e.NurMitFelstalent(x) && Schwerpunkt != Schwerpunkt.FelsBigWall)
+                Nein(TextRef.Von("kletterer.fehler_nur_fels"), Bezeichnungen.Schluessel(x));
+        for (int i = 0; i < hat.Count; i++)
+            for (int j = i + 1; j < hat.Count; j++)
+                if (e.Gegensatz(hat[i], hat[j])) Nein(TextRef.Von("kletterer.fehler_gegensatz"), Bezeichnungen.Schluessel(hat[j]));
+        int Zahl(EigenschaftArt art) => hat.Count(x => x.Art == art);
+        if (Zahl(EigenschaftArt.Charakter) is < Startregeln.CharakterVon or > Startregeln.CharakterBis)
+            Nein(TextRef.Von("kletterer.fehler_charakter", ("von", Startregeln.CharakterVon), ("bis", Startregeln.CharakterBis)));
+        if (Zahl(EigenschaftArt.Koerper) > Startregeln.KoerperHoechstens) Nein(TextRef.Von("kletterer.fehler_koerper", ("max", Startregeln.KoerperHoechstens)));
+        if (Zahl(EigenschaftArt.Mag) > Startregeln.MagHoechstens) Nein(TextRef.Von("kletterer.fehler_mag", ("max", Startregeln.MagHoechstens)));
+        if (Zahl(EigenschaftArt.MachtNie) > Startregeln.MachtNieHoechstens) Nein(TextRef.Von("kletterer.fehler_nie", ("max", Startregeln.MachtNieHoechstens)));
+        if (Zahl(EigenschaftArt.Gegend) > Startregeln.GegendHoechstens) Nein(TextRef.Von("kletterer.fehler_gegend", ("max", Startregeln.GegendHoechstens)));
+    }
+
+    // ---- Anlegen -------------------------------------------------------------------------------------------------------
+
+    /// <summary>Legt den Kletterer an. Passt etwas nicht, kommt <see cref="UngueltigeAngaben"/> und nichts ändert sich.</summary>
+    public Kletterer Fertig(Kartei kartei, Zufall r)
+    {
+        if (!ReferenceEquals(kartei, _kartei)) throw new InvalidOperationException("Der Entwurf gehört zu einer anderen Kartei");
+        var einwaende = Pruefe();
+        if (einwaende.Count > 0) throw new UngueltigeAngaben(einwaende);
+
+        // Am 1. Januar ist man so alt wie gewählt. Der Tag ist gewürfelt.
+        var frueh = new DateOnly(Jahr - Alter - 1, 1, 2);
+        var spaet = new DateOnly(Jahr - Alter, 1, 1);
+        var k = new Kletterer
+        {
+            Vorname = Vorname.Trim(), Nachname = Nachname.Trim(), Frau = Frau,
+            Geburtstag = DateOnly.FromDayNumber((int)r.RandInt(frueh.DayNumber, spaet.DayNumber)),
+            Land = Land, Heimat = Heimat, Namensliste = Namensliste,
+            Talent = Talent, Schwerpunkt = Schwerpunkt, Koennen = (byte[])Werte.Clone(),
+            Eigenschaften = Eigenschaften.Select(c => _a.Eigenschaften.Finde(c)!.Nr).ToList(),
+            Zahl = _a.Gesicht(Aussehen.Typ, Frau, Aussehen.Gesicht).Zahl,
+            Wahl = Aussehen,
+        };
+        return kartei.Nimm(k);
+    }
+}

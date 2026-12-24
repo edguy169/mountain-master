@@ -32,9 +32,12 @@ public sealed partial class Kartei
         Gemerkt(k);
     }
 
-    /// <summary>Für Dinge, die die Kartei nebenher mitführt (vergebene Namen).</summary>
-    partial void Gemerkt(Kletterer k);
-    partial void Vergessen();
+    private void Gemerkt(Kletterer k) => _namen.Add(k.Name);
+    private void Vergessen() => _namen.Clear();
+
+    private readonly HashSet<string> _namen = new(StringComparer.Ordinal);
+    /// <summary>Alle vergebenen Namen. Kein Name kommt unter Lebenden zweimal vor (P310).</summary>
+    public IReadOnlySet<string> Namen => _namen;
 
     public void Leeren()
     {

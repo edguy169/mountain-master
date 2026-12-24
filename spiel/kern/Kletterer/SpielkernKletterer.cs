@@ -5,26 +5,31 @@ namespace MountainMaster.Kern;
 /// <summary>Was der Rechenkern über die Kletterer hält.</summary>
 public sealed partial class Spielkern
 {
-    private Eigenschaften? _eigenschaften;
-    private Datenbestand? _eigenschaftenAus;
+    private Anlage? _anlage;
+    private Datenbestand? _anlageAus;
 
     /// <summary>Alle Kletterer dieses Spiels.</summary>
     public Kartei Kartei { get; } = new();
 
-    /// <summary>Eigenschaften mit Gegensätzen und Gewichten, einmal aus den geladenen Daten gebaut.</summary>
-    public Eigenschaften Eigenschaften
+    /// <summary>Was man zum Erzeugen braucht, einmal aus den geladenen Daten gebaut.</summary>
+    public Anlage Anlage
     {
         get
         {
             var daten = Daten ?? throw new InvalidOperationException("Der Kern ist noch nicht gestartet");
-            if (_eigenschaften is null || !ReferenceEquals(daten, _eigenschaftenAus))
+            if (_anlage is null || !ReferenceEquals(daten, _anlageAus))
             {
-                _eigenschaften = new Eigenschaften(daten["eigenschaften_verteilung"], daten["kuerzel"]);
-                _eigenschaftenAus = daten;
+                _anlage = new Anlage(daten);
+                _anlageAus = daten;
             }
-            return _eigenschaften;
+            return _anlage;
         }
     }
+
+    public Eigenschaften Eigenschaften => Anlage.Eigenschaften;
+
+    /// <summary>Ein neuer Entwurf für die Seiten "New climber", schon gewürfelt.</summary>
+    public NeuerKletterer NeuerKletterer(int jahr = Startregeln.ErstesJahr) => MountainMaster.Kern.NeuerKletterer.Gewuerfelt(Anlage, Kartei, Wuerfel, jahr);
 
     private void SpeichereKletterer(JsonObject stand)
     {

@@ -53,6 +53,23 @@ public static class Bezeichnungen
         ["EXPEDITION_LEADER"] = "kletterer.feld_expedition_leader"
     };
 
+    /// <summary>Nach Kennung des Landes.</summary>
+    public static readonly IReadOnlyDictionary<string, string> Laender = new Dictionary<string, string>(StringComparer.Ordinal)
+    {
+        ["GERMAN"] = "kletterer.land_german", ["AUSTRIAN"] = "kletterer.land_austrian", ["SWISS"] = "kletterer.land_swiss",
+        ["BRITISH"] = "kletterer.land_british", ["SPANISH"] = "kletterer.land_spanish", ["FRENCH"] = "kletterer.land_french",
+        ["ITALIAN"] = "kletterer.land_italian", ["NORWEGIAN"] = "kletterer.land_norwegian", ["SWEDISH"] = "kletterer.land_swedish",
+        ["SLOVAK"] = "kletterer.land_slovak", ["SLOVENIAN"] = "kletterer.land_slovenian", ["POLISH"] = "kletterer.land_polish",
+        ["CZECH"] = "kletterer.land_czech", ["RUSSIAN"] = "kletterer.land_russian", ["KAZAKH"] = "kletterer.land_kazakh",
+        ["GEORGIAN"] = "kletterer.land_georgian", ["KYRGYZ"] = "kletterer.land_kyrgyz", ["CHINESE"] = "kletterer.land_chinese",
+        ["NEPALESE"] = "kletterer.land_nepalese", ["PAKISTANI"] = "kletterer.land_pakistani", ["INDIAN"] = "kletterer.land_indian",
+        ["JAPANESE"] = "kletterer.land_japanese", ["AUSTRALIAN"] = "kletterer.land_australian", ["NEW_ZEALANDER"] = "kletterer.land_new_zealander",
+        ["AMERICAN"] = "kletterer.land_american", ["CANADIAN"] = "kletterer.land_canadian", ["ARGENTINIAN"] = "kletterer.land_argentinian",
+        ["CHILEAN"] = "kletterer.land_chilean", ["PERUVIAN"] = "kletterer.land_peruvian", ["BOLIVIAN"] = "kletterer.land_bolivian",
+        ["ECUADORIAN"] = "kletterer.land_ecuadorian", ["COLOMBIAN"] = "kletterer.land_colombian", ["KENYAN"] = "kletterer.land_kenyan",
+        ["SOUTH_AFRICAN"] = "kletterer.land_south_african", ["SOUTH_KOREAN"] = "kletterer.land_south_korean"
+    };
+
     public static string Schluessel(Faehigkeit f) => Nach[f.Code()];
     public static string Schluessel(Talentstufe t) => Nach[t.Code()];
     public static string Schluessel(Schwerpunkt s) => Schwerpunkte[s.Code()];
