@@ -215,10 +215,10 @@
    "art": "ROUTE",
    "wichtig": "A",
    "jahr": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "erstbegeher": "nicht belegt",
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "AD (Wikipedia, Überschreitung von Ende zu Ende), Felsstelle II+ bis III (guides-mont-blanc)",
    "grad_uiaa": "Fels III, Eis 32 Grad, geschätzt",
    "wert_fels": 3,
@@ -311,14 +311,17 @@
     "https://www.guides-mont-blanc.com/wp-content/uploads/2022/09/FT-EN-Dome-de-Miage-par-Durier-2023.pdf",
     "https://guides-mont-blanc.com/en/?p=30054",
     "https://www.guides-mont-blanc.com/en/excursions-voyages/domes-de-miage-by-durier/",
-    "https://summitpost.org/mountain/151718"
+    "https://summitpost.org/mountain/151718",
+    "https://en.wikipedia.org/wiki/Aiguille_de_Bionnassay"
    ],
    "gesucht": [
     "Dômes de Miage traversée refuge des Conscrits Col des Dômes Durier PD arête description heures Dôme de Neige Tré-la-Tête",
     "Refuge des Conscrits Dômes de Miage histoire construction année 2602 m Tré-la-Tête Contamines",
-    "Dômes de Miage première ascension 1858 Coleman Mollard Jacquemont Durier traversée AD arête Dôme principal"
+    "Dômes de Miage première ascension 1858 Coleman Mollard Jacquemont Durier traversée AD arête Dôme principal",
+    "Dômes de Miage traversée intégrale première ascension arête historique 1900 col de Miage traversée des Dômes",
+    "Dômes de Miage first traverse ridge Col de Miage 1890s Alpine Journal first traversed all the Domes"
    ],
-   "offen": "Die Überschreitung von der Conscrits-Hütte zur Durier-Hütte läuft nach Wikipedia von West nach Ost, hier ist nur der Teil von der Durier-Hütte (3358 m nach guides-mont-blanc) zum Hauptdom (3673 m) eingetragen, also die Gegenrichtung des letzten Stücks. Datum und Erstbegeher der Überschreitung sind nicht gefunden. Die Felspassage am Anfang (II+ nach der Tourenbeschreibung, III nach der Webseite) ist als kurzer Abschnitt von 3358 bis 3450 m geschätzt. Die Lage des Punkts 3580 ist aus dem Höhengitter geschätzt (Summitpost nennt ihn als Treffpunkt der Grate). Die Hütte liegt etwas höher als der Col de Miage (3342 m, Freytag und Berndt)."
+   "offen": "Die Überschreitung von der Conscrits-Hütte zur Durier-Hütte läuft nach Wikipedia von West nach Ost, hier ist nur der Teil von der Durier-Hütte (3358 m nach guides-mont-blanc) zum Hauptdom (3673 m) eingetragen, also die Gegenrichtung des letzten Stücks. Datum und Erstbegeher der Überschreitung sind nicht gefunden. Die Felspassage am Anfang (II+ nach der Tourenbeschreibung, III nach der Webseite) ist als kurzer Abschnitt von 3358 bis 3450 m geschätzt. Die Lage des Punkts 3580 ist aus dem Höhengitter geschätzt (Summitpost nennt ihn als Treffpunkt der Grate). Die Hütte liegt etwas höher als der Col de Miage (3342 m, Freytag und Berndt). Nachtrag 1963. vor_1963 true: Katharine Richardson, Emile Rey und J. B. Bich zogen am 13. August 1888 über die Dômes de Miage weiter zur Aiguille de Bionnassay, der Kamm war also begangen. Wann die hier eingetragene Richtung zuerst gemacht wurde, ist nicht gefunden."
   },
   {
    "id": "MM_NEU_DOMES_DE_MIAGE_LEICHTESTER_WEG",
