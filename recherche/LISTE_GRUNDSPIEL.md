@@ -111,7 +111,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 23.1 Gesäuse und Hochschwab, Heukuppe (Rax) (1 Ziele, 0 Einträge)
 
-- [ ] Heukuppe (Rax) (2007 m), 0, `recherche/massiv_26/NEU_Gesäuse und Hochschwab_Heukuppe (Rax).json`
+- [x] Heukuppe (Rax) (2007 m), 0, `recherche/massiv_26/NEU_Gesäuse und Hochschwab_Heukuppe (Rax).json`
 
 # Block Westalpen und Südalpen
 

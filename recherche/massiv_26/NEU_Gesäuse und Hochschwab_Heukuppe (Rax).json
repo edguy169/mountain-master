@@ -1,0 +1,1373 @@
+{
+ "ziel": "NEU|Gesäuse und Hochschwab|Heukuppe (Rax)",
+ "name": "Heukuppe (Rax)",
+ "hoehe": 2007,
+ "lat": 47.6894,
+ "lon": 15.6878,
+ "gestein": [
+  {
+   "was": "Berg",
+   "gestein": "Kalk",
+   "fest": null,
+   "quelle": "http://www.styria-alpin.at/index_htm_files/ks-bismarck.pdf"
+  },
+  {
+   "was": "Gamseckwände",
+   "gestein": "Kalk, stellenweise brüchig",
+   "fest": "brüchig",
+   "quelle": "https://www.muerzeroberland.at/v2/wp-content/uploads/2020/11/Leichte-Klettertouren-Steirische-Raxseite.pdf"
+  },
+  {
+   "was": "Wildes Gamseck",
+   "gestein": "Kalk, großteils fest",
+   "fest": "normal",
+   "quelle": "https://www.muerzeroberland.at/v2/wp-content/uploads/2020/11/Leichte-Klettertouren-Steirische-Raxseite.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Heukuppe",
+   "lat": 47.6894,
+   "lon": 15.6878,
+   "z": 2007,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ksuppan.at/cms/bergtouren/rax-schlangenweg-heukuppe"
+  },
+  {
+   "art": "huette",
+   "name": "Karl-Ludwig-Haus",
+   "lat": 47.689,
+   "lon": 15.6997,
+   "z": 1804,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ksuppan.at/cms/bergtouren/rax-schlangenweg-heukuppe"
+  },
+  {
+   "art": "huette",
+   "name": "Waxriegelhaus",
+   "lat": 47.68,
+   "lon": 15.712,
+   "z": 1361,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ksuppan.at/cms/bergtouren/rax-schlangenweg-heukuppe"
+  }
+ ],
+ "bemerkung_orte": "Zwischenpunkte geschätzt.",
+ "bemerkung_fehlend": "Rund 50 alte Routen gibt es an diesem Berg, nur die bekanntesten sind aufgenommen. Es fehlen unter anderem Raxenmäuerkante, Altenbergergrat, Danielsteig, Gamsecksteig und Altenbergersteig.",
+ "routen": [
+  {
+   "id": "MM_NEU_HEUKUPPE_RAX_LEICHTESTER_WEG",
+   "name": "Schlangenweg vom Preiner Gscheid",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Erstbegeher unbekannt",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "T2 (Bergweg)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Preiner Gscheid",
+     "lat": 47.6762,
+     "lon": 15.7227,
+     "z": 1070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waxriegelhaus",
+     "lat": 47.68,
+     "lon": 15.712,
+     "z": 1361,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Siebenbrunnenkessel",
+     "lat": 47.6815,
+     "lon": 15.708,
+     "z": 1450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Karl-Ludwig-Haus",
+     "lat": 47.689,
+     "lon": 15.6997,
+     "z": 1804,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Heukuppe",
+     "lat": 47.6894,
+     "lon": 15.6878,
+     "z": 2007,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Waxriegel",
+     "von_z": 1070,
+     "bis_z": 1361,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ksuppan.at/cms/bergtouren/rax-schlangenweg-heukuppe"
+    },
+    {
+     "name": "Weg in den Kessel",
+     "von_z": 1361,
+     "bis_z": 1450,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ksuppan.at/cms/bergtouren/rax-schlangenweg-heukuppe"
+    },
+    {
+     "name": "Schlangenweg",
+     "von_z": 1450,
+     "bis_z": 1804,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ksuppan.at/cms/bergtouren/rax-schlangenweg-heukuppe"
+    },
+    {
+     "name": "Weg zum Gipfel",
+     "von_z": 1804,
+     "bis_z": 2007,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ksuppan.at/cms/bergtouren/rax-schlangenweg-heukuppe"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.ksuppan.at/cms/bergtouren/rax-schlangenweg-heukuppe",
+    "https://www.bergfex.at/sommer/niederoesterreich/touren/wanderung/2940601,ueber-den-schlangenweg-auf-die-rax-im-naturpark-muerzer-oberland/"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg. Punkte geschätzt",
+   "gesucht": [
+    "Heukuppe Rax Südwand Kletterrouten Erstbegehung Raxalpe bekannteste Klettersteige Heukuppe Reißtaler Steig Gamseck Bismarcksteig",
+    "Rax Heukuppe Anstiege Karl-Ludwig-Haus Schlangenweg Wildfährte Reistalersteig Zerbenweg Heukuppe Gipfel Routen Schwierigkeit",
+    "Raxenmäuer Kletterroute Erstbegehung Gamseck \"Wildes Gamseck\" Raxen Südwand Heukuppe Kletterei Kante Pfeiler 1900er Erstbegeher",
+    "Gretchensteig Karl Kantner Steig Wildes Gamseck Klettersteig Rax Heukuppe angelegt Jahr Schwierigkeit Höhe Einstieg"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_HEUKUPPE_RAX_ABSTIEG",
+   "name": "Üblicher Abstieg über den Normalweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "kein Erstbegeher",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "T2 (Bergweg)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Preiner Gscheid",
+     "lat": 47.6762,
+     "lon": 15.7227,
+     "z": 1070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waxriegelhaus",
+     "lat": 47.68,
+     "lon": 15.712,
+     "z": 1361,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Siebenbrunnenkessel",
+     "lat": 47.6815,
+     "lon": 15.708,
+     "z": 1450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Karl-Ludwig-Haus",
+     "lat": 47.689,
+     "lon": 15.6997,
+     "z": 1804,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Heukuppe",
+     "lat": 47.6894,
+     "lon": 15.6878,
+     "z": 2007,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Waxriegel",
+     "von_z": 1070,
+     "bis_z": 1361,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ksuppan.at/cms/bergtouren/rax-schlangenweg-heukuppe"
+    },
+    {
+     "name": "Weg in den Kessel",
+     "von_z": 1361,
+     "bis_z": 1450,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ksuppan.at/cms/bergtouren/rax-schlangenweg-heukuppe"
+    },
+    {
+     "name": "Schlangenweg",
+     "von_z": 1450,
+     "bis_z": 1804,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ksuppan.at/cms/bergtouren/rax-schlangenweg-heukuppe"
+    },
+    {
+     "name": "Weg zum Gipfel",
+     "von_z": 1804,
+     "bis_z": 2007,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ksuppan.at/cms/bergtouren/rax-schlangenweg-heukuppe"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.ksuppan.at/cms/bergtouren/rax-schlangenweg-heukuppe",
+    "http://www.styria-alpin.at/index_htm_files/ks-bismarck.pdf"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
+   "gesucht": [
+    "Heukuppe Rax Südwand Kletterrouten Erstbegehung Raxalpe bekannteste Klettersteige Heukuppe Reißtaler Steig Gamseck Bismarcksteig",
+    "Rax Heukuppe Anstiege Karl-Ludwig-Haus Schlangenweg Wildfährte Reistalersteig Zerbenweg Heukuppe Gipfel Routen Schwierigkeit",
+    "Raxenmäuer Kletterroute Erstbegehung Gamseck \"Wildes Gamseck\" Raxen Südwand Heukuppe Kletterei Kante Pfeiler 1900er Erstbegeher",
+    "Gretchensteig Karl Kantner Steig Wildes Gamseck Klettersteig Rax Heukuppe angelegt Jahr Schwierigkeit Höhe Einstieg"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_HEUKUPPE_RAX_LEICHTESTER_WEG"
+  },
+  {
+   "id": "MM_NEU_HEUKUPPE_RAX_REISSTALERSTEIG",
+   "name": "Reißtalersteig",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Erbauer nicht genannt",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "A/B",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Preiner Gscheid",
+     "lat": 47.6762,
+     "lon": 15.7227,
+     "z": 1070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bei der Reißtalerhütte",
+     "lat": 47.681,
+     "lon": 15.695,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Reißtalersteig",
+     "lat": 47.6826,
+     "lon": 15.6948,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Auf der Hochfläche",
+     "lat": 47.686,
+     "lon": 15.693,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Heukuppe",
+     "lat": 47.6894,
+     "lon": 15.6878,
+     "z": 2007,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg",
+     "von_z": 1070,
+     "bis_z": 1500,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/reisstalersteig/"
+    },
+    {
+     "name": "Zustieg zur Platte",
+     "von_z": 1500,
+     "bis_z": 1600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/reisstalersteig/"
+    },
+    {
+     "name": "Einstiegsplatte und Leitern",
+     "von_z": 1600,
+     "bis_z": 1800,
+     "baustein": "Steile Wand",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/reisstalersteig/"
+    },
+    {
+     "name": "Hochfläche zum Gipfel",
+     "von_z": 1800,
+     "bis_z": 2007,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/reisstalersteig/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettersteig/reisstalersteig/",
+    "https://www.bergsteigen.com/touren/klettersteig/reisstalersteig-und-gretchensteig-rax/",
+    "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf"
+   ],
+   "offen": "Baujahr nicht gefunden. Höhen geschätzt",
+   "gesucht": [
+    "Heukuppe Rax Südwand Kletterrouten Erstbegehung Raxalpe bekannteste Klettersteige Heukuppe Reißtaler Steig Gamseck Bismarcksteig",
+    "Rax Heukuppe Anstiege Karl-Ludwig-Haus Schlangenweg Wildfährte Reistalersteig Zerbenweg Heukuppe Gipfel Routen Schwierigkeit",
+    "Raxenmäuer Kletterroute Erstbegehung Gamseck \"Wildes Gamseck\" Raxen Südwand Heukuppe Kletterei Kante Pfeiler 1900er Erstbegeher",
+    "Gretchensteig Karl Kantner Steig Wildes Gamseck Klettersteig Rax Heukuppe angelegt Jahr Schwierigkeit Höhe Einstieg"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_HEUKUPPE_RAX_GRETCHENSTEIG",
+   "name": "Gretchensteig",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Erbauer nicht genannt",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "A",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Preiner Gscheid",
+     "lat": 47.6762,
+     "lon": 15.7227,
+     "z": 1070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bei der Reißtalerhütte",
+     "lat": 47.681,
+     "lon": 15.695,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Gretchensteig",
+     "lat": 47.6845,
+     "lon": 15.7029,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Blockgrat",
+     "lat": 47.686,
+     "lon": 15.7015,
+     "z": 1845,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Heukuppe",
+     "lat": 47.6894,
+     "lon": 15.6878,
+     "z": 2007,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg",
+     "von_z": 1070,
+     "bis_z": 1500,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/gretchensteig-heukuppe/"
+    },
+    {
+     "name": "Querung zum Einstieg",
+     "von_z": 1500,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/gretchensteig-heukuppe/"
+    },
+    {
+     "name": "Gestufte Rinne und Blockgrat",
+     "von_z": 1750,
+     "bis_z": 1845,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/gretchensteig-heukuppe/"
+    },
+    {
+     "name": "Hochfläche zum Gipfel",
+     "von_z": 1845,
+     "bis_z": 2007,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/gretchensteig-heukuppe/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettersteig/gretchensteig-heukuppe/",
+    "https://ferrata.guide/de/ferrata/Gretchensteig_-_Heukuppe",
+    "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf"
+   ],
+   "offen": "Baujahr nicht gefunden. Punkte geschätzt",
+   "gesucht": [
+    "Heukuppe Rax Südwand Kletterrouten Erstbegehung Raxalpe bekannteste Klettersteige Heukuppe Reißtaler Steig Gamseck Bismarcksteig",
+    "Rax Heukuppe Anstiege Karl-Ludwig-Haus Schlangenweg Wildfährte Reistalersteig Zerbenweg Heukuppe Gipfel Routen Schwierigkeit",
+    "Raxenmäuer Kletterroute Erstbegehung Gamseck \"Wildes Gamseck\" Raxen Südwand Heukuppe Kletterei Kante Pfeiler 1900er Erstbegeher",
+    "Gretchensteig Karl Kantner Steig Wildes Gamseck Klettersteig Rax Heukuppe angelegt Jahr Schwierigkeit Höhe Einstieg"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_HEUKUPPE_RAX_KARL_KANTNER_STEIG",
+   "name": "Karl-Kantner-Steig",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Erbauer nicht genannt",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "A/B",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Preiner Gscheid",
+     "lat": 47.6762,
+     "lon": 15.7227,
+     "z": 1070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Siebenbrunnenkessel",
+     "lat": 47.6815,
+     "lon": 15.708,
+     "z": 1450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Kantnersteig",
+     "lat": 47.6872,
+     "lon": 15.7048,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Ausstieg",
+     "lat": 47.6895,
+     "lon": 15.702,
+     "z": 1830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Heukuppe",
+     "lat": 47.6894,
+     "lon": 15.6878,
+     "z": 2007,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg in den Kessel",
+     "von_z": 1070,
+     "bis_z": 1450,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/karl-kantner-steig/"
+    },
+    {
+     "name": "Latschengraben",
+     "von_z": 1450,
+     "bis_z": 1700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/karl-kantner-steig/"
+    },
+    {
+     "name": "Versicherter Felsanstieg",
+     "von_z": 1700,
+     "bis_z": 1830,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/karl-kantner-steig/"
+    },
+    {
+     "name": "Hochfläche zum Gipfel",
+     "von_z": 1830,
+     "bis_z": 2007,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettersteig/karl-kantner-steig/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettersteig/karl-kantner-steig/",
+    "https://durchwanderbar.at/karl-kantner-steig/",
+    "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf"
+   ],
+   "offen": "Hieß früher Karl-Franz-Joseph-Steig. Höhe des Einstiegs uneinheitlich, geschätzt",
+   "gesucht": [
+    "Heukuppe Rax Südwand Kletterrouten Erstbegehung Raxalpe bekannteste Klettersteige Heukuppe Reißtaler Steig Gamseck Bismarcksteig",
+    "Rax Heukuppe Anstiege Karl-Ludwig-Haus Schlangenweg Wildfährte Reistalersteig Zerbenweg Heukuppe Gipfel Routen Schwierigkeit",
+    "Raxenmäuer Kletterroute Erstbegehung Gamseck \"Wildes Gamseck\" Raxen Südwand Heukuppe Kletterei Kante Pfeiler 1900er Erstbegeher",
+    "Gretchensteig Karl Kantner Steig Wildes Gamseck Klettersteig Rax Heukuppe angelegt Jahr Schwierigkeit Höhe Einstieg"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_HEUKUPPE_RAX_WILDES_GAMSECK",
+   "name": "Wildes Gamseck",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1883,
+   "erstbegeher": "Eugen Guido Lammer und F. Leeder",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Nasskamm",
+     "lat": 47.697,
+     "lon": 15.6665,
+     "z": 1210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg unter den Kahlmäuern",
+     "lat": 47.6958,
+     "lon": 15.6745,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gamseck",
+     "lat": 47.6935,
+     "lon": 15.6788,
+     "z": 1857,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Heukuppe",
+     "lat": 47.6894,
+     "lon": 15.6878,
+     "z": 2007,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Wiesenrinne",
+     "von_z": 1210,
+     "bis_z": 1600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/wildes-gamseck/"
+    },
+    {
+     "name": "Grat mit Kaminen",
+     "von_z": 1600,
+     "bis_z": 1857,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/wildes-gamseck/"
+    },
+    {
+     "name": "Hochfläche zum Gipfel",
+     "von_z": 1857,
+     "bis_z": 2007,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/wildes-gamseck/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/wildes-gamseck/",
+    "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf",
+    "https://www.bergwelten.com/a/7-spektakulaere-bergtouren-in-ostoesterreich"
+   ],
+   "offen": "Zwischenpunkte geschätzt",
+   "gesucht": [
+    "Heukuppe Rax Südwand Kletterrouten Erstbegehung Raxalpe bekannteste Klettersteige Heukuppe Reißtaler Steig Gamseck Bismarcksteig",
+    "Rax Heukuppe Anstiege Karl-Ludwig-Haus Schlangenweg Wildfährte Reistalersteig Zerbenweg Heukuppe Gipfel Routen Schwierigkeit",
+    "Raxenmäuer Kletterroute Erstbegehung Gamseck \"Wildes Gamseck\" Raxen Südwand Heukuppe Kletterei Kante Pfeiler 1900er Erstbegeher",
+    "Gretchensteig Karl Kantner Steig Wildes Gamseck Klettersteig Rax Heukuppe angelegt Jahr Schwierigkeit Höhe Einstieg"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HEUKUPPE_RAX_INTHALERBAND",
+   "name": "Inthalerband",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1896,
+   "erstbegeher": "Daniel Inthaler und Starke",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "IV- (Stelle), sonst II bis III",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Nasskamm",
+     "lat": 47.697,
+     "lon": 15.6665,
+     "z": 1210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg unter den Kahlmäuern",
+     "lat": 47.6958,
+     "lon": 15.6745,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nische über den Platten",
+     "lat": 47.695,
+     "lon": 15.6752,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus der Rampe",
+     "lat": 47.6942,
+     "lon": 15.6765,
+     "z": 1845,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Heukuppe",
+     "lat": 47.6894,
+     "lon": 15.6878,
+     "z": 2007,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1210,
+     "bis_z": 1600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf"
+    },
+    {
+     "name": "Band und Platten",
+     "von_z": 1600,
+     "bis_z": 1700,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf"
+    },
+    {
+     "name": "Spannaglriss und Rampe",
+     "von_z": 1700,
+     "bis_z": 1845,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf"
+    },
+    {
+     "name": "Hochfläche zum Gipfel",
+     "von_z": 1845,
+     "bis_z": 2007,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf",
+    "https://www.muerzeroberland.at/v2/wp-content/uploads/2020/11/Leichte-Klettertouren-Steirische-Raxseite.pdf"
+   ],
+   "offen": "Höhen und Punkte geschätzt. Fels unten teils brüchig",
+   "gesucht": [
+    "Heukuppe Rax Südwand Kletterrouten Erstbegehung Raxalpe bekannteste Klettersteige Heukuppe Reißtaler Steig Gamseck Bismarcksteig",
+    "Rax Heukuppe Anstiege Karl-Ludwig-Haus Schlangenweg Wildfährte Reistalersteig Zerbenweg Heukuppe Gipfel Routen Schwierigkeit",
+    "Raxenmäuer Kletterroute Erstbegehung Gamseck \"Wildes Gamseck\" Raxen Südwand Heukuppe Kletterei Kante Pfeiler 1900er Erstbegeher",
+    "Gretchensteig Karl Kantner Steig Wildes Gamseck Klettersteig Rax Heukuppe angelegt Jahr Schwierigkeit Höhe Einstieg"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HEUKUPPE_RAX_KAHLMAEUERGRAT",
+   "name": "Kahlmäuergrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1900,
+   "erstbegeher": "Plaichinger und Blattmann",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "III+",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Nasskamm",
+     "lat": 47.697,
+     "lon": 15.6665,
+     "z": 1210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg unter den Kahlmäuern",
+     "lat": 47.6958,
+     "lon": 15.6745,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne zum Grat",
+     "lat": 47.6952,
+     "lon": 15.673,
+     "z": 1680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsentor",
+     "lat": 47.694,
+     "lon": 15.675,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Heukuppe",
+     "lat": 47.6894,
+     "lon": 15.6878,
+     "z": 2007,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1210,
+     "bis_z": 1600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf"
+    },
+    {
+     "name": "Bänder und Rinne",
+     "von_z": 1600,
+     "bis_z": 1680,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf"
+    },
+    {
+     "name": "Grat und Kamin",
+     "von_z": 1680,
+     "bis_z": 1850,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf"
+    },
+    {
+     "name": "Hochfläche zum Gipfel",
+     "von_z": 1850,
+     "bis_z": 2007,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf",
+    "https://www.muerzeroberland.at/v2/wp-content/uploads/2020/11/Leichte-Klettertouren-Steirische-Raxseite.pdf"
+   ],
+   "offen": "Jahr nur ungefähr (um 1900). Punkte geschätzt",
+   "gesucht": [
+    "Heukuppe Rax Südwand Kletterrouten Erstbegehung Raxalpe bekannteste Klettersteige Heukuppe Reißtaler Steig Gamseck Bismarcksteig",
+    "Rax Heukuppe Anstiege Karl-Ludwig-Haus Schlangenweg Wildfährte Reistalersteig Zerbenweg Heukuppe Gipfel Routen Schwierigkeit",
+    "Raxenmäuer Kletterroute Erstbegehung Gamseck \"Wildes Gamseck\" Raxen Südwand Heukuppe Kletterei Kante Pfeiler 1900er Erstbegeher",
+    "Gretchensteig Karl Kantner Steig Wildes Gamseck Klettersteig Rax Heukuppe angelegt Jahr Schwierigkeit Höhe Einstieg"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_HEUKUPPE_RAX_TURNERBERGSTEIGERWEG",
+   "name": "Turnerbergsteigerweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1906,
+   "erstbegeher": "Holzgruber und Kleinhans",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "IV (Stelle), sonst II bis III",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Nasskamm",
+     "lat": 47.697,
+     "lon": 15.6665,
+     "z": 1210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schuttfeld rechts vom Wilden Gamseck",
+     "lat": 47.6956,
+     "lon": 15.675,
+     "z": 1610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhängender Kamin",
+     "lat": 47.6947,
+     "lon": 15.6758,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochfläche über den Grasstufen",
+     "lat": 47.6938,
+     "lon": 15.6768,
+     "z": 1860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Heukuppe",
+     "lat": 47.6894,
+     "lon": 15.6878,
+     "z": 2007,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1210,
+     "bis_z": 1610,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf"
+    },
+    {
+     "name": "Sporn und Gratschneide",
+     "von_z": 1610,
+     "bis_z": 1750,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf"
+    },
+    {
+     "name": "Überhängender Kamin",
+     "von_z": 1750,
+     "bis_z": 1860,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf"
+    },
+    {
+     "name": "Grasige Stufen zum Gipfel",
+     "von_z": 1860,
+     "bis_z": 2007,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf",
+    "https://www.muerzeroberland.at/v2/wp-content/uploads/2020/11/Leichte-Klettertouren-Steirische-Raxseite.pdf"
+   ],
+   "offen": "Fels teils brüchig, keine Haken. Punkte geschätzt",
+   "gesucht": [
+    "Heukuppe Rax Südwand Kletterrouten Erstbegehung Raxalpe bekannteste Klettersteige Heukuppe Reißtaler Steig Gamseck Bismarcksteig",
+    "Rax Heukuppe Anstiege Karl-Ludwig-Haus Schlangenweg Wildfährte Reistalersteig Zerbenweg Heukuppe Gipfel Routen Schwierigkeit",
+    "Raxenmäuer Kletterroute Erstbegehung Gamseck \"Wildes Gamseck\" Raxen Südwand Heukuppe Kletterei Kante Pfeiler 1900er Erstbegeher",
+    "Gretchensteig Karl Kantner Steig Wildes Gamseck Klettersteig Rax Heukuppe angelegt Jahr Schwierigkeit Höhe Einstieg"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HEUKUPPE_RAX_BERGSTEIGERKLUBWEG",
+   "name": "Bergsteigerklubweg (Wiener Weg)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1908,
+   "erstbegeher": "Altenburger und Hille",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "IV (Stelle), sonst II bis III",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Nasskamm",
+     "lat": 47.697,
+     "lon": 15.6665,
+     "z": 1210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter den steinernen Mandln",
+     "lat": 47.6935,
+     "lon": 15.6745,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Riss an der Schlüsselstelle",
+     "lat": 47.6925,
+     "lon": 15.676,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsenfenster",
+     "lat": 47.6915,
+     "lon": 15.6775,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Heukuppe",
+     "lat": 47.6894,
+     "lon": 15.6878,
+     "z": 2007,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Altenbergersteig",
+     "von_z": 1210,
+     "bis_z": 1650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf"
+    },
+    {
+     "name": "Rinnen und Grat",
+     "von_z": 1650,
+     "bis_z": 1750,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf"
+    },
+    {
+     "name": "Riss und Felsturm",
+     "von_z": 1750,
+     "bis_z": 1850,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf"
+    },
+    {
+     "name": "Hochfläche zum Gipfel",
+     "von_z": 1850,
+     "bis_z": 2007,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.muerzeroberland.at/v2/wp-content/uploads/2023/08/Leichte-Klettertouren-Steirische-Raxseite_2023.pdf",
+    "https://www.muerzeroberland.at/v2/wp-content/uploads/2020/11/Leichte-Klettertouren-Steirische-Raxseite.pdf"
+   ],
+   "offen": "Fels brüchig und splittrig. Lage und Höhen geschätzt",
+   "gesucht": [
+    "Heukuppe Rax Südwand Kletterrouten Erstbegehung Raxalpe bekannteste Klettersteige Heukuppe Reißtaler Steig Gamseck Bismarcksteig",
+    "Rax Heukuppe Anstiege Karl-Ludwig-Haus Schlangenweg Wildfährte Reistalersteig Zerbenweg Heukuppe Gipfel Routen Schwierigkeit",
+    "Raxenmäuer Kletterroute Erstbegehung Gamseck \"Wildes Gamseck\" Raxen Südwand Heukuppe Kletterei Kante Pfeiler 1900er Erstbegeher",
+    "Gretchensteig Karl Kantner Steig Wildes Gamseck Klettersteig Rax Heukuppe angelegt Jahr Schwierigkeit Höhe Einstieg"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
