@@ -75,6 +75,10 @@ public sealed partial class Koerperregeln
     /// <summary>Chance auf einen Herzinfarkt an einem Tag ohne Klettern, ein Schlaganfall ist halb so häufig (P65).</summary>
     public double InfarktJeTag(Koerper k, DateOnly tag) => _infarkt[k.Wer.Alter(tag)] / 365;
 
+    /// <summary>Dasselbe für den heutigen Tag: In den Stunden beim Klettern 2,25-mal so oft, über 8.000 m noch einmal 3-mal.</summary>
+    public double InfarktHeute(Koerper k, DateOnly tag) =>
+        InfarktJeTag(k, tag) * (1 + Math.Min(1, k.KletterStunden / 24) * (_infarktKlettern - 1)) * (1 + Math.Min(1, k.Ueber8000 / 24) * (_infarkt8000 - 1));
+
     /// <summary>Chance auf einen Schlaganfall an diesem Tag. Wer schon einen hatte, für den ist Höhe für immer gefährlich (P210).</summary>
     public double SchlaganfallJeTag(Koerper k, DateOnly tag, double hoch) =>
         k.HatteSchlaganfall && hoch >= _schlagAb ? Math.Min(1, _schlagChance * Math.Pow(2, (hoch - _schlagAb) / _schlagVerdoppelt)) : InfarktJeTag(k, tag) * _schlagMal;
@@ -109,11 +113,9 @@ public sealed partial class Koerperregeln
         }
 
         // Herzinfarkt und Schlaganfall, kein Soforttod
-        double tag = InfarktJeTag(k, t.Tag);
+        double tag = InfarktHeute(k, t.Tag);
         if (tag > 0 || k.HatteSchlaganfall)
         {
-            double kletterte = Math.Min(1, k.KletterStunden / 24), oben = Math.Min(1, k.Ueber8000 / 24);
-            tag *= (1 + kletterte * (_infarktKlettern - 1)) * (1 + oben * (_infarkt8000 - 1));
             double schlag = k.HatteSchlaganfall && hoch >= _schlagAb ? SchlaganfallJeTag(k, t.Tag, hoch) : tag * _schlagMal;
             if (!Hat(k, Zustandsart.Herzinfarkt) && r.Random() < tag) { Setze(k, Zustandsart.Herzinfarkt, Stufe.SehrSchwer, _heiltage[3]); m?.Add(new(nr, Koerperereignis.Krank, Zustandsart.Herzinfarkt, Stufe.SehrSchwer)); }
             if (!Hat(k, Zustandsart.Schlaganfall) && r.Random() < schlag) { k.HatteSchlaganfall = true; Setze(k, Zustandsart.Schlaganfall, Stufe.SehrSchwer, _heiltage[3]); m?.Add(new(nr, Koerperereignis.Krank, Zustandsart.Schlaganfall, Stufe.SehrSchwer)); }

@@ -54,7 +54,7 @@ def regeln(D,f):
     F_('Dach oder Überhang unter 75 Grad',ist('baustein','baustein','Dach und Überhang')&(f.steil<75),dict(baustein='Dach und Überhang',steil=40))
     F_('Leichter Fels mit Wert über 5 oder steiler als 75 Grad',ist('baustein','baustein','Leichter Fels')&((f.fels>5)|(f.steil>75)),dict(baustein='Leichter Fels',fels=8,steil=85))
     F_('Weg und Geröll steiler als 50 Grad',ist('baustein','baustein','Weg und Geröll')&(f.steil>50),dict(baustein='Weg und Geröll',steil=70))
-    F_('Wiese, Wald, Geröll, Moräne oder Weg steiler als 65 Grad',ist('boden','boden','Wiese','Wald','Geröll','Moräne','Weg')&(f.steil>65),dict(boden='Wald',steil=85))
+    F_('Wiese, Wald, Geröll, Moräne, Sand oder Weg steiler als 65 Grad',ist('boden','boden','Wiese','Wald','Geröll','Moräne','Sand','Weg')&(f.steil>65),dict(boden='Wald',steil=85))
     F_('Wasser steiler als 35 Grad',ist('boden','boden','Wasser')&(f.steil>35),dict(boden='Wasser',steil=80))
     F_('Eis-Schwierigkeit ohne Firn, Eis oder vereisten Fels',(f.eis>0)&~eis&(f.gletscher==0)&~ist('baustein','baustein','Fels mit Schnee und Eis','Steiles und dünnes Eis','Raueis und Eispilz','Rinne'),dict(eis=5,boden='Wiese',gletscher=0,baustein='Platte'))
     F_('Spalten oder Randkluft ohne Gletscher',((f.spalten>0)|(f.randkluft>0))&(f.gletscher==0),dict(spalten=2,gletscher=0))

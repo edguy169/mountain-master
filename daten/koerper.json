@@ -1,7 +1,7 @@
 {
  "stand": "v448, P60, P61, P63, P64, P65, P121, P322 und Kapitel 'Was Ausdauer ausmacht'. Alles Startwerte. Was unter annahme steht, hat keine Zahl im Konzept und ist im Bericht zu S3b als Frage genannt",
  "energie": {
-  "boden_je_stunde": {"Fest": 4, "Schutt": 5, "Bruchharsch": 6, "Blankeis": 6},
+  "boden_je_stunde": {"Fest": 4, "Schutt": 5, "Bruchharsch": 6, "Blankeis": 6, "Sand": 6},
   "klettern_je_stunde": 6,
   "gesichert_je_stunde": 4.5,
   "mit_haken_mal": 0.5,

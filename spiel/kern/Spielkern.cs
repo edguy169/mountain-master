@@ -98,6 +98,8 @@ public sealed partial class Spielkern : IDisposable
         SpeichereTour(stand);
         SpeichereExpedition(stand);
         SpeichereSeiten(stand);
+        // Zuletzt, was alles drinsteht. Fehlt beim Laden etwas davon, ist die Datei beschädigt
+        stand[TeileListe] = new System.Text.Json.Nodes.JsonArray(stand.Select(p => (System.Text.Json.Nodes.JsonNode?)p.Key).ToArray());
         return Spielstand.Von(Wuerfel, stand);
     }
 
@@ -113,7 +115,8 @@ public sealed partial class Spielkern : IDisposable
         try
         {
             var wuerfel = s.WuerfelWiederherstellen();
-            // Fehlen darf ein Teil, ältere Spielstände haben ihn noch nicht. Steht da aber etwas anderes, ist die Datei beschädigt
+            PruefeTeile(s.Stand);
+            // Fehlen darf sonst ein Teil, ältere Spielstände haben ihn noch nicht. Steht da aber etwas anderes, ist die Datei beschädigt
             foreach (string teil in TeileImStand)
                 if (s.Stand[teil] is not (null or System.Text.Json.Nodes.JsonObject)) throw new FormatException(teil);
             LadeWelt(s.Stand);
@@ -139,6 +142,32 @@ public sealed partial class Spielkern : IDisposable
         if (!ReferenceEquals(altesMassiv, Massiv)) altesMassiv?.Dispose();
     }
     private static readonly string[] TeileImStand = { WeltAmBerg.ImStand, BewegungImStand, LagerImStand, LinienImStand, Kartei.ImStand, KoerperImStand, BergtourImStand, ExpeditionImStand, "werte" };
+
+    /// <summary>Unter diesem Namen steht im Spielstand, welche Teile er hat.</summary>
+    public const string TeileListe = "teile";
+
+    /// <summary>Neue Spielstände zählen ihre Teile auf. Fehlt einer davon, sagt der Kern es, statt ohne ihn weiterzumachen. Ältere haben keine Liste, dort gilt ein fehlender Teil weiter als leer.</summary>
+    private static void PruefeTeile(System.Text.Json.Nodes.JsonObject stand)
+    {
+        if (stand[TeileListe] is not { } liste) return;
+        foreach (var x in liste.AsArray())
+        {
+            string teil = x!.GetValue<string>();
+            if (stand[teil] is not null) continue;
+            string satz = teil switch
+            {
+                WeltAmBerg.ImStand => "spielstand.ohne_welt",
+                BewegungImStand => "spielstand.ohne_bewegung",
+                LagerImStand => "spielstand.ohne_lager",
+                LinienImStand => "spielstand.ohne_linien",
+                Kartei.ImStand => "spielstand.ohne_kletterer",
+                KoerperImStand => "spielstand.ohne_koerper",
+                BergtourImStand => "spielstand.ohne_tour",
+                _ => "spielstand.ohne_teil",
+            };
+            throw satz == "spielstand.ohne_teil" ? new SpielstandException(satz, ("teil", teil)) : new SpielstandException(satz);
+        }
+    }
 
     /// <summary>Solange geladen wird, bleibt die alte Gegend offen. Vielleicht wird sie noch gebraucht.</summary>
     private bool _laedt;

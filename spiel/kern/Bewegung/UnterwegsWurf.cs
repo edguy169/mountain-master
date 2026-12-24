@@ -365,7 +365,7 @@ public sealed partial class Unterwegs
         if (a.Halt is double x && plan is null && st.LaengeM > 0) foreach (var g in st.Glieder) { if (g.Feld == a.HaltFeld) break; weg += g.LaengeM; }
 
         // Boden und Schnee, wie sie auf dem längsten Teil des Wegs sind
-        var schnee = _v.Schnee(a.Tag, a.Uhr); var tiefe = new double[5]; var boden = new double[4]; double fertig = 0, imSchnee = 0;
+        var schnee = _v.Schnee(a.Tag, a.Uhr); var tiefe = new double[5]; var boden = new double[Enum.GetValues<Untergrund>().Length]; double fertig = 0, imSchnee = 0;
         for (int i = 0; i < st.Glieder.Length; i++)
         {
             int f = st.Glieder[i].Feld; double l = Math.Max(1, st.Glieder[i].LaengeM);

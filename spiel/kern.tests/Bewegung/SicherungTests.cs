@@ -153,7 +153,7 @@ public static class SicherungTests
             Ist.Gleich(n, neu.Unterwegs.Fixseile.Anzahl, "so viele Stücke wie vorher"); Ist.Gleich(kern.Unterwegs.Fixseile.Speichern().ToJsonString(), neu.Unterwegs.Fixseile.Speichern().ToJsonString(), "dieselben Seile"); Ist.Gleich(kern.Unterwegs.Gefahren.Wechten.Speichern().ToJsonString(), neu.Unterwegs.Gefahren.Wechten.Speichern().ToJsonString(), "dieselben Wechten");
             foreach (var s in weg.Stellen.Take(4)) Ist.Folge(kern.Unterwegs.Fixseile.An(s, tag.AddDays(400)).Select(x => x.Zustand).ToArray(), neu.Unterwegs.Fixseile.An(s, tag.AddDays(400)).Select(x => x.Zustand).ToArray(), "sie altern nach dem Laden gleich weiter");
             var kaputt = kern.Speicherstand().Stand; kaputt["bewegung"]!["fixseile"]!["stuecke"]![0]![1] = 99999999; Ist.Gleich("spielstand.kaputt", Ist.Wirft<SpielstandException>(() => neu.Uebernehme(Spielstand.Von(new Zufall(1), kaputt)), "kaputt").Schluessel, "ein kaputter Stand wird gemeldet");
-            var alt = kern.Speicherstand().Stand; alt.Remove("bewegung"); neu.Uebernehme(Spielstand.Von(new Zufall(1), alt)); Ist.Gleich(0, neu.Unterwegs.Fixseile.Anzahl, "ältere Spielstände haben noch keine Seile");
+            var alt = kern.Speicherstand().Stand; alt.Remove("bewegung"); alt.Remove(Spielkern.TeileListe); neu.Uebernehme(Spielstand.Von(new Zufall(1), alt)); Ist.Gleich(0, neu.Unterwegs.Fixseile.Anzahl, "ältere Spielstände haben noch keine Seile");
         }
         finally { File.Delete(pfad); }
     }

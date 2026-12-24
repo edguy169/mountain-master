@@ -22,7 +22,7 @@ public sealed class Stellenrechnung
     public int Jahr { get; }
     private readonly bool[] _kraftForm, _duennForm, _dach;
     private readonly int[] _rissForm;
-    private readonly int _fels, _geroell, _firn, _eis, _moraene, _felsgrat, _firngrat, _platte, _quergang, _bruch;
+    private readonly int _fels, _geroell, _sand, _firn, _eis, _moraene, _felsgrat, _firngrat, _platte, _quergang, _bruch;
 
     public Stellenrechnung(Bewegungsregeln regeln, Verhaeltnisse v)
     {
@@ -30,7 +30,7 @@ public sealed class Stellenrechnung
         _kraftForm = G.Bausteine.Select(regeln.BrauchtKraft).ToArray(); _duennForm = G.Bausteine.Select(regeln.DuennesEis).ToArray(); _rissForm = G.Bausteine.Select(regeln.Sichern.RissOhneAngabe).ToArray(); _dach = G.Bausteine.Select(b => b == "Dach und Überhang").ToArray();
         int B(string n) => Stelle(G.Boeden, n);
         int S(string n) => Stelle(G.Bausteine, n);
-        _fels = B("Fels"); _geroell = B("Geröll"); _firn = B("Firn"); _eis = B("Eis"); _moraene = B("Moräne"); _felsgrat = S("Felsgrat"); _firngrat = S("Firngrat"); _platte = S("Platte"); _quergang = S("Quergang"); _bruch = S("Gletscherbruch");
+        _fels = B("Fels"); _geroell = B("Geröll"); _sand = B("Sand"); _firn = B("Firn"); _eis = B("Eis"); _moraene = B("Moräne"); _felsgrat = S("Felsgrat"); _firngrat = S("Firngrat"); _platte = S("Platte"); _quergang = S("Quergang"); _bruch = S("Gletscherbruch");
     }
     private static int Stelle(IReadOnlyList<string> l, string n) { for (int i = 0; i < l.Count; i++) if (l[i] == n) return i; return -1; }
 
@@ -65,7 +65,7 @@ public sealed class Stellenrechnung
     public bool AufSchnee(int f, DateOnly tag, Schneestufe tief) => IstFirn(f) || IstEis(f) || G.Gletscher[f] != 0 || tief > Schneestufe.Keiner || V.FesterSchnee(f, tag);
 
     public Untergrund Boden(int f, DateOnly tag, double uhr) =>
-        IstFirn(f) && V.Ausgeapert(f, tag, uhr) ? Untergrund.Blankeis : V.FesterSchnee(f, tag) || IstFirn(f) ? V.Bruchharsch(f, tag, uhr) ? Untergrund.Bruchharsch : Untergrund.Fest : IstEis(f) ? Untergrund.Blankeis : G.Boden[f] == _geroell || G.Boden[f] == _moraene ? Untergrund.Schutt : Untergrund.Fest;
+        IstFirn(f) && V.Ausgeapert(f, tag, uhr) ? Untergrund.Blankeis : V.FesterSchnee(f, tag) || IstFirn(f) ? V.Bruchharsch(f, tag, uhr) ? Untergrund.Bruchharsch : Untergrund.Fest : IstEis(f) ? Untergrund.Blankeis : G.Boden[f] == _geroell || G.Boden[f] == _moraene ? Untergrund.Schutt : G.Boden[f] == _sand ? Untergrund.Sand : Untergrund.Fest;
 
     // ---- Summe ------------------------------------------------------------------------------------------------------------------------------
 

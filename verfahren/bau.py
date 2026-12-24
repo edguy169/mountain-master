@@ -12,7 +12,7 @@ L=ctypes.CDLL(os.path.join(H,'kern.so'))
 FP=np.ctypeslib.ndpointer(np.float32,flags='C');IP=np.ctypeslib.ndpointer(np.int32,flags='C')
 L.felder.argtypes=[ctypes.c_int,ctypes.c_int,FP,FP,FP,FP,FP,FP,IP,FP,FP,IP,ctypes.c_int,ctypes.c_float,ctypes.c_int,ctypes.c_int];L.felder.restype=ctypes.c_int
 L.steinschlag.argtypes=[ctypes.c_int,ctypes.c_int,FP,ctypes.c_float,FP,FP,ctypes.c_int,ctypes.c_uint32]
-BODEN=["Fels","Geröll","Wiese","Wald","Firn","Eis","Moräne","Wasser","Weg"]
+BODEN=["Fels","Geröll","Wiese","Wald","Firn","Eis","Moräne","Wasser","Weg","Sand"]      # neue Boeden nur hinten anhaengen, die Karten speichern die Nummer
 BAUSTEIN=["Weg und Geröll","Flacher Gletscher","Gletscherbruch","Randkluft","Firnhang","Firngrat","Eiswand","Rinne","Steiles und dünnes Eis","Raueis und Eispilz","Leichter Fels","Felsgrat","Platte","Riss","Kamin","Verschneidung","Steile Wand","Dach und Überhang","Quergang","Fels mit Schnee und Eis"]
 ART=["Wanderweg","Gehgelände","Klettern","Wasser"];FEST=["fest","normal","brüchig","sehr brüchig"];HERK=["gemessen","belegt","berechnet","geschätzt"]
 f32=lambda a:np.ascontiguousarray(a,np.float32)
@@ -304,7 +304,7 @@ class Massiv:
             if 0<=i<s.ny and 0<=j<s.nx:nah[i,j]=True
         s.weitab=(ndi.distance_transform_edt(~nah)*res>300)&(ndi.uniform_filter(s.steil,9)<30)&~np.isin(s.boden,(4,5,7,8))
         if s.weitab.any():      # dort zaehlt nur, was sich wirklich aendert: Untergrund ueber rund 140 m gemittelt, keine Gratfelder
-            anteil=np.stack([ndi.uniform_filter((s.boden==c).astype('f4'),35) for c in (0,1,2,3,6)]);s.boden[s.weitab]=np.array([0,1,2,3,6],'u1')[anteil.argmax(0)][s.weitab];s.grat&=~s.weitab
+            anteil=np.stack([ndi.uniform_filter((s.boden==c).astype('f4'),35) for c in (0,1,2,3,6,9)]);s.boden[s.weitab]=np.array([0,1,2,3,6,9],'u1')[anteil.argmax(0)][s.weitab];s.grat&=~s.weitab
         kl=(1+s.boden.astype(np.int32))+16*s.grat;kl[(s.boden>=7)]=1+s.boden[s.boden>=7]
         if 'spalten' in s.gf:      # wo sich die Gefahr aendert, beginnt ein neues Feld: Spaltenstufe und Randkluft
             gz=s.eis&(s.boden<7);kl[gz]+=32*s.gf['spalten'][gz].astype(np.int32)+128*s.gf['randkluft'][gz].astype(np.int32)
@@ -890,7 +890,7 @@ class Massiv:
         res=s.res;xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=(res*res/np.maximum(s.n[2],.05)).astype('f4');s.lab[s.maske]=-1
         for runde in range(9):
             n=form.cc(s.lab);g=s.lab>=0;l=s.lab[g];S,lo,hi=form.summen(l,xx[g],yy[g],s.z[g],area[g],n);lo,hi=form.spanne(l,s.zlo[g],s.zhi[g],n);N=np.maximum(S[:,0],1)
-            wt=np.bincount(l,s.weitab[g],n)/N>.5;bo=np.array([np.bincount(l,(s.boden[g]==c),n) for c in range(9)]).argmax(0);P=[]
+            wt=np.bincount(l,s.weitab[g],n)/N>.5;bo=np.array([np.bincount(l,(s.boden[g]==c),n) for c in range(len(BODEN))]).argmax(0);P=[]
             for a,b in ((s.lab[:,:-1],s.lab[:,1:]),(s.lab[:-1],s.lab[1:])):
                 m=(a!=b)&(a>=0)&(b>=0);m[m]=wt[a[m]]&wt[b[m]]&(bo[a[m]]==bo[b[m]]);P.append(np.stack([np.minimum(a[m],b[m]),np.maximum(a[m],b[m])],1))
             P=np.concatenate(P).astype(np.int64)
@@ -1170,9 +1170,9 @@ class Massiv:
         gm=~s.maske;area=(res*res/np.maximum(s.n[2],.05)).astype('f4');xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res)
         l,c,mit=teil(s.lab,gm,0,s.n0,xx,yy,s.z,s.steil,area,s.richt,s.zlo,s.zhi);n0=s.n0;sl=slice(0,n0)
         mehr=lambda a,k:np.array([np.bincount(l,(a[gm]==i).astype('f8'),n0) for i in range(k)]).argmax(0)
-        bo=mehr(s.boden,9).astype('u1');F['boden'][sl]=bo;F['weitab'][sl]=mit(s.weitab)>.5;F['grat'][sl]=(mit(s.grat)>.5)&(F['steil'][sl]<=65);F['gestein'][sl]=0;F['fest'][sl]=s.K['gestein'].get('fest',1)
+        bo=mehr(s.boden,len(BODEN)).astype('u1');F['boden'][sl]=bo;F['weitab'][sl]=mit(s.weitab)>.5;F['grat'][sl]=(mit(s.grat)>.5)&(F['steil'][sl]<=65);F['gestein'][sl]=0;F['fest'][sl]=s.K['gestein'].get('fest',1)
         gf=np.select([(v:=rausch(F['x'][sl]/60,F['y'][sl]/60,saat))<.15,v<.55,v<.88],[2,3,4],5).astype('u1')
-        stl,stm=F['steil_leicht'][sl].astype('f4'),F['steil'][sl].astype('f4');bo[np.isin(bo,(1,2,3,6))&(stm>65)]=0;bo[(bo==8)&(stm>50)]=0;F['boden'][sl]=bo      # so steil haelt kein Wald, kein Geroell und kein Weg
+        stl,stm=F['steil_leicht'][sl].astype('f4'),F['steil'][sl].astype('f4');bo[np.isin(bo,(1,2,3,6,9))&(stm>65)]=0;bo[(bo==8)&(stm>50)]=0;F['boden'][sl]=bo      # so steil haelt kein Wald, kein Geroell und kein Weg
         fels_b=bo==0;geh=np.where(fels_b|(bo==1),stl<35,stl<32)&(stm<=50)
         art=np.where(bo==7,3,np.where(bo==8,0,np.where(geh,1,2))).astype('u1');F['art'][sl]=art;kl=art==2
         F['griffe'][sl]=np.where(kl,gf,0);F['fels'][sl]=np.where(kl,wert_fels(stm,gf),0)

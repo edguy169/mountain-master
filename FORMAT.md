@@ -85,7 +85,7 @@ In gröberen Stufen ist die Feldnummer die des Punkts an derselben Stelle im fei
 | zmin, zmax | f4 | tiefster und höchster Punkt |
 | art | u1 | 0 Wanderweg, 1 Gehgelände, 2 Klettern, 3 Wasser |
 | baustein | u1 | Nummer im Verzeichnis (20 Bausteine aus dem Konzept) |
-| boden | u1 | Nummer im Verzeichnis (Fels, Geröll, Wiese, Wald, Firn, Eis, Moräne, Wasser, Weg) |
+| boden | u1 | Nummer im Verzeichnis (Fels, Geröll, Wiese, Wald, Firn, Eis, Moräne, Wasser, Weg, Sand). Neue Böden kommen immer hinten dran. Sand gibt es seit dem 24.12.2026, ältere Karten haben nur die ersten neun und bleiben gültig. Fester Wüstenboden zählt als Geröll oder Weg |
 | gletscher | u1 | 0 oder 1 |
 | gestein | u1 | Nummer im Verzeichnis |
 | griffe | u1 | 1 Henkel bis 5 spiegelglatt, 0 wenn nicht gebraucht |

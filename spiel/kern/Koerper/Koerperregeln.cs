@@ -220,12 +220,15 @@ public sealed partial class Koerperregeln
         k.RastStunden = 0;
         k.HoechsterHeute = Math.Max(k.HoechsterHeute, Math.Max(s.HoeheVon, s.HoeheBis));
         if (s.Art == Bewegung.Stueckart.Klettern) k.KletterStunden += s.Stunden;
-        if (s.HoeheBis > 8000) k.Ueber8000 += s.Stunden;
+        ZaehleOben(k, s.Stunden, s.HoeheBis);
         Schwitze(k, s.Stunden, u);
         PruefeRettung(k, s.HoeheBis, m);
         foreach (var x in s.Unfaelle) { if (k.Tot) break; Verunglueckt(k, x, r, m, helm, helmAngeschlagen); }
         HaeltDurch(k, s.Stunden, s.HoeheBis, Kaelteort.Unterwegs, false, m);
     }
+
+    /// <summary>Stunden über 8.000 m, dort kommt ein Herzinfarkt öfter. Auch wer oben rastet, schläft oder festsitzt, ist oben.</summary>
+    private static void ZaehleOben(Koerper k, double stunden, double hoehe) { if (hoehe > 8000) k.Ueber8000 += stunden; }
 
     /// <summary>
     /// Arbeit im Lager wie Zelt aufstellen, Schneehöhle graben oder freilegen. Annahme: Eine Stunde kostet so viel wie eine Stunde auf gutem Weg, und man bewegt sich dabei.
@@ -272,6 +275,7 @@ public sealed partial class Koerperregeln
     public void Raste(Koerper k, double stunden, in Rastplatz platz, in Umgebung u, Zufall r, List<Koerpermeldung>? m = null)
     {
         if (k.Tot || stunden <= 0) return;
+        ZaehleOben(k, stunden, u.Hoehe);
         bool mit = k.Flasche;
         // Nur solange die Flasche reicht, hilft sie
         double reicht = mit ? Atme(k, stunden, true, m) : 0, plus = 0;
@@ -299,6 +303,7 @@ public sealed partial class Koerperregeln
     public void Schlafe(Koerper k, double stunden, in Rastplatz platz, in Umgebung u, Zufall r, List<Koerpermeldung>? m = null)
     {
         if (k.Tot || stunden <= 0) return;
+        ZaehleOben(k, stunden, u.Hoehe);
         bool mit = k.Flasche;
         double reicht = mit ? Atme(k, stunden, true, m) : 0, anteil = reicht / stunden;
         Nimm(k, -(anteil <= 0 ? 0 : anteil * NachtBringt(k, stunden, platz, u, true)) - (anteil >= 1 ? 0 : (1 - anteil) * NachtBringt(k, stunden, platz, u, false)), m);
@@ -326,6 +331,7 @@ public sealed partial class Koerperregeln
     {
         if (k.Tot) return;
         if (u.Hoehe < _festAb[0]) { Raste(k, 24 - _nachtStunden, platz, u, r, m); Schlafe(k, _nachtStunden, platz, u, r, m); return; }
+        ZaehleOben(k, 24, u.Hoehe);
         bool mit = k.Flasche;
         double reicht = mit ? Atme(k, 24, true, m) : 0;
         Nimm(k, reicht / 24 * FestsitzenKostet(k, platz, u.Hoehe, true) + (1 - reicht / 24) * FestsitzenKostet(k, platz, u.Hoehe, false), m);

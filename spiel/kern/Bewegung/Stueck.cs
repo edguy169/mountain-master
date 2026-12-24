@@ -23,6 +23,8 @@ public enum Untergrund : byte
     Bruchharsch,
     /// <summary>Blankeis, ohne Sicherung begangen.</summary>
     Blankeis,
+    /// <summary>Loser Sand. Fester Wüstenboden zählt als Schutt oder Weg.</summary>
+    Sand,
 }
 
 /// <summary>Normal, schnell oder vorsichtig (P71).</summary>
