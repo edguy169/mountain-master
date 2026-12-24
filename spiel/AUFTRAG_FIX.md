@@ -47,4 +47,4 @@ Kein Fehler oder später: K16 und K30 (Entscheidung in `spiel/AUFTRAG_RED.md`), 
 
 ## Abnahme
 
-FIX-2 und FIX-3 sind am 24.12.2026 angenommen. Der leichte Schlaf (K23) wirkt ab dem Notfall (S4.4). Das Gepäck mit Zustand, Kaufjahr und letztem Einsatztag kommt mit S4a in den Spielstand.
+FIX-2 und FIX-3 sind am 24.12.2026 angenommen. Der leichte Schlaf (K23) wirkt ab dem Notfall (S4.4). Das Gepäck mit Zustand, Kaufjahr und letztem Einsatztag kommt mit S4a in den Spielstand. FIX-1 ist am 24.12.2026 angenommen, die acht Annahmen im Bericht gelten als Startwerte.
