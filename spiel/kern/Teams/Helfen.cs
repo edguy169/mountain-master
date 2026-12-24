@@ -20,8 +20,6 @@ public sealed partial class Gemeinschaft
     /// <summary>Wie eine Gruppe davon erfährt.</summary>
     public enum Woher : byte { Nichts, Dabei, Rufweite, Sicht, Funk }
     public sealed record Helfer(Team Team, Berggruppe Gruppe, IReadOnlyList<Mitglied> Leute, DateTime Da, Woher Woher, double Kraft);
-    /// <summary>Der Spieler ist nah genug und soll sagen, ob seine Gruppe hilft. Ohne Angabe entscheidet sein Kletterer selbst, wie alle.</summary>
-    public Func<Team, Berggruppe, Mitglied, bool>? FragtHilfe { get; set; }
     public int Geholfen { get; private set; }
     private readonly HashSet<(int Wer, int Opfer)> _gerufen = new();
 
@@ -35,22 +33,25 @@ public sealed partial class Gemeinschaft
         if (not.Not is not { } n) return Array.Empty<Helfer>(); var r = new List<Helfer>();
         foreach (var t in Teams)
         {
-            if (t == fuer || t.Fern || t.Tour is null) continue;
+            if (t == fuer || t.Tour is null) continue;
             foreach (var g in t.Tour.Gruppen)
             {
                 if (g.Stand != Gruppenstand.Unterwegs || g.Not is not null || g.Leute.Count == 0 || Zusammen.Any(v => v.Hilft && (v.A == g || v.B == g)) || _gerufen.Contains((g.Leute[0].Nummer, n.Wer))) continue; int hier = Ort(g, not.Jetzt); var woher = Hoert(t, fuer, hier, not.Feld, n.Wer, not.Jetzt, gerufen); if (woher == Woher.Nichts) continue;
-                var leute = g.Lebende.Where(l => l.Koerper.Gehen.Kann == Kann.Selbst && l.Koerper.EntscheidetMit && l.Koerper.Energie >= (t.Tour.Rettung?.Regeln.HelferEnergieAb ?? 25)).ToArray(); if (leute.Length == 0) continue; var (stunden, kraft) = Hin(g, leute, hier, not.Feld); if (stunden is not { } h) continue;
-                _gerufen.Add((g.Leute[0].Nummer, n.Wer)); var ab = g.Jetzt > not.Jetzt ? g.Jetzt : not.Jetzt; var h1 = new Helfer(t, g, leute, ab.AddHours(h), woher, kraft);
+                var leute = Kraeftig(t, g).ToArray(); if (leute.Length == 0) continue; _gerufen.Add((g.Leute[0].Nummer, n.Wer)); var (stunden, kraft) = Hin(g, leute, hier, not.Feld); if (stunden is not { } h) continue;
+                var ab = g.Jetzt > not.Jetzt ? g.Jetzt : not.Jetzt; var h1 = new Helfer(t, g, leute, ab.AddHours(h), woher, kraft);
                 if (t == Spieler)
                 {
                     t.Tour.Melde(g, woher is Woher.Dabei or Woher.Rufweite ? "berg.fremder_in_not" : "berg.notruf_gehoert");
-                    if (leute.Any(l => l.Spieler) && t.Tour.Spielweise != Spielweise.Ueberspringen && FragtHilfe?.Invoke(fuer, not, not.Leute.First(l => l.Nummer == n.Wer)) != true) continue;
+                    if (FragtIhn(g)) { _fragen.Add(new(Teamfragenart.Helfen, g, fuer, not, false, n.Wer, h1.Da, kraft)); continue; }
                 }
                 r.Add(h1);
             }
         }
         return r.OrderBy(h => h.Da);
     }
+
+    /// <summary>Wer von ihnen gehen könnte.</summary>
+    private static IEnumerable<Mitglied> Kraeftig(Team t, Berggruppe g) => g.Lebende.Where(l => l.Koerper.Gehen.Kann == Kann.Selbst && l.Koerper.EntscheidetMit && l.Koerper.Energie >= (t.Tour!.Rettung?.Regeln.HelferEnergieAb ?? 25));
 
     /// <summary>Hört, sieht oder funkt man es (P116)?</summary>
     private Woher Hoert(Team t, Team fuer, int hier, int dort, int opfer, DateTime wann, bool gerufen)
@@ -74,15 +75,19 @@ public sealed partial class Gemeinschaft
     /// </summary>
     private void PruefeNot(Team t, Berggruppe g)
     {
-        if (g.Not is not { } n) return; var tour = t.Tour!; var alle = t.Fern || n.Art == Notart.Toter ? Array.Empty<Helfer>() : WerKoennteHelfen(t, g, false).ToArray();
+        if (g.Not is not { } n) return; var tour = t.Tour!; var alle = n.Art == Notart.Toter ? Array.Empty<Helfer>() : WerKoennteHelfen(t, g, false).ToArray();
         foreach (var h in alle) if (tour.RuftAndere(g, h.Leute, h.Da) is null) tour.Melde(g, "berg.hilfe_verweigert", new[] { h.Team.Sprecher(h.Gruppe).Nummer });
+        Aufbruch(t, g, b => alle.FirstOrDefault(h => h.Gruppe == b)?.Kraft ?? 0);
+    }
+    private void Aufbruch(Team t, Berggruppe g, Func<Berggruppe, double> wieviel)
+    {
         // Alle, die gerade losgehen, auch die über Funk gerufenen, sind ab jetzt für nichts anderes mehr da
-        foreach (var (da, wer) in n.Kommen.ToArray())
+        var n = g.Not!; var tour = t.Tour!; foreach (var (da, wer) in n.Kommen.ToArray())
         {
             if (!_teamVon.TryGetValue(wer[0], out var o) || o == t || o.Tour is null || Zusammen.Any(v => v.Hilft && v.Gaeste.Any(l => wer.Contains(l.Nummer))) || o.Tour.Gruppen.FirstOrDefault(x => x.Leute.Any(l => l.Nummer == wer[0])) is not { } b) continue;
             for (int i = Zusammen.Count - 1; i >= 0; i--) if (Zusammen[i].A == b || Zusammen[i].B == b) Trenne(Zusammen[i]);
             var gehen = b.Leute.Where(l => wer.Contains(l.Nummer)).ToList(); if (gehen.Count == 0) continue; var trupp = b; if (b.Lebende.Any(l => !gehen.Contains(l))) { trupp = o.Tour.Teile(b, gehen); Bergtour.RedetNeu(b, b.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle); }
-            tour.Melde(g, "berg.hilfe_angeboten", new[] { gehen[0].Nummer }); double kraft = alle.FirstOrDefault(h => h.Gruppe == b)?.Kraft ?? 0; foreach (var l in gehen) l.Koerper.Energie = Math.Max(1, l.Koerper.Energie - kraft); if (_wo.Remove(trupp, out var alt)) Raeume(alt); o.Tour.Gruppen.Remove(trupp); Geholfen++;
+            tour.Melde(g, "berg.hilfe_angeboten", new[] { gehen[0].Nummer }); double kraft = wieviel(b); foreach (var l in gehen) l.Koerper.Energie = Math.Max(1, l.Koerper.Energie - kraft); if (_wo.Remove(trupp, out var alt)) Raeume(alt); trupp.Stand = Gruppenstand.BeiAnderen; trupp.Seile.Clear(); Geholfen++;
             var ver = tour.Verlauf; Zusammen.Add(new Verbund { TeamA = t, A = g, TeamB = o, B = trupp, Fest = true, Hilft = true, KommtUm = da, Gaeste = gehen, Stuecke = ver.Stuecke.Count, Gipfel = ver.Gipfel.Count, Vorfaelle = ver.Vorfaelle.Count, Rasten = ver.Rasten.Count });
         }
     }

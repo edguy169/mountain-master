@@ -38,11 +38,11 @@ public sealed partial class Gemeinschaft
     /// <summary>Dürfen sie? Gefragt wird einmal, zuerst ohne Gegenleistung, dann erzählt man, was man über den Berg weiß.</summary>
     private bool Darf(Team von, Team wer)
     {
-        if (_erlaubt.TryGetValue((von.Nr, wer.Nr), out bool ja)) return ja; ja = Frage(von, wer, Angebot.Nichts) || Frage(von, wer, Angebot.Wissen); return ja;
+        if (_erlaubt.TryGetValue((von.Nr, wer.Nr), out bool ja)) return ja; ja = FragNach(von, wer, Angebot.Nichts) || FragNach(von, wer, Angebot.Wissen); return ja;
     }
 
     /// <summary>Der Leiter fragt den anderen. Wer etwas anbietet, muss es danach auch tun.</summary>
-    public bool Frage(Team von, Team wer, Angebot bietet)
+    public bool FragNach(Team von, Team wer, Angebot bietet)
     {
         var chef = von.Sprecher(); var fragt = wer.Sprecher(); var wann = Uhr(wer); bool ja = L.DarfMitbenutzen(chef.Jetzt(wann), chef.Mag?.Invoke(fragt.Nummer) ?? 50, bietet, SindKonkurrenten(von, wer)); bool neu = !_erlaubt.TryGetValue((von.Nr, wer.Nr), out bool alt) || alt != ja; _erlaubt[(von.Nr, wer.Nr)] = ja;
         if (ja && bietet.HasFlag(Angebot.Wissen) && fragt.Karte is { } k && chef.Karte is { } c) Erzaehle(c, k, Felder(von), Leiten.Erzaehlt.Alles);

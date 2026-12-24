@@ -18,6 +18,8 @@ public enum Gruppenstand : byte
     AmZiel,
     /// <summary>Von Rettern oder einem Hubschrauber geholt und in Sicherheit (S4.4).</summary>
     Gerettet,
+    /// <summary>Gerade mit einem anderen Team unterwegs, am selben Seil oder als Helfer (S4.6). Danach geht es für sie hier weiter.</summary>
+    BeiAnderen,
 }
 
 /// <summary>Leute an einem Seil und wie weit sie an der Stelle sind, an der die Gruppe gerade ist.</summary>

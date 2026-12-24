@@ -18,8 +18,18 @@ public sealed partial class Gemeinschaft
     public Team? Spieler { get; private set; }
     public List<Verbund> Zusammen { get; } = new();
     public List<Firmenteam> Firmen { get; } = new();
-    /// <summary>Wird gefragt, bevor eine andere Gruppe beim Spieler mitgeht oder ihn mitnimmt. Ohne Angabe entscheidet sein Kletterer selbst.</summary>
-    public Func<Team, Berggruppe, bool>? FragtSpieler { get; set; }
+    /// <summary>Eine Frage der anderen an den Spieler. Bis zur <see cref="Antworte"/> steht die Uhr. Wer die Tour überspringt, wird nicht gefragt, dann entscheidet sein Kletterer selbst wie alle.</summary>
+    public Teamfrage? Frage => _fragen.Count > 0 ? _fragen[0] : null;
+    private readonly List<Teamfrage> _fragen = new();
+    private bool FragtIhn(Berggruppe g) => Spieler?.Tour is { } t && t.Spielweise != Spielweise.Ueberspringen && t.Gruppen.Contains(g) && g.Lebende.Any(l => l.Spieler && l.Koerper.EntscheidetMit);
+    public void Antworte(bool ja)
+    {
+        if (Frage is not { } f) throw new InvalidOperationException("Es hat niemand gefragt"); _fragen.RemoveAt(0);
+        if (f.Gruppe.Stand != Gruppenstand.Unterwegs || f.Ihre.Stand != Gruppenstand.Unterwegs) return; var t = Spieler!;
+        if (f.Art == Teamfragenart.Zusammen) { if (ja) Verbinde(t, f.Gruppe, f.Andere, f.Ihre, f.Seil); else { t.Tour!.Melde(f.Gruppe, "berg.getrennt_weiter"); f.Andere.Tour!.Melde(f.Ihre, "berg.getrennt_weiter"); } return; }
+        if (f.Ihre.Not is null) return; if (!ja) { f.Andere.Tour!.Melde(f.Ihre, "berg.hilfe_verweigert", new[] { t.Sprecher(f.Gruppe).Nummer }); return; }
+        f.Andere.Tour!.RuftAndere(f.Ihre, Kraeftig(t, f.Gruppe).ToArray(), f.Da, true); Aufbruch(f.Andere, f.Ihre, _ => f.Kraft);
+    }
     /// <summary>Etwas ist gerechnet, für die Anzeige und die Prüfungen.</summary>
     public Action<Team, Berggruppe>? NachSchritt { get; set; }
     internal Func<Berggruppe, (Weg Weg, int Stelle)?>? Umweg; internal Func<bool, int>? Namenloser; internal Func<Firmenteam, IExpeditionsberg?>? Firmenberg; internal Action<Team>? Fort;
@@ -39,7 +49,7 @@ public sealed partial class Gemeinschaft
     internal Team Nimm(Team t)
     {
         Teams.Add(t); _naechstes = Math.Max(_naechstes, t.Nr + 1); if (t.Art == Teamart.Spieler) Spieler = t; foreach (var l in t.Leute) { _teamVon[l.Nummer] = t; l.Steht = nr => Naehe(l.Nummer, nr); }
-        if (t.Tour is { } x) { if (x.Rettung is { } r && !r.Andere.OfType<Teamhelfer>().Any()) r.Andere.Add(new Teamhelfer(this, t)); x.Besetzt = g => Besetzt(t, g); x.SeilVon = (g, st) => SeilHerkunft(t, st); if (t.Art == Teamart.Hobby) x.Umweg = null; }
+        if (t.Tour is { } x) { if (x.Rettung is { } r && !r.Andere.OfType<Teamhelfer>().Any()) r.Andere.Add(new Teamhelfer(this, t)); x.Besetzt = g => Besetzt(t, g); x.SeilVon = (g, st) => SeilHerkunft(t, st); if (t != Spieler) x.Umweg = SuchtUmweg; }
         return t;
     }
     /// <summary>Wer im selben Team ist, zählt als Team, wen man schon kennt, als Bekannter, alle anderen sind Fremde (P170).</summary>
@@ -51,7 +61,7 @@ public sealed partial class Gemeinschaft
     {
         if (Spieler is { } alt)
         {
-            foreach (var v in Zusammen.Where(v => v.TeamA == alt || v.TeamB == alt).ToArray()) Trenne(v); Teams.Remove(alt); foreach (var l in alt.Leute) _teamVon.Remove(l.Nummer); foreach (var g in alt.Tour!.Gruppen) { if (_wo.Remove(g, out var b)) Raeume(b); _laesstVor.Remove(g); } Loest(alt); Spieler = null;
+            foreach (var v in Zusammen.Where(v => v.TeamA == alt || v.TeamB == alt).ToArray()) Trenne(v); _fragen.Clear(); Teams.Remove(alt); foreach (var l in alt.Leute) _teamVon.Remove(l.Nummer); foreach (var g in alt.Tour!.Gruppen) { if (_wo.Remove(g, out var b)) Raeume(b); _laesstVor.Remove(g); } Loest(alt); Spieler = null;
         }
         if (neu is not null) Nimm(neu); V.Vergiss();
     }
@@ -62,18 +72,19 @@ public sealed partial class Gemeinschaft
     public IEnumerable<(Team Team, Berggruppe Gruppe)> Unterwegs => Teams.Where(t => t.Tour is not null).SelectMany(t => t.Tour!.Gruppen.Where(g => g.Stand == Gruppenstand.Unterwegs).Select(g => (t, g)));
     private static Berggruppe? Naechste(Bergtour t) { Berggruppe? g = null; foreach (var x in t.Gruppen) if (x.Stand == Gruppenstand.Unterwegs && (g is null || x.Jetzt < g.Jetzt)) g = x; return g; }
 
+    private bool SpielerGefragt => Spieler?.Tour is { } t && (t.Frage is not null || t.Notfrage is not null) || Frage is not null;
     /// <summary>Ein Schritt der Gruppe, deren Uhr am weitesten zurück ist. Falsch, wenn niemand mehr unterwegs ist oder der Spieler gefragt wird.</summary>
     /// <param name="bis">Weiter wird nicht gerechnet.</param>
     public bool Schritt(DateTime? bis = null)
     {
-        if (Spieler?.Tour?.Frage is not null) return false;
-        Team? t = null; Berggruppe? g = null; foreach (var x in Teams) if (x.Tour is { Frage: null } tour && Naechste(tour) is { } y && (g is null || y.Jetzt < g.Jetzt)) (t, g) = (x, y);
+        if (SpielerGefragt) return false;
+        Team? t = null; Berggruppe? g = null; foreach (var x in Teams) if (x.Tour is { } tour && Naechste(tour) is { } y && (g is null || y.Jetzt < g.Jetzt)) (t, g) = (x, y);
         if (t is null || g is null || bis is { } b && g.Jetzt >= b) return false;
         Entfernung(t, g); if (t.Fern) RechneEtappe(t, g); else Rechne(t, g, true);
-        return Spieler?.Tour?.Frage is null;
+        return !SpielerGefragt;
     }
     /// <summary>Rechnet alle bis zu dieser Zeit. Falsch, wenn vorher der Spieler gefragt wird.</summary>
-    public bool LaufeBis(DateTime bis) { while (Schritt(bis)) { } return Spieler?.Tour?.Frage is null; }
+    public bool LaufeBis(DateTime bis) { while (Schritt(bis)) { } return !SpielerGefragt; }
 
     /// <summary>Wer weit weg vom Spieler ist und nicht am selben Berg, wird gröber gerechnet. Kommt er dazu, gilt, was bis dahin war, und ab da wird genau gerechnet (P93).</summary>
     private void Entfernung(Team t, Berggruppe g)
@@ -84,13 +95,36 @@ public sealed partial class Gemeinschaft
     }
     /// <summary>Wer als weit weg zählt. Ohne Angabe entscheidet die Entfernung zum Spieler.</summary>
     public Func<Team, bool>? WeitWeg { get; set; }
-    private void SetzeFern(Team t, bool fern) { t.Fern = fern; if (t.Tour is { } x) x.Umweg = fern || t.Art == Teamart.Hobby ? null : Umweg; }
+    private static void SetzeFern(Team t, bool fern) => t.Fern = fern;
+    /// <summary>So oft wurde nach einem Umweg gesucht, das ist das Teuerste an einem Tag am Berg.</summary>
+    public int Umwegsuchen { get; private set; }
+    private readonly Dictionary<Berggruppe, (Weg Weg, int Stelle, int Tag, (Weg Weg, int Stelle)? Was)> _umwege = new();
+
+    /// <summary>
+    /// Ein Umweg kostet viel Rechenzeit. An derselben Stelle wird am selben Tag nur einmal gesucht. Weit weg gilt das Ergebnis, bis sie an der Stelle vorbei sind, an der er abzweigt, und hat die Suche nichts gefunden, für den Rest des Tages: Weiter oben gäbe es nur weniger davon.
+    /// </summary>
+    private (Weg, int)? SuchtUmweg(Berggruppe g)
+    {
+        int tag = DateOnly.FromDateTime(g.Jetzt).DayNumber; bool fern = g.Leute.Count > 0 && _teamVon.GetValueOrDefault(g.Leute[0].Nummer) is { Fern: true };
+        if (_umwege.TryGetValue(g, out var u) && ReferenceEquals(u.Weg, g.Weg) && u.Tag == tag)
+        {
+            if (u.Stelle == g.Stelle) return u.Was; if (fern && u.Stelle < g.Stelle) { if (u.Was is not { } alt) return null; if (NochDavor(g, alt.Weg) is { } hier) return (alt.Weg, hier); }
+        }
+        Umwegsuchen++; var w = Umweg?.Invoke(g); _umwege[g] = (g.Weg, g.Stelle, tag, w); return w;
+    }
+    /// <summary>Die Stelle auf dem Umweg, an der sie gerade stehen, null wenn er schon hinter ihnen abzweigt.</summary>
+    private static int? NochDavor(Berggruppe g, Weg um)
+    {
+        int n = 0; foreach (var s in g.Weg.Stellen) { if (n >= um.Stellen.Count || um.Stellen[n].FeldVon != s.FeldVon) break; if (n == g.Stelle) return n; n++; }
+        return null;
+    }
+
     private double Abstand(int a, int b) { double x = _g.X[a] - _g.X[b], y = _g.Y[a] - _g.Y[b], z = _g.Z[a] - _g.Z[b]; return Math.Sqrt(x * x + y * y + z * z); }
 
     private void Rechne(Team t, Berggruppe g, bool nah)
     {
-        var tour = t.Tour!; int stuecke = tour.Verlauf.Stuecke.Count, meldungen = tour.Ereignisse.Count, stelle = g.Stelle, haken = _u.Fixseile.Anzahl; var weg = g.Weg; var beginn = g.Jetzt; double plan = stelle < weg.Stellen.Count ? g.Plan.StundenAb[stelle] - g.Plan.StundenAb[stelle + 1] : 0; _reserviert = null;
-        tour.Schritt();
+        var tour = t.Tour!; int stuecke = tour.Verlauf.Stuecke.Count, meldungen = tour.Ereignisse.Count, stelle = g.Stelle, haken = _u.Fixseile.Anzahl; var weg = g.Weg; var beginn = g.Jetzt; double plan = stelle < weg.Stellen.Count ? (g.Plan.StundenAb[stelle] - g.Plan.StundenAb[stelle + 1]) / Math.Max(20, weg.Stellen[stelle].LaengeM) * 100 : 0; _reserviert = null;
+        if (t == Spieler) UeberIhnen(t, g); tour.Schritt();
         Merke(t, g, tour, stuecke, beginn, plan); if (_u.Fixseile.Anzahl != haken) MerkeSeile(t);
         for (int i = meldungen; i < tour.Ereignisse.Count; i++) Gefahr(t, g, weg, stelle, tour.Ereignisse[i]);
         foreach (var x in tour.Gruppen) if (!_teamVon.ContainsKey(x.Leute.Count > 0 ? x.Leute[0].Nummer : 0)) foreach (var l in x.Leute) _teamVon[l.Nummer] = t;
@@ -100,8 +134,16 @@ public sealed partial class Gemeinschaft
         NachSchritt?.Invoke(t, g);
     }
 
+    /// <summary>Klettert jemand in der Falllinie über ihnen im brüchigen Fels, sehen sie das, bevor sie weitergehen. Gewürfelt werden die Steine bei allen gleich (P116).</summary>
+    private void UeberIhnen(Team t, Berggruppe g)
+    {
+        if (g.Stelle >= g.Weg.Stellen.Count || _ueber == (g, g.Weg, g.Stelle)) return; var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); var wer = g.Leute.Select(l => l.Nummer).ToArray();
+        foreach (var x in g.Naechste.Glieder) if (_g.Stein[x.Feld] > 0 && _u.Gefahren.Kletternde.Ueber(x.Feld, tag, uhr, wer)) { _ueber = (g, g.Weg, g.Stelle); t.Tour!.Melde(g, "berg.andere_ueber_ihnen"); return; }
+    }
+    private (Berggruppe, Weg, int)? _ueber;
+
     /// <summary>
-    /// Weit weg geht es bis zum nächsten Platz oder rund vier Stunden am Stück weiter (P167), und es bleibt nur das Ergebnis. Gewürfelt wird genauso wie in der Nähe. Weg fällt, was teuer ist und an fernen Orten niemand sieht: Begegnungen und die Suche nach einem Umweg auf der eigenen Karte.
+    /// Weit weg geht es bis zum nächsten Platz oder rund vier Stunden am Stück weiter (P167), und es bleibt nur das Ergebnis. Gewürfelt wird genauso wie in der Nähe. Weg fällt, was teuer ist und an fernen Orten niemand sieht: Begegnungen, der Stau und die meisten Suchen nach einem Umweg.
     /// </summary>
     private void RechneEtappe(Team t, Berggruppe g)
     {
@@ -127,12 +169,11 @@ public sealed partial class Gemeinschaft
         Belegung? b = null;
         for (int i = ab; i < tour.Verlauf.Stuecke.Count; i++)
         {
-            var s = tour.Verlauf.Stuecke[i]; var bis = beginn.AddHours(s.Stunden); double weit = Math.Max(20, g.Weg.Gelaende == _g ? Laenge(s.Felder) : 100);
-            b = b is null ? new(g, beginn, bis, s.Felder, s.Wert >= 3, s.Abwaerts, plan / weit * 100) : b with { Bis = b.Bis > bis ? b.Bis : bis };
+            var s = tour.Verlauf.Stuecke[i]; var bis = beginn.AddHours(s.Stunden);
+            b = b is null ? new(g, beginn, bis, s.Felder, s.Wert >= 3, s.Abwaerts, plan) : b with { Bis = b.Bis > bis ? b.Bis : bis };
         }
         b ??= _reserviert; if (b is null) return; _wo[g] = b; if (b.Klettert) Belege(b);
     }
-    private double Laenge(int[] f) { double l = 0; for (int i = 1; i < f.Length; i++) l += Abstand(f[i - 1], f[i]); return l; }
 
     /// <summary>Wo eine Gruppe zu dieser Zeit ist.</summary>
     private int Ort(Berggruppe g, DateTime wann)

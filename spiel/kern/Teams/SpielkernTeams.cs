@@ -40,10 +40,11 @@ public sealed partial class Spielkern
     /// </summary>
     public bool SchrittAmBerg(DateTime? bis = null)
     {
-        var x = Gemeinschaft ?? throw new InvalidOperationException("Es ist sonst niemand am Berg"); SpielerDazu(); if (Bergtour?.Frage is not null) return false; var morgen = x.Heute.AddDays(1).ToDateTime(TimeOnly.MinValue);
-        if (x.Schritt(bis is { } b && b < morgen ? b : morgen)) return true; if (Bergtour?.Frage is not null || bis is { } c && c <= morgen || Bergtour is null or { Fertig: true } && bis is null) return false;
+        var x = Gemeinschaft ?? throw new InvalidOperationException("Es ist sonst niemand am Berg"); SpielerDazu(); if (WartetAufSpieler) return false; var morgen = x.Heute.AddDays(1).ToDateTime(TimeOnly.MinValue);
+        if (x.Schritt(bis is { } b && b < morgen ? b : morgen)) return true; if (WartetAufSpieler || bis is { } c && c <= morgen || Bergtour is null or { Fertig: true } && bis is null) return false;
         NeuerTagAmBerg(x.Heute.AddDays(1)); return true;
     }
+    private bool WartetAufSpieler => Bergtour is { } t && (t.Frage is not null || t.Notfrage is not null) || Gemeinschaft?.Frage is not null;
     private static Team Spielerteam(Bergtour t) => new() { Nr = 0, Art = Teamart.Spieler, Tour = t, Route = t.Gruppen[0].Auf.Route?.Id ?? t.Verlauf.Ziellinie ?? "", Ziel = t.Gruppen[0].Auf.Route?.Ziel ?? "" };
     /// <summary>Die Tour ist vorbei, und mit ihr alle, die es nur dafür gab.</summary>
     public void BeendeMitAnderen() { if (Gemeinschaft is not { } x) return; foreach (var t in x.Teams.ToArray()) if (t.Art == Teamart.Hobby) Fort(t); x.Schluss(); Gemeinschaft = null; }
@@ -92,7 +93,7 @@ public sealed partial class Spielkern
     private Team Losgehen(Gemeinschaft x, Teamart art, Berggruppe g, Route r, Zielart will, double tage)
     {
         var tag = DateOnly.FromDateTime(g.Beginn); var gipfel = Gelaende!.OrteAmFeld(r.Felder[^1]).FirstOrDefault(o => Gelaende.Orte[o].Art == "gipfel", -1);
-        var t = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, new Tourverlauf { Gegend = Gelaende.Ordner, Beginn = tag, BeginnUhr = g.Beginn.TimeOfDay.TotalHours, Ausgangspunkt = r.Felder[0], FreiGeplant = g.Frei, Zielgipfel = gipfel < 0 ? null : gipfel, Ziellinie = r.Id }, Wuerfel) { Umweg = Umweg, Nutzt = NutzeAb, NutztNachts = NutzeNachts, Rettung = Teamdienst() };
+        var t = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, new Tourverlauf { Gegend = Gelaende.Ordner, Beginn = tag, BeginnUhr = g.Beginn.TimeOfDay.TotalHours, Ausgangspunkt = r.Felder[0], FreiGeplant = g.Frei, Zielgipfel = gipfel < 0 ? null : gipfel, Ziellinie = r.Id }, Wuerfel) { InDerWand = InDerWand, Nutzt = NutzeAb, NutztNachts = NutzeNachts, Rettung = Teamdienst() };
         t.Beginne(g); t.Ereignisse.Clear(); return new Team { Nr = x.NaechsteNr, Art = art, Tour = t, Ziel = r.Ziel, Route = r.Id, Will = will, TageUebrig = tage };
     }
 
@@ -161,10 +162,10 @@ public sealed partial class Spielkern
             {
                 var linie = Linien.Linie.Aus(Gelaende!.Route(route)!); var karte = Karte(linie.Weg(Gelaende, Unterwegs.Regeln, false, Welt!.Jahr.Steht), e["stellen"]!.AsArray().Select(n => n!.GetValue<int>()).ToArray());
                 return (Leiten.Expedition.Laden(e, Expeditionsplaner, Koerperregeln, Gemuetsregeln, Basislagerregeln, karte, wuerfel, m => Entscheiden.Bergtour.LadeMitglied(m, (nr, a) => Geher(nr, a), Eigenschaften, Welt)), karte, linie);
-            }, (nr, a) => Geher(nr, a), Eigenschaften); foreach (var t in x.Teams) Beziehungen.Verbinde(t.Leute.ToArray()); Gemeinschaft = x;
+            }); foreach (var t in x.Teams) Beziehungen.Verbinde(t.Leute.ToArray()); Gemeinschaft = x;
         }
         catch (Exception e) when (e is NullReferenceException or InvalidOperationException or FormatException or InvalidDataException or ArgumentException or KeyNotFoundException or IndexOutOfRangeException or System.Text.Json.JsonException)
         { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }
-        Bergtour Mit(Bergtour t) { (t.Umweg, t.Nutzt, t.NutztNachts, t.Rettung) = (Umweg, NutzeAb, NutzeNachts, Teamdienst()); return t; }
+        Bergtour Mit(Bergtour t) { (t.InDerWand, t.Nutzt, t.NutztNachts, t.Rettung) = (InDerWand, NutzeAb, NutzeNachts, Teamdienst()); return t; }
     }
 }

@@ -74,12 +74,11 @@ public sealed partial class Bergtour
         return t;
     }
 
-    /// <param name="leute">Ist es eine Gruppe, deren Leute gerade bei anderen mitgehen, kommen sie von dort.</param>
-    private Berggruppe LadeGruppe(JsonObject x, Func<int, Ausstattung, Geher>? geher, Eigenschaften? alle, IReadOnlyList<Mitglied>? leute = null)
+    private Berggruppe LadeGruppe(JsonObject x, Func<int, Ausstattung, Geher> geher, Eigenschaften alle)
     {
         var m = x!["merker"]!.AsArray().Select(y => y!.GetValue<bool>()).ToArray(); var z = Nummern(x["zahlen"]);
         var auf = LadeWeg(x["auf"]!, false); var g = new Berggruppe { Auf = auf, Ab = x["ab"] is JsonValue ab && ab.TryGetValue(out string? wie) && wie == Abseilen ? auf.Abgeseilt() : LadeWeg(x["ab"]!, true), Art = (Gruppenart)x["art"]!.GetValue<int>(), Beginn = x["beginn"]!.GetValue<DateTime>(), Zelt = m[2], Frei = m[3], Neuland = m[4], Nachziehen = m[5], Auftrag = m[6], Gipfeltag = m[14], NurHin = m.Length > 15 && m[15], NurHinunter = m.Length > 16 && m[16], Funk = m.Length > 17 && m[17], SchautOben = m.Length > 18 && m[18] };
-        g.Nr = Gruppen.Count; g.Leute.AddRange(leute ?? x["leute"]!.AsArray().Select(y => LadeMitglied(y!.AsObject(), geher!, alle!))); Mitglied Wer(int nr) => g.Leute.First(l => l.Nummer == nr);
+        g.Nr = Gruppen.Count; g.Leute.AddRange(x["leute"]!.AsArray().Select(y => LadeMitglied(y!.AsObject(), geher, alle))); Mitglied Wer(int nr) => g.Leute.First(l => l.Nummer == nr);
         var wege = new[] { g.Auf, g.Ab, g.Auf.Zurueck() }; g.Weg = wege[x["weg"]!.GetValue<int>()]; g.Stelle = x["stelle"]!.GetValue<int>(); g.Jetzt = x["jetzt"]!.GetValue<DateTime>(); g.Technik = (Technik)x["technik"]!.GetValue<int>(); g.Stand = (Gruppenstand)x["stand"]!.GetValue<int>();
         (g.Abwaerts, g.Umgekehrt, g.NeuEntscheiden, g.UmkehrGefragt, g.Kletterten, g.KartenNeu) = (m[0], m[1], m[7], m[8], m[9], m[10]); (g.Verirrt, g.VerirrtGemerkt, g.HalbeRationen) = (m[11], m[12], m[13]); g.Anlass = (Lagenart)z[0]; g.LetztesWetter = (Bergwetter)z[1]; (g.LetzterKoerper, g.GefragtAn, g.TagFertig, g.Warten, g.Zusammengebrochen, g.OhneFortschritt, g.NachtFuer) = (z[2], z[3], DateOnly.FromDayNumber(z[4]), z[5], z[6], z[7], z[8]);
         g.Haken = x["haken"]!.GetValue<double>(); g.DunkelGefragt = x["dunkel_gefragt"]!.GetValue<DateTime>(); g.Gut = x["gut"]!.GetValue<DateTime>(); g.NachtBringt = Zahlen(x["nacht"]); g.NachtWeg = g.Weg; var p = x["plan"]!; g.PlanAuf = LadePlan(p[0], g.Auf); g.PlanAb = LadePlan(p[1], g.Ab); g.PlanZurueck = LadePlan(p[2], wege[2]);
@@ -91,8 +90,4 @@ public sealed partial class Bergtour
         }
         if (x["fuehrer"] is { } f) g.Fuehrer = Wer(f.GetValue<int>()); g.Umkehrzeit = x["umkehrzeit"]?.GetValue<DateTime>(); g.ObenUm = x["oben_um"]?.GetValue<DateTime>(); g.Hilflos = x["hilflos"]?.GetValue<int>(); LadeNot(x, g); return g;
     }
-    /// <summary>Eine Gruppe, die gerade nicht für sich unterwegs ist.</summary>
-    /// <param name="mitLeuten">Ihre Leute stehen sonst nirgends.</param>
-    internal static JsonObject Ruhend(Berggruppe g, bool mitLeuten) { var o = Speichern(g, null); o["seile"] = new JsonArray(); if (!mitLeuten) { o["leute"] = new JsonArray(); o.Remove("fuehrer"); } return o; }
-    internal Berggruppe AusRuhend(JsonObject o, IReadOnlyList<Mitglied>? leute, Func<int, Ausstattung, Geher> geher, Eigenschaften alle) => LadeGruppe(o, geher, alle, leute);
 }

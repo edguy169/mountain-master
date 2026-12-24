@@ -48,7 +48,7 @@ public sealed partial class Bergtour
         V = v; E = e; Gemuet = gemuet; Leiten = leiten; Verlauf = verlauf; _w = wurf; _u = v.U; _k = v.K; _g = v.U.Rechnung.G; _welt = v.U.Welt; _bergung = new Spaltenbergung(_u.Gefahren.R, _u.Regeln);
     }
 
-    public bool Fertig => Gruppen.All(g => g.Stand != Gruppenstand.Unterwegs);
+    public bool Fertig => Gruppen.All(g => g.Stand is not (Gruppenstand.Unterwegs or Gruppenstand.BeiAnderen));
 
     /// <summary>Eine Gruppe geht los. Vorher wird die ganze Strecke einmal durchgerechnet, danach nur noch nachgesehen.</summary>
     public void Beginne(Berggruppe g)

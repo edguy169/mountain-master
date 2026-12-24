@@ -52,25 +52,28 @@ public sealed partial class Bergtour
         g.Leute.AddRange(gaeste); g.Fuehrer = fuehrer; g.Seile.Clear(); g.PlanAuf = g.PlanAb = g.PlanZurueck = null; Plane(g, g.Gut); g.NachtFuer = -1; g.LetzterKoerper = Koerperstand(g); g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle;
         foreach (var l in gaeste) if (Verlauf.Teilnehmer.All(t => t.Kletterer != l.Nummer)) Verlauf.Teilnehmer.Add(new Tourteilnehmer(l.Nummer, Tourrolle.Teilnehmer));
     }
-    /// <summary>Die Gäste gehen wieder. Ist niemand mehr da, gibt es die Gruppe nicht mehr.</summary>
+    /// <summary>Die Gäste gehen wieder. Ist niemand mehr da, ist die Gruppe zu Ende.</summary>
     internal void Entlasse(Berggruppe g, IReadOnlyList<Mitglied> gaeste)
     {
-        foreach (var l in gaeste) { g.Leute.Remove(l); if (ReferenceEquals(g.Fuehrer, l)) g.Fuehrer = null; } g.Seile.Clear(); if (g.Leute.Count == 0) { Gruppen.Remove(g); return; } if (g.Stand != Gruppenstand.Unterwegs) return;
+        foreach (var l in gaeste) { g.Leute.Remove(l); if (ReferenceEquals(g.Fuehrer, l)) g.Fuehrer = null; } g.Seile.Clear(); if (g.Leute.Count == 0) { g.Stand = Gruppenstand.Unten; return; } if (g.Stand != Gruppenstand.Unterwegs) return;
         g.PlanAuf = g.PlanAb = g.PlanZurueck = null; Plane(g, g.Gut); g.NachtFuer = -1; g.LetzterKoerper = Koerperstand(g); g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle;
     }
     /// <summary>Noch eine Gruppe mit demselben Plan, für Leute, die sich in der Fremde geteilt haben.</summary>
     internal Berggruppe Neben(Berggruppe g) => new() { Nr = Gruppen.Count, Auf = g.Auf, Ab = g.Ab, Art = g.Art, Auftrag = g.Auftrag, Leiter = g.Leiter, Beginn = g.Beginn, Frei = g.Frei, Neuland = g.Neuland, Nachziehen = g.Nachziehen, PlanAuf = g.PlanAuf, PlanAb = g.PlanAb, PlanZurueck = g.PlanZurueck, Gut = g.Gut };
+    /// <summary>Diese Gruppe geht jetzt mit anderen mit. Ihr Platz in der Tour bleibt frei, bis sie wieder für sich geht.</summary>
+    internal static void GehtMit(Berggruppe g) { g.Leute.Clear(); g.Fuehrer = null; g.Seile.Clear(); g.Stand = Gruppenstand.BeiAnderen; }
     /// <summary>Ein Teil geht für sich, der Rest bleibt in der alten Gruppe.</summary>
     internal Berggruppe Teile(Berggruppe g, IReadOnlyList<Mitglied> leute) => Spalte(g, leute);
 
     /// <summary>
     /// Wer in Sicht- oder Rufweite ist, bekommt den Notfall auch ohne Funk mit (P116). Es gilt dieselbe Rechnung wie bei allen, die gerufen werden: Gefahr des Wegs gegen das, was jeder für diesen Menschen in Kauf nimmt.
     /// </summary>
+    /// <param name="spielerWill">Der Spieler hat gesagt, dass er hilft. Dann geht er, die anderen entscheiden weiter selbst.</param>
     /// <returns>Wer kommt und wann.</returns>
-    internal (DateTime Da, Mitglied[] Wer)? RuftAndere(Berggruppe g, IReadOnlyList<Mitglied> leute, DateTime da)
+    internal (DateTime Da, Mitglied[] Wer)? RuftAndere(Berggruppe g, IReadOnlyList<Mitglied> leute, DateTime da, bool spielerWill = false)
     {
-        if (g.Not is not { } n || Rettung is null || g.Leute.FirstOrDefault(l => l.Nummer == n.Wer) is not { Lebt: true } opfer || Hinauf(g, null) is not { } weg) return null; var aussicht = Entscheidung.Aussicht(Haelt(g, n, opfer, g.Lebende) * 24, Math.Max(0, (da - g.Jetzt).TotalHours) * 1.5); if (aussicht == HilfeAussicht.Keine) return null;
-        var gehen = leute.Where(m => { var p = m.Jetzt(g.Jetzt); return E.Gefahr(p, Moeglich(weg, g, p)) <= E.GrenzeRettung(p, m.Naehe(n.Wer), m.Ziel, aussicht); }).ToArray(); if (gehen.Length < 2 && (gehen.Length == 0 || (da - g.Jetzt).TotalHours > .5)) return null;           // allein geht keiner weit
+        if (g.Not is not { } n || Rettung is null || g.Leute.FirstOrDefault(l => l.Nummer == n.Wer) is not { Lebt: true } opfer || Hinauf(g, null) is not { } weg) return null; var aussicht = Entscheidung.Aussicht(Haelt(g, n, opfer, g.Lebende) * 24, Math.Max(0, (da - g.Jetzt).TotalHours) * 1.5); if (aussicht == HilfeAussicht.Keine && !spielerWill) return null;
+        var gehen = leute.Where(m => { if (spielerWill && m.Spieler) return true; var p = m.Jetzt(g.Jetzt); return E.Gefahr(p, Moeglich(weg, g, p)) <= E.GrenzeRettung(p, m.Naehe(n.Wer), m.Ziel, aussicht); }).ToArray(); if (gehen.Length < 2 && !spielerWill && (gehen.Length == 0 || (da - g.Jetzt).TotalHours > .5)) return null;           // allein geht keiner weit
         n.Kommen.Add((da, gehen.Select(m => m.Nummer).ToArray())); return (da, gehen);
     }
 }

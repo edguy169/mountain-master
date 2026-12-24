@@ -47,13 +47,22 @@ public sealed class Team
 
     public IEnumerable<Mitglied> Leute => Tour is not null ? Tour.Gruppen.SelectMany(g => g.Leute) : Expedition!.Leute.Select(l => l.M);
     public bool AmBerg => Tour is not null ? !Tour.Fertig : Expedition!.Stand == Expeditionsstand.Laeuft;
+    /// <summary>Wer spricht, solange alle bei einem anderen Team mitgehen.</summary>
+    internal Mitglied? Vertreter;
     /// <summary>Wer für das Team spricht: der Leiter, der Führer oder wer am besten führt.</summary>
     public Mitglied Sprecher(Berggruppe? g = null)
     {
-        if (Expedition is { } x) return x.Chef.M; g ??= Tour!.Gruppen.FirstOrDefault(y => y.Lebende.Any()) ?? Tour!.Gruppen[0];
+        if (Expedition is { } x) return x.Chef.M; g ??= Tour!.Gruppen.FirstOrDefault(y => y.Lebende.Any()) ?? (Vertreter is null ? Tour!.Gruppen.First(y => y.Leute.Count > 0) : null); if (g is null) return Vertreter!;
         if (g.Fuehrer is { Lebt: true } f) return f; Mitglied? b = null; foreach (var l in g.Leute) if (l.Lebt && (b is null || l.Wer[Faehigkeit.Fuehrung] > b.Wer[Faehigkeit.Fuehrung])) b = l; return b ?? g.Leute[0];
     }
 }
+
+public enum Teamfragenart : byte { Zusammen, Helfen }
+/// <summary>Die anderen wollen etwas vom Kletterer des Spielers, und der entscheidet selbst: mit ihnen weitergehen (P285) oder jemandem helfen, der in Not ist (P116).</summary>
+/// <param name="Seil">Zusammen gehen heißt hier an einem Seil, sonst nur in Rufweite.</param>
+/// <param name="Opfer">Wer Hilfe braucht, 0 wenn es nicht darum geht.</param>
+/// <param name="Da">Wann sie bei ihm wären.</param>
+public sealed record Teamfrage(Teamfragenart Art, Berggruppe Gruppe, Team Andere, Berggruppe Ihre, bool Seil = false, int Opfer = 0, DateTime Da = default, double Kraft = 0);
 
 /// <summary>Zwei Gruppen gehen eine Weile zusammen (P170, P285). Lose hat jede ihren eigenen Führer und teilt Spur, Seile und Wissen. Fest gehen sie an einem Seil, dann sind alle in <see cref="A"/>.</summary>
 public sealed class Verbund
