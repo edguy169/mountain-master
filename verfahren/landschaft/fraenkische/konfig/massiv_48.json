@@ -1,0 +1,1076 @@
+{
+ "nr": 48,
+ "name": "Fränkische Schweiz",
+ "ordner": "massiv_48_fraenkische_schweiz",
+ "art": "Klettergarten",
+ "welle": 2,
+ "stueck": "39.1",
+ "epsg": 25832,
+ "res": 2,
+ "bild_res": 10,
+ "bild_monate": [
+  6,
+  7,
+  8,
+  9
+ ],
+ "halbkugel": "N",
+ "hoehen_name": "Bayern DGM1, Laserscan 1 m (Bayerische Vermessungsverwaltung), weit weg von den Felsen Copernicus 30 m",
+ "hauptwind_grad": 250,
+ "baumgrenze": 1500,
+ "schneegrenze": 9999,
+ "rgi": null,
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 0
+ },
+ "waende_auto": false,
+ "feldgroesse_m": 45,
+ "weg_breite_m": 6,
+ "weg_stueck_m": 250,
+ "weg_einheit_m": 2000,
+ "streifen_m": 100,
+ "gipfel": [
+  {
+   "id": "NEU|Fränkische Schweiz|Rodenstein",
+   "name": "Rodenstein",
+   "lat": 49.71394,
+   "lon": 11.15756,
+   "z": 532
+  },
+  {
+   "id": "NEU|Fränkische Schweiz|Röthelfels",
+   "name": "Röthelfels",
+   "lat": 49.748058,
+   "lon": 11.247117,
+   "z": 566.5
+  },
+  {
+   "id": "NEU|Fränkische Schweiz|Weißenstein",
+   "name": "Weißenstein",
+   "lat": 49.634644,
+   "lon": 11.532257,
+   "z": 424.3
+  },
+  {
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_FRANCONIAN_JURA_KROTTENSEER_TURM",
+   "name": "Krottenseer Turm",
+   "lat": 49.635267,
+   "lon": 11.614662,
+   "z": 509.3
+  },
+  {
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_FRANCONIAN_JURA_WALDKOPF",
+   "name": "Waldkopf",
+   "lat": 49.634812,
+   "lon": 11.602546,
+   "z": 502.8
+  }
+ ],
+ "wege_zwischen": [
+  "weg_rodenstein_roethelfels",
+  "weg_roethelfels_weissenstein",
+  "weg_weissenstein_waldkopf",
+  "weg_waldkopf_turm"
+ ],
+ "felsen": [
+  {
+   "kurz": "rodenstein",
+   "nullpunkt": [
+    655470,
+    5509034
+   ],
+   "umkreis_m": 110,
+   "fuss": [
+    [
+     -40,
+     75.5
+    ],
+    [
+     -44,
+     75.5
+    ],
+    [
+     -49,
+     76
+    ],
+    [
+     -53,
+     75
+    ],
+    [
+     -55,
+     71
+    ],
+    [
+     -55,
+     66
+    ],
+    [
+     -56.5,
+     62
+    ],
+    [
+     -57,
+     57
+    ],
+    [
+     -56,
+     52.5
+    ],
+    [
+     -51.5,
+     48
+    ],
+    [
+     -46.5,
+     44.5
+    ],
+    [
+     -41.5,
+     37.5
+    ],
+    [
+     -37,
+     30
+    ],
+    [
+     -34,
+     22
+    ],
+    [
+     -33,
+     10
+    ],
+    [
+     -32,
+     -2
+    ],
+    [
+     -28,
+     -14
+    ],
+    [
+     -22,
+     -23
+    ],
+    [
+     -13,
+     -28
+    ],
+    [
+     -9,
+     -34
+    ],
+    [
+     -5,
+     -42
+    ],
+    [
+     1,
+     -47
+    ],
+    [
+     10,
+     -48
+    ],
+    [
+     18,
+     -47
+    ],
+    [
+     24,
+     -50
+    ],
+    [
+     31,
+     -48
+    ],
+    [
+     37,
+     -44
+    ]
+   ],
+   "recherche": "NEU_Fränkische Schweiz_Rodenstein",
+   "name": "Rodenstein",
+   "tiefe": 17,
+   "streifen": [
+    {
+     "name": "Edelweißverschneidung",
+     "bei": [
+      -47,
+      76
+     ],
+     "reihen": 3
+    },
+    {
+     "name": "Alter Zinnenweg",
+     "bei": [
+      -55,
+      71
+     ]
+    },
+    {
+     "name": "Frankenschnellweg",
+     "bei": [
+      -56.5,
+      60
+     ]
+    },
+    {
+     "name": "Schlaifhausener Kante",
+     "bei": [
+      -56,
+      53
+     ],
+     "reihen": 3
+    },
+    {
+     "name": "Schiefe Verschneidung",
+     "bei": [
+      -25,
+      -19
+     ]
+    },
+    {
+     "name": "Margarethenwand",
+     "bei": [
+      -22,
+      -23
+     ]
+    },
+    {
+     "name": "Winterleitenweg",
+     "bei": [
+      9,
+      -48
+     ]
+    }
+   ],
+   "suche": 20000,
+   "mind_hoehe": 10,
+   "lage_quelle": "Reihenfolge und Einstieg nach den Punkten in OpenStreetMap, im Modell bis rund 10 m verschoben, weil ein Feld mindestens 6 m breit sein muss."
+  },
+  {
+   "kurz": "roethelfels",
+   "nullpunkt": [
+    661823,
+    5512973
+   ],
+   "umkreis_m": 90,
+   "such": [
+    [
+     -238,
+     62
+    ],
+    [
+     -120,
+     20
+    ],
+    [
+     235,
+     30
+    ]
+   ],
+   "mitte": [
+    [
+     -250,
+     82
+    ],
+    [
+     -197,
+     55
+    ],
+    [
+     -150,
+     45
+    ],
+    [
+     -120,
+     17
+    ],
+    [
+     -60,
+     0
+    ],
+    [
+     -30,
+     -10
+    ],
+    [
+     0,
+     -5
+    ],
+    [
+     60,
+     -10
+    ],
+    [
+     120,
+     -12
+    ],
+    [
+     170,
+     0
+    ],
+    [
+     210,
+     10
+    ],
+    [
+     250,
+     38
+    ]
+   ],
+   "recherche": "NEU_Fränkische Schweiz_Röthelfels",
+   "name": "Röthelfels",
+   "tiefe": 17,
+   "ab_steigung": 1.5,
+   "pfad": [
+    [
+     -178,
+     40
+    ],
+    [
+     -172,
+     43
+    ],
+    [
+     -160,
+     41
+    ],
+    [
+     -154,
+     37
+    ],
+    [
+     -142,
+     36
+    ],
+    [
+     -136,
+     41
+    ],
+    [
+     -135,
+     46
+    ],
+    [
+     -142,
+     50
+    ],
+    [
+     -142,
+     56
+    ],
+    [
+     -141,
+     61
+    ],
+    [
+     -145,
+     73
+    ],
+    [
+     -150,
+     85
+    ]
+   ],
+   "lage_quelle": "Der Sektor ist belegt, die Stelle darin geschätzt.",
+   "teile": [
+    {
+     "nullpunkt": [
+      661823,
+      5512973
+     ],
+     "recherche": "NEU_Fränkische Schweiz_Röthelfels",
+     "tiefe": 17,
+     "ab_steigung": 1.5,
+     "lage_quelle": "Der Sektor ist belegt, die Stelle darin geschätzt.",
+     "kurz": "roethelfels",
+     "name": "Röthelfels",
+     "such": [
+      [
+       -126,
+       40
+      ],
+      [
+       235,
+       30
+      ]
+     ],
+     "mitte": [
+      [
+       -130,
+       45
+      ],
+      [
+       -120,
+       17
+      ],
+      [
+       -105,
+       2
+      ],
+      [
+       -60,
+       3
+      ],
+      [
+       -30,
+       -10
+      ],
+      [
+       0,
+       -5
+      ],
+      [
+       60,
+       -10
+      ],
+      [
+       120,
+       -12
+      ],
+      [
+       170,
+       0
+      ],
+      [
+       210,
+       10
+      ],
+      [
+       250,
+       38
+      ]
+     ],
+     "streifen": [
+      {
+       "name": "Daniel West",
+       "bei": [
+        -44,
+        -8
+       ]
+      },
+      {
+       "name": "Daniel Süd",
+       "bei": [
+        -33,
+        -16
+       ]
+      },
+      {
+       "name": "Pfeilerkopfweg",
+       "bei": [
+        -18,
+        -14
+       ]
+      },
+      {
+       "name": "Hermann Buhl Gedenkweg",
+       "bei": [
+        0,
+        -12
+       ]
+      },
+      {
+       "name": "Welzenbach Gedenkweg",
+       "bei": [
+        12,
+        -13
+       ]
+      },
+      {
+       "name": "Freundschaftsweg",
+       "bei": [
+        26,
+        -14
+       ]
+      },
+      {
+       "name": "Treusteiner Weg",
+       "bei": [
+        133,
+        -17
+       ]
+      },
+      {
+       "name": "R 2",
+       "bei": [
+        144,
+        -14
+       ]
+      }
+     ]
+    },
+    {
+     "nullpunkt": [
+      661823,
+      5512973
+     ],
+     "recherche": "NEU_Fränkische Schweiz_Röthelfels",
+     "tiefe": 17,
+     "ab_steigung": 1.5,
+     "lage_quelle": "Der Sektor ist belegt, die Stelle darin geschätzt.",
+     "kurz": "roethelfels_links",
+     "name": "Röthelfels, linker Teil",
+     "such": [
+      [
+       -238,
+       62
+      ],
+      [
+       -141,
+       42
+      ]
+     ],
+     "mitte": [
+      [
+       -240,
+       63
+      ],
+      [
+       -220,
+       64
+      ],
+      [
+       -200,
+       60
+      ],
+      [
+       -188,
+       57
+      ],
+      [
+       -175,
+       63
+      ],
+      [
+       -160,
+       54
+      ],
+      [
+       -150,
+       45
+      ],
+      [
+       -141,
+       42
+      ]
+     ],
+     "streifen": [
+      {
+       "name": "Gerades Geiereck",
+       "bei": [
+        -172,
+        50
+       ]
+      },
+      {
+       "name": "Devil's Crack",
+       "bei": [
+        -160,
+        46
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kurz": "weissenstein",
+   "nullpunkt": [
+    682829,
+    5501083
+   ],
+   "umkreis_m": 110,
+   "fuss": [
+    [
+     -38.5,
+     16
+    ],
+    [
+     -33,
+     11
+    ],
+    [
+     -27,
+     5
+    ],
+    [
+     -24,
+     0.5
+    ],
+    [
+     -20,
+     -1
+    ],
+    [
+     -12,
+     -0.5
+    ],
+    [
+     -6,
+     0
+    ],
+    [
+     -2,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     5,
+     -1.5
+    ],
+    [
+     8,
+     -5
+    ],
+    [
+     11.5,
+     -10
+    ],
+    [
+     14,
+     -12.5
+    ],
+    [
+     18,
+     -12.5
+    ],
+    [
+     20.5,
+     -9
+    ],
+    [
+     23,
+     -6.5
+    ],
+    [
+     27,
+     -5
+    ]
+   ],
+   "recherche": "NEU_Fränkische Schweiz_Weißenstein",
+   "name": "Weißenstein",
+   "tiefe": 14,
+   "streifen": [
+    {
+     "name": "Eieruhr",
+     "bei": [
+      -26,
+      4
+     ]
+    },
+    {
+     "name": "Boulderwandl",
+     "bei": [
+      -21.5,
+      -1
+     ]
+    },
+    {
+     "name": "Annelore",
+     "bei": [
+      -20,
+      -1
+     ]
+    },
+    {
+     "name": "Zwischenfall",
+     "bei": [
+      -18,
+      -1
+     ]
+    },
+    {
+     "name": "Verlobungsweg",
+     "bei": [
+      -13,
+      -0.5
+     ]
+    },
+    {
+     "name": "Erste Affäre",
+     "bei": [
+      5,
+      -1.5
+     ]
+    },
+    {
+     "name": "Krampfhammer",
+     "bei": [
+      11.5,
+      -10
+     ]
+    },
+    {
+     "name": "Dampfhammer",
+     "bei": [
+      14,
+      -12.5
+     ]
+    },
+    {
+     "name": "Panische Zeiten",
+     "bei": [
+      20,
+      -9
+     ]
+    }
+   ],
+   "suche": 6000,
+   "lage_quelle": "Reihenfolge und Einstieg nach den Punkten in OpenStreetMap, im Modell bis rund 10 m verschoben, weil ein Feld mindestens 6 m breit sein muss."
+  },
+  {
+   "kurz": "waldkopf",
+   "nullpunkt": [
+    687899,
+    5501276
+   ],
+   "umkreis_m": 110,
+   "fuss": [
+    [
+     20.5,
+     24
+    ],
+    [
+     16.5,
+     23.5
+    ],
+    [
+     13,
+     21
+    ],
+    [
+     9.5,
+     16.5
+    ],
+    [
+     6,
+     14.5
+    ],
+    [
+     4.8,
+     10
+    ],
+    [
+     6.3,
+     5.8
+    ],
+    [
+     11,
+     3.5
+    ],
+    [
+     16,
+     0.5
+    ],
+    [
+     20.5,
+     0
+    ]
+   ],
+   "recherche": "OBJ_EUROPE_OUTSIDE_ALPS_FRANCONIAN_JURA_WALDKOPF",
+   "name": "Waldkopf",
+   "tiefe": 11,
+   "streifen": [
+    {
+     "name": "Action Directe",
+     "bei": [
+      7,
+      15
+     ]
+    },
+    {
+     "name": "Verschneidung",
+     "bei": [
+      4.8,
+      10
+     ]
+    },
+    {
+     "name": "Rechts",
+     "bei": [
+      8,
+      5
+     ]
+    }
+   ],
+   "suche": 6000,
+   "lage_quelle": "Der Fels ist belegt (OpenStreetMap), auf welcher Seite die Routen liegen, ist geschätzt."
+  },
+  {
+   "kurz": "turm",
+   "nullpunkt": [
+    688788,
+    5501365
+   ],
+   "umkreis_m": 120,
+   "fuss": [
+    [
+     10,
+     -3.5
+    ],
+    [
+     12.5,
+     1
+    ],
+    [
+     13,
+     4
+    ],
+    [
+     11,
+     7.5
+    ],
+    [
+     8,
+     7.5
+    ],
+    [
+     5,
+     5.2
+    ],
+    [
+     1.5,
+     5
+    ],
+    [
+     -1,
+     3.5
+    ],
+    [
+     -2.2,
+     0
+    ],
+    [
+     -2.2,
+     -4.5
+    ],
+    [
+     0,
+     -6.6
+    ],
+    [
+     4,
+     -6.2
+    ]
+   ],
+   "rund": true,
+   "glatt": 2.5,
+   "recherche": "OBJ_EUROPE_OUTSIDE_ALPS_FRANCONIAN_JURA_KROTTENSEER_TURM",
+   "name": "Krottenseer Turm",
+   "tiefe": 6.5,
+   "streifen": [
+    {
+     "name": "Ost",
+     "bei": [
+      10.5,
+      6
+     ]
+    },
+    {
+     "name": "Nord",
+     "bei": [
+      2,
+      5
+     ]
+    },
+    {
+     "name": "West",
+     "bei": [
+      -2.2,
+      -1.5
+     ],
+     "reihen": 3
+    },
+    {
+     "name": "Süd",
+     "bei": [
+      4,
+      -6.2
+     ]
+    }
+   ],
+   "suche": 9000,
+   "uebertritt": [
+    {
+     "streifen": "Süd",
+     "reihe": -1,
+     "bei": [
+      7,
+      -9.5
+     ]
+    }
+   ],
+   "lage_quelle": "Welche Seite des Turms welche Route hat, ist aus der Beschreibung geschlossen.",
+   "ab_steigung": 0.9
+  }
+ ],
+ "kachel_km": 1,
+ "kachel_rand_km": 0.12,
+ "linien": {
+  "MM_NEU_RODENSTEIN_LEICHTESTER_WEG": [
+   "Schlaifhausener Kante:*"
+  ],
+  "MM_NEU_RODENSTEIN_WINTERLEITENWEG": [
+   "Winterleitenweg:*"
+  ],
+  "MM_NEU_RODENSTEIN_EDELWEISSVERSCHNEIDUNG": [
+   "Edelweißverschneidung:0",
+   "Edelweißverschneidung:1"
+  ],
+  "MM_NEU_RODENSTEIN_SCHIEFE_VERSCHNEIDUNG": [
+   "Schiefe Verschneidung:L"
+  ],
+  "MM_NEU_RODENSTEIN_MARGARETHENWAND": [
+   "Margarethenwand:L"
+  ],
+  "MM_NEU_RODENSTEIN_EDELWEISSKANTE": [
+   "Edelweißverschneidung:*"
+  ],
+  "MM_NEU_RODENSTEIN_ALTER_ZINNENWEG": [
+   "Alter Zinnenweg:*"
+  ],
+  "MM_NEU_RODENSTEIN_FRANKENSCHNELLWEG": [
+   "Frankenschnellweg:L"
+  ],
+  "MM_NEU_RODENSTEIN_SEKUNDANT": [
+   "Frankenschnellweg:0",
+   "Alter Zinnenweg:-1"
+  ],
+  "MM_NEU_RODENSTEIN_ABSTIEG": [
+   "Schlaifhausener Kante:0",
+   "Frankenschnellweg:-1"
+  ],
+  "MM_NEU_ROETHELFELS_LEICHTESTER_WEG": [
+   "Daniel West:L"
+  ],
+  "MM_NEU_ROETHELFELS_R2": [
+   "R 2:L"
+  ],
+  "MM_NEU_ROETHELFELS_PFEILERKOPFWEG": [
+   "Pfeilerkopfweg:*"
+  ],
+  "MM_NEU_ROETHELFELS_ZINNENWEG": [
+   "Daniel Süd:0",
+   "Daniel Süd:1",
+   "Daniel Süd:2",
+   "Daniel West:-2",
+   "Daniel West:-1"
+  ],
+  "MM_NEU_ROETHELFELS_FREUNDSCHAFTSWEG": [
+   "Freundschaftsweg:*"
+  ],
+  "MM_NEU_ROETHELFELS_TREUSTEINER_WEG": [
+   "Treusteiner Weg:*"
+  ],
+  "MM_NEU_ROETHELFELS_GERADES_GEIERECK": [
+   "Gerades Geiereck:*"
+  ],
+  "MM_NEU_ROETHELFELS_HERMANN_BUHL_GEDENKWEG": [
+   "Hermann Buhl Gedenkweg:*"
+  ],
+  "MM_NEU_ROETHELFELS_WELZENBACH_GEDENKWEG": [
+   "Welzenbach Gedenkweg:*"
+  ],
+  "MM_NEU_ROETHELFELS_DEVILS_CRACK": [
+   "Devil's Crack:*"
+  ],
+  "MM_NEU_ROETHELFELS_ABSTIEG": "pfad",
+  "MM_NEU_WEISSENSTEIN_LEICHTESTER_WEG": [
+   "Zwischenfall:*"
+  ],
+  "MM_NEU_WEISSENSTEIN_BOULDERWANDL": [
+   "Boulderwandl:*"
+  ],
+  "MM_NEU_WEISSENSTEIN_EIERUHR": [
+   "Eieruhr:*"
+  ],
+  "MM_NEU_WEISSENSTEIN_ANNELORE": [
+   "Annelore:*"
+  ],
+  "MM_NEU_WEISSENSTEIN_VERLOBUNGSWEG": [
+   "Verlobungsweg:*"
+  ],
+  "MM_NEU_WEISSENSTEIN_ERSTE_AFFAERE": [
+   "Erste Affäre:*"
+  ],
+  "MM_NEU_WEISSENSTEIN_PANISCHE_ZEITEN": [
+   "Panische Zeiten:*"
+  ],
+  "MM_NEU_WEISSENSTEIN_DAMPFHAMMER": [
+   "Dampfhammer:*"
+  ],
+  "MM_NEU_WEISSENSTEIN_KRAMPFHAMMER": [
+   "Krampfhammer:*"
+  ],
+  "MM_NEU_WEISSENSTEIN_ABSTIEG": "folgt:MM_NEU_WEISSENSTEIN_LEICHTESTER_WEG",
+  "ROUTE_KROTTENSEER_TURM_ALTER_WEG": [
+   "Süd:-1",
+   "West:-1"
+  ],
+  "MM_NEU_KROTTENSEER_TURM_LEICHTESTER_WEG": [
+   "Süd:*"
+  ],
+  "MM_NEU_KROTTENSEER_TURM_HOLZBERGER_GEDENKWEG": [
+   "Ost:0",
+   "Süd:-1"
+  ],
+  "MM_NEU_KROTTENSEER_TURM_SUEDWESTKANTE": [
+   "Süd:0",
+   "West:1",
+   "West:-1"
+  ],
+  "MM_NEU_KROTTENSEER_TURM_WESTWAND": [
+   "Nord:0",
+   "West:1",
+   "West:-1"
+  ],
+  "MM_NEU_KROTTENSEER_TURM_CHASIN_THE_TRANE": [
+   "Nord:0",
+   "Ost:0"
+  ],
+  "ROUTE_KROTTENSEER_TURM_IRA_TECHNOKRATIE": [
+   "West:*"
+  ],
+  "MM_NEU_KROTTENSEER_TURM_WALLSTREET": [
+   "Ost:0",
+   "Nord:-1"
+  ],
+  "MM_NEU_KROTTENSEER_TURM_ABSTIEG": [
+   "Nord:*"
+  ],
+  "ROUTE_WALDKOPF_ACTION_DIRECTE": [
+   "Action Directe:*"
+  ],
+  "MM_NEU_WALDKOPF_FEISTE_FAEUSTE": [
+   "Verschneidung:*"
+  ],
+  "MM_NEU_WALDKOPF_LEICHTESTER_WEG": "folgt:MM_NEU_WALDKOPF_FEISTE_FAEUSTE",
+  "MM_NEU_WALDKOPF_TEDDYS_WAMPE": [
+   "Verschneidung:0",
+   "Rechts:-1"
+  ],
+  "MM_NEU_WALDKOPF_SLIMLINE": [
+   "Rechts:*"
+  ],
+  "MM_NEU_WALDKOPF_ABSTIEG": "folgt:MM_NEU_WALDKOPF_FEISTE_FAEUSTE"
+ },
+ "maske_ansicht_teiler": 4,
+ "hinweise_hoehen": [
+  "Höhen: Bayerische Vermessungsverwaltung, www.geodaten.bayern.de (DGM1, CC BY 4.0)",
+  "Höhen abseits der Felsen: Copernicus DEM GLO-30 (ESA, DLR, Airbus)",
+  "Verbindungswege: Wegsuche mit BRouter auf OpenStreetMap"
+ ],
+ "felsfarbe": [
+  0.66,
+  0.65,
+  0.61
+ ]
+}

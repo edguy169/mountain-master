@@ -1,0 +1,303 @@
+{
+ "nr": 6,
+ "name": "Eiger, Mönch und Jungfrau",
+ "ordner": "massiv_06_eiger_moench_jungfrau",
+ "stueck": "3.2",
+ "art": "Massiv",
+ "welle": 1,
+ "grenzen": null,
+ "epsg": 32632,
+ "res": 5,
+ "hoehen": "schweiz",
+ "hoehen_name": "swissALTI3D (swisstopo, 2 m, gerechnet auf 5 m)",
+ "rgi": 11,
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "bild_res": 10,
+ "halbkugel": "N",
+ "hauptwind_grad": 283,
+ "baumgrenze": 2100,
+ "schneegrenze": 2900,
+ "kachel_km": 10,
+ "kachel_rand_km": 2.5,
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "linie": {
+   "text": "Nördlich dieser Linie Kalk (helvetische Decken, brüchiger), südlich Gneis und Granit des Aarmassivs. Geschätzt nach der geologischen Übersicht, nicht aus einer Karte gelesen.",
+   "nord": "Kalk",
+   "nord_fest": 2,
+   "punkte": [
+    [
+     46.455,
+     7.62
+    ],
+    [
+     46.47,
+     7.74
+    ],
+    [
+     46.497,
+     7.86
+    ],
+    [
+     46.52,
+     7.925
+    ],
+    [
+     46.545,
+     7.96
+    ],
+    [
+     46.566,
+     8.0
+    ],
+    [
+     46.6,
+     8.07
+    ],
+    [
+     46.637,
+     8.115
+    ],
+    [
+     46.67,
+     8.22
+    ],
+    [
+     46.71,
+     8.25
+    ],
+    [
+     46.78,
+     8.3
+    ]
+   ]
+  },
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Finsteraarhorn",
+   "lat": 46.53736,
+   "lon": 8.12609,
+   "z": 4274,
+   "id": "OBJ_ALPS_BERNESE_ALPS_FINSTERAARHORN"
+  },
+  {
+   "name": "Aletschhorn",
+   "lat": 46.46528,
+   "lon": 7.99361,
+   "z": 4194,
+   "id": "OBJ_ALPS_BERNESE_ALPS_ALETSCHHORN"
+  },
+  {
+   "name": "Jungfrau",
+   "lat": 46.53694,
+   "lon": 7.9625,
+   "z": 4158,
+   "id": "OBJ_ALPS_BERNESE_ALPS_JUNGFRAU"
+  },
+  {
+   "name": "Mönch",
+   "lat": 46.55833,
+   "lon": 7.99722,
+   "z": 4110,
+   "id": "OBJ_ALPS_BERNESE_ALPS_MONCH"
+  },
+  {
+   "name": "Schreckhorn",
+   "lat": 46.58993,
+   "lon": 8.11816,
+   "z": 4078,
+   "id": "OBJ_ALPS_BERNESE_ALPS_SCHRECKHORN"
+  },
+  {
+   "name": "Gross Fiescherhorn",
+   "lat": 46.55139,
+   "lon": 8.06111,
+   "z": 4049,
+   "id": "OBJ_ALPS_BERNESE_ALPS_GROSS_FIESCHERHORN"
+  },
+  {
+   "name": "Grünhorn",
+   "lat": 46.532,
+   "lon": 8.07772,
+   "z": 4043,
+   "id": "OBJ_ALPS_BERNESE_ALPS_GRUNHORN"
+  },
+  {
+   "name": "Lauteraarhorn",
+   "lat": 46.58339,
+   "lon": 8.12842,
+   "z": 4042,
+   "id": "OBJ_ALPS_BERNESE_ALPS_LAUTERAARHORN"
+  },
+  {
+   "name": "Hinteres Fiescherhorn",
+   "lat": 46.54639,
+   "lon": 8.06778,
+   "z": 4025,
+   "id": "OBJ_ALPS_BERNESE_ALPS_HINTERES_FIESCHERHORN"
+  },
+  {
+   "name": "Gletscherhorn",
+   "lat": 46.51278,
+   "lon": 7.96778,
+   "z": 3982,
+   "id": "OBJ_ALPS_BERNESE_ALPS_GLETSCHERHORN"
+  },
+  {
+   "name": "Eiger",
+   "lat": 46.57761,
+   "lon": 8.00529,
+   "z": 3967,
+   "id": "OBJ_ALPS_BERNESE_ALPS_EIGER"
+  },
+  {
+   "name": "Äbeni Flue / Ebnefluh",
+   "lat": 46.50797,
+   "lon": 7.9536,
+   "z": 3961,
+   "id": "OBJ_ALPS_BERNESE_ALPS_ABENI_FLUE_EBNEFLUH"
+  },
+  {
+   "name": "Agassizhorn",
+   "lat": 46.54658,
+   "lon": 8.11444,
+   "z": 3947,
+   "id": "OBJ_ALPS_BERNESE_ALPS_AGASSIZHORN"
+  },
+  {
+   "name": "Bietschhorn",
+   "lat": 46.39155,
+   "lon": 7.85077,
+   "z": 3934,
+   "id": "OBJ_ALPS_BERNESE_ALPS_BIETSCHHORN"
+  },
+  {
+   "name": "Trugberg",
+   "lat": 46.54661,
+   "lon": 8.01538,
+   "z": 3932,
+   "id": "OBJ_ALPS_BERNESE_ALPS_TRUGBERG"
+  },
+  {
+   "name": "Gross Wannenhorn",
+   "lat": 46.49382,
+   "lon": 8.09714,
+   "z": 3906,
+   "id": "OBJ_ALPS_BERNESE_ALPS_GROSS_WANNENHORN"
+  },
+  {
+   "name": "Nesthorn",
+   "lat": 46.41333,
+   "lon": 7.92583,
+   "z": 3820,
+   "id": "OBJ_ALPS_BERNESE_ALPS_NESTHORN"
+  },
+  {
+   "name": "Lauterbrunner Breithorn",
+   "lat": 46.47842,
+   "lon": 7.87658,
+   "z": 3780,
+   "id": "OBJ_ALPS_BERNESE_ALPS_LAUTERBRUNNER_BREITHORN"
+  },
+  {
+   "name": "Mittelhorn",
+   "lat": 46.63511,
+   "lon": 8.12492,
+   "z": 3702,
+   "id": "OBJ_ALPS_BERNESE_ALPS_MITTELHORN"
+  },
+  {
+   "name": "Wetterhorn",
+   "lat": 46.63875,
+   "lon": 8.11553,
+   "z": 3690,
+   "id": "OBJ_ALPS_BERNESE_ALPS_WETTERHORN"
+  },
+  {
+   "name": "Rosenhorn",
+   "lat": 46.63189,
+   "lon": 8.13717,
+   "z": 3689,
+   "id": "OBJ_ALPS_BERNESE_ALPS_ROSENHORN"
+  },
+  {
+   "name": "Oberaarhorn",
+   "lat": 46.53142,
+   "lon": 8.17449,
+   "z": 3631,
+   "id": "OBJ_ALPS_BERNESE_ALPS_OBERAARHORN"
+  },
+  {
+   "name": "Gspaltenhorn",
+   "lat": 46.51139,
+   "lon": 7.82778,
+   "z": 3436,
+   "id": "OBJ_ALPS_BERNESE_ALPS_GSPALTENHORN"
+  }
+ ],
+ "waende": [],
+ "markant": [],
+ "leichteste_frei": {
+  "Mönch, Nordwand": 4,
+  "e01a172": 3,
+  "e01a372": 4,
+  "e02a085": 4,
+  "e02a306": 4,
+  "e03a077": 5,
+  "e03a208": 4,
+  "e03a553": 4,
+  "Lauterbrunner Breithorn, Nordwestwand 7": 4,
+  "e04a091": 4,
+  "e05a113": 4,
+  "Finsteraarhorn, Nordostwand": 4,
+  "Oberaarhorn, Nordwestwand 2": 4,
+  "e10a059": 3,
+  "e10a081": 4,
+  "e14a082": 4,
+  "e14a235": 4
+ },
+ "leichteste_frei_grund": {
+  "Mönch, Nordwand": "Die Lauper-Route (Nordwandrippe, Fels 4, Eis 4) führt durch diese Wand, verlässt das Wandnetz aber 29 m unter dessen oberstem Achtel und zählt deshalb für die Prüfung nicht als Route in der Wand. Der obere Teil ist Eis um 55 Grad, also Eis 4 nach der Tabelle im Konzept.",
+  "e01a172": "Die Route „Guggi-Route“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a372": "Die Routen „Nordwestrippe (Fischer-Rippe)“, „Rotbrätt Westwand, Fätze und Bitze“, „Rotbrätt Westwand, Silberrücken“, „Nordwand, Lauper-Schumacher (1926)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
+  "e02a085": "Die Route „Südwand (durch den südlichen Wandteil, Lage nur nach dem Raster)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e02a306": "Die Route „Nordwand (Lage nur nach dem Raster, von der Dossenhütte)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e03a077": "Die Routen „Südwestpfeiler“, „Südwand, Wildnis (goldener Pfeiler links der Tissières-de-Rham-Route)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 5. (aus den echten Routen, stueck.py wandwerte)",
+  "e03a208": "Die Route „Ostsporn von der Baltschiederklause“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e03a553": "Die Route „Südwand, Route Tissières und de Rham“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Lauterbrunner Breithorn, Nordwestwand 7": "Die Route „Direkte Nordwand in der Gipfelfallinie (Welzenbach und Schulze, von der Schmadrihütte)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e04a091": "Die Route „Direkte Nordwand in der Gipfelfallinie (Welzenbach und Schulze, von der Schmadrihütte)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e05a113": "Die Route „Nordwand (Welzenbach, Drexel und Schulze, von der Oberaletschhütte)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Finsteraarhorn, Nordostwand": "Die Route „Nördliche Ostwandrippe (Lage nur nach dem Raster)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Oberaarhorn, Nordwestwand 2": "Die Route „Nordwand und Nordostgrat (Lage nur nach dem Raster, von der Oberaarjochhütte)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e10a059": "Die Route „Nordwestgrat vom Agassizjoch (Agassizgrat)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e10a081": "Die Route „Südostwand, Couloir (Colonna und Gabarrou 1982)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e14a082": "Die Route „Mittelrippe der Südwand (Lage nur nach dem Raster)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e14a235": "Die Route „Südwestgrat von der Schreckhornhütte (Normalweg)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a172": 3,
+  "e01a372": 4,
+  "e02a085": 4,
+  "e02a306": 4,
+  "e03a077": 5,
+  "e03a208": 4,
+  "e03a553": 4,
+  "e04a007": 4,
+  "e04a091": 4,
+  "e05a113": 4,
+  "e10a001": 4,
+  "e10a010": 4,
+  "e10a059": 3,
+  "e10a081": 4,
+  "e14a082": 4,
+  "e14a235": 4
+ }
+}
