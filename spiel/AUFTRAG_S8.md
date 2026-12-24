@@ -30,3 +30,7 @@ Angenommen, alle 18 Fragen gelten wie vorgeschlagen. Offen fürs Eichen: Es stir
 3. **Sätze.** Alle 24 fehlenden Ereignisse auf Englisch in `spiel/texte/`, im selben Ton wie `berg.en.json` (trocken, einfach, du-Form). Die mit „häufig“ mit mindestens 12 Fassungen, die anderen mit 4 bis 6. Dazu eigene Fassungen für Nebel, Hitze und Zelt in der Wüste und Sätze zu den elf Gefahren. Keine Gedankenstriche.
 4. **Neu rechnen:** dieselbe Tabelle mit 200 Durchläufen, dazu Tote und Rettungen. Vergleich mit echten Unglücken nur als Hinweis in `EICHEN.md`, nicht an Zahlen drehen.
 5. **Nebenbei:** Die Prüfung der Höhen erwartet in der Fränkischen Schweiz 2 m, die neue Karte hat 1 m. Nachziehen.
+
+## Abnahme S8.1b (24.12.2026)
+
+Angenommen, die Fragen 19 bis 28 gelten wie vorgeschlagen. Mit S8.2 kommen dazu: Einstellung für Flüsse (20), Hilfe aus dem Dorf (26), seltene Rettung auf Grönland ab 2010 (25), englische Ortsnamen (28). Rot seit den Textänderungen aus FIX-5c: `In_jeder_Gegend_passen_mindestens_zwei`, zu `berg.verschuettet` fehlt eine zweite Fassung für jemanden, der allein ist. Das ergänzt FIX-5c.
