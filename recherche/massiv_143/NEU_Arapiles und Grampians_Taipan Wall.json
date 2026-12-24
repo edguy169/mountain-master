@@ -1,0 +1,1263 @@
+{
+ "ziel": "NEU|Arapiles und Grampians|Taipan Wall",
+ "name": "Taipan Wall",
+ "hoehe": 390,
+ "lat": -36.89735,
+ "lon": 142.38668,
+ "bemerkung": "Laut theCrag ist das Klettern im Südteil der Wand derzeit nicht erlaubt. Höhe der Wand geschätzt.",
+ "gestein": [
+  {
+   "was": "Wand",
+   "gestein": "Sandstein",
+   "fest": "fest",
+   "quelle": "https://www.ukclimbing.com/logbook/crag.php?id=10427"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Oberkante Taipan Wall",
+   "lat": -36.89735,
+   "lon": 142.38668,
+   "z": 390,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ukclimbing.com/logbook/crag.php?id=10427"
+  },
+  {
+   "art": "markant",
+   "name": "Block am erhöhten Band",
+   "lat": -36.89755,
+   "lon": 142.38648,
+   "z": 320,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/6962880813"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_TAIPAN_MISSION_OVER_TOKYO",
+   "name": "Mission Over Tokyo",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1988,
+   "jahr_genau": "belegt",
+   "erstbegeher": "James McIntosh, Melanie Taws",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "18 (Ewbank)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Mission Over Tokyo",
+     "lat": -36.89675,
+     "lon": 142.38648,
+     "z": 312,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mission Over Tokyo Stand 1",
+     "lat": -36.89675,
+     "lon": 142.386516,
+     "z": 322,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mission Over Tokyo Stand 2",
+     "lat": -36.89675,
+     "lon": 142.386589,
+     "z": 342,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mission Over Tokyo Ende",
+     "lat": -36.89675,
+     "lon": 142.38668,
+     "z": 367,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurzer kniffliger Riss",
+     "von_z": 312,
+     "bis_z": 322,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653"
+    },
+    {
+     "name": "Rechts und Platte",
+     "von_z": 322,
+     "bis_z": 342,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653"
+    },
+    {
+     "name": "Bis unter das Dach und rechts um die Kante",
+     "von_z": 342,
+     "bis_z": 367,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653"
+   ],
+   "offen": "Belegt: ganz links an der Wand, kurzer Riss, rechts auf eine Platte, unter dem Dach nach rechts um eine Kante, 55 m, 2 Seillängen. Lage an der Wand, Höhen über dem Meer und Aufteilung der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653 (Mission Over Tokyo)"
+   ],
+   "laenge_m": 55,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TAIPAN_ATOMIC_TADPOLE",
+   "name": "Atomic Tadpole",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Glenn Tempest, Kevin Lindorff",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "20 (Ewbank)",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Atomic Tadpole",
+     "lat": -36.8969,
+     "lon": 142.38648,
+     "z": 312,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Atomic Tadpole Stand 1",
+     "lat": -36.8969,
+     "lon": 142.38657,
+     "z": 330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Atomic Tadpole Stand 2",
+     "lat": -36.8969,
+     "lon": 142.38662,
+     "z": 340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Atomic Tadpole Ende",
+     "lat": -36.8969,
+     "lon": 142.38668,
+     "z": 352,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fingerriss zum Überhang",
+     "von_z": 312,
+     "bis_z": 330,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653"
+    },
+    {
+     "name": "Plattige Wand",
+     "von_z": 330,
+     "bis_z": 340,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653"
+    },
+    {
+     "name": "Kühne Wandstelle oben",
+     "von_z": 340,
+     "bis_z": 352,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653"
+   ],
+   "offen": "Belegt: Riss in der grauen Platte links vom Block, Fingerriss zum Überhang, oben über flache Mulden, 40 m. Lage an der Wand, Höhen über dem Meer und Aufteilung der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653 (Atomic Tadpole)"
+   ],
+   "laenge_m": 40,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TAIPAN_UKRAINIAN_GERANIUM",
+   "name": "Ukrainian Geranium",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2004,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Will Monks, Kevin Lindorff, Joe Goding",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "21 (Ewbank)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Ukrainian Geranium",
+     "lat": -36.897,
+     "lon": 142.38648,
+     "z": 312,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ukrainian Geranium Stand 1",
+     "lat": -36.897,
+     "lon": 142.386591,
+     "z": 337,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ukrainian Geranium Ende",
+     "lat": -36.897,
+     "lon": 142.38668,
+     "z": 357,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schmale orange Verschneidung",
+     "von_z": 312,
+     "bis_z": 337,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653"
+    },
+    {
+     "name": "Bogenförmige Verschneidung zum Riss",
+     "von_z": 337,
+     "bis_z": 357,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653"
+   ],
+   "offen": "Belegt: 2 m rechts von Tokyo Rose, orange Verschneidung, Wulst, dann linksbogige Verschneidung zum Riss, 45 m. Lage an der Wand, Höhen über dem Meer und Aufteilung der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653 (Ukrainian Geranium)"
+   ],
+   "laenge_m": 45,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TAIPAN_DANCE_OF_LIFE",
+   "name": "Dance of Life",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Kim Carrigan",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "24 M1 (Ewbank)",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Dance of Life",
+     "lat": -36.8971,
+     "lon": 142.38648,
+     "z": 312,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dance of Life Stand 1",
+     "lat": -36.8971,
+     "lon": 142.386566,
+     "z": 327,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dance of Life Ende",
+     "lat": -36.8971,
+     "lon": 142.38668,
+     "z": 347,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Band und technische Stelle zur Schuppe",
+     "von_z": 312,
+     "bis_z": 327,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653"
+    },
+    {
+     "name": "Kante und orange Mulden",
+     "von_z": 327,
+     "bis_z": 347,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653"
+   ],
+   "offen": "Belegt: schmales Band zu einem Zacken, technisch zur Schuppe, rechts an die Kante, orange Mulden zum Querbruch, 35 m, 24 M1. Lage an der Wand, Höhen über dem Meer und Aufteilung der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653 (Dance of Life)"
+   ],
+   "laenge_m": 35,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TAIPAN_SIROCCO",
+   "name": "Sirocco",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1989,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Malcolm Matheson",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "26 (Ewbank)",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Sirocco",
+     "lat": -36.89725,
+     "lon": 142.38648,
+     "z": 312,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sirocco Stand 1",
+     "lat": -36.89725,
+     "lon": 142.386538,
+     "z": 327,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sirocco Stand 2",
+     "lat": -36.89725,
+     "lon": 142.386568,
+     "z": 335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sirocco Ende",
+     "lat": -36.89725,
+     "lon": 142.38668,
+     "z": 364,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung mit Löchern",
+     "von_z": 312,
+     "bis_z": 327,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653"
+    },
+    {
+     "name": "Querung am Bruch",
+     "von_z": 327,
+     "bis_z": 335,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653"
+    },
+    {
+     "name": "Weiter Zug und obere Wand",
+     "von_z": 335,
+     "bis_z": 364,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653",
+    "https://www.oocities.org/willmonks/taipan_rightside.htm"
+   ],
+   "offen": "Belegt: 3 m links vom Seventh Pillar, Lochverschneidung, Querung nach links, weiter Zug am Haken, 52 m, 2 Seillängen. Lage an der Wand, Höhen über dem Meer und Aufteilung der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653 (Sirocco)",
+    "Seite geöffnet: https://www.oocities.org/willmonks/taipan_rightside.htm (Sirocco)"
+   ],
+   "laenge_m": 52,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TAIPAN_SEVENTH_PILLAR",
+   "name": "The Seventh Pillar",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Ian Guild, Mike Stone",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "16 M4, frei 29 (Ewbank)",
+   "grad_uiaa": "IX+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg The Seventh Pillar",
+     "lat": -36.89735,
+     "lon": 142.38648,
+     "z": 312,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Seventh Pillar Stand 1",
+     "lat": -36.89735,
+     "lon": 142.386557,
+     "z": 342,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Seventh Pillar Stand 2",
+     "lat": -36.89735,
+     "lon": 142.386616,
+     "z": 365,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Seventh Pillar Stand 3",
+     "lat": -36.89735,
+     "lon": 142.386647,
+     "z": 377,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Seventh Pillar Ende",
+     "lat": -36.89735,
+     "lon": 142.38668,
+     "z": 390,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Große Schuppe",
+     "von_z": 312,
+     "bis_z": 342,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105988987/the-seventh-pillar"
+    },
+    {
+     "name": "Schuppe und kleines Dach",
+     "von_z": 342,
+     "bis_z": 365,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 105,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105988987/the-seventh-pillar"
+    },
+    {
+     "name": "Waagrechter Bruch nach rechts",
+     "von_z": 365,
+     "bis_z": 377,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105988987/the-seventh-pillar"
+    },
+    {
+     "name": "Brüchige Ausstiegswand",
+     "von_z": 377,
+     "bis_z": 390,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105988987/the-seventh-pillar"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105988987/the-seventh-pillar",
+    "https://savegrampiansclimbing.org/grampians-climbing-chronology",
+    "https://www.oocities.org/willmonks/taipan_rightside.htm"
+   ],
+   "offen": "Belegt: Mitte der Wand, erste Route der Wand, technisch erstbegangen, 1997 frei von Davey Jones. Schuppen, Dach, Querbruch, Ausstieg, 91 m, 4 Seillängen. Lage an der Wand, Höhen über dem Meer und Aufteilung der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.mountainproject.com/route/105988987/the-seventh-pillar (The Seventh Pillar)",
+    "Seite geöffnet: https://savegrampiansclimbing.org/grampians-climbing-chronology (The Seventh Pillar)",
+    "Seite geöffnet: https://www.oocities.org/willmonks/taipan_rightside.htm (The Seventh Pillar)"
+   ],
+   "laenge_m": 91
+  },
+  {
+   "id": "MM_NEU_TAIPAN_SERPENTINE",
+   "name": "Serpentine",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1988,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Malcolm Matheson, Steve Monks",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "29 (Ewbank)",
+   "grad_uiaa": "IX+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Serpentine",
+     "lat": -36.89745,
+     "lon": 142.38648,
+     "z": 312,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serpentine Stand 1",
+     "lat": -36.89745,
+     "lon": 142.386565,
+     "z": 345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serpentine Stand 2",
+     "lat": -36.89745,
+     "lon": 142.386605,
+     "z": 361,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serpentine Stand 3",
+     "lat": -36.89745,
+     "lon": 142.38664,
+     "z": 374,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serpentine Ende",
+     "lat": -36.89745,
+     "lon": 142.38668,
+     "z": 390,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustiegslänge zum Dach",
+     "von_z": 312,
+     "bis_z": 345,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/route/14979727"
+    },
+    {
+     "name": "Dach und Mulde",
+     "von_z": 345,
+     "bis_z": 361,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 110,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/route/14979727"
+    },
+    {
+     "name": "Doppelkante und Schlüsselstelle",
+     "von_z": 361,
+     "bis_z": 374,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/route/14979727"
+    },
+    {
+     "name": "Obere Wand zur Kante",
+     "von_z": 374,
+     "bis_z": 390,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 105,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/route/14979727"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/route/14979727",
+    "https://www.mountainproject.com/route/105958752/serpentine",
+    "https://savegrampiansclimbing.org/grampians-climbing-chronology"
+   ],
+   "offen": "Belegt: Wandmitte, Band, Dach, Mulde, Doppelkante, waagrechter Riss, obere Wand bis zur Oberkante, 75 m, 2 Seillängen. Lage an der Wand, Höhen über dem Meer und Aufteilung der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/route/14979727 (Serpentine)",
+    "Seite geöffnet: https://www.mountainproject.com/route/105958752/serpentine (Serpentine)"
+   ],
+   "laenge_m": 75
+  },
+  {
+   "id": "MM_NEU_TAIPAN_INVISIBLE_FIST",
+   "name": "The Invisible Fist (of Professor Hiddich Smiddich)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1996,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Gordon Poultney, Chris Jones",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "26 (Ewbank)",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg The Invisible Fist (of Professor Hiddich Smiddich)",
+     "lat": -36.8976,
+     "lon": 142.38648,
+     "z": 312,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Invisible Fist (of Professor Hiddich Smiddich) Stand 1",
+     "lat": -36.8976,
+     "lon": 142.386557,
+     "z": 324,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Invisible Fist (of Professor Hiddich Smiddich) Ende",
+     "lat": -36.8976,
+     "lon": 142.38668,
+     "z": 342,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schuppige Platte",
+     "von_z": 312,
+     "bis_z": 324,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/6962880813"
+    },
+    {
+     "name": "Mulde zum Umlenker",
+     "von_z": 324,
+     "bis_z": 342,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/6962880813"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/6962880813"
+   ],
+   "offen": "Belegt: erhöhtes Band links vom Block, unter einer schuppigen Platte, 26 m. Lage an der Wand, Höhen über dem Meer und Aufteilung der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/6962880813 (The Invisible Fist)"
+   ],
+   "laenge_m": 26,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TAIPAN_WORLD_PARTY",
+   "name": "World Party",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1990,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Peter Cresswell, Andy Pollitt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "27 (Ewbank)",
+   "grad_uiaa": "IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg World Party",
+     "lat": -36.89775,
+     "lon": 142.38648,
+     "z": 312,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "World Party Stand 1",
+     "lat": -36.89775,
+     "lon": 142.386555,
+     "z": 332,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "World Party Stand 2",
+     "lat": -36.89775,
+     "lon": 142.386612,
+     "z": 347,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "World Party Ende",
+     "lat": -36.89775,
+     "lon": 142.38668,
+     "z": 365,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schuppe und kleines Dach",
+     "von_z": 312,
+     "bis_z": 332,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/6962880813"
+    },
+    {
+     "name": "Schräge Querung",
+     "von_z": 332,
+     "bis_z": 347,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/6962880813"
+    },
+    {
+     "name": "Steile Mulde",
+     "von_z": 347,
+     "bis_z": 365,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 105,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/6962880813"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/6962880813",
+    "https://www.oocities.org/willmonks/taipan_rightside.htm"
+   ],
+   "offen": "Belegt: kurze dicke Schuppe rechts eines Bäumchens, Querung unter kleinem Dach, Wülste, 53 m, 3 Seillängen. Lage an der Wand, Höhen über dem Meer und Aufteilung der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/6962880813 (World Party)",
+    "Seite geöffnet: https://www.oocities.org/willmonks/taipan_rightside.htm (World Party)"
+   ],
+   "laenge_m": 53,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TAIPAN_MR_JOSHUA",
+   "name": "Mr. Joshua",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1989,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Jared McCullough, Simon Mentz",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "26 (Ewbank)",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Mr. Joshua",
+     "lat": -36.89795,
+     "lon": 142.38648,
+     "z": 312,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mr. Joshua Stand 1",
+     "lat": -36.89795,
+     "lon": 142.38661,
+     "z": 340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mr. Joshua Ende",
+     "lat": -36.89795,
+     "lon": 142.38668,
+     "z": 355,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Griffige steile Wand zur Kante",
+     "von_z": 312,
+     "bis_z": 340,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/6962880813"
+    },
+    {
+     "name": "Weiter Zug und Kante",
+     "von_z": 340,
+     "bis_z": 355,
+     "baustein": "Felsgrat",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 105,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/6962880813"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/6962880813",
+    "https://www.mountainproject.com/route/113551491/mr-joshua",
+    "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/route/14981155"
+   ],
+   "offen": "Belegt: rechtes Ende des Bandes, steile griffige Wand, Kante, Schlüsselstelle, Nische, dann ausgesetzte Kante, 43 m (Mountain Project 55 m). Lage an der Wand, Höhen über dem Meer und Aufteilung der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/6962880813 (Mr. Joshua)",
+    "Seite geöffnet: https://www.mountainproject.com/route/113551491/mr-joshua (Mr. Joshua)"
+   ],
+   "laenge_m": 43,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TAIPAN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Mission Over Tokyo)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1988,
+   "jahr_genau": "belegt",
+   "erstbegeher": "James McIntosh, Melanie Taws",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "18 (Ewbank)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Mission Over Tokyo",
+     "lat": -36.89675,
+     "lon": 142.38648,
+     "z": 312,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mission Over Tokyo Stand 1",
+     "lat": -36.89675,
+     "lon": 142.386516,
+     "z": 322,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mission Over Tokyo Stand 2",
+     "lat": -36.89675,
+     "lon": 142.386589,
+     "z": 342,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mission Over Tokyo Ende",
+     "lat": -36.89675,
+     "lon": 142.38668,
+     "z": 367,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurzer kniffliger Riss",
+     "von_z": 312,
+     "bis_z": 322,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653"
+    },
+    {
+     "name": "Rechts und Platte",
+     "von_z": 322,
+     "bis_z": 342,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653"
+    },
+    {
+     "name": "Bis unter das Dach und rechts um die Kante",
+     "von_z": 342,
+     "bis_z": 367,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/australia/grampians/mt-stapylton-amphitheatre/area/12974653"
+   ],
+   "offen": "Gleiche Linie wie Mission Over Tokyo.",
+   "gesucht": [],
+   "laenge_m": 55,
+   "endet_unter_gipfel": true,
+   "gleich_wie": "MM_NEU_TAIPAN_MISSION_OVER_TOKYO"
+  },
+  {
+   "id": "MM_NEU_TAIPAN_ABSTIEG",
+   "name": "Abseilen links vom Ausstieg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß",
+     "lat": -36.89732,
+     "lon": 142.38648,
+     "z": 312,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseilstrecke Mitte",
+     "lat": -36.89732,
+     "lon": 142.38658,
+     "z": 351,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante Taipan Wall",
+     "lat": -36.89732,
+     "lon": 142.38668,
+     "z": 390,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen mit zwei Seilen",
+     "von_z": 312,
+     "bis_z": 390,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105988987/the-seventh-pillar",
+     "abseilen": true,
+     "hoehe_m": 78
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/route/105988987/the-seventh-pillar"
+   ],
+   "offen": "Belegt: Abseilstand mit Haken links vom Ausstieg, zwei Seile. Höhe geschätzt.",
+   "gesucht": [],
+   "endet_unter_gipfel": false
+  }
+ ]
+}

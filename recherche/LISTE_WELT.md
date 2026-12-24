@@ -585,7 +585,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 177.1 Arapiles und Grampians, Taipan Wall (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Taipan Wall, 0, `recherche/massiv_143/NEU_Arapiles und Grampians_Taipan Wall.json`
+- [x] Taipan Wall, 0, `recherche/massiv_143/NEU_Arapiles und Grampians_Taipan Wall.json`
 
 ### Stück 176.1 Arapiles und Grampians, Mount Arapiles (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
