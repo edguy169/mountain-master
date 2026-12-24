@@ -22,7 +22,7 @@ Jeder Block bekommt einen eigenen Chat mit eigenem Prompt vom Auftraggeber. Ein 
 | M15 Nordamerika und Arktis 2 | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 18 Ziele, 242 Einträge, 138 neue Routen, 197 ohne genauen Verlauf |
 | M16 Ozeanien | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026, Nacharbeit Neuseeland: 30 von 34 Routen mit beschriebenem Verlauf, 4 Stufe C |
 | M17 Südamerika 1 | `recherche/LISTE_WELT.md` | ohne 110.1 Cotopaxi, ist fertig | fertig und geprüft 24.12.2026: 30 Ziele, 277 Routen, 186 neu. Kolumbien dünn, dort gibt es wenig Quellen |
-| M18 Südamerika 2 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M18 Südamerika 2 | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 22 Ziele, 299 Einträge, 210 neue Routen (dazu 44 Zeilen leichtester Weg und Abstieg), 128 nur grob (Stufe C) |
 | M19 Afrika und Nahost | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 22 Ziele, 130 Routen, 71 neu (dazu 44 Zeilen leichtester Weg und Abstieg), 60 mit nur grobem Verlauf (Stufe C) |
 | M20 Antarktis | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 21 Ziele, 96 Routen, 62 neu (dazu je Ziel leichtester Weg und Abstieg), 20 ohne Linie |
 | M21 Asien 1 | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 28 Ziele, 192 Einträge, davon 58 neu gefundene Routen und 56 für leichtesten Weg und Abstieg, 6 ohne Linie, 66 auf Stufe C |
