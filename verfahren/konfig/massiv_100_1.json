@@ -1,0 +1,162 @@
+{
+ "nr": 90,
+ "name": "Drakensberg, Champagne Castle",
+ "ordner": "massiv_90_drakensberg_champagne_castle",
+ "stueck": "100.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  90
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32735,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "S",
+ "bild_monate": [
+  1,
+  2,
+  3
+ ],
+ "baumgrenze": 1600,
+ "schneegrenze": 9999,
+ "hauptwind_grad": 275,
+ "res": 5,
+ "bild_res": 10,
+ "schattenseite": "Süd",
+ "spalten_geschaetzt": null,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Basalt",
+  "fest": 2,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Sandstein unter dem Basalt",
+    "gestein": "Sandstein",
+    "fest": 2,
+    "z": [
+     0,
+     1900
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Champagne Castle",
+   "lat": -29.09366,
+   "lon": 29.33126,
+   "z": 3377,
+   "id": "OBJ_AFRICA_SOUTHERN_AFRICA_CHAMPAGNE_CASTLE",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 3600,
+ "schnee_ab": 9999,
+ "wandform": {
+  "glatt_m": 160,
+  "weg_m": 130,
+  "min_hoehe": 150,
+  "pfeiler_m": 6,
+  "nur": [
+   [
+    -29.0805,
+    29.3448,
+    300
+   ],
+   [
+    -29.0785,
+    29.3512,
+    620
+   ]
+  ]
+ },
+ "gipfel_dazu": [
+  {
+   "name": "Sterkhorn",
+   "lat": -29.06836,
+   "lon": 29.35162,
+   "z": 2973,
+   "suche_m": 90
+  }
+ ],
+ "offen_punkte": [
+  "Für Südafrika und Lesotho hat das Bauprogramm nur freie Höhen mit 30 m Abstand. Die Wände an Monk's Cowl und Cathkin Peak sind daraus steiler nachgeformt, Pfeiler und Rinnen darin sind geschätzt.",
+  "Für Monk's Cowl, Cathkin Peak und Sterkhorn gibt es in der Recherche keine Routen. Die Schwierigkeit dort ist geschätzt.",
+  "Das Keith-Bush-Lager, die Nkosazana-Höhle und der Gray's Pass liegen nach der Landkarte.",
+  "Der Sterkhorn ist in den groben Höhen rund 90 m zu niedrig und auf seine Höhe von 2.973 m gehoben.",
+  "Der Basalt beginnt über dem Sandstein bei rund 1.900 m. Diese Grenze ist geschätzt.",
+  "Wald gibt es nur in den tiefen Schluchten bis rund 1.700 m, das ist geschätzt. Alles andere ist Grasland.",
+  "Im Südwinter fällt gelegentlich Schnee. Er bleibt nicht liegen, deshalb sind keine Lawinen eingetragen.",
+  "Am Ausstieg der South Gully liegt nur in manchen Wintern Eis oder harter Schnee. Auf der Karte ist es leichter Fels."
+ ],
+ "orte_korrektur": {
+  "Keith-Bush-Lager": {
+   "lat": -29.06739,
+   "lon": 29.33883,
+   "z": 2209
+  },
+  "Nkosazana-Höhle": {
+   "lat": -29.07553,
+   "lon": 29.31985,
+   "z": 3133
+  }
+ },
+ "wegpunkte_grund": "nach OpenStreetMap",
+ "wegpunkte_berichtigt": {
+  "ROUTE_CHAMPAGNE_CASTLE_GRAY_S_PASS_SUMMIT_ROUTE|Keith-Bush-Lager": [
+   -29.066734,
+   29.338712,
+   2183
+  ],
+  "ROUTE_CHAMPAGNE_CASTLE_GRAY_S_PASS_SUMMIT_ROUTE|Treppenweg auf dem Rücken": [
+   -29.0708,
+   29.332,
+   2585
+  ],
+  "ROUTE_CHAMPAGNE_CASTLE_GRAY_S_PASS_SUMMIT_ROUTE|Querung unter den Wänden": [
+   -29.071348,
+   29.327571,
+   2831
+  ],
+  "ROUTE_CHAMPAGNE_CASTLE_GRAY_S_PASS_SUMMIT_ROUTE|Fuß der Passrinne": [
+   -29.07111,
+   29.325717,
+   2997
+  ],
+  "ROUTE_CHAMPAGNE_CASTLE_GRAY_S_PASS_SUMMIT_ROUTE|Steinmann am Passausstieg": [
+   -29.07121,
+   29.325154,
+   3063
+  ]
+ },
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "abschnitt_korrektur": [
+  {
+   "route": "MM_NEU_CHAMPAGNE_CASTLE_SOUTH_GULLY",
+   "abschnitt": "Obere Rinne",
+   "setze": {
+    "eis": 0,
+    "fels": 1,
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Eis gibt es dort nur in manchen Wintern"
+  }
+ ]
+}
