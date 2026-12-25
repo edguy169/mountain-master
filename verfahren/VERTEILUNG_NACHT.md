@@ -146,7 +146,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 293.1 Queen Alexandra Range, Mount Kirkpatrick, 113 km²
 - [x] 294.1 Queen Alexandra Range, Mount Elizabeth, 113 km²
 - [x] 298.1 Admiralty Mountains, 113 km²
-- [ ] 300.1 Humboldt Mountains, 113 km²
+- [x] 300.1 Humboldt Mountains, 113 km²
 - [ ] 301.1 Royal Society Range, 113 km²
 
 ## Liste E, Neuseeland, Australien, Neuguinea

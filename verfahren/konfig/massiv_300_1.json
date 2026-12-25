@@ -1,0 +1,63 @@
+{
+ "nr": 245,
+ "name": "Humboldt Mountains",
+ "ordner": "massiv_245_humboldt_mountains",
+ "stueck": "300.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  245
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32732,
+ "hoehen": [
+  "antarktis",
+  "copernicus"
+ ],
+ "rgi": 19,
+ "halbkugel": "S",
+ "bild_monate": [
+  12,
+  1
+ ],
+ "eis_antarktis": true,
+ "baumgrenze": -500,
+ "schneegrenze": 100,
+ "hauptwind_grad": 102,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Denalispitze",
+   "lat": -71.70218,
+   "lon": 11.6235,
+   "z": 2756,
+   "id": "OBJ_ANTARCTICA_QUEEN_MAUD_LAND_HUMBOLDT_MOUNTAINS_OBJECTIVES",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": -100,
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Gestein Gneis angenommen. Höhen aus REMA. Eis ist alles, was im Satellitenbild kein Fels ist.",
+  "Die Linien hat das Programm nach den geschätzten Punkten der Recherche gelegt.",
+  "Der Name des Ziels in der Kartenliste ist nur ein Sammelname. Der Gipfel heißt in der Karte Denalispitze, wie in der Recherche.",
+  "Anreise nur per Flugzeug auf das Eis."
+ ]
+}
