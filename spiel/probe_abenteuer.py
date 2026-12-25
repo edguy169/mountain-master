@@ -54,11 +54,13 @@ def fotos(deutsch,w,h):
         await seite('wueste');await zum_start(s);await los('NEW_ZEALAND');await s.klick(css=F,nach='abenteuer')      # hier liegen Flüsse im Weg
         for i in range(80):
             if await da('wahl0') or not await schritt():break
-        ok(await da('wahl0'),f'{wie}, unterwegs wird gefragt');await seite('frage');ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:3]))
+        ok(await da('wahl0'),f'{wie}, unterwegs wird gefragt');await seite('frage')
+        if await da('karte1'):await s.klick(merk='karte1');await seite('umgebung_meer')
+        ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:3]))
     return lauf
 
 async def ein_abenteuer(s,r,nr,kern,ordner,zeiten,log):
-    g=s.g;weg=[];lade=r.randint(2,30) if nr%2 else -1;geladen=n=0
+    g=s.g;weg=[];lade=r.randint(1,r.choice((3,4,25))) if nr%2 else -1;geladen=n=0
     async def sieh():
         x=await g.evaluate('window.__sieh()')
         if x['luecke']:raise Exception('Lücke im Text: '+x['luecke'])

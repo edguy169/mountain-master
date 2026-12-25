@@ -69,7 +69,7 @@ public static class AbenteuerSeitenTests
     [Pruefung]
     public static void Die_Meinung_passt_zur_Gefahr()
     {
-        var paare = new SortedDictionary<string, int>(StringComparer.Ordinal); int andere = 0; var wort = new[] { "entscheiden.meinung_wohl", "entscheiden.meinung_zu_heiss", "entscheiden.meinung_zu_gefaehrlich", "entscheiden.meinung_niemals" };
+        var paare = new SortedDictionary<string, int>(StringComparer.Ordinal); var meint = new SortedDictionary<string, string>(StringComparer.Ordinal); int andere = 0; var wort = new[] { "entscheiden.meinung_wohl", "entscheiden.meinung_zu_heiss", "entscheiden.meinung_zu_gefaehrlich", "entscheiden.meinung_niemals" };
         for (int saat = 0; saat < 60; saat++)
         {
             var k = new Spielkern(Ort.Wurzel(), 700 + saat); k.Starte(); var a = k.Abenteuerregeln.Alle.ElementAt(saat % k.Abenteuerregeln.Alle.Count); var stufe = (Vorlagenstufe)(4 + saat / 20 * 2); var los = new DateOnly(2000, a.LosMonat, 5);
@@ -77,11 +77,11 @@ public static class AbenteuerSeitenTests
             for (int i = 0; i < 300 && !t.Fertig; i++)
             {
                 t.Ereignisse.Clear(); if (t.Frage is not { } f) { k.AbenteuerTag(); continue; }
-                var w = f.Wahlen; if (f.Worum is not null) { string p = f.Worum + ": " + wort.ToList().IndexOf(w[0].Meinung!) + "/" + wort.ToList().IndexOf(w[1].Meinung!) + (Math.Abs(w[0].Gefahr - w[1].Gefahr) < 9 ? " gleich gefährlich" : ""); paare[p] = paare.GetValueOrDefault(p) + 1; if (w[0].Gefahr - w[1].Gefahr >= 9) Ist.Wahr(w[0].Meinung != w[1].Meinung || w[0].Meinung!.EndsWith("gefaehrlich", StringComparison.Ordinal) || w[0].Meinung!.EndsWith("niemals", StringComparison.Ordinal), $"{a.Kurz}: hindurch {w[0].Gefahr:0} und außen herum {w[1].Gefahr:0} klingen gleich"); } else andere++;
+                var w = f.Wahlen; if (f.Worum is not null) { string p = f.Worum + ": " + wort.ToList().IndexOf(w[0].Meinung!) + "/" + wort.ToList().IndexOf(w[1].Meinung!); paare[p] = paare.GetValueOrDefault(p) + 1; if (w[0].Gefahr - w[1].Gefahr >= 9) Ist.Wahr(w[0].Meinung != w[1].Meinung || w[0].Meinung!.EndsWith("gefaehrlich", StringComparison.Ordinal) || w[0].Meinung!.EndsWith("niemals", StringComparison.Ordinal), $"{a.Kurz}: hindurch {w[0].Gefahr:0} und außen herum {w[1].Gefahr:0} klingen gleich"); } else andere++; if (f.Worum is null) foreach (var x in w) { string p = "sonst " + x.Tat; meint[p] = meint.GetValueOrDefault(p, "") + wort.ToList().IndexOf(x.Meinung!); }
                 Ist.Wahr(w.All(x => x.Meinung is not null), "jede Möglichkeit hat eine Meinung"); k.BeantworteAbenteuer(f.Worum is null ? f.Rat : r.Next(2));
             }
         }
-        Console.WriteLine("       " + string.Join(", ", paare.Select(x => $"{x.Key} {x.Value} mal")) + $", andere Fragen {andere}"); Ist.Wahr(paare.Where(x => !x.Key.Contains("gleich", StringComparison.Ordinal)).Sum(x => x.Value) > 10, "Wasser, bei dem es einen Unterschied macht");
+        Console.WriteLine("       " + string.Join(", ", paare.Select(x => $"{x.Key} {x.Value} mal")) + $", andere Fragen {andere}" + string.Concat(meint.Select(x => $"\n       {x.Key} " + string.Join("/", "0123".Select(c => x.Value.Count(d => d == c)))))); Ist.Wahr(paare.Where(x => x.Key[^1] != x.Key[^3]).Sum(x => x.Value) > paare.Sum(x => x.Value) / 2, "am Wasser klingt es meistens verschieden");
     }
 
     /// <summary>Ab 2010 kommt auf Grönland selten jemand geflogen (Frage 25), in bewohnten Gegenden holt einer Leute aus dem Dorf (Frage 26).</summary>
@@ -92,6 +92,22 @@ public static class AbenteuerSeitenTests
         var leute = Enumerable.Range(0, 2).Select(_ => k.AbenteuerMitglied(Teams.AusVorlage(k.Anlage, k.Kartei, k.Wuerfel, new Vorlage(Schwerpunkt.UeberlebenEntdecken, Vorlagenstufe.SehrGut), 1970).Nummer)).ToArray(); var t = k.BeginneAbenteuer(k.Abenteuerregeln.Alle.First(a => a.Kurz == "amazonas_fuss").Ziel, new DateOnly(1970, 4, 2), leute); for (int i = 0; i < 12; i++) k.AbenteuerTag(); t.Ereignisse.Clear();
         k.Koerperregeln.Verunglueckt(leute[1].Koerper, new Unfall(Unfallursache.Sturz, Unfallfolge.Schwer, 0, false, 12), k.Wuerfel, t.Meldungen); if (!leute[1].Lebt || leute[1].Koerper.Gehen.Kann == Kann.Selbst) throw new PruefungFaelltAus("der Unfall ging anders aus"); var melde = new List<string>(); int tage = 0; while (!t.Fertig && tage++ < 60) { k.AbenteuerTag(); melde.AddRange(t.Ereignisse.Select(e => e.Kennung)); t.Ereignisse.Clear(); }
         Ist.Wahr(melde.Contains("abenteuer.holt_hilfe") && (melde.Contains("abenteuer.hilfe_aus_dorf") || melde.Contains("berg.tot") || melde.Contains("berg.besser")), "einer holt Leute: " + string.Join(", ", melde.Distinct()));
+    }
+
+    /// <summary>Der Rand der Reliefkarte läuft bei allen Karten weich aus, und unter der Route liegt trotzdem Gelände (Nachtrag zu S8.2).</summary>
+    [Pruefung]
+    public static void Der_Kartenrand_ist_weich()
+    {
+        var k = new Spielkern(Ort.Wurzel(), 1); k.Starte(); foreach (var (ziel, name, _) in k.Abenteuerliste)
+        {
+            var karte = k.Abenteuerkarte(ziel); var p = Enumerable.Range(0, 200).Select(i => karte.Lage(karte.LaengeKm * i / 199)).ToArray(); var (mx, my) = p[100]; double halb = Math.Clamp(karte.LaengeKm * 60, 8000, 90000);
+            foreach (var aus in new[] { Kartenausschnitt.Um(p.Min(x => x.X), p.Min(x => x.Y), p.Max(x => x.X), p.Max(x => x.Y), 1000, 980, .12), Kartenausschnitt.Um(mx - halb, my - halb, mx + halb, my + halb, 1000, 980, 0) })
+            {
+                var (roh, w, h) = Reliefbild.Deckend(karte, aus); if (roh.Length == 0) continue; int sprung = 0; for (int y = 1; y < h; y++) for (int x = 1; x < w; x++) sprung = Math.Max(sprung, Math.Max(Math.Abs(roh[y * (w + 1) + 1 + x] - roh[y * (w + 1) + x]), Math.Abs(roh[y * (w + 1) + 1 + x] - roh[(y - 1) * (w + 1) + 1 + x])));
+                double kachel = karte.Kachelpunkte * karte.Aufloesung / aus.MeterJePunkt / (aus.Px / (double)w); Ist.Wahr(kachel < 5 || sprung < 255 / Math.Min(kachel * .2, 3), $"{name}: harter Rand, Sprung {sprung} bei {kachel:0} Punkten je Kachel");
+                int gut = 0, alle = 0; foreach (var q in p) { var (x, y) = aus.Im(q.X, q.Y); int u = (int)(x * w / aus.Px), v = (int)(y * h / aus.Py); if (u < 0 || v < 0 || u >= w || v >= h) continue; alle++; if (roh[v * (w + 1) + 1 + u] > 150) gut++; } Ist.Wahr(gut >= alle * .7, $"{name}: unter der Route fehlt das Gelände, {gut} von {alle}");
+            }
+        }
     }
 
     [Pruefung]

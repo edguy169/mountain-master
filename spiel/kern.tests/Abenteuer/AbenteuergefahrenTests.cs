@@ -81,7 +81,7 @@ public static class AbenteuergefahrenTests
     /// <summary>Wer Gefahren erkennt, dem passiert weniger.</summary>
     [Pruefung] public static void Wer_es_kann_weicht_aus()
     {
-        using var k = Neu(); int Zahl(int koennen) { int n = 0; foreach (string wo in new[] { "neuseeland", "amazonas_fuss" }) for (int i = 0; i < 30; i++) { var t = Abenteuerlauf.Starte(k, Ziel(k, wo), koennen, i); while (!t.Fertig) { t.Tag(); n += t.Ereignisse.Count(e => e.Kennung is "abenteuer.abgerutscht" or "abenteuer.mitgerissen" or "abenteuer.tier_greift_an" or "abenteuer.ausgerutscht" or "berg.stein_trifft" or "berg.lawine_trifft" or "abenteuer.angegriffen"); t.Ereignisse.Clear(); } } return n; }
+        using var k = Neu(); int Zahl(int koennen) { int n = 0; foreach (string wo in new[] { "neuseeland", "amazonas_fuss" }) for (int i = 0; i < 60; i++) { var t = Abenteuerlauf.Starte(k, Ziel(k, wo), koennen, i); while (!t.Fertig) { t.Tag(); n += t.Ereignisse.Count(e => e.Kennung is "abenteuer.abgerutscht" or "abenteuer.mitgerissen" or "abenteuer.tier_greift_an" or "abenteuer.ausgerutscht" or "berg.stein_trifft" or "berg.lawine_trifft" or "abenteuer.angegriffen"); t.Ereignisse.Clear(); } } return n; }
         int drei = Zahl(3), neun = Zahl(9); Ist.Wahr(drei > 10 && neun < .6 * drei, $"Können 3: {drei}, Können 9: {neun}");
     }
 }

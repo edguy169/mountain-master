@@ -53,18 +53,21 @@ public static class Reliefbild
     /// Wie deckend das Gelände an jeder Stelle ist. Am Rand der Kacheln läuft es weich ins Papier aus, ohne ihre Ecken und Stufen (Nachtrag zu S8.2). Gröber als das Bild, die Seite legt es als Maske darüber.
     /// </summary>
     /// <returns>Leer, wenn der ganze Ausschnitt Gelände hat.</returns>
-    public static byte[] Rand(Abenteuerkarte k, Kartenausschnitt a)
+    public static byte[] Rand(Abenteuerkarte k, Kartenausschnitt a) { var (roh, w, h) = Deckend(k, a); return roh.Length == 0 ? roh : Schreibe(w, h, roh, new byte[768], Enumerable.Range(0, 256).Select(i => (byte)i).ToArray()); }
+
+    /// <summary>Die Werte dazu, 0 bis 255, je Zeile ein Byte davor.</summary>
+    public static (byte[] Roh, int W, int H) Deckend(Abenteuerkarte k, Kartenausschnitt a)
     {
         double kachel = k.Kachelpunkte * k.Aufloesung; int grob = Math.Clamp((int)Math.Round(kachel / a.MeterJePunkt / 16), 2, 8), w = (a.Px + grob - 1) / grob, h = (a.Py + grob - 1) / grob; double meter = a.MeterJePunkt * grob, gross = kachel / meter; int r = Math.Clamp((int)Math.Round(gross * .85), 1, 40), m = 3 * r + 2, W = w + 2 * m, H = h + 2 * m;
         var weg = new double[W * H]; var da = new double[W * H]; bool ganz = true; for (int y = 0; y < H; y++) for (int x = 0; x < W; x++) { bool ist = k.HatKachel((int)Math.Floor((a.X + (x - m + .5) * meter) / kachel), (int)Math.Floor((a.Y + (y - m + .5) * meter) / kachel)); (weg[y * W + x], da[y * W + x]) = ist ? (1e12, 1) : (0, 0); ganz &= ist; }
-        if (ganz) return Array.Empty<byte>();
+        if (ganz) return (Array.Empty<byte>(), w, h);
         // Wie viel Gelände rundherum liegt. Über mehr als eine Kachel verwischt, werden aus Stufen gerade Linien
         for (int i = 0; i < 3; i++) Verwische(da, W, H, r); Abstand(weg, W, H);
         // Schmale Streifen wie am Amazonas sollen in der Mitte trotzdem deckend sein, also zählt, was an der Route üblich ist
         var route = new List<double>(); for (int i = 0; i <= 200; i++) { var (x, y) = k.Lage(k.LaengeKm * i / 200); int u = (int)((x - a.X) / meter) + m, v = (int)((y - a.Y) / meter) + m; if (u >= 0 && v >= 0 && u < W && v < H) route.Add(da[v * W + u]); } route.Sort(); double oben = Math.Min(.93, route.Count == 0 ? 1 : route[route.Count / 4]), unten = oben * .7;
         double Weich(double x) { x = Math.Clamp(x, 0, 1); return x * x * (3 - 2 * x); }
         var roh = new byte[(w + 1) * h]; for (int y = 0; y < h; y++) for (int x = 0; x < w; x++) { int i = (y + m) * W + x + m; roh[y * (w + 1) + 1 + x] = (byte)Math.Round(255 * Weich((da[i] - unten) / (oben - unten)) * Weich((Math.Sqrt(weg[i]) - .7) / (gross * .4))); }
-        return Schreibe(w, h, roh, new byte[768], Enumerable.Range(0, 256).Select(i => (byte)i).ToArray());
+        return (roh, w, h);
     }
 
     /// <summary>Quadrat des Abstands zur nächsten 0, erst je Spalte, dann je Zeile.</summary>

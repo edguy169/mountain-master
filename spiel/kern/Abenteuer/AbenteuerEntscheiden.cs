@@ -100,7 +100,9 @@ public sealed partial class Abenteuer
         int sp = leute.FindIndex(l => l.Spieler), wahl = wunsch is { } wu ? taten.FindIndex(t => t == wu || wu == Abenteuertat.Weiter && t == Abenteuertat.Aussitzen) : -1; if (wahl < 0 && g.GibtAuf && wunsch == Abenteuertat.Weiter) wahl = 0;
         if (sp >= 0 && g.NeuEntscheiden && wahl < 0)
         {
-            var rat = U.E.Will(ps[sp], ms[sp], grenzen[sp], ps, g.GibtAuf); var ge = ms[sp].Select(m => U.E.Gefahr(ps[sp], m, ps)).ToArray(); var sagt = Meinungen(ps[sp], ms[sp], ge, grenzen[sp]); Frage = new Abenteuerfrage(g.Nr, g.Anlass, Schlimmster(g), taten.Select((t, i) => new Abenteuerwahl(t, ge[i], tage[i]) { Meinung = sagt[i] }).ToArray(), rat.Nr); return null;
+            var rat = U.E.Will(ps[sp], ms[sp], grenzen[sp], ps, g.GibtAuf); var ge = ms[sp].Select(m => U.E.Gefahr(ps[sp], m, ps)).ToArray();
+            // Ist nichts mehr zu essen da, zählt das für seine Meinung wie am Berg, auch wenn bald ein Dorf kommt
+            bool leer = EssenTage(g) < 1; var sieht = ms[sp].Select((m, i) => leer && m.Art != Was.Warten ? m with { VorratKnapp = true, WegWeit = m.WegWeit || tage[i] > 1 } : m).ToArray(); var sagt = Meinungen(ps[sp], sieht, sieht.Select(m => U.E.Gefahr(ps[sp], m, ps)).ToArray(), grenzen[sp]); Frage = new Abenteuerfrage(g.Nr, g.Anlass, Schlimmster(g), taten.Select((t, i) => new Abenteuerwahl(t, ge[i], tage[i]) { Meinung = sagt[i] }).ToArray(), rat.Nr); return null;
         }
         var anlass = g.Anlass; g.NeuEntscheiden = false; g.GefragtAm = TagNr; if (wahl < 0 && sp >= 0) return plan; if (wahl >= 0 && taten[wahl] == Abenteuertat.Allein) { Trenne(g, new[] { leute[sp] }, true); return Plan(g); }
         if (wahl < normal && sp < 0) ms = Sicht(normal); int zurueckNr = taten.IndexOf(Abenteuertat.Umkehren); if (zurueckNr < 0) return hilfe && aus.Rueckweg < 1 && RufeHilfe(g, g.Leiter, false) ? Abenteuertat.Warten : plan;

@@ -138,15 +138,16 @@ public sealed partial class Abenteuer
 
     // ---- Wie gefährlich ihnen das vorkommt ------------------------------------------------------------------------------------------------------------------------
 
-    /// <summary>So viel gefährlicher muss etwas sein, dass man es merkt: eine Stufe der Chance aus P170.</summary>
-    private const double Merklich = 9;
+    /// <summary>So viel gefährlicher muss etwas sein, dass man es merkt: ein Grund mehr aus P170 (der kleinste zählt 5), oder einmal in 10.000 Fällen mehr schwer verletzt oder tot. Die Stufen fangen erst bei 1 in 2.000 an, ein Fluss liegt oft knapp darunter.</summary>
+    private const double Merklich = 4.9, MerklicheChance = .0001;
+    private static bool Heikler(Moeglichkeit a, double ga, Moeglichkeit b, double gb) => ga - gb >= Merklich || ga >= gb && a.Chance - b.Chance >= MerklicheChance;
     /// <summary>
-    /// Was er zu jeder Möglichkeit sagt, gerechnet und gesagt wie am Berg. ANNAHME (Nachtrag zu S8.2): Kommt bei zweien derselbe Satz heraus und führen beide zum selben Ziel, dann ist ihm die merklich gefährlichere eine Stufe weniger geheuer.
+    /// Was er zu jeder Möglichkeit sagt, gerechnet und gesagt wie am Berg. ANNAHME (Nachtrag zu S8.2): Kommt bei zweien derselbe Satz heraus, dann ist ihm die merklich gefährlichere eine Stufe weniger geheuer. Hilfe holen und dableiben zählt nicht als Vergleich.
     /// </summary>
     private string[] Meinungen(Person p, IReadOnlyList<Moeglichkeit> alle, IReadOnlyList<double> gefahr, double grenze)
     {
         var aus = alle.Select((m, i) => Entscheidungstexte.Meinung(U.E, p, m, gefahr[i], grenze)).ToArray(); var je = (string[])aus.Clone();
-        for (int i = 0; i < aus.Length; i++) for (int k = 0; k < aus.Length; k++) if (alle[i].ZumZiel == alle[k].ZumZiel && je[i] == je[k] && gefahr[i] - gefahr[k] >= Merklich) aus[i] = Entscheidungstexte.Bedenklicher(je[i]);
+        for (int i = 0; i < aus.Length; i++) for (int k = 0; k < aus.Length; k++) if (alle[k].Art != Was.Warten && je[i] == je[k] && Heikler(alle[i], gefahr[i], alle[k], gefahr[k])) aus[i] = Entscheidungstexte.Bedenklicher(je[i]);
         return aus;
     }
 
