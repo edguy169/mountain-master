@@ -90840,10 +90840,25 @@
 "hoehe": 4507.0,
 "wichtig": "C",
 "routen": 1,
-"lat": -1.5,
-"lon": 29.45,
+"lat": -1.50615,
+"lon": 29.45036,
 "koord": "gut",
 "neu": false
+},
+{
+"id": "NEBEN_303_1_PUNKT_3_704_3704",
+"name": "Punkt 3.704",
+"hoehe": 3704.0,
+"wichtig": "C",
+"routen": 0,
+"lat": -1.458015,
+"lon": 29.485458,
+"koord": "gut",
+"neu": true,
+"nebengipfel_von": "OBJ_EAST_AFRICA_VIRUNGA_MOUNT_KARISIMBI",
+"schartenhoehe": 577,
+"benannt": false,
+"stueck": "303.1"
 }
 ]
 },
