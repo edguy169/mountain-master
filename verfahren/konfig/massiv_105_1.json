@@ -18,93 +18,125 @@
  "rgi": 15,
  "halbkugel": "N",
  "baumgrenze": 3700,
- "schneegrenze": 5150,
+ "schneegrenze": 5200,
  "hauptwind_grad": 269,
  "gestein": {
   "standard": "Gneis",
   "fest": 1,
-  "flaechen": []
+  "flaechen": [
+   {
+    "gestein": "Granit",
+    "fest": 2,
+    "umkreis": [
+     30.868,
+     79.035,
+     6500
+    ]
+   },
+   {
+    "gestein": "Granit",
+    "fest": 2,
+    "umkreis": [
+     30.868,
+     79.138,
+     4500
+    ]
+   },
+   {
+    "gestein": "Granit",
+    "fest": 2,
+    "umkreis": [
+     30.92,
+     79.593,
+     3000
+    ]
+   }
+  ]
  },
  "gipfel": [
   {
    "name": "Kamet",
-   "lat": 30.92,
-   "lon": 79.59333,
+   "lat": 30.91901,
+   "lon": 79.59222,
    "z": 7756,
    "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_KAMET",
-   "suche_m": 150
+   "suche_m": 40
   },
   {
    "name": "Abi Gamin",
-   "lat": 30.93,
-   "lon": 79.6,
+   "lat": 30.93253,
+   "lon": 79.59966,
    "z": 7355,
    "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_ABI_GAMIN",
-   "suche_m": 150
+   "suche_m": 40
   },
   {
    "name": "Mana Peak",
-   "lat": 30.88083,
-   "lon": 79.61583,
+   "lat": 30.88117,
+   "lon": 79.61422,
    "z": 7272,
    "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_MANA_PEAK",
-   "suche_m": 150
+   "suche_m": 40
   },
   {
    "name": "Chaukhamba I",
-   "lat": 30.74972,
-   "lon": 79.29111,
+   "lat": 30.75025,
+   "lon": 79.28862,
    "z": 7138,
    "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_CHAUKHAMBA_I",
-   "suche_m": 150
+   "suche_m": 40
   },
   {
    "name": "Thalay Sagar",
-   "lat": 30.85806,
-   "lon": 78.99722,
+   "lat": 30.86097,
+   "lon": 78.995,
    "z": 6904,
    "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_THALAY_SAGAR",
-   "suche_m": 150
+   "suche_m": 40
   },
   {
    "name": "Bhagirathi I",
-   "lat": 30.85275,
-   "lon": 79.14785,
+   "lat": 30.852176,
+   "lon": 79.149621,
    "z": 6856,
    "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_BHAGIRATHI_I",
-   "suche_m": 150
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 111 m neben der Kartenliste"
   },
   {
    "name": "Kedar Dome",
-   "lat": 30.81102,
-   "lon": 79.07711,
+   "lat": 30.810891,
+   "lon": 79.07746,
    "z": 6831,
    "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_KEDAR_DOME",
-   "suche_m": 150
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 50 m neben der Kartenliste"
   },
   {
    "name": "Meru Peak",
-   "lat": 30.86806,
-   "lon": 79.03222,
+   "lat": 30.86769,
+   "lon": 79.03324,
    "z": 6660,
    "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_MERU_PEAK",
-   "suche_m": 150
+   "suche_m": 40
   },
   {
    "name": "Nilkantha",
-   "lat": 30.7308,
-   "lon": 79.4044,
+   "lat": 30.73091,
+   "lon": 79.406449,
    "z": 6596,
    "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_NILKANTHA",
-   "suche_m": 150
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 31 m neben der Kartenliste"
   },
   {
    "name": "Shivling",
-   "lat": 30.87972,
-   "lon": 79.0625,
+   "lat": 30.879953,
+   "lon": 79.062799,
    "z": 6543,
    "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_SHIVLING",
-   "suche_m": 150
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 36 m neben der Kartenliste"
   },
   {
    "name": "Bhagirathi II",
@@ -112,27 +144,28 @@
    "lon": 79.13472,
    "z": 6512,
    "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_BHAGIRATHI_II",
-   "suche_m": 150
+   "suche_m": 40
   },
   {
    "name": "Bhagirathi III",
-   "lat": 30.87111,
-   "lon": 79.1325,
+   "lat": 30.871145,
+   "lon": 79.132523,
    "z": 6454,
    "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_BHAGIRATHI_III",
-   "suche_m": 150
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 58 m neben der Kartenliste"
   }
  ],
  "waende": [],
- "leichteste_frei": {},
+ "leichteste_frei": {
+  "Meru Peak, Ostwand 11": 4,
+  "e03a265": 4,
+  "e05a215": 4,
+  "e10a048": 5
+ },
  "gipfel_heben": true,
  "hinweise_hoehen": [
   "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
- ],
- "zu_pruefen": [
-  "gestein",
-  "baumgrenze",
-  "schneegrenze"
  ],
  "hma_kacheln": [
   537,
@@ -140,5 +173,2647 @@
   570,
   571
  ],
- "luecke_glatt": []
+ "luecke_glatt": [],
+ "gras_bis": 4500,
+ "grob_rand": [
+  0.2,
+  0.2,
+  0.2,
+  0.2
+ ],
+ "grenze_punkte": [
+  {
+   "name": "Gangotri",
+   "lat": 30.994,
+   "lon": 78.941,
+   "art": "tal"
+  },
+  {
+   "name": "Bhojbasa",
+   "lat": 30.951,
+   "lon": 79.05,
+   "art": "tal"
+  },
+  {
+   "name": "Gaumukh",
+   "lat": 30.927,
+   "lon": 79.079,
+   "art": "tal"
+  },
+  {
+   "name": "Chaturangi Mündung",
+   "lat": 30.908,
+   "lon": 79.107,
+   "art": "tal"
+  },
+  {
+   "name": "Chaturangi Mitte",
+   "lat": 30.903,
+   "lon": 79.18,
+   "art": "tal"
+  },
+  {
+   "name": "Chaturangi oben",
+   "lat": 30.905,
+   "lon": 79.25,
+   "art": "tal"
+  },
+  {
+   "name": "Arwa",
+   "lat": 30.868,
+   "lon": 79.42,
+   "art": "tal"
+  },
+  {
+   "name": "Ghastoli",
+   "lat": 30.862,
+   "lon": 79.475,
+   "art": "tal"
+  },
+  {
+   "name": "Saraswati Nord",
+   "lat": 30.9,
+   "lon": 79.495,
+   "art": "tal"
+  },
+  {
+   "name": "Pachhmi Kamet",
+   "lat": 30.905,
+   "lon": 79.535,
+   "art": "tal"
+  },
+  {
+   "name": "Abi Gamin Nordgletscher",
+   "lat": 30.965,
+   "lon": 79.59,
+   "art": "tal"
+  },
+  {
+   "name": "Tal nördlich des Raikana-Gletschers",
+   "lat": 30.968,
+   "lon": 79.64,
+   "art": "tal"
+  },
+  {
+   "name": "Raikana unten",
+   "lat": 30.943,
+   "lon": 79.724,
+   "art": "tal"
+  },
+  {
+   "name": "Purbi Kamet Mündung",
+   "lat": 30.87,
+   "lon": 79.783,
+   "art": "tal"
+  },
+  {
+   "name": "Banke oben",
+   "lat": 30.84,
+   "lon": 79.7,
+   "art": "tal"
+  },
+  {
+   "name": "Banke unten",
+   "lat": 30.803,
+   "lon": 79.648,
+   "art": "tal"
+  },
+  {
+   "name": "Nakthoni oben",
+   "lat": 30.815,
+   "lon": 79.585,
+   "art": "tal"
+  },
+  {
+   "name": "Nakthoni unten",
+   "lat": 30.818,
+   "lon": 79.53,
+   "art": "tal"
+  },
+  {
+   "name": "Saraswati Süd",
+   "lat": 30.818,
+   "lon": 79.492,
+   "art": "tal"
+  },
+  {
+   "name": "Mana Dorf",
+   "lat": 30.775,
+   "lon": 79.495,
+   "art": "tal"
+  },
+  {
+   "name": "Badrinath",
+   "lat": 30.744,
+   "lon": 79.493,
+   "art": "tal"
+  },
+  {
+   "name": "Alaknanda unten",
+   "lat": 30.685,
+   "lon": 79.51,
+   "art": "tal"
+  },
+  {
+   "name": "Khirao",
+   "lat": 30.695,
+   "lon": 79.4,
+   "art": "tal"
+  },
+  {
+   "name": "Chaukhamba Süd",
+   "lat": 30.69,
+   "lon": 79.27,
+   "art": "tal"
+  },
+  {
+   "name": "Kali Ganga",
+   "lat": 30.7,
+   "lon": 79.215,
+   "art": "tal"
+  },
+  {
+   "name": "Mandani",
+   "lat": 30.705,
+   "lon": 79.157,
+   "art": "tal"
+  },
+  {
+   "name": "Kedarnath Ost",
+   "lat": 30.705,
+   "lon": 79.1,
+   "art": "tal"
+  },
+  {
+   "name": "Kedarnath",
+   "lat": 30.735,
+   "lon": 79.067,
+   "art": "tal"
+  },
+  {
+   "name": "Khatling",
+   "lat": 30.815,
+   "lon": 78.95,
+   "art": "tal"
+  },
+  {
+   "name": "Rudugaira oben",
+   "lat": 30.93,
+   "lon": 78.905,
+   "art": "tal"
+  },
+  {
+   "name": "Rudugaira unten",
+   "lat": 30.975,
+   "lon": 78.92,
+   "art": "tal"
+  }
+ ],
+ "bild_teile": 16,
+ "wegpunkte_berichtigt": {
+  "ROUTE_SHIVLING_WEST_RIDGE_NORMAL_ROUTE|Basislager Tapovan": [
+   30.9101,
+   79.0744,
+   4300
+  ],
+  "ROUTE_SHIVLING_WEST_RIDGE_NORMAL_ROUTE|Lager am Westfuß": [
+   30.882663,
+   79.045069,
+   5100
+  ],
+  "ROUTE_SHIVLING_WEST_RIDGE_NORMAL_ROUTE|Biwak 5500 m": [
+   30.876629,
+   79.051676,
+   5500
+  ],
+  "ROUTE_SHIVLING_WEST_RIDGE_NORMAL_ROUTE|Biwak 5650 m": [
+   30.876659,
+   79.053662,
+   5650
+  ],
+  "ROUTE_SHIVLING_WEST_RIDGE_NORMAL_ROUTE|Biwak 5950 m": [
+   30.877144,
+   79.055953,
+   5950
+  ],
+  "ROUTE_SHIVLING_WEST_RIDGE_NORMAL_ROUTE|Unter dem Eisriegel": [
+   30.876559,
+   79.058998,
+   6180
+  ],
+  "ROUTE_SHIVLING_WEST_RIDGE_NORMAL_ROUTE|Plateau zwischen den Gipfeln": [
+   30.87722,
+   79.060972,
+   6300
+  ],
+  "ROUTE_SHIVLING_WEST_RIDGE_NORMAL_ROUTE|Gipfel Shivling": [
+   30.879953,
+   79.062799,
+   6543
+  ],
+  "MM_NEU_SHIVLING_NORDWAND_1987|Basislager Tapovan": [
+   30.9101,
+   79.0744,
+   4300
+  ],
+  "MM_NEU_SHIVLING_NORDWAND_1987|Fuß der Nordwandrinne": [
+   30.890181,
+   79.059037,
+   5000
+  ],
+  "MM_NEU_SHIVLING_NORDWAND_1987|Kleine Höhle": [
+   30.887676,
+   79.060447,
+   5300
+  ],
+  "MM_NEU_SHIVLING_NORDWAND_1987|Zweites Eisfeld": [
+   30.885701,
+   79.061115,
+   5600
+  ],
+  "MM_NEU_SHIVLING_NORDWAND_1987|Unter der Fels-Eis-Stufe": [
+   30.884893,
+   79.06134,
+   5800
+  ],
+  "MM_NEU_SHIVLING_NORDWAND_1987|Eisabsätze 6100 m": [
+   30.883365,
+   79.061685,
+   6100
+  ],
+  "MM_NEU_SHIVLING_NORDWAND_1987|Biwak über dem Kamin": [
+   30.881464,
+   79.061305,
+   6300
+  ],
+  "MM_NEU_SHIVLING_NORDWAND_1987|Gipfel Shivling": [
+   30.879953,
+   79.062799,
+   6543
+  ],
+  "ROUTE_SHIVLING_EAST_RIDGE|Fuß des Pfeilers": [
+   30.878261,
+   79.076325,
+   5350
+  ],
+  "ROUTE_SHIVLING_EAST_RIDGE|Gendarmen am Gratanfang": [
+   30.879416,
+   79.075152,
+   5440
+  ],
+  "ROUTE_SHIVLING_EAST_RIDGE|Ende des Helms": [
+   30.88017,
+   79.071267,
+   5600
+  ],
+  "ROUTE_SHIVLING_EAST_RIDGE|Kopf des großen Pfeilers": [
+   30.880359,
+   79.065824,
+   6200
+  ],
+  "ROUTE_SHIVLING_EAST_RIDGE|Fuß der Gipfelwand Ost": [
+   30.880076,
+   79.064993,
+   6300
+  ],
+  "ROUTE_SHIVLING_EAST_RIDGE|Kante über der Gipfelwand": [
+   30.879972,
+   79.064054,
+   6440
+  ],
+  "ROUTE_SHIVLING_EAST_RIDGE|Gipfel Shivling": [
+   30.879953,
+   79.062799,
+   6543
+  ],
+  "ROUTE_SHIVLING_NORTH_PILLAR_JAPANESE_ROUTE|Basislager Tapovan": [
+   30.9101,
+   79.0744,
+   4300
+  ],
+  "ROUTE_SHIVLING_NORTH_PILLAR_JAPANESE_ROUTE|Fuß des Nordpfeilers": [
+   30.89014,
+   79.068347,
+   5220
+  ],
+  "ROUTE_SHIVLING_NORTH_PILLAR_JAPANESE_ROUTE|Biegung am Pfeiler": [
+   30.883674,
+   79.064293,
+   6000
+  ],
+  "ROUTE_SHIVLING_NORTH_PILLAR_JAPANESE_ROUTE|Unter der Gipfelwand": [
+   30.883107,
+   79.062527,
+   6150
+  ],
+  "ROUTE_SHIVLING_NORTH_PILLAR_JAPANESE_ROUTE|Fuß der Rampe": [
+   30.882096,
+   79.061292,
+   6250
+  ],
+  "ROUTE_SHIVLING_NORTH_PILLAR_JAPANESE_ROUTE|Obere Schneefelder": [
+   30.880748,
+   79.061633,
+   6400
+  ],
+  "ROUTE_SHIVLING_NORTH_PILLAR_JAPANESE_ROUTE|Gipfel Shivling": [
+   30.879953,
+   79.062799,
+   6543
+  ],
+  "ROUTE_SHIVLING_NORTHEAST_FACE|Basislager Tapovan": [
+   30.9101,
+   79.0744,
+   4300
+  ],
+  "ROUTE_SHIVLING_NORTHEAST_FACE|Fuß der Nordostwand": [
+   30.889268,
+   79.070352,
+   5075
+  ],
+  "ROUTE_SHIVLING_NORTHEAST_FACE|Über dem Felsriegel": [
+   30.887097,
+   79.069977,
+   5225
+  ],
+  "ROUTE_SHIVLING_NORTHEAST_FACE|Eisfeld unten": [
+   30.885377,
+   79.069594,
+   5500
+  ],
+  "ROUTE_SHIVLING_NORTHEAST_FACE|Eisfeld oben": [
+   30.883441,
+   79.066808,
+   6000
+  ],
+  "ROUTE_SHIVLING_NORTHEAST_FACE|Fuß der oberen Wand": [
+   30.880627,
+   79.06561,
+   6250
+  ],
+  "ROUTE_SHIVLING_NORTHEAST_FACE|Ostgrat oben": [
+   30.880061,
+   79.063948,
+   6450
+  ],
+  "ROUTE_SHIVLING_NORTHEAST_FACE|Gipfel Shivling": [
+   30.879953,
+   79.062799,
+   6543
+  ],
+  "ROUTE_SHIVLING_SHIVA_S_LINE|Basislager Tapovan": [
+   30.9101,
+   79.0744,
+   4300
+  ],
+  "ROUTE_SHIVLING_SHIVA_S_LINE|Fuß der Zustiegsrinne": [
+   30.889174,
+   79.070145,
+   5100
+  ],
+  "ROUTE_SHIVLING_SHIVA_S_LINE|Felsbeginn am Pfeiler": [
+   30.885542,
+   79.068544,
+   5600
+  ],
+  "ROUTE_SHIVLING_SHIVA_S_LINE|Lagerplatz 5900 m": [
+   30.884332,
+   79.066058,
+   5900
+  ],
+  "ROUTE_SHIVLING_SHIVA_S_LINE|Biegung am Pfeiler": [
+   30.883674,
+   79.064293,
+   6000
+  ],
+  "ROUTE_SHIVLING_SHIVA_S_LINE|Unter der Gipfelwand": [
+   30.883107,
+   79.062527,
+   6150
+  ],
+  "ROUTE_SHIVLING_SHIVA_S_LINE|Stand in der Gipfelwand": [
+   30.882481,
+   79.062958,
+   6250
+  ],
+  "ROUTE_SHIVLING_SHIVA_S_LINE|Kleines Dach": [
+   30.881384,
+   79.061934,
+   6360
+  ],
+  "ROUTE_SHIVLING_SHIVA_S_LINE|Gipfel Shivling": [
+   30.879953,
+   79.062799,
+   6543
+  ],
+  "ROUTE_SHIVLING_SHIVA_S_ICE|Basislager Tapovan": [
+   30.9101,
+   79.0744,
+   4300
+  ],
+  "ROUTE_SHIVLING_SHIVA_S_ICE|Fuß der Zustiegsrinne": [
+   30.889174,
+   79.070145,
+   5100
+  ],
+  "ROUTE_SHIVLING_SHIVA_S_ICE|Depot 5500 m": [
+   30.886075,
+   79.068011,
+   5500
+  ],
+  "ROUTE_SHIVLING_SHIVA_S_ICE|Über den Eisseillängen": [
+   30.885689,
+   79.066345,
+   5700
+  ],
+  "ROUTE_SHIVLING_SHIVA_S_ICE|Ende der Fixseile": [
+   30.884321,
+   79.065326,
+   5900
+  ],
+  "ROUTE_SHIVLING_SHIVA_S_ICE|Biegung am Pfeiler": [
+   30.883674,
+   79.064293,
+   6000
+  ],
+  "ROUTE_SHIVLING_SHIVA_S_ICE|Unter der Gipfelwand": [
+   30.883107,
+   79.062527,
+   6150
+  ],
+  "ROUTE_SHIVLING_SHIVA_S_ICE|Fuß der Rampe": [
+   30.882096,
+   79.061292,
+   6250
+  ],
+  "ROUTE_SHIVLING_SHIVA_S_ICE|Obere Schneefelder": [
+   30.880748,
+   79.061633,
+   6400
+  ],
+  "ROUTE_SHIVLING_SHIVA_S_ICE|Gipfel Shivling": [
+   30.879953,
+   79.062799,
+   6543
+  ],
+  "ROUTE_SHIVLING_NORTH_FACE_TO_NORTHWEST_RIDGE|Basislager Tapovan": [
+   30.9101,
+   79.0744,
+   4300
+  ],
+  "ROUTE_SHIVLING_NORTH_FACE_TO_NORTHWEST_RIDGE|Lager 1 am Wandfuß": [
+   30.894826,
+   79.056014,
+   4750
+  ],
+  "ROUTE_SHIVLING_NORTH_FACE_TO_NORTHWEST_RIDGE|Ende der Spaltenzone": [
+   30.889064,
+   79.056758,
+   5100
+  ],
+  "ROUTE_SHIVLING_NORTH_FACE_TO_NORTHWEST_RIDGE|Erster Felsriegel": [
+   30.886559,
+   79.058169,
+   5400
+  ],
+  "ROUTE_SHIVLING_NORTH_FACE_TO_NORTHWEST_RIDGE|Lager 2 im Trichter": [
+   30.885131,
+   79.059139,
+   5650
+  ],
+  "ROUTE_SHIVLING_NORTH_FACE_TO_NORTHWEST_RIDGE|Hängebiwak 6070 m": [
+   30.881889,
+   79.059518,
+   6070
+  ],
+  "ROUTE_SHIVLING_NORTH_FACE_TO_NORTHWEST_RIDGE|Lager 3 über den Seracs": [
+   30.880993,
+   79.059955,
+   6200
+  ],
+  "ROUTE_SHIVLING_NORTH_FACE_TO_NORTHWEST_RIDGE|Gipfel Shivling": [
+   30.879953,
+   79.062799,
+   6543
+  ],
+  "MM_NEU_SHIVLING_SUEDTIROLER_START|Basislager Tapovan": [
+   30.9101,
+   79.0744,
+   4300
+  ],
+  "MM_NEU_SHIVLING_SUEDTIROLER_START|Biwak 4700 m": [
+   30.898434,
+   79.074039,
+   4700
+  ],
+  "MM_NEU_SHIVLING_SUEDTIROLER_START|Fuß des Nordostpfeilers": [
+   30.889268,
+   79.070352,
+   5075
+  ],
+  "MM_NEU_SHIVLING_SUEDTIROLER_START|Lagerplatz 5900 m": [
+   30.884332,
+   79.066058,
+   5900
+  ],
+  "MM_NEU_SHIVLING_SUEDTIROLER_START|Biegung am Pfeiler": [
+   30.883674,
+   79.064293,
+   6000
+  ],
+  "MM_NEU_SHIVLING_SUEDTIROLER_START|Unter der Gipfelwand": [
+   30.883107,
+   79.062527,
+   6150
+  ],
+  "MM_NEU_SHIVLING_SUEDTIROLER_START|Fuß der Rampe": [
+   30.882096,
+   79.061292,
+   6250
+  ],
+  "MM_NEU_SHIVLING_SUEDTIROLER_START|Obere Schneefelder": [
+   30.880748,
+   79.061633,
+   6400
+  ],
+  "MM_NEU_SHIVLING_SUEDTIROLER_START|Gipfel Shivling": [
+   30.879953,
+   79.062799,
+   6543
+  ],
+  "MM_NEU_SHIVLING_WESTGIPFEL_SO|Kirti-Gletscher unter der Rinne": [
+   30.868992,
+   79.068524,
+   5100
+  ],
+  "MM_NEU_SHIVLING_WESTGIPFEL_SO|Biwak unter dem Dach": [
+   30.87209,
+   79.065403,
+   5450
+  ],
+  "MM_NEU_SHIVLING_WESTGIPFEL_SO|Lager am Bergschrund": [
+   30.873621,
+   79.06386,
+   5750
+  ],
+  "MM_NEU_SHIVLING_WESTGIPFEL_SO|Zackiger Gendarm": [
+   30.876106,
+   79.061356,
+   6100
+  ],
+  "MM_NEU_SHIVLING_WESTGIPFEL_SO|Über dem glatten Wulst": [
+   30.876821,
+   79.060636,
+   6300
+  ],
+  "MM_NEU_SHIVLING_WESTGIPFEL_SO|Südwestgipfel": [
+   30.87774,
+   79.05971,
+   6454
+  ],
+  "MM_NEU_SHIVLING_SHIVAS_RIDGE|Einstieg Shivas Grat": [
+   30.861842,
+   79.052184,
+   5000
+  ],
+  "MM_NEU_SHIVLING_SHIVAS_RIDGE|Mitte Shivas Grat": [
+   30.864891,
+   79.050972,
+   5200
+  ],
+  "MM_NEU_SHIVLING_SHIVAS_RIDGE|Ende Shivas Grat": [
+   30.866119,
+   79.054607,
+   5400
+  ],
+  "Basislager Tapovan": [
+   30.9101,
+   79.0744,
+   4300
+  ],
+  "ROUTE_MERU_PEAK_MERU_SOUTH_SOUTHEAST_RIDGE|Lager 1 am Kirti-Bamak": [
+   30.848918,
+   79.044603,
+   4870
+  ],
+  "ROUTE_MERU_PEAK_MERU_SOUTH_SOUTHEAST_RIDGE|Lager 2 auf der Schulter": [
+   30.85312,
+   79.042113,
+   5400
+  ],
+  "ROUTE_MERU_PEAK_MERU_SOUTH_SOUTHEAST_RIDGE|Lager 3": [
+   30.856223,
+   79.038495,
+   5975
+  ],
+  "ROUTE_MERU_PEAK_MERU_SOUTH_SOUTHEAST_RIDGE|Lager am Gratknoten": [
+   30.861434,
+   79.037134,
+   6180
+  ],
+  "ROUTE_MERU_PEAK_MERU_SOUTH_SOUTHEAST_RIDGE|Lager 4": [
+   30.863211,
+   79.03532,
+   6370
+  ],
+  "ROUTE_MERU_PEAK_MERU_SOUTH_SOUTHEAST_RIDGE|Gipfel Meru Süd": [
+   30.86769,
+   79.03324,
+   6660
+  ],
+  "ROUTE_MERU_PEAK_MERU_CENTRAL_SHANGRI_LA|Wandfuß Nordost": [
+   30.872889,
+   79.042966,
+   5430
+  ],
+  "ROUTE_MERU_PEAK_MERU_CENTRAL_SHANGRI_LA|Felsschulter, Hängezeltlager": [
+   30.870964,
+   79.040914,
+   5600
+  ],
+  "ROUTE_MERU_PEAK_MERU_CENTRAL_SHANGRI_LA|Über der Felswand": [
+   30.87066,
+   79.038724,
+   5750
+  ],
+  "ROUTE_MERU_PEAK_MERU_CENTRAL_SHANGRI_LA|Enger Eishals": [
+   30.869809,
+   79.036127,
+   6050
+  ],
+  "ROUTE_MERU_PEAK_MERU_CENTRAL_SHANGRI_LA|Unter dem Grat": [
+   30.872204,
+   79.033463,
+   6250
+  ],
+  "ROUTE_MERU_PEAK_MERU_CENTRAL_SHANGRI_LA|Ausstieg auf den Grat": [
+   30.872197,
+   79.033045,
+   6370
+  ],
+  "ROUTE_MERU_PEAK_MERU_CENTRAL_SHANGRI_LA|Gipfel Meru Central": [
+   30.87182,
+   79.03211,
+   6528
+  ],
+  "ROUTE_MERU_PEAK_MERU_CENTRAL_SHARK_S_FIN_NORTHEAST_PILLAR|Wandfuß Nordost": [
+   30.872889,
+   79.042966,
+   5430
+  ],
+  "ROUTE_MERU_PEAK_MERU_CENTRAL_SHARK_S_FIN_NORTHEAST_PILLAR|Ende des Eishangs": [
+   30.870935,
+   79.039032,
+   5650
+  ],
+  "ROUTE_MERU_PEAK_MERU_CENTRAL_SHARK_S_FIN_NORTHEAST_PILLAR|Beginn der Flosse": [
+   30.872123,
+   79.034093,
+   6050
+  ],
+  "ROUTE_MERU_PEAK_MERU_CENTRAL_SHARK_S_FIN_NORTHEAST_PILLAR|Kristall-Seillänge": [
+   30.872112,
+   79.033361,
+   6300
+  ],
+  "ROUTE_MERU_PEAK_MERU_CENTRAL_SHARK_S_FIN_NORTHEAST_PILLAR|Unter dem Gipfelgrat": [
+   30.87165,
+   79.032638,
+   6420
+  ],
+  "ROUTE_MERU_PEAK_MERU_CENTRAL_SHARK_S_FIN_NORTHEAST_PILLAR|Gipfel Meru Central": [
+   30.87182,
+   79.03211,
+   6528
+  ],
+  "ROUTE_MERU_PEAK_MERU_CENTRAL_NORTHEAST_FACE_VARIATION|Lager 1": [
+   30.874628,
+   79.044604,
+   5300
+  ],
+  "ROUTE_MERU_PEAK_MERU_CENTRAL_NORTHEAST_FACE_VARIATION|Rechts der Felsrippe": [
+   30.870476,
+   79.038519,
+   5800
+  ],
+  "ROUTE_MERU_PEAK_MERU_CENTRAL_NORTHEAST_FACE_VARIATION|Über der Mixedwand": [
+   30.872217,
+   79.0343,
+   6000
+  ],
+  "ROUTE_MERU_PEAK_MERU_CENTRAL_NORTHEAST_FACE_VARIATION|Obere Hänge": [
+   30.872197,
+   79.033045,
+   6370
+  ],
+  "ROUTE_MERU_PEAK_MERU_CENTRAL_NORTHEAST_FACE_VARIATION|Gipfel Meru Central": [
+   30.87182,
+   79.03211,
+   6528
+  ],
+  "MM_NEU_MERU_FILKUV|Wandfuß Nordost": [
+   30.872889,
+   79.042966,
+   5430
+  ],
+  "MM_NEU_MERU_FILKUV|Höchster Punkt vor der Kopfwand": [
+   30.870358,
+   79.036639,
+   5900
+  ],
+  "MM_NEU_MERU_FILKUV|Über der Mixedwand": [
+   30.872217,
+   79.0343,
+   6000
+  ],
+  "MM_NEU_MERU_FILKUV|Obere Hänge": [
+   30.872197,
+   79.033045,
+   6370
+  ],
+  "MM_NEU_MERU_FILKUV|Gipfel Meru Central": [
+   30.87182,
+   79.03211,
+   6528
+  ],
+  "ROUTE_MERU_PEAK_MERU_SOUTH_NORTHEAST_FACE_DIRECT|Wandfuß Nordost": [
+   30.872889,
+   79.042966,
+   5430
+  ],
+  "ROUTE_MERU_PEAK_MERU_SOUTH_NORTHEAST_FACE_DIRECT|Quergang nach links": [
+   30.870407,
+   79.039879,
+   5650
+  ],
+  "ROUTE_MERU_PEAK_MERU_SOUTH_NORTHEAST_FACE_DIRECT|Großes Schneefeld": [
+   30.869404,
+   79.039168,
+   5800
+  ],
+  "ROUTE_MERU_PEAK_MERU_SOUTH_NORTHEAST_FACE_DIRECT|Fuß der Gipfelwand": [
+   30.868556,
+   79.03678,
+   6100
+  ],
+  "ROUTE_MERU_PEAK_MERU_SOUTH_NORTHEAST_FACE_DIRECT|Ausstieg am Grat": [
+   30.868861,
+   79.033113,
+   6600
+  ],
+  "ROUTE_MERU_PEAK_MERU_SOUTH_NORTHEAST_FACE_DIRECT|Gipfel Meru Süd": [
+   30.86769,
+   79.03324,
+   6660
+  ],
+  "ROUTE_MERU_PEAK_MERU_SOUTH_KUNDALINI_EAST_FACE|Fuß der Ostwand": [
+   30.862567,
+   79.052378,
+   5030
+  ],
+  "ROUTE_MERU_PEAK_MERU_SOUTH_KUNDALINI_EAST_FACE|Wand Mitte": [
+   30.863667,
+   79.041585,
+   5785
+  ],
+  "ROUTE_MERU_PEAK_MERU_SOUTH_KUNDALINI_EAST_FACE|Ostwand oben": [
+   30.865466,
+   79.035274,
+   6375
+  ],
+  "ROUTE_MERU_PEAK_MERU_SOUTH_KUNDALINI_EAST_FACE|Gipfel Meru Süd": [
+   30.86769,
+   79.03324,
+   6660
+  ],
+  "ROUTE_MERU_PEAK_MERU_SOUTH_GOLDFISH_SOUTHEAST_FACE|Lager 1 am Kirti-Bamak": [
+   30.848918,
+   79.044603,
+   4870
+  ],
+  "ROUTE_MERU_PEAK_MERU_SOUTH_GOLDFISH_SOUTHEAST_FACE|Lager 2 unter dem Ostsüdostsporn": [
+   30.859137,
+   79.040318,
+   5800
+  ],
+  "ROUTE_MERU_PEAK_MERU_SOUTH_GOLDFISH_SOUTHEAST_FACE|Über der ersten Felsbarriere": [
+   30.862814,
+   79.038884,
+   6150
+  ],
+  "ROUTE_MERU_PEAK_MERU_SOUTH_GOLDFISH_SOUTHEAST_FACE|Biwak am Schneepilz": [
+   30.863675,
+   79.036147,
+   6400
+  ],
+  "ROUTE_MERU_PEAK_MERU_SOUTH_GOLDFISH_SOUTHEAST_FACE|Auf dem Grat": [
+   30.865543,
+   79.034436,
+   6450
+  ],
+  "ROUTE_MERU_PEAK_MERU_SOUTH_GOLDFISH_SOUTHEAST_FACE|Mittlerer Gipfelpunkt": [
+   30.867065,
+   79.033673,
+   6600
+  ],
+  "MM_NEU_MERU_WESTWAND|Fuß der Westwand": [
+   30.868658,
+   79.019836,
+   5530
+  ],
+  "MM_NEU_MERU_WESTWAND|Wand oben": [
+   30.870042,
+   79.027756,
+   6070
+  ],
+  "MM_NEU_MERU_WESTWAND|Nordwestgrat": [
+   30.871988,
+   79.031167,
+   6460
+  ],
+  "MM_NEU_MERU_NORD_1980|Lager 1 unter der Nordostwand": [
+   30.89224,
+   79.046025,
+   4900
+  ],
+  "MM_NEU_MERU_NORD_1980|Fuß der Felswand": [
+   30.885342,
+   79.037274,
+   5100
+  ],
+  "MM_NEU_MERU_NORD_1980|Lager 2 am Nordgratsattel": [
+   30.880529,
+   79.029214,
+   5900
+  ],
+  "MM_NEU_MERU_NORD_1980|Schneeflanke an der Ostseite": [
+   30.877917,
+   79.029477,
+   6200
+  ],
+  "MM_NEU_MERU_NORD_1980|Gipfel Meru Nord": [
+   30.87475,
+   79.02912,
+   6476
+  ],
+  "ATTEMPT_MERU_PEAK_2004_059|Wandfuß Nordost": [
+   30.872889,
+   79.042966,
+   5430
+  ],
+  "ATTEMPT_MERU_PEAK_2004_059|Schneerampe": [
+   30.870476,
+   79.038519,
+   5800
+  ],
+  "ATTEMPT_MERU_PEAK_2004_059|Umkehrpunkt": [
+   30.872123,
+   79.034093,
+   6050
+  ],
+  "ATTEMPT_MERU_PEAK_2008_060|Wandfuß Nordost": [
+   30.872889,
+   79.042966,
+   5430
+  ],
+  "ATTEMPT_MERU_PEAK_2008_060|Ende des Eishangs": [
+   30.870935,
+   79.039032,
+   5650
+  ],
+  "ATTEMPT_MERU_PEAK_2008_060|Beginn der Flosse": [
+   30.872123,
+   79.034093,
+   6050
+  ],
+  "ATTEMPT_MERU_PEAK_2008_060|Umkehrpunkt 2008": [
+   30.871928,
+   79.033155,
+   6330
+  ],
+  "MM_NEU_MERU_NORD_1980|Vorgeschobenes Lager am Meru-Gletscher": [
+   30.904089,
+   79.060116,
+   4600
+  ],
+  "ROUTE_THALAY_SAGAR_NORTHWEST_COULOIR_AND_RIDGE_FIRST_ASCENT_ROUTE|Fuß des Westcouloirs": [
+   30.863955,
+   78.983961,
+   5500
+  ],
+  "ROUTE_THALAY_SAGAR_NORTHWEST_COULOIR_AND_RIDGE_FIRST_ASCENT_ROUTE|Couloir Mitte": [
+   30.861385,
+   78.986942,
+   5850
+  ],
+  "ROUTE_THALAY_SAGAR_NORTHWEST_COULOIR_AND_RIDGE_FIRST_ASCENT_ROUTE|Lager 2 am Grat": [
+   30.856873,
+   78.986828,
+   6200
+  ],
+  "ROUTE_THALAY_SAGAR_NORTHWEST_COULOIR_AND_RIDGE_FIRST_ASCENT_ROUTE|Schneekuppe auf der Südseite": [
+   30.857347,
+   78.988282,
+   6260
+  ],
+  "ROUTE_THALAY_SAGAR_NORTHWEST_COULOIR_AND_RIDGE_FIRST_ASCENT_ROUTE|Messerscharfer Westgrat": [
+   30.858727,
+   78.991792,
+   6500
+  ],
+  "ROUTE_THALAY_SAGAR_NORTHWEST_COULOIR_AND_RIDGE_FIRST_ASCENT_ROUTE|Unter dem Gipfelaufbau": [
+   30.859238,
+   78.992523,
+   6600
+  ],
+  "ROUTE_THALAY_SAGAR_NORTHWEST_COULOIR_AND_RIDGE_FIRST_ASCENT_ROUTE|Gipfel Thalay Sagar": [
+   30.86097,
+   78.995,
+   6904
+  ],
+  "ROUTE_THALAY_SAGAR_NORTHEAST_RIDGE_CZOKDOESETHGUIDALNESHEIMSKOREK|Vorgeschobenes Lager unter der Nordwand": [
+   30.867539,
+   78.982422,
+   5330
+  ],
+  "ROUTE_THALAY_SAGAR_NORTHEAST_RIDGE_CZOKDOESETHGUIDALNESHEIMSKOREK|Bergschrund am Nordostpfeiler": [
+   30.868037,
+   78.997052,
+   6000
+  ],
+  "ROUTE_THALAY_SAGAR_NORTHEAST_RIDGE_CZOKDOESETHGUIDALNESHEIMSKOREK|Überhängende Ecke": [
+   30.864351,
+   78.99786,
+   6250
+  ],
+  "ROUTE_THALAY_SAGAR_NORTHEAST_RIDGE_CZOKDOESETHGUIDALNESHEIMSKOREK|Stufe unter der Gipfelwand": [
+   30.862249,
+   78.997464,
+   6550
+  ],
+  "ROUTE_THALAY_SAGAR_NORTHEAST_RIDGE_CZOKDOESETHGUIDALNESHEIMSKOREK|Biwak unter dem schwarzen Fels": [
+   30.862333,
+   78.996524,
+   6650
+  ],
+  "ROUTE_THALAY_SAGAR_NORTHEAST_RIDGE_CZOKDOESETHGUIDALNESHEIMSKOREK|Gipfel Thalay Sagar": [
+   30.86097,
+   78.995,
+   6904
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_FACE_AUSTRALIAN_ROUTE|Vorgeschobenes Lager unter der Nordwand": [
+   30.867539,
+   78.982422,
+   5330
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_FACE_AUSTRALIAN_ROUTE|Spitze des großen Eiskegels": [
+   30.867003,
+   78.994354,
+   5930
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_FACE_AUSTRALIAN_ROUTE|Einstieg Zentralcouloir": [
+   30.865642,
+   78.99386,
+   6120
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_FACE_AUSTRALIAN_ROUTE|Steile Wasserfalleisstufe": [
+   30.864929,
+   78.994397,
+   6280
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_FACE_AUSTRALIAN_ROUTE|Unter dem Schieferband": [
+   30.86384,
+   78.994002,
+   6450
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_FACE_AUSTRALIAN_ROUTE|Ausstieg in die Gipfelfirne": [
+   30.862405,
+   78.994824,
+   6750
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_FACE_AUSTRALIAN_ROUTE|Gipfel Thalay Sagar": [
+   30.86097,
+   78.995,
+   6904
+  ],
+  "ROUTE_THALAY_SAGAR_NORTHEAST_FACE_TO_SOUTHEAST_RIDGE_DUTCH_ROUTE|Vorgeschobenes Lager unter der Nordwand": [
+   30.867539,
+   78.982422,
+   5330
+  ],
+  "ROUTE_THALAY_SAGAR_NORTHEAST_FACE_TO_SOUTHEAST_RIDGE_DUTCH_ROUTE|Fuß der Anstiegsrinne": [
+   30.865362,
+   79.010806,
+   5420
+  ],
+  "ROUTE_THALAY_SAGAR_NORTHEAST_FACE_TO_SOUTHEAST_RIDGE_DUTCH_ROUTE|Sattel unter dem Nordostsporn": [
+   30.862942,
+   79.005942,
+   5900
+  ],
+  "ROUTE_THALAY_SAGAR_NORTHEAST_FACE_TO_SOUTHEAST_RIDGE_DUTCH_ROUTE|Überhängender Granitgürtel": [
+   30.860739,
+   78.998859,
+   6500
+  ],
+  "ROUTE_THALAY_SAGAR_NORTHEAST_FACE_TO_SOUTHEAST_RIDGE_DUTCH_ROUTE|Biwak unter senkrechtem Fels": [
+   30.860178,
+   78.99767,
+   6600
+  ],
+  "ROUTE_THALAY_SAGAR_NORTHEAST_FACE_TO_SOUTHEAST_RIDGE_DUTCH_ROUTE|Zweites Biwak": [
+   30.860012,
+   78.996647,
+   6700
+  ],
+  "ROUTE_THALAY_SAGAR_NORTHEAST_FACE_TO_SOUTHEAST_RIDGE_DUTCH_ROUTE|Gipfel Thalay Sagar": [
+   30.86097,
+   78.995,
+   6904
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_FACE_HIGH_TENSION|Vorgeschobenes Lager unter der Nordwand": [
+   30.867539,
+   78.982422,
+   5330
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_FACE_HIGH_TENSION|Einstieg High Tension": [
+   30.8668,
+   78.992894,
+   5830
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_FACE_HIGH_TENSION|Ende des Zustiegspfeilers": [
+   30.864996,
+   78.992932,
+   6150
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_FACE_HIGH_TENSION|Erste technische Zone": [
+   30.863467,
+   78.993173,
+   6420
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_FACE_HIGH_TENSION|Kopfwand": [
+   30.863094,
+   78.994293,
+   6600
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_FACE_HIGH_TENSION|Quergang nach rechts": [
+   30.862233,
+   78.994437,
+   6780
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_FACE_HIGH_TENSION|Gipfel Thalay Sagar": [
+   30.86097,
+   78.995,
+   6904
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_FACE_ONE_WAY_TICKET|Vorgeschobenes Lager unter der Nordwand": [
+   30.867539,
+   78.982422,
+   5330
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_FACE_ONE_WAY_TICKET|Einstieg One Way Ticket": [
+   30.869255,
+   78.996516,
+   5820
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_FACE_ONE_WAY_TICKET|Steileisstufe": [
+   30.865692,
+   78.995864,
+   6200
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_FACE_ONE_WAY_TICKET|Ausstiegsmixed": [
+   30.863197,
+   78.995408,
+   6600
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_FACE_ONE_WAY_TICKET|Gipfel Thalay Sagar": [
+   30.86097,
+   78.995,
+   6904
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_BUTTRESS_MOVEABLE_FEAST|Vorgeschobenes Lager unter der Nordwand": [
+   30.867539,
+   78.982422,
+   5330
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_BUTTRESS_MOVEABLE_FEAST|Einstieg Nordpfeiler": [
+   30.869839,
+   78.99691,
+   5750
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_BUTTRESS_MOVEABLE_FEAST|Erste senkrechte Felsstufe": [
+   30.868757,
+   78.996932,
+   5900
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_BUTTRESS_MOVEABLE_FEAST|Beginn der Mixedlängen": [
+   30.867563,
+   78.998398,
+   6100
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_BUTTRESS_MOVEABLE_FEAST|Unter der Kopfwand": [
+   30.863813,
+   78.996465,
+   6450
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_BUTTRESS_MOVEABLE_FEAST|Unter dem Gipfelriegel": [
+   30.862781,
+   78.995805,
+   6650
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_BUTTRESS_MOVEABLE_FEAST|Über dem Schieferriegel": [
+   30.862036,
+   78.995425,
+   6800
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_BUTTRESS_MOVEABLE_FEAST|Gipfel Thalay Sagar": [
+   30.86097,
+   78.995,
+   6904
+  ],
+  "MM_NEU_THALAY_SAGAR_UNGARN_1991|Vorgeschobenes Lager unter der Nordwand": [
+   30.867539,
+   78.982422,
+   5330
+  ],
+  "MM_NEU_THALAY_SAGAR_UNGARN_1991|Einstieg Ungarnroute": [
+   30.865407,
+   78.990309,
+   5850
+  ],
+  "MM_NEU_THALAY_SAGAR_UNGARN_1991|Eisfeld rechts": [
+   30.864216,
+   78.992263,
+   6250
+  ],
+  "MM_NEU_THALAY_SAGAR_UNGARN_1991|Unter dem Schieferband rechts": [
+   30.862807,
+   78.993147,
+   6580
+  ],
+  "MM_NEU_THALAY_SAGAR_UNGARN_1991|Gipfel Thalay Sagar": [
+   30.86097,
+   78.995,
+   6904
+  ],
+  "MM_NEU_THALAY_SAGAR_SUEDROUTE_1992|Vorgeschobenes Lager am Phating-Gletscher": [
+   30.826058,
+   78.994997,
+   4460
+  ],
+  "MM_NEU_THALAY_SAGAR_SUEDROUTE_1992|Südgletscher": [
+   30.844484,
+   78.996496,
+   5320
+  ],
+  "MM_NEU_THALAY_SAGAR_SUEDROUTE_1992|Fuß der Gipfelwand Süd": [
+   30.853305,
+   78.995267,
+   5900
+  ],
+  "MM_NEU_THALAY_SAGAR_SUEDROUTE_1992|Lager 3 im 60-Grad-Hang": [
+   30.857184,
+   78.994849,
+   6300
+  ],
+  "MM_NEU_THALAY_SAGAR_SUEDROUTE_1992|Ende der Mixedlängen": [
+   30.858226,
+   78.994779,
+   6500
+  ],
+  "MM_NEU_THALAY_SAGAR_SUEDROUTE_1992|Obere Schneehänge": [
+   30.859355,
+   78.994804,
+   6650
+  ],
+  "MM_NEU_THALAY_SAGAR_SUEDROUTE_1992|Kante zwischen Nord- und Südwand": [
+   30.860185,
+   78.994387,
+   6800
+  ],
+  "MM_NEU_THALAY_SAGAR_SUEDROUTE_1992|Gipfel Thalay Sagar": [
+   30.86097,
+   78.995,
+   6904
+  ],
+  "MM_NEU_THALAY_SAGAR_BULGAREN_2003|Vorgeschobenes Lager unter der Nordwand": [
+   30.867539,
+   78.982422,
+   5330
+  ],
+  "MM_NEU_THALAY_SAGAR_BULGAREN_2003|Französisches Vorlager": [
+   30.867934,
+   78.984609,
+   5400
+  ],
+  "MM_NEU_THALAY_SAGAR_BULGAREN_2003|Einstieg Bulgarenroute": [
+   30.864033,
+   78.988978,
+   5830
+  ],
+  "MM_NEU_THALAY_SAGAR_BULGAREN_2003|Ende der Fixseile": [
+   30.862996,
+   78.991928,
+   6400
+  ],
+  "MM_NEU_THALAY_SAGAR_BULGAREN_2003|Beginn der Schieferlängen": [
+   30.862652,
+   78.992411,
+   6540
+  ],
+  "MM_NEU_THALAY_SAGAR_BULGAREN_2003|Schulter": [
+   30.861997,
+   78.99285,
+   6700
+  ],
+  "MM_NEU_THALAY_SAGAR_BULGAREN_2003|Gipfel Thalay Sagar": [
+   30.86097,
+   78.995,
+   6904
+  ],
+  "MM_NEU_THALAY_SAGAR_HARVEST_MOON|Vorgeschobenes Lager": [
+   30.867533,
+   78.982004,
+   5300
+  ],
+  "MM_NEU_THALAY_SAGAR_HARVEST_MOON|Lager vor dem ersten Pfeiler": [
+   30.862293,
+   78.987342,
+   5800
+  ],
+  "MM_NEU_THALAY_SAGAR_HARVEST_MOON|Ende des Halbmondrisses": [
+   30.861769,
+   78.988398,
+   5950
+  ],
+  "MM_NEU_THALAY_SAGAR_HARVEST_MOON|Fuß des Bananenrisses": [
+   30.860606,
+   78.98905,
+   6200
+  ],
+  "MM_NEU_THALAY_SAGAR_HARVEST_MOON|Lager 2 an der Schlüsselstelle": [
+   30.858384,
+   78.991188,
+   6400
+  ],
+  "MM_NEU_THALAY_SAGAR_HARVEST_MOON|Ursprungsroute am schwarzen Band": [
+   30.860534,
+   78.993242,
+   6750
+  ],
+  "MM_NEU_THALAY_SAGAR_HARVEST_MOON|Gipfel Thalay Sagar": [
+   30.86097,
+   78.995,
+   6904
+  ],
+  "MM_NEU_THALAY_SAGAR_KOREA_2006|Lager 1 unter der Nordwand": [
+   30.869508,
+   78.987191,
+   5400
+  ],
+  "MM_NEU_THALAY_SAGAR_KOREA_2006|Lager 2 in der Wand": [
+   30.867785,
+   78.992456,
+   5600
+  ],
+  "MM_NEU_THALAY_SAGAR_KOREA_2006|Höhepunkt 27. August": [
+   30.864468,
+   78.994572,
+   6400
+  ],
+  "MM_NEU_THALAY_SAGAR_KOREA_2006|Biwak unter dem schwarzen Turm": [
+   30.862185,
+   78.994901,
+   6800
+  ],
+  "MM_NEU_THALAY_SAGAR_KOREA_2006|Gipfel Thalay Sagar": [
+   30.86097,
+   78.995,
+   6904
+  ],
+  "MM_NEU_THALAY_SAGAR_BATTITI_2015|Vorgeschobenes Lager": [
+   30.867533,
+   78.982004,
+   5300
+  ],
+  "MM_NEU_THALAY_SAGAR_BATTITI_2015|Einstieg Schweizer Pfeiler": [
+   30.863538,
+   78.986165,
+   5600
+  ],
+  "MM_NEU_THALAY_SAGAR_BATTITI_2015|Lager 2": [
+   30.860405,
+   78.987695,
+   6040
+  ],
+  "MM_NEU_THALAY_SAGAR_BATTITI_2015|Großes Dach": [
+   30.859506,
+   78.987923,
+   6200
+  ],
+  "MM_NEU_THALAY_SAGAR_BATTITI_2015|Ausstieg auf den Westgrat": [
+   30.858309,
+   78.99213,
+   6450
+  ],
+  "Basislager Kedar Tal": [
+   30.912319,
+   78.956059,
+   4750
+  ],
+  "ROUTE_BHAGIRATHI_I_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE|Gletscher südlich unter dem Grat": [
+   30.831597,
+   79.142594,
+   5240
+  ],
+  "ROUTE_BHAGIRATHI_I_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE|Unterer Südostgrat": [
+   30.842018,
+   79.152116,
+   5760
+  ],
+  "ROUTE_BHAGIRATHI_I_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE|Südostgrat Mitte": [
+   30.846422,
+   79.150986,
+   6265
+  ],
+  "ROUTE_BHAGIRATHI_I_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE|Südostgrat oben": [
+   30.849311,
+   79.15114,
+   6565
+  ],
+  "ROUTE_BHAGIRATHI_I_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE|Gipfel Bhagirathi I": [
+   30.852176,
+   79.149621,
+   6833
+  ],
+  "ROUTE_BHAGIRATHI_I_WEST_RIDGE|Basislager Nandanvan": [
+   30.904,
+   79.1085,
+   4483
+  ],
+  "ROUTE_BHAGIRATHI_I_WEST_RIDGE|Nischenbiwak unter dem Turm": [
+   30.85237,
+   79.131737,
+   5325
+  ],
+  "ROUTE_BHAGIRATHI_I_WEST_RIDGE|Turm Fuß": [
+   30.851957,
+   79.134359,
+   5550
+  ],
+  "ROUTE_BHAGIRATHI_I_WEST_RIDGE|Ende des Felsturms": [
+   30.853105,
+   79.138938,
+   5890
+  ],
+  "ROUTE_BHAGIRATHI_I_WEST_RIDGE|Zelt unter der ersten Stufe": [
+   30.853045,
+   79.14103,
+   6065
+  ],
+  "ROUTE_BHAGIRATHI_I_WEST_RIDGE|Gipfel Bhagirathi I": [
+   30.852176,
+   79.149621,
+   6833
+  ],
+  "ROUTE_BHAGIRATHI_I_SOUTHWEST_FACE_WEST_RIDGE_VARIANT|Basislager Nandanvan": [
+   30.904,
+   79.1085,
+   4483
+  ],
+  "ROUTE_BHAGIRATHI_I_SOUTHWEST_FACE_WEST_RIDGE_VARIANT|Fuß der Südwestwand I": [
+   30.848328,
+   79.132966,
+   5400
+  ],
+  "ROUTE_BHAGIRATHI_I_SOUTHWEST_FACE_WEST_RIDGE_VARIANT|Höchster Punkt in der Südwestwand": [
+   30.850063,
+   79.140669,
+   6000
+  ],
+  "MM_NEU_BHAGIRATHI_I_NORDGRAT|Basislager Nandanvan": [
+   30.904,
+   79.1085,
+   4483
+  ],
+  "MM_NEU_BHAGIRATHI_I_NORDGRAT|Lager 1 unter dem Nordostsporn": [
+   30.869452,
+   79.15912,
+   5500
+  ],
+  "MM_NEU_BHAGIRATHI_I_NORDGRAT|Lager 2 auf dem Sporn": [
+   30.866323,
+   79.154787,
+   6000
+  ],
+  "MM_NEU_BHAGIRATHI_I_NORDGRAT|Lager 3 unter Schuberts Peak": [
+   30.854564,
+   79.152607,
+   6500
+  ],
+  "MM_NEU_BHAGIRATHI_I_NORDGRAT|Gipfel Bhagirathi I": [
+   30.852176,
+   79.149621,
+   6833
+  ],
+  "ROUTE_BHAGIRATHI_II_EAST_FACE_NORMAL_ROUTE|Basislager Nandanvan": [
+   30.904,
+   79.1085,
+   4483
+  ],
+  "ROUTE_BHAGIRATHI_II_EAST_FACE_NORMAL_ROUTE|Vorgeschobenes Lager Ostseite": [
+   30.907517,
+   79.1337,
+   4715
+  ],
+  "ROUTE_BHAGIRATHI_II_EAST_FACE_NORMAL_ROUTE|Gletscher zur Ostwand": [
+   30.893008,
+   79.147267,
+   5270
+  ],
+  "ROUTE_BHAGIRATHI_II_EAST_FACE_NORMAL_ROUTE|Lager 1 im Kar unter der Ostwand": [
+   30.885285,
+   79.143441,
+   5800
+  ],
+  "ROUTE_BHAGIRATHI_II_EAST_FACE_NORMAL_ROUTE|Eisfeld der Ostwand": [
+   30.884129,
+   79.138338,
+   6130
+  ],
+  "ROUTE_BHAGIRATHI_II_EAST_FACE_NORMAL_ROUTE|Gipfel Bhagirathi II": [
+   30.88361,
+   79.13472,
+   6512
+  ],
+  "ROUTE_BHAGIRATHI_II_NORTH_NORTHWEST_FACE|Basislager Nandanvan": [
+   30.904,
+   79.1085,
+   4483
+  ],
+  "ROUTE_BHAGIRATHI_II_NORTH_NORTHWEST_FACE|Fuß der Nordwand": [
+   30.896613,
+   79.121986,
+   5070
+  ],
+  "ROUTE_BHAGIRATHI_II_NORTH_NORTHWEST_FACE|Nordwand Mitte": [
+   30.891086,
+   79.132764,
+   5580
+  ],
+  "ROUTE_BHAGIRATHI_II_NORTH_NORTHWEST_FACE|Obere Nordwand": [
+   30.887236,
+   79.134826,
+   6090
+  ],
+  "ROUTE_BHAGIRATHI_II_NORTH_NORTHWEST_FACE|Gipfel Bhagirathi II": [
+   30.88361,
+   79.13472,
+   6512
+  ],
+  "ROUTE_BHAGIRATHI_II_WEST_FACE_TO_WEST_RIDGE|Basislager Nandanvan": [
+   30.904,
+   79.1085,
+   4483
+  ],
+  "ROUTE_BHAGIRATHI_II_WEST_FACE_TO_WEST_RIDGE|Fuß der Westwand": [
+   30.882278,
+   79.12258,
+   5270
+  ],
+  "ROUTE_BHAGIRATHI_II_WEST_FACE_TO_WEST_RIDGE|Ausstieg auf den Westgrat": [
+   30.883274,
+   79.129045,
+   5875
+  ],
+  "ROUTE_BHAGIRATHI_II_WEST_FACE_TO_WEST_RIDGE|Westgrat oben": [
+   30.883857,
+   79.131963,
+   6265
+  ],
+  "ROUTE_BHAGIRATHI_II_WEST_FACE_TO_WEST_RIDGE|Gipfel Bhagirathi II": [
+   30.88361,
+   79.13472,
+   6512
+  ],
+  "ROUTE_BHAGIRATHI_II_SOUTHEAST_RIDGE_SOUTHEAST_FACE|Basislager Nandanvan": [
+   30.904,
+   79.1085,
+   4483
+  ],
+  "ROUTE_BHAGIRATHI_II_SOUTHEAST_RIDGE_SOUTHEAST_FACE|Vorgeschobenes Lager Ostseite": [
+   30.907517,
+   79.1337,
+   4715
+  ],
+  "ROUTE_BHAGIRATHI_II_SOUTHEAST_RIDGE_SOUTHEAST_FACE|Lager 1 im Kar unter der Ostwand": [
+   30.885285,
+   79.143441,
+   5800
+  ],
+  "ROUTE_BHAGIRATHI_II_SOUTHEAST_RIDGE_SOUTHEAST_FACE|Südostwand": [
+   30.877882,
+   79.136785,
+   6070
+  ],
+  "ROUTE_BHAGIRATHI_II_SOUTHEAST_RIDGE_SOUTHEAST_FACE|Südostschulter": [
+   30.880584,
+   79.136419,
+   6295
+  ],
+  "ROUTE_BHAGIRATHI_II_SOUTHEAST_RIDGE_SOUTHEAST_FACE|Gipfel Bhagirathi II": [
+   30.88361,
+   79.13472,
+   6512
+  ],
+  "ROUTE_BHAGIRATHI_II_COMPLETE_NORTHEAST_RIDGE|Basislager Nandanvan": [
+   30.904,
+   79.1085,
+   4483
+  ],
+  "ROUTE_BHAGIRATHI_II_COMPLETE_NORTHEAST_RIDGE|Vorgeschobenes Lager Ostseite": [
+   30.907517,
+   79.1337,
+   4715
+  ],
+  "ROUTE_BHAGIRATHI_II_COMPLETE_NORTHEAST_RIDGE|Fuß des Nordostgrats": [
+   30.894956,
+   79.144719,
+   5470
+  ],
+  "ROUTE_BHAGIRATHI_II_COMPLETE_NORTHEAST_RIDGE|Nordostgrat Mitte": [
+   30.891915,
+   79.140279,
+   5870
+  ],
+  "ROUTE_BHAGIRATHI_II_COMPLETE_NORTHEAST_RIDGE|Nordostgrat oben": [
+   30.886903,
+   79.136715,
+   6230
+  ],
+  "ROUTE_BHAGIRATHI_II_COMPLETE_NORTHEAST_RIDGE|Gipfel Bhagirathi II": [
+   30.88361,
+   79.13472,
+   6512
+  ],
+  "MM_NEU_BHAGIRATHI_II_SSW_SLOWENEN|Basislager Nandanvan": [
+   30.904,
+   79.1085,
+   4483
+  ],
+  "MM_NEU_BHAGIRATHI_II_SSW_SLOWENEN|Fuß der Südsüdwestwand": [
+   30.873083,
+   79.116798,
+   4975
+  ],
+  "MM_NEU_BHAGIRATHI_II_SSW_SLOWENEN|Erstes Biwak": [
+   30.872639,
+   79.1235,
+   5300
+  ],
+  "MM_NEU_BHAGIRATHI_II_SSW_SLOWENEN|Ausstieg aus der Wand": [
+   30.881163,
+   79.126576,
+   5620
+  ],
+  "MM_NEU_BHAGIRATHI_II_SSW_SLOWENEN|Oberer Südwestgrat": [
+   30.88267,
+   79.13094,
+   6135
+  ],
+  "MM_NEU_BHAGIRATHI_II_SSW_SLOWENEN|Gipfel Bhagirathi II": [
+   30.88361,
+   79.13472,
+   6512
+  ],
+  "ROUTE_BHAGIRATHI_III_WEST_RIDGE_KIRKUS_WARREN_ROUTE|Fuß des Südgrats": [
+   30.855128,
+   79.122796,
+   4970
+  ],
+  "ROUTE_BHAGIRATHI_III_WEST_RIDGE_KIRKUS_WARREN_ROUTE|Lager 1 auf dem Sporn": [
+   30.854836,
+   79.127611,
+   5065
+  ],
+  "ROUTE_BHAGIRATHI_III_WEST_RIDGE_KIRKUS_WARREN_ROUTE|Lager 2 im Sattel": [
+   30.863432,
+   79.135601,
+   5675
+  ],
+  "ROUTE_BHAGIRATHI_III_WEST_RIDGE_KIRKUS_WARREN_ROUTE|Lager 3 unter dem Turm": [
+   30.866794,
+   79.137314,
+   6100
+  ],
+  "ROUTE_BHAGIRATHI_III_WEST_RIDGE_KIRKUS_WARREN_ROUTE|Über dem Turm": [
+   30.867779,
+   79.136772,
+   6160
+  ],
+  "ROUTE_BHAGIRATHI_III_WEST_RIDGE_KIRKUS_WARREN_ROUTE|Gipfel Bhagirathi III": [
+   30.871145,
+   79.132523,
+   6454
+  ],
+  "ROUTE_BHAGIRATHI_III_SCOTTISH_ROUTE_SOUTHWEST_PILLAR|Fuß des Südwestpfeilers": [
+   30.86538,
+   79.120609,
+   5125
+  ],
+  "ROUTE_BHAGIRATHI_III_SCOTTISH_ROUTE_SOUTHWEST_PILLAR|Pendelbank": [
+   30.867757,
+   79.129033,
+   5625
+  ],
+  "ROUTE_BHAGIRATHI_III_SCOTTISH_ROUTE_SOUTHWEST_PILLAR|Unter dem Gipfelschiefer": [
+   30.870299,
+   79.130134,
+   6130
+  ],
+  "ROUTE_BHAGIRATHI_III_SCOTTISH_ROUTE_SOUTHWEST_PILLAR|Gipfel Bhagirathi III": [
+   30.871145,
+   79.132523,
+   6454
+  ],
+  "ROUTE_BHAGIRATHI_III_IMPOSSIBLE_STAR_SPANISH_WEST_FACE|Fuß der Westwand links": [
+   30.874167,
+   79.123157,
+   5095
+  ],
+  "ROUTE_BHAGIRATHI_III_IMPOSSIBLE_STAR_SPANISH_WEST_FACE|Pfeiler Mitte links": [
+   30.871797,
+   79.1277,
+   5705
+  ],
+  "ROUTE_BHAGIRATHI_III_IMPOSSIBLE_STAR_SPANISH_WEST_FACE|Schieferband links": [
+   30.871835,
+   79.130314,
+   6175
+  ],
+  "ROUTE_BHAGIRATHI_III_IMPOSSIBLE_STAR_SPANISH_WEST_FACE|Gipfel Bhagirathi III": [
+   30.871145,
+   79.132523,
+   6454
+  ],
+  "ROUTE_BHAGIRATHI_III_KARO_JEGLI_CENTER_WEST_FACE|Fuß der Westwand Mitte": [
+   30.871072,
+   79.12123,
+   5130
+  ],
+  "ROUTE_BHAGIRATHI_III_KARO_JEGLI_CENTER_WEST_FACE|Erster Überhang": [
+   30.871055,
+   79.12625,
+   5610
+  ],
+  "ROUTE_BHAGIRATHI_III_KARO_JEGLI_CENTER_WEST_FACE|Oberer Überhang": [
+   30.87155,
+   79.129273,
+   5990
+  ],
+  "ROUTE_BHAGIRATHI_III_KARO_JEGLI_CENTER_WEST_FACE|Schiefer unter dem Gipfel Mitte": [
+   30.871121,
+   79.13085,
+   6275
+  ],
+  "ROUTE_BHAGIRATHI_III_KARO_JEGLI_CENTER_WEST_FACE|Gipfel Bhagirathi III": [
+   30.871145,
+   79.132523,
+   6454
+  ],
+  "ROUTE_BHAGIRATHI_III_CZECH_EXPRESS|Fuß des Mittelpfeilers": [
+   30.868359,
+   79.12076,
+   5070
+  ],
+  "ROUTE_BHAGIRATHI_III_CZECH_EXPRESS|Mittelpfeiler Mitte": [
+   30.869719,
+   79.127426,
+   5690
+  ],
+  "ROUTE_BHAGIRATHI_III_CZECH_EXPRESS|Mittelpfeiler oben": [
+   30.870047,
+   79.131394,
+   6195
+  ],
+  "ROUTE_BHAGIRATHI_III_CZECH_EXPRESS|Gipfel Bhagirathi III": [
+   30.871145,
+   79.132523,
+   6454
+  ],
+  "ROUTE_BHAGIRATHI_III_STAIRWAY_TO_HEAVEN|Fuß des Pfeilers direkt": [
+   30.86547,
+   79.120607,
+   5120
+  ],
+  "ROUTE_BHAGIRATHI_III_STAIRWAY_TO_HEAVEN|Kante unten": [
+   30.868205,
+   79.128815,
+   5630
+  ],
+  "ROUTE_BHAGIRATHI_III_STAIRWAY_TO_HEAVEN|Pendelstelle zur Schottenroute": [
+   30.869302,
+   79.12984,
+   5800
+  ],
+  "ROUTE_BHAGIRATHI_III_STAIRWAY_TO_HEAVEN|Obere Kante": [
+   30.870308,
+   79.130762,
+   6200
+  ],
+  "ROUTE_BHAGIRATHI_III_STAIRWAY_TO_HEAVEN|Gipfel Bhagirathi III": [
+   30.871145,
+   79.132523,
+   6454
+  ],
+  "MM_NEU_BHAGIRATHI_III_RUSSEN_1998|Einstieg Russenroute": [
+   30.871706,
+   79.121427,
+   5130
+  ],
+  "MM_NEU_BHAGIRATHI_III_RUSSEN_1998|Der Bauch": [
+   30.871967,
+   79.126964,
+   5650
+  ],
+  "MM_NEU_BHAGIRATHI_III_RUSSEN_1998|Schwarzer Turm": [
+   30.871646,
+   79.12969,
+   6030
+  ],
+  "MM_NEU_BHAGIRATHI_III_RUSSEN_1998|Gipfel Bhagirathi III": [
+   30.871145,
+   79.132523,
+   6454
+  ],
+  "MM_NEU_BHAGIRATHI_III_SLOWENEN_SW|Fuß der Südwestwand": [
+   30.867106,
+   79.121412,
+   5100
+  ],
+  "MM_NEU_BHAGIRATHI_III_SLOWENEN_SW|Eisrinne Südwest": [
+   30.868927,
+   79.128801,
+   5650
+  ],
+  "MM_NEU_BHAGIRATHI_III_SLOWENEN_SW|Obere Rinne": [
+   30.870045,
+   79.13129,
+   6190
+  ],
+  "MM_NEU_BHAGIRATHI_III_SLOWENEN_SW|Gipfel Bhagirathi III": [
+   30.871145,
+   79.132523,
+   6454
+  ],
+  "MM_NEU_BHAGIRATHI_III_SUEDWESTGRAT_2024|Lager 5600": [
+   30.86278,
+   79.12798,
+   5600
+  ],
+  "MM_NEU_BHAGIRATHI_III_SUEDWESTGRAT_2024|Südwestgrat Mitte": [
+   30.863983,
+   79.130048,
+   5700
+  ],
+  "MM_NEU_BHAGIRATHI_III_SUEDWESTGRAT_2024|Südwestgrat oben": [
+   30.868024,
+   79.134989,
+   6245
+  ],
+  "MM_NEU_BHAGIRATHI_III_SUEDWESTGRAT_2024|Gipfel Bhagirathi III": [
+   30.871145,
+   79.132523,
+   6454
+  ],
+  "ROUTE_KEDAR_DOME_NORTHWEST_FLANK_NORMAL_ROUTE|Lager 1 unter dem Rücken": [
+   30.819175,
+   79.052314,
+   5240
+  ],
+  "ROUTE_KEDAR_DOME_NORTHWEST_FLANK_NORMAL_ROUTE|Hang über Lager 1": [
+   30.816075,
+   79.068159,
+   6000
+  ],
+  "ROUTE_KEDAR_DOME_NORTHWEST_FLANK_NORMAL_ROUTE|Breiter Schlusshang": [
+   30.814142,
+   79.071647,
+   6370
+  ],
+  "ROUTE_KEDAR_DOME_NORTHWEST_FLANK_NORMAL_ROUTE|Gipfel Kedar Dome": [
+   30.810891,
+   79.07746,
+   6831
+  ],
+  "ROUTE_KEDAR_DOME_EAST_FACE|Wandfuß Ostwand": [
+   30.80872,
+   79.101542,
+   4930
+  ],
+  "ROUTE_KEDAR_DOME_EAST_FACE|Mittelsporn unterer Teil": [
+   30.811058,
+   79.094911,
+   5400
+  ],
+  "ROUTE_KEDAR_DOME_EAST_FACE|Mittelsporn oberer Teil": [
+   30.808127,
+   79.085772,
+   5900
+  ],
+  "ROUTE_KEDAR_DOME_EAST_FACE|Oberkante der Felswand": [
+   30.809455,
+   79.084073,
+   6200
+  ],
+  "MM_NEU_KEDAR_DOME_MANI_STONE|Wandfuß Ostwand rechts": [
+   30.803353,
+   79.098512,
+   4875
+  ],
+  "MM_NEU_KEDAR_DOME_MANI_STONE|Große Wand unten": [
+   30.803814,
+   79.093069,
+   5530
+  ],
+  "MM_NEU_KEDAR_DOME_MANI_STONE|Gelber Turm": [
+   30.808318,
+   79.0865,
+   6100
+  ],
+  "MM_NEU_KEDAR_DOME_MANI_STONE|Oberkante der Felswand": [
+   30.809455,
+   79.084073,
+   6200
+  ],
+  "MM_NEU_KEDAR_DOME_SUEDOSTPFEILER|Rinne links in der Ostwand": [
+   30.803353,
+   79.098512,
+   4875
+  ],
+  "MM_NEU_KEDAR_DOME_SUEDOSTPFEILER|Pfeiler unten": [
+   30.803814,
+   79.093069,
+   5530
+  ],
+  "MM_NEU_KEDAR_DOME_SUEDOSTPFEILER|Schlüsselverschneidung": [
+   30.808497,
+   79.086392,
+   6150
+  ],
+  "MM_NEU_KEDAR_DOME_SUEDOSTPFEILER|Ausstieg auf den Ostgrat": [
+   30.810469,
+   79.079455,
+   6590
+  ],
+  "MM_NEU_KEDAR_DOME_SUEDOSTPFEILER|Gipfel Kedar Dome": [
+   30.810891,
+   79.07746,
+   6831
+  ],
+  "ROUTE_CHAUKHAMBA_I_NORTHEAST_FACE_FIRST_ASCENT_ROUTE|Fuß der Nordwand": [
+   30.766893,
+   79.298769,
+   5700
+  ],
+  "ROUTE_CHAUKHAMBA_I_NORTHEAST_FACE_FIRST_ASCENT_ROUTE|Hochlager 1952": [
+   30.761931,
+   79.298752,
+   5950
+  ],
+  "ROUTE_CHAUKHAMBA_I_NORTHEAST_FACE_FIRST_ASCENT_ROUTE|Nordostgrat": [
+   30.756818,
+   79.294141,
+   6360
+  ],
+  "ROUTE_CHAUKHAMBA_I_NORTHEAST_FACE_FIRST_ASCENT_ROUTE|Flachstück im Gipfelhang": [
+   30.753641,
+   79.29263,
+   6580
+  ],
+  "ROUTE_CHAUKHAMBA_I_NORTHEAST_FACE_FIRST_ASCENT_ROUTE|Gipfel Chaukhamba I": [
+   30.75025,
+   79.28862,
+   7138
+  ],
+  "ROUTE_CHAUKHAMBA_I_SOUTHWEST_FACE|Lager am oberen Gangotri-Gletscher": [
+   30.739496,
+   79.266873,
+   5730
+  ],
+  "ROUTE_CHAUKHAMBA_I_SOUTHWEST_FACE|Wand unterer Teil": [
+   30.748372,
+   79.27622,
+   6340
+  ],
+  "ROUTE_CHAUKHAMBA_I_SOUTHWEST_FACE|Wand oberer Teil": [
+   30.744884,
+   79.280031,
+   6730
+  ],
+  "ROUTE_CHAUKHAMBA_I_SOUTHWEST_FACE|Gipfel Chaukhamba I": [
+   30.75025,
+   79.28862,
+   7138
+  ],
+  "ROUTE_CHAUKHAMBA_I_NORTHWEST_RIDGE|Meades-Sattel Chaukhamba": [
+   30.764977,
+   79.269865,
+   6020
+  ],
+  "ROUTE_CHAUKHAMBA_I_NORTHWEST_RIDGE|Höchstpunkt am Grat": [
+   30.760262,
+   79.274859,
+   6420
+  ],
+  "MM_NEU_CHAUKHAMBA_I_NORDOSTGRAT_2022|Lager 1 unter der Eiswand": [
+   30.766894,
+   79.298874,
+   5700
+  ],
+  "MM_NEU_CHAUKHAMBA_I_NORDOSTGRAT_2022|Lager 2 an der Eiswand": [
+   30.762629,
+   79.296964,
+   6010
+  ],
+  "MM_NEU_CHAUKHAMBA_I_NORDOSTGRAT_2022|Ausstieg auf den Nordostgrat": [
+   30.756818,
+   79.294141,
+   6360
+  ],
+  "MM_NEU_CHAUKHAMBA_I_NORDOSTGRAT_2022|Flachstück im Gipfelhang": [
+   30.753641,
+   79.29263,
+   6580
+  ],
+  "MM_NEU_CHAUKHAMBA_I_NORDOSTGRAT_2022|Steiler Schlusshang": [
+   30.751897,
+   79.290363,
+   6900
+  ],
+  "MM_NEU_CHAUKHAMBA_I_NORDOSTGRAT_2022|Gipfel Chaukhamba I": [
+   30.75025,
+   79.28862,
+   7138
+  ],
+  "ROUTE_NILKANTHA_WEST_RIDGE|Panpatia Basislager": [
+   30.697755,
+   79.388202,
+   4100
+  ],
+  "ROUTE_NILKANTHA_WEST_RIDGE|Einstieg auf den Westgrat": [
+   30.730249,
+   79.389437,
+   5550
+  ],
+  "ROUTE_NILKANTHA_WEST_RIDGE|Grattürme": [
+   30.731862,
+   79.395781,
+   5850
+  ],
+  "ROUTE_NILKANTHA_WEST_RIDGE|Oberer Firngrat": [
+   30.730738,
+   79.399768,
+   6150
+  ],
+  "ROUTE_NILKANTHA_WEST_RIDGE|Gipfel Nilkantha": [
+   30.73091,
+   79.406449,
+   6596
+  ],
+  "ROUTE_NILKANTHA_NORTH_FACE|Basislager am Satopanth-Gletscher": [
+   30.748687,
+   79.37764,
+   4630
+  ],
+  "ROUTE_NILKANTHA_NORTH_FACE|Lager I unter dem Westsattel": [
+   30.739173,
+   79.381559,
+   4990
+  ],
+  "ROUTE_NILKANTHA_NORTH_FACE|Lager II": [
+   30.730418,
+   79.388494,
+   5490
+  ],
+  "ROUTE_NILKANTHA_NORTH_FACE|Lager III in der Nordwand": [
+   30.733971,
+   79.398566,
+   5920
+  ],
+  "ROUTE_NILKANTHA_NORTH_FACE|Gipfel Nilkantha": [
+   30.73091,
+   79.406449,
+   6596
+  ],
+  "MM_NEU_NILKANTHA_NORDOSTGRAT|Lager 1 unter der Felswand": [
+   30.746937,
+   79.418511,
+   5125
+  ],
+  "MM_NEU_NILKANTHA_NORDOSTGRAT|Erreichen des Nordostgrats": [
+   30.737382,
+   79.411878,
+   5790
+  ],
+  "MM_NEU_NILKANTHA_NORDOSTGRAT|Oberer Grat": [
+   30.733733,
+   79.408596,
+   6220
+  ],
+  "MM_NEU_NILKANTHA_NORDOSTGRAT|Gipfel Nilkantha": [
+   30.73091,
+   79.406449,
+   6596
+  ],
+  "ROUTE_NILKANTHA_SOUTH_FACE|Vorgeschobenes Lager": [
+   30.712724,
+   79.38764,
+   5180
+  ],
+  "ROUTE_NILKANTHA_SOUTH_FACE|Biwak im Graben": [
+   30.726416,
+   79.400466,
+   5670
+  ],
+  "ROUTE_NILKANTHA_SOUTH_FACE|Sitzbiwak": [
+   30.727062,
+   79.401604,
+   5945
+  ],
+  "ROUTE_NILKANTHA_SOUTH_FACE|Biwak auf der Felsburg": [
+   30.72951,
+   79.402608,
+   6250
+  ],
+  "ROUTE_NILKANTHA_SOUTH_FACE|Band unter dem Vorgipfel": [
+   30.729981,
+   79.404271,
+   6525
+  ],
+  "ROUTE_NILKANTHA_SOUTH_FACE|Gipfel Nilkantha": [
+   30.73091,
+   79.406449,
+   6596
+  ],
+  "ROUTE_NILKANTHA_SOUTHEAST_RIDGE|Vorgeschobenes Lager Südost": [
+   30.715089,
+   79.418509,
+   5180
+  ],
+  "ROUTE_NILKANTHA_SOUTHEAST_RIDGE|Point Alison": [
+   30.720181,
+   79.414353,
+   5430
+  ],
+  "ROUTE_NILKANTHA_SOUTHEAST_RIDGE|Zweiter großer Turm": [
+   30.724119,
+   79.411782,
+   5730
+  ],
+  "ROUTE_KAMET_EAST_KAMET_GLACIER_MEADE_S_COL_NORTHEAST_EDGE_NORMAL_FIRST_ASCENT_ROUTE|Lager 3 am Gletscherschluss": [
+   30.914461,
+   79.614158,
+   6050
+  ],
+  "ROUTE_KAMET_EAST_KAMET_GLACIER_MEADE_S_COL_NORTHEAST_EDGE_NORMAL_FIRST_ASCENT_ROUTE|Lager 4 über der Wand": [
+   30.921296,
+   79.608382,
+   6650
+  ],
+  "ROUTE_KAMET_EAST_KAMET_GLACIER_MEADE_S_COL_NORTHEAST_EDGE_NORMAL_FIRST_ASCENT_ROUTE|Meades Col": [
+   30.927546,
+   79.597747,
+   7100
+  ],
+  "ROUTE_KAMET_EAST_KAMET_GLACIER_MEADE_S_COL_NORTHEAST_EDGE_NORMAL_FIRST_ASCENT_ROUTE|Gipfel Kamet": [
+   30.91901,
+   79.59222,
+   7756
+  ],
+  "ROUTE_KAMET_NORTHWEST_RIDGE_ABI_GAMINMEADE_S_COL_LINK|Lager 3 am Gletscherschluss": [
+   30.914461,
+   79.614158,
+   6050
+  ],
+  "ROUTE_KAMET_NORTHWEST_RIDGE_ABI_GAMINMEADE_S_COL_LINK|Lager 4 über der Wand": [
+   30.921296,
+   79.608382,
+   6650
+  ],
+  "ROUTE_KAMET_NORTHWEST_RIDGE_ABI_GAMINMEADE_S_COL_LINK|Meades Col": [
+   30.927546,
+   79.597747,
+   7100
+  ],
+  "ROUTE_KAMET_NORTHWEST_RIDGE_ABI_GAMINMEADE_S_COL_LINK|Nordwestgrat": [
+   30.925044,
+   79.591609,
+   7390
+  ],
+  "ROUTE_KAMET_NORTHWEST_RIDGE_ABI_GAMINMEADE_S_COL_LINK|Gipfel Kamet": [
+   30.91901,
+   79.59222,
+   7756
+  ],
+  "ROUTE_KAMET_WEST_FACE|Fuß der Westwand": [
+   30.918737,
+   79.5759,
+   6565
+  ],
+  "ROUTE_KAMET_WEST_FACE|Höchster Punkt in der Westwand": [
+   30.91855,
+   79.583542,
+   7000
+  ],
+  "MM_NEU_KAMET_WESTGRAT_1985|Südflanke zum Grat": [
+   30.918737,
+   79.5759,
+   6565
+  ],
+  "MM_NEU_KAMET_WESTGRAT_1985|Westgrat bei 7000 m": [
+   30.91855,
+   79.583542,
+   7000
+  ],
+  "MM_NEU_KAMET_WESTGRAT_1985|Biwak am Westgrat": [
+   30.918593,
+   79.587518,
+   7300
+  ],
+  "MM_NEU_KAMET_WESTGRAT_1985|Gipfel Kamet": [
+   30.91901,
+   79.59222,
+   7756
+  ],
+  "ROUTE_KAMET_SOUTHWEST_FACE_SPICY_GAME|Vorgeschobenes Lager Südwestwand": [
+   30.902971,
+   79.578017,
+   5800
+  ],
+  "ROUTE_KAMET_SOUTHWEST_FACE_SPICY_GAME|Erstes Biwak": [
+   30.910216,
+   79.588688,
+   6470
+  ],
+  "ROUTE_KAMET_SOUTHWEST_FACE_SPICY_GAME|Zentralcouloir": [
+   30.914293,
+   79.590302,
+   6970
+  ],
+  "ROUTE_KAMET_SOUTHWEST_FACE_SPICY_GAME|Ausstieg auf den Südgrat": [
+   30.916565,
+   79.591838,
+   7485
+  ],
+  "ROUTE_KAMET_SOUTHWEST_FACE_SPICY_GAME|Gipfel Kamet": [
+   30.91901,
+   79.59222,
+   7756
+  ],
+  "MM_NEU_KAMET_SAMURAI_DIRECT|Vorgeschobenes Lager Südostwand": [
+   30.908004,
+   79.609438,
+   5900
+  ],
+  "MM_NEU_KAMET_SAMURAI_DIRECT|Biwak 1": [
+   30.912516,
+   79.601106,
+   6600
+  ],
+  "MM_NEU_KAMET_SAMURAI_DIRECT|Biwak 2 auf der Schneerippe": [
+   30.913758,
+   79.599204,
+   6750
+  ],
+  "MM_NEU_KAMET_SAMURAI_DIRECT|Biwak 3 unter dem Überhang": [
+   30.916001,
+   79.59802,
+   7000
+  ],
+  "MM_NEU_KAMET_SAMURAI_DIRECT|Bananencouloir": [
+   30.917958,
+   79.59548,
+   7450
+  ],
+  "MM_NEU_KAMET_SAMURAI_DIRECT|Gipfel Kamet": [
+   30.91901,
+   79.59222,
+   7756
+  ],
+  "ROUTE_ABI_GAMIN_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE|Lager 2 auf der Moräne": [
+   30.950245,
+   79.645046,
+   5800
+  ],
+  "ROUTE_ABI_GAMIN_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE|Lager 4 unter dem Grat": [
+   30.942462,
+   79.608834,
+   6700
+  ],
+  "ROUTE_ABI_GAMIN_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE|Lager 5 unter der Felsstufe": [
+   30.935361,
+   79.602866,
+   7160
+  ],
+  "ROUTE_ABI_GAMIN_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE|Gipfel Abi Gamin": [
+   30.93253,
+   79.59966,
+   7355
+  ],
+  "ROUTE_ABI_GAMIN_SOUTHWEST_RIDGE|Lager 3 am Gletscherschluss": [
+   30.914461,
+   79.614158,
+   6050
+  ],
+  "ROUTE_ABI_GAMIN_SOUTHWEST_RIDGE|Lager 4 über der Wand": [
+   30.921296,
+   79.608382,
+   6650
+  ],
+  "ROUTE_ABI_GAMIN_SOUTHWEST_RIDGE|Meades Col": [
+   30.927546,
+   79.597747,
+   7100
+  ],
+  "ROUTE_ABI_GAMIN_SOUTHWEST_RIDGE|Gipfel Abi Gamin": [
+   30.93253,
+   79.59966,
+   7355
+  ],
+  "ROUTE_MANA_PEAK_NORTHWEST_RIDGE|Sattel unter dem Grat": [
+   30.862415,
+   79.606854,
+   5960
+  ],
+  "ROUTE_MANA_PEAK_NORTHWEST_RIDGE|Grat unterer Teil": [
+   30.873234,
+   79.606174,
+   6365
+  ],
+  "ROUTE_MANA_PEAK_NORTHWEST_RIDGE|Steilstück im Grat": [
+   30.875595,
+   79.607605,
+   6690
+  ],
+  "ROUTE_MANA_PEAK_NORTHWEST_RIDGE|Oberer Grat": [
+   30.879077,
+   79.612575,
+   6970
+  ],
+  "ROUTE_MANA_PEAK_NORTHWEST_RIDGE|Gipfel Mana Peak": [
+   30.88117,
+   79.61422,
+   7272
+  ],
+  "ROUTE_MANA_PEAK_WEST_FACE|Lager II am Grat": [
+   30.871335,
+   79.597416,
+   6035
+  ],
+  "ROUTE_MANA_PEAK_WEST_FACE|Lager III": [
+   30.875597,
+   79.607709,
+   6705
+  ],
+  "ROUTE_MANA_PEAK_WEST_FACE|Gipfel Mana Peak": [
+   30.88117,
+   79.61422,
+   7272
+  ],
+  "ROUTE_MANA_PEAK_EAST_FACE|Lager 2 Ost": [
+   30.87612,
+   79.6486,
+   5600
+  ],
+  "ROUTE_MANA_PEAK_EAST_FACE|Lager 3 an der Spalte": [
+   30.877585,
+   79.62494,
+   6520
+  ],
+  "ROUTE_MANA_PEAK_EAST_FACE|Lager 4 über dem Firnfeld": [
+   30.87999,
+   79.621976,
+   6600
+  ],
+  "ROUTE_MANA_PEAK_EAST_FACE|Gipfel Mana Peak": [
+   30.88117,
+   79.61422,
+   7272
+  ],
+  "MM_NEU_MANA_PEAK_NORDWESTGRAT_NORDWAND|Lager III am Wandfuß": [
+   30.914099,
+   79.614058,
+   5975
+  ],
+  "MM_NEU_MANA_PEAK_NORDWESTGRAT_NORDWAND|Lager IV in der Nordwand": [
+   30.900403,
+   79.60735,
+   6250
+  ],
+  "MM_NEU_MANA_PEAK_NORDWESTGRAT_NORDWAND|Lager V am Nordwestgrat": [
+   30.891703,
+   79.60371,
+   6870
+  ],
+  "Kedar Dome|Vorgeschobenes Basislager": [
+   30.8441,
+   79.0547,
+   4740
+  ],
+  "Lager 3 am Gletscherschluss": [
+   30.913495,
+   79.621653,
+   6050
+  ],
+  "Lager 4 über der Wand": [
+   30.921296,
+   79.608382,
+   6650
+  ],
+  "ROUTE_KEDAR_DOME_NORTHWEST_FLANK_NORMAL_ROUTE|Vorgeschobenes Basislager": [
+   30.8441,
+   79.0547,
+   4740
+  ],
+  "ROUTE_MANA_PEAK_WEST_FACE|Basislager West": [
+   30.843643,
+   79.532781,
+   4575
+  ],
+  "ROUTE_MANA_PEAK_EAST_FACE|Basislager Vasudhara Tal": [
+   30.8838,
+   79.7625,
+   4460
+  ],
+  "ROUTE_BHAGIRATHI_III_WEST_RIDGE_KIRKUS_WARREN_ROUTE|Basislager Nandanvan": [
+   30.904,
+   79.1085,
+   4483
+  ],
+  "ROUTE_BHAGIRATHI_III_SCOTTISH_ROUTE_SOUTHWEST_PILLAR|Basislager Nandanvan": [
+   30.904,
+   79.1085,
+   4483
+  ],
+  "ROUTE_BHAGIRATHI_III_IMPOSSIBLE_STAR_SPANISH_WEST_FACE|Basislager Nandanvan": [
+   30.904,
+   79.1085,
+   4483
+  ],
+  "ROUTE_BHAGIRATHI_III_KARO_JEGLI_CENTER_WEST_FACE|Basislager Nandanvan": [
+   30.904,
+   79.1085,
+   4483
+  ],
+  "ROUTE_BHAGIRATHI_III_CZECH_EXPRESS|Basislager Nandanvan": [
+   30.904,
+   79.1085,
+   4483
+  ],
+  "ROUTE_BHAGIRATHI_III_STAIRWAY_TO_HEAVEN|Basislager Nandanvan": [
+   30.904,
+   79.1085,
+   4483
+  ],
+  "MM_NEU_BHAGIRATHI_III_RUSSEN_1998|Basislager Nandanvan": [
+   30.904,
+   79.1085,
+   4483
+  ],
+  "MM_NEU_BHAGIRATHI_III_SLOWENEN_SW|Basislager Nandanvan": [
+   30.904,
+   79.1085,
+   4483
+  ],
+  "MM_NEU_BHAGIRATHI_III_SUEDWESTGRAT_2024|Basislager Nandanvan": [
+   30.904,
+   79.1085,
+   4483
+  ],
+  "ROUTE_THALAY_SAGAR_NORTHWEST_COULOIR_AND_RIDGE_FIRST_ASCENT_ROUTE|Basislager Kedar Tal": [
+   30.91223,
+   78.956166,
+   4750
+  ],
+  "ROUTE_THALAY_SAGAR_NORTHEAST_RIDGE_CZOKDOESETHGUIDALNESHEIMSKOREK|Basislager Kedar Tal": [
+   30.91223,
+   78.956166,
+   4750
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_FACE_AUSTRALIAN_ROUTE|Basislager Kedar Tal": [
+   30.91223,
+   78.956166,
+   4750
+  ],
+  "ROUTE_THALAY_SAGAR_NORTHEAST_FACE_TO_SOUTHEAST_RIDGE_DUTCH_ROUTE|Basislager Kedar Tal": [
+   30.91223,
+   78.956166,
+   4750
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_FACE_HIGH_TENSION|Basislager Kedar Tal": [
+   30.91223,
+   78.956166,
+   4750
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_FACE_ONE_WAY_TICKET|Basislager Kedar Tal": [
+   30.91223,
+   78.956166,
+   4750
+  ],
+  "ROUTE_THALAY_SAGAR_NORTH_BUTTRESS_MOVEABLE_FEAST|Basislager Kedar Tal": [
+   30.91223,
+   78.956166,
+   4750
+  ],
+  "MM_NEU_THALAY_SAGAR_UNGARN_1991|Basislager Kedar Tal": [
+   30.91223,
+   78.956166,
+   4750
+  ],
+  "MM_NEU_THALAY_SAGAR_BULGAREN_2003|Basislager Kedar Tal": [
+   30.91223,
+   78.956166,
+   4750
+  ],
+  "MM_NEU_THALAY_SAGAR_HARVEST_MOON|Basislager Kedar Tal": [
+   30.91223,
+   78.956166,
+   4750
+  ],
+  "MM_NEU_THALAY_SAGAR_KOREA_2006|Basislager Kedar Tal": [
+   30.91223,
+   78.956166,
+   4750
+  ],
+  "MM_NEU_THALAY_SAGAR_BATTITI_2015|Basislager Kedar Tal": [
+   30.91223,
+   78.956166,
+   4750
+  ]
+ },
+ "wegpunkte_grund": "Westgipfel des Shivling: Route auf den Südostgrat des Westgipfels gelegt (lag südlich)",
+ "orte_korrektur": {
+  "Tapovan": {
+   "lat": 30.9101,
+   "lon": 79.0744,
+   "z": 4310
+  },
+  "Kedar Tal": {
+   "lat": 30.913,
+   "lon": 78.9577,
+   "z": 4706
+  },
+  "Kedar Dome|Vorgeschobenes Basislager": {
+   "lat": 30.8441,
+   "lon": 79.0547,
+   "z": 4746
+  },
+  "Basislager Vasudhara Tal": {
+   "lat": 30.8838,
+   "lon": 79.7625,
+   "z": 4466
+  },
+  "Bhagirathi I|Nandanvan": {
+   "lat": 30.904,
+   "lon": 79.1085,
+   "z": 4483
+  },
+  "Bhagirathi II|Nandanvan": {
+   "lat": 30.904,
+   "lon": 79.1085,
+   "z": 4483
+  },
+  "Abi Gamin|Abi Gamin": {
+   "lat": 30.93253,
+   "lon": 79.59966,
+   "z": 7355
+  },
+  "Abi Gamin|Meades Col": {
+   "lat": 30.927546,
+   "lon": 79.597747,
+   "z": 7106
+  },
+  "Abi Gamin|Lager 5 Nordostgrat": {
+   "lat": 30.935361,
+   "lon": 79.602866,
+   "z": 7157
+  },
+  "Bhagirathi I|Bhagirathi I": {
+   "lat": 30.852176,
+   "lon": 79.149621,
+   "z": 6833
+  },
+  "Bhagirathi II|Bhagirathi II": {
+   "lat": 30.88361,
+   "lon": 79.13472,
+   "z": 6498
+  },
+  "Bhagirathi II|Lager 1 Ostkar": {
+   "lat": 30.885285,
+   "lon": 79.143441,
+   "z": 5794
+  },
+  "Bhagirathi III|Bhagirathi III": {
+   "lat": 30.871145,
+   "lon": 79.132523,
+   "z": 6449
+  },
+  "Bhagirathi III|Nandanvan": {
+   "lat": 30.904,
+   "lon": 79.1085,
+   "z": 4483
+  },
+  "Chaukhamba I|Chaukhamba I": {
+   "lat": 30.75025,
+   "lon": 79.28862,
+   "z": 7138
+  },
+  "Kamet|Kamet": {
+   "lat": 30.91901,
+   "lon": 79.59222,
+   "z": 7756
+  },
+  "Kamet|Meades Col": {
+   "lat": 30.927546,
+   "lon": 79.597747,
+   "z": 7106
+  },
+  "Kamet|Lager Meades Col": {
+   "lat": 30.927546,
+   "lon": 79.597747,
+   "z": 7106
+  },
+  "Kamet|Vorgeschobenes Lager Südostwand": {
+   "lat": 30.908004,
+   "lon": 79.609438,
+   "z": 5906
+  },
+  "Kedar Dome|Kedar Dome": {
+   "lat": 30.810891,
+   "lon": 79.07746,
+   "z": 6822
+  },
+  "Mana Peak|Mana Peak": {
+   "lat": 30.88117,
+   "lon": 79.61422,
+   "z": 7272
+  },
+  "Meru Peak|Meru Süd": {
+   "lat": 30.86769,
+   "lon": 79.03324,
+   "z": 6660
+  },
+  "Meru Peak|Meru Central": {
+   "lat": 30.87182,
+   "lon": 79.03211,
+   "z": 6528
+  },
+  "Meru Peak|Meru Nord": {
+   "lat": 30.87475,
+   "lon": 79.02912,
+   "z": 6476
+  },
+  "Nilkantha|Nilkantha": {
+   "lat": 30.73091,
+   "lon": 79.406449,
+   "z": 6616
+  },
+  "Nilkantha|Panpatia Basislager": {
+   "lat": 30.697755,
+   "lon": 79.388202,
+   "z": 4103
+  },
+  "Shivling|Shivling": {
+   "lat": 30.879953,
+   "lon": 79.062799,
+   "z": 6537
+  },
+  "Thalay Sagar|Thalay Sagar": {
+   "lat": 30.86097,
+   "lon": 78.995,
+   "z": 6899
+  }
+ },
+ "gipfel_dazu": [
+  {
+   "name": "Shivling Südwestgipfel",
+   "lat": 30.87774,
+   "lon": 79.05971,
+   "z": 6501,
+   "suche_m": 60
+  }
+ ],
+ "leichteste_frei_grund": {
+  "Meru Peak, Ostwand 11": "Die Route „Meru: Kundalini, Ostwand (1994)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e03a265": "Die Route „Nordwand (Grenzpolizei 1974)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e05a215": "Die Route „Nordostseite (Franzosen 1952)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e10a048": "Die Route „Kompletter Nordostgrat“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a475": 4,
+  "e03a265": 4,
+  "e05a215": 4,
+  "e10a048": 5
+ }
 }
