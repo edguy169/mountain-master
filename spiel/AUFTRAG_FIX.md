@@ -148,9 +148,12 @@ S4b arbeitet gleichzeitig an den Seiten für die Abenteuer (`kern/Seiten`, `spie
 
 # FIX-9, Welt und Berg verbinden (vorbereitet, noch nicht freigegeben)
 
-Kommt nach EICHEN-B und vor RED 3, weil es Regeln am Berg betrifft. Zeilen in `spiel/WM_ANFRAGEN.md`.
+Kommt nach EICHEN-B, weil es Regeln am Berg betrifft. Zeilen in `spiel/WM_ANFRAGEN.md`.
 
 1. **Geschichte dieser Welt (3, 12, 18).** Auf der Karte des Spielers gelten in der Karriere die Routen, Namen und Rekorde dieser Welt, nicht die der echten Geschichte. Bei einer einzelnen Tour bleibt alles, wie es ist. Gilt auch nach dem Laden.
 2. **Lernen auf Expeditionen (17).** Wer eine Expedition mit dem Spieler macht, lernt dabei dasselbe wie auf einer fernen.
 3. **Ferne Touren (24).** Eine laufende Fahrt abbrechen können, Lawinen holen auch fern Seile und Lager, und viele neue Berge in einer Woche rechnen schneller (heute rund 2 Sekunden bei 300 Fahrten, Ziel 0,5).
 4. **Saison der anderen Teams.** `Teamregeln.Saison` nimmt die von Hand gesetzten Monate aus `daten/reisezeit.json` (`von_hand`) ebenfalls.
+5. **Form am Berg (26).** Wer lange nichts getan hat, ist auch am Berg schwächer.
+6. **Körper bei fernen Touren (27).** Ferne Touren beginnen mit dem Körper aus der Welt, mit Verletzungen, Eingeübtem und Schlaganfall. Danach fällt das Nachtragen weg.
+7. **Was man von einer Bergseite sieht und welche Ausrüstung eine Route braucht (43),** aus der Karte statt geschätzt.

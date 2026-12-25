@@ -113,3 +113,7 @@ Der eine Gesamtlauf am Ende hatte 738 grüne und 5 rote Prüfungen:
 - `Fix5bTests.Aufbruch_nach_der_Regel`, `TeamsMiteinanderTests.Gespeichert_und_geladen_geht_es_genauso_weiter` und `HaushaltTests.Beim_Spieler_steht_jede_Buchung_da...` waren auch ohne dieses Thema rot. Sie gehören zum Berg und zum Geld
 
 Die Probe noch einmal: in `spiel/kern.tests` `dotnet run -c Release -- leute --jahre 50`.
+
+## Abnahme (Betreuer, 25.12.2026)
+
+Angenommen, alle 13 Fragen gelten wie vorgeschlagen, eine Karriere beginnt mit 843 Leuten. Dass es später immer weniger ganz gute Kletterer gibt, ist nicht gewollt und steht als WL1 in `spiel/EICHEN.md`. Anfragen 26 und 27 macht FIX-9.

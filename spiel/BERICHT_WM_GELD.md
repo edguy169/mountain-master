@@ -142,3 +142,7 @@ Was auffällt:
 
 - Führungen der schweren Stufen 5 und 6 gibt es ab Lebenswerk 300 und 1.000. In den eigenen Prüfungen kam in einem Jahr keine vor. Ob sie später in der ganzen Welt auftauchen, ist nicht nachgezählt
 - Wie viele Leiter wirklich Geld von Stiftungen und Verlagen bekommen, hängt an Ruhm und Planung und lässt sich erst danach beurteilen
+
+## Abnahme (Betreuer, 25.12.2026)
+
+Angenommen, alle 24 Fragen gelten wie vorgeschlagen. Dass alle außer in Nepal viel sparen und sehr viele Bergführer werden, wird nach dem Thema Planung noch einmal gemessen (WG1 und WG2 in `spiel/EICHEN.md`).
