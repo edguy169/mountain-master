@@ -120,7 +120,7 @@ Ab Schritt 4 gilt die Regel für Nebengipfel (P215, `REGELN.md` Abschnitt 3). Im
 
 **Dritte Kartenwelle vorbereitet (24.12.2026).** Der Rest der Welt sind 270 Karten in 17 Paketen, Aufteilung in `verfahren/LISTE_KARTEN_WELT.md`. Der Auftraggeber wartet damit, bis das gemeinsame Bauprogramm fertig ist (24.12.2026). Das beginnt, sobald die Dolomiten fertig sind (Auftrag BP).
 
-**Coding-Plan World Mode v6 (25.12.2026).** 39 Pakete in neun Strängen, `konzept/Codingplan_World_Mode_v6.md`. Gerüst, ferne Touren und Daten sind fertig. Zuerst Zeit, Leute und Geld, daneben werden die Berge geeicht, danach die übrigen fünf Themen.
+**Coding-Plan World Mode v7 (25.12.2026).** 39 Pakete in neun Strängen, `konzept/Codingplan_World_Mode_v7.md`. Gerüst, ferne Touren und Daten sind fertig. Zuerst Zeit, Leute und Geld, daneben werden die Berge geeicht. Dann zwei Prüfungen (RED 3, Fehler im Code und Konzept gegen Code), erst danach die übrigen fünf Themen (vom Auftraggeber am 25.12.2026 entschieden).
 
 **Blüemlisalp (3.3) und Gran Paradiso (30.1) angenommen (24.12.2026).** `FERTIG` beim Betreuer bei beiden ja. Bilder und Bericht kommen mit den Écrins.
 

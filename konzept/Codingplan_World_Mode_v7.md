@@ -1,4 +1,4 @@
-# Mountain Master Coding-Plan World Mode v6
+# Mountain Master Coding-Plan World Mode v7
 
 Dec 25, 2026 · @Pascal
 
@@ -55,14 +55,14 @@ Der World Mode ist die Karriere rund um die Touren aus dem Prototyp. Man fängt 
 | WM7.2 | Welt und Archiv | Welt, Berg mit Geschichte, alle Kletterer, eigene Geschichte | P304 | Entwürfe in oberflaeche/ | WM6.2 |
 | WM7.3 | Ereignisse zuhause | Liste der Ereignisse durchgehen und Texte auf Englisch schreiben | P40, P230, P258 | keine | WM3 bis WM6 |
 | WM7.4 | Deutsche Texte | Alles übersetzen, wenn die englischen Texte feststehen | P330 | keine | WM7.3 |
-| WM8.1 | RED 3 | Zwei Prüfungen, Fehler im Code und Konzept gegen Code. Danach beheben | alle | keine | WM0 bis WM7 |
+| WM8.1 | RED 4 | Zwei Prüfungen, Fehler im Code und Konzept gegen Code. Danach beheben | alle | keine | WM0 bis WM7 |
 | WM8.2 | Probekarrieren | Viele Karrieren und viele Welten bis 2020 laufen lassen, ohne und mit Spieler | P117 | Arbeitspunkte A5, A6, A30, A34, A43, A44, A46, A51 | WM8.1 |
 | WM8.3 | Eichen | Alle Startwerte an echten Zahlen einstellen | A48 | Eichliste in spiel/EICHEN.md | WM8.2 |
 | WM8.4 | Verkaufsfertig | Installer mit allen Karten, Namen prüfen, Updates ohne kaputte Spielstände | P313, P324, A9 | keine | WM8.3 |
 
 ## Ablauf
 
-Entschieden am 24.12.2026. Statt sechs Wellen gibt es acht Themen mit je einem Chat. Geändert am 25.12.2026: Zuerst laufen Zeit, Leute und Geld, weil die anderen auf ihnen aufbauen, danach die übrigen fünf. Die Berge werden daneben geeicht (`spiel/AUFTRAG_EICHEN.md`), die Themen ändern deshalb nichts an den Regeln am Berg. Fehlt etwas aus einem anderen Thema, baut man mit einem Platzhalter weiter und tauscht ihn später.
+Entschieden am 24.12.2026. Statt sechs Wellen gibt es acht Themen mit je einem Chat. Geändert am 25.12.2026: Zuerst laufen Zeit, Leute und Geld, weil die anderen auf ihnen aufbauen, danach kommen zwei Prüfungen (RED 3) und erst dann die übrigen fünf. Die Berge werden daneben geeicht (`spiel/AUFTRAG_EICHEN.md`), die Themen ändern deshalb nichts an den Regeln am Berg. Fehlt etwas aus einem anderen Thema, baut man mit einem Platzhalter weiter und tauscht ihn später.
 
 | Schritt | Wer | Was | Wann |
 | --- | --- | --- | --- |
@@ -70,7 +70,9 @@ Entschieden am 24.12.2026. Statt sechs Wellen gibt es acht Themen mit je einem C
 | Ferne Touren (WM-E) | 1 Chat | Etappenblatt je Karte, damit Touren weit weg ohne Karte gerechnet werden, mögliche neue Routen, Gleichheitstest | seit 24.12.2026, neben RED |
 | Daten | 2 Chats mit Sonnet | A28, A29, A50 und A39, A40, A47 | fertig am 24.12.2026 |
 | Erste drei Themen | 3 Chats | Zeit, Leute, Geld (`spiel/AUFTRAG_WM_THEMEN.md`) | neben dem Eichen der Berge, vorbereitet am 25.12.2026 |
-| Übrige fünf Themen | 5 Chats | Beziehungen, Planung, Expeditionen, Ruhm, Seiten | danach, Seiten erst nach S4b |
+| RED 3 | 2 Prüfungen | Fehler im Code und Konzept gegen Code, für Gerüst, ferne Touren, Zeit, Leute und Geld. Danach beheben | wenn die ersten drei Themen angenommen sind |
+| Zweite Themen | 3 Chats | Beziehungen, Ruhm, Planung | erst nach RED 3 |
+| Letzte Themen | 2 Chats | Expeditionen, Seiten | danach |
 | Prüfer | 1 Chat | setzt laufend zusammen, testet das Ganze, schreibt auf, was rot ist und wem es gehört | mit den Themen |
 | Abnahme | Betreuer | prüft, legt Fragen vor | danach |
 | Schluss | | WM7.3, WM8.1 bis WM8.4, WM7.4 | nacheinander |
