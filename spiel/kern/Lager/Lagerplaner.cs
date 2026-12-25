@@ -75,7 +75,8 @@ public sealed class Lagerplaner
     /// </summary>
     /// <param name="stunden">Wie lange der Langsamste mit halber Last von Platz zu Platz braucht (P96).</param>
     /// <param name="gipfelUndZurueck">Stunden von diesem Platz zum Gipfel und wieder hierher.</param>
-    public List<Geplant>? WaehleLager(IReadOnlyList<Platzangebot> plaetze, Func<int, int, double> stunden, Func<int, double> gipfelUndZurueck, Lagerzahl zahl = Lagerzahl.Normal)
+    /// <param name="anEinemTag">Kommen die Träger mit Last an einem Tag zu diesem Platz und zurück ins Basislager? Danach richtet sich Lager 1, denn dorthin geht jede Last. Ohne Angabe zählt es nicht.</param>
+    public List<Geplant>? WaehleLager(IReadOnlyList<Platzangebot> plaetze, Func<int, int, double> stunden, Func<int, double> gipfelUndZurueck, Lagerzahl zahl = Lagerzahl.Normal, Func<int, bool>? anEinemTag = null)
     {
         double normal = _abstand[(int)zahl];
         var l = new List<Geplant>();
@@ -83,18 +84,23 @@ public sealed class Lagerplaner
         while (gipfelUndZurueck(hier) > _gipfeltag)
         {
             int weit = hier, gut = -1, eng = -1;          // höchster Platz überhaupt, höchster guter, höchster enger
-            int gutWeit = -1;                              // höchster guter bis neun Stunden
+            int gutWeit = -1, engWeit = -1;                // höchster guter und höchster enger bis neun Stunden
+            bool tag = hier == 0 && anEinemTag is not null && Enumerable.Range(1, plaetze.Count - 1).Any(i => plaetze[i].Sicher && (plaetze[i].Wert >= 2 || plaetze[i].StufeMoeglich) && anEinemTag(i));
             for (int i = hier + 1; i < plaetze.Count; i++)
             {
                 double t = stunden(hier, i);
                 if (t > Math.Max(_hoechstens, normal)) break;
+                if (tag && !anEinemTag!(i)) break;
                 bool nah = t <= normal, istGut = plaetze[i].Sicher && plaetze[i].Wert >= 3;
                 if (nah) weit = i;
                 if (istGut) { gutWeit = i; if (nah) gut = i; }
                 if (nah && plaetze[i].Sicher && (plaetze[i].Wert == 2 || plaetze[i].StufeMoeglich)) eng = i;
+                if (plaetze[i].Sicher && (plaetze[i].Wert == 2 || plaetze[i].StufeMoeglich)) engWeit = i;
             }
             double kaeme = plaetze[weit].Hoehe - plaetze[hier].Hoehe;
             if (gut < 0 || plaetze[gut].Hoehe - plaetze[hier].Hoehe < _reichtNicht * kaeme) gut = gutWeit >= 0 ? gutWeit : gut;
+            // Für Lager 1 gilt dieselbe Regel auch bei engen Plätzen, sonst stünde es noch unter dem Eisbruch
+            if (tag && gut < 0 && engWeit >= 0 && (eng < 0 || plaetze[eng].Hoehe - plaetze[hier].Hoehe < _reichtNicht * (plaetze[engWeit].Hoehe - plaetze[hier].Hoehe))) eng = engWeit;
             int wahl = gut >= 0 ? gut : eng;
             if (wahl < 0) return null;
             l.Add(new Geplant(wahl, stunden(hier, wahl), gut < 0));

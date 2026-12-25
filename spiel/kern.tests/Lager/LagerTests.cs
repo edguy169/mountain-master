@@ -254,6 +254,9 @@ public static class LagerTests
         // Der beste gute Platz liegt zu tief, dann darf die Etappe neun Stunden dauern
         Platzangebot[] tief = { new(0, 4000, 3, true), new(1, 4200, 3, true), new(2, 5000, 1, true), new(3, 5300, 3, true) };
         Ist.Gleich(3, P.WaehleLager(tief, (a, c) => a == 0 ? new[] { 0, 1.5, 6, 8.5 }[c] : 3, a => a == 0 ? 20 : 10)![0].Platz, "bis neun Stunden zum guten Platz");
+        // Lager 1 nur so weit, wie die Träger mit Last an einem Tag hin und zurück kommen. Schaffen sie keinen Platz, zählt es nicht, und für die Lager darüber nie
+        Platzangebot[] eis = { new(0, 5340, 3, true), new(1, 6170, 1, true, true), new(2, 6280, 2, true), new(3, 6460, 3, true), new(4, 7400, 3, true) }; double Weit(int a, int c) => (c - a) * 2;
+        Ist.Gleich(3, P.WaehleLager(eis, Weit, a => a < 4 ? 20 : 10)![0].Platz, "ohne Träger der gute Platz"); var mit = P.WaehleLager(eis, Weit, a => a < 4 ? 20 : 10, anEinemTag: i => i <= 2)!; Ist.Gleich(2, mit[0].Platz, "mit Last an einem Tag hin und zurück"); Ist.Gleich(4, mit[1].Platz, "darüber wie immer"); Ist.Gleich(3, P.WaehleLager(eis, Weit, a => a < 4 ? 20 : 10, anEinemTag: _ => false)![0].Platz, "schafft es keiner, wie bisher");
         // Welcher Plan (P174), Zahlen aus der Tabelle für den Everest
         (int, double)[] vier = { (3, 60), (4, 62), (5, 80), (6, 101), (8, 132) }, gross = { (3, 43), (4, 37), (5, 35), (6, 38), (8, 42) };
         Ist.Gleich(4, vier[P.WaehlePlan(vier, Reserve.Normal)].Item1, "zu viert vier Lager"); Ist.Gleich(6, gross[P.WaehlePlan(gross, Reserve.Normal)].Item1, "ein großes Team nimmt mehr"); Ist.Gleich(3, gross[P.WaehlePlan(gross, Reserve.Knapp)].Item1, "Mutige gleich wenige"); Ist.Gleich(8, gross[P.WaehlePlan(gross, Reserve.MitSpielraum)].Item1, "Vorsichtige lassen sich Zeit");

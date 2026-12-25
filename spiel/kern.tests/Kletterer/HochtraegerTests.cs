@@ -28,7 +28,7 @@ public static class HochtraegerTests
         // Punkte in Prozent, Höhe und Kraft mindestens, dann der Schnitt aus dem Konzept: Eis, Kraft, Ausdauer, Höhe, Überleben, Last auf 6.500 und 7.500 m
         (Dictionary<int, double> Punkte, int Mind, double[] Schnitt, double Kg65, double Kg75)[] soll =
         {
-            (new() { [20] = 65, [30] = 30, [40] = 5 }, 3, new[] { 1.5, 3, 3, 3, 2 }, 15, 13), (new() { [20] = 5, [30] = 60, [40] = 30, [50] = 5 }, 4, new[] { 2.5, 4, 4, 4, 3 }, 19, 15),
+            (new() { [20] = 65, [30] = 30, [40] = 5 }, 3, new[] { 1.5, 3, 4, 3, 2 }, 15, 13), (new() { [20] = 5, [30] = 60, [40] = 30, [50] = 5 }, 4, new[] { 2.5, 4, 4, 4, 3 }, 19, 15),
             (new() { [40] = 15, [50] = 60, [65] = 24, [80] = 1 }, 5, new[] { 5.0, 5, 6, 6, 5 }, 22, 18), (new() { [50] = 10, [65] = 65, [80] = 24, [100] = 1 }, 6, new[] { 6, 6, 7, 7, 6.5 }, 25, 20),
         };
         var fuehrt = new double[4];
@@ -36,7 +36,7 @@ public static class HochtraegerTests
         {
             var l = Viele(kern, s, n); var x = soll[(int)s];
             foreach (var g in l.GroupBy(k => Startregeln.Kosten(k.Koennen))) Ist.Wahr(x.Punkte.TryGetValue(g.Key, out double p) && Math.Abs(100.0 * g.Count() / n - p) < 4, $"{s}: {g.Key} Punkte bei {100.0 * g.Count() / n:0} %");
-            Ist.Wahr(l.All(k => k[Faehigkeit.Hoehe] >= x.Mind && k[Faehigkeit.Kraft] >= x.Mind), $"{s}: Höhe und Kraft mindestens {x.Mind}"); Ist.Wahr(l.All(k => Hoechstwerte.Passt(k.Talent, k.Schwerpunkt, k.Koennen)), "nie mehr, als das Talent hergibt");
+            Ist.Wahr(l.All(k => k[Faehigkeit.Hoehe] >= x.Mind && k[Faehigkeit.Kraft] >= x.Mind && k[Faehigkeit.Ausdauer] >= Math.Max(4, x.Mind)), $"{s}: Höhe und Kraft mindestens {x.Mind}, Ausdauer mindestens 4"); Ist.Wahr(l.All(k => Hoechstwerte.Passt(k.Talent, k.Schwerpunkt, k.Koennen)), "nie mehr, als das Talent hergibt");
             var f = new[] { Faehigkeit.Eis, Faehigkeit.Kraft, Faehigkeit.Ausdauer, Faehigkeit.Hoehe, Faehigkeit.Ueberleben }; var ist = f.Select(y => l.Average(k => (double)k[y])).ToArray();
             double kg65 = l.Average(k => bewegung.KannTragen(k[Faehigkeit.Kraft], 6500, Bewegungsregeln.Lastgelaende.Schnee)), kg75 = l.Average(k => bewegung.KannTragen(k[Faehigkeit.Kraft], 7500, Bewegungsregeln.Lastgelaende.Schnee));
             fuehrt[(int)s] = l.Count(k => kern.Hochtraegerregeln.FuehrtTrupp(new Koerper(k, Regeln))) / (double)n;

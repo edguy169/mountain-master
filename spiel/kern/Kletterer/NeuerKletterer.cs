@@ -91,10 +91,10 @@ public sealed class NeuerKletterer
     }
 
     /// <summary>
-    /// Ein Hochträger (P163): entsteht wie jeder andere, mit Namen, Charakter und Aussehen. Punkte und Profil kommen aus seiner Stufe, Höhe und Kraft haben einen Mindestwert.
+    /// Ein Hochträger (P163): entsteht wie jeder andere, mit Namen, Charakter und Aussehen. Punkte und Profil kommen aus seiner Stufe, Höhe, Kraft und Ausdauer haben einen Mindestwert.
     /// Für ihn zählen weder die Altersgrenzen der Neuen noch die Aufnahme in den Staatskader.
     /// </summary>
-    internal static Kletterer AlsHochtraeger(Anlage anlage, Kartei kartei, Zufall r, Hochtraegerstufe stufe, string land, bool sherpa, int punkte, string profil, Schwerpunkt schwerpunkt, int hoehe, int kraft, int jahr)
+    internal static Kletterer AlsHochtraeger(Anlage anlage, Kartei kartei, Zufall r, Hochtraegerstufe stufe, string land, bool sherpa, int punkte, string profil, Schwerpunkt schwerpunkt, int hoehe, int kraft, int ausdauer, int jahr)
     {
         var n = new NeuerKletterer(anlage, kartei, jahr) { _hochtraeger = true };
         for (int versuch = 0; ; versuch++)
@@ -111,7 +111,7 @@ public sealed class NeuerKletterer
         n.Talent = r.Choices(Enum.GetValues<Talentstufe>(), anteile)[0];
         n.Schwerpunkt = schwerpunkt; n.Punkte = punkte;
         var hoechstens = Enumerable.Range(0, Begriffe.AnzahlFaehigkeiten).Select(i => n.Hoechstwert((Faehigkeit)i)).ToArray();
-        var mindestens = Enumerable.Repeat(1, Begriffe.AnzahlFaehigkeiten).ToArray(); mindestens[(int)Faehigkeit.Hoehe] = hoehe; mindestens[(int)Faehigkeit.Kraft] = kraft;
+        var mindestens = Enumerable.Repeat(1, Begriffe.AnzahlFaehigkeiten).ToArray(); mindestens[(int)Faehigkeit.Hoehe] = hoehe; mindestens[(int)Faehigkeit.Kraft] = kraft; mindestens[(int)Faehigkeit.Ausdauer] = ausdauer;
         n.Werte = Profile.Verteile(r, punkte, Profile.Gewichte(profil), hoechstens, mindestens);
         n.WuerfleCharakter(r);
         var k = n.Fertig(kartei, r);

@@ -158,6 +158,8 @@ public sealed partial class Expedition
         double e = 0; for (int i = von; i < bis; i++) { var b = Berg.Etappe(i, Heute, false); double h = b.Stunden * Tempo(t) * (1 + .34 * last); e += Kraft(t, i, i + 1, h, last, b, MitLuft(i, i + 1, 4)); if (zurueck) e += Kraft(t, i + 1, i, b.StundenHinunter * Tempo(t), 0, b); }
         return t.M.Koerper.Energie - e >= Basislager.BleibtUebrig;
     }
+    /// <summary>Käme einer mit voller Last an einem Tag zu einem Lager und zurück, mit derselben Stunde Spielraum wie beim Vorschlag für den Tag? Danach sucht der Leiter den Platz für Lager 1 aus.</summary>
+    public static bool TraegtAnEinemTag(Basislagerregeln r, double ausdauer, double stunden, double hinunter) => 400 / (150 + 50 * Math.Max(1, ausdauer)) * (stunden * (1 + .34 * .8) + hinunter) <= r.TagStunden + 1;
     /// <summary>Am Weg wird sechs Stunden am Tag gearbeitet, darauf beruhen die Tage im Plan (P98). Welcher Teil der ganzen Etappe hin und zurück ist das?</summary>
     private double Wegtag(Expeditionsteilnehmer t, int bis) { var b = Berg.Etappe(bis - 1, Heute, false); return Math.Min(1, 6 / (Tempo(t) * (b.Stunden * 1.17 + b.StundenHinunter))); }
     /// <summary>Wie viel von einem Arbeitstag am Weg er heute noch schafft, 0 bis 1.</summary>

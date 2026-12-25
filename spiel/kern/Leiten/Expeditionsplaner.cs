@@ -22,8 +22,9 @@ public sealed record Expeditionsmitglied(Person Person, Kletterer Wer, bool Hoch
 /// <param name="MitLast">Stunden von Platz zu Platz für den Langsamsten mit halber Last.</param>
 /// <param name="OhneLast">Dasselbe für einen gewöhnlichen Kletterer ohne Last.</param>
 /// <param name="GipfelUndZurueck">Stunden von diesem Platz zum Gipfel und wieder hierher.</param>
+/// <param name="AnEinemTag">Kommen die, die Lasten tragen, an einem Tag vom Basislager zu diesem Platz und zurück?</param>
 /// <param name="Eis">Ist die schwerste bekannte Stelle Eis oder Schnee?</param>
-public sealed record Bergprofil(IReadOnlyList<Platzangebot> Plaetze, Func<int, int, double> MitLast, Func<int, int, double> OhneLast, Func<int, double> GipfelUndZurueck, Gipfelgelaende Oben, bool Eis = true);
+public sealed record Bergprofil(IReadOnlyList<Platzangebot> Plaetze, Func<int, int, double> MitLast, Func<int, int, double> OhneLast, Func<int, double> GipfelUndZurueck, Gipfelgelaende Oben, bool Eis = true, Func<int, bool>? AnEinemTag = null);
 
 /// <summary>Der grobe Plan von zuhause (P172). Im Basislager und am Berg wird er nur noch genauer.</summary>
 /// <param name="Aufbau">Tage vom Basislager bis zum Gipfel, die Mitte vieler Durchläufe, dazu 10 und 90 von 100.</param>
@@ -62,7 +63,7 @@ public sealed class Expeditionsplaner
         var plaene = new List<(Lagerzahl Zahl, List<Geplant> L, int Gross, double Tage)>();
         foreach (var z in zahl is { } fest ? new[] { fest } : Enum.GetValues<Lagerzahl>())
         {
-            var l = Lager.WaehleLager(berg.Plaetze, berg.MitLast, berg.GipfelUndZurueck, z); if (l is null || plaene.Any(p => p.L.Count == l.Count)) continue;
+            var l = Lager.WaehleLager(berg.Plaetze, berg.MitLast, berg.GipfelUndZurueck, z, berg.AnEinemTag); if (l is null || plaene.Any(p => p.L.Count == l.Count)) continue;
             int gross = l.Count == 0 ? 0 : Lager.GrossesLager(l, berg.Plaetze); plaene.Add((z, l, gross, l.Count == 0 ? 1 : Tage(l, gross, 2).Mitte));
         }
         if (plaene.Count == 0) return null;

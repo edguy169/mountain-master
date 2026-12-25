@@ -1,6 +1,6 @@
 {
  "stand": "v210, P163 bis P165, Startwerte",
- "hinweis": "Punkte und Profile aus dem alten Stand. Neu sind die Mindestkraft, die Regel fuer Fixseile und das Fuehren eines Trupps. Gipfel nie.",
+ "hinweis": "Punkte und Profile aus dem alten Stand. Neu sind die Mindestkraft und die Mindestausdauer, die Regel fuer Fixseile und das Fuehren eines Trupps. Gipfel nie.",
  "stufen": {
   "einfach": {
    "m_am_tag": 14,
@@ -12,6 +12,7 @@
    },
    "hoehe_mindestens": 3,
    "kraft_mindestens": 3,
+   "ausdauer_mindestens": 4,
    "profile_prozent": {
     "hoehe": 50,
     "ausdauer": 30,
@@ -30,6 +31,7 @@
    },
    "hoehe_mindestens": 4,
    "kraft_mindestens": 4,
+   "ausdauer_mindestens": 4,
    "profile_prozent": {
     "hoehe": 55,
     "ausdauer": 25,
@@ -49,6 +51,7 @@
    },
    "hoehe_mindestens": 5,
    "kraft_mindestens": 5,
+   "ausdauer_mindestens": 5,
    "profile_prozent": {
     "hoehe": 60,
     "ausdauer": 15,
@@ -69,6 +72,7 @@
    },
    "hoehe_mindestens": 6,
    "kraft_mindestens": 6,
+   "ausdauer_mindestens": 6,
    "profile_prozent": {
     "hoehe": 65,
     "ausdauer": 10,

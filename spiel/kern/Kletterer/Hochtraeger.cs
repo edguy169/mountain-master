@@ -16,7 +16,7 @@ public sealed partial class Kletterer
 /// <summary>Was in daten/hochtraeger.json steht: wer als Hochträger kommt, was er kann, woher er stammt und was er kostet (P163 bis P165). Ohne eigenen Stand.</summary>
 public sealed class Hochtraegerregeln
 {
-    private sealed record Stufe(double AmTag, double Familie, int[] Punkte, double[] PunkteGewicht, int Hoehe, int Kraft, string[] Profile, double[] ProfileGewicht);
+    private sealed record Stufe(double AmTag, double Familie, int[] Punkte, double[] PunkteGewicht, int Hoehe, int Kraft, int Ausdauer, string[] Profile, double[] ProfileGewicht);
 
     /// <summary>Was jeder für die Expedition bekommt und danach behält (P140), zusammen rund 200 M.</summary>
     public static readonly IReadOnlyList<string> Ausruestung = new[] { Bewegung.Teil.Steigeisen, Bewegung.Teil.Pickel, Bewegung.Teil.Helm, Bewegung.Teil.Steigklemmen, Packliste.Biwaksack };
@@ -47,7 +47,7 @@ public sealed class Hochtraegerregeln
         {
             var s = d.GetProperty("stufen").GetProperty(n); var (p, pg) = Liste(s.GetProperty("punkte_prozent")); var (profil, g) = Liste(s.GetProperty("profile_prozent"));
             foreach (string x in profil) if (!Profile.ContainsKey(x)) throw new InvalidDataException("Profil " + x);
-            return new Stufe(s.GetProperty("m_am_tag").GetDouble(), s.GetProperty("familie_m").GetDouble(), p.Select(x => int.Parse(x, System.Globalization.CultureInfo.InvariantCulture)).ToArray(), pg, s.GetProperty("hoehe_mindestens").GetInt32(), s.GetProperty("kraft_mindestens").GetInt32(), profil, g);
+            return new Stufe(s.GetProperty("m_am_tag").GetDouble(), s.GetProperty("familie_m").GetDouble(), p.Select(x => int.Parse(x, System.Globalization.CultureInfo.InvariantCulture)).ToArray(), pg, s.GetProperty("hoehe_mindestens").GetInt32(), s.GetProperty("kraft_mindestens").GetInt32(), s.GetProperty("ausdauer_mindestens").GetInt32(), profil, g);
         }).ToArray();
         _fuehrtAb = d.GetProperty("trupp_fuehren_ab_fuehrung").GetInt32();
         foreach (var m in massivliste.EnumerateArray())
@@ -88,7 +88,7 @@ public sealed class Hochtraegerregeln
         string herkunft = sherpa ? "NEPALESE" : Herkunft.GetValueOrDefault(land) ?? throw new ArgumentException("Hier gibt es keine Hochträger: " + land, nameof(land));
         int punkte = r.Choices(s.Punkte, s.PunkteGewicht)[0];
         var (profil, schwerpunkt) = Profile[r.Choices(s.Profile, s.ProfileGewicht)[0]];
-        return NeuerKletterer.AlsHochtraeger(anlage, kartei, r, stufe, herkunft, sherpa, punkte, profil, schwerpunkt, s.Hoehe, s.Kraft, jahr);
+        return NeuerKletterer.AlsHochtraeger(anlage, kartei, r, stufe, herkunft, sherpa, punkte, profil, schwerpunkt, s.Hoehe, s.Kraft, s.Ausdauer, jahr);
     }
 }
 
