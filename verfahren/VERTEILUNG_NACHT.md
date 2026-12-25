@@ -119,7 +119,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 130.1 Colombian Andes, Ritacuba Blanco, 220 km², Gipfel weit weg: Cóncavo 3,5 km, Gipfel weit weg: Pan de Azúcar 4,9 km
 - [x] 131.1 Colombian Andes, Pico Simón Bolívar, 113 km²
 - [ ] 70.1 Kaukasus, Ushba, 952 km²
-- [ ] 71.1 Kaukasus, Mount Elbrus, 113 km²
+- [x] 71.1 Kaukasus, Mount Elbrus, 113 km²
 - [ ] 72.1 Kaukasus, Mount Kazbek, 113 km²
 - [ ] 73.1 Kaukasus, Tebulosmta, 113 km²
 - [ ] 74.1 Kaukasus, Mount Bazardüzü, 113 km²
