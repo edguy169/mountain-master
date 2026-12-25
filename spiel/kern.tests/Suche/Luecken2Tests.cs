@@ -228,6 +228,14 @@ public static class Luecken2Tests
         Console.WriteLine($"       {ja} mal ja, {nein} mal nein"); Ist.Wahr(ja > 0 && nein > 0, "mal so, mal so");
     }
 
+    /// <summary>Weigert sich einer, und es gibt hier gerade kein Zurück, bleiben sie zusammen und nehmen das Ungefährlichste. Vorher stürzte das Spiel dabei ab.</summary>
+    [Pruefung]
+    public static void Einer_weigert_sich_und_es_gibt_kein_Zurueck()
+    {
+        var e = MountainMaster.Tests.Entscheiden.EntscheidenProbe.Regeln.Value; var leute = Enumerable.Range(1, 3).Select(i => new Person { Nummer = i }).ToArray(); var wahl = new[] { new Moeglichkeit(Was.Weiter) { Stunden = 1, Chance = .001 }, new Moeglichkeit(Was.Schnell) { Stunden = 1, Chance = .2 } }; IReadOnlyList<IReadOnlyList<Moeglichkeit>> ms = leute.Select(_ => (IReadOnlyList<Moeglichkeit>)wahl).ToArray();
+        var b = e.Einigen(leute, ms, new[] { 20.0, 99, 99 }, Lagenart.Gescheitert, leute[1]); foreach (int plan in new[] { 0, 1 }) { var c = b with { Plan = plan, Haltungen = new[] { Haltung.WeigertSich, Haltung.Dafuer, Haltung.Dafuer } }; var (art, nr, _, _, _) = e.Aufloesen(leute, c, ms, (wer, weiter) => new Entscheidung.Gruppenteil(wer.Select(i => leute[i]).ToArray(), AlleinGefahr: 100, Grenze: 0)); Ist.Gleich(Entscheidung.Trennung.ZusammenDasUngefaehrlichste, art, "zusammen"); Ist.Gleich(0, nr, "das Ungefährlichste"); }
+    }
+
     /// <summary>Auch in Bhutan gibt es Hochträger. ANNAHME (Frage): Sie kommen aus Nepal.</summary>
     [Pruefung]
     public static void Hochtraeger_in_Bhutan()

@@ -113,7 +113,18 @@ Am Eiger gehen mehr Leute los, und an der Westflanke kommen deshalb mehr hinauf.
 
 ## Prüfungen
 
-GESAMTLAUF
+Ein Gesamtlauf in Teilen über alle 87 Prüfklassen. 695 Prüfungen waren grün, 11 rot, keine davon wegen des neuen Wetters. Neun waren schon vor meiner ersten Änderung rot (Stand `18469670`), die anderen zwei vor der Wetteränderung (Stand `26e8f592`). Das ist aus ihnen geworden:
+
+| Prüfung | Ursache | Stand jetzt |
+|---|---|---|
+| Welt der Karriere über zwei Jahre | **Echter Absturz.** Weigerte sich in einer fernen Tour einer, und es gab an der Stelle gerade kein Zurück, brach das Spiel ab. Jetzt bleiben sie zusammen und nehmen das Ungefährlichste (`Entscheidung.Aufloesen`), mit eigener Prüfung | Behoben |
+| Schmerztabletten, Länge am Trugberg, drei Prüfungen zu mehreren Teams | Die Prüfungen verließen sich auf bestimmte Zufälle oder alte Routen | Berichtigt, grün |
+| Lasten werden abgelegt (`Fix5bTests`) | Seit den neuen Werten für den Everest legt in den sechs Läufen niemand mehr Last ab | Offen, S4e |
+| Japaner Direttissima und Mittellegigrat (`TeamTests`) | Seit die Routen am Eiger neu gerechnet sind, passt die erwartete Schwierigkeit nicht mehr. Für die Direttissima wird jetzt Können 8 und 7 statt 7 verlangt, für den Mittellegigrat 4 statt 5 | Offen, Kartenbau oder Betreuer |
+| Tour und Karriere nebeneinander (`SpielstaendeTests`) | Die Rollen im Team (S6 Nachträge) stehen nach dem Laden im Spielstand und vorher nicht | Offen, S6 |
+| Klick in der Bergansicht und tausende zufällige Klicks (`BergansichtTests`, `SeitenTests`) | Zu langsam, einzelne Klicks brauchen 0,4 bis 0,6 statt höchstens 0,2 Sekunden, vor allem Linien vorschlagen | Offen, S6 |
+
+Die Prüfungen zu FIX-7, zum Wetter und zur Ferne sind grün, die zu FIX-7 und zum Wetter auch nach dem Zusammenführen mit S4e und S6. Die 1.000 Touren liefen vor diesem Zusammenführen.
 
 Die Wetterrechnung in Python (`verfahren/spiel/wetter.py`) ist genauso geändert. Beide geben in allen Gebieten dasselbe Wetter. Die Monsunwerte rechnet `werkzeug/monsun.py`.
 

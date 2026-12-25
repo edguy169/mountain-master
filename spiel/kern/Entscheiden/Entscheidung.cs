@@ -237,14 +237,15 @@ public sealed class Entscheidung
         var weiter = weg.Length > 0 ? alle.Except(weg).ToArray() : allein; var zurueck = weg.Length > 0 ? weg : alle.Except(allein).ToArray();
         var grund = Teilengrund.Keiner;
         if (weiter.Length > 0 && zurueck.Length > 0) { (bool ja, grund) = DarfTeilen(new[] { teil(weiter, true), teil(zurueck, false) }, sachenReichen); if (ja) return (Trennung.Teilen, b.Plan, weiter, zurueck, grund); }
-        if (weg.Length > 0 && (abstieg || !moeglich[weg[0]][b.Plan].ZumZiel))
+        // Gibt es hier gerade kein Zurück, bleiben sie zusammen und nehmen das Ungefährlichste, auch wenn sich einer weigert (FIX-7, vorher Absturz)
+        int um = -1; for (int i = 0; i < moeglich[0].Count; i++) if (moeglich[0][i].Art == Was.Umkehren) { um = i; break; }
+        if (weg.Length > 0 && (abstieg || um < 0 || !moeglich[weg[0]][b.Plan].ZumZiel))
         {
             var p = gruppe[weg[0]]; var ms = moeglich[weg[0]]; int best = -1; double g = 0;
             for (int i = 0; i < ms.Count; i++) if (!ms[i].Allein && Gefahr(p, ms[i], gruppe) is var x && (best < 0 || x < g)) (best, g) = (i, x);
             return (Trennung.ZusammenDasUngefaehrlichste, best, alle, Array.Empty<int>(), grund);
         }
-        int um = -1; for (int i = 0; i < moeglich[0].Count; i++) if (moeglich[0][i].Art == Was.Umkehren) { um = i; break; }
-        return (Trennung.AlleKehrenUm, um, Array.Empty<int>(), alle, grund);
+        return um < 0 ? (Trennung.AlleZusammen, b.Plan, alle, Array.Empty<int>(), grund) : (Trennung.AlleKehrenUm, um, Array.Empty<int>(), alle, grund);
     }
 
     // ---- Helfen (P170) ---------------------------------------------------------------------------------------------------------------------------
