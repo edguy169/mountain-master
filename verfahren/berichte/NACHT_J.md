@@ -16,6 +16,7 @@ Begonnen am 24.12.2026 um 22:20 Uhr. 27 Karten, je Karte ein eigener Agent, drei
 | 248.1 Jebel Toubkal | 155 km² | 62.135 | 12, 4 | 13,1 | ja, ja | Gipfel Toubkal 149 m gerückt | Nur 30-m-Höhen. Alle Linien vom Programm, geschätzt |
 | 60.1 Snowdonia | 155 km² | 38.897 | 19, 3 | 13,0 | ja, ja | Gipfel Snowdon (1,9 km), 1 Route verlegt | Laserscan. Zwei Meldungen der Prüfung angesehen, beide richtig (West Indian Face ist ein Name, Ostgrat meint den Crib Goch) |
 | 150.1 Corno Grande | 69 km² | 20.226 | 6, 2 | 6,9 | ja, ja | 0 | Grenze stellenweise über Rücken. Alle Linien vom Programm, geschätzt |
+| 154.1 Korsika, Monte Cinto | 122 km² | 67.534 | 5, 2 | 19,0 | ja, ja | 0 | Alle Linien vom Programm, geschätzt |
 
 ## Hängt
 
