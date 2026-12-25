@@ -470,9 +470,16 @@
     },
     {
      "name": "West-Rongbuk-Gletscher auf rund 6000 m nördlich des Sattels zwischen Pumori und Lingtren",
-     "lat": 28.0375,
-     "lon": 86.84667,
-     "z": 6000,
+     "lat": 28.04259,
+     "lon": 86.85173,
+     "z": 5990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordwand",
+     "lat": 28.03181,
+     "lon": 86.85483,
+     "z": 6389,
      "genau": "geschätzt"
     },
     {
@@ -487,7 +494,7 @@
     {
      "name": "Vom Basislager im Rongbuk-Tal über den Rongbuk-Gletscher und den West-Rongbuk-Gletscher bis unter die Nordseite des Lingtren; im Altbestand steht nur der Name, der Weg ist geschätzt",
      "von_z": 5000,
-     "bis_z": 6000,
+     "bis_z": 5990,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 1,
@@ -502,7 +509,7 @@
     },
     {
      "name": "Nordseite des Gipfelbaus vom West-Rongbuk-Gletscher zum Gipfel; nichts darüber ist belegt, Steilheit und Bausteine sind geschätzt",
-     "von_z": 6000,
+     "von_z": 5990,
      "bis_z": 6713,
      "baustein": "Firnhang",
      "fels": 0,

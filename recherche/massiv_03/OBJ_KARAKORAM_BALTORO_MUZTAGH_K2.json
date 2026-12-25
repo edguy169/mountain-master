@@ -187,9 +187,9 @@
   {
    "art": "scharte",
    "name": "Negrotto-Sattel (6300 m)",
-   "lat": 35.85083,
-   "lon": 76.48722,
-   "z": 6300,
+   "lat": 35.86173,
+   "lon": 76.50345,
+   "z": 6208,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
@@ -943,9 +943,9 @@
     },
     {
      "name": "Negrotto-Sattel (6300 m)",
-     "lat": 35.85083,
-     "lon": 76.48722,
-     "z": 6300,
+     "lat": 35.86173,
+     "lon": 76.50345,
+     "z": 6208,
      "genau": "geschätzt"
     },
     {
@@ -988,7 +988,7 @@
     {
      "name": "Von Basislager am Godwin-Austen-Gletscher bis Negrotto-Sattel (6300 m), Südwestgletscher und Hang zum Negrotto-Sattel (Gelände nicht beschrieben)",
      "von_z": 5000,
-     "bis_z": 6300,
+     "bis_z": 6208,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
@@ -1003,7 +1003,7 @@
     },
     {
      "name": "Von Negrotto-Sattel (6300 m) bis Lager 2 beim kleinen Gratgipfel (6950 m), unterer Südsüdwestpfeiler zum kleinen Gratgipfel",
-     "von_z": 6300,
+     "von_z": 6208,
      "bis_z": 6950,
      "baustein": "Felsgrat",
      "fels": 4,
