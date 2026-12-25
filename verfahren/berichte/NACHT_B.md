@@ -23,11 +23,10 @@ Chat Südpol und Abenteuerkarten. Alle Karten nur mit `verfahren/programm/` geba
 | 274.1 Mount Erebus | 21.378 | 4, dazu 2 Verweise | 8,1 | ja, ja | Gipfel auf die höchste Stelle des Kraterrands gesetzt, Höhen dort 22 m zu hoch und auf 3794 m gebracht. Meereis vor den beiden Kaps ist mit drin |
 | 296.1 Toussidé | 13.839 | 1, dazu 2 Verweise | 4,8 | ja, ja | Mit der Caldera Trou au Natron. Die Salzkruste darin steht als Wasser in der Karte, in Wahrheit ist sie meist trocken |
 | 295.1 Emi Koussi | 25.519 | 2, dazu 2 Verweise | 7,4 | ja, ja | Mit der ganzen Caldera, 435 km² statt 113 |
-<!-- neue Zeile hier -->
 
 ## Hängt
 
-Bisher nichts.
+Nichts, alle 19 Karten sind fertig.
 
 ## Alte Karten (Südpol und Abenteuer)
 
@@ -36,8 +35,21 @@ Alle 21 Karten nachgesehen. Keine Höhenkachel fehlt auf Land, Lücken gibt es n
 ## Funde im Programm
 
 - **Naht in den Höhen der USA.** Auf dem Mount Jefferson läuft über den Whitewater Glacier eine gerade Stufe von 3 bis 30 m, weil dort zwei Messungen aneinanderstoßen. Keine Route kreuzt sie, sie sieht aber wie eine kleine Wand aus. Vorschlag: Nähte zwischen zwei Messungen weich überblenden und die Karte dann neu rechnen.
+- **Eckige Stufe an gekappten Gipfeln, behoben.** Wo gemessene Höhen über den Gipfel hinausschossen, blieb rund um den Gipfel eine Stufe im Hang (am Terror 11 m). Jetzt läuft das weich aus. Vorher gebaut und deshalb einmal anzusehen: 87.1, 124.1, 138.1, 245.1 und Denali.
+- **Bildraster, behoben.** Mit 5 m Gelände und 8 m Bild lag der Untergrund verschoben. `neu.py` setzt das jetzt immer passend.
+- **Aufnahme ohne Farbkanal, behoben.** Sie brach das Laden des Satellitenbilds ab, jetzt gilt die nächste.
+- **Grenze geändert?** Dann auch den alten Ordner in `massive/` des eigenen Klons löschen, sonst nimmt das Programm dessen altes Gitter.
+- `neu.py` gibt frei stehenden Vulkanen mit zwei Gipfeln (Kibo und Mawenzi) keinen Ring als Grenze, dann wächst die Karte bis in die Ebene. Von Hand gesetzt.
+- `rechnen` bricht ab, wenn ein Wegpunkt außerhalb der Karte liegt. Vorschlag: den Punkt mit Namen melden.
 - `neu.py` trägt bei Vulkanen außerhalb der Tropen den Block `vulkan` nicht immer ein, dann gelten die Werte für die Tropen. Bisher von Hand gesetzt.
 
 ## Fragen mit Vorschlag
 
-Bisher keine.
+1. **Rishiri, Südgrat.** Der obere Teil steht jetzt mit Fels 4 in der Karte, die Recherche sagt 3. Er ist im Gelände über 60 Grad steil, mit Fels 3 hielt ihn das Programm für eine Abseilstelle. Vorschlag: so lassen.
+2. **Mount Hood, Gletscher.** Das Eis ist auf heute beschnitten (5 km²), um 1981 waren es rund 13 km². Vorschlag: mit dem Umriss aus dem Archiv neu rechnen, wie beim Rainier und Kilimanjaro.
+3. **Mount Jefferson, Stufe in den Höhen** am Whitewater Glacier. Vorschlag: erst das Programm Nähte überblenden lassen, dann neu rechnen.
+4. **Mount Shasta, zwei Linien.** Green Butte Ridge läuft über den Rücken nebenan, West Face Gully liegt oben zu dicht am Casaval Ridge. Vorschlag: später zusammen mit anderen Feinarbeiten richten.
+
+## Ablauf
+
+Drei Agenten haben die ersten Karten gebaut. Gegen 2 Uhr war das Kontingent des stärksten Modells aufgebraucht (wieder frei ab 31.12., 8 Uhr). Die letzten sechs Karten hat ein frischer Agent mit dem nächststärksten Modell fertiggestellt.
