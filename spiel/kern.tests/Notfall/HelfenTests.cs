@@ -23,7 +23,7 @@ public static class HelfenTests
         foreach (var (stufe, medizin, soll) in new[] { (Stufe.Mittel, 6, true), (Stufe.Leicht, 6, false), (Stufe.Mittel, 0, false) })
         {
             using var l = NotfalltourTests.Eiger(31, 2, 1985, stelle: .3); l.Gruppe.Medizin = medizin; NotfalltourTests.Bricht(l, 1, stufe, Zustandsart.Rippen); l.Tour.Schritt(); Ist.Gleich(soll ? 1 : 0, l.Hat("berg.tabletten"), $"{stufe}, Medizin {medizin}"); Ist.Gleich(soll ? 1 : 0, l.Gruppe.Leute[1].Koerper.Schmerztabletten, "sie wirkt"); Ist.Gleich(medizin - (soll ? 1 : 0), l.Gruppe.Medizin, "eine Einheit"); NotfalltourTests.Laufe(l);
-            foreach (var t in l.Tour.Ereignisse.Where(e => e.Kennung == "berg.tabletten").GroupBy(e => e.Tag)) Ist.Gleich(1, t.Count(), "eine am Tag"); Ist.Gleich(0, l.Hat("berg.tabletten_zu_viel"), "nie zu viele");
+            foreach (var t in l.Tour.Ereignisse.Where(e => e.Kennung == "berg.tabletten").GroupBy(e => (e.Tag, e.Beteiligte[0]))) Ist.Gleich(1, t.Count(), "eine am Tag"); Ist.Gleich(0, l.Hat("berg.tabletten_zu_viel"), "nie zu viele");
         }
         using (var l = NotfalltourTests.Eiger(31, 2, 1985, stelle: .3))
         {

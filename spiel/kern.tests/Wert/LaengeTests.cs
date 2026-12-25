@@ -44,12 +44,12 @@ public static class LaengeTests
     [Pruefung]
     public static void Der_Erste_auf_einem_Gipfel_bekommt_immer_alles()
     {
-        // Der Normalweg am Mönch hat nur 270 m. Einmal ist es der Mönch, einmal ein Berg, auf dem noch niemand war
+        // Der Normalweg auf den Trugberg am Mönch hat unter 500 Höhenmeter. Einmal ist es der Mönch, einmal ein Berg, auf dem noch niemand war
         var moench = new TourwertungTests.Buehne(Ort.Eiger, 1966); var weg = moench.G.Routen.First(r => r.Name.StartsWith("Ostflanke vom Ewigschneefeld")); string berg = moench.R.AngabeZu(weg.Ziel)!.Name;
-        var normal = Geh(moench, berg, weg.Id, weg.Felder, gipfel: true).Leistungen[0].Gipfel[0]; BewegungHilfe.Nahe(normal.Hoehenmeter / 500, normal.Laenge, 1e-9, "die Länge zählt anteilig"); Ist.Wahr(normal.Laenge < .7, "der Weg ist kurz");
+        var normal = Geh(moench, berg, weg.Id, weg.Felder, gipfel: true).Leistungen[0].Gipfel[0]; BewegungHilfe.Nahe(normal.Hoehenmeter / 500, normal.Laenge, 1e-9, "die Länge zählt anteilig"); Ist.Wahr(normal.Laenge < .95, $"der Weg ist kurz, {normal.Hoehenmeter:0} m");
         var frei = new TourwertungTests.Buehne(Ort.Eiger, 1963, berg, new("", "Unbestiegen", 4100, 25, 40, false, false, false, 30));
         var erster = Geh(frei, berg, weg.Id, weg.Felder, merke: true, gipfel: true).Leistungen[0].Gipfel[0]; Ist.Wahr(erster.Laenge == 1 && erster.Rekorde.Any(r => r.Art == Rekordart.Berg && r.Mal == 5), "wer als Erster oben steht, bekommt alles, egal wie kurz der Weg war");
-        Ist.Wahr(Geh(frei, berg, weg.Id, weg.Felder, gipfel: true).Leistungen[0].Gipfel[0].Laenge < .7, "der Nächste nicht mehr");
+        Ist.Wahr(Geh(frei, berg, weg.Id, weg.Felder, gipfel: true).Leistungen[0].Gipfel[0].Laenge < .95, "der Nächste nicht mehr");
     }
 
     [Pruefung]
