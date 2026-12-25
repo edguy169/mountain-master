@@ -33,7 +33,7 @@
  },
  "gestein": {
   "standard": "Gneis",
-  "fest": 2,
+  "fest": 1,
   "flaechen": []
  },
  "gipfel": [
@@ -82,7 +82,8 @@
   "Alle Linien hat das Programm selbst gelegt. Die Routen der Trollwand liegen in der Nordostwand zwischen Trollryggen und Store Trolltind, ihr genauer Verlauf ist geschätzt und liegt eng beieinander.",
   "Die Baltica läuft in der Wand ein Stück bergab und quer, das kommt vom Schätzen und sollte später nach einem Wandbild berichtigt werden.",
   "Der Südgrat des Romsdalshornet über das Lillehornet liegt eher auf der Südostseite als genau im Süden.",
-  "Gestein überall Gneis mit mittlerer Festigkeit, die Recherche nennt die Trollwand brüchig. Baumgrenze 900 m und Schneegrenze 1600 m sind geschätzt.",
-  "Die Schwelle, ab der eine Wand ein eigenes Netz bekommt, steht hier auf 67 statt 65 Grad. Mit 65 Grad blieben in der Trollwand zwei Felder höher als erlaubt, weil das Programm sie immer wieder zusammenlegte."
- ]
+  "Die Schwelle, ab der eine Wand ein eigenes Netz bekommt, steht hier auf 67 statt 65 Grad. Mit 65 Grad blieben in der Trollwand zwei Felder höher als erlaubt, weil das Programm sie immer wieder zusammenlegte.",
+  "Festigkeit des Gesteins am 25.12.2026 an die Recherche angeglichen und neu gebaut (Version 2)."
+ ],
+ "version": 2
 }
