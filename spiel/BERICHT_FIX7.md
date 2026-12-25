@@ -133,3 +133,7 @@ Die Wetterrechnung in Python (`verfahren/spiel/wetter.py`) ist genauso geändert
 - **S6:** `BeginneRueckmarsch` geht erst, wenn die Expedition zu Ende ist und niemand mehr oben ist, sonst kommt ein Fehler.
 - **S4e:** In `kern/Leiten` ist nur diese eine Abfrage dazugekommen. In `kern/Koerper` fragt nur `Umgebung.Von` jetzt nach der Stunde des Schauers.
 - **Alle:** `Wetter.Um` gibt das Wetter zur Stunde. `Wetter.Schritt` gibt die ganzen acht Stunden, mit `NassVon` und `NassBis`.
+
+## Abnahme durch den Betreuer (25.12.2026)
+
+Angenommen, Fragen 1, 2, 3 und 5 wie eingebaut. Frage 4: Bhutan genauso, mit den Werten aus Nepal, Nordindien später. Die zwei Prüfungen zu den Routen am Eiger macht der Betreuer, wenn alle Routen gerechnet sind, die zwei in S6 kommen dort als Nachtrag.
