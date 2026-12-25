@@ -36,7 +36,7 @@ public sealed partial class Spielwerte
 
     public string TourStarten()
     {
-        Sicher(); if (IstAbenteuer) return StarteAbenteuer(); Packe(); if (_kern.Welt is null || _z.Packliste is null) return Seitennamen.Packliste; int ich = _z.Teams[0].Leute[0]; _t = new Tourstand { Laeuft = true, Ich = ich, Leute = _z.Teams[0].Leute.ToList(), Beginn = Anfang, Expedition = MitLagern };
+        if (Kinderplanung) return KinderLos(); Sicher(); if (IstAbenteuer) return StarteAbenteuer(); Packe(); if (_kern.Welt is null || _z.Packliste is null) return Seitennamen.Packliste; int ich = _z.Teams[0].Leute[0]; _t = new Tourstand { Laeuft = true, Ich = ich, Leute = _z.Teams[0].Leute.ToList(), Beginn = Anfang, Expedition = MitLagern };
         foreach (int n in _t.Leute) _kern.Ansicht.LerneBilder(n, _z.Berg);                                                         // die Bilder vom Berg haben alle gesehen (P223)
         if (MitLagern) { if (!StarteExpedition()) { _t = new Tourstand { Frage = KeineLager }; return Seitennamen.Frage; } } else StelleTour(Anfang, true);
         // Dazu die anderen am Berg (P328). Die selbst angelegten Teams gehen am selben Tag los
@@ -100,7 +100,7 @@ public sealed partial class Spielwerte
         JsonObject Z(string text, string art) => new() { ["text"] = text, ["art"] = art }; if (k.Tot) return Z(T("seite.spiel_z_tot"), "achtung"); if (Koerperregeln.Schlimmste(k) >= Stufe.Leicht && k.Leiden.MaxBy(l => l.Stufe) is { } l) return Z(T(Koerpertexte.Schluessel(l.Art)), "achtung");
         return k.Energie >= 60 ? Z(T("seite.spiel_z_ausgeruht"), "ok") : k.Energie >= 30 ? Z(T("seite.spiel_z_muede"), "ok") : Z(T("seite.spiel_z_erschoepft"), "achtung");
     }
-    private JsonObject Mensch(Kletterer k, Koerper koerper) { var z = Zustand(koerper); z["name"] = Lehre?.Wer("opa") == k.Nummer ? T("karriere_kindheit.opa") : k.Vorname; z["gesicht"] = Gesicht(k.Nummer); return z; }
+    private JsonObject Mensch(Kletterer k, Koerper koerper) { var z = Zustand(koerper); z["name"] = Lehre?.Wer("opa") == k.Nummer ? T("karriere_kindheit.opa") : k.Vorname; z["gesicht"] = Gesicht(k.Nummer); if (Lehre is not null && z["art"]!.GetValue<string>() == "achtung" && koerper.Leiden.Count > 0) z["text"] = T("karriere_kindheit.verletzt"); if (Lehre is { Plan.Id: "15" } && koerper.Hoehenkrankheit > 0 && Gruppe is not { Abwaerts: true }) (z["text"], z["art"]) = (T(koerper.Hoehenkrankheit > 35 ? "karriere_kindheit.kopfweh_schlimm" : "karriere_kindheit.kopfweh"), "achtung"); return z; }
 
     // ---- Am Berg --------------------------------------------------------------------------------------------------------------------------------
 
@@ -165,14 +165,14 @@ public sealed partial class Spielwerte
     private string Teamname(AndereTeams.Team t, int zahl) { int i = _z.Teams.FindIndex(z => z.Leute.Count > 0 && t.Leute.Any(l => l.Nummer == z.Leute[0])); return i > 0 ? T("seite.spiel_team_nr", ("nr", i + 1)) : T(zahl == 1 ? "seite.spiel_einer" : "seite.spiel_gruppe", ("zahl", zahl)); }
 
     /// <summary>Am Berg wird umgeplant (P333).</summary>
-    private void PlaneUm(Planlinie linie) { if (_t.Unterwegs && !_t.Expedition && !_t.Erkundet && _kern.LenkeUm(_kern.Ansicht.LinieAus(linie), _z.Berg, _t.Ich)) { _z.Linien.Gewaehlt = linie; Weiter(); } }
+    private void PlaneUm(Planlinie linie) { if (_t.Unterwegs && !_t.Expedition && !_t.Erkundet && _kern.LenkeUm(_kern.Ansicht.LinieAus(linie), _z.Berg, _t.Ich)) { _z.Linien.Gewaehlt = linie; Lehre?.Getan("band"); Weiter(); } }
     /// <summary>Umplanen kann nur, wer noch auf dem Weg nach oben ist und selbst bestimmt, wohin.</summary>
     public bool KannUmplanen => _t.Laeuft && _t.Unterwegs && !_t.Expedition && !_t.Erkundet && Gruppe is { Abwaerts: false, Stand: Gruppenstand.Unterwegs };
 
     // ---- Zum Nachlesen ------------------------------------------------------------------------------------------------------------------------------------
 
     public void BlattWaehlen(string was) => _t.Blatt = was;
-    private IEnumerable<Tagebucheintrag> Szenentagebuch() { if (_kern.Szenen is not { } f) yield break; for (int i = 0; i < f.Tagebuch.Count; i++) { if (ReferenceEquals(f.Tagebuch[i], f.Offen) && _t.Laeuft) continue; var z = f.Zeile(i); yield return new(z.Tag, (int)Math.Round(f.Tagebuch[i].Uhr), z.Wahl is null || f.Tagebuch[i].Wahlen.Count(w => w.Geht) < 2 ? z.Satz : T("seite.spiel_tagebuch_wahl", ("satz", z.Satz), ("wahl", z.Wahl))); } }
+    private IEnumerable<Tagebucheintrag> Szenentagebuch() { if (Lehre is { } lehre) { foreach (var e in Lehrtagebuch(lehre)) yield return e; yield break; } if (_kern.Szenen is not { } f) yield break; for (int i = 0; i < f.Tagebuch.Count; i++) { if (ReferenceEquals(f.Tagebuch[i], f.Offen) && _t.Laeuft) continue; var z = f.Zeile(i); yield return new(z.Tag, (int)Math.Round(f.Tagebuch[i].Uhr), z.Wahl is null || f.Tagebuch[i].Wahlen.Count(w => w.Geht) < 2 ? z.Satz : T("seite.spiel_tagebuch_wahl", ("satz", z.Satz), ("wahl", z.Wahl))); } }
 
     private IEnumerable<Tagebucheintrag> Lagertagebuch() => _kern.Lagerszenen is not { } l ? Array.Empty<Tagebucheintrag>() : l.Tagebuch.Select(s => new Tagebucheintrag(s.Tag, (int)Math.Round(s.Uhr), string.Join(' ', s.Jetzt.Select(l.Erzaehler.Text))));
 

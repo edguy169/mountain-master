@@ -55,7 +55,7 @@ public sealed partial class Spielkern
     /// <summary>Am Berg wird der Weg geändert (P333). Bis dorthin, wo sie sind, bleibt er gleich. Was schon gegangen ist, zählt weiter.</summary>
     internal bool LenkeUm(Linie neu, string ziel, int wer)
     {
-        if (Bergtour is not { } t || t.Gruppen.FirstOrDefault(g => g.Leute.Any(l => l.Nummer == wer)) is not { Abwaerts: false } gr || gr.Stand != Gruppenstand.Unterwegs) return false; var (auf, ab) = Wege(neu, ziel, wer); int hier = 0, bisher = 0, stelle = 0; for (int i = 0; i < gr.Stelle; i++) hier += gr.Auf.Stellen[i].Glieder.Length;
+        if (Bergtour is not { } t || t.Gruppen.FirstOrDefault(g => g.Leute.Any(l => l.Nummer == wer)) is not { Abwaerts: false } gr || gr.Stand != Gruppenstand.Unterwegs) return false; var (auf, ab) = Wege(neu, ziel, wer); if (Kindheit?.Lehrtour is not null) ab = auf.Hinunter(); int hier = 0, bisher = 0, stelle = 0; for (int i = 0; i < gr.Stelle; i++) hier += gr.Auf.Stellen[i].Glieder.Length;
         // Der neue Weg ist manchmal anders in Stellen geteilt. Dann fangen sie an der letzten davor wieder an, das sind höchstens 100 m
         for (int i = 0; i < auf.Stellen.Count && bisher <= hier; i++) { stelle = i; bisher += auf.Stellen[i].Glieder.Length; }
         t.PlaneUm(gr, auf, ab, stelle); Szenen?.Umgeplant(); return true;

@@ -182,6 +182,9 @@ public sealed class Bergbild
     /// <summary>So weit liegt ein Pendel über seinem Können.</summary>
     public double PendelDrueber(Pendel p) => _r.Pendeln.Wert(p.SeitlichM) - Wer.Blick.Fels;
 
+    /// <summary>Über diese Felder geht keine Suche, dort ist der Fels weg (WM-KIND). Ohne Kindheit immer leer.</summary>
+    public IReadOnlySet<int>? Gesperrt { get; set; }
+
     private double K(int f, Suchart a) => _mal[f] * _aufschlag[f] * (_grau[f] ? 1 + a.GrauExtra : 1) * (_zu[f] && a.ZuSchwerMal > 0 ? a.ZuSchwerMal : 1);
 
     private static double K(in Knoten k, double grau, double zu) => k.Mal * (k.Grau ? grau : 1) * (k.Zu ? zu : 1);
@@ -192,13 +195,15 @@ public sealed class Bergbild
     public void Verteuere(IEnumerable<int> felder, double mal) { foreach (int f in felder) { if (_aufschlag[f] == 1f) _teurer.Add(f); _aufschlag[f] = (float)(_aufschlag[f] * mal); _k[f].Mal = _mal[f] * _aufschlag[f]; } }
     public void OhneAufschlag() { foreach (int f in _teurer) { _aufschlag[f] = 1f; _k[f].Mal = _mal[f]; } _teurer.Clear(); _sperreNr++; }
 
+    private Func<int, bool>? Mit(Func<int, bool>? darf) => Gesperrt is not { Count: > 0 } weg ? darf : f => !weg.Contains(f) && (darf is null || darf(f));
+
     /// <summary>Der günstigste Weg von einem der Startfelder zu einem der Ziele, null wenn es keinen gibt.</summary>
     public int[]? Suche(ReadOnlySpan<int> starts, ReadOnlySpan<int> ziele, Suchart art)
     {
         _rundeNr++; _zielNr++; _laenge = 0;
         foreach (int z in ziele) _ziel[z] = _zielNr;
         foreach (int s in starts) Trage(ref _k[s], s, 0, -1);
-        bool nieZuSchwer = art.ZuSchwerMal <= 0, nurBekanntes = art.NurBekanntes; double grau = 1 + art.GrauExtra, zuMal = nieZuSchwer ? 1 : art.ZuSchwerMal; var darf = art.Darf; int runde = _rundeNr;
+        bool nieZuSchwer = art.ZuSchwerMal <= 0, nurBekanntes = art.NurBekanntes; double grau = 1 + art.GrauExtra, zuMal = nieZuSchwer ? 1 : art.ZuSchwerMal; var darf = Mit(art.Darf); int runde = _rundeNr;
         var pendel = art.Pendeln ? _pendel ??= Pendelnetz.Von(_g, _r.Pendeln) : null; var (von, nachbar, stunden) = (_b.NachbarVon, _b.Nachbar, _b.Stunden);
         while (_laenge > 0)
         {
@@ -309,6 +314,7 @@ public sealed class Bergbild
     /// </summary>
     internal (int[]? Weg, double Kosten) SucheGeleitet(int[] starts, int[] ziele, double grauExtra, Func<int, bool>? darf, double[] mindestens, ref bool vonZielen, bool erste = false)
     {
+        darf = Mit(darf);
         Bereite(); var (hin, hinRunde, her, hinaus) = (_hin!, _hinRunde!, _pendelHer!, _pendel!); bool vor = vonZielen;
         int runde = ++_rundeNr; _zielNr++; _laenge = 0; _fertig.Clear(); double grau = 1 + grauExtra, kosten = -1; var (von, nachbar, stunden, hoch) = (_b.NachbarVon, _b.Nachbar, _b.Stunden, _g.SchrittHoehe);
         double Noch(int f) => Math.Max(0, mindestens[f]) * Sicher;

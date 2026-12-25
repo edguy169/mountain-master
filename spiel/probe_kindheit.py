@@ -2,10 +2,21 @@
 Aufruf: python3 spiel/probe_oberflaeche.py --nur kindheit --fotos ORDNER, dazu in der Umgebung KIND_REGION (0 bis 6), KIND_BIS (Alter), KIND_AB (vorher überspringen), KIND_SPRACHE (en, de) und KIND_GROESSE (1920x1080)"""
 import os
 
+RING="""()=>{const b=window.__bild,A=Berg3D.ansicht,F=A.S.F,c=document.querySelector('#ansicht canvas.gl,.bergfeld canvas.gl')||document.querySelector('canvas.gl');if(!b||!b.ringe.length)return null;
+const r=c.getBoundingClientRect(),weg=new Set(b.marken.filter(m=>m.nr<0).map(m=>m.feld)),l=[];for(const f of b.ringe){if(weg.has(f))continue;const v=A.kam.position.clone().set(F.x[f],F.z[f],F.y[f]).project(A.kam);l.push([r.left+(v.x*.5+.5)*r.width,r.top+(-v.y*.5+.5)*r.height,F.z[f]])}
+l.sort((a,b)=>b[2]-a[2]);return l}"""
+async def zeichne(s,g,ok):
+    """Klickt das höchste Feld neben dem Ende der Linie wirklich mit der Maus an."""
+    for x,y,_ in await g.evaluate(RING) or []:
+        await g.mouse.click(x,y);await g.wait_for_timeout(500)
+        if await g.locator('[data-merk="undo"].leuchtet').count():await s.klick(merk='undo');continue
+        if await g.locator('[data-merk="fertig"]').count():ok(True,'ein Feld dazugezeichnet');return
+    ok(False,'kein Feld ließ sich anklicken')
+
 async def kindheit(neu,ok,ordner):
     region=int(os.environ.get('KIND_REGION','0'));bis=int(os.environ.get('KIND_BIS','18'));ab=int(os.environ.get('KIND_AB','0'));deutsch=os.environ.get('KIND_SPRACHE','en')=='de';w,h=map(int,os.environ.get('KIND_GROESSE','1920x1080').split('x'));alle=os.environ.get('KIND_ALLE')=='1'
     from probe_ablauf import sprache
-    s=await neu(w,h);g=s.g;n=0;kurz=f'{"de" if deutsch else "en"}_{w}';await sprache(s,deutsch)
+    s=await neu(w,h);g=s.g;n=0;kurz=f'{"de" if deutsch else "en"}_{w}';await sprache(s,deutsch);await g.evaluate("Bruecke.auf('berg3d','bild',d=>{window.__bild=d})")
     async def seite():return await g.evaluate('document.body.getAttribute("data-steht")')
     async def bild(name):
         nonlocal n
@@ -26,12 +37,27 @@ async def kindheit(neu,ok,ordner):
             if alter>bis:break
             tour=await g.locator('.auslassen[data-merk=antwort1]').count()
             if alter>=ab:await bild(f'{alter}_geschichte')
+            if await g.locator('.wochenplan').count():
+                for z in('fels','ausdauer','kraft','fels','eis'):await s.klick(merk=z+'1')
+                if alter>=ab:await bild(f'{alter}_plan')
+                await s.irgendwohin(merk='antwort0');continue
             await s.irgendwohin(merk='antwort1' if tour and alter<ab else 'antwort0')
         elif x=='berg':
             if await g.locator('.moeglich:not([disabled])').count()==0:
                 await s.berg();await bild(f'{alter}_drehen');r=await g.locator('#ansicht canvas.gl').bounding_box();await g.mouse.move(r['x']+r['width']/2,r['y']+r['height']/2);await g.mouse.down();await g.mouse.move(r['x']+r['width']/2+120,r['y']+r['height']/2,steps=4);await g.mouse.up()
                 await g.wait_for_function('!!document.querySelector(".moeglich:not([disabled])")',timeout=60000);ok(True,'die Karte ist gedreht');continue
             await bild(f'{alter}_berg');await s.irgendwohin(css='.moeglich:not([disabled])')
+        elif x=='expedition':await bild(f'{alter}_tour');await s.irgendwohin(css='.papier.jetzt .tinte >> nth=0')
+        elif x=='ziel':
+            await bild(f'{alter}_ziel');
+            for z in('berg1','route1'):
+                if await g.locator(f'[data-merk={z}]').is_enabled():await s.klick(merk=z)
+            await bild(f'{alter}_ziel_anders');await s.irgendwohin(css='.ziel .fuss .haupt')
+        elif x=='packliste':
+            await bild(f'{alter}_packen');await s.klick(css='#pack0 .teil >> nth=0');await s.klick(css='.kasten.pack >> nth=1');await bild(f'{alter}_gepackt');await s.irgendwohin(css='.packen .fuss .haupt')
+        elif x=='linie':
+            await s.berg();await bild(f'{alter}_linie');await s.klick(merk='loeschen');await g.wait_for_timeout(400);await bild(f'{alter}_linie_weg')
+            await zeichne(s,g,ok);await bild(f'{alter}_linie_gezeichnet');await s.klick(merk='fertig');await g.wait_for_timeout(400);await bild(f'{alter}_linie_fertig');await s.irgendwohin(merk='planen')
         elif x=='bericht':await bild(f'{alter}_bericht');await s.irgendwohin(css='.fuss .haupt')
         else:ok(False,'unbekannte Seite '+str(x));break
         ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]));s.fehler.clear()

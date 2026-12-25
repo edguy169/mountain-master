@@ -25,7 +25,9 @@ public sealed partial class Bergansicht
     private string T(string schluessel, params (string, object)[] werte) => _kern.Texte.Hole(schluessel, werte);
     private WeltAmBerg Welt => _welt!;
     private Gelaende G => _welt!.Gelaende;
-    private Linienplaner Planer => _kern.Linienplaner;
+    private Linienplaner Planer { get { var p = _kern.Linienplaner; p.Bild.Gesperrt = Abbruch; return p; } }
+    /// <summary>Wo der Fels weggebrochen ist, nur auf der festen Tour mit 14.</summary>
+    private IReadOnlySet<int>? Abbruch => _kern.Kindheit?.Lehrtour?.Gesperrt is { Count: > 0 } w ? w : null;
     /// <summary>Ging beim Laden der Karte etwas schief? Dann bleibt die Seite ohne 3D benutzbar.</summary>
     public bool Kaputt { get; private set; }
 
@@ -340,7 +342,7 @@ public sealed partial class Bergansicht
             LinieImBild(q, linien, ringe, marken);
             (zeigt, blick) = (Array.Empty<int>(), GezeigteRoute(q)?.Felder ?? Bergfelder(q));
             blickNr = $"plan|{q.Ziel}|{_route}";       // von den Routen her bleibt die Kamera, wo sie war
-            if (Entwurf(q) is { } e) { vorn = e.Felder; if (_kern.Werte.TourLaeuft) (blick, blickNr) = (e.Felder, $"umplanen|{q.Ziel}"); }      // unterwegs geht es um den eigenen Weg, nicht um den ganzen Berg
+            if (Entwurf(q) is { } e) { vorn = e.Felder; if (_kern.Werte.TourLaeuft) (blick, blickNr) = Abbruchblick(q) is { } nah ? (nah, $"umplanen|{q.Ziel}|{nah[0]}") : (e.Felder, $"umplanen|{q.Ziel}"); }      // unterwegs geht es um den eigenen Weg, nicht um den ganzen Berg
         }
         else
         {

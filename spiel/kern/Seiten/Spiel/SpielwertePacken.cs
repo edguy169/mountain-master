@@ -20,7 +20,7 @@ public sealed partial class Spielwerte
     {
         if (_z.Packliste is not null && _z.GepacktFuer == Packschluessel || !Betritt()) return; var leute = _z.Teams[0].Leute.Select(K).ToArray(); int n = leute.Length; var linie = _kern.Ansicht.LinieAus(Planlinie); var (auf, ab) = _kern.Wege(linie, _z.Berg, leute[0].Nummer);
         var liste = _kern.Lagerplaner.Packliste; var rechnung = _kern.Unterwegs.Rechnung; double ration = _kern.Lagerregeln.RationKg, hoch = auf.Stellen.Max(s => (double)_kern.Gelaende!.Z[s.FeldBis]);
-        var p = liste.Baue(Kern.Packliste.Felder(auf, rechnung, Anfang), Kern.Packliste.Felder(ab, rechnung, Anfang), leute.Select(k => ((double)k[Faehigkeit.Fels], (double)k[Faehigkeit.Eis])).ToArray(), _z.Jahr, (Stil)(5 - (int)_z.Stil), _z.Frei, lagerAusMaterial: MitLagern, hochtraeger: _z.Hochtraeger);
+        var p = liste.Baue(Kern.Packliste.Felder(auf, rechnung, Anfang), Kern.Packliste.Felder(ab, rechnung, Anfang), leute.Select(k => ((double)k[Faehigkeit.Fels], (double)k[Faehigkeit.Eis])).ToArray(), _z.Jahr, (Stil)(5 - (int)_z.Stil), _z.Frei, lagerAusMaterial: MitLagern, hochtraeger: _z.Hochtraeger, naechteMindestens: Kindernaechte);
         var packs = leute.Select(_ => new List<Packstueck>()).ToList(); var bleibt = new List<Packstueck>(); var gemeinsam = new List<Packstueck>();
         foreach (var z in p.Zeilen.Where(z => !z.FuerHochtraeger))
         {
@@ -31,6 +31,7 @@ public sealed partial class Spielwerte
         // Essen für alle Nächte und einen Tag mehr. Mit Lagern essen sie, was dort liegt
         if (!MitLagern) foreach (var x in packs) x.Add(new Packstueck { Teil = Essen, Menge = p.Naechte + 1, Kg = (p.Naechte + 1) * ration });
         var kann = Kann(leute, hoch); foreach (var x in gemeinsam.OrderByDescending(x => x.Kg)) packs[Enumerable.Range(0, n).MinBy(i => (packs[i].Sum(y => y.Kg) + x.Kg) / kann[i])].Add(x);
+        if (Lehre?.Hat("wand") == true && Kindernaechte > 0 && packs.All(p => p.All(x => x.Teil != Teil.Nachzug)) && _kern.Lagerplaner.Packliste.Markt.Teil(Teil.Nachzug).Modelle.LastOrDefault(m => m.GibtEs(_z.Jahr)) is { } zug) packs[^1].Add(new Packstueck { Teil = Teil.Nachzug, Modell = zug.Id, Kg = zug.Kg });      // in Kalifornien ziehen sie die Säcke nach
         packs.Add(bleibt); _z.Packliste = packs; _z.Naechte = p.Naechte; _z.GepacktFuer = Packschluessel;
     }
     private double[] Kann(IReadOnlyList<Kletterer> leute, double hoehe) => leute.Select(k => _kern.Unterwegs.Regeln.KannTragen(k[Faehigkeit.Kraft], hoehe, Bewegungsregeln.Lastgelaende.Steil)).ToArray();
@@ -59,7 +60,7 @@ public sealed partial class Spielwerte
     public void Verschieben(int von, int teil, int nach)
     {
         if (_t.Laeuft) { GibWeiter(von, teil, nach); return; } if (_z.Packliste is not { } p || von < 0 || von >= p.Count || nach < 0 || nach >= p.Count || von == nach || teil < 0 || teil >= p[von].Count) return;
-        var x = p[von][teil]; p[von].RemoveAt(teil); if (x.Teil == Essen && p[nach].FirstOrDefault(y => y.Teil == Essen) is { } da) { da.Menge += x.Menge; da.Kg += x.Kg; } else p[nach].Add(x);
+        var x = p[von][teil]; p[von].RemoveAt(teil); if (x.Teil == Essen && p[nach].FirstOrDefault(y => y.Teil == Essen) is { } da) { da.Menge += x.Menge; da.Kg += x.Kg; } else p[nach].Add(x); if (Kinderplanung) Lehre!.Getan("packen");
     }
 
     // ---- Losgehen ------------------------------------------------------------------------------------------------------------------------

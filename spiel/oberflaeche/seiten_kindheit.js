@@ -29,11 +29,12 @@
         h('section', '.rechts-spalte', null, [
           h('div', '.kasten.erzaehlt', { id: 'erzaehlt ' + d.titel }, [
             d.text.map(function (x) { return h('p', '', null, x); }),
+            d.plan.length ? h('div', '.wochenplan', null, d.plan.map(function (z) { return B.zeile(z, function (id, r) { Bruecke.senden(k, 'zeile_aendern', { zeile: id, richtung: r }); }); })) : null,
             d.zeilen.map(function (z) { return h('div', '.ergebniszeile', null, [h('span', '.name', null, z.name), h('span', z.art ? '.wert.' + z.art : '.wert', null, z.wert)]); })
           ]),
           h('div', '.wege', null, d.antworten.map(function (a, i) {
-            return i && d.tour ? h('button', '.klein.auslassen', { bei: s(k, 'antwort', { nr: i }), merk: 'antwort' + i }, a) : h('button', d.antworten.length > 1 && !d.tour ? '.gross.lang' : '.gross.haupt.lang', { bei: s(k, 'antwort', { nr: i }), merk: 'antwort' + i }, a);
-          }))
+            return i && d.tour ? h('button', '.klein.auslassen', { bei: s(k, 'antwort', { nr: i }), merk: 'antwort' + i }, a) : h('button', d.antworten.length > 1 && !d.tour ? '.gross.lang' : '.gross.haupt.lang', { bei: s(k, 'antwort', { nr: i }), merk: 'antwort' + i, aus: !d.geht }, a);
+          }).concat(d.zum_plan ? [h('button', '.klein.auslassen', { bei: s(k, 'plan'), merk: 'zum_plan' }, d.zum_plan)] : []))
         ])
       ])
     ];
@@ -43,11 +44,12 @@
   var jetzt = null, blatt = h('div', '.lehrblatt'), unten = document.getElementById('seite');
   blatt.hidden = true;
   document.getElementById('buehne').insertBefore(blatt, document.getElementById('ueber'));
-  var PLATZ = { ansicht: '#ansicht', wetter: '.kasten.wetter', seil: '.kasten.seil', antworten: '.szene .antworten' };
+  var PLATZ = { ansicht: '#ansicht, .bergplan .bergfeld', weiter: '.ziel .fuss .haupt', spalten: '#spalten', jetzt: '.papier.jetzt', wetter: '.kasten.wetter', seil: '.kasten.seil', antworten: '.szene .antworten' };
 
   /** Nach jedem Neubau der Seite: was aufleuchtet, was fehlt und was jemand dazu sagt. */
   function zeige() {
     document.body.setAttribute('data-fehlt', jetzt ? jetzt.fehlt.join(' ') : '');
+    document.body.setAttribute('data-lehre', !jetzt ? '' : jetzt.text ? 'sagt' : 'still');
     unten.querySelectorAll('.leuchtet').forEach(function (e) { e.classList.remove('leuchtet'); });
     blatt.hidden = !jetzt;
     if (!jetzt) return;

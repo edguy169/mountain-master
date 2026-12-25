@@ -45,8 +45,8 @@ public sealed class ZielSeite : WerteSeite
         Auswahl("zeile_aendern", "Ein Pfeil an einer Zeile (Antwort werte)", d => { W.ZielAendern(Text(d, "zeile"), Zahl(d, "richtung")); return null; }, SeitenHilfe.ZeileAendern);
         Auswahl("gegend", "Klick auf den Namen der Gegend, öffnet die Liste aller Gegenden (Antwort zeige)", _ => Seitennamen.Gegend);
         Auswahl("wuerfeln", "Random climb (Antwort werte)", _ => { W.ZielWuerfeln(); return null; });
-        Auswahl("zurueck", "Back (Antwort zeige)", _ => Seitennamen.Start);
-        Auswahl("weiter", "Next (Antwort zeige)", _ => Seitennamen.Team);
+        Auswahl("zurueck", "Back (Antwort zeige)", _ => W.KinderSeite(Seitennamen.Ziel, false) ?? Seitennamen.Start);
+        Auswahl("weiter", "Next (Antwort zeige)", _ => W.KinderSeite(Seitennamen.Ziel, true) ?? Seitennamen.Team);
     }
 
     protected override JsonObject Werte() => W.Ziel();
@@ -184,7 +184,7 @@ public sealed class PacklisteSeite : WerteSeite
         Auswahl("verschieben", "Ein Teil in eine andere Spalte gezogen (Antwort werte)", d => { W.Verschieben(Zahl(d, "von"), Zahl(d, "teil"), Zahl(d, "nach")); return null; },
             new Angabe("von", Typ.Zahl, "Nummer der Spalte"), new Angabe("teil", Typ.Zahl, "Nummer des Teils darin"), new Angabe("nach", Typ.Zahl, "Nummer der neuen Spalte"));
         Auswahl("neu_packen", "Pack again, die Figur packt noch einmal selbst (Antwort werte)", _ => { W.NeuPacken(); return null; });
-        Auswahl("zurueck", "Back (Antwort zeige)", _ => W.TourLaeuft ? W.TourSeite : Seitennamen.Team);
+        Auswahl("zurueck", "Back (Antwort zeige)", _ => W.TourLaeuft ? W.TourSeite : W.KinderSeite(Seitennamen.Packliste, false) ?? Seitennamen.Team);
         Entscheidung("los", "Start climb (Antwort zeige)", _ => W.TourLaeuft ? W.TourSeite : kern.GeheLos());
     }
     protected override JsonObject Werte() => W.Packliste();

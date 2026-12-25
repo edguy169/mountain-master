@@ -73,13 +73,14 @@ public sealed partial class Spielkern
         else Werte.NeueTour();      // ältere Spielstände haben noch keine, dann ist auch keine Tour begonnen
         _tour = Werte.TourLaeuft ? stand[TourImStand]?.GetValue<string>() ?? "alt" : "";
         // Eine offene Frage steht nach dem Laden wieder da, sonst käme man um die Antwort herum
-        Ablauf.Geladen(SeiteNachDemLaden(stand["seite"]?.GetValue<string>() ?? ""), Werte.TourLaeuft && stand["ueber"]?.GetValue<string>() == Seitennamen.Frage ? Seitennamen.Frage : null);
+        string seite = SeiteNachDemLaden(stand["seite"]?.GetValue<string>() ?? ""); if (seite == Seitennamen.Bericht) seite = Werte.NachBericht();
+        Ablauf.Geladen(seite, Werte.TourLaeuft && stand["ueber"]?.GetValue<string>() == Seitennamen.Frage ? Seitennamen.Frage : null);
     }
 
     /// <summary>Läuft eine Tour, geht es immer in der Tour weiter (P325). Ältere Spielstände nennen manchmal eine Seite, von der kein Weg dorthin führt.</summary>
     private string SeiteNachDemLaden(string gespeichert)
     {
-        if (Werte.InKindheit && !Werte.TourLaeuft && Kindheit is not null) return Seitennamen.Kindheit;
+        if (Werte.InKindheit && !Werte.TourLaeuft && Kindheit is not null) return Werte.KinderNachLaden(gespeichert);
         if (Werte.TourLaeuft) return Seitennamen.AufTour.Contains(gespeichert) || gespeichert == Seitennamen.Packliste ? gespeichert : Werte.TourSeite;
         bool vorDerTour = Bruecke.Seiten.OfType<WerteSeite>().Any(x => x.Name == gespeichert) && !Seitennamen.Ueber.Contains(gespeichert) && !Seitennamen.AufTour.Contains(gespeichert);
         return vorDerTour && gespeichert != Seitennamen.Einstellungen ? gespeichert : Seitennamen.Start;

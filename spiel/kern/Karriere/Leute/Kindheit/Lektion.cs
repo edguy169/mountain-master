@@ -11,6 +11,8 @@ public enum Lektionsort : byte
     Fels,
     /// <summary>Vor dem ersten Stück über Eis oder Gletscher nach diesem Anteil.</summary>
     Eis,
+    /// <summary>Vor der schwersten Stelle der ganzen Route.</summary>
+    Schwerste,
     Oben,
     /// <summary>So weit auf dem Weg hinunter.</summary>
     Hinunter,
@@ -32,8 +34,9 @@ public sealed record Lehrknopf(string Id, string Tut = "", bool Bleibt = false, 
 /// <param name="Lernt">Was man danach einmal gemacht hat.</param>
 /// <param name="Wenn">Wie bei <see cref="Lehrknopf"/>.</param>
 /// <param name="Tabelle">Dazu steht ein Vergleich nebeneinander, die Texte heißen tab_ mit Zeile und Spalte.</param>
+/// <param name="Spaetestens">Kommt bis zu diesem Anteil kein Fels, ist sie trotzdem dran.</param>
 /// <param name="Vorher">Was passiert, bevor die Lektion zu sehen ist.</param>
-public sealed record Lektion(string Id, Lektionsort Wo, double Anteil, string Wer, Lehrknopf[] Knoepfe, string Zeigt = "", string Seite = "", string[]? Lernt = null, string Wenn = "", string Vorher = "", bool Notfall = false, bool Tabelle = false);
+public sealed record Lektion(string Id, Lektionsort Wo, double Anteil, string Wer, Lehrknopf[] Knoepfe, string Zeigt = "", string Seite = "", string[]? Lernt = null, string Wenn = "", string Vorher = "", bool Notfall = false, bool Tabelle = false, double Spaetestens = 1);
 
 /// <summary>Eine feste Tour: wer mitgeht, wann es ist und was man der Reihe nach macht.</summary>
 /// <param name="Id">Zugleich der Schlüssel in daten/kindheit.json.</param>
@@ -42,5 +45,6 @@ public sealed record Lektion(string Id, Lektionsort Wo, double Anteil, string We
 /// <param name="Selbst">Ab hier entscheidet man alles selbst, dazwischen kommen die normalen Szenen.</param>
 /// <param name="Uhr">Wann es losgeht.</param>
 /// <param name="VonDerSeite">Los geht es am Ausgangspunkt auf der Seite der Tour, sonst gleich am Berg.</param>
+/// <param name="Planen">Man sucht Berg und Route selbst aus und packt selbst, bevor es losgeht.</param>
 /// <param name="Texte">So fangen ihre Texte an.</param>
-public sealed record Lehrplantour(string Id, string Texte, int Alter, int Monat, int Tag, string[] Mit, Lektion[] Lektionen, bool Abseilen = false, bool Selbst = false, bool VonDerSeite = false, bool Bericht = true, double Uhr = 8);
+public sealed record Lehrplantour(string Id, string Texte, int Alter, int Monat, int Tag, string[] Mit, Lektion[] Lektionen, bool Abseilen = false, bool Selbst = false, bool VonDerSeite = false, bool Bericht = true, double Uhr = 8, bool Planen = false);

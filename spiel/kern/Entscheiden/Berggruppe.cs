@@ -80,7 +80,7 @@ public sealed class Berggruppe
     /// <summary>War hier noch nie jemand?</summary>
     public bool Neuland { get; init; }
     /// <summary>Ziehen sie ihre Säcke nach?</summary>
-    public bool Nachziehen { get; init; }
+    public bool Nachziehen { get; set; }
     /// <summary>Wann sie spätestens umkehren wollen, null wenn nichts ausgemacht ist.</summary>
     public DateTime? Umkehrzeit { get; internal set; }
 

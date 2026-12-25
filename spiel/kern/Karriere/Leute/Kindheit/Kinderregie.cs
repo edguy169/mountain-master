@@ -36,7 +36,7 @@ internal sealed class Kinderregie : IRegie
     {
         foreach (var l in g.Lebende)
         {
-            var k = l.Koerper; if (k.Energie < KraftMindestens) k.Energie = Math.Min(k.Obergrenze, KraftMindestens); k.Verfassung = Math.Max(k.Verfassung, 60); k.Unterkuehlung = Math.Min(k.Unterkuehlung, 15); (k.FrostFuesse, k.FrostHaende, k.OedemHoehe) = (Math.Min(k.FrostFuesse, 10), Math.Min(k.FrostHaende, 10), 0);
+            var k = l.Koerper; if (k.Energie < KraftMindestens) k.Energie = Math.Min(k.Obergrenze, KraftMindestens); k.Verfassung = Math.Max(k.Verfassung, 60); k.Hoehenkrankheit = Math.Min(k.Hoehenkrankheit, 45); k.Unterkuehlung = Math.Min(k.Unterkuehlung, 15); (k.FrostFuesse, k.FrostHaende, k.OedemHoehe) = (Math.Min(k.FrostFuesse, 10), Math.Min(k.FrostHaende, 10), 0);
             if (l.Rationen < 1) l.Rationen = 1; l.Gemuet.Ruhig();
         }
     }

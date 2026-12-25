@@ -355,7 +355,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Eine Szene der Kindheit | `art` (text, szene, rueckblick, tot oder leer), `titel` (text, wie alt man ist), `zeit` (text, Monat und Jahr), `bild` (text, Name des gezeichneten Bilds), `text` (liste, Absätze), `antworten` (liste, Texte der Knöpfe), `tour` (wahrheit, ja, wenn hier eine feste Tour losgeht. Die zweite Antwort überspringt sie), `zeilen` (liste, beim Rückblick je name, wert und art) |
+| `werte` | Eine Szene der Kindheit | `art` (text, szene, rueckblick, tot oder leer), `titel` (text, wie alt man ist), `zeit` (text, Monat und Jahr), `bild` (text, Name des gezeichneten Bilds), `text` (liste, Absätze), `antworten` (liste, Texte der Knöpfe), `tour` (wahrheit, ja, wenn hier eine feste Tour losgeht. Die zweite Antwort überspringt sie), `zeilen` (liste, beim Rückblick je name, wert und art), `plan` (liste, der Wochenplan, Zeilen mit zwei Pfeilen, je Zeile id, name (fertiger Text), wert (fertiger Text) und frei (nein, wenn es nur einen Wert gibt), sonst leer), `zum_plan` (text, Knopf, der den Wochenplan aufschlägt, leer wenn es noch keinen gibt), `geht` (wahrheit, nein, solange im Wochenplan noch nichts steht) |
 
 Die Seite schickt als Auswahl
 
@@ -363,6 +363,8 @@ Die Seite schickt als Auswahl
 |---|---|---|
 | `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
 | `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `zeile_aendern` | Ein Pfeil im Wochenplan (Antwort werte) | `zeile` (text, id der Zeile), `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
+| `plan` | Den Wochenplan aufschlagen (Antwort werte) | keine |
 | `antwort` | Ein Knopf (Antwort zeige) | `nr` (zahl, Nummer des Knopfs) |
 
 ### Seite `lehre`

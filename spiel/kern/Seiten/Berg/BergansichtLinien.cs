@@ -67,7 +67,7 @@ public sealed partial class Bergansicht
 
     // ---- Bekannte Routen -----------------------------------------------------------------------------------------------------------------
 
-    private List<Route> Routen(Bergfrage q) => G.RoutenAmZiel(q.Ziel).Where(Welt.Jahr.Kennt).Select(r => G.Routen[r]).Where(r => !r.OhneLinie && r.GleichWie is null && r.Felder.Length > 1)
+    private List<Route> Routen(Bergfrage q) => G.RoutenAmZiel(q.Ziel).Where(Welt.Jahr.Kennt).Select(r => G.Routen[r]).Where(r => !r.OhneLinie && r.GleichWie is null && r.Felder.Length > 1 && _kern.Werte.DarfWaehlen(q.Gegend, r.Id))
         .OrderBy(r => r.Jahr ?? int.MaxValue).ThenBy(r => r.Nr).ToList();
 
     private Route? GezeigteRoute(Bergfrage q) => Routen(q).FirstOrDefault(r => r.Id == _route);
@@ -231,6 +231,37 @@ public sealed partial class Bergansicht
 
     private Linie Bis(Linie l, int n) => Linie.Neu(G, _kern.Linienbuch.NeueId(), Linienart.Gezeichnet, l.Felder.Take(n).ToArray(), Enumerable.Range(0, n).Select(l.Ergaenzt).ToArray(), l.Von);
 
+    // ---- Das Band ist weg (WM-KIND, P188) ------------------------------------------------------------------------------------------------------------------
+
+    private static readonly int[] Abbruchlaenge = { 3, 2, 1 }; private const int AbbruchAb = 1, AbbruchBis = 8; private const double ZurNot = 6;
+    /// <summary>Wo der Weg aufhört, den sie heute gehen wollten. Dorthin soll auch die neue Linie.</summary>
+    private int Endziel => _kern.Werte.Tourort is { } o ? Aus(o.Linie).Ziel : -1;
+    private int[]? Aussenherum(Bergfrage q, int von, IReadOnlySet<int> weg) { var b = Planer.Bild.Lies(Karte(q), q.Kopf); b.OhneAufschlag(); b.Gesperrt = weg; return b.Suche(new[] { von }, new[] { Endziel }, new Bergbild.Suchart { ZuSchwerMal = ZurNot }); }
+    private int Schwer(IEnumerable<int> felder) => felder.Select(f => (int)Math.Max(G.Fels[f], G.Eis[f])).DefaultIfEmpty(0).Max();
+    /// <summary>Ein kurzes Stück des eigenen Wegs, gleich vor ihnen, um das man außen herumkommt, ohne dass es viel schwerer wird. Leer, wenn es das nicht gibt.</summary>
+    internal IReadOnlyList<int> SucheAbbruch()
+    {
+        if (Frage is not { } q || !Offen(q) || _kern.Werte.Tourort is not { } ort) return Array.Empty<int>(); var l = Aus(ort.Linie).Felder; int hier = Math.Clamp(ort.Glied, 0, l.Count - 1), vorher = Schwer(l.Skip(hier)); int[]? bester = null; int wie = int.MaxValue;
+        for (int i = hier + AbbruchAb; i <= hier + AbbruchBis; i++) foreach (int n in Abbruchlaenge)
+        {
+            if (i + n > l.Count - 1) continue; var weg = l.Skip(i).Take(n).ToHashSet(); if (weg.Overlaps(l.Take(i)) || Aussenherum(q, l[hier], weg) is not { } um) continue; int s = Math.Max(0, Schwer(um) - vorher); if (s < wie) (bester, wie) = (weg.ToArray(), s); if (s == 0) return bester!;
+        }
+        return bester ?? (IReadOnlyList<int>)Array.Empty<int>();
+    }
+    /// <summary>Geht die Linie noch über das Stück, das fehlt?</summary>
+    public bool UeberAbbruch(Bergfrage q) => Abbruch is { } w && Entwurf(q) is { } l && l.Felder.Skip(Math.Max(0, _fest - 1)).Any(w.Contains);
+    /// <summary>Hat man selbst weitergezeichnet?</summary>
+    public bool Weitergezeichnet(Bergfrage q) => Entwurf(q) is { } l && l.Anzahl > _fest;
+    public bool IstFertig(Bergfrage q) => Entwurf(q) is { } l && l.Ziel == Endziel && !UeberAbbruch(q);
+    /// <summary>Ist das selbst Gezeichnete viel schwerer als der beste Weg außen herum?</summary>
+    public bool UnnoetigSchwer(Bergfrage q) => Abbruch is { } w && Entwurf(q) is { } l && l.Anzahl > _fest && _fest > 0 && Aussenherum(q, l.Felder[_fest - 1], w) is { } um && Schwer(l.Felder.Skip(_fest)) > Schwer(um.Skip(1)) + 1;
+    /// <summary>Wohin man beim Zeichnen schaut: wo sie stehen, das Stück, das fehlt, und wie es dahinter weitergeht.</summary>
+    private int[]? Abbruchblick(Bergfrage q) { if (Abbruch is not { } w || _kern.Werte.Tourort is not { } o) return null; var l = Aus(o.Linie).Felder; int hier = Math.Clamp(o.Glied, 0, l.Count - 1), bis = l.ToList().FindLastIndex(w.Contains); return bis < 0 ? null : l.Skip(Math.Max(0, hier - 1)).Take(bis - hier + 5).ToArray(); }
+    private void HilftFertig(Bergfrage q, Linie l, IReadOnlySet<int> weg)
+    {
+        if (UeberAbbruch(q) || Aussenherum(q, l.Ziel, weg) is not { } um) return; var felder = l.Felder.ToList(); var er = Enumerable.Range(0, l.Anzahl).Select(l.Ergaenzt).ToList(); foreach (int f in um.Skip(1)) { int da = felder.IndexOf(f); if (da >= Math.Max(0, _fest - 1)) { felder.RemoveRange(da + 1, felder.Count - da - 1); er.RemoveRange(da + 1, er.Count - da - 1); continue; } felder.Add(f); er.Add(true); } Setze(q, Linie.Neu(G, _kern.Linienbuch.NeueId(), Linienart.Gezeichnet, felder, er, q.Wer));
+    }
+
     public void Zurueck(Bergfrage q)
     {
         if (Entwurf(q) is not { } l) { _start = -1; return; }
@@ -249,7 +280,7 @@ public sealed partial class Bergansicht
     /// <summary>Der Kletterer macht die Linie bis oben fertig. Was er dazutut, ist als ergänzt markiert.</summary>
     public void MacheFertig(Bergfrage q)
     {
-        if (Entwurf(q) is not { } l || KommtOben(q, l)) return;
+        if (Entwurf(q) is not { } l) return; if (Abbruch is { } sperre) { HilftFertig(q, l, sperre); return; } if (KommtOben(q, l)) return;
         var v = Planer.Vorschlaege(Karte(q), q.Kopf, new[] { l.Ziel }, Oben(q).ToArray(), q.Wer, 1);
         if (v.Count == 0) return;
         var weg = v[0].Linie.Felder; var felder = l.Felder.ToList(); var er = Enumerable.Range(0, l.Anzahl).Select(l.Ergaenzt).ToList();
@@ -320,7 +351,7 @@ public sealed partial class Bergansicht
     /// <summary>Diese Linie wird geplant, vor der Tour als Route und am Berg als neuer Weg. Sie darf in der Wand enden, wenn man von dort abseilen kann (P340).</summary>
     public bool Plane(Bergfrage q)
     {
-        if (Entwurf(q) is not { } l || l.Anzahl < 2 || _umplanen.Length > 0 && _fest > 0 && !_kern.Werte.KannUmplanen || !Planer.Ende(l, Karte(q), q.Kopf).Geht) return false;
+        if (UeberAbbruch(q)) return false; if (Entwurf(q) is not { } l || l.Anzahl < 2 || _umplanen.Length > 0 && _fest > 0 && !_kern.Werte.KannUmplanen || !Planer.Ende(l, Karte(q), q.Kopf).Geht) return false;
         _kern.Werte.RouteNehmen(Vorrat.Entwurf!);
         return true;
     }
@@ -336,7 +367,7 @@ public sealed partial class Bergansicht
     /// <summary>Zeichnet die Linie, die nächsten Felder, die markierten Stellen und die Umwege ein.</summary>
     private void LinieImBild(Bergfrage q, JsonArray linien, JsonArray ringe, JsonArray marken)
     {
-        var l = Entwurf(q);
+        var l = Entwurf(q); if (Abbruch is { } sperre) foreach (int f in sperre) marken.Add(new JsonObject { ["nr"] = -1, ["feld"] = f, ["art"] = "schwer", ["an"] = true });
         for (int i = 0; i < _vorschlaege.Count; i++) if (i != _gewaehlt) linien.Add(Strich("umweg", _vorschlaege[i].Linie.Felder));
         if (l is not null)
         {
@@ -372,8 +403,8 @@ public sealed partial class Bergansicht
             foreach (var z in Wert(q, l)) wert.Add(z);
             meinung = string.Join(' ', m.Saetze.Where(x => x.Schluessel is not ("linie.kein_gipfel" or "linie.kein_stand")).Select(_kern.Texte.Hole));
             // Ein Ende in der Wand ist erlaubt, wenn man dort abseilen kann. Dann steht da, was das heißt, statt dass der Knopf gesperrt ist (P340)
-            var (wo, geht) = Planer.Ende(l, Karte(q), q.Kopf); bis = KommtOben(q, l); oben = geht && l.Anzahl > 1;
-            grund = !geht ? T("linie.kein_stand") : bis ? "" : T(wo == Linienende.InDerWand ? "seite.linie_ende_wand" : "seite.linie_ende_unten");
+            var (wo, geht) = Planer.Ende(l, Karte(q), q.Kopf); bis = Abbruch is not null ? IstFertig(q) : KommtOben(q, l); oben = geht && l.Anzahl > 1;
+            bool weg = UeberAbbruch(q); if (Abbruch is not null) oben &= bis && !weg; grund = weg ? T("karriere_kindheit.band_weg") : Abbruch is not null && !bis ? T("karriere_kindheit.band_unten") : !geht ? T("linie.kein_stand") : bis ? "" : T(wo == Linienende.InDerWand ? "seite.linie_ende_wand" : "seite.linie_ende_unten");
         }
         else if (_keiner) meinung = T("seite.linie_kein_vorschlag");
         var stelle = new JsonObject();
@@ -388,8 +419,8 @@ public sealed partial class Bergansicht
             ["felder"] = l is null ? "" : T(l.Anzahl == 1 ? "seite.linie_ein_feld" : "seite.linie_felder", ("zahl", l.Anzahl)),
             ["zeilen"] = zeilen, ["wert"] = wert, ["meinung"] = meinung, ["feld"] = _feld >= 0 ? Feld(q, _feld) : new JsonObject(), ["stelle"] = stelle,
             ["vorschlaege"] = new JsonArray(_vorschlaege.Select((v, i) => (JsonNode?)new JsonObject { ["nr"] = i, ["an"] = i == _gewaehlt, ["text"] = Schwerste(q, v.Linie), ["art"] = TrautArt[(int)v.Meinung.Zutrauen] == "ok" ? "" : "achtung" }).ToArray()),
-            ["kann_zurueck"] = l is not null && l.Anzahl > Math.Max(1, _fest) || _start >= 0, ["kann_fertig"] = l is not null && !bis, ["oben"] = oben, ["grund"] = grund,
-            ["fertig"] = T("seite.linie_fertig", ("name", q.Name)), ["umplanen"] = _fest > 0,
+            ["kann_zurueck"] = l is not null && l.Anzahl > Math.Max(1, _fest) || _start >= 0, ["kann_fertig"] = l is not null && !bis && (Abbruch is null || Weitergezeichnet(q) && !UeberAbbruch(q)), ["oben"] = oben, ["grund"] = grund,
+            ["fertig"] = T("seite.linie_fertig", ("name", Abbruch is not null && _kern.Kartei.Finde(_kern.Kindheit!.Mentor) is { } m1 ? m1.Vorname : q.Name)), ["umplanen"] = _fest > 0,
         };
     }
 

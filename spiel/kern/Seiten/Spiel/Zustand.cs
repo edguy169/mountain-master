@@ -75,6 +75,8 @@ public sealed class Zustand
     public string Kindheit { get; set; } = ""; public string Kindheitsregion { get; set; } = ""; public string Kindheitsort { get; set; } = "";
     /// <summary>Eine Tour aus der Kindheit, dazu der Name des Ziels, wenn es keiner der Berge aus der Liste ist.</summary>
     public bool Kindertour { get; set; } public string Kinderberg { get; set; } = "";
+    /// <summary>Der Wochenplan der Kindheit ist aufgeschlagen.</summary>
+    public bool Kinderplan { get; set; }
 }
 
 /// <summary>Was die Seiten über die laufende Tour wissen müssen und nicht schon im Kern steht.</summary>

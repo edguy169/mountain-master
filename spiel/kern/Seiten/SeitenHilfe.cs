@@ -125,7 +125,7 @@ public abstract class WerteSeite : Seite
     protected virtual void NachWerten(Bruecke bruecke) { }
 
     /// <summary>Die Werte noch einmal, wenn sie sich ohne einen Klick auf dieser Seite geändert haben, zum Beispiel weil die Karte jetzt geladen ist.</summary>
-    internal void SchickeWerte(Bruecke bruecke) => bruecke.Senden(Name, "werte", Werte());
+    internal void SchickeWerte(Bruecke bruecke) { Kern.Lehrseite?.Schicke(bruecke, Name); bruecke.Senden(Name, "werte", Werte()); }
 
     /// <summary>Rückgabe für <see cref="Auswahl"/>: nichts schicken (zum Beispiel beim Beenden).</summary>
     protected const string Nichts = "";

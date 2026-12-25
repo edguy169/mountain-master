@@ -21,7 +21,8 @@ public sealed partial class Leutethema
         _mentor = Nimm(K.Kern.Kartei[k.Mentor], new Person()).Nummer;
         if (k.Freund != 0) _freund = Nimm(K.Kern.Kartei[k.Freund], new Person()).Nummer;
         if (_person.Finde(K.Spieler) is null) _person[K.Spieler] = new Person();
-        _person[K.Spieler].Beruf = k.Beruf;
+        // Wer weiter zur Schule ging, hat mit 18 das Abitur und fängt ein Studium an (P300)
+        _person[K.Spieler].Beruf = k.Beruf.Length == 0 ? Geld.Berufe.Student : k.Beruf;
     }
 
     private void AusDerKindheit()

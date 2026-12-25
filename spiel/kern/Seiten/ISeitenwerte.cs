@@ -134,6 +134,15 @@ public interface ISeitenwerte
     string KindheitAntwort(int nr);
     /// <summary>Nein für einen Knopf, der auf einer festen Tour noch nicht dran war. Ohne Kindheit immer ja.</summary>
     bool Freigabe(string seite, string art);
+    /// <summary>Ein Pfeil im Wochenplan der Kindheit.</summary>
+    void PlanAendern(string zeile, int richtung);
+    void PlanOeffnen();
+    /// <summary>Sucht man mit 14 selbst aus, stehen nur leichte Ziele zur Wahl. Sonst immer ja.</summary>
+    bool DarfWaehlen(string karte, string route);
+    /// <summary>Welche Seite nach dem Laden kommt, wenn in der Kindheit gerade keine Tour läuft.</summary>
+    string KinderNachLaden(string gespeichert);
+    /// <summary>Wohin Back und Next auf den Seiten vor der Tour führen, null wie sonst.</summary>
+    string? KinderSeite(string von, bool weiter);
     /// <summary>Was der Mentor auf dieser Seite zeigt, null ohne feste Tour.</summary>
     JsonObject? Lehrblatt(string seite);
     void KarteGedreht();

@@ -63,7 +63,7 @@ public sealed class Packliste
     /// <param name="hakenStecken">Haken und Abseilstände stecken schon.</param>
     /// <param name="lagerAusMaterial">Expedition mit Lagern, dann schlafen alle dort.</param>
     /// <param name="hochtraeger">So viele Hochträger kommen mit. Jeder bekommt seine Ausrüstung, und auch sie gehen zu zweit am Seil.</param>
-    public Packergebnis Baue(IReadOnlyList<Packfeld> auf, IReadOnlyList<Packfeld> ab, IReadOnlyList<(double Fels, double Eis)> koennen, int jahr, Stil stil = Stil.Alpinstil, bool frei = false, bool hakenStecken = false, bool lagerAusMaterial = false, int hochtraeger = 0)
+    public Packergebnis Baue(IReadOnlyList<Packfeld> auf, IReadOnlyList<Packfeld> ab, IReadOnlyList<(double Fels, double Eis)> koennen, int jahr, Stil stil = Stil.Alpinstil, bool frei = false, bool hakenStecken = false, bool lagerAusMaterial = false, int hochtraeger = 0, int naechteMindestens = 0)
     {
         int n = koennen.Count;
         bool ohneSeil = stil == Stil.AlleinOhneSeil;
@@ -86,7 +86,7 @@ public sealed class Packliste
             else h += m * _gehen;
         }
         if (h > 2 * _tag && !ohneSeil) h *= _draussen;
-        int naechte = Math.Max(0, (int)Math.Ceiling(h / _tag) - 1);
+        int naechte = Math.Max(naechteMindestens, (int)Math.Ceiling(h / _tag) - 1);
         double abseil = 0;
         foreach (var f in ab) if (f.Fels >= _abFels || (f.Fels > 0 && f.Steil >= _abGrad)) abseil += f.Hoehe;
         bool abseilen = abseil > 0;

@@ -10,7 +10,7 @@ public sealed partial class Spielwerte
 {
     private Reisegebiet Gebiet => _ziele!.Gebiete.FirstOrDefault(g => g.Karte == _z.Gebiet) ?? throw new FormatException("gebiet");
     private Reiseberg Berg => Gebiet.Berge.FirstOrDefault(b => b.Id == _z.Berg) ?? throw new FormatException("berg");
-    private IReadOnlyList<Route> Routen(Reiseberg b) => Reiseziele.Bekannte(b, _z.Jahr);
+    private IReadOnlyList<Route> Routen(Reiseberg b) => Kinderwahl is { } wahl ? Reiseziele.Bekannte(b, _z.Jahr).Where(r => wahl.Contains(r.Id)).ToArray() : Reiseziele.Bekannte(b, _z.Jahr);
     /// <summary>Die gewählte Route der Karte, null wenn man eine eigene Linie geht.</summary>
     private Route? Zielroute => _z.Linien.Gewaehlt is { Eigene: true } ? null : Berg.Routen.FirstOrDefault(r => r.Id == (_z.Linien.Gewaehlt?.Route ?? _z.Route));
     public Linienvorrat Linien => _z.Linien;
@@ -54,7 +54,7 @@ public sealed partial class Spielwerte
         _z.Berg = b.Id; _z.Linien.Gewaehlt = null; _z.Route = (Routen(b).FirstOrDefault(r => r.Wichtig == "A") ?? Routen(b)[0]).Id; if (!MoeglicheStile.Contains(_z.Stil)) SetzeStil(Expeditionsart.Alpinstil);
     }
     /// <summary>Gegenden, in denen man in diesem Jahr eine Route kennt.</summary>
-    private IReadOnlyList<Reisegebiet> Gebiete => _ziele!.Gebiete.Where(g => g.Ab <= _z.Jahr).ToArray();
+    private IReadOnlyList<Reisegebiet> Gebiete => _ziele!.Gebiete.Where(g => g.Ab <= _z.Jahr && (Kinderwahl is null || Berge(g).Count > 0)).ToArray();
     private void NimmGebiet(Reisegebiet g, int? jahr = null, string? berg = null)
     {
         if (jahr is { } j) { _z.Gebiet = g.Karte; _z.Berg = ""; _z.Linien.Gewaehlt = null; SetzeJahr(j); } _z.Gebiet = g.Karte; var berge = Berge(g); NimmBerg(berge.FirstOrDefault(b => b.Id == berg) ?? berge[0]);
@@ -80,7 +80,7 @@ public sealed partial class Spielwerte
 
     public JsonObject Ziel()
     {
-        Sicher(); if (IstAbenteuer) return Abenteuerauswahlseite(); var g = Gebiet; var b = Berg; var berge = Berge(g); int routen = Routen(b).Count; var l = new List<JsonNode?>
+        Sicher(); if (Kinderplanung) return Kinderziel(); if (IstAbenteuer) return Abenteuerauswahlseite(); var g = Gebiet; var b = Berg; var berge = Berge(g); int routen = Routen(b).Count; var l = new List<JsonNode?>
         {
             Zeile("art", "seite.ziel_art", T("seite.ziel_art_klettern"), Abenteuerziele.Length + 1), Zeile("gebiet", "seite.ziel_gebiet", Gebietsname(g), Gebiete.Count), Zeile("berg", "seite.ziel_berg", Bergname(b), berge.Count), Zeile("jahr", "seite.ziel_jahr", _z.Jahr.ToString()), Zeile("monat", "seite.ziel_monat", Fmt.Monat(_z.Monat)),
             Zeile("route", "seite.ziel_route", Zielname, routen + (_z.Linien.Gewaehlt is null ? 0 : 1)), Zeile("stil", "seite.ziel_stil", T(Stile.First(s => s.Art == _z.Stil).Name)),

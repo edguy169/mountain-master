@@ -90,7 +90,7 @@ public sealed partial class Kindheit
             case "tour_14" when Region == "Kalifornien": _gelernt.Add("saecke"); break;
             case "wochenplan":
                 var (tage, _, _) = _jugend.Spalte(wahl == 0 ? "wenig" : wahl == 1 ? "normal" : "alles"); var t = _jugend.Aufgeteilt(tage);
-                SetzeTraining(t[0], t[1], t[2], t[3]); break;
+                SetzeTraining(t[0], t[1], t[2], t[3]); _gelernt.Add("wochenplan"); break;
             case "band": SeilGeschenkt = true; break;
             case "beruf": Beruf = wahl switch { 0 => "", 1 => "OFFICE_ADMIN", _ => "TRADESPERSON" }; break;
             case "wie_oft": _oft = wahl; break;
@@ -99,6 +99,8 @@ public sealed partial class Kindheit
             case "treffen": if (_geprueft is null) Treffen(s.Alter, fragt, wahl == 0); else NachPruefung(s.Alter); break;
         }
         if (Stand == Kindheitsstand.Gestorben) return;
+        // Wer die Tour mit 14 wirklich gegangen ist, hat das Band und die verletzte Hand schon erlebt
+        if (_gegangen && k == "tour_14") { foreach (string g in Szenen[_szene + 1].Gelernt!) _gelernt.Add(g); SeilGeschenkt = true; _szene++; }
         do _szene++; while (_szene < Szenen.Length && !Kommt(Szenen[_szene]));
         if (k == "ende") { _szene = Szenen.Length - 1; Beende(); return; }
         while (Alter < Szenen[_szene].Alter) EinJahr();
