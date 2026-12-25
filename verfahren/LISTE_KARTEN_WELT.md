@@ -368,7 +368,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 138.1 Batura Muztagh | 4 | 361 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 139.1 Himachal Himalaya, Indrasan | 2 | 141 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 140.1 Himachal Himalaya, Hanuman Tibba | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
-| [ ] | 144.1 Kashmir Himalaya, Nun | 2 | 170 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
+| [x] | 144.1 Kashmir Himalaya, Nun | 2 | 170 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 145.1 Kishtwar | 7 | 1355 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 199.1 Pamir-Alai | 2 | 233 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 207.1 Panmah Muztagh | 4 | 219 | HMA 8 m, Kachel 370 (NASA-Schlüssel), sonst Copernicus 30 m |
