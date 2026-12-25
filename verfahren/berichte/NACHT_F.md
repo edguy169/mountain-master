@@ -21,6 +21,12 @@ Angefangen am 24.12.2026 um 22:20 Uhr. Eine Zeile je fertiger Karte.
 | 302.1 | Mont Forel (Schweizerland) | 81 | 22.912 | 6, 3 | 4,9 | ja, ja | keine, Gipfel um 290 m auf die Spitze gerückt | Gipfel im Modell 3.396 statt 3.377 m. Das Gletscherarchiv kennt dort fast kein Eis, das Eis kommt aus dem Satellitenbild. Gneis geschätzt |
 | 304.1 | Gunnbjørn Fjeld (Watkins Range) | 153 | 27.019 | 5, 2 | 4 | ja, ja | keine | Gipfel im Modell 3.689 statt 3.694 m. Basalt. Die Zustiege von Osten queren einen Felskamm, nicht nachgeprüft |
 
+## Alte Karte, Mont Blanc
+
+- Col d'Amiante lag 623 m neben seinem Platz. Er steht jetzt richtig (Modell 3.307 m, genau wie in der Landkarte), beide Prüfungen sagen ja. Dafür war kein Neubau nötig, der Rand zum Matterhorn ist unverändert.
+- Normalweg der Aiguille du Peigne nicht geändert. Nur sein Name ist belegt, und es ist nicht klar, auf welcher Seite die Scharte vor dem Gipfel liegt. Siehe Frage 6.
+- Fehlende Höhenstücke gibt es nicht. Das Protokoll von damals ist gelöscht, geprüft ist deshalb die fertige Karte, kein Gebiet ist auffällig glatt.
+
 ## Hängt
 
 - **Agdlerussakasit** (gehört laut Liste zu 244.1) steht laut Recherche rund 26 km südlich am Torssukatak-Sund und passt nicht auf die Karte Tasermiut. Er braucht ein eigenes Stück, siehe Frage 1.
@@ -46,3 +52,4 @@ Angefangen am 24.12.2026 um 22:20 Uhr. Eine Zeile je fertiger Karte.
 3. **Mount Wrangell breiter bauen?** Die Karte endet im Osten gerade auf der flachen Eiskuppel, rund 2 km neben dem Gipfel. Vorschlag: so lassen, dort gibt es keine Route.
 4. **Wo steht der Turm auf Scott Island?** In der Landkarte heißt der Felsbug im Nordosten Ships Prow, so nennt ihn auch die Recherche bei drei Routen. Er ist aber nur 425 m hoch statt 650 m. Am Ort der Recherche steht eine 700 m hohe Wand. Gebaut ist der Bug. Vorschlag: so lassen und die Lage tagsüber im Netz nachschlagen.
 5. **Höhe des Commonwealth Mountain?** Vorschlag: den Messwert 2.275 m lassen, eine zweite Messung fehlt.
+6. **Normalweg der Aiguille du Peigne?** Der Name sagt Südgrat, die Linie kommt von Nordwesten. Vorschlag: tagsüber im Führer nachschlagen und beim nächsten Neubau berichtigen.
