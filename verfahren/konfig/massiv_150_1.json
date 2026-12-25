@@ -33,7 +33,7 @@
  },
  "gestein": {
   "standard": "Dolomit",
-  "fest": 2,
+  "fest": 0,
   "flaechen": []
  },
  "gipfel": [
@@ -58,6 +58,8 @@
   "Annahme. Die Grenze rechnet das Programm als Ring um den Corno Grande, 69 km² statt 113 km² in der Liste. Corno Piccolo, Campo Imperatore und Prati di Tivo liegen darin. Im Süden und Osten läuft die Grenze stellenweise über Rücken statt durch ein Tal (höchster Punkt 2261 m).",
   "Annahme. Alle Linien hat das Programm selbst gelegt (im Mittel 139 m verschoben), die Lagen bleiben geschätzt. Der Gipfel ist 15 m auf die höchste Stelle gerückt.",
   "Annahme. Das Rifugio Franchetti liegt 203 m neben der Landkarte, das bleibt so (kein Fehler laut Prüfung).",
-  "Annahme. Gestein Dolomit, brüchig (Stufe 2) nach der Recherche. Baumgrenze 1800 m und Schneegrenze 3400 m sind geschätzt."
- ]
+  "Annahme. Gestein Dolomit, brüchig (Stufe 2) nach der Recherche. Baumgrenze 1800 m und Schneegrenze 3400 m sind geschätzt.",
+  "Festigkeit des Gesteins am 25.12.2026 an die Recherche angeglichen und neu gebaut (Version 2)."
+ ],
+ "version": 2
 }
