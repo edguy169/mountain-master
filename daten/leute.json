@@ -150,7 +150,7 @@
   "gefahr_je_20_tage": { "leicht": [0.02, 0.001], "passend": [0.04, 0.003], "schwer": [0.09, 0.01] }, "allein_mal": [1.3, 2], "verletzt_kostet": 0.25,
   "pruefung": { "chance_je_versuch": 0.5, "versuche": 5, "verletzt_je_sturz": 0.03 },
   "kleine_punkte": 6,
-  "erste_neue_route": { "fragen_am": "1963-04-10", "los_ab": "1963-07-01", "umkreis_km": 250 },
+  "erste_neue_route": { "fragen_am": "1963-04-10", "los_ab": "1963-07-01", "umkreis_km": [60, 120, 250, 400], "hoehenmeter_mindestens": 150, "kaum_bekannt_bis_routen": 3 },
   "annahme": "Eigene Touren von 15 bis 17 werden hier als Pauschale gerechnet, solange sie niemand wirklich spielt. Die Gefahr dabei, je 20 Tourentage verletzt oder tot, ist ein Startwert. Die Prüfung mit 16 ist eine Stelle einen Punkt über dem Können, die Chance je Versuch kommt aus der Tabelle bei P71"
  },
  "form": {

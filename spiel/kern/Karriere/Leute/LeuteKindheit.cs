@@ -64,18 +64,26 @@ public sealed partial class Leutethema
     private int Einladend => _mentor2 != 0 && KannKlettern(_mentor2) ? _mentor2 : _mentor != 0 && KannKlettern(_mentor) ? _mentor : 0;
 
     /// <summary>
-    /// Eine Linie, die noch niemand gegangen ist: mit dem zweiten Mentor so schwer wie das, was man kann, einzelne Stellen einen Punkt darüber, mit dem ersten leicht und an einem kaum bekannten Berg der Gegend.
+    /// Eine Linie, die noch niemand gegangen ist: mit dem zweiten Mentor so schwer wie das, was man kann, einzelne Stellen einen Punkt darüber, mit dem ersten leicht und an einem kaum bekannten Berg. Beide bleiben möglichst in der eigenen Gegend.
     /// </summary>
     private (string Ziel, string Route)? NeueLinie(int mentor)
     {
         var ich = Wer(K.Spieler); var d = R.D.GetProperty("kindheit").GetProperty("erste_neue_route"); int kann = Math.Max(ich[Faehigkeit.Fels], ich[Faehigkeit.Eis]);
         if (R.Orte.Lage(ich.Heimat) is not { } hier) return null;
-        var berge = K.Regeln.Berge.Alle.Where(b => Orte.Luftlinie(hier.Breite, hier.Laenge, b.Breite, b.Laenge) * R.D.GetProperty("fahrweg_mal").GetDouble() <= d.GetProperty("umkreis_km").GetDouble() && K.Fern.HatBlatt(b.Id));
-        var offen = berge.SelectMany(b => K.Fern.Routen(b.Id).Where(r => !r.Bekannt && !r.InDerWand).Select(r => (Berg: b, Route: r)));
-        if (mentor == _mentor2)
-            // ANNAHME: Von den passenden Linien nimmt er die schwerste, dort die ungefährlichste und dann die kürzeste, die mindestens 200 Meter hoch ist, sonst irgendeine
-            return offen.Where(x => Math.Max(x.Route.Fels, x.Route.Eis) is var s && s <= kann + 1 && s >= Math.Max(3, kann - 1)).OrderByDescending(x => Math.Max(x.Route.Fels, x.Route.Eis)).ThenBy(x => x.Route.Hoehenmeter < 200).ThenBy(x => x.Route.Gefahr).ThenBy(x => x.Route.Stunden).ThenBy(x => x.Route.Id, StringComparer.Ordinal).Select(x => ((string, string)?)(x.Berg.Id, x.Route.Id)).FirstOrDefault();
-        return offen.Where(x => Math.Max(x.Route.Fels, x.Route.Eis) <= 4).OrderBy(x => x.Berg.Routen).ThenBy(x => x.Route.Gefahr).ThenBy(x => x.Route.Id, StringComparer.Ordinal).Select(x => ((string, string)?)(x.Berg.Id, x.Route.Id)).FirstOrDefault();
+        double weg = R.D.GetProperty("fahrweg_mal").GetDouble(), hoch = d.GetProperty("hoehenmeter_mindestens").GetDouble(); bool schwer = mentor == _mentor2; int wenige = d.GetProperty("kaum_bekannt_bis_routen").GetInt32();
+        var ringe = d.GetProperty("umkreis_km").EnumerateArray().Select(x => x.GetDouble()).ToArray();
+        var offen = K.Regeln.Berge.Alle.Select(b => (Berg: b, Km: Orte.Luftlinie(hier.Breite, hier.Laenge, b.Breite, b.Laenge) * weg)).Where(x => x.Km <= ringe[^1] && K.Fern.HatBlatt(x.Berg.Id))
+            .SelectMany(x => K.Fern.Routen(x.Berg.Id).Where(r => !r.Bekannt && !r.InDerWand).Select(r => (x.Berg, x.Km, Route: r, Stufe: Math.Max(r.Fels, r.Eis)))).ToArray();
+        // ANNAHME: Zuerst zählt die eigene Gegend, erst wenn es dort nichts gibt, geht es weiter weg, mit dem Mentor auch über 250 km. Zuerst die passende Schwierigkeit und eine richtige Wand, sonst etwas Kleineres oder Leichteres
+        foreach (bool streng in new[] { true, false }) foreach (double km in ringe)
+        {
+            var nah = offen.Where(x => x.Km <= km && (!streng || x.Route.Hoehenmeter >= hoch) && (schwer ? x.Stufe <= kann + 1 && x.Stufe >= (streng ? kann : Math.Max(3, kann - 1)) : x.Stufe <= 4 && x.Stufe >= 2 && (!streng || x.Berg.Routen <= wenige))).ToArray();
+            if (nah.Length == 0) continue;
+            // Je Berg die ungefährlichste, und unter den Bergen entscheidet ein fester Wurf, damit nicht alle dieselbe bekommen
+            var je = nah.GroupBy(x => x.Berg.Id).Select(g => g.OrderBy(x => x.Route.Gefahr).ThenBy(x => x.Route.Id, StringComparer.Ordinal).First()).OrderBy(x => x.Berg.Id, StringComparer.Ordinal).ToArray();
+            int sicher = je.Min(x => x.Route.Gefahr); je = je.Where(x => x.Route.Gefahr == sicher).ToArray(); var l = je[Math.Min(je.Length - 1, (int)(Fest("neue_linie", mentor, Karriereangaben.Beginn) * je.Length))]; return (l.Berg.Id, l.Route.Id);
+        }
+        return null;
     }
 
     private void FrageNeueRoute()

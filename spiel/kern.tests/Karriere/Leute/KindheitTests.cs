@@ -106,4 +106,25 @@ public static class KindheitTests
         }
         Ist.Wahr(gefragt >= 5, $"fast überall gibt es eine solche Linie, hier in {gefragt} Regionen");
     }
+
+    /// <summary>Von jedem der 21 Startorte findet jeder der beiden Mentoren eine Linie, die noch niemand gegangen ist und die passt (P188).</summary>
+    [Pruefung]
+    public static void An_jedem_Startort_gibt_es_eine_erste_neue_Route()
+    {
+        var suche = typeof(Leutethema).GetMethod("NeueLinie", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)!; var fehlt = new List<string>();
+        foreach (var (region, orte) in Kindheit.Regionen(KletterHilfe.Kern)) foreach (string ort in orte)
+        {
+            var kern = KletterHilfe.Neu(4); var k = Spiele(kern, Angaben(kern, region) with { Ort = ort }); if (k.Stand != Kindheitsstand.Fertig) { fehlt.Add(ort + " gestorben"); continue; }
+            var w = kern.KarriereNachKindheit(new Karriereangaben(200, 0, 4)); var ich = w.Bestand[w.Spieler].Kletterer; int kann = Math.Max(ich[Faehigkeit.Fels], ich[Faehigkeit.Eis]);
+            foreach (int m in w.Leute.MentorenAmAnfang(w.Spieler))
+            {
+                bool zweiter = w.Leute.MentorenAmAnfang(w.Spieler)[0] != m;
+                if (suche.Invoke(w.Leute, new object[] { m }) is not ValueTuple<string, string> l) { fehlt.Add(ort + (zweiter ? ", zweiter Mentor" : ", erster Mentor")); continue; }
+                var b = w.Regeln.Berge[l.Item1]; var r = w.Fern.Routen(l.Item1).First(x => x.Id == l.Item2); int s = Math.Max(r.Fels, r.Eis);
+                Console.WriteLine($"  {ort} (kann {kann}), {(zweiter ? "zweiter" : "erster")} Mentor: {b.Name} {b.Hoehe:0} m, Fels {r.Fels}, Eis {r.Eis}, {r.Hoehenmeter:0} m hoch, {r.Stunden:0.0} h, Gefahr {r.Gefahr}, {b.Routen} bekannte Routen");
+                Ist.Wahr(zweiter ? s <= kann + 1 : s <= 4, ort + ": passt zum Können");
+            }
+        }
+        Ist.Gleich("", string.Join("; ", fehlt), "überall findet sich eine");
+    }
 }
