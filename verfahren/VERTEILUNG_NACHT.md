@@ -78,7 +78,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 230.1 Central Mexican Volcanoes, Nevado de Toluca, 113 km²
 - [x] 231.1 Central Mexican Volcanoes, La Malinche, 113 km²
 - [x] 279.1 Colima Volcanic Complex, 113 km²
-- [ ] 280.1 Costa Rica, 113 km²
+- [x] 280.1 Costa Rica, 113 km²
 - [ ] 283.1 Guatemalan Highlands, 113 km²
 
 ## Liste B, Vulkane in der übrigen Welt
