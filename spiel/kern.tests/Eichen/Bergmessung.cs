@@ -139,6 +139,18 @@ public static class Bergmessung
         using var haupt = Haupt(); var b = Messberge.Alle(name).First(); int n = 0;
         for (int i = nr; n < hoechstens && i < nr + 5000; i++) { var k = Vergleich.FuerBlatt(haupt, Blattregal.Von(haupt).Hole(b.Karte), b.Jahr, 9000 + i / 50); var t = new StringWriter(); var a = Eine(haupt, k, b, b.Route, i, t); t.WriteLine($"oben {a.Oben}, {a.Ganz:0.0} h, Tote {string.Join(", ", a.Tote)}, Grund {a.Ursache} {a.Genau}"); if (suche.Length > 0 && !t.ToString().Contains(suche)) continue; n++; aus.WriteLine(t); }
     }
+    /// <summary>Was der Leiter an Plätzen sieht und welche Lager er daraus macht.</summary>
+    public static void Plan(string name, TextWriter aus)
+    {
+        using var haupt = Haupt();
+        foreach (var b in Messberge.Alle(name).Where(b => b.Expedition is not null))
+        {
+            var alle = (BindingFlags)(-1); var k = Vergleich.FuerBlatt(haupt, Blattregal.Von(haupt).Hole(b.Karte), b.Jahr, 9000); var g = k.Gelaende!; var linie = Linie.Aus(g.Route(b.Route)!); var weg = linie.Weg(g, k.Unterwegs.Regeln, false, k.Welt!.Jahr.Steht); var tag = new DateOnly(b.Jahr, b.Monate.Von, 25);
+            var karte = (Expeditionskarte)typeof(Spielkern).GetMethod("Karte", alle, new[] { typeof(Weg), typeof(IReadOnlyList<int>), typeof(Linie) })!.Invoke(k, new object?[] { weg, null, linie })!; var w = new Zufall("plan"); var l = Leute(haupt, b.Wer, Enumerable.Repeat(b.Teams[0].Koennen[0], b.Expedition![0].Kletterer).ToArray(), 0, w, b.Jahr);
+            var chef = k.Mitglied(Leihe(k, l[0], tag, g.Z[linie.Start], w).Nummer, Ausstattung.Neueste(k.Welt!.Jahr, Teile), 6); Func<int, bool> sicher = _ => true; if (chef.Karte is { } ka) { var bild = k.Linienplaner.Bild.Lies(ka, MountainMaster.Kern.Linien.Plankopf.Von(chef.Wer, k.Eigenschaften), Wetter.TagNr(tag)); sicher = f => !bild.Grau[f] && bild.Gefahr[f] <= k.Linienplaner.Regeln.GefahrRuhigBis; aus.WriteLine($"== {b.Name}, ruhig bis {k.Linienplaner.Regeln.GefahrRuhigBis}"); var p = karte.Profil(5, tag, b.Jahr < 1978, sicher, _ => false, traegt: (_, _) => true); int vor = 0; for (int i = 0; i < p.Plaetze.Count; i++) { var x = p.Plaetze[i]; if (x.Hoehe - vor < 60 && i > 0 && !x.Sicher) continue; vor = (int)x.Hoehe; aus.WriteLine($"  {i,3} {x.Hoehe:0} m Wert {x.Wert} sicher {x.Sicher} Stufe {x.StufeMoeglich} grau {bild.Grau[x.Feld]} Gefahr {bild.Gefahr[x.Feld]:0.0} (Lawine {g.StufeLawine[x.Feld]} Stein {g.StufeStein[x.Feld]} Serac {g.StufeSerac[x.Feld]}) von unten {p.MitLast(0, i):0.0} h, Gipfel und zurück {p.GipfelUndZurueck(i):0.0} h"); } }
+        }
+    }
+    private static Kletterer Leihe(Spielkern k, Kletterer q, DateOnly tag, double basis, Zufall w) { typeof(Kartei).GetMethod("Leihe", (BindingFlags)(-1))!.Invoke(k.Kartei, new object[] { q }); k.Koerperregeln.BeginneTour(k.Koerper(q.Nummer), w, tag, basis); return q; }
     /// <summary>Stelle für Stelle, wie sie gehen, wie lange es dauert und was es kostet, ausgeruht und bei gutem Wetter.</summary>
     public static void Zeiten(string name, TextWriter aus)
     {

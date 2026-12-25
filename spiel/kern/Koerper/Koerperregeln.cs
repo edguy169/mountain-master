@@ -42,6 +42,8 @@ public sealed partial class Koerperregeln
     private readonly Tabelle[] _hoehenAbzug;
     private readonly double[] _hoehenAbzugM;
     private readonly double _abzugAb, _abzugFlasche, _nichtAngepasst, _angepasstBis;
+    /// <summary>Höher passt sich niemand an.</summary>
+    public double AngepasstBis => _angepasstBis;
     private readonly double _zoegertUnter, _zoegertZeit, _schlechterUnter, _schlechter;
 
     public Koerperregeln(Datenbestand daten, Eigenschaften eigenschaften) : this(name => daten[name], code => eigenschaften.Finde(code)!.Nr) { }

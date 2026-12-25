@@ -48,7 +48,7 @@ public sealed class Lagerplaner
         static double Z(JsonElement o, string n) => o.GetProperty(n).GetDouble();
         _abstand = Enum.GetNames<Lagerzahl>().Select(n => Z(d.GetProperty("abstand_stunden"), n)).ToArray();
         _reserve = Enum.GetNames<Reserve>().Select(n => Z(d.GetProperty("reserve"), n)).ToArray();
-        _hoechstens = Z(d, "hoechstens_stunden"); _reichtNicht = Z(d, "reicht_nicht_unter"); _gipfeltag = Z(d, "gipfeltag_stunden"); _stur = Z(d, "stur_mal"); _laenger = Z(d, "mehr_lager_wenn_hoechstens_laenger"); _laengerVorsichtig = Z(d, "vorsichtig_hoechstens_laenger"); _steilAb = d.GetProperty("grosses_lager_ab_wert").GetInt32();
+        NotfallsGefahr = d.GetProperty("notfalls_gefahr_bis").EnumerateArray().Select(x => x.GetDouble()).ToArray(); _hoechstens = Z(d, "hoechstens_stunden"); _reichtNicht = Z(d, "reicht_nicht_unter"); _gipfeltag = Z(d, "gipfeltag_stunden"); _stur = Z(d, "stur_mal"); _laenger = Z(d, "mehr_lager_wenn_hoechstens_laenger"); _laengerVorsichtig = Z(d, "vorsichtig_hoechstens_laenger"); _steilAb = d.GetProperty("grosses_lager_ab_wert").GetInt32();
         var u = d.GetProperty("unter"); _unter = (u.GetProperty("leute_hoechstens").GetInt32(), Z(u, "tage"));
         var g = d.GetProperty("gross"); _gross = (Z(g, "anteil"), Z(g, "tage"), Z(g, "kg"));
         var o = d.GetProperty("darueber"); _darueber = (Z(o, "anteil"), o.GetProperty("leute")[0].GetInt32(), o.GetProperty("leute")[1].GetInt32(), Z(o, "tage"), Z(o, "seile_kg"), Z(o, "flaschen"));
@@ -56,6 +56,8 @@ public sealed class Lagerplaner
         _irrtum = new Tabelle(daten("wenn_es_schiefgeht").GetProperty("irrtum_fuehrung"));
     }
 
+    /// <summary>So gefährlich darf ein Lagerplatz notfalls sein, wenn es am ganzen Berg keine Reihe sicherer Plätze gibt. Der Reihe nach, bis es geht.</summary>
+    public IReadOnlyList<double> NotfallsGefahr { get; }
     /// <summary>Ab diesem Feldwert ist es steil.</summary>
     public int SteilAb => _steilAb;
 
