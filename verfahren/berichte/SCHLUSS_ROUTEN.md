@@ -55,6 +55,8 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 | [x] | massiv_26_gesaeuse_und_hochschwab_heukuppe_rax | 4 | 0 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_34_vercors_und_chartreuse_dent_de_crolles | 3 | 0 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_41_silvretta | 0 | 0 | 0 | 0 | 0 | unverändert |
+| [x] | massiv_47_saechsische_schweiz | 0 | 0 | 0 | 0 | 0 | unverändert |
+| [x] | massiv_48_fraenkische_schweiz | 0 | 0 | 0 | 0 | 0 | unverändert |
 
 ## Behalten wie vorher oder nachzusehen
 

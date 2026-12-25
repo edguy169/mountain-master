@@ -426,7 +426,7 @@ class Karte:
         ohne=set()
         for a in e['abschnitte']:
             if a.get('abseilen'):ohne|=set(range(a['felder_von'],a['felder_bis']+1))
-        k=np.array([f for i,f in enumerate(e['felder']) if i not in ohne]);return int(s.F['fels'][k].max()),int(s.F['eis'][k].max())
+        k=np.array([f for i,f in enumerate(e['felder']) if i not in ohne],int);return (int(s.F['fels'][k].max()),int(s.F['eis'][k].max())) if len(k) else (0,0)      # nur Abseilen
     def hat_wert(s,e):return s.maxwert(e)==(int(e['wert_fels'] or 0),int(e['wert_eis'] or 0))
     def haken_leicht(s,felder):
         """Führen mehrere Routen über ein Feld, zählt für die Haken die, die dort die besten Risse nennt (EICHEN.md L2: auf einer Route mit A2 gibt es höchstens dünne Risse)"""
