@@ -23,6 +23,7 @@ Läuft seit dem 24.12.2026, 22:21 Uhr. Eine Zeile je Karte, laufend ergänzt.
 | 283.1 Guatemala, Tajumulco | 108 km² | 33.912 | 3, 2 | 8,7 | ja, ja | Gipfel in der Kartenliste 1,2 km daneben, berichtigt |
 | 223.1 Ojos del Salado | 1.618 km² | 77.505 | 36, 10 | 18,4 | ja, ja | Refugio Tejos 0,9 km daneben |
 | 225.1 Monte Pissis | 901 km² | 42.058 | 15, 4 | 18,2 | ja, ja | keine falsch, eine zum Nachsehen (Westflanke am Bonete Chico) |
+| 246.1 Cordillera Occidental, Sajama | 1.168 km² | 65.954 | 20, 6 | 18,4 | ja, ja | keine |
 
 ## Annahmen je Karte
 
@@ -45,6 +46,7 @@ Läuft seit dem 24.12.2026, 22:21 Uhr. Eine Zeile je Karte, laufend ergänzt.
 - **283.1 Tajumulco.** Baumgrenze 3.950 m, kahl nur der Gipfelkegel.
 - **223.1 Ojos del Salado.** Größer als in der Liste, sonst fiel der Tres Cruces Sur heraus. Raster 10 m, Schneegrenze 6.300 m geschätzt. Gletscher 42,8 km² (Archiv 51,8), wohl eher zu groß, weil im Bild Schnee liegt.
 - **225.1 Monte Pissis.** Doppelt so groß wie in der Liste, weil der Bonete Chico 30 km südlich mit drin ist. Kein Wald, Schneegrenze 6.000 m geschätzt.
+- **246.1 Sajama, Parinacota, Pomerape.** Größer als in der Liste, weil die Hochebene zwischen den Bergen dazugehört. Dort ist die Grenze an einigen Stellen gerade abgeschnitten. Baumgrenze 3.900 m, Schneegrenze 5.600 m geschätzt. Pissis und diese Karte hat der Chat selbst abgeschlossen (Bilder, letzte Prüfung, Ablage), weil das Limit der Agenten erreicht war.
 
 ## Hängt
 
