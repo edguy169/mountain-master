@@ -3291,6 +3291,516 @@
     "sturmtage": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
     "quelle": "NCEP, taeglicher Wind"
    }
+  },
+  "KHIBINY": {
+   "name": "Khibiny Mountains",
+   "grosswetterlage": "KHIBINY",
+   "breite": 67.7,
+   "fenster_tage": [2.5, 2.6, 2.9, 3.7, 4.3, 4.6, 4.5, 4.3, 3.3, 3.0, 2.9, 2.6],
+   "niederschlag": [0.483, 0.345, 0.217, 0.218, 0.414, 0.593, 0.728, 0.622, 0.598, 0.632, 0.39, 0.423],
+   "sturm": [0.9, 1.05, 1.2, 0.95, 0.6, 0.4, 0.2, 0.35, 0.4, 0.55, 0.95, 1.0],
+   "wind": [1.256, 1.303, 1.256, 1.209, 1.16, 1.11, 1.059, 1.059, 1.16, 1.209, 1.256, 1.256],
+   "boden": {
+    "hoehen": [134, 1500],
+    "grad": [
+     [-14.4, -10.5, -5.4, 0.4, 6.6, 11.2, 14.4, 11.9, 7.9, 1.4, -4.3, -8.7],
+     [-9.5, -10.2, -9.3, -7.2, -3.0, 2.2, 6.2, 4.3, 0.7, -3.6, -6.3, -8.1]
+    ],
+    "tag_nacht_mal": 0.64,
+    "quelle": "Apatity; freie Luft 1500 m (NCEP)"
+   },
+   "messung": {
+    "hoehe": 1100,
+    "wind_kmh": [31, 32, 32, 28, 25, 23, 22, 23, 25, 28, 31, 32],
+    "sturmtage": [0.16, 0.2, 0.21, 0.14, 0.08, 0.05, 0.02, 0.03, 0.05, 0.08, 0.16, 0.18],
+    "quelle": "NCEP, taeglicher Wind"
+   }
+  },
+  "CRIMEAN_MOUNTAINS": {
+   "name": "Crimean Mountains",
+   "grosswetterlage": "CRIMEAN_MOUNTAINS",
+   "breite": 44.45,
+   "fenster_tage": [4.2, 4.2, 4.4, 4.7, 5.2, 6.0, 6.7, 6.5, 4.9, 4.5, 3.7, 3.9],
+   "niederschlag": [0.898, 0.807, 0.8, 0.658, 0.648, 0.75, 0.686, 0.646, 0.764, 0.798, 0.783, 0.918],
+   "sturm": [0.5, 0.5, 0.35, 0.25, 0.2, 0.15, 0.05, 0.1, 0.1, 0.2, 0.4, 0.45],
+   "wind": [1.111, 1.111, 1.063, 0.964, 0.86, 0.805, 0.912, 0.912, 0.86, 0.912, 1.014, 1.063],
+   "boden": {
+    "hoehen": [181, 1500],
+    "grad": [
+     [0.9, 1.7, 6.3, 12.1, 16.3, 22.0, 23.4, 23.7, 18.1, 13.2, 8.3, 3.1],
+     [-1.7, -1.7, 0.1, 4.0, 8.6, 12.2, 14.1, 14.0, 10.4, 7.4, 3.7, 0.2]
+    ],
+    "tag_nacht_mal": 0.93,
+    "quelle": "Simferopol'; freie Luft 1500 m (NCEP)"
+   },
+   "messung": {
+    "hoehe": 1230,
+    "wind_kmh": [26, 27, 24, 21, 17, 17, 18, 18, 17, 19, 21, 24],
+    "sturmtage": [0.09, 0.09, 0.05, 0.02, 0.01, 0.0, 0.0, 0.0, 0.0, 0.02, 0.06, 0.08],
+    "quelle": "NCEP, taeglicher Wind"
+   }
+  },
+  "GRAMPIANS_ARAPILES": {
+   "name": "Grampians and Arapiles",
+   "grosswetterlage": "GRAMPIANS_ARAPILES",
+   "breite": -36.85,
+   "fenster_tage": [5.2, 5.2, 5.5, 6.2, 5.9, 5.2, 5.6, 5.8, 5.5, 5.5, 5.1, 5.0],
+   "niederschlag": [0.375, 0.391, 0.293, 0.523, 0.693, 0.79, 0.806, 0.811, 0.771, 0.617, 0.556, 0.46],
+   "sturm": [0.2, 0.15, 0.25, 0.15, 0.1, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15, 0.15],
+   "wind": [1.248, 1.248, 1.107, 1.033, 1.033, 1.033, 1.033, 1.033, 1.033, 1.107, 1.178, 1.248],
+   "boden": {
+    "hoehen": [134],
+    "grad": [
+     [22.1, 20.1, 18.6, 14.3, 11.1, 9.0, 8.8, 8.4, 10.3, 13.2, 16.0, 19.2]
+    ],
+    "tag_nacht_mal": 1,
+    "quelle": "Horsham Aerodrome"
+   },
+   "messung": {
+    "hoehe": 450,
+    "wind_kmh": [18, 17, 16, 14, 14, 14, 15, 15, 15, 15, 16, 18],
+    "sturmtage": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "quelle": "Stationen Horsham Aerodrome, Longerenong, Kanagulk (NOAA GSOD)"
+   }
+  },
+  "CALANQUES": {
+   "name": "Calanques",
+   "grosswetterlage": "CALANQUES",
+   "breite": 43.2,
+   "fenster_tage": [4.4, 4.8, 4.8, 4.4, 4.9, 5.5, 6.5, 6.2, 4.9, 4.2, 3.7, 4.3],
+   "niederschlag": [0.816, 0.796, 0.718, 0.863, 0.814, 0.701, 0.579, 0.561, 0.851, 0.982, 1.098, 0.921],
+   "sturm": [0.45, 0.3, 0.4, 0.4, 0.3, 0.25, 0.15, 0.25, 0.25, 0.3, 0.35, 0.35],
+   "wind": [1.165, 1.24, 1.384, 1.384, 1.313, 1.24, 1.24, 1.165, 1.165, 1.165, 1.165, 1.24],
+   "messung": {
+    "hoehe": 350,
+    "wind_kmh": [18, 18, 20, 21, 20, 18, 17, 16, 16, 17, 18, 19],
+    "sturmtage": [0.08, 0.06, 0.06, 0.06, 0.05, 0.03, 0.02, 0.02, 0.04, 0.06, 0.07, 0.09],
+    "quelle": "Stationen Marseille Provence, Toulon, Cap Cepet (NOAA GSOD)"
+   }
+  },
+  "CORNWALL": {
+   "name": "Cornwall",
+   "grosswetterlage": "CORNWALL",
+   "breite": 50.15,
+   "fenster_tage": [2.7, 2.8, 3.3, 3.7, 4.0, 4.1, 4.2, 3.9, 3.8, 3.2, 2.8, 2.6],
+   "niederschlag": [1.172, 1.04, 0.864, 0.88, 0.77, 0.753, 0.755, 0.778, 0.782, 0.981, 1.092, 1.125],
+   "sturm": [0.25, 0.3, 0.35, 0.2, 0.2, 0.2, 0.15, 0.2, 0.25, 0.3, 0.3, 0.3],
+   "wind": [1.71, 1.71, 1.71, 1.71, 1.63, 1.547, 1.547, 1.547, 1.63, 1.63, 1.71, 1.71],
+   "boden": {
+    "hoehen": [63],
+    "grad": [
+     [8.6, 10.1, 10.0, 10.9, 12.7, 14.4, 18.1, 17.1, 15.6, 13.3, 10.1, 10.3]
+    ],
+    "tag_nacht_mal": 0.26,
+    "quelle": "Lands End Arpt"
+   },
+   "messung": {
+    "hoehe": 70,
+    "wind_kmh": [23, 23, 24, 22, 20, 19, 19, 20, 21, 22, 24, 23],
+    "sturmtage": [0.02, 0.02, 0.03, 0.01, 0.01, 0.01, 0.01, 0.0, 0.01, 0.02, 0.04, 0.03],
+    "quelle": "Stationen Lands End Arpt, Camborne, Culdrose (NOAA GSOD)"
+   }
+  },
+  "SOUTHWEST_GERMANY": {
+   "name": "Southwest Germany",
+   "grosswetterlage": "SOUTHWEST_GERMANY",
+   "breite": 48.7,
+   "fenster_tage": [3.5, 3.7, 3.9, 4.4, 4.0, 4.1, 4.1, 4.3, 4.4, 4.3, 3.9, 3.5],
+   "niederschlag": [1.12, 1.1, 1.019, 0.908, 1.013, 0.943, 0.932, 0.884, 0.847, 0.94, 1.037, 1.194],
+   "sturm": [0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05],
+   "wind": [0.868, 0.905, 0.905, 0.868, 0.789, 0.749, 0.707, 0.707, 0.707, 0.749, 0.749, 0.789],
+   "boden": {
+    "hoehen": [124],
+    "grad": [
+     [4.3, 4.4, 8.2, 10.5, 16.1, 19.8, 21.1, 20.7, 16.2, 11.3, 6.7, 3.9]
+    ],
+    "tag_nacht_mal": 0.75,
+    "quelle": "Karlsruhe Baden Baden"
+   },
+   "messung": {
+    "hoehe": 560,
+    "wind_kmh": [12, 13, 13, 12, 11, 10, 9, 9, 9, 10, 10, 11],
+    "sturmtage": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "quelle": "Stationen Karlsruhe Baden Baden, Lahr, Strasbourg Entzheim (NOAA GSOD)"
+   }
+  },
+  "COLORADO_FRONT_RANGE": {
+   "name": "Colorado Front Range",
+   "grosswetterlage": "COLORADO_FRONT_RANGE",
+   "breite": 39.95,
+   "fenster_tage": [3.5, 3.5, 3.5, 3.5, 3.8, 4.7, 4.2, 4.1, 3.9, 3.9, 3.8, 3.7],
+   "niederschlag": [0.647, 0.651, 0.722, 0.787, 0.749, 0.562, 0.694, 0.684, 0.677, 0.588, 0.552, 0.559],
+   "sturm": [0.15, 0.2, 0.15, 0.1, 0.05, 0.05, 0.05, 0.1, 0.05, 0.15, 0.2, 0.2],
+   "wind": [0.762, 0.72, 0.676, 0.631, 0.631, 0.584, 0.484, 0.458, 0.56, 0.631, 0.676, 0.72],
+   "boden": {
+    "hoehen": [1612],
+    "grad": [
+     [1.8, 1.1, 6.6, 10.7, 12.9, 21.2, 23.9, 22.6, 18.9, 10.3, 6.0, 0.4]
+    ],
+    "tag_nacht_mal": 1,
+    "quelle": "Boulder Municipal Airport"
+   },
+   "messung": {
+    "hoehe": 2050,
+    "wind_kmh": [19, 19, 18, 16, 15, 13, 11, 11, 13, 16, 17, 18],
+    "sturmtage": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "quelle": "NCEP, taeglicher Wind"
+   }
+  },
+  "FONTAINEBLEAU": {
+   "name": "Fontainebleau",
+   "grosswetterlage": "FONTAINEBLEAU",
+   "breite": 48.4,
+   "fenster_tage": [3.5, 3.7, 3.9, 4.4, 4.0, 4.1, 4.1, 4.3, 4.4, 4.3, 3.9, 3.5],
+   "niederschlag": [0.978, 0.982, 0.864, 0.852, 0.877, 0.796, 0.772, 0.781, 0.766, 0.89, 0.961, 1.075],
+   "sturm": [0.1, 0.05, 0.1, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05],
+   "wind": [1.154, 1.199, 1.199, 1.154, 1.059, 1.059, 1.059, 1.059, 1.059, 1.059, 1.107, 1.107],
+   "boden": {
+    "hoehen": [92],
+    "grad": [
+     [5.6, 5.2, 8.3, 9.7, 14.5, 17.4, 19.6, 19.8, 15.7, 11.7, 7.6, 5.2]
+    ],
+    "tag_nacht_mal": 0.82,
+    "quelle": "Melun Villaroche"
+   },
+   "messung": {
+    "hoehe": 120,
+    "wind_kmh": [13, 14, 14, 13, 12, 11, 11, 11, 11, 12, 12, 13],
+    "sturmtage": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "quelle": "Stationen Melun Villaroche, Orly, Paris-Montsouris (NOAA GSOD)"
+   }
+  },
+  "WHITE_MOUNTAINS_MAINE": {
+   "name": "White Mountains and Maine",
+   "grosswetterlage": "WHITE_MOUNTAINS_MAINE",
+   "breite": 44.7,
+   "fenster_tage": [2.5, 2.6, 2.9, 3.7, 4.3, 4.6, 4.5, 4.3, 3.3, 3.0, 2.9, 2.6],
+   "niederschlag": [0.228, 0.21, 0.182, 0.131, 0.054, 0.078, 0.024, 0.001, 0.027, 0.142, 0.166, 0.289],
+   "sturm": [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0],
+   "wind": [1.76, 1.687, 1.613, 1.458, 1.346, 1.14, 1.104, 1.14, 1.346, 1.458, 1.537, 1.687],
+   "boden": {
+    "hoehen": [342, 1500],
+    "grad": [
+     [-5.2, -3.6, 0.8, 7.0, 13.5, 18.6, 21.4, 20.0, 15.5, 10.1, 2.4, -2.4],
+     [-7.3, -7.3, -4.1, 1.4, 7.5, 12.3, 14.5, 13.9, 11.2, 5.7, 0.5, -3.7]
+    ],
+    "tag_nacht_mal": 1,
+    "quelle": "Berlin Municipal Airport; freie Luft 1500 m (NCEP)"
+   },
+   "messung": {
+    "hoehe": 1910,
+    "wind_kmh": [78, 76, 70, 61, 51, 46, 43, 43, 48, 56, 64, 73],
+    "sturmtage": [0.96, 0.93, 0.88, 0.78, 0.66, 0.59, 0.56, 0.58, 0.67, 0.77, 0.84, 0.93],
+    "quelle": "Stationen Mt. Washington Observatory (NOAA GSOD)"
+   }
+  },
+  "SHAWANGUNKS": {
+   "name": "Shawangunks",
+   "grosswetterlage": "SHAWANGUNKS",
+   "breite": 41.7,
+   "fenster_tage": [3.5, 3.7, 3.9, 4.4, 4.0, 4.1, 4.1, 4.3, 4.4, 4.3, 3.9, 3.5],
+   "niederschlag": [1.203, 1.199, 1.223, 1.142, 1.044, 1.056, 1.019, 1.015, 1.065, 1.111, 1.134, 1.283],
+   "sturm": [0.1, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05],
+   "wind": [0.831, 0.875, 0.875, 0.831, 0.786, 0.691, 0.641, 0.589, 0.641, 0.739, 0.786, 0.786],
+   "boden": {
+    "hoehen": [150],
+    "grad": [
+     [-0.2, 1.1, 6.3, 11.4, 16.2, 21.3, 24.5, 22.7, 19.3, 12.7, 5.5, 1.8]
+    ],
+    "tag_nacht_mal": 0.81,
+    "quelle": "Stewart International Airport"
+   },
+   "messung": {
+    "hoehe": 360,
+    "wind_kmh": [11, 11, 11, 11, 9, 8, 7, 7, 7, 9, 9, 10],
+    "sturmtage": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.01, 0.0, 0.0],
+    "quelle": "Stationen Orange County Airport, Stewart International Airport, Dutchess County Airport (NOAA GSOD)"
+   }
+  },
+  "KENYA_RIFT_VALLEY": {
+   "name": "Kenyan Rift Valley",
+   "grosswetterlage": "KENYA_RIFT_VALLEY",
+   "breite": -0.9,
+   "fenster_tage": [4.2, 4.5, 3.3, 2.2, 3.1, 3.7, 3.6, 3.5, 4.1, 3.0, 2.5, 3.5],
+   "niederschlag": [0.694, 0.681, 0.794, 0.894, 0.742, 0.514, 0.427, 0.462, 0.491, 0.598, 0.783, 0.763],
+   "sturm": [0.391, 0.356, 0.531, 0.827, 0.562, 0.442, 0.469, 0.486, 0.395, 0.588, 0.711, 0.493],
+   "wind": [0.741, 0.738, 0.652, 0.514, 0.517, 0.488, 0.467, 0.481, 0.546, 0.583, 0.635, 0.716],
+   "messung": {
+    "hoehe": 1950,
+    "wind_kmh": [14, 14, 14, 14, 14, 14, 14, 13, 14, 15, 16, 15],
+    "sturmtage": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "quelle": "NCEP, taeglicher Wind"
+   }
+  },
+  "JOSHUA_TREE": {
+   "name": "Joshua Tree",
+   "grosswetterlage": "JOSHUA_TREE",
+   "breite": 34.0,
+   "fenster_tage": [5.2, 5.0, 5.3, 5.9, 6.4, 7.3, 6.3, 6.1, 6.2, 5.9, 6.0, 5.4],
+   "niederschlag": [0.674, 0.779, 0.538, 0.31, 0.073, 0.0, 0.171, 0.154, 0.19, 0.255, 0.301, 0.546],
+   "sturm": [0.15, 0.1, 0.15, 0.15, 0.15, 0.15, 0.05, 0.1, 0.1, 0.1, 0.2, 0.2],
+   "wind": [0.778, 0.778, 0.778, 0.723, 0.723, 0.695, 0.666, 0.606, 0.637, 0.666, 0.723, 0.778],
+   "boden": {
+    "hoehen": [610, 1500],
+    "grad": [
+     [9.2, 11.5, 15.1, 18.9, 21.8, 29.2, 31.1, 31.0, 27.5, 19.8, 14.6, 9.0],
+     [7.5, 7.5, 9.2, 11.3, 14.8, 19.8, 23.0, 22.9, 20.2, 15.0, 10.5, 7.2]
+    ],
+    "tag_nacht_mal": 1,
+    "quelle": "Twenty Nine Palms; freie Luft 1500 m (NCEP)"
+   },
+   "messung": {
+    "hoehe": 1330,
+    "wind_kmh": [16, 15, 15, 14, 13, 12, 12, 11, 11, 12, 14, 15],
+    "sturmtage": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "quelle": "NCEP, taeglicher Wind"
+   }
+  },
+  "KRAKOW_JURA": {
+   "name": "Krakow Jura",
+   "grosswetterlage": "KRAKOW_JURA",
+   "breite": 50.6,
+   "fenster_tage": [3.5, 3.7, 3.8, 4.4, 4.0, 4.1, 4.0, 4.3, 4.4, 4.4, 3.9, 3.6],
+   "niederschlag": [0.875, 0.857, 0.82, 0.72, 0.908, 0.881, 0.924, 0.74, 0.761, 0.743, 0.81, 0.874],
+   "sturm": [0.1, 0.1, 0.1, 0.1, 0.05, 0.05, 0.05, 0.1, 0.1, 0.05, 0.05, 0.05],
+   "wind": [0.945, 0.986, 0.945, 0.904, 0.818, 0.773, 0.773, 0.727, 0.727, 0.818, 0.861, 0.904],
+   "boden": {
+    "hoehen": [295],
+    "grad": [
+     [-0.7, 1.0, 4.7, 9.4, 14.3, 19.4, 19.7, 19.0, 14.5, 9.2, 5.5, 0.9]
+    ],
+    "tag_nacht_mal": 0.72,
+    "quelle": "Czestochowa"
+   },
+   "messung": {
+    "hoehe": 390,
+    "wind_kmh": [12, 13, 12, 11, 10, 10, 9, 9, 9, 10, 10, 12],
+    "sturmtage": [0.0, 0.0, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "quelle": "Stationen Czestochowa, Katowice, Balice (NOAA GSOD)"
+   }
+  },
+  "SIERRA_DE_GUADARRAMA": {
+   "name": "Sierra de Guadarrama",
+   "grosswetterlage": "SIERRA_DE_GUADARRAMA",
+   "breite": 40.75,
+   "fenster_tage": [3.9, 4.0, 4.1, 4.2, 4.9, 6.3, 8.1, 7.3, 5.4, 4.2, 3.8, 3.7],
+   "niederschlag": [0.364, 0.318, 0.396, 0.638, 0.665, 0.508, 0.317, 0.301, 0.453, 0.659, 0.559, 0.442],
+   "sturm": [1.0, 0.95, 0.75, 0.45, 0.3, 0.2, 0.15, 0.15, 0.25, 0.4, 0.65, 0.85],
+   "wind": [1.048, 1.048, 1.007, 0.924, 0.836, 0.743, 0.695, 0.743, 0.79, 0.88, 0.966, 1.048],
+   "messung": {
+    "hoehe": 1700,
+    "wind_kmh": [29, 28, 26, 24, 21, 17, 15, 16, 19, 22, 25, 28],
+    "sturmtage": [0.19, 0.17, 0.11, 0.06, 0.03, 0.01, 0.0, 0.0, 0.02, 0.06, 0.1, 0.15],
+    "quelle": "NCEP, taeglicher Wind"
+   }
+  },
+  "EIFEL": {
+   "name": "Eifel",
+   "grosswetterlage": "EIFEL",
+   "breite": 50.7,
+   "fenster_tage": [3.5, 3.7, 3.9, 4.4, 4.0, 4.1, 4.1, 4.3, 4.4, 4.3, 3.9, 3.5],
+   "niederschlag": [1.146, 1.112, 0.982, 0.795, 0.858, 0.874, 0.864, 0.877, 0.851, 0.911, 1.024, 1.169],
+   "sturm": [0.05, 0.05, 0.05, 0.1, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05],
+   "wind": [1.077, 1.077, 1.036, 0.993, 0.95, 0.905, 0.905, 0.905, 0.905, 0.95, 0.993, 1.036],
+   "boden": {
+    "hoehen": [118],
+    "grad": [
+     [5.1, 4.7, 7.3, 9.5, 14.7, 17.8, 19.1, 19.4, 15.6, 11.0, 6.9, 4.8]
+    ],
+    "tag_nacht_mal": 0.68,
+    "quelle": "Norvenich"
+   },
+   "messung": {
+    "hoehe": 300,
+    "wind_kmh": [14, 14, 13, 12, 11, 11, 10, 10, 11, 11, 12, 13],
+    "sturmtage": [0.0, 0.0, 0.0, 0.01, 0.01, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "quelle": "Stationen Norvenich, Elsenborn (Mil), Mont-Rigi (NOAA GSOD)"
+   }
+  },
+  "PEAK_DISTRICT": {
+   "name": "Peak District",
+   "grosswetterlage": "PEAK_DISTRICT",
+   "breite": 53.35,
+   "fenster_tage": [2.6, 2.8, 3.2, 3.7, 4.0, 4.0, 4.1, 3.9, 3.7, 3.2, 2.8, 2.6],
+   "niederschlag": [0.932, 0.867, 0.736, 0.764, 0.747, 0.789, 0.734, 0.742, 0.707, 0.853, 1.046, 1.015],
+   "sturm": [0.4, 0.4, 0.4, 0.25, 0.15, 0.15, 0.15, 0.2, 0.3, 0.25, 0.15, 0.3],
+   "wind": [1.28, 1.28, 1.209, 1.209, 1.209, 1.135, 1.135, 1.135, 1.135, 1.135, 1.209, 1.209],
+   "boden": {
+    "hoehen": [267],
+    "grad": [
+     [5.2, 5.3, 6.1, 6.3, 10.3, 12.5, 15.0, 15.2, 12.9, 8.9, 5.9, 5.4]
+    ],
+    "tag_nacht_mal": 0.46,
+    "quelle": "Emley Moor No 2"
+   },
+   "messung": {
+    "hoehe": 400,
+    "wind_kmh": [20, 20, 19, 18, 17, 16, 16, 16, 17, 17, 18, 19],
+    "sturmtage": [0.05, 0.05, 0.03, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.01, 0.01, 0.03],
+    "quelle": "Stationen Emley Moor No 2, Leek Thorncliffe, Doncaster Sheffield (NOAA GSOD)"
+   }
+  },
+  "VIENNA_WOODS": {
+   "name": "Vienna Woods",
+   "grosswetterlage": "VIENNA_WOODS",
+   "breite": 48.0,
+   "fenster_tage": [3.5, 3.7, 3.9, 4.4, 4.0, 4.1, 4.1, 4.3, 4.4, 4.3, 3.9, 3.5],
+   "niederschlag": [0.89, 0.849, 0.88, 0.764, 0.956, 0.955, 0.932, 0.878, 0.85, 0.782, 0.87, 0.907],
+   "sturm": [0.15, 0.15, 0.1, 0.1, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.1],
+   "wind": [0.821, 0.857, 0.857, 0.857, 0.821, 0.784, 0.784, 0.746, 0.707, 0.707, 0.746, 0.784],
+   "boden": {
+    "hoehen": [709],
+    "grad": [
+     [-0.5, 3.9, 5.0, 8.8, 11.0, 18.4, 18.9, 17.9, 14.7, 8.8, 4.8, 2.0]
+    ],
+    "tag_nacht_mal": 0.8,
+    "quelle": "Gutenstein-Mariahilfberg"
+   },
+   "messung": {
+    "hoehe": 680,
+    "wind_kmh": [13, 13, 13, 13, 12, 12, 11, 11, 10, 10, 10, 12],
+    "sturmtage": [0.01, 0.01, 0.01, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.01],
+    "quelle": "Stationen Gutenstein-Mariahilfberg, Lugplatz Voslau, Hohe Wand/Hochkogelhaus (NOAA GSOD)"
+   }
+  },
+  "STOLBY": {
+   "name": "Stolby",
+   "grosswetterlage": "STOLBY",
+   "breite": 55.9,
+   "fenster_tage": [4.4, 4.4, 4.3, 3.9, 3.8, 3.8, 3.8, 4.0, 4.3, 4.1, 3.6, 3.9],
+   "niederschlag": [0.589, 0.556, 0.525, 0.46, 0.572, 0.76, 0.77, 0.745, 0.635, 0.6, 0.701, 0.701],
+   "sturm": [0.4, 0.35, 0.4, 0.4, 0.3, 0.15, 0.15, 0.2, 0.3, 0.45, 0.45, 0.45],
+   "wind": [0.635, 0.677, 0.717, 0.756, 0.717, 0.635, 0.547, 0.547, 0.592, 0.635, 0.677, 0.635],
+   "boden": {
+    "hoehen": [479],
+    "grad": [
+     [-18.3, -13.7, -5.1, 1.2, 6.9, 16.0, 17.2, 14.1, 8.7, -1.6, -11.1, -15.5]
+    ],
+    "tag_nacht_mal": 1,
+    "quelle": "Kaca"
+   },
+   "messung": {
+    "hoehe": 650,
+    "wind_kmh": [9, 9, 10, 11, 10, 9, 8, 7, 8, 10, 11, 10],
+    "sturmtage": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "quelle": "Stationen Yemelyanovo / Krasnoyarsk, Kaca, Shalinskoe (NOAA GSOD)"
+   }
+  },
+  "RISHIRI": {
+   "name": "Rishiri",
+   "grosswetterlage": "RISHIRI",
+   "breite": 45.2,
+   "fenster_tage": [3.1, 3.3, 3.2, 3.3, 3.4, 3.1, 3.0, 3.4, 2.8, 3.0, 3.4, 3.1],
+   "niederschlag": [0.73, 0.603, 0.47, 0.394, 0.5, 0.605, 0.795, 0.832, 0.819, 0.606, 0.594, 0.753],
+   "sturm": [0.8, 0.8, 0.85, 0.85, 0.7, 0.45, 0.3, 0.3, 0.45, 0.8, 0.95, 0.85],
+   "wind": [1.021, 1.021, 1.021, 1.021, 0.979, 0.848, 0.802, 0.893, 0.979, 1.062, 1.062, 1.021],
+   "boden": {
+    "hoehen": [12, 1500],
+    "grad": [
+     [-4.0, -4.0, 0.5, 5.8, 10.9, 13.0, 18.2, 20.3, 18.8, 12.2, 3.7, -0.7],
+     [-14.2, -13.8, -9.7, -2.3, 4.9, 9.5, 13.4, 13.5, 8.9, 2.1, -5.8, -12.0]
+    ],
+    "tag_nacht_mal": 0.47,
+    "quelle": "Wakkanai; freie Luft 1500 m (NCEP)"
+   },
+   "messung": {
+    "hoehe": 1650,
+    "wind_kmh": [31, 30, 30, 29, 26, 21, 19, 22, 25, 31, 34, 33],
+    "sturmtage": [0.13, 0.12, 0.11, 0.11, 0.09, 0.05, 0.04, 0.04, 0.08, 0.14, 0.16, 0.14],
+    "quelle": "NCEP, taeglicher Wind"
+   }
+  },
+  "DAISEN": {
+   "name": "Daisen",
+   "grosswetterlage": "DAISEN",
+   "breite": 35.4,
+   "fenster_tage": [3.1, 3.3, 3.2, 3.3, 3.4, 3.1, 3.0, 3.4, 2.8, 3.0, 3.4, 3.1],
+   "niederschlag": [1.0, 0.911, 0.837, 0.712, 0.821, 1.05, 1.143, 0.902, 1.26, 1.01, 0.868, 0.955],
+   "sturm": [0.6, 0.65, 0.7, 0.8, 0.65, 0.45, 0.45, 0.45, 0.3, 0.35, 0.55, 0.6],
+   "wind": [1.021, 1.021, 1.021, 0.979, 0.937, 0.937, 0.937, 0.893, 0.848, 0.848, 0.937, 1.021],
+   "boden": {
+    "hoehen": [8, 1500],
+    "grad": [
+     [6.3, 6.1, 9.9, 14.9, 19.6, 23.0, 28.4, 28.6, 25.2, 19.1, 13.1, 8.8],
+     [-4.2, -3.3, 0.4, 6.3, 11.6, 15.3, 19.2, 19.2, 15.7, 9.7, 4.2, -1.6]
+    ],
+    "tag_nacht_mal": 0.74,
+    "quelle": "Yonago; freie Luft 1500 m (NCEP)"
+   },
+   "messung": {
+    "hoehe": 1650,
+    "wind_kmh": [32, 31, 30, 28, 25, 23, 23, 22, 21, 22, 26, 31],
+    "sturmtage": [0.1, 0.1, 0.11, 0.12, 0.1, 0.08, 0.09, 0.08, 0.06, 0.04, 0.07, 0.1],
+    "quelle": "NCEP, taeglicher Wind"
+   }
+  },
+  "NORTH_ISLAND_VOLCANOES": {
+   "name": "North Island Volcanoes",
+   "grosswetterlage": "NORTH_ISLAND_VOLCANOES",
+   "breite": -39.3,
+   "fenster_tage": [2.6, 2.8, 2.6, 2.4, 2.2, 2.1, 2.1, 2.0, 1.9, 2.0, 2.3, 2.4],
+   "niederschlag": [0.481, 0.597, 0.678, 0.818, 0.833, 0.951, 1.058, 1.041, 0.864, 0.723, 0.594, 0.58],
+   "sturm": [0.95, 0.8, 0.7, 0.8, 1.0, 1.0, 0.9, 0.85, 1.1, 1.2, 1.15, 1.1],
+   "wind": [0.847, 0.779, 0.779, 0.813, 0.847, 0.88, 0.847, 0.847, 0.88, 0.88, 0.88, 0.847],
+   "messung": {
+    "hoehe": 2600,
+    "wind_kmh": [30, 27, 26, 29, 33, 35, 34, 32, 35, 37, 36, 34],
+    "sturmtage": [0.17, 0.12, 0.11, 0.16, 0.23, 0.26, 0.23, 0.2, 0.28, 0.3, 0.25, 0.22],
+    "quelle": "NCEP, taeglicher Wind"
+   }
+  },
+  "MONTSERRAT": {
+   "name": "Montserrat",
+   "grosswetterlage": "MONTSERRAT",
+   "breite": 41.6,
+   "fenster_tage": [4.2, 4.3, 4.5, 4.5, 5.2, 6.0, 7.2, 6.7, 5.1, 4.2, 3.5, 4.0],
+   "niederschlag": [0.831, 0.774, 0.817, 0.863, 0.825, 0.672, 0.508, 0.662, 0.833, 0.831, 0.935, 0.814],
+   "sturm": [0.1, 0.05, 0.1, 0.15, 0.15, 0.1, 0.1, 0.05, 0.05, 0.15, 0.05, 0.1],
+   "wind": [0.316, 0.316, 0.316, 0.316, 0.316, 0.316, 0.316, 0.316, 0.316, 0.267, 0.316, 0.316],
+   "boden": {
+    "hoehen": [1092],
+    "grad": [
+     [11.4, 10.4, 13.0, 14.1, 16.4, 21.6, 24.8, 24.9, 22.0, 19.1, 12.9, 12.2]
+    ],
+    "tag_nacht_mal": 0.75,
+    "quelle": "San Lorenzo"
+   },
+   "messung": {
+    "hoehe": 1100,
+    "wind_kmh": [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5],
+    "sturmtage": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+    "quelle": "Stationen San Lorenzo (NOAA GSOD)"
+   }
+  },
+  "BARILOCHE_LAKE_DISTRICT": {
+   "name": "Bariloche",
+   "grosswetterlage": "BARILOCHE_LAKE_DISTRICT",
+   "breite": -41.2,
+   "fenster_tage": [2.6, 2.8, 2.6, 2.4, 2.2, 2.1, 2.1, 2.0, 1.9, 2.0, 2.3, 2.4],
+   "niederschlag": [0.0, 0.0, 0.073, 0.347, 0.665, 1.004, 0.759, 0.698, 0.453, 0.341, 0.017, 0.0],
+   "sturm": [1.5, 1.35, 1.3, 1.3, 1.35, 1.25, 1.5, 1.5, 1.35, 1.3, 1.65, 1.65],
+   "wind": [0.862, 0.862, 0.862, 0.862, 0.862, 0.894, 0.894, 0.894, 0.894, 0.862, 0.862, 0.894],
+   "messung": {
+    "hoehe": 2700,
+    "wind_kmh": [37, 35, 34, 36, 39, 41, 43, 43, 39, 36, 38, 39],
+    "sturmtage": [0.29, 0.23, 0.23, 0.28, 0.34, 0.39, 0.45, 0.44, 0.33, 0.28, 0.34, 0.36],
+    "quelle": "NCEP, taeglicher Wind"
+   }
+  },
+  "CEDERBERG": {
+   "name": "Cederberg",
+   "grosswetterlage": "CEDERBERG",
+   "breite": -32.45,
+   "fenster_tage": [6.5, 6.5, 6.2, 5.2, 4.4, 3.7, 3.7, 4.0, 4.7, 5.2, 5.4, 6.2],
+   "niederschlag": [0.09, 0.123, 0.172, 0.246, 0.336, 0.39, 0.407, 0.318, 0.206, 0.203, 0.113, 0.134],
+   "sturm": [0.28, 0.303, 0.31, 0.389, 0.427, 0.559, 0.546, 0.514, 0.472, 0.377, 0.409, 0.264],
+   "wind": [0.713, 0.713, 0.802, 0.887, 0.968, 1.007, 1.121, 1.121, 0.928, 0.845, 0.802, 0.758],
+   "messung": {
+    "hoehe": 1850,
+    "wind_kmh": [16, 17, 19, 22, 25, 27, 29, 28, 24, 21, 19, 17],
+    "sturmtage": [0.0, 0.0, 0.02, 0.05, 0.08, 0.12, 0.12, 0.11, 0.05, 0.02, 0.02, 0.01],
+    "quelle": "NCEP, taeglicher Wind"
+   }
   }
  },
  "berge": {
@@ -4164,6 +4674,145 @@
   "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_MOUNT_HOOKER": "ROCKY_MOUNTAINS",
   "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_MONOLITH_PEAK": "ROCKY_MOUNTAINS",
   "OBJ_EAST_ASIA_OCEANIA_JAPAN_GORYU_DAKE": "JAPAN",
-  "OBJ_EAST_ASIA_OCEANIA_JAPAN_KASHIMAYARI_GA_TAKE": "JAPAN"
+  "OBJ_EAST_ASIA_OCEANIA_JAPAN_KASHIMAYARI_GA_TAKE": "JAPAN",
+  "NEU|Calanques|En-Vau": "CALANQUES",
+  "NEU|Calanques|Grande Candelle": "CALANQUES",
+  "NEU|Cornwall|Bosigran": "CORNWALL",
+  "NEU|Cornwall|Land’s End": "CORNWALL",
+  "NEU|La Pedriza|El Yelmo": "SIERRA_DE_GUADARRAMA",
+  "NEU|Peak District|Curbar Edge": "PEAK_DISTRICT",
+  "NEU|Peak District|Froggatt Edge": "PEAK_DISTRICT",
+  "NEU|Peak District|Stanage Edge": "PEAK_DISTRICT",
+  "NEU|Adersbach und Teplitz|Adersbacher Felsen": "SAXON_SWITZERLAND",
+  "NEU|Akaishi-Gebirge|Kaikoma-ga-take": "JAPAN",
+  "NEU|Allgäuer Alpen|Großer Krottenkopf": "LECHTAL_ALPS",
+  "NEU|Allgäuer Alpen|Hochvogel": "LECHTAL_ALPS",
+  "NEU|Allgäuer Alpen|Höfats": "LECHTAL_ALPS",
+  "NEU|Allgäuer Alpen|Mädelegabel": "LECHTAL_ALPS",
+  "NEU|Allgäuer Alpen|Trettachspitze": "LECHTAL_ALPS",
+  "NEU|Alpstein|Altmann": "RATIKON",
+  "NEU|Alpstein|Hundstein": "RATIKON",
+  "NEU|Alpstein|Kreuzberge": "RATIKON",
+  "NEU|Alpstein|Säntis": "RATIKON",
+  "NEU|Arapiles und Grampians|Mount Arapiles": "GRAMPIANS_ARAPILES",
+  "NEU|Arapiles und Grampians|Taipan Wall": "GRAMPIANS_ARAPILES",
+  "NEU|Arthur’s Pass|Avalanche Peak": "NEW_ZEALAND_SOUTHERN_ALPS",
+  "NEU|Arthur’s Pass|Mount Rolleston": "NEW_ZEALAND_SOUTHERN_ALPS",
+  "NEU|Bariloche mit Frey|Cerro Catedral": "BARILOCHE_LAKE_DISTRICT",
+  "NEU|Bariloche mit Frey|Tronador": "BARILOCHE_LAKE_DISTRICT",
+  "NEU|Bow Valley|Yamnuska": "CANADIAN_ROCKIES",
+  "NEU|Böhmisches Paradies|Hrubá Skála": "SAXON_SWITZERLAND",
+  "NEU|Cajón del Maipo|Cerro El Morado": "PRINCIPAL_CORDILLERA",
+  "NEU|Cajón del Maipo|Marmolejo": "PRINCIPAL_CORDILLERA",
+  "NEU|Cajón del Maipo|San José": "PRINCIPAL_CORDILLERA",
+  "NEU|Cederberg|Sneeuberg": "CEDERBERG",
+  "NEU|Cederberg|Tafelberg": "CEDERBERG",
+  "NEU|Chibinen|Juditschwumtschorr": "KHIBINY",
+  "NEU|Cordón del Plata|Cerro El Plata": "PRINCIPAL_CORDILLERA",
+  "NEU|Cordón del Plata|Cerro Vallecitos": "PRINCIPAL_CORDILLERA",
+  "NEU|Cottische Alpen|Monviso": "ECRINS_MASSIF",
+  "NEU|Cottische Alpen|Rocca Provenzale": "ECRINS_MASSIF",
+  "NEU|Donautal und Battert|Battertfelsen": "SOUTHWEST_GERMANY",
+  "NEU|Donautal und Battert|Schaufelsen": "SOUTHWEST_GERMANY",
+  "NEU|Donautal und Battert|Stuhlfels": "SOUTHWEST_GERMANY",
+  "NEU|Eldorado Canyon und Flatirons|First Flatiron": "COLORADO_FRONT_RANGE",
+  "NEU|Eldorado Canyon und Flatirons|Flatirons": "COLORADO_FRONT_RANGE",
+  "NEU|Eldorado Canyon und Flatirons|Redgarden Wall": "COLORADO_FRONT_RANGE",
+  "NEU|Eldorado Canyon und Flatirons|The Bastille": "COLORADO_FRONT_RANGE",
+  "NEU|Eldorado Canyon und Flatirons|The Maiden": "COLORADO_FRONT_RANGE",
+  "NEU|Eldorado Canyon und Flatirons|Wind Tower": "COLORADO_FRONT_RANGE",
+  "NEU|Fiordland|Mitre Peak": "NEW_ZEALAND_SOUTHERN_ALPS",
+  "NEU|Fontainebleau|Cuvier und Trois Pignons": "FONTAINEBLEAU",
+  "NEU|Franconia Notch|Cannon Cliff": "WHITE_MOUNTAINS_MAINE",
+  "NEU|Fränkische Schweiz|Rodenstein": "NORTHERN_FRANCONIAN_JURA",
+  "NEU|Fränkische Schweiz|Röthelfels": "NORTHERN_FRANCONIAN_JURA",
+  "NEU|Fränkische Schweiz|Weißenstein": "NORTHERN_FRANCONIAN_JURA",
+  "NEU|Gesäuse und Hochschwab|Heukuppe (Rax)": "ENNSTAL_ALPS",
+  "NEU|Gesäuse und Hochschwab|Hochschwab": "ENNSTAL_ALPS",
+  "NEU|Gesäuse und Hochschwab|Hochtor": "ENNSTAL_ALPS",
+  "NEU|Grigna und Resegone|Grigna Settentrionale": "BREGAGLIA_RANGE",
+  "NEU|Grigna und Resegone|Grignetta": "BREGAGLIA_RANGE",
+  "NEU|Grigna und Resegone|Resegone": "BREGAGLIA_RANGE",
+  "NEU|Hell’s Gate|Fischer’s Tower": "KENYA_RIFT_VALLEY",
+  "NEU|Hida-Gebirge|Byōbu-iwa am Hotaka": "JAPAN",
+  "NEU|Hida-Gebirge|Kita-Hotaka-dake mit Takidani": "JAPAN",
+  "NEU|Hida-Gebirge|Shirouma-dake": "JAPAN",
+  "NEU|Joshua Tree|Cyclops Rock": "JOSHUA_TREE",
+  "NEU|Joshua Tree|Hidden Tower": "JOSHUA_TREE",
+  "NEU|Joshua Tree|Hidden Valley und Saddle Rocks": "JOSHUA_TREE",
+  "NEU|Joshua Tree|Intersection Rock": "JOSHUA_TREE",
+  "NEU|Joshua Tree|The Old Woman": "JOSHUA_TREE",
+  "NEU|Karwendel|Birkkarspitze": "KARWENDEL",
+  "NEU|Karwendel|Grubenkarspitze": "KARWENDEL",
+  "NEU|Karwendel|Lamsenspitze": "KARWENDEL",
+  "NEU|Katalonische Berge|Montserrat": "MONTSERRAT",
+  "NEU|Katalonische Berge|Pedraforca": "PYRENEES",
+  "NEU|Krakauer Jura|Mirów und Podlesice": "KRAKOW_JURA",
+  "NEU|Krimgebirge|Ai-Petri": "CRIMEAN_MOUNTAINS",
+  "NEU|Mont Blanc|Aiguilles du Diable, Corne du Diable": "MONT_BLANC_MASSIF",
+  "NEU|Mont Blanc|Aiguilles du Diable, Pointe Carmen": "MONT_BLANC_MASSIF",
+  "NEU|Mont Blanc|Aiguilles du Diable, Pointe Chaubert": "MONT_BLANC_MASSIF",
+  "NEU|Mont Blanc|Aiguilles du Diable, Pointe Médiane": "MONT_BLANC_MASSIF",
+  "NEU|Mont Blanc|Grandes Jorasses, Pointe Croz": "MONT_BLANC_MASSIF",
+  "NEU|Mont Blanc|Grandes Jorasses, Pointe Elena": "MONT_BLANC_MASSIF",
+  "NEU|Mont Blanc|Grandes Jorasses, Pointe Marguerite": "MONT_BLANC_MASSIF",
+  "NEU|Mont Blanc|Grandes Jorasses, Pointe Whymper": "MONT_BLANC_MASSIF",
+  "NEU|Mont Blanc|Punta Baretti": "MONT_BLANC_MASSIF",
+  "NEU|Neuseeländische Alpen|Mount Earnslaw": "NEW_ZEALAND_SOUTHERN_ALPS",
+  "NEU|Nideggen in der Eifel|Nideggener Felsen": "EIFEL",
+  "NEU|Ogawayama|Yaneiwa": "JAPAN",
+  "NEU|Peilstein|Peilstein": "VIENNA_WOODS",
+  "NEU|Pfälzer Felsenland|Asselstein": "SOUTHWEST_GERMANY",
+  "NEU|Pfälzer Felsenland|Teufelstisch": "SOUTHWEST_GERMANY",
+  "NEU|Pfälzer Felsenland|Trifelsfelsen": "SOUTHWEST_GERMANY",
+  "NEU|Shawangunks|The Trapps": "SHAWANGUNKS",
+  "NEU|Steiner Alpen|Grintovec": "JULIAN_ALPS",
+  "NEU|Steiner Alpen|Planjava": "JULIAN_ALPS",
+  "NEU|Steiner Alpen|Skuta": "JULIAN_ALPS",
+  "NEU|Stolby bei Krasnojarsk|Stolby": "STOLBY",
+  "NEU|Stubaier Alpen|Pflerscher Tribulaun": "STUBAI_ALPS",
+  "NEU|Stubaier Alpen|Schlicker Seespitze": "STUBAI_ALPS",
+  "NEU|Stubaier Alpen|Wilder Freiger": "STUBAI_ALPS",
+  "NEU|Suesca|Rocas de Suesca": "COLOMBIAN_ANDES",
+  "NEU|Sächsische Schweiz|Barbarine": "SAXON_SWITZERLAND",
+  "NEU|Sächsische Schweiz|Bloßstock": "SAXON_SWITZERLAND",
+  "NEU|Sächsische Schweiz|Höllenhund": "SAXON_SWITZERLAND",
+  "NEU|Sächsische Schweiz|Lokomotive": "SAXON_SWITZERLAND",
+  "NEU|Sächsische Schweiz|Rauschenstein": "SAXON_SWITZERLAND",
+  "NEU|Sächsische Schweiz|Schrammsteine": "SAXON_SWITZERLAND",
+  "NEU|Tanigawa-Gebirge|Ichinokurasawa am Tanigawa": "JAPAN",
+  "NEU|Tasmanien|Cradle Mountain": "TASMANIA",
+  "NEU|Tasmanien|Frenchmans Cap": "TASMANIA",
+  "NEU|Transili-Alatau|Pik Komsomol": "ALA_ARCHA_KYRGYZ_ALA_TOO",
+  "NEU|Transili-Alatau|Pik Talgar": "ALA_ARCHA_KYRGYZ_ALA_TOO",
+  "NEU|Urner Alpen|Dammastock": "URI_ALPS",
+  "NEU|Urner Alpen|Galenstock": "URI_ALPS",
+  "NEU|Urner Alpen|Salbitschijen": "URI_ALPS",
+  "NEU|Urner Alpen|Titlis": "URI_ALPS",
+  "NEU|Vercors und Chartreuse|Dent de Crolles": "ECRINS_MASSIF",
+  "NEU|Vercors und Chartreuse|Grand Veymont": "ECRINS_MASSIF",
+  "NEU|Vercors und Chartreuse|Mont Aiguille": "ECRINS_MASSIF",
+  "NEU|Vulkane der Nordinsel|Ruapehu": "NORTH_ISLAND_VOLCANOES",
+  "NEU|Vulkane der Nordinsel|Taranaki": "NORTH_ISLAND_VOLCANOES",
+  "NEU|Walliser Alpen|Breithorn Mittelgipfel": "PENNINE_ALPS_VALAIS_ALPS",
+  "NEU|Walliser Alpen|Breithorn, Gendarm": "PENNINE_ALPS_VALAIS_ALPS",
+  "NEU|Walliser Alpen|Breithorn, Roccia Nera": "PENNINE_ALPS_VALAIS_ALPS",
+  "NEU|Walliser Alpen|Combin de Valsorey": "PENNINE_ALPS_VALAIS_ALPS",
+  "NEU|Walliser Alpen|Combin de la Tsessette": "PENNINE_ALPS_VALAIS_ALPS",
+  "NEU|Walliser Alpen|Liskamm Westgipfel": "PENNINE_ALPS_VALAIS_ALPS",
+  "NEU|Walliser Alpen|Punta Giordani": "PENNINE_ALPS_VALAIS_ALPS",
+  "NEU|Walliser Alpen|Schwarzhorn (Corno Nero)": "PENNINE_ALPS_VALAIS_ALPS",
+  "NEU|Walliser Alpen|Östliches Breithorn": "PENNINE_ALPS_VALAIS_ALPS",
+  "NEU|White Mountains und Maine|Katahdin": "WHITE_MOUNTAINS_MAINE",
+  "NEU|White Mountains und Maine|Mount Washington": "WHITE_MOUNTAINS_MAINE",
+  "NEU|Écrins|Aiguille Dibona": "ECRINS_MASSIF",
+  "NEU|Écrins|Ailefroide": "ECRINS_MASSIF",
+  "NEU|Écrins|Dôme de Neige des Écrins": "ECRINS_MASSIF",
+  "NEU|Écrins|Les Bans": "ECRINS_MASSIF",
+  "NEU|Écrins|Mont Pelvoux": "ECRINS_MASSIF",
+  "NEU|Übrige Berge in Japan|Daisen": "DAISEN",
+  "NEU|Übrige Berge in Japan|Mizugaki": "JAPAN",
+  "NEU|Übrige Berge in Japan|Myōgi": "JAPAN",
+  "NEU|Übrige Berge in Japan|Rishiri": "RISHIRI"
  }
 }

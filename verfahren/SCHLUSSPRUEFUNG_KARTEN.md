@@ -35,3 +35,5 @@ Vom Auftraggeber am 25.12.2026 gewünscht: alles sammeln und in einem Rutsch erl
 5. Rest nur mit Programm, Bilder nur bei Auffälligem. Zum Schluss alle Etappenblätter neu.
 
 **Erste Suche nach Zacken** (`programm/zacken_suchen.py`, Ergebnis `nacht/zacken.json`, 319 Karten): 1.060 von 7.304 Routen auf 180 Karten haben eine verdächtige Stelle. Das ist eine Obergrenze, echte Umwege sind dabei. Umgekehrt findet die Suche Zacken nicht, die nahe an einem Wegpunkt liegen (INXS an der Spitzkoppe). Die Suche erst daran nachstellen. Am meisten: Mont Blanc 83, Everest 52, Eiger 50, Fitz Roy 43, K2 35.
+- Zum Schluss einmal `nachbar.py eintragen` für alle Karten (2.1, 2.3 und 2.5 fehlen die neuen Nachbarn).
+- Basislager Malana (139.1) und Manalsu (140.1) stehen am Rand 600 bis 1.000 m zu hoch.

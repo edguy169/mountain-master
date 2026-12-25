@@ -91081,7 +91081,7 @@
 "lon": 5.458549,
 "koord": "gut",
 "neu": true,
-"nebengipfel_von": "NEU_Calanques_Grande Candelle",
+"nebengipfel_von": "NEU|Calanques|Grande Candelle",
 "schartenhoehe": 234,
 "benannt": true,
 "stueck": "179.1"
@@ -91096,7 +91096,7 @@
 "lon": 5.426458,
 "koord": "gut",
 "neu": true,
-"nebengipfel_von": "NEU_Calanques_Grande Candelle",
+"nebengipfel_von": "NEU|Calanques|Grande Candelle",
 "schartenhoehe": 106,
 "benannt": true,
 "stueck": "179.1"
@@ -91111,7 +91111,7 @@
 "lon": 5.426559,
 "koord": "gut",
 "neu": true,
-"nebengipfel_von": "NEU_Calanques_Grande Candelle",
+"nebengipfel_von": "NEU|Calanques|Grande Candelle",
 "schartenhoehe": 82,
 "benannt": true,
 "stueck": "179.1"
@@ -91126,7 +91126,7 @@
 "lon": 5.443188,
 "koord": "gut",
 "neu": true,
-"nebengipfel_von": "NEU_Calanques_Grande Candelle",
+"nebengipfel_von": "NEU|Calanques|Grande Candelle",
 "schartenhoehe": 55,
 "benannt": true,
 "stueck": "179.1"
@@ -91141,7 +91141,7 @@
 "lon": 5.45173,
 "koord": "gut",
 "neu": true,
-"nebengipfel_von": "NEU_Calanques_Grande Candelle",
+"nebengipfel_von": "NEU|Calanques|Grande Candelle",
 "schartenhoehe": 51,
 "benannt": true,
 "stueck": "179.1"
@@ -91156,7 +91156,7 @@
 "lon": 5.488506,
 "koord": "gut",
 "neu": true,
-"nebengipfel_von": "NEU_Calanques_En-Vau",
+"nebengipfel_von": "NEU|Calanques|En-Vau",
 "schartenhoehe": 50,
 "benannt": true,
 "stueck": "179.1"
@@ -91171,7 +91171,7 @@
 "lon": 5.422978,
 "koord": "gut",
 "neu": true,
-"nebengipfel_von": "NEU_Calanques_Grande Candelle",
+"nebengipfel_von": "NEU|Calanques|Grande Candelle",
 "schartenhoehe": 43,
 "benannt": true,
 "stueck": "179.1"
@@ -91186,7 +91186,7 @@
 "lon": 5.506694,
 "koord": "gut",
 "neu": true,
-"nebengipfel_von": "NEU_Calanques_En-Vau",
+"nebengipfel_von": "NEU|Calanques|En-Vau",
 "schartenhoehe": 30,
 "benannt": true,
 "stueck": "179.1"
@@ -91201,7 +91201,7 @@
 "lon": 5.461166,
 "koord": "gut",
 "neu": true,
-"nebengipfel_von": "NEU_Calanques_Grande Candelle",
+"nebengipfel_von": "NEU|Calanques|Grande Candelle",
 "schartenhoehe": 30,
 "benannt": true,
 "stueck": "179.1"
@@ -91325,6 +91325,50 @@
 "routen": 0,
 "lat": 39.98415,
 "lon": -105.29416,
+"koord": "gut",
+"neu": true
+},
+{
+"id": "NEU|Eldorado Canyon und Flatirons|The Bastille",
+"name": "The Bastille",
+"hoehe": 1886.0,
+"wichtig": "",
+"routen": 0,
+"lat": 39.93059,
+"lon": -105.28285,
+"koord": "gut",
+"neu": true
+},
+{
+"id": "NEU|Eldorado Canyon und Flatirons|Wind Tower",
+"name": "Wind Tower",
+"hoehe": 1882.0,
+"wichtig": "",
+"routen": 0,
+"lat": 39.93209,
+"lon": -105.28275,
+"koord": "gut",
+"neu": true
+},
+{
+"id": "NEU|Eldorado Canyon und Flatirons|The Maiden",
+"name": "The Maiden",
+"hoehe": 2235.0,
+"wichtig": "",
+"routen": 0,
+"lat": 39.95003,
+"lon": -105.28704,
+"koord": "gut",
+"neu": true
+},
+{
+"id": "NEU|Eldorado Canyon und Flatirons|First Flatiron",
+"name": "First Flatiron",
+"hoehe": 2215.0,
+"wichtig": "",
+"routen": 0,
+"lat": 39.99019,
+"lon": -105.29464,
 "koord": "gut",
 "neu": true
 }
@@ -91656,6 +91700,50 @@
 "lon": -116.168,
 "koord": "ungefähr",
 "neu": true
+},
+{
+"id": "NEU|Joshua Tree|Intersection Rock",
+"name": "Intersection Rock",
+"hoehe": 1320.0,
+"wichtig": "",
+"routen": 0,
+"lat": 34.01507,
+"lon": -116.1632,
+"koord": "gut",
+"neu": true
+},
+{
+"id": "NEU|Joshua Tree|The Old Woman",
+"name": "The Old Woman",
+"hoehe": 1318.0,
+"wichtig": "",
+"routen": 0,
+"lat": 34.01649,
+"lon": -116.16359,
+"koord": "gut",
+"neu": true
+},
+{
+"id": "NEU|Joshua Tree|Cyclops Rock",
+"name": "Cyclops Rock",
+"hoehe": 1314.0,
+"wichtig": "",
+"routen": 0,
+"lat": 34.015,
+"lon": -116.15949,
+"koord": "gut",
+"neu": true
+},
+{
+"id": "NEU|Joshua Tree|Hidden Tower",
+"name": "Hidden Tower",
+"hoehe": 1317.0,
+"wichtig": "",
+"routen": 0,
+"lat": 34.01451,
+"lon": -116.1682,
+"koord": "gut",
+"neu": true
 }
 ]
 },
@@ -91719,7 +91807,7 @@
 "lon": -3.862572,
 "koord": "gut",
 "neu": true,
-"nebengipfel_von": "NEU_La Pedriza_El Yelmo",
+"nebengipfel_von": "NEU|La Pedriza|El Yelmo",
 "schartenhoehe": 263,
 "benannt": false,
 "stueck": "189.1"
