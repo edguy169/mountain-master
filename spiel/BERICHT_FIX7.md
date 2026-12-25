@@ -113,7 +113,7 @@ Am Eiger gehen mehr Leute los, und an der Westflanke kommen deshalb mehr hinauf.
 
 ## Prüfungen
 
-Ein Gesamtlauf in Teilen über alle 87 Prüfklassen. 695 Prüfungen waren grün, 11 rot, keine davon wegen des neuen Wetters. Neun waren schon vor meiner ersten Änderung rot (Stand `18469670`), die anderen zwei vor der Wetteränderung (Stand `26e8f592`). Das ist aus ihnen geworden:
+Ein Gesamtlauf in Teilen über alle 87 Prüfklassen. 706 Prüfungen waren grün, 11 rot, keine davon wegen des neuen Wetters. Neun waren schon vor meiner ersten Änderung rot (Stand `18469670`), die anderen zwei vor der Wetteränderung (Stand `26e8f592`). Das ist aus ihnen geworden:
 
 | Prüfung | Ursache | Stand jetzt |
 |---|---|---|
