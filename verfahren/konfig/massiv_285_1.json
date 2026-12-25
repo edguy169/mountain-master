@@ -1,0 +1,96 @@
+{
+ "nr": 232,
+ "name": "Huangshan Massif",
+ "ordner": "massiv_232_huangshan_massif",
+ "stueck": "285.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  232
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32650,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  9,
+  10,
+  11
+ ],
+ "baumgrenze": 1800,
+ "schneegrenze": 9999,
+ "hauptwind_grad": 272,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Lotus Peak",
+   "lat": 30.12711,
+   "lon": 118.16523,
+   "z": 1864,
+   "id": "OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_LOTUS_PEAK",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "offen_punkte": [
+  "Höhen nur 30 m, die Granittürme sind darin zu rund. Baumgrenze 1800 m geschätzt."
+ ],
+ "namen_umschrift": {
+  "莲花峰": "Lotus Peak",
+  "桃花峰": "Peach Blossom Peak",
+  "莲蕊峰": "Lianrui Feng",
+  "圣泉峰": "Shengquan Feng",
+  "胜莲峰": "Shenglian Feng",
+  "光明顶": "Bright Summit Peak",
+  "炼丹峰": "Alchemy Peak",
+  "丹霞峰": "Purple Cloud Peak",
+  "鳌鱼峰": "Aoyu Fish Peak",
+  "贡阳山": "Gongyang Mountain",
+  "仙桃峰": "Xiantao Peak",
+  "石柱峰": "Shizhu Feng",
+  "石门峰": "Shimen Feng",
+  "平天矼": "Pingtian Gang",
+  "容成峰": "Rongcheng Feng",
+  "棋石峰": "Qishi Feng",
+  "石床峰": "Shichuang Feng",
+  "天都峰": "Celestial Capital Peak (Tiandu Peak)",
+  "朱砂峰": "Zhusha Feng",
+  "老人峰": "Laoren Feng",
+  "紫石峰": "Zishi Feng",
+  "钵盂峰": "Boyu Feng",
+  "青鸾峰": "Qingluan Feng",
+  "玉屏峰": "Yuping Feng",
+  "佛掌峰": "Fozhang Feng",
+  "耕云峰": "Gengyun Feng",
+  "白鹅峰": "Baie Feng"
+ },
+ "orte_korrektur": {
+  "Yuping-Pavillon": {
+   "lat": 30.1249,
+   "lon": 118.1701,
+   "z": 1639
+  }
+ },
+ "wegpunkte_grund": "Nach OpenStreetMap",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}
