@@ -1,0 +1,2247 @@
+{
+ "quelle": "P79, P89, P90, P137, P138, P139, P142 bis P148, P153 bis P158, P162, P202, P205, P220, P223, P300, Startwerte. Hier steht, was für das Thema Geld (WM5.1 bis WM5.4) noch in keiner anderen Datei stand",
+ "annahmen": "Was das Konzept offen lässt, steht unter annahmen und im Bericht spiel/BERICHT_WM_GELD.md",
+ "urlaub": {
+  "jahre": [
+   1963,
+   1970,
+   1980,
+   1990,
+   2000,
+   2010,
+   2020
+  ],
+  "laender": {
+   "Deutschland": [
+    17,
+    21,
+    28,
+    30,
+    30,
+    30,
+    30
+   ],
+   "Österreich": [
+    12,
+    15,
+    20,
+    25,
+    25,
+    25,
+    25
+   ],
+   "Schweiz": [
+    12,
+    15,
+    20,
+    25,
+    25,
+    25,
+    25
+   ],
+   "Frankreich": [
+    17,
+    20,
+    22,
+    25,
+    25,
+    25,
+    25
+   ],
+   "Norwegen": [
+    17,
+    20,
+    22,
+    25,
+    25,
+    25,
+    25
+   ],
+   "Schweden": [
+    17,
+    20,
+    22,
+    25,
+    25,
+    25,
+    25
+   ],
+   "Großbritannien": [
+    10,
+    13,
+    20,
+    23,
+    24,
+    25,
+    25
+   ],
+   "Italien": [
+    12,
+    13,
+    20,
+    22,
+    22,
+    22,
+    22
+   ],
+   "Spanien": [
+    12,
+    13,
+    20,
+    22,
+    22,
+    22,
+    22
+   ],
+   "Polen": [
+    12,
+    15,
+    18,
+    20,
+    20,
+    22,
+    22
+   ],
+   "Tschechien": [
+    12,
+    15,
+    18,
+    20,
+    20,
+    22,
+    22
+   ],
+   "Slowakei": [
+    12,
+    15,
+    18,
+    20,
+    20,
+    22,
+    22
+   ],
+   "Slowenien": [
+    12,
+    15,
+    18,
+    20,
+    20,
+    22,
+    22
+   ],
+   "Russland": [
+    12,
+    15,
+    15,
+    15,
+    20,
+    20,
+    20
+   ],
+   "Kasachstan": [
+    12,
+    15,
+    15,
+    15,
+    20,
+    20,
+    20
+   ],
+   "Georgien": [
+    12,
+    15,
+    15,
+    15,
+    20,
+    20,
+    20
+   ],
+   "Kirgistan": [
+    12,
+    15,
+    15,
+    15,
+    20,
+    20,
+    20
+   ],
+   "USA": [
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    15
+   ],
+   "Kanada": [
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    15
+   ],
+   "Australien": [
+    15,
+    15,
+    20,
+    20,
+    20,
+    20,
+    20
+   ],
+   "Neuseeland": [
+    10,
+    10,
+    15,
+    15,
+    15,
+    20,
+    20
+   ],
+   "Japan": [
+    12,
+    13,
+    14,
+    15,
+    18,
+    18,
+    18
+   ],
+   "Südkorea": [
+    10,
+    10,
+    12,
+    13,
+    14,
+    15,
+    15
+   ],
+   "China": [
+    0,
+    0,
+    0,
+    3,
+    5,
+    8,
+    10
+   ],
+   "Nepal": [
+    10,
+    10,
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "Indien": [
+    10,
+    10,
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "Pakistan": [
+    10,
+    10,
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "Peru": [
+    22,
+    22,
+    22,
+    22,
+    22,
+    22,
+    22
+   ],
+   "Argentinien": [
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14
+   ],
+   "Chile": [
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14
+   ],
+   "Bolivien": [
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14
+   ],
+   "Ecuador": [
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14
+   ],
+   "Kolumbien": [
+    14,
+    14,
+    14,
+    14,
+    14,
+    14,
+    14
+   ],
+   "Kenia": [
+    10,
+    12,
+    15,
+    15,
+    15,
+    18,
+    18
+   ],
+   "Südafrika": [
+    10,
+    12,
+    15,
+    15,
+    15,
+    18,
+    18
+   ],
+   "DDR": [
+    17,
+    21,
+    28,
+    30,
+    30,
+    30,
+    30
+   ]
+  },
+  "anteil": {
+   "PART_TIME_5": 0.25,
+   "PART_TIME_11": 0.5,
+   "PART_TIME_16": 0.75
+  },
+  "voll": [
+   "GENERAL_WORKER",
+   "FACTORY_INDUSTRIAL",
+   "OFFICE_ADMIN",
+   "TRADESPERSON",
+   "ENGINEER",
+   "CAMERA",
+   "APPRENTICE"
+  ]
+ },
+ "arbeitstage_im_monat": {
+  "fuenf_tage": 21.7,
+  "sechs_tage": 26
+ },
+ "saison": {
+  "SKI_WORK": [
+   12,
+   1,
+   2,
+   3
+  ],
+  "FORESTRY": [
+   11,
+   12,
+   1,
+   2,
+   3
+  ],
+  "CONSTRUCTION": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ]
+ },
+ "sommerferien": [
+  "07-11",
+  "08-31"
+ ],
+ "studientage_im_monat": 11,
+ "ddr": {
+  "orte": [
+   "Dresden"
+  ],
+  "bis": 1989
+ },
+ "fehltage": {
+  "verwarnung_ab": 3,
+  "kuendigung_ab": 10,
+  "in_monaten": 12,
+  "neue_stelle_nach_monaten": 1,
+  "ohne_chef": [
+   "DOCTOR",
+   "LAWYER"
+  ]
+ },
+ "ausbildung": {
+  "APPRENTICE": {
+   "jahre": 3,
+   "lohn": 200,
+   "fuer": [
+    "OFFICE_ADMIN",
+    "TRADESPERSON"
+   ]
+  },
+  "studium": {
+   "TEACHER": 3,
+   "ENGINEER": 3,
+   "DOCTOR": 5,
+   "LAWYER": 5,
+   "CAMERA": 1
+  },
+  "student_bis_alter": {
+   "TEACHER": 21,
+   "ENGINEER": 21,
+   "DOCTOR": 23,
+   "LAWYER": 23,
+   "CAMERA": 19
+  },
+  "ohne_abitur": [
+   "OFFICE_ADMIN",
+   "TRADESPERSON"
+  ]
+ },
+ "bergfuehrer": {
+  "stufen": [
+   [
+    0,
+    50
+   ],
+   [
+    300,
+    65
+   ],
+   [
+    1000,
+    80
+   ],
+   [
+    2000,
+    100
+   ],
+   [
+    3000,
+    125
+   ],
+   [
+    6000,
+    150
+   ]
+  ],
+  "tage_im_monat": {
+   "1": 18,
+   "2": 18,
+   "3": 18,
+   "4": 18,
+   "5": 6,
+   "6": 18,
+   "7": 18,
+   "8": 18,
+   "9": 18,
+   "10": 6,
+   "11": 6,
+   "12": 18
+  },
+  "ab_alter": 21,
+  "koennen": {
+   "navigation": 5,
+   "risk_assessment": 5,
+   "leadership": 5,
+   "rock_climbing": 4,
+   "ice_climbing": 4,
+   "survival": 4,
+   "endurance": 4
+  },
+  "tod_im_jahr": 0.003,
+  "ziele_bis_km": 250,
+  "kunden": [
+   1,
+   3
+  ],
+  "kunden_punkte_weniger": [
+   1,
+   2
+  ],
+  "skikurs_monate": [
+   12,
+   1,
+   2,
+   3,
+   4
+  ],
+  "skikurs_anteil": 0.5,
+  "tage_je_fuehrung": 2,
+  "schwer": [
+   {
+    "stufe": 5,
+    "anteil": 0.12,
+    "ab_lebenswerk": 300
+   },
+   {
+    "stufe": 6,
+    "anteil": 0.03,
+    "ab_lebenswerk": 1000
+   }
+  ],
+  "leicht_bis": 4
+ },
+ "reich_im_monat": 3000,
+ "erspartes": {
+  "UNEMPLOYED": [
+   50,
+   400
+  ],
+  "STUDENT": [
+   50,
+   300
+  ],
+  "APPRENTICE": [
+   50,
+   300
+  ],
+  "PROFESSIONAL_CLIMBER": [
+   150,
+   1800
+  ],
+  "SKI_WORK": [
+   350,
+   2200
+  ],
+  "FORESTRY": [
+   350,
+   2200
+  ],
+  "CONSTRUCTION": [
+   450,
+   2600
+  ],
+  "GENERAL_WORKER": [
+   500,
+   2600
+  ],
+  "FACTORY_INDUSTRIAL": [
+   500,
+   2600
+  ],
+  "PART_TIME_5": [
+   50,
+   400
+  ],
+  "PART_TIME_11": [
+   250,
+   1300
+  ],
+  "PART_TIME_16": [
+   350,
+   1900
+  ],
+  "STATE_CLIMBER": [
+   500,
+   2800
+  ],
+  "OFFICE_ADMIN": [
+   600,
+   3200
+  ],
+  "MOUNTAIN_GUIDE": [
+   600,
+   5000
+  ],
+  "TRADESPERSON": [
+   700,
+   3600
+  ],
+  "TEACHER": [
+   900,
+   4800
+  ],
+  "ENGINEER": [
+   1400,
+   7000
+  ],
+  "CAMERA": [
+   1400,
+   7000
+  ],
+  "DOCTOR": [
+   2200,
+   11000
+  ],
+  "LAWYER": [
+   2600,
+   14000
+  ],
+  "WEALTHY": [
+   25000,
+   100000
+  ]
+ },
+ "beruf_je_land": {
+  "arm": [
+   "Nepal",
+   "Pakistan",
+   "Indien",
+   "Argentinien",
+   "Chile",
+   "Peru",
+   "Bolivien",
+   "Ecuador",
+   "Kolumbien",
+   "Kenia",
+   "Südafrika"
+  ],
+  "arm_mal": {
+   "Bergführer": 2,
+   "Hilfsarbeit": 2,
+   "Büro": 0.5,
+   "Ingenieur": 0.5,
+   "Arzt": 0.5,
+   "Anwalt": 0.5
+  },
+  "nepal": {
+   "ab": 1990,
+   "bergfuehrer": 0.5
+  }
+ },
+ "wohnen": {
+  "kaufpreis_jahresmieten": 20,
+  "verkauf_anteil": 0.95,
+  "gross_ab_kindern": 1,
+  "haus_ab_kindern": 3,
+  "camping_nur": [
+   "STUDENT",
+   "PART_TIME_5",
+   "PART_TIME_11",
+   "PART_TIME_16",
+   "SKI_WORK",
+   "FORESTRY",
+   "CONSTRUCTION",
+   "MOUNTAIN_GUIDE",
+   "PROFESSIONAL_CLIMBER",
+   "UNEMPLOYED"
+  ],
+  "erholung": {
+   "Camping": -0.1,
+   "Kleine Wohnung": 0,
+   "Große Wohnung": 0.05,
+   "Haus": 0.1
+  },
+  "stufe_runter_nach_monaten": 12
+ },
+ "fahrzeuge": {
+  "motorrad": {
+   "preis": 800,
+   "im_monat": 10,
+   "plaetze": 1
+  },
+  "kleines_auto": {
+   "preis": 4000,
+   "im_monat": 25,
+   "plaetze": 2
+  },
+  "grosses_auto": {
+   "preis": 8000,
+   "im_monat": 40,
+   "plaetze": 4
+  },
+  "verkauf_anteil": 0.5
+ },
+ "kredit": {
+  "rate_anteil_vom_lohn": 0.25,
+  "laufzeiten": [
+   {
+    "jahre": 1,
+    "zins": 0.06
+   },
+   {
+    "jahre": 3,
+    "zins": 0.08
+   },
+   {
+    "jahre": 5,
+    "zins": 0.1
+   },
+   {
+    "jahre": 25,
+    "zins": 0.05,
+    "nur_mit_wohnung": true
+   }
+  ],
+  "promi": [
+   [
+    300,
+    400
+   ],
+   [
+    2000,
+    3000
+   ],
+   [
+    5000,
+    4500
+   ]
+  ],
+  "besitz": {
+   "wohnung": 0.8,
+   "fahrzeug": 0.5,
+   "fahrzeug_hoechstens_jahre": 5
+  },
+  "kauf_hoechstens": 0.8,
+  "pfaenden_nach_monaten": 12,
+  "traut_sich": {
+   "gross": {
+    "vorsichtig": 0.42,
+    "normal": 0.55,
+    "waghalsig": 0.77
+   },
+   "traum": {
+    "vorsichtig": 0.54,
+    "normal": 0.7,
+    "waghalsig": 0.98
+   }
+  }
+ },
+ "familie": {
+  "partner_lohn": 600,
+  "kind_unterhalt": 140
+ },
+ "rettung": {
+  "einsatz": 10000,
+  "flug_jahre": [
+   1963,
+   1970,
+   1980,
+   1990,
+   2000,
+   2010,
+   2020
+  ],
+  "flug": [
+   1000,
+   950,
+   850,
+   750,
+   650,
+   600,
+   550
+  ],
+  "alpenverein_im_jahr": 50,
+  "aufschlag_je_rettung": 0.5,
+  "aufschlag_jahre": 5,
+  "schluss_nach": 3,
+  "andere_mit": [
+   "vorsichtig",
+   "ängstlich",
+   "verantwortungsbewusst"
+  ]
+ },
+ "fahrt": {
+  "flugpreis": [
+   1,
+   0.8,
+   0.4,
+   0.35,
+   0.28,
+   0.2,
+   0.15
+  ],
+  "essen_je_tag": 2,
+  "uebergepaeck_kg": 80,
+  "material_je_kopf": 5,
+  "medizin_je_kopf": 2.5,
+  "handgeraete": 2,
+  "schlafplaetze_fixseile": "steckt im Material",
+  "traeger_je_kopf": 500,
+  "ab_hoehe_expedition": 6500,
+  "frist_tage": {
+   "tour": 7,
+   "expedition": 60
+  },
+  "jahre": [
+   1963,
+   1970,
+   1980,
+   1990,
+   2000,
+   2010,
+   2020
+  ],
+  "material": [
+   125,
+   119,
+   106,
+   94,
+   88,
+   81,
+   75
+  ],
+  "medizin": [
+   20,
+   19,
+   18,
+   17,
+   17,
+   17,
+   17
+  ],
+  "funkstation": [
+   250,
+   238,
+   213,
+   188,
+   163,
+   150,
+   138
+  ],
+  "handgeraet": [
+   100,
+   95,
+   85,
+   75,
+   65,
+   60,
+   55
+  ],
+  "luftfracht_kg": [
+   8,
+   6.4,
+   3.2,
+   2.8,
+   2.2,
+   1.6,
+   1.2
+  ],
+  "schiff_kg": 0.5,
+  "schiff_tage": 49,
+  "luft_tage": 3,
+  "gast_hoechstens": 10000,
+  "gaeste_hoechstens": 2,
+  "pro": [
+   1000,
+   10000
+  ]
+ },
+ "markt": {
+  "regionen": {
+   "Westeuropa": [
+    "Deutschland",
+    "Österreich",
+    "Schweiz",
+    "Frankreich",
+    "Italien",
+    "Spanien",
+    "Großbritannien",
+    "Norwegen",
+    "Schweden",
+    "Slowenien"
+   ],
+   "Osteuropa": [
+    "Polen",
+    "Tschechien",
+    "Slowakei",
+    "DDR"
+   ],
+   "Sowjetunion": [
+    "Russland",
+    "Kasachstan",
+    "Georgien",
+    "Kirgistan"
+   ],
+   "Nordamerika": [
+    "USA",
+    "Kanada"
+   ],
+   "Japan": [
+    "Japan"
+   ],
+   "Ozeanien": [
+    "Australien",
+    "Neuseeland"
+   ],
+   "China mit Tibet": [
+    "China"
+   ],
+   "Südamerika": [
+    "Argentinien",
+    "Chile",
+    "Peru",
+    "Bolivien",
+    "Ecuador",
+    "Kolumbien"
+   ],
+   "Indien": [
+    "Indien"
+   ],
+   "Nepal": [
+    "Nepal"
+   ],
+   "Pakistan": [
+    "Pakistan"
+   ],
+   "Afrika": [
+    "Kenia",
+    "Südafrika"
+   ],
+   "Südkorea": [
+    "Südkorea"
+   ]
+  },
+  "gebraucht_nur": [
+   "seil",
+   "steigeisen",
+   "pickel",
+   "steigklemmen",
+   "schlafsack",
+   "biwaksack"
+  ],
+  "besser_hoechstens_anteil": 0.25
+ },
+ "bilder": {
+  "tage": 7,
+  "preis": 10,
+  "mindest_sympathie": 50,
+  "enge_freunde": 68,
+  "nur_enge": [
+   "wetteifernd",
+   "egoistisch"
+  ],
+  "alpen_usa": [
+   "Österreich",
+   "Schweiz",
+   "Deutschland",
+   "Italien",
+   "Frankreich",
+   "Slowenien",
+   "USA"
+  ],
+  "himalaya": [
+   "Nepal",
+   "Indien",
+   "Pakistan",
+   "China",
+   "Bhutan"
+  ]
+ },
+ "geschichte": {
+  "ruhm_mal": 10,
+  "punkte_mal": 20,
+  "drama": 2,
+  "gipfel_ohne_rekord": 0.5,
+  "vortrag": 0.016666666666666666,
+  "interviews": 0.06666666666666667,
+  "exklusiv": 0.3333333333333333,
+  "film": 0.6666666666666666,
+  "film_ab_ruhm": 2000,
+  "werbung_ab_ruhm": 300,
+  "vortraege_im_jahr": 40,
+  "zweites_buch": 0.5,
+  "ankommen": [
+   [
+    0.15,
+    0.7
+   ],
+   [
+    0.7,
+    1
+   ],
+   [
+    0.12,
+    1.5
+   ],
+   [
+    0.03,
+    3
+   ]
+  ],
+  "vorschuss": 0.5,
+  "vorschuss_nach_riesenerfolg": 0.7,
+  "erfolg_ab": 2,
+  "riesenerfolg_ab": 3,
+  "frist_jahre": 3,
+  "gefilmt": {
+   "gipfel_kameramann": 1,
+   "gipfel_selbst": 0.8,
+   "letztes_lager": 0.6,
+   "basislager": 0.3
+  },
+  "selbst_filmen_ab": 1970
+ },
+ "foerderer": {
+  "klein": {
+   "budget": 5000,
+   "je_person": [
+    3000,
+    5000
+   ],
+   "leute": 1
+  },
+  "mittel": {
+   "budget": 15000,
+   "je_person": [
+    5000,
+    5000
+   ],
+   "leute": 3
+  },
+  "groß": {
+   "budget": 40000,
+   "je_person": [
+    8000,
+    8000
+   ],
+   "leute": 5
+  },
+  "ab_ansehen": 300,
+  "talente_ab": 100,
+  "star_ab": 3700,
+  "jahre_ohne": 2,
+  "talente_schluss": 26
+ },
+ "verein": {
+  "klein": {
+   "budget": 15000,
+   "ab_ansehen": 100
+  },
+  "groß": {
+   "budget": 60000,
+   "ab_ansehen": 100,
+   "himalaya_ab_ansehen": 600
+  }
+ },
+ "staat": {
+  "budget": 150000,
+  "gehalt": 900
+ },
+ "firma": {
+  "extern": {
+   "ab_ruhm": 2000,
+   "leute": 1,
+   "je_ruhm": 10,
+   "jahre": [
+    1,
+    5
+   ],
+   "tage": 20
+  },
+  "szene": [
+   {
+    "ab": 300,
+    "fixum": 0,
+    "beitrag": 2000,
+    "jahre": [
+     1,
+     2
+    ]
+   },
+   {
+    "ab": 1200,
+    "fixum": 2000,
+    "beitrag": 4000,
+    "jahre": [
+     1,
+     3
+    ]
+   },
+   {
+    "ab": 3700,
+    "fixum": 6000,
+    "beitrag": 6000,
+    "jahre": [
+     2,
+     5
+    ]
+   },
+   {
+    "ab": 13000,
+    "fixum": 12000,
+    "beitrag": 12000,
+    "jahre": [
+     3,
+     5
+    ]
+   }
+  ],
+  "szene_leute": 3,
+  "szene_tage": 10,
+  "stellt": {
+   "alpin": [
+    "steigeisen",
+    "pickel",
+    "schlafsack"
+   ],
+   "bigwall": [
+    "seil",
+    "felssicherung",
+    "trittleitern",
+    "schlafplatz"
+   ]
+  }
+ },
+ "ganze_wand_ab_m": 600,
+ "hoch_ab_m": 7000,
+ "geber": [
+  {
+   "id": "verein_01",
+   "art": "verein",
+   "land": "USA",
+   "groesse": "groß",
+   "schwerpunkte": [
+    "Höhe",
+    "Neues"
+   ],
+   "name": "Alpine League of America",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_02",
+   "art": "verein",
+   "land": "USA",
+   "groesse": "groß",
+   "schwerpunkte": [
+    "Große Wände",
+    "Sauberer Stil"
+   ],
+   "name": "Granite Society",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_03",
+   "art": "verein",
+   "land": "USA",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Große Wände"
+   ],
+   "name": "Valley Climbers Club",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_04",
+   "art": "verein",
+   "land": "USA",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Neues"
+   ],
+   "name": "Teton Ridge Club",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_05",
+   "art": "verein",
+   "land": "Deutschland",
+   "groesse": "groß",
+   "schwerpunkte": [
+    "Höhe",
+    "Neues"
+   ],
+   "name": "Bergfahrtenwerk Hellerkamm",
+   "ab": 1963,
+   "bis": null,
+   "leiter": "Karl Hellerkamm"
+  },
+  {
+   "id": "verein_06",
+   "art": "verein",
+   "land": "Deutschland",
+   "groesse": "groß",
+   "schwerpunkte": [
+    "Höhe",
+    "Neues"
+   ],
+   "name": "Bergbund München",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_07",
+   "art": "verein",
+   "land": "Deutschland",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Neues"
+   ],
+   "name": "Hochtouristengruppe Stuttgart",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_08",
+   "art": "verein",
+   "land": "Deutschland",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Talente"
+   ],
+   "name": "Jungmannschaft Isartal",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_09",
+   "art": "verein",
+   "land": "Japan",
+   "groesse": "groß",
+   "schwerpunkte": [
+    "Höhe",
+    "Neues"
+   ],
+   "name": "Nippon Reiho Kai",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_10",
+   "art": "verein",
+   "land": "Japan",
+   "groesse": "groß",
+   "schwerpunkte": [
+    "Alpen",
+    "Höhe"
+   ],
+   "name": "Tokyo Alpine Kai",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_11",
+   "art": "verein",
+   "land": "Japan",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Alpen"
+   ],
+   "name": "Osaka Iwa Club",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_12",
+   "art": "verein",
+   "land": "Japan",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Alpen"
+   ],
+   "name": "Nagoya Hyosetsu Kai",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_13",
+   "art": "verein",
+   "land": "Japan",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Neues"
+   ],
+   "name": "Shinro Climbing Club",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_14",
+   "art": "verein",
+   "land": "Österreich",
+   "groesse": "groß",
+   "schwerpunkte": [
+    "Höhe",
+    "Sauberer Stil"
+   ],
+   "name": "Bergsteigerbund Tirol",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_15",
+   "art": "verein",
+   "land": "Österreich",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Höhe"
+   ],
+   "name": "Wiener Weltbergegruppe",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_16",
+   "art": "verein",
+   "land": "Österreich",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Neues"
+   ],
+   "name": "Kletterklub Karwendel",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_17",
+   "art": "verein",
+   "land": "Österreich",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Neues"
+   ],
+   "name": "Grazer Bergkameraden",
+   "ab": 1963,
+   "bis": null,
+   "tausch": {
+    "ab": 2010,
+    "schwerpunkte": [
+     "Talente"
+    ]
+   }
+  },
+  {
+   "id": "verein_18",
+   "art": "verein",
+   "land": "Schweiz",
+   "groesse": "groß",
+   "schwerpunkte": [
+    "Höhe",
+    "Neues"
+   ],
+   "name": "Schweizer Hochgebirgsverein",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_19",
+   "art": "verein",
+   "land": "Schweiz",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Neues"
+   ],
+   "name": "Club Alpin Romand",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_20",
+   "art": "verein",
+   "land": "Schweiz",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Neues"
+   ],
+   "name": "Berner Seilschaft",
+   "ab": 1963,
+   "bis": null,
+   "tausch": {
+    "ab": 2010,
+    "schwerpunkte": [
+     "Talente"
+    ]
+   }
+  },
+  {
+   "id": "verein_21",
+   "art": "verein",
+   "land": "Großbritannien",
+   "groesse": "groß",
+   "schwerpunkte": [
+    "Höhe",
+    "Große Wände"
+   ],
+   "name": "Royal Mountain Society",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_22",
+   "art": "verein",
+   "land": "Großbritannien",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Talente"
+   ],
+   "name": "Northern Universities Climbing Club",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_23",
+   "art": "verein",
+   "land": "Großbritannien",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Sauberer Stil"
+   ],
+   "name": "Glen Rock Club",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_24",
+   "art": "verein",
+   "land": "Frankreich",
+   "groesse": "groß",
+   "schwerpunkte": [
+    "Neues",
+    "Große Wände"
+   ],
+   "name": "Union Alpine de France",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_25",
+   "art": "verein",
+   "land": "Frankreich",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Höhe"
+   ],
+   "name": "Groupe Haute Altitude Lyon",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_26",
+   "art": "verein",
+   "land": "Frankreich",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Neues"
+   ],
+   "name": "Cordée de Grenoble",
+   "ab": 1963,
+   "bis": null,
+   "tausch": {
+    "ab": 1990,
+    "schwerpunkte": [
+     "Talente"
+    ]
+   }
+  },
+  {
+   "id": "verein_27",
+   "art": "verein",
+   "land": "Italien",
+   "groesse": "groß",
+   "schwerpunkte": [
+    "Höhe",
+    "Große Wände"
+   ],
+   "name": "Lega Alpina Italiana",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_28",
+   "art": "verein",
+   "land": "Italien",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Neues"
+   ],
+   "name": "Gruppo Roccia Lecco",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_29",
+   "art": "verein",
+   "land": "Italien",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Große Wände"
+   ],
+   "name": "Scuola Grandi Pareti Cortina",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_30",
+   "art": "verein",
+   "land": "Kanada",
+   "groesse": "groß",
+   "schwerpunkte": [
+    "Neues",
+    "Große Wände"
+   ],
+   "name": "Northern Peaks Society",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_31",
+   "art": "verein",
+   "land": "Kanada",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Neues"
+   ],
+   "name": "Coast Range Club",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_32",
+   "art": "verein",
+   "land": "Indien",
+   "groesse": "groß",
+   "schwerpunkte": [
+    "Höhe",
+    "Neues"
+   ],
+   "name": "Himalayan Endeavour Trust",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_33",
+   "art": "verein",
+   "land": "Spanien",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Neues"
+   ],
+   "name": "Peña Montañera Pirineos",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_34",
+   "art": "verein",
+   "land": "Neuseeland",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Alpen"
+   ],
+   "name": "Southern Cross Alpine Club",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_35",
+   "art": "verein",
+   "land": "Argentinien",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Große Wände"
+   ],
+   "name": "Club Andino del Sur",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_36",
+   "art": "verein",
+   "land": "Slowenien",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Große Wände"
+   ],
+   "name": "Planinska Druščina",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_37",
+   "art": "verein",
+   "land": "Südkorea",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Neues"
+   ],
+   "name": "Seoul Rock and Ice Club",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "verein_38",
+   "art": "verein",
+   "land": "Polen",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Höhe"
+   ],
+   "name": "Klub Wysokie Tatry",
+   "ab": 1990,
+   "bis": null
+  },
+  {
+   "id": "verein_39",
+   "art": "verein",
+   "land": "Tschechien",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Höhe"
+   ],
+   "name": "Spolek Horolezců Praha",
+   "ab": 1990,
+   "bis": null
+  },
+  {
+   "id": "verein_40",
+   "art": "verein",
+   "land": "Slowakei",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Höhe"
+   ],
+   "name": "Horský Spolok Poprad",
+   "ab": 1990,
+   "bis": null
+  },
+  {
+   "id": "stiftung_01",
+   "art": "stiftung",
+   "land": "USA",
+   "groesse": null,
+   "schwerpunkte": [
+    "Neues"
+   ],
+   "name": "New Summits Fund",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "stiftung_02",
+   "art": "stiftung",
+   "land": "Österreich",
+   "groesse": null,
+   "schwerpunkte": [
+    "Neues"
+   ],
+   "name": "Fonds Neue Wege",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "stiftung_03",
+   "art": "stiftung",
+   "land": "Großbritannien",
+   "groesse": null,
+   "schwerpunkte": [
+    "Neues"
+   ],
+   "name": "Pioneer Mountain Trust",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "stiftung_04",
+   "art": "stiftung",
+   "land": "Japan",
+   "groesse": null,
+   "schwerpunkte": [
+    "Höhe"
+   ],
+   "name": "Takamine Zaidan",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "stiftung_05",
+   "art": "stiftung",
+   "land": "Schweiz",
+   "groesse": null,
+   "schwerpunkte": [
+    "Höhe"
+   ],
+   "name": "Stiftung Hohe Gipfel",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "stiftung_06",
+   "art": "stiftung",
+   "land": "Deutschland",
+   "groesse": null,
+   "schwerpunkte": [
+    "Talente"
+   ],
+   "name": "Stiftung Junge Bergsteiger",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "stiftung_07",
+   "art": "stiftung",
+   "land": "Frankreich",
+   "groesse": null,
+   "schwerpunkte": [
+    "Talente"
+   ],
+   "name": "Fondation Jeunes Alpinistes",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "stiftung_08",
+   "art": "stiftung",
+   "land": "Italien",
+   "groesse": null,
+   "schwerpunkte": [
+    "Große Wände"
+   ],
+   "name": "Fondazione Grandi Pareti",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "foerderer_01",
+   "art": "foerderer",
+   "land": "USA",
+   "groesse": "mittel",
+   "schwerpunkte": [
+    "Talente"
+   ],
+   "name": "Walter Hargrove",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "foerderer_02",
+   "art": "foerderer",
+   "land": "USA",
+   "groesse": "groß",
+   "schwerpunkte": [
+    "Höhe"
+   ],
+   "name": "Eleanor Whitfield",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "foerderer_03",
+   "art": "foerderer",
+   "land": "USA",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Große Wände"
+   ],
+   "name": "Samuel Prescott",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "foerderer_04",
+   "art": "foerderer",
+   "land": "USA",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Sauberer Stil"
+   ],
+   "name": "Henry Aldous",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "foerderer_05",
+   "art": "foerderer",
+   "land": "Deutschland",
+   "groesse": "mittel",
+   "schwerpunkte": [
+    "Talente"
+   ],
+   "name": "Konsul Reinhold Auer",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "foerderer_06",
+   "art": "foerderer",
+   "land": "Deutschland",
+   "groesse": "mittel",
+   "schwerpunkte": [
+    "Höhe"
+   ],
+   "name": "Wilhelmine Tannhof",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "foerderer_07",
+   "art": "foerderer",
+   "land": "Japan",
+   "groesse": "mittel",
+   "schwerpunkte": [
+    "Talente"
+   ],
+   "name": "Kenjiro Hoshida",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "foerderer_08",
+   "art": "foerderer",
+   "land": "Japan",
+   "groesse": "mittel",
+   "schwerpunkte": [
+    "Höhe"
+   ],
+   "name": "Masao Kuramoto",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "foerderer_09",
+   "art": "foerderer",
+   "land": "Österreich",
+   "groesse": "mittel",
+   "schwerpunkte": [
+    "Talente"
+   ],
+   "name": "Kommerzialrat Leopold Steinach",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "foerderer_10",
+   "art": "foerderer",
+   "land": "Österreich",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Sauberer Stil"
+   ],
+   "name": "Agnes Hollrieder",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "foerderer_11",
+   "art": "foerderer",
+   "land": "Schweiz",
+   "groesse": "mittel",
+   "schwerpunkte": [
+    "Höhe"
+   ],
+   "name": "Urs Wettingen",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "foerderer_12",
+   "art": "foerderer",
+   "land": "Schweiz",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Neues"
+   ],
+   "name": "Madeleine Corvaz",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "foerderer_13",
+   "art": "foerderer",
+   "land": "Großbritannien",
+   "groesse": "mittel",
+   "schwerpunkte": [
+    "Talente"
+   ],
+   "name": "Sir Alastair Thorne",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "foerderer_14",
+   "art": "foerderer",
+   "land": "Großbritannien",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Große Wände"
+   ],
+   "name": "Lady Winifred Ashdown",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "foerderer_15",
+   "art": "foerderer",
+   "land": "Frankreich",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Neues"
+   ],
+   "name": "Étienne Valmorel",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "foerderer_16",
+   "art": "foerderer",
+   "land": "Frankreich",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Große Wände"
+   ],
+   "name": "Hélène Roussac",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "foerderer_17",
+   "art": "foerderer",
+   "land": "Italien",
+   "groesse": "mittel",
+   "schwerpunkte": [
+    "Talente"
+   ],
+   "name": "Commendatore Aldo Ferrante",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "foerderer_18",
+   "art": "foerderer",
+   "land": "Italien",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Große Wände"
+   ],
+   "name": "Contessa Livia Marradi",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "foerderer_19",
+   "art": "foerderer",
+   "land": "Kanada",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Neues"
+   ],
+   "name": "Duncan McAllister",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "foerderer_20",
+   "art": "foerderer",
+   "land": "Spanien",
+   "groesse": "mittel",
+   "schwerpunkte": [
+    "Talente"
+   ],
+   "name": "Don Ramiro Echeverri",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "foerderer_21",
+   "art": "foerderer",
+   "land": "USA",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Frauen"
+   ],
+   "name": "Margaret Dunmore",
+   "ab": 1980,
+   "bis": null
+  },
+  {
+   "id": "foerderer_22",
+   "art": "foerderer",
+   "land": "Deutschland",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Frauen"
+   ],
+   "name": "Hedwig Sommerau",
+   "ab": 1980,
+   "bis": null
+  },
+  {
+   "id": "foerderer_23",
+   "art": "foerderer",
+   "land": "Japan",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Frauen"
+   ],
+   "name": "Fumiko Arisawa",
+   "ab": 1980,
+   "bis": null
+  },
+  {
+   "id": "foerderer_24",
+   "art": "foerderer",
+   "land": "Großbritannien",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Frauen"
+   ],
+   "name": "Dame Beatrice Lyle",
+   "ab": 1980,
+   "bis": null
+  },
+  {
+   "id": "foerderer_25",
+   "art": "foerderer",
+   "land": "Polen",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Talente"
+   ],
+   "name": "Jerzy Wolanski",
+   "ab": 1990,
+   "bis": null
+  },
+  {
+   "id": "foerderer_26",
+   "art": "foerderer",
+   "land": "Tschechien",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Talente"
+   ],
+   "name": "Vladimír Horák",
+   "ab": 1990,
+   "bis": null
+  },
+  {
+   "id": "foerderer_27",
+   "art": "foerderer",
+   "land": "Slowakei",
+   "groesse": "klein",
+   "schwerpunkte": [
+    "Talente"
+   ],
+   "name": "Milan Bystrický",
+   "ab": 1990,
+   "bis": null
+  },
+  {
+   "id": "ministerium_01",
+   "art": "ministerium",
+   "land": "Polen",
+   "groesse": "groß",
+   "schwerpunkte": [
+    "Höhe"
+   ],
+   "name": "Ministerium für Sport, Warschau",
+   "ab": 1963,
+   "bis": 1989,
+   "laender": [
+    "Polen"
+   ]
+  },
+  {
+   "id": "ministerium_02",
+   "art": "ministerium",
+   "land": "Tschechien",
+   "groesse": "groß",
+   "schwerpunkte": [
+    "Höhe"
+   ],
+   "name": "Ministerium für Sport, Prag",
+   "ab": 1963,
+   "bis": 1989,
+   "laender": [
+    "Tschechien",
+    "Slowakei"
+   ]
+  },
+  {
+   "id": "staat_01",
+   "art": "staat",
+   "land": "Russland",
+   "groesse": null,
+   "schwerpunkte": [
+    "Höhe"
+   ],
+   "name": "Sportkomitee der Sowjetunion",
+   "ab": 1963,
+   "bis": 1989,
+   "laender": [
+    "Russland",
+    "Kasachstan",
+    "Georgien",
+    "Kirgistan"
+   ]
+  },
+  {
+   "id": "staat_02",
+   "art": "staat",
+   "land": "China",
+   "groesse": null,
+   "schwerpunkte": [
+    "Höhe"
+   ],
+   "name": "Bergsteigerverband Chinas",
+   "ab": 1963,
+   "bis": null,
+   "laender": [
+    "China"
+   ]
+  },
+  {
+   "id": "firma_01",
+   "art": "firma",
+   "land": null,
+   "groesse": "extern",
+   "schwerpunkte": [],
+   "name": "Meridian Bank",
+   "ab": 1970,
+   "bis": null
+  },
+  {
+   "id": "firma_02",
+   "art": "firma",
+   "land": null,
+   "groesse": "extern",
+   "schwerpunkte": [],
+   "name": "Atlas Watches",
+   "ab": 1980,
+   "bis": null
+  },
+  {
+   "id": "firma_03",
+   "art": "firma",
+   "land": null,
+   "groesse": "extern",
+   "schwerpunkte": [],
+   "name": "Orbit Telecom",
+   "ab": 2000,
+   "bis": null
+  },
+  {
+   "id": "firma_04",
+   "art": "firma",
+   "land": null,
+   "groesse": "alpin",
+   "schwerpunkte": [],
+   "name": "Gletscherhorn",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "firma_05",
+   "art": "firma",
+   "land": null,
+   "groesse": "alpin",
+   "schwerpunkte": [],
+   "name": "Stahl und Eis",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "firma_06",
+   "art": "firma",
+   "land": null,
+   "groesse": "alpin",
+   "schwerpunkte": [],
+   "name": "Cimarossa",
+   "ab": 1970,
+   "bis": null
+  },
+  {
+   "id": "firma_07",
+   "art": "firma",
+   "land": null,
+   "groesse": "alpin",
+   "schwerpunkte": [],
+   "name": "Polarlicht",
+   "ab": 1980,
+   "bis": null
+  },
+  {
+   "id": "firma_08",
+   "art": "firma",
+   "land": null,
+   "groesse": "alpin",
+   "schwerpunkte": [],
+   "name": "Summit Forge",
+   "ab": 2000,
+   "bis": null
+  },
+  {
+   "id": "firma_09",
+   "art": "firma",
+   "land": null,
+   "groesse": "alpin",
+   "schwerpunkte": [],
+   "name": "Nordgrat",
+   "ab": 2000,
+   "bis": null
+  },
+  {
+   "id": "firma_10",
+   "art": "firma",
+   "land": null,
+   "groesse": "bigwall",
+   "schwerpunkte": [],
+   "name": "Ironside Hardware",
+   "ab": 1963,
+   "bis": null
+  },
+  {
+   "id": "firma_11",
+   "art": "firma",
+   "land": null,
+   "groesse": "bigwall",
+   "schwerpunkte": [],
+   "name": "Big Stone Gear",
+   "ab": 1980,
+   "bis": null
+  },
+  {
+   "id": "firma_12",
+   "art": "firma",
+   "land": null,
+   "groesse": "bigwall",
+   "schwerpunkte": [],
+   "name": "Cragworks",
+   "ab": 2000,
+   "bis": null
+  },
+  {
+   "id": "firma_13",
+   "art": "firma",
+   "land": null,
+   "groesse": "bigwall",
+   "schwerpunkte": [],
+   "name": "Vertic",
+   "ab": 2000,
+   "bis": null
+  }
+ ],
+ "annahmen_werte": {
+  "name_bringt_geld_bis_thema_ruhm": true,
+  "sparziel_im_jahr": {
+   "fels": 700,
+   "hoch": 1900
+  },
+  "wechsel_lohnt_ab_freien_tagen": 60,
+  "braucht_geld_unter": 2000
+ }
+}

@@ -1,0 +1,255 @@
+namespace MountainMaster.Kern.Karriere.Geld;
+
+// Berufe: wer welchen hat, wechseln, lernen, Lohn (P79, P159, P160, P205, P228, P300)
+public sealed partial class Geldthema
+{
+    private void VerbindeBeruf()
+    {
+        K.Kalender.Biete("arbeit", SpielerFuehrt);
+        Faellig("geld/stelle", v =>
+        {
+            var g = _geld[v.Wer];
+            if (g.Wartet != v.Angabe) return;
+            g.Wartet = "";
+            SetzeBeruf(v.Wer, g, v.Angabe);
+        });
+        Faellig("geld/gesperrt", v => { var g = _geld[v.Wer]; if (g.GesperrtBis <= K.Heute) g.GesperrtBis = null; Rechne(v.Wer, g); });
+        Faellig("geld/fertig", v =>
+        {
+            var g = _geld[v.Wer];
+            if (g.Lernt.Length == 0) return;
+            if (g.LerntBis > K.Heute) { Merke(g.LerntBis, "geld/fertig", v.Wer); return; }
+            string neu = g.Lernt;
+            g.Lernt = ""; g.Nebenjob = 0; g.PauseBis = null;
+            if (R.Studienjahre(neu) > 0 || Geldregeln.BrauchtLehre(neu)) g.Gelernt.Add(neu);
+            SetzeBeruf(v.Wer, g, neu);
+        });
+        Auf<Umgezogen>(m => { if (_geld.Finde(m.Wer) is { } g) Zieht(m.Wer, g, m.Von, m.Nach); });
+    }
+
+    // ---- Am Anfang ------------------------------------------------------------------------------------------------------------------
+
+    private void ErsterBeruf(Mensch p, Geldstand g)
+    {
+        var k = p.Kletterer;
+        int alter = k.Alter(K.Heute), jahr = K.Heute.Year;
+        string beruf;
+        if (K.Regeln.Figuren.TryGetValue(p.Name, out var f)) beruf = f.GetProperty("job_id").GetString()!;
+        // Wer Expeditionen organisiert, hat einen gut bezahlten Beruf (P152). Reich ist jeder Zehnte
+        else if (p.Art == Personenart.Organisator) beruf = Wuerfel.Choices(new[] { Berufe.Arzt, Berufe.Anwalt, Berufe.Ingenieur, Berufe.Buero, Berufe.Reich }, new double[] { 30, 20, 20, 20, 10 })[0];
+        else if (p.Art is Personenart.Hochtraeger or Personenart.Angehoeriger) beruf = Berufe.Hilfsarbeit;      // ANNAHME: zuhause Hilfsarbeit, bis P165 mehr sagt
+        else
+        {
+            var (gruppen, gewicht) = R.Berufswuerfel(k, jahr);
+            beruf = AusGruppe(Wuerfel.Choices(gruppen, gewicht)[0], k, jahr);
+        }
+        // Zu jung für seinen Beruf heißt, er lernt oder studiert noch (P159)
+        int fertig = R.FertigMit(beruf);
+        if (alter < fertig)
+        {
+            g.Lernt = beruf;
+            g.LerntBis = Bestand.NaechsterGeburtstag(k.Geburtstag, K.Heute.AddDays(1)).AddYears(fertig - alter - 1);
+            Merke(g.LerntBis, "geld/fertig", p.Nummer);
+            beruf = Geldregeln.BrauchtLehre(beruf) ? Berufe.Lehre : Berufe.Student;
+            // ANNAHME: Studenten arbeiten nebenbei elf Tage im Monat, sonst hätten sie gar kein Geld (P79: nebenher geht einfache Arbeit in Teilzeit)
+            if (beruf == Berufe.Student && alter >= 18) g.Nebenjob = 11;
+        }
+        else if (fertig > 0) g.Gelernt.Add(beruf);
+        if (Geldregeln.BrauchtLehre(beruf) || beruf == Berufe.Lehre) g.Abitur = false;
+        if (beruf == Berufe.Bergfuehrer && !K.Regeln.Figuren.ContainsKey(p.Name) && !DarfFuehren(p.Nummer))
+        {
+            g.WillFuehren = true;       // bis dahin Saisonarbeit (P159)
+            beruf = Saisonstelle(k.Heimat, jahr);
+        }
+        g.Beruf = beruf;
+        // Wer am Anfang schon da ist, hat die Stelle länger und damit vollen Urlaub. Wer später dazukommt, ist neu
+        g.BerufSeit = K.Heute == Karriereangaben.Beginn ? K.Heute.AddYears(-1) : K.Heute;
+    }
+
+    private string AusGruppe(string gruppe, Kletterer k, int jahr) => gruppe switch
+    {
+        // ANNAHME: Hilfsarbeit und Fabrik gleich oft, bei Teilzeit alle drei Längen gleich oft
+        "Hilfsarbeit" => Wuerfel.Choice(new[] { Berufe.Hilfsarbeit, Berufe.Fabrik }),
+        "Teilzeit" => Wuerfel.Choice(new[] { Berufe.Teilzeit5, Berufe.Teilzeit11, Berufe.Teilzeit16 }),
+        "Saisonarbeit" => Saisonstelle(k.Heimat, jahr),
+        "Büro" => Berufe.Buero, "Handwerk" => Berufe.Handwerk, "Lehrer" => Berufe.Lehrer, "Bergführer" => Berufe.Bergfuehrer, "Ingenieur" => Berufe.Ingenieur, "Arzt" => Berufe.Arzt, "Anwalt" => Berufe.Anwalt,
+        "Kameramann" => Berufe.Kamera, "Reich" => Berufe.Reich,
+        _ => throw new InvalidDataException("Berufsgruppe " + gruppe),
+    };
+
+    /// <summary>Ski, Wald oder Bau, je nachdem was es dort gibt.</summary>
+    private string Saisonstelle(string ort, int jahr) => Wuerfel.Choice(new[] { Berufe.Ski, Berufe.Wald, Berufe.Bau }.Where(b => R.GibtArbeit(ort, b, jahr)).ToArray());
+
+    public void BeginneMit(int wer, string beruf, int geld)
+    {
+        _ = K.Regeln.Beruf(beruf);
+        if (geld < 0) throw new ArgumentOutOfRangeException(nameof(geld));
+        var g = _geld[wer];
+        int alter = K.Bestand.Alter(wer);
+        (g.Lernt, g.Nebenjob, g.WillFuehren, g.Abitur) = ("", 0, false, !Geldregeln.BrauchtLehre(beruf));
+        if (Geldregeln.BrauchtLehre(beruf)) g.Gelernt.Add(beruf);       // mit 15 gelernt, dafür kein Abitur (P300)
+        else if (R.Studienjahre(beruf) is > 0 and var j)
+        {
+            if (alter >= R.FertigMit(beruf)) g.Gelernt.Add(beruf);
+            else { Beginne(wer, g, beruf, Math.Min(j, R.FertigMit(beruf) - alter)); beruf = Berufe.Student; }
+        }
+        (g.Beruf, g.BerufSeit) = (beruf, K.Heute);
+        (g.Stand, g.Seit, g.SchuldenSeit) = (geld, K.Heute, null);
+        if (IstSpieler(wer)) _buchungen.Clear();
+        Rechne(wer, g);
+    }
+
+    // ---- Fragen ---------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Im Staatskader und in Ländern mit festem Gehalt hat niemand einen eigenen Beruf (P159, P160).</summary>
+    public string Beruf(int wer) => R.Staatsland(Land(wer), K.Heute.Year) ? Berufe.Staat : _geld[wer].Beruf;
+
+    /// <summary>In der Sowjetunion bis 1989 und in China plant der Staat, in Polen und der Tschechoslowakei zahlt er nur (P83).</summary>
+    public bool ImKader(int wer) => R.Kader(Land(wer), K.Heute.Year);
+
+    private bool DarfFuehren(int wer)
+    {
+        if (K.Bestand.Alter(wer) < R.D.GetProperty("bergfuehrer").GetProperty("ab_alter").GetInt32()) return false;
+        foreach (var (f, mindestens) in R.FuehrerKann) if (K.Leute.Koennen(wer, f) < mindestens) return false;
+        return true;
+    }
+
+    public Berufshindernis DarfBeruf(int wer, string beruf)
+    {
+        var g = _geld[wer];
+        _ = K.Regeln.Beruf(beruf);
+        if (R.Staatsland(Land(wer), K.Heute.Year) || beruf == Berufe.Staat) return Berufshindernis.Staatskader;
+        if (g.Gelernt.Contains(beruf)) return beruf is Berufe.Lehrer or Berufe.Arzt or Berufe.Anwalt && g.AnerkanntAb > K.Heute ? Berufshindernis.NochNichtAnerkannt : Berufshindernis.Keins;
+        if (R.Studienjahre(beruf) > 0) return g.Abitur ? Berufshindernis.Keins : Berufshindernis.KeinAbitur;
+        return beruf switch
+        {
+            Berufe.Bergfuehrer => K.Bestand.Alter(wer) < 21 ? Berufshindernis.ZuJung : DarfFuehren(wer) ? Berufshindernis.Keins : Berufshindernis.KannZuWenig,
+            Berufe.Ski or Berufe.Wald => R.GibtArbeit(Wer(wer).Heimat, beruf, K.Heute.Year) ? Berufshindernis.Keins : Berufshindernis.GibtEsHierNicht,
+            Berufe.Profi => ReichtZumLeben(wer, g) ? Berufshindernis.Keins : Berufshindernis.KannNichtDavonLeben,
+            Berufe.Reich => Berufshindernis.KannNichtDavonLeben,
+            _ => Berufshindernis.Keins,
+        };
+    }
+
+    public int Lohn(int wer) => (int)Math.Round(Grundlohn(wer, _geld[wer]));
+
+    /// <summary>Der Lohn im Monat aufs Jahr verteilt, bei Studenten der vom Nebenjob.</summary>
+    private double Grundlohn(int wer, Geldstand g)
+    {
+        string land = Land(wer), b = Beruf(wer);
+        return b == Berufe.Student ? Nebenlohn(g, land) : R.Durchschnittslohn(b, land, K.Heute.Year, K.Ruhm.Lebenswerk(wer));
+    }
+    private double Nebenlohn(Geldstand g, string land) => g.Nebenjob == 0 ? 0 : R.Monatslohn(g.Nebenjob == 5 ? Berufe.Teilzeit5 : Berufe.Teilzeit11, land, K.Heute.Year);
+
+    /// <summary>Was der Spieler für einen ganzen Monat wirklich bekommt, ohne Tage, an denen er unbezahlt fehlte. Führen wird am selben Tag bezahlt.</summary>
+    private double LohnFuer(int wer, Geldstand g, int jahr, int monat)
+    {
+        string land = Land(wer), b = Beruf(wer);
+        if (b is Berufe.Bergfuehrer or Berufe.Profi or Berufe.Arbeitslos) return 0;
+        DateOnly erster = new(jahr, monat, 1), letzter = erster.AddMonths(1).AddDays(-1);
+        double voll = b == Berufe.Student ? Nebenlohn(g, land) : R.InSaison(b, monat, ImSueden(wer)) ? R.Monatslohn(b, land, jahr) : 0;
+        var ab = g.BerufSeit > erster ? g.BerufSeit : erster;
+        if (g.GesperrtBis is { } s && s > ab) ab = s;
+        if (ab > letzter) return 0;
+        voll *= (letzter.DayNumber - ab.DayNumber + 1) / (double)(letzter.Day);
+        foreach (var x in g.Frei) if (x.Bis >= erster && x.Von <= letzter) voll -= VerlustIn(wer, g, x, erster, letzter);
+        return Math.Max(0, voll);
+    }
+
+    // ---- Wechseln -------------------------------------------------------------------------------------------------------------------
+
+    public bool WechsleBeruf(int wer, string beruf)
+    {
+        var g = _geld[wer];
+        if (DarfBeruf(wer, beruf) != Berufshindernis.Keins) return false;
+        if (beruf == g.Beruf) return true;
+        // Teilzeit gilt für zwölf Monate (P79)
+        if (Berufe.Teilzeittage(g.Beruf) > 0 && Berufe.Teilzeittage(beruf) > 0 && g.BerufSeit.AddMonths(12) > K.Heute) return false;
+        if (g.Gelernt.Contains(beruf)) { SetzeBeruf(wer, g, beruf); return true; }
+        if (Geldregeln.BrauchtLehre(beruf)) { Beginne(wer, g, beruf, R.Lehrjahre); SetzeBeruf(wer, g, Berufe.Lehre, true); return true; }
+        if (R.Studienjahre(beruf) is > 0 and var j) { Beginne(wer, g, beruf, j); g.Nebenjob = 11; SetzeBeruf(wer, g, Berufe.Student, true); return true; }
+        SetzeBeruf(wer, g, beruf);
+        return true;
+    }
+
+    private void Beginne(int wer, Geldstand g, string beruf, int jahre) { (g.Lernt, g.LerntBis) = (beruf, K.Heute.AddYears(jahre)); Merke(g.LerntBis, "geld/fertig", wer); }
+
+    /// <summary>Wie viele Tage im Monat ein Student nebenbei arbeitet, 0, 5 oder 11.</summary>
+    public void SetzeNebenjob(int wer, int tage)
+    {
+        if (tage is not (0 or 5 or 11)) throw new ArgumentException("Neben dem Studium gehen 5 oder 11 Tage im Monat");
+        var g = _geld[wer];
+        g.Nebenjob = g.Beruf == Berufe.Student ? tage : 0;
+        Rechne(wer, g);
+    }
+
+    public void Kuendige(int wer) { var g = _geld[wer]; g.Wartet = ""; SetzeBeruf(wer, g, Berufe.Arbeitslos); }
+
+    private void SetzeBeruf(int wer, Geldstand g, string neu, bool lernt = false)
+    {
+        string alt = g.Beruf;
+        if (!lernt && g.Lernt.Length > 0) { g.Lernt = ""; g.Nebenjob = 0; g.PauseBis = null; }
+        if (alt == neu) { Rechne(wer, g); return; }
+        // Was er schon freihatte, muss er bei der neuen Stelle neu anmelden
+        var frei = g.Frei.Where(x => x.Bis >= K.Heute).ToList();
+        foreach (var x in frei) GibZurueck(wer, g, x);
+        (g.Beruf, g.BerufSeit) = (neu, K.Heute);
+        if (neu == Berufe.Bergfuehrer) g.WillFuehren = false;
+        g.Fehlt.Clear();
+        foreach (var x in frei) MeldeAn(wer, g, x.Von, x.Plan, x.Fahrt, x.Bezahlt);
+        NachBerufswechsel(wer, g);
+        Rechne(wer, g);
+        Melde(new BerufGewechselt(wer, alt, neu));
+    }
+    partial void NachBerufswechsel(int wer, Geldstand g);
+
+    /// <summary>Er ist seine Stelle los und findet nach einem Monat wieder so eine (P79).</summary>
+    private void VerliertStelle(int wer, Geldstand g)
+    {
+        string alt = g.Beruf;
+        SetzeBeruf(wer, g, Berufe.Arbeitslos);
+        g.Wartet = alt;
+        Merke(K.Heute.AddMonths(R.D.GetProperty("fehltage").GetProperty("neue_stelle_nach_monaten").GetInt32()), "geld/stelle", wer, 0, alt);
+    }
+
+    /// <summary>Der Staat zahlt nicht mehr, ab jetzt zählt der eigene Beruf (P160).</summary>
+    private void StaatIstVorbei(int wer, Geldstand g)
+    {
+        g.BerufSeit = K.Heute;
+        if (IstSpieler(wer) || g.Beruf is not (Berufe.Arbeitslos or Berufe.Profi)) return;
+        g.Beruf = SucheArbeit(wer, g);
+    }
+
+    /// <summary>Was ein Umzug mit der Stelle macht (P205). Kosten und Wohnung stehen beim Haushalt.</summary>
+    private void Zieht(int wer, Geldstand g, string von, string nach)
+    {
+        var k = Wer(wer);
+        string alt = R.Land(k.Land, von, K.Heute.Year), neu = R.Land(k.Land, nach, K.Heute.Year);
+        double km = R.Lage(von) is { } a && R.Lage(nach) is { } b ? Geldregeln.Km(a, b) : 0;
+        var u = K.Regeln.Daten["umziehen"];
+        ZiehtKosten(wer, g, alt, neu, km);
+        MerkeStufe(wer, g);
+        if (!Berufe.OhneDienst(g.Beruf) && km > u.GetProperty("stelle_bleibt_bis_km").GetDouble())
+        {
+            g.BerufSeit = K.Heute;      // beim Urlaub zählt das wie eine neue Stelle
+            g.UrlaubWeg.Clear();
+            bool ausland = alt != neu && !(alt is "DDR" or "Deutschland" && neu is "DDR" or "Deutschland");
+            if (ausland)
+            {
+                g.GesperrtBis = K.Heute.AddMonths(u.GetProperty("monate_ohne_lohn").GetProperty("ausland").GetInt32());
+                Merke(g.GesperrtBis.Value, "geld/gesperrt", wer);
+                g.AnerkanntAb = K.Heute.AddMonths(12);
+                if (g.Beruf is Berufe.Lehrer or Berufe.Arzt or Berufe.Anwalt)
+                {
+                    string gelernt = g.Beruf;
+                    SetzeBeruf(wer, g, Berufe.Hilfsarbeit);
+                    g.Wartet = gelernt;
+                    Merke(g.AnerkanntAb.Value, "geld/stelle", wer, 0, gelernt);
+                }
+            }
+            if (!R.GibtArbeit(nach, g.Beruf, K.Heute.Year)) SetzeBeruf(wer, g, Berufe.Bau);     // ANNAHME: Wo es keine Ski- oder Waldarbeit gibt, geht er auf den Bau
+        }
+        Rechne(wer, g);
+    }
+    partial void ZiehtKosten(int wer, Geldstand g, string altesLand, string neuesLand, double km);
+}

@@ -108,6 +108,8 @@ public static class WeltTests
             _ = (k.Planung.Bedeutung(w), k.Planung.Lebenstraum(w), k.Planung.Ziele(w), k.Planung.KaemeMit(w, x, everest, heute, spaeter));
             _ = (k.Expeditionen.Verein(w), k.Expeditionen.Organisiert(w), k.Expeditionen.Eingelagert(w, everest));
             _ = (k.Geld.Beruf(w), k.Geld.Arbeitet(w, heute), k.Geld.Lohn(w), k.Geld.Konto(w), k.Geld.Ueberschuss(w), k.Geld.Urlaub(w, heute, spaeter), k.Geld.Hat(w, "seil"), k.Geld.FehlendeAusruestung(w, everest, Fahrtart.Expedition));
+            _ = (k.Geld.Urlaubsrest(w, heute.Year), k.Geld.DarfBeruf(w, "MOUNTAIN_GUIDE"), k.Geld.Rat(w), k.Geld.Fuehrt(w, heute), k.Geld.Klettergeld(w), k.Geld.Buchungen(w), k.Geld.Haushalt(w), k.Geld.Kreditrahmen(w), k.Geld.TrautSichKredit(w, true),
+                k.Geld.FehltAmLeben(w, new[] { "stolz" }, 60), k.Geld.KannKaufen(w), k.Geld.Versicherung(w, everest, 6, false, false, spaeter));
             _ = (k.Ruhm.Ansehen(w), k.Ruhm.Ruhm(w), k.Ruhm.Lebenswerk(w), k.Ruhm.Stand(w), k.Ruhm.ChronikVon(w));
         }
     }

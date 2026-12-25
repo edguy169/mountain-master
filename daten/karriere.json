@@ -1,6 +1,6 @@
 {
  "quelle": "P77 (freie Tage, Abende, Tag teilen, Anhalten), P79 (Lohn), Ländernamen wie in lohn_und_leben.json",
- "hinweis": "Grundlage für das Gerüst des World Mode. Kennungen der Berufe wie in kuerzel.json, CAMERA und CONSTRUCTION fehlten dort. Profi und ohne Arbeit haben jeden Tag frei (ANNAHME), Bergführer wie an Tagen, an denen sie führen",
+ "hinweis": "Grundlage für das Gerüst des World Mode. Kennungen der Berufe wie in kuerzel.json, CAMERA und CONSTRUCTION fehlten dort. Profi und ohne Arbeit haben jeden Tag frei (ANNAHME), Bergführer wie an Tagen, an denen sie führen. Vom Thema Geld dazugelegt: Teilzeit, Lehre, Staatskader und Reiche (P79, P160, P300)",
  "laender": {
   "GERMAN": "Deutschland",
   "AUSTRIAN": "Österreich",
@@ -117,6 +117,36 @@
   "MOUNTAIN_GUIDE": {
    "freie_tage": 1,
    "abend": 0.125,
+   "lohn_im_monat": 0
+  },
+  "PART_TIME_5": {
+   "freie_tage": 2,
+   "abend": 0.3333,
+   "lohn_im_monat": 150
+  },
+  "PART_TIME_11": {
+   "freie_tage": 2,
+   "abend": 0.3333,
+   "lohn_im_monat": 300
+  },
+  "PART_TIME_16": {
+   "freie_tage": 2,
+   "abend": 0.3333,
+   "lohn_im_monat": 450
+  },
+  "APPRENTICE": {
+   "freie_tage": 2,
+   "abend": 0.3333,
+   "lohn_im_monat": 200
+  },
+  "STATE_CLIMBER": {
+   "freie_tage": 7,
+   "abend": 1,
+   "lohn_im_monat": 0
+  },
+  "WEALTHY": {
+   "freie_tage": 7,
+   "abend": 1,
    "lohn_im_monat": 0
   }
  },
