@@ -12,6 +12,7 @@ Chat Südpol und Abenteuerkarten. Alle Karten nur mit `verfahren/programm/` geba
 | 44.1 Fuji | 31.396 | 4, dazu 2 Verweise | 9,8 | ja, ja | Alle Linien vom Programm gelegt. 8 von 9 Hütten stehen nicht unter gleichem Namen in der Landkarte |
 | 277.1 Öræfajökull | 42.324 | 11, dazu 2 Verweise | 11,7 | ja, ja | Alle Linien vom Programm gelegt, Gipfel 70 m gerückt, 5 Routen geschätzt. Baum- und Schneegrenze geschätzt |
 | 54.1 Ruapehu | 34.454 | 19, dazu 2 Verweise | 10,2 | ja, ja | Alle Linien vom Programm gelegt |
+| 55.1 Taranaki | 35.025 | 10, dazu 2 Verweise | 9,9 | ja, ja | Alle Linien vom Programm gelegt |
 <!-- neue Zeile hier -->
 
 ## Hängt
