@@ -30,7 +30,11 @@ Begonnen am 24.12.2026 um 22:35 Uhr. Eine Zeile je fertiger Karte, laufend ergä
 
 - **13.1 Torres del Paine.** Keine Funde der Prüfregel. Bei beiden Karten kamen die Höhen als ganze Dateien (Copernicus), es fehlten keine Kacheln.
 
+## Ablauf
+Das Limit der drei Agenten war um 02:13 Uhr aufgebraucht (wieder frei ab 31.12.2026). Humboldt Mountains, Royal Society Range, Mount Elizabeth hat der Chat zu Ende gebaut, Heritage Range ganz.
+
 ## Hängt
+Keine Karte.
 <!--HAENGT-->
 
 ## Fehler im Programm
@@ -42,6 +46,9 @@ Begonnen am 24.12.2026 um 22:35 Uhr. Eine Zeile je fertiger Karte, laufend ergä
 - 212.1. neu.py nimmt bei weit entferntem Gipfel die Lage der Recherche, lädt die groben Höhen aber weiter um den Kasten der Kartenliste, der Gipfel lag deshalb zuerst außerhalb (laden.py Zeile 139, grob_laden mit stueck_daten grenzen). Vorschlag: Kasten um den Gipfel der Konfig legen, wenn er außerhalb liegt.
 - 293.1. Die Vorgabe grob_rand rechnet in Grad, bei 84 Grad Süd ist ein Zehntelgrad Länge nur 1,1 km. Vorschlag: den Rand in laden.py Zeile 115 in Kilometern rechnen.
 - 298.1. neu.py wählt Vulkan, sobald im Gestein der Recherche das Wort Vulkangestein vorkommt, auch bei 'Sedimentgestein mit etwas Vulkangestein'. Vorschlag: nur wenn es das Hauptgestein ist.
+- 208.1. Am Vinson fehlte das Satellitenbild (halb leere Aufnahmen wurden bevorzugt), dort stand falscher Fels. Behoben für alle (`werkzeug/daten.py`, `antarktis.py`), Karte neu gebaut.
+- 269.1. Das Meer galt als Eis. Behoben für alle Antarktiskarten (`antarktis.py`, `wasser.py`), Karte neu gebaut.
+- Vulkan bei nur etwas Vulkangestein und Wald in der Antarktis sind in `neu.py` behoben. Große Löcher in REMA füllt weiter nur `grat_nachformen` von Hand.
 <!--PROGRAMM-->
 
 ## Fragen mit Vorschlag
