@@ -144,7 +144,11 @@ public sealed class Expeditionslager
 /// <param name="Schwerste">Der schwerste Wert.</param>
 /// <param name="Steil">Anteil der Zeit, in dem man am Fixseil klettert statt zu gehen.</param>
 /// <param name="Gefroren">So viele der Stunden hinauf sind es bis hinter die letzte Stelle, die gefroren sein sollte, also Eisbruch und Lawinenhänge (P176). 0, wenn es keine gibt.</param>
-public readonly record struct Etappenblick(double Stunden, double StundenHinunter, double Chance, double Tot, double Schwerste, bool Eis, Bewegung.Unfallursache Ursache, double Steil = 0, double Gefroren = 0);
+public readonly record struct Etappenblick(double Stunden, double StundenHinunter, double Chance, double Tot, double Schwerste, bool Eis, Bewegung.Unfallursache Ursache, double Steil = 0, double Gefroren = 0, double[]? Anteile = null)
+{
+    /// <summary>Woran es liegt, wenn es einen trifft: gewürfelt nach den Anteilen von Sturz, Stein, Eis, Lawine, Spalte und Blitz, nicht immer das häufigste (EICHEN-B).</summary>
+    public Bewegung.Unfallursache Zieh(double wurf) { if (Anteile is null) return Ursache; double x = wurf * Anteile.Sum(); for (int k = 0; k < Anteile.Length; k++) if ((x -= Anteile[k]) < 0) return (Bewegung.Unfallursache)k; return Ursache; }
+}
 
 /// <summary>Was die Expedition vom Berg und vom Wetter braucht.</summary>
 public interface IExpeditionsberg

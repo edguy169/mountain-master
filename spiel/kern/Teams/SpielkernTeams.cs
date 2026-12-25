@@ -117,7 +117,12 @@ public sealed partial class Spielkern
     /// <summary>Für so viele Tage nehmen sie zu essen mit: hinauf und hinunter im Tempo des Langsamsten, geteilt durch einen Bergtag (EICHEN-B). Vorher galt der Weg hinauf eines Könners, und schwache Leute hatten am zweiten Tag nichts mehr zu essen und zu trinken.</summary>
     private int Essenstage(Kletterer[] leute, Weg auf, Weg ab) { double h = (auf.Stellen.Sum(s => s.Minuten) + ab.Stellen.Sum(s => s.Minuten)) / 60, langsam = leute.Max(k => 400 / (150 + 50 * Math.Max(1.0, k[Faehigkeit.Ausdauer]))); return (int)Math.Ceiling(h * langsam / Lagerplaner.Packliste.Bergtag - .1); }
     /// <summary>Wann sie losgehen, rechnet der, der am besten plant, wie bei jeder Gruppe (P177). Geht es sich an einem Tag nicht aus, gehen sie um sieben.</summary>
-    private double Aufbruch(IReadOnlyList<Mitglied> leute, Weg auf) { var p = leute.MaxBy(l => l.Wer[Faehigkeit.Fuehrung])!; return Math.Max(0, Leiterregeln.Aufbruch(p.Jetzt(DateTime.MinValue), auf.Stellen.Sum(s => s.Minuten) / 60) ?? 7); }
+    /// <remarks>Gerechnet wird mit dem eigenen Tempo der Langsamsten, so wie sie die Strecke danach auch planen. Vorher galten die Minuten eines Musterkletterers aus der Karte, und am Mittellegigrat gingen alle um Mitternacht los und kletterten im Dunkeln (EICHEN-B).</remarks>
+    private double Aufbruch(IReadOnlyList<Mitglied> leute, Weg auf)
+    {
+        var tag = _tourtag; var p = leute.MaxBy(l => l.Wer[Faehigkeit.Fuehrung])!; var seil = leute.Count <= 3 ? leute : leute.OrderBy(l => l.Wer[Faehigkeit.Ausdauer]).Take(2).ToArray(); double hoch = auf.Stellen.Max(s => Gelaende!.Z[s.FeldBis]); bool haken = Ausstattung.Beste(seil.Select(l => l.Geher).ToArray(), Teil.Trittleitern) is not null;
+        double stunden = Vorausschau.Strecke(seil, auf, Vorausschau.GuteZeit(tag.ToDateTime(TimeOnly.MinValue), hoch), false, haken).StundenAb[0]; return Math.Max(0, Leiterregeln.Aufbruch(p.Jetzt(DateTime.MinValue), stunden) ?? 7);
+    }
 
     private Team? Hobbygruppe(Route r, DateOnly tag)
     {

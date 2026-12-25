@@ -65,7 +65,7 @@ public sealed partial class Spielkern
     {
         int schwer = Math.Clamp(weg.Stellen.Max(s => s.Wert), 5, 10); var teile = new[] { Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, Teil.Steigklemmen, Teil.Trittleitern };
         Mitglied[] Zwei(int ab, bool luft) => Enumerable.Range(ab, 2).Select(i => { var kl = new Kletterer { Nummer = -100 - i, Geburtstag = new DateOnly(Welt!.Jahr.Jahr - 28, 1, 1), Koennen = Enumerable.Range(0, 10).Select(f => (Faehigkeit)f is Faehigkeit.Fels or Faehigkeit.Eis ? (byte)schwer : (byte)5).ToArray() }; var ko = new Koerper(kl, Koerperregeln) { Anpassung = Koerperregeln.AngepasstBis }; if (luft) { ko.Sauerstoff.Lade(); ko.Flasche = true; } return new Mitglied(new Geher(kl, ko, Ausstattung.Neueste(Welt!.Jahr, teile)) { KenntWeg = true }, Wesen.Keines); }).ToArray();
-        return new Expeditionskarte(Vorausschau, weg, Zwei(0, false), Zwei(2, true), lager) { Aufbruch = (h, gefroren) => Math.Max(0, Leiterregeln.Aufbruch(_gewoehnlich, h, gefroren) ?? 0), Buch = () => Lagerbuch, Aussichten = linie is null ? null : (m, tag) => Aussicht(m, linie, linie.Start, tag) };
+        return new Expeditionskarte(Vorausschau, weg, Zwei(0, false), Zwei(2, true), lager) { FixseilSturz = Expeditionsplaner.Aufbau.FixseilSturz, Aufbruch = (h, gefroren) => Math.Max(0, Leiterregeln.Aufbruch(_gewoehnlich, h, gefroren) ?? 0), Buch = () => Lagerbuch, Aussichten = linie is null ? null : (m, tag) => Aussicht(m, linie, linie.Start, tag) };
     }
 
     // ---- Die laufende Expedition ---------------------------------------------------------------------------------------------------------------------

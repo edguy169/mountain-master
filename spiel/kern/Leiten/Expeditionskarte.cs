@@ -58,15 +58,17 @@ public sealed class Expeditionskarte : IExpeditionsberg
         }
         for (int i = 0; i < n; i++)
         {
-            // ANNAHME: Zwischen den Lagern liegen an den Kletterstellen Fixseile (P98), dort zählt der eigene Sturz nicht. Über dem letzten Lager zählt er ganz
+            // ANNAHME: Zwischen den Lagern liegen an den Kletterstellen Fixseile (P98), dort zählt der eigene Sturz nur zu einem Teil: Beim Umhängen und beim Abseilen stürzen Leute auch am Fixseil. Über dem letzten Lager zählt er ganz
             foreach (var x in new[] { hin[i].Droht, her[i].Droht }) if (x is { } d)
             {
-                double sturz = gipfel || !Hinauf.Stellen[Lager[von] + i].Klettern ? d.Sturz : 0; var teile = new[] { sturz, d.Stein, d.Serac, d.Lawine, d.Spalte, d.Blitz }; double hier = 1; for (int k = 0; k < 6; k++) { ursache[k] += teile[k]; hier *= 1 - teile[k]; } hier = 1 - hier; heil *= 1 - hier; summe += hier; tot += d.Schlimm <= 0 ? 0 : hier * Math.Min(1, d.Tot / d.Schlimm);
+                double sturz = gipfel || !Hinauf.Stellen[Lager[von] + i].Klettern ? d.Sturz : d.Sturz * FixseilSturz; var teile = new[] { sturz, d.Stein, d.Serac, d.Lawine, d.Spalte, d.Blitz }; double hier = 1; for (int k = 0; k < 6; k++) { ursache[k] += teile[k]; hier *= 1 - teile[k]; } hier = 1 - hier; heil *= 1 - hier; summe += hier; tot += d.Schlimm <= 0 ? 0 : hier * Math.Min(1, d.Tot / d.Schlimm);
             }
         }
         int u = 0; for (int k = 1; k < 6; k++) if (ursache[k] > ursache[u]) u = k; int f = Hinauf.Stellen.Count == 0 ? 0 : Hinauf.Stellen[schwerste].FeldVon;
-        return _heute[(von, flasche)] = new(Math.Max(.1, auf), Math.Max(.05, ab), 1 - heil, summe <= 0 ? .5 : Math.Clamp(tot / summe, 0, 1), wert, _g.Fels[f] == 0, (Unfallursache)u, auf <= 0 ? 0 : steil / auf, gefroren);
+        return _heute[(von, flasche)] = new(Math.Max(.1, auf), Math.Max(.05, ab), 1 - heil, summe <= 0 ? .5 : Math.Clamp(tot / summe, 0, 1), wert, _g.Fels[f] == 0, (Unfallursache)u, auf <= 0 ? 0 : steil / auf, gefroren, ursache);
     }
+    /// <summary>So viel vom eigenen Sturz bleibt am Fixseil.</summary>
+    public double FixseilSturz { get; init; }
     private Stelle Zurueck(int i) => Hinunter.Stellen[Hinunter.Stellen.Count - 1 - i];
     /// <summary>Wann einer mit gewöhnlicher Reserve losgeht, aus den Gehstunden und denen, die gefroren sein sollten. Ohne geht es um 9 Uhr.</summary>
     public Func<double, double, double>? Aufbruch { get; init; }

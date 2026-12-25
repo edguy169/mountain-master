@@ -38,8 +38,10 @@ public sealed partial class Spielkern
     public void BeginneTour(IEnumerable<int> leute, int ausgangspunkt, DateOnly tag)
     {
         double hoehe = (Gelaende ?? throw new InvalidOperationException("Keine Gegend betreten")).Z[ausgangspunkt];
-        foreach (int nr in leute) Koerperregeln.BeginneTour(Koerper(nr), Wuerfel, tag, hoehe);
+        _tourtag = tag; foreach (int nr in leute) Koerperregeln.BeginneTour(Koerper(nr), Wuerfel, tag, hoehe);
     }
+    /// <summary>Der Tag, an dem zuletzt jemand eine Tour begonnen hat.</summary>
+    private DateOnly _tourtag;
 
     /// <summary>
     /// Trägt das Ergebnis einer Bewegung in die Körper ein: Energie, Kälte, Flasche und Verletzungen. Die Ausrüstung im Einsatz nutzt sich dabei ab (P139). Temperatur und Wind kommen aus dem Wetter der Welt, für die Mitte des Stücks.
