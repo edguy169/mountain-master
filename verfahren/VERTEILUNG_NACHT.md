@@ -124,7 +124,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 73.1 Kaukasus, Tebulosmta, 113 km²
 - [ ] 74.1 Kaukasus, Mount Bazardüzü, 113 km²
 - [x] 254.1 Altai, Belukha, 113 km²
-- [ ] 255.1 Altai, Khüiten Peak, 113 km²
+- [x] 255.1 Altai, Khüiten Peak, 113 km²
 - [ ] 158.1 Krimgebirge, 113 km²
 
 ## Liste D, Patagonien, Feuerland, Antarktis

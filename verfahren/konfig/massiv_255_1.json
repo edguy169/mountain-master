@@ -1,0 +1,70 @@
+{
+ "nr": 203,
+ "name": "Altai, Khüiten Peak",
+ "ordner": "massiv_203_altai_khueiten_peak",
+ "stueck": "255.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  203
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32645,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 10,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2300,
+ "schneegrenze": 3300,
+ "hauptwind_grad": 279,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Khüiten Peak",
+   "lat": 49.14972,
+   "lon": 87.82583,
+   "z": 4374,
+   "id": "OBJ_CENTRAL_ASIA_ALTAI_KHUITEN_PEAK",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 3000,
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "wegpunkte_genau": [
+  "OBJ_CENTRAL_ASIA_ALTAI_KHUITEN_PEAK"
+ ],
+ "offen_punkte": [
+  "Gerechnet auf 5 m aus 30-m-Höhen, Grate und Flanken sind im Modell runder als in Wirklichkeit.",
+  "Die Recherche nennt kein Gestein, eingetragen ist der Programmvorschlag Gneis fest 1, geschätzt.",
+  "Baumgrenze 2300 m, Wiese bis 3000 m und Schneegrenze 3300 m sind für die trockene Lage geschätzt. Der Programmvorschlag (1850 und 2600 m) ist zu niedrig. Wald gibt es auf der Karte praktisch keinen.",
+  "Die Grenze ist ein Ring um das Ziel, alle Routen und Lager (92 km²).",
+  "Der Gipfel steht auf der Lage der Recherche, dort ist die höchste Stelle der gemessenen Höhen (4340 m, gehoben auf 4374 m). Kartenliste und Landkarte setzen den Gipfel 650 und 890 m weiter südwestlich auf eine Schulter, die nur 4283 bis 4292 m hat.",
+  "Die Wegpunkte der Recherche passen in der Höhe auf 40 m zum Gelände und sind unverändert übernommen. Das Programm hatte beim eigenen Legen das Hochlager auf die falsche Seite des Kamms geschoben.",
+  "Der Südgrat von 1992 liegt im Modell Richtung Südwest, die Lage ist geschätzt.",
+  "Ein Lager oder Pass der Recherche hat in der Landkarte keinen Treffer und ist nicht geprüft."
+ ]
+}
