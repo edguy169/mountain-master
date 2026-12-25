@@ -70,7 +70,7 @@ public static class LeitenTests
     [Pruefung]
     public static void Umkehrzeit_Flaschen_und_Warten()
     {
-        var l = K.Leiterregeln; Ist.Gleich(12.0, l.Umkehrzeit(P(), 18.5, 5), "normal 12 Uhr"); Ist.Gleich(13.0, l.Umkehrzeit(P(Wesen.Waghalsig), 18.5, 5), "waghalsig 13 Uhr"); Ist.Gleich(11.0, l.Umkehrzeit(P(Wesen.Vorsichtig), 18.5, 5), "vorsichtig 11 Uhr");
+        var l = K.Leiterregeln; Ist.Gleich(11.0, l.Umkehrzeit(P(), 18.5, 5), "normal 11 Uhr"); Ist.Gleich(12.5, l.Umkehrzeit(P(Wesen.Waghalsig), 18.5, 5), "waghalsig halb eins"); Ist.Gleich(10.0, l.Umkehrzeit(P(Wesen.Vorsichtig), 18.5, 5), "vorsichtig 10 Uhr");
         Ist.Gleich(1.0, l.WieLangeWarten(7900, 5, 0), "auf 8.000 m eine Nacht mehr"); Ist.Gleich(2.0, l.WieLangeWarten(7900, 5, 2), "mit genug Sauerstoff zwei"); Ist.Gleich(0.0, l.WieLangeWarten(8500, 5, 5), "darüber gar nicht"); Ist.Gleich(2.0, l.WieLangeWarten(7000, 5), "darunter ein bis zwei Tage"); Ist.Gleich(1.0, l.WieLangeWarten(7000, 1), "nur, solange das Essen reicht"); Ist.Wahr(l.WieLangeWarten(7000, 1, 0, true) is null, "ist der Abstieg gefährlicher, bleibt man sitzen");
         Ist.Wahr(l.FreieHand(new Person { Vertraut = _ => 61 }, P(koennen: 6)) && !l.FreieHand(new Person { Vertraut = _ => 59 }, P(koennen: 6)) && !l.FreieHand(new Person { Vertraut = _ => 90 }, P(koennen: 5)) && !l.FreieHand(new Person { Wesen = Wesen.Kontrollierend, Vertraut = _ => 70 }, P(koennen: 6)) && l.FreieHand(new Person { Wesen = Wesen.Gelassen, Vertraut = _ => 52 }, P(koennen: 6)), "freie Hand");
     }

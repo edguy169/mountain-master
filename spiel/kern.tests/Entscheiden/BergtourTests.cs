@@ -82,8 +82,8 @@ public static class BergtourTests
     public static void Umkehrzeit_und_Absprache()
     {
         var L = Umkehrtouren.L.Value; Person P(Wesen w = 0, double vertrauen = 50) => new(5, 5, 5, 5, 5, 5, 5, 5, 5, 5) { Wesen = w, Vertraut = _ => vertrauen };
-        // Everest, 5 Stunden Abstieg, dunkel gegen 18:30: 12 Uhr, waghalsig 13, vorsichtig 11 (P177)
-        BewegungHilfe.Nahe(12, L.Umkehrzeit(P(), 18.5, 5), .01, "normal"); BewegungHilfe.Nahe(13, L.Umkehrzeit(P(Wesen.Waghalsig), 18.5, 5), .01, "waghalsig"); BewegungHilfe.Nahe(11, L.Umkehrzeit(P(Wesen.Vorsichtig), 18.5, 5), .01, "vorsichtig");
+        // Everest, 5 Stunden Abstieg, dunkel gegen 18:30: 11 Uhr, waghalsig halb eins, vorsichtig 10 (P177, Reserve seit EICHEN-B größer)
+        BewegungHilfe.Nahe(11, L.Umkehrzeit(P(), 18.5, 5), .01, "normal"); BewegungHilfe.Nahe(12.5, L.Umkehrzeit(P(Wesen.Waghalsig), 18.5, 5), .01, "waghalsig"); BewegungHilfe.Nahe(10, L.Umkehrzeit(P(Wesen.Vorsichtig), 18.5, 5), .01, "vorsichtig");
         Ist.Wahr(L.HaeltAbsprache(P(), null, Zielgewicht.Gross, 3) && L.HaeltAbsprache(P(), null, Zielgewicht.Gross, 1) && !L.HaeltAbsprache(P(), null, Zielgewicht.Traum, 1), "28 gegen 12, 27 und 35"); Ist.Wahr(!L.HaeltAbsprache(P(Wesen.Stur), null, Zielgewicht.Gross, .5), "Sture gehen weiter"); Ist.Wahr(L.HaeltAbsprache(P(Wesen.Treu | Wesen.Stur), P(), Zielgewicht.Traum, .5, leiterIstFreund: true), "Treue halten sich beim Freund immer daran");
     }
 

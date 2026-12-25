@@ -73,15 +73,33 @@ public sealed partial class Spielkern
     // ---- Eine Gruppe zusammenstellen ------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>
-    /// Hinunter geht es auf dem leichtesten Weg, wenn er am selben Gipfel endet. Hört er ein Stück daneben auf, wie an den großen Wänden im Yosemite, geht es im Moment auf der eigenen Route zurück (Liste der Blätter im Bericht). Gibt es keinen, auch.
+    /// Hinunter geht es auf dem leichtesten Weg, wenn er am selben Gipfel endet. Hört er bis zu 300 m daneben auf, wie an der Matterhorn-Nordwand, gehen sie zu Fuß hinüber. Sonst geht es auf der eigenen Route zurück, auch im Yosemite, wo auf den Etappenblättern der Weg oben fehlt (Liste im Bericht).
     /// </summary>
     private Weg Abstieg(Route auf)
     {
         var g = Gelaende!; Route? ab = null; int oben = auf.Felder[^1]; foreach (int nr in g.RoutenAmZiel(auf.Ziel)) { var r = g.Routen[nr]; if (r.LeichtesterWeg && r.Felder.Length > 1 && r.Felder[^1] == oben && (ab is null || r.LaengeM < ab.LaengeM)) ab = r; }
-        // Ist der eigene Weg nicht schwerer, gehen sie auf ihm zurück: Dort steht ihre Spur, und sie kennen jede Stelle (EICHEN-B). Vom Goûter-Weg gingen sonst alle durch den Eisbruch der Grands Mulets hinunter
-        if (ab is not null && Math.Max(auf.WertFels, auf.WertEis) <= Math.Max(ab.WertFels, ab.WertEis)) ab = auf;
+        // Ist der eigene Weg leicht (bis Wert 3) und nicht schwerer, gehen sie auf ihm zurück: Dort steht ihre Spur, und sie kennen jede Stelle (EICHEN-B). Vom Goûter-Weg gingen sonst alle durch den Eisbruch der Grands Mulets hinunter
+        if (ab is not null && Math.Max(auf.WertFels, auf.WertEis) is var wert && wert <= 3 && wert <= Math.Max(ab.WertFels, ab.WertEis)) ab = auf;
+        if (ab is null && Math.Max(auf.WertFels, auf.WertEis) >= Hinuebergehregeln.AbWert && ZuFussHinueber(auf) is { } felder) return Weg.Ueber(g, felder, Unterwegs.Regeln, Welt!.Jahr.Steht, "abstieg");
         return Weg.Auf(g, ab ?? auf, Unterwegs.Regeln, true, Welt!.Jahr.Steht);
     }
+
+    /// <summary>Vom Ausstieg ohne Kletterei hinüber zum leichtesten Weg und auf ihm hinunter, der kürzeste davon, null wenn es keinen gibt. ANNAHME: Weiter als so viele Meter zu Fuß geht niemand hinüber.</summary>
+    private int[]? ZuFussHinueber(Route auf)
+    {
+        var g = Gelaende!; int oben = auf.Felder[^1]; int[]? beste = null; double kurz = double.PositiveInfinity;
+        double Lang(int[] f) { double m = 0; for (int i = 1; i < f.Length; i++) { double x = (double)g.X[f[i]] - g.X[f[i - 1]], y = (double)g.Y[f[i]] - g.Y[f[i - 1]]; m += Math.Sqrt(x * x + y * y); } return m; }
+        foreach (int nr in g.RoutenAmZiel(auf.Ziel))
+        {
+            var r = g.Routen[nr]; if (!r.LeichtesterWeg || r.Felder.Length < 2 || Bewegung.Fussweg.Suche(g, oben, r.Felder[^1]) is not { Length: > 1 } weg) continue;
+            // Kommen sie unterwegs schon auf den Weg, gehen sie gleich dort hinunter
+            int treffer = Array.FindIndex(weg, f => Array.IndexOf(r.Felder, f) >= 0); var hin = weg[..(treffer + 1)]; if (hin.Skip(1).Any(f => Math.Max(g.Fels[f], g.Eis[f]) >= 3) || Lang(hin) > Hinuebergehregeln.HoechstensM) continue;
+            var ganz = hin.Concat(r.Felder[..Array.IndexOf(r.Felder, hin[^1])].Reverse()).ToArray(); double m = Lang(ganz); if (ganz.Length > 1 && m < kurz) (beste, kurz) = (ganz, m);
+        }
+        return beste;
+    }
+    /// <summary>Ab wann sich das Hinübergehen lohnt und wie weit, aus daten/fern... siehe dort.</summary>
+    private static class Hinuebergehregeln { public const int AbWert = 5; public const double HoechstensM = 300; }
 
     /// <summary>Was sie mitnehmen, kommt aus der Packliste der Route (P140). Gemeinsame Sachen trägt der Reihe nach jeder eine, das Gewicht wird nach Kraft verteilt.</summary>
     private Berggruppe Gruppe(IReadOnlyList<int> leute, Weg auf, Weg ab, DateOnly tag, Zielgewicht ziel, bool frei, bool kenntWeg, DateTime? beginn = null)
