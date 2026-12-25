@@ -54,7 +54,8 @@ def lauf():
             w = E.weigerung_aufloesen(g, e, wege[0], wege[1], sachen, ab, ms)
             x.append({'alle': 'AlleZusammen', 'teilen': 'Teilen', 'alle kehren um': 'AlleKehrenUm', 'zusammen das Ungefährlichste': 'ZusammenDasUngefaehrlichste %s' % w[1]}[w[0]])
         L.append(' '.join(x))
-    F = [z(E.findet_weg(o, b, h, w, n)) for o in (1, 5, 9) for b in (0, 5) for h in (1, 4) for w in WETTER for n in (False, True)] + [z(E.findet_vermissten(o, 5, k, h, w)) for o in (1, 5, 9) for k in (0, .4, 1) for h in (1, 6) for w in WETTER]
+    SUCHEN = WETTER + ('nebel',)                       # Wind und Nebel zusammen kennt die Vorlage nicht, beim Suchen zählt davon nur der Nebel (P176)
+    F = [z(E.findet_weg(o, b, h, w, n)) for o in (1, 5, 9) for b in (0, 5) for h in (1, 4) for w in SUCHEN for n in (False, True)] + [z(E.findet_vermissten(o, 5, k, h, w)) for o in (1, 5, 9) for k in (0, .4, 1) for h in (1, 6) for w in SUCHEN]
     return {'lagen': L, 'suchen': F}
 
 if __name__ == '__main__':

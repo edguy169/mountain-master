@@ -30,7 +30,7 @@ public sealed class BewegungProbe : IProbe
     {
         var g = Probenhilfe.Gelaende(Ort.Yosemite); var r = BewegungHilfe.Regeln; var et = r.Etappen;
         var routen = new JsonObject();
-        foreach (var x in g.Routen.Where(x => x.Felder.Length >= 2))
+        foreach (var x in g.Routen.Where(x => x.Felder.Length >= 2 && x.Pendel.Length == 0))          // das Pendeln (P346) kennt die Vorlage nicht
         {
             double summe = Weg.Glieder(g, x.Felder, 1).Sum(y => y.LaengeM);
             var roh = Weg.Glieder(g, x.Felder, x.LaengeM / Math.Max(1, summe)).Select(y => new Rohglied(y.LaengeM, y.Hoehenmeter, Math.Max(g.Fels[y.Feld], g.Eis[y.Feld]), Math.Max(g.StufeStein[y.Feld], Math.Max(g.StufeLawine[y.Feld], g.StufeSerac[y.Feld])),

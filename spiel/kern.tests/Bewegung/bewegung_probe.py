@@ -19,7 +19,7 @@ def routen():
     aus = {}
     for r in json.load(open(E.M + '/routen.json', encoding='utf8')):
         F = r['felder']
-        if len(F) < 2: continue
+        if len(F) < 2 or r.get('pendel'): continue          # das Pendeln (P346) kennt die Vorlage nicht
         P = [(C['x'][i], C['y'][i], C['z'][i]) for i in F]; D = [np.sqrt((a[0] - c[0]) ** 2 + (a[1] - c[1]) ** 2 + (a[2] - c[2]) ** 2) for a, c in zip(P, P[1:])]
         k = r['laenge_m'] / max(1, sum(D)); m = len(F)
         f = [(float(((D[i - 1] / 2 if i else 0) + (D[i] / 2 if i < m - 1 else 0)) * k), (P[min(i + 1, m - 1)][2] - P[max(i - 1, 0)][2]) / 2, max(C['fels'][j], C['eis'][j]),
