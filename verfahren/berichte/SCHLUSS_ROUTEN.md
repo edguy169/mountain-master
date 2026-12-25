@@ -60,6 +60,9 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 | [x] | massiv_168_panmah_muztagh | 0 | 0 | 0 | 0 | 0 | unverändert |
 | [x] | massiv_182_hispar_muztagh_kunyang_chhish | 1 | 0 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_197_academy_of_sciences_range | 7 | 0 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_71_pyrenaeen_mallos_de_riglos | 0 | 0 | 0 | 0 | 0 | unverändert |
+| [x] | massiv_75_north_cascades_early_winters_spires | 0 | 0 | 0 | 0 | 0 | unverändert |
+| [x] | massiv_78_kanadische_rockies_north_twin_peak | 5 | 0 | 0 | 0 | 0 | ja, ja |
 
 ## Behalten wie vorher oder nachzusehen
 
@@ -110,3 +113,6 @@ Fertig, 145 Karten, siehe `SCHLUSS_ROUTEN_WELT.md`.
 - massiv_168_panmah_muztagh, Südwestsporn, Westgrat und Westgipfel (Erstbesteigung 1977): Pendel Pendel nicht eingesetzt, kein Platz auf rund 7200 m
 - massiv_168_panmah_muztagh, Südpfeiler und Gipfelwand (Huber, Stöcker, Wolf 2001): Pendel Pendel nicht eingesetzt, kein Platz auf rund 7180 m
 - massiv_182_hispar_muztagh_kunyang_chhish, Südwand und Südgrat (Polen 1971, Erstbesteigung): Pendel Pendel nicht eingesetzt, kein Platz auf rund 7300 m
+- massiv_71_pyrenaeen_mallos_de_riglos, Directa a la Visera: Pendel Pendel nicht eingesetzt, kein Platz auf rund 840 m
+- massiv_75_north_cascades_early_winters_spires, Südturm, Lower East Buttress zur Südostwand: Pendel Pendel nicht eingesetzt, kein Platz auf rund 2190 m
+- massiv_78_kanadische_rockies_north_twin_peak, House-Prezelj, Nordwand (Variante zu Lowe-Jones): Pendel Pendel nicht eingesetzt, kein Platz auf rund 2320 m
