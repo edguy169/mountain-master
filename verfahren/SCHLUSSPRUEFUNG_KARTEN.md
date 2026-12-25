@@ -45,3 +45,14 @@ Vom Auftraggeber am 25.12.2026 gewünscht: alles sammeln und in einem Rutsch erl
 - [x] Hakenwerte in der Recherche: 273 Abschnitte nannten die Zahl der Haken statt der Stufe 0 bis 4, berichtigt (Regel nach A-Grad, sonst Art der Stelle). In die Karten kommen sie mit dem Nachtragen der Routen: 05, 74, 81, 88, 99, 104, 108, 113, 125, 130, 199, 248.
 - [ ] Bhutan, Hochträger: `Hochtraeger.cs`, Liste `Herkunft`, nach der Coding-Pause.
 - [ ] Zacken, Lagen, Pendel, Bilder: Reihenfolge oben.
+
+## Bilder, Lagen, Orte und Nachbarn (25.12.2026)
+
+- [x] **Leere Rechtecke im Satellitenbild:** alle 320 Karten mit `programm/bild_leer_suchen.py` abgesucht. Neu gebaut sind 118.1 Huayna Potosí (75 km² leer) und 205.1 Mount Lucania (51 km²). Nur das Bild gefüllt an 2.2 K2 und 8.1 Dhaulagiri (schmale Streifen). Sonst sind die dunklen Stellen Seen, Meer und Schatten.
+- [x] **Lagen in den alten Karten:** alle Funde aus `BP.md` durchgesehen, Stand je Karte in `berichte/SCHLUSS_LAGEN.md`. El Capitan war neben der Nose wirklich links und rechts vertauscht, 165 Punkte in 34 Routen sind versetzt. In die Karten kommen die Linien mit dem Nachrechnen der Routen.
+- [x] **Hütten und Pässe in den Karten:** 1.1, 1.2, 2.2, 3.1, 3.2, 3.3 und 127.1.
+- [x] **Nachbarn:** 2.1, 2.3, 2.5, 3.2 und 134.1.
+- [ ] 43.1 mit 43.2 und 173.1 mit 173.2 stehen als Nachbarn in der Liste, ihre Gebiete berühren sich aber nicht. Eintragen geht dort nicht. Vorschlag: die Nachbarschaft in `daten/karten.json` streichen.
+- [ ] 205.1: Der Süden des Bilds stammt aus dem Winter (blaue Schatten), der Norden aus dem Sommer. Man sieht eine Kante. Vorschlag: später mit Sommeraufnahmen neu.
+- [ ] 8.1 Dhaulagiri: Unter dem gefüllten Streifen (120 m breit) gilt der Boden der Felder noch als Fels oder Geröll, auch wo Schnee liegt.
+
