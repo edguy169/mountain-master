@@ -16,6 +16,8 @@ Beginn 24.12.2026, 22:20 Uhr. Eine Zeile je fertige Karte, laufend ergänzt. Dre
 | 101.1 Tafelberg bei Kapstadt | 102,7 | 37.579 | 13, 2 | 7,0 | ja, ja | Gipfel 1,2 km nach Osten auf Maclear's Beacon gerückt, Platteklip Gorge auf den Weg der Landkarte gelegt, obere Seilbahnstation rund 90 m nach innen auf das Plateau gerückt. | Wände aus groben Höhen steiler geformt, Bänder und Kletterrouten am Westende, Gesteinsgrenzen nach Höhe und die Waldgrenze geschätzt. |
 | 237.1 Rwenzori | 291,2 | 88.209 | 31, 14 | 21,1 | ja, ja | Mount Baker in der Kartenliste um 2,7 km auf den Edward Peak gerückt, Margherita, Speke, Emin, Gessi und Luigi di Savoia auf die Spitzen im Gelände (Emin und Gessi liegen auf der Landkarte rund 400 m daneben), die Wegpunkte der Routen mit verschoben. | Alexandra Peak fehlt in den groben Höhen und ist am Punkt der Landkarte nachgeformt, Verlauf der Routen geschätzt, Gletscher nach Archiv, Gestein überall Gneis, Baumgrenze 3.800 m und Schneegrenze 4.700 m geschätzt. |
 | 214.1 Guiana Highlands | 154,9 | 36.785 | 8, 2 | 11,1 | ja, ja | Gipfel auf Maverick Rock am Südwestrand des Plateaus gelegt (6,4 km neben der Kartenliste), Lager und Rampe nach OpenStreetMap, Kletterrouten rund 700 m nach Norden an den echten Bug und an die Ostwand gerückt. | Plateau um 440 m angehoben und sein Umriss aus dem Satellitenbild genommen, Wandfuß im Norden und Osten bei rund 2.100 m, Höhen der Rampe und Abstände der Kletterrouten geschätzt. |
+| 103.1 Cederberg | 164,4 | 30.426 | 11, 2 | 8,3 | ja, ja | Normalweg am Tafelberg auf die Südostseite über den Sattel am Spout gelegt (Recherche hatte ihn im Nordwesten), Normalweg am Sneeuberg auf die Wege der Landkarte, The Spout, Spout-Höhle und Sattel nach OpenStreetMap gerückt, Central Direct gerade durch die Wand gelegt. | Gipfelwand des Tafelbergs steiler geformt und The Spout als einfacher Turm von 1.964 m gebaut, Lage der neun Kletterrouten geschätzt, Buschland steht als Wiese. |
+| 98.1 Drakensberg, Mont-aux-Sources | 100,3 | 24.254 | 4, 2 | 8,3 | ja, ja | Mont-aux-Sources in der Kartenliste um 1,9 km auf den Gipfel der Landkarte gerückt, Parkplatz, Weg am Sentinel, Kettenleitern (rund 500 m) und die Rinne nach OpenStreetMap gesetzt, die beiden Wandrouten auf die Wand gelegt. | Senkrechte Wände aus groben Höhen nachgeformt, Devil's Tooth steht nur als Name da, Eastern Buttress und ihre Höhe geschätzt, Sandstein unter 1.900 m, Wald nur bis 1.700 m, keine Lawinen. |
 
 ## Hängt
 
@@ -28,6 +30,8 @@ Bisher keine.
 - 97.1 Mount Kenya: genaue Spitze des Batian (die Landkarte hat dort keinen Punkt) und die Größe des Lewisgletschers, im Archiv ist er größer als heute.
 - 237.1 Rwenzori: Form des Alexandra Peak, in den groben Höhen fehlt er. Er ist geschätzt nachgeformt und wirkt zu spitz.
 - 214.1 Roraima: Höhe von Wandfuß und Hang im Norden und Osten. Die freien Höhen zeigen das Plateau 440 m zu niedrig, es ist nach Satellitenbild und bekannten Höhen geformt.
+- 103.1 Cederberg: fünf Kletterrouten am linken Ende der Tafelbergwand laufen an einem Punkt zusammen. Genauer Verlauf fehlt in der Recherche. Gehört zu den Knicken, die am Ende in einem Rutsch geprüft werden.
+- 98.1 Mont-aux-Sources: Lage und Höhe der Eastern Buttress sind geschätzt (3.009 m). Die Nadel Devil's Tooth steht nur als Name da. Die Querung der Park-Ross-Variante ist zackig.
 
 ## Alte Karte Wadi Rum
 

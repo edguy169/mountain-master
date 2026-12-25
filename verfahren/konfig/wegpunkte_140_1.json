@@ -1,0 +1,2107 @@
+{
+ "stand": "gerechnet von lagen.py rechnen",
+ "routen": {
+  "MM_NEU_HANUMAN_TIBBA_NORDGRAT": [
+   {
+    "name": "Basislager Beas Kund",
+    "lat": 32.360545,
+    "lon": 77.081403,
+    "z": 3555,
+    "genau": "ca"
+   },
+   {
+    "name": null,
+    "lat": 32.359841,
+    "lon": 77.080325,
+    "z": 3607,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.358959,
+    "lon": 77.079136,
+    "z": 3625,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.358967,
+    "lon": 77.078605,
+    "z": 3633,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.358529,
+    "lon": 77.077851,
+    "z": 3643,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.358363,
+    "lon": 77.076997,
+    "z": 3656,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.357744,
+    "lon": 77.076239,
+    "z": 3674,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.357853,
+    "lon": 77.075073,
+    "z": 3696,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.357872,
+    "lon": 77.073904,
+    "z": 3707,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.358074,
+    "lon": 77.072634,
+    "z": 3728,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.358093,
+    "lon": 77.071465,
+    "z": 3747,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.358112,
+    "lon": 77.070297,
+    "z": 3767,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.358133,
+    "lon": 77.069023,
+    "z": 3791,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.357701,
+    "lon": 77.067844,
+    "z": 3817,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.35772,
+    "lon": 77.066676,
+    "z": 3843,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.357455,
+    "lon": 77.066351,
+    "z": 3852,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.357478,
+    "lon": 77.06497,
+    "z": 3889,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.357502,
+    "lon": 77.063483,
+    "z": 3933,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.357527,
+    "lon": 77.061996,
+    "z": 3983,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.357551,
+    "lon": 77.060509,
+    "z": 4039,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.357575,
+    "lon": 77.059022,
+    "z": 4104,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.357599,
+    "lon": 77.057535,
+    "z": 4182,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.357423,
+    "lon": 77.057318,
+    "z": 4199,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.357445,
+    "lon": 77.055937,
+    "z": 4279,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.357268,
+    "lon": 77.055721,
+    "z": 4301,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.357374,
+    "lon": 77.054767,
+    "z": 4390,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.35739,
+    "lon": 77.053811,
+    "z": 4498,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.356684,
+    "lon": 77.052839,
+    "z": 4569,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.355888,
+    "lon": 77.051865,
+    "z": 4641,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.355813,
+    "lon": 77.050907,
+    "z": 4700,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.354929,
+    "lon": 77.049824,
+    "z": 4820,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.354747,
+    "lon": 77.049926,
+    "z": 4841,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.354399,
+    "lon": 77.049175,
+    "z": 4907,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Solang-Pass (Bruce-Pass)",
+    "lat": 32.353865,
+    "lon": 77.048738,
+    "z": 4970,
+    "genau": "ca"
+   },
+   {
+    "name": null,
+    "lat": 32.353594,
+    "lon": 77.048732,
+    "z": 4972,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.353064,
+    "lon": 77.048082,
+    "z": 5040,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.352793,
+    "lon": 77.048076,
+    "z": 5031,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.352176,
+    "lon": 77.047212,
+    "z": 5067,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.35138,
+    "lon": 77.046238,
+    "z": 5159,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.350756,
+    "lon": 77.045799,
+    "z": 5209,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.349769,
+    "lon": 77.045458,
+    "z": 5286,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.349057,
+    "lon": 77.044911,
+    "z": 5349,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.348335,
+    "lon": 77.044894,
+    "z": 5366,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.347614,
+    "lon": 77.044878,
+    "z": 5398,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.347077,
+    "lon": 77.044654,
+    "z": 5433,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.346191,
+    "lon": 77.043677,
+    "z": 5504,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.345306,
+    "lon": 77.042595,
+    "z": 5620,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.344408,
+    "lon": 77.042362,
+    "z": 5689,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Biwakhöhle unter der Wechte",
+    "lat": 32.343704,
+    "lon": 77.041284,
+    "z": 5750,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 32.342889,
+    "lon": 77.041478,
+    "z": 5863,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.342445,
+    "lon": 77.041044,
+    "z": 5930,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Hanuman Tibba",
+    "lat": 32.341994,
+    "lon": 77.041033,
+    "z": 5982,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_HANUMAN_TIBBA_SUEDOSTGRAT": [
+   {
+    "name": "Basislager Beas Kund",
+    "lat": 32.360545,
+    "lon": 77.081403,
+    "z": 3555,
+    "genau": "ca"
+   },
+   {
+    "name": null,
+    "lat": 32.360559,
+    "lon": 77.080554,
+    "z": 3603,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.35985,
+    "lon": 77.079794,
+    "z": 3618,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.358586,
+    "lon": 77.079871,
+    "z": 3615,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.357324,
+    "lon": 77.079842,
+    "z": 3615,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.35714,
+    "lon": 77.08005,
+    "z": 3612,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.356509,
+    "lon": 77.080036,
+    "z": 3612,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.355798,
+    "lon": 77.079382,
+    "z": 3618,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.354997,
+    "lon": 77.078726,
+    "z": 3621,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.354276,
+    "lon": 77.07871,
+    "z": 3620,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.353569,
+    "lon": 77.077844,
+    "z": 3620,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.352577,
+    "lon": 77.077821,
+    "z": 3623,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.351584,
+    "lon": 77.077904,
+    "z": 3621,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.350613,
+    "lon": 77.076607,
+    "z": 3640,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.349715,
+    "lon": 77.076374,
+    "z": 3656,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.348727,
+    "lon": 77.076139,
+    "z": 3672,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.348283,
+    "lon": 77.075704,
+    "z": 3695,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.347562,
+    "lon": 77.075688,
+    "z": 3719,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.347286,
+    "lon": 77.076,
+    "z": 3707,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.346565,
+    "lon": 77.075984,
+    "z": 3731,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.345766,
+    "lon": 77.075222,
+    "z": 3799,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.345315,
+    "lon": 77.075211,
+    "z": 3825,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.345138,
+    "lon": 77.074995,
+    "z": 3850,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.344143,
+    "lon": 77.075185,
+    "z": 3880,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.343331,
+    "lon": 77.075166,
+    "z": 3920,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.34252,
+    "lon": 77.075147,
+    "z": 3961,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.341814,
+    "lon": 77.074175,
+    "z": 4061,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.341383,
+    "lon": 77.072997,
+    "z": 4175,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.340501,
+    "lon": 77.071808,
+    "z": 4360,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.339528,
+    "lon": 77.070617,
+    "z": 4524,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Tentu-Pass",
+    "lat": 32.338647,
+    "lon": 77.069322,
+    "z": 4725,
+    "genau": "ca"
+   },
+   {
+    "name": null,
+    "lat": 32.338198,
+    "lon": 77.069206,
+    "z": 4798,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.337576,
+    "lon": 77.068661,
+    "z": 4918,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336869,
+    "lon": 77.067795,
+    "z": 5027,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336068,
+    "lon": 77.067139,
+    "z": 5120,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.335617,
+    "lon": 77.067129,
+    "z": 5120,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.335087,
+    "lon": 77.066479,
+    "z": 5117,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.335093,
+    "lon": 77.066055,
+    "z": 5115,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.334651,
+    "lon": 77.065514,
+    "z": 5103,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.334672,
+    "lon": 77.064239,
+    "z": 5101,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.334407,
+    "lon": 77.063915,
+    "z": 5096,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.334423,
+    "lon": 77.062959,
+    "z": 5080,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.33444,
+    "lon": 77.061897,
+    "z": 5079,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hochlager am Wandfuß",
+    "lat": 32.334903,
+    "lon": 77.061164,
+    "z": 5120,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 32.335362,
+    "lon": 77.060643,
+    "z": 5134,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.335385,
+    "lon": 77.059263,
+    "z": 5150,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.335317,
+    "lon": 77.05788,
+    "z": 5170,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.33534,
+    "lon": 77.0565,
+    "z": 5186,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.335362,
+    "lon": 77.055119,
+    "z": 5186,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.335385,
+    "lon": 77.053739,
+    "z": 5191,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.335407,
+    "lon": 77.052358,
+    "z": 5225,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336056,
+    "lon": 77.051311,
+    "z": 5240,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336165,
+    "lon": 77.050145,
+    "z": 5244,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336626,
+    "lon": 77.049518,
+    "z": 5257,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336723,
+    "lon": 77.049095,
+    "z": 5266,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.33755,
+    "lon": 77.048157,
+    "z": 5330,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.337562,
+    "lon": 77.047414,
+    "z": 5364,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Südostgrat Mitte",
+    "lat": 32.337302,
+    "lon": 77.046771,
+    "z": 5420,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 32.338025,
+    "lon": 77.046681,
+    "z": 5468,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.338668,
+    "lon": 77.045952,
+    "z": 5530,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.339209,
+    "lon": 77.045964,
+    "z": 5560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.339939,
+    "lon": 77.045449,
+    "z": 5635,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.340672,
+    "lon": 77.044722,
+    "z": 5705,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.340955,
+    "lon": 77.043985,
+    "z": 5741,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.341149,
+    "lon": 77.043139,
+    "z": 5776,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.341516,
+    "lon": 77.042722,
+    "z": 5791,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.341528,
+    "lon": 77.041979,
+    "z": 5871,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Hanuman Tibba",
+    "lat": 32.341994,
+    "lon": 77.041033,
+    "z": 5982,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_HANUMAN_TIBBA_LEICHTESTER_WEG": [
+   {
+    "name": "Basislager Beas Kund",
+    "lat": 32.360545,
+    "lon": 77.081403,
+    "z": 3555,
+    "genau": "ca"
+   },
+   {
+    "name": null,
+    "lat": 32.360559,
+    "lon": 77.080554,
+    "z": 3603,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.35985,
+    "lon": 77.079794,
+    "z": 3618,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.358586,
+    "lon": 77.079871,
+    "z": 3615,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.357324,
+    "lon": 77.079842,
+    "z": 3615,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.35714,
+    "lon": 77.08005,
+    "z": 3612,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.356509,
+    "lon": 77.080036,
+    "z": 3612,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.355798,
+    "lon": 77.079382,
+    "z": 3618,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.354999,
+    "lon": 77.07862,
+    "z": 3621,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.354278,
+    "lon": 77.078604,
+    "z": 3620,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.353569,
+    "lon": 77.077844,
+    "z": 3620,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.352577,
+    "lon": 77.077821,
+    "z": 3623,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.351584,
+    "lon": 77.077904,
+    "z": 3621,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.350613,
+    "lon": 77.076607,
+    "z": 3640,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.349715,
+    "lon": 77.076374,
+    "z": 3656,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.348727,
+    "lon": 77.076139,
+    "z": 3672,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.348283,
+    "lon": 77.075704,
+    "z": 3695,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.347562,
+    "lon": 77.075688,
+    "z": 3719,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.347286,
+    "lon": 77.076,
+    "z": 3707,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.346565,
+    "lon": 77.075984,
+    "z": 3731,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.345766,
+    "lon": 77.075222,
+    "z": 3799,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.345138,
+    "lon": 77.074995,
+    "z": 3850,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.343872,
+    "lon": 77.075178,
+    "z": 3890,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.34261,
+    "lon": 77.07515,
+    "z": 3956,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.341816,
+    "lon": 77.074069,
+    "z": 4067,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.341471,
+    "lon": 77.073105,
+    "z": 4157,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.340589,
+    "lon": 77.071916,
+    "z": 4344,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.339528,
+    "lon": 77.070617,
+    "z": 4524,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Tentu-Pass",
+    "lat": 32.338647,
+    "lon": 77.069322,
+    "z": 4725,
+    "genau": "ca"
+   },
+   {
+    "name": null,
+    "lat": 32.339015,
+    "lon": 77.068906,
+    "z": 4725,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.339024,
+    "lon": 77.068375,
+    "z": 4767,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.338847,
+    "lon": 77.068158,
+    "z": 4791,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.338948,
+    "lon": 77.067523,
+    "z": 4857,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.338682,
+    "lon": 77.067199,
+    "z": 4889,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.337961,
+    "lon": 77.067182,
+    "z": 4947,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.337151,
+    "lon": 77.067058,
+    "z": 5033,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hochlager am Wandfuß",
+    "lat": 32.336531,
+    "lon": 77.066406,
+    "z": 5120,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 32.33626,
+    "lon": 77.0664,
+    "z": 5141,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336089,
+    "lon": 77.065865,
+    "z": 5170,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336553,
+    "lon": 77.065026,
+    "z": 5202,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336572,
+    "lon": 77.063857,
+    "z": 5225,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336944,
+    "lon": 77.063229,
+    "z": 5219,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336956,
+    "lon": 77.062485,
+    "z": 5221,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.33742,
+    "lon": 77.061646,
+    "z": 5206,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.337439,
+    "lon": 77.060478,
+    "z": 5202,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336909,
+    "lon": 77.059828,
+    "z": 5174,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336744,
+    "lon": 77.058869,
+    "z": 5175,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336481,
+    "lon": 77.058438,
+    "z": 5177,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336505,
+    "lon": 77.056951,
+    "z": 5196,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336529,
+    "lon": 77.055464,
+    "z": 5202,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336555,
+    "lon": 77.053871,
+    "z": 5208,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336579,
+    "lon": 77.052385,
+    "z": 5241,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336604,
+    "lon": 77.050898,
+    "z": 5251,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336629,
+    "lon": 77.049305,
+    "z": 5260,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.33755,
+    "lon": 77.048157,
+    "z": 5330,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.337562,
+    "lon": 77.047414,
+    "z": 5364,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Südostgrat Mitte",
+    "lat": 32.337302,
+    "lon": 77.046771,
+    "z": 5420,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 32.338025,
+    "lon": 77.046681,
+    "z": 5468,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.338668,
+    "lon": 77.045952,
+    "z": 5530,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.339209,
+    "lon": 77.045964,
+    "z": 5560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.339939,
+    "lon": 77.045449,
+    "z": 5635,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.340672,
+    "lon": 77.044722,
+    "z": 5705,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.340955,
+    "lon": 77.043985,
+    "z": 5741,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.341149,
+    "lon": 77.043139,
+    "z": 5776,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.341516,
+    "lon": 77.042722,
+    "z": 5791,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.341528,
+    "lon": 77.041979,
+    "z": 5871,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Hanuman Tibba",
+    "lat": 32.341994,
+    "lon": 77.041033,
+    "z": 5982,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_HANUMAN_TIBBA_ABSTIEG": [
+   {
+    "name": "Basislager Beas Kund",
+    "lat": 32.360545,
+    "lon": 77.081403,
+    "z": 3555,
+    "genau": "ca"
+   },
+   {
+    "name": null,
+    "lat": 32.360559,
+    "lon": 77.080554,
+    "z": 3603,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.35985,
+    "lon": 77.079794,
+    "z": 3618,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.358586,
+    "lon": 77.079871,
+    "z": 3615,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.357324,
+    "lon": 77.079842,
+    "z": 3615,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.35714,
+    "lon": 77.08005,
+    "z": 3612,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.356509,
+    "lon": 77.080036,
+    "z": 3612,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.355798,
+    "lon": 77.079382,
+    "z": 3618,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.354999,
+    "lon": 77.07862,
+    "z": 3621,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.354278,
+    "lon": 77.078604,
+    "z": 3620,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.353569,
+    "lon": 77.077844,
+    "z": 3620,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.352577,
+    "lon": 77.077821,
+    "z": 3623,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.351584,
+    "lon": 77.077904,
+    "z": 3621,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.350613,
+    "lon": 77.076607,
+    "z": 3640,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.349715,
+    "lon": 77.076374,
+    "z": 3656,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.348727,
+    "lon": 77.076139,
+    "z": 3672,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.348283,
+    "lon": 77.075704,
+    "z": 3695,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.347562,
+    "lon": 77.075688,
+    "z": 3719,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.347286,
+    "lon": 77.076,
+    "z": 3707,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.346565,
+    "lon": 77.075984,
+    "z": 3731,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.345766,
+    "lon": 77.075222,
+    "z": 3799,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.345138,
+    "lon": 77.074995,
+    "z": 3850,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.343872,
+    "lon": 77.075178,
+    "z": 3890,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.34261,
+    "lon": 77.07515,
+    "z": 3956,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.341816,
+    "lon": 77.074069,
+    "z": 4067,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.341471,
+    "lon": 77.073105,
+    "z": 4157,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.340589,
+    "lon": 77.071916,
+    "z": 4344,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.339528,
+    "lon": 77.070617,
+    "z": 4524,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Tentu-Pass",
+    "lat": 32.338647,
+    "lon": 77.069322,
+    "z": 4725,
+    "genau": "ca"
+   },
+   {
+    "name": null,
+    "lat": 32.339015,
+    "lon": 77.068906,
+    "z": 4725,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.339024,
+    "lon": 77.068375,
+    "z": 4767,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.338847,
+    "lon": 77.068158,
+    "z": 4791,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.338948,
+    "lon": 77.067523,
+    "z": 4857,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.338682,
+    "lon": 77.067199,
+    "z": 4889,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.337961,
+    "lon": 77.067182,
+    "z": 4947,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.337151,
+    "lon": 77.067058,
+    "z": 5033,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hochlager am Wandfuß",
+    "lat": 32.336531,
+    "lon": 77.066406,
+    "z": 5120,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 32.33626,
+    "lon": 77.0664,
+    "z": 5141,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336089,
+    "lon": 77.065865,
+    "z": 5170,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336553,
+    "lon": 77.065026,
+    "z": 5202,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336572,
+    "lon": 77.063857,
+    "z": 5225,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336944,
+    "lon": 77.063229,
+    "z": 5219,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336956,
+    "lon": 77.062485,
+    "z": 5221,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.33742,
+    "lon": 77.061646,
+    "z": 5206,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.337439,
+    "lon": 77.060478,
+    "z": 5202,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336909,
+    "lon": 77.059828,
+    "z": 5174,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336744,
+    "lon": 77.058869,
+    "z": 5175,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336481,
+    "lon": 77.058438,
+    "z": 5177,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336505,
+    "lon": 77.056951,
+    "z": 5196,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336529,
+    "lon": 77.055464,
+    "z": 5202,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336555,
+    "lon": 77.053871,
+    "z": 5208,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336579,
+    "lon": 77.052385,
+    "z": 5241,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336604,
+    "lon": 77.050898,
+    "z": 5251,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.336629,
+    "lon": 77.049305,
+    "z": 5260,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.33755,
+    "lon": 77.048157,
+    "z": 5330,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.337562,
+    "lon": 77.047414,
+    "z": 5364,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Südostgrat Mitte",
+    "lat": 32.337302,
+    "lon": 77.046771,
+    "z": 5420,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 32.338025,
+    "lon": 77.046681,
+    "z": 5468,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.338668,
+    "lon": 77.045952,
+    "z": 5530,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.339209,
+    "lon": 77.045964,
+    "z": 5560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.339939,
+    "lon": 77.045449,
+    "z": 5635,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.340672,
+    "lon": 77.044722,
+    "z": 5705,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.340955,
+    "lon": 77.043985,
+    "z": 5741,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.341149,
+    "lon": 77.043139,
+    "z": 5776,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.341516,
+    "lon": 77.042722,
+    "z": 5791,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.341528,
+    "lon": 77.041979,
+    "z": 5871,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Hanuman Tibba",
+    "lat": 32.341994,
+    "lon": 77.041033,
+    "z": 5982,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_HANUMAN_TIBBA_NORTH_FACE": [
+   {
+    "name": "Fuß der Nordwand",
+    "lat": 32.349795,
+    "lon": 77.043865,
+    "z": 5215,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 32.348633,
+    "lon": 77.043201,
+    "z": 5215,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.348092,
+    "lon": 77.043189,
+    "z": 5215,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.347293,
+    "lon": 77.042427,
+    "z": 5215,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 32.346577,
+    "lon": 77.042093,
+    "z": 5355,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nordwand Mitte",
+    "lat": 32.345863,
+    "lon": 77.041651,
+    "z": 5470,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 32.344784,
+    "lon": 77.041415,
+    "z": 5569,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Obere Nordwand",
+    "lat": 32.343704,
+    "lon": 77.041284,
+    "z": 5750,
+    "genau": "geschätzt"
+   }
+  ]
+ },
+ "orte": {
+  "Basislager Beas Kund|3555": [
+   32.360545,
+   77.081403
+  ],
+  "Hanuman Tibba|5982": [
+   32.342166,
+   77.041568
+  ],
+  "Solang-Pass (Bruce-Pass)|4970": [
+   32.353865,
+   77.048738
+  ],
+  "Tentu-Pass|4725": [
+   32.338647,
+   77.069322
+  ]
+ }
+}

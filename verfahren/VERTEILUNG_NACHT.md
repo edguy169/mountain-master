@@ -135,7 +135,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 252.1 Northern Patagonian Icefield, Monte San Lorenzo, 113 km²
 - [x] 253.1 Northern Patagonian Icefield, Monte San Valentín, 113 km²
 - [x] 211.1 Cordillera Darwin, Monte Sarmiento, 113 km²
-- [ ] 212.1 Cordillera Darwin, Monte Darwin, 113 km², Gipfel weit weg: Monte Darwin 15,6 km
+- [x] 212.1 Cordillera Darwin, Monte Darwin, 113 km², Gipfel weit weg: Monte Darwin 15,6 km
 - [ ] 213.1 Cordillera Darwin, Monte Italia, 113 km²
 - [ ] 91.1 Bariloche mit Frey, Cerro Catedral, 113 km²
 - [x] 92.1 Bariloche mit Frey, Tronador, 113 km²
@@ -223,12 +223,12 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 164.1 Damaraland / Spitzkoppe, 113 km²
 - [x] 155.1 Warrumbungles, 123 km²
 - [ ] 299.1 Hoggar / Ahaggar, 113 km²
-- [ ] 103.1 Cederberg, 250 km²
+- [x] 103.1 Cederberg, 250 km²
 - [x] 101.1 Tafelberg bei Kapstadt, 113 km²
 - [ ] 186.1 Hell’s Gate, Felsen
 - [ ] 257.1 Ndoto Mountains, 113 km²
 - [x] 97.1 Mount Kenya, 134 km²
-- [ ] 98.1 Drakensberg, Mont-aux-Sources, 113 km², Gipfel weit weg: Mont-aux-Sources 1,9 km
+- [x] 98.1 Drakensberg, Mont-aux-Sources, 113 km², Gipfel weit weg: Mont-aux-Sources 1,9 km
 - [ ] 99.1 Drakensberg, Giant's Castle, 382 km²
 - [ ] 100.1 Drakensberg, Champagne Castle, 113 km²
 - [x] 237.1 Rwenzori, 283 km², Gipfel weit weg: Mount Baker 2,7 km
@@ -352,7 +352,7 @@ Er steht im Auftrag des Auftraggebers. Als eine Zeile `Authorization: Bearer <Sc
 - [x] 251.1 Kongur Shan, Muztagh Ata, 113 km²
 - [ ] 250.1 Kongur Tagh, 221 km²
 - [x] 139.1 Himachal Himalaya, Indrasan, 141 km²
-- [ ] 140.1 Himachal Himalaya, Hanuman Tibba, 113 km²
+- [x] 140.1 Himachal Himalaya, Hanuman Tibba, 113 km²
 
 ## Liste N, Himalaya und China
 

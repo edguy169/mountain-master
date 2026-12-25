@@ -119,7 +119,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 252.1 Northern Patagonian Icefield, Monte San Lorenzo | 1 | 113 | Copernicus 30 m |
 | [x] | 253.1 Northern Patagonian Icefield, Monte San Valentín | 1 | 113 | Copernicus 30 m |
 | [x] | 211.1 Cordillera Darwin, Monte Sarmiento | 1 | 113 | Copernicus 30 m |
-| [ ] | 212.1 Cordillera Darwin, Monte Darwin | 1 | 113 | Copernicus 30 m |
+| [x] | 212.1 Cordillera Darwin, Monte Darwin | 1 | 113 | Copernicus 30 m |
 | [ ] | 213.1 Cordillera Darwin, Monte Italia | 1 | 113 | Copernicus 30 m |
 | [ ] | 91.1 Bariloche mit Frey, Cerro Catedral | 1 | 113 | Copernicus 30 m |
 | [x] | 92.1 Bariloche mit Frey, Tronador | 1 | 113 | Copernicus 30 m |
@@ -205,7 +205,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 164.1 Damaraland / Spitzkoppe | 1 | 113 | Copernicus 30 m |
 | [x] | 155.1 Warrumbungles | 2 | 123 | Copernicus 30 m |
 | [ ] | 299.1 Hoggar / Ahaggar | 1 | 113 | Copernicus 30 m |
-| [ ] | 103.1 Cederberg | 2 | 250 | Copernicus 30 m |
+| [x] | 103.1 Cederberg | 2 | 250 | Copernicus 30 m |
 | [x] | 101.1 Tafelberg bei Kapstadt | 1 | 113 | Copernicus 30 m |
 | [ ] | 186.1 Hell’s Gate | 1 | Felsen | Copernicus 30 m |
 | [ ] | 257.1 Ndoto Mountains | 1 | 113 | Copernicus 30 m |
@@ -338,7 +338,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | | Karte | Ziele | km² | Höhen |
 |---|---|---|---|---|
 | [x] | 97.1 Mount Kenya | 4 | 134 | Copernicus 30 m |
-| [ ] | 98.1 Drakensberg, Mont-aux-Sources | 1 | 113 | Copernicus 30 m |
+| [x] | 98.1 Drakensberg, Mont-aux-Sources | 1 | 113 | Copernicus 30 m |
 | [ ] | 99.1 Drakensberg, Giant's Castle | 2 | 382 | Copernicus 30 m |
 | [ ] | 100.1 Drakensberg, Champagne Castle | 1 | 113 | Copernicus 30 m |
 | [x] | 237.1 Rwenzori | 7 | 283 | Copernicus 30 m |
@@ -367,7 +367,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 136.1 Qionglai Mountains | 6 | 352 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 138.1 Batura Muztagh | 4 | 361 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 139.1 Himachal Himalaya, Indrasan | 2 | 141 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
-| [ ] | 140.1 Himachal Himalaya, Hanuman Tibba | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
+| [x] | 140.1 Himachal Himalaya, Hanuman Tibba | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 144.1 Kashmir Himalaya, Nun | 2 | 170 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 145.1 Kishtwar | 7 | 1355 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 199.1 Pamir-Alai | 2 | 233 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |

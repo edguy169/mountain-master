@@ -9,6 +9,7 @@ Eine Zeile je Karte, laufend ergänzt.
 | 251.1 Kongur Shan, Muztagh Ata | 257 km² (Liste 113) | 66.363 | 6, 2 | 14,5 | ja, ja | 7 Punkte vom Programm gesetzt, im Mittel 227 m, Gipfel 290 m gerückt | Linien vom Programm gelegt, geschätzt. Südgrat 2005 von Hand angesehen, kommt über das Becken südlich des Gipfels. Karte größer als die Liste (Westhänge bis ins Tal). Gneis |
 | 144.1 Kashmir Himalaya, Nun | 169 km² (Liste 170) | 53.768 | 11, 4 | 10,4 | ja, ja | 25 Punkte vom Programm gesetzt, im Mittel 343 m, Kun 192 m gerückt | NASA misst 48 %, Rest Copernicus. Linien vom Programm gelegt, geschätzt. Westgrat und Nordostgrat am Kun einzeln angesehen, gemeinsamer Zustieg über das Schneeplateau. Gneis |
 | 139.1 Himachal Himalaya, Indrasan | 128 km² (Liste 141) | 37.041 | 8, 4 | 6,1 | ja, ja | 18 Punkte vom Programm gesetzt, im Mittel 778 m | NASA misst 1 %, Rest Copernicus. Linien vom Programm gelegt, geschätzt. Das Malana-Basislager steht am Kartenrand auf 4.422 m statt 3.800 m. Indrasan um 114 m angehoben. Granit |
+| 140.1 Himachal Himalaya, Hanuman Tibba | 86 km² (Liste 113) | 32.664 | 5, 2 | 5,7 | ja, ja | 11 Punkte vom Programm gesetzt, im Mittel 1 km, zwei Linien von Hand (Südgrat 1912 lief an der falschen Bergseite, zwei Lager im Manalsu-Tal lagen aufeinander) | NASA misst 52 %, Rest Copernicus. Übrige Linien vom Programm gelegt, geschätzt. Das Manalsu-Basislager steht am Kartenrand auf 4.502 m statt 3.505 m. Gneis |
 
 ## Funde im Programm
 
