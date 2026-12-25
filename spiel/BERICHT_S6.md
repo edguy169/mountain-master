@@ -54,6 +54,8 @@ Neue Karten erscheinen von selbst, sobald sie im Kartenprojekt liegen. Ihr Name 
 | Neue Seiten und Texte in beiden Größen, Englisch und Deutsch | nichts abgeschnitten, nichts übereinander |
 | Gesamtlauf aller Prüfungen am Ende | 691 grün, 4 rot. Eine davon war von hier und ist behoben (die Rollen wurden erst beim Ansehen vergeben), danach nur sie und ihre Nachbarn wiederholt. Drei kommen von den Karten, siehe Punkt 7 |
 
+**Nicht im Spiel vorgekommen:** Die Frage „allein weiter“ trat bei der Suche in über 500 Touren nie von selbst auf. Für die Prüfung habe ich sie in einem Spielstand von Hand ausgelöst, Blatt und Antwort gehen. Dass der Kern sie richtig stellt, prüft `EichenTests`.
+
 Zum Nachstellen: `probe_oberflaeche.py --nur fotos_nachtraege`, `--nur zehn_karten,karten_fotos`, und für alle Karten `ganze-karten`.
 
 ## Fehler an den Karten (für den Betreuer)
@@ -68,7 +70,7 @@ Zum Nachstellen: `probe_oberflaeche.py --nur fotos_nachtraege`, `--nur zehn_kart
 | 245 Humboldt Mountains | Routen von 2023, das Spiel endet 2020 |
 | 149 Fontainebleau | Jede Route hat nur ein Feld, damit kann man nicht klettern |
 
-2. **1.038 von 6.859 Routen haben kein Jahr** und sind deshalb nie zu sehen. Ganz ohne Jahr sind auch einzelne Berge auf wählbaren Karten, zum Beispiel Galdhøpiggen, Musala, Birkkarspitze, Avalanche Peak, Illiniza Norte, Thabana Ntlenyana und drei Gipfel am Siguniang.
+2. **Rund 1.000 von 6.859 Routen haben kein Jahr** und sind deshalb nie zu sehen (ausgenommen der leichteste Weg auf einen schon bestiegenen Berg). Ganz ohne Jahr sind auch einzelne Berge auf wählbaren Karten, zum Beispiel Galdhøpiggen, Musala, Birkkarspitze, Avalanche Peak, Illiniza Norte, Thabana Ntlenyana und drei Gipfel am Siguniang.
 3. **54 Fuji:** Auf dem Satellitenbild liegen Wolken über dem halben Berg.
 4. **47 Sächsische Schweiz:** Rings um den Falkenstein fehlen Stücke vom Gelände, in der Ferne schweben Inseln am Himmel. Bei Klettergärten ist das wohl überall so.
 5. **14 Denali:** Von weitem sieht man rechts den gezackten Rand der Karte.
