@@ -1,0 +1,69 @@
+{
+ "nr": 51,
+ "name": "Tanigawa-Gebirge",
+ "ordner": "massiv_51_tanigawa_gebirge",
+ "stueck": "42.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  51
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32654,
+ "hoehen": [
+  "japan",
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  8,
+  9,
+  10
+ ],
+ "baumgrenze": 1500,
+ "schneegrenze": 4200,
+ "hauptwind_grad": 276,
+ "grenze_ring": {
+  "kern_m": 2100,
+  "schliessen_m": 3000,
+  "weit_m": 3500
+ },
+ "gestein": {
+  "standard": "Granit",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Tanigawa-dake",
+   "lat": 36.83711,
+   "lon": 138.93018,
+   "z": 1977,
+   "id": "OBJ_EAST_ASIA_OCEANIA_JAPAN_TANIGAWA_DAKE",
+   "suche_m": 150
+  },
+  {
+   "name": "Ichinokurasawa am Tanigawa",
+   "lat": 36.84711,
+   "lon": 138.92437,
+   "z": 1977,
+   "id": "NEU|Tanigawa-Gebirge|Ichinokurasawa am Tanigawa",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 1980,
+ "offen_punkte": [
+  "Geschätzt: Baumgrenze 1500 m, wegen des vielen Schnees tief, und Gestein Granit überall.",
+  "„Südgrat in der Eboshi Wand“ meint einen Pfeiler in der Ostwand, nicht die Südseite des Berges."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}

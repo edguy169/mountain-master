@@ -1,0 +1,2312 @@
+{
+ "stand": "gerechnet von lagen.py rechnen",
+ "routen": {
+  "MM_NEU_ICHINOKURASAWA_CHUO_KANTE": [
+   {
+    "name": "Kante Kante Einstieg",
+    "lat": 36.847886,
+    "lon": 138.931492,
+    "z": 1413,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.848058,
+    "lon": 138.931039,
+    "z": 1468,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kante Kante auf der Kante",
+    "lat": 36.847784,
+    "lon": 138.930822,
+    "z": 1480,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kante Kante Ueberhang",
+    "lat": 36.847216,
+    "lon": 138.929268,
+    "z": 1634,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kante Kante Schulter",
+    "lat": 36.847118,
+    "lon": 138.928822,
+    "z": 1709,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_ICHINOKURASAWA_HENKEI": [
+   {
+    "name": "Kamin Kamin Einstieg",
+    "lat": 36.848338,
+    "lon": 138.931592,
+    "z": 1396,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kamin Kamin unter dem Kamin",
+    "lat": 36.847876,
+    "lon": 138.930932,
+    "z": 1480,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.847518,
+    "lon": 138.931054,
+    "z": 1480,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.847152,
+    "lon": 138.930727,
+    "z": 1480,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kamin Kamin Querung",
+    "lat": 36.847218,
+    "lon": 138.92938,
+    "z": 1628,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kamin Kamin Schulter",
+    "lat": 36.847118,
+    "lon": 138.928822,
+    "z": 1709,
+    "genau": "geschätzt"
+   }
+  ],
+  "ROUTE_TANIGAWA_DAKE_ICHINOKURASAWA_NANRYO": [
+   {
+    "name": "Nanryo Einstieg Nanryo",
+    "lat": 36.847958,
+    "lon": 138.930481,
+    "z": 1525,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Nanryo Kamin Nanryo",
+    "lat": 36.847772,
+    "lon": 138.93015,
+    "z": 1594,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Nanryo Grasband Nanryo",
+    "lat": 36.847678,
+    "lon": 138.929928,
+    "z": 1628,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Nanryo Gratrippe Nanryo",
+    "lat": 36.847571,
+    "lon": 138.928922,
+    "z": 1687,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.847118,
+    "lon": 138.928822,
+    "z": 1710,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nanryo Ausstieg Nanryo",
+    "lat": 36.846842,
+    "lon": 138.928493,
+    "z": 1763,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_TANIGAWA_DAKE_NISHIGURO": [
+   {
+    "name": "Nishiguro Einstieg Nishiguro",
+    "lat": 36.838068,
+    "lon": 138.957884,
+    "z": 957,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.837956,
+    "lon": 138.956653,
+    "z": 1008,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.837496,
+    "lon": 138.956105,
+    "z": 1044,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.837301,
+    "lon": 138.955213,
+    "z": 1075,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nishiguro Ruecken Nishiguro",
+    "lat": 36.836377,
+    "lon": 138.953892,
+    "z": 1137,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.836089,
+    "lon": 138.952891,
+    "z": 1138,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.835799,
+    "lon": 138.951777,
+    "z": 1154,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.834969,
+    "lon": 138.950678,
+    "z": 1214,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.834139,
+    "lon": 138.949579,
+    "z": 1253,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.834041,
+    "lon": 138.949133,
+    "z": 1259,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.833673,
+    "lon": 138.948694,
+    "z": 1272,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.833562,
+    "lon": 138.947464,
+    "z": 1301,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nishiguro Kettenstellen Nishiguro",
+    "lat": 36.832454,
+    "lon": 138.945924,
+    "z": 1383,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.832078,
+    "lon": 138.945037,
+    "z": 1434,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.831612,
+    "lon": 138.944152,
+    "z": 1471,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.83141,
+    "lon": 138.942924,
+    "z": 1497,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nishiguro Sattel Rakuda",
+    "lat": 36.831487,
+    "lon": 138.942137,
+    "z": 1502,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.831463,
+    "lon": 138.940792,
+    "z": 1502,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.83144,
+    "lon": 138.939448,
+    "z": 1564,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nishiguro Ueber den Ketten",
+    "lat": 36.831783,
+    "lon": 138.938429,
+    "z": 1635,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.831953,
+    "lon": 138.937864,
+    "z": 1642,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.831934,
+    "lon": 138.936743,
+    "z": 1672,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.831823,
+    "lon": 138.935513,
+    "z": 1714,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nishiguro Felsblock Zange",
+    "lat": 36.832066,
+    "lon": 138.933937,
+    "z": 1791,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.831868,
+    "lon": 138.932933,
+    "z": 1846,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.832485,
+    "lon": 138.932132,
+    "z": 1886,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.832479,
+    "lon": 138.931795,
+    "z": 1889,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nishiguro Gratvereinigung Nishiguro",
+    "lat": 36.83283,
+    "lon": 138.931225,
+    "z": 1906,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.833446,
+    "lon": 138.930424,
+    "z": 1933,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.833895,
+    "lon": 138.9303,
+    "z": 1944,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.834159,
+    "lon": 138.929956,
+    "z": 1951,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.835058,
+    "lon": 138.92982,
+    "z": 1933,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.835959,
+    "lon": 138.929795,
+    "z": 1939,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nishiguro Toma no mimi Nishiguro",
+    "lat": 36.836866,
+    "lon": 138.930107,
+    "z": 1963,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.837138,
+    "lon": 138.930212,
+    "z": 1977,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_TANIGAWA_DAKE_GANKO": [
+   {
+    "name": "Ganko Einstieg Ganko",
+    "lat": 36.841999,
+    "lon": 138.955873,
+    "z": 830,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.841002,
+    "lon": 138.955563,
+    "z": 897,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Ganko Machiga Hang unten",
+    "lat": 36.839999,
+    "lon": 138.954917,
+    "z": 944,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.839091,
+    "lon": 138.954492,
+    "z": 984,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.83828,
+    "lon": 138.954514,
+    "z": 1039,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.838015,
+    "lon": 138.954858,
+    "z": 1055,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.837115,
+    "lon": 138.954882,
+    "z": 1090,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.836284,
+    "lon": 138.953782,
+    "z": 1139,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.836275,
+    "lon": 138.953222,
+    "z": 1131,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.835903,
+    "lon": 138.952559,
+    "z": 1147,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.835889,
+    "lon": 138.951775,
+    "z": 1151,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.835061,
+    "lon": 138.950787,
+    "z": 1210,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Ganko Machiga Hang oben",
+    "lat": 36.834231,
+    "lon": 138.949688,
+    "z": 1252,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.834116,
+    "lon": 138.948234,
+    "z": 1267,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.833284,
+    "lon": 138.947023,
+    "z": 1328,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.832362,
+    "lon": 138.945814,
+    "z": 1397,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.831888,
+    "lon": 138.944481,
+    "z": 1460,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.831612,
+    "lon": 138.944152,
+    "z": 1471,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.83141,
+    "lon": 138.942924,
+    "z": 1497,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Ganko Sattel Rakuda Ganko",
+    "lat": 36.831487,
+    "lon": 138.942137,
+    "z": 1502,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.831463,
+    "lon": 138.940792,
+    "z": 1502,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.83144,
+    "lon": 138.939448,
+    "z": 1564,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.831605,
+    "lon": 138.938546,
+    "z": 1626,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.831953,
+    "lon": 138.937864,
+    "z": 1642,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.831934,
+    "lon": 138.936743,
+    "z": 1672,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.831824,
+    "lon": 138.935625,
+    "z": 1710,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.832081,
+    "lon": 138.934833,
+    "z": 1744,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Ganko Felsblock Zange Ganko",
+    "lat": 36.832067,
+    "lon": 138.934049,
+    "z": 1791,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.831881,
+    "lon": 138.933718,
+    "z": 1801,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.831868,
+    "lon": 138.932933,
+    "z": 1846,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.832485,
+    "lon": 138.932132,
+    "z": 1886,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.832479,
+    "lon": 138.931795,
+    "z": 1889,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Ganko Gratvereinigung Ganko",
+    "lat": 36.83283,
+    "lon": 138.931225,
+    "z": 1906,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.833446,
+    "lon": 138.930424,
+    "z": 1933,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.834073,
+    "lon": 138.930183,
+    "z": 1947,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.834788,
+    "lon": 138.929827,
+    "z": 1935,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.835959,
+    "lon": 138.929795,
+    "z": 1939,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.837138,
+    "lon": 138.930212,
+    "z": 1977,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_TANIGAWA_DAKE_TENJIN_RIDGE_NORMAL_ROUTE": [
+   {
+    "name": "Tenjin Tenjindaira",
+    "lat": 36.819691,
+    "lon": 138.94279,
+    "z": 1366,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.820308,
+    "lon": 138.941988,
+    "z": 1366,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.821015,
+    "lon": 138.941185,
+    "z": 1427,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.821375,
+    "lon": 138.941175,
+    "z": 1454,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.821993,
+    "lon": 138.940374,
+    "z": 1455,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.822518,
+    "lon": 138.939463,
+    "z": 1453,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.822768,
+    "lon": 138.938335,
+    "z": 1472,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.822929,
+    "lon": 138.93721,
+    "z": 1468,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.82318,
+    "lon": 138.936082,
+    "z": 1472,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.824159,
+    "lon": 138.935383,
+    "z": 1500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.825041,
+    "lon": 138.934238,
+    "z": 1556,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Tenjin Huette Kumaana",
+    "lat": 36.825669,
+    "lon": 138.934109,
+    "z": 1594,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.826472,
+    "lon": 138.933639,
+    "z": 1613,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.827193,
+    "lon": 138.933619,
+    "z": 1648,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.827549,
+    "lon": 138.933386,
+    "z": 1665,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.827898,
+    "lon": 138.932704,
+    "z": 1685,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Tenjin Ruecken Tenjin",
+    "lat": 36.828783,
+    "lon": 138.931783,
+    "z": 1716,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.829935,
+    "lon": 138.930631,
+    "z": 1775,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.830834,
+    "lon": 138.930494,
+    "z": 1815,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Tenjin Oberer Tenjin",
+    "lat": 36.831825,
+    "lon": 138.930468,
+    "z": 1865,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Tenjin Gratvereinigung Tenjin",
+    "lat": 36.832634,
+    "lon": 138.930334,
+    "z": 1906,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.833895,
+    "lon": 138.9303,
+    "z": 1944,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.834159,
+    "lon": 138.929956,
+    "z": 1951,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.835058,
+    "lon": 138.92982,
+    "z": 1933,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.835959,
+    "lon": 138.929795,
+    "z": 1939,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Tenjin Toma no mimi Tenjin",
+    "lat": 36.836866,
+    "lon": 138.930107,
+    "z": 1963,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.837138,
+    "lon": 138.930212,
+    "z": 1977,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_TANIGAWA_DAKE_LEICHTESTER_WEG": [
+   {
+    "name": "Leicht Tenjindaira",
+    "lat": 36.819691,
+    "lon": 138.94279,
+    "z": 1366,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.820308,
+    "lon": 138.941988,
+    "z": 1366,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.821015,
+    "lon": 138.941185,
+    "z": 1427,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.821375,
+    "lon": 138.941175,
+    "z": 1454,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.821993,
+    "lon": 138.940374,
+    "z": 1455,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.822518,
+    "lon": 138.939463,
+    "z": 1453,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.822768,
+    "lon": 138.938335,
+    "z": 1472,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.822929,
+    "lon": 138.93721,
+    "z": 1468,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.82318,
+    "lon": 138.936082,
+    "z": 1472,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.824159,
+    "lon": 138.935383,
+    "z": 1500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.825041,
+    "lon": 138.934238,
+    "z": 1556,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Leicht Huette Kumaana",
+    "lat": 36.825669,
+    "lon": 138.934109,
+    "z": 1594,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.826472,
+    "lon": 138.933639,
+    "z": 1613,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.827193,
+    "lon": 138.933619,
+    "z": 1648,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.827549,
+    "lon": 138.933386,
+    "z": 1665,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.827898,
+    "lon": 138.932704,
+    "z": 1685,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Leicht Ruecken Tenjin",
+    "lat": 36.828783,
+    "lon": 138.931783,
+    "z": 1716,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.829935,
+    "lon": 138.930631,
+    "z": 1775,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.830834,
+    "lon": 138.930494,
+    "z": 1815,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Leicht Oberer Tenjin",
+    "lat": 36.831825,
+    "lon": 138.930468,
+    "z": 1865,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Leicht Gratvereinigung Tenjin",
+    "lat": 36.832634,
+    "lon": 138.930334,
+    "z": 1906,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.833895,
+    "lon": 138.9303,
+    "z": 1944,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.834159,
+    "lon": 138.929956,
+    "z": 1951,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.835058,
+    "lon": 138.92982,
+    "z": 1933,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.835959,
+    "lon": 138.929795,
+    "z": 1939,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Leicht Toma no mimi Tenjin",
+    "lat": 36.836866,
+    "lon": 138.930107,
+    "z": 1963,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.837138,
+    "lon": 138.930212,
+    "z": 1977,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_TANIGAWA_DAKE_ABSTIEG": [
+   {
+    "name": "Abstieg Tenjindaira",
+    "lat": 36.819691,
+    "lon": 138.94279,
+    "z": 1366,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.820308,
+    "lon": 138.941988,
+    "z": 1366,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.821015,
+    "lon": 138.941185,
+    "z": 1427,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.821375,
+    "lon": 138.941175,
+    "z": 1454,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.821993,
+    "lon": 138.940374,
+    "z": 1455,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.822518,
+    "lon": 138.939463,
+    "z": 1453,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.822768,
+    "lon": 138.938335,
+    "z": 1472,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.822929,
+    "lon": 138.93721,
+    "z": 1468,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.82318,
+    "lon": 138.936082,
+    "z": 1472,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.824159,
+    "lon": 138.935383,
+    "z": 1500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.825041,
+    "lon": 138.934238,
+    "z": 1556,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abstieg Huette Kumaana",
+    "lat": 36.825669,
+    "lon": 138.934109,
+    "z": 1594,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.826472,
+    "lon": 138.933639,
+    "z": 1613,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.827193,
+    "lon": 138.933619,
+    "z": 1648,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.827549,
+    "lon": 138.933386,
+    "z": 1665,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.827898,
+    "lon": 138.932704,
+    "z": 1685,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abstieg Ruecken Tenjin",
+    "lat": 36.828783,
+    "lon": 138.931783,
+    "z": 1716,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.829935,
+    "lon": 138.930631,
+    "z": 1775,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.830834,
+    "lon": 138.930494,
+    "z": 1815,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abstieg Oberer Tenjin",
+    "lat": 36.831825,
+    "lon": 138.930468,
+    "z": 1865,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Abstieg Gratvereinigung Tenjin",
+    "lat": 36.832634,
+    "lon": 138.930334,
+    "z": 1906,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.833895,
+    "lon": 138.9303,
+    "z": 1944,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.834159,
+    "lon": 138.929956,
+    "z": 1951,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.835058,
+    "lon": 138.92982,
+    "z": 1933,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.835959,
+    "lon": 138.929795,
+    "z": 1939,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abstieg Toma no mimi Tenjin",
+    "lat": 36.836866,
+    "lon": 138.930107,
+    "z": 1963,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.837138,
+    "lon": 138.930212,
+    "z": 1977,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_TANIGAWA_DAKE_ICHINOKURASAWA_CENTRAL_RIB": [
+   {
+    "name": "Chuoryo Einstieg Chuoryo",
+    "lat": 36.847537,
+    "lon": 138.932175,
+    "z": 1341,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Chuoryo Quergang Chuoryo",
+    "lat": 36.847623,
+    "lon": 138.931948,
+    "z": 1364,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Chuoryo Pfeiler Chuoryo",
+    "lat": 36.84762,
+    "lon": 138.931724,
+    "z": 1414,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.847604,
+    "lon": 138.930827,
+    "z": 1496,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.847142,
+    "lon": 138.930167,
+    "z": 1499,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Chuoryo Kopf des Tsuitate",
+    "lat": 36.846877,
+    "lon": 138.93051,
+    "z": 1499,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_ICHINOKURASAWA_LEICHTESTER_WEG": [
+   {
+    "name": "Leicht Tenjindaira Weg",
+    "lat": 36.819691,
+    "lon": 138.94279,
+    "z": 1366,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.820308,
+    "lon": 138.941988,
+    "z": 1366,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.821015,
+    "lon": 138.941185,
+    "z": 1427,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.821375,
+    "lon": 138.941175,
+    "z": 1454,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.821993,
+    "lon": 138.940374,
+    "z": 1455,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.822518,
+    "lon": 138.939463,
+    "z": 1453,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.822768,
+    "lon": 138.938335,
+    "z": 1472,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.822929,
+    "lon": 138.93721,
+    "z": 1468,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.82318,
+    "lon": 138.936082,
+    "z": 1472,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.824159,
+    "lon": 138.935383,
+    "z": 1500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.825041,
+    "lon": 138.934238,
+    "z": 1556,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Leicht Huette Kumaana Weg",
+    "lat": 36.825669,
+    "lon": 138.934109,
+    "z": 1594,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.826472,
+    "lon": 138.933639,
+    "z": 1613,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.827371,
+    "lon": 138.933503,
+    "z": 1656,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.828249,
+    "lon": 138.932134,
+    "z": 1701,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.828519,
+    "lon": 138.932126,
+    "z": 1704,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.829224,
+    "lon": 138.93121,
+    "z": 1735,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.829935,
+    "lon": 138.930631,
+    "z": 1775,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.831016,
+    "lon": 138.930601,
+    "z": 1823,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.832187,
+    "lon": 138.93057,
+    "z": 1878,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Leicht Gratvereinigung Weg",
+    "lat": 36.832924,
+    "lon": 138.931447,
+    "z": 1906,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.832916,
+    "lon": 138.930999,
+    "z": 1908,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.833446,
+    "lon": 138.930424,
+    "z": 1933,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.834073,
+    "lon": 138.930183,
+    "z": 1947,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.834788,
+    "lon": 138.929827,
+    "z": 1935,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.835959,
+    "lon": 138.929795,
+    "z": 1939,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.836594,
+    "lon": 138.930003,
+    "z": 1950,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Leicht Oki no mimi Weg",
+    "lat": 36.837312,
+    "lon": 138.929871,
+    "z": 1959,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.837675,
+    "lon": 138.929973,
+    "z": 1959,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.83839,
+    "lon": 138.929618,
+    "z": 1959,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.839095,
+    "lon": 138.928702,
+    "z": 1941,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.83962,
+    "lon": 138.92779,
+    "z": 1905,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.840426,
+    "lon": 138.927544,
+    "z": 1907,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.840691,
+    "lon": 138.927201,
+    "z": 1896,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.84195,
+    "lon": 138.927055,
+    "z": 1893,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.842216,
+    "lon": 138.926823,
+    "z": 1882,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Leicht Scharte zum Ichinokura",
+    "lat": 36.842491,
+    "lon": 138.92704,
+    "z": 1859,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.84343,
+    "lon": 138.92646,
+    "z": 1867,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.84711,
+    "lon": 138.92437,
+    "z": 1977,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_ICHINOKURASAWA_TSUITATE_FRONT": [
+   {
+    "name": "Stirnwand Stirnwand Fuss",
+    "lat": 36.84845,
+    "lon": 138.932823,
+    "z": 1325,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.847808,
+    "lon": 138.932167,
+    "z": 1390,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Stirnwand Stirnwand Daecher",
+    "lat": 36.847802,
+    "lon": 138.931831,
+    "z": 1392,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Stirnwand Stirnwand Ausstieg",
+    "lat": 36.847061,
+    "lon": 138.93073,
+    "z": 1456,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Stirnwand Stirnwand Kopf",
+    "lat": 36.846873,
+    "lon": 138.930286,
+    "z": 1550,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_ICHINOKURASAWA_KOPPU": [
+   {
+    "name": "Schale Schale Fuss",
+    "lat": 36.848983,
+    "lon": 138.93236,
+    "z": 1292,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Schale Schale Wand",
+    "lat": 36.848779,
+    "lon": 138.93102,
+    "z": 1419,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Schale Schale Ausstieg",
+    "lat": 36.848127,
+    "lon": 138.929804,
+    "z": 1592,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_ICHINOKURASAWA_TAKIZAWA": [
+   {
+    "name": "Takizawa Takizawa Einstieg",
+    "lat": 36.84787,
+    "lon": 138.930596,
+    "z": 1525,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.847494,
+    "lon": 138.929709,
+    "z": 1617,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Takizawa Takizawa Platten",
+    "lat": 36.847208,
+    "lon": 138.928819,
+    "z": 1709,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.847383,
+    "lon": 138.928478,
+    "z": 1709,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.846923,
+    "lon": 138.92793,
+    "z": 1772,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.847093,
+    "lon": 138.927364,
+    "z": 1802,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Takizawa Takizawa Oberteil",
+    "lat": 36.846995,
+    "lon": 138.926919,
+    "z": 1857,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Takizawa Takizawa Grat",
+    "lat": 36.846159,
+    "lon": 138.925483,
+    "z": 1921,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_ICHINOKURASAWA_DRITTE_RINNE": [
+   {
+    "name": "Dritte Dritte Talgrund",
+    "lat": 36.848329,
+    "lon": 138.931032,
+    "z": 1432,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Dritte Dritte Wasserfaelle",
+    "lat": 36.847581,
+    "lon": 138.929482,
+    "z": 1639,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.847676,
+    "lon": 138.929816,
+    "z": 1639,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.847943,
+    "lon": 138.929584,
+    "z": 1639,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.847931,
+    "lon": 138.928912,
+    "z": 1639,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.847471,
+    "lon": 138.928364,
+    "z": 1706,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.847461,
+    "lon": 138.927803,
+    "z": 1750,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Dritte Dritte Rinne",
+    "lat": 36.846993,
+    "lon": 138.926806,
+    "z": 1848,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.846257,
+    "lon": 138.925929,
+    "z": 1885,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Dritte Dritte Kamm",
+    "lat": 36.846063,
+    "lon": 138.925149,
+    "z": 1937,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_ICHINOKURASAWA_ICHINOSAWA": [
+   {
+    "name": "Erstes Erstes Muendung",
+    "lat": 36.850476,
+    "lon": 138.940507,
+    "z": 1024,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.850547,
+    "lon": 138.939383,
+    "z": 1024,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.850079,
+    "lon": 138.938387,
+    "z": 1024,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.850423,
+    "lon": 138.93748,
+    "z": 1024,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.850322,
+    "lon": 138.93681,
+    "z": 1032,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.850046,
+    "lon": 138.936481,
+    "z": 1061,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.850036,
+    "lon": 138.93592,
+    "z": 1091,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.849666,
+    "lon": 138.93537,
+    "z": 1132,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Erstes Erstes Rinne",
+    "lat": 36.849746,
+    "lon": 138.934807,
+    "z": 1156,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.849811,
+    "lon": 138.933347,
+    "z": 1192,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.849784,
+    "lon": 138.931778,
+    "z": 1265,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.849496,
+    "lon": 138.930776,
+    "z": 1345,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Erstes Erstes Grat",
+    "lat": 36.849388,
+    "lon": 138.92977,
+    "z": 1476,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_ICHINOKURASAWA_NINOSAWA": [
+   {
+    "name": "Zweites Zweites Muendung",
+    "lat": 36.84963,
+    "lon": 138.938511,
+    "z": 1065,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.850063,
+    "lon": 138.93749,
+    "z": 1065,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.850036,
+    "lon": 138.93592,
+    "z": 1091,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.84948,
+    "lon": 138.935038,
+    "z": 1148,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.848653,
+    "lon": 138.934163,
+    "z": 1215,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.848646,
+    "lon": 138.933715,
+    "z": 1232,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Zweites Zweites Gabel",
+    "lat": 36.849002,
+    "lon": 138.933481,
+    "z": 1236,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.848814,
+    "lon": 138.933037,
+    "z": 1258,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.848793,
+    "lon": 138.931804,
+    "z": 1342,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.848679,
+    "lon": 138.930462,
+    "z": 1473,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Zweites Zweites Grat",
+    "lat": 36.848566,
+    "lon": 138.929119,
+    "z": 1585,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_ICHINOKURASAWA_SECHSTE_RINNE": [
+   {
+    "name": "Sechste Sechste Einstieg",
+    "lat": 36.847398,
+    "lon": 138.929375,
+    "z": 1634,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.847768,
+    "lon": 138.929926,
+    "z": 1634,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.847945,
+    "lon": 138.929697,
+    "z": 1634,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.847931,
+    "lon": 138.928912,
+    "z": 1634,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.847107,
+    "lon": 138.928149,
+    "z": 1740,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Sechste Sechste Ast",
+    "lat": 36.846658,
+    "lon": 138.928273,
+    "z": 1788,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.846384,
+    "lon": 138.928056,
+    "z": 1798,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Sechste Sechste Grat",
+    "lat": 36.846098,
+    "lon": 138.927167,
+    "z": 1798,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_ICHINOKURASAWA_EBOSHI_FRONTRINNE": [
+   {
+    "name": "Eboshirinne Eboshirinne Einstieg",
+    "lat": 36.847866,
+    "lon": 138.930371,
+    "z": 1562,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Eboshirinne Eboshirinne Mitte",
+    "lat": 36.847124,
+    "lon": 138.929158,
+    "z": 1661,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Eboshirinne Eboshirinne Ausstieg",
+    "lat": 36.846848,
+    "lon": 138.928829,
+    "z": 1728,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_ICHINOKURASAWA_YUNOSAWA_ZWEITE_RINNE": [
+   {
+    "name": "Yunorinne Yunorinne Tal",
+    "lat": 36.854532,
+    "lon": 138.935351,
+    "z": 1167,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.854617,
+    "lon": 138.935012,
+    "z": 1167,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.854055,
+    "lon": 138.933794,
+    "z": 1231,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.854045,
+    "lon": 138.933233,
+    "z": 1259,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.853859,
+    "lon": 138.932902,
+    "z": 1280,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.854108,
+    "lon": 138.931661,
+    "z": 1361,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Yunorinne Yunorinne Gabel",
+    "lat": 36.854012,
+    "lon": 138.931327,
+    "z": 1395,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.853276,
+    "lon": 138.93045,
+    "z": 1503,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.852984,
+    "lon": 138.929224,
+    "z": 1587,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.8526,
+    "lon": 138.927889,
+    "z": 1690,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Yunorinne Yunorinne Kamm",
+    "lat": 36.852216,
+    "lon": 138.926553,
+    "z": 1718,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_ICHINOKURASAWA_YUNOSAWA_LINKE_FACE": [
+   {
+    "name": "Yunolinks Yunolinks Fuss",
+    "lat": 36.853559,
+    "lon": 138.931227,
+    "z": 1395,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Yunolinks Yunolinks Wand",
+    "lat": 36.853174,
+    "lon": 138.92978,
+    "z": 1560,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Yunolinks Yunolinks Ausstieg",
+    "lat": 36.852696,
+    "lon": 138.928222,
+    "z": 1658,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_ICHINOKURASAWA_YUNOSAWA_FRONT_FACE": [
+   {
+    "name": "Yunofront Yunofront Fuss",
+    "lat": 36.853389,
+    "lon": 138.931793,
+    "z": 1361,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Yunofront Yunofront Wand",
+    "lat": 36.852915,
+    "lon": 138.93046,
+    "z": 1488,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.852721,
+    "lon": 138.92968,
+    "z": 1540,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Yunofront Yunofront Ausstieg",
+    "lat": 36.852526,
+    "lon": 138.928788,
+    "z": 1586,
+    "genau": "geschätzt"
+   }
+  ]
+ },
+ "orte": {}
+}
