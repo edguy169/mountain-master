@@ -1,4 +1,4 @@
-# Echte Zahlen zum Eichen, v1 (25.12.2026)
+# Echte Zahlen zum Eichen, v2 (25.12.2026)
 
 Gesammelt vom Betreuer. Die meisten Zahlen stammen aus Auszügen der Suche, nicht aus den ganzen Arbeiten. Vor dem Einstellen die mit * nachlesen. „Je Mensch“ heißt je Person über dem Basislager oder je Versuch, nicht je Expedition.
 
@@ -68,3 +68,54 @@ Lawinentote an Everest, Annapurna und Cho Oyu, Tote nach Spaltensturz (6,5 %), F
 4. **Reihenfolge:** Tempo und Kraft, dann Stürze, dann Steine, Eis, Lawinen und Kälte, dann Losgehen und Umkehren, dann Rettung. Immer nur eine Sache ändern.
 5. **Auch die Ursachen müssen stimmen**, nicht nur die Zahl. In den Alpen ist es fast immer der Absturz, im Himalaya Absturz und Lawine.
 6. **Sprünge glätten.** An der Japaner-Direttissima springt die Gefahr bei 1 % Sturzrisiko von 35 auf 55.
+
+## Woran es an den hohen Bergen in echt scheitert und woran die Leute sterben (neu in v2)
+
+Quelle: Salisbury und Hawley, „The Himalaya by the Numbers“, Nepal 1950 bis 2006, himalayandatabase.com. Ausgelesen am 25.12.2026, Prozente zum Teil selbst gerechnet. Wo nichts anderes steht, gilt es für alle Expeditionsberge in Nepal, nicht nur für Achttausender.
+
+**Warum Expeditionen ohne Gipfel heimfahren** (2.328 Expeditionen, 54,5 % aller 5.241 waren oben)
+
+| Grund | Anteil |
+|---|---|
+| Schlechtes Wetter (Sturm, Wind) | 31 % |
+| Schlechte Verhältnisse (tiefer Schnee, Lawinengefahr) | 27 % |
+| Weg zu schwer, zu wenig Kraft im Team | 12 % |
+| Krank, höhenkrank, erschöpft, erfroren | 9 % |
+| Unfall | 8 % |
+| Zu wenig Vorräte oder Ausrüstung | 5 % |
+| Zeit vorbei | 5 % |
+| Anderes | 4 % |
+
+**Woran Mitglieder sterben** (571 Tote)
+
+| Ursache | Anteil |
+|---|---|
+| Absturz | 39 % |
+| Lawine | 30 % |
+| Kälte und Erschöpfung | 9 % |
+| Höhenkrankheit | 7 % |
+| Verschwunden | 4 % |
+| Andere Krankheit | 3 % |
+| Steine, Eis und Eisbruch | 3 % |
+| Spalte | 2 % |
+
+Eislawinen können in der Quelle unter Lawine stehen. Deshalb Lawine und Eis im Spiel immer zusammen vergleichen, in echt rund ein Drittel.
+
+**Wann Mitglieder sterben:** beim Vorbereiten des Wegs 47 %, am Gipfeltag 40 % (davon fast drei Viertel beim Abstieg), im und auf dem Weg zum Basislager 7 %. Beim Vorbereiten ist es zur Hälfte die Lawine und zu gut einem Viertel der Absturz.
+
+**Nur Achttausender, Gipfeltag** (163 von 360 toten Mitgliedern, also 45 %): Absturz 58 %, Kälte 10 %, verschwunden 8 %, Höhe 7 %, Erschöpfung 7 %, Lawine 3 %.
+
+**Mitglieder oben und tot, alle Jahre 1950 bis 2006**
+
+| Berg | Oben | Tote von 100 |
+|---|---|---|
+| Cho Oyu | 38 % | 0,65 |
+| Lhotse | 27 % | 0,95 |
+| Kangchendzönga | 23 % | 2,98 |
+| Everest | 22 % | 1,63 |
+| Dhaulagiri | 19 % | 2,80 |
+| Manaslu | 18 % | 3,26 |
+| Makalu | 16 % | 1,73 |
+| Annapurna | 12 % | 4,15 |
+
+**Tote Mitglieder von 100 an Achttausendern nach Jahren:** 1960 bis 1964 3,6, 1965 bis 1969 5,7, 1970 bis 1974 4,1, 1975 bis 1979 3,1, 1980 bis 1984 2,6, 1985 bis 1989 2,3, 1990 bis 1999 1,6, 2000 bis 2004 1,1.

@@ -4,7 +4,7 @@ Stand 25.12.2026, vom Auftraggeber gewünscht. Der Code am Berg ist fertig (FIX-
 
 ## Lesen, mehr nicht
 
-`spiel/EICHEN_ECHTE_ZAHLEN_v1.md` (alle echten Zahlen und der Weg), `spiel/EICHEN.md` (was bisher auffiel), der zweite Teil von `spiel/BERICHT_EICHEN_EVEREST.md`. Im Konzept nur die P-Nummern, an deren Zahlen du drehst. Keine eigene Suche im Netz.
+`spiel/EICHEN_ECHTE_ZAHLEN_v2.md` (alle echten Zahlen und der Weg), `spiel/EICHEN.md` (was bisher auffiel), der zweite Teil von `spiel/BERICHT_EICHEN_EVEREST.md`. Im Konzept nur die P-Nummern, an deren Zahlen du drehst. Keine eigene Suche im Netz.
 
 ## Grenzen
 
@@ -51,7 +51,23 @@ Gut genug ist es, wenn Gipfel höchstens 10 Punkte daneben liegen, Tote höchste
 
 Dieselben Grenzen und Regeln wie oben, dieselben Messwerkzeuge. Es geht nur noch um das, was nicht passt. **Fertig ist ein Punkt erst, wenn das Ziel erreicht ist.** Reicht eine Zahl nicht, ist das Verhalten falsch, dann bis zur Ursache verfolgen (`bergspur`) und dort ändern. „Offen“ als Ergebnis gilt nur mit dem Nachweis, was versucht wurde und warum es nicht ging.
 
-1. **Kleine Expeditionen auf Achttausender (das Wichtigste).** Ohne viele Hochträger kommen heute 0 bis 3 % hinauf, an der Annapurna 49 %. In der Zeit, in der das Spiel spielt, war genau das der große Umbruch. Ziel in den 1980ern: Annapurna, Manaslu und Dhaulagiri 15 bis 35 % der Leute, Cho Oyu 1998 30 bis 50 %, K2, Broad Peak, Nanga Parbat, Lhotse und Kangchendzönga 10 bis 35 % (geschätzt, für Pakistan gibt es keine Zahl). Tote 1,5 bis 4 von 100, Cho Oyu höchstens 1. Einen einzelnen Lauf ganz verfolgen: Warum reicht die Kraft über 7.000 m nicht? Gehen sie zwischen den Runden ins Basislager zurück und erholen sich dort, warten sie unten statt oben auf das gute Wetter, tragen sie zu viel, bauen sie ein Lager zu viel? Dieselben Leute mit Können 8 ohne Flasche müssen am Everest weiter zu den Tabellen im Konzept passen (B1).
+1. **Kleine Expeditionen auf Achttausender (das Wichtigste).** Ohne viele Hochträger kommen heute 0 bis 3 % hinauf, an der Annapurna 49 %. In der Zeit, in der das Spiel spielt, war genau das der große Umbruch. Ziel in den 1980ern: Annapurna 10 bis 25 %, Manaslu und Dhaulagiri 15 bis 35 % der Leute, Cho Oyu 1998 30 bis 50 %, K2, Broad Peak, Nanga Parbat, Lhotse und Kangchendzönga 10 bis 35 % (geschätzt, für Pakistan gibt es keine Zahl). Tote 1,5 bis 4 von 100, Cho Oyu höchstens 1. Einen einzelnen Lauf ganz verfolgen: Warum reicht die Kraft über 7.000 m nicht? Gehen sie zwischen den Runden ins Basislager zurück und erholen sich dort, warten sie unten statt oben auf das gute Wetter, tragen sie zu viel, bauen sie ein Lager zu viel? Dieselben Leute mit Können 8 ohne Flasche müssen am Everest weiter zu den Tabellen im Konzept passen (B1).
+   **Nachtrag 25.12.2026, 23:50 Uhr: Ursache gegen Ursache.** Die echten Gründe stehen in `spiel/EICHEN_ECHTE_ZAHLEN_v2.md`, letzter Abschnitt. Der Betreuer hat mit `berge --expeditionen 60 --genau` nachgemessen. Danach liegt es nicht zuerst an der Kraft, sondern **sie versuchen den Gipfel gar nicht**:
+
+   - Manaslu: In der Hälfte der Expeditionen standen alle Lager, trotzdem gab es keinen einzigen Versuch. Am Dhaulagiri, am Lhotse und am Kangchendzönga gab es fast nie einen.
+   - `bergspur --nur manaslu` (Nr 0): Lager 5 steht am 25. April, der Wind ist bis 29. April leicht. Trotzdem gehen alle hinunter. Am 17. Mai wird das Gipfelteam bestimmt, am 18. ist einer in Lager 5, am 19. steigen bei leichtem Wind alle ab. Danach sitzen sechs Leute mit Kraft um 100 bis 3. Juni unten, trainieren und prüfen Seile. Ende „Zeit“, Versuche 0. Zuerst klären, warum dieser Angriff abbricht und warum danach keiner mehr beginnt.
+   - Eine Etappe von Lager 4 nach 5 kostet rund 50 von 100 Kraft. Prüfen, ob das zu viel ist.
+   - Die Leute pendeln ständig ganz hinauf und hinunter. Jeder Gang führt wieder unter dem Eis durch.
+   - Tote durch Eis und Lawine zusammen: Manaslu 62 %, Annapurna 82 %, Dhaulagiri 92 %, Cho Oyu 94 %, Kangchendzönga 96 %, in echt rund ein Drittel. Absturz 3 bis 13 %, in echt 39 %. Kälte kommt nicht vor, Höhe fast nie. Am Gipfeltag stirbt fast niemand, in echt fast die Hälfte der Mitglieder, meist beim Abstieg.
+
+   So vorgehen:
+
+   1. Zuerst dafür sorgen, dass sie es versuchen. Dann neu messen, denn mit dem Gipfeltag kommen auch die Toten, die heute fehlen.
+   2. „Zeit“ und „Krise ohne Ausweg“ sind keine Gründe. Das Messwerkzeug nennt künftig, was die Zeit gefressen hat (Wetter, Schnee und Lawinengefahr, Kraft, Krankheit, Unfall, Vorräte, sonst Leerlauf).
+   3. Für jeden Achttausender zwei Tabellen, Spiel neben echt: woran es scheitert und woran, wann und wo sie sterben. Für jede große Abweichung ein Satz mit der Ursache.
+   4. Danach die Gefahren stellen: Eis und Lawine weniger, vor allem durch weniger Gänge und kürzere Zeit darunter. Gipfeltag gefährlicher durch Müdigkeit, Kälte, späte Ankunft und Abstieg. Nie einfach eine Zahl hochsetzen, damit genug sterben.
+
+   Ziele für die Ursachen (Mitglieder, alle gemessenen Achttausender zusammen): Eis und Lawine 25 bis 45 %, Absturz 30 bis 50 %, Kälte, Erschöpfung und Höhe zusammen 10 bis 25 %. Tote am Gipfeltag 35 bis 55 %, davon mindestens zwei Drittel beim Abstieg. Gescheitert wegen Wetter und Verhältnissen zusammen 45 bis 70 %, Zeit ohne anderen Grund höchstens 10 %. Mitglieder oben jetzt auch nach der neuen Tabelle: Annapurna 10 bis 25 %, die anderen Ziele bleiben.
 2. **Kilimandscharo und andere hohe Berge mit Hütten oder Wegen.** Ziel 50 bis 70 % oben, höchstens 0,05 Tote von 100. Wer über rund 4.000 m will, schläft auf mehreren Hütten oder Zeltplätzen immer etwas höher, wie es jeder Führer macht, und geht bei Kopfweh hinunter. Das gilt im Spiel für alle, nicht nur im Messwerkzeug. Auch Mont Blanc, Elbrus, Rainier, Mount Kenya und Toubkal danach ansehen.
 3. **The Nose.** Ziel 50 bis 65 % oben, drei bis fünf Tage für gewöhnliche Seilschaften, höchstens 0,15 Tote. An einer großen Wand klettert man nicht die Nacht durch, wenn es einen Schlafplatz oder ein Portaledge gibt. Wer nach dem ersten Tag weniger als die Hälfte des Geplanten geschafft hat, denkt ans Umkehren (Frage 4). Sehr schnelle Seilschaften mit Können 8 dürfen es weiter an einem Tag schaffen.
 4. **Everest.** Mitglieder 1,5 bis 3 Tote von 100, davon höchstens die Hälfte im Eis, der Rest Lawinen, Absturz, Kälte und Höhe. Die Gipfel bleiben, wie sie sind.
