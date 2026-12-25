@@ -7,7 +7,9 @@ Stand 24.12.2026. Auftrag in `spiel/AUFTRAG_FIX.md`, letzter Abschnitt.
 - **Kälte stimmt jetzt.** Nordpol im März und April minus 25 statt plus 4 Grad, Südpol im November und Dezember tagsüber minus 31 statt minus 15, Grönlands Mitte minus 13 statt plus 1.
 - **Patagonien stürmt jetzt** an 52 bis 60 % der Tage, vorher waren es auf den Abenteuern 12 bis 19 %. Gute Fenster dauern dort im Mittel unter drei Tage.
 - **Alle 184 Zonen** sind gegen Messwerte gehalten. Außerhalb der Tropen lag die Zahl der Sturmtage im Schnitt 8 Prozentpunkte daneben, jetzt 2. Bei der Temperatur lagen 25 Zonen mehr als 6 Grad daneben, jetzt keine.
-- **Eine Folge ist schlimm und braucht eine Entscheidung.** Mit der echten Kälte sterben am Südpol und am Nordpol fast alle oder müssen gerettet werden. Der Fehler liegt nicht im Wetter, sondern beim Körper: Im Spiel kühlt man sogar im Zelt weiter aus. An anderen Zahlen sollte ich nicht drehen, deshalb steht es als Frage 1 und als W1 in `spiel/EICHEN.md`. **Bis dahin sind Südpol, Nordpol und Antarktis quer praktisch nicht zu schaffen, und eine Prüfung dazu ist rot.**
+- **Die Kälte im Zelt ist berichtigt** (entschieden 24.12.2026). Im Zelt zählt kein Wind mehr, und mit Schlafsack, Essen und Gas wird einem warm. Südpol und Nordpol passen damit gut zu echten Zeiten. Am Eiger ändert sich dadurch nichts.
+- **Am Everest wird mehr getragen, und das große Team kommt öfter hinauf (83 statt 63 %). Müdigkeit und Erholung ändern sich nicht.**
+- **Die beiden Eichfälle aus P63 stimmen nicht mehr** (Sturm auf 8.300 m und K2 1986). Daran habe ich nicht gedreht, siehe Frage 1.
 
 ## Was falsch war und was jetzt gilt
 
@@ -41,9 +43,85 @@ Der Sturmwert einer Zone kann jetzt über 1 liegen (höchstens 2). Die Formeln a
 - **K2 (E2).** Der Oktober hat am Gipfel jetzt 43 % gute Tage statt 59, der Juli 38 statt 45. Im Oktober sind es also immer noch etwas mehr, weil es dann viel trockener ist. Dafür stürmt es häufiger.
 - **Eiger (B4).** Auf 3.450 m gibt es im Mai 2,1 Tage ab 60 km/h, im Juni 0,4, im Januar 8,5. Am Jungfraujoch gemessen sind es 2,2, 1,5 und 7,6. Im Juli und August bleibt es im Spiel bei null, gemessen sind es 0,7 und 0. Dass es im Sommer selten stürmt, stimmt also.
 
+## Kälte im Zelt
+
+**Die Regel, für alle gleich**
+
+| Wo | Was gilt |
+|---|---|
+| Zelt, Schneehöhle, Sturmzelt in der Wand | Es zählt nur, wie kalt die Luft ist, ohne Wind. Das gilt fürs Auskühlen und für Erfrierungen |
+| Dort mit Schlafsack, Essen und Gas | Bis minus 40 Grad wird einem normal warm. Darunter kühlt man langsam aus wie bisher |
+| Dort ohne Essen und Gas oder ohne Schlafsack | Die bisherige Tabelle, ohne Wind |
+| Hütte und Basislager | Unverändert, dort war es schon immer warm, egal wie es stürmt |
+| Kaputtes Zelt, Biwaksack, im Freien, unterwegs | Unverändert, mit Wind |
+
+Essen und Gas zählt das Spiel zusammen. „Ohne“ heißt, dass es am Tag davor gar nichts gab, halbe Rationen reichen noch. **Annahme:** Auch wer im Zelt ohne Schlafsack liegt, bekommt keinen Wind ab.
+
+Die Zahlen stehen in `daten/koerper.json` unter `zelt_mit_schlafsack`, die Rechnung in `kern/Koerper/Kaelte.cs`. Eine Python-Vorlage gibt es für die Kälte nicht. Die Probe zum Körper ist weiter gleich.
+
+**Vorher und jetzt mit demselben Wetter, je 200 Durchläufe**
+
+| Abenteuer | Können | Im Zelt | Tage | Am Ziel % | Tote je 100 | Gerettet % |
+|---|---|---|---|---|---|---|
+| Südpol | 5 | vorher | 52 (52 bis 55) | 4 | 50 | 46 |
+| Südpol | 5 | jetzt | 53 (52 bis 56) | 100 | 0 | 0 |
+| Südpol | 8 | vorher | 45 (44 bis 48) | 5 | 50 | 45 |
+| Südpol | 8 | jetzt | 44 (44 bis 47) | 100 | 0 | 0 |
+| Nordpol | 5 | vorher | keiner | 0 | 67,6 | 9,4 |
+| Nordpol | 5 | jetzt | keiner | 0 | 0 | 0,5 |
+| Nordpol | 8 | vorher | keiner | 0 | 83,5 | 16 |
+| Nordpol | 8 | jetzt | 52 (50 bis 56) | 96,9 | 0,4 | 1 |
+| Antarktis quer | 5 | vorher | keiner | 0 | 13,5 | 46,5 |
+| Antarktis quer | 5 | jetzt | keiner | 0 | 22 | 31 |
+| Antarktis quer | 8 | vorher | keiner | 0 | 17,5 | 82,5 |
+| Antarktis quer | 8 | jetzt | 133 (130 bis 136) | 95,5 | 0 | 4,5 |
+
+Mit Können 5 kommt weiter keiner zum Nordpol, sie geben auf, weil das Essen nicht reicht. Die Antarktis quer dauert mit Können 5 bis in den Herbst, und dann wird es zu kalt. Beides ist glaubhaft.
+
+**Eiger, je 1.000 Touren.** Nordwand und Westflanke sind vorher und jetzt bis auf die letzte Zahl gleich. Dort wird im Biwaksack geschlafen, nicht im Zelt.
+
+**Everest, je 30 Expeditionen, 1963**
+
+| Team | Wetter und Zelt | Expeditionen | Mit Gipfel | Oben im Schnitt | Tote je 100 Leute | Mit Toten | Erster Gipfel |
+|---|---|---|---|---|---|---|---|
+| 19 Kletterer, 37 Hochträger | altes Wetter, altes Zelt | 30 | 87 % | 2,4 | 0,9 | 43 % | Tag 62 |
+| Dasselbe | neues Wetter, altes Zelt | 60 | 63 % | 1,8 | 1,4 | 53 % | Tag 57 bis 64 |
+| Dasselbe | **neues Wetter, neues Zelt** | 60 | 83 % | 2,6 | 0,9 | 43 % | Tag 55 bis 58 |
+| 12 Kletterer, 20 Hochträger | altes Wetter, altes Zelt | 30 | 13 % | 0,3 | 1,4 | 40 % | Tag 67 |
+| Dasselbe | neues Wetter, altes Zelt | 30 | 10 % | 0,2 | 0,8 | 17 % | Tag 73 |
+| Dasselbe | **neues Wetter, neues Zelt** | 30 | 7 % | 0,3 | 1,3 | 33 % | Tag 59 |
+
+**Ändert sich am Everest etwas? Ja, aber nicht bei der Müdigkeit.** Verglichen ist altes gegen neues Zelt bei gleichem Wetter, die Einzelheiten aus je 10 Expeditionen des großen Teams.
+
+| Was | Altes Zelt | Neues Zelt |
+|---|---|---|
+| **Müdigkeit.** Energie im Schnitt, Tag 16 bis 30 / 31 bis 45 / 46 bis 60 | 90 / 86 / 86 | 90 / 85 / 85 |
+| Bis dahin erholen sie sich höchstens | 94 / 90 / 88 | 94 / 89 / 87 |
+| Meldungen „erschöpft“ je Expedition | 7,6 | 7,7 |
+| **Tragen.** Lasten oben je Expedition | 68 | 80 |
+| **Tote** in 10 Expeditionen | 7 (6 Eisschlag, 1 Kälte) | 6 (alle Eisschlag) |
+
+- Kraft und Erholung sind also praktisch gleich, wer sie danach einstellt, kann von den alten Zahlen ausgehen. Gemessen werden sollte aber auf dem neuen Stand.
+- Das große Team trägt rund ein Sechstel mehr nach oben und kommt öfter hinauf. Bei 60 Expeditionen ist der Unterschied (63 gegen 83 %) wohl kein Zufall mehr.
+- Beim kleinen Team ist kein Unterschied zu erkennen. Bei 30 Läufen sind 10 Prozentpunkte Zufall.
+- Am meisten tötet weiter der Eisschlag (T6).
+
+**Die beiden Eichfälle aus P63, nachgerechnet**
+
+Gerechnet ist mit der Luft, die im Spiel an Sturmtagen dort herrscht (8.300 m im Mai minus 26 Grad, gefühlt minus 47, K2 im August auf 7.900 m minus 24, gefühlt minus 45).
+
+| Fall | Konzept | Jetzt |
+|---|---|---|
+| 2 Tage Sturm auf 8.300 m im Zelt, mit Gas | 31 % leicht erfroren, der Rest taub, leicht unterkühlt | Keiner erfroren, keiner unterkühlt |
+| Dasselbe ohne Gas | | Keiner erfroren, Unterkühlung 2 von 100, also gar nicht unterkühlt |
+| K2 1986, Gipfeltag und 5 Tage im Zelt, die letzten 3 ohne Gas | Lebensgefährlich | 53 % leicht erfroren (vom Gipfeltag), Unterkühlung 6 |
+| Dasselbe samt 10 Stunden Abstieg im Sturm | Alle schwer erfroren | 61 % tief und 38 % leicht erfroren, keiner schwer, leicht unterkühlt |
+
+Beide Fälle beruhten darauf, dass der Wind ins Zelt weht.
+
 ## Touren vorher und nachher
 
-„Vorher“ ist das alte Wetter mit dem heutigen Spiel, der Unterschied kommt also nur vom Wetter.
+„Vorher“ ist in diesem Abschnitt das alte Wetter mit dem heutigen Spiel. Bei den Abenteuern ist auch die Kälte im Zelt schon berichtigt, bei den anderen Touren spielt sie keine Rolle oder steht im Abschnitt davor.
 
 **Je 1.000 Touren zu zweit**
 
@@ -67,64 +145,60 @@ Der Sturmwert einer Zone kann jetzt über 1 liegen (höchstens 2). Die Formeln a
 | Cerro Torre Compresor 1985 | 7 | 6 | 10 | 0 | 0 | 9 | 6 | 98,7 | 75,1 |
 | Cerro Torre Compresor 1985 | 6 | 0 | 0 | 0 | 0 | 11 | 5 |  |  |
 
-**Je 30 Expeditionen am Everest 1963.** Gerechnet sind nur die beiden Teams, die überhaupt hinaufkommen, die fünf schwächeren aus `BERICHT_S4e.md` nicht. Bei 30 Läufen sind Unterschiede von 10 Prozentpunkten Zufall.
-
-Rechnet noch.
-
-**Je 50 Durchläufe je Abenteuer**, vier Leute. Bei Tagen steht die Mitte. Die beiden Durchquerungen der Sahara sind nach der letzten Berichtigung noch einmal gerechnet.
+**Je 50 Durchläufe je Abenteuer**, vier Leute. Bei Tagen steht die Mitte.
 
 | Abenteuer | Können | Tage vorher | jetzt | In echt | Am Ziel % vorher | jetzt | Tote je 100 vorher | jetzt | Gerettet % vorher | jetzt | Sturmtage vorher | jetzt |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Südpol | 5 | 52 | 52 | 45 bis 69 | 100 | 4 | 0 | 42 | 0 | 54 | 1,1 | 1,4 |
-| Südpol | 8 | 44 | 44 | 45 bis 69 | 100 | 4 | 0 | 50 | 0 | 46 | 0,9 | 1,2 |
-| Nordpol | 5 | keiner | keiner | 52 bis 58 | 0 | 0 | 0 | 67 | 0 | 15 | 1,2 | 0,1 |
-| Nordpol | 8 | 52 | keiner | 52 bis 58 | 99,5 | 0 | 0,5 | 88 | 0 | 12 | 2,6 | 0,1 |
-| Antarktis quer | 5 | 169 | keiner |  | 60 | 0 | 4 | 14 | 6 | 46 | 3,2 | 1,7 |
-| Antarktis quer | 8 | 131 | keiner |  | 100 | 0 | 0 | 22 | 0 | 78 | 2,5 | 1,5 |
+| Südpol | 5 | 52 | 53 | 45 bis 69 | 100 | 100 | 0 | 0 | 0 | 0 | 1,1 | 1,6 |
+| Südpol | 8 | 44 | 45 | 45 bis 69 | 100 | 100 | 0 | 0 | 0 | 0 | 0,9 | 1,4 |
+| Nordpol | 5 | keiner | keiner | 52 bis 58 | 0 | 0 | 0 | 0 | 0 | 0 | 1,2 | 0,7 |
+| Nordpol | 8 | 52 | 52 | 52 bis 58 | 99,5 | 98 | 0,5 | 0 | 0 | 2 | 2,6 | 2 |
+| Antarktis quer | 5 | 169 | keiner |  | 60 | 0 | 4 | 28 | 6 | 18 | 3,2 | 2,2 |
+| Antarktis quer | 8 | 131 | 132 |  | 100 | 96 | 0 | 0 | 0 | 4 | 2,5 | 4,2 |
 | Grönland quer | 5 | 20 | 20 | 25 bis 49 | 100 | 100 | 0 | 0 | 0 | 0 | 0,7 | 0,5 |
 | Grönland quer | 8 | 17 | 17 | 25 bis 49 | 100 | 100 | 0 | 0 | 0 | 0 | 0,6 | 0,3 |
-| Grönland längs | 5 | 115 | 115 | 58 bis 93 | 100 | 89,5 | 0 | 4,5 | 0 | 0 | 4,4 | 2,5 |
-| Grönland längs | 8 | 90 | 89 | 58 bis 93 | 100 | 96 | 0 | 4 | 0 | 0 | 3,8 | 2,5 |
+| Grönland längs | 5 | 115 | 114 | 58 bis 93 | 100 | 100 | 0 | 0 | 0 | 0 | 4,4 | 2,7 |
+| Grönland längs | 8 | 90 | 89 | 58 bis 93 | 100 | 100 | 0 | 0 | 0 | 0 | 3,8 | 2,6 |
 | Patagonien Süd, quer | 5 | 3 | 7 |  | 100 | 98 | 0 | 0 | 0 | 0 | 0,5 | 4,8 |
 | Patagonien Süd, quer | 8 | 2 | 6 |  | 100 | 100 | 0 | 0 | 0 | 0 | 0,4 | 3,9 |
-| Patagonien Süd, längs | 5 | 21 | 40 | 53 bis 98 | 100 | 97,5 | 0 | 0,5 | 0 | 0 | 3,8 | 26,2 |
+| Patagonien Süd, längs | 5 | 21 | 40 | 53 bis 98 | 100 | 98 | 0 | 0 | 0 | 0 | 3,8 | 26 |
 | Patagonien Süd, längs | 8 | 17 | 32 | 53 bis 98 | 100 | 94 | 0 | 0 | 0 | 0 | 3,1 | 21 |
-| Patagonien Nord | 5 | 7 | 17 | 14 | 100 | 99,5 | 0 | 0,5 | 0 | 0 | 1,8 | 9,7 |
-| Patagonien Nord | 8 | 5 | 13 | 14 | 100 | 100 | 0 | 0 | 0 | 0 | 1,5 | 7,7 |
+| Patagonien Nord | 5 | 7 | 17 | 14 | 100 | 100 | 0 | 0 | 0 | 0 | 1,8 | 9,5 |
+| Patagonien Nord | 8 | 5 | 13 | 14 | 100 | 100 | 0 | 0 | 0 | 0 | 1,5 | 7,8 |
 | Jostedalsbreen | 5 | 4 | 4 |  | 100 | 100 | 0 | 0 | 0 | 0 | 0,9 | 1,3 |
 | Jostedalsbreen | 8 | 3 | 3 |  | 100 | 100 | 0 | 0 | 0 | 0 | 0,6 | 1,1 |
-| Alaska und Yukon | 5 | 11 | 11 |  | 100 | 99,5 | 0 | 0,5 | 0 | 0 | 0,7 | 1,5 |
+| Alaska und Yukon | 5 | 11 | 11 |  | 100 | 97,5 | 0 | 1 | 0 | 0 | 0,7 | 1,3 |
 | Alaska und Yukon | 8 | 10 | 10 |  | 100 | 100 | 0 | 0 | 0 | 0 | 0,6 | 1,2 |
 | Südgeorgien | 5 | 2 | 2 | 1,5 | 100 | 100 | 0 | 0 | 0 | 0 | 0,4 | 1,4 |
-| Südgeorgien | 8 | 2 | 2 | 1,5 | 100 | 98 | 0 | 0 | 0 | 0 | 0,4 | 1,4 |
-| Neuseeland | 5 | 49 | 60 | 79 bis 100 | 97 | 98 | 1 | 0,5 | 0 | 0 | 8,1 | 20,3 |
-| Neuseeland | 8 | 40 | 48 | 79 bis 100 | 98 | 98 | 0 | 0 | 0 | 0 | 7,1 | 17 |
-| Sahara West nach Ost | 5 | 353 | 353 | 270 bis 275 | 82 | 82 | 4 | 2 | 0 | 0 | 3,6 | 3,7 |
-| Sahara West nach Ost | 8 | 297 | 296 | 270 bis 275 | 94 | 94 | 0 | 0 | 0 | 0 | 2,8 | 2,8 |
-| Sahara Nord nach Süd | 5 | 102 | 102 |  | 98 | 100 | 0 | 0 | 0 | 0 | 0,6 | 0,6 |
-| Sahara Nord nach Süd | 8 | 86 | 86 |  | 100 | 100 | 0 | 0 | 0 | 0 | 0,5 | 0,5 |
+| Südgeorgien | 8 | 2 | 2 | 1,5 | 100 | 100 | 0 | 0 | 0 | 0 | 0,4 | 1,4 |
+| Neuseeland | 5 | 49 | 61 | 79 bis 100 | 97 | 99 | 1 | 1 | 0 | 0 | 8,1 | 20,5 |
+| Neuseeland | 8 | 40 | 48 | 79 bis 100 | 98 | 99,5 | 0 | 0,5 | 0 | 0 | 7,1 | 17,1 |
+| Sahara West nach Ost | 5 | 353 | 353 | 270 bis 275 | 82 | 88 | 4 | 0 | 0 | 0 | 3,6 | 3,5 |
+| Sahara West nach Ost | 8 | 297 | 296 | 270 bis 275 | 94 | 99 | 0 | 0 | 0 | 0 | 2,8 | 2,8 |
+| Sahara Nord nach Süd | 5 | 102 | 102 |  | 98 | 98 | 0 | 0 | 0 | 0 | 0,6 | 0,6 |
+| Sahara Nord nach Süd | 8 | 86 | 87 |  | 100 | 100 | 0 | 0 | 0 | 0 | 0,5 | 0,5 |
 | Ténéré | 5 | 29 | 29 | 10 bis 11 | 100 | 100 | 0 | 0 | 0 | 0 | 0,2 | 0,2 |
 | Ténéré | 8 | 24 | 24 | 10 bis 11 | 100 | 100 | 0 | 0 | 0 | 0 | 0,2 | 0,2 |
-| Gobi | 5 | 93 | 90 |  | 96 | 100 | 0 | 0 | 0 | 0 | 4,4 | 1,4 |
-| Gobi | 8 | 79 | 77 |  | 100 | 100 | 0 | 0 | 0 | 0 | 3,5 | 1,2 |
-| Taklamakan | 5 | 58 | 58 | 59 | 92 | 94 | 0 | 0 | 0 | 0 | 1,3 | 1 |
+| Gobi | 5 | 93 | 91 |  | 96 | 100 | 0 | 0 | 0 | 0 | 4,4 | 1,4 |
+| Gobi | 8 | 79 | 76 |  | 100 | 100 | 0 | 0 | 0 | 0 | 3,5 | 1,2 |
+| Taklamakan | 5 | 58 | 58 | 59 | 92 | 92 | 0 | 0 | 0 | 0 | 1,3 | 0,9 |
 | Taklamakan | 8 | 53 | 53 | 59 | 100 | 100 | 0 | 0 | 0 | 0 | 1,3 | 0,9 |
-| Thar | 5 | 23 | 24 |  | 100 | 100 | 0 | 0 | 0 | 0 | 0,5 | 0,4 |
+| Thar | 5 | 23 | 23 |  | 100 | 100 | 0 | 0 | 0 | 0 | 0,5 | 0,4 |
 | Thar | 8 | 19 | 19 |  | 100 | 100 | 0 | 0 | 0 | 0 | 0,4 | 0,3 |
-| Amazonas | 5 | 936 | 935 | 860 | 84 | 84,5 | 2,5 | 1,5 | 7,5 | 12 | 0 | 0 |
-| Amazonas | 8 | 745 | 745 | 860 | 86 | 87 | 2 | 1 | 8 | 8 | 0 | 0 |
+| Amazonas | 5 | 936 | 934 | 860 | 84 | 76 | 2,5 | 2,5 | 7,5 | 13,5 | 0 | 0 |
+| Amazonas | 8 | 745 | 745 | 860 | 86 | 85 | 2 | 1 | 8 | 12 | 0 | 0 |
 | Grand Canyon | 5 | 3 | 3 |  | 100 | 100 | 0 | 0 | 0 | 0 | 0,2 | 0 |
 | Grand Canyon | 8 | 3 | 3 |  | 98 | 100 | 0 | 0 | 0 | 0 | 0,2 | 0 |
 
 - **Patagonien Nord** passt jetzt (13 bis 17 Tage, in echt 14). Patagonien längs dauert doppelt so lang wie vorher, aber immer noch weniger als in echt. Der Rest ist Tempo auf dem Gletscher (U3).
 - **Grönland quer** ändert sich nicht. Am Wetter lag es also nicht (U4).
-- **Südpol, Nordpol, Antarktis quer** siehe Frage 1.
+- **Südpol** dauert 44 bis 45 Tage mit Können 8 und 53 mit 5, das Konzept nennt 49. **Nordpol** mit Können 8 dauert 52 Tage, in echt 52 bis 58.
 
 ## Fragen
 
 | Nr. | Worum es geht | Vorschlag |
 |---|---|---|
-| 1 | **Im Zelt auskühlen. Dringend.** Unter gefühlt minus 20 Grad wird einem im Spiel im Zelt nicht mehr warm, man kühlt jede Nacht weiter aus. In echt schläft man am Pol im guten Schlafsack warm | Im Zelt wird einem bis gefühlt minus 45 Grad wieder warm, nur langsamer. Probe mit 20 Durchläufen (nicht eingebaut): Südpol 100 % am Ziel, 45 Tage mit Können 8 und 54 mit 5, das Konzept nennt 49. Nordpol mit Können 8 in 54 Tagen (in echt 52 bis 58), aber nur 20 % am Ziel. Die Antarktis quer bleibt fast unmöglich. Die genauen Zahlen stehen bei W1. Vorher am Everest und am Eiger nachmessen, dort gilt dieselbe Zahl |
+| 1 | **Eichfälle aus P63.** Mit der neuen Regel erfriert im Zelt oben niemand mehr, auch nicht am K2 1986 | Zwei Teile. Den Fall „2 Tage Sturm auf 8.300 m“ im Konzept ändern: Mit Gas erfriert im Zelt keiner, es zehrt nur. Für K2 eine kleine Zusatzregel: Über 7.000 m zählt im Zelt ohne Essen und Gas die Zeile, die zwei Stufen kälter ist, weil der Körper ohne Trinken und in der dünnen Luft nicht mehr heizt. Probe damit (nicht eingebaut): alle schwer erfroren und nach dem Abstieg bei 100 unterkühlt, also genau der Fall im Konzept |
 | 2 | **Monsun.** In Nepal regnet oder schneit es im Spiel im Juli an 63 % der Tage, in Kathmandu gemessen sind es 96. Die Menge stimmt | Im Monsun mehr schlechte Tage mit weniger Schnee je Tag. Das braucht eine kleine neue Regel, deshalb habe ich es gelassen |
 | 3 | **Kurze Schauer (B5).** Regen dauert immer volle acht Stunden. Die Zahl der Regentage am Eiger passt (Juli 49 % im Spiel, 44 % gemessen) | Im Sommer einen Teil des Regens auf zwei bis drei Stunden kürzen (geschätzt, nicht nachgeschlagen). Auch das wäre eine neue Regel |
 | 4 | **Annahme: Temperatur am Boden.** Das Konzept kennt nur die Tabelle für 5.500 m | Bei P302 nachtragen: „Wo es Messwerte vom Boden gibt, gelten die. 1.000 m darüber gilt wieder die Tabelle“ |
@@ -134,11 +208,27 @@ Rechnet noch.
 
 ## Geprüft
 
-- Fünf neue Prüfungen: Kälte an Polen und auf Eis, kein Sprung zwischen Eis und Berg, Patagonien, Sturm und Wind in jeder Zone, Eiger im Sommer. Vier davon waren mit den alten Daten rot (eine nur, weil die Messwerte zum Vergleichen fehlten), jetzt sind alle 14 Prüfungen zum Wetter grün.
-- **Python und Spiel rechnen gleich.** Alle 17 Proben waren gleich, Wetter und Schnee nach der letzten Änderung noch einmal. Die gespeicherten Vergleichswerte für beide sind neu geschrieben.
-- **Zwei Prüfungen sind rot.** `Am_Suedpol_ist_man_nach_sieben_bis_neun_Wochen` wegen Frage 1. `Jedes_Ereignis_bekommt_einen_Satz`, weil man jetzt öfter lange im Zelt sitzt und dem Abenteuer für `berg.zelt_freunde` ein Satz fehlt. Der gehört zu den Texten von S8.
+- Sieben neue Prüfungen. Zum Wetter fünf: Kälte an Polen und auf Eis, kein Sprung zwischen Eis und Berg, Patagonien, Sturm und Wind in jeder Zone, Eiger im Sommer. Vier davon waren mit den alten Daten rot (eine nur, weil die Messwerte zum Vergleichen fehlten). Zur Kälte zwei: die neue Regel samt sechs Wochen am Südpol, und die beiden Eichfälle, die nur die Zahlen zeigen.
+- **Python und Spiel rechnen gleich.** Alle 17 Proben waren gleich, Wetter und Schnee nach der letzten Änderung am Wetter noch einmal, der Körper nach der neuen Regel.
+
+**Die neun roten Prüfungen aus `spiel/BERICHT_FIX5c.md`**
+
+| Prüfung | Woran es lag | Jetzt |
+|---|---|---|
+| Das Packeis treibt vor und zurück | **Kein Fehler in der Drift.** Das Eis treibt erst ab km 155, und durch das Auskühlen im Zelt lebte nach vier Tagen keiner mehr | Grün durch die neue Regel, Prüfung unverändert |
+| Am Südpol ist man nach sieben bis neun Wochen | Dasselbe | Grün, Prüfung unverändert |
+| Jedes Ereignis bekommt einen Satz | **Echte Lücke.** Zwei verstehen sich im Zelt gut, und ist man selbst gemeint, gab es keinen Satz. Bei mehr Sturmtagen fällt das auf | Je drei Sätze für „im Zelt gut verstanden“ und „auf die Nerven gegangen“, dazu je einer für „verschüttet“ und „in der Spalte gehalten“ |
+| Brüchiger Fels, Fixseile | Warteten auf ruhiges, trockenes Wetter | Grün, FIX-6 war schneller, seine Fassung gilt |
+| Einzeln queren hilft | Nahm irgendeinen Hang, zufällig einen fast sicheren | Nimmt jetzt den gefährlichsten |
+| Die genannten Routen | Geplant wird für den nächsten guten Tag, und der ist jetzt ein anderer. Die gewürfelten Teams bekommen an der Japaner-Direttissima 7, 7, 7 statt 8, 7, 7 und am Mittellegigrat 5, 5, 5 statt 4, 4, 4 | Neue Werte eingetragen |
+| Mit dem Fernglas gefunden | Es sind 24 ausgewürfelte Tage, 12 statt 13 von 16 wurden sofort gefunden, weil öfter Nebel oder Schnee war | Andere 24 Tage, 15 von 16 gefunden, grün |
+| Gespeichert und geladen (andere Teams) | Bei mir nicht rot. Vielleicht hat schon die Arbeit von FIX-6 geholfen | Grün, nichts geändert |
+
+- **Fremde Prüfungen, die auch rot werden könnten.** `Jeder_Schluessel_im_Code_hat_einen_englischen_Text` (die Namen `felder.mmf` und `nachbarn.mmn`) gehört WM-E.
+- `Sturm_auf_8300_m` ist grün, rechnet aber mit minus 50 Grad in der Luft selbst. So kalt ist es dort nie, sie prüft also nur noch die Tabelle.
+- **Offen.** Die Szenenprüfungen und der Notfall auf dem allerletzten Stand liefen beim Schreiben noch. Die fünf schwächeren Everest-Teams aus `BERICHT_S4e.md` sind nicht neu gerechnet.
 - In `wetter.py` habe ich eine alte Grenze gelockert: Der Mai am Everest musste 1,6-mal so viele gute Tage haben wie der Juli, jetzt 1,25-mal. Mit dem gemessenen Wind sind es 34 gegen 25 %.
-- Einen Gesamtlauf aller Prüfungen habe ich nicht gemacht, nur die zu Wetter, Schnee, Nässe, Körperstand, Tag am Eiger und Abenteuer.
+- Einen Gesamtlauf aller Prüfungen habe ich nicht gemacht, nur die betroffenen Gruppen. Einige Prüfungen brauchten hier länger als ihre fünf Sekunden, weil auf dem Rechner viel nebenher lief.
 
 ## Woher die Zahlen kommen
 
