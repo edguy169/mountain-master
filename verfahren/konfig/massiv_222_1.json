@@ -1,0 +1,300 @@
+{
+ "nr": 180,
+ "name": "Central Hindu Kush, Koh-e Bandaka",
+ "ordner": "massiv_180_central_hindu_kush_koh_e_bandaka",
+ "stueck": "222.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  180
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32642,
+ "hoehen": [
+  "nasa_hma"
+ ],
+ "rgi": 14,
+ "halbkugel": "N",
+ "baumgrenze": 3100,
+ "schneegrenze": 5000,
+ "hauptwind_grad": 263,
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": [],
+  "text": "Angenommen, die Recherche nennt kein Gestein"
+ },
+ "gipfel": [
+  {
+   "name": "Koh-e Bandaka",
+   "lat": 36.178619,
+   "lon": 70.983083,
+   "z": 6843,
+   "id": "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_E_BANDAKA",
+   "suche_m": 60,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 79 m neben der Kartenliste"
+  },
+  {
+   "name": "Koh-e-Ka-Safed",
+   "lat": 36.1428,
+   "lon": 70.9825,
+   "z": 6192,
+   "id": "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_E_KA_SAFED",
+   "suche_m": 60
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "Koh-e Bandaka, Südwestwand": 4,
+  "Koh-e Bandaka, Nordostwand 8": 4
+ },
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Höhen: High Mountain Asia 8-meter DEM Mosaics V1 (D. Shean, NASA NSIDC DAAC, 2017)",
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "hma_kacheln": [
+  333,
+  332
+ ],
+ "luecke_glatt": [],
+ "zu_pruefen": [],
+ "res": 5,
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "gras_bis": 4000,
+ "grob_rand": [
+  0.05,
+  0.08,
+  0.05,
+  0.05
+ ],
+ "grenze_punkte": [
+  {
+   "name": "Westtal Mitte",
+   "lat": 36.17,
+   "lon": 70.892,
+   "art": "tal"
+  },
+  {
+   "name": "Westtal oben",
+   "lat": 36.2,
+   "lon": 70.911,
+   "art": "tal"
+  },
+  {
+   "name": "Westtal Ende",
+   "lat": 36.237,
+   "lon": 70.919,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm im Norden",
+   "lat": 36.25,
+   "lon": 70.95,
+   "art": "pass"
+  },
+  {
+   "name": "Nordgletscher",
+   "lat": 36.246,
+   "lon": 71.0,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm im Nordosten",
+   "lat": 36.23,
+   "lon": 71.0,
+   "art": "pass"
+  },
+  {
+   "name": "Seitengletscher",
+   "lat": 36.212,
+   "lon": 71.007,
+   "art": "tal"
+  },
+  {
+   "name": "Ostgletscher",
+   "lat": 36.185,
+   "lon": 71.017,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm im Osten",
+   "lat": 36.166,
+   "lon": 71.003,
+   "art": "pass"
+  },
+  {
+   "name": "Becken im Osten",
+   "lat": 36.15,
+   "lon": 71.002,
+   "art": "tal"
+  },
+  {
+   "name": "Osttal",
+   "lat": 36.13,
+   "lon": 71.008,
+   "art": "tal"
+  },
+  {
+   "name": "Osttal unten",
+   "lat": 36.108,
+   "lon": 71.014,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm im Süden",
+   "lat": 36.098,
+   "lon": 70.99,
+   "art": "pass"
+  },
+  {
+   "name": "Südgletscher",
+   "lat": 36.098,
+   "lon": 70.96,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm im Südwesten",
+   "lat": 36.1,
+   "lon": 70.93,
+   "art": "pass"
+  },
+  {
+   "name": "Südwesttal",
+   "lat": 36.12,
+   "lon": 70.898,
+   "art": "tal"
+  },
+  {
+   "name": "Rücken über dem Zusammenfluss",
+   "lat": 36.128,
+   "lon": 70.888,
+   "art": "pass"
+  },
+  {
+   "name": "Westtal unten",
+   "lat": 36.14,
+   "lon": 70.88,
+   "art": "tal"
+  }
+ ],
+ "orte_korrektur": {
+  "Basislager im Sakhi-Tal": {
+   "lat": 36.2215,
+   "lon": 70.9195,
+   "z": 4100
+  },
+  "Iblar-Basislager": {
+   "lat": 36.15,
+   "lon": 70.9252,
+   "z": 4114
+  }
+ },
+ "namen_umschrift": {
+  "کوه بندکا": "Koh-e Bandaka",
+  "قلعه سرخ": "Koh-e-Ka-Safed",
+  "Pīr Yakhhā-ye Darah Sakhī": "Pir Jachha-je Dara Sachi"
+ },
+ "namen_dazu": [
+  {
+   "name": "Bandaka Nord",
+   "lat": 36.18587,
+   "lon": 70.98037,
+   "z": 6725
+  }
+ ],
+ "einheit_klein_km2": 30,
+ "einheit_gross_km2": 110,
+ "schnee_ab": 4400,
+ "lawine_faktor_grund": "Annahme wie im Pamir: Juli bis September ist es trocken, der meiste Schnee fällt im Winter und Frühjahr. Gilt nur für die Stufe der Anzeige",
+ "hoehen_name": "NASA HMA 8 m (Kacheln 332 und 333), Lücken Copernicus GLO-30, gerechnet auf 5 m",
+ "offen_punkte": [
+  "Die 8-m-Messung hat hier große Lücken, mehr als die Hälfte des Stücks steht auf 30-m-Höhen.",
+  "Gneis im ganzen Gebiet, Baumgrenze 3.100 m, Wiese bis 4.000 m und Schneegrenze 5.000 m sind angenommen.",
+  "Beide Basislager sind geschätzt und liegen im Talgrund auf ihrer Höhe. Die alten Punkte lagen 270 bis 1.500 m zu hoch.",
+  "Koh-e-Ka-Safed heißt in OpenStreetMap Qalah-je Surch (6.171 m).",
+  "Die Nordostwand (1977) steht nicht in der Recherche und fehlt deshalb.",
+  "Südwand und Nordgrat des Bandaka: Die unteren Punkte lagen jenseits eines Nachbargipfels, sie stehen jetzt im Gletscherbecken direkt unter der Wand. Geschätzt."
+ ],
+ "wegpunkte_genau": [
+  "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_E_KA_SAFED"
+ ],
+ "leichteste_frei_grund": {
+  "Koh-e Bandaka, Südwestwand": "Die Route „Südwand (Briten 1967)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Koh-e Bandaka, Nordostwand 8": "Die Route „Nordwand (Italiener 1965)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a032": 4,
+  "e01a065": 4
+ },
+ "wegpunkte_korrektur": [
+  {
+   "name": "Gletscher unter der Südwand",
+   "z": 5100,
+   "lat": 36.164,
+   "lon": 70.955,
+   "grund": "Die Stelle der Recherche lag jenseits eines anderen Bergs, die Route wäre über ihn gelaufen. Geschätzt am Gelände"
+  },
+  {
+   "name": "Wandfuß Süd",
+   "z": 5400,
+   "lat": 36.167,
+   "lon": 70.966,
+   "grund": "Die Stelle der Recherche lag jenseits eines anderen Bergs, die Route wäre über ihn gelaufen. Geschätzt am Gelände"
+  },
+  {
+   "name": "Eisfelder der Südwand",
+   "z": 5700,
+   "lat": 36.16963,
+   "lon": 70.97613,
+   "grund": "Die Stelle der Recherche lag jenseits eines anderen Bergs, die Route wäre über ihn gelaufen. Geschätzt am Gelände"
+  },
+  {
+   "name": "Rinnen in Wandmitte",
+   "z": 6000,
+   "lat": 36.1713,
+   "lon": 70.977,
+   "grund": "Die Stelle der Recherche lag jenseits eines anderen Bergs, die Route wäre über ihn gelaufen. Geschätzt am Gelände"
+  },
+  {
+   "name": "Obere Felszone Süd",
+   "z": 6300,
+   "lat": 36.1736,
+   "lon": 70.9788,
+   "grund": "Die Stelle der Recherche lag jenseits eines anderen Bergs, die Route wäre über ihn gelaufen. Geschätzt am Gelände"
+  },
+  {
+   "name": "Ausstieg Südwand",
+   "z": 6550,
+   "lat": 36.1765,
+   "lon": 70.981,
+   "grund": "Die Stelle der Recherche lag jenseits eines anderen Bergs, die Route wäre über ihn gelaufen. Geschätzt am Gelände"
+  },
+  {
+   "name": "Gletscher unter dem Nordgrat",
+   "z": 5700,
+   "lat": 36.19678,
+   "lon": 70.977813,
+   "grund": "Die Stelle der Recherche lag jenseits eines anderen Bergs, die Route wäre über ihn gelaufen. Geschätzt am Gelände"
+  },
+  {
+   "name": "Fuß des Nordgrats",
+   "z": 6000,
+   "lat": 36.1938,
+   "lon": 70.979,
+   "grund": "Die Stelle der Recherche lag jenseits eines anderen Bergs, die Route wäre über ihn gelaufen. Geschätzt am Gelände"
+  }
+ ],
+ "wegpunkte_berichtigt": {
+  "Koh-e-Ka-Safed|Iblar-Seitental": [
+   36.14675,
+   70.936546,
+   4700
+  ]
+ }
+}

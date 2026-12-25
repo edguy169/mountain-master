@@ -13,6 +13,7 @@ Läuft seit dem 24.12.2026, 22:31 Uhr. Eine Zeile je Karte, laufend ergänzt.
 | 239.1 Kokshaal-Too | 593 km² (Liste 448) | 212.916 | 30, 4 | 37,3 | ja, ja | 0 falsch gemeldet, Pik Sabor geklärt |
 | 88.1 Pik Talgar | 225 km² (Liste 299) | 99.635 | 4, 4 | 31,9 | ja, ja | 0 falsch gemeldet |
 | 259.1 Karl Marx und Engels | 187 km² (Liste 155) | 77.849 | 26, 4 | 27,1 | ja, ja | 0 falsch gemeldet |
+| 222.1 Koh-e Bandaka | 183 km² (Liste 150) | 88.202 | 7, 4 | 29,7 | ja, ja | 2 Einstiege hinter einem Nachbargipfel, berichtigt |
 
 ## Höhen der NASA
 
@@ -49,6 +50,7 @@ Die ersten vier brauchen den Schlüssel also nicht und werden zuerst gebaut.
 - **239.1.** Ab hier nach „Sparsam bauen“. 86 % NASA, die steilsten Wände nur 30 m. **Bekannt falsch, von der Prüfung nicht gemeldet:** The Spear (2016) läuft neben Lost in China statt in der Wandmitte, Dankova 1998 beginnt im Osten statt am Grigorjew-Gletscher. Basislager geschätzt.
 - **88.1.** 93 % NASA. Lager am Bogdanowitsch-Gletscher geschätzt (Lagerplatz Nunatak der Landkarte). Der Nordostgrat geht zwischendurch 152 m bergab. Einige Gipfelnamen stehen in russischer Beugung (Gorina, Aristowa).
 - **259.1.** 74 % NASA. Die Grenze läuft im Süden und Westen stellenweise als Ring über Grate statt im Tal, der Pik Tadschikistan liegt außerhalb. Der Südgrat am Marx liegt eher südwestlich. Gestein, Schnee- und Baumgrenze geschätzt.
+- **222.1.** Nur rund 40 % NASA, der Rest 30 m. Südwand und Nordgrat begannen hinter einem Nachbargipfel, jetzt unter der Wand (geschätzt).
 
 ## Hängt
 
@@ -62,3 +64,4 @@ Der Vorschlag ist jeweils schon umgesetzt.
 2. **Recherche zum Pik Slesova berichtigen?** Vorschlag: ja, eine Notiz mit der richtigen Lage. Die Karte stimmt schon, die Recherche ist unverändert.
 3. **199.1 in zwei Karten teilen, weil die Ziele 20 km auseinanderliegen?** Vorschlag: nein, dazwischen stehen bekannte Berge (Pik Alexander Blok, Piramidalny, Asan).
 4. **239.1, The Spear und Dankova 1998 noch richten?** Vorschlag: ja, mit dem Nachtragen von Routen, ohne Neubau.
+5. **Nordostwand des Bandaka von 1977 nachtragen?** Sie fehlt in der Recherche, obwohl sie die berühmteste Route am Berg ist. Vorschlag: ja, recherchieren und ohne Neubau einsetzen.

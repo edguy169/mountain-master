@@ -388,5 +388,5 @@ Er steht im Auftrag des Auftraggebers. Als eine Zeile `Authorization: Bearer <Sc
 - [ ] 219.1 High Hindu Kush, Noshaq, 1325 km² (Lagen berichtigt)
 - [ ] 221.1 Central Hindu Kush, Koh-i-Marchech, 560 km² (9 Berge in Nuristan, Lagen berichtigt)
 - [ ] 221.2 Central Hindu Kush, Mir Samir, 113 km² (am 24.12.2026 von 221.1 getrennt, liegt 87 km weiter südwestlich)
-- [ ] 222.1 Central Hindu Kush, Koh-e Bandaka, 150 km² (jetzt mit Koh-e-Ka-Safed, 4 km südlich)
+- [x] 222.1 Central Hindu Kush, Koh-e Bandaka, 150 km² (jetzt mit Koh-e-Ka-Safed, 4 km südlich)
 
