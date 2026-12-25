@@ -180,7 +180,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | | Karte | Ziele | km² | Höhen |
 |---|---|---|---|---|
 | [x] | 75.1 North Cascades, Early Winters Spires | 5 | 509 | USGS 3DEP 10 m, oft 1 m |
-| [ ] | 132.1 Central Washington Cascades, Mount Stuart | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
+| [x] | 132.1 Central Washington Cascades, Mount Stuart | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
 | [ ] | 133.1 Central Washington Cascades, Mount Index | 2 | 178 | USGS 3DEP 10 m, oft 1 m |
 | [ ] | 78.1 Teton Range | 3 | 226 | USGS 3DEP 10 m, oft 1 m |
 | [ ] | 235.1 Wind River Range, Wolf’s Head | 4 | 231 | USGS 3DEP 10 m, oft 1 m |

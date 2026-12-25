@@ -1,0 +1,72 @@
+{
+ "nr": 103,
+ "name": "Central Washington Cascades, Mount Stuart",
+ "ordner": "massiv_103_central_washington_cascades_mount_stuart",
+ "stueck": "132.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  103
+ ],
+ "landschaft": "sierra",
+ "grenzen": null,
+ "epsg": 32610,
+ "hoehen": [
+  "usa_1m",
+  "usa"
+ ],
+ "rgi": 2,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2100,
+ "schneegrenze": 2600,
+ "hauptwind_grad": 256,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount Stuart",
+   "lat": 47.475125,
+   "lon": -120.902334,
+   "z": 2870,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_STUART",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 102 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "zu_pruefen": [],
+ "laserscan": [
+  "USGS_1M_10_x65y526_WA_EasternCascades_2019_B19.tif",
+  "USGS_1M_10_x65y527_WA_EasternCascades_2019_B19.tif",
+  "USGS_1M_10_x66y526_WA_EasternCascades_2019_B19.tif",
+  "USGS_1M_10_x66y527_WA_EasternCascades_2019_B19.tif",
+  "USGS_1M_10_x65y526_WA_CentralWildfire_D22.tif",
+  "USGS_1M_10_x66y526_WA_CentralWildfire_D22.tif",
+  "USGS_1M_10_x66y527_WA_CentralWildfire_D22.tif"
+ ],
+ "gipfel_heben": false,
+ "wege_bis_z": 2100,
+ "offen_punkte": [
+  "Die Höhen kommen fast ganz aus dem Laserscan des USGS (1 m), der Rest aus den 10-m-Höhen.",
+  "Die Wegpunkte der Recherche passen auf rund 20 m genau zum Gelände und sind unverändert übernommen, der Verlauf dazwischen ist vom Programm gesucht.",
+  "Die Linie der Landkarte durch den Cascadian Couloir ist über 2100 m kein Wanderweg mehr.",
+  "Baumgrenze 2100 m und Schneegrenze 2600 m sind geschätzt.",
+  "Die Grenze läuft als Tallinie in einem Ring um den Berg und die Zustiege, im Osten über den Sherpa Pass."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}
