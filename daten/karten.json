@@ -1,6 +1,11 @@
 {
  "stand": "v421, P312",
  "regel": "Ziele bis 30 km Luftlinie gehören zu einem Gebiet. Ein Stück hat höchstens so viel Gelände wie 40 mal 40 km. Grenzen im Tal, beim Bauen genau gezogen. km2 und grenzen sind geschätzt.",
+ "ausnahmen": {
+  "grund": "Diese Karten sind schon einzeln gebaut und bleiben deshalb getrennt, auch wenn sie nach der Regel zusammengehören würden (Anfrage 25). Bei den Gebieten mit zwei einzelnen Stücken wurden die Übergänge am 24.12.2026 gestrichen, weil es keine gibt",
+  "getrennt": [[134, 138], [212, 213], [221, 222]],
+  "ohne_uebergang": [43, 173, 221]
+ },
  "gebiete": [
   {
    "nr": 1,
@@ -6138,7 +6143,11 @@
      ],
      "ziele": [
       "NEU|Eldorado Canyon und Flatirons|Flatirons",
-      "NEU|Eldorado Canyon und Flatirons|Redgarden Wall"
+      "NEU|Eldorado Canyon und Flatirons|Redgarden Wall",
+      "NEU|Eldorado Canyon und Flatirons|First Flatiron",
+      "NEU|Eldorado Canyon und Flatirons|The Bastille",
+      "NEU|Eldorado Canyon und Flatirons|The Maiden",
+      "NEU|Eldorado Canyon und Flatirons|Wind Tower"
      ],
      "nachbarn": [],
      "stand": "gebaut"
@@ -6250,7 +6259,11 @@
       -116.153
      ],
      "ziele": [
-      "NEU|Joshua Tree|Hidden Valley und Saddle Rocks"
+      "NEU|Joshua Tree|Hidden Valley und Saddle Rocks",
+      "NEU|Joshua Tree|Cyclops Rock",
+      "NEU|Joshua Tree|Hidden Tower",
+      "NEU|Joshua Tree|Intersection Rock",
+      "NEU|Joshua Tree|The Old Woman"
      ],
      "nachbarn": [],
      "stand": "gebaut"
