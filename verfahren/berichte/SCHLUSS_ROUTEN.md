@@ -34,6 +34,8 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 | [x] | massiv_18_kaisergebirge | 33 | 0 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_27_ortler_adamello_brenta | 79 | 4 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_31_urner_alpen_wendenstoecke | 1 | 0 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_24_grossglockner_zillertal | 12 | 0 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_20_allgaeuer_und_lechtaler_alpen | 1 | 0 | 0 | 0 | 0 | ja, ja |
 
 ## Behalten wie vorher oder nachzusehen
 
