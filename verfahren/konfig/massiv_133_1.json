@@ -1,0 +1,607 @@
+{
+ "nr": 103,
+ "name": "Central Washington Cascades, Mount Index",
+ "ordner": "massiv_103_central_washington_cascades_mount_index",
+ "stueck": "133.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  103
+ ],
+ "landschaft": "sierra",
+ "grenzen": null,
+ "epsg": 32610,
+ "hoehen": [
+  "usa_1m",
+  "copernicus"
+ ],
+ "rgi": 2,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1600,
+ "schneegrenze": 2300,
+ "hauptwind_grad": 215,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Granit",
+  "fest": 1,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Mount Index",
+    "gestein": "Granit",
+    "fest": 2,
+    "umkreis": [
+     47.779,
+     -121.581,
+     2500
+    ],
+    "z": [
+     700,
+     1830
+    ]
+   },
+   {
+    "name": "Index Town Wall",
+    "gestein": "Granit",
+    "fest": 0,
+    "umkreis": [
+     47.822,
+     -121.568,
+     1000
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Mount Index",
+   "lat": 47.774179,
+   "lon": -121.579947,
+   "z": 1826,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_INDEX",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 64 m neben der Kartenliste"
+  },
+  {
+   "name": "Index Town Wall",
+   "lat": 47.82412,
+   "lon": -121.5662,
+   "z": 549,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_INDEX_TOWN_WALL",
+   "suche_m": 30,
+   "lage": "Oberkante der Oberen Town Wall im Laserscan"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "e01a219": 5
+ },
+ "zu_pruefen": [],
+ "laserscan": [
+  "USGS_1M_10_x60y530_WA_KingCounty_2021_B21.tif",
+  "USGS_one_meter_x60y530_WA_Western_North_2016.tif",
+  "USGS_1M_10_x60y529_WA_KingCounty_2021_B21.tif",
+  "USGS_1M_10_x61y530_WA_KingCounty_2021_B21.tif",
+  "USGS_one_meter_x61y530_WA_Western_North_2016.tif"
+ ],
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "wegpunkte_neu": {
+  "ROUTE_INDEX_TOWN_WALL_TOWN_CRIER": {
+   "punkte": [
+    [
+     "Parkplatz an der Lower Town Wall",
+     47.8176,
+     -121.5745,
+     164
+    ],
+    [
+     "Upper Town Wall Trail bei Town Crier",
+     47.8216,
+     -121.5679,
+     308
+    ],
+    [
+     "Einstieg Town Crier",
+     47.8238,
+     -121.56585,
+     409
+    ],
+    [
+     "Stand 1 Town Crier",
+     47.82386,
+     -121.56585,
+     432
+    ],
+    [
+     "Stand 2 Town Crier",
+     47.82389,
+     -121.56585,
+     460
+    ],
+    [
+     "Stand 3 Town Crier",
+     47.82392,
+     -121.56585,
+     480
+    ],
+    [
+     "Stand 4 Town Crier",
+     47.82396,
+     -121.56585,
+     508
+    ],
+    [
+     "Stand 5 Town Crier",
+     47.82399,
+     -121.56585,
+     529
+    ],
+    [
+     "Oberkante Town Crier",
+     47.82412,
+     -121.56585,
+     554
+    ]
+   ],
+   "enden": [
+    308,
+    409,
+    432,
+    460,
+    480,
+    508,
+    529
+   ]
+  },
+  "ROUTE_INDEX_TOWN_WALL_WATERWAY_LEFT": {
+   "punkte": [
+    [
+     "Parkplatz an der Lower Town Wall",
+     47.8176,
+     -121.5745,
+     164
+    ],
+    [
+     "Upper Town Wall Trail bei Waterway",
+     47.8216,
+     -121.5679,
+     308
+    ],
+    [
+     "Einstieg Waterway",
+     47.82399,
+     -121.56535,
+     401
+    ],
+    [
+     "Stand 1 Waterway",
+     47.82406,
+     -121.56535,
+     434
+    ],
+    [
+     "Stand 2 Waterway",
+     47.82408,
+     -121.56535,
+     459
+    ],
+    [
+     "Stand 3 Waterway",
+     47.82412,
+     -121.56535,
+     493
+    ],
+    [
+     "Stand 4 Waterway",
+     47.82416,
+     -121.56535,
+     520
+    ],
+    [
+     "Oberkante Waterway",
+     47.82426,
+     -121.56535,
+     551
+    ]
+   ],
+   "enden": [
+    308,
+    401,
+    434,
+    459,
+    493,
+    520
+   ]
+  },
+  "ROUTE_INDEX_TOWN_WALL_THE_AVE": {
+   "punkte": [
+    [
+     "Parkplatz an der Lower Town Wall",
+     47.8176,
+     -121.5745,
+     164
+    ],
+    [
+     "Upper Town Wall Trail bei The Ave",
+     47.8216,
+     -121.5679,
+     308
+    ],
+    [
+     "Einstieg The Ave",
+     47.82358,
+     -121.5663,
+     417
+    ],
+    [
+     "Stand 1 The Ave",
+     47.8237,
+     -121.5663,
+     445
+    ],
+    [
+     "Stand 2 The Ave",
+     47.82374,
+     -121.5663,
+     483
+    ],
+    [
+     "Stand 3 The Ave",
+     47.82379,
+     -121.5663,
+     513
+    ],
+    [
+     "Oberkante The Ave",
+     47.82397,
+     -121.5663,
+     543
+    ]
+   ],
+   "enden": [
+    308,
+    417,
+    445,
+    483,
+    513
+   ]
+  },
+  "ROUTE_INDEX_TOWN_WALL_ABRAXAS": {
+   "punkte": [
+    [
+     "Parkplatz an der Lower Town Wall",
+     47.8176,
+     -121.5745,
+     164
+    ],
+    [
+     "Upper Town Wall Trail bei Abraxas",
+     47.8216,
+     -121.5679,
+     308
+    ],
+    [
+     "Einstieg Abraxas",
+     47.82338,
+     -121.5672,
+     435
+    ],
+    [
+     "Stand 1 Abraxas",
+     47.82346,
+     -121.5672,
+     462
+    ],
+    [
+     "Stand 2 Abraxas",
+     47.82348,
+     -121.5672,
+     481
+    ],
+    [
+     "Stand 3 Abraxas",
+     47.8235,
+     -121.5672,
+     508
+    ],
+    [
+     "Oberkante Abraxas",
+     47.82363,
+     -121.5672,
+     537
+    ]
+   ],
+   "enden": [
+    308,
+    435,
+    462,
+    481,
+    508
+   ]
+  },
+  "MM_NEU_INDEX_TOWN_WALL_DAVIS_HOLLAND": {
+   "punkte": [
+    [
+     "Parkplatz an der Lower Town Wall",
+     47.8176,
+     -121.5745,
+     164
+    ],
+    [
+     "Upper Town Wall Trail bei Davis Holland",
+     47.8216,
+     -121.5679,
+     308
+    ],
+    [
+     "Einstieg Davis Holland",
+     47.82349,
+     -121.5668,
+     426
+    ],
+    [
+     "Stand 1 Davis Holland",
+     47.82355,
+     -121.5668,
+     457
+    ],
+    [
+     "Stand 2 Davis Holland",
+     47.82357,
+     -121.5668,
+     489
+    ],
+    [
+     "Stand 3 Davis Holland",
+     47.8236,
+     -121.5668,
+     513
+    ],
+    [
+     "Oberkante Davis Holland",
+     47.82374,
+     -121.5668,
+     541
+    ]
+   ],
+   "enden": [
+    308,
+    426,
+    457,
+    489,
+    513
+   ]
+  },
+  "MM_NEU_INDEX_TOWN_WALL_LEICHTESTER_WEG": {
+   "punkte": [
+    [
+     "Parkplatz an der Lower Town Wall",
+     47.8176,
+     -121.5745,
+     164
+    ],
+    [
+     "Upper Town Wall Trail bei DGS",
+     47.8216,
+     -121.5679,
+     308
+    ],
+    [
+     "Einstieg DGS",
+     47.82328,
+     -121.5676,
+     444
+    ],
+    [
+     "Stand 1 DGS",
+     47.82337,
+     -121.5676,
+     472
+    ],
+    [
+     "Stand 2 DGS",
+     47.82342,
+     -121.5676,
+     506
+    ],
+    [
+     "Oberkante DGS",
+     47.82356,
+     -121.5676,
+     535
+    ]
+   ],
+   "enden": [
+    308,
+    444,
+    472,
+    506
+   ]
+  },
+  "MM_NEU_INDEX_TOWN_WALL_CITY_PARK": {
+   "punkte": [
+    [
+     "Parkplatz an der Lower Town Wall",
+     47.8176,
+     -121.5745,
+     164
+    ],
+    [
+     "Wandfuß City Park",
+     47.81845,
+     -121.57122,
+     154
+    ],
+    [
+     "Stand 1 City Park",
+     47.8185,
+     -121.57122,
+     187
+    ],
+    [
+     "Stand 2 City Park",
+     47.81858,
+     -121.57122,
+     226
+    ],
+    [
+     "Stand 3 City Park",
+     47.81869,
+     -121.57122,
+     261
+    ],
+    [
+     "Ausstieg City Park",
+     47.81891,
+     -121.57122,
+     296
+    ]
+   ],
+   "enden": [
+    154,
+    187,
+    226,
+    261
+   ]
+  },
+  "MM_NEU_INDEX_TOWN_WALL_GODZILLA": {
+   "punkte": [
+    [
+     "Parkplatz an der Lower Town Wall",
+     47.8176,
+     -121.5745,
+     164
+    ],
+    [
+     "Wandfuß Godzilla",
+     47.81848,
+     -121.57109,
+     152
+    ],
+    [
+     "Mitte Godzilla",
+     47.81856,
+     -121.57109,
+     192
+    ],
+    [
+     "Stand Godzilla",
+     47.81862,
+     -121.57109,
+     227
+    ]
+   ],
+   "enden": [
+    152,
+    192
+   ]
+  },
+  "MM_NEU_MOUNT_INDEX_MIDDLE_PEAK_EAST_FACE": {
+   "punkte": [
+    [
+     "Parkplatz Lake Serene Trail",
+     47.809,
+     -121.5737,
+     173
+    ],
+    [
+     "Lake Serene",
+     47.785305,
+     -121.571633,
+     768
+    ],
+    [
+     "Nordufer",
+     47.7845,
+     -121.5752,
+     819
+    ],
+    [
+     "Südrand der North Peak Ostwand",
+     47.7812,
+     -121.5776,
+     1070
+    ],
+    [
+     "Rinne zwischen North und Middle",
+     47.781,
+     -121.5786,
+     1168
+    ],
+    [
+     "Felspfeiler links der Rinne",
+     47.7805,
+     -121.5797,
+     1358
+    ],
+    [
+     "Biwakstufe an der Rippe",
+     47.7802,
+     -121.58005,
+     1499
+    ],
+    [
+     "Zwei Türme an der Rippe",
+     47.78,
+     -121.5806,
+     1586
+    ],
+    [
+     "Middle Peak",
+     47.77968,
+     -121.58171,
+     1680
+    ],
+    [
+     "Scharte zwischen Middle und Main Peak",
+     47.778,
+     -121.5807,
+     1510
+    ],
+    [
+     "Gipfel Mount Index",
+     47.774179,
+     -121.579947,
+     1829
+    ]
+   ],
+   "enden": [
+    768,
+    1070,
+    1168,
+    1358,
+    1499,
+    1586,
+    1680,
+    1510
+   ]
+  }
+ },
+ "wegpunkte_grund": "nach Laserscan, Landkarte und Beschreibung",
+ "leichteste_frei_grund": {
+  "e01a219": "Die Route „North Peak West Face“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a219": 5
+ },
+ "offen_punkte": [
+  "Der Laserscan (2016 und 2021) deckt 86 Prozent. Die Lücke am Mount Persis und am Nordfuß des North Peak füllt Copernicus mit 30 m, weil die 10-m-Höhen des USGS dort eine falsche Stufe bis 140 m haben. Copernicus misst Baumkronen mit, das Gelände kann dort zu hoch sein.",
+  "Baumgrenze 1600 m und Schneegrenze 2300 m sind geschätzt.",
+  "Der Fels der Index Town Wall gilt als fest, der Mount Index als brüchig. Granit am Mount Index ist nach der Recherche geschätzt.",
+  "Die Obere Town Wall ist im Laserscan rund 130 m hoch und beginnt bei 410 bis 440 m, die Recherche nennt 375 m. Es gilt der Laserscan.",
+  "Die Routen der Town Wall sind an die Wand im Laserscan gelegt, Godzilla nach der Landkarte. Die Abstände der Routen untereinander sind geschätzt.",
+  "Die Karte hat 75 statt 178 km², die Grenze läuft in einem Ring um beide Ziele und schneidet im Norden den Hang über der Town Wall.",
+  "Die Zustiege am Lake Serene laufen am Ufer entlang, die Lage der Pfade dort ist geschätzt."
+ ]
+}

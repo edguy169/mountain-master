@@ -201,7 +201,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 218.1 Mackenzie Mountains, 113 km²
 - [x] 75.1 North Cascades, Early Winters Spires, 509 km²
 - [x] 132.1 Central Washington Cascades, Mount Stuart, 113 km²
-- [ ] 133.1 Central Washington Cascades, Mount Index, 178 km²
+- [x] 133.1 Central Washington Cascades, Mount Index, 178 km²
 - [x] 78.1 Teton Range, 226 km²
 - [ ] 235.1 Wind River Range, Wolf’s Head, 231 km², Gipfel weit weg: Monolith Peak 5,1 km
 - [ ] 236.1 Wind River Range, Gannett Peak, 113 km²

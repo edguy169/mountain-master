@@ -97,6 +97,7 @@ Vorschlag nach der Nacht: Liegt der gefundene Wandpunkt am oberen Rand des Netze
 
 - **Abbruch bei Routen ohne Wegpunkte (Liste O, 25.12.2026, nicht geändert).** `wegpunkte.py`, Zeile 178. Umgehung: `wegpunkte_genau`.
 - **Mindestwert der Wände nach geänderten Linien (Liste O, 25.12.2026).** `ab routen` reicht nicht immer, sicher ist `ab bau`.
+
 - **J, 25.12.2026. `neu.py` und altes Vulkangestein.** Andesit und Rhyolith ohne Krater und Asche (Toubkal, Korsika) sind keine Vulkane, dort `vulkan` von Hand herausnehmen. Vorschlag: nur wenn die Recherche auch Krater, Asche oder Lava nennt. Basaltgänge zählen seit heute nicht mehr.
 
 Nacht C, 25.12.2026
@@ -115,3 +116,7 @@ Trafen die ersten vier Aufnahmen einer Bildkachel nur einen Zipfel des Ausschnit
 - **Alte Raster nach abgebrochenem Laden (Liste P, behoben).** Lag ein Höhenraster in anderer Größe im Arbeitsordner, lag alles bis 1 km daneben. `laden.py` löscht es jetzt.
 - **Japan mit 1 m Höhen (Liste P, behoben).** `japan_1m` lud viel zu viel und sprengte den Speicher. Bei 5 m Raster reicht `japan`, die Höhen sind gleich.
 - **Japanische und chinesische Schrift** erscheint in den Bildern von `bilder.py` als Kästchen, in der Karte ist sie richtig (Liste P, nicht geändert).
+- **Klettergebiet als Gipfel zu weit gerückt (Liste G, 25.12.2026, nicht geändert).** `lagen.py KARTE gipfel setzen` nimmt im Umkreis von 1,5 km jede Stelle mit passender Höhe, die Index Town Wall kam 1,1 km weg. Nach `gipfel setzen` ansehen, ob ein Ziel mehr als 300 m gewandert ist.
+
+- **Zustiege durch Seen (Liste G, 25.12.2026).** `rechnen` achtet nicht auf Wasser. Bei fertigen Karten zeigt es `python3 verfahren/programm/seen_pruefen.py ORDNER`.
+

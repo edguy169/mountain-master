@@ -17,7 +17,8 @@ Begonnen 24.12.2026, 22:20 Uhr. Je Karte ein eigener Agent, gebaut mit `verfahre
 | 218.1 Mackenzie, Lotus Flower Tower | 51.607 | 4, 2 | 15,4 | ja, ja |
 | 75.1 North Cascades | 114.425 | 27, 10 | 37,1 | ja, ja |
 | 132.1 Mount Stuart | 38.676 | 8, 2 | 18,4 | ja, ja |
-| 78.1 Teton Range | 68.745 | 28, 6 | 21,X | ja, ja |
+| 78.1 Teton Range | 68.745 | 28, 6 | 21,0 | ja, ja |
+| 133.1 Mount Index | 39.951 | 15, 2 | 13,6 | ja, ja |
 
 ## Lagen, die falsch waren, und Annahmen
 
@@ -51,6 +52,8 @@ Ab hier sparsam gebaut: das Programm legt die Linien, von Hand nur Falsches.
 
 **78.1 Teton Range** (119 km², das flache Tal im Osten ist weggelassen). Höhen mit 10 m. Underhill Ridge und Petzoldt Ridge hatte das Programm in die Rinne der Owen-Spalding gelegt, dort gilt wieder die Recherche. Der Fels ist überall als fest gerechnet, die Recherche nennt ihn an Grand Teton und Moran nur normal. Der schwarze Basaltgang am Moran fehlt.
 
+**133.1 Mount Index** (75 km², Ring um beide Ziele). Laserdaten auf 86 %, der Rest grob. Sieben Routen der Town Wall lagen neben der Wand, die Middle Peak East Face am falschen Berg, vier Zustiege liefen durch den Lake Serene, alles berichtigt. Abstände der Town-Wall-Routen untereinander geschätzt.
+
 ## Hängt
 
 Bisher keine.
@@ -67,3 +70,4 @@ Bisher keine.
 - `wasser.py`: Schalter `meer_unter` für unruhiges Meer in Laserdaten (Squamish).
 - `lage.py`: bricht nicht mehr ab, wenn Zwischenpunkte keinen Namen haben.
 - `neu.py`: Gletscher in Kanada bis 66 Grad Nord, vorher fehlte dort alles Eis.
+- `seen_pruefen.py` (neu): zeigt bei fertigen Karten, welche Routen durch Wasser laufen. In Liste G sind es nur kurze Stellen (ein bis zwei Felder, am Mount Robson bis vier, meist Bachquerungen am Berg Lake).
