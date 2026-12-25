@@ -17,8 +17,8 @@
  ],
  "rgi": 15,
  "halbkugel": "N",
- "baumgrenze": 3800,
- "schneegrenze": 5300,
+ "baumgrenze": 3900,
+ "schneegrenze": 5200,
  "hauptwind_grad": 271,
  "grenze_ring": {
   "kern_m": 1500,
@@ -33,11 +33,12 @@
  "gipfel": [
   {
    "name": "Saipal",
-   "lat": 29.89083,
-   "lon": 81.495,
+   "lat": 29.88942,
+   "lon": 81.494692,
    "z": 7031,
    "id": "OBJ_HIMALAYA_GURANS_HIMAL_SAIPAL",
-   "suche_m": 150
+   "suche_m": 250,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 162 m neben der Kartenliste"
   }
  ],
  "waende": [],
@@ -46,13 +47,21 @@
  "hinweise_hoehen": [
   "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
  ],
- "zu_pruefen": [
-  "gestein",
-  "baumgrenze",
-  "schneegrenze"
- ],
  "hma_kacheln": [
   606
  ],
- "luecke_glatt": []
+ "luecke_glatt": [],
+ "gras_bis": 4700,
+ "offen_punkte": [
+  "Baumgrenze (3.900 m), Wiesengrenze (4.700 m), Schneegrenze (5.200 m) und Gneis sind geschätzt.",
+  "Alle Linien hat das Programm gelegt (lagen.py rechnen), Lager und Wegpunkte sind geschätzt."
+ ],
+ "grob_rand": [
+  0.08,
+  0.13,
+  0.09,
+  0.12
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
 }

@@ -30,6 +30,7 @@ Läuft seit dem 24.12.2026, 22:31 Uhr. Eine Zeile je Karte, laufend ergänzt.
 | 263.1 Meili Snow Mountains | NASA 8 m (44 % gemessen), sonst Copernicus | 298 km² | 135.631 | 3, 4 | 18,3 | ja, ja | keine falsch gemeldet, Linien vom Programm |
 | 288.1 Labuche / Lapche Kang Group | NASA 8 m (95 % gemessen) | 97 km² | 33.017 | 2, 2 | 5,5 | ja, ja | keine falsch gemeldet, Linien vom Programm. Gipfel saß zuerst 280 m daneben auf einem Messfehler, berichtigt |
 | 261.1 Gurans Himal, Api | NASA 8 m (56,8 % gemessen), sonst Copernicus | 301,0 km² | 137.676 | 8, 2 | 22,2 | ja, ja | keine falsch gemeldet, Linien vom Programm |
+| 262.1 Gurans Himal, Saipal | NASA 8 m (67 % gemessen), sonst Copernicus | 250 km² | 110.210 | 6, 2 | 15,4 | ja, ja | keine falsch gemeldet, Linien vom Programm |
 
 ## Gipfellagen, vor dem Bau geprüft
 
@@ -67,6 +68,7 @@ Am Namcha Barwa (292.1) stimmt die Lage, aber Copernicus ist am Gipfel über 1.0
 - 263.1: Gneis und Granit, Baumgrenze 4.200, Schneegrenze 5.000 geschätzt. Am Kawagebo hat die NASA nichts gemessen. Er ist unbestiegen, alle Linien sind Versuche.
 - 288.1: Gneis, kein Wald, Schneegrenze 5.700 geschätzt, Gipfel 64 m gehoben.
 - 261.1: Gneis, Baumgrenze 3.900, Schneegrenze 5.200 geschätzt. Später nachsehen: der Südsporn (Briten 1980) läuft senkrecht durch die Wand.
+- 262.1: Gneis, Baumgrenze 3.900, Schneegrenze 5.200 geschätzt. Die Landkarte hat den Gipfel 200 m weiter südlich, NASA und Copernicus sind sich an der jetzigen Stelle einig. Drei Basislager liegen 80 bis 400 m zu hoch.
 
 ## Fehler im Programm, behoben
 

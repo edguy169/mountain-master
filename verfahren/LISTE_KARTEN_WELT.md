@@ -386,7 +386,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 251.1 Kongur Shan, Muztagh Ata | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 259.1 Shakhdara Range | 2 | 155 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 261.1 Gurans Himal, Api | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
-| [ ] | 262.1 Gurans Himal, Saipal | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
+| [x] | 262.1 Gurans Himal, Saipal | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 263.1 Meili Snow Mountains | 3 | 263 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 266.1 Trans-Alay Range | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 268.1 Yazgulem Range | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
