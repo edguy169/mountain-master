@@ -2,25 +2,33 @@
 
 Stand geprüft: Commit 6753f0c3, Konzept v451. Regelliste: spiel/RED_K_LISTE_WM.md (331 Regeln).
 
-**ZWISCHENSTAND.** Noch offen sind Welt 1963, Welt im Takt (ferne Touren), alle Karten, Nachwuchs, Partner und Bekannte.
+## Anzahl
 
-## Anzahl bisher
+A: 1 · B: 12 · C: 11
 
-A: 1 · B: 9 · C: 8
+Von 331 Regeln: 223 stimmen, 5 sind falsch, 16 halb, 5 fehlen, 12 sind vergessen, 34 kommen noch, 36 sind nicht oder nur zum Teil geprüft. Widersprüche im Konzept habe ich keine gefunden.
 
 ## Das Wichtigste zuerst
 
-1. **A** Wer in der Kindheit die Schule bis zum Abitur wählt, bekommt am 1. Januar 1963 einen ausgewürfelten Beruf und kann dabei das Abitur verlieren.
-2. **B** Essen und Wohnen haben keine Wirkung.
-3. **B** Bei der Arbeit lernt niemand etwas.
-4. **B** Wochenendtouren und der feste Partner im Wochenplan fehlen und stehen in keinem Paket.
-5. **B** Die Regeln für Bergsteiger im Ostblock fehlen und stehen in keinem Paket.
-6. **B** In großer Höhe mit Sauerstoff gibt es bis 8.000 m zu viele Punkte.
+1. **A** (R1) Wer in der Kindheit die Schule bis zum Abitur wählt, bekommt am 1. Januar 1963 einen ausgewürfelten Beruf und kann dabei das Abitur verlieren.
+2. **B** (R2) Essen und Wohnen haben keine Wirkung.
+3. **B** (R3) Bei der Arbeit lernt niemand etwas.
+4. **B** (R4) Wochenendtouren und der feste Partner im Wochenplan fehlen und stehen in keinem Paket.
+5. **B** (R5) Die Regeln für Bergsteiger im Ostblock fehlen größtenteils und stehen in keinem Paket.
+6. **B** (R20) Das Ersparte beim Start hängt weder am Alter noch am Land.
+7. **B** (R21) Die Japaner am Baltoro Kangri müssen ihre Expedition selbst noch bezahlen.
+8. **B** (R23) Das Comeback aus der Halbrente steht in keinem Paket.
+9. **B** (R6) In großer Höhe mit Sauerstoff gibt es bis 8.000 m zu viele Punkte.
+
+Nicht in einem Paket des Codingplans (bitte dort ergänzen): R3 (Lernen im Beruf), R4, R5, R23, R24.
 
 ## Was nicht geprüft werden konnte
 
-- Es wurde nichts ausgeführt, weil hier das passende Werkzeug zum Bauen (.NET 10) fehlt. Alle Funde sind aus dem Code gelesen.
-- Bergregeln, Seiten und die fünf Platzhalterthemen (laut Auftrag).
+- Es wurde nichts ausgeführt, weil hier das passende Werkzeug zum Bauen (.NET 10) fehlt. Alle Funde sind aus dem Code und den Daten gelesen.
+- Deshalb offen: Geschwindigkeit, der Gleichheitstest zwischen Spieler und anderen und gleich viele Verletzte und Tote bei den fernen Touren.
+- Bergregeln, Seiten und die fünf Platzhalterthemen (laut Auftrag), dazu die Rechnung am Berg außerhalb der Karriere.
+- Große Tabellen sind teils nur in Stichproben verglichen. Welche Regel nicht geprüft ist, steht einzeln in der Liste.
+- Die Karten selbst: geprüft ist nur, wie die Karriere sie anbindet.
 
 ## Funde
 
@@ -69,6 +77,20 @@ A: 1 · B: 9 · C: 8
 - Konzept Zeile 2130 (P82) und 1857 (P205): zuhause kennt man 90 % der Felder bekannter Routen, am neuen Ort erst nach zwölf Monaten.
 - Code: nirgends gefunden. daten/umziehen.json "hausberge_bekannt_nach_monaten" liest niemand.
 
+### R20 (B) Erspartes beim Start ohne Alter und Land
+- Konzept Zeile 10571 bis 10605 (K230, K231, P158): Erspartes je Beruf, mal 0,65 bis 20 Jahre, 0,8 bis 26, 1 bis 34, 1,2 bis 44, 1,4 bis 54, 1,55 darüber. In billigen Ländern entsprechend weniger.
+- Code: Geld/Geldthema.cs:48 und 49 würfelt nur die Spanne aus daten/geld.json "erspartes". Kein Faktor, auch sonst nirgends.
+- Eingabe: Büroangestellter, 18 Jahre. Ergebnis: 600 bis 3.200 M. Erwartet: 390 bis 2.080 M, in einem billigen Land noch weniger.
+
+### R21 (B) Baltoro Kangri muss selbst bezahlt werden
+- Konzept Zeile 15751 bis 15754 (K263, P230): Geld und Genehmigung sind bei allen 20 Startexpeditionen erledigt, die Ersparnisse bleiben. Nur der Antrag am Baltoro Kangri läuft noch.
+- Code: Geld/GeldFahrt.cs:131 gilt nur für "am_berg", "bezahlt" und "erkundung". In daten/expeditionen_zum_start.json steht Baltoro Kangri auf "antrag_laeuft". Der Kommentar über der Funktion nennt das eine Annahme. Sie widerspricht dem Konzept.
+- Ergebnis: Die Mitglieder zahlen aus dem Ersparten, wer es nicht hat, fällt heraus. Erwartet: bezahlt.
+
+### R23 (B) Comeback aus der Halbrente (in keinem Paket)
+- Konzept Zeile 18214 bis 18224 (K308, P296): aus der Halbrente zurück, wenn Feuer, Anlass und Körper reichen.
+- Code: daten/ruhiger_werden.json "comeback" liest niemand. WM6.5 nennt P22, P280, P289 bis P292 und P295, aber nicht P296.
+
 ### Kleinere Fehler (C)
 - R11 Gescheiterte Seillänge bringt 0 statt etwa ein Viertel (Zeile 316, Fern/Fernregeln.cs:63).
 - R12 Bei genau 6 h bzw. 10 h Ausdauer gilt die höhere Schwere (6 statt 4, 7,5 statt 6; Zeile 199 bis 248).
@@ -79,6 +101,8 @@ A: 1 · B: 9 · C: 8
 - R17 Ins Zelt darf ziehen, wessen Partner voll arbeitet (Zeile 1750, Geld/GeldHaushalt.cs:118). Die Arbeit des Partners ist noch Platzhalter.
 - R18 Antrag bei einer Stiftung geht auch ohne Route durch (Zeile 16253, Geld/GeldStiftung.cs, Pruefe).
 - R19 Kameramänner bekommen auf einer Filmreise keine 50 M am Tag (Zeile 1540). Die Einladung dazu kommt erst mit WM4.1.
+- R22 Beim Weltstart hat, wer keinen festen Partner hat, einen Freund zu wenig in der Truppe (Zeile 11534, "der Partner zählt mit"; Leute/LeuteBekannte.cs:74 zieht bei allen eins ab). Bei Neuen ab 1964 stimmt es.
+- R24 Mit dem eigenen Kind weiterspielen (Zeile 17987, P199) steht in keinem Paket des Codingplans und ist nicht gebaut.
 
 ## Schon bekannt, hier nur zur Erinnerung (keine Funde)
 - Solange Anfrage 42 offen ist, ruft niemand FuerDieFirma. Beim Spieler endet deshalb jeder Firmenvertrag nach einem Jahr.
