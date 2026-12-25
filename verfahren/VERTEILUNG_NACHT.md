@@ -122,7 +122,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 71.1 Kaukasus, Mount Elbrus, 113 km²
 - [x] 72.1 Kaukasus, Mount Kazbek, 113 km²
 - [x] 73.1 Kaukasus, Tebulosmta, 113 km²
-- [ ] 74.1 Kaukasus, Mount Bazardüzü, 113 km²
+- [x] 74.1 Kaukasus, Mount Bazardüzü, 113 km²
 - [x] 254.1 Altai, Belukha, 113 km²
 - [x] 255.1 Altai, Khüiten Peak, 113 km²
 - [x] 158.1 Krimgebirge, 113 km²

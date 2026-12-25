@@ -1,0 +1,85 @@
+{
+ "nr": 74,
+ "name": "Kaukasus, Mount Bazardüzü",
+ "ordner": "massiv_74_kaukasus_mount_bazarduezue",
+ "stueck": "74.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  74
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32638,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 12,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2650,
+ "schneegrenze": 3550,
+ "hauptwind_grad": 264,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Tonschiefer",
+  "fest": 3,
+  "flaechen": [],
+  "gebiete": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount Bazardüzü",
+   "lat": 41.2214,
+   "lon": 47.8586,
+   "z": 4466,
+   "id": "OBJ_CAUCASUS_GREATER_CAUCASUS_MOUNT_BAZARDUZU",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-90 (90 m, auf 30 m umgerechnet), © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm. Die 30-m-Kacheln sind für Aserbaidschan nicht frei erhältlich."
+ ],
+ "zu_pruefen": [],
+ "bild_anzahl": 12,
+ "orte_korrektur": {
+  "Lager unter dem Jatuch-Pass": {
+   "lat": 41.19944,
+   "lon": 47.84328,
+   "z": 3250
+  },
+  "Berghütte Leonow": {
+   "lat": 41.2756108,
+   "lon": 47.8380435,
+   "z": 2278
+  }
+ },
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Die freien 30-m-Höhen von Copernicus fehlen für Aserbaidschan. Gebaut ist mit den 90-m-Höhen von Copernicus, auf 30 m umgerechnet. Grate und Wände sind dadurch runder und flacher als in Wahrheit.",
+  "Gestein Tonschiefer, sehr brüchig, nach der Recherche. Die Wandstufen aus Sandstein und Kalk am Nordsporn sind nicht eigens eingetragen.",
+  "Baumgrenze 2650 m und Schneegrenze 3550 m sind vom Programm nach der Breite geschätzt und nicht nachgeschlagen.",
+  "Das Lager unter dem Jatuch-Pass stand in der Recherche auf einem Hang in 3826 m. Es steht jetzt 600 m weiter im Talgrund südwestlich des Gipfels auf 3250 m, dort beginnen auch die beiden Routen der Südseite (geschätzt).",
+  "Die Berghütte Leonow steht an der Lage des Lagerplatzes Gorny prijut Leonowa aus OpenStreetMap.",
+  "Alle Linien hat das Programm selbst gelegt. Fast alle Wegpunkte sind geschätzt und wurden im Mittel um 700 m verschoben, in der Nordflanke ist keine Linie einzeln nachgeschlagen.",
+  "Drei Routen gehen zwischendurch 190 bis 260 m bergab (beide Normalwege und der Westhang), nicht nachgebessert.",
+  "Gletscher aus dem Satellitenbild, weil das Archiv sie hier nur als runde Scheiben an falscher Stelle führt. Schneeflecken des Sommers können dabei sein."
+ ],
+ "eis_bild": {
+  "weiter_m": 2500,
+  "hell": 0.3,
+  "klein": 40000
+ }
+}
