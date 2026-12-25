@@ -982,7 +982,13 @@
     "Treffer https://mountainproject.com/area/106213704/mt-hunter"
    ],
    "vor_1963": false,
-   "jahr_genau": "belegt"
+   "jahr_genau": "belegt",
+   "pendel": [
+    {
+     "name": "Pendel",
+     "hoehe": 3500
+    }
+   ]
   },
   {
    "id": "ROUTE_MOUNT_HUNTER_SOUTH_RIDGE_SOUTHEAST_SPUR",

@@ -1590,7 +1590,13 @@
     "https://27crags.com/crags/riglos/routes/directa-a-la-visera"
    ],
    "offen": "Seillängenzahl und Wandhöhe nennt der Artikel nicht, die Höhen der Abschnitte sind geschätzt. 48 Bohrhaken, drei Biwaks. Freier Grad 7b nach 27crags. Die Lage der Mallos und die Höhen der Punkte sind geschätzt, das Höhenraster mit 30 m Weite bildet die Türme nicht ab.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "pendel": [
+    {
+     "name": "Pendel",
+     "hoehe": 840
+    }
+   ]
   },
   {
    "id": "ROUTE_MALLOS_DE_RIGLOS_FIESTA_DE_LOS_BICEPS",

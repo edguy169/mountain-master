@@ -1,19 +1,23 @@
 """Schritt 4d: Routen in die fertige Karte nachtragen, ohne sie neu zu bauen.
     python3 verfahren/routen_nachtragen.py NN            vergleicht die Recherche mit der Karte und ändert nur neue, geänderte und weggefallene Routen
     python3 verfahren/routen_nachtragen.py NN --probe    dasselbe, schreibt aber nichts
+    python3 verfahren/routen_nachtragen.py ORDNER --projekt ../mountain-master-maps [--geaendert BASIS.json]   Karte aus dem gemeinsamen Programm, gesucht nach dem Ordner. Neu gerechnet werden nur die Routen,
+        deren Lage anders ist als in BASIS.json (Lagen vor der Berichtigung, schreibt routen_glatt.py basis). Mit --nur=TEXT nur Routen, deren Name oder Kennung TEXT enthält
     python3 verfahren/routen_nachtragen.py NN --stand [STAND [DATEI]]   merkt sich die Recherche (aus einem Git-Stand) als eingebaut, ohne etwas zu ändern
 
 Was eingebaut ist, steht in recherche_stand.json neben der Karte: je Route drei Kennzahlen (Linie, Werte, übrige Angaben). Weicht die Recherche davon ab, wird die Route angefasst.
 Der Verlauf geht über die vorhandenen Felder. Werte ändern sich nur auf der Route. Geteilt wird ein Feld nur, wenn zwei Routen dort mindestens einen Punkt auseinanderliegen oder
 mitten im Feld ein Abschnitt mit anderem Wert beginnt, und nur, wenn beide Teile die Formregeln halten. Alle alten Feldnummern bleiben, neue Felder stehen am Ende.
 Die Spalte wand sagt, zu welchem Netz ein Feld gehört. felder_von und felder im Kopf eines Netzes nennen nur die Felder vom Bau.
+Lagen: Gerechnet wird mit den Punkten, mit denen auch der Bau rechnet (Recherche samt allen Berichtigungen der Konfig, programm/recherche.py), nie mit den rohen Lagen. Verschiebt sich eine Linie irgendwo um mehr als 100 m,
+ohne dass sich dort die Lage in der Recherche geändert hat oder ein Zacken war, bleibt die Route, wie sie ist, und wird gemeldet.
 Geprüft wird vor dem Schreiben: Kette ohne Lücke, schwerste Stelle, Form der geteilten Felder, alle Regeln aus widerspruch.py, keine Wand zu leicht, keine gleichen Routen (P336).
 Ist etwas falsch, bleibt die Karte, wie sie ist."""
 import sys,os,json,gzip,struct,math,glob,hashlib,subprocess,time,types,heapq,numpy as np,cv2
 from scipy.spatial import cKDTree
 from scipy import ndimage as ndi
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H)
-import packung as PK,form,bau as B,widerspruch as WI,pendel as PE
+import packung as PK,form,bau as B,widerspruch as WI,pendel as PE,pruefen as PR,io
 from pruefen import Daten
 from laden import konfig
 from pyproj import Transformer
@@ -49,9 +53,27 @@ def folgt(D,r):
 def festhalten(nr,ordner,routen):
     """nach einem Bau: diese Recherche ist eingebaut (ausgabe.py und stueck.py rufen das auf). Pendel kennt der Bau nicht, sie kommen erst beim nächsten Nachtragen in die Karte (P346)"""
     drin={r['id'] for r in routen};mit={r['id'] for r in routen if r.get('pendel')};s={r['id']:kennzahlen(r if r['id'] in mit else {k:v for k,v in r.items() if k!='pendel'}) for D in recherche(nr) for r in D['routen'] if r['id'] in drin};json.dump(s,open(ordner+'recherche_stand.json','w'),ensure_ascii=False,indent=0,sort_keys=True)
+HOLEN='''import sys,os,json;sys.path.insert(0,sys.argv[1]);import laden,recherche as RC,io,contextlib
+D=laden._dateien();k=[q for q in D if json.load(open(D[q],encoding='utf8')).get('ordner')==sys.argv[2]]
+if not k:json.dump(dict(K=None,R=[],roh=[],datei=None),open(sys.argv[3],'w'));sys.exit()
+f=''
+with contextlib.redirect_stdout(io.StringIO()):
+    K=laden.konfig(k[0]);roh=json.loads(json.dumps(RC.recherche(K,True)))
+    try:R=RC.recherche(K)
+    except Exception as e:R=[];f=repr(e)[:300]
+K.pop('_wege',None);json.dump(dict(K=K,f=f,datei=D[k[0]],roh=roh,R=R),open(sys.argv[3],'w'),default=str)'''
+def bau_recherche(ordner):
+    """Recherche, wie sie der Bau benutzt, samt Konfig. Eigener Prozess, weil laden.py und bau.py im gemeinsamen Programm gleich heißen. roh: ohne die Berichtigungen der Konfig"""
+    t='/tmp/recherche_%d.json'%os.getpid();r=subprocess.run([sys.executable,'-c',HOLEN,os.path.join(H,'programm'),ordner,t],capture_output=True,text=True)
+    if not os.path.exists(t):raise RuntimeError('Recherche von %s nicht lesbar: %s'%(ordner,(r.stderr or r.stdout)[-300:]))
+    J=json.load(open(t));os.remove(t)
+    if J.get('f'):raise RuntimeError('Recherche von %s: %s'%(ordner,J['f']))
+    return J
 class Karte:
-    def __init__(s,nr):
-        s.nr=nr;s.D=Daten(nr);D=s.D;s.O=D.O;s.K=D.kopf;s.kfg=konfig(nr);s.n=s.n_alt=D.n;s.F={k:np.array(v) for k,v in D.F.items()};s.routen=D.routen;s.orte=D.orte;s.res=s.K['raster']['res']
+    def __init__(s,nr,O=None,J=None):
+        """nr: Karte in massive/ nach der alten Nummer. Oder O: Ordner einer beliebigen Karte, J: bau_recherche dazu"""
+        if O:nr=json.load(open(O+'massiv.json'))['nr'];PR.open=lambda f,*a,**k:io.StringIO(json.dumps([dict(nr=nr,ordner=os.path.abspath(O))])) if str(f).endswith('index.json') else open(f,*a,**k)
+        s.nr=nr;s.D=Daten(nr);D=s.D;s.O=D.O;s.K=D.kopf;s.J=J;s.kfg=konfig(nr) if J is None else J.get('K') or {};s.n=s.n_alt=D.n;s.F={k:np.array(v) for k,v in D.F.items()};s.routen=D.routen;s.orte=D.orte;s.res=s.K['raster']['res']
         a=np.r_[D.N['a'],D.N['b']].astype(np.int64);b=np.r_[D.N['b'],D.N['a']].astype(np.int64);o=np.argsort(a,kind='stable');s._b=b[o];s._st=np.searchsorted(a[o],np.arange(D.n+1));s.nbx={}
         s.T=Transformer.from_crs(4326,s.K['epsg'],always_xy=True);s.netze={};s.geteilt=[];s.ge_f=set();s.tief=len(s.K['pyramide']['stufen'])-1;s.maske=None
         s.stueck=bool(s.kfg.get('kachel_km'));s.kurz=s.K.get('wandnetze',[]);R=np.frombuffer(open(s.O+s.K['stueck']['rand_felder'],'rb').read(),[('feld','<u4'),('stueck','<u2'),('frei','<u2'),('nachbarfeld','<u4')]) if s.K.get('stueck') else np.zeros(0,[('feld','<u4')])
@@ -151,8 +173,9 @@ class Karte:
         def punkt(x,y,z,nurgel):
             i=int(np.clip(round(y/res)-i0,0,Z.shape[0]-1));j=int(np.clip(round(x/res)-j0,0,Z.shape[1]-1))
             if N is not None and not nurgel:
-                d,q=N[0].query([x,y,z*3])
-                if d<60 or not frei[i,j]:wi,v,u=map(int,N[1][q]);k=s.netz(wi);return dict(p=(float(k['X'][v,u]),float(k['Y'][v,u]),float(k['Z'][v,u])),n=(wi,v,u),f=None)
+                d,q=N[0].query([x,y,z*3]);wi,v,u=map(int,N[1][q]);k=s.netz(wi)
+                oben=frei[i,j] and not k['g'][v+1:v+3,u].any() and z>float(k['Z'][v,u])-k['dh'] and math.hypot(x-float(k['X'][v,u]),y-float(k['Y'][v,u]))>15      # die Linie läuft über den oberen Rand des Netzes hinaus: das Gelände gilt, nicht eine Säule weiter drüben (Zacken an der Spitzkoppe)
+                if (d<60 and not oben) or not frei[i,j]:return dict(p=(float(k['X'][v,u]),float(k['Y'][v,u]),float(k['Z'][v,u])),n=(wi,v,u),f=None)
             return dict(p=(x,y,float(Z[i,j])),n=None,f=int(fe[i,j]))
         for a_ in range(len(W)-1):
             A,E=W[a_],W[a_+1];x_=pe.get((nam[a_]['name'],nam[a_+1]['name']))
@@ -331,6 +354,7 @@ class Karte:
         if F['art'][f]!=2 or F['fels'][f]==0:return
         g=max(int(F['griffe'][f]),1);F['fels'][f]=int(B.wert_fels(np.array([float(F['steil'][f])]),np.array([g]))[0]);F['h_fels'][f]=2;F['h_griffe'][f]=3;F['h_haken'][f]=3;F['haken'][f]=0 if F['fels'][f]<6 else (1,1,2,3,4)[g-1]
         if F['baustein'][f]==10 and (F['fels'][f]>5 or F['steil'][f]>75):F['baustein'][f]=16 if F['steil'][f]>=60 else 12
+        if F['baustein'][f] in (13,14,15) and (g>=4 or F['haken'][f]>=3):F['baustein'][f]=16 if F['steil'][f]>=70 else 12      # ohne die Route ist ein Riss mit kleinen Leisten eine glatte Wand
     def werte(s,r,e,melde):
         """Werte der Recherche auf die Kette der Route e. r ist der Eintrag der Recherche"""
         F=s.F;gel=r.get('verlauf')=='gelaende';ort={o['feld'] for o in s.orte if o['art']!='gipfel'};wf_,we_=int(r.get('wert_fels') or 0),int(r.get('wert_eis') or 0);sek={}
@@ -577,9 +601,10 @@ class Karte:
         if any(len(F[k])!=len(s.D.F[k]) or (F[k]!=s.D.F[k]).any() for k in F):ab('felder.mmf',PK.felder_packen(b''.join(bl),sp,s.n));ab('felder.json',json.dumps(dict(fj,n=s.n,spalten=sp),ensure_ascii=False))
         if s.geteilt:
             N=s.paare();ab('nachbarn.mmn',PK.nachbarn_packen(N));ab('nachbarn.json',json.dumps(dict(n=len(N),satz=12,datei='nachbarn.mmn')));s.schreibe_netze(ab);s.schreibe_bilder(ab);s.schreibe_kacheln(ab)
-        ab('routen.json',json.dumps([{k:v for k,v in r.items() if not k.startswith('_')} for r in s.routen],ensure_ascii=False));K=dict(s.K);K['felder']=s.n;K['routen']=len(s.routen);K['felder_beim_bau']=s.K.get('felder_beim_bau',s.n_alt);ab('massiv.json',json.dumps(K,ensure_ascii=False,indent=1));ab('recherche_stand.json',json.dumps(stand,ensure_ascii=False,indent=0,sort_keys=True))
-        ixf=os.path.join(H,'..','massive','index.json');I=json.load(open(ixf));e=next(x for x in I if x['nr']==s.nr);e['felder']=s.n;e['routen']=len(s.routen);json.dump(I,open(ixf,'w'),ensure_ascii=False,indent=1)
-        if getattr(s,'kfg_neu',False):json.dump(s.kfg,open(os.path.join(H,'konfig','massiv_%02d.json'%s.nr),'w',encoding='utf8'),ensure_ascii=False,indent=1)
+        ab('routen.json',json.dumps([{k:v for k,v in r.items() if not k.startswith('_')} for r in s.routen],ensure_ascii=False));K=dict(s.K);K['felder']=s.n;K['routen']=len(s.routen);K['felder_beim_bau']=s.K.get('felder_beim_bau',s.n_alt);ab('massiv.json',json.dumps(K,ensure_ascii=False,indent=1));stand is None or ab('recherche_stand.json',json.dumps(stand,ensure_ascii=False,indent=0,sort_keys=True))
+        ixf=os.path.join(os.path.abspath(O),'..','index.json');I=json.load(open(ixf));e=next(x for x in I if x['ordner']==os.path.basename(os.path.abspath(O)));e['felder']=s.n;e['routen']=len(s.routen);json.dump(I,open(ixf,'w'),ensure_ascii=False,indent=1)
+        if getattr(s,'kfg_neu',False):
+            f=(s.J or {}).get('datei') or os.path.join(H,'konfig','massiv_%02d.json'%s.nr);K=json.load(open(f,encoding='utf8'));[K.setdefault(k,{}).update(s.kfg.get(k,{})) for k in ('leichteste_frei','leichteste_frei_grund')];json.dump(K,open(f,'w',encoding='utf8'),ensure_ascii=False,indent=1)
         return g
     def schreibe_netze(s,ab):
         for di,fn in enumerate(s.dateien):
@@ -622,47 +647,79 @@ class Karte:
                 if z is None:z=s.D.kachel(st,X,Y)[0]
                 h=m[baum.query(np.stack([(X*KA+j)*r,(Y*KA+i)*r,z[i,j]],1))[1]];ids[i[h],j[h]]=b;neu|=bool(h.any())
             if neu:ab(fn,gzip.compress(d[:16+2*n*n]+ids.tobytes(),6))
-def lauf(nr,probe=False):
-    t0=time.time();S=Karte(nr);sf=S.O+'recherche_stand.json'
-    if not os.path.exists(sf):print('recherche_stand.json fehlt. Zuerst mit --stand festhalten, welche Recherche eingebaut ist.');return 2
-    stand=json.load(open(sf));RE=recherche(nr);ist={r['id']:r for r in S.routen};ziele={g.get('id') for g in S.kfg.get('gipfel',[])}|{r['ziel'] for r in S.routen};soll={};melde=[];S.neu_f={};T={}
-    for D in RE:
+def nummern(W):
+    """gleiche Namen in einer Route auseinanderhalten (zweimal „Oberaletschgletscher“)"""
+    z={}
+    for w in W:z[w['name']]=z.get(w['name'],0)+1;w['_nm']='%s#%d'%(w['name'],z[w['name']])
+    return W
+def verschoben(alt,e,zack=()):
+    """Stellen, an denen die neue Linie über 100 m neben der alten liegt, ohne dass sich ein Wegpunkt daneben bewegt hat und ohne dass dort ein Zacken war. alt: Eintrag vorher"""
+    L0,L1=(np.array([p[:3] for p in x['linie']],float) for x in (alt,e));W0={w['_nm']:(w['x'],w['y']) for w in nummern([dict(w) for w in alt['wegpunkte']])};W=[(w['x'],w['y'],w['_nm']) for w in nummern([dict(w) for w in e['wegpunkte']])]
+    if len(L0)<2 or len(L1)<2:return []
+    dicht=lambda L:np.concatenate([a+(b-a)*np.linspace(0,1,max(int(np.linalg.norm(b-a)/15),1),endpoint=False)[:,None] for a,b in zip(L,L[1:])]+[L[-1:]]);b0,b1=dicht(L0)[:,:2],dicht(L1)[:,:2];st=[];i=0
+    for x,y,_ in W:i+=int(np.hypot(b1[i:,0]-x,b1[i:,1]-y).argmin());st.append(i)
+    be=[nm not in W0 or math.dist((x,y),W0[nm])>20 for x,y,nm in W];namen={w[2] for w in W};aus=[]
+    if any(k not in namen for k in W0):return []      # ein Punkt fiel weg: die Linie ist mit Absicht anders
+    for q in np.flatnonzero(cKDTree(b0).query(b1)[0]>100):
+        k=int(np.searchsorted(st,q))
+        if any(be[m] for m in (k-1,k) if 0<=m<len(W)) or any(math.dist(b1[q],z)<250 for z in zack):continue
+        aus.append(b1[q].round().astype(int).tolist())
+    return aus
+def geaendert(J,basis):
+    """Kennungen der Routen, deren Punkte (mit allen Berichtigungen) anders liegen als in basis {Kennung: [[Breite, Länge, Höhe], ...]}"""
+    g=lambda a,b:len(a)!=len(b) or any(math.hypot((x[0]-y[0])*111200,(x[1]-y[1])*111200*math.cos(math.radians(x[0])))>5 or abs((x[2] or 0)-(y[2] or 0))>5 for x,y in zip(a,b))
+    return [r['id'] for D in J['R'] for r in D['routen'] if r['id'] in basis and g([[p['lat'],p['lon'],p['z']] for p in r['wegpunkte']],basis[r['id']])]
+def lauf(nr,probe=False,projekt=None,basis=None,nur=None):
+    t0=time.time();I=None if projekt else json.load(open(os.path.join(H,'..','massive','index.json')));ordner=nr if projekt else next(x['ordner'] for x in I if x['nr']==nr);O=os.path.join(os.path.abspath(projekt or os.path.join(H,'..','massive')),ordner)+'/';J=bau_recherche(ordner);S=Karte(None,O,J);sf=S.O+'recherche_stand.json';wahl=None
+    if basis or nur:wahl=set(geaendert(J,basis or {}))|{r['id'] for D in J['R'] for r in D['routen'] if nur and nur.lower() in (r['id']+r['name']).lower()}
+    elif not os.path.exists(sf):print('recherche_stand.json fehlt. Zuerst mit --stand festhalten, welche Recherche eingebaut ist, oder mit --geaendert oder --nur sagen, welche Routen neu gerechnet werden.');return 2
+    stand=json.load(open(sf)) if os.path.exists(sf) else {};mit_stand=os.path.exists(sf);ist={r['id']:r for r in S.routen};ziele={g.get('id') for g in S.kfg.get('gipfel',[])}|{r['ziel'] for r in S.routen};soll={};melde=[];S.neu_f={};T={};roh={r['id']:r for D in (J['roh'] if projekt else recherche(nr)) for r in D['routen']}
+    for D in J['R']:      # Punkte und Abschnitte wie im Bau, also mit den Berichtigungen der Konfig
         for r in D['routen']:
             if D['ziel'] in ziele:soll[r['id']]=(D,r)
     neu=[];linie=[];werte=[];kopf=[];weg=[]
     for i,(D,r) in soll.items():
-        k=kennzahlen(r)
+        k=kennzahlen(roh.get(i,r))
+        if wahl is not None:
+            if i in wahl and i in ist and ist[i]['felder']:linie.append(i)
+            continue
         if i not in ist:
             if stand.get(i)!=k:neu.append(i)      # was beim letzten Mal keinen Platz fand, wird erst wieder versucht, wenn sich die Recherche ändert
         elif k['linie']!=stand.get(i,{}).get('linie'):linie.append(i)
         elif k['werte']!=stand[i]['werte']:werte.append(i)
         elif k['kopf']!=stand[i]['kopf']:kopf.append(i)
-    for i,r in ist.items():
+    for i,r in ist.items() if wahl is None else ():
         if i not in soll and not r.get('folgt') and not str(r['name']).startswith(B.LEICHT_ABSTIEG):weg.append(i)      # fehlt nur der leichteste Weg oder der Abstieg, bleibt der Verweis der Karte
     print('Routen in der Karte %d. Neu %d, Linie geändert %d, Werte geändert %d, nur Angaben geändert %d, weggefallen %d'%(len(ist),len(neu),len(linie),len(werte),len(kopf),len(weg)),flush=True)
     z=S.zaehle();ab_=np.flatnonzero(z!=S.F['routen'])
     if len(ab_):print('Zahl der Routen im Feld berichtigt (Fehler vom Bau):',[(int(f),int(S.F['routen'][f]),int(z[f])) for f in ab_[:8]]);S.F['routen']=z.astype(S.F['routen'].dtype)
     F0={k:v.copy() for k,v in S.F.items()};frei=set();rang={'A':0,'B':1,'C':2};ordn=lambda i:(rang.get(soll[i][1].get('stufe'),2),rang.get(soll[i][1].get('wichtig'),2));waende=set()
     for i in weg:frei|=S.heraus(ist[i]);stand.pop(i,None);print('weggefallen',ist[i]['name'],flush=True)
-    for i in linie:
-        if ist[i]['felder']:frei|=S.heraus(ist[i])
-        else:S.routen.remove(ist[i])
+    vorher={i:json.loads(json.dumps({k:v for k,v in ist[i].items() if not k.startswith('_')})) for i in linie};bleibt=[]
     for i in sorted(neu+linie,key=ordn):
-        D,r=soll[i];t=time.time();z=folgt(D,r)
+        D,r=soll[i];t=time.time();z=folgt(D,r);sich=S.merke() if i in vorher else None
+        if i in vorher:
+            if ist[i]['felder']:frei_=S.heraus(ist[i])
+            else:S.routen.remove(ist[i]);frei_=set()
         if z:e=S.kopf(D,r);e.update(folgt=z,wand=None,laenge_m=0,hoehenmeter=0,felder=[],wegpunkte=[],abschnitte=[],linie=[],linie_wand=[]);S.routen.append(e)
         else:
             e=S.hinein(D,r,melde)
+            if i in vorher and vorher[i]['felder']:      # Sperre: nichts verschiebt sich, was sich nicht verschieben soll
+                import routen_glatt as RG
+                q=verschoben(vorher[i],e,RG.spitzen(vorher[i])) if e else [];g='kein Platz' if e is None else 'Linie läge bei %s über 100 m neben der alten, ohne dass sich dort die Lage geändert hat'%q[:2] if q else None
+                if g:S.zurueck(sich);melde.append('%s bleibt, wie sie war: %s'%(r['name'],g));bleibt.append(i);continue
             if e:print('  %-34s %3d Felder, %d neue, %.1f s'%(r['name'][:34],len(e['felder']),S.neu_f.get(r['name'],0),time.time()-t),flush=True)
-        stand[i]=kennzahlen(r);T[i]=time.time()-t
+        frei|=frei_ if i in vorher else set();stand[i]=kennzahlen(roh.get(i,r));T[i]=time.time()-t
+    linie=[i for i in linie if i not in bleibt]
     for i in werte:
         D,r=soll[i];e=next(x for x in S.routen if x['id']==i);t=time.time()
         if e['felder']:S.nur_werte(D,r,e,melde)
         else:e.update(S.kopf(D,r))
-        stand[i]=kennzahlen(r);T[i]=time.time()-t
+        stand[i]=kennzahlen(roh.get(i,r));T[i]=time.time()-t
     for i in kopf:
         D,r=soll[i];e=next(x for x in S.routen if x['id']==i);k=S.kopf(D,r)
         for w in ('wert_fels','wert_eis'):k.pop(w)
-        e.update(k);stand[i]=kennzahlen(r)
+        e.update(k);stand[i]=kennzahlen(roh.get(i,r))
     ohne=[f for f in frei if S.F['routen'][f]==0]
     for f in ohne:S.grund(f)
     if neu or linie or werte or weg or '--haken' in sys.argv:
@@ -676,9 +733,12 @@ def lauf(nr,probe=False):
     for m in melde:print('  Hinweis',m)
     for f in Fe[:30]:print('  FEHLER',f)
     if Fe:print('NACHTRAG: nein, %d Fehler, die Karte bleibt, wie sie ist'%len(Fe));return 1
-    if not probe:g=S.schreibe(stand);print('Geänderte Dateien',len(g),g[:12])
+    if not probe:g=S.schreibe(stand if mit_stand else None);print('Geänderte Dateien',len(g),g[:12])
     print('NACHTRAG: ja, %.0f Sekunden'%(time.time()-t0));return 0
 if __name__=='__main__':
+    opt=lambda n:next((sys.argv[i+1] if '=' not in q else q.split('=',1)[1] for i,q in enumerate(sys.argv) if q.split('=')[0]=='--'+n),None)
+    if not sys.argv[1].isdigit():
+        ba=opt('geaendert');sys.exit(lauf(sys.argv[1],'--probe' in sys.argv,opt('projekt') or os.path.join(H,'..','..','mountain-master-maps'),json.load(open(ba)).get(sys.argv[1],{}) if ba else None,opt('nur')))
     nr=int(sys.argv[1])
     if '--stand' in sys.argv:
         a=sys.argv[sys.argv.index('--stand')+1:];D_=Daten(nr);drin={r['id'] for r in D_.routen};sf=D_.O+'recherche_stand.json';s=json.load(open(sf)) if os.path.exists(sf) and len(a)>1 else {}

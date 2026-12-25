@@ -1845,7 +1845,14 @@
    ],
    "offen": "Die Route kreuzt die Fonrouge-Rosasco mehrmals und führt über ein Rampensystem rund 300 m unter der Rampe der Carrington-Rouse, quert nach rechts auf die Südwestwand, folgt rund 200 m einem Risssystem mit Breitrissen, pendelt nach links in ein Dieder, trifft kurz auf die Fonrouge-Rosasco und endet mit einer Tunnellänge und einem Abseilen zum Gipfel. Die Erstbegeher stiegen auf einer Linie etwa 100 m links der Old Smuggler an der Nordwand ab, ungefähr entlang der Banana Wall. Die Abschnitte und ihre Höhen sind aus den kurzen Angaben angesetzt.",
    "vor_1963": false,
-   "jahr_genau": "belegt"
+   "jahr_genau": "belegt",
+   "pendel": [
+    {
+     "name": "Pendel",
+     "hoehe": 2600,
+     "seite": "links"
+    }
+   ]
   },
   {
    "id": "ROUTE_AGUJA_POINCENOT_TANGO_VIEJO",
@@ -3339,7 +3346,13 @@
    ],
    "offen": "Die Linie liegt zwischen Judgement Day und El Sacrificio del Ratón. Gefahr durch lose Blöcke an der Kopfwand. Zustieg über Polacos. Abstieg über die Judgement Day. Die Höhen der Abschnitte sind angesetzt.",
    "vor_1963": false,
-   "jahr_genau": "belegt"
+   "jahr_genau": "belegt",
+   "pendel": [
+    {
+     "name": "Pendel",
+     "hoehe": 2500
+    }
+   ]
   },
   {
    "id": "MM_NEU_AGUJA_POINCENOT_VIA_RUSSO",

@@ -492,7 +492,7 @@ class Massiv:
         F=s.F;res=s.res;hand={w['D']['ziel'] for w in s.W if 'D' in w};s.routen_warn=[];F0=F['fels'].copy()
         if s.W:
             g_=[w['g'] for w in s.W];WX=np.concatenate([w['X'][g] for w,g in zip(s.W,g_)]);WY=np.concatenate([w['Y'][g] for w,g in zip(s.W,g_)]);WZ=np.concatenate([w['Z'][g] for w,g in zip(s.W,g_)])
-            WF=np.concatenate([w['lab'][g]+w['off'] for w,g in zip(s.W,g_)]);WI=np.concatenate([np.full(int(g.sum()),i) for i,g in enumerate(g_)]);WU=np.concatenate([np.nonzero(g)[1] for g in g_]);baum=cKDTree(np.stack([WX,WY,WZ*3],1))
+            WF=np.concatenate([w['lab'][g]+w['off'] for w,g in zip(s.W,g_)]);WI=np.concatenate([np.full(int(g.sum()),i) for i,g in enumerate(g_)]);WU=np.concatenate([np.nonzero(g)[1] for g in g_]);WO=np.concatenate([(np.nonzero(g)[0]==(g.shape[0]-1-g[::-1].argmax(0))[np.nonzero(g)[1]]) for g in g_]);baum=cKDTree(np.stack([WX,WY,WZ*3],1))
         nb={}
         for a,b in s.P.tolist():nb.setdefault(a,[]).append(b);nb.setdefault(b,[]).append(a)
         def bfs(a,b):
@@ -532,7 +532,8 @@ class Massiv:
             if s.W and not gel:
                 d,k=baum.query([x,y,z*3])
                 genau=suchen and abs(zg-z)<12 and not s.maske[i,j] and not s.aus[i,j]      # der Punkt liegt genau auf dem Gelände und dort ist kein Netz: das Gelände gilt, nicht die Wand daneben (aus G4)
-                if (d<(8 if sanft else 60) and not genau) or d<8 or (s.maske[i,j] and not s.aus[i,j]):return int(WF[k]),(float(WX[k]),float(WY[k]),float(WZ[k])),(int(WI[k]),int(WU[k]))
+                drueber=not s.maske[i,j] and WO[k] and z>float(WZ[k])-6 and math.hypot(x-float(WX[k]),y-float(WY[k]))>15      # die Linie läuft über den oberen Rand des Netzes hinaus: das Gelände gilt, nicht eine Säule weiter drüben (Zacken an der Spitzkoppe)
+                if (d<(8 if sanft else 60) and not genau and not drueber) or d<8 or (s.maske[i,j] and not s.aus[i,j]):return int(WF[k]),(float(WX[k]),float(WY[k]),float(WZ[k])),(int(WI[k]),int(WU[k]))
             return int(s.feld_bei(i,j)),(x,y,zg),None
         alle=[];folgen=[];s.raus=getattr(s,'raus',[]);s.verschoben=[];suchen=bool(s.einheit) or bool(s.K.get('wege_suchen',True))
         def eigen(x,y):      # liegt der Punkt im Gelaende dieser Einheit?

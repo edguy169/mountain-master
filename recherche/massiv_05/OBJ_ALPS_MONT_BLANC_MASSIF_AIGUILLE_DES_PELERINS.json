@@ -249,7 +249,14 @@
     "Abruf https://ukclimbing.com/logbook/c.php?i=65024",
     "Abruf https://www.ukclimbing.com/news/item/67490/beyond_good_and_evil_-_great_conditions_in_the_alps"
    ],
-   "offen": "UKC (mit Rockfax) beschreibt die Route mit III, 600 m, 8 bis 10 Stunden, UKC selbst V 5 M (Damilano) und ED2 (Alpine Club), einer Mixed-Stufe 5c und sieben Längen von 60 m in Kaminen und Ecken zum Col des Pélerins (3.275 m). Der Weg geht über Randkluft, Schneehänge, eine Rinne bis etwa 80 Grad, ein Schneefeld, Kamine und vereiste Ecken, Mixed-Rinnen bis 85 Grad, eine Ecke unter einem Dach, einen Pendel nach links und eine Eisrinne mit 80 Grad. Als Erstbegeher nennen UKC und Planet Mountain Gaston Rébuffat und Lionel Terray am 10. August 1944 (im Sommer, schlechter Fels und Nässe), die erste Winterbegehung machten Rab Carrington und Alan Rouse am 7. und 8. Februar 1975. Das Jahr 1946 und die Namen Roubier und Terral in daten/routen.json stimmen mit den gelesenen Quellen nicht überein, das Jahr 1963 der Daten ist ohne Quelle. Der Eintrag endet am Col des Pélerins, der Gipfel (40 m höher) ist nicht aufgenommen, Teilhöhen sind geschätzt. Abstieg nach UKC mit Abseilen über die Route oder über die Südwestwand."
+   "offen": "UKC (mit Rockfax) beschreibt die Route mit III, 600 m, 8 bis 10 Stunden, UKC selbst V 5 M (Damilano) und ED2 (Alpine Club), einer Mixed-Stufe 5c und sieben Längen von 60 m in Kaminen und Ecken zum Col des Pélerins (3.275 m). Der Weg geht über Randkluft, Schneehänge, eine Rinne bis etwa 80 Grad, ein Schneefeld, Kamine und vereiste Ecken, Mixed-Rinnen bis 85 Grad, eine Ecke unter einem Dach, einen Pendel nach links und eine Eisrinne mit 80 Grad. Als Erstbegeher nennen UKC und Planet Mountain Gaston Rébuffat und Lionel Terray am 10. August 1944 (im Sommer, schlechter Fels und Nässe), die erste Winterbegehung machten Rab Carrington und Alan Rouse am 7. und 8. Februar 1975. Das Jahr 1946 und die Namen Roubier und Terral in daten/routen.json stimmen mit den gelesenen Quellen nicht überein, das Jahr 1963 der Daten ist ohne Quelle. Der Eintrag endet am Col des Pélerins, der Gipfel (40 m höher) ist nicht aufgenommen, Teilhöhen sind geschätzt. Abstieg nach UKC mit Abseilen über die Route oder über die Südwestwand.",
+   "pendel": [
+    {
+     "name": "Pendel",
+     "hoehe": 3200,
+     "seite": "links"
+    }
+   ]
   },
   {
    "id": "ROUTE_AIGUILLE_DES_P_LERINS_BEYOND_GOOD_AND_EVIL",

@@ -7,7 +7,7 @@ def spruenge(r):
     return {p['glied'] for p in r.get('pendel') or []}
 def paare(r):
     """Namen der Wegpunkte (von, nach) aus der Recherche, zwischen denen gependelt wird"""
-    return {(p['von'],p['nach']):p for p in r.get('pendel') or []}
+    return {(p['von'],p['nach']):p for p in r.get('pendel') or [] if 'von' in p}      # nur Höhe bekannt (hoehe, seite): das sucht routen_glatt.py auf der fertigen Karte aus
 def fehler(r,F):
     """was an den Pendeln einer Route nicht zu den Regeln passt: steile Wand, höchstens 30 m seitlich, das Ziel liegt tiefer"""
     aus=[];k=r['felder']

@@ -431,7 +431,13 @@
     "Nameless Tower Trango \"Book of Shadows\" north face first ascent"
    ],
    "vor_1963": false,
-   "jahr_genau": "belegt"
+   "jahr_genau": "belegt",
+   "pendel": [
+    {
+     "name": "Pendel",
+     "hoehe": 6000
+    }
+   ]
   },
   {
    "id": "ROUTE_NAMELESS_TOWER_ETERNAL_FLAME",
@@ -571,7 +577,13 @@
     "Nameless Tower Trango \"Book of Shadows\" north face first ascent"
    ],
    "vor_1963": false,
-   "jahr_genau": "belegt"
+   "jahr_genau": "belegt",
+   "pendel": [
+    {
+     "name": "Pendel",
+     "hoehe": 5600
+    }
+   ]
   },
   {
    "id": "ROUTE_NAMELESS_TOWER_GRAND_DI_DRE_WEST_PILLAR",

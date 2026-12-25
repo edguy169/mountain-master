@@ -6208,7 +6208,13 @@
    "offen": "1986. Zweite Begehung erst viele Jahre später. 500 m in 13 Seillängen bis zur Nordkante nach Up-Climbing (Solo Granito). Höhen und Koordinaten geschätzt.",
    "endet_unter_gipfel": true,
    "laenge_m": 500,
-   "seillaengen": 13
+   "seillaengen": 13,
+   "pendel": [
+    {
+     "name": "Pendel",
+     "hoehe": 2850
+    }
+   ]
   }
  ],
  "bemerkung_orte": "Hütten und Gipfelbiwak. Höhen nach Quellen.",

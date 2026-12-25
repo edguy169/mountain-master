@@ -23,10 +23,10 @@ class Karte:
     def mio(s):
         """Millionen Punkte im Raster"""
         G=json.load(open(s.A+'gitter.json'));return G['form'][0]*G['form'][1]/1e6
-    def lauf(s,name,befehl,mb):
+    def lauf(s,name,befehl,mb,mit_k=True):
         import sperre
         def fertig(a,t):open(s.A+'zeiten.jsonl','a').write(json.dumps(dict(schritt=name,name=a['name'],sekunden=round(t),mb=a['spitze'],geplant=a['mb']))+'\n')
-        ok=not sperre.viele([dict(name='%s%s %s'%(s.k,probe(),name),befehl=[sys.executable,os.path.join(H,befehl[0]),s.k]+list(befehl[1:]),mb=int(mb),log=s.A+name+'.log',fertig=fertig,kern=.34 if name.startswith('laden') or name in ('einheiten','widerspruch','selbst','lagepruefung') else 1.)],log=lambda *a,**k:s.sag(*a))
+        ok=not sperre.viele([dict(name='%s%s %s'%(s.k,probe(),name),befehl=[sys.executable,os.path.join(H,befehl[0])]+([s.k] if mit_k else [])+list(befehl[1:]),mb=int(mb),log=s.A+name+'.log',fertig=fertig,kern=.34 if name.startswith('laden') or name in ('einheiten','widerspruch','selbst','lagepruefung') else 1.)],log=lambda *a,**k:s.sag(*a))
         try:W=[t.strip() for t in open(s.A+name+'.log',errors='replace') if t.startswith('ACHTUNG') or 'fehlen im Gebiet' in t]
         except OSError:W=[]
         for t in W[:6]:s.sag('  !',t[:300])      # was still schiefgehen kann, gehört ins Hauptprotokoll
@@ -38,7 +38,10 @@ class Karte:
     def gefahren(s):return True if s.K.get('felsen') else s.lauf('gefahren',['gefahren.py'],900+28*s.mio())
     def einheiten(s):return True if s.K.get('felsen') else s.lauf('einheiten',['stueck.py','einheiten'],700+26*s.mio())
     def bau(s):return subprocess.run([sys.executable,os.path.join(H,'stueck.py'),s.k,'alle']+([] if s.S.get('bau_begonnen') else ['neu']),env=dict(os.environ,PYTHONUNBUFFERED='1')).returncode==0
-    def zusammen(s):return s.lauf('zusammen',['stueck.py','zusammen'],900+34*s.mio())
+    def zusammen(s):
+        if not s.lauf('zusammen',['stueck.py','zusammen'],900+34*s.mio()):return False
+        if s.K.get('felsen') or probe():return True
+        return s.lauf('glatt',['../routen_glatt.py',s.K['ordner'],MASSIVE],900+25*s.mio(),False) or True      # Zacken in den Routen glätten. Gelingt es nicht, bleibt die Karte, wie sie ist
     def pruefen(s):
         r={}
         for w in ('pruefen','widerspruch','selbst'):

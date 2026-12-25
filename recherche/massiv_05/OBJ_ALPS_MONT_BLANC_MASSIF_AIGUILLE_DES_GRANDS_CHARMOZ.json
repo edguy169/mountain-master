@@ -839,7 +839,13 @@
     "Abruf https://mail.alpinejournal.org.uk/Contents/Contents_1953_files/AJ59%201953%20205-209%20Expeditions.pdf",
     "Abruf https://summitpost.org/aiguille-des-grands-charmoz/150998"
    ],
-   "offen": "Weg Allain und Schatz, zweite Begehung am 7. August 1953 durch H. G. Nicol und E. A. Wrangham, T.D. sup, fünf Längen V und eine VI, 15 Stunden vom Montenvers zum Gipfel, sieben Haken (Alpine Journal 1953). SummitPost führt den NW ridge mit TD. Wer die erste Begehung machte und wann, steht in keiner gelesenen Quelle, sie war vor 1953, das Jahr 1901 aus daten/routen.json passt nicht zu dieser Schwierigkeit, deshalb steht kein Jahr. Der Bericht von 1953 nennt weder Start noch Höhen noch den Verlauf, Fuß und Zwischenhöhen sind geschätzt, die Längen der Teile folgen den Korrekturen am Führer (Quergang 25 m)."
+   "offen": "Weg Allain und Schatz, zweite Begehung am 7. August 1953 durch H. G. Nicol und E. A. Wrangham, T.D. sup, fünf Längen V und eine VI, 15 Stunden vom Montenvers zum Gipfel, sieben Haken (Alpine Journal 1953). SummitPost führt den NW ridge mit TD. Wer die erste Begehung machte und wann, steht in keiner gelesenen Quelle, sie war vor 1953, das Jahr 1901 aus daten/routen.json passt nicht zu dieser Schwierigkeit, deshalb steht kein Jahr. Der Bericht von 1953 nennt weder Start noch Höhen noch den Verlauf, Fuß und Zwischenhöhen sind geschätzt, die Längen der Teile folgen den Korrekturen am Führer (Quergang 25 m).",
+   "pendel": [
+    {
+     "name": "Pendel",
+     "hoehe": 3200
+    }
+   ]
   },
   {
    "id": "ROUTE_AIGUILLE_DES_GRANDS_CHARMOZ_NORTH_FACE_MERKL_WELZENBACH",
