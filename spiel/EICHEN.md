@@ -2,6 +2,8 @@
 
 Was nach dem Programmieren an Zahlen eingestellt werden muss. Jeder Chat ergänzt hier, was ihm auffällt. Am Code ändert sich dadurch nichts, nur an den Dateien in `daten/`.
 
+**Für EICHEN-B, vom Betreuer (25.12.2026, 20:20 Uhr):** `Fix5bTests.Aufbruch_nach_der_Regel` und `SpaehenTests.Alle_zwei_Wochen_nachrechnen` sind rot. Bitte ansehen und diese Zeile löschen.
+
 | Nr. | Was auffällt | Vorschlag | Woher |
 |---|---|---|---|
 | B1 | Everest ohne Flasche ist mit 6 bis 8 etwas zu leicht. Mit 8 kommen 94 statt 74 % heil zurück, mit 7 sind es 38 statt 22 % | Über 6.400 m rund 8 % mehr Verbrauch (`daten/koerper.json`, `gehen_oben` von 0,72 auf 0,78). Vorsicht, im Bruchharsch mit Flasche ist es schon jetzt zu schwer (24 statt 60 %) | S3.3 |
