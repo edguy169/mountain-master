@@ -17,11 +17,11 @@ public static class FernKarteTests
         string alles = ""; foreach (string fall in new[] { "nose", "eiger", "westflanke", "wadirum" }) { var aus = new StringWriter(); Vergleich.Blicke(fall, 1, aus, 1e-3, .06); string s = aus.ToString(); Ist.Wahr(s.Contains("Stellen verglichen") && !s.Contains(" 0 Stellen"), "es wurde verglichen: " + s.Trim()); alles += s; } Ist.Wahr(!alles.Contains("verschieden"), alles.Trim());
     }
 
-    /// <summary>Dieselben Leute, dieselbe Route, dasselbe Wetter, derselbe Würfel. Der große Vergleich mit genug Läufen für die 5 % steht im Bericht (dotnet ... fern --paare).</summary>
+    /// <summary>Dieselben Leute, dieselbe Route, dasselbe Wetter, derselbe Würfel. Am Eiger sind es 300, denn bei 60 macht der Zufall allein schon 9 % aus. Der große Vergleich mit genug Läufen für die 5 % steht im Bericht (dotnet ... fern --paare).</summary>
     [Pruefung]
     public static void Auf_dem_Blatt_geht_eine_Tour_genauso_aus_wie_auf_der_Karte()
     {
-        var alle = new List<Vergleich.Paar>(); foreach (var (karte, zahl) in new[] { (Ort.WadiRum, 80), (Ort.Eiger, 60), (Ort.Yosemite, 40) }) alle.AddRange(Vergleich.Paare(karte, zahl, 1975, 5000));
+        var alle = new List<Vergleich.Paar>(); foreach (var (karte, zahl) in new[] { (Ort.WadiRum, 80), (Ort.Eiger, 300), (Ort.Yosemite, 40) }) alle.AddRange(Vergleich.Paare(karte, zahl, 1975, 5000));
         int gleich = alle.Count(p => p.Nah.Oben == p.Fern.Oben && p.Nah.Tote == p.Fern.Tote); double nah = alle.Sum(p => p.Nah.Stunden), fern = alle.Sum(p => p.Fern.Stunden); int obenNah = alle.Count(p => p.Nah.Oben), obenFern = alle.Count(p => p.Fern.Oben);
         Console.WriteLine($"  {alle.Count} Touren: Gipfel {obenNah} nah, {obenFern} fern, {gleich} gehen gleich aus, Stunden {nah:0} nah, {fern:0} fern"); Ist.Wahr(gleich >= alle.Count * .9, $"{gleich} von {alle.Count} gehen gleich aus"); Ist.Wahr(Math.Abs(fern / nah - 1) < .05, "sie dauern gleich lang"); Ist.Wahr(Math.Abs(obenNah - obenFern) <= alle.Count * .05, "gleich viele kommen oben an");
     }

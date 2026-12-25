@@ -73,12 +73,12 @@ public static class JahrTests
         foreach (string id in new[] { "EL_CAPITAN_EAST_LEDGES", "EL_CAPITAN_WANDERWEG", "LEANING_TOWER_ABSTIEG", "MIDDLE_CATHEDRAL_KAT_WALK", "SENTINEL_ROCK_ABSTIEGSRINNE", "WASHINGTON_COLUMN_NORTH_DOME_GULLY" })
             Ist.Wahr(w.Kennt(y.Route("MM_NEU_" + id)!.Nr), id + " kennt 1963 jeder, auch ohne Jahr in den Daten");
         int watkins = y.Route("MM_NEU_MOUNT_WATKINS_NORDRUECKEN")!.Nr;
-        Ist.Wahr(w.Routen[watkins] == Routenstand.NochNicht && Jahr(Ort.Yosemite, 1965).Kennt(watkins), "der Mount Watkins ist nach unseren Daten erst 1964 bestiegen");
+        Ist.Wahr(y.Routen[watkins].Jahr == 1900 && w.Kennt(watkins), "auf den Mount Watkins kommt man zu Fuß, das kennt 1963 jeder (Schlussprüfung der Routen, 25.12.2026)");
         Ist.Wahr(!e.Route("ROUTE_MOENCH_EAST_RIDGE_NORTHEAST_ARM")!.LeichtesterWeg && !y.Route("ROUTE_EL_CAPITAN_THE_NOSE")!.LeichtesterWeg, "andere Routen zählen nicht dazu");
         // seit Schritt 4c stehen alle Routen der 23 Berge in der Karte, deshalb aus den Daten abgeleitet statt als Liste
         Ist.Folge(e.Routen.Where(r => r.Jahr is null && r.Vor1963 is not true && !r.LeichtesterWeg).Select(r => r.Id).Order(StringComparer.Ordinal).ToArray(),
             Jahr(Ort.Eiger, 2020).UngeklaerteRouten.Select(i => e.Routen[i].Id).Order(StringComparer.Ordinal).ToArray(), "die übrigen ohne Jahr bleiben unbekannt");
-        Ist.Wahr(Jahr(Ort.Eiger, 2020).UngeklaerteRouten.Any(i => e.Routen[i].Id == "ROUTE_JUNGFRAU_EAST_FACE_RUBI_ROUTE"), "die Rubi-Route bleibt unbekannt");
+        Ist.Wahr(Jahr(Ort.Eiger, 1963).Kennt(e.Route("ROUTE_JUNGFRAU_EAST_FACE_RUBI_ROUTE")!.Nr), "die Rubi-Route hat jetzt ein Jahr (1935) und ist bekannt");
         Ist.Gleich(0, w.UngeklaerteRouten.Count(), "in Yosemite bleibt keine offen");
     }
 
