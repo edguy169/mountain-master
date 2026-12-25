@@ -157,6 +157,7 @@ Kommt nach EICHEN-B, weil es Regeln am Berg betrifft. Zeilen in `spiel/WM_ANFRAG
 5. **Form am Berg (26).** Wer lange nichts getan hat, ist auch am Berg schwächer.
 6. **Körper bei fernen Touren (27).** Ferne Touren beginnen mit dem Körper aus der Welt, mit Verletzungen, Eingeübtem und Schlaganfall. Danach fällt das Nachtragen weg.
 7. **Was man von einer Bergseite sieht und welche Ausrüstung eine Route braucht (43),** aus der Karte statt geschätzt.
+8. **Tragtiere (P349, Konzept v452).** Je Basislager in `daten/anmarsch.json` eintragen, welches Tier es gibt (Yak, Maultier, Pferd, Kamel oder keins), nie über Gletscher. Mieten beim Planen des Anmarschs, je Tier ein Träger dazu, Last, Kosten, Umweg bei kaputter Brücke, Verletzte tragen, auch auf dem Rückmarsch. Der Leiter schlägt selbst welche vor, wo sie passen. Bild und Name auf der Packseite. Auf Abenteuern den Kaufpreis der Kamele und das Geld zurück am Ende, sobald die Karriere läuft. Bei einer einzelnen Tour kostet nichts.
 
 # FIX-10, Funde aus RED 3 und herrenlose Anfragen (in Vorbereitung, nicht freigegeben)
 

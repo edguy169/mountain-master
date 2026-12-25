@@ -1,4 +1,4 @@
-# Mountain Master Coding-Plan World Mode v11
+# Mountain Master Coding-Plan World Mode v12
 
 Dec 25, 2026 · @Pascal
 
@@ -8,7 +8,7 @@ Der World Mode ist die Karriere rund um die Touren aus dem Prototyp. Man fängt 
 
 | Was schon da ist | Woher |
 | --- | --- |
-| Alle Regeln, fertig besprochen und geprüft | Konzept v451, Punkte 8 bis 11 und 9.2a bis 9.8 |
+| Alle Regeln, fertig besprochen und geprüft | Konzept v452, Punkte 8 bis 11 und 9.2a bis 9.8 |
 | Rund 70 Probeprogramme mit Zahlen | verfahren/spiel/ |
 | Daten zu Kletterern, Ländern, Löhnen, Vereinen, Geldgebern, Orten und Namen | daten/ |
 | Entwürfe aller Seiten | oberflaeche/ |
@@ -57,7 +57,7 @@ Der World Mode ist die Karriere rund um die Touren aus dem Prototyp. Man fängt 
 | WM7.6 | Führungen selbst spielen | Als Bergführer mit seinen Kunden wirklich auf die Karte gehen oder die Führung überspringen, einstellbar für alle und für jede einzelne. Der Kern rechnet sie schon (Anfrage 42) | P36, P90 | keine | WM7.1, WM5.1 |
 | WM7.3 | Ereignisse zuhause | Liste der Ereignisse durchgehen und Texte auf Englisch schreiben | P40, P230, P258 | keine | WM3 bis WM6 |
 | WM7.4 | Deutsche Texte | Alles übersetzen, wenn die englischen Texte feststehen | P330 | keine | WM7.3 |
-| WM8.1 | RED 4 | Zwei Prüfungen, Fehler im Code und Konzept gegen Code. Danach beheben | alle | keine | WM0 bis WM7 |
+| WM8.1 | RED 5 | Zwei Prüfungen, Fehler im Code und Konzept gegen Code. Danach beheben | alle | keine | WM0 bis WM7 |
 | WM8.2 | Probekarrieren | Viele Karrieren und viele Welten bis 2020 laufen lassen, ohne und mit Spieler | P117 | Arbeitspunkte A5, A6, A7, A16, A27, A30, A33, A34, A43, A44, A45, A46, A51 | WM8.1 |
 | WM8.3 | Eichen | Alle Startwerte an echten Zahlen einstellen | A48 | Eichliste in spiel/EICHEN.md | WM8.2 |
 | WM8.4 | Verkaufsfertig | Installer mit allen Karten, Namen prüfen, Updates ohne kaputte Spielstände | P313, P324, A8 (mehr Kletterer aus Nepal und Pakistan), A9, A41 (Sperrjahre), A42 (Urlaub je Land) | keine | WM8.3 |
@@ -77,7 +77,8 @@ Entschieden am 24.12.2026. Statt sechs Wellen gibt es acht Themen mit je einem C
 | FIX-9 | 1 Chat | Welt und Berg verbinden (`spiel/AUFTRAG_FIX.md`) | nach dem Eichen der Berge |
 | FIX-10 | 1 Chat | Funde aus RED 3 und herrenlose Anfragen | wenn beide Prüfer fertig sind |
 | Zweite Themen | 3 Chats | Beziehungen, Ruhm, Planung | erst nach FIX-10 |
-| Letzte Themen | 2 Chats | Expeditionen, Seiten | danach |
+| RED 4 | 2 Prüfungen | Beziehungen, Ruhm und Planung, Fehler im Code und Konzept gegen Code. Danach beheben (vom Auftraggeber am 25.12.2026 entschieden) | wenn die drei Themen angenommen sind |
+| Letzte Themen | 2 Chats | Expeditionen, Seiten | nach RED 4 |
 | Prüfer | 1 Chat | setzt laufend zusammen, testet das Ganze, schreibt auf, was rot ist und wem es gehört | mit den Themen |
 | Abnahme | Betreuer | prüft, legt Fragen vor | danach |
 | Schluss | | WM7.3, WM8.1 bis WM8.4, WM7.4 | nacheinander |
@@ -97,7 +98,7 @@ Ergänzt am 25.12.2026 aus RED 3 (Konzept gegen Code): Fünf Dinge standen im Ko
 
 ## Damit nichts liegen bleibt
 
-Abgeglichen am 25.12.2026: alle 348 Entscheidungen im Konzept, alle Datendateien, alle Seitenentwürfe, alle offenen Anfragen und alle Arbeitspunkte.
+Abgeglichen am 25.12.2026: alle 349 Entscheidungen im Konzept, alle Datendateien, alle Seitenentwürfe, alle offenen Anfragen und alle Arbeitspunkte.
 
 **Diese Datendateien liest das Spiel noch nicht.** Ein Paket ist erst fertig, wenn es seine Datei benutzt.
 

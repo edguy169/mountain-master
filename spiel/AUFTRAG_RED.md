@@ -101,7 +101,7 @@ Es gelten alle Regeln ganz oben, mit diesen Änderungen:
 
 Bericht: `spiel/BERICHT_RED3_C.md`.
 
-**RED3-K, Konzept.** Erst die Regeln aus dem Konzept sammeln, dann im Code suchen, nie umgekehrt. Es geht um alle P-Nummern der Pakete WM0.1 bis WM0.4, WM1.1 bis WM1.5 und WM5.1 bis WM5.4 im Plan `konzept/Codingplan_World_Mode_v11.md`, dazu alles, worauf diese Stellen verweisen. Jede Tabelle Zeile für Zeile nachrechnen, auch zwischen den Zeilen und an den Rändern. Zeiten beachten: Vieles gilt nur in bestimmten Jahren oder Ländern. Regeln, die ein späteres Thema betreffen, bekommen „Kommt noch“ mit Paketnummer. Steht eine Regel in keinem Paket, heißt sie „Vergessen“, das ist besonders wichtig. Liste in `spiel/RED_K_LISTE_WM.md`, Bericht: `spiel/BERICHT_RED3_K.md`.
+**RED3-K, Konzept.** Erst die Regeln aus dem Konzept sammeln, dann im Code suchen, nie umgekehrt. Es geht um alle P-Nummern der Pakete WM0.1 bis WM0.4, WM1.1 bis WM1.5 und WM5.1 bis WM5.4 im Plan `konzept/Codingplan_World_Mode_v12.md`, dazu alles, worauf diese Stellen verweisen. Jede Tabelle Zeile für Zeile nachrechnen, auch zwischen den Zeilen und an den Rändern. Zeiten beachten: Vieles gilt nur in bestimmten Jahren oder Ländern. Regeln, die ein späteres Thema betreffen, bekommen „Kommt noch“ mit Paketnummer. Steht eine Regel in keinem Paket, heißt sie „Vergessen“, das ist besonders wichtig. Liste in `spiel/RED_K_LISTE_WM.md`, Bericht: `spiel/BERICHT_RED3_K.md`.
 
 ## Nachtrag zu RED3-K, nachrechnen (25.12.2026, 20:55 Uhr)
 
