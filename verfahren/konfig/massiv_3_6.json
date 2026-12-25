@@ -1,0 +1,255 @@
+{
+ "nr": 31,
+ "name": "Urner Alpen, Wendenstöcke",
+ "ordner": "massiv_31_urner_alpen_wendenstoecke",
+ "stueck": "3.6",
+ "art": "Massiv",
+ "welle": 2,
+ "recherche": [
+  31
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32632,
+ "hoehen": [
+  "schweiz",
+  "copernicus"
+ ],
+ "rgi": 11,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "res": 5.0,
+ "baumgrenze": 2000,
+ "schneegrenze": 2800,
+ "hauptwind_grad": 283,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Titlis und Wendenstöcke",
+    "gestein": "Kalk",
+    "fest": 1,
+    "umriss": [
+     [
+      46.735,
+      8.26
+     ],
+     [
+      46.735,
+      8.53
+     ],
+     [
+      46.83,
+      8.53
+     ],
+     [
+      46.83,
+      8.26
+     ]
+    ],
+    "grund": "Kalk nördlich des Sustenpasses, Lage geschätzt"
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Dammastock",
+   "lat": 46.64345,
+   "lon": 8.42109,
+   "z": 3630,
+   "id": "NEU|Urner Alpen|Dammastock",
+   "suche_m": 150
+  },
+  {
+   "name": "Galenstock",
+   "lat": 46.61262,
+   "lon": 8.41696,
+   "z": 3586,
+   "id": "NEU|Urner Alpen|Galenstock",
+   "suche_m": 150
+  },
+  {
+   "name": "Titlis",
+   "lat": 46.772056,
+   "lon": 8.437741,
+   "z": 3238,
+   "id": "NEU|Urner Alpen|Titlis",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 15 m neben der Kartenliste"
+  },
+  {
+   "name": "Wendenstöcke",
+   "lat": 46.76167,
+   "lon": 8.38047,
+   "z": 3042,
+   "id": "OBJ_ALPS_URI_ALPS_WENDENSTOCKE",
+   "suche_m": 150
+  },
+  {
+   "name": "Salbitschijen",
+   "lat": 46.68047,
+   "lon": 8.52942,
+   "z": 2981,
+   "id": "NEU|Urner Alpen|Salbitschijen",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "e09a019": 6,
+  "e09a033": 6
+ },
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "grenze_punkte": [
+  {
+   "name": "Innertkirchen",
+   "lat": 46.705,
+   "lon": 8.23,
+   "art": "tal"
+  },
+  {
+   "name": "Gental",
+   "lat": 46.737,
+   "lon": 8.268,
+   "art": "tal"
+  },
+  {
+   "name": "Engstlenalp",
+   "lat": 46.775,
+   "lon": 8.345,
+   "art": "tal"
+  },
+  {
+   "name": "Jochpass",
+   "lat": 46.778,
+   "lon": 8.375,
+   "art": "pass"
+  },
+  {
+   "name": "Westlich des Trübsees",
+   "lat": 46.797,
+   "lon": 8.377,
+   "art": "tal"
+  },
+  {
+   "name": "Engelberg",
+   "lat": 46.815,
+   "lon": 8.405,
+   "art": "tal"
+  },
+  {
+   "name": "Surenenpass",
+   "lat": 46.835,
+   "lon": 8.535,
+   "art": "pass"
+  },
+  {
+   "name": "Erstfeld",
+   "lat": 46.82,
+   "lon": 8.65,
+   "art": "tal"
+  },
+  {
+   "name": "Amsteg",
+   "lat": 46.77,
+   "lon": 8.67,
+   "art": "tal"
+  },
+  {
+   "name": "Göschenen",
+   "lat": 46.667,
+   "lon": 8.588,
+   "art": "tal"
+  },
+  {
+   "name": "Andermatt",
+   "lat": 46.635,
+   "lon": 8.594,
+   "art": "tal"
+  },
+  {
+   "name": "Realp",
+   "lat": 46.598,
+   "lon": 8.5,
+   "art": "tal"
+  },
+  {
+   "name": "Furkapass",
+   "lat": 46.572,
+   "lon": 8.415,
+   "art": "pass"
+  },
+  {
+   "name": "Gletsch",
+   "lat": 46.562,
+   "lon": 8.362,
+   "art": "tal"
+  },
+  {
+   "name": "Grimselpass",
+   "lat": 46.561,
+   "lon": 8.337,
+   "art": "pass"
+  },
+  {
+   "name": "Handegg",
+   "lat": 46.615,
+   "lon": 8.308,
+   "art": "tal"
+  },
+  {
+   "name": "Guttannen",
+   "lat": 46.655,
+   "lon": 8.29,
+   "art": "tal"
+  }
+ ],
+ "grob_rand": [
+  0.1,
+  0.15,
+  0.1,
+  0.15
+ ],
+ "leichteste_frei_grund": {
+  "e09a019": "Die Route „Trachsel Route“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 6. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e09a033": "Die Route „Trachsel Route“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 6. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e09a019": 6,
+  "e09a033": 6
+ },
+ "orte_korrektur": {
+  "Albert-Heim-Hütte (SAC)": {
+   "lat": 46.60894,
+   "lon": 8.46359,
+   "z": 2543
+  },
+  "Salbithütte (SAC)": {
+   "lat": 46.67649,
+   "lon": 8.55181,
+   "z": 2105
+  }
+ },
+ "wegpunkte_grund": "Lage der Hütte nach OpenStreetMap",
+ "wegpunkte_berichtigt": {
+  "Salbithütte": [
+   46.67649,
+   8.55181,
+   2105
+  ],
+  "Albert-Heim-Hütte": [
+   46.60894,
+   8.46359,
+   2542
+  ]
+ }
+}

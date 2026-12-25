@@ -248,7 +248,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 19.1 Hohe Tauern, Hochalmspitze, 113 km²
 - [x] 35.1 Rätikon, 145 km²
 - [x] 36.1 Silvretta, 113 km²
-- [ ] 3.6 Urner Alpen, Wendenstöcke, 575 km²
+- [x] 3.6 Urner Alpen, Wendenstöcke, 575 km²
 - [x] 31.1 Cottische Alpen, 342 km²
 - [x] 61.1 Hohe Tatra, 342 km²
 - [x] 146.1 Southern Carpathians, Coștila, 113 km²

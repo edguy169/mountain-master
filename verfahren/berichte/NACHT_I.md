@@ -4,6 +4,7 @@ Begonnen am 24.12.2026 um 22:19 Uhr. Gebaut mit `verfahren/programm/`, je Karte 
 
 | Stück | Karte | Felder | Routen, dazu Verweise | MB | Beide Prüfungen | Falsche Routen, Hütten (berichtigt) | Höhen und Annahmen |
 |---|---|---|---|---|---|---|---|
+| 3.6 | Urner Alpen | 336.276 | 63, 5 | 85,4 | ja, ja | 4 Routen, 2 Hütten (Albert-Heim 1,8 km, Salbit 704 m) | Schweiz. 631 km², schließt an Eiger (3.2) an. Leichtester Weg auf den Gross Wendenstock ganz geschätzt |
 | 258.1 | Pirin | 29.941 | 13, 4 | 8,7 | ja, ja | Gipfel Vihren 110 m, 2 Hütten oder Scharten bis 206 m, 1 Route auf falscher Seite, 3 Einstiege 1,6 km | Copernicus 30 m. 134 km². Nordwand des Vihren wegen der groben Höhen zu flach, die Wandrouten liegen eng beieinander |
 | 146.1 | Coștila | 19.911 | 5, 1 | 6,0 | ja, ja | Cabana Babele 466 m, Refugiul Coștila 110 m | Copernicus 30 m. 73 km². Ostwand wegen der groben Höhen flacher als in Wirklichkeit, Rissrouten kurz |
 | 147.1 | Moldoveanu | 30.224 | 3, 2 | 7,5 | ja, ja | 3 Hütten oder Scharten bis 335 m | Copernicus 30 m. 84 km². Kristalliner Schiefer, geschätzt. Start der Schäferei Stâna lui Burnei bis 330 m daneben |
