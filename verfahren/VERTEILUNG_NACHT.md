@@ -317,7 +317,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 14.1 Wetterstein und Karwendel, 742 km²
 - [x] 15.1 Kaisergebirge, 146 km²
 - [x] 16.1 Berchtesgadener Alpen, 372 km²
-- [ ] 20.1 Dachstein, 238 km²
+- [x] 20.1 Dachstein, 238 km²
 - [ ] 21.1 Gesäuse und Hochschwab, Planspitze, 130 km²
 - [ ] 26.1 Alpstein, 189 km²
 - [ ] 28.1 Vercors und Chartreuse, Grand Veymont, 157 km²
