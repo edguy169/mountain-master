@@ -345,7 +345,7 @@ Er steht im Auftrag des Auftraggebers. Als eine Zeile `Authorization: Bearer <Sc
 - [x] 134.2 Hispar Muztagh, Kunyang Chhish, 962 km²
 - [x] 138.1 Batura Muztagh, 361 km²
 - [x] 2.3 Masherbrum Mountains, K7, 209 km²
-- [ ] 2.4 Siachen Muztagh, Saltoro Kangri, 1466 km²
+- [x] 2.4 Siachen Muztagh, Saltoro Kangri, 1466 km²
 - [x] 2.5 Siachen Muztagh, Rimo I, 357 km²
 - [x] 145.1 Kishtwar, 1355 km²
 - [x] 144.1 Kashmir Himalaya, Nun, 170 km²
