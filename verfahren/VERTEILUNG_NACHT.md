@@ -274,7 +274,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 248.1 High Atlas, Jebel Toubkal, 161 km²
 - [ ] 249.1 High Atlas, M'Goun, 113 km²
 - [x] 56.1 Ben Nevis und Glencoe, 294 km²
-- [ ] 57.1 Central Cairngorms, 175 km²
+- [x] 57.1 Central Cairngorms, 175 km²
 - [x] 58.1 Black Cuillin, 177 km²
 - [ ] 59.1 Lake District, 190 km²
 - [x] 60.1 Snowdonia, 191 km², Gipfel weit weg: Snowdon 1,9 km

@@ -1,0 +1,69 @@
+{
+ "nr": 62,
+ "name": "Central Cairngorms",
+ "ordner": "massiv_62_central_cairngorms",
+ "stueck": "57.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  62
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32630,
+ "hoehen": [
+  "grossbritannien",
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 600,
+ "schneegrenze": 1850,
+ "hauptwind_grad": 251,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Ben Macdui",
+   "lat": 57.07037,
+   "lon": -3.6691,
+   "z": 1309,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BEN_MACDUI",
+   "suche_m": 150
+  },
+  {
+   "name": "Cairn Gorm",
+   "lat": 57.11671,
+   "lon": -3.64448,
+   "z": 1245,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_CAIRN_GORM",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Annahme. Die Grenze rechnet das Programm selbst, 188 km² (Liste 175). Sie reicht im Südosten durch Glen Lui bis zum Linn of Dee, weil dort Routen beginnen, und nimmt im Südwesten Cairn Toul mit. Der höchste Punkt der Grenze liegt bei 1132 m auf einer Hochfläche.",
+  "Annahme. Der Laserscan deckt nur 2 Prozent, sonst 30-m-Höhen. Die Felsabbrüche der Northern Corries (Coire an t-Sneachda, Coire an Lochain) und der Shelter Stone Crag sind darin nur als steile Hänge zu sehen. Die Recherche hat dort keine Kletterrouten, alle 12 Routen sind Wanderwege und Grate, deshalb stört es nicht. Später nachsehen, ob Kletterrouten für die Northern Corries dazukommen sollen.",
+  "Annahme. Alle Linien hat das Programm selbst gelegt (im Mittel 267 m verschoben), die Lagen bleiben geschätzt. Beide Gipfel stimmen mit der Landkarte (4 und 6 m).",
+  "Annahme. Gestein Granit, fest (Stufe 0). Für Ben Macdui nennt die Recherche kein Gestein. Baumgrenze 600 m geschätzt, Gletscher gibt es keine."
+ ]
+}

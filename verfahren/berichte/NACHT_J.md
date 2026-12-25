@@ -22,6 +22,9 @@ Begonnen am 24.12.2026 um 22:20 Uhr. 27 Karten, je Karte ein eigener Agent, drei
 | 58.1 Black Cuillin | 124 km² | 22.008 | 11, 4 | 5,2 | ja, ja | 3 Gipfel gehoben | Nur 30-m-Höhen, Grat zu rund. Inaccessible Pinnacle nachgeformt. Linien vom Programm, geschätzt |
 | 152.1 Stetind | 48 km² | 13.522 | 8, 2 | 5,8 | ja, ja | 2 Zustiege | Linien vom Programm, geschätzt. Im Süden und Westen endet die Karte an geraden Linien |
 | 169.1 Verdon, L'Escalès | 65 km² | 26.998 | 10, 0 | 9,0 | ja, ja | 10 Routen (Ausstiege), Ziel in der Liste 2,7 km daneben | Reihenfolge in der Wand aus der Recherche, Verlauf geschätzt |
+| 57.1 Cairngorms | 188 km² | 22.971 | 8, 4 | 7,1 | ja, ja | 0 | Fast nur 30-m-Höhen, Wände sind nur steile Hänge. Die Recherche hat dort keine Kletterrouten |
+| 167.1 Orkney | 48 km² | 5.174 | 9, 3 | 2,0 | ja, ja | 2 Gipfel | Old Man steht im Laserscan (132 von 137 m). Original Route am St John's Head ohne Verlauf in der Recherche, fehlt |
+| 151.1 Kebnekaise | 120 km² | 26.924 | 5, 2 | 8,8 | ja, ja | 0 | Linien vom Programm, geschätzt. Durlings led später nachsehen |
 
 ## Hängt
 
