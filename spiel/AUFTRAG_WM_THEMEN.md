@@ -1,6 +1,6 @@
 # Auftrag World Mode, die Themen
 
-Stand 25.12.2026. Vorbereitet und vom Auftraggeber gewünscht sind **Zeit, Leute und Geld**. Die übrigen fünf (Beziehungen, Planung, Expeditionen, Ruhm, Seiten) folgen erst nach zwei Prüfungen (RED 3). Plan `konzept/Codingplan_World_Mode_v10.md`, Konzept `konzept/Konzept_v451.txt`.
+Stand 25.12.2026. Vorbereitet und vom Auftraggeber gewünscht sind **Zeit, Leute und Geld**. Die übrigen fünf (Beziehungen, Planung, Expeditionen, Ruhm, Seiten) folgen erst nach zwei Prüfungen (RED 3). Plan `konzept/Codingplan_World_Mode_v11.md`, Konzept `konzept/Konzept_v451.txt`.
 
 ## Für alle Themen
 
@@ -26,6 +26,8 @@ Stand 25.12.2026. Vorbereitet und vom Auftraggeber gewünscht sind **Zeit, Leute
 
 - Jeder Punkt des Pakets im Konzept ist gebaut oder steht mit Grund als Anfrage in der Liste. Im Bericht steht je P-Nummer eine Zeile (gebaut, Anfrage, Annahme).
 - Alle Anfragen an das eigene Thema sind beantwortet und auf erledigt gesetzt.
+- Alle Datendateien des Pakets werden wirklich benutzt (Tabelle „Damit nichts liegen bleibt“ im Plan).
+- **Der Spieler merkt es.** Für jeden Punkt steht im Bericht, wo er ihn im Spiel sieht oder benutzt, und wer das baut, falls es noch fehlt.
 - Eigene Prüfungen grün, die gemeinsamen in `WeltTests` auch. Zwei Wochen mit 1.000 Leuten bleiben unter 2 Sekunden, auch nach 50 Jahren.
 - Nur die betroffenen Prüfungen laufen lassen, höchstens ein Gesamtlauf ganz am Ende.
 - Nach jedem Paket hochladen, die Zeile in `STAND.md` ändern und den Bericht `spiel/BERICHT_WM_<THEMA>.md` ergänzen. Danach ohne Halt weiter zum nächsten Paket.

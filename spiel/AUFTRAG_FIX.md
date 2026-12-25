@@ -157,3 +157,7 @@ Kommt nach EICHEN-B, weil es Regeln am Berg betrifft. Zeilen in `spiel/WM_ANFRAG
 5. **Form am Berg (26).** Wer lange nichts getan hat, ist auch am Berg schwächer.
 6. **Körper bei fernen Touren (27).** Ferne Touren beginnen mit dem Körper aus der Welt, mit Verletzungen, Eingeübtem und Schlaganfall. Danach fällt das Nachtragen weg.
 7. **Was man von einer Bergseite sieht und welche Ausrüstung eine Route braucht (43),** aus der Karte statt geschätzt.
+
+# FIX-10, Funde aus RED 3 und herrenlose Anfragen (in Vorbereitung, nicht freigegeben)
+
+Wird geschrieben, wenn beide Prüfer abgegeben haben. Sicher dabei sind die Funde aus `spiel/BERICHT_RED3_K.md` (außer R1, das macht WM-KIND, und R3 bis R5, R23 und R24, soweit sie zu späteren Paketen gehören) und die Anfragen 25, 30, 35, 36 und 37 aus `spiel/WM_ANFRAGEN.md`, deren Themen schon fertig sind. Das Lernen im Beruf (R3) gehört hierher.

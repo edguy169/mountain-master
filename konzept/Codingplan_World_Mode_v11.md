@@ -1,4 +1,4 @@
-# Mountain Master Coding-Plan World Mode v10
+# Mountain Master Coding-Plan World Mode v11
 
 Dec 25, 2026 · @Pascal
 
@@ -31,11 +31,11 @@ Der World Mode ist die Karriere rund um die Touren aus dem Prototyp. Man fängt 
 | WM1.5 | Kindheit und Jugend | Tutorial ab etwa 4 Jahren, erste Skills und Kontakte, sieben Startregionen, oder gleich erwachsen anfangen | P35, P186, P188 | jugend | WM1.3, WM2.1 |
 | WM2.1 | Beziehungen | Vertrauen und Sympathie über Jahre, Streit, Rivalen, Freunde des Betroffenen | P48, P49, P50, P51, P52, P53, P130 | kletterpaar | S4e |
 | WM2.2 | Kennenlernen | Klettergarten, Hütte, Verein, Tour, wen man kennt und was man voneinander weiß | P87, P198, P305, P306 | begegnung, kennenlernen, kennen, zusammen_weg | WM2.1 |
-| WM3.1 | Ziele und Lebenstraum | Was jemand will und wie wichtig es ihm ist, Traum aufgeben oder verschieben | P216, P229, P267, P270, P280 | ziele, traum_weg, bedeutung | WM1.1 |
-| WM3.2 | Saison und Jahre planen | Was dieses Jahr und die nächsten Jahre dran ist, Zeit, Geld und Familie, Wochenendtouren mit halben Reisetagen am Freitag und Sonntag, fester Partner im Wochenplan | P217, P218, P228, P288, P343, P85 | saison | WM3.1, WM0.1 |
+| WM3.1 | Ziele und Lebenstraum | Was jemand will und wie wichtig es ihm ist, Traum aufgeben oder verschieben, was die Leute 1963 im Kopf bremst, obwohl sie es könnten | P216, P229, P267, P270, P280, P30, P59 | ziele, traum_weg, bedeutung | WM1.1 |
+| WM3.2 | Saison und Jahre planen | Was dieses Jahr und die nächsten Jahre dran ist, Zeit, Geld und Familie, Wochenendtouren mit halben Reisetagen am Freitag und Sonntag, fester Partner im Wochenplan, wo und wovon man lebt, umziehen wollen | P217, P218, P228, P288, P343, P85, P268 | saison | WM3.1, WM0.1 |
 | WM3.3 | Route aussuchen und vorbereiten | Wissen über den Berg, Bilder, erkunden, mehrere Versuche, weiterziehen, besseres Angebot | P219, P221, P222, P223, P224, P225, P226, P227, P231 | route_waehlen, versuche, weiterziehen, angebote, umplanen | WM3.2, S4b |
 | WM3.4 | Mitkommen und absagen | Wen man fragt, wer zusagt, wer absagt, was es auslöst | P149, P233, P235, P247, P298 | mitkommen, absagen, einladung | WM3.2, WM2.1 |
-| WM4.1 | Einladungen und eigene Expeditionen | Einladung mit Rechten und Pflichten, Team zusammenstellen, Größe, vorbereiten, einlagern | P84, P133, P232, P241, P242, P243, P245, P248 | organisieren, teamgroesse, einlagern | WM3.4 |
+| WM4.1 | Einladungen und eigene Expeditionen | Einladung mit Rechten und Pflichten, Team zusammenstellen, Größe, vorbereiten, einlagern, Liste, bis wann was erledigt sein muss | P84, P133, P232, P241, P242, P243, P245, P248, P92 | organisieren, teamgroesse, einlagern | WM3.4 |
 | WM4.2 | Genehmigungen | 12 Länder, Sperrjahre, Warteliste, ohne Genehmigung gehen und die Folgen | P12, P75, P281, P282, P283, P284 | genehmigung, ohne_genehmigung | WM4.1 |
 | WM4.3 | Vereine, Staaten und Firmen | Alpenvereine, Kader, große Leiter, Firmen am Everest, Ostblock und China: Pass, Westgäste, Trainingsjahr und Sommer in der Sowjetunion, Expeditionen je Jahr, im Westen bleiben | P127, P166, P250, P275, P276, P277, P278, P279, P287, P83, P187 | verein, vereine | WM4.1 |
 | WM4.4 | Hochträger werden Bergsteiger | Vom Träger zur eigenen Figur | P18, P163, P165 | keine | WM4.1 |
@@ -44,22 +44,22 @@ Der World Mode ist die Karriere rund um die Touren aus dem Prototyp. Man fängt 
 | WM5.2 | Haushalt | Lohn, Miete, Haus, Kredit, Lebensstandard, Absicherung für die Rettung | P151, P162, P220, P264 | geld, lebensstandard, familienkosten | WM5.1 |
 | WM5.3 | Ausrüstung kaufen | 13 Teile, Preise und was es wo gibt, flicken, Bilder und Bücher | P31, P141, P139, P223 | keine | WM5.2 |
 | WM5.4 | Geldgeber | Firmen, Stiftungen, Förderer, Vereine und Staat, Bedingungen und Rechte | P142, P143, P144, P145, P146, P147, P148, P153, P154, P155, P156, P157, P249, P251, P252, P294 | stiftung, rechte | WM5.2, WM6.1 |
-| WM5.5 | Privatleben | Partner, Hochzeit, Kinder, Trennung, Angst um den Kletterer, Tod in der Familie | P195, P196, P200, P202, P255, P257, P265, P272 | partner, partner_gefahr, familie, kinder, trennung, glaube | WM2.1, WM5.2 |
+| WM5.5 | Privatleben | Partner, Hochzeit, Kinder, Trennung, Angst um den Kletterer, Tod in der Familie, der Partner fährt mit, zusammenziehen, umziehen mit Familie, der Partner gewinnt Vertrauen | P195, P196, P200, P202, P255, P257, P265, P272, P201, P256, P259, P260, P261, P262, P263, P266, P307 | partner, partner_gefahr, familie, kinder, trennung, glaube | WM2.1, WM5.2 |
 | WM5.6 | Mentor | Einen Mentor finden und selbst einer werden | P273 | mentor, mentor_welt | WM2.1 |
-| WM6.1 | Ansehen und Ruhm über Jahre | Szene und Öffentlichkeit, Rückgang, Sammelziele, große Preise, Erste Frau, Erster aus dem Land | P32, P33, P34, P86, P88, P127, P189, P190, P191, P316, P317, P318 | ansehen, ansehen_beispiele, ruhm, direttissima | S4b, WM1.1 |
+| WM6.1 | Ansehen und Ruhm über Jahre | Szene und Öffentlichkeit, Rückgang, Sammelziele, große Preise, Erste Frau, Erster aus dem Land | P32, P33, P34, P86, P88, P127, P189, P190, P191, P316, P317, P318, P315, P332 | ansehen, ansehen_beispiele, ruhm, direttissima | S4b, WM1.1 |
 | WM6.2 | Chronik | Wer was wann als Erster gemacht hat, eigene Namen für neue Routen, eigene Geschichte jeder Figur | P32, P211, P337 | namen | WM6.1 |
-| WM6.3 | News und Nachrichten | Zeitung der Szene und persönliche Post, getrennt | P194 | news | WM6.2 |
+| WM6.3 | News und Nachrichten | Zeitung der Szene und persönliche Post, getrennt, Neuerungen in der Welt | P194, P327 | news | WM6.2 |
 | WM6.4 | Vermarktung | Bücher, Vorträge, Rechte, Film | P253, P254, P293, P294 | buch, angebote | WM6.1, WM5.2 |
 | WM6.5 | Karriereende | Ruhiger werden, Halbrente, Rente, Ehrungen, Tod und in derselben Welt weiterspielen, aus der Halbrente zurückkommen, mit dem eigenen Kind weiterspielen | P22, P280, P289, P290, P291, P292, P295, P199, P296 | ruhiger | WM3.1, WM1.4 |
-| WM7.1 | Zuhause und Planung | Home, Planung, Reise, Kletterer, neue Route nach den Entwürfen | P304 | Entwürfe in oberflaeche/ | WM0.1 |
+| WM7.1 | Zuhause und Planung | Home, Planung, Reise, Kletterer, neue Route nach den Entwürfen, New career und Liste der Spielstände im Menü, von der Karriere auf die Karte des Bergs und zurück, mit eigener Ausrüstung (Anfragen 1, 7, 19, 36, 42 in `spiel/WM_ANFRAGEN.md`) | P304 | Entwürfe in oberflaeche/ | WM0.1 |
 | WM7.2 | Welt und Archiv | Welt, Berg mit Geschichte, alle Kletterer, eigene Geschichte | P304 | Entwürfe in oberflaeche/ | WM6.2 |
 | WM7.5 | Kindheit als Tutorial | Alle festen Touren von 7 bis 17 wirklich auf der Karte klettern und dabei jede Bedienung selbst lernen, eigene Touren von 15 bis 17, Seiten und Bilder. Auftrag `spiel/AUFTRAG_KINDHEIT.md`, eigener Chat, läuft schon vor den übrigen Seiten | P35, P186, P188 | jugend | WM1.5, S6 |
 | WM7.3 | Ereignisse zuhause | Liste der Ereignisse durchgehen und Texte auf Englisch schreiben | P40, P230, P258 | keine | WM3 bis WM6 |
 | WM7.4 | Deutsche Texte | Alles übersetzen, wenn die englischen Texte feststehen | P330 | keine | WM7.3 |
 | WM8.1 | RED 4 | Zwei Prüfungen, Fehler im Code und Konzept gegen Code. Danach beheben | alle | keine | WM0 bis WM7 |
-| WM8.2 | Probekarrieren | Viele Karrieren und viele Welten bis 2020 laufen lassen, ohne und mit Spieler | P117 | Arbeitspunkte A5, A6, A30, A34, A43, A44, A46, A51 | WM8.1 |
+| WM8.2 | Probekarrieren | Viele Karrieren und viele Welten bis 2020 laufen lassen, ohne und mit Spieler | P117 | Arbeitspunkte A5, A6, A7, A16, A27, A30, A33, A34, A43, A44, A45, A46, A51 | WM8.1 |
 | WM8.3 | Eichen | Alle Startwerte an echten Zahlen einstellen | A48 | Eichliste in spiel/EICHEN.md | WM8.2 |
-| WM8.4 | Verkaufsfertig | Installer mit allen Karten, Namen prüfen, Updates ohne kaputte Spielstände | P313, P324, A9 | keine | WM8.3 |
+| WM8.4 | Verkaufsfertig | Installer mit allen Karten, Namen prüfen, Updates ohne kaputte Spielstände | P313, P324, A8 (mehr Kletterer aus Nepal und Pakistan), A9, A41 (Sperrjahre), A42 (Urlaub je Land) | keine | WM8.3 |
 
 ## Ablauf
 
@@ -91,6 +91,36 @@ Entschieden am 24.12.2026. Statt sechs Wellen gibt es acht Themen mit je einem C
 | 8 Seiten | kern/Seiten/Karriere/ und oberflaeche/ | WM7.1, WM7.2 |
 
 Ergänzt am 25.12.2026 aus RED 3 (Konzept gegen Code): Fünf Dinge standen im Konzept, aber in keinem Paket. Sie gehören jetzt zu WM1.3, WM3.2, WM4.3 und WM6.5.
+
+## Damit nichts liegen bleibt
+
+Abgeglichen am 25.12.2026: alle 348 Entscheidungen im Konzept, alle Datendateien, alle Seitenentwürfe, alle offenen Anfragen und alle Arbeitspunkte.
+
+**Diese Datendateien liest das Spiel noch nicht.** Ein Paket ist erst fertig, wenn es seine Datei benutzt.
+
+| Paket | Datei in daten/ |
+| --- | --- |
+| WM2.2 | kennen, kennenlernen, leute_kennenlernen, eigenschaften_aenderungen |
+| WM3.1 | nach_erlebnis |
+| WM3.3 | route_aussuchen, weiterziehen |
+| WM4.1 | einladung, einlagern, organisieren |
+| WM4.2 | ohne_genehmigung |
+| WM4.3 | vereine_und_leiter |
+| WM5.5 | heirat_und_kinder |
+| WM6.2 | tote_bis_1962, hall_of_fame_tote, personen_geschichte |
+| WM6.3 | neuerungen_news |
+| WM6.5 | ruhiger_werden |
+| WM7.3 | ereignisliste |
+
+**Offene Anfragen an Themen, die schon fertig sind,** gehen an die Aufräumaufträge, damit sie nicht herrenlos sind.
+
+| Auftrag | Anfragen |
+| --- | --- |
+| WM-KIND | 28 |
+| FIX-9, nach dem Eichen | 3, 12, 17, 18, 24, 26, 27, 43 |
+| FIX-10, nach RED 3 | 2 und 30 (Folgen der Tour des Spielers), 25, 35, 36 (Kern), 37 |
+
+Alle übrigen offenen Zeilen gehören zu einem Thema, das noch kommt (Beziehungen 23, 29, 38. Planung 11, 21, 33, 39. Expeditionen 13, 22, 34, 40. Ruhm 32, 41. Seiten 1, 7, 19, 42). Jedes Thema schließt seine Zeilen, sonst wird es nicht abgenommen.
 
 ## Tests und Abnahme
 
