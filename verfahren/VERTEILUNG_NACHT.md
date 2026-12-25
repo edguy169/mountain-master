@@ -142,7 +142,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 208.1 Sentinel Range, 604 km², Gipfel weit weg: Mount Craddock 1,8 km
 - [x] 247.1 Fenriskjeften, 206 km²
 - [x] 269.1 Antarctic Peninsula, 317 km²
-- [ ] 284.1 Heritage Range, 113 km²
+- [x] 284.1 Heritage Range, 113 km²
 - [x] 293.1 Queen Alexandra Range, Mount Kirkpatrick, 113 km²
 - [x] 294.1 Queen Alexandra Range, Mount Elizabeth, 113 km²
 - [x] 298.1 Admiralty Mountains, 113 km²

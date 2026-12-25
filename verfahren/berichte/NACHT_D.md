@@ -22,6 +22,7 @@ Begonnen am 24.12.2026 um 22:35 Uhr. Eine Zeile je fertiger Karte, laufend ergä
 | 269.1 | massiv_218_antarctic_peninsula | 77739 | 12, dazu 4 | 20 | ja, ja, 35 von 35 | 0 | Löcher in REMA nordöstlich des Français mit grat_nachformen aufgefüllt (178 Zeilen). Gipfelhöhen aus REMA (2808 und 1513 m). Landschaft alpen statt Vulkan, Granit mittelfest. baumgrenze -500 und gras_bis -100, damit am Ufer kein Wald und Gras steht. Grenze als Ring, 400 km². Linien vom Programm gelegt. Zweimal gebaut, weil das Meer zuerst als Eis galt |
 | 300.1 | massiv_245_humboldt_mountains | 9325 | 4, dazu 2 | 3.8 | ja, ja, 36 von 36 | 0 | Höhen REMA, Gneis angenommen. Linien vom Programm gelegt. Gipfel heißt jetzt Denalispitze statt Sammelname. 70 statt 113 km², weil nur ein Bergstock Routen hat |
 | 301.1 | massiv_246_royal_society_range | 42410 | 5, dazu 2 | 11.3 | ja, ja, 36 von 36 | 0 | Höhen REMA, Sandstein angenommen. Mount Lister 665 m neben der Liste, berichtigt. Linien vom Programm gelegt, 225 statt 113 km² wegen der Zustiege. Später nachsehen: ob der Südostgrat wirklich über den Kamm beim Mount Hooker kommt |
+| 284.1 | massiv_231_heritage_range | 18135 | 3, dazu 2 | 4.9 | ja, ja, 35 von 35 | 0 | Höhen REMA, Sandstein nach Recherche. Mount Bursik 742 m neben der Liste, gemessen 2466 statt 2500 m. Weg der Erstbesteiger unbekannt, fehlt. 182 statt 113 km², im Osten gerade Kante |
 <!--KARTEN-->
 
 ## Alte Karten berichtigt

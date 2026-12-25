@@ -1,0 +1,71 @@
+{
+ "nr": 231,
+ "name": "Heritage Range",
+ "ordner": "massiv_231_heritage_range",
+ "stueck": "284.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  231
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32716,
+ "hoehen": [
+  "antarktis",
+  "copernicus"
+ ],
+ "rgi": 19,
+ "halbkugel": "S",
+ "bild_monate": [
+  12,
+  1
+ ],
+ "eis_antarktis": true,
+ "baumgrenze": -500,
+ "schneegrenze": 300,
+ "gras_bis": -100,
+ "hauptwind_grad": 195,
+ "res": 5,
+ "bild_res": 10,
+ "schattenseite": "Süd",
+ "spalten_geschaetzt": null,
+ "grenze_ring": {
+  "kern_m": 3000,
+  "schliessen_m": 3000,
+  "weit_m": 4500
+ },
+ "gestein": {
+  "standard": "Sandstein",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount Bursik",
+   "lat": -79.711,
+   "lon": -84.403,
+   "z": 2466,
+   "id": "OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_BURSIK",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [
+  "gestein",
+  "baumgrenze",
+  "schneegrenze"
+ ],
+ "offen_punkte": [
+  "Gestein Sandstein und Konglomerat nach Recherche, Schneegrenze und Eis geschätzt (auf dem Festland gibt es im Gletscherarchiv keine Umrisse).",
+  "Die Linie durch die Nordwand hat das Programm gelegt, der Weg der Erstbesteiger ist unbekannt und fehlt deshalb.",
+  "Anreise per Flugzeug auf die Eisfläche westlich der Soholt Peaks.",
+  "Die Gipfelhöhe ist gemessen (2466 m in REMA), die Kartenliste nennt gerundet 2500 m."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}
