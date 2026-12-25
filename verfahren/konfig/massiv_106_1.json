@@ -18,46 +18,62 @@
  ],
  "rgi": 15,
  "halbkugel": "N",
- "baumgrenze": 3750,
- "schneegrenze": 5250,
+ "baumgrenze": 3700,
+ "schneegrenze": 5200,
  "hauptwind_grad": 270,
  "gestein": {
   "standard": "Gneis",
-  "fest": 1,
-  "flaechen": []
+  "fest": 2,
+  "flaechen": [
+   {
+    "name": "Changabang",
+    "gestein": "Granit",
+    "umkreis": [
+     30.49936,
+     79.92553,
+     1400
+    ],
+    "fest": 0,
+    "grund": "Westwand, Südsporn und Grate sind fester Granit (Recherche), Umkreis geschätzt"
+   }
+  ]
  },
  "gipfel": [
   {
    "name": "Nanda Devi",
-   "lat": 30.37389,
-   "lon": 79.97083,
+   "lat": 30.375153,
+   "lon": 79.971592,
    "z": 7816,
    "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_NANDA_DEVI",
-   "suche_m": 150
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 156 m neben der Kartenliste"
   },
   {
    "name": "Trisul I",
-   "lat": 30.31316,
-   "lon": 79.77765,
+   "lat": 30.313478,
+   "lon": 79.777545,
    "z": 7120,
    "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_TRISUL_I",
-   "suche_m": 150
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 41 m neben der Kartenliste"
   },
   {
    "name": "Dunagiri",
-   "lat": 30.51613,
-   "lon": 79.86683,
+   "lat": 30.515674,
+   "lon": 79.866211,
    "z": 7066,
    "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_DUNAGIRI",
-   "suche_m": 150
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 78 m neben der Kartenliste"
   },
   {
    "name": "Kalanka",
-   "lat": 30.50298,
-   "lon": 79.94094,
+   "lat": 30.503488,
+   "lon": 79.940754,
    "z": 6931,
    "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_KALANKA",
-   "suche_m": 150
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 63 m neben der Kartenliste"
   },
   {
    "name": "Changabang",
@@ -69,42 +85,317 @@
   },
   {
    "name": "Nanda Kot",
-   "lat": 30.28167,
-   "lon": 80.06833,
+   "lat": 30.281032,
+   "lon": 80.067083,
    "z": 6861,
    "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_NANDA_KOT",
-   "suche_m": 150
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 138 m neben der Kartenliste"
   },
   {
    "name": "Maiktoli",
-   "lat": 30.27333,
-   "lon": 79.87167,
+   "lat": 30.271188,
+   "lon": 79.871215,
    "z": 6803,
    "id": "OBJ_HIMALAYA_KUMAON_HIMALAYA_MAIKTOLI",
-   "suche_m": 150
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 245 m neben der Kartenliste"
   },
   {
    "name": "Devistan I",
-   "lat": 30.34,
-   "lon": 79.88,
+   "lat": 30.339298,
+   "lon": 79.879796,
    "z": 6678,
    "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_DEVISTAN_I",
-   "suche_m": 150
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 82 m neben der Kartenliste"
   }
  ],
  "waende": [],
- "leichteste_frei": {},
+ "leichteste_frei": {
+  "Dunagiri, Westwand 4": 4,
+  "e05a070": 4
+ },
  "gipfel_heben": true,
  "hinweise_hoehen": [
   "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
  ],
- "zu_pruefen": [
-  "gestein",
-  "baumgrenze",
-  "schneegrenze"
- ],
  "hma_kacheln": [
   571
  ],
- "luecke_glatt": []
+ "luecke_glatt": [],
+ "gras_bis": 4500,
+ "grob_rand": [
+  0.1,
+  0.12,
+  0.18,
+  0.1
+ ],
+ "grenze_punkte": [
+  {
+   "name": "Dhauliganga an der Rishi-Mündung",
+   "lat": 30.472,
+   "lon": 79.715,
+   "art": "tal"
+  },
+  {
+   "name": "Rishi-Schlucht unten",
+   "lat": 30.457,
+   "lon": 79.775,
+   "art": "tal"
+  },
+  {
+   "name": "Pass westlich Dunagiri",
+   "lat": 30.485,
+   "lon": 79.787,
+   "art": "pass"
+  },
+  {
+   "name": "Tal westlich Dunagiri",
+   "lat": 30.52,
+   "lon": 79.775,
+   "art": "tal"
+  },
+  {
+   "name": "Dhauliganga",
+   "lat": 30.548,
+   "lon": 79.752,
+   "art": "tal"
+  },
+  {
+   "name": "Dhauliganga unter Dunagiri",
+   "lat": 30.583,
+   "lon": 79.78,
+   "art": "tal"
+  },
+  {
+   "name": "Dhauliganga an der Bagini-Mündung",
+   "lat": 30.6186,
+   "lon": 79.8239,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm nördlich Bagini 1",
+   "lat": 30.6088,
+   "lon": 79.8684,
+   "art": "pass"
+  },
+  {
+   "name": "Kamm nördlich Bagini 2",
+   "lat": 30.5955,
+   "lon": 79.9068,
+   "art": "pass"
+  },
+  {
+   "name": "Kamm nördlich Bagini 3",
+   "lat": 30.5902,
+   "lon": 79.9437,
+   "art": "pass"
+  },
+  {
+   "name": "Bagini-Kamm",
+   "lat": 30.5823,
+   "lon": 79.979,
+   "art": "pass"
+  },
+  {
+   "name": "Kamm am Bagini-Ende",
+   "lat": 30.5597,
+   "lon": 80.0005,
+   "art": "pass"
+  },
+  {
+   "name": "Kamm östlich Bagini",
+   "lat": 30.5398,
+   "lon": 80.0128,
+   "art": "pass"
+  },
+  {
+   "name": "Gletscher östlich 1",
+   "lat": 30.5172,
+   "lon": 80.0282,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm östlich 1",
+   "lat": 30.5013,
+   "lon": 80.0343,
+   "art": "pass"
+  },
+  {
+   "name": "Gletscher östlich 2",
+   "lat": 30.4828,
+   "lon": 80.0374,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm östlich 2",
+   "lat": 30.4642,
+   "lon": 80.042,
+   "art": "pass"
+  },
+  {
+   "name": "Gletscher östlich 3",
+   "lat": 30.4403,
+   "lon": 80.0481,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm östlich 3",
+   "lat": 30.4257,
+   "lon": 80.0527,
+   "art": "pass"
+  },
+  {
+   "name": "Osttal 1",
+   "lat": 30.422,
+   "lon": 80.09,
+   "art": "tal"
+  },
+  {
+   "name": "Ostsporn 2",
+   "lat": 30.405,
+   "lon": 80.085,
+   "art": "pass"
+  },
+  {
+   "name": "Osttal 2",
+   "lat": 30.385,
+   "lon": 80.082,
+   "art": "tal"
+  },
+  {
+   "name": "Ostsporn 3",
+   "lat": 30.362,
+   "lon": 80.085,
+   "art": "pass"
+  },
+  {
+   "name": "Lawan-Tal",
+   "lat": 30.345,
+   "lon": 80.084,
+   "art": "tal"
+  },
+  {
+   "name": "Pass östlich Nanda Kot",
+   "lat": 30.315,
+   "lon": 80.115,
+   "art": "pass"
+  },
+  {
+   "name": "Shalang-Tal oben",
+   "lat": 30.277,
+   "lon": 80.105,
+   "art": "tal"
+  },
+  {
+   "name": "Pass südöstlich Nanda Kot",
+   "lat": 30.262,
+   "lon": 80.09,
+   "art": "pass"
+  },
+  {
+   "name": "Kafni-Tal",
+   "lat": 30.228,
+   "lon": 80.052,
+   "art": "tal"
+  },
+  {
+   "name": "Pass Kafni Pindari",
+   "lat": 30.228,
+   "lon": 80.02,
+   "art": "pass"
+  },
+  {
+   "name": "Pindari-Tal",
+   "lat": 30.222,
+   "lon": 79.995,
+   "art": "tal"
+  },
+  {
+   "name": "Pass zum Sunderdhunga-Tal",
+   "lat": 30.207,
+   "lon": 79.948,
+   "art": "pass"
+  },
+  {
+   "name": "Sunderdhunga-Tal unten",
+   "lat": 30.197,
+   "lon": 79.92,
+   "art": "tal"
+  },
+  {
+   "name": "Pass westlich Sunderdhunga",
+   "lat": 30.197,
+   "lon": 79.858,
+   "art": "pass"
+  },
+  {
+   "name": "Tal südlich Trisul unten",
+   "lat": 30.205,
+   "lon": 79.805,
+   "art": "tal"
+  },
+  {
+   "name": "Tal südlich Trisul",
+   "lat": 30.228,
+   "lon": 79.78,
+   "art": "tal"
+  },
+  {
+   "name": "Pass südlich Trisul",
+   "lat": 30.247,
+   "lon": 79.762,
+   "art": "pass"
+  },
+  {
+   "name": "Nandakini",
+   "lat": 30.287,
+   "lon": 79.68,
+   "art": "tal"
+  },
+  {
+   "name": "Westtal",
+   "lat": 30.31,
+   "lon": 79.69,
+   "art": "tal"
+  },
+  {
+   "name": "Pass westlich Nanda Ghunti",
+   "lat": 30.35,
+   "lon": 79.695,
+   "art": "pass"
+  },
+  {
+   "name": "Birahi oben",
+   "lat": 30.383,
+   "lon": 79.713,
+   "art": "tal"
+  },
+  {
+   "name": "Pass nördlich Nanda Ghunti",
+   "lat": 30.402,
+   "lon": 79.728,
+   "art": "pass"
+  },
+  {
+   "name": "Tal zur Rishi-Mündung",
+   "lat": 30.42,
+   "lon": 79.72,
+   "art": "tal"
+  }
+ ],
+ "offen_punkte": [
+  "Baumgrenze (3.700 m), Wiesengrenze (4.500 m) und Schneegrenze (5.200 m) sind geschätzt. Granit steht nur im Umkreis von 1,4 km um den Changabang (geschätzte Fläche), sonst überall Gneis.",
+  "Alle Linien hat das Programm gelegt (lagen.py rechnen), Lager und Wegpunkte sind geschätzt.",
+  "Die Grenze ist von Hand gesetzt. Im Nordosten läuft sie über Kämme und Gletscher östlich des Nanda-Devi-Beckens statt im Tal, damit die Karte nicht zu groß wird."
+ ],
+ "leichteste_frei_grund": {
+  "Dunagiri, Westwand 4": "Die Route „Südwestgrat, Erstbesteigung 1939 (Schweizer)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e05a070": "Die Route „Ostseite über den Devistan-Gletscher (1961)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a137": 4,
+  "e05a070": 4
+ }
 }

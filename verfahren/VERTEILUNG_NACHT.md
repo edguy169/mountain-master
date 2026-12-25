@@ -357,7 +357,7 @@ Er steht im Auftrag des Auftraggebers. Als eine Zeile `Authorization: Bearer <Sc
 ## Liste N, Himalaya und China
 
 - [x] 105.1 Garhwal Himalaya, Meru Peak, 1208 km², Gipfel weit weg: Kedar Dome 1,8 km
-- [ ] 106.1 Nanda Devi und Kumaon, 1126 km²
+- [x] 106.1 Nanda Devi und Kumaon, 1126 km²
 - [x] 107.1 Garhwal Himalaya, Panchachuli II, 113 km²
 - [x] 242.1 Bhutan Himalaya, Gangkhar Puensum, 390 km²
 - [x] 243.1 Bhutan Himalaya, Jomolhari, 188 km²
