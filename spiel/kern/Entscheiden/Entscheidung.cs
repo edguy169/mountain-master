@@ -22,7 +22,7 @@ public sealed class Entscheidung
         if (m.Summe is double s) g += R.JePunktZuSchwer * Math.Max(0, -s) + R.JeFehlversuch * m.Fehlversuche;
         double hoff = p.Wesen.Hat(Wesen.Optimistisch) ? .85 : p.Wesen.Hat(Wesen.Pessimistisch) ? 1.15 : 1;
         g += hoff * (R.Wetter(m.Wetter) + R.Rueckweg(m.Rueckweg) + (m.Nacht ? R.Nacht : 0));
-        g += R.Verletzung(p.Verletzt) + R.Kaelte(p.Kalt) + R.Hoehe(p.Hoehenkrank);
+        g += R.Verletzung(p.Verletzt) + R.Kaelte(p.Kalt) + R.Hoehe(Math.Max(p.Hoehenkrank, m.HoeheDanach));
         double andere = 0;
         if (gruppe is not null) for (int i = 0; i < gruppe.Count; i++) if (!ReferenceEquals(gruppe[i], p)) andere = Math.Max(andere, R.Andere(gruppe[i].WieSchlimm));
         g += andere + (m.VorratKnapp ? R.VorratKnapp : 0) + (m.WegWeit ? R.WegWeit : 0);

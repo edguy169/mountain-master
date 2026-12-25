@@ -222,11 +222,11 @@ public sealed partial class Bergtour
             var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); var e = _u.Warte(leute.Select(l => l.Geher).ToArray(), feld, tag, uhr, h, _w, schlaf && nachts ? l => l.Koerper.WachtRechtzeitigAuf : null); var u = Um(feld, g.Jetzt, nass); var danach = new List<Action>();
             for (int i = 0; i < leute.Count; i++)
             {
-                var l = leute[i]; int vorher = Verletzt(l.Koerper); foreach (var x in e.Stuecke[i].Unfaelle) _k.Verunglueckt(l.Koerper, x, _w, Meldungen, l.Geher.Ausstattung.Hat(Bewegung.Teil.Helm));
+                var l = leute[i]; int vorher = Verletzt(l.Koerper); if (!_untenHerum) foreach (var x in e.Stuecke[i].Unfaelle) _k.Verunglueckt(l.Koerper, x, _w, Meldungen, l.Geher.Ausstattung.Hat(Bewegung.Teil.Helm));
                 if (l.Lebt) { if (schlaf) _k.Schlafe(l.Koerper, h, plaetze[i], u, _w, Meldungen); else _k.Raste(l.Koerper, h, plaetze[i], u, _w, Meldungen); }
                 if (schlaf) NutztNachts?.Invoke(l.Geher, was, tag); if (schlaf && i == 0 && was == Unterkunft.Huette && V.HuetteVoll?.Invoke(leute, feld, g.Jetzt) == true) Melde(g, "berg.huette_voll");
                 if (was is Unterkunft.Huette or Unterkunft.Zelt) Gemuet.InSicherheit(l.Koerper, l.Gemuet, g.Jetzt);
-                Unfaelle(g, l, e.Stuecke[i].Unfaelle, vorher, danach);
+                if (!_untenHerum) Unfaelle(g, l, e.Stuecke[i].Unfaelle, vorher, danach);
             }
             if (lager && was is not (Unterkunft.Huette or Unterkunft.Zelt)) WaermenFuesse(g, leute, h, gewaermt);
             if (lager && h >= 2) { var ende = g.Jetzt.AddHours(h); Verlauf.Rasten.Add(new Tourrast(leute.Select(l => l.Nummer).ToArray(), feld, tag, uhr, DateOnly.FromDateTime(ende), ende.TimeOfDay.TotalHours, feld == Verlauf.Ausgangspunkt, was is not (Unterkunft.Huette or Unterkunft.Zelt))); }

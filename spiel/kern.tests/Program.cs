@@ -16,6 +16,11 @@ try
         case "alles": { int a = Tests(null); int b = Proben(); return a | b; }
         case "bruecke-stdio": return BrueckeStdio();
         case "titel": foreach (string z in File.ReadLines(args[1])) Console.WriteLine(MountainMaster.Kern.Seiten.Spiel.Titel.Englisch(z)); return 0;   // so heißen die Routen auf Englisch
+        case "berge": MountainMaster.Tests.Eichen.Bergmessung.Setze = Option("--setze") ?? ""; MountainMaster.Tests.Eichen.Bergmessung.Lauf(Option("--nur") ?? "", int.Parse(Option("--zahl") ?? "1000"), int.Parse(Option("--expeditionen") ?? "20"), args.Contains("--genau"), Console.Out, int.Parse(Option("--ab") ?? "0")); return 0;   // viele Touren je Berg mit einer Ursache je Tour, EICHEN-B
+        case "bergzeit": MountainMaster.Tests.Eichen.Bergmessung.Setze = Option("--setze") ?? ""; MountainMaster.Tests.Eichen.Bergmessung.Zeiten(Option("--nur")!, Console.Out); return 0;   // Stelle für Stelle
+        case "bergplan": MountainMaster.Tests.Eichen.Bergmessung.Setze = Option("--setze") ?? ""; MountainMaster.Tests.Eichen.Bergmessung.Plan(Option("--nur")!, Console.Out); return 0;   // Lagerplätze, wie der Leiter sie sieht
+        case "bergspur": MountainMaster.Tests.Eichen.Bergmessung.Setze = Option("--setze") ?? ""; MountainMaster.Tests.Eichen.Bergmessung.Spur(Option("--nur")!, int.Parse(Option("--nr") ?? "0"), Option("--suche") ?? "", int.Parse(Option("--anzahl") ?? "1"), Console.Out); return 0;   // einzelne Touren Schritt für Schritt
+        case "bergliste": MountainMaster.Tests.Eichen.Bergliste.Zeige(Option("--karte") ?? "", Option("--route") ?? "", Console.Out); return 0;   // was es zu messen gibt, EICHEN-B
         case "ganze-karten": return MountainMaster.Tests.GanzeTour.AlleKarten(int.Parse(Option("--ab") ?? "0"), int.Parse(Option("--zahl") ?? "1000"), Option("--nur"), Console.Out) == 0 ? 0 : 1;   // auf jeder Karte eine Tour
         case "ganze": MountainMaster.Tests.GanzeTour.Halt = Option("--halt"); return MountainMaster.Tests.GanzeTour.Lauf(int.Parse(Option("--ab") ?? "0"), int.Parse(Option("--zahl") ?? "10"), Option("--gebiet") is string ge ? int.Parse(ge) : null, Console.Out, Option("--nach")) == 0 ? 0 : 1;   // ganze Touren über die Brücke, S6.4
         case "protokoll-absturz": return ProtokollTests.StuerzeAb(Option("--pfad")!);   // Hilfe für ProtokollTests, stürzt mit Absicht ab

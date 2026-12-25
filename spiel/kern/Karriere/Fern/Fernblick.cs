@@ -363,7 +363,7 @@ public sealed partial class Fernblick
         if (an > 0)
         {
             double geraet = eis >= _r.EisgeraeteAb ? k.G.Ausstattung[Teil.Eisgeraete]?.Werte.EisZeit ?? _r.OhneEisgeraeteZeit : _r.JahrMal(_s.Jahr), z = _r.KletterMinuten(art, eis) * geraet * (gang == Gangart.Normal ? 1 : _r.GangartZeit(gang, _r.MischEis.Eis * k.Koennen[(int)Faehigkeit.Eis] + _r.MischEis.Ausdauer * k.Koennen[(int)Faehigkeit.Ausdauer]));
-            if (_firn[f] || _eis[f]) z *= _r.SchneeMal(x.Tief, spur); min += an * z;
+            if (_firn[f] || _eis[f]) z *= _r.SchneeMal(x.Tief, spur); if (x.Firn) z *= _r.FirnMal(eis, abwaerts); min += an * z;
         }
         return min / 60 * m.St.LaengeM / 100 * _r.SummeZeit(summe) * _r.HoeheMal(_g.Z[f], k.Flasche, true) * _r.LastZeit(last) * (abwaerts ? _r.AbkletternZeit : 1) * k.KletterZeit;
     }

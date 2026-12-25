@@ -237,7 +237,7 @@ public sealed class Stellenrechnung
             // Ab Eiswert 5 bestimmen die Eisgeräte die Zeit, nicht das Jahr
             double geraet = eis >= R.EisgeraeteAb ? wer.Ausstattung[Teil.Eisgeraete]?.Werte.EisZeit ?? R.OhneEisgeraeteZeit : R.JahrMal(Jahr);
             double m = R.KletterMinuten(art, eis) * geraet * R.GangartZeit(gang, R.MischEis.Eis * wer.Koennen(Faehigkeit.Eis) + R.MischEis.Ausdauer * wer.Koennen(Faehigkeit.Ausdauer));
-            if (IstFirn(f) || IstEis(f)) m *= R.SchneeMal(V.Schnee(tag, uhr).Stufe(f), spur);
+            if (IstFirn(f) || IstEis(f)) m *= R.SchneeMal(V.Schnee(tag, uhr).Stufe(f), spur); if (NochFirn(f, tag, uhr)) m *= R.FirnMal(eis, abwaerts);
             min += an * m;
         }
         return min / 60 * st.LaengeM / 100 * R.SummeZeit(s.Summe) * R.HoeheMal(G.Z[f], wer.Koerper.Flasche, true) * R.LastZeit(lastAnteil) * (abwaerts ? R.AbkletternZeit : 1) * wer.Koerper.Klettern.Zeit;

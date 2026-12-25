@@ -1,0 +1,102 @@
+namespace MountainMaster.Kern.Karriere.Zeit;
+
+// Reisen, Kosten, Anmarsch und gute Monate (WM0.3, P73, P74, P132, P244)
+public sealed partial class Zeitthema
+{
+    private readonly Dictionary<(string Von, string Nach, int Monat), IReadOnlyList<Reiseangebot>> _angebote = new();
+    private readonly Dictionary<string, (string Id, double Km)[]> _nah = new(StringComparer.Ordinal);
+    private readonly Dictionary<string, double> _hoehenmeter = new(StringComparer.Ordinal);
+
+    private void VerbindeReisen()
+    {
+        Auf<FahrtBeginnt>(m => ReiseBeginnt(m.Fahrt));
+        // Eine neue Route kann kürzer sein als alle bisher, dann wird neu nachgesehen
+        Auf<RouteEroeffnet>(m => _hoehenmeter.Remove(m.Ziel));
+    }
+
+    private Reisepunkt Zuhause(int wer)
+    {
+        var k = K.Bestand[wer].Kletterer; if (Z.Reisen.Heimat(k.Heimat) is { } p) return p;
+        // Ein Ort, den die Liste nicht kennt: die Gegend des ersten Bergs in seinem Land. ANNAHME
+        string land = K.Regeln.LandDeutsch(k.Land); var b = K.Regeln.Berge.In(land); return b.Count > 0 ? new Reisepunkt(k.Heimat, land, b[0].Breite, b[0].Laenge) : new Reisepunkt(k.Heimat, land, 47, 11);
+    }
+
+    private IReadOnlyList<Reiseangebot> Angebote(Reisepunkt a, Reisepunkt b, DateOnly tag)
+    {
+        // Preise ändern sich nur am 1. Januar und wenn der Suezkanal zu- oder aufgeht, gemerkt wird je Monat
+        var k = (a.Name, b.Name + b.Breite.ToString("0.000", System.Globalization.CultureInfo.InvariantCulture) + b.Laenge.ToString("0.000", System.Globalization.CultureInfo.InvariantCulture), Reiseregeln.Monat(tag)); if (_angebote.TryGetValue(k, out var l)) return l;
+        if (_angebote.Count > 4000) _angebote.Clear(); return _angebote[k] = Z.Reisen.Angebote(a, b, tag);
+    }
+
+    public override IReadOnlyList<Reiseangebot> Reisearten(int wer, string ziel, DateOnly tag, Fahrzeug fahrzeug = Fahrzeug.Keins, int leute = 1)
+    {
+        var (a, b) = (Zuhause(wer), Z.Anmarsch(ziel, tag.Year, false, K.Kern.Marschregeln).Start); return fahrzeug == Fahrzeug.Keins ? Angebote(a, b, tag) : Z.Reisen.Angebote(a, b, tag, fahrzeug, leute);
+    }
+    public override IReadOnlyList<Reiseangebot> Weiterreise(string von, string nach, DateOnly tag) => Angebote(Z.Anmarsch(von, tag.Year, false, K.Kern.Marschregeln).Start, Z.Anmarsch(nach, tag.Year, false, K.Kern.Marschregeln).Start, tag);
+    public override Frachtauskunft Fracht(int wer, string ziel, DateOnly tag, bool perSchiff) => Z.Reisen.Fracht(tag, perSchiff, Z.Reisen.DurchSuez(Zuhause(wer), Z.Anmarsch(ziel, tag.Year, false, K.Kern.Marschregeln).Start));
+    public override Anmarschauskunft Anmarsch(string ziel, int jahr, bool fliegen = false) => Z.Anmarsch(ziel, jahr, fliegen, K.Kern.Marschregeln).Weg;
+
+    /// <summary>
+    /// Womit er fährt: was ihn am wenigsten kostet, wenn ein Reisetag wie ein Tageslohn zählt. Reicht sein Geld für nichts hin und zurück, trampt er, und wo das nicht geht, legen die anderen das Billigste für ihn aus. Dazu der Flug zum Berg, wenn er sich genauso lohnt.
+    /// </summary>
+    private (Reiseangebot Womit, Anmarschauskunft Weg, int Tage, int Kosten) Plan(int wer, string ziel, DateOnly tag)
+    {
+        var (weg, start) = Z.Anmarsch(ziel, tag.Year, false, K.Kern.Marschregeln); var l = Angebote(Zuhause(wer), start, tag); 
+        // Ist der Leiter unterwegs gestorben, fragen die anderen trotzdem noch nach seinem Weg. Sein Geld gibt es dann nicht mehr
+        bool lebt = K.Bestand.Lebt(wer); double tageswert = Math.Max(Z.Reisen.TagMindestensWert, lebt ? K.Geld.Lohn(wer) / 30.0 : 0); int konto = lebt ? K.Geld.Konto(wer) : int.MaxValue;
+        var flug = Z.Anmarsch(ziel, tag.Year, true, K.Kern.Marschregeln).Weg; var b = Z.Reisen.Bergflug; int fliegt = 0;
+        if (flug.Flug > 0 && flug.Gehtage < weg.Gehtage && (!flug.Hubschrauber || flug.Hoehe < 3000) || weg.Start.Length > 0 && weg.Flug > 0)
+        {
+            int je = 2 * (int)Math.Ceiling((double)flug.Flug / b.Plaetze); if (weg.Flug > 0 || je < 2 * (weg.Gehtage + weg.Ruhetage - flug.Gehtage - flug.Ruhetage) * tageswert && je <= konto) (weg, fliegt) = (flug, je);
+        }
+        bool suedpol = Z.Reisen.Landmasse(start) == "Antarktis"; if (suedpol) fliegt += (int)Math.Ceiling((double)b.Antarktis(tag.Year) / b.Plaetze);
+        if (l.Count == 0) throw new InvalidOperationException("Dorthin führt kein Weg: " + ziel); var womit = l[0]; double wenig = double.PositiveInfinity;
+        // Getrampt wird nur, wenn das Geld für nichts anderes reicht (P226)
+        foreach (var a in l) { if (a.Art == Reiseart.Trampen || 2 * a.Preis + fliegt > konto) continue; double m = 2 * (a.Preis + a.Tage * tageswert); if (m < wenig) (womit, wenig) = (a, m); }
+        // Ein halber Tag geht am Tag der Ankunft mit, dann ist man noch am selben Tag am Berg
+        int tage = (int)Math.Ceiling(womit.Tage - .5) + (suedpol ? b.AntarktisTage : 0); return (womit, weg, tage, 2 * womit.Preis + fliegt);
+    }
+
+    public override Reiseweg Reise(int wer, string ziel, DateOnly tag) { var (_, weg, tage, kosten) = Plan(wer, ziel, tag); return new Reiseweg(tage, tage, kosten, weg.Gehtage); }
+
+    /// <summary>Jeder zahlt seine eigene Fahrt, wenn es losgeht, hin und zurück. Reicht das Geld nicht, legen es die anderen aus und niemand bucht etwas. ANNAHME, denn wer es sich nicht leisten kann, plant so etwas gar nicht erst.</summary>
+    private void ReiseBeginnt(Fahrt f)
+    {
+        foreach (int w in f.Leute) if (K.Bestand.Lebt(w) && Reise(w, f.Ziel, f.Abreise).Kosten is > 0 and var m) K.Geld.Zahle(w, m, Zahlgrund.Reise);
+        if (Fest("verspaetung", f.Nr, f.Abreise) < Z.Reisen.VerspaetungChance && f.BergAb > f.Abreise) Melde(new Verspaetung(f));
+    }
+
+    // ---- In der Nähe des Wohnorts ------------------------------------------------------------------------------------------------
+
+    private double Fahrweg(Reisepunkt a, Reisepunkt b) => Z.Reisen.Landmasse(a) == Z.Reisen.Landmasse(b) ? Z.Reisen.Fahrweg(Reiseregeln.Luftlinie(a, b)) : double.PositiveInfinity;
+    private (string Id, double Km)[] ImUmkreis(int wer)
+    {
+        var p = Zuhause(wer); if (_nah.TryGetValue(p.Name, out var l)) return l; string land = Z.Reisen.Landmasse(p); double weit = Z.Reisen.HausbergeKm; var aus = new List<(string, double)>();
+        // 250 km sind höchstens gut zwei Breitengrade, der Rest fällt sofort weg
+        foreach (var b in K.Regeln.Berge.Alle) if (Math.Abs(b.Breite - p.Breite) < 2.5 && Z.Reisen.Fahrweg(Reiseregeln.Luftlinie(p.Breite, p.Laenge, b.Breite, b.Laenge)) is var km && km <= weit && Z.Reisen.Landmasse(b.Breite, b.Laenge) == land) aus.Add((b.Id, km));
+        return _nah[p.Name] = aus.OrderBy(x => x.Item2).ThenBy(x => x.Item1, StringComparer.Ordinal).ToArray();
+    }
+    public override bool IstHausberg(int wer, string ziel) { var b = K.Regeln.Berge[ziel]; return Fahrweg(Zuhause(wer), new Reisepunkt(b.Name, "", b.Breite, b.Laenge)) <= Z.Reisen.HausbergeKm; }
+    public override IReadOnlyList<string> Hausberge(int wer) => ImUmkreis(wer).Select(x => x.Id).ToArray();
+    public override bool WohnenNah(int a, int b) => Fahrweg(Zuhause(a), Zuhause(b)) <= Z.Reisen.HausbergeKm;
+
+    // ---- Wann und wie lange ------------------------------------------------------------------------------------------------------
+
+    public override IReadOnlyList<int> GuteMonate(string ziel) => Z.Monate(ziel).Gut;
+    public override IReadOnlyList<int> Monatswerte(string ziel) => Z.Monate(ziel).Werte;
+
+    /// <summary>Hin und zurück zu Fuß wie bei den fernen Touren, Ruhetage, die Tour selbst und genug Reserve für das Wetter (Anfrage 11).</summary>
+    public override int Bergtage(string ziel, Fahrtart art)
+    {
+        if (art == Fahrtart.Klettergarten) return 1; var weg = Z.Anmarsch(ziel, K.Heute.Year, false, K.Kern.Marschregeln).Weg; bool gross = art == Fahrtart.Expedition && K.Regeln.Berge[ziel].Hoehe >= FernR.ExpeditionAb;
+        return (int)Math.Ceiling(weg.Gehtage) + (int)Math.Ceiling(weg.Gehtage * FernR.RueckmarschMal) + weg.Ruhetage + Z.TageAmBerg(ziel, gross, gross ? 0 : Hoehenmeter(ziel));
+    }
+    /// <summary>Die mittlere bekannte Route an diesem Berg.</summary>
+    private double Hoehenmeter(string ziel)
+    {
+        if (_hoehenmeter.TryGetValue(ziel, out double h)) return h; if (!K.Fern.HatBlatt(ziel)) return _hoehenmeter[ziel] = 0;
+        var l = K.Fern.Routen(ziel).Where(r => r.Bekannt && r.Hoehenmeter > 0).Select(r => r.Hoehenmeter).Order().ToArray(); return _hoehenmeter[ziel] = l.Length == 0 ? 0 : l[l.Length / 2];
+    }
+    private Fern.Fernregeln? _fernregeln;
+    private Fern.Fernregeln FernR => _fernregeln ??= new Fern.Fernregeln(K.Regeln.Daten["fern"]);
+}
