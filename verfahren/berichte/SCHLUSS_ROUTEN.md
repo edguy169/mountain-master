@@ -30,6 +30,10 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 | [x] | massiv_14_russell | 10 | 0 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_29_bernina_bergell | 138 | 9 | 0 | 0 | 1 | ja, ja |
 | [x] | massiv_16_wetterstein_und_karwendel | 35 | 0 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_33_ecrins | 128 | 0 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_18_kaisergebirge | 33 | 0 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_27_ortler_adamello_brenta | 79 | 4 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_31_urner_alpen_wendenstoecke | 1 | 0 | 0 | 0 | 0 | ja, ja |
 
 ## Behalten wie vorher oder nachzusehen
 
@@ -75,3 +79,4 @@ Fertig, 145 Karten, siehe `SCHLUSS_ROUTEN_WELT.md`.
 - massiv_29_bernina_bergell, Via Nardella (Nordostpfeiler): schwerste Stelle wäre (8, 1) statt (8, 2), bleibt
 - massiv_29_bernina_bergell, Dixan: Neverland verlöre die schwerste Stelle, bleibt
 - massiv_29_bernina_bergell, Jumar Iscariota: Pendel Pendel nicht eingesetzt, kein Platz auf rund 2850 m
+- massiv_27_ortler_adamello_brenta, Maestri-Claus, Nordwand: schwerste Stelle wäre (5, 0) statt (6, 0), bleibt
