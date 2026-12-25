@@ -21,7 +21,7 @@ def anlegen(st,land=None,zu={}):
             try:D=json.load(open(f,encoding='utf8'))
             except ValueError:continue
             if isinstance(D,dict) and D.get('ziel') in zi:R[D['ziel']]=D
-    gt=[str(D.get('gestein')).lower() for D in R.values()];vulkan=bool(gt) and all(any(w in g for w in('vulkan','andesit','basalt','lava')) for g in gt)      # nur wenn alle Ziele Vulkangestein haben, sonst wird das ganze Stück falsch
+    gt=[re.sub('basaltg[aä]ng','',str(D.get('gestein')).lower()) for D in R.values()];vulkan=bool(gt) and all(any(w in g for w in('vulkan','andesit','basalt','lava')) for g in gt)      # nur wenn alle Ziele Vulkangestein haben, sonst wird das ganze Stück falsch
     if not land:land='alaska' if hoehen[0]=='alaska' else 'sierra' if hoehen[0]=='usa' else 'alpen' if fein and hoehen[0]!='spanien' else 'grob'
     L=laden.LS['landschaften'][land];k0=dict(nr=int(nr[0]),name=s['name'],ordner='massiv_%02d_%s'%(int(nr[0]),slug(s['name'])),stueck=str(st),art=s.get('art','Massiv'),welle=int(s.get('welle',1)),recherche=[int(n) for n in nr],landschaft=land,grenzen=None,epsg=(32600 if la>=0 else 32700)+int((lo+180)//6)+1)
     K=dict(k0,hoehen=hoehen,rgi=rgi(la,lo) if land!='wueste' else None,halbkugel='N' if la>=0 else 'S')

@@ -97,3 +97,4 @@ Vorschlag nach der Nacht: Liegt der gefundene Wandpunkt am oberen Rand des Netze
 
 - **Abbruch bei Routen ohne Wegpunkte (Liste O, 25.12.2026, nicht geändert).** `wegpunkte.py`, Zeile 178. Umgehung: `wegpunkte_genau`.
 - **Mindestwert der Wände nach geänderten Linien (Liste O, 25.12.2026).** `ab routen` reicht nicht immer, sicher ist `ab bau`.
+- **J, 25.12.2026. `neu.py` und altes Vulkangestein.** Andesit und Rhyolith ohne Krater und Asche (Toubkal, Korsika) sind keine Vulkane, dort `vulkan` von Hand herausnehmen. Vorschlag: nur wenn die Recherche auch Krater, Asche oder Lava nennt. Basaltgänge zählen seit heute nicht mehr.
