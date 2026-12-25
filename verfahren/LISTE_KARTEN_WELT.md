@@ -342,7 +342,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 99.1 Drakensberg, Giant's Castle | 2 | 382 | Copernicus 30 m |
 | [ ] | 100.1 Drakensberg, Champagne Castle | 1 | 113 | Copernicus 30 m |
 | [x] | 237.1 Rwenzori | 7 | 283 | Copernicus 30 m |
-| [ ] | 227.1 Mulanje Massif | 1 | 113 | Copernicus 30 m |
+| [x] | 227.1 Mulanje Massif | 1 | 113 | Copernicus 30 m |
 | [ ] | 281.1 Ethiopian Highlands, Abuna Yosef | 1 | 113 | Copernicus 30 m |
 | [ ] | 282.1 Ethiopian Highlands, Ras Dashen | 1 | 113 | Copernicus 30 m |
 | [x] | 214.1 Guiana Highlands | 1 | 113 | Copernicus 30 m |

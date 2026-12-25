@@ -232,7 +232,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [ ] 99.1 Drakensberg, Giant's Castle, 382 km²
 - [ ] 100.1 Drakensberg, Champagne Castle, 113 km²
 - [x] 237.1 Rwenzori, 283 km², Gipfel weit weg: Mount Baker 2,7 km
-- [ ] 227.1 Mulanje Massif, 113 km²
+- [x] 227.1 Mulanje Massif, 113 km²
 - [ ] 281.1 Ethiopian Highlands, Abuna Yosef, 113 km²
 - [ ] 282.1 Ethiopian Highlands, Ras Dashen, 113 km²
 - [x] 214.1 Guiana Highlands, 113 km², Gipfel weit weg: Mount Roraima 7,5 km
