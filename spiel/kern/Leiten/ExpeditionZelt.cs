@@ -1,0 +1,47 @@
+using MountainMaster.Kern.Entscheiden;
+
+namespace MountainMaster.Kern.Leiten;
+
+// Der Mittelweg (P242): Wer ohne Flaschen geht, baut nur die Lager bis rund 7.300 m vorher auf. Darüber nimmt die Gipfelgruppe ihr Zelt mit hinauf und wieder hinunter, so fiel 1957 der Broad Peak (EICHEN-C)
+public sealed partial class Expedition
+{
+    /// <summary>
+    /// Bis zu diesem Lager steht alles, bevor es zum Gipfel geht. Darüber stellt die Gipfelgruppe ihr eigenes Zelt auf. Mit Flaschen ist es das letzte Lager, denn die Flaschen muss jemand hinauftragen.
+    /// ANNAHME: Die Grenze ist die Höhe, über der niemand mehr zum Anpassen schläft. Das erste Lager steht immer.
+    /// </summary>
+    public int Fest => FestIn(Plan);
+    private int FestIn(Expeditionsplan p) { int n = p.Hoehen.Length; if (p.Flaschen || n == 0) return n; int f = 1; for (int i = 1; i <= n; i++) if (p.Hoehen[i - 1] <= P.Hoehe.Hoechstens) f = i; return f; }
+
+    /// <summary>Was für die Lager darüber gebraucht wird, liegt im letzten festen: ein Zelt für die Gipfelgruppe und Essen für die Tage dort oben und zwei dazu.</summary>
+    private Expeditionsplan MitZelten(Expeditionsplan plan)
+    {
+        int f = FestIn(plan); if (f >= plan.Bedarf.Length || plan.Bedarf.Skip(f).All(b => b.Kg <= 0)) return plan;
+        var be = plan.Bedarf.ToArray(); double m = plan.Gipfelgruppe * P.Lager.Regeln.SchlafplatzKg, r = plan.Gipfelgruppe * Obentage(be.Length - f);
+        for (int i = f; i < be.Length; i++) be[i] = be[i] with { MaterialKg = 0, Rationen = 0, Flaschen = 0, Kg = 0 };
+        be[f - 1] = be[f - 1] with { MaterialKg = be[f - 1].MaterialKg + m, Rationen = be[f - 1].Rationen + r, Kg = be[f - 1].Kg + m + r * P.Lager.Regeln.RationKg }; return plan with { Bedarf = be };
+    }
+    /// <summary>Essen für einen von ihnen: jede Nacht über den festen Lagern und zwei Tage dazu, falls das Wetter kippt.</summary>
+    private static double Obentage(int lager) => lager + 2;
+
+    /// <summary>Wie voll der Rucksack mit Zelt und Essen ist.</summary>
+    private double Zeltlast(IReadOnlyList<Expeditionsteilnehmer> t, int von, int bis)
+    {
+        double kg = t.Count * P.Lager.Regeln.SchlafplatzKg + Math.Min(Lager[von].Rationen, t.Count * Obentage(Letztes - Math.Max(Fest, von))) * P.Lager.Regeln.RationKg, traegt = t.Sum(x => P.Aufbau.Traegt(x.M.Koerper.Koennen(Faehigkeit.Kraft), (HoeheVon(von) + HoeheVon(bis)) / 2)); return Math.Clamp(kg / Math.Max(1, traegt), .2, 1);
+    }
+    /// <summary>Die Gipfelgruppe geht mit ihrem Zelt ein Lager höher. Kommt nur ein Teil an, steht das Zelt trotzdem dort.</summary>
+    private void MitDemZelt(List<Expeditionsteilnehmer> t, int von, int bis)
+    {
+        double last = Zeltlast(t, von, bis); var oben = Gang(t, von, bis, last, false); if (oben.Count == 0) return; Trage(von, bis, oben.Count); foreach (var x in oben) x.Wo = bis;
+        Melde("berg.lager_steht", An(15), bis, werte: new[] { Ort(bis) }, dazu: Nr(oben));
+    }
+    private void Trage(int von, int bis, int leute)
+    {
+        var a = Lager[von]; var b = Lager[bis]; double m = von > Fest ? a.MaterialKg : Math.Min(a.MaterialKg, leute * P.Lager.Regeln.SchlafplatzKg), r = von > Fest ? a.Rationen : Math.Min(a.Rationen, leute * Obentage(Letztes - Math.Max(Fest, von)));
+        a.MaterialKg -= m; a.Rationen -= r; b.MaterialKg += m; b.Rationen += r; if (bis > Fest) { b.Steht = true; b.Weg = 1; } if (von > Fest && Da.All(x => x.Wo != von || x.Heute is Tagwerk.ZumLager or Tagwerk.Hinunter)) { b.Flaschen += a.Flaschen; a.Flaschen = 0; a.Steht = false; a.Weg = 0; }
+    }
+    /// <summary>Hinunter kommt das Zelt wieder mit. Schlafen sie unterwegs, steht es dort.</summary>
+    private void ZeltMitHinunter(IReadOnlyList<Expeditionsteilnehmer> t, int von)
+    {
+        if (von <= Fest || !Lager[von].Steht || Da.Any(x => x.Wo == von)) return; int wo = t.Where(x => x.M.Lebt).Select(x => x.Wo).DefaultIfEmpty(Fest).Max(); if (wo >= von) return; Trage(von, Math.Max(wo, Fest), t.Count);
+    }
+}

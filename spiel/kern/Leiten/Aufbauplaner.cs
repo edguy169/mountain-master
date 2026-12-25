@@ -33,7 +33,7 @@ public sealed class Aufbauplaner
     public Aufbauplaner(JsonElement expedition)
     {
         var a = expedition.GetProperty("aufbauen"); double Z(string n) => a.GetProperty(n).GetDouble(); static double[] L(JsonElement x) => x.EnumerateArray().Select(y => y.GetDouble()).ToArray();
-        _wegTage = Z("weg_tage_je_stunde"); FixseilSturz = Z("fixseil_sturz_mal"); _unterVier = Z("unter_vier_mal"); _vorne = (int)Z("vorne_leute"); _oben = Z("oben_ab_m"); _pauseNach = (int)Z("pause_unten_nach_lasten"); _pauseOben = (int)Z("pause_oben_tage"); ObenHintereinander = (int)Z("oben_hintereinander"); ObenDazwischen = (int)Z("oben_dazwischen_tage"); _nichtUeber = Z("nicht_ueber_anpassung_m"); _vorGipfel = (int)Z("ruhetage_vor_gipfel"); _grossAb = (int)Z("gross_ab_leuten"); _gemeinsamAb = (int)Z("gemeinsam_ab_leuten");
+        _wegTage = Z("weg_tage_je_stunde"); FixseilSturz = Z("fixseil_sturz_mal"); Rutscht = Z("ausrutschen_mal"); _unterVier = Z("unter_vier_mal"); _vorne = (int)Z("vorne_leute"); _oben = Z("oben_ab_m"); _pauseNach = (int)Z("pause_unten_nach_lasten"); _pauseOben = (int)Z("pause_oben_tage"); ObenHintereinander = (int)Z("oben_hintereinander"); ObenDazwischen = (int)Z("oben_dazwischen_tage"); _nichtUeber = Z("nicht_ueber_anpassung_m"); _vorGipfel = (int)Z("ruhetage_vor_gipfel"); _grossAb = (int)Z("gross_ab_leuten"); _gemeinsamAb = (int)Z("gemeinsam_ab_leuten");
         _laeufe = (int)Z("laeufe"); _luecke = Z("angepasst_je_woche"); GutUnten = Z("gut_unten"); GutOben = Z("gut_oben"); _ruhe = a.GetProperty("gemeinsam").EnumerateArray().Select(x => (x.GetProperty("ab").GetInt32(), x.GetProperty("nach_10_tagen").GetInt32(), x.GetProperty("vor_dem_steilen").GetInt32())).ToArray();
         a = a.GetProperty("traegt_kg"); _grundKg = Z("grund"); _jeKraft = Z("je_kraft"); _pechKg = Z("pech"); _bisM = L(a.GetProperty("bis_m")); _mal = L(a.GetProperty("mal"));
     }
@@ -43,6 +43,8 @@ public sealed class Aufbauplaner
     /// <summary>So viele Tage Arbeit ist der Weg zu einem Lager, wenn vier Leute vorne gehen.</summary>
     /// <summary>So viel von der Gefahr, selbst zu stürzen, bleibt an einem Fixseil.</summary>
     public double FixseilSturz { get; }
+    /// <summary>Welcher Teil der Stürze beim Gehen am steilen Firnhang sich nicht mehr bremsen lässt.</summary>
+    public double Rutscht { get; }
     public double Wegtage(double stunden) => Math.Max(1, stunden * _wegTage);
     /// <summary>So viel kommt mit einem Gang oben an.</summary>
     public double Traegt(double kraft, double hoehe) { double m = _mal[^1]; for (int i = 0; i < _bisM.Length; i++) if (hoehe < _bisM[i]) { m = _mal[i]; break; } return (_grundKg + _jeKraft * kraft) * m * _pechKg; }

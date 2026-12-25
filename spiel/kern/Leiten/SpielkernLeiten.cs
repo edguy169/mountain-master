@@ -39,7 +39,7 @@ public sealed partial class Spielkern
     /// <param name="zufall">Von -1 bis 1, wie weit er sich bei den Tagen verschätzt.</param>
     public Expeditionsvorhaben? PlaneExpedition(int leiter, IReadOnlyList<Mitglied> leute, IReadOnlySet<int> hochtraeger, Linie linie, DateOnly beginn, bool flaschen = false, Reserve? reserve = null, Lagerzahl? zahl = null, int mehrRunden = 0, double zufall = 0, bool nurDieExpedition = false)
     {
-        var v = Vorausschau; var g = Gelaende!; var chef = leute.First(l => l.Nummer == leiter); var wann = beginn.ToDateTime(new TimeOnly(9, 0)); int tag = Wetter.TagNr(beginn); var weg = linie.Weg(g, Unterwegs.Regeln, false, Welt!.Jahr.Steht); var karte = Karte(weg, linie: linie);
+        var v = Vorausschau; var g = Gelaende!; var chef = leute.First(l => l.Nummer == leiter); var wann = beginn.ToDateTime(new TimeOnly(9, 0)); int tag = Wetter.TagNr(beginn); var weg = linie.Weg(g, Unterwegs.Regeln, false, Welt!.Jahr.Steht); var karte = Karte(weg, linie: linie, koennen: Koennen(leute.Where(l => !hochtraeger.Contains(l.Nummer))));
         // Hält der Leiter es ohne Flasche für unmöglich, denkt er nicht einmal darüber nach und plant mit (P195)
         if (!flaschen && !chef.Spieler && !chef.Wesen.Hat(Wesen.Visionaer) && Glaube.GiltAlsUnmoeglich(Unmoegliches.OhneFlasche, beginn.Year, g.Z[linie.Ziel], Hoechstes(b => b.OhneFlasche > 0))) flaschen = true;
         // Wo ein Lager sicher ist und was oben unbekannt ist, sagt ihm seine eigene Karte
@@ -60,12 +60,14 @@ public sealed partial class Spielkern
     }
 
     private static readonly Person _gewoehnlich = new(Enumerable.Repeat(5.0, 10).ToArray());
+    /// <summary>So gut klettern die Besten im Team, die am Gipfeltag und ohne Seile vorn gehen. Zu viert, im Schnitt und abgerundet. Mit weniger als 5 rechnet der Plan nicht (EICHEN-C, vorher galt immer 5).</summary>
+    private static (int Fels, int Eis) Koennen(IEnumerable<Mitglied> kletterer) { int B(Faehigkeit f) => (int)kletterer.Select(l => (double)l.Wer[f]).OrderDescending().Take(4).DefaultIfEmpty(5).Average(); return (B(Faehigkeit.Fels), B(Faehigkeit.Eis)); }
     /// <summary>Zwei gewöhnliche Leute mit Ausdauer 5, die an der schwersten Stelle nicht scheitern und an die Höhe gewöhnt sind, denn die Runden dafür plant der Leiter eigens (P173). Ihre Zeiten sind die der Etappen.</summary>
-    private Expeditionskarte Karte(Weg weg, IReadOnlyList<int>? lager = null, Linie? linie = null)
+    private Expeditionskarte Karte(Weg weg, IReadOnlyList<int>? lager = null, Linie? linie = null, (int Fels, int Eis) koennen = default)
     {
-        int schwer = Math.Clamp(weg.Stellen.Max(s => s.Wert), 5, 10); var teile = new[] { Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, Teil.Steigklemmen, Teil.Trittleitern };
-        Mitglied[] Zwei(int ab, bool luft) => Enumerable.Range(ab, 2).Select(i => { var kl = new Kletterer { Nummer = -100 - i, Geburtstag = new DateOnly(Welt!.Jahr.Jahr - 28, 1, 1), Koennen = Enumerable.Range(0, 10).Select(f => (Faehigkeit)f is Faehigkeit.Fels or Faehigkeit.Eis ? (byte)schwer : (byte)5).ToArray() }; var ko = new Koerper(kl, Koerperregeln) { Anpassung = Koerperregeln.AngepasstBis }; if (luft) { ko.Sauerstoff.Lade(); ko.Flasche = true; } return new Mitglied(new Geher(kl, ko, Ausstattung.Neueste(Welt!.Jahr, teile)) { KenntWeg = true }, Wesen.Keines); }).ToArray();
-        return new Expeditionskarte(Vorausschau, weg, Zwei(0, false), Zwei(2, true), lager) { FixseilSturz = Expeditionsplaner.Aufbau.FixseilSturz, Aufbruch = (h, gefroren) => Math.Max(0, Leiterregeln.Aufbruch(_gewoehnlich, h, gefroren) ?? 0), Buch = () => Lagerbuch, Aussichten = linie is null ? null : (m, tag) => Aussicht(m, linie, linie.Start, tag) };
+        int schwer = Math.Clamp(weg.Stellen.Max(s => s.Wert), 5, 10), fels = Math.Max(schwer, koennen.Fels), eis = Math.Max(schwer, koennen.Eis); var teile = new[] { Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, Teil.Steigklemmen, Teil.Trittleitern };
+        Mitglied[] Zwei(int ab, bool luft) => Enumerable.Range(ab, 2).Select(i => { var kl = new Kletterer { Nummer = -100 - i, Geburtstag = new DateOnly(Welt!.Jahr.Jahr - 28, 1, 1), Koennen = Enumerable.Range(0, 10).Select(f => (Faehigkeit)f == Faehigkeit.Fels ? (byte)fels : (Faehigkeit)f == Faehigkeit.Eis ? (byte)eis : (byte)5).ToArray() }; var ko = new Koerper(kl, Koerperregeln) { Anpassung = Koerperregeln.AngepasstBis }; if (luft) { ko.Sauerstoff.Lade(); ko.Flasche = true; } return new Mitglied(new Geher(kl, ko, Ausstattung.Neueste(Welt!.Jahr, teile)) { KenntWeg = true }, Wesen.Keines); }).ToArray();
+        return new Expeditionskarte(Vorausschau, weg, Zwei(0, false), Zwei(2, true), lager) { Koennen = (fels, eis), RutschtMal = Expeditionsplaner.Aufbau.Rutscht, FixseilSturz = Expeditionsplaner.Aufbau.FixseilSturz, Aufbruch = (h, gefroren) => Math.Max(0, Leiterregeln.Aufbruch(_gewoehnlich, h, gefroren) ?? 0), Buch = () => Lagerbuch, Aussichten = linie is null ? null : (m, tag) => Aussicht(m, linie, linie.Start, tag) };
     }
 
     // ---- Die laufende Expedition ---------------------------------------------------------------------------------------------------------------------
@@ -175,7 +177,7 @@ public sealed partial class Spielkern
 
     private void SpeichereExpedition(JsonObject stand)
     {
-        if (Expedition is not { } x) return; var o = x.Speichern(Entscheiden.Bergtour.Speichern); o["linie"] = _expeditionslinie!.Speichern(); o["stellen"] = new JsonArray(_expeditionskarte!.Lager[1..^1].Select(n => (JsonNode?)n).ToArray());
+        if (Expedition is not { } x) return; var o = x.Speichern(Entscheiden.Bergtour.Speichern); o["linie"] = _expeditionslinie!.Speichern(); o["stellen"] = new JsonArray(_expeditionskarte!.Lager[1..^1].Select(n => (JsonNode?)n).ToArray()); o["koennen"] = new JsonArray(_expeditionskarte.Koennen.Fels, _expeditionskarte.Koennen.Eis);
         if (_etappenauftrag is { } a) o["etappe"] = new JsonArray(a.Wer, (int)a.Was, a.Von, a.Nach, a.Gruppe, a.Leicht ? 1 : 0, _etappenweg); stand[ExpeditionImStand] = o;
     }
     /// <summary>Nach der Tour laden, denn die laufende Etappe des Spielers steht dort.</summary>
@@ -184,7 +186,7 @@ public sealed partial class Spielkern
         VergissExpedition(); if (stand[ExpeditionImStand] is not JsonObject o) return;
         try
         {
-            _expeditionslinie = Linie.Laden(o["linie"]!.AsObject(), Gelaende!); _expeditionskarte = Karte(_expeditionslinie.Weg(Gelaende!, Unterwegs.Regeln, false, Welt!.Jahr.Steht), o["stellen"]!.AsArray().Select(n => n!.GetValue<int>()).ToArray(), _expeditionslinie);
+            _expeditionslinie = Linie.Laden(o["linie"]!.AsObject(), Gelaende!); _expeditionskarte = Karte(_expeditionslinie.Weg(Gelaende!, Unterwegs.Regeln, false, Welt!.Jahr.Steht), o["stellen"]!.AsArray().Select(n => n!.GetValue<int>()).ToArray(), _expeditionslinie, o["koennen"] is JsonArray kn ? (kn[0]!.GetValue<int>(), kn[1]!.GetValue<int>()) : default);
             // Wer gerade auf einer Etappe ist, den gibt es nur einmal: Er kommt aus der Tour
             var unterwegs = Bergtour?.Gruppen.SelectMany(g => g.Leute).GroupBy(m => m.Nummer).ToDictionary(m => m.Key, m => m.First()) ?? new();
             Expedition = Verbinde(Leiten.Expedition.Laden(o, Expeditionsplaner, Koerperregeln, Gemuetsregeln, Basislagerregeln, _expeditionskarte, wuerfel, m => unterwegs.TryGetValue(m["nr"]!.GetValue<int>(), out var da) ? da : Entscheiden.Bergtour.LadeMitglied(m, (nr, a) => Geher(nr, a), Eigenschaften, Welt), Beziehungen, Abnutzung, Welt!.Jahr.FunkspruchKommtDurch));

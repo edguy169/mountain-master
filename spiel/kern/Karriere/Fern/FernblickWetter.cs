@@ -71,7 +71,7 @@ public sealed partial class Fernblick
         if (_g.WechteMittel[f] > 0 || _g.WechteGross[f] > 0) { var (a, b) = _gef.Wechten.BrichtJeTag(f, tag, stunde); mittel = a * _g.WechteMittel[f] / 24; gross = b * _g.WechteGross[f] / 24; }
         if (_g.Wechte[f] > 0 && _gef.Wechten.Haengt(f, tag) is > 0 and var haengt) wechte = _gr.Wechte(haengt, _gef.Wechten.Zustand(f, tag, stunde), false);
         double spalte = (_droht[f] & Spalten) == 0 ? 0 : _gr.Spalte(_gef.Spalten(f), 0) * (o.Weich[_richtung[f]] ? _gr.SpalteWeich : o.W.Gefroren ? _gr.SpalteGefroren : 1);
-        return new Gefahrenwerte(law / 24, _g.Serac[f] / 24, _g.Stein[f] <= 0 ? 0 : Math.Min(1, _g.Stein[f] * o.Stein), mittel, gross, (_droht[f] & Blitz) != 0 ? o.Blitz : 0, loest, spalte, wechte);
+        return new Gefahrenwerte(law / 24, _g.Serac[f] * _gr.SeracKarte / 24, _g.Stein[f] <= 0 ? 0 : Math.Min(1, _g.Stein[f] * o.Stein), mittel, gross, (_droht[f] & Blitz) != 0 ? o.Blitz : 0, loest, spalte, wechte);
     }
 
     /// <summary>Irgendein Feld auf dieser Höhenstufe, damit das Wetter des Hangs gelesen werden kann. Liegt keines im Blatt, zählt das Feld selbst.</summary>

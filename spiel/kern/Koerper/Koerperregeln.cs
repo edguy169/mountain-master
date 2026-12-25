@@ -176,7 +176,7 @@ public sealed partial class Koerperregeln
         double hoehe = (s.HoeheVon + s.HoeheBis) / 2, zusatz = _zusatz[hoehe];
         if (s.Art is Bewegung.Stueckart.Warten or Bewegung.Stueckart.Sichern) return zusatz * _zusatzSitzen * s.Stunden + s.Fehlversuche * _fehlversuch;
         bool gehen = s.Art is Bewegung.Stueckart.Gehen or Bewegung.Stueckart.Spuren && !s.AmFixseil;
-        double je = JeStunde(s);
+        double je = JeStunde(s, hoehe > _gehenObenAb);
         if (gehen && !s.AmFixseil && hoehe > _gehenObenAb) je *= _gehenObenMal;
         je *= _ausdauer[k.Koennen(Faehigkeit.Ausdauer)] / _klettern * HoehenVerbrauch(k, hoehe, flasche) * _last[s.LastAnteil];
         if (s.Gangart == Bewegung.Gangart.Schnell)
@@ -186,12 +186,13 @@ public sealed partial class Koerperregeln
         return (je + zusatz) * s.Stunden + s.Fehlversuche * _fehlversuch + s.Ziehen switch { Bewegung.Ziehen.Zieht => _zieht, Bewegung.Ziehen.WirdGezogen => _gezogen, _ => 0 };
     }
 
-    private double JeStunde(Bewegung.Stueck s)
+    private double JeStunde(Bewegung.Stueck s, bool oben)
     {
-        if (s.AmFixseil) return _klettern;
+        double Teils(double klettern) => klettern + (Math.Min(klettern, _boden[0] * (oben ? _gehenObenMal : 1)) - klettern) * s.GehAnteil;
+        if (s.AmFixseil) return Teils(_klettern);
         switch (s.Art)
         {
-            case Bewegung.Stueckart.Klettern: return s.MitHaken ? _klettern * _hakenMal : s.Gesichert ? _gesichert : _klettern;
+            case Bewegung.Stueckart.Klettern: return s.MitHaken ? _klettern * _hakenMal : Teils(s.Gesichert ? _gesichert : _klettern);
             case Bewegung.Stueckart.Abseilen: return _abseilen;
         }
         int tief = (int)s.Schnee;       // 0 keiner, 1 knöcheltief und so weiter

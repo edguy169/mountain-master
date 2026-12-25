@@ -265,8 +265,8 @@ public sealed partial class Fernblick
         for (int i = 0; i < n; i++)
         {
             int platz = art == Stueckart.Spuren ? Math.Min(4, i + 1) : 0;
-            energie[i] = (wie.Gangart == Gangart.Normal ? _k.KostenSchnell(m.Verbrauch, k[i].Verbrauch, k[i].Flasche, art, stunden, gesichert, wie.MitHaken, haupt, boden, platz, last[i])
-                : _k.Kosten(k[i].K, new Stueck { Kletterer = k[i].G.Wer.Nummer, Tag = tag, Uhr = uhr, Stunden = stunden, FeldVon = m.St.FeldVon, FeldBis = m.St.FeldBis, HoeheVon = m.HVon, HoeheBis = m.HBis, Art = art, LaengeM = m.St.LaengeM, Wert = m.St.Wert, Boden = boden, Schnee = haupt, Gangart = wie.Gangart, PlatzInReihe = platz, LastAnteil = last[i], Gesichert = gesichert, MitHaken = wie.MitHaken })) + fehl / n * 3;
+            energie[i] = (wie.Gangart == Gangart.Normal ? _k.KostenSchnell(m.Verbrauch, k[i].Verbrauch, k[i].Flasche, art, stunden, gesichert, wie.MitHaken, haupt, boden, platz, last[i], art == Stueckart.Klettern ? m.Gehen : 0)
+                : _k.Kosten(k[i].K, new Stueck { Kletterer = k[i].G.Wer.Nummer, Tag = tag, Uhr = uhr, Stunden = stunden, FeldVon = m.St.FeldVon, FeldBis = m.St.FeldBis, HoeheVon = m.HVon, HoeheBis = m.HBis, Art = art, LaengeM = m.St.LaengeM, Wert = m.St.Wert, Boden = boden, Schnee = haupt, Gangart = wie.Gangart, PlatzInReihe = platz, LastAnteil = last[i], GehAnteil = art == Stueckart.Klettern ? m.Gehen : 0, Gesichert = gesichert, MitHaken = wie.MitHaken })) + fehl / n * 3;
         }
         return new Stellenblick(wie, abseilen, stunden, fehl, schlimm, sturz, draussen, energie, summe ?? (n < OhneSumme.Length ? OhneSumme[n] : new double?[n])) { Droht = droht };
     }

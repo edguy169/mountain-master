@@ -407,7 +407,7 @@ public sealed partial class Unterwegs
             if (tief > Schneestufe.Keiner) { imSchnee += l; if (spurDa) fertig += l; }
         }
         var haupt = (Schneestufe)Array.IndexOf(tiefe, tiefe.Max()); bool inSpur = imSchnee > 0 && fertig * 2 >= imSchnee;
-        var r = new Stueck[a.Leute.Count]; var stuetzt = plan is null && art is null ? Stuetzen(a.Leute, st) : null;
+        double gehen = Rechnung.GehAnteil(st); var r = new Stueck[a.Leute.Count]; var stuetzt = plan is null && art is null ? Stuetzen(a.Leute, st) : null;
         for (int i = 0; i < r.Length; i++)
         {
             var g = a.Leute[i]; var k = plan?.Leute[i]; bool gesichert = (plan is not null || vorschau && st.Klettern && art == Stueckart.Klettern) && !wie.AmFixseil && Art(a.Leute, wie) == Seilart.Gesichert;
@@ -417,7 +417,7 @@ public sealed partial class Unterwegs
             {
                 Kletterer = g.Wer.Nummer, Tag = a.Tag, Uhr = a.Uhr, Stunden = stunden, FeldVon = von, FeldBis = bis, HoeheVon = hVon, HoeheBis = hBis, Art = was, LaengeM = weg, Wert = st.Wert,
                 Boden = (Untergrund)Array.IndexOf(boden, boden.Max()), Schnee = haupt, FertigeSpur = inSpur, Gangart = wie.Gangart, PlatzInReihe = was == Stueckart.Spuren ? Math.Min(4, (i - vorn + r.Length) % r.Length + 1) : 0,
-                LastKg = wie.Nachziehen && (plan is not null || vorschau) ? 0 : g.LastKg, LastAnteil = last, Gesichert = gesichert, MitHaken = wie.MitHaken && (plan is not null || vorschau), AmFixseil = wie.AmFixseil && (plan is not null || vorschau),
+                LastKg = wie.Nachziehen && (plan is not null || vorschau) ? 0 : g.LastKg, LastAnteil = last, GehAnteil = was == Stueckart.Klettern ? gehen : 0, Gesichert = gesichert, MitHaken = wie.MitHaken && (plan is not null || vorschau), AmFixseil = wie.AmFixseil && (plan is not null || vorschau),
                 Ziehen = gesichert && k is not null && wie.Ziehen && r.Length > 1 && !Rechnung.Quergang(k!.Punkte.Feld) ? k.Vorn ? Ziehen.Zieht : Ziehen.WirdGezogen : Ziehen.Nein,
                 StehtStunden = was is Stueckart.Warten or Stueckart.Sichern ? stunden : gesichert || was == Stueckart.Abseilen ? stunden * _r.StehtAmStand(r.Length) : 0,
                 Fehlversuche = gescheitert?.Contains(i) == true ? 1 : 0, Unfaelle = a.Unfaelle[i], Verloren = a.Verloren[i], WirdGestuetzt = stuetzt?[i] == 1, Stuetzt = stuetzt?[i] == 2,

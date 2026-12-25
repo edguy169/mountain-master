@@ -48,7 +48,7 @@
  "essen_reicht_laenger": {"_": "Startwert vom Betreuer, das Konzept nennt keine Zahl: So viel länger reichen Essen und Gas nach Überleben", "2": 1, "5": 1.1, "8": 1.2},
  "planer": {
   "abstand_stunden": {"Viele": 4, "Normal": 6, "Wenige": 9},
-  "hoechstens_stunden": 9, "reicht_nicht_unter": 0.6, "notfalls_gefahr_bis": [3, 4, 5, 6.5, 8, 10], "gipfeltag_stunden": 16,
+  "hoechstens_stunden": 9, "reicht_nicht_unter": 0.6, "notfalls_gefahr_bis": [3, 4, 5, 6.5, 8, 10], "gipfeltag_stunden": 16, "_gipfel": "EICHEN-C, ANNAHME: Ein Lager steht nie so nah am Gipfel, dass hinauf und zurück unter 6 Stunden dauern. Gibt es darunter keinen Platz mehr, der hilft, darf der Gipfeltag bis 22 Stunden lang werden", "gipfel_naeher_nie_stunden": 6, "gipfeltag_notfalls_stunden": 22,
   "grosses_lager_ab_wert": 3,
   "unter": {"leute_hoechstens": 10, "tage": 2},
   "gross": {"anteil": 0.55, "tage": 15, "kg": 40},

@@ -31,6 +31,13 @@ public sealed class Bewegungsregeln
     private readonly double _firnHinauf, _firnHinunter; private readonly int _firnBis;
     /// <summary>Wievielmal so lang ein Firnhang dauert wie dieselbe Strecke im Fels. Dort tritt man Stufen, hinunter geht man oft einfach (EICHEN-B).</summary>
     public double FirnMal(int eis, bool abwaerts) => eis > _firnBis ? 1 : abwaerts ? _firnHinunter : _firnHinauf;
+    private readonly double _flachAb, _flachMin;
+    /// <summary>Auf Firn und Eis bis Wert 4 zählt, wie steil es ist: Die Minuten der Tabelle gelten für einen richtigen Hang. Ist der Grat fast eben, geht man dort und hackt nicht Meter für Meter (EICHEN-C). Hinunter steckt das schon im Firn.</summary>
+    public double FlachMal(int eis, bool abwaerts, double laenge, double hoehe) => eis > _firnBis || abwaerts ? 1 : Math.Clamp(Math.Abs(hoehe) / Math.Max(1, laenge) / _flachAb, _flachMin, 1);
+    private readonly double _gehenBis, _kletternAb;
+    /// <summary>Welcher Teil auf Firn und Eis bis Wert 4 Kraft kostet wie Gehen auf festem Firn. Auf einem mäßig steilen Hang geht man mit Steigeisen, erst wo er richtig steil wird, braucht man die Arme (EICHEN-C).</summary>
+    public double GehAnteil(double laenge, double hoehe) => 1 - Math.Clamp((Math.Abs(hoehe) / Math.Max(1, laenge) - _gehenBis) / (_kletternAb - _gehenBis), 0, 1);
+    public int FirnBis => _firnBis;
     public double ZuDrittMal { get; }
     public Eisanteilregeln Eisanteil { get; }
     /// <summary>Wer gestützt wird und wer ihn hält, brauchen so viel länger (P322).</summary>
@@ -106,7 +113,7 @@ public sealed class Bewegungsregeln
         var k = d.GetProperty("klettern");
         _minuten = new[] { L(k, "ohne_seil"), L(k, "gleichzeitig"), L(k, "gesichert") };
         _summeZeit = Tab(k.GetProperty("summe_zeit")); _jahr = new Stufen(k.GetProperty("jahr_mal")); EisgeraeteAb = (int)Z(k, "eisgeraete_ab_wert");
-        AbkletternPunkte = Z(k.GetProperty("abklettern"), "punkte"); AbkletternZeit = Z(k.GetProperty("abklettern"), "zeit"); (_firnHinauf, _firnHinunter, _firnBis) = (Z(k.GetProperty("firn_mal"), "hinauf"), Z(k.GetProperty("firn_mal"), "hinunter"), (int)Z(k.GetProperty("firn_mal"), "bis_wert")); ZuDrittMal = Z(k, "zu_dritt_mal");
+        AbkletternPunkte = Z(k.GetProperty("abklettern"), "punkte"); AbkletternZeit = Z(k.GetProperty("abklettern"), "zeit"); (_firnHinauf, _firnHinunter, _firnBis) = (Z(k.GetProperty("firn_mal"), "hinauf"), Z(k.GetProperty("firn_mal"), "hinunter"), (int)Z(k.GetProperty("firn_mal"), "bis_wert")); (_flachAb, _flachMin) = (Z(k.GetProperty("firn_mal"), "flach_unter"), Z(k.GetProperty("firn_mal"), "flach_mindestens")); (_gehenBis, _kletternAb) = (Z(k.GetProperty("firn_mal"), "gehen_bis_hm_je_m"), Z(k.GetProperty("firn_mal"), "klettern_ab_hm_je_m")); ZuDrittMal = Z(k, "zu_dritt_mal");
         var vl = k.GetProperty("verliert"); (Verliert, VerliertTaub, HammerBis) = (Z(vl, "chance"), Z(vl, "taub"), (int)Z(vl, "hammer_bis_jahr"));
         GestuetztZeit = Z(k, "gestuetzt_zeit_mal"); FehlversuchStunden = Z(k, "fehlversuch_minuten") / 60; ZiehenStunden = Z(k, "ziehen_minuten") / 60; UmstellenStunden = Z(k, "umstellen_minuten") / 60;
         _steht2 = Z(k.GetProperty("steht_am_stand"), "2"); _steht3 = Z(k.GetProperty("steht_am_stand"), "3");

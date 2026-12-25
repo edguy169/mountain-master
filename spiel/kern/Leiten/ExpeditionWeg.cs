@@ -74,7 +74,7 @@ public sealed partial class Expedition
     /// <summary>Wer ohne gehen will, bekommt eine für den Notfall (P176). ANNAHME: Das gilt für jeden, der zum Gipfel soll, wenn der über 7.500 m liegt, und sie liegt im letzten Lager.</summary>
     private Expeditionsplan MitNotflaschen(Expeditionsplan plan)
     {
-        if (plan.Flaschen || Gipfelhoehe <= Basislager.FlascheAb || plan.Bedarf.Length == 0) return plan; const double kg = 6; int n = plan.Gipfelgruppe * Math.Max(1, plan.Gipfelgruppen); var be = plan.Bedarf.ToArray(); be[^1] = be[^1] with { Flaschen = be[^1].Flaschen + n, Kg = be[^1].Kg + n * kg }; return plan with { Bedarf = be };
+        if (plan.Flaschen || Gipfelhoehe <= Basislager.FlascheAb || plan.Bedarf.Length == 0) return plan; const double kg = 6; int n = plan.Gipfelgruppe * Math.Max(1, plan.Gipfelgruppen); var be = plan.Bedarf.ToArray(); int f = FestIn(plan) - 1; be[f] = be[f] with { Flaschen = be[f].Flaschen + n, Kg = be[f].Kg + n * kg }; return plan with { Bedarf = be };
     }
 
     /// <summary>Krank oder verletzt genug, dass ihm eine Flasche zusteht, bevor andere eine bekommen.</summary>

@@ -55,7 +55,7 @@ public sealed class Gefahrenlage
         var (mittel, gross) = _g.WechteMittel[f] > 0 || _g.WechteGross[f] > 0 ? Wechten.BrichtJeTag(f, tag, uhr) : default;
         int haengt = _g.Wechte[f] > 0 ? Wechten.Haengt(f, tag) : 0;
         return new Gefahrenwerte(
-            LawinenJeTag(f, tag, uhr) / 24, _g.Serac[f] / 24, Math.Min(1, Stein(f, w, uhr) * (vonOben && _g.Stein[f] > 0 && Kletternde.Ueber(f, tag, uhr, wer, beginn) ? R.ObenMal : 1)), mittel * _g.WechteMittel[f] / 24, gross * _g.WechteGross[f] / 24,
+            LawinenJeTag(f, tag, uhr) / 24, _g.Serac[f] * R.SeracKarte / 24, Math.Min(1, Stein(f, w, uhr) * (vonOben && _g.Stein[f] > 0 && Kletternde.Ueber(f, tag, uhr, wer, beginn) ? R.ObenMal : 1)), mittel * _g.WechteMittel[f] / 24, gross * _g.WechteGross[f] / 24,
             w.Gewitter && (_g.Grat[f] != 0 || _gipfel[f]) ? _s.R.BlitzJeStunde : 0,
             LoestAus(f, tag, uhr, 100, false), SpalteJe100(f, w, tag, uhr, 0, false), haengt == 0 ? 0 : R.Wechte(haengt, Wechten.Zustand(f, tag, uhr), false));
     }

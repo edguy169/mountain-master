@@ -31,7 +31,7 @@ public sealed class Gefahrenregeln
     public double Voll { get; }
     public double VollTot { get; }
     private readonly Bewegung.Stufen _rand;
-    public double SteinKarte { get; }
+    public double SteinKarte { get; } public double SeracKarte { get; }
     public double SteinGefroren { get; }
     public double SteinNachmittag { get; }
     public double NachmittagVon { get; }
@@ -72,7 +72,7 @@ public sealed class Gefahrenregeln
         var m = l.GetProperty("mitgerissen"); Mitgerissen = (Z(m, "leicht"), Z(m, "schwer"), Z(m, "tot")); Verschuettet = L(l.GetProperty("verschuettet"), "anteile"); AlleinHeraus = L(l, "allein_heraus"); _lebt = new Tabelle(l.GetProperty("ueberleben_minuten"));
         _graben = l.GetProperty("graben_minuten").EnumerateObject().Where(p => p.Name != "_").ToDictionary(p => p.Name, p => p.Value.EnumerateArray().Select(x => new[] { x[0].GetDouble(), x[1].GetDouble() }).ToArray(), StringComparer.Ordinal);
         SuchgeraetFaelltAus = Z(l, "suchgeraet_angeschlagen_faellt_aus");
-        var s = d.GetProperty("serac"); Voll = Z(s, "voll"); VollTot = Z(s, "voll_tot"); _rand = new(s.GetProperty("rand_tot"));
+        var s = d.GetProperty("serac"); Voll = Z(s, "voll"); VollTot = Z(s, "voll_tot"); SeracKarte = Z(s, "karte_mal"); _rand = new(s.GetProperty("rand_tot"));
         s = d.GetProperty("stein"); SteinKarte = Z(s, "karte_mal"); SteinGefroren = Z(s, "gefroren_mal"); SteinNachmittag = Z(s, "nachmittag_mal"); (NachmittagVon, NachmittagBis) = (L(s, "nachmittag")[0], L(s, "nachmittag")[1]); SteinTot = Z(s, "tot"); SteinLeichtFaellt = Z(s, "ohne_seil_leicht_faellt");
         var o = s.GetProperty("von_oben"); ObenMal = Z(o, "mal"); ObenM = Z(o, "hoechstens_m"); ObenSeitlichM = Z(o, "seitlich_m"); ObenSeitlichJeM = Z(o, "seitlich_je_m");
         UeberlebtSchwer = Z(d, "ueberlebt_schwer");

@@ -146,8 +146,24 @@ public sealed class Expeditionslager
 /// <param name="Gefroren">So viele der Stunden hinauf sind es bis hinter die letzte Stelle, die gefroren sein sollte, also Eisbruch und Lawinenhänge (P176). 0, wenn es keine gibt.</param>
 public readonly record struct Etappenblick(double Stunden, double StundenHinunter, double Chance, double Tot, double Schwerste, bool Eis, Bewegung.Unfallursache Ursache, double Steil = 0, double Gefroren = 0, double[]? Anteile = null)
 {
+    /// <summary>Was einem gewöhnlichen, ausgeruhten Kletterer allein hinauf und allein hinunter droht, null, wenn der Berg es nicht trennt.</summary>
+    public Wegblick? Hin { get; init; } public Wegblick? Her { get; init; }
+    /// <summary>Hängen hier Seile an den steilen Stellen? Dann zählt das eigene Können beim Klettern nicht.</summary>
+    public bool Seile { get; init; }
     /// <summary>Woran es liegt, wenn es einen trifft: gewürfelt nach den Anteilen von Sturz, Stein, Eis, Lawine, Spalte und Blitz, nicht immer das häufigste (EICHEN-B).</summary>
     public Bewegung.Unfallursache Zieh(double wurf) { if (Anteile is null) return Ursache; double x = wurf * Anteile.Sum(); for (int k = 0; k < Anteile.Length; k++) if ((x -= Anteile[k]) < 0) return (Bewegung.Unfallursache)k; return Ursache; }
+}
+
+/// <summary>Eine Richtung einer Etappe.</summary>
+/// <param name="Droht">Wie oft es einen trifft, nach Sturz, Stein, Eis, Lawine, Spalte und Blitz.</param>
+/// <param name="Tot">Wie oft es dann tödlich ausgeht.</param>
+/// <param name="Summe">Wie viel besser der gewöhnliche Kletterer dort im Schnitt ist, wo man stürzen kann.</param>
+/// <param name="Abzug">Was ihm Höhe und Müdigkeit dabei schon nehmen.</param>
+/// <param name="Koennen">Sein Können im Fels oder Eis.</param>
+public sealed record Wegblick(double[] Droht, double Tot, double Summe, double Abzug, double Koennen)
+{
+    /// <summary>Wievielmal so oft einer stürzt, dem so viele Punkte fehlen.</summary>
+    public required Func<double, double> Sturz { get; init; }
 }
 
 /// <summary>Was die Expedition vom Berg und vom Wetter braucht.</summary>
@@ -157,12 +173,16 @@ public interface IExpeditionsberg
     IReadOnlyList<Phase> Vorhersage(DateOnly heute, int tage, double risikoeinschaetzung);
     /// <param name="von">Lager, in dem es losgeht, 0 ist das Basislager. Vom letzten geht es zum Gipfel.</param>
     Etappenblick Etappe(int von, DateOnly tag, bool flasche);
+    /// <summary>Stürmt es am Gipfel, obwohl der Himmel klar ist? Dann bleibt die Gipfelgruppe im Zelt.</summary>
+    bool ObenSturm(DateOnly tag) => false;
     /// <summary>Das Wetter dort oben an diesem Tag.</summary>
     Umgebung Luft(double hoehe, DateOnly tag, double stunde);
     /// <summary>Hat eine Lawine, Eis oder eine Wechte das Lager auf diesem Feld weggerissen? Danach ist der Platz wieder frei.</summary>
     bool Verschuettet(int feld, DateOnly tag) => false;
     /// <summary>Dieses Lager gibt es nicht mehr. Aus den beiden Etappen davor und dahinter wird eine.</summary>
     void OhneLager(int lager) { }
+    /// <summary>Über diesem Lager hängen keine Seile, dort nimmt die Gipfelgruppe ihr Zelt mit.</summary>
+    void SeileNurBis(int lager) { }
     /// <summary>Lager, die in dieser Nacht zerstört wurden, ab 1.</summary>
     IEnumerable<int> Zerstoert(DateOnly tag, IReadOnlyList<Expeditionslager> lager, Zufall w);
     /// <summary>Der Weg zu diesem Lager ist fertig, an den steilen Stellen hängen jetzt Seile, oder sie sind gerade ausgebessert worden.</summary>

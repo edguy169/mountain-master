@@ -53,7 +53,7 @@ public sealed partial class Fernblick
     /// <summary>Ein Stück Weg, einmal nachgeschlagen.</summary>
     private sealed class Form
     {
-        public Fernblick Von = null!; public Stelle St = null!; public int N; public readonly (long Kennung, int Epoche, Stellenblick? Blick)[] Merk = new (long, int, Stellenblick?)[8]; public int MerkStelle; public int[] Feld = null!; public double[] Laenge = null!, Hoch = null!; public byte Droht; public double HVon, HBis; public (double, double, double, bool) Verbrauch;
+        public Fernblick Von = null!; public Stelle St = null!; public double Gehen; public int N; public readonly (long Kennung, int Epoche, Stellenblick? Blick)[] Merk = new (long, int, Stellenblick?)[8]; public int MerkStelle; public int[] Feld = null!; public double[] Laenge = null!, Hoch = null!; public byte Droht; public double HVon, HBis; public (double, double, double, bool) Verbrauch;
         public readonly Stundenlage?[] Lagen = new Stundenlage?[8]; public int LageStelle; public readonly Drohlage?[] Drohungen = new Drohlage?[12]; public int DrohStelle;
         public (double Anteil, double Haelt)[]? SteckEigen, SteckFremd; public double[]? Schlaegt; public int SteckStand = -1;
     }
@@ -68,7 +68,7 @@ public sealed partial class Fernblick
         if (st.Fern is Form f && ReferenceEquals(f.Von, this)) return f;
         int n = st.Glieder.Length; f = n < _vorraetig.Length && _vorraetig[n] is { Count: > 0 } da ? da.Pop() : new Form { Von = this, N = n, Feld = new int[n], Laenge = new double[n], Hoch = new double[n] }; f.St = st; f.HVon = _g.Z[st.FeldVon]; f.HBis = _g.Z[st.FeldBis]; f.Droht = 0; f.SteckStand = -1; _benutzt.Add(f);
         for (int i = 0; i < n; i++) { var x = st.Glieder[i]; f.Feld[i] = x.Feld; f.Laenge[i] = x.LaengeM; f.Hoch[i] = x.Hoehenmeter; f.Droht |= _droht[x.Feld]; }
-        f.Verbrauch = _k.VerbrauchAuf((f.HVon + f.HBis) / 2); st.Fern = f; return f;
+        f.Verbrauch = _k.VerbrauchAuf((f.HVon + f.HBis) / 2); f.Gehen = _s.GehAnteil(st); st.Fern = f; return f;
     }
 
     // Was zu einem Stück gemerkt ist, gilt nur für ein paar Stunden. Ist eine Tour vorbei, geht es zurück in den Vorrat, sonst wüchse der Speicher mit jeder Woche
@@ -363,7 +363,7 @@ public sealed partial class Fernblick
         if (an > 0)
         {
             double geraet = eis >= _r.EisgeraeteAb ? k.G.Ausstattung[Teil.Eisgeraete]?.Werte.EisZeit ?? _r.OhneEisgeraeteZeit : _r.JahrMal(_s.Jahr), z = _r.KletterMinuten(art, eis) * geraet * (gang == Gangart.Normal ? 1 : _r.GangartZeit(gang, _r.MischEis.Eis * k.Koennen[(int)Faehigkeit.Eis] + _r.MischEis.Ausdauer * k.Koennen[(int)Faehigkeit.Ausdauer]));
-            if (_firn[f] || _eis[f]) z *= _r.SchneeMal(x.Tief, spur); if (x.Firn) z *= _r.FirnMal(eis, abwaerts); min += an * z;
+            if (_firn[f] || _eis[f]) z *= _r.SchneeMal(x.Tief, spur); if (x.Firn) z *= _r.FirnMal(eis, abwaerts); if (_firn[f] || _eis[f]) z *= _r.FlachMal(eis, abwaerts, m.St.LaengeM, m.St.Hoehenmeter); min += an * z;
         }
         return min / 60 * m.St.LaengeM / 100 * _r.SummeZeit(summe) * _r.HoeheMal(_g.Z[f], k.Flasche, true) * _r.LastZeit(last) * (abwaerts ? _r.AbkletternZeit : 1) * k.KletterZeit;
     }

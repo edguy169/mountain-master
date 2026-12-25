@@ -50,6 +50,11 @@ public sealed class Stellenrechnung
     /// <summary>Ist das Eis hier weich? Dann halten auch die Schrauben schlecht. Beim Firn zählt, ob er in der Sonne weich wurde.</summary>
     public bool EisIstWeich(int f, DateOnly tag, double uhr) => NochFirn(f, tag, uhr) ? V.Schnee(tag, uhr).Weich(f) : V.Um(f, tag, uhr).Grad > 0;
     /// <summary>Wert im Fels, 0 wenn dort kein Fels ist. Ebenso im Eis.</summary>
+    /// <summary>Welcher Teil dieser Stelle Kraft kostet wie Gehen. Nur auf Firn und Eis bis Wert 4.</summary>
+    public double GehAnteil(Stelle st)
+    {
+        if (!st.Klettern) return 1; if (st.Wert > R.FirnBis) return 0; foreach (var g in st.Glieder) if (Schwerster(g.Feld) >= 3 && !(IstFirn(g.Feld) || IstEis(g.Feld))) return 0; return R.GehAnteil(st.LaengeM, st.Hoehenmeter);
+    }
     public int Schwerster(int f) => Math.Max(G.Fels[f], G.Eis[f]);
     /// <summary>Festigkeit 0 fest bis 3 sehr brüchig. Nach Frost und Tauen im Frühling eine Stufe schlechter.</summary>
     public int Festigkeit(int f, DateOnly tag) => Math.Min(3, G.Fest[f] + (G.Fels[f] > 0 && V.Welt.Schnee.FelsBruechiger(f, tag) ? 1 : 0));
@@ -237,7 +242,7 @@ public sealed class Stellenrechnung
             // Ab Eiswert 5 bestimmen die Eisgeräte die Zeit, nicht das Jahr
             double geraet = eis >= R.EisgeraeteAb ? wer.Ausstattung[Teil.Eisgeraete]?.Werte.EisZeit ?? R.OhneEisgeraeteZeit : R.JahrMal(Jahr);
             double m = R.KletterMinuten(art, eis) * geraet * R.GangartZeit(gang, R.MischEis.Eis * wer.Koennen(Faehigkeit.Eis) + R.MischEis.Ausdauer * wer.Koennen(Faehigkeit.Ausdauer));
-            if (IstFirn(f) || IstEis(f)) m *= R.SchneeMal(V.Schnee(tag, uhr).Stufe(f), spur); if (NochFirn(f, tag, uhr)) m *= R.FirnMal(eis, abwaerts);
+            if (IstFirn(f) || IstEis(f)) m *= R.SchneeMal(V.Schnee(tag, uhr).Stufe(f), spur); if (NochFirn(f, tag, uhr)) m *= R.FirnMal(eis, abwaerts); if (IstFirn(f) || IstEis(f)) m *= R.FlachMal(eis, abwaerts, st.LaengeM, st.Hoehenmeter);
             min += an * m;
         }
         return min / 60 * st.LaengeM / 100 * R.SummeZeit(s.Summe) * R.HoeheMal(G.Z[f], wer.Koerper.Flasche, true) * R.LastZeit(lastAnteil) * (abwaerts ? R.AbkletternZeit : 1) * wer.Koerper.Klettern.Zeit;

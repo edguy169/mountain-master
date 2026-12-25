@@ -30,7 +30,7 @@ public sealed class Lagerplaner
     public Lagerregeln Regeln { get; }
     public Packliste Packliste { get; }
     private readonly double[] _abstand, _reserve;
-    private readonly double _hoechstens, _reichtNicht, _gipfeltag, _stur, _laenger, _laengerVorsichtig;
+    private readonly double _hoechstens, _reichtNicht, _gipfeltag, _gipfelNah, _gipfeltagNotfalls, _stur, _laenger, _laengerVorsichtig;
     private readonly int _steilAb;
     private readonly (int Leute, double Tage) _unter;
     private readonly (double Anteil, double Tage, double Kg) _gross;
@@ -48,7 +48,7 @@ public sealed class Lagerplaner
         static double Z(JsonElement o, string n) => o.GetProperty(n).GetDouble();
         _abstand = Enum.GetNames<Lagerzahl>().Select(n => Z(d.GetProperty("abstand_stunden"), n)).ToArray();
         _reserve = Enum.GetNames<Reserve>().Select(n => Z(d.GetProperty("reserve"), n)).ToArray();
-        NotfallsGefahr = d.GetProperty("notfalls_gefahr_bis").EnumerateArray().Select(x => x.GetDouble()).ToArray(); _hoechstens = Z(d, "hoechstens_stunden"); _reichtNicht = Z(d, "reicht_nicht_unter"); _gipfeltag = Z(d, "gipfeltag_stunden"); _stur = Z(d, "stur_mal"); _laenger = Z(d, "mehr_lager_wenn_hoechstens_laenger"); _laengerVorsichtig = Z(d, "vorsichtig_hoechstens_laenger"); _steilAb = d.GetProperty("grosses_lager_ab_wert").GetInt32();
+        NotfallsGefahr = d.GetProperty("notfalls_gefahr_bis").EnumerateArray().Select(x => x.GetDouble()).ToArray(); _hoechstens = Z(d, "hoechstens_stunden"); _reichtNicht = Z(d, "reicht_nicht_unter"); _gipfeltag = Z(d, "gipfeltag_stunden"); _gipfelNah = Z(d, "gipfel_naeher_nie_stunden"); _gipfeltagNotfalls = Z(d, "gipfeltag_notfalls_stunden"); _stur = Z(d, "stur_mal"); _laenger = Z(d, "mehr_lager_wenn_hoechstens_laenger"); _laengerVorsichtig = Z(d, "vorsichtig_hoechstens_laenger"); _steilAb = d.GetProperty("grosses_lager_ab_wert").GetInt32();
         var u = d.GetProperty("unter"); _unter = (u.GetProperty("leute_hoechstens").GetInt32(), Z(u, "tage"));
         var g = d.GetProperty("gross"); _gross = (Z(g, "anteil"), Z(g, "tage"), Z(g, "kg"));
         var o = d.GetProperty("darueber"); _darueber = (Z(o, "anteil"), o.GetProperty("leute")[0].GetInt32(), o.GetProperty("leute")[1].GetInt32(), Z(o, "tage"), Z(o, "seile_kg"), Z(o, "flaschen"));
@@ -87,6 +87,8 @@ public sealed class Lagerplaner
         int hier = 0;
         while (gipfelUndZurueck(hier) > _gipfeltag)
         {
+            // So kurz unter dem Gipfel baut niemand mehr ein Lager. Bringt keins darunter etwas, wird der Gipfeltag eben länger (EICHEN-C)
+            bool ZuNah(int i) => gipfelUndZurueck(i) < _gipfelNah;
             int weit = hier, gut = -1, eng = -1;          // höchster Platz überhaupt, höchster guter, höchster enger
             int gutWeit = -1, engWeit = -1;                // höchster guter und höchster enger bis neun Stunden
             int ab = hier; bool tag = anEinemTag is not null && Enumerable.Range(hier + 1, plaetze.Count - hier - 1).TakeWhile(i => stunden(ab, i) <= Math.Max(_hoechstens, normal)).Any(i => plaetze[i].Hoehe > plaetze[ab].Hoehe + MindestensHoeher && plaetze[i].Sicher && (plaetze[i].Wert >= 2 || plaetze[i].StufeMoeglich) && anEinemTag(ab, i));
@@ -95,6 +97,7 @@ public sealed class Lagerplaner
                 double t = stunden(hier, i);
                 if (t > Math.Max(_hoechstens, normal)) break;
                 if (tag && !anEinemTag!(hier, i)) break;
+                if (ZuNah(i)) break;
                 bool nah = t <= normal, istGut = plaetze[i].Sicher && plaetze[i].Wert >= 3;
                 if (nah) weit = i;
                 if (istGut) { gutWeit = i; if (nah) gut = i; }
@@ -106,7 +109,7 @@ public sealed class Lagerplaner
             // Für Lager 1 gilt dieselbe Regel auch bei engen Plätzen, sonst stünde es noch unter dem Eisbruch
             if (tag && gut < 0 && engWeit >= 0 && (eng < 0 || plaetze[eng].Hoehe - plaetze[hier].Hoehe < _reichtNicht * (plaetze[engWeit].Hoehe - plaetze[hier].Hoehe))) eng = engWeit;
             int wahl = gut >= 0 ? gut : eng;
-            if (wahl < 0) return null;
+            if (wahl < 0) { if (l.Count > 0 && gipfelUndZurueck(hier) <= _gipfeltagNotfalls) break; return null; }
             l.Add(new Geplant(wahl, stunden(hier, wahl), gut < 0));
             hier = wahl;
         }

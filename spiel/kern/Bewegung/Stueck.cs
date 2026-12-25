@@ -92,6 +92,8 @@ public sealed record Stueck
     public double LastKg { get; init; }
     /// <summary>Last geteilt durch das, was er hier tragen kann (P66). 1 heißt voll, mehr als vier Drittel geht nicht.</summary>
     public double LastAnteil { get; init; }
+    /// <summary>Welcher Teil davon Gehen auf festem Firn ist, auch wenn die Stelle als Klettern zählt, 0 bis 1 (EICHEN-C).</summary>
+    public double GehAnteil { get; init; }
 
     /// <summary>Gesichert geklettert, einer nach dem anderen. Dafür gilt die eigene Zeile bei der Energie (4,5 statt 6), sie gilt für das ganze Stück samt Stehen am Stand.</summary>
     public bool Gesichert { get; init; }
