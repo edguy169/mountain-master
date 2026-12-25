@@ -229,6 +229,19 @@ Die sechs langen Abenteuer vom ersten Teil, je 50 Läufe mit Können 5 und 8, si
 3. **An guten Tagen ruht gut die Hälfte statt ein Drittel.** Vorschlag: so lassen und beim großen Eichen ansehen. Mehr Arbeit hieße mehr Wege durch den Eisbruch und mehr Tote.
 4. **Konzept nachziehen.** In der Tabelle der Hochträger steht für die Einfachen Ausdauer 3 im Schnitt, jetzt sind es 4. Vorschlag: im Konzept auf 4 ändern und den Windschutz im Tal bei P118 dazuschreiben.
 
+## Gesamtlauf nach dem zweiten Teil
+
+29 Minuten, 674 Prüfungen grün, 14 rot, alle Proben gegen Python gleich. Danach habe ich den neuesten Stand geholt und die roten einzeln noch einmal laufen lassen.
+
+| Rote Prüfungen | Woran es lag | Jetzt |
+|---|---|---|
+| `N55_Das_Wetter_kommt_aus_der_Hoehe…`, `Lasten_werden_abgelegt` | Von mir. Das Feld lag im Windschatten, und die Hochträger sind ausdauernder | Prüfungen angepasst, grün |
+| `Sauerstoff_abgeben_als_Knopf` | Findet aus der Kopie ihre Textdatei nicht, wie beim letzten Mal | Kein Fehler |
+| Sechs weitere (`BrueckeTests`, drei `TeamsMiteinanderTests`, `Welt_geht_nicht…`, `Tausende_zufaellige_Klicks…`) | Stand von S4c und S6 während des Laufs | Auf dem neuesten Stand grün |
+| `Packliste_fuer_echte_Wege…`, `RouteUndGezeichnet…` | Die Karte vom Yosemite wurde nebenher geändert | **Offen**, Prüfungen an die neue Karte anpassen |
+| `Tour_und_Karriere…` | Die Rollen im Team stehen nach dem Laden im Spielstand, vorher nicht. War schon vor meinen Änderungen rot | **Offen**, S6 |
+| `Eine_Gegend_vom_Blatt…`, `Die_genannten_Routen` | Nicht untersucht. Vermutlich neue Jahre und Namen in den Karten | **Offen** |
+
 ## Abnahme des zweiten Teils durch den Betreuer (25.12.2026)
 
 Angenommen. Frage 1 ja, aber erst beim großen Eichen. Frage 2 nein, der Auftraggeber hat heute entschieden, dass es über 7.000 m im Zelt keine kältere Zeile gibt. 69 % schwer und der Rest tief erfroren bleibt so und kommt auf die Eichliste. Frage 3 so lassen bis zum großen Eichen. Frage 4 ja, kommt mit Konzept v451.
