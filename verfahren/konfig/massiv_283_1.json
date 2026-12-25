@@ -1,0 +1,77 @@
+{
+ "nr": 230,
+ "name": "Guatemalan Highlands",
+ "ordner": "massiv_230_guatemalan_highlands",
+ "stueck": "283.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  230
+ ],
+ "landschaft": [
+  "grob",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32615,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  12,
+  1,
+  2
+ ],
+ "baumgrenze": 3950,
+ "schneegrenze": 5400,
+ "hauptwind_grad": 79,
+ "res": 5,
+ "bild_res": 10,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 2,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Volcán Tajumulco",
+   "lat": 15.04333,
+   "lon": -91.90361,
+   "z": 4203,
+   "id": "OBJ_MEXICO_CENTRAL_AMERICA_GUATEMALAN_HIGHLANDS_VOLCAN_TAJUMULCO",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 4400,
+ "bild_klar": 40,
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Die Linien hat das Programm selbst gelegt, sie sind geschätzt. Tuichán und die Lagerplätze am Sattel stehen nach der Recherche (geschätzt).",
+  "Baumgrenze 3950 m ist geschätzt. Schnee und Eis gibt es hier nicht."
+ ]
+}
