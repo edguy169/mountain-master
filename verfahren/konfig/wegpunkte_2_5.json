@@ -1,0 +1,5229 @@
+{
+ "stand": "gerechnet von lagen.py rechnen",
+ "routen": {
+  "ROUTE_RIMO_I_SOUTH_FACE_SOUTHWEST_RIDGE_VIA_IBEX_COL": [
+   {
+    "name": "Basislager am Zusammenfluss der Terong-Gletscher",
+    "lat": 35.263087,
+    "lon": 77.295618,
+    "z": 4300,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.293734,
+    "lon": 77.247774,
+    "z": 5438,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.294258,
+    "lon": 77.248668,
+    "z": 5458,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.29425,
+    "lon": 77.249108,
+    "z": 5470,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.295303,
+    "lon": 77.250676,
+    "z": 5509,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.296355,
+    "lon": 77.252245,
+    "z": 5542,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.296345,
+    "lon": 77.252794,
+    "z": 5550,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.296687,
+    "lon": 77.253793,
+    "z": 5578,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.297295,
+    "lon": 77.25502,
+    "z": 5627,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.297991,
+    "lon": 77.256359,
+    "z": 5636,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.298509,
+    "lon": 77.257583,
+    "z": 5705,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.299296,
+    "lon": 77.258924,
+    "z": 5770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.299373,
+    "lon": 77.259586,
+    "z": 5735,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.29999,
+    "lon": 77.260373,
+    "z": 5748,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.299984,
+    "lon": 77.260703,
+    "z": 5749,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.300598,
+    "lon": 77.261599,
+    "z": 5747,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.30121,
+    "lon": 77.262606,
+    "z": 5782,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.301636,
+    "lon": 77.263937,
+    "z": 5800,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.302076,
+    "lon": 77.2645,
+    "z": 5812,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.302508,
+    "lon": 77.265501,
+    "z": 5897,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.303118,
+    "lon": 77.266618,
+    "z": 5973,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.303112,
+    "lon": 77.266948,
+    "z": 5977,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.303552,
+    "lon": 77.26751,
+    "z": 5942,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.304334,
+    "lon": 77.269071,
+    "z": 5772,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.305114,
+    "lon": 77.270742,
+    "z": 5603,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.305984,
+    "lon": 77.272416,
+    "z": 5460,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.305978,
+    "lon": 77.272746,
+    "z": 5443,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.306418,
+    "lon": 77.273308,
+    "z": 5410,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.30685,
+    "lon": 77.27431,
+    "z": 5353,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.307372,
+    "lon": 77.275314,
+    "z": 5311,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.308076,
+    "lon": 77.276214,
+    "z": 5292,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.308139,
+    "lon": 77.277645,
+    "z": 5244,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.308112,
+    "lon": 77.279074,
+    "z": 5197,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.308083,
+    "lon": 77.280613,
+    "z": 5188,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.306885,
+    "lon": 77.282009,
+    "z": 5124,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.30668,
+    "lon": 77.283323,
+    "z": 5040,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.306565,
+    "lon": 77.284639,
+    "z": 5034,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.30672,
+    "lon": 77.285963,
+    "z": 4999,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.307512,
+    "lon": 77.286975,
+    "z": 5016,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.308304,
+    "lon": 77.287987,
+    "z": 4997,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.308661,
+    "lon": 77.288217,
+    "z": 5001,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.309381,
+    "lon": 77.288238,
+    "z": 4998,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.310192,
+    "lon": 77.28826,
+    "z": 5021,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.310456,
+    "lon": 77.288598,
+    "z": 5026,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.311351,
+    "lon": 77.288953,
+    "z": 4992,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.312059,
+    "lon": 77.289633,
+    "z": 4991,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.31278,
+    "lon": 77.289653,
+    "z": 5015,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.313312,
+    "lon": 77.290108,
+    "z": 5028,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.314279,
+    "lon": 77.291455,
+    "z": 4913,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.314264,
+    "lon": 77.292224,
+    "z": 4858,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.314528,
+    "lon": 77.292562,
+    "z": 4849,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.315069,
+    "lon": 77.292577,
+    "z": 4849,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.315513,
+    "lon": 77.29292,
+    "z": 4864,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.316569,
+    "lon": 77.294269,
+    "z": 4871,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.317625,
+    "lon": 77.295619,
+    "z": 4878,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.317703,
+    "lon": 77.296281,
+    "z": 4874,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.318319,
+    "lon": 77.297068,
+    "z": 4890,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.318843,
+    "lon": 77.297963,
+    "z": 4899,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.31883,
+    "lon": 77.298623,
+    "z": 4901,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.319182,
+    "lon": 77.299072,
+    "z": 4911,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.319176,
+    "lon": 77.299402,
+    "z": 4905,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.320054,
+    "lon": 77.300637,
+    "z": 4918,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.320211,
+    "lon": 77.301851,
+    "z": 4907,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.320737,
+    "lon": 77.302636,
+    "z": 4912,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.321441,
+    "lon": 77.303536,
+    "z": 4932,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.321426,
+    "lon": 77.304306,
+    "z": 4949,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.322216,
+    "lon": 77.305428,
+    "z": 4962,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.322294,
+    "lon": 77.30609,
+    "z": 4964,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.322901,
+    "lon": 77.307317,
+    "z": 4982,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.324133,
+    "lon": 77.308892,
+    "z": 5017,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.324296,
+    "lon": 77.309777,
+    "z": 5025,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.324638,
+    "lon": 77.310776,
+    "z": 5028,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.325342,
+    "lon": 77.311676,
+    "z": 5020,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.326046,
+    "lon": 77.312576,
+    "z": 5034,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.326123,
+    "lon": 77.313239,
+    "z": 5040,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.326651,
+    "lon": 77.313914,
+    "z": 5040,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.327074,
+    "lon": 77.315356,
+    "z": 5040,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Vorgeschobenes Basislager Nord-Terong",
+    "lat": 35.327426,
+    "lon": 77.315806,
+    "z": 5040,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.32768,
+    "lon": 77.316693,
+    "z": 5103,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.328021,
+    "lon": 77.317693,
+    "z": 5175,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.328264,
+    "lon": 77.319129,
+    "z": 5279,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.328595,
+    "lon": 77.320679,
+    "z": 5369,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.328857,
+    "lon": 77.321126,
+    "z": 5390,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.32919,
+    "lon": 77.322566,
+    "z": 5473,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.32961,
+    "lon": 77.324118,
+    "z": 5542,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.330031,
+    "lon": 77.32567,
+    "z": 5638,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.330452,
+    "lon": 77.327222,
+    "z": 5712,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.330873,
+    "lon": 77.328774,
+    "z": 5805,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.331204,
+    "lon": 77.330324,
+    "z": 5950,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.331624,
+    "lon": 77.331876,
+    "z": 6029,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.332045,
+    "lon": 77.333428,
+    "z": 5960,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.332466,
+    "lon": 77.33498,
+    "z": 5843,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.332887,
+    "lon": 77.336532,
+    "z": 5690,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.333307,
+    "lon": 77.338084,
+    "z": 5603,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.333286,
+    "lon": 77.339184,
+    "z": 5589,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.333812,
+    "lon": 77.339969,
+    "z": 5578,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.334142,
+    "lon": 77.341519,
+    "z": 5591,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.334563,
+    "lon": 77.343071,
+    "z": 5617,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.334984,
+    "lon": 77.344623,
+    "z": 5631,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.335404,
+    "lon": 77.346175,
+    "z": 5648,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.335825,
+    "lon": 77.347728,
+    "z": 5683,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.336245,
+    "lon": 77.34928,
+    "z": 5706,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.336574,
+    "lon": 77.35094,
+    "z": 5727,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.336829,
+    "lon": 77.351717,
+    "z": 5731,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.337172,
+    "lon": 77.352607,
+    "z": 5741,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.337331,
+    "lon": 77.353712,
+    "z": 5759,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.337681,
+    "lon": 77.354272,
+    "z": 5784,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.337751,
+    "lon": 77.355264,
+    "z": 5816,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.338002,
+    "lon": 77.356261,
+    "z": 5865,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.338343,
+    "lon": 77.357261,
+    "z": 5931,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Lager I unter dem Ibex-Sattel",
+    "lat": 35.338335,
+    "lon": 77.357701,
+    "z": 5960,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.338324,
+    "lon": 77.358251,
+    "z": 5977,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.338852,
+    "lon": 77.358926,
+    "z": 5995,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.339011,
+    "lon": 77.360031,
+    "z": 6023,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.339349,
+    "lon": 77.361141,
+    "z": 6067,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.339596,
+    "lon": 77.362358,
+    "z": 6146,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.340113,
+    "lon": 77.363584,
+    "z": 6227,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.340179,
+    "lon": 77.364796,
+    "z": 6306,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.340531,
+    "lon": 77.365246,
+    "z": 6325,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.340518,
+    "lon": 77.365906,
+    "z": 6347,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.340866,
+    "lon": 77.366576,
+    "z": 6382,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.341026,
+    "lon": 77.367571,
+    "z": 6275,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.341275,
+    "lon": 77.368678,
+    "z": 6187,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.341715,
+    "lon": 77.369241,
+    "z": 6112,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.342888,
+    "lon": 77.369165,
+    "z": 6064,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.344064,
+    "lon": 77.36898,
+    "z": 6064,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.345334,
+    "lon": 77.368577,
+    "z": 6076,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.346694,
+    "lon": 77.368176,
+    "z": 6119,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.347964,
+    "lon": 77.367773,
+    "z": 6207,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.349321,
+    "lon": 77.367483,
+    "z": 6430,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.350053,
+    "lon": 77.366954,
+    "z": 6554,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Lager II unter dem Hängegletscher",
+    "lat": 35.350879,
+    "lon": 77.366208,
+    "z": 6750,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Hängegletscherwand",
+    "lat": 35.351518,
+    "lon": 77.365787,
+    "z": 6900,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.351881,
+    "lon": 77.365687,
+    "z": 6944,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Lager III am scharfen Südwestgrat",
+    "lat": 35.352436,
+    "lon": 77.364933,
+    "z": 7000,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.352803,
+    "lon": 77.364614,
+    "z": 7033,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353524,
+    "lon": 77.364635,
+    "z": 7044,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353876,
+    "lon": 77.365085,
+    "z": 7083,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353869,
+    "lon": 77.365415,
+    "z": 7126,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.35501,
+    "lon": 77.366989,
+    "z": 7232,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354993,
+    "lon": 77.367869,
+    "z": 7320,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Rimo I",
+    "lat": 35.354976,
+    "lon": 77.368748,
+    "z": 7385,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_RIMO_I_LEICHTESTER_WEG": [
+   {
+    "name": "Basislager am Zusammenfluss der Terong-Gletscher",
+    "lat": 35.263087,
+    "lon": 77.295618,
+    "z": 4300,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.293734,
+    "lon": 77.247774,
+    "z": 5438,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.294258,
+    "lon": 77.248668,
+    "z": 5458,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.29425,
+    "lon": 77.249108,
+    "z": 5470,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.295303,
+    "lon": 77.250676,
+    "z": 5509,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.296355,
+    "lon": 77.252245,
+    "z": 5542,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.296345,
+    "lon": 77.252794,
+    "z": 5550,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.296687,
+    "lon": 77.253793,
+    "z": 5578,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.297295,
+    "lon": 77.25502,
+    "z": 5627,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.297991,
+    "lon": 77.256359,
+    "z": 5636,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.298509,
+    "lon": 77.257583,
+    "z": 5705,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.299296,
+    "lon": 77.258924,
+    "z": 5770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.299373,
+    "lon": 77.259586,
+    "z": 5735,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.29999,
+    "lon": 77.260373,
+    "z": 5748,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.299984,
+    "lon": 77.260703,
+    "z": 5749,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.300598,
+    "lon": 77.261599,
+    "z": 5747,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.30121,
+    "lon": 77.262606,
+    "z": 5782,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.301636,
+    "lon": 77.263937,
+    "z": 5800,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.302076,
+    "lon": 77.2645,
+    "z": 5812,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.302508,
+    "lon": 77.265501,
+    "z": 5897,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.303118,
+    "lon": 77.266618,
+    "z": 5973,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.303112,
+    "lon": 77.266948,
+    "z": 5977,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.303552,
+    "lon": 77.26751,
+    "z": 5942,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.304334,
+    "lon": 77.269071,
+    "z": 5772,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.305114,
+    "lon": 77.270742,
+    "z": 5603,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.305984,
+    "lon": 77.272416,
+    "z": 5460,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.305978,
+    "lon": 77.272746,
+    "z": 5443,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.306418,
+    "lon": 77.273308,
+    "z": 5410,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.30685,
+    "lon": 77.27431,
+    "z": 5353,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.307372,
+    "lon": 77.275314,
+    "z": 5311,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.308076,
+    "lon": 77.276214,
+    "z": 5292,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.308139,
+    "lon": 77.277645,
+    "z": 5244,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.308112,
+    "lon": 77.279074,
+    "z": 5197,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.308083,
+    "lon": 77.280613,
+    "z": 5188,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.306885,
+    "lon": 77.282009,
+    "z": 5124,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.30668,
+    "lon": 77.283323,
+    "z": 5040,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.306565,
+    "lon": 77.284639,
+    "z": 5034,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.30672,
+    "lon": 77.285963,
+    "z": 4999,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.307512,
+    "lon": 77.286975,
+    "z": 5016,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.308304,
+    "lon": 77.287987,
+    "z": 4997,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.308661,
+    "lon": 77.288217,
+    "z": 5001,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.309381,
+    "lon": 77.288238,
+    "z": 4998,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.310192,
+    "lon": 77.28826,
+    "z": 5021,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.310456,
+    "lon": 77.288598,
+    "z": 5026,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.311351,
+    "lon": 77.288953,
+    "z": 4992,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.312059,
+    "lon": 77.289633,
+    "z": 4991,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.31278,
+    "lon": 77.289653,
+    "z": 5015,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.313312,
+    "lon": 77.290108,
+    "z": 5028,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.314279,
+    "lon": 77.291455,
+    "z": 4913,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.314264,
+    "lon": 77.292224,
+    "z": 4858,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.314528,
+    "lon": 77.292562,
+    "z": 4849,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.315069,
+    "lon": 77.292577,
+    "z": 4849,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.315513,
+    "lon": 77.29292,
+    "z": 4864,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.316569,
+    "lon": 77.294269,
+    "z": 4871,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.317625,
+    "lon": 77.295619,
+    "z": 4878,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.317703,
+    "lon": 77.296281,
+    "z": 4874,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.318319,
+    "lon": 77.297068,
+    "z": 4890,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.318843,
+    "lon": 77.297963,
+    "z": 4899,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.31883,
+    "lon": 77.298623,
+    "z": 4901,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.319182,
+    "lon": 77.299072,
+    "z": 4911,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.319176,
+    "lon": 77.299402,
+    "z": 4905,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.320054,
+    "lon": 77.300637,
+    "z": 4918,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.320211,
+    "lon": 77.301851,
+    "z": 4907,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.320737,
+    "lon": 77.302636,
+    "z": 4912,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.321441,
+    "lon": 77.303536,
+    "z": 4932,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.321426,
+    "lon": 77.304306,
+    "z": 4949,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.322216,
+    "lon": 77.305428,
+    "z": 4962,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.322294,
+    "lon": 77.30609,
+    "z": 4964,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.322901,
+    "lon": 77.307317,
+    "z": 4982,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.324133,
+    "lon": 77.308892,
+    "z": 5017,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.324296,
+    "lon": 77.309777,
+    "z": 5025,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.324638,
+    "lon": 77.310776,
+    "z": 5028,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.325342,
+    "lon": 77.311676,
+    "z": 5020,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.326046,
+    "lon": 77.312576,
+    "z": 5034,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.326123,
+    "lon": 77.313239,
+    "z": 5040,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.326651,
+    "lon": 77.313914,
+    "z": 5040,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.327074,
+    "lon": 77.315356,
+    "z": 5040,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Vorgeschobenes Basislager Nord-Terong",
+    "lat": 35.327426,
+    "lon": 77.315806,
+    "z": 5040,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.32768,
+    "lon": 77.316693,
+    "z": 5103,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.328021,
+    "lon": 77.317693,
+    "z": 5175,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.328264,
+    "lon": 77.319129,
+    "z": 5279,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.328595,
+    "lon": 77.320679,
+    "z": 5369,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.328857,
+    "lon": 77.321126,
+    "z": 5390,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.32919,
+    "lon": 77.322566,
+    "z": 5473,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.32961,
+    "lon": 77.324118,
+    "z": 5542,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.330031,
+    "lon": 77.32567,
+    "z": 5638,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.330452,
+    "lon": 77.327222,
+    "z": 5712,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.330873,
+    "lon": 77.328774,
+    "z": 5805,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.331204,
+    "lon": 77.330324,
+    "z": 5950,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.331624,
+    "lon": 77.331876,
+    "z": 6029,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.332045,
+    "lon": 77.333428,
+    "z": 5960,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.332466,
+    "lon": 77.33498,
+    "z": 5843,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.332887,
+    "lon": 77.336532,
+    "z": 5690,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.333307,
+    "lon": 77.338084,
+    "z": 5603,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.333286,
+    "lon": 77.339184,
+    "z": 5589,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.333812,
+    "lon": 77.339969,
+    "z": 5578,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.334142,
+    "lon": 77.341519,
+    "z": 5591,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.334563,
+    "lon": 77.343071,
+    "z": 5617,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.334984,
+    "lon": 77.344623,
+    "z": 5631,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.335404,
+    "lon": 77.346175,
+    "z": 5648,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.335825,
+    "lon": 77.347728,
+    "z": 5683,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.336245,
+    "lon": 77.34928,
+    "z": 5706,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.336574,
+    "lon": 77.35094,
+    "z": 5727,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.336829,
+    "lon": 77.351717,
+    "z": 5731,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.337172,
+    "lon": 77.352607,
+    "z": 5741,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.337331,
+    "lon": 77.353712,
+    "z": 5759,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.337681,
+    "lon": 77.354272,
+    "z": 5784,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.337751,
+    "lon": 77.355264,
+    "z": 5816,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.338002,
+    "lon": 77.356261,
+    "z": 5865,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.338343,
+    "lon": 77.357261,
+    "z": 5931,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Lager I unter dem Ibex-Sattel",
+    "lat": 35.338335,
+    "lon": 77.357701,
+    "z": 5960,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.338324,
+    "lon": 77.358251,
+    "z": 5977,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.338852,
+    "lon": 77.358926,
+    "z": 5995,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.339011,
+    "lon": 77.360031,
+    "z": 6023,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.339349,
+    "lon": 77.361141,
+    "z": 6067,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.339596,
+    "lon": 77.362358,
+    "z": 6146,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.340113,
+    "lon": 77.363584,
+    "z": 6227,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.340179,
+    "lon": 77.364796,
+    "z": 6306,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.340531,
+    "lon": 77.365246,
+    "z": 6325,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.340518,
+    "lon": 77.365906,
+    "z": 6347,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.340866,
+    "lon": 77.366576,
+    "z": 6382,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.341026,
+    "lon": 77.367571,
+    "z": 6275,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.341275,
+    "lon": 77.368678,
+    "z": 6187,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.341715,
+    "lon": 77.369241,
+    "z": 6112,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.342346,
+    "lon": 77.36926,
+    "z": 6075,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.342802,
+    "lon": 77.368943,
+    "z": 6067,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.34398,
+    "lon": 77.368647,
+    "z": 6065,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.345156,
+    "lon": 77.368461,
+    "z": 6077,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.345432,
+    "lon": 77.368139,
+    "z": 6083,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.346522,
+    "lon": 77.367731,
+    "z": 6123,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.34761,
+    "lon": 77.367433,
+    "z": 6187,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.348699,
+    "lon": 77.367025,
+    "z": 6328,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.349789,
+    "lon": 77.366616,
+    "z": 6535,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Lager II unter dem Hängegletscher",
+    "lat": 35.350879,
+    "lon": 77.366208,
+    "z": 6750,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Hängegletscherwand",
+    "lat": 35.351518,
+    "lon": 77.365787,
+    "z": 6900,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Lager III am scharfen Südwestgrat",
+    "lat": 35.352436,
+    "lon": 77.364933,
+    "z": 7000,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.352803,
+    "lon": 77.364614,
+    "z": 7033,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353434,
+    "lon": 77.364632,
+    "z": 7046,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353873,
+    "lon": 77.365195,
+    "z": 7098,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354392,
+    "lon": 77.366311,
+    "z": 7201,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.355008,
+    "lon": 77.367099,
+    "z": 7242,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354993,
+    "lon": 77.367869,
+    "z": 7320,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Rimo I",
+    "lat": 35.354976,
+    "lon": 77.368748,
+    "z": 7385,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_RIMO_I_ABSTIEG": [
+   {
+    "name": "Basislager am Zusammenfluss der Terong-Gletscher",
+    "lat": 35.263087,
+    "lon": 77.295618,
+    "z": 4300,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.293734,
+    "lon": 77.247774,
+    "z": 5438,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.294258,
+    "lon": 77.248668,
+    "z": 5458,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.29425,
+    "lon": 77.249108,
+    "z": 5470,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.295303,
+    "lon": 77.250676,
+    "z": 5509,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.296355,
+    "lon": 77.252245,
+    "z": 5542,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.296345,
+    "lon": 77.252794,
+    "z": 5550,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.296687,
+    "lon": 77.253793,
+    "z": 5578,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.297295,
+    "lon": 77.25502,
+    "z": 5627,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.297991,
+    "lon": 77.256359,
+    "z": 5636,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.298509,
+    "lon": 77.257583,
+    "z": 5705,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.299296,
+    "lon": 77.258924,
+    "z": 5770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.299373,
+    "lon": 77.259586,
+    "z": 5735,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.29999,
+    "lon": 77.260373,
+    "z": 5748,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.299984,
+    "lon": 77.260703,
+    "z": 5749,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.300598,
+    "lon": 77.261599,
+    "z": 5747,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.30121,
+    "lon": 77.262606,
+    "z": 5782,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.301636,
+    "lon": 77.263937,
+    "z": 5800,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.302076,
+    "lon": 77.2645,
+    "z": 5812,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.302508,
+    "lon": 77.265501,
+    "z": 5897,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.303118,
+    "lon": 77.266618,
+    "z": 5973,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.303112,
+    "lon": 77.266948,
+    "z": 5977,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.303552,
+    "lon": 77.26751,
+    "z": 5942,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.304334,
+    "lon": 77.269071,
+    "z": 5772,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.305114,
+    "lon": 77.270742,
+    "z": 5603,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.305984,
+    "lon": 77.272416,
+    "z": 5460,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.305978,
+    "lon": 77.272746,
+    "z": 5443,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.306418,
+    "lon": 77.273308,
+    "z": 5410,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.30685,
+    "lon": 77.27431,
+    "z": 5353,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.307372,
+    "lon": 77.275314,
+    "z": 5311,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.308076,
+    "lon": 77.276214,
+    "z": 5292,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.308139,
+    "lon": 77.277645,
+    "z": 5244,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.308112,
+    "lon": 77.279074,
+    "z": 5197,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.308083,
+    "lon": 77.280613,
+    "z": 5188,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.306885,
+    "lon": 77.282009,
+    "z": 5124,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.30668,
+    "lon": 77.283323,
+    "z": 5040,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.306565,
+    "lon": 77.284639,
+    "z": 5034,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.30672,
+    "lon": 77.285963,
+    "z": 4999,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.307512,
+    "lon": 77.286975,
+    "z": 5016,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.308304,
+    "lon": 77.287987,
+    "z": 4997,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.308661,
+    "lon": 77.288217,
+    "z": 5001,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.309381,
+    "lon": 77.288238,
+    "z": 4998,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.310192,
+    "lon": 77.28826,
+    "z": 5021,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.310456,
+    "lon": 77.288598,
+    "z": 5026,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.311351,
+    "lon": 77.288953,
+    "z": 4992,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.312059,
+    "lon": 77.289633,
+    "z": 4991,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.31278,
+    "lon": 77.289653,
+    "z": 5015,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.313312,
+    "lon": 77.290108,
+    "z": 5028,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.314279,
+    "lon": 77.291455,
+    "z": 4913,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.314264,
+    "lon": 77.292224,
+    "z": 4858,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.314528,
+    "lon": 77.292562,
+    "z": 4849,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.315069,
+    "lon": 77.292577,
+    "z": 4849,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.315513,
+    "lon": 77.29292,
+    "z": 4864,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.316569,
+    "lon": 77.294269,
+    "z": 4871,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.317625,
+    "lon": 77.295619,
+    "z": 4878,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.317703,
+    "lon": 77.296281,
+    "z": 4874,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.318319,
+    "lon": 77.297068,
+    "z": 4890,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.318843,
+    "lon": 77.297963,
+    "z": 4899,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.31883,
+    "lon": 77.298623,
+    "z": 4901,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.319182,
+    "lon": 77.299072,
+    "z": 4911,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.319176,
+    "lon": 77.299402,
+    "z": 4905,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.320054,
+    "lon": 77.300637,
+    "z": 4918,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.320211,
+    "lon": 77.301851,
+    "z": 4907,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.320737,
+    "lon": 77.302636,
+    "z": 4912,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.321441,
+    "lon": 77.303536,
+    "z": 4932,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.321426,
+    "lon": 77.304306,
+    "z": 4949,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.322216,
+    "lon": 77.305428,
+    "z": 4962,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.322294,
+    "lon": 77.30609,
+    "z": 4964,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.322901,
+    "lon": 77.307317,
+    "z": 4982,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.324133,
+    "lon": 77.308892,
+    "z": 5017,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.324296,
+    "lon": 77.309777,
+    "z": 5025,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.324638,
+    "lon": 77.310776,
+    "z": 5028,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.325342,
+    "lon": 77.311676,
+    "z": 5020,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.326046,
+    "lon": 77.312576,
+    "z": 5034,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.326123,
+    "lon": 77.313239,
+    "z": 5040,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.326651,
+    "lon": 77.313914,
+    "z": 5040,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.327074,
+    "lon": 77.315356,
+    "z": 5040,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Vorgeschobenes Basislager Nord-Terong",
+    "lat": 35.327426,
+    "lon": 77.315806,
+    "z": 5040,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.32768,
+    "lon": 77.316693,
+    "z": 5103,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.328021,
+    "lon": 77.317693,
+    "z": 5175,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.328264,
+    "lon": 77.319129,
+    "z": 5279,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.328595,
+    "lon": 77.320679,
+    "z": 5369,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.328857,
+    "lon": 77.321126,
+    "z": 5390,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.32919,
+    "lon": 77.322566,
+    "z": 5473,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.32961,
+    "lon": 77.324118,
+    "z": 5542,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.330031,
+    "lon": 77.32567,
+    "z": 5638,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.330452,
+    "lon": 77.327222,
+    "z": 5712,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.330873,
+    "lon": 77.328774,
+    "z": 5805,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.331204,
+    "lon": 77.330324,
+    "z": 5950,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.331624,
+    "lon": 77.331876,
+    "z": 6029,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.332045,
+    "lon": 77.333428,
+    "z": 5960,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.332466,
+    "lon": 77.33498,
+    "z": 5843,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.332887,
+    "lon": 77.336532,
+    "z": 5690,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.333307,
+    "lon": 77.338084,
+    "z": 5603,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.333286,
+    "lon": 77.339184,
+    "z": 5589,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.333812,
+    "lon": 77.339969,
+    "z": 5578,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.334142,
+    "lon": 77.341519,
+    "z": 5591,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.334563,
+    "lon": 77.343071,
+    "z": 5617,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.334984,
+    "lon": 77.344623,
+    "z": 5631,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.335404,
+    "lon": 77.346175,
+    "z": 5648,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.335825,
+    "lon": 77.347728,
+    "z": 5683,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.336245,
+    "lon": 77.34928,
+    "z": 5706,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.336574,
+    "lon": 77.35094,
+    "z": 5727,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.336829,
+    "lon": 77.351717,
+    "z": 5731,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.337172,
+    "lon": 77.352607,
+    "z": 5741,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.337331,
+    "lon": 77.353712,
+    "z": 5759,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.337681,
+    "lon": 77.354272,
+    "z": 5784,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.337751,
+    "lon": 77.355264,
+    "z": 5816,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.338002,
+    "lon": 77.356261,
+    "z": 5865,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.338343,
+    "lon": 77.357261,
+    "z": 5931,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Lager I unter dem Ibex-Sattel",
+    "lat": 35.338335,
+    "lon": 77.357701,
+    "z": 5960,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.338324,
+    "lon": 77.358251,
+    "z": 5977,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.338852,
+    "lon": 77.358926,
+    "z": 5995,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.339011,
+    "lon": 77.360031,
+    "z": 6023,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.339349,
+    "lon": 77.361141,
+    "z": 6067,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.339596,
+    "lon": 77.362358,
+    "z": 6146,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.340113,
+    "lon": 77.363584,
+    "z": 6227,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.340179,
+    "lon": 77.364796,
+    "z": 6306,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.340531,
+    "lon": 77.365246,
+    "z": 6325,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.340518,
+    "lon": 77.365906,
+    "z": 6347,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.340866,
+    "lon": 77.366576,
+    "z": 6382,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.341026,
+    "lon": 77.367571,
+    "z": 6275,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.341275,
+    "lon": 77.368678,
+    "z": 6187,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.341715,
+    "lon": 77.369241,
+    "z": 6112,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.342346,
+    "lon": 77.36926,
+    "z": 6075,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.342802,
+    "lon": 77.368943,
+    "z": 6067,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.34398,
+    "lon": 77.368647,
+    "z": 6065,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.345156,
+    "lon": 77.368461,
+    "z": 6077,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.345432,
+    "lon": 77.368139,
+    "z": 6083,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.346522,
+    "lon": 77.367731,
+    "z": 6123,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.34761,
+    "lon": 77.367433,
+    "z": 6187,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.348699,
+    "lon": 77.367025,
+    "z": 6328,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.349789,
+    "lon": 77.366616,
+    "z": 6535,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Lager II unter dem Hängegletscher",
+    "lat": 35.350879,
+    "lon": 77.366208,
+    "z": 6750,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Hängegletscherwand",
+    "lat": 35.351518,
+    "lon": 77.365787,
+    "z": 6900,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Lager III am scharfen Südwestgrat",
+    "lat": 35.352436,
+    "lon": 77.364933,
+    "z": 7000,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.352803,
+    "lon": 77.364614,
+    "z": 7033,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353434,
+    "lon": 77.364632,
+    "z": 7046,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353873,
+    "lon": 77.365195,
+    "z": 7098,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354392,
+    "lon": 77.366311,
+    "z": 7201,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.355008,
+    "lon": 77.367099,
+    "z": 7242,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354993,
+    "lon": 77.367869,
+    "z": 7320,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Rimo I",
+    "lat": 35.354976,
+    "lon": 77.368748,
+    "z": 7385,
+    "genau": "geschätzt"
+   }
+  ],
+  "ROUTE_RIMO_I_SOUTHWEST_RIDGE_INDO_BRITISH_ATTEMPT_1985": [
+   {
+    "name": "Vorgeschobenes Basislager Nord-Terong",
+    "lat": 35.327426,
+    "lon": 77.315806,
+    "z": 5040,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.32804,
+    "lon": 77.316703,
+    "z": 5117,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.328761,
+    "lon": 77.316724,
+    "z": 5172,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.328937,
+    "lon": 77.316949,
+    "z": 5190,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.328916,
+    "lon": 77.318048,
+    "z": 5242,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.330057,
+    "lon": 77.319621,
+    "z": 5292,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.330579,
+    "lon": 77.320626,
+    "z": 5315,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.331191,
+    "lon": 77.321633,
+    "z": 5337,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.331184,
+    "lon": 77.321963,
+    "z": 5353,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.331536,
+    "lon": 77.322413,
+    "z": 5378,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.331522,
+    "lon": 77.323183,
+    "z": 5421,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.331693,
+    "lon": 77.323628,
+    "z": 5444,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.332221,
+    "lon": 77.324303,
+    "z": 5470,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.332215,
+    "lon": 77.324633,
+    "z": 5492,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.332655,
+    "lon": 77.325195,
+    "z": 5497,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.332734,
+    "lon": 77.325747,
+    "z": 5520,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.333438,
+    "lon": 77.326648,
+    "z": 5592,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.333423,
+    "lon": 77.327417,
+    "z": 5639,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.333586,
+    "lon": 77.328302,
+    "z": 5684,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.334818,
+    "lon": 77.329877,
+    "z": 5700,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.335059,
+    "lon": 77.331424,
+    "z": 5692,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.334862,
+    "lon": 77.332299,
+    "z": 5695,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.334482,
+    "lon": 77.333278,
+    "z": 5697,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.33501,
+    "lon": 77.333953,
+    "z": 5561,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.334995,
+    "lon": 77.334723,
+    "z": 5522,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.335611,
+    "lon": 77.335511,
+    "z": 5494,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.336315,
+    "lon": 77.336411,
+    "z": 5499,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.336308,
+    "lon": 77.336741,
+    "z": 5503,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.336572,
+    "lon": 77.337078,
+    "z": 5503,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.336555,
+    "lon": 77.337958,
+    "z": 5506,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.336536,
+    "lon": 77.338948,
+    "z": 5519,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.336701,
+    "lon": 77.339722,
+    "z": 5531,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.337493,
+    "lon": 77.340735,
+    "z": 5571,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.338372,
+    "lon": 77.341861,
+    "z": 5615,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.339183,
+    "lon": 77.341884,
+    "z": 5659,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.339996,
+    "lon": 77.341798,
+    "z": 5700,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.340786,
+    "lon": 77.342921,
+    "z": 5700,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.340852,
+    "lon": 77.344133,
+    "z": 5700,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.341292,
+    "lon": 77.344695,
+    "z": 5699,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.341653,
+    "lon": 77.344706,
+    "z": 5656,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.342444,
+    "lon": 77.345719,
+    "z": 5629,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.342783,
+    "lon": 77.346829,
+    "z": 5632,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.343399,
+    "lon": 77.347617,
+    "z": 5650,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.343388,
+    "lon": 77.348167,
+    "z": 5667,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Zustieg zum Südwestgrat",
+    "lat": 35.344092,
+    "lon": 77.349067,
+    "z": 5700,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.344798,
+    "lon": 77.349858,
+    "z": 5731,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.345424,
+    "lon": 77.350096,
+    "z": 5774,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.34604,
+    "lon": 77.350884,
+    "z": 5848,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.346108,
+    "lon": 77.351986,
+    "z": 5854,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.346636,
+    "lon": 77.352662,
+    "z": 5867,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.346889,
+    "lon": 77.353549,
+    "z": 5902,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.346784,
+    "lon": 77.354316,
+    "z": 5931,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.346587,
+    "lon": 77.355191,
+    "z": 5957,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.347115,
+    "lon": 77.355866,
+    "z": 6049,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.346999,
+    "lon": 77.357183,
+    "z": 6111,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.34779,
+    "lon": 77.358196,
+    "z": 6256,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Südwestgrat Mitte",
+    "lat": 35.347681,
+    "lon": 77.359183,
+    "z": 6300,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.348129,
+    "lon": 77.359306,
+    "z": 6372,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.348835,
+    "lon": 77.360097,
+    "z": 6493,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.349646,
+    "lon": 77.360121,
+    "z": 6604,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.350457,
+    "lon": 77.360144,
+    "z": 6700,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.351094,
+    "lon": 77.359833,
+    "z": 6700,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.351634,
+    "lon": 77.359848,
+    "z": 6699,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Südwestgrat oben",
+    "lat": 35.35287,
+    "lon": 77.361205,
+    "z": 6700,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.352228,
+    "lon": 77.361736,
+    "z": 6820,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.35222,
+    "lon": 77.362176,
+    "z": 6850,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353101,
+    "lon": 77.363192,
+    "z": 6850,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353985,
+    "lon": 77.364098,
+    "z": 6850,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Umkehrpunkt am Grat",
+    "lat": 35.35506,
+    "lon": 77.364459,
+    "z": 6850,
+    "genau": "geschätzt"
+   }
+  ],
+  "ROUTE_RIMO_I_SOUTHWEST_SPUR": [
+   {
+    "name": "Vorgeschobenes Basislager Nord-Terong",
+    "lat": 35.327426,
+    "lon": 77.315806,
+    "z": 5040,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.32804,
+    "lon": 77.316703,
+    "z": 5117,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.328761,
+    "lon": 77.316724,
+    "z": 5172,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.328937,
+    "lon": 77.316949,
+    "z": 5190,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.328918,
+    "lon": 77.317938,
+    "z": 5237,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.329972,
+    "lon": 77.319398,
+    "z": 5284,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.330508,
+    "lon": 77.319634,
+    "z": 5283,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.331742,
+    "lon": 77.321099,
+    "z": 5300,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.332978,
+    "lon": 77.322454,
+    "z": 5335,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.333139,
+    "lon": 77.323449,
+    "z": 5385,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.334195,
+    "lon": 77.324799,
+    "z": 5444,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.335338,
+    "lon": 77.326262,
+    "z": 5501,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.336484,
+    "lon": 77.327615,
+    "z": 5573,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.33763,
+    "lon": 77.328968,
+    "z": 5371,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.338774,
+    "lon": 77.330431,
+    "z": 5352,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.339737,
+    "lon": 77.331889,
+    "z": 5366,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.340881,
+    "lon": 77.333352,
+    "z": 5369,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.342024,
+    "lon": 77.334815,
+    "z": 5375,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.343168,
+    "lon": 77.336278,
+    "z": 5423,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.343162,
+    "lon": 77.336608,
+    "z": 5437,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.343775,
+    "lon": 77.337506,
+    "z": 5467,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.343767,
+    "lon": 77.337946,
+    "z": 5481,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.344471,
+    "lon": 77.338846,
+    "z": 5517,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß des Südwestsporns",
+    "lat": 35.345013,
+    "lon": 77.338752,
+    "z": 5600,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.346094,
+    "lon": 77.338783,
+    "z": 5707,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.346354,
+    "lon": 77.339341,
+    "z": 5764,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.34759,
+    "lon": 77.340697,
+    "z": 5933,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.348401,
+    "lon": 77.34072,
+    "z": 5946,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.348656,
+    "lon": 77.341498,
+    "z": 5947,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.349096,
+    "lon": 77.34206,
+    "z": 5994,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.349808,
+    "lon": 77.342521,
+    "z": 5991,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.350168,
+    "lon": 77.342531,
+    "z": 5951,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.35087,
+    "lon": 77.343542,
+    "z": 5971,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.351571,
+    "lon": 77.344553,
+    "z": 5981,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.352003,
+    "lon": 77.345555,
+    "z": 5982,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.352524,
+    "lon": 77.346561,
+    "z": 5931,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.352498,
+    "lon": 77.34788,
+    "z": 5969,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.352383,
+    "lon": 77.349197,
+    "z": 6000,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.352554,
+    "lon": 77.349642,
+    "z": 6000,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.35326,
+    "lon": 77.350433,
+    "z": 5970,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353054,
+    "lon": 77.351747,
+    "z": 5996,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353213,
+    "lon": 77.352852,
+    "z": 5978,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353029,
+    "lon": 77.353067,
+    "z": 6000,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353016,
+    "lon": 77.353727,
+    "z": 6000,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Südwestsporn unten",
+    "lat": 35.353277,
+    "lon": 77.354175,
+    "z": 6000,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.353434,
+    "lon": 77.355389,
+    "z": 6004,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353588,
+    "lon": 77.356714,
+    "z": 6047,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353745,
+    "lon": 77.357929,
+    "z": 6105,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.35399,
+    "lon": 77.359257,
+    "z": 6214,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.35397,
+    "lon": 77.360246,
+    "z": 6317,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Südwestsporn oben",
+    "lat": 35.353693,
+    "lon": 77.360568,
+    "z": 6500,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.353241,
+    "lon": 77.360665,
+    "z": 6584,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.352318,
+    "lon": 77.361739,
+    "z": 6809,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.352308,
+    "lon": 77.362289,
+    "z": 6850,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353013,
+    "lon": 77.363079,
+    "z": 6850,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353719,
+    "lon": 77.36387,
+    "z": 6850,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Höchster Punkt 1985",
+    "lat": 35.354343,
+    "lon": 77.364218,
+    "z": 6850,
+    "genau": "geschätzt"
+   }
+  ],
+  "ROUTE_RIMO_I_EASTERN_APPROACH_INDO_AUSTRALIAN_ATTEMPT_1986": [
+   {
+    "name": "Süd-Rimo-Gletscher",
+    "lat": 35.352766,
+    "lon": 77.425569,
+    "z": 5500,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.352793,
+    "lon": 77.424249,
+    "z": 5509,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.352909,
+    "lon": 77.422933,
+    "z": 5512,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353026,
+    "lon": 77.421616,
+    "z": 5515,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353142,
+    "lon": 77.420299,
+    "z": 5522,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353259,
+    "lon": 77.418982,
+    "z": 5536,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353281,
+    "lon": 77.417882,
+    "z": 5551,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353305,
+    "lon": 77.416673,
+    "z": 5570,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353329,
+    "lon": 77.415463,
+    "z": 5580,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353514,
+    "lon": 77.415249,
+    "z": 5583,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.35354,
+    "lon": 77.413929,
+    "z": 5588,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353659,
+    "lon": 77.412502,
+    "z": 5593,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353775,
+    "lon": 77.411185,
+    "z": 5596,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353804,
+    "lon": 77.409756,
+    "z": 5596,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.35392,
+    "lon": 77.408439,
+    "z": 5597,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354039,
+    "lon": 77.407012,
+    "z": 5606,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354224,
+    "lon": 77.406797,
+    "z": 5606,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354252,
+    "lon": 77.405368,
+    "z": 5650,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354283,
+    "lon": 77.403828,
+    "z": 5698,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354311,
+    "lon": 77.402399,
+    "z": 5757,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gletscherbecken Ost",
+    "lat": 35.354342,
+    "lon": 77.400859,
+    "z": 5800,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.354447,
+    "lon": 77.400092,
+    "z": 5812,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354645,
+    "lon": 77.399218,
+    "z": 5823,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354673,
+    "lon": 77.397788,
+    "z": 5825,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354704,
+    "lon": 77.396248,
+    "z": 5835,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354732,
+    "lon": 77.394819,
+    "z": 5862,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354853,
+    "lon": 77.393282,
+    "z": 5885,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354881,
+    "lon": 77.391852,
+    "z": 5918,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.355001,
+    "lon": 77.390315,
+    "z": 5992,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354562,
+    "lon": 77.389752,
+    "z": 6018,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354202,
+    "lon": 77.389742,
+    "z": 6034,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354026,
+    "lon": 77.389517,
+    "z": 6060,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Wandfuß Ost",
+    "lat": 35.354225,
+    "lon": 77.388532,
+    "z": 6150,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.354434,
+    "lon": 77.387108,
+    "z": 6271,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354458,
+    "lon": 77.385898,
+    "z": 6367,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354574,
+    "lon": 77.384581,
+    "z": 6437,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354947,
+    "lon": 77.383932,
+    "z": 6445,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354963,
+    "lon": 77.383162,
+    "z": 6482,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.35516,
+    "lon": 77.382288,
+    "z": 6487,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.35563,
+    "lon": 77.381311,
+    "z": 6500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Höhe der Ostflanke 1986",
+    "lat": 35.35601,
+    "lon": 77.380332,
+    "z": 6500,
+    "genau": "geschätzt"
+   }
+  ],
+  "ROUTE_RIMO_I_EAST_APPROACH": [
+   {
+    "name": "Süd-Rimo-Gletscher",
+    "lat": 35.352766,
+    "lon": 77.425569,
+    "z": 5500,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.353336,
+    "lon": 77.424156,
+    "z": 5512,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353907,
+    "lon": 77.422632,
+    "z": 5520,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.353918,
+    "lon": 77.422082,
+    "z": 5520,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354665,
+    "lon": 77.420784,
+    "z": 5532,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.354676,
+    "lon": 77.420235,
+    "z": 5534,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.355138,
+    "lon": 77.419698,
+    "z": 5544,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.355146,
+    "lon": 77.419258,
+    "z": 5549,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.355423,
+    "lon": 77.418936,
+    "z": 5556,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.355434,
+    "lon": 77.418387,
+    "z": 5564,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.356094,
+    "lon": 77.416976,
+    "z": 5586,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.356102,
+    "lon": 77.416536,
+    "z": 5590,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.356379,
+    "lon": 77.416214,
+    "z": 5594,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.356667,
+    "lon": 77.415342,
+    "z": 5601,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.356957,
+    "lon": 77.414361,
+    "z": 5607,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.357326,
+    "lon": 77.413932,
+    "z": 5611,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.357612,
+    "lon": 77.41317,
+    "z": 5615,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.357623,
+    "lon": 77.41262,
+    "z": 5615,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.3579,
+    "lon": 77.412298,
+    "z": 5619,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.357909,
+    "lon": 77.411858,
+    "z": 5621,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.358566,
+    "lon": 77.410557,
+    "z": 5640,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.358574,
+    "lon": 77.410118,
+    "z": 5644,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.359315,
+    "lon": 77.409149,
+    "z": 5665,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.3596,
+    "lon": 77.408387,
+    "z": 5676,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.359614,
+    "lon": 77.407728,
+    "z": 5684,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.359983,
+    "lon": 77.407298,
+    "z": 5693,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.359996,
+    "lon": 77.406639,
+    "z": 5701,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.360371,
+    "lon": 77.405879,
+    "z": 5710,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.360393,
+    "lon": 77.40478,
+    "z": 5724,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.360855,
+    "lon": 77.404243,
+    "z": 5728,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.36096,
+    "lon": 77.403476,
+    "z": 5735,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.361426,
+    "lon": 77.40272,
+    "z": 5741,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.361804,
+    "lon": 77.40185,
+    "z": 5748,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.361911,
+    "lon": 77.400973,
+    "z": 5756,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.362281,
+    "lon": 77.400544,
+    "z": 5762,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.362573,
+    "lon": 77.399452,
+    "z": 5774,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.362955,
+    "lon": 77.398363,
+    "z": 5791,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.363247,
+    "lon": 77.397271,
+    "z": 5809,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.364084,
+    "lon": 77.395976,
+    "z": 5831,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.364288,
+    "lon": 77.394771,
+    "z": 5840,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.364749,
+    "lon": 77.394234,
+    "z": 5845,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.36487,
+    "lon": 77.392697,
+    "z": 5850,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.364903,
+    "lon": 77.391048,
+    "z": 5855,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.364933,
+    "lon": 77.389508,
+    "z": 5865,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.364966,
+    "lon": 77.387858,
+    "z": 5892,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Becken im Nordosten",
+    "lat": 35.364792,
+    "lon": 77.387523,
+    "z": 5900,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.364812,
+    "lon": 77.386533,
+    "z": 5917,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.364831,
+    "lon": 77.385543,
+    "z": 5937,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.364568,
+    "lon": 77.385205,
+    "z": 5941,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.364503,
+    "lon": 77.383883,
+    "z": 5976,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.363807,
+    "lon": 77.382652,
+    "z": 5994,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.363817,
+    "lon": 77.382102,
+    "z": 6005,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.363026,
+    "lon": 77.381088,
+    "z": 6023,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.363052,
+    "lon": 77.379769,
+    "z": 6107,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.363078,
+    "lon": 77.378449,
+    "z": 6183,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.362647,
+    "lon": 77.377446,
+    "z": 6251,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.362671,
+    "lon": 77.376236,
+    "z": 6295,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß des Nordostsporns",
+    "lat": 35.362695,
+    "lon": 77.375026,
+    "z": 6400,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 35.362163,
+    "lon": 77.374571,
+    "z": 6560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 35.361712,
+    "lon": 77.374557,
+    "z": 6637,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Umkehrpunkt Nordost",
+    "lat": 35.361431,
+    "lon": 77.375099,
+    "z": 6650,
+    "genau": "geschätzt"
+   }
+  ]
+ },
+ "orte": {}
+}

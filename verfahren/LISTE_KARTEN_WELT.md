@@ -354,7 +354,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 |---|---|---|---|---|
 | [ ] | 2.3 Masherbrum Mountains, K7 | 2 | 209 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 2.4 Siachen Muztagh, Saltoro Kangri | 7 | 1466 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
-| [ ] | 2.5 Siachen Muztagh, Rimo I | 1 | 357 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
+| [x] | 2.5 Siachen Muztagh, Rimo I | 1 | 357 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 87.1 Ala Archa / Kyrgyz Ala-Too | 3 | 154 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 88.1 Transili-Alatau | 2 | 299 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 105.1 Garhwal Himalaya, Meru Peak | 12 | 1208 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
