@@ -22,6 +22,7 @@ Läuft seit dem 24.12.2026, 22:21 Uhr. Eine Zeile je Karte, laufend ergänzt.
 | 280.1 Costa Rica, Irazú | 106 km² | 21.915 | 2, 2 | 6,4 | ja, ja | Gipfel in der Kartenliste 375 m daneben, berichtigt |
 | 283.1 Guatemala, Tajumulco | 108 km² | 33.912 | 3, 2 | 8,7 | ja, ja | Gipfel in der Kartenliste 1,2 km daneben, berichtigt |
 | 223.1 Ojos del Salado | 1.618 km² | 77.505 | 36, 10 | 18,4 | ja, ja | Refugio Tejos 0,9 km daneben |
+| 225.1 Monte Pissis | 901 km² | 42.058 | 15, 4 | 18,2 | ja, ja | keine falsch, eine zum Nachsehen (Westflanke am Bonete Chico) |
 
 ## Annahmen je Karte
 
@@ -43,6 +44,7 @@ Läuft seit dem 24.12.2026, 22:21 Uhr. Eine Zeile je Karte, laufend ergänzt.
 - **280.1 Irazú.** Baumgrenze 3.300 m geschätzt, kahl nur an den Kratern, beide Kraterseen drin.
 - **283.1 Tajumulco.** Baumgrenze 3.950 m, kahl nur der Gipfelkegel.
 - **223.1 Ojos del Salado.** Größer als in der Liste, sonst fiel der Tres Cruces Sur heraus. Raster 10 m, Schneegrenze 6.300 m geschätzt. Gletscher 42,8 km² (Archiv 51,8), wohl eher zu groß, weil im Bild Schnee liegt.
+- **225.1 Monte Pissis.** Doppelt so groß wie in der Liste, weil der Bonete Chico 30 km südlich mit drin ist. Kein Wald, Schneegrenze 6.000 m geschätzt.
 
 ## Hängt
 
@@ -61,3 +63,12 @@ Der Vorschlag ist jeweils schon gebaut.
 - 279.1: Der tätige Volcán de Colima liegt knapp südlich außerhalb, weil er in der Recherche keine Route hat. Vorschlag: so lassen.
 - 279.1: Bei La Joya passen Recherche (nordöstlich) und Normalweg (Südosten) nicht ganz zusammen. Vorschlag: später an der Landkarte nachsehen.
 - 223.1: Gletscher später mit einem schneefreien Bild nachmessen? Vorschlag: ja, bei der nächsten Runde.
+- 225.1: Die Westflanke am Bonete Chico liegt laut Prüfung eher südwestlich. Vorschlag: so lassen, bis eine genauere Quelle da ist.
+
+## Alte Karten berichtigt
+
+| Karte | Ergebnis |
+|---|---|
+| Cotopaxi | Höhen vollständig, keine falschen Lagen, nichts zu ändern. |
+| Denali | Höhen vollständig. Silverthrone Col lag 1 km daneben und 108 m zu hoch, jetzt auf dem Sattel der Landkarte (3.235 m). Drei Routen laufen dort durch. Karte neu im Kartenprojekt, beide Prüfungen ja. |
+| Mount Russell, Mount Deborah | Höhen vollständig, keine falschen Lagen, nichts zu ändern. |
