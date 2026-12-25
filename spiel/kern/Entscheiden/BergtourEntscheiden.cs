@@ -100,7 +100,9 @@ public sealed partial class Bergtour
         var weg = g.Weg; var plan = g.Plan; int ab = g.Stelle; var energie = leute.Select(l => l.Koerper.Energie).ToArray();
         var (_, dunkel) = V.Hell(jetzt); bool nacht = V.Lage(g.Feld, jetzt).Dunkel; int fehl = 0; foreach (var s in g.Seile) fehl = Math.Max(fehl, s.Fehlversuche);
 
-        void Dazu(Wahl w, Func<int, Moeglichkeit> je, int? feld = null) { bool keine = KeineRettung(feld ?? g.Feld); b.Wahlen.Add(w); b.Je.Add(Enumerable.Range(0, n).Select(i => je(i) with { KeineRettung = keine }).ToArray()); }
+        // Der Kränkste zählt, auch wenn er schon ein Ödem hat. Bleiben sie dort, wo es bis morgen besser wird, macht es nichts
+        int krankster = 0; bool krankHier = false; if (!_amAusgangspunkt) for (int i = 0; i < n; i++) { int s = Koerperregeln.HatOedem(leute[i].Koerper) ? 3 : b.Personen[i].Hoehenkrank; if (s == 0) continue; krankster = Math.Max(krankster, s); krankHier |= s == 3 || Oben(i, 24) >= s; }
+        void Dazu(Wahl w, Func<int, Moeglichkeit> je, int? feld = null) { bool keine = KeineRettung(feld ?? g.Feld), bleibt = w.Was is Was.Biwak or Was.Pause or Was.Warten; int krank = w.Was != Was.Umkehren && (bleibt ? krankHier : !g.Abwaerts) ? krankster : 0; b.Wahlen.Add(w); b.Je.Add(Enumerable.Range(0, n).Select(i => je(i) with { KeineRettung = keine, KrankOben = krank }).ToArray()); }
         (int Seil, int Platz) Wo(int i) { for (int s = 0; s < b.Seile.Count; s++) { int p = Array.IndexOf(b.Seile[s], leute[i]); if (p >= 0) return (s, p); } return (0, 0); }
         // So viele Nächte bis sechs Uhr früh liegen in dieser Zeit, und so krank macht die Höhe hier bis dahin
         int Oben(int i, double stunden) => _amAusgangspunkt ? 0 : (int)_k.KrankNach(leute[i].Koerper, _g.Z[g.Feld], DateOnly.FromDateTime(jetzt.AddHours(stunden - 6)).DayNumber - DateOnly.FromDateTime(jetzt.AddHours(-6)).DayNumber, leute[i].Koerper.Flasche);

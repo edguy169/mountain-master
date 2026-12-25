@@ -2,7 +2,7 @@
  "_": "Zahlen für Lawine, Eisschlag, Steinschlag, Spalten, Wechten und Verschüttung (S3.5). Gelesen von spiel/kern/Gefahren. Wie oft an einem Feld etwas kommt, steht in der Karte und nie hier. Was mit ANNAHME beginnt, steht nicht im Konzept und ist im Bericht S3a als Frage aufgeführt.",
  "lawine": {
   "_": "P101, je Stufe ruhig, mäßig, groß, sehr groß",
-  "ausgeloest_je_querung": [0.00005, 0.0002, 0.001, 0.005],
+  "ausgeloest_je_querung": [0.00001, 0.00005, 0.001, 0.005],
   "von_selbst_je_tag": [0.00001, 0.0001, 0.001, 0.01],
   "hang_m": 280,
   "steilheit_mal": [[0, 0], [30, 0.25], [35, 1], [40, 2], [50, 0.5]],
@@ -53,7 +53,7 @@
   "je_100_m": [0.0002, 0.0006666666666666666, 0.002],
   "erkannt_oder_spur_mal": 0.1,
   "zustand_mal": [0.3333333333333333, 2, 2, 5],
-  "von_selbst_je_tag": [0.0001, 0.005, 0.01, 0.1],
+  "von_selbst_je_tag": [0.0001, 0.002, 0.003, 0.01],
   "von_selbst_groesse_mal": [0, 0.3333333333333333, 1],
   "warme_tage": 2,
   "_warme_tage": "Mehrere warme Tage am Stück. ANNAHME: ab zwei",

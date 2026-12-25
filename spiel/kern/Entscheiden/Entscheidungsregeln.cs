@@ -72,7 +72,7 @@ public sealed class Entscheidungsregeln
     public double KleinsteChance => _chance[^1].Ab;
     public double VermisstNachStunden { get; }
 
-    private readonly double[] _ziel, _rettung, _rettungAbzugZiel, _rettungAbzugNaehe, _rettungGering, _wetter, _verletzung, _kaelte, _hoehe, _andere, _faktorVerletzung;
+    private readonly double[] _ziel, _rettung, _rettungAbzugZiel, _rettungAbzugNaehe, _rettungGering, _wetter, _verletzung, _kaelte, _hoehe, _hoeheOben, _andere, _faktorVerletzung;
     private readonly (double Ab, double Punkte)[] _chance, _rueckweg, _faktorEnergie, _faktorVerfassung, _stimmeEnergie;
     private readonly Dictionary<Wesen, double> _grenze, _umstimmen, _helfen, _helfenNah, _mitgehen;
     private readonly double _spanneVon, _spanneBis;
@@ -108,7 +108,7 @@ public sealed class Entscheidungsregeln
         string[] nah = { "fremder", "bekannter", "team", "freund", "eng" };
         _rettung = Namen(d.GetProperty("rettung"), nah); _rettungAbzugNaehe = Namen(d.GetProperty("rettung_abzug_naehe"), nah); _rettungGering = Namen(d.GetProperty("rettung_geringe_aussicht"), nah);
         _rettungAbzugZiel = Namen(d.GetProperty("rettung_abzug_ziel"), "training", "normal", "gross", "traum");
-        _wetter = Namen(d.GetProperty("wetter"), Wetternamen); _verletzung = L(d.GetProperty("verletzung")); _kaelte = L(d.GetProperty("kaelte")); _hoehe = L(d.GetProperty("hoehe")); _andere = L(d.GetProperty("andere")); _faktorVerletzung = L(d.GetProperty("faktor_verletzung"));
+        _wetter = Namen(d.GetProperty("wetter"), Wetternamen); _verletzung = L(d.GetProperty("verletzung")); _kaelte = L(d.GetProperty("kaelte")); _hoehe = L(d.GetProperty("hoehe")); _hoeheOben = L(d.GetProperty("hoehe_oben")); _andere = L(d.GetProperty("andere")); _faktorVerletzung = L(d.GetProperty("faktor_verletzung"));
         _chance = T(d.GetProperty("chance_stufen")); _rueckweg = T(d.GetProperty("rueckweg")); _faktorEnergie = T(d.GetProperty("faktor_energie")); _faktorVerfassung = T(d.GetProperty("faktor_verfassung")); _stimmeEnergie = T(d.GetProperty("stimme_energie"));
         RueckwegSicherNicht = _rueckweg[^1].Ab;
         var a = d.GetProperty("abstand"); AbstandNormal = Z(a, "normal"); AbstandEntschlossen = Z(a, "entschlossen"); AbstandUnentschlossen = Z(a, "unentschlossen");
@@ -146,6 +146,8 @@ public sealed class Entscheidungsregeln
     public double Verletzung(int stufe) => _verletzung[stufe];
     public double Kaelte(int stufe) => _kaelte[stufe];
     public double Hoehe(int stufe) => _hoehe[stufe];
+    /// <summary>So viel kommt dazu, wenn einer höhenkrank ist und sie oben bleiben oder weiter hinauf gehen.</summary>
+    public double HoeheOben(int stufe) => _hoeheOben[stufe];
     public double Andere(int stufe) => _andere[Math.Min(3, stufe)];
     /// <summary>Wer fertig ist, dem kommt alles schlimmer vor.</summary>
     public double Schlimmer(double energie, double verfassung, int verletzt) => 1 + Ab(_faktorEnergie, energie) + Ab(_faktorVerfassung, verfassung) + _faktorVerletzung[verletzt];

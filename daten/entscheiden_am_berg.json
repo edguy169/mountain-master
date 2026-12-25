@@ -48,6 +48,8 @@
  "verletzung": [0, 4, 12, 24, 24],
  "kaelte": [0, 8, 20, 36],
  "hoehe": [0, 8, 16, 25],
+ "_hoehe_oben": "ANNAHME (EICHEN-B): Wer höhenkrank ist, geht nicht höher, ab 46 hinunter und ab 72 sofort, auch nachts (Tabelle im Basislager und P175). So viel kommt dazu, wenn der Kränkste der Gruppe damit oben bleibt oder weiter hinauf geht",
+ "hoehe_oben": [0, 6, 20, 45],
  "andere": [0, 3, 6, 11],
  "vorrat_knapp": 6,
  "weg_weit": 5,
@@ -268,5 +270,5 @@
  "rueckweg_unbekannt_mal": 1.6,
  "umweg_hoechstens_mal": 3,
  "_sitzt_fest_ab": "ANNAHME (EICHEN-B): Trifft es bei allem, was sie noch tun können, jemanden mit dieser Chance, bleiben sie sitzen und rufen Hilfe",
- "sitzt_fest_ab": 0.5
+ "sitzt_fest_ab": 0.25
 }
