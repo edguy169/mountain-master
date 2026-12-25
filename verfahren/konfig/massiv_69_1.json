@@ -27,7 +27,7 @@
  "hauptwind_grad": 284,
  "gestein": {
   "standard": "Kalk",
-  "fest": 2,
+  "fest": 0,
   "flaechen": []
  },
  "gipfel": [
@@ -1445,6 +1445,8 @@
   "Torre Cerredo, Westwand. Mala Tierra liegt von vorn gesehen links, Nómadas rechts daneben, weil der Name des Einstiegs links sagt. Der Verlauf ist in der Recherche nicht gefunden, also geschätzt. Später nachsehen.",
   "Der Normalweg der Torre Cerredo folgt dem Pfad der Landkarte über die Ostseite. Horcada Arenera und Jou de Cerredo stehen auf der Lage der Landkarte, die Recherche lag bis 1,5 km daneben.",
   "Satellitenbild aus sechs von Hand gewählten Sommeraufnahmen, weil die selbst gewählten nur die Westhälfte zeigten.",
-  "Schneegrenze 3.300 m ist geschätzt, es gibt dort kein dauerhaftes Eis ausser einem Rest im Jou Negro."
- ]
+  "Schneegrenze 3.300 m ist geschätzt, es gibt dort kein dauerhaftes Eis ausser einem Rest im Jou Negro.",
+  "Festigkeit des Gesteins am 25.12.2026 an die Recherche angeglichen und neu gebaut (Version 2)."
+ ],
+ "version": 2
 }
