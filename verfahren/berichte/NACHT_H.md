@@ -33,6 +33,7 @@ Bisher keine.
 - 214.1 Roraima: Höhe von Wandfuß und Hang im Norden und Osten. Die freien Höhen zeigen das Plateau 440 m zu niedrig, es ist nach Satellitenbild und bekannten Höhen geformt.
 - 103.1 Cederberg: fünf Kletterrouten am linken Ende der Tafelbergwand laufen an einem Punkt zusammen. Genauer Verlauf fehlt in der Recherche. Gehört zu den Knicken, die am Ende in einem Rutsch geprüft werden.
 - 98.1 Mont-aux-Sources: Lage und Höhe der Eastern Buttress sind geschätzt (3.009 m). Die Nadel Devil's Tooth steht nur als Name da. Die Querung der Park-Ross-Variante ist zackig.
+- 171.1 Smith Rock: Überhänge und Höhlen am Monkey Face (Bohn Street, Mundhöhle, Westhöhle), Verlauf von Astro Monkey. Gipfelhöhe laut Laserscan 1.000 m, laut Landkarte 1.036 m.
 
 ## Alte Karte Wadi Rum
 

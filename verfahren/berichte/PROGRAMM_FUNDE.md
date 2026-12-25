@@ -76,3 +76,7 @@ Vorschlag nach der Nacht: Liegt der gefundene Wandpunkt am oberen Rand des Netze
 - **Rücken nach der Himmelsrichtung trifft auch Zustiege (Liste G, 25.12.2026, nicht geändert).** Am Forbidden Peak kamen Zustiegspunkte auf die falsche Bergseite. Vorschlag: nur Punkte ab Wandfuß oder Gratbeginn rücken. Umgehung: `"richtung_selbst": false`.
 
 - **Handgesetzte Lager werden verschoben (Liste O, 25.12.2026, nicht geändert).** `wegpunkte.py` ab Zeile 84, `richtung_selbst` verschiebt auch Lager und übergeht `wegpunkte_korrektur`. Vorschlag: Lager und Punkte von Hand auslassen. Umgehung: `richtung_selbst` auf false.
+
+- **Klettergarten, runder Turm: Naht wölbt sich mit (Liste H, 25.12.2026, nicht geändert).** `klettergarten.py`, `routen()`. Bei `rund` liegen dann Randpunkte neben dem Gelände. Vorschlag: Wölbung an der ersten und letzten Säule auf null. Umgehung: offener Ring mit gleichem Anfang und Ende, `gelaende_heben` false.
+
+- **Bilder aus `kletter.py` bleiben schwarz (Liste H, 25.12.2026, nicht geändert).** `foto()`, vor der Aufnahme `MM.bild()` abwarten.
