@@ -37,6 +37,8 @@ Bisher keine.
 - 103.1 Cederberg: fünf Kletterrouten am linken Ende der Tafelbergwand laufen an einem Punkt zusammen. Genauer Verlauf fehlt in der Recherche. Gehört zu den Knicken, die am Ende in einem Rutsch geprüft werden.
 - 98.1 Mont-aux-Sources: Lage und Höhe der Eastern Buttress sind geschätzt (3.009 m). Die Nadel Devil's Tooth steht nur als Name da. Die Querung der Park-Ross-Variante ist zackig.
 - 171.1 Smith Rock: Überhänge und Höhlen am Monkey Face (Bohn Street, Mundhöhle, Westhöhle), Verlauf von Astro Monkey. Gipfelhöhe laut Laserscan 1.000 m, laut Landkarte 1.036 m.
+- 100.1 Champagne Castle: Der Monk's Cowl ist nachgeformt und wirkt zu breit und oben zu flach, der Sterkhorn zu rund. South Gully und South East Ridge meldet die Prüfung als falsche Seite, sie liegen aber dort, wo die Recherche sie beschreibt.
+- 186.1 Hell's Gate: Höhe und Grundriss von Fischer's Tower (Recherche rund 40 m), Seite von Recompense, Compensation und The Groove. Der Pfeiler Fischer's Cliff ist nicht nachgebaut.
 
 ## Alte Karte Wadi Rum
 

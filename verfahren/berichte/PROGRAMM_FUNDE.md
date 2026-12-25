@@ -80,3 +80,5 @@ Vorschlag nach der Nacht: Liegt der gefundene Wandpunkt am oberen Rand des Netze
 - **Klettergarten, runder Turm: Naht wölbt sich mit (Liste H, 25.12.2026, nicht geändert).** `klettergarten.py`, `routen()`. Bei `rund` liegen dann Randpunkte neben dem Gelände. Vorschlag: Wölbung an der ersten und letzten Säule auf null. Umgehung: offener Ring mit gleichem Anfang und Ende, `gelaende_heben` false.
 
 - **Bilder aus `kletter.py` bleiben schwarz (Liste H, 25.12.2026, nicht geändert).** `foto()`, vor der Aufnahme `MM.bild()` abwarten.
+
+- **Abseilen und leichtester Weg vertauscht (Liste H, 25.12.2026, nicht geändert).** `kletter.py neu` macht aus dem Abseilen einen Verweis auf den leichtesten Weg und lässt den leichtesten Weg als eigene Linie stehen. Umgehung: in der Konfig berichtigen.
