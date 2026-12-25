@@ -309,7 +309,7 @@ def bau_einheit(nr,e,nur_routen=False):
             for k in ('g','lab','X','Y','steil'):q[k]=np.concatenate([q[k],q[k][:,:1]],1)
         q['bild']=M.ansicht_bild(w,baum,aid,ast,ids.astype(np.uint32)) if (q['selbst'] and q['liste']) else None;W.append(q)
     ff=M.felsfarbe;K_=M.K;nadeln=any(w['W'].get('art')=='nadel' for w in M.W);zu_=B.NADEL().unterbau(M) if nadeln else None
-    E=dict(einheit=e,z_unter=zu_,ansicht_frei=M.ansicht_frei if nadeln else [],fen=M.fen,n0=int(M.n0),nf=int(M.nf),F=M.F,P=M.P,Pl=M.Pl,Pdz=M.Pdz,ids=ids,maske_bild=M.maske_bild,z_neu=B.KG().unterbau(M) if K_.get('felsen') else None,W=W,routen=M.routen_out,raus=M.raus,verschoben=M.verschoben,orte=M.orte,dx=dx,dy=dy,felsfarbe=ff,reste=getattr(M,'reste',0),grenzreste=getattr(M,'grenzreste',[]),
+    E=dict(einheit=e,z_unter=zu_,ansicht_frei=M.ansicht_frei if nadeln else [],fen=M.fen,n0=int(M.n0),nf=int(M.nf),F=M.F,P=M.P,Pl=M.Pl,Pdz=M.Pdz,ids=ids,maske_bild=M.maske_bild,z_neu=B.KG().unterbau(M) if K_.get('felsen') else None,z_netz=getattr(M,'z_netz',None),W=W,routen=M.routen_out,raus=M.raus,verschoben=M.verschoben,orte=M.orte,dx=dx,dy=dy,felsfarbe=ff,reste=getattr(M,'reste',0),grenzreste=getattr(M,'grenzreste',[]),
         sekunden=round(time.time()-t0),speicher_mb=round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024),warn=getattr(M,'routen_warn',[]),verdeckt=getattr(M,'verdeckt',[]),geraten=getattr(M,'geraten',[]),gesperrt=getattr(M,'sperren',None))
     pickle.dump(E,open(arbeit(nr)+'einheit_%02d.pkl'%e,'wb'),protocol=4);print('Einheit',e,'fertig: Felder',E['nf'],'davon Gelände',E['n0'],'Wandnetze',len(W),'Routen',len(E['routen']),'Sekunden',E['sekunden'],'Speicher MB',E['speicher_mb'],flush=True)
 def routen_verbinden(routen,P,F,raus,verschoben):
@@ -486,7 +486,7 @@ def zusammen(nr,nur=None):
         if ak:bilder.append((e,ak,ab));adateien.append('waende/ansichten_%02d.mmw'%e);avon.append(len(ak_alle));ak_alle+=ak
         frei_a+=E.get('ansicht_frei',[])
         if E.get('z_unter') is not None:unter.append(E['z_unter'])
-        if E.get('z_neu') is not None:unterbau.append((E['fen'],E['z_neu']))      # Klettergarten: Gelände unter den Netzen
+        if E.get('z_neu') is not None:unterbau.append((E['fen'],E['z_neu'],E.get('z_netz')))      # Klettergarten: Gelände unter den Netzen
         raus+=[tuple(q) for q in E.get('raus',[])];verschoben+=[tuple(q) for q in E.get('verschoben',[])]
         for r in E['routen']:
             r=dict(r);r['_e']=e;r['felder']=[int(m[f]) for f in r['felder']];r['wegpunkte']=[dict(p,x=round(p['x']+dx,1),y=round(p['y']+dy,1)) for p in r['wegpunkte']];r['linie']=[[round(p[0]+dx,1),round(p[1]+dy,1),p[2]] for p in r['linie']]
@@ -586,7 +586,9 @@ def zusammen(nr,nur=None):
     linien=[r['linie'] for r in routen if r.get('linie')];punkte=[(o['x'],o['y']) for o in orte if o.get('art') in ('huette','lager','gipfel','scharte','markant','ort')]
     immer=None
     if os.path.exists(A+'fest.npy'):fe=np.load(A+'fest.npy');k3=np.ones((7,7),'u1');immer=(cv2.dilate(fe.astype('u1'),k3)>0)&(cv2.erode(fe.astype('u1'),k3)==0);del fe      # die Grenze zu einem fertigen Nachbarn steht immer in voller Auflösung, beide Karten haben dort dieselben Eckpunkte
-    for (i0_,i1_,j0_,j1_),zn in unterbau:t_=z[i0_:i1_,j0_:j1_];m_=np.abs(zn-t_)>.01;t_[m_]=(np.where(zn>t_+.01,zn,np.minimum(t_,zn)) if K.get('gelaende_heben',True) else np.minimum(t_,zn))[m_]      # gelaende_heben: false, wenn dadurch an niedrigen Felsen Felder zu schmal werden
+    for (i0_,i1_,j0_,j1_),zn,_ in unterbau:t_=z[i0_:i1_,j0_:j1_];m_=np.abs(zn-t_)>.01;t_[m_]=(np.where(zn>t_+.01,zn,np.minimum(t_,zn)) if K.get('gelaende_heben',True) else np.minimum(t_,zn))[m_]      # gelaende_heben: false, wenn dadurch an niedrigen Felsen Felder zu schmal werden
+    for (i0_,i1_,j0_,j1_),zn,zm in unterbau:      # Fenster naher Felsen überlappen sich: was ein Netz am Gelände geändert hat, darf der Nachbar nicht überschreiben
+        if zm is not None:t_=z[i0_:i1_,j0_:j1_];t_[zm]=(zn if K.get('gelaende_heben',True) else np.minimum(t_,zn))[zm]
     if unterbau:MA=np.minimum(MB,100)      # die Ansicht soll dort nichts mehr verschieben
     else:MA=MB
     for i_,j_,v_ in unter:z[i_,j_]=v_      # Gelände unter Nadeln (nadel.py)

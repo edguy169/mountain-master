@@ -274,7 +274,7 @@ def wand(s,W,wi):
     a_=s.aff
     for _ in range(60):
         rd=g&~(np.pad(g,1)[2:,1:-1]&np.pad(g,1)[:-2,1:-1]&np.pad(g,1)[1:-1,2:]&np.pad(g,1)[1:-1,:-2]);v_,u_=np.nonzero(rd);t_=WT[v_,u_];x=((B[u_,0]+n[u_,0]*t_-a_[2])/a_[0]-.5);y=((B[u_,1]+n[u_,1]*t_-a_[5])/a_[4]-.5);i,j=y.astype(int),x.astype(int);Q=np.stack([s.z[i,j],s.z[i+1,j],s.z[i,j+1],s.z[i+1,j+1]]);h_=hh[v_];zt=h_<Q.min(0)-DH-2.;zh=h_>Q.max(0)+DH+2.
-        if not (zt|zh).any():break
+        if _>0 and not (zt|zh).any():break      # der erste Durchgang läuft immer, damit auch ohne Wegschneiden keine schmalen Kerben (Schlitze) bleiben
         for k in np.flatnonzero(zt|zh):
             uu=np.arange(u_[k]-1,u_[k]+2)%nu if zu else slice(max(0,u_[k]-1),u_[k]+2)
             s_=np.flatnonzero(g[:,u_[k]])
@@ -333,7 +333,7 @@ def unterbau(s):
     """Gelände unter und direkt vor den Netzen: das Gitter der Karte (2 m) ist für kleine Felsen zu grob, seine schrägen Dreiecke schauten neben und vor der feinen Wand heraus.
     Unter dem Netz liegt es deshalb tiefer als die Wand (tiefster Punkt des Laserscans im Umkreis von 2,5 m, nie unter dem Wandfuß), vor dem Fuß zählt nur der Boden und nicht der Fels daneben.
     Rückgabe Fenster und Höhen für die Ausgabe. Felder und Werte ändern sich nicht."""
-    z=ruhig(s.z);a=s.aff;res=s.res
+    z=ruhig(s.z);z_ruhig=z.copy();a=s.aff;res=s.res
     for w in s.W:
         g=w['g'];zu=w['zu'];nu=w['nu'];un=np.argmax(g,0);iu=np.arange(nu);fx,fy=w['X'][un,iu],w['Y'][un,iu];ks=int(round(SCHUERZE/w['dh']));uf=np.minimum(un+ks,g.shape[0]-1);fx=np.where(np.isfinite(w['X'][uf,iu]),w['X'][uf,iu],fx);fy=np.where(np.isfinite(w['Y'][uf,iu]),w['Y'][uf,iu],fy);fz=w['h0']+uf*w['dh']      # Wandfuß ohne Schürze
         x0,x1=np.nanmin(w['X'])-12,np.nanmax(w['X'])+12;y0,y1=np.nanmin(w['Y'])-12,np.nanmax(w['Y'])+12;j0,j1=max(1,int(x0/res)),min(s.nx-2,int(x1/res)+1);i0,i1=max(1,int(y0/res)),min(s.ny-2,int(y1/res)+1);ii,jj=np.mgrid[i0:i1,j0:j1];px,py=jj*res,ii*res
@@ -348,10 +348,12 @@ def unterbau(s):
         for y_,x_,q_ in zip(yi[ok],xi[ok],h_[ok]):      # am Rand des Netzes muss das Gelände bis zur Wand reichen
             t_=neu[y_:y_+2,x_:x_+2]
             if q_>t_.max()+w['dh']+2.5:np.maximum(t_,np.minimum(np.maximum(alt[y_:y_+2,x_:x_+2]+4,s.z[i0+y_:i0+y_+2,j0+x_:j0+x_+2]),q_-.3),out=t_)
+            if q_>t_.max()+w['dh']+2.8:t_[np.unravel_index(int(np.argmax(t_)),t_.shape)]=q_-w['dh']-2.8      # reicht das nicht, kommt wenigstens die höchste Ecke bis knapp unter die Kante
         for y_,x_,q_ in zip(yi[ok],xi[ok],h_[ok]):      # an einer senkrechten Wand liegen Fuß und Oberkante über derselben Zelle: am Fuß bleibt wenigstens eine Ecke unten
             t_=neu[y_:y_+2,x_:x_+2]
-            if q_<t_.min()-w['dh']-2.5:t_[np.unravel_index(int(np.argmin(t_)),t_.shape)]=q_+w['dh']+2.4
+            if q_<t_.min()-w['dh']-2.8:t_[np.unravel_index(int(np.argmin(t_)),t_.shape)]=q_+w['dh']+2.8
         z[i0:i1,j0:j1]=neu
+    s.z_netz=np.abs(z-z_ruhig)>.001      # hier hat ein Netz das Gelände geändert, das gilt vor dem Fenster eines Nachbarfelsens
     return z
 def gelaende_stueckweise(O,z,ids,dom,res,bild=None,bild_bis=-1,bild_kb=10):
     """Schreibt die Pyramide wie packung.gelaende (MMK2), aber Kachel für Kachel, damit eine 34 km breite Karte mit 1 m in den Speicher passt.
@@ -574,7 +576,7 @@ def routen(s):
             if not AB[j].get('abseilen'):setz.setdefault(f,[]).append((AB[j]['fels'],r['wert_fels'],j,r))
     for f,(v,_,j,r) in SP.werte(D,K,ein,setz).items():
         a=r['abschnitte'][j];ste=int(a.get('steil_grad') or F['steil'][f]);b=a['baustein']
-        if v<=0:continue
+        if v<=0 or (v<=1 and F['wand'][f]==0 and F['boden'][f]==8):continue      # ein Fußweg bleibt ein Weg, als Fels wäre er zu schmal
         if F['wand'][f]==0:ste=int(F['steil'][f]);b=('Platte' if ste<60 else 'Steile Wand') if ste<75 and b=='Dach und Überhang' else b      # im Gelände gilt die gemessene Neigung
         b='Leichter Fels' if b=='Weg und Geröll' else b;b='Steile Wand' if b=='Felsgrat' else b      # eine Pfeilerkante in der Wand ist kein Grat
         if b=='Leichter Fels' and (v>5 or ste>75):b='Steile Wand'
