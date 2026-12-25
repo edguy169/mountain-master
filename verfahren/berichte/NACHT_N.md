@@ -28,6 +28,7 @@ Läuft seit dem 24.12.2026, 22:31 Uhr. Eine Zeile je Karte, laufend ergänzt.
 | 291.1 Nalakankar Himal | NASA 8 m (99 % gemessen) | 329 km² | 76.943 | 8, 2 | 12,1 | ja, ja | keine falsch gemeldet, Linien vom Programm |
 | 105.1 Garhwal Himalaya, Meru Peak | NASA 8 m (92 % gemessen), sonst Copernicus | 1.578 km² | 715.327 | 80, 26 | 125,7 | ja, ja | alle Linien geprüft und gesetzt. Vasudhara Tal lag 6,9 km falsch, Nandanvan 3,7, Kedar Tal 3,3, Kamet Lager 3 und 4 auf der falschen Seite |
 | 263.1 Meili Snow Mountains | NASA 8 m (44 % gemessen), sonst Copernicus | 298 km² | 135.631 | 3, 4 | 18,3 | ja, ja | keine falsch gemeldet, Linien vom Programm |
+| 288.1 Labuche / Lapche Kang Group | NASA 8 m (95 % gemessen) | 97 km² | 33.017 | 2, 2 | 5,5 | ja, ja | keine falsch gemeldet, Linien vom Programm. Gipfel saß zuerst 280 m daneben auf einem Messfehler, berichtigt |
 
 ## Gipfellagen, vor dem Bau geprüft
 
@@ -63,6 +64,7 @@ Am Namcha Barwa (292.1) stimmt die Lage, aber Copernicus ist am Gipfel über 1.0
 - 291.1: Gneis, kein Wald, Schneegrenze 5.800 geschätzt. Die NASA misst den Gipfel 15 m höher (7.709 m), so gelassen. Später nachsehen: Südwand (Versuch 2011) und Nordnordostwand (Fowler 1997) laufen schnurgerade über Vorkämme, die Route von 2000 streift den Kartenrand.
 - 105.1: Gneis und Granit geschätzt, Grenze von Hand. Thalay Sagar ist 189 m, Shivling 148 m gehoben, beide sind in den NASA-Höhen Lücken. Später nachsehen: Abi Gamin Nordostgrat, Bhagirathi III Südgrat und Südwestgrat, Bhagirathi I Nordgrat.
 - 263.1: Gneis und Granit, Baumgrenze 4.200, Schneegrenze 5.000 geschätzt. Am Kawagebo hat die NASA nichts gemessen. Er ist unbestiegen, alle Linien sind Versuche.
+- 288.1: Gneis, kein Wald, Schneegrenze 5.700 geschätzt, Gipfel 64 m gehoben.
 
 ## Fehler im Programm, behoben
 

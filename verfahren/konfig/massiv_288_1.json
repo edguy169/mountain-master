@@ -17,8 +17,8 @@
  ],
  "rgi": 15,
  "halbkugel": "N",
- "baumgrenze": 3800,
- "schneegrenze": 5300,
+ "baumgrenze": 4000,
+ "schneegrenze": 5700,
  "hauptwind_grad": 271,
  "grenze_ring": {
   "kern_m": 1500,
@@ -33,11 +33,11 @@
  "gipfel": [
   {
    "name": "Lapche Kang I",
-   "lat": 28.3042,
-   "lon": 86.3508,
+   "lat": 28.3032,
+   "lon": 86.3488,
    "z": 7367,
    "id": "OBJ_HIMALAYA_TIBET_HIMALAYA_LAPCHE_KANG_I",
-   "suche_m": 150
+   "suche_m": 60
   }
  ],
  "waende": [],
@@ -46,13 +46,15 @@
  "hinweise_hoehen": [
   "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
  ],
- "zu_pruefen": [
-  "gestein",
-  "baumgrenze",
-  "schneegrenze"
- ],
  "hma_kacheln": [
   676
  ],
- "luecke_glatt": []
+ "luecke_glatt": [],
+ "gras_bis": 5000,
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Baumgrenze, Gras, Schneegrenze (5.700 m) und Gneis sind geschätzt.",
+  "Alle Linien hat das Programm gelegt (lagen.py rechnen), Lager und Wegpunkte sind geschätzt."
+ ]
 }
