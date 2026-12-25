@@ -40,8 +40,8 @@ public sealed partial class Expedition
         var los = t.ToArray(); if (_bez is not null && a.Nach != a.Von) Zusammenhalt.ImTrupp(Heute, t.Select(x => x.Nummer).ToArray(), Folge); try { switch (a.Was)
         {
             case Tagwerk.WegVorbereiten:
-                if (t.Count < 2) return; if (t.Count > 0) Verteile(t, a);
-                double weit = t.Min(x => Wegteil(x, bis)); var da = Gang(t, a.Von, bis, .5, true, weit * Wegtag(t[0], bis)); if (da.Count == 0) return; var lager = Lager[bis]; lager.Weg += (da.Count >= P.Aufbau.Vorne ? 1 : .6) * weit;
+                if (t.Count < Mindestens) return; if (t.Count > 0) Verteile(t, a);
+                double weit = t.Min(x => Wegteil(x, bis)); var da = Gang(t, a.Von, bis, .5, true, weit * Wegtag(t[0], bis)); if (da.Count == 0) return; var lager = Lager[bis]; lager.Weg += _schon is not null && WegGeschafft is { } geschafft ? geschafft : (da.Count >= P.Aufbau.Vorne ? 1 : .6) * weit;
                 if (lager.Weg >= P.Aufbau.Wegtage(Berg.Etappe(bis - 1, Heute, false).Stunden) && !lager.Steht) { lager.Steht = true; Berg.Vorbereitet(bis, Heute); double zelt = Math.Min(Lager[bis - 1].MaterialKg, P.Lager.Regeln.SchlafplatzKg * Math.Min(4, da.Count)); Lager[bis - 1].MaterialKg -= zelt; lager.MaterialKg += zelt; Melde("berg.lager_steht", An(15), bis, werte: new[] { Ort(bis) }, dazu: Nr(da)); FolgeAlle(da, Folgeart.EtappenzielGeschafft); foreach (var x in da) Folge(x.Nummer, Leiter, Folgeart.AufgabeErledigt); Melde("berg.auftrag_erledigt", An(15) + 1, bis, new[] { da[0].Nummer }); }
                 Muede(da, bis); break;
             case Tagwerk.LastenTragen: { double kg = Nimm(bis - 1, bis, t); var oben = Gang(t, a.Von, bis, .8, true, legtAb: true); int mit = MitLast(oben); Bringe(bis, kg * mit / t.Count, bis - 1, kg); if (oben.Count > 0) { if (mit > 0) Melde("berg.lasten_oben", An(14), bis, werte: new[] { Ort(bis) }, dazu: Nr(oben.Where(x => !_abgelegt.Contains(x.Nummer)))); foreach (var x in oben) x.Lasten++; Muede(oben, bis); } break; }
@@ -57,8 +57,8 @@ public sealed partial class Expedition
     private static int[] Nr(IEnumerable<Expeditionsteilnehmer> t) => t.Select(x => x.Nummer).ToArray();
     /// <summary>Wer vorne geht, wer führt: Der Gruppenführer kommt nach P176, die Seilschaften aus den Regeln zum Aufteilen. Hier zählt nur, dass ein Führer da ist.</summary>
     private void Verteile(List<Expeditionsteilnehmer> t, Tagesauftrag a) { var b = Berg.Etappe(a.Nach - 1, Heute, false); int f = L.Gruppenfuehrer(t.Select(Jetzt).ToArray(), b.Schwerste, Jetzt(Chef), b.Eis).Nummer; int i = t.FindIndex(x => x.Nummer == f); if (i > 0) (t[0], t[i]) = (t[i], t[0]); }
-    /// <summary>Unten nach jeder fünften Last ein Tag Pause, über 6.800 m nach jeder zwei. Vorne wechseln sich die Seilschaften jeden Tag ab (P98).</summary>
-    private void Muede(IEnumerable<Expeditionsteilnehmer> t, int bis) { foreach (var x in t) if (Hoch(bis) && x.Heute != Tagwerk.WegVorbereiten) x.Pause = Math.Max(x.Pause, P.Aufbau.PauseOben); else if (x.Heute == Tagwerk.WegVorbereiten || x.Lasten % P.Aufbau.PauseNach == 0) x.Pause = Math.Max(x.Pause, 1); }
+    /// <summary>Unten nach jeder fünften Last ein Tag Pause, über 6.800 m nach jeder ein Tag dort oben, nach der dritten hintereinander zwei Tage weiter unten. Vorne wechseln sich die Seilschaften jeden Tag ab (P98).</summary>
+    private void Muede(IEnumerable<Expeditionsteilnehmer> t, int bis) { foreach (var x in t) if (Hoch(bis) && x.Heute != Tagwerk.WegVorbereiten) { x.ObenHintereinander++; x.Pause = Math.Max(x.Pause, x.ObenHintereinander >= P.Aufbau.ObenHintereinander ? P.Aufbau.PauseOben + 1 : P.Aufbau.ObenDazwischen); } else if (x.Heute == Tagwerk.WegVorbereiten || x.Lasten % P.Aufbau.PauseNach == 0) x.Pause = Math.Max(x.Pause, 1); }
 
     // ---- Lasten --------------------------------------------------------------------------------------------------------------------------------------
 
@@ -117,7 +117,7 @@ public sealed partial class Expedition
     private static double Eigen(Expeditionsteilnehmer x, IReadOnlyList<Expeditionsteilnehmer> t) => Math.Min(1, Tempo(x) / t.Where(o => o.M.Lebt).Select(Tempo).DefaultIfEmpty(1).Max());
     private void Geht(Expeditionsteilnehmer x, int von, int bis, double stunden, double uhr, double last, Etappenblick b)
     {
-        NimmtSchmerztablette(x, von, uhr); double a = HoeheVon(von), z = HoeheVon(bis); var s = new Stueck { Kletterer = x.Nummer, Tag = Heute, Uhr = uhr % 24, Stunden = stunden, FeldVon = Lager[Math.Min(von, Letztes)].Feld, FeldBis = Lager[Math.Min(bis, Letztes)].Feld, HoeheVon = a, HoeheBis = z, Art = Stueckart.Gehen, Schnee = Schneestufe.Knoecheltief, FertigeSpur = true, LastAnteil = last };
+        x.Unterwegs += stunden; NimmtSchmerztablette(x, von, uhr); double a = HoeheVon(von), z = HoeheVon(bis); var s = new Stueck { Kletterer = x.Nummer, Tag = Heute, Uhr = uhr % 24, Stunden = stunden, FeldVon = Lager[Math.Min(von, Letztes)].Feld, FeldBis = Lager[Math.Min(bis, Letztes)].Feld, HoeheVon = a, HoeheBis = z, Art = Stueckart.Gehen, Schnee = Schneestufe.Knoecheltief, FertigeSpur = true, LastAnteil = last };
         double steil = z > a ? b.Steil : 0; var luft = Berg.Luft((a + z) / 2, Heute, uhr % 24); K.Bewege(x.M.Koerper, s with { Stunden = stunden * (1 - steil) }, luft, _w, Meldungen, true); if (steil > 0 && x.M.Lebt) K.Bewege(x.M.Koerper, s with { Stunden = stunden * steil, AmFixseil = true, Wert = (int)b.Schwerste }, luft, _w, Meldungen, true);
     }
     /// <summary>Erwischt es ihn auf dieser Etappe?</summary>
@@ -242,6 +242,7 @@ public sealed partial class Expedition
 
     /// <summary>Ihr Lager gibt es nicht mehr: Sie kommen im nächsten darunter unter, das noch steht.</summary>
     private void Raeume(int lager) { int z = lager - 1; while (z > 0 && !Lager[z].Steht) z--; foreach (var x in Da.Where(x => x.Wo == lager)) x.Wo = z; }
+    private const double RuheStunden = 8, SchlafStunden = 9;
     private void Abend(Dictionary<int, Tagesauftrag> heute)
     {
         bool sturm = Berg.Wetter(Heute) == Phase.Sturm; foreach (var x in Da) LegtFlaschenAb(x);
@@ -254,7 +255,8 @@ public sealed partial class Expedition
             {
                 var k = x.M.Koerper; bool ruht = x.Heute is Tagwerk.Ruhen or Tagwerk.Frei, lagerarbeit = x.Heute is Tagwerk.Flicken or Tagwerk.Fernglas or Tagwerk.KrankeVersorgen or Tagwerk.Trainieren or Tagwerk.Reden or Tagwerk.MutMachen or Tagwerk.StreitKlaeren or Tagwerk.Schreiben or Tagwerk.Besuchen or Tagwerk.Zuschauen; double vorher = k.Hoehenkrankheit, hoehe = x.Erkundet is { Dort: true } weg ? weg.Hoehe : l.Hoehe; var schlaeft = hoehe != l.Hoehe ? new Rastplatz(Platzart.Zelt) : platz;
                 bool luft = mitFlasche.Contains(x.Nummer); if (luft) { l.Flaschen = Math.Max(0, l.Flaschen - JeNacht); k.Sauerstoff.Lade(); k.Flasche = true; }      // hoch oben schlafen sie mit Flasche, das bringt mehr als mit Flasche zu arbeiten
-                if (ruht || lagerarbeit) K.Raste(k, ruht ? 8 : Basislager.RuheBeiArbeit, platz, Berg.Luft(l.Hoehe, Heute, 12), _w, Meldungen); K.Schlafe(k, 9, schlaeft, Berg.Luft(hoehe, Heute, 2), _w, Meldungen); k.Flasche = false; Leere(k);
+                // Wer unterwegs war, ruht sich danach bis zum Schlafen aus, so wie auf jeder anderen Tour und in den Abenteuern auch. ANNAHME: Von den 15 wachen Stunden zählen höchstens so viele wie an einem Ruhetag
+                double ruhe = lagerarbeit ? Basislager.RuheBeiArbeit : ruht ? RuheStunden : Math.Clamp(24 - SchlafStunden - x.Unterwegs, 0, RuheStunden); if (ruhe > 0) K.Raste(k, ruhe, platz, Berg.Luft(l.Hoehe, Heute, 12), _w, Meldungen); K.Schlafe(k, SchlafStunden, schlaeft, Berg.Luft(hoehe, Heute, 2), _w, Meldungen); k.Flasche = false; Leere(k);
                 K.Tagesende(k, new Tageslage(Heute, hoehe, i == 0 && x.Erkundet is null ? Aufenthalt.Basislager : Aufenthalt.Berg, Rationen: satt, Wasser: satt > 0 || i == 0, Bergtag: !ruht && !lagerarbeit, Pflege: Koerperregeln.Schlimmste(k) > Stufe.Keine ? pflege : 0), _w, Meldungen); if (k.Hoehenkrankheit >= 72 || Koerperregeln.HatOedem(k)) RatWarRichtig(x); G.Tag(k, x.M.Gemuet, x.M.Wesen, hier.Length == 1, sturm && i > 0, hier.Length, i == 0 && ruht, hier.Any(o => o != x && x.M.Naehe(o.Nummer) >= Naehe.Freund));
                 if (x == hier[^1] && i > 0 && hier.Any(o => o.M.Gemuet.Sturmtage >= 3)) SchwererTag(Tourlage.Sturmtage, hier); x.OhneEssen = satt <= 0 && i > 0 ? x.OhneEssen + 1 : 0; x.KrankGestern = vorher; if (!x.M.Lebt) Tot(x, Todesgrund.Krankheit, 23, hier); else if (vorher < 24 && k.Hoehenkrankheit >= 24 && vorher < k.Hoehenkrankheit) x.Schwieg = false;
             }

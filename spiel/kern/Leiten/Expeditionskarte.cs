@@ -81,6 +81,18 @@ public sealed class Expeditionskarte : IExpeditionsberg
     /// <summary>Jetzt hängen Seile an den Kletterstellen bis zu diesem Lager, auch für alle, die Feld für Feld gehen.</summary>
     public void Vorbereitet(int lager, DateOnly tag) { for (int i = Lager[lager - 1]; i < Lager[lager]; i++) { var st = Hinauf.Stellen[i]; if (st.Klettern && !(_v.U.Fixseile.Liegt(st) && _v.U.Fixseile.An(st, tag).All(s => s.Zustand == Geraetezustand.Gut))) _v.U.Fixseile.Lege(st, tag); } _v.Vergiss(); }
 
+    /// <summary>Wer am Weg arbeitet, geht am fertigen Teil an den Seilen, die dort schon hängen, und legt am neuen Teil welche (P98). So hängen sie auch für alle, die Feld für Feld gehen, sonst kletterten sie jeden Tag alles von vorn ohne Seil.</summary>
+    /// <param name="felder">Die Felder von diesem Teil der Etappe.</param>
+    internal void HaengeSeile(IReadOnlyCollection<int> felder, int lager, DateOnly tag)
+    {
+        for (int i = Lager[lager - 1]; i < Lager[lager]; i++) { var st = Hinauf.Stellen[i]; if (st.Klettern && st.Glieder.All(g => felder.Contains(g.Feld)) && !_v.U.Fixseile.Liegt(st)) _v.U.Fixseile.Lege(st, tag); } _v.Vergiss();
+    }
+    /// <summary>Welcher Teil der Etappe hinter ihnen liegt, wenn sie bis zu diesem Feld gekommen sind, gemessen wie in <see cref="Felder"/>.</summary>
+    internal double Anteil(int von, int bis, int feld)
+    {
+        double ganz = 0, da = 0; for (int i = Lager[von]; i < Lager[bis]; i++) { ganz += Hinauf.Stellen[i].Minuten; if (Hinauf.Stellen[i].Glieder.Any(g => g.Feld == feld)) da = ganz; } return ganz <= 0 ? 1 : feld == Feld(von) ? 0 : da / ganz;
+    }
+
     public int Fernglas(Mitglied wer, int lager, DateOnly tag) { int f = Feld(Math.Min(lager, Lager.Length - 1)); return wer.Karte is not { } k ? 0 : _welt.Lernen.Fernglas(k, wer.Blick, f, Kern.Welt.Wetter.TagNr(tag), _welt.Wetter.FreieSicht(_zone, _g.Z[f], tag, 12)); }
 
     public int Zuschauen(Mitglied wer, int lager, DateOnly tag) { int f = Feld(Math.Min(lager, Lager.Length - 1)); if (wer.Karte is not { } k) return 0; _welt.Lernen.Zuschauen(k, f, 1, _welt.Wetter.FreieSicht(_zone, _g.Z[f], tag, 12)); return k.Zugeschaut(f); }

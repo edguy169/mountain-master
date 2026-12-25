@@ -50,9 +50,13 @@ public sealed class Expeditionsteilnehmer
     public int Wo { get; internal set; }
     /// <summary>So viele Tage Pause hat er noch.</summary>
     public int Pause { get; internal set; }
+    /// <summary>So viele Stunden war er heute schon auf den Beinen. Der Rest des Tages ist Ruhe.</summary>
+    public double Unterwegs { get; internal set; }
     /// <summary>Ein enger Freund ist gestorben. Vor diesem Tag geht er nicht wieder hinauf (P178).</summary>
     public int TrauertBis { get; internal set; }
     public int Lasten { get; internal set; }
+    /// <summary>So viele Lasten hat er hoch oben getragen, seit er zuletzt unten ausgeruht hat.</summary>
+    public int ObenHintereinander { get; internal set; }
     /// <summary>Runden zum Anpassen, die er schon hinter sich hat.</summary>
     public int Runden { get; internal set; }
     public Tagwerk Heute { get; internal set; }
@@ -96,13 +100,13 @@ public sealed class Expeditionsteilnehmer
 
     internal JsonObject Speichern(Func<Mitglied, JsonObject> mitglied) => new()
     {
-        ["m"] = mitglied(M), ["ht"] = Hochtraeger, ["versprochen"] = Versprochen, ["zahlen"] = new JsonArray((int)Rolle, Trupp, Wo, Pause, Lasten, Runden, (int)Heute, ZuletztGeredet, RundeZiel, RundeNaechte, Mitgearbeitet, OhneEssen), ["krank"] = KrankGestern, ["trauert"] = TrauertBis, ["ja"] = new JsonArray(WarOben, Heim, BleibtUnten, Bekannt, Enttaeuscht, Schwieg, ArztVonBeruf, RatUebergangen, OhneAusruestung, TotBekannt),
+        ["m"] = mitglied(M), ["ht"] = Hochtraeger, ["versprochen"] = Versprochen, ["zahlen"] = new JsonArray((int)Rolle, Trupp, Wo, Pause, Lasten, Runden, (int)Heute, ZuletztGeredet, RundeZiel, RundeNaechte, Mitgearbeitet, OhneEssen, ObenHintereinander), ["krank"] = KrankGestern, ["trauert"] = TrauertBis, ["ja"] = new JsonArray(WarOben, Heim, BleibtUnten, Bekannt, Enttaeuscht, Schwieg, ArztVonBeruf, RatUebergangen, OhneAusruestung, TotBekannt),
         ["liste"] = new JsonArray(Dauerliste.Select(d => (JsonNode?)(int)d).ToArray()), ["lager"] = new JsonArray(Trainingstage, Schreibtage), ["gemeldet"] = new JsonArray(GemeldetWo, GemeldetAm, ZuletztGedrueckt, Gepflegt), ["kommt"] = KommtAm?.DayNumber, ["erkundet"] = Erkundet is { } e ? new JsonArray(e.Feld, e.Hoehe, e.Stunden, e.Tag, e.Geschaut ? 1 : 0, e.Dort ? 1 : 0) : null,
     };
     internal static Expeditionsteilnehmer Laden(JsonObject o, Func<JsonObject, Mitglied> mitglied)
     {
         var z = o["zahlen"]!.AsArray().Select(x => x!.GetValue<int>()).ToArray(); var j = o["ja"]!.AsArray().Select(x => x!.GetValue<bool>()).ToArray();
-        var x = new Expeditionsteilnehmer(mitglied(o["m"]!.AsObject())) { ArztVonBeruf = j.Length > 6 && j[6], RatUebergangen = j.Length > 7 && j[7], OhneAusruestung = j.Length > 8 && j[8], TotBekannt = j.Length > 9 && j[9], Hochtraeger = o["ht"]!.GetValue<bool>(), Versprochen = o["versprochen"]!.GetValue<bool>(), Rolle = (Bergaufgabe)z[0], Trupp = z[1], Wo = z[2], Pause = z[3], Lasten = z[4], Runden = z[5], Heute = (Tagwerk)z[6], ZuletztGeredet = z[7], RundeZiel = z[8], RundeNaechte = z[9], Mitgearbeitet = z[10], OhneEssen = z[11], KrankGestern = o["krank"]!.GetValue<double>(), WarOben = j[0], Heim = j[1], BleibtUnten = j[2], Bekannt = j[3], Enttaeuscht = j[4], Schwieg = j[5], TrauertBis = o["trauert"]?.GetValue<int>() ?? 0 };
+        var x = new Expeditionsteilnehmer(mitglied(o["m"]!.AsObject())) { ArztVonBeruf = j.Length > 6 && j[6], RatUebergangen = j.Length > 7 && j[7], OhneAusruestung = j.Length > 8 && j[8], TotBekannt = j.Length > 9 && j[9], Hochtraeger = o["ht"]!.GetValue<bool>(), Versprochen = o["versprochen"]!.GetValue<bool>(), Rolle = (Bergaufgabe)z[0], Trupp = z[1], Wo = z[2], Pause = z[3], Lasten = z[4], Runden = z[5], Heute = (Tagwerk)z[6], ZuletztGeredet = z[7], RundeZiel = z[8], RundeNaechte = z[9], Mitgearbeitet = z[10], OhneEssen = z[11], ObenHintereinander = z.Length > 12 ? z[12] : 0, KrankGestern = o["krank"]!.GetValue<double>(), WarOben = j[0], Heim = j[1], BleibtUnten = j[2], Bekannt = j[3], Enttaeuscht = j[4], Schwieg = j[5], TrauertBis = o["trauert"]?.GetValue<int>() ?? 0 };
         if (o["liste"] is JsonArray li) x.Dauerliste.AddRange(li.Select(d => (Tagwerk)d!.GetValue<int>())); if (o["lager"] is JsonArray la) (x.Trainingstage, x.Schreibtage) = (la[0]!.GetValue<double>(), la[1]!.GetValue<double>());
         if (o["gemeldet"] is JsonArray ge) (x.GemeldetWo, x.GemeldetAm, x.ZuletztGedrueckt, x.Gepflegt) = (ge[0]!.GetValue<int>(), ge[1]!.GetValue<int>(), ge[2]!.GetValue<int>(), ge[3]!.GetValue<int>()); if (o["kommt"] is { } ka) x.KommtAm = DateOnly.FromDayNumber(ka.GetValue<int>()); if (o["erkundet"] is JsonArray er) x.Erkundet = new(er[0]!.GetValue<int>(), er[1]!.GetValue<double>(), er[2]!.GetValue<double>(), er[3]!.GetValue<int>(), er[4]!.GetValue<int>() == 1, er[5]!.GetValue<int>() == 1); return x;
     }

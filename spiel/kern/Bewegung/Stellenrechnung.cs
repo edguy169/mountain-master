@@ -270,6 +270,6 @@ public sealed class Stellenrechnung
                 : R.KletterMinuten(Seilart.OhneSeil, w) / 60 * g.LaengeM / 100 * R.HoeheMal(G.Z[f], wer.Koerper.Flasche, true);
             t += x;
         }
-        return t * (abwaerts ? R.Fixseil.HinunterMal : 1) * R.LastZeit(last ?? LastAnteil(wer, st, tag, uhr)) * wer.Koerper.Klettern.Zeit;
+        return t * (abwaerts ? R.Fixseil.HinunterMal : 1) * R.LastZeit(last ?? LastAnteil(wer, st, tag, uhr)) * wer.Koerper.Klettern.Zeit + (abwaerts ? 0 : st.Seilarbeit);
     }
 }

@@ -265,7 +265,7 @@ public sealed partial class Expedition
     /// <summary>Was jetzt schon ansteht, bevor der nächste Tag beginnt: eine Frage, ein Auftrag für den Spieler oder das Ende.</summary>
     public IReadOnlyList<Haltegrund> StehtAn()
     {
-        var r = new List<Haltegrund>(); if (Stand != Expeditionsstand.Laeuft) { r.Add(Haltegrund.Ende); return r; } if (LagerFrage is not null || Sturmfrage is not null && _sturmGefragt != TagNr) r.Add(Haltegrund.Frage);
+        var r = new List<Haltegrund>(); if (Stand != Expeditionsstand.Laeuft) { r.Add(Haltegrund.Ende); return r; } if (LagerFrage is not null || AlleinFrage || Sturmfrage is not null && _sturmGefragt != TagNr) r.Add(Haltegrund.Frage);
         if (Da.FirstOrDefault(x => x.M.Spieler) is { } ich && Vorschlag().FirstOrDefault(a => a.Wer == ich.Nummer) is { Wer: > 0, Frei: false } a && (a.Nach != a.Von || a.Was is Tagwerk.Runde || ich.Nummer != Leiter && a.Was is not (Tagwerk.Ruhen or Tagwerk.Frei))) r.Add(Haltegrund.Auftrag); return r;
     }
     /// <summary>

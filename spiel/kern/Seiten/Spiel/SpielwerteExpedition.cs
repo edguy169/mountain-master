@@ -55,7 +55,7 @@ public sealed partial class Spielwerte
     /// <summary>Auch für die anderen Teams vergeht die Zeit.</summary>
     private void BisHeute(DateOnly tag) => _kern.UntenBis(tag, !_spult);
     private bool _spult;
-    private string NachTag() => Ex is not { Stand: Expeditionsstand.Laeuft } x || !Mich.M.Lebt || Mich.Heim ? Beende() : x.LagerFrage is not null ? Frage(LagerWeg) : Seitennamen.Expedition;
+    private string NachTag() => Ex is not { Stand: Expeditionsstand.Laeuft } x || !Mich.M.Lebt || Mich.Heim ? Beende() : x.LagerFrage is not null ? Frage(LagerWeg) : x.AlleinFrage ? Frage(AlleinWeiter) : Seitennamen.Expedition;
     private string Frage(string was) { _t.Frage = was; return Seitennamen.Frage; }
 
     /// <summary>Was die eigene Figur gestern im Lager mitbekommen hat, in denselben Sätzen wie am Berg (S4.7).</summary>
@@ -103,6 +103,7 @@ public sealed partial class Spielwerte
     {
         var l = new List<Ding>(); if (_t.Unterwegs) { l.Add(new(Szene is { } s && _kern.Szenen is { } f ? Gross(f.Erzaehler.Ortsname(s.Ort)) : "", (T("seite.alle_nav_berg"), () => Seitennamen.AmBerg))); return l; }
         if (Ex is not { } x) { if (Gruppe is { } g) l.Add(new(T("seite.spiel_bereit", ("uhr", Fmt.Uhr(g.Jetzt.Hour))), Unten().Select(u => (T(Untentexte[u]), (Func<string>)(() => TuUnten(u)))).ToArray())); return l; }
+        if (x.AlleinFrage) l.Add(new(T("seite.spiel_allein_frage"), (T("seite.spiel_entscheiden"), () => Frage(AlleinWeiter))));
         if (x.LagerFrage is not null) l.Add(new(T(Leitentexte.Schluessel(Haltegrund.LagerWeg)), (T("seite.spiel_entscheiden"), () => Frage(LagerWeg))));
         if (MeinAuftrag is { } a) l.Add(new(T("seite.spiel_dein_tag", ("was", Aufgabentext(a.Was, a.Nach))), (T("seite.spiel_selbst_gehen"), GeheEtappe), (T("seite.spiel_heute_bleiben"), () => { Teile(_t.Ich, Tagwerk.Ruhen, a.Von); return Seitennamen.Expedition; })));
         if (x.Angriff is { Zurueck: false }) l.Add(new(T("seite.spiel_gipfelteam"), (T("seite.spiel_zurueckrufen"), () => { x.RufeZurueck(); return Seitennamen.Expedition; })));
@@ -121,7 +122,7 @@ public sealed partial class Spielwerte
         {
             int tage = wie == "tag" ? 1 : wie == "woche" ? 7 : 14; for (int i = 0; i < tage; i++) { string s = TuUnten(Warten); if (s != Seitennamen.Expedition) return s; if (wie == "ereignis" && Aussichten(1)[0] == Phase.Gut) break; } return Seitennamen.Expedition;
         }
-        if (Ex.LagerFrage is not null) return Frage(LagerWeg); int bis = wie == "tag" ? 1 : wie == "woche" ? 7 : 60;
+        if (Ex.LagerFrage is not null) return Frage(LagerWeg); if (Ex.AlleinFrage) return Frage(AlleinWeiter); int bis = wie == "tag" ? 1 : wie == "woche" ? 7 : 60;
         for (int i = 0; i < bis; i++) { var g = EinTag(); string s = NachTag(); if (s != Seitennamen.Expedition || g.Count > 0) return s; if (wie == "ereignis" && MeinAuftrag is not null) break; } return Seitennamen.Expedition;
     }
 
@@ -212,7 +213,7 @@ public sealed partial class Spielwerte
     /// <summary>Was von diesem Lager aus heute geht. Am Berg sind das die Etappen zu den Lagern daneben, im Lager die Liste aus P119.</summary>
     private (List<(Tagwerk Was, int Nach, double Stunden)> Berg, List<Tagwerk> Lager) Aufgaben(Expeditionsteilnehmer wer)
     {
-        var x = Ex!; int wo = wer.Wo, s = x.NaechstesLager; var b = new List<(Tagwerk, int, double)>(); void Dazu(Tagwerk was, int nach) { var e = x.Berg.Etappe(Math.Min(wo, nach), x.Heute, false); bool zurueck = was is Tagwerk.LastenTragen or Tagwerk.WegVorbereiten or Tagwerk.SeilePruefen or Tagwerk.Gipfelgang; if (b.All(y => (y.Item1, y.Item2) != (was, nach))) b.Add((was, nach, nach < wo ? e.StundenHinunter : zurueck ? e.Stunden + e.StundenHinunter : e.Stunden)); }
+        var x = Ex!; int wo = wer.Wo, s = x.NaechstesLager; var b = new List<(Tagwerk, int, double)>(); void Dazu(Tagwerk was, int nach) { var leute = x.Da.Where(l => l.Wo == wo && _t.MorgenLeute.Contains(l.Nummer)).DefaultIfEmpty(wer).ToArray(); if (b.All(y => (y.Item1, y.Item2) != (was, nach))) b.Add((was, nach, x.Dauert(leute, was, wo, nach))); }
         if (wo + 1 == s && s <= x.Letztes) Dazu(Tagwerk.WegVorbereiten, s); foreach (var a in x.Vorschlag().Where(a => a.Von == wo && a.Nach != wo && Math.Abs(a.Nach - wo) == 1 && a.Was is not (Tagwerk.Gipfelgang or Tagwerk.AufEigeneFaust))) Dazu(a.Was, a.Nach);
         if (wo < x.Letztes && x.Lager[wo + 1].Steht) { Dazu(Tagwerk.LastenTragen, wo + 1); Dazu(Tagwerk.ZumLager, wo + 1); Dazu(Tagwerk.SeilePruefen, wo + 1); } if (s > x.Letztes && !wer.Hochtraeger && x.Angriff is null) b.Add((Tagwerk.Gipfelgang, x.Letztes + 1, 0)); if (wo > 0) b.Add((Tagwerk.Hinunter, 0, Enumerable.Range(0, wo).Sum(i => x.Berg.Etappe(i, x.Heute, false).StundenHinunter)));
         return (b, Leiten.Expedition.Lagerliste.Where(t => x.KannHeute(wer.Nummer, t) == Lagergrund.Geht).ToList());
@@ -264,6 +265,7 @@ public sealed partial class Spielwerte
     public JsonObject Frage()
     {
         JsonObject Bau(string titel, IEnumerable<string> antworten, string gedanke = "") => new() { ["titel"] = titel, ["gedanke"] = gedanke, ["name"] = "", ["gesicht"] = new JsonObject(), ["antworten"] = Texteliste(antworten) }; if (_t.Frage == KeineLager) return Bau(T("seite.spiel_keine_lager"), new[] { T("seite.spiel_keine_lager_ja"), T("allgemein.zurueck") });
+        if (_t.Frage == AlleinWeiter) return Bau(T("seite.spiel_allein_frage"), new[] { T("seite.spiel_allein_ja"), T("seite.spiel_allein_nein") });
         if (_t.Frage == LagerWeg && Ex?.LagerFrage is { } f) return Bau(T(Leitentexte.Schluessel(Haltegrund.LagerWeg)), f.Wege.Select(w => T(Leitentexte.Schluessel(w.Art))).Append(T(Leitentexte.Schluessel(Auswegart.Schluss)))); return Bau(T("seite.spiel_absagen_frage"), new[] { T("seite.spiel_absagen_ja"), T("seite.spiel_absagen_nein") });
     }
     /// <param name="nr">Minus 1 heißt, der Spieler hat das Blatt geschlossen.</param>
@@ -275,6 +277,7 @@ public sealed partial class Spielwerte
             case KeineLager: if (nr != 0) return Seitennamen.Packliste; SetzeStil(Expeditionsart.Alpinstil); return _kern.GeheLos();
             case Absagen when nr == 0: _kern.RaeumeTourAb(); _t = new Tourstand(); return Seitennamen.Ziel;
             case Abbrechen or Aufgeben when nr == 0 && Ex is { } x: x.BrichAb(); return NachTag();
+            case AlleinWeiter: if (nr >= 0) Ex?.GehtAllein(nr == 0); return nr < 0 || Ex is null ? Seitennamen.Expedition : NachTag();
             case LagerWeg when Ex?.LagerFrage is { } l: if (nr < 0) return Seitennamen.Expedition; if (nr > l.Wege.Count) return Seitennamen.Expedition; Ex.Waehle(l.Lager, nr < l.Wege.Count ? l.Wege[nr] : null); return NachTag();
             case Absagen or Abbrechen: return Seitennamen.Planung;                    // Aufgeben fragt auf der Seite der Expedition, dahin geht es auch zurück
         }

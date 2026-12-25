@@ -157,6 +157,8 @@ public sealed class Berggruppe
     public IEnumerable<Mitglied> Lebende => Leute.Where(l => l.Lebt);
     public Stelle Naechste => Weg.Stellen[Math.Min(Stelle, Weg.Stellen.Count - 1)];
     public int Feld => Daheim >= 0 ? Daheim : Stelle < Weg.Stellen.Count ? Weg.Stellen[Stelle].FeldVon : Weg.Stellen[^1].FeldBis;
+    /// <summary>So viele Stunden rechnen sie für hinauf und denselben Weg zurück, bei gutem Wetter.</summary>
+    public double GeplanteStunden => (PlanAuf?.Stunden ?? 0) + (PlanZurueck?.Stunden ?? 0);
     public Streckenplan Plan => !Abwaerts ? PlanAuf! : Umgekehrt ? PlanZurueck! : PlanAb!;
     /// <summary>Anteil der geplanten Zeit bis zum Ziel, der schon hinter ihnen liegt.</summary>
     public double Geschafft => Abwaerts ? 1 : PlanAuf is null || PlanAuf.Stunden <= 0 ? 0 : 1 - PlanAuf.StundenAb[Stelle] / PlanAuf.Stunden;

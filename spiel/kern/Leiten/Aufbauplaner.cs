@@ -26,12 +26,14 @@ public sealed class Aufbauplaner
     private readonly int _vorne, _pauseNach, _pauseOben, _vorGipfel, _grossAb, _gemeinsamAb, _laeufe; private readonly double[] _bisM, _mal; private readonly (int Ab, int Nach10, int Steil)[] _ruhe;
     /// <summary>Über dieser Höhe wird nur bei gutem Wetter getragen.</summary>
     public double ObenAb => _oben; public double NichtUeber => _nichtUeber; public int Vorne => _vorne; public int PauseNach => _pauseNach; public int PauseOben => _pauseOben;
+    /// <summary>So trägt man am Berg oben wirklich: jeden zweiten Tag, und nach so vielen Lasten hintereinander geht es zum Ausruhen hinunter (1972). Der Planer rechnet weiter mit <see cref="PauseOben"/>.</summary>
+    public int ObenHintereinander { get; } public int ObenDazwischen { get; }
     public double GutUnten { get; } public double GutOben { get; }
 
     public Aufbauplaner(JsonElement expedition)
     {
         var a = expedition.GetProperty("aufbauen"); double Z(string n) => a.GetProperty(n).GetDouble(); static double[] L(JsonElement x) => x.EnumerateArray().Select(y => y.GetDouble()).ToArray();
-        _wegTage = Z("weg_tage_je_stunde"); _unterVier = Z("unter_vier_mal"); _vorne = (int)Z("vorne_leute"); _oben = Z("oben_ab_m"); _pauseNach = (int)Z("pause_unten_nach_lasten"); _pauseOben = (int)Z("pause_oben_tage"); _nichtUeber = Z("nicht_ueber_anpassung_m"); _vorGipfel = (int)Z("ruhetage_vor_gipfel"); _grossAb = (int)Z("gross_ab_leuten"); _gemeinsamAb = (int)Z("gemeinsam_ab_leuten");
+        _wegTage = Z("weg_tage_je_stunde"); _unterVier = Z("unter_vier_mal"); _vorne = (int)Z("vorne_leute"); _oben = Z("oben_ab_m"); _pauseNach = (int)Z("pause_unten_nach_lasten"); _pauseOben = (int)Z("pause_oben_tage"); ObenHintereinander = (int)Z("oben_hintereinander"); ObenDazwischen = (int)Z("oben_dazwischen_tage"); _nichtUeber = Z("nicht_ueber_anpassung_m"); _vorGipfel = (int)Z("ruhetage_vor_gipfel"); _grossAb = (int)Z("gross_ab_leuten"); _gemeinsamAb = (int)Z("gemeinsam_ab_leuten");
         _laeufe = (int)Z("laeufe"); _luecke = Z("angepasst_je_woche"); GutUnten = Z("gut_unten"); GutOben = Z("gut_oben"); _ruhe = a.GetProperty("gemeinsam").EnumerateArray().Select(x => (x.GetProperty("ab").GetInt32(), x.GetProperty("nach_10_tagen").GetInt32(), x.GetProperty("vor_dem_steilen").GetInt32())).ToArray();
         a = a.GetProperty("traegt_kg"); _grundKg = Z("grund"); _jeKraft = Z("je_kraft"); _pechKg = Z("pech"); _bisM = L(a.GetProperty("bis_m")); _mal = L(a.GetProperty("mal"));
     }

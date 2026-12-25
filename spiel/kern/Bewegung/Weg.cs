@@ -28,7 +28,9 @@ public sealed class Stelle
     public bool Abseilen { get; init; }
     /// <summary>Minuten für einen Bergsteiger mit 5, gleich für alle. Danach werden nur Etappen eingeteilt.</summary>
     public required double Minuten { get; init; }
-    internal Stelle Mit(int nr) => new() { Nr = nr, Glieder = Glieder, LaengeM = LaengeM, Hoehenmeter = Hoehenmeter, Wert = Wert, Gefahr = Gefahr, Ort = Ort, Linie = Linie, Abseilen = Abseilen, Minuten = Minuten, Pendel = Pendel };
+    /// <summary>So viele Stunden kostet es hier, die Fixseile erst zu legen, wenn eine Expedition heute an diesem Stück arbeitet (P98). Sonst 0.</summary>
+    public double Seilarbeit { get; internal set; }
+    internal Stelle Mit(int nr) => new() { Nr = nr, Glieder = Glieder, LaengeM = LaengeM, Hoehenmeter = Hoehenmeter, Wert = Wert, Gefahr = Gefahr, Ort = Ort, Linie = Linie, Abseilen = Abseilen, Minuten = Minuten, Pendel = Pendel, Seilarbeit = Seilarbeit };
     /// <summary>Hier wird hinübergependelt (P346), sonst null. Dann hat die Stelle nur ein Glied, das Feld, in dem man sich festhält.</summary>
     public Pendel? Pendel { get; init; }
     public bool Klettern => Wert >= 3;

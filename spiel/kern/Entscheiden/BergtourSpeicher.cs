@@ -44,9 +44,16 @@ public sealed partial class Bergtour
 
     private const string Abseilen = "abseilen";       // statt eines Wegs hinunter: auf der eigenen Linie abgeseilt (P340)
     // Eine Route aus der Karte steht nur mit ihrer Kennung da, eine eigene Linie mit ihren Feldern
-    internal static JsonNode Speichern(Weg w) => w.Route is { } r ? JsonValue.Create(r.Id) : new JsonObject { ["linie"] = w.Stellen[0].Linie, ["felder"] = Feld(w.Stellen.SelectMany(s => s.Glieder).Select(x => x.Feld)) };
-    internal Weg LadeWeg(JsonNode n, bool ab) => n is JsonObject o ? Weg.Ueber(_g, Nummern(o["felder"]), _u.Regeln, _welt.Jahr.Steht, o["linie"]?.GetValue<string>())
-        : Weg.Auf(_g, _g.Route(n.GetValue<string>()) ?? throw new InvalidDataException("Route " + n), _u.Regeln, ab, _welt.Jahr.Steht);
+    internal static JsonNode Speichern(Weg w)
+    {
+        if (w.Route is { } r) return JsonValue.Create(r.Id); var o = new JsonObject { ["linie"] = w.Stellen[0].Linie, ["felder"] = Feld(w.Stellen.SelectMany(s => s.Glieder).Select(x => x.Feld)) };
+        if (w.Stellen.Any(s => s.Seilarbeit > 0)) o["seilarbeit"] = Feld(w.Stellen.Select(s => s.Seilarbeit)); return o;
+    }
+    internal Weg LadeWeg(JsonNode n, bool ab)
+    {
+        if (n is not JsonObject o) return Weg.Auf(_g, _g.Route(n.GetValue<string>()) ?? throw new InvalidDataException("Route " + n), _u.Regeln, ab, _welt.Jahr.Steht);
+        var w = Weg.Ueber(_g, Nummern(o["felder"]), _u.Regeln, _welt.Jahr.Steht, o["linie"]?.GetValue<string>()); if (o["seilarbeit"] is { } sa) { var z = Zahlen(sa); for (int i = 0; i < Math.Min(z.Length, w.Stellen.Count); i++) w.Stellen[i].Seilarbeit = z[i]; } return w;
+    }
 
     private static JsonObject Speichern(Streckenplan p) => new() { ["wer"] = Feld(p.Wer), ["h"] = Feld(p.StundenAb), ["e"] = new JsonArray(p.EnergieAb.Select(e => (JsonNode?)Feld(e)).ToArray()) };
     private static Streckenplan LadePlan(JsonNode? n, Weg w) => new() { Weg = w, Wer = Nummern(n!["wer"]), StundenAb = Zahlen(n["h"]), EnergieAb = n["e"]!.AsArray().Select(Zahlen).ToArray() };

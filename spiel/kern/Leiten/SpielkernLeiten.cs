@@ -105,15 +105,35 @@ public sealed partial class Spielkern
     {
         var x = Expedition ?? throw new InvalidOperationException("Es läuft keine Expedition"); auftraege ??= x.Vorschlag(); _etappe = null; _etappenauftrag = null;
         if (x.Da.FirstOrDefault(l => l.M.Spieler) is not { } ich || auftraege.FirstOrDefault(a => a.Wer == ich.Nummer) is not { Wer: > 0 } a || a.Nach == a.Von) return null; bool zurueck = a.Was is Tagwerk.LastenTragen or Tagwerk.WegVorbereiten or Tagwerk.SeilePruefen or Tagwerk.Gipfelgang; int von = Math.Min(a.Von, a.Nach), bis = Math.Max(a.Von, a.Nach);
-        var mit = auftraege.Where(b => b.Was == a.Was && b.Von == a.Von && b.Nach == a.Nach && b.Gruppe == a.Gruppe).Select(b => x.Von(b.Wer)).Where(l => l.Da).ToArray(); var f = _expeditionskarte!.Felder(von, bis, a.Was == Tagwerk.WegVorbereiten ? (x.Lager[bis].Weg + 1) / x.P.Aufbau.Wegtage(x.Berg.Etappe(von, x.Heute, false).Stunden) : 1); if (f.Length < 2) return null; var regeln = Unterwegs.Regeln;
+        var mit = auftraege.Where(b => b.Was == a.Was && b.Von == a.Von && b.Nach == a.Nach && b.Gruppe == a.Gruppe).Select(b => x.Von(b.Wer)).Where(l => l.Da).ToArray(); bool arbeit = a.Was == Tagwerk.WegVorbereiten; double wegtage = arbeit ? x.P.Aufbau.Wegtage(x.Berg.Etappe(von, x.Heute, false).Stunden) : 1; var heute = arbeit ? x.WegHeute(mit, bis) : default;
+        var f = _expeditionskarte!.Felder(von, bis, arbeit ? (x.Lager[bis].Weg + heute.Tage) / wegtage : 1); if (f.Length < 2) return null; if (arbeit) _expeditionskarte.HaengeSeile(f, bis, x.Heute); _etappenweg = arbeit ? heute.Tage : 0; var regeln = Unterwegs.Regeln;
         var auf = Weg.Ueber(Gelaende!, f, regeln, Welt!.Jahr.Steht, "expedition"); var ab = auf.HatPendel ? auf.Hinunter("expedition", Unterwegs.Fixseile.Liegt) : Weg.Ueber(Gelaende!, f.Reverse().ToArray(), regeln, Welt.Jahr.Steht, "expedition"); double los = a.Was == Tagwerk.Gipfelgang ? Math.Max(0, Leiterregeln.Aufbruch(x.Jetzt(mit[0]), auf.Stellen.Sum(s => s.Minuten) / 60) ?? 3) : x.Aufbruch(mit, a.Von, a.Nach, zurueck ? .8 : .5);
         var t = NeueTour(new Tourverlauf { Gegend = Welt.Gelaende.Ordner, Beginn = x.Heute, BeginnUhr = los, Ausgangspunkt = f[0], Expedition = true }); var fuehrer = Leiterregeln.Gruppenfuehrer(mit.Select(x.Jetzt).ToArray(), auf.Stellen.Max(s => s.Wert), x.Jetzt(x.Chef)).Nummer;
         var g = new Berggruppe { Auf = auf, Ab = ab, Art = Gruppenart.Expedition, Auftrag = true, Leiter = x.Jetzt(x.Chef), Beginn = x.Heute.ToDateTime(TimeOnly.MinValue).AddHours(los), Fuehrer = mit.First(l => l.Nummer == fuehrer).M, Gipfeltag = a.Was == Tagwerk.Gipfelgang, NurHin = !zurueck && a.Nach > a.Von, NurHinunter = a.Nach < a.Von, Neuland = x.Neuland };
         // Funk haben sie, wenn die Expedition welchen hat. ANNAHME: Aus dem Lager nehmen sie je Kopf eine Einheit Medizin mit, der Rest kommt zurück
-        g.Funk = x.Funk; g.Medizin = Math.Min(x.Lager[0].Medizin, mit.Length); x.Lager[0].Medizin -= g.Medizin; g.Leute.AddRange(mit.Select(l => l.M)); (t.Rivale, t.Zuschauer) = (x.RivaleDa!(x), x.ZuschauerBei!(x, von)); t.Beginne(g);
+        g.Funk = x.Funk; g.Medizin = Math.Min(x.Lager[0].Medizin, mit.Length); x.Lager[0].Medizin -= g.Medizin; g.Leute.AddRange(mit.Select(l => l.M)); (t.Rivale, t.Zuschauer) = (x.RivaleDa!(x), x.ZuschauerBei!(x, von)); if (arbeit) LegtSeile(g, von, bis, x.Lager[bis].Weg / wegtage, heute.Stunden); t.Beginne(g);
         // Wer nur für den Tag am Weg arbeitet oder trägt, dreht rechtzeitig um, auch wenn er nicht ganz hinkommt
         if (zurueck && g.Umkehrzeit is null) { var (_, dunkel) = Vorausschau.Hell(g.Beginn); var spaet = g.Beginn.Date.AddHours(Leiterregeln.Umkehrzeit(x.Jetzt(x.Chef), (dunkel - g.Beginn.Date).TotalHours, g.PlanZurueck!.Stunden)); g.Umkehrzeit = spaet > g.Beginn.AddHours(1) ? spaet : g.Beginn.AddHours(4); }
         _etappe = t; _etappenauftrag = a; return t;
+    }
+
+    /// <summary>
+    /// Am neuen Stück werden Seile gelegt. ANNAHME: Wie in der groben Rechnung zählt dort die Arbeit und nicht das freie Klettern (P98, P117), und sie dauert so lange, dass der Tag so lang wird, wie es beim Einteilen heißt. Verteilt wird sie auf die neuen Kletterstellen.
+    /// </summary>
+    private void LegtSeile(Berggruppe g, int von, int bis, double fertig, double stunden)
+    {
+        var neu = g.Auf.Stellen.Where(s => s.Klettern && _expeditionskarte!.Anteil(von, bis, s.FeldBis) > fertig + 1e-9).ToArray(); double minuten = neu.Sum(s => s.Minuten); if (minuten <= 0) return;
+        var zwei = g.Leute.OrderBy(l => l.Wer[Faehigkeit.Ausdauer]).Take(2).ToArray(); double weg = Vorausschau.Strecke(zwei, g.Auf, g.Beginn, false, false).Stunden + Vorausschau.Strecke(zwei, g.Ab, g.Beginn, true, false).Stunden;
+        foreach (var s in neu) s.Seilarbeit = Math.Max(0, stunden - weg) * s.Minuten / minuten; Vorausschau.Vergiss();
+    }
+    private double _etappenweg;
+    /// <summary>Welchen Teil vom Stück, das sie sich vorgenommen hatten, sie heute geschafft haben. Wo sie umgekehrt sind, hört das Seil auf.</summary>
+    private double Seilstueck(Bergtour t, Expedition x, Tagesauftrag a)
+    {
+        double tage = x.P.Aufbau.Wegtage(x.Berg.Etappe(a.Von, x.Heute, false).Stunden), fertig = x.Lager[a.Nach].Weg / tage, wollten = Math.Min(1, fertig + _etappenweg / tage), da = fertig; var g = t.Gruppen[0]; if (wollten <= fertig) return 1;
+        foreach (var h in t.Gruppen) da = Math.Max(da, h.WarOben ? wollten : h.Umgekehrt && h.Weg.Stellen.Count > 0 ? Math.Min(wollten, _expeditionskarte!.Anteil(a.Von, a.Nach, h.Weg.Stellen[0].FeldVon)) : fertig);
+        if (da < wollten - 1e-9) { Unterwegs.Fixseile.Loesche(g.Auf.Stellen.Where(s => s.Klettern && _expeditionskarte!.Anteil(a.Von, a.Nach, s.FeldBis) > da + 1e-9).SelectMany(s => s.Glieder).Select(y => y.Feld)); Vorausschau.Vergiss(); }
+        return Math.Clamp((da - fertig) / (wollten - fertig), 0, 1);
     }
 
     /// <summary>Der Spieler nimmt eine Schmerztablette oder ein Aufputschmittel (P121), unterwegs aus der Medizin der Gruppe, sonst aus dem Lager. Falsch, wenn keine da ist.</summary>
@@ -139,6 +159,8 @@ public sealed partial class Spielkern
     private IReadOnlyList<int>? NimmEtappe(Expedition x, IReadOnlyList<Expeditionsteilnehmer> leute, Tagesauftrag a)
     {
         if (_etappe is not { } t || _etappenauftrag is not { } mein || a.Von != mein.Von || a.Nach != mein.Nach || leute.All(l => t.Gruppen.All(g => g.Leute.All(m => m.Nummer != l.Nummer)))) return null;
+        foreach (var g in t.Gruppen) foreach (var m in g.Leute) if (leute.FirstOrDefault(l => l.Nummer == m.Nummer) is { } ich) ich.Unterwegs = (g.Jetzt - g.Beginn).TotalHours;
+        if (a.Was == Tagwerk.WegVorbereiten) { double teil = Seilstueck(t, x, a); x.WegGeschafft = teil * _etappenweg; return teil <= 0 ? Array.Empty<int>() : t.Gruppen.Where(g => g.WarOben || g.Umgekehrt).SelectMany(g => g.Leute).Where(m => m.Lebt).Select(m => m.Nummer).ToArray(); }
         return t.Gruppen.Where(g => g.WarOben || g.NurHinunter && g.Stand == Gruppenstand.AmZiel).SelectMany(g => g.Leute).Where(m => m.Lebt).Select(m => m.Nummer).ToArray();
     }
 
@@ -147,7 +169,7 @@ public sealed partial class Spielkern
     private void SpeichereExpedition(JsonObject stand)
     {
         if (Expedition is not { } x) return; var o = x.Speichern(Entscheiden.Bergtour.Speichern); o["linie"] = _expeditionslinie!.Speichern(); o["stellen"] = new JsonArray(_expeditionskarte!.Lager[1..^1].Select(n => (JsonNode?)n).ToArray());
-        if (_etappenauftrag is { } a) o["etappe"] = new JsonArray(a.Wer, (int)a.Was, a.Von, a.Nach, a.Gruppe, a.Leicht ? 1 : 0); stand[ExpeditionImStand] = o;
+        if (_etappenauftrag is { } a) o["etappe"] = new JsonArray(a.Wer, (int)a.Was, a.Von, a.Nach, a.Gruppe, a.Leicht ? 1 : 0, _etappenweg); stand[ExpeditionImStand] = o;
     }
     /// <summary>Nach der Tour laden, denn die laufende Etappe des Spielers steht dort.</summary>
     private void LadeExpedition(JsonObject stand, Zufall wuerfel)
@@ -159,7 +181,7 @@ public sealed partial class Spielkern
             // Wer gerade auf einer Etappe ist, den gibt es nur einmal: Er kommt aus der Tour
             var unterwegs = Bergtour?.Gruppen.SelectMany(g => g.Leute).GroupBy(m => m.Nummer).ToDictionary(m => m.Key, m => m.First()) ?? new();
             Expedition = Verbinde(Leiten.Expedition.Laden(o, Expeditionsplaner, Koerperregeln, Gemuetsregeln, Basislagerregeln, _expeditionskarte, wuerfel, m => unterwegs.TryGetValue(m["nr"]!.GetValue<int>(), out var da) ? da : Entscheiden.Bergtour.LadeMitglied(m, (nr, a) => Geher(nr, a), Eigenschaften, Welt), Beziehungen, Abnutzung, Welt!.Jahr.FunkspruchKommtDurch));
-            if (o["etappe"] is JsonArray e && Bergtour is not null) { var z = e.Select(n => n!.GetValue<int>()).ToArray(); _etappenauftrag = new Tagesauftrag(z[0], (Tagwerk)z[1], z[2], z[3], z[4], z[5] == 1); _etappe = Bergtour; }
+            if (o["etappe"] is JsonArray e && Bergtour is not null) { var z = e.Take(6).Select(n => n!.GetValue<int>()).ToArray(); _etappenweg = e.Count > 6 ? e[6]!.GetValue<double>() : 0; _etappenauftrag = new Tagesauftrag(z[0], (Tagwerk)z[1], z[2], z[3], z[4], z[5] == 1); _etappe = Bergtour; }
         }
         catch (Exception e) when (e is NullReferenceException or InvalidOperationException or FormatException or InvalidDataException or ArgumentException or KeyNotFoundException or IndexOutOfRangeException or System.Text.Json.JsonException)
         { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }

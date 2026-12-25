@@ -216,7 +216,7 @@ public sealed class Marsch
     {
         var k = x.M.Koerper; double a = Hoehe(von), b = Hoehe(bis);
         if (etappen > 0) for (int i = 0; i < etappen; i++) K.Bewege(k, new Stueck { Kletterer = x.Nummer, Tag = Heute, Uhr = 8 + i * R.GehenStunden * .7, Stunden = R.GehenStunden, FeldVon = 0, FeldBis = 0, HoeheVon = a, HoeheBis = b, Art = Stueckart.Gehen, Schnee = Schneestufe.Keiner, LastAnteil = x.OhneLast ? 0 : R.Last }, _wetter.Luft((a + b) / 2, Heute, 12), _w, Koerper);
-        var platz = new Rastplatz(Platzart.Basislager); if (etappen == 0) K.Raste(k, 8, platz, _wetter.Luft(b, Heute, 12), _w, Koerper); K.Schlafe(k, 9, platz, _wetter.Luft(b, Heute, 2), _w, Koerper);
+        var platz = new Rastplatz(Platzart.Basislager); double ruhe = Math.Clamp(15 - etappen * R.GehenStunden, 0, 8); if (ruhe > 0) K.Raste(k, ruhe, platz, _wetter.Luft(b, Heute, 12), _w, Koerper); K.Schlafe(k, 9, platz, _wetter.Luft(b, Heute, 2), _w, Koerper);
         if (satt < 1) satt = Math.Min(1, satt + K.FindetEssen(k, b, Heute.Month is 12 or <= 2)); K.Tagesende(k, new Tageslage(Heute, b, Aufenthalt.Anmarsch, Rationen: satt), _w, Koerper); G.Tag(k, x.M.Gemuet, x.M.Wesen, false, false, leute, etappen == 0);
         if (!x.M.Lebt) { Melde(Marschereignis.Gestorben, x.Nummer); Trauer(x); }
     }
