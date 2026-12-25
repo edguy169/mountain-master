@@ -159,6 +159,20 @@ Kommt nach EICHEN-B, weil es Regeln am Berg betrifft. Zeilen in `spiel/WM_ANFRAG
 7. **Was man von einer Bergseite sieht und welche Ausrüstung eine Route braucht (43),** aus der Karte statt geschätzt.
 8. **Tragtiere (P349, Konzept v452).** Je Basislager in `daten/anmarsch.json` eintragen, welches Tier es gibt (Yak, Maultier, Pferd, Kamel oder keins), nie über Gletscher. Mieten beim Planen des Anmarschs, je Tier ein Träger dazu, Last, Kosten, Umweg bei kaputter Brücke, Verletzte tragen, auch auf dem Rückmarsch. Der Leiter schlägt selbst welche vor, wo sie passen. Bild und Name auf der Packseite. Auf Abenteuern den Kaufpreis der Kamele und das Geld zurück am Ende, sobald die Karriere läuft. Bei einer einzelnen Tour kostet nichts.
 
-# FIX-10, Funde aus RED 3 und herrenlose Anfragen (in Vorbereitung, nicht freigegeben)
+# FIX-10, Funde aus RED 3 und herrenlose Anfragen (25.12.2026, freigegeben)
 
-Wird geschrieben, wenn beide Prüfer abgegeben haben. Sicher dabei sind die Funde aus `spiel/BERICHT_RED3_K.md` (außer R1, das macht WM-KIND, und R3 bis R5, R23 und R24, soweit sie zu späteren Paketen gehören) und die Anfragen 25, 30, 35, 36 und 37 aus `spiel/WM_ANFRAGEN.md`, deren Themen schon fertig sind. Das Lernen im Beruf (R3) gehört hierher.
+Beide Prüfer haben abgegeben. Lesen: `spiel/WM_GERUEST.md`, `spiel/BERICHT_RED3_C.md`, `spiel/BERICHT_RED3_K.md`, die genannten Zeilen in `spiel/WM_ANFRAGEN.md`. Konzept v452, nur die Stellen der Funde.
+
+**Grenzen.** Gebaut wird in `spiel/kern/Karriere/` (alle Ordner außer `Leute/Kindheit`), eigene Daten und Prüfungen. Die Regeln am Berg gehören EICHEN-B, die Kindheit und die Seiten WM-KIND. Jeden Fund zuerst nachstellen, dann beheben, dann eine Prüfung, die ohne die Behebung rot ist.
+
+1. **Schwer.** A1 (altes Blatt, Laden und Nachfragen ändern die Welt) und A2 (am Rückkehrtag gleich wieder los). Danach 20 Welten mit häufigem Speichern, Laden und Nachfragen, keine einzige Abweichung.
+2. **Aus RED3-C:** B1 bis B6, C1 bis C3 und die beiden Vermutungen (prüfen und beheben, wenn sie stimmen).
+3. **Aus RED3-K:** R2 (Wohnen und Essen wirken auf Erholung und Verfassung), R3 (bei der Arbeit lernen und Form halten), R6 bis R12, R13 bis R22, R25. B6 und R7 sind dasselbe.
+   - **R25, gute Monate:** Die Ziele im Yosemite liegen in der falschen Wetterzone. Prüfen, dass El Capitan und Half Dome in der Karriere April bis Juni, September und Oktober haben. Dasselbe für alle Zonen unter `von_hand` in `daten/reisezeit.json`: Jede muss mindestens ein Ziel der Karriere haben.
+   - **R13:** Es bleibt beim Geburtstag, das ist so entschieden (P343). Nichts ändern.
+   - R1 macht WM-KIND. R4, R5, R23 und R24 stehen in späteren Paketen.
+4. **Herrenlose Anfragen:** 25, 30, 35, 36 (Teil im Kern) und 37.
+5. **Die zehn Stellen, die keine Prüfung merkt** (`BERICHT_RED3_C.md`), bekommen je eine Prüfung, dazu die zwei, die nur zufällig auffielen.
+6. **Expeditionen ab 4.850 m** für Berge ohne Hütten auch in Planung und Geld statt 6.500 m (Frage 3 in `spiel/BERICHT_EICHEN.md`), damit Denali, Logan und Vinson mit Lagern geplant werden.
+
+**Fertig heißt:** je Fund eine Zeile im Bericht `spiel/BERICHT_FIX10.md` (nachgestellt, behoben, Prüfung), Anfragen auf erledigt, drei Welten bis 1985 neu gezählt wie in RED3-K, `WeltTests` grün und nicht langsamer. Höchstens ein Gesamtlauf ganz am Ende.
