@@ -8,9 +8,9 @@ public static class Seitennamen
     public const string Start = "start", Ziel = "ziel", Team = "team", Heimat = "heimat", Aussehen = "aussehen", Talent = "talent",
         Charakter = "charakter", Packliste = "packliste", Einstellungen = "einstellungen", Menue = "menue", Profil = "profil", Gesicht = "gesicht",
         Expedition = "expedition", Planung = "planung", AmBerg = "berg", Bericht = "bericht", Morgen = "morgen", Frage = "frage", Blatt = "blatt", Rueckfrage = "rueckfrage",
-        Berg3D = "berg3d", Route = "route", Linie = "linie";
+        Berg3D = "berg3d", Route = "route", Linie = "linie", Rollen = "rollen", Gegend = "gegend";
 
-    public static readonly IReadOnlySet<string> Ueber = new HashSet<string> { Menue, Profil, Morgen, Frage, Blatt, Rueckfrage };
+    public static readonly IReadOnlySet<string> Ueber = new HashSet<string> { Menue, Profil, Morgen, Frage, Blatt, Rueckfrage, Rollen, Gegend };
     /// <summary>Seiten, die es nur gibt, solange eine Tour läuft.</summary>
     public static readonly IReadOnlySet<string> AufTour = new HashSet<string> { Expedition, Planung, AmBerg };
 }

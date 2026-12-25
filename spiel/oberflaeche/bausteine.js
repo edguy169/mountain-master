@@ -79,12 +79,12 @@
     });
   }
 
-  /** Zeile mit Name, Pfeil, Wert, Pfeil. senden bekommt id und Richtung. */
-  function zeile(z, senden) {
+  /** Zeile mit Name, Pfeil, Wert, Pfeil. senden bekommt id und Richtung. Mit oeffne ist der Wert selbst ein Knopf. */
+  function zeile(z, senden, oeffne) {
     return h('div', '.zeile', null, [
       h('span', '.name', null, z.name),
       pfeil(-1, z.name, function (r) { senden(z.id, r); }, z.id, !z.frei),
-      h('span', '.wert', null, z.wert),
+      oeffne ? h('button', '.wert.liste', { bei: oeffne, merk: z.id + '_liste' }, [z.wert, zeichen('unten', 18, 2)]) : h('span', '.wert', null, z.wert),
       pfeil(1, z.name, function (r) { senden(z.id, r); }, z.id, !z.frei)
     ]);
   }

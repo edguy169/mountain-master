@@ -111,7 +111,7 @@ public sealed partial class Bergtour
             var weg = wahl.Neu?.Weg ?? g.Weg; int ab = wahl.Neu?.Stelle ?? g.Stelle; var plan = anders ?? g.Plan;
             var en = kraft ?? energie; int bis = x[0].Bis; foreach (var s in x) bis = Math.Min(bis, s.Bis); double stunden = x.Max(s => s.Stunden), rest = plan.StundenAb[bis];
             var braucht = new double[n]; for (int i = 0; i < n; i++) { var (s, p) = Wo(i); braucht[i] = x[s].Energie[p] + plan.Energie(leute[i].Nummer, bis, weg.Stellen.Count); }
-            b.Braucht ??= braucht; double ziel = vorher + stunden + rest + Naechte(g, leute, en, braucht); var weit = bis >= weg.Stellen.Count;
+            b.Braucht ??= braucht; double spaeter = Naechte(g, leute, en, braucht), ziel = vorher + stunden + rest + spaeter; bool biwak = was == Was.Biwak; var weit = bis >= weg.Stellen.Count;
             Dazu(wahl, i =>
             {
                 var (s, p) = Wo(i); var l = leute[i]; double kosten = x[s].Energie[p] + (weit && g.Abwaerts ? 0 : weit ? BisSicherOben(g, leute, l) : BisSicher(g, leute, l, weg, bis, anders));
@@ -125,7 +125,7 @@ public sealed partial class Bergtour
                 bool knapp = l.Rationen - vorher / 24 < 1;
                 return new Moeglichkeit(was)
                 {
-                    Stunden = ziel, Chance = c, Summe = x[s].Summe[p], Fehlversuche = vorher < 1 && t == g.Technik && anders is null ? fehl : 0, Wetter = wetter ?? x[s].Wetter, Rueckweg = Math.Min(9, r), Nacht = dunkel2 ?? x[s].ImDunkeln,
+                    Stunden = ziel, Naechte = (int)Math.Round(spaeter / Nachtstunden) + (biwak ? 1 : 0), Nachtstunden = spaeter + (biwak ? vorher : 0), Chance = c, Summe = x[s].Summe[p], Fehlversuche = vorher < 1 && t == g.Technik && anders is null ? fehl : 0, Wetter = wetter ?? x[s].Wetter, Rueckweg = Math.Min(9, r), Nacht = dunkel2 ?? x[s].ImDunkeln,
                     VorratKnapp = knapp, WegWeit = knapp && Tage(ziel + (g.Abwaerts ? 0 : g.PlanAb!.Stunden)) > 1, Stilbruch = stilbruch,
                 };
             }, weg.Stellen[bis - 1].FeldBis);
@@ -152,7 +152,7 @@ public sealed partial class Bergtour
             if (beste is null)
             {
                 // So kommen sie hier nicht weiter. Bleiben können sie trotzdem, wenn es gar nicht anders geht
-                Dazu(wahl, i => new Moeglichkeit(was) { Stunden = stunden + plan.StundenAb[ab], Chance = warten[i], Wetter = schlimm, Nacht = false, Rueckweg = 1, VorratKnapp = leute[i].Rationen - stunden / 24 < 1, Summe = -E.R.ZuSchwerAb }); return;
+                Dazu(wahl, i => new Moeglichkeit(was) { Stunden = stunden + plan.StundenAb[ab], Naechte = was == Was.Biwak ? 1 : 0, Nachtstunden = was == Was.Biwak ? stunden : 0, Chance = warten[i], Wetter = schlimm, Nacht = false, Rueckweg = 1, VorratKnapp = leute[i].Rationen - stunden / 24 < 1, Summe = -E.R.ZuSchwerAb }); return;
             }
             Weiter(was, Technik.Ueblich, beste, wahl, stunden, kraft, warten, gutDanach ? Bergwetter.Gut : null, false);
         }

@@ -44,7 +44,7 @@ public sealed partial class Spielwerte
     public JsonObject Packliste()
     {
         Sicher(); if (!_t.Laeuft) Packe(); var leute = _t.Laeuft ? Seilschaft.Select(m => m.Nummer).ToList() : _z.Teams[0].Leute; var packs = _t.Laeuft ? Rucksaecke() : _z.Packliste ?? leute.Select(_ => new List<Packstueck>()).Append(new()).ToList();
-        double hoch = _kern.Gelaende is { } g && _kern.Ansicht.LinieAus(Planlinie) is var l ? l.Felder.Max(f => (double)g.Z[f]) : Berg.Hoehe; var kann = Kann(leute.Select(K).ToArray(), hoch); bool gezogen = packs.Any(p => p.Any(x => x.Teil == Teil.Nachzug));
+        bool karte = _t.Laeuft || Betritt(); double hoch = karte && _kern.Gelaende is { } g && _kern.Ansicht.LinieAus(Planlinie) is var l ? l.Felder.Max(f => (double)g.Z[f]) : Berg.Hoehe; var kann = karte ? Kann(leute.Select(K).ToArray(), hoch) : leute.Select(_ => double.MaxValue).ToArray(); bool gezogen = packs.Any(p => p.Any(x => x.Teil == Teil.Nachzug));
         return new JsonObject
         {
             ["auf_tour"] = _t.Laeuft,

@@ -15,8 +15,9 @@ namespace MountainMaster.Kern.Szenen;
 public sealed record Szenenwahl(int Nr, Was Art, string Was, TextRef? Dauer, string? Meinung, bool Rat = false, string? Grund = null, Nothandlung? Hilfe = null, bool? Ja = null)
 {
     public bool Geht => Nr >= 0;
-    internal JsonArray Speichern() => new(Nr, (int)Art, Was, Dauer?.Schluessel, Dauer?.Werte.GetValueOrDefault("zahl"), Meinung, Rat, Grund, (int?)Hilfe, Ja);
-    internal static Szenenwahl Laden(JsonNode n) { var a = n.AsArray(); return new(a[0]!.GetValue<int>(), (Was)a[1]!.GetValue<int>(), a[2]!.GetValue<string>(), a[3]?.GetValue<string>() is { } d ? a[4]?.GetValue<string>() is { } z ? TextRef.Von(d, ("zahl", z)) : TextRef.Von(d) : null, a[5]?.GetValue<string>(), a[6]!.GetValue<bool>(), a[7]?.GetValue<string>(), a.Count > 8 && a[8] is { } h ? (Nothandlung)h.GetValue<int>() : null, a.Count > 9 ? a[9]?.GetValue<bool>() : null); }
+    private static JsonNode? Lueck(TextRef? t) => t is null || t.Werte.Count == 0 ? null : t.Werte.Count == 1 && t.Werte.TryGetValue("zahl", out string? z) ? z : new JsonObject(t.Werte.Select(x => KeyValuePair.Create(x.Key, (JsonNode?)x.Value)));
+    internal JsonArray Speichern() => new(Nr, (int)Art, Was, Dauer?.Schluessel, Lueck(Dauer), Meinung, Rat, Grund, (int?)Hilfe, Ja);
+    internal static Szenenwahl Laden(JsonNode n) { var a = n.AsArray(); return new(a[0]!.GetValue<int>(), (Was)a[1]!.GetValue<int>(), a[2]!.GetValue<string>(), a[3]?.GetValue<string>() is { } d ? a[4] is JsonObject o ? new TextRef(d, o.ToDictionary(x => x.Key, x => x.Value!.GetValue<string>(), StringComparer.Ordinal)) : a[4]?.GetValue<string>() is { } z ? TextRef.Von(d, ("zahl", z)) : TextRef.Von(d) : null, a[5]?.GetValue<string>(), a[6]!.GetValue<bool>(), a[7]?.GetValue<string>(), a.Count > 8 && a[8] is { } h ? (Nothandlung)h.GetValue<int>() : null, a.Count > 9 ? a[9]?.GetValue<bool>() : null); }
 }
 
 /// <summary>

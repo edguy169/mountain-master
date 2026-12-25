@@ -40,12 +40,28 @@ public sealed class ZielSeite : WerteSeite
         MitMenue();
         Auswahl("in_3d", "See it in 3D (Antwort zeige)", _ => kern.Ansicht.Beginne(kern.Werte.GeplanteRoute));
         Auswahl("zeile_aendern", "Ein Pfeil an einer Zeile (Antwort werte)", d => { W.ZielAendern(Text(d, "zeile"), Zahl(d, "richtung")); return null; }, SeitenHilfe.ZeileAendern);
+        Auswahl("gegend", "Klick auf den Namen der Gegend, öffnet die Liste aller Gegenden (Antwort zeige)", _ => Seitennamen.Gegend);
         Auswahl("wuerfeln", "Random climb (Antwort werte)", _ => { W.ZielWuerfeln(); return null; });
         Auswahl("zurueck", "Back (Antwort zeige)", _ => Seitennamen.Start);
         Auswahl("weiter", "Next (Antwort zeige)", _ => Seitennamen.Team);
     }
 
     protected override JsonObject Werte() => W.Ziel();
+}
+
+public sealed class GegendSeite : WerteSeite
+{
+    public GegendSeite(Spielkern kern) : base(kern, Seitennamen.Gegend, "Alle Gegenden zur Auswahl, ein Blatt über Ort und Zeit. Das Suchfeld filtert nur die Anzeige",
+        new Angabe("gewaehlt", Typ.Text, "id der Gegend, die gerade gewählt ist"),
+        new Angabe("region", Typ.Text, "Teil der Welt, der zuerst offen ist"),
+        new Angabe("regionen", Typ.Liste, "Teile der Welt, je id und name"),
+        new Angabe("gegenden", Typ.Liste, "je Gegend id, name, region, ab (leer, sonst fertiger Text, ab wann man dort eine Route kennt) und berge (id und name)"))
+    {
+        Auswahl("nehmen", "Eine Gegend oder ein Berg darin (Antwort zeige)", d => { W.GegendNehmen(Text(d, "gegend"), Text(d, "berg")); return Seitennamen.Ziel; }, new Angabe("gegend", Typ.Text, "id der Gegend"), new Angabe("berg", Typ.Text, "id des Bergs, leer für den ersten der Gegend"));
+        Auswahl("schliessen", "Das Kreuz (Antwort zeige)", _ => Seitennamen.Ziel);
+    }
+
+    protected override JsonObject Werte() => W.Gegend();
 }
 
 public sealed class TeamSeite : WerteSeite

@@ -453,3 +453,28 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .bericht div.bergbild { position: relative; }
 .ergebnis.eng { padding-top: 10px; padding-bottom: 10px; }
 .ergebnis.eng .ergebniszeile { padding-top: 15px; padding-bottom: 15px; }
+
+/* ---- Gegend wählen und Rollen im Team ---- */
+button.wert { width: 100%; border: 1px solid var(--rand); display: flex; align-items: center; justify-content: center; gap: 10px; }
+#ueber .dialog.weltliste { width: 1080px; }
+.weltliste .blatt { height: 720px; }
+.weltliste .fragekopf { align-items: center; }
+.weltliste .fragekopf h2 { flex: none; }
+.weltliste .kreuz.dunkel { align-self: center; }
+.weltliste input { flex: 1; height: 44px; padding: 0 14px; border-radius: 4px; border: 1px solid var(--strich); background: rgba(255, 255, 255, 0.45); color: var(--tinte); font-size: 18px; user-select: text; }
+.weltliste input::placeholder { color: #5C574B; }
+.welt { flex: 1; min-height: 0; display: flex; gap: 28px; }
+.regionen { width: 260px; flex: none; display: flex; flex-direction: column; gap: 4px; }
+.region, .gegend { border: 1px solid transparent; border-radius: 4px; background: none; color: var(--tinte); text-align: left; padding: 9px 12px; font-size: 18px; line-height: 1.2; }
+.region { font-weight: 600; }
+.gegenden { flex: 1; min-width: 0; overflow-y: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px; align-content: start; border-left: 1px solid #B9AE97; padding: 0 8px 0 24px; scrollbar-width: thin; scrollbar-color: #A59C88 transparent; }
+.gegenden p { grid-column: 1 / -1; margin: 9px 12px; font-size: 18px; }
+.gegend { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.gegend .ab { flex: none; font-size: 16px; color: #5C574B; }
+.region:hover, .gegend:hover { background: rgba(255, 255, 255, 0.35); }
+.region.gewaehlt, .gegend.gewaehlt { background: var(--tinteblau); color: #FFFFFF; }
+.gegend.gewaehlt .ab { color: #FFFFFF; }
+.dialog.rollen .zeile .name { width: 190px; color: var(--tinte); font-size: 18px; font-weight: 600; }
+.dialog.rollen .zeile .wert { display: flex; align-items: center; justify-content: center; gap: 10px; background: rgba(255, 255, 255, 0.28); border: 1px solid #5B564A; }
+.dialog.rollen .pfeil { color: var(--tinte); background: none; border-color: var(--strich); }
+.dialog.rollen .pfeil:disabled { color: #A59C88; border-color: #B9AE97; }

@@ -40,7 +40,7 @@ public sealed partial class Spielwerte
 
     public void NeuFertig()
     {
-        if (_neu is not { } n || Einwaende().Count > 0) return; var t = Gezeigt; int stelle = _neuNummer > 0 ? t.Leute.IndexOf(_neuNummer) : -1; int woher = _neuNummer > 0 ? _z.Woher.GetValueOrDefault(_neuNummer) : 0;
+        if (_neu is not { } n || Einwaende().Count > 0) return; var t = _z.Teams.FirstOrDefault(x => _neuNummer > 0 && x.Leute.Contains(_neuNummer)) ?? Gezeigt; int stelle = _neuNummer > 0 ? t.Leute.IndexOf(_neuNummer) : -1; int woher = _neuNummer > 0 ? _z.Woher.GetValueOrDefault(_neuNummer) : 0;
         if (_neuNummer > 0 && _kern.Kartei.Finde(_neuNummer) is { } alt) { _kern.Kartei.Entferne(alt); _z.Woher.Remove(_neuNummer); }
         var k = n.Fertig(_kern.Kartei, W); if (stelle >= 0) { t.Leute[stelle] = k.Nummer; _z.Woher[k.Nummer] = woher; } else if (t.Leute.Count < HoechstensLeute) Nimm(t, k, 0); else _kern.Kartei.Entferne(k);
         if (_z.Profil == _neuNummer) _z.Profil = k.Nummer; _neu = null; _neuNummer = _neuStufe = 0;

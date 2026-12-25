@@ -46,6 +46,18 @@ public static class SeitenTests
     /// <summary>So lange darf ein Klick dauern: am Berg und im Lager vergeht Zeit im Spiel, da ist es die nächste Szene.</summary>
     internal static double Grenze(string seite, string art, bool betreten) => betreten ? Grenzen.GegendSekunden : seite is Seitennamen.AmBerg or Seitennamen.Expedition or Seitennamen.Frage || art is "los" ? Grenzen.SzeneSekunden : Grenzen.KlickSekunden;
 
+    // ---- Alle Karten zur Auswahl (S6, Nachtrag) -----------------------------------------------------------------------------------------------------
+
+    [Pruefung]
+    public static void Alle_Karten_stehen_zur_Wahl_mit_Namen_in_beiden_Sprachen()
+    {
+        var uhr = System.Diagnostics.Stopwatch.StartNew(); long vor = GC.GetTotalMemory(true); using var s = new Spieler(); double start = uhr.Elapsed.TotalSeconds; long mb = (GC.GetTotalMemory(true) - vor) / 1048576;
+        var z = new MountainMaster.Kern.Seiten.Spiel.Reiseziele(Ort.Wurzel(), s.Kern.Daten!); var da = Karten.Ordner(Ort.Wurzel()).SelectMany(o => Directory.GetDirectories(o, "massiv_*")).Where(o => File.Exists(Path.Combine(o, "routen.json"))).Select(o => Path.GetFileName(o)!).ToHashSet();
+        Console.WriteLine($"       {da.Count} Karten, {z.Gebiete.Count} zur Wahl, {z.Gebiete.Sum(g => g.Berge.Count)} Berge, erster Start {start:0.0} s, {mb} MB; ohne bekannte Route: {string.Join(", ", da.Except(z.Gebiete.Select(g => g.Karte)))}");
+        Ist.Gleich("massiv_09_yosemite", z.Gebiete[0].Karte, "die erste Gegend ist das Yosemite Valley");
+        foreach (var g in z.Gebiete) { Ist.Wahr(g.Region.Length > 0 && s.Kern.Texte.Gibt("gegenden.region_" + g.Region), $"{g.Karte} liegt in einem Teil der Welt"); Ist.Wahr(s.Kern.Texte.Gibt(g.Name), $"{g.Karte} hat einen Namen"); }
+    }
+
     [Pruefung]
     public static void Tausende_zufaellige_Klicks_brechen_nichts_ab_und_fassen_keine_Datei_an()
     {

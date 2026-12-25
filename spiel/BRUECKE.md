@@ -213,7 +213,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Das Lager und die ganze Expedition auf einen Blick | `leiste` (objekt, datum, uhr (leer im Lager), ort, wetter, zeichen (klar, wolken, schnee), zustand (text und art), seiten (Menü links, je id, name und an), name und gesicht der eigenen Figur), `kann_vorspulen` (wahrheit, nein, solange die eigene Seilschaft am Berg ist), `heute` (text, was die eigene Figur zuletzt im Lager mitbekommen hat, sonst leer), `jetzt` (liste, höchstens drei Dinge, je nr, titel und knoepfe (Texte)), `berg` (objekt, Umriss der Linie auf einer Fläche von 716 mal 372: titel, begangen und offen (Punkte des Wegs), lager (je name, hoehe, x, y, schild (Höhe des Schilds), steht, vorrat, leute), hier (die eigene Seilschaft am Berg, sonst leer), gipfel, karte), `gruppen` (liste, Seilschaften, je nr, ort, leute (name, text, art, gesicht), traeger (fertiger Text, wie viele Hochträger dabei sind) und morgen (was sie heute tun, leer, solange sie am Berg ist)), `andere` (liste, die selbst angelegten weiteren Teams, je name und wert), `wetterquelle` (text, woher die Vorhersage kommt), `wetter` (liste, fünf Tage, je tag, zeichen, wort und achtung), `vorraete` (liste, je name, wert und art), `plan` (liste, die nächsten Termine, je name und wert) |
+| `werte` | Das Lager und die ganze Expedition auf einen Blick | `leiste` (objekt, datum, uhr (leer im Lager), ort, wetter, zeichen (klar, wolken, schnee), zustand (text und art), seiten (Menü links, je id, name und an), name und gesicht der eigenen Figur), `kann_vorspulen` (wahrheit, nein, solange die eigene Seilschaft am Berg ist), `abstieg` (wahrheit, ja, wenn die Expedition abgebrochen ist und nur noch heruntersteigt, dann gibt es statt der drei Knöpfe oben nur Weiter), `heute` (text, was die eigene Figur zuletzt im Lager mitbekommen hat, sonst leer), `jetzt` (liste, höchstens drei Dinge, je nr, titel und knoepfe (Texte)), `berg` (objekt, Umriss der Linie auf einer Fläche von 716 mal 372: titel, begangen und offen (Punkte des Wegs), lager (je name, hoehe, x, y, schild (Höhe des Schilds), steht, vorrat, leute), hier (die eigene Seilschaft am Berg, sonst leer), gipfel, karte), `gruppen` (liste, Seilschaften, je nr, ort, leute (name, text, art, gesicht), traeger (fertiger Text, wie viele Hochträger dabei sind) und morgen (was sie heute tun, leer, solange sie am Berg ist)), `andere` (liste, die selbst angelegten weiteren Teams, je name und wert), `wetterquelle` (text, woher die Vorhersage kommt), `wetter` (liste, fünf Tage, je tag, zeichen, wort und achtung), `vorraete` (liste, je name, wert und art), `plan` (liste, die nächsten Termine, je name und wert) |
 
 Die Seite schickt als Auswahl
 
@@ -247,6 +247,24 @@ Die Seite schickt als Auswahl
 | `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
 | `antwort` | Eine Antwort (Antwort zeige) | `nr` (zahl, Nummer der Antwort) |
 | `schliessen` | Nicht geantwortet, zählt wie nichts sagen (Antwort zeige) | keine |
+
+### Seite `gegend`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Alle Gegenden zur Auswahl, ein Blatt über Ort und Zeit. Das Suchfeld filtert nur die Anzeige | `gewaehlt` (text, id der Gegend, die gerade gewählt ist), `region` (text, Teil der Welt, der zuerst offen ist), `regionen` (liste, Teile der Welt, je id und name), `gegenden` (liste, je Gegend id, name, region, ab (leer, sonst fertiger Text, ab wann man dort eine Route kennt) und berge (id und name)) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `nehmen` | Eine Gegend oder ein Berg darin (Antwort zeige) | `gegend` (text, id der Gegend), `berg` (text, id des Bergs, leer für den ersten der Gegend) |
+| `schliessen` | Das Kreuz (Antwort zeige) | keine |
 
 ### Seite `gesicht`
 
@@ -414,6 +432,25 @@ Die Seite schickt als Auswahl
 | `aendern` | Edit, dieselben vier Schritte wie bei New climber (Antwort zeige) | keine |
 | `schliessen` | Das Kreuz (Antwort zeige mit der Seite darunter) | keine |
 
+### Seite `rollen`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Wer im Team wofür da ist (P171), ab vier Leuten | `zeilen` (liste, Zeilen mit zwei Pfeilen, je Zeile id, name (fertiger Text), wert (fertiger Text) und frei (nein, wenn es nur einen Wert gibt), dazu gesicht), `kann_aendern` (wahrheit, ja, wenn die eigene Figur leitet und gerade nicht am Berg ist) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `zeile_aendern` | Ein Pfeil an einer Rolle (Antwort werte) | `zeile` (text, id der Zeile), `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
+| `vorschlagen` | Jede Rolle dem Besten geben (Antwort werte) | keine |
+| `schliessen` | Fertig oder das Kreuz (Antwort zeige) | keine |
+
 ### Seite `route`
 
 Der Kern liefert
@@ -547,6 +584,7 @@ Die Seite schickt als Auswahl
 | `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
 | `in_3d` | See it in 3D (Antwort zeige) | keine |
 | `zeile_aendern` | Ein Pfeil an einer Zeile (Antwort werte) | `zeile` (text, id der Zeile), `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
+| `gegend` | Klick auf den Namen der Gegend, öffnet die Liste aller Gegenden (Antwort zeige) | keine |
 | `wuerfeln` | Random climb (Antwort werte) | keine |
 | `zurueck` | Back (Antwort zeige) | keine |
 | `weiter` | Next (Antwort zeige) | keine |

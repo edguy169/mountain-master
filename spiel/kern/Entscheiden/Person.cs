@@ -57,6 +57,9 @@ public sealed record Moeglichkeit(Was Art)
 {
     /// <summary>Zeit bis zum Ziel.</summary>
     public double Stunden { get; init; }
+    /// <summary>So viele Nächte stecken in den <see cref="Stunden"/>, und so lange dauern sie zusammen. Die Seiten nennen sie einzeln (Z1).</summary>
+    public int Naechte { get; init; }
+    public double Nachtstunden { get; init; }
     /// <summary>Chance, dass es ihn auf dem nächsten Stück schwer erwischt oder tötet.</summary>
     public double Chance { get; init; }
     /// <summary>Können minus Schwere an der schwersten Stelle davon, null wenn nichts schwer ist.</summary>

@@ -7,8 +7,8 @@
 
   /** Schickt eine Auswahl der Seite, als Funktion für einen Knopf. */
   function s(seite, art, daten) { return function () { Bruecke.senden(seite, art, daten); }; }
-  function zeilen(seite, liste) {
-    return liste.map(function (z) { return B.zeile(z, function (id, r) { Bruecke.senden(seite, 'zeile_aendern', { zeile: id, richtung: r }); }); });
+  function zeilen(seite, liste, oeffnet) {
+    return liste.map(function (z) { return B.zeile(z, function (id, r) { Bruecke.senden(seite, 'zeile_aendern', { zeile: id, richtung: r }); }, oeffnet === z.id ? s(seite, z.id === 'gebiet' ? 'gegend' : z.id) : null); });
   }
   function texte(schluessel) { return schluessel.map(function (k) { return t(k); }); }
   function tourkopf(seite, nr) { return B.kopf(t('seite.alle_tour_titel'), texte(['seite.alle_tour_1', 'seite.alle_tour_2', 'seite.alle_tour_3']), nr, s(seite, 'menue')); }
@@ -35,12 +35,39 @@
       h('main', '.haupt-links.ziel', null, [
         B.papier('', [B.bergbild(d.bild, d.titel, d.profil), h('div', '.unterschrift', null, [h('h2', '', null, d.titel), h('span', '', null, d.zeit)]), d.karte ? h('button', '.tinte.in3d', { bei: s('ziel', 'in_3d'), merk: 'in_3d' }, t('seite.alle_in_3d')) : null]),
         h('section', '.rechts-spalte', null, [
-          h('div', '.kasten', null, zeilen('ziel', d.zeilen)),
+          h('div', '.kasten', null, zeilen('ziel', d.zeilen, 'gebiet')),
           B.fuss(B.gross(t('seite.ziel_wuerfeln'), s('ziel', 'wuerfeln'), '', 'wuerfel'),
             [B.gross(t('allgemein.zurueck'), s('ziel', 'zurueck')), B.gross(t('seite.alle_weiter'), s('ziel', 'weiter'), 'haupt')])
         ])
       ])
     ];
+  };
+
+  /** Für die Suche: klein und ohne Striche und Punkte über den Buchstaben. */
+  function glatt(text) { return text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').toLowerCase(); }
+
+  // ---- Alle Gegenden: links die Teile der Welt, rechts was es dort gibt. Wer oben etwas eintippt, sucht in allen ----
+  B.seiten.gegend = function (d) {
+    var offen = d.region, liste = h('div', '.gegenden'), links = h('div', '.regionen'), suche = h('input', '', { type: 'text', maxlength: 40, spellcheck: 'false', placeholder: t('seite.gegend_suche'), 'aria-label': t('seite.gegend_suche'), merk: 'suche' });
+    function nimm(g, b) { return s('gegend', 'nehmen', { gegend: g.id, berg: b ? b.id : '' }); }
+    function knopf(g, b) { return h('button', g.id === d.gewaehlt && !b ? '.gegend.gewaehlt' : '.gegend', { bei: nimm(g, b), merk: b ? 'berg_' + b.id : g.id }, [h('span', '', null, b ? b.name + ', ' + g.name : g.name), g.ab ? h('span', '.ab', null, g.ab) : null]); }
+    function male() {
+      var wort = glatt(suche.value.trim()), treffer = [];
+      function passt(x) { return glatt(x.name).indexOf(wort) >= 0; }
+      if (wort) { d.gegenden.filter(passt).forEach(function (g) { treffer.push(knopf(g)); }); d.gegenden.forEach(function (g) { g.berge.filter(passt).forEach(function (b) { treffer.push(knopf(g, b)); }); }); }
+      else d.gegenden.forEach(function (g) { if (g.region === offen) treffer.push(knopf(g)); });
+      liste.textContent = ''; links.textContent = ''; liste.scrollTop = 0;
+      (treffer.length ? treffer.slice(0, 60) : [h('p', '', null, t('seite.gegend_nichts'))]).forEach(function (k) { liste.appendChild(k); });
+      d.regionen.forEach(function (r) { links.appendChild(h('button', r.id === offen && !wort ? '.region.gewaehlt' : '.region', { bei: function () { offen = r.id; suche.value = ''; male(); }, merk: 'region_' + r.id }, r.name)); });
+    }
+    suche.addEventListener('input', male);
+    suche.addEventListener('keydown', function (x) { var erster = liste.querySelector('button'); if (x.key === 'Enter' && suche.value.trim() && erster) erster.click(); });
+    d.gegenden.sort(function (a, b) { return glatt(a.name) < glatt(b.name) ? -1 : 1; });
+    male();
+    return h('section', '.papier.dialog.weltliste', { role: 'dialog' }, h('div', '.blatt', null, [
+      h('div', '.fragekopf', null, [h('h2', '', null, t('seite.gegend_titel')), suche, h('button', '.kreuz.dunkel', { bei: s('gegend', 'schliessen'), beschriftung: t('seite.alle_schliessen') }, B.zeichen('kreuz', 20))]),
+      h('div', '.welt', null, [links, liste])
+    ]));
   };
 
   function paare(liste) {

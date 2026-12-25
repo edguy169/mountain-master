@@ -8,31 +8,53 @@ namespace MountainMaster.Kern.Seiten.Spiel;
 /// <param name="Name">Eigenname aus der Massivliste.</param>
 public sealed record Reiseberg(string Id, string Name, double Hoehe, IReadOnlyList<Route> Routen, bool SchonBis1962);
 
-/// <summary>Eine Gegend des Prototyps (P323).</summary>
-public sealed record Reisegebiet(string Karte, string Name, IReadOnlyList<Reiseberg> Berge);
+/// <summary>Eine Gegend, eine Karte (P323).</summary>
+/// <param name="Name">Schlüssel des Namens in texte/gegenden.en.json und de.json.</param>
+/// <param name="Kartenname">Wie die Karte in der Liste des Kartenprojekts heißt. Gilt, solange es für eine neue Karte noch keinen Text gibt.</param>
+/// <param name="Ab">Das erste Spieljahr, in dem man dort eine Route kennt.</param>
+/// <param name="Region">Der Teil der Welt, leer bei einer Karte, die noch keinem zugeordnet ist.</param>
+public sealed record Reisegebiet(string Karte, string Name, string Kartenname, string Region, int Ab, IReadOnlyList<Reiseberg> Berge);
 
 /// <summary>
-/// Wohin man im Prototyp kann: die drei Gebiete, jeder Berg darin und die Routen, die es im gewählten Jahr gab (P323). Einmal beim Start aus den Karten gelesen, das Gelände selbst kommt erst beim Betreten.
+/// Wohin man kann: alle Gebirge und Kletterwände, deren Karte da ist, aus massive/ und aus dem Kartenprojekt, jeder Berg darin und die Routen, die es im gewählten Jahr gab (P323).
+/// Einmal beim Start aus den Listen der Routen gelesen, das Gelände selbst kommt erst beim Betreten. Welche Karten es gibt, sagt der Ordner, eine neue muss man nirgends eintragen.
+/// Die Karten der Abenteuer ohne Klettern gehören nicht dazu (S8).
 /// </summary>
 public sealed class Reiseziele
 {
-    private static readonly (string Karte, string Name)[] Prototyp = { ("massiv_09_yosemite", "seite.spiel_gebiet_yosemite"), ("massiv_06_eiger_moench_jungfrau", "seite.spiel_gebiet_eiger"), ("massiv_01_everest", "seite.spiel_gebiet_everest") };
+    /// <summary>Mit diesen drei fängt die Liste an, die erste ist beim ersten Start gewählt.</summary>
+    private static readonly string[] Zuerst = { "massiv_09_yosemite", "massiv_06_eiger_moench_jungfrau", "massiv_01_everest" };
+    private const string Massivordner = "massiv_";
 
     public IReadOnlyList<Reisegebiet> Gebiete { get; }
+    /// <summary>Die Teile der Welt in der Reihenfolge der Auswahl.</summary>
+    public IReadOnlyList<string> Regionen { get; }
 
-    public Reiseziele(string wurzel, Datenbestand daten, LadeBericht bericht)
+    public Reiseziele(string wurzel, Datenbestand daten)
     {
         var namen = new Dictionary<string, (string Name, double Hoehe)>(StringComparer.Ordinal);
         if (daten.Hat("massivliste")) foreach (var m in daten["massivliste"].EnumerateArray()) if (m.TryGetProperty("ziele", out var zl)) foreach (var z in zl.EnumerateArray()) namen.TryAdd(z.GetProperty("id").GetString()!, (z.GetProperty("name").GetString()!, z.GetProperty("hoehe").GetDouble()));
         var frueh = !daten.Hat("erfolge_bis_1962") ? new HashSet<string>() : daten["erfolge_bis_1962"].GetProperty("leistungen").EnumerateArray().Select(e => e.TryGetProperty("ziel_id", out var z) && z.ValueKind == JsonValueKind.String ? z.GetString()! : "").ToHashSet(StringComparer.Ordinal);
+        using var g = Gegenden(); Regionen = g.RootElement.GetProperty("regionen").EnumerateArray().Select(x => x.GetString()!).ToArray(); var wo = g.RootElement.GetProperty("karten").EnumerateObject().ToDictionary(x => x.Name, x => x.Value.GetString()!, StringComparer.Ordinal);
         var l = new List<Reisegebiet>();
-        foreach (var (karte, name) in Prototyp)
+        foreach (var k in Lies(wurzel))
         {
-            string pfad = Karten.Pfad(wurzel, karte); if (!File.Exists(Path.Combine(pfad, "massiv.json"))) continue;      // ohne die Karte gibt es das Gebiet nicht
-            var berge = Massiv.LiesNurRouten(pfad, bericht).GroupBy(r => r.Ziel, StringComparer.Ordinal).Where(g => namen.ContainsKey(g.Key)).Select(g => new Reiseberg(g.Key, namen[g.Key].Name, namen[g.Key].Hoehe, g.ToArray(), frueh.Contains(g.Key))).Where(b => Bekannte(b, Weltjahr.Letztes).Count > 0).OrderByDescending(b => Wichtig(b)).ThenByDescending(b => b.Hoehe).ToArray();
-            if (berge.Length > 0) l.Add(new(karte, name, berge));
+            var berge = k.Routen.GroupBy(r => r.Ziel, StringComparer.Ordinal).Where(x => namen.ContainsKey(x.Key)).Select(x => new Reiseberg(x.Key, namen[x.Key].Name, namen[x.Key].Hoehe, x.ToArray(), frueh.Contains(x.Key))).Where(b => Bekannte(b, Weltjahr.Letztes).Count > 0).OrderByDescending(b => Wichtig(b)).ThenByDescending(b => b.Hoehe).ToArray();
+            if (berge.Length > 0) l.Add(new(k.Ordner, "gegenden.massiv_" + k.Ordner[Massivordner.Length..], k.Name, wo.GetValueOrDefault(k.Ordner, ""), Enumerable.Range(Weltjahr.Erstes, Weltjahr.Letztes - Weltjahr.Erstes + 1).First(j => berge.Any(b => Bekannte(b, j).Count > 0)), berge));
         }
-        Gebiete = l;
+        Gebiete = l.OrderBy(x => Array.IndexOf(Zuerst, x.Karte) is var i and >= 0 ? i : Zuerst.Length).ThenBy(x => Regionen.ToList().IndexOf(x.Region) is var r and >= 0 ? r : int.MaxValue).ThenBy(x => x.Kartenname, StringComparer.Ordinal).ToArray();
+    }
+    private static JsonDocument Gegenden() { var asm = typeof(Reiseziele).Assembly; using var s = asm.GetManifestResourceStream(asm.GetManifestResourceNames().Single(n => n.EndsWith(".gegenden.json", StringComparison.Ordinal)))!; return JsonDocument.Parse(s); }
+
+    private sealed record Kartenrouten(string Ordner, string Name, Route[] Routen);
+    private static readonly Dictionary<string, Kartenrouten[]> Gelesen = new(StringComparer.Ordinal);
+    /// <summary>Die Routen aller Karten. Sie ändern sich nicht, solange das Spiel läuft, also wird jede Liste nur einmal gelesen, alle zugleich. Eine kaputte Karte fehlt dann in der Auswahl.</summary>
+    private static Kartenrouten[] Lies(string wurzel)
+    {
+        var pfade = Karten.Ordner(wurzel).SelectMany(o => Directory.GetDirectories(o, Massivordner + "*")).GroupBy(p => Path.GetFileName(p), StringComparer.Ordinal).Select(x => x.First()).Where(p => File.Exists(Path.Combine(p, "massiv.json")) && File.Exists(Path.Combine(p, "routen.json"))).Order(StringComparer.Ordinal).ToArray();
+        string schluessel = string.Join("|", pfade.Select(p => p + File.GetLastWriteTimeUtc(Path.Combine(p, "routen.json")).Ticks)); lock (Gelesen) if (Gelesen.TryGetValue(schluessel, out var da)) return da;
+        var namen = new Dictionary<string, string>(StringComparer.Ordinal); foreach (string o in Karten.Ordner(wurzel).Select(o => Path.Combine(o, "index.json")).Where(File.Exists)) try { using var d = JsonDocument.Parse(File.ReadAllBytes(o)); if (d.RootElement.ValueKind == JsonValueKind.Array) foreach (var x in d.RootElement.EnumerateArray()) namen.TryAdd(x.GetProperty("ordner").GetString()!, x.GetProperty("name").GetString()!); } catch (Exception e) when (e is JsonException or IOException or KeyNotFoundException) { }
+        var l = new Kartenrouten[pfade.Length]; Parallel.For(0, pfade.Length, i => { string ordner = Path.GetFileName(pfade[i]); l[i] = new(ordner, namen.GetValueOrDefault(ordner, ordner), Massiv.LiesNurRouten(pfade[i], new LadeBericht())); }); lock (Gelesen) Gelesen[schluessel] = l; return l;
     }
     private static int Wichtig(Reiseberg b) => b.Routen.Count(r => r.Wichtig == "A");
 

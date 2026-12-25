@@ -84,11 +84,11 @@ public sealed class Texte
         return t;
     }
 
-    /// <summary>Im World Mode hat jedes Thema seine eigenen Dateien, etwa karriere_geld.en.json, damit acht Chats nicht an derselben schreiben. Ihre Schlüssel beginnen wie die Datei.</summary>
+    /// <summary>Im World Mode hat jedes Thema seine eigenen Dateien, etwa karriere_geld.en.json, damit acht Chats nicht an derselben schreiben. Ihre Schlüssel beginnen wie die Datei. Genauso die Namen der Gegenden (S6).</summary>
     private static void LeseKarriere(string ordner, string sprache, Dictionary<string, string> ziel, LadeBericht b)
     {
         if (!Directory.Exists(ordner)) return;
-        foreach (string pfad in Directory.GetFiles(ordner, $"karriere_*.{sprache}.json").Order(StringComparer.Ordinal))
+        foreach (string pfad in Directory.GetFiles(ordner, $"karriere_*.{sprache}.json").Concat(Directory.GetFiles(ordner, $"gegenden.{sprache}.json")).Order(StringComparer.Ordinal))
         {
             string name = Path.GetFileNameWithoutExtension(pfad), anfang = name[..^(sprache.Length + 1)] + ".";
             foreach (var (k, w) in LeseDatei(ordner, name, b, fehlendIstFehler: sprache == Grundsprache))

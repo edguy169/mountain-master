@@ -29,6 +29,8 @@ public interface ISeitenwerte
     JsonObject Ziel();
     void ZielAendern(string zeile, int richtung);
     void ZielWuerfeln();
+    JsonObject Gegend();
+    void GegendNehmen(string karte, string berg);
 
     // Team
     JsonObject Team();
@@ -92,6 +94,9 @@ public interface ISeitenwerte
     JsonObject Planung();
     string PlanAendern(string id);
     string AbsagenFragen();
+    JsonObject Rollen();
+    void RolleAendern(string id, int richtung);
+    void RollenVorschlagen();
 
     JsonObject Frage();
     string Antworte(int nr);

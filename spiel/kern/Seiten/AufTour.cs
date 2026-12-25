@@ -25,6 +25,7 @@ public sealed class ExpeditionSeite : TourSeite
 {
     public ExpeditionSeite(Spielkern kern) : base(kern, Seitennamen.Expedition, "Das Lager und die ganze Expedition auf einen Blick",
         new Angabe("kann_vorspulen", Typ.Wahrheit, "nein, solange die eigene Seilschaft am Berg ist"),
+        new Angabe("abstieg", Typ.Wahrheit, "ja, wenn die Expedition abgebrochen ist und nur noch heruntersteigt, dann gibt es statt der drei Knöpfe oben nur Weiter"),
         new Angabe("heute", Typ.Text, "was die eigene Figur zuletzt im Lager mitbekommen hat, sonst leer"),
         new Angabe("jetzt", Typ.Liste, "höchstens drei Dinge, je nr, titel und knoepfe (Texte)"),
         new Angabe("berg", Typ.Objekt, "Umriss der Linie auf einer Fläche von 716 mal 372: titel, begangen und offen (Punkte des Wegs), lager (je name, hoehe, x, y, schild (Höhe des Schilds), steht, vorrat, leute), hier (die eigene Seilschaft am Berg, sonst leer), gipfel, karte"),
@@ -78,6 +79,19 @@ public sealed class PlanungSeite : TourSeite
         Auswahl("zurueck", "Der Pfeil neben dem Titel (Antwort zeige)", _ => W.TourSeite);
     }
     protected override JsonObject Werte() => W.Planung();
+}
+
+public sealed class RollenSeite : WerteSeite
+{
+    public RollenSeite(Spielkern kern) : base(kern, Seitennamen.Rollen, "Wer im Team wofür da ist (P171), ab vier Leuten",
+        new Angabe("zeilen", Typ.Liste, SeitenHilfe.ZeilenText + ", dazu gesicht"),
+        new Angabe("kann_aendern", Typ.Wahrheit, "ja, wenn die eigene Figur leitet und gerade nicht am Berg ist"))
+    {
+        Auswahl("zeile_aendern", "Ein Pfeil an einer Rolle (Antwort werte)", d => { W.RolleAendern(Text(d, "zeile"), Zahl(d, "richtung")); return null; }, SeitenHilfe.ZeileAendern);
+        Auswahl("vorschlagen", "Jede Rolle dem Besten geben (Antwort werte)", _ => { W.RollenVorschlagen(); return null; });
+        Auswahl("schliessen", "Fertig oder das Kreuz (Antwort zeige)", _ => Seitennamen.Planung);
+    }
+    protected override JsonObject Werte() => W.Rollen();
 }
 
 public sealed class FrageSeite : WerteSeite

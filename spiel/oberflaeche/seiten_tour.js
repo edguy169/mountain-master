@@ -75,7 +75,7 @@
         h('div', '.knoepfe', null, j.knoepfe.map(function (k, n) { return tinte(k, s(e, 'jetzt', { nr: j.nr, knopf: n }), i === 0 && n === 0, 'jetzt' + j.nr + '_' + n); }))
       ]);
     }) : h('div', '.ding', null, h('h3', '', null, t('seite.expedition_nichts')));
-    return rahmen(e, d.leiste, !d.kann_vorspulen ? null : [
+    return rahmen(e, d.leiste, !d.kann_vorspulen ? null : d.abstieg ? h('button', '.spulen.haupt', { bei: vor('ereignis'), merk: 'ereignis' }, [t('seite.expedition_hinunter'), B.zeichen('vor', 18, 1.7)]) : [
       h('button', '.spulen', { bei: vor('tag'), merk: 'tag' }, t('seite.expedition_tag')),
       h('button', '.spulen', { bei: vor('woche'), merk: 'woche' }, t('seite.expedition_woche')),
       h('button', '.spulen.haupt', { bei: vor('ereignis'), merk: 'ereignis' }, [t('seite.expedition_ereignis'), B.zeichen('vor', 18, 1.7)])
@@ -160,6 +160,19 @@
         })),
         h('section', '.kasten.vorrat.termine', null, [kastenkopf(t('seite.planung_termine')), d.termine.map(function (v) { return paar(v.name, v.wert); })])
       ])
+    ]));
+  };
+
+  // ---- Rollen im Team ----
+  B.seiten.rollen = function (d) {
+    var r = 'rollen';
+    return h('section', '.papier.dialog.rollen', { role: 'dialog' }, h('div', '.blatt', null, [
+      h('div', '.fragekopf', null, [h('h2', '', null, t('seite.rollen_titel')), h('button', '.kreuz.dunkel', { bei: s(r, 'schliessen'), beschriftung: t('seite.alle_schliessen') }, B.zeichen('kreuz', 20))]),
+      d.zeilen.map(function (z) {
+        function pfeil(richtung) { return B.pfeil(richtung, z.name, function (n) { Bruecke.senden(r, 'zeile_aendern', { zeile: z.id, richtung: n }); }, z.id, !z.frei); }
+        return h('div', '.zeile', null, [h('span', '.name', null, z.name), pfeil(-1), h('span', '.wert', null, [B.gesicht(z.gesicht, '.rundbild.g36'), z.wert]), pfeil(1)]);
+      }),
+      h('div', '.ende', null, [d.kann_aendern ? tinte(t('seite.rollen_vorschlagen'), s(r, 'vorschlagen'), false, 'vorschlagen') : h('span'), tinte(t('seite.rollen_fertig'), s(r, 'schliessen'), true, 'fertig')])
     ]));
   };
 

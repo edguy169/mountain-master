@@ -272,8 +272,14 @@ public sealed partial class Szenenfolge
 
     /// <summary>Geschätzte Dauer in vollen Stunden, ab zwei Tagen in Tagen.</summary>
     /// <param name="etappe">Auf einer Etappe der Expedition geht es nur bis ins nächste Lager, nicht bis ganz oben.</param>
-    private static TextRef? Dauer(double stunden, bool hinauf, bool etappe = false)
+    /// <param name="naechte">So viele Nächte gehören dazu, und so lange dauern sie. Sie stehen einzeln da, sonst springt die Zahl von 5 auf 14 Stunden (Z1).</param>
+    private static TextRef? Dauer(double stunden, bool hinauf, bool etappe = false, int naechte = 0, double nachtstunden = 0)
     {
+        if (naechte > 0 && stunden - nachtstunden < 47.5)
+        {
+            var werte = new (string, object)[] { ("stunden", Math.Max(2, (int)Math.Round(stunden - nachtstunden, MidpointRounding.AwayFromZero))), ("naechte", naechte) }; bool eine = naechte == 1; if (eine) werte = werte[..1];
+            return hinauf && etappe ? TextRef.Von(eine ? "szene.dauer_nacht_etappe" : "szene.dauer_naechte_etappe", werte) : hinauf ? TextRef.Von(eine ? "szene.dauer_nacht_hinauf" : "szene.dauer_naechte_hinauf", werte) : TextRef.Von(eine ? "szene.dauer_nacht_hinunter" : "szene.dauer_naechte_hinunter", werte);
+        }
         int h = (int)Math.Round(stunden, MidpointRounding.AwayFromZero); if (stunden <= 0) return null; if (hinauf && etappe) return h >= 48 ? TextRef.Von("szene.dauer_tage_etappe", ("zahl", (int)Math.Round(h / 24.0, MidpointRounding.AwayFromZero))) : h < 1 ? TextRef.Von("szene.dauer_kurz_etappe") : h == 1 ? TextRef.Von("szene.dauer_eine_etappe") : TextRef.Von("szene.dauer_etappe", ("zahl", h));
         if (h >= 48) return TextRef.Von(hinauf ? "szene.dauer_tage_hinauf" : "szene.dauer_tage_hinunter", ("zahl", (int)Math.Round(h / 24.0, MidpointRounding.AwayFromZero)));
         return h < 1 ? TextRef.Von(hinauf ? "szene.dauer_kurz_hinauf" : "szene.dauer_kurz_hinunter") : h == 1 ? TextRef.Von(hinauf ? "szene.dauer_eine_hinauf" : "szene.dauer_eine_hinunter") : TextRef.Von(hinauf ? "szene.dauer_hinauf" : "szene.dauer_hinunter", ("zahl", h));
@@ -285,9 +291,9 @@ public sealed partial class Szenenfolge
         var l = new List<Szenenwahl>(); var ich = f.Wer.Jetzt(g.Jetzt);
         for (int i = 0; i < f.Moeglich.Count; i++)
         {
-            var m = f.Moeglich[i]; string was = Entscheidungstexte.Schluessel(m.Art); bool hinauf = m.ZumZiel && !g.Abwaerts;
-            var dauer = Dauer(m.Stunden, hinauf, g.Art == Gruppenart.Expedition && g.Auftrag && !g.Gipfeltag);
-            int doppelt = l.FindIndex(x => x.Art == m.Art && x.Dauer?.Schluessel == dauer?.Schluessel && x.Dauer?.Werte.GetValueOrDefault("zahl") == dauer?.Werte.GetValueOrDefault("zahl")); if (doppelt >= 0) { if (i == f.Rat.Nr) l[doppelt] = l[doppelt] with { Nr = i, Rat = true }; continue; }
+            var m = f.Moeglich[i]; string was = m.Art == Was.Weiter && g.Naechste.Pendel is { Zurueck: false } ? "szene.wahl_pendeln" : Entscheidungstexte.Schluessel(m.Art); bool hinauf = m.ZumZiel && !g.Abwaerts;
+            var dauer = Dauer(m.Stunden, hinauf, g.Art == Gruppenart.Expedition && g.Auftrag && !g.Gipfeltag, m.Naechte, m.Nachtstunden);
+            int doppelt = l.FindIndex(x => x.Art == m.Art && x.Dauer?.Schluessel == dauer?.Schluessel && (dauer is null || dauer.Werte.All(w => x.Dauer!.Werte.GetValueOrDefault(w.Key) == w.Value))); if (doppelt >= 0) { if (i == f.Rat.Nr) l[doppelt] = l[doppelt] with { Nr = i, Rat = true }; continue; }
             l.Add(new Szenenwahl(i, m.Art, was, dauer, Entscheidungstexte.Meinung(_t.E, ich, m, f.Gefahr[i], f.Grenze), i == f.Rat.Nr));
         }
         if (!g.Abwaerts && g.Naechste.Klettern && f.Moeglich[f.Rat.Nr].Summe is < 3 && l.All(x => x.Art != Was.Haken) && Ausstattung.Beste(g.Lebende.Select(x => x.Geher).ToArray(), Teil.Trittleitern) is null) l.Add(new Szenenwahl(-1, Was.Haken, Entscheidungstexte.Schluessel(Was.Haken), null, null, false, "szene.grund_keine_trittleitern"));
