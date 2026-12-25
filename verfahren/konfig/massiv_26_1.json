@@ -1,0 +1,283 @@
+{
+ "nr": 32,
+ "name": "Alpstein",
+ "ordner": "massiv_32_alpstein",
+ "stueck": "26.1",
+ "art": "Massiv",
+ "welle": 2,
+ "recherche": [
+  32
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32632,
+ "hoehen": [
+  "schweiz",
+  "copernicus"
+ ],
+ "rgi": 11,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1800,
+ "schneegrenze": 2700,
+ "hauptwind_grad": 275,
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Säntis",
+   "lat": 47.249361,
+   "lon": 9.343295,
+   "z": 2502,
+   "id": "NEU|Alpstein|Säntis",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 20 m neben der Kartenliste"
+  },
+  {
+   "name": "Altmann",
+   "lat": 47.23951,
+   "lon": 9.371572,
+   "z": 2435,
+   "id": "NEU|Alpstein|Altmann",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 36 m neben der Kartenliste"
+  },
+  {
+   "name": "Hundstein",
+   "lat": 47.2525,
+   "lon": 9.40194,
+   "z": 2157,
+   "id": "NEU|Alpstein|Hundstein",
+   "suche_m": 150
+  },
+  {
+   "name": "Kreuzberge",
+   "lat": 47.237248,
+   "lon": 9.411836,
+   "z": 2065,
+   "id": "NEU|Alpstein|Kreuzberge",
+   "suche_m": 40,
+   "lage": "VII. Kreuzberg nach der Landkarte, vorher stand der Gipfel auf dem IV."
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "e02a093": 3
+ },
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "annahmen": [
+  "Gestein Kalk (Schrattenkalk und Seewerkalk des Alpsteins, fest, mit geneigten Platten), keine gelben Dolomitwände. Baumgrenze 1800 m und Schneegrenze 2700 m sind Annahmen ohne Nachschlagen (keine Webseiten erlaubt), später nachsehen.",
+  "Grenze als Ring um Gipfel, Routen und Hütten (grenze_ring). Ohne ihn lief die Tallinie bis ins Vorland und ins Rheintal (521 statt 189 km²), weil der Säntis der einzige selbständige Berg ist."
+ ],
+ "grenze_ring": {
+  "kern_m": 2500,
+  "schliessen_m": 3000,
+  "weit_m": 5000
+ },
+ "leichteste_frei_grund": {
+  "e02a093": "Die Route „Leichtester Weg (markierter Bergweg)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e02a093": 3
+ },
+ "wegpunkte_berichtigt": {
+  "Einstieg II. Kreuzberg Südwand": [
+   47.24173,
+   9.422698,
+   1640
+  ],
+  "Wandmitte II. Kreuzberg Südwand": [
+   47.241997,
+   9.422306,
+   1804
+  ],
+  "Ausstieg II. Kreuzberg Südwand": [
+   47.24213,
+   9.422109,
+   1969
+  ],
+  "Einstieg II. Kreuzberg Südwandverschneidung": [
+   47.241371,
+   9.422556,
+   1629
+  ],
+  "Wandmitte II. Kreuzberg Südwandverschneidung": [
+   47.241835,
+   9.422237,
+   1784
+  ],
+  "Ausstieg II. Kreuzberg Südwandverschneidung": [
+   47.242128,
+   9.422036,
+   1969
+  ],
+  "Einstieg III. Kreuzberg Schmales Südrippli": [
+   47.24042,
+   9.419722,
+   1800
+  ],
+  "Wandmitte III. Kreuzberg Schmales Südrippli": [
+   47.240604,
+   9.419477,
+   1866
+  ],
+  "Ausstieg III. Kreuzberg Schmales Südrippli": [
+   47.240751,
+   9.419314,
+   1999
+  ],
+  "Einstieg III. Kreuzberg Sandührliweg": [
+   47.24026,
+   9.419438,
+   1800
+  ],
+  "Wandmitte III. Kreuzberg Sandührliweg": [
+   47.240469,
+   9.419355,
+   1896
+  ],
+  "Ausstieg III. Kreuzberg Sandührliweg": [
+   47.240755,
+   9.419242,
+   2020
+  ],
+  "Einstieg IV. Kreuzberg Nordwand (Weckertweg)": [
+   47.239791,
+   9.41447,
+   1900
+  ],
+  "Wandmitte IV. Kreuzberg Nordwand (Weckertweg)": [
+   47.239395,
+   9.414808,
+   1975
+  ],
+  "Ausstieg IV. Kreuzberg Nordwand (Weckertweg)": [
+   47.239255,
+   9.414927,
+   2050
+  ],
+  "Einstieg V. Kreuzberg Westgrat": [
+   47.238394,
+   9.412857,
+   1930
+  ],
+  "Wandmitte V. Kreuzberg Westgrat": [
+   47.238642,
+   9.413864,
+   1992
+  ],
+  "Ausstieg V. Kreuzberg Westgrat": [
+   47.23867,
+   9.413976,
+   2024
+  ],
+  "Einstieg VII. Kreuzberg Westgrat": [
+   47.237209,
+   9.410209,
+   1988
+  ],
+  "Wandmitte VII. Kreuzberg Westgrat": [
+   47.237242,
+   9.411597,
+   2045
+  ],
+  "Ausstieg VII. Kreuzberg Westgrat": [
+   47.237244,
+   9.411677,
+   2041
+  ],
+  "Einstieg VIII. Kreuzberg West": [
+   47.23692,
+   9.411252,
+   1971
+  ],
+  "Wandmitte VIII. Kreuzberg West": [
+   47.236892,
+   9.411406,
+   2003
+  ],
+  "Ausstieg VIII. Kreuzberg West": [
+   47.236857,
+   9.411597,
+   2040
+  ],
+  "Einstieg VIII. Kreuzberg Südwestpfeiler": [
+   47.236064,
+   9.410916,
+   1831
+  ],
+  "Wandmitte VIII. Kreuzberg Südwestpfeiler": [
+   47.236483,
+   9.411348,
+   1941
+  ],
+  "Ausstieg VIII. Kreuzberg Südwestpfeiler": [
+   47.236726,
+   9.411599,
+   2040
+  ],
+  "Roslenalp": [
+   47.242911,
+   9.415198,
+   1817
+  ],
+  "Scharte am VII. Kreuzberg": [
+   47.237761,
+   9.412625,
+   1975
+  ],
+  "Gipfel Kreuzberg VII": [
+   47.237248,
+   9.411836,
+   2065
+  ],
+  "Berggasthaus Tierwis": [
+   47.2487,
+   9.32881,
+   2085
+  ],
+  "Berggasthaus Bollenwees": [
+   47.2531,
+   9.42461,
+   1470
+  ],
+  "Hundsteinhütte": [
+   47.25484,
+   9.42222,
+   1551
+  ]
+ },
+ "orte_korrektur": {
+  "Berggasthaus Tierwis": {
+   "lat": 47.2487,
+   "lon": 9.32881,
+   "z": 2085
+  },
+  "Zwinglipasshütte": {
+   "lat": 47.23324,
+   "lon": 9.37615,
+   "z": 2000
+  },
+  "Berggasthaus Bollenwees": {
+   "lat": 47.2531,
+   "lon": 9.42461,
+   "z": 1477
+  },
+  "Hundsteinhütte": {
+   "lat": 47.25484,
+   "lon": 9.42222,
+   "z": 1555
+  }
+ },
+ "wegpunkte_grund": "Kreuzberge und Hütten nach den Namen der Landkarte gesetzt, Wandlinien geschätzt"
+}
