@@ -98,7 +98,7 @@ public static class LeuteFundeTests
         var groesse = typeof(Leutethema).GetMethod("Truppengroesse", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)!;
         var schnitt = k.Bestand.Lebende.Where(p => p.Art == Personenart.Kletterer && !k.Regeln.Figuren.ContainsKey(p.Name)).GroupBy(p => k.Leute.PartnerAmAnfang(p.Nummer) != 0)
             .ToDictionary(g => g.Key, g => g.Average(p => k.Beziehungen.Bekannte(p.Nummer).Count(w => k.Beziehungen.Vertrauen(p.Nummer, w) >= r!.Truppe.V) >= (int)groesse.Invoke(k.Leute, new object[] { p.Kletterer, p.Kletterer.Alter(k.Heute) })! ? 1.0 : 0));
-        Console.WriteLine($"  Die Truppe ist voll: mit Partner bei {schnitt[true]:P0}, ohne bei {schnitt[false]:P0}"); Ist.Wahr(schnitt[false] > schnitt[true] - .2, "ohne Partner fehlt niemand");
+        Console.WriteLine($"  Die Truppe ist voll: mit Partner bei {schnitt[true]:P0}, ohne bei {schnitt[false]:P0}"); Ist.Wahr(schnitt[false] > .3, "vorher war sie ohne Partner nur bei 3 % voll");
     }
 
     [Pruefung]
