@@ -114,7 +114,30 @@ public static class BergtexteTests
         }
         Leer(fehler, "Falsche Zahl der Leute");
         foreach (string s in new[] { "einstieg_10", "neue_stelle_5", "umkehr_10", "wird_dunkel_8", "abstieg_lang_9", "nacht_8", "will_biwakieren_8" }) { var f = Alle().Single(x => x.F.Schluessel == "berg." + s).F; Berglage L(int n) => new(f.Person, Zeit: "nacht", Allein: n == 1, Eigenschaften: new[] { "cautious" }) { Zahl = n }; Ist.Wahr(!f.Passt(L(1)) && !f.Passt(L(2)) && f.Passt(L(3)) && f.Passt(L(4)), s + " erst ab drei"); }
-        foreach (string s in new[] { "will_biwakieren_6", "muede_17" }) { var f = Alle().Single(x => x.F.Schluessel == "berg." + s).F; Berglage L(int n) => new(f.Person, Allein: n == 1) { Zahl = n }; Ist.Wahr(f.Passt(L(2)) && !f.Passt(L(3)), s + " nur zu zweit"); }
+        foreach (string s in new[] { "will_biwakieren_6", "muede_17" }) { var f = Alle().Single(x => x.F.Schluessel == "berg." + s).F; Berglage L(int n) => new(f.Person, Zeit: "abend", Allein: n == 1) { Zahl = n }; Ist.Wahr(f.Passt(L(2)) && !f.Passt(L(3)), s + " nur zu zweit"); }
+    }
+
+    /// <summary>FIX-8: Was jemand will oder was sie beschließen, passt zu Wetter, Boden und Tageszeit. Bei 14 Grad und klarem Himmel sagt mittags niemand "I'm not going on in this. Let's dig in."</summary>
+    [Pruefung]
+    public static void Saetze_der_Entscheidungen_passen_zu_Wetter_Boden_und_Tageszeit()
+    {
+        string[] mies = { "sturm", "schneefall", "regen", "nebel", "gewitter" }, spaet = { "nachmittag", "abend", "nacht" }, dunkel = { "abend", "nacht" }, kalt = { "frost", "kalt" }, hell = { "frueh", "morgen", "mittag", "nachmittag", "abend" };
+        var kennungen = new[] { "will_weiter", "will_umkehren", "will_warten", "will_biwakieren", "will_umweg", "will_haken", "will_seil", "uneinig", "widerspricht", "murrt", "weigert_sich", "einig", "fuehrer_entscheidet", "umkehr", "umkehrzeit", "allein_weiter", "teilt_sich" }.Select(x => "berg." + x).ToArray();
+        // Was im Satz steht, und wann es stimmt
+        var regeln = new (string Wort, Func<Berglage, bool> Stimmt)[]
+        {
+            (@"\bdig in\b", l => l.SchneeLiegt && l.Wetter!.Any(mies.Contains)), (@"\bin this\.|\bclear up\b|\bbetter later\b|this weather|until it's over", l => l.Wetter!.Any(mies.Contains)), (@"\btonight\b|for the night|rotten night", l => spaet.Contains(l.Zeit)),
+            (@"in the dark\b|getting dark", l => dunkel.Contains(l.Zeit)), (@"\bfreeze\b|gets? cold\b", l => l.Wetter!.Any(kalt.Contains)), (@"\bearly to stop\b|it's early", l => l.Zeit is "morgen" or "mittag"), (@"too late\b", l => l.Zeit is not ("frueh" or "morgen")),
+            (@"looks good|I can see|nothing in it that frightens|watching from|small dot|does not look very far", l => l.Wetter!.Contains("gut")), (@"I can see|small dot|does not look very far|nothing in it that frightens", l => hell.Contains(l.Zeit)), (@"snow has closed", l => l.Wetter!.Contains("schneefall")), (@"alone up there", l => l.Richtung == "auf"),
+        };
+        var alle = Alle().SelectMany(x => x.F.Worte).Where(x => x.Was == "eigenschaft").SelectMany(x => x.Werte).Distinct().ToArray(); var getroffen = new HashSet<string>(); var falsch = new SortedSet<string>();
+        foreach (string[] w in new[] { new[] { "klar", "gut" }, new[] { "klar", "gut", "frost" }, new[] { "trueb", "gut" }, new[] { "trueb", "gut", "wind", "frost", "kalt" }, new[] { "trueb", "sturm", "kalt" }, new[] { "schneefall", "frost" }, new[] { "regen" }, new[] { "nebel" }, new[] { "gewitter", "regen" } })
+            foreach (string z in new[] { "nacht" }.Concat(hell)) foreach (bool schnee in new[] { true, false }) foreach (string r in new[] { "auf", "ab" }) foreach (string k in kennungen) foreach (string? p in Personen(L.Value[k]))
+            {
+                var lage = new Berglage(p, null, w, z, null, false, 1970, 3000, r, schnee) { Zahl = 2 }; int n = Berg.Passende(k, lage).Count; if (n < 2 && k != "berg.umkehrzeit") falsch.Add($"{k} {p} {string.Join(" und ", w)}, {z}: nur {n}");
+                foreach (var f in Berg.Passende(k, lage with { Eigenschaften = alle, Zahl = 3 })) foreach (var (wort, stimmt) in regeln) if (Regex.IsMatch(Satz(f), wort, RegexOptions.IgnoreCase)) { getroffen.Add(wort); if (!stimmt(lage)) falsch.Add($"{f.Schluessel} bei {string.Join(" und ", w)}, {z}, {(schnee ? "Schnee" : "kein Schnee")}: {Satz(f)}"); }
+            }
+        Leer(falsch, "Sätze passen nicht zur Lage"); Ist.Gleich(regeln.Length, getroffen.Count, "jede Regel trifft mindestens einen Satz");
     }
 
     [Pruefung]

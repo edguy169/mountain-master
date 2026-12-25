@@ -233,7 +233,7 @@ public static class WetterTests
     {
         var ohne = System.Text.Json.Nodes.JsonNode.Parse(JahrTests.Daten["wetter"].GetRawText())!; foreach (var z in ohne["zonen"]!.AsObject()) z.Value!.AsObject().Remove("monsun"); var alt = System.Text.Json.JsonSerializer.SerializeToElement(ohne);
         (double Tage, double Menge) Juli(System.Text.Json.JsonElement d, string zone, int monat) { int n = 0, nass = 0; double summe = 0; for (int s = 1; s <= 4; s++) { var w = new Wetter(d, s); for (int j = 1963; j < 1975; j++) for (var t = new DateOnly(j, monat, 1); t.Month == monat; t = t.AddDays(1)) { double x = w.Tag(zone, 6500, t).Sum(q => q.RegenMm + q.SchneeCm); n++; summe += x; if (x > 0) nass++; } } return ((double)nass / n, summe / n * 30); }
-        foreach (string zone in new[] { Everest, "ANNAPURNA_HIMAL", "KANGCHENJUNGA_HIMAL" })
+        foreach (string zone in new[] { Everest, "ANNAPURNA_HIMAL", "KANGCHENJUNGA_HIMAL", "BHUTAN_HIMALAYA" })
         {
             var neu = Juli(JahrTests.Daten["wetter"], zone, 7); var vor = Juli(alt, zone, 7); Console.WriteLine($"       {zone} im Juli: an {vor.Tage:P0} der Tage {vor.Menge:0} cm, jetzt an {neu.Tage:P0} {neu.Menge:0} cm");
             Ist.Wahr(neu.Tage is > .92 and < .99, $"{zone}: Niederschlag an {neu.Tage:P0} der Tage"); Ist.Wahr(Math.Abs(neu.Menge / vor.Menge - 1) < .05, $"{zone}: {neu.Menge:0} statt {vor.Menge:0} cm"); Ist.Gleich(Juli(alt, zone, 4), Juli(JahrTests.Daten["wetter"], zone, 4), "im April wie vorher"); Ist.Gleich(Juli(alt, zone, 10), Juli(JahrTests.Daten["wetter"], zone, 10), "im Oktober auch");

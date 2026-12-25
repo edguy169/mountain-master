@@ -23,9 +23,11 @@
    "spricht": "Der Satz ist wörtlich gesprochen, von wer. Er steht mit Bild über der Auswahl (Konzept Oberfläche)",
    "gelaende": "Einer der 20 Geländebausteine, wie er im Verzeichnis der Karte steht",
    "boden": {
-    "schnee": "Es liegt Schnee, Firn oder Eis"
+    "schnee": "Es liegt Schnee, Firn oder Eis",
+    "frei": "Es liegt keiner"
    },
    "wetter": {
+    "gut": "Trocken, ohne Sturm, Nebel und Gewitter",
     "klar": "Phase gut, trocken, ohne Nebel",
     "trueb": "Wolken, aber trocken",
     "wind": "Windstufe kräftig",

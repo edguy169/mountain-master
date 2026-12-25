@@ -100,6 +100,28 @@ public static class SzenenTests
         Console.WriteLine($"       {rede} wörtliche Sätze, {orte} erreichte Orte, {dunkel} mal bald dunkel am Nachmittag"); Ist.Wahr(falsch.Count == 0, $"{falsch.Count} falsche: " + string.Join(" / ", falsch.Take(6))); Ist.Wahr(rede > 20 && orte > 5, "genug, um es zu prüfen");
     }
 
+    /// <summary>FIX-8: Am El Capitan wollen Leute auch mittags bei schönem Wetter bleiben, weil sie am Ende sind. Dann reden sie nicht vom Wetter und nicht vom Eingraben.</summary>
+    [Pruefung]
+    public static void Wer_bei_schoenem_Wetter_bleiben_will_redet_nicht_vom_Wetter()
+    {
+        int schoen = 0, alle = 0; var falsch = new List<string>();
+        for (int s = 1; s <= 8; s++)
+        {
+            using var k = Szenentouren.Kern(Szenentouren.Alle[0], s, Spielweise.Ueberspringen, 2 + s % 2, 4 + s % 2 * 3); var e = k.Szenen!.Erzaehler;
+            k.Bergtour!.Nachgesehen += b =>
+            {
+                for (int i = 0; i < b.Leute.Count; i++)
+                {
+                    if (b.Moeglich[i][b.Beschluss.Wuensche[i].Nr].Art != Was.Biwak) continue; var g = b.Gruppe; var (tag, uhr) = (DateOnly.FromDateTime(g.Jetzt), g.Jetzt.TimeOfDay.TotalHours); var lage = e.Berglage(g.Feld, tag, uhr, b.Leute[i].Nummer, allein: false) with { Zahl = 2 }; alle++; var w = lage.Wetter!;
+                    Ist.Gleich(!w.Any(x => x is "sturm" or "regen" or "schneefall" or "nebel" or "gewitter"), w.Contains("gut"), "gutes Wetter heißt trocken und ruhig"); var da = k.Texte.Berg.Passende("berg.will_biwakieren", lage); Ist.Wahr(da.Count >= 2, "es bleibt etwas zu sagen"); if (!w.Contains("gut")) continue; schoen++;
+                    falsch.AddRange(da.Where(x => x.Schluessel is "berg.will_biwakieren_5" or "berg.will_biwakieren_14" || lage.Zeit is "morgen" or "mittag" && x.Schluessel is "berg.will_biwakieren_1" or "berg.will_biwakieren_3" or "berg.will_biwakieren_4" or "berg.will_biwakieren_8").Select(x => $"{uhr:0} Uhr {x.Schluessel}"));
+                }
+            };
+            while (k.Bergtour.Schritt()) { }
+        }
+        Console.WriteLine($"       {alle} mal wollte jemand bleiben, {schoen} mal davon bei schönem Wetter"); Ist.Wahr(schoen > 5 && falsch.Count == 0, string.Join(" / ", falsch.Take(6)));
+    }
+
     /// <summary>FIX-5c, C4 (K836): Im englischen Text steht keine deutsche Beschreibung, auf keiner Karte, die da ist.</summary>
     [Pruefung]
     public static void Im_englischen_Text_steht_kein_deutscher_Name()

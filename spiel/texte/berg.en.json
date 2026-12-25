@@ -605,15 +605,16 @@
  },
  "berg.wird_dunkel": {
   "1": "The day is running out, and the way is not.",
-  "2": {"zeit": ["abend", "nacht"], "text": "The sun has gone behind the mountains. You will need the lamp before you need the stove."},
+  "2": {"zeit": ["abend", "nacht"], "wetter": ["klar"], "text": "The sun has gone behind the mountains. You will need the lamp before you need the stove."},
   "3": {"zeit": ["abend", "nacht"], "text": "It is getting dark. You are not where you wanted to be when that happened."},
-  "4": "The shadows climb up after you. They are faster than you are.",
+  "4": {"wetter": ["gut"], "text": "The shadows climb up after you. They are faster than you are."},
   "5": "You still see enough. In a little while you will not.",
-  "6": {"zeit": ["abend", "nacht"], "text": "The light turns yellow, then red, then thin. You have dawdled somewhere today."},
+  "6": {"zeit": ["abend", "nacht"], "wetter": ["klar"], "text": "The light turns yellow, then red, then thin. You have dawdled somewhere today."},
   "7": "You look at the watch, at the sky, and at the way still ahead. Two of the three do not agree.",
   "8": {"leute": "viele", "text": "Somebody asks who has the lamp. Everybody starts to rummage."},
   "9": {"richtung": "ab", "zeit": ["abend", "nacht"], "text": "The valley is already dark, and you are still a good way above it."},
-  "10": {"zeit": ["nachmittag"], "text": "There is still light, but you have started to count it."}
+  "10": {"zeit": ["nachmittag"], "text": "There is still light, but you have started to count it."},
+  "11": {"text": "The light goes quietly, without asking whether you are ready."}
  },
  "berg.dunkel_weiter": {
   "1": "You go on by lamp. There is a bright patch, and you put your feet in it.",
@@ -1576,17 +1577,17 @@
  "berg.will_weiter": {
   "1": {"person": "du", "text": "You want to go on. Your legs have already turned that way."},
   "2": {"person": "du", "text": "It feels right to you. You would go on."},
-  "3": {"person": "du", "text": "You look up, and there is nothing in it that frightens you. On."},
+  "3": {"person": "du", "wetter": ["gut"], "zeit": ["frueh", "morgen", "mittag", "nachmittag", "abend"], "text": "You look up, and there is nothing in it that frightens you. On."},
   "4": {"person": "du", "text": "You do not want to stop here. Not after all that."},
   "5": {"person": "du", "text": "You could turn back. The thought comes, looks around, and goes away again."},
   "6": {"person": "du", "text": "It will work. You cannot prove it, but it will work."},
   "7": {"person": "du", "eigenschaft": ["stubborn"], "text": "You have made up your mind, and a mountain is not going to change it."},
   "8": {"person": "du", "eigenschaft": ["ambitious", "competitive"], "text": "You think of the summit, and of who else would like to be standing on it."},
-  "9": {"person": "er", "spricht": true, "text": "I'd go on. It looks good to me."},
+  "9": {"person": "er", "spricht": true, "wetter": ["gut"], "text": "I'd go on. It looks good to me."},
   "10": {"person": "er", "spricht": true, "text": "We're here now. Let's do it."},
   "11": {"person": "er", "spricht": true, "text": "Come on. It won't get any easier by standing about."},
   "12": {"person": "er", "spricht": true, "text": "I feel fine. I say we carry on."},
-  "13": {"person": "er", "spricht": true, "text": "It goes. I can see how it goes."},
+  "13": {"person": "er", "spricht": true, "wetter": ["gut"], "zeit": ["frueh", "morgen", "mittag", "nachmittag", "abend"], "text": "It goes. I can see how it goes."},
   "14": {"person": "er", "spricht": true, "text": "A bit farther. Then we'll see."},
   "15": {"person": "er", "spricht": true, "eigenschaft": ["reckless", "fearless"], "text": "What's the worst that can happen? No, don't answer that. Come on."},
   "16": {"person": "er", "spricht": true, "eigenschaft": ["stubborn"], "text": "I didn't walk all this way to look at it."},
@@ -1595,7 +1596,7 @@
   "19": {"person": "er", "spricht": true, "eigenschaft": ["optimistic"], "text": "Give it an hour. It'll be fine. It's always fine in the end."},
   "20": {"person": "er", "spricht": true, "eigenschaft": ["impatient"], "text": "Are we going, or are we going to talk about going?"},
   "21": {"person": "er", "spricht": true, "eigenschaft": ["adventurous", "visionary"], "text": "I want to know what's round that corner. Don't you?"},
-  "22": {"person": "er", "spricht": true, "eigenschaft": ["proud"], "text": "They're all watching from down there. I'm not turning round now."},
+  "22": {"person": "er", "spricht": true, "eigenschaft": ["proud"], "wetter": ["gut"], "zeit": ["frueh", "morgen", "mittag", "nachmittag", "abend"], "text": "They're all watching from down there. I'm not turning round now."},
   "23": {"person": "er", "spricht": true, "eigenschaft": ["reserved"], "text": "On."},
   "24": {"person": "er", "spricht": true, "eigenschaft": ["confident", "calm_under_pressure", "decisive"], "text": "It's all under control. We go on, nice and steady."}
  },
@@ -1619,32 +1620,38 @@
   "17": {"person": "er", "spricht": true, "eigenschaft": ["nervous", "panic_prone"], "text": "Please. Can we go down? Please."},
   "18": {"person": "er", "spricht": true, "eigenschaft": ["humble", "easygoing"], "text": "It was a nice try. Nobody will bite our heads off. Let's go home."},
   "19": {"person": "er", "spricht": true, "eigenschaft": ["proud"], "text": "I don't want to say this. I'll say it once. We should go back."},
-  "20": {"person": "er", "spricht": true, "eigenschaft": ["calm_under_pressure", "cold_blooded"], "text": "It doesn't work out. Too far, too late. We turn round. Simple."},
+  "20": {"person": "er", "spricht": true, "eigenschaft": ["calm_under_pressure", "cold_blooded"], "zeit": ["mittag", "nachmittag", "abend", "nacht"], "text": "It doesn't work out. Too far, too late. We turn round. Simple."},
   "21": {"person": "er", "spricht": true, "eigenschaft": ["reckless", "fearless"], "text": "Even I don't like this. Think about that for a moment."},
   "22": {"person": "er", "spricht": true, "eigenschaft": ["reserved"], "text": "Back."},
   "23": {"person": "er", "spricht": true, "eigenschaft": ["empathetic", "team_player", "self_sacrificing"], "leute": "viele", "text": "Look at the others. They can't do it. We go down, all of us."},
   "24": {"person": "er", "spricht": true, "eigenschaft": ["demoralized_easily"], "text": "What's the point? It isn't going to work. It never is."}
  },
  "berg.will_warten": {
-  "1": {"person": "du", "text": "You would wait. Things look different when you have looked at them for an hour."},
+  "1": {"person": "du", "text": "You would wait. Things look different when you have looked at them for a while."},
   "2": {"person": "du", "text": "Not now. Later, perhaps. You sit down on your pack."},
   "3": {"person": "du", "text": "There is no hurry that is worth this. You would rather wait."},
-  "4": {"person": "er", "spricht": true, "text": "Let's wait. An hour, and we'll know more."},
-  "5": {"person": "er", "spricht": true, "text": "Not now. It'll be better later."},
+  "4": {"person": "er", "spricht": true, "text": "Let's wait a bit. Then we'll know more."},
+  "5": {"person": "er", "spricht": true, "wetter": ["sturm", "schneefall", "regen", "nebel", "gewitter"], "text": "Not now. It'll be better later."},
   "6": {"person": "er", "spricht": true, "text": "Sit down. Eat something. It isn't going anywhere."},
   "7": {"person": "er", "spricht": true, "eigenschaft": ["patient"], "text": "We've got time. That's the one thing we've got plenty of."},
   "8": {"person": "er", "spricht": true, "eigenschaft": ["cautious"], "text": "Let it settle first. Then we'll have another look."},
-  "9": {"person": "er", "spricht": true, "eigenschaft": ["optimistic"], "text": "It'll clear up. Give it a chance."}
+  "9": {"person": "er", "spricht": true, "eigenschaft": ["optimistic"], "wetter": ["sturm", "schneefall", "regen", "nebel", "gewitter"], "text": "It'll clear up. Give it a chance."}
  },
  "berg.will_biwakieren": {
-  "1": {"person": "du", "text": "You would stay here for the night. It is a bad place, but it is a place."},
+  "1": {"person": "du", "zeit": ["nachmittag", "abend", "nacht"], "text": "You would stay here for the night. It is a bad place, but it is a place."},
   "2": {"person": "du", "text": "No farther today. You look for the least bad spot."},
-  "3": {"person": "du", "text": "Better a cold night here than a wrong step in the dark. You would stay."},
-  "4": {"person": "er", "spricht": true, "text": "That's enough. We stay here tonight."},
-  "5": {"person": "er", "spricht": true, "text": "I'm not going on in this. Let's dig in."},
-  "6": {"person": "er", "spricht": true, "leute": "zweit", "text": "It'll be a rotten night. But we'll both be here in the morning."},
-  "7": {"person": "er", "spricht": true, "eigenschaft": ["pessimistic"], "text": "We'll freeze. But we'll freeze sitting down."},
-  "8": {"person": "er", "spricht": true, "eigenschaft": ["responsible", "cautious"], "leute": "viele", "text": "Everybody's tired, and it's getting dark. That's how it happens. We stay."}
+  "3": {"person": "du", "zeit": ["abend", "nacht"], "text": "Better a cold night here than a wrong step in the dark. You would stay."},
+  "4": {"person": "er", "spricht": true, "zeit": ["nachmittag", "abend", "nacht"], "text": "That's enough. We stay here tonight."},
+  "5": {"person": "er", "spricht": true, "wetter": ["sturm", "schneefall", "regen", "nebel", "gewitter"], "boden": "schnee", "text": "I'm not going on in this. Let's dig in."},
+  "6": {"person": "er", "spricht": true, "leute": "zweit", "zeit": ["nachmittag", "abend", "nacht"], "text": "It'll be a rotten night. But we'll both be here in the morning."},
+  "7": {"person": "er", "spricht": true, "eigenschaft": ["pessimistic"], "wetter": ["frost", "kalt"], "text": "We'll freeze. But we'll freeze sitting down."},
+  "8": {"person": "er", "spricht": true, "eigenschaft": ["responsible", "cautious"], "leute": "viele", "zeit": ["abend", "nacht"], "text": "Everybody's tired, and it's getting dark. That's how it happens. We stay."},
+  "9": {"person": "du", "text": "You would stop here. Whatever is left of the way can wait until you have slept."},
+  "10": {"person": "du", "zeit": ["morgen", "mittag"], "text": "It is early to stop. You would stop all the same, and sleep."},
+  "11": {"person": "er", "spricht": true, "text": "That's enough for today. I'm stopping here."},
+  "12": {"person": "er", "spricht": true, "text": "I need to lie down, and I need to do it soon. This spot will do."},
+  "13": {"person": "er", "spricht": true, "zeit": ["morgen", "mittag"], "text": "I know it's early. I can't help it. I'm not getting any farther today."},
+  "14": {"person": "er", "spricht": true, "wetter": ["sturm", "schneefall", "regen", "nebel", "gewitter"], "text": "I'm not going on in this. We stay put until it's over."}
  },
  "berg.will_umweg": {
   "1": {"person": "du", "text": "You would go round it. It is longer, and that is all that speaks against it."},
@@ -1688,9 +1695,9 @@
   "4": {"person": "dich", "text": "{wer} sees it differently from you and is not going to pretend otherwise."},
   "5": {"person": "dich", "text": "You say one thing. {wer} says the opposite. It is a lonely place for a quarrel."},
   "6": {"person": "dich", "text": "{wer} shakes a head at every word you say."},
-  "7": {"person": "er", "leute": "viele", "text": "{wer} points up. {wen} points down. The rest look at their boots."},
+  "7": {"person": "er", "leute": "viele", "text": "{wer} says one thing. {wen} says another. The rest look at their boots."},
   "8": {"person": "er", "text": "{wer} and {wen} cannot agree, and both are getting louder."},
-  "9": {"person": "er", "leute": "viele", "text": "{wer} says yes, {wen} says no, and everybody else gets cold."},
+  "9": {"person": "er", "leute": "viele", "wetter": ["frost", "kalt"], "text": "{wer} says yes, {wen} says no, and everybody else gets cold."},
   "10": {"person": "er", "text": "An argument, {wer} against {wen}. It has been coming for some time."}
  },
  "berg.murrt": {
@@ -1706,10 +1713,11 @@
  "berg.widerspricht": {
   "1": {"person": "er", "spricht": true, "leute": "viele", "text": "This is a mistake. I want everybody to hear that. And now let's go."},
   "2": {"person": "er", "spricht": true, "text": "No! It's wrong, and you know it's wrong. Oh, what's the use. I'm coming."},
-  "3": {"person": "er", "spricht": true, "text": "I'm against it. I'm coming, because I'm not leaving you alone up there. But I'm against it."},
+  "3": {"person": "er", "spricht": true, "richtung": "auf", "text": "I'm against it. I'm coming, because I'm not leaving you alone up there. But I'm against it."},
   "4": {"person": "er", "spricht": true, "eigenschaft": ["confrontational"], "text": "Are you deaf, or just stupid? This is madness! Madness! Give me the rope."},
   "5": {"person": "er", "spricht": true, "eigenschaft": ["responsible", "cautious"], "text": "Somebody is going to get hurt, and then you can explain it. I'll come. Under protest."},
-  "6": {"person": "er", "spricht": true, "eigenschaft": ["proud"], "text": "I've been doing this longer than you. You'll see. Lead on."}
+  "6": {"person": "er", "spricht": true, "eigenschaft": ["proud"], "text": "I've been doing this longer than you. You'll see. Lead on."},
+  "7": {"person": "er", "spricht": true, "text": "I'll come along. But write it down somewhere that I was against it."}
  },
  "berg.weigert_sich": {
   "1": {"person": "er", "spricht": true, "text": "No. I'm not going there."},
@@ -1763,7 +1771,7 @@
  },
  "berg.umkehrzeit": {
   "1": "It is {uhr}. That was the time you agreed on, down there, with cool heads.",
-  "2": "{uhr}. Time to turn round. The top does not look very far.",
+  "2": {"wetter": ["gut"], "zeit": ["frueh", "morgen", "mittag", "nachmittag", "abend"], "text": "{uhr}. Time to turn round. The top does not look very far."},
   "3": "You look at the watch. {uhr}. You had hoped it would be earlier.",
   "4": {"person": "er", "text": "{wer} holds up a wrist and taps on the watch. {uhr}."},
   "5": {"person": "er", "spricht": true, "text": "It's {uhr}. We said {uhr}."}
@@ -1779,7 +1787,7 @@
  "berg.teilt_sich": {
   "1": {"person": "du", "text": "You go on up, {wen} goes down. You share out the food and the rope, and nobody says anything clever."},
   "2": {"person": "du", "text": "A handshake with {wen}. Then you go in different directions, and it gets quiet quickly."},
-  "3": {"person": "du", "text": "You look back once. {wen} is already a small dot below."},
+  "3": {"person": "du", "wetter": ["gut"], "zeit": ["frueh", "morgen", "mittag", "nachmittag", "abend"], "text": "You look back once. {wen} is already a small dot below."},
   "4": {"person": "dich", "text": "{wer} goes on up. You go down. You had both imagined this differently."},
   "5": {"person": "dich", "text": "{wer} takes the rope, you take the stove. You say goodbye as if it were nothing."},
   "6": {"person": "dich", "text": "You watch {wer} climb away until there is nothing more to see. Then you start down."},
@@ -1791,7 +1799,7 @@
   "1": {"person": "du", "text": "Then you will go alone. You say it calmly, and you are not calm at all."},
   "2": {"person": "du", "text": "You go on by yourself. After ten steps you hear only your own boots."},
   "3": {"person": "du", "leute": "viele", "text": "The rest stay behind. You do not turn round, because you might come back."},
-  "4": {"person": "er", "boden": "schnee", "text": "{wer} goes on alone. You watch until the snow has closed behind {wer}."},
+  "4": {"person": "er", "boden": "schnee", "wetter": ["schneefall"], "text": "{wer} goes on alone. You watch until the snow has closed behind {wer}."},
   "5": {"person": "er", "text": "{wer} will not be talked out of it. A last look at the pack, and off."},
   "6": {"person": "er", "spricht": true, "text": "I'm going. You don't have to come. Leave me some tea."},
   "7": {"person": "er", "leute": "viele", "text": "{wer} wants to go on, and goes on. The rest of you stand there with cold tea and no arguments."}
@@ -1911,14 +1919,14 @@
  },
  "berg.biwak": {
   "1": "This is where you stay for the night. It is hard, it slopes, and it is yours.",
-  "2": "You put on everything you have and look for the place where the stones hurt least.",
+  "2": {"boden": "frei", "text": "You put on everything you have and look for the place where the stones hurt least."},
   "3": "A bivouac. You come to terms with the night, and it does not give much away.",
   "4": "You take off your boots and put them somewhere safe. A lot depends on boots.",
   "5": "You build your nest out of rope, packs and good intentions.",
   "6": "You sit down for the night. It is going to be long, so you do not start counting yet.",
   "7": "The stove purrs. As long as it does, everything is all right.",
   "8": "So this will have to do as a bedroom. The ceiling is high, at least.",
-  "9": {"wetter": ["klar"], "text": "You will freeze, but under a very good sky."},
+  "9": {"wetter": ["klar"], "text": "It is not much of a bed, but it comes with a very good sky."},
   "10": {"wetter": ["schneefall"], "text": "The snow starts to tuck you in before you have lain down."},
   "11": {"leute": "gruppe", "text": "You move close together. Nobody has washed, and nobody mentions it."},
   "12": {"hoehe_ab": 7000, "text": "You lie down up here without much hope of sleep. You only want to lie down."},
@@ -1964,14 +1972,14 @@
   "11": {"leute": "viele", "text": "Nobody asks how anybody slept. The faces have answered that already."}
  },
  "berg.sitzen_fest": {
-  "1": "You are stuck. You listen to the wind and learn to tell its voices apart.",
+  "1": {"wetter": ["wind", "sturm"], "text": "You are stuck. You listen to the wind and learn to tell its voices apart."},
   "2": "Another day of waiting. You have told yourself all the stories, some of them twice.",
-  "3": "You sleep, you doze, you turn over. It is not even noon.",
+  "3": {"zeit": ["frueh", "morgen"], "text": "You sleep, you doze, you turn over. It is not even noon."},
   "4": "In here it is damp, narrow, and still a great deal better than out there.",
   "5": "You wait. It is the hardest work there is, and nobody sees you do it.",
   "6": "Outside is noise, inside is boredom. You are grateful for the boredom.",
   "7": "You check the food again. It is the same as an hour ago.",
-  "8": "The storm has all the time in the world. You have not.",
+  "8": {"wetter": ["sturm", "gewitter"], "text": "The storm has all the time in the world. You have not."},
   "9": {"leute": "viele", "text": "You lie side by side like spoons in a drawer. When one turns over, all turn over."},
   "10": {"leute": "viele", "text": "Somebody laughs about nothing. Then everybody does. That is what waiting does to people."},
   "11": {"leute": "allein", "text": "You talk to yourself, and you have begun to answer."},
@@ -2680,10 +2688,10 @@
   "3": {"person": "er", "text": "You leave {wen} on the mountain. It is what {wen} would have said, and it does not help."}
  },
  "berg.gipfel_nah": {
-  "1": "Up there the mountain comes to an end. You can see where.",
+  "1": {"wetter": ["gut"], "zeit": ["frueh", "morgen", "mittag", "nachmittag", "abend"], "text": "Up there the mountain comes to an end. You can see where."},
   "2": "Not far now. {ort} is so close that you do not dare to say it.",
   "3": "Only that one rise. You have said that before, but this time it is true.",
-  "4": {"hoehe_ab": 7000, "text": "You see the top. Between you and it lie a hundred breaths, or a thousand."}
+  "4": {"hoehe_ab": 7000, "wetter": ["gut"], "zeit": ["frueh", "morgen", "mittag", "nachmittag", "abend"], "text": "You see the top. Between you and it lie a hundred breaths, or a thousand."}
  },
  "berg.route_zu_ende": {
   "1": "This is where the climb ends. The wall goes on without you.",
