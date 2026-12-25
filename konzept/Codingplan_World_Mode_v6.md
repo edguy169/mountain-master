@@ -1,6 +1,6 @@
-# Mountain Master Coding-Plan World Mode v5
+# Mountain Master Coding-Plan World Mode v6
 
-Dec 24, 2026 · @Pascal
+Dec 25, 2026 · @Pascal
 
 ## Ziel und Umfang
 
@@ -62,14 +62,15 @@ Der World Mode ist die Karriere rund um die Touren aus dem Prototyp. Man fängt 
 
 ## Ablauf
 
-Entschieden am 24.12.2026. Statt sechs Wellen gibt es acht Themen mit je einem Chat, die gleichzeitig laufen. Fehlt etwas aus einem anderen Thema, baut man mit einem Platzhalter weiter und tauscht ihn später.
+Entschieden am 24.12.2026. Statt sechs Wellen gibt es acht Themen mit je einem Chat. Geändert am 25.12.2026: Zuerst laufen Zeit, Leute und Geld, weil die anderen auf ihnen aufbauen, danach die übrigen fünf. Die Berge werden daneben geeicht (`spiel/AUFTRAG_EICHEN.md`), die Themen ändern deshalb nichts an den Regeln am Berg. Fehlt etwas aus einem anderen Thema, baut man mit einem Platzhalter weiter und tauscht ihn später.
 
 | Schritt | Wer | Was | Wann |
 | --- | --- | --- | --- |
 | Gerüst | 1 Chat | WM0.1 und alle Anschlüsse zwischen den Themen, mit Platzhaltern | seit 24.12.2026, neben RED |
 | Ferne Touren (WM-E) | 1 Chat | Etappenblatt je Karte, damit Touren weit weg ohne Karte gerechnet werden, mögliche neue Routen, Gleichheitstest | seit 24.12.2026, neben RED |
 | Daten | 2 Chats mit Sonnet | A28, A29, A50 und A39, A40, A47 | fertig am 24.12.2026 |
-| Themen | 8 Chats | siehe unten | wenn das Gerüst geprüft ist und die Fehler aus RED 2 behoben sind |
+| Erste drei Themen | 3 Chats | Zeit, Leute, Geld (`spiel/AUFTRAG_WM_THEMEN.md`) | neben dem Eichen der Berge, vorbereitet am 25.12.2026 |
+| Übrige fünf Themen | 5 Chats | Beziehungen, Planung, Expeditionen, Ruhm, Seiten | danach, Seiten erst nach S4b |
 | Prüfer | 1 Chat | setzt laufend zusammen, testet das Ganze, schreibt auf, was rot ist und wem es gehört | mit den Themen |
 | Abnahme | Betreuer | prüft, legt Fragen vor | danach |
 | Schluss | | WM7.3, WM8.1 bis WM8.4, WM7.4 | nacheinander |
@@ -104,4 +105,4 @@ Es gelten alle Regeln aus dem Coding-Plan des Prototyps (kein Test über 20 Minu
 | Ereignisse | Viele Lagen zuhause haben noch keinen Text (A49, A10) | Erst zählen, wie oft eine Lage vorkommt, dann schreiben |
 | Tempo | Normale Wochen sind unkritisch, der Vortest brauchte 0,04 Sekunden (P117). Seit P343 planen die Leute übers Jahr verteilt, voll wird es nur im Hochsommer | Die Hochsommerwoche in WM0.2 messen |
 | Größe | Alle Karten zusammen sollen höchstens rund 6 GB haben (P329) | Nach der dritten Kartenwelle messen, sonst Grundspiel und Kartenpaket |
-| Zahlen | Fast alles sind Startwerte | Eichen erst am Ende (WM8.3) |
+| Zahlen | Fast alles sind Startwerte | Die Berge werden schon jetzt geeicht, der World Mode erst am Ende (WM8.3) |

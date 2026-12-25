@@ -1,6 +1,6 @@
 # Auftrag World Mode
 
-Stand 24.12.2026. Freigegeben ist nur das Gerüst (WM-G). Die acht Themen folgen, wenn das Gerüst geprüft ist und die Fehler aus RED 2 behoben sind. Plan: `konzept/Codingplan_World_Mode_v5.md`.
+Stand 25.12.2026. Gerüst und ferne Touren sind fertig und angenommen. Die Themen stehen in `spiel/AUFTRAG_WM_THEMEN.md`. Plan: `konzept/Codingplan_World_Mode_v6.md`.
 
 ## Regeln für alle
 
