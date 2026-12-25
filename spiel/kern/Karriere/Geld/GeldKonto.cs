@@ -88,8 +88,12 @@ public sealed partial class Geldthema
     public bool Zahle(int wer, int betrag, Zahlgrund wofuer)
     {
         if (betrag < 0) throw new ArgumentOutOfRangeException(nameof(betrag));
-        if (Konto(wer) < betrag) return false;
-        Buche(wer, -betrag, wofuer.ToString());
+        // Auf einer Fahrt zahlt zuerst der Expeditionstopf. Reicht das Geld nicht, bleibt alles, wie es war
+        var topf = AusTopfErlaubt(wofuer) && K.Fahrten.Laufende(wer) is { } f ? _kassen.GetValueOrDefault(f.Nr) : null;
+        int davon = topf is null ? 0 : Math.Min(betrag, topf.TopfFuer(wer));
+        if (Konto(wer) < betrag - davon && betrag > davon) return false;
+        if (davon > 0) topf!.Nimm(wer, davon);
+        Buche(wer, davon - betrag, wofuer.ToString());
         return true;
     }
 
@@ -123,6 +127,7 @@ public sealed partial class Geldthema
     protected override void Schreibe(JsonObject teil)
     {
         if (_buchungen.Count > 0) teil["buchungen"] = new JsonArray(_buchungen.SelectMany(b => new JsonNode?[] { b.Tag.DayNumber, b.Was, b.Betrag }).ToArray());
+        if (_kassen.Count > 0) teil["kassen"] = new JsonArray(_kassen.Values.Select(k => (JsonNode?)k.Schreibe()).ToArray());
         SchreibeGeber(teil);
     }
 
@@ -130,6 +135,8 @@ public sealed partial class Geldthema
     {
         _buchungen.Clear();
         if (teil["buchungen"] is JsonArray a) for (int i = 0; i < a.Count; i += 3) _buchungen.Add(new Buchung(DateOnly.FromDayNumber(a[i]!.GetValue<int>()), a[i + 1]!.GetValue<string>(), a[i + 2]!.GetValue<int>()));
+        _kassen.Clear();
+        foreach (var n in teil["kassen"]?.AsArray() ?? new JsonArray()) { var k = Fahrtkasse.Lies(n!); _kassen.Add(k.Nr, k); }
         LiesGeber(teil);
     }
     partial void SchreibeGeber(JsonObject teil);

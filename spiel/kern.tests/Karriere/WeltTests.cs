@@ -53,7 +53,8 @@ public static class WeltTests
         var messung = new List<(int Jahr, double Zeit, int Groesse, int Leute, int Chronik, double JeStueck)>();
         foreach (int jahr in new[] { 1963, 1973, 1993, 2013 })
         {
-            var (a, b, _, _) = Weltprobe.ZweiWochen(k, jahr);
+            var (a, b, _, langsam) = Weltprobe.ZweiWochen(k, jahr);
+            Console.WriteLine($"  {jahr} am längsten: {langsam}");
             Weltprobe.Laufe(k, new DateOnly(jahr + 1, 1, 1));
             // Zum World Mode gehört auch die Kartei, in der die Leute mit Namen und Können stehen
             int groesse = k.Kern.Speicherstand().Stand.ToJsonString().Length;
@@ -115,6 +116,8 @@ public static class WeltTests
             _ = (k.Geld.Beruf(w), k.Geld.Arbeitet(w, heute), k.Geld.Lohn(w), k.Geld.Konto(w), k.Geld.Ueberschuss(w), k.Geld.Urlaub(w, heute, spaeter), k.Geld.Hat(w, "seil"), k.Geld.FehlendeAusruestung(w, everest, Fahrtart.Expedition));
             _ = (k.Geld.Urlaubsrest(w, heute.Year), k.Geld.DarfBeruf(w, "MOUNTAIN_GUIDE"), k.Geld.Rat(w), k.Geld.Fuehrt(w, heute), k.Geld.Klettergeld(w), k.Geld.Buchungen(w), k.Geld.Haushalt(w), k.Geld.Kreditrahmen(w), k.Geld.TrautSichKredit(w, true),
                 k.Geld.FehltAmLeben(w, new[] { "stolz" }, 60), k.Geld.KannKaufen(w), k.Geld.Versicherung(w, everest, 6, false, false, spaeter));
+            _ = (k.Geld.Ausruestung(w), k.Geld.Markt(w), k.Geld.Bestellbar(w, true), k.Geld.Braucht(w, everest, "", Fahrtart.Expedition), k.Geld.FuerDenBerg(w), k.Geld.GibtBild(everest, "nord"), k.Geld.HatBild(w, everest, "nord"), k.Geld.HatBuch(w, everest),
+                k.Geld.FragtNachBild(w, x, everest, "nord"), k.Geld.Kosten(w, everest, Fahrtart.Expedition, 4, spaeter, 60), k.Geld.KannBezahlen(w, everest, Fahrtart.Expedition, 4, spaeter, 60));
             _ = (k.Ruhm.Ansehen(w), k.Ruhm.Ruhm(w), k.Ruhm.Lebenswerk(w), k.Ruhm.Stand(w), k.Ruhm.ChronikVon(w));
         }
     }
