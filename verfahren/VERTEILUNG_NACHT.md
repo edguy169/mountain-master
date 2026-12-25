@@ -116,7 +116,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 123.1 Principal Cordillera, Cerro Juncal, 369 km²
 - [x] 93.1 Cordón del Plata, 160 km²
 - [ ] 94.1 Cajón del Maipo, 397 km², Gipfel weit weg: Marmolejo 2,3 km
-- [ ] 130.1 Colombian Andes, Ritacuba Blanco, 220 km², Gipfel weit weg: Cóncavo 3,5 km, Gipfel weit weg: Pan de Azúcar 4,9 km
+- [x] 130.1 Colombian Andes, Ritacuba Blanco, 220 km², Gipfel weit weg: Cóncavo 3,5 km, Gipfel weit weg: Pan de Azúcar 4,9 km
 - [ ] 131.1 Colombian Andes, Pico Simón Bolívar, 113 km²
 - [ ] 70.1 Kaukasus, Ushba, 952 km²
 - [ ] 71.1 Kaukasus, Mount Elbrus, 113 km²

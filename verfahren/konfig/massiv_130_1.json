@@ -1,0 +1,82 @@
+{
+ "nr": 102,
+ "name": "Colombian Andes, Ritacuba Blanco",
+ "ordner": "massiv_102_colombian_andes_ritacuba_blanco",
+ "stueck": "130.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  102
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32618,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 16,
+ "halbkugel": "N",
+ "bild_monate": [
+  12,
+  1,
+  2
+ ],
+ "baumgrenze": 3800,
+ "schneegrenze": 4800,
+ "gras_bis": 4700,
+ "hauptwind_grad": 85,
+ "gestein": {
+  "standard": "Sandstein",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Ritacuba Blanco",
+   "lat": 6.49444,
+   "lon": -72.2975,
+   "z": 5380,
+   "id": "OBJ_ANDES_COLOMBIAN_ANDES_RITACUBA_BLANCO",
+   "suche_m": 150
+  },
+  {
+   "name": "Cóncavo",
+   "lat": 6.40971,
+   "lon": -72.28148,
+   "z": 5200,
+   "id": "OBJ_ANDES_COLOMBIAN_ANDES_CONCAVO",
+   "suche_m": 150
+  },
+  {
+   "name": "Pan de Azúcar",
+   "lat": 6.36933,
+   "lon": -72.29535,
+   "z": 5100,
+   "id": "OBJ_ANDES_COLOMBIAN_ANDES_PAN_DE_AZUCAR",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "grenze_ring": {
+  "kern_m": 2200,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Gerechnet auf 5 m aus 30-m-Höhen, die Ostwand des Ritacuba Blanco ist im Modell runder und flacher als in Wirklichkeit.",
+  "Gestein Sandstein fest 1 (Vorgabe, die Recherche nennt kein Gestein), Baumgrenze 3800 m nach Programmvorschlag, Schneegrenze 4800 m geschätzt.",
+  "Die Grenze ist ein Ring um die drei Ziele, alle Routen und Lager, sonst liefe sie bis 1728 m hinunter (1113 statt 220 km²).",
+  "Cóncavo und Pan de Azúcar stehen auf der Lage von Recherche und Landkarte (2 m Abstand). Die Kartenliste liegt 3,5 und 4,9 km daneben, ihre Punkte treffen den San Pablín Sur und die Gegend des Concavito.",
+  "Der Pan de Azúcar hat in den gemessenen Höhen 5122 m, mehr als die 5100 m der Liste. Die Landkarte nennt 5250 m.",
+  "Alle Linien hat das Programm selbst gelegt, ihre Lage ist geschätzt. Neun Routen der Recherche haben keine Linie, weil ihr Verlauf nicht beschrieben ist.",
+  "Eine Hütte oder ein Pass der Recherche hat in der Landkarte keinen Treffer und ist nicht geprüft."
+ ]
+}
