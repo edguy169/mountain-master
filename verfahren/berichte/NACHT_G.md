@@ -63,6 +63,13 @@ Ab hier sparsam gebaut: das Programm legt die Linien, von Hand nur Falsches.
 
 **85.1 Mount Washington** (77 km²). Die Rinnen der Huntington Ravine sind in der Recherche nur gerade, parallele Linien, die genaue Lage ist geschätzt. Zwei Meldungen bleiben, North Gully und South Gully meinen den Platz in der Schlucht, nicht die Bergseite.
 
+## Alte Karten berichtigt
+
+- **Mount Whitney:** Whitney Russell Col an der Lage der Landkarte (4.000 m), vorher 429 m daneben.
+- **Temple Crag:** Winchell Col an der Lage der Landkarte (3.950 m), vorher 476 m daneben. Der Nordwestgrat am Thunderbolt Peak beginnt weiter am Gratfuß, sein erster Punkt heißt jetzt „Einstieg am Nordwestgrat“. Die rund 480 m vom Col dorthin sind nicht Teil der Route.
+- **Tuolumne:** keine Funde in der Liste.
+- Bei beiden berichtigten Karten sagen beide Prüfungen weiter ja. Fehlende Höhenkacheln kann es bei diesen drei nicht still geben, sie nutzen nur eine Quelle ohne Ersatz, und die Karten haben keine Lücken.
+
 ## Hängt
 
 Bisher keine.
