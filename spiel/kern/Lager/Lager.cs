@@ -233,7 +233,7 @@ public sealed class Lagerbuch
         if (l.Stand >= bis) return;
         if (l.Weg || l.Leer) { l.Stand = bis; return; }
         var g = _welt.Gelaende;
-        var schutz = Schutz(l.Feld);
+        var schutz = Schutz(l.Feld); double wieviel = _welt.Talwind.Mal(g, l.Feld);
         var klasse = _welt.Schnee.Klasse(l.Feld);
         double hoehe = g.Z[l.Feld], mitte = _welt.Schnee.Mitte(klasse.Hoehenstufe);
         double gletscherWeg = _bruch >= 0 && g.Baustein[l.Feld] == _bruch ? Regeln.BruchTage : g.Gletscher[l.Feld] != 0 && g.Boden[l.Feld] == _firn ? Regeln.FirnTage : double.PositiveInfinity;
@@ -245,6 +245,7 @@ public sealed class Lagerbuch
             if (t - l.ZuletztBenutzt >= gletscherWeg) { Verliere(l); break; }
             var d = Wetter.Weltbeginn.AddDays(t);
             var w = _welt.Wetter.Tag(_welt.Zone, mitte, d);
+            if (wieviel != 1) for (int i = 0; i < w.Length; i++) w[i] = _welt.Wetter.Weniger(w[i], wieviel);
             var wind = (Windstufe)Math.Max((int)w[0].Wind, Math.Max((int)w[1].Wind, (int)w[2].Wind));
 
             // Schnee: Neuschnee und Triebschnee mal Platz, davon die Hälfte

@@ -112,7 +112,7 @@ public sealed partial class Bergtour
             Mitglied? m = null; foreach (var l in leute) if (l.Nummer == s.Kletterer) m = l; if (m is null || !m.Lebt) continue;
             var (tag, uhr) = Verhaeltnisse.Zeit(s.Tag, s.Uhr + s.Stunden / 2); var helm = m.Geher.Ausstattung[Bewegung.Teil.Helm]; int vorher = Verletzt(m.Koerper);
             if (Fern is not null) { TrageFern(g, m, leute, s, tag, uhr, helm); Unfaelle(g, m, s.Unfaelle, vorher, danach); continue; }
-            _k.Bewege(m.Koerper, s, Umgebung.Aus(_welt.Wetter, _welt.Zone, (s.HoeheVon + s.HoeheBis) / 2, tag, uhr), _w, Meldungen, helm is not null, helm?.Angeschlagen ?? false); Blendet(g, m, s);
+            _k.Bewege(m.Koerper, s, _welt.Luft(s.FeldVon, tag, uhr, (s.HoeheVon + s.HoeheBis) / 2), _w, Meldungen, helm is not null, helm?.Angeschlagen ?? false); Blendet(g, m, s);
             if (Nutzt is not null)
             {
                 var ganz = m.Geher.Ausstattung.Alle.Where(x => x.Geraet.Zustand != Geraetezustand.Kaputt).ToArray(); Nutzt(m.Geher, leute.Select(l => l.Geher).ToArray(), s); foreach (var (teil, geraet) in ganz) if (geraet.Zustand == Geraetezustand.Kaputt) GehtKaputt(g, m, teil);
@@ -235,7 +235,7 @@ public sealed partial class Bergtour
         }
         g.Gebaut = false; g.NachtFuer = -1;
     }
-    private Umgebung Um(int feld, DateTime wann, bool nass = false) { var (d, h) = Vorausschau.Zeit(wann); return Umgebung.Aus(_welt.Wetter, _welt.Zone, _g.Z[feld], d, h, nass); }
+    private Umgebung Um(int feld, DateTime wann, bool nass = false) { var (d, h) = Vorausschau.Zeit(wann); return _welt.Luft(feld, d, h, nass: nass); }
 
     /// <summary>Die Uhr geht weiter. Um sechs Uhr früh ist der Tag davor zu Ende: Hunger, Heilung, Anpassung, Verfassung.</summary>
     private void Vor(Berggruppe g, double stunden)

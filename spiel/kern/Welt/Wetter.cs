@@ -277,6 +277,9 @@ public sealed class Wetter
         double x = r.Random(); if (x >= p) return (0, 8); double y = x / p * (_schauerBis - _schauerVon + 1); int dauer = _schauerVon + (int)y, von = (int)((y - (int)y) * (9 - dauer)); return (von, von + dauer);
     }
 
+    /// <summary>Dasselbe Wetter, wo nur ein Teil vom Wind ankommt (<see cref="Talwind"/>).</summary>
+    public Wetterschritt Weniger(in Wetterschritt s, double mal) { if (mal == 1) return s; double v = s.WindKmh * mal; return s with { WindKmh = (int)Math.Round(v, MidpointRounding.ToEven), Wind = Stufe(v), Gefuehlt = AufZehntel(Gefuehlt(s.Grad, v)) }; }
+
     /// <summary>Das Wetter zu einer Uhrzeit.</summary>
     public Wetterschritt Um(string zone, double hoehe, DateOnly tag, double stunde) => Schritt(zone, hoehe, tag, stunde < 8 ? 0 : stunde < 16 ? 1 : 2).Zur(stunde);
 

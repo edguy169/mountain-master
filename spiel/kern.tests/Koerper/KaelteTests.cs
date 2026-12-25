@@ -87,6 +87,16 @@ public static class KaelteTests
         Ist.Wahr(!pol.Tot && pol.Wie(Zustandsart.Unterkuehlung) == Stufe.Keine, $"sechs Wochen unterwegs und nicht unterkühlt ({pol.Unterkuehlung:0})");
     }
 
+    /// <summary>Wer seit mindestens einem Tag nichts getrunken hat, sammelt überall 1,5 mal so viele Frostpunkte (P348).</summary>
+    [Pruefung]
+    public static void Durst_macht_Erfrierungen_schlimmer()
+    {
+        var u = Luft(5000, -50, grad: -25); var satt = Neu(5); var k = Neu(5); double Frost(Koerper x, Kaelteort ort, bool haende = false) => Regeln.FrostJeStunde(x, ort, u, false, haende);
+        Regeln.Tagesende(k, new Tageslage(Mai1963, 5000, Wasser: false), new Zufall(1)); Nah(1, k.Durst, 1e-9, "ein Tag ohne Wasser");
+        foreach (var ort in new[] { Kaelteort.Unterwegs, Kaelteort.ImFreien, Kaelteort.Biwaksack }) foreach (bool haende in new[] { false, true }) Nah(1.5 * Frost(satt, ort, haende), Frost(k, ort, haende), 1e-9, $"{ort}: 1,5 mal so viel");
+        Nah(0, Frost(k, Kaelteort.Zelt), 1e-9, "im Zelt erfriert man dabei nicht"); Regeln.Tagesende(k, new Tageslage(Mai1963, 5000), new Zufall(1)); Ist.Wahr(k.Durst < 1, "getrunken"); Nah(Frost(satt, Kaelteort.ImFreien), Frost(k, Kaelteort.ImFreien), 1e-9, "wer wieder trinkt, für den gilt wieder die Tabelle");
+    }
+
     /// <summary>Die beiden Eichfälle aus P63 mit der Luft, die dabei wirklich herrscht (Wetter im Spiel an Sturmtagen). Seit dem 24.12.2026 zählt im Zelt der Wind nicht mehr, deshalb passen sie nicht mehr ganz. Die Zahlen stehen im Bericht FIX-W.</summary>
     [Pruefung]
     public static void Eichfaelle_im_Sturm_mit_echter_Luft()

@@ -153,15 +153,15 @@ public sealed class Verhaeltnisse
     }
 
     /// <summary>Wetter und Licht an diesem Feld. Die Uhrzeit darf über 24 hinausgehen.</summary>
-    public Wetterlage Um(int feld, DateOnly tag, double uhr) { lock (_schloss) return AufHoehe(Welt.Schnee.Hoehenstufe(Welt.Gelaende.Z[feld]), tag, uhr); }
+    public Wetterlage Um(int feld, DateOnly tag, double uhr) { lock (_schloss) return AufHoehe(Welt.Schnee.Hoehenstufe(Welt.Gelaende.Z[feld]), tag, uhr, Welt.Talwind.Mal(Welt.Gelaende, feld)); }
 
-    private Wetterlage AufHoehe(int stufe, DateOnly tag, double uhr)
+    private Wetterlage AufHoehe(int stufe, DateOnly tag, double uhr, double wind)
     {
         (tag, uhr) = Zeit(tag, uhr);
         var a = An(stufe, Wetter.TagNr(tag) * 3 + (uhr < 8 ? 0 : uhr < 16 ? 1 : 2)); var w = a.W; double nass = a.Rest / a.Ganz; bool vereist = a.Vereist;
         if (w.Kurz && w.RegenMm > 0) { int h = (int)uhr % 8; /* auf ganze Stunden, so rechnet auch der Fernblick */ if (h < w.NassVon) (nass, vereist) = (a.DavorNass, a.DavorVereist); else nass = h < w.NassBis ? 1 : Math.Max(0, a.Rest - (h + 1 - w.NassBis) / (w.Phase == Phase.Gut ? 1 : _nass.WolkenMal)) / a.Ganz; }
         w = w.Zur(uhr);
-        return new Wetterlage(w.Grad, w.Wind, w.Gewitter, w.Nebel, w.RegenMm > 0 || w.SchneeCm > 0, Welt.Wetter.Hell(Welt.Zone, tag) is not var (von, bis) || uhr < von || uhr >= bis, nass, vereist);
+        return new Wetterlage(w.Grad, Welt.Wetter.Weniger(w, wind).Wind, w.Gewitter, w.Nebel, w.RegenMm > 0 || w.SchneeCm > 0, Welt.Wetter.Hell(Welt.Zone, tag) is not var (von, bis) || uhr < von || uhr >= bis, nass, vereist);
     }
 
     /// <summary>Der Schnee zu dieser Stunde, auf ganze Stunden genau. Dieselbe Stunde wird nur einmal gerechnet. Nur Lawinen zählen auf die Minute: Ein Hang ist leer, sobald er abgegangen ist.</summary>

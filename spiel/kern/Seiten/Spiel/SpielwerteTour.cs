@@ -73,15 +73,15 @@ public sealed partial class Spielwerte
     // ---- Leiste oben und Menü links -------------------------------------------------------------------------------------------------------------
 
     private static readonly string[] Wetterzeichen = { "klar", "wolken", "schnee" };
-    private (string Zeichen, string Text) Himmel(double hoehe, DateOnly tag, double uhr)
+    private (string Zeichen, string Text) Himmel(int feld, DateOnly tag, double uhr)
     {
-        var w = _kern.Welt!; var x = w.Wetter.Um(w.Zone, hoehe, tag, uhr); string wort = x.Gewitter ? "seite.spiel_w_gewitter" : x.SchneeCm > 0 ? "seite.spiel_w_schnee" : x.RegenMm > 0 ? "seite.spiel_w_regen" : x.Nebel ? "seite.spiel_w_nebel" : x.Wind >= Windstufe.Sturm ? "seite.spiel_w_sturm" : x.Wind >= Windstufe.Kraeftig ? "seite.spiel_w_windig" : x.Phase == Phase.Gut ? "seite.spiel_w_klar" : "seite.spiel_w_bewoelkt";
+        var w = _kern.Welt!; var x = feld >= 0 ? w.WetterAn(feld, tag, uhr) : w.Wetter.Um(w.Zone, Meer(feld), tag, uhr); string wort = x.Gewitter ? "seite.spiel_w_gewitter" : x.SchneeCm > 0 ? "seite.spiel_w_schnee" : x.RegenMm > 0 ? "seite.spiel_w_regen" : x.Nebel ? "seite.spiel_w_nebel" : x.Wind >= Windstufe.Sturm ? "seite.spiel_w_sturm" : x.Wind >= Windstufe.Kraeftig ? "seite.spiel_w_windig" : x.Phase == Phase.Gut ? "seite.spiel_w_klar" : "seite.spiel_w_bewoelkt";
         return (Wetterzeichen[x.SchneeCm > 0 || x.RegenMm > 0 || x.Gewitter ? 2 : x.Phase == Phase.Gut && !x.Nebel ? 0 : 1], T("seite.spiel_grad_wetter", ("grad", Fmt.Temperatur(x.Grad)), ("wetter", T(wort))));
     }
 
     public JsonObject Leiste(string seite)
     {
-        var s = Szene; int feld = s?.Feld ?? (Ex is { } x && x.Leute.FirstOrDefault(l => l.Nummer == _t.Ich) is { } e ? x.Lager[Math.Clamp(e.Wo, 0, x.Letztes)].Feld : Gruppe?.Feld ?? -1); double uhr = s?.Uhr ?? 8; var (zeichen, wetter) = Himmel(Meer(feld), Tourtag, uhr);
+        var s = Szene; int feld = s?.Feld ?? (Ex is { } x && x.Leute.FirstOrDefault(l => l.Nummer == _t.Ich) is { } e ? x.Lager[Math.Clamp(e.Wo, 0, x.Letztes)].Feld : Gruppe?.Feld ?? -1); double uhr = s?.Uhr ?? 8; var (zeichen, wetter) = Himmel(feld, Tourtag, uhr);
         var seiten = new List<(string Id, string Name)>(); if (_t.Unterwegs) seiten.Add((Seitennamen.AmBerg, "seite.alle_nav_berg")); seiten.Add((Seitennamen.Expedition, "seite.alle_nav_expedition")); seiten.Add((Seitennamen.Planung, "seite.alle_nav_planung"));
         return new JsonObject
         {

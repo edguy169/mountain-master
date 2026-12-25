@@ -55,7 +55,7 @@ public sealed partial class Spielkern
             foreach (var x in leute) if (x.Wer.Nummer == s.Kletterer) g = x;
             var (tag, uhr) = MountainMaster.Kern.Bewegung.Verhaeltnisse.Zeit(s.Tag, s.Uhr + s.Stunden / 2);
             var helm = g?.Ausstattung[Bewegung.Teil.Helm];
-            Koerperregeln.Bewege(g?.Koerper ?? Koerper(s.Kletterer), s, Umgebung.Aus(welt.Wetter, welt.Zone, (s.HoeheVon + s.HoeheBis) / 2, tag, uhr), Wuerfel, m, helm is not null, helm?.Angeschlagen ?? false);
+            Koerperregeln.Bewege(g?.Koerper ?? Koerper(s.Kletterer), s, welt.Luft(s.FeldVon, tag, uhr, (s.HoeheVon + s.HoeheBis) / 2), Wuerfel, m, helm is not null, helm?.Angeschlagen ?? false);
             if (g is not null) NutzeAb(g, leute, s);
         }
         return m;

@@ -14,7 +14,7 @@ public sealed partial class Fernblick
         public Wetterlage W; public double Eislage; public bool Bruechig; public double[] Schnee = null!; public readonly bool[] Weich = new bool[9], Bald = new bool[9]; public readonly Lawinenstufe[] Stufe = new Lawinenstufe[9];
         public double Grenze, Stein, Blitz;
     }
-    private readonly Dictionary<(int Stufe, int Stunde), Hoehenlage> _hoehen = new();
+    private readonly Dictionary<(int Stufe, int Stunde, bool ImTal), Hoehenlage> _hoehen = new();
     private readonly short[] _stufe; private readonly byte[] _richtung; private readonly bool[] _steil, _firn, _eis; private readonly byte[] _grund; private readonly (short Stufe, byte Richtung)[] _hang; private readonly bool[] _fuerSchnee;
 
     private void LiesFelder(out short[] stufe, out byte[] richtung, out bool[] steil, out bool[] firn, out bool[] eis, out byte[] grund, out (short, byte)[] hang, out bool[] schnee)
@@ -31,7 +31,7 @@ public sealed partial class Fernblick
 
     private Hoehenlage Hoehe(int stufe, DateOnly tag, int tagNr, int stunde, int feld)
     {
-        var k = (stufe, tagNr * 24 + stunde); if (_hoehen.TryGetValue(k, out var h)) return h; if (_hoehen.Count > 4000) _hoehen.Clear();
+        var k = (stufe, tagNr * 24 + stunde, _welt.Talwind.ImTal(_g, feld)); if (_hoehen.TryGetValue(k, out var h)) return h; if (_hoehen.Count > 4000) _hoehen.Clear();
         // Das Licht zählt hier nicht, es hängt an der Minute
         h = new Hoehenlage { W = _v.Um(feld, tag, stunde) with { Dunkel = false }, Schnee = _welt.Schnee.Werte(stufe, tagNr, stunde), Grenze = _v.Schneegrenze(tag.Month), Bruechig = _welt.Schnee.FelsBruechiger(feld, tag) };
         var e = _r.Eisanteil; double summe = 0; bool trocken = true; for (int s = tagNr * 3 - 1; s >= (tagNr - e.Tage) * 3; s--) { var w = _v.Schritt(stufe, s); summe += w.Grad; if (s >= (tagNr - e.TrockenTage) * 3 && (w.RegenMm > 0 || w.SchneeCm > 0)) trocken = false; } h.Eislage = e.Lage(summe / (e.Tage * 3), trocken);
@@ -43,10 +43,10 @@ public sealed partial class Fernblick
     private Feldlage[] Lage(Form m, DateOnly tag, double uhr)
     {
         int stunde = (int)Math.Floor(uhr), nr = Wetter.TagNr(tag), h = nr * 24 + stunde, ab = _welt.Schnee.Aenderung; foreach (var l in m.Lagen) if (l is not null && l.Stunde == h && l.Abgaenge == ab) return l.Feld;
-        var ring = m.Lagen[m.LageStelle] ??= new Stundenlage { Feld = new Feldlage[m.N] }; var r = ring.Feld; ring.Stunde = int.MinValue; var p = _r.Punkte; Hoehenlage? o = null; int zuletzt = int.MinValue; Schneelage? genau = _welt.Schnee.AbgegangeneHaenge.Count > 0 ? _v.Schnee(tag, stunde) : null;
+        var ring = m.Lagen[m.LageStelle] ??= new Stundenlage { Feld = new Feldlage[m.N] }; var r = ring.Feld; ring.Stunde = int.MinValue; var p = _r.Punkte; Hoehenlage? o = null; int zuletzt = int.MinValue; bool tal = false; Schneelage? genau = _welt.Schnee.AbgegangeneHaenge.Count > 0 ? _v.Schnee(tag, stunde) : null;
         for (int i = 0; i < r.Length; i++)
         {
-            int f = m.Feld[i], ri = _richtung[f]; if (_stufe[f] != zuletzt) { o = Hoehe(_stufe[f], tag, nr, stunde, f); zuletzt = _stufe[f]; } ref var x = ref r[i]; x = default; ref readonly var w = ref o!.W; double z = _g.Z[f];
+            int f = m.Feld[i], ri = _richtung[f]; if (_stufe[f] != zuletzt || tal != _welt.Talwind.ImTal(_g, f)) { tal = _welt.Talwind.ImTal(_g, f); o = Hoehe(_stufe[f], tag, nr, stunde, f); zuletzt = _stufe[f]; } ref var x = ref r[i]; x = default; ref readonly var w = ref o!.W; double z = _g.Z[f];
             x.Tief = _welt.Schnee.Stufe(genau is not null && _g.LawinenHang[f] != 0 ? genau.Cm(f) : o.Schnee[3 * ri + (_steil[f] ? 1 : 0)]); bool firn = _firn[f], eis = _eis[f], aper = z < o.Grenze && x.Tief == Schneestufe.Keiner, fest = z >= o.Grenze && _fuerSchnee[f];
             x.Fels = _g.Fels[f]; x.An = _g.Eis[f] == 0 ? 0 : x.Fels == 0 ? 1 : _r.Eisanteil.Anteil(_g.AnteilEis[f] / 100.0, o.Eislage); x.Eis = x.Fels > 0 && x.An <= 0 ? (byte)0 : _g.Eis[f]; x.Fest = (byte)Math.Min(3, _g.Fest[f] + (x.Fels > 0 && o.Bruechig ? 1 : 0)); x.Vereist = w.Vereist && x.Fels > 0;
             x.Grad = w.Grad; x.Gefroren = w.Gefroren; x.Schlimm = w.Schlimm; x.Sturm = w.Sturm; x.Unsichtig = w.Nebel || w.Niederschlag || w.Sturm; x.Firn = firn && !aper; x.Weich = o.Weich[ri]; x.EisWeich = x.Firn ? x.Weich : w.Grad > 0;

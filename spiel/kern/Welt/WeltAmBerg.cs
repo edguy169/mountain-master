@@ -19,6 +19,11 @@ public sealed class WeltAmBerg
     public string Zone { get; }
     /// <summary>Wie viel Schnee wo liegt, wie weich er ist und was davon für Lawinen zählt (S1.5).</summary>
     public Schnee Schnee { get; }
+    public Talwind Talwind { get; }
+    /// <summary>Das Wetter an einem Feld, tief im Tal mit weniger Wind. Ohne Höhe gilt die des Felds.</summary>
+    public Wetterschritt WetterAn(int feld, DateOnly tag, double stunde, double? hoehe = null) => Wetter.Weniger(Wetter.Um(Zone, hoehe ?? Gelaende.Z[feld], tag, stunde), Talwind.Mal(Gelaende, feld));
+    /// <summary>Was an diesem Feld auf den Körper wirkt.</summary>
+    public Umgebung Luft(int feld, DateOnly tag, double stunde, double? hoehe = null, bool nass = false) => Umgebung.Von(Wetter, WetterAn(feld, tag, stunde, hoehe), Zone, hoehe ?? Gelaende.Z[feld], tag, stunde, nass);
     public Spuren Spuren { get; }
     public Wissensregeln Regeln { get; }
     public Szenewissen Szene { get; }
@@ -45,7 +50,7 @@ public sealed class WeltAmBerg
         Vorhersage = new Vorhersage(Wetter, daten["werte_nach_jahr"]);
         Zone = Wetter.ZoneVon(gelaende) ?? Notzone ?? throw new InvalidDataException($"Keine Wetterzone für {gelaende.Ordner}");
         Schnee = new Schnee(gelaende, Wetter, Zone, daten["schnee"]);
-        Spuren = new Spuren(Schnee);
+        Talwind = new Talwind(daten["lager"]); Spuren = new Spuren(Schnee);
         Regeln = new Wissensregeln(daten["wissen_und_wege"], daten["wissen_lernen"]);
         Szene = new Szenewissen(gelaende, Jahr);
         Feldschaetzung = new Feldschaetzung(gelaende, Regeln);

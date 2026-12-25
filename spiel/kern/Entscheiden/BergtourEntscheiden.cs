@@ -66,7 +66,7 @@ public sealed partial class Bergtour
     {
         if (g.NachtFuer != g.Stelle || !ReferenceEquals(g.NachtWeg, g.Weg) || g.NachtBringt.Length != leute.Count)
         {
-            var (_, plaetze, _, nass) = V.Nachtlager(leute, g.Feld, g.Zelt, g.Jetzt); var (d, h) = Vorausschau.Zeit(g.Jetzt); var u = Umgebung.Aus(_welt.Wetter, _welt.Zone, _g.Z[g.Feld], d, h, nass);
+            var (_, plaetze, _, nass) = V.Nachtlager(leute, g.Feld, g.Zelt, g.Jetzt); var (d, h) = Vorausschau.Zeit(g.Jetzt); var u = _welt.Luft(g.Feld, d, h, nass: nass);
             g.NachtBringt = leute.Select((l, k) => _k.NachtBringt(l.Koerper, 8, plaetze[k], u, l.Koerper.Flasche)).ToArray(); (g.NachtFuer, g.NachtWeg) = (g.Stelle, g.Weg);
         }
         return g.NachtBringt[i];
@@ -163,7 +163,7 @@ public sealed partial class Bergtour
         if (!b.OhneBiwak && (dunkelt || min < 45 || ueblich is null || lage == Lagenart.Koerper || schlecht && jetzt.Hour >= 15)) { double h = Math.Max(1, (hell - jetzt).TotalHours); Bleiben(Was.Biwak, h, NachNacht(h), !schlecht && Gut(hell) || schlecht && Gut(hell), new Wahl(Was.Biwak, Technik.Ueblich, h)); }
         if (!b.OhnePause && !nacht && min < 45 && ueblich is not null)
         {
-            var (d, h) = Vorausschau.Zeit(jetzt); var u = Umgebung.Aus(_welt.Wetter, _welt.Zone, _g.Z[g.Feld], d, h); Bleiben(Was.Pause, 1, leute.Select((l, i) => Math.Min(l.Koerper.Obergrenze, energie[i] + _k.PauseBringt(l.Koerper, 1, u, l.Koerper.Flasche))).ToArray(), false, new Wahl(Was.Pause, Technik.Ueblich, 1));
+            var (d, h) = Vorausschau.Zeit(jetzt); var u = _welt.Luft(g.Feld, d, h); Bleiben(Was.Pause, 1, leute.Select((l, i) => Math.Min(l.Koerper.Obergrenze, energie[i] + _k.PauseBringt(l.Koerper, 1, u, l.Koerper.Flasche))).ToArray(), false, new Wahl(Was.Pause, Technik.Ueblich, 1));
         }
         if (schlecht)
         {

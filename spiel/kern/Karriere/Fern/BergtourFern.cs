@@ -69,7 +69,7 @@ public sealed partial class Bergtour
     /// <summary>Was ein Stück Weg mit einem macht, wie in <see cref="Trage"/>. Nur wer etwas benutzt, nutzt es ab.</summary>
     private void TrageFern(Berggruppe g, Mitglied m, IReadOnlyList<Mitglied> leute, Stueck s, DateOnly tag, double uhr, Geraet? helm)
     {
-        _k.Bewege(m.Koerper, s, Umgebung.Aus(_welt.Wetter, _welt.Zone, (s.HoeheVon + s.HoeheBis) / 2, tag, uhr), _w, Meldungen, helm is not null, helm?.Angeschlagen ?? false); Blendet(g, m, s);
+        _k.Bewege(m.Koerper, s, _welt.Luft(s.FeldVon, tag, uhr, (s.HoeheVon + s.HoeheBis) / 2), _w, Meldungen, helm is not null, helm?.Angeschlagen ?? false); Blendet(g, m, s);
         if (NutztFern is { } nutzt)
         {
             _imEinsatz.Clear(); Fern!.ImEinsatz(m.Geher, leute, s, _imEinsatz);

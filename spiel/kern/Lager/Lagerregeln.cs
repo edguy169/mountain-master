@@ -27,6 +27,7 @@ public sealed class Lagerregeln
     private readonly int _bohrZahl, _rissBis;
     private readonly Tabelle _hoehle, _hoehleKlappt, _reicht;
     internal readonly double SchutzMeter, SchutzHoehe;
+    public Talwind Tal { get; }
     internal readonly double[] SchneeMal, Sturm, Orkan, Weht;
     internal readonly double AndererTag, SchneeStufe, BewohntMal, FlachMal, BesserMal, UeberlebenWeniger, SetztSich, Tauen, Regen, AbgedecktMal, FlascheJahr, SeilMal, BruchTage, FirnTage;
     internal readonly int BesserAb;
@@ -49,7 +50,7 @@ public sealed class Lagerregeln
         _matte = Z(b.GetProperty("haengematte"), "stunden"); _matteAb = Z(b.GetProperty("haengematte"), "ab_grad"); _ledge = Z(b.GetProperty("portaledge"), "stunden"); _ledgeAb = Z(b.GetProperty("portaledge"), "ab_grad"); _wandWeniger = Z(b, "schlafplatz_angeschlagen_weniger");
         _bohrZahl = b.GetProperty("bohrhaken").GetProperty("zahl").GetInt32(); _bohr = Z(b.GetProperty("bohrhaken"), "stunden"); _rissBis = b.GetProperty("haken_halten_bis_riss").GetInt32();
         var h = d.GetProperty("huette"); _huette = h.GetProperty("plaetze").GetInt32(); _schachtel = h.GetProperty("biwakschachtel").GetInt32(); _winterraum = h.GetProperty("winterraum").GetInt32();
-        var w = d.GetProperty("windschutz"); SchutzMeter = Z(w, "meter"); SchutzHoehe = Z(w, "hoehe_m"); SchneeMal = JePlatz(w.GetProperty("schnee_mal"));
+        var w = d.GetProperty("windschutz"); SchutzMeter = Z(w, "meter"); SchutzHoehe = Z(w, "hoehe_m"); SchneeMal = JePlatz(w.GetProperty("schnee_mal")); Tal = new Talwind(d);
         var t = d.GetProperty("zelt"); Sturm = JePlatz(t.GetProperty("sturmtag")); Orkan = JePlatz(t.GetProperty("orkantag")); AndererTag = Z(t, "anderer_tag"); SchneeStufe = Z(t, "schnee_je_stufe_cm"); BewohntMal = Z(t, "bewohnt_mal"); FlachMal = Z(t, "flach_mal");
         BesserAb = t.GetProperty("bessere_zelte").GetProperty("ab_jahr").GetInt32(); BesserMal = Z(t.GetProperty("bessere_zelte"), "mal"); UeberlebenWeniger = Z(t, "ueberleben_hoechstens_weniger"); _flickenAb = Z(t.GetProperty("flicken"), "ab_ueberleben"); FlickenStunden = Z(t.GetProperty("flicken"), "stunden");
         var s = d.GetProperty("schnee_auf_lager"); SetztSich = Z(s, "setzt_sich"); Tauen = Z(s, "tauen"); Regen = Z(s, "regen");
@@ -152,7 +153,7 @@ public sealed class Lagerregeln
     public Windschutz Schutz(Gelaende g, int feld)
     {
         if (g.Grat[feld] != 0 || Sattel(g, feld)) return Windschutz.Ausgesetzt;
-        if (g.Schutz is { } fertig) return (Windschutz)fertig[feld];
+        if (g.Schutz is { } fertig) return (Windschutz)(fertig[feld] & ~Gelaende.TalImBlatt);
         return g.Hoehen is { } h ? Schutz(h, g.HauptwindGrad, g.X[feld], g.Y[feld]) : Windschutz.Normal;
     }
 

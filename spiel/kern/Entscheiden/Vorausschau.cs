@@ -134,7 +134,7 @@ public sealed class Vorausschau
     /// <summary>Kann jeder von ihnen hier schlafen und sich dabei erholen?</summary>
     public bool KannSchlafen(IReadOnlyList<Mitglied> leute, int feld, bool zelt, DateTime jetzt)
     {
-        var (_, plaetze, _, nass) = Nachtlager(leute, feld, zelt, jetzt); var (d, h) = Zeit(jetzt); var u = Umgebung.Aus(_wetter, _zone, _g.Z[feld], d, h, nass);
+        var (_, plaetze, _, nass) = Nachtlager(leute, feld, zelt, jetzt); var (d, h) = Zeit(jetzt); var u = U.Welt.Luft(feld, d, h, nass: nass);
         for (int i = 0; i < leute.Count; i++) if (K.NachtBringt(leute[i].Koerper, 8, plaetze[i], u, leute[i].Koerper.Flasche) < ErholungMindestens) return false;
         return true;
     }

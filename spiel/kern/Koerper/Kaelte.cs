@@ -8,7 +8,7 @@ public sealed partial class Koerperregeln
     private double[] _kaltUnter = null!, _frostTage = null!, _unterkuehltAb = null!;
     private double[] _frostBewegung = null!, _frostFrei = null!, _frostZelt = null!;
     private double[][] _kuehlt = null!; private double _sackBisGrad, _sackJeStunde;
-    private double _frostHoch, _frostHochAb, _frostErschoepft, _frostNass, _handschuh, _kunststoff, _haende, _frostGlueckVon, _frostGlueckBis, _taubAb, _warmJeStunde, _kuehltErschoepft, _kuehltNass, _warmesLager, _todBei100;
+    private double _frostHoch, _frostHochAb, _frostErschoepft, _frostNass, _frostDurst, _frostDurstAb, _handschuh, _kunststoff, _haende, _frostGlueckVon, _frostGlueckBis, _taubAb, _warmJeStunde, _kuehltErschoepft, _kuehltNass, _warmesLager, _todBei100;
     private double[] _erfrorenAb = null!;
     private int _kunststoffAb;
     private double _heiss, _sehrHeiss, _heissStunden, _blendLeicht, _blendSchwer;
@@ -23,7 +23,7 @@ public sealed partial class Koerperregeln
         var f = d.GetProperty("frost_je_stunde");
         _frostBewegung = L(f, "bewegung"); _frostFrei = L(f, "im_freien"); _frostZelt = L(f, "zelt");
         var x = d.GetProperty("frost_mal");
-        _frostHoch = Z(x, "ueber_7500_ohne_flasche"); _frostHochAb = Z(d, "frost_ueber_m"); _frostErschoepft = Z(x, "erschoepft"); _frostNass = Z(x, "nass"); _handschuh = Z(x, "handschuh_weg"); _kunststoff = Z(x, "kunststoffschuhe"); _haende = Z(x, "haende");
+        _frostHoch = Z(x, "ueber_7500_ohne_flasche"); _frostHochAb = Z(d, "frost_ueber_m"); _frostErschoepft = Z(x, "erschoepft"); _frostNass = Z(x, "nass"); (_frostDurst, _frostDurstAb) = (Z(x, "durstig"), Z(d, "frost_durstig_ab_tagen")); _handschuh = Z(x, "handschuh_weg"); _kunststoff = Z(x, "kunststoffschuhe"); _haende = Z(x, "haende");
         _kunststoffAb = d.GetProperty("kunststoffschuhe_ab_jahr").GetInt32();
         (_frostGlueckVon, _frostGlueckBis) = (d.GetProperty("frost_glueck")[0].GetDouble(), d.GetProperty("frost_glueck")[1].GetDouble());
         var a = d.GetProperty("frost_ab");
@@ -58,6 +58,7 @@ public sealed partial class Koerperregeln
         if (u.Hoehe > _frostHochAb && !flasche) p *= _frostHoch;
         if (k.Energie < _erschoepftUnter) p *= _frostErschoepft;
         if ((u.Nass || k.Durchnaesst) && !trockenerSack) p *= _frostNass;
+        if (k.Durst >= _frostDurstAb) p *= _frostDurst;          // wer nichts trinkt, bei dem kommt weniger Blut in Füße und Hände (P348)
         p *= k.Merkmale.Frost * k.FrostGlueck;
         if (haende) return p * _haende * (k.HandschuhWeg ? _handschuh : 1);
         return u.Tag.Year >= _kunststoffAb ? p * _kunststoff : p;

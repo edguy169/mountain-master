@@ -63,7 +63,8 @@
  "kaelte": {
   "stufen_unter_grad": [-10, -20, -30, -45],
   "frost_je_stunde": {"_": "Je Zeile der Tabelle von warm bis kalt", "bewegung": [0, 0, 0.5, 1.5, 5], "im_freien": [0, 3, 6, 9, 15], "zelt": [0, 0, 0, 0, 0.5]},
-  "frost_mal": {"ueber_7500_ohne_flasche": 1.5, "erschoepft": 1.5, "nass": 2, "handschuh_weg": 4, "resistent": 0.88, "empfindlich": 1.12, "kunststoffschuhe": 0.7, "haende": 0.5},
+  "frost_mal": {"ueber_7500_ohne_flasche": 1.5, "erschoepft": 1.5, "nass": 2, "durstig": 1.5, "handschuh_weg": 4, "resistent": 0.88, "empfindlich": 1.12, "kunststoffschuhe": 0.7, "haende": 0.5},
+  "frost_durstig_ab_tagen": 1,
   "frost_ueber_m": 7500,
   "kunststoffschuhe_ab_jahr": 1980,
   "frost_glueck": [0.7, 1.3],

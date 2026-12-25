@@ -63,7 +63,7 @@ public sealed class Beobachter
         Ja("berg.spuren", !st.Klettern && tief >= Schneestufe.Knietief, leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Kraft))!.Nummer);
         // Eine Spur, die nicht von ihnen selbst ist
         Ja("berg.fremde_spur", !g.Abwaerts && r.AufSchnee(f, tag, tief) && welt.Spuren.Stand(f, tag, uhr) == Spurstand.Gut && _t.Verlauf.Stuecke.All(x => Array.IndexOf(x.Felder, f) < 0));
-        var u = Umgebung.Aus(welt.Wetter, welt.Zone, G.Z[f], tag, uhr); Ja("berg.grosse_kaelte", u.Gefuehlt < _r.KaelteUnter); Ja("berg.hitze", w.Grad >= _r.HitzeAb);
+        var u = welt.Luft(f, tag, uhr); Ja("berg.grosse_kaelte", u.Gefuehlt < _r.KaelteUnter); Ja("berg.hitze", w.Grad >= _r.HitzeAb);
         if (r.Stecken is { } s && st.Klettern && !g.Abwaerts) { var x = s.An(f); Ja("berg.haken_stecken", x.Plaetze > 0 && x.Gut * 2 >= x.Plaetze); Ja("berg.alte_haken", x.Plaetze > 0 && x.Alt > x.Gut); }
         // Eine Warnung gibt es nur, wenn sie jemand erkennt (P104). Es zählt der, der am besten schätzt
         bool stein = false, lawine = false, serac = false; int spalten = 0; bool kluft = false; foreach (var y in st.Glieder) { stein |= G.StufeStein[y.Feld] >= _r.GefahrAb; lawine |= G.StufeLawine[y.Feld] >= _r.GefahrAb; serac |= G.StufeSerac[y.Feld] >= _r.GefahrAb; spalten = Math.Max(spalten, G.Spalten[y.Feld]); kluft |= G.Randkluft[y.Feld] != 0; }

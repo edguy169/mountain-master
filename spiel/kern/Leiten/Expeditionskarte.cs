@@ -37,7 +37,9 @@ public sealed class Expeditionskarte : IExpeditionsberg
 
     public Phase Wetter(DateOnly tag) => _welt.Vorhersage.Tagesphase(_zone, tag);
     public IReadOnlyList<Phase> Vorhersage(DateOnly heute, int tage, double risiko) => _welt.Vorhersage.Fuer(_zone, heute, tage, _quelle, risiko);
-    public Umgebung Luft(double hoehe, DateOnly tag, double stunde) => Umgebung.Aus(_welt.Wetter, _zone, hoehe, tag, stunde);
+    public Umgebung Luft(double hoehe, DateOnly tag, double stunde) => _welt.Luft(FeldAuf(hoehe), tag, stunde, hoehe);
+    /// <summary>Das Feld am Weg, das dieser Höhe am nächsten liegt. Danach zählt, ob dort der Wind ankommt.</summary>
+    private int FeldAuf(double hoehe) { int f = Hinauf.Stellen[0].FeldVon; foreach (var s in Hinauf.Stellen) if (Math.Abs(_g.Z[s.FeldBis] - hoehe) < Math.Abs(_g.Z[f] - hoehe)) f = s.FeldBis; return f; }
 
     public Etappenblick Etappe(int von, DateOnly tag, bool flasche)
     {
@@ -135,7 +137,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
         var weg = new List<int>();
         for (int i = 1; i < lager.Count; i++) if (lager[i].Steht)
         {
-            int f = lager[i].Feld; double c = _v.U.Gefahren.LawinenJeTag(f, tag, 20) + _g.Serac[f]; var wind = _welt.Wetter.Um(_zone, _g.Z[f], tag, 22).Wind;
+            int f = lager[i].Feld; double c = _v.U.Gefahren.LawinenJeTag(f, tag, 20) + _g.Serac[f]; var wind = _welt.WetterAn(f, tag, 22).Wind;
             if (Buch is null && wind >= Windstufe.Sturm) { double z = _v.L.ZeltSchlechter(_g.Grat[f] != 0 ? Windschutz.Ausgesetzt : Windschutz.Normal, wind, tag.Year, false, true, 5); c = 1 - (1 - Math.Min(1, c)) * (1 - z * z); }
             if (c > 0 && w.Random() < c) weg.Add(i);
         }

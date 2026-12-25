@@ -746,7 +746,7 @@ class Massiv:
                     for q in range(1 if lv==3 else 2,5):F['law_%d'%q][f]=max(int(F['law_%d'%q][f]),1)
                     if F['gefahr_law'][f]<lv:F['gefahr_law'][f]=lv
                 if a.get('gefahr')=='serac':      # belegte Stelle unter Eisbrüchen, wie bei Lawinen und Steinschlag
-                    lv=3 if a.get('markant') else 2
+                    lv=int(a.get('gefahr_stufe') or (3 if a.get('markant') else 2))      # gefahr_stufe in der Recherche: ein Eisbruch hat überall dieselbe Stufe (T6)
                     if F['gefahr_serac'][f]<lv:F['gefahr_serac'][f]=lv;F['serac'][f]=max(float(F['serac'][f]),SERAC[lv-1]*1.05)
                 if a.get('gefahr')=='spalten' and F['gletscher'][f] and F['spalten'][f]<(3 if a.get('markant') else 1):F['spalten'][f]=3 if a.get('markant') else 1;F['h_spalten'][f]=3
                 if a.get('gefahr')=='stein':      # markante Stelle mit Steinschlag (REGELN Abschnitt 4)

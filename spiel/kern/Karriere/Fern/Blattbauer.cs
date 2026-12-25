@@ -55,7 +55,7 @@ public static partial class Blattbauer
         var routen = alleRouten.Select(r => r.ImBlatt(Ins(r.Felder))).ToArray();
         var orte = g.Orte.Where(o => o.Feld >= 0 && nr.ContainsKey(o.Feld)).Select((o, i) => o with { Nr = i, Feld = nr[o.Feld] }).ToArray();
         var enden = alleRouten.Where(r => r.Felder.Length > 1).Select(r => r.Felder[^1]).Concat(linien.Select(l => l.Felder[^1])).Distinct().Where(f => Wandende.Von(g, f, regeln) == Linienende.InDerWand).Select(f => nr[f]).OrderBy(f => f).ToArray();
-        var schutz = new byte[ganz]; for (int i = 0; i < n; i++) schutz[i] = (byte)lager.Schutz(g, karte[i]);
+        var schutz = new byte[ganz]; for (int i = 0; i < n; i++) schutz[i] = (byte)((int)lager.Schutz(g, karte[i]) | (lager.Tal.ImTal(g, karte[i]) ? Gelaende.TalImBlatt : 0));
         return new Etappenblatt
         {
             Ordner = g.Ordner, Name = g.Name, Stueck = g.Stueck, Nr = m.Nr, Kartenversion = g.Version, KartenN = g.N, Suedhalbkugel = g.Suedhalbkugel, HauptwindGrad = g.HauptwindGrad, Baumgrenze = g.Baumgrenze, Schneegrenze = g.Schneegrenze,

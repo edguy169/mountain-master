@@ -186,7 +186,7 @@ public sealed partial class Bergtour
         {
             if (nacht < 10 && gehen.Any(l => l.Lebt && l.Koerper.Energie <= 10)) { nacht++; Ruhe(g, 9, true); }
             gehen.RemoveAll(l => !l.Lebt); if (gehen.Count == 0) return; var b = st.Klettern ? null : V.Stelle(gehen, st, Technik.Ueblich, g.Jetzt); double h = b?.Stunden ?? st.Minuten / 60; var (tag, uhr) = Vorausschau.Zeit(g.Jetzt);
-            var stuecke = _u.Vorschau(gehen.Select(l => l.Geher).ToArray(), st, b?.Wie ?? new Vorgehen(), tag, uhr, h); for (int i = 0; i < gehen.Count; i++) _k.Bewege(gehen[i].Koerper, stuecke[i], Umgebung.Aus(_welt.Wetter, _welt.Zone, _g.Z[st.FeldVon], tag, uhr), _w, Meldungen, false); Vor(g, h);
+            var stuecke = _u.Vorschau(gehen.Select(l => l.Geher).ToArray(), st, b?.Wie ?? new Vorgehen(), tag, uhr, h); for (int i = 0; i < gehen.Count; i++) _k.Bewege(gehen[i].Koerper, stuecke[i], _welt.Luft(st.FeldVon, tag, uhr), _w, Meldungen, false); Vor(g, h);
         }
     }
 }

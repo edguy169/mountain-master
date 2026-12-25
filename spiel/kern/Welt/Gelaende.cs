@@ -28,6 +28,10 @@ public sealed class Gelaende
     public Hoehengitter? Hoehen { get; }
     /// <summary>Wie geschützt jedes Feld liegt, wenn das Gelände aus einem Etappenblatt kommt und keine Höhen hat (WM-E), sonst null.</summary>
     internal byte[]? Schutz { get; init; }
+    /// <summary>Steht im Etappenblatt neben dem Windschutz, wenn das Feld tief im Tal liegt (<see cref="Talwind"/>).</summary>
+    internal const byte TalImBlatt = 4;
+    /// <summary>Was <see cref="Talwind"/> schon nachgesehen hat, 0 noch nicht, 1 nein, 2 ja.</summary>
+    internal byte[] ImTal => _imTal ?? Interlocked.CompareExchange(ref _imTal, new byte[N], null) ?? _imTal; private byte[]? _imTal;
     /// <summary>Auf einem Etappenblatt steht hier zu jedem Feld seine Nummer auf der Karte und wie viele Felder die Karte hat. Feste Würfe nehmen immer die Nummer der Karte, damit fern derselbe Stein zur selben Minute fällt wie nah (P116).</summary>
     internal (int[] Nummern, int N)? VonKarte { get; init; }
     internal int WurfNr(int feld) => VonKarte is { } k ? k.Nummern[feld] : feld;
