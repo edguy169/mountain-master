@@ -12,6 +12,7 @@ Reserviert am 24.12.2026, 22:21 Uhr. 16 Karten, je ein Agent mit eigenem Klon, d
 | 21.1 Gesäuse, Planspitze | fertig 25.12., 02:30 | 93 | 64.390 | 18 | 19,3 | ja, ja | 2 Hütten falsch (Haindlkarhütte 1295 m, Heßhütte 476 m), auf die Landkarte gesetzt | Die Landkarte kennt nur die Alte Haindlkarhütte, die neue steht daneben. Baumgrenze 1600 angenommen |
 | 26.1 Alpstein | fertig 25.12., 02:29 | 225 | 98.306 | 37 | 26,7 | ja, ja | Gipfel Kreuzberge stand auf dem IV. statt dem VII. Kreuzberg, 1 Route falsche Seite, 3 Hütten 840 bis 900 m daneben, alles berichtigt | Kalk meist fest, Baumgrenze 1800 und Schneegrenze 2700 angenommen. Linien an den Kreuzbergen geschätzt |
 | 28.1 Vercors, Grand Veymont und Mont Aiguille | fertig 25.12., 02:45 | 88 | 28.806 | 17 | 9,3 | ja, ja | 1 Route falsche Seite (Mont Aiguille, Direktissima Ostwand), von Hand gesetzt | Mont Aiguille im Gelände rund 20 m niedriger als auf der Landkarte. Kleiner als die Liste, Grenze als Ring um Gipfel und Routen. Baumgrenze 1750 und Schneegrenze 3050 angenommen |
+| 29.1 Chartreuse, Dent de Crolles | fertig 25.12., 02:46 | 55 | 24.042 | 9 | 7,9 | ja, ja | keine | Südpfeiler läuft in der Mitte ein Stück zurück nach unten. Kleiner als die Liste, Grenze als Ring um Gipfel und Routen. Baumgrenze 1700 und Schneegrenze 3000 angenommen |
 X
 
 ## Hängt
