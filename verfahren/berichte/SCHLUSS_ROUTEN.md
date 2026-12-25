@@ -39,6 +39,9 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 | [x] | massiv_38_temple_crag | 54 | 0 | 0 | 0 | 1 | ja, ja |
 | [x] | massiv_39_tuolumne | 14 | 0 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_43_wildspitze_stubai | 10 | 0 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_32_alpstein | 14 | 1 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_19_berchtesgadener_alpen | 35 | 0 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_38_mount_whitney | 17 | 0 | 0 | 0 | 0 | ja, ja |
 
 ## Behalten wie vorher oder nachzusehen
 
@@ -85,3 +88,4 @@ Fertig, 145 Karten, siehe `SCHLUSS_ROUTEN_WELT.md`.
 - massiv_29_bernina_bergell, Dixan: Neverland verlöre die schwerste Stelle, bleibt
 - massiv_29_bernina_bergell, Jumar Iscariota: Pendel Pendel nicht eingesetzt, kein Platz auf rund 2850 m
 - massiv_27_ortler_adamello_brenta, Maestri-Claus, Nordwand: schwerste Stelle wäre (5, 0) statt (6, 0), bleibt
+- massiv_32_alpstein, III. Kreuzberg Schmales Südrippli: III. Kreuzberg Sandührliweg verlöre die schwerste Stelle, bleibt
