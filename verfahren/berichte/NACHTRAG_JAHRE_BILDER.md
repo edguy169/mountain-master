@@ -60,8 +60,8 @@ Einträge nur aus der alten Liste oder doppelt. Sie sind als Versuch ohne Jahr o
 - massiv_15_torres_del_paine, North Ridge (alter Eintrag, nicht belegt) (`ROUTE_CUERNO_PRINCIPAL_NORTH_RIDGE`)
 - massiv_168_panmah_muztagh, Südwestsporn, Erstbesteigung (Doppeleintrag der Liste) (`ROUTE_BAINTHA_BRAKK_SOUTHWEST_SPUR_FIRST_ASCENT_ROUTE`)
 - massiv_168_panmah_muztagh, Südwand, Route der Erstbesteigung (Doppeleintrag der Liste) (`ROUTE_LATOK_I_SOUTH_FACE_FIRST_ASCENT_ROUTE`)
-- massiv_186_siachen_muztagh_rimo_i, Südwestsporn (Alteintrag zum Versuch 1985) (`ROUTE_RIMO_I_SOUTHWEST_SPUR`)
-- massiv_186_siachen_muztagh_rimo_i, Ostzustieg (Alteintrag) (`ROUTE_RIMO_I_EAST_APPROACH`)
+- massiv_186_siachen_muztagh_rimo_i, Südwestsporn (Alteintrag zum Versuch 1985) (`ROUTE_RIMO_I_SOUTHWEST_SPUR`) **gelöscht**
+- massiv_186_siachen_muztagh_rimo_i, Ostzustieg (Alteintrag) (`ROUTE_RIMO_I_EAST_APPROACH`) **gelöscht**
 - massiv_186_siachen_muztagh_saltoro_kangri, Nordostseite von China aus (Begehung nicht belegt) (`ROUTE_TERAM_KANGRI_I_NORTHEAST_CHINESE_SIDE_ROUTE`)
 - massiv_195_bhutan_himalaya_gangkhar_puensum, Südostsporn (Listeneintrag "1937", nicht belegt) (`ROUTE_KULA_KANGRI_SOUTHEAST_SPUR_1937_CLAIMED_ROUTE`)
 - massiv_88_cordillera_blanca_huascaran_sur, Nordostgrat (doppelter Eintrag zum Ostgipfel) (`ROUTE_CHACRARAJU_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE`)
@@ -81,8 +81,14 @@ Alle 320 Karten abgesucht mit `programm/bild_wolken_suchen.py` und auf Übersich
 | 181 Ojos del Salado | Winterschnee mit gerader Kante | Sommer |
 | 205.1 Mount Lucania | halb Winter, halb Sommer | Sommer |
 
-Vorschlag: Logan, Blackburn, Bona, Fairweather und Saint Elias (alle 166) haben denselben blauen Winterton und teils Kachelkanten, ebenso Wrangell (216). Mit `bild_neu.py ORDNER 7,8 ohne_schnee roh=0.62 weiss=1.12` je rund fünf Minuten. Mount Erebus und Mount Terror (223) haben eine gerade Kante im Schnee, in der Antarktis braucht das andere Aufnahmen.
+Danach ebenso mit Sommerbildern: Logan, Blackburn, Bona, Fairweather, Saint Elias und Vancouver (166), Wrangell (216). Mount Erebus und Mount Terror (223) haben jetzt ein Bild ohne gerade Kante.
 
 ## Fontainebleau
 
 Die Blöcke sind 5 m hoch und rundum etwa 25 m lang. Zwei Felder übereinander wären zu flach und zu lang für die Formregeln. Deshalb beginnt jetzt jede Route auf der Wiese vor dem Block und hat zwei oder drei Felder, das letzte ist der Block. Neu gebaut, beide Prüfungen ja.
+
+## Routen mit nur einem Feld
+
+47 Routen auf 14 Karten hatten eine Linie, aber nur ein Feld, und waren im Spiel nicht kletterbar: Peak District 23, Pfälzer Felsenland 8, Krakauer Jura 3, Donautal, Nideggen und Fränkische Schweiz je 2, Yosemite, Smith Rock, Adersbach, Calanques, Cornwall, Ogawayama, Sächsische Schweiz und Cerro Catedral je 1. Sie beginnen jetzt im Feld vor dem Einstieg (`programm/anlauf.py`). Ein Feld oben kam nicht dazu, die Routen enden wie alle anderen dort an der Oberkante. Beide Prüfungen auf allen 14 Karten ja, Etappenblätter neu, je Karte eine Tour gespielt, keine rot.
+
+Am Lost Arrow Spire Tip beginnt die Route in einem Wandfeld an der Scharte, weil es dort kein Gelände gibt. Bei Aguja La Vieja liegt das Feld davor 62 m vom Einstieg und 26 m tiefer.
