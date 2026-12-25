@@ -377,7 +377,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 221.1 Central Hindu Kush, Koh-i-Marchech | 9 | 560 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 221.2 Central Hindu Kush, Mir Samir | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 222.1 Central Hindu Kush, Koh-e Bandaka | 2 | 150 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
-| [ ] | 238.1 Ganesh und Sringi | 6 | 668 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
+| [x] | 238.1 Ganesh und Sringi | 6 | 668 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 239.1 Western Kokshaal-Too | 3 | 448 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 242.1 Bhutan Himalaya, Gangkhar Puensum | 2 | 390 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 243.1 Bhutan Himalaya, Jomolhari | 2 | 188 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |

@@ -366,7 +366,7 @@ Er steht im Auftrag des Auftraggebers. Als eine Zeile `Authorization: Bearer <Sc
 - [ ] 135.1 Daxue Mountains, 723 km²
 - [x] 136.1 Qionglai Mountains, 352 km²
 - [ ] 263.1 Meili Snow Mountains, 263 km², Gipfel weit weg: Cogar Lakpa 17,7 km
-- [ ] 238.1 Ganesh und Sringi, 668 km²
+- [x] 238.1 Ganesh und Sringi, 668 km²
 - [ ] 261.1 Gurans Himal, Api, 113 km²
 - [ ] 262.1 Gurans Himal, Saipal, 113 km²
 - [ ] 288.1 Labuche / Lapche Kang Group, 113 km²
