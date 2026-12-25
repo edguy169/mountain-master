@@ -350,7 +350,7 @@ Er steht im Auftrag des Auftraggebers. Als eine Zeile `Authorization: Bearer <Sc
 - [ ] 145.1 Kishtwar, 1355 km²
 - [x] 144.1 Kashmir Himalaya, Nun, 170 km²
 - [x] 251.1 Kongur Shan, Muztagh Ata, 113 km²
-- [ ] 250.1 Kongur Tagh, 221 km²
+- [x] 250.1 Kongur Tagh, 221 km²
 - [x] 139.1 Himachal Himalaya, Indrasan, 141 km²
 - [x] 140.1 Himachal Himalaya, Hanuman Tibba, 113 km²
 
