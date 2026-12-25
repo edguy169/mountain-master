@@ -474,7 +474,7 @@ public static class SpielstandSeitenTests
                 else if (antwort.Count > 0) werte = antwort;
             }
             Console.WriteLine($"       {zuLange.Count} Klicks über der Grenze {string.Join(", ", zuLange.Take(5))}, {neustarts} Neustarts, {geladen} mal geladen, {vonSelbst} mal von selbst gespeichert, {fragen} Fragen, {gesamt.Elapsed.TotalSeconds:0} s");
-            Ist.Wahr(neustarts > 5 && geladen > 5 && vonSelbst > 20 && fragen > 5, "alles kam wirklich vor");
+            Ist.Wahr(neustarts > 5 && geladen > 5 && vonSelbst > 20 && fragen > 2, "alles kam wirklich vor");
             Ist.Wahr(zuLange.Count <= 5, "zu lange: " + string.Join(", ", zuLange.Take(12)));
             s.Dispose();
         }

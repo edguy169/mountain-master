@@ -1,6 +1,55 @@
 # Berge eichen (EICHEN-B)
 
-Stand 25.12.2026, Zwischenbericht. Teil 1 (zerlegen) ist fertig, Teil 2 (einstellen) läuft.
+Stand 25.12.2026. Teil 1 (zerlegen) und Teil 2 (einstellen) sind durch. Vier Ziele sind noch offen, sie stehen unter „Was nicht passt“.
+
+## Kurz gesagt
+
+- Die meisten falschen Tode kamen nicht von falschen Gefahren, sondern von falschem Verhalten: um Mitternacht losgehen, krank oben sitzen bleiben, ohne Lager auf den Denali, lieber sicher abstürzen als Hilfe rufen.
+- Gut getroffen sind Matterhorn und Eiger-Westflanke, die Eiger-Nordwand mit Können 6 und am Everest, wie viele Teams hinaufkommen.
+- In der Welt ohne Spieler sterben von 1963 bis 1973 nur noch 118 statt 216 Leute am Berg, und kein Berg löscht mehr ganze Teams aus (WZ1).
+
+## Nachher
+
+10.000 Touren je Berg, 100 Expeditionen je Achttausender, 400 am Denali. „Oben“ zählt am Denali und im übrigen Himalaya Leute, sonst Teams. Ab Annapurna ist es die Gegenprobe, dort wurde nicht gedreht.
+
+| Berg | oben vorher | oben jetzt | echt | Tote von 100 vorher | jetzt | echt | woran jetzt |
+|---|---|---|---|---|---|---|---|
+| Denali, Westbuttress | 42 % | 32 % | 52 | 47,39 | 0,55 | 0,3 | Spalte 55 %, Absturz 36 %, Verletzung 9 % |
+| Matterhorn, Hörnligrat | 75 % | 60 % | 50 | 0,25 | 0,18 | 0,2 | Absturz 70 %, Steinschlag 14 %, Lawine 8 % |
+| Eiger, Westflanke | 81 % | 48 % | 50 | 0,68 | 0,35 | 0,2 | Absturz 45 %, Steinschlag 33 %, Eis 19 % |
+| Eiger, Mittellegigrat | 92 % | 85 % | 50 | 0,57 | 0,48 | 0,2 | Absturz 64 %, Eis 18 %, Steinschlag 15 % |
+| Eiger-Nordwand 1965, Können 6 | 9 % | 15 % | 15 | 5,61 | 6,29 | 3 | Steinschlag 64 %, Absturz 23 %, Eis 6 % |
+| dasselbe, Können 7 | 26 % | 52 % | 40 | 5,26 | 4,75 | 3 | Steinschlag 62 %, Absturz 29 %, Eis 6 % |
+| dasselbe, Können 8 | 37 % | 86 % | 70 | 3,96 | 3,63 | 3 | Absturz 49 %, Steinschlag 45 %, Eis 4 % |
+| The Nose heute | 88 % | 87 % | 55 | 1,42 | 0,24 | 0,1 | Absturz 50 %, Hunger 25 %, Steinschlag 15 % |
+| Mont Blanc über Goûter | 89 % | 67 % | 50 | 1,18 | 0,25 | 0,04 | Steinschlag 62 %, Höhe 18 %, Kälte 8 % |
+| Everest, große Expeditionen | 52 % | 62 % | 50 | 0,92 | 0,98 | 2,2 | Eis 63 %, Absturz 16 %, Steinschlag 14 % |
+| Annapurna | kein Plan | 49 % | 24 | 0,00 | 3,01 | 4 | Eis 77 %, Lawine 10 %, Verletzung 5 % |
+| Manaslu | 0 % | 1 % | 24 | 1,19 | 3,24 | 2,9 | Eis 50 %, Absturz 21 %, Durst 10 % |
+| Dhaulagiri | 0 % | 0 % | 24 | 4,90 | 5,25 | 2,7 | Eis 84 %, Verletzung 6 %, Absturz 4 % |
+| Cho Oyu | 0 % | 2 % | 40 | 1,68 | 2,16 | 0,5 | Eis 71 %, Lawine 14 %, Absturz 11 % |
+| Rainier | 76 % | 64 % | 50 | 3,00 | 0,26 | 0,03 | Steinschlag 71 %, Eis 17 %, Höhe 4 % |
+| Mount Cook | 74 % | 44 % | ? | 8,21 | 1,18 | 0,4 | Absturz 47 %, Eis 35 %, Steinschlag 8 % |
+| Kilimandscharo | 36 % | 13 % | 61 | 32,60 | 3,48 | 0,014 | Höhe 94 %, Durst 6 % |
+
+Drei Dinge sind beim Vergleichen zu beachten:
+
+- **Denali** wird jetzt als Expedition mit Lagern zu viert und zu sechst gemessen, vorher ging er als einfache Tour. Die Teams sind dabei weniger gemischt.
+- **Eiger-Nordwand** wird jetzt als großes Projekt gemessen, vorher als normale Tour. Ein Teil der Verbesserung kommt daher. Als normale Tour gingen auch zuletzt nur rund 8 bis 14 von 100 Teams los, siehe Frage 1.
+- Am **Everest** kommen mit 12 Kletterern und 20 Hochträgern 12 % (Können 7) und 74 % (Können 8) der Teams hinauf, mit 19 und 37 sind es 74 und 93 %. Von den Mitgliedern sterben 1,3 von 100.
+
+## Was nicht passt
+
+| Berg | Was noch fehlt | Woran es liegt |
+|---|---|---|
+| The Nose | 87 statt 55 % oben, 0,24 statt 0,1 Tote, sie brauchen gut zwei statt vier bis fünf Tage | Sie klettern nachts weiter und geben fast nie auf, weil ihnen die Übung fehlt. Das kennt das Spiel nicht |
+| Mittellegigrat | 85 statt 50 % oben, 0,48 statt 0,2 Tote | Für ihn gibt es keine eigene echte Zahl, er wird am Matterhorn gemessen. Der Weg ist im Spiel kurz und die Teams sind gut |
+| Everest | Rund 1 statt 2,2 Tote, 63 % davon im Eis | Lawinen und Stürze sind zu selten. Mehr Lawinen halfen nicht, sie trafen eher das Matterhorn |
+| Denali | 32 statt 52 % der Leute oben, 0,55 statt 0,3 Tote | Nach 28 Tagen ist die Zeit um, bevor alle an der Reihe waren |
+| Mont Blanc | 67 statt 50 % oben, 0,25 statt 0,04 Tote, meist Steine | Steine treffen noch zu oft, ein Teil kommt aus der Karte |
+| Nordwand, 7 und 8 | 52 und 86 statt 40 und 70 % oben, Tote 3,6 bis 6,3 | Mehr Steine senken die Gipfel, geben aber noch mehr Tote |
+| Kleine Expeditionen auf Achttausender | Manaslu, Dhaulagiri und Cho Oyu 0 bis 2 % oben, K2, Broad Peak, Nanga Parbat, Lhotse und Kangchendzönga nach der letzten Messung ebenso | Über 7.000 m reicht die Kraft nicht für die nächste Etappe, sie sitzen im Lager und bauen ab. Annapurna klappt dagegen zu oft (49 statt 24 %) |
+| Kilimandscharo, Mount Cook, Cho Oyu, Rainier | Mehr Tote als in echt, am Kilimandscharo 3,5 statt 0,014 | Gegenprobe, nicht gedreht. Am Kilimandscharo gehen sie im Messwerkzeug ohne Führer und ohne Pausen in einem Zug hinauf |
 
 ## Womit gemessen wird
 
@@ -104,3 +153,69 @@ Der neue Befehl `berge` in `kern.tests` rechnet beliebig viele Touren auf den Et
 | D10 | An Rainier, Mount Cook und Hood drehen sie wegen Wechten um | Der Kletterer sieht 0,3 bis über 5 % auf einem Stück | Berge mit Firngrat | Wechten (A24) |
 | D11 | An der Eiger-Nordwand gehen neun von zehn Teams gar nicht los oder drehen wegen Steinen um | zu lange in der Wand, danach die Stufen der Angst (1 % sind gleich 20 Punkte mehr als 0,9 %) | Eiger-Nordwand, Matterhorn-Nordwand | Stufen glätten, danach Steine |
 | D12 | Am Everest sterben zu wenige, und fast alle im Eisbruch | kaum Abstürze, kaum Lawinen am Fixseil | Everest, Manaslu, Dhaulagiri, Cho Oyu | nach D1 neu messen |
+
+
+## Was geändert wurde
+
+### Zahlen
+
+| Was | Datei | alt | neu | Warum |
+|---|---|---|---|---|
+| Klettern auf Firn bis Wert 4, hinauf und hinunter | `bewegung.json`, `firn_mal` | wie Fels | 0,7 und 0,35 | D1 |
+| Tage Arbeit am Weg je Kletterstunde | `expedition.json`, `weg_tage_je_stunde` | 0,4 | 0,25 | Denali kam nie zum Gipfel |
+| Eigener Sturz am Fixseil | `expedition.json`, `fixseil_sturz_mal` | 0 | 0,33 | Am Everest stürzte niemand. Annahme |
+| Expedition mit Lagern ab | `fern.json` | 6.500 m, 4 Leute | 4.850 m, 2 Leute | D2, WZ1 |
+| Ohne Plätze für Lager | `fern.json`, `ohne_plan_bis` | als einfaches Team hinauf | über 6.000 m gar nicht | WZ1. Annahme |
+| Lager notfalls auf weniger sicheren Plätzen | `lager.json`, `notfalls_gefahr_bis` | nie | in sechs Schritten bis 10 | Für Annapurna und K2 gab es keinen Plan, siehe Frage 2 |
+| Glück mit der Höhe | `koerper.json`, `glueck` | 0,75 bis 1,35 | 0,63 bis 1,53 | B2. Basislager in 14 Tagen jetzt 36 und 11 % krank (Konzept 40 und 9) |
+| Schneebrett ausgelöst, je Querung, ruhig und mäßig | `gefahren.json` | 1 zu 20.000 und 1 zu 5.000 | 1 zu 100.000 und 1 zu 20.000 | im Alpensommer zu viele |
+| Wechte bricht von selbst, je Tag, frisch, weich, durchgeweicht | `gefahren.json` | 1 zu 200, 1 zu 100, 1 zu 10 | 1 zu 500, 1 zu 333, 1 zu 100 | A4, D9: das „Eis“ in den Alpen waren meist Wechten |
+| Spalten, je 100 m, Stufe 1 bis 3 | `gefahren.json` | 1 zu 10.000, 3.000, 1.000 | 1 zu 33.000, 10.000, 3.300 | Denali |
+| Steinschlag insgesamt | `gefahren.json`, `stein.karte_mal` | 0,01 | 0,008 | Mont Blanc, Nordwand, Rainier |
+| Ankunft am Gipfel spätestens | `leiten.json` | 13 Uhr | 14 Uhr | Matterhorn, Westflanke |
+| Reserve beim Planen, waghalsig, normal, vorsichtig | `wenn_es_schiefgeht.json` | 10, 30, 50 % | 20, 50, 70 % | dieselben, sie kehren früher um |
+| Umweg hinunter höchstens so lang wie der geplante | `entscheiden_am_berg.json` | ohne Grenze | dreimal | D3, so steht es in P170 |
+
+### Regeln, bei denen keine Zahl reichte
+
+1. **Losgehen im eigenen Tempo.** Vorher rechneten sie mit den Minuten eines Musterkletterers aus der Karte und gingen am Mittellegigrat um Mitternacht los.
+2. **Hilfe rufen.** Ist alles, was sie noch tun können, zu mindestens 25 % tödlich, bleiben sie sitzen und rufen Hilfe. Vorher kletterten sie ohne Seil die Wand hinunter. An The Nose starben dadurch noch 0,2 statt 1,7 von 100.
+3. **Kranke bleiben nicht oben.** Ist einer höhenkrank, zählt Bleiben und Weitergehen als gefährlicher, mit einem Ödem sehr viel. Das Konzept sagt es für Expeditionen, jetzt gilt es für alle. Sie denken auch daran, wie krank sie nach einer Nacht oben wären. Am Kilimandscharo starben dadurch 4 statt 21 von 100.
+4. **Gefahr steigt gleichmäßig** statt in Stufen. Damit ist der Sprung an der Japaner-Direttissima weg.
+5. **Essen nach dem Tempo des Langsamsten**, hinauf und hinunter.
+6. **Zurück auf dem eigenen Weg**, wenn er leicht ist und nicht schwerer als der leichteste. Vom Goûter-Weg gingen sonst alle durch den Eisbruch der Grands Mulets hinunter.
+7. **Hinüber zum leichtesten Weg**, wenn eine schwere Route bis zu 300 m neben ihm endet, wie an der Matterhorn-Nordwand.
+8. **Expeditionen:** Mit Last an einem Tag hin und zurück gilt für alle Lager (von dir genehmigt). Höchstens das halbe Team geht nach vorn. Lager stehen so, dass die Kraft reicht. Wer unten noch frisch ist, ruht nicht. Woran einer stirbt, wird nach den Anteilen gewürfelt, vorher war es immer das Häufigste.
+9. **Unten herum** droht beim Schlafen nichts, und es gibt zu essen (P323).
+
+## Geprüft
+
+- **Nah und fern** gehen gleich aus. Eiger 252 gegen 257 Gipfel bei 600 Touren, Yosemite 137 gegen 136 bei 200, jeweils unter 3 % Unterschied. Bei den Toten sind es am Eiger 18 gegen 20, das ist Zufall. Sechs Everest-Expeditionen laufen nah und fern genau gleich.
+- PRUEFUNGEN
+- ABENTEUER
+
+## Fragen
+
+1. **Wann ist eine Route ein großes Projekt?** Die Teams in der Welt gehen jede Route als normale Tour an. An die Eiger-Nordwand geht deshalb kaum jemand. *Vorschlag:* Hat die Welt sie als Ziel oder Traum vorgemerkt, zählt das auch auf der Tour. Das gehört in das Thema Zeit, dort steht schon, wie wichtig ein Ziel ist.
+2. **Dürfen Lager auf Plätzen stehen, die nicht ganz sicher sind?** Im Konzept steht, einen Lawinenhang nimmt der Leiter nie absichtlich. An Annapurna, K2, Broad Peak und Nanga Parbat findet er dann gar keinen Plan. *Vorschlag:* Ja, aber nur wenn es sonst keinen gibt, und dann die am wenigsten gefährlichen Plätze. So ist es eingebaut.
+3. **Ab welcher Höhe planen die Leute in der Welt eine Expedition?** Meine Grenze liegt bei 4.850 m, in den Themen Planung und Geld steht noch 6.500 m. Denali, Logan und Vinson werden dort weiter als normale Tour geplant. *Vorschlag:* Dort auch 4.850 m für Berge ohne Hütten.
+4. **Soll man an großen Wänden aufgeben, weil einem die Übung fehlt?** In echt scheitert an The Nose fast die Hälfte daran, dass alles viel länger dauert als gedacht. *Vorschlag:* Wer nach dem ersten Tag weniger als die Hälfte des Geplanten geschafft hat, denkt ans Umkehren.
+5. **Kleine Expeditionen auf Achttausender** kommen fast nie hinauf. *Vorschlag:* Als eigenen Auftrag, zuerst die Kraft über 7.000 m für Leute ohne Flasche ansehen.
+
+## Im Konzept nachziehen
+
+- P64: Glück der Tour bis Höhe 5 zwischen 0,63 und 1,53.
+- P101: ausgelöste Lawinen bei ruhig und mäßig. P103: Steinschlag, alles mal 0,8. P112: Spalten 1 zu 33.000, 10.000 und 3.300. P114: Wechten, die von selbst brechen.
+- P68, P176, P177: Reserve 20, 50 und 70 %, Ankunft bis 14 Uhr. Die Umkehrzeit am Everest ist damit 11 Uhr, waghalsig halb eins, vorsichtig 10 Uhr.
+- P170: Gefahr steigt gleichmäßig zwischen den Stufen, Höhenkranke gehen hinunter, wer festsitzt ruft Hilfe.
+- P173, P345: Expedition ab 4.850 m und zu zweit, höchstens das halbe Team vorn, Tage am Weg.
+- P96: Tempo auf Firn. P140: Essen nach eigenem Tempo.
+
+## Karten und Blätter
+
+Daran wurde nichts geändert.
+
+- El Capitan: Alle Routen enden am Rand der Wand, auf dem Etappenblatt fehlt der Weg oben zu den East Ledges. Deshalb seilen sie die ganze Route ab.
+- Ben Nevis, Mountain Track steht mit Fels 4, Zugspitze durchs Reintal mit Fels 7. Beides sind Wanderwege.
+- Mont Blanc: Der leichteste Weg hinunter endet auf 3.072 m und nicht am Ausgangspunkt.
+- Cho Oyu: sehr viel Gletscherbruch auf dem Normalweg, dort sterben die meisten.

@@ -180,7 +180,7 @@ public static class HakenTests
         var er = Mensch(5, u.Welt.Jahr); var st = An(g, f, 100, 40); Nahe(1.5, r.GehStunden(er, st, tag, weich - 1) / r.GehStunden(er, st, tag, weich - 2), .01, "1,5-mal so lang");
         Ist.Gleich(Untergrund.Bruchharsch, u.Versuche(new[] { er }, st, new Vorgehen(), tag, weich - 1, new Zufall(1)).Stuecke[0].Boden, "steht im Stück, der Körper rechnet damit");
         // Randkluft wie eine Stelle mit wenigen Spalten, egal wie viele Meter
-        int k = Feld(g, x => g.Randkluft[x] != 0 && g.Spalten[x] == 0), eine = Feld(g, x => g.Spalten[x] == 1 && g.Randkluft[x] == 0); var hell = Wetterlage.Schoen; Nahe(1 / 10000.0 * (v.Schnee(tag, 7).Weich(k) ? 2 : 1), u.Gefahren.SpalteJe100(k, hell, tag, 7, 0, false), 1e-9, "wie wenige Spalten");
+        int k = Feld(g, x => g.Randkluft[x] != 0 && g.Spalten[x] == 0), eine = Feld(g, x => g.Spalten[x] == 1 && g.Randkluft[x] == 0); var hell = Wetterlage.Schoen; Nahe(.00003 * (v.Schnee(tag, 7).Weich(k) ? 2 : 1), u.Gefahren.SpalteJe100(k, hell, tag, 7, 0, false), 1e-9, "wie wenige Spalten");
         Nahe(1, u.Gefahren.SpaltenM(An(g, k, 10), 0), 1e-9, "zehn Meter Randkluft zählen wie eine Stelle"); Nahe(.1, u.Gefahren.SpaltenM(An(g, eine, 10), 0), 1e-9, "zehn Meter mit Spalten nicht");
         // Wechsel der Sicherung 5 Minuten, aber nur beim Wechseln
         int fels = Feld(g, x => g.Fels[x] == 4 && g.Eis[x] == 0); var zwei = new[] { Mensch(7, u.Welt.Jahr), Mensch(7, u.Welt.Jahr) }; double H(Seilart? zuletzt, Seilart jetzt) { foreach (var l in zwei) l.Zuletzt = zuletzt; return u.Plane(zwei, An(g, fels), new Vorgehen { Seil = jetzt }, tag, 11).Stunden; }

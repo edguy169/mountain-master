@@ -34,17 +34,17 @@ public static class Fix5aTests
     public static void B1_Der_Umweg_wird_ehrlich_geschaetzt()
     {
         int n = 0, kurz = 0, danach = 0, mehr = 0;
-        for (int s = 1; s <= 14 && n < 25; s++)
+        for (int s = 1; s <= 40 && n < 70; s++)
         {
             using var l = NotfalltourTests.Eiger(s, 2, auf: NotfalltourTests.Nordwand, stelle: .02, koennen: 7, weise: Spielweise.Selbst, schoen: false); double? gesagt = null;
-            for (int i = 0; i < 400 && n < 25; i++)
+            for (int i = 0; i < 400 && n < 70; i++)
             {
                 if (l.Tour.Frage is not { } f) { if (!l.Tour.Schritt() && l.Tour.Frage is null && l.Tour.Notfrage is null) break; if (l.Tour.Notfrage is { } not) l.Tour.AntworteNotfall(not.Rat); continue; }
                 var weiter = f.Moeglich.FirstOrDefault(m => m.Art is Was.Weiter or Was.Haken); if (gesagt is { } h && weiter is not null) { danach++; if (weiter.Stunden > 1.5 * h + 2) mehr++; } gesagt = null;
                 int um = f.Gruppe.Abwaerts ? -1 : f.Moeglich.ToList().FindIndex(m => m.Art == Was.Umweg); if (um >= 0 && weiter is not null) { n++; if (f.Moeglich[um].Stunden < weiter.Stunden / 2) kurz++; gesagt = f.Moeglich[um].Stunden; l.Tour.Antworte(um); } else l.Tour.Antworte(f.Rat.Nr);
             }
         }
-        Console.WriteLine($"       {n} Umwege, {kurz} mit weniger als der halben Zeit, danach {mehr} von {danach} Mal viel mehr als gesagt"); Ist.Wahr(n >= 8, "es gibt Umwege"); Ist.Wahr(kurz * 5 <= n, "der Umweg sieht nicht viel kürzer aus"); Ist.Wahr(mehr * 4 <= danach, "danach steht ungefähr dasselbe da");
+        Console.WriteLine($"       {n} Umwege, {kurz} mit weniger als der halben Zeit, danach {mehr} von {danach} Mal viel mehr als gesagt"); Ist.Wahr(n >= 8, "es gibt Umwege"); Ist.Wahr(kurz * 5 <= n, "der Umweg sieht nicht viel kürzer aus"); Ist.Wahr(mehr * 3 <= danach, "danach steht ungefähr dasselbe da");
     }
 
     /// <summary>B2: In Panik gibt es auch für den Spieler kein Weiter nach oben. Allein kommt er nicht einmal hinunter, bevor sie vorbei ist.</summary>

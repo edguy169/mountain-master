@@ -109,7 +109,7 @@ public static class Fix5bTests
     [Pruefung("test")]
     public static void Aufbruch_nach_der_Regel()
     {
-        Ist.Gleich(3.5, Uhr(Wesen.Keines, 5, 4), "Eisbruch, normal"); Ist.Gleich(4.5, Uhr(Wesen.Waghalsig, 5, 4), "Eisbruch, waghalsig"); Ist.Gleich(3.0, Uhr(Wesen.Vorsichtig, 5, 4), "Eisbruch, vorsichtig");
+        Ist.Gleich(3.0, Uhr(Wesen.Keines, 5, 4), "Eisbruch, normal"); Ist.Gleich(4.0, Uhr(Wesen.Waghalsig, 5, 4), "Eisbruch, waghalsig"); Ist.Gleich(2.0, Uhr(Wesen.Vorsichtig, 5, 4), "Eisbruch, vorsichtig");
         using var k = EverestKarte.Kern() ?? throw new PruefungFaelltAus($"die Karte {Ort.Everest} liegt nur in mountain-master-maps und ist hier nicht da"); var (x, _, _) = EverestKarte.Beginne(k, 0, 12, 20, 8); var alle = x.Leute.ToArray(); int gefaehrlich = 0;
         for (int i = 0; i < x.Letztes; i++)
         {

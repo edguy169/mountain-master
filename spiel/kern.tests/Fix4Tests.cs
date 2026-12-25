@@ -155,7 +155,7 @@ public static class Fix4Tests
     {
         // Gefroren kommt nur ein Fünftel herunter, am Nachmittag doppelt so viel. Nachmittag ist hier 12 bis 18 Uhr (Annahme)
         var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966); var g = u.Rechnung.G; var v = u.Rechnung.V; int f = Feld(g, i => g.Stein[i] is > .05f and < 5 && g.Z[i] is > 2000 and < 3000);
-        double Je(DateOnly t, double uhr) => u.Gefahren.Echt(f, t, uhr).Stein * 100 / g.Stein[f]; int warm = 0, kalt = 0;
+        double Je(DateOnly t, double uhr) => u.Gefahren.Echt(f, t, uhr).Stein / u.Gefahren.R.SteinKarte / g.Stein[f]; int warm = 0, kalt = 0;
         for (var t = new DateOnly(1966, 1, 1); t.Year == 1966; t = t.AddDays(3))
             foreach (var (uhr, mal) in new[] { (3.0, 1.0), (9, 1), (11.9, 1), (12, 2), (15, 2), (17.9, 2), (18, 1), (20, 1), (23, 1) })
                 if (v.Um(f, t, uhr).Grad < 0) { kalt++; Nahe(.2, Je(t, uhr), 1e-6, $"gefroren um {uhr}"); } else { warm++; Nahe(mal, Je(t, uhr), 1e-6, $"nicht gefroren um {uhr}"); }

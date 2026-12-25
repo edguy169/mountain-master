@@ -74,7 +74,7 @@ public sealed partial class Expedition
     /// <summary>Ein Tag auf Erkundung: am ersten hin, dann einen Tag schauen, spätestens am dritten sind sie zurück. Ist der Weg kurz, gehen sie nach dem Schauen gleich heim.</summary>
     private void Erkunde(Expeditionsteilnehmer t)
     {
-        if (t.Erkundet is not { } e) return; double unten = Lager[0].Hoehe; bool kurz = e.Stunden <= Basislager.TagStunden / 3, krank = Schwer(t) || t.M.Koerper.Hoehenkrankheit >= 46;
+        if (t.Erkundet is not { } e) return; double unten = Lager[0].Hoehe; bool kurz = e.Stunden <= Basislager.TagStunden / 3, krank = Da.Any(o => (o == t || o.Heute == Tagwerk.Erkunden && (o.Erkundet is null || o.Erkundet.Feld == e.Feld)) && (Schwer(o) || o.M.Koerper.Hoehenkrankheit >= 46 || o != t && o.Erkundet is null));
         void Weg(double von, double bis, int a, int b, double uhr) { double h = e.Stunden * Tempo(t) * (bis > von ? 1 : .6); if (h > .05) K.Bewege(t.M.Koerper, new Stueck { Kletterer = t.Nummer, Tag = Heute, Uhr = uhr, Stunden = h, FeldVon = a, FeldBis = b, HoeheVon = von, HoeheBis = bis, Art = Stueckart.Gehen, LastAnteil = .3 }, Berg.Luft((von + bis) / 2, Heute, uhr + h / 2), _w, Meldungen); }
         if (e.Tag == 0) { Weg(unten, e.Hoehe, Lager[0].Feld, e.Feld, 8); t.Erkundet = e with { Tag = 1, Dort = true }; return; }
         // Stürmt es oder ist einer krank, gehen sie sofort zurück
