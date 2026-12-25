@@ -98,7 +98,7 @@ public static class Vergleich
     /// <summary>Dieselben Leute, dieselbe Route, dieselbe Welt und derselbe Würfel, einmal auf der Karte und einmal auf dem Blatt.</summary>
     public static List<Paar> Paare(string gegend, int zahl, int jahr, double hoechstens, Action<string>? sage = null, int jeWelt = 25)
     {
-        using var haupt = Karte(gegend); var blatt = Blattdatei.Lies(Blattdatei.Schreibe(Etappenblaetter.Baue(haupt, false))); var l = new List<Paar>(); Spielkern? fern = null; double tNah = 0, tFern = 0; int ab = int.Parse(Environment.GetEnvironmentVariable("MM_AB") ?? "0"); var w = new Zufall("paare" + gegend + (ab == 0 ? "" : ab));
+        using var haupt = Karte(gegend); var regal = Blattregal.Von(haupt); var blatt = regal.Kopf(gegend) is { } kopf && kopf.KartenN == haupt.Gelaende!.N ? regal.Hole(gegend) : Blattdatei.Lies(Blattdatei.Schreibe(Etappenblaetter.Baue(haupt, false))); var l = new List<Paar>(); Spielkern? fern = null; double tNah = 0, tFern = 0; int ab = int.Parse(Environment.GetEnvironmentVariable("MM_AB") ?? "0"); var w = new Zufall("paare" + gegend + (ab == 0 ? "" : ab));
         var rs = blatt.Routen.Where(r => r.Felder.Length > 3 && !r.Versuch && r.Felder.Max(f => blatt.Gelaende.Z[f]) <= hoechstens).OrderBy(r => r.Id, StringComparer.Ordinal).ToArray();
         for (int i = ab; i < ab + zahl; i++)
         {

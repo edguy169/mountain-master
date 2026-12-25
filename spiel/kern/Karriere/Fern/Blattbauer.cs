@@ -12,16 +12,16 @@ public static partial class Blattbauer
     public sealed record Rohlinie(string Id, string Ziel, int[] Felder, bool InDerWand, int Von = -1, int Nach = -1);
 
     /// <param name="linien">Mögliche neue Linien, siehe <see cref="Liniensucher"/>.</param>
-    public static Etappenblatt Baue(Massiv m, Gelaende g, Lagerregeln lager, Linienregeln regeln, IReadOnlyList<Rohlinie> linien, IReadOnlyList<Einblick> einblicke) => Baue(m, g, lager, regeln, linien, einblicke, null, g.Routen);
+    public static Etappenblatt Baue(Massiv m, Gelaende g, Lagerregeln lager, Linienregeln regeln, IReadOnlyList<Rohlinie> linien, IReadOnlyList<Einblick> einblicke, IEnumerable<int>? umwege = null) => Baue(m, g, lager, regeln, linien, einblicke, null, g.Routen, umwege);
 
     /// <param name="nur">Nur diese Felder statt allem, was an den Routen hängt.</param>
-    private static Etappenblatt Baue(Massiv m, Gelaende g, Lagerregeln lager, Linienregeln regeln, IReadOnlyList<Rohlinie> linien, IReadOnlyList<Einblick> einblicke, IReadOnlySet<int>? nur, IReadOnlyList<Route> alleRouten)
+    private static Etappenblatt Baue(Massiv m, Gelaende g, Lagerregeln lager, Linienregeln regeln, IReadOnlyList<Rohlinie> linien, IReadOnlyList<Einblick> einblicke, IReadOnlySet<int>? nur, IReadOnlyList<Route> alleRouten, IEnumerable<int>? umwege = null)
     {
         var drin = new bool[g.N]; void Dazu(IEnumerable<int> l) { foreach (int f in l) if (f >= 0) drin[f] = true; }
         if (nur is not null) Dazu(nur);
         else
         {
-            foreach (var r in g.Routen) Dazu(r.Felder); foreach (var l in linien) Dazu(l.Felder);
+            foreach (var r in g.Routen) Dazu(r.Felder); foreach (var l in linien) Dazu(l.Felder); if (umwege is not null) Dazu(umwege.ToArray());
             // Wer woanders hinuntergeht, muss unten zurück zum Ausgangspunkt (P323). Hinunter geht es auf dem leichtesten Weg oder auf einer anderen Route mit demselben Ende
             var fuesse = new Dictionary<int, HashSet<int>>(); void Zurueck(int unten, int start) { if (unten == start) return; if (!fuesse.TryGetValue(unten, out var l)) fuesse[unten] = l = new(); l.Add(start); }
             foreach (var gruppe in g.Routen.Where(r => r.Felder.Length > 1).GroupBy(r => r.Felder[^1])) { var ab = gruppe.OrderByDescending(r => r.LeichtesterWeg).ThenBy(r => Math.Max(r.WertFels, r.WertEis)).ThenBy(r => r.LaengeM).Take(4).Select(r => r.Felder[0]).Distinct().ToArray(); foreach (int unten in ab) foreach (var r in gruppe) Zurueck(unten, r.Felder[0]); }

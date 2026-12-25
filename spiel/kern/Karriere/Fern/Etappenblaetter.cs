@@ -16,13 +16,37 @@ public static class Etappenblaetter
     {
         var m = k.Massiv ?? throw new InvalidOperationException("Keine Karte geladen"); var g = k.Gelaende!; var regeln = new Linienregeln(k.Daten!["linien"]); Blattbauer.Grob = new Bewegung.Bewegungsregeln(k.Daten["bewegung"], k.Daten["entscheiden_am_berg"]).Etappen;
         var linien = mitLinien ? Liniensucher.Suche(k, sage) : new(); var einblicke = mitLinien ? Liniensucher.Einblicke(k, linien) : new();
-        return Blattbauer.Baue(m, g, k.Lagerregeln, regeln, linien, einblicke);
+        return Blattbauer.Baue(m, g, k.Lagerregeln, regeln, linien, einblicke, Umwege(k, sage));
     }
 
     /// <summary>Dasselbe mit den Linien, die schon in einem Blatt dieser Karte stehen. Gesucht wird nicht noch einmal, das dauert am längsten.</summary>
-    public static Etappenblatt BaueMitLinienAus(Spielkern k, Etappenblatt alt)
+    public static Etappenblatt BaueMitLinienAus(Spielkern k, Etappenblatt alt, Action<string>? sage = null)
     {
         var m = k.Massiv ?? throw new InvalidOperationException("Keine Karte geladen"); var g = k.Gelaende!; if (alt.Ordner != g.Ordner || alt.KartenN != g.N) throw new InvalidDataException("Das Blatt gehört zu einer anderen Fassung der Karte"); var regeln = new Linienregeln(k.Daten!["linien"]); Blattbauer.Grob = new Bewegung.Bewegungsregeln(k.Daten["bewegung"], k.Daten["entscheiden_am_berg"]).Etappen;
-        var linien = alt.Linien.Select(l => new Blattbauer.Rohlinie(l.Id, l.Ziel, Array.ConvertAll(l.Felder, f => alt.AufKarte[f]), l.InDerWand, l.Von, l.Nach)).ToList(); k.BaueWelt(1963, 1); return Blattbauer.Baue(m, g, k.Lagerregeln, regeln, linien, Liniensucher.Einblicke(k, linien));
+        var linien = alt.Linien.Select(l => new Blattbauer.Rohlinie(l.Id, l.Ziel, Array.ConvertAll(l.Felder, f => alt.AufKarte[f]), l.InDerWand, l.Von, l.Nach)).ToList(); k.BaueWelt(1963, 1); var blicke = Liniensucher.Einblicke(k, linien); return Blattbauer.Baue(m, g, k.Lagerregeln, regeln, linien, blicke, Umwege(k, sage));
+    }
+
+    private const int Koepfe = 12;
+    /// <summary>
+    /// Wer unterwegs merkt, dass es ihm vorn zu schwer oder zu gefährlich ist, geht um die Stelle herum (P333). Diese Umwege führen über Felder neben der Route, die ohne sie auf dem Blatt fehlten.
+    /// Gesucht werden sie genau wie am Berg, von zwölf ausgedachten Leuten je Route, vom Anfänger bis zum Könner und in drei verschiedenen Jahren.
+    /// </summary>
+    private static HashSet<int> Umwege(Spielkern k, Action<string>? sage)
+    {
+        var aus = new HashSet<int>(); var g = k.Gelaende!; var w = new Zufall("umwege"); var alle = k.Eigenschaften; int zahl = 0; var uhr = System.Diagnostics.Stopwatch.StartNew(); int nr = 0;
+        foreach (int jahr in new[] { 1963, 1985, 2015 })
+        {
+            k.BaueWelt(jahr, 1); var plan = k.Linienplaner;
+            for (int kopf = 0; kopf < Koepfe / 3; kopf++)
+            {
+                int koennen = 4 + kopf * 5 / 3; var kartei = new Kartei(); var wer = NeuerKletterer.AusVorlage(k.Anlage, kartei, w, new Vorlage((kopf & 1) == 0 ? Schwerpunkt.EisMixed : Schwerpunkt.FelsBigWall, Vorlagenstufe.ImLandVorn), jahr).Fertig(kartei, w); for (int f = 0; f < 10; f++) wer.Koennen[f] = (byte)Math.Clamp(koennen + (int)w.RandRange(3) - 1, 1, 10);
+                foreach (var r in g.Routen)
+                {
+                    if (r.Felder.Length < 4 || r.OhneLinie || r.Felder.Any(f => f < 0)) continue; wer.Nummer = 900_000 + ++nr; var karte = k.Welt!.Karte(wer.Nummer); var linie = Linie.Aus(r); var p = Plankopf.Von(wer, alle, (kopf & 1) == 0);
+                    foreach (var m in plan.Markiere(linie, karte, p, 180)) foreach (var u in plan.Umwege(linie, m, karte, p, 180)) { zahl++; aus.UnionWith(u.Linie.Felder); } k.Welt.Vergiss(wer.Nummer);
+                }
+            }
+        }
+        sage?.Invoke($"{zahl} Umwege in {uhr.Elapsed.TotalSeconds:0.0} s, {aus.Count} Felder"); return aus;
     }
 }
