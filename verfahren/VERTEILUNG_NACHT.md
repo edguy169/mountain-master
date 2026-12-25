@@ -332,7 +332,7 @@ Japan und Huangshan macht seit 00:45 Uhr Liste P (E-Chat), diese Karten hier nic
 - [ ] 41.1 Hida-Gebirge, Norden, 440 km²
 - [ ] 42.1 Tanigawa-Gebirge, 127 km²
 - [ ] 43.1 Akaishi-Gebirge, Aka-dake, 730 km²
-- [ ] 47.1 Übrige Berge in Japan, Myōgi, 113 km²
+- [x] 47.1 Übrige Berge in Japan, Myōgi, 113 km²
 - [ ] 285.1 Huangshan Massif, 113 km²
 
 ## Nur für M, N und O, der NASA-Schlüssel

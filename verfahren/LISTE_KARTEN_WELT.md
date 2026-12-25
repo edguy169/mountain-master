@@ -329,7 +329,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 41.1 Hida-Gebirge, Norden | 4 | 440 | Copernicus 30 m |
 | [ ] | 42.1 Tanigawa-Gebirge | 2 | 127 | Copernicus 30 m |
 | [ ] | 43.1 Akaishi-Gebirge, Aka-dake | 4 | 730 | Copernicus 30 m |
-| [ ] | 47.1 Übrige Berge in Japan, Myōgi | 1 | 113 | Copernicus 30 m |
+| [x] | 47.1 Übrige Berge in Japan, Myōgi | 1 | 113 | Copernicus 30 m |
 | [ ] | 158.1 Krimgebirge | 1 | 113 | Copernicus 30 m |
 | [ ] | 285.1 Huangshan Massif | 1 | 113 | Copernicus 30 m |
 

@@ -1,0 +1,858 @@
+{
+ "stand": "gerechnet von lagen.py rechnen",
+ "routen": {
+  "MM_NEU_MYOGI_HAKUUNZAN_GRAT": [
+   {
+    "name": "Hakuun Myogi Schrein",
+    "lat": 36.299243,
+    "lon": 138.766245,
+    "z": 432,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.300119,
+    "lon": 138.764884,
+    "z": 443,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.300814,
+    "lon": 138.763528,
+    "z": 464,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.30187,
+    "lon": 138.762162,
+    "z": 510,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.30203,
+    "lon": 138.761044,
+    "z": 538,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.302097,
+    "lon": 138.759817,
+    "z": 583,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hakuun großes Schriftzeichen",
+    "lat": 36.301816,
+    "lon": 138.759268,
+    "z": 630,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.301525,
+    "lon": 138.758163,
+    "z": 714,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.301594,
+    "lon": 138.757047,
+    "z": 781,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hakuun Abzweig beim inneren Heiligtum",
+    "lat": 36.301575,
+    "lon": 138.756046,
+    "z": 870,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.302022,
+    "lon": 138.75581,
+    "z": 941,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.302013,
+    "lon": 138.755365,
+    "z": 993,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.301087,
+    "lon": 138.754055,
+    "z": 1002,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.301069,
+    "lon": 138.753054,
+    "z": 998,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hakuun großer Ausblick",
+    "lat": 36.301511,
+    "lon": 138.752596,
+    "z": 1010,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.300492,
+    "lon": 138.751177,
+    "z": 1040,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hakuun Sattel",
+    "lat": 36.300289,
+    "lon": 138.749958,
+    "z": 1040,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.298927,
+    "lon": 138.749441,
+    "z": 1084,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.298559,
+    "lon": 138.749006,
+    "z": 1104,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MYOGI_KIDO_RECHTE_KANTE": [
+   {
+    "name": "Kido Parkplatz an der alten Herberge",
+    "lat": 36.326278,
+    "lon": 138.713567,
+    "z": 560,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.325557,
+    "lon": 138.713588,
+    "z": 560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.324912,
+    "lon": 138.712827,
+    "z": 560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.324281,
+    "lon": 138.712845,
+    "z": 562,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.323033,
+    "lon": 138.71355,
+    "z": 629,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kido Felsschlucht",
+    "lat": 36.322155,
+    "lon": 138.714801,
+    "z": 700,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.322072,
+    "lon": 138.715137,
+    "z": 723,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.321443,
+    "lon": 138.715267,
+    "z": 760,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.320723,
+    "lon": 138.715288,
+    "z": 725,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kido Einstieg",
+    "lat": 36.320086,
+    "lon": 138.714973,
+    "z": 760,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kido erster Stand",
+    "lat": 36.319815,
+    "lon": 138.714981,
+    "z": 785,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kido zweiter Stand",
+    "lat": 36.319464,
+    "lon": 138.715436,
+    "z": 810,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kido dritter Stand",
+    "lat": 36.319468,
+    "lon": 138.715659,
+    "z": 835,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kido luftiger Stand",
+    "lat": 36.319382,
+    "lon": 138.715884,
+    "z": 855,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kido schmales Band",
+    "lat": 36.319122,
+    "lon": 138.716449,
+    "z": 880,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.318863,
+    "lon": 138.717013,
+    "z": 895,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.318322,
+    "lon": 138.717029,
+    "z": 895,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.317413,
+    "lon": 138.71661,
+    "z": 895,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kido Ausstieg",
+    "lat": 36.317308,
+    "lon": 138.715833,
+    "z": 895,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_MYOGI_LEICHTESTER_WEG": [
+   {
+    "name": "Myogi Schrein",
+    "lat": 36.299243,
+    "lon": 138.766245,
+    "z": 432,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.299128,
+    "lon": 138.764912,
+    "z": 437,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.298759,
+    "lon": 138.764478,
+    "z": 451,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.298562,
+    "lon": 138.763592,
+    "z": 461,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.297362,
+    "lon": 138.762068,
+    "z": 464,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.297159,
+    "lon": 138.760849,
+    "z": 476,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.29679,
+    "lon": 138.760414,
+    "z": 485,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.296776,
+    "lon": 138.759635,
+    "z": 500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.296499,
+    "lon": 138.759309,
+    "z": 493,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Mittelweg am Hang",
+    "lat": 36.296493,
+    "lon": 138.758975,
+    "z": 500,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.296564,
+    "lon": 138.757971,
+    "z": 528,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.296635,
+    "lon": 138.756967,
+    "z": 555,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.296529,
+    "lon": 138.756079,
+    "z": 597,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "zweiter Aussichtspunkt",
+    "lat": 36.296788,
+    "lon": 138.755515,
+    "z": 624,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.296684,
+    "lon": 138.754738,
+    "z": 649,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Eingang der Taruwaki Rinne",
+    "lat": 36.29704,
+    "lon": 138.754505,
+    "z": 680,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.297386,
+    "lon": 138.753716,
+    "z": 735,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.29774,
+    "lon": 138.753372,
+    "z": 760,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.297723,
+    "lon": 138.752482,
+    "z": 742,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.297983,
+    "lon": 138.751917,
+    "z": 762,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.298953,
+    "lon": 138.750776,
+    "z": 850,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.299223,
+    "lon": 138.750768,
+    "z": 875,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.299487,
+    "lon": 138.750427,
+    "z": 911,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Sattel über der Taruwaki Rinne",
+    "lat": 36.299204,
+    "lon": 138.749767,
+    "z": 1040,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.298559,
+    "lon": 138.749006,
+    "z": 1104,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MYOGI_ABSTIEG": [
+   {
+    "name": "Abstieg Myogi Schrein",
+    "lat": 36.299243,
+    "lon": 138.766245,
+    "z": 432,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.299128,
+    "lon": 138.764912,
+    "z": 437,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.298759,
+    "lon": 138.764478,
+    "z": 451,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.298562,
+    "lon": 138.763592,
+    "z": 461,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.297733,
+    "lon": 138.762614,
+    "z": 463,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abstieg Mittelweg",
+    "lat": 36.297622,
+    "lon": 138.761504,
+    "z": 500,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.297792,
+    "lon": 138.760942,
+    "z": 501,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.297146,
+    "lon": 138.760181,
+    "z": 500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.296499,
+    "lon": 138.759309,
+    "z": 500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.296478,
+    "lon": 138.758196,
+    "z": 522,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.296635,
+    "lon": 138.756967,
+    "z": 555,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.296529,
+    "lon": 138.756079,
+    "z": 597,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.296793,
+    "lon": 138.755737,
+    "z": 615,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.296673,
+    "lon": 138.754182,
+    "z": 659,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.295934,
+    "lon": 138.753201,
+    "z": 603,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.295919,
+    "lon": 138.752422,
+    "z": 613,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.295362,
+    "lon": 138.751547,
+    "z": 650,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.295343,
+    "lon": 138.750546,
+    "z": 672,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.29497,
+    "lon": 138.749888,
+    "z": 650,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.294955,
+    "lon": 138.749109,
+    "z": 660,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.295129,
+    "lon": 138.74877,
+    "z": 675,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.295106,
+    "lon": 138.747546,
+    "z": 699,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.295081,
+    "lon": 138.746211,
+    "z": 730,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.294897,
+    "lon": 138.745993,
+    "z": 741,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.294695,
+    "lon": 138.744886,
+    "z": 781,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abstieg Scharte Horikiri",
+    "lat": 36.294494,
+    "lon": 138.743778,
+    "z": 860,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.29493,
+    "lon": 138.742986,
+    "z": 946,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.295655,
+    "lon": 138.743188,
+    "z": 968,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.296392,
+    "lon": 138.744057,
+    "z": 946,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.29722,
+    "lon": 138.744924,
+    "z": 908,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.297331,
+    "lon": 138.746035,
+    "z": 945,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abstieg Ibara Grat",
+    "lat": 36.297696,
+    "lon": 138.746247,
+    "z": 970,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.298081,
+    "lon": 138.747572,
+    "z": 1050,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.298559,
+    "lon": 138.749006,
+    "z": 1104,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MYOGI_SOMA_NORDGRAT": [
+   {
+    "name": "Nordgrat Soma Bach",
+    "lat": 36.306819,
+    "lon": 138.74732,
+    "z": 780,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.306275,
+    "lon": 138.747113,
+    "z": 780,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.305921,
+    "lon": 138.747458,
+    "z": 780,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.304749,
+    "lon": 138.747491,
+    "z": 819,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nordgrat Einsiedlerhöhle",
+    "lat": 36.304483,
+    "lon": 138.747722,
+    "z": 860,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.303702,
+    "lon": 138.749303,
+    "z": 948,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.302977,
+    "lon": 138.749101,
+    "z": 948,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.302158,
+    "lon": 138.74868,
+    "z": 956,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.301527,
+    "lon": 138.748698,
+    "z": 977,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nordgrat Turm P12",
+    "lat": 36.301341,
+    "lon": 138.748369,
+    "z": 990,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.300084,
+    "lon": 138.748628,
+    "z": 1022,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.298559,
+    "lon": 138.749006,
+    "z": 1104,
+    "genau": "belegt"
+   }
+  ]
+ },
+ "orte": {}
+}

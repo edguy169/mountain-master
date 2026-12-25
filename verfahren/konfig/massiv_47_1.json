@@ -1,0 +1,99 @@
+{
+ "nr": 55,
+ "name": "Übrige Berge in Japan, Myōgi",
+ "ordner": "massiv_55_uebrige_berge_in_japan_myogi",
+ "stueck": "47.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  55
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32654,
+ "hoehen": [
+  "japan",
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  8,
+  9,
+  10
+ ],
+ "baumgrenze": 1200,
+ "schneegrenze": 9999,
+ "hauptwind_grad": 284,
+ "res": 5,
+ "bild_res": 10,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Tuffbrekzie und Andesit",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Myōgi",
+   "lat": 36.298536,
+   "lon": 138.748979,
+   "z": 1104,
+   "id": "NEU|Übrige Berge in Japan|Myōgi",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 20 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "zu_pruefen": [],
+ "offen_punkte": [
+  "Der ganze Berg liegt unter der Baumgrenze. Gestein nach der Recherche."
+ ],
+ "wegpunkte_berichtigt": {
+  "Myōgi|Gipfel": [
+   36.2987,
+   138.7489,
+   1104
+  ],
+  "Omote Nakanotake Schrein": [
+   36.2845,
+   138.7262,
+   850
+  ],
+  "Omote Nakanotake": [
+   36.288,
+   138.735,
+   1046
+  ],
+  "Omote Ostgipfel des Kondo": [
+   36.288196,
+   138.738421,
+   1050
+  ],
+  "Hoshiana Gipfel des Hoshiana": [
+   36.288599,
+   138.731117,
+   1000
+  ]
+ },
+ "orte_korrektur": {
+  "Myōgi|Gipfel Soma": {
+   "lat": 36.2987,
+   "lon": 138.7489,
+   "z": 1100
+  },
+  "Myōgi|Lochberg Hoshiana": {
+   "lat": 36.2884,
+   "lon": 138.7313,
+   "z": 1056
+  }
+ },
+ "wegpunkte_grund": "nach OpenStreetMap",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}
