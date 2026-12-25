@@ -237,7 +237,7 @@ public static class Fix6Tests
         int n = 0; for (int s = 1; s <= 4; s++)
         {
             using var k = TeamHilfe.Kern(1966, s); var tag = TeamHilfe.GuterTag(k, new DateOnly(1966, 7, 1).AddDays(3 * s)); var t = TeamHilfe.Spieler(k, TeamHilfe.Mittellegi, tag, 4, 5, Spielweise.Selbst, TeamHilfe.Neutral); for (int i = 0; i < 60 && t.Frage is null && !t.Fertig; i++) t.Schritt(); if (t.Frage is not { } erste) continue; n++;
-            var g = erste.Gruppe; void Kraft(double e) { foreach (var l in g.Leute) Setze(l.Koerper, "Energie", e); } Kraft(46); Rufe(t, "Sammle", g, g.Lebende.ToList(), erste.Lage); Kraft(69); Setze(t, "Frage", null); Setze(g, "NeuEntscheiden", true); Setze(g, "Anlass", erste.Lage); t.Schritt(); if (t.Frage is not { } f) throw new PruefungFehlt("er wird wieder gefragt");
+            var g = erste.Gruppe; foreach (var l in g.Leute) l.Geher.Eingeuebt = 0; Rufe(t, "Sammle", g, g.Lebende.ToList(), erste.Lage); foreach (var l in g.Leute) l.Geher.Eingeuebt = 1; Setze(t, "Frage", null); Setze(g, "NeuEntscheiden", true); Setze(g, "Anlass", erste.Lage); t.Schritt(); if (t.Frage is not { } f) throw new PruefungFehlt("er wird wieder gefragt");
             static string Zahlen(Spielerfrage q) => string.Join(" ", q.Moeglich.Select((m, i) => $"{m.Art} {m.Stunden:R} {m.Chance:R} {m.Rueckweg:R} {q.Gefahr[i]:R}")); using var neu = Geladen(k); if (neu.Bergtour!.Frage is null) neu.Bergtour.Schritt(); Ist.Gleich(Zahlen(f), Zahlen(neu.Bergtour.Frage!), "dieselben Zahlen");
         }
         Ist.Wahr(n >= 3, "er wird gefragt");
