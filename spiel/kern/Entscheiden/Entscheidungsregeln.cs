@@ -138,7 +138,17 @@ public sealed class Entscheidungsregeln
 
     private static double Ab((double Ab, double Punkte)[] t, double x) { foreach (var (ab, p) in t) if (x >= ab) return p; return t[^1].Ab < 0 ? t[^1].Punkte : 0; }
 
-    public double Chance(double c) => Ab(_chance, c);
+    /// <summary>Zwischen den Stufen der Tabelle steigt es gleichmäßig, in der Mitte jeder Stufe gilt genau ihr Wert. Sonst macht ein Hauch mehr Gefahr aus 35 Punkten auf einmal 55 (EICHEN-B).</summary>
+    public double Chance(double c)
+    {
+        int n = _chance.Length; if (c <= _chance[n - 1].Ab) return 0; double ab = Math.Log(_chance[n - 1].Ab), p = 0, x = Math.Log(c);
+        for (int i = n - 1; i >= 0; i--)
+        {
+            double mitte = i > 0 ? (Math.Log(_chance[i].Ab) + Math.Log(_chance[i - 1].Ab)) / 2 : Math.Log(_chance[0].Ab) + (Math.Log(_chance[0].Ab) - Math.Log(_chance[1].Ab)) / 2;
+            if (x < mitte) return p + (_chance[i].Punkte - p) * (x - ab) / (mitte - ab); (ab, p) = (mitte, _chance[i].Punkte);
+        }
+        return _chance[0].Punkte;
+    }
     public double Rueckweg(double r) => r < RueckwegSicherNicht ? _rueckweg[^1].Punkte : Ab(_rueckweg, r);
     /// <summary>Wind, Schneefall oder Nebel zählt einzeln, Wind mit einem davon zählt als beides.</summary>
     public double Wetter(Bergwetter w) => _wetter[(int)(w == Bergwetter.WindNebel ? Bergwetter.WindSchnee : w)];

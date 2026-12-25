@@ -1,4 +1,5 @@
 using MountainMaster.Kern;
+using MountainMaster.Kern.Entscheiden;
 
 namespace MountainMaster.Tests.Eichen;
 
@@ -14,6 +15,8 @@ public sealed record Messberg(string Name, string Karte, string Route, int Jahr,
     public (int Kletterer, int Traeger)[]? Expedition { get; init; }
     public string Ziel { get; init; } = "";
     public int Tage { get; init; } = 60;
+    /// <summary>Wie wichtig ihnen die Tour ist. An der Eiger-Nordwand der 1960er war sie für jeden ein großes Projekt.</summary>
+    public Zielgewicht Gewicht { get; init; } = Zielgewicht.Normal;
     public string Ab { get; init; } = "";
 }
 
@@ -27,9 +30,9 @@ public static class Messberge
         new("matterhorn", "massiv_07_matterhorn", "ROUTE_MATTERHORN_H_RNLI_RIDGE", 2005, (7, 9), Schwerpunkt.Allrounder, new[] { T(.45, 7, 4), T(.2, 5, 5), T(.2, 5, 4), T(.1, 4, 4), T(.05, 6, 6) }, 50, .2, "Absturz, dann Steine", "Knapp die Hälfte geht mit Bergführer, ein Gast je Führer, die anderen sind Amateure zu zweit"),
         new("westflanke", "massiv_06_eiger_moench_jungfrau", "ROUTE_EIGER_WEST_FLANK", 1966, (7, 9), Schwerpunkt.Allrounder, new[] { T(.3, 7, 4), T(.25, 5, 5), T(.25, 5, 4), T(.2, 4, 4) }, 50, .2, "Absturz", "Wie am Matterhorn, etwas weniger mit Führer"),
         new("mittellegi", "massiv_06_eiger_moench_jungfrau", "ROUTE_EIGER_MITTELLEGI_RIDGE_EIGER_TRAVERSE", 1990, (7, 9), Schwerpunkt.Allrounder, new[] { T(.45, 7, 5), T(.35, 5, 5), T(.2, 6, 5) }, 50, .2, "Absturz", "Wie am Matterhorn, aber niemand mit weniger als 5, denn der Grat ist schwerer"),
-        new("nordwand6", "massiv_06_eiger_moench_jungfrau", "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE", 1965, (7, 8), Schwerpunkt.EisMixed, new[] { T(1, 6, 6) }, 15, 3, "Steine", "Nur Können 6, zum Vergleich der Stufen") { Ab = "MM_NEU_EIGER_ABSTIEG" },
-        new("nordwand7", "massiv_06_eiger_moench_jungfrau", "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE", 1965, (7, 8), Schwerpunkt.EisMixed, new[] { T(1, 7, 7) }, 40, 3, "Steine", "Nur Können 7"),
-        new("nordwand8", "massiv_06_eiger_moench_jungfrau", "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE", 1965, (7, 8), Schwerpunkt.EisMixed, new[] { T(1, 8, 8) }, 70, 3, "Steine", "Nur Können 8"),
+        new("nordwand6", "massiv_06_eiger_moench_jungfrau", "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE", 1965, (7, 8), Schwerpunkt.EisMixed, new[] { T(1, 6, 6) }, 15, 3, "Steine", "Nur Können 6, zum Vergleich der Stufen") { Ab = "MM_NEU_EIGER_ABSTIEG", Gewicht = Zielgewicht.Gross },
+        new("nordwand7", "massiv_06_eiger_moench_jungfrau", "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE", 1965, (7, 8), Schwerpunkt.EisMixed, new[] { T(1, 7, 7) }, 40, 3, "Steine", "Nur Können 7") { Gewicht = Zielgewicht.Gross },
+        new("nordwand8", "massiv_06_eiger_moench_jungfrau", "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE", 1965, (7, 8), Schwerpunkt.EisMixed, new[] { T(1, 8, 8) }, 70, 3, "Steine", "Nur Können 8") { Gewicht = Zielgewicht.Gross },
         new("nose", "massiv_09_yosemite", "ROUTE_EL_CAPITAN_THE_NOSE", 2015, (5, 10), Schwerpunkt.FelsBigWall, new[] { T(.25, 4, 4), T(.35, 5, 5), T(.25, 6, 5), T(.1, 6, 6), T(.05, 8, 8) }, 55, .1, "selten, Absturz", "Heute versuchen es viele, denen die Übung fehlt, dazu ein paar sehr gute"),
         new("montblanc", "massiv_05_mont_blanc", "MM_NEU_MONT_BLANC_LEICHTESTER_WEG", 2015, (6, 9), Schwerpunkt.Allrounder, new[] { T(.4, 7, 3, 3), T(.25, 5, 4), T(.2, 4, 4, 3), T(.15, 3, 3) }, 50, .04, "Steine und Absturz im Couloir", "Viele mit Führer und zwei Gästen, viele Anfänger"),
         new("everest", "massiv_01_everest", "ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL", 1970, (3, 3), Schwerpunkt.Hoehe, new[] { T(.5, 8), T(.5, 7) }, 50, 2.2, "Absturz und Lawine", "Ausgesuchte Leute, je Team im Schnitt 7 oder 8") { Expedition = new[] { (12, 20), (19, 37) }, Ziel = "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST", Tage = 75 },

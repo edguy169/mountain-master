@@ -1,9 +1,9 @@
 {
  "_hinweis": "Wenn auf einer Expedition etwas schiefgeht (P178). Alle Zahlen sind Startwerte. Gerechnet wird in verfahren/spiel/krise.py, die Grenzen und das Mitgehen kommen aus entscheiden_am_berg.json.",
  "reserve": {
-  "waghalsig": 0.1,
-  "normal": 0.3,
-  "vorsichtig": 0.5
+  "waghalsig": 0.2,
+  "normal": 0.5,
+  "vorsichtig": 0.7
  },
  "stur_rechnet_mit_reserve_mal": 0.5,
  "irrtum_fuehrung": {
