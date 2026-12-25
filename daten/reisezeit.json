@@ -4,9 +4,105 @@
  "gut_ab": 80,
  "hitze": "Monate mit Tagen über 35 Grad fallen weg (P65), das prüft das Spiel erst mit dem echten Wetter",
  "offen": [
-  "Yosemite und andere Felsgebiete sind in echt im Frühjahr und Herbst am besten, beim Bau prüfen",
   "Neue Massive der Massivliste brauchen noch ein Klima"
  ],
+ "von_hand": {
+  "regel": "In heißen Felsgebieten klettert man im Frühjahr und Herbst oder im Winter. Diese Monate gelten statt der Rechnung (Betreuer, 25.12.2026)",
+  "zonen": {
+   "YOSEMITE_VALLEY": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "METEORA": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "SMITH_ROCK": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "ZION_CANYON": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "GRAND_CANYON": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "CASTLE_VALLEY": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "FISHER_TOWERS": [
+    3,
+    4,
+    5,
+    9,
+    10,
+    11
+   ],
+   "WADI_RUM": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "HOGGAR": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+   ],
+   "TIBESTI": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+   ],
+   "TENERE": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+   ],
+   "SAHARA_TRANSIT": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12
+   ]
+  }
+ },
  "klima": {
   "ANTARCTIC_COAST": {
    "prozent_je_monat": [

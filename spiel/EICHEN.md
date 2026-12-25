@@ -2,6 +2,8 @@
 
 Was nach dem Programmieren an Zahlen eingestellt werden muss. Jeder Chat ergänzt hier, was ihm auffällt. Am Code ändert sich dadurch nichts, nur an den Dateien in `daten/`.
 
+**Für EICHEN-B, vom Betreuer (25.12.2026, 19:15 Uhr):** Seit d39fc380 oder 1ed1c5b9 ist `TeamsMiteinanderTests.Gespeichert_und_geladen_geht_es_genauso_weiter` rot, bei b677a127 war sie noch grün. Vermutlich steht ein neuer Wert je Person oder Team nicht im Spielstand. Bitte beheben und diese Zeile löschen.
+
 | Nr. | Was auffällt | Vorschlag | Woher |
 |---|---|---|---|
 | B1 | Everest ohne Flasche ist mit 6 bis 8 etwas zu leicht. Mit 8 kommen 94 statt 74 % heil zurück, mit 7 sind es 38 statt 22 % | Über 6.400 m rund 8 % mehr Verbrauch (`daten/koerper.json`, `gehen_oben` von 0,72 auf 0,78). Vorsicht, im Bruchharsch mit Flasche ist es schon jetzt zu schwer (24 statt 60 %) | S3.3 |
