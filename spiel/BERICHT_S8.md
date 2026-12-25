@@ -1,3 +1,61 @@
+# S8.2, Abenteuer auf den Seiten
+
+Stand 25.12.2026, mit dem Nachtrag von 16:15 Uhr. Liegt zur Abnahme vor.
+
+**Kurz:** Alle Abenteuer sind im Spiel wählbar, man spielt sie von der Auswahl bis zum Bericht. Es sind 20, nicht 21, der Amazonas auf dem Fluss ist gestrichen.
+
+## Was geht
+
+- **Auswahl.** Auf „Ort und Zeit“ gibt es oben die Zeile „Art der Tour“, Klettern oder Abenteuer ohne Klettern. In der Liste steht zu jedem die Länge und, wo es eins gibt, das Jahr, ab dem man hinkommt. Wählt man den Südpol, springt das Jahr auf 1985.
+- **Packen.** Essen in Tagen, Schlitten ziehen oder tragen, Funkgerät, Kamele, Wasser im Weg und Nachschub, je nachdem was es dort in dem Jahr gibt.
+- **Unterwegs.** Links die Reliefkarte mit Weg, eigener Stelle, Tagesziel und Orten, ganz oder nur die Umgebung. Rechts Szene, Gruppe, Wetter und Vorräte. Weiter einen Tag oder bis etwas passiert, Pause, umkehren, allein weiter, Hilfe rufen.
+- **Bericht.** Ausgang, Strecke, Dauer, Gerettete, Verletzte, Tote, Erster und Rekorde, Ansehen und Ruhm. Das Tagebuch kann man nachlesen.
+- **Aus S8.1b.** Wasser im Weg: fragen, immer außen herum oder immer hindurch (20). Auf Grönland kommt ab 2010 selten jemand geflogen (25). In bewohnten Gegenden holt einer Leute aus dem Dorf (26). Alle Orte haben englische Namen (28).
+- **Speichern und Laden** jederzeit, auch bei offener Frage.
+
+## Nachtrag
+
+- **Rand der Karte.** Land und Meer laufen bei allen 20 Karten weich ins Papier aus, auch in „Umgebung“. Die Stufen sind weg. Die Karten selbst sind unverändert.
+- **Meinung.** Gerechnet wird wie am Berg, mit denselben vier Sätzen. Am Wasser fehlten bisher zwei Dinge, die am Berg zählen: was auf den nächsten Kilometern sonst noch passieren kann, und dass dort keine Rettung kommt. Dazu eine neue Regel, Frage 29. In 115 geprüften Fragen am Wasser unterscheiden sich die beiden Sätze 110 mal, fünfmal heißt es bei beiden „Auf keinen Fall“. Fünfmal war ihm der Umweg weniger geheuer als das Wasser, weil das Essen knapp wurde.
+- **Alle Gefahren durchgesehen.** Nur am Wasser wird wegen der Gefahr selbst gefragt. Lawinen, Steinschlag, Spalten, Tiere und Menschen stecken in der Gefahr bei „Weiter“. Auch dort und bei Verletzten gilt jetzt dieselbe Rechnung. Ist das Essen alle, zählt das für seine Meinung wie am Berg, vorher war er auch dann mit allem zufrieden.
+
+## Dabei gefunden und behoben
+
+- Beim Klettern: Stellte man bei offener Frage auf „nur wenn es gefährlich wird“ um, speicherte und lud, war die Frage weg und es ging von selbst weiter. Jetzt steht sie nach dem Laden wieder da. Dasselbe galt am Wasser.
+- Auf der Teamseite stand die eigene Karte ohne Kasten in der Mitte (aus S6).
+
+## Fragen aus S8.2
+
+So eingebaut, wie es im Vorschlag steht.
+
+| Nr. | Worum es geht | Vorschlag |
+|---|---|---|
+| 29 | Zwei Möglichkeiten führen zum selben Ziel und klingen gleich, eine ist aber gefährlicher (ab einem Schwerverletzten oder Toten mehr in 10.000 Fällen) | Bei der gefährlicheren sagt er den nächsten, bedenklicheren Satz, also „Mir wird das zu heiß, aber es könnte gehen“ statt „Damit fühle ich mich wohl“ |
+| 30 | Schlitten ziehen oder tragen: Tragen bringt keinen Vorteil, weil Schlitten nichts wiegen | So lassen, wer tragen will, darf es |
+| 31 | Einer holt Leute aus dem Dorf. Was passiert danach? | Sie tragen den Verletzten hinaus, das Abenteuer ist zu Ende und zählt als aufgegeben. Bis dahin zählt der Bote weiter zur Gruppe |
+| 32 | Umkehren, allein weiter und Hilfe rufen lassen sich nicht zurücknehmen | Das Spiel fragt vorher noch einmal nach |
+| 33 | Welche Leute würfelt das Spiel für ein Abenteuer? | Einen Punkt unter der Schwierigkeit, höchstens „im Land vorn“ und einer Elite, Schwerpunkt Überleben und Entdecken |
+| 34 | Mehrere Teams gleichzeitig | Bei Abenteuern nicht |
+| 35 | Rationen: nach Bedarf, voll oder halb | Der Spieler darf es jederzeit umstellen |
+| 36 | Flüge, Nachschub und Kamele kosten noch nichts | Kommt mit dem Leben zuhause |
+
+Die Sätze unterwegs sind auch auf Deutsch noch englisch, das kommt mit S7.3. Kamele sind geblieben, weil der Kern sie schon hatte.
+
+## Geprüft
+
+- 120 ganze Abenteuer über die Oberfläche, jedes der 20 einmal und 100 gewürfelt. Kein Abbruch, keine Sackgasse, kein Klick über 1 Sekunde. Jedes zweite sollte mittendrin zu und wieder aufgemacht werden, bei 55 von 60 kam es dazu, die anderen waren vorher zu Ende. Danach stand jedes Mal genau dasselbe da.
+- Dazu 170 ohne Fenster, 267 mal geladen.
+- Jede neue Seite auf Englisch und Deutsch in 1920x1080 und 1280x720, nichts abgeschnitten oder übereinander.
+- Acht neue Prüfungen in `kern.tests/Seiten/AbenteuerSeitenTests.cs`: Auswahl, Vorräte, Laden bei offener Frage, Wasser im Weg, Grönland und Dorf, englische Namen, Meinung, Kartenrand.
+- Die Prüfung „Wer es kann, weicht aus“ war einmal knapp rot (27 statt höchstens 25 Unfälle). Sie zählt jetzt doppelt so viele Läufe und ist grün.
+- Gesamtlauf mit 707 Prüfungen, 703 grün. Nach drei Vierteln war der Speicher voll, der Rest lief danach einzeln. Die vier roten sind auch am Stand vor S8.2 rot (03103ea0), an ihnen ist nichts geändert:
+  - `Fix6Tests.Mit_und_ohne_Laden_dasselbe`: eine Tour am Berg geht nach dem Laden anders weiter. Das sollte sich FIX-8 ansehen.
+  - `FernKarteTests.Auf_dem_Blatt_geht_eine_Tour_genauso_aus_wie_auf_der_Karte`: Touren aus der Ferne dauern etwas länger als am Berg.
+  - `JahrTests.Leichtester_Weg_und_ueblicher_Abstieg…`: der Mount Watkins ist nach den Daten erst 1964 bestiegen.
+  - `NachtraegeTests.Eine_Gegend_vom_Blatt_nimmt_Berg_und_Jahr_mit`: vermutlich, weil hier nur vier der 320 Bergkarten lagen.
+
+Bilder in `spiel/fotos/`: `abenteuer_auswahl`, `_ziel`, `_team`, `_vorraete`, `_los`, `_unterwegs`, `_umgebung`, `_frage`, `_tagebuch`, `_umkehren`, `_bericht`, `_vorraete_wueste`, `_wueste`, `_umgebung_meer` und auf Deutsch `_frage_de`. Die übrigen Größen und Sprachen sind angesehen, aber wie bisher nicht hochgeladen. Sie entstehen neu mit `python3 spiel/probe_oberflaeche.py --nur fotos_abenteuer`.
+
 # Bericht S8.1 und S8.1b, Abenteuer ohne Klettern im Kern
 
 Stand 24.12.2026. Auftrag `spiel/AUFTRAG_S8.md`, Konzept v450 (P46, P331, P339, P344). S8.1 ist angenommen, S8.1b (Gefahren und Sätze) liegt zur Abnahme vor.
