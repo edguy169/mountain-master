@@ -305,7 +305,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 195.1 Stolby bei Krasnojarsk, Felsen
 - [x] 194.1 Shawangunks, Felsen, The Trapps ohne Lage
 - [x] 196.1 Suesca, Felsen, Rocas de Suesca ohne Lage
-- [ ] 43.2 Ogawayama, Yaneiwa, Felsen
+- [x] 43.2 Ogawayama, Yaneiwa, Felsen
 - [x] 170.1 Mount Piddington, Felsen, Gipfel weit weg: Mount Piddington climbing area 2,8 km
 - [x] 176.1 Arapiles und Grampians, Mount Arapiles, Felsen
 - [x] 177.1 Arapiles und Grampians, Taipan Wall, Felsen

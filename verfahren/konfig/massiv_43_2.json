@@ -1,0 +1,610 @@
+{
+ "nr": 156,
+ "name": "Ogawayama, Yaneiwa",
+ "ordner": "massiv_156_ogawayama_yaneiwa",
+ "stueck": "43.2",
+ "art": "Klettergarten",
+ "welle": 3,
+ "landschaft": "klettergarten",
+ "epsg": 32654,
+ "halbkugel": "N",
+ "scan_quellen": [
+  "japan_1m",
+  "japan",
+  "copernicus"
+ ],
+ "hoehen_name": "DEM1A, Geospatial Information Authority of Japan (1 m)",
+ "hinweise_hoehen": [
+  "DEM1A, Geospatial Information Authority of Japan (1 m), frei mit Nennung GSI",
+  "Höhen der GSI (5 bis 10 m), frei mit Nennung",
+  "Copernicus DEM GLO-30 (30 m), frei auch für Verkauf, Nennung ESA und Copernicus"
+ ],
+ "hauptwind_grad": 302,
+ "baumgrenze": 3200,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0
+ },
+ "felsfarbe": [
+  0.66,
+  0.65,
+  0.62
+ ],
+ "gipfel": [
+  {
+   "id": "NEU|Ogawayama|Yaneiwa",
+   "name": "Yaneiwa",
+   "lat": 35.9137521,
+   "lon": 138.6378171,
+   "z": 1818.3
+  }
+ ],
+ "wege_zwischen": [],
+ "felsen": [
+  {
+   "kurz": "yaneiwa_2",
+   "name": "Yaneiwa 2. Turm",
+   "nullpunkt": [
+    286848,
+    3976963
+   ],
+   "umkreis_m": 60,
+   "recherche": "NEU_Ogawayama_Yaneiwa",
+   "netz_m": 1,
+   "feld_min_m": 10.2,
+   "breite_m": 15.9,
+   "hoehe_m": 12,
+   "tiefe": 30,
+   "absatz_m": 8,
+   "glatt": 5,
+   "mind_hoehe": 8,
+   "flanke": 2,
+   "fuss": [
+    [
+     -35,
+     8
+    ],
+    [
+     -36,
+     -5
+    ],
+    [
+     -36,
+     -18
+    ],
+    [
+     -32,
+     -30
+    ],
+    [
+     -25,
+     -39
+    ],
+    [
+     -14,
+     -43
+    ],
+    [
+     -3,
+     -43
+    ],
+    [
+     8,
+     -43
+    ],
+    [
+     18,
+     -40
+    ],
+    [
+     24,
+     -36
+    ]
+   ],
+   "oben": [
+    [
+     -19,
+     5
+    ],
+    [
+     -19,
+     -3
+    ],
+    [
+     -18,
+     -10
+    ],
+    [
+     -16,
+     -18
+    ],
+    [
+     -12,
+     -23
+    ],
+    [
+     -5,
+     -26
+    ],
+    [
+     2,
+     -27
+    ],
+    [
+     9,
+     -26
+    ],
+    [
+     14,
+     -24
+    ],
+    [
+     18,
+     -20
+    ]
+   ],
+   "umriss": "von Hand",
+   "streifen": [
+    {
+     "name": "NAMAKI",
+     "bei": [
+      -36,
+      -4
+     ]
+    },
+    {
+     "name": "AMASHOKU",
+     "bei": [
+      -35,
+      -20
+     ]
+    },
+    {
+     "name": "JETSTREAM",
+     "bei": [
+      -25,
+      -38
+     ]
+    },
+    {
+     "name": "SELECTION",
+     "bei": [
+      -6,
+      -43
+     ]
+    },
+    {
+     "name": "KUMO",
+     "bei": [
+      12,
+      -42
+     ]
+    }
+   ],
+   "rund": false,
+   "suche": 4000
+  },
+  {
+   "kurz": "yaneiwa_3",
+   "name": "Yaneiwa 3. Turm",
+   "nullpunkt": [
+    286788,
+    3977048
+   ],
+   "umkreis_m": 60,
+   "recherche": "NEU_Ogawayama_Yaneiwa",
+   "netz_m": 1,
+   "feld_min_m": 10.2,
+   "breite_m": 22,
+   "hoehe_m": 12,
+   "tiefe": 36,
+   "absatz_m": 10,
+   "glatt": 5,
+   "mind_hoehe": 8,
+   "flanke": 2,
+   "fuss": [
+    [
+     -24,
+     10
+    ],
+    [
+     -26,
+     -10
+    ],
+    [
+     -27,
+     -23
+    ],
+    [
+     -22,
+     -35
+    ],
+    [
+     -13,
+     -40
+    ],
+    [
+     -3,
+     -40
+    ],
+    [
+     7,
+     -35
+    ],
+    [
+     16,
+     -27
+    ],
+    [
+     23,
+     -15
+    ],
+    [
+     29,
+     -2
+    ],
+    [
+     33,
+     10
+    ]
+   ],
+   "oben": [
+    [
+     -16,
+     10
+    ],
+    [
+     -14,
+     -5
+    ],
+    [
+     -14,
+     -15
+    ],
+    [
+     -12,
+     -21
+    ],
+    [
+     -9,
+     -23
+    ],
+    [
+     -6,
+     -21
+    ],
+    [
+     -4,
+     -15
+    ],
+    [
+     -2,
+     -7
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     5,
+     10
+    ],
+    [
+     11,
+     18
+    ]
+   ],
+   "umriss": "von Hand",
+   "streifen": [
+    {
+     "name": "JMCC",
+     "bei": [
+      -27,
+      -25
+     ]
+    },
+    {
+     "name": "KANAGAWA",
+     "bei": [
+      -14,
+      -40
+     ]
+    },
+    {
+     "name": "LEMON",
+     "bei": [
+      -1,
+      -39
+     ]
+    }
+   ],
+   "rund": false,
+   "suche": 4000,
+   "oben_plus": 2
+  },
+  {
+   "kurz": "yaneiwa_5",
+   "name": "Yaneiwa 5. Turm",
+   "nullpunkt": [
+    286645,
+    3977083
+   ],
+   "umkreis_m": 60,
+   "recherche": "NEU_Ogawayama_Yaneiwa",
+   "netz_m": 1,
+   "feld_min_m": 10.2,
+   "breite_m": 15.4,
+   "hoehe_m": 12,
+   "tiefe": 22,
+   "absatz_m": 5,
+   "glatt": 5,
+   "mind_hoehe": 8,
+   "flanke": 2,
+   "fuss": [
+    [
+     -23,
+     -5
+    ],
+    [
+     -23,
+     -14
+    ],
+    [
+     -19,
+     -22
+    ],
+    [
+     -14,
+     -29
+    ],
+    [
+     -6,
+     -33
+    ],
+    [
+     2,
+     -38
+    ],
+    [
+     6,
+     -39
+    ],
+    [
+     11,
+     -35
+    ],
+    [
+     15,
+     -28
+    ],
+    [
+     20,
+     -18
+    ],
+    [
+     21,
+     -10
+    ]
+   ],
+   "oben": [
+    [
+     -14,
+     -6
+    ],
+    [
+     -15,
+     -12
+    ],
+    [
+     -13,
+     -19
+    ],
+    [
+     -10,
+     -25
+    ],
+    [
+     -4,
+     -28
+    ],
+    [
+     1,
+     -31
+    ],
+    [
+     4,
+     -31
+    ],
+    [
+     7,
+     -28
+    ],
+    [
+     9,
+     -21
+    ],
+    [
+     12,
+     -14
+    ],
+    [
+     13,
+     -8
+    ]
+   ],
+   "umriss": "von Hand",
+   "streifen": [
+    {
+     "name": "TSUKIGATA",
+     "bei": [
+      -21,
+      -18
+     ]
+    },
+    {
+     "name": "PLASMA",
+     "bei": [
+      5,
+      -39
+     ]
+    }
+   ],
+   "suche": 4000,
+   "oben_plus": 3,
+   "rund": false
+  }
+ ],
+ "linien": {
+  "MM_NEU_YANEIWA_SELECTION": {
+   "wand": "yaneiwa_2",
+   "bei": [
+    [
+     -6,
+     -43
+    ]
+   ]
+  },
+  "MM_NEU_YANEIWA_KANAGAWA": {
+   "wand": "yaneiwa_3",
+   "bei": [
+    [
+     -14,
+     -40
+    ]
+   ]
+  },
+  "MM_NEU_YANEIWA_LEMON": {
+   "wand": "yaneiwa_3",
+   "bei": [
+    [
+     -1,
+     -39
+    ]
+   ]
+  },
+  "MM_NEU_YANEIWA_KUMO": {
+   "wand": "yaneiwa_2",
+   "bei": [
+    [
+     12,
+     -42
+    ]
+   ],
+   "bis": 0.4
+  },
+  "MM_NEU_YANEIWA_JETSTREAM": {
+   "wand": "yaneiwa_2",
+   "bei": [
+    [
+     -25,
+     -38
+    ]
+   ],
+   "bis": 0.6
+  },
+  "MM_NEU_YANEIWA_AMASHOKU": {
+   "wand": "yaneiwa_2",
+   "bei": [
+    [
+     -35,
+     -20
+    ]
+   ],
+   "bis": 0.3
+  },
+  "MM_NEU_YANEIWA_NAMAKI": {
+   "wand": "yaneiwa_2",
+   "bei": [
+    [
+     -36,
+     -4
+    ]
+   ],
+   "bis": 0.15
+  },
+  "MM_NEU_YANEIWA_JMCC": {
+   "wand": "yaneiwa_3",
+   "bei": [
+    [
+     -27,
+     -25
+    ]
+   ],
+   "bis": 0.6
+  },
+  "MM_NEU_YANEIWA_TSUKIGATA": {
+   "wand": "yaneiwa_5",
+   "bei": [
+    [
+     -21,
+     -18
+    ]
+   ]
+  },
+  "MM_NEU_YANEIWA_PLASMA": {
+   "wand": "yaneiwa_5",
+   "bei": [
+    [
+     5,
+     -39
+    ]
+   ]
+  },
+  "MM_NEU_YANEIWA_LEICHTESTER_WEG": "folgt:MM_NEU_YANEIWA_SELECTION",
+  "MM_NEU_YANEIWA_ABSTIEG": {
+   "hang": 1,
+   "fels": "yaneiwa_2",
+   "bei": [
+    [
+     -41,
+     -40
+    ],
+    [
+     -43,
+     12
+    ],
+    [
+     -6,
+     -6
+    ]
+   ],
+   "umweg": {
+    "1": [
+     [
+      -30,
+      20
+     ],
+     [
+      -12,
+      14
+     ]
+    ]
+   }
+  }
+ },
+ "offen_punkte": [
+  "Lage und Umriss der drei Türme stammen aus dem Laserscan und der Landkarte. Die Lagen der Recherche lagen bis zu rund 400 m daneben.",
+  "Der 4. und 5. Turm sind in der Landkarte benannt. Der 2. und 3. Turm sind aus der Reihenfolge der Türme erschlossen.",
+  "An welcher Stelle der Türme die einzelnen Routen beginnen, ist geschätzt. Tsukigata Hanpeita liegt an der Hauptnadel, deren Ort nicht bekannt ist, sie steht hier am 5. Turm.",
+  "Der Abstieg durch die Rinne mit dem Stahlseil ist auf der Westseite des 2. Turms gelegt, die Lage der Rinne ist geschätzt."
+ ],
+ "orte_lage": {
+  "Yaneiwa 2. Turm": {
+   "lat": 35.9137521,
+   "lon": 138.6378171,
+   "z": 1818.3
+  },
+  "Yaneiwa 3. Turm": {
+   "lat": 35.9146836,
+   "lon": 138.6370581,
+   "z": 1878.5
+  },
+  "Yaneiwa 5. Turm": {
+   "lat": 35.9146968,
+   "lon": 138.6354399,
+   "z": 1865.3
+  }
+ },
+ "bild_hell": 0.62,
+ "fels_im_bild": 0.8
+}
