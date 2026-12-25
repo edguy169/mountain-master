@@ -146,12 +146,38 @@ public static class BewegungTests
         Ist.Wahr(e2.Stuecke[0] is { Art: Stueckart.Gehen, FertigeSpur: true, Schnee: Schneestufe.Knietief }, "danach liegt eine fertige Spur"); Nahe(1.3 / 2, e2.Stunden / e.Stunden, .02, "darin geht es 1,3-mal so lang wie ohne Schnee");
     }
 
+    /// <summary>Nach einem kurzen Schauer trocknet der Fels schon wieder, bevor die acht Stunden um sind, und zwei Schauer hintereinander sind kein Dauerregen (B5).</summary>
+    [Pruefung("gegend")]
+    public static void Nach_einem_Schauer_trocknet_es_gleich_wieder()
+    {
+        var u = Unterwegs(Ort.Eiger, 1966); var v = u.Rechnung.V; var g = u.Rechnung.G; int f = Feld(g, i => g.Z[i] is > 1900 and < 2100), st = u.Welt.Schnee.Hoehenstufe(g.Z[f]), n = 0;
+        for (var t = new DateOnly(1966, 6, 1); t < new DateOnly(1984, 9, 1); t = t.AddDays(1)) for (int s = 0; s < 3; s++)
+        {
+            int nr = Wetter.TagNr(t) * 3 + s; var w = v.Schritt(st, nr); if (!w.Kurz || w.RegenMm == 0 || w.NassVon == 0 || w.NassBis > 6 || Enumerable.Range(1, 21).Any(i => v.Schritt(st, nr - i).RegenMm > 0) || v.Schritt(st, nr + 1).RegenMm > 0) continue; n++; Wetterlage Um(double h) => v.Um(f, t, s * 8 + h);
+            Ist.Gleich(0.0, Um(w.NassVon - .5).Nass, "davor trocken"); Ist.Wahr(Um(w.NassVon + .5) is { Nass: 1, Niederschlag: true }, "im Schauer ganz nass"); Ist.Wahr(!Um(w.NassBis + .5).Niederschlag, "danach regnet es nicht mehr"); double a = Um(w.NassBis + .5).Nass, b = Um(w.NassBis + 1.5).Nass, c = Um(8.5).Nass; Ist.Wahr(a < 1 && b < a && c <= b, $"und trocknet: {a:0.00}, {b:0.00}, {c:0.00}");
+        }
+        Console.WriteLine($"       {n} einzelne Schauer nachgesehen"); Ist.Wahr(n > 5, "kommt vor");
+    }
+
+    /// <summary>Die Schneegrenze für harten Firn folgt derselben Temperatur wie das Wetter, auch wo die Werte am Boden gemessen sind (FIX-7). Ohne gemessene Werte kommt dasselbe heraus wie vorher.</summary>
+    [Pruefung]
+    public static void Schneegrenze_nach_der_Temperatur_im_Wetter()
+    {
+        var w = new Wetter(MountainMaster.Tests.Welt.JahrTests.Daten["wetter"], 1);
+        foreach (var (zone, karte) in new[] { ("BERNESE_ALPS", 2900.0), ("YOSEMITE_VALLEY", 0), ("KHUMBU_MAHALANGUR_HIMAL", 5700), ("ALASKA_RANGE", 2100), ("CHALTEN_MASSIF", 1200), ("ELLSWORTH_MOUNTAINS", 0) })
+        {
+            var r = Verhaeltnisse.Schneegrenzen(karte, (h, m) => w.Monatsmittel(zone, h, m)); double soll = karte > 0 ? Enumerable.Range(1, 12).Max(m => w.Monatsmittel(zone, karte, m)) : 0; Console.WriteLine($"       {zone}: " + string.Join(", ", r.Select(x => $"{x:0}"))); if (karte > 0) Nahe(karte, r.Max(), .5, zone + ": im wärmsten Monat die der Karte");
+            for (int m = 1; m <= 12; m++) { Nahe(soll, w.Monatsmittel(zone, r[m - 1], m), .05, $"{zone}, Monat {m}: dort ist es so warm wie im Sommer an der Schneegrenze"); foreach (int h in new[] { 100, 500, 1500 }) Ist.Wahr(w.Monatsmittel(zone, r[m - 1] + h, m) < soll, "darüber ist es überall kälter"); }
+            if (w.Zone(zone).Boden is null) for (int m = 1; m <= 12; m++) Nahe(r.Max() - (Enumerable.Range(1, 12).Max(i => w.Monatsmittel(zone, 5500, i)) - w.Monatsmittel(zone, 5500, m)) / 6.5 * 1000, r[m - 1], .5, zone + ": wie vorher");
+        }
+    }
+
     [Pruefung("gegend")]
     public static void Fester_Schnee_je_Monat()
     {
         var u = Unterwegs(Ort.Eiger, 1966); var v = u.Rechnung.V; var g = u.Rechnung.G;
         Console.WriteLine("       Schneegrenze am Eiger je Monat: " + string.Join(", ", Enumerable.Range(1, 12).Select(m => $"{v.Schneegrenze(m):0}")));
-        Console.WriteLine("       im Yosemite-Tal: " + string.Join(", ", Verhaeltnisse.Schneegrenzen(9999, 37.7, MountainMaster.Tests.Welt.JahrTests.Daten["wetter"].GetProperty("temperatur")).Select(x => $"{x:0}")));
+        Console.WriteLine("       im Yosemite-Tal: " + string.Join(", ", Verhaeltnisse.Schneegrenzen(9999, (hoehe, monat) => u.Welt.Wetter.Monatsmittel("YOSEMITE_VALLEY", hoehe, monat)).Select(x => $"{x:0}")));
         Nahe(g.Schneegrenze, Enumerable.Range(1, 12).Max(v.Schneegrenze), 40, "im Sommer die Schneegrenze der Karte");
         Ist.Wahr(v.Schneegrenze(1) < v.Schneegrenze(4) && v.Schneegrenze(4) < v.Schneegrenze(7), "im Winter tiefer");
         int f = Feld(g, i => u.Rechnung.G.Boeden[g.Boden[i]] == "Geröll" && g.Z[i] is > 2300 and < 2700 && g.Fels[i] == 0 && g.Steil[i] < 40);

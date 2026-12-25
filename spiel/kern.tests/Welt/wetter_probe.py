@@ -7,7 +7,7 @@ import wetter as W
 
 START = date(1963, 1, 1); STUFEN = list(W.W['windstufen_kmh']); PH = ['gut', 'schlecht', 'sturm']
 def z(x): return int(round(x * 10))
-def text(x): return '%d|%d|%d|%d|%d|%d|%d|%d|%d' % (z(x['grad']), x['wind'], STUFEN.index(x['stufe']), z(x['gefuehlt']), x['regen_mm'], x['schnee_cm'], x['gewitter'], x['nebel'], PH.index(x['phase']))
+def text(x): return '%d|%d|%d|%d|%d|%d|%d|%d|%d|%d|%d' % (z(x['grad']), x['wind'], STUFEN.index(x['stufe']), z(x['gefuehlt']), x['regen_mm'], x['schnee_cm'], x['gewitter'], x['nebel'], PH.index(x['phase']), x['von'], x['bis'])
 def summe(l): return hashlib.sha256('\n'.join(l).encode()).hexdigest()
 ORTE = [('KHUMBU_MAHALANGUR_HIMAL', 8849), ('BALTORO_MUZTAGH', 8611), ('BERNESE_ALPS', 3967), ('CHALTEN_MASSIF', 3128), ('ALASKA_RANGE', 6190), ('YOSEMITE_VALLEY', 2300)]
 

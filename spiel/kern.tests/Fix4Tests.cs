@@ -24,7 +24,7 @@ public static class Fix4Tests
     private static Unterwegs Mit(WeltAmBerg welt, Action<JsonNode>? gefahren = null, Action<JsonNode>? bewegung = null)
     {
         JsonElement Neu(string name, Action<JsonNode>? tun) { var o = JsonNode.Parse(JahrTests.Daten[name].GetRawText())!; tun?.Invoke(o); return JsonSerializer.SerializeToElement(o); }
-        var r = new Bewegungsregeln(Neu("bewegung", bewegung), JahrTests.Daten["entscheiden_am_berg"]); var s = new Stellenrechnung(r, new Verhaeltnisse(welt, r, JahrTests.Daten["wetter"]));
+        var r = new Bewegungsregeln(Neu("bewegung", bewegung), JahrTests.Daten["entscheiden_am_berg"]); var s = new Stellenrechnung(r, new Verhaeltnisse(welt, r));
         return new Unterwegs(new Gefahrenlage(s, new Gefahrenregeln(Neu("gefahren", gefahren))), s, JahrTests.Daten["entscheiden_am_berg"]);
     }
 

@@ -8,8 +8,12 @@ public enum Phase : byte { Gut, Schlecht, Sturm }
 public enum Windstufe : byte { Windstill, Leicht, Kraeftig, Sturm, Orkan }
 
 /// <summary>Das Wetter von acht Stunden an einem Ort und in einer Höhe. Schritt 0 geht bis 8 Uhr, 1 bis 16 Uhr, 2 bis Mitternacht.</summary>
-public readonly record struct Wetterschritt(double Grad, int WindKmh, Windstufe Wind, double Gefuehlt, int RegenMm, int SchneeCm, bool Gewitter, bool Nebel, Phase Phase)
+public readonly record struct Wetterschritt(double Grad, int WindKmh, Windstufe Wind, double Gefuehlt, int RegenMm, int SchneeCm, bool Gewitter, bool Nebel, Phase Phase, byte NassVon = 0, byte NassBis = 8)
 {
+    /// <summary>Ein Schauer: Es regnet oder schneit nicht die ganzen acht Stunden, nur von <see cref="NassVon"/> bis <see cref="NassBis"/>, gezählt ab Beginn des Schritts (B5).</summary>
+    public bool Kurz => NassBis - NassVon < 8;
+    /// <summary>Dasselbe Wetter zu dieser Uhrzeit. Vor und nach einem Schauer ist es trocken. Die Gefahr durch Blitze bleibt acht Stunden.</summary>
+    public Wetterschritt Zur(double stunde) { if (!Kurz) return this; double h = stunde - Math.Floor(stunde / 8) * 8; return h >= NassVon && h < NassBis ? this : this with { RegenMm = 0, SchneeCm = 0, NassVon = 0, NassBis = 8 }; }
     /// <summary>Nebel, Regen, Schneefall oder Sturm nehmen die Sicht (P104, P303).</summary>
     public bool SchlechteSicht => Nebel || SchneeCm > 0 || RegenMm > 0 || Wind >= Windstufe.Sturm;
 }
@@ -22,6 +26,8 @@ public sealed record Wetterzone(string Id, string Lage, double Breite, double[] 
 {
     /// <summary>Gemessene Monatswerte am Boden, null wo die übliche Rechnung passt (FIX-W).</summary>
     public Bodenwerte? Boden { get; init; }
+    /// <summary>Im Monsun, je Monat: wie oft es auch in guten Phasen nachmittags oder abends leicht schneit und wie viel weniger dafür sonst auf einmal fällt, damit die Menge im Monat bleibt (W2). null, wo es keinen gibt.</summary>
+    public (double[] Chance, double[] MengeMal)? Monsun { get; init; }
 }
 
 /// <summary>Gemessene Temperatur je Monat auf einigen Höhen, von unten nach oben. TagNachtMal: Am Pol geht die Sonne nicht jeden Tag auf und unter, dort gibt es kaum einen Unterschied.</summary>
@@ -52,6 +58,7 @@ public sealed class Wetter
     private readonly double[] _windAb;
     private readonly double _nassSturm, _nassGrund, _nassMal, _schneeUnter;
     private readonly (double Von, double Bis) _cmNormal, _cmSturm;
+    private readonly double _monsunLeicht, _schauerAnteil, _tropenBis; private readonly int _schauerVon, _schauerBis; private readonly bool[] _sommer = new bool[12];
     private readonly double _nullGrad, _blitzGut, _blitzSchlecht, _nebel, _dunkelGrad;
 
     private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<Datenbestand, Wetter> _vorbilder = new();
@@ -81,6 +88,7 @@ public sealed class Wetter
         _nassSturm = n.GetProperty("in_der_sturmphase").GetDouble(); _schneeUnter = n.GetProperty("schnee_unter_grad").GetDouble();
         _nassGrund = n.GetProperty("chance_je_schritt").GetProperty("grund").GetDouble(); _nassMal = n.GetProperty("chance_je_schritt").GetProperty("niederschlag").GetDouble();
         _cmNormal = Paar(n.GetProperty("cm_schnee").GetProperty("normal")); _cmSturm = Paar(n.GetProperty("cm_schnee").GetProperty("sturm"));
+        _monsunLeicht = n.GetProperty("monsun_leicht").GetDouble(); var sch = n.GetProperty("schauer"); _schauerAnteil = sch.GetProperty("anteil").GetDouble(); _tropenBis = sch.GetProperty("tropen_bis_grad").GetDouble(); (_schauerVon, _schauerBis) = (sch.GetProperty("stunden")[0].GetInt32(), sch.GetProperty("stunden")[1].GetInt32()); foreach (var e in sch.GetProperty("sommer_monate").EnumerateArray()) _sommer[e.GetInt32() - 1] = true;
         var g = daten.GetProperty("gewitter");
         _nullGrad = g.GetProperty("null_grad_grenze_mindestens_m").GetDouble(); _blitzGut = g.GetProperty("gut").GetDouble(); _blitzSchlecht = g.GetProperty("schlecht").GetDouble();
         _nebel = daten.GetProperty("nebel_chance_bei_schlechtem_wetter_ohne_niederschlag").GetDouble();
@@ -94,7 +102,8 @@ public sealed class Wetter
             double[] Monate(string name) => p.Value.GetProperty(name).EnumerateArray().Select(e => e.GetDouble()).ToArray();
             var z = new Wetterzone(p.Name, p.Value.GetProperty("grosswetterlage").GetString()!, p.Value.GetProperty("breite").GetDouble(), Monate("fenster_tage"), Monate("niederschlag"), Monate("sturm"), Monate("wind"))
             {
-                Boden = p.Value.TryGetProperty("boden", out var bo) ? new Bodenwerte(bo.GetProperty("hoehen").EnumerateArray().Select(e => e.GetDouble()).ToArray(), bo.GetProperty("grad").EnumerateArray().Select(g => g.EnumerateArray().Select(e => e.GetDouble()).ToArray()).ToArray(), bo.GetProperty("tag_nacht_mal").GetDouble()) : null
+                Boden = p.Value.TryGetProperty("boden", out var bo) ? new Bodenwerte(bo.GetProperty("hoehen").EnumerateArray().Select(e => e.GetDouble()).ToArray(), bo.GetProperty("grad").EnumerateArray().Select(g => g.EnumerateArray().Select(e => e.GetDouble()).ToArray()).ToArray(), bo.GetProperty("tag_nacht_mal").GetDouble()) : null,
+                Monsun = p.Value.TryGetProperty("monsun", out var mo) ? (mo.GetProperty("chance").EnumerateArray().Select(e => e.GetDouble()).ToArray(), mo.GetProperty("menge_mal").EnumerateArray().Select(e => e.GetDouble()).ToArray()) : null
             };
             _zonen.Add(z.Id, z);
             if (!_lagen.TryGetValue(z.Lage, out var l)) _lagen.Add(z.Lage, l = new Lage(this, z.Lage));
@@ -241,6 +250,7 @@ public sealed class Wetter
         var (lo, hi) = _windMal[(int)ph.Art];
         double v = (8 + 8 * km) * (.15 + 1.5 * Math.Pow(z.Wind[m], 1.5)) * (lo + (hi - lo) * ph.Staerke) * (1 + r.Uniform(-1, 1) * _windZufall);
         bool nass = !gut && r.Random() < (ph.Art == Phase.Sturm ? _nassSturm : _nassGrund + _nassMal * z.Niederschlag[m]);
+        bool leicht = gut && schritt > 0 && z.Monsun is { } mo && mo.Chance[m] > 0 && r.Random() < mo.Chance[m];         // im Monsun schneit es auch in guten Phasen fast jeden Nachmittag kurz (W2)
         bool warm = t + 6.5 * (km - _nullGrad / 1000) > 0;
         bool blitz = schritt > 0 && warm && r.Random() < (gut ? _blitzGut : _blitzSchlecht) * z.Niederschlag[m];
         nass |= blitz;
@@ -248,15 +258,27 @@ public sealed class Wetter
         if (nass)
         {
             var (ca, cb) = ph.Art == Phase.Sturm || blitz ? _cmSturm : _cmNormal;
-            a = r.Uniform(ca, cb) * (.3 + .8 * z.Niederschlag[m]);
+            a = r.Uniform(ca, cb) * (.3 + .8 * z.Niederschlag[m]) * (z.Monsun?.MengeMal[m] ?? 1);
         }
+        else if (leicht) { a = _monsunLeicht; nass = true; }
         bool nebel = !gut && !nass && r.Random() < _nebel;
         int menge = (int)Math.Round(a, MidpointRounding.ToEven);
-        return new Wetterschritt(AufZehntel(t), (int)Math.Round(v, MidpointRounding.ToEven), Stufe(v), AufZehntel(Gefuehlt(t, v)), nass && t >= _schneeUnter ? menge : 0, nass && t < _schneeUnter ? menge : 0, blitz, nebel, ph.Art);
+        int regen = nass && t >= _schneeUnter ? menge : 0; var (von, bis) = leicht || regen > 0 ? Schauer(z, m, ph.Art, blitz || leicht, ref r) : (0, 8);
+        return new Wetterschritt(AufZehntel(t), (int)Math.Round(v, MidpointRounding.ToEven), Stufe(v), AufZehntel(Gefuehlt(t, v)), regen, nass && t < _schneeUnter ? menge : 0, blitz, nebel, ph.Art, (byte)von, (byte)bis);
+    }
+
+    /// <summary>
+    /// Von wann bis wann es in diesen acht Stunden regnet (B5). Ein Teil des Regens im Sommer dauert nur zwei bis drei Stunden, ebenso Gewitterregen und die leichten Niederschläge im Monsun. Die Menge ist dieselbe.
+    /// ANNAHME (FIX-7, Frage): die Hälfte, Sommer sind die drei wärmsten Monate, in den Tropen ist immer Sommer, und in einer Sturmphase regnet es durch.
+    /// </summary>
+    private (int Von, int Bis) Schauer(Wetterzone z, int m, Phase art, bool immer, ref Wurfreihe r)
+    {
+        double p = immer ? 1 : art != Phase.Sturm && (Math.Abs(z.Breite) < _tropenBis || _sommer[z.Breite >= 0 ? m : (m + 6) % 12]) ? _schauerAnteil : 0; if (p == 0) return (0, 8);
+        double x = r.Random(); if (x >= p) return (0, 8); double y = x / p * (_schauerBis - _schauerVon + 1); int dauer = _schauerVon + (int)y, von = (int)((y - (int)y) * (9 - dauer)); return (von, von + dauer);
     }
 
     /// <summary>Das Wetter zu einer Uhrzeit.</summary>
-    public Wetterschritt Um(string zone, double hoehe, DateOnly tag, double stunde) => Schritt(zone, hoehe, tag, stunde < 8 ? 0 : stunde < 16 ? 1 : 2);
+    public Wetterschritt Um(string zone, double hoehe, DateOnly tag, double stunde) => Schritt(zone, hoehe, tag, stunde < 8 ? 0 : stunde < 16 ? 1 : 2).Zur(stunde);
 
     /// <summary>Die drei Schritte eines Tages.</summary>
     public Wetterschritt[] Tag(string zone, double hoehe, DateOnly tag) => new[] { Schritt(zone, hoehe, tag, 0), Schritt(zone, hoehe, tag, 1), Schritt(zone, hoehe, tag, 2) };
@@ -268,6 +290,8 @@ public sealed class Wetter
     /// Temperatur im Mittel an diesem Tag. Über Eis und in engen kalten Tälern liegt die kälteste Luft am Boden, dort gelten die gemessenen Monatswerte der Zone, dazwischen gleichmäßig.
     /// Ragt ein Berg darüber hinaus, geht es auf 1.000 m in die übliche Rechnung über (P302, FIX-W).
     /// </summary>
+    /// <param name="monat">Mitte des Monats, 1 bis 12.</param>
+    public double Monatsmittel(string zone, double hoehe, int monat) => Grundtemperatur(_zonen[zone], hoehe, new DateOnly(2001, monat, 15));
     private double Grundtemperatur(Wetterzone z, double hoehe, DateOnly tag)
     {
         if (z.Boden is not { } b || hoehe >= b.Hoehen[^1] + _bodenUebergang) return Auf5500(z.Breite, tag) + _je1000 * (hoehe / 1000 - 5.5);

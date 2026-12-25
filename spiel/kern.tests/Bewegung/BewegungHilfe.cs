@@ -23,7 +23,7 @@ internal static class BewegungHilfe
     /// <summary>Dasselbe, aber in den Routen steckt noch nichts.</summary>
     public static Unterwegs OhneHaken(string gegend, int jahr, long saat = 1)
     {
-        var welt = Welt(gegend, jahr, saat); var s = new Stellenrechnung(Regeln, new Verhaeltnisse(welt, Regeln, JahrTests.Daten["wetter"]));
+        var welt = Welt(gegend, jahr, saat); var s = new Stellenrechnung(Regeln, new Verhaeltnisse(welt, Regeln));
         return new Unterwegs(new Gefahrenlage(s, Gefahren), s, JahrTests.Daten["entscheiden_am_berg"]);
     }
 

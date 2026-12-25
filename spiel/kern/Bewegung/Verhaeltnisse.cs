@@ -1,4 +1,3 @@
-using System.Text.Json;
 using MountainMaster.Kern.Welt;
 
 namespace MountainMaster.Kern.Bewegung;
@@ -32,31 +31,35 @@ public sealed class Verhaeltnisse
     private readonly Eisanteilregeln _eisanteil;
     private readonly Dictionary<(int Stufe, int Tag), double> _eislage = new();
     private readonly double _festBis, _harsch;
-    private readonly Dictionary<(int Stufe, int Schritt), (Wetterschritt W, double Nass, bool Vereist)> _wetter = new();
+    private readonly Dictionary<(int Stufe, int Schritt), Naesse> _wetter = new();
+    /// <summary>Wie nass der Fels nach einem Schritt ist. Rest: Stunden, bis er trocken ist, Ganz: so lange dauert es von ganz nass. Nach einem Schauer gilt Rest ab dem Ende des Schauers, davor steht der Fels noch wie am Ende des Schritts davor.</summary>
+    private readonly record struct Naesse(Wetterschritt W, double Rest, double Ganz, bool Vereist, double DavorNass, bool DavorVereist);
     private readonly Dictionary<(int Stufe, int Schritt), Wetterschritt> _roh = new();
     private readonly double[] _grenze;
     private Schneelage? _lage;
     private int _lageTag = -1, _lageAbgaenge, _lageJetzt; private double _lageStunde = -1;
     private readonly object _schloss = new();
 
-    public Verhaeltnisse(WeltAmBerg welt, Bewegungsregeln regeln, JsonElement wetter)
+    public Verhaeltnisse(WeltAmBerg welt, Bewegungsregeln regeln)
     {
         Welt = welt; _nass = regeln.Nass; _eisanteil = regeln.Eisanteil; _festBis = regeln.FesterSchneeBisGrad; _harsch = regeln.Punkte.BruchharschStunden;
-        _grenze = Schneegrenzen(welt.Gelaende.Schneegrenze, welt.Wetter.Zone(welt.Zone).Breite, wetter.GetProperty("temperatur"));
+        _grenze = Schneegrenzen(welt.Gelaende.Schneegrenze, (hoehe, monat) => welt.Wetter.Monatsmittel(welt.Zone, hoehe, monat));
     }
 
     // ---- Fester Schnee --------------------------------------------------------------------------------------------------------------------
 
     /// <summary>
-    /// ANNAHME (Auftrag S3): Schneegrenze je Monat. Im wärmsten Monat die der Karte, sonst so viel tiefer, wie es in dem Monat kälter ist. Kennt die Karte keine, liegt sie im wärmsten Monat auf der Nullgradgrenze.
+    /// ANNAHME (Auftrag S3): Schneegrenze je Monat. Im wärmsten Monat die der Karte, sonst dort, wo es in dem Monat genauso warm ist, also tiefer. Es gilt dieselbe Temperatur wie im Wetter, auch die am Boden gemessene (P302, FIX-W). Kennt die Karte keine, liegt sie im wärmsten Monat auf der Nullgradgrenze.
     /// </summary>
-    public static double[] Schneegrenzen(double karte, double breite, JsonElement temperatur)
+    /// <param name="grad">Mittlere Temperatur auf dieser Höhe in der Mitte dieses Monats.</param>
+    public static double[] Schneegrenzen(double karte, Func<double, int, double> grad)
     {
-        var a = temperatur.GetProperty("auf_5500_m").EnumerateArray().Select(e => (B: e[0].GetDouble(), Mittel: e[1].GetDouble(), Hub: e[2].GetDouble())).ToArray();
-        double mittel = Tabelle.Zwischen(a.Select(x => x.B).ToArray(), a.Select(x => x.Mittel).ToArray(), breite), hub = Tabelle.Zwischen(a.Select(x => x.B).ToArray(), a.Select(x => x.Hub).ToArray(), breite), je = -temperatur.GetProperty("je_1000_m").GetDouble();
-        var grad = Enumerable.Range(1, 12).Select(m => mittel + hub * Math.Cos(2 * Math.PI * (new DateOnly(2001, m, 15).DayOfYear - (breite >= 0 ? 206 : 25)) / 365)).ToArray();
-        double warm = grad.Max(), oben = karte is > 0 and < 9000 ? karte : 5500 + warm / je * 1000;
-        return grad.Select(g => oben - (warm - g) / je * 1000).ToArray();
+        const double ganzOben = 9000, tiefste = -5000, schritt = 50; double Hoehe(int m, double g)
+        {
+            // Von oben her suchen: Über Eis kann es am Boden wieder kälter werden, fester Schnee beginnt dort, wo es zum ersten Mal so warm ist
+            double h = ganzOben; if (grad(h, m) >= g) return h; while (h > tiefste && grad(h - schritt, m) < g) h -= schritt; double unten = h - schritt; for (int i = 0; i < 30; i++) { double mitte = (unten + h) / 2; if (grad(mitte, m) >= g) unten = mitte; else h = mitte; } return h;
+        }
+        bool kennt = karte is > 0 and < ganzOben; double grenze = kennt ? Enumerable.Range(1, 12).Max(m => grad(karte, m)) : 0; var r = Enumerable.Range(1, 12).Select(m => Hoehe(m, grenze)).ToArray(); return kennt ? r.Select(h => Math.Min(h, karte)).ToArray() : r;
     }
     public double Schneegrenze(int monat) => _grenze[monat - 1];
 
@@ -118,14 +121,19 @@ public sealed class Verhaeltnisse
         return _roh[(stufe, schritt)] = Welt.Wetter.Schritt(Welt.Zone, Welt.Schnee.Mitte(stufe), Wetter.Weltbeginn.AddDays(s / 3), s % 3);
     }
 
-    private (Wetterschritt W, double Nass, bool Vereist) An(int stufe, int schritt)
+    private Naesse An(int stufe, int schritt)
     {
         if (_wetter.TryGetValue((stufe, schritt), out var x)) return x;
-        double nass = 0, dauer = 1, eis = 0; int regen = 0;       // Stunden, bis der Fels trocken und das Eis weg ist
+        double nass = 0, dauer = 1, eis = 0, davor = 0; bool davorEis = false; int regen = 0;       // Stunden, bis der Fels trocken und das Eis weg ist
         for (int s = schritt - _nass.RueckblickTage * 3; s <= schritt; s++)
         {
-            var w = Roh(stufe, s);
-            if (w.RegenMm > 0)
+            var w = Roh(stufe, s); if (s == schritt) (davor, davorEis) = (nass / dauer, eis > 0);
+            if (w.RegenMm > 0 && w.Kurz)
+            {
+                // Ein kurzer Schauer zählt nicht als Dauerregen, und danach trocknet es schon wieder
+                regen = 0; if (nass < _nass.Schauer) dauer = nass = _nass.Schauer; eis = 0; if (s < schritt) nass = Math.Max(0, nass - (8 - w.NassBis) / (w.Phase == Phase.Gut ? 1 : _nass.WolkenMal));
+            }
+            else if (w.RegenMm > 0)
             {
                 regen++;
                 dauer = nass = regen >= _nass.DauerregenAb ? _nass.Dauerregen : _nass.Schauer;
@@ -141,7 +149,7 @@ public sealed class Verhaeltnisse
             }
         }
         if (_wetter.Count >= Hoechstens) _wetter.Clear();
-        return _wetter[(stufe, schritt)] = (Roh(stufe, schritt), nass / dauer, eis > 0);
+        return _wetter[(stufe, schritt)] = new(Roh(stufe, schritt), nass, dauer, eis > 0, davor, davorEis);
     }
 
     /// <summary>Wetter und Licht an diesem Feld. Die Uhrzeit darf über 24 hinausgehen.</summary>
@@ -150,7 +158,9 @@ public sealed class Verhaeltnisse
     private Wetterlage AufHoehe(int stufe, DateOnly tag, double uhr)
     {
         (tag, uhr) = Zeit(tag, uhr);
-        var (w, nass, vereist) = An(stufe, Wetter.TagNr(tag) * 3 + (uhr < 8 ? 0 : uhr < 16 ? 1 : 2));
+        var a = An(stufe, Wetter.TagNr(tag) * 3 + (uhr < 8 ? 0 : uhr < 16 ? 1 : 2)); var w = a.W; double nass = a.Rest / a.Ganz; bool vereist = a.Vereist;
+        if (w.Kurz && w.RegenMm > 0) { int h = (int)uhr % 8; /* auf ganze Stunden, so rechnet auch der Fernblick */ if (h < w.NassVon) (nass, vereist) = (a.DavorNass, a.DavorVereist); else nass = h < w.NassBis ? 1 : Math.Max(0, a.Rest - (h + 1 - w.NassBis) / (w.Phase == Phase.Gut ? 1 : _nass.WolkenMal)) / a.Ganz; }
+        w = w.Zur(uhr);
         return new Wetterlage(w.Grad, w.Wind, w.Gewitter, w.Nebel, w.RegenMm > 0 || w.SchneeCm > 0, Welt.Wetter.Hell(Welt.Zone, tag) is not var (von, bis) || uhr < von || uhr >= bis, nass, vereist);
     }
 

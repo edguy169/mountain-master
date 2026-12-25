@@ -41,7 +41,7 @@ public sealed partial class Unterwegs
     /// <summary>Die Rechnung für eine Stelle samt den Haken, die schon stecken.</summary>
     public static Stellenrechnung Rechne(Datenbestand daten, WeltAmBerg welt, Bewegungsregeln r)
     {
-        var ohne = new Stellenrechnung(r, new Verhaeltnisse(welt, r, daten["wetter"]));
+        var ohne = new Stellenrechnung(r, new Verhaeltnisse(welt, r));
         return new Stellenrechnung(r, ohne.V) { Stecken = new Steckend(welt.Gelaende, new Steckregeln(daten["haken"], daten["wie_viel_los"]), r, welt.Ausruestung, ohne.Risse, welt.Jahr.Jahr) };
     }
 

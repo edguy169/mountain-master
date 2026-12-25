@@ -20,7 +20,7 @@ public sealed class WetterProbe : IProbe
     private static string Text(Wetterschritt x)
     {
         static int Z(double v) => (int)Math.Round(v * 10, MidpointRounding.ToEven);
-        return $"{Z(x.Grad)}|{x.WindKmh}|{(int)x.Wind}|{Z(x.Gefuehlt)}|{x.RegenMm}|{x.SchneeCm}|{(x.Gewitter ? 1 : 0)}|{(x.Nebel ? 1 : 0)}|{(int)x.Phase}";
+        return $"{Z(x.Grad)}|{x.WindKmh}|{(int)x.Wind}|{Z(x.Gefuehlt)}|{x.RegenMm}|{x.SchneeCm}|{(x.Gewitter ? 1 : 0)}|{(x.Nebel ? 1 : 0)}|{(int)x.Phase}|{x.NassVon}|{x.NassBis}";
     }
 
     private static string Summe(IEnumerable<string> l) => Convert.ToHexStringLower(SHA256.HashData(Encoding.UTF8.GetBytes(string.Join("\n", l))));

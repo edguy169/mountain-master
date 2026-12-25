@@ -16,7 +16,7 @@ public static class SicherungTests
     /// <summary>Unterwegs ohne Gefahren von außen, damit nur Klettern und Stürze zählen.</summary>
     private static Unterwegs NurKlettern(string gegend, int jahr)
     {
-        var welt = BewegungHilfe.Welt(gegend, jahr, 1); var r = new Stellenrechnung(Regeln, new Verhaeltnisse(welt, Regeln, JahrTests.Daten["wetter"]));
+        var welt = BewegungHilfe.Welt(gegend, jahr, 1); var r = new Stellenrechnung(Regeln, new Verhaeltnisse(welt, Regeln));
         return new Unterwegs(new Gefahrenlage(r, Ruhig), r, JahrTests.Daten["entscheiden_am_berg"]);
     }
 

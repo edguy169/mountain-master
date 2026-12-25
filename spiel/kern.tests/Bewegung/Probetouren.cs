@@ -45,7 +45,7 @@ public static class Probetouren
     public static Ergebnis_ Lauf(Tour t, int nr, bool gefahren, Vorlagenstufe? stufe = null, bool haken = true, TextWriter? spur = null, bool steckende = true, Unterwegs? gemeinsam = null, DateOnly? abTag = null, double hoechstens = double.PositiveInfinity)
     {
         var welt = gemeinsam?.Welt ?? BewegungHilfe.Welt(t.Gegend, t.Jahr, 7000 + nr); var r = BewegungHilfe.Regeln; var w = new Zufall($"tour|{t.Name}|{nr}|{gefahren}");
-        var rechnung = gemeinsam?.Rechnung ?? (steckende ? Unterwegs.Rechne(JahrTests.Daten, welt, r) : new Stellenrechnung(r, new Verhaeltnisse(welt, r, JahrTests.Daten["wetter"])));
+        var rechnung = gemeinsam?.Rechnung ?? (steckende ? Unterwegs.Rechne(JahrTests.Daten, welt, r) : new Stellenrechnung(r, new Verhaeltnisse(welt, r)));
         var u = gemeinsam ?? new Unterwegs(new Gefahrenlage(rechnung, gefahren ? BewegungHilfe.Gefahren : new Gefahrenregeln(Ruhig.Value)), rechnung, JahrTests.Daten["entscheiden_am_berg"]);
         var g = welt.Gelaende; var k = KoerperHilfe.Regeln;
         var werte = new Vorlage(t.Wer, stufe ?? t.Stufe).Werte();

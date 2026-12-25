@@ -26,6 +26,13 @@ def grundtemperatur(z,hoehe,tag):
     j=next(j for j in range(len(H)) if H[j+1]>hoehe);u=g(j);return u+(g(j+1)-u)*((hoehe-H[j])/(H[j+1]-H[j]))
 def gefuehlt(t,v):return t if v<5 or t>10 else 13.12+.6215*t-11.37*v**.16+.3965*t*v**.16
 def stufe(v):return [n for n,g in W['windstufen_kmh'].items() if v>=g][-1]
+def schauer(z,m,art,blitz,leicht,regen,r):
+    """Von wann bis wann es in diesen acht Stunden regnet (B5). Ein Teil des Regens im Sommer dauert nur zwei bis drei Stunden, ebenso Gewitterregen und die leichten Niederschläge im Monsun. Die Menge ist dieselbe."""
+    S=W['niederschlag']['schauer'];b=z['breite'];sommer=abs(b)<S['tropen_bis_grad'] or (m if b>=0 else (m+6)%12)+1 in S['sommer_monate'];p=1 if leicht or blitz else S['anteil'] if sommer and art!='sturm' else 0
+    if p==0:return 0,8
+    x=r.random()
+    if x>=p:return 0,8
+    lo,hi=S['stunden'];y=x/p*(hi-lo+1);d=lo+int(y);v=int((y-int(y))*(9-d));return v,v+d
 def schritt(zone,hoehe,tag,s,ph,r):
     """Wetter von acht Stunden. s: 0 Nacht bis 8 Uhr, 1 Tag bis 16 Uhr, 2 Abend bis Mitternacht. ph: Phase. r: Zufall nur für diese Zone und diesen Schritt."""
     z=Z[zone];m=tag.month-1;_,_,art,st,dt=ph;T=W['temperatur'];N=W['niederschlag'];V=W['wind_kmh'];km=hoehe/1000
@@ -33,10 +40,12 @@ def schritt(zone,hoehe,tag,s,ph,r):
     t=grundtemperatur(z,hoehe,tag)+dt+(-am,am,0)[s]
     lo,hi=V[art];v=(8+8*km)*(.15+1.5*z['wind'][m]**1.5)*(lo+(hi-lo)*st)*(1+r.uniform(-1,1)*V['zufall_je_schritt'])
     nass=art!='gut' and r.random()<(N['in_der_sturmphase'] if art=='sturm' else N['chance_je_schritt']['grund']+N['chance_je_schritt']['niederschlag']*z['niederschlag'][m])
+    mo=z.get('monsun');leicht=art=='gut' and s>0 and mo is not None and mo['chance'][m]>0 and r.random()<mo['chance'][m]        # im Monsun schneit es auch in guten Phasen fast jeden Nachmittag kurz (W2)
     warm=t+6.5*(km-W['gewitter']['null_grad_grenze_mindestens_m']/1000)>0;blitz=s>0 and warm and r.random()<W['gewitter']['gut' if art=='gut' else 'schlecht']*z['niederschlag'][m];nass=nass or blitz
-    a=r.uniform(*N['cm_schnee']['sturm' if art=='sturm' or blitz else 'normal'])*(.3+.8*z['niederschlag'][m]) if nass else 0
+    a=r.uniform(*N['cm_schnee']['sturm' if art=='sturm' or blitz else 'normal'])*(.3+.8*z['niederschlag'][m])*(mo['menge_mal'][m] if mo else 1) if nass else N['monsun_leicht'] if leicht else 0;nass=nass or leicht
     nebel=art!='gut' and not nass and r.random()<W['nebel_chance_bei_schlechtem_wetter_ohne_niederschlag']
-    return dict(grad=round(t,1),wind=round(v),stufe=stufe(v),gefuehlt=round(gefuehlt(t,v),1),regen_mm=round(a) if nass and t>=N['schnee_unter_grad'] else 0,schnee_cm=round(a) if nass and t<N['schnee_unter_grad'] else 0,gewitter=blitz,nebel=nebel,phase=art)
+    regen=round(a) if nass and t>=N['schnee_unter_grad'] else 0;von,bis=schauer(z,m,art,blitz,leicht,regen,r) if leicht or regen else (0,8)
+    return dict(grad=round(t,1),wind=round(v),stufe=stufe(v),gefuehlt=round(gefuehlt(t,v),1),regen_mm=regen,schnee_cm=round(a) if nass and t<N['schnee_unter_grad'] else 0,gewitter=blitz,nebel=nebel,phase=art,von=von,bis=bis)
 def verlauf(zone,hoehe,start,tage,saat=1):
     P=phasen(Z[zone]['grosswetterlage'],saat,start,tage);i=0;R=[]
     for d in range(tage):

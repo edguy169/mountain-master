@@ -227,6 +227,33 @@ public static class WetterTests
         Ist.Wahr(winter > 4 && winter < 9, $"im Winter {winter:0.0}, am Jungfraujoch gemessen 6,5");
     }
 
+    /// <summary>Im Monsun gibt es in Nepal fast jeden Tag Niederschlag, in Kathmandu im Juli an 96 % der Tage. Die Menge im Monat ist dieselbe wie ohne die neue Regel, und außerhalb des Monsuns ändert sich nichts (W2).</summary>
+    [Pruefung]
+    public static void Im_Monsun_schneit_es_in_Nepal_fast_jeden_Tag()
+    {
+        var ohne = System.Text.Json.Nodes.JsonNode.Parse(JahrTests.Daten["wetter"].GetRawText())!; foreach (var z in ohne["zonen"]!.AsObject()) z.Value!.AsObject().Remove("monsun"); var alt = System.Text.Json.JsonSerializer.SerializeToElement(ohne);
+        (double Tage, double Menge) Juli(System.Text.Json.JsonElement d, string zone, int monat) { int n = 0, nass = 0; double summe = 0; for (int s = 1; s <= 4; s++) { var w = new Wetter(d, s); for (int j = 1963; j < 1975; j++) for (var t = new DateOnly(j, monat, 1); t.Month == monat; t = t.AddDays(1)) { double x = w.Tag(zone, 6500, t).Sum(q => q.RegenMm + q.SchneeCm); n++; summe += x; if (x > 0) nass++; } } return ((double)nass / n, summe / n * 30); }
+        foreach (string zone in new[] { Everest, "ANNAPURNA_HIMAL", "KANGCHENJUNGA_HIMAL" })
+        {
+            var neu = Juli(JahrTests.Daten["wetter"], zone, 7); var vor = Juli(alt, zone, 7); Console.WriteLine($"       {zone} im Juli: an {vor.Tage:P0} der Tage {vor.Menge:0} cm, jetzt an {neu.Tage:P0} {neu.Menge:0} cm");
+            Ist.Wahr(neu.Tage is > .92 and < .99, $"{zone}: Niederschlag an {neu.Tage:P0} der Tage"); Ist.Wahr(Math.Abs(neu.Menge / vor.Menge - 1) < .05, $"{zone}: {neu.Menge:0} statt {vor.Menge:0} cm"); Ist.Gleich(Juli(alt, zone, 4), Juli(JahrTests.Daten["wetter"], zone, 4), "im April wie vorher"); Ist.Gleich(Juli(alt, zone, 10), Juli(JahrTests.Daten["wetter"], zone, 10), "im Oktober auch");
+        }
+        var e = Neu(); int gut = 0, trocken = 0; for (var t = new DateOnly(1966, 7, 1); t.Month < 9; t = t.AddDays(1)) if (Enumerable.Range(0, 3).All(s => e.PhaseAn(Everest, t, s).Art == Phase.Gut)) { gut++; if (e.Schritt(Everest, 6500, t, 0).SchneeCm == 0) trocken++; } Ist.Wahr(gut > 5 && gut == trocken, "in guten Phasen ist die Nacht bis 8 Uhr trocken");
+    }
+
+    /// <summary>Im Sommer dauert ein Teil des Regens nur zwei bis drei Stunden. Davor und danach ist es trocken, die Menge und die Regentage bleiben (B5).</summary>
+    [Pruefung]
+    public static void Kurze_Schauer_im_Sommer()
+    {
+        var w = Neu(); int kurz = 0, lang = 0, winter = 0, gewitter = 0; for (int j = 1963; j < 1983; j++) for (var t = new DateOnly(j, 1, 1); t.Year == j; t = t.AddDays(1)) for (int s = 0; s < 3; s++)
+        {
+            var x = w.Schritt(Eiger, 2000, t, s); if (x.RegenMm == 0) { Ist.Wahr(!x.Kurz, "Schauer nur, wo es regnet"); continue; } if (x.Gewitter) { gewitter++; Ist.Wahr(x.Kurz, "Gewitterregen ist immer kurz"); } else if (t.Month is >= 6 and <= 8) { if (x.Kurz) kurz++; else lang++; if (x.Kurz) Ist.Wahr(x.Phase != Phase.Sturm, "im Sturm regnet es durch"); } else if (x.Kurz) winter++; if (!x.Kurz) continue;
+            Ist.Wahr(x.NassBis - x.NassVon is 2 or 3 && x.NassBis <= 8, $"{x.NassBis - x.NassVon} Stunden"); int nass = Enumerable.Range(0, 8).Count(h => w.Um(Eiger, 2000, t, s * 8 + h + .5).RegenMm > 0); Ist.Gleich(x.NassBis - x.NassVon, nass, "nur so lange regnet es"); Ist.Gleich(x.RegenMm, w.Um(Eiger, 2000, t, s * 8 + x.NassVon).RegenMm, "mit derselben Menge");
+            for (int h = 0; h < 8; h++) Ist.Gleich(h >= x.NassVon && h < x.NassBis, Umgebung.Aus(w, Eiger, 2000, t, s * 8 + h + .5).Himmel == Himmel.Regen, "und nur dann wird man nass");
+        }
+        Console.WriteLine($"       Eiger auf 2.000 m, Juni bis August ohne Gewitter: {kurz} kurze Schauer, {lang} mal acht Stunden, dazu {gewitter} Gewitterregen"); Ist.Wahr(Math.Abs((double)kurz / (kurz + lang) - .48) < .06, "rund die Hälfte"); Ist.Gleich(0, winter, "im Herbst, Winter und Frühling nur bei Gewitter");
+    }
+
     [Pruefung]
     public static void Runden_wie_Python()
     {

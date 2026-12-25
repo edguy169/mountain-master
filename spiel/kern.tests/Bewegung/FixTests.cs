@@ -128,7 +128,7 @@ public static class FixTests
     [Pruefung("gegend")]
     public static void C3_Dauer_im_Mittel()
     {
-        var welt = BewegungHilfe.Welt(Ort.Eiger, 1966, 1); var rechne = new Stellenrechnung(Regeln, new Verhaeltnisse(welt, Regeln, JahrTests.Daten["wetter"])); var u = new Unterwegs(new Gefahrenlage(rechne, Probetouren.OhneGefahren), rechne, JahrTests.Daten["entscheiden_am_berg"]);
+        var welt = BewegungHilfe.Welt(Ort.Eiger, 1966, 1); var rechne = new Stellenrechnung(Regeln, new Verhaeltnisse(welt, Regeln)); var u = new Unterwegs(new Gefahrenlage(rechne, Probetouren.OhneGefahren), rechne, JahrTests.Daten["entscheiden_am_berg"]);
         var g = u.Rechnung.G; var j = u.Welt.Jahr; var wurf = new Zufall("dauer"); int f = Feld(g, i => g.Fels[i] == 6 && g.Eis[i] == 0 && g.Haken[i] == 2 && g.Fest[i] == 1 && g.Grat[i] == 0); var st = An(g, f);
         var (tag, uhr) = Zeit(u.Rechnung.V, f, Heil, 1966, 9, 10, new[] { 11.0 });
         foreach (var (wie, wer) in new[] { (new Vorgehen(), Zwei(4, j)), (new Vorgehen { Seil = Seilart.OhneSeil }, Zwei(4, j)), (new Vorgehen { Seil = Seilart.OhneSeil }, new[] { Mensch(5, j) }), (new Vorgehen { Seil = Seilart.Gleichzeitig }, Zwei(5, j)) })
@@ -352,7 +352,7 @@ public static class FixTests
     [Pruefung("gegend")]
     public static void K10_Etwas_faellt_herunter()
     {
-        var welt = BewegungHilfe.Welt(Ort.Eiger, 1966, 1); var rechne = new Stellenrechnung(Regeln, new Verhaeltnisse(welt, Regeln, JahrTests.Daten["wetter"])); var u = new Unterwegs(new Gefahrenlage(rechne, Probetouren.OhneGefahren), rechne, JahrTests.Daten["entscheiden_am_berg"]); var g = rechne.G; var j = u.Welt.Jahr; var w = new Zufall("verliert");
+        var welt = BewegungHilfe.Welt(Ort.Eiger, 1966, 1); var rechne = new Stellenrechnung(Regeln, new Verhaeltnisse(welt, Regeln)); var u = new Unterwegs(new Gefahrenlage(rechne, Probetouren.OhneGefahren), rechne, JahrTests.Daten["entscheiden_am_berg"]); var g = rechne.G; var j = u.Welt.Jahr; var w = new Zufall("verliert");
         int fels = Feld(g, i => g.Fels[i] == 8 && g.Eis[i] == 0 && g.Haken[i] == 2), eis = Feld(g, i => g.Eis[i] == 4 && g.Fels[i] == 0); const int n = 20000;
         (Dictionary<string, int> Was, int Fehl) Zaehle(int feld, int koennen, params (string, double)[] stand)
         {
@@ -449,7 +449,7 @@ public static class FixTests
     [Pruefung("gegend")]
     public static void Luecke_UnterwegsWurf_das_Seil_leidet_im_Sturz()
     {
-        var welt = BewegungHilfe.Welt(Ort.Eiger, 1966, 1); var rechne = new Stellenrechnung(Regeln, new Verhaeltnisse(welt, Regeln, JahrTests.Daten["wetter"])); var u = new Unterwegs(new Gefahrenlage(rechne, Probetouren.OhneGefahren), rechne, JahrTests.Daten["entscheiden_am_berg"]); var g = rechne.G; var j = u.Welt.Jahr; int f = Feld(g, i => g.Fels[i] == 8 && g.Eis[i] == 0 && g.Haken[i] == 2); var (tag, uhr) = Zeit(rechne.V, f, Heil, 1966, 6, 10, new[] { 11.0 }); var leute = Zwei(5, j); var st = An(g, f); var w = new Zufall("leidet"); int gehalten = 0, leidet = 0;
+        var welt = BewegungHilfe.Welt(Ort.Eiger, 1966, 1); var rechne = new Stellenrechnung(Regeln, new Verhaeltnisse(welt, Regeln)); var u = new Unterwegs(new Gefahrenlage(rechne, Probetouren.OhneGefahren), rechne, JahrTests.Daten["entscheiden_am_berg"]); var g = rechne.G; var j = u.Welt.Jahr; int f = Feld(g, i => g.Fels[i] == 8 && g.Eis[i] == 0 && g.Haken[i] == 2); var (tag, uhr) = Zeit(rechne.V, f, Heil, 1966, 6, 10, new[] { 11.0 }); var leute = Zwei(5, j); var st = An(g, f); var w = new Zufall("leidet"); int gehalten = 0, leidet = 0;
         for (int i = 0; i < 60000; i++) { Heile(leute, j); var e = u.Versuche(leute, st, new Vorgehen(), tag, uhr, w); if (!e.Stuecke.Any(s => s.Sturz is { Gehalten: true }) || e.Stuecke.Any(s => s.Sturz is { Gehalten: false })) { Ist.Wahr(leute.All(l => l.Ausstattung[Teil.Seil]?.Zustand == Geraetezustand.Gut), "ohne Sturz bleibt es gut"); continue; } gehalten++; if (leute.Any(l => l.Ausstattung[Teil.Seil]?.Zustand != Geraetezustand.Gut)) leidet++; }
         Ist.Wahr(gehalten > 1000, "genug Stürze"); Nahe(Regeln.Sichern.SeilLeidet, leidet / (double)gehalten, 4 * Math.Sqrt(.1 * .9 / gehalten), "nach jedem zehnten Sturz ist es schlechter");
     }
