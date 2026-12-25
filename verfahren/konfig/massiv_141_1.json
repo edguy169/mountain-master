@@ -1,0 +1,167 @@
+{
+ "nr": 110,
+ "name": "Lofoten",
+ "ordner": "massiv_110_lofoten",
+ "stueck": "141.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  110
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32633,
+ "hoehen": [
+  "norwegen",
+  "arktis",
+  "copernicus"
+ ],
+ "rgi": 8,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 250,
+ "schneegrenze": 1050,
+ "hauptwind_grad": 237,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Presten",
+   "lat": 68.18008,
+   "lon": 14.22762,
+   "z": 520,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_PRESTEN",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle über der Westwand gesetzt, Höhe nach der Recherche"
+  },
+  {
+   "name": "Svolværgeita",
+   "lat": 68.24623,
+   "lon": 14.58847,
+   "z": 355,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_SVOLV_RGEITA",
+   "suche_m": 30,
+   "lage": "Turm nach Landkarte und Recherche, Höhe nach der Recherche (die Kartenliste nannte 569 m)"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "grenze_punkte": [
+  {
+   "name": "Küste westlich des Presten",
+   "lat": 68.187,
+   "lon": 14.206,
+   "art": "tal"
+  },
+  {
+   "name": "Rørvik",
+   "lat": 68.218,
+   "lon": 14.215,
+   "art": "tal"
+  },
+  {
+   "name": "Westende des Fjords",
+   "lat": 68.2388,
+   "lon": 14.276,
+   "art": "tal"
+  },
+  {
+   "name": "Ostende des Fjords",
+   "lat": 68.262,
+   "lon": 14.405,
+   "art": "tal"
+  },
+  {
+   "name": "Sattel über dem Fjord",
+   "lat": 68.2517,
+   "lon": 14.4149,
+   "art": "pass"
+  },
+  {
+   "name": "Senke nördlich von Svolvær",
+   "lat": 68.2683,
+   "lon": 14.5459,
+   "art": "tal"
+  },
+  {
+   "name": "Sattel hinter der Geita",
+   "lat": 68.2694,
+   "lon": 14.5546,
+   "art": "pass"
+  },
+  {
+   "name": "Bucht nördlich der Geita",
+   "lat": 68.2757,
+   "lon": 14.6104,
+   "art": "tal"
+  },
+  {
+   "name": "Ostküste",
+   "lat": 68.264,
+   "lon": 14.6577,
+   "art": "tal"
+  },
+  {
+   "name": "Svolvær",
+   "lat": 68.232,
+   "lon": 14.6,
+   "art": "tal"
+  },
+  {
+   "name": "Kabelvåg",
+   "lat": 68.215,
+   "lon": 14.5,
+   "art": "tal"
+  },
+  {
+   "name": "Küste Mitte",
+   "lat": 68.198,
+   "lon": 14.4,
+   "art": "tal"
+  },
+  {
+   "name": "Küste östlich des Presten",
+   "lat": 68.185,
+   "lon": 14.345,
+   "art": "tal"
+  },
+  {
+   "name": "Küste südlich",
+   "lat": 68.16,
+   "lon": 14.3,
+   "art": "tal"
+  },
+  {
+   "name": "Südspitze",
+   "lat": 68.158,
+   "lon": 14.215,
+   "art": "tal"
+  },
+  {
+   "name": "Südwestküste",
+   "lat": 68.17,
+   "lon": 14.203,
+   "art": "tal"
+  }
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Die Grenze ist von Hand gelegt, weil Presten und Svolværgeita 15 km auseinander liegen und von selbst nur ein Berg im Stück lag. Sie läuft an der Küste entlang, im Norden am Fjord und über zwei Sättel (398 m und 194 m). Das Stück hat 126 km² statt 283 km² in der Liste, die Berge weiter nördlich fehlen. Vorschlag, so lassen, dort liegt kein Ziel.",
+  "Gipfel des Presten auf der höchsten Stelle über der Westwand (526 m im Gelände, Recherche 520 m). Die Kartenliste nannte 590 m und eine Lage mitten in der Wand.",
+  "Svolværgeita mit 355 m nach der Recherche, im Gelände steht der Turm mit 351 m. Die Kartenliste nannte 569 m. Die zwei Hörner liegen nur gut einen Meter auseinander und sind im Gelände ein einziger Zacken, deshalb wurde nichts nachgeformt.",
+  "Alle Linien hat das Programm selbst gelegt, der Verlauf in der Westwand des Presten und an der Geita ist geschätzt.",
+  "Die Parkplätze unter dem Presten und in Festvåg sind in der Landkarte nicht als Ort zu finden, ihre Lage stammt aus der Recherche.",
+  "Höhen aus Norwegen (genau) für 58 Prozent, der Rest aus dem Arktis-Modell mit 2 m, das ist vor allem Meer und Küste. Schneegrenze 1.050 m geschätzt, es gibt kein Eis."
+ ]
+}

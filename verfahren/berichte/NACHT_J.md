@@ -17,6 +17,8 @@ Begonnen am 24.12.2026 um 22:20 Uhr. 27 Karten, je Karte ein eigener Agent, drei
 | 60.1 Snowdonia | 155 km² | 38.897 | 19, 3 | 13,0 | ja, ja | Gipfel Snowdon (1,9 km), 1 Route verlegt | Laserscan. Zwei Meldungen der Prüfung angesehen, beide richtig (West Indian Face ist ein Name, Ostgrat meint den Crib Goch) |
 | 150.1 Corno Grande | 69 km² | 20.226 | 6, 2 | 6,9 | ja, ja | 0 | Grenze stellenweise über Rücken. Alle Linien vom Programm, geschätzt |
 | 154.1 Korsika, Monte Cinto | 122 km² | 67.534 | 5, 2 | 19,0 | ja, ja | 0 | Alle Linien vom Programm, geschätzt |
+| 141.1 Lofoten | 126 km² | 43.960 | 12, 3 | 12,0 | ja, ja | 2 Gipfel | Grenze von Hand an der Küste. Svolværgeita ist nach Gelände und Recherche rund 355 m hoch, die Liste nannte 569 m |
+| 89.1 Jotunheimen | 568 km² | 134.375 | 11, 4 | 46,1 | ja, ja | 0 | Grenze von Hand durch die Täler. Der Glittertind liegt außerhalb, die Überschreitung dorthin folgt der Route von Spiterstulen |
 
 ## Hängt
 
@@ -38,3 +40,4 @@ In der Tabelle in `BP.md` stehen für beide keine Funde. Höhen nachgesehen, in 
 - **Posets, Llardana-Wand** hat in der Recherche keinen Verlauf und fehlt deshalb in der Karte. Vorschlag: so lassen.
 - **Pedraforca** hat 34 statt 113 km², die Grenze läuft rundherum im Tal. Vorschlag: so lassen.
 - **Pedraforca, Via Estasen** endet laut Recherche am Calderer, ein Führer nennt den Hauptgipfel. Vorschlag: Calderer behalten.
+- **Jotunheimen ohne Glittertind.** Mit ihm würde die Karte um rund 120 km² größer, er ist kein Ziel der Liste. Vorschlag: so lassen.

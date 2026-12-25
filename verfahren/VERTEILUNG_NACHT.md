@@ -281,7 +281,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [ ] 167.1 Orkney, 143 km²
 - [ ] 89.1 Jotunheimen, 449 km²
 - [x] 90.1 Romsdal Alps, 155 km²
-- [ ] 141.1 Lofoten, 283 km²
+- [x] 141.1 Lofoten, 283 km²
 - [ ] 148.1 Lyngen Alps, 113 km²
 - [ ] 151.1 Kebnekaise Massif, 113 km²
 - [ ] 152.1 Nordland Mountains, 113 km²
