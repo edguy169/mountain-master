@@ -48,6 +48,9 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 | [x] | massiv_40_raetikon | 0 | 0 | 0 | 0 | 0 | unverändert |
 | [x] | massiv_26_gesaeuse_und_hochschwab_planspitze | 11 | 0 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_34_vercors_und_chartreuse_grand_veymont | 6 | 0 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_35_gran_paradiso | 15 | 0 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_26_hochschwab | 0 | 0 | 0 | 0 | 0 | unverändert |
+| [x] | massiv_23_hohe_tauern_hochalmspitze | 0 | 0 | 0 | 0 | 0 | unverändert |
 
 ## Behalten wie vorher oder nachzusehen
 
