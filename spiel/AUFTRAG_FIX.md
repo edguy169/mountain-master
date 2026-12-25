@@ -142,6 +142,6 @@ Bei 4 bis 6 je 1.000 Touren Eiger-Nordwand, Westflanke und The Nose vorher und n
 
 S4b arbeitet gleichzeitig an den Seiten für die Abenteuer (`kern/Seiten`, `spiel/oberflaeche`, `kern/Abenteuer`). Bericht `spiel/BERICHT_FIX8.md`.
 
-# FIX-9, gesammelt für nach FIX-8 (noch nicht freigegeben)
+# FIX-8, Nachtrag (S4c, freigegeben am 25.12.2026, 16:10 Uhr)
 
 1. **Dauer im Bericht und Uhrzeit am Morgen.** `ganze-karten --nur fontainebleau`, `peak_district`, `pfaelzer`: Für einen 5 m hohen Block stehen 11 Tage 21 Stunden im Bericht, oben sind sie am 13. Mai um 4 Uhr früh. Auf allen Karten kommen 12 bis 15 Tage ab dem 1. Mai heraus. Nachsehen, ob nur die Probe so lange unten wartet (`WarteUnten`, `Warten`) und ob danach die Uhr auf Mitternacht statt auf die Zeit zum Aufbrechen steht (spätestens 7 Uhr, P-Regel Aufbruch). Die Dauer im Bericht soll die Tour zählen, Warten und Erkunden unten getrennt nennen.
