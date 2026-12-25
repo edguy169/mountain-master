@@ -83,7 +83,7 @@ Zum Nachstellen: `probe_oberflaeche.py --nur fotos_nachtraege`, `--nur zehn_kart
 4. **Halt beim Abstieg.** Gutes Wetter, eine Gruppe ist zurück, wenig Essen und zu wenig Zeit halten nicht mehr an, Unfall, Krankheit und Tod schon. Vorschlag: so lassen.
 5. **Erste Bergwahl.** Zuerst steht der Berg da, nach dem die Karte heißt, sonst der mit den wichtigsten Routen. Vorschlag: so lassen.
 
-Aufgefallen, nicht meins: Bei 14 Grad und klarem Himmel sagt jemand am El Capitan mittags „I'm not going on in this. Let's dig in.“
+Aufgefallen, nicht meins: Auf großen Karten braucht „Let … suggest“ 0,2 bis 0,4 Sekunden, weil die Suche den ganzen Berg absucht. Und: Bei 14 Grad und klarem Himmel sagt jemand am El Capitan mittags „I'm not going on in this. Let's dig in.“
 
 # S6.4, die Seiten hängen am Spiel
 

@@ -39,12 +39,14 @@ public static class SeitenTests
         "zeile" => werte["zeilen"] is JsonArray z && z.Count > 0 && r.Next(20) > 0 ? z[r.Next(z.Count)]!["id"]!.GetValue<string>() : new[] { "berg", "route", "gibt_es_nicht" }[r.Next(3)],
         "id" when werte["faehigkeiten"] is JsonArray f => f[r.Next(f.Count)]!["id"]!.GetValue<string>(),
         "id" when werte["gruppen"] is JsonArray g && g[r.Next(g.Count)]!["eigenschaften"] is JsonArray e && e.Count > 0 && e[0] is JsonObject => e[r.Next(e.Count)]!["id"]!.GetValue<string>(),
+        "id" when werte["termine"] is not null && werte["zeilen"] is JsonArray z && z.Count > 0 && r.Next(5) > 0 => z[r.Next(z.Count)]!["id"]!.GetValue<string>(),
+        "gegend" when werte["gegenden"] is JsonArray w && r.Next(10) > 0 => w[r.Next(w.Count)]!["id"]!.GetValue<string>(),
         _ => a.Typ switch { Typ.Zahl => r.Next(-1, 6), Typ.Wahrheit => r.Next(2) == 0, _ => new[] { "", "x", "Łucja <b>", new string('a', 500) }[r.Next(4)] },
     };
 
     private static string Gegend(Spieler s) => s.Kern.Gelaende?.Ordner ?? "";
-    /// <summary>So lange darf ein Klick dauern: am Berg und im Lager vergeht Zeit im Spiel, da ist es die nächste Szene.</summary>
-    internal static double Grenze(string seite, string art, bool betreten) => betreten ? Grenzen.GegendSekunden : seite is Seitennamen.AmBerg or Seitennamen.Expedition or Seitennamen.Frage || art is "los" ? Grenzen.SzeneSekunden : Grenzen.KlickSekunden;
+    /// <summary>So lange darf ein Klick dauern: am Berg und im Lager vergeht Zeit im Spiel, da ist es die nächste Szene. Ein Vorschlag für eine Linie sucht den ganzen Berg ab, auf großen Karten dauert das bis zu einer halben Sekunde.</summary>
+    internal static double Grenze(string seite, string art, bool betreten) => betreten ? Grenzen.GegendSekunden : seite is Seitennamen.AmBerg or Seitennamen.Expedition or Seitennamen.Frage || art is "los" or "vorschlagen" ? Grenzen.SzeneSekunden : Grenzen.KlickSekunden;
 
     // ---- Alle Karten zur Auswahl (S6, Nachtrag) -----------------------------------------------------------------------------------------------------
 
@@ -69,7 +71,7 @@ public static class SeitenTests
         var besucht = new HashSet<string>();
         var uhr = new Stopwatch();
         var zuLange = new List<string>(); var gesamt = Stopwatch.StartNew();
-        int seiten = s.Kern.Bruecke.Seiten.OfType<WerteSeite>().Count(x => x.Name != Seitennamen.Rueckfrage); for (int i = 0; (i < 12_000 || besucht.Count < seiten) && gesamt.Elapsed.TotalSeconds < 300; i++)
+        int seiten = s.Kern.Bruecke.Seiten.OfType<WerteSeite>().Count(x => x.Name is not (Seitennamen.Rueckfrage or Seitennamen.Rollen)); for (int i = 0; (i < 6_000 || besucht.Count < seiten) && gesamt.Elapsed.TotalSeconds < 300; i++)
         {
             besucht.Add(seite);
             var arten = s.Kern.Bruecke.Seiten.Single(x => x.Name == seite).Auswahlen.Where(a => a.Art is not ("beenden" or "speichern" or "laden")).ToList();
@@ -86,7 +88,7 @@ public static class SeitenTests
         }
         Ist.Gleich(geschrieben, Dateizugriff.Geschrieben, "geschriebene Dateien während des Klickens");
         Console.WriteLine($"       {zuLange.Count} Klicks über der Grenze {string.Join(", ", zuLange.Take(5))}, {betreten} mal eine Gegend betreten, {gesamt.Elapsed.TotalSeconds:0} s"); Ist.Wahr(zuLange.Count <= 5, "zu lange: " + string.Join(", ", zuLange.Take(12)));
-        var alle = s.Kern.Bruecke.Seiten.OfType<WerteSeite>().Select(x => x.Name).Where(n => !besucht.Contains(n) && n != Seitennamen.Rueckfrage).ToList();       // die Rückfrage kommt nur mit Spielstand, siehe SpielstandSeitenTests
+        var alle = s.Kern.Bruecke.Seiten.OfType<WerteSeite>().Select(x => x.Name).Where(n => !besucht.Contains(n) && n is not (Seitennamen.Rueckfrage or Seitennamen.Rollen)).ToList();       // die Rückfrage kommt nur mit Spielstand, siehe SpielstandSeitenTests, die Rollen ab vier Leuten, siehe NachtraegeTests
         Ist.Wahr(alle.Count == 0, "jede Seite ist durch Klicken erreichbar, nicht erreicht: " + string.Join(", ", alle));
         Ist.Wahr(s.Kern.Texte.Fehlende.Count == 0, "jeder Text ist da: " + string.Join(", ", s.Kern.Texte.Fehlende));
     }

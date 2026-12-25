@@ -40,7 +40,7 @@ public sealed partial class Spielwerte : ISeitenwerte
     /// <summary>Mitten im Satz schreibt man auf Englisch klein, auf Deutsch bleibt es, wie es ist.</summary>
     private string ImSatz(string text) => Englisch ? text.ToLowerInvariant() : text;
     private static int Kreis(int wert, int richtung, int zahl) => zahl == 0 ? 0 : ((wert + Math.Sign(richtung)) % zahl + zahl) % zahl;
-    private static T Naechstes<T>(IReadOnlyList<T> alle, T jetzt, int richtung) { int i = 0; for (; i < alle.Count; i++) if (EqualityComparer<T>.Default.Equals(alle[i], jetzt)) break; return i == alle.Count ? alle[0] : alle[Kreis(i, richtung, alle.Count)]; }
+    private static T Naechstes<T>(IReadOnlyList<T> alle, T jetzt, int richtung) { if (alle.Count == 0) return jetzt; int i = 0; for (; i < alle.Count; i++) if (EqualityComparer<T>.Default.Equals(alle[i], jetzt)) break; return i == alle.Count ? alle[0] : alle[Kreis(i, richtung, alle.Count)]; }
     private int Wurf(int zahl) => (int)W.RandInt(0, zahl - 1);
     private static JsonArray Liste(IEnumerable<JsonNode?> x) => new(x.ToArray());
     private static JsonArray Texteliste(IEnumerable<string> x) => new(x.Select(t => (JsonNode?)JsonValue.Create(t)).ToArray());

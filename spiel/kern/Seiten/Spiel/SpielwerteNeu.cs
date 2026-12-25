@@ -20,7 +20,7 @@ public sealed partial class Spielwerte
             Punkte = Startregeln.Kosten(k.Koennen), Werte = k.Koennen.ToArray(), Eigenschaften = k.Eigenschaften.Select(n => e[n].Code).ToList(), Nummer = k.Nummer, Stufe = woher,
         });
         if (k.Wahl is null) _neu.WuerfleAussehen(W);           // gewürfelte Leute haben ein eigenes Gesicht, zur Auswahl stehen nur die fertigen
-        if (!_neu.AlterWahl.Contains(_neu.Alter)) _neu.Alter = _neu.AlterWahl.MinBy(a => Math.Abs(a - _neu.Alter));
+        if (_neu.AlterWahl is { Count: > 0 } wahl && !wahl.Contains(_neu.Alter)) _neu.Alter = _neu.AlterWahl.MinBy(a => Math.Abs(a - _neu.Alter));
     }
 
     private NeuerKletterer Entwurf(Entwurfstand s)

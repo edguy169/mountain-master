@@ -58,10 +58,10 @@ async def durchklicken(neu,ok,ordner):
     for z in('gebiet','berg','monat','stil','frei','tod'):
         a=await werte();await s.klick(merk=z+'1');ok(await werte()!=a,'Zeile '+z+' ändert sich')
     bilder=set();await s.pruefe('andere Gegend')
-    for _ in range(3):
+    for karte in('massiv_09_yosemite','massiv_06_eiger_moench_jungfrau','massiv_01_everest'):
+        await s.waehle(karte)
         for _ in range(3):
             bilder.add(await g.evaluate('document.querySelector(".bergbild").getAttribute("src")||"ohne"'));ok(await g.evaluate('(async()=>{const b=document.querySelector("img.bergbild");if(!b)return true;await b.decode();return b.naturalWidth>300})()'),'Bild lädt');await s.klick(merk='berg1')
-        await s.klick(merk='gebiet1')
     ok(len(bilder)>=5 and 'ohne' in bilder,f'Bilder der Berge: {sorted(bilder)}')
     for _ in range(25):
         await s.klick('Random climb')

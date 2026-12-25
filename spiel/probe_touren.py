@@ -57,7 +57,7 @@ async def eine_tour(s,r,nr,kern,ordner,zeiten,log):
         # Jede zweite Tour geht in eine der drei gut geprüften Gegenden, sonst irgendwohin auf der Welt
         if nr%2==0:
             await klick(M('gebiet_liste'));await g.evaluate("w=>{const e=document.querySelector('[data-merk=suche]');e.value=w;e.dispatchEvent(new Event('input'))}",ziel);await klick('.gegend:first-child')
-        elif r.random()<.5:await klick(M('gebiet_liste'));await klick('.region');await klick('.gegend')
+        elif r.random()<.5:await klick(M('gebiet_liste'));await g.evaluate("z=>{const l=document.querySelectorAll('.region');l[Math.floor(z*l.length)].click()}",r.random());await klick('.gegend')
         for z,p in(('berg1',.4),('route1',.6),('stil1',.8),('frei1',.3),('monat1',.3),('jahr1',.3),('tod1',.5),('traeger1',.3),('flaschen1',.3)):
             while r.random()<p and await g.evaluate('w=>window.__finde(w)',M(z)):
                 await klick(M(z));p*=.8
