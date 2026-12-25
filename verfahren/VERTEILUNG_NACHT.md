@@ -252,7 +252,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 31.1 Cottische Alpen, 342 km²
 - [x] 61.1 Hohe Tatra, 342 km²
 - [ ] 146.1 Southern Carpathians, Coștila, 113 km²
-- [ ] 147.1 Southern Carpathians, Moldoveanu, 113 km²
+- [x] 147.1 Southern Carpathians, Moldoveanu, 113 km²
 - [ ] 258.1 Pirin, 178 km²
 - [ ] 265.1 Rila, 300 km²
 - [ ] 264.1 Olympus Massif, 113 km²

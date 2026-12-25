@@ -226,7 +226,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 31.1 Cottische Alpen | 2 | 342 | IGN Frankreich 1 bis 5 m |
 | [x] | 61.1 Hohe Tatra | 9 | 342 | Copernicus 30 m |
 | [ ] | 146.1 Southern Carpathians, Coștila | 1 | 113 | Copernicus 30 m |
-| [ ] | 147.1 Southern Carpathians, Moldoveanu | 1 | 113 | Copernicus 30 m |
+| [x] | 147.1 Southern Carpathians, Moldoveanu | 1 | 113 | Copernicus 30 m |
 | [ ] | 258.1 Pirin | 2 | 178 | Copernicus 30 m |
 | [ ] | 265.1 Rila | 2 | 300 | Copernicus 30 m |
 | [ ] | 264.1 Olympus Massif | 1 | 113 | Copernicus 30 m |

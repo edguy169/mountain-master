@@ -1,0 +1,92 @@
+{
+ "nr": 113,
+ "name": "Southern Carpathians, Moldoveanu",
+ "ordner": "massiv_113_southern_carpathians_moldoveanu",
+ "stueck": "147.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  113
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32635,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1800,
+ "schneegrenze": 3000,
+ "hauptwind_grad": 283,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Schiefer",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Moldoveanu",
+   "lat": 45.599406,
+   "lon": 24.736374,
+   "z": 2544,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_SOUTHERN_CARPATHIANS_MOLDOVEANU",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 15 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "wegpunkte_berichtigt": {
+  "Cabana Podragu": [
+   45.609428,
+   24.686275,
+   2136
+  ],
+  "Stâna lui Burnei": [
+   45.587116,
+   24.768212,
+   1460
+  ],
+  "Portița Viștei": [
+   45.60414,
+   24.741349,
+   2310
+  ]
+ },
+ "orte_korrektur": {
+  "Cabana Podragu": {
+   "lat": 45.610336,
+   "lon": 24.687224,
+   "z": 2093
+  },
+  "Stâna lui Burnei": {
+   "lat": 45.586933,
+   "lon": 24.768033,
+   "z": 1441
+  },
+  "Portița Viștei": {
+   "lat": 45.60414,
+   "lon": 24.741349,
+   "z": 2303
+  }
+ },
+ "wegpunkte_grund": "Lage nach OpenStreetMap",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}
