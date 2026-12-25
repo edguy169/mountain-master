@@ -89,3 +89,4 @@ Vorschlag nach der Nacht: Liegt der gefundene Wandpunkt am oberen Rand des Netze
 - **Trockentäler als Flüsse (Liste H, 25.12.2026, behoben).** Schalter `wasser_linien`: false.
 
 - **Lawinen in den Tropen (Liste H, 25.12.2026, nicht geändert).** `gefahren.py` nimmt Schnee schon ab 300 m unter der Baumgrenze an, am Ras Dashen gab das 1.346 Lawinenhänge. Umgehung: `schnee_ab` 9999. Fertige Karten zwischen den Wendekreisen darauf ansehen.
+- **J, 25.12.2026. `lagen.py rechnen`** übernimmt Punkte nicht, die mit `setzen` berichtigt sind, und schreibt die falschen wieder (Stetind). Bei Zielen ohne Gipfel zieht es alle Ausstiege auf den Zielpunkt (Verdon). Vorschlag: berichtigte Punkte als fest nehmen, bei Zielen ohne Gipfel die Ausstiege der Recherche lassen.
