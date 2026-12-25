@@ -29,7 +29,6 @@ public enum Fehlfolge : byte { NurDerLohn, Spruch, Verwarnung, Kuendigung }
 public enum Wohnung : byte { Camping, Klein, Gross, Haus }
 /// <summary>Food and Lifestyle (P137).</summary>
 public enum Lebensart : byte { Sparsam, Normal, Gut }
-public enum Fahrzeug : byte { Keins, Motorrad, KleinesAuto, GrossesAuto }
 
 /// <summary>Wie jemand wohnt und lebt und was es im Monat kostet (P137, P202).</summary>
 /// <param name="Lebensart">Wie er gerade wirklich lebt. Mit Schulden immer sparsam.</param>
