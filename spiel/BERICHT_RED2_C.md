@@ -34,7 +34,7 @@ Zu 1 bis 5, damit man es nachstellen kann:
 
 ## Verdrehte Stellen
 
-51 Stellen sind in einer Kopie verdreht, 25 davon sind durch. 10 blieben unbemerkt, 15 wurden erkannt. „Niemand“ heißt, alle Prüfungen des betroffenen Bereichs blieben grün. Die Kopie liegt außerhalb des Projekts, zurückzunehmen ist nichts.
+51 Stellen sind in einer Kopie verdreht, 42 davon sind durch. 20 blieben unbemerkt, 22 wurden erkannt. „Niemand“ heißt, alle Prüfungen des betroffenen Bereichs blieben grün. Die Kopie liegt außerhalb des Projekts, zurückzunehmen ist nichts.
 
 | Nr | Datei | Was verdreht war | Erkannt von |
 |---|---|---|---|
@@ -43,23 +43,40 @@ Zu 1 bis 5, damit man es nachstellen kann:
 | 3 | `Entscheiden/Entscheidung.cs` | Aussicht auf Hilfe viel zu gut geschätzt | `NotfallregelnTests.Helfen_und_den_Weg_wiederfinden_wie_in_P170` |
 | 4 | `Entscheiden/Entscheidung.cs` | Auftrag zählt für Verantwortungsbewusste nicht doppelt | **niemand** |
 | 5 | `Entscheiden/Bergtour.cs` | Umkehrzeit gilt drei Stunden zu spät | **niemand** |
+| 6 | `Entscheiden/BergtourGehen.cs` | ohne Essen wird man trotzdem satt | **niemand** |
 | 7 | `Entscheiden/BergtourSpeicher.cs` | verbrauchte Haken stehen nicht im Spielstand | **niemand** |
 | 8 | `Entscheiden/BergtourSpaehen.cs` | Zuschauen am Berg geht auch ohne Essen | `SpaehenTests.Auf_einer_Tour` |
+| 9 | `Entscheiden/BergtourGehen.cs` | wer schläft, erholt sich nur wie beim Rasten | **niemand** |
 | 10 | `Leiten/Krisenregeln.cs` | enge Freunde trauern nicht länger | **niemand** |
 | 11 | `Leiten/Krisenregeln.cs` | Hochträger hören nach einem Unglück nie auf | **niemand** |
+| 12 | `Leiten/ExpeditionTag.cs` | Flaschen unterwegs kosten nichts | **niemand** |
+| 14 | `Leiten/ExpeditionTag.cs` | ein zerstörtes Lager verliert nichts | **niemand** |
+| 15 | `Leiten/ExpeditionMorgen.cs` | stirbt der Leiter, führt danach ein Hochträger | **niemand** |
 | 16 | `Leiten/Marsch.cs` | auf dem Anmarsch wird nichts gegessen | **niemand** |
 | 17 | `Leiten/SpielkernLeiten.cs` | die Medizin kommt nie zurück | **niemand** |
 | 18 | `Lager/Lager.cs` | Lager auf dem Gletscher verschwinden nie | `LagerTests.Auf_dem_Gletscher_ist_ein_Lager_irgendwann_verloren` |
-| 19 | `Lager/Lager.cs` | Schneelast drückt keine Zelte ein | `BasislagerTests.Speichern_nach_jedem_Tag` |
+| 19 | `Lager/Lager.cs` | Schneelast drückt keine Zelte ein | **niemand** |
+| 20 | `Lager/Lagerregeln.cs` | gutes Einteilen spart kein Essen | `LagerTests.Mit_Ueberleben_reicht_das_Essen_laenger` |
 | 21 | `Wert/Tourwertung.cs` | Flaschensauerstoff mindert den Wert nicht | `TourwertungTests.Expedition_verteilt_nach_Rolle_und_zaehlt_die_Hochtraeger` |
 | 22 | `Wert/Tourwertung.cs` | fremde Fixseile zählen beim Rang nicht | `TourwertungTests.Am_hohen_Berg_zaehlen_Fixseile_Alleingang_Winter_und_die_andere_Seite` |
 | 23 | `Wert/Tourwertung.cs` | Zeitrekord auch, wenn man langsamer war | `LaengeTests.Wer_verlaengert_bekommt_mindestens_so_viel_wie_fuer_die_Wiederholung` |
 | 24 | `Wert/Tourwertung.cs` | erste Frau zählt nie | `TourwertungTests.Erste_Frau_und_Drama` |
 | 25 | `Linien/Linienbuch.cs` | nach dem Laden bekommen neue Linien alte Nummern | `LinieTests.SpielstandHaeltLinien` |
+| 26 | `Notfall/Notfallregeln.cs` | der Hubschrauber fliegt nachts | `NotfallregelnTests.Wer_von_aussen_kommt_haengt_an_Gegend_und_Jahr` |
+| 27 | `Notfall/Notlage.cs` | wer Hilfe holt, ist nach dem Laden vergessen | `NotfalltourTests.Mitten_im_Notfall_gespeichert_geht_es_genauso_weiter` |
+| 28 | `Notfall/Notlage.cs` | die Zahl der Suchrunden geht beim Laden verloren | `NotfalltourTests.Mitten_im_Notfall_gespeichert_geht_es_genauso_weiter` |
 | 29 | `Notfall/BergtourNotfall.cs` | für eine Rettung ist niemand dankbar | `NotfalltourTests.Wer_Hilfe_holt_und_wer_dann_kommt` |
+| 30 | `Notfall/Verschollene.cs` | wer unter Eis liegt, wird sofort gefunden | `NotfallregelnTests.Verschwundene_und_wer_sie_findet` |
+| 31 | `Notfall/BergtourNotfall.cs` | Rettern passiert nie etwas | **niemand** |
+| 32 | `Notfall/BergtourSuche.cs` | kein Toter wird je hinuntergebracht | `NotfalltourTests.Begleiten_und_Tote_mitnehmen` |
 | 33 | `Teams/Gemeinschaft.cs` | Konkurrenten lassen einander vorbei | `MehrereTeamsTests.An_der_Engstelle_wird_gewartet_und_vorgelassen` |
+| 34 | `Teams/Begegnung.cs` | Weitererzähltes wird nicht ungenauer | **niemand** |
 | 35 | `Teams/Firmen.cs` | Firmengruppen verunglücken wie ein Einzelner | **niemand** |
+| 36 | `Teams/Tage.cs` | wen man heute schon traf, ist nach dem Laden vergessen | `TeamsMiteinanderTests.Gespeichert_und_geladen_geht_es_genauso_weiter` |
+| 38 | `Teams/Helfen.cs` | Helfer kommen ohne Kraftverlust an | **niemand** |
 | 44 | `Spielstand/SpielstandDatei.cs` | vor dem Umbau gibt es keine Sicherung | `SpielstandTests.Aelterer_Stand_wird_gesichert_und_Schritt_fuer_Schritt_auf_die_neue_Version_gebracht` |
+| 45 | `Spielstand/Abzug.cs` | nach missglücktem Laden bleibt Neues stehen | `SpielstandSeitenTests.Geht_das_Laden_nicht_laeuft_das_alte_Spiel_unveraendert_weiter` |
 | 46 | `Spielkern.cs` | fehlt ein Teil der Datei, merkt es niemand | `Fix4Tests.Fehlt_ein_ganzer_Teil_gibt_es_eine_klare_Meldung` |
+| 49 | `Leiten/ExpeditionTag.cs` | abgesagter Gipfelgang verbraucht die Flaschen | **niemand** |
 | 50 | `Linien/Direttissima.cs` | auch eine krumme Linie ist eine Direttissima | `LinienplanerTests.Direttissima_ist_nur_was_gerade_hinaufgeht` |
 | 51 | `Linien/Linienende.cs` | an steckenden Ständen kann man nicht abseilen | `KurzeRoutenTests.Andere_Kletterer_bekommen_kurze_Routen_mit_derselben_Suche` |
