@@ -20,6 +20,7 @@ Chat Südpol und Abenteuerkarten. Alle Karten nur mit `verfahren/programm/` geba
 | 275.1 Mount Terror | 8.510 | 2, dazu 2 Verweise | 4,8 | ja, ja | Gipfel lag in der Liste 1,2 km daneben, berichtigt. Höhen am Gipfel 25 m zu hoch, auf 3262 m gebracht. Grenzt nicht an den Erebus |
 | 45.1 Daisen | 32.475 | 12 | 8,9 | ja, ja | Lageprüfung meldet Ost- und Westrippe des Misen-Grats als falsch. Das sind zwei Rippen in der Nordwand, die Lage stimmt |
 | 46.1 Rishiri | 27.350 | 7, dazu 2 Verweise | 6,7 | ja, ja | Alle Linien vom Programm gelegt, Start der Wege oberhalb der Orte |
+| 274.1 Mount Erebus | 21.378 | 4, dazu 2 Verweise | 8,1 | ja, ja | Gipfel auf die höchste Stelle des Kraterrands gesetzt, Höhen dort 22 m zu hoch und auf 3794 m gebracht. Meereis vor den beiden Kaps ist mit drin |
 <!-- neue Zeile hier -->
 
 ## Hängt
