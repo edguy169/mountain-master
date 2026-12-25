@@ -38,10 +38,10 @@ public static class Messberge
     /// <summary>Daran wird nie gedreht.</summary>
     public static readonly Messberg[] Gegenprobe =
     {
-        new("annapurna", "massiv_11_annapurna", "ROUTE_ANNAPURNA_I_NORTH_NORTHWEST_FACE_1950_FRENCH_ROUTE", 1985, (3, 4), Schwerpunkt.Hoehe, new[] { T(.4, 7), T(.4, 6), T(.2, 8) }, 24, 4.0, "Lawine", "Mittlere Expeditionen der 1980er, sechs bis zehn Leute mit wenigen Hochträgern") { Expedition = new[] { (8, 5) } },
-        new("manaslu", "massiv_101_manaslu", "ROUTE_MANASLU_NORTHEAST_FACE_JAPANESE_NORMAL_ROUTE", 1985, (3, 4), Schwerpunkt.Hoehe, new[] { T(.4, 7), T(.4, 6), T(.2, 8) }, 24, 2.9, "Lawine und Absturz", "Wie an der Annapurna") { Expedition = new[] { (8, 5) } },
-        new("dhaulagiri", "massiv_12_dhaulagiri", "ROUTE_DHAULAGIRI_I_NORTHEAST_RIDGE_NORMAL_ROUTE", 1985, (3, 4), Schwerpunkt.Hoehe, new[] { T(.4, 7), T(.4, 6), T(.2, 8) }, 24, 2.7, "Lawine und Absturz", "Wie an der Annapurna") { Expedition = new[] { (8, 5) } },
-        new("chooyu", "massiv_02_rolwaling_cho_oyu", "ROUTE_CHO_OYU_NORTHWEST_RIDGE_NORMAL_ROUTE", 1998, (8, 9), Schwerpunkt.Hoehe, new[] { T(.4, 6), T(.4, 5), T(.2, 7) }, 40, .5, "Absturz und Höhe", "Der leichteste Achttausender, viele mit Firma und weniger Erfahrung") { Expedition = new[] { (8, 5) } },
+        new("annapurna", "massiv_11_annapurna", "ROUTE_ANNAPURNA_I_NORTH_NORTHWEST_FACE_1950_FRENCH_ROUTE", 1985, (3, 4), Schwerpunkt.Hoehe, new[] { T(.4, 7), T(.4, 6), T(.2, 8) }, 24, 4.0, "Lawine", "Mittlere Expeditionen der 1980er, sechs bis zehn Leute mit wenigen Hochträgern") { Expedition = new[] { (8, 5) }, Tage = 70 },
+        new("manaslu", "massiv_101_manaslu", "ROUTE_MANASLU_NORTHEAST_FACE_JAPANESE_NORMAL_ROUTE", 1985, (3, 4), Schwerpunkt.Hoehe, new[] { T(.4, 7), T(.4, 6), T(.2, 8) }, 24, 2.9, "Lawine und Absturz", "Wie an der Annapurna") { Expedition = new[] { (8, 5) }, Tage = 70 },
+        new("dhaulagiri", "massiv_12_dhaulagiri", "ROUTE_DHAULAGIRI_I_NORTHEAST_RIDGE_NORMAL_ROUTE", 1985, (3, 4), Schwerpunkt.Hoehe, new[] { T(.4, 7), T(.4, 6), T(.2, 8) }, 24, 2.7, "Lawine und Absturz", "Wie an der Annapurna") { Expedition = new[] { (8, 5) }, Tage = 70 },
+        new("chooyu", "massiv_02_rolwaling_cho_oyu", "ROUTE_CHO_OYU_NORTHWEST_RIDGE_NORMAL_ROUTE", 1998, (8, 9), Schwerpunkt.Hoehe, new[] { T(.4, 6), T(.4, 5), T(.2, 7) }, 40, .5, "Absturz und Höhe", "Der leichteste Achttausender, viele mit Firma und weniger Erfahrung") { Expedition = new[] { (8, 5) }, Tage = 70 },
         new("rainier", "massiv_100_southern_washington_cascades_mount_rainier", "MM_NEU_MOUNT_RAINIER_LEICHTESTER_WEG", 2005, (6, 8), Schwerpunkt.Allrounder, new[] { T(.45, 7, 3, 3), T(.3, 4, 4, 4), T(.15, 5, 5), T(.1, 3, 3) }, 50, .03, "Absturz, umgekehrt aus Erschöpfung", "Knapp die Hälfte mit Führer und Anfängern am Seil"),
         new("mountcook", "massiv_56_neuseelaendische_alpen_aoraki_mount_cook", "ROUTE_AORAKI_MOUNT_COOK_LINDA_GLACIER_NORMAL_ROUTE", 1990, (12, 1), Schwerpunkt.EisMixed, new[] { T(.3, 7, 4), T(.35, 5, 5), T(.2, 5, 4), T(.15, 6, 6) }, null, .4, "Absturz und Lawine", "Meist gute Amateure zu zweit. 0,19 % je Tag, eine Tour hat rund zwei Klettertage"),
         new("kilimandscharo", "massiv_171_kilimanjaro", "MM_NEU_KILIMANJARO_LEICHTESTER_WEG", 2005, (6, 10), Schwerpunkt.Allrounder, new[] { T(.6, 6, 3, 2, 2), T(.4, 6, 3, 3) }, 61, .014, "Höhe", "Fast nur Wanderer mit einheimischem Führer, 4 bis 5 Tage"),
@@ -96,11 +96,11 @@ public static class Messberge
         E("huascaran", "massiv_88_cordillera_blanca_huascaran_sur", "MM_NEU_HUASCARAN_SUR_LEICHTESTER_WEG", (5, 6, 7), 1990, 6, 6, 0, 40),
         E("muztagh", "massiv_201_kongur_shan_muztagh_ata", "MM_NEU_MUZTAGH_ATA_LEICHTESTER_WEG", (5, 6, 7), 2000, 7, 8, 0, 50),
         E("amadablam", "massiv_01_everest", "MM_NEU_AMA_DABLAM_LEICHTESTER_WEG", (6, 7, 7), 1995, 3, 6, 4, 40),
-        E("lhotse", "massiv_01_everest", "MM_NEU_LHOTSE_LEICHTESTER_WEG", (6, 7, 8), 1985, 3, 8, 10, 70),
-        E("kangch", "massiv_95_kangchenjunga", "MM_NEU_KANGCHENJUNGA_LEICHTESTER_WEG", (6, 7, 8), 1985, 3, 8, 10, 70),
+        E("lhotse", "massiv_01_everest", "MM_NEU_LHOTSE_LEICHTESTER_WEG", (6, 7, 8), 1985, 3, 8, 10, 75),
+        E("kangch", "massiv_95_kangchenjunga", "MM_NEU_KANGCHENJUNGA_LEICHTESTER_WEG", (6, 7, 8), 1985, 3, 8, 10, 75),
         E("k2", "massiv_03_k2", "MM_NEU_K2_LEICHTESTER_WEG", (6, 7, 8), 1985, 5, 10, 10, 75),
-        E("broadpeak", "massiv_03_broad_peak", "MM_NEU_BROAD_PEAK_LEICHTESTER_WEG", (6, 7, 8), 1985, 5, 8, 0, 60),
-        E("nanga", "massiv_13_nanga_parbat", "MM_NEU_NANGA_PARBAT_LEICHTESTER_WEG", (6, 7, 8), 1985, 5, 8, 0, 60),
+        E("broadpeak", "massiv_03_broad_peak", "MM_NEU_BROAD_PEAK_LEICHTESTER_WEG", (6, 7, 8), 1985, 5, 8, 0, 75),
+        E("nanga", "massiv_13_nanga_parbat", "MM_NEU_NANGA_PARBAT_LEICHTESTER_WEG", (6, 7, 8), 1985, 5, 8, 0, 75),
     };
     private static Messberg Q(string name, string karte, string route, int schwer, int jahr, (int, int) monate, Schwerpunkt wer) => new(name, karte, route, jahr, monate, wer, new[] { T(.4, schwer + 1, schwer + 1), T(.3, schwer + 1, schwer), T(.3, schwer + 2, schwer) }, null, null, "", "Geschätzt nach der Schwere der Route");
     private static Messberg E(string name, string karte, string route, (int A, int B, int C) k, int jahr, int monat, int leute, int traeger, int tage) => new(name, karte, route, jahr, (monat, monat), Schwerpunkt.Hoehe, new[] { T(.4, k.A), T(.4, k.B), T(.2, k.C) }, null, null, "", "Mittlere Expedition, geschätzt") { Expedition = new[] { (leute, traeger) }, Tage = tage };

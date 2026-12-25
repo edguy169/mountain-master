@@ -78,7 +78,9 @@ public sealed class Lagerplaner
     /// <param name="stunden">Wie lange der Langsamste mit halber Last von Platz zu Platz braucht (P96).</param>
     /// <param name="gipfelUndZurueck">Stunden von diesem Platz zum Gipfel und wieder hierher.</param>
     /// <param name="anEinemTag">Kommen die Träger mit Last an einem Tag zu diesem Platz und zurück ins Basislager? Danach richtet sich Lager 1, denn dorthin geht jede Last. Ohne Angabe zählt es nicht.</param>
-    public List<Geplant>? WaehleLager(IReadOnlyList<Platzangebot> plaetze, Func<int, int, double> stunden, Func<int, double> gipfelUndZurueck, Lagerzahl zahl = Lagerzahl.Normal, Func<int, bool>? anEinemTag = null)
+    /// <summary>ANNAHME: Ein Lager weniger als so viele Meter über dem vorigen lohnt sich nicht, dann lieber eines, zu dem die Lasten in zwei Tagen kommen.</summary>
+    private const double MindestensHoeher = 250;
+    public List<Geplant>? WaehleLager(IReadOnlyList<Platzangebot> plaetze, Func<int, int, double> stunden, Func<int, double> gipfelUndZurueck, Lagerzahl zahl = Lagerzahl.Normal, Func<int, int, bool>? anEinemTag = null)
     {
         double normal = _abstand[(int)zahl];
         var l = new List<Geplant>();
@@ -87,12 +89,12 @@ public sealed class Lagerplaner
         {
             int weit = hier, gut = -1, eng = -1;          // höchster Platz überhaupt, höchster guter, höchster enger
             int gutWeit = -1, engWeit = -1;                // höchster guter und höchster enger bis neun Stunden
-            bool tag = hier == 0 && anEinemTag is not null && Enumerable.Range(1, plaetze.Count - 1).Any(i => plaetze[i].Sicher && (plaetze[i].Wert >= 2 || plaetze[i].StufeMoeglich) && anEinemTag(i));
+            int ab = hier; bool tag = anEinemTag is not null && Enumerable.Range(hier + 1, plaetze.Count - hier - 1).TakeWhile(i => stunden(ab, i) <= Math.Max(_hoechstens, normal)).Any(i => plaetze[i].Hoehe > plaetze[ab].Hoehe + MindestensHoeher && plaetze[i].Sicher && (plaetze[i].Wert >= 2 || plaetze[i].StufeMoeglich) && anEinemTag(ab, i));
             for (int i = hier + 1; i < plaetze.Count; i++)
             {
                 double t = stunden(hier, i);
                 if (t > Math.Max(_hoechstens, normal)) break;
-                if (tag && !anEinemTag!(i)) break;
+                if (tag && !anEinemTag!(hier, i)) break;
                 bool nah = t <= normal, istGut = plaetze[i].Sicher && plaetze[i].Wert >= 3;
                 if (nah) weit = i;
                 if (istGut) { gutWeit = i; if (nah) gut = i; }
