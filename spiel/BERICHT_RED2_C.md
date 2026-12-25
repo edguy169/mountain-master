@@ -85,6 +85,8 @@ Nachgestellt am Stand `0510e54f`, mit denselben Programmen wie vorher, soweit ni
 
 Nach dem Laden sind heute noch zwei innere Merkwerte anders: der zuletzt gemerkte Grund einer Entscheidung und der Beginn der Woche, wenn jemand allein geht. Auf die Tour wirkte sich das nicht aus, deshalb kein Fund.
 
+Die Spur „Absturz in der Expedition (leerer Verweis)“ aus dem Auftrag FIX-6 war kein Fehler im Spiel. Bei sehr schwachen Teams gibt der Planer absichtlich keinen Plan zurück, und mein Prüfprogramm hat das nicht abgefangen.
+
 ## Vermutungen, nur gelesen
 
 1. **Heimweg während des Abstiegs.** `Leiten/SpielkernExpedition.cs`, `BeginneRueckmarsch` fragt nicht, ob noch jemand oben ist. Ruft eine Seite das nach dem Abbrechen zu früh auf, sind wieder alle sofort unten. Mein Programm konnte das am Stand `ff815966`. Im Spiel ruft es bisher keine Seite auf.
