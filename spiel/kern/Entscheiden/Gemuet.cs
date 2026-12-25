@@ -33,6 +33,8 @@ public sealed class Gemuet
     /// <summary>Tage, die er schon im Sturm festsitzt.</summary>
     public int Sturmtage { get; internal set; }
 
+    /// <summary>Nichts davon hält ihn auf, für die festen Touren der Kindheit.</summary>
+    internal void Ruhig() { SteigtNichtBis = SchockBis = PanikBis = null; Panik = Stufe.Keine; Wartend = Reaktion.Nichts; }
     public bool ImSchock(DateTime jetzt) => SchockBis > jetzt;
     public Stufe InPanik(DateTime jetzt) => PanikBis > jetzt ? Panik : Stufe.Keine;
     public bool MussStehen(DateTime jetzt) => SteigtNichtBis > jetzt;

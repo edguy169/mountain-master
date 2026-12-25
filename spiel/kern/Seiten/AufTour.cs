@@ -152,11 +152,12 @@ public sealed class BerichtSeite : WerteSeite
         new Angabe("karte", Typ.Wahrheit, "ja, wenn die fertige Linie in 3D zu sehen ist"),
         new Angabe("abenteuer", Typ.Wahrheit, "ja nach einem Abenteuer ohne Klettern"),
         new Angabe("relief", Typ.Objekt, SeitenHilfe.ReliefText),
+        new Angabe("geschichte", Typ.Wahrheit, "ja in der Kindheit, dann geht es danach in der Geschichte weiter"),
         new Angabe("zeilen", Typ.Liste, "Ausgang, Dauer, Gipfel, Verletzungen, Erfrierungen und was neu ist, je name, wert und art"))
     {
         MitMenue();
         Auswahl("nachlesen", "Read again (Antwort zeige)", _ => { W.BlattWaehlen("tagebuch"); return Seitennamen.Blatt; });
-        Auswahl("neue_tour", "New climb (Antwort zeige)", _ => { W.NeueTour(); return Seitennamen.Ziel; });
+        Auswahl("neue_tour", "New climb (Antwort zeige)", _ => W.NachBericht());
     }
     protected override JsonObject Werte() => W.Bericht();
 }

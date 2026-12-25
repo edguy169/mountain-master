@@ -18,9 +18,10 @@
     return h('div', '.start', null, [
       h('div', '.links', null, [
         h('img', '.logo', { src: 'bild/logo.png', alt: t('allgemein.logo'), draggable: 'false' }),
-        B.gross(t('seite.start_tour'), s('start', 'neue_tour'), 'haupt'),
+        B.gross(t('seite.start_karriere'), s('start', 'karriere'), 'haupt', null, 'karriere'),
+        B.gross(t('seite.start_tour'), s('start', 'neue_tour'), '', null, 'neue_tour'),
         h('button', '.gross', { bei: s('start', 'laden'), aus: !d.kann_laden, merk: 'laden' }, d.kann_laden ? t('seite.start_laden') : t('seite.start_kein_spielstand')),
-        B.gross(t('seite.start_einstellungen'), s('start', 'einstellungen')),
+        B.gross(t('seite.start_einstellungen'), s('start', 'einstellungen'), '', null, 'einstellungen'),
         B.gross(t('seite.start_beenden'), s('start', 'beenden')),
         d.meldungen.length ? h('div', '.meldungen', null, d.meldungen.map(function (m) { return h('p', '', null, m); })) : null,
         h('div', '.leise', null, t('seite.start_prototyp'))
@@ -149,7 +150,7 @@
     var vor = feld('seite.aussehen_vorname', d.vorname, 'vorname'), nach = feld('seite.aussehen_nachname', d.nachname, 'nachname');
     return neu('aussehen', 1, d, 'seite.aussehen_wuerfeln', [
       h('div', '.namen', null, [
-        h('div', '.umschalter', { role: 'group' }, [
+        d.fest ? null : h('div', '.umschalter', { role: 'group' }, [
           h('button', '', { bei: s('aussehen', 'geschlecht', { frau: false }), an: !d.frau, merk: 'mann' }, t('seite.aussehen_mann')),
           h('button', '', { bei: s('aussehen', 'geschlecht', { frau: true }), an: d.frau, merk: 'frau' }, t('seite.aussehen_frau'))
         ]),
@@ -168,7 +169,7 @@
     }
     return neu('talent', 2, d, 'seite.talent_wuerfeln', [
       h('div', '.kasten.zeilen-mittel', null, zeilen('talent', d.zeilen)),
-      h('div', '.kasten.faehigkeiten', null, [
+      !d.faehigkeiten.length ? null : h('div', '.kasten.faehigkeiten', null, [
         h('div', '.titelzeile', null, [h('span', '', null, t('seite.talent_faehigkeiten')), h('span', '', null, d.uebrig)]),
         h('div', '.punkteraster', null, d.faehigkeiten.map(function (f) {
           return h('div', '.punkt', null, [h('span', '.name', null, f.name), knopf(f, -1), h('span', '.zahl', null, f.wert), knopf(f, 1)]);

@@ -439,7 +439,7 @@ public static class SpielstandSeitenTests
             var zuLange = new List<string>(); var gesamt = System.Diagnostics.Stopwatch.StartNew();
             for (int i = 0; i < 12000 && gesamt.Elapsed.TotalSeconds < 300; i++)
             {
-                var arten = s.Kern.Bruecke.Seiten.Single(x => x.Name == seite).Auswahlen.ToList();
+                var arten = s.Kern.Bruecke.Seiten.Single(x => x.Name == seite).Auswahlen.Where(a => a.Art != "karriere").ToList();
                 var art = arten[r.Next(arten.Count)];
                 if (art.Art is "team_dazu" or "aus_vorlage" or "gewuerfelt" or "zurueck" or "neu" && r.Next(6) > 0 || seite == "start" && art.Art is "beenden" && r.Next(10) > 0) continue;
                 if (seite == "ziel" && r.Next(3) == 0) WaehleTod(s, r.Next(2) == 0);

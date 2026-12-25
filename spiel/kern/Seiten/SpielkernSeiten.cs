@@ -17,10 +17,11 @@ public sealed partial class Spielkern
     private Bergansicht? _ansicht;
     public Kopfspeicher Koepfe { get; private set; } = Kopfspeicher.Lade(null);
 
+    internal LehreSeite? Lehrseite { get; private set; }
     private void BaueSeiten()
     {
         Formate = new Formate(this);
-        foreach (var seite in Seitenliste.Alle(this)) Bruecke.Registriere(seite);
+        foreach (var seite in Seitenliste.Alle(this)) { Bruecke.Registriere(seite); if (seite is LehreSeite l) Lehrseite = l; }
     }
 
     private void StarteSeiten()
@@ -78,6 +79,7 @@ public sealed partial class Spielkern
     /// <summary>Läuft eine Tour, geht es immer in der Tour weiter (P325). Ältere Spielstände nennen manchmal eine Seite, von der kein Weg dorthin führt.</summary>
     private string SeiteNachDemLaden(string gespeichert)
     {
+        if (Werte.InKindheit && !Werte.TourLaeuft && Kindheit is not null) return Seitennamen.Kindheit;
         if (Werte.TourLaeuft) return Seitennamen.AufTour.Contains(gespeichert) || gespeichert == Seitennamen.Packliste ? gespeichert : Werte.TourSeite;
         bool vorDerTour = Bruecke.Seiten.OfType<WerteSeite>().Any(x => x.Name == gespeichert) && !Seitennamen.Ueber.Contains(gespeichert) && !Seitennamen.AufTour.Contains(gespeichert);
         return vorDerTour && gespeichert != Seitennamen.Einstellungen ? gespeichert : Seitennamen.Start;

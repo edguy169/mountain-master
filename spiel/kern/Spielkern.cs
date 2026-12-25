@@ -106,6 +106,7 @@ public sealed partial class Spielkern : IDisposable
         SpeichereNotfall(stand);
         SpeichereTeams(stand);
         SpeichereKarriere(stand);
+        SpeichereKindheit(stand);
         SpeichereSeiten(stand);
         // Zuletzt, was alles drinsteht. Fehlt beim Laden etwas davon, ist die Datei beschädigt
         stand[TeileListe] = new System.Text.Json.Nodes.JsonArray(stand.Select(p => (System.Text.Json.Nodes.JsonNode?)p.Key).ToArray());
@@ -136,6 +137,7 @@ public sealed partial class Spielkern : IDisposable
             LadeLager(s.Stand);
             LadeLinien(s.Stand);
             LadeKletterer(s.Stand);
+            LadeKindheit(s.Stand);          // gleich danach, denn auf ihren Touren gehört das Wetter zur Geschichte
             LadeKoerper(s.Stand);
             LadeBeziehungen(s.Stand);
             LadeTour(s.Stand, wuerfel);

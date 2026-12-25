@@ -92,7 +92,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | New climber, Schritt 2, Name und Aussehen (P311) | `name` (text, Vor- und Nachname), `wer` (text, Alter und Ort), `gesicht` (objekt, Kopf für den Zeichner, mit schluessel, angaben, ton und farbe), `kann_weiter` (wahrheit, nein, solange auf dieser Seite etwas nicht passt), `grund` (text, warum es nicht weitergeht, sonst leer), `zeilen` (liste, Zeilen mit zwei Pfeilen, je Zeile id, name (fertiger Text), wert (fertiger Text) und frei (nein, wenn es nur einen Wert gibt)), `frau` (wahrheit, ja für eine Frau), `vorname` (text, Vorname), `nachname` (text, Nachname) |
+| `werte` | New climber, Schritt 2, Name und Aussehen (P311) | `name` (text, Vor- und Nachname), `wer` (text, Alter und Ort), `gesicht` (objekt, Kopf für den Zeichner, mit schluessel, angaben, ton und farbe), `kann_weiter` (wahrheit, nein, solange auf dieser Seite etwas nicht passt), `grund` (text, warum es nicht weitergeht, sonst leer), `zeilen` (liste, Zeilen mit zwei Pfeilen, je Zeile id, name (fertiger Text), wert (fertiger Text) und frei (nein, wenn es nur einen Wert gibt)), `frau` (wahrheit, ja für eine Frau), `fest` (wahrheit, ja, wenn man hier nicht zwischen Mann und Frau wählt, in der Kindheit ist es immer ein Junge (P199)), `vorname` (text, Vorname), `nachname` (text, Nachname) |
 
 Die Seite schickt als Auswahl
 
@@ -162,7 +162,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Der Bericht am Ende der Tour (P325) | `titel` (text, Berg und Route), `zeit` (text, Monat und Jahr), `karte` (wahrheit, ja, wenn die fertige Linie in 3D zu sehen ist), `abenteuer` (wahrheit, ja nach einem Abenteuer ohne Klettern), `relief` (objekt, Reliefkarte eines Abenteuers, leer beim Klettern: bild (Kennung für die Seite relief), breite und hoehe der Fläche, linie, gegangen (Punkte), orte (je x, y, name, seite (rechts, links, oben, unten, leer ohne Namen) und art), hier und tagesziel (x und y oder leer), massstab (breite und text), nah und kann_nah), `zeilen` (liste, Ausgang, Dauer, Gipfel, Verletzungen, Erfrierungen und was neu ist, je name, wert und art) |
+| `werte` | Der Bericht am Ende der Tour (P325) | `titel` (text, Berg und Route), `zeit` (text, Monat und Jahr), `karte` (wahrheit, ja, wenn die fertige Linie in 3D zu sehen ist), `abenteuer` (wahrheit, ja nach einem Abenteuer ohne Klettern), `relief` (objekt, Reliefkarte eines Abenteuers, leer beim Klettern: bild (Kennung für die Seite relief), breite und hoehe der Fläche, linie, gegangen (Punkte), orte (je x, y, name, seite (rechts, links, oben, unten, leer ohne Namen) und art), hier und tagesziel (x und y oder leer), massstab (breite und text), nah und kann_nah), `geschichte` (wahrheit, ja in der Kindheit, dann geht es danach in der Geschichte weiter), `zeilen` (liste, Ausgang, Dauer, Gipfel, Verletzungen, Erfrierungen und was neu ist, je name, wert und art) |
 
 Die Seite schickt als Auswahl
 
@@ -326,6 +326,60 @@ Die Seite schickt als Auswahl
 | `zurueck` | Back (Antwort zeige) | keine |
 | `weiter` | Next (Antwort zeige) | keine |
 | `zeile_aendern` | Ein Pfeil an einer Zeile (Antwort werte) | `zeile` (text, id der Zeile), `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
+
+### Seite `karriere`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | New career, wie man anfängt | `bereit` (wahrheit, nein, wenn beim Start Dateien fehlten) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `kindheit` | Mit vier Jahren anfangen (Antwort zeige) | keine |
+| `achtzehn` | Gleich mit 18 anfangen (Antwort zeige) | keine |
+| `zurueck` | Back (Antwort zeige) | keine |
+
+### Seite `kindheit`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Eine Szene der Kindheit | `art` (text, szene, rueckblick, tot oder leer), `titel` (text, wie alt man ist), `zeit` (text, Monat und Jahr), `bild` (text, Name des gezeichneten Bilds), `text` (liste, Absätze), `antworten` (liste, Texte der Knöpfe), `tour` (wahrheit, ja, wenn hier eine feste Tour losgeht. Die zweite Antwort überspringt sie), `zeilen` (liste, beim Rückblick je name, wert und art) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `antwort` | Ein Knopf (Antwort zeige) | `nr` (zahl, Nummer des Knopfs) |
+
+### Seite `lehre`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `zeigt` | Was man hier zum ersten Mal macht. Ohne Kindheit kommt diese Nachricht nie | `aktiv` (wahrheit, nein, wenn die feste Tour vorbei ist), `zeigt` (text, was aufleuchtet, der Name eines Knopfs oder Kastens, sonst leer), `wartet` (wahrheit, ja, solange man die Karte erst drehen muss), `text` (text, was jemand dazu sagt, leer am Berg, dort steht es in der Szene), `name` (text, wer es sagt), `gesicht` (objekt, sein Kopf), `fehlt` (liste, was auf dieser Tour noch nicht dran ist und deshalb nicht zu sehen ist), `ueberspringen` (text, Knopf, mit dem man die Tour überspringt), `tabelle` (liste, ein Vergleich nebeneinander, Zeilen aus drei Texten, die erste ist die Überschrift, sonst leer) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `gedreht` | Die Karte wurde gedreht (Antwort zeige) | keine |
+| `ueberspringen` | Diese Tour überspringen (Antwort zeige) | keine |
 
 ### Seite `linie`
 
@@ -571,6 +625,7 @@ Die Seite schickt als Auswahl
 |---|---|---|
 | `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
 | `neue_tour` | Single climb (Antwort zeige) | keine |
+| `karriere` | New career (Antwort zeige) | keine |
 | `laden` | Load (Antwort zeige mit der Seite des Spielstands, oder werte mit einer Meldung) | keine |
 | `einstellungen` | Settings (Antwort zeige) | keine |
 | `beenden` | Quit, das Fenster schließt sich (keine Antwort) | keine |

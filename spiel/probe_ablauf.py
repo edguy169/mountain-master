@@ -4,11 +4,12 @@ RUHE=None      # setzt probe_oberflaeche.py
 from probe_berg3d import BERG3D
 from probe_nachtraege import NACHTRAEGE
 from probe_abenteuer import ABENTEUER
+from probe_kindheit import KINDHEIT
 from probe_touren import TOUREN,VORAB,OHNE_MALEN
 VOR=[('start','prototype_start'),('ziel','prototype_climb'),('team','prototype_team'),('heimat','prototype_home'),('aussehen','prototype_look'),('talent','prototype_talent'),('charakter','prototype_character'),('packliste','prototype_packing'),('menue','prototype_menu'),('einstellungen','prototype_settings'),('profil',None)]
 
 async def sprache(s,deutsch):
-    await s.klick(merk=None,css='.start button >> nth=2',nach='einstellungen')
+    await s.klick(merk=None,css='[data-merk=einstellungen]',nach='einstellungen')
     jetzt=await s.text('.zeile .wert')
     if (jetzt=='Deutsch')!=deutsch:await s.klick(merk='sprache1');await s.g.wait_for_timeout(100)
     await s.klick(css='.fuss button >> nth=0',nach='start')
@@ -19,7 +20,7 @@ async def vor_der_tour(s,ok,wie,foto):
         await s.pruefe(f'{wie} {n}')
         if foto:await s.foto(foto(n))
     await seite('start')
-    await s.klick(css='.start .gross.haupt',nach='ziel');await seite('ziel')
+    await s.klick(css='[data-merk=neue_tour]',nach='ziel');await seite('ziel')
     await s.klick(merk='menue',nach='menue');await seite('menue')
     await s.klick(css='.kreuz',nach='ziel')
     await s.klick(css='.fuss .haupt',nach='team');await seite('team')
@@ -44,8 +45,8 @@ async def fotos_vorher(neu,ok,ordner):
 async def durchklicken(neu,ok,ordner):
     """Alles, was auf den Seiten vor der Tour einen Knopf hat, und ob es wirkt."""
     s=await neu(1600,900);g=s.g;F='.fuss .haupt'
-    ok(await g.locator('.start button').nth(1).is_disabled() and await s.text('.start button >> nth=1')=='No saved game','ohne Spielstand ist Laden grau und sagt warum')
-    await s.klick(css='.start .gross.haupt',nach='ziel')
+    ok(await g.locator('[data-merk=laden]').is_disabled() and await s.text('[data-merk=laden]')=='No saved game','ohne Spielstand ist Laden grau und sagt warum')
+    await s.klick(css='[data-merk=neue_tour]',nach='ziel')
     async def werte():return [x.strip() for x in await g.locator('.zeile .wert').all_inner_texts()]
     jahr=lambda w:int(next(x for x in w if x.isdigit() and 1960<int(x)<2030));a=jahr(await werte());await s.klick(merk='jahr-1');ok(jahr(await werte())==a-1,'Pfeil links am Jahr')
     e=g.locator('[data-merk="jahr-1"]');await e.hover();await g.mouse.down();await g.wait_for_timeout(900);await g.mouse.up();await g.wait_for_timeout(150);j=jahr(await werte());ok((a-j)%58>3,f'gedrückt halten blättert weiter, jetzt {j}')
@@ -122,7 +123,7 @@ async def durchklicken(neu,ok,ordner):
     team=json.load(open(ordner+'/spielstand.json'))['stand'];ok(team['seite']=='packliste','der Spielstand kennt die Seite')
     await s.klick('Settings',nach='einstellungen');await s.klick(merk='einheiten1');await s.klick(merk='anzeige1');ok((await werte())[1:]==['Feet and Fahrenheit','Window'],'Einheiten und Anzeige');await s.pruefe('Einstellungen');ok(json.load(open(ordner+'/einstellungen.json'))=={'version':1,'sprache':'en','einheiten':'fuss','anzeige':'fenster'},'werden gemerkt');await s.klick(merk='einheiten1')
     await s.klick(css=F,nach='packliste');await s.klick('Back',nach='team');await s.klick('Back',nach='ziel');await s.klick('Back',nach='start')
-    await s.klick(css='.start .gross.haupt',nach='ziel');await s.klick('Back',nach='start');await s.klick('Load',nach='packliste');ok(await gew()==a,'Laden bringt alles zurück, Seite und Gewichte')
+    await s.klick(css='[data-merk=neue_tour]',nach='ziel');await s.klick('Back',nach='start');await s.klick('Load',nach='packliste');ok(await gew()==a,'Laden bringt alles zurück, Seite und Gewichte')
     await s.klick(merk='menue',nach='menue');await g.evaluate('document.body.removeAttribute("data-steht")');await g.keyboard.press('Escape');await s.steht('packliste');ok(True,'Escape schließt das Menü')
     open(ordner+'/spielstand.json','w').write('{kaputt');await s.klick(merk='menue',nach='menue');await s.klick('Load');ok('broken' in await s.text('.menue p'),'ein kaputter Spielstand wird gemeldet');await s.pruefe('Meldung im Menü')
     ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
@@ -136,7 +137,7 @@ async def tempo_vorher(neu,ok,ordner):
 
 async def halten(neu,ok,ordner):
     """Ein Pfeil blättert nur, solange man ihn hält, egal wie das Halten endet (RED-C, C8)."""
-    s=await neu(1600,900);g=s.g;await s.klick(css='.start .gross.haupt',nach='ziel');c=await g.context.new_cdp_session(g)
+    s=await neu(1600,900);g=s.g;await s.klick(css='[data-merk=neue_tour]',nach='ziel');c=await g.context.new_cdp_session(g)
     jahr=lambda:g.evaluate('[...document.querySelectorAll(".zeile .wert")].map(e=>+e.textContent.trim()).find(z=>z>1900)')
     async def finger(art,p=None):await c.send('Input.dispatchTouchEvent',dict(type=art,touchPoints=[dict(x=p[0],y=p[1])] if p else []))
     async def ort():
@@ -178,7 +179,7 @@ async def spielstand(neu,ok,ordner):
             weg=ordner+'_weg';os.rename(ordner,weg);open(ordner,'w').write('x')
             await s.klick(merk='jetzt0_1',nach='rueckfrage');await seite('rueckfrage_nicht_gespeichert');os.remove(ordner);os.rename(weg,ordner);await s.klick(merk='antwort0',nach='expedition');ok(open(datei).read()!=vorher,'noch einmal versuchen speichert')
             # Neu geladene Oberfläche fängt am Start an, dort wartet noch die gespeicherte Tour
-            await zum_start(s);open(datei,'w').write(vorher);await s.klick(css='.start button >> nth=1',nach='expedition');ok(True,'laden')
+            await zum_start(s);open(datei,'w').write(vorher);await s.klick(css='[data-merk=laden]',nach='expedition');ok(True,'laden')
             # Freies Speichern, Beenden fragt
             await zum_start(s);await los(True,'expedition');await s.klick(merk='menue',nach='menue');await s.klick(css='.menue .gross >> nth=3',nach='rueckfrage');await seite('rueckfrage_beenden')
             await s.g.evaluate('document.body.removeAttribute("data-steht")');await s.g.keyboard.press('Escape');await s.steht('expedition');await s.klick(merk='menue',nach='menue');await s.klick(merk='speichern');await s.g.wait_for_timeout(300);await s.klick(css='.kreuz',nach='expedition')
@@ -193,7 +194,7 @@ async def art(s,name):
     for _ in range(name):await s.klick(merk='stil1')
 async def losgehen(s,gebiet=0,stil=0,leute=0,frei=False,nach='expedition',vorher=None):
     """Vom Start bis dahin, wo die Tour läuft. Gebiet 0 Yosemite, 1 Eiger, 2 Everest."""
-    await s.klick(css='.start .gross.haupt',nach='ziel')
+    await s.klick(css='[data-merk=neue_tour]',nach='ziel')
     for _ in range(gebiet):await s.klick(merk='gebiet1')
     await art(s,stil)
     if frei:await s.klick(merk='tod1')
@@ -284,4 +285,4 @@ def fotos_tour(deutsch,w,h):
     return lauf
 FOTOS_TOUR=[(f'fotos_tour_{"de" if d else "en"}_{w}',fotos_tour(d,w,h)) for d in(False,True) for w,h in((1920,1080),(1280,720))]
 
-ABLAUF=[('durchklicken',durchklicken),('halten',halten),('spielstand',spielstand),('tempo_vorher',tempo_vorher),('fotos_vorher',fotos_vorher),('tempo_tour',tempo_tour)]+FOTOS_TOUR+BERG3D+NACHTRAEGE+ABENTEUER+TOUREN
+ABLAUF=[('durchklicken',durchklicken),('halten',halten),('spielstand',spielstand),('tempo_vorher',tempo_vorher),('fotos_vorher',fotos_vorher),('tempo_tour',tempo_tour)]+FOTOS_TOUR+BERG3D+NACHTRAEGE+ABENTEUER+KINDHEIT+TOUREN

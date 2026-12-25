@@ -23,6 +23,10 @@ public sealed class Formate
         "seite.fmt_kurz_so", "seite.fmt_kurz_mo", "seite.fmt_kurz_di", "seite.fmt_kurz_mi", "seite.fmt_kurz_do", "seite.fmt_kurz_fr", "seite.fmt_kurz_sa",
     };
 
+    /// <summary>So viele Jahre früher spielt es gerade, als gerechnet wird. Nur in der Kindheit (WM-KIND), sonst 0.</summary>
+    public Func<int>? JahreFrueher { get; set; }
+    private DateOnly Echt(DateOnly t) => JahreFrueher?.Invoke() is > 0 and var n ? t.AddYears(-n) : t;
+
     private string T(string schluessel, params (string, object)[] werte) => _kern.Texte.Hole(schluessel, werte);
     private bool Fuss => _kern.Einstellungen.Einheiten == Einstellungen.EinheitenFuss;
 
@@ -55,7 +59,7 @@ public sealed class Formate
     public string MonatJahr(int monat, int jahr) => T("seite.fmt_monat_jahr", ("monat", Monat(monat)), ("jahr", jahr));
 
     /// <summary>Sunday, 12 July 1964</summary>
-    public string Tag(DateOnly t) => T("seite.fmt_tag", ("wochentag", T(Tage[(int)t.DayOfWeek])), ("tag", t.Day), ("monat", Monat(t.Month)), ("jahr", t.Year));
+    public string Tag(DateOnly tag) => Echt(tag) is var t ? T("seite.fmt_tag", ("wochentag", T(Tage[(int)t.DayOfWeek])), ("tag", t.Day), ("monat", Monat(t.Month)), ("jahr", t.Year)) : "";
     /// <summary>17 July</summary>
     public string TagMonat(DateOnly t) => T("seite.fmt_tag_monat", ("tag", t.Day), ("monat", Monat(t.Month)));
     /// <summary>25 to 28 July</summary>
@@ -63,7 +67,7 @@ public sealed class Formate
         ? T("seite.fmt_von_bis_tag", ("von", von.Day), ("bis", TagMonat(bis)))
         : T("seite.fmt_von_bis", ("von", TagMonat(von)), ("bis", TagMonat(bis)));
     /// <summary>Mon</summary>
-    public string Wochentag(DateOnly t) => T(TageKurz[(int)t.DayOfWeek]);
+    public string Wochentag(DateOnly t) => T(TageKurz[(int)Echt(t).DayOfWeek]);
 
     /// <summary>Volle Stunde, 4 pm oder 16 Uhr. Auf Englisch zählt man bis zwölf.</summary>
     public string Uhr(int stunde)

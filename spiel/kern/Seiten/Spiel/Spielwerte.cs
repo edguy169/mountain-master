@@ -24,7 +24,7 @@ public sealed partial class Spielwerte : ISeitenwerte
 
     public void Bereite()
     {
-        _kopf.Bereite(); _ziele = null;
+        _kopf.Bereite(); _ziele = null; _kern.Formate.JahreFrueher = () => JahreFrueher;
         if (_kern.Daten is not { } d || !_kern.Bericht.Ok) return;
         _ziele = new Reiseziele(_kern.Wurzel, d); LiesAbenteuerziele();
         // Einmal mit eigenem Würfel und eigener Kartei durchgespielt, dann steht die erste Tour nach dem Klick sofort da
@@ -67,7 +67,7 @@ public sealed partial class Spielwerte : ISeitenwerte
     /// <summary>Zur DDR gehören Dresden und die Sächsische Schweiz (Konzept, Lohn und Leben).</summary>
     private string Landname(string land, string ort) => land != "GERMAN" || _z.Jahr > LetztesGeteiltesJahr ? T(Bezeichnungen.Laender[land]) : T(ort == "Dresden" || ort.Contains("SAXON_SWITZERLAND", StringComparison.Ordinal) ? "seite.land_ddr" : "seite.land_brd");
 
-    private JsonObject Gesicht(Kletterer k, Koerper? koerper = null) => _kopf.Kopf(_kern.Bild(k, Heute, koerper is null ? null : new Befinden(_t.Laeuft ? Tagestufe(Heute.DayNumber - _t.Beginn.DayNumber) : 0, koerper.Energie >= 60 ? 100 : koerper.Energie >= 30 ? 45 : 15, (int)(koerper.Verfassung / 25) * 25, Koerperregeln.Schlimmste(koerper) >= Stufe.Schwer)), k.Nummer);
+    private JsonObject Gesicht(Kletterer k, Koerper? koerper = null) => _kopf.Kopf(_kern.Bild(k, Heute.AddYears(-JahreFrueher), koerper is null ? null : new Befinden(_t.Laeuft ? Tagestufe(Heute.DayNumber - _t.Beginn.DayNumber) : 0, koerper.Energie >= 60 ? 100 : koerper.Energie >= 30 ? 45 : 15, (int)(koerper.Verfassung / 25) * 25, Koerperregeln.Schlimmste(koerper) >= Stufe.Schwer)), k.Nummer);
     private static readonly int[] Tagestufen = { 0, 2, 5, 10, 18, 30, 45, 60, 80 };
     /// <summary>Ein Gesicht ändert sich in Stufen. Sonst müsste das ganze Team jeden Tag neu gezeichnet werden, ohne dass man etwas davon sieht.</summary>
     private static int Tagestufe(int tage) => Tagestufen.Last(t => t <= Math.Max(0, tage));
@@ -87,9 +87,10 @@ public sealed partial class Spielwerte : ISeitenwerte
         var (z, t, n) = (_z, _t, _neu);
         try
         {
-            _z = stand["vorher"].Deserialize<Zustand>() ?? throw new FormatException("vorher"); _t = stand["tour"].Deserialize<Tourstand>() ?? new Tourstand(); _neu = null;
+            _z = stand["vorher"].Deserialize<Zustand>() ?? throw new FormatException("vorher"); _t = stand["tour"].Deserialize<Tourstand>() ?? new Tourstand(); _neu = null; Lehre?.Haenge();
             if (_z.Teams.Count == 0 && !_t.Laeuft && _t.Bericht is null) return;           // gespeichert, bevor eine Tour angefangen war
             if (_z.Teams.Count == 0 || _z.Teams[0].Leute.Count == 0 || _z.Teams.SelectMany(x => x.Leute).Any(i => _kern.Kartei.Finde(i) is null)) throw new FormatException("teams");
+            if (_z.Gebiet.Length == 0 && InKindheit) { _kern.Ansicht.Vergiss(); if (_z.Neu is { } j) _neu = Entwurf(j); Kindheitsseite(); return; }
             _ = Berg; if (IstAbenteuer) { _ = Ziel1; StelleFrageWieder(); if (_t.Laeuft && _kern.Abenteuer is null) throw new FormatException("abenteuer"); } if (_z.Neu is { } e) _neu = Entwurf(e); _kern.Ansicht.Vergiss();
             ZeigeAlles();
         }
@@ -99,7 +100,7 @@ public sealed partial class Spielwerte : ISeitenwerte
     /// <summary>Rechnet alle Seiten einmal durch. Passt etwas im Spielstand nicht, fällt es hier beim Laden auf und nicht erst beim Klicken.</summary>
     private void ZeigeAlles()
     {
-        Ziel(); Team(); Profil(); if (_neu is not null) { Heimat(); Aussehen(); Talent(); Charakter(); }
+        if (!_z.Kindertour) { Ziel(); Team(); } Profil(); if (_neu is not null) { Heimat(); Aussehen(); Talent(); Charakter(); }
         if (_t.Bericht is not null) Bericht(); if (_t.Abenteuer is not null) { if (_t.Laeuft) Abenteuerseite(); return; } if (IstAbenteuer && !_t.Laeuft) Proviant(); if (!_t.Laeuft) return;
         Expedition(); Planung(); Packliste(); if (_t.Unterwegs) AmBerg();
     }

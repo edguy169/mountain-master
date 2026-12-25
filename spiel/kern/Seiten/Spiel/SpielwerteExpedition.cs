@@ -102,6 +102,7 @@ public sealed partial class Spielwerte
     private List<Ding> Jetzt()
     {
         var l = new List<Ding>(); if (_t.Unterwegs) { l.Add(new(Szene is { } s && _kern.Szenen is { } f ? Gross(f.Erzaehler.Ortsname(s.Ort)) : "", (T("seite.alle_nav_berg"), () => Seitennamen.AmBerg))); return l; }
+        if (Lehrdinge() is { } lehre) return lehre;
         if (Ex is not { } x) { if (Gruppe is { } g) l.Add(new(T("seite.spiel_bereit", ("uhr", Fmt.Uhr(g.Jetzt.Hour))), Unten().Select(u => (T(Untentexte[u]), (Func<string>)(() => TuUnten(u)))).ToArray())); return l; }
         if (x.AlleinFrage) l.Add(new(T("seite.spiel_allein_frage"), (T("seite.spiel_entscheiden"), () => Frage(AlleinWeiter))));
         if (x.LagerFrage is not null) l.Add(new(T(Leitentexte.Schluessel(Haltegrund.LagerWeg)), (T("seite.spiel_entscheiden"), () => Frage(LagerWeg))));
@@ -143,7 +144,7 @@ public sealed partial class Spielwerte
         return new JsonObject
         {
             ["kann_vorspulen"] = !_t.Unterwegs, ["abstieg"] = ZiehtAb && !_t.Unterwegs, ["heute"] = _t.Unterwegs ? "" : Lagermeldung, ["jetzt"] = Liste(Jetzt().Select((d, i) => new JsonObject { ["nr"] = i, ["titel"] = d.Titel, ["knoepfe"] = Texteliste(d.Knoepfe.Select(k => k.Text)) })), ["berg"] = Bergzeichnung(), ["gruppen"] = gruppen, ["andere"] = Andereteams(),
-            ["wetterquelle"] = T("seite.spiel_vom_himmel"), ["wetter"] = Liste(Aussichten(6).Skip(1).Select((p, i) => Tagesblick(Tourtag.AddDays(i + 1), p))),
+            ["wetterquelle"] = T(Lehre is null ? "seite.spiel_vom_himmel" : "karriere_kindheit.radio"), ["wetter"] = Lehre is null ? Liste(Aussichten(6).Skip(1).Select((p, i) => Tagesblick(Tourtag.AddDays(i + 1), p))) : Lehrwetter(),
             ["vorraete"] = Liste(Vorratsteile().Take(1).SelectMany(v => v.Zeilen).Take(4).Select(z => Paar(z.Name, z.Wert, z.Art))), ["plan"] = Termine(), ["leiste"] = Leiste(Seitennamen.Expedition),
         };
     }

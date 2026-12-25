@@ -71,6 +71,10 @@ public sealed class Zustand
     public Linienvorrat Linien { get; set; } = new();
     /// <summary>Startzahl der Welt, aus dem Würfel abgelesen, ohne zu würfeln.</summary>
     public long Weltsaat { get; set; } = 1;
+    /// <summary>Ganz oder Gleich18, solange man den Jungen für die Kindheit baut, sonst leer (WM-KIND).</summary>
+    public string Kindheit { get; set; } = ""; public string Kindheitsregion { get; set; } = ""; public string Kindheitsort { get; set; } = "";
+    /// <summary>Eine Tour aus der Kindheit, dazu der Name des Ziels, wenn es keiner der Berge aus der Liste ist.</summary>
+    public bool Kindertour { get; set; } public string Kinderberg { get; set; } = "";
 }
 
 /// <summary>Was die Seiten über die laufende Tour wissen müssen und nicht schon im Kern steht.</summary>

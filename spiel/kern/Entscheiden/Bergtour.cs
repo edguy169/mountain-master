@@ -120,7 +120,7 @@ public sealed partial class Bergtour
         if (Frage is not null || Notfrage is not null) return false;
         Berggruppe? g = null; foreach (var x in Gruppen) if (x.Stand == Gruppenstand.Unterwegs && (g is null || x.Jetzt < g.Jetzt)) g = x;
         if (g is null) return false;
-        var tag = g.Jetzt.Date; Mach(g);
+        var tag = g.Jetzt.Date; Mach(g); Regie?.Danach(g);
         if (Fertig) GibtLastZurueck(Gruppen.SelectMany(x => x.Leute).ToArray(), true); if (Fertig && Rettung is not null) KlaereTote();
         if (Fertig && Verlauf.Ende is null) { var t = Gruppen.Max(x => x.Jetzt); Verlauf.Ende = (DateOnly.FromDateTime(t), t.TimeOfDay.TotalHours); MerkeAusgang(); ZuEnde?.Invoke(this); }
         if (Speichert is not null && Frage is null && Notfrage is null && (Fertig || g.Jetzt.Date > tag && Gruppen.All(x => x.Stand != Gruppenstand.Unterwegs || x.Jetzt.Date > tag))) Speichert();

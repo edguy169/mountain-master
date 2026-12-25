@@ -64,14 +64,15 @@ public sealed partial class Kindheit
             string lage = "karriere_leute.szene_" + k + (k == "treffen" && !gut ? "_zu_schwach" : Region == "Kalifornien" && (k == "eis" || k == "tour_14") ? "_wand" : "");
             text.Add(T(lage));
             var antworten = antwortet ? Enumerable.Range(1, s.Antworten).Select(i => T("karriere_leute.antwort_" + k + "_" + i)).ToArray() : new[] { T("karriere_leute.weiter") };
-            return new Kindheitsszene(s.Kennung, s.Alter, new DateOnly(Geboren.Year + s.Alter, s.Kennung is "hoch" ? 5 : s.Kennung is "ende" ? 1 : 7, 1), ziel, text, antworten, antwortet ? s.Vorschlag : 0);
+            return new Kindheitsszene(s.Kennung, s.Alter, new DateOnly(Geboren.Year + s.Alter, s.Kennung is "hoch" ? 5 : s.Kennung is "ende" ? 1 : 7, 1), ziel, text, antworten, antwortet ? s.Vorschlag : 0) { Tour = Lehrplanname(s, antwortet) };
         }
     }
 
     /// <summary>Wohin es geht, in der gewählten Sprache, für jede Region fest (P188). Mit 9 ist es der nächste Klettergarten, mit 14 sucht man selbst aus.</summary>
     private string Ziel(Szene s)
     {
-        string? alter = s.Kennung switch { "tour_7" => "7", "tour_11" => "11", "wand" => "12", "eis" => "13", "hoch" => "15", "treffen_16" or "treffen_17" => "16", "gross" => "17", "tour_14" => "14", _ => null };
+        string? alter = s.Kennung switch { "tour_7" => "7", "tour_9" => "9", "tour_11" => "11", "wand" => "12", "eis" => "13", "hoch" => "15", "treffen_16" or "treffen_17" => "16", "gross" => "17", "tour_14" => "14", _ => null };
+        if (alter == "9") return _d.GetProperty("klettergaerten").TryGetProperty(Ich.Heimat, out var kg) ? kg.GetProperty("im_text")[_kern.Texte.Sprache == "de" ? 1 : 0].GetString()! : "";
         return alter is not null && _d.GetProperty("ziele").GetProperty(Region).TryGetProperty(alter, out var z) ? _e.GetProperty("ziele_im_text").GetProperty(z.GetString()!)[_kern.Texte.Sprache == "de" ? 1 : 0].GetString()! : "";
     }
 
@@ -83,7 +84,7 @@ public sealed partial class Kindheit
         var s = Szenen[_szene]; string k = Ohne(s.Kennung); bool fragt = jetzt.Antworten.Count > 1;
         _was.Clear(); _folge = fragt && _kern.Texte.Gibt("karriere_leute.folge_" + k + "_" + (wahl + 1)) ? "karriere_leute.folge_" + k + "_" + (wahl + 1) : "";
         if (s.Uebt is { } uebt && uebt[Math.Min(wahl, uebt.Length - 1)] is { } f) Uebe(f);
-        foreach (string g in s.Gelernt ?? Array.Empty<string>()) _gelernt.Add(g);
+        if (_gegangen) _folge = ""; foreach (string g in s.Gelernt ?? Array.Empty<string>()) _gelernt.Add(g);
         switch (k)
         {
             case "tour_14" when Region == "Kalifornien": _gelernt.Add("saecke"); break;
@@ -95,7 +96,7 @@ public sealed partial class Kindheit
             case "wie_oft": _oft = wahl; break;
             case "wie_schwer": _schwer = wahl; if (Freund == 0) PlaneEigene(_oft, _schwer, true); break;
             case "mit_wem": PlaneEigene(_oft, _schwer, wahl == 1); break;
-            case "treffen": Treffen(s.Alter, fragt, wahl == 0); break;
+            case "treffen": if (_geprueft is null) Treffen(s.Alter, fragt, wahl == 0); else NachPruefung(s.Alter); break;
         }
         if (Stand == Kindheitsstand.Gestorben) return;
         do _szene++; while (_szene < Szenen.Length && !Kommt(Szenen[_szene]));

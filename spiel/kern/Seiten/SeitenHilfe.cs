@@ -8,7 +8,7 @@ public static class Seitennamen
     public const string Start = "start", Ziel = "ziel", Team = "team", Heimat = "heimat", Aussehen = "aussehen", Talent = "talent",
         Charakter = "charakter", Packliste = "packliste", Einstellungen = "einstellungen", Menue = "menue", Profil = "profil", Gesicht = "gesicht",
         Expedition = "expedition", Planung = "planung", AmBerg = "berg", Bericht = "bericht", Morgen = "morgen", Frage = "frage", Blatt = "blatt", Rueckfrage = "rueckfrage",
-        Berg3D = "berg3d", Route = "route", Linie = "linie", Rollen = "rollen", Gegend = "gegend", Proviant = "proviant", Abenteuer = "abenteuer", Relief = "relief";
+        Berg3D = "berg3d", Route = "route", Linie = "linie", Rollen = "rollen", Gegend = "gegend", Proviant = "proviant", Abenteuer = "abenteuer", Relief = "relief", Karriere = "karriere", Kindheit = "kindheit", Lehre = "lehre";
 
     public static readonly IReadOnlySet<string> Ueber = new HashSet<string> { Menue, Profil, Morgen, Frage, Blatt, Rueckfrage, Rollen, Gegend };
     /// <summary>Seiten, die es nur gibt, solange eine Tour läuft.</summary>
@@ -94,7 +94,7 @@ public abstract class WerteSeite : Seite
 
     public override void BeiAuswahl(string art, JsonObject daten, Bruecke bruecke)
     {
-        string? weiter = Kern.InEinemZug(() => _tun[art](daten)); bool speichern = Kern.NachDemKlick | _entscheidungen.Contains(art);
+        string? weiter = W.Freigabe(Name, art) ? Kern.InEinemZug(() => _tun[art](daten)) : null; bool speichern = Kern.NachDemKlick | _entscheidungen.Contains(art);
         if (weiter is null)
         {
             if (art == "start_fragen")
@@ -102,6 +102,7 @@ public abstract class WerteSeite : Seite
                 Kern.Ablauf.Gezeigt(Name);   // was zu sehen ist, sagt die Oberfläche, auch wenn sie neu geladen wurde
                 SeitenHilfe.SendeTexte(Kern, bruecke, Name);
             }
+            Kern.Lehrseite?.Schicke(bruecke, Name);
             bruecke.Senden(Name, "werte", Werte());
             if (art != "start_fragen") NachWerten(bruecke);
         }

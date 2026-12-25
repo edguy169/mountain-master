@@ -26,7 +26,7 @@ public sealed partial class Spielkern
         return BeginneKarriere((angaben ?? new()) with { Spieler = k.Spieler });
     }
 
-    /// <summary>Zum Speichern und Laden mitten in der Kindheit. Gerufen werden sie, sobald das Gerüst sie anschließt (WM_ANFRAGEN).</summary>
+    /// <summary>Zum Speichern und Laden mitten in der Kindheit.</summary>
     internal void SpeichereKindheit(JsonObject stand) { if (Kindheit is { } k) stand[KindheitImStand] = k.Speichern(); }
-    internal void LadeKindheit(JsonObject stand) => Kindheit = stand[KindheitImStand] is JsonObject o ? MountainMaster.Kern.Karriere.Leute.Kindheit.Laden(this, o) : null;
+    internal void LadeKindheit(JsonObject stand) { Kindheit = stand[KindheitImStand] is JsonObject o ? MountainMaster.Kern.Karriere.Leute.Kindheit.Laden(this, o) : null; Kindheit?.Lehrtour?.HaengeWetter(); }
 }

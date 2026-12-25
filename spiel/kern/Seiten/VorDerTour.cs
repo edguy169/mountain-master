@@ -12,6 +12,7 @@ public sealed class StartSeite : WerteSeite
         new Angabe("meldungen", Typ.Liste, "fertige Texte zu Problemen beim Start oder beim Laden, sonst leer"))
     {
         Auswahl("neue_tour", "Single climb (Antwort zeige)", _ => { if (!kern.Werte.Bereit) return null; kern.Werte.NeueTour(); return Seitennamen.Ziel; });
+        Auswahl("karriere", "New career (Antwort zeige)", _ => kern.Werte.Bereit ? Seitennamen.Karriere : null);
         Auswahl("laden", "Load (Antwort zeige mit der Seite des Spielstands, oder werte mit einer Meldung)", _ => kern.Lade() ? kern.Ablauf.Seite : null);
         Auswahl("einstellungen", "Settings (Antwort zeige)", _ => Seitennamen.Einstellungen);
         Auswahl("beenden", "Quit, das Fenster schließt sich (keine Antwort)", _ => kern.Beende() ? Nichts : Seitennamen.Rueckfrage);
@@ -118,8 +119,8 @@ public abstract class NeuSeite : WerteSeite
     {
         MitMenue();
         Auswahl("wuerfeln", "Der Knopf mit dem Würfel (Antwort werte)", _ => { wuerfeln(W); return null; });
-        Auswahl("zurueck", "Back (Antwort zeige)", _ => zurueck);
-        Auswahl("weiter", weiter == Seitennamen.Team ? "Done (Antwort zeige)" : "Next (Antwort zeige)", _ => { if (!Werte()["kann_weiter"]!.GetValue<bool>()) return null; if (weiter == Seitennamen.Team) W.NeuFertig(); return weiter; });
+        Auswahl("zurueck", "Back (Antwort zeige)", _ => zurueck == Seitennamen.Team && W.InKindheit ? Seitennamen.Karriere : zurueck);
+        Auswahl("weiter", weiter == Seitennamen.Team ? "Done (Antwort zeige)" : "Next (Antwort zeige)", _ => { if (!Werte()["kann_weiter"]!.GetValue<bool>()) return null; if (weiter == Seitennamen.Team) return W.NachNeu(); return weiter; });
     }
 
     protected void MitZeilen(Action<ISeitenwerte, string, int> aendern) =>
@@ -138,6 +139,7 @@ public sealed class AussehenSeite : NeuSeite
     public AussehenSeite(Spielkern kern) : base(kern, Seitennamen.Aussehen, "New climber, Schritt 2, Name und Aussehen (P311)", Seitennamen.Heimat, Seitennamen.Talent, w => w.AussehenWuerfeln(),
         new Angabe("zeilen", Typ.Liste, SeitenHilfe.ZeilenText),
         new Angabe("frau", Typ.Wahrheit, "ja für eine Frau"),
+        new Angabe("fest", Typ.Wahrheit, "ja, wenn man hier nicht zwischen Mann und Frau wählt, in der Kindheit ist es immer ein Junge (P199)"),
         new Angabe("vorname", Typ.Text, "Vorname"),
         new Angabe("nachname", Typ.Text, "Nachname"))
     {

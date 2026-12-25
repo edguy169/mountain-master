@@ -264,7 +264,7 @@ public sealed class Wetter
         bool nebel = !gut && !nass && r.Random() < _nebel;
         int menge = (int)Math.Round(a, MidpointRounding.ToEven);
         int regen = nass && t >= _schneeUnter ? menge : 0; var (von, bis) = leicht || regen > 0 ? Schauer(z, m, ph.Art, blitz || leicht, ref r) : (0, 8);
-        return new Wetterschritt(AufZehntel(t), (int)Math.Round(v, MidpointRounding.ToEven), Stufe(v), AufZehntel(Gefuehlt(t, v)), regen, nass && t < _schneeUnter ? menge : 0, blitz, nebel, ph.Art, (byte)von, (byte)bis);
+        return MitRegie(tag, schritt * 8 + 4, hoehe, new Wetterschritt(AufZehntel(t), (int)Math.Round(v, MidpointRounding.ToEven), Stufe(v), AufZehntel(Gefuehlt(t, v)), regen, nass && t < _schneeUnter ? menge : 0, blitz, nebel, ph.Art, (byte)von, (byte)bis));
     }
 
     /// <summary>
@@ -281,7 +281,10 @@ public sealed class Wetter
     public Wetterschritt Weniger(in Wetterschritt s, double mal) { if (mal == 1) return s; double v = s.WindKmh * mal; return s with { WindKmh = (int)Math.Round(v, MidpointRounding.ToEven), Wind = Stufe(v), Gefuehlt = AufZehntel(Gefuehlt(s.Grad, v)) }; }
 
     /// <summary>Das Wetter zu einer Uhrzeit.</summary>
-    public Wetterschritt Um(string zone, double hoehe, DateOnly tag, double stunde) => Schritt(zone, hoehe, tag, stunde < 8 ? 0 : stunde < 16 ? 1 : 2).Zur(stunde);
+    public Wetterschritt Um(string zone, double hoehe, DateOnly tag, double stunde) => MitRegie(tag, stunde, hoehe, Schritt(zone, hoehe, tag, stunde < 8 ? 0 : stunde < 16 ? 1 : 2).Zur(stunde));
+    /// <summary>Auf den festen Touren der Kindheit gehört das Wetter zur Geschichte (P188). Sonst ist hier nichts, und das Wetter ist, wie es ist.</summary>
+    public Func<DateOnly, double, double, Wetterschritt, Wetterschritt>? Regie { get; set; }
+    private Wetterschritt MitRegie(DateOnly tag, double stunde, double hoehe, Wetterschritt w) => Regie is null ? w : Regie(tag, stunde, hoehe, w);
 
     /// <summary>Die drei Schritte eines Tages.</summary>
     public Wetterschritt[] Tag(string zone, double hoehe, DateOnly tag) => new[] { Schritt(zone, hoehe, tag, 0), Schritt(zone, hoehe, tag, 1), Schritt(zone, hoehe, tag, 2) };

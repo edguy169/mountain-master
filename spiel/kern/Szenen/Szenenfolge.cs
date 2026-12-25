@@ -40,6 +40,9 @@ public sealed partial class Szenenfolge
     /// <summary>Wie der Spieler die Tour spielen will (P36). Umschalten geht jederzeit, auch mitten in der Tour.</summary>
     public Spielweise Spielweise { get => _t.Spielweise; set => _t.Spielweise = value; }
 
+    /// <summary>Hier hält die Tour an, ohne dass es eine Szene gibt. Nur auf den festen Touren der Kindheit, dort ist dann eine Lektion dran (WM-KIND).</summary>
+    public Func<Berggruppe, bool>? Halt { get; set; }
+
     // ---- Ablauf -------------------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Weiter bis zur nächsten Szene. null heißt, die Tour ist zu Ende.</summary>
@@ -49,6 +52,7 @@ public sealed partial class Szenenfolge
         while (!ZuEnde)
         {
             Hilft(); if (_b.Gruppe is not { } g) { Schluss(); break; }
+            if (Halt is not null && !Gefragt && Halt(g)) { Hole(); return null; }
             bool erste = Tagebuch.Count == 0 && !Gefragt && !_b.Begonnen; if (erste) Hole();                         // der Aufbruch
             if (!Gefragt && !Vorbei(g)) Tritt();
             bool passiert = _wartet.Any(s => _r.IstSzene(s.Kennung)); var bis = g.Jetzt; int feld = g.Feld; if (!Gefragt && passiert && !Vorbei(g) && g.NeuEntscheiden) Tritt();      // sie reden gleich darüber, das gehört in dieselbe Szene

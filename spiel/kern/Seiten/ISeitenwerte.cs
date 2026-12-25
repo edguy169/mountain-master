@@ -126,6 +126,23 @@ public interface ISeitenwerte
     /// <summary>Eine Reliefkarte als Bild, leer wenn es die Kennung nicht gibt.</summary>
     (string Bild, string Rand) Reliefdaten(string schluessel);
 
+    // ---- Kindheit und Jugend (WM-KIND)
+    /// <summary>Ja, solange man die Kindheit spielt oder den Jungen dafür baut.</summary>
+    bool InKindheit { get; }
+    string KindheitBeginnen(bool ganz);
+    JsonObject Kindheitsseite();
+    string KindheitAntwort(int nr);
+    /// <summary>Nein für einen Knopf, der auf einer festen Tour noch nicht dran war. Ohne Kindheit immer ja.</summary>
+    bool Freigabe(string seite, string art);
+    /// <summary>Was der Mentor auf dieser Seite zeigt, null ohne feste Tour.</summary>
+    JsonObject? Lehrblatt(string seite);
+    void KarteGedreht();
+    string LehreUeberspringen();
+    /// <summary>Die Seite nach dem letzten Schritt beim neuen Kletterer.</summary>
+    string NachNeu();
+    /// <summary>Was nach dem Bericht kommt: die nächste Tour oder die Geschichte der Kindheit.</summary>
+    string NachBericht();
+
     // ---- Für die 3D-Ansicht (S6.3)
     /// <summary>Ort, Zeit und Figur für die 3D-Ansicht, null wenn es von diesem Berg noch keine Karte gibt.</summary>
     Bergfrage? Berg3D { get; }

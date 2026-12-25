@@ -46,9 +46,11 @@ public sealed partial class Spielwerte
         if (_z.Profil == _neuNummer) _z.Profil = k.Nummer; _neu = null; _neuNummer = _neuStufe = 0;
     }
 
+    public string NachNeu() { if (_z.Kindheit.Length > 0) return Einwaende().Count > 0 ? Seitennamen.Charakter : KindheitFertig(); NeuFertig(); return Seitennamen.Team; }
+
     private JsonObject NeuWerte(NeuerSchritt schritt, IEnumerable<JsonNode?>? zeilen = null)
     {
-        var n = Neu; var e = Einwaende(schritt); var o = new JsonObject { ["name"] = (n.Vorname + " " + n.Nachname).Trim(), ["wer"] = T("seite.spiel_alter_aus", ("alter", n.Alter), ("ort", Ortsname(n.Heimat))), ["gesicht"] = NeuesGesicht(n), ["kann_weiter"] = e.Count == 0, ["grund"] = e.Count == 0 ? "" : e[0].In(_kern.Texte) };
+        var n = Neu; var e = Einwaende(schritt); var o = new JsonObject { ["name"] = (n.Vorname + " " + n.Nachname).Trim(), ["wer"] = _z.Kindheit.Length > 0 ? T("karriere_kindheit.neu_wer", ("ort", Wohnort(_z.Kindheitsort))) : T("seite.spiel_alter_aus", ("alter", n.Alter), ("ort", Ortsname(n.Heimat))), ["gesicht"] = NeuesGesicht(n), ["kann_weiter"] = e.Count == 0, ["grund"] = e.Count == 0 ? "" : e[0].In(_kern.Texte) };
         if (zeilen is not null) o["zeilen"] = Liste(zeilen); return o;
     }
     private JsonObject NeuesGesicht(NeuerKletterer n)
@@ -63,12 +65,13 @@ public sealed partial class Spielwerte
     private IReadOnlyList<string> Laender => _kern.Anlage.Laender.Where(l => Startregeln.Aufnahme(l, _z.Jahr)).OrderBy(l => T(Bezeichnungen.Laender[l]), StringComparer.Ordinal).ToArray();
     public JsonObject Heimat()
     {
+        if (_z.Kindheit.Length > 0) return Kinderheimat();
         var n = Neu; var z = new List<JsonNode?> { Zeile("land", "seite.heimat_land", Landname(n.Land, n.Heimat), Laender.Count), Zeile("ort", "seite.heimat_ort", Ortsname(n.Heimat), _kern.Anlage.Namen.Orte(n.Land).Count()), Zeile("alter", "seite.heimat_alter", n.Alter.ToString(), n.AlterWahl.Count) };
         if (n.SherpaMoeglich) z.Add(Zeile("sherpa", "seite.heimat_sherpa", JaNein(n.SherpaGewaehlt))); return NeuWerte(NeuerSchritt.Heimat, z);
     }
     public void HeimatAendern(string zeile, int richtung)
     {
-        var n = Neu; string liste = n.Namensliste;
+        if (_z.Kindheit.Length > 0) { KinderheimatAendern(zeile, richtung); return; } var n = Neu; string liste = n.Namensliste;
         switch (zeile)
         {
             case "land": string land = Naechstes(Laender, n.Land, richtung); n.SetzeHeimat(land, _kern.Anlage.Namen.Orte(land).First()); n.SherpaGewaehlt = false; break;
@@ -85,7 +88,7 @@ public sealed partial class Spielwerte
         var n = Neu; if (!n.AlterWahl.Contains(n.Alter)) n.Alter = n.AlterWahl[0]; if (name) n.WuerfleName(W);
         if (name && _kern.Anlage.Namen.Typ(n.Namensliste) is var typ && typ != _kern.Anlage.Namen.Typ(liste)) n.Aussehen = n.Aussehen with { Typ = typ }; PassePunkteAn();
     }
-    public void HeimatWuerfeln() { var n = Neu; string l = n.Namensliste; n.WuerfleHeimat(W); NachHeimat(l, true); }
+    public void HeimatWuerfeln() { if (_z.Kindheit.Length > 0) { _z.Kindheitsregion = W.Choice(Regionen.Keys.ToList()); NimmHeimat(W.Choice(Regionen[_z.Kindheitsregion].ToList())); return; } var n = Neu; string l = n.Namensliste; n.WuerfleHeimat(W); NachHeimat(l, true); }
 
     // ---- Aussehen --------------------------------------------------------------------------------------------------------------------
 
@@ -94,7 +97,7 @@ public sealed partial class Spielwerte
         var n = Neu; var a = n.Aussehen; var frisuren = _kern.Anlage.Frisuren(n.Frau, _z.Jahr); string Name(IReadOnlyDictionary<string, string> d, string k) => d.TryGetValue(k, out var s) ? T(s) : "";
         var z = new List<JsonNode?> { Zeile("typ", "seite.aussehen_typ", Name(Bezeichnungen.Typen, a.Typ), Typen.Count), Zeile("gesicht", "seite.aussehen_gesicht", T("seite.spiel_nr_von", ("nr", a.Gesicht + 1), ("zahl", AussehenWahl.Gesichter))), Zeile("haar", "seite.aussehen_haar", Name(Bezeichnungen.Frisuren, a.Frisur), frisuren.Count), Zeile("haarfarbe", "seite.aussehen_haarfarbe", Name(Bezeichnungen.Haarfarben, a.Haarfarbe)) };
         if (!n.Frau) z.Add(Zeile("bart", "seite.aussehen_bart", Name(Bezeichnungen.Baerte, a.Bart))); z.Add(Zeile("brille", "seite.aussehen_brille", JaNein(a.Brille))); z.Add(Zeile("kopf", "seite.aussehen_kopf", Name(Bezeichnungen.Koepfe, a.Kopf)));
-        var o = NeuWerte(NeuerSchritt.Aussehen, z); o["frau"] = n.Frau; o["vorname"] = n.Vorname; o["nachname"] = n.Nachname; return o;
+        var o = NeuWerte(NeuerSchritt.Aussehen, z); o["frau"] = n.Frau; o["fest"] = _z.Kindheit.Length > 0; o["vorname"] = n.Vorname; o["nachname"] = n.Nachname; return o;
     }
     private IReadOnlyList<string> Typen => _kern.Anlage.GesichtsTypen.ToArray();
     public void AussehenAendern(string zeile, int richtung)
@@ -106,7 +109,7 @@ public sealed partial class Spielwerte
         };
     }
     public void AussehenWuerfeln() => Neu.WuerfleAussehen(W);
-    public void GeschlechtWaehlen(bool frau) { var n = Neu; if (n.Frau == frau) return; n.Frau = frau; n.Aussehen = n.Aussehen with { Bart = "", Frisur = _kern.Anlage.Frisuren(frau, _z.Jahr)[0] }; n.WuerfleName(W); }
+    public void GeschlechtWaehlen(bool frau) { var n = Neu; if (n.Frau == frau || _z.Kindheit.Length > 0) return; n.Frau = frau; n.Aussehen = n.Aussehen with { Bart = "", Frisur = _kern.Anlage.Frisuren(frau, _z.Jahr)[0] }; n.WuerfleName(W); }
     public void NameSchreiben(string vorname, string nachname)
     {
         static string Sauber(string s) => new string(s.Where(c => !char.IsControl(c)).ToArray()).Trim() is var t && t.Length > NeuerKletterer.NameHoechstens ? t[..NeuerKletterer.NameHoechstens] : t; (Neu.Vorname, Neu.Nachname) = (Sauber(vorname), Sauber(nachname));
@@ -130,6 +133,7 @@ public sealed partial class Spielwerte
     public JsonObject Talent()
     {
         var n = Neu; var z = new List<JsonNode?> { Zeile("talent", "seite.talent_talent", T(Bezeichnungen.Schluessel(n.Talent)), Talente.Count), Zeile("schwerpunkt", "seite.talent_schwerpunkt", T(Bezeichnungen.Schluessel(n.Schwerpunkt))) }; if (!OhnePunkte) z.Add(Zeile("punkte", "seite.talent_punkte", n.Punkte.ToString(), n.PunkteWahl.Count));
+        if (_z.Kindheit.Length > 0) { z = z.Take(2).ToList(); var kind = NeuWerte(NeuerSchritt.Talent, z); kind["faehigkeiten"] = new JsonArray(); kind["uebrig"] = ""; return kind; }      // was man kann, lernt man erst noch
         var o = NeuWerte(NeuerSchritt.Talent, z); o["faehigkeiten"] = Liste(Enumerable.Range(0, Begriffe.AnzahlFaehigkeiten).Select(i => new JsonObject { ["id"] = ((Faehigkeit)i).Code(), ["name"] = T(Bezeichnungen.Schluessel((Faehigkeit)i)), ["wert"] = (int)n.Werte[i], ["mehr"] = KannMehr(i), ["weniger"] = n.Werte[i] > 1 }));
         o["uebrig"] = OhnePunkte ? "" : T(Uebrig == 1 ? "seite.spiel_ein_punkt_uebrig" : "seite.spiel_punkte_uebrig", ("zahl", Uebrig)); return o;
     }

@@ -14,7 +14,11 @@ public sealed record Kindheitsangaben(string Region, string Ort, string Vorname,
 /// <param name="Kennung">Zum Beispiel tour_11.</param>
 /// <param name="Ziel">Wohin es geht, der Name aus daten/kindheit.json, leer zuhause.</param>
 /// <param name="Antworten">Mindestens eine. Bei nur einer geht es einfach weiter.</param>
-public sealed record Kindheitsszene(string Kennung, int Alter, DateOnly Tag, string Ziel, IReadOnlyList<TextRef> Text, IReadOnlyList<TextRef> Antworten, int Vorschlag);
+public sealed record Kindheitsszene(string Kennung, int Alter, DateOnly Tag, string Ziel, IReadOnlyList<TextRef> Text, IReadOnlyList<TextRef> Antworten, int Vorschlag)
+{
+    /// <summary>Die feste Tour, die man hier wirklich geht (WM-KIND), sonst leer.</summary>
+    public string Tour { get; init; } = "";
+}
 
 public enum Kindheitsstand : byte { Laeuft, Fertig, Gestorben }
 
@@ -75,6 +79,9 @@ public sealed partial class Kindheit
     /// <summary>Region und ihre Wohnorte (P81).</summary>
     public static IReadOnlyDictionary<string, IReadOnlyList<string>> Regionen(Spielkern kern) =>
         Leuteregeln.Von(kern.Karriereregeln, kern.Anlage).D.GetProperty("kindheit").GetProperty("startregionen").EnumerateObject().ToDictionary(r => r.Name, r => (IReadOnlyList<string>)r.Value.GetProperty("orte").EnumerateObject().Select(o => o.Name).ToArray(), StringComparer.Ordinal);
+
+    /// <summary>Land und Namensliste zu einem Wohnort dieser Region.</summary>
+    public static (string Land, string Liste) Heimat(Spielkern kern, string region, string ort) { var r = Leuteregeln.Von(kern.Karriereregeln, kern.Anlage).D.GetProperty("kindheit").GetProperty("startregionen").GetProperty(region); return (r.GetProperty("land").GetString()!, r.GetProperty("orte").GetProperty(ort).GetString()!); }
 
     // ---- Anfang ----------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -187,7 +194,7 @@ public sealed partial class Kindheit
         (_tage, _schwere, _allein) = ((int)s.Touren, wieSchwer switch { 0 => 4, 1 => 5, _ => 7 }, allein || Freund == 0);
         double tage = Math.Max(0, _tage - _gespielt) / 20; var g = _e.GetProperty("gefahr_je_20_tage").GetProperty(wieSchwer switch { 0 => "leicht", 1 => "passend", _ => "schwer" }); var a = _e.GetProperty("allein_mal");
         double verletzt = 1 - Math.Pow(1 - g[0].GetDouble() * (_allein ? a[0].GetDouble() : 1), tage), tot = 1 - Math.Pow(1 - g[1].GetDouble() * (_allein ? a[1].GetDouble() : 1), tage);
-        if (_w.Random() < tot) { Stand = Kindheitsstand.Gestorben; return; }
+        if (_ruhig) (verletzt, tot) = (0, 0); if (_w.Random() < tot) { Stand = Kindheitsstand.Gestorben; return; }
         if (_w.Random() < verletzt) _verletzt = _e.GetProperty("verletzt_kostet").GetDouble();
         if (!_allein && _w.Random() < tot) { FreundStirbt(); _was.Add("freund_tot"); }
         if (_verletzt > 0) _was.Add("verletzt");
@@ -218,7 +225,7 @@ public sealed partial class Kindheit
     {
         ["v"] = Version, ["stand"] = (int)Stand, ["region"] = Region, ["alter"] = Alter, ["szene"] = _szene, ["leute"] = new JsonArray(Spieler, Freund, Mentor), ["zweiter"] = ZweiterMentor, ["beruf"] = Beruf,
         ["ja"] = new JsonArray(PruefungGeschafft, FreundGeschafft, SeilGeschenkt, Spektakulaer, _allein), ["zahlen"] = new JsonArray(_verletzt, _gespielt, (double)_schwere, (double)_tage, (double)_oft, (double)_schwer, (double)_bestandenMit), ["folge"] = _folge, ["gelernt"] = Texte(_gelernt), ["was"] = Texte(_was),
-        ["koennen"] = Zahlen(_koennen), ["freund"] = Zahlen(_freundKoennen), ["training"] = Zahlen(_training), ["touren"] = new JsonArray(_touren.Select(t => (JsonNode?)new JsonArray(t.Jahr, t.Stufe)).ToArray()), ["wuerfel"] = Wuerfelstand.Schreibe(_w),
+        ["koennen"] = Zahlen(_koennen), ["freund"] = Zahlen(_freundKoennen), ["training"] = Zahlen(_training), ["touren"] = new JsonArray(_touren.Select(t => (JsonNode?)new JsonArray(t.Jahr, t.Stufe)).ToArray()), ["wuerfel"] = Wuerfelstand.Schreibe(_w), ["lehrtour"] = Lehrtour?.Speichern(), ["art"] = (int)Weg,
     };
     private static JsonArray Zahlen(IEnumerable<double> l) => new(l.Select(x => (JsonNode?)x).ToArray());
     private static JsonArray Texte(IEnumerable<string> l) => new(l.Select(x => (JsonNode?)x).ToArray());
@@ -238,6 +245,7 @@ public sealed partial class Kindheit
         foreach (var x in o["gelernt"]!.AsArray()) k._gelernt.Add(x!.GetValue<string>());
         foreach (var x in o["was"]!.AsArray()) k._was.Add(x!.GetValue<string>());
         foreach (var x in o["touren"]!.AsArray()) k._touren.Add(new(x![0]!.GetValue<int>(), x[1]!.GetValue<int>()));
+        k.Weg = (Kindheitsart)(o["art"]?.GetValue<int>() ?? 0); if (o["lehrtour"] is JsonObject lt) k.Lehrtour = Lehrtour.Laden(kern, k, lt);
         return k;
     }
 }

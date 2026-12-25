@@ -51,7 +51,7 @@ public sealed partial class Bergtour
             var wie = b.Wie; if (wie.MitHaken && HaengtBis(g, l, b) is double h) wie = wie with { HoechstensStunden = h };
             var koerper = l.Select(x => x.Geher).ToArray(); bool ohneSeil = koerper.Any(x => x.Zuletzt == Seilart.OhneSeil);
             if (st.Pendel is { Zurueck: false } && !wie.AmFixseil && seil.Lauf.Versuche == 0 && ReferenceEquals(seil, g.Seile[0])) Melde(g, "berg.pendel");
-            var e = b.Abseilen ? _u.SeileAb(koerper, st, tag, uhr, _w) : _u.Versuche(koerper, st, wie, tag, uhr, _w, seil.Lauf, g.Stelle);
+            var e = b.Abseilen ? _u.SeileAb(koerper, st, tag, uhr, _w) : _u.Versuche(koerper, st, wie, tag, uhr, _w, seil.Lauf, g.Stelle); if (Regie is not null) e = MitRegie(g, st, e, seil.Fehlversuche);
             if (e.Ausgang == Ausgang.NichtMoeglich) { halt = true; g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; dauer = Math.Max(dauer, .1); continue; }
             double stunden = e.Stunden; dauer = Math.Max(dauer, stunden);
             Schreibe(g, st, l, wie, b.Abseilen, e, stunden); Trage(g, l, e.Stuecke, danach);
@@ -219,7 +219,7 @@ public sealed partial class Bergtour
             double h = Math.Min(stunden, Math.Max(.05, bis)); bool schlaf = lager && h >= 3 && (nachts || stunden <= 12); if (!schlaf) h = Math.Min(h, 4); else if (h > 8.5) h -= 8;       // erst wach, dann acht Stunden Schlaf bis zum Morgen
             if (schlaf && Math.Min(stunden, Math.Max(.05, bis)) > 8.5) schlaf = false;
             if (lager && bauen > 0 && !g.Gebaut) { g.Gebaut = true; h = Math.Min(stunden, bauen); Arbeiten(g, leute, h, Um(feld, g.Jetzt)); Vor(g, h); stunden -= h; continue; }
-            var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); var e = _u.Warte(leute.Select(l => l.Geher).ToArray(), feld, tag, uhr, h, _w, schlaf && nachts ? l => l.Koerper.WachtRechtzeitigAuf : null); var u = Um(feld, g.Jetzt, nass); var danach = new List<Action>();
+            var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); var e = _u.Warte(leute.Select(l => l.Geher).ToArray(), feld, tag, uhr, h, _w, schlaf && nachts ? l => l.Koerper.WachtRechtzeitigAuf : null); if (Regie is not null) e = MitRegie(g, g.Naechste, e, 0); var u = Um(feld, g.Jetzt, nass); var danach = new List<Action>();
             for (int i = 0; i < leute.Count; i++)
             {
                 var l = leute[i]; int vorher = Verletzt(l.Koerper); if (!_untenHerum) foreach (var x in e.Stuecke[i].Unfaelle) _k.Verunglueckt(l.Koerper, x, _w, Meldungen, l.Geher.Ausstattung.Hat(Bewegung.Teil.Helm));

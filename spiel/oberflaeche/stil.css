@@ -517,3 +517,37 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .einteilen { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; padding-top: 12px; border-top: 1px solid var(--kastenrand); }
 .einteilen .zeile .name { width: 128px; } .einteilen .zeile .wert { height: 40px; font-size: 16px; } .einteilen .pfeil { width: 44px; height: 40px; }
 .bericht .relief { margin: 0; }
+
+/* ---- Kindheit und Jugend (WM-KIND) ---- */
+.karriere { display: flex; flex-direction: column; padding: 44px 56px 34px; min-height: 0; flex: 1; }
+.anfaenge { flex: 1; display: flex; justify-content: center; align-items: center; gap: 56px; }
+.anfang { width: 560px; padding: 0; border: 0; background: none; text-align: left; }
+.anfang .blatt { gap: 14px; padding: 22px 22px 30px; }
+.anfang .szenenbild { height: 330px; }
+.anfang h2 { font-size: 34px; font-weight: 700; }
+.anfang p { font-size: 18px; line-height: 1.5; min-height: 108px; }
+.szenenbild { width: 100%; flex: none; display: block; object-fit: cover; }
+.kindheit .papier { width: 860px; flex: none; }
+.kindheit .szenenbild { flex: 1; min-height: 0; }
+.kindheit .unterschrift { flex: none; padding-top: 14px; }
+.erzaehlt { gap: 18px; overflow-y: auto; flex: 0 1 auto; min-height: 0; }
+.erzaehlt p { font-size: 21px; line-height: 1.5; }
+.wege { display: flex; flex-direction: column; gap: 12px; padding-top: 22px; flex: none; }
+.gross.lang { width: 100%; height: auto; min-height: 54px; padding: 10px 22px; white-space: normal; }
+.auslassen { border-color: var(--rand); color: var(--hell); align-self: center; }
+
+.lehrblatt { position: absolute; inset: 0; pointer-events: none; }
+.lehrblatt > * { pointer-events: auto; position: absolute; }
+.lehrblatt > .auslassen { left: 24px; bottom: 116px; width: 172px; height: auto; min-height: 38px; padding: 6px 10px; white-space: normal; background: var(--schiefer); }
+.lehrblatt .sagt { left: 260px; bottom: 34px; width: 720px; }
+.lehrblatt .sagt .blatt { flex-direction: row; align-items: center; gap: 20px; padding: 20px 26px; }
+.lehrblatt .sagt .wer { font-family: var(--schmal); font-size: 20px; font-weight: 600; }
+.lehrblatt .sagt .hand { font-size: 22px; line-height: 1.35; }
+.leuchtet { border-radius: 5px; animation: leuchten 1.6s ease-in-out infinite; }
+@keyframes leuchten { 0%, 100% { box-shadow: 0 0 0 3px rgba(232, 174, 92, 0.95), 0 0 10px 2px rgba(232, 174, 92, 0.35); } 50% { box-shadow: 0 0 0 5px rgba(232, 174, 92, 0.75), 0 0 26px 10px rgba(232, 174, 92, 0.55); } }
+#ansicht.leuchtet { position: relative; z-index: 1; }
+[data-fehlt~="nav"] .navknopf, [data-fehlt~="umschalter"] .umschalter, [data-fehlt~="umplanen"] [data-merk="umplanen"], [data-fehlt~="rucksaecke"] .seil .weiter, [data-fehlt~="ganze_tour"] .heute .weiter, [data-fehlt~="heute"] .kasten.heute { display: none; }
+[data-fehlt~="ich"] .nav .ich { pointer-events: none; }
+.lehrblatt .vergleich { left: 252px; bottom: 96px; width: 760px; }
+.lehrblatt .vergleich .blatt { padding: 14px 26px 18px; }
+.vz { display: grid; grid-template-columns: 150px 1fr 1fr; gap: 18px; padding: 10px 0; border-top: 1px solid #B9AE97; font-size: 18px; } .vz span:first-child { font-weight: 600; } .vz.oben { border: 0; font-family: var(--schmal); font-size: 22px; font-weight: 700; }
