@@ -1,0 +1,1476 @@
+{
+ "stand": "gerechnet von lagen.py rechnen",
+ "routen": {
+  "ROUTE_MX_PINGORA_PEAK_EAST_LEDGES_FIRST_SUMMIT_ASCENT": [
+   {
+    "name": "Einstieg rechts vom South Buttress",
+    "lat": 42.777938,
+    "lon": -109.224646,
+    "z": 3420,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Bänder quer über die Ostwand",
+    "lat": 42.778515,
+    "lon": -109.224728,
+    "z": 3490,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 42.779235,
+    "lon": -109.224707,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rinne unter dem Vorgipfel",
+    "lat": 42.779528,
+    "lon": -109.224992,
+    "z": 3560,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 42.779021,
+    "lon": -109.224811,
+    "z": 3581,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Große flache Platten zur Südostecke",
+    "lat": 42.778883,
+    "lon": -109.225206,
+    "z": 3590,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Pingora",
+    "lat": 42.778959,
+    "lon": -109.225497,
+    "z": 3610,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MX_PINGORA_PEAK_NORTHEAST_FACE": [
+   {
+    "name": "Rampe am Wandfuß",
+    "lat": 42.78023,
+    "lon": -109.223799,
+    "z": 3290,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Verschneidung mit Dach",
+    "lat": 42.779952,
+    "lon": -109.224491,
+    "z": 3370,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Schräge Bänder nach links",
+    "lat": 42.779811,
+    "lon": -109.224691,
+    "z": 3450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Weite 5.9-Stelle",
+    "lat": 42.77967,
+    "lon": -109.22489,
+    "z": 3520,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kurzer Schlüsselkamin",
+    "lat": 42.77932,
+    "lon": -109.225487,
+    "z": 3580,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Pingora",
+    "lat": 42.778959,
+    "lon": -109.225497,
+    "z": 3610,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_PINGORA_PEAK_SOUTH_BUTTRESS": [
+   {
+    "name": "Fuß des Südpfeilers",
+    "lat": 42.777945,
+    "lon": -109.225135,
+    "z": 3450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Großes Band",
+    "lat": 42.778307,
+    "lon": -109.225223,
+    "z": 3500,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Fuß der K-Risse",
+    "lat": 42.778524,
+    "lon": -109.225314,
+    "z": 3570,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Ausstieg über den K-Rissen",
+    "lat": 42.778598,
+    "lon": -109.22541,
+    "z": 3595,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Pingora",
+    "lat": 42.778959,
+    "lon": -109.225497,
+    "z": 3610,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_PINGORA_PEAK_WEST_FACE": [
+   {
+    "name": "Sattel zwischen Tiger Tower und Pingora",
+    "lat": 42.779696,
+    "lon": -109.226552,
+    "z": 3400,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Erste Länge frei und technisch",
+    "lat": 42.779687,
+    "lon": -109.225966,
+    "z": 3450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Schräg links hinauf",
+    "lat": 42.779471,
+    "lon": -109.225972,
+    "z": 3540,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Pingora",
+    "lat": 42.778959,
+    "lon": -109.225497,
+    "z": 3610,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_PINGORA_PEAK_NORTH_FACE": [
+   {
+    "name": "Fuß der Nordwand",
+    "lat": 42.780947,
+    "lon": -109.223582,
+    "z": 3250,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 42.780594,
+    "lon": -109.224082,
+    "z": 3290,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.780602,
+    "lon": -109.22457,
+    "z": 3291,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Untere Seillängen",
+    "lat": 42.780112,
+    "lon": -109.225465,
+    "z": 3340,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Wandmitte",
+    "lat": 42.779824,
+    "lon": -109.225473,
+    "z": 3450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Obere Nordwand",
+    "lat": 42.779537,
+    "lon": -109.225579,
+    "z": 3540,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Pingora",
+    "lat": 42.778959,
+    "lon": -109.225497,
+    "z": 3610,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_PINGORA_PEAK_EAST_FACE_LEFT_SIDE_CRACKS": [
+   {
+    "name": "Rechter der parallelen Risse am Schneefleck",
+    "lat": 42.778709,
+    "lon": -109.223255,
+    "z": 3330,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Großes Grasband",
+    "lat": 42.778578,
+    "lon": -109.224139,
+    "z": 3430,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Zweites großes Band",
+    "lat": 42.77873,
+    "lon": -109.224624,
+    "z": 3500,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Steile Handrisse",
+    "lat": 42.778806,
+    "lon": -109.224915,
+    "z": 3570,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Pingora",
+    "lat": 42.778959,
+    "lon": -109.225497,
+    "z": 3610,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_PINGORA_PEAK_SOUTHWEST_FACE_RIGHT": [
+   {
+    "name": "Verschneidung links vom South Buttress",
+    "lat": 42.778109,
+    "lon": -109.226402,
+    "z": 3440,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kopf der großen Schuppe",
+    "lat": 42.778176,
+    "lon": -109.226107,
+    "z": 3480,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Nische unter dem kleinen Dach",
+    "lat": 42.778537,
+    "lon": -109.226096,
+    "z": 3550,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Band unter dem Gipfelschlitz",
+    "lat": 42.778681,
+    "lon": -109.226092,
+    "z": 3585,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Pingora",
+    "lat": 42.778959,
+    "lon": -109.225497,
+    "z": 3610,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_PINGORA_PEAK_THE_SOUTHERNERS": [
+   {
+    "name": "Unterer östlicher Sporn",
+    "lat": 42.778562,
+    "lon": -109.223064,
+    "z": 3310,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Unterbrochene Risse",
+    "lat": 42.778502,
+    "lon": -109.223848,
+    "z": 3400,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Wandlänge 5.10+",
+    "lat": 42.778655,
+    "lon": -109.22443,
+    "z": 3465,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Sichelriss",
+    "lat": 42.778731,
+    "lon": -109.224722,
+    "z": 3520,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Pingora",
+    "lat": 42.778959,
+    "lon": -109.225497,
+    "z": 3610,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_PINGORA_PEAK_STEALING_THUNDER": [
+   {
+    "name": "Risssystem rechts der Daley-Route",
+    "lat": 42.780231,
+    "lon": -109.223896,
+    "z": 3295,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Untere Längen",
+    "lat": 42.779877,
+    "lon": -109.224298,
+    "z": 3380,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Querung am dünnen Saum",
+    "lat": 42.779666,
+    "lon": -109.224597,
+    "z": 3470,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Obere Wand mit Handriss",
+    "lat": 42.779525,
+    "lon": -109.224797,
+    "z": 3540,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Pingora",
+    "lat": 42.778959,
+    "lon": -109.225497,
+    "z": 3610,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_PINGORA_PEAK_LEICHTESTER_WEG": [
+   {
+    "name": "Einstieg rechts vom South Buttress",
+    "lat": 42.777938,
+    "lon": -109.224646,
+    "z": 3420,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Bänder quer über die Ostwand",
+    "lat": 42.778515,
+    "lon": -109.224728,
+    "z": 3490,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 42.779235,
+    "lon": -109.224707,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rinne unter dem Vorgipfel",
+    "lat": 42.779528,
+    "lon": -109.224992,
+    "z": 3560,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 42.779021,
+    "lon": -109.224811,
+    "z": 3581,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Große flache Platten zur Südostecke",
+    "lat": 42.778883,
+    "lon": -109.225206,
+    "z": 3590,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Pingora",
+    "lat": 42.778959,
+    "lon": -109.225497,
+    "z": 3610,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_PINGORA_PEAK_ABSTIEG": [
+   {
+    "name": "Fuß des Südpfeilers",
+    "lat": 42.777945,
+    "lon": -109.225135,
+    "z": 3450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Fuß der K-Risse",
+    "lat": 42.778523,
+    "lon": -109.225217,
+    "z": 3560,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Band am Südgrat",
+    "lat": 42.778811,
+    "lon": -109.225208,
+    "z": 3592,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Pingora",
+    "lat": 42.778959,
+    "lon": -109.225497,
+    "z": 3610,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MONOLITH_PEAK_ABSTIEG": [
+   {
+    "name": "Lizard Head Meadows",
+    "lat": 42.770354,
+    "lon": -109.195724,
+    "z": 3450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 42.770269,
+    "lon": -109.194944,
+    "z": 3450,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.770045,
+    "lon": -109.194462,
+    "z": 3450,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.770096,
+    "lon": -109.193091,
+    "z": 3450,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.769802,
+    "lon": -109.192709,
+    "z": 3450,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.769713,
+    "lon": -109.191636,
+    "z": 3450,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.769422,
+    "lon": -109.191449,
+    "z": 3450,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.768556,
+    "lon": -109.191376,
+    "z": 3450,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.767894,
+    "lon": -109.190515,
+    "z": 3450,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.767232,
+    "lon": -109.189655,
+    "z": 3450,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.766794,
+    "lon": -109.189276,
+    "z": 3451,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.766144,
+    "lon": -109.189198,
+    "z": 3476,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.765188,
+    "lon": -109.187954,
+    "z": 3592,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Schutthang unter dem Dog Tooth",
+    "lat": 42.765105,
+    "lon": -109.187272,
+    "z": 3650,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 42.764596,
+    "lon": -109.186994,
+    "z": 3680,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.763948,
+    "lon": -109.187013,
+    "z": 3715,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.763437,
+    "lon": -109.186539,
+    "z": 3753,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.76279,
+    "lon": -109.186655,
+    "z": 3770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Schulter am Dog Tooth Peak",
+    "lat": 42.762277,
+    "lon": -109.186084,
+    "z": 3770,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 42.761768,
+    "lon": -109.185805,
+    "z": 3770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.761337,
+    "lon": -109.185916,
+    "z": 3770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.760824,
+    "lon": -109.185344,
+    "z": 3770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.759883,
+    "lon": -109.185078,
+    "z": 3762,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Flaches Plateau",
+    "lat": 42.758647,
+    "lon": -109.184332,
+    "z": 3710,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 42.757634,
+    "lon": -109.184068,
+    "z": 3710,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.757122,
+    "lon": -109.183595,
+    "z": 3636,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.756534,
+    "lon": -109.18283,
+    "z": 3614,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.756246,
+    "lon": -109.182838,
+    "z": 3606,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.756025,
+    "lon": -109.182551,
+    "z": 3606,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.756017,
+    "lon": -109.182063,
+    "z": 3611,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.755282,
+    "lon": -109.181107,
+    "z": 3643,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.754618,
+    "lon": -109.180149,
+    "z": 3710,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.754603,
+    "lon": -109.179171,
+    "z": 3710,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.754382,
+    "lon": -109.178885,
+    "z": 3710,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.754371,
+    "lon": -109.178201,
+    "z": 3710,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.754653,
+    "lon": -109.177801,
+    "z": 3710,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.755013,
+    "lon": -109.177791,
+    "z": 3710,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.755365,
+    "lon": -109.177292,
+    "z": 3710,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.756084,
+    "lon": -109.177173,
+    "z": 3710,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.756876,
+    "lon": -109.17715,
+    "z": 3710,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfelplateau Monolith",
+    "lat": 42.75717,
+    "lon": -109.177532,
+    "z": 3718,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_MOUNT_HOOKER_LEICHTESTER_WEG": [
+   {
+    "name": "Washakie Pass",
+    "lat": 42.839253,
+    "lon": -109.29631,
+    "z": 3560,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 42.83984,
+    "lon": -109.297077,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.840704,
+    "lon": -109.297053,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.841569,
+    "lon": -109.297029,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.842204,
+    "lon": -109.296131,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.842692,
+    "lon": -109.295041,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.843108,
+    "lon": -109.293952,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.843672,
+    "lon": -109.293154,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.84468,
+    "lon": -109.293126,
+    "z": 3486,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.845688,
+    "lon": -109.293098,
+    "z": 3467,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.846768,
+    "lon": -109.293068,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.847283,
+    "lon": -109.29374,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.847508,
+    "lon": -109.294321,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.847513,
+    "lon": -109.294712,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.847889,
+    "lon": -109.295779,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.848267,
+    "lon": -109.296943,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.848426,
+    "lon": -109.297918,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.848875,
+    "lon": -109.299081,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.84889,
+    "lon": -109.300059,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.848976,
+    "lon": -109.301036,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.848992,
+    "lon": -109.302112,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Flacher Hang nach Norden",
+    "lat": 42.849784,
+    "lon": -109.302091,
+    "z": 3640,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 42.850575,
+    "lon": -109.301971,
+    "z": 3711,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.851223,
+    "lon": -109.301953,
+    "z": 3767,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Großes Band auf der Ostseite",
+    "lat": 42.851377,
+    "lon": -109.302635,
+    "z": 3770,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 42.851821,
+    "lon": -109.303406,
+    "z": 3789,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Hooker",
+    "lat": 42.852266,
+    "lon": -109.304275,
+    "z": 3860,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_HOOKER_ABSTIEG": [
+   {
+    "name": "Washakie Pass",
+    "lat": 42.839253,
+    "lon": -109.29631,
+    "z": 3560,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 42.83984,
+    "lon": -109.297077,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.840704,
+    "lon": -109.297053,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.841569,
+    "lon": -109.297029,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.842204,
+    "lon": -109.296131,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.842692,
+    "lon": -109.295041,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.843108,
+    "lon": -109.293952,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.843672,
+    "lon": -109.293154,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.84468,
+    "lon": -109.293126,
+    "z": 3486,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.845688,
+    "lon": -109.293098,
+    "z": 3467,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.846768,
+    "lon": -109.293068,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.847283,
+    "lon": -109.29374,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.847508,
+    "lon": -109.294321,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.847513,
+    "lon": -109.294712,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.847889,
+    "lon": -109.295779,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.848267,
+    "lon": -109.296943,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.848426,
+    "lon": -109.297918,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.848875,
+    "lon": -109.299081,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.84889,
+    "lon": -109.300059,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.848976,
+    "lon": -109.301036,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.848992,
+    "lon": -109.302112,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Flacher Hang nach Norden",
+    "lat": 42.849784,
+    "lon": -109.302091,
+    "z": 3640,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 42.850575,
+    "lon": -109.301971,
+    "z": 3711,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.851223,
+    "lon": -109.301953,
+    "z": 3767,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Großes Band auf der Ostseite",
+    "lat": 42.851377,
+    "lon": -109.302635,
+    "z": 3770,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 42.851821,
+    "lon": -109.303406,
+    "z": 3789,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Hooker",
+    "lat": 42.852266,
+    "lon": -109.304275,
+    "z": 3860,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_PINGORA_PEAK_EAST_SOUTHEAST_FACE": [
+   {
+    "name": "Unterer Ostfuß",
+    "lat": 42.778635,
+    "lon": -109.22316,
+    "z": 3320,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Untere Risse",
+    "lat": 42.778502,
+    "lon": -109.223848,
+    "z": 3400,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Sichelriss",
+    "lat": 42.778727,
+    "lon": -109.224428,
+    "z": 3480,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Feiner Haarriss durch glatte Wand",
+    "lat": 42.778737,
+    "lon": -109.225113,
+    "z": 3570,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Pingora",
+    "lat": 42.778959,
+    "lon": -109.225497,
+    "z": 3610,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_PINGORA_PEAK_TRIPLE_CRACKS": [
+   {
+    "name": "30 m links der K-Risse am Abseilweg",
+    "lat": 42.778235,
+    "lon": -109.225225,
+    "z": 3490,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Drei dünne Risse in der Platte",
+    "lat": 42.778388,
+    "lon": -109.225807,
+    "z": 3540,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gebogene Verschneidung",
+    "lat": 42.77846,
+    "lon": -109.225805,
+    "z": 3575,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Pingora",
+    "lat": 42.778959,
+    "lon": -109.225497,
+    "z": 3610,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_WOLF_S_HEAD_ABSTIEG": [
+   {
+    "name": "Schuttrinne nach Osten",
+    "lat": 42.780777,
+    "lon": -109.23591,
+    "z": 3420,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 42.781275,
+    "lon": -109.235505,
+    "z": 3420,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.781196,
+    "lon": -109.235018,
+    "z": 3451,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte zum Overhanging Tower",
+    "lat": 42.78075,
+    "lon": -109.23415,
+    "z": 3560,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Ende der Abseilstellen im Westen",
+    "lat": 42.780746,
+    "lon": -109.233857,
+    "z": 3610,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Wolf's Head",
+    "lat": 42.780516,
+    "lon": -109.232983,
+    "z": 3703,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_WOLF_S_HEAD_WEST_FACE": [
+   {
+    "name": "Fuß der Westseite",
+    "lat": 42.780977,
+    "lon": -109.234829,
+    "z": 3480,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Stufen in der Westwand",
+    "lat": 42.780674,
+    "lon": -109.233859,
+    "z": 3600,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Wolf's Head",
+    "lat": 42.780516,
+    "lon": -109.232983,
+    "z": 3703,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MX_WOLF_S_HEAD_EAST_FACE": [
+   {
+    "name": "Fuß der Ostseite",
+    "lat": 42.780189,
+    "lon": -109.23045,
+    "z": 3480,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Mitte der Ostseite",
+    "lat": 42.780061,
+    "lon": -109.231529,
+    "z": 3590,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 42.780288,
+    "lon": -109.232208,
+    "z": 3633,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Wolf's Head",
+    "lat": 42.780516,
+    "lon": -109.232983,
+    "z": 3703,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_WOLF_S_HEAD_WIND_WALKER_TRAVERSE": [
+   {
+    "name": "Beginn des Quergangs am Westfuß",
+    "lat": 42.7812,
+    "lon": -109.235311,
+    "z": 3420,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 42.780686,
+    "lon": -109.234641,
+    "z": 3511,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.780326,
+    "lon": -109.234651,
+    "z": 3520,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 42.779517,
+    "lon": -109.233599,
+    "z": 3520,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Lange Bänder",
+    "lat": 42.77965,
+    "lon": -109.23291,
+    "z": 3520,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Ende am Grat",
+    "lat": 42.780299,
+    "lon": -109.232892,
+    "z": 3680,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Wolf's Head",
+    "lat": 42.780516,
+    "lon": -109.232983,
+    "z": 3703,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_WOLF_S_HEAD_LEICHTESTER_WEG": [
+   {
+    "name": "Fuß der Westseite",
+    "lat": 42.780977,
+    "lon": -109.234829,
+    "z": 3480,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Stufen in der Westwand",
+    "lat": 42.780674,
+    "lon": -109.233859,
+    "z": 3600,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Wolf's Head",
+    "lat": 42.780516,
+    "lon": -109.232983,
+    "z": 3703,
+    "genau": "belegt"
+   }
+  ]
+ },
+ "orte": {
+  "Papoose Lake|3010": [
+   42.766433,
+   -109.171101
+  ],
+  "Mount Hooker|3860": [
+   42.852482,
+   -109.304269
+  ],
+  "Baptiste Lake|3303": [
+   42.865777,
+   -109.302044
+  ],
+  "Hailey Pass|3409": [
+   42.846346,
+   -109.28887
+  ],
+  "Pingora Peak|3610": [
+   42.779102,
+   -109.225396
+  ],
+  "Wolf's Head|3703": [
+   42.780515,
+   -109.232886
+  ]
+ }
+}

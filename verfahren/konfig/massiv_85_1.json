@@ -1,0 +1,132 @@
+{
+ "nr": 80,
+ "name": "White Mountains und Maine, Mount Washington",
+ "ordner": "massiv_80_white_mountains_und_maine_mount_washington",
+ "stueck": "85.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  80
+ ],
+ "landschaft": "sierra",
+ "grenzen": null,
+ "epsg": 32619,
+ "hoehen": [
+  "usa",
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1450,
+ "schneegrenze": 2200,
+ "hauptwind_grad": 277,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Glimmerschiefer",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount Washington",
+   "lat": 44.27056,
+   "lon": -71.30333,
+   "z": 1917,
+   "id": "NEU|White Mountains und Maine|Mount Washington",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "e01a000": 4
+ },
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "res": 5,
+ "bild_res": 10,
+ "offen_punkte": [
+  "Grenze: Tallinie in einem Ring um den Gipfel und alle Routen, 77 km² statt der geschätzten 113 km² in der Liste.",
+  "Höhen: vollständig vom Geologischen Dienst der USA, auf 5 m gerechnet.",
+  "Gestein: Glimmerschiefer, normal fest, nach der Recherche (Schiefer). Die genaue Art ist geschätzt.",
+  "Baumgrenze 1450 m und Schneegrenze 2200 m sind geschätzt. Dauerhaftes Eis gibt es nicht, die Eisrouten in den Rinnen gelten nur für den Winter.",
+  "Huntington Ravine: Die Rinnen liegen in der Recherche als gerade Linien von Ost nach West nebeneinander. Reihenfolge und Höhen passen zum Gelände, die genaue Linie jeder Rinne ist geschätzt.",
+  "North Gully und South Gully: Die Lageprüfung stört sich am Namen. Er meint die Lage der Rinne in der Huntington Ravine, nicht die Bergseite. Beide Rinnen schauen nach Osten."
+ ],
+ "leichteste_frei_grund": {
+  "e01a000": "Die Route „Damnation Gully“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a000": 4
+ },
+ "wegpunkte_neu": {
+  "MM_NEU_MOUNT_WASHINGTON_CLOUDWALKER": {
+   "punkte": [
+    [
+     "Cloudwalker, Einstieg",
+     44.27358,
+     -71.289,
+     1475
+    ],
+    [
+     "Cloudwalker, Stand 1",
+     44.27363,
+     -71.28975,
+     1529
+    ],
+    [
+     "Cloudwalker, Ende",
+     44.27368,
+     -71.2905,
+     1582
+    ]
+   ],
+   "enden": [
+    1529
+   ]
+  },
+  "MM_NEU_MOUNT_WASHINGTON_CENTRAL_GULLY": {
+   "punkte": [
+    [
+     "Central Gully, Einstieg",
+     44.27385,
+     -71.2878,
+     1376
+    ],
+    [
+     "Central Gully, Unter dem Eiswulst",
+     44.2739,
+     -71.28903,
+     1499
+    ],
+    [
+     "Central Gully, Über dem Eiswulst",
+     44.27392,
+     -71.28965,
+     1546
+    ],
+    [
+     "Central Gully, Ausstieg",
+     44.27395,
+     -71.2915,
+     1631
+    ]
+   ],
+   "enden": [
+    1499,
+    1546
+   ]
+  }
+ },
+ "wegpunkte_grund": "Cloudwalker und Central Gully um 10 bis 15 m nach Norden, damit beide neben der Pinnacle Gully eigene Felder haben"
+}

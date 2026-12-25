@@ -1,0 +1,66 @@
+{
+ "nr": 188,
+ "name": "Wind River Range, Gannett Peak",
+ "ordner": "massiv_188_wind_river_range_gannett_peak",
+ "stueck": "236.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  188
+ ],
+ "landschaft": "sierra",
+ "grenzen": null,
+ "epsg": 32612,
+ "hoehen": [
+  "usa",
+  "copernicus"
+ ],
+ "rgi": 2,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 3200,
+ "schneegrenze": 3600,
+ "hauptwind_grad": 285,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Gannett Peak",
+   "lat": 43.184184,
+   "lon": -109.654248,
+   "z": 4209,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_GANNETT_PEAK",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 29 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "res": 5,
+ "bild_res": 10,
+ "offen_punkte": [
+  "Grenze: Tallinie in einem Ring um Gannett Peak und alle Routen, 50 km² statt der geschätzten 113 km² in der Liste.",
+  "Höhen: vollständig vom Geologischen Dienst der USA, auf 5 m gerechnet.",
+  "Gestein: Granit nach der Recherche, die Festigkeit fest ist geschätzt.",
+  "Baumgrenze 3200 m und Schneegrenze 3600 m sind geschätzt.",
+  "Routen: Die Punkte der Recherche lagen auf der Ost- und Südseite bis 280 m zu tief im Gelände. Das Programm hat alle Linien auf Grate, Rinnen und Gletscher gelegt, die genaue Lage bleibt geschätzt."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}

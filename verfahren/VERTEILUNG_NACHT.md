@@ -203,11 +203,11 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 132.1 Central Washington Cascades, Mount Stuart, 113 km²
 - [x] 133.1 Central Washington Cascades, Mount Index, 178 km²
 - [x] 78.1 Teton Range, 226 km²
-- [ ] 235.1 Wind River Range, Wolf’s Head, 231 km², Gipfel weit weg: Monolith Peak 5,1 km
-- [ ] 236.1 Wind River Range, Gannett Peak, 113 km²
+- [x] 235.1 Wind River Range, Wolf’s Head, 231 km², Gipfel weit weg: Monolith Peak 5,1 km
+- [x] 236.1 Wind River Range, Gannett Peak, 113 km²
 - [ ] 276.1 Sawatch Range, 113 km²
 - [ ] 273.1 Olympic Mountains, 113 km²
-- [ ] 85.1 White Mountains und Maine, Mount Washington, 113 km²
+- [x] 85.1 White Mountains und Maine, Mount Washington, 113 km²
 - [ ] 86.1 White Mountains und Maine, Katahdin, 113 km²
 - [ ] 185.1 Franconia Notch, 113 km²
 

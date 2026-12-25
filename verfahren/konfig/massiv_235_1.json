@@ -1,0 +1,1643 @@
+{
+ "nr": 188,
+ "name": "Wind River Range, Wolf’s Head",
+ "ordner": "massiv_188_wind_river_range_wolfs_head",
+ "stueck": "235.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  188
+ ],
+ "landschaft": "sierra",
+ "grenzen": null,
+ "epsg": 32612,
+ "hoehen": [
+  "usa_1m",
+  "usa"
+ ],
+ "rgi": 2,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 3200,
+ "schneegrenze": 3700,
+ "hauptwind_grad": 285,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount Hooker",
+   "lat": 42.852248,
+   "lon": -109.304251,
+   "z": 3811,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_MOUNT_HOOKER",
+   "suche_m": 60,
+   "lage": "höchster Punkt im Laserscan"
+  },
+  {
+   "name": "Monolith Peak",
+   "lat": 42.757188,
+   "lon": -109.177507,
+   "z": 3710,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_MONOLITH_PEAK",
+   "suche_m": 60,
+   "lage": "höchster Punkt im Laserscan"
+  },
+  {
+   "name": "Wolf’s Head",
+   "lat": 42.78051,
+   "lon": -109.23291,
+   "z": 3703,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_WOLF_S_HEAD",
+   "suche_m": 150
+  },
+  {
+   "name": "Pingora Peak",
+   "lat": 42.778978,
+   "lon": -109.225521,
+   "z": 3610,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_PINGORA_PEAK",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 17 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "e03a014": 5
+ },
+ "zu_pruefen": [],
+ "laserscan": [
+  "USGS_1M_12_x63y474_WY_FEMA_East_2019_D19.tif",
+  "USGS_1M_12_x64y474_WY_FEMA_East_2019_D19.tif",
+  "USGS_1M_12_x65y474_WY_FEMA_East_2019_D19.tif",
+  "USGS_1M_12_x63y475_WY_FEMA_East_2019_D19.tif",
+  "USGS_1M_12_x64y475_WY_FEMA_East_2019_D19.tif",
+  "USGS_1M_12_x65y475_WY_FEMA_East_2019_D19.tif",
+  "USGS_1M_12_x63y476_WY_FEMA_East_2019_D19.tif",
+  "USGS_1M_12_x64y476_WY_FEMA_East_2019_D19.tif",
+  "USGS_1M_12_x65y476_WY_FEMA_East_2019_D19.tif",
+  "USGS_1M_12_x63y473_WY_FEMA_East_2019_D19.tif",
+  "USGS_1M_12_x64y473_WY_FEMA_East_2019_D19.tif",
+  "USGS_1M_12_x65y473_WY_FEMA_East_2019_D19.tif"
+ ],
+ "gipfel_heben": false,
+ "wege_bis_z": 3500,
+ "grenze_ring": {
+  "kern_m": 2300,
+  "schliessen_m": 3000,
+  "weit_m": 4500
+ },
+ "wegpunkte_neu": {
+  "ROUTE_MX_MOUNT_HOOKER_NORTH_FACE": {
+   "punkte": [
+    [
+     "Einstieg Robbins",
+     42.859007,
+     -109.302507,
+     3266
+    ],
+    [
+     "Riss im offenen Buch (Robbins)",
+     42.858692,
+     -109.302402,
+     3372
+    ],
+    [
+     "Große abgelöste Schuppe (Robbins)",
+     42.858622,
+     -109.302379,
+     3483
+    ],
+    [
+     "Glatte Zone (Robbins)",
+     42.858588,
+     -109.302367,
+     3523
+    ],
+    [
+     "Kaminsystem (Robbins)",
+     42.858448,
+     -109.30232,
+     3615
+    ],
+    [
+     "Der Minor Ledge (Robbins)",
+     42.858343,
+     -109.302285,
+     3688
+    ],
+    [
+     "Der Main Ledge (Robbins)",
+     42.858203,
+     -109.302238,
+     3735
+    ],
+    [
+     "Ausstieg Robbins",
+     42.857958,
+     -109.302156,
+     3748
+    ],
+    [
+     "Gipfel Mount Hooker",
+     42.852248,
+     -109.304251,
+     3813
+    ]
+   ],
+   "enden": [
+    3372,
+    3483,
+    3523,
+    3615,
+    3688,
+    3735,
+    3748
+   ]
+  },
+  "MM_NEU_MOUNT_HOOKER_JADED_LADY": {
+   "punkte": [
+    [
+     "Einstieg Jaded Lady",
+     42.858996,
+     -109.302066,
+     3263
+    ],
+    [
+     "Bogen nach rechts (Jaded Lady)",
+     42.85864,
+     -109.301999,
+     3427
+    ],
+    [
+     "Bogen nach links um die Nase (Jaded Lady)",
+     42.858568,
+     -109.301985,
+     3491
+    ],
+    [
+     "Anschluss an die Robbins-Route (Jaded Lady)",
+     42.858533,
+     -109.301979,
+     3511
+    ],
+    [
+     "Breite Risse oben (Jaded Lady)",
+     42.85839,
+     -109.301952,
+     3646
+    ],
+    [
+     "Ausstieg Jaded Lady",
+     42.857997,
+     -109.301878,
+     3747
+    ],
+    [
+     "Gipfel Mount Hooker",
+     42.852248,
+     -109.304251,
+     3813
+    ]
+   ],
+   "enden": [
+    3427,
+    3491,
+    3511,
+    3646,
+    3747
+   ]
+  },
+  "MM_NEU_MOUNT_HOOKER_ORIGINAL_SIN": {
+   "punkte": [
+    [
+     "Einstieg Original Sin",
+     42.859023,
+     -109.301643,
+     3256
+    ],
+    [
+     "Bolzenleiter um die Wandnase (Original Sin)",
+     42.858663,
+     -109.301626,
+     3402
+    ],
+    [
+     "Weite obere Ecken (Original Sin)",
+     42.858519,
+     -109.301619,
+     3490
+    ],
+    [
+     "Übergang zur Jaded Lady (Original Sin)",
+     42.858375,
+     -109.301612,
+     3637
+    ],
+    [
+     "Ausstieg Original Sin",
+     42.857944,
+     -109.301592,
+     3744
+    ],
+    [
+     "Gipfel Mount Hooker",
+     42.852248,
+     -109.304251,
+     3813
+    ]
+   ],
+   "enden": [
+    3402,
+    3490,
+    3637,
+    3744
+   ]
+  },
+  "MM_NEU_MOUNT_HOOKER_SENDERO_LUMINOSO": {
+   "punkte": [
+    [
+     "Einstieg Sendero",
+     42.858982,
+     -109.301221,
+     3257
+    ],
+    [
+     "Sockel (Sendero)",
+     42.858659,
+     -109.301251,
+     3362
+    ],
+    [
+     "Schlüsselriss (Sendero)",
+     42.858515,
+     -109.301264,
+     3464
+    ],
+    [
+     "Haarrisse (Sendero)",
+     42.858371,
+     -109.301278,
+     3583
+    ],
+    [
+     "Unter Der Minor Ledge (Sendero)",
+     42.858263,
+     -109.301288,
+     3668
+    ],
+    [
+     "Ausstieg Sendero",
+     42.857904,
+     -109.301322,
+     3741
+    ],
+    [
+     "Gipfel Mount Hooker",
+     42.852248,
+     -109.304251,
+     3813
+    ]
+   ],
+   "enden": [
+    3362,
+    3464,
+    3583,
+    3668,
+    3741
+   ]
+  },
+  "MM_NEU_MOUNT_HOOKER_SHADY_LADY": {
+   "punkte": [
+    [
+     "Einstieg Shady Lady",
+     42.858909,
+     -109.300812,
+     3263
+    ],
+    [
+     "Erste Bänder (Shady Lady)",
+     42.858555,
+     -109.300896,
+     3388
+    ],
+    [
+     "Wandmitte (Shady Lady)",
+     42.858342,
+     -109.300946,
+     3529
+    ],
+    [
+     "Oberer Gürtel (Shady Lady)",
+     42.858271,
+     -109.300963,
+     3620
+    ],
+    [
+     "Ausstieg Shady Lady",
+     42.85788,
+     -109.301055,
+     3737
+    ],
+    [
+     "Gipfel Mount Hooker",
+     42.852248,
+     -109.304251,
+     3813
+    ]
+   ],
+   "enden": [
+    3388,
+    3529,
+    3620,
+    3737
+   ]
+  },
+  "MM_NEU_MOUNT_HOOKER_BOISSONNEAULT_LARSON": {
+   "punkte": [
+    [
+     "Einstieg Boissonneault",
+     42.858876,
+     -109.300394,
+     3261
+    ],
+    [
+     "Anfangsrisse (Boissonneault)",
+     42.85853,
+     -109.300527,
+     3346
+    ],
+    [
+     "Gemeinsame Stelle mit Third Eye (Boissonneault)",
+     42.858356,
+     -109.300594,
+     3466
+    ],
+    [
+     "Unter Der Minor Ledge (Boissonneault)",
+     42.858218,
+     -109.300647,
+     3571
+    ],
+    [
+     "Oberer Wandteil (Boissonneault)",
+     42.858148,
+     -109.300674,
+     3644
+    ],
+    [
+     "Ausstieg Boissonneault",
+     42.857733,
+     -109.300834,
+     3733
+    ],
+    [
+     "Gipfel Mount Hooker",
+     42.852248,
+     -109.304251,
+     3813
+    ]
+   ],
+   "enden": [
+    3346,
+    3466,
+    3571,
+    3644,
+    3733
+   ]
+  },
+  "MM_NEU_MOUNT_HOOKER_THIRD_EYE": {
+   "punkte": [
+    [
+     "Einstieg Third Eye",
+     42.858777,
+     -109.299996,
+     3258
+    ],
+    [
+     "Unterer Teil (Third Eye)",
+     42.858409,
+     -109.300195,
+     3360
+    ],
+    [
+     "Augenförmiges Dach (Third Eye)",
+     42.858108,
+     -109.300358,
+     3596
+    ],
+    [
+     "Über dem Dach (Third Eye)",
+     42.858041,
+     -109.300395,
+     3646
+    ],
+    [
+     "Ausstieg Third Eye",
+     42.857572,
+     -109.300648,
+     3728
+    ],
+    [
+     "Gipfel Mount Hooker",
+     42.852248,
+     -109.304251,
+     3813
+    ]
+   ],
+   "enden": [
+    3360,
+    3596,
+    3646,
+    3728
+   ]
+  },
+  "MM_NEU_MOUNT_HOOKER_HOOK_LINE_AND_SINKER": {
+   "punkte": [
+    [
+     "Einstieg Hook Line",
+     42.858711,
+     -109.299569,
+     3255
+    ],
+    [
+     "Sechste Seillänge (Hook Line)",
+     42.858233,
+     -109.29991,
+     3381
+    ],
+    [
+     "Schlüsselstellen (Hook Line)",
+     42.858137,
+     -109.299978,
+     3462
+    ],
+    [
+     "Oberer Wandteil (Hook Line)",
+     42.857978,
+     -109.300091,
+     3605
+    ],
+    [
+     "Ausstieg Hook Line",
+     42.857499,
+     -109.300432,
+     3724
+    ],
+    [
+     "Gipfel Mount Hooker",
+     42.852248,
+     -109.304251,
+     3813
+    ]
+   ],
+   "enden": [
+    3381,
+    3462,
+    3605,
+    3724
+   ]
+  },
+  "MM_NEU_MOUNT_HOOKER_GAMBLING_IN_THE_WINDS": {
+   "punkte": [
+    [
+     "Einstieg Gambling",
+     42.85861,
+     -109.299144,
+     3251
+    ],
+    [
+     "Skispur-Risse (Gambling)",
+     42.85813,
+     -109.299577,
+     3347
+    ],
+    [
+     "Marmorplatten (Gambling)",
+     42.85804,
+     -109.299659,
+     3437
+    ],
+    [
+     "Der Minor Ledge rechts (Gambling)",
+     42.85795,
+     -109.29974,
+     3503
+    ],
+    [
+     "Ausstieg Gambling",
+     42.85744,
+     -109.3002,
+     3719
+    ],
+    [
+     "Gipfel Mount Hooker",
+     42.852248,
+     -109.304251,
+     3813
+    ]
+   ],
+   "enden": [
+    3347,
+    3437,
+    3503,
+    3719
+   ]
+  },
+  "MM_NEU_MOUNT_HOOKER_THE_LIVING_STONE": {
+   "punkte": [
+    [
+     "Einstieg Living Stone",
+     42.858334,
+     -109.298884,
+     3274
+    ],
+    [
+     "Fünfte Seillänge mit Dach (Living Stone)",
+     42.857945,
+     -109.29932,
+     3368
+    ],
+    [
+     "Das Herz (Living Stone)",
+     42.857834,
+     -109.299444,
+     3489
+    ],
+    [
+     "Lange 70-Meter-Länge (Living Stone)",
+     42.857723,
+     -109.299569,
+     3594
+    ],
+    [
+     "Ausstieg Living Stone",
+     42.857361,
+     -109.299974,
+     3714
+    ],
+    [
+     "Gipfel Mount Hooker",
+     42.852248,
+     -109.304251,
+     3813
+    ]
+   ],
+   "enden": [
+    3368,
+    3489,
+    3594,
+    3714
+   ]
+  },
+  "MM_NEU_MOUNT_HOOKER_YEAR_OF_THE_HORSE": {
+   "punkte": [
+    [
+     "Einstieg Year of the Horse",
+     42.858198,
+     -109.298466,
+     3253
+    ],
+    [
+     "Große Nischen links vom Third Eye (Year of the Horse)",
+     42.857845,
+     -109.298954,
+     3382
+    ],
+    [
+     "Alter Umkehrpunkt (Year of the Horse)",
+     42.857769,
+     -109.299058,
+     3441
+    ],
+    [
+     "Oberer Wandteil (Year of the Horse)",
+     42.857567,
+     -109.299338,
+     3582
+    ],
+    [
+     "Ausstieg Year of the Horse",
+     42.857289,
+     -109.299721,
+     3708
+    ],
+    [
+     "Gipfel Mount Hooker",
+     42.852248,
+     -109.304251,
+     3813
+    ]
+   ],
+   "enden": [
+    3382,
+    3441,
+    3582,
+    3708
+   ]
+  },
+  "MM_NEU_MOUNT_HOOKER_BRAIN_LARCENY": {
+   "punkte": [
+    [
+     "Einstieg Brain Larceny",
+     42.857978,
+     -109.298135,
+     3259
+    ],
+    [
+     "Große Nischen (Brain Larceny)",
+     42.857731,
+     -109.298556,
+     3365
+    ],
+    [
+     "Wandmitte (Brain Larceny)",
+     42.857574,
+     -109.298823,
+     3497
+    ],
+    [
+     "Oberes Drittel (Brain Larceny)",
+     42.857416,
+     -109.299091,
+     3601
+    ],
+    [
+     "Ausstieg Brain Larceny",
+     42.857192,
+     -109.299473,
+     3703
+    ],
+    [
+     "Gipfel Mount Hooker",
+     42.852248,
+     -109.304251,
+     3813
+    ]
+   ],
+   "enden": [
+    3365,
+    3497,
+    3601,
+    3703
+   ]
+  },
+  "MM_NEU_MOUNT_HOOKER_RED_LIGHT_DISTRICT": {
+   "punkte": [
+    [
+     "Einstieg Red Light",
+     42.857693,
+     -109.297916,
+     3274
+    ],
+    [
+     "Linke Risse (Red Light)",
+     42.857459,
+     -109.298411,
+     3409
+    ],
+    [
+     "Unter Der Major Ledge (Red Light)",
+     42.857323,
+     -109.298699,
+     3558
+    ],
+    [
+     "Ausstieg Red Light",
+     42.857109,
+     -109.299152,
+     3695
+    ],
+    [
+     "Gipfel Mount Hooker",
+     42.852248,
+     -109.304251,
+     3813
+    ]
+   ],
+   "enden": [
+    3409,
+    3558,
+    3695
+   ]
+  },
+  "MM_NEU_MOUNT_HOOKER_CACHE_PIRATES": {
+   "punkte": [
+    [
+     "Einstieg Cache Pirates",
+     42.857379,
+     -109.297785,
+     3290
+    ],
+    [
+     "Rampe nach rechts (Cache Pirates)",
+     42.857249,
+     -109.298135,
+     3365
+    ],
+    [
+     "Dachriss (Cache Pirates)",
+     42.857233,
+     -109.298179,
+     3439
+    ],
+    [
+     "Der Major Ledge (Cache Pirates)",
+     42.857136,
+     -109.298441,
+     3614
+    ],
+    [
+     "Ausstieg Cache Pirates",
+     42.85699,
+     -109.298834,
+     3686
+    ],
+    [
+     "Gipfel Mount Hooker",
+     42.852248,
+     -109.304251,
+     3813
+    ]
+   ],
+   "enden": [
+    3365,
+    3439,
+    3614,
+    3686
+   ]
+  },
+  "MM_NEU_MOUNT_HOOKER_THE_OPTIMIST": {
+   "punkte": [
+    [
+     "Einstieg Optimist",
+     42.857115,
+     -109.29752,
+     3307
+    ],
+    [
+     "Gleiche Rampe wie Cache Pirates (Optimist)",
+     42.857025,
+     -109.29784,
+     3365
+    ],
+    [
+     "Rasiermesser-Dach (Optimist)",
+     42.857012,
+     -109.297886,
+     3412
+    ],
+    [
+     "Optimist-Platte (Optimist)",
+     42.856987,
+     -109.297978,
+     3524
+    ],
+    [
+     "Direkter Ausstieg (Optimist)",
+     42.856961,
+     -109.298069,
+     3615
+    ],
+    [
+     "Ausstieg Optimist",
+     42.856859,
+     -109.298435,
+     3673
+    ],
+    [
+     "Gipfel Mount Hooker",
+     42.852248,
+     -109.304251,
+     3813
+    ]
+   ],
+   "enden": [
+    3365,
+    3412,
+    3524,
+    3615,
+    3673
+   ]
+  },
+  "MM_NEU_MOUNT_HOOKER_NORTHWEST_PASSAGE": {
+   "punkte": [
+    [
+     "Einstieg Northwest Passage",
+     42.858632,
+     -109.303899,
+     3286
+    ],
+    [
+     "Untere Nordwestwand (Northwest Passage)",
+     42.858363,
+     -109.303654,
+     3416
+    ],
+    [
+     "Schwere Längen (Northwest Passage)",
+     42.858273,
+     -109.303572,
+     3543
+    ],
+    [
+     "Obere zwei Längen (Northwest Passage)",
+     42.858124,
+     -109.303436,
+     3704
+    ],
+    [
+     "Ausstieg Northwest Passage",
+     42.857884,
+     -109.303218,
+     3759
+    ],
+    [
+     "Gipfel Mount Hooker",
+     42.852248,
+     -109.304251,
+     3813
+    ]
+   ],
+   "enden": [
+    3416,
+    3543,
+    3704,
+    3759
+   ]
+  },
+  "MM_NEU_MOUNT_HOOKER_HOOTERS": {
+   "punkte": [
+    [
+     "Einstieg Hooters",
+     42.857806,
+     -109.304859,
+     3324
+    ],
+    [
+     "Moosige Risse (Hooters)",
+     42.857572,
+     -109.304425,
+     3482
+    ],
+    [
+     "Nasse Aufweitung (Hooters)",
+     42.857445,
+     -109.304188,
+     3604
+    ],
+    [
+     "Ausstieg Hooters",
+     42.85719,
+     -109.303713,
+     3751
+    ],
+    [
+     "Gipfel Mount Hooker",
+     42.852248,
+     -109.304251,
+     3813
+    ]
+   ],
+   "enden": [
+    3482,
+    3604,
+    3751
+   ]
+  },
+  "ROUTE_MX_MONOLITH_PEAK_NORTH_FACE": {
+   "punkte": [
+    [
+     "Fuß der Kaminreihe",
+     42.758317,
+     -109.177875,
+     3312
+    ],
+    [
+     "Ende der sieben Anfangslängen",
+     42.757783,
+     -109.177764,
+     3479
+    ],
+    [
+     "Ende der Kamine",
+     42.757463,
+     -109.177697,
+     3654
+    ],
+    [
+     "Steile Rampe",
+     42.757178,
+     -109.177637,
+     3698
+    ],
+    [
+     "Gipfelplateau Monolith",
+     42.757188,
+     -109.177507,
+     3711
+    ]
+   ],
+   "enden": [
+    3479,
+    3654,
+    3698
+   ]
+  },
+  "MM_NEU_MONOLITH_PEAK_NORTHWEST_FACE": {
+   "punkte": [
+    [
+     "Fuß des Nordwestsporns",
+     42.758257,
+     -109.178741,
+     3335
+    ],
+    [
+     "Nase unten",
+     42.757748,
+     -109.178279,
+     3487
+    ],
+    [
+     "Schlüssellängen",
+     42.757389,
+     -109.177953,
+     3622
+    ],
+    [
+     "Oberer Sporn mit Felsknöpfen",
+     42.757,
+     -109.1776,
+     3708
+    ],
+    [
+     "Gipfelplateau Monolith",
+     42.757188,
+     -109.177507,
+     3711
+    ]
+   ],
+   "enden": [
+    3487,
+    3622,
+    3708
+   ]
+  },
+  "MM_NEU_MONOLITH_PEAK_DISCOVERY": {
+   "punkte": [
+    [
+     "Fuß der Nordostwand links",
+     42.758221,
+     -109.175871,
+     3250
+    ],
+    [
+     "Glatter Bauch in der fünften Länge",
+     42.757772,
+     -109.176506,
+     3393
+    ],
+    [
+     "Stemmstelle in der zwölften Länge",
+     42.757448,
+     -109.176965,
+     3615
+    ],
+    [
+     "Steile Ecke",
+     42.757174,
+     -109.177353,
+     3709
+    ],
+    [
+     "Gipfelplateau Monolith",
+     42.757188,
+     -109.177507,
+     3711
+    ]
+   ],
+   "enden": [
+    3393,
+    3615,
+    3709
+   ]
+  },
+  "MM_NEU_MONOLITH_PEAK_CHILDREN_OF_THE_SUN": {
+   "punkte": [
+    [
+     "Fuß der Nordostwand rechts",
+     42.758309,
+     -109.17691,
+     3287
+    ],
+    [
+     "Haarrisse zwischen Dächern",
+     42.757806,
+     -109.177175,
+     3480
+    ],
+    [
+     "Steiler gebrochener Riss",
+     42.757604,
+     -109.177281,
+     3597
+    ],
+    [
+     "Goldene Wand mit Naht",
+     42.757134,
+     -109.177529,
+     3709
+    ],
+    [
+     "Gipfelplateau Monolith",
+     42.757188,
+     -109.177507,
+     3711
+    ]
+   ],
+   "enden": [
+    3480,
+    3597,
+    3709
+   ]
+  },
+  "ROUTE_MX_MOUNT_HOOKER_FIRST_ASCENT_ROUTE_FROM_WASHAKIE_PASS": {
+   "punkte": [
+    [
+     "Washakie Pass",
+     42.81999,
+     -109.26106,
+     3538
+    ],
+    [
+     "Hailey Pass",
+     42.84638,
+     -109.28888,
+     3410
+    ],
+    [
+     "Punkt auf 3351 m",
+     42.851,
+     -109.2915,
+     3351
+    ],
+    [
+     "Großes Band auf der Ostseite",
+     42.8546,
+     -109.2958,
+     3514
+    ],
+    [
+     "Gipfel Mount Hooker",
+     42.852248,
+     -109.304251,
+     3813
+    ]
+   ],
+   "enden": [
+    3410,
+    3514
+   ]
+  },
+  "ROUTE_MX_MONOLITH_PEAK_WEST_COULOIR": {
+   "punkte": [
+    [
+     "Fuß der westlichen Rinne",
+     42.7578,
+     -109.1797,
+     3379
+    ],
+    [
+     "Enge der Rinne",
+     42.7565,
+     -109.1788,
+     3486
+    ],
+    [
+     "Gipfelplateau Monolith",
+     42.757188,
+     -109.177507,
+     3711
+    ]
+   ],
+   "enden": [
+    3486
+   ]
+  },
+  "MM_NEU_MONOLITH_PEAK_LEICHTESTER_WEG": {
+   "punkte": [
+    [
+     "Lizard Head Meadows",
+     42.776,
+     -109.19,
+     3055
+    ],
+    [
+     "Schutthang unter dem Dog Tooth",
+     42.767,
+     -109.1885,
+     3435
+    ],
+    [
+     "Schulter am Dog Tooth Peak",
+     42.7612,
+     -109.1865,
+     3781
+    ],
+    [
+     "Punkt auf 3715 m",
+     42.7585,
+     -109.1858,
+     3715
+    ],
+    [
+     "Punkt auf 3606 m",
+     42.756,
+     -109.1825,
+     3606
+    ],
+    [
+     "Flaches Plateau",
+     42.755,
+     -109.1795,
+     3686
+    ],
+    [
+     "Gipfelplateau Monolith",
+     42.757188,
+     -109.177507,
+     3711
+    ]
+   ],
+   "enden": [
+    3435,
+    3781,
+    3686
+   ]
+  },
+  "ROUTE_MX_WOLF_S_HEAD_EAST_RIDGE": {
+   "punkte": [
+    [
+     "Platten über dem Cirque Lake",
+     42.7783,
+     -109.2302,
+     3417
+    ],
+    [
+     "Sattel zwischen Tiger Tower und Kopf",
+     42.779,
+     -109.2286,
+     3527
+    ],
+    [
+     "Erste Türme",
+     42.7793,
+     -109.2296,
+     3594
+    ],
+    [
+     "Stelle mit den Haken",
+     42.7796,
+     -109.2305,
+     3645
+    ],
+    [
+     "Hohe Gratschneide",
+     42.78,
+     -109.2316,
+     3646
+    ],
+    [
+     "Gipfel Wolf's Head",
+     42.780498,
+     -109.233008,
+     3705
+    ]
+   ],
+   "enden": [
+    3527,
+    3594,
+    3645,
+    3646
+   ]
+  },
+  "MM_NEU_WOLF_S_HEAD_DIRECT_SOUTHWEST_FACE": {
+   "punkte": [
+    [
+     "Fuß am Knick zur Südwand",
+     42.779178,
+     -109.233828,
+     3513
+    ],
+    [
+     "Breiter flacher Kamin",
+     42.779466,
+     -109.23382,
+     3562
+    ],
+    [
+     "Schwerste Länge",
+     42.779718,
+     -109.233813,
+     3606
+    ],
+    [
+     "Oberer Pfeiler",
+     42.779898,
+     -109.233808,
+     3640
+    ],
+    [
+     "Gipfel Wolf's Head",
+     42.780498,
+     -109.233008,
+     3705
+    ]
+   ],
+   "enden": [
+    3562,
+    3606,
+    3640
+   ]
+  },
+  "MM_NEU_WOLF_S_HEAD_FRED_BECKEY_S_ROUTE": {
+   "punkte": [
+    [
+     "Fuß unter der Daumennadel",
+     42.779353,
+     -109.233481,
+     3516
+    ],
+    [
+     "Breiter Riss",
+     42.779677,
+     -109.233472,
+     3573
+    ],
+    [
+     "Geneigter Kamin",
+     42.779965,
+     -109.233464,
+     3618
+    ],
+    [
+     "Glatter Riss oben",
+     42.780217,
+     -109.233457,
+     3656
+    ],
+    [
+     "Gipfel Wolf's Head",
+     42.780498,
+     -109.233008,
+     3705
+    ]
+   ],
+   "enden": [
+    3573,
+    3618,
+    3656
+   ]
+  },
+  "MM_NEU_WOLF_S_HEAD_GREEN_DRAGON": {
+   "punkte": [
+    [
+     "Gemeinsamer Einstieg mit Brass Monkey",
+     42.779492,
+     -109.233135,
+     3518
+    ],
+    [
+     "Abzweig nach links",
+     42.779888,
+     -109.233124,
+     3597
+    ],
+    [
+     "Schuppenreihe",
+     42.780356,
+     -109.23311,
+     3650
+    ],
+    [
+     "Drachenschwanz",
+     42.780536,
+     -109.233105,
+     3697
+    ],
+    [
+     "Gipfel Wolf's Head",
+     42.780498,
+     -109.233008,
+     3705
+    ]
+   ],
+   "enden": [
+    3597,
+    3650,
+    3697
+   ]
+  },
+  "MM_NEU_WOLF_S_HEAD_BRASS_MONKEY": {
+   "punkte": [
+    [
+     "Platte mit Fingerrissen",
+     42.779991,
+     -109.232827,
+     3558
+    ],
+    [
+     "Ende der dritten Seillänge",
+     42.780135,
+     -109.232823,
+     3619
+    ],
+    [
+     "Schlüssellänge",
+     42.780243,
+     -109.23282,
+     3664
+    ],
+    [
+     "Kantiger Grat mit Dächern",
+     42.780351,
+     -109.232817,
+     3695
+    ],
+    [
+     "Gipfel Wolf's Head",
+     42.780498,
+     -109.233008,
+     3705
+    ]
+   ],
+   "enden": [
+    3619,
+    3664,
+    3695
+   ]
+  },
+  "MM_NEU_WOLF_S_HEAD_DIRECT_SOUTH_FACE": {
+   "punkte": [
+    [
+     "Direkter Fuß unter dem Gipfel",
+     42.779698,
+     -109.232493,
+     3523
+    ],
+    [
+     "Wandmitte",
+     42.780022,
+     -109.232484,
+     3601
+    ],
+    [
+     "Gipfel Wolf's Head",
+     42.780498,
+     -109.233008,
+     3705
+    ]
+   ],
+   "enden": [
+    3601
+   ]
+  },
+  "ROUTE_MX_WOLF_S_HEAD_SOUTH_FACE": {
+   "punkte": [
+    [
+     "Mitte am Fuß der Südwand",
+     42.779585,
+     -109.232154,
+     3515
+    ],
+    [
+     "Große Risse in der Wandmitte",
+     42.779909,
+     -109.232145,
+     3595
+    ],
+    [
+     "Oberer Wandteil",
+     42.780053,
+     -109.232141,
+     3663
+    ],
+    [
+     "Gipfel Wolf's Head",
+     42.780498,
+     -109.233008,
+     3705
+    ]
+   ],
+   "enden": [
+    3595,
+    3663
+   ]
+  },
+  "MM_NEU_WOLF_S_HEAD_RED_CLOUD": {
+   "punkte": [
+    [
+     "Fuß unter dem roten Speer",
+     42.779759,
+     -109.231807,
+     3585
+    ],
+    [
+     "Red Spear Verschneidung",
+     42.779832,
+     -109.231805,
+     3620
+    ],
+    [
+     "Unter dem Gipfelgrat",
+     42.77994,
+     -109.231802,
+     3669
+    ],
+    [
+     "Gipfel Wolf's Head",
+     42.780498,
+     -109.233008,
+     3705
+    ]
+   ],
+   "enden": [
+    3620,
+    3669
+   ]
+  },
+  "MM_NEU_WOLF_S_HEAD_WHITE_BUFFALO": {
+   "punkte": [
+    [
+     "Einstieg der harten Längen",
+     42.779718,
+     -109.231466,
+     3611
+    ],
+    [
+     "Überhängender Teil",
+     42.779754,
+     -109.231465,
+     3643
+    ],
+    [
+     "Unter dem Gipfelgrat",
+     42.779826,
+     -109.231463,
+     3674
+    ],
+    [
+     "Gipfel Wolf's Head",
+     42.780498,
+     -109.233008,
+     3705
+    ]
+   ],
+   "enden": [
+    3643,
+    3674
+   ]
+  },
+  "MM_NEU_WOLF_S_HEAD_DRIESE_KEHOE": {
+   "punkte": [
+    [
+     "Tiefe rechts offene Verschneidung",
+     42.779317,
+     -109.231135,
+     3505
+    ],
+    [
+     "Lange saubere Verschneidungen",
+     42.779569,
+     -109.231128,
+     3559
+    ],
+    [
+     "Unter dem großen Dach",
+     42.779641,
+     -109.231126,
+     3616
+    ],
+    [
+     "Ende auf dem Ostgrat",
+     42.779785,
+     -109.231122,
+     3646
+    ],
+    [
+     "Gipfel Wolf's Head",
+     42.780498,
+     -109.233008,
+     3705
+    ]
+   ],
+   "enden": [
+    3559,
+    3616,
+    3646
+   ]
+  },
+  "MM_NEU_WOLF_S_HEAD_SOUTH_FACE_RIGHT": {
+   "punkte": [
+    [
+     "Grasbänder links vom schmutzigen Kamin",
+     42.779276,
+     -109.230794,
+     3522
+    ],
+    [
+     "Breites schräges Band",
+     42.779492,
+     -109.230788,
+     3585
+    ],
+    [
+     "Große Verschneidung",
+     42.7796,
+     -109.230785,
+     3628
+    ],
+    [
+     "Über der Gratschneide",
+     42.779672,
+     -109.230783,
+     3655
+    ],
+    [
+     "Gipfel Wolf's Head",
+     42.780498,
+     -109.233008,
+     3705
+    ]
+   ],
+   "enden": [
+    3585,
+    3628,
+    3655
+   ]
+  },
+  "MM_NEU_WOLF_S_HEAD_SOUTH_FACE_LEFT": {
+   "punkte": [
+    [
+     "Fuß unter dem großen Turm",
+     42.778838,
+     -109.230464,
+     3468
+    ],
+    [
+     "Kamine",
+     42.779198,
+     -109.230454,
+     3535
+    ],
+    [
+     "Schuppen und Platte",
+     42.779414,
+     -109.230448,
+     3600
+    ],
+    [
+     "Ausstieg auf den Ostgrat",
+     42.779486,
+     -109.230446,
+     3626
+    ],
+    [
+     "Gipfel Wolf's Head",
+     42.780498,
+     -109.233008,
+     3705
+    ]
+   ],
+   "enden": [
+    3535,
+    3600,
+    3626
+   ]
+  }
+ },
+ "wegpunkte_grund": "nach Laserscan und Landkarte: Wandkante und Wandfuß aus dem Gelände, Reihenfolge der Routen nach der Recherche",
+ "offen_punkte": [
+  "Die Höhen kommen fast ganz aus dem Laserscan des USGS (1 m), der Rest aus den 10-m-Höhen.",
+  "Monolith Peak lag in der Kartenliste 5 km daneben (beim Wolf's Head). Richtig ist der Turm nördlich vom Big Sandy Mountain über dem Papoose Lake. Höchster Punkt im Laserscan 3710 m. Die Landkarte kennt den Namen nicht, die Zuordnung folgt der Recherche und dem Gelände.",
+  "Mount Hooker ist 3811 m hoch (Laserscan 3813 m), die 3860 m der Kartenliste sind zu hoch.",
+  "Die Routen in der Nordwand des Mount Hooker und am Monolith lagen in der Recherche auf der Gipfelhochfläche. Sie sind auf Wandfuß und Wandkante im Laserscan gelegt, in der Reihenfolge der Recherche und mit gleichen Abständen. Der genaue Platz jeder Route in der Wand ist geschätzt.",
+  "Auch die Routen in der Südwand des Wolf's Head sind neu nebeneinander gelegt (Reihenfolge der Recherche von West nach Ost), weil sie dort aufeinander lagen.",
+  "Der Weg der Erstbesteigung am Mount Hooker beginnt am Washakie Pass der Landkarte und führt über Hailey Pass und das Band auf der Ostseite, der Verlauf ist geschätzt.",
+  "Die East Ridge am Wolf's Head folgt dem Grat im Laserscan.",
+  "Baumgrenze 3200 m und Schneegrenze 3700 m sind geschätzt.",
+  "Die Grenze läuft als Tallinie in einem Ring um alle Ziele und Routen, das Stück hat 289 statt 231 km²."
+ ],
+ "leichteste_frei_grund": {
+  "e03a014": "Die Route „North Face“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e03a014": 5
+ }
+}
