@@ -1,0 +1,257 @@
+{
+ "nr": 212,
+ "name": "Olympus Massif",
+ "ordner": "massiv_212_olympus_massif",
+ "stueck": "264.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  212
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32634,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2300,
+ "schneegrenze": 3300,
+ "hauptwind_grad": 278,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount Olympus (Mytikas)",
+   "lat": 40.086239,
+   "lon": 22.358553,
+   "z": 2918,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_OLYMPUS_MASSIF_MOUNT_OLYMPUS_MYTIKAS",
+   "suche_m": 40,
+   "lage": "Lage nach OpenStreetMap, der Grat fehlt in den 30-m-Höhen"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "wegpunkte_berichtigt": {
+  "Spilios Agapitos": [
+   40.080018,
+   22.372956,
+   2060
+  ],
+  "Schutzhütte Spilios Agapitos (2060 m)": [
+   40.080018,
+   22.372956,
+   2060
+  ],
+  "Christakis-Hütte": [
+   40.073072,
+   22.335845,
+   2450
+  ],
+  "Christakis-Hütte (Megali Gourna, 2450 m)": [
+   40.072024,
+   22.335923,
+   2421
+  ],
+  "Prionia": [
+   40.083643,
+   22.406966,
+   1100
+  ],
+  "Skala": [
+   40.082968,
+   22.357113,
+   2866
+  ],
+  "Kakalos-Hütte auf dem Musenplateau": [
+   40.092932,
+   22.366617,
+   2650
+  ],
+  "Kakoskala-Scharte (tiefster Punkt)": [
+   40.0843,
+   22.3583,
+   2820
+  ],
+  "Gipfel Mytikas": [
+   40.086239,
+   22.358553,
+   2918
+  ],
+  "Hoher Kamm Stefani (2909 m)": [
+   40.087577,
+   22.35936,
+   2909
+  ],
+  "Scharte zwischen Stefani und Mytikas": [
+   40.0869,
+   22.35895,
+   2788
+  ],
+  "Fuß des Louki": [
+   40.08639,
+   22.36136,
+   2699
+  ],
+  "Zonaria-Weg": [
+   40.08487,
+   22.36061,
+   2672
+  ],
+  "Zonaria unter dem Stefani": [
+   40.08793,
+   22.36155,
+   2700
+  ],
+  "Gortsia": [
+   40.10427,
+   22.442575,
+   1100
+  ],
+  "Petrostrouga": [
+   40.109986,
+   22.412064,
+   1952
+  ],
+  "Musenplateau": [
+   40.092932,
+   22.366617,
+   2650
+  ],
+  "Skolio-Sattel": [
+   40.0819,
+   22.3525,
+   2837
+  ]
+ },
+ "orte_korrektur": {
+  "Spilios Agapitos": {
+   "lat": 40.080018,
+   "lon": 22.372956,
+   "z": 2053
+  },
+  "Christakis-Hütte": {
+   "lat": 40.072024,
+   "lon": 22.335923,
+   "z": 2421
+  },
+  "Skala": {
+   "lat": 40.082968,
+   "lon": 22.357113,
+   "z": 2880
+  },
+  "Mytikas": {
+   "lat": 40.086239,
+   "lon": 22.358553,
+   "z": 2917
+  }
+ },
+ "wegpunkte_grund": "Lage nach OpenStreetMap und Gelände",
+ "gipfel_dazu": [
+  {
+   "name": "Stefani",
+   "lat": 40.087577,
+   "lon": 22.35936,
+   "z": 2911,
+   "suche_m": 40
+  },
+  {
+   "name": "Skala",
+   "lat": 40.082968,
+   "lon": 22.357113,
+   "z": 2882,
+   "suche_m": 40
+  },
+  {
+   "name": "Skolio",
+   "lat": 40.082125,
+   "lon": 22.349782,
+   "z": 2905,
+   "suche_m": 80
+  }
+ ],
+ "grat_nachformen": [
+  {
+   "name": "Skala, Kakoskala, Mytikas, Stefani",
+   "flanke": 62,
+   "rau": 0.2,
+   "punkte": [
+    [
+     40.082968,
+     22.357113,
+     2882
+    ],
+    [
+     40.0834,
+     22.3577,
+     2855
+    ],
+    [
+     40.0843,
+     22.3583,
+     2820
+    ],
+    [
+     40.0851,
+     22.35848,
+     2850
+    ],
+    [
+     40.0858,
+     22.3585,
+     2885
+    ],
+    [
+     40.086239,
+     22.358553,
+     2918
+    ],
+    [
+     40.0869,
+     22.35895,
+     2790
+    ],
+    [
+     40.087577,
+     22.35936,
+     2911
+    ],
+    [
+     40.0884,
+     22.3596,
+     2830
+    ],
+    [
+     40.0893,
+     22.35935,
+     2745
+    ]
+   ]
+  }
+ ],
+ "offen_punkte": [
+  "Der Grat Skala, Mytikas, Stefani ist in den freien 30-m-Höhen bis 148 m zu niedrig. Er ist nach Lage und Höhe der Landkarte nachgeformt, die Höhen der Scharten dazwischen und die Neigung der Flanken sind geschätzt."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}
