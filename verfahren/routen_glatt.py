@@ -14,6 +14,12 @@ from scipy.sparse import coo_matrix
 from scipy.sparse.csgraph import dijkstra
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H)
 import pruefen as PR,routen_nachtragen as RN,widerspruch as WI,pendel as PE
+def verloren(L0,L1,W):
+    """Wegpunkte, an denen die Linie vorher vorbeikam (unter 200 m) und danach mehr als 80 m weiter weg ist. Gemessen auch zwischen den Punkten der Linie"""
+    if not len(W):return []
+    def ab(L):
+        a,v=np.asarray(L,float)[:-1,:2],np.diff(np.asarray(L,float)[:,:2],axis=0);t=np.clip(((W[:,None]-a)*v).sum(2)/np.maximum((v*v).sum(1),1e-9),0,1);return np.linalg.norm(W[:,None]-a-t[...,None]*v,axis=2).min(1)
+    d0,d1=ab(L0),ab(L1);return np.flatnonzero((d0<200)&(d1>d0+80)).tolist()
 def spitzen(r,ab=30.):
     """Zacken allein aus der Linie: die Punkte, zu denen sie hinausläuft und von denen sie gleich zurückkommt"""
     P=np.array([q[:3] for q in r.get('linie') or []],float);aus=[];i=0
@@ -141,7 +147,9 @@ class Karte(RN.Karte):
             P,Q=w;lo=d[j]-d[i];ln=float(np.linalg.norm(np.diff(P,axis=0),axis=1).sum()+np.linalg.norm(P[0]-L[i])+np.linalg.norm(P[-1]-L[j]));fn=[int(f) for f in Q[:,3]]
             if lo>1.1*ln and max(float(s.F['steil'][f]) for f in fn)<=max(float(s.F['steil'][f]) for f in r['felder'][gl[i]:gl[j]+1])+10 and not any(s.zu[f] for f in fn if f not in r['felder']):aus.append((i,j,P,fn,int(gl[i]),int(gl[j]),lo,ln,float(cKDTree(P).query(L[m])[0])))
         aus.sort(key=lambda q_:q_[0]);z=[]
+        wq=np.array([[w['x'],w['y']] for w in r['wegpunkte'] if w.get('x') is not None],float).reshape(-1,2)
         for q_ in aus:      # keine zwei Stücke übereinander
+            if verloren(L,np.concatenate([L[:q_[0]+1],q_[2],L[q_[1]:]]),wq):continue      # hin zu einem Wegpunkt und wieder zurück ist kein Zacken
             if not z or q_[0]>=z[-1][1]:z.append(q_)
         return L,z
     # ---------- berichtigte Lagen ----------
@@ -187,12 +195,18 @@ class Karte(RN.Karte):
             ga=0 if v<0 else int(gl[i]);gb=len(r['felder'])-1 if h>=len(wn) else int(gl[j])
             if ga<0 or gb<ga or pe_<=pa or any(ga<=g<gb for g in PE.spruenge(r)):melde.append('%s: neue Lage passt nicht in die Linie, bleibt'%r['name']);return None
             st=[o for o in P[pa:pe_+1] if s.feld(o)>=0];Z.append((i,j,np.array([o['p'] for o in st]),[int(s.feld(o)) for o in st],ga,gb,*art))
-        X={w['_nm']:(x,y,w) for w,(x,y) in zip(wn,wx)};wp=[dict(w,x=round(X[w['_nm']][0],1),y=round(X[w['_nm']][1],1),z=X[w['_nm']][2]['z'],lat=X[w['_nm']][2]['lat'],lon=X[w['_nm']][2]['lon']) if w['_nm'] in {wn[b]['_nm'] for b in bew} else w for w in r['wegpunkte']]
+        X={w['_nm']:(x,y,w) for w,(x,y) in zip(wn,wx)};wp=[dict(w,x=round(X[w['_nm']][0],1),y=round(X[w['_nm']][1],1),z=X[w['_nm']][2]['z'],lat=X[w['_nm']][2]['lat'],lon=X[w['_nm']][2]['lon']) if w['_nm'] in {wn[b]['_nm'] for b in bew} else dict(w) for w in r['wegpunkte']]
+        neu_={(r['wegpunkte'][W[k]]['name'],r['wegpunkte'][W[k]]['x'],r['wegpunkte'][W[k]]['y']):k for k in (wn[b]['_nm'] for b in bew) if k in W}
+        for x_ in wp:      # derselbe Punkt steht in manchen Karten zweimal in der Liste
+            k=neu_.get((x_['name'],x_.get('x'),x_.get('y')))
+            if k:x_.update({a:b for a,b in next(y for y in wp if y['_nm']==k).items() if a in ('x','y','z','lat','lon')})
+        fest_=np.array([[w['x'],w['y']] for w,v in zip(wp,r['wegpunkte']) if w.get('x') is not None and (w['x'],w['y'])==(v.get('x'),v.get('y'))],float).reshape(-1,2)
         for n_,w in enumerate(wn):      # neuer Punkt, den die Karte noch nicht kennt: hinter seinen Vorgänger
             if w['_nm'] in W or w.get('zwischen'):continue
             vo=next((x['_nm'] for x in reversed(wn[:n_]) if any(y['_nm']==x['_nm'] for y in wp)),None);i=next((k for k,y in enumerate(wp) if y['_nm']==vo),-1)+1;wp.insert(i,dict(name=w['name'],x=round(X[w['_nm']][0],1),y=round(X[w['_nm']][1],1),z=w['z'],lat=w['lat'],lon=w['lon'],genau=w.get('genau'),_nm=w['_nm']))
         vorher=json.loads(json.dumps({a:b for a,b in r.items() if not a.startswith('_')}));kette=s.zusammen(r,L,Z);v=RN.verschoben(vorher,dict(linie=kette[2],wegpunkte=wp),spitzen(vorher))
         if v:melde.append('%s: neue Lage nicht eingebaut, die Linie läge bei %s über 100 m neben der alten, obwohl sich dort keine Lage ändert, bleibt'%(r['name'],v[:2]));return False
+        if verloren(L,kette[2],fest_):melde.append('%s: neue Lage nicht eingebaut, die Linie käme an einem anderen Wegpunkt nicht mehr vorbei, bleibt'%r['name']);return False
         if not s.aendern(r,kette,melde):return False
         r['wegpunkte']=wp
         return True

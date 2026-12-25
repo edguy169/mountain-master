@@ -27,6 +27,7 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 | [x] | massiv_15_torres_del_paine | 38 | 0 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_06_bluemlisalp | 27 | 9 | 0 | 0 | 6 | ja, ja |
 | [x] | massiv_14_deborah | 39 | 0 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_14_russell | 10 | 0 | 0 | 0 | 0 | ja, ja |
 
 ## Behalten wie vorher oder nachzusehen
 
