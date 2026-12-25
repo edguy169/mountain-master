@@ -53,6 +53,8 @@ public sealed class Packliste
         _material = Jahreswerte.Tabelle(d.GetProperty("material_preis"));
     }
 
+    /// <summary>So viele Stunden ist man am Tag unterwegs.</summary>
+    public double Bergtag => _tag;
     /// <summary>Was eine Einheit Material in diesem Jahr kostet.</summary>
     public double MaterialPreis(int jahr) => Jahreswerte.InStufen(_material.Jahre, _material.Werte, jahr);
 
