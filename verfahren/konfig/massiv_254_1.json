@@ -1,0 +1,84 @@
+{
+ "nr": 203,
+ "name": "Altai, Belukha",
+ "ordner": "massiv_203_altai_belukha",
+ "stueck": "254.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  203
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32645,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 10,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2200,
+ "schneegrenze": 3000,
+ "hauptwind_grad": 277,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Belukha",
+   "lat": 49.80694,
+   "lon": 86.58972,
+   "z": 4506,
+   "id": "OBJ_CENTRAL_ASIA_ALTAI_BELUKHA",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "abschnitt_korrektur": [
+  {
+   "route": "ROUTE_BELUKHA_BELUKHA_EASTWEST_TRAVERSE",
+   "abschnitt": "Grat zum Westgipfel",
+   "setze": {
+    "baustein": "Firnhang"
+   },
+   "grund": "Die Linie sprang am Sattel zwischen Gratfeldern hin und her"
+  },
+  {
+   "route": "ROUTE_BELUKHA_BELUKHA_EASTWEST_TRAVERSE",
+   "abschnitt": "Grat zum Ostgipfel",
+   "setze": {
+    "baustein": "Firnhang"
+   },
+   "grund": "Die Linie sprang am Sattel zwischen Gratfeldern hin und her"
+  }
+ ],
+ "offen_punkte": [
+  "Gerechnet auf 5 m aus 30-m-Höhen, die Akkem-Wand ist im Modell runder und flacher als in Wirklichkeit.",
+  "Die Recherche nennt kein Gestein, eingetragen ist der Programmvorschlag Gneis fest 1, geschätzt.",
+  "Baumgrenze 2200 m und Schneegrenze 3000 m sind geschätzt. Der Programmvorschlag (1750 und 2550 m) ist für den trockenen Altai zu niedrig.",
+  "Die Grenze ist ein Ring um das Ziel, alle Routen und Lager (117 km²).",
+  "Der Gipfel liegt 19 m neben der Landkarte und ist um 59 m auf seine echte Höhe gehoben.",
+  "Der Westgipfel der Recherche (4435 m) liegt auf dem Nordbuckel der West-Belucha, der Hauptpunkt der West-Belucha liegt laut Landkarte 650 m weiter südlich. Im Modell hat er 4405 m und ist nicht gehoben.",
+  "Bei der Überschreitung der beiden Gipfel sind die Gratabschnitte als Firnhang gebaut, weil die Linie am Sattel sonst hin und her sprang.",
+  "Alle Linien hat das Programm selbst gelegt, ihre Lage ist geschätzt. Zwei Hütten oder Pässe haben in der Landkarte keinen Treffer und sind nicht geprüft."
+ ]
+}
