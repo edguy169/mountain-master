@@ -89,6 +89,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | WM-ZEIT | World Mode, Thema Zeit. Auftrag `spiel/AUFTRAG_WM_THEMEN.md` | Fertig, geprüft und angenommen (25.12.2026), Bericht `spiel/BERICHT_WM_ZEIT.md`. Zwei Reste am Berg macht FIX-9 nach dem Eichen |
 | FIX-9 | Welt und Berg verbinden. Auftrag `spiel/AUFTRAG_FIX.md` | Vorbereitet, wartet auf EICHEN-B |
 | WM-GELD | World Mode, Thema Geld. Auftrag `spiel/AUFTRAG_WM_THEMEN.md` | Fertig, geprüft und angenommen (25.12.2026), Bericht `spiel/BERICHT_WM_GELD.md` |
+| WM-KIND | Kindheit als echtes Tutorial auf den Karten (S6). Auftrag `spiel/AUFTRAG_KINDHEIT.md` | Vorbereitet (25.12.2026), freigegeben, sobald der Auftraggeber den Prompt abschickt |
 | RED 3 | Zwei Prüfungen für Gerüst, ferne Touren, Zeit, Leute und Geld (RED3-C Code, RED3-K Konzept). Auftrag `spiel/AUFTRAG_RED.md`, Runde 3 | RED3-K: erster Teil fertig (25.12.2026), 24 Funde (1 A, 12 B, 11 C), Bericht `spiel/BERICHT_RED3_K.md`, Nachtrag zum Nachrechnen vorbereitet. RED3-C läuft. Danach alles zusammen beheben (FIX-10), dann Beziehungen, Ruhm und Planung |
 | RED3-K | Prüfung Konzept gegen Code, World Mode (WM0, WM1, WM5). Berichte `spiel/BERICHT_RED3_K.md`, Liste `spiel/RED_K_LISTE_WM.md` | Fertig mit Nachtrag (25.12.2026). 331 Regeln, 226 stimmen, 39 falsch, halb, fehlend oder vergessen, 41 kommen noch, 25 nicht geprüft (Berg, Seiten). Funde: 1 schwer, 13 mittel, 11 klein. Nachgerechnet und drei Welten gelaufen |
 | D1 | World Mode, Daten Berge (A28, A29, A50). Auftrag `recherche/AUFTRAG_DATEN_WM.md` | Freigegeben am 24.12.2026. Fertig am 24.12.2026. `daten/bergwerte.json` und `daten/erstbesteigungen.json` für alle 4118 Ziele, `daten/tote_bis_1962.json` mit 184 Einträgen. Ruhm und Tote sind meist geschätzt, Einzelheiten in `recherche/BERICHT_D1.md`. Abnahme offen. Vom Betreuer geprüft und angenommen (24.12.2026) |
@@ -123,7 +124,7 @@ Ab Schritt 4 gilt die Regel für Nebengipfel (P215, `REGELN.md` Abschnitt 3). Im
 
 **Dritte Kartenwelle vorbereitet (24.12.2026).** Der Rest der Welt sind 270 Karten in 17 Paketen, Aufteilung in `verfahren/LISTE_KARTEN_WELT.md`. Der Auftraggeber wartet damit, bis das gemeinsame Bauprogramm fertig ist (24.12.2026). Das beginnt, sobald die Dolomiten fertig sind (Auftrag BP).
 
-**Coding-Plan World Mode v9 (25.12.2026).** 40 Pakete in neun Strängen, `konzept/Codingplan_World_Mode_v9.md`. Gerüst, ferne Touren und Daten sind fertig. Zuerst Zeit, Leute und Geld, daneben werden die Berge geeicht. Dann zwei Prüfungen (RED 3, Fehler im Code und Konzept gegen Code), erst danach die übrigen fünf Themen (vom Auftraggeber am 25.12.2026 entschieden).
+**Coding-Plan World Mode v10 (25.12.2026).** 40 Pakete in neun Strängen, `konzept/Codingplan_World_Mode_v10.md`. Gerüst, ferne Touren und Daten sind fertig. Zuerst Zeit, Leute und Geld, daneben werden die Berge geeicht. Dann zwei Prüfungen (RED 3, Fehler im Code und Konzept gegen Code), erst danach die übrigen fünf Themen (vom Auftraggeber am 25.12.2026 entschieden).
 
 **Blüemlisalp (3.3) und Gran Paradiso (30.1) angenommen (24.12.2026).** `FERTIG` beim Betreuer bei beiden ja. Bilder und Bericht kommen mit den Écrins.
 

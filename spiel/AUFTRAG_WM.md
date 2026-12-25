@@ -1,6 +1,6 @@
 # Auftrag World Mode
 
-Stand 25.12.2026. Gerüst und ferne Touren sind fertig und angenommen. Die Themen stehen in `spiel/AUFTRAG_WM_THEMEN.md`. Plan: `konzept/Codingplan_World_Mode_v9.md`.
+Stand 25.12.2026. Gerüst und ferne Touren sind fertig und angenommen. Die Themen stehen in `spiel/AUFTRAG_WM_THEMEN.md`. Plan: `konzept/Codingplan_World_Mode_v10.md`.
 
 ## Regeln für alle
 

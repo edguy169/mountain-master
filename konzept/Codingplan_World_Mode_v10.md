@@ -1,4 +1,4 @@
-# Mountain Master Coding-Plan World Mode v9
+# Mountain Master Coding-Plan World Mode v10
 
 Dec 25, 2026 · @Pascal
 
@@ -53,7 +53,7 @@ Der World Mode ist die Karriere rund um die Touren aus dem Prototyp. Man fängt 
 | WM6.5 | Karriereende | Ruhiger werden, Halbrente, Rente, Ehrungen, Tod und in derselben Welt weiterspielen, aus der Halbrente zurückkommen, mit dem eigenen Kind weiterspielen | P22, P280, P289, P290, P291, P292, P295, P199, P296 | ruhiger | WM3.1, WM1.4 |
 | WM7.1 | Zuhause und Planung | Home, Planung, Reise, Kletterer, neue Route nach den Entwürfen | P304 | Entwürfe in oberflaeche/ | WM0.1 |
 | WM7.2 | Welt und Archiv | Welt, Berg mit Geschichte, alle Kletterer, eigene Geschichte | P304 | Entwürfe in oberflaeche/ | WM6.2 |
-| WM7.5 | Kindheit spielbar | Die Szenen der Kindheit auf Seiten mit Bild und Karte. Mit 14 die Linie selbst neu zeichnen. Eigene Touren von 15 bis 17 mit derselben Planung, denselben Karten und Gefahren wie als Erwachsener, dazu der Mentor, der abrät oder bei Sturm verbietet. Der Kern dafür steht (`Kindheit.EigeneTour`, `MentorVerbietet`) | P186, P188 | jugend | WM7.1, WM3.3 |
+| WM7.5 | Kindheit als Tutorial | Alle festen Touren von 7 bis 17 wirklich auf der Karte klettern und dabei jede Bedienung selbst lernen, eigene Touren von 15 bis 17, Seiten und Bilder. Auftrag `spiel/AUFTRAG_KINDHEIT.md`, eigener Chat, läuft schon vor den übrigen Seiten | P35, P186, P188 | jugend | WM1.5, S6 |
 | WM7.3 | Ereignisse zuhause | Liste der Ereignisse durchgehen und Texte auf Englisch schreiben | P40, P230, P258 | keine | WM3 bis WM6 |
 | WM7.4 | Deutsche Texte | Alles übersetzen, wenn die englischen Texte feststehen | P330 | keine | WM7.3 |
 | WM8.1 | RED 4 | Zwei Prüfungen, Fehler im Code und Konzept gegen Code. Danach beheben | alle | keine | WM0 bis WM7 |
@@ -71,6 +71,7 @@ Entschieden am 24.12.2026. Statt sechs Wellen gibt es acht Themen mit je einem C
 | Ferne Touren (WM-E) | 1 Chat | Etappenblatt je Karte, damit Touren weit weg ohne Karte gerechnet werden, mögliche neue Routen, Gleichheitstest | seit 24.12.2026, neben RED |
 | Daten | 2 Chats mit Sonnet | A28, A29, A50 und A39, A40, A47 | fertig am 24.12.2026 |
 | Erste drei Themen | 3 Chats | Zeit, Leute, Geld (`spiel/AUFTRAG_WM_THEMEN.md`) | neben dem Eichen der Berge, vorbereitet am 25.12.2026 |
+| Kindheit | 1 Chat | WM7.5, Kindheit als echtes Tutorial | neben RED 3 und dem Eichen |
 | RED 3 | 2 Prüfungen | Fehler im Code und Konzept gegen Code, für Gerüst, ferne Touren, Zeit, Leute und Geld. Danach beheben | wenn die ersten drei Themen angenommen sind |
 | Zweite Themen | 3 Chats | Beziehungen, Ruhm, Planung | erst nach RED 3 |
 | Letzte Themen | 2 Chats | Expeditionen, Seiten | danach |
@@ -87,7 +88,7 @@ Entschieden am 24.12.2026. Statt sechs Wellen gibt es acht Themen mit je einem C
 | 5 Expeditionen | Expeditionen/ | WM4.1, WM4.2, WM4.3, WM4.4 |
 | 6 Geld | Geld/ | WM5.1, WM5.2, WM5.3, WM5.4 |
 | 7 Ruhm | Ruhm/ | WM6.1, WM6.2, WM6.3, WM6.5, WM6.4 |
-| 8 Seiten | kern/Seiten/Karriere/ und oberflaeche/ | WM7.1, WM7.2, WM7.5 |
+| 8 Seiten | kern/Seiten/Karriere/ und oberflaeche/ | WM7.1, WM7.2 |
 
 Ergänzt am 25.12.2026 aus RED 3 (Konzept gegen Code): Fünf Dinge standen im Konzept, aber in keinem Paket. Sie gehören jetzt zu WM1.3, WM3.2, WM4.3 und WM6.5.
 
