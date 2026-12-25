@@ -285,7 +285,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 148.1 Lyngen Alps, 113 km²
 - [x] 151.1 Kebnekaise Massif, 113 km²
 - [x] 152.1 Nordland Mountains, 113 km²
-- [ ] 157.1 Chibinen, 113 km², Gipfel weit weg: Juditschwumtschorr 1,8 km
+- [x] 157.1 Chibinen, 113 km², Gipfel weit weg: Juditschwumtschorr 1,8 km
 
 ## Liste K, Klettergärten weltweit
 

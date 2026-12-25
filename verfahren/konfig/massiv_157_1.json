@@ -1,0 +1,147 @@
+{
+ "nr": 124,
+ "name": "Chibinen",
+ "ordner": "massiv_124_chibinen",
+ "stueck": "157.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  124
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32636,
+ "hoehen": [
+  "arktis",
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 400,
+ "schneegrenze": 1400,
+ "hauptwind_grad": 267,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Syenit",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Juditschwumtschorr",
+   "lat": 67.725231,
+   "lon": 33.474885,
+   "z": 1200,
+   "id": "NEU|Chibinen|Juditschwumtschorr",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 43 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "wegpunkte_neu": {
+  "MM_NEU_JUDITSCHWUMTSCHORR_WESTSCHULTER": {
+   "punkte": [
+    [
+     "Fersman-Bach",
+     67.74503,
+     33.37967,
+     626
+    ],
+    [
+     "Westlicher Ausläufer",
+     67.744424,
+     33.400447,
+     943
+    ],
+    [
+     "Punkt 1.179 auf der Hochfläche",
+     67.73824,
+     33.41725,
+     1178
+    ],
+    [
+     "Höhe auf der Hochfläche",
+     67.738678,
+     33.43725,
+     1130
+    ],
+    [
+     "Sattel der Hochfläche",
+     67.73399,
+     33.45413,
+     1145
+    ],
+    [
+     "Gipfel Juditschwumtschorr",
+     67.725208,
+     33.474826,
+     1200
+    ]
+   ],
+   "enden": [
+    943,
+    1130
+   ]
+  },
+  "MM_NEU_JUDITSCHWUMTSCHORR_LEICHTESTER_WEG": {
+   "punkte": [
+    [
+     "Tal des Petrelius-Flusses",
+     67.7344,
+     33.49766,
+     616
+    ],
+    [
+     "Hang unter dem Sattel",
+     67.73224,
+     33.50045,
+     685
+    ],
+    [
+     "Westlicher Petrelius-Sattel",
+     67.730226,
+     33.506613,
+     846
+    ],
+    [
+     "Aufschwung zur Hochfläche",
+     67.72633,
+     33.49796,
+     1110
+    ],
+    [
+     "Gipfel Juditschwumtschorr",
+     67.725208,
+     33.474826,
+     1200
+    ]
+   ],
+   "enden": [
+    846,
+    1110
+   ]
+  }
+ },
+ "wegpunkte_grund": "Der gerechnete Weg über die Westschulter begann jenseits des Tals und lief durch einen Kessel, der leichteste Weg begann in einem Seitenkar. Jetzt vom Talgrund über den Ausläufer und oben auf der Hochfläche, nach Gelände und Landkarte geschätzt",
+ "offen_punkte": [
+  "Der Gipfel liegt dort, wo ihn die Recherche nennt (67.7252, 33.4748, 1200 m). Landkarte (Юдычвумчорр, 1200,6 m) und Gelände bestätigen das auf rund 40 m. Die Stelle der Kartenliste (67.7186, 33.4339) liegt 1,8 km weiter westlich an einem Hang auf 889 m. Vorschlag, die Kartenliste berichtigen.",
+  "Beide Routen sind von Hand gelegt, der Verlauf ist geschätzt. Die Westschulter beginnt jetzt am Bach im Talgrund (625 m statt 748 m) und bleibt oben auf der Hochfläche. Der leichteste Weg beginnt im Haupttal unter dem Petrelius Sattel (616 m statt 680 m), vorher lag der Start in einem Seitenkar.",
+  "Das Gestein ist als Syenit eingetragen. Die Recherche nennt alkalisches Tiefengestein mit Nephelin.",
+  "Baumgrenze 400 m und Schneegrenze 1400 m sind geschätzt."
+ ]
+}

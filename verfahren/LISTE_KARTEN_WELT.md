@@ -266,7 +266,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 148.1 Lyngen Alps | 1 | 113 | Copernicus 30 m |
 | [x] | 151.1 Kebnekaise Massif | 1 | 113 | Copernicus 30 m |
 | [x] | 152.1 Nordland Mountains | 1 | 113 | Copernicus 30 m |
-| [ ] | 157.1 Chibinen | 1 | 113 | Copernicus 30 m |
+| [x] | 157.1 Chibinen | 1 | 113 | Copernicus 30 m |
 
 ## W13 Klettergärten weltweit
 
