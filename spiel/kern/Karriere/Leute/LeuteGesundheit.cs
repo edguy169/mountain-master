@@ -16,6 +16,8 @@ public sealed partial class Leutethema
         Faellig("leute/tod", v => StirbtImAlter(v.Wer));
         Auf<AmBergVerletzt>(m => VomBergVerletzt(m.Wer, m.Art, m.Stufe, m.Tage));
         Auf<FerneTourVorbei>(NachFernerTour);
+        // Sobald die Karte des Spielers steht, bekommen er und seine Leute ihre Körper aus der Welt
+        Auf<KarteGewechselt>(_ => { if (K.SpielerAmBerg is { } f) K.Kern.KoerperAusDerWelt(f.Leute); });
         Auf<FahrtVorbei>(m => { foreach (int w in m.Fahrt.Leute) if (K.Bestand.Lebt(w)) TrauerNachTour(w); });
     }
 

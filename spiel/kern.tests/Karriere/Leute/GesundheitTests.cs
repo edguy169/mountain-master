@@ -49,6 +49,10 @@ public static class GesundheitTests
     {
         var k = Neu(); int w = k.Spieler;
         k.Leute.Erkrankt(w, Zustandsart.Prellung, Stufe.Mittel);
+        k.Kern.KoerperAusDerWelt(new[] { w });
+        Ist.Wahr(k.Kern.Koerper(w).Leiden.Any(l => l.Art == Zustandsart.Prellung), "am Berg hat er dieselbe Prellung");
+        var fremd = KletterHilfe.Neu(3); var mit = Koerper.Laden(k.Leute.KoerperFuerTour(w).Speichern(), k.Bestand[w].Kletterer, fremd.Koerperregeln);
+        Ist.Wahr(Math.Abs(mit.Koennen(Faehigkeit.Kraft) - k.Kern.Koerper(w).Koennen(Faehigkeit.Kraft)) < 1e-9, "im anderen Kern rechnet er gleich");
         var a = k.Leute.KoerperFuerTour(w); a.Verfassung = 80;
         k.Leute.VomBerg(w, a);
         Ist.Wahr(k.Leute.Verfassung(w) <= 80, "der Kopf braucht zuhause auch noch");

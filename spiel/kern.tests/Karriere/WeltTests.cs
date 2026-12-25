@@ -24,7 +24,9 @@ public static class WeltTests
         k.Verteiler.Hoere<FahrtBeginnt>("pruefung", _ => fahrten++);
         k.Verteiler.Hoere<FahrtGeplatzt>("pruefung", _ => geplatzt++);
         double s = Weltprobe.Laufe(k, new DateOnly(1964, 7, 15));        // mitten im Sommer speichern, wenn viele unterwegs sind
-        Ist.Wahr(k.Fahrten.Alle.Any(f => f.Stand == Fahrtstand.AmBerg) && k.Fahrten.Alle.Any(f => f.Stand == Fahrtstand.Hinreise), "beim Speichern ist jemand unterwegs");
+        bool Unterwegs() => k.Fahrten.Alle.Any(f => f.Stand == Fahrtstand.AmBerg) && k.Fahrten.Alle.Any(f => f.Stand == Fahrtstand.Hinreise);
+        for (int i = 0; i < 30 && !Unterwegs(); i++) s += Weltprobe.Laufe(k, k.Heute.AddDays(1));      // an manchen Tagen reist gerade niemand an
+        Ist.Wahr(Unterwegs(), "beim Speichern ist jemand unterwegs");
         var geladen = Weltprobe.NachDemLaden(k);
         Ist.Gleich(Weltprobe.Stand(k), Weltprobe.Stand(geladen), "gleich nach dem Laden");
         s += Weltprobe.Laufe(k, new DateOnly(1965, 12, 31));
