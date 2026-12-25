@@ -5,7 +5,8 @@ namespace MountainMaster.Kern.Karriere.Fern;
 /// </summary>
 public sealed class Blattregal
 {
-    private const int Offen = 16;
+    /// <summary>So viele Felder bleiben ausgepackt, zusammen rund 200 MB. Das Auspacken ist das Langsamste daran, ein Blatt aufzuschlagen. ANNAHME</summary>
+    private const long OffeneFelder = 1_500_000;
     private static readonly Dictionary<string, Blattregal> _je = new(StringComparer.Ordinal);
     private readonly Dictionary<string, byte[]> _roh = new(StringComparer.Ordinal); private readonly Dictionary<string, Blattdatei.Kopf> _kopf = new(StringComparer.Ordinal); private readonly Dictionary<string, string> _karteVon = new(StringComparer.Ordinal);
     private readonly Dictionary<string, (Etappenblatt Blatt, long Zuletzt)> _offen = new(StringComparer.Ordinal); private readonly object _schloss = new(); private long _uhr;
@@ -38,14 +39,14 @@ public sealed class Blattregal
     public string? KarteVon(string ziel) => _karteVon.GetValueOrDefault(ziel);
     public Blattdatei.Kopf? Kopf(string karte) => _kopf.GetValueOrDefault(karte);
 
-    /// <summary>Das Blatt einer Karte, ausgepackt. Nur die zuletzt gebrauchten bleiben offen.</summary>
+    /// <summary>Das Blatt einer Karte, ausgepackt. Bleibt zu wenig Platz, wird das am längsten nicht gebrauchte wieder weggelegt.</summary>
     public Etappenblatt Hole(string karte)
     {
         lock (_schloss) if (_offen.TryGetValue(karte, out var x)) { _offen[karte] = (x.Blatt, ++_uhr); return x.Blatt; }
         var b = Blattdatei.Lies(_roh[karte]);
         lock (_schloss)
         {
-            _offen[karte] = (b, ++_uhr); if (_offen.Count > Offen) _offen.Remove(_offen.MinBy(p => p.Value.Zuletzt).Key); return b;
+            _offen[karte] = (b, ++_uhr); long felder = 0; foreach (var o in _offen.Values) felder += o.Blatt.N; while (felder > OffeneFelder && _offen.Count > 1) { var alt = _offen.MinBy(p => p.Value.Zuletzt); felder -= alt.Value.Blatt.N; _offen.Remove(alt.Key); } return b;
         }
     }
 }

@@ -12,8 +12,8 @@ namespace MountainMaster.Kern.Karriere.Fern;
 public sealed partial class Fernthema : FernPlatzhalter
 {
     public override int Version => 1;
-    /// <summary>So viele Felder aller aufgeschlagenen Blätter bleiben im Speicher, zusammen rund 400 MB. ANNAHME</summary>
-    private const int OffeneFelder = 800_000;
+    /// <summary>So viele Felder aller aufgeschlagenen Blätter bleiben im Speicher, zusammen rund 350 MB. ANNAHME</summary>
+    private const int OffeneFelder = 700_000;
     private Blattregal _regal = null!; private Fernregeln? _regeln; private Wissensregeln? _wissen; private Wetter? _wetter; private readonly Dictionary<string, bool> _wetterDa = new(StringComparer.Ordinal);
     private readonly SortedDictionary<int, Fernfahrt> _fahrten = new(); private readonly SortedDictionary<string, Ferngegend> _gegenden = new(StringComparer.Ordinal); private long _uhr;
     private Fernregeln R => _regeln ??= new Fernregeln(K.Regeln.Daten["fern"]);
@@ -55,7 +55,7 @@ public sealed partial class Fernthema : FernPlatzhalter
     {
         if (!HatBlatt(f.Ziel) || Waehle(f) is not { } route) { base.Rechne(f); return; }
         string karte = _regal.KarteVon(f.Ziel)!; double gehtage = K.Zeit.Reise(f.Leiter, f.Ziel, K.Heute).Gehtage; int hin = (int)Math.Ceiling(gehtage), zurueck = (int)Math.Ceiling(gehtage * R.RueckmarschMal); var ab = K.Heute.AddDays(hin); var bis = f.BergBis.AddDays(-zurueck);
-        var b = Blatt(karte); var r = b.Gelaende.Route(route)!; bool gross = f.Art == Fahrtart.Expedition && f.Leute.Count >= 4 && b.Gelaende.Z[r.Felder[^1]] >= R.ExpeditionAb && !b.EndetInDerWand(r.Felder[^1]);
+        var b = Blatt(karte); var r = b.Route(route)!; bool gross = f.Art == Fahrtart.Expedition && f.Leute.Count >= 4 && b.Hoehe(r.Felder[^1]) >= R.ExpeditionAb && !b.EndetInDerWand(r.Felder[^1]);
         bool wartet = _fahrten.Values.Any(y => y.Aus is null && y.Rechnet is null); _fahrten[f.Nr] = new Fernfahrt { Nr = f.Nr, Karte = karte, Route = route, Ziel = f.Ziel, Leiter = f.Leiter, Leute = f.Leute.ToArray(), Ab = ab, Bis = bis < ab ? ab : bis, Rueckweg = zurueck, Expedition = gross };
         if (!wartet) Merke(K.Heute, "fern/rechnen");
     }
@@ -125,7 +125,7 @@ public sealed partial class Fernthema : FernPlatzhalter
     /// <summary>Hat sie noch niemand geklettert, gehört sie ihnen. Kommt keiner von ihnen lebend herunter, erfährt es niemand. ANNAHME</summary>
     private void Eroeffne(Fernfahrt x, Fernausgang a, DateOnly tag)
     {
-        var g = Gegend(x.Karte); if (g.Zustand.Begangen.ContainsKey(x.Route) || g.Blatt(_regal).Gelaende.Route(x.Route) is not { } r || r.Vor1963 is true || r.Jahr < Startregeln.ErstesJahr || VonFrueher(r)) return;
+        var g = Gegend(x.Karte); if (g.Zustand.Begangen.ContainsKey(x.Route) || g.Blatt(_regal).Route(x.Route) is not { } r || r.Vor1963 is true || r.Jahr < Startregeln.ErstesJahr || VonFrueher(r)) return;
         if (a.Durch.All(w => a.Ereignisse.Any(e => e.Wer == w && e.Art != Fernart.Verletzt))) return; TrageEin(g, x.Route, x.Ziel, NameFuer(g, x.Ziel, a.Durch, x.Leiter), tag, a.Durch);
     }
     private void TrageEin(Ferngegend g, string route, string ziel, string name, DateOnly tag, int[] leute)

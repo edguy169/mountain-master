@@ -38,8 +38,8 @@ public sealed class Wetter
     public static readonly DateOnly Weltbeginn = new(1963, 1, 1);
 
     public long Saat { get; }
-    private readonly Dictionary<string, Wetterzone> _zonen = new(StringComparer.Ordinal);
-    private readonly Dictionary<string, string> _zoneAmBerg = new(StringComparer.Ordinal);
+    private readonly Dictionary<string, Wetterzone> _zonen;
+    private readonly Dictionary<string, string> _zoneAmBerg;
     private readonly Dictionary<string, Lage> _lagen = new(StringComparer.Ordinal);
     private readonly Dictionary<(double Breite, int Tag), (double, double)?> _hell = new();
 
@@ -54,7 +54,12 @@ public sealed class Wetter
     private readonly (double Von, double Bis) _cmNormal, _cmSturm;
     private readonly double _nullGrad, _blitzGut, _blitzSchlecht, _nebel, _dunkelGrad;
 
-    public Wetter(JsonElement daten, long saat)
+    private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<Datenbestand, Wetter> _vorbilder = new();
+    /// <summary>Das Wetter einer Welt. Die Gegenden und Berge aus der Datei werden nur beim ersten Mal gelesen, danach teilen sie sich alle Welten, denn ferne Touren bauen ständig neue (WM-E).</summary>
+    public static Wetter Aus(Datenbestand daten, long saat) => new(daten["wetter"], saat, _vorbilder.GetValue(daten, d => new Wetter(d["wetter"], 0)));
+
+    public Wetter(JsonElement daten, long saat) : this(daten, saat, null) { }
+    private Wetter(JsonElement daten, long saat, Wetter? vorbild)
     {
         Saat = saat;
         static (double, double) Paar(JsonElement e) => (e[0].GetDouble(), e[1].GetDouble());
@@ -81,6 +86,9 @@ public sealed class Wetter
         _nebel = daten.GetProperty("nebel_chance_bei_schlechtem_wetter_ohne_niederschlag").GetDouble();
         _dunkelGrad = daten.GetProperty("licht").GetProperty("dunkel_wenn_sonne_unter_horizont_grad").GetDouble();
 
+        if (vorbild is null) _wuerfe = new Wurfsatz?[Wuerfeplaetze]; else { var teil = vorbild._geteilt; if (teil is null || teil.Item1 != saat) vorbild._geteilt = teil = Tuple.Create(saat, new Wurfsatz?[Wuerfeplaetze]); _wuerfe = teil.Item2; }
+        (_zonen, _zoneAmBerg) = vorbild is null ? (new(StringComparer.Ordinal), new(StringComparer.Ordinal)) : (vorbild._zonen, vorbild._zoneAmBerg);
+        if (vorbild is not null) { foreach (var l in vorbild._lagen) _lagen.Add(l.Key, l.Value.Fuer(this)); return; }
         foreach (var p in daten.GetProperty("zonen").EnumerateObject())
         {
             double[] Monate(string name) => p.Value.GetProperty(name).EnumerateArray().Select(e => e.GetDouble()).ToArray();
@@ -117,6 +125,9 @@ public sealed class Wetter
         private Zufall? _r;
         private double _t;
         private bool _gut = true;
+
+        /// <summary>Dieselbe Großwetterlage für eine andere Welt. Die Mittel der Gegenden sind schon gerechnet, gewürfelt ist noch nichts.</summary>
+        public Lage Fuer(Wetter w) { var l = new Lage(w, name); l.Zonen.AddRange(Zonen); _fenster.CopyTo(l._fenster, 0); _schlecht.CopyTo(l._schlecht, 0); _sturm.CopyTo(l._sturm, 0); return l; }
 
         public void Mitteln()
         {
@@ -195,10 +206,13 @@ public sealed class Wetter
 
     /// <summary>Die ersten Würfe eines Schritts. Dieselben acht Stunden werden für viele Höhen gebraucht, den Würfel dafür jedes Mal neu zu füllen, war das Teuerste am Wetter.</summary>
     private sealed record Wurfsatz(string Zone, int Tag, int Schritt, double A, double B, double C, double D, double E);
-    private readonly Wurfsatz?[] _wuerfe = new Wurfsatz?[4096];
+    private const int Wuerfeplaetze = 1 << 15;
+    private readonly Wurfsatz?[] _wuerfe;
+    // Alle Kerne einer Welt haben dieselbe Saat und damit dieselben Würfe. Sie stehen nur einmal da, ein fertiger Satz ändert sich nie, deshalb dürfen mehrere zugleich nachsehen und eintragen
+    private Tuple<long, Wurfsatz?[]>? _geteilt;
     private Wurfsatz Wuerfe(string zone, int d, int schritt)
     {
-        int i = (int)((uint)(zone.GetHashCode() * 31 + d * 3 + schritt) % 4096); if (_wuerfe[i] is { } w && w.Tag == d && w.Schritt == schritt && w.Zone == zone) return w;
+        int i = (int)((uint)(zone.GetHashCode() * 31 + d * 3 + schritt) % Wuerfeplaetze); if (_wuerfe[i] is { } w && w.Tag == d && w.Schritt == schritt && w.Zone == zone) return w;
         var r = new Zufall($"{Saat}|{zone}|{d}|{schritt}"); return _wuerfe[i] = new Wurfsatz(zone, d, schritt, r.Random(), r.Random(), r.Random(), r.Random(), r.Random());
     }
     private struct Wurfreihe(Wurfsatz w)

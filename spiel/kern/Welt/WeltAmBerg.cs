@@ -41,7 +41,7 @@ public sealed class WeltAmBerg
         Gelaende = gelaende;
         Ausruestung = new Ausruestung(daten["ausruestung"]);
         Jahr = new Weltjahr(daten, Ausruestung, gelaende, jahr);
-        Wetter = new Wetter(daten["wetter"], saat);
+        Wetter = Wetter.Aus(daten, saat);
         Vorhersage = new Vorhersage(Wetter, daten["werte_nach_jahr"]);
         Zone = Wetter.ZoneVon(gelaende) ?? Notzone ?? throw new InvalidDataException($"Keine Wetterzone für {gelaende.Ordner}");
         Schnee = new Schnee(gelaende, Wetter, Zone, daten["schnee"]);

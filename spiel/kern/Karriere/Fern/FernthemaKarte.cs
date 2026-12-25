@@ -18,7 +18,7 @@ public sealed partial class Fernthema
         {
             // Eine mögliche Linie ist auf der Karte keine Route, dort braucht sie ihre Felder dazu
             var h = haken.DeepClone().AsObject(); var neu = h["neu"] as JsonObject ?? new JsonObject(); h["neu"] = neu;
-            foreach (var (id, _) in h["linien"]!.AsObject().ToArray()) if (k.Gelaende!.Route(id) is null && neu[id] is null) { if (b.Gelaende.Route(id) is not { } r) { h["linien"]!.AsObject().Remove(id); continue; } neu[id] = new JsonArray(Weg.Glieder(k.Gelaende, Array.ConvertAll(r.Felder, f => b.AufKarte[f]), 1).Select(x => (JsonNode?)new JsonArray(x.Feld, x.LaengeM)).ToArray()); }
+            foreach (var (id, _) in h["linien"]!.AsObject().ToArray()) if (k.Gelaende!.Route(id) is null && neu[id] is null) { if (b.Route(id) is not { } r) { h["linien"]!.AsObject().Remove(id); continue; } neu[id] = new JsonArray(Weg.Glieder(k.Gelaende, Array.ConvertAll(r.Felder, f => b.AufKarte[f]), 1).Select(x => (JsonNode?)new JsonArray(x.Feld, x.LaengeM)).ToArray()); }
             u.Rechnung.Stecken!.Laden(h);
         }
         if (z.Seile is { } seile) u.Fixseile.Laden(seile); if (z.Spur.Length > 0) k.Welt.Spuren.Setze(z.Spur); if (z.Lager is { } lager) k.Lagerbuch.Laden(new JsonObject { ["naechste"] = lager.Count + 1, ["liste"] = lager.DeepClone() });
@@ -38,20 +38,20 @@ public sealed partial class Fernthema
     {
         var k = K.Kern; if (Hier is not { } karte || k.Welt is null || !HatKarte(karte, k)) return; var g = Gegend(karte); var b = g.Blatt(_regal); var h = k.Unterwegs.Rechnung.Stecken!.Speichern(); var linien = h["linien"]!.AsObject();
         // Haken auf eigenen Linien bleiben nur, wenn aus der Linie eine Route wurde. Dann kennt sie das Blatt
-        foreach (var (id, _) in linien.ToArray()) if (b.Gelaende.Route(id) is null) linien.Remove(id); h["neu"] = new JsonObject(); g.Neu(); g.Zustand.Haken = linien.Count == 0 ? null : h; g.Zustand.Seile = k.Unterwegs.Fixseile.Anzahl == 0 ? null : Bergzustand.SeilePlus(null, k.Unterwegs.Fixseile.Speichern(), Welt.Wetter.TagNr(K.Heute) - R.SeileTage); g.Zustand.Spur = k.Welt.Spuren.Abzug(); g.Zustand.Lager = Bergzustand.LagerUm(k.Lagerbuch.Speichern()["liste"], f => f, null, Welt.Wetter.TagNr(K.Heute) - R.SeileTage);
+        foreach (var (id, _) in linien.ToArray()) if (b.Route(id) is null) linien.Remove(id); h["neu"] = new JsonObject(); g.Neu(); g.Zustand.Haken = linien.Count == 0 ? null : h; g.Zustand.Seile = k.Unterwegs.Fixseile.Anzahl == 0 ? null : Bergzustand.SeilePlus(null, k.Unterwegs.Fixseile.Speichern(), Welt.Wetter.TagNr(K.Heute) - R.SeileTage); g.Zustand.Spur = k.Welt.Spuren.Abzug(); g.Zustand.Lager = Bergzustand.LagerUm(k.Lagerbuch.Speichern()["liste"], f => f, null, Welt.Wetter.TagNr(K.Heute) - R.SeileTage);
     }
     private bool HatKarte(string karte, Spielkern k) => _regal.Kopf(karte) is { } kopf && kopf.KartenN == k.Gelaende!.N && WetterDa(karte);
 
     public override void RechneZuEnde(Fahrt f, Bergtour tour)
     {
-        if (!_fahrten.TryGetValue(f.Nr, out var x) || !x.AufKarte) throw new InvalidOperationException("Dieses Team kam nicht von einer fernen Tour"); tour.Laufe(); var leute = x.Leute.Select(n => K.Bestand[n].Kletterer).ToArray(); var r = Blatt(x.Karte).Gelaende.Route(x.Route)!; var auf = Blatt(x.Karte).AufKarte;
+        if (!_fahrten.TryGetValue(f.Nr, out var x) || !x.AufKarte) throw new InvalidOperationException("Dieses Team kam nicht von einer fernen Tour"); tour.Laufe(); var leute = x.Leute.Select(n => K.Bestand[n].Kletterer).ToArray(); var r = Blatt(x.Karte).Route(x.Route)!; var auf = Blatt(x.Karte).AufKarte;
         x.Aus = new Fernlauf(x, leute, R, K.Saat, Array.Empty<(int, int, double, double)>(), _ => false).Auf(K.Kern).VonDerKarte(tour, auf[r.Felder[0]], auf[r.Felder[^1]]); x.Bekannt = 0; x.AufKarte = false; MerkeNaechstes(x);
     }
 
     public override void NeueRoute(string id, string ziel, string name, IReadOnlyList<int> felder, IReadOnlyList<int> leute, DateOnly tag)
     {
         var k = K.Kern; if (Hier is not { } karte) throw new InvalidOperationException("Dafür muss die Karte geladen sein"); var g = Gegend(karte); if (g.Zustand.Begangen.ContainsKey(id)) return; var wer = leute.Order().ToArray();
-        if (HatKarte(karte, k) && g.Blatt(_regal).Gelaende.Route(id) is null)
+        if (HatKarte(karte, k) && g.Blatt(_regal).Route(id) is null)
         {
             var daten = K.Regeln.Daten; Blattbauer.Grob = k.Unterwegs.Regeln.Etappen; var s = Blattbauer.FuerRoute(k.Massiv!, k.Gelaende!, k.Lagerregeln, new Linienregeln(daten["linien"]), g.Grundblatt(_regal), id, ziel, name, tag.Year, string.Join(", ", wer.Take(4).Select(w => K.Bestand.Finde(w)?.Name ?? "")), felder); g.Sichere(); g.Zustand.Stuecke.Add(Blattdatei.Schreibe(s)); g.Neu();
         }

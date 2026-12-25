@@ -51,6 +51,22 @@ public sealed class Weltjahr
     private readonly JsonElement _werte;
     private readonly Dictionary<string, string> _land = new(StringComparer.Ordinal);
 
+    /// <summary>Was für alle Gegenden und Jahre gleich ist, einmal aus den Dateien gelesen. Ferne Touren bauen ständig neue Welten (WM-E).</summary>
+    private sealed class Listen
+    {
+        public readonly Erfolg[] Erfolge; public readonly Dictionary<string, string> Land = new(StringComparer.Ordinal); public readonly HashSet<string> Schon1963;
+        public Listen(Datenbestand daten)
+        {
+            Erfolge = daten["erfolge_bis_1962"].GetProperty("leistungen").EnumerateArray().Where(e => Text(e, "ziel_id") is not null)
+                .Select(e => new Erfolg(Text(e, "ziel_id")!, Text(e, "route_id"), e.GetProperty("jahr").GetInt32(), Text(e, "rekord") ?? "")).ToArray();
+            foreach (var m in daten["massivliste"].EnumerateArray())
+                if (Text(m, "land") is string land && m.TryGetProperty("ziele", out var zl))
+                    foreach (var z in zl.EnumerateArray()) if (Text(z, "id") is string id) Land.TryAdd(id, land.Split(';')[0].Trim());
+            Schon1963 = daten["lager_und_huetten"].EnumerateArray().Where(e => Text(e, "prebuilt_1963") == "YES").Select(e => Text(e, "camp_id") ?? "").ToHashSet(StringComparer.Ordinal);
+        }
+    }
+    private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<Datenbestand, Listen> _listen = new();
+
     public Weltjahr(Datenbestand daten, Ausruestung ausruestung, Gelaende gelaende, int jahr)
     {
         if (jahr is < Erstes or > Letztes) throw new ArgumentOutOfRangeException(nameof(jahr), $"{Erstes} bis {Letztes}");
@@ -58,9 +74,7 @@ public sealed class Weltjahr
         _gelaende = gelaende;
         Modelle = ausruestung.Teile.ToDictionary(t => t.Id, t => (IReadOnlyList<Modell>)t.Modelle.Where(m => m.GibtEs(jahr)).ToArray(), StringComparer.Ordinal);
         var ziele = gelaende.Ziele.ToHashSet(StringComparer.Ordinal);
-        ErfolgeBis1962 = daten["erfolge_bis_1962"].GetProperty("leistungen").EnumerateArray()
-            .Where(e => Text(e, "ziel_id") is string z && ziele.Contains(z))
-            .Select(e => new Erfolg(Text(e, "ziel_id")!, Text(e, "route_id"), e.GetProperty("jahr").GetInt32(), Text(e, "rekord") ?? "")).ToArray();
+        var liste = _listen.GetValue(daten, d => new Listen(d)); ErfolgeBis1962 = liste.Erfolge.Where(e => ziele.Contains(e.Ziel)).ToArray();
 
         // Bestiegen ist ein Berg, sobald eine seiner Routen gemacht ist oder eine Leistung an ihm im Stand von 1962 steht
         var bestiegen = gelaende.Routen.Where(r => StandVon(r, jahr) == Routenstand.Bekannt).Select(r => r.Ziel).Concat(ErfolgeBis1962.Select(e => e.Ziel)).ToHashSet(StringComparer.Ordinal);
@@ -79,15 +93,11 @@ public sealed class Weltjahr
         SauerstoffflascheKg = Jahreswerte.InStufen(flJahre, flKg, jahr);
 
         _jeSaison = daten["hochtraeger"].GetProperty("je_saison");
-        foreach (var m in daten["massivliste"].EnumerateArray())
-            if (Text(m, "land") is string land && m.TryGetProperty("ziele", out var zl))
-                foreach (var z in zl.EnumerateArray())
-                    if (Text(z, "id") is string id && ziele.Contains(id)) _land.TryAdd(id, land.Split(';')[0].Trim());
+        foreach (string z in ziele) if (liste.Land.TryGetValue(z, out var land)) _land[z] = land;
 
         // Unterkünfte ohne Baujahr auf der Karte: Die Liste der Lager weiß, ob es sie 1963 schon gab
-        var schon1963 = daten["lager_und_huetten"].EnumerateArray().Where(e => Text(e, "prebuilt_1963") == "YES").Select(e => Text(e, "camp_id") ?? "").ToHashSet(StringComparer.Ordinal);
         _steht = gelaende.Orte.Select(o => o.StehtIm(jahr)).ToArray();
-        UnterkunftOhneBaujahr = gelaende.Orte.Where(o => o.Art == "huette" && o.Baujahr is null && !(o.Unterkunft is string u && schon1963.Contains(u))).Select(o => o.Nr).ToArray();
+        UnterkunftOhneBaujahr = gelaende.Orte.Where(o => o.Art == "huette" && o.Baujahr is null && !(o.Unterkunft is string u && liste.Schon1963.Contains(u))).Select(o => o.Nr).ToArray();
     }
 
     /// <summary>

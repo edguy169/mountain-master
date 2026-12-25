@@ -60,6 +60,12 @@ public sealed partial class Etappenblatt
     public Gelaende Gelaende => _gelaende ??= new Gelaende(Massiv.Aus(this)) { Schutz = Schutz, VonKarte = (AufKarte, KartenN) };
     private Gelaende? _gelaende;
 
+    private Dictionary<string, Route>? _nachId;
+    /// <summary>Eine Route oder Linie nach ihrer Kennung. Dafür muss kein Gelände gebaut werden.</summary>
+    public Route? Route(string id) { if (_nachId is null) { var d = new Dictionary<string, Route>(Routen.Length, StringComparer.Ordinal); foreach (var r in Routen) d.TryAdd(r.Id, r); _nachId = d; } return _nachId.GetValueOrDefault(id); }
+    /// <summary>Höhe eines Felds in Metern.</summary>
+    public double Hoehe(int feld) => ((float[])Spalten["z"])[feld];
+
     private ILookup<int, Einblick>? _blicke;
     /// <summary>Von wo aus man diese Linie sieht. Die Linien zählen zuerst, danach die Routen.</summary>
     public IEnumerable<Einblick> Blicke(int linie) => (_blicke ??= Einblicke.ToLookup(e => e.Linie))[linie];

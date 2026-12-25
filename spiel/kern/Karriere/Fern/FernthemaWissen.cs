@@ -15,7 +15,7 @@ public sealed partial class Fernthema
 
     public override double Unbekannt(int wer, string ziel, string route, double amAnfang = 1)
     {
-        if (!HatBlatt(ziel)) return base.Unbekannt(wer, ziel, route, amAnfang); string karte = _regal.KarteVon(ziel)!; var b = Blatt(karte); if (b.Gelaende.Route(route) is not { } r) return 1; if (VonFrueher(r) || Begangen(karte, route) is { } e && (e.Tag.Year < K.Heute.Year || e.Leute.Contains(wer))) return 0;
+        if (!HatBlatt(ziel)) return base.Unbekannt(wer, ziel, route, amAnfang); string karte = _regal.KarteVon(ziel)!; var b = Blatt(karte); if (b.Route(route) is not { } r) return 1; if (VonFrueher(r) || Begangen(karte, route) is { } e && (e.Tag.Year < K.Heute.Year || e.Leute.Contains(wer))) return 0;
         if (_koepfe.Finde(wer) is not { Count: > 0 } kopf) return amAnfang; _wissen ??= new Wissensregeln(K.Regeln.Daten["wissen_und_wege"], K.Regeln.Daten["wissen_lernen"]); double stufe = _wissen.Nebenbei(Blick.Von(K.Bestand[wer].Kletterer, K.Kern.Eigenschaften).Neugier), offen = amAnfang; int hier = b.Routen.Length - b.Linien.Length, was = r.Nr >= hier ? r.Nr - hier : b.Linien.Length + r.Nr;
         foreach (var x in b.Blicke(was)) { int nr = Nummer(b.Routen[x.Route].Id); if (nr < 0) continue; foreach (var (k, male) in kopf) if (k == nr) { offen *= Math.Max(0, 1 - x.Direkt - x.Sichtbar * (1 - Math.Pow(1 - stufe, male))); break; } } return offen;
     }

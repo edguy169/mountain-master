@@ -150,11 +150,11 @@ public sealed class Gelaende
         _gipfel = Orte.Where(o => o.Art == "gipfel").Select(o => o.Nr).ToArray();
     }
 
+    private static readonly double[] _jeMeter = Enumerable.Range(0, 65536).Select(l => l / 3500.0).ToArray();
     private (Berg, short[]) BaueBerg(NachbarPaar[] paare)
     {
         // Stunden wie in karte.py: 3,5 km oder 350 m hinauf oder 900 m hinunter je Stunde
-        var jeMeter = new double[65536];
-        for (int l = 0; l < jeMeter.Length; l++) jeMeter[l] = l / 3500.0;
+        var jeMeter = _jeMeter;
         static double Hoehe(int dz) => dz > 0 ? dz / 350.0 : -dz / 900.0;
         var ab = new int[N + 1];
         foreach (var p in paare) { ab[p.A + 1]++; ab[p.B + 1]++; }
