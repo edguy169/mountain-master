@@ -131,3 +131,13 @@ RED-C läuft noch. Seine sicheren Funde stehen in `spiel/BERICHT_RED2_C.md` und 
 6. **Harter Firn.** `Bewegung/Verhaeltnisse.cs` rechnet die Schneegrenze noch mit der alten Temperatur, auf die neue umstellen.
 
 Bei 4 bis 6 je 1.000 Touren Eiger-Nordwand, Westflanke und The Nose vorher und nachher auf demselben Stand. S4e ändert gleichzeitig `kern/Leiten`, `kern/Koerper` und den Wind in Tälern, dort nichts anfassen außer für die Prüfungen aus Punkt 1. Bericht `spiel/BERICHT_FIX7.md`.
+
+# FIX-8, letzte Reste vor dem Eichen (S4c, freigegeben am 25.12.2026, 15:10 Uhr)
+
+1. **Eingraben bei gutem Wetter.** Bei 14 Grad und klarem Himmel sagt jemand mittags am El Capitan „I'm not going on in this. Let's dig in.“ Nachstellen, Ursache beheben (Entscheidung oder nur der Satz), und alle Sätze der Entscheidungen durchsehen, ob Wetter, Boden und Tageszeit dazu passen.
+2. **Linien vorschlagen.** „Let … suggest“ braucht auf großen Karten bis zu einer Sekunde, erlaubt sind 0,2. Dieselben Vorschläge wie vorher, nur schneller. Zwei Prüfungen sind deshalb rot (`BergansichtTests`, `SeitenTests`).
+3. **Monsun in Bhutan** wie in Nepal (Frage 4 aus FIX-7).
+4. **Rollen im Spielstand.** `SpielstaendeTests.Tour_und_Karriere…`: Nach dem Laden stehen die Rollen im Spielstand, vorher nicht. Nachsehen, ob S6 es schon behoben hat, sonst beheben.
+5. **Ein Gesamtlauf** auf dem neuesten Stand. Was rot ist, wird behoben oder im Bericht mit Ursache genannt. Prüfungen, die nur wegen der neuen Karten rot sind, macht der Betreuer gerade (`TeamTests.Die_genannten_Routen`, `Packliste_fuer_echte_Wege`, `RouteUndGezeichnet`, `Eine_Gegend_vom_Blatt`).
+
+S4b arbeitet gleichzeitig an den Seiten für die Abenteuer (`kern/Seiten`, `spiel/oberflaeche`, `kern/Abenteuer`). Bericht `spiel/BERICHT_FIX8.md`.

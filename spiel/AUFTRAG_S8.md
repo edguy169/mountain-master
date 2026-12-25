@@ -34,3 +34,19 @@ Angenommen, alle 18 Fragen gelten wie vorgeschlagen. Offen fürs Eichen: Es stir
 ## Abnahme S8.1b (24.12.2026)
 
 Angenommen, die Fragen 19 bis 28 gelten wie vorgeschlagen. Mit S8.2 kommen dazu: Einstellung für Flüsse (20), Hilfe aus dem Dorf (26), seltene Rettung auf Grönland ab 2010 (25), englische Ortsnamen (28). Rot seit den Textänderungen aus FIX-5c: `In_jeder_Gegend_passen_mindestens_zwei`, zu `berg.verschuettet` fehlt eine zweite Fassung für jemanden, der allein ist. Das ergänzt FIX-5c.
+
+# S8.2, Abenteuer auf den Seiten (S4b, freigegeben am 25.12.2026, 15:10 Uhr)
+
+S6 ist mit den Seiten fertig. Wie man eine neue Art Tour in die Auswahl hängt, steht am Ende der Nachträge in `spiel/BERICHT_S6.md`, was der Kern liefert, in `spiel/BERICHT_S8.md` („S8.2 (Seiten)“).
+
+1. **Auswahl vor der Tour.** Neben Klettern und Expedition gibt es Abenteuer. Alle 21 stehen mit Karte, Länge und dem Jahr zur Wahl, ab dem man hinkommt (`AbenteuerAb`). Team, Packliste, ziehen oder tragen, Nachschub nach Jahr.
+2. **Auf Tour.** Reliefkarte mit Route, eigener Position, Tagesziel und Orten, daneben Vorräte, Kraft und Wetter. Weiter um einen Tag oder bis etwas passiert, umkehren, Fragen beantworten.
+3. **Szenen und Texte** wie am Berg, dieselben Bausteine und derselbe Stil der Seiten. Nichts Neues erfinden, wo es am Berg schon etwas gibt.
+4. **Bericht** am Ende: Strecke, Tage, Erster und Rekorde, Verletzte, Tote, gerettet oder umgekehrt.
+5. **Dazu aus S8.1b:** Einstellung für Flüsse (20), Rettung auf Grönland ab 2010 (25), Hilfe aus dem Dorf (26), englische Ortsnamen (28).
+6. **Speichern und Laden** mittendrin, auch bei offener Frage.
+7. **Probe.** Jedes der 21 Abenteuer einmal ganz über die Oberfläche, dazu 100 mit zufälligen Entscheidungen, jede zweite mit Laden mittendrin. Kein Abbruch, keine Sackgasse. Jede neue Seite an Bildschirmfotos in beiden Größen, Englisch und Deutsch.
+
+Auf den Seiten steht nirgends, dass etwas geschätzt ist (`REGELN.md`). Keine kleinen Unterzeilen, die nur wiederholen, was schon dasteht. Tragtiere und Reittiere gibt es nicht, solange der Auftraggeber sie nicht entschieden hat, was S8.1 im Kern schon hat, bleibt.
+
+Bericht `spiel/BERICHT_S8.md` ergänzen, mit Bildern in `spiel/fotos/`.

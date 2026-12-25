@@ -300,3 +300,7 @@ Ob das Drehen flüssig ist, lässt sich ohne Grafikkarte nicht sagen. Gespart wi
 - S5.1 gibt der 3D-Ansicht den echten Ort, die Zeit und die Leute am Berg (heute `Beispiel/BeispielBerg.cs`).
 
 Fotos liegen in `spiel/fotos/`, je Seite eins, die anderen Größen und Sprachen in `spiel/fotos/pruefung/`. Was die Beispieltour nicht zeigt (Nebel, andere Leute, verirrt, Neuschnee, Abend), heißt `bauliste_*.jpg`. Dafür bekam die Ansicht von Hand gemachte Angaben.
+
+## Abnahme der Nachträge durch den Betreuer (25.12.2026)
+
+Angenommen. Frage 1: nein, die Jahre stehen inzwischen in den Karten (1.447 Routen ergänzt), 317 Karten haben jetzt wählbare Routen. Fragen 2 bis 5 wie vorgeschlagen. Die Funde an den Karten sind behoben (Jahre, Namen, Fuji, Fontainebleau).
