@@ -10,7 +10,7 @@ Alle Funde aus RED3-C und RED3-K, die im Auftrag stehen, sind nachgestellt und b
 |---|---|---|---|
 | A1 Welt geht nach dem Laden anders weiter | Ja, mit Saat 11 am 4.7.1965 | Ein offenes Blatt wird geschlossen, sobald darauf eine neue Route entsteht | `Ein_offenes_Blatt_kennt_die_neuen_Routen` |
 | A2 Am Tag der Rückkehr nicht wieder los | Ja | Wer heute heimkommt, ist erst zuhause und fährt dann los | `Am_Tag_der_Rueckkehr_darf_man_gleich_wieder_los` |
-| Zwanzig Welten bis 1970 | | | @ZWANZIG@ |
+| Zwanzig Welten bis 1970 | | | Zwanzig Welten, 1.100 mal gespeichert und geladen, 432.800 mal nachgeschlagen, keine einzige Abweichung (`Zwanzig_Welten_bleiben_gleich`, nur mit `MM_FIX10=1-20`) |
 
 ## 2. RED3-C
 
