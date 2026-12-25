@@ -6,7 +6,6 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 |---|---|---|---|---|---|---|---|
 | [x] | massiv_130_damaraland_spitzkoppe | 2 | 0 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_104_rakaposhi_haramosh | 14 | 0 | 0 | 0 | 1 | ja, ja |
-| [x] | massiv_03_k2 | 116 | 0 | 0 | 1 | 1 | ja, ja |
 | [x] | massiv_10_fitz_roy_cerro_torre | 341 | 14 | 0 | 3 | 0 | ja, ja |
 | [x] | massiv_03_broad_peak | 165 | 9 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_02_rolwaling_cho_oyu | 72 | 0 | 0 | 0 | 1 | ja, ja |
@@ -14,7 +13,6 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 | [x] | massiv_11_annapurna | 101 | 0 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_101_manaslu | 39 | 0 | 0 | 0 | 2 | ja, ja |
 | [x] | massiv_13_nanga_parbat | 29 | 12 | 0 | 0 | 0 | ja, ja |
-| [x] | massiv_95_kangchenjunga | 113 | 1 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_107_shishapangma | 43 | 3 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_06_eiger_moench_jungfrau | 269 | 7 | 0 | 0 | 52 | ja, ja |
 | [x] | massiv_07_matterhorn | 182 | 0 | 0 | 0 | 0 | ja, ja |
@@ -23,6 +21,9 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 | [x] | massiv_09_yosemite | 14 | 0 | 0 | 0 | 32 | ja, ja |
 | [x] | massiv_08_tre_cime | 118 | 12 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_14_denali | 150 | 9 | 0 | 1 | 0 | ja, ja |
+| [x] | massiv_01_everest | 217 | 10 | 0 | 0 | 1 | ja, ja |
+| [x] | massiv_03_k2 | 115 | 0 | 0 | 1 | 1 | ja, ja |
+| [x] | massiv_95_kangchenjunga | 114 | 0 | 0 | 0 | 0 | ja, ja |
 
 ## Behalten wie vorher oder nachzusehen
 
@@ -207,3 +208,6 @@ Macht der Agent für Bilder und Lagen, 145 Karten, alle ohne Haken unten in der 
 - massiv_08_tre_cime, Au Milieu de Nulle Part: liefe im schweren Abschnitt über einen Weg, bleibt
 - massiv_08_tre_cime, ISO 2000 an der Nordwand der Cima Grande: liefe im schweren Abschnitt über einen Weg, bleibt
 - massiv_08_tre_cime, Leichtester Weg, Normalweg der Cima Nord: Via Finlandia, Ostwand der Cima Nord verlöre die schwerste Stelle, bleibt
+- massiv_01_everest, Normalroute von Norden (Erstbesteigung 1953): von Khare über den Mera La und das Hochlager zum Zentralgipfel: neue Lage nicht eingebaut, die Linie läge bei [[19248, 43695], [19259, 43684]] über 100 m neben der alten, obwohl sich dort keine Lage ändert, bleibt
+- massiv_01_everest, Nordgipfel (Mera North) über die Gletscherhänge im Norden, Franzosen 1973: Weg nur dem Namen nach belegt: neue Lage nicht eingebaut, die Linie läge bei [[19248, 43695], [19259, 43684]] über 100 m neben der alten, obwohl sich dort keine Lage ändert, bleibt
+- massiv_03_k2, Eternal Flame (Ewige Flamme), Südpfeiler: Pendel Pendel nicht eingesetzt, kein Platz auf rund 5600 m
