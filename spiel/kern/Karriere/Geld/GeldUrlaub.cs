@@ -76,6 +76,13 @@ public sealed partial class Geldthema
         return Math.Max(0, (int)Math.Round(tage, MidpointRounding.AwayFromZero) - g.UrlaubWeg.GetValueOrDefault(jahr));
     }
 
+    /// <summary>Hat er an diesem Tag schon wegen einer Freizeit frei, die vor dieser angemeldet war? Jeder Tag zählt nur einmal (RED3-C, B1).</summary>
+    private static bool SchonFrei(Geldstand g, Freizeit? x, DateOnly t) { foreach (var y in g.Frei) { if (y == x) return false; if (y.Von <= t && t <= y.Bis) return true; } return false; }
+
+    /// <summary>Verdient er an diesem Tag Lohn, den er nicht bekommt, wenn er fehlt? Bei Studenten zählt nur der Nebenjob.</summary>
+    private bool Lohntag(string b, Geldstand g, bool sueden, bool spieler, DateOnly t) => b == Berufe.Student ? Nebentag(g, t) && t.DayOfWeek is not (DayOfWeek.Saturday or DayOfWeek.Sunday) : Dienst(b, g, sueden, spieler, t);
+    private double Lohnsatz(int wer, string b, Geldstand g, string land) => b == Berufe.Student ? (g.Nebenjob == 0 ? 0 : Nebenlohn(g, land) / g.Nebenjob) : R.Tageslohn(b, land, K.Heute.Year, K.Ruhm.Lebenswerk(wer));
+
     /// <summary>Was es ihn kostet, in dieser Zeit wegzubleiben. Ändert nichts.</summary>
     private Freizeit Berechne(int wer, Geldstand g, DateOnly von, DateOnly bis)
     {
@@ -87,7 +94,7 @@ public sealed partial class Geldthema
         {
             for (var t = von; t <= bis; t = t.AddDays(1))
             {
-                if (t.DayOfWeek is DayOfWeek.Saturday or DayOfWeek.Sunday || (b == Berufe.Lehrer ? R.SindFerien(t, sueden) : !Studientag(g, sueden, t))) continue;
+                if (SchonFrei(g, null, t) || t.DayOfWeek is DayOfWeek.Saturday or DayOfWeek.Sunday || (b == Berufe.Lehrer ? R.SindFerien(t, sueden) : !Studientag(g, sueden, t))) continue;
                 // Erst nach den nächsten Sommerferien geht es weiter (P218)
                 var wieder = R.NachDenFerien(bis, sueden);
                 if (b == Berufe.Lehrer) (x.Erster, x.Bis) = (t, wieder.AddDays(-1));
@@ -101,7 +108,7 @@ public sealed partial class Geldthema
                 int rest = Urlaubsrest(wer, jahr), tage = 0;
                 if (rest == 0) continue;
                 var ende = jahr == bis.Year ? bis : new DateOnly(jahr, 12, 31);
-                for (var t = jahr == von.Year ? von : new DateOnly(jahr, 1, 1); t <= ende && tage < rest; t = t.AddDays(1)) if (Dienst(b, g, sueden, spieler, t)) tage++;
+                for (var t = jahr == von.Year ? von : new DateOnly(jahr, 1, 1); t <= ende && tage < rest; t = t.AddDays(1)) if (Dienst(b, g, sueden, spieler, t) && !SchonFrei(g, null, t)) tage++;
                 if (tage > 0) x.Urlaub.Add((jahr, tage));
             }
         double verlust = VerlustIn(wer, g, x, von, x.Bis);
@@ -119,16 +126,18 @@ public sealed partial class Geldthema
         {
             if (x.Erster is not { } e) return 0;
             var (v, n) = (e > von ? e : von, x.Bis < bis ? x.Bis : bis);
-            return Math.Max(0, n.DayNumber - v.DayNumber + 1) / Geldregeln.TageImMonat * R.Monatslohn(b, land, K.Heute.Year);
+            int tage = 0;
+            for (var t = v; t <= n; t = t.AddDays(1)) if (!SchonFrei(g, x, t)) tage++;
+            return tage / Geldregeln.TageImMonat * R.Monatslohn(b, land, K.Heute.Year);
         }
         bool sueden = ImSueden(wer), spieler = IstSpieler(wer);
-        double satz = b == Berufe.Student ? (g.Nebenjob == 0 ? 0 : Nebenlohn(g, land) / g.Nebenjob) : R.Tageslohn(b, land, K.Heute.Year, K.Ruhm.Lebenswerk(wer));
+        double satz = Lohnsatz(wer, b, g, land);
         double summe = 0;
         int bezahlt = 0, jahr = 0;
         for (var t = x.Von; t <= bis && t <= x.Bis; t = t.AddDays(1))
         {
             if (t.Year != jahr) { jahr = t.Year; bezahlt = 0; foreach (var (j, n) in x.Urlaub) if (j == jahr) bezahlt = n; }
-            if (b == Berufe.Student ? !Nebentag(g, t) || t.DayOfWeek is DayOfWeek.Saturday or DayOfWeek.Sunday : !Dienst(b, g, sueden, spieler, t)) continue;
+            if (!Lohntag(b, g, sueden, spieler, t) || SchonFrei(g, x, t)) continue;
             if (bezahlt > 0) { bezahlt--; continue; }
             if (t >= von) summe += satz;
         }
@@ -174,10 +183,35 @@ public sealed partial class Geldthema
     private void GibZurueck(int wer, Geldstand g, Freizeit x)
     {
         g.Frei.Remove(x);
+        NurZurueck(wer, g, x);
+        // Tage, die danach noch zu einer anderen Freizeit gehören, zählen jetzt dort
+        foreach (var y in g.Frei.Where(y => y.Von <= x.Bis && x.Von <= y.Bis).ToArray()) { g.Frei.Remove(y); NurZurueck(wer, g, y); var neu = MeldeAn(wer, g, y.Von, y.Plan, y.Fahrt, y.Bezahlt); (neu.Entschuldigt, neu.KrankAb, neu.KrankBis) = (y.Entschuldigt, y.KrankAb, y.KrankBis); }
+    }
+
+    /// <summary>Urlaubstage, Studium und Lohn einer Freizeit, die schon aus der Liste ist, zurückrechnen.</summary>
+    private void NurZurueck(int wer, Geldstand g, Freizeit x)
+    {
         foreach (var (j, t) in x.Urlaub) if (g.UrlaubWeg.ContainsKey(j) && (g.UrlaubWeg[j] -= t) <= 0) g.UrlaubWeg.Remove(j);
         if (x.Verschoben > 0 && g.Lernt.Length > 0) { g.LerntBis = g.LerntBis.AddDays(-x.Verschoben); if (g.LerntBis <= K.Heute) g.LerntBis = K.Heute.AddDays(1); g.PauseBis = null; Merke(g.LerntBis, "geld/fertig", wer); }
         if (x.Bezahlt && !IstSpieler(wer)) Buche(wer, x.Verlust, nameof(Einnahme.Lohn));
     }
+
+    /// <summary>Er hat diese Zeit nicht mehr frei, lag darin aber krank. Der Lohn für diese Tage geht jetzt ab, außer sie gehören noch zu einer anderen Freizeit.</summary>
+    private void HoleKrankNach(int wer, Geldstand g, Freizeit x)
+    {
+        if (x.KrankAb is not { } ab || x.KrankBis is not { } bis) return;
+        string b = Beruf(wer);
+        if (Berufe.OhneDienst(b)) return;
+        bool sueden = ImSueden(wer);
+        int tage = 0;
+        for (var t = ab > x.Von ? ab : x.Von; t < bis && t <= x.Bis; t = t.AddDays(1))
+        {
+            if (!Lohntag(b, g, sueden, IstSpieler(wer), t)) continue;
+            if (g.Frei.FirstOrDefault(y => y.Von <= t && t <= y.Bis) is { } y0) MerkeKrank(y0, t); else tage++;
+        }
+        if (tage > 0) Buche(wer, -(int)Math.Round(tage * Lohnsatz(wer, b, g, Land(wer))), nameof(Einnahme.Lohn));
+    }
+    private static void MerkeKrank(Freizeit x, DateOnly t) { if (x.KrankAb is null || t < x.KrankAb) x.KrankAb = t; if (x.KrankBis is null || t >= x.KrankBis) x.KrankBis = t.AddDays(1); }
 
     // ---- Fahrten --------------------------------------------------------------------------------------------------------------------
 
@@ -188,15 +222,16 @@ public sealed partial class Geldthema
         var da = g.Frei.FirstOrDefault(x => x.Fahrt == f.Nr);
         if (da is not null && da.Von == f.Abreise && da.Plan == bis) return;
         if (da is not null) GibZurueck(wer, g, da);
-        // Hat er sich für diese Zeit schon selbst freigenommen, gehört das jetzt zur Fahrt
-        else if (g.Frei.FirstOrDefault(x => x.Fahrt == 0 && x.Von <= f.Abreise && x.Plan >= bis) is { } eigen) { eigen.Fahrt = f.Nr; return; }
+        // Hat er sich für einen Teil der Zeit schon selbst freigenommen, zählen diese Tage dort und kosten hier nichts mehr
         MeldeAn(wer, g, f.Abreise, bis, f.Nr, false);
+        if (da is not null) HoleKrankNach(wer, g, da);
     }
 
     private void NichtMehrFrei(int wer, int fahrt)
     {
         if (_geld.Finde(wer) is not { } g || g.Frei.FirstOrDefault(x => x.Fahrt == fahrt) is not { } x) return;
         GibZurueck(wer, g, x);
+        HoleKrankNach(wer, g, x);
         if (!IstSpieler(wer)) Rechne(wer, g);
     }
 
@@ -213,6 +248,7 @@ public sealed partial class Geldthema
             bool bezahlt = x.Bezahlt;
             GibZurueck(wer, g, x);
             MeldeAn(wer, g, x.Von, letzter, f.Nr, bezahlt).Fahrt = 0;
+            HoleKrankNach(wer, g, x);
         }
         else
         {
@@ -228,9 +264,9 @@ public sealed partial class Geldthema
         bool sueden = ImSueden(wer);
         int tage = 0;
         // Was schon wegen einer Verletzung ohne Lohn war, zählt hier nicht noch einmal
-        for (var t = x.Bis.AddDays(1); t <= letzter; t = t.AddDays(1)) if (!(g.KrankBezahltBis > t) && Dienst(b, g, sueden, IstSpieler(wer), t)) tage++;
+        for (var t = x.Bis.AddDays(1); t <= letzter; t = t.AddDays(1)) if (!(g.KrankBezahltBis > t) && Lohntag(b, g, sueden, IstSpieler(wer), t) && !g.Frei.Any(y => y.Von <= t && t <= y.Bis)) tage++;
         if (tage == 0) return;
-        double satz = b == Berufe.Student ? (g.Nebenjob == 0 ? 0 : Nebenlohn(g, Land(wer)) / 11) : R.Tageslohn(b, Land(wer), K.Heute.Year, K.Ruhm.Lebenswerk(wer));
+        double satz = Lohnsatz(wer, b, g, Land(wer));
         Buche(wer, -(int)Math.Round(tage * satz), nameof(Einnahme.Lohn));
         var r = R.D.GetProperty("fehltage");
         // Wer selbständig ist, hat keinen Chef. Bergführer sind es auch
@@ -253,8 +289,12 @@ public sealed partial class Geldthema
         if (Berufe.OhneDienst(b)) return;
         bool sueden = ImSueden(wer);
         int tage = 0;
-        for (var t = von; t < bis; t = t.AddDays(1)) if (Dienst(b, g, sueden, IstSpieler(wer), t) && (b != Berufe.Student || Nebentag(g, t)) && !g.Frei.Any(x => x.Von <= t && t <= x.Bis)) tage++;
-        double satz = b == Berufe.Student ? (g.Nebenjob == 0 ? 0 : Nebenlohn(g, Land(wer)) / g.Nebenjob) : R.Tageslohn(b, Land(wer), K.Heute.Year, K.Ruhm.Lebenswerk(wer));
+        for (var t = von; t < bis; t = t.AddDays(1))
+        {
+            if (!Lohntag(b, g, sueden, IstSpieler(wer), t)) continue;
+            if (g.Frei.FirstOrDefault(x => x.Von <= t && t <= x.Bis) is { } frei) MerkeKrank(frei, t); else tage++;
+        }
+        double satz = Lohnsatz(wer, b, g, Land(wer));
         Buche(wer, -(int)Math.Round(tage * satz), nameof(Einnahme.Lohn));
     }
 }

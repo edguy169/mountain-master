@@ -46,7 +46,8 @@ public sealed partial class Geldthema : Thema, IGeld
         _geld[p.Nummer] = g;
         ErsterBeruf(p, g);
         var (von, bis) = R.Erspartes(R.Staatsland(Land(p.Nummer), K.Heute.Year) ? Berufe.Staat : g.Beruf);
-        g.Stand = (int)Wuerfel.RandInt(von, bis);
+        // Mit den Jahren hat man mehr gespart, und wo das Leben billig ist, entsprechend weniger (P158, RED3-K, R20)
+        g.Stand = (int)Math.Round((int)Wuerfel.RandInt(von, bis) * R.SparfaktorAlter(p.Kletterer.Alter(K.Heute)) * R.Lebenskosten(Land(p.Nummer), K.Heute.Year));
         foreach (var t in K.Leute.Vorgeschichte(p.Nummer)) g.WarSchwer = Math.Max(g.WarSchwer, t.Stufe);
         KommtHaushalt(p, g);
         KommtAusruestung(p, g);

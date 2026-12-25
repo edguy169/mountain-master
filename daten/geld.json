@@ -514,6 +514,32 @@
   "leicht_bis": 4
  },
  "reich_im_monat": 3000,
+ "erspartes_nach_alter": [
+  [
+   20,
+   0.65
+  ],
+  [
+   26,
+   0.8
+  ],
+  [
+   34,
+   1
+  ],
+  [
+   44,
+   1.2
+  ],
+  [
+   54,
+   1.4
+  ],
+  [
+   999,
+   1.55
+  ]
+ ],
  "erspartes": {
   "UNEMPLOYED": [
    50,
@@ -952,6 +978,7 @@
   ]
  },
  "geschichte": {
+  "kameramann_am_tag": 50,
   "ruhm_mal": 10,
   "punkte_mal": 20,
   "drama": 2,

@@ -109,7 +109,7 @@ public sealed partial class Geldthema
         var g = _geld[wer];
         if (g.Alpenverein == mitglied) return;
         g.Alpenverein = mitglied;
-        if (mitglied && IstSpieler(wer)) Buche(wer, -R.D.GetProperty("rettung").GetProperty("alpenverein_im_jahr").GetInt32(), nameof(Zahlgrund.Versicherung));
+        if (mitglied && IstSpieler(wer) && g.VereinBezahlt != K.Heute.Year) { g.VereinBezahlt = K.Heute.Year; Buche(wer, -R.D.GetProperty("rettung").GetProperty("alpenverein_im_jahr").GetInt32(), nameof(Zahlgrund.Versicherung)); }
         Rechne(wer, g);
     }
 

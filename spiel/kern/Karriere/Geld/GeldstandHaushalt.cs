@@ -24,6 +24,8 @@ internal sealed partial class Geldstand
     /// <summary>Was die eigene Wohnung gekostet hat, 0 zur Miete.</summary>
     public int Eigen;
     public Lebensart Lebensart = Lebensart.Normal;
+    /// <summary>So lebt der Spieler ab dem nächsten Monat.</summary>
+    public Lebensart? LebensartNeu;
     public Fahrzeug Fahrzeug;
     public List<Kredit> Kredite = new();
     /// <summary>Raten, die offen blieben, und seit wann. Bis alles nachgezahlt ist, gibt es keinen neuen Kredit.</summary>
@@ -34,6 +36,8 @@ internal sealed partial class Geldstand
     public bool Alpenverein;
     /// <summary>In diesem Jahr hat der Alpenverein schon einmal bezahlt.</summary>
     public int AlpenvereinJahr;
+    /// <summary>Für dieses Jahr hat der Spieler seinen Beitrag schon beim Eintritt bezahlt.</summary>
+    public int VereinBezahlt;
     /// <summary>Fahrt, für die er versichert ist, und Tage bezahlter Rettungen.</summary>
     public List<int> Versichert = new();
     public List<DateOnly> Rettungen = new();
@@ -44,6 +48,8 @@ internal sealed partial class Geldstand
     {
         if (Wohnung != Wohnung.Klein || Eigen != 0) o["wohnt"] = new JsonArray((int)Wohnung, Eigen);
         if (Lebensart != Lebensart.Normal) o["lebt"] = (int)Lebensart;
+        if (LebensartNeu is { } ln) o["lebt_bald"] = (int)ln;
+        if (VereinBezahlt != 0) o["verein_bezahlt"] = VereinBezahlt;
         if (Fahrzeug != Fahrzeug.Keins) o["faehrt"] = (int)Fahrzeug;
         if (Kredite.Count > 0) o["kredit"] = new JsonArray(Kredite.Select(k => (JsonNode?)k.Schreibe()).ToArray());
         if (RatenSeit is { } r) o["raten"] = new JsonArray(RatenOffen, r.DayNumber);
@@ -58,6 +64,8 @@ internal sealed partial class Geldstand
     {
         if (o["wohnt"] is { } w) (Wohnung, Eigen) = ((Wohnung)w[0]!.GetValue<int>(), w[1]!.GetValue<int>());
         if (o["lebt"] is { } l) Lebensart = (Lebensart)l.GetValue<int>();
+        if (o["lebt_bald"] is { } ln) LebensartNeu = (Lebensart)ln.GetValue<int>();
+        VereinBezahlt = o["verein_bezahlt"]?.GetValue<int>() ?? 0;
         if (o["faehrt"] is { } f) Fahrzeug = (Fahrzeug)f.GetValue<int>();
         foreach (var k in o["kredit"]?.AsArray() ?? new JsonArray()) Kredite.Add(Kredit.Lies(k!));
         if (o["raten"] is { } r) (RatenOffen, RatenSeit) = (r[0]!.GetValue<int>(), DateOnly.FromDayNumber(r[1]!.GetValue<int>()));

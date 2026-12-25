@@ -28,7 +28,7 @@ public static class Geldtexte
         "karriere_geld.medienvertrag_nurfuerdietour", "karriere_geld.medienvertrag_erstdietour", "karriere_geld.medienvertrag_frei", "karriere_geld.ziel_talente", "karriere_geld.ziel_alpen",
         "karriere_geld.ziel_hoehe", "karriere_geld.ziel_grossewaende", "karriere_geld.ziel_neues", "karriere_geld.ziel_saubererstil", "karriere_geld.ziel_frauen", "karriere_geld.bild_ja",
         "karriere_geld.bild_hatkeins", "karriere_geld.bild_magnicht", "karriere_geld.bild_hatselbstetwasvor", "karriere_geld.geldfehlt", "karriere_geld.verlag_buch",
-        "karriere_geld.verlag_exklusivrechte", "karriere_geld.verlag_film",
+        "karriere_geld.verlag_exklusivrechte", "karriere_geld.verlag_film", "karriere_geld.stiftung_plannichtfertig",
     };
 
     private static TextRef T(string gruppe, string name, params (string, object)[] werte)

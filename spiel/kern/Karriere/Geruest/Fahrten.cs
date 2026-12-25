@@ -191,6 +191,8 @@ public sealed class Fahrten
             case Fahrtstand.Geplant:
                 foreach (int w in f.Leute.ToArray())
                 {
+                    // Wer heute heimkommt, ist erst zuhause und fährt dann wieder los, egal welche Fahrt zuerst geplant war (RED3-C, A2)
+                    if (Laufende(w) is { Stand: Fahrtstand.Rueckreise } alt && alt.Rueckkehr <= _k.Heute) { _k.Vormerkliste.Streiche(alt.Vormerkung); Daheim(alt); }
                     Ausfallgrund? weg = Laufende(w) is not null ? Ausfallgrund.NochUnterwegs : !_k.Leute.KannKlettern(w) ? Ausfallgrund.Verletzt : null;
                     if (weg is { } g) Heraus(f, w, g);
                     if (f.Stand == Fahrtstand.Geplatzt) return;
@@ -206,11 +208,16 @@ public sealed class Fahrten
                 else _k.Zeit.RechneBerg(f);
                 break;
             case Fahrtstand.Rueckreise:
-                f.Stand = Fahrtstand.Vorbei;
-                Weg(f);
-                _k.Verteiler.Melde(new FahrtVorbei(f));
+                Daheim(f);
                 break;
         }
+    }
+
+    private void Daheim(Fahrt f)
+    {
+        f.Stand = Fahrtstand.Vorbei;
+        Weg(f);
+        _k.Verteiler.Melde(new FahrtVorbei(f));
     }
 
     /// <summary>Der Rückmarsch ist geschafft, heute beginnt die Heimreise. Ruft Thema 1, wenn es am Berg fertig ist, egal ob früher oder später als geplant.</summary>

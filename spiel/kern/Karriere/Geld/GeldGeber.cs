@@ -113,12 +113,15 @@ public sealed partial class Geldthema
         return g.Groesse switch { "extern" => true, "bigwall" => (treffer & Foerderziel.GrosseWaende) != 0, _ => (treffer & SchneeEis) != 0 };
     }
 
+    /// <summary>Ein Jahresbeitrag gilt für die Fahrten seines Jahres (P142). Für eine Fahrt im nächsten Jahr nimmt man den nächsten, wenn der Vertrag dann noch läuft (RED3-C, B4).</summary>
+    private int Frei(Vertrag v, int jahr) => jahr <= K.Heute.Year ? v.Rest : v.Bis is { } b && b.Year < jahr ? 0 : Math.Max(0, v.Beitrag - v.Vorgriff);
+
     private int VertragsbeitragFuer(int wer, string ziel, int jahr)
     {
         var l = VertraegeVon(wer);
         if (l.Count == 0) return 0;
         var t = Treffer(ziel, "", new[] { wer }, jahr, !K.Ruhm.SchonGeschafft(ziel), false);
-        return l.Where(v => ZaehltFuer(v, t)).Sum(v => jahr > K.Heute.Year ? v.Beitrag : v.Rest);
+        return l.Where(v => ZaehltFuer(v, t)).Sum(v => Frei(v, jahr));
     }
 
     // ---- Wer unterschreibt (P253), wie in angebote_probe ------------------------------------------------------------------------------------
@@ -334,7 +337,8 @@ public sealed partial class Geldthema
         if (v.Passte) v.Ohne = 0; else if (!verletzt && v.Von < new DateOnly(jahr - 1, 7, 1)) v.Ohne++;
         // ANNAHME: Ob jemand seine Firmentage macht, zählt nur beim Spieler mit, alle anderen machen sie
         bool faul = IstSpieler(v.Wer) && !verletzt && v.Von <= new DateOnly(jahr - 1, 2, 28) && v.Tage < Firmentage(g);
-        (v.Passte, v.Verletzt, v.Tage, v.Rest) = (false, false, 0, v.Beitrag);
+        int schon = v.Vorgriff;
+        (v.Passte, v.Verletzt, v.Tage, v.Rest, v.Vorgriff) = (false, false, 0, Math.Max(0, v.Beitrag - schon), 0);
         bool lange = v.Ohne >= R.D.GetProperty("foerderer").GetProperty("jahre_ohne").GetInt32();
         if (!g.Gibt(jahr) || faul || ImKader(v.Wer) || K.Ruhm.Stand(v.Wer) == Karrierestand.Rente) { Beende(v); return; }
         if (g.Art != "firma")
@@ -342,12 +346,14 @@ public sealed partial class Geldthema
             bool talente = (g.ZieleIm(jahr) & Foerderziel.Talente) != 0;
             if (lange || talente && K.Bestand.Alter(v.Wer) >= R.D.GetProperty("foerderer").GetProperty("talente_schluss").GetInt32()) { Beende(v); return; }
             Teile(v, g);
+            v.Rest = Math.Max(0, v.Rest - schon);
         }
         else if (v.Bis is { } bis && bis < K.Heute)
         {
             // Danach wird neu verhandelt, mit dem Ansehen oder Ruhm von heute, oder es ist Schluss
             if (lange || Laufzeit(v.Wer, g) is not { } neu || !IstSpieler(v.Wer) && !Unterschreibt(v.Wer, Geberart.Firma)) { Beende(v); return; }
             Firmensumme(v, g);
+            v.Rest = Math.Max(0, v.Rest - schon);
             Biete(v, neu);
             return;
         }
@@ -367,11 +373,12 @@ public sealed partial class Geldthema
             foreach (var v in VertraegeVon(w))
             {
                 string id = "v" + v.Nr;
-                if (v.Rest <= 0 || k.Topf.Any(z => z.Geber == id)) continue;
+                int da = Frei(v, f.Abreise.Year);
+                if (da <= 0 || k.Topf.Any(z => z.Geber == id)) continue;
                 t ??= Treffer(f.Ziel, f.Route, f.Leute, f.Abreise.Year, !K.Ruhm.SchonGeschafft(f.Ziel), false);
                 if (!ZaehltFuer(v, t.Value)) continue;
-                k.Topf.Add(new Zuschuss { Geber = id, Betrag = v.Rest, Rest = v.Rest, Wer = w });
-                v.Rest = 0;
+                k.Topf.Add(new Zuschuss { Geber = id, Betrag = da, Rest = da, Wer = w });
+                if (f.Abreise.Year > K.Heute.Year) v.Vorgriff += da; else v.Rest = 0;
             }
         }
     }
@@ -391,7 +398,7 @@ public sealed partial class Geldthema
     {
         foreach (var z in k.Topf)
         {
-            if (z.Geber[0] == 'v' && int.TryParse(z.Geber.AsSpan(1), out int nr)) { if (_vertraege.TryGetValue(nr, out var v)) v.Rest = Math.Min(v.Beitrag, v.Rest + z.Rest); }
+            if (z.Geber[0] == 'v' && int.TryParse(z.Geber.AsSpan(1), out int nr)) { if (_vertraege.TryGetValue(nr, out var v)) { if (f.Abreise.Year > K.Heute.Year) v.Vorgriff = Math.Max(0, v.Vorgriff - z.Rest); else if (f.Abreise.Year == K.Heute.Year) v.Rest = Math.Min(v.Beitrag, v.Rest + z.Rest); } }
             else if (z.Geber[0] == 'm' && int.TryParse(z.Geber.AsSpan(1), out int m)) MedienZurueck(m, z, geplatzt is not null);
             else if (_geberkasse.ContainsKey(z.Geber)) _geberkasse[z.Geber] += z.Rest;
             // ANNAHME: Kein guter Grund ist, wenn der Leiter absagt oder das Geld nicht reicht (P84)

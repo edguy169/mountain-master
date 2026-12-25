@@ -67,6 +67,8 @@ public sealed partial class Geldthema
     private Stiftungsnein Pruefe(Geberangabe s, Fahrt f, Fahrtkasse k)
     {
         if (s.Art != "stiftung" || !s.Gibt(K.Heute.Year)) return Stiftungsnein.PasstNicht;
+        // Ohne Route ist der Plan nicht fertig (P252). ANNAHME: Bei den anderen gilt das erst, wenn das Thema Planung ihnen eine gibt, bis dahin nehmen sie am Berg eine bekannte
+        if (f.Route.Length == 0 && IstSpieler(f.Leiter)) return Stiftungsnein.PlanNichtFertig;
         if (!f.Leute.Any(w => Land(w) == s.Land)) return Stiftungsnein.NiemandAusDemLand;
         if ((Treffer(f.Ziel, f.Route, f.Leute, f.Abreise.Year, !K.Ruhm.SchonGeschafft(f.Ziel), false) & s.ZieleIm(K.Heute.Year)) == 0) return Stiftungsnein.PasstNicht;
         if (k.Topf.Any(z => _geberkasse.ContainsKey(z.Geber))) return Stiftungsnein.SchonBezahlt;

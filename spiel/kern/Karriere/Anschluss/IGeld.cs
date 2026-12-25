@@ -111,7 +111,7 @@ public sealed record Geldgeber(string Kennung, Geberart Art, string Name, string
 public sealed record Vertragsangabe(int Nr, string Geber, string Name, Geberart Art, int Fixum, int Beitrag, int BeitragRest, DateOnly Von, DateOnly? Bis, int TageImJahr, double TageGemacht);
 
 /// <summary>Warum eine Stiftung Nein sagt (P252).</summary>
-public enum Stiftungsnein : byte { Keins, NiemandAusDemLand, PasstNicht, SchonBezahlt, ZuWeitWeg, AbgesagtOhneGrund, ZuSpaet, SchonGefragt }
+public enum Stiftungsnein : byte { Keins, NiemandAusDemLand, PasstNicht, SchonBezahlt, ZuWeitWeg, AbgesagtOhneGrund, ZuSpaet, SchonGefragt, PlanNichtFertig }
 
 /// <summary>Was man an Verlag, Zeitung oder Sender verkaufen kann (P142, P143).</summary>
 public enum Medium : byte { Buch, Exklusivrechte, Film }

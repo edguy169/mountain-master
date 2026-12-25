@@ -89,8 +89,9 @@ public sealed partial class Geldthema
         if (partner || kinder > 0) Buche(ich, -(int)Math.Round(R.Leben(a, partner ? 1 : 0, kinder) * land), nameof(Zahlgrund.Familie));
         if (g.UnterhaltKinder > 0) Buche(ich, -(int)Math.Round(g.UnterhaltKinder * R.D.GetProperty("familie").GetProperty("kind_unterhalt").GetDouble() * land), nameof(Zahlgrund.Familie));
         Buche(ich, -R.FahrzeugImMonat(g.Fahrzeug), nameof(Zahlgrund.Fahrzeug));
-        if (g.Alpenverein && monat == 12) Buche(ich, -R.D.GetProperty("rettung").GetProperty("alpenverein_im_jahr").GetInt32(), nameof(Zahlgrund.Versicherung));
+        if (g.Alpenverein && monat == 12 && g.VereinBezahlt != jahr) Buche(ich, -R.D.GetProperty("rettung").GetProperty("alpenverein_im_jahr").GetInt32(), nameof(Zahlgrund.Versicherung));
         g.Unterwegs.RemoveAll(u => u.Bis < new DateOnly(jahr, monat, 1));
+        if (g.LebensartNeu is { } neu) (g.Lebensart, g.LebensartNeu) = (neu, null);
     }
 
     // ---- Unterwegs isst man aus dem Rucksack (P137) -----------------------------------------------------------------------------------
@@ -115,7 +116,7 @@ public sealed partial class Geldthema
 
     // ---- Wohnen ----------------------------------------------------------------------------------------------------------------------
 
-    private bool ZeltGeht(int wer, Geldstand g) => R.CampingGeht(Beruf(wer)) && K.Beziehungen.Kinder(wer) == 0;
+    private bool ZeltGeht(int wer, Geldstand g) => R.CampingGeht(Beruf(wer)) && K.Beziehungen.Kinder(wer) == 0 && Partnerlohn(wer) == 0;       // der Lohn des Partners ist der einer vollen Stelle, dann geht es nicht (P137)
 
     public bool MieteWohnung(int wer, Wohnung w)
     {
@@ -179,7 +180,7 @@ public sealed partial class Geldthema
 
     partial void NachBerufswechsel(int wer, Geldstand g) { if (g.Wohnung == Wohnung.Camping && !ZeltGeht(wer, g)) SetzeWohnung(wer, g, Wohnung.Klein, 0, false); }
 
-    public void SetzeLebensart(int wer, Lebensart a) => _geld[wer].Lebensart = a;       // gebucht wird am Monatsende, es gilt also von selbst zum nächsten Monat
+    public void SetzeLebensart(int wer, Lebensart a) => _geld[wer].LebensartNeu = a;       // gewechselt wird zum nächsten Monat (P137)
 
     public bool KaufeFahrzeug(int wer, Fahrzeug f)
     {
@@ -260,8 +261,22 @@ public sealed partial class Geldthema
             Rechne(partner, p);
         }
         else Buche(wer, -Kontostand(g) / 2, nameof(Zahlgrund.Familie));
-        foreach (var k in g.Kredite) { k.Betrag /= 2; k.Rate = R.Rate(k.Betrag, k.Jahre); k.BesitzTeil /= 2; }
+        // Beide schulden danach zusammen genauso viel wie vorher (RED3-C, C1). Klettert der Partner nicht, nimmt er seine Hälfte mit
+        var (meine, seine) = (g.Kredite.ToArray(), partner != 0 ? _geld.Finde(partner) : null);
+        var vomPartner = seine?.Kredite.ToArray() ?? Array.Empty<Kredit>();
+        foreach (var k in meine) { var h = Halbiert(k); if (seine is not null) { seine.Kredite.Add(h); if (h.Seit.AddYears(h.Jahre) > K.Heute) Merke(h.Seit.AddYears(h.Jahre), "geld/kredit", partner); } }
+        foreach (var k in vomPartner) { var h = Halbiert(k); g.Kredite.Add(h); if (h.Seit.AddYears(h.Jahre) > K.Heute) Merke(h.Seit.AddYears(h.Jahre), "geld/kredit", wer); }
+        if (seine is not null) Rechne(partner, seine);
         Rechne(wer, g);
+    }
+
+    /// <summary>Lässt die eine Hälfte stehen und gibt die andere.</summary>
+    private Kredit Halbiert(Kredit k)
+    {
+        var h = new Kredit { Betrag = k.Betrag / 2, Jahre = k.Jahre, Seit = k.Seit, BesitzTeil = k.BesitzTeil / 2, Bezahlt = k.Bezahlt, Wohnung = k.Wohnung };
+        (k.Betrag, k.BesitzTeil) = (k.Betrag - h.Betrag, k.BesitzTeil - h.BesitzTeil);
+        (k.Rate, h.Rate) = (R.Rate(k.Betrag, k.Jahre), R.Rate(h.Betrag, h.Jahre));
+        return h;
     }
 
     public void SetzeUnterhalt(int wer, int kinder, DateOnly bis)
@@ -290,8 +305,7 @@ public sealed partial class Geldthema
         if (g.SchuldenSeit?.DayNumber != seit) return;      // zwischendurch war das Konto wieder im Plus
         if (Kontostand(g) >= 0) { Rechne(wer, g); return; }
         // Zuerst das Auto, wenn Raten offen sind, dann eine Wohnstufe tiefer. Die kleine Wohnung verliert man nie
-        if (g.Fahrzeug != Fahrzeug.Keins && (g.Kredite.Count > 0 || g.Wohnung <= Wohnung.Klein)) VerkaufeFahrzeug(wer);
-        else if (g.Kredite.Any(k => k.Wohnung)) { VerkaufeEigenes(wer, g); SetzeWohnung(wer, g, Wohnung.Klein, 0, true); }
+        if (g.Fahrzeug != Fahrzeug.Keins && g.Kredite.Count > 0) VerkaufeFahrzeug(wer);
         else if (g.Wohnung > Wohnung.Klein)
         {
             var runter = g.Wohnung - 1;

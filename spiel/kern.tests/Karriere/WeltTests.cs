@@ -95,7 +95,7 @@ public static class WeltTests
     }
 
     /// <summary>Stellt jede Frage der Anschlüsse. Kommt eine dazu, gehört sie hier hinein.</summary>
-    private static void FrageAlles(Karrierewelt k)
+    internal static void FrageAlles(Karrierewelt k)
     {
         const string everest = "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST";
         var (heute, spaeter) = (k.Heute, k.Heute.AddDays(40));

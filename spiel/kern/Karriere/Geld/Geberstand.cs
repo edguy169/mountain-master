@@ -4,8 +4,9 @@ namespace MountainMaster.Kern.Karriere.Geld;
 
 internal sealed class Vertrag
 {
-    public int Nr, Wer, Fixum, Beitrag, Rest, Ohne;
+    public int Nr, Wer, Fixum, Beitrag, Rest, Ohne, Vorgriff;
     public string Geber = "";
+    /// <summary><c>Vorgriff</c> ist, was vom Beitrag des nächsten Jahres schon für Fahrten im nächsten Jahr verplant ist.</summary>
     public DateOnly Von;
     public DateOnly? Bis;
     /// <summary>In diesem Jahr war etwas dabei, das passt.</summary>
@@ -15,11 +16,11 @@ internal sealed class Vertrag
     /// <summary>Der Spieler hat noch nicht geantwortet.</summary>
     public bool Angebot;
     public double Tage;
-    public JsonArray Schreibe() => new(Nr, Wer, Geber, Fixum, Beitrag, Rest, Ohne, Von.DayNumber, Bis?.DayNumber ?? 0, (Passte ? 1 : 0) + (Angebot ? 2 : 0) + (Verletzt ? 4 : 0), Tage);
+    public JsonArray Schreibe() => new(Nr, Wer, Geber, Fixum, Beitrag, Rest, Ohne, Von.DayNumber, Bis?.DayNumber ?? 0, (Passte ? 1 : 0) + (Angebot ? 2 : 0) + (Verletzt ? 4 : 0), Tage, Vorgriff);
     public static Vertrag Lies(JsonNode n)
     {
         int Z(int i) => n[i]!.GetValue<int>();
-        return new Vertrag { Nr = Z(0), Wer = Z(1), Geber = n[2]!.GetValue<string>(), Fixum = Z(3), Beitrag = Z(4), Rest = Z(5), Ohne = Z(6), Von = DateOnly.FromDayNumber(Z(7)), Bis = Z(8) == 0 ? null : DateOnly.FromDayNumber(Z(8)), Passte = (Z(9) & 1) != 0, Angebot = (Z(9) & 2) != 0, Verletzt = (Z(9) & 4) != 0, Tage = n[10]!.GetValue<double>() };
+        return new Vertrag { Nr = Z(0), Wer = Z(1), Geber = n[2]!.GetValue<string>(), Fixum = Z(3), Beitrag = Z(4), Rest = Z(5), Ohne = Z(6), Von = DateOnly.FromDayNumber(Z(7)), Bis = Z(8) == 0 ? null : DateOnly.FromDayNumber(Z(8)), Passte = (Z(9) & 1) != 0, Angebot = (Z(9) & 2) != 0, Verletzt = (Z(9) & 4) != 0, Tage = n[10]!.GetValue<double>(), Vorgriff = n.AsArray().Count > 11 ? Z(11) : 0 };
     }
 }
 

@@ -19,12 +19,15 @@ internal sealed class Freizeit
     public bool Entschuldigt;
     /// <summary>Um so viele Tage verschieben sich dadurch Studium oder Lehre.</summary>
     public int Verschoben;
+    /// <summary>In dieser Zeit lag er krank, und der Lohn dafür ging noch nicht ab, weil er ohnehin frei hatte. Gibt er die Tage zurück, wird das nachgeholt (RED3-C, B2).</summary>
+    public DateOnly? KrankAb, KrankBis;
     /// <summary>Bezahlte Urlaubstage je Jahr.</summary>
     public List<(int Jahr, int Tage)> Urlaub = new();
 
     public JsonArray Schreibe()
     {
-        var a = new JsonArray(Von.DayNumber, Plan.DayNumber, Bis.DayNumber, Erster?.DayNumber ?? 0, Fahrt, Verlust, (Bezahlt ? 1 : 0) + (Entschuldigt ? 2 : 0), Verschoben);
+        var a = new JsonArray(Von.DayNumber, Plan.DayNumber, Bis.DayNumber, Erster?.DayNumber ?? 0, Fahrt, Verlust, (Bezahlt ? 1 : 0) + (Entschuldigt ? 2 : 0) + (KrankAb is null ? 0 : 4), Verschoben);
+        if (KrankAb is { } ab) { a.Add(ab.DayNumber); a.Add(KrankBis!.Value.DayNumber); }
         foreach (var (j, t) in Urlaub) { a.Add(j); a.Add(t); }
         return a;
     }
@@ -33,7 +36,9 @@ internal sealed class Freizeit
     {
         int Z(int i) => n[i]!.GetValue<int>();
         var x = new Freizeit { Von = DateOnly.FromDayNumber(Z(0)), Plan = DateOnly.FromDayNumber(Z(1)), Bis = DateOnly.FromDayNumber(Z(2)), Erster = Z(3) == 0 ? null : DateOnly.FromDayNumber(Z(3)), Fahrt = Z(4), Verlust = Z(5), Bezahlt = (Z(6) & 1) != 0, Entschuldigt = (Z(6) & 2) != 0, Verschoben = Z(7) };
-        for (int i = 8; i < n.AsArray().Count; i += 2) x.Urlaub.Add((Z(i), Z(i + 1)));
+        int erst = 8;
+        if ((Z(6) & 4) != 0) { (x.KrankAb, x.KrankBis) = (DateOnly.FromDayNumber(Z(8)), DateOnly.FromDayNumber(Z(9))); erst = 10; }
+        for (int i = erst; i < n.AsArray().Count; i += 2) x.Urlaub.Add((Z(i), Z(i + 1)));
         return x;
     }
 }

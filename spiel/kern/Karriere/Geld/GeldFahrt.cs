@@ -21,15 +21,24 @@ public sealed partial class Geldthema
         Auf<FahrtGeplatzt>(m =>
         {
             foreach (int w in m.Fahrt.Leute.ToArray()) Zurueck(m.Fahrt, w);
-            if (_kassen.TryGetValue(m.Fahrt.Nr, out var k)) { TopfZurueck(m.Fahrt, k, m.Grund); _kassen.Remove(m.Fahrt.Nr); }
+            if (_kassen.TryGetValue(m.Fahrt.Nr, out var k)) { if (k.Bezahlt) k.Lege(0, (int)Math.Round(k.Topf.Where(z => z.Wer == 0).Sum(z => z.Betrag - z.Rest) * (1 - WegAnteil(Kosten(m.Fahrt, k))))); TopfZurueck(m.Fahrt, k, m.Grund); _kassen.Remove(m.Fahrt.Nr); }
         });
         Auf<FahrtBeginnt>(m => { if (!_kassen.TryGetValue(m.Fahrt.Nr, out var k)) return; if (SchonBezahlt(m.Fahrt, k)) return; FuelleVertraege(m.Fahrt, k); foreach (int w in m.Fahrt.Leute) if (_geld.Finde(w) is { } g && !k.Gezahlt.ContainsKey(w)) Zahlt(m.Fahrt, k, w, g, Teile(m.Fahrt, k)); });
         Auf<FahrtVorbei>(m =>
         {
             if (!_kassen.Remove(m.Fahrt.Nr, out var k)) return;
             TopfZurueck(m.Fahrt, k, null);
+            Filmtage(m.Fahrt);
             foreach (int w in m.Fahrt.Leute) if (k.Beitrag.TryGetValue(w, out var b) && b.Art == Beitragsart.Pro && _geld.Finde(w) is not null) Bekomme(w, b.Betrag, Einnahme.Sonstiges);
         });
+    }
+
+    /// <summary>Ist der Film schon verkauft, zahlt der Sender jedem Kameramann im Team 50 M am Tag (P144). Der Leiter bekommt den Vorschuss, nicht den Tageslohn.</summary>
+    private void Filmtage(Fahrt f)
+    {
+        if (!_medien.Values.Any(m => m.Fahrt == f.Nr && m.Was == Medium.Film)) return;
+        int tage = Math.Max(1, K.Heute.DayNumber - f.Abreise.DayNumber), amTag = R.D.GetProperty("geschichte").GetProperty("kameramann_am_tag").GetInt32();
+        foreach (int w in f.Leute) if (w != f.Leiter && _geld.Finde(w) is not null && K.Bestand.Lebt(w) && Beruf(w) == Berufe.Kamera) Bekomme(w, tage * amTag, Einnahme.Film);
     }
 
     /// <summary>An diesem Tag muss das ganze Geld da sein (P247). ANNAHME: bei Expeditionen 60 Tage vorher, bei Touren eine Woche.</summary>
@@ -124,11 +133,11 @@ public sealed partial class Geldthema
 
     /// <summary>
     /// Expeditionen, die schon vor 1963 bezahlt waren (P230), kosten niemanden mehr etwas, auch die Reise nicht.
-    /// ANNAHME: Das gilt auch für die, die am 1. Januar schon am Berg oder zur Erkundung unterwegs waren. Nur wo der Antrag noch läuft, muss das Geld erst zusammenkommen.
+    /// Das gilt für alle zwanzig, auch wo wie am Baltoro Kangri nur der Antrag noch läuft (RED3-K, R21).
     /// </summary>
     private bool SchonBezahlt(Fahrt f, Fahrtkasse k)
     {
-        if (K.Leute.Startexpedition(f.Nr) is not { Stand: "am_berg" or "bezahlt" or "erkundung" }) return false;
+        if (K.Leute.Startexpedition(f.Nr) is null) return false;
         if (!k.Topf.Any(z => z.Geber == "start"))
         {
             int reise = f.Leute.Sum(w => K.Zeit.Reise(w, f.Ziel, f.Abreise).Kosten);
@@ -184,11 +193,11 @@ public sealed partial class Geldthema
             var kosten = Kosten(f, k);
             int reise = K.Zeit.Reise(wer, f.Ziel, f.Abreise).Kosten, verlust = g.Frei.Where(x => x.Fahrt == f.Nr && !x.Bezahlt).Sum(x => x.Verlust);
             int ausVertrag = Math.Min(m, k.NurFuer(wer));
-            if (ausVertrag > 0) k.Nimm(wer, ausVertrag);
+            if (ausVertrag > 0) k.AusVertrag[wer] = k.Nimm(wer, ausVertrag);
             // Erst Erspartes, dann der Kredit (P251)
             int fehlt = m - ausVertrag + reise + verlust - Konto(wer);
             if (fehlt > 0 && !IstSpieler(wer) && f.Art != Fahrtart.Tour) NimmKredit(wer, Math.Min(fehlt, Kreditrahmen(wer).FirstOrDefault(x => x.Jahre == 5)?.Hoechstens ?? 0), 5);
-            double weg = kosten.Summe == 0 ? 0 : kosten.Posten.Where(p => p.Was is Zahlgrund.Traeger or Zahlgrund.Reise or Zahlgrund.Genehmigung).Sum(p => p.Betrag) / (double)kosten.Summe;
+            double weg = WegAnteil(kosten);
             int eigen = m - ausVertrag;
             if (IstSpieler(wer)) { int rest = eigen; foreach (var p in kosten.Posten) { int x = p == kosten.Posten[^1] ? rest : Math.Min(rest, (int)Math.Round(eigen * (p.Betrag / (double)Math.Max(1, kosten.Summe)))); Buche(wer, -x, p.Was.ToString()); rest -= x; } }
             else Buche(wer, -eigen, nameof(Zahlgrund.Traeger));
@@ -206,7 +215,12 @@ public sealed partial class Geldthema
     {
         if (!_kassen.TryGetValue(f.Nr, out var k) || !k.Gezahlt.Remove(wer, out var z) || _geld.Finde(wer) is null) return;
         Buche(wer, z.Betrag - z.Weg, nameof(Einnahme.Zurueck));
+        // Was sein Geldgeber bezahlt hat, geht im selben Verhältnis zurück in den Vertrag (RED3-C, Vermutung 1)
+        if (k.AusVertrag.Remove(wer, out int v)) k.Lege(wer, (int)Math.Round(v * (1 - WegAnteil(Kosten(f, k)))));
     }
+
+    /// <summary>Der Teil der Kosten, der bei einer Absage weg ist: Träger, Fracht und Genehmigung (P247).</summary>
+    private static double WegAnteil(Fahrtkosten kosten) => kosten.Summe == 0 ? 0 : kosten.Posten.Where(p => p.Was is Zahlgrund.Traeger or Zahlgrund.Reise or Zahlgrund.Genehmigung).Sum(p => p.Betrag) / (double)kosten.Summe;
 
     /// <summary>Die schwerste Stelle im Fels und im Eis, so weit man es ohne Karte weiß.</summary>
     private (int Fels, int Eis) Schwerste(string ziel, string route)

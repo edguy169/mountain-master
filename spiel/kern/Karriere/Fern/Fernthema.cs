@@ -130,7 +130,8 @@ public sealed partial class Fernthema : FernPlatzhalter
     }
     private void TrageEin(Ferngegend g, string route, string ziel, string name, DateOnly tag, int[] leute)
     {
-        g.Liste.Remove(ziel); g.Zustand.Begangen[route] = new Erstbegehung(route, ziel, name, tag, leute, string.Join(", ", leute.Take(4).Select(w => K.Bestand.Finde(w)?.Name ?? ""))); Melde(new RouteEroeffnet(ziel, route, name, leute, tag));
+        // Das offene Blatt weiß noch nichts von dieser Route. Bliebe es liegen, ginge die Welt nach dem Laden anders weiter (RED3-C, A1)
+        g.Schliesse(); g.Liste.Remove(ziel); g.Zustand.Begangen[route] = new Erstbegehung(route, ziel, name, tag, leute, string.Join(", ", leute.Take(4).Select(w => K.Bestand.Finde(w)?.Name ?? ""))); Melde(new RouteEroeffnet(ziel, route, name, leute, tag));
     }
     /// <summary>Sie heißt nach dem Leiter, gibt es das am Berg schon, nach zweien, danach mit einer Nummer. ANNAHME, der Spieler gibt seinen Routen selbst einen Namen.</summary>
     private string NameFuer(Ferngegend g, string ziel, int[] leute, int leiter)

@@ -254,6 +254,8 @@ public sealed partial class Geldregeln
         return (gruppen, w);
     }
 
+    /// <summary>Womit das Ersparte malgenommen wird, bis zu diesem Alter (P158).</summary>
+    public double SparfaktorAlter(int alter) { foreach (var x in D.GetProperty("erspartes_nach_alter").EnumerateArray()) if (alter <= x[0].GetInt32()) return x[1].GetDouble(); return 1; }
     public (int Von, int Bis) Erspartes(string beruf) { var e = D.GetProperty("erspartes").GetProperty(beruf); return (e[0].GetInt32(), e[1].GetInt32()); }
     /// <summary>So viele Jahre dauert das Studium oder die Ausbildung zu diesem Beruf, 0 wenn man keins braucht (P228, P300).</summary>
     public int Studienjahre(string beruf) => D.GetProperty("ausbildung").GetProperty("studium").TryGetProperty(beruf, out var j) ? j.GetInt32() : 0;

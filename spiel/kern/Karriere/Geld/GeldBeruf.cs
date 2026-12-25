@@ -101,6 +101,7 @@ public sealed partial class Geldthema
         if (geld < 0) throw new ArgumentOutOfRangeException(nameof(geld));
         var g = _geld[wer];
         int alter = K.Bestand.Alter(wer);
+        g.Wartet = "";
         (g.Lernt, g.Nebenjob, g.WillFuehren, g.Abitur) = ("", 0, false, !Geldregeln.BrauchtLehre(beruf));
         if (beruf == Berufe.Student) Studiert(wer, g, alter);
         else if (Geldregeln.BrauchtLehre(beruf)) g.Gelernt.Add(beruf);       // mit 15 gelernt, dafür kein Abitur (P300)
@@ -181,6 +182,7 @@ public sealed partial class Geldthema
         if (beruf == g.Beruf) return true;
         // Teilzeit gilt für zwölf Monate (P79)
         if (Berufe.Teilzeittage(g.Beruf) > 0 && Berufe.Teilzeittage(beruf) > 0 && g.BerufSeit.AddMonths(12) > K.Heute) return false;
+        g.Wartet = "";      // wer sich selbst entscheidet, wartet nicht mehr auf die alte Stelle (RED3-C, B3)
         if (g.Gelernt.Contains(beruf)) { SetzeBeruf(wer, g, beruf); return true; }
         if (Geldregeln.BrauchtLehre(beruf)) { Beginne(wer, g, beruf, R.Lehrjahre); SetzeBeruf(wer, g, Berufe.Lehre, true); return true; }
         if (R.Studienjahre(beruf) is > 0 and var j) { Beginne(wer, g, beruf, j); g.Nebenjob = 11; SetzeBeruf(wer, g, Berufe.Student, true); return true; }
@@ -208,11 +210,12 @@ public sealed partial class Geldthema
         if (alt == neu) { Rechne(wer, g); return; }
         // Was er schon freihatte, muss er bei der neuen Stelle neu anmelden
         var frei = g.Frei.Where(x => x.Bis >= K.Heute).ToList();
-        foreach (var x in frei) GibZurueck(wer, g, x);
+        foreach (var x in frei) g.Frei.Remove(x);
+        foreach (var x in frei) NurZurueck(wer, g, x);
         (g.Beruf, g.BerufSeit) = (neu, K.Heute);
         if (neu == Berufe.Bergfuehrer) g.WillFuehren = false;
         g.Fehlt.Clear();
-        foreach (var x in frei) MeldeAn(wer, g, x.Von, x.Plan, x.Fahrt, x.Bezahlt);
+        foreach (var x in frei) { var neu2 = MeldeAn(wer, g, x.Von, x.Plan, x.Fahrt, x.Bezahlt); (neu2.Entschuldigt, neu2.KrankAb, neu2.KrankBis) = (x.Entschuldigt, x.KrankAb, x.KrankBis); }
         NachBerufswechsel(wer, g);
         Rechne(wer, g);
         Melde(new BerufGewechselt(wer, alt, neu));
