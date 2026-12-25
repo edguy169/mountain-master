@@ -18,6 +18,8 @@ Läuft seit dem 24.12.2026, 22:21 Uhr. Eine Zeile je Karte, laufend ergänzt.
 | 231.1 La Malinche | 230 km² | 25.287 | 5, 2 | 7,4 | ja, ja | keine |
 | 224.1 Llullaillaco | 253 km² | 13.780 | 7, 3 | 5,6 | ja, ja | keine |
 | 228.1 Popocatépetl und Iztaccíhuatl | 365 km² | 56.159 | 11, 4 | 15,8 | ja, ja | keine Route, zwei Gipfel in der Kartenliste 0,2 und 0,5 km daneben, berichtigt |
+| 279.1 Colima | 87 km² | 20.869 | 5, 2 | 6,2 | ja, ja | keine |
+
 
 ## Annahmen je Karte
 
@@ -35,6 +37,8 @@ Läuft seit dem 24.12.2026, 22:21 Uhr. Eine Zeile je Karte, laufend ergänzt.
 - **231.1 La Malinche.** Baumgrenze 4.000 m und Wiese bis 4.300 m geschätzt. Größer als in der Liste, weil die fünf Wege in Dörfern rund um den Berg beginnen.
 - **224.1 Llullaillaco.** Kein Wald, Schneegrenze 6.200 m geschätzt, Bild aus dem Südsommer. Kein Gletscher im Archiv, nur ein Schneefeld westlich des Gipfels. Größer als in der Liste, weil die Route aus Chile weit im Nordwesten beginnt.
 - **228.1 Popocatépetl.** Kein Eis mehr am Popocatépetl, 0,19 km² am Iztaccíhuatl. Baumgrenze 4.000 m, Schneegrenze 5.000 m geschätzt.
+- **279.1 Colima.** Baumgrenze 4.000 m geschätzt, kein Eis.
+
 
 ## Hängt
 
@@ -50,3 +54,5 @@ Der Vorschlag ist jeweils schon gebaut.
 - **Pichincha, Talstation der Seilbahn.** Als Ort dazu? Vorschlag: ja, wenn die Recherche sie nennt.
 - 129.1: Die Route Laberintos liegt nach der Recherche im Nordnordwesten, der Name sagt Nordost. Vorschlag: bei der Recherche bleiben.
 - 228.1: La Joya liegt laut Landkarte rund 1 km weiter westlich als in der Recherche. Vorschlag: bei der nächsten Berichtigung auf die Landkarte setzen.
+- 279.1: Der tätige Volcán de Colima liegt knapp südlich außerhalb, weil er in der Recherche keine Route hat. Vorschlag: so lassen.
+- 279.1: Bei La Joya passen Recherche (nordöstlich) und Normalweg (Südosten) nicht ganz zusammen. Vorschlag: später an der Landkarte nachsehen.
