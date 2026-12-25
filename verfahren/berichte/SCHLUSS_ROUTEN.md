@@ -66,6 +66,7 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 | [x] | massiv_81_ala_archa_kyrgyz_ala_too | 5 | 2 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_85_bariloche_mit_frey_cerro_catedral | 2 | 1 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_94_garhwal_himalaya_meru_peak | 19 | 17 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_08_dolomiten_marmolada | 0 | 0 | 0 | 0 | 0 | unverändert |
 
 ## Behalten wie vorher oder nachzusehen
 
