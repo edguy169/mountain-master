@@ -17,6 +17,7 @@ Begonnen am 24.12.2026 um 22:35 Uhr. Eine Zeile je fertiger Karte, laufend ergä
 | 213.1 | massiv_172_cordillera_darwin_monte_italia | 22481 | 2, dazu 2 | 6.6 | ja, ja, 35 von 35 | 0 | Gebaut an der Stelle der Recherche (2062 m), OpenStreetMap und Gelände bestätigen sie, alle Wegpunkte der Recherche passen auf wenige Meter zum Gelände. grob_rand vor dem Laden erweitert, Grenze mit grenze_ring, keine geraden Kanten. Granit nach Recherche, Baumgrenze 500 m, Schneegrenze 800 m. Alle Linien vom Programm. |
 | 293.1 | massiv_239_queen_alexandra_range_mount_kirkpatrick | 10076 | 1, dazu 2 | 3.9 | ja, ja, 35 von 35 | 0 | Höhen REMA, Gipfel auf den höchsten Punkt gerückt (4507 m im Gelände, Karte nennt 4528 m). Farben gemalt, weil es kein Satellitenbild gibt. Sandstein und Tuff mit Dolerit, brüchig, nach Recherche. grob_rand auf 0,6 Grad in der Länge vergrößert, keine Randwarnung mehr. Die Linie über die Nordosthänge ist ein Vorschlag der Recherche, vom Programm gelegt. |
 | 298.1 | massiv_243_admiralty_mountains | 24846 | 3, dazu 2 | 6.4 | ja, ja, 35 von 35 | 0 | Landschaft alpen statt Vulkan, Gestein Schiefer brüchig (Recherche: umgewandeltes Sedimentgestein). Ring mit kern_m 3500. Linie vom Programm gelegt. |
+| 294.1 | massiv_239_queen_alexandra_range_mount_elizabeth | 14976 | 3, dazu 0 | 5.1 | ja, ja, 35 von 36 | 0 | Höhen REMA, Farben gemalt, weil es kein Satellitenbild gibt. Laut Recherche unbestiegen, die Linie über die Nordseite ist ein Vorschlag. Sandstein brüchig |
 <!--KARTEN-->
 
 ## Alte Karten berichtigt

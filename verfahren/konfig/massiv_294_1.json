@@ -1,0 +1,67 @@
+{
+ "nr": 239,
+ "name": "Queen Alexandra Range, Mount Elizabeth",
+ "ordner": "massiv_239_queen_alexandra_range_mount_elizabeth",
+ "stueck": "294.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  239
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32759,
+ "hoehen": [
+  "antarktis",
+  "copernicus"
+ ],
+ "rgi": 19,
+ "halbkugel": "S",
+ "bild_monate": [
+  12,
+  1
+ ],
+ "eis_antarktis": true,
+ "baumgrenze": 0,
+ "schneegrenze": 200,
+ "hauptwind_grad": 117,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Sandstein",
+  "fest": 3,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount Elizabeth",
+   "lat": -83.89274,
+   "lon": 168.40314,
+   "z": 4480,
+   "id": "OBJ_ANTARCTICA_TRANSANTARCTIC_MOUNTAINS_MOUNT_ELIZABETH",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "grob_rand": [
+  0.06,
+  0.6,
+  0.06,
+  0.6
+ ],
+ "offen_punkte": [
+  "So weit im Süden gibt es kein Satellitenbild. Die Farben der Karte sind gemalt, aus Felsumrissen der Landkarte und der Steilheit. Alles, was kein Fels ist, gilt als Eis.",
+  "Die Höhen stammen aus REMA. Der höchste Punkt liegt dort bei 4462 m und 845 m neben der Stelle der Kartenliste, an der Stelle der Recherche. Die Karte nennt 4480 m.",
+  "Der Berg ist laut Recherche unbestiegen. Die Linie über die Nordseite ist ein Vorschlag der Recherche, das Programm hat sie gelegt.",
+  "Gestein flach geschichteter Sandstein mit Dolerit, brüchig, nach der Recherche. Anreise nur mit dem Flugzeug auf den Gletscher, es gibt keinen Ort dafür in der Karte."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}
