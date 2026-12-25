@@ -53,4 +53,19 @@ public class ZeitPlatzhalter : Thema, IZeit
         if (ergebnis.Oben.Count > 0) Melde(new Gipfel(f, ergebnis));
         K.Fahrten.VomBerg(f, ergebnis);
     }
+
+    // Was mit dem echten Thema dazukam, beantwortet der Platzhalter so einfach wie möglich
+    public virtual IReadOnlyList<Reiseangebot> Reisearten(int wer, string ziel, DateOnly tag, Fahrzeug fahrzeug = Fahrzeug.Keins, int leute = 1) { var r = Reise(wer, ziel, tag); return new[] { new Reiseangebot(Reiseart.Bahn, r.Kosten / 2, r.TageHin, "", "") }; }
+    public virtual IReadOnlyList<Reiseangebot> Weiterreise(string von, string nach, DateOnly tag) { double km = Entfernung(K.Regeln.Berge[von], K.Regeln.Berge[nach]); return new[] { new Reiseangebot(Reiseart.Bahn, (int)(km * .08), Math.Ceiling(km / 900), "", "") }; }
+    public virtual Frachtauskunft Fracht(int wer, string ziel, DateOnly tag, bool perSchiff) => perSchiff ? new(.5, 42, 56) : new(8, 0, 0);
+    public virtual Anmarschauskunft Anmarsch(string ziel, int jahr, bool fliegen = false) { var b = K.Regeln.Berge[ziel]; return new("", "", 0, b.Hoehe, Gehtage(b), 0); }
+    public virtual bool IstHausberg(int wer, string ziel) => K.Regeln.Berge[ziel].Laender.Contains(K.Regeln.LandDeutsch(K.Bestand[wer].Kletterer.Land));
+    public virtual IReadOnlyList<string> Hausberge(int wer) => K.Regeln.Berge.In(K.Regeln.LandDeutsch(K.Bestand[wer].Kletterer.Land)).Select(b => b.Id).ToArray();
+    public virtual bool WohnenNah(int a, int b) => K.Bestand[a].Kletterer.Heimat == K.Bestand[b].Kletterer.Heimat;
+    public virtual IReadOnlyList<int> Monatswerte(string ziel) { var gut = GuteMonate(ziel); return Enumerable.Range(1, 12).Select(m => gut.Contains(m) ? 100 : 30).ToArray(); }
+    public virtual Unsicherheit Sicherheit(string ziel, DateOnly tag) => Unsicherheit.Sicher;
+    public virtual bool Entfuehrt(int fahrtNr) => false;
+    public virtual IReadOnlyList<TeamInDerNaehe> InDerNaehe() => Array.Empty<TeamInDerNaehe>();
+    public virtual bool BetrittBerg() => false;
+    public virtual void VerlaesstBerg() { }
 }
