@@ -401,7 +401,7 @@ def lauf(ordner,Z,suchen=False,probe=False,nur=None,merk=None,basis=None):
         n=s.haken(melde);we=np.zeros(s.n,bool)
         for k in s.F:
             if k!='routen':we|=s.F[k]!=F0[k]
-        leichter=(s.F['fels'].astype(int)<F0['fels'])|(s.F['art']!=F0['art'])|((s.F['fels']==F0['fels'])&(s.F['haken'].astype(int)<F0['haken']));waende={int(w)-1 for w in np.unique(s.F['wand'][leichter]) if w}      # nur wo etwas leichter wurde, kann eine Wand zu leicht sein
+        waende={int(w)-1 for w in np.unique(s.F['wand'][we]) if w}
         t1=time.time();s.sperren(waende,melde);t2=time.time();Fe=[f for f in s.pruefe([],waende) if f not in vorher];leicht=[(m[5:m.rindex(': Wert')],int(m.split('Wert ')[1].split()[0]),int(m.split('statt ')[1].split(',')[0])) for m in melde if m.startswith('Wand ') and ': Wert' in m];Fe+=['Wand %s würde leichter: %d statt %d'%x for x in leicht];print('   Wände',len(waende),'sperren %.0f s, prüfen %.0f s'%(t2-t1,time.time()-t2),flush=True)
         if not Fe:break
         print('Runde',runde+1,len(Fe),'Fehler:',*Fe[:5],sep='\n   ',flush=True);nochmal=set()      # Routen, die zum Fehler gehören, behalten ihre alte Linie
