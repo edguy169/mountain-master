@@ -1,12 +1,12 @@
 # Bericht RED3 K: Konzept gegen Code (World Mode)
 
-Stand geprüft: Commit 6753f0c3, Konzept v451. Regelliste: spiel/RED_K_LISTE_WM.md (331 Regeln).
+Stand geprüft: Commit 6753f0c3, Konzept v451. Regelliste: spiel/RED_K_LISTE_WM.md (331 Regeln). Ergänzt am 25.12.2026 um den Nachtrag „nachrechnen“ (R25, neue Zahlen, drei Welten).
 
 ## Anzahl
 
-A: 1 · B: 12 · C: 11
+A: 1 · B: 13 · C: 11
 
-Von 331 Regeln: 223 stimmen, 5 sind falsch, 16 halb, 5 fehlen, 12 sind vergessen, 34 kommen noch, 36 sind nicht oder nur zum Teil geprüft. Widersprüche im Konzept habe ich keine gefunden.
+Von 331 Regeln: 226 stimmen, 6 sind falsch, 16 halb, 5 fehlen, 12 sind vergessen, 41 kommen noch, 25 sind nicht geprüft. Widersprüche im Konzept habe ich keine gefunden.
 
 ## Das Wichtigste zuerst
 
@@ -15,19 +15,61 @@ Von 331 Regeln: 223 stimmen, 5 sind falsch, 16 halb, 5 fehlen, 12 sind vergessen
 3. **B** (R3) Bei der Arbeit lernt niemand etwas.
 4. **B** (R4) Wochenendtouren und der feste Partner im Wochenplan fehlen und stehen in keinem Paket.
 5. **B** (R5) Die Regeln für Bergsteiger im Ostblock fehlen größtenteils und stehen in keinem Paket.
-6. **B** (R20) Das Ersparte beim Start hängt weder am Alter noch am Land.
-7. **B** (R21) Die Japaner am Baltoro Kangri müssen ihre Expedition selbst noch bezahlen.
-8. **B** (R23) Das Comeback aus der Halbrente steht in keinem Paket.
-9. **B** (R6) In großer Höhe mit Sauerstoff gibt es bis 8.000 m zu viele Punkte.
+6. **B** (R25) Im Yosemite schickt das Spiel die Leute im Hochsommer los statt im Frühjahr und Herbst.
+7. **B** (R20) Das Ersparte beim Start hängt weder am Alter noch am Land.
+8. **B** (R21) Die Japaner am Baltoro Kangri müssen ihre Expedition selbst noch bezahlen.
+9. **B** (R23) Das Comeback aus der Halbrente steht in keinem Paket.
+10. **B** (R6) In großer Höhe mit Sauerstoff gibt es bis 8.000 m zu viele Punkte.
 
 Nicht in einem Paket des Codingplans (bitte dort ergänzen): R3 (Lernen im Beruf), R4, R5, R23, R24.
 
+## Nachgerechnet (Nachtrag)
+
+Eigenes Programm außerhalb des Projekts gegen den Kern, Stand 6753f0c3. Bis auf R25, R6 und die unten genannten offenen Posten kam überall das heraus, was im Konzept steht.
+
+| Bereich | Was gerechnet wurde |
+|---|---|
+| Reisen | Dauer und Preis je Verkehrsmittel und Jahr, Flugpreise, Suezkanal, Fracht, Gepäck, Fahrzeuge, Flüge ins Basislager, Anmärsche |
+| Lernen | Punkte, Talent, Bremse, Höchstwerte, Höhe je Tag, Nacht und Notlage, Ausdauer und Kraft |
+| Kindheit | Fels und Punkte mit 18, alle 15 Felder |
+| Gesundheit | Lebenserwartung, Herzinfarkt, Schlaganfall je Höhe |
+| Geld | Urlaub, Lohn und Leben je Land, Führerlohn und Führertage, Miete, Kauf, Umzug, Zinsen und Kredite, Medien, Stiftungen, Versicherung, Preise je Jahr, Aufteilung der Kosten im Team |
+| Weltstart | Frauenanteil 5,7 % (6 Welten), Alter, Talent (weniger „niedrig“ wegen der im Konzept genannten Ausnahmen), Eigenschaften, 134 Paare, keiner ohne Bekannte, keine doppelten Namen |
+| Führungen | 1 bis 3 Kunden, 2 Tage, Kunden 1 bis 2 Stufen schwächer, im Winter halb Skikurs |
+| Ablauf | Längste Woche 1,2 s (erlaubt 2 s), niemand auf zwei Fahrten gleichzeitig |
+| Vorlagen | Die Probeprogramme in verfahren/spiel/ laufen durch, außer karten_probe (schon bekannt, Anfrage 25). partner_gefahr_probe.py, die der Plan nennt, gibt es nicht. Mit dem Kern verglichen sind Altern, Schlaganfall, Stiftung, Umziehen, Anmarsch, Reisezeit (bis auf R25) und Jugend, die übrigen nur laufen gelassen |
+
+## Welten: was vorkam und was nie
+
+Drei Welten mit 1.000 Leuten von 1963 bis Ende 1985, die dritte mit Spieler.
+
+| Kam vor | Zahlen je Welt |
+|---|---|
+| Kündigungen | 13, 9, 1 |
+| Verträge mit Förderern | 468, 471, 455 |
+| Verträge mit Firmen | 131, 131, 136 |
+| Verlagsverträge, Kredite, Kader, Unfälle und Tote | in allen drei |
+| Herzinfarkt | 4, 4, 5 |
+| Raub | 3, 2, 2 |
+| Entführung | 1, 2, 1 |
+| Stiftungen 1 bis 6 | in allen drei, Stiftung 7 nur einmal |
+
+| Kam nie vor | Grund |
+|---|---|
+| Umzug an einen neuen Ort | Niemand entscheidet ihn, offene Anfrage 33 |
+| Kinder | Beziehungen sind noch Platzhalter |
+| Verträge mit Verein, Staat, Sender | Offene Anfrage 40, Sender hängt am Film |
+| Film | Braucht Ruhm ab 2.000, der Ruhm ist noch Platzhalter |
+| Ehrungen, Karrierewechsel | Ruhm ist noch Platzhalter |
+| Stiftung 8 (Fondazione Grandi Pareti) | Sie zahlt nur für eine große Wand mit Route. Die Planung ist noch Platzhalter und gibt anderen Leuten nie eine Route mit |
+
+Diese Lücken hängen alle an Teilen, die noch nicht gebaut sind. Deshalb zählen sie nicht als eigene Funde.
+
 ## Was nicht geprüft werden konnte
 
-- Es wurde nichts ausgeführt, weil hier das passende Werkzeug zum Bauen (.NET 10) fehlt. Alle Funde sind aus dem Code und den Daten gelesen.
-- Deshalb offen: Geschwindigkeit, der Gleichheitstest zwischen Spieler und anderen und gleich viele Verletzte und Tote bei den fernen Touren.
-- Bergregeln, Seiten und die fünf Platzhalterthemen (laut Auftrag), dazu die Rechnung am Berg außerhalb der Karriere.
-- Große Tabellen sind teils nur in Stichproben verglichen. Welche Regel nicht geprüft ist, steht einzeln in der Liste.
+- Regeln am Berg (auch gleich viele Verletzte und Tote bei den fernen Touren), Seiten und Paketbau. Das sind die 25 offenen Zeilen der Liste.
+- Die Platzhalterthemen laut Auftrag.
+- Große Tabellen der Daten (Berge, Orte, Ausrüstung) sind teils nur in Stichproben verglichen.
 - Die Karten selbst: geprüft ist nur, wie die Karriere sie anbindet.
 
 ## Funde
@@ -91,6 +133,12 @@ Nicht in einem Paket des Codingplans (bitte dort ergänzen): R3 (Lernen im Beruf
 - Konzept Zeile 18214 bis 18224 (K308, P296): aus der Halbrente zurück, wenn Feuer, Anlass und Körper reichen.
 - Code: daten/ruhiger_werden.json "comeback" liest niemand. WM6.5 nennt P22, P280, P289 bis P292 und P295, aber nicht P296.
 
+### R25 (B) Yosemite hat die falschen guten Monate
+- Konzept Zeile 14003 bis 14046 (K325, P244), ausdrücklich Zeile 14045: im Yosemite klettert man eher im Frühjahr und Herbst. daten/reisezeit.json "von_hand" setzt dafür April, Mai, Juni, September, Oktober.
+- Code: daten/wetter.json:4635 ordnet nur "OBJ_EL_CAPITAN" der Zone YOSEMITE_VALLEY zu. In der Karriere heißt der Berg "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_EL_CAPITAN". Karriere/Zeit/Zielregeln.cs:64 bis 68 findet ihn nicht und nimmt CALIFORNIA_SIERRA_NEVADA.
+- Eingabe: gute Monate für El Capitan und Half Dome. Ergebnis: Juni, Juli, August. Erwartet: April bis Juni, September, Oktober. Kein einziges Ziel der Karriere liegt in der Zone YOSEMITE_VALLEY.
+- spiel/BERICHT_WM_ZEIT.md Zeile 114 sagt, es sei erledigt. Im Spiel stimmt das nicht.
+
 ### Kleinere Fehler (C)
 - R11 Gescheiterte Seillänge bringt 0 statt etwa ein Viertel (Zeile 316, Fern/Fernregeln.cs:63).
 - R12 Bei genau 6 h bzw. 10 h Ausdauer gilt die höhere Schwere (6 statt 4, 7,5 statt 6; Zeile 199 bis 248).
@@ -108,6 +156,8 @@ Nicht in einem Paket des Codingplans (bitte dort ergänzen): R3 (Lernen im Beruf
 - Solange Anfrage 42 offen ist, ruft niemand FuerDieFirma. Beim Spieler endet deshalb jeder Firmenvertrag nach einem Jahr.
 - Anfrage 37 offen: nach einer Rettung stellt niemand die Rechnung, das eigene Auto wird beim Reisen nie benutzt.
 - Verspätung meldet niemand (WM ZEIT Frage 10, entschieden).
+- Anfrage 25 offen: die Kartenliste passt nicht ganz zur Probe (drei Gebietspaare unter 30 km, drei Gebiete nicht zusammenhängend, 8 Ziele in Eldorado und Joshua Tree fehlen in der Liste).
+- Große Expeditionen sind heute viel billiger als im Konzept. Belagerung am Everest 1963 mit 12 Leuten: rund 34.800 M statt 127.000 M. Vierergruppe an einem 7.000er: rund 11.500 M statt 13.500 M. Es fehlen die Genehmigung (WM4.2), Hochträger und Sauerstoff (Anfrage 40). Die Fracht ist fest mit 80 kg je Kopf angesetzt. Wenn Thema 5 gebaut wird, sollte jemand diese Beispiele aus Zeile 15557 bis 15600 nachrechnen.
 
 ## Vermutung (nicht sicher)
 - Halt "Unfall bei Freunden" kommt bei jedem Bekannten, nicht nur bei Freunden (Leute/LeuteGesundheit.cs, Verletze). Ob das falsch ist, hängt am noch fehlenden Thema Beziehungen.

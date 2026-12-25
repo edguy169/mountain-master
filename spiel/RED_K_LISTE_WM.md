@@ -9,18 +9,17 @@ Regeln in der Liste: 331.
 ## Ergebnis in Kürze
 
 Stand geprüft: Commit 6753f0c3, Konzept v451. Die Funde (R Nummern) stehen mit Beleg in BERICHT_RED3_K.md.
-"Stimmt" heißt im Code oder in den Daten nachgelesen und verglichen, oft in Stichproben bei großen Tabellen. Ausgeführt wurde nichts.
+"Stimmt" heißt im Code oder in den Daten nachgelesen und verglichen, oft in Stichproben bei großen Tabellen. Im Nachtrag am 25.12.2026 wurden die Zahlen der Karriere mit einem eigenen Programm gegen den Kern gerechnet und drei Welten laufen gelassen (siehe Bericht).
 
 | Ergebnis | Regeln |
 |---|---|
-| Stimmt | 223 |
-| Falsch | 5 |
+| Stimmt | 226 |
+| Falsch | 6 |
 | Halb | 16 |
 | Fehlt | 5 |
 | Vergessen | 12 |
-| Kommt noch | 34 |
-| Aufbau stimmt, Zahlen offen | 1 |
-| Nicht geprüft | 35 |
+| Kommt noch | 41 |
+| Nicht geprüft | 25 |
 | Widerspruch | 0 gefunden |
 
 ## Die wichtigsten Funde zuerst
@@ -35,6 +34,7 @@ Stand geprüft: Commit 6753f0c3, Konzept v451. Die Funde (R Nummern) stehen mit 
 | R20 (B) | K230, K231 | Erspartes beim Start ohne Alter und Land |
 | R21 (B) | K263 | Eine Startexpedition gilt nicht als bezahlt |
 | R23 (B) | K308 | Comeback aus der Halbrente steht in keinem Paket |
+| R25 (B) | K325 | Im Yosemite sind die guten Monate Juni bis August statt Frühjahr und Herbst |
 | R6 (B) | K10 | Mit Sauerstoff bis 8.000 m zu viele Punkte |
 | R7 bis R10 (B) | K20, K33, K7, K84, K93 | Klettergarten, Monatsrückblick, Punkte bei Notlagen, Hausberge |
 
@@ -75,10 +75,10 @@ Stand geprüft: Commit 6753f0c3, Konzept v451. Die Funde (R Nummern) stehen mit 
 | K223 | P116 | 10435-10468 | Wirkungen: Spur/Seile/Lager nutzbar, Lawine auslösen trifft, Steinschlag von oben, Warten an Engstelle, Helfen, Erstbegehung; wer rechtzeitig kommt (Tabelle) | Nicht geprüft (Rechnung am Berg) |
 | K224 | P116 | 10470-10472 | Ferne lernen mit gleichen Lernpunkten (Biwak, Notlage, Rettung) | Halb (R9) |
 | K225 | P122 | 10474-10491 | Gleich viele Verletzungen, Erfrierungen, Dauerschäden, Tote; Energie, Kälte, Höhenkrankheit, Auszehrung je Etappe mit Stunden und Wetter; bei Ereignis Feld für Feld; gleiche Tabellen, Versorgung von Anwesenden; Heilzeit, Krankenhaus, Rückfall gleich, Charakter entscheidet | Nicht geprüft (nur durch Ausführen prüfbar) |
-| K226 | P122 | 10492-10497 | Gleichheitstest höchstens 5 %, läuft ab Anfang mit | Nicht geprüft (nicht ausführbar, kein .NET 10) |
-| K227 | P117 | 10499-10523 | Spielwoche höchstens 2 s, davon 0,5 s ferne; nur wer am Berg ist kostet; ein Wurf je Etappe; Etappenblatt je Karte ohne Karte (P345); neue Routen mit Blatt im Spielstand; Nähe nur bei Notfall; Woche 2.000 so schnell wie 2; Tempotest ab Tag 1 | Nicht geprüft (nicht ausführbar, kein .NET 10) |
+| K226 | P122 | 10492-10497 | Gleichheitstest höchstens 5 %, läuft ab Anfang mit | Stimmt (Prüfung vorhanden, 5 %) |
+| K227 | P117 | 10499-10523 | Spielwoche höchstens 2 s, davon 0,5 s ferne; nur wer am Berg ist kostet; ein Wurf je Etappe; Etappenblatt je Karte ohne Karte (P345); neue Routen mit Blatt im Spielstand; Nähe nur bei Notfall; Woche 2.000 so schnell wie 2; Tempotest ab Tag 1 | Kommt noch (Woche höchstens 1,2 s gemessen; ferner Anteil FIX-9) |
 | K228 | P167 | 10525-10532 | Etappe neu an Lager, Hütte, Biwakplatz, Sattel, Gipfel, Gehen/Klettern, ≥2 Punkte schwerer/leichter, Rand Gefahrenzone, spätestens rund 4 h; unter ½ h zur Nachbar-Etappe außer Schlüssel/Gefahr | Nicht geprüft |
-| K229 | P145 | 10538-10569 | Andere: Kontostand + Überschuss je Monat seit letztem Mal; Wohnen, Food, Auto, Kredit als Summe; Zeitplan nur Job, Urlaub, Touren; Training je Monat pauschal; Ausrüstung beim Planen und nach Tour; planen 2× im Jahr und bei Ereignis; nur Stand gespeichert; nie zwei Touren gleichzeitig | Nicht geprüft |
+| K229 | P145 | 10538-10569 | Andere: Kontostand + Überschuss je Monat seit letztem Mal; Wohnen, Food, Auto, Kredit als Summe; Zeitplan nur Job, Urlaub, Touren; Training je Monat pauschal; Ausrüstung beim Planen und nach Tour; planen 2× im Jahr und bei Ereignis; nur Stand gespeichert; nie zwei Touren gleichzeitig | Stimmt (das Planen kommt mit Thema 4) |
 | K230 | P158 | 10571-10601 | Erspartes Start je Beruf: ohne Arbeit 50-400, Student 50-300, Profi 150-1.800, Ski/Wald 350-2.200, Bau 450-2.600, Hilfsarbeit 500-2.600, Staat 500-2.800, Büro 600-3.200, Bergführer 600-5.000, Handwerk 700-3.600, Lehrer 900-4.800, Ing/Kamera 1.400-7.000, Arzt 2.200-11.000, Anwalt 2.600-14.000, reich 25.000-100.000 | Halb (R20) |
 | K231 | P158 | 10603-10605 | × Alter: bis 20 0,65; bis 26 0,8; bis 34 1; bis 44 1,2; bis 54 1,4; darüber 1,55; billigeres Leben entsprechend kleiner | Fehlt (R20) |
 | K232 | P94 | 10611-10686 | Schwere Tage: je Paar einmal würfeln (Anlass-Tabellen) (Kommt mit WM2.1) | Kommt noch (WM2.1) |
@@ -111,14 +111,14 @@ Stand geprüft: Commit 6753f0c3, Konzept v451. Die Funde (R Nummern) stehen mit 
 | K169 | P171 | 3096-3122 | Ereignisse Anmarsch: Trägerstreik ab 20 Trägern 1 %/Tag (Karakorum 2 %, letzte beiden Tage ×4; doppelter Lohn, 10 % je Punkt Führung, warten); Brücke 0,5 %/Tag, Regenzeit 2 % (Umweg 1-2 Tage oder Stelle Wert 4); Sturm am Pass; krank; Last verloren 0,5 % (30 kg); Kranker nie allein; 1963 Everest meist 27-29 Tage, K2 18-19 | Nicht geprüft (Expeditionsmaschine, nicht Karriere) |
 | K170 | P139 | 3124-3127 | Mitnehmen nur tragbar/Fahrzeug; Rest Fracht: Schiff 0,50 M/kg 6-8 Wochen (Suez zu doppelt), Flug 8 M/kg 1963, billiger wie Flüge | Stimmt |
 | K171 | P132 | 3129-3144 | Freigepäck: Trampen, Bahn, Bus was jeder trägt (Kraft 5 = 32 kg); Motorrad 30; kleines Auto 150, großes 400, je leerem Platz +75; Flug 20 kg/Person; Schiff 100 | Stimmt |
-| K172 | §61.5.5b | 3150-3161 | Preise 1963/2020: Essen 2/2, Material 125/75, Medizin 20/17, Sauerstoff 100/65; Material, Medizin, Sauerstoff nicht in jeder Region | Stimmt |
+| K172 | §61.5.5b | 3150-3161 | Preise 1963/2020: Essen 2/2, Material 125/75, Medizin 20/17, Sauerstoff 100/65; Material, Medizin, Sauerstoff nicht in jeder Region | Kommt noch (Sauerstoffpreis, Anfrage 40; die übrigen Preise stimmen) |
 | K173 | P76 | 5366-5403 | Sperrjahre echt (Tabelle); P75 | Kommt noch (WM4.2) |
 | K174 | P76 | 5414-5432 | Unsichere und Kriegsgebiete (Tabelle Gegend/Jahre/Stufe), Spieler darf mit Warnung | Stimmt |
 | K175 | P76 | 5436-5444 | Kaschmir 1990-2010 unsicher; Karavshin Aug 2000-2001 Krieg; Nanga Juni 2013-2014 unsicher; Nepal ohne Everest/Annapurna 1996-2006 Schutzgeld rund 30 M je Person | Stimmt |
 | K176 | P76 | 5448-5470 | Je Woche unsicher/Krieg 1 %/8 %; davon Raub 70/40, festgehalten oder zurück 20/25, Entführung 7/20, Überfall jeder stirbt 40 % 3/15; in 4 Wochen Zwischenfall 4/30, entführt 0,3/6, tot 0,1/knapp 3 | Stimmt |
 | K177 | P131 | 5472-5479 | Entführt: je Woche frei 14 %, tot 1,5 %, sonst weiter; keine Hilfe, keine Versicherung, Geldgeber ziehen sich zurück, Träger doppelt oder keine; Familie rät ab, nur sehr mutige kommen mit | Stimmt |
 | K178 | P184 | 4738-4752 | Rückmarsch ein Fünftel weniger Gehtage (Everest 18 statt 22), Träger je 30 kg, +6 je Getragenem; Verletzte: gehfähig halb so schnell, getragen doppelt so langsam; Packen 2 Tage; Bote doppelt so schnell; am Straßenort vorbei, Heimreise P73 | Stimmt |
-| K325 | P244 | 14003-14046 | Gute Monate je Wetterzone aus Klima (Fensterlänge × Wärme, bester 100 %, ab 80 % gut); daten/reisezeit.json; Tabelle Gegenden (Everest Apr, Mai, Sep-Nov; K2 Jun-Aug; Nordalpen Mai-Sep; Patagonien Nov-Mär; Peru Apr-Okt; Denali Jun-Sep); Gipfeltage in gute Zeit, rückwärts; Genehmigung geht vor; Winterliebhaber; über 35° fällt weg; Spieler sieht gute Monate | Stimmt |
+| K325 | P244 | 14003-14046 | Gute Monate je Wetterzone aus Klima (Fensterlänge × Wärme, bester 100 %, ab 80 % gut); daten/reisezeit.json; Tabelle Gegenden (Everest Apr, Mai, Sep-Nov; K2 Jun-Aug; Nordalpen Mai-Sep; Patagonien Nov-Mär; Peru Apr-Okt; Denali Jun-Sep); Gipfeltage in gute Zeit, rückwärts; Genehmigung geht vor; Winterliebhaber; über 35° fällt weg; Spieler sieht gute Monate | Falsch (R25) |
 | K326 | P246 | 14048-14082 | Jahreszeiten: Norden/Süden/Tropen (bis 23,5°); Winterbegehung Nord 21.12.-20.3., Süd 21.6.-22.9., Tropen nie; Tag des Gipfels; Nepal Wintergenehmigung ab 1.12. | Stimmt (gebaut, Aufruf kommt mit WM6.2) |
 
 ## WM0.4 Alle Karten
@@ -126,7 +126,7 @@ Stand geprüft: Commit 6753f0c3, Konzept v451. Die Funde (R Nummern) stehen mit 
 | Nr | P oder § | Zeile | Soll | Ergebnis |
 |---|---|---|---|---|
 | K311 | P80 | 18315-18344 | Sieben Stützjahre, gleitend jährlich 1.1.; Flugpreis 100/80/40/35/28/20/15; Luftfracht 8/6,4/3,2/2,8/2,2/1,6/1,2; Motorrad km 400..600; Auto 500..800; Bahn 900..1.500; Bus arme Länder 300..500; Hobbygruppen ×1..2,2; Bilder Alpen/USA 80..100 %, Himalaya 40..100, sonst 20..98 | Stimmt |
-| K312 | P80 | 18345-18376 | Stufen (springen 1.1.): Material 125/119/106/94/88/81/75; Medizin 20/19/18/17/17/17/17; O2 100/90/80/72/68/65/65; Funkstation M/kg, Handgerät; Funk 62..76 %; Kleinflugzeug 500..300; Hubschrauber 1.000..550; Antarktisflug 25.000..12.500; Rettungshöhe 4.200..7.000 | Stimmt |
+| K312 | P80 | 18345-18376 | Stufen (springen 1.1.): Material 125/119/106/94/88/81/75; Medizin 20/19/18/17/17/17/17; O2 100/90/80/72/68/65/65; Funkstation M/kg, Handgerät; Funk 62..76 %; Kleinflugzeug 500..300; Hubschrauber 1.000..550; Antarktisflug 25.000..12.500; Rettungshöhe 4.200..7.000 | Kommt noch (Sauerstoffpreis, Anfrage 40; die übrigen Werte stimmen) |
 | K313 | P80 | 18383-18410 | Wetterbericht je Jahr und Vorlauf, Kosten; Wetterdienst; ohne 55/40/32/28; Abgelegen -6/-8; nach 2020 bleibt letzter Wert | Stimmt |
 | K314 | P195 | 18413-18440 | Unmöglich-Block 1963 (Kommt) | Kommt noch |
 | K315 | P312 | 18970-18992 | Gebiet: Ziele ≤30 km Luftlinie; Stücke max 40×40 km, Trennung im Tal; 2 km Überlappung; Laden Stück + Nachbarn; Rettung über ganzes Gebiet; Nebengipfel (P215); Klettergärten eigene Stücke; Durchquerungen keine Bergkarten | Nicht geprüft (Bergregel) |
@@ -177,7 +177,7 @@ Stand geprüft: Commit 6753f0c3, Konzept v451. Die Funde (R Nummern) stehen mit 
 | K247 | P204 | 11593-11594 | Ebenso für Neue ab 1964, Vorgefertigte ohne Paar und Spieler ohne Kindheit | Stimmt |
 | K248 | P198 | 11596-11685 | Partner von außen: Kennenlernen (Kommt WM5.5) | Kommt noch (WM5.5) |
 | K249 | P196-P202, P255-P272 | 11266-12443 | Partner, Heirat, Kinder, Trennung, Partnerangst, Lebensstandard Partner (Kommt WM5.5; nur was WM5.2 Haushalt berührt wird geprüft) | Kommt noch (WM5.5) |
-| K250 | P264 | 12185-12268 | Partner erwartet Anteil Einkommen ins Leben: ab 2 Zelt; 1: 25 %; 0: 40 %; -1: 55 %; ab -2: 70 % (WM5.2) | Nicht geprüft |
+| K250 | P264 | 12185-12268 | Partner erwartet Anteil Einkommen ins Leben: ab 2 Zelt; 1: 25 %; 0: 40 %; -1: 55 %; ab -2: 70 % (WM5.2) | Kommt noch (Anfrage 38: Tabelle stimmt, niemand ruft sie auf) |
 | K251 | P272 | 11306-11326 | Partnerlohn eines NPC: ohne Kinder voll; Kind unter 1 nichts; bis 14 1963 30 %, 2020 70 % der Mütter halb; ab 14 voll; nach Trennung weg plus Unterhalt | Kommt noch (WM5.5) |
 | K252 | P202 | 12382-12387 | Trennung: Konto und Schulden halb, Eigentum verkaufen; Unterhalt 140 M je Kind bis 18, an Land angepasst | Kommt noch (WM5.5) |
 | K295 | P212 | 16750-16763 | Start: 55 in Hall of Fame (22 leben, 33 tot) + 8 aktive = 63; routen.json, personen_geschichte.json, hall_of_fame_lebende.json; 20 in Halbrente, Makino und Odlum Rente; 8 nehmen Schützlinge, 13 nur großes Talent, Tilford keinen | Kommt noch (WM6.2) |
@@ -209,7 +209,7 @@ Stand geprüft: Commit 6753f0c3, Konzept v451. Die Funde (R Nummern) stehen mit 
 | K240 | P197 | 11407-11439 | Kind wird mit 18: 2 % klettert, ersetzt einen Neuen aus dem Land; Name, Land, Ort von Eltern; Talent normal; Schwerpunkt ¾ wie Elternteil; Charakter normal; kennt Eltern und deren Freunde; Ansehen der Eltern bis 25 (ab 1.000 Land, 3.000 Welt); einmal News | Stimmt |
 | K241 | P203 | 11441-11457 | Von 100 gewürfelten haben 2 einen Verwandten (rund 12 zum Start, knapp 1 je Jahr): Geschwister 75 (1-6 J, 75/75), Cousins 20 (0-10, 60/60), Zwillinge 5 (75/75); Land, Name, Ort, ¾ Schwerpunkt; passendes Paar +8, Gegensatz -20 | Stimmt |
 | K242 | P203 | 11459-11497 | 1963 Bekanntschaften aus beziehungen_1963.json (33 Paare, Beispiele mit Werten) | Stimmt |
-| K243 | P209 | 11499-11518 | 101 Paare der neuen Figuren (35 Bekannte 56/59, 25 gute 60/63, 29 Freunde 65/66, 8 enge 72/70) und vier besondere (Werte) | Nicht geprüft |
+| K243 | P209 | 11499-11518 | 101 Paare der neuen Figuren (35 Bekannte 56/59, 25 gute 60/63, 29 Freunde 65/66, 8 enge 72/70) und vier besondere (Werte) | Stimmt |
 
 ## WM1.3 Lernen
 
@@ -276,7 +276,7 @@ Stand geprüft: Commit 6753f0c3, Konzept v451. Die Funde (R Nummern) stehen mit 
 | K126 | P188/P199 | 2416 | Immer ein Junge | Stimmt |
 | K127 | P188 | 2421-2469 | Ablauf nach Alter: 4-6 klettern, 6 Freund; 7 erste Tour mit Opa; 9 Mentor; 11 Freund darf mit; 12 Mehrseillänge; 13 Eistour, Wochenplan; 14 zwei Tage, selbst führen; 15 hohe Tour, Schule oder Lehre; 15-17 eigene Touren; 16 einer der Besten; 17 große Tour; 18 Erstbegehungsidee | Stimmt |
 | K128 | P188 | 2471-2478 | Training ab 13: Schule 11 Tage/Monat, Verteilung Fels, Eis, Ausdauer, Kraft, Erholung bis 18; Freund trainiert mit wenn eingetragen | Stimmt |
-| K129 | P188 | 2488-2504 | Mit 18 (wenig/normal/alles): niedrig F3 15 / F4 21 / F4 26; normal F4 18 / F5 24 / F5 32; gut F4 18 / F5 27 / F5 34; Elite F4 21 / F6 30 / F6 39; außerg. F5 22 / F6 31 / F7 43; Falkner F7, 50 Punkte; Direktstart mit 18 höchstens 30 | Aufbau stimmt, Zahlen nicht nachgerechnet |
+| K129 | P188 | 2488-2504 | Mit 18 (wenig/normal/alles): niedrig F3 15 / F4 21 / F4 26; normal F4 18 / F5 24 / F5 32; gut F4 18 / F5 27 / F5 34; Elite F4 21 / F6 30 / F6 39; außerg. F5 22 / F6 31 / F7 43; Falkner F7, 50 Punkte; Direktstart mit 18 höchstens 30 | Stimmt (nachgerechnet, alle 15 Felder) |
 | K130 | P188 | 2505 | Lernen wie immer, bis 14 halb | Stimmt |
 | K131 | P188 | 2506-2509 | Bis 18 normal nur bis: niedrig 4, normal/gut 5, Elite 6, außerg. 7; darüber ein Zehntel | Stimmt |
 | K132 | P188 | 2514-2520 | Erster Mentor: Bekannter vom Opa, 35-45, beste Fähigkeit 5, mit 7 getroffen, mit 9 Angebot, unsterblich bis Spieler 18 | Stimmt |
@@ -320,14 +320,14 @@ Stand geprüft: Commit 6753f0c3, Konzept v451. Die Funde (R Nummern) stehen mit 
 | K58 | P79 | 1683-1687 | Danach unbezahlt: Monatslohn/21,7 je Arbeitstag; Beispiel D 1963: 15 Tage = 23 freie Tage | Stimmt |
 | K59 | P85 | 1689-1707 | Freitag und Sonntag abends je halber Reisetag; zwei Klettertage / einer: Trampen 125/250 km, Motorrad 1963 200/400, Auto 1963 250/500, Auto 2020 400/800 | Vergessen und Fehlt (R4) |
 | K60 | P85 | 1708-1710 | Fester Partner im Wochenplan, kommt bis er absagt, einmal Ja nötig | Vergessen und Fehlt (R4) |
-| K61 | P85 | 1713-1715 | Freie Tage gehören einem; zu spät: kein Lohn und Ärger | Nicht geprüft (steht in keinem Paket, P85) |
+| K61 | P85 | 1713-1715 | Freie Tage gehören einem; zu spät: kein Lohn und Ärger | Stimmt (Fehltage kommen in den Welten vor) |
 | K62 | P85 | 1717-1727 | Unentschuldigt in 12 Monaten: 1-2 Spruch; 3-9 Verwarnung; ab 10 Kündigung, neue Stelle nach 1 Monat; verletzt, gerettet, geholfen = entschuldigt; Arzt, Anwalt nur kein Lohn | Stimmt |
 | K63 | P300 | 1729-1734 | Büro, Handwerk brauchen Lehre; Studium braucht Abitur; Lehrer, Ingenieur 3 Jahre, Arzt, Anwalt 5, Kamera 1; Studium 11 Tage/Monat ohne Geld, Teilzeit nebenher; Studientage versäumt: weiter erst nach den nächsten Sommerferien; Lehramt halbe Führung | Halb (R3) |
 | K64 | P218 | 1519-1522 | Lehrer: Sommerferien bezahlt; wer im Schuljahr freinimmt, kommt erst nach den nächsten Sommerferien zurück | Stimmt |
 | K95 | P89 | 1878-1893 | Lohn je Tag nach Lebenswerk: unter 300: 50; ab 300: 65; 1.000: 80; 2.000: 100; 3.000: 125; 6.000: 150; sinkt nie | Stimmt |
 | K96 | P89 | 1895-1896 | Bergführer ab 21 mit Orientierung, Risiko, Führung je 5; Fels, Eis, Überleben, Ausdauer je 4 | Stimmt |
 | K97 | P89 | 1898-1900 | Dez-Apr und Jun-Sep bis 18 Tage, Mai, Okt, Nov bis 6 (höchstens 180); ab 1995 Firmen am Everest (P166); Profi allein bringt kein Geld | Stimmt |
-| K98 | P90 | 1903-1911 | Führungen sind echte Touren (spielen oder überspringen), 1-3 Kunden, Können 1-2 unter schwerster Stelle, Name nur in der Chronik | Nicht geprüft (Seiten, Berg oder Paketbau) |
+| K98 | P90 | 1903-1911 | Führungen sind echte Touren (spielen oder überspringen), 1-3 Kunden, Können 1-2 unter schwerster Stelle, Name nur in der Chronik | Stimmt (Zahlen nachgerechnet, das Spielen kommt mit den Seiten) |
 | K99 | P90 | 1912-1917 | Ziele bis 250 km; Führung im Schnitt 2 Tage; Dez-Apr halb Skikurs ohne Gipfel; 180 Tage rund 65 Touren; Lohn je Tag auch ohne Gipfel | Stimmt |
 | K100 | P90 | 1918-1920 | Ansehen: jede Route nur beim ersten Mal, rund 190, nie über 300; Lernen nur als Beruf | Halb (R3) |
 | K101 | P90 | 1921-1925 | Andere Führer fern: nur Arbeit, 0,3 % Todesrisiko im Jahr; nah am Spieler echte Tour | Stimmt |
@@ -397,7 +397,7 @@ Stand geprüft: Commit 6753f0c3, Konzept v451. Die Funde (R Nummern) stehen mit 
 |---|---|---|---|---|
 | K114 | P146 | 967-991 | Passt zum Schwerpunkt: Alpen (mag Alpen); Höhe (mag große Höhe/Himalaya, Talent Höhe; nicht nur Fels); Große Wände (mag Bigwall, Felskletterer, Profil Big Wall; nicht wer keine Bigwalls macht); Neues (visionär, abenteuerlustig); Sauberer Stil (mag Alpinstil, allein; nicht Belagerung); Talente (unter 25); Frauen ab 1980; Organisator: Alter/Geschlecht zählt nicht; Chronik zählt auch, beim Spieler nur Chronik | Stimmt |
 | K260 | P166 | 15496-15556 | Firmen am Everest ab 1995 usw. (Kommt WM4.3) | Kommt noch (WM4.3) |
-| K261 | P162 | 15557-15616 | Expeditionskosten-Beispiele 1963 (400 / 13.500 / 127.000 M); Belagerung 1980 93.000, 2000 111.000, 2020 211.000; Geldprobe 7000er je Beruf | Nicht geprüft |
+| K261 | P162 | 15557-15616 | Expeditionskosten-Beispiele 1963 (400 / 13.500 / 127.000 M); Belagerung 1980 93.000, 2000 111.000, 2020 211.000; Geldprobe 7000er je Beruf | Kommt noch (Genehmigung WM4.2, Hochträger und Sauerstoff Anfrage 40) |
 | K262 | P133 | 15617-15662 | Organisieren: Einzelne, Verein/Staat, große Leiter; Ablauf 1-5: Leiter, Ziel, Kosten+Geldgeber (Verein zuerst eigenes), Rest teilen/Gast, bis Frist sonst kleiner/verschieben/absagen, einladen | Kommt noch (WM4.1) |
 | K263 | P230 | 15664-15773 | 20 Expeditionen 1963 (expeditionen_zum_start.json): Liste mit Berg, Team, Leiter, Leute, Start; Geld und Genehmigung erledigt, Platz belegt, Ersparnisse/Vereinsgeld unverändert; Rest per Teamsuche; Kalender voll; ab 1.1. normale Regeln; 2 Erkundungen Budget großes Ziel; News | Halb (R21) |
 | K264 | P142 | 15776-15784 | Zwei Töpfe: privat für alles, Expeditionsgeld nur für Expedition (bestimmte oder alle eines Jahres); Ausnahme Fixum und Medienverträge | Stimmt |
@@ -412,7 +412,7 @@ Stand geprüft: Commit 6753f0c3, Konzept v451. Die Funde (R Nummern) stehen mit 
 | K273 | P144 | 16046-16093 | Filme wie Bücher; Kameramann/selbst; Anteile 100/80/60/30; Kameramann 3 von 100; ohne vor 1970 kein Vertrag | Stimmt |
 | K274 | P146/P249 | 16095-16120 | Nur Stiftung fragt man; Förderer, Firma, Verein, Staat kommen; Verlag ab 2.000 selbst; Fristen 31.1./30.9. | Stimmt |
 | K275 | P250 | 16125-16151 | Verein Januar neues Ziel wenn keins läuft: höchstes Berg×Rekord im Schwerpunkt, erlaubt, in 3 Jahren bezahlbar; Würfel unter 5 besten | Kommt noch (WM4.3) |
-| K276 | P251 | 16153-16164 | Reihenfolge Geld: Erspartes+Beitrag; Stiftung; Team teilen (bis Selbstkosten); Buch/Film/Exklusiv; Gast max 2 nur Basislager; Rest teilen; Kredit; sonst kleiner/verschieben/absagen | Nicht geprüft |
+| K276 | P251 | 16153-16164 | Reihenfolge Geld: Erspartes+Beitrag; Stiftung; Team teilen (bis Selbstkosten); Buch/Film/Exklusiv; Gast max 2 nur Basislager; Rest teilen; Kredit; sonst kleiner/verschieben/absagen | Kommt noch (Anfrage 39 und 40) |
 | K277 | P253 | 16166-16195 | Firma 10/20 Tage; Unabhängige, Verschlossene, ohne Ehrgeiz nur wenn nötig, 2-3 davon nie; Tage in Kalender, sonst Vertrag weg Jahresende; mehr Geld, gleich: längeres (Kommt WM6.4) | Stimmt |
 | K278 | P155 | 16199-16217 | Schwerpunkte: Talente <25; Alpen (nur JP, NZ); Höhe ≥7.000; Große Wände ≥600 m; Neues; Sauberer Stil; Frauen ab 1980 | Stimmt |
 | K279 | P252 | 16219-16268 | Stiftung 50.000 M/Jahr, 31.1. und 30.9. je halb; Anteil = Hälfte/alle Kosten, 10-30 %, max 5.000; reicht 10 % nicht: Ansehen; eine Stiftung je Tour, einer aus Land, Nein-Gründe (Fokus, Plan, ≥6 Schritte, Verein/Staat zahlt, abgesagt 2 Jahre) | Halb (R18) |
@@ -420,7 +420,7 @@ Stand geprüft: Commit 6753f0c3, Konzept v451. Die Funde (R Nummern) stehen mit 
 | K281 | P146 | 16270-16282 | Förderer klein 5.000 (3-5.000) 1; mittel 15.000 (5.000) 3; groß 40.000 (8.000) 5; höchstes Ansehen im Schwerpunkt, ≥300 (Talente 100), keine Bewerbung | Stimmt |
 | K282 | P148/P157 | 16283-16291 | Ein Förderer je Person; bei 2 Firmenfixa nur Beitrag; Talente alles Fixum; Stars ≥3.700 halb/halb; sonst nur Beitrag für passende Touren des Jahres; Januar Prüfung, 2 Jahre ohne Schluss; Talente mit 26 | Stimmt |
 | K283 | P146 | 16293-16310 | Verein klein 15.000/Jahr eine kleine Tour eigenes Land ab Ansehen 100; groß 60.000 alle 2-3 Jahre, Himalaya ab 600; Staat 150.000 + 900 M Gehalt | Stimmt |
-| K284 | P149 | 16312-16318 | Vorher sichtbar bezahlt/frei/Anteil; Rechte in Einladung; Nein immer; große Leiter zuerst Vereinsgeld | Nicht geprüft |
+| K284 | P149 | 16312-16318 | Vorher sichtbar bezahlt/frei/Anteil; Rechte in Einladung; Nein immer; große Leiter zuerst Vereinsgeld | Kommt noch (WM4.1) |
 | K285 | P147 | 16320-16348 | Organisator: Ziel, Januar Geldprüfung, spart; bekommt Geld, sucht Leute und Stellvertreter; fehlt Geld: andere, Teilnehmer; Rest zurück; Start: jeder Verein hat einen (Vorgefertigte fest); frei: Bester im Land nach Schwerpunkt, Führung, Bilanz, Ansehen; nur freie und wenig aktive | Kommt noch (Anfrage 40) |
 | K286 | P156 | 16645-16652 | Nachwuchsexpedition: Talente-Verein jährlich 3-5 unter 25, leichter 6/7000er; 1963 nur D und GB | Kommt noch (Anfrage 40) |
 | K287 | P275 | 16367-16383 | Bilanz letzte 3 Touren: Ziel +3, Teil +1, kein Gipfel heil -1, je Toter -1, schlecht geführt -4, abgesagt -2 (Kommt WM4.3) | Kommt noch (WM4.3) |
