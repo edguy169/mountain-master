@@ -2,7 +2,7 @@
 
 Stand 25.12.2026, vom Auftraggeber gewünscht. Der Kern der Kindheit (WM1.5) rechnet schon alles im Hintergrund: Lernen, Freund, Mentoren, Prüfung mit 16, Speichern, Übergang in die Welt. Der Spieler merkt davon aber nur Text zum Weiterklicken. **Das ist kein Tutorial.** Jetzt wird daraus eines: Er klettert die festen Touren wirklich, auf unseren Karten, mit denselben Seiten und Knöpfen wie später.
 
-Konzept v451, Zeilen 2383 bis 2880 (P35, P186, P188), einmal ganz lesen. Dazu `daten/kindheit.json`, `spiel/kern/Karriere/Leute/Kindheit/`, Zeile 28 in `spiel/WM_ANFRAGEN.md` und wie die Seiten aufgebaut sind (`spiel/BERICHT_S6.md`, Abschnitt „Wie man eine neue Art Tour in die Auswahl hängt“).
+Konzept v452, Zeilen 2383 bis 2880 (P35, P186, P188), einmal ganz lesen. Dazu `daten/kindheit.json`, `spiel/kern/Karriere/Leute/Kindheit/`, Zeile 28 in `spiel/WM_ANFRAGEN.md` und wie die Seiten aufgebaut sind (`spiel/BERICHT_S6.md`, Abschnitt „Wie man eine neue Art Tour in die Auswahl hängt“).
 
 ## Grundsatz
 
