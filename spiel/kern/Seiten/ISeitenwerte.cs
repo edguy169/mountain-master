@@ -137,6 +137,8 @@ public interface ISeitenwerte
     /// <summary>Ein Pfeil im Wochenplan der Kindheit.</summary>
     void PlanAendern(string zeile, int richtung);
     void PlanOeffnen();
+    /// <summary>Von 15 bis 17 plant man eine Tour selbst.</summary>
+    string EigeneTour();
     /// <summary>Sucht man mit 14 selbst aus, stehen nur leichte Ziele zur Wahl. Sonst immer ja.</summary>
     bool DarfWaehlen(string karte, string route);
     /// <summary>Welche Seite nach dem Laden kommt, wenn in der Kindheit gerade keine Tour läuft.</summary>

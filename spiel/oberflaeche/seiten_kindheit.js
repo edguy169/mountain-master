@@ -32,6 +32,7 @@
             d.plan.length ? h('div', '.wochenplan', null, d.plan.map(function (z) { return B.zeile(z, function (id, r) { Bruecke.senden(k, 'zeile_aendern', { zeile: id, richtung: r }); }); })) : null,
             d.zeilen.map(function (z) { return h('div', '.ergebniszeile', null, [h('span', '.name', null, z.name), h('span', z.art ? '.wert.' + z.art : '.wert', null, z.wert)]); })
           ]),
+          d.eigene ? h('button', '.gross.haupt.lang.eigene', { bei: s(k, 'eigene'), merk: 'eigene' }, d.eigene) : null,
           h('div', '.wege', null, d.antworten.map(function (a, i) {
             return i && d.tour ? h('button', '.klein.auslassen', { bei: s(k, 'antwort', { nr: i }), merk: 'antwort' + i }, a) : h('button', d.antworten.length > 1 && !d.tour ? '.gross.lang' : '.gross.haupt.lang', { bei: s(k, 'antwort', { nr: i }), merk: 'antwort' + i, aus: !d.geht }, a);
           }).concat(d.zum_plan ? [h('button', '.klein.auslassen', { bei: s(k, 'plan'), merk: 'zum_plan' }, d.zum_plan)] : []))
@@ -57,7 +58,7 @@
     blatt.textContent = '';
     if (jetzt.text) blatt.appendChild(h('div', '.papier.sagt', null, h('div', '.blatt', null, [B.gesicht(jetzt.gesicht, '.rundbild.g72'), h('div', '', null, [h('div', '.wer', null, jetzt.name), h('p', '.hand', null, jetzt.text)])])));
     if (jetzt.tabelle.length) blatt.appendChild(h('div', '.papier.vergleich', null, h('div', '.blatt', null, jetzt.tabelle.map(function (z, i) { return h('div', i ? '.vz' : '.vz.oben', null, z.map(function (x) { return h('span', '', null, x); })); }))));
-    blatt.appendChild(h('button', '.klein.auslassen', { bei: s('lehre', 'ueberspringen'), merk: 'ueberspringen' }, jetzt.ueberspringen));
+    if (jetzt.ueberspringen) blatt.appendChild(h('button', '.klein.auslassen', { bei: s('lehre', 'ueberspringen'), merk: 'ueberspringen' }, jetzt.ueberspringen));
   }
   Bruecke.auf('lehre', 'zeigt', function (d) { jetzt = d.aktiv ? d : null; zeige(); });
   new MutationObserver(zeige).observe(unten, { childList: true });

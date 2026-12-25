@@ -114,7 +114,7 @@ public sealed partial class Spielwerte : ISeitenwerte
     /// <summary>Alles auf Anfang. Wer von der letzten Tour noch lebt, bleibt im Team, ausgeruht und gesund (Annahme, im Bericht S6).</summary>
     public void NeueTour()
     {
-        if (!Bereit) return; var alt = _z; bool danach = _t.Bericht is not null; var bleiben = danach ? _t.Leute.Where(n => _kern.Kartei.Finde(n) is not null && !_kern.Koerper(n).Tot).ToList() : new List<int>(); int ich = _t.Ich;
+        if (!Bereit) return; if (Kind is not null) { _kern.Kindheit = null; _kern.Kartei.Leeren(); _z = new Zustand(); _t = new Tourstand(); } var alt = _z; bool danach = _t.Bericht is not null; var bleiben = danach ? _t.Leute.Where(n => _kern.Kartei.Finde(n) is not null && !_kern.Koerper(n).Tot).ToList() : new List<int>(); int ich = _t.Ich;
         _kern.RaeumeTourAb(); _t = new Tourstand(); _neu = null; if (alt.Abenteuer is { } da) da.Essen = da.Kamele = null;
         if (danach && bleiben.Contains(ich))
         {

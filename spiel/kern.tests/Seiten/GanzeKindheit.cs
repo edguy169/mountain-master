@@ -38,7 +38,7 @@ public sealed class GanzeKindheit : IDisposable
 
     private void Lade()
     {
-        string vorher = Werte.ToJsonString(), seite = Hier, lehre = Lehre?.ToJsonString() ?? ""; string sprache = Kern.Texte.Sprache; Ist.Wahr(Kern.Speichere(), "gespeichert"); _s.Dispose(); _s = new SeitenTests.Spieler(_ordner, 5); Kern.Texte.WaehleSprache(sprache); Drueber = null; Lehre = null; Seite = Seitennamen.Start; Hole(); Klick("laden"); Geladen++; if (seite == Seitennamen.Linie) { Ist.Gleich(Seitennamen.AmBerg, Hier, "nach dem Laden steht man wieder vor dem Band"); return; } if (seite == Seitennamen.Bericht) { Ist.Gleich(Seitennamen.Kindheit, Hier, "nach dem Bericht geht die Geschichte weiter"); return; }
+        string vorher = Werte.ToJsonString(), seite = Hier, lehre = Lehre?.ToJsonString() ?? ""; string sprache = Kern.Texte.Sprache; Ist.Wahr(Kern.Speichere(), "gespeichert"); _s.Dispose(); _s = new SeitenTests.Spieler(_ordner, 5); Kern.Texte.WaehleSprache(sprache); Drueber = null; Lehre = null; Seite = Seitennamen.Start; Hole(); Klick("laden"); Geladen++; if (seite == Seitennamen.Linie && !Kern.Werte.TourLaeuft) { Ist.Gleich(seite, Hier, "die neue Linie steht noch da"); return; } if (seite == Seitennamen.Linie) { Ist.Gleich(Seitennamen.AmBerg, Hier, "nach dem Laden steht man wieder am Berg"); return; } if (seite == Seitennamen.Bericht) { Ist.Gleich(Seitennamen.Kindheit, Hier, "nach dem Bericht geht die Geschichte weiter"); return; }
         Ist.Gleich(seite, Hier, "Laden zeigt die Seite von eben, " + Kern.SpielstandProblem); string nachher = Werte.ToJsonString(); int i = 0; while (i < Math.Min(vorher.Length, nachher.Length) && vorher[i] == nachher[i]) i++; Ist.Wahr(vorher == nachher, vorher == nachher ? "" : $"{seite}: nach dem Laden anders, vorher …{vorher[Math.Max(0, i - 60)..Math.Min(vorher.Length, i + 100)]}… nachher …{nachher[Math.Max(0, i - 60)..Math.Min(nachher.Length, i + 100)]}"); Ist.Gleich(lehre, Lehre?.ToJsonString() ?? "", "der Mentor sagt dasselbe");
     }
 
@@ -51,7 +51,7 @@ public sealed class GanzeKindheit : IDisposable
         while (Seite != Seitennamen.Kindheit) { if (Stark && Seite == Seitennamen.Talent) { for (int i = 0; i < 12 && L("zeilen").First(z => z!["id"]!.GetValue<string>() == "talent")!["wert"]!.GetValue<string>() != Kern.Texte.Hole(Bezeichnungen.Schluessel(Talentstufe.Elite)); i++) Klick("zeile_aendern", ("zeile", "talent"), ("richtung", 1)); } if (!Werte["kann_weiter"]!.GetValue<bool>()) { Klick("wuerfeln"); continue; } Klick("weiter"); }
         for (int n = 0; n < 5000; n++)
         {
-            if (Seite == Seitennamen.Kindheit && Drueber is null && Werte["art"]!.GetValue<string>() != "szene") return; if (bis.Length > 0 && Kern.Kindheit?.Jetzt?.Kennung == bis && Kern.Kindheit.Lehrtour is null) return; if (Zufall(100) < laden && Drueber is null) Lade(); Mach(touren);
+            if (Seite == Seitennamen.Kindheit && Drueber is null && Werte["art"]!.GetValue<string>() != "szene") { Ist.Wahr(L("zeilen").Count >= 4, "der Rückblick steht da"); return; } if (bis.Length > 0 && Kern.Kindheit?.Jetzt?.Kennung == bis && Kern.Kindheit.Lehrtour is null) return; if (Zufall(100) < laden && Drueber is null) { Lade(); continue; } Mach(touren);
         }
         Ist.Wahr(false, "nach 5000 Klicks nicht fertig");
     }
@@ -59,14 +59,15 @@ public sealed class GanzeKindheit : IDisposable
     {
         switch (Hier)
         {
-            case Seitennamen.Kindheit: { int zahl = L("antworten").Count; if (_brav && touren && Kern.Kindheit!.Jetzt!.Kennung == "hoch" && Gemacht.Any(x => x == "packliste/los")) Ist.Wahr(Gemacht.Contains("linie/neue Linie"), "mit 14 wurde der Weg wirklich neu gezeichnet"); if (Werte["tour"]!.GetValue<bool>()) { bool geht = touren && (Nur.Length == 0 || Kern.Kindheit!.Jetzt!.Tour == Nur); if (geht) Touren++; Merk(geht ? "tour" : "ueberspringen"); Klick("antwort", ("nr", geht ? 0 : 1)); } else if (L("plan").Count > 0) Plane(); else if (!_brav && Werte["zum_plan"]!.GetValue<string>().Length > 0 && Zufall(5) == 0) Klick("plan"); else Klick("antwort", ("nr", Stark && Kern.Kindheit!.Jetzt!.Kennung.StartsWith("wie_", StringComparison.Ordinal) ? Kern.Kindheit.Jetzt.Kennung.StartsWith("wie_oft", StringComparison.Ordinal) ? 2 : 0 : _brav ? Math.Min(zahl - 1, Kern.Kindheit!.Jetzt!.Vorschlag) : Zufall(zahl))); break; }
+            case Seitennamen.Kindheit: { int zahl = L("antworten").Count; if (_brav && touren && Kern.Kindheit!.Jetzt?.Kennung == "hoch" && Gemacht.Any(x => x == "packliste/los")) Ist.Wahr(Gemacht.Contains("linie/neue Linie"), "mit 14 wurde der Weg wirklich neu gezeichnet"); if (Werte["tour"]!.GetValue<bool>()) { bool geht = touren && (Nur.Length == 0 || (Kern.Kindheit!.Jetzt?.Tour ?? "18") == Nur); if (geht) Touren++; Merk(geht ? "tour" : "ueberspringen"); Klick("antwort", ("nr", geht ? 0 : 1)); } else if (L("plan").Count > 0) Plane(); else if (!_brav && Werte["zum_plan"]!.GetValue<string>().Length > 0 && Zufall(5) == 0) Klick("plan"); else if (Werte["eigene"]!.GetValue<string>().Length > 0 && Eigene < EigeneHoechstens && (_brav || Zufall(2) == 0)) { Eigene++; Merk("eigene"); Klick("eigene"); } else Klick("antwort", ("nr", Stark && Kern.Kindheit!.Jetzt?.Kennung.StartsWith("wie_", StringComparison.Ordinal) == true ? Kern.Kindheit.Jetzt.Kennung.StartsWith("wie_oft", StringComparison.Ordinal) ? 2 : 0 : _brav ? Math.Min(zahl - 1, Kern.Kindheit!.Jetzt?.Vorschlag ?? 0) : Zufall(zahl))); break; }
             case Seitennamen.AmBerg: Berg(); break;
-            case Seitennamen.Expedition: { var j = L("jetzt"); Ist.Wahr(j.Count > 0, "nichts zu tun auf der Seite der Tour"); int knopf = _brav ? 0 : Zufall(j[0]!["knoepfe"]!.AsArray().Count); Merk(Kern.Kindheit?.Lehrtour is { Jetzt: { } s } t ? $"{t.Plan.Id}_{s.Id}_{t.Knoepfe[knopf].Id}" : j[0]!["knoepfe"]![knopf]!.GetValue<string>()); Klick("jetzt", ("nr", 0), ("knopf", knopf)); break; }
+            case Seitennamen.Expedition: { var j = L("jetzt"); Ist.Wahr(j.Count > 0, "nichts zu tun auf der Seite der Tour"); int knopf = _brav && Kern.Kindheit?.Lehrtour is not null ? 0 : _brav ? _wartet++ < 12 ? 0 : j[0]!["knoepfe"]!.AsArray().Count - 1 : Zufall(j[0]!["knoepfe"]!.AsArray().Count); Merk(Kern.Kindheit?.Lehrtour is { Jetzt: { } s } t ? $"{t.Plan.Id}_{s.Id}_{t.Knoepfe[knopf].Id}" : j[0]!["knoepfe"]![knopf]!.GetValue<string>()); Klick("jetzt", ("nr", 0), ("knopf", knopf)); break; }
             case Seitennamen.Ziel: Ziel(); break;
             case Seitennamen.Route: Klick("zurueck"); break;
             case Seitennamen.Linie: Zeichne(); break;
             case Seitennamen.Planung: Klick("zurueck"); break;
-            case Seitennamen.Bericht: Klick("neue_tour"); break;
+            case Seitennamen.Frage: Klick("antwort", ("nr", 0)); break;
+            case Seitennamen.Bericht: _wartet = 0; if (Kern.Kindheit?.Lehrtour is null && L("zeilen").Any(z => z!["art"]!.GetValue<string>() == "ok")) EigeneOben++; Klick("neue_tour"); break;
             case Seitennamen.Blatt or Seitennamen.Profil or Seitennamen.Menue: Klick("schliessen"); break;
             case Seitennamen.Packliste when Kern.Werte.TourLaeuft: Klick("zurueck"); break;
             case Seitennamen.Packliste: Packe(); break;
@@ -79,16 +80,24 @@ public sealed class GanzeKindheit : IDisposable
         int rest = Kern.Kindheit!.FreieTageImMonat - (int)Kern.Kindheit.Training.Sum(); if (rest > (Stark ? 0 : _brav ? 12 : Zufall(19))) { Merk("wochenplan"); Klick("zeile_aendern", ("zeile", new[] { "fels", "eis", "ausdauer", "kraft" }[_brav ? rest % 4 : Zufall(4)]), ("richtung", _brav || Zufall(5) > 0 ? 1 : -1)); return; }
         if (Werte["geht"]!.GetValue<bool>()) Klick("antwort", ("nr", 0));
     }
+    /// <summary>So viele eigene Touren plant und geht er selbst.</summary>
+    public int EigeneHoechstens { get; set; } public int Eigene { get; private set; } public int EigeneOben { get; private set; }
+    private void Eigenziel()
+    {
+        var zeilen = L("zeilen").Where(z => z!["frei"]!.GetValue<bool>()).Select(z => z!["id"]!.GetValue<string>()).ToList(); if (_gesucht++ < 5 || _brav && _gesucht < 60 && Lehre!["text"]!.GetValue<string>().Length > 0) { Klick("zeile_aendern", ("zeile", zeilen[Zufall(zeilen.Count)]), ("richtung", Zufall(2) * 2 - 1)); return; }
+        _gesucht = 0; Merk("eigene geplant"); if (!_brav && Zufall(6) == 0) { Klick("zurueck"); return; } Klick("weiter");
+    }
     /// <summary>Welche Auswahl er mit 14 trifft, das wievielte Ziel der Reihe nach. Ohne Angabe würfelt er.</summary>
     public int Wahl { get; set; } = -1;
     /// <summary>Nur diese feste Tour, alle anderen überspringt er.</summary>
     /// <summary>Er will hoch hinaus: Talent, jeden freien Tag trainieren und so oft wie möglich los. Damit kommt er mit 16 zur Prüfung.</summary>
     public bool Stark { get; set; }
     public string Nur { get; set; } = "";
-    private int _gesucht, _probe;
+    private int _gesucht, _probe, _wartet;
     /// <summary>Mit 14 sucht man Berg und Route selbst aus, mit den Pfeilen.</summary>
     private void Ziel()
     {
+        if (Kern.Kindheit!.Lehrtour is null) { Eigenziel(); return; }
         var zeilen = L("zeilen").Where(z => z!["frei"]!.GetValue<bool>()).Select(z => z!["id"]!.GetValue<string>()).ToList(); int soll = Wahl >= 0 ? Wahl : Zufall(6);
         if (Wahl >= 0) { var alle = Kern.Kindheit!.ZurAuswahl; string route = alle[Wahl % alle.Count].Route, karte = alle[Wahl % alle.Count].Karte; for (int i = 0; i < 60 && Kern.Werte.GeplanteRoute != route; i++) Klick("zeile_aendern", ("zeile", zeilen.Contains("gebiet") && Kern.Werte.Berg3D!.Gegend != karte ? "gebiet" : i % 4 == 3 ? "berg" : "route"), ("richtung", 1)); Ist.Gleich(route, Kern.Werte.GeplanteRoute, "dieses Ziel lässt sich mit den Pfeilen einstellen"); }
         else if (_gesucht++ < 4 && zeilen.Count > 0) { Klick("zeile_aendern", ("zeile", zeilen[Zufall(zeilen.Count)]), ("richtung", Zufall(2) * 2 - 1)); return; }
@@ -97,6 +106,7 @@ public sealed class GanzeKindheit : IDisposable
     private void Packe()
     {
         var sp = L("spalten"); if (Lehre?["zeigt"]!.GetValue<string>() == "spalten") { int von = Enumerable.Range(0, sp.Count - 1).MaxBy(i => sp[i]!["teile"]!.AsArray().Count); Merk("verschieben"); Klick("verschieben", ("von", von), ("teil", 0), ("nach", (von + 1) % (sp.Count - 1))); return; }
+        if (Lehre?["text"]!.GetValue<string>().Length > 0 && Kern.Kindheit!.Lehrtour is null) { Merk("zu lang"); Klick("zurueck"); return; }
         if (!_brav && Zufall(6) == 0) { Klick(Zufall(2) == 0 ? "neu_packen" : "zurueck"); return; } Merk("los"); Klick("los");
     }
     /// <summary>Das Band ist weg: alte Linie weg, selbst ein Feld weiterzeichnen, den Rest fertig machen lassen, nehmen.</summary>
@@ -111,7 +121,7 @@ public sealed class GanzeKindheit : IDisposable
                 Merk("gezeichnet"); Klick(Seitennamen.Berg3D, "feld", ("seite", Seitennamen.Linie), ("feld", (double)(_brav ? hoch : ringe[Zufall(ringe.Count)]))); Hole(); break;
             case "undo": Klick("schritt_zurueck"); break;
             case "fertig": Klick("zu_ende"); break;
-            case "planen": Merk("neue Linie"); Klick("planen"); break;
+            case "planen": Merk(Kern.Kindheit!.Lehrtour!.Plan.Id == "18" ? "erste neue Route" : "neue Linie"); if (Kern.Kindheit.Lehrtour.Plan.Id == "18") _aus?.WriteLine("  [linie] " + Werte["titel"] + " " + Werte["zeilen"]!.ToJsonString() + Werte["wert"]!.ToJsonString() + " Vorschläge " + L("vorschlaege").Count + " " + Werte["meinung"]); Klick("planen"); break;
             default: Klick("zurueck"); break;
         }
     }
@@ -119,20 +129,20 @@ public sealed class GanzeKindheit : IDisposable
     private void Berg()
     {
         // Auf jeder festen Tour kommen sie wirklich oben an, wenn sie nicht umkehren, und bis 13 sind sie am selben Tag wieder unten
-        if (Kern.Kindheit?.Lehrtour is { Jetzt: { } lj } lt && Kern.Bergtour is { } bt) { var g = bt.Gruppen[0]; Ist.Wahr(bt.Gruppen.Count == 1 && g.Lebende.Count() == g.Leute.Count, "alle sind zusammen und leben"); if (lj.Wo == Lektionsort.Oben) Ist.Wahr(g.WarOben, $"Tour {lt.Plan.Id}: oben, aber nicht am Ziel"); if (lt.Plan.Alter < 14) Ist.Gleich(g.Beginn.Date, g.Jetzt.Date, $"Tour {lt.Plan.Id}, {lj.Id}: am selben Tag"); }
+        if (Kern.Kindheit?.Lehrtour is { Jetzt: { }  lj, Plan.Frei: false } lt && Kern.Bergtour is { } bt) { var g = bt.Gruppen[0]; Ist.Wahr(bt.Gruppen.Count == 1 && g.Lebende.Count() == g.Leute.Count, "alle sind zusammen und leben"); if (lj.Wo == Lektionsort.Oben) Ist.Wahr(g.WarOben, $"Tour {lt.Plan.Id}: oben, aber nicht am Ziel"); if (lt.Plan.Alter < 14) Ist.Gleich(g.Beginn.Date, g.Jetzt.Date, $"Tour {lt.Plan.Id}, {lj.Id}: am selben Tag"); }
         if (Lehre is { } l && l["wartet"]!.GetValue<bool>()) { Ist.Wahr(L("wahl").All(w => !w!["geht"]!.GetValue<bool>()), "erst drehen"); Merk("gedreht"); Klick(Seitennamen.Lehre, "gedreht"); return; }
         if (!_brav) { if (Zufall(60) == 0 && Lehre is not null) { Klick(Seitennamen.Lehre, "ueberspringen"); return; } if (Zufall(12) == 0) { Klick(new[] { "ich", "ganze_tour", "rucksaecke", "menue", "umplanen", "seite" }[Zufall(5)]); return; } }
-        var wahl = L("wahl").Where(w => w!["geht"]!.GetValue<bool>()).ToList(); Ist.Wahr(wahl.Count > 0, "kein Knopf auf der Seite, Sackgasse"); var x = wahl[_brav ? 0 : Zufall(wahl.Count)]!; Merk(Kern.Kindheit?.Lehrtour is { Jetzt: { } s } t ? $"{t.Plan.Id}_{s.Id}_{t.Knoepfe[x["nr"]!.GetValue<int>()].Id}" : x["name"]!.GetValue<string>()); Klick("wahl", ("nr", x["nr"]!.GetValue<int>()));
+        var wahl = L("wahl").Where(w => w!["geht"]!.GetValue<bool>()).ToList(); Ist.Wahr(wahl.Count > 0, "kein Knopf auf der Seite, Sackgasse"); var x = _brav ? wahl.FirstOrDefault(w => w!["art"]!.GetValue<string>().Length == 0) ?? wahl[0]! : wahl[Zufall(wahl.Count)]!; Merk(Kern.Kindheit?.Lehrtour is { Jetzt: { } s } t ? $"{t.Plan.Id}_{s.Id}_{t.Knoepfe[x["nr"]!.GetValue<int>()].Id}" : x["name"]!.GetValue<string>()); Klick("wahl", ("nr", x["nr"]!.GetValue<int>()));
     }
     public void Dispose() { _s.Dispose(); try { Directory.Delete(_ordner, true); } catch (IOException) { } }
 
     /// <summary>Zum Ansehen und für viele Durchgänge.</summary>
-    public static int Lauf(int ab, int zahl, string? region, bool brav, int laden, bool zeigen, string bis, TextWriter aus, string nur = "", int wahl = -1, bool stark = false)
+    public static int Lauf(int ab, int zahl, string? region, bool brav, int laden, bool zeigen, string bis, TextWriter aus, string nur = "", int wahl = -1, bool stark = false, int eigene = 0)
     {
         int fehler = 0; for (int nr = ab; nr < ab + zahl; nr++)
         {
             GanzeKindheit? g = null; string r = region ?? new[] { "Bayern", "Österreich", "Schweiz", "Norditalien", "Französische Alpen", "Rockies", "Kalifornien" }[nr % 7]; var uhr = Stopwatch.StartNew();
-            try { g = new GanzeKindheit(nr, brav, zeigen ? aus : null, nr % 2 == 0 ? "de" : "en") { Stark = stark, Nur = nur, Wahl = wahl < 0 ? -1 : wahl + nr - ab }; g.Spiele(r, laden, true, bis, nr / 7 % 2); aus.WriteLine($"ok {nr} {r} {uhr.Elapsed.TotalSeconds:0} s, {g.Klicks} Klicks, {g.Touren} Touren, {g.Geladen} mal geladen, längster {g.Laengster:0.00} s {g.LaengsterWas}"); }
+            try { g = new GanzeKindheit(nr, brav, zeigen ? aus : null, nr % 2 == 0 ? "de" : "en") { EigeneHoechstens = eigene, Stark = stark, Nur = nur, Wahl = wahl < 0 ? -1 : wahl + nr - ab }; g.Spiele(r, laden, true, bis, nr / 7 % 2); aus.WriteLine($"ok {nr} {r} {uhr.Elapsed.TotalSeconds:0} s, {g.Klicks} Klicks, {g.Touren} Touren, eigene {g.Eigene} davon oben {g.EigeneOben}, Stand {g.Kern.Kindheit?.Stand}, {g.Geladen} mal geladen, längster {g.Laengster:0.00} s {g.LaengsterWas}"); }
             catch (Exception e) { fehler++; aus.WriteLine($"FEHLER {nr} {r}: {(e is PruefungFehlt ? e.Message[..Math.Min(e.Message.Length, 900)] : e.ToString())}\n   {g?.Weg[Math.Max(0, g.Weg.Length - 250)..]}"); } finally { g?.Dispose(); }
         }
         return fehler;

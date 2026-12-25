@@ -31,11 +31,13 @@ public sealed class KindheitSeite : WerteSeite
         new Angabe("zeilen", Typ.Liste, "beim Rückblick je name, wert und art"),
         new Angabe("plan", Typ.Liste, "der Wochenplan, " + SeitenHilfe.ZeilenText + ", sonst leer"),
         new Angabe("zum_plan", Typ.Text, "Knopf, der den Wochenplan aufschlägt, leer wenn es noch keinen gibt"),
+        new Angabe("eigene", Typ.Text, "Knopf für eine selbst geplante Tour, leer wenn es gerade keine gibt"),
         new Angabe("geht", Typ.Wahrheit, "nein, solange im Wochenplan noch nichts steht"))
     {
         MitMenue();
         Auswahl("zeile_aendern", "Ein Pfeil im Wochenplan (Antwort werte)", d => { W.PlanAendern(Text(d, "zeile"), Zahl(d, "richtung")); return null; }, SeitenHilfe.ZeileAendern);
         Auswahl("plan", "Den Wochenplan aufschlagen (Antwort werte)", _ => { W.PlanOeffnen(); return null; });
+        Auswahl("eigene", "Eine Tour selbst planen (Antwort zeige)", _ => W.EigeneTour());
         Auswahl("antwort", "Ein Knopf (Antwort zeige)", d => W.KindheitAntwort(Zahl(d, "nr")), new Angabe("nr", Typ.Zahl, "Nummer des Knopfs"));
     }
     protected override JsonObject Werte() => W.Kindheitsseite();

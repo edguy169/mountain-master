@@ -36,10 +36,11 @@ public sealed partial class Spielwerte
 
     public string TourStarten()
     {
-        if (Kinderplanung) return KinderLos(); Sicher(); if (IstAbenteuer) return StarteAbenteuer(); Packe(); if (_kern.Welt is null || _z.Packliste is null) return Seitennamen.Packliste; int ich = _z.Teams[0].Leute[0]; _t = new Tourstand { Laeuft = true, Ich = ich, Leute = _z.Teams[0].Leute.ToList(), Beginn = Anfang, Expedition = MitLagern };
+        if (Kinderplanung) return KinderLos(); Sicher(); if (IstAbenteuer) return StarteAbenteuer(); Packe(); if (_kern.Welt is null || _z.Packliste is null || Eigen && ZuLang) return Seitennamen.Packliste; int ich = _z.Teams[0].Leute[0]; _t = new Tourstand { Laeuft = true, Ich = ich, Leute = _z.Teams[0].Leute.ToList(), Beginn = Anfang, Expedition = MitLagern };
         foreach (int n in _t.Leute) _kern.Ansicht.LerneBilder(n, _z.Berg);                                                         // die Bilder vom Berg haben alle gesehen (P223)
         if (MitLagern) { if (!StarteExpedition()) { _t = new Tourstand { Frage = KeineLager }; return Seitennamen.Frage; } } else StelleTour(Anfang, true);
         // Dazu die anderen am Berg (P328). Die selbst angelegten Teams gehen am selben Tag los
+        if (Eigen) return Seitennamen.Expedition;
         _kern.BeginneMitAnderen(Anfang); foreach (var t in _z.Teams.Skip(1)) if (t.Leute.Count > 0) _kern.LegeTeamAn(t.Leute, t.Route, Anfang); return Seitennamen.Expedition;
     }
     private const string KeineLager = "keine_lager", Absagen = "absagen", LagerWeg = "lager_weg", AlleinWeiter = "allein", Abbrechen = "abbrechen", Aufgeben = "aufgeben", Sturm = "sturm";
@@ -65,7 +66,7 @@ public sealed partial class Spielwerte
     private string Beende()
     {
         if (!_t.Expedition && !_t.Unterwegs && !_t.Erkundet) _kern.BeginneSzenen(_t.Ich);                    // noch vor dem Losgehen zu Ende, der Bericht braucht trotzdem seine Zeilen
-        if (_t.Expedition) _kern.SchliesseExpedition(); var ort = Tourort; _t.Bericht = new Tourbericht { Tag = Tourtag, Linie = Tourlinie, Glied = ort?.Glied ?? 0 }; _t.Laeuft = false; _t.Unterwegs = false; _t.Frage = ""; _kern.BeendeMitAnderen(); return Seitennamen.Bericht;
+        if (_t.Expedition) _kern.SchliesseExpedition(); var ort = Tourort; _t.Bericht = new Tourbericht { Tag = Tourtag, Linie = Tourlinie, Glied = ort?.Glied ?? 0 }; _t.Ergebnis = Rechne(); _t.Laeuft = false; _t.Unterwegs = false; _t.Frage = ""; _kern.BeendeMitAnderen(); return Seitennamen.Bericht;
     }
 
     public string TourSeite => _t.Abenteuer is not null ? Seitennamen.Abenteuer : _t.Unterwegs ? Seitennamen.AmBerg : Seitennamen.Expedition;

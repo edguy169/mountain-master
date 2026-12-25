@@ -75,6 +75,8 @@ public sealed class Zustand
     public string Kindheit { get; set; } = ""; public string Kindheitsregion { get; set; } = ""; public string Kindheitsort { get; set; } = "";
     /// <summary>Eine Tour aus der Kindheit, dazu der Name des Ziels, wenn es keiner der Berge aus der Liste ist.</summary>
     public bool Kindertour { get; set; } public string Kinderberg { get; set; } = "";
+    /// <summary>Eine eigene Tour von 15 bis 17, und mit wem: freund, allein oder ohne_seil.</summary>
+    public bool Eigene { get; set; } public string Mit { get; set; } = "";
     /// <summary>Der Wochenplan der Kindheit ist aufgeschlagen.</summary>
     public bool Kinderplan { get; set; }
 }
@@ -98,6 +100,7 @@ public sealed class Tourstand
     public List<int> Leute { get; set; } = new();
     public DateOnly Beginn { get; set; }
     public Tourbericht? Bericht { get; set; }
+    public Eigenergebnis? Ergebnis { get; set; }
     // Was gerade über der Seite liegt
     public string Frage { get; set; } = "";
     public string Blatt { get; set; } = "";

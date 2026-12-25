@@ -244,6 +244,7 @@ public sealed class Gesichter
     /// </summary>
     public static int BildJahr(int entstanden, int heute) => Math.Max(entstanden, heute / 10 * 10);
 
+    private const int Erwachsen = 18;
     private Frisur? FindeFrisur(string name, bool frau) => _frisuren.FirstOrDefault(f => f.Name == name && f.Frau == frau);
 
     /// <summary>
@@ -255,6 +256,7 @@ public sealed class Gesichter
         var b = befinden ?? new Befinden();
         int jahr = BildJahr(k.Entstanden, heute), geboren = k.Geburtstag.Year, alter = jahr - geboren;
         var o = Aussehen(k.Zahl, geboren, jahr, k.Namensliste, k.Frau, eigenschaften);
+        if (heute - geboren < Erwachsen || alter < Erwachsen) o["alter"] = Math.Min(heute - geboren, Erwachsen);      // ein Kind wird mit jedem Jahr älter, nicht erst im nächsten Jahrzehnt (P313)
         int jz = Jahrzehnt(jahr);
 
         string? bart = (string?)o["bart"];

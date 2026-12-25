@@ -54,6 +54,7 @@ internal sealed class Kopfangaben
         foreach (var (k, w) in b["form"]!.AsObject()) Plus(k, w!.GetValue<double>());
         foreach (string q in new[] { "l", "r" }) foreach (int n in new[] { 2, 3 }) f[$"eyes/{q}-eye-height{n}-incr"] = frau ? .6 : .38;
         foreach (string k in f.Keys.Where(k => k.StartsWith("macro", StringComparison.Ordinal) && k.Contains("-young")).ToList()) { f[k.Replace("-young", "-old")] = f[k] * alt; f[k] *= 1 - alt; }
+        if (al < Erwachsen) VerjuengeZum(f, al);
         foreach (var (k, w) in T.Miene[(string)b["miene"]!]) f[k] = w;
         if (alt > 0)
         {
@@ -77,7 +78,7 @@ internal sealed class Kopfangaben
             ["haar"] = R(Z("haar", .4)), ["wirr"] = R(Z("wirr", .06)), ["zurueck"] = Z("zurueck", 0) > 0 ? 1 : 0, ["scheitel"] = R(Z("scheitel", .3)),
         };
         foreach (string n in new[] { "seiten", "nachvorn", "schwere" }) if (b[n] is JsonValue) o[n] = R(Z(n, 0));
-        switch ((string?)b["bart"])
+        switch (al < BartAb ? null : (string?)b["bart"])
         {
             case null or "": break;
             case "stoppeln": o["bart"] = .028; o["bartdichte"] = 15000; break;
@@ -85,7 +86,7 @@ internal sealed class Kopfangaben
             case "kurz": o["bart"] = .07; break;
             case var x when x.StartsWith("schnauz_", StringComparison.Ordinal): string art = x["schnauz_".Length..]; o["bartart"] = art; o["bart"] = art == "schmal" ? .03 : art == "fett" ? .1 : .05; o["bartdichte"] = art == "schmal" ? 2600 : art == "fett" ? 9000 : 5000; break;
         }
-        if (b["bartLaenge"] is JsonValue) o["bart"] = R(Z("bartLaenge", .07));
+        if (al >= BartAb && b["bartLaenge"] is JsonValue) o["bart"] = R(Z("bartLaenge", .07));
         if ((bool)b["brille"]!) o["brille"] = "duenn";
         string kopf = (string)b["kopf"]!;
         if (kopf == "stirn") o["brille"] = "stirn"; else if (kopf == "kapuze_fell") { o["kopfbedeckung"] = "kapuze"; o["fell"] = 1; } else if (kopf != "nichts") o["kopfbedeckung"] = kopf;
@@ -93,6 +94,21 @@ internal sealed class Kopfangaben
         if (kopf == "helm") { o["helmart"] = b["helmart"]!.DeepClone(); o["hutton"] = Liste(Helme[s % 4]); }
         if (kopf is "hut" or "helm" or "kapuze" or "kapuze_fell") o["kragen"] = "jacke";
         return o;
+    }
+
+    private const double Erwachsen = 18, Kind = 10, Klein = 1, BartAb = 17;
+    /// <summary>
+    /// Dasselbe Gesicht als Kind (P313): Der Zeichner hat jeden Grundkopf auch als Kind mit rund zehn und als Kleinkind, dazwischen wird gemischt. So wird es mit jedem Jahr älter und mit 18 zu dem, das man gewählt hat.
+    /// Kantig ist ein Kind noch nicht, was sein Gesicht besonders macht, sieht man aber schon.
+    /// </summary>
+    private void VerjuengeZum(Dictionary<string, double> f, double alter)
+    {
+        double jung = Math.Clamp((Erwachsen - alter) / (Erwachsen - Kind), 0, 1), klein = Math.Clamp((Kind - alter) / (Kind - Klein), 0, 1);
+        foreach (string k in f.Keys.Where(k => !k.StartsWith("macro", StringComparison.Ordinal)).ToList()) f[k] *= 1 - (T.Kantig.ContainsKey(k) ? .9 : .35) * jung;
+        foreach (string k in f.Keys.Where(k => k.StartsWith("macro", StringComparison.Ordinal) && k.Contains("-young")).ToList())
+        {
+            double w = f[k]; f[k] = w * (1 - jung); foreach (var (wie, teil) in new[] { ("-child", jung * (1 - klein)), ("-baby", jung * klein) }) { string neu = k.Replace("-young", wie).Replace("maxmuscle", "averagemuscle"); f[neu] = f.GetValueOrDefault(neu) + w * teil; }
+        }
     }
 
     /// <summary>Der Grundkopf nach Geschlecht und Herkunft, wie mk() in leute.py.</summary>

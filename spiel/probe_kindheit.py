@@ -28,8 +28,12 @@ async def kindheit(neu,ok,ordner):
     for _ in range(region):await s.klick(merk='region1')
     for x in('heimat','aussehen','talent','charakter'):
         if alle:await bild(x)
+        if x=='talent':
+            for _ in range(12):
+                if 'Elite' in await g.evaluate('document.querySelector("[data-merk=talent1]").closest(".zeile").innerText'):break
+                await s.klick(merk='talent1')
         await s.irgendwohin(css='.fuss .haupt')
-    alter=0
+    alter=0;eigene=0;oft=0;zuviel=0
     while True:
         x=await seite()
         if x=='kindheit':
@@ -38,10 +42,13 @@ async def kindheit(neu,ok,ordner):
             tour=await g.locator('.auslassen[data-merk=antwort1]').count()
             if alter>=ab:await bild(f'{alter}_geschichte')
             if await g.locator('.wochenplan').count():
-                for z in('fels','ausdauer','kraft','fels','eis'):await s.klick(merk=z+'1')
+                for i in range(19):await s.klick(merk=('fels','ausdauer','kraft','fels','eis')[i%5]+'1')
                 if alter>=ab:await bild(f'{alter}_plan')
                 await s.irgendwohin(merk='antwort0');continue
-            await s.irgendwohin(merk='antwort1' if tour and alter<ab else 'antwort0')
+            if await g.locator('[data-merk=eigene]').count() and alter>=ab and eigene<1:eigene+=1;await s.irgendwohin(merk='eigene');continue
+            text=await s.text('.erzaehlt');oft_hier=await g.locator('[data-merk=eigene]').count()>0
+            if not tour and alter>18 or await g.locator('.erzaehlt .ergebniszeile').count():break
+            await s.irgendwohin(merk='antwort1' if tour and alter<ab else 'antwort2' if oft_hier else 'antwort0')
         elif x=='berg':
             if await g.locator('.moeglich:not([disabled])').count()==0:
                 await s.berg();await bild(f'{alter}_drehen');r=await g.locator('#ansicht canvas.gl').bounding_box();await g.mouse.move(r['x']+r['width']/2,r['y']+r['height']/2);await g.mouse.down();await g.mouse.move(r['x']+r['width']/2+120,r['y']+r['height']/2,steps=4);await g.mouse.up()
@@ -49,12 +56,15 @@ async def kindheit(neu,ok,ordner):
             await bild(f'{alter}_berg');await s.irgendwohin(css='.moeglich:not([disabled])')
         elif x=='expedition':await bild(f'{alter}_tour');await s.irgendwohin(css='.papier.jetzt .tinte >> nth=0')
         elif x=='ziel':
-            await bild(f'{alter}_ziel');
+            zuviel+=1;await bild(f'{alter}_ziel');
             for z in('berg1','route1'):
                 if await g.locator(f'[data-merk={z}]').is_enabled():await s.klick(merk=z)
             await bild(f'{alter}_ziel_anders');await s.irgendwohin(css='.ziel .fuss .haupt')
+        elif x=='packliste' and await g.locator('.lehrblatt .sagt').count() and not await g.locator('.leuchtet').count():await bild(f'{alter}_zu_lang');await s.irgendwohin(css='.packen .fuss .gross >> nth=1')
         elif x=='packliste':
             await bild(f'{alter}_packen');await s.klick(css='#pack0 .teil >> nth=0');await s.klick(css='.kasten.pack >> nth=1');await bild(f'{alter}_gepackt');await s.irgendwohin(css='.packen .fuss .haupt')
+        elif x=='linie' and await g.locator('#vorschlaege').count():
+            await s.berg();await bild(f'{alter}_neue_route');await s.irgendwohin(merk='planen')
         elif x=='linie':
             await s.berg();await bild(f'{alter}_linie');await s.klick(merk='loeschen');await g.wait_for_timeout(400);await bild(f'{alter}_linie_weg')
             await zeichne(s,g,ok);await bild(f'{alter}_linie_gezeichnet');await s.klick(merk='fertig');await g.wait_for_timeout(400);await bild(f'{alter}_linie_fertig');await s.irgendwohin(merk='planen')

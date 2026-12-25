@@ -3,7 +3,7 @@ namespace MountainMaster.Kern.Karriere.Leute;
 /// <summary>Was man auf den festen Touren der Reihe nach selbst macht (P188, Spalte „Was man danach einmal gemacht hat").</summary>
 public static class Lehrplan
 {
-    private const string Opa = "opa", Mentor = "mentor", Freund = "freund", Zweiter = "zweiter", Niemand = "";
+    private const string Fuehrer = "fuehrer", Opa = "opa", Mentor = "mentor", Freund = "freund", Zweiter = "zweiter", Niemand = "";
     private static Lehrknopf K(string id, string tut = "", string wenn = "") => new(id, tut, false, wenn);
     /// <summary>Falsch machen ist erlaubt. Man bekommt es gesagt und wählt noch einmal.</summary>
     private static Lehrknopf Falsch(string id, string tut = "") => new(id, tut, true);
@@ -137,7 +137,18 @@ public static class Lehrplan
         new("heim", Lektionsort.Zuhause, 0, Zweiter, new[] { K("ende") }),
     }, VonDerSeite: true, Uhr: 12);
 
-    private static readonly Dictionary<string, Lehrplantour> Alle = new[] { Sieben, Neun, Elf, Zwoelf, Dreizehn, Vierzehn, Fuenfzehn, Sechzehn, Siebzehn, SiebzehnGross }.ToDictionary(t => t.Id, StringComparer.Ordinal);
+    /// <summary>Mit 18 die erste neue Route: mit dem Mentor die Wand ansehen, die Linie wählen oder zeichnen und sie im Sommer gehen. Ab hier gelten die normalen Regeln.</summary>
+    private static readonly Lehrplantour Achtzehn = new("18", "karriere_kindheit.t18_", 18, 7, 1, L(Fuehrer, Freund), new Lektion[]
+    {
+        new("linie", Lektionsort.Unten, 0, Fuehrer, Array.Empty<Lehrknopf>(), Seite: "linie", Lernt: L("neue_route")),
+        new("los", Lektionsort.Unten, 0, Fuehrer, new[] { K("los") }, Zeigt: "jetzt", Seite: "expedition"),
+        new("neuland", Lektionsort.Hinauf, .3, Fuehrer, new[] { K("weiter") }),
+        new("oben", Lektionsort.Oben, 0, Fuehrer, new[] { K("hinunter", "marke:oben") }),
+        new("heim", Lektionsort.Zuhause, 0, Fuehrer, new[] { K("ende") }, Wenn: "oben"),
+        new("heim_nicht", Lektionsort.Zuhause, 0, Fuehrer, new[] { K("ende") }, Wenn: "!oben"),
+    }, VonDerSeite: true, Frei: true);
+
+    private static readonly Dictionary<string, Lehrplantour> Alle = new[] { Achtzehn,  Sieben, Neun, Elf, Zwoelf, Dreizehn, Vierzehn, Fuenfzehn, Sechzehn, Siebzehn, SiebzehnGross }.ToDictionary(t => t.Id, StringComparer.Ordinal);
     public static IEnumerable<Lehrplantour> Touren => Alle.Values;
     public static Lehrplantour? Hole(string id) => Alle.GetValueOrDefault(id);
 }

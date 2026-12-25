@@ -310,6 +310,18 @@ public sealed partial class Bergansicht
         if (!_keiner) NimmVorschlag(q, 0);
     }
 
+    /// <summary>Mit dem Fernglas vom Fuß dieser Route aus die Wand ansehen und Linien suchen (WM-KIND, P188). Ja, wenn die Figur eine findet.</summary>
+    /// <param name="sicher">Nur, was sie nach eigener Meinung schaffen.</param>
+    internal bool SucheNeueLinie(Bergfrage q, string route, bool sicher)
+    {
+        if (G.Route(route) is not { Felder.Length: > 1 } r) return false; _route = route; var ich = _kern.Kartei[q.Wer]; Welt.Lernen.Fernglas(Karte(q), Kern.Welt.Blick.Von(ich, _kern.Eigenschaften), r.Felder[0], Kern.Welt.Wetter.TagNr(q.Tag), true); SchlageVor(q);
+        // Angeboten wird nur, was wirklich noch keiner gegangen ist. Am liebsten etwas, das sie schaffen können
+        bool Neu(Vorschlag v) => v.Linie.Felder.Count(f => G.RoutenAmFeld(f).Any(Welt.Jahr.Kennt)) < v.Linie.Anzahl * SchonBegangen; _vorschlaege = _vorschlaege.Where(Neu).OrderBy(v => (int)v.Meinung.Zutrauen).ToArray(); if (_vorschlaege.Count == 0 || sicher && (int)_vorschlaege[0].Meinung.Zutrauen > 0) return false; NimmVorschlag(q, 0); return true;
+    }
+    private const double SchonBegangen = .4;
+    /// <summary>Lässt sich die Linie so, wie sie da ist, planen?</summary>
+    public bool KannPlanen(Bergfrage q) => Entwurf(q) is { Anzahl: > 1 } l && Planer.Ende(l, Karte(q), q.Kopf).Geht;
+
     /// <summary>Wo die bekannten Routen losgehen, die unterhalb der gewählten Stelle anfangen, sonst nähme er den Einstieg, der schon oben liegt.</summary>
     private int[] Fuesse(Bergfrage q, IReadOnlyList<int> gewaehlt)
     {

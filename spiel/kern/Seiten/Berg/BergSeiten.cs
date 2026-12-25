@@ -88,8 +88,8 @@ public sealed class LinieSeite : BergplanSeite
         Auswahl("vorschlag", "Eine vorgeschlagene Linie nehmen (Antwort werte)", Tu((q, d) => A.NimmVorschlag(q, Zahl(d, "nr"))), nr);
         Auswahl("umweg", "Einen Umweg nehmen (Antwort werte)", Tu((q, d) => A.NimmUmweg(q, Zahl(d, "nr"))), nr);
         Auswahl("merken", "Save for later (Antwort zeige)", _ => { if (A.Frage is { } q && A.Offen(q)) A.Merke(q); return W.TourLaeuft ? W.TourSeite : Seitennamen.Route; });
-        Entscheidung("planen", "Diese Linie planen (Antwort zeige)", _ => A.Frage is { } q && A.Offen(q) && A.Plane(q) ? W.TourLaeuft ? W.TourSeite : Seitennamen.Ziel : null);
-        Auswahl("zurueck", "Der Pfeil neben dem Titel (Antwort zeige)", _ => W.TourLaeuft ? W.TourSeite : Seitennamen.Route);
+        Entscheidung("planen", "Diese Linie planen (Antwort zeige)", _ => A.Frage is { } q && A.Offen(q) && A.Plane(q) ? W.TourLaeuft ? W.TourSeite : W.KinderSeite(Seitennamen.Linie, true) ?? Seitennamen.Ziel : null);
+        Auswahl("zurueck", "Der Pfeil neben dem Titel (Antwort zeige)", _ => W.TourLaeuft ? W.TourSeite : W.KinderSeite(Seitennamen.Linie, false) ?? Seitennamen.Route);
     }
     protected override JsonObject Inhalt(Bergfrage q) => A.Linienseite(q);
     protected override JsonObject Leer() => new()

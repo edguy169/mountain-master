@@ -532,6 +532,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .kindheit .unterschrift { flex: none; padding-top: 14px; }
 .erzaehlt { gap: 18px; overflow-y: auto; flex: 0 1 auto; min-height: 0; }
 .erzaehlt p { font-size: 21px; line-height: 1.5; }
+.eigene { margin-top: 22px; flex: none; }
 .wege { display: flex; flex-direction: column; gap: 12px; padding-top: 22px; flex: none; }
 .gross.lang { width: 100%; height: auto; min-height: 54px; padding: 10px 22px; white-space: normal; }
 .auslassen { border-color: var(--rand); color: var(--hell); align-self: center; }

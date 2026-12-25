@@ -46,5 +46,6 @@ public sealed record Lektion(string Id, Lektionsort Wo, double Anteil, string We
 /// <param name="Uhr">Wann es losgeht.</param>
 /// <param name="VonDerSeite">Los geht es am Ausgangspunkt auf der Seite der Tour, sonst gleich am Berg.</param>
 /// <param name="Planen">Man sucht Berg und Route selbst aus und packt selbst, bevor es losgeht.</param>
+/// <param name="Frei">Keine Regie mehr: Das Wetter ist echt, man entscheidet alles selbst, und es kann schiefgehen.</param>
 /// <param name="Texte">So fangen ihre Texte an.</param>
-public sealed record Lehrplantour(string Id, string Texte, int Alter, int Monat, int Tag, string[] Mit, Lektion[] Lektionen, bool Abseilen = false, bool Selbst = false, bool VonDerSeite = false, bool Bericht = true, double Uhr = 8, bool Planen = false);
+public sealed record Lehrplantour(string Id, string Texte, int Alter, int Monat, int Tag, string[] Mit, Lektion[] Lektionen, bool Abseilen = false, bool Selbst = false, bool VonDerSeite = false, bool Bericht = true, double Uhr = 8, bool Planen = false, bool Frei = false);

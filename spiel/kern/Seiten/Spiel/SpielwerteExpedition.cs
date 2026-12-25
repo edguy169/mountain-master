@@ -102,7 +102,7 @@ public sealed partial class Spielwerte
     private List<Ding> Jetzt()
     {
         var l = new List<Ding>(); if (_t.Unterwegs) { l.Add(new(Szene is { } s && _kern.Szenen is { } f ? Gross(f.Erzaehler.Ortsname(s.Ort)) : "", (T("seite.alle_nav_berg"), () => Seitennamen.AmBerg))); return l; }
-        if (Lehrdinge() is { } lehre) return lehre;
+        if (Lehrdinge() is { } lehre) return lehre; if (Eigendinge() is { } eigene) return eigene;
         if (Ex is not { } x) { if (Gruppe is { } g) l.Add(new(T("seite.spiel_bereit", ("uhr", Fmt.Uhr(g.Jetzt.Hour))), Unten().Select(u => (T(Untentexte[u]), (Func<string>)(() => TuUnten(u)))).ToArray())); return l; }
         if (x.AlleinFrage) l.Add(new(T("seite.spiel_allein_frage"), (T("seite.spiel_entscheiden"), () => Frage(AlleinWeiter))));
         if (x.LagerFrage is not null) l.Add(new(T(Leitentexte.Schluessel(Haltegrund.LagerWeg)), (T("seite.spiel_entscheiden"), () => Frage(LagerWeg))));

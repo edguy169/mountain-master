@@ -44,21 +44,21 @@ public sealed class Lehrtour
     public string Text(string mehr) => Plan.Texte + mehr;
 
     private Berggruppe? Gruppe => _k.Bergtour?.Gruppen.FirstOrDefault(g => g.Leute.Any(l => l.Nummer == _kind.Spieler));
-    public int Wer(string wer) => wer switch { "mentor" => _kind.Mentor, "freund" => _kind.Freund, "ich" => _kind.Spieler, _ => Gaeste.GetValueOrDefault(wer) };
+    public int Wer(string wer) => wer switch { "fuehrer" => Gaeste.GetValueOrDefault("zweiter", _kind.Mentor), "mentor" => _kind.Mentor, "freund" => _kind.Freund, "ich" => _kind.Spieler, _ => Gaeste.GetValueOrDefault(wer) };
 
     // ---- Ablauf --------------------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Hängt sich an die Tour und das Wetter. Nach dem Laden genauso.</summary>
     internal void Haenge()
     {
-        if (_k.Welt is { } w) w.Wetter.Regie = Wetter; if (_k.Bergtour is not { } t) return; t.Regie = new Kinderregie(Plan.Selbst, Plan.Alter >= 11); if (!Plan.Selbst) t.Spielweise = Spielweise.Ueberspringen;
+        if (Plan.Frei) { if (_k.Szenen is { } f) f.Halt = Dran; return; } if (_k.Welt is { } w) w.Wetter.Regie = Wetter; if (_k.Bergtour is not { } t) return; t.Regie = new Kinderregie(Plan.Selbst, Plan.Alter >= 11); if (!Plan.Selbst) t.Spielweise = Spielweise.Ueberspringen;
         foreach (var g in t.Gruppen) t.Regie.Danach(g); if (_k.Szenen is { } s) s.Halt = Dran;
     }
-    internal void HaengeWetter() { if (_k.Welt is { } w) w.Wetter.Regie = Wetter; }
+    internal void HaengeWetter() { if (!Plan.Frei && _k.Welt is { } w) w.Wetter.Regie = Wetter; }
     internal void Loese() { if (_k.Welt is { } w) w.Wetter.Regie = null; if (_k.Bergtour is { } t) t.Regie = null; _gesperrt.Clear(); if (_k.Szenen is { } s) s.Halt = null; }
 
     /// <summary>Sind sie von selbst umgekehrt, gibt es alles, was weiter oben kommt, heute nicht mehr.</summary>
-    private void Ueberspringe() { bool zurueck = Plan.Selbst && Gruppe is { Umgekehrt: true }; while (_nr < Plan.Lektionen.Length && (!Gilt(Plan.Lektionen[_nr].Wenn) || zurueck && Plan.Lektionen[_nr].Wo is (Lektionsort.Hinauf or Lektionsort.Fels or Lektionsort.Eis or Lektionsort.Oben))) _nr++; }
+    private void Ueberspringe() { if (Plan.Frei && Gruppe is { } gr && gr.Lebende.Count() < gr.Leute.Count) { _nr = Plan.Lektionen.Length; return; } bool zurueck = (Plan.Selbst || Plan.Frei) && Gruppe is { Umgekehrt: true }; while (_nr < Plan.Lektionen.Length && (!Gilt(Plan.Lektionen[_nr].Wenn) || zurueck && Plan.Lektionen[_nr].Wo is (Lektionsort.Hinauf or Lektionsort.Fels or Lektionsort.Eis or Lektionsort.Oben))) _nr++; }
     /// <summary>Ist die nächste Lektion hier dran?</summary>
     private bool Dran(Berggruppe g) { Ueberspringe(); return _nr < Plan.Lektionen.Length && Plan.Lektionen[_nr].Seite.Length == 0 && Da(Plan.Lektionen[_nr], g); }
     private bool Da(Lektion l, Berggruppe g) => g.Stand != Gruppenstand.Unterwegs || l.Wo switch

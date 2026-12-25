@@ -24,7 +24,7 @@ internal sealed class Kinderregie : IRegie
 
     public Ergebnis Ausgang(Berggruppe g, Stelle st, Ergebnis e, int fehlversuche)
     {
-        var a = e.Ausgang is Bewegung.Ausgang.Fehlversuch or Bewegung.Ausgang.Sturz or Bewegung.Ausgang.Unfall ? fehlversuche >= Fehlversuche ? Bewegung.Ausgang.Geschafft : Bewegung.Ausgang.Fehlversuch : e.Ausgang;
+        var a = e.Ausgang is Bewegung.Ausgang.Fehlversuch or Bewegung.Ausgang.Sturz or Bewegung.Ausgang.Unfall ? fehlversuche >= Fehlversuche ? Bewegung.Ausgang.Geschafft : Bewegung.Ausgang.Fehlversuch : !_selbst && e.Ausgang == Bewegung.Ausgang.Teilweise ? Bewegung.Ausgang.Geschafft : e.Ausgang;
         // Der Mentor zieht mit am Seil, viel länger als ein geübter Bergsteiger brauchen sie deshalb nirgends
         double hoechstens = Math.Max(.1, st.Minuten / 60 * (g.Abwaerts ? Hinab : Hinan)); return e with { Ausgang = a, Stunden = g.Seile.Count > 0 && !_selbst ? Math.Min(e.Stunden, hoechstens) : e.Stunden, SeilKlemmt = false, Stuecke = e.Stuecke.Select(s => s.Unfaelle.Count == 0 && s.Verloren is null ? s : s with { Verloren = null, Unfaelle = s.Unfaelle.Select(Milde).ToArray() }).ToArray() };
     }
@@ -34,6 +34,7 @@ internal sealed class Kinderregie : IRegie
 
     public void Danach(Berggruppe g)
     {
+        if (!_selbst) g.Verirrt = g.VerirrtGemerkt = false;                 // der Mentor kennt den Weg
         foreach (var l in g.Lebende)
         {
             var k = l.Koerper; if (k.Energie < KraftMindestens) k.Energie = Math.Min(k.Obergrenze, KraftMindestens); k.Verfassung = Math.Max(k.Verfassung, 60); k.Hoehenkrankheit = Math.Min(k.Hoehenkrankheit, 45); k.Unterkuehlung = Math.Min(k.Unterkuehlung, 15); (k.FrostFuesse, k.FrostHaende, k.OedemHoehe) = (Math.Min(k.FrostFuesse, 10), Math.Min(k.FrostHaende, 10), 0);
