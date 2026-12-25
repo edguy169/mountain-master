@@ -21,7 +21,14 @@ public static class Geldtexte
         "karriere_geld.wohnung_klein", "karriere_geld.wohnung_gross", "karriere_geld.wohnung_haus", "karriere_geld.lebensart_sparsam", "karriere_geld.lebensart_normal",
         "karriere_geld.lebensart_gut", "karriere_geld.fahrzeug_keins", "karriere_geld.fahrzeug_motorrad", "karriere_geld.fahrzeug_kleinesauto", "karriere_geld.fahrzeug_grossesauto",
         "karriere_geld.versicherung_zugefaehrlich", "karriere_geld.versicherung_ohneseil", "karriere_geld.versicherung_kriegsgebiet", "karriere_geld.versicherung_niemandkommt",
-        "karriere_geld.versicherung_zuvielerettungen",
+        "karriere_geld.versicherung_zuvielerettungen", "karriere_geld.ja", "karriere_geld.nein", "karriere_geld.angebot_firma", "karriere_geld.angebot_foerderer", "karriere_geld.vertragsende",
+        "karriere_geld.stiftung_ja", "karriere_geld.stiftung_zuwenig", "karriere_geld.stiftung_niemandausdemland", "karriere_geld.stiftung_passtnicht", "karriere_geld.stiftung_schonbezahlt",
+        "karriere_geld.stiftung_zuweitweg", "karriere_geld.stiftung_abgesagtohnegrund", "karriere_geld.stiftung_zuspaet", "karriere_geld.stiftung_schongefragt", "karriere_geld.rechte_jederalles",
+        "karriere_geld.rechte_erstderleiter", "karriere_geld.rechte_allesdemleiter", "karriere_geld.medium_buch", "karriere_geld.medium_exklusivrechte", "karriere_geld.medium_film",
+        "karriere_geld.medienvertrag_nurfuerdietour", "karriere_geld.medienvertrag_erstdietour", "karriere_geld.medienvertrag_frei", "karriere_geld.ziel_talente", "karriere_geld.ziel_alpen",
+        "karriere_geld.ziel_hoehe", "karriere_geld.ziel_grossewaende", "karriere_geld.ziel_neues", "karriere_geld.ziel_saubererstil", "karriere_geld.ziel_frauen", "karriere_geld.bild_ja",
+        "karriere_geld.bild_hatkeins", "karriere_geld.bild_magnicht", "karriere_geld.bild_hatselbstetwasvor", "karriere_geld.geldfehlt", "karriere_geld.verlag_buch",
+        "karriere_geld.verlag_exklusivrechte", "karriere_geld.verlag_film",
     };
 
     private static TextRef T(string gruppe, string name, params (string, object)[] werte)
@@ -39,4 +46,20 @@ public static class Geldtexte
     public static TextRef Von(Lebensart a) => T("lebensart", a.ToString());
     public static TextRef Von(Fahrzeug f) => T("fahrzeug", f.ToString());
     public static TextRef Von(Versicherungsnein n) => T("versicherung", n.ToString());
+
+    public static TextRef Ja => TextRef.Von("karriere_geld.ja");
+    public static TextRef Nein => TextRef.Von("karriere_geld.nein");
+    internal static TextRef Angebot(Geberangabe g, Vertrag v, int tage) => g.Art == "firma"
+        ? T("angebot", "firma", ("name", g.Name), ("jahr", v.Bis!.Value.Year.ToString(System.Globalization.CultureInfo.InvariantCulture)), ("fixum", v.Fixum), ("beitrag", v.Beitrag), ("tage", tage))
+        : T("angebot", "foerderer", ("name", g.Name), ("fixum", v.Fixum), ("beitrag", v.Beitrag));
+    public static TextRef Von(VertragBeendet b) => TextRef.Von("karriere_geld.vertragsende", ("name", b.Name));
+    public static TextRef Von(StiftungEntschieden s, string name) => s.Nein != Stiftungsnein.Keins ? Von(s.Nein) : T("stiftung", s.Betrag > 0 ? "ja" : "zuwenig", s.Betrag > 0 ? new (string, object)[] { ("name", name), ("betrag", s.Betrag) } : new (string, object)[] { ("name", name) });
+    public static TextRef Von(Stiftungsnein n) => T("stiftung", n.ToString());
+    public static TextRef Von(Rechtestufe r) => T("rechte", r.ToString());
+    public static TextRef Von(Medium m) => T("medium", m.ToString());
+    public static TextRef Von(Medienangebot a, string berg) => T("verlag", a.Was.ToString(), ("berg", berg), ("vorschuss", a.Vorschuss));
+    public static TextRef Von(Medienvertragsart a) => T("medienvertrag", a.ToString());
+    public static TextRef Von(Foerderziel z) => T("ziel", z.ToString());
+    public static TextRef Von(Bildantwort b) => T("bild", b.ToString());
+    public static TextRef Von(GeldFehlt g) => TextRef.Von("karriere_geld.geldfehlt", ("betrag", g.Betrag));
 }

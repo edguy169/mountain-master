@@ -134,7 +134,7 @@ public static class HaushaltTests
         p.Weg = new Reiseweg(10, 10, 0, .5);
         var f = p.K.Fahrten.Plane(new Fahrtplan("pruefung", Fahrtart.Tour, Eiger, "", p.Ich, new[] { p.Ich }, T(1963, 3, 1), 30)).Fahrt!;
         p.Bis(1963, 5, 1);
-        var essen = p.G.Buchungen(p.Ich).Where(x => x.Was == "Essen" && x.Betrag is < 0 and > -300).ToDictionary(x => x.Tag.Month, x => x.Betrag);
+        var essen = p.G.Buchungen(p.Ich).Where(x => x.Was == "Essen" && x.Tag.Day == 1).ToDictionary(x => x.Tag.Month, x => x.Betrag);
         Ist.Wahr(!essen.ContainsKey(4) && essen[5] is -140 or -70 or -210, $"im März endeten vier volle Wochen, im April noch ein paar ({string.Join(", ", essen)})");
         Ist.Wahr(p.G.Buchungen(p.Ich).Where(x => x.Was == "Lohn").Any(x => x.Betrag < 600), "und wo der Urlaub nicht reicht, fehlt Lohn");
         // Alles nach dem Laden genau gleich, mitten im Monat und mit Kredit

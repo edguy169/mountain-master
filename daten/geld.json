@@ -987,6 +987,7 @@
   "erfolg_ab": 2,
   "riesenerfolg_ab": 3,
   "frist_jahre": 3,
+  "fragen_selbst_ab_ruhm": 2000,
   "gefilmt": {
    "gipfel_kameramann": 1,
    "gipfel_selbst": 0.8,
@@ -2243,6 +2244,18 @@
    "hoch": 1900
   },
   "wechsel_lohnt_ab_freien_tagen": 60,
-  "braucht_geld_unter": 2000
+  "braucht_geld_unter": 2000,
+  "medien_ab": 200,
+  "grosser_leiter_ab": 3700,
+  "verein_spart_jahre": 3,
+  "auftreiben_nach_tagen": 7,
+  "buch_nach_monaten": 18,
+  "buecher_von_selbst_bis_thema_ruhm": true,
+  "vorgeschichte_hoehe": [
+   4000,
+   4800
+  ],
+  "felswand_ab_stufe": 5,
+  "stiftung_hoffnung": 0.1
  }
 }

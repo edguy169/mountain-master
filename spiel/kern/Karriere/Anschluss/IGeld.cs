@@ -91,6 +91,46 @@ public sealed record Fahrtkosten(IReadOnlyList<Kostenposten> Posten, int Selbstk
 /// <param name="JeGast">Das zahlt ein Gast über seine Selbstkosten hinaus.</param>
 public sealed record Aufteilung(int JeZahler, int Gaeste, int JeGast);
 
+/// <summary>Was ein Geldgeber fördert (P146). Mehrere zugleich gehen.</summary>
+[Flags]
+public enum Foerderziel : byte { Keins = 0, Talente = 1, Alpen = 2, Hoehe = 4, GrosseWaende = 8, Neues = 16, SaubererStil = 32, Frauen = 64 }
+
+/// <summary>Ein Geldgeber der Welt (P154 bis P157).</summary>
+/// <param name="Kennung">Etwa verein_05, sie ändert sich nie.</param>
+/// <param name="Land">Auf Deutsch, leer bei Firmen, denen ist es egal.</param>
+/// <param name="Gross">Bei Vereinen groß oder klein.</param>
+public sealed record Geldgeber(string Kennung, Geberart Art, string Name, string Land, bool Gross, Foerderziel Ziele);
+
+/// <summary>Ein Vertrag mit einem Förderer, einem Ministerium oder einer Firma (P148).</summary>
+/// <param name="Fixum">M im Jahr, privat, kommt jeden Monat.</param>
+/// <param name="Beitrag">M im Jahr, nur für passende Expeditionen.</param>
+/// <param name="BeitragRest">Was davon in diesem Jahr noch da ist.</param>
+/// <param name="Bis">Nichts bei Förderern, die bleiben, solange es passt.</param>
+/// <param name="TageImJahr">So viele Tage im Jahr will die Firma ihn für Vorträge, Fotos und Werbung (P253).</param>
+/// <param name="TageGemacht">Davon schon gemacht, nur beim Spieler.</param>
+public sealed record Vertragsangabe(int Nr, string Geber, string Name, Geberart Art, int Fixum, int Beitrag, int BeitragRest, DateOnly Von, DateOnly? Bis, int TageImJahr, double TageGemacht);
+
+/// <summary>Warum eine Stiftung Nein sagt (P252).</summary>
+public enum Stiftungsnein : byte { Keins, NiemandAusDemLand, PasstNicht, SchonBezahlt, ZuWeitWeg, AbgesagtOhneGrund, ZuSpaet, SchonGefragt }
+
+/// <summary>Was man an Verlag, Zeitung oder Sender verkaufen kann (P142, P143).</summary>
+public enum Medium : byte { Buch, Exklusivrechte, Film }
+public enum Medienvertragsart : byte
+{
+    /// <summary>Was die Tour nicht braucht, geht zurück.</summary>
+    NurFuerDieTour,
+    /// <summary>Erst die Tour, der Rest gehört ihm.</summary>
+    ErstDieTour,
+    /// <summary>Alles gehört sofort ihm.</summary>
+    Frei,
+}
+/// <param name="Erwartet">Damit rechnet der Verlag, wenn das Ziel gelingt.</param>
+/// <param name="Vorschuss">Das zahlt er jetzt.</param>
+public sealed record Medienangebot(Medium Was, Medienvertragsart Art, int Erwartet, int Vorschuss);
+
+/// <summary>Was man aus einer Tour machen kann (P294).</summary>
+public enum Vermarktung : byte { Interviews, Vortraege, Buch, Film }
+
 /// <summary>Bekommt jemand in dieser Zeit frei, und was kostet es ihn (P79)?</summary>
 /// <param name="VerlorenerLohn">M für die Tage, die nicht bezahlt sind.</param>
 /// <param name="Kuendigung">Er bekommt nur frei, wenn er kündigt.</param>
@@ -168,7 +208,51 @@ public interface IGeld
     /// <summary>Was dieser Mensch antworten würde, wenn man ihn nach einem Bild fragt.</summary>
     Bildantwort FragtNachBild(int wer, int gefragt, string ziel, string seite) => Bildantwort.HatKeins;
 
+    // Geldgeber (WM5.4)
+    /// <summary>Alle, die es in diesem Jahr gibt.</summary>
+    IReadOnlyList<Geldgeber> AlleGeber(int jahr) => Array.Empty<Geldgeber>();
+    IReadOnlyList<Vertragsangabe> Vertraege(int wer) => Array.Empty<Vertragsangabe>();
+    /// <summary>Was ein Verein oder Staat gerade gespart hat (P146). Vereine planen damit im Januar, das macht Thema 5.</summary>
+    int Geberkasse(string kennung) => 0;
+    /// <summary>Nimmt dieser Verein ihn mit? Eigenes Land und Ansehen ab 100, bei großen Vereinen für den Himalaya ab 600.</summary>
+    bool VereinNimmt(string kennung, int wer, bool himalaya) => true;
+    /// <summary>Passt er zu diesem Schwerpunkt (P150)? Beim Spieler zählt nur, was er schon gemacht hat.</summary>
+    bool Passt(int wer, Foerderziel ziel) => false;
+    /// <summary>Welche Schwerpunkte eine Fahrt zu diesem Ziel trifft (P146).</summary>
+    Foerderziel Trifft(string ziel, string route, Fahrtart art, IReadOnlyList<int> leute) => Foerderziel.Keins;
+    /// <summary>Würde diese Stiftung die Fahrt fördern, und wenn nicht, warum (P252)?</summary>
+    Stiftungsnein WasSagtDieStiftung(string kennung, int fahrtNr) => Stiftungsnein.PasstNicht;
+    /// <summary>Was ein Verlag, eine Zeitung oder ein Sender ihm vor dieser Fahrt bieten würde (P142). Nichts, wenn es sich für sie nicht lohnt.</summary>
+    Medienangebot? Bietet(int wer, int fahrtNr, Medium was) => null;
+    /// <summary>Unterschreibt er bei jemandem, der dafür etwas will (P253)?</summary>
+    bool Unterschreibt(int wer, Geberart art) => true;
+    /// <summary>Wie die Rechte an der Geschichte auf dieser Fahrt verteilt sind (P294). Ohne Festlegung so, wie es der Leiter normalerweise nimmt.</summary>
+    Rechtestufe Rechte(int fahrtNr) => Rechtestufe.JederAlles;
+    /// <summary>Darf er aus dieser Fahrt, auch aus einer vergangenen, heute Interviews, Vorträge, Buch oder Film machen?</summary>
+    bool DarfVermarkten(int wer, int fahrtNr, Vermarktung was) => true;
+    /// <summary>Würde er es trotzdem veröffentlichen, obwohl er nicht darf? Gerechnet wie jede gebrochene Absprache (P240, P294).</summary>
+    bool VeroeffentlichtTrotzdem(int wer, int leiter, bool lebenstraum, bool warObenOderDrama) => false;
+    /// <summary>Was bei den Rechten herauskommt, wenn der Eingeladene nachverhandelt: die Stufe, auf die sie sich einigen, oder nichts, dann sagt er ab.</summary>
+    Rechtestufe? VerhandeltRechte(int fahrtNr, int eingeladen, bool brauchtIhn, bool lebenstraum) => Rechtestufe.JederAlles;
+
     // ---- Bitten ----
+    /// <summary>Stellt für eine geplante Fahrt einen Antrag bei einer Stiftung. Entschieden wird am 31. Januar oder 30. September mit <see cref="StiftungEntschieden"/>.</summary>
+    Stiftungsnein StelleAntrag(int fahrtNr, string kennung) => Stiftungsnein.PasstNicht;
+    /// <summary>Verkauft die Geschichte vor der Tour. Damit gehören alle Rechte dem Leiter. Gibt die Nummer des Medienvertrags, 0 wenn es nicht ging.</summary>
+    int VerkaufeVorab(int wer, int fahrtNr, Medium was) => 0;
+    /// <summary>Er bittet den Verlag um ein Jahr mehr Zeit. Geht nur einmal je Vertrag (P142).</summary>
+    bool BitteUmAufschub(int vertragNr) => false;
+    /// <summary>Buch oder Film sind fertig und erschienen. Bezahlt den Rest, rechnet Erfolg oder Flop und bestimmt, was der nächste Vertrag wert ist (P142). Ruft Thema 7.</summary>
+    void MedienFertig(int vertragNr, int einnahmen) { }
+    void SetzeRechte(int fahrtNr, Rechtestufe stufe) { }
+    /// <summary>Er hat etwas veröffentlicht, das er nicht durfte. Was er damit verdient hat, geht an den Leiter (P294).</summary>
+    void GegenDieRechte(int wer, int fahrtNr, int verdient) { }
+    /// <summary>Ein Verein oder Staat zahlt so viel für diese Fahrt aus seiner Kasse. Was übrig bleibt, geht zurück. Gibt nein, wenn die Kasse nicht reicht.</summary>
+    bool GeberZahlt(string kennung, int fahrtNr, int betrag) => false;
+    /// <summary>Er hat so viele Tage für seine Firmen gearbeitet, mit Vorträgen, Fotos oder Werbung (P253). Zählt zuerst für die Firma, der noch am meisten fehlt.</summary>
+    void FuerDieFirma(int wer, double tage) { }
+    /// <summary>Er macht mit einer Firma oder einem Förderer Schluss.</summary>
+    void KuendigeVertrag(int nr) { }
     /// <summary>Kauft oder bestellt ein Stück. Mit <paramref name="altesVerkaufen"/> geht das alte gleich weg. Gibt nein, wenn das Geld fehlt.</summary>
     bool Kaufe(int wer, Marktangebot a, bool altesVerkaufen = false) => false;
     /// <summary>Kauft das neueste Modell von allem, was von dieser Liste fehlt oder kaputt ist. Was es zuhause nicht gibt, wird bestellt. Gibt, was er nicht bezahlen konnte.</summary>
@@ -245,3 +329,10 @@ public sealed record PaketDa(int Wer, string Modell) : Meldung;
 public sealed record PostVomBerg(int Wer, string Ziel, string Seite, int VonWem) : Meldung;
 /// <summary>Das Geld für eine geplante Fahrt reicht ihm nicht. Der Spieler hat bis zum Tag vor der Abreise Zeit, dann fährt er nicht mit.</summary>
 public sealed record GeldFehlt(int Wer, Fahrt Fahrt, int Betrag) : Meldung;
+/// <summary>Eine Stiftung hat über einen Antrag entschieden (P252).</summary>
+/// <param name="Betrag">0 bei einem Nein.</param>
+public sealed record StiftungEntschieden(int FahrtNr, string Kennung, int Betrag, Stiftungsnein Nein) : Meldung;
+/// <summary>Jemand hat gegen die Absprache veröffentlicht (P294). Für die Beziehung zählt es wie ein gebrochenes Wort, das trägt Thema 3 ein.</summary>
+public sealed record GegenRechteVeroeffentlicht(int Wer, int Leiter, int FahrtNr, int Betrag) : Meldung;
+/// <param name="Mal">Einnahmen im Verhältnis zum Vorschuss, unter 1 ist es ein Flop, ab 2 ein Erfolg, ab 3 ein Riesenerfolg.</param>
+public sealed record MedienErschienen(int Wer, Medium Was, int Einnahmen, double Mal) : Meldung;

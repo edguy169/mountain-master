@@ -22,13 +22,16 @@ internal sealed class Fahrtkasse
     /// <summary>Was jeder schon bezahlt hat, und welcher Teil davon bei einer Absage weg ist.</summary>
     public SortedDictionary<int, (int Betrag, int Weg)> Gezahlt = new();
     public List<Zuschuss> Topf = new();
-    /// <summary>Kennung der Stiftung, bei der ein Antrag liegt (P252).</summary>
-    public string Antrag = "";
+    /// <summary>Kennung der Stiftung, bei der ein Antrag liegt, und die einzige, die man für diese Fahrt noch fragen darf (P252).</summary>
+    public string Antrag = "", Gefragt = "";
     public Rechtestufe? Rechte;
     /// <summary>Die Geschichte ist schon vor der Tour verkauft (P294).</summary>
     public bool Verkauft;
 
     public int TopfFuer(int wer) => Topf.Where(z => z.Wer == 0 || z.Wer == wer).Sum(z => z.Rest);
+
+    /// <summary>Was aus seinen eigenen Verträgen kommt.</summary>
+    public int NurFuer(int wer) => Topf.Where(z => z.Wer == wer && wer != 0).Sum(z => z.Rest);
 
     /// <summary>Nimmt aus dem Topf, zuerst was nur ihm gehört. Gibt, wie viel da war.</summary>
     public int Nimm(int wer, int betrag)
@@ -52,6 +55,7 @@ internal sealed class Fahrtkasse
         if (Gezahlt.Count > 0) o["gezahlt"] = new JsonArray(Gezahlt.SelectMany(b => new JsonNode?[] { b.Key, b.Value.Betrag, b.Value.Weg }).ToArray());
         if (Topf.Count > 0) o["topf"] = new JsonArray(Topf.SelectMany(z => new JsonNode?[] { z.Geber, z.Betrag, z.Rest, z.Wer }).ToArray());
         if (Antrag.Length > 0) o["antrag"] = Antrag;
+        if (Gefragt.Length > 0) o["gefragt"] = Gefragt;
         if (Rechte is { } r) o["rechte"] = (int)r;
         if (Verkauft) o["verkauft"] = 1;
         return o;
@@ -60,7 +64,7 @@ internal sealed class Fahrtkasse
     public static Fahrtkasse Lies(JsonNode n)
     {
         var o = n.AsObject();
-        var k = new Fahrtkasse { Nr = o["nr"]!.GetValue<int>(), Bezahlt = o.ContainsKey("bezahlt"), Antrag = o["antrag"]?.GetValue<string>() ?? "", Rechte = o["rechte"] is { } r ? (Rechtestufe)r.GetValue<int>() : null, Verkauft = o.ContainsKey("verkauft") };
+        var k = new Fahrtkasse { Nr = o["nr"]!.GetValue<int>(), Bezahlt = o.ContainsKey("bezahlt"), Antrag = o["antrag"]?.GetValue<string>() ?? "", Gefragt = o["gefragt"]?.GetValue<string>() ?? "", Rechte = o["rechte"] is { } r ? (Rechtestufe)r.GetValue<int>() : null, Verkauft = o.ContainsKey("verkauft") };
         static int Z(JsonArray a, int i) => a[i]!.GetValue<int>();
         if (o["beitrag"] is JsonArray b) for (int i = 0; i < b.Count; i += 3) k.Beitrag[Z(b, i)] = ((Beitragsart)Z(b, i + 1), Z(b, i + 2));
         if (o["genauer"] is JsonArray g) for (int i = 0; i < g.Count; i += 2) k.Genauer[(Zahlgrund)Z(g, i)] = Z(g, i + 1);

@@ -163,4 +163,16 @@ public static class AusruestungTests
         Console.WriteLine($"  Nach {touren} Touren mit 60 Tagen am Berg war das Seil {neu} mal hin");
         Ist.Wahr(neu < 10, "angeschlagen wird geflickt, ganz kaputt geht selten etwas");
     }
+
+    [Pruefung]
+    public static void Nach_einem_Raub_ist_die_Ausruestung_weg()
+    {
+        var p = Neu(leute: 20);
+        int a = p.Dazu("TEACHER", 500);
+        p.G.KaufeFehlendes(a, new[] { "seil" });
+        var f = p.K.Fahrten.Plane(new Fahrtplan("geld", Fahrtart.Tour, Eiger, "", a, new[] { a }, p.K.Heute.AddDays(1), 5)).Fahrt!;
+        Ist.Wahr(p.G.Ausruestung(a).Count > 0, "vorher hat er etwas");
+        p.K.Verteiler.Melde(new Zwischenfall(f, Zwischenfallart.Raub, Array.Empty<int>()));
+        Ist.Gleich(0, p.G.Ausruestung(a).Count, "danach nichts mehr (P76)");
+    }
 }

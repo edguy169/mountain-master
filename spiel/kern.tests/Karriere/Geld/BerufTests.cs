@@ -212,4 +212,14 @@ public static class BerufTests
         p.Bis(1964, 1, 3);
         Ist.Gleich(Berufe.Lehrer, p.G.Beruf(lehrer), "nach zwölf Monaten anerkannt");
     }
+
+    [Pruefung]
+    public static void Wer_als_Student_anfaengt_wird_irgendwann_fertig()
+    {
+        var p = Neu(leute: 10);
+        int a = p.Dazu(Berufe.Student, 200, alter: 19);
+        Ist.Wahr(p.G.Beruf(a) == Berufe.Student && p.G.Ueberschuss(a) > -400, "er studiert und arbeitet nebenbei");
+        p.Bis(1966, 2, 1);
+        Ist.Gleich(Berufe.Lehrer, p.G.Beruf(a), "nach dem Studium");
+    }
 }
