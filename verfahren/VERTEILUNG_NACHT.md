@@ -247,7 +247,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 63.1 Steiner Alpen, 183 km²
 - [ ] 19.1 Hohe Tauern, Hochalmspitze, 113 km²
 - [ ] 35.1 Rätikon, 145 km²
-- [ ] 36.1 Silvretta, 113 km²
+- [x] 36.1 Silvretta, 113 km²
 - [ ] 3.6 Urner Alpen, Wendenstöcke, 575 km²
 - [ ] 31.1 Cottische Alpen, 342 km²
 - [x] 61.1 Hohe Tatra, 342 km²
