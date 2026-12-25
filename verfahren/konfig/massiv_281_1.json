@@ -1,0 +1,66 @@
+{
+ "nr": 229,
+ "name": "Ethiopian Highlands, Abuna Yosef",
+ "ordner": "massiv_229_ethiopian_highlands_abuna_yosef",
+ "stueck": "281.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  229
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32637,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  9,
+  10,
+  11
+ ],
+ "baumgrenze": 3200,
+ "schneegrenze": 9999,
+ "hauptwind_grad": 73,
+ "res": 5,
+ "bild_res": 10,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Basalt",
+  "fest": 1
+ },
+ "gipfel": [
+  {
+   "name": "Abuna Yosef",
+   "lat": 12.14196,
+   "lon": 39.18362,
+   "z": 4260,
+   "id": "OBJ_AFRICA_ETHIOPIAN_HIGHLANDS_ABUNA_YOSEF",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "gras_bis": 4500,
+ "schnee_ab": 9999,
+ "lawine_faktor": 0,
+ "offen_punkte": [
+  "Der Hochlandweg von Lalibela beginnt in der Karte erst am Südwestrand in einem Tal auf rund 3.280 m, die Stadt und Ad Medhane Alem liegen im Südwesten außerhalb.",
+  "Alle Wegpunkte der Routen sind geschätzt.",
+  "Baumgrenze (3.200 m, darüber kaum Bäume) und Obergrenze der Wiesen (4.500 m) sind geschätzt. Wiese und Geröll trennt das Programm nach dem Satellitenbild, Felder der Bauern sind nicht eigens eingetragen.",
+  "Schnee fällt dort selten und bleibt nicht liegen, deshalb gibt es keine Lawinen und kein Eis.",
+  "Für den nahen Rim Gedel nennen Touranbieter 4.284 m, das wäre höher als der Abuna Yosef. Später nachsehen."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}
