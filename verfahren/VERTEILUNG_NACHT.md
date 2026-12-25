@@ -384,7 +384,7 @@ Er steht im Auftrag des Auftraggebers. Als eine Zeile `Authorization: Bearer <Sc
 - [x] 259.1 Shakhdara Range, 155 km²
 - [x] 266.1 Trans-Alay Range, 113 km²
 - [x] 268.1 Yazgulem Range, 113 km²
-- [ ] 220.1 High Hindu Kush, Baba Tangi, 113 km²
+- [x] 220.1 High Hindu Kush, Baba Tangi, 113 km²
 - [ ] 219.1 High Hindu Kush, Noshaq, 1325 km² (Lagen berichtigt)
 - [ ] 221.1 Central Hindu Kush, Koh-i-Marchech, 560 km² (9 Berge in Nuristan, Lagen berichtigt)
 - [ ] 221.2 Central Hindu Kush, Mir Samir, 113 km² (am 24.12.2026 von 221.1 getrennt, liegt 87 km weiter südwestlich)

@@ -1,0 +1,163 @@
+{
+ "nr": 179,
+ "name": "High Hindu Kush, Baba Tangi",
+ "ordner": "massiv_179_high_hindu_kush_baba_tangi",
+ "stueck": "220.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  179
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32643,
+ "hoehen": [
+  "nasa_hma",
+  "copernicus"
+ ],
+ "rgi": 14,
+ "halbkugel": "N",
+ "baumgrenze": 3500,
+ "schneegrenze": 5000,
+ "hauptwind_grad": 260,
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Baba Tangi",
+   "lat": 36.8775,
+   "lon": 72.95889,
+   "z": 6516,
+   "id": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_BABA_TANGI",
+   "suche_m": 100
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "hma_kacheln": [
+  302,
+  301
+ ],
+ "luecke_glatt": [],
+ "zu_pruefen": [],
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "rgi_dazu": [
+  13
+ ],
+ "res": 5,
+ "bild_res": 10,
+ "gras_bis": 4300,
+ "hoehen_name": "NASA HMA 8 m (Kacheln 301, 302), Lücken Copernicus GLO-30",
+ "grenze_punkte": [
+  {
+   "name": "Wachan-Fluss West",
+   "lat": 36.95138,
+   "lon": 72.92356,
+   "art": "tal"
+  },
+  {
+   "name": "Wachan-Fluss Mitte",
+   "lat": 36.95018,
+   "lon": 72.96123,
+   "art": "tal"
+  },
+  {
+   "name": "Wachan-Fluss Ost",
+   "lat": 36.9528,
+   "lon": 73.02486,
+   "art": "tal"
+  },
+  {
+   "name": "Osttal",
+   "lat": 36.94049,
+   "lon": 73.03,
+   "art": "tal"
+  },
+  {
+   "name": "Osttal, Gletscher",
+   "lat": 36.89541,
+   "lon": 73.02055,
+   "art": "tal"
+  },
+  {
+   "name": "Ostgletscher oben",
+   "lat": 36.87367,
+   "lon": 73.01726,
+   "art": "tal"
+  },
+  {
+   "name": "Hauptkamm Ost",
+   "lat": 36.86054,
+   "lon": 73.01953,
+   "art": "pass"
+  },
+  {
+   "name": "Südosttal",
+   "lat": 36.83799,
+   "lon": 73.01433,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm Südost",
+   "lat": 36.83142,
+   "lon": 72.99233,
+   "art": "pass"
+  },
+  {
+   "name": "Südtal",
+   "lat": 36.82638,
+   "lon": 72.96934,
+   "art": "tal"
+  },
+  {
+   "name": "Südgletscher",
+   "lat": 36.84936,
+   "lon": 72.95427,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm Südwest",
+   "lat": 36.85985,
+   "lon": 72.93375,
+   "art": "pass"
+  },
+  {
+   "name": "Westgletscher oben",
+   "lat": 36.87735,
+   "lon": 72.91593,
+   "art": "tal"
+  },
+  {
+   "name": "Westtal",
+   "lat": 36.90132,
+   "lon": 72.91334,
+   "art": "tal"
+  },
+  {
+   "name": "Westtal unten",
+   "lat": 36.93094,
+   "lon": 72.92412,
+   "art": "tal"
+  }
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Die NASA-Messung mit 8 m deckt nur rund 28 Prozent der Karte, der Rest ist Copernicus mit 30 m. Grate und Wände sind dadurch weicher als in Wirklichkeit.",
+  "Baba Tangi ist um 57 m auf 6.516 m angehoben, die höchste Stelle liegt 75 m neben dem Punkt der Landkarte.",
+  "Beide Linien hat das Programm nach der Recherche gelegt, sie sind geschätzt. Das Basislager steht auf dem Hang über dem Kezget-Tal statt im Talgrund.",
+  "Die Grenze läuft durch Täler und Gletscher und quert drei Kämme an tiefen Stellen (4.977, 5.309 und 5.460 m).",
+  "Gestein Gneis, Schneegrenze 5.000 m, Baumgrenze 3.500 m und Wiese bis 4.300 m sind geschätzt, nicht nachgeschlagen."
+ ]
+}
