@@ -196,6 +196,8 @@ public sealed partial class Geldregeln
         for (int i = 1; i < jahre.Length; i++) if (jahr <= jahre[i]) return werte[i - 1] + (werte[i] - werte[i - 1]) * (jahr - jahre[i - 1]) / (jahre[i] - jahre[i - 1]);
         return werte[^1];
     }
+    /// <summary>Ein Preis aus der Tabelle Werte nach Jahr, der in Stufen springt (P80).</summary>
+    public double InStufen(string preis, int jahr) => InStufen(_jahre, Reihe(D.GetProperty("fahrt").GetProperty(preis)), jahr);
     internal static double InStufen(int[] jahre, double[] werte, int jahr) => werte[Math.Max(0, Array.FindLastIndex(jahre, j => j <= jahr))];
 
     /// <summary>ANNAHME: Die Sommerferien gehen vom 11. Juli bis 31. August, im Süden ein halbes Jahr später (P79: rund sechs Wochen, P218: ab September wieder im Dienst).</summary>

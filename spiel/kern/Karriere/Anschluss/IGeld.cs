@@ -45,6 +45,52 @@ public enum Versicherungsnein : byte { Keins, ZuGefaehrlich, OhneSeil, Kriegsgeb
 /// <param name="ImMonat">M je Person und Monat (P151).</param>
 public sealed record Versicherungsauskunft(Versicherungsnein Nein, int ImMonat, double Risiko);
 
+/// <summary>Etwas, das man kaufen kann (P139, P141).</summary>
+/// <param name="Teil">Kennung des Teils, etwa seil.</param>
+/// <param name="Modell">Kennung des Modells wie in daten/ausruestung.json.</param>
+/// <param name="Gebraucht">Angeschlagen, lässt sich weder flicken noch verkaufen.</param>
+/// <param name="Fracht">M für die Fracht, wenn es bestellt werden muss.</param>
+/// <param name="Tage">So lange ist es unterwegs.</param>
+public sealed record Marktangebot(string Teil, string Modell, int Preis, bool Gebraucht, int Fracht = 0, int Tage = 0) { public int Zusammen => Preis + Fracht; }
+
+/// <summary>Ein Stück, das jemandem gehört. Dasselbe Stück bleibt dasselbe Stück (P31).</summary>
+/// <param name="ZuAlt">Es ist zu alt oder gebraucht gekauft und lässt sich nicht mehr flicken.</param>
+/// <param name="Verkaufswert">0, wenn es niemand nimmt.</param>
+public sealed record Ausruestungsstueck(string Teil, string Modell, Bewegung.Geraetezustand Zustand, int GekauftJahr, bool ZuAlt, int Verkaufswert);
+
+/// <summary>Was jemand antwortet, den man nach einem Bild fragt (P223).</summary>
+public enum Bildantwort : byte { Ja, HatKeins, MagNicht, HatSelbstEtwasVor }
+
+/// <summary>Wer mitfährt, zahlt eine von fünf Arten (P149).</summary>
+public enum Beitragsart : byte
+{
+    /// <summary>Die Gesamtkosten durch alle geteilt.</summary>
+    Geteilt,
+    /// <summary>Nichts.</summary>
+    Eingeladen,
+    /// <summary>Nur, was er extra kostet.</summary>
+    Selbstkosten,
+    /// <summary>Selbstkosten und dazu, was in der Kasse fehlt.</summary>
+    Gast,
+    /// <summary>Zahlt nichts und bekommt Geld.</summary>
+    Pro,
+}
+
+/// <summary>Wer die Geschichte einer Tour vermarkten darf (P53, P294).</summary>
+public enum Rechtestufe : byte { JederAlles, ErstDerLeiter, AllesDemLeiter }
+
+/// <param name="Betrag">M für das ganze Team.</param>
+public sealed record Kostenposten(Zahlgrund Was, int Betrag);
+/// <summary>Was eine Fahrt kostet, ohne die Reise jedes Einzelnen, die rechnet Thema 1.</summary>
+/// <param name="Selbstkosten">Was ein Teilnehmer extra kostet, also Essen, Verbrauchsmaterial und Fracht, ohne Anteil an Trägern und Seilen (P149).</param>
+public sealed record Fahrtkosten(IReadOnlyList<Kostenposten> Posten, int Selbstkosten) { public int Summe => Posten.Sum(p => p.Betrag); }
+
+/// <summary>Wie das Geld einer Expedition aufgeteilt wird (P149).</summary>
+/// <param name="JeZahler">Das zahlt jeder, der weder eingeladen noch Pro ist.</param>
+/// <param name="Gaeste">So viele Gäste braucht es, höchstens zwei.</param>
+/// <param name="JeGast">Das zahlt ein Gast über seine Selbstkosten hinaus.</param>
+public sealed record Aufteilung(int JeZahler, int Gaeste, int JeGast);
+
 /// <summary>Bekommt jemand in dieser Zeit frei, und was kostet es ihn (P79)?</summary>
 /// <param name="VerlorenerLohn">M für die Tage, die nicht bezahlt sind.</param>
 /// <param name="Kuendigung">Er bekommt nur frei, wenn er kündigt.</param>
@@ -67,6 +113,10 @@ public interface IGeld
     Urlaubsauskunft Urlaub(int wer, DateOnly von, DateOnly bis);
     /// <summary>Hat er dieses Teil, heil und passend? Kennung wie in daten/ausruestung.json.</summary>
     bool Hat(int wer, string teil);
+    /// <summary>Was Material, Träger, Essen, Fracht und Genehmigung für diese Gruppe zusammen kosten.</summary>
+    Fahrtkosten Kosten(int leiter, string ziel, Fahrtart art, int leute, DateOnly abreise, int bergtage) => new(Array.Empty<Kostenposten>(), 0);
+    /// <summary>Könnte er diese Fahrt bezahlen, mit Reise, fehlender Ausrüstung und dem Kredit, den er sich dafür traut (P217, P220)?</summary>
+    bool KannBezahlen(int wer, string ziel, Fahrtart art, int leute, DateOnly abreise, int bergtage) => true;
     /// <summary>Was ihm für diese Art von Fahrt an Ausrüstung fehlt, in M.</summary>
     int FehlendeAusruestung(int wer, string ziel, Fahrtart art);
 
@@ -99,7 +149,44 @@ public interface IGeld
     /// <summary>Was eine Versicherung für diese Tour kosten würde (P151).</summary>
     Versicherungsauskunft Versicherung(int wer, string ziel, int schwersteStelle, bool allein, bool winter, DateOnly tag, bool ohneSeil = false) => new(Versicherungsnein.Keins, 10, 1);
 
+    // Ausrüstung (WM5.3)
+    /// <summary>Alles, was er hat.</summary>
+    IReadOnlyList<Ausruestungsstueck> Ausruestung(int wer) => Array.Empty<Ausruestungsstueck>();
+    /// <summary>Was es bei ihm zuhause zu kaufen gibt (P141), oder in dem Land, in dem er gerade ist.</summary>
+    IReadOnlyList<Marktangebot> Markt(int wer, string? land = null) => Array.Empty<Marktangebot>();
+    /// <summary>Was er aus dem nächsten Markt mit aktuellen Sachen bestellen kann.</summary>
+    IReadOnlyList<Marktangebot> Bestellbar(int wer, bool perSchiff) => Array.Empty<Marktangebot>();
+    /// <summary>Welche Teile man für diese Route braucht, so weit man das ohne Karte weiß. Ohne Route zählt der leichteste bekannte Weg.</summary>
+    IReadOnlyList<string> Braucht(int wer, string ziel, string route, Fahrtart art) => Array.Empty<string>();
+    /// <summary>Seine Sachen für den Berg (Anfrage 6), jedes Stück mit Zustand und Alter. Geliehenes vom Team kommt dazu, wenn jemand ein altes Teil übrig hat.</summary>
+    Bewegung.Ausstattung FuerDenBerg(int wer, IReadOnlyList<int>? team = null) => new();
+    /// <summary>Gibt es von dieser Bergseite ein Bild zu kaufen (P223)? Seiten sind nord, ost, sued und west.</summary>
+    bool GibtBild(string ziel, string seite) => false;
+    bool HatBild(int wer, string ziel, string seite) => false;
+    /// <summary>Hat er ein Buch über diesen Berg?</summary>
+    bool HatBuch(int wer, string ziel) => false;
+    /// <summary>Was dieser Mensch antworten würde, wenn man ihn nach einem Bild fragt.</summary>
+    Bildantwort FragtNachBild(int wer, int gefragt, string ziel, string seite) => Bildantwort.HatKeins;
+
     // ---- Bitten ----
+    /// <summary>Kauft oder bestellt ein Stück. Mit <paramref name="altesVerkaufen"/> geht das alte gleich weg. Gibt nein, wenn das Geld fehlt.</summary>
+    bool Kaufe(int wer, Marktangebot a, bool altesVerkaufen = false) => false;
+    /// <summary>Kauft das neueste Modell von allem, was von dieser Liste fehlt oder kaputt ist. Was es zuhause nicht gibt, wird bestellt. Gibt, was er nicht bezahlen konnte.</summary>
+    IReadOnlyList<string> KaufeFehlendes(int wer, IReadOnlyList<string> teile) => Array.Empty<string>();
+    bool Verkaufe(int wer, string teil) => false;
+    /// <summary>Aus angeschlagen wird wieder gut (P139).</summary>
+    bool Flicke(int wer, string teil) => false;
+    /// <summary>So kommen seine Sachen vom Berg zurück: Zustand übernehmen, Verlorenes und Kaputtes ist weg.</summary>
+    void NachDerTour(int wer, Bewegung.Ausstattung a) { }
+    /// <summary>Das Bild oder Buch kommt nach einer Woche mit der Post und meldet sich mit <see cref="PostVomBerg"/>.</summary>
+    bool BestelleBild(int wer, string ziel, string seite) => false;
+    bool BestelleBuch(int wer, string ziel) => false;
+    /// <summary>Schreibt jemandem und bittet um ein Bild. Sagt er ja, kommt es nach einer Woche.</summary>
+    Bildantwort BitteUmBild(int wer, int gefragt, string ziel, string seite) => Bildantwort.HatKeins;
+    /// <summary>Auf dieser Fahrt zahlt er so und nicht wie üblich geteilt (P149). Beim Pro ist <paramref name="betrag"/> sein Lohn, beim Gast, was er höchstens dazugibt.</summary>
+    void SetzeBeitrag(int fahrtNr, int wer, Beitragsart art, int betrag = 0) { }
+    /// <summary>Zusätzliche Kosten, die Thema 5 kennt, etwa Hochträger und Sauerstoff. Ersetzt, was für diesen Grund angenommen war.</summary>
+    void SetzeKosten(int fahrtNr, Zahlgrund was, int betrag) { }
     /// <summary>Zieht am selben Ort in eine andere Mietwohnung. Gibt nein, wenn es nicht geht, etwa ins Zelt mit Kindern oder fester Stelle.</summary>
     bool MieteWohnung(int wer, Wohnung w) => false;
     /// <summary>Kauft eine Wohnung oder ein Haus, höchstens 80 % davon auf Kredit über 25 Jahre (P138).</summary>
@@ -149,3 +236,12 @@ public sealed record Fehltage(int Wer, int Tage, Fehlfolge Folge) : Meldung;
 public sealed record Gefuehrt(int Wer, Fuehrung Fuehrung) : Meldung;
 /// <summary>Jemand wohnt jetzt anders, weil er wollte, musste oder konnte.</summary>
 public sealed record WohnungGewechselt(int Wer, Wohnung Alt, Wohnung Neu, bool Eigen, bool WegenSchulden) : Meldung;
+/// <summary>Seit heute gibt es ein neues Modell zu kaufen. Kommt immer in die News (P139, P327).</summary>
+public sealed record NeuesModell(string Teil, string Modell) : Meldung;
+/// <summary>Ein bestelltes Stück ist da.</summary>
+public sealed record PaketDa(int Wer, string Modell) : Meldung;
+/// <summary>Ein Bild oder Buch über einen Berg ist angekommen (P223).</summary>
+/// <param name="Seite">Leer bei einem Buch.</param>
+public sealed record PostVomBerg(int Wer, string Ziel, string Seite, int VonWem) : Meldung;
+/// <summary>Das Geld für eine geplante Fahrt reicht ihm nicht. Der Spieler hat bis zum Tag vor der Abreise Zeit, dann fährt er nicht mit.</summary>
+public sealed record GeldFehlt(int Wer, Fahrt Fahrt, int Betrag) : Meldung;
