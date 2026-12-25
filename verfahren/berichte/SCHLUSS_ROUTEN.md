@@ -12,6 +12,9 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 | [x] | massiv_02_rolwaling_cho_oyu | 72 | 0 | 0 | 0 | 1 | ja, ja |
 | [x] | massiv_12_dhaulagiri | 80 | 0 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_11_annapurna | 101 | 0 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_101_manaslu | 39 | 0 | 0 | 0 | 2 | ja, ja |
+| [x] | massiv_13_nanga_parbat | 29 | 12 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_95_kangchenjunga | 113 | 1 | 0 | 0 | 0 | ja, ja |
 
 ## Behalten wie vorher oder nachzusehen
 
@@ -181,3 +184,4 @@ Macht der Agent für Bilder und Lagen, 145 Karten, alle ohne Haken unten in der 
 - massiv_10_fitz_roy_cerro_torre, Escama del Dragón (Nordwand): schwerste Stelle wäre (8, 0) statt (8, 2), bleibt
 - massiv_10_fitz_roy_cerro_torre, Southern Cross (Westwand und Südwestwand): Pendel Pendel nicht eingesetzt, kein Platz auf rund 2600 m
 - massiv_10_fitz_roy_cerro_torre, Piola-Anker (Nordgrat): Pendel Pendel nicht eingesetzt, kein Platz auf rund 2395 m
+- massiv_95_kangchenjunga, Dome Kang über den Sattel zum Jongsang (2012): liefe im schweren Abschnitt über einen Weg, bleibt
