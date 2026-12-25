@@ -1985,12 +1985,7 @@
       "OBJ_EAST_ASIA_OCEANIA_JAPAN_AKA_DAKE",
       "NEU|Übrige Berge in Japan|Mizugaki"
      ],
-     "nachbarn": [
-      {
-       "stueck": "43.2",
-       "uebergang_m": null
-      }
-     ],
+     "nachbarn": [],
      "stand": "gebaut"
     },
     {
@@ -2011,12 +2006,7 @@
      "ziele": [
       "NEU|Ogawayama|Yaneiwa"
      ],
-     "nachbarn": [
-      {
-       "stueck": "43.1",
-       "uebergang_m": null
-      }
-     ],
+     "nachbarn": [],
      "stand": "gebaut"
     }
    ]
@@ -5845,12 +5835,7 @@
      "ziele": [
       "OBJ_NORTH_AMERICA_COLORADO_PLATEAU_CASTLE_VALLEY_CASTLETON_TOWER"
      ],
-     "nachbarn": [
-      {
-       "stueck": "173.2",
-       "uebergang_m": null
-      }
-     ],
+     "nachbarn": [],
      "stand": "gebaut"
     },
     {
@@ -5871,12 +5856,7 @@
      "ziele": [
       "OBJ_NORTH_AMERICA_COLORADO_PLATEAU_FISHER_TOWERS_THE_TITAN"
      ],
-     "nachbarn": [
-      {
-       "stueck": "173.1",
-       "uebergang_m": null
-      }
-     ],
+     "nachbarn": [],
      "stand": "gebaut"
     }
    ]
