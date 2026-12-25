@@ -14,6 +14,8 @@ Ein Lauf mit 12 Kletterern und 20 Hochträgern, Können 8 (`everest --zahl 1 --l
 - Die Obergrenze der Energie fällt im Schnitt auf 86 (Auszehrung, P60).
 - Basislager bis Lager 1 mit Last: Kletterer brauchen 25 bis 37 Energie, solide Hochträger 46 bis 75, einfache 140 bis 144. Letztere können also nie tragen. Sie haben Ausdauer 2,5.
 
+**Neu gemessen mit neuem Wetter und Kälte im Zelt (FIX-W, 25.12.2026, vor FIX-6):** 19 und 37 Leute mit Können 8 kommen in 83 % hinauf (altes Zelt 63 %), Tote je 100 Leute 0,9 statt 1,4, 80 statt 68 Lasten oben. 12 und 20 Leute weiter nur 7 %. Die Müdigkeit ist gleich geblieben (Energie ab Tag 16 rund 90, 85, 85). Die Kälte war also ein Teil des Problems beim großen Team, beim mittleren nicht. Einzelheiten in `BERICHT_FIX_W.md`.
+
 ## Wie es in echt war
 
 | Expedition | Beleg | Quelle |

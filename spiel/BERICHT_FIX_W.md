@@ -429,3 +429,7 @@ Reihenfolge je Feld: **gemessen / vorher / jetzt**, größte Abweichung zuerst. 
 | HOHE_TAUERN | 2970 | -9 / -11 / -11 | 4 / 4 / 4 | 2970 | 10 / 11 / 11 | 23 / 22 / 26 | 46 / 52 / 52 |
 | BERCHTESGADEN_ALPS | 2970 | -10 / -11 / -11 | 3 / 4 / 4 | 2970 | 10 / 11 / 11 | 23 / 26 / 26 | 60 / 52 / 52 |
 | TOTES_GEBIRGE | 2970 | -10 / -11 / -11 | 3 / 4 / 4 | 2970 | 10 / 11 / 11 | 23 / 28 / 26 | 59 / 52 / 52 |
+
+## Abnahme durch den Betreuer (25.12.2026)
+
+Angenommen. Fragen 2 bis 7 gelten wie vorgeschlagen, 2, 3 und 7 kommen nach der Pause. Frage 1: Der Fall mit zwei Tagen Sturm auf 8.300 m wird im Konzept geändert, mit Gas und Essen erfriert man im Zelt nicht. Ob im Zelt über 7.000 m ohne Gas und Essen eine kältere Zeile zählt (K2 1986), entscheidet der Auftraggeber.
