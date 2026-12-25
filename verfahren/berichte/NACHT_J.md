@@ -35,10 +35,27 @@ Begonnen am 24.12.2026 um 22:20 Uhr. 27 Karten, je Karte ein eigener Agent, drei
 
 - Acht Karten sind noch einmal gebaut (Version 2), weil das Gestein dort fester oder brüchiger eingetragen war als in der Recherche: 69.1, 60.1, 169.1, 90.1, 141.1, 154.1, 150.1, 167.1. Beide Prüfungen sagen überall wieder ja. Die Zahlen oben sind die neuen.
 - Alle Karten der Liste und die zwei alten sind mit den zwei neuen Zusatzprüfungen nachgesehen (Routen durch Wasser, still herausgefallene Routen).
+- Fünf Karten sind deswegen noch einmal gebaut (Version 2). In 89.1, 148.1 und 151.1 lief je eine Route durch einen See, sie geht jetzt am Ufer entlang. In 57.1 ist die Route am Loch Etchachan besser gelegt. In 58.1 war die Westkante der Nadel (West Ridge / Short Side) still herausgefallen und ist wieder da. Was jetzt noch Wasser berührt, sind je Route höchstens vier Felder, nach der Prüfung einzelne Bäche oder nicht genauer nachgesehen (58.1 Southeast Ridge, Southwest Ridge, Pinnacle Ridge, 148.1 aus dem Lyngsdalen).
+| 59.1 Lake District | 195 km² | 34.719 | 24, 6 | 9,2 | ja, ja | 0 | Höhen nur 30 m, der englische Höhendienst sperrt uns wegen zu vieler Anfragen. Pillar Rock und Napes Needle nachgeformt |
 
 ## Hängt
 
 Bisher nichts.
+
+## Später nachsehen
+
+Diese Lagen sind geschätzt, ohne Suche im Netz ging es nicht genauer.
+
+- 153.1 Mulhacén, Refugio de la Caldera
+- 69.1 Picos, Westwand am Torre Cerredo
+- 90.1 Romsdal, Baltica an der Trollwand
+- 151.1 Kebnekaise, Durlings led
+- Calanques, in En-Vau die Routen Saphir und Pouce
+- 157.1 Chibinen, beide Routen. Der Gipfel in der Kartenliste liegt 1,8 km daneben, die Karte steht richtig
+- 58.1 Cuillin, der leichteste Weg erreicht die Nadel über die Nordseite statt über den Ostgrat, weil sie nur wenige Felder hat
+- **59.1 Lake District neu bauen, sobald der englische Höhendienst wieder antwortet.** Dann gibt es 1 m genaue Höhen, und vier Routen (Death Arete, Incubus, Welcome to the Cruel World, South-West Climb), die jetzt einer Nachbarroute folgen, bekommen eine eigene Linie
+- 56.1, 57.1 und 58.1 haben nur 30 m genaue Höhen, der Laserscan deckt sie nicht ab
+- Ohne Verlauf in der Recherche und deshalb nicht auf der Karte: St John's Head Original Route (167.1), Llardana-Wand (65.1), Weg der Erstbesteigung am Mallo Cuchillo (66.1)
 
 ## Alte Karten der Zeile (18.2 Großglockner, 18.1 Wildspitze)
 
@@ -51,6 +68,7 @@ In der Tabelle in `BP.md` stehen für beide keine Funde. Höhen nachgesehen, in 
 - Spanien kommt an der Grenze vor den alten französischen Höhen. Ein Stück wird nur noch als Vulkan angelegt, wenn alle Ziele Vulkangestein haben.
 
 ## Fragen mit Vorschlag
+- **Lake District.** Die Karte steht mit groben Höhen. Vorschlag: so benutzen und später einmal neu bauen, wenn der Dienst wieder antwortet.
 - **Riglos** hat 22 statt 113 km², die Grenze läuft durch die Täler rundherum. Vorschlag: so lassen.
 - **Ossau, Überschreitung der vier Gipfel** macht zwischen zwei Gipfeln einen Bogen über die Ostseite. Vorschlag: so lassen, der Verlauf ist geschätzt.
 - **Posets, Llardana-Wand** hat in der Recherche keinen Verlauf und fehlt deshalb in der Karte. Vorschlag: so lassen.

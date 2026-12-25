@@ -1,0 +1,297 @@
+{
+ "nr": 64,
+ "name": "Lake District",
+ "ordner": "massiv_64_lake_district",
+ "stueck": "59.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  64,
+  65
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32630,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 500,
+ "schneegrenze": 1850,
+ "hauptwind_grad": 254,
+ "gestein": {
+  "standard": "Rhyolith",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Scafell",
+   "lat": 54.44751,
+   "lon": -3.224735,
+   "z": 964,
+   "id": "OBJ_EUROPE_LAKE_DISTRICT_SCAFELL",
+   "suche_m": 60
+  },
+  {
+   "name": "Pillar Rock",
+   "lat": 54.499887,
+   "lon": -3.280801,
+   "z": 780,
+   "id": "OBJ_EUROPE_LAKE_DISTRICT_PILLAR_ROCK",
+   "suche_m": 40,
+   "lage": "nach der Landkarte (OpenStreetMap)"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "gipfel_heben": true,
+ "tuerme": [
+  {
+   "name": "Pillar Rock, High Man",
+   "lat": 54.499887,
+   "lon": -3.280801,
+   "z": 780,
+   "flanke": 75,
+   "grat_m": 20,
+   "grat_grad": 0
+  },
+  {
+   "name": "Pillar Rock, Low Man",
+   "lat": 54.50022,
+   "lon": -3.28085,
+   "z": 753,
+   "flanke": 72,
+   "grat_m": 30,
+   "grat_grad": 0
+  },
+  {
+   "name": "Napes Needle",
+   "lat": 54.478721,
+   "lon": -3.221502,
+   "z": 644,
+   "flanke": 78,
+   "grat_m": 0,
+   "grat_grad": 0
+  }
+ ],
+ "grenze_punkte": [
+  {
+   "name": "Ennerdale Water Ost",
+   "lat": 54.515,
+   "lon": -3.3504,
+   "art": "tal"
+  },
+  {
+   "name": "Liza",
+   "lat": 54.507,
+   "lon": -3.2734,
+   "art": "tal"
+  },
+  {
+   "name": "Black Sail Hut",
+   "lat": 54.4969,
+   "lon": -3.2314,
+   "art": "tal"
+  },
+  {
+   "name": "Sattel zum Gillercomb",
+   "lat": 54.4925,
+   "lon": -3.207,
+   "art": "pass"
+  },
+  {
+   "name": "Seathwaite",
+   "lat": 54.5016,
+   "lon": -3.1777,
+   "art": "tal"
+  },
+  {
+   "name": "Seatoller",
+   "lat": 54.5123,
+   "lon": -3.1647,
+   "art": "tal"
+  },
+  {
+   "name": "Rosthwaite",
+   "lat": 54.5231,
+   "lon": -3.1502,
+   "art": "tal"
+  },
+  {
+   "name": "Langstrath",
+   "lat": 54.4831,
+   "lon": -3.1397,
+   "art": "tal"
+  },
+  {
+   "name": "Stake Pass",
+   "lat": 54.46809,
+   "lon": -3.13527,
+   "art": "pass"
+  },
+  {
+   "name": "Mickleden",
+   "lat": 54.4489,
+   "lon": -3.1255,
+   "art": "tal"
+  },
+  {
+   "name": "Red Tarn",
+   "lat": 54.431,
+   "lon": -3.128,
+   "art": "pass"
+  },
+  {
+   "name": "Wrynose Pass",
+   "lat": 54.414256,
+   "lon": -3.116341,
+   "art": "pass"
+  },
+  {
+   "name": "Wrynose Bottom",
+   "lat": 54.4075,
+   "lon": -3.1555,
+   "art": "tal"
+  },
+  {
+   "name": "Hardknott Pass",
+   "lat": 54.403,
+   "lon": -3.185,
+   "art": "pass"
+  },
+  {
+   "name": "Brotherilkeld",
+   "lat": 54.4009,
+   "lon": -3.219,
+   "art": "tal"
+  },
+  {
+   "name": "Boot",
+   "lat": 54.3929,
+   "lon": -3.2743,
+   "art": "tal"
+  },
+  {
+   "name": "Eskdale Green",
+   "lat": 54.3879,
+   "lon": -3.3156,
+   "art": "tal"
+  },
+  {
+   "name": "Santon Bridge",
+   "lat": 54.4027,
+   "lon": -3.3704,
+   "art": "tal"
+  },
+  {
+   "name": "Nether Wasdale",
+   "lat": 54.4228,
+   "lon": -3.3483,
+   "art": "tal"
+  },
+  {
+   "name": "Bleng",
+   "lat": 54.4469,
+   "lon": -3.3647,
+   "art": "tal"
+  },
+  {
+   "name": "Bleng oben",
+   "lat": 54.4719,
+   "lon": -3.3412,
+   "art": "tal"
+  },
+  {
+   "name": "Sattel westlich Caw Fell",
+   "lat": 54.4895,
+   "lon": -3.355,
+   "art": "pass"
+  }
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "folgt_route": {
+  "ROUTE_PILLAR_ROCK_SOUTH_WEST_CLIMB": "ROUTE_PILLAR_ROCK_SPIRAL_GIRDLE",
+  "ROUTE_SCAFELL_INCUBUS": "ROUTE_SCAFELL_TALBOT_HORIZON",
+  "ROUTE_SCAFELL_DEATH_ARETE": "ROUTE_SCAFELL_TALBOT_HORIZON",
+  "ROUTE_SCAFELL_WELCOME_TO_THE_CRUEL_WORLD": "ROUTE_SCAFELL_RETURN_OF_THE_KING"
+ },
+ "offen_punkte": [
+  "Höhen nur 30 m, mit den 1-m-Höhen aus England neu bauen, sobald der Dienst wieder antwortet",
+  "Pillar Rock fehlte in den groben Höhen und ist als Turm nachgeformt (High Man 780 m, Low Man 753 m, Lage nach der Landkarte). Die Napes Needle ist als kleine Nadel eingesetzt, Lage und Höhe sind geschätzt. Sie hat in der Recherche keine Route.",
+  "Die gerechnete Grenze hatte 510 km². Sie ist jetzt von Hand durch die Täler gelegt, 195 km² statt 190 km² in der Liste.",
+  "Gestein Rhyolith, fest. Baumgrenze 500 m ist geschätzt, Gletscher gibt es keine.",
+  "Alle Linien sind geschätzt. Am Scafell liegen 16 Kletterrouten auf engem Raum, in den groben Höhen haben sie kaum Platz. Phoenix und Talbot Horizon sind von Hand gelegt.",
+  "Vier Routen haben keine eigene Linie und folgen einer Nachbarroute mit gleichem Wert im Fels. Death Arete und Incubus folgen Talbot Horizon, Welcome to the Cruel World folgt Return of the King, der South-West Climb am Pillar Rock folgt dem Spiral Girdle. Mit den genaueren Höhen trennen."
+ ],
+ "wegpunkte_neu": {
+  "ROUTE_SCAFELL_PHOENIX_EAST_BUTTRESS": {
+   "punkte": [
+    [
+     "Einstieg am Fuss der Rampe",
+     54.449952,
+     -3.219037,
+     784
+    ],
+    [
+     "Ende der Rampe",
+     54.449952,
+     -3.219191,
+     796
+    ],
+    [
+     "Stand auf der oberen Rampe",
+     54.449951,
+     -3.219577,
+     833
+    ],
+    [
+     "Ausstieg Phoenix",
+     54.44995,
+     -3.219885,
+     864
+    ]
+   ],
+   "enden": [
+    796,
+    833
+   ]
+  },
+  "ROUTE_SCAFELL_TALBOT_HORIZON": {
+   "punkte": [
+    [
+     "Einstieg an der Platte",
+     54.450356,
+     -3.219425,
+     812
+    ],
+    [
+     "Lockerer Block unter dem kleinen Dach",
+     54.450355,
+     -3.219733,
+     833
+    ],
+    [
+     "Ausstieg Talbot Horizon",
+     54.450309,
+     -3.220119,
+     862
+    ]
+   ],
+   "enden": [
+    833
+   ]
+  }
+ },
+ "wegpunkte_grund": "Die gerechneten Linien liefen quer durch den East Buttress. Nach der Reihenfolge der Recherche und dem Gelände geschätzt"
+}
