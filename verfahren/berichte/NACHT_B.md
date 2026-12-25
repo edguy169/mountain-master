@@ -22,6 +22,7 @@ Chat Südpol und Abenteuerkarten. Alle Karten nur mit `verfahren/programm/` geba
 | 46.1 Rishiri | 27.350 | 7, dazu 2 Verweise | 6,7 | ja, ja | Alle Linien vom Programm gelegt, Start der Wege oberhalb der Orte |
 | 274.1 Mount Erebus | 21.378 | 4, dazu 2 Verweise | 8,1 | ja, ja | Gipfel auf die höchste Stelle des Kraterrands gesetzt, Höhen dort 22 m zu hoch und auf 3794 m gebracht. Meereis vor den beiden Kaps ist mit drin |
 | 296.1 Toussidé | 13.839 | 1, dazu 2 Verweise | 4,8 | ja, ja | Mit der Caldera Trou au Natron. Die Salzkruste darin steht als Wasser in der Karte, in Wahrheit ist sie meist trocken |
+| 295.1 Emi Koussi | 25.519 | 2, dazu 2 Verweise | 7,4 | ja, ja | Mit der ganzen Caldera, 435 km² statt 113 |
 <!-- neue Zeile hier -->
 
 ## Hängt

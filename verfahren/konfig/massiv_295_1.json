@@ -1,0 +1,402 @@
+{
+ "nr": 241,
+ "name": "Tibesti, Emi Koussi",
+ "ordner": "massiv_241_tibesti_emi_koussi",
+ "stueck": "295.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  241
+ ],
+ "landschaft": [
+  "grob",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32634,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 16,
+ "halbkugel": "N",
+ "bild_monate": [
+  12,
+  1,
+  2
+ ],
+ "baumgrenze": 9999,
+ "schneegrenze": 9999,
+ "hauptwind_grad": 271,
+ "gestein": {
+  "standard": "Basalt",
+  "fest": 2,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Emi Koussi",
+   "lat": 19.7939,
+   "lon": 18.5522,
+   "z": 3415,
+   "id": "OBJ_AFRICA_SAHARA_EMI_KOUSSI",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "wueste": true,
+ "res": 10,
+ "bild_res": 20,
+ "vulkan": {
+  "asche_bis": 38,
+  "lava_ab": 28,
+  "lava_hoch": 3.0,
+  "gras_bis": 0,
+  "eis_heute": false
+ },
+ "grob_rand": [
+  0.2,
+  0.25,
+  0.25,
+  0.25
+ ],
+ "offen_punkte": [
+  "Gestein: Basalt und verwandte Laven, brüchig, dazu Asche, Sand und Schutt. Art und Festigkeit geschätzt, nicht nachgeschlagen.",
+  "Wüste: kein Wald, keine Wiese, kein Eis. Der Boden ist als Wüstenboden mit Vulkanasche und Lava gerechnet.",
+  "Höhen nur aus dem 30-m-Modell (Copernicus), feine Formen am Kraterrand fehlen.",
+  "Alle Routen hat das Programm selbst gelegt, die Lagen der Zwischenpunkte bleiben geschätzt.",
+  "Gipfelhöhe: Das Höhenmodell zeigt am Südrand der Caldera 3445 m, amtlich sind 3415 m.",
+  "Pass in den Krater: in der Recherche 3000 m, im Gelände an der Stelle 3236 m. Lage geschätzt.",
+  "Grenze von Hand gesetzt (grenze_punkte): Die ganze Caldera ist drin, neben den Routen bleiben überall mehrere Kilometer Platz. Der Schild des Emi Koussi ist viel größer als die Karte."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "grenze_punkte": [
+  {
+   "name": "Rand 1",
+   "lat": 19.62592,
+   "lon": 18.55166,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 2",
+   "lat": 19.62989,
+   "lon": 18.53301,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 3",
+   "lat": 19.64227,
+   "lon": 18.51918,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 4",
+   "lat": 19.65981,
+   "lon": 18.51388,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 5",
+   "lat": 19.67798,
+   "lon": 18.51551,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 6",
+   "lat": 19.69615,
+   "lon": 18.51704,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 7",
+   "lat": 19.71431,
+   "lon": 18.51732,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 8",
+   "lat": 19.73244,
+   "lon": 18.51608,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 9",
+   "lat": 19.75064,
+   "lon": 18.51428,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 10",
+   "lat": 19.76868,
+   "lon": 18.51142,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 11",
+   "lat": 19.78055,
+   "lon": 18.49722,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 12",
+   "lat": 19.788,
+   "lon": 18.47964,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 13",
+   "lat": 19.79486,
+   "lon": 18.46179,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 14",
+   "lat": 19.80247,
+   "lon": 18.44421,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 15",
+   "lat": 19.81,
+   "lon": 18.42663,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 16",
+   "lat": 19.81788,
+   "lon": 18.40907,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 17",
+   "lat": 19.82778,
+   "lon": 18.39314,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 18",
+   "lat": 19.83809,
+   "lon": 18.37722,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 19",
+   "lat": 19.84942,
+   "lon": 18.36215,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 20",
+   "lat": 19.86556,
+   "lon": 18.35358,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 21",
+   "lat": 19.88373,
+   "lon": 18.35493,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 22",
+   "lat": 19.89852,
+   "lon": 18.36581,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 23",
+   "lat": 19.90603,
+   "lon": 18.38326,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 24",
+   "lat": 19.90423,
+   "lon": 18.4022,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 25",
+   "lat": 19.89506,
+   "lon": 18.41895,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 26",
+   "lat": 19.8847,
+   "lon": 18.43487,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 27",
+   "lat": 19.87648,
+   "lon": 18.4519,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 28",
+   "lat": 19.87836,
+   "lon": 18.47048,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 29",
+   "lat": 19.89314,
+   "lon": 18.4813,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 30",
+   "lat": 19.90773,
+   "lon": 18.49264,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 31",
+   "lat": 19.91925,
+   "lon": 18.50756,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 32",
+   "lat": 19.92654,
+   "lon": 18.52522,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 33",
+   "lat": 19.92879,
+   "lon": 18.54445,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 34",
+   "lat": 19.92587,
+   "lon": 18.5634,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 35",
+   "lat": 19.91807,
+   "lon": 18.5807,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 36",
+   "lat": 19.9061,
+   "lon": 18.59531,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 37",
+   "lat": 19.89111,
+   "lon": 18.60632,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 38",
+   "lat": 19.8741,
+   "lon": 18.61335,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 39",
+   "lat": 19.85599,
+   "lon": 18.61612,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 40",
+   "lat": 19.83782,
+   "lon": 18.6148,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 41",
+   "lat": 19.82041,
+   "lon": 18.60919,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 42",
+   "lat": 19.80475,
+   "lon": 18.5996,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 43",
+   "lat": 19.78978,
+   "lon": 18.58838,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 44",
+   "lat": 19.77188,
+   "lon": 18.58637,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 45",
+   "lat": 19.75346,
+   "lon": 18.58709,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 46",
+   "lat": 19.73533,
+   "lon": 18.58871,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 47",
+   "lat": 19.7172,
+   "lon": 18.5904,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 48",
+   "lat": 19.69879,
+   "lon": 18.59091,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 49",
+   "lat": 19.68061,
+   "lon": 18.58881,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 50",
+   "lat": 19.66243,
+   "lon": 18.5868,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 51",
+   "lat": 19.64476,
+   "lon": 18.58226,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 52",
+   "lat": 19.63135,
+   "lon": 18.56959,
+   "art": "tal"
+  }
+ ]
+}
