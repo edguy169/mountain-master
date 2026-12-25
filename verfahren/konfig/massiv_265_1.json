@@ -1,0 +1,165 @@
+{
+ "nr": 213,
+ "name": "Rila",
+ "ordner": "massiv_213_rila",
+ "stueck": "265.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  213
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32634,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2000,
+ "schneegrenze": 3100,
+ "hauptwind_grad": 278,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Musala",
+   "lat": 42.17917,
+   "lon": 23.58528,
+   "z": 2925,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_RILA_MUSALA",
+   "suche_m": 150
+  },
+  {
+   "name": "Malyovitsa",
+   "lat": 42.173816,
+   "lon": 23.363023,
+   "z": 2729,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_RILA_MALYOVITSA",
+   "suche_m": 60
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "wegpunkte_berichtigt": {
+  "Maliovitsa-Hütte": [
+   42.188757,
+   23.374254,
+   1990
+  ],
+  "Musala-Hütte": [
+   42.19761,
+   23.5871,
+   2389
+  ],
+  "Hütte am Eissee (Everest 84)": [
+   42.183428,
+   23.588684,
+   2709
+  ],
+  "Deno": [
+   42.196753,
+   23.603186,
+   2790
+  ],
+  "Sattel mit der Sphinx": [
+   42.1908,
+   23.6001,
+   2680
+  ],
+  "Irechek": [
+   42.183925,
+   23.591825,
+   2852
+  ],
+  "Malka Musala": [
+   42.1802,
+   23.591376,
+   2902
+  ],
+  "Marishki Chal": [
+   42.154336,
+   23.593534,
+   2765
+  ],
+  "Maritsa-Hütte": [
+   42.190161,
+   23.640853,
+   1760
+  ],
+  "Grunchar-Hütte": [
+   42.121775,
+   23.593492,
+   2180
+  ],
+  "Bergstation Yastrebets": [
+   42.227045,
+   23.580867,
+   2369
+  ],
+  "Gipfel Malyovitsa": [
+   42.173816,
+   23.363023,
+   2729
+  ],
+  "Erster Balkon West": [
+   42.184597,
+   23.371695,
+   2100
+  ],
+  "Fuß des Nordwestgrats": [
+   42.175545,
+   23.360823,
+   2500
+  ]
+ },
+ "orte_korrektur": {
+  "Maliovitsa-Hütte": {
+   "lat": 42.188757,
+   "lon": 23.374254,
+   "z": 1990
+  },
+  "Musala-Hütte": {
+   "lat": 42.19761,
+   "lon": 23.5871,
+   "z": 2393
+  },
+  "Everest 84 am Eissee": {
+   "lat": 42.183428,
+   "lon": 23.588684,
+   "z": 2713
+  }
+ },
+ "wegpunkte_grund": "Lage nach OpenStreetMap",
+ "grob_rand": [
+  0.1,
+  0.1,
+  0.1,
+  0.1
+ ],
+ "offen_punkte": [
+  "Der Zustieg zum Nordwestgrat der Malyovitsa ist geschätzt, er folgt zuerst dem Hüttenweg im Maljowiza-Tal.",
+  "Später nachsehen: Die Nordostwand der Malyovitsa ist in den freien 30-m-Höhen zu flach und glatt, die sechs Wandrouten liegen eng beieinander und sind geschätzt.",
+  "Später nachsehen: Zavrachitsa und Damga sind nur geschätzt, sie passten in der Landkarte nicht zur Höhe der Recherche."
+ ]
+}

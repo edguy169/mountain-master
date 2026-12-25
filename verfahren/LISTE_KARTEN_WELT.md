@@ -228,7 +228,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 146.1 Southern Carpathians, Coștila | 1 | 113 | Copernicus 30 m |
 | [x] | 147.1 Southern Carpathians, Moldoveanu | 1 | 113 | Copernicus 30 m |
 | [x] | 258.1 Pirin | 2 | 178 | Copernicus 30 m |
-| [ ] | 265.1 Rila | 2 | 300 | Copernicus 30 m |
+| [x] | 265.1 Rila | 2 | 300 | Copernicus 30 m |
 | [x] | 264.1 Olympus Massif | 1 | 113 | Copernicus 30 m |
 
 ## W11 Pyrenäen, Spanien, Korsika, Provence, Atlas

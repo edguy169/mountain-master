@@ -254,7 +254,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 146.1 Southern Carpathians, Coștila, 113 km²
 - [x] 147.1 Southern Carpathians, Moldoveanu, 113 km²
 - [x] 258.1 Pirin, 178 km²
-- [ ] 265.1 Rila, 300 km²
+- [x] 265.1 Rila, 300 km²
 - [x] 264.1 Olympus Massif, 113 km²
 
 ## Liste J, Pyrenäen, Spanien, Korsika, Provence, Atlas, Großbritannien, Skandinavien

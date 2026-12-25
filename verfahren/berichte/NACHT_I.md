@@ -4,6 +4,7 @@ Begonnen am 24.12.2026 um 22:19 Uhr. Gebaut mit `verfahren/programm/`, je Karte 
 
 | Stück | Karte | Felder | Routen, dazu Verweise | MB | Beide Prüfungen | Falsche Routen, Hütten (berichtigt) | Höhen und Annahmen |
 |---|---|---|---|---|---|---|---|
+| 265.1 | Rila | 79.243 | 15, 4 | 22,6 | ja, ja | 1 Route mit Umweg, Gipfel Malyovitsa 122 m, 7 Hütten oder Punkte bis 2,7 km | Copernicus 30 m. 400 km², Grenze neu gerechnet, weil eine Hütte draußen lag. Nordostwand der Malyovitsa zu flach, Wandrouten eng beieinander |
 | 264.1 | Olymp | 32.035 | 5, 2 | 8,1 | ja, ja | 5 Routen neu gelegt, Gipfel 146 m, 3 Hütten bis 890 m, 2 Startpunkte bis 3 km | Copernicus 30 m, am Gipfel 148 m zu niedrig, Grat Skala bis Stefani nachgeformt. 98 km². Wand der Megala Kazania zu flach |
 | 3.6 | Urner Alpen | 336.276 | 63, 5 | 85,4 | ja, ja | 4 Routen, 2 Hütten (Albert-Heim 1,8 km, Salbit 704 m) | Schweiz. 631 km², schließt an Eiger (3.2) an. Leichtester Weg auf den Gross Wendenstock ganz geschätzt |
 | 258.1 | Pirin | 29.941 | 13, 4 | 8,7 | ja, ja | Gipfel Vihren 110 m, 2 Hütten oder Scharten bis 206 m, 1 Route auf falscher Seite, 3 Einstiege 1,6 km | Copernicus 30 m. 134 km². Nordwand des Vihren wegen der groben Höhen zu flach, die Wandrouten liegen eng beieinander |
