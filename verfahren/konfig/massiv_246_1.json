@@ -1,0 +1,84 @@
+{
+ "nr": 198,
+ "name": "Cordillera Occidental",
+ "ordner": "massiv_198_cordillera_occidental",
+ "stueck": "246.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  198
+ ],
+ "landschaft": [
+  "grob",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32719,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 16,
+ "halbkugel": "S",
+ "bild_monate": [
+  5,
+  6,
+  7,
+  8
+ ],
+ "baumgrenze": 3900,
+ "schneegrenze": 5600,
+ "hauptwind_grad": 284,
+ "res": 5,
+ "bild_res": 10,
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 3,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Nevado Sajama",
+   "lat": -18.10806,
+   "lon": -68.88306,
+   "z": 6542,
+   "id": "OBJ_ANDES_CORDILLERA_OCCIDENTAL_NEVADO_SAJAMA",
+   "suche_m": 150
+  },
+  {
+   "name": "Parinacota",
+   "lat": -18.16575,
+   "lon": -69.14161,
+   "z": 6348,
+   "id": "OBJ_ANDES_CORDILLERA_OCCIDENTAL_PARINACOTA",
+   "suche_m": 150
+  },
+  {
+   "name": "Pomerape",
+   "lat": -18.12753,
+   "lon": -69.12939,
+   "z": 6282,
+   "id": "OBJ_ANDES_CORDILLERA_OCCIDENTAL_POMERAPE",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 4900,
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}
