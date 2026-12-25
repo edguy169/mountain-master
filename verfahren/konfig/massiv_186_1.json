@@ -1,0 +1,775 @@
+{
+ "nr": 151,
+ "name": "Hell’s Gate",
+ "ordner": "massiv_151_hells_gate",
+ "stueck": "186.1",
+ "art": "Klettergarten",
+ "welle": 3,
+ "landschaft": "klettergarten",
+ "epsg": 32737,
+ "halbkugel": "S",
+ "scan_quellen": [
+  "copernicus"
+ ],
+ "hoehen_name": "Copernicus DEM GLO-30 (30 m)",
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30 (30 m), frei auch für Verkauf, Nennung ESA und Copernicus"
+ ],
+ "hauptwind_grad": 124,
+ "baumgrenze": 3700,
+ "gestein": {
+  "standard": "Vulkangestein",
+  "fest": 0
+ },
+ "felsfarbe": [
+  0.66,
+  0.52,
+  0.42
+ ],
+ "gipfel": [
+  {
+   "id": "NEU|Hell’s Gate|Fischer’s Tower",
+   "name": "Fischer’s Tower",
+   "lat": -0.859536,
+   "lon": 36.362511,
+   "z": 1978
+  }
+ ],
+ "wege_zwischen": [],
+ "felsen": [
+  {
+   "kurz": "fischers_tower",
+   "name": "Fischer’s Tower",
+   "nullpunkt": [
+    206442,
+    9904894
+   ],
+   "umkreis_m": 90,
+   "recherche": "NEU_Hell’s Gate_Fischer’s Tower",
+   "netz_m": 0.5,
+   "feld_min_m": 6.3,
+   "breite_m": 8,
+   "hoehe_m": 10,
+   "tiefe": 9,
+   "absatz_m": 2,
+   "glatt": 2,
+   "mind_hoehe": 8,
+   "flanke": 2,
+   "fuss": [
+    [
+     8.39,
+     7.07
+    ],
+    [
+     6.39,
+     9.16
+    ],
+    [
+     4.03,
+     11.14
+    ],
+    [
+     1.08,
+     12.66
+    ],
+    [
+     -2.35,
+     13.18
+    ],
+    [
+     -5.8,
+     12.37
+    ],
+    [
+     -8.7,
+     10.32
+    ],
+    [
+     -10.71,
+     7.47
+    ],
+    [
+     -11.83,
+     4.28
+    ],
+    [
+     -12.22,
+     1.05
+    ],
+    [
+     -11.95,
+     -2.13
+    ],
+    [
+     -10.97,
+     -5.14
+    ],
+    [
+     -9.23,
+     -7.78
+    ],
+    [
+     -6.85,
+     -9.82
+    ],
+    [
+     -4.05,
+     -11.18
+    ],
+    [
+     -1.02,
+     -11.92
+    ],
+    [
+     2.16,
+     -12.1
+    ],
+    [
+     5.45,
+     -11.64
+    ],
+    [
+     8.67,
+     -10.29
+    ],
+    [
+     11.32,
+     -7.9
+    ],
+    [
+     12.87,
+     -4.66
+    ],
+    [
+     13.03,
+     -1.12
+    ],
+    [
+     11.99,
+     2.14
+    ],
+    [
+     10.29,
+     4.82
+    ]
+   ],
+   "oben": [
+    [
+     3.73,
+     3.14
+    ],
+    [
+     2.9,
+     4.16
+    ],
+    [
+     1.95,
+     5.4
+    ],
+    [
+     0.56,
+     6.58
+    ],
+    [
+     -1.28,
+     7.18
+    ],
+    [
+     -3.21,
+     6.85
+    ],
+    [
+     -4.77,
+     5.66
+    ],
+    [
+     -5.71,
+     3.98
+    ],
+    [
+     -6.1,
+     2.21
+    ],
+    [
+     -6.14,
+     0.53
+    ],
+    [
+     -5.94,
+     -1.06
+    ],
+    [
+     -5.44,
+     -2.55
+    ],
+    [
+     -4.57,
+     -3.85
+    ],
+    [
+     -3.36,
+     -4.82
+    ],
+    [
+     -1.97,
+     -5.44
+    ],
+    [
+     -0.5,
+     -5.84
+    ],
+    [
+     1.09,
+     -6.1
+    ],
+    [
+     2.87,
+     -6.12
+    ],
+    [
+     4.74,
+     -5.62
+    ],
+    [
+     6.32,
+     -4.41
+    ],
+    [
+     7.13,
+     -2.58
+    ],
+    [
+     6.95,
+     -0.59
+    ],
+    [
+     5.99,
+     1.07
+    ],
+    [
+     4.77,
+     2.23
+    ]
+   ],
+   "rund": true,
+   "suche": 6000,
+   "_kante_m": -0.6,
+   "_unterbau_m": 1.5,
+   "streifen": [
+    {
+     "name": "Nord",
+     "bei": [
+      4.68,
+      10.04
+     ],
+     "reihen": 5
+    },
+    {
+     "name": "NW",
+     "bei": [
+      -6.08,
+      11.92
+     ],
+     "reihen": 5
+    },
+    {
+     "name": "W",
+     "bei": [
+      -11.72,
+      2.49
+     ],
+     "reihen": 5
+    },
+    {
+     "name": "SW",
+     "bei": [
+      -9.17,
+      -7.17
+     ],
+     "reihen": 5
+    },
+    {
+     "name": "S",
+     "bei": [
+      -0.4,
+      -11.54
+     ],
+     "reihen": 5
+    },
+    {
+     "name": "SO",
+     "bei": [
+      10.3,
+      -8.65
+     ],
+     "reihen": 5
+    },
+    {
+     "name": "O",
+     "bei": [
+      11.37,
+      2.42
+     ],
+     "reihen": 5
+    }
+   ]
+  }
+ ],
+ "linien": {
+  "MM_NEU_FISCHERS_TOWER_NORMAL_ROUTE": {
+   "wand": "fischers_tower",
+   "bei": [
+    [
+     -10.2,
+     -8.0
+    ],
+    [
+     -7.2,
+     -6.0
+    ],
+    [
+     -4.1,
+     -4.0
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.55,
+    1
+   ],
+   "weiter": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "MM_NEU_FISCHERS_TOWER_WEST_RIB": {
+   "wand": "fischers_tower",
+   "bei": [
+    [
+     -10.2,
+     -8.0
+    ],
+    [
+     -9.8,
+     2.0
+    ],
+    [
+     -4.8,
+     2.0
+    ]
+   ],
+   "hoehen": [
+    0.0,
+    0.4,
+    1
+   ],
+   "weiter": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "MM_NEU_FISCHERS_TOWER_MAP_OF_AFRICA": {
+   "wand": "fischers_tower",
+   "bei": [
+    [
+     -12.9,
+     4.0
+    ],
+    [
+     -10.0,
+     2.0
+    ],
+    [
+     -8.8,
+     2.0
+    ],
+    [
+     -4.8,
+     2.0
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.37,
+    0.62,
+    1
+   ],
+   "weiter": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "MM_NEU_FISCHERS_TOWER_THE_REPLACEMENT": {
+   "wand": "fischers_tower",
+   "bei": [
+    [
+     -5.8,
+     14.0
+    ],
+    [
+     -5.7,
+     10.0
+    ],
+    [
+     3.6,
+     8.0
+    ],
+    [
+     1.3,
+     4.0
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.12,
+    0.4,
+    1
+   ],
+   "weiter": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "MM_NEU_FISCHERS_TOWER_EAST_RIB": {
+   "wand": "fischers_tower",
+   "bei": [
+    [
+     12.5,
+     2.0
+    ],
+    [
+     8.7,
+     2.0
+    ],
+    [
+     4.2,
+     0.0
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.48,
+    1
+   ],
+   "weiter": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "MM_NEU_FISCHERS_TOWER_RECOMPENSE": {
+   "wand": "fischers_tower",
+   "bei": [
+    [
+     11.4,
+     -10.0
+    ],
+    [
+     8.2,
+     -6.0
+    ],
+    [
+     4.7,
+     -4.0
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.48,
+    1
+   ],
+   "weiter": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "MM_NEU_FISCHERS_TOWER_SOUTH_GROOVE": {
+   "wand": "fischers_tower",
+   "bei": [
+    [
+     -10.2,
+     -8.0
+    ],
+    [
+     0.2,
+     -8.0
+    ],
+    [
+     -4.1,
+     -4.0
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    1
+   ],
+   "weiter": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "MM_NEU_FISCHERS_TOWER_THE_GROOVE": {
+   "wand": "fischers_tower",
+   "bei": [
+    [
+     -0.3,
+     -12.0
+    ],
+    [
+     -0.2,
+     -8.0
+    ],
+    [
+     0.2,
+     -4.0
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.6,
+    1
+   ],
+   "weiter": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "MM_NEU_FISCHERS_TOWER_COMPENSATION": {
+   "wand": "fischers_tower",
+   "bei": [
+    [
+     12.5,
+     2.0
+    ],
+    [
+     8.3,
+     -8.0
+    ],
+    [
+     4.7,
+     -4.0
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.45,
+    1
+   ],
+   "weiter": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "MM_NEU_FISCHERS_TOWER_CRESCENT_MOON": {
+   "wand": "fischers_tower",
+   "bei": [
+    [
+     -5.8,
+     14.0
+    ],
+    [
+     -4.5,
+     10.0
+    ],
+    [
+     -4.4,
+     8.0
+    ],
+    [
+     -2.5,
+     4.0
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.42,
+    0.6,
+    1
+   ],
+   "weiter": [
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "MM_NEU_FISCHERS_TOWER_LEICHTESTER_WEG": "folgt:MM_NEU_FISCHERS_TOWER_NORMAL_ROUTE",
+  "MM_NEU_FISCHERS_TOWER_ABSTIEG": {
+   "wand": "fischers_tower",
+   "bei": [
+    [
+     5.2,
+     12.0
+    ],
+    [
+     3.1,
+     8.0
+    ],
+    [
+     1.3,
+     4.0
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    1
+   ],
+   "weiter": [
+    [
+     0,
+     0
+    ]
+   ]
+  }
+ },
+ "nachbau": [
+  {
+   "name": "Fischer's Tower",
+   "umriss": [
+    [
+     -0.8595357,
+     36.3626128
+    ],
+    [
+     -0.8595114,
+     36.3626014
+    ],
+    [
+     -0.859492,
+     36.3625866
+    ],
+    [
+     -0.8594751,
+     36.3625715
+    ],
+    [
+     -0.8594586,
+     36.3625555
+    ],
+    [
+     -0.859443,
+     36.3625361
+    ],
+    [
+     -0.8594321,
+     36.3625114
+    ],
+    [
+     -0.8594306,
+     36.3624835
+    ],
+    [
+     -0.8594405,
+     36.3624568
+    ],
+    [
+     -0.8594597,
+     36.3624359
+    ],
+    [
+     -0.8594841,
+     36.3624227
+    ],
+    [
+     -0.8595099,
+     36.3624163
+    ],
+    [
+     -0.8595356,
+     36.3624152
+    ],
+    [
+     -0.8595604,
+     36.3624192
+    ],
+    [
+     -0.8595835,
+     36.3624289
+    ],
+    [
+     -0.859603,
+     36.3624443
+    ],
+    [
+     -0.8596173,
+     36.3624644
+    ],
+    [
+     -0.8596263,
+     36.3624871
+    ],
+    [
+     -0.8596309,
+     36.3625112
+    ],
+    [
+     -0.8596313,
+     36.3625367
+    ],
+    [
+     -0.8596262,
+     36.3625631
+    ],
+    [
+     -0.8596131,
+     36.3625881
+    ],
+    [
+     -0.8595914,
+     36.3626071
+    ],
+    [
+     -0.8595638,
+     36.3626156
+    ]
+   ],
+   "hoehe_m": 40,
+   "steil_grad": 83,
+   "rau_m": 0.9,
+   "oben_m": 2.5,
+   "kuppe_m": 2,
+   "boden_m": 25
+  }
+ ],
+ "wueste": {
+  "fels_ab_m": 5,
+  "fels_ab_grad": 38
+ },
+ "griffe_passend": true,
+ "bild_monate": [
+  1,
+  2,
+  7,
+  8,
+  9
+ ],
+ "fels_im_bild": 0.8,
+ "offen_punkte": [
+  "Fischer’s Tower ist nachgebaut, einen Laserscan gibt es dort nicht. Grundriss (rund 22 m am Fuß) und Form sind geschätzt.",
+  "Die Höhe von rund 40 m kommt aus der Recherche, dort sind die Routen 37 bis 40 m lang. Ob der Turm vom Boden gemessen so hoch ist, bleibt offen.",
+  "Die Lage des Turms kommt aus OpenStreetMap, die Recherche lag 14 m daneben.",
+  "Alle Kletterlinien sind geschätzt. Belegt sind die Seiten für Normal Route, West Rib, Map of Africa, The Replacement, East Rib und Crescent Moon (Straßenseite, hier Nordwesten).",
+  "Für Recompense, Compensation und The Groove nennt die Recherche keine Seite, sie liegen hier im Südosten und Süden.",
+  "Der große Pfeiler Fischer’s Cliff im Westen ist nur als Ort eingetragen und nicht nachgebaut.",
+  "Das Gelände ringsum kommt aus groben Höhen mit 30 m."
+ ]
+}
