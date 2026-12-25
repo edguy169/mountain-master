@@ -1,0 +1,117 @@
+{
+ "nr": 167,
+ "name": "Masherbrum Mountains, K7",
+ "ordner": "massiv_167_masherbrum_mountains_k7",
+ "stueck": "2.3",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  167
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32643,
+ "hoehen": [
+  "nasa_hma"
+ ],
+ "rgi": 14,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 3500,
+ "schneegrenze": 5000,
+ "hauptwind_grad": 262,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": [],
+  "gebiete": [],
+  "text": "nach allgemeiner Kenntnis der Gegend"
+ },
+ "gipfel": [
+  {
+   "name": "K6",
+   "lat": 35.417816,
+   "lon": 76.552004,
+   "z": 7282,
+   "id": "OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_K6",
+   "suche_m": 300,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 67 m neben der Kartenliste"
+  },
+  {
+   "name": "K7",
+   "lat": 35.46173,
+   "lon": 76.57746,
+   "z": 6934,
+   "id": "OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_K7",
+   "suche_m": 300
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Höhen: High Mountain Asia 8-meter DEM Mosaics V1 (D. Shean, NASA NSIDC DAAC, 2017)",
+  "Höhen in den Lücken: Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Gletscher: Randolph Glacier Inventory (CC BY 4.0)",
+  "Fließgeschwindigkeit: NASA ITS_LIVE",
+  "Wind: NOAA/NCEP Reanalysis"
+ ],
+ "zu_pruefen": [],
+ "hma_kacheln": [
+  370,
+  371
+ ],
+ "hoehen_name": "NASA HMA 8 m (Kacheln 370, 371, 2002 bis 2016), Lücken Copernicus GLO-30, gerechnet auf 10 m",
+ "gras_bis": 4500,
+ "grob_rand": [
+  0.12,
+  0.14,
+  0.12,
+  0.14
+ ],
+ "ziel_nah_m": 2500,
+ "bild_teile": 6,
+ "bild_anzahl": 4,
+ "schnee_ab": 4400,
+ "wege_bis_z": 5000,
+ "einheit_klein_km2": 50,
+ "einheit_gross_km2": 170,
+ "offen_punkte": [
+  "**Lagen.** Die Routen hat das Programm auf Grate, Rinnen und Gletscher gelegt, sie sind geschätzt.",
+  "**Gestein.** Nach allgemeiner Kenntnis der Gegend."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "ohne_waende": [
+  {
+   "umriss": [
+    [
+     35.432382999999994,
+     76.64479899999999
+    ],
+    [
+     35.432382999999994,
+     76.649199
+    ],
+    [
+     35.435983,
+     76.649199
+    ],
+    [
+     35.435983,
+     76.64479899999999
+    ]
+   ],
+   "grund": "Niedrige Felsstufe am Ostrand, das Wandnetz ließ dort eine Lücke in der Höhe"
+  }
+ ]
+}
