@@ -95,7 +95,7 @@ public sealed class Tourverlauf
     /// <summary>Ordner der Gegend wie in massive/index.json.</summary>
     public required string Gegend { get; init; }
     public required DateOnly Beginn { get; init; }
-    /// <summary>Uhrzeit, zu der sie am Ausgangspunkt losgingen.</summary>
+    /// <summary>Uhrzeit, zu der sie am Ausgangspunkt losgehen wollten. Wann sie wirklich losgingen, sagt <see cref="Los"/>.</summary>
     public double BeginnUhr { get; init; }
     /// <summary>Feld, an dem sie losgehen (Basislager, Hütte, Zeltplatz).</summary>
     public required int Ausgangspunkt { get; init; }
@@ -109,6 +109,10 @@ public sealed class Tourverlauf
     public int? Zielgipfel { get; init; }
     public string? Ziellinie { get; set; }
 
+    /// <summary>So viele Tage haben sie vom Ausgangspunkt aus geschaut, statt loszugehen. In <see cref="Vorher"/> steht, was vor diesem Beginn schon vergangen ist, etwa bei einer Erkundung.</summary>
+    public int Geschaut { get; set; }
+    public (int Gewartet, int Erkundet) Vorher { get; init; }
+
     public List<Tourteilnehmer> Teilnehmer { get; } = new();
     public List<Tourstueck> Stuecke { get; } = new();
     public List<Gipfelgang> Gipfel { get; } = new();
@@ -121,7 +125,11 @@ public sealed class Tourverlauf
 
     // ---- Nachsehen --------------------------------------------------------------------------------------------------------------------------
 
-    /// <summary>Stunden seit dem Losgehen.</summary>
+    /// <summary>Wann sie wirklich losgingen. Wer unten wartet, ist noch nicht unterwegs. null, solange sie noch dort sind.</summary>
+    public (DateOnly Tag, double Uhr)? Los => Stuecke.Count == 0 ? null : (Stuecke[0].Tag, Stuecke[0].Uhr);
+    /// <summary>So viele Tage waren sie unten, bevor es losging: gewartet und erkundet, getrennt.</summary>
+    public (int Gewartet, int Erkundet) Unten(DateOnly heute) => (Vorher.Gewartet + Math.Max(0, (Los?.Tag ?? heute).DayNumber - Beginn.DayNumber - Geschaut), Vorher.Erkundet + Geschaut);
+    /// <summary>Stunden seit dem Beginn, an dem sie unten bereit waren.</summary>
     public double Seit(DateOnly tag, double uhr) => (tag.DayNumber - Beginn.DayNumber) * 24 + uhr - BeginnUhr;
     /// <summary>Der höchste Punkt, den jemand erreicht hat, null wenn er nicht losging.</summary>
     public double? HoechsterPunkt(int kletterer) { double? h = null; foreach (var s in Stuecke) if (Array.IndexOf(s.Leute, kletterer) >= 0) h = Math.Max(h ?? double.MinValue, s.HoechsterPunkt); return h; }
@@ -138,14 +146,14 @@ public sealed class Tourverlauf
     // ---- Spielstand -------------------------------------------------------------------------------------------------------------------------
 
     private sealed record Abbild(string Gegend, DateOnly Beginn, double BeginnUhr, int Ausgangspunkt, Expeditionsart Geplant, bool FreiGeplant, bool Expedition, int? Zielgipfel, string? Ziellinie,
-        List<Tourteilnehmer> Teilnehmer, List<Tourstueck> Stuecke, List<Gipfelgang> Gipfel, List<Tourvorfall> Vorfaelle, List<Tourrast> Rasten, DateOnly? EndeTag, double EndeUhr);
+        List<Tourteilnehmer> Teilnehmer, List<Tourstueck> Stuecke, List<Gipfelgang> Gipfel, List<Tourvorfall> Vorfaelle, List<Tourrast> Rasten, DateOnly? EndeTag, double EndeUhr, int Geschaut = 0, int VorherGewartet = 0, int VorherErkundet = 0);
 
-    public JsonObject Speichern() => JsonSerializer.SerializeToNode(new Abbild(Gegend, Beginn, BeginnUhr, Ausgangspunkt, Geplant, FreiGeplant, Expedition, Zielgipfel, Ziellinie, Teilnehmer, Stuecke, Gipfel, Vorfaelle, Rasten, Ende?.Tag, Ende?.Uhr ?? 0))!.AsObject();
+    public JsonObject Speichern() => JsonSerializer.SerializeToNode(new Abbild(Gegend, Beginn, BeginnUhr, Ausgangspunkt, Geplant, FreiGeplant, Expedition, Zielgipfel, Ziellinie, Teilnehmer, Stuecke, Gipfel, Vorfaelle, Rasten, Ende?.Tag, Ende?.Uhr ?? 0, Geschaut, Vorher.Gewartet, Vorher.Erkundet))!.AsObject();
 
     public static Tourverlauf Laden(JsonObject o)
     {
         var a = o.Deserialize<Abbild>() ?? throw new InvalidDataException("Tourverlauf leer");
-        var t = new Tourverlauf { Gegend = a.Gegend, Beginn = a.Beginn, BeginnUhr = a.BeginnUhr, Ausgangspunkt = a.Ausgangspunkt, Geplant = a.Geplant, FreiGeplant = a.FreiGeplant, Expedition = a.Expedition, Zielgipfel = a.Zielgipfel, Ziellinie = a.Ziellinie };
+        var t = new Tourverlauf { Gegend = a.Gegend, Beginn = a.Beginn, BeginnUhr = a.BeginnUhr, Ausgangspunkt = a.Ausgangspunkt, Geplant = a.Geplant, FreiGeplant = a.FreiGeplant, Expedition = a.Expedition, Zielgipfel = a.Zielgipfel, Ziellinie = a.Ziellinie, Geschaut = a.Geschaut, Vorher = (a.VorherGewartet, a.VorherErkundet) };
         t.Teilnehmer.AddRange(a.Teilnehmer); t.Stuecke.AddRange(a.Stuecke); t.Gipfel.AddRange(a.Gipfel); t.Vorfaelle.AddRange(a.Vorfaelle); t.Rasten.AddRange(a.Rasten);
         if (a.EndeTag is { } e) t.Ende = (e, a.EndeUhr);
         return t;

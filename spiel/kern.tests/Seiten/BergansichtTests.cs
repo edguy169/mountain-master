@@ -57,12 +57,13 @@ public static class BergansichtTests
     [Pruefung]
     public static void Eine_Linie_ziehen_Umweg_nehmen_fertig_machen_und_planen()
     {
-        using var b = new Betrachter(); b.Sende("ziel", "in_3d"); b.Oeffne("route"); var g = b.Kern.Gelaende!; var nose = g.Route("ROUTE_EL_CAPITAN_THE_NOSE")!.Felder;
+        // An der Salathé Wall kennt er Umwege, am Anfang der Nose auf der neuen Karte (25.12.2026) keinen
+        using var b = new Betrachter(); b.Sende("ziel", "in_3d"); b.Oeffne("route"); var g = b.Kern.Gelaende!; var felder = g.Route("ROUTE_EL_CAPITAN_SALATH_WALL")!.Felder;
         b.Sende("route", "zeichnen"); b.Oeffne("linie"); Ist.Wahr(b.Hole("linie", "werte")!["felder"]!.GetValue<string>() == "", "noch keine Linie");
-        b.Sende("berg3d", "feld", F(nose[0], "linie")); var bild = b.Hole("berg3d", "bild")!; Ist.Wahr(Felder(bild["ringe"]!).Contains(nose[1]), "nach dem ersten Feld haben die Nachbarn einen Ring");
-        b.Sende("berg3d", "strich", new() { ["seite"] = "linie", ["felder"] = new JsonArray(nose.Skip(1).Take(20).Where((_, i) => i is < 5 or > 8).Select(f => (JsonNode?)f).ToArray()) });
+        b.Sende("berg3d", "feld", F(felder[0], "linie")); var bild = b.Hole("berg3d", "bild")!; Ist.Wahr(Felder(bild["ringe"]!).Contains(felder[1]), "nach dem ersten Feld haben die Nachbarn einen Ring");
+        b.Sende("berg3d", "strich", new() { ["seite"] = "linie", ["felder"] = new JsonArray(felder.Skip(1).Take(20).Where((_, i) => i is < 5 or > 8).Select(f => (JsonNode?)f).ToArray()) });
         bild = b.Hole("berg3d", "bild")!; var linie = Felder(bild["linien"]!.AsArray().First(l => l!["art"]!.GetValue<string>() == "weg")!["felder"]!);
-        for (int i = 1; i < linie.Length; i++) Ist.Wahr(g.SindNachbarn(linie[i - 1], linie[i]), "die Kette hängt zusammen"); Ist.Wahr(bild["linien"]!.AsArray().Any(l => l!["art"]!.GetValue<string>() == "luecke"), "die Lücke ist markiert");
+        for (int i = 1; i < linie.Length; i++) Ist.Wahr(g.SindNachbarn(linie[i - 1], linie[i]) || g.PendelVon(linie[i - 1], linie[i]) is not null, "die Kette hängt zusammen"); Ist.Wahr(bild["linien"]!.AsArray().Any(l => l!["art"]!.GetValue<string>() == "luecke"), "die Lücke ist markiert");
         Ist.Wahr(bild["marken"]!.AsArray().Count > 0, "schwere Stellen sind markiert"); var w = b.Hole("linie", "werte")!; Ist.Wahr(w["grund"]!.GetValue<string>().Length > 0, "es steht dabei, dass sie nicht bis oben geht");
         bool umweg = false;
         for (int nr = 0; nr < bild["marken"]!.AsArray().Count && !umweg; nr++)
@@ -152,7 +153,7 @@ public static class BergansichtTests
         void Oeffne(string seite) { var u = Stopwatch.StartNew(); b.Sende(seite, "start_fragen"); b.Sende("berg3d", "offen", new() { ["seite"] = seite, ["ordner"] = b.Kern.Gelaende!.Ordner, ["stand"] = "" }); zeiten.Add(u.Elapsed.TotalSeconds); }
         Miss("route", "waehlen", new() { ["id"] = "ROUTE_EIGER_WEST_FLANK" }); Miss("route", "zeichnen"); Oeffne("linie");
         for (int i = 0; i < 6; i++) Miss("berg3d", "strich", new() { ["seite"] = "linie", ["felder"] = new JsonArray(nord.Skip(i * 10).Take(10).Where((_, n) => n % 3 != 1).Select(f => (JsonNode?)f).ToArray()) });
-        for (int i = 0; i < 3; i++) Miss("berg3d", "marke", new() { ["seite"] = "linie", ["nr"] = i }); Miss("linie", "zu_ende"); Miss("linie", "schritt_zurueck");
+        for (int i = 0; i < 3; i++) Miss("berg3d", "marke", new() { ["seite"] = "linie", ["nr"] = i }); Miss("linie", "zu_ende"); Miss("linie", "schritt_zurueck"); Miss("route", "vorschlagen"); Miss("route", "waehlen", new() { ["id"] = "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE" }); Miss("route", "vorschlagen");
         Ist.Gleich(vorher, Dateizugriff.Gelesen + Dateizugriff.Geschrieben, "nach dem Betreten wird keine Datei mehr angefasst (P324)"); Ist.Wahr(auf < Grenzen.GegendSekunden, $"der Eiger ist im Kern in {auf:0.0} s da"); Ist.Wahr(zeiten.Max() < Grenzen.KlickSekunden, $"jeder Klick unter 0,2 s, längster {zeiten.Max() * 1000:0} ms (Nummer {zeiten.IndexOf(zeiten.Max())})");
         Console.WriteLine($"       Eiger im Kern in {auf:0.0} s offen, {kb} KB an die Oberfläche, {zeiten.Count} Klicks, Mitte {zeiten.Order().ElementAt(zeiten.Count / 2) * 1000:0} ms, längster {zeiten.Max() * 1000:0} ms");
     }

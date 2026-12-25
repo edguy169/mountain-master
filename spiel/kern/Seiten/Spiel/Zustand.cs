@@ -84,6 +84,9 @@ public sealed class Tourstand
     public Abenteuerstandseite? Abenteuer { get; set; }
     /// <summary>Gerade läuft nur eine Erkundung, die eigentliche Tour kommt danach.</summary>
     public bool Erkundet { get; set; }
+    /// <summary>So viele Tage vergingen vor der Erkundung unten und mit ihr, für den Bericht.</summary>
+    public int TageGewartet { get; set; }
+    public int TageErkundet { get; set; }
     /// <summary>Die Nummer der eigenen Figur auf dieser Tour.</summary>
     public int Ich { get; set; }
     public List<int> Leute { get; set; } = new();

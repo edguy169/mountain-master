@@ -86,12 +86,12 @@ public sealed partial class Spielwerte
     /// <summary>Zu zweit zum besten Aussichtsplatz und zurück, als eigene kleine Tour. Die anderen warten.</summary>
     private string Erkunde()
     {
-        if (Aussichtspunkt is not { } platz || Gruppe is not { } g) return Seitennamen.Expedition; var ich = g.Leute.First(l => l.Nummer == _t.Ich); var mit = g.Lebende.Where(l => l != ich).MaxBy(l => l.Wer[Faehigkeit.Risiko])!; if (_kern.BeginneErkundung(new[] { ich, mit }, platz, g.Feld, g.Jetzt) is null) return Seitennamen.Expedition;
-        _kern.Bergtour!.Spielweise = Spielweise.BeiGefahr; _t.Erkundet = true; return GehLos();
+        if (Aussichtspunkt is not { } platz || Gruppe is not { } g) return Seitennamen.Expedition; var bisher = _kern.Bergtour!.Verlauf.Unten(Tourtag); var ich = g.Leute.First(l => l.Nummer == _t.Ich); var mit = g.Lebende.Where(l => l != ich).MaxBy(l => l.Wer[Faehigkeit.Risiko])!; if (_kern.BeginneErkundung(new[] { ich, mit }, platz, g.Feld, g.Jetzt) is null) return Seitennamen.Expedition;
+        _kern.Bergtour!.Spielweise = Spielweise.BeiGefahr; (_t.TageGewartet, _t.TageErkundet) = bisher; _t.Erkundet = true; return GehLos();
     }
     private string NachErkundung()
     {
-        _t.Tagebuch.AddRange(Szenentagebuch()); var ende = Tourtag.AddDays(1); bool lebe = !_kern.Koerper(_t.Ich).Tot, heil = Gruppe is { Stand: Gruppenstand.Unten }; if (!lebe || !heil) { _t.Erkundet = false; return Beende(); }
+        _t.Tagebuch.AddRange(Szenentagebuch()); var ende = Tourtag.AddDays(1); _t.TageErkundet += ende.DayNumber - _kern.Bergtour!.Verlauf.Beginn.DayNumber; bool lebe = !_kern.Koerper(_t.Ich).Tot, heil = Gruppe is { Stand: Gruppenstand.Unten }; if (!lebe || !heil) { _t.Erkundet = false; return Beende(); }
         _t.Erkundet = _t.Unterwegs = false; foreach (int n in _t.Leute.Where(n => _kern.Koerper(n).Tot).ToArray()) { int i = _z.Teams[0].Leute.IndexOf(n); _z.Teams[0].Leute.Remove(n); _z.Packliste!.RemoveAt(i); _z.GepacktFuer = Packschluessel; } StelleTour(ende, false); BisHeute(ende); return Seitennamen.Expedition;
     }
 

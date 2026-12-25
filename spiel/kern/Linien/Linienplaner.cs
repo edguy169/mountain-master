@@ -290,20 +290,20 @@ public sealed class Linienplaner
     {
         double erlaubt = _welt.Regeln.GrauHoechstens(_bild.Wer.Blick);
         var aus = new List<int[]>(); var gesehen = new List<HashSet<int>>();
-        _bild.OhneAufschlag();
+        _bild.OhneAufschlag(); var reihe = new Suchreihe(_bild, starts, ziele, darf);
         for (int versuch = 0; versuch < wieviele * 2 && aus.Count < wieviele; versuch++)
         {
             int[]? beste = null; double anteil = 0;
             foreach (int extra in new[] { 0, 1, 3, 10, 40 })
             {
-                var l = _bild.Suche(starts, ziele, new Bergbild.Suchart { Pendeln = true, GrauExtra = extra, Darf = darf });
+                var l = reihe.Suche(extra);
                 if (l is null || l.Length < 2) break;
                 double a = (double)l.Count(f => _bild.Grau[f]) / l.Length;
                 if (beste is null || a < anteil - .001) { beste = l; anteil = a; }
                 if (a <= erlaubt) break;
             }
             if (beste is null) break;
-            _bild.Verteuere(beste, _welt.Regeln.AndereLinieAufschlag);
+            reihe.Verteuere(beste, _welt.Regeln.AndereLinieAufschlag);
             if (gesehen.Any(o => beste.Count(o.Contains) > (1 - Regeln.NeuAb) * beste.Length)) continue;
             gesehen.Add(beste.ToHashSet());
             aus.Add(beste);

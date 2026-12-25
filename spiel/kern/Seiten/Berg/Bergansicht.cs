@@ -53,7 +53,7 @@ public sealed partial class Bergansicht
             _ = Task.Delay(4000).ContinueWith(_ => GC.Collect(2, GCCollectionMode.Forced, blocking: false));
         }
         if (!Passt(q)) _kern.BaueWelt(q.Jahr, q.Saat);
-        if (!ReferenceEquals(_welt, _kern.Welt)) { _welt = _kern.Welt; _bilder.Clear(); VergissLinie(); }
+        if (!ReferenceEquals(_welt, _kern.Welt)) { _welt = _kern.Welt; _bilder.Clear(); VergissLinie(); Planer.Bild.Bereite(); }
         _figur = Figur(q);
         ZeigeBilder(q);
         _stand++;

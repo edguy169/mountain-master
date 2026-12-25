@@ -25,11 +25,15 @@ public sealed class Bergbild
     private readonly Feldschaetzung _feld;
     private readonly Bewegungsregeln _r;
     private readonly byte[] _nurEis, _riss;
-    private readonly double[] _schwer, _gefahr, _weit;
+    private readonly double[] _schwer, _gefahr;
     private readonly double[] _mal;
     private readonly float[] _aufschlag;
     private readonly bool[] _grau, _zu, _mitHaken;
-    private readonly int[] _vor, _runde, _haufen, _platz, _sperre, _ziel;
+    private readonly int[] _sperre, _ziel;
+    private readonly Knoten[] _k;
+    private (double Weit, int Feld)[] _haufen;
+    /// <summary>Alles, was die Suche zu einem Feld braucht, liegt beieinander, sonst wartet sie vor allem auf den Speicher.</summary>
+    private struct Knoten { public double Weit, Mal; public int Vor, Runde, Platz; public bool Grau, Zu; }
     private readonly List<int> _teurer = new();
     private Dictionary<int, Pendel[]>? _pendel;
     private int _rundeNr, _sperreNr = 1, _zielNr, _laenge;
@@ -54,9 +58,9 @@ public sealed class Bergbild
         _nurEis = new byte[n]; _riss = new byte[n];
         var form = _g.Bausteine.Select(x => (byte)regeln.Sichern.RissOhneAngabe(x)).ToArray();
         for (int f = 0; f < n; f++) { _nurEis[f] = _g.Eis[f] > _g.Fels[f] ? (byte)1 : (byte)0; _riss[f] = _g.Haken[f] > 0 ? _g.Haken[f] : form[_g.Baustein[f]]; }
-        _schwer = new double[n]; _gefahr = new double[n]; _weit = new double[n]; _mal = new double[n]; _aufschlag = new float[n]; Array.Fill(_aufschlag, 1f);
+        _schwer = new double[n]; _gefahr = new double[n]; _mal = new double[n]; _aufschlag = new float[n]; Array.Fill(_aufschlag, 1f);
         _grau = new bool[n]; _zu = new bool[n]; _mitHaken = new bool[n];
-        _vor = new int[n]; _runde = new int[n]; _haufen = new int[n]; _platz = new int[n]; _sperre = new int[n]; _ziel = new int[n];
+        _k = new Knoten[n]; _haufen = new (double, int)[n]; _sperre = new int[n]; _ziel = new int[n];
     }
 
     private (int Fassung, int Tag)? _gelesen;
@@ -86,7 +90,7 @@ public sealed class Bergbild
                     m *= Math.Max(1, HakenStunden(riss) / (_r.KletterMinuten(Seilart.Gesichert, Ganz(_schwer[f])) / 60));     // so viel langsamer als frei
                 }
             }
-            _zu[f] = zu; _mitHaken[f] = haken; _mal[f] = m + gew * _gefahr[f];
+            _zu[f] = zu; _mitHaken[f] = haken; _mal[f] = m + gew * _gefahr[f]; ref var k = ref _k[f]; k.Mal = _mal[f] * _aufschlag[f]; k.Grau = _grau[f]; k.Zu = zu;
         }
         _gelesen = (karte.Fassung, tag);
         return this;
@@ -180,47 +184,50 @@ public sealed class Bergbild
 
     private double K(int f, Suchart a) => _mal[f] * _aufschlag[f] * (_grau[f] ? 1 + a.GrauExtra : 1) * (_zu[f] && a.ZuSchwerMal > 0 ? a.ZuSchwerMal : 1);
 
+    private static double K(in Knoten k, double grau, double zu) => k.Mal * (k.Grau ? grau : 1) * (k.Zu ? zu : 1);
+
     /// <summary>Diese Felder sind bis zum nächsten Aufruf gesperrt.</summary>
     public void Sperre(IEnumerable<int> felder) { _sperreNr++; foreach (int f in felder) _sperre[f] = _sperreNr; }
     /// <summary>Über diese Felder geht er beim nächsten Mal weniger gern, damit eine andere Linie herauskommt.</summary>
-    public void Verteuere(IEnumerable<int> felder, double mal) { foreach (int f in felder) { if (_aufschlag[f] == 1f) _teurer.Add(f); _aufschlag[f] = (float)(_aufschlag[f] * mal); } }
-    public void OhneAufschlag() { foreach (int f in _teurer) _aufschlag[f] = 1f; _teurer.Clear(); _sperreNr++; }
+    public void Verteuere(IEnumerable<int> felder, double mal) { foreach (int f in felder) { if (_aufschlag[f] == 1f) _teurer.Add(f); _aufschlag[f] = (float)(_aufschlag[f] * mal); _k[f].Mal = _mal[f] * _aufschlag[f]; } }
+    public void OhneAufschlag() { foreach (int f in _teurer) { _aufschlag[f] = 1f; _k[f].Mal = _mal[f]; } _teurer.Clear(); _sperreNr++; }
 
     /// <summary>Der günstigste Weg von einem der Startfelder zu einem der Ziele, null wenn es keinen gibt.</summary>
     public int[]? Suche(ReadOnlySpan<int> starts, ReadOnlySpan<int> ziele, Suchart art)
     {
         _rundeNr++; _zielNr++; _laenge = 0;
         foreach (int z in ziele) _ziel[z] = _zielNr;
-        foreach (int s in starts) Trage(s, 0, -1);
-        bool nieZuSchwer = art.ZuSchwerMal <= 0;
+        foreach (int s in starts) Trage(ref _k[s], s, 0, -1);
+        bool nieZuSchwer = art.ZuSchwerMal <= 0, nurBekanntes = art.NurBekanntes; double grau = 1 + art.GrauExtra, zuMal = nieZuSchwer ? 1 : art.ZuSchwerMal; var darf = art.Darf; int runde = _rundeNr;
+        var pendel = art.Pendeln ? _pendel ??= Pendelnetz.Von(_g, _r.Pendeln) : null; var (von, nachbar, stunden) = (_b.NachbarVon, _b.Nachbar, _b.Stunden);
         while (_laenge > 0)
         {
             int f = Naechstes();
-            double w = _weit[f];
+            ref var kf = ref _k[f]; double w = kf.Weit;
             if (w > art.HoechstensKosten) return null;
             if (_ziel[f] == _zielNr)
             {
                 int n = 1;
-                for (int x = f; _vor[x] >= 0; x = _vor[x]) n++;
+                for (int x = f; _k[x].Vor >= 0; x = _k[x].Vor) n++;
                 var weg = new int[n];
-                for (int x = f, i = n - 1; i >= 0; x = _vor[x], i--) weg[i] = x;
+                for (int x = f, i = n - 1; i >= 0; x = _k[x].Vor, i--) weg[i] = x;
                 return weg;
             }
-            double kf = K(f, art);
-            for (int s = _b.NachbarVon[f], e = _b.NachbarVon[f + 1]; s < e; s++)
+            double k1 = K(kf, grau, zuMal);
+            for (int s = von[f], e = von[f + 1]; s < e; s++)
             {
-                int g = _b.Nachbar[s];
-                if (_runde[g] == _rundeNr && _platz[g] < 0) continue;
-                if (_sperre[g] == _sperreNr || (nieZuSchwer && _zu[g]) || (art.NurBekanntes && _grau[g]) || (art.Darf is not null && !art.Darf(g))) continue;
-                Trage(g, w + _b.Stunden[s] * (kf + K(g, art)) / 2, f);
+                int g = nachbar[s]; ref var kg = ref _k[g];
+                if (kg.Runde == runde && kg.Platz < 0) continue;
+                if (_sperre[g] == _sperreNr || nieZuSchwer && kg.Zu || nurBekanntes && kg.Grau || darf is not null && !darf(g)) continue;
+                Trage(ref kg, g, w + stunden[s] * (k1 + K(kg, grau, zuMal)) / 2, f);
             }
             // Wohin er pendelt, das muss er gesehen haben
-            if (art.Pendeln && (_pendel ??= Pendelnetz.Von(_g, _r.Pendeln)).TryGetValue(f, out var drueben))
+            if (pendel is not null && pendel.TryGetValue(f, out var drueben))
                 foreach (var p in drueben)
                 {
-                    int g = p.Nach; if (_runde[g] == _rundeNr && _platz[g] < 0) continue;
-                    if (_sperre[g] == _sperreNr || _grau[g] || (nieZuSchwer && (_zu[g] || PendelDrueber(p) >= _w.ZuSchwerAb)) || (art.Darf is not null && !art.Darf(g))) continue;
-                    Trage(g, w + PendelKosten(p), f);
+                    int g = p.Nach; ref var kg = ref _k[g]; if (kg.Runde == runde && kg.Platz < 0) continue;
+                    if (_sperre[g] == _sperreNr || kg.Grau || nieZuSchwer && (kg.Zu || PendelDrueber(p) >= _w.ZuSchwerAb) || darf is not null && !darf(g)) continue;
+                    Trage(ref kg, g, w + PendelKosten(p), f);
                 }
         }
         return null;
@@ -237,53 +244,153 @@ public sealed class Bergbild
 
     /// <summary>Sucht alles, was er von dort erreicht. Danach sagt <see cref="WegZu"/> den günstigsten Weg zu jedem Feld, bis zur nächsten Suche.</summary>
     public void SucheAlles(ReadOnlySpan<int> starts, Suchart art) => Suche(starts, ReadOnlySpan<int>.Empty, art);     // ohne Ziel läuft sie durch, bis alles Erreichbare gefunden ist
-    public bool Erreicht(int f) => _runde[f] == _rundeNr && _platz[f] < 0;
+    public bool Erreicht(int f) => _k[f].Runde == _rundeNr && _k[f].Platz < 0;
     public int[]? WegZu(int f)
     {
         if (!Erreicht(f)) return null;
         var l = new List<int>();
-        for (int x = f; x >= 0; x = _vor[x]) l.Add(x);
+        for (int x = f; x >= 0; x = _k[x].Vor) l.Add(x);
         l.Reverse();
         return l.ToArray();
     }
 
-    private void Trage(int f, double weit, int vor)
+    private void Trage(ref Knoten k, int f, double weit, int vor)
     {
-        if (_runde[f] != _rundeNr) { _runde[f] = _rundeNr; _platz[f] = _laenge; _haufen[_laenge++] = f; _weit[f] = weit; _vor[f] = vor; Hoch(_platz[f]); }
-        else if (_platz[f] >= 0 && weit < _weit[f]) { _weit[f] = weit; _vor[f] = vor; Hoch(_platz[f]); }
+        if (k.Runde != _rundeNr) { k.Runde = _rundeNr; k.Platz = _laenge++; }
+        else if (k.Platz < 0 || !(weit < k.Weit)) return;
+        k.Weit = weit; k.Vor = vor; Hoch(k.Platz, weit, f);
     }
 
-    private void Hoch(int i)
+    // ---- Geleitete Suche für die Suchreihe ------------------------------------------------------------------------------------------------
+
+    /// <summary>Rechnet beim Betreten schon aus, was sonst die erste Suche aufhält.</summary>
+    public void Bereite()
     {
-        int f = _haufen[i];
+        _pendel ??= Pendelnetz.Von(_g, _r.Pendeln); _pendelHer ??= _pendel.Values.SelectMany(x => x).GroupBy(p => p.Nach).ToDictionary(x => x.Key, x => x.ToArray()); _hin ??= new double[_g.N]; _hinRunde ??= new int[_g.N];
+        if (_knapp is not null) return; var knapp = new List<(int, int, double)>(); var (von, nachbar, stunden) = (_b.NachbarVon, _b.Nachbar, _b.Stunden);
+        for (int f = 0; f < _g.N; f++) for (int s = von[f]; s < von[f + 1]; s++) if (stunden[s] < Luft * Geradeaus(f, nachbar[s])) knapp.Add((f, nachbar[s], stunden[s]));
+        _knapp = knapp.ToArray();
+    }
+
+    /// <summary>So viel von der geraden Strecke rechnet die erste Suche als Mindestes. Die Felder liegen selten näher beieinander, als ihre Mitten vermuten lassen, die wenigen stehen in _knapp.</summary>
+    private const double Luft = .9;
+    private (int Von, int Nach, double Stunden)[]? _knapp;
+    /// <summary>Stunden für den geraden Weg über leichtes Gelände, wie in Gelaende.BaueBerg ohne das Hinunter. Schneller geht es nirgends.</summary>
+    private double Geradeaus(int a, int b) { double x = _g.X[a] - _g.X[b], y = _g.Y[a] - _g.Y[b]; return Math.Max(0, _g.Z[b] - _g.Z[a]) / 350.0 + Math.Sqrt(x * x + y * y) / 3500; }
+
+    /// <summary>Was es von jedem Feld bis zum nächsten Ziel mindestens kostet, bevor jemand gesucht hat: der gerade Weg. Kein Schritt kommt dem Ziel näher, als er kostet, das braucht die geleitete Suche.</summary>
+    internal double[] Luftlinie(int[] ziele)
+    {
+        Bereite(); var h = new double[_g.N]; var (X, Y, Z) = (_g.X, _g.Y, _g.Z); double x0 = ziele.Min(z => X[z]), x1 = ziele.Max(z => X[z]), y0 = ziele.Min(z => Y[z]), y1 = ziele.Max(z => Y[z]), tief = ziele.Min(z => Z[z]);
+        // Bei mehreren Zielen bis zu dem Rechteck, in dem sie liegen, und bis zur Höhe des tiefsten
+        for (int f = 0; f < h.Length; f++) { double x = Math.Max(0, Math.Max(x0 - X[f], X[f] - x1)), y = Math.Max(0, Math.Max(y0 - Y[f], Y[f] - y1)); h[f] = Luft * (Math.Max(0, tief - Z[f]) / 350 + Math.Sqrt(x * x + y * y) / 3500); }
+        var offen = new Stack<int>(); foreach (var (a, b, std) in _knapp!) if (h[a] > std + h[b]) { h[a] = std + h[b]; offen.Push(a); }
+        while (offen.TryPop(out int f))
+        {
+            for (int s = _b.NachbarVon[f], e = _b.NachbarVon[f + 1]; s < e; s++) { int g = _b.Nachbar[s]; double neu = h[f] + _b.Stunden[s] + _g.SchrittHoehe[s] * Umgekehrt; if (h[g] > neu) { h[g] = neu; offen.Push(g); } }
+            if (_pendelHer!.TryGetValue(f, out var her)) foreach (var p in her) if (h[p.Von] > h[f] + _r.Pendeln.SuchStunden) { h[p.Von] = h[f] + _r.Pendeln.SuchStunden; offen.Push(p.Von); }
+        }
+        return h;
+    }
+    /// <summary>Je Meter Höhe so viele Stunden mehr, wenn man einen Schritt andersherum geht: aus hinauf wird hinunter.</summary>
+    private const double Umgekehrt = 1 / 900.0 - 1 / 350.0;
+
+    /// <summary>Etwas weniger als das Mindeste, damit das Runden nie einen besseren Weg verdeckt.</summary>
+    private const double Sicher = 1 - 1e-9;
+    /// <summary>Ab so vielen angesehenen Feldern behält die geleitete Suche ihre eigenen Messungen. Ausprobiert am Everest, K2, Manaslu und Minya Konka.</summary>
+    private const int VielAb = 20_000;
+    private Dictionary<int, Pendel[]>? _pendelHer;
+    private double[]? _hin; private int[]? _hinRunde; private readonly List<int> _fertig = new();
+
+    /// <summary>
+    /// Derselbe Weg wie mit <see cref="Suche"/> (mit Pendeln, Graues kostet mehr), aber zuerst wird dort gesucht, wo der ganze Weg am kürzesten werden kann. null, wenn es keinen gibt.
+    /// Mindestens sagt zu jedem Feld, was es bis dorthin mindestens kostet, von den Zielen oder von den Starts aus. Gesucht wird von der anderen Seite her. Danach ist Mindestens genauer: Wo sie war, kostet es bis dorthin so viel wie der ganze Weg ohne den Rest.
+    /// Hat sie viel angesehen, lohnt es sich, stattdessen das zu behalten, was sie dabei gemessen hat, dann gilt Mindestens ab jetzt von der anderen Seite.
+    /// </summary>
+    internal (int[]? Weg, double Kosten) SucheGeleitet(int[] starts, int[] ziele, double grauExtra, Func<int, bool>? darf, double[] mindestens, ref bool vonZielen, bool erste = false)
+    {
+        Bereite(); var (hin, hinRunde, her, hinaus) = (_hin!, _hinRunde!, _pendelHer!, _pendel!); bool vor = vonZielen;
+        int runde = ++_rundeNr; _zielNr++; _laenge = 0; _fertig.Clear(); double grau = 1 + grauExtra, kosten = -1; var (von, nachbar, stunden, hoch) = (_b.NachbarVon, _b.Nachbar, _b.Stunden, _g.SchrittHoehe);
+        double Noch(int f) => Math.Max(0, mindestens[f]) * Sicher;
+        bool Betretbar(int f) => !_k[f].Zu && (darf is null || darf(f)) || !vor && _ziel[f] == _zielNr;                  // wo er losgeht, steht er schon
+        foreach (int s in vor ? ziele : starts) _ziel[s] = _zielNr;
+        foreach (int z in vor ? starts : ziele) if (vor || Betretbar(z)) Nimm(ref _k[z], z, 0, -1, mindestens);
+        while (_laenge > 0)
+        {
+            int f = Naechstes(); ref var kf = ref _k[f]; double w = kf.Weit; hin[f] = w; hinRunde[f] = runde; _fertig.Add(f); if (_ziel[f] == _zielNr) { kosten = w; break; }
+            double k1 = K(kf, grau, 1);
+            for (int s = von[f], e = von[f + 1]; s < e; s++)
+            {
+                int g = nachbar[s]; ref var kg = ref _k[g]; if (kg.Runde == runde && kg.Platz < 0 || !Betretbar(g)) continue;
+                double std = stunden[s]; if (!vor) std += hoch[s] * Umgekehrt;
+                Nimm(ref kg, g, w + std * (k1 + K(kg, grau, 1)) / 2, f, mindestens);
+            }
+            if ((vor || !kf.Grau) && (vor ? hinaus : her).TryGetValue(f, out var pendel))
+                foreach (var p in pendel)
+                {
+                    int g = vor ? p.Nach : p.Von; ref var kg = ref _k[g]; if (kg.Runde == runde && kg.Platz < 0 || vor && kg.Grau || PendelDrueber(p) >= _w.ZuSchwerAb || !Betretbar(g)) continue; Nimm(ref kg, g, w + PendelKosten(p), f, mindestens);
+                }
+        }
+        if (kosten < 0) return (null, 0); double ganz = kosten * (1 - 1e-12);
+        if (!erste && _fertig.Count <= VielAb) foreach (int f in _fertig) mindestens[f] = Math.Max(mindestens[f], ganz - hin[f]);
+        else { for (int f = 0; f < mindestens.Length; f++) mindestens[f] = hinRunde[f] == runde ? hin[f] : ganz - Noch(f); vonZielen = !vor; }
+        if (vor) return (WegZu(_fertig[^1])!, kosten);
+
+        // Rückwärts ist die Summe anders gerundet. Zwischen gleich guten Wegen entscheidet deshalb immer die Suche vorwärts, jetzt nur noch über die Felder, die eben drankamen
+        int zurueck = runde; runde = ++_rundeNr; _zielNr++; _laenge = 0; foreach (int z in ziele) _ziel[z] = _zielNr;
+        foreach (int s in starts) if (hinRunde[s] == zurueck) Nimm(ref _k[s], s, 0, -1, hin);
+        while (true)
+        {
+            int f = Naechstes(); ref var kf = ref _k[f]; double w = kf.Weit; if (_ziel[f] == _zielNr) return (WegZu(f)!, kosten); double k1 = K(kf, grau, 1);
+            for (int s = von[f], e = von[f + 1]; s < e; s++)
+            {
+                int g = nachbar[s]; if (hinRunde[g] != zurueck) continue; ref var kg = ref _k[g]; if (kg.Runde == runde && kg.Platz < 0 || kg.Zu || darf is not null && !darf(g)) continue;
+                Nimm(ref kg, g, w + stunden[s] * (k1 + K(kg, grau, 1)) / 2, f, hin);
+            }
+            if (hinaus.TryGetValue(f, out var drueben))
+                foreach (var p in drueben) { int g = p.Nach; if (hinRunde[g] != zurueck) continue; ref var kg = ref _k[g]; if (kg.Runde == runde && kg.Platz < 0 || kg.Grau || kg.Zu || PendelDrueber(p) >= _w.ZuSchwerAb || darf is not null && !darf(g)) continue; Nimm(ref kg, g, w + PendelKosten(p), f, hin); }
+        }
+    }
+
+    /// <summary>Wie <see cref="Trage"/>, nur kommt zuerst dran, wo bisher und noch zusammen am wenigsten sind. Zwischen gleich guten Vorgängern gilt der nähere, so wie es ohne Leitung wäre.</summary>
+    private void Nimm(ref Knoten k, int f, double weit, int vor, double[] mindestens)
+    {
+        if (k.Runde != _rundeNr) { k.Runde = _rundeNr; k.Platz = _laenge++; }
+        else if (k.Platz < 0 || !(weit < k.Weit)) { if (k.Platz >= 0 && weit == k.Weit && vor >= 0 && k.Vor >= 0 && _k[vor].Weit < _k[k.Vor].Weit) k.Vor = vor; return; }
+        k.Weit = weit; k.Vor = vor; Hoch(k.Platz, weit + Math.Max(0, mindestens[f]) * Sicher, f);
+    }
+
+    private void Hoch(int i, double weit, int f)
+    {
+        var h = _haufen; var k = _k;
         while (i > 0)
         {
             int p = (i - 1) >> 2;
-            if (!(_weit[f] < _weit[_haufen[p]])) break;
-            _haufen[i] = _haufen[p]; _platz[_haufen[i]] = i;
+            if (!(weit < h[p].Weit)) break;
+            h[i] = h[p]; k[h[i].Feld].Platz = i;
             i = p;
         }
-        _haufen[i] = f; _platz[f] = i;
+        h[i] = (weit, f); k[f].Platz = i;
     }
 
     private int Naechstes()
     {
-        int oben = _haufen[0], f = _haufen[--_laenge];
-        _platz[oben] = -1;
-        if (_laenge > 0)
+        var h = _haufen; var k = _k; int oben = h[0].Feld, n = --_laenge; var (weit, f) = h[n];
+        k[oben].Platz = -1;
+        if (n > 0)
         {
             int i = 0;
             while (true)
             {
                 int c = (i << 2) + 1;
-                if (c >= _laenge) break;
+                if (c >= n) break;
                 int m = c;
-                for (int j = c + 1; j < Math.Min(c + 4, _laenge); j++) if (_weit[_haufen[j]] < _weit[_haufen[m]]) m = j;
-                if (!(_weit[_haufen[m]] < _weit[f])) break;
-                _haufen[i] = _haufen[m]; _platz[_haufen[i]] = i;
+                for (int j = c + 1, e = Math.Min(c + 4, n); j < e; j++) if (h[j].Weit < h[m].Weit) m = j;
+                if (!(h[m].Weit < weit)) break;
+                h[i] = h[m]; k[h[i].Feld].Platz = i;
                 i = m;
             }
-            _haufen[i] = f; _platz[f] = i;
+            h[i] = (weit, f); k[f].Platz = i;
         }
         return oben;
     }

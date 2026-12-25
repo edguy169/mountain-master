@@ -198,6 +198,43 @@ public static class LinienplanerTests
         Ist.Wahr(!Direttissima.SchonGemacht(l.Welt, M("Heckmair").Wand, l.Gipfel, r), "Anfang 1966 gab es in der Nordwand noch keine"); Ist.Wahr(Direttissima.SchonGemacht(BewegungHilfe.Welt(Ort.Eiger, 1970, 1), M("Heckmair").Wand, l.Gipfel, r), "1970 schon");
     }
 
+    /// <summary>FIX-8: Vorschläge suchen nicht mehr jedes Mal den halben Berg ab. Es müssen Feld für Feld dieselben Wege herauskommen wie mit der einfachen Suche, durch Wände und zu Gipfeln, bei viel und wenig Grau, auch wenn schon Linien weg sind.</summary>
+    [Pruefung]
+    public static void Die_schnelle_Suche_findet_genau_dieselben_Wege()
+    {
+        foreach (string gegend in new[] { Ort.Yosemite, Ort.Eiger, Ort.Everest, Ort.WadiRum }.Where(x => Ort.Karte(x) is not null))
+        {
+            var w = BewegungHilfe.Welt(gegend, 1985, 1); var (suchen, schlicht, schnell) = Vergleiche(new Bergbild(w, BewegungHilfe.Regeln), w, 6, 4);
+            Console.WriteLine($"       {gegend}: {suchen} Suchen gleich, {schlicht:0.0} s mit der einfachen, {schnell:0.0} s mit der schnellen"); Ist.Wahr(suchen > 100, "genug verglichen");
+        }
+    }
+
+    /// <summary>Sucht zu einigen Bergen und durch einige Wände viele Linien auf beide Arten.</summary>
+    internal static (int Suchen, double Schlicht, double Schnell) Vergleiche(Bergbild bild, WeltAmBerg w, int berge, int waende)
+    {
+        var g = w.Gelaende; int zahl = 0; var a = new Stopwatch(); var b = new Stopwatch(); bild.Bereite();
+        var paare = g.Routen.Where(r => r.Felder.Length > 1 && !r.Versuch).GroupBy(r => r.Ziel).OrderByDescending(x => x.Count()).ThenBy(x => x.Key, StringComparer.Ordinal).Take(berge)
+            .Select(x => (x.Select(r => r.Felder[0]).Distinct().ToArray(), x.Select(r => r.Felder[^1]).Distinct().ToArray(), (Func<int, bool>?)null)).ToList();
+        foreach (var n in g.Wandnetze.OrderByDescending(n => n.FeldJePunkt.Length).Take(waende)) if (Linienplaner.Rand(g, n.Nr, .1) is { Unten.Length: > 0, Oben.Length: > 0 } r) paare.Add((r.Unten, r.Oben, f => g.Wand[f] == n.Nr + 1));
+        for (int i = 0; i < paare.Count; i++)
+        {
+            var (starts, ziele, darf) = paare[i]; var kopf = new Plankopf(new Blick(4 + i % 5, 5 + i % 4, 5, 5, i % 3 == 1 ? Zug.Vorsichtig : Zug.Keiner), 6, i % 2 == 0); var karte = new EigeneKarte(g.Berg, "reihe" + i, w.Szene);
+            if (i % 4 != 3) w.Lernen.Fernglas(karte, kopf.Blick, starts[0], 1, true); if (i % 4 == 2) foreach (int z in ziele.Take(5)) w.Lernen.Fernglas(karte, kopf.Blick, z, 1, true);
+            bild.Lies(karte, kopf); bild.OhneAufschlag(); var reihe = new Suchreihe(bild, starts, ziele, darf);
+            for (int versuch = 0; versuch < 6; versuch++)
+            {
+                int[]? beste = null;
+                foreach (int extra in new[] { 0, 1, 3, 10, 40 }.Take(versuch % 3 == 2 ? 5 : 2 + i % 3))
+                {
+                    a.Start(); var soll = bild.Suche(starts, ziele, new Bergbild.Suchart { Pendeln = true, GrauExtra = extra, Darf = darf }); a.Stop(); b.Start(); var ist = reihe.Suche(extra); b.Stop(); Ist.Gleich(soll is null, ist is null, "ein Weg oder keiner"); if (soll is null) break;
+                    if (!soll.SequenceEqual(ist!)) Ist.Wahr(false, $"{g.Ordner}, Nummer {i}, Versuch {versuch}, Grau {extra}: {soll.Length} und {ist!.Length} Felder"); beste = soll; zahl++;
+                }
+                if (beste is null) break; reihe.Verteuere(beste, w.Regeln.AndereLinieAufschlag);
+            }
+        }
+        bild.OhneAufschlag(); return (zahl, a.Elapsed.TotalSeconds, b.Elapsed.TotalSeconds);
+    }
+
     [Pruefung]
     public static void Suchen_ist_schnell_und_liest_keine_Datei()
     {

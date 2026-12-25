@@ -168,7 +168,7 @@ public sealed partial class Bergtour
         if (schlecht)
         {
             // Auf den ersten Morgen, an dem es gut werden soll, höchstens so lange, wie das Essen reicht
-            for (int t = 1; t <= 5 && t <= essen; t++) { var wann = V.Hell(jetzt.Date.AddDays(t)).Von; if (!Gut(wann) || wann <= jetzt) continue; if (b.Wahlen.Any(w => w.Was == Was.Biwak && Math.Abs(w.Stunden - (wann - jetzt).TotalHours) < 1)) break; double h = (wann - jetzt).TotalHours; Bleiben(Was.Warten, h, NachNacht(h), true, new Wahl(Was.Warten, Technik.Ueblich, h)); break; }
+            for (int t = 1; t <= 5 && t <= essen; t++) { var wann = Morgen(g, jetzt.Date.AddDays(t)); if (!Gut(wann) || wann <= jetzt) continue; if (b.Wahlen.Any(w => w.Was == Was.Biwak && Math.Abs(w.Stunden - (wann - jetzt).TotalHours) < 1)) break; double h = (wann - jetzt).TotalHours; Bleiben(Was.Warten, h, NachNacht(h), true, new Wahl(Was.Warten, Technik.Ueblich, h)); break; }
             // Ein Gewitter zieht oft in ein paar Stunden vorbei
             if (!nacht) { double h = Math.Min(8, Math.Floor(jetzt.TimeOfDay.TotalHours / 8) * 8 + 8 - jetzt.TimeOfDay.TotalHours + .1); if (jetzt.AddHours(h) < dunkel) { var w = Vorausschau.Grob(V.Lage(g.Feld, jetzt.AddHours(h))); if (h <= V.MerktStunden(leute) && w == Bergwetter.Gut) Bleiben(Was.Warten, h, energie, false, new Wahl(Was.Warten, Technik.Ueblich, h)); } }
         }

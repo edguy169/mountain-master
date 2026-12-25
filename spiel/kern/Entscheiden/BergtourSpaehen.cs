@@ -35,7 +35,7 @@ public sealed partial class Bergtour
     /// </summary>
     public (int Tage, int Klar) Spaehe(Berggruppe g, Spaehart art = Spaehart.Fernglas, int tage = 1)
     {
-        if (KannSpaehen(g, art) != Spaehgrund.Geht) return (0, 0); tage = Math.Clamp(tage, 1, art == Spaehart.Zuschauen ? NochTage(g) : _welt.Regeln.ZuschauenBis); bool unten = Unten(g); int n = 0, klar = 0;
+        if (KannSpaehen(g, art) != Spaehgrund.Geht) return (0, 0); tage = Math.Clamp(tage, 1, art == Spaehart.Zuschauen ? NochTage(g) : _welt.Regeln.ZuschauenBis); bool unten = Unten(g); int n = 0, klar = 0; var seit = g.Jetzt.Date;
         if (Frage?.Gruppe == g) Frage = null;
         for (; n < tage; n++)
         {
@@ -43,9 +43,15 @@ public sealed partial class Bergtour
             foreach (var l in leute) if (l.Karte is { } k) { if (art == Spaehart.Fernglas) _welt.Lernen.Fernglas(k, l.Blick, feld, Wetter.TagNr(tag), frei); else _welt.Lernen.Zuschauen(k, feld, 1, frei); }
             if (frei) Melde(g, "berg.fernglas"); BisMorgen(g);
         }
-        g.KartenNeu = true; g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; g.GefragtAn = -1; g.LetztesWetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); V.Vergiss(); if (g.Lebende.Any()) SetzeUmkehrzeit(g); Speichert?.Invoke(); return (n, klar);
+        if (unten) Verlauf.Geschaut += (g.Jetzt.Date - seit).Days; g.KartenNeu = true; g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; g.GefragtAn = -1; g.LetztesWetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); V.Vergiss(); if (g.Lebende.Any()) SetzeUmkehrzeit(g); Speichert?.Invoke(); return (n, klar);
     }
     /// <summary>Sie warten am Ausgangspunkt, etwa bis zwei von ihnen von einer Erkundung zurück sind.</summary>
     public void WarteUnten(Berggruppe g, int tage) { if (!Unten(g)) return; for (int i = 0; i < tage && g.Lebende.Any(); i++) BisMorgen(g); if (g.Lebende.Any()) SetzeUmkehrzeit(g); }
-    private void BisMorgen(Berggruppe g) { var (hell, _) = V.Hell(g.Jetzt.Date.AddDays(1).AddHours(12)); Ruhe(g, Math.Max(1, (hell - g.Jetzt).TotalHours), true, Unten(g)); }
+    /// <summary>Am Berg schlafen sie, bis es hell wird. Unten stehen sie auf, wenn es Zeit zum Aufbrechen ist (P176): vor langen Touren in der Nacht, sonst um 7 Uhr, Undisziplinierte eine halbe Stunde später.</summary>
+    private DateTime Morgen(Berggruppe g, DateTime tag) => Unten(g) ? tag.Date.AddHours(Math.Min(7.5, g.Beginn.TimeOfDay.TotalHours)) : V.Hell(tag.Date.AddHours(12)).Von;
+    private void BisMorgen(Berggruppe g)
+    {
+        var morgen = Morgen(g, g.Jetzt.Date.AddDays(1)); Ruhe(g, Math.Max(1, (morgen - g.Jetzt).TotalHours), true, Unten(g));
+        if (Math.Abs((morgen - g.Jetzt).TotalMinutes) < 1) g.Jetzt = morgen;          // das Schlafen rechnet auf eine halbe Minute genau, sonst stünde die Uhr auf 6:59
+    }
 }

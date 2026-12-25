@@ -100,6 +100,22 @@ public static class SzenenTests
         Console.WriteLine($"       {rede} wörtliche Sätze, {orte} erreichte Orte, {dunkel} mal bald dunkel am Nachmittag"); Ist.Wahr(falsch.Count == 0, $"{falsch.Count} falsche: " + string.Join(" / ", falsch.Take(6))); Ist.Wahr(rede > 20 && orte > 5, "genug, um es zu prüfen");
     }
 
+    /// <summary>FIX-8, Nachtrag: Wer unten wartet oder schaut, bricht danach zur richtigen Zeit auf und nicht, sobald es hell wird. Im Bericht zählt die Dauer erst ab dem Losgehen, das Warten und das Erkunden stehen für sich.</summary>
+    [Pruefung]
+    public static void Warten_unten_zaehlt_nicht_zur_Tour_und_danach_stimmt_die_Uhr()
+    {
+        using var k = Szenentouren.Kern(Szenentouren.Alle[2], 5, Spielweise.Ueberspringen); var t = k.Bergtour!; var g = t.Gruppen[0]; double los = g.Beginn.TimeOfDay.TotalHours; var beginn = g.Jetzt; Ist.Wahr(Math.Abs(los - t.V.Hell(beginn).Von.TimeOfDay.TotalHours) > .05, "hell wird es zu einer anderen Zeit");
+        t.WarteUnten(g, 8); void Um(int tage, string was) => Ist.Wahr((g.Jetzt - beginn.AddDays(tage)).TotalSeconds is >= 0 and < 1, $"{was}: {g.Jetzt}"); Um(8, "acht Tage später um dieselbe Zeit"); t.WarteUnten(g, 1); Ist.Gleich(t.Verlauf.Unten(DateOnly.FromDateTime(g.Jetzt)), (9, 0), "neun Tage gewartet"); int geschaut = 0;
+        for (int i = 0; i < 3; i++) if (t.Spaehe(g).Tage > 0) geschaut++; Ist.Gleich(3, geschaut, "drei Tage mit dem Fernglas"); Um(12, "auch danach stimmt die Uhr"); Ist.Gleich(t.Verlauf.Unten(DateOnly.FromDateTime(g.Jetzt)), (9, 3), "gewartet und geschaut getrennt");
+        while (t.Schritt()) { }
+        var v = t.Verlauf; Ist.Wahr(v.Los is not null, "sie sind losgegangen"); var (tag, uhr) = v.Los!.Value; Ist.Gleich((9, 3), (v.Unten(tag).Gewartet - (tag.DayNumber - DateOnly.FromDateTime(beginn).DayNumber - 12), v.Unten(tag).Erkundet), "gezählt wird bis zum Losgehen");
+        var bericht = k.Szenen!.Bericht(); string Zeile(string art) => k.Texte.Hole(bericht.Single(z => z.Art == art).Wert); int stunden = (int)Math.Round(v.Seit(DateOnly.FromDateTime(g.Jetzt), g.Jetzt.TimeOfDay.TotalHours) - v.Seit(tag, uhr)); Console.WriteLine($"       Dauer {Zeile("dauer")}, unten {Zeile("unten")}, los um {uhr:0.0} Uhr, {stunden} Stunden");
+        Ist.Wahr(stunden is > 0 and < 72 && Zeile("dauer").Contains(stunden % 24 == 0 ? $"{stunden / 24}" : $"{stunden % 24}", StringComparison.Ordinal) && !Zeile("dauer").Contains("12", StringComparison.Ordinal), "die Dauer zählt nur die Tour: " + Zeile("dauer")); Ist.Wahr(Zeile("unten").Contains("3 days", StringComparison.Ordinal), "das Erkunden steht daneben: " + Zeile("unten"));
+        var neu = MountainMaster.Kern.Leiten.Tourverlauf.Laden(v.Speichern()); Ist.Gleich(v.Unten(tag), neu.Unten(tag), "auch nach dem Laden");
+        // Für einen Weg von ein paar Minuten bricht niemand in der Nacht auf (P176)
+        foreach (var l in g.Leute) Ist.Wahr(k.Leiterregeln.Aufbruch(l.Jetzt(DateTime.MinValue), .2) is 7 or 7.5, "eine kurze Tour beginnt um 7 Uhr, bei Undisziplinierten eine halbe Stunde später");
+    }
+
     /// <summary>FIX-8: Am El Capitan wollen Leute auch mittags bei schönem Wetter bleiben, weil sie am Ende sind. Dann reden sie nicht vom Wetter und nicht vom Eingraben.</summary>
     [Pruefung]
     public static void Wer_bei_schoenem_Wetter_bleiben_will_redet_nicht_vom_Wetter()
