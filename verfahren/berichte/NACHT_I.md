@@ -4,6 +4,7 @@ Begonnen am 24.12.2026 um 22:19 Uhr. Gebaut mit `verfahren/programm/`, je Karte 
 
 | Stück | Karte | Felder | Routen, dazu Verweise | MB | Beide Prüfungen | Falsche Routen, Hütten (berichtigt) | Höhen und Annahmen |
 |---|---|---|---|---|---|---|---|
+| 19.1 | Hochalmspitze | 40.009 | 10, 1 | 14,0 | ja, ja | Gießener Hütte 427 m, Osnabrücker Hütte 1,1 km, Gipfel 90 m | Österreich 1 m. 109 km². Kleine Schleife am Großen Gößspitz, kleiner Bogen an der Osnabrücker Hütte |
 | 35.1 | Rätikon | 33.858 | 19, 2 | 12,0 | ja, ja | keine | Schweiz und Österreich, Naht 0,1 m. 87 km², Sulzfluh und Lünersee liegen drin. Gipfel der Kirchlispitzen um 29 m gerückt |
 | 36.1 | Silvretta | 33.463 | 3, 2 | 12,0 | ja, ja | Wiesbadener Hütte 929 m daneben | Schweiz und Österreich, Naht 0,1 m. 92 km². Weg von der Tuoihütte beginnt rund 300 m nördlich der Hütte |
 | 62.1 | Julische Alpen | 173.325 | 26, 6 | 50,0 | ja, ja | 2 Routen, 7 Hütten und Punkte bis 1,7 km | Slowenien 1 m, am Rand Italien 5 m. 238 km². Drei Routen an der Sphinx nur 25 m auseinander |
