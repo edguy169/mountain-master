@@ -52,7 +52,14 @@ Vom Auftraggeber am 25.12.2026 gewünscht: alles sammeln und in einem Rutsch erl
 - [x] **Lagen in den alten Karten:** alle Funde aus `BP.md` durchgesehen, Stand je Karte in `berichte/SCHLUSS_LAGEN.md`. El Capitan war neben der Nose wirklich links und rechts vertauscht, 165 Punkte in 34 Routen sind versetzt. In die Karten kommen die Linien mit dem Nachrechnen der Routen.
 - [x] **Hütten und Pässe in den Karten:** 1.1, 1.2, 2.2, 3.1, 3.2, 3.3 und 127.1.
 - [x] **Nachbarn:** 2.1, 2.3, 2.5, 3.2 und 134.1.
+- [x] Nachbarn noch einmal für alle 320 Karten durchgesehen: Bei allen, die sich berühren, sind sie eingetragen. 2.4 mit 2.5 und 134.1 mit 134.2 berühren sich nicht (Streifen ohne Karte dazwischen), dort gibt es nichts einzutragen.
 - [ ] 43.1 mit 43.2 und 173.1 mit 173.2 stehen als Nachbarn in der Liste, ihre Gebiete berühren sich aber nicht. Eintragen geht dort nicht. Vorschlag: die Nachbarschaft in `daten/karten.json` streichen.
 - [x] Erledigt am 25.12.2026 (`berichte/NACHTRAG_JAHRE_BILDER.md`). 205.1: Der Süden des Bilds stammt aus dem Winter (blaue Schatten), der Norden aus dem Sommer. Man sieht eine Kante. Vorschlag: später mit Sommeraufnahmen neu.
 - [ ] 8.1 Dhaulagiri: Unter dem gefüllten Streifen (120 m breit) gilt der Boden der Felder noch als Fels oder Geröll, auch wo Schnee liegt.
 
+## Abschluss (25.12.2026, nachmittags)
+
+- [x] Zacken in Routen, Pendel, Haken: `berichte/SCHLUSS_ROUTEN.md`. Dazu 54 Routen auf 21 Karten mit einem gezeichneten Abstecher neben dem Weg berichtigt (`routen_abstecher.py`), darunter der Südwestpfeiler am Everest (blaue Linie 10). Dort lag kein Wegpunkt, es waren drei übrig gebliebene Punkte der Linie.
+- [x] Prüfungen, die nur wegen der neuen Karten rot waren, an die neuen Werte angepasst.
+- [x] Etappenblätter für alle Karten neu geschrieben.
+- [ ] Offen bleibt, was in `berichte/SCHLUSS_ROUTEN.md` unter „Später nachsehen“ steht.

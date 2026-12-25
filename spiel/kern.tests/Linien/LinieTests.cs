@@ -15,7 +15,7 @@ public static class LinieTests
     public static void RouteUndGezeichnetGehenGleich()
     {
         var g = Probenhilfe.Gelaende(Ort.Yosemite);
-        var nose = g.Routen.First(r => r.Ziel.Contains("EL_CAPITAN") && r.Name.Contains("Nose") && r.Felder.Length > 40);
+        var nose = g.Routen.First(r => r.Ziel.Contains("EL_CAPITAN") && r.Name.Contains("Nose") && r.Felder.Length > 30);
         var a = Linie.Aus(nose);
         var b = Linie.Neu(g, "linie|1", Linienart.Gezeichnet, nose.Felder, null, 3);
         Ist.Folge(a.Felder, b.Felder, "dieselben Felder");

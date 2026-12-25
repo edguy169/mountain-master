@@ -281,7 +281,7 @@ public static class LagerTests
     {
         var packen = P.Packliste; var g = Probenhilfe.Gelaende(Ort.Yosemite); Packfeld[] Weg(string n) => LagerProbe.Kette(g, g.Routen.First(r => r.Name == n)); var ab = Weg("East Ledges");
         var nose = packen.Baue(Weg("The Nose"), ab, new[] { (7.0, 4.0), (7, 4) }, 1963); Nah(962, nose.Preis, 1e-9, "The Nose 1963 zu zweit"); Nah(22, nose.Kg, .5, "Gewicht");
-        var fix = packen.Baue(Weg("The Nose"), ab, Enumerable.Repeat((7.0, 4.0), 4).ToArray(), 1963, Stil.Selbststaendig); Nah(4412, fix.Preis, 1e-9, "zu viert mit Fixseilen"); Ist.Gleich(20, fix[Packliste.Fixseil]!.Menge, "20 Stück, seit das Camp IV richtig liegt zwei weniger (P346)");
+        var fix = packen.Baue(Weg("The Nose"), ab, Enumerable.Repeat((7.0, 4.0), 4).ToArray(), 1963, Stil.Selbststaendig); Nah(4287, fix.Preis, 1e-9, "zu viert mit Fixseilen"); Ist.Gleich(19, fix[Packliste.Fixseil]!.Menge, "19 Stück, die Nose ist ohne Zacken 1.075 statt 1.126 m lang");
         var solo = packen.Baue(Weg("Freerider"), ab, new[] { (10.0, 4.0) }, 2017, Stil.AlleinOhneSeil); Nah(127, solo.Preis, 1e-9, "Freerider allein ohne Seil");
         double essen = P.Rationen(2, nose.Naechte + 1, .3); var last = packen.Verteile(nose, essen, 1, new[] { 20.0, 14 }, out double bleibt); Nah(nose.Kg + essen, last.Sum() + bleibt, .15, "nichts geht verloren"); Ist.Wahr(last[0] > last[1], "der Stärkere trägt mehr"); Nah(last[0] / 20, last[1] / 14, .12, "im Verhältnis zur Kraft gleich viel"); Nah(0, bleibt, 1e-9, "alles passt hinein");
         packen.Verteile(nose, 60, 1, new[] { 20.0, 14 }, out bleibt); Ist.Wahr(bleibt > 0, "was nicht mehr hineinpasst, bleibt da");

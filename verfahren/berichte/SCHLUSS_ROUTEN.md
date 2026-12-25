@@ -135,3 +135,4 @@ Fertig, 145 Karten, siehe `SCHLUSS_ROUTEN_WELT.md`.
 - Für 14 Pendel aus der Recherche gibt es in der Karte an der genannten Höhe keinen passenden Platz (kein Feld ab 60 Grad mit einem Ziel bis 28 m daneben). Diese Routen gehen dort ohne Pendel.
 - Bei den Pendeln ohne genaue Lage sind Stand, Seite und Weite geschätzt, die Recherche nennt nur Abschnitt und ungefähre Höhe.
 - Wer eine Karte neu baut, bekommt das Glätten automatisch (`karte.py`). Die neue Regel in `bau.py` am oberen Rand der Wandnetze ist nur dort drin, noch keine Karte ist damit neu gebaut.
+- 12 Stellen auf 7 Karten, an denen die gezeichnete Linie einen Abstecher neben dem Weg macht, bleiben, weil sonst ein Wegpunkt zu weit neben der Linie läge oder die Lücke zu groß würde. Suchen mit `python3 verfahren/routen_abstecher.py KARTENPROJEKT`.
