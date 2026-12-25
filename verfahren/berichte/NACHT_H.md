@@ -31,7 +31,7 @@ Beginn 24.12.2026, 22:20 Uhr. Eine Zeile je fertige Karte, laufend ergänzt. Dre
 
 ## Hängt
 
-Bisher keine.
+Keine. Alle 24 Karten sind fertig.
 
 ## Später nachsehen
 
@@ -51,6 +51,7 @@ Bisher keine.
 - 281.1 Abuna Yosef: Touranbieter nennen für den nahen Rim Gedel 4.284 m, das wäre höher als der Abuna Yosef (4.260 m). Der Weg von Lalibela beginnt erst am Rand der Karte.
 - 99.1 Giant's Castle: Drei Kletterrouten beginnen laut Recherche auf einem Grasband mitten in der Wand, das Band fehlt im Gelände. Die Eastern Gully ist leicht, liegt aber in steiler Wand ohne sichtbare Rinne. Sherman's Route ist zackig. Raster 7 statt 5 m, weil der Speicher sonst nicht reicht.
 - 237.1 Rwenzori: Knapp ein Viertel der Fläche gilt als lawinengefährdet, das ist vermutlich zu viel. Das Programm nimmt Schnee schon 300 m unter der Baumgrenze an.
+- 257.1 Ndoto, Mount Poi: Gipfelhöhe (Kartenliste 2.000 m, Landkarte 1.870 m). Den freien Höhen fehlen 320 m, der Berg ist nach Bild und Schatten geformt, die Ostwand ist niedriger als die oft genannten 700 m. Das trockene Flussbett bei Ngurunit steht als Wasser da.
 
 ## Alte Karte Wadi Rum
 
@@ -67,3 +68,7 @@ Nichts zu berichtigen, die Karte bleibt bei Version 2.
 3. Castleton Tower: The Rectory, The Priest und The Nuns stehen daneben, haben aber keine Recherche und fehlen. Vorschlag: so lassen, bei Bedarf später nachforschen.
 4. Warrumbungles: Für Australien hat das Programm nur grobe Höhen (30 m). Crater Bluff, Belougery Spire und The Breadknife sind von Hand geformt, die übrigen kleinen Türme zu rund. Vorschlag: so lassen. Es gibt ein freies Raster mit 5 m, damit könnte man die Karte später genauer machen.
 5. Belougery Spire steht in der Kartenliste mit 1.200 m, Recherche und Landkarte sagen 1.057 m. Vorschlag: Liste zusammen mit Punkt 2 berichtigen.
+
+## Aufräumen
+
+Das Löschen der Zwischenstände von 173.1, 173.2 und 256.1 hat der Sicherheitsschutz des Rechners abgelehnt. Sie und die Arbeitskopien der Agenten (`/home/claude/w`) liegen noch dort, hochgeladen ist davon nichts.

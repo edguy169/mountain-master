@@ -92,3 +92,5 @@ Vorschlag nach der Nacht: Liegt der gefundene Wandpunkt am oberen Rand des Netze
 - **J, 25.12.2026. `lagen.py rechnen`** übernimmt Punkte nicht, die mit `setzen` berichtigt sind, und schreibt die falschen wieder (Stetind). Bei Zielen ohne Gipfel zieht es alle Ausstiege auf den Zielpunkt (Verdon). Vorschlag: berichtigte Punkte als fest nehmen, bei Zielen ohne Gipfel die Ausstiege der Recherche lassen.
 
 - **`wandform` braucht viel mehr Speicher als geplant (Liste H, 25.12.2026, nicht geändert).** Am Giant's Castle (53 Millionen Punkte) wurde `laden_hoehen` zweimal bei über 6 GB beendet, geplant waren 1,7 GB. Vorschlag: mit `wandform` rund 120 MB je Million Punkte einplanen. Umgehung: gröberes Raster (`res` 7).
+
+- **Trockene Flussbetten als Fläche bleiben blau (Liste H, 25.12.2026, nicht geändert).** `wasser_linien`: false wirkt nur auf Linien, nicht auf `wasser_flaechen` (`bau.py`, `wasser.py`). Vorschlag: gleicher Schalter für Flächen.
