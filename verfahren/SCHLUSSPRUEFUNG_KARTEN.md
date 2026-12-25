@@ -53,6 +53,6 @@ Vom Auftraggeber am 25.12.2026 gewünscht: alles sammeln und in einem Rutsch erl
 - [x] **Hütten und Pässe in den Karten:** 1.1, 1.2, 2.2, 3.1, 3.2, 3.3 und 127.1.
 - [x] **Nachbarn:** 2.1, 2.3, 2.5, 3.2 und 134.1.
 - [ ] 43.1 mit 43.2 und 173.1 mit 173.2 stehen als Nachbarn in der Liste, ihre Gebiete berühren sich aber nicht. Eintragen geht dort nicht. Vorschlag: die Nachbarschaft in `daten/karten.json` streichen.
-- [ ] 205.1: Der Süden des Bilds stammt aus dem Winter (blaue Schatten), der Norden aus dem Sommer. Man sieht eine Kante. Vorschlag: später mit Sommeraufnahmen neu.
+- [x] Erledigt am 25.12.2026 (`berichte/NACHTRAG_JAHRE_BILDER.md`). 205.1: Der Süden des Bilds stammt aus dem Winter (blaue Schatten), der Norden aus dem Sommer. Man sieht eine Kante. Vorschlag: später mit Sommeraufnahmen neu.
 - [ ] 8.1 Dhaulagiri: Unter dem gefüllten Streifen (120 m breit) gilt der Boden der Felder noch als Fels oder Geröll, auch wo Schnee liegt.
 
