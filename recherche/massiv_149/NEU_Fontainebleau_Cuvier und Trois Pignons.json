@@ -70,17 +70,17 @@
    "linie_art": "riss",
    "wegpunkte": [
     {
-     "name": "Fuß La Fissure Wehrlin",
+     "name": "Wiese vor La Fissure Wehrlin",
      "lat": 48.4461,
      "lon": 2.6393,
      "z": 91,
      "genau": "geschätzt"
     },
     {
-     "name": "Mitte La Fissure Wehrlin",
-     "lat": 48.44611,
+     "name": "Fuß La Fissure Wehrlin",
+     "lat": 48.4461,
      "lon": 2.6393,
-     "z": 93,
+     "z": 91,
      "genau": "geschätzt"
     },
     {
@@ -92,6 +92,22 @@
     }
    ],
    "abschnitte": [
+    {
+     "name": "Vor dem Block",
+     "von_z": 91,
+     "bis_z": 91,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
     {
      "name": "Großer Riss",
      "von_z": 91,
@@ -140,6 +156,13 @@
    "linie_art": "riss",
    "wegpunkte": [
     {
+     "name": "Wiese vor La Prestat",
+     "lat": 48.44625,
+     "lon": 2.6376,
+     "z": 91,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Fuß La Prestat",
      "lat": 48.44625,
      "lon": 2.6376,
@@ -162,6 +185,22 @@
     }
    ],
    "abschnitte": [
+    {
+     "name": "Vor dem Block",
+     "von_z": 91,
+     "bis_z": 91,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
     {
      "name": "Kurze Rissfolge",
      "von_z": 91,
@@ -226,17 +265,17 @@
    "linie_art": "grat",
    "wegpunkte": [
     {
-     "name": "Fuß L'Angle Allain",
+     "name": "Wiese vor L'Angle Allain",
      "lat": 48.44554,
      "lon": 2.64688,
      "z": 130,
      "genau": "geschätzt"
     },
     {
-     "name": "Mitte L'Angle Allain",
-     "lat": 48.44555,
+     "name": "Fuß L'Angle Allain",
+     "lat": 48.44554,
      "lon": 2.64688,
-     "z": 132,
+     "z": 130,
      "genau": "geschätzt"
     },
     {
@@ -248,6 +287,22 @@
     }
    ],
    "abschnitte": [
+    {
+     "name": "Vor dem Block",
+     "von_z": 130,
+     "bis_z": 130,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
     {
      "name": "Scharfe Kante",
      "von_z": 130,
@@ -296,6 +351,13 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
+     "name": "Wiese vor La Marie Rose",
+     "lat": 48.44635,
+     "lon": 2.6375,
+     "z": 95,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Fuß La Marie Rose",
      "lat": 48.44635,
      "lon": 2.6375,
@@ -303,10 +365,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Mitte La Marie Rose",
+     "name": "Mitte La Marie Rose, unten",
      "lat": 48.44636,
      "lon": 2.6375,
-     "z": 97,
+     "z": 96,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte La Marie Rose, oben",
+     "lat": 48.44636,
+     "lon": 2.6375,
+     "z": 98,
      "genau": "geschätzt"
     },
     {
@@ -318,6 +387,22 @@
     }
    ],
    "abschnitte": [
+    {
+     "name": "Vor dem Block",
+     "von_z": 95,
+     "bis_z": 95,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
     {
      "name": "Kleine Leiste und runde Tritte",
      "von_z": 95,
@@ -400,17 +485,17 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Fuß Le Carré d'As",
+     "name": "Wiese vor Le Carré d'As",
      "lat": 48.44615,
      "lon": 2.639,
      "z": 90,
      "genau": "geschätzt"
     },
     {
-     "name": "Mitte Le Carré d'As",
-     "lat": 48.44616,
+     "name": "Fuß Le Carré d'As",
+     "lat": 48.44615,
      "lon": 2.639,
-     "z": 92,
+     "z": 90,
      "genau": "geschätzt"
     },
     {
@@ -422,6 +507,22 @@
     }
    ],
    "abschnitte": [
+    {
+     "name": "Vor dem Block",
+     "von_z": 90,
+     "bis_z": 90,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
     {
      "name": "Schwere Wandstelle",
      "von_z": 90,
@@ -470,6 +571,13 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
+     "name": "Wiese vor La Joker",
+     "lat": 48.4464,
+     "lon": 2.63775,
+     "z": 96,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Fuß La Joker",
      "lat": 48.4464,
      "lon": 2.63775,
@@ -492,6 +600,22 @@
     }
    ],
    "abschnitte": [
+    {
+     "name": "Vor dem Block",
+     "von_z": 96,
+     "bis_z": 96,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
     {
      "name": "Schlüsselstelle",
      "von_z": 96,
@@ -556,17 +680,17 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Fuß L'Abattoir",
+     "name": "Wiese vor L'Abattoir",
      "lat": 48.44622,
      "lon": 2.63785,
      "z": 92,
      "genau": "geschätzt"
     },
     {
-     "name": "Mitte L'Abattoir",
-     "lat": 48.44623,
+     "name": "Fuß L'Abattoir",
+     "lat": 48.44622,
      "lon": 2.63785,
-     "z": 94,
+     "z": 92,
      "genau": "geschätzt"
     },
     {
@@ -578,6 +702,22 @@
     }
    ],
    "abschnitte": [
+    {
+     "name": "Vor dem Block",
+     "von_z": 92,
+     "bis_z": 92,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
     {
      "name": "Überhängende Stelle",
      "von_z": 92,
@@ -625,6 +765,13 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
+     "name": "Wiese vor C'était demain",
+     "lat": 48.44545,
+     "lon": 2.647,
+     "z": 130,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Fuß C'était demain",
      "lat": 48.44545,
      "lon": 2.647,
@@ -647,6 +794,22 @@
     }
    ],
    "abschnitte": [
+    {
+     "name": "Vor dem Block",
+     "von_z": 130,
+     "bis_z": 130,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
     {
      "name": "Zug zum bekannten Untergriff",
      "von_z": 130,
@@ -712,6 +875,13 @@
    "linie_art": "dach",
    "wegpunkte": [
     {
+     "name": "Wiese vor Le Toit du Cul de Chien",
+     "lat": 48.377,
+     "lon": 2.523,
+     "z": 74,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Fuß Le Toit du Cul de Chien",
      "lat": 48.377,
      "lon": 2.523,
@@ -734,6 +904,22 @@
     }
    ],
    "abschnitte": [
+    {
+     "name": "Vor dem Block",
+     "von_z": 74,
+     "bis_z": 74,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
     {
      "name": "Unter dem Dach",
      "von_z": 74,
@@ -796,6 +982,13 @@
    "linie_art": "dach",
    "wegpunkte": [
     {
+     "name": "Wiese vor Le P'tit Toit (95.2)",
+     "lat": 48.38593,
+     "lon": 2.52922,
+     "z": 88,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Fuß Le P'tit Toit (95.2)",
      "lat": 48.38593,
      "lon": 2.52922,
@@ -806,7 +999,7 @@
      "name": "Mitte Le P'tit Toit (95.2)",
      "lat": 48.38594,
      "lon": 2.52922,
-     "z": 89,
+     "z": 90,
      "genau": "geschätzt"
     },
     {
@@ -818,6 +1011,22 @@
     }
    ],
    "abschnitte": [
+    {
+     "name": "Vor dem Block",
+     "von_z": 88,
+     "bis_z": 88,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
     {
      "name": "Quergang unter dem kleinen Dach",
      "von_z": 88,
@@ -881,17 +1090,17 @@
    "linie_art": "riss",
    "wegpunkte": [
     {
-     "name": "Fuß La Fissure Wehrlin",
+     "name": "Wiese vor La Fissure Wehrlin",
      "lat": 48.4461,
      "lon": 2.6393,
      "z": 91,
      "genau": "geschätzt"
     },
     {
-     "name": "Mitte La Fissure Wehrlin",
-     "lat": 48.44611,
+     "name": "Fuß La Fissure Wehrlin",
+     "lat": 48.4461,
      "lon": 2.6393,
-     "z": 93,
+     "z": 91,
      "genau": "geschätzt"
     },
     {
@@ -903,6 +1112,22 @@
     }
    ],
    "abschnitte": [
+    {
+     "name": "Vor dem Block",
+     "von_z": 91,
+     "bis_z": 91,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
     {
      "name": "Großer Riss",
      "von_z": 91,
@@ -950,6 +1175,13 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
+     "name": "Wiese vor Rückseite",
+     "lat": 48.4463,
+     "lon": 2.6375,
+     "z": 95,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Fuß Rückseite",
      "lat": 48.4463,
      "lon": 2.6375,
@@ -972,6 +1204,22 @@
     }
    ],
    "abschnitte": [
+    {
+     "name": "Vor dem Block",
+     "von_z": 95,
+     "bis_z": 95,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
     {
      "name": "Sandboden zum Block",
      "von_z": 95,

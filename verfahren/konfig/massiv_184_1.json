@@ -2772,86 +2772,195 @@
    "wand": "wehrlin",
    "bei": [
     [
-     42,
+     42.0,
+     -43.0
+    ],
+    [
+     42.0,
+     -36.0
+    ],
+    [
+     42.0,
      -36.0
     ]
-   ]
+   ],
+   "hang_bis": 1
   },
   "MM_NEU_BLEAU_PRESTAT": {
    "wand": "prestat",
    "bei": [
     [
      -0.5,
+     9.7
+    ],
+    [
+     -0.5,
+     16.7
+    ],
+    [
+     -0.5,
+     16.7
+    ],
+    [
+     -0.5,
      16.7
     ]
-   ]
+   ],
+   "hang_bis": 1
   },
   "MM_NEU_BLEAU_ANGLE_ALLAIN": {
    "wand": "angle_allain",
    "bei": [
     [
-     7,
+     10.7,
+     1.3
+    ],
+    [
+     7.0,
+     7.2
+    ],
+    [
+     7.0,
      7.2
     ]
-   ]
+   ],
+   "hang_bis": 1
   },
   "MM_NEU_BLEAU_MARIE_ROSE": {
    "wand": "marie_rose",
    "bei": [
     [
-     -63,
+     -63.0,
+     19.7
+    ],
+    [
+     -63.0,
+     26.7
+    ],
+    [
+     -63.0,
+     26.7
+    ],
+    [
+     -63.0,
+     26.7
+    ],
+    [
+     -63.0,
      26.7
     ]
-   ]
+   ],
+   "hang_bis": 1
   },
   "MM_NEU_BLEAU_CARRE_DAS": {
    "wand": "carre_das",
    "bei": [
     [
+     36.0,
+     -22.5
+    ],
+    [
+     42.5,
+     -18.9
+    ],
+    [
      42.5,
      -18.9
     ]
-   ]
+   ],
+   "hang_bis": 1
   },
   "MM_NEU_BLEAU_JOKER": {
    "wand": "joker",
    "bei": [
     [
      17.5,
+     -1.6
+    ],
+    [
+     17.5,
+     5.4
+    ],
+    [
+     17.5,
+     5.4
+    ],
+    [
+     17.5,
      5.4
     ]
-   ]
+   ],
+   "hang_bis": 1
   },
   "MM_NEU_BLEAU_ABATTOIR": {
    "wand": "abattoir",
    "bei": [
     [
-     2,
+     2.0,
+     -43.8
+    ],
+    [
+     2.0,
+     -36.8
+    ],
+    [
+     2.0,
      -36.8
     ]
-   ]
+   ],
+   "hang_bis": 1
   },
   "MM_NEU_BLEAU_CETAIT_DEMAIN": {
    "wand": "cetait_demain",
    "bei": [
     [
      -2.5,
+     -23.5
+    ],
+    [
+     -2.5,
+     -16.5
+    ],
+    [
+     -2.5,
+     -16.5
+    ],
+    [
+     -2.5,
      -16.5
     ]
-   ]
+   ],
+   "hang_bis": 1
   },
   "MM_NEU_BLEAU_TOIT_CUL_DE_CHIEN": {
    "wand": "toit_cul_de_chien",
    "bei": [
     [
      0.6,
+     -11.7
+    ],
+    [
+     0.6,
+     -4.7
+    ],
+    [
+     0.6,
+     -4.7
+    ],
+    [
+     0.6,
      -4.7
     ]
-   ]
+   ],
+   "hang_bis": 1
   },
   "MM_NEU_BLEAU_PTIT_TOIT": {
    "wand": "ptit_toit",
    "bei": [
+    [
+     33.1,
+     8.7
+    ],
     [
      37.5,
      14.1
@@ -2867,24 +2976,40 @@
    ],
    "hoehen": [
     0,
+    0.0,
     0.45,
-    1
-   ]
+    1.0
+   ],
+   "hang_bis": 1
   },
   "MM_NEU_BLEAU_LEICHTESTER_WEG": "folgt:MM_NEU_BLEAU_WEHRLIN",
   "MM_NEU_BLEAU_ABSTIEG": {
    "wand": "marie_rose",
    "bei": [
     [
-     -63,
+     -63.0,
+     43.3
+    ],
+    [
+     -63.0,
+     36.3
+    ],
+    [
+     -63.0,
+     36.3
+    ],
+    [
+     -63.0,
      36.3
     ]
    ],
    "hoehen": [
     0,
+    0.0,
     0.4,
-    1
-   ]
+    1.0
+   ],
+   "hang_bis": 1
   }
  },
  "nachbau": [
