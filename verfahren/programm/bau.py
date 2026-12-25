@@ -418,6 +418,10 @@ class Massiv:
             gz=s.eis&(s.boden<7);kl[gz]+=32*s.gf['spalten'][gz].astype(np.int32)+128*s.gf['randkluft'][gz].astype(np.int32)
         kl[s.maske]=0
         S=np.clip(300-(s.steil-10)*10,100,300);S[s.boden==0]=100;S[s.grat]=100;S[s.boden==8]=150;S[s.boden==7]=300;S[s.weitab]=300;S[(s.dichte()>=5)&(s.steil>40)]=45;S[(s.dichte()>=9)&(s.steil>40)]=28
+        if K.get('gipfel_feld_m'):      # zwei Zielgipfel dicht nebeneinander auf einem Grat (Malý Kežmarský und Kežmarský štít, 170 m): ohne kleine Felder am Gipfel reicht ein Gratfeld von einem zum anderen und die Gipfelhöhe stimmt nicht
+            for q in K.get('gipfel',[]):
+                x_,y_=s.lokal(q['lat'],q['lon']);i_,j_=int(round(y_/res)),int(round(x_/res));n_=int(70/res)
+                if 0<=i_<s.ny and 0<=j_<s.nx:S[max(i_-n_,0):i_+n_+1,max(j_-n_,0):j_+n_+1]=np.minimum(S[max(i_-n_,0):i_+n_+1,max(j_-n_,0):j_+n_+1],K['gipfel_feld_m'])
         if K.get('feldgroesse_m'):S=np.minimum(S,K['feldgroesse_m'])      # Klettergarten: kleines Stück Umgebung, kleinere Felder
         xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);pix=res/np.maximum(s.n[2],.08);lab=np.zeros(s.z.shape,np.int32)
         n0=L.felder(s.ny,s.nx,f32(xx),f32(yy),f32(s.z),s.n[0],s.n[1],s.n[2],np.ascontiguousarray(kl,np.int32),f32(S),f32(pix),lab,*((4,.8,5,6) if s.fein else (2,.8,5,3)));s.lab=lab;s.n0=n0;print('Gelaendefelder',n0,flush=True)

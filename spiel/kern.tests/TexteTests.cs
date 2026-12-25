@@ -235,6 +235,7 @@ public static class TexteTests
         foreach (string f in Quellen(Path.Combine(Spiel, "oberflaeche"), ".html"))
             foreach (Match m in Regex.Matches(File.ReadAllText(f), @"data-t(?:-alt|-label)?=""([^""]+)"""))
                 s.Add(m.Groups[1].Value);
+        s.RemoveWhere(k => k.EndsWith(".mmf", StringComparison.Ordinal) || k.EndsWith(".mmn", StringComparison.Ordinal));        // Dateinamen der gepackten Karten
         return s;
     }
 

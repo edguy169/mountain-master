@@ -70,10 +70,10 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 128.1 Colombian Andes, Nevado del Huila, 113 km²
 - [x] 129.1 Colombian Andes, Nevado del Ruiz, 385 km²
 - [ ] 223.1 Central Volcanic Zone, Ojos del Salado, 983 km²
-- [ ] 224.1 Central Volcanic Zone, Llullaillaco, 113 km²
+- [x] 224.1 Central Volcanic Zone, Llullaillaco, 113 km²
 - [ ] 225.1 Central Volcanic Zone, Monte Pissis, 448 km²
 - [ ] 246.1 Cordillera Occidental, 493 km²
-- [ ] 228.1 Central Mexican Volcanoes, Popocatépetl, 287 km²
+- [x] 228.1 Central Mexican Volcanoes, Popocatépetl, 287 km²
 - [x] 229.1 Central Mexican Volcanoes, Pico de Orizaba, 113 km²
 - [x] 230.1 Central Mexican Volcanoes, Nevado de Toluca, 113 km²
 - [x] 231.1 Central Mexican Volcanoes, La Malinche, 113 km²
@@ -179,9 +179,9 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 267.1 Wrangell Mountains, 366 km²
 - [x] 209.1 Baffin Island, Auyuittuq, 519 km²
 - [x] 240.1 Baffin Island, Walker Citadel, 214 km², Gipfel weit weg: Walker Citadel 20,8 km, Gipfel weit weg: Polar Sun Spire 15,4 km
-- [ ] 241.1 Baffin Island, Scott Island towers, 113 km², Gipfel weit weg: Scott Island towers 1,6 km
-- [ ] 270.1 Ellesmere Island, Barbeau Peak, 113 km²
-- [ ] 271.1 Ellesmere Island, Commonwealth Mountain, 113 km²
+- [x] 241.1 Baffin Island, Scott Island towers, 113 km², Gipfel weit weg: Scott Island towers 1,6 km
+- [x] 270.1 Ellesmere Island, Barbeau Peak, 113 km²
+- [x] 271.1 Ellesmere Island, Commonwealth Mountain, 113 km²
 - [x] 244.1 Südgrönland, Tasermiut, 218 km², Gipfel weit weg: Hermelnbjerg 4,0 km, Gipfel weit weg: Agdlerussakasit 23,8 km
 - [ ] 302.1 Schweizerland, 113 km²
 - [ ] 304.1 Watkins Range, 113 km²
@@ -243,14 +243,14 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 17.1 Allgäuer und Lechtaler Alpen, 581 km²
 - [x] 22.1 Hochschwab, 113 km²
 - [x] 37.1 Totes Gebirge, 138 km²
-- [ ] 62.1 Julische Alpen, 299 km²
+- [x] 62.1 Julische Alpen, 299 km²
 - [x] 63.1 Steiner Alpen, 183 km²
 - [ ] 19.1 Hohe Tauern, Hochalmspitze, 113 km²
 - [ ] 35.1 Rätikon, 145 km²
-- [ ] 36.1 Silvretta, 113 km²
+- [x] 36.1 Silvretta, 113 km²
 - [ ] 3.6 Urner Alpen, Wendenstöcke, 575 km²
 - [ ] 31.1 Cottische Alpen, 342 km²
-- [ ] 61.1 Hohe Tatra, 342 km²
+- [x] 61.1 Hohe Tatra, 342 km²
 - [ ] 146.1 Southern Carpathians, Coștila, 113 km²
 - [ ] 147.1 Southern Carpathians, Moldoveanu, 113 km²
 - [ ] 258.1 Pirin, 178 km²
@@ -348,7 +348,7 @@ Er steht im Auftrag des Auftraggebers. Als eine Zeile `Authorization: Bearer <Sc
 - [ ] 2.4 Siachen Muztagh, Saltoro Kangri, 1466 km²
 - [ ] 2.5 Siachen Muztagh, Rimo I, 357 km²
 - [ ] 145.1 Kishtwar, 1355 km²
-- [ ] 144.1 Kashmir Himalaya, Nun, 170 km²
+- [x] 144.1 Kashmir Himalaya, Nun, 170 km²
 - [x] 251.1 Kongur Shan, Muztagh Ata, 113 km²
 - [ ] 250.1 Kongur Tagh, 221 km²
 - [ ] 139.1 Himachal Himalaya, Indrasan, 141 km²

@@ -1,0 +1,198 @@
+{
+ "nr": 194,
+ "name": "Baffin Island, Scott Island towers",
+ "ordner": "massiv_194_baffin_island_scott_island_towers",
+ "stueck": "241.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  194
+ ],
+ "landschaft": "alpen",
+ "grenzen": [
+  71.052,
+  -71.325,
+  71.166,
+  -71.045
+ ],
+ "epsg": 32619,
+ "hoehen": [
+  "arktis",
+  "copernicus"
+ ],
+ "rgi": 4,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 0,
+ "schneegrenze": 900,
+ "hauptwind_grad": 311,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Scott Island towers",
+   "lat": 71.15284,
+   "lon": -71.0767,
+   "z": 425,
+   "id": "OBJ_ARCTIC_BAFFIN_ISLAND_SCOTT_ISLAND_TOWERS",
+   "suche_m": 150,
+   "lage": "auf den Ship's Prow an der Nordostspitze der Insel gesetzt wie in OpenStreetMap, 6,9 km neben der Recherche, Höhe aus ArcticDEM"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "res": 5,
+ "kachel_km": null,
+ "offen_punkte": [
+  "Der Ship's Prow steht in OpenStreetMap an der Nordostspitze der Insel, 6,9 km neben der Recherche und 6,4 km neben der Kartenliste. Dort fällt ein Bug aus Fels auf drei Seiten senkrecht ins Meer, deshalb gilt diese Lage. ArcticDEM misst dort 425 m, die Recherche nennt 650 m, die Liste 1001 m. Das ist nicht geklärt.",
+  "Die Routen am Ship's Prow (The Hinayana, Secret of Silence, MantraMandala, Abseilen) sind von Hand an die Nordwand und Ostwand des Bugs gelegt, die Linien in der Wand sind geschätzt.",
+  "Wall of Clouds (Nassariit) liegt wie in der Recherche an der 700 m hohen Nordwand im Westen der Insel, vom Programm gelegt und geschätzt.",
+  "Die Karte ist ein Rechteck um die ganze Insel mit Meer rundherum. Kein Gletscher im Archiv, kein Wald, Granit fest 0.",
+  "Der höchste Punkt der Insel (712 m) liegt im Westen und ist kein Ziel.",
+  "Das Meer ist im ArcticDEM unruhig und lag stellenweise knapp unter 0 m. Es ist von Hand genau auf 0 m gesetzt."
+ ],
+ "wegpunkte_neu": {
+  "ROUTE_SCOTT_ISLAND_TOWERS_PRINCIPAL_TOWER_FIRST_ASCENT_LINE": {
+   "punkte": [
+    [
+     "Meereis unter der Nordwand",
+     71.153514,
+     -71.0767,
+     0
+    ],
+    [
+     "Fuß der Nordwand",
+     71.153271,
+     -71.0767,
+     45
+    ],
+    [
+     "Hängezeltlager",
+     71.1531,
+     -71.0767,
+     238
+    ],
+    [
+     "Höchster Punkt am Ship's Prow",
+     71.15284,
+     -71.0767,
+     425
+    ]
+   ],
+   "enden": [
+    45,
+    238
+   ]
+  },
+  "MM_NEU_SCOTT_MANTRAMANDALA": {
+   "punkte": [
+    [
+     "Meereis unter der Ostwand",
+     71.15284,
+     -71.067526,
+     0
+    ],
+    [
+     "Fuß der Ostwand",
+     71.15284,
+     -71.070028,
+     46
+    ],
+    [
+     "Lager 2 in der Wand",
+     71.15284,
+     -71.073642,
+     210
+    ],
+    [
+     "Höchster Punkt am Ship's Prow",
+     71.15284,
+     -71.0767,
+     425
+    ]
+   ],
+   "enden": [
+    46,
+    210
+   ]
+  },
+  "MM_NEU_SCOTT_SECRET_OF_SILENCE": {
+   "punkte": [
+    [
+     "Meereis rechts der Nordwand",
+     71.153514,
+     -71.077534,
+     0
+    ],
+    [
+     "Wandfuß rechts",
+     71.153289,
+     -71.077256,
+     40
+    ],
+    [
+     "Rechte Wandmitte",
+     71.153118,
+     -71.077034,
+     249
+    ],
+    [
+     "Höchster Punkt am Ship's Prow",
+     71.15284,
+     -71.0767,
+     425
+    ]
+   ],
+   "enden": [
+    40,
+    249
+   ]
+  },
+  "MM_NEU_SCOTT_ABSTIEG": {
+   "punkte": [
+    [
+     "Meereis am Lager",
+     71.153514,
+     -71.076172,
+     0
+    ],
+    [
+     "Unterer Umkehrpunkt",
+     71.153253,
+     -71.076366,
+     38
+    ],
+    [
+     "Mittlerer Umkehrpunkt",
+     71.153082,
+     -71.076505,
+     225
+    ],
+    [
+     "Höchster Punkt am Ship's Prow",
+     71.15284,
+     -71.0767,
+     425
+    ]
+   ],
+   "enden": [
+    38,
+    225
+   ]
+  }
+ },
+ "wegpunkte_grund": "an den Ship's Prow der Landkarte gelegt",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}

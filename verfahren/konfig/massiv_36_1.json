@@ -1,0 +1,74 @@
+{
+ "nr": 41,
+ "name": "Silvretta",
+ "ordner": "massiv_41_silvretta",
+ "stueck": "36.1",
+ "art": "Massiv",
+ "welle": 2,
+ "recherche": [
+  41
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32632,
+ "hoehen": [
+  "schweiz",
+  "oesterreich",
+  "italien5",
+  "italien",
+  "copernicus"
+ ],
+ "rgi": 11,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2100,
+ "schneegrenze": 2850,
+ "hauptwind_grad": 283,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Piz Buin",
+   "lat": 46.84412,
+   "lon": 10.11889,
+   "z": 3312,
+   "id": "OBJ_ALPS_SILVRETTA_PIZ_BUIN",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "wegpunkte_berichtigt": {
+  "Wiesbadener Hütte": [
+   46.86823,
+   10.1163,
+   2443
+  ]
+ },
+ "orte_korrektur": {
+  "Wiesbadener Hütte": {
+   "lat": 46.86823,
+   "lon": 10.1163,
+   "z": 2444
+  }
+ },
+ "wegpunkte_grund": "Lage der Hütte nach OpenStreetMap"
+}

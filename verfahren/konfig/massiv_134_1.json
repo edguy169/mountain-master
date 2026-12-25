@@ -1,0 +1,650 @@
+{
+ "nr": 104,
+ "name": "Rakaposhi-Haramosh Mountains, Rakaposhi",
+ "ordner": "massiv_104_rakaposhi_haramosh",
+ "stueck": "134.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  104,
+  248
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32643,
+ "hoehen": [
+  "nasa_hma"
+ ],
+ "rgi": 14,
+ "halbkugel": "N",
+ "baumgrenze": 3700,
+ "schneegrenze": 4900,
+ "hauptwind_grad": 262,
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Goldener Pfeiler",
+    "gestein": "Marmor",
+    "fest": 1,
+    "umkreis": [
+     36.0635,
+     74.957,
+     1300
+    ]
+   }
+  ],
+  "text": "Gneis nach allgemeiner Kenntnis der Gegend, die Recherche nennt nur am Goldenen Pfeiler ein Gestein (Marmor)"
+ },
+ "gipfel": [
+  {
+   "name": "Rakaposhi",
+   "lat": 36.142593,
+   "lon": 74.489415,
+   "z": 7788,
+   "id": "OBJ_KARAKORAM_RAKAPOSHI_HARAMOSH_MOUNTAINS_RAKAPOSHI",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 22 m neben der Kartenliste"
+  },
+  {
+   "name": "Malubiting",
+   "lat": 36.003422,
+   "lon": 74.876891,
+   "z": 7458,
+   "id": "OBJ_KARAKORAM_RAKAPOSHI_HARAMOSH_MOUNTAINS_MALUBITING",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 80 m neben der Kartenliste"
+  },
+  {
+   "name": "Haramosh Peak",
+   "lat": 35.840611,
+   "lon": 74.897518,
+   "z": 7409,
+   "id": "OBJ_KARAKORAM_RAKAPOSHI_HARAMOSH_MOUNTAINS_HARAMOSH_PEAK",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 92 m neben der Kartenliste"
+  },
+  {
+   "name": "Diran",
+   "lat": 36.121111,
+   "lon": 74.66035,
+   "z": 7266,
+   "id": "OBJ_KARAKORAM_RAKAPOSHI_HARAMOSH_MOUNTAINS_DIRAN",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 31 m neben der Kartenliste"
+  },
+  {
+   "name": "Spantik",
+   "lat": 36.057395,
+   "lon": 74.966079,
+   "z": 7027,
+   "id": "OBJ_KARAKORAM_SPANTIK_SOSBUN_MOUNTAINS_SPANTIK",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 41 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Höhen: High Mountain Asia 8-meter DEM Mosaics V1 (D. Shean, NASA NSIDC DAAC, 2017)",
+  "Höhen in den Lücken: Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Gletscher: Randolph Glacier Inventory (CC BY 4.0)",
+  "Fließgeschwindigkeit: NASA ITS_LIVE",
+  "Wind: NOAA/NCEP Reanalysis"
+ ],
+ "zu_pruefen": [],
+ "hma_kacheln": [
+  336,
+  369
+ ],
+ "hoehen_name": "NASA HMA 8 m (Kacheln 336 und 369, 2002 bis 2016), Lücken Copernicus GLO-30, gerechnet auf 10 m",
+ "grob_rand": [
+  0.12,
+  0.14,
+  0.12,
+  0.14
+ ],
+ "ziel_nah_m": 2500,
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "bild_teile": 12,
+ "bild_anzahl": 4,
+ "gras_bis": 4500,
+ "schnee_ab": 4300,
+ "lawine_faktor": 0.5,
+ "wege_bis_z": 5000,
+ "einheit_klein_km2": 50,
+ "einheit_gross_km2": 170,
+ "einheit_km2": 170,
+ "grenze_linie": [
+  [
+   36.245,
+   74.42
+  ],
+  [
+   36.245,
+   74.5
+  ],
+  [
+   36.225,
+   74.565
+  ],
+  [
+   36.185,
+   74.6
+  ],
+  [
+   36.165,
+   74.66
+  ],
+  [
+   36.14,
+   74.735
+  ],
+  [
+   36.215,
+   74.775
+  ],
+  [
+   36.19,
+   74.82
+  ],
+  [
+   36.165,
+   74.85
+  ],
+  [
+   36.115,
+   74.888
+  ],
+  [
+   36.094,
+   74.915
+  ],
+  [
+   36.09,
+   74.945
+  ],
+  [
+   36.105,
+   74.955
+  ],
+  [
+   36.17,
+   74.993
+  ],
+  [
+   36.09,
+   75.01
+  ],
+  [
+   36.035,
+   75.02
+  ],
+  [
+   36.0,
+   75.06
+  ],
+  [
+   35.975,
+   75.05
+  ],
+  [
+   35.94,
+   75.01
+  ],
+  [
+   35.885,
+   74.985
+  ],
+  [
+   35.865,
+   75.0
+  ],
+  [
+   35.81,
+   74.995
+  ],
+  [
+   35.805,
+   74.95
+  ],
+  [
+   35.77,
+   74.88
+  ],
+  [
+   35.795,
+   74.8
+  ],
+  [
+   35.805,
+   74.735
+  ],
+  [
+   35.86,
+   74.735
+  ],
+  [
+   35.92,
+   74.715
+  ],
+  [
+   35.99,
+   74.71
+  ],
+  [
+   36.03,
+   74.65
+  ],
+  [
+   36.035,
+   74.575
+  ],
+  [
+   36.05,
+   74.46
+  ],
+  [
+   36.1,
+   74.41
+  ],
+  [
+   36.18,
+   74.3
+  ],
+  [
+   36.235,
+   74.31
+  ]
+ ],
+ "wegpunkte_berichtigt": {
+  "MM_NEU_RAKAPOSHI_NORDWESTGRAT_HOLLAENDER|Kurzer Aufstieg rechts vom Versuch 1964 (5200 m)": [
+   36.15,
+   74.4352,
+   5200
+  ],
+  "MM_NEU_RAKAPOSHI_NORDWESTGRAT_HOLLAENDER|Vereinigung mit der Route von 1979 (6000 m)": [
+   36.1547,
+   74.443,
+   6000
+  ],
+  "Lager 1 der Südwand (5200 m)": [
+   36.1187,
+   74.503,
+   5200
+  ],
+  "Lager 1 auf rund 4800 m in der Wand": [
+   36.146888,
+   74.627447,
+   4800
+  ],
+  "Westsattel, Lager 2 (5700 m)": [
+   36.137509,
+   74.62638,
+   5700
+  ],
+  "Lager 3 am Westgrat (6200 m)": [
+   36.128819,
+   74.644647,
+   6200
+  ],
+  "Felsturm am Fuß des Schlusshangs (6850 m)": [
+   36.1237,
+   74.6542,
+   6850
+  ],
+  "Basislager oberhalb von Bagrot im Süden": [
+   36.11354,
+   74.602271,
+   3600
+  ],
+  "Südflanke auf 4600 m": [
+   36.116,
+   74.625,
+   4600
+  ],
+  "Südflanke unter dem Westgrat (5300 m)": [
+   36.1285,
+   74.6265,
+   5300
+  ],
+  "Basislager am Barpu-Gletscher (Nagar)": [
+   36.0815,
+   74.9,
+   4066
+  ],
+  "MM_NEU_SPANTIK_DREAM_2009|Koreanische Linie auf 5900 m": [
+   36.060998,
+   74.955529,
+   5900
+  ],
+  "MM_NEU_SPANTIK_DREAM_2009|Koreanisches Hochlager (6500 m)": [
+   36.060098,
+   74.959749,
+   6500
+  ],
+  "Wandfuß unter dem Ostgrat (5200 m)": [
+   36.041351,
+   74.984403,
+   5200
+  ],
+  "Biwak auf dem Ostgrat (5900 m)": [
+   36.051538,
+   74.979294,
+   5900
+  ],
+  "Letztes Biwak (6700 m)": [
+   36.055323,
+   74.97041,
+   6700
+  ],
+  "Plateau unter der Gipfelpyramide (6800 m)": [
+   36.055954,
+   74.969078,
+   6800
+  ],
+  "Umkehrpunkt kurz unter dem Gipfel (6999 m)": [
+   36.057125,
+   74.966412,
+   6999
+  ],
+  "ROUTE_RAKAPOSHI_EAST_RIDGE|Rakaposhi Ostgipfel": [
+   36.144879,
+   74.518968,
+   7010
+  ],
+  "Schneeterrasse unter der Gipfelpyramide": [
+   36.1461,
+   74.461,
+   6140
+  ],
+  "Lager 4 am Rand der Terrasse (6500 m)": [
+   36.146,
+   74.4668,
+   6500
+  ],
+  "Basislager am Minapin-Gletscher (3900 m)": [
+   36.1795,
+   74.599,
+   3644
+  ],
+  "Basislager am Chogo-Lungma-Gletscher (4370 m)": [
+   35.9904,
+   75.0145,
+   4370
+  ]
+ },
+ "orte_korrektur": {
+  "Basislager am Chogo-Lungma-Gletscher (4200 m)": {
+   "lat": 35.987,
+   "lon": 75.02,
+   "z": 4185
+  },
+  "Eissattel Polan La, Lager 2 (5850 m)": {
+   "lat": 36.0361,
+   "lon": 74.9071,
+   "z": 5756
+  },
+  "Lager 3 am Grat des Nordgipfels (6200 m)": {
+   "lat": 36.0288,
+   "lon": 74.9042,
+   "z": 6215
+  },
+  "Malubiting Nordgipfel": {
+   "lat": 36.020577,
+   "lon": 74.903945,
+   "z": 6843
+  },
+  "Lager 4 auf dem oberen Plateau (6550 m)": {
+   "lat": 36.0212,
+   "lon": 74.8985,
+   "z": 6514
+  },
+  "Rakaposhi Ostgipfel": {
+   "lat": 36.144879,
+   "lon": 74.518968,
+   "z": 7010
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_MALUBITING_NORTHEAST_RIDGE_VIA_NORTH_PEAK": {
+   "punkte": [
+    [
+     "Basislager am Chogo-Lungma-Gletscher (4200 m)",
+     35.987,
+     75.02,
+     4185
+    ],
+    [
+     "Fuß der Eiswand unter dem Polan La",
+     36.0295,
+     74.921,
+     5274
+    ],
+    [
+     "Eissattel Polan La, Lager 2 (5850 m)",
+     36.0361,
+     74.9071,
+     5756
+    ],
+    [
+     "Lager 3 am Grat des Nordgipfels (6200 m)",
+     36.0288,
+     74.9042,
+     6215
+    ],
+    [
+     "Malubiting Nordgipfel",
+     36.020577,
+     74.903945,
+     6843
+    ],
+    [
+     "Lager 4 auf dem oberen Plateau (6550 m)",
+     36.0212,
+     74.8985,
+     6514
+    ],
+    [
+     "Depot unter dem Sattel (7150 m)",
+     36.0045,
+     74.8847,
+     7141
+    ],
+    [
+     "Gipfel Malubiting",
+     36.003422,
+     74.876891,
+     7458
+    ]
+   ],
+   "enden": [
+    5274,
+    5756,
+    6215,
+    6843,
+    6514,
+    7141
+   ]
+  },
+  "ROUTE_MALUBITING_POLISH_NORTH_APPROACH_POLAN_LA_LINE": {
+   "punkte": [
+    [
+     "Basislager am Chogo-Lungma-Gletscher (4200 m)",
+     35.987,
+     75.02,
+     4185
+    ],
+    [
+     "Fuß der Eiswand unter dem Polan La",
+     36.0295,
+     74.921,
+     5274
+    ],
+    [
+     "Eissattel Polan La, Lager 2 (5850 m)",
+     36.0361,
+     74.9071,
+     5756
+    ],
+    [
+     "Lager 3 am Grat des Nordgipfels (6200 m)",
+     36.0288,
+     74.9042,
+     6215
+    ],
+    [
+     "Malubiting Nordgipfel",
+     36.020577,
+     74.903945,
+     6843
+    ]
+   ],
+   "enden": [
+    5274,
+    5756,
+    6215
+   ]
+  }
+ },
+ "wegpunkte_grund": "Lage nach den Berichten im Himalayan Journal und nach dem gemessenen Gelände neu gesetzt.",
+ "zwischenpunkte": [
+  {
+   "berg": "Malubiting",
+   "von": "Basislager am Chogo-Lungma-Gletscher (4200 m)",
+   "nach": "Fuß der Eiswand unter dem Polan La",
+   "punkte": [
+    [
+     "Chogo-Lungma-Gletscher",
+     36.0,
+     74.988,
+     4555
+    ],
+    [
+     "Oberer Chogo-Lungma-Gletscher",
+     36.012,
+     74.958,
+     4870
+    ],
+    [
+     "Kessel unter dem Polan La",
+     36.022,
+     74.933,
+     5120
+    ]
+   ]
+  },
+  {
+   "berg": "Malubiting",
+   "von": "Lager 4 auf dem oberen Plateau (6550 m)",
+   "nach": "Depot unter dem Sattel (7150 m)",
+   "punkte": [
+    [
+     "Plateau",
+     36.0175,
+     74.889,
+     6600
+    ],
+    [
+     "Seracstufe",
+     36.0125,
+     74.8905,
+     6720
+    ]
+   ]
+  },
+  {
+   "berg": "Spantik",
+   "von": "Basislager am Barpu-Gletscher (Nagar)",
+   "nach": "Hängegletscher unter dem Goldenen Pfeiler (4900 m)",
+   "punkte": [
+    [
+     "Gletscher vor dem Pfeiler",
+     36.0672,
+     74.917,
+     4420
+    ],
+    [
+     "Gletscherbogen",
+     36.0705,
+     74.93,
+     4500
+    ],
+    [
+     "Gletscher unter dem Pfeiler",
+     36.0755,
+     74.939,
+     4640
+    ]
+   ]
+  },
+  {
+   "berg": "Spantik",
+   "von": "Basislager am Chogo-Lungma-Gletscher (4370 m)",
+   "nach": "Wandfuß unter dem Ostgrat (5200 m)",
+   "punkte": [
+    [
+     "Gletscher östlich des Südostgrats",
+     36.02,
+     75.008,
+     4750
+    ],
+    [
+     "Kessel unter dem Ostgrat",
+     36.032,
+     74.996,
+     4850
+    ]
+   ]
+  }
+ ],
+ "grenze_regel": "Von Hand durch die Täler gelegt (Hunza, Minapin, Barpu, Chogo Lungma, Phuparash, Bagrot), über die Kämme nur an niedrigen Stellen. Das Gelände zwischen Malubiting und Haramosh gehört dazu, sonst hätte das Stück eine Lücke",
+ "gipfel_dazu": [
+  {
+   "name": "Rakaposhi Ostgipfel",
+   "lat": 36.144879,
+   "lon": 74.518968,
+   "z": 7010,
+   "suche_m": 60
+  },
+  {
+   "name": "Malubiting Nordgipfel",
+   "lat": 36.020577,
+   "lon": 74.903945,
+   "z": 6843,
+   "suche_m": 60
+  },
+  {
+   "name": "Laila Peak",
+   "lat": 35.955604,
+   "lon": 74.961909,
+   "z": 6986,
+   "suche_m": 60
+  },
+  {
+   "name": "Mani Peak",
+   "lat": 35.8604,
+   "lon": 74.96406,
+   "z": 6685,
+   "suche_m": 100
+  }
+ ],
+ "lawine_faktor_grund": "Wie am K2 und Broad Peak (Karakorum, trockener als der Himalaya), Annahme.",
+ "offen_punkte": [
+  "**Grenze.** Von Hand durch die Täler gelegt. Die Karte ist mit 1.634 km² größer als in der Liste (1.117 km²), weil das Gelände zwischen Malubiting und Haramosh und die Basislager dazugehören.",
+  "**Höhen.** Die NASA misst nur etwa ein Drittel der Karte, der Rest ist Copernicus mit 30 m. Steile Wände sind dort zu weich. Der Malubiting wurde deshalb um 154 m angehoben.",
+  "**Malubiting.** Der Polan La liegt im Gelände auf 5.756 m statt 5.840 m. Er stand in der Recherche auf der Nordseite, das Basislager am falschen Gletscher. Welche Kuppe der Nordgipfel ist, ist aus den Berichten erschlossen.",
+  "**Diran.** Lager 1 und der Westsattel standen auf der Südseite und liegen jetzt in der Nordwestflanke und auf dem Westgrat. Das Basislager steht nach OpenStreetMap am Nordrand des Minapin-Gletschers, 250 m tiefer als in der Recherche.",
+  "**Spantik.** Der Ostgrat beginnt jetzt im Kessel südöstlich des Grats, die Route „Dream 2009“ rechts vom Goldenen Pfeiler. Beide Linien sind nach der Beschreibung gelegt.",
+  "**Lageprüfung.** Drei Routen meldet sie als falsch, einzeln nachgesehen sind sie richtig. Der Nordwestgrat (zwei Linien) beginnt am Biro-Gletscher im Südwesten und endet über den Südwestgrat, der Südwestsporn am Spantik kommt von Westen über das Plateau."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}

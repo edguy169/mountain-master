@@ -5,7 +5,13 @@ Eigene Sätze für offen.md stehen in der Konfig unter offen_punkte (Liste)."""
 import sys,os,json,shutil,subprocess,glob,time,numpy as np
 import laden,recherche
 H=os.path.dirname(os.path.abspath(__file__));zahl=lambda v,n=0:format(v,',.%df'%n).replace(',','X').replace('.',',').replace('X','.')
-def lauf(k,was):r=subprocess.run([sys.executable,os.path.join(H,'pruefen_karte.py'),k,was],capture_output=True,text=True);return r.returncode==0,r.stdout
+def lauf(k,was):
+    """Lief die Prüfung nach dem letzten Schreiben der Karte schon (karte.py), gilt ihr Protokoll, sonst läuft sie jetzt. Bei großen Karten spart das bis zu 20 Minuten"""
+    f=laden.arbeit(k)+was+'.log';O=os.path.join(laden.MASSIVE,laden.konfig(k)['ordner'])+'/'
+    if os.path.exists(f):
+        t=open(f,encoding='utf8',errors='replace').read();neu=max(os.path.getmtime(q) for q in glob.glob(O+'**',recursive=True) if os.path.isfile(q) and os.path.basename(q) not in ('offen.md','pruefung.txt','widerspruch.txt'))
+        if os.path.getmtime(f)>neu and {'pruefen':'FERTIG: ja','widerspruch':'WIDERSPRUCHSFREI: ja','selbst':'Selbsttest:'}[was] in t:return True,t
+    r=subprocess.run([sys.executable,os.path.join(H,'pruefen_karte.py'),k,was],capture_output=True,text=True);return r.returncode==0,r.stdout
 def offen(k,K,O,selbst):
     import packung as PK
     A=laden.arbeit(k);M=json.load(open(O+'massiv.json',encoding='utf8'));R=json.load(open(O+'routen.json',encoding='utf8'));fj=json.load(open(O+'felder.json'));b=PK.felder_roh(O);n=fj['n'];F={c['name']:np.frombuffer(b,'<'+c['typ'],n,c['von']) for c in fj['spalten']};L=[r for r in R if r['felder']];gl=F['gletscher']>0

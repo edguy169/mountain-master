@@ -1,0 +1,85 @@
+{
+ "nr": 185,
+ "name": "Central Mexican Volcanoes, Popocatépetl",
+ "ordner": "massiv_185_central_mexican_volcanoes_popocatepetl",
+ "stueck": "228.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  185
+ ],
+ "landschaft": [
+  "grob",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32614,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 16,
+ "halbkugel": "N",
+ "bild_monate": [
+  12,
+  1,
+  2
+ ],
+ "baumgrenze": 4000,
+ "schneegrenze": 5000,
+ "hauptwind_grad": 255,
+ "res": 5,
+ "bild_res": 10,
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 2,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Popocatépetl",
+   "lat": 19.0225,
+   "lon": -98.62806,
+   "z": 5426,
+   "id": "OBJ_MEXICO_CENTRAL_AMERICA_TRANS_MEXICAN_VOLCANIC_BELT_POPOCATEPETL",
+   "suche_m": 150
+  },
+  {
+   "name": "Iztaccíhuatl",
+   "lat": 19.17611,
+   "lon": -98.64083,
+   "z": 5230,
+   "id": "OBJ_MEXICO_CENTRAL_AMERICA_TRANS_MEXICAN_VOLCANIC_BELT_IZTACCIHUATL",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 4400,
+ "grenze_ring": {
+  "kern_m": 2500,
+  "schliessen_m": 5000,
+  "weit_m": 3000
+ },
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Die Linien hat das Programm selbst gelegt, sie sind geschätzt. Tlamacas, La Joya und die Hütten am Iztaccíhuatl stehen nach der Recherche, zwei davon fand die Prüfung nicht in OpenStreetMap.",
+  "Baumgrenze 4000 m und Schneegrenze 5000 m sind geschätzt. Am Popocatépetl gibt es kein Eis mehr, am Iztaccíhuatl bleiben 0,2 km² nach dem Satellitenbild.",
+  "Die Grenze ist ein Ring um beide Berge (365 km² statt 287 km² in der Liste), weil die Talregel bis in die Ebene gereicht hätte (1395 km²)."
+ ]
+}

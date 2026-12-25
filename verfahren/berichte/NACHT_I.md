@@ -4,6 +4,9 @@ Begonnen am 24.12.2026 um 22:19 Uhr. Gebaut mit `verfahren/programm/`, je Karte 
 
 | Stück | Karte | Felder | Routen, dazu Verweise | MB | Beide Prüfungen | Falsche Routen, Hütten (berichtigt) | Höhen und Annahmen |
 |---|---|---|---|---|---|---|---|
+| 36.1 | Silvretta | 33.463 | 3, 2 | 12,0 | ja, ja | Wiesbadener Hütte 929 m daneben | Schweiz und Österreich, Naht 0,1 m. 92 km². Weg von der Tuoihütte beginnt rund 300 m nördlich der Hütte |
+| 62.1 | Julische Alpen | 173.325 | 26, 6 | 50,0 | ja, ja | 2 Routen, 7 Hütten und Punkte bis 1,7 km | Slowenien 1 m, am Rand Italien 5 m. 238 km². Drei Routen an der Sphinx nur 25 m auseinander |
+| 61.1 | Hohe Tatra | 123.875 | 39, 11 | 33,0 | ja, ja | 1 Route, 3 Hütten oder Scharten, 6 Gipfel bis 100 m | Slowakei 2 m und Polen (beide neu angeschlossen). 317 km². Verlauf in den Wänden geschätzt |
 | 63.1 | Steiner Alpen | 84.649 | 24, 6 | 23,8 | ja, ja | 4 Routen, 0 Hütten | Slowenien 1 m (neu angeschlossen). 123 km², Grenze von Hand. Routen in der Nordwand der Skuta geschätzt verteilt |
 | 17.1 | Allgäuer und Lechtaler Alpen | 289.451 | 36, 7 | 70,0 | ja, ja | 13 Routen (eine lag am falschen Berg), 6 von 7 Hütten bis 2 km, 6 Scharten und Orte | Österreich und Bayern 1 m, keine Stufe an der Grenze. 508 km², Grenze von Hand. Kleiner Haken (45 m) unter dem Gipfel der Trettachspitze |
 | 22.1 | Hochschwab | 43.593 | 12, 1 | 14,0 | ja, ja | 12 Routen neu gelegt (4 mit Einstieg auf der Hochfläche statt am Wandfuß), 5 Hütten und Punkte bis 880 m | Österreich 1 m. Grenze von Hand im Tal, 70 km² |
@@ -12,6 +15,11 @@ Begonnen am 24.12.2026 um 22:19 Uhr. Gebaut mit `verfahren/programm/`, je Karte 
 ## Hängt
 
 Bisher nichts.
+
+## Später nachsehen
+
+- **Hohe Tatra, polnischer Teil.** Die Laserdaten des Landes kommen über die Kacheln von Mapterhorn. Nennung steht dabei, die Bedingungen von Mapterhorn sind noch nicht nachgelesen. Ist das Weitergeben dort nicht erlaubt, den polnischen Teil (20 %) mit Copernicus neu bauen.
+- **Steiner und Julische Alpen, Tatra.** Der Verlauf einzelner Wandrouten (Skuta Nordwand, Planjava Südostwand, Sphinx am Triglav) ist geschätzt.
 
 ## Fragen mit Vorschlag
 
