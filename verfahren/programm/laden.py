@@ -154,6 +154,11 @@ def laden_karte(nr,was=('z','eis','bild','osm')):
             ziel=from_origin(xa,yb,res,res)
         B=ecken(K,ziel.c,ziel.f-form[0]*res,ziel.c+form[1]*res,ziel.f);json.dump(dict(ziel=list(ziel)[:6],form=list(form),B=B),open(A+'gitter.json','w'));print('Gitter',form,'Kasten',[round(v,4) for v in B],'km²',round(form[0]*form[1]*res*res/1e6),flush=True)
     G=json.load(open(A+'gitter.json'));B=G['B'];dom=None
+    for f in ('z','z_roh','bild','eis','eis_archiv'):      # nach einem Abbruch mit anderer Grenze kann ein altes Raster in anderer Größe liegen, dann läge alles verschoben
+        f=A+f+'.npy'
+        if not os.path.exists(f):continue
+        q=[a/b for a,b in zip(G['form'],np.load(f,mmap_mode='r').shape[:2])]      # das Bild darf ein ganzes Vielfaches gröber sein
+        if max(abs(v-round(q[0])) for v in q)>.02:os.remove(f);print('Altes Raster in anderer Größe gelöscht',f,flush=True)
     if not os.path.exists(A+'dom.npy'):
         if kasten:m=int(400/res);dom=np.full(form,2,'u1');dom[m:-m,m:-m]=1
         else:

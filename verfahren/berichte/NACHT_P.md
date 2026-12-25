@@ -17,4 +17,6 @@ Nichts.
 
 ## Funde im Programm
 
+Behoben: vergessene Routen durch andere Schreibweise des Namens, alte Raster nach abgebrochenem Laden, Laden der 1-m-Höhen in Japan, Punkte ohne Namen und Routen ohne Lage. Offen sind die Einträge der Liste P in `PROGRAMM_FUNDE.md`.
+
 ## Fragen mit Vorschlag
