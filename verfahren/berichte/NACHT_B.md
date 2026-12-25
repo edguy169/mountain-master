@@ -14,6 +14,7 @@ Chat Südpol und Abenteuerkarten. Alle Karten nur mit `verfahren/programm/` geba
 | 54.1 Ruapehu | 34.454 | 19, dazu 2 Verweise | 10,2 | ja, ja | Alle Linien vom Programm gelegt |
 | 55.1 Taranaki | 35.025 | 10, dazu 2 Verweise | 9,9 | ja, ja | Alle Linien vom Programm gelegt |
 | 289.1 Mount Meru | 29.242 | 4, dazu 2 Verweise | 8,8 | ja, ja | Alle Linien vom Programm gelegt |
+| 290.1 Mount Cameroon | 26.462 | 3, dazu 2 Verweise | 10,4 | ja, ja | Alle Linien vom Programm gelegt |
 <!-- neue Zeile hier -->
 
 ## Hängt
