@@ -28,7 +28,7 @@
  "hauptwind_grad": 237,
  "gestein": {
   "standard": "Granit",
-  "fest": 2,
+  "fest": 1,
   "flaechen": []
  },
  "gipfel": [
@@ -162,6 +162,8 @@
   "Svolværgeita mit 355 m nach der Recherche, im Gelände steht der Turm mit 351 m. Die Kartenliste nannte 569 m. Die zwei Hörner liegen nur gut einen Meter auseinander und sind im Gelände ein einziger Zacken, deshalb wurde nichts nachgeformt.",
   "Alle Linien hat das Programm selbst gelegt, der Verlauf in der Westwand des Presten und an der Geita ist geschätzt.",
   "Die Parkplätze unter dem Presten und in Festvåg sind in der Landkarte nicht als Ort zu finden, ihre Lage stammt aus der Recherche.",
-  "Höhen aus Norwegen (genau) für 58 Prozent, der Rest aus dem Arktis-Modell mit 2 m, das ist vor allem Meer und Küste. Schneegrenze 1.050 m geschätzt, es gibt kein Eis."
- ]
+  "Höhen aus Norwegen (genau) für 58 Prozent, der Rest aus dem Arktis-Modell mit 2 m, das ist vor allem Meer und Küste. Schneegrenze 1.050 m geschätzt, es gibt kein Eis.",
+  "Festigkeit des Gesteins am 25.12.2026 an die Recherche angeglichen und neu gebaut (Version 2)."
+ ],
+ "version": 2
 }
