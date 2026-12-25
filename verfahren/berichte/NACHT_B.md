@@ -17,6 +17,7 @@ Chat Südpol und Abenteuerkarten. Alle Karten nur mit `verfahren/programm/` geba
 | 290.1 Mount Cameroon | 26.462 | 3, dazu 2 Verweise | 10,4 | ja, ja | Alle Linien vom Programm gelegt |
 | 303.1 Karisimbi (Virunga) | 9.660 | 1, dazu 2 Verweise | 4,8 | ja, ja | Linie vom Programm gelegt, läuft stellenweise bis rund 300 m neben dem Weg der Landkarte |
 | 274.1 Mount Erebus | 18.995 | 4, dazu 2 Verweise | 7,6 | ja, ja | Gipfel auf die höchste Stelle des Kraterrands gesetzt, Höhen dort 22 m zu hoch und auf 3794 m gebracht |
+| 210.1 Kilimanjaro | 96.251 | 34, dazu 4 Verweise | 17,8 | ja, ja | 44 Punkte vom Programm verschoben, im Mittel 544 m. 970 km² statt 226, sonst fehlen die Zustiege, deshalb Raster 10 m. Gletscher aus dem Archiv |
 <!-- neue Zeile hier -->
 
 ## Hängt

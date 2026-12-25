@@ -80,7 +80,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 44.1 Fuji | 1 | 113 | Copernicus 30 m |
 | [ ] | 45.1 Übrige Berge in Japan, Daisen | 1 | 113 | Copernicus 30 m |
 | [ ] | 46.1 Übrige Berge in Japan, Rishiri | 1 | 113 | Copernicus 30 m |
-| [ ] | 210.1 Kilimanjaro | 2 | 226 | Copernicus 30 m |
+| [x] | 210.1 Kilimanjaro | 2 | 226 | Copernicus 30 m |
 | [x] | 289.1 Meru Massif | 1 | 113 | Copernicus 30 m |
 | [x] | 290.1 Mount Cameroon | 1 | 113 | Copernicus 30 m |
 | [x] | 303.1 Virunga | 1 | 113 | Copernicus 30 m |
