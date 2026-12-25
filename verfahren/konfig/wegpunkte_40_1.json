@@ -1,0 +1,2691 @@
+{
+ "stand": "gerechnet von lagen.py rechnen",
+ "routen": {
+  "MM_NEU_HOTAKA_MINAMIRYO": [
+   {
+    "name": "Suedgrat Schneefeld Dakesawa",
+    "lat": 36.276847,
+    "lon": 137.646424,
+    "z": 2200,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.276917,
+    "lon": 137.647317,
+    "z": 2200,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.276987,
+    "lon": 137.648209,
+    "z": 2200,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.27725,
+    "lon": 137.648552,
+    "z": 2205,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.277961,
+    "lon": 137.649021,
+    "z": 2234,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.278671,
+    "lon": 137.649491,
+    "z": 2269,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.279212,
+    "lon": 137.649509,
+    "z": 2294,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.27983,
+    "lon": 137.650086,
+    "z": 2332,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.28028,
+    "lon": 137.650102,
+    "z": 2344,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.28063,
+    "lon": 137.650559,
+    "z": 2397,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.280996,
+    "lon": 137.650349,
+    "z": 2447,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Suedgrat Einstieg Südgrat",
+    "lat": 36.281263,
+    "lon": 137.650469,
+    "z": 2480,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.281619,
+    "lon": 137.650704,
+    "z": 2531,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.282609,
+    "lon": 137.650737,
+    "z": 2626,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.283605,
+    "lon": 137.650548,
+    "z": 2742,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.284433,
+    "lon": 137.649797,
+    "z": 2830,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Suedgrat Wendeltreppe",
+    "lat": 36.28454,
+    "lon": 137.649021,
+    "z": 2830,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.284798,
+    "lon": 137.649587,
+    "z": 2865,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.285331,
+    "lon": 137.649939,
+    "z": 2915,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.286231,
+    "lon": 137.649969,
+    "z": 3002,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.286601,
+    "lon": 137.649536,
+    "z": 3032,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Suedgrat Kopf des Südgrats",
+    "lat": 36.287409,
+    "lon": 137.649675,
+    "z": 3095,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.28822,
+    "lon": 137.649702,
+    "z": 3145,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.28924,
+    "lon": 137.648401,
+    "z": 3184,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.289343,
+    "lon": 137.647848,
+    "z": 3190,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_HOTAKA_KOBUONE": [
+   {
+    "name": "Kobu Fuß des Kobu Grats",
+    "lat": 36.28276,
+    "lon": 137.643952,
+    "z": 2740,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.283568,
+    "lon": 137.64409,
+    "z": 2740,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.283825,
+    "lon": 137.644656,
+    "z": 2748,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kobu Kopf der Kobu",
+    "lat": 36.284731,
+    "lon": 137.644464,
+    "z": 2860,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.285274,
+    "lon": 137.644371,
+    "z": 2913,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.285551,
+    "lon": 137.644046,
+    "z": 2953,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.286452,
+    "lon": 137.644076,
+    "z": 3043,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.287097,
+    "lon": 137.64343,
+    "z": 3121,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.287547,
+    "lon": 137.643446,
+    "z": 3131,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.287723,
+    "lon": 137.643674,
+    "z": 3149,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.287708,
+    "lon": 137.644342,
+    "z": 3131,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.288231,
+    "lon": 137.645138,
+    "z": 3107,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.288219,
+    "lon": 137.645695,
+    "z": 3136,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.288647,
+    "lon": 137.646711,
+    "z": 3151,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.289343,
+    "lon": 137.647848,
+    "z": 3190,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_HOTAKA_HIDAONE": [
+   {
+    "name": "Hida Fuß des Hida Grats",
+    "lat": 36.288687,
+    "lon": 137.640812,
+    "z": 2930,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.288247,
+    "lon": 137.640352,
+    "z": 2930,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.288154,
+    "lon": 137.64046,
+    "z": 2945,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.288132,
+    "lon": 137.641461,
+    "z": 3032,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hida Hida Grat Mitte",
+    "lat": 36.288198,
+    "lon": 137.642577,
+    "z": 3060,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.287827,
+    "lon": 137.64301,
+    "z": 3129,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hida Gendarme Nordwest",
+    "lat": 36.287818,
+    "lon": 137.643455,
+    "z": 3163,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.287793,
+    "lon": 137.644567,
+    "z": 3163,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.288231,
+    "lon": 137.645138,
+    "z": 3163,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.288647,
+    "lon": 137.646711,
+    "z": 3163,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.289343,
+    "lon": 137.647848,
+    "z": 3190,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_YARI_TORYO": [
+   {
+    "name": "Ostrippe Tenjo Schlucht",
+    "lat": 36.346845,
+    "lon": 137.659933,
+    "z": 2320,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.346677,
+    "lon": 137.65937,
+    "z": 2320,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.346149,
+    "lon": 137.658795,
+    "z": 2320,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.345258,
+    "lon": 137.658319,
+    "z": 2324,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.345281,
+    "lon": 137.657317,
+    "z": 2388,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.344843,
+    "lon": 137.656745,
+    "z": 2445,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.344955,
+    "lon": 137.655747,
+    "z": 2519,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.345067,
+    "lon": 137.654748,
+    "z": 2574,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.344544,
+    "lon": 137.65395,
+    "z": 2633,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.344552,
+    "lon": 137.653616,
+    "z": 2655,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.344106,
+    "lon": 137.653378,
+    "z": 2681,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.343581,
+    "lon": 137.652692,
+    "z": 2739,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.343311,
+    "lon": 137.652683,
+    "z": 2707,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.342703,
+    "lon": 137.65166,
+    "z": 2793,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.342342,
+    "lon": 137.651647,
+    "z": 2811,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Ostrippe Ostrippe Mitte",
+    "lat": 36.341999,
+    "lon": 137.650856,
+    "z": 2890,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.342034,
+    "lon": 137.649297,
+    "z": 3006,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.342071,
+    "lon": 137.647628,
+    "z": 3180,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_BYOBU_UNRYO": [
+   {
+    "name": "Unryo Mündung der Rinne eins",
+    "lat": 36.304025,
+    "lon": 137.692549,
+    "z": 1770,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.304316,
+    "lon": 137.691668,
+    "z": 1770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.305334,
+    "lon": 137.690478,
+    "z": 1770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.305344,
+    "lon": 137.690033,
+    "z": 1770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.304206,
+    "lon": 137.688547,
+    "z": 1709,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.303067,
+    "lon": 137.68706,
+    "z": 1770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.303005,
+    "lon": 137.685833,
+    "z": 1793,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Unryo Fuß des T4 Sporns",
+    "lat": 36.302667,
+    "lon": 137.68482,
+    "z": 1840,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.302239,
+    "lon": 137.683803,
+    "z": 1907,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Unryo Terrasse T4",
+    "lat": 36.301814,
+    "lon": 137.682675,
+    "z": 2040,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Unryo Terrasse am Fächerfels",
+    "lat": 36.301381,
+    "lon": 137.681881,
+    "z": 2180,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Unryo Ende der Route",
+    "lat": 36.301121,
+    "lon": 137.681426,
+    "z": 2290,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_KITAHOTAKA_ABSTIEG": [
+   {
+    "name": "Abstieg Talkessel Karasawa",
+    "lat": 36.278592,
+    "lon": 137.644924,
+    "z": 2335,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.279015,
+    "lon": 137.646163,
+    "z": 2335,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.278463,
+    "lon": 137.646701,
+    "z": 2335,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.278175,
+    "lon": 137.64747,
+    "z": 2335,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.278788,
+    "lon": 137.64827,
+    "z": 2335,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.279579,
+    "lon": 137.649188,
+    "z": 2335,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.279569,
+    "lon": 137.649632,
+    "z": 2335,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.27992,
+    "lon": 137.65009,
+    "z": 2335,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.28028,
+    "lon": 137.650102,
+    "z": 2344,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.281248,
+    "lon": 137.651136,
+    "z": 2488,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.282047,
+    "lon": 137.65172,
+    "z": 2555,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.282845,
+    "lon": 137.652303,
+    "z": 2640,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.283808,
+    "lon": 137.653561,
+    "z": 2804,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.284772,
+    "lon": 137.654818,
+    "z": 2939,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.285465,
+    "lon": 137.656066,
+    "z": 2822,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.286519,
+    "lon": 137.657326,
+    "z": 2642,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.286881,
+    "lon": 137.657227,
+    "z": 2626,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.287621,
+    "lon": 137.656362,
+    "z": 2623,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.288527,
+    "lon": 137.65617,
+    "z": 2587,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.28936,
+    "lon": 137.655196,
+    "z": 2634,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.290278,
+    "lon": 137.654448,
+    "z": 2650,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.291268,
+    "lon": 137.654481,
+    "z": 2650,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.291638,
+    "lon": 137.654049,
+    "z": 2650,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.291999,
+    "lon": 137.654061,
+    "z": 2618,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.292456,
+    "lon": 137.653742,
+    "z": 2641,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.293267,
+    "lon": 137.65377,
+    "z": 2635,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.293815,
+    "lon": 137.653454,
+    "z": 2643,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abstieg Einstieg Südgrat",
+    "lat": 36.294265,
+    "lon": 137.65347,
+    "z": 2650,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.295438,
+    "lon": 137.653398,
+    "z": 2650,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.296699,
+    "lon": 137.653441,
+    "z": 2650,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.297485,
+    "lon": 137.654581,
+    "z": 2650,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.298358,
+    "lon": 137.655835,
+    "z": 2700,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.299261,
+    "lon": 137.655754,
+    "z": 2773,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abstieg Terrasse am Südgrat",
+    "lat": 36.300089,
+    "lon": 137.655003,
+    "z": 2880,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.300834,
+    "lon": 137.653915,
+    "z": 2972,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.301582,
+    "lon": 137.652716,
+    "z": 3042,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.30259,
+    "lon": 137.65197,
+    "z": 3106,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_KITAHOTAKA_DAIKIRETTO": [
+   {
+    "name": "Kiretto Tiefster Punkt der großen Scharte",
+    "lat": 36.311565,
+    "lon": 137.649602,
+    "z": 2750,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.310401,
+    "lon": 137.649228,
+    "z": 2759,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.309411,
+    "lon": 137.649195,
+    "z": 2750,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.309223,
+    "lon": 137.649523,
+    "z": 2750,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.308498,
+    "lon": 137.649721,
+    "z": 2750,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.307763,
+    "lon": 137.650364,
+    "z": 2750,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.30774,
+    "lon": 137.651365,
+    "z": 2750,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.307628,
+    "lon": 137.652364,
+    "z": 2750,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kiretto Fuß der Steilstufe Hidanaki",
+    "lat": 36.306735,
+    "lon": 137.651999,
+    "z": 2850,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.305744,
+    "lon": 137.651966,
+    "z": 2965,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.304726,
+    "lon": 137.653156,
+    "z": 2997,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.303661,
+    "lon": 137.652452,
+    "z": 3093,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.30259,
+    "lon": 137.65197,
+    "z": 3106,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_KITAHOTAKA_TORYO": [
+   {
+    "name": "Ostgrat Schlucht Kitahosawa",
+    "lat": 36.301021,
+    "lon": 137.661715,
+    "z": 2610,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.301299,
+    "lon": 137.661391,
+    "z": 2651,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.301319,
+    "lon": 137.660501,
+    "z": 2707,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.301429,
+    "lon": 137.659614,
+    "z": 2746,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.302264,
+    "lon": 137.658529,
+    "z": 2804,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.303077,
+    "lon": 137.658445,
+    "z": 2813,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Ostgrat Fuß des Ostgrats",
+    "lat": 36.304012,
+    "lon": 137.656918,
+    "z": 2850,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.303564,
+    "lon": 137.656791,
+    "z": 2876,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.303301,
+    "lon": 137.656448,
+    "z": 2911,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.303311,
+    "lon": 137.656003,
+    "z": 2923,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.303767,
+    "lon": 137.655796,
+    "z": 2894,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.304229,
+    "lon": 137.655255,
+    "z": 2903,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.304427,
+    "lon": 137.654482,
+    "z": 2948,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Ostgrat Gratkamm Gojira",
+    "lat": 36.304887,
+    "lon": 137.654052,
+    "z": 2950,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.304103,
+    "lon": 137.652801,
+    "z": 3069,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.303566,
+    "lon": 137.652671,
+    "z": 3102,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.30259,
+    "lon": 137.65197,
+    "z": 3106,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_BYOBU_RUNZE_ZWEI": [
+   {
+    "name": "Rinne zwei Mündung der Rinne eins",
+    "lat": 36.304025,
+    "lon": 137.692549,
+    "z": 1770,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.304316,
+    "lon": 137.691668,
+    "z": 1770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.305334,
+    "lon": 137.690478,
+    "z": 1770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.305344,
+    "lon": 137.690033,
+    "z": 1770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.304206,
+    "lon": 137.688547,
+    "z": 1709,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.303067,
+    "lon": 137.68706,
+    "z": 1770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.302995,
+    "lon": 137.686278,
+    "z": 1776,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.302925,
+    "lon": 137.685385,
+    "z": 1811,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.302575,
+    "lon": 137.684928,
+    "z": 1842,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rinne zwei Einstieg",
+    "lat": 36.30304,
+    "lon": 137.684276,
+    "z": 1845,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.302797,
+    "lon": 137.683042,
+    "z": 1879,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rinne zwei Aussichtsplatz",
+    "lat": 36.302817,
+    "lon": 137.682152,
+    "z": 2000,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Rinne zwei Ende der Eiskletterei",
+    "lat": 36.302737,
+    "lon": 137.681704,
+    "z": 2120,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_KITAHOTAKA_TAKIDANI_ASAWA": [
+   {
+    "name": "Schlucht Mündung der Takidani Schlucht",
+    "lat": 36.304437,
+    "lon": 137.629541,
+    "z": 2125,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.304686,
+    "lon": 137.630551,
+    "z": 2125,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.304121,
+    "lon": 137.631646,
+    "z": 2125,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.304009,
+    "lon": 137.632644,
+    "z": 2160,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.303804,
+    "lon": 137.633751,
+    "z": 2226,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.304152,
+    "lon": 137.634319,
+    "z": 2309,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.30422,
+    "lon": 137.635323,
+    "z": 2378,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.30457,
+    "lon": 137.635781,
+    "z": 2400,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.304736,
+    "lon": 137.636454,
+    "z": 2490,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.304543,
+    "lon": 137.637004,
+    "z": 2518,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.304801,
+    "lon": 137.63757,
+    "z": 2493,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.304947,
+    "lon": 137.639134,
+    "z": 2400,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Schlucht Wasserfallstufen",
+    "lat": 36.304835,
+    "lon": 137.640132,
+    "z": 2400,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.304645,
+    "lon": 137.640571,
+    "z": 2400,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.305611,
+    "lon": 137.641717,
+    "z": 2259,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.305601,
+    "lon": 137.642162,
+    "z": 2270,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.305944,
+    "lon": 137.642953,
+    "z": 2328,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.305924,
+    "lon": 137.643843,
+    "z": 2400,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.306165,
+    "lon": 137.645188,
+    "z": 2463,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.306315,
+    "lon": 137.646529,
+    "z": 2543,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Schlucht Obere Rinne A",
+    "lat": 36.305945,
+    "lon": 137.646962,
+    "z": 2640,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.306644,
+    "lon": 137.647988,
+    "z": 2645,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.306621,
+    "lon": 137.648989,
+    "z": 2717,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Schlucht Scharte der Rinne A",
+    "lat": 36.306059,
+    "lon": 137.649972,
+    "z": 2850,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.305231,
+    "lon": 137.650724,
+    "z": 2865,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.304508,
+    "lon": 137.65081,
+    "z": 2850,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.303788,
+    "lon": 137.650786,
+    "z": 2974,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.30342,
+    "lon": 137.651108,
+    "z": 3028,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.30304,
+    "lon": 137.651986,
+    "z": 3084,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.30259,
+    "lon": 137.65197,
+    "z": 3106,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_KITAHOTAKA_DAI1ONE": [
+   {
+    "name": "Erste Rippe Einstieg erste Rippe",
+    "lat": 36.30439,
+    "lon": 137.648023,
+    "z": 2750,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.304282,
+    "lon": 137.648799,
+    "z": 2795,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Erste Rippe Flanke C",
+    "lat": 36.304083,
+    "lon": 137.649683,
+    "z": 2860,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Erste Rippe Zacken",
+    "lat": 36.303793,
+    "lon": 137.650564,
+    "z": 2960,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.30304,
+    "lon": 137.651986,
+    "z": 3084,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.30259,
+    "lon": 137.65197,
+    "z": 3106,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_KITAHOTAKA_DAI2ONE": [
+   {
+    "name": "Zweite Rippe Einstieg zweite Rippe",
+    "lat": 36.302253,
+    "lon": 137.646837,
+    "z": 2680,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.302318,
+    "lon": 137.647953,
+    "z": 2759,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Zweite Rippe Schlüsselwand",
+    "lat": 36.302384,
+    "lon": 137.649068,
+    "z": 2860,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Zweite Rippe Spitze der zweiten Rippe",
+    "lat": 36.302529,
+    "lon": 137.650632,
+    "z": 2990,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_KITAHOTAKA_DOME_HOKUHEKI": [
+   {
+    "name": "Dom Nordwand Terrasse unter der Nordwand",
+    "lat": 36.302529,
+    "lon": 137.650632,
+    "z": 2990,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Dom Nordwand Stand in der Nordwand",
+    "lat": 36.301706,
+    "lon": 137.651161,
+    "z": 3025,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Dom Nordwand Ausstieg Nordwand",
+    "lat": 36.301879,
+    "lon": 137.651501,
+    "z": 3055,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_BYOBU_WASEDA": [
+   {
+    "name": "Waseda Einstieg Waseda Sporn",
+    "lat": 36.305782,
+    "lon": 137.682588,
+    "z": 1780,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.304961,
+    "lon": 137.683005,
+    "z": 1780,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.304436,
+    "lon": 137.682319,
+    "z": 1826,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.304096,
+    "lon": 137.681417,
+    "z": 1876,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.303665,
+    "lon": 137.680511,
+    "z": 2013,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.303215,
+    "lon": 137.680496,
+    "z": 2138,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.302567,
+    "lon": 137.681253,
+    "z": 2249,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.302297,
+    "lon": 137.681244,
+    "z": 2257,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.302309,
+    "lon": 137.680688,
+    "z": 2269,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.302865,
+    "lon": 137.680038,
+    "z": 2175,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.302877,
+    "lon": 137.679482,
+    "z": 2210,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Waseda Sporn Mitte",
+    "lat": 36.302439,
+    "lon": 137.67891,
+    "z": 2310,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.301831,
+    "lon": 137.677888,
+    "z": 2378,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.301311,
+    "lon": 137.676979,
+    "z": 2492,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.300496,
+    "lon": 137.677174,
+    "z": 2525,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.299482,
+    "lon": 137.678141,
+    "z": 2565,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_BYOBU_KEIO": [
+   {
+    "name": "Keio Fuß des Keio Grats",
+    "lat": 36.297161,
+    "lon": 137.685187,
+    "z": 1960,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.297331,
+    "lon": 137.685639,
+    "z": 1967,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.298402,
+    "lon": 137.686121,
+    "z": 1960,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.299143,
+    "lon": 137.685255,
+    "z": 1960,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.299951,
+    "lon": 137.685394,
+    "z": 1960,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.300591,
+    "lon": 137.684971,
+    "z": 1960,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.300694,
+    "lon": 137.684418,
+    "z": 1999,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.299738,
+    "lon": 137.682826,
+    "z": 2236,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Keio Keio Grat Mitte",
+    "lat": 36.29966,
+    "lon": 137.682267,
+    "z": 2250,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.29888,
+    "lon": 137.680904,
+    "z": 2422,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.298992,
+    "lon": 137.679906,
+    "z": 2489,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.299107,
+    "lon": 137.678796,
+    "z": 2551,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.299482,
+    "lon": 137.678141,
+    "z": 2565,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_BYOBU_LEICHTESTER_WEG": [
+   {
+    "name": "Leicht Hang über Karasawa",
+    "lat": 36.294461,
+    "lon": 137.668952,
+    "z": 2305,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.294446,
+    "lon": 137.669619,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.294791,
+    "lon": 137.670299,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.294596,
+    "lon": 137.67096,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.295117,
+    "lon": 137.671869,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.295112,
+    "lon": 137.672091,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.294744,
+    "lon": 137.672413,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.294719,
+    "lon": 137.673525,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.295512,
+    "lon": 137.674331,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.296055,
+    "lon": 137.674239,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.296493,
+    "lon": 137.67481,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.297303,
+    "lon": 137.674838,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.298201,
+    "lon": 137.67498,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.298462,
+    "lon": 137.675434,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Leicht Sattel Byobu",
+    "lat": 36.298434,
+    "lon": 137.676658,
+    "z": 2395,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Leicht Byobu Ohr",
+    "lat": 36.298417,
+    "lon": 137.677437,
+    "z": 2470,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.298757,
+    "lon": 137.678339,
+    "z": 2541,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.299205,
+    "lon": 137.678466,
+    "z": 2565,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.299482,
+    "lon": 137.678141,
+    "z": 2565,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_BYOBU_ABSTIEG": [
+   {
+    "name": "Abstieg Hang über Karasawa",
+    "lat": 36.294461,
+    "lon": 137.668952,
+    "z": 2305,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.294446,
+    "lon": 137.669619,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.294791,
+    "lon": 137.670299,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.294596,
+    "lon": 137.67096,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.295117,
+    "lon": 137.671869,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.295112,
+    "lon": 137.672091,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.294744,
+    "lon": 137.672413,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.294719,
+    "lon": 137.673525,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.295512,
+    "lon": 137.674331,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.296055,
+    "lon": 137.674239,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.296493,
+    "lon": 137.67481,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.297303,
+    "lon": 137.674838,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.298201,
+    "lon": 137.67498,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.298462,
+    "lon": 137.675434,
+    "z": 2305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abstieg Sattel Byobu",
+    "lat": 36.298434,
+    "lon": 137.676658,
+    "z": 2395,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Abstieg Byobu Ohr",
+    "lat": 36.298417,
+    "lon": 137.677437,
+    "z": 2470,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.298757,
+    "lon": 137.678339,
+    "z": 2541,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.299205,
+    "lon": 137.678466,
+    "z": 2565,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.299482,
+    "lon": 137.678141,
+    "z": 2565,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_BYOBU_CHUO_KANTE": [
+   {
+    "name": "Mitte Mündung der Rinne eins",
+    "lat": 36.304025,
+    "lon": 137.692549,
+    "z": 1770,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.304316,
+    "lon": 137.691668,
+    "z": 1770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.305334,
+    "lon": 137.690478,
+    "z": 1770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.305344,
+    "lon": 137.690033,
+    "z": 1770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.304293,
+    "lon": 137.688661,
+    "z": 1709,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.303243,
+    "lon": 137.687289,
+    "z": 1770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.303255,
+    "lon": 137.686733,
+    "z": 1770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.303625,
+    "lon": 137.6863,
+    "z": 1770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.303638,
+    "lon": 137.685744,
+    "z": 1770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.304198,
+    "lon": 137.684872,
+    "z": 1770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.304208,
+    "lon": 137.684427,
+    "z": 1777,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Mitte Einstieg Mittelwand",
+    "lat": 36.303508,
+    "lon": 137.683512,
+    "z": 1835,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.303518,
+    "lon": 137.683067,
+    "z": 1839,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.3038,
+    "lon": 137.68252,
+    "z": 1845,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.303823,
+    "lon": 137.681519,
+    "z": 1901,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Mitte Mittelkante",
+    "lat": 36.303298,
+    "lon": 137.680833,
+    "z": 2090,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.302595,
+    "lon": 137.680029,
+    "z": 2206,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Mitte Ausstieg Mittelwand",
+    "lat": 36.301804,
+    "lon": 137.679111,
+    "z": 2330,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_BYOBU_RUNZE_EINS": [
+   {
+    "name": "Rinne eins Mündung der Rinne eins",
+    "lat": 36.304025,
+    "lon": 137.692549,
+    "z": 1770,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.304316,
+    "lon": 137.691668,
+    "z": 1770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.305241,
+    "lon": 137.690587,
+    "z": 1770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.305251,
+    "lon": 137.690142,
+    "z": 1770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.304201,
+    "lon": 137.688769,
+    "z": 1707,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.303062,
+    "lon": 137.687283,
+    "z": 1770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.302992,
+    "lon": 137.68639,
+    "z": 1773,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.302925,
+    "lon": 137.685385,
+    "z": 1811,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rinne eins Einstieg",
+    "lat": 36.302495,
+    "lon": 137.68448,
+    "z": 1860,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.302122,
+    "lon": 137.685024,
+    "z": 1860,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.301512,
+    "lon": 137.684112,
+    "z": 1919,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.301527,
+    "lon": 137.683444,
+    "z": 1943,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rinne eins Mitte",
+    "lat": 36.300738,
+    "lon": 137.682415,
+    "z": 2090,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.300388,
+    "lon": 137.681958,
+    "z": 2159,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.300028,
+    "lon": 137.681946,
+    "z": 2191,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.29959,
+    "lon": 137.681374,
+    "z": 2262,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rinne eins Oben",
+    "lat": 36.299523,
+    "lon": 137.680369,
+    "z": 2390,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.299458,
+    "lon": 137.679254,
+    "z": 2496,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.299482,
+    "lon": 137.678141,
+    "z": 2565,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_BYOBU_HOKUHEKI": [
+   {
+    "name": "Nord Einstieg Nordwand",
+    "lat": 36.308566,
+    "lon": 137.687026,
+    "z": 1885,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.308931,
+    "lon": 137.686816,
+    "z": 1885,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.308759,
+    "lon": 137.686476,
+    "z": 1885,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.308884,
+    "lon": 137.684921,
+    "z": 1885,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.308183,
+    "lon": 137.684007,
+    "z": 1798,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.307913,
+    "lon": 137.683997,
+    "z": 1790,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.307037,
+    "lon": 137.682854,
+    "z": 1747,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.306162,
+    "lon": 137.68171,
+    "z": 1781,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.305199,
+    "lon": 137.680452,
+    "z": 1885,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.304838,
+    "lon": 137.68044,
+    "z": 1885,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.304376,
+    "lon": 137.680981,
+    "z": 1885,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nord Nordwand Mitte",
+    "lat": 36.303835,
+    "lon": 137.680962,
+    "z": 1950,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.30277,
+    "lon": 137.680258,
+    "z": 2181,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.301704,
+    "lon": 137.679553,
+    "z": 2291,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.300638,
+    "lon": 137.678849,
+    "z": 2413,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 36.299482,
+    "lon": 137.678141,
+    "z": 2565,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_KITAHOTAKA_CRACKONE": [
+   {
+    "name": "Crackrippe Einstieg Risskante",
+    "lat": 36.303049,
+    "lon": 137.647532,
+    "z": 2700,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.302876,
+    "lon": 137.647192,
+    "z": 2700,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.302754,
+    "lon": 137.648635,
+    "z": 2838,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 36.302927,
+    "lon": 137.648975,
+    "z": 2870,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Crackrippe Risskante Mitte",
+    "lat": 36.302739,
+    "lon": 137.649303,
+    "z": 2870,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 36.302809,
+    "lon": 137.650196,
+    "z": 2937,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Crackrippe Ausstieg Risskante",
+    "lat": 36.30297,
+    "lon": 137.651092,
+    "z": 3000,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_KITAHOTAKA_DOME_NW_KANTE": [
+   {
+    "name": "Dom Nordwestkante Fuß der Nordwestkante",
+    "lat": 36.302364,
+    "lon": 137.649958,
+    "z": 2975,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Dom Nordwestkante Stand an der Kante",
+    "lat": 36.301619,
+    "lon": 137.651047,
+    "z": 3020,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Dom Nordwestkante Ausstieg Nordwestkante",
+    "lat": 36.301714,
+    "lon": 137.650827,
+    "z": 3058,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_KITAHOTAKA_DOME_SEIHEKI": [
+   {
+    "name": "Dom Westwand Fuß der Westwand",
+    "lat": 36.300828,
+    "lon": 137.650129,
+    "z": 2965,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Dom Westwand Westwand Mitte",
+    "lat": 36.301266,
+    "lon": 137.650701,
+    "z": 3010,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Dom Westwand Ausstieg Westwand",
+    "lat": 36.301536,
+    "lon": 137.65071,
+    "z": 3055,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_KITAHOTAKA_P2_FLANKE": [
+   {
+    "name": "P2 Flanke Fuß der Flanke P2",
+    "lat": 36.302326,
+    "lon": 137.647619,
+    "z": 2730,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "P2 Flanke Flanke P2 Mitte",
+    "lat": 36.302391,
+    "lon": 137.648735,
+    "z": 2830,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "P2 Flanke Oberkante P2",
+    "lat": 36.302464,
+    "lon": 137.649516,
+    "z": 2900,
+    "genau": "geschätzt"
+   }
+  ]
+ },
+ "orte": {
+  "Sessho Hütte|2870": [
+   36.338103,
+   137.655848
+  ]
+ }
+}

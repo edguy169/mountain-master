@@ -1,0 +1,698 @@
+{
+ "nr": 49,
+ "name": "Hida-Gebirge, Hotaka-dake",
+ "ordner": "massiv_49_hida_gebirge_hotaka_dake",
+ "stueck": "40.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  49
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32653,
+ "hoehen": [
+  "japan",
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  8,
+  9,
+  10
+ ],
+ "baumgrenze": 2500,
+ "schneegrenze": 9999,
+ "hauptwind_grad": 272,
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Hotaka-dake",
+   "lat": 36.289319,
+   "lon": 137.647875,
+   "z": 3190,
+   "id": "OBJ_EAST_ASIA_OCEANIA_JAPAN_HOTAKA_DAKE",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 21 m neben der Kartenliste"
+  },
+  {
+   "name": "Mount Yari",
+   "lat": 36.342003,
+   "lon": 137.647653,
+   "z": 3180,
+   "id": "OBJ_EAST_ASIA_OCEANIA_JAPAN_MOUNT_YARI",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 15 m neben der Kartenliste"
+  },
+  {
+   "name": "Kita-Hotaka-dake mit Takidani",
+   "lat": 36.3025,
+   "lon": 137.652,
+   "z": 3106,
+   "id": "NEU|Hida-Gebirge|Kita-Hotaka-dake mit Takidani",
+   "suche_m": 150
+  },
+  {
+   "name": "Byōbu-iwa am Hotaka",
+   "lat": 36.2995,
+   "lon": 137.6782,
+   "z": 2575,
+   "id": "NEU|Hida-Gebirge|Byōbu-iwa am Hotaka",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "zu_pruefen": [],
+ "gras_bis": 2950,
+ "offen_punkte": [
+  "Gestein Andesit und verschweißter Tuff, Baumgrenze 2500 m und Wiese bis 2950 m sind geschätzt.",
+  "Hütten, Türme und Sättel nach OpenStreetMap gesetzt, wo die Recherche nur geschätzte Lagen hatte.",
+  "Takidani: die Rippen sind nach dem Gelände in der Reihenfolge von Norden nach Süden gelegt, die genauen Einstiege sind geschätzt. Byōbu-iwa: nur die Terrasse T4 und die Rinnen passen sicher zum Gelände, die übrigen Linien sind geschätzt."
+ ],
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "wegpunkte_berichtigt": {
+  "Karasawa Berghaus im Karasawa": [
+   36.2939,
+   137.6634,
+   2299
+  ],
+  "Karasawa Fuß des Zaiten Rückens": [
+   36.294675,
+   137.656295,
+   2485
+  ],
+  "Karasawa Berghütte im Shiradashi Sattel": [
+   36.29365,
+   137.64815,
+   2960
+  ],
+  "Leicht Berghaus im Karasawa": [
+   36.2939,
+   137.6634,
+   2299
+  ],
+  "Leicht Fuß des Zaiten Rückens": [
+   36.294675,
+   137.656295,
+   2485
+  ],
+  "Leicht Berghütte im Shiradashi Sattel": [
+   36.29365,
+   137.64815,
+   2960
+  ],
+  "Abstieg Berghaus im Karasawa": [
+   36.2939,
+   137.6634,
+   2299
+  ],
+  "Abstieg Fuß des Zaiten Rückens": [
+   36.294675,
+   137.656295,
+   2485
+  ],
+  "Abstieg Berghütte im Shiradashi Sattel": [
+   36.29365,
+   137.64815,
+   2960
+  ],
+  "Traverse Hütte unter dem Yari": [
+   36.341501,
+   137.647915,
+   3080
+  ],
+  "Traverse Minamidake": [
+   36.3191,
+   137.6508,
+   3033
+  ],
+  "Traverse Kita Hotaka Hütte": [
+   36.3037,
+   137.6528,
+   3090
+  ],
+  "Traverse Karasawadake": [
+   36.2966,
+   137.6467,
+   3110
+  ],
+  "Shiradashi Berghütte im Shiradashi Sattel": [
+   36.29365,
+   137.64815,
+   2960
+  ],
+  "Westgrat Gipfel Nishihotaka": [
+   36.279,
+   137.6291,
+   2909
+  ],
+  "Westgrat Gendarme": [
+   36.287746,
+   137.643647,
+   3163
+  ],
+  "Westgrat Pferderücken Umanose": [
+   36.288631,
+   137.646404,
+   3150
+  ],
+  "Tengu Gendarme West": [
+   36.287746,
+   137.643647,
+   3163
+  ],
+  "Winter Gipfel Karasawadake": [
+   36.2966,
+   137.6467,
+   3110
+  ],
+  "Winter Hütte unter dem Oku": [
+   36.29365,
+   137.64815,
+   2960
+  ],
+  "Nordgrat Kessel Karasawa unten": [
+   36.292871,
+   137.664472,
+   2320
+  ],
+  "Nordgrat Sattel zwischen fünf und sechs": [
+   36.2849,
+   137.6643,
+   2821
+  ],
+  "Nordgrat Turm Fünf": [
+   36.2841,
+   137.6624,
+   2966
+  ],
+  "Nordgrat Turm Vier": [
+   36.2837,
+   137.6613,
+   2951
+  ],
+  "Nordgrat Turm Drei": [
+   36.2833,
+   137.661,
+   3025
+  ],
+  "Nordgrat Gipfel Maehotaka": [
+   36.282,
+   137.6606,
+   3090
+  ],
+  "Hojo Ausstieg am Turm": [
+   36.2837,
+   137.6613,
+   2951
+  ],
+  "Matsutaka Ausstieg rechts": [
+   36.2838,
+   137.6614,
+   2946
+  ],
+  "Myojin Myojin Hauptgipfel": [
+   36.2747,
+   137.6603,
+   2931
+  ],
+  "Myojin Gipfel Maehotaka": [
+   36.282,
+   137.6606,
+   3090
+  ],
+  "Sessho Hütte": [
+   36.3386,
+   137.6507,
+   2870
+  ],
+  "Berghütte am Gipfelfuß": [
+   36.341501,
+   137.647915,
+   3080
+  ],
+  "Leicht Sessho Hütte": [
+   36.3386,
+   137.6507,
+   2870
+  ],
+  "Leicht Berghütte am Gipfelfuß": [
+   36.3411,
+   137.6479,
+   3035
+  ],
+  "Abstieg Sessho Hütte": [
+   36.3386,
+   137.6507,
+   2870
+  ],
+  "Abstieg Berghütte am Gipfelfuß": [
+   36.3411,
+   137.6479,
+   3035
+  ],
+  "Ost Sattel Mizumata": [
+   36.3369,
+   137.6702,
+   2480
+  ],
+  "Ost Oyari Hütte": [
+   36.338,
+   137.6551,
+   2870
+  ],
+  "Ost Berghütte am Gipfelfuß": [
+   36.341501,
+   137.647915,
+   3080
+  ],
+  "West Sugoroku Hütte": [
+   36.3693,
+   137.5975,
+   2676
+  ],
+  "West Sattel Senjo": [
+   36.34262,
+   137.636033,
+   2700
+  ],
+  "West Berghütte am Gipfelfuß": [
+   36.341501,
+   137.647915,
+   3080
+  ],
+  "Hida Yaridaira Hütte": [
+   36.3232,
+   137.6299,
+   1990
+  ],
+  "Hida Berghütte am Gipfelfuß": [
+   36.341501,
+   137.647915,
+   3080
+  ],
+  "Nakasaki Berg Okumaru": [
+   36.324065,
+   137.619146,
+   2420
+  ],
+  "Nakasaki Sattel Senjo": [
+   36.34262,
+   137.636033,
+   2700
+  ],
+  "Nakasaki Berghütte am Gipfelfuß": [
+   36.341501,
+   137.647915,
+   3080
+  ],
+  "Kita Nordgrat Sattel": [
+   36.358853,
+   137.661985,
+   2450
+  ],
+  "Kita Turm Doppyo": [
+   36.3533,
+   137.6555,
+   2880
+  ],
+  "Suedost Sessho Hütte unten": [
+   36.3386,
+   137.6507,
+   2870
+  ],
+  "Kosou Berghütte am Gipfelfuß": [
+   36.3411,
+   137.6479,
+   3035
+  ],
+  "Kosou Fuß des kleinen Turms": [
+   36.3428,
+   137.6463,
+   3050
+  ],
+  "Kosou Spitze Koyari": [
+   36.3431,
+   137.6461,
+   2997
+  ],
+  "Hojo Wandfuß Turm Vier": [
+   36.2829,
+   137.6638,
+   2721
+  ],
+  "Hojo Unter dem Überhang": [
+   36.2833,
+   137.6625,
+   2936
+  ],
+  "Matsutaka Wandfuß rechts": [
+   36.2835,
+   137.664,
+   2705
+  ],
+  "Matsutaka Bänder in Wandmitte": [
+   36.2836,
+   137.6627,
+   2935
+  ],
+  "Ostwand Fuß des rechten Felsgrats": [
+   36.281,
+   137.6638,
+   2754
+  ],
+  "Ostwand Felsgrat Mitte": [
+   36.2814,
+   137.6623,
+   2875
+  ],
+  "Ostwand Ausstieg Ostwand": [
+   36.2818,
+   137.6612,
+   3020
+  ],
+  "Dflanke Fuß der D Flanke": [
+   36.2815,
+   137.6636,
+   2756
+  ],
+  "Dflanke D Flanke Mitte": [
+   36.2817,
+   137.6623,
+   2850
+  ],
+  "Dflanke Ausstieg D Flanke": [
+   36.2819,
+   137.6611,
+   3052
+  ],
+  "Jutaro Berghütte Dakesawa": [
+   36.27653,
+   137.64717,
+   2180
+  ],
+  "Tengu Berghütte Dakesawa West": [
+   36.27653,
+   137.64717,
+   2175
+  ],
+  "Jutaro Aussicht Kamoshika": [
+   36.27836,
+   137.65343,
+   2500
+  ],
+  "Jutaro Kimiko Ebene": [
+   36.28113,
+   137.65812,
+   2910
+  ],
+  "Jutaro Tiefster Punkt Hängegrat": [
+   36.28463,
+   137.65528,
+   2935
+  ]
+ },
+ "orte_korrektur": {
+  "Hotaka-dake|Oku Hotaka": {
+   "lat": 36.28917,
+   "lon": 137.64806,
+   "z": 3180
+  },
+  "Hotaka-dake|Hotakadake Berghütte": {
+   "lat": 36.29365,
+   "lon": 137.64815,
+   "z": 2960
+  },
+  "Hotaka-dake|Karasawa Hütte": {
+   "lat": 36.2939,
+   "lon": 137.6634,
+   "z": 2299
+  },
+  "Hotaka-dake|Gendarme": {
+   "lat": 36.2877,
+   "lon": 137.6437,
+   "z": 3144
+  },
+  "Mount Yari|Yarigatake Berghütte": {
+   "lat": 36.3411,
+   "lon": 137.6479,
+   "z": 3035
+  },
+  "Mount Yari|Sessho Hütte": {
+   "lat": 36.3386,
+   "lon": 137.6507,
+   "z": 2861
+  },
+  "Hotaka-dake|Dakesawa Hütte": {
+   "lat": 36.27653,
+   "lon": 137.64717,
+   "z": 2164
+  },
+  "Kitahotaka Berghütte": {
+   "lat": 36.3037,
+   "lon": 137.6528,
+   "z": 3092
+  },
+  "Kita-Hotaka-dake mit Takidani|Karasawa Hütte": {
+   "lat": 36.2939,
+   "lon": 137.6634,
+   "z": 2299
+  }
+ },
+ "wegpunkte_grund": "nach Gelände und OpenStreetMap",
+ "folgt_route": {
+  "MM_NEU_HOTAKA_LEICHTESTER_WEG": "ROUTE_HOTAKA_DAKE_KARASAWA_NORMAL_ROUTE",
+  "MM_NEU_HOTAKA_ABSTIEG": "ROUTE_HOTAKA_DAKE_KARASAWA_NORMAL_ROUTE",
+  "MM_NEU_YARI_LEICHTESTER_WEG": "ROUTE_MOUNT_YARI_YARISAWA_NORMAL_ROUTE",
+  "MM_NEU_YARI_ABSTIEG": "ROUTE_MOUNT_YARI_YARISAWA_NORMAL_ROUTE",
+  "MM_NEU_KITAHOTAKA_ABSTIEG": "MM_NEU_KITAHOTAKA_LEICHTESTER_WEG",
+  "MM_NEU_BYOBU_ABSTIEG": "MM_NEU_BYOBU_LEICHTESTER_WEG"
+ },
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "wegpunkte_neu": {
+  "MM_NEU_KITAHOTAKA_LEICHTESTER_WEG": {
+   "punkte": [
+    [
+     "Leicht Talkessel Karasawa",
+     36.29577,
+     137.66085,
+     2339
+    ],
+    [
+     "Leicht Einstieg Südgrat",
+     36.29955,
+     137.65751,
+     2644
+    ],
+    [
+     "Zwischenpunkt",
+     36.29926,
+     137.65566,
+     2777
+    ],
+    [
+     "Leicht Terrasse am Südgrat",
+     36.3,
+     137.65482,
+     2876
+    ],
+    [
+     "Zwischenpunkt",
+     36.30076,
+     137.65404,
+     2960
+    ],
+    [
+     "Zwischenpunkt",
+     36.30223,
+     137.65221,
+     3073
+    ],
+    [
+     "Gipfel",
+     36.30255,
+     137.65198,
+     3102
+    ]
+   ],
+   "enden": [
+    2644,
+    2876
+   ]
+  },
+  "MM_NEU_KITAHOTAKA_DAI4ONE": {
+   "punkte": [
+    [
+     "Vierte Rippe Schneesattel",
+     36.300525,
+     137.646102,
+     2722
+    ],
+    [
+     "Vierte Rippe Kanten A bis C",
+     36.30036,
+     137.646832,
+     2801
+    ],
+    [
+     "Vierte Rippe Sattel Tsurumu",
+     36.300195,
+     137.647563,
+     2912
+    ],
+    [
+     "Vierte Rippe Kante D Ausstieg",
+     36.300103,
+     137.648342,
+     2990
+    ]
+   ],
+   "enden": [
+    2801,
+    2912
+   ]
+  },
+  "MM_NEU_KITAHOTAKA_DAI3ONE": {
+   "punkte": [
+    [
+     "Dritte Rippe Einstieg dritte Rippe",
+     36.302059,
+     137.647442,
+     2768
+    ],
+    [
+     "Dritte Rippe Zacken Schlüsselstelle",
+     36.301923,
+     137.648542,
+     2920
+    ],
+    [
+     "Dritte Rippe Ausstieg am Grat",
+     36.301677,
+     137.649591,
+     3028
+    ]
+   ],
+   "enden": [
+    2920
+   ]
+  },
+  "MM_NEU_KITAHOTAKA_DOME_CHUORYO": {
+   "punkte": [
+    [
+     "Dom Mittelrippe Einstieg unter dem Dom",
+     36.300561,
+     137.649508,
+     2984
+    ],
+    [
+     "Dom Mittelrippe Kamin mit Klemmblock",
+     36.301071,
+     137.650031,
+     3011
+    ],
+    [
+     "Dom Mittelrippe Kopf des Doms",
+     36.301826,
+     137.650563,
+     3068
+    ]
+   ],
+   "enden": [
+    3011
+   ]
+  },
+  "MM_NEU_KITAHOTAKA_KARASAWADAKE_GRAT": {
+   "punkte": [
+    [
+     "Karasawadake Sattel unter dem Karasawadake",
+     36.29847,
+     137.648057,
+     2953
+    ],
+    [
+     "Zwischenpunkt",
+     36.300172,
+     137.648574,
+     3001
+    ],
+    [
+     "Zwischenpunkt",
+     36.301192,
+     137.649621,
+     3032
+    ],
+    [
+     "Karasawadake Grat vor dem Gipfel",
+     36.301982,
+     137.650936,
+     3061
+    ],
+    [
+     "Zwischenpunkt",
+     36.302338,
+     137.651684,
+     3099
+    ],
+    [
+     "Gipfel",
+     36.30255,
+     137.65198,
+     3102
+    ]
+   ],
+   "enden": [
+    3061
+   ]
+  },
+  "MM_NEU_BYOBU_TORYO": {
+   "punkte": [
+    [
+     "Toryo Fuß des T4 Sporns",
+     36.3027,
+     137.6848,
+     1842
+    ],
+    [
+     "Toryo Terrasse T4",
+     36.30209,
+     137.682812,
+     1974
+    ],
+    [
+     "Toryo Terrasse T2",
+     36.30229,
+     137.682494,
+     2014
+    ],
+    [
+     "Zwischenpunkt",
+     36.301953,
+     137.681886,
+     2167
+    ],
+    [
+     "Toryo Wandausstieg",
+     36.301439,
+     137.681305,
+     2309
+    ]
+   ],
+   "enden": [
+    1974,
+    2014
+   ]
+  }
+ }
+}
