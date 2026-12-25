@@ -228,3 +228,7 @@ Die sechs langen Abenteuer vom ersten Teil, je 50 Läufe mit Können 5 und 8, si
 2. **K2 1986, soll man im Zelt ohne Essen und Gas über 7.000 m frieren?** Heute erfriert im Zelt niemand, auch nicht ohne Gas. Die schlimmen Fälle entstehen erst beim Abstieg. Vorschlag: Über 7.000 m im Zelt ohne Essen und Gas gilt die Zeile, die zwei Stufen kälter ist. Das hatte FIX-W schon gerechnet, dort passte es genau. Mit dem Durst zusammen muss man es neu rechnen.
 3. **An guten Tagen ruht gut die Hälfte statt ein Drittel.** Vorschlag: so lassen und beim großen Eichen ansehen. Mehr Arbeit hieße mehr Wege durch den Eisbruch und mehr Tote.
 4. **Konzept nachziehen.** In der Tabelle der Hochträger steht für die Einfachen Ausdauer 3 im Schnitt, jetzt sind es 4. Vorschlag: im Konzept auf 4 ändern und den Windschutz im Tal bei P118 dazuschreiben.
+
+## Abnahme des zweiten Teils durch den Betreuer (25.12.2026)
+
+Angenommen. Frage 1 ja, aber erst beim großen Eichen. Frage 2 nein, der Auftraggeber hat heute entschieden, dass es über 7.000 m im Zelt keine kältere Zeile gibt. 69 % schwer und der Rest tief erfroren bleibt so und kommt auf die Eichliste. Frage 3 so lassen bis zum großen Eichen. Frage 4 ja, kommt mit Konzept v451.
