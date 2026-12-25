@@ -149,3 +149,5 @@ Die Dateien dürfen gepackt sein. Gespeichert wird auf GitHub, einzelne Dateien 
 
 ## 10. Referenz
 `referenz/` enthält die bisherigen Versuche, `muster_am_everest.py` zeigt, wie die Muster im Beispielbild gezeichnet sind. Die alte 3D-Ansicht zeigt, was schon gefallen hat, sieht aber noch grob aus und darf ganz ersetzt werden. `rechnung/` enthält die Skripte, mit denen die Zahlen zu Lawinen, Seracs, Steinschlag und Sicht geeicht wurden. Pfade darin zeigen auf eine alte Umgebung, die Formeln stimmen.
+
+- **Im Spiel steht nie „geschätzt“ (Auftraggeber, 25.12.2026).** Was geschätzt oder nicht belegt ist, steht nur in unseren Unterlagen (Recherche, `offen`, `jahr_genau`, Berichte). In Namen von Routen, Orten und Bergen, in Texten und auf den Seiten des Spiels kommt es nicht vor. Eine Route mit geschätztem Jahr erscheint wie jede andere.
