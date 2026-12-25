@@ -85,11 +85,33 @@ Berge ab 4.850 m ohne Hütte sind jetzt überall Expeditionen, in Planung, Geld 
 
 ## Drei Welten bis Ende 1985
 
-@DREI@
+Drei Welten mit 1.000 Leuten, die dritte mit Spieler, gezählt wie in RED3-K. Die Prüfung dazu heißt `DreiWelten` und läuft nur auf Wunsch (`MM_DREIWELTEN=1`, `2` oder `3`).
+
+| Kam vor | RED3-K | Jetzt |
+|---|---|---|
+| Kündigungen | 13, 9, 1 | 4, 2, 0 |
+| Verträge mit Förderern | 468, 471, 455 | 399, 417, 422 |
+| Verträge mit Firmen | 131, 131, 136 | 136, 123, 133 |
+| Verlagsverträge | in allen drei | 745, 752, 754 |
+| Zusagen von Stiftungen | in allen drei | 109, 102, 100 |
+| Tote am Berg | in allen drei | 277, 258, 269 |
+| Tote im Alter | nicht genannt | 68, 63, 83 |
+| Herzinfarkt | 4, 4, 5 | 2, 1, 6 |
+| Schlaganfall | nicht genannt | 4, 3, 0 |
+| Raub | 3, 2, 2 | 5, 7, 5 |
+| Entführung | 1, 2, 1 | 2, 1, 2 |
+| Film | nie | 2, 1, 1 |
+
+Nie kamen Umzug, Kinder, Ehrungen und Verträge mit Verein oder Staat vor, aus denselben Gründen wie in RED3-K. Bei den Kündigungen hat RED3-K offenbar anders gezählt, derselbe Lauf vor FIX-10 ergab in Welt 1 auch 4. Niemand war auf zwei Fahrten gleichzeitig.
+
+Was sich gegen denselben Lauf vor FIX-10 geändert hat (Welt 1): Führung liegt am Ende im Schnitt bei 3,9 statt 3,5, Ausdauer bei 6,1 statt 5,7, Kraft bei 5,8 statt 5,4, weil man bei der Arbeit lernt. 1.857 statt 954 von rund 30.000 Fahrten platzen, denn es fehlt öfter das Geld (11.376 statt 7.990 Absagen deswegen). Der Grund ist vermutlich, dass junge Leute mit weniger Erspartem anfangen (R20) und Berge ab 4.850 m jetzt Expeditionen sind. Die echte Planung sollte vorher auf das Geld schauen (`KannBezahlen`), der Platzhalter tut es nicht.
 
 ## Prüfläufe
 
-@LAEUFE@
+- `WeltTests` grün. Zwei Wochen mit 1.000 Leuten dauern 0,35 Sekunden, nach 50 Jahren 0,40 (vorher bis 0,6). Der Spielstand hat nach 50 Jahren 6,5 MB und wächst nur mit Leuten und Chronik.
+- Die längste einzelne Woche in 23 Jahren dauert 1,7 Sekunden, erlaubt sind 2.
+- Gerüst, Spielstände, Karriereseiten und Kindheit grün.
+- @GESAMT@
 
 ## Fragen, jeweils mit Vorschlag
 

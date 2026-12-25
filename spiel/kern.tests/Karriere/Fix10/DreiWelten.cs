@@ -7,7 +7,7 @@ namespace MountainMaster.Tests.Karriere.Fix10;
 /// <summary>Drei Welten mit 1.000 Leuten von 1963 bis Ende 1985, gezählt wie in RED3-K. Dauert Minuten, deshalb nur mit MM_DREIWELTEN=1, 2 oder 3 (die dritte mit Spieler).</summary>
 public static class DreiWelten
 {
-    private sealed class Ohr : Thema { public override string Kennung => "ohr"; public readonly SortedDictionary<string, int> Zahl = new(StringComparer.Ordinal); protected override void Verbinde() => Auf<Meldung>(Zaehle); private void Zaehle(Meldung m) { string n = m.GetType().Name; Dazu(n); foreach (var p in m.GetType().GetProperties()) if (p.PropertyType.IsEnum) Dazu(n + "/" + p.GetValue(m)); if (m is Gestorben g) Dazu("Gestorben/" + g.Art); } private void Dazu(string n) => Zahl[n] = Zahl.GetValueOrDefault(n) + 1; }
+    private sealed class Ohr : Thema { public override string Kennung => "ohr"; public readonly SortedDictionary<string, int> Zahl = new(StringComparer.Ordinal); protected override void Verbinde() => Auf<Meldung>(Zaehle); private void Zaehle(Meldung m) { string n = m.GetType().Name; Dazu(n); foreach (var p in m.GetType().GetProperties()) if (p.PropertyType.IsEnum) Dazu(n + "/" + p.GetValue(m)); } private void Dazu(string n) => Zahl[n] = Zahl.GetValueOrDefault(n) + 1; }
 
     [Pruefung]
     public static void Was_in_dreiundzwanzig_Jahren_vorkommt()

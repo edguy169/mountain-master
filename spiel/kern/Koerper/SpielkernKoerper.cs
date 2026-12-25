@@ -30,8 +30,7 @@ public sealed partial class Spielkern
         return k;
     }
 
-    /// <summary>Alle wieder gesund und ausgeruht, für eine neue einzelne Tour mit denselben Leuten.</summary>
-    /// <summary>In der Karriere behalten alle, die gerade mit dem Spieler am Berg sind, ihren Körper aus der Welt, denn dort steht, was sie mitgebracht haben (Anfrage 30).</summary>
+    /// <summary>Alle wieder gesund und ausgeruht, für eine neue einzelne Tour mit denselben Leuten. In der Karriere behalten alle, die gerade mit dem Spieler am Berg sind, ihren Körper aus der Welt, denn dort steht, was sie mitgebracht haben (Anfrage 30).</summary>
     public void VergissKoerper()
     {
         var da = Karrierewelt?.SpielerAmBerg?.Leute.Where(_koerper.ContainsKey).Select(w => (Wer: w, Koerper: _koerper[w])).ToArray();
