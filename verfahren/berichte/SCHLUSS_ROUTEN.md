@@ -63,6 +63,9 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 | [x] | massiv_71_pyrenaeen_mallos_de_riglos | 0 | 0 | 0 | 0 | 0 | unverändert |
 | [x] | massiv_75_north_cascades_early_winters_spires | 0 | 0 | 0 | 0 | 0 | unverändert |
 | [x] | massiv_78_kanadische_rockies_north_twin_peak | 5 | 0 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_81_ala_archa_kyrgyz_ala_too | 5 | 2 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_85_bariloche_mit_frey_cerro_catedral | 2 | 1 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_94_garhwal_himalaya_meru_peak | 19 | 17 | 0 | 0 | 0 | ja, ja |
 
 ## Behalten wie vorher oder nachzusehen
 
@@ -116,3 +119,10 @@ Fertig, 145 Karten, siehe `SCHLUSS_ROUTEN_WELT.md`.
 - massiv_71_pyrenaeen_mallos_de_riglos, Directa a la Visera: Pendel Pendel nicht eingesetzt, kein Platz auf rund 840 m
 - massiv_75_north_cascades_early_winters_spires, Südturm, Lower East Buttress zur Südostwand: Pendel Pendel nicht eingesetzt, kein Platz auf rund 2190 m
 - massiv_78_kanadische_rockies_north_twin_peak, House-Prezelj, Nordwand (Variante zu Lowe-Jones): Pendel Pendel nicht eingesetzt, kein Platz auf rund 2320 m
+- massiv_81_ala_archa_kyrgyz_ala_too, Linke Nordwand (Kustowski): schwerste Stelle wäre (6, 5) statt (6, 6), bleibt
+- massiv_81_ala_archa_kyrgyz_ala_too, Erster Turm (Belobatschenko): Erster Turm (Gawrilow) verlöre die schwerste Stelle, bleibt
+- massiv_81_ala_archa_kyrgyz_ala_too, Mitte der Nordwand (Bessubkin): Pendel Pendel nicht eingesetzt, kein Platz auf rund 4420 m
+- massiv_85_bariloche_mit_frey_cerro_catedral, Campanile Esloveno, Nordostwand (Fonrouge-Bertoncelj): schwerste Stelle wäre (6, 0) statt (8, 0), bleibt
+- massiv_85_bariloche_mit_frey_cerro_catedral, Torre Principal, Siniestro Total (Westwand): Pendel Pendel nicht eingesetzt, kein Platz auf rund 2292 m
+- massiv_94_garhwal_himalaya_meru_peak, Westgrat (indisch-französisch 1985): schwerste Stelle wäre (5, 5) statt (7, 5), bleibt
+- massiv_94_garhwal_himalaya_meru_peak, Nordpfeiler, Moveable Feast (2016): Pendel Pendel nicht eingesetzt, kein Platz auf rund 6000 m
