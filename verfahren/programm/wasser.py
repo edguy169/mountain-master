@@ -46,6 +46,7 @@ def rechnen(K,A):
         n1=float(W.sum())*res*res/1e6-n0
     if K.get('meer_unter') is not None:      # Laserdaten zeigen das Meer oft unruhig (Wellen, Ebbe): zusammenhängende Flächen bis zu dieser Höhe ab 2 ha sind Wasser
         lab,n=ndi.label(ndi.median_filter(np.asarray(z,'f4'),5)<=float(K['meer_unter']));c=np.bincount(lab.ravel(),minlength=n+1)*res*res;c[0]=0;W[(c>=2e4)[lab]]=1
+    if K.get('eis_antarktis') and os.path.exists(A+'meer.npy'):W|=np.load(A+'meer.npy').astype('u1')
     f=A+'wasser.%d.npy'%os.getpid();np.save(f,W);os.replace(f,A+'wasser.npy');print('Wasser km²: Umrisse %.2f (dabei %d Ringe aus %d Uferstücken), dazu ebene Flächen %.2f'%(n0,len(R),len(auf),n1),flush=True);return W
 def raster(K,A):
     if not os.path.exists(A+'wasser.npy') or os.path.getmtime(A+'wasser.npy')<os.path.getmtime(A+'z.npy'):rechnen(K,A)

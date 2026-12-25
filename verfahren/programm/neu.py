@@ -21,7 +21,7 @@ def anlegen(st,land=None,zu={}):
             try:D=json.load(open(f,encoding='utf8'))
             except ValueError:continue
             if isinstance(D,dict) and D.get('ziel') in zi:R[D['ziel']]=D
-    gt=[re.sub('basaltg[aä]ng','',str(D.get('gestein')).lower()) for D in R.values()];vulkan=bool(gt) and all(any(w in g for w in('vulkan','andesit','basalt','lava')) for g in gt)      # nur wenn alle Ziele Vulkangestein haben, sonst wird das ganze Stück falsch
+    gt=[re.sub('basaltg[aä]ng|(etwas|wenig) vulkan','',str(D.get('gestein')).lower()) for D in R.values()];vulkan=bool(gt) and all(any(w in g for w in('vulkan','andesit','basalt','lava')) for g in gt)      # nur wenn alle Ziele Vulkangestein haben, sonst wird das ganze Stück falsch
     if not land:land='alaska' if hoehen[0]=='alaska' else 'sierra' if hoehen[0]=='usa' else 'alpen' if fein and hoehen[0]!='spanien' else 'grob'
     L=laden.LS['landschaften'][land];k0=dict(nr=int(nr[0]),name=s['name'],ordner='massiv_%02d_%s'%(int(nr[0]),slug(s['name'])),stueck=str(st),art=s.get('art','Massiv'),welle=int(s.get('welle',1)),recherche=[int(n) for n in nr],landschaft=land,grenzen=None,epsg=(32600 if la>=0 else 32700)+int((lo+180)//6)+1)
     K=dict(k0,hoehen=hoehen,rgi=rgi(la,lo) if land!='wueste' else None,halbkugel='N' if la>=0 else 'S')
@@ -33,6 +33,7 @@ def anlegen(st,land=None,zu={}):
         if o:K['epsg']=o[1]['epsg'];K['res']=o[1]['raster']['res'];break
     if la<-60:K['bild_monate']=[12,1];K['rgi']=19;K['eis_antarktis']=True
     if land!='wueste':K['baumgrenze']=schaetze(la,((0,3700),(15,3900),(30,3800),(38,3000),(46,2100),(60,900),(68,400),(75,0)));K['schneegrenze']=schaetze(la,((0,4900),(15,5400),(30,5300),(38,4000),(46,2900),(60,1600),(70,900),(80,300),(90,0)))
+    if la<-60:K['baumgrenze']=-500;K['gras_bis']=-100      # Antarktis: weder Wald noch Wiese
     if land!='wueste' and abs(la)<12:K['gras_bis']=K['baumgrenze']+900      # Páramo und Puna reichen in den Tropen bis rund 4.600 m, geschätzt
     try:
         import wind;K['hauptwind_grad']=int(round(wind.hauptwind(la,lo,float(np.median([Z[i]['hoehe'] for i in zi if i in Z] or [3000])))[0]))

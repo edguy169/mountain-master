@@ -48,7 +48,13 @@ def eis(K,A,B,ziel,form):
         b=np.load(A+'bild.npy',mmap_mode='r');kb=int(round(K.get('bild_res',res)/res));gr=lambda a:np.pad(np.kron(a,np.ones((kb,kb),a.dtype))[:form[0],:form[1]],((0,max(0,form[0]-a.shape[0]*kb)),(0,max(0,form[1]-a.shape[1]*kb))),mode='edge');h=np.asarray(b).mean(2);rot,bl=np.asarray(b[...,0]),np.asarray(b[...,2]);hell=P.get('hell',.42)
         da=h>0;dunkel=gr(da&(h<hell)&(bl<1.18*rot));weiss=gr(h>max(hell,.5));schatten=gr(da&(h>P.get('schatten',.17))&(bl>1.35*rot));f=(f&~weiss&~schatten)|(dunkel&(st>22))|(g&~weiss)      # Schnee im Schatten ist deutlich blau, Fels nicht
     else:f|=g
-    f=ndi.binary_opening(f,np.ones((3,3)));print('Fels %.1f %% der Fläche, davon laut OpenStreetMap %.1f %%'%(100*f.mean(),100*osm),flush=True);return ~f
+    meer=np.zeros(f.shape,bool)
+    if not ersatz:      # Meer: tiefer als 3 m und im Bild überwiegend dunkel. Treibeis darin zählt dazu, wasser.py übernimmt es aus meer.npy
+        m=ndi.binary_opening(np.asarray(np.load(A+'z.npy',mmap_mode='r'))<3,np.ones((5,5)));lab,n=ndi.label(m)
+        if n:
+            c=np.bincount(lab.ravel(),minlength=n+1)*res*res;du=np.bincount(lab.ravel(),weights=gr(h<.2).ravel(),minlength=n+1)*res*res;gut=(c>=2e5)&(du>.5*c);gut[0]=False;meer=gut[lab]
+            if meer.any():np.save(A+'meer.npy',meer);print('Meer %.1f km²'%(meer.sum()*res*res/1e6),flush=True)
+    f=ndi.binary_opening(f,np.ones((3,3)));print('Fels %.1f %% der Fläche, davon laut OpenStreetMap %.1f %%'%(100*f.mean(),100*osm),flush=True);return ~f&~meer
 def bild_ersatz(K,A,B,xa,yb,h,w,res):
     from rasterio.transform import from_origin
     form=(h,w);z=np.load(A+'z.npy',mmap_mode='r');f=fels_osm(B,K['epsg'],from_origin(xa,yb,res,res),form)|(steil(z,res)>50);kb=int(round(K.get('bild_res',res)/res));f=ndi.gaussian_filter(f.astype('f4'),1.)[::kb,::kb][:int(h*res//(kb*res)),:int(w*res//(kb*res))]
