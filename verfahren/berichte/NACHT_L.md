@@ -1,6 +1,6 @@
 # Nacht, Liste L (Marmolada, Kalkalpen, Japan, Huangshan)
 
-Reserviert am 24.12.2026, 22:21 Uhr. 16 Karten, je ein Agent mit eigenem Klon, drei zugleich. Wird laufend ergänzt.
+Reserviert am 24.12.2026, 22:21 Uhr. 10 Karten, die sechs in Japan und Huangshan hat Liste P gebaut. Fertig am 25.12.2026, 02:50 Uhr.
 
 | Karte | Stand | km² | Felder | Routen, dazu Verweise | MB | Beide Prüfungen | Falsche Lagen in der Recherche | Annahmen und Besonderes |
 |---|---|---|---|---|---|---|---|---|
@@ -18,8 +18,27 @@ X
 
 ## Hängt
 
-Nichts.
+Nichts. Alle zehn Karten sind im Kartenprojekt.
+
+## Anders als im Auftrag
+
+- Um 02:20 Uhr war das Limit für das stärkste Modell verbraucht, alle drei Agenten blieben stehen. Es ist erst am 31.12. wieder frei. Neue Agenten waren nicht erlaubt. Dachstein, Gesäuse und Alpstein hat deshalb der Chat fertig gemacht, Grand Veymont, Dent de Crolles und Grigna hat er selbst gebaut, nur mit dem Bauprogramm.
+
+## Später nachsehen
+
+- **Leere Rechtecke im Satellitenbild.** An der Marmolada fehlte ein Stück von rund 12 mal 12 km, dort war alles nackter Fels, und beide Prüfungen sagten trotzdem ja. Repariert, auch im Programm. Karten anderer Listen, die vor dem 25.12., 01:50 Uhr gebaut wurden, können denselben Fehler haben. Zu sehen als braunes Rechteck mit geraden Kanten in der Übersicht.
+- Baumgrenze, Schneegrenze und Festigkeit des Gesteins sind auf allen zehn Karten Annahmen.
+- 4.1: Rosengarten Normalweg bleibt als FALSCH gemeldet, er führt wirklich durch den Westkamin.
+- 32.1: Torre Costanza Nordwand bleibt als FALSCH gemeldet. Die Punkte liegen auf der Nordseite, der Turm ist dort im Gelände aber nur rund 60 m hoch und der Zustieg kommt von Süden. Pizzo d'Eghen liegt ohne Namen in der Landkarte, Lage geschätzt.
+- 26.1: Girenspitz Nordostgrat liegt eher auf der Nordwestseite.
+- 28.1: Mont Aiguille ist im Gelände rund 20 m zu niedrig.
+- 29.1: Der Südpfeiler der Dent de Crolles läuft in der Mitte ein Stück zurück nach unten.
+
+## Alte Karten
+
+Drei Zinnen (4.2): In der Tabelle in `BP.md` steht dazu kein Fund, die Höhen waren vollständig. Nur der Rand zur Marmolada ist neu eingetragen.
 
 ## Fragen mit Vorschlag
 
-Noch keine.
+- Berchtesgaden ist mit 622 km² viel größer als geplant (372), weil Steinernes Meer und Hagengebirge zwischen den drei Zielen liegen. Vorschlag: so lassen.
+- Sollen die Übersichten der anderen Listen auf leere Rechtecke durchgesehen werden? Vorschlag: ja, das ist billig, weil nur die Bilder angesehen werden.
