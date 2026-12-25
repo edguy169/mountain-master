@@ -33,5 +33,25 @@ Begonnen 24.12.2026, 22:19. Laufend ergänzt.
 | 180.1 | Cornwall | 747 | 24 | Beide Prüfungen ja. Klippen nachgebaut. Commando Ridge lag 250 m daneben, berichtigt. Sieben Routen am Land’s End ohne Linie, Verlauf unbekannt. |
 
 ## Hängt
+Keine Karte. Peilstein (192.1) ist als letzte in Arbeit.
+
+## Alte Karten der Zeile
+Fränkische Schweiz, Eldorado und Front Range neu geprüft. Keine Route auf der falschen Bergseite, keine Hütte falsch, an der Front Range keine Stelle mit schlechten Höhen. Nichts zu berichtigen.
 
 ## Entschieden ohne Rückfrage
+- Für alle Agenten Opus 5.6, so wie bei den Musterkarten festgelegt.
+- Ab 23:50 Uhr nach „Sparsam bauen“ gearbeitet. Umrisse und Routen rechnet jetzt das Programm (`kletter.py rechnen` und `nachbau`), damit gehen viele Klettergärten in ein bis zwei Minuten durch.
+- Wo es keine freien feinen Höhen gibt, sind die Felsen nachgebaut (Krakauer Jura, Nideggen, Peak District, Cornwall, Meteora, Stolby, Suesca, Piddington, Arapiles, Taipan Wall, Totem Pole, die Blöcke von Fontainebleau).
+- Auch weit entfernte Felsen einer Karte sind über Wanderwege verbunden (Cornwall 18 km, Pfalz 21 km).
+
+## Später nachsehen
+- England: Die feinen Höhen waren die ganze Nacht gesperrt. Peak District und Cornwall damit neu bauen.
+- Nideggen: feine Höhen von Nordrhein-Westfalen, von einem anderen Rechner aus laden.
+- Krakauer Jura: feine polnische Höhen, ebenso.
+- Adersbach: Welcher Turm Orel, Martinská koruna, Goliáš und Kat ist, steht nicht in der Landkarte.
+- Hrubá Skála: Den Kapelník gibt es zweimal, genommen ist der bei Taktovka und Podmokelská.
+- Taipan Wall: Das Gelände liegt rund 100 m höher als in der Recherche.
+
+## Fragen mit Vorschlag
+1. Peak District, Cornwall, Nideggen und Krakauer Jura später mit feinen Höhen neu bauen? Vorschlag: ja, wenn die Dienste erreichbar sind, jeweils ein kurzer Lauf.
+2. Der Teufelstisch in der Pfalz sieht wie ein Klotz aus, nicht wie ein Tisch. Vorschlag: bei der nächsten Runde von Hand formen, weil er das Wahrzeichen der Karte ist.
