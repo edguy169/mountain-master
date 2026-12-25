@@ -32,7 +32,7 @@
  },
  "gestein": {
   "standard": "Sandstein",
-  "fest": 0,
+  "fest": 2,
   "flaechen": []
  },
  "gipfel": [
@@ -57,16 +57,19 @@
  ],
  "waende": [],
  "leichteste_frei": {
+  "St John's Head, Nordwestwand 5": 7,
   "St John's Head, Westwand 4": 7
  },
  "hinweise_hoehen": [
   "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
  ],
  "leichteste_frei_grund": {
+  "St John's Head, Nordwestwand 5": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 7, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)",
   "St John's Head, Westwand 4": "Die Route „Big John“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 7. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
  },
  "leichteste_frei_netz": {
-  "e01a020": 7
+  "e01a020": 7,
+  "e01a021": 7
  },
  "folgt_route": {
   "ROUTE_ST_JOHNS_HEAD_LONGHOPE_ROUTE_FREE_VARIATION": "ROUTE_ST_JOHNS_HEAD_LONGHOPE_ROUTE_ORIGINAL_AID_LINE"
@@ -78,6 +81,8 @@
   "Die St John's Head Original Route hat in der Recherche keine Linie, weil nicht zu finden war, auf welcher Seite der Klippe sie verläuft. Sie steht deshalb nicht in der Karte. Später nachsehen.",
   "Alle Linien hat das Programm selbst gelegt, der Verlauf in der Klippe und am Turm ist geschätzt. Am Old Man teilen sich die drei Routen wenige Felder, weil der Turm nur rund 25 m breit ist.",
   "Das Stück ist ein Ring um beide Ziele mit 48 km² statt 143 km² in der Liste, gut die Hälfte davon ist Meer. Vorschlag, so lassen.",
-  "Gestein Sandstein, brüchig, nach der Recherche. Baumgrenze 100 m und Schneegrenze 1.700 m geschätzt."
- ]
+  "Gestein Sandstein, brüchig, nach der Recherche. Baumgrenze 100 m und Schneegrenze 1.700 m geschätzt.",
+  "Festigkeit des Gesteins am 25.12.2026 an die Recherche angeglichen und neu gebaut (Version 2)."
+ ],
+ "version": 2
 }
