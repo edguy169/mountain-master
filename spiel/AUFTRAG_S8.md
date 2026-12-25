@@ -50,3 +50,8 @@ S6 ist mit den Seiten fertig. Wie man eine neue Art Tour in die Auswahl hängt, 
 Auf den Seiten steht nirgends, dass etwas geschätzt ist (`REGELN.md`). Keine kleinen Unterzeilen, die nur wiederholen, was schon dasteht. Tragtiere und Reittiere gibt es nicht, solange der Auftraggeber sie nicht entschieden hat, was S8.1 im Kern schon hat, bleibt.
 
 Bericht `spiel/BERICHT_S8.md` ergänzen, mit Bildern in `spiel/fotos/`.
+
+## Nachtrag zu S8.2 (25.12.2026, 16:15 Uhr)
+
+1. **Rand der Reliefkarte.** Am Bild von Neuseeland endet das Gelände in einer Treppe aus Quadraten. Der Rand soll bei allen 21 Karten weich ins Papier auslaufen, keine Ecken und Stufen, auch in der Ansicht „Around you“. Meer läuft genauso weich aus. Die Karten selbst werden dafür nicht neu gebaut.
+2. **Meinung zu den Möglichkeiten.** Bei der Frage am Fluss steht unter „Go through“ und „Go around it“ derselbe Satz „I feel fine about this“, obwohl darüber vor Gefahr gewarnt wird. Die Meinung muss zur Gefahr passen, so wie sie dieser Kletterer einschätzt, und die Möglichkeiten müssen sich unterscheiden, wenn eine gefährlicher ist. Dieselbe Rechnung und dieselben Sätze wie am Berg benutzen. Alle Gefahren der Abenteuer daraufhin durchsehen. Schätzt der Kletterer beides wirklich gleich ein, darf auch dasselbe dastehen.
