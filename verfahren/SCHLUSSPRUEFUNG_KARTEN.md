@@ -10,3 +10,10 @@ Vom Auftraggeber am 25.12.2026 gewünscht: alles sammeln und in einem Rutsch erl
 6. **Namen von Routen** (aus S6.4): Notizen aus dem Namen trennen, englische Namen ergänzen.
 7. **„Später nachsehen“** aus allen Berichten `berichte/NACHT_*.md`.
 8. Etappenblätter danach neu schreiben (WM-E), einmal für alle.
+
+## Nachtrag aus Liste M (25.12.2026)
+
+- 134.1 Rakaposhi, Nordsporn: Auf dem Bild `beispielbilder/w17/Rakaposhi_Nordwand.jpg` macht die Linie etwa auf halber Höhe einen Zacken hinauf und wieder herunter. Nachsehen.
+- 134.1: Lage des Nordgipfels des Malubiting. 2.5: Lage des Basislagers. 145.1: Welche von zwei Spitzen der Cerro Kishtwar ist (OpenStreetMap nennt eine 800 m nördlicher).
+- Streifen ohne Karte zwischen 134.1 und 134.2.
+- 134.2 lässt sich nicht allein aus der Konfig neu bauen, siehe `berichte/PROGRAMM_FUNDE.md` (Landzunge am Rand von Hand entfernt).
