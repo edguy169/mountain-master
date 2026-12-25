@@ -234,7 +234,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 237.1 Rwenzori, 283 km², Gipfel weit weg: Mount Baker 2,7 km
 - [x] 227.1 Mulanje Massif, 113 km²
 - [ ] 281.1 Ethiopian Highlands, Abuna Yosef, 113 km²
-- [ ] 282.1 Ethiopian Highlands, Ras Dashen, 113 km²
+- [x] 282.1 Ethiopian Highlands, Ras Dashen, 113 km²
 - [x] 214.1 Guiana Highlands, 113 km², Gipfel weit weg: Mount Roraima 7,5 km
 - [x] 174.1 Sierra Madre Oriental, 113 km²
 

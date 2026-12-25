@@ -24,6 +24,7 @@ Beginn 24.12.2026, 22:20 Uhr. Eine Zeile je fertige Karte, laufend ergänzt. Dre
 | 186.1 Hell’s Gate | 0,0 | 72 | 11, 1 | 0,2 | ja, ja | Turm nach OpenStreetMap gesetzt (Recherche 14 m daneben), Kletterlinien an die passenden Seiten gelegt, Straßenseite ist Nordwesten | Turm ohne Laserscan nachgebaut, 40 m hoch nach der Recherche, Grundriss und genaue Linien geschätzt, Seite von Recompense, Compensation und The Groove nicht belegt |
 | 299.1 Hoggar / Ahaggar | 86,2 | 3.766 | 2, 2 | 3,0 | ja, ja | Gipfel in der Kartenliste 440 m nach Osten auf den höchsten Punkt gerückt, Lager am Fuß des Tahat 600 m nach Südwesten ins Tal auf 2.200 m gerückt. | Trockentäler nicht als Wasser eingetragen, Lager, Vierkantfels, beide Weglinien und die Gesteinsgrenze bei 2.150 m geschätzt. |
 | 174.1 Sierra Madre Oriental | 67,9 | 10.721 | 17, 2 | 3,1 | ja, ja | Gipfel 26 m nach OpenStreetMap gerückt, Kapelle rund 100 m nach Westen ans Ende der Fußwege, Normalweg auf die Wege der Landkarte und die Routen der Südwand gerade nebeneinander gelegt. | Gipfelfelsen nach Satellitenbild und Recherche nachgeformt, weil den freien Höhen 172 m fehlen, Klammern und alle Kletterlinien geschätzt, Buschland steht als Wiese. |
+| 282.1 Ethiopian Highlands, Ras Dashen | 101,3 | 15.302 | 4, 2 | 5,6 | ja, ja | Ras Dashen lag in der Massivliste 440 m zu weit östlich, nach OpenStreetMap berichtigt | Anmarsch von Sankaber erst ab dem Meshaha-Tal in der Karte, Wegpunkte, Baumgrenze und Grenze der Wiesen geschätzt, Gipfel um rund 25 m angehoben, kein bleibender Schnee |
 
 ## Hängt
 
