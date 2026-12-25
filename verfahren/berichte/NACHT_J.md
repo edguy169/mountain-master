@@ -1,6 +1,6 @@
 # Bericht Nacht, Liste J (Pyrenäen, Spanien, Korsika, Provence, Atlas, Großbritannien, Skandinavien)
 
-Begonnen am 24.12.2026 um 22:20 Uhr. 27 Karten, je Karte ein eigener Agent, drei zugleich. Gebaut mit `verfahren/programm/`. Bilder in `beispielbilder/nacht_j/`.
+Begonnen am 24.12.2026 um 22:20 Uhr. Fertig am 25.12.2026 gegen 4 Uhr, alle 27 Karten im Kartenprojekt. Bis zu drei Agenten zugleich. Gebaut mit `verfahren/programm/`. Bilder in `beispielbilder/nacht_j/`.
 
 | Karte | Fläche | Felder | Routen, dazu Verweise | MB | Beide Prüfungen | Falsche Lagen berichtigt | Annahmen |
 |---|---|---|---|---|---|---|---|
@@ -19,28 +19,28 @@ Begonnen am 24.12.2026 um 22:20 Uhr. 27 Karten, je Karte ein eigener Agent, drei
 | 154.1 Korsika, Monte Cinto | 122 km² | 67.579 | 5, 2 | 19,1 | ja, ja | 0 | Alle Linien vom Programm, geschätzt |
 | 141.1 Lofoten | 126 km² | 43.069 | 12, 3 | 11,6 | ja, ja | 2 Gipfel | Grenze von Hand an der Küste. Svolværgeita ist nach Gelände und Recherche rund 355 m hoch, die Liste nannte 569 m |
 | 89.1 Jotunheimen | 568 km² | 134.375 | 11, 4 | 46,1 | ja, ja | 0 | Grenze von Hand durch die Täler. Der Glittertind liegt außerhalb, die Überschreitung dorthin folgt der Route von Spiterstulen |
-| 58.1 Black Cuillin | 124 km² | 22.008 | 11, 4 | 5,2 | ja, ja | 3 Gipfel gehoben | Nur 30-m-Höhen, Grat zu rund. Inaccessible Pinnacle nachgeformt. Linien vom Programm, geschätzt |
+| 58.1 Black Cuillin | 124 km² | 22.008 | 12, 4 | 5,2 | ja, ja | 3 Gipfel gehoben | Nur 30-m-Höhen, Grat zu rund. Inaccessible Pinnacle nachgeformt. Linien vom Programm, geschätzt |
 | 152.1 Stetind | 48 km² | 13.522 | 8, 2 | 5,8 | ja, ja | 2 Zustiege | Linien vom Programm, geschätzt. Im Süden und Westen endet die Karte an geraden Linien |
 | 169.1 Verdon, L'Escalès | 65 km² | 27.000 | 10, 0 | 8,6 | ja, ja | 10 Routen (Ausstiege), Ziel in der Liste 2,7 km daneben | Reihenfolge in der Wand aus der Recherche, Verlauf geschätzt |
-| 57.1 Cairngorms | 188 km² | 22.971 | 8, 4 | 7,1 | ja, ja | 0 | Fast nur 30-m-Höhen, Wände sind nur steile Hänge. Die Recherche hat dort keine Kletterrouten |
+| 57.1 Cairngorms | 188 km² | 26.017 | 8, 4 | 7,5 | ja, ja | 0 | Fast nur 30-m-Höhen, Wände sind nur steile Hänge. Die Recherche hat dort keine Kletterrouten |
 | 167.1 Orkney | 48 km² | 5.347 | 9, 3 | 2,0 | ja, ja | 2 Gipfel | Old Man steht im Laserscan (132 von 137 m). Original Route am St John's Head ohne Verlauf in der Recherche, fehlt |
-| 151.1 Kebnekaise | 120 km² | 26.924 | 5, 2 | 8,8 | ja, ja | 0 | Linien vom Programm, geschätzt. Durlings led später nachsehen |
-| 148.1 Lyngen | 184 km² | 53.753 | 6, 2 | 17,7 | ja, ja | 0 | Linien vom Programm, auf dem Gletscher gerade Striche |
+| 151.1 Kebnekaise | 120 km² | 26.766 | 5, 2 | 8,7 | ja, ja | 0 | Linien vom Programm, geschätzt. Durlings led später nachsehen |
+| 148.1 Lyngen | 184 km² | 54.650 | 6, 2 | 17,9 | ja, ja | 0 | Linien vom Programm, auf dem Gletscher gerade Striche |
 | 249.1 M'Goun | 252 km² | 51.711 | 3, 2 | 15,0 | ja, ja | 0 | Größer als die Liste, weil die Überschreitung in Agouti beginnt. Nur 30-m-Höhen |
 | 179.1 Calanques | 51 km² | 14.600 | 21, 3 | 4,0 | ja, ja | 3 Routen | Als gewöhnliches Stück gebaut, die Wände stehen im Gelände. In En-Vau liegen zwei Routen 100 bis 200 m daneben (später nachsehen) |
 | 189.1 La Pedriza | 24 km² | 10.267 | 7, 1 | 2,8 | ja, ja | 0 | Als gewöhnliches Stück gebaut. Gipfelfelsen in den 5-m-Höhen geglättet, der leichteste Weg auf den Yelmo ist im Modell leichter als Grad 2 |
 | 157.1 Chibinen | 112 km² | 20.844 | 2, 1 | 7,9 | ja, ja | 2 Routen, Gipfel in der Liste 1,8 km daneben | Verlauf geschätzt |
+| 59.1 Lake District | 195 km² | 34.719 | 24, 6 | 9,2 | ja, ja | 0 | Höhen nur 30 m, der englische Höhendienst sperrt uns wegen zu vieler Anfragen. Pillar Rock und Napes Needle nachgeformt |
 
 ## Nachgebessert
 
 - Acht Karten sind noch einmal gebaut (Version 2), weil das Gestein dort fester oder brüchiger eingetragen war als in der Recherche: 69.1, 60.1, 169.1, 90.1, 141.1, 154.1, 150.1, 167.1. Beide Prüfungen sagen überall wieder ja. Die Zahlen oben sind die neuen.
 - Alle Karten der Liste und die zwei alten sind mit den zwei neuen Zusatzprüfungen nachgesehen (Routen durch Wasser, still herausgefallene Routen).
 - Fünf Karten sind deswegen noch einmal gebaut (Version 2). In 89.1, 148.1 und 151.1 lief je eine Route durch einen See, sie geht jetzt am Ufer entlang. In 57.1 ist die Route am Loch Etchachan besser gelegt. In 58.1 war die Westkante der Nadel (West Ridge / Short Side) still herausgefallen und ist wieder da. Was jetzt noch Wasser berührt, sind je Route höchstens vier Felder, nach der Prüfung einzelne Bäche oder nicht genauer nachgesehen (58.1 Southeast Ridge, Southwest Ridge, Pinnacle Ridge, 148.1 aus dem Lyngsdalen).
-| 59.1 Lake District | 195 km² | 34.719 | 24, 6 | 9,2 | ja, ja | 0 | Höhen nur 30 m, der englische Höhendienst sperrt uns wegen zu vieler Anfragen. Pillar Rock und Napes Needle nachgeformt |
 
 ## Hängt
 
-Bisher nichts.
+Nichts.
 
 ## Später nachsehen
 
