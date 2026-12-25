@@ -1,0 +1,2108 @@
+{
+ "stand": "gerechnet von lagen.py rechnen",
+ "routen": {
+  "MM_NEU_KATAHDIN_PAMOLA_IV": [
+   {
+    "name": "Pamola IV Ridge, Einstieg",
+    "lat": 45.910027,
+    "lon": -68.908649,
+    "z": 1173,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.909487,
+    "lon": -68.908907,
+    "z": 1173,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.909127,
+    "lon": -68.908521,
+    "z": 1224,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Pamola IV Ridge, Kopf des Felsdreiecks",
+    "lat": 45.909126,
+    "lon": -68.908005,
+    "z": 1249,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.908676,
+    "lon": -68.907104,
+    "z": 1324,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.908135,
+    "lon": -68.906847,
+    "z": 1384,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.907055,
+    "lon": -68.906849,
+    "z": 1466,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.906605,
+    "lon": -68.906334,
+    "z": 1476,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Pamola IV Ridge, Ausstieg auf Pamola",
+    "lat": 45.906065,
+    "lon": -68.906334,
+    "z": 1476,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_KATAHDIN_THE_CHIMNEY": [
+   {
+    "name": "The Chimney, Einstieg",
+    "lat": 45.909397,
+    "lon": -68.909037,
+    "z": 1160,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.908588,
+    "lon": -68.909811,
+    "z": 1160,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.907597,
+    "lon": -68.908653,
+    "z": 1284,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.907416,
+    "lon": -68.908008,
+    "z": 1352,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "The Chimney, Unter dem Ausstieg",
+    "lat": 45.906426,
+    "lon": -68.907623,
+    "z": 1386,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "The Chimney, Scharte am Knife Edge",
+    "lat": 45.905525,
+    "lon": -68.906851,
+    "z": 1443,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_KATAHDIN_WATERFALL_GULLY": [
+   {
+    "name": "Waterfall Gully, Einstieg",
+    "lat": 45.909308,
+    "lon": -68.910455,
+    "z": 1069,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Waterfall Gully, Eisband",
+    "lat": 45.908588,
+    "lon": -68.910327,
+    "z": 1121,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.907868,
+    "lon": -68.910199,
+    "z": 1183,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.907058,
+    "lon": -68.910201,
+    "z": 1226,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Waterfall Gully, Unter der Rinne",
+    "lat": 45.906788,
+    "lon": -68.909943,
+    "z": 1226,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Waterfall Gully, Über der Rinne",
+    "lat": 45.906158,
+    "lon": -68.909815,
+    "z": 1278,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.905437,
+    "lon": -68.909688,
+    "z": 1303,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Waterfall Gully, Ausstieg",
+    "lat": 45.904717,
+    "lon": -68.90956,
+    "z": 1382,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_KATAHDIN_PAMOLA_III": [
+   {
+    "name": "Pamola III (West Ridge), Einstieg",
+    "lat": 45.909576,
+    "lon": -68.907231,
+    "z": 1267,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.909126,
+    "lon": -68.907748,
+    "z": 1267,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.908676,
+    "lon": -68.907104,
+    "z": 1324,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Pamola III (West Ridge), Gratbogen",
+    "lat": 45.908225,
+    "lon": -68.906976,
+    "z": 1372,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.907055,
+    "lon": -68.906849,
+    "z": 1466,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.906605,
+    "lon": -68.906334,
+    "z": 1476,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Pamola III (West Ridge), Ausstieg",
+    "lat": 45.906065,
+    "lon": -68.906334,
+    "z": 1476,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_KATAHDIN_KNIFE_EDGE": [
+   {
+    "name": "Knife Edge, Zustieg am Chimney Pond",
+    "lat": 45.915243,
+    "lon": -68.902966,
+    "z": 997,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.914523,
+    "lon": -68.903999,
+    "z": 1048,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.914253,
+    "lon": -68.904,
+    "z": 1059,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.913624,
+    "lon": -68.904517,
+    "z": 1105,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.912904,
+    "lon": -68.905163,
+    "z": 1149,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.911644,
+    "lon": -68.905423,
+    "z": 1213,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.911375,
+    "lon": -68.90581,
+    "z": 1231,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.910205,
+    "lon": -68.905812,
+    "z": 1289,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.909035,
+    "lon": -68.905814,
+    "z": 1357,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.907864,
+    "lon": -68.905816,
+    "z": 1426,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.907235,
+    "lon": -68.906719,
+    "z": 1459,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Knife Edge, Pamola",
+    "lat": 45.906155,
+    "lon": -68.906076,
+    "z": 1476,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.906065,
+    "lon": -68.906721,
+    "z": 1453,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Knife Edge, Chimney Notch",
+    "lat": 45.905615,
+    "lon": -68.906851,
+    "z": 1443,
+    "genau": "belegt"
+   },
+   {
+    "name": "Knife Edge, Chimney Peak",
+    "lat": 45.905345,
+    "lon": -68.906465,
+    "z": 1469,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.904716,
+    "lon": -68.907368,
+    "z": 1479,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.904086,
+    "lon": -68.908401,
+    "z": 1479,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.903638,
+    "lon": -68.910077,
+    "z": 1469,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.903009,
+    "lon": -68.911239,
+    "z": 1469,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.90238,
+    "lon": -68.912529,
+    "z": 1496,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.902111,
+    "lon": -68.914076,
+    "z": 1528,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.902112,
+    "lon": -68.915365,
+    "z": 1560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Knife Edge, South Peak",
+    "lat": 45.902023,
+    "lon": -68.916655,
+    "z": 1590,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.902924,
+    "lon": -68.918071,
+    "z": 1594,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.903195,
+    "lon": -68.91936,
+    "z": 1590,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.903735,
+    "lon": -68.920262,
+    "z": 1590,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Baxter Peak",
+    "lat": 45.904366,
+    "lon": -68.921292,
+    "z": 1605,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_KATAHDIN_PAMOLAS_FURY_LEFT": [
+   {
+    "name": "Pamola's Fury Left, Einstieg",
+    "lat": 45.911195,
+    "lon": -68.906713,
+    "z": 1245,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.910656,
+    "lon": -68.906971,
+    "z": 1252,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.910205,
+    "lon": -68.906585,
+    "z": 1287,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.909395,
+    "lon": -68.906587,
+    "z": 1324,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Pamola's Fury Left, Unter dem Eis",
+    "lat": 45.909035,
+    "lon": -68.906072,
+    "z": 1359,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.907865,
+    "lon": -68.906074,
+    "z": 1421,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Pamola's Fury Left, Ausstieg",
+    "lat": 45.907504,
+    "lon": -68.905558,
+    "z": 1444,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_KATAHDIN_CHIMNEY_FIRE": [
+   {
+    "name": "Chimney Fire, Einstieg",
+    "lat": 45.909937,
+    "lon": -68.908907,
+    "z": 1147,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.909486,
+    "lon": -68.907747,
+    "z": 1230,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.908945,
+    "lon": -68.906974,
+    "z": 1293,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Chimney Fire, Mitte der Rinne",
+    "lat": 45.908226,
+    "lon": -68.907491,
+    "z": 1314,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.907595,
+    "lon": -68.906977,
+    "z": 1433,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.906965,
+    "lon": -68.906978,
+    "z": 1459,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Chimney Fire, Ausstieg",
+    "lat": 45.906515,
+    "lon": -68.906205,
+    "z": 1480,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_KATAHDIN_LEICHTESTER_WEG": [
+   {
+    "name": "Leichtester Weg (Saddle Trail), Punkt 1",
+    "lat": 45.91552,
+    "lon": -68.911863,
+    "z": 891,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.91588,
+    "lon": -68.912508,
+    "z": 896,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.916061,
+    "lon": -68.913668,
+    "z": 908,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.916152,
+    "lon": -68.914828,
+    "z": 920,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.916512,
+    "lon": -68.915344,
+    "z": 935,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Leichtester Weg (Saddle Trail), Punkt 2",
+    "lat": 45.916513,
+    "lon": -68.91573,
+    "z": 953,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.916424,
+    "lon": -68.91702,
+    "z": 970,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.916245,
+    "lon": -68.91831,
+    "z": 981,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.916155,
+    "lon": -68.919599,
+    "z": 994,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.915796,
+    "lon": -68.920116,
+    "z": 1002,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.915796,
+    "lon": -68.921018,
+    "z": 1006,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Leichtester Weg (Saddle Trail), Punkt 3",
+    "lat": 45.915617,
+    "lon": -68.921405,
+    "z": 1013,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.914988,
+    "lon": -68.922825,
+    "z": 1032,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.914989,
+    "lon": -68.92463,
+    "z": 1050,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.914719,
+    "lon": -68.925146,
+    "z": 1056,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Leichtester Weg (Saddle Trail), Punkt 4",
+    "lat": 45.91463,
+    "lon": -68.926307,
+    "z": 1074,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.914451,
+    "lon": -68.927339,
+    "z": 1094,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Leichtester Weg (Saddle Trail), Punkt 5",
+    "lat": 45.914181,
+    "lon": -68.9285,
+    "z": 1145,
+    "genau": "belegt"
+   },
+   {
+    "name": "Leichtester Weg (Saddle Trail), Punkt 6",
+    "lat": 45.914092,
+    "lon": -68.930176,
+    "z": 1213,
+    "genau": "belegt"
+   },
+   {
+    "name": "Leichtester Weg (Saddle Trail), Punkt 7",
+    "lat": 45.913913,
+    "lon": -68.931724,
+    "z": 1282,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.913464,
+    "lon": -68.932498,
+    "z": 1316,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.912744,
+    "lon": -68.932499,
+    "z": 1325,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Leichtester Weg (Saddle Trail), Punkt 8",
+    "lat": 45.912023,
+    "lon": -68.931597,
+    "z": 1342,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.911213,
+    "lon": -68.931211,
+    "z": 1354,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.910042,
+    "lon": -68.929536,
+    "z": 1386,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Leichtester Weg (Saddle Trail), Punkt 9",
+    "lat": 45.909502,
+    "lon": -68.929408,
+    "z": 1408,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.908601,
+    "lon": -68.928378,
+    "z": 1440,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Leichtester Weg (Saddle Trail), Punkt 10",
+    "lat": 45.90761,
+    "lon": -68.927219,
+    "z": 1476,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.906709,
+    "lon": -68.925931,
+    "z": 1512,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Leichtester Weg (Saddle Trail), Punkt 11",
+    "lat": 45.906529,
+    "lon": -68.925286,
+    "z": 1539,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.905448,
+    "lon": -68.92374,
+    "z": 1576,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.905357,
+    "lon": -68.923225,
+    "z": 1581,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.904817,
+    "lon": -68.922323,
+    "z": 1597,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Baxter Peak",
+    "lat": 45.904366,
+    "lon": -68.921292,
+    "z": 1605,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_KATAHDIN_HUNT_TRAIL": [
+   {
+    "name": "Hunt Trail, Punkt 1",
+    "lat": 45.886482,
+    "lon": -69.000967,
+    "z": 349,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.886752,
+    "lon": -69.000064,
+    "z": 331,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.887832,
+    "lon": -68.998518,
+    "z": 332,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.888912,
+    "lon": -68.996971,
+    "z": 343,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.889992,
+    "lon": -68.995424,
+    "z": 365,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.890982,
+    "lon": -68.993878,
+    "z": 367,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.892152,
+    "lon": -68.992202,
+    "z": 375,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.892152,
+    "lon": -68.991171,
+    "z": 379,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.892332,
+    "lon": -68.990913,
+    "z": 381,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.892332,
+    "lon": -68.990397,
+    "z": 384,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.892782,
+    "lon": -68.989624,
+    "z": 393,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.892872,
+    "lon": -68.988722,
+    "z": 399,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.893682,
+    "lon": -68.987432,
+    "z": 411,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.894672,
+    "lon": -68.986014,
+    "z": 430,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.894852,
+    "lon": -68.98537,
+    "z": 439,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.895392,
+    "lon": -68.984596,
+    "z": 454,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.895481,
+    "lon": -68.983307,
+    "z": 469,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.895481,
+    "lon": -68.981889,
+    "z": 501,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.895661,
+    "lon": -68.981631,
+    "z": 503,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.895661,
+    "lon": -68.980471,
+    "z": 572,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.895661,
+    "lon": -68.979182,
+    "z": 572,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.895301,
+    "lon": -68.978538,
+    "z": 572,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.8953,
+    "lon": -68.97712,
+    "z": 577,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.8953,
+    "lon": -68.975573,
+    "z": 601,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.8953,
+    "lon": -68.974155,
+    "z": 620,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hunt Trail, Punkt 2",
+    "lat": 45.895389,
+    "lon": -68.972608,
+    "z": 641,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.895389,
+    "lon": -68.97119,
+    "z": 674,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hunt Trail, Punkt 3",
+    "lat": 45.895389,
+    "lon": -68.969643,
+    "z": 705,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.895388,
+    "lon": -68.968612,
+    "z": 725,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.895658,
+    "lon": -68.968225,
+    "z": 727,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.895658,
+    "lon": -68.967323,
+    "z": 741,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hunt Trail, Punkt 4",
+    "lat": 45.895658,
+    "lon": -68.966292,
+    "z": 767,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.895928,
+    "lon": -68.965905,
+    "z": 770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.895927,
+    "lon": -68.965132,
+    "z": 785,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.896557,
+    "lon": -68.963971,
+    "z": 820,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hunt Trail, Punkt 5",
+    "lat": 45.896557,
+    "lon": -68.963584,
+    "z": 831,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.897187,
+    "lon": -68.962682,
+    "z": 856,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hunt Trail, Punkt 6",
+    "lat": 45.897726,
+    "lon": -68.96165,
+    "z": 896,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.898536,
+    "lon": -68.959845,
+    "z": 941,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hunt Trail, Punkt 7",
+    "lat": 45.898626,
+    "lon": -68.9592,
+    "z": 961,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.898355,
+    "lon": -68.958814,
+    "z": 976,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hunt Trail, Punkt 8",
+    "lat": 45.898445,
+    "lon": -68.957524,
+    "z": 1022,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.898085,
+    "lon": -68.957525,
+    "z": 1027,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.897635,
+    "lon": -68.95688,
+    "z": 1049,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hunt Trail, Punkt 9",
+    "lat": 45.897454,
+    "lon": -68.956236,
+    "z": 1083,
+    "genau": "belegt"
+   },
+   {
+    "name": "Hunt Trail, Punkt 10",
+    "lat": 45.897904,
+    "lon": -68.954818,
+    "z": 1144,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.897903,
+    "lon": -68.953786,
+    "z": 1174,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.898353,
+    "lon": -68.952626,
+    "z": 1182,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hunt Trail, Punkt 11",
+    "lat": 45.898802,
+    "lon": -68.951336,
+    "z": 1208,
+    "genau": "belegt"
+   },
+   {
+    "name": "Hunt Trail, Punkt 12",
+    "lat": 45.899432,
+    "lon": -68.949789,
+    "z": 1268,
+    "genau": "belegt"
+   },
+   {
+    "name": "Hunt Trail, Punkt 13",
+    "lat": 45.899791,
+    "lon": -68.948499,
+    "z": 1332,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.899971,
+    "lon": -68.947468,
+    "z": 1367,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.89997,
+    "lon": -68.946308,
+    "z": 1383,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.89952,
+    "lon": -68.945277,
+    "z": 1389,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.899249,
+    "lon": -68.94373,
+    "z": 1392,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.898978,
+    "lon": -68.942055,
+    "z": 1390,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hunt Trail, Punkt 14",
+    "lat": 45.898527,
+    "lon": -68.940508,
+    "z": 1392,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.898707,
+    "lon": -68.939348,
+    "z": 1396,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.898976,
+    "lon": -68.938832,
+    "z": 1395,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.898976,
+    "lon": -68.937414,
+    "z": 1401,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.899245,
+    "lon": -68.936124,
+    "z": 1405,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.899424,
+    "lon": -68.934706,
+    "z": 1412,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.899874,
+    "lon": -68.933932,
+    "z": 1415,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.899963,
+    "lon": -68.932127,
+    "z": 1431,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.900052,
+    "lon": -68.930194,
+    "z": 1446,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.900411,
+    "lon": -68.929549,
+    "z": 1452,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hunt Trail, Punkt 15",
+    "lat": 45.900411,
+    "lon": -68.929033,
+    "z": 1455,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.900951,
+    "lon": -68.929032,
+    "z": 1465,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.90185,
+    "lon": -68.927871,
+    "z": 1489,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hunt Trail, Punkt 16",
+    "lat": 45.90275,
+    "lon": -68.926967,
+    "z": 1518,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.903559,
+    "lon": -68.925806,
+    "z": 1550,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.903649,
+    "lon": -68.92529,
+    "z": 1555,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.904008,
+    "lon": -68.924774,
+    "z": 1571,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hunt Trail, Punkt 17",
+    "lat": 45.904098,
+    "lon": -68.923613,
+    "z": 1580,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.904367,
+    "lon": -68.922453,
+    "z": 1595,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Baxter Peak",
+    "lat": 45.904366,
+    "lon": -68.921292,
+    "z": 1605,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_KATAHDIN_ABOL_TRAIL": [
+   {
+    "name": "Abol Trail, Punkt 1",
+    "lat": 45.873516,
+    "lon": -68.964115,
+    "z": 402,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.874145,
+    "lon": -68.962568,
+    "z": 407,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.874865,
+    "lon": -68.961537,
+    "z": 414,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.874865,
+    "lon": -68.960893,
+    "z": 417,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.875404,
+    "lon": -68.959217,
+    "z": 434,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.875944,
+    "lon": -68.958186,
+    "z": 443,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abol Trail, Punkt 2",
+    "lat": 45.876753,
+    "lon": -68.957025,
+    "z": 462,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.877473,
+    "lon": -68.955994,
+    "z": 466,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.877743,
+    "lon": -68.955994,
+    "z": 468,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.879002,
+    "lon": -68.954189,
+    "z": 484,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abol Trail, Punkt 3",
+    "lat": 45.880352,
+    "lon": -68.952512,
+    "z": 523,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.881162,
+    "lon": -68.951738,
+    "z": 531,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.881971,
+    "lon": -68.950707,
+    "z": 556,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.882241,
+    "lon": -68.950706,
+    "z": 560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abol Trail, Punkt 4",
+    "lat": 45.882871,
+    "lon": -68.950062,
+    "z": 584,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.88296,
+    "lon": -68.948902,
+    "z": 595,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.88404,
+    "lon": -68.947096,
+    "z": 639,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abol Trail, Punkt 5",
+    "lat": 45.884039,
+    "lon": -68.946581,
+    "z": 649,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.884309,
+    "lon": -68.945807,
+    "z": 654,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abol Trail, Punkt 6",
+    "lat": 45.885478,
+    "lon": -68.944002,
+    "z": 710,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.886288,
+    "lon": -68.94297,
+    "z": 744,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abol Trail, Punkt 7",
+    "lat": 45.887098,
+    "lon": -68.942711,
+    "z": 775,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.887368,
+    "lon": -68.942711,
+    "z": 779,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.888268,
+    "lon": -68.943999,
+    "z": 811,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.888538,
+    "lon": -68.943999,
+    "z": 824,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abol Trail, Punkt 8",
+    "lat": 45.888899,
+    "lon": -68.944514,
+    "z": 841,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.89007,
+    "lon": -68.946446,
+    "z": 873,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abol Trail, Punkt 9",
+    "lat": 45.8907,
+    "lon": -68.946446,
+    "z": 903,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.890699,
+    "lon": -68.945286,
+    "z": 938,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abol Trail, Punkt 10",
+    "lat": 45.891059,
+    "lon": -68.944512,
+    "z": 966,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.892049,
+    "lon": -68.944511,
+    "z": 996,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abol Trail, Punkt 11",
+    "lat": 45.892589,
+    "lon": -68.943866,
+    "z": 1029,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.893038,
+    "lon": -68.943221,
+    "z": 1063,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abol Trail, Punkt 12",
+    "lat": 45.893488,
+    "lon": -68.943092,
+    "z": 1094,
+    "genau": "belegt"
+   },
+   {
+    "name": "Abol Trail, Punkt 13",
+    "lat": 45.894208,
+    "lon": -68.94206,
+    "z": 1155,
+    "genau": "belegt"
+   },
+   {
+    "name": "Abol Trail, Punkt 14",
+    "lat": 45.894837,
+    "lon": -68.941157,
+    "z": 1223,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.895197,
+    "lon": -68.940383,
+    "z": 1260,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.895197,
+    "lon": -68.939738,
+    "z": 1269,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abol Trail, Punkt 15",
+    "lat": 45.895467,
+    "lon": -68.939351,
+    "z": 1299,
+    "genau": "belegt"
+   },
+   {
+    "name": "Abol Trail, Punkt 16",
+    "lat": 45.896276,
+    "lon": -68.938706,
+    "z": 1383,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.896906,
+    "lon": -68.938061,
+    "z": 1412,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.897355,
+    "lon": -68.9369,
+    "z": 1416,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.897445,
+    "lon": -68.935998,
+    "z": 1420,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.898524,
+    "lon": -68.934192,
+    "z": 1421,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.898703,
+    "lon": -68.933418,
+    "z": 1425,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.899243,
+    "lon": -68.932386,
+    "z": 1433,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.899692,
+    "lon": -68.931225,
+    "z": 1441,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.900951,
+    "lon": -68.929419,
+    "z": 1461,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.90221,
+    "lon": -68.927612,
+    "z": 1498,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.903559,
+    "lon": -68.925677,
+    "z": 1550,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.904008,
+    "lon": -68.924774,
+    "z": 1571,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.904098,
+    "lon": -68.923613,
+    "z": 1580,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.904367,
+    "lon": -68.922453,
+    "z": 1595,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Baxter Peak",
+    "lat": 45.904366,
+    "lon": -68.921292,
+    "z": 1605,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_KATAHDIN_ABSTIEG": [
+   {
+    "name": "Abstieg über den Saddle Trail, Start oben",
+    "lat": 45.904366,
+    "lon": -68.921292,
+    "z": 1605,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.904817,
+    "lon": -68.922194,
+    "z": 1598,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.905357,
+    "lon": -68.923225,
+    "z": 1581,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.905448,
+    "lon": -68.92374,
+    "z": 1576,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abstieg über den Saddle Trail, Punkt 11",
+    "lat": 45.906529,
+    "lon": -68.925286,
+    "z": 1539,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.906709,
+    "lon": -68.925931,
+    "z": 1512,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abstieg über den Saddle Trail, Punkt 10",
+    "lat": 45.90761,
+    "lon": -68.927219,
+    "z": 1476,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.908511,
+    "lon": -68.928249,
+    "z": 1444,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abstieg über den Saddle Trail, Punkt 9",
+    "lat": 45.909502,
+    "lon": -68.929408,
+    "z": 1408,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.910042,
+    "lon": -68.929536,
+    "z": 1386,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.911213,
+    "lon": -68.931211,
+    "z": 1354,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abstieg über den Saddle Trail, Punkt 8",
+    "lat": 45.912023,
+    "lon": -68.931597,
+    "z": 1342,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.912744,
+    "lon": -68.932499,
+    "z": 1325,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.913464,
+    "lon": -68.932498,
+    "z": 1316,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abstieg über den Saddle Trail, Punkt 7",
+    "lat": 45.913913,
+    "lon": -68.931724,
+    "z": 1282,
+    "genau": "belegt"
+   },
+   {
+    "name": "Abstieg über den Saddle Trail, Punkt 6",
+    "lat": 45.914092,
+    "lon": -68.930176,
+    "z": 1213,
+    "genau": "belegt"
+   },
+   {
+    "name": "Abstieg über den Saddle Trail, Punkt 5",
+    "lat": 45.914181,
+    "lon": -68.9285,
+    "z": 1145,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.914451,
+    "lon": -68.927468,
+    "z": 1098,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abstieg über den Saddle Trail, Punkt 4",
+    "lat": 45.91463,
+    "lon": -68.926307,
+    "z": 1074,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.914719,
+    "lon": -68.925146,
+    "z": 1056,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.914989,
+    "lon": -68.92463,
+    "z": 1050,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.914988,
+    "lon": -68.922825,
+    "z": 1032,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abstieg über den Saddle Trail, Punkt 3",
+    "lat": 45.915617,
+    "lon": -68.921405,
+    "z": 1013,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.915796,
+    "lon": -68.921018,
+    "z": 1006,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.915796,
+    "lon": -68.920116,
+    "z": 1002,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.916155,
+    "lon": -68.919599,
+    "z": 994,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.916245,
+    "lon": -68.91831,
+    "z": 981,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.916424,
+    "lon": -68.91702,
+    "z": 970,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abstieg über den Saddle Trail, Punkt 2",
+    "lat": 45.916513,
+    "lon": -68.91573,
+    "z": 953,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 45.916512,
+    "lon": -68.915344,
+    "z": 935,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.916152,
+    "lon": -68.914828,
+    "z": 920,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.916061,
+    "lon": -68.913668,
+    "z": 908,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.91588,
+    "lon": -68.912508,
+    "z": 896,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abstieg über den Saddle Trail, Punkt 1",
+    "lat": 45.91552,
+    "lon": -68.911863,
+    "z": 891,
+    "genau": "belegt"
+   }
+  ]
+ },
+ "orte": {
+  "Gipfel Baxter Peak|1605": [
+   45.904366,
+   -68.921292
+  ],
+  "Chimney Pond|893": [
+   45.91579,
+   -68.911863
+  ],
+  "Pamola|1495": [
+   45.906155,
+   -68.906076
+  ]
+ }
+}

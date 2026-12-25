@@ -1,0 +1,250 @@
+{
+ "nr": 80,
+ "name": "White Mountains und Maine, Katahdin",
+ "ordner": "massiv_80_white_mountains_und_maine_katahdin",
+ "stueck": "86.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  80
+ ],
+ "landschaft": "sierra",
+ "grenzen": null,
+ "epsg": 32619,
+ "hoehen": [
+  "usa",
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1150,
+ "schneegrenze": 2100,
+ "hauptwind_grad": 280,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Granit",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Katahdin",
+   "lat": 45.90436,
+   "lon": -68.92127,
+   "z": 1606,
+   "id": "NEU|White Mountains und Maine|Katahdin",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "res": 5,
+ "bild_res": 10,
+ "offen_punkte": [
+  "Grenze: Tallinie in einem Ring um den Gipfel und alle Routen, 137 km².",
+  "Höhen: vollständig vom Geologischen Dienst der USA, auf 5 m gerechnet.",
+  "Gestein: Granit nach der Recherche. Sie nennt ihn brüchig, das gilt für die ganze Karte.",
+  "Baumgrenze 1150 m und Schneegrenze 2100 m sind geschätzt. Dauerhaftes Eis gibt es nicht, die Eisrouten gelten nur für den Winter.",
+  "South Basin: Armadillo, The Wind in the Willows, Radio Nowhere, Flatiron und Cilley Barber begannen in der Recherche weit vor der Wand, die schweren Stellen lagen dort im flachen Schutt. Sie sind an den Wandfuß gerückt und enden am Kamm. Die genaue Linie ist geschätzt.",
+  "Hunt Trail: Der Anfang steht in der Recherche auf 572 m, im Gelände liegt er auf 349 m."
+ ],
+ "wegpunkte_neu": {
+  "MM_NEU_KATAHDIN_CILLEY_BARBER": {
+   "punkte": [
+    [
+     "Cilley Barber Route, Einstieg",
+     45.9068,
+     -68.91244,
+     1109
+    ],
+    [
+     "Cilley Barber Route, Über dem unteren Eis",
+     45.9062,
+     -68.91246,
+     1173
+    ],
+    [
+     "Cilley Barber Route, Schneerampe",
+     45.905,
+     -68.9125,
+     1252
+    ],
+    [
+     "Cilley Barber Route, Unter der Schlüsselstelle",
+     45.90378,
+     -68.91255,
+     1362
+    ],
+    [
+     "Cilley Barber Route, Über dem Wasserfall",
+     45.9033,
+     -68.91256,
+     1412
+    ],
+    [
+     "Cilley Barber Route, Ausstieg",
+     45.9023,
+     -68.9126,
+     1497
+    ]
+   ],
+   "enden": [
+    1173,
+    1252,
+    1362,
+    1412
+   ]
+  },
+  "MM_NEU_KATAHDIN_ARMADILLO": {
+   "punkte": [
+    [
+     "The Armadillo, Einstieg",
+     45.9062,
+     -68.91453,
+     1119
+    ],
+    [
+     "The Armadillo, Zweites Band",
+     45.9057,
+     -68.9147,
+     1182
+    ],
+    [
+     "The Armadillo, Kopf der Schuppe",
+     45.905,
+     -68.91493,
+     1257
+    ],
+    [
+     "The Armadillo, Über dem Riss",
+     45.9046,
+     -68.91507,
+     1306
+    ],
+    [
+     "The Armadillo, Unter dem Grat",
+     45.904,
+     -68.91527,
+     1381
+    ],
+    [
+     "The Armadillo, Ausstieg am Knife Edge",
+     45.9024,
+     -68.9158,
+     1544
+    ]
+   ],
+   "enden": [
+    1182,
+    1257,
+    1306,
+    1381
+   ]
+  },
+  "MM_NEU_KATAHDIN_WIND_IN_THE_WILLOWS": {
+   "punkte": [
+    [
+     "The Wind in the Willows, Einstieg",
+     45.9062,
+     -68.91537,
+     1123
+    ],
+    [
+     "The Wind in the Willows, Stand 2",
+     45.9048,
+     -68.91587,
+     1273
+    ],
+    [
+     "The Wind in the Willows, Stand 4",
+     45.904,
+     -68.91616,
+     1370
+    ],
+    [
+     "The Wind in the Willows, Ausstieg",
+     45.9025,
+     -68.9167,
+     1573
+    ]
+   ],
+   "enden": [
+    1273,
+    1370
+   ]
+  },
+  "MM_NEU_KATAHDIN_RADIO_NOWHERE": {
+   "punkte": [
+    [
+     "Radio Nowhere, Einstieg",
+     45.9064,
+     -68.91618,
+     1130
+    ],
+    [
+     "Radio Nowhere, Gratbeginn",
+     45.9047,
+     -68.91692,
+     1318
+    ],
+    [
+     "Radio Nowhere, Ausstieg",
+     45.9029,
+     -68.9177,
+     1583
+    ]
+   ],
+   "enden": [
+    1318
+   ]
+  },
+  "MM_NEU_KATAHDIN_FLATIRON": {
+   "punkte": [
+    [
+     "Flatiron, Einstieg",
+     45.9068,
+     -68.91703,
+     1135
+    ],
+    [
+     "Flatiron, Fuß des Flatiron",
+     45.9051,
+     -68.91808,
+     1333
+    ],
+    [
+     "Flatiron, Kopf des Flatiron",
+     45.9042,
+     -68.91863,
+     1438
+    ],
+    [
+     "Flatiron, Ausstieg",
+     45.9036,
+     -68.919,
+     1524
+    ]
+   ],
+   "enden": [
+    1333,
+    1438
+   ]
+  }
+ },
+ "wegpunkte_grund": "Vom Wandfuß im South Basin bis zum Kamm, nach Gelände geschätzt",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}

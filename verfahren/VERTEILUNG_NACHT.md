@@ -208,8 +208,8 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [ ] 276.1 Sawatch Range, 113 km²
 - [ ] 273.1 Olympic Mountains, 113 km²
 - [x] 85.1 White Mountains und Maine, Mount Washington, 113 km²
-- [ ] 86.1 White Mountains und Maine, Katahdin, 113 km²
-- [ ] 185.1 Franconia Notch, 113 km²
+- [x] 86.1 White Mountains und Maine, Katahdin, 113 km²
+- [x] 185.1 Franconia Notch, 113 km²
 
 ## Liste H, Wüste, Türme, Afrika, Tepuis, Mexiko
 

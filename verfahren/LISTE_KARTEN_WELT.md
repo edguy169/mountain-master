@@ -188,8 +188,8 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 276.1 Sawatch Range | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
 | [ ] | 273.1 Olympic Mountains | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
 | [x] | 85.1 White Mountains und Maine, Mount Washington | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
-| [ ] | 86.1 White Mountains und Maine, Katahdin | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
-| [ ] | 185.1 Franconia Notch | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
+| [x] | 86.1 White Mountains und Maine, Katahdin | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
+| [x] | 185.1 Franconia Notch | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
 
 ## W9 Wüste, Türme und Sandstein
 

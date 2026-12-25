@@ -22,6 +22,8 @@ Begonnen 24.12.2026, 22:20 Uhr. Je Karte ein eigener Agent, gebaut mit `verfahre
 | 235.1 Wind River, Wolf's Head | 82.962 | 51, 6 | 34,3 | ja, ja |
 | 236.1 Gannett Peak | 25.540 | 8, 2 | 9,1 | ja, ja |
 | 85.1 Mount Washington | 13.753 | 18, 0 | 6,2 | ja, ja |
+| 86.1 Katahdin | 14.369 | 16, 0 | 6,6 | ja, ja |
+| 185.1 Franconia Notch, Cannon Cliff | 24.046 | 26, 0 | 11,3 | ja, ja |
 
 ## Lagen, die falsch waren, und Annahmen
 
@@ -53,7 +55,7 @@ Ab hier sparsam gebaut: das Programm legt die Linien, von Hand nur Falsches.
 
 **132.1 Mount Stuart** (100 km²). Fast alles aus Laserdaten mit 1 m. Die Punkte der Recherche passten auf 20 m zum Gelände und blieben. Die Zustiege von Norden schneiden am Stuart Lake eine Ecke über das Wasser.
 
-**78.1 Teton Range** (119 km², das flache Tal im Osten ist weggelassen). Höhen mit 10 m. Underhill Ridge und Petzoldt Ridge hatte das Programm in die Rinne der Owen-Spalding gelegt, dort gilt wieder die Recherche. Der Fels ist überall als fest gerechnet, die Recherche nennt ihn an Grand Teton und Moran nur normal. Der schwarze Basaltgang am Moran fehlt.
+**78.1 Teton Range** (119 km², das flache Tal im Osten ist weggelassen). Höhen mit 10 m. Underhill Ridge und Petzoldt Ridge hatte das Programm in die Rinne der Owen-Spalding gelegt, dort gilt wieder die Recherche. Festigkeit nach der Recherche (Mount Owen fest, sonst normal). Der schwarze Basaltgang am Moran fehlt.
 
 **133.1 Mount Index** (75 km², Ring um beide Ziele). Laserdaten auf 86 %, der Rest grob. Sieben Routen der Town Wall lagen neben der Wand, die Middle Peak East Face am falschen Berg, vier Zustiege liefen durch den Lake Serene, alles berichtigt. Abstände der Town-Wall-Routen untereinander geschätzt.
 
@@ -69,6 +71,14 @@ Ab hier sparsam gebaut: das Programm legt die Linien, von Hand nur Falsches.
 - **Temple Crag:** Winchell Col an der Lage der Landkarte (3.950 m), vorher 476 m daneben. Der Nordwestgrat am Thunderbolt Peak beginnt weiter am Gratfuß, sein erster Punkt heißt jetzt „Einstieg am Nordwestgrat“. Die rund 480 m vom Col dorthin sind nicht Teil der Route.
 - **Tuolumne:** keine Funde in der Liste.
 - Bei beiden berichtigten Karten sagen beide Prüfungen weiter ja. Fehlende Höhenkacheln kann es bei diesen drei nicht still geben, sie nutzen nur eine Quelle ohne Ersatz, und die Karten haben keine Lücken.
+
+**86.1 Katahdin** (137 km²). Fels brüchig wie in der Recherche. Fünf Routen im South Basin begannen im flachen Schutt vor der Wand, jetzt am Wandfuß, genaue Linie geschätzt. Start des Hunt Trail auf 349 m statt 572 m.
+
+**185.1 Cannon Cliff** (156 km²). Die ganze Wand aus Laserdaten mit 1 m. Zwischen Duet und Vertigo zehn Routen um 2 bis 26 m entlang der Wand verschoben, sonst passen sie nicht nebeneinander. The Ghost und Benedictus Masterpiece stehen deshalb nicht in der Reihenfolge der Recherche. Duet Direct hat Fels 6 und Eis 6 statt Fels 7. Der Selbsttest findet einen eingebauten Fehler nicht, bei Karten fast ohne Wände ist das laut Anleitung normal.
+
+## Schwierigkeit gegen die Recherche verglichen
+
+Über alle Karten der Liste stimmt der schwerste Felswert fast immer. Anders ist er bei sieben Routen, North East Face Practice Gullies am Athabasca (1 statt 0), Wanderweg am Chief (2 statt 0), Cilley Barber (2 statt 0) und Waterfall Gully (3 statt 0) am Katahdin, Odell's Gully (3 statt 0) und Damnation Gully (2 statt 0) am Mount Washington, Duet Direct am Cannon Cliff (6 statt 7). Beim Eis zeigen neun Routen an den Bugaboos, sechs am Teton und einzelne auf anderen Karten zwei oder mehr Stufen Unterschied, meist weil ein Feld am Wandfuß oder Gipfel Schnee trägt.
 
 ## Hängt
 

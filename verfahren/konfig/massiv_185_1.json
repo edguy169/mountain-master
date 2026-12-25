@@ -1,0 +1,492 @@
+{
+ "nr": 150,
+ "name": "Franconia Notch",
+ "ordner": "massiv_150_franconia_notch",
+ "stueck": "185.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  150
+ ],
+ "landschaft": "sierra",
+ "grenzen": null,
+ "epsg": 32619,
+ "hoehen": [
+  "usa_1m",
+  "usa"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1450,
+ "schneegrenze": 2400,
+ "hauptwind_grad": 280,
+ "grenze_ring": {
+  "kern_m": 2300,
+  "schliessen_m": 3000,
+  "weit_m": 4500
+ },
+ "gestein": {
+  "standard": "Granit",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Cannon Cliff",
+   "lat": 44.156725,
+   "lon": -71.69875,
+   "z": 1240,
+   "id": "NEU|Franconia Notch|Cannon Cliff",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 36 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "zu_pruefen": [],
+ "laserscan": [
+  "USGS_1M_19_x28y489_NH_Umbagog_LiDAR_2016_D16.tif",
+  "USGS_1M_19_x28y490_NH_Umbagog_LiDAR_2016_D16.tif",
+  "USGS_1M_19_x29y489_NH_Umbagog_LiDAR_2016_D16.tif",
+  "USGS_1M_19_x29y490_NH_Umbagog_LiDAR_2016_D16.tif",
+  "USGS_1M_19_x27y489_NY_NH_Gaps_D24.tif",
+  "USGS_1M_19_x27y490_NY_NH_Gaps_D24.tif",
+  "USGS_1M_19_x28y489_NY_NH_Gaps_D24.tif",
+  "USGS_1M_19_x28y490_NY_NH_Gaps_D24.tif"
+ ],
+ "gipfel_heben": false,
+ "namen": {},
+ "offen_punkte": [
+  "Die Höhen kommen zu rund 61 % aus dem Laserscan des USGS (1 m), darin liegt die ganze Umgebung der Wand, der Rest aus den 10-m-Höhen.",
+  "Die Routen liegen in der Reihenfolge der Recherche von Süden nach Norden, ihr genauer Platz in der Wand ist geschätzt.",
+  "Baumgrenze 1450 m ist geschätzt. Gletscher und ganzjährigen Schnee gibt es nicht, die Schneegrenze steht deshalb über den Gipfeln.",
+  "Die Grenze läuft als Tallinie in einem Ring um die Wand, das Stück hat 156 statt 113 km² und nimmt den Franconia Ridge mit Mount Lafayette mit."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "wegpunkte_neu": {
+  "MM_NEU_CANNON_CLIFF_VMC_DIRECT_DIRECT": {
+   "punkte": [
+    [
+     "VMC Direct Direct, Einstieg",
+     44.157695,
+     -71.685072,
+     815
+    ],
+    [
+     "VMC Direct Direct, Kopf des Pfeilers",
+     44.157775,
+     -71.685212,
+     826
+    ],
+    [
+     "VMC Direct Direct, Stand 2",
+     44.157865,
+     -71.685382,
+     839
+    ],
+    [
+     "VMC Direct Direct, Stand 3",
+     44.157965,
+     -71.685562,
+     852
+    ],
+    [
+     "VMC Direct Direct, Stand 4",
+     44.158055,
+     -71.685742,
+     895
+    ],
+    [
+     "VMC Direct Direct, Stand 5",
+     44.158145,
+     -71.685902,
+     948
+    ],
+    [
+     "VMC Direct Direct, Cows Mouth",
+     44.158215,
+     -71.686042,
+     995
+    ],
+    [
+     "VMC Direct Direct, Über dem Dach",
+     44.158265,
+     -71.686132,
+     1011
+    ],
+    [
+     "VMC Direct Direct, Ausstieg",
+     44.158395,
+     -71.686372,
+     1045
+    ]
+   ],
+   "enden": [
+    826,
+    839,
+    852,
+    895,
+    948,
+    995,
+    1011
+   ]
+  },
+  "MM_NEU_CANNON_CLIFF_SAMS_SWAN_SONG": {
+   "punkte": [
+    [
+     "Sam's Swan Song, Einstieg",
+     44.157254,
+     -71.68561,
+     824
+    ],
+    [
+     "Sam's Swan Song, Kopf des Sockelpfeilers",
+     44.157344,
+     -71.68579,
+     836
+    ],
+    [
+     "Sam's Swan Song, Stand 2",
+     44.157444,
+     -71.68597,
+     848
+    ],
+    [
+     "Sam's Swan Song, Stand 3",
+     44.157534,
+     -71.68614,
+     881
+    ],
+    [
+     "Sam's Swan Song, Stand 4",
+     44.157624,
+     -71.6863,
+     925
+    ],
+    [
+     "Sam's Swan Song, Cow Pasture",
+     44.157704,
+     -71.68645,
+     960
+    ],
+    [
+     "Sam's Swan Song, Stand 6",
+     44.157804,
+     -71.68663,
+     1000
+    ],
+    [
+     "Sam's Swan Song, Stand 7",
+     44.157884,
+     -71.68678,
+     1034
+    ],
+    [
+     "Sam's Swan Song, Ausstieg",
+     44.157954,
+     -71.68691,
+     1051
+    ]
+   ],
+   "enden": [
+    836,
+    848,
+    881,
+    925,
+    960,
+    1000,
+    1034
+   ]
+  },
+  "MM_NEU_CANNON_CLIFF_VERTIGO": {
+   "punkte": [
+    [
+     "Vertigo, Einstieg",
+     44.158287,
+     -71.684488,
+     810
+    ],
+    [
+     "Vertigo, Langes Band",
+     44.158387,
+     -71.684668,
+     826
+    ],
+    [
+     "Vertigo, Stand 2",
+     44.158537,
+     -71.684948,
+     881
+    ],
+    [
+     "Vertigo, Stand 3",
+     44.158597,
+     -71.685058,
+     902
+    ],
+    [
+     "Vertigo, Unter dem Half Moon Crack",
+     44.158697,
+     -71.685248,
+     944
+    ],
+    [
+     "Vertigo, Ausstieg",
+     44.158757,
+     -71.685358,
+     968
+    ]
+   ],
+   "enden": [
+    826,
+    881,
+    902,
+    944
+   ]
+  },
+  "MM_NEU_CANNON_CLIFF_THE_GHOST": {
+   "punkte": [
+    [
+     "The Ghost, Einstieg",
+     44.157461,
+     -71.685311,
+     816
+    ],
+    [
+     "The Ghost, Kopf des Sockelpfeilers",
+     44.157571,
+     -71.685521,
+     831
+    ],
+    [
+     "The Ghost, Stand 2",
+     44.157671,
+     -71.685701,
+     845
+    ],
+    [
+     "The Ghost, Stand 3",
+     44.157771,
+     -71.685881,
+     880
+    ],
+    [
+     "The Ghost, Über der großen Überlappung",
+     44.157871,
+     -71.686071,
+     931
+    ],
+    [
+     "The Ghost, Cow Pasture",
+     44.157951,
+     -71.686221,
+     970
+    ],
+    [
+     "The Ghost, Ausstieg",
+     44.158161,
+     -71.686611,
+     1047
+    ]
+   ],
+   "enden": [
+    831,
+    845,
+    880,
+    931,
+    970
+   ]
+  },
+  "MM_NEU_CANNON_CLIFF_UNION_JACK": {
+   "punkte": [
+    [
+     "Union Jack, Einstieg",
+     44.158168,
+     -71.684604,
+     811
+    ],
+    [
+     "Union Jack, Langes Band",
+     44.158268,
+     -71.684784,
+     824
+    ],
+    [
+     "Union Jack, Stand 3",
+     44.158438,
+     -71.685094,
+     872
+    ],
+    [
+     "Union Jack, Ende",
+     44.158568,
+     -71.685344,
+     934
+    ]
+   ],
+   "enden": [
+    824,
+    872
+   ]
+  },
+  "MM_NEU_CANNON_CLIFF_DUET": {
+   "punkte": [
+    [
+     "Duet, Einstieg",
+     44.157148,
+     -71.685847,
+     830
+    ],
+    [
+     "Duet, Stand 1",
+     44.157248,
+     -71.686047,
+     845
+    ],
+    [
+     "Duet, Stand 2",
+     44.157338,
+     -71.686207,
+     860
+    ],
+    [
+     "Duet, Ende",
+     44.157388,
+     -71.686297,
+     879
+    ]
+   ],
+   "enden": [
+    845,
+    860
+   ]
+  },
+  "MM_NEU_CANNON_CLIFF_LABYRINTH_WALL_DIRECT": {
+   "punkte": [
+    [
+     "Labyrinth Wall Direct, Einstieg",
+     44.157929,
+     -71.684832,
+     813
+    ],
+    [
+     "Labyrinth Wall Direct, Stand 2",
+     44.158139,
+     -71.685232,
+     842
+    ],
+    [
+     "Labyrinth Wall Direct, Stand 5",
+     44.158449,
+     -71.685792,
+     986
+    ],
+    [
+     "Labyrinth Wall Direct, Ausstieg",
+     44.158629,
+     -71.686132,
+     1037
+    ]
+   ],
+   "enden": [
+    842,
+    986
+   ]
+  },
+  "MM_NEU_CANNON_CLIFF_GHOSTRIDER": {
+   "punkte": [
+    [
+     "Ghostrider, Einstieg",
+     44.157578,
+     -71.685193,
+     816
+    ],
+    [
+     "Ghostrider, Kopf des Sockelpfeilers",
+     44.157748,
+     -71.685513,
+     839
+    ],
+    [
+     "Ghostrider, Ghost Roof",
+     44.158078,
+     -71.686113,
+     977
+    ],
+    [
+     "Ghostrider, Ausstieg",
+     44.158278,
+     -71.686493,
+     1048
+    ]
+   ],
+   "enden": [
+    839,
+    977
+   ]
+  },
+  "MM_NEU_CANNON_CLIFF_ONE_DROP_OF_WATER": {
+   "punkte": [
+    [
+     "One Drop of Water, Einstieg",
+     44.157812,
+     -71.684953,
+     814
+    ],
+    [
+     "One Drop of Water, Biwakplatz",
+     44.157962,
+     -71.685233,
+     835
+    ],
+    [
+     "One Drop of Water, Ausstieg",
+     44.158512,
+     -71.686253,
+     1041
+    ]
+   ],
+   "enden": [
+    835
+   ]
+  },
+  "MM_NEU_CANNON_CLIFF_VITAL_PHENOMENA": {
+   "punkte": [
+    [
+     "Vital Phenomena, Einstieg",
+     44.157357,
+     -71.685461,
+     820
+    ],
+    [
+     "Vital Phenomena, Kopf des Sockelpfeilers",
+     44.157557,
+     -71.685831,
+     846
+    ],
+    [
+     "Vital Phenomena, Stand 2",
+     44.157747,
+     -71.686191,
+     931
+    ],
+    [
+     "Vital Phenomena, Ende",
+     44.157847,
+     -71.686371,
+     967
+    ]
+   ],
+   "enden": [
+    846,
+    931
+   ]
+  }
+ }
+}
