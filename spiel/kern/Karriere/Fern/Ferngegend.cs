@@ -53,4 +53,9 @@ internal sealed class Ferngegend
     /// <summary>Den Kern weglegen, um Speicher zu sparen.</summary>
     public void Schliesse() { Sichere(); Neu(); }
     public bool Offen => _kern is not null;
+    /// <summary>So viele Felder hält diese Gegend gerade im Speicher, mit Rechenkern rund ein halbes Kilobyte je Feld, ohne ein Fünftel davon.</summary>
+    public int Felder => _blatt is null ? 0 : _kern is null ? _blatt.N / 5 : _blatt.N;
+
+    /// <summary>Die Routen je Ziel, einmal zusammengestellt. Beim Planen fragt jeder danach, deshalb muss das Blatt dafür nicht jedes Mal aufgeschlagen werden.</summary>
+    public Dictionary<string, Fernroute[]> Liste { get; } = new(StringComparer.Ordinal);
 }

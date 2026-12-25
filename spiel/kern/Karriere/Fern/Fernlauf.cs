@@ -94,7 +94,9 @@ internal sealed class Fernlauf
     {
         Anfang(); _k.SetzeWuerfel(_w); var g = _k.Gelaende!; var route = g.Route(_x.Route)!; var linie = Linien.Linie.Aus(route); double basis = g.Z[linie.Start], gipfel = g.Z[linie.Ziel]; var welt = _k.Welt!; int jahr = welt.Jahr.Jahr; var l = new List<Mitglied>();
         foreach (var k in _leute) { _k.Kartei.Leihe(k); _k.Koerperregeln.BeginneTour(_k.Koerper(k.Nummer), _w, _x.Ab, basis); var m = _k.Mitglied(k.Nummer, Ausstattung.Neueste(welt.Jahr, Teile), 6); m.Ziel = Zielgewicht.Gross; m.Geher.KenntWeg = _kennt(k.Nummer) || welt.Jahr.Kennt(route.Nr); l.Add(m); }
-        var ht = _k.StelleHochtraeger(_x.Ziel, Spielkern.Hochtraegerwunsch((int)Math.Round(_leute.Count * _r.HochtraegerJe)), basis, _x.Ab); var nr = ht.Select(h => h.Nummer).ToHashSet(); var alle = l.Concat(ht).ToArray(); bool flaschen = gipfel >= (jahr >= 1978 ? _r.FlaschenSeit78 : _r.Flaschen);
+        List<Mitglied> ht;
+        // Zu manchen Ländern, etwa Bhutan, steht noch nicht in den Daten, woher Hochträger kommen. Dann gehen sie ohne. ANNAHME
+        try { ht = _k.StelleHochtraeger(_x.Ziel, Spielkern.Hochtraegerwunsch((int)Math.Round(_leute.Count * _r.HochtraegerJe)), basis, _x.Ab); } catch (ArgumentException) { ht = new(); } var nr = ht.Select(h => h.Nummer).ToHashSet(); var alle = l.Concat(ht).ToArray(); bool flaschen = gipfel >= (jahr >= 1978 ? _r.FlaschenSeit78 : _r.Flaschen);
         if (_k.PlaneExpedition(_x.Leiter, alle, nr, linie, _x.Ab, flaschen) is not { } plan) { _k.Frisch(); return null; }
         var hakenVorher = _k.Unterwegs.Rechnung.Stecken!.Speichern(); int seilVorher = _k.Unterwegs.Fixseile.Naechste; var e = _k.BeginneExpedition(plan, alle, nr, _x.Leiter, _x.Ab, Math.Max(10, _x.Bis.DayNumber - _x.Ab.DayNumber + 1), gehtage);
         var a = new Fernausgang { Ende = _x.Ab, Versuche = 1, Flaschen = plan.Plan.Flaschen }; var zettel = l.ToDictionary(m => m.Nummer, _ => new Fernregeln.Zettel()); bool eis = route.WertEis > route.WertFels; var vorher = new Dictionary<int, (int Wo, bool Oben, bool Lebt)>(); double Hoch(int wo) => wo < e.Lager.Count ? e.Lager[wo].Hoehe : gipfel;

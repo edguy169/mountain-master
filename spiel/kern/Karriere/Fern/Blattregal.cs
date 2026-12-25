@@ -5,7 +5,7 @@ namespace MountainMaster.Kern.Karriere.Fern;
 /// </summary>
 public sealed class Blattregal
 {
-    private const int Offen = 64;
+    private const int Offen = 16;
     private static readonly Dictionary<string, Blattregal> _je = new(StringComparer.Ordinal);
     private readonly Dictionary<string, byte[]> _roh = new(StringComparer.Ordinal); private readonly Dictionary<string, Blattdatei.Kopf> _kopf = new(StringComparer.Ordinal); private readonly Dictionary<string, string> _karteVon = new(StringComparer.Ordinal);
     private readonly Dictionary<string, (Etappenblatt Blatt, long Zuletzt)> _offen = new(StringComparer.Ordinal); private readonly object _schloss = new(); private long _uhr;

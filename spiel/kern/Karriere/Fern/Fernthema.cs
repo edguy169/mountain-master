@@ -12,7 +12,8 @@ namespace MountainMaster.Kern.Karriere.Fern;
 public sealed partial class Fernthema : FernPlatzhalter
 {
     public override int Version => 1;
-    private const int OffeneKerne = 64;
+    /// <summary>So viele Felder aller aufgeschlagenen Blätter bleiben im Speicher, zusammen rund 400 MB. ANNAHME</summary>
+    private const int OffeneFelder = 800_000;
     private Blattregal _regal = null!; private Fernregeln? _regeln; private Wissensregeln? _wissen; private Wetter? _wetter; private readonly Dictionary<string, bool> _wetterDa = new(StringComparer.Ordinal);
     private readonly SortedDictionary<int, Fernfahrt> _fahrten = new(); private readonly SortedDictionary<string, Ferngegend> _gegenden = new(StringComparer.Ordinal); private long _uhr;
     private Fernregeln R => _regeln ??= new Fernregeln(K.Regeln.Daten["fern"]);
@@ -39,13 +40,13 @@ public sealed partial class Fernthema : FernPlatzhalter
 
     public override IReadOnlyList<Fernroute> Routen(string ziel)
     {
-        if (!HatBlatt(ziel)) return base.Routen(ziel); string karte = _regal.KarteVon(ziel)!; var b = Blatt(karte); var l = new List<Fernroute>(); int linien = b.Routen.Length - b.Linien.Length; var schon = Gegend(karte).Zustand.Begangen;
+        if (!HatBlatt(ziel)) return base.Routen(ziel); string karte = _regal.KarteVon(ziel)!; if (Gegend(karte).Liste.TryGetValue(ziel, out var fertig)) return fertig; var b = Blatt(karte); var l = new List<Fernroute>(); int linien = b.Routen.Length - b.Linien.Length; var schon = Gegend(karte).Zustand.Begangen;
         for (int i = 0; i < b.Routen.Length; i++)
         {
             var r = b.Routen[i]; if (r.Ziel != ziel || r.Felder.Length < 2 || r.GleichWie is not null) continue; var linie = i >= linien ? b.Linien[i - linien] : null; bool frueher = linie is null && VonFrueher(r); schon.TryGetValue(r.Id, out var e); if (r.Versuch && e is null) continue;
             l.Add(new Fernroute(r.Id, e?.Name ?? (frueher ? r.Name : ""), frueher || e is not null, e?.Tag.Year ?? (frueher ? r.Jahr ?? 0 : 0), r.WertFels, r.WertEis, r.Hoehenmeter, linie?.Stunden ?? 0, linie?.InDerWand ?? false, linie?.Gefahr ?? 0));
         }
-        return l.OrderBy(r => !r.Bekannt).ToArray();
+        Raeume(); return Gegend(karte).Liste[ziel] = l.OrderBy(r => !r.Bekannt).ToArray();
     }
 
     // ---- Rechnen -------------------------------------------------------------------------------------------------------------------------------------
@@ -83,8 +84,8 @@ public sealed partial class Fernthema : FernPlatzhalter
     }
     private void Raeume()
     {
-        int offen = 0; foreach (var g in _gegenden.Values) if (g.Offen) offen++; if (offen <= OffeneKerne) return;
-        foreach (var g in _gegenden.Values.Where(g => g.Offen).OrderBy(g => g.Zuletzt).Take(offen - OffeneKerne + 8).ToArray()) g.Schliesse();
+        long felder = 0; foreach (var g in _gegenden.Values) felder += g.Felder; if (felder <= OffeneFelder) return;
+        foreach (var g in _gegenden.Values.Where(g => g.Felder > 0).OrderBy(g => g.Zuletzt).ToArray()) { if (felder <= OffeneFelder * .9) return; felder -= g.Felder; g.Schliesse(); }
     }
 
     // ---- Was die Welt wann erfährt -------------------------------------------------------------------------------------------------------------------
@@ -129,7 +130,7 @@ public sealed partial class Fernthema : FernPlatzhalter
     }
     private void TrageEin(Ferngegend g, string route, string ziel, string name, DateOnly tag, int[] leute)
     {
-        g.Zustand.Begangen[route] = new Erstbegehung(route, ziel, name, tag, leute, string.Join(", ", leute.Take(4).Select(w => K.Bestand.Finde(w)?.Name ?? ""))); Melde(new RouteEroeffnet(ziel, route, name, leute, tag));
+        g.Liste.Remove(ziel); g.Zustand.Begangen[route] = new Erstbegehung(route, ziel, name, tag, leute, string.Join(", ", leute.Take(4).Select(w => K.Bestand.Finde(w)?.Name ?? ""))); Melde(new RouteEroeffnet(ziel, route, name, leute, tag));
     }
     /// <summary>Sie heißt nach dem Leiter, gibt es das am Berg schon, nach zweien, danach mit einer Nummer. ANNAHME, der Spieler gibt seinen Routen selbst einen Namen.</summary>
     private string NameFuer(Ferngegend g, string ziel, int[] leute, int leiter)

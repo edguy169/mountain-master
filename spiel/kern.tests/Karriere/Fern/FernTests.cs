@@ -12,12 +12,12 @@ public static class FernTests
     public static void Alle_Blaetter_sind_in_unter_einer_Sekunde_gelesen_und_lassen_sich_aufschlagen()
     {
         using var k = KletterHilfe.Neu(1); var r = Blattregal.Von(k); Ist.Wahr(r.Karten.Count >= 50, "es sind Blätter da: " + r.Karten.Count); Ist.Gleich("", string.Join("; ", r.Kaputt), "keines ist kaputt"); Ist.Wahr(r.Ladezeit < 1000, $"alle gelesen in {r.Ladezeit:0} ms");
-        var ziele = k.Karriereregeln.Berge; int fremd = 0, routen = 0, linien = 0, wand = 0; long bytes = 0;
+        var bewegung = new Kern.Bewegung.Bewegungsregeln(k.Daten!["bewegung"], k.Daten["entscheiden_am_berg"]); var ziele = k.Karriereregeln.Berge; int fremd = 0, routen = 0, linien = 0, wand = 0; long bytes = 0;
         foreach (var kopf in r.Karten)
         {
             Ist.Wahr(kopf.Kartenstand.Length == 16, kopf.Ordner + " nennt den Stand seiner Karte"); var b = r.Hole(kopf.Ordner); var g = b.Gelaende; routen += b.Routen.Count(x => x.Felder.Length > 1); linien += b.Linien.Length; wand += b.Linien.Count(l => l.InDerWand); fremd += kopf.Ziele.Count(z => ziele.Finde(z) is null); bytes++;
             Ist.Wahr(b.N < 70_000 && g.N == b.N, $"{kopf.Ordner} hat nur, was an Routen und Linien liegt: {b.N}"); foreach (var l in b.Linien) Ist.Wahr(l.Felder.Length > 1 && l.Felder.All(f => f >= 0 && f < b.N - b.Hangfelder), l.Id + " liegt auf dem Blatt");
-            foreach (var l in b.Linien) for (int i = 1; i < l.Felder.Length; i++) Ist.Wahr(g.Nachbarn(l.Felder[i - 1]).Contains(l.Felder[i]), l.Id + " hängt zusammen");
+            foreach (var l in b.Linien) try { _ = Kern.Bewegung.Weg.Ueber(g, l.Felder, bewegung, _ => true, l.Id); } catch (ArgumentException e) { throw new PruefungFehlt(l.Id + " hängt nicht zusammen: " + e.Message); }
         }
         Ist.Wahr(linien > 10_000 && wand > linien / 10, $"viele mögliche Linien, auch kurze in der Wand: {linien}, davon {wand}"); Console.WriteLine($"  {r.Karten.Count} Blätter, {r.Bytes / 1048576.0:0.0} MB in {r.Ladezeit:0} ms, {routen} Routen, {linien} Linien, {wand} enden in der Wand, {fremd} Ziele kennt die Massivliste nicht");
     }

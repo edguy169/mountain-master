@@ -33,6 +33,9 @@ public sealed class WeltAmBerg
     private readonly Lazy<Routensicht> _routensicht;
     private readonly Dictionary<int, EigeneKarte> _karten = new();
 
+    /// <summary>Nur für das Werkzeug, das Etappenblätter schreibt (WM-E): Fehlt einer neuen Karte noch die Gegend in daten/wetter.json, nimmt es irgendeine, denn auf dem Blatt steht kein Wetter. Im Spiel bleibt das leer, dort ist eine fehlende Gegend ein Fehler.</summary>
+    internal static string? Notzone { get; set; }
+
     public WeltAmBerg(Datenbestand daten, Gelaende gelaende, int jahr, long saat)
     {
         Gelaende = gelaende;
@@ -40,7 +43,7 @@ public sealed class WeltAmBerg
         Jahr = new Weltjahr(daten, Ausruestung, gelaende, jahr);
         Wetter = new Wetter(daten["wetter"], saat);
         Vorhersage = new Vorhersage(Wetter, daten["werte_nach_jahr"]);
-        Zone = Wetter.ZoneVon(gelaende) ?? throw new InvalidDataException($"Keine Wetterzone für {gelaende.Ordner}");
+        Zone = Wetter.ZoneVon(gelaende) ?? Notzone ?? throw new InvalidDataException($"Keine Wetterzone für {gelaende.Ordner}");
         Schnee = new Schnee(gelaende, Wetter, Zone, daten["schnee"]);
         Spuren = new Spuren(Schnee);
         Regeln = new Wissensregeln(daten["wissen_und_wege"], daten["wissen_lernen"]);

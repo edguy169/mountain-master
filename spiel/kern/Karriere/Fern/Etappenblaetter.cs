@@ -12,7 +12,9 @@ public static class Etappenblaetter
         foreach (string f in new[] { "felder.mmf", "nachbarn.mmn", "routen.json", "orte.json" }) if (File.Exists(Path.Combine(ordner, f))) h.AppendData(Dateizugriff.LiesAlles(Path.Combine(ordner, f))); return Convert.ToHexString(h.GetHashAndReset(), 0, 8);
     }
 
-    public static Etappenblatt Baue(Spielkern k, bool mitLinien = true, Action<string>? sage = null)
+    public static Etappenblatt Baue(Spielkern k, bool mitLinien = true, Action<string>? sage = null) => OhneWetter(() => Schreibe(k, mitLinien, sage));
+    private static Etappenblatt OhneWetter(Func<Etappenblatt> tun) { Welt.WeltAmBerg.Notzone = "BERNESE_ALPS"; try { return tun(); } finally { Welt.WeltAmBerg.Notzone = null; } }
+    private static Etappenblatt Schreibe(Spielkern k, bool mitLinien, Action<string>? sage)
     {
         var m = k.Massiv ?? throw new InvalidOperationException("Keine Karte geladen"); var g = k.Gelaende!; var regeln = new Linienregeln(k.Daten!["linien"]); Blattbauer.Grob = new Bewegung.Bewegungsregeln(k.Daten["bewegung"], k.Daten["entscheiden_am_berg"]).Etappen;
         var linien = mitLinien ? Liniensucher.Suche(k, sage) : new(); var einblicke = mitLinien ? Liniensucher.Einblicke(k, linien) : new();
@@ -20,7 +22,8 @@ public static class Etappenblaetter
     }
 
     /// <summary>Dasselbe mit den Linien, die schon in einem Blatt dieser Karte stehen. Gesucht wird nicht noch einmal, das dauert am längsten.</summary>
-    public static Etappenblatt BaueMitLinienAus(Spielkern k, Etappenblatt alt, Action<string>? sage = null)
+    public static Etappenblatt BaueMitLinienAus(Spielkern k, Etappenblatt alt, Action<string>? sage = null) => OhneWetter(() => SchreibeMitLinienAus(k, alt, sage));
+    private static Etappenblatt SchreibeMitLinienAus(Spielkern k, Etappenblatt alt, Action<string>? sage)
     {
         var m = k.Massiv ?? throw new InvalidOperationException("Keine Karte geladen"); var g = k.Gelaende!; if (alt.Ordner != g.Ordner || alt.KartenN != g.N) throw new InvalidDataException("Das Blatt gehört zu einer anderen Fassung der Karte"); var regeln = new Linienregeln(k.Daten!["linien"]); Blattbauer.Grob = new Bewegung.Bewegungsregeln(k.Daten["bewegung"], k.Daten["entscheiden_am_berg"]).Etappen;
         var linien = alt.Linien.Select(l => new Blattbauer.Rohlinie(l.Id, l.Ziel, Array.ConvertAll(l.Felder, f => alt.AufKarte[f]), l.InDerWand, l.Von, l.Nach)).ToList(); k.BaueWelt(1963, 1); var blicke = Liniensucher.Einblicke(k, linien); return Blattbauer.Baue(m, g, k.Lagerregeln, regeln, linien, blicke, Umwege(k, sage));
