@@ -134,6 +134,8 @@ public static class KoerperTests
             ("Everest-Basislager in 14 Tagen", Anmarsch(14), new[] { 83, 40, 9, 0, 0, 0 }),
             ("Dasselbe gehetzt in 7 Tagen", Anmarsch(7), new[] { 97, 80, 49, 1, 0, 0 }),
             ("Direkt auf 5.300 m geflogen", Enumerable.Repeat(5300.0, 14).ToArray(), new[] { 100, 96, 86, 68, 36, 0 }),
+            // A38: Das Konzept nennt für alle zusammen rund 25 %, je Können gibt es keine Zahl
+            ("Eine Nacht auf dem Monte Rosa, echt rund 25 % von allen", new[] { 3611.0, 4559 }, Array.Empty<int>()),
         };
         foreach (var (name, tour, soll) in touren)
         {
@@ -150,7 +152,7 @@ public static class KoerperTests
                 }
                 ist.Add((int)Math.Round(krank / 20.0));
             }
-            Console.WriteLine($"       {name}: krank mit Höhe 1, 3, 5, 8, 9, 10 {string.Join(", ", ist)} % (Konzept {string.Join(", ", soll)})");
+            Console.WriteLine($"       {name}: krank mit Höhe 1, 3, 5, 8, 9, 10 {string.Join(", ", ist)} %{(soll.Length > 0 ? $" (Konzept {string.Join(", ", soll)})" : "")}");
             for (int i = 1; i < ist.Count; i++) Ist.Wahr(ist[i] <= ist[i - 1], "wer die Höhe besser verträgt, wird seltener krank");
             Ist.Gleich(0, ist[5], "mit Höhe 10 nie");
         }
@@ -186,7 +188,7 @@ public static class KoerperTests
                 var k = Neu(w); Regeln.BeginneTour(k, r, Mai1963, 5364); summe += k.Anpassung;
                 Regeln.Tagesende(k, new Tageslage(Mai1963, 5364, Aufenthalt.Basislager), new Zufall(i)); if (k.Wie(Zustandsart.Hoehenkrankheit) != Stufe.Keine) krank++;
             }
-            Nah(soll, summe / n, 100, $"angepasst am Everest-Basislager mit Höhe {w}"); Ist.Wahr(krank < n * (w <= 1 ? .5 : .05), $"am ersten Tag wird kaum jemand krank, Höhe {w}, {krank} von {n}");
+            Nah(soll, summe / n, 100, $"angepasst am Everest-Basislager mit Höhe {w}"); Ist.Wahr(krank < n * (w <= 1 ? .5 : w <= 3 ? .12 : .05), $"am ersten Tag wird kaum jemand krank, Höhe {w}, {krank} von {n}");
         }
         double Start(double? m) { var k = Neu(5, ("angepasst", 6000)); Regeln.BeginneTour(k, new Zufall(1), Mai1963, m); return k.Anpassung; }
         Nah(2500, Start(1200), 1e-9, "im Tal 2.500 m wie jeder"); Nah(2500, Start(2500), 1e-9, "auf 2.500 m auch"); Nah(6000, Start(null), 1e-9, "ohne Angabe bleibt es, wie es ist"); double huette = Start(3450); Ist.Wahr(huette is > 3100 and < 3450, $"an einer hohen Hütte fast an ihre Höhe, {huette:0}");

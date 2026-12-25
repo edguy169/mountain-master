@@ -90,7 +90,7 @@
   "nur_am_tag_oben_mal": 0.45,
   "unten_verloren": {"unter_m": 3000, "anteil_je_woche": 0.33333333333333331},
   "vertraegt_m": {"1": 850, "3": 1150, "5": 1450, "8": 1900, "10": 2200},
-  "glueck": {"von": 0.75, "bis": 1.35, "meistens": 1, "voll_bis_koennen": 5, "null_ab_koennen": 10},
+  "glueck": {"von": 0.63, "bis": 1.53, "meistens": 1, "voll_bis_koennen": 5, "null_ab_koennen": 10},
   "krank_je_1000_m": 45,
   "gesund_hoechstens_je_tag": 40,
   "krank_ab": [24, 46, 72],
