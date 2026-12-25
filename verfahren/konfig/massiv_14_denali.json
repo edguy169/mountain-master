@@ -408,6 +408,30 @@
    "Schneepilze, Risse mit Pickelseitenzug, überhängendes Dach (A2) und Folgeseillänge (M7)": {
     "baustein": "Fels mit Schnee und Eis"
    }
+  },
+  "Nordgrat vom Brooks-Gletscher über den Silverthrone Col": {
+   "Aufstieg über den Gletscher zum Silverthrone Col": {
+    "bis_z": 3235
+   },
+   "Nordgrat und Mulde westlich davon bis zum Gipfel (beliebtes Skiziel)": {
+    "von_z": 3235
+   }
+  },
+  "Leichtester Weg, Nordgrat vom Brooks-Gletscher": {
+   "Aufstieg über den Gletscher zum Silverthrone Col": {
+    "bis_z": 3235
+   },
+   "Nordgrat und Mulde westlich davon bis zum Gipfel (beliebtes Skiziel)": {
+    "von_z": 3235
+   }
+  },
+  "Üblicher Abstieg, Nordgrat zum Brooks-Gletscher": {
+   "Aufstieg über den Gletscher zum Silverthrone Col": {
+    "bis_z": 3235
+   },
+   "Nordgrat und Mulde westlich davon bis zum Gipfel (beliebtes Skiziel)": {
+    "von_z": 3235
+   }
   }
  },
  "abschnitt_grund": "Einzelne Werte sind an die Vergleichstabelle des Konzepts oder an das Eis im Fels angepasst.",
