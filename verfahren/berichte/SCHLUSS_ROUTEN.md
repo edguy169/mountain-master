@@ -9,6 +9,9 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 | [x] | massiv_03_k2 | 116 | 0 | 0 | 1 | 1 | ja, ja |
 | [x] | massiv_10_fitz_roy_cerro_torre | 341 | 14 | 0 | 3 | 0 | ja, ja |
 | [x] | massiv_03_broad_peak | 165 | 9 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_02_rolwaling_cho_oyu | 72 | 0 | 0 | 0 | 1 | ja, ja |
+| [x] | massiv_12_dhaulagiri | 80 | 0 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_11_annapurna | 101 | 0 | 0 | 0 | 0 | ja, ja |
 
 ## Behalten wie vorher oder nachzusehen
 
