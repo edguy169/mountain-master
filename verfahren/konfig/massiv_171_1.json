@@ -1,0 +1,1288 @@
+{
+ "nr": 137,
+ "name": "Smith Rock State Park",
+ "ordner": "massiv_137_smith_rock_state_park",
+ "stueck": "171.1",
+ "art": "Klettergarten",
+ "welle": 3,
+ "landschaft": "klettergarten",
+ "epsg": 32610,
+ "halbkugel": "N",
+ "hoehen_name": "USGS 3DEP, Laserscan 1 m (Oregon Südost 2022)",
+ "hinweise_hoehen": [
+  "Höhen: U.S. Geological Survey, 3D Elevation Program (gemeinfrei)",
+  "Höhen abseits der Felsen: Copernicus DEM GLO-30 (ESA, DLR, Airbus)",
+  "Verbindungsweg: Wegsuche mit BRouter auf OpenStreetMap"
+ ],
+ "hauptwind_grad": 170,
+ "baumgrenze": 2300,
+ "gestein": {
+  "standard": "Tuff",
+  "fest": 1
+ },
+ "felsfarbe": [
+  0.74,
+  0.58,
+  0.44
+ ],
+ "gipfel": [
+  {
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SMITH_ROCK_MONKEY_FACE",
+   "name": "Monkey Face",
+   "lat": 44.370506,
+   "lon": -121.143506,
+   "z": 1000.2
+  },
+  {
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SMITH_ROCK_THE_DIHEDRALS",
+   "name": "The Dihedrals, Oberkante",
+   "lat": 44.36668,
+   "lon": -121.145484,
+   "z": 880.6
+  }
+ ],
+ "wege_zwischen": [
+  "weg_dihedrals_monkey"
+ ],
+ "felsen": [
+  {
+   "kurz": "monkey_face",
+   "name": "Monkey Face",
+   "nullpunkt": [
+    647915,
+    4914706
+   ],
+   "umkreis_m": 90,
+   "recherche": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SMITH_ROCK_MONKEY_FACE",
+   "netz_m": 0.5,
+   "feld_min_m": 6.3,
+   "breite_m": 11,
+   "hoehe_m": 16,
+   "tiefe": 20,
+   "absatz_m": 4,
+   "glatt": 3,
+   "mind_hoehe": 8,
+   "flanke": 2,
+   "fuss": [
+    [
+     5.8,
+     -5
+    ],
+    [
+     5.5,
+     0
+    ],
+    [
+     5.3,
+     4
+    ],
+    [
+     4,
+     7.5
+    ],
+    [
+     1,
+     9.5
+    ],
+    [
+     -2,
+     10
+    ],
+    [
+     -5.2,
+     9.6
+    ],
+    [
+     -8.8,
+     7
+    ],
+    [
+     -11.5,
+     5.4
+    ],
+    [
+     -14,
+     5
+    ],
+    [
+     -16.8,
+     3
+    ],
+    [
+     -18,
+     0
+    ],
+    [
+     -18.2,
+     -4
+    ],
+    [
+     -16,
+     -6.2
+    ],
+    [
+     -12.8,
+     -8.8
+    ],
+    [
+     -11.2,
+     -11.4
+    ],
+    [
+     -10,
+     -14
+    ],
+    [
+     -6,
+     -15.2
+    ],
+    [
+     -2,
+     -15.7
+    ],
+    [
+     2.5,
+     -15
+    ],
+    [
+     5,
+     -13
+    ],
+    [
+     6,
+     -9
+    ],
+    [
+     5.8,
+     -5
+    ]
+   ],
+   "oben": [
+    [
+     1.4,
+     -4.5
+    ],
+    [
+     1.2,
+     -0.5
+    ],
+    [
+     0.7,
+     3
+    ],
+    [
+     -0.5,
+     4.5
+    ],
+    [
+     -1.5,
+     5.3
+    ],
+    [
+     -2.8,
+     5.7
+    ],
+    [
+     -4,
+     5.8
+    ],
+    [
+     -5.2,
+     5.3
+    ],
+    [
+     -6.2,
+     4.5
+    ],
+    [
+     -7,
+     3.5
+    ],
+    [
+     -7.7,
+     2.5
+    ],
+    [
+     -8.4,
+     1.5
+    ],
+    [
+     -8.2,
+     0
+    ],
+    [
+     -8,
+     -2
+    ],
+    [
+     -7.5,
+     -4
+    ],
+    [
+     -6.5,
+     -6
+    ],
+    [
+     -5.2,
+     -8.3
+    ],
+    [
+     -2.5,
+     -10.2
+    ],
+    [
+     0,
+     -10.4
+    ],
+    [
+     0.7,
+     -9.9
+    ],
+    [
+     1,
+     -9.5
+    ],
+    [
+     1.3,
+     -7.5
+    ],
+    [
+     1.4,
+     -4.5
+    ]
+   ],
+   "rund": false,
+   "suche": 5000,
+   "_kante_m": -0.6,
+   "_unterbau_m": 1.5,
+   "oben_plus": 0.5,
+   "streifen": [
+    {
+     "name": "West",
+     "bei": [
+      -19.5,
+      -1
+     ]
+    },
+    {
+     "name": "Suedwest",
+     "bei": [
+      -11,
+      -13
+     ]
+    },
+    {
+     "name": "Sued",
+     "bei": [
+      0,
+      -15.5
+     ]
+    },
+    {
+     "name": "Suedost",
+     "bei": [
+      6,
+      -8
+     ]
+    },
+    {
+     "name": "Ost",
+     "bei": [
+      5.5,
+      1
+     ]
+    },
+    {
+     "name": "Nord",
+     "bei": [
+      -1.5,
+      10.6
+     ]
+    },
+    {
+     "name": "Nordwest",
+     "bei": [
+      -11,
+      8
+     ]
+    }
+   ],
+   "suche_start": 2,
+   "blick": 270
+  },
+  {
+   "kurz": "dihedrals",
+   "name": "The Dihedrals",
+   "nullpunkt": [
+    647754,
+    4914253
+   ],
+   "umkreis_m": 90,
+   "recherche": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SMITH_ROCK_THE_DIHEDRALS",
+   "netz_m": 0.5,
+   "feld_min_m": 6.3,
+   "breite_m": 10,
+   "hoehe_m": 10,
+   "tiefe": 26,
+   "absatz_m": 5,
+   "glatt": 4,
+   "mind_hoehe": 8,
+   "flanke": 2,
+   "fuss": [
+    [
+     -23,
+     1
+    ],
+    [
+     -19.5,
+     -4
+    ],
+    [
+     -15,
+     -8
+    ],
+    [
+     -9,
+     -8.5
+    ],
+    [
+     -5,
+     -8
+    ],
+    [
+     0,
+     -7
+    ],
+    [
+     3.5,
+     -4
+    ],
+    [
+     5,
+     -0.5
+    ],
+    [
+     9,
+     -0.3
+    ],
+    [
+     13,
+     1.5
+    ],
+    [
+     15.5,
+     5.5
+    ],
+    [
+     18.5,
+     8.8
+    ],
+    [
+     22,
+     9.5
+    ],
+    [
+     25,
+     9
+    ],
+    [
+     28.5,
+     9
+    ],
+    [
+     31.5,
+     11
+    ],
+    [
+     34,
+     16
+    ],
+    [
+     35.2,
+     22
+    ],
+    [
+     37.5,
+     26
+    ],
+    [
+     42,
+     27.5
+    ],
+    [
+     47,
+     31
+    ],
+    [
+     51,
+     35
+    ]
+   ],
+   "oben": [
+    [
+     -16,
+     4
+    ],
+    [
+     -14,
+     2.5
+    ],
+    [
+     -11,
+     4
+    ],
+    [
+     -8,
+     5
+    ],
+    [
+     -6,
+     7
+    ],
+    [
+     -3,
+     8
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     2.5,
+     8
+    ],
+    [
+     6.5,
+     8
+    ],
+    [
+     9,
+     9
+    ],
+    [
+     11,
+     13
+    ],
+    [
+     14,
+     17
+    ],
+    [
+     19,
+     24
+    ],
+    [
+     23,
+     27
+    ],
+    [
+     26.5,
+     24
+    ],
+    [
+     28.5,
+     25
+    ],
+    [
+     29,
+     28
+    ],
+    [
+     30,
+     33
+    ],
+    [
+     32.5,
+     38
+    ],
+    [
+     37,
+     43
+    ],
+    [
+     43,
+     46
+    ],
+    [
+     49,
+     49
+    ]
+   ],
+   "oben_plus": 4,
+   "suche": 16000,
+   "_kante_m": -0.6,
+   "_unterbau_m": 1.5,
+   "streifen": [
+    {
+     "name": "Chain Reaction",
+     "bei": [
+      -17,
+      -6
+     ]
+    },
+    {
+     "name": "Darkness",
+     "bei": [
+      -9.5,
+      -8.5
+     ]
+    },
+    {
+     "name": "Heinous",
+     "bei": [
+      -2.5,
+      -7.5
+     ]
+    },
+    {
+     "name": "Moonshine",
+     "bei": [
+      3.8,
+      -2
+     ]
+    },
+    {
+     "name": "To Bolt",
+     "bei": [
+      14.5,
+      4
+     ]
+    },
+    {
+     "name": "Sunshine",
+     "bei": [
+      20.5,
+      9.3
+     ]
+    },
+    {
+     "name": "Latin Lover",
+     "bei": [
+      24.5,
+      9
+     ]
+    },
+    {
+     "name": "Watts Tots",
+     "bei": [
+      27.5,
+      9
+     ]
+    },
+    {
+     "name": "Latest Rage",
+     "bei": [
+      31.5,
+      11
+     ]
+    },
+    {
+     "name": "Karate Crack",
+     "bei": [
+      36,
+      24
+     ]
+    },
+    {
+     "name": "Cinnamon Slab",
+     "bei": [
+      42,
+      27.5
+     ]
+    },
+    {
+     "name": "Left Slab Crack",
+     "bei": [
+      47.5,
+      31.5
+     ]
+    }
+   ]
+  }
+ ],
+ "linien": {
+  "ROUTE_MONKEY_FACE_PIONEER_ROUTE": {
+   "wand": "monkey_face",
+   "bei": [
+    [
+     13,
+     -12.5
+    ],
+    [
+     1.5,
+     -15.8
+    ],
+    [
+     -1.4,
+     -12.3
+    ],
+    [
+     -1.0,
+     -11.6
+    ],
+    [
+     2.2,
+     -7.7
+    ],
+    [
+     -0.2,
+     -6.7
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.02,
+    0.4,
+    0.68,
+    0.88,
+    1
+   ],
+   "hang_bis": 1,
+   "weiter": [
+    [
+     -1,
+     -4.5
+    ]
+   ]
+  },
+  "ROUTE_MONKEY_FACE_EAST_FACE": {
+   "wand": "monkey_face",
+   "bei": [
+    [
+     6.2,
+     0.0
+    ],
+    [
+     3.8,
+     -0.2
+    ],
+    [
+     2.5,
+     -0.7
+    ],
+    [
+     -0.6,
+     -0.8
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.36,
+    0.72,
+    1
+   ],
+   "weiter": [
+    [
+     -1,
+     -4.5
+    ]
+   ]
+  },
+  "ROUTE_MONKEY_FACE_JUST_DO_IT": {
+   "wand": "monkey_face",
+   "bei": [
+    [
+     6.4,
+     -10.5
+    ],
+    [
+     4.3,
+     -9.0
+    ],
+    [
+     3.8,
+     -9.1
+    ],
+    [
+     2.9,
+     -8.3
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.28,
+    0.45,
+    0.62
+   ]
+  },
+  "MM_NEU_MONKEY_FACE_WEST_FACE": {
+   "wand": "monkey_face",
+   "bei": [
+    [
+     -20.3,
+     -2
+    ],
+    [
+     -17.3,
+     -3.3
+    ],
+    [
+     -13.6,
+     -2.4
+    ],
+    [
+     -10.4,
+     -1.0
+    ],
+    [
+     -6.7,
+     0.5
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.08,
+    0.45,
+    0.78,
+    1
+   ],
+   "hang_bis": 1,
+   "weiter": [
+    [
+     -1,
+     -4.5
+    ]
+   ]
+  },
+  "MM_NEU_MONKEY_FACE_WEST_FACE_VARIATION": {
+   "wand": "monkey_face",
+   "bei": [
+    [
+     -13.8,
+     -17
+    ],
+    [
+     -8,
+     -17.5
+    ],
+    [
+     -3,
+     -16.3
+    ],
+    [
+     -1.4,
+     -12.3
+    ],
+    [
+     -1.0,
+     -11.6
+    ],
+    [
+     2.2,
+     -7.7
+    ],
+    [
+     -0.2,
+     -6.7
+    ]
+   ],
+   "hoehen": [
+    0,
+    0,
+    0.03,
+    0.4,
+    0.68,
+    0.88,
+    1
+   ],
+   "hang_bis": 2,
+   "weiter": [
+    [
+     -1,
+     -4.5
+    ]
+   ]
+  },
+  "MM_NEU_MONKEY_FACE_MONKEY_SPACE": {
+   "wand": "monkey_face",
+   "bei": [
+    [
+     13,
+     -12.5
+    ],
+    [
+     1.5,
+     -15.8
+    ],
+    [
+     -1.4,
+     -12.3
+    ],
+    [
+     -10.4,
+     -1.0
+    ],
+    [
+     -6.6,
+     4.8
+    ],
+    [
+     -4.4,
+     4.2
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.02,
+    0.4,
+    0.78,
+    0.93,
+    1
+   ],
+   "hang_bis": 1,
+   "weiter": [
+    [
+     -1,
+     -4.5
+    ]
+   ]
+  },
+  "MM_NEU_MONKEY_FACE_NORTHWEST_CORNER": {
+   "wand": "monkey_face",
+   "bei": [
+    [
+     2.0,
+     9.4
+    ],
+    [
+     -9.4,
+     5.7
+    ],
+    [
+     -10.4,
+     -1.0
+    ],
+    [
+     -6.7,
+     0.5
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.22,
+    0.78,
+    1
+   ],
+   "weiter": [
+    [
+     -1,
+     -4.5
+    ]
+   ]
+  },
+  "MM_NEU_MONKEY_FACE_ASTRO_MONKEY": {
+   "wand": "monkey_face",
+   "bei": [
+    [
+     -15.8,
+     -9.5
+    ],
+    [
+     -9.5,
+     -9.4
+    ],
+    [
+     -8.0,
+     -8.4
+    ],
+    [
+     -1.4,
+     -12.3
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.12,
+    0.5,
+    0.4
+   ],
+   "hang_bis": 1
+  },
+  "MM_NEU_MONKEY_FACE_THE_BACKBONE": {
+   "wand": "monkey_face",
+   "bei": [
+    [
+     2.0,
+     9.4
+    ],
+    [
+     1.1,
+     8.2
+    ],
+    [
+     0.5,
+     7.3
+    ],
+    [
+     0.1,
+     6.8
+    ],
+    [
+     -1.4,
+     4.2
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.1,
+    0.42,
+    0.72,
+    1
+   ],
+   "weiter": [
+    [
+     -1,
+     -4.5
+    ]
+   ]
+  },
+  "MM_NEU_MONKEY_FACE_LEICHTESTER_WEG": "folgt:ROUTE_MONKEY_FACE_PIONEER_ROUTE",
+  "MM_NEU_MONKEY_FACE_ABSTIEG": {
+   "wand": "monkey_face",
+   "bei": [
+    [
+     6.4,
+     -10.5
+    ],
+    [
+     2.2,
+     -7.7
+    ],
+    [
+     -0.2,
+     -6.7
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.88,
+    1
+   ],
+   "weiter": [
+    [
+     -1,
+     -4.5
+    ]
+   ]
+  },
+  "ROUTE_THE_DIHEDRALS_TO_BOLT_OR_NOT_TO_BE": {
+   "wand": "dihedrals",
+   "bei": [
+    [
+     12.2,
+     0.4
+    ],
+    [
+     10.9,
+     3.4
+    ],
+    [
+     10.4,
+     4.5
+    ],
+    [
+     9.5,
+     6.4
+    ]
+   ],
+   "hoehen": [
+    0.0,
+    0.21,
+    0.62,
+    0.88
+   ]
+  },
+  "ROUTE_THE_DIHEDRALS_CHAIN_REACTION": {
+   "wand": "dihedrals",
+   "bei": [
+    [
+     -19.3,
+     -4.5
+    ],
+    [
+     -17.8,
+     -2.4
+    ],
+    [
+     -17.0,
+     -2.1
+    ],
+    [
+     -17.1,
+     -1.6
+    ]
+   ],
+   "hoehen": [
+    0.0,
+    0.14,
+    0.32,
+    0.42
+   ]
+  },
+  "MM_NEU_THE_DIHEDRALS_HEINOUS_CLING": {
+   "wand": "dihedrals",
+   "bei": [
+    [
+     -1.3,
+     -7.3
+    ],
+    [
+     -2.6,
+     0.6
+    ],
+    [
+     -3.9,
+     9.1
+    ]
+   ],
+   "hoehen": [
+    0.0,
+    0.58,
+    0.95
+   ]
+  },
+  "MM_NEU_THE_DIHEDRALS_DARKNESS_AT_NOON": {
+   "wand": "dihedrals",
+   "bei": [
+    [
+     -9.6,
+     -8.0
+    ],
+    [
+     -9.0,
+     -2.2
+    ],
+    [
+     -8.3,
+     2.3
+    ]
+   ],
+   "hoehen": [
+    0.0,
+    0.45,
+    0.9
+   ]
+  },
+  "MM_NEU_THE_DIHEDRALS_SUNSHINE_DIHEDRAL": {
+   "wand": "dihedrals",
+   "bei": [
+    [
+     16.2,
+     7.8
+    ],
+    [
+     14.5,
+     11.4
+    ],
+    [
+     13.6,
+     13.4
+    ]
+   ],
+   "hoehen": [
+    0.0,
+    0.45,
+    0.85
+   ]
+  },
+  "MM_NEU_THE_DIHEDRALS_MOONSHINE_DIHEDRAL": {
+   "wand": "dihedrals",
+   "bei": [
+    [
+     4.1,
+     0.4
+    ],
+    [
+     3.3,
+     3.2
+    ],
+    [
+     3.5,
+     3.9
+    ],
+    [
+     2.9,
+     4.9
+    ]
+   ],
+   "hoehen": [
+    0.0,
+    0.17,
+    0.42,
+    0.75
+   ]
+  },
+  "MM_NEU_THE_DIHEDRALS_LATIN_LOVER": {
+   "wand": "dihedrals",
+   "bei": [
+    [
+     22.2,
+     9.3
+    ],
+    [
+     20.9,
+     14.6
+    ],
+    [
+     20.8,
+     15.2
+    ]
+   ],
+   "hoehen": [
+    0.0,
+    0.38,
+    0.45
+   ]
+  },
+  "MM_NEU_THE_DIHEDRALS_WATTS_TOTS": {
+   "wand": "dihedrals",
+   "bei": [
+    [
+     28.6,
+     8.8
+    ],
+    [
+     28.0,
+     12.3
+    ],
+    [
+     27.7,
+     13.7
+    ]
+   ],
+   "hoehen": [
+    0.0,
+    0.26,
+    0.5
+   ]
+  },
+  "MM_NEU_THE_DIHEDRALS_LATEST_RAGE": {
+   "wand": "dihedrals",
+   "bei": [
+    [
+     33.0,
+     18.9
+    ],
+    [
+     32.2,
+     21.0
+    ],
+    [
+     31.0,
+     24.2
+    ]
+   ],
+   "hoehen": [
+    0.0,
+    0.07,
+    0.5
+   ]
+  },
+  "MM_NEU_THE_DIHEDRALS_KARATE_CRACK": {
+   "wand": "dihedrals",
+   "bei": [
+    [
+     37.3,
+     25.1
+    ],
+    [
+     35.3,
+     30.4
+    ],
+    [
+     35.0,
+     31.1
+    ]
+   ],
+   "hoehen": [
+    0.0,
+    0.29,
+    0.35
+   ]
+  },
+  "MM_NEU_THE_DIHEDRALS_CINNAMON_SLAB": {
+   "wand": "dihedrals",
+   "bei": [
+    [
+     43.3,
+     28.0
+    ],
+    [
+     41.2,
+     34.7
+    ],
+    [
+     39.3,
+     40.7
+    ]
+   ],
+   "hoehen": [
+    0.0,
+    0.39,
+    0.67
+   ]
+  },
+  "MM_NEU_THE_DIHEDRALS_LEICHTESTER_WEG": {
+   "wand": "dihedrals",
+   "bei": [
+    [
+     48.6,
+     32.5
+    ],
+    [
+     47.2,
+     36.5
+    ],
+    [
+     46.3,
+     40.0
+    ]
+   ],
+   "hoehen": [
+    0.0,
+    0.26,
+    0.52
+   ]
+  },
+  "MM_NEU_THE_DIHEDRALS_ABSTIEG": {
+   "wand": "dihedrals",
+   "bei": [
+    [
+     37.3,
+     25.1
+    ],
+    [
+     41.4,
+     33.9
+    ],
+    [
+     39.3,
+     40.7
+    ]
+   ],
+   "hoehen": [
+    0.0,
+    0.34,
+    0.67
+   ]
+  }
+ },
+ "laserscan": [
+  "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/OR_SouthEast_D22/TIFF/USGS_1M_10_x64y492_OR_SouthEast_D22.tif"
+ ],
+ "schneegrenze": 9999,
+ "griffe_passend": true,
+ "offen_punkte": [
+  "Die Höhe des Monkey Face ist am Laserscan gemessen, rund 1.000 m. Die Recherche schätzte 999 m, die 894 m der Massivliste gelten für den Fuß.",
+  "Der Monkey Face hängt in Wirklichkeit auf mehreren Seiten über. Der Laserscan schaut von oben und sieht das nicht, Überhänge sowie Mundhöhle und Westhöhle sind nur angedeutet.",
+  "Der unterste Teil der Westwand des Monkey Face (rund 15 m) gehört zum Gelände statt zum feinen Wandnetz, die Fußlinie ist dafür vereinfacht.",
+  "The Backbone liegt an der Nordkante statt an der Südkante. Die Beschreibung (Zustieg unter Spank the Monkey, Ende in der Westhöhle) passt nur dorthin, eine Quelle nennt trotzdem die Südkante.",
+  "Alle Kletterlinien sind nach Beschreibungen gesetzt, auf wenige Meter genau geschätzt. Die Reihenfolge an den Dihedrals von links nach rechts ist belegt für Chain Reaction, Darkness at Noon, Heinous Cling, To Bolt Or Not To Be und Sunshine Dihedral. Latin Lover, Watts Tots, Latest Rage, Karate Crack und Cinnamon Slab folgen aus der Reihenfolge einer Routenliste.",
+  "Astro Monkey ist nur als Linie rechts in der Westwand bekannt, der Verlauf ist geschätzt.",
+  "The Dihedrals haben keinen eigenen Gipfel, die Karte nennt einen Punkt an der Oberkante der Wand. Die 839 m der Recherche gelten für den Wandfuß.",
+  "Baumgrenze und Hauptwind sind gerechnet, nicht vor Ort belegt. Schnee, Lawinen und Gletscher gibt es hier nicht.",
+  "Später nachsehen: genaue Lage von Bohn Street, Mundhöhle und Westhöhle sowie der Verlauf von Astro Monkey."
+ ],
+ "gelaende_heben": false,
+ "bild_hell": 0.62
+}
