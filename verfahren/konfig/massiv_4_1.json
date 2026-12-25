@@ -1,0 +1,227 @@
+{
+ "nr": 8,
+ "name": "Dolomiten, Marmolada",
+ "ordner": "massiv_08_dolomiten_marmolada",
+ "stueck": "4.1",
+ "art": "Massiv",
+ "welle": 1,
+ "recherche": [
+  8
+ ],
+ "landschaft": "dolomit",
+ "grenzen": null,
+ "epsg": 32632,
+ "hoehen": [
+  "suedtirol_fels",
+  "trentino",
+  "venetien",
+  "italien5"
+ ],
+ "rgi": 11,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "res": 5.0,
+ "baumgrenze": 2000,
+ "schneegrenze": 2900,
+ "hauptwind_grad": 284,
+ "gestein": {
+  "standard": "Dolomit",
+  "fest": 1,
+  "flaechen": [
+   {
+    "name": "Gelbe Wände",
+    "gestein": "Dolomit, gelb und glatt",
+    "fest": 2
+   }
+  ],
+  "gebiete": [
+   {
+    "name": "Marmoladakalk",
+    "gestein": "Kalk",
+    "fest": 1,
+    "umkreis": [
+     46.4335,
+     11.862,
+     3200
+    ],
+    "z": [
+     2200,
+     3400
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Marmolada",
+   "lat": 46.434511,
+   "lon": 11.851349,
+   "z": 3343,
+   "id": "OBJ_ALPS_DOLOMITES_MARMOLADA",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 35 m neben der Kartenliste"
+  },
+  {
+   "name": "Cima della Vezzana",
+   "lat": 46.289964,
+   "lon": 11.829746,
+   "z": 3192,
+   "id": "OBJ_ALPS_DOLOMITES_CIMA_DELLA_VEZZANA",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 71 m neben der Kartenliste"
+  },
+  {
+   "name": "Cimon della Pala",
+   "lat": 46.285304,
+   "lon": 11.821652,
+   "z": 3184,
+   "id": "OBJ_ALPS_DOLOMITES_CIMON_DELLA_PALA",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 100 m neben der Kartenliste"
+  },
+  {
+   "name": "Langkofel",
+   "lat": 46.524918,
+   "lon": 11.735337,
+   "z": 3181,
+   "id": "OBJ_ALPS_DOLOMITES_LANGKOFEL",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 20 m neben der Kartenliste"
+  },
+  {
+   "name": "Piz Boè",
+   "lat": 46.50893,
+   "lon": 11.828323,
+   "z": 3152,
+   "id": "OBJ_ALPS_DOLOMITES_PIZ_BOE",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 123 m neben der Kartenliste"
+  },
+  {
+   "name": "Grohmannspitze",
+   "lat": 46.510621,
+   "lon": 11.732924,
+   "z": 3114,
+   "id": "OBJ_ALPS_DOLOMITES_GROHMANNSPITZE",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 15 m neben der Kartenliste"
+  },
+  {
+   "name": "Sass Rigais",
+   "lat": 46.609302,
+   "lon": 11.766749,
+   "z": 3025,
+   "id": "OBJ_ALPS_DOLOMITES_SASS_RIGAIS",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 49 m neben der Kartenliste"
+  },
+  {
+   "name": "Kesselkogel",
+   "lat": 46.474103,
+   "lon": 11.643944,
+   "z": 3004,
+   "id": "OBJ_ALPS_DOLOMITES_KESSELKOGEL",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 558 m neben der Kartenliste"
+  },
+  {
+   "name": "Fünffingerspitze",
+   "lat": 46.51345,
+   "lon": 11.736912,
+   "z": 2996,
+   "id": "OBJ_ALPS_DOLOMITES_FUENFFINGERSPITZE",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 72 m neben der Kartenliste"
+  },
+  {
+   "name": "Rosengartenspitze",
+   "lat": 46.45419,
+   "lon": 11.62164,
+   "z": 2981,
+   "id": "OBJ_ALPS_DOLOMITES_ROSENGARTENSPITZE",
+   "suche_m": 150
+  },
+  {
+   "name": "Vajolet Towers",
+   "lat": 46.461668,
+   "lon": 11.627062,
+   "z": 2821,
+   "id": "OBJ_ALPS_DOLOMITES_VAJOLET_TOWERS",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 28 m neben der Kartenliste"
+  },
+  {
+   "name": "Sass Maor",
+   "lat": 46.23243,
+   "lon": 11.84867,
+   "z": 2812,
+   "id": "OBJ_ALPS_DOLOMITES_SASS_MAOR",
+   "suche_m": 150
+  },
+  {
+   "name": "Delagoturm",
+   "lat": 46.46103,
+   "lon": 11.62473,
+   "z": 2790,
+   "id": "OBJ_ALPS_DOLOMITES_DELAGOTURM",
+   "suche_m": 150,
+   "lage": "Lage nach OpenStreetMap, der schlanke Turm ist in den Höhen auf 5 m niedriger"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "Grohmannspitze, Südwestwand 9": 4,
+  "Grohmannspitze, Nordwand 7": 3,
+  "e11a152": 4,
+  "Piz Boè, Südwand": 5,
+  "Rosengartenspitze, Ostwand": 4
+ },
+ "zu_pruefen": [],
+ "annahmen": [
+  "Baumgrenze 2000 m und Schneegrenze 2900 m wie beim Nachbarn 4.2 (Annahme, die Suche brachte keine genauere Zahl; der Marmoladagletscher endet bei rund 2700 m, Firn ab rund 2900 m).",
+  "Gestein: Schlerndolomit an Langkofel, Sella, Rosengarten, Geisler und Pala (Recherche massiv_08), an der Marmolada grauer kompakter Kalk (Marmoladakalk, Recherche mit planetmountain.com; AV-Führer Marmolada, Mariacher 1983). Der Kreis um die Marmolada ist geschätzt.",
+  "Grenze: Die Furchetta (gleich hoch wie der Sass Rigais, 600 m daneben) zählte in den groben Höhen als fremder Berg, die Grenze lief über den Geislerkamm. Mit grenze_dazu gehört sie samt Puez zum Stück. grob_rand nach Westen vergrößert, die Tallinie läuft dort bis ins Eisacktal bei Bozen."
+ ],
+ "grob_rand": [
+  0.06,
+  0.27,
+  0.06,
+  0.09
+ ],
+ "grenze_dazu": [
+  [
+   46.6125,
+   11.774
+  ]
+ ],
+ "grenze_aussen": [
+  [
+   46.6597,
+   11.8222
+  ],
+  [
+   46.6497,
+   11.7667
+  ]
+ ],
+ "leichteste_frei_grund": {
+  "Grohmannspitze, Südwestwand 9": "Die Route „Dibona-Route (Süd- bis Südwestwand)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Grohmannspitze, Nordwand 7": "Die Route „Lorenz-Route (Nordflanke)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e11a152": "Die Route „Westwand von der Forcella Grohmann (Erstbesteigung 1880)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Piz Boè, Südwand": "Die Route „Via Attrezzata Cesare Piazzetta durch die Südwand“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Rosengartenspitze, Ostwand": "Durch diese Wand führen die Dimai-Route und die Kiene-Route, beide Grad 4 (Recherche, D- nach summitpost). Ihre Linien sind geschätzt und liegen nur zum Teil auf den Feldern der Wand, deshalb zählt die Prüfung sie nicht von selbst."
+ },
+ "leichteste_frei_netz": {
+  "e11a117": 4,
+  "e11a119": 3,
+  "e11a152": 4,
+  "e12a011": 5
+ },
+ "lagepruefung_begruendet": [
+  "Rosengartenspitze Normalweg: gemessen West statt Nord. Richtig so, der Weg geht vom Santnerpass durch den Westkamin und erst oben über den Nordgrat."
+ ]
+}
