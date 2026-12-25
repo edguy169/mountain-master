@@ -185,6 +185,9 @@ def laden_karte(nr,was=('z','eis','bild','osm')):
         if not e.any():print('ACHTUNG, kein einziger Gletscher im Archiv. Gibt es dort welche, ist die Gletschergegend rgi (%s) in der Konfig falsch'%K['rgi'],flush=True)
         if K.get('eis_antarktis'):import antarktis;geduldig(d);e=antarktis.eis(K,A,B,ziel,form)
         if (K.get('vulkan') or {}).get('eis_heute'):import vulkan;np.save(A+'eis_archiv.npy',e);print('Gletscher km² laut Archiv',km(e),flush=True);eh=K['vulkan']['eis_heute'];e=vulkan.eis_heute(e,np.load(A+'bild.npy'),np.load(A+'z.npy'),res,**(eh if isinstance(eh,dict) else {}))
+        if K.get('eis_bild'):      # kleine Gletscher stehen im Archiv oft nur als runde Scheiben. eis_bild {"weiter_m": 400, "hell": .42}: Scheibe um weiter_m größer, darin gilt das Eis im Satellitenbild
+            import vulkan,cv2;eh=dict(K['eis_bild']) if isinstance(K['eis_bild'],dict) else {};w_=int(float(eh.pop('weiter_m',400))/res);np.save(A+'eis_archiv.npy',e);print('Gletscher km² laut Archiv',km(e),flush=True)
+            e=vulkan.eis_heute(cv2.dilate(e.astype('u1'),cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(2*w_+1,)*2))>0,np.load(A+'bild.npy'),np.load(A+'z.npy'),res,**eh)
         for q in K.get('eis_dazu',[]):      # Eis, das im Gletscherarchiv fehlt (Konfig, mit Grund): Mittellinie und Breite in Metern
             import cv2
             L=np.array([[(x-ziel.c)/res-.5,(ziel.f-y)/res-.5] for x,y in (T.transform(lo,la) for la,lo in q['linie'])],np.int32).reshape(-1,1,2);m=np.zeros(form,'u1');cv2.polylines(m,[L],False,1,int(q['breite']/res));e=np.where(m>0,1,e).astype(e.dtype)
