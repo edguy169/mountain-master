@@ -53,6 +53,14 @@ public static class NachtraegeTests
     }
 
     [Pruefung]
+    public static void Der_Rueckweg_ueber_ein_Pendel_laesst_sich_zeigen()
+    {
+        using var s = new Spieler(); s.Kern.Betrete("massiv_09_yosemite"); var g = s.Kern.Gelaende!; s.Kern.BaueWelt(1975, 1); var nose = g.Routen.First(r => r.Name == "The Nose"); var auf = MountainMaster.Kern.Bewegung.Weg.Auf(g, nose, s.Kern.Unterwegs.Regeln); Ist.Wahr(auf.HatPendel, "die Nose hat ein Pendel");
+        var hin = nose.Felder; var zurueck = hin.Reverse().ToArray(); Ist.Wahr(Enumerable.Range(1, hin.Length - 1).Any(i => !g.SindNachbarn(hin[i - 1], hin[i]) && g.PendelVon(hin[i - 1], hin[i]) is not null), "zwei Felder hängen nur am Pendel zusammen");
+        Ist.Gleich(zurueck.Length, MountainMaster.Kern.Linien.Linie.Neu(g, "x", MountainMaster.Kern.Linien.Linienart.Gezeichnet, zurueck, auchZurueck: true).Anzahl, "zurück am hängenden Seil"); bool ging = true; try { MountainMaster.Kern.Linien.Linie.Neu(g, "x", MountainMaster.Kern.Linien.Linienart.Gezeichnet, zurueck); } catch (ArgumentException) { ging = false; } Ist.Wahr(!ging, "geplant wird ein Pendel nur in seine Richtung");
+    }
+
+    [Pruefung]
     public static void Eine_Gegend_vom_Blatt_nimmt_Berg_und_Jahr_mit()
     {
         using var s = new Spieler(); s.Sende("start", "neue_tour"); s.Sende("ziel", "gegend"); var alle = s.Werte("gegend")["gegenden"]!.AsArray(); string T(JsonNode? n, string k) => n![k]!.GetValue<string>();

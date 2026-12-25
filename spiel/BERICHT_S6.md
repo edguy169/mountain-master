@@ -36,6 +36,7 @@ Neue Karten erscheinen von selbst, sobald sie im Kartenprojekt liegen. Ihr Name 
 - Die 3D-Ansicht schaute auf Berge ohne steile Wand fast senkrecht von oben. Jetzt sieht man K2, Fuji und Mount Vinson schräg von vorn.
 - Über Schnee und Gletscher liefen dünne dunkle Striche, die Ränder der Kacheln. Sie sind weg.
 - Das Schild des eigenen Bergs verschwand manchmal hinter dem eines Nachbarn, jetzt geht es vor.
+- Wer nach dem Hinüberpendeln an der Nose umkehrte, sah statt der 3D-Ansicht eine Fehlermeldung.
 - Wer einen Kletterer aus einem anderen Team bearbeitete, brachte das Spiel durcheinander.
 - Nach dem Laden mitten am Berg fehlten Stunden und Nächte bei den Möglichkeiten.
 - Fehlte einer Karte das Gelände, brach die Packliste ab.
@@ -83,7 +84,7 @@ Zum Nachstellen: `probe_oberflaeche.py --nur fotos_nachtraege`, `--nur zehn_kart
 4. **Halt beim Abstieg.** Gutes Wetter, eine Gruppe ist zurück, wenig Essen und zu wenig Zeit halten nicht mehr an, Unfall, Krankheit und Tod schon. Vorschlag: so lassen.
 5. **Erste Bergwahl.** Zuerst steht der Berg da, nach dem die Karte heißt, sonst der mit den wichtigsten Routen. Vorschlag: so lassen.
 
-Aufgefallen, nicht meins: Auf großen Karten braucht „Let … suggest“ 0,2 bis 0,4 Sekunden, weil die Suche den ganzen Berg absucht. Und: Bei 14 Grad und klarem Himmel sagt jemand am El Capitan mittags „I'm not going on in this. Let's dig in.“
+Aufgefallen, nicht meins: Auf großen Karten braucht „Let … suggest“ 0,2 bis 1 Sekunde, weil die Suche den ganzen Berg absucht. Und: Bei 14 Grad und klarem Himmel sagt jemand am El Capitan mittags „I'm not going on in this. Let's dig in.“
 
 # S6.4, die Seiten hängen am Spiel
 

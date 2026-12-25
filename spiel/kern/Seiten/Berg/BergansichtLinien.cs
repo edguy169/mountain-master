@@ -41,7 +41,7 @@ public sealed partial class Bergansicht
         if (!p.Eigene) return _aus[k] = Linie.Aus(Hier.Route(p.Route) ?? throw new InvalidDataException("Route " + p.Route));
         var er = new bool[p.Felder.Length];
         foreach (int i in p.Ergaenzt) if (i >= 0 && i < er.Length) er[i] = true;
-        return _aus[k] = Linie.Neu(Hier, _kern.Linienbuch.NeueId(), Linienart.Gezeichnet, p.Felder, er);
+        return _aus[k] = Linie.Neu(Hier, _kern.Linienbuch.NeueId(), Linienart.Gezeichnet, p.Felder, er, auchZurueck: true);
     }
 
     /// <summary>Die Linie zu dem, was geplant ist, in der betretenen Gegend.</summary>

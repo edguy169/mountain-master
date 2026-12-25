@@ -76,7 +76,8 @@ public sealed class Linie
 
     /// <summary>Eine neue Linie über diese Felder. Jedes muss Nachbar des vorigen sein oder sich von dort mit einem Pendel erreichen lassen (P346).</summary>
     /// <param name="ergaenzt">Je Feld, ob der Kletterer es in eine Lücke gesetzt hat. Ohne Angabe keines.</param>
-    public static Linie Neu(Gelaende g, string id, Linienart art, IReadOnlyList<int> felder, IReadOnlyList<bool>? ergaenzt = null, int von = -1)
+    /// <param name="auchZurueck">Auch am hängenden Seil über ein Pendel zurück, für den Weg, den man auf dem Rückzug geht.</param>
+    public static Linie Neu(Gelaende g, string id, Linienart art, IReadOnlyList<int> felder, IReadOnlyList<bool>? ergaenzt = null, int von = -1, bool auchZurueck = false)
     {
         if (art == Linienart.Route) throw new ArgumentException("Eine Route kommt aus der Karte", nameof(art));
         if (felder.Count < 2) throw new ArgumentException("Eine Linie braucht mindestens zwei Felder", nameof(felder));
@@ -84,7 +85,7 @@ public sealed class Linie
         for (int i = 0; i < felder.Count; i++)
         {
             if (felder[i] < 0 || felder[i] >= g.N) throw new ArgumentException($"Feld {felder[i]} gibt es hier nicht", nameof(felder));
-            if (i > 0 && !g.SindNachbarn(felder[i - 1], felder[i]) && g.PendelVon(felder[i - 1], felder[i]) is null) throw new ArgumentException($"Feld {felder[i]} liegt nicht neben Feld {felder[i - 1]}", nameof(felder));
+            if (i > 0 && !g.SindNachbarn(felder[i - 1], felder[i]) && g.PendelVon(felder[i - 1], felder[i]) is null && !(auchZurueck && g.PendelVon(felder[i], felder[i - 1]) is not null)) throw new ArgumentException($"Feld {felder[i]} liegt nicht neben Feld {felder[i - 1]}", nameof(felder));
         }
         return new Linie(id, art, felder.ToArray(), ergaenzt?.ToArray(), null, von);
     }
