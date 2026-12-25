@@ -314,7 +314,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 ## Liste L, Marmolada, Kalkalpen, Japan, Huangshan
 
 - [ ] 4.1 Dolomiten, Marmolada, 1141 km²
-- [ ] 14.1 Wetterstein und Karwendel, 742 km²
+- [x] 14.1 Wetterstein und Karwendel, 742 km²
 - [x] 15.1 Kaisergebirge, 146 km²
 - [ ] 16.1 Berchtesgadener Alpen, 372 km²
 - [ ] 20.1 Dachstein, 238 km²
