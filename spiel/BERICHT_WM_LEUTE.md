@@ -104,7 +104,7 @@ In `WeltTests` gab es eine Stelle, die nur mit Glück grün war: Am 15. Juli 196
 
 ## Geprüft
 
-27 eigene Prüfungen, dazu die gemeinsamen der Welt, alle grün. Zwei Wochen mit 1.000 Leuten dauern unter einer halben Sekunde, auch nach 50 Jahren.
+27 eigene Prüfungen, dazu die gemeinsamen der Welt, alle grün. Zwei Wochen mit 1.000 Leuten dauern 0,1 bis 0,6 Sekunden, auch nach 50 Jahren.
 
 Der eine Gesamtlauf am Ende hatte 738 grüne und 5 rote Prüfungen:
 
