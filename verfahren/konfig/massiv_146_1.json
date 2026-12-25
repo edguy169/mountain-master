@@ -1,0 +1,81 @@
+{
+ "nr": 113,
+ "name": "Southern Carpathians, Coștila",
+ "ordner": "massiv_113_southern_carpathians_costila",
+ "stueck": "146.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  113
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32635,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1800,
+ "schneegrenze": 3000,
+ "hauptwind_grad": 283,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Konglomerat",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Coștila",
+   "lat": 45.42743,
+   "lon": 25.48524,
+   "z": 2490,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_SOUTHERN_CARPATHIANS_COSTILA",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "wegpunkte_berichtigt": {
+  "Refugiul Coștila": [
+   45.430951,
+   25.501479,
+   1616
+  ],
+  "Cabana Babele": [
+   45.40642,
+   25.47184,
+   2209
+  ]
+ },
+ "orte_korrektur": {
+  "Refugiul Coștila": {
+   "lat": 45.43113,
+   "lon": 25.50106,
+   "z": 1649
+  },
+  "Cabana Babele": {
+   "lat": 45.40642,
+   "lon": 25.47184,
+   "z": 2199
+  }
+ },
+ "wegpunkte_grund": "Hütte nach OpenStreetMap",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}

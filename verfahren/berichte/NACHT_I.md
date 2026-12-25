@@ -4,6 +4,7 @@ Begonnen am 24.12.2026 um 22:19 Uhr. Gebaut mit `verfahren/programm/`, je Karte 
 
 | Stück | Karte | Felder | Routen, dazu Verweise | MB | Beide Prüfungen | Falsche Routen, Hütten (berichtigt) | Höhen und Annahmen |
 |---|---|---|---|---|---|---|---|
+| 146.1 | Coștila | 19.911 | 5, 1 | 6,0 | ja, ja | Cabana Babele 466 m, Refugiul Coștila 110 m | Copernicus 30 m. 73 km². Ostwand wegen der groben Höhen flacher als in Wirklichkeit, Rissrouten kurz |
 | 147.1 | Moldoveanu | 30.224 | 3, 2 | 7,5 | ja, ja | 3 Hütten oder Scharten bis 335 m | Copernicus 30 m. 84 km². Kristalliner Schiefer, geschätzt. Start der Schäferei Stâna lui Burnei bis 330 m daneben |
 | 31.1 | Cottische Alpen | 82.140 | 9, 2 | 27,0 | ja, ja | Rocca Provenzale 600 m, Rifugio Quintino Sella 1,3 km, Rifugio Vallanta 0,7 km, 3 Ostwandrouten | Laserscan Piemont (97 %). 212 km² als schmaler Streifen, weil Monviso und Rocca 25 km auseinander liegen. Verlauf der Ostwandrouten geschätzt |
 | 19.1 | Hochalmspitze | 40.009 | 10, 1 | 14,0 | ja, ja | Gießener Hütte 427 m, Osnabrücker Hütte 1,1 km, Gipfel 90 m | Österreich 1 m. 109 km². Kleine Schleife am Großen Gößspitz, kleiner Bogen an der Osnabrücker Hütte |
