@@ -9,6 +9,7 @@ Reserviert am 24.12.2026, 22:21 Uhr. 16 Karten, je ein Agent mit eigenem Klon, d
 | 15.1 Kaisergebirge | fertig 24.12., 23:58 | 155 | 84.419 | 85, 7 | 22,9 | ja, ja | 0 Routen falsche Seite, 12 Orte über 100 m (bis 500 m) | Höhen 1 m. Grenze von Hand, sonst hätte sie den Hauptkamm zerschnitten. Reihenfolge der Linien in den großen Wänden geschätzt |
 | 16.1 Berchtesgadener Alpen | fertig 25.12., 01:48 | 622 | 318.923 | 34 | 84,9 | ja, ja | 2 Hütten falsch (Arthurhaus 457 m, Blaueishütte 399 m), auf die Landkarte gesetzt | Höhen 1 m aus Österreich und Bayern. Größer als die Liste, weil Steinernes Meer und Hagengebirge zwischen den Zielen liegen. Baumgrenze 1700 m angenommen. Kederbacherweg am Wandfuß mit kleinem Zacken |
 | 20.1 Dachstein | fertig 25.12., 02:28 | 332 | 136.811 | 26 | 39,4 | ja, ja | 3 Hütten falsch (Südwandhütte 698 m, Stuhlalm 346 m, Adamekhütte 312 m), auf die Landkarte gesetzt | Dachsteinkalk meist fest, Baumgrenze 1750 und Schneegrenze 2700 angenommen. Grenze von Hand durch die Täler |
+| 21.1 Gesäuse, Planspitze | fertig 25.12., 02:30 | 93 | 64.390 | 18 | 19,3 | ja, ja | 2 Hütten falsch (Haindlkarhütte 1295 m, Heßhütte 476 m), auf die Landkarte gesetzt | Die Landkarte kennt nur die Alte Haindlkarhütte, die neue steht daneben. Baumgrenze 1600 angenommen |
 
 ## Hängt
 
