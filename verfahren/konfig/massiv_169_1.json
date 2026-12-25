@@ -1,0 +1,334 @@
+{
+ "nr": 135,
+ "name": "Verdon Gorge",
+ "ordner": "massiv_135_verdon_gorge",
+ "stueck": "169.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  135
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32632,
+ "hoehen": [
+  "frankreich",
+  "frankreich_alt",
+  "copernicus"
+ ],
+ "rgi": 11,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1900,
+ "schneegrenze": 3200,
+ "hauptwind_grad": 354,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Escalès Wall",
+   "lat": 43.77521,
+   "lon": 6.38396,
+   "z": 1054,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_VERDON_GORGE_ESCALES_WALL",
+   "suche_m": 30,
+   "lage": "kein Gipfel, Rand der Hochfläche am Belvédère de la Carelle, Höhe aus dem Gelände"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "wegpunkte_neu": {
+  "ROUTE_ESCALES_WALL_LA_DEMANDE": {
+   "punkte": [
+    [
+     "Gerissener Pfeiler am Wandfuß",
+     43.775965,
+     6.38781,
+     700
+    ],
+    [
+     "Beginn der Ausstiegskamine",
+     43.77589,
+     6.386498,
+     939
+    ],
+    [
+     "Ausstieg am Rand",
+     43.77571,
+     6.385535,
+     1019
+    ]
+   ],
+   "enden": [
+    780,
+    859,
+    939
+   ]
+  },
+  "ROUTE_ESCALES_WALL_ULA": {
+   "punkte": [
+    [
+     "Breite Leiste am Wandfuß",
+     43.776229,
+     6.387782,
+     720
+    ],
+    [
+     "Beginn des großen Risses",
+     43.776088,
+     6.387147,
+     798
+    ],
+    [
+     "Ausstieg am Plateau",
+     43.775768,
+     6.386069,
+     1020
+    ]
+   ],
+   "enden": [
+    798,
+    879,
+    949
+   ]
+  },
+  "ROUTE_ESCALES_WALL_LUNA_BONG": {
+   "punkte": [
+    [
+     "Einstieg unter den Abseilstellen",
+     43.778603,
+     6.389783,
+     828
+    ],
+    [
+     "Mitte der Rinne",
+     43.778551,
+     6.389554,
+     899
+    ],
+    [
+     "Ausstiegsdach am Rand",
+     43.77851,
+     6.389226,
+     973
+    ]
+   ],
+   "enden": [
+    869,
+    953
+   ]
+  },
+  "ROUTE_ESCALES_WALL_PILIER_DES_ECUREUILS": {
+   "punkte": [
+    [
+     "Fuß des Pfeilers",
+     43.776765,
+     6.38829,
+     717
+    ],
+    [
+     "Jardin des Écureuils",
+     43.776523,
+     6.387862,
+     839
+    ],
+    [
+     "Ausstiegscouloir",
+     43.776273,
+     6.387183,
+     998
+    ]
+   ],
+   "enden": [
+    839,
+    924
+   ]
+  },
+  "ROUTE_ESCALES_WALL_LES_BARJOTS": {
+   "punkte": [
+    [
+     "Riss oberhalb des Jardin des Écureuils",
+     43.776351,
+     6.387634,
+     856
+    ],
+    [
+     "Unter dem Dach",
+     43.776268,
+     6.387419,
+     968
+    ],
+    [
+     "Ausstieg am Grat der Wand",
+     43.776156,
+     6.386934,
+     1030
+    ]
+   ],
+   "enden": [
+    912,
+    968,
+    989
+   ]
+  },
+  "ROUTE_ESCALES_WALL_PICHENIBULE": {
+   "punkte": [
+    [
+     "Pfeiler am rechten Ende der Leiste",
+     43.776262,
+     6.387826,
+     720
+    ],
+    [
+     "Jardin des Écureuils, rechter Teil",
+     43.776206,
+     6.387234,
+     849
+    ],
+    [
+     "Unter dem Bombé",
+     43.775318,
+     6.385119,
+     965
+    ],
+    [
+     "Ausstieg neben der Carelle",
+     43.775187,
+     6.384406,
+     1029
+    ]
+   ],
+   "enden": [
+    849,
+    915,
+    965,
+    990
+   ]
+  },
+  "ROUTE_ESCALES_WALL_SURVEILLER_ET_PUNIR": {
+   "punkte": [
+    [
+     "Stand am unteren Ende der Abseilfahrt",
+     43.775341,
+     6.385248,
+     898
+    ],
+    [
+     "Tropflochwand",
+     43.775221,
+     6.38492,
+     974
+    ],
+    [
+     "Ausstieg am Rand",
+     43.775167,
+     6.384578,
+     1032
+    ]
+   ],
+   "enden": [
+    968,
+    1000
+   ]
+  },
+  "ROUTE_ESCALES_WALL_L_ANGE_EN_DECOMPOSITION": {
+   "punkte": [
+    [
+     "Fuß des Sporns Fenrir",
+     43.775157,
+     6.384775,
+     927
+    ],
+    [
+     "Kante des Sporns",
+     43.775133,
+     6.384583,
+     990
+    ],
+    [
+     "Ausstieg beim Belvédère",
+     43.775219,
+     6.384178,
+     1028
+    ]
+   ],
+   "enden": [
+    964,
+    1000
+   ]
+  },
+  "MM_NEU_ESCALES_WALL_LEICHTESTER_WEG": {
+   "punkte": [
+    [
+     "Einstieg in den Dalles Grises",
+     43.775821,
+     6.38647,
+     858
+    ],
+    [
+     "Mitte der grauen Platten",
+     43.775686,
+     6.386056,
+     945
+    ],
+    [
+     "Ausstieg am Rand",
+     43.775691,
+     6.385457,
+     1025
+    ]
+   ],
+   "enden": [
+    945
+   ]
+  },
+  "MM_NEU_ESCALES_WALL_ABSTIEG": {
+   "punkte": [
+    [
+     "Ausstieg La Demande",
+     43.775769,
+     6.385478,
+     1042
+    ],
+    [
+     "Weg am Wandrand",
+     43.775388,
+     6.384856,
+     1056
+    ],
+    [
+     "Belvédère de la Carelle",
+     43.77523,
+     6.383924,
+     1054
+    ]
+   ],
+   "enden": []
+  }
+ },
+ "wegpunkte_grund": "Alle Wegpunkte quer zur Wand so weit zur Schlucht geschoben, bis die Höhe der Recherche im Gelände erreicht ist. Die Recherche lag 30 bis 70 m zu weit hinten auf der Hochfläche. Jede Route steigt jetzt gerade am Rand aus, statt quer durch die Wand zum Belvédère de la Carelle zu laufen.",
+ "offen_punkte": [
+  "Die Wand liegt dort, wo die Recherche sie nennt (Nordseite der Schlucht unter der Route des Crêtes, Belvédère de la Carelle). Die Landkarte bestätigt das mit den Klettersektoren Carelle und Écureuils. Die Kartenliste lag 2,7 km daneben.",
+  "Es gibt keinen Gipfel. Als Ziel steht der Rand der Hochfläche am Belvédère de la Carelle mit 1.054 m aus dem Gelände (Recherche 1.030 m).",
+  "Die Wegpunkte der Recherche lagen 30 bis 70 m zu weit hinten auf der Hochfläche. Sie sind quer zur Wand zur Schlucht geschoben, bis ihre Höhe im Gelände stimmt. Jede Route steigt gerade am Rand aus. Die Reihenfolge entlang der Wand stammt aus der Recherche, der genaue Verlauf ist geschätzt.",
+  "Das Stück hat 65 km² statt 113 km² in der Liste, die Grenze ist ein Ring um die Wand. Vorschlag, so lassen, es gibt nur dieses eine Ziel.",
+  "Baumgrenze 1.900 m und Schneegrenze 3.200 m sind geschätzt und liegen über dem ganzen Stück."
+ ]
+}
