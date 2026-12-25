@@ -85,7 +85,7 @@ def bild(la0,lo0,la1,lo1,epsg,ziel,form,zeit='2019-01-01/2026-10-31',monate=None
         if not g.get('features'):break
         f+=g['features']
     if monate:f=[x for x in f if int(x['properties']['datetime'][5:7]) in monate]
-    f.sort(key=lambda x:x['properties']['eo:cloud_cover']);K={}
+    f.sort(key=lambda x:((x['properties'].get('s2:nodata_pixel_percentage') or 0)>50,x['properties']['eo:cloud_cover']));K={}      # halb leere Aufnahmen zuletzt, sonst bleibt ein Teil der Kachel ohne Bild
     for x in f:K.setdefault(x['properties'].get('grid:code',x['id'][4:9]),[]).append(x)
     S=os.path.join(O,'s2');os.makedirs(S,exist_ok=True);sch='%d_%d_%d_%d_%d'%(ziel.c,ziel.f,ziel.a*100,form[0],form[1])
     def band(x,c):

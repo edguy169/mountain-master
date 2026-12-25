@@ -46,7 +46,7 @@ def eis(K,A,B,ziel,form):
     P=K['eis_antarktis'] if isinstance(K['eis_antarktis'],dict) else {};res=K['res'];st=steil(np.load(A+'z.npy',mmap_mode='r'),res);f=fels_osm(B,K['epsg'],ziel,form);g=st>P.get('fels_ab_grad',58);ersatz=json.load(open(A+'bild.json')).get('ersatz') if os.path.exists(A+'bild.json') else True;osm=float(f.mean())
     if not ersatz:
         b=np.load(A+'bild.npy',mmap_mode='r');kb=int(round(K.get('bild_res',res)/res));gr=lambda a:np.pad(np.kron(a,np.ones((kb,kb),a.dtype))[:form[0],:form[1]],((0,max(0,form[0]-a.shape[0]*kb)),(0,max(0,form[1]-a.shape[1]*kb))),mode='edge');h=np.asarray(b).mean(2);rot,bl=np.asarray(b[...,0]),np.asarray(b[...,2]);hell=P.get('hell',.42)
-        da=h>0;dunkel=gr(da&(h<hell)&(bl<1.18*rot));weiss=gr(h>max(hell,.5));f=(f&~weiss)|(dunkel&(st>22))|(g&~weiss)      # Schnee im Schatten ist deutlich blau, Fels nicht
+        da=h>0;dunkel=gr(da&(h<hell)&(bl<1.18*rot));weiss=gr(h>max(hell,.5));schatten=gr(da&(h>P.get('schatten',.17))&(bl>1.35*rot));f=(f&~weiss&~schatten)|(dunkel&(st>22))|(g&~weiss)      # Schnee im Schatten ist deutlich blau, Fels nicht
     else:f|=g
     f=ndi.binary_opening(f,np.ones((3,3)));print('Fels %.1f %% der Fläche, davon laut OpenStreetMap %.1f %%'%(100*f.mean(),100*osm),flush=True);return ~f
 def bild_ersatz(K,A,B,xa,yb,h,w,res):
