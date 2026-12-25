@@ -39,8 +39,8 @@
   {
    "art": "huette",
    "name": "Glecksteinhütte (SAC)",
-   "lat": 46.625,
-   "lon": 8.1,
+   "lat": 46.625116,
+   "lon": 8.0965,
    "z": 2316,
    "genau": "geschätzt",
    "baujahr": 1880,
@@ -50,8 +50,8 @@
   {
    "art": "huette",
    "name": "Dossenhütte (SAC)",
-   "lat": 46.6535,
-   "lon": 8.1625,
+   "lat": 46.655075,
+   "lon": 8.169444,
    "z": 2663,
    "genau": "geschätzt",
    "baujahr": 1899,
@@ -72,9 +72,9 @@
   {
    "art": "scharte",
    "name": "Wettersattel",
-   "lat": 46.6372,
-   "lon": 8.1215,
-   "z": 3440,
+   "lat": 46.636001,
+   "lon": 8.118645,
+   "z": 3474,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
@@ -83,8 +83,8 @@
   {
    "art": "scharte",
    "name": "Wellhornsattel",
-   "lat": 46.642,
-   "lon": 8.12,
+   "lat": 46.641228,
+   "lon": 8.136287,
    "z": 3199,
    "genau": "geschätzt",
    "baujahr": null,
@@ -135,8 +135,8 @@
    "wegpunkte": [
     {
      "name": "Dossenhütte",
-     "lat": 46.6535,
-     "lon": 8.1625,
+     "lat": 46.655075,
+     "lon": 8.169444,
      "z": 2663,
      "genau": "geschätzt"
     },
@@ -177,8 +177,8 @@
     },
     {
      "name": "Wellhornsattel",
-     "lat": 46.642,
-     "lon": 8.12,
+     "lat": 46.641228,
+     "lon": 8.136287,
      "z": 3199,
      "genau": "geschätzt"
     },
@@ -191,9 +191,9 @@
     },
     {
      "name": "Wettersattel",
-     "lat": 46.6372,
-     "lon": 8.1215,
-     "z": 3440,
+     "lat": 46.636001,
+     "lon": 8.118645,
+     "z": 3474,
      "genau": "geschätzt"
     },
     {
@@ -284,7 +284,7 @@
     {
      "name": "Steile Traverse zum Wettersattel",
      "von_z": 3199,
-     "bis_z": 3440,
+     "bis_z": 3474,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
@@ -299,7 +299,7 @@
     },
     {
      "name": "Ostgrat und Gipfelflanke vom Wettersattel",
-     "von_z": 3440,
+     "von_z": 3474,
      "bis_z": 3690,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 2,
@@ -376,8 +376,8 @@
    "wegpunkte": [
     {
      "name": "Glecksteinhütte",
-     "lat": 46.625,
-     "lon": 8.1,
+     "lat": 46.625116,
+     "lon": 8.0965,
      "z": 2316,
      "genau": "geschätzt"
     },
@@ -446,9 +446,9 @@
     },
     {
      "name": "Wettersattel",
-     "lat": 46.6372,
-     "lon": 8.1215,
-     "z": 3440,
+     "lat": 46.636001,
+     "lon": 8.118645,
+     "z": 3474,
      "genau": "geschätzt"
     },
     {
@@ -539,7 +539,7 @@
     {
      "name": "Plateau unter dem Gipfelaufbau zum Wettersattel",
      "von_z": 3330,
-     "bis_z": 3440,
+     "bis_z": 3474,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 1,
@@ -554,7 +554,7 @@
     },
     {
      "name": "Ostgrat und Gipfelflanke vom Wettersattel, im Frühsommer Schnee, später Fels",
-     "von_z": 3440,
+     "von_z": 3474,
      "bis_z": 3690,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 2,
@@ -634,8 +634,8 @@
    "wegpunkte": [
     {
      "name": "Glecksteinhütte",
-     "lat": 46.625,
-     "lon": 8.1,
+     "lat": 46.625116,
+     "lon": 8.0965,
      "z": 2316,
      "genau": "geschätzt"
     },
@@ -1018,8 +1018,8 @@
    "wegpunkte": [
     {
      "name": "Glecksteinhütte",
-     "lat": 46.625,
-     "lon": 8.1,
+     "lat": 46.625116,
+     "lon": 8.0965,
      "z": 2316,
      "genau": "geschätzt"
     },
@@ -1853,8 +1853,8 @@
    "wegpunkte": [
     {
      "name": "Dossenhütte",
-     "lat": 46.6535,
-     "lon": 8.1625,
+     "lat": 46.655075,
+     "lon": 8.169444,
      "z": 2663,
      "genau": "geschätzt"
     },
@@ -1895,8 +1895,8 @@
     },
     {
      "name": "Wellhornsattel",
-     "lat": 46.642,
-     "lon": 8.12,
+     "lat": 46.641228,
+     "lon": 8.136287,
      "z": 3199,
      "genau": "geschätzt"
     },
@@ -1909,9 +1909,9 @@
     },
     {
      "name": "Wettersattel",
-     "lat": 46.6372,
-     "lon": 8.1215,
-     "z": 3440,
+     "lat": 46.636001,
+     "lon": 8.118645,
+     "z": 3474,
      "genau": "geschätzt"
     },
     {
@@ -2002,7 +2002,7 @@
     {
      "name": "Steile Traverse zum Wettersattel",
      "von_z": 3199,
-     "bis_z": 3440,
+     "bis_z": 3474,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
@@ -2017,7 +2017,7 @@
     },
     {
      "name": "Ostgrat und Gipfelflanke vom Wettersattel",
-     "von_z": 3440,
+     "von_z": 3474,
      "bis_z": 3690,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 2,
@@ -2094,8 +2094,8 @@
    "wegpunkte": [
     {
      "name": "Dossenhütte",
-     "lat": 46.6535,
-     "lon": 8.1625,
+     "lat": 46.655075,
+     "lon": 8.169444,
      "z": 2663,
      "genau": "geschätzt"
     },
@@ -2136,8 +2136,8 @@
     },
     {
      "name": "Wellhornsattel",
-     "lat": 46.642,
-     "lon": 8.12,
+     "lat": 46.641228,
+     "lon": 8.136287,
      "z": 3199,
      "genau": "geschätzt"
     },
@@ -2150,9 +2150,9 @@
     },
     {
      "name": "Wettersattel",
-     "lat": 46.6372,
-     "lon": 8.1215,
-     "z": 3440,
+     "lat": 46.636001,
+     "lon": 8.118645,
+     "z": 3474,
      "genau": "geschätzt"
     },
     {
@@ -2243,7 +2243,7 @@
     {
      "name": "Steile Traverse zum Wettersattel",
      "von_z": 3199,
-     "bis_z": 3440,
+     "bis_z": 3474,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
@@ -2258,7 +2258,7 @@
     },
     {
      "name": "Ostgrat und Gipfelflanke vom Wettersattel",
-     "von_z": 3440,
+     "von_z": 3474,
      "bis_z": 3690,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 2,

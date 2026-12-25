@@ -44,8 +44,8 @@
   {
    "art": "huette",
    "name": "Mönchsjochhütte",
-   "lat": 46.55002,
-   "lon": 8.01166,
+   "lat": 46.554693,
+   "lon": 8.005685,
    "z": 3657,
    "genau": "geschätzt",
    "baujahr": 1979,
@@ -55,8 +55,8 @@
   {
    "art": "huette",
    "name": "Rottalhütte SAC",
-   "lat": 46.51859,
-   "lon": 7.94846,
+   "lat": 46.526124,
+   "lon": 7.944737,
    "z": 2755,
    "genau": "geschätzt",
    "baujahr": null,
@@ -77,8 +77,8 @@
   {
    "art": "huette",
    "name": "Schmadrihütte SAC",
-   "lat": 46.5158,
-   "lon": 7.921,
+   "lat": 46.499156,
+   "lon": 7.892306,
    "z": 2262,
    "genau": "geschätzt",
    "baujahr": null,
@@ -88,8 +88,8 @@
   {
    "art": "huette",
    "name": "Guggihütte SAC",
-   "lat": 46.564,
-   "lon": 7.9772,
+   "lat": 46.562747,
+   "lon": 7.974399,
    "z": 2791,
    "genau": "geschätzt",
    "baujahr": null,
@@ -99,9 +99,9 @@
   {
    "art": "scharte",
    "name": "Rottalsattel",
-   "lat": 46.5319,
-   "lon": 7.9678,
-   "z": 3900,
+   "lat": 46.533314,
+   "lon": 7.965446,
+   "z": 3876,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
@@ -147,16 +147,16 @@
     },
     {
      "name": "Rottalsattel",
-     "lat": 46.54062,
-     "lon": 7.97315,
-     "z": 3900,
+     "lat": 46.533314,
+     "lon": 7.965446,
+     "z": 3876,
      "genau": "geschätzt"
     },
     {
      "name": "Beginn Firngrat",
-     "lat": 46.53978,
-     "lon": 7.96485,
-     "z": 4050,
+     "lat": 46.53537,
+     "lon": 7.96285,
+     "z": 4047,
      "genau": "geschätzt"
     },
     {
@@ -171,7 +171,7 @@
     {
      "name": "Jungfraufirn zum Rottalsattel mit Randkluft",
      "von_z": 3450,
-     "bis_z": 3900,
+     "bis_z": 3876,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
@@ -186,8 +186,8 @@
     },
     {
      "name": "Südostgrat im Fels, Stelle III",
-     "von_z": 3900,
-     "bis_z": 4050,
+     "von_z": 3876,
+     "bis_z": 4047,
      "baustein": "Felsgrat",
      "fels": 3,
      "eis": 0,
@@ -202,7 +202,7 @@
     },
     {
      "name": "Gipfelfirn",
-     "von_z": 4050,
+     "von_z": 4047,
      "bis_z": 4158,
      "baustein": "Firngrat",
      "fels": 0,
@@ -248,8 +248,8 @@
    "wegpunkte": [
     {
      "name": "Rottalhütte",
-     "lat": 46.51859,
-     "lon": 7.94846,
+     "lat": 46.526124,
+     "lon": 7.944737,
      "z": 2755,
      "genau": "geschätzt"
     },
@@ -569,8 +569,8 @@
    "wegpunkte": [
     {
      "name": "Guggihütte",
-     "lat": 46.564,
-     "lon": 7.9772,
+     "lat": 46.562747,
+     "lon": 7.974399,
      "z": 2791,
      "genau": "geschätzt"
     },
@@ -1344,16 +1344,16 @@
     },
     {
      "name": "Rottalsattel",
-     "lat": 46.54062,
-     "lon": 7.97315,
-     "z": 3900,
+     "lat": 46.533314,
+     "lon": 7.965446,
+     "z": 3876,
      "genau": "geschätzt"
     },
     {
      "name": "Beginn Firngrat",
-     "lat": 46.53978,
-     "lon": 7.96485,
-     "z": 4050,
+     "lat": 46.53537,
+     "lon": 7.96285,
+     "z": 4047,
      "genau": "geschätzt"
     },
     {
@@ -1368,7 +1368,7 @@
     {
      "name": "Jungfraufirn zum Rottalsattel mit Randkluft",
      "von_z": 3450,
-     "bis_z": 3900,
+     "bis_z": 3876,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
@@ -1383,8 +1383,8 @@
     },
     {
      "name": "Südostgrat im Fels, Stelle III",
-     "von_z": 3900,
-     "bis_z": 4050,
+     "von_z": 3876,
+     "bis_z": 4047,
      "baustein": "Felsgrat",
      "fels": 3,
      "eis": 0,
@@ -1399,7 +1399,7 @@
     },
     {
      "name": "Gipfelfirn",
-     "von_z": 4050,
+     "von_z": 4047,
      "bis_z": 4158,
      "baustein": "Firngrat",
      "fels": 0,
@@ -1452,16 +1452,16 @@
     },
     {
      "name": "Rottalsattel",
-     "lat": 46.54062,
-     "lon": 7.97315,
-     "z": 3900,
+     "lat": 46.533314,
+     "lon": 7.965446,
+     "z": 3876,
      "genau": "geschätzt"
     },
     {
      "name": "Beginn Firngrat",
-     "lat": 46.53978,
-     "lon": 7.96485,
-     "z": 4050,
+     "lat": 46.53537,
+     "lon": 7.96285,
+     "z": 4047,
      "genau": "geschätzt"
     },
     {
@@ -1476,7 +1476,7 @@
     {
      "name": "Jungfraufirn zum Rottalsattel mit Randkluft",
      "von_z": 3450,
-     "bis_z": 3900,
+     "bis_z": 3876,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
@@ -1491,8 +1491,8 @@
     },
     {
      "name": "Südostgrat im Fels, Stelle III",
-     "von_z": 3900,
-     "bis_z": 4050,
+     "von_z": 3876,
+     "bis_z": 4047,
      "baustein": "Felsgrat",
      "fels": 3,
      "eis": 0,
@@ -1507,7 +1507,7 @@
     },
     {
      "name": "Gipfelfirn",
-     "von_z": 4050,
+     "von_z": 4047,
      "bis_z": 4158,
      "baustein": "Firngrat",
      "fels": 0,

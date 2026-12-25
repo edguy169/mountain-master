@@ -33,8 +33,8 @@
   {
    "art": "huette",
    "name": "Glecksteinhütte (SAC)",
-   "lat": 46.625,
-   "lon": 8.1,
+   "lat": 46.625116,
+   "lon": 8.0965,
    "z": 2316,
    "genau": "geschätzt",
    "baujahr": 1880,
@@ -44,8 +44,8 @@
   {
    "art": "huette",
    "name": "Dossenhütte (SAC)",
-   "lat": 46.6535,
-   "lon": 8.1625,
+   "lat": 46.655075,
+   "lon": 8.169444,
    "z": 2663,
    "genau": "geschätzt",
    "baujahr": 1899,
@@ -55,9 +55,9 @@
   {
    "art": "scharte",
    "name": "Wettersattel",
-   "lat": 46.6372,
-   "lon": 8.1215,
-   "z": 3440,
+   "lat": 46.636001,
+   "lon": 8.118645,
+   "z": 3474,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
@@ -118,8 +118,8 @@
    "wegpunkte": [
     {
      "name": "Glecksteinhütte",
-     "lat": 46.625,
-     "lon": 8.1,
+     "lat": 46.625116,
+     "lon": 8.0965,
      "z": 2316,
      "genau": "geschätzt"
     },
@@ -188,9 +188,9 @@
     },
     {
      "name": "Wettersattel",
-     "lat": 46.6372,
-     "lon": 8.1215,
-     "z": 3440,
+     "lat": 46.636001,
+     "lon": 8.118645,
+     "z": 3474,
      "genau": "geschätzt"
     },
     {
@@ -288,7 +288,7 @@
     {
      "name": "Plateau unter dem Gipfelaufbau zum Wettersattel",
      "von_z": 3330,
-     "bis_z": 3440,
+     "bis_z": 3474,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 1,
@@ -303,7 +303,7 @@
     },
     {
      "name": "Einstieg vom Wettersattel, Randkluft, heikel",
-     "von_z": 3440,
+     "von_z": 3474,
      "bis_z": 3465,
      "baustein": "Randkluft",
      "fels": 0,
@@ -386,8 +386,8 @@
    "wegpunkte": [
     {
      "name": "Dossenhütte",
-     "lat": 46.6535,
-     "lon": 8.1625,
+     "lat": 46.655075,
+     "lon": 8.169444,
      "z": 2663,
      "genau": "geschätzt"
     },
@@ -671,8 +671,8 @@
    "wegpunkte": [
     {
      "name": "Glecksteinhütte",
-     "lat": 46.625,
-     "lon": 8.1,
+     "lat": 46.625116,
+     "lon": 8.0965,
      "z": 2316,
      "genau": "geschätzt"
     },
@@ -894,8 +894,8 @@
    "wegpunkte": [
     {
      "name": "Dossenhütte",
-     "lat": 46.6535,
-     "lon": 8.1625,
+     "lat": 46.655075,
+     "lon": 8.169444,
      "z": 2663,
      "genau": "geschätzt"
     },
@@ -1165,8 +1165,8 @@
    "wegpunkte": [
     {
      "name": "Glecksteinhütte",
-     "lat": 46.625,
-     "lon": 8.1,
+     "lat": 46.625116,
+     "lon": 8.0965,
      "z": 2316,
      "genau": "geschätzt"
     },
@@ -1235,9 +1235,9 @@
     },
     {
      "name": "Wettersattel",
-     "lat": 46.6372,
-     "lon": 8.1215,
-     "z": 3440,
+     "lat": 46.636001,
+     "lon": 8.118645,
+     "z": 3474,
      "genau": "geschätzt"
     },
     {
@@ -1335,7 +1335,7 @@
     {
      "name": "Plateau unter dem Gipfelaufbau zum Wettersattel",
      "von_z": 3330,
-     "bis_z": 3440,
+     "bis_z": 3474,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 1,
@@ -1350,7 +1350,7 @@
     },
     {
      "name": "Einstieg vom Wettersattel, Randkluft, heikel",
-     "von_z": 3440,
+     "von_z": 3474,
      "bis_z": 3465,
      "baustein": "Randkluft",
      "fels": 0,
@@ -1432,8 +1432,8 @@
    "wegpunkte": [
     {
      "name": "Glecksteinhütte",
-     "lat": 46.625,
-     "lon": 8.1,
+     "lat": 46.625116,
+     "lon": 8.0965,
      "z": 2316,
      "genau": "geschätzt"
     },
@@ -1502,9 +1502,9 @@
     },
     {
      "name": "Wettersattel",
-     "lat": 46.6372,
-     "lon": 8.1215,
-     "z": 3440,
+     "lat": 46.636001,
+     "lon": 8.118645,
+     "z": 3474,
      "genau": "geschätzt"
     },
     {
@@ -1602,7 +1602,7 @@
     {
      "name": "Plateau unter dem Gipfelaufbau zum Wettersattel",
      "von_z": 3330,
-     "bis_z": 3440,
+     "bis_z": 3474,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 1,
@@ -1617,7 +1617,7 @@
     },
     {
      "name": "Einstieg vom Wettersattel, Randkluft, heikel",
-     "von_z": 3440,
+     "von_z": 3474,
      "bis_z": 3465,
      "baustein": "Randkluft",
      "fels": 0,

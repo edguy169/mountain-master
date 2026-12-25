@@ -60,8 +60,8 @@
   {
    "art": "scharte",
    "name": "Col des Eaux Froides",
-   "lat": 46.34806,
-   "lon": 7.37861,
+   "lat": 46.35164,
+   "lon": 7.388515,
    "z": 2648,
    "genau": "geschätzt",
    "baujahr": null,
@@ -71,8 +71,8 @@
   {
    "art": "scharte",
    "name": "Col du Brochet (Gältelücke)",
-   "lat": 46.365,
-   "lon": 7.35472,
+   "lat": 46.350185,
+   "lon": 7.350228,
    "z": 2757,
    "genau": "geschätzt",
    "baujahr": null,
@@ -258,8 +258,8 @@
     },
     {
      "name": "Col des Eaux Froides",
-     "lat": 46.34806,
-     "lon": 7.37861,
+     "lat": 46.35164,
+     "lon": 7.388515,
      "z": 2648,
      "genau": "geschätzt"
     },
@@ -714,23 +714,23 @@
     },
     {
      "name": "Col du Brochet (Gältelücke)",
-     "lat": 46.365,
-     "lon": 7.35472,
+     "lat": 46.350185,
+     "lon": 7.350228,
      "z": 2757,
      "genau": "geschätzt"
     },
     {
      "name": "Felsband bei 3080 m",
-     "lat": 46.35556,
-     "lon": 7.35833,
-     "z": 3080,
+     "lat": 46.35161,
+     "lon": 7.35981,
+     "z": 3078,
      "genau": "geschätzt"
     },
     {
      "name": "Südgrat mit großem Steinmann",
-     "lat": 46.35472,
-     "lon": 7.36,
-     "z": 3200,
+     "lat": 46.35349,
+     "lon": 7.3595,
+     "z": 3196,
      "genau": "geschätzt"
     },
     {
@@ -793,7 +793,7 @@
     {
      "name": "Spuren zum Col du Brochet (Gältelücke, 2757 m) und mit Steinmännern weiter bis zu den Felsbändern bei etwa 3080 m",
      "von_z": 2650,
-     "bis_z": 3080,
+     "bis_z": 3078,
      "baustein": "Weg und Geröll",
      "fels": 2,
      "eis": 0,
@@ -808,8 +808,8 @@
     },
     {
      "name": "Querung nach rechts, gelbe Felsnadel, breite Rinne links, Felsabsätze mit 2 m Stufe (Fixseil), Rinne zum Südgrat, bei Schnee und Vereisung heikel",
-     "von_z": 3080,
-     "bis_z": 3200,
+     "von_z": 3078,
+     "bis_z": 3196,
      "baustein": "Rinne",
      "fels": 3,
      "eis": 1,
@@ -824,7 +824,7 @@
     },
     {
      "name": "Südgrat vom großen Steinmann über leichteres Gelände zum Vorgipfel und Hauptgipfel",
-     "von_z": 3200,
+     "von_z": 3196,
      "bis_z": 3246,
      "baustein": "Leichter Fels",
      "fels": 2,

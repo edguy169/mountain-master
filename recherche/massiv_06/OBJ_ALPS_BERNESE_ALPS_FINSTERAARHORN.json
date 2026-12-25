@@ -56,8 +56,8 @@
   {
    "art": "huette",
    "name": "Oberaarjochhütte (SAC)",
-   "lat": 46.52458,
-   "lon": 8.17299,
+   "lat": 46.526068,
+   "lon": 8.173062,
    "z": 3258,
    "genau": "geschätzt",
    "baujahr": null,
@@ -100,8 +100,8 @@
   {
    "art": "scharte",
    "name": "Gemschlicke",
-   "lat": 46.51653,
-   "lon": 8.14994,
+   "lat": 46.520343,
+   "lon": 8.143707,
    "z": 3342,
    "genau": "geschätzt",
    "baujahr": null,
@@ -574,8 +574,8 @@
    "wegpunkte": [
     {
      "name": "Oberaarjochhütte",
-     "lat": 46.52458,
-     "lon": 8.17299,
+     "lat": 46.526068,
+     "lon": 8.173062,
      "z": 3258,
      "genau": "geschätzt"
     },
@@ -595,9 +595,9 @@
     },
     {
      "name": "Gemschlicke",
-     "lat": 46.51653,
-     "lon": 8.14994,
-     "z": 3341,
+     "lat": 46.520343,
+     "lon": 8.143707,
+     "z": 3342,
      "genau": "geschätzt"
     },
     {
@@ -677,7 +677,7 @@
     {
      "name": "Hänge zur Gemschlicke",
      "von_z": 3040,
-     "bis_z": 3341,
+     "bis_z": 3342,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 2,
@@ -692,7 +692,7 @@
     },
     {
      "name": "Plattenwand und Grat zu Punkt 3604, brüchig",
-     "von_z": 3341,
+     "von_z": 3342,
      "bis_z": 3604,
      "baustein": "Felsgrat",
      "fels": 3,
@@ -814,8 +814,8 @@
    "wegpunkte": [
     {
      "name": "Oberaarjochhütte",
-     "lat": 46.52458,
-     "lon": 8.17299,
+     "lat": 46.526068,
+     "lon": 8.173062,
      "z": 3258,
      "genau": "geschätzt"
     },
@@ -1045,8 +1045,8 @@
    "wegpunkte": [
     {
      "name": "Oberaarjochhütte",
-     "lat": 46.52458,
-     "lon": 8.17299,
+     "lat": 46.526068,
+     "lon": 8.173062,
      "z": 3258,
      "genau": "geschätzt"
     },

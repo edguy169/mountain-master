@@ -27,8 +27,8 @@
   {
    "art": "huette",
    "name": "Mönchsjochhütte (SAC)",
-   "lat": 46.55,
-   "lon": 8.0117,
+   "lat": 46.554693,
+   "lon": 8.005685,
    "z": 3657,
    "genau": "geschätzt",
    "baujahr": 1979,
@@ -38,8 +38,8 @@
   {
    "art": "scharte",
    "name": "Obers Mönchsjoch",
-   "lat": 46.5549,
-   "lon": 8.01,
+   "lat": 46.554672,
+   "lon": 8.006793,
    "z": 3623,
    "genau": "geschätzt",
    "baujahr": null,
@@ -79,16 +79,16 @@
    "wegpunkte": [
     {
      "name": "Mönchsjochhütte",
-     "lat": 46.55,
-     "lon": 8.0117,
+     "lat": 46.554693,
+     "lon": 8.005685,
      "z": 3657,
      "genau": "geschätzt"
     },
     {
      "name": "Obers Mönchsjoch",
-     "lat": 46.5549,
-     "lon": 8.01,
-     "z": 3620,
+     "lat": 46.554672,
+     "lon": 8.006793,
+     "z": 3623,
      "genau": "geschätzt"
     },
     {
@@ -173,7 +173,7 @@
     {
      "name": "Von der Hütte zum Obers Mönchsjoch",
      "von_z": 3657,
-     "bis_z": 3620,
+     "bis_z": 3623,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 1,
@@ -188,7 +188,7 @@
     },
     {
      "name": "Ewigschneefeld hinunter, Spalten",
-     "von_z": 3620,
+     "von_z": 3623,
      "bis_z": 3395,
      "baustein": "Flacher Gletscher",
      "fels": 0,
@@ -315,16 +315,16 @@
    "wegpunkte": [
     {
      "name": "Mönchsjochhütte",
-     "lat": 46.55,
-     "lon": 8.0117,
+     "lat": 46.554693,
+     "lon": 8.005685,
      "z": 3657,
      "genau": "geschätzt"
     },
     {
      "name": "Obers Mönchsjoch",
-     "lat": 46.5549,
-     "lon": 8.01,
-     "z": 3620,
+     "lat": 46.554672,
+     "lon": 8.006793,
+     "z": 3623,
      "genau": "geschätzt"
     },
     {
@@ -409,7 +409,7 @@
     {
      "name": "Von der Hütte zum Obers Mönchsjoch",
      "von_z": 3657,
-     "bis_z": 3620,
+     "bis_z": 3623,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 1,
@@ -424,7 +424,7 @@
     },
     {
      "name": "Nordwestgrat, Fels (III)",
-     "von_z": 3620,
+     "von_z": 3623,
      "bis_z": 3781,
      "baustein": "Felsgrat",
      "fels": 3,
@@ -514,8 +514,8 @@
    "wegpunkte": [
     {
      "name": "Mönchsjochhütte",
-     "lat": 46.55,
-     "lon": 8.0117,
+     "lat": 46.554693,
+     "lon": 8.005685,
      "z": 3657,
      "genau": "geschätzt"
     },
@@ -686,16 +686,16 @@
    "wegpunkte": [
     {
      "name": "Mönchsjochhütte",
-     "lat": 46.55,
-     "lon": 8.0117,
+     "lat": 46.554693,
+     "lon": 8.005685,
      "z": 3657,
      "genau": "geschätzt"
     },
     {
      "name": "Obers Mönchsjoch",
-     "lat": 46.5549,
-     "lon": 8.01,
-     "z": 3620,
+     "lat": 46.554672,
+     "lon": 8.006793,
+     "z": 3623,
      "genau": "geschätzt"
     },
     {
@@ -815,7 +815,7 @@
     {
      "name": "Von der Hütte zum Obers Mönchsjoch",
      "von_z": 3657,
-     "bis_z": 3620,
+     "bis_z": 3623,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 1,
@@ -830,7 +830,7 @@
     },
     {
      "name": "Ewigschneefeld hinunter und rechts zur Wand",
-     "von_z": 3620,
+     "von_z": 3623,
      "bis_z": 3445,
      "baustein": "Flacher Gletscher",
      "fels": 0,
@@ -933,16 +933,16 @@
    "wegpunkte": [
     {
      "name": "Mönchsjochhütte",
-     "lat": 46.55,
-     "lon": 8.0117,
+     "lat": 46.554693,
+     "lon": 8.005685,
      "z": 3657,
      "genau": "geschätzt"
     },
     {
      "name": "Obers Mönchsjoch",
-     "lat": 46.5549,
-     "lon": 8.01,
-     "z": 3620,
+     "lat": 46.554672,
+     "lon": 8.006793,
+     "z": 3623,
      "genau": "geschätzt"
     },
     {
@@ -1027,7 +1027,7 @@
     {
      "name": "Von der Hütte zum Obers Mönchsjoch",
      "von_z": 3657,
-     "bis_z": 3620,
+     "bis_z": 3623,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 1,
@@ -1042,7 +1042,7 @@
     },
     {
      "name": "Ewigschneefeld hinunter, Spalten",
-     "von_z": 3620,
+     "von_z": 3623,
      "bis_z": 3395,
      "baustein": "Flacher Gletscher",
      "fels": 0,
@@ -1170,16 +1170,16 @@
    "wegpunkte": [
     {
      "name": "Mönchsjochhütte",
-     "lat": 46.55,
-     "lon": 8.0117,
+     "lat": 46.554693,
+     "lon": 8.005685,
      "z": 3657,
      "genau": "geschätzt"
     },
     {
      "name": "Obers Mönchsjoch",
-     "lat": 46.5549,
-     "lon": 8.01,
-     "z": 3620,
+     "lat": 46.554672,
+     "lon": 8.006793,
+     "z": 3623,
      "genau": "geschätzt"
     },
     {
@@ -1264,7 +1264,7 @@
     {
      "name": "Von der Hütte zum Obers Mönchsjoch",
      "von_z": 3657,
-     "bis_z": 3620,
+     "bis_z": 3623,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 1,
@@ -1279,7 +1279,7 @@
     },
     {
      "name": "Ewigschneefeld hinunter, Spalten",
-     "von_z": 3620,
+     "von_z": 3623,
      "bis_z": 3395,
      "baustein": "Flacher Gletscher",
      "fels": 0,
