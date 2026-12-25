@@ -52,7 +52,7 @@ Neue Karten erscheinen von selbst, sobald sie im Kartenprojekt liegen. Ihr Name 
 | 100 ganze Touren im Browser, jede zweite irgendwo auf der Welt | grün, 2.126 Schritte, 39 mal zugemacht und wieder geladen |
 | 150 weitere ganze Touren ohne Fenster | grün |
 | Neue Seiten und Texte in beiden Größen, Englisch und Deutsch | nichts abgeschnitten, nichts übereinander |
-@GESAMT@
+| Gesamtlauf aller Prüfungen am Ende | 691 grün, 4 rot. Eine davon war von hier und ist behoben (die Rollen wurden erst beim Ansehen vergeben), danach nur sie und ihre Nachbarn wiederholt. Drei kommen von den Karten, siehe Punkt 7 |
 
 Zum Nachstellen: `probe_oberflaeche.py --nur fotos_nachtraege`, `--nur zehn_karten,karten_fotos`, und für alle Karten `ganze-karten`.
 
@@ -73,6 +73,7 @@ Zum Nachstellen: `probe_oberflaeche.py --nur fotos_nachtraege`, `--nur zehn_kart
 4. **47 Sächsische Schweiz:** Rings um den Falkenstein fehlen Stücke vom Gelände, in der Ferne schweben Inseln am Himmel. Bei Klettergärten ist das wohl überall so.
 5. **14 Denali:** Von weitem sieht man rechts den gezackten Rand der Karte.
 6. **Bemerkungen im Routennamen:** Bei neun Routen steht ein Vermerk im Namen, den der Spieler liest, zum Beispiel „Nordgrat, Verlauf nicht belegt“ (vier auf 08 Drei Zinnen, drei auf 01 Everest, eine auf 03 Broad Peak, eine auf 68 Hohe Tatra). In Klammern gesetzt, wäre er unsichtbar.
+7. **Drei Prüfungen sind seit der Schlussprüfung der Routen rot** (Yosemite und Eiger in `massive/`, 25.12.2026, 12:28 und 12:49 Uhr): `LagerTests.Packliste_fuer_echte_Wege…`, `LinieTests.RouteUndGezeichnetGehenGleich`, `TeamTests.Die_genannten_Routen` (Japaner Direttissima, Mittellegigrat). Mit den Karten von vorher sind alle drei grün. Die Nose hat jetzt 40 Felder statt mehr. Im Kartenprojekt hat dieselbe Nose 42, die beiden Fassungen von Yosemite sind also verschieden, und das Spiel nimmt die aus `massive/`.
 
 ## Wie man eine neue Art Tour in die Auswahl hängt (für S8.2)
 
