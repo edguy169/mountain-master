@@ -99,7 +99,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 303.1 Virunga, 113 km²
 - [ ] 295.1 Tibesti, Emi Koussi, 113 km²
 - [ ] 296.1 Tibesti, Toussidé, 113 km²
-- [ ] 274.1 Ross Island, Mount Erebus, 113 km²
+- [x] 274.1 Ross Island, Mount Erebus, 113 km²
 - [ ] 275.1 Ross Island, Mount Terror, 113 km²
 - [x] 277.1 Vatnajökull / Öræfi, 113 km²
 

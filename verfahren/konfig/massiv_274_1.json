@@ -1,0 +1,95 @@
+{
+ "nr": 223,
+ "name": "Ross Island, Mount Erebus",
+ "ordner": "massiv_223_ross_island_mount_erebus",
+ "stueck": "274.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  223
+ ],
+ "landschaft": [
+  "alpen",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32758,
+ "hoehen": [
+  "antarktis",
+  "copernicus"
+ ],
+ "rgi": 19,
+ "halbkugel": "S",
+ "bild_monate": [
+  12,
+  1
+ ],
+ "eis_antarktis": true,
+ "baumgrenze": 0,
+ "schneegrenze": 0,
+ "hauptwind_grad": 189,
+ "res": 5,
+ "bild_res": 10,
+ "schattenseite": "Süd",
+ "spalten_geschaetzt": null,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 5000,
+  "weit_m": 1500
+ },
+ "gestein": {
+  "standard": "Phonolith",
+  "fest": 2,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Mount Erebus",
+   "lat": -77.527926,
+   "lon": 167.162678,
+   "z": 3794,
+   "id": "OBJ_ANTARCTICA_TRANSANTARCTIC_MOUNTAINS_MOUNT_EREBUS",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle des Kraterrands gesetzt"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 1,
+ "grob_rand": [
+  0.12,
+  0.9,
+  0.06,
+  0.3
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Gestein Phonolith, brüchig, ist für den Erebus angenommen, nicht nachgeschlagen.",
+  "Grenze als Ring um die Routen. Weil die Wege an den Hütten von Cape Royds und Cape Evans am Meer beginnen, liegen rund 16 km² Meereis vor den beiden Kaps mit in der Karte. Die Karte hat 294 km² statt 113.",
+  "Alle Linien hat das Programm selbst gelegt. Die Wegpunkte der Recherche liegen bis 10 km auseinander, die Lager sind geschätzt.",
+  "Die höchste Stelle des Kraterrands lag in den Höhen bei 3816 m (wenige Punkte). Der Gipfel sitzt jetzt dort und ist auf 3794 m gekappt."
+ ],
+ "spitzen_kappe": [
+  [
+   -77.527926,
+   167.162678,
+   200,
+   3794
+  ]
+ ]
+}
