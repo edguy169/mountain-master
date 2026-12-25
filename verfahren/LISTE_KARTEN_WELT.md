@@ -260,7 +260,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 59.1 Lake District | 2 | 190 | Copernicus 30 m |
 | [x] | 60.1 Snowdonia | 2 | 191 | Copernicus 30 m |
 | [ ] | 167.1 Orkney | 2 | 143 | Copernicus 30 m |
-| [ ] | 89.1 Jotunheimen | 2 | 449 | Copernicus 30 m |
+| [x] | 89.1 Jotunheimen | 2 | 449 | Copernicus 30 m |
 | [x] | 90.1 Romsdal Alps | 2 | 155 | Copernicus 30 m |
 | [x] | 141.1 Lofoten | 2 | 283 | Copernicus 30 m |
 | [ ] | 148.1 Lyngen Alps | 1 | 113 | Copernicus 30 m |
