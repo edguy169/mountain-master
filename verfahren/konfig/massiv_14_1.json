@@ -1,0 +1,396 @@
+{
+ "nr": 16,
+ "name": "Wetterstein und Karwendel",
+ "ordner": "massiv_16_wetterstein_und_karwendel",
+ "stueck": "14.1",
+ "art": "Massiv",
+ "welle": 2,
+ "recherche": [
+  16,
+  17
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32632,
+ "hoehen": [
+  "oesterreich",
+  "bayern",
+  "copernicus"
+ ],
+ "rgi": 11,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1750,
+ "schneegrenze": 2750,
+ "hauptwind_grad": 281,
+ "gestein": {
+  "standard": "Wettersteinkalk",
+  "fest": 1,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Zugspitze",
+    "gestein": "Wettersteinkalk, brüchig",
+    "fest": 2,
+    "umkreis": [
+     47.421,
+     10.985,
+     1800
+    ]
+   },
+   {
+    "name": "Hochwanner",
+    "gestein": "Wettersteinkalk, brüchig",
+    "fest": 2,
+    "umkreis": [
+     47.396,
+     11.0555,
+     1500
+    ]
+   },
+   {
+    "name": "Oberreintalturm",
+    "gestein": "Wettersteinkalk, fest",
+    "fest": 0,
+    "umkreis": [
+     47.4028,
+     11.105,
+     500
+    ]
+   },
+   {
+    "name": "Schüsselkar Südwand",
+    "gestein": "Wettersteinkalk, fest",
+    "fest": 0,
+    "umkreis": [
+     47.3966,
+     11.119,
+     450
+    ]
+   },
+   {
+    "name": "Laliderer Wände",
+    "gestein": "Wettersteinkalk, brüchig",
+    "fest": 2,
+    "umkreis": [
+     47.391,
+     11.503,
+     1300
+    ]
+   }
+  ],
+  "quelle": "Gestein und Festigkeit je Berg aus der Recherche (massiv_16, massiv_17). Standard normal fest ist eine Annahme. Kein Dolomit, keine gelben Wände, keine waagrechten Bänder."
+ },
+ "gipfel": [
+  {
+   "name": "Zugspitze",
+   "lat": 47.421026,
+   "lon": 10.984719,
+   "z": 2962,
+   "id": "OBJ_ALPS_WETTERSTEIN_MOUNTAINS_ZUGSPITZE",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 50 m neben der Kartenliste"
+  },
+  {
+   "name": "Birkkarspitze",
+   "lat": 47.41139,
+   "lon": 11.4375,
+   "z": 2749,
+   "id": "NEU|Karwendel|Birkkarspitze",
+   "suche_m": 150
+  },
+  {
+   "name": "Hochwanner",
+   "lat": 47.39594,
+   "lon": 11.05552,
+   "z": 2744,
+   "id": "OBJ_ALPS_WETTERSTEIN_MOUNTAINS_HOCHWANNER",
+   "suche_m": 150
+  },
+  {
+   "name": "Grubenkarspitze",
+   "lat": 47.380762,
+   "lon": 11.522098,
+   "z": 2663,
+   "id": "NEU|Karwendel|Grubenkarspitze",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 15 m neben der Kartenliste"
+  },
+  {
+   "name": "Alpspitze",
+   "lat": 47.429323,
+   "lon": 11.047622,
+   "z": 2628,
+   "id": "OBJ_ALPS_WETTERSTEIN_MOUNTAINS_ALPSPITZE",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 18 m neben der Kartenliste"
+  },
+  {
+   "name": "Laliderer Spitze",
+   "lat": 47.3914,
+   "lon": 11.5003,
+   "z": 2588,
+   "id": "OBJ_ALPS_KARWENDEL_LALIDERER_SPITZE",
+   "suche_m": 150
+  },
+  {
+   "name": "Schüsselkarspitze",
+   "lat": 47.397098,
+   "lon": 11.119925,
+   "z": 2553,
+   "id": "OBJ_ALPS_WETTERSTEIN_MOUNTAINS_SCHUSSELKARSPITZE",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 18 m neben der Kartenliste"
+  },
+  {
+   "name": "Lamsenspitze",
+   "lat": 47.382686,
+   "lon": 11.591154,
+   "z": 2508,
+   "id": "NEU|Karwendel|Lamsenspitze",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 15 m neben der Kartenliste"
+  },
+  {
+   "name": "Oberreintalturm",
+   "lat": 47.40282,
+   "lon": 11.10495,
+   "z": 2014,
+   "id": "OBJ_ALPS_WETTERSTEIN_MOUNTAINS_OBERREINTALTURM",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "e01a079": 5,
+  "e02a104": 4,
+  "Hochwanner, Südwand 3": 5,
+  "e11a056": 4
+ },
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "grob_rand": [
+  0.05,
+  0.1,
+  0.06,
+  0.15
+ ],
+ "grenze_punkte": [
+  {
+   "name": "Ehrwald",
+   "lat": 47.402,
+   "lon": 10.922,
+   "art": "tal"
+  },
+  {
+   "name": "Griesen",
+   "lat": 47.477,
+   "lon": 10.94,
+   "art": "tal"
+  },
+  {
+   "name": "Grainau",
+   "lat": 47.478,
+   "lon": 11.03,
+   "art": "tal"
+  },
+  {
+   "name": "Garmisch-Partenkirchen",
+   "lat": 47.493,
+   "lon": 11.11,
+   "art": "tal"
+  },
+  {
+   "name": "Klais",
+   "lat": 47.485,
+   "lon": 11.24,
+   "art": "tal"
+  },
+  {
+   "name": "Mittenwald",
+   "lat": 47.455,
+   "lon": 11.27,
+   "art": "tal"
+  },
+  {
+   "name": "Vereiner Alm",
+   "lat": 47.4625,
+   "lon": 11.36,
+   "art": "pass"
+  },
+  {
+   "name": "Fermersbach am Rißbach",
+   "lat": 47.497,
+   "lon": 11.475,
+   "art": "tal"
+  },
+  {
+   "name": "Hinterriß",
+   "lat": 47.4706,
+   "lon": 11.4664,
+   "art": "tal"
+  },
+  {
+   "name": "Hagelhütten",
+   "lat": 47.445,
+   "lon": 11.545,
+   "art": "tal"
+  },
+  {
+   "name": "Plumsjoch",
+   "lat": 47.4497,
+   "lon": 11.6219,
+   "art": "pass"
+  },
+  {
+   "name": "Gernalm",
+   "lat": 47.447,
+   "lon": 11.665,
+   "art": "tal"
+  },
+  {
+   "name": "Pertisau",
+   "lat": 47.44,
+   "lon": 11.7,
+   "art": "tal"
+  },
+  {
+   "name": "Maurach",
+   "lat": 47.422,
+   "lon": 11.755,
+   "art": "tal"
+  },
+  {
+   "name": "Jenbach",
+   "lat": 47.385,
+   "lon": 11.775,
+   "art": "tal"
+  },
+  {
+   "name": "Stans",
+   "lat": 47.36,
+   "lon": 11.72,
+   "art": "tal"
+  },
+  {
+   "name": "Vomp",
+   "lat": 47.34,
+   "lon": 11.68,
+   "art": "tal"
+  },
+  {
+   "name": "Vomper Loch",
+   "lat": 47.355,
+   "lon": 11.6,
+   "art": "tal"
+  },
+  {
+   "name": "Überschalljoch",
+   "lat": 47.354,
+   "lon": 11.5,
+   "art": "pass"
+  },
+  {
+   "name": "Kastenalm",
+   "lat": 47.372,
+   "lon": 11.4325,
+   "art": "tal"
+  },
+  {
+   "name": "Hinterautal",
+   "lat": 47.385,
+   "lon": 11.33,
+   "art": "tal"
+  },
+  {
+   "name": "Scharnitz",
+   "lat": 47.387,
+   "lon": 11.265,
+   "art": "tal"
+  },
+  {
+   "name": "Gießenbach",
+   "lat": 47.362,
+   "lon": 11.245,
+   "art": "tal"
+  },
+  {
+   "name": "Hoher Sattel",
+   "lat": 47.365,
+   "lon": 11.21,
+   "art": "pass"
+  },
+  {
+   "name": "Leutasch Weidach",
+   "lat": 47.37,
+   "lon": 11.15,
+   "art": "tal"
+  },
+  {
+   "name": "Gaistal Tillfussalm",
+   "lat": 47.373,
+   "lon": 11.05,
+   "art": "tal"
+  },
+  {
+   "name": "Ehrwalder Alm",
+   "lat": 47.385,
+   "lon": 10.975,
+   "art": "pass"
+  }
+ ],
+ "annahmen": [
+  "Baumgrenze 1750 m (Annahme, Latschen laut Wikipedia Zugspitze im Norden bis über 1800 m, im Süden bis über 2000 m)",
+  "Schneegrenze 2750 m (Annahme, Nördlicher Schneeferner 2006 zwischen 2558 und 2789 m laut Wikipedia Zugspitze)",
+  "Grenze von Hand durch die Täler gelegt (Loisach, Kankerbach, Isar, Fermersbach, Rißtal, Plumsjoch, Achensee, Inn, Vomper Loch, Hinterautal, Hoher Sattel, Gaistal), weil Wetterstein und Karwendel sonst nicht zusammenhängen"
+ ],
+ "leichteste_frei_grund": {
+  "e01a079": "Die Routen „Alte Nordwand Gazert und Völcker“, „Himmel und Hölle“, „Direkte Nordwand“, „Superdirekte Nordwand“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 5. (aus den echten Routen, stueck.py wandwerte)",
+  "e02a104": "Die Route „Alte Nordostwand“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Hochwanner, Südwand 3": "Die Route „Südverschneidung“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e11a056": "Die Route „Nordkante und Schmid-Barth-Kamin“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a079": 5,
+  "e02a104": 4,
+  "e11a006": 5,
+  "e11a056": 4
+ },
+ "routen_korrektur": {
+  "ROUTE_ALPSPITZE_OSTGRAT_NORMAL_ALPINE_ROUTE": {
+   "verlauf": "weg",
+   "grund": "Der Weg führt hier auf einem gebauten Steig durch Klamm oder Felsstollen, an steilen Feldern wird nicht abgeseilt, deshalb gilt er nicht als Weg über freies Gelände."
+  },
+  "MM_NEU_ALPSPITZE_LEICHTESTER_WEG": {
+   "verlauf": "weg",
+   "grund": "Der Weg führt hier auf einem gebauten Steig durch Klamm oder Felsstollen, an steilen Feldern wird nicht abgeseilt, deshalb gilt er nicht als Weg über freies Gelände."
+  },
+  "MM_NEU_ALPSPITZE_ABSTIEG": {
+   "verlauf": "weg",
+   "grund": "Der Weg führt hier auf einem gebauten Steig durch Klamm oder Felsstollen, an steilen Feldern wird nicht abgeseilt, deshalb gilt er nicht als Weg über freies Gelände."
+  },
+  "ROUTE_ZUGSPITZE_REINTAL_NORMAL_ROUTE": {
+   "verlauf": "weg",
+   "grund": "Der Weg führt hier auf einem gebauten Steig durch Klamm oder Felsstollen, an steilen Feldern wird nicht abgeseilt, deshalb gilt er nicht als Weg über freies Gelände."
+  },
+  "MM_NEU_ZUGSPITZE_LEICHTESTER_WEG": {
+   "verlauf": "weg",
+   "grund": "Der Weg führt hier auf einem gebauten Steig durch Klamm oder Felsstollen, an steilen Feldern wird nicht abgeseilt, deshalb gilt er nicht als Weg über freies Gelände."
+  },
+  "ROUTE_ZUGSPITZE_HOELLENTAL_ROUTE": {
+   "verlauf": "weg",
+   "grund": "Der Weg führt hier auf einem gebauten Steig durch Klamm oder Felsstollen, an steilen Feldern wird nicht abgeseilt, deshalb gilt er nicht als Weg über freies Gelände."
+  }
+ },
+ "offen_punkte": [
+  "Die Wandrouten sind nach der Reihenfolge der Recherche in die echten Wände gesetzt, der genaue Verlauf in der Wand bleibt geschätzt.",
+  "Alte Rotmoosalm und Wettersteinhütte stehen nicht in OpenStreetMap, ihre Lage bleibt geschätzt (später nachsehen).",
+  "Reintal, Höllental und Nordwandsteig gelten als gebaute Steige, damit in Klamm und Stollen keine Abseilstellen entstehen."
+ ]
+}
