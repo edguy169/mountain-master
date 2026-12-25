@@ -15,11 +15,11 @@ from scipy.sparse.csgraph import dijkstra
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H)
 import pruefen as PR,routen_nachtragen as RN,widerspruch as WI,pendel as PE
 def verloren(L0,L1,W):
-    """Wegpunkte, an denen die Linie vorher vorbeikam (unter 200 m) und danach mehr als 80 m weiter weg ist. Gemessen auch zwischen den Punkten der Linie"""
+    """Wegpunkte, an denen die Linie vorher vorbeikam (unter 400 m) und danach mehr als 80 m weiter weg ist. Gemessen auch zwischen den Punkten der Linie"""
     if not len(W):return []
     def ab(L):
         a,v=np.asarray(L,float)[:-1,:2],np.diff(np.asarray(L,float)[:,:2],axis=0);t=np.clip(((W[:,None]-a)*v).sum(2)/np.maximum((v*v).sum(1),1e-9),0,1);return np.linalg.norm(W[:,None]-a-t[...,None]*v,axis=2).min(1)
-    d0,d1=ab(L0),ab(L1);return np.flatnonzero((d0<200)&(d1>d0+80)).tolist()
+    d0,d1=ab(L0),ab(L1);return np.flatnonzero((d0<400)&(d1>d0+80)).tolist()
 def spitzen(r,ab=30.):
     """Zacken allein aus der Linie: die Punkte, zu denen sie hinausläuft und von denen sie gleich zurückkommt"""
     P=np.array([q[:3] for q in r.get('linie') or []],float);aus=[];i=0
