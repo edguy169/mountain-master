@@ -1,6 +1,6 @@
 # Bericht Nacht, Liste N, Himalaya und China
 
-Läuft seit dem 24.12.2026, 22:31 Uhr. Eine Zeile je Karte, laufend ergänzt.
+**Fertig am 25.12.2026, alle 16 Karten sind oben**, bei allen sagen beide Prüfungen ja. Begonnen am 24.12.2026, 22:31 Uhr.
 
 **NASA-Schlüssel:** Der Anhang kam mit dem Auftrag nicht an. Seit 23:06 Uhr ist der Schlüssel da und geprüft. Vorher wurden Lagen gesetzt und die Karten ohne NASA-Messung gebaut.
 
@@ -77,6 +77,7 @@ Am Namcha Barwa (292.1) stimmt die Lage, aber Copernicus ist am Gipfel über 1.0
 - `neu.py` trug im Himalaya weder NASA-Höhen noch Kacheln ein, die Karten wären still mit groben Höhen gebaut worden.
 - Laden drei Karten zugleich dieselbe Datei, brach eine ab. Das hatte ein anderer Chat um 22:44 Uhr schon in `werkzeug/daten.py` behoben (die Meldung „behoben“ beim Hochladen von Liste N um 22:52 Uhr stimmt nicht, dort kamen nur die Lagen dazu).
 - `neu.py` nahm für die Berge in Sichuan und Yunnan die falsche Gegend im Gletscherarchiv (13 statt 15), diese Karten hätten keinen einzigen Gletscher gehabt. Behoben, an allen 16 Karten nachgezählt.
+- Nicht geändert, stehen in `PROGRAMM_FUNDE.md`: fünf weitere Funde.
 
 ## Hängt
 
@@ -87,3 +88,5 @@ Bisher nichts.
 Der Vorschlag ist jeweils schon gebaut.
 
 1. **Namcha Barwa mit nachgeformtem Gipfel lassen?** Vier freie Höhenquellen haben dort ein Loch. Vorschlag: so lassen, bis es eine bessere freie Messung gibt.
+2. **Api, Saipal, Gurla Mandhata und Daxue sind zwei- bis dreimal so groß wie in der Liste.** Die Grenze läuft in den Tälern, die nächsten liegen weit außen. Vorschlag: so lassen, es fehlt nichts und stört nicht.
+3. **Seerdengpu, San Feng, Er Feng und Bhagirathi III standen in der Recherche am falschen Berg.** Vorschlag: die Koordinaten in den Dateien unter `recherche/` nachziehen, die Karten stimmen schon.
