@@ -34,7 +34,7 @@ Begonnen 24.12.2026, 22:19. Laufend ergänzt.
 | 192.1 | Peilstein | 304 | 10 | Beide Prüfungen ja. Vier Wände aus dem Laserscan nach den Namen der Landkarte. Einstiege und Lage des Uhuwinkels geschätzt. |
 
 ## Hängt
-Keine Karte. Peilstein (192.1) ist als letzte in Arbeit.
+Keine Karte. Alle 21 sind fertig und oben.
 
 ## Alte Karten der Zeile
 Fränkische Schweiz, Eldorado und Front Range neu geprüft. Keine Route auf der falschen Bergseite, keine Hütte falsch, an der Front Range keine Stelle mit schlechten Höhen. Nichts zu berichtigen.
