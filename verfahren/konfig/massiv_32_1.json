@@ -1,0 +1,90 @@
+{
+ "nr": 37,
+ "name": "Grigna und Resegone",
+ "ordner": "massiv_37_grigna_und_resegone",
+ "stueck": "32.1",
+ "art": "Massiv",
+ "welle": 2,
+ "recherche": [
+  37
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32632,
+ "hoehen": [
+  "schweiz",
+  "frankreich",
+  "lombardei",
+  "frankreich_alt",
+  "italien5",
+  "italien",
+  "copernicus"
+ ],
+ "rgi": 11,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1800,
+ "schneegrenze": 2900,
+ "hauptwind_grad": 279,
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Grigna Settentrionale",
+   "lat": 45.9534,
+   "lon": 9.38768,
+   "z": 2409,
+   "id": "NEU|Grigna und Resegone|Grigna Settentrionale",
+   "suche_m": 150
+  },
+  {
+   "name": "Grignetta",
+   "lat": 45.9219,
+   "lon": 9.39072,
+   "z": 2177,
+   "id": "NEU|Grigna und Resegone|Grignetta",
+   "suche_m": 150
+  },
+  {
+   "name": "Resegone",
+   "lat": 45.85833,
+   "lon": 9.46889,
+   "z": 1875,
+   "id": "NEU|Grigna und Resegone|Resegone",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "Resegone, Südwestwand 4": 4,
+  "e02a027": 5
+ },
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "annahmen": [
+  "Kalk meist fest, Baumgrenze 1800 m und Schneegrenze 2900 m sind Annahmen ohne Nachschlagen",
+  "Grenze als Ring um Gipfel, Routen und Hütten, sonst 387 km² bis weit in die Bergamasker Alpen"
+ ],
+ "leichteste_frei_grund": {
+  "Resegone, Südwestwand 4": "Die Route „Canalone Cermenati (Winter)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e02a027": "Die Routen „Ferrata Gamma 2 zum Dente“, „Canalone Cermenati (Winter)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 5. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e02a010": 4,
+  "e02a027": 5
+ }
+}
