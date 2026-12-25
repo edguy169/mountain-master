@@ -51,6 +51,15 @@ Gut genug ist es, wenn Gipfel höchstens 10 Punkte daneben liegen, Tote höchste
 
 Dieselben Grenzen und Regeln wie oben, dieselben Messwerkzeuge. Es geht nur noch um das, was nicht passt. **Fertig ist ein Punkt erst, wenn das Ziel erreicht ist.** Reicht eine Zahl nicht, ist das Verhalten falsch, dann bis zur Ursache verfolgen (`bergspur`) und dort ändern. „Offen“ als Ergebnis gilt nur mit dem Nachweis, was versucht wurde und warum es nicht ging.
 
+**System oder Karte (gilt für alle Punkte, vom Auftraggeber am 25.12.2026).** Bei jeder Abweichung zuerst klären, woran sie liegt, und es im Bericht dazuschreiben. Das System geht vor, denn es muss am Ende auf allen Karten passen, auch auf denen, die nie einzeln gemessen werden.
+
+- **System:** Dasselbe Problem zeigt sich an mehreren Bergen. Dann die Regel ändern, für alle gleich.
+- **Karte:** Nur ein Berg fällt heraus, während ähnliche passen. Dann die Stelle ansehen (Eis, Lawinenhang, Steilheit, Schwere, Lagerplatz, Verlauf der Route) und mit der Recherche zu diesem Berg vergleichen. Ist sie falsch gebaut, kommt sie mit Karte, Route, Feld, Ist und Soll in die Liste „Kartenfehler“ im Bericht. Die Karte selbst ändert S4e nicht.
+- **Kartenbau:** Haben viele Karten denselben Fehler, liegt es am Bauprogramm. Auch das in die Liste, mit allen gefundenen Karten.
+- Zum Trennen denselben Berg mit derselben Regel einmal ohne die verdächtige Gefahr rechnen und mit zwei ähnlichen Bergen vergleichen.
+- Nie eine Regel verbiegen, damit eine falsch gebaute Karte passt. Der Berg gilt dann als „wartet auf Karte“ und zählt beim Eichen nicht mit, bis sie stimmt.
+- Nach jeder geänderten Regel alle gemessenen Berge neu rechnen, nicht nur den, um den es ging.
+
 1. **Kleine Expeditionen auf Achttausender (das Wichtigste).** Ohne viele Hochträger kommen heute 0 bis 3 % hinauf, an der Annapurna 49 %. In der Zeit, in der das Spiel spielt, war genau das der große Umbruch. Ziel in den 1980ern: Annapurna 10 bis 25 %, Manaslu und Dhaulagiri 15 bis 35 % der Leute, Cho Oyu 1998 30 bis 50 %, K2, Broad Peak, Nanga Parbat, Lhotse und Kangchendzönga 10 bis 35 % (geschätzt, für Pakistan gibt es keine Zahl). Tote 1,5 bis 4 von 100, Cho Oyu höchstens 1. Einen einzelnen Lauf ganz verfolgen: Warum reicht die Kraft über 7.000 m nicht? Gehen sie zwischen den Runden ins Basislager zurück und erholen sich dort, warten sie unten statt oben auf das gute Wetter, tragen sie zu viel, bauen sie ein Lager zu viel? Dieselben Leute mit Können 8 ohne Flasche müssen am Everest weiter zu den Tabellen im Konzept passen (B1).
    **Nachtrag 25.12.2026, 23:50 Uhr: Ursache gegen Ursache.** Die echten Gründe stehen in `spiel/EICHEN_ECHTE_ZAHLEN_v2.md`, letzter Abschnitt. Der Betreuer hat mit `berge --expeditionen 60 --genau` nachgemessen. Danach liegt es nicht zuerst an der Kraft, sondern **sie versuchen den Gipfel gar nicht**:
 
