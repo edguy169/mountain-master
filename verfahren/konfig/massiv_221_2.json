@@ -1,0 +1,157 @@
+{
+ "nr": 180,
+ "name": "Central Hindu Kush, Mir Samir",
+ "ordner": "massiv_180_central_hindu_kush_mir_samir",
+ "stueck": "221.2",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  180
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32642,
+ "hoehen": [
+  "nasa_hma",
+  "copernicus"
+ ],
+ "rgi": 14,
+ "halbkugel": "N",
+ "baumgrenze": 3300,
+ "schneegrenze": 5000,
+ "hauptwind_grad": 264,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mir Samir",
+   "lat": 35.58674,
+   "lon": 70.16457,
+   "z": 5809,
+   "id": "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_MIR_SAMIR",
+   "suche_m": 100
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "hma_kacheln": [
+  332
+ ],
+ "luecke_glatt": [],
+ "zu_pruefen": [],
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "res": 5,
+ "bild_res": 10,
+ "gras_bis": 4300,
+ "hoehen_name": "NASA HMA 8 m (Kachel 332), Lücken Copernicus GLO-30",
+ "grenze_punkte": [
+  {
+   "name": "Nordwesttal unten",
+   "lat": 35.62288,
+   "lon": 70.08035,
+   "art": "tal"
+  },
+  {
+   "name": "Nordwesttal, Biegung",
+   "lat": 35.63399,
+   "lon": 70.09994,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm Nord",
+   "lat": 35.64263,
+   "lon": 70.1195,
+   "art": "pass"
+  },
+  {
+   "name": "Nordosttal",
+   "lat": 35.65138,
+   "lon": 70.1812,
+   "art": "tal"
+  },
+  {
+   "name": "Nordosttal Mitte",
+   "lat": 35.61501,
+   "lon": 70.20335,
+   "art": "tal"
+  },
+  {
+   "name": "Nordosttal oben",
+   "lat": 35.59199,
+   "lon": 70.21272,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm Ost",
+   "lat": 35.57163,
+   "lon": 70.22104,
+   "art": "pass"
+  },
+  {
+   "name": "Südosttal",
+   "lat": 35.55238,
+   "lon": 70.20565,
+   "art": "tal"
+  },
+  {
+   "name": "Hauptkamm Süd",
+   "lat": 35.54208,
+   "lon": 70.17744,
+   "art": "pass"
+  },
+  {
+   "name": "Seitental Südwest",
+   "lat": 35.53277,
+   "lon": 70.13739,
+   "art": "tal"
+  },
+  {
+   "name": "Westtal Süd",
+   "lat": 35.52869,
+   "lon": 70.10217,
+   "art": "tal"
+  },
+  {
+   "name": "Westtal Mitte",
+   "lat": 35.56505,
+   "lon": 70.07849,
+   "art": "tal"
+  },
+  {
+   "name": "Westtal",
+   "lat": 35.58953,
+   "lon": 70.06263,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm West",
+   "lat": 35.60834,
+   "lon": 70.06936,
+   "art": "pass"
+  }
+ ],
+ "namen_umschrift": {
+  "میرسمیر": "Mir Samir"
+ },
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Höhen zu rund 83 Prozent aus der NASA-Messung mit 8 m, der Rest ist Copernicus mit 30 m.",
+  "Mir Samir ist um 24 m auf 5.809 m angehoben. Die Landkarte nennt nur 5.662 m, die Messung zeigt rund 5.785 m.",
+  "Alle fünf Linien hat das Programm nach der Recherche gelegt, sie sind geschätzt. Der Südwestgrat (1965) macht oben einen kleinen Umweg um den Gipfelaufbau.",
+  "Am Kamm südlich des Gipfels stehen einzelne dünne Zacken, wahrscheinlich Messfehler der Höhen.",
+  "Die Karte ist 153 statt 113 km² groß. Die Grenze läuft durch Täler und quert vier Kämme (höchstens 4.904 m).",
+  "Granit nach der Recherche (Granit und Gneis). Schneegrenze 5.000 m, Baumgrenze 3.300 m und Wiese bis 4.300 m sind geschätzt, nicht nachgeschlagen."
+ ]
+}

@@ -42,7 +42,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | Nacht B | Vulkane in der übrigen Welt, 19 Karten (Südpol-Chat). Verteilung in `verfahren/VERTEILUNG_NACHT.md` | Läuft seit 24.12.2026. Stand je Karte in `verfahren/berichte/NACHT_B.md` |
 | NACHT A | Vulkane in Süd- und Mittelamerika, 20 Karten nach `verfahren/VERTEILUNG_NACHT.md` (Chat von Cotopaxi und Alaska) | Läuft seit 24.12.2026, 22:21 Uhr, Stand je Karte in `verfahren/berichte/NACHT_A.md` |
 | NACHT N | Himalaya und China, 16 Karten nach `verfahren/VERTEILUNG_NACHT.md` (Asien-Chat) | Läuft seit 24.12.2026, 22:31 Uhr, Stand je Karte in `verfahren/berichte/NACHT_N.md` |
-| NACHT O | Tian Shan, Pamir, Hindukusch, 14 Karten nach `verfahren/VERTEILUNG_NACHT.md` (Asien-Chat) | Läuft seit 24.12.2026, 22:31 Uhr, Stand je Karte in `verfahren/berichte/NACHT_O.md` |
+| NACHT O | Tian Shan, Pamir, Hindukusch, 14 Karten nach `verfahren/VERTEILUNG_NACHT.md` (Asien-Chat) | Fertig am 25.12.2026, Abnahme offen. 14 Karten, beide Prüfungen ja, alle im Kartenprojekt. Fragen mit Vorschlag in `verfahren/berichte/NACHT_O.md` |
 | NACHT | Alle 236 offenen Karten, zwölf Listen A bis L. Auftrag `verfahren/VERTEILUNG_NACHT.md` | Freigegeben am 24.12.2026 |
 | SCHLUSS | Schlussprüfung aller Karten in einem Rutsch, Liste `verfahren/SCHLUSSPRUEFUNG_KARTEN.md` | Wartet, bis alle Karten fertig sind |
 | NACHT H | Wüste, Türme, Afrika, Tepuis, Mexiko (Chat Wadi Rum). Bericht `verfahren/berichte/NACHT_H.md` | 24 von 24 Karten fertig und im Kartenprojekt, zuletzt 257.1 Ndoto Mountains |

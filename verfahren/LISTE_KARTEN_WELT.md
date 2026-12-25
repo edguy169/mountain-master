@@ -375,7 +375,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 219.1 High Hindu Kush, Noshaq | 21 | 1325 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 220.1 High Hindu Kush, Baba Tangi | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 221.1 Central Hindu Kush, Koh-i-Marchech | 9 | 560 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
-| [ ] | 221.2 Central Hindu Kush, Mir Samir | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
+| [x] | 221.2 Central Hindu Kush, Mir Samir | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 222.1 Central Hindu Kush, Koh-e Bandaka | 2 | 150 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 238.1 Ganesh und Sringi | 6 | 668 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 239.1 Western Kokshaal-Too | 3 | 448 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
