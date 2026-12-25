@@ -63,7 +63,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 231.1 Central Mexican Volcanoes, La Malinche | 1 | 113 | Copernicus 30 m |
 | [x] | 279.1 Colima Volcanic Complex | 1 | 113 | Copernicus 30 m |
 | [x] | 280.1 Costa Rica | 1 | 113 | Copernicus 30 m |
-| [ ] | 283.1 Guatemalan Highlands | 1 | 113 | Copernicus 30 m |
+| [x] | 283.1 Guatemalan Highlands | 1 | 113 | Copernicus 30 m |
 
 ## W2 Vulkane in der übrigen Welt
 
