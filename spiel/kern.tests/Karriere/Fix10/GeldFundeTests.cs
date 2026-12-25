@@ -131,6 +131,9 @@ public static class GeldFundeTests
         p.Bis(1963, 3, 11);
         // Die ersten Werktage im Monat sind Studientage, dort verdient er nichts
         Ist.Gleich(0, p.G.Buchungen(p.Ich).Where(b => b.Was == "Lohn" && b.Betrag < 0).Sum(b => b.Betrag), "kein Abzug für Studientage");
+        // Vom 18. bis 22. März arbeitet er. Fehlt er davon Tage, kostet jeder ein Fünftel vom Nebenlohn
+        p.Verspaetung = 3; var zu = 0; p.K.Verteiler.Hoere<Fehltage>("pruefung", m => zu = m.Tage); Plane(p, Fahrtart.Klettergarten, Eiger, T(1963, 3, 13), 3, p.Ich); p.Bis(1963, 3, 28);
+        int voll = p.G.Buchungen(p.Ich).First(b => b.Was == "Lohn").Betrag; Ist.Wahr(zu > 0, "er kommt zu spät"); Ist.Gleich(-(int)Math.Round(zu * voll / 5.0), p.G.Buchungen(p.Ich).Where(b => b.Was == "Lohn" && b.Betrag < 0).Sum(b => b.Betrag), $"Abzug für {zu} Tage");
     }
 
     [Pruefung]
