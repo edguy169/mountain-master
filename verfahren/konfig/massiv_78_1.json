@@ -1,0 +1,133 @@
+{
+ "nr": 77,
+ "name": "Teton Range",
+ "ordner": "massiv_77_teton_range",
+ "stueck": "78.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  77
+ ],
+ "landschaft": "sierra",
+ "grenzen": null,
+ "epsg": 32612,
+ "hoehen": [
+  "usa",
+  "copernicus"
+ ],
+ "rgi": 2,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2950,
+ "schneegrenze": 3400,
+ "hauptwind_grad": 283,
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 0,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Mount Owen",
+    "gestein": "Granit",
+    "fest": 0,
+    "umkreis": [
+     43.7469,
+     -110.7973,
+     500
+    ]
+   },
+   {
+    "name": "Mount Moran",
+    "gestein": "Granit",
+    "fest": 0,
+    "umkreis": [
+     43.83505,
+     -110.77653,
+     3000
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Grand Teton",
+   "lat": 43.74119,
+   "lon": -110.80242,
+   "z": 4199,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_GRAND_TETON",
+   "suche_m": 150
+  },
+  {
+   "name": "Mount Owen",
+   "lat": 43.746903,
+   "lon": -110.797272,
+   "z": 3940,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_MOUNT_OWEN",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 60 m neben der Kartenliste"
+  },
+  {
+   "name": "Mount Moran",
+   "lat": 43.835102,
+   "lon": -110.776512,
+   "z": 3842,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_MOUNT_MORAN",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 22 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "Mount Owen, Nordwestwand 3": 5,
+  "e03a063": 4
+ },
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "res": 5,
+ "bild_res": 10,
+ "grenze": {
+  "prom": 150,
+  "umriss": [
+   [
+    43.85425,
+    -110.82518
+   ],
+   [
+    43.8541,
+    -110.74493
+   ],
+   [
+    43.71229,
+    -110.74553
+   ],
+   [
+    43.71244,
+    -110.8256
+   ]
+  ],
+  "vorland_z": 2130,
+  "vorland_grad": 6,
+  "glatt_m": 250
+ },
+ "offen_punkte": [
+  "Grenze: Die Karte umfasst den hohen Kamm vom South Teton bis Mount Moran mit dem Ostfuß bis ans flache Tal, 119 km² statt der geschätzten 226 km² in der Liste. Das ebene Jackson Hole ist weggelassen.",
+  "Höhen: vollständig vom Geologischen Dienst der USA, auf 5 m gerechnet.",
+  "Gestein: Gneis, dazu Granit um Mount Owen und Mount Moran nach der Recherche. Die Umrisse und die Festigkeit fest sind geschätzt. Der schwarze Basaltgang und der Sandstein auf dem Gipfel des Mount Moran sind nicht getrennt.",
+  "Baumgrenze 2950 m und Schneegrenze 3400 m sind geschätzt.",
+  "Underhill Ridge und Petzoldt Ridge am Grand Teton: Das Programm legte beide in die Rinne der Owen-Spalding Route, deshalb gelten hier die Lagen der Recherche an der Südostseite."
+ ],
+ "leichteste_frei_grund": {
+  "Mount Owen, Nordwestwand 3": "Die Route „North Ridge“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e03a063": "Die Route „Skillet Glacier“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a017": 5,
+  "e03a063": 4
+ }
+}

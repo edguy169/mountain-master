@@ -16,7 +16,8 @@ Begonnen 24.12.2026, 22:20 Uhr. Je Karte ein eigener Agent, gebaut mit `verfahre
 | 226.1 Waddington Range | 71.832 | 54, 8 | 18,0 | ja, ja |
 | 218.1 Mackenzie, Lotus Flower Tower | 51.607 | 4, 2 | 15,4 | ja, ja |
 | 75.1 North Cascades | 114.425 | 27, 10 | 37,1 | ja, ja |
-| 132.1 Mount Stuart | 38.676 | 8, 2 | 18,X | ja, ja |
+| 132.1 Mount Stuart | 38.676 | 8, 2 | 18,4 | ja, ja |
+| 78.1 Teton Range | 68.745 | 28, 6 | 21,X | ja, ja |
 
 ## Lagen, die falsch waren, und Annahmen
 
@@ -47,6 +48,8 @@ Ab hier sparsam gebaut: das Programm legt die Linien, von Hand nur Falsches.
 **75.1 North Cascades** (247 km², Täler enger um die Ziele). Höhen mit 10 m. Die Inferno Route fehlt, die Recherche hat dafür keine Linie. Cascade Pass liegt genau auf dem Rand. Gestein zwischen Ost und West geschätzt geteilt.
 
 **132.1 Mount Stuart** (100 km²). Fast alles aus Laserdaten mit 1 m. Die Punkte der Recherche passten auf 20 m zum Gelände und blieben. Die Zustiege von Norden schneiden am Stuart Lake eine Ecke über das Wasser.
+
+**78.1 Teton Range** (119 km², das flache Tal im Osten ist weggelassen). Höhen mit 10 m. Underhill Ridge und Petzoldt Ridge hatte das Programm in die Rinne der Owen-Spalding gelegt, dort gilt wieder die Recherche. Der Fels ist überall als fest gerechnet, die Recherche nennt ihn an Grand Teton und Moran nur normal. Der schwarze Basaltgang am Moran fehlt.
 
 ## Hängt
 

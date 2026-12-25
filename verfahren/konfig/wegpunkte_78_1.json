@@ -1,0 +1,3017 @@
+{
+ "stand": "gerechnet von lagen.py rechnen",
+ "routen": {
+  "ROUTE_GRAND_TETON_OWEN_SPALDING": [
+   {
+    "name": "Lower Saddle",
+    "lat": 43.734792,
+    "lon": -110.809947,
+    "z": 3545,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 43.735512,
+    "lon": -110.809945,
+    "z": 3565,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.736501,
+    "lon": -110.8087,
+    "z": 3622,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Schwarzer Gang",
+    "lat": 43.73749,
+    "lon": -110.8082,
+    "z": 3674,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 43.738479,
+    "lon": -110.807452,
+    "z": 3750,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rinnen unter dem Upper Saddle",
+    "lat": 43.739198,
+    "lon": -110.806208,
+    "z": 3882,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.739828,
+    "lon": -110.806206,
+    "z": 3930,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.740457,
+    "lon": -110.805583,
+    "z": 3980,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.740817,
+    "lon": -110.805582,
+    "z": 4000,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Upper Saddle",
+    "lat": 43.740996,
+    "lon": -110.80496,
+    "z": 4029,
+    "genau": "belegt"
+   },
+   {
+    "name": "Belly Roll und Crawl",
+    "lat": 43.740905,
+    "lon": -110.804464,
+    "z": 4050,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Double Chimney",
+    "lat": 43.740905,
+    "lon": -110.80434,
+    "z": 4087,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Sargent Kamin",
+    "lat": 43.740724,
+    "lon": -110.803968,
+    "z": 4135,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.740724,
+    "lon": -110.803471,
+    "z": 4169,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.741083,
+    "lon": -110.802973,
+    "z": 4178,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Grand Teton",
+    "lat": 43.741172,
+    "lon": -110.802476,
+    "z": 4199,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_GRAND_TETON_UPPER_EXUM_RIDGE": [
+   {
+    "name": "Lower Saddle",
+    "lat": 43.734792,
+    "lon": -110.809947,
+    "z": 3545,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 43.735512,
+    "lon": -110.809945,
+    "z": 3565,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.736321,
+    "lon": -110.808949,
+    "z": 3609,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.73704,
+    "lon": -110.807953,
+    "z": 3635,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Schwarzer Gang",
+    "lat": 43.73749,
+    "lon": -110.8082,
+    "z": 3674,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 43.737398,
+    "lon": -110.807207,
+    "z": 3664,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rinne rechts der Needle",
+    "lat": 43.737397,
+    "lon": -110.806214,
+    "z": 3640,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.737396,
+    "lon": -110.805717,
+    "z": 3677,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.737665,
+    "lon": -110.805344,
+    "z": 3726,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.738746,
+    "lon": -110.80534,
+    "z": 3820,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Wall Street",
+    "lat": 43.739015,
+    "lon": -110.80447,
+    "z": 3998,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Golden Stair",
+    "lat": 43.739284,
+    "lon": -110.804097,
+    "z": 4052,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Friction Pitch",
+    "lat": 43.739824,
+    "lon": -110.803846,
+    "z": 4083,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "V Pitch",
+    "lat": 43.740454,
+    "lon": -110.803596,
+    "z": 4139,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.741083,
+    "lon": -110.802849,
+    "z": 4186,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Grand Teton",
+    "lat": 43.741172,
+    "lon": -110.802476,
+    "z": 4199,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_GRAND_TETON_COMPLETE_EXUM_RIDGE": [
+   {
+    "name": "Lower Saddle",
+    "lat": 43.734792,
+    "lon": -110.809947,
+    "z": 3545,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 43.735512,
+    "lon": -110.809945,
+    "z": 3565,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.736501,
+    "lon": -110.8087,
+    "z": 3622,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Schwarzer Gang",
+    "lat": 43.73749,
+    "lon": -110.8082,
+    "z": 3674,
+    "genau": "belegt"
+   },
+   {
+    "name": "Fuß des unteren Exum Grats",
+    "lat": 43.737578,
+    "lon": -110.806834,
+    "z": 3678,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.737486,
+    "lon": -110.805841,
+    "z": 3685,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.737846,
+    "lon": -110.805716,
+    "z": 3732,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Black Face",
+    "lat": 43.738295,
+    "lon": -110.805093,
+    "z": 3868,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.738744,
+    "lon": -110.804347,
+    "z": 3978,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Wall Street",
+    "lat": 43.739015,
+    "lon": -110.80447,
+    "z": 3998,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Golden Stair",
+    "lat": 43.739284,
+    "lon": -110.804097,
+    "z": 4052,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Friction Pitch",
+    "lat": 43.739824,
+    "lon": -110.803846,
+    "z": 4083,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "V Pitch",
+    "lat": 43.740454,
+    "lon": -110.803596,
+    "z": 4139,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.741083,
+    "lon": -110.802849,
+    "z": 4186,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Grand Teton",
+    "lat": 43.741172,
+    "lon": -110.802476,
+    "z": 4199,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_GRAND_TETON_EAST_RIDGE": [
+   {
+    "name": "Moräne des Teton Gletschers",
+    "lat": 43.742329,
+    "lon": -110.794772,
+    "z": 3277,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.741879,
+    "lon": -110.794774,
+    "z": 3277,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Unterer Ostgrat",
+    "lat": 43.741431,
+    "lon": -110.795893,
+    "z": 3414,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.740891,
+    "lon": -110.796516,
+    "z": 3555,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.740803,
+    "lon": -110.797634,
+    "z": 3619,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Molar Tooth",
+    "lat": 43.741254,
+    "lon": -110.798129,
+    "z": 3619,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.741526,
+    "lon": -110.798997,
+    "z": 3708,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fenster und Querung",
+    "lat": 43.741619,
+    "lon": -110.800363,
+    "z": 3888,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.741349,
+    "lon": -110.800488,
+    "z": 3906,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.74135,
+    "lon": -110.800985,
+    "z": 3965,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Zweiter Turm",
+    "lat": 43.741621,
+    "lon": -110.801481,
+    "z": 4020,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Oberes Schneefeld",
+    "lat": 43.741621,
+    "lon": -110.801481,
+    "z": 4077,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Grand Teton",
+    "lat": 43.741172,
+    "lon": -110.802476,
+    "z": 4199,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_GRAND_TETON_NORTH_RIDGE": [
+   {
+    "name": "Teton Gletscher",
+    "lat": 43.744318,
+    "lon": -110.799236,
+    "z": 3732,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.744229,
+    "lon": -110.799982,
+    "z": 3732,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kopf des Grandstand",
+    "lat": 43.743241,
+    "lon": -110.801103,
+    "z": 3790,
+    "genau": "belegt"
+   },
+   {
+    "name": "Chockstone Chimney",
+    "lat": 43.743241,
+    "lon": -110.801227,
+    "z": 3813,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.743331,
+    "lon": -110.801599,
+    "z": 3835,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.742882,
+    "lon": -110.802222,
+    "z": 3862,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Black Rock Chimney",
+    "lat": 43.742432,
+    "lon": -110.802223,
+    "z": 3958,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Zweites Band im Nordgrat",
+    "lat": 43.741712,
+    "lon": -110.80235,
+    "z": 4151,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Grand Teton",
+    "lat": 43.741172,
+    "lon": -110.802476,
+    "z": 4199,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_GRAND_TETON_LEICHTESTER_WEG": [
+   {
+    "name": "Lower Saddle",
+    "lat": 43.734792,
+    "lon": -110.809947,
+    "z": 3545,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 43.735512,
+    "lon": -110.809945,
+    "z": 3565,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.736501,
+    "lon": -110.8087,
+    "z": 3622,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Schwarzer Gang",
+    "lat": 43.73749,
+    "lon": -110.8082,
+    "z": 3674,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 43.738479,
+    "lon": -110.807452,
+    "z": 3750,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rinnen unter dem Upper Saddle",
+    "lat": 43.739198,
+    "lon": -110.806208,
+    "z": 3882,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.739828,
+    "lon": -110.806206,
+    "z": 3930,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.740457,
+    "lon": -110.805583,
+    "z": 3980,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.740817,
+    "lon": -110.805582,
+    "z": 4000,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Upper Saddle",
+    "lat": 43.740996,
+    "lon": -110.80496,
+    "z": 4029,
+    "genau": "belegt"
+   },
+   {
+    "name": "Belly Roll und Crawl",
+    "lat": 43.740905,
+    "lon": -110.804464,
+    "z": 4050,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Double Chimney",
+    "lat": 43.740905,
+    "lon": -110.80434,
+    "z": 4087,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Sargent Kamin",
+    "lat": 43.740724,
+    "lon": -110.803968,
+    "z": 4135,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.740724,
+    "lon": -110.803471,
+    "z": 4169,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.741083,
+    "lon": -110.802973,
+    "z": 4178,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Grand Teton",
+    "lat": 43.741172,
+    "lon": -110.802476,
+    "z": 4199,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_GRAND_TETON_ABSTIEG": [
+   {
+    "name": "Lower Saddle",
+    "lat": 43.734792,
+    "lon": -110.809947,
+    "z": 3545,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 43.735512,
+    "lon": -110.809945,
+    "z": 3565,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.736501,
+    "lon": -110.8087,
+    "z": 3622,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Schwarzer Gang",
+    "lat": 43.73749,
+    "lon": -110.8082,
+    "z": 3674,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 43.738479,
+    "lon": -110.807452,
+    "z": 3750,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rinnen unter dem Upper Saddle",
+    "lat": 43.739198,
+    "lon": -110.806208,
+    "z": 3882,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.739828,
+    "lon": -110.806206,
+    "z": 3930,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.740457,
+    "lon": -110.805583,
+    "z": 3980,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.740817,
+    "lon": -110.805582,
+    "z": 4000,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Upper Saddle",
+    "lat": 43.740996,
+    "lon": -110.80496,
+    "z": 4029,
+    "genau": "belegt"
+   },
+   {
+    "name": "Belly Roll und Crawl",
+    "lat": 43.740905,
+    "lon": -110.804464,
+    "z": 4050,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Double Chimney",
+    "lat": 43.740905,
+    "lon": -110.80434,
+    "z": 4087,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Sargent Kamin",
+    "lat": 43.740724,
+    "lon": -110.803968,
+    "z": 4135,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.740724,
+    "lon": -110.803471,
+    "z": 4169,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.741083,
+    "lon": -110.802973,
+    "z": 4178,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Grand Teton",
+    "lat": 43.741172,
+    "lon": -110.802476,
+    "z": 4199,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MOUNT_OWEN_EAST_RIDGE": [
+   {
+    "name": "Teton Gletscher unter dem Koven Couloir",
+    "lat": 43.744399,
+    "lon": -110.79402,
+    "z": 3430,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Koven Couloir",
+    "lat": 43.745299,
+    "lon": -110.794141,
+    "z": 3484,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Scharte am East Prong",
+    "lat": 43.74575,
+    "lon": -110.794636,
+    "z": 3647,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.745932,
+    "lon": -110.795381,
+    "z": 3718,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.746112,
+    "lon": -110.795504,
+    "z": 3755,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gratstufe über der Scharte",
+    "lat": 43.746291,
+    "lon": -110.795007,
+    "z": 3760,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Collar Schneeband",
+    "lat": 43.746833,
+    "lon": -110.795875,
+    "z": 3820,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Nordseite um die Gratnase",
+    "lat": 43.746924,
+    "lon": -110.796371,
+    "z": 3850,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Mount Owen",
+    "lat": 43.746925,
+    "lon": -110.797241,
+    "z": 3940,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MOUNT_OWEN_NORTH_RIDGE": [
+   {
+    "name": "Fuß des Nordgrats",
+    "lat": 43.75197,
+    "lon": -110.79859,
+    "z": 3232,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.751699,
+    "lon": -110.798342,
+    "z": 3314,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Einstieg von links",
+    "lat": 43.750979,
+    "lon": -110.798345,
+    "z": 3429,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.750438,
+    "lon": -110.797974,
+    "z": 3463,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.749809,
+    "lon": -110.798845,
+    "z": 3455,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Große Verschneidung links der Kante",
+    "lat": 43.749269,
+    "lon": -110.798723,
+    "z": 3525,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.749087,
+    "lon": -110.797482,
+    "z": 3631,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.748906,
+    "lon": -110.797234,
+    "z": 3708,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.748456,
+    "lon": -110.797235,
+    "z": 3793,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oberer Nordgrat",
+    "lat": 43.748007,
+    "lon": -110.797858,
+    "z": 3855,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.747646,
+    "lon": -110.797362,
+    "z": 3869,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Owen",
+    "lat": 43.746925,
+    "lon": -110.797241,
+    "z": 3940,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_OWEN_SERENDIPITY_ARETE": [
+   {
+    "name": "Valhalla Canyon unter dem Westgrat",
+    "lat": 43.746217,
+    "lon": -110.80395,
+    "z": 3331,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.746486,
+    "lon": -110.8037,
+    "z": 3358,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.746216,
+    "lon": -110.803205,
+    "z": 3389,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Westbänder",
+    "lat": 43.745943,
+    "lon": -110.801591,
+    "z": 3538,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.745942,
+    "lon": -110.801218,
+    "z": 3571,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß der Serendipity Kante",
+    "lat": 43.746301,
+    "lon": -110.800844,
+    "z": 3588,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.7463,
+    "lon": -110.800223,
+    "z": 3623,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.746841,
+    "lon": -110.800594,
+    "z": 3588,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Großes Dach und Verschneidung",
+    "lat": 43.747381,
+    "lon": -110.800096,
+    "z": 3648,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kopf des Turms",
+    "lat": 43.747469,
+    "lon": -110.799226,
+    "z": 3731,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.747739,
+    "lon": -110.798852,
+    "z": 3770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.747647,
+    "lon": -110.797735,
+    "z": 3846,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte unter dem Gipfelgrat",
+    "lat": 43.747376,
+    "lon": -110.797736,
+    "z": 3852,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Mount Owen",
+    "lat": 43.746925,
+    "lon": -110.797241,
+    "z": 3940,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_GRAND_TETON_POWNALL_GILKEY": [
+   {
+    "name": "Lower Saddle",
+    "lat": 43.734792,
+    "lon": -110.809947,
+    "z": 3545,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 43.735512,
+    "lon": -110.809945,
+    "z": 3565,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.736501,
+    "lon": -110.8087,
+    "z": 3622,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Schwarzer Gang",
+    "lat": 43.73749,
+    "lon": -110.8082,
+    "z": 3674,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 43.738479,
+    "lon": -110.807452,
+    "z": 3750,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rinnen unter dem Upper Saddle",
+    "lat": 43.739198,
+    "lon": -110.806208,
+    "z": 3882,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.740097,
+    "lon": -110.805584,
+    "z": 3948,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Upper Saddle",
+    "lat": 43.740996,
+    "lon": -110.80496,
+    "z": 4029,
+    "genau": "belegt"
+   },
+   {
+    "name": "Band rechts vom Sattel",
+    "lat": 43.740905,
+    "lon": -110.804091,
+    "z": 4105,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Dünner Riss in der Steilecke",
+    "lat": 43.740904,
+    "lon": -110.803843,
+    "z": 4143,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Breites Band der Südwestwand",
+    "lat": 43.741083,
+    "lon": -110.803097,
+    "z": 4176,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Grand Teton",
+    "lat": 43.741172,
+    "lon": -110.802476,
+    "z": 4199,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_GRAND_TETON_STETTNER_COULOIR": [
+   {
+    "name": "Lower Saddle",
+    "lat": 43.734792,
+    "lon": -110.809947,
+    "z": 3545,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 43.735512,
+    "lon": -110.809945,
+    "z": 3565,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.736501,
+    "lon": -110.8087,
+    "z": 3622,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Schwarzer Gang",
+    "lat": 43.73749,
+    "lon": -110.8082,
+    "z": 3674,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 43.737308,
+    "lon": -110.807083,
+    "z": 3674,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.737306,
+    "lon": -110.805966,
+    "z": 3674,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.736945,
+    "lon": -110.805098,
+    "z": 3674,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Glencoe Col",
+    "lat": 43.737032,
+    "lon": -110.803359,
+    "z": 3707,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.737391,
+    "lon": -110.802861,
+    "z": 3777,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Beginn der Stettner Rinne",
+    "lat": 43.738201,
+    "lon": -110.802486,
+    "z": 3879,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Klemmblock Stufe",
+    "lat": 43.738561,
+    "lon": -110.802609,
+    "z": 3974,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.738832,
+    "lon": -110.80298,
+    "z": 3998,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Sattel über dem Underhill Grat",
+    "lat": 43.739282,
+    "lon": -110.802979,
+    "z": 4024,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.739553,
+    "lon": -110.803351,
+    "z": 4030,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.739554,
+    "lon": -110.803971,
+    "z": 4076,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.739915,
+    "lon": -110.804343,
+    "z": 4057,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.740815,
+    "lon": -110.804464,
+    "z": 4056,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Schneefeld unter dem Gipfel",
+    "lat": 43.741175,
+    "lon": -110.804215,
+    "z": 4083,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Grand Teton",
+    "lat": 43.741172,
+    "lon": -110.802476,
+    "z": 4199,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_GRAND_TETON_NORTH_FACE": [
+   {
+    "name": "Teton Gletscher",
+    "lat": 43.744318,
+    "lon": -110.799236,
+    "z": 3732,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.744229,
+    "lon": -110.799982,
+    "z": 3732,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.74396,
+    "lon": -110.800355,
+    "z": 3732,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.743419,
+    "lon": -110.800357,
+    "z": 3732,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Bergschrund unter der Nordwand",
+    "lat": 43.74297,
+    "lon": -110.800855,
+    "z": 3766,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Guano Chimney",
+    "lat": 43.742521,
+    "lon": -110.801354,
+    "z": 3812,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Erstes und zweites Band",
+    "lat": 43.742161,
+    "lon": -110.801603,
+    "z": 3899,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Pendulum Pitch",
+    "lat": 43.741892,
+    "lon": -110.801977,
+    "z": 4120,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Oberes Schneeband",
+    "lat": 43.741622,
+    "lon": -110.802226,
+    "z": 4166,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Grand Teton",
+    "lat": 43.741172,
+    "lon": -110.802476,
+    "z": 4199,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_GRAND_TETON_BLACK_ICE_COULOIR": [
+   {
+    "name": "Lower Saddle",
+    "lat": 43.734792,
+    "lon": -110.809947,
+    "z": 3545,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 43.735512,
+    "lon": -110.809945,
+    "z": 3565,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.736501,
+    "lon": -110.8087,
+    "z": 3622,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Schwarzer Gang",
+    "lat": 43.73749,
+    "lon": -110.8082,
+    "z": 3674,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 43.737941,
+    "lon": -110.808696,
+    "z": 3659,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Westwand der Enclosure",
+    "lat": 43.738752,
+    "lon": -110.808941,
+    "z": 3651,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.739474,
+    "lon": -110.810057,
+    "z": 3677,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.740285,
+    "lon": -110.810303,
+    "z": 3719,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.741544,
+    "lon": -110.809429,
+    "z": 3668,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nordwestecke",
+    "lat": 43.742893,
+    "lon": -110.808432,
+    "z": 3785,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.743343,
+    "lon": -110.808058,
+    "z": 3785,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.743342,
+    "lon": -110.807685,
+    "z": 3785,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Eisfeld unter der oberen Westwand",
+    "lat": 43.74262,
+    "lon": -110.806694,
+    "z": 3734,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Engstelle der Black Ice Rinne",
+    "lat": 43.741627,
+    "lon": -110.805331,
+    "z": 4012,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Upper Saddle",
+    "lat": 43.740996,
+    "lon": -110.80496,
+    "z": 4029,
+    "genau": "belegt"
+   },
+   {
+    "name": "Belly Roll und Crawl",
+    "lat": 43.740905,
+    "lon": -110.804464,
+    "z": 4050,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Double Chimney",
+    "lat": 43.740905,
+    "lon": -110.80434,
+    "z": 4087,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Sargent Kamin",
+    "lat": 43.740724,
+    "lon": -110.803968,
+    "z": 4135,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Grand Teton",
+    "lat": 43.741172,
+    "lon": -110.802476,
+    "z": 4199,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_GRAND_TETON_ENCLOSURE_LOWE_ROUTE_NORTH_FACE": [
+   {
+    "name": "Fuß der Nordwestrinne",
+    "lat": 43.744061,
+    "lon": -110.807186,
+    "z": 3555,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.743701,
+    "lon": -110.807187,
+    "z": 3632,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Biwakband unter Überhang",
+    "lat": 43.74307,
+    "lon": -110.806568,
+    "z": 3704,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Überhang und Kamine",
+    "lat": 43.742709,
+    "lon": -110.806321,
+    "z": 3743,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kopf des gelben Pfeilers",
+    "lat": 43.742439,
+    "lon": -110.806073,
+    "z": 3875,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Quergang über das Eisfeld",
+    "lat": 43.741898,
+    "lon": -110.805578,
+    "z": 3958,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel der Enclosure",
+    "lat": 43.741538,
+    "lon": -110.805828,
+    "z": 4061,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_GRAND_TETON_ENCLOSURE_HIGH_ROUTE": [
+   {
+    "name": "Fuß der Nordwestrinne",
+    "lat": 43.744061,
+    "lon": -110.807186,
+    "z": 3555,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Flaches Band rechts der Lowe Route",
+    "lat": 43.743251,
+    "lon": -110.80694,
+    "z": 3730,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Große Verschneidung",
+    "lat": 43.74253,
+    "lon": -110.807067,
+    "z": 3782,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Großes Dach",
+    "lat": 43.74244,
+    "lon": -110.807067,
+    "z": 3807,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Eisschürze und Eisrinnen",
+    "lat": 43.74208,
+    "lon": -110.806944,
+    "z": 3907,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Nordwestgrat unter dem Gipfel",
+    "lat": 43.741719,
+    "lon": -110.806448,
+    "z": 3984,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel der Enclosure",
+    "lat": 43.741538,
+    "lon": -110.805828,
+    "z": 4061,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MOUNT_MORAN_CMC_ROUTE": [
+   {
+    "name": "CMC Camp",
+    "lat": 43.835009,
+    "lon": -110.763981,
+    "z": 3256,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.83474,
+    "lon": -110.764231,
+    "z": 3309,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834562,
+    "lon": -110.765351,
+    "z": 3396,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834564,
+    "lon": -110.766346,
+    "z": 3396,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834656,
+    "lon": -110.76734,
+    "z": 3396,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834928,
+    "lon": -110.768459,
+    "z": 3396,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.83493,
+    "lon": -110.769454,
+    "z": 3396,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834932,
+    "lon": -110.770449,
+    "z": 3396,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834753,
+    "lon": -110.770823,
+    "z": 3391,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834303,
+    "lon": -110.770825,
+    "z": 3376,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Drizzlepuss",
+    "lat": 43.833405,
+    "lon": -110.772196,
+    "z": 3396,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Scharte unter der Ostwand",
+    "lat": 43.833586,
+    "lon": -110.772817,
+    "z": 3444,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Nördlich der Unsoeld Nadel",
+    "lat": 43.834129,
+    "lon": -110.773935,
+    "z": 3583,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Oberer Rand der Ostwand",
+    "lat": 43.834402,
+    "lon": -110.775551,
+    "z": 3767,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.834313,
+    "lon": -110.775924,
+    "z": 3825,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834764,
+    "lon": -110.776544,
+    "z": 3840,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Moran",
+    "lat": 43.835124,
+    "lon": -110.776543,
+    "z": 3842,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MOUNT_MORAN_SKILLET_GLACIER": [
+   {
+    "name": "Unterer Skillet Gletscher",
+    "lat": 43.837262,
+    "lon": -110.764967,
+    "z": 3080,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.836905,
+    "lon": -110.766461,
+    "z": 3163,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Pfanne des Gletschers",
+    "lat": 43.836638,
+    "lon": -110.767955,
+    "z": 3266,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.83637,
+    "lon": -110.769075,
+    "z": 3391,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Beginn des Stiels",
+    "lat": 43.836102,
+    "lon": -110.77032,
+    "z": 3446,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.835925,
+    "lon": -110.771689,
+    "z": 3524,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.835748,
+    "lon": -110.773058,
+    "z": 3620,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oberer Stiel",
+    "lat": 43.835568,
+    "lon": -110.773432,
+    "z": 3620,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.835391,
+    "lon": -110.774925,
+    "z": 3763,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Moran",
+    "lat": 43.835124,
+    "lon": -110.776543,
+    "z": 3842,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MOUNT_MORAN_SOUTH_BUTTRESS": [
+   {
+    "name": "Leigh Canyon unter dem Südpfeiler",
+    "lat": 43.819462,
+    "lon": -110.778467,
+    "z": 2394,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.819732,
+    "lon": -110.778839,
+    "z": 2410,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.820723,
+    "lon": -110.778835,
+    "z": 2448,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.821713,
+    "lon": -110.778956,
+    "z": 2487,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.822794,
+    "lon": -110.778952,
+    "z": 2595,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.823243,
+    "lon": -110.778328,
+    "z": 2675,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rampe und 5.3 Rinne",
+    "lat": 43.823784,
+    "lon": -110.778575,
+    "z": 2738,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.824053,
+    "lon": -110.778077,
+    "z": 2850,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Zweites Band",
+    "lat": 43.824414,
+    "lon": -110.778448,
+    "z": 2879,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.825494,
+    "lon": -110.778569,
+    "z": 3078,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Große abgelöste Schuppe",
+    "lat": 43.825764,
+    "lon": -110.778195,
+    "z": 3078,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.826303,
+    "lon": -110.77782,
+    "z": 3033,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Doppelpendel",
+    "lat": 43.826574,
+    "lon": -110.777943,
+    "z": 3033,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kessel mit Bäumen",
+    "lat": 43.826753,
+    "lon": -110.777694,
+    "z": 3101,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.827471,
+    "lon": -110.776323,
+    "z": 3221,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.828464,
+    "lon": -110.777936,
+    "z": 3378,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.829275,
+    "lon": -110.778057,
+    "z": 3466,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.830085,
+    "lon": -110.778054,
+    "z": 3484,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Südgrat mit Blackfin",
+    "lat": 43.830984,
+    "lon": -110.77718,
+    "z": 3484,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.831884,
+    "lon": -110.777053,
+    "z": 3536,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.832784,
+    "lon": -110.776925,
+    "z": 3609,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.833774,
+    "lon": -110.776797,
+    "z": 3809,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834044,
+    "lon": -110.776423,
+    "z": 3817,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Moran",
+    "lat": 43.835124,
+    "lon": -110.776543,
+    "z": 3842,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_MORAN_LEICHTESTER_WEG": [
+   {
+    "name": "CMC Camp",
+    "lat": 43.835009,
+    "lon": -110.763981,
+    "z": 3256,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.83474,
+    "lon": -110.764231,
+    "z": 3309,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834562,
+    "lon": -110.765351,
+    "z": 3396,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834564,
+    "lon": -110.766346,
+    "z": 3396,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834656,
+    "lon": -110.76734,
+    "z": 3396,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834928,
+    "lon": -110.768459,
+    "z": 3396,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.83493,
+    "lon": -110.769454,
+    "z": 3396,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834932,
+    "lon": -110.770449,
+    "z": 3396,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834753,
+    "lon": -110.770823,
+    "z": 3391,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834303,
+    "lon": -110.770825,
+    "z": 3376,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Drizzlepuss",
+    "lat": 43.833405,
+    "lon": -110.772196,
+    "z": 3396,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Scharte unter der Ostwand",
+    "lat": 43.833586,
+    "lon": -110.772817,
+    "z": 3444,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Nördlich der Unsoeld Nadel",
+    "lat": 43.834129,
+    "lon": -110.773935,
+    "z": 3583,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Oberer Rand der Ostwand",
+    "lat": 43.834402,
+    "lon": -110.775551,
+    "z": 3767,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.834313,
+    "lon": -110.775924,
+    "z": 3825,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834764,
+    "lon": -110.776544,
+    "z": 3840,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Moran",
+    "lat": 43.835124,
+    "lon": -110.776543,
+    "z": 3842,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_MORAN_ABSTIEG": [
+   {
+    "name": "CMC Camp",
+    "lat": 43.835009,
+    "lon": -110.763981,
+    "z": 3256,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.83474,
+    "lon": -110.764231,
+    "z": 3309,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834562,
+    "lon": -110.765351,
+    "z": 3396,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834564,
+    "lon": -110.766346,
+    "z": 3396,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834656,
+    "lon": -110.76734,
+    "z": 3396,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834928,
+    "lon": -110.768459,
+    "z": 3396,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.83493,
+    "lon": -110.769454,
+    "z": 3396,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834932,
+    "lon": -110.770449,
+    "z": 3396,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834753,
+    "lon": -110.770823,
+    "z": 3391,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834303,
+    "lon": -110.770825,
+    "z": 3376,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Drizzlepuss",
+    "lat": 43.833405,
+    "lon": -110.772196,
+    "z": 3396,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Scharte unter der Ostwand",
+    "lat": 43.833586,
+    "lon": -110.772817,
+    "z": 3444,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Nördlich der Unsoeld Nadel",
+    "lat": 43.834129,
+    "lon": -110.773935,
+    "z": 3583,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Oberer Rand der Ostwand",
+    "lat": 43.834402,
+    "lon": -110.775551,
+    "z": 3767,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.834313,
+    "lon": -110.775924,
+    "z": 3825,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834764,
+    "lon": -110.776544,
+    "z": 3840,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Moran",
+    "lat": 43.835124,
+    "lon": -110.776543,
+    "z": 3842,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_OWEN_KOVEN_ROUTE": [
+   {
+    "name": "Teton Gletscher unter dem Koven Couloir",
+    "lat": 43.744399,
+    "lon": -110.79402,
+    "z": 3430,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Koven Couloir",
+    "lat": 43.745299,
+    "lon": -110.794141,
+    "z": 3484,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Scharte am East Prong",
+    "lat": 43.74575,
+    "lon": -110.794636,
+    "z": 3647,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Obere Bänder",
+    "lat": 43.746022,
+    "lon": -110.795505,
+    "z": 3753,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Querung auf der Südseite",
+    "lat": 43.746204,
+    "lon": -110.79687,
+    "z": 3810,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Grat zum Grand Teton",
+    "lat": 43.746204,
+    "lon": -110.79687,
+    "z": 3815,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.746475,
+    "lon": -110.797366,
+    "z": 3856,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Owen",
+    "lat": 43.746925,
+    "lon": -110.797241,
+    "z": 3940,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_OWEN_LEICHTESTER_WEG": [
+   {
+    "name": "Teton Gletscher unter dem Koven Couloir",
+    "lat": 43.744399,
+    "lon": -110.79402,
+    "z": 3430,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Koven Couloir",
+    "lat": 43.745299,
+    "lon": -110.794141,
+    "z": 3484,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Scharte am East Prong",
+    "lat": 43.74575,
+    "lon": -110.794636,
+    "z": 3647,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Obere Bänder",
+    "lat": 43.746022,
+    "lon": -110.795505,
+    "z": 3753,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Querung auf der Südseite",
+    "lat": 43.746204,
+    "lon": -110.79687,
+    "z": 3810,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Grat zum Grand Teton",
+    "lat": 43.746204,
+    "lon": -110.79687,
+    "z": 3815,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.746475,
+    "lon": -110.797366,
+    "z": 3856,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Owen",
+    "lat": 43.746925,
+    "lon": -110.797241,
+    "z": 3940,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_OWEN_ABSTIEG": [
+   {
+    "name": "Teton Gletscher unter dem Koven Couloir",
+    "lat": 43.744399,
+    "lon": -110.79402,
+    "z": 3430,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Koven Couloir",
+    "lat": 43.745299,
+    "lon": -110.794141,
+    "z": 3484,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Scharte am East Prong",
+    "lat": 43.74575,
+    "lon": -110.794636,
+    "z": 3647,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Obere Bänder",
+    "lat": 43.746022,
+    "lon": -110.795505,
+    "z": 3753,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Querung auf der Südseite",
+    "lat": 43.746204,
+    "lon": -110.79687,
+    "z": 3810,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Grat zum Grand Teton",
+    "lat": 43.746204,
+    "lon": -110.79687,
+    "z": 3815,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.746475,
+    "lon": -110.797366,
+    "z": 3856,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Owen",
+    "lat": 43.746925,
+    "lon": -110.797241,
+    "z": 3940,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_GRAND_TETON_WEST_FACE": [
+   {
+    "name": "Valhalla Canyon unter der Westwand",
+    "lat": 43.744784,
+    "lon": -110.808426,
+    "z": 3301,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.743791,
+    "lon": -110.806814,
+    "z": 3629,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.7437,
+    "lon": -110.806318,
+    "z": 3637,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Erstes Band der Westwand",
+    "lat": 43.743429,
+    "lon": -110.806194,
+    "z": 3649,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Rötlicher brüchiger Kamin",
+    "lat": 43.742527,
+    "lon": -110.80508,
+    "z": 3787,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Band über dem Eisfeld",
+    "lat": 43.742076,
+    "lon": -110.80446,
+    "z": 3872,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Hauptkamin der Westwand",
+    "lat": 43.741625,
+    "lon": -110.803841,
+    "z": 4059,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Grand Teton",
+    "lat": 43.741172,
+    "lon": -110.802476,
+    "z": 4199,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_GRAND_TETON_ENCLOSURE_WEST_FACE": [
+   {
+    "name": "Grat aus dem Dartmouth Basin",
+    "lat": 43.741461,
+    "lon": -110.813528,
+    "z": 3406,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.74191,
+    "lon": -110.813154,
+    "z": 3428,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.741908,
+    "lon": -110.812036,
+    "z": 3430,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Valhalla Band",
+    "lat": 43.742267,
+    "lon": -110.810917,
+    "z": 3434,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.742085,
+    "lon": -110.810049,
+    "z": 3599,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Mitte der Westwand",
+    "lat": 43.741904,
+    "lon": -110.809056,
+    "z": 3676,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.741903,
+    "lon": -110.808435,
+    "z": 3724,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oberer Kamin",
+    "lat": 43.74145,
+    "lon": -110.807318,
+    "z": 3907,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel der Enclosure",
+    "lat": 43.741538,
+    "lon": -110.805828,
+    "z": 4061,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MOUNT_MORAN_BLACK_DIKE": [
+   {
+    "name": "CMC Camp",
+    "lat": 43.835009,
+    "lon": -110.763981,
+    "z": 3256,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.83474,
+    "lon": -110.764231,
+    "z": 3309,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834652,
+    "lon": -110.765599,
+    "z": 3359,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834835,
+    "lon": -110.766718,
+    "z": 3359,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.835107,
+    "lon": -110.767836,
+    "z": 3359,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.835109,
+    "lon": -110.768583,
+    "z": 3359,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834659,
+    "lon": -110.768957,
+    "z": 3359,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß des Basaltgangs",
+    "lat": 43.834661,
+    "lon": -110.769952,
+    "z": 3359,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.834754,
+    "lon": -110.77132,
+    "z": 3405,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834574,
+    "lon": -110.77157,
+    "z": 3407,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Basaltgang in der Wandmitte",
+    "lat": 43.834577,
+    "lon": -110.772938,
+    "z": 3470,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.834578,
+    "lon": -110.773436,
+    "z": 3486,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.834939,
+    "lon": -110.774056,
+    "z": 3611,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oberer Basaltgang",
+    "lat": 43.835121,
+    "lon": -110.77505,
+    "z": 3733,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.835393,
+    "lon": -110.77592,
+    "z": 3828,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Moran",
+    "lat": 43.835124,
+    "lon": -110.776543,
+    "z": 3842,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MOUNT_MORAN_DIRECT_NORTH_FACE": [
+   {
+    "name": "Linker Dreiergletscher",
+    "lat": 43.840533,
+    "lon": -110.779882,
+    "z": 3169,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Fuß der Nordwand",
+    "lat": 43.839271,
+    "lon": -110.778891,
+    "z": 3386,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.83945,
+    "lon": -110.778517,
+    "z": 3386,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.838818,
+    "lon": -110.777773,
+    "z": 3386,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kamine zum Nordgipfel",
+    "lat": 43.838099,
+    "lon": -110.778025,
+    "z": 3475,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.837377,
+    "lon": -110.777157,
+    "z": 3521,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nordgipfel",
+    "lat": 43.836746,
+    "lon": -110.777159,
+    "z": 3649,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.835756,
+    "lon": -110.777411,
+    "z": 3772,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Moran",
+    "lat": 43.835124,
+    "lon": -110.776543,
+    "z": 3842,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_MORAN_NORTH_FACE_1962": [
+   {
+    "name": "Linker Dreiergletscher",
+    "lat": 43.840533,
+    "lon": -110.779882,
+    "z": 3169,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Fuß der Nordwand",
+    "lat": 43.839271,
+    "lon": -110.778891,
+    "z": 3386,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.83945,
+    "lon": -110.778517,
+    "z": 3386,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.838818,
+    "lon": -110.777773,
+    "z": 3386,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.838548,
+    "lon": -110.777774,
+    "z": 3401,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Großer Kamin der Nordwand",
+    "lat": 43.837919,
+    "lon": -110.778398,
+    "z": 3508,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Quergang nach rechts",
+    "lat": 43.837109,
+    "lon": -110.778277,
+    "z": 3580,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Grat westlich des Nordgipfels",
+    "lat": 43.836117,
+    "lon": -110.777534,
+    "z": 3736,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.835847,
+    "lon": -110.777535,
+    "z": 3760,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Moran",
+    "lat": 43.835124,
+    "lon": -110.776543,
+    "z": 3842,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_MORAN_NO_ESCAPE_BUTTRESS": [
+   {
+    "name": "Fuß des No Escape Pfeilers",
+    "lat": 43.819334,
+    "lon": -110.759939,
+    "z": 2269,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Konkave Mittellinie",
+    "lat": 43.819965,
+    "lon": -110.760061,
+    "z": 2335,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Große Dächer",
+    "lat": 43.820595,
+    "lon": -110.760182,
+    "z": 2495,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.821045,
+    "lon": -110.760181,
+    "z": 2597,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 43.821316,
+    "lon": -110.760553,
+    "z": 2617,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kopf des Pfeilers",
+    "lat": 43.821586,
+    "lon": -110.760303,
+    "z": 2617,
+    "genau": "geschätzt"
+   }
+  ],
+  "ROUTE_MOUNT_OWEN_WEST_LEDGES_FIRST_ASCENT_ROUTE": [
+   {
+    "name": "Valhalla Canyon unter der Westseite",
+    "lat": 43.745587,
+    "lon": -110.804449,
+    "z": 3409,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.745495,
+    "lon": -110.803083,
+    "z": 3425,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Untere Westbänder",
+    "lat": 43.745492,
+    "lon": -110.801592,
+    "z": 3524,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.745581,
+    "lon": -110.800598,
+    "z": 3643,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Obere Westbänder",
+    "lat": 43.745759,
+    "lon": -110.799604,
+    "z": 3701,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.746027,
+    "lon": -110.798486,
+    "z": 3783,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte auf der Südschulter",
+    "lat": 43.746386,
+    "lon": -110.797988,
+    "z": 3851,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Koven Kamin am Gipfelblock",
+    "lat": 43.746746,
+    "lon": -110.79749,
+    "z": 3902,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Mount Owen",
+    "lat": 43.746925,
+    "lon": -110.797241,
+    "z": 3940,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MOUNT_OWEN_NORTHWEST_FACE": [
+   {
+    "name": "Valhalla Canyon unter der Nordwestwand",
+    "lat": 43.749007,
+    "lon": -110.80332,
+    "z": 3188,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 43.748735,
+    "lon": -110.802078,
+    "z": 3356,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Unterer Wandteil",
+    "lat": 43.748372,
+    "lon": -110.800838,
+    "z": 3452,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Obere Wandschwäche",
+    "lat": 43.747739,
+    "lon": -110.799225,
+    "z": 3780,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Ausstieg unter dem Gipfel",
+    "lat": 43.747287,
+    "lon": -110.798233,
+    "z": 3819,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Mount Owen",
+    "lat": 43.746925,
+    "lon": -110.797241,
+    "z": 3940,
+    "genau": "belegt"
+   }
+  ]
+ },
+ "orte": {
+  "Gipfel Grand Teton|4199": [
+   43.741172,
+   -110.802476
+  ],
+  "Gipfel Mount Moran|3842": [
+   43.835124,
+   -110.776543
+  ],
+  "Gipfel Mount Owen|3940": [
+   43.746925,
+   -110.797241
+  ],
+  "Lower Saddle|3551": [
+   43.734792,
+   -110.809947
+  ],
+  "Upper Saddle|4020": [
+   43.740996,
+   -110.80496
+  ],
+  "Scharte am East Prong|3647": [
+   43.74575,
+   -110.794636
+  ]
+ }
+}
