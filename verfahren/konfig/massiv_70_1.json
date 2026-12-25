@@ -1,0 +1,217 @@
+{
+ "nr": 74,
+ "name": "Kaukasus, Ushba",
+ "ordner": "massiv_74_kaukasus_ushba",
+ "stueck": "70.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  74
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32638,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 12,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2450,
+ "schneegrenze": 3300,
+ "hauptwind_grad": 265,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Dykh-Tau",
+   "lat": 43.0525,
+   "lon": 43.13167,
+   "z": 5205,
+   "id": "OBJ_CAUCASUS_GREATER_CAUCASUS_DYKH_TAU",
+   "suche_m": 150
+  },
+  {
+   "name": "Shkhara",
+   "lat": 42.99944,
+   "lon": 43.11167,
+   "z": 5193,
+   "id": "OBJ_CAUCASUS_GREATER_CAUCASUS_SHKHARA",
+   "suche_m": 150
+  },
+  {
+   "name": "Koshtan-Tau",
+   "lat": 43.05002,
+   "lon": 43.2133,
+   "z": 5152,
+   "id": "OBJ_CAUCASUS_GREATER_CAUCASUS_KOSHTAN_TAU",
+   "suche_m": 150
+  },
+  {
+   "name": "Janga",
+   "lat": 43.01806,
+   "lon": 43.05806,
+   "z": 5051,
+   "id": "OBJ_CAUCASUS_GREATER_CAUCASUS_JANGA",
+   "suche_m": 150
+  },
+  {
+   "name": "Tetnuldi",
+   "lat": 43.03139,
+   "lon": 42.99306,
+   "z": 4858,
+   "id": "OBJ_CAUCASUS_GREATER_CAUCASUS_TETNULDI",
+   "suche_m": 150
+  },
+  {
+   "name": "Ushba",
+   "lat": 43.12429,
+   "lon": 42.65856,
+   "z": 4710,
+   "id": "OBJ_CAUCASUS_GREATER_CAUCASUS_USHBA",
+   "suche_m": 100
+  },
+  {
+   "name": "Laila",
+   "lat": 42.92056,
+   "lon": 42.55667,
+   "z": 4008,
+   "id": "OBJ_CAUCASUS_GREATER_CAUCASUS_LAILA",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "Shkhara, Nordwand": 3,
+  "Westwand": 3,
+  "e02a019": 4,
+  "e02a025": 4,
+  "e05a008": 4
+ },
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "res": 10,
+ "bild_res": 10,
+ "kachel_rand_km": 2.5,
+ "einheit_klein_km2": 60,
+ "einheit_gross_km2": 260,
+ "lager_ohne_wert": 2,
+ "waende_auto": {
+  "steil": 65,
+  "hoch": 80,
+  "stueck": 12
+ },
+ "lawine_faktor": 0.5,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gipfel_dazu": [
+  {
+   "name": "Ushba Nord",
+   "lat": 43.12768,
+   "lon": 42.66481,
+   "z": 4697,
+   "suche_m": 100
+  }
+ ],
+ "leichteste_frei_grund": {
+  "Shkhara, Nordwand": "Die Route „Nordostgrat (Cockin)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Westwand": "Die Route „Überschreitung von der Zurungala (Japaridse)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e02a019": "Die Routen „Nordgipfel, Nordostwand (Snessarew)“, „Nordgipfel, Mitte der Ostwand (Monogarow 1971)“, „Nordgipfel, Spiegel der Nordostwand (Michail Chergiani)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
+  "e02a025": "Die Route „Südgipfel, Südgrat (Gabrieli oder Chergiani Weg)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e05a008": "Die Route „Über die Südwand des Pik Tichonow zum Koschtan-Tau (Krainow)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a001": 3,
+  "e01a004": 3,
+  "e02a019": 4,
+  "e02a025": 4,
+  "e05a008": 4
+ },
+ "wegpunkte_korrektur": [
+  {
+   "name": "Dych-Tau Ostgipfel",
+   "z": 5180,
+   "lat": 43.04939,
+   "lon": 43.13548,
+   "grund": "Lage nach OpenStreetMap und gemessenem Gelände, die Recherche lag daneben"
+  },
+  {
+   "name": "Pik Puschkin",
+   "z": 5047,
+   "lat": 43.04868,
+   "lon": 43.13969,
+   "grund": "Lage nach OpenStreetMap und gemessenem Gelände, die Recherche lag daneben"
+  },
+  {
+   "name": "Westliche Mischirgi",
+   "z": 4936,
+   "lat": 43.04492,
+   "lon": 43.15029,
+   "grund": "Lage nach OpenStreetMap und gemessenem Gelände, die Recherche lag daneben"
+  },
+  {
+   "name": "Scharte zwischen Haupt- und Ostgipfel",
+   "z": 5050,
+   "lat": 43.0508,
+   "lon": 43.1343,
+   "grund": "Lage nach OpenStreetMap und gemessenem Gelände, die Recherche lag daneben"
+  },
+  {
+   "name": "Nordgrat des Nordgipfels",
+   "z": 4350,
+   "lat": 43.1305,
+   "lon": 42.6665,
+   "grund": "Lage nach OpenStreetMap und gemessenem Gelände, die Recherche lag daneben"
+  },
+  {
+   "name": "Uschba Sattel zwischen den Gipfeln",
+   "z": 4550,
+   "lat": 43.12666,
+   "lon": 42.66294,
+   "grund": "Lage nach OpenStreetMap und gemessenem Gelände, die Recherche lag daneben"
+  }
+ ],
+ "abschnitt_korrektur": [
+  {
+   "route": "MM_NEU_JANGA_EAST_COUNTERFORT_SOLONNIKOV",
+   "abschnitt": "Oberer Pfeiler mit Überhängen",
+   "setze": {
+    "eis": 0
+   },
+   "grund": "Überhängender Fels trägt im Modell kein Eis, der Eiswert der Route bleibt durch den Gipfelteil erhalten"
+  },
+  {
+   "route": "MM_NEU_KOSHTAN_TAU_NORTH_WALL_VASILIEV",
+   "abschnitt": "Überhang mit Leitern und steile Seillängen",
+   "setze": {
+    "eis": 0
+   },
+   "grund": "Überhängender Fels trägt im Modell kein Eis, der Eiswert der Route bleibt durch den Teil darunter erhalten"
+  }
+ ],
+ "offen_punkte": [
+  "Gerechnet auf 10 m aus 30-m-Höhen, weil die Karte sehr groß ist. Steile Wände und schmale Grate sind im Modell runder als in Wirklichkeit.",
+  "Gestein Granit fest 1 nach der Recherche (Granit, Gneis und kristalliner Schiefer), Baumgrenze 2450 m und Schneegrenze 3300 m nach Programmvorschlag.",
+  "Die Grenze ist ein Ring um alle sieben Ziele, Routen und Lager (890 km²), sonst wären es 2028 km² und die Ushba läge außerhalb. Ushba und Laila hängen über einen schmalen Streifen durch die Täler Swanetiens an der Besengi-Gruppe.",
+  "Die Karte endet im Norden bei 43,19 Grad, der Elbrus (71.1) liegt weiter nordwestlich und wird nicht überdeckt.",
+  "Alle Gipfel liegen am richtigen Berg (15 bis 124 m neben der Landkarte) und sind auf ihre echte Höhe gehoben, am Dych-Tau fehlten 201 m, an der Ushba 196 m. Der Ushba Nordgipfel ist als Nebengipfel auf 4697 m gehoben.",
+  "Der Ostgipfel des Dych-Tau, der Pik Puschkin und die Mischirgi sind im Modell bis 175 m zu niedrig und nicht gehoben.",
+  "Am Dych-Tau lagen Ostgipfel, Pik Puschkin, Westliche Mischirgi und die Scharte in der Recherche falsch, an der Ushba der Nordgrat des Nordgipfels und der Sattel. Sie stehen jetzt nach Landkarte und Gelände.",
+  "An zwei Routen (Dschanga Ostpfeiler, Koschtan-Tau Nordwand Wassiljew) hat der überhängende Abschnitt keinen Eiswert mehr, weil überhängender Fels im Modell kein Eis trägt.",
+  "Alle Linien hat das Programm selbst gelegt, ihre Lage ist geschätzt. Routen ohne beschriebenen Verlauf haben keine Linie.",
+  "Fünf Hütten oder Pässe der Recherche haben in der Landkarte keinen Treffer und sind nicht geprüft."
+ ]
+}

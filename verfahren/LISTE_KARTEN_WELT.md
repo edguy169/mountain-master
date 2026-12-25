@@ -318,7 +318,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 
 | | Karte | Ziele | km² | Höhen |
 |---|---|---|---|---|
-| [ ] | 70.1 Kaukasus, Ushba | 7 | 952 | Copernicus 30 m |
+| [x] | 70.1 Kaukasus, Ushba | 7 | 952 | Copernicus 30 m |
 | [x] | 71.1 Kaukasus, Mount Elbrus | 1 | 113 | Copernicus 30 m |
 | [x] | 72.1 Kaukasus, Mount Kazbek | 1 | 113 | Copernicus 30 m |
 | [ ] | 73.1 Kaukasus, Tebulosmta | 1 | 113 | Copernicus 30 m |
