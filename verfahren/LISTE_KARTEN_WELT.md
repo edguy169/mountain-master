@@ -169,7 +169,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 247.1 Fenriskjeften | 4 | 206 | REMA 2 m |
 | [ ] | 269.1 Antarctic Peninsula | 2 | 317 | REMA 2 m |
 | [ ] | 284.1 Heritage Range | 1 | 113 | REMA 2 m |
-| [ ] | 293.1 Queen Alexandra Range, Mount Kirkpatrick | 1 | 113 | REMA 2 m |
+| [x] | 293.1 Queen Alexandra Range, Mount Kirkpatrick | 1 | 113 | REMA 2 m |
 | [ ] | 294.1 Queen Alexandra Range, Mount Elizabeth | 1 | 113 | REMA 2 m |
 | [ ] | 298.1 Admiralty Mountains | 1 | 113 | REMA 2 m |
 | [ ] | 300.1 Humboldt Mountains | 1 | 113 | Copernicus 30 m |
