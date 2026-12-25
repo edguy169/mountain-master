@@ -127,7 +127,7 @@ public sealed class Stellenrechnung
         if (geraete is not null) s += geraete.Werte.EisAbzug(eis) + (geraete.Angeschlagen ? p.Angeschlagen : 0);
         else if (eis >= R.EisgeraeteAb) s += p.EisOhneGeraete(eis) + Fehlt(Teil.Eisgeraete, p.TeilFehlt);                  // wie mit geraden Geräten, und das Teil fehlt
         else s += a[Teil.Pickel] is { } pi ? pi.Angeschlagen ? p.Angeschlagen : 0 : a.Hat(Teil.Eisgeraete) ? 0 : Fehlt(Teil.Pickel, p.OhnePickel);
-        s += p.EisKalt(w.Grad);
+        if (!NochFirn(f, tag, uhr)) s += p.EisKalt(w.Grad);          // nur Eis splittert in großer Kälte, Firn wird hart (EICHEN-C)
         if (_duennForm[G.Baustein[f]]) s += p.EisDuenn;
         var schnee = V.Schnee(tag, uhr);
         if (NochFirn(f, tag, uhr))

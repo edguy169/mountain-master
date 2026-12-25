@@ -30,7 +30,7 @@ public sealed class Lagerplaner
     public Lagerregeln Regeln { get; }
     public Packliste Packliste { get; }
     private readonly double[] _abstand, _reserve;
-    private readonly double _hoechstens, _reichtNicht, _gipfeltag, _gipfelNah, _gipfeltagNotfalls, _stur, _laenger, _laengerVorsichtig;
+    private readonly double _hoechstens, _reichtNicht, _gipfeltag, _gipfelNah, _gipfelkraft, _gipfeltagNotfalls, _stur, _laenger, _laengerVorsichtig;
     private readonly int _steilAb;
     private readonly (int Leute, double Tage) _unter;
     private readonly (double Anteil, double Tage, double Kg) _gross;
@@ -48,7 +48,7 @@ public sealed class Lagerplaner
         static double Z(JsonElement o, string n) => o.GetProperty(n).GetDouble();
         _abstand = Enum.GetNames<Lagerzahl>().Select(n => Z(d.GetProperty("abstand_stunden"), n)).ToArray();
         _reserve = Enum.GetNames<Reserve>().Select(n => Z(d.GetProperty("reserve"), n)).ToArray();
-        NotfallsGefahr = d.GetProperty("notfalls_gefahr_bis").EnumerateArray().Select(x => x.GetDouble()).ToArray(); _hoechstens = Z(d, "hoechstens_stunden"); _reichtNicht = Z(d, "reicht_nicht_unter"); _gipfeltag = Z(d, "gipfeltag_stunden"); _gipfelNah = Z(d, "gipfel_naeher_nie_stunden"); _gipfeltagNotfalls = Z(d, "gipfeltag_notfalls_stunden"); _stur = Z(d, "stur_mal"); _laenger = Z(d, "mehr_lager_wenn_hoechstens_laenger"); _laengerVorsichtig = Z(d, "vorsichtig_hoechstens_laenger"); _steilAb = d.GetProperty("grosses_lager_ab_wert").GetInt32();
+        NotfallsGefahr = d.GetProperty("notfalls_gefahr_bis").EnumerateArray().Select(x => x.GetDouble()).ToArray(); _hoechstens = Z(d, "hoechstens_stunden"); _reichtNicht = Z(d, "reicht_nicht_unter"); _gipfeltag = Z(d, "gipfeltag_stunden"); _gipfelNah = Z(d, "gipfel_naeher_nie_stunden"); _gipfelkraft = Z(d, "gipfelkraft_hoechstens"); _gipfeltagNotfalls = Z(d, "gipfeltag_notfalls_stunden"); _stur = Z(d, "stur_mal"); _laenger = Z(d, "mehr_lager_wenn_hoechstens_laenger"); _laengerVorsichtig = Z(d, "vorsichtig_hoechstens_laenger"); _steilAb = d.GetProperty("grosses_lager_ab_wert").GetInt32();
         var u = d.GetProperty("unter"); _unter = (u.GetProperty("leute_hoechstens").GetInt32(), Z(u, "tage"));
         var g = d.GetProperty("gross"); _gross = (Z(g, "anteil"), Z(g, "tage"), Z(g, "kg"));
         var o = d.GetProperty("darueber"); _darueber = (Z(o, "anteil"), o.GetProperty("leute")[0].GetInt32(), o.GetProperty("leute")[1].GetInt32(), Z(o, "tage"), Z(o, "seile_kg"), Z(o, "flaschen"));
@@ -73,6 +73,25 @@ public sealed class Lagerplaner
     // ---- Lager aussuchen (P98, Schritt 1) ----------------------------------------------------------------------------------------------------
 
     /// <summary>
+    /// Wo die Gipfelgruppe ihr Zelt über dem letzten festen Lager aufstellt: gar nicht, einmal oder zweimal, so dass vom Gipfeltag am meisten Kraft übrig bleibt. Jede Etappe kostet, und ganz oben bringt eine Nacht fast nichts zurück (EICHEN-C).
+    /// ANNAHME: Ein Zelt mehr muss mindestens 5 Energie bringen, und keine Etappe dauert länger als neun Stunden.
+    /// </summary>
+    /// <returns>null, wenn der Gipfeltag überall zu lang wäre.</returns>
+    private List<Geplant>? Angriff(IReadOnlyList<Platzangebot> plaetze, int hier, Func<int, int, double> stunden, Func<int, double> gipfelUndZurueck, Func<int, double> gipfelKraft, Angriffsblick a)
+    {
+        const double jeLager = 5, voll = 95; List<Geplant>? beste = null; double wert = double.NegativeInfinity; var moeglich = Enumerable.Range(hier + 1, plaetze.Count - hier - 1).Where(i => plaetze[i].Sicher && (plaetze[i].Wert >= 2 || plaetze[i].StufeMoeglich) && plaetze[i].Hoehe > plaetze[hier].Hoehe + MindestensHoeher && gipfelUndZurueck(i) >= _gipfelNah).ToArray();
+        void Pruefe(double kraft, int letztes, params int[] lager) { if (gipfelUndZurueck(letztes) > _gipfeltagNotfalls) return; double w = kraft - gipfelKraft(letztes) - jeLager * lager.Length; if (w > wert) { wert = w; int von = hier; beste = lager.Select(p => { var g = new Geplant(p, stunden(von, p), plaetze[p].Wert < 3); von = p; return g; }).ToList(); } }
+        double Danach(double kraft, int von, int bis) { double k = kraft - a.Kostet(von, bis); return k < 20 ? -1 : Math.Min(voll, k + a.Nacht(plaetze[bis].Hoehe)); }
+        Pruefe(voll, hier); foreach (int p in moeglich) { if (stunden(hier, p) > _hoechstens) break; double k = Danach(voll, hier, p); if (k < 0) continue; Pruefe(k, p, p); foreach (int q in moeglich) if (plaetze[q].Hoehe > plaetze[p].Hoehe + MindestensHoeher) { if (stunden(p, q) > _hoechstens) break; double k2 = Danach(k, p, q); if (k2 >= 0) Pruefe(k2, q, p, q); } }
+        return beste;
+    }
+    /// <summary>Was der Planer über den Teil weiß, auf dem das Zelt mitgeht.</summary>
+    /// <param name="FestBis">Bis zu dieser Höhe stehen die Lager vorher.</param>
+    /// <param name="Kostet">Energie von Platz zu Platz mit Zelt und Essen, ohne Fixseile.</param>
+    /// <param name="Nacht">Was eine Nacht samt Nachmittag dort zurückbringt.</param>
+    public sealed record Angriffsblick(double FestBis, Func<int, int, double> Kostet, Func<double, double> Nacht);
+
+    /// <summary>
     /// Geht die Plätze vom Basislager nach oben durch. Platz 0 ist das Basislager, der Gipfel gehört nicht dazu. Gibt die Lager, null wenn es keinen Weg mit Schlafplätzen gibt.
     /// </summary>
     /// <param name="stunden">Wie lange der Langsamste mit halber Last von Platz zu Platz braucht (P96).</param>
@@ -80,12 +99,14 @@ public sealed class Lagerplaner
     /// <param name="anEinemTag">Kommen die Träger mit Last an einem Tag zu diesem Platz und zurück ins Basislager? Danach richtet sich Lager 1, denn dorthin geht jede Last. Ohne Angabe zählt es nicht.</param>
     /// <summary>ANNAHME: Ein Lager weniger als so viele Meter über dem vorigen lohnt sich nicht, dann lieber eines, zu dem die Lasten in zwei Tagen kommen.</summary>
     private const double MindestensHoeher = 250;
-    public List<Geplant>? WaehleLager(IReadOnlyList<Platzangebot> plaetze, Func<int, int, double> stunden, Func<int, double> gipfelUndZurueck, Lagerzahl zahl = Lagerzahl.Normal, Func<int, int, bool>? anEinemTag = null)
+    public List<Geplant>? WaehleLager(IReadOnlyList<Platzangebot> plaetze, Func<int, int, double> stunden, Func<int, double> gipfelUndZurueck, Lagerzahl zahl = Lagerzahl.Normal, Func<int, int, bool>? anEinemTag = null, Func<int, double>? gipfelKraft = null, Angriffsblick? angriff = null)
     {
+        // Reicht von hier die Kraft für Gipfel und Rückweg, mit etwas übrig? Ohne Flasche ist das ganz oben die engere Grenze als die 16 Stunden (EICHEN-C)
+        bool Reicht(int i) => gipfelUndZurueck(i) <= _gipfeltag && (gipfelKraft is null || gipfelKraft(i) <= _gipfelkraft);
         double normal = _abstand[(int)zahl];
         var l = new List<Geplant>();
         int hier = 0;
-        while (gipfelUndZurueck(hier) > _gipfeltag)
+        while (!Reicht(hier))
         {
             // So kurz unter dem Gipfel baut niemand mehr ein Lager. Bringt keins darunter etwas, wird der Gipfeltag eben länger (EICHEN-C)
             bool ZuNah(int i) => gipfelUndZurueck(i) < _gipfelNah;
@@ -109,6 +130,8 @@ public sealed class Lagerplaner
             // Für Lager 1 gilt dieselbe Regel auch bei engen Plätzen, sonst stünde es noch unter dem Eisbruch
             if (tag && gut < 0 && engWeit >= 0 && (eng < 0 || plaetze[eng].Hoehe - plaetze[hier].Hoehe < _reichtNicht * (plaetze[engWeit].Hoehe - plaetze[hier].Hoehe))) eng = engWeit;
             int wahl = gut >= 0 ? gut : eng;
+            // Ab hier nimmt die Gipfelgruppe ihr Zelt mit: Der ganze Angriff zählt, nicht die einzelne Etappe
+            if (angriff is not null && gipfelKraft is not null && l.Count > 0 && (wahl < 0 || plaetze[wahl].Hoehe > angriff.FestBis)) { if (Angriff(plaetze, hier, stunden, gipfelUndZurueck, gipfelKraft, angriff) is not { } oben) return null; l.AddRange(oben); return l; }
             if (wahl < 0) { if (l.Count > 0 && gipfelUndZurueck(hier) <= _gipfeltagNotfalls) break; return null; }
             l.Add(new Geplant(wahl, stunden(hier, wahl), gut < 0));
             hier = wahl;

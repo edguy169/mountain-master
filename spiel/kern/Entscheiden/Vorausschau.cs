@@ -46,13 +46,17 @@ public sealed class Vorausschau
     private readonly Wetter _wetter;
     private readonly string _zone;
     private readonly Entscheidungsregeln _r;
-    private readonly double _spuertAb;          // ab hier ist ein Risiko zu spüren, die unterste Stufe aus P170
 
     public Vorausschau(Unterwegs unterwegs, Koerperregeln koerper, Lagerregeln lager, Entscheidungsregeln r)
     {
         U = unterwegs; K = koerper; L = lager; _g = unterwegs.Rechnung.G; _wetter = unterwegs.Welt.Wetter; _zone = unterwegs.Welt.Zone;
-        _spuertAb = r.KleinsteChance; _r = r;
+        _r = r;
     }
+    /// <summary>
+    /// So viel Sturzgefahr nehmen sie an einer Stelle hin, um schneller zu sein. Unten nur das, was keiner spürt. Ganz oben ist Zeit die größere Gefahr, dort klettert man leichte Stellen frei hinunter, statt jede Seillänge abzuseilen oder zu sichern.
+    /// ANNAHME: Von 7.000 bis 8.000 m steigt es gleichmäßig (EICHEN-C, Zahl in entscheiden_am_berg.json).
+    /// </summary>
+    internal static double SpuertAb(Entscheidungsregeln r, double hoehe) => r.KleinsteChance + (r.ObenHingenommen - r.KleinsteChance) * Math.Clamp((hoehe - 7000) / 1000, 0, 1);
 
     internal static (DateOnly, double) Zeit(DateTime t) => (DateOnly.FromDateTime(t), t.TimeOfDay.TotalHours);
     public Wetterlage Lage(int feld, DateTime t) { var (d, h) = Zeit(t); return U.Rechnung.V.Um(feld, d, h); }
@@ -180,7 +184,7 @@ public sealed class Vorausschau
         var (tag, uhr) = Zeit(wann); int n = seil.Count; var leute = new Geher[n]; for (int i = 0; i < n; i++) leute[i] = seil[i].Geher;
         IReadOnlyList<EigeneKarte>? karten = null; if (seil.All(l => l.Karte is not null)) { var k = new EigeneKarte[n]; for (int i = 0; i < n; i++) k[i] = seil[i].Karte!; karten = k; }
         Aussicht Frag(Vorgehen v) => karten is null ? U.Frage(leute, st, v, tag, uhr, lauf) : U.FrageGemeinsam(leute, st, v, tag, uhr, lauf, karten);
-        var gang = technik == Technik.Schnell ? Gangart.Schnell : Gangart.Normal; Vorgehen? wie = null; Aussicht? b = null; double sturz = 0; bool seilen = false;
+        var gang = technik == Technik.Schnell ? Gangart.Schnell : Gangart.Normal; Vorgehen? wie = null; Aussicht? b = null; double sturz = 0, spuertAb = SpuertAb(_r, _g.Z[st.FeldVon]); bool seilen = false;
         if (!st.Klettern) { wie = new Vorgehen { Abwaerts = abwaerts, Gangart = gang }; b = Frag(wie); if (b.Hindernis != Hindernis.Keins) return null; }
         else if (st.Pendel is { } pendel)
         {
@@ -196,7 +200,7 @@ public sealed class Vorausschau
             {
                 var a = U.FrageNurKlettern(leute, st, v, tag, uhr, lauf); if (a.Hindernis != Hindernis.Keins) return;
                 double r = 0; foreach (var x in a.JeKletterer) r = Math.Max(r, 1 - (1 - x.Sturz) * (1 - x.Fixseil));
-                bool gut = r < _spuertAb, bisher = wie is not null && sturz < _spuertAb;
+                bool gut = r < spuertAb, bisher = wie is not null && sturz < spuertAb;
                 if (wie is null || gut && (!bisher || a.Stunden < zeit) || !gut && !bisher && r < sturz) (wie, b, zeit, sturz) = (v, a, a.Stunden, r);
             }
             if (st.Abseilen && abwaerts && leute.All(l => l.Koerper.KannAbseilen) && Ausstattung.Beste(leute, Teil.Seil) is not null) { }
@@ -206,16 +210,16 @@ public sealed class Vorausschau
             else
             {
                 if (technik != Technik.Gesichert || n < 2) Pruefe(new Vorgehen { Seil = Seilart.OhneSeil, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
-                if (n > 1 && technik != Technik.Gesichert && !(wie is not null && sturz < _spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gleichzeitig, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
-                if (n > 1 && !(wie is not null && sturz < _spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gesichert, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
+                if (n > 1 && technik != Technik.Gesichert && !(wie is not null && sturz < spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gleichzeitig, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
+                if (n > 1 && !(wie is not null && sturz < spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gesichert, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
                 // Den Zweiten zu ziehen kostet 20 Minuten (P45). ANNAHME: Sie tun es, wenn sie dadurch im Mittel schneller oben sind
                 if (wie is { Seil: Seilart.Gesichert } && !abwaerts && n > 1 && b!.AmEnde < 1 - 1e-9 && U.FrageNurKlettern(leute, st, wie with { Ziehen = true }, tag, uhr, lauf) is { Hindernis: Hindernis.Keins } g && g.Stunden * b.AmEnde < b.Stunden * g.AmEnde) (wie, b) = (wie with { Ziehen = true }, g);
             }
-            if (abwaerts && !(wie is not null && sturz < _spuertAb) && Ausstattung.Beste(leute, Teil.Seil) is not null && leute.All(l => l.Koerper.KannAbseilen))
+            if (abwaerts && (st.ZumAbseilen || wie is null) && !(wie is not null && sturz < spuertAb) && Ausstattung.Beste(leute, Teil.Seil) is not null && leute.All(l => l.Koerper.KannAbseilen))
             {
                 // Abseilen, wo man nicht leicht hinunterklettert
                 var (t, _, fehler, _) = U.FrageAbseilen(leute, st, tag, uhr); double f = fehler.Max();
-                if (wie is null || f < _spuertAb || f < sturz)
+                if (wie is null || f < spuertAb || f < sturz)
                 {
                     wie = new Vorgehen { Abwaerts = true }; seilen = true; var d = U.Droht(leute, st, wie, tag, uhr, t, karten);
                     b = new Aussicht(Hindernis.Keins, t, 1, 1, 0, d.Select((x, i) => x with { Sturz = 1 - (1 - x.Sturz) * (1 - fehler[i]), Tot = 1 - (1 - x.Tot) * (1 - fehler[i]) }).ToArray());

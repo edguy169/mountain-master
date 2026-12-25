@@ -32,8 +32,8 @@ public sealed class Bewegungsregeln
     /// <summary>Wievielmal so lang ein Firnhang dauert wie dieselbe Strecke im Fels. Dort tritt man Stufen, hinunter geht man oft einfach (EICHEN-B).</summary>
     public double FirnMal(int eis, bool abwaerts) => eis > _firnBis ? 1 : abwaerts ? _firnHinunter : _firnHinauf;
     private readonly double _flachAb, _flachMin;
-    /// <summary>Auf Firn und Eis bis Wert 4 zählt, wie steil es ist: Die Minuten der Tabelle gelten für einen richtigen Hang. Ist der Grat fast eben, geht man dort und hackt nicht Meter für Meter (EICHEN-C). Hinunter steckt das schon im Firn.</summary>
-    public double FlachMal(int eis, bool abwaerts, double laenge, double hoehe) => eis > _firnBis || abwaerts ? 1 : Math.Clamp(Math.Abs(hoehe) / Math.Max(1, laenge) / _flachAb, _flachMin, 1);
+    /// <summary>Auf Firn und Eis bis Wert 4 zählt, wie steil es ist: Die Minuten der Tabelle gelten für einen richtigen Hang. Ist der Grat fast eben, geht man dort und hackt nicht Meter für Meter (EICHEN-C). Hinunter steckt ein Teil davon schon im Firn.</summary>
+    public double FlachMal(int eis, bool abwaerts, double laenge, double hoehe) => eis > _firnBis ? 1 : Math.Clamp(Math.Abs(hoehe) / Math.Max(1, laenge) / _flachAb, abwaerts ? (1 + _flachMin) / 2 : _flachMin, 1);
     private readonly double _gehenBis, _kletternAb;
     /// <summary>Welcher Teil auf Firn und Eis bis Wert 4 Kraft kostet wie Gehen auf festem Firn. Auf einem mäßig steilen Hang geht man mit Steigeisen, erst wo er richtig steil wird, braucht man die Arme (EICHEN-C).</summary>
     public double GehAnteil(double laenge, double hoehe) => 1 - Math.Clamp((Math.Abs(hoehe) / Math.Max(1, laenge) - _gehenBis) / (_kletternAb - _gehenBis), 0, 1);

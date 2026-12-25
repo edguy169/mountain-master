@@ -7,10 +7,11 @@ public sealed partial class Expedition
 {
     /// <summary>
     /// Bis zu diesem Lager steht alles, bevor es zum Gipfel geht. Darüber stellt die Gipfelgruppe ihr eigenes Zelt auf. Mit Flaschen ist es das letzte Lager, denn die Flaschen muss jemand hinauftragen.
-    /// ANNAHME: Die Grenze ist die Höhe, über der niemand mehr zum Anpassen schläft. Das erste Lager steht immer.
+    /// ANNAHME: Die Grenze ist die Höhe, über der niemand mehr zum Anpassen schläft. Stürzt schon ein Ausgeruhter auf dem Stück darüber ohne Seile hin und zurück in einem von 400 Fällen, bereiten sie auch das noch mit Seilen vor. Das erste Lager steht immer.
     /// </summary>
     public int Fest => FestIn(Plan);
-    private int FestIn(Expeditionsplan p) { int n = p.Hoehen.Length; if (p.Flaschen || n == 0) return n; int f = 1; for (int i = 1; i <= n; i++) if (p.Hoehen[i - 1] <= P.Hoehe.Hoechstens) f = i; return f; }
+    private int FestIn(Expeditionsplan p) { int n = p.Hoehen.Length; if (p.Flaschen || n == 0) return n; int f = 1; for (int i = 1; i <= n; i++) if (p.Hoehen[i - 1] <= P.Hoehe.Hoechstens) f = i; if (f < n) { var b = Berg.Etappe(f, Beginn, false); if ((b.Hin?.Droht[0] ?? 0) + (b.Her?.Droht[0] ?? 0) >= SturzAb) f++; } return f; }
+    private const double SturzAb = .0025;
 
     /// <summary>Was für die Lager darüber gebraucht wird, liegt im letzten festen: ein Zelt für die Gipfelgruppe und Essen für die Tage dort oben und zwei dazu.</summary>
     private Expeditionsplan MitZelten(Expeditionsplan plan)

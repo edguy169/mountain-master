@@ -52,7 +52,7 @@ public sealed partial class Fernblick
             x.Grad = w.Grad; x.Gefroren = w.Gefroren; x.Schlimm = w.Schlimm; x.Sturm = w.Sturm; x.Unsichtig = w.Nebel || w.Niederschlag || w.Sturm; x.Firn = firn && !aper; x.Weich = o.Weich[ri]; x.EisWeich = x.Firn ? x.Weich : w.Grad > 0;
             x.Boden = firn && aper ? Untergrund.Blankeis : fest || firn ? o.Bald[ri] ? Untergrund.Bruchharsch : Untergrund.Fest : eis ? Untergrund.Blankeis : (Untergrund)_grund[f]; x.AufSchnee = firn || eis || _g.Gletscher[f] != 0 || x.Tief > Schneestufe.Keiner || fest;
             x.FelsDazu = (x.Vereist ? 0 : p.Nass * w.Nass) + (x.Fest >= 2 ? p.Bruechig : 0) + (w.Grad < p.GrosseKaelte ? p.KlammeFinger : 0); if (x.Eis == 0 && !x.Vereist) continue;
-            double e = p.EisKalt(w.Grad) + (_duenn[_g.Baustein[f]] ? p.EisDuenn : 0);
+            double e = (x.Firn ? 0 : p.EisKalt(w.Grad)) + (_duenn[_g.Baustein[f]] ? p.EisDuenn : 0);
             if (x.Firn) { if (x.Weich) e += p.SchneeWeich; else if (x.Tief == Schneestufe.Keiner) { if (o.Bald[ri]) e += p.Bruchharsch; else x.Griffig = w.Gefroren; } } else e += (firn ? p.BlankeisStattFirn : 0) + (w.Grad > 0 ? p.EisWeich : 0);
             x.EisDazu = e;
         }

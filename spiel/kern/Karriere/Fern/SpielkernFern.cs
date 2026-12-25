@@ -21,7 +21,7 @@ public sealed partial class Spielkern
         (_entscheidung, _gemuetsregeln, _leiterregeln, _entscheidungAus) = (haupt.Entscheidung, haupt.Gemuetsregeln, haupt.Leiterregeln, Daten); (_notfallregeln, _notfallAus) = (haupt.Notfallregeln, Daten);
         haupt.LadeLeitregeln(); (_umplanen, _erzaehlregeln, _basislager, _expeditionsplaner, _glaube, _leitenAus) = (haupt._umplanen, haupt._erzaehlregeln, haupt._basislager, haupt._expeditionsplaner, haupt._glaube, Daten); (_teamregeln, _teamregelnAus) = (haupt.Teamregeln, Daten);
         (_anlage, _anlageAus) = (haupt.Anlage, Daten);
-        BaueWelt(jahr, saat); Fernblick = new Fernblick(Vorausschau, Entscheidung.R.KleinsteChance); Vorausschau.Schnell = Fernblick;
+        BaueWelt(jahr, saat); Fernblick = new Fernblick(Vorausschau, Entscheidung.R); Vorausschau.Schnell = Fernblick;
     }
     /// <summary>Die schnelle Vorausschau, nur in einem Kern für ein Blatt.</summary>
     public Fernblick? Fernblick { get; }

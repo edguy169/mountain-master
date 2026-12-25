@@ -69,6 +69,8 @@ public sealed class Entscheidungsregeln
     /// <summary>Darunter reicht es für den Rückweg sicher nicht.</summary>
     public double RueckwegSicherNicht { get; }
     /// <summary>Ab dieser Chance ist ein Risiko überhaupt zu spüren.</summary>
+    /// <summary>Über 8.000 m nehmen sie an einer Stelle so viel Sturzgefahr hin, um schneller zu sein.</summary>
+    public double ObenHingenommen { get; }
     public double KleinsteChance => _chance[^1].Ab;
     public double VermisstNachStunden { get; }
 
@@ -103,7 +105,7 @@ public sealed class Entscheidungsregeln
         static (double, double)[] T(JsonElement e) => e.EnumerateArray().Select(x => (x[0].GetDouble(), x[1].GetDouble())).ToArray();
         static double[] Namen(JsonElement e, params string[] n) => n.Select(x => e.GetProperty(x).GetDouble()).ToArray();
         static Dictionary<Wesen, double> Zuege(JsonElement e) => e.EnumerateObject().Where(p => p.Value.ValueKind == JsonValueKind.Number && Wesenszuege.NachName(p.Name) != 0).ToDictionary(p => Wesenszuege.NachName(p.Name), p => p.Value.GetDouble());
-        Grundgefahr = Z(d, "grundgefahr"); JePunktZuSchwer = Z(d, "je_punkt_zu_schwer"); JeFehlversuch = Z(d, "je_fehlversuch"); ZuSchwerAb = Z(d, "zu_schwer_ab"); Nacht = Z(d, "nacht"); VorratKnapp = Z(d, "vorrat_knapp"); WegWeit = Z(d, "weg_weit");
+        ObenHingenommen = Z(d, "oben_hingenommen"); Grundgefahr = Z(d, "grundgefahr"); JePunktZuSchwer = Z(d, "je_punkt_zu_schwer"); JeFehlversuch = Z(d, "je_fehlversuch"); ZuSchwerAb = Z(d, "zu_schwer_ab"); Nacht = Z(d, "nacht"); VorratKnapp = Z(d, "vorrat_knapp"); WegWeit = Z(d, "weg_weit");
         _ziel = Namen(d.GetProperty("ziel"), "training", "normal", "gross", "traum");
         string[] nah = { "fremder", "bekannter", "team", "freund", "eng" };
         _rettung = Namen(d.GetProperty("rettung"), nah); _rettungAbzugNaehe = Namen(d.GetProperty("rettung_abzug_naehe"), nah); _rettungGering = Namen(d.GetProperty("rettung_geringe_aussicht"), nah);

@@ -13,7 +13,7 @@ namespace MountainMaster.Kern.Karriere.Fern;
 public sealed partial class Fernblick
 {
     private readonly Vorausschau _vor; private readonly Unterwegs _u; private readonly Stellenrechnung _s; private readonly Bewegungsregeln _r; private readonly Gelaende _g; private readonly Verhaeltnisse _v; private readonly Gefahrenlage _gef; private readonly Gefahrenregeln _gr; private readonly Koerperregeln _k; private readonly WeltAmBerg _welt;
-    private readonly double _spuertAb, _steilEisen;
+    private readonly double _steilEisen; private readonly Entscheidungsregeln _er;
     private readonly bool[] _kraft, _duenn;
     private readonly byte[] _droht;                          // Bits je Feld, welche Gefahren es dort überhaupt gibt
     private const byte VonOben = 1, Loest = 2, Spalten = 4, Wechte = 8, Blitz = 16;
@@ -23,9 +23,9 @@ public sealed partial class Fernblick
     private readonly (double Tot, double Schwer, double Leicht) _stein; private readonly double _lawTot, _lawTotWand, _lawSchwer;
     private readonly (double Tot, double Schwer)[] _spalte = new (double, double)[8], _spaltePartner = new (double, double)[8];
 
-    public Fernblick(Vorausschau v, double spuertAb)
+    public Fernblick(Vorausschau v, Entscheidungsregeln er)
     {
-        _vor = v; _u = v.U; _s = _u.Rechnung; _r = _s.R; _g = _s.G; _v = _s.V; _gef = _u.Gefahren; _gr = _gef.R; _k = v.K; _welt = _u.Welt; _spuertAb = spuertAb; _steilEisen = _r.Punkte.SteigeisenAb;
+        _vor = v; _u = v.U; _s = _u.Rechnung; _r = _s.R; _g = _s.G; _v = _s.V; _gef = _u.Gefahren; _gr = _gef.R; _k = v.K; _welt = _u.Welt; _er = er; _steilEisen = _r.Punkte.SteigeisenAb;
         LiesFelder(out _stufe, out _richtung, out _steil, out _firn, out _eis, out _grund, out _hang, out _fuerSchnee);
         _kraft = _g.Bausteine.Select(_r.BrauchtKraft).ToArray(); _duenn = _g.Bausteine.Select(_r.DuennesEis).ToArray();
         _droht = new byte[_g.N]; var gipfel = _g.Gipfel.Select(o => _g.Orte[o].Feld).ToHashSet();
@@ -243,7 +243,7 @@ public sealed partial class Fernblick
         bool spurGut = spurDa && Spur(m, tag, uhr); Span<double> ohne = stackalloc double[n]; string? linie = st.Linie;
         for (int i = 0; i < n; i++) { (summe[i], feld[i]) = Summe(k[i], m, l, abwaerts, spurGut, last[i], linie, dunkel); ohne[i] = !spurGut && last[i] <= _r.LastSchwerAb ? summe[i] : Summe(k[i], m, l, abwaerts, false, 0, linie, dunkel).Item1; }
         double v = lauf?.Verfehlt is null ? Verfehlt(k, l[0], dunkel, gang) : 0; bool schon = lauf?.Verfehlt == true;
-        Vorgehen? wahl = null; Klettern? beste = null; double sturz = 0, zeit = double.PositiveInfinity;
+        Vorgehen? wahl = null; Klettern? beste = null; double sturz = 0, zeit = double.PositiveInfinity, spuertAb = Vorausschau.SpuertAb(_er, _g.Z[st.FeldVon]);
 
         bool mitHaken = false; if (technik == Technik.Haken && !abwaerts && fs is not null | HakenOhneEigene(m) && sg is not null && Beste(k, Teil.Trittleitern) is not null && HatFels(m)) { double max = double.NegativeInfinity; for (int i = 0; i < n; i++) max = Math.Max(max, spurGut || last[i] > _r.LastSchwerAb ? ohne[i] : summe[i]); mitHaken = _r.Klappt(max) <= _r.Haken.ErlaubtBis; }
         if (st.Abseilen && abwaerts && k.All(x => x.KannAbseilen) && sg is not null) { }
@@ -257,22 +257,22 @@ public sealed partial class Fernblick
         {
             void Pruefe(Klettern e, Seilart art, ref Vorgehen? wa, ref Klettern? be, ref double zt, ref double stz)
             {
-                if (!e.Geht) return; double r = Schlimmster(e, n); bool gut = r < _spuertAb, bisher = wa is not null && stz < _spuertAb;
+                if (!e.Geht) return; double r = Schlimmster(e, n); bool gut = r < spuertAb, bisher = wa is not null && stz < spuertAb;
                 if (wa is null || gut && (!bisher || e.Stunden < zt) || !gut && !bisher && r < stz) (wa, be, zt, stz) = (Wie(art, abwaerts, gang, nachziehen), e, e.Stunden, r);
             }
             if (technik != Technik.Gesichert || n < 2) { var e = Leer(); Frei(e, Seilart.OhneSeil, k, m, l, tag, uhr, summe, feld, last, abwaerts, gang, lauf, v, schon, spurGut, nach, false, sg, fs, eg); Pruefe(e, Seilart.OhneSeil, ref wahl, ref beste, ref zeit, ref sturz); }
-            if (n > 1 && technik != Technik.Gesichert && !(wahl is not null && sturz < _spuertAb)) { var e = Leer(); Frei(e, Seilart.Gleichzeitig, k, m, l, tag, uhr, summe, feld, last, abwaerts, gang, lauf, v, schon, spurGut, nach, false, sg, fs, eg); Pruefe(e, Seilart.Gleichzeitig, ref wahl, ref beste, ref zeit, ref sturz); }
-            if (n > 1 && !(wahl is not null && sturz < _spuertAb)) { var e = Leer(); Frei(e, Seilart.Gesichert, k, m, l, tag, uhr, summe, feld, last, abwaerts, gang, lauf, v, schon, spurGut, nach, false, sg, fs, eg); Pruefe(e, Seilart.Gesichert, ref wahl, ref beste, ref zeit, ref sturz); }
+            if (n > 1 && technik != Technik.Gesichert && !(wahl is not null && sturz < spuertAb)) { var e = Leer(); Frei(e, Seilart.Gleichzeitig, k, m, l, tag, uhr, summe, feld, last, abwaerts, gang, lauf, v, schon, spurGut, nach, false, sg, fs, eg); Pruefe(e, Seilart.Gleichzeitig, ref wahl, ref beste, ref zeit, ref sturz); }
+            if (n > 1 && !(wahl is not null && sturz < spuertAb)) { var e = Leer(); Frei(e, Seilart.Gesichert, k, m, l, tag, uhr, summe, feld, last, abwaerts, gang, lauf, v, schon, spurGut, nach, false, sg, fs, eg); Pruefe(e, Seilart.Gesichert, ref wahl, ref beste, ref zeit, ref sturz); }
             if (wahl is { Seil: Seilart.Gesichert } && !abwaerts && n > 1 && beste!.AmEnde < 1 - 1e-9)
             {
                 var e = Leer(); Frei(e, Seilart.Gesichert, k, m, l, tag, uhr, summe, feld, last, abwaerts, gang, lauf, v, schon, spurGut, nach, true, sg, fs, eg);
                 if (e.Geht && e.Stunden * beste.AmEnde < beste.Stunden * e.AmEnde) (wahl, beste) = (wahl with { Ziehen = true }, e);
             }
         }
-        if (abwaerts && !(wahl is not null && sturz < _spuertAb) && sg is not null && k.All(x => x.KannAbseilen))
+        if (abwaerts && (st.ZumAbseilen || wahl is null) && !(wahl is not null && sturz < spuertAb) && sg is not null && k.All(x => x.KannAbseilen))
         {
             var (t, fehler) = Abseilen(k, m, l, dunkel, sg); double f = 0; foreach (double x in fehler) f = Math.Max(f, x);
-            if (wahl is null || f < _spuertAb || f < sturz) { wahl = Wie(Seilart.Gesichert, true, Gangart.Normal, false); return Fertig(seil, k, m, l, wahl, true, tag, uhr, t, 0, 0, null, 0, lastEcht, fehler, default); }
+            if (wahl is null || f < spuertAb || f < sturz) { wahl = Wie(Seilart.Gesichert, true, Gangart.Normal, false); return Fertig(seil, k, m, l, wahl, true, tag, uhr, t, 0, 0, null, 0, lastEcht, fehler, default); }
         }
         if (wahl is null) return null;
         // Die anderen gehen am Seil von oben und haben einen Punkt mehr, mit Steigklemmen müssen sie gar nicht klettern

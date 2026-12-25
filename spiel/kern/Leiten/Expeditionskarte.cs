@@ -88,7 +88,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
     /// <summary>So viel vom eigenen Sturz bleibt am Fixseil.</summary>
     public double FixseilSturz { get; init; }
     /// <summary>So gut klettern die, deren Zeiten hier gelten.</summary>
-    public (int Fels, int Eis) Koennen { get; init; }
+    public (int Fels, int Eis, int Hoehe) Koennen { get; init; }
     private Stelle Zurueck(int i) => Hinunter.Stellen[Hinunter.Stellen.Count - 1 - i];
     /// <summary>Wann einer mit gewöhnlicher Reserve losgeht, aus den Gehstunden und denen, die gefroren sein sollten. Ohne geht es um 9 Uhr.</summary>
     public Func<double, double, double>? Aufbruch { get; init; }
@@ -174,15 +174,16 @@ public sealed class Expeditionskarte : IExpeditionsberg
     /// <param name="ausdauer">Vom Langsamsten im Team.</param>
     /// <param name="amGipfel">Vom Langsamsten, der zum Gipfel darf. Hochträger gehen nie mit hinauf.</param>
     /// <param name="sicher">Hält der Leiter dieses Feld für sicher genug zum Schlafen?</param>
+    /// <param name="gipfelKraft">Was der Gipfeltag kostet: Stunden hinauf, davon steil, Stunden hinunter und die Höhe des Lagers. Ohne Flasche.</param>
     /// <param name="traegt">Kommen die Träger auf einer Etappe mit diesen Stunden hinauf und hinunter und zwischen diesen Höhen mit Last an einem Tag hin und zurück?</param>
     private static readonly int[] Gipfeltage = { 24, 31, 38, 45 };
-    public Bergprofil Profil(double ausdauer, DateOnly tag, bool flaschen, Func<int, bool> sicher, Func<int, bool> unbekannt, double? amGipfel = null, Func<double, double, double, double, bool>? traegt = null)
+    public Bergprofil Profil(double ausdauer, DateOnly tag, bool flaschen, Func<int, bool> sicher, Func<int, bool> unbekannt, double? amGipfel = null, Func<double, double, double, double, bool>? traegt = null, Func<double, double, double, double, double>? gipfelKraft = null, Func<Func<int, int, (double Auf, double Steil, double Von, double Bis)>, Lagerplaner.Angriffsblick>? angriff = null)
     {
-        int n = Hinauf.Stellen.Count; _auf = new double[n + 1]; var luft = new double[n + 1]; var frei = new double[n + 1]; var wann = _v.GuteZeit(tag.ToDateTime(new TimeOnly(9, 0)), _g.Z[Hinauf.Stellen[^1].FeldBis]);
+        int n = Hinauf.Stellen.Count; _auf = new double[n + 1]; var luft = new double[n + 1]; var frei = new double[n + 1]; var steilAuf = new double[n + 1]; var wann = _v.GuteZeit(tag.ToDateTime(new TimeOnly(9, 0)), _g.Z[Hinauf.Stellen[^1].FeldBis]);
         // Zum Gipfel geht es erst an einem ordentlichen Tag gegen Ende der Reise, darauf warten sie. Mit dem Wind vom ersten Tag zu rechnen, brächte Lager bis auf den Gipfel (EICHEN-C, ANNAHME: der beste von vier guten Tagen in Woche 4 bis 7)
         var oben = wann; double kurz = double.MaxValue; int ab0 = Math.Max(0, n - Math.Max(5, n / 4));
         foreach (int t in Gipfeltage) { var d0 = _v.GuteZeit(tag.AddDays(t).ToDateTime(new TimeOnly(9, 0)), _g.Z[Hinauf.Stellen[^1].FeldBis]); double h = 0; for (int i = ab0; i < n; i++) h += Zeit(_wer, Hinauf.Stellen[i], d0, false, false, out _); if (h < kurz) (kurz, oben) = (h, d0); }
-        for (int i = n - 1; i >= 0; i--) { _auf[i] = _auf[i + 1] + Zeit(_wer, Hinauf.Stellen[i], wann, false, true, out _); double h = Zeit(_wer, Hinauf.Stellen[i], oben, false, false, out _); luft[i] = luft[i + 1] + (flaschen ? Zeit(_mitLuft, Hinauf.Stellen[i], oben, false, false, out _) : h); frei[i] = frei[i + 1] + Zeit(_wer, Hinunter.Stellen[n - 1 - i], oben, true, false, out _); }
+        for (int i = n - 1; i >= 0; i--) { _auf[i] = _auf[i + 1] + Zeit(_wer, Hinauf.Stellen[i], wann, false, true, out _); double h = Zeit(_wer, Hinauf.Stellen[i], oben, false, false, out _); luft[i] = luft[i + 1] + (flaschen ? Zeit(_mitLuft, Hinauf.Stellen[i], oben, false, false, out _) : h); steilAuf[i] = steilAuf[i + 1] + (Hinauf.Stellen[i].Klettern ? h * (1 - _v.U.Rechnung.GehAnteil(Hinauf.Stellen[i])) : 0); frei[i] = frei[i + 1] + Zeit(_wer, Hinunter.Stellen[n - 1 - i], oben, true, false, out _); }
         double langsam = 400 / (150 + 50 * Math.Max(1, ausdauer)); var stelle = new List<int> { 0 }; var pl = new List<Platzangebot>(); bool steil = false; var (d, uhr) = Vorausschau.Zeit(wann); pl.Add(new(Hinauf.Stellen[0].FeldVon, _g.Z[Hinauf.Stellen[0].FeldVon], 3, true));
         for (int i = 1; i < n; i++)
         {
@@ -193,7 +194,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
         // Von einem Platz zum anderen, Stunden hinauf und hinunter an den Fixseilen
         bool AnEinemTag(int von, int platz) { double auf = _auf[stelle[von]] - _auf[stelle[platz]], ab = 0; for (int i = stelle[von]; i < stelle[platz]; i++) ab += Zeit(_wer, Zurueck(i), wann, true, true, out _); return traegt!(auf, ab, _g.Z[Hinauf.Stellen[stelle[von]].FeldVon], _g.Z[Hinauf.Stellen[stelle[platz]].FeldVon]); }
         int hart = 0; for (int i = 1; i < n; i++) if (Hinauf.Stellen[i].Wert > Hinauf.Stellen[hart].Wert) hart = i;
-        return new Bergprofil(pl, (a, b) => (_auf[stelle[a]] - _auf[stelle[b]]) * langsam * 1.17, (a, b) => _auf[stelle[a]] - _auf[stelle[b]], a => (luft[stelle[a]] + frei[stelle[a]]) * (amGipfel is { } ag ? 400 / (150 + 50 * Math.Max(1, ag)) : langsam), schwer >= 3 || grau ? Gipfelgelaende.SteilOderUnbekannt : grat ? Gipfelgelaende.GratUndFirn : Gipfelgelaende.LeichterSchnee, _g.Fels[Hinauf.Stellen[hart].FeldVon] == 0, traegt is null ? null : AnEinemTag);
+        return new Bergprofil(pl, (a, b) => (_auf[stelle[a]] - _auf[stelle[b]]) * langsam * 1.17, (a, b) => _auf[stelle[a]] - _auf[stelle[b]], a => (luft[stelle[a]] + frei[stelle[a]]) * (amGipfel is { } ag ? 400 / (150 + 50 * Math.Max(1, ag)) : langsam), schwer >= 3 || grau ? Gipfelgelaende.SteilOderUnbekannt : grat ? Gipfelgelaende.GratUndFirn : Gipfelgelaende.LeichterSchnee, _g.Fels[Hinauf.Stellen[hart].FeldVon] == 0, traegt is null ? null : AnEinemTag, gipfelKraft is null || flaschen ? null : a => gipfelKraft(luft[stelle[a]], steilAuf[stelle[a]], frei[stelle[a]], _g.Z[Hinauf.Stellen[stelle[a]].FeldVon]), flaschen ? null : angriff?.Invoke((a, b) => (luft[stelle[a]] - luft[stelle[b]], steilAuf[stelle[a]] - steilAuf[stelle[b]], _g.Z[Hinauf.Stellen[stelle[a]].FeldVon], _g.Z[Hinauf.Stellen[stelle[b]].FeldVon])));
     }
     /// <summary>Zu jedem Platz aus <see cref="Profil"/> die Stelle auf der Linie.</summary>
     public int[] Stellen { get; private set; } = Array.Empty<int>();

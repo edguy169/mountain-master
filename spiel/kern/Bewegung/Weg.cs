@@ -26,6 +26,8 @@ public sealed class Stelle
     public string? Linie { get; init; }
     /// <summary>Hier wird im Abstieg üblicherweise abgeseilt.</summary>
     public bool Abseilen { get; init; }
+    /// <summary>Ist es steil genug zum Abseilen? ANNAHME: ab 45 Höhenmetern auf 100 m Weg. Auf einem fast ebenen Grat rutscht kein Seil, dort klettert oder geht man (EICHEN-C).</summary>
+    public bool ZumAbseilen => Abseilen || Math.Abs(Hoehenmeter) >= .45 * LaengeM;
     /// <summary>Minuten für einen Bergsteiger mit 5, gleich für alle. Danach werden nur Etappen eingeteilt.</summary>
     public required double Minuten { get; init; }
     /// <summary>So viele Stunden kostet es hier, die Fixseile erst zu legen, wenn eine Expedition heute an diesem Stück arbeitet (P98). Sonst 0.</summary>
