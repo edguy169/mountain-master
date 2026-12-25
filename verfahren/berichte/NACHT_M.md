@@ -18,3 +18,15 @@ Eine Zeile je Karte, laufend ergänzt.
 
 - `bau.py`, `routen_felder`: Ein Doppeleintrag (`gleich_wie`) ganz ohne Wegpunkte bricht den Bau ab, sobald die Karte in Einheiten geteilt ist. Umgangen, indem der Doppeleintrag in der Konfig unter `wegpunkte_neu` die Punkte der echten Route bekommt. Vorschlag: im Programm den Gipfel des Bergs nehmen, wenn Wegpunkte fehlen.
 - `offen.md` nennt bei NASA-Höhen immer 100 %, auch wo Lücken mit Copernicus gefüllt sind. Der echte Anteil steht in `laden_hoehen.log`.
+
+## Stand und offen
+
+Alle zwölf Karten der Liste sind im Kartenprojekt. Die Zeilen zu 134.2 Hispar, 145.1 Kishtwar und 2.5 Rimo I stehen in `NACHT_W17.md`.
+
+**Später nachsehen**
+
+- **Nachbarn eintragen.** In den fertigen Karten 2.1, 2.3 und 2.5 steht noch nicht, welche Felder der neuen Nachbarn (2.3 und 2.4) angrenzen. In den neuen Karten steht es. Vorschlag: zum Schluss für alle Nachbarn einmal `nachbar.py eintragen` laufen lassen.
+- **Ultar Sar (138.1).** Die Recherche setzte ihn auf den Bojohagur Duanasir. Gebaut ist der Südostgipfel nach OpenStreetMap, dort enden auch Südgrat und Südostpfeiler.
+- **Passu Sar (138.1).** Copernicus zeigt dort 7.577 m. Gebaut sind 7.476 m wie in der Liste.
+- **K7 West (2.3).** Er ist im Gelände 230 m niedriger als in der Recherche und wurde nicht angehoben.
+- **Basislager** am Indrasan (Malana) und am Hanuman Tibba (Manalsu) stehen am Kartenrand, die echten liegen 600 bis 1.000 m tiefer außerhalb.
