@@ -228,7 +228,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [ ] 186.1 Hell’s Gate, Felsen
 - [ ] 257.1 Ndoto Mountains, 113 km²
 - [x] 97.1 Mount Kenya, 134 km²
-- [ ] 98.1 Drakensberg, Mont-aux-Sources, 113 km², Gipfel weit weg: Mont-aux-Sources 1,9 km
+- [x] 98.1 Drakensberg, Mont-aux-Sources, 113 km², Gipfel weit weg: Mont-aux-Sources 1,9 km
 - [ ] 99.1 Drakensberg, Giant's Castle, 382 km²
 - [ ] 100.1 Drakensberg, Champagne Castle, 113 km²
 - [x] 237.1 Rwenzori, 283 km², Gipfel weit weg: Mount Baker 2,7 km

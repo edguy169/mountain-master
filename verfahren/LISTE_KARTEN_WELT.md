@@ -338,7 +338,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | | Karte | Ziele | km² | Höhen |
 |---|---|---|---|---|
 | [x] | 97.1 Mount Kenya | 4 | 134 | Copernicus 30 m |
-| [ ] | 98.1 Drakensberg, Mont-aux-Sources | 1 | 113 | Copernicus 30 m |
+| [x] | 98.1 Drakensberg, Mont-aux-Sources | 1 | 113 | Copernicus 30 m |
 | [ ] | 99.1 Drakensberg, Giant's Castle | 2 | 382 | Copernicus 30 m |
 | [ ] | 100.1 Drakensberg, Champagne Castle | 1 | 113 | Copernicus 30 m |
 | [x] | 237.1 Rwenzori | 7 | 283 | Copernicus 30 m |
