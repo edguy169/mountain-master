@@ -319,7 +319,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 16.1 Berchtesgadener Alpen, 372 km²
 - [x] 20.1 Dachstein, 238 km²
 - [x] 21.1 Gesäuse und Hochschwab, Planspitze, 130 km²
-- [ ] 26.1 Alpstein, 189 km²
+- [x] 26.1 Alpstein, 189 km²
 - [ ] 28.1 Vercors und Chartreuse, Grand Veymont, 157 km²
 - [ ] 29.1 Vercors und Chartreuse, Dent de Crolles, 113 km²
 - [ ] 32.1 Grigna und Resegone, 255 km²
