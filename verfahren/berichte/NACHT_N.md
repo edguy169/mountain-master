@@ -49,7 +49,7 @@ Am Namcha Barwa (292.1) stimmt die Lage, aber Copernicus ist am Gipfel über 1.0
 
 ## Annahmen je Karte
 
-- Agenten laufen mit Fable 5.2, dem stärksten Modell, das hier zur Wahl steht.
+- Agenten liefen mit Fable 5.2, dem stärksten Modell. Um 02:09 Uhr war dessen Wochenlimit aufgebraucht (bis 31.12., 8 Uhr). 288.1, 106.1, 261.1 und 262.1 macht deshalb ein neuer Agent mit Opus 5.6.
 
 - 107.1: Lagen fertig, wartet auf die NASA-Höhen. 8 von rund 20 Punkten gesetzt (Lager 1 Meola lag 340 m daneben, Zustieg lief über einen Bergsporn). Fuß des Westsporns nur aus den Höhen abgelesen.
 - 297.1: Kalk, Baumgrenze 4.000, Schneegrenze 4.900. Grenze von Hand, sie quert den Kamm an zwei Scharten, weil die Kette weiterläuft. Die Ostwand ist in den 30-m-Höhen zu sanft, der Gipfel ist 153 m gehoben. Kleine Zacken von rund 100 m auf dem flachen Gletscher.
