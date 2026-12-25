@@ -22,7 +22,7 @@ public static class TeamsMiteinanderTests
         for (int i = 0; i < 10; i++)
         {
             k.Wuerfel.Seed($"zusammen|{i}"); k.BaueWelt(1966, 9 + i); var tag = GuterTag(k, Juli.AddDays(i)); var x = k.BeginneMitAnderen(tag, false); var a = Leute(k, 2, 6, Neutral); var b = Leute(k, 2, 7, Neutral); var ta = k.LegeTeamAn(a, Mittellegi, tag, beginn: Um(tag, 3)); var tb = k.LegeTeamAn(b, Mittellegi, tag, beginn: Um(tag, 3.05)); MoegenSich(k, a, b, 85);
-            bool f = false, l = false; int hoechstens = 0; x.NachSchritt = (_, _) => { foreach (var v in x.Zusammen) { f |= v.Fest; l |= !v.Fest; if (v.Fest) { hoechstens = Math.Max(hoechstens, v.A.Leute.Count); Ist.Wahr(v.B.Leute.Count == 0 && v.B.Stand == Gruppenstand.BeiAnderen, "wer mitgeht, steht nur an einer Stelle"); } } };
+            bool f = false, l = false; int hoechstens = 0; x.NachSchritt = (_, _) => { foreach (var v in x.Zusammen.Where(v => !v.Hilft)) { f |= v.Fest; l |= !v.Fest; if (v.Fest) { hoechstens = Math.Max(hoechstens, v.A.Leute.Count); Ist.Wahr(v.B.Leute.Count == 0 && v.B.Stand == Gruppenstand.BeiAnderen, "wer mitgeht, steht nur an einer Stelle"); } } };
             Bis(k, Um(tag, 24 * 6)); if (f) { fest++; Ist.Gleich(4, hoechstens, "alle vier an einem Seil"); } if (l) lose++; if (f || l) zusammen++; if (x.Zusammen.Count == 0 && (f || l)) getrennt++;
             Ist.Folge(a.Order().ToArray(), ta.Leute.Select(m => m.Nummer).Order().ToArray(), "danach ist jeder wieder bei seinem Team"); Ist.Folge(b.Order().ToArray(), tb.Leute.Select(m => m.Nummer).Order().ToArray(), "danach ist jeder wieder bei seinem Team");
             // Wer mit den anderen oben war, hat den Gipfel auch in seinem eigenen Verlauf

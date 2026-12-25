@@ -24,7 +24,7 @@ public sealed class Zielregeln
     public Reiseregeln Reisen { get; }
     public Gefahrenregeln Gefahren { get; }
     private readonly Bergverzeichnis _berge; private readonly Wetter _wetter; private readonly Vorhersage _vorhersage;
-    private readonly Dictionary<string, int[]> _prozent = new(StringComparer.Ordinal); private readonly int _gutAb;
+    private readonly Dictionary<string, int[]> _prozent = new(StringComparer.Ordinal), _vonHand = new(StringComparer.Ordinal); private readonly int _gutAb;
     private readonly Dictionary<int, List<Berginfo>> _jeGebirge; private readonly Dictionary<int, List<JsonElement>> _lager = new();
     private readonly Dictionary<string, Kartenstueck> _stueck = new(StringComparer.Ordinal), _stueckAn = new(StringComparer.Ordinal);
     private readonly (Unsicherheit Stufe, HashSet<int>? Gebirge, HashSet<int>? NichtGebirge, string? Land, string[] Nicht, int Von, int Bis)[] _unsicher;
@@ -40,6 +40,7 @@ public sealed class Zielregeln
         var d = r.Daten; _berge = r.Berge; Reisen = new Reiseregeln(d); _wetter = Wetter.Aus(d, 1); _vorhersage = new Vorhersage(_wetter, d["werte_nach_jahr"]);
         _jeGebirge = _berge.Alle.GroupBy(b => b.Gebiet).ToDictionary(g => g.Key, g => g.ToList());
         var z = d["reisezeit"]; _gutAb = z.GetProperty("gut_ab").GetInt32();
+        foreach (var k in z.GetProperty("von_hand").GetProperty("zonen").EnumerateObject()) _vonHand[k.Name] = Jahreswerte.Ganze(k.Value);
         foreach (var k in z.GetProperty("klima").EnumerateObject()) { var p = Jahreswerte.Ganze(k.Value.GetProperty("prozent_je_monat")); foreach (var x in k.Value.GetProperty("zonen").EnumerateArray()) _prozent[x.GetString()!] = p; }
         foreach (var b in d["anmarsch"].GetProperty("basislager").EnumerateArray()) { int nr = b.GetProperty("massiv").GetInt32(); if (!_lager.TryGetValue(nr, out var l)) _lager[nr] = l = new(); l.Add(b); }
         foreach (var g in d["karten"].GetProperty("gebiete").EnumerateArray()) foreach (var s in g.GetProperty("stuecke").EnumerateArray())
@@ -76,7 +77,10 @@ public sealed class Zielregeln
         string zone = Zone(id); double hoehe = _berge[id].Hoehe is > 0 and var h ? h : _wetter.Zone(zone).Boden?.Hoehen[0] ?? 500; var p = (_prozent.TryGetValue(zone, out var fertig) ? fertig.Select(x => (double)x) : AusWetter(zone)).ToArray();
         for (int m = 1; m <= 12; m++) if (_wetter.Monatsmittel(zone, hoehe, m) + _heissDazu > _hitze) p[m - 1] = 0;
         double best = p.Max(); if (best <= 0) { int kuehl = Enumerable.Range(1, 12).MinBy(m => _wetter.Monatsmittel(zone, hoehe, m)); p[kuehl - 1] = best = 100; }
-        var w = p.Select(x => (int)Math.Round(x / best * 100)).ToArray(); return (w, Enumerable.Range(1, 12).Where(m => w[m - 1] >= _gutAb).ToArray());
+        var w = p.Select(x => (int)Math.Round(x / best * 100)).ToArray();
+        // In heißen Felsgebieten sind Frühjahr und Herbst besser als der Sommer, das gibt die Formel nicht her
+        if (_vonHand.TryGetValue(zone, out var hand)) for (int m = 1; m <= 12; m++) w[m - 1] = hand.Contains(m) ? 100 : Math.Min(w[m - 1], _gutAb - 10);
+        return (w, Enumerable.Range(1, 12).Where(m => w[m - 1] >= _gutAb).ToArray());
     });
     /// <summary>Wärme von 0 bei -40 Grad bis 1 bei 15 Grad im Mittel auf 3.000 m. ANNAHME, das Konzept nennt für die 1,05 minus Kälte keine Grade.</summary>
     private IEnumerable<double> AusWetter(string zone) { var z = _wetter.Zone(zone); return Enumerable.Range(1, 12).Select(m => z.FensterTage[m - 1] * Math.Clamp((_wetter.Monatsmittel(zone, 1000, m) + 25) / 40, .05, 1.05)); }

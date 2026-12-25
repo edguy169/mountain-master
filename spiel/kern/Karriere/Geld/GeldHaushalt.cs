@@ -80,7 +80,7 @@ public sealed partial class Geldthema
         int kinder = K.Beziehungen.Kinder(ich);
         bool partner = K.Beziehungen.HatPartner(ich);
         Buche(ich, (int)Math.Round(Partnerlohn(ich)), nameof(Einnahme.Familie));
-        Buche(ich, (int)Math.Round(FixumImMonat(ich)), nameof(Einnahme.Firma));
+        foreach (var v in VertraegeVon(ich)) Buche(ich, (int)Math.Round(v.Fixum / 12.0), R.Gib(v.Geber).Art == "firma" ? nameof(Einnahme.Firma) : nameof(Einnahme.Foerderer));
         // Erst die Raten, solange Geld da ist, denn die Bank wartet nicht
         ZahleRaten(ich, g);
         Buche(ich, -(int)Math.Round(Wohnkosten(g, land)), nameof(Zahlgrund.Wohnen));

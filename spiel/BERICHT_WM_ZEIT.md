@@ -108,3 +108,7 @@ Siebzehn neue Prüfungen in `spiel/kern.tests/Karriere/Zeit/`, alle grün, auch 
 Die Vorlage `karten_probe.py` ist rot, schon ohne meine Änderungen. Seit die Karten fertig sind, liegen drei Paare von Gebieten näher als 30 km. Das Spiel stört das nicht, es steht als Anfrage in der Liste.
 
 Zum Nachrechnen in `spiel/kern.tests`: `dotnet run -c Release -- zeit --bis 1973` für die Probe, `-- zeit --tempo` für die Messung.
+
+## Abnahme (Betreuer, 25.12.2026)
+
+Angenommen, die Fragen 1 bis 11 gelten wie vorgeschlagen. Zu 12: Für zwölf heiße Felsgebiete und Wüsten stehen die guten Monate jetzt von Hand in `daten/reisezeit.json` (`von_hand`), Yosemite hat April bis Juni, September und Oktober. Die zwei Dinge, die nicht fertig werden konnten, macht FIX-9 nach dem Eichen (`spiel/AUFTRAG_FIX.md`).

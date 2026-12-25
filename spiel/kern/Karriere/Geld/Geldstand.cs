@@ -95,7 +95,7 @@ internal sealed partial class Geldstand
         Tag("krank", KrankBezahltBis);
         if (KletterNeu != 0 || KletterJahr != 0 || ProfiJahre != 0) o["kletter"] = new JsonArray(KletterNeu, KletterJahr, ProfiJahre);
         if (Gefuehrt != 0) o["gefuehrt"] = Gefuehrt;
-        SchreibeHaushalt(o); SchreibeAusruestung(o);
+        SchreibeHaushalt(o); SchreibeAusruestung(o); SchreibeRuf(o);
         return o;
     }
 
@@ -117,7 +117,7 @@ internal sealed partial class Geldstand
         if (o["urlaub"] is JsonArray u) for (int i = 0; i < u.Count; i += 2) g.UrlaubWeg[u[i]!.GetValue<int>()] = u[i + 1]!.GetValue<int>();
         if (o["fehlt"] is JsonArray f) for (int i = 0; i < f.Count; i += 2) g.Fehlt.Add((DateOnly.FromDayNumber(f[i]!.GetValue<int>()), f[i + 1]!.GetValue<int>()));
         if (o["kletter"] is { } kl) (g.KletterNeu, g.KletterJahr, g.ProfiJahre) = (kl[0]!.GetValue<int>(), kl[1]!.GetValue<int>(), kl[2]!.GetValue<int>());
-        g.LiesHaushalt(o); g.LiesAusruestung(o);
+        g.LiesHaushalt(o); g.LiesAusruestung(o); g.LiesRuf(o);
         return g;
     }
 

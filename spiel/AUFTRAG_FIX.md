@@ -145,3 +145,12 @@ S4b arbeitet gleichzeitig an den Seiten für die Abenteuer (`kern/Seiten`, `spie
 # FIX-8, Nachtrag (S4c, freigegeben am 25.12.2026, 16:10 Uhr)
 
 1. **Dauer im Bericht und Uhrzeit am Morgen.** `ganze-karten --nur fontainebleau`, `peak_district`, `pfaelzer`: Für einen 5 m hohen Block stehen 11 Tage 21 Stunden im Bericht, oben sind sie am 13. Mai um 4 Uhr früh. Auf allen Karten kommen 12 bis 15 Tage ab dem 1. Mai heraus. Nachsehen, ob nur die Probe so lange unten wartet (`WarteUnten`, `Warten`) und ob danach die Uhr auf Mitternacht statt auf die Zeit zum Aufbrechen steht (spätestens 7 Uhr, P-Regel Aufbruch). Die Dauer im Bericht soll die Tour zählen, Warten und Erkunden unten getrennt nennen.
+
+# FIX-9, Welt und Berg verbinden (vorbereitet, noch nicht freigegeben)
+
+Kommt nach EICHEN-B und vor RED 3, weil es Regeln am Berg betrifft. Zeilen in `spiel/WM_ANFRAGEN.md`.
+
+1. **Geschichte dieser Welt (3, 12, 18).** Auf der Karte des Spielers gelten in der Karriere die Routen, Namen und Rekorde dieser Welt, nicht die der echten Geschichte. Bei einer einzelnen Tour bleibt alles, wie es ist. Gilt auch nach dem Laden.
+2. **Lernen auf Expeditionen (17).** Wer eine Expedition mit dem Spieler macht, lernt dabei dasselbe wie auf einer fernen.
+3. **Ferne Touren (24).** Eine laufende Fahrt abbrechen können, Lawinen holen auch fern Seile und Lager, und viele neue Berge in einer Woche rechnen schneller (heute rund 2 Sekunden bei 300 Fahrten, Ziel 0,5).
+4. **Saison der anderen Teams.** `Teamregeln.Saison` nimmt die von Hand gesetzten Monate aus `daten/reisezeit.json` (`von_hand`) ebenfalls.

@@ -23,7 +23,7 @@ public sealed partial class Geldthema
             foreach (int w in m.Fahrt.Leute.ToArray()) Zurueck(m.Fahrt, w);
             if (_kassen.TryGetValue(m.Fahrt.Nr, out var k)) { TopfZurueck(m.Fahrt, k, m.Grund); _kassen.Remove(m.Fahrt.Nr); }
         });
-        Auf<FahrtBeginnt>(m => { if (_kassen.TryGetValue(m.Fahrt.Nr, out var k)) foreach (int w in m.Fahrt.Leute) if (_geld.Finde(w) is { } g && !k.Gezahlt.ContainsKey(w)) Zahlt(m.Fahrt, k, w, g, Teile(m.Fahrt, k)); });
+        Auf<FahrtBeginnt>(m => { if (!_kassen.TryGetValue(m.Fahrt.Nr, out var k)) return; if (SchonBezahlt(m.Fahrt, k)) return; FuelleVertraege(m.Fahrt, k); foreach (int w in m.Fahrt.Leute) if (_geld.Finde(w) is { } g && !k.Gezahlt.ContainsKey(w)) Zahlt(m.Fahrt, k, w, g, Teile(m.Fahrt, k)); });
         Auf<FahrtVorbei>(m =>
         {
             if (!_kassen.Remove(m.Fahrt.Nr, out var k)) return;
@@ -118,13 +118,36 @@ public sealed partial class Geldthema
         var r = K.Zeit.Reise(wer, ziel, abreise);
         int lohn = Berechne(wer, _geld[wer], abreise, abreise.AddDays(r.TageHin + bergtage + r.TageZurueck - 1)).Verlust;
         int braucht = Kosten(wer, ziel, art, leute, abreise, bergtage).Summe / Math.Max(1, leute) + r.Kosten + FehlendeAusruestung(wer, ziel, art) + lohn;
-        return Aufbringen(wer, ziel, art) + VertragsbeitragFuer(wer, ziel) >= braucht;
+        int da = Aufbringen(wer, ziel, art) + VertragsbeitragFuer(wer, ziel, abreise.Year);
+        return da >= braucht || art == Fahrtart.Expedition && !IstSpieler(wer) && da + Hoffnung(wer, ziel, braucht * leute, leute, abreise) / Math.Max(1, leute) >= braucht;
+    }
+
+    /// <summary>
+    /// Expeditionen, die schon vor 1963 bezahlt waren (P230), kosten niemanden mehr etwas, auch die Reise nicht.
+    /// ANNAHME: Das gilt auch für die, die am 1. Januar schon am Berg oder zur Erkundung unterwegs waren. Nur wo der Antrag noch läuft, muss das Geld erst zusammenkommen.
+    /// </summary>
+    private bool SchonBezahlt(Fahrt f, Fahrtkasse k)
+    {
+        if (K.Leute.Startexpedition(f.Nr) is not { Stand: "am_berg" or "bezahlt" or "erkundung" }) return false;
+        if (!k.Topf.Any(z => z.Geber == "start"))
+        {
+            int reise = f.Leute.Sum(w => K.Zeit.Reise(w, f.Ziel, f.Abreise).Kosten);
+            k.Topf.Add(new Zuschuss { Geber = "start", Betrag = reise, Rest = reise });
+        }
+        foreach (int w in f.Leute)
+        {
+            if (_geld.Finde(w) is not { } g || !k.Gezahlt.TryAdd(w, (0, 0))) continue;
+            foreach (string t in Braucht(w, f.Ziel, f.Route, f.Art)) if (Bestes(g, t) is null && R.Ausruestung.Teil(t).Modelle.LastOrDefault(m => m.GibtEs(K.Heute.Year)) is { } neu) Bekommt(g, neu.Id, 0, true, false);
+        }
+        return k.Bezahlt = true;
     }
 
     /// <summary>Der Tag, an dem das Geld da sein muss. Wer nicht zahlen kann, fährt nicht mit, und die anderen rechnen neu.</summary>
     private void MussStehen(Fahrt f, bool letzte)
     {
         if (!_kassen.TryGetValue(f.Nr, out var k)) return;
+        if (SchonBezahlt(f, k)) return;
+        FuelleVertraege(f, k);
         while (f.Stand == Fahrtstand.Geplant)
         {
             var teile = Teile(f, k);
@@ -132,7 +155,7 @@ public sealed partial class Geldthema
             foreach (int w in f.Leute)
             {
                 if (k.Gezahlt.ContainsKey(w) || ImKader(w)) continue;
-                int r = K.Zeit.Reise(w, f.Ziel, f.Abreise).Kosten, braucht = teile[w] + r - k.TopfFuer(w);
+                int r = K.Zeit.Reise(w, f.Ziel, f.Abreise).Kosten, braucht = teile[w] + r - k.NurFuer(w);
                 // Der verlorene Lohn zählt genauso wie Reise und Träger (P218)
                 foreach (var x in _geld[w].Frei) if (x.Fahrt == f.Nr && !IstSpieler(w)) braucht += x.Verlust;
                 if (braucht > 0 && Aufbringen(w, f.Ziel, f.Art) is var da && da < braucht) { (wer, fehlt) = (w, braucht - da); break; }
@@ -160,7 +183,7 @@ public sealed partial class Geldthema
         {
             var kosten = Kosten(f, k);
             int reise = K.Zeit.Reise(wer, f.Ziel, f.Abreise).Kosten, verlust = g.Frei.Where(x => x.Fahrt == f.Nr && !x.Bezahlt).Sum(x => x.Verlust);
-            int ausVertrag = Math.Min(m, k.Topf.Where(z => z.Wer == wer).Sum(z => z.Rest));
+            int ausVertrag = Math.Min(m, k.NurFuer(wer));
             if (ausVertrag > 0) k.Nimm(wer, ausVertrag);
             // Erst Erspartes, dann der Kredit (P251)
             int fehlt = m - ausVertrag + reise + verlust - Konto(wer);
@@ -171,10 +194,10 @@ public sealed partial class Geldthema
             else Buche(wer, -eigen, nameof(Zahlgrund.Traeger));
             k.Gezahlt[wer] = (eigen, (int)Math.Round(eigen * weg));
             if (SichertSichAb(Wer(wer)) && !IstSpieler(wer)) { var (fels, eis) = Schwerste(f.Ziel, f.Route); Versichere(wer, f.Nr, Math.Max(fels, eis), f.Leute.Count == 1, false); }
-            // Den Teil, den Geldgeber zahlen, nimmt sich die Kasse am Ende aus dem Topf
-            if (wer == f.Leiter) k.Nimm(0, Math.Max(0, kosten.Summe - teile.Values.Sum()));
         }
         else k.Gezahlt[wer] = (0, 0);
+        // Den Teil, den Geldgeber zahlen, nimmt sich die Kasse aus dem Topf
+        if (wer == f.Leiter) k.Nimm(0, Math.Max(0, Kosten(f, k).Summe - teile.Values.Sum()));
         if (!IstSpieler(wer)) Ruestet(wer, g, f);
     }
 

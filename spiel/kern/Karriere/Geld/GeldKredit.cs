@@ -128,6 +128,7 @@ public sealed partial class Geldthema
         int rettungen = RettungenZuletzt(g);
         if (ohneSeil && allein) return Nein(Versicherungsnein.OhneSeil);
         if (rettungen >= R.D.GetProperty("rettung").GetProperty("schluss_nach").GetInt32()) return Nein(Versicherungsnein.ZuVieleRettungen);
+        if (K.Zeit.Sicherheit(ziel, tag) == Unsicherheit.Krieg) return Nein(Versicherungsnein.Kriegsgebiet);      // Anfrage 20
         if (Hilfe(b, tag.Year) == Rettungsstufe.Niemand) return Nein(Versicherungsnein.NiemandKommt);
         if (risiko > v.GetProperty("grenze_risiko").GetDouble()) return Nein(Versicherungsnein.ZuGefaehrlich);
         double preis = v.GetProperty("grundpreis_m_je_person_und_monat").GetDouble() * risiko * R.Ortsfaktor(b.Gebiet) * Math.Pow(1 + R.D.GetProperty("rettung").GetProperty("aufschlag_je_rettung").GetDouble(), rettungen);
@@ -159,7 +160,7 @@ public sealed partial class Geldthema
             var g = _geld[w];
             int teil = (int)Math.Round(kosten / (double)leute.Length);
             if (alpen && g.Alpenverein && g.AlpenvereinJahr != K.Heute.Year) { g.AlpenvereinJahr = K.Heute.Year; continue; }      // eine im Jahr, egal was man geklettert ist
-            if (!geschwindelt && K.Fahrten.Laufende(w) is { } f && g.Versichert.Contains(f.Nr))
+            if (!geschwindelt && K.Zeit.Sicherheit(ziel, K.Heute) != Unsicherheit.Krieg && K.Fahrten.Laufende(w) is { } f && g.Versichert.Contains(f.Nr))
             {
                 g.Rettungen.RemoveAll(t => t <= K.Heute.AddYears(-5));
                 g.Rettungen.Add(K.Heute);

@@ -47,6 +47,7 @@ public sealed partial class Geldthema : Thema, IGeld
         ErsterBeruf(p, g);
         var (von, bis) = R.Erspartes(R.Staatsland(Land(p.Nummer), K.Heute.Year) ? Berufe.Staat : g.Beruf);
         g.Stand = (int)Wuerfel.RandInt(von, bis);
+        foreach (var t in K.Leute.Vorgeschichte(p.Nummer)) g.WarSchwer = Math.Max(g.WarSchwer, t.Stufe);
         KommtHaushalt(p, g);
         KommtAusruestung(p, g);
         MerkeStufe(p.Nummer, g);

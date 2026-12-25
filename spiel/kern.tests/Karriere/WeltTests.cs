@@ -102,6 +102,8 @@ public static class WeltTests
         _ = (k.Zeit.GuteMonate(everest), k.Zeit.Bergtage(everest, Fahrtart.Expedition), k.Zeit.WerIstAm(everest), k.Ruhm.SchonGeschafft(everest), k.Ruhm.ChronikAm(everest), k.Expeditionen.Genehmigung(everest, spaeter, 6), k.Fern.HatBlatt(everest), k.Fern.Routen(everest));
         _ = (k.Zeit.Monatswerte(everest), k.Zeit.Anmarsch(everest, heute.Year, true), k.Zeit.Weiterreise(everest, everest, heute), k.Zeit.Sicherheit(everest, spaeter), k.Zeit.Freigepaeck(Reiseart.Bahn, 32), k.Zeit.InDerNaehe());
         foreach (var f in k.Fahrten.Alle) _ = (k.Expeditionen.DarfLos(f.Nr), k.Zeit.Entfuehrt(f.Nr));
+        _ = (k.Geld.AlleGeber(heute.Year), k.Geld.Geberkasse("verein_01"));
+        foreach (var f in k.Fahrten.Alle) _ = (k.Geld.WasSagtDieStiftung("stiftung_06", f.Nr), k.Geld.Bietet(f.Leiter, f.Nr, Medium.Buch), k.Geld.Rechte(f.Nr), k.Geld.DarfVermarkten(f.Leute[^1], f.Nr, Vermarktung.Buch), k.Geld.VerhandeltRechte(f.Nr, f.Leute[^1], false, false));
         var leute = k.Bestand.Lebende;
         for (int i = 0; i < leute.Count; i++)
         {
@@ -118,6 +120,7 @@ public static class WeltTests
                 k.Geld.FehltAmLeben(w, new[] { "stolz" }, 60), k.Geld.KannKaufen(w), k.Geld.Versicherung(w, everest, 6, false, false, spaeter));
             _ = (k.Geld.Ausruestung(w), k.Geld.Markt(w), k.Geld.Bestellbar(w, true), k.Geld.Braucht(w, everest, "", Fahrtart.Expedition), k.Geld.FuerDenBerg(w), k.Geld.GibtBild(everest, "nord"), k.Geld.HatBild(w, everest, "nord"), k.Geld.HatBuch(w, everest),
                 k.Geld.FragtNachBild(w, x, everest, "nord"), k.Geld.Kosten(w, everest, Fahrtart.Expedition, 4, spaeter, 60), k.Geld.KannBezahlen(w, everest, Fahrtart.Expedition, 4, spaeter, 60));
+            _ = (k.Geld.Vertraege(w), k.Geld.VereinNimmt("verein_01", w, true), k.Geld.Passt(w, Foerderziel.Hoehe), k.Geld.Trifft(everest, "", Fahrtart.Expedition, new[] { w, x }), k.Geld.Unterschreibt(w, Geberart.Firma), k.Geld.VeroeffentlichtTrotzdem(w, x, true, true));
             _ = (k.Ruhm.Ansehen(w), k.Ruhm.Ruhm(w), k.Ruhm.Lebenswerk(w), k.Ruhm.Stand(w), k.Ruhm.ChronikVon(w));
         }
     }

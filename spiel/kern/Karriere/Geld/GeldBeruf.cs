@@ -34,7 +34,9 @@ public sealed partial class Geldthema
         var k = p.Kletterer;
         int alter = k.Alter(K.Heute), jahr = K.Heute.Year;
         string beruf;
-        if (K.Regeln.Figuren.TryGetValue(p.Name, out var f)) beruf = f.GetProperty("job_id").GetString()!;
+        // Vorgefertigte, Legenden, Organisatoren und Gäste bringen ihren Beruf mit (Anfrage 31)
+        if (K.Leute.Berufsvorgabe(p.Nummer) is { Length: > 0 } fest) beruf = fest;
+        else if (K.Regeln.Figuren.TryGetValue(p.Name, out var f)) beruf = f.GetProperty("job_id").GetString()!;
         // Wer Expeditionen organisiert, hat einen gut bezahlten Beruf (P152). Reich ist jeder Zehnte
         else if (p.Art == Personenart.Organisator) beruf = Wuerfel.Choices(new[] { Berufe.Arzt, Berufe.Anwalt, Berufe.Ingenieur, Berufe.Buero, Berufe.Reich }, new double[] { 30, 20, 20, 20, 10 })[0];
         else if (p.Art is Personenart.Hochtraeger or Personenart.Angehoeriger) beruf = Berufe.Hilfsarbeit;      // ANNAHME: zuhause Hilfsarbeit, bis P165 mehr sagt
@@ -42,6 +44,13 @@ public sealed partial class Geldthema
         {
             var (gruppen, gewicht) = R.Berufswuerfel(k, jahr);
             beruf = AusGruppe(Wuerfel.Choices(gruppen, gewicht)[0], k, jahr);
+        }
+        // ANNAHME: Wer als Student in die Welt kommt, studiert auf Lehrer, sonst käme er nie zu einem Beruf. Ist er dafür schon zu alt, hat er noch ein Jahr
+        if (beruf == Berufe.Student)
+        {
+            Studiert(p.Nummer, g, alter);
+            (g.Beruf, g.BerufSeit) = (beruf, K.Heute == Karriereangaben.Beginn ? K.Heute.AddYears(-1) : K.Heute);
+            return;
         }
         // Zu jung für seinen Beruf heißt, er lernt oder studiert noch (P159)
         int fertig = R.FertigMit(beruf);
@@ -66,6 +75,12 @@ public sealed partial class Geldthema
         g.BerufSeit = K.Heute == Karriereangaben.Beginn ? K.Heute.AddYears(-1) : K.Heute;
     }
 
+    private void Studiert(int wer, Geldstand g, int alter)
+    {
+        Beginne(wer, g, Berufe.Lehrer, Math.Max(1, R.FertigMit(Berufe.Lehrer) - alter));
+        if (alter >= 18) g.Nebenjob = 11;
+    }
+
     private string AusGruppe(string gruppe, Kletterer k, int jahr) => gruppe switch
     {
         // ANNAHME: Hilfsarbeit und Fabrik gleich oft, bei Teilzeit alle drei Längen gleich oft
@@ -87,7 +102,8 @@ public sealed partial class Geldthema
         var g = _geld[wer];
         int alter = K.Bestand.Alter(wer);
         (g.Lernt, g.Nebenjob, g.WillFuehren, g.Abitur) = ("", 0, false, !Geldregeln.BrauchtLehre(beruf));
-        if (Geldregeln.BrauchtLehre(beruf)) g.Gelernt.Add(beruf);       // mit 15 gelernt, dafür kein Abitur (P300)
+        if (beruf == Berufe.Student) Studiert(wer, g, alter);
+        else if (Geldregeln.BrauchtLehre(beruf)) g.Gelernt.Add(beruf);       // mit 15 gelernt, dafür kein Abitur (P300)
         else if (R.Studienjahre(beruf) is > 0 and var j)
         {
             if (alter >= R.FertigMit(beruf)) g.Gelernt.Add(beruf);

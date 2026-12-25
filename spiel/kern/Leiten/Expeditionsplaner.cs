@@ -22,9 +22,9 @@ public sealed record Expeditionsmitglied(Person Person, Kletterer Wer, bool Hoch
 /// <param name="MitLast">Stunden von Platz zu Platz für den Langsamsten mit halber Last.</param>
 /// <param name="OhneLast">Dasselbe für einen gewöhnlichen Kletterer ohne Last.</param>
 /// <param name="GipfelUndZurueck">Stunden von diesem Platz zum Gipfel und wieder hierher.</param>
-/// <param name="AnEinemTag">Kommen die, die Lasten tragen, an einem Tag vom Basislager zu diesem Platz und zurück?</param>
+/// <param name="AnEinemTag">Kommen die, die Lasten tragen, an einem Tag vom einen Platz zum anderen und zurück?</param>
 /// <param name="Eis">Ist die schwerste bekannte Stelle Eis oder Schnee?</param>
-public sealed record Bergprofil(IReadOnlyList<Platzangebot> Plaetze, Func<int, int, double> MitLast, Func<int, int, double> OhneLast, Func<int, double> GipfelUndZurueck, Gipfelgelaende Oben, bool Eis = true, Func<int, bool>? AnEinemTag = null);
+public sealed record Bergprofil(IReadOnlyList<Platzangebot> Plaetze, Func<int, int, double> MitLast, Func<int, int, double> OhneLast, Func<int, double> GipfelUndZurueck, Gipfelgelaende Oben, bool Eis = true, Func<int, int, bool>? AnEinemTag = null);
 
 /// <summary>Der grobe Plan von zuhause (P172). Im Basislager und am Berg wird er nur noch genauer.</summary>
 /// <param name="Aufbau">Tage vom Basislager bis zum Gipfel, die Mitte vieler Durchläufe, dazu 10 und 90 von 100.</param>
