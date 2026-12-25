@@ -15,6 +15,7 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 | [x] | massiv_101_manaslu | 39 | 0 | 0 | 0 | 2 | ja, ja |
 | [x] | massiv_13_nanga_parbat | 29 | 12 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_95_kangchenjunga | 113 | 1 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_107_shishapangma | 43 | 3 | 0 | 0 | 0 | ja, ja |
 
 ## Behalten wie vorher oder nachzusehen
 

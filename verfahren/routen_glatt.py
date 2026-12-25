@@ -62,7 +62,7 @@ class Karte(RN.Karte):
             M=[];i=0
             for p in q['wegpunkte']:
                 if p['name'] in nm[i:]:k=nm.index(p['name'],i);M+=W[i:k+1];i=k+1
-                else:M.append((np.array(s.lokal(p['lat'],p['lon'])),p['z'],35.))
+                else:M.append((np.array(s.lokal(p['lat'],p['lon'])),p['z'],150.))
             W=M+W[i:]
         aus=[0];i=0
         for w,z,nah in W:
@@ -117,6 +117,7 @@ class Karte(RN.Karte):
                         fa=max(float(s.F['steil'][f]) for f in r['felder'][gl[i]:gl[j]+1]);fn=[int(f) for f in Q[x:y+1,3]]
                         leicht=max(max(int(q_['fels'] or 0),int(q_['eis'] or 0)) for q_ in js)
                         gr=lambda x:float(np.mean(s.F['grat'][np.array(x)]>0));grob=frei_ or gr(r['felder'][gl[i]:gl[j]+1])>gr(fn)+.3      # Umweg um ein Hindernis oder oben auf dem Grat: nur echte Schleifen weg
+                        if tief>200 and lo<3*ln:n=max(j,n)+1;continue      # ein weiter Bogen ist kein Zacken, den hat jemand gewollt
                         if grob and lo<2*ln:n=max(j,n)+1;continue
                         if max(float(s.F['steil'][f]) for f in fn)<=max(fa+10,(0,0,0,58,66,75,85,95,140,140,140)[min(leicht,10)]) and not any(s.zu[f] for f in fn if f not in r['felder']):aus.append((i,j,P[x:y+1],fn,int(gl[i]),int(gl[j]),lo,float(ln),tief))
                 n=max(j,n)+1
