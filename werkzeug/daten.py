@@ -62,7 +62,7 @@ def gletscher(la0,lo0,la1,lo1,epsg,ziel,form,region):
     """region: Zahl aus RG, z. B. 15 Everest, 14 Karakorum und Nanga Parbat, 11 Alpen, 17 Anden, 1 Alaska, 18 Neuseeland, 8 Norwegen, 13 Tien Shan"""
     import geopandas as gpd
     n='%02d_rgi62_%s'%(region,RG[region]);d=os.path.join(O,n)
-    if not os.path.isdir(d):
+    if not glob.glob(d+'/**/*.shp',recursive=True) or not glob.glob(d+'/**/*.dbf',recursive=True):      # fehlt der Ordner oder wurde beim Aufräumen eine Datei gelöscht
         g=holen('https://cluster.klima.uni-bremen.de/~oggm/rgi/rgi62.zip','rgi62.zip')      # 402 MB, einmal (Spiegel, die alte glims-Adresse ist tot)
         with zipfile.ZipFile(g) as z:z.extract(n+'.zip',O)
         with zipfile.ZipFile(os.path.join(O,n+'.zip')) as z:z.extractall(d)
