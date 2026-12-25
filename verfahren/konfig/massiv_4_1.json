@@ -174,11 +174,11 @@
  ],
  "waende": [],
  "leichteste_frei": {
+  "Rosengartenspitze, Ostwand": 4,
   "Grohmannspitze, Südwestwand 9": 4,
   "Grohmannspitze, Nordwand 7": 3,
   "e11a152": 4,
-  "Piz Boè, Südwand": 5,
-  "Rosengartenspitze, Ostwand": 4
+  "Piz Boè, Südwand": 5
  },
  "zu_pruefen": [],
  "annahmen": [
@@ -209,11 +209,11 @@
   ]
  ],
  "leichteste_frei_grund": {
+  "Rosengartenspitze, Ostwand": "Durch diese Wand führen die Dimai-Route und die Kiene-Route, beide Grad 4 (Recherche, D- nach summitpost). Ihre Linien sind geschätzt und liegen nur zum Teil auf den Feldern der Wand, deshalb zählt die Prüfung sie nicht von selbst.",
   "Grohmannspitze, Südwestwand 9": "Die Route „Dibona-Route (Süd- bis Südwestwand)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
   "Grohmannspitze, Nordwand 7": "Die Route „Lorenz-Route (Nordflanke)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
   "e11a152": "Die Route „Westwand von der Forcella Grohmann (Erstbesteigung 1880)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "Piz Boè, Südwand": "Die Route „Via Attrezzata Cesare Piazzetta durch die Südwand“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "Rosengartenspitze, Ostwand": "Durch diese Wand führen die Dimai-Route und die Kiene-Route, beide Grad 4 (Recherche, D- nach summitpost). Ihre Linien sind geschätzt und liegen nur zum Teil auf den Feldern der Wand, deshalb zählt die Prüfung sie nicht von selbst."
+  "Piz Boè, Südwand": "Die Route „Via Attrezzata Cesare Piazzetta durch die Südwand“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
  },
  "leichteste_frei_netz": {
   "e11a117": 4,
