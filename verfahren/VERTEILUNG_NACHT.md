@@ -120,7 +120,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 131.1 Colombian Andes, Pico Simón Bolívar, 113 km²
 - [ ] 70.1 Kaukasus, Ushba, 952 km²
 - [x] 71.1 Kaukasus, Mount Elbrus, 113 km²
-- [ ] 72.1 Kaukasus, Mount Kazbek, 113 km²
+- [x] 72.1 Kaukasus, Mount Kazbek, 113 km²
 - [ ] 73.1 Kaukasus, Tebulosmta, 113 km²
 - [ ] 74.1 Kaukasus, Mount Bazardüzü, 113 km²
 - [ ] 254.1 Altai, Belukha, 113 km²

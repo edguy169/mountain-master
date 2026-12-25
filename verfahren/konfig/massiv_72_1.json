@@ -1,0 +1,315 @@
+{
+ "nr": 74,
+ "name": "Kaukasus, Mount Kazbek",
+ "ordner": "massiv_74_kaukasus_mount_kazbek",
+ "stueck": "72.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  74
+ ],
+ "landschaft": [
+  "grob",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32638,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 12,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2450,
+ "schneegrenze": 3350,
+ "hauptwind_grad": 265,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 2,
+  "flaechen": [
+   {
+    "name": "Schutt und Geröll",
+    "gestein": "Schutt aus Andesit und Dazit",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Mount Kazbek",
+   "lat": 42.69694,
+   "lon": 44.51889,
+   "z": 5054,
+   "id": "OBJ_CAUCASUS_GREATER_CAUCASUS_MOUNT_KAZBEK",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "e01a001": 4
+ },
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "res": 5,
+ "bild_res": 10,
+ "schattenseite": "Nord",
+ "spalten_geschaetzt": null,
+ "vulkan": {
+  "asche_bis": 38,
+  "lava_ab": 28,
+  "lava_hoch": 3.0,
+  "eis_heute": false
+ },
+ "bild_anzahl": 12,
+ "gipfel_dazu": [
+  {
+   "name": "Westgipfel",
+   "lat": 42.6963392,
+   "lon": 44.5118609,
+   "z": 5015,
+   "suche_m": 150
+  }
+ ],
+ "wegpunkte_berichtigt": {
+  "Heiße Quellen am oberen Genaldon": [
+   42.755131,
+   44.481239,
+   2272
+  ],
+  "Westgipfel": [
+   42.696452,
+   44.512169,
+   5015
+  ]
+ },
+ "orte_korrektur": {
+  "Westgipfel": {
+   "lat": 42.696452,
+   "lon": 44.512169,
+   "z": 5007
+  },
+  "Bethlemi-Hütte": {
+   "lat": 42.679884,
+   "lon": 44.533835,
+   "z": 3668
+  }
+ },
+ "wegpunkte_grund": "Die heißen Quellen liegen im Tal des Genaldon unter der Zunge des Maili-Gletschers, gesetzt auf den Lagerplatz aus OpenStreetMap (geschätzt). Die Lager 3100, 3400, 3700 und 4200 stehen in OpenStreetMap.",
+ "wegpunkte_neu": {
+  "ROUTE_MOUNT_KAZBEK_SOUTHEAST_GERGETI_GLACIER_NORMAL_ROUTE": {
+   "punkte": [
+    [
+     "Sabertse Pass (Weg von der Gergeti Kirche)",
+     42.658792,
+     44.573566,
+     2937
+    ],
+    [
+     "Sabertse Lager",
+     42.6602,
+     44.558321,
+     3010
+    ],
+    [
+     "Bethlemi-Hütte",
+     42.679884,
+     44.533835,
+     3668
+    ],
+    [
+     "Weißes Kreuz",
+     42.68099,
+     44.52004,
+     3842
+    ],
+    [
+     "Gergeti-Gletscher unter dem Pass",
+     42.695,
+     44.5,
+     4330
+    ],
+    [
+     "Kasbek-Pass zum Plateau",
+     42.70105,
+     44.50058,
+     4455
+    ],
+    [
+     "Sattel zwischen den Gipfeln",
+     42.6968,
+     44.515,
+     4875
+    ],
+    [
+     "Gipfel Kasbek",
+     42.69694,
+     44.51811,
+     5051
+    ]
+   ],
+   "enden": [
+    3842,
+    4330,
+    4455,
+    4875
+   ]
+  },
+  "ROUTE_MOUNT_KAZBEK_NORTH_ROUTE_GENALDON_GLACIER": {
+   "punkte": [
+    [
+     "Heiße Quellen am oberen Genaldon",
+     42.755131,
+     44.481239,
+     2272
+    ],
+    [
+     "Lagerplatz 3100",
+     42.734582,
+     44.47885,
+     3018
+    ],
+    [
+     "Lager 3400 über dem Maili-Gletscher",
+     42.72998,
+     44.48243,
+     3415
+    ],
+    [
+     "Lager 3700",
+     42.72605,
+     44.48502,
+     3709
+    ],
+    [
+     "Sturmlager am Plateaurand",
+     42.72368,
+     44.49261,
+     4184
+    ],
+    [
+     "Kasbek-Plateau",
+     42.71207,
+     44.50319,
+     4415
+    ],
+    [
+     "Sattel zwischen den Gipfeln",
+     42.6968,
+     44.515,
+     4875
+    ],
+    [
+     "Gipfel Kasbek",
+     42.69694,
+     44.51811,
+     5051
+    ]
+   ],
+   "enden": [
+    3415,
+    3709,
+    4184,
+    4415,
+    4875
+   ]
+  },
+  "ROUTE_MOUNT_KAZBEK_KAZBEK_TRAVERSE_NORTHSOUTH": {
+   "punkte": [
+    [
+     "Heiße Quellen am oberen Genaldon",
+     42.755131,
+     44.481239,
+     2272
+    ],
+    [
+     "Lagerplatz 3100",
+     42.734582,
+     44.47885,
+     3018
+    ],
+    [
+     "Lager 3400 über dem Maili-Gletscher",
+     42.72998,
+     44.48243,
+     3415
+    ],
+    [
+     "Lager 3700",
+     42.72605,
+     44.48502,
+     3709
+    ],
+    [
+     "Sturmlager am Plateaurand",
+     42.72368,
+     44.49261,
+     4184
+    ],
+    [
+     "Kasbek-Plateau",
+     42.71207,
+     44.50319,
+     4415
+    ],
+    [
+     "Westgipfel",
+     42.696452,
+     44.512169,
+     5007
+    ],
+    [
+     "Sattel zwischen den Gipfeln",
+     42.6968,
+     44.515,
+     4875
+    ],
+    [
+     "Gipfel Kasbek",
+     42.69694,
+     44.51811,
+     5051
+    ]
+   ],
+   "enden": [
+    3415,
+    3709,
+    4184,
+    4415,
+    5007,
+    4875
+   ]
+  }
+ },
+ "leichteste_frei_grund": {
+  "e01a001": "Die Route „Drachenwand in der Ostwand“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a001": 4
+ },
+ "offen_punkte": [
+  "Stepanzminda und die Gergeti Kirche liegen 3 bis 5 km östlich außerhalb der Karte. Der Normalweg beginnt deshalb am Sabertse Pass auf dem Weg von der Kirche und läuft über das Sabertse Lager und den Gergetigletscher zur Betlemi Hütte.",
+  "Die Betlemi Hütte (Meteostation) steht an der Lage aus OpenStreetMap auf 3668 m im Gelände.",
+  "Die heißen Quellen am oberen Genaldon sind auf einen Lagerplatz aus OpenStreetMap im Tal auf 2272 m gesetzt (geschätzt). Die Recherche hatte sie an einem Hang auf 3474 m.",
+  "Der Westgipfel fehlte in den Höhen um 94 m und ist auf 5015 m angehoben, Lage nach OpenStreetMap.",
+  "Gestein Andesit und Dazit, brüchig, als Vulkan gebaut. Die Recherche nennt kein Gestein.",
+  "Baumgrenze 2450 m und Schneegrenze 3350 m sind vom Programm nach der Breite geschätzt und nicht nachgeschlagen.",
+  "Gletscher stehen nach dem Gletscherarchiv, der Abgleich mit dem Satellitenbild ist abgeschaltet, weil er Eis im Schatten entfernt.",
+  "Die Linien in der Ostwand und am Nordwesthang hat das Programm selbst gelegt, die Punkte dort sind geschätzt."
+ ]
+}
