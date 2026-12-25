@@ -1,4 +1,4 @@
-# Mountain Master Coding-Plan World Mode v7
+# Mountain Master Coding-Plan World Mode v8
 
 Dec 25, 2026 · @Pascal
 
@@ -26,18 +26,18 @@ Der World Mode ist die Karriere rund um die Touren aus dem Prototyp. Man fängt 
 | WM0.4 | Alle Karten | Gegenden nachladen und wieder vergessen, Nachbarstücke, verlassene Lager, was vorher am Berg war | P312, P329, P115, P118 | karten | WM0.2 |
 | WM1.1 | Die Welt am 1. Januar 1963 | 149 vorgefertigte und viele gewürfelte Kletterer, ihre Erfolge, Partner, Bekannte und schon geplanten Expeditionen | P204, P209, P212, P230, P274 | figuren, bekannte, startansehen, zum_start, frauen | S2 |
 | WM1.2 | Nachwuchs und Herkunft | Neue Kletterer je Land und Jahrzehnt, Wohnorte, umziehen, Kinder, die selbst klettern | P73, P81, P82, P153, P197, P205 | umziehen, zweite_generation | WM1.1 |
-| WM1.3 | Lernen und Form | Lernen auf Touren und im Training, Form verlieren, einüben | P55, P56, P57, P62 | talent_und_bedeutung | S3 |
+| WM1.3 | Lernen und Form | Lernen auf Touren und im Training, Form verlieren, einüben, bei der Arbeit lernen und Form halten | P55, P56, P57, P62 | talent_und_bedeutung | S3 |
 | WM1.4 | Älter werden | Kraft, Krankheiten, Herz und Schlaganfall, natürlicher Tod | P121, P210, P299, P322 | altern, schlaganfall | WM1.3 |
 | WM1.5 | Kindheit und Jugend | Tutorial ab etwa 4 Jahren, erste Skills und Kontakte, sieben Startregionen, oder gleich erwachsen anfangen | P35, P186, P188 | jugend | WM1.3, WM2.1 |
 | WM2.1 | Beziehungen | Vertrauen und Sympathie über Jahre, Streit, Rivalen, Freunde des Betroffenen | P48, P49, P50, P51, P52, P53, P130 | kletterpaar | S4e |
 | WM2.2 | Kennenlernen | Klettergarten, Hütte, Verein, Tour, wen man kennt und was man voneinander weiß | P87, P198, P305, P306 | begegnung, kennenlernen, kennen, zusammen_weg | WM2.1 |
 | WM3.1 | Ziele und Lebenstraum | Was jemand will und wie wichtig es ihm ist, Traum aufgeben oder verschieben | P216, P229, P267, P270, P280 | ziele, traum_weg, bedeutung | WM1.1 |
-| WM3.2 | Saison und Jahre planen | Was dieses Jahr und die nächsten Jahre dran ist, Zeit, Geld und Familie | P217, P218, P228, P288, P343 | saison | WM3.1, WM0.1 |
+| WM3.2 | Saison und Jahre planen | Was dieses Jahr und die nächsten Jahre dran ist, Zeit, Geld und Familie, Wochenendtouren mit halben Reisetagen am Freitag und Sonntag, fester Partner im Wochenplan | P217, P218, P228, P288, P343, P85 | saison | WM3.1, WM0.1 |
 | WM3.3 | Route aussuchen und vorbereiten | Wissen über den Berg, Bilder, erkunden, mehrere Versuche, weiterziehen, besseres Angebot | P219, P221, P222, P223, P224, P225, P226, P227, P231 | route_waehlen, versuche, weiterziehen, angebote, umplanen | WM3.2, S4b |
 | WM3.4 | Mitkommen und absagen | Wen man fragt, wer zusagt, wer absagt, was es auslöst | P149, P233, P235, P247, P298 | mitkommen, absagen, einladung | WM3.2, WM2.1 |
 | WM4.1 | Einladungen und eigene Expeditionen | Einladung mit Rechten und Pflichten, Team zusammenstellen, Größe, vorbereiten, einlagern | P84, P133, P232, P241, P242, P243, P245, P248 | organisieren, teamgroesse, einlagern | WM3.4 |
 | WM4.2 | Genehmigungen | 12 Länder, Sperrjahre, Warteliste, ohne Genehmigung gehen und die Folgen | P12, P75, P281, P282, P283, P284 | genehmigung, ohne_genehmigung | WM4.1 |
-| WM4.3 | Vereine, Staaten und Firmen | Alpenvereine, Kader, große Leiter, Firmen am Everest | P127, P166, P250, P275, P276, P277, P278, P279, P287 | verein, vereine | WM4.1 |
+| WM4.3 | Vereine, Staaten und Firmen | Alpenvereine, Kader, große Leiter, Firmen am Everest, Ostblock und China: Pass, Westgäste, Trainingsjahr und Sommer in der Sowjetunion, Expeditionen je Jahr, im Westen bleiben | P127, P166, P250, P275, P276, P277, P278, P279, P287, P83, P187 | verein, vereine | WM4.1 |
 | WM4.4 | Hochträger werden Bergsteiger | Vom Träger zur eigenen Figur | P18, P163, P165 | keine | WM4.1 |
 | WM4.5 | Unfaire Tricks und Geschichten | Absprachen brechen, erzählen, lügen, Streit um Gipfel | P238, P239, P240 | tricks, erzaehlen | WM2.1 |
 | WM5.1 | Beruf und Urlaub | Berufe je Land, Arbeitswoche, Urlaub, kündigen, Bergführer, Saisonarbeit, Profi | P79, P89, P90, P218, P228, P271 | geld, profi | WM0.1 |
@@ -50,7 +50,7 @@ Der World Mode ist die Karriere rund um die Touren aus dem Prototyp. Man fängt 
 | WM6.2 | Chronik | Wer was wann als Erster gemacht hat, eigene Namen für neue Routen, eigene Geschichte jeder Figur | P32, P211, P337 | namen | WM6.1 |
 | WM6.3 | News und Nachrichten | Zeitung der Szene und persönliche Post, getrennt | P194 | news | WM6.2 |
 | WM6.4 | Vermarktung | Bücher, Vorträge, Rechte, Film | P253, P254, P293, P294 | buch, angebote | WM6.1, WM5.2 |
-| WM6.5 | Karriereende | Ruhiger werden, Halbrente, Rente, Ehrungen, Tod und in derselben Welt weiterspielen | P22, P280, P289, P290, P291, P292, P295 | ruhiger | WM3.1, WM1.4 |
+| WM6.5 | Karriereende | Ruhiger werden, Halbrente, Rente, Ehrungen, Tod und in derselben Welt weiterspielen, aus der Halbrente zurückkommen, mit dem eigenen Kind weiterspielen | P22, P280, P289, P290, P291, P292, P295, P199, P296 | ruhiger | WM3.1, WM1.4 |
 | WM7.1 | Zuhause und Planung | Home, Planung, Reise, Kletterer, neue Route nach den Entwürfen | P304 | Entwürfe in oberflaeche/ | WM0.1 |
 | WM7.2 | Welt und Archiv | Welt, Berg mit Geschichte, alle Kletterer, eigene Geschichte | P304 | Entwürfe in oberflaeche/ | WM6.2 |
 | WM7.3 | Ereignisse zuhause | Liste der Ereignisse durchgehen und Texte auf Englisch schreiben | P40, P230, P258 | keine | WM3 bis WM6 |
@@ -87,6 +87,8 @@ Entschieden am 24.12.2026. Statt sechs Wellen gibt es acht Themen mit je einem C
 | 6 Geld | Geld/ | WM5.1, WM5.2, WM5.3, WM5.4 |
 | 7 Ruhm | Ruhm/ | WM6.1, WM6.2, WM6.3, WM6.5, WM6.4 |
 | 8 Seiten | kern/Seiten/Karriere/ und oberflaeche/ | WM7.1, WM7.2 |
+
+Ergänzt am 25.12.2026 aus RED 3 (Konzept gegen Code): Fünf Dinge standen im Konzept, aber in keinem Paket. Sie gehören jetzt zu WM1.3, WM3.2, WM4.3 und WM6.5.
 
 ## Tests und Abnahme
 

@@ -1,6 +1,6 @@
 # RED3-K Regelliste World Mode (WM0, WM1, WM5)
 
-Geprüfter Stand: Commit 6753f0c3. Konzept `konzept/Konzept_v451.txt`, Pakete aus `konzept/Codingplan_World_Mode_v7.md`. Zeile = Zeilennummer in der Konzeptdatei.
+Geprüfter Stand: Commit 6753f0c3. Konzept `konzept/Konzept_v451.txt`, Pakete aus `konzept/Codingplan_World_Mode_v8.md`. Zeile = Zeilennummer in der Konzeptdatei.
 
 Diese Liste wurde hochgeladen, bevor die erste Codedatei geöffnet wurde.
 Regeln in der Liste: 331.

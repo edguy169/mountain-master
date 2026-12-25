@@ -101,4 +101,16 @@ Es gelten alle Regeln ganz oben, mit diesen Änderungen:
 
 Bericht: `spiel/BERICHT_RED3_C.md`.
 
-**RED3-K, Konzept.** Erst die Regeln aus dem Konzept sammeln, dann im Code suchen, nie umgekehrt. Es geht um alle P-Nummern der Pakete WM0.1 bis WM0.4, WM1.1 bis WM1.5 und WM5.1 bis WM5.4 im Plan `konzept/Codingplan_World_Mode_v7.md`, dazu alles, worauf diese Stellen verweisen. Jede Tabelle Zeile für Zeile nachrechnen, auch zwischen den Zeilen und an den Rändern. Zeiten beachten: Vieles gilt nur in bestimmten Jahren oder Ländern. Regeln, die ein späteres Thema betreffen, bekommen „Kommt noch“ mit Paketnummer. Steht eine Regel in keinem Paket, heißt sie „Vergessen“, das ist besonders wichtig. Liste in `spiel/RED_K_LISTE_WM.md`, Bericht: `spiel/BERICHT_RED3_K.md`.
+**RED3-K, Konzept.** Erst die Regeln aus dem Konzept sammeln, dann im Code suchen, nie umgekehrt. Es geht um alle P-Nummern der Pakete WM0.1 bis WM0.4, WM1.1 bis WM1.5 und WM5.1 bis WM5.4 im Plan `konzept/Codingplan_World_Mode_v8.md`, dazu alles, worauf diese Stellen verweisen. Jede Tabelle Zeile für Zeile nachrechnen, auch zwischen den Zeilen und an den Rändern. Zeiten beachten: Vieles gilt nur in bestimmten Jahren oder Ländern. Regeln, die ein späteres Thema betreffen, bekommen „Kommt noch“ mit Paketnummer. Steht eine Regel in keinem Paket, heißt sie „Vergessen“, das ist besonders wichtig. Liste in `spiel/RED_K_LISTE_WM.md`, Bericht: `spiel/BERICHT_RED3_K.md`.
+
+## Nachtrag zu RED3-K, nachrechnen (25.12.2026, 20:55 Uhr)
+
+Der Bericht ist geprüft, die Funde R1 bis R24 stimmen, soweit nachgesehen. Es fehlt aber alles, wofür man das Spiel laufen lassen muss. Weiter gilt der Stand `6753f0c3` und nur prüfen, nichts ändern.
+
+1. **Werkzeug.** `apt-get update && apt-get install -y dotnet-sdk-10.0`, danach in der Kopie `dotnet build -c Release spiel/kern.tests`. Karten mit `MM_KARTEN=<Ordner mit mountain-master-maps>`. Geht das nicht, `https://dot.net/v1/dotnet-install.sh` mit `--channel 10.0`.
+2. **Nachrechnen.** Alle Regeln, die in der Liste „Stimmt“ heißen und eine Zahl, Formel oder Tabelle haben, in einem eigenen kleinen Programm außerhalb des Projekts gegen den Kern rechnen. Jede Zeile der Tabelle, dazu Werte dazwischen und an den Rändern.
+3. **Die 36 nicht oder nur zum Teil geprüften Regeln,** soweit sie zur Karriere gehören. Kapitel 5 bis 7 und die Regeln am Berg bleiben draußen.
+4. **Gegen die Vorlagen.** Die Probeprogramme in `verfahren/spiel/`, die der Plan bei den Paketen nennt, laufen lassen und mit dem Kern vergleichen.
+5. **Wirkt es auch?** Drei Welten von 1963 bis 1985 laufen lassen und zählen, ob das, was es laut Konzept geben muss, wirklich vorkommt: Umzüge, Kündigungen, Kredite, Verträge mit Förderern und Firmen, Kader, Kinder, Unfälle, Herzinfarkt, Raub und Entführung, Führungen, jede Stiftung. Was nie vorkommt, ist ein Fund.
+
+Neue Funde ab R25 in denselben Bericht, die Liste ergänzen. Oben im Bericht die neue Anzahl.
