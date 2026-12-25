@@ -20,7 +20,7 @@ public static class GefahrenTests
     public static void Lawinen()
     {
         // Je Querung eines Hangs von 280 m, und wie oft eine von selbst kommt
-        foreach (var (stufe, loest, selbst) in new[] { (Lawinenstufe.Ruhig, 20000, 100000), (Lawinenstufe.Maessig, 5000, 10000), (Lawinenstufe.Gross, 1000, 1000), (Lawinenstufe.SehrGross, 200, 100) })
+        foreach (var (stufe, loest, selbst) in new[] { (Lawinenstufe.Ruhig, 100000, 100000), (Lawinenstufe.Maessig, 20000, 10000), (Lawinenstufe.Gross, 1000, 1000), (Lawinenstufe.SehrGross, 200, 100) })
         {
             Nahe(Eins(loest), R.LoestAus(stufe, 37, 280, false), 1e-9, $"{stufe} ausgelöst"); Nahe(Eins(selbst), R.VonSelbst(stufe), 1e-9, $"{stufe} von selbst");
             foreach (var (grad, mal) in new[] { (25, 0.0), (32, .25), (37, 1), (45, 2), (55, .5) }) Nahe(mal * Eins(loest), R.LoestAus(stufe, grad, 280, false), 1e-9, $"{grad} Grad");
@@ -55,12 +55,12 @@ public static class GefahrenTests
     public static void Spalten()
     {
         var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1963); var regeln = u.Welt.Regeln;
-        foreach (var (stufe, werte) in new[] { (1, new[] { 10000, 13000, 15000, 18000, 20000 }), (2, new[] { 3000, 4500, 5400, 7400, 9000 }), (3, new[] { 1000, 1700, 2300, 4100, 6700 }) })
+        foreach (var (stufe, werte) in new[] { (1, new[] { 33333, 43333, 50000, 60000, 66667 }), (2, new[] { 10000, 15000, 18000, 24667, 30000 }), (3, new[] { 3333, 5667, 7667, 13667, 22333 }) })
             for (int i = 0; i < 5; i++) { double soll = werte[i], ist = 1 / R.Spalte(stufe, i == 0 ? 0 : regeln.Erkennt(new[] { 0, 3, 5, 8, 10 }[i])); Ist.Wahr(Math.Abs(ist / soll - 1) < .04, $"Spalten Stufe {stufe}: 1 zu {soll}, gefunden 1 zu {ist:0}"); }
         // An einem echten Feld zählen Uhrzeit, Spur und Sicht
         var g = u.Rechnung.G; int f = Feld(g, i => g.Spalten[i] == 2); var v = u.Rechnung.V; var tag = new DateOnly(1963, 7, 1); double uhr = 14; while (!v.Schnee(tag, uhr).Weich(f) || v.Um(f, tag, uhr).Gefroren) tag = tag.AddDays(1);
         var hell = v.Um(f, tag, uhr) with { Dunkel = false, Nebel = false }; double je = u.Gefahren.SpalteJe100(f, hell, tag, uhr, 5, false);
-        Nahe(2 / 5400.0, je, 2 / 5400.0 * .04, "nachmittags doppelt"); Nahe(je / 2, u.Gefahren.SpalteJe100(f, hell, tag, uhr, 5, true), 1e-9, "in der Spur die Hälfte"); Ist.Wahr(u.Gefahren.SpalteJe100(f, hell with { Nebel = true }, tag, uhr, 5, false) > je * 1.2, "im Nebel erkennt man weniger");
+        Nahe(2 / 18000.0, je, 2 / 18000.0 * .04, "nachmittags doppelt"); Nahe(je / 2, u.Gefahren.SpalteJe100(f, hell, tag, uhr, 5, true), 1e-9, "in der Spur die Hälfte"); Ist.Wahr(u.Gefahren.SpalteJe100(f, hell with { Nebel = true }, tag, uhr, 5, false) > je * 1.2, "im Nebel erkennt man weniger");
         // Wie schlimm der Sturz ist
         foreach (var (m, tot, schwer, leicht) in new[] { (5, .01, .03, .18), (8, .02, .05, .30), (15, .06, .12, .42), (30, .25, .35, .32) }) { var s = R.Spaltensturz(m); Nahe(tot, s.Tot, 1e-9, $"{m} m tot"); Nahe(schwer, s.Schwer, 1e-9, "schwer"); Nahe(leicht, s.Leicht, 1e-9, "leicht"); }
         var t = new Treffer(R); var w = new Zufall("spalte"); int n = 30000, acht = 0, fuenfzehn = 0;

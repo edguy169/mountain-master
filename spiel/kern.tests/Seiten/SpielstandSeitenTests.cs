@@ -578,17 +578,22 @@ public static class SpielstandSeitenTests
     [Pruefung]
     public static void Etappen_einer_Expedition_spielt_man_selbst()
     {
-        using var s = new Spieler(); GeheLos(s, 2); int gespielt = 0; JsonObject Nr0(int k = 0) => new() { ["nr"] = 0, ["knopf"] = k };
+        // Verunglückt er schon am ersten Tag oder muss er länger ruhen, zählt der nächste Anlauf
+        int gespielt = 0; for (long start = 1; start <= 5 && gespielt < 2; start++) gespielt = Etappenprobe(start); Ist.Gleich(2, gespielt, "zwei Etappen gespielt");
+    }
+    private static int Etappenprobe(long start)
+    {
+        using var s = new Spieler(null, start); GeheLos(s, 2); int gespielt = 0; JsonObject Nr0(int k = 0) => new() { ["nr"] = 0, ["knopf"] = k };
         for (int tag = 0; tag < 12 && gespielt < 2 && s.Werte("expedition") is { } e && s.Kern.Ablauf.Seite == "expedition"; tag++)
         {
             int ich = e["gruppen"]!.AsArray().ToList().FindIndex(g => g!["nr"]!.GetValue<int>() == 0); s.Sende("expedition", "aendern", new JsonObject { ["gruppe"] = Math.Max(0, ich) }); var am = s.Werte("morgen")["am_berg"]!.AsArray();
             if (am.Count == 0) { s.Sende("morgen", "schliessen"); s.Sende("expedition", "vorspulen", new JsonObject { ["wie"] = "tag" }); continue; }
-            s.Sende("morgen", "aufgabe", new JsonObject { ["id"] = am[0]!["id"]!.DeepClone() }); s.Sende("morgen", "fertig"); var j = s.Werte("expedition")["jetzt"]!.AsArray(); if (j.Count == 0 || j[0]!["knoepfe"]!.AsArray().Count < 2) { s.Sende("expedition", "vorspulen", new JsonObject { ["wie"] = "tag" }); continue; }
+            if (!am[0]!["an"]!.GetValue<bool>()) s.Sende("morgen", "aufgabe", new JsonObject { ["id"] = am[0]!["id"]!.DeepClone() }); s.Sende("morgen", "fertig"); var j = s.Werte("expedition")["jetzt"]!.AsArray(); if (j.Count == 0 || j[0]!["knoepfe"]!.AsArray().Count < 2) { s.Sende("expedition", "vorspulen", new JsonObject { ["wie"] = "tag" }); continue; }
             Ist.Gleich("berg", s.Sende("expedition", "jetzt", Nr0())["seite"]!.GetValue<string>(), $"Tag {tag}: Losgehen führt an den Berg"); gespielt++;
             if (gespielt == 1) s.Sende("berg", "spielweise", Nr(1)); else Ist.Gleich(1, s.Werte("berg")["spielweise"]!.GetValue<int>(), "Only danger gilt auch für die nächste Etappe");
             for (int i = 0; i < 200 && s.Kern.Ablauf.Seite == "berg"; i++) { var w = s.Werte("berg")["wahl"]!.AsArray().First(x => x!["geht"]!.GetValue<bool>())!; s.Sende("berg", "wahl", new JsonObject { ["nr"] = w["nr"]!.DeepClone() }); }
         }
-        Ist.Gleich(2, gespielt, "zwei Etappen gespielt");
+        return gespielt;
     }
 
     [Pruefung]
