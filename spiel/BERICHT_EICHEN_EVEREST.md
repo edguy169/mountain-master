@@ -137,3 +137,9 @@ Neue Prüfungen in `kern.tests/Leiten/EichenTests.cs`.
 3. **Mindestausdauer der Hochträger.** Vorschlag: 4, 4, 5 und 6, aber erst zusammen mit dem Planer (Punkt 3).
 4. **Erster Gipfel mit 12 und 20 erst um Tag 61 bis 67.** Vorschlag: noch nichts ändern. Alle Lager stehen meist um Tag 30, danach fehlt vor allem, was ganz oben liegen muss. Mit besseren Hochträgern waren es sechs Tage weniger.
 5. **Drei Lasten oben hintereinander, dazwischen je ein Ruhetag.** Vorschlag: so lassen, das sind die Zahlen von 1972 (`daten/expedition.json`, `oben_hintereinander` und `oben_dazwischen_tage`).
+
+## Abnahme durch den Betreuer (25.12.2026)
+
+Angenommen, alle fünf Fragen gelten wie vorgeschlagen. Die vier neuen Prüfungen sind auch beim Betreuer grün. Die rote Prüfung `Ferne_Touren_laufen…` ist behoben: Auf vier Etappenblättern (145, 146, 154, 157) stand noch die alte Schreibweise der Berge, sie sind neu geschrieben, die Prüfung ist grün.
+
+Nach der Coding-Pause in dieser Reihenfolge: Der Planer achtet darauf, dass Lager 1 mit Last an einem Tag hin und zurück geht, danach Mindestausdauer der Hochträger 4, 4, 5 und 6. Dann Eisbruch (T6) und weniger Wind im Eisbruch und im Tal darüber.
