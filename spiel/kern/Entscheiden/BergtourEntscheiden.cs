@@ -88,7 +88,7 @@ public sealed partial class Bergtour
 
     private Lagebild Sammle(Berggruppe g, List<Mitglied> leute, Lagenart lage)
     {
-        int n = leute.Count; var jetzt = g.Jetzt;
+        g.VergissPlaetze(); int n = leute.Count; var jetzt = g.Jetzt;
         var b = new Lagebild
         {
             G = g, Leute = leute, Lage = lage, Personen = leute.Select(l => l.Jetzt(jetzt)).ToArray(),
