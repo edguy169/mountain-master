@@ -150,8 +150,10 @@ public sealed partial class Expedition
     /// <summary>Bräuchte jemand Pause, schickt ihn ein schwacher Leiter manchmal trotzdem los, mit Führung 2 in 25 % der Fälle, mit 10 in 2 % (P68). Der Wurf hängt fest an Tag und Person, damit sich der Vorschlag beim Ansehen nicht ändert.</summary>
     private bool Verplant(Expeditionsteilnehmer t) => _verplant[((long)(_saat ^ Heute.DayNumber) << 24) | (uint)(t.Nummer & 0xffffff)] < Expeditionsplaner.Pech(Chef.M.Koerper.Koennen(Faehigkeit.Fuehrung));
     private static readonly FesterWurf _verplant = new("expedition|verplant");
+    /// <summary>Wer bis auf ein paar Punkte bei vollen Kräften ist und nicht hoch oben steht, braucht nach einem Tag Arbeit keinen Tag Ruhe (EICHEN-B). ANNAHME: ab 95 % seiner Obergrenze.</summary>
+    private bool Frisch(Expeditionsteilnehmer t) => t.M.Koerper.Energie >= .95 * t.M.Koerper.Obergrenze && !Hoch(t.Wo);
     /// <summary>Kann er heute am Berg arbeiten?</summary>
-    private bool KannArbeiten(Expeditionsteilnehmer t) => t.Da && !t.OhneAusruestung && t.TrauertBis <= TagNr && (t.Pause <= 0 || t.Pause == 1 && Verplant(t)) && !t.BleibtUnten && t.M.Koerper.Energie >= Math.Min(Basislager.AusruhenUnter, .85 * t.M.Koerper.Obergrenze) && t.M.Koerper.Obergrenze >= Basislager.ObergrenzeAb + (t.Wo == 0 && TageUebrig > 15 ? 8 : 0) && !Schwer(t) && (!t.Bekannt || t.M.Koerper.Hoehenkrankheit < P.Hoehe.Kopfweh) && t.M.Koerper.EntscheidetMit;
+    private bool KannArbeiten(Expeditionsteilnehmer t) => t.Da && !t.OhneAusruestung && t.TrauertBis <= TagNr && (t.Pause <= 0 || t.Pause == 1 && (Frisch(t) || Verplant(t))) && !t.BleibtUnten && t.M.Koerper.Energie >= Math.Min(Basislager.AusruhenUnter, .85 * t.M.Koerper.Obergrenze) && t.M.Koerper.Obergrenze >= Basislager.ObergrenzeAb + (t.Wo == 0 && TageUebrig > 15 ? 8 : 0) && !Schwer(t) && (!t.Bekannt || t.M.Koerper.Hoehenkrankheit < P.Hoehe.Kopfweh) && t.M.Koerper.EntscheidetMit;
     /// <summary>Reicht seine Kraft für diese Etappen, und es bleibt noch etwas übrig? Wer sich völlig verausgabt, wird krank (P65).</summary>
     private bool Schafft(Expeditionsteilnehmer t, int von, int bis, double last, bool zurueck)
     {

@@ -23,7 +23,7 @@ public static class Messberge
     /// <summary>Daran wird eingestellt.</summary>
     public static readonly Messberg[] Einstellen =
     {
-        new("denali", "massiv_14_denali", "ROUTE_DENALI_WEST_BUTTRESS", 1995, (5, 7), Schwerpunkt.Hoehe, new[] { T(.35, 7, 5, 4, 4), T(.35, 5, 5, 5), T(.2, 6, 6), T(.1, 4, 4, 4) }, 52, .3, "Absturz, meist im Abstieg", "Rund ein Drittel geht mit Führer, die anderen sind meist gute Amateure zu dritt"),
+        new("denali", "massiv_14_denali", "ROUTE_DENALI_WEST_BUTTRESS", 1995, (5, 7), Schwerpunkt.Hoehe, new[] { T(.35, 5), T(.45, 5), T(.2, 6) }, 52, .3, "Absturz, meist im Abstieg", "Gute Amateure zu viert bis sechst mit Lagern, ohne Träger. Sehr gemischte Teams kann die Messung bei Expeditionen nicht") { Expedition = new[] { (4, 0), (6, 0) }, Tage = 28 },
         new("matterhorn", "massiv_07_matterhorn", "ROUTE_MATTERHORN_H_RNLI_RIDGE", 2005, (7, 9), Schwerpunkt.Allrounder, new[] { T(.45, 7, 4), T(.2, 5, 5), T(.2, 5, 4), T(.1, 4, 4), T(.05, 6, 6) }, 50, .2, "Absturz, dann Steine", "Knapp die Hälfte geht mit Bergführer, ein Gast je Führer, die anderen sind Amateure zu zweit"),
         new("westflanke", "massiv_06_eiger_moench_jungfrau", "ROUTE_EIGER_WEST_FLANK", 1966, (7, 9), Schwerpunkt.Allrounder, new[] { T(.3, 7, 4), T(.25, 5, 5), T(.25, 5, 4), T(.2, 4, 4) }, 50, .2, "Absturz", "Wie am Matterhorn, etwas weniger mit Führer"),
         new("mittellegi", "massiv_06_eiger_moench_jungfrau", "ROUTE_EIGER_MITTELLEGI_RIDGE_EIGER_TRAVERSE", 1990, (7, 9), Schwerpunkt.Allrounder, new[] { T(.45, 7, 5), T(.35, 5, 5), T(.2, 6, 5) }, 50, .2, "Absturz", "Wie am Matterhorn, aber niemand mit weniger als 5, denn der Grat ist schwerer"),
@@ -90,8 +90,8 @@ public static class Messberge
         Q("fitzroy", "massiv_10_fitz_roy_cerro_torre", "MM_NEU_FITZ_ROY_LEICHTESTER_WEG", 7, 2005, (12, 1), Schwerpunkt.EisMixed),
         Q("fuji", "massiv_54_fuji", "MM_NEU_MOUNT_FUJI_LEICHTESTER_WEG", 2, 2000, (7, 8), Schwerpunkt.Allrounder),
         Q("wadirum", "massiv_128_wadi_rum", "MM_NEU_JEBEL_RUM_LEICHTESTER_WEG", 3, 1995, (10, 11), Schwerpunkt.Allrounder),
-        Q("vinson", "massiv_169_sentinel_range", "MM_NEU_VINSON_LEICHTESTER_WEG", 3, 2000, (12, 1), Schwerpunkt.Hoehe),
-        Q("logan", "massiv_166_saint_elias_mountains_mount_logan", "MM_NEU_LOGAN_LEICHTESTER_WEG", 3, 1995, (5, 6), Schwerpunkt.Hoehe),
+        E("vinson", "massiv_169_sentinel_range", "MM_NEU_VINSON_LEICHTESTER_WEG", (5, 4, 6), 2000, 12, 6, 0, 20),
+        E("logan", "massiv_166_saint_elias_mountains_mount_logan", "MM_NEU_LOGAN_LEICHTESTER_WEG", (5, 5, 6), 1995, 5, 6, 0, 26),
         E("aconcagua", "massiv_98_principal_cordillera_aconcagua", "MM_NEU_ACONCAGUA_LEICHTESTER_WEG", (5, 6, 7), 1995, 1, 6, 0, 40),
         E("huascaran", "massiv_88_cordillera_blanca_huascaran_sur", "MM_NEU_HUASCARAN_SUR_LEICHTESTER_WEG", (5, 6, 7), 1990, 6, 6, 0, 40),
         E("muztagh", "massiv_201_kongur_shan_muztagh_ata", "MM_NEU_MUZTAGH_ATA_LEICHTESTER_WEG", (5, 6, 7), 2000, 7, 8, 0, 50),
