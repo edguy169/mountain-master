@@ -156,6 +156,342 @@
   "Annahme. Es gibt nur 30-m-Höhen, der Laserscan deckt hier nichts. Die drei Gipfel waren darin 23 bis 65 m zu niedrig und sind auf ihre echte Höhe gehoben, Lage nach der Landkarte. Der Grat der Cuillin ist dadurch zu rund und zu grün, die vielen Türme und Scharten fehlen (an der Gratüberschreitung sind Gars-bheinn, Caisteal a' Garbh-choire und Thearlaich Dubh Gap rund 50 m zu niedrig). Später nachsehen, ob es feinere freie Höhen für Skye gibt.",
   "Annahme. Der Inaccessible Pinnacle fehlte im Gelände und ist als Turm nachgeformt (30 m langer Grat Richtung Ostsüdost, Flanken 72 Grad, Gipfel 986 m). Er sieht eher wie ein Klotz als wie eine dünne Finne aus. Mit 50 m Gratlänge entstand ein zu schmales Feld, deshalb 30 m.",
   "Annahme. Alle Linien hat das Programm selbst gelegt (im Mittel 233 m verschoben), die Lagen bleiben geschätzt. Die Glen Brittle Memorial Hut liegt 190 m neben der Landkarte, das bleibt so.",
-  "Annahme. Gestein Gabbro, fest (Stufe 0). Baumgrenze 600 m geschätzt, Gletscher gibt es keine."
- ]
+  "Annahme. Gestein Gabbro, fest (Stufe 0). Baumgrenze 600 m geschätzt, Gletscher gibt es keine.",
+  "Version 2. Die West Ridge / Short Side am Inaccessible Pinnacle hat jetzt eine eigene Linie an der Westkante der Nadel. East Ridge und leichtester Weg sind neu gelegt, der leichteste Weg kommt über die Nordseite der Nadel zum Gipfel statt genau über den Ostgrat, weil die Nadel nur wenige Felder hat. Geschätzt."
+ ],
+ "version": 2,
+ "wegpunkte_neu": {
+  "ROUTE_SGRR_DEARG_INACCESSIBLE_PINNACLE_WEST_RIDGE_SHORT_SIDE": {
+   "punkte": [
+    [
+     "Westfuß der Zinne",
+     57.213298,
+     -6.23519,
+     964
+    ],
+    [
+     "Mitte der steilen Westkante",
+     57.213298,
+     -6.23519,
+     964
+    ],
+    [
+     "Oberer Teil der Westkante",
+     57.21334,
+     -6.235021,
+     984
+    ],
+    [
+     "Gipfel Inaccessible Pinnacle",
+     57.213266,
+     -6.234737,
+     986
+    ]
+   ],
+   "enden": [
+    984
+   ]
+  },
+  "ROUTE_SGRR_DEARG_INACCESSIBLE_PINNACLE_EAST_RIDGE_LONG_SIDE": {
+   "punkte": [
+    [
+     "Ostfuß der Zinne (Einstieg Ostgrat)",
+     57.213232,
+     -6.234201,
+     952
+    ],
+    [
+     "Erster Stand auf der Rampe",
+     57.213234,
+     -6.234283,
+     971
+    ],
+    [
+     "Zweiter Stand auf der Schneide",
+     57.213235,
+     -6.234366,
+     984
+    ],
+    [
+     "Gipfel Inaccessible Pinnacle",
+     57.213266,
+     -6.234737,
+     986
+    ]
+   ],
+   "enden": [
+    971,
+    984
+   ]
+  },
+  "MM_NEU_SGURR_DEARG_LEICHTESTER_WEG": {
+   "punkte": [
+    [
+     "Glen Brittle Memorial Hut",
+     57.210579,
+     -6.287649,
+     22
+    ],
+    [
+     "Punkt auf 16 m",
+     57.2103,
+     -6.288291,
+     16
+    ],
+    [
+     "Punkt auf 21 m",
+     57.210465,
+     -6.287616,
+     21
+    ],
+    [
+     "Punkt auf 21 m",
+     57.21043,
+     -6.285962,
+     21
+    ],
+    [
+     "Punkt auf 40 m",
+     57.21039,
+     -6.284143,
+     40
+    ],
+    [
+     "Punkt auf 44 m",
+     57.210563,
+     -6.283799,
+     44
+    ],
+    [
+     "Punkt auf 71 m",
+     57.210516,
+     -6.28165,
+     71
+    ],
+    [
+     "Punkt auf 98 m",
+     57.210466,
+     -6.279335,
+     98
+    ],
+    [
+     "Punkt auf 129 m",
+     57.210416,
+     -6.27702,
+     129
+    ],
+    [
+     "Weg beim Wasserfall Eas Mor",
+     57.210365,
+     -6.274704,
+     159
+    ],
+    [
+     "Punkt auf 165 m",
+     57.210531,
+     -6.27403,
+     165
+    ],
+    [
+     "Punkt auf 181 m",
+     57.210502,
+     -6.272707,
+     181
+    ],
+    [
+     "Punkt auf 188 m",
+     57.210846,
+     -6.272019,
+     188
+    ],
+    [
+     "Punkt auf 206 m",
+     57.21081,
+     -6.270365,
+     206
+    ],
+    [
+     "Punkt auf 224 m",
+     57.210864,
+     -6.268705,
+     224
+    ],
+    [
+     "Punkt auf 251 m",
+     57.210825,
+     -6.266886,
+     251
+    ],
+    [
+     "Punkt auf 269 m",
+     57.211169,
+     -6.266198,
+     269
+    ],
+    [
+     "Punkt auf 305 m",
+     57.211122,
+     -6.264048,
+     305
+    ],
+    [
+     "Punkt auf 327 m",
+     57.211075,
+     -6.261899,
+     327
+    ],
+    [
+     "Punkt auf 353 m",
+     57.211028,
+     -6.259749,
+     353
+    ],
+    [
+     "Punkt auf 402 m",
+     57.210982,
+     -6.257599,
+     402
+    ],
+    [
+     "Punkt auf 433 m",
+     57.210515,
+     -6.256806,
+     433
+    ],
+    [
+     "Punkt auf 484 m",
+     57.210479,
+     -6.255152,
+     484
+    ],
+    [
+     "Punkt auf 546 m",
+     57.210442,
+     -6.253498,
+     546
+    ],
+    [
+     "Westrücken am Window Buttress",
+     57.210406,
+     -6.251845,
+     600
+    ],
+    [
+     "Punkt auf 616 m",
+     57.210388,
+     -6.251018,
+     616
+    ],
+    [
+     "Punkt auf 641 m",
+     57.210894,
+     -6.24949,
+     641
+    ],
+    [
+     "Punkt auf 676 m",
+     57.210955,
+     -6.24816,
+     676
+    ],
+    [
+     "Punkt auf 740 m",
+     57.212074,
+     -6.245923,
+     740
+    ],
+    [
+     "Punkt auf 788 m",
+     57.21203,
+     -6.243939,
+     788
+    ],
+    [
+     "Punkt auf 797 m",
+     57.211657,
+     -6.243304,
+     797
+    ],
+    [
+     "Punkt auf 837 m",
+     57.211703,
+     -6.241313,
+     837
+    ],
+    [
+     "Sgùrr Dearg Beag",
+     57.211659,
+     -6.239329,
+     908
+    ],
+    [
+     "Punkt auf 906 m",
+     57.21181,
+     -6.237993,
+     906
+    ],
+    [
+     "Punkt auf 939 m",
+     57.212671,
+     -6.236272,
+     939
+    ],
+    [
+     "Punkt auf 945 m",
+     57.213699,
+     -6.234994,
+     945
+    ],
+    [
+     "Punkt auf 938 m",
+     57.213645,
+     -6.234584,
+     938
+    ],
+    [
+     "Punkt auf 923 m",
+     57.213544,
+     -6.234095,
+     923
+    ],
+    [
+     "Punkt auf 922 m",
+     57.213361,
+     -6.233943,
+     922
+    ],
+    [
+     "Ostfuß der Zinne (Einstieg Ostgrat)",
+     57.213232,
+     -6.234201,
+     952
+    ],
+    [
+     "Erster Stand auf der Rampe",
+     57.213234,
+     -6.234283,
+     971
+    ],
+    [
+     "Zweiter Stand auf der Schneide",
+     57.213235,
+     -6.234366,
+     984
+    ],
+    [
+     "Gipfel Inaccessible Pinnacle",
+     57.213266,
+     -6.234737,
+     986
+    ]
+   ],
+   "enden": [
+    484,
+    952,
+    971,
+    984
+   ]
+  }
+ },
+ "wegpunkte_grund": "Westkante der Nadel bekommt eine eigene Linie. Der leichteste Weg lief über die Westseite und geht jetzt wie in der Recherche außen herum zum Ostfuß und über den Ostgrat"
 }

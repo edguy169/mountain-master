@@ -10,26 +10,31 @@ Begonnen am 24.12.2026 um 22:20 Uhr. 27 Karten, je Karte ein eigener Agent, drei
 | 67.1 Pedraforca | 34 km² | 13.437 | 6, 0 | 5,4 | ja, ja | 1 Route (Abstieg) | Zwei Linien in der Nordwand des Calderer sind geschätzt (Homedes, Directíssima) |
 | 68.1 Montserrat | 64 km² | 36.095 | 7, 1 | 9,1 | ja, ja | 6 Routen | Wände sind im Gelände niedriger als in der Recherche, die Abschnitte entsprechend gestaucht. Neue Höhenquelle Katalonien (2 m) |
 | 153.1 Sierra Nevada | 93 km² | 28.556 | 5, 2 | 8,9 | ja, ja | 2 Routen, 2 Hütten und Pässe | Refugio de la Caldera und die Route von 1951 geschätzt (später nachsehen) |
-| 69.1 Picos de Europa | 152 km² | 90.669 | 27, 4 | 26,0 | ja, ja | 27 Routen (Naranjo stand 130 m daneben), 2 Orte | Verlauf in den Wänden geschätzt. Torre Cerredo Westwand, welche Route links liegt, ist unklar (später nachsehen) |
+| 69.1 Picos de Europa | 152 km² | 91.051 | 27, 4 | 26,0 | ja, ja | 27 Routen (Naranjo stand 130 m daneben), 2 Orte | Verlauf in den Wänden geschätzt. Torre Cerredo Westwand, welche Route links liegt, ist unklar (später nachsehen) |
 | 56.1 Ben Nevis und Glencoe | 118 km² | 26.872 | 22, 3 | 10,4 | ja, ja | 1 Hütte | Nordseite des Ben Nevis nur aus 30-m-Höhen und zu rund, dort fehlt der Laserscan. Linien vom Programm, geschätzt |
-| 90.1 Romsdal | 119 km² | 60.621 | 15, 4 | 20,2 | ja, ja | 0 | Linien der Trollwand vom Programm, eng beieinander und geschätzt. Baltica läuft ein Stück quer (später nachsehen) |
+| 90.1 Romsdal | 119 km² | 61.289 | 15, 4 | 20,2 | ja, ja | 0 | Linien der Trollwand vom Programm, eng beieinander und geschätzt. Baltica läuft ein Stück quer (später nachsehen) |
 | 248.1 Jebel Toubkal | 155 km² | 62.135 | 12, 4 | 13,1 | ja, ja | Gipfel Toubkal 149 m gerückt | Nur 30-m-Höhen. Alle Linien vom Programm, geschätzt |
-| 60.1 Snowdonia | 155 km² | 38.897 | 19, 3 | 13,0 | ja, ja | Gipfel Snowdon (1,9 km), 1 Route verlegt | Laserscan. Zwei Meldungen der Prüfung angesehen, beide richtig (West Indian Face ist ein Name, Ostgrat meint den Crib Goch) |
-| 150.1 Corno Grande | 69 km² | 20.226 | 6, 2 | 6,9 | ja, ja | 0 | Grenze stellenweise über Rücken. Alle Linien vom Programm, geschätzt |
-| 154.1 Korsika, Monte Cinto | 122 km² | 67.534 | 5, 2 | 19,0 | ja, ja | 0 | Alle Linien vom Programm, geschätzt |
-| 141.1 Lofoten | 126 km² | 43.960 | 12, 3 | 12,0 | ja, ja | 2 Gipfel | Grenze von Hand an der Küste. Svolværgeita ist nach Gelände und Recherche rund 355 m hoch, die Liste nannte 569 m |
+| 60.1 Snowdonia | 155 km² | 38.897 | 19, 3 | 12,8 | ja, ja | Gipfel Snowdon (1,9 km), 1 Route verlegt | Laserscan. Zwei Meldungen der Prüfung angesehen, beide richtig (West Indian Face ist ein Name, Ostgrat meint den Crib Goch) |
+| 150.1 Corno Grande | 69 km² | 22.640 | 6, 2 | 7,3 | ja, ja | 0 | Grenze stellenweise über Rücken. Alle Linien vom Programm, geschätzt |
+| 154.1 Korsika, Monte Cinto | 122 km² | 67.579 | 5, 2 | 19,1 | ja, ja | 0 | Alle Linien vom Programm, geschätzt |
+| 141.1 Lofoten | 126 km² | 43.069 | 12, 3 | 11,6 | ja, ja | 2 Gipfel | Grenze von Hand an der Küste. Svolværgeita ist nach Gelände und Recherche rund 355 m hoch, die Liste nannte 569 m |
 | 89.1 Jotunheimen | 568 km² | 134.375 | 11, 4 | 46,1 | ja, ja | 0 | Grenze von Hand durch die Täler. Der Glittertind liegt außerhalb, die Überschreitung dorthin folgt der Route von Spiterstulen |
 | 58.1 Black Cuillin | 124 km² | 22.008 | 11, 4 | 5,2 | ja, ja | 3 Gipfel gehoben | Nur 30-m-Höhen, Grat zu rund. Inaccessible Pinnacle nachgeformt. Linien vom Programm, geschätzt |
 | 152.1 Stetind | 48 km² | 13.522 | 8, 2 | 5,8 | ja, ja | 2 Zustiege | Linien vom Programm, geschätzt. Im Süden und Westen endet die Karte an geraden Linien |
-| 169.1 Verdon, L'Escalès | 65 km² | 26.998 | 10, 0 | 9,0 | ja, ja | 10 Routen (Ausstiege), Ziel in der Liste 2,7 km daneben | Reihenfolge in der Wand aus der Recherche, Verlauf geschätzt |
+| 169.1 Verdon, L'Escalès | 65 km² | 27.000 | 10, 0 | 8,6 | ja, ja | 10 Routen (Ausstiege), Ziel in der Liste 2,7 km daneben | Reihenfolge in der Wand aus der Recherche, Verlauf geschätzt |
 | 57.1 Cairngorms | 188 km² | 22.971 | 8, 4 | 7,1 | ja, ja | 0 | Fast nur 30-m-Höhen, Wände sind nur steile Hänge. Die Recherche hat dort keine Kletterrouten |
-| 167.1 Orkney | 48 km² | 5.174 | 9, 3 | 2,0 | ja, ja | 2 Gipfel | Old Man steht im Laserscan (132 von 137 m). Original Route am St John's Head ohne Verlauf in der Recherche, fehlt |
+| 167.1 Orkney | 48 km² | 5.347 | 9, 3 | 2,0 | ja, ja | 2 Gipfel | Old Man steht im Laserscan (132 von 137 m). Original Route am St John's Head ohne Verlauf in der Recherche, fehlt |
 | 151.1 Kebnekaise | 120 km² | 26.924 | 5, 2 | 8,8 | ja, ja | 0 | Linien vom Programm, geschätzt. Durlings led später nachsehen |
 | 148.1 Lyngen | 184 km² | 53.753 | 6, 2 | 17,7 | ja, ja | 0 | Linien vom Programm, auf dem Gletscher gerade Striche |
 | 249.1 M'Goun | 252 km² | 51.711 | 3, 2 | 15,0 | ja, ja | 0 | Größer als die Liste, weil die Überschreitung in Agouti beginnt. Nur 30-m-Höhen |
 | 179.1 Calanques | 51 km² | 14.600 | 21, 3 | 4,0 | ja, ja | 3 Routen | Als gewöhnliches Stück gebaut, die Wände stehen im Gelände. In En-Vau liegen zwei Routen 100 bis 200 m daneben (später nachsehen) |
 | 189.1 La Pedriza | 24 km² | 10.267 | 7, 1 | 2,8 | ja, ja | 0 | Als gewöhnliches Stück gebaut. Gipfelfelsen in den 5-m-Höhen geglättet, der leichteste Weg auf den Yelmo ist im Modell leichter als Grad 2 |
 | 157.1 Chibinen | 112 km² | 20.844 | 2, 1 | 7,9 | ja, ja | 2 Routen, Gipfel in der Liste 1,8 km daneben | Verlauf geschätzt |
+
+## Nachgebessert
+
+- Acht Karten sind noch einmal gebaut (Version 2), weil das Gestein dort fester oder brüchiger eingetragen war als in der Recherche: 69.1, 60.1, 169.1, 90.1, 141.1, 154.1, 150.1, 167.1. Beide Prüfungen sagen überall wieder ja. Die Zahlen oben sind die neuen.
+- Alle Karten der Liste und die zwei alten sind mit den zwei neuen Zusatzprüfungen nachgesehen (Routen durch Wasser, still herausgefallene Routen).
 
 ## Hängt
 
