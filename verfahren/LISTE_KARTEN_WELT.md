@@ -208,7 +208,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 103.1 Cederberg | 2 | 250 | Copernicus 30 m |
 | [x] | 101.1 Tafelberg bei Kapstadt | 1 | 113 | Copernicus 30 m |
 | [x] | 186.1 Hell’s Gate | 1 | Felsen | Copernicus 30 m |
-| [ ] | 257.1 Ndoto Mountains | 1 | 113 | Copernicus 30 m |
+| [x] | 257.1 Ndoto Mountains | 1 | 113 | Copernicus 30 m |
 
 ## W10 Alpen, Tatra und Balkan
 

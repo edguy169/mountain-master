@@ -226,7 +226,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 103.1 Cederberg, 250 km²
 - [x] 101.1 Tafelberg bei Kapstadt, 113 km²
 - [x] 186.1 Hell’s Gate, Felsen
-- [ ] 257.1 Ndoto Mountains, 113 km²
+- [x] 257.1 Ndoto Mountains, 113 km²
 - [x] 97.1 Mount Kenya, 134 km²
 - [x] 98.1 Drakensberg, Mont-aux-Sources, 113 km², Gipfel weit weg: Mont-aux-Sources 1,9 km
 - [x] 99.1 Drakensberg, Giant's Castle, 382 km²
