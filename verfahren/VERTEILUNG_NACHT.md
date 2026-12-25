@@ -370,7 +370,7 @@ Er steht im Auftrag des Auftraggebers. Als eine Zeile `Authorization: Bearer <Sc
 - [ ] 261.1 Gurans Himal, Api, 113 km²
 - [ ] 262.1 Gurans Himal, Saipal, 113 km²
 - [ ] 288.1 Labuche / Lapche Kang Group, 113 km²
-- [ ] 291.1 Nalakankar Himal, 113 km²
+- [x] 291.1 Nalakankar Himal, 113 km²
 - [x] 297.1 Yulong Snow Mountains, 113 km²
 
 ## Liste O, Tian Shan, Pamir, Hindukusch

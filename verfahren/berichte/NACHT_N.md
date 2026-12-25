@@ -25,6 +25,7 @@ Läuft seit dem 24.12.2026, 22:31 Uhr. Eine Zeile je Karte, laufend ergänzt.
 | 272.1 Gangdise / Kailash Range | NASA 8 m am Berg, im ganzen Stück 54 % | 174 km² | 40.476 | 3, 2 | 6,6 | ja, ja | keine falsch gemeldet, Linien vom Programm |
 | 238.1 Ganesh und Sringi | NASA 8 m (91 % gemessen), sonst Copernicus | 662 km² | 374.037 | 41 Einträge samt Verweisen | 62,0 | ja, ja | keine falsch gemeldet, Linien vom Programm |
 | 135.1 Daxue Mountains | NASA 8 m (30 % gemessen), sonst Copernicus | 1.421 km² | 550.538 | 37, 12 | 66,5 | ja, ja | keine falsch gemeldet. Drei Lager am Minya Konka lagen 1.200 bis 1.500 m zu hoch, gesetzt |
+| 291.1 Nalakankar Himal | NASA 8 m (99 % gemessen) | 329 km² | 76.943 | 8, 2 | 12,1 | ja, ja | keine falsch gemeldet, Linien vom Programm |
 
 ## Gipfellagen, vor dem Bau geprüft
 
@@ -57,6 +58,7 @@ Am Namcha Barwa (292.1) stimmt die Lage, aber Copernicus ist am Gipfel über 1.0
 - 272.1: Konglomerat, kein Wald, Schneegrenze 5.900 (geschätzt). Der ganze Pilgerweg liegt in der Karte. Unbestiegen, die drei Linien sind nur Erkundungen von 1926.
 - 238.1: Gneis, Baumgrenze 4.000, Schneegrenze 5.300 geschätzt. Ganesh II ist 202 m gehoben. Später nachsehen: Südostgrat am Salasungo (Japaner 1979) liegt eher auf der Ostseite, einige Wandlinien laufen sehr gerade.
 - 135.1: Granit, Baumgrenze 4.000, Schneegrenze 5.000 geschätzt. Größer als in der Liste (723), weil die Ostseite des Minya Konka mit Hailuogou und Yanzigou ganz dabei ist. Zwei Basislager im Westtal liegen nur 60 und 170 m vom Rand.
+- 291.1: Gneis, kein Wald, Schneegrenze 5.800 geschätzt. Die NASA misst den Gipfel 15 m höher (7.709 m), so gelassen. Später nachsehen: Südwand (Versuch 2011) und Nordnordostwand (Fowler 1997) laufen schnurgerade über Vorkämme, die Route von 2000 streift den Kartenrand.
 
 ## Fehler im Programm, behoben
 

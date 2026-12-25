@@ -17,8 +17,8 @@
  ],
  "rgi": 15,
  "halbkugel": "N",
- "baumgrenze": 3750,
- "schneegrenze": 5250,
+ "baumgrenze": 3500,
+ "schneegrenze": 5800,
  "hauptwind_grad": 270,
  "grenze_ring": {
   "kern_m": 1500,
@@ -33,27 +33,38 @@
  "gipfel": [
   {
    "name": "Gurla Mandhata",
-   "lat": 30.43833,
-   "lon": 81.29917,
+   "lat": 30.43842,
+   "lon": 81.297382,
    "z": 7694,
    "id": "OBJ_HIMALAYA_TIBET_HIMALAYA_GURLA_MANDHATA",
-   "suche_m": 150
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 170 m neben der Kartenliste"
   }
  ],
  "waende": [],
- "leichteste_frei": {},
+ "leichteste_frei": {
+  "e01a014": 4
+ },
  "gipfel_heben": true,
  "hinweise_hoehen": [
   "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
- ],
- "zu_pruefen": [
-  "gestein",
-  "baumgrenze",
-  "schneegrenze"
  ],
  "hma_kacheln": [
   572,
   573
  ],
- "luecke_glatt": []
+ "luecke_glatt": [],
+ "gras_bis": 5000,
+ "offen_punkte": [
+  "Kein Wald, Gras bis 5.000 m, Schnee ab 5.800 m und Gneis sind geschätzt (trockene tibetische Seite).",
+  "Alle Linien hat das Programm gelegt (lagen.py rechnen). Lager und Wegpunkte sind geschätzt.",
+  "Der Gipfel ist auf den höchsten gemessenen Punkt gerückt (118 m neben der Landkarte). Dort misst die NASA 7.709 m, 15 m mehr als die 7.694 m der Liste. Die Höhe ist nicht gekappt.",
+  "Die Südwand (Versuch 2011) läuft als gerade Linie von Süden über einen Vorkamm zum Gipfel, nicht nachgelegt. Später nachsehen."
+ ],
+ "leichteste_frei_grund": {
+  "e01a014": "Die Route „Südwestgrat über den Südgipfel (Hiraide und Taniguchi 2011)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a014": 4
+ }
 }
