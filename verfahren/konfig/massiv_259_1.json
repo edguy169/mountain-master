@@ -1,0 +1,99 @@
+{
+ "nr": 207,
+ "name": "Shakhdara Range",
+ "ordner": "massiv_207_shakhdara_range",
+ "stueck": "259.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  207
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32643,
+ "hoehen": [
+  "nasa_hma",
+  "copernicus"
+ ],
+ "rgi": 13,
+ "halbkugel": "N",
+ "baumgrenze": 3500,
+ "schneegrenze": 4900,
+ "hauptwind_grad": 260,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": [],
+  "text": "Geschätzt, Gneis und Marmor nach den Gürteln in den Routenberichten, keine geologische Karte"
+ },
+ "gipfel": [
+  {
+   "name": "Karl Marx Peak",
+   "lat": 37.16106,
+   "lon": 72.48141,
+   "z": 6726,
+   "id": "OBJ_PAMIR_SHAKHDARA_RANGE_KARL_MARX_PEAK",
+   "suche_m": 40
+  },
+  {
+   "name": "Engels Peak",
+   "lat": 37.17124,
+   "lon": 72.51936,
+   "z": 6510,
+   "id": "OBJ_PAMIR_SHAKHDARA_RANGE_ENGELS_PEAK",
+   "suche_m": 40
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "Karl Marx Peak, Nordostwand 2": 4,
+  "e01a061": 4
+ },
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "hma_kacheln": [
+  301
+ ],
+ "luecke_glatt": [],
+ "zu_pruefen": [],
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "gras_bis": 4300,
+ "hoehen_name": "NASA HMA 8 m (Kachel 301), Lücken Copernicus GLO-30",
+ "res": 5,
+ "bild_res": 10,
+ "namen_umschrift": {
+  "пик Карла Маркса": "Karl Marx Peak",
+  "Пик Энгельса": "Engels Peak",
+  "пик Таджикистана": "Pik Tadschikistan",
+  "пик ЛГУ": "Pik LGU",
+  "пик Тбилисского ГУ": "Pik der Universität Tiflis",
+  "пик Московской Правды": "Pik Moskowskaja Prawda",
+  "пик Джентив": "Pik Dschentiw"
+ },
+ "leichteste_frei_grund": {
+  "Karl Marx Peak, Nordostwand 2": "Die Route „Nordwestgrat (Mannschaft aus Dnipropetrowsk 1971)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a061": "Die Route „Überschreitung vom Pik Engels (Budanow 1964)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a018": 4,
+  "e01a061": 4
+ },
+ "offen_punkte": [
+  "Höhen zu rund 74 Prozent aus der NASA-Messung mit 8 m, der Rest Copernicus mit 30 m. In den großen Wänden fehlt die Messung oft, dort ist die Form weicher.",
+  "Pik Engels ist um 65 m auf 6.510 m angehoben. Beide Gipfel stehen auf den Punkten der NASA-Höhen, die zur Landkarte passen.",
+  "Alle Linien hat das Programm nach der Recherche gelegt, die Lagen sind geschätzt. Nur die rechte Kante der Nordwand (Prudnikow) ist oben von Hand auf den Nordwestgrat gelegt.",
+  "Die Grenze läuft als Ring um beide Berge und schneidet im Süden über Grate. Pik Tadschikistan liegt außerhalb.",
+  "Gestein Gneis, Schneegrenze 4.900 m, Baumgrenze 3.500 m und Wiese bis 4.300 m sind geschätzt, nicht nachgeschlagen."
+ ]
+}
