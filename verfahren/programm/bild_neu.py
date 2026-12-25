@@ -1,4 +1,4 @@
-"""Nur das Satellitenbild einer fertigen Karte neu, ohne Neubau: python3 bild_neu.py ORDNER MONATE [KARTENPROJEKT=…] [ohne_schnee] [vorbild=x0,y0,x1,y1] [nur=x0,y0,x1,y1] [nur_wolken] [meer] [roh=0.5] [weiss=1.0] [tage=6] [nehmen=TAG,TAG] [wieder] [schreiben]
+"""Nur das Satellitenbild einer fertigen Karte neu, ohne Neubau: python3 bild_neu.py ORDNER MONATE [KARTENPROJEKT=…] [ohne_schnee] [vorbild=x0,y0,x1,y1] [nur=x0,y0,x1,y1] [nur_wolken] [meer] [roh=0.5] [weiss=1.0] [satt=1] [tage=6] [nehmen=TAG,TAG] [wieder] [schreiben]
 Sucht über alle Jahre die Tage, an denen die Karte am freiesten ist (Wolkenmaske von Sentinel-2), nimmt je Punkt den Median der klaren Tage und gleicht die Farben an das alte Bild an.
 MONATE wie 8,9,10. ohne_schnee: Tage mit wenig Schnee zuerst. vorbild: Ausschnitt (Anteile 0 bis 1) des alten Bilds, dessen Farben gelten. nur: nur dieser Ausschnitt wird ersetzt, mit weichem Rand.
 nur_wolken: ersetzt nur weiße Flecken neben Firn und Eis samt Schatten. Ohne schreiben entsteht nur der Vergleich /tmp/bn_ORDNER.jpg (oben alt, unten neu)"""
@@ -74,6 +74,7 @@ for c in range(3):
 neu=np.clip(neu,0,255)
 if 'roh' in opt:      # altes Bild taugt nicht als Vorbild (Winter): die gemessenen Farben, Zahl = Kontrast
     y=(roh/255)**2;neu=255*np.clip(y/float(opt.get('weiss',1.)),0,1)**float(opt['roh'])
+    neu=neu*float(opt.get('satt',1))+neu.mean(2,keepdims=True)*(1-float(opt.get('satt',1)))
 if 'meer' in A:      # kleine Insel: ruhiges dunkles Meer ohne Wellenmuster und Streifenkanten, das Land aus den rohen Werten
     was=np.isin(PK.felder(D)['boden'],[i for i,b in enumerate(fj['verzeichnis']['boden']) if b=='Wasser']);e=np.ones((ST[0]['ny']+512,ST[0]['nx']+512),'u1')
     for f in glob.glob(D+'gelaende/0_*.mmk'):
