@@ -222,7 +222,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 171.1 Smith Rock State Park, Felsen
 - [x] 164.1 Damaraland / Spitzkoppe, 113 km²
 - [x] 155.1 Warrumbungles, 123 km²
-- [ ] 299.1 Hoggar / Ahaggar, 113 km²
+- [x] 299.1 Hoggar / Ahaggar, 113 km²
 - [x] 103.1 Cederberg, 250 km²
 - [x] 101.1 Tafelberg bei Kapstadt, 113 km²
 - [x] 186.1 Hell’s Gate, Felsen

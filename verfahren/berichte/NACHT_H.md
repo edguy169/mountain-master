@@ -22,6 +22,7 @@ Beginn 24.12.2026, 22:20 Uhr. Eine Zeile je fertige Karte, laufend ergänzt. Dre
 | 227.1 Mulanje Massif | 96,7 | 22.882 | 24, 1 | 5,1 | ja, ja | Gipfel 149 m nach Süden auf den höchsten Punkt gerückt, leichtester Weg auf den Kamm des Ostgrats gelegt, Nkhalango Khoswe gerade durch die Westwand gelegt. | Fast alle Kletterlinien, der Aufstieg auf den Ostgrat, Waldgrenze und Grasland geschätzt, Westwand aus groben Höhen etwas zu glatt. |
 | 100.1 Drakensberg, Champagne Castle | 119,7 | 24.788 | 6, 2 | 8,0 | ja, ja | Keith-Bush-Lager, Nkosazana-Höhle und der Weg über den Gray's Pass nach OpenStreetMap gesetzt, der Gipfel stimmte schon. | Wände an Monk's Cowl und Cathkin Peak aus groben Höhen steiler nachgeformt, Sterkhorn um rund 90 m gehoben, Sandstein unter 1.900 m und Wald nur bis 1.700 m geschätzt, kein Eis und keine Lawinen. |
 | 186.1 Hell’s Gate | 0,0 | 72 | 11, 1 | 0,2 | ja, ja | Turm nach OpenStreetMap gesetzt (Recherche 14 m daneben), Kletterlinien an die passenden Seiten gelegt, Straßenseite ist Nordwesten | Turm ohne Laserscan nachgebaut, 40 m hoch nach der Recherche, Grundriss und genaue Linien geschätzt, Seite von Recompense, Compensation und The Groove nicht belegt |
+| 299.1 Hoggar / Ahaggar | 86,2 | 3.766 | 2, 2 | 3,0 | ja, ja | Gipfel in der Kartenliste 440 m nach Osten auf den höchsten Punkt gerückt, Lager am Fuß des Tahat 600 m nach Südwesten ins Tal auf 2.200 m gerückt. | Trockentäler nicht als Wasser eingetragen, Lager, Vierkantfels, beide Weglinien und die Gesteinsgrenze bei 2.150 m geschätzt. |
 
 ## Hängt
 
