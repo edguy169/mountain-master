@@ -94,7 +94,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [ ] 45.1 Übrige Berge in Japan, Daisen, 113 km²
 - [ ] 46.1 Übrige Berge in Japan, Rishiri, 113 km²
 - [ ] 210.1 Kilimanjaro, 226 km²
-- [ ] 289.1 Meru Massif, 113 km²
+- [x] 289.1 Meru Massif, 113 km²
 - [ ] 290.1 Mount Cameroon, 113 km²
 - [ ] 303.1 Virunga, 113 km²
 - [ ] 295.1 Tibesti, Emi Koussi, 113 km²
