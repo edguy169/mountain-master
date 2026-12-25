@@ -32,7 +32,7 @@
  },
  "gestein": {
   "standard": "Rhyolith",
-  "fest": 2,
+  "fest": 1,
   "flaechen": []
  },
  "gipfel": [
@@ -47,20 +47,25 @@
  ],
  "waende": [],
  "leichteste_frei": {
-  "e01a452": 7
+  "e01a452": 7,
+  "e01a454": 7
  },
  "hinweise_hoehen": [
   "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
  ],
  "leichteste_frei_grund": {
-  "e01a452": "Die Route „Nordwestwand, Karlsruher Weg“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 7. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+  "e01a452": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 7, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a454": "Die Route „Nordwestwand, Karlsruher Weg“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 7. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
  },
  "leichteste_frei_netz": {
-  "e01a452": 7
+  "e01a452": 7,
+  "e01a454": 7
  },
  "offen_punkte": [
   "Annahme. Die Grenze rechnet das Programm selbst als Ring um den Monte Cinto, 122 km² (Liste 113). Haut-Asco, die Hütten Ercu und Tighjettu und die Paglia Orba liegen darin. Der höchste Punkt der Grenze liegt bei 2400 m, dort läuft sie über einen Kamm.",
   "Annahme. Alle Linien hat das Programm selbst gelegt (im Mittel 155 m verschoben), die Lagen bleiben geschätzt. Der Gipfel stimmt mit der Landkarte (13 m).",
-  "Annahme. Gestein Rhyolith, brüchig (Stufe 2) nach der Recherche. Es ist altes Vulkangestein ohne Vulkanform, deshalb als gewöhnliches Hochgebirge gebaut. Baumgrenze 1800 m und Schneegrenze 3400 m sind geschätzt, Gletscher gibt es keine."
- ]
+  "Annahme. Gestein Rhyolith, brüchig (Stufe 2) nach der Recherche. Es ist altes Vulkangestein ohne Vulkanform, deshalb als gewöhnliches Hochgebirge gebaut. Baumgrenze 1800 m und Schneegrenze 3400 m sind geschätzt, Gletscher gibt es keine.",
+  "Festigkeit des Gesteins am 25.12.2026 an die Recherche angeglichen und neu gebaut (Version 2)."
+ ],
+ "version": 2
 }
