@@ -17,7 +17,7 @@ Berichtigt ist nur die Recherche (`recherche/`). Die Karten ziehen danach nach, 
 | 23.1 Rax | fertig | Keine Funde |
 | 1.2 Cho Oyu (02) | fertig | Nangpa La lag 7,3 km falsch (Versuch 1952) |
 | 127.1 Manaslu (101) | fertig | Naike-Col 590 m gerückt (4 Routen) |
-| 10.1 Denali, 24.1 Ortler und Brenta, 25.1 Bernina, 38 Whitney und Temple Crag | fertig | Hütten und Pässe stimmen in den Karten schon. Campanile Basso: Punkte zu eng für die Messung, bleibt. Piz Morteratsch: der Grat kommt wirklich von der Fuorcla Prievlusa |
+| 10.1 Denali, 24.1 Ortler und Brenta, 25.1 Bernina, 38 Whitney und Temple Crag, Combin (3.1, 3.4) | fertig | Hütten und Pässe stimmten in den Karten schon, jetzt auch in der Recherche (Silverthrone Col, Chamanna Coaz, Whitney Russell Col, Winchell Col, Col d’Amiante). Campanile Basso: Punkte zu eng für die Messung, bleibt. Piz Morteratsch: der Grat kommt wirklich von der Fuorcla Prievlusa |
 
 ## Lagen stehen auch in den Konfigs
 
