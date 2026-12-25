@@ -1,0 +1,436 @@
+{
+ "nr": 241,
+ "name": "Tibesti, Toussidé",
+ "ordner": "massiv_241_tibesti_tousside",
+ "stueck": "296.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  241
+ ],
+ "landschaft": [
+  "grob",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32633,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 16,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 9999,
+ "schneegrenze": 9999,
+ "hauptwind_grad": 275,
+ "gestein": {
+  "standard": "Basalt",
+  "fest": 2,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Toussidé",
+   "lat": 21.04083,
+   "lon": 16.47278,
+   "z": 3315,
+   "id": "OBJ_AFRICA_SAHARA_TOUSSIDE",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "wueste": true,
+ "res": 5,
+ "bild_res": 10,
+ "vulkan": {
+  "asche_bis": 38,
+  "lava_ab": 28,
+  "lava_hoch": 3.0,
+  "gras_bis": 0,
+  "eis_heute": false
+ },
+ "grob_rand": [
+  0.1,
+  0.12,
+  0.1,
+  0.12
+ ],
+ "offen_punkte": [
+  "Gestein: Basalt und verwandte Laven, brüchig, dazu Asche, Sand und Schutt. Art und Festigkeit geschätzt, nicht nachgeschlagen.",
+  "Wüste: kein Wald, keine Wiese, kein Eis. Der Boden ist als Wüstenboden mit Vulkanasche und Lava gerechnet.",
+  "Höhen nur aus dem 30-m-Modell (Copernicus), feine Formen am Kraterrand fehlen.",
+  "Alle Routen hat das Programm selbst gelegt, die Lagen der Zwischenpunkte bleiben geschätzt.",
+  "Grenze von Hand gesetzt (grenze_punkte), damit die Caldera Trou au Natron südöstlich vom Gipfel ganz drin ist. Von der flachen Yirrigué-Caldera im Nordosten ist nur ein Teil auf der Karte."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "grenze_punkte": [
+  {
+   "name": "Rand 1",
+   "lat": 20.9335,
+   "lon": 16.57158,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 2",
+   "lat": 20.93396,
+   "lon": 16.56178,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 3",
+   "lat": 20.93632,
+   "lon": 16.55257,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 4",
+   "lat": 20.94054,
+   "lon": 16.54396,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 5",
+   "lat": 20.9463,
+   "lon": 16.53656,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 6",
+   "lat": 20.95355,
+   "lon": 16.53053,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 7",
+   "lat": 20.96182,
+   "lon": 16.52629,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 8",
+   "lat": 20.97053,
+   "lon": 16.52408,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 9",
+   "lat": 20.97948,
+   "lon": 16.52332,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 10",
+   "lat": 20.98791,
+   "lon": 16.51943,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 11",
+   "lat": 20.99321,
+   "lon": 16.51189,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 12",
+   "lat": 20.99465,
+   "lon": 16.50238,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 13",
+   "lat": 20.99463,
+   "lon": 16.49257,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 14",
+   "lat": 20.99381,
+   "lon": 16.48304,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 15",
+   "lat": 20.99284,
+   "lon": 16.47351,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 16",
+   "lat": 20.99706,
+   "lon": 16.46489,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 17",
+   "lat": 21.00207,
+   "lon": 16.45715,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 18",
+   "lat": 21.00528,
+   "lon": 16.44795,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 19",
+   "lat": 21.00877,
+   "lon": 16.43903,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 20",
+   "lat": 21.01397,
+   "lon": 16.43129,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 21",
+   "lat": 21.02071,
+   "lon": 16.42478,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 22",
+   "lat": 21.02861,
+   "lon": 16.42005,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 23",
+   "lat": 21.03738,
+   "lon": 16.41737,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 24",
+   "lat": 21.04652,
+   "lon": 16.41687,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 25",
+   "lat": 21.05511,
+   "lon": 16.41927,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 26",
+   "lat": 21.06354,
+   "lon": 16.42296,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 27",
+   "lat": 21.07136,
+   "lon": 16.42794,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 28",
+   "lat": 21.07748,
+   "lon": 16.43536,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 29",
+   "lat": 21.08176,
+   "lon": 16.44349,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 30",
+   "lat": 21.08423,
+   "lon": 16.45304,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 31",
+   "lat": 21.08458,
+   "lon": 16.46257,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 32",
+   "lat": 21.08291,
+   "lon": 16.47199,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 33",
+   "lat": 21.07997,
+   "lon": 16.4813,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 34",
+   "lat": 21.0776,
+   "lon": 16.49048,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 35",
+   "lat": 21.07303,
+   "lon": 16.49884,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 36",
+   "lat": 21.06772,
+   "lon": 16.50687,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 37",
+   "lat": 21.06284,
+   "lon": 16.51519,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 38",
+   "lat": 21.05672,
+   "lon": 16.52205,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 39",
+   "lat": 21.04962,
+   "lon": 16.52805,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 40",
+   "lat": 21.04271,
+   "lon": 16.53433,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 41",
+   "lat": 21.03766,
+   "lon": 16.54265,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 42",
+   "lat": 21.03437,
+   "lon": 16.55156,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 43",
+   "lat": 21.02848,
+   "lon": 16.55856,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 44",
+   "lat": 21.02192,
+   "lon": 16.565,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 45",
+   "lat": 21.01866,
+   "lon": 16.5742,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 46",
+   "lat": 21.01661,
+   "lon": 16.58342,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 47",
+   "lat": 21.01281,
+   "lon": 16.59232,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 48",
+   "lat": 21.00739,
+   "lon": 16.60006,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 49",
+   "lat": 21.00061,
+   "lon": 16.60633,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 50",
+   "lat": 20.99249,
+   "lon": 16.61111,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 51",
+   "lat": 20.98379,
+   "lon": 16.61385,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 52",
+   "lat": 20.97484,
+   "lon": 16.61451,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 53",
+   "lat": 20.96591,
+   "lon": 16.61329,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 54",
+   "lat": 20.95727,
+   "lon": 16.60995,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 55",
+   "lat": 20.94973,
+   "lon": 16.6049,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 56",
+   "lat": 20.94304,
+   "lon": 16.59793,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 57",
+   "lat": 20.93819,
+   "lon": 16.59009,
+   "art": "tal"
+  },
+  {
+   "name": "Rand 58",
+   "lat": 20.93489,
+   "lon": 16.58111,
+   "art": "tal"
+  }
+ ]
+}

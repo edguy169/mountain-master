@@ -85,7 +85,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 290.1 Mount Cameroon | 1 | 113 | Copernicus 30 m |
 | [x] | 303.1 Virunga | 1 | 113 | Copernicus 30 m |
 | [ ] | 295.1 Tibesti, Emi Koussi | 1 | 113 | Copernicus 30 m |
-| [ ] | 296.1 Tibesti, Toussidé | 1 | 113 | Copernicus 30 m |
+| [x] | 296.1 Tibesti, Toussidé | 1 | 113 | Copernicus 30 m |
 | [x] | 274.1 Ross Island, Mount Erebus | 1 | 113 | REMA 2 m |
 | [x] | 275.1 Ross Island, Mount Terror | 1 | 113 | REMA 2 m |
 | [x] | 277.1 Vatnajökull / Öræfi | 1 | 113 | Copernicus 30 m |

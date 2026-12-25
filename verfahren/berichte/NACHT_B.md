@@ -21,6 +21,7 @@ Chat Südpol und Abenteuerkarten. Alle Karten nur mit `verfahren/programm/` geba
 | 45.1 Daisen | 32.475 | 12 | 8,9 | ja, ja | Lageprüfung meldet Ost- und Westrippe des Misen-Grats als falsch. Das sind zwei Rippen in der Nordwand, die Lage stimmt |
 | 46.1 Rishiri | 27.350 | 7, dazu 2 Verweise | 6,7 | ja, ja | Alle Linien vom Programm gelegt, Start der Wege oberhalb der Orte |
 | 274.1 Mount Erebus | 21.378 | 4, dazu 2 Verweise | 8,1 | ja, ja | Gipfel auf die höchste Stelle des Kraterrands gesetzt, Höhen dort 22 m zu hoch und auf 3794 m gebracht. Meereis vor den beiden Kaps ist mit drin |
+| 296.1 Toussidé | 13.839 | 1, dazu 2 Verweise | 4,8 | ja, ja | Mit der Caldera Trou au Natron. Die Salzkruste darin steht als Wasser in der Karte, in Wahrheit ist sie meist trocken |
 <!-- neue Zeile hier -->
 
 ## Hängt

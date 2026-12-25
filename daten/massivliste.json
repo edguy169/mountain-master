@@ -99613,6 +99613,21 @@
 "lon": 16.47278,
 "koord": "gut",
 "neu": false
+},
+{
+"id": "NEBEN_296_1_PUNKT_1_639_1639",
+"name": "Punkt 1.639",
+"hoehe": 1639.0,
+"wichtig": "C",
+"routen": 0,
+"lat": 20.962916,
+"lon": 16.563977,
+"koord": "gut",
+"neu": true,
+"nebengipfel_von": "OBJ_AFRICA_SAHARA_TOUSSIDE",
+"schartenhoehe": 104,
+"benannt": false,
+"stueck": "296.1"
 }
 ]
 },
