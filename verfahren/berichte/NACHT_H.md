@@ -43,6 +43,7 @@ Bisher keine.
 - 186.1 Hell's Gate: Höhe und Grundriss von Fischer's Tower (Recherche rund 40 m), Seite von Recompense, Compensation und The Groove. Der Pfeiler Fischer's Cliff ist nicht nachgebaut.
 - 174.1 Peña de Bernal: Den freien Höhen fehlen 172 m, der Felsen ist nachgeformt. Lage der Kapelle geschätzt, der Normalweg macht davor einen Haken, Linien der Nordseite kreuzen sich teils.
 - 299.1 Hoggar: Lager und Vierkantfels geschätzt, kleiner Haken im Normalweg.
+- 282.1 Ras Dashen: Die Hänge im Westen stehen meist als Geröll, dort könnten Äcker sein. Der Anmarsch von Sankaber beginnt erst im Meshaha-Tal.
 
 ## Alte Karte Wadi Rum
 

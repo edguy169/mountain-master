@@ -83,3 +83,9 @@ Vorschlag nach der Nacht: Liegt der gefundene Wandpunkt am oberen Rand des Netze
 
 - **Abseilen und leichtester Weg vertauscht (Liste H, 25.12.2026, nicht geändert).** `kletter.py neu` macht aus dem Abseilen einen Verweis auf den leichtesten Weg und lässt den leichtesten Weg als eigene Linie stehen. Umgehung: in der Konfig berichtigen.
 - **J, 25.12.2026. `lagen.py gipfel setzen` rückt weiter als `suche_m`** (Svolværgeita, 1,5 km auf einen fremden Gipfel). Vorschlag: nie weiter rücken als `suche_m`. Außerdem liest `lagepruefung.py` Himmelsrichtungen aus Eigennamen (West Indian Face).
+
+- **`lagen.py rechnen` brach ab, wenn ein Wegpunkt außerhalb der Karte liegt (Liste H, 25.12.2026, behoben).** `wegpunkte.py`. Solche Routen (Anmarsch von weit her) bleiben jetzt, wie sie in der Recherche stehen, der Rest wird gerechnet.
+
+- **Trockentäler als Flüsse (Liste H, 25.12.2026, behoben).** Schalter `wasser_linien`: false.
+
+- **Lawinen in den Tropen (Liste H, 25.12.2026, nicht geändert).** `gefahren.py` nimmt Schnee schon ab 300 m unter der Baumgrenze an, am Ras Dashen gab das 1.346 Lawinenhänge. Umgehung: `schnee_ab` 9999. Fertige Karten zwischen den Wendekreisen darauf ansehen.

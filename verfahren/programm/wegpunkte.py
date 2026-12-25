@@ -121,10 +121,12 @@ def rechnen(nr):
     for _,D,r in ordn:
         if D['ziel'] in G.K.get('wegpunkte_genau',[]):continue      # Recherche liegt schon auf wenige Meter genau auf dem Gelände (Campanile Basso)
         if not r['wegpunkte']:continue      # Route ohne Lage in der Recherche
+        weg_=[p['name'] for p in r['wegpunkte'] for c_ in [G.ij(p['lat'],p['lon'])] if not(0<=c_[0]<G.z.shape[0] and 0<=c_[1]<G.z.shape[1]) and (p['name'],p['z']) not in fest]
+        if weg_:print('bleibt wie in der Recherche, Punkte außerhalb der Karte:',D['name'],r['name'],weg_[:4]);continue      # Anmarsch von weit her (Sankaber am Ras Dashen), sonst Abbruch
         wp=r['wegpunkte'];zs=[p['z'] for p in wp];n=len(wp);cells=[seite.get((r['id'],p['name'],p['z'])) or holen(p) for p in wp]
         # Wendepunkte (zwischendurch mehr als 40 m bergab) brauchen einen Platz, sonst findet der Weg sie nicht: nächste Stelle mit ihrer Höhe, auf Graten auf dem Grat
         def nahe(p,grat,weit=80):
-            i,j=G.ij(p['lat'],p['lon']);a=G.z[i-weit-10:i+weit+11,j-weit-10:j+weit+11];t=(a-cv2.blur(a,(11,11)))[10:-10,10:-10];a=a[10:-10,10:-10];yy,xx=np.indices(a.shape);d=np.hypot(yy-weit,xx-weit)*G.r;k=d+np.maximum(np.abs(a-p['z'])-6,0)*15-(np.clip(t,0,12)*25 if grat else 0);q=np.unravel_index(k.argmin(),k.shape);return i-weit+int(q[0]),j-weit+int(q[1])
+            i0_,j0_=G.ij(p['lat'],p['lon']);i=min(max(i0_,weit+10),G.z.shape[0]-weit-11);j=min(max(j0_,weit+10),G.z.shape[1]-weit-11);a=G.z[i-weit-10:i+weit+11,j-weit-10:j+weit+11];t=(a-cv2.blur(a,(11,11)))[10:-10,10:-10];a=a[10:-10,10:-10];yy,xx=np.indices(a.shape);d=np.hypot(yy-weit+i-i0_,xx-weit+j-j0_)*G.r;k=d+np.maximum(np.abs(a-p['z'])-6,0)*15-(np.clip(t,0,12)*25 if grat else 0);q=np.unravel_index(k.argmin(),k.shape);return i-weit+int(q[0]),j-weit+int(q[1])
         gratroute=r.get('linie_art')=='grat'
         def umweg(c,i):      # der Punkt auf dem Grat darf kein Umweg zwischen seinen Nachbarn sein, sonst ist es ein anderer Grat
             v=G.ij(wp[i-1]['lat'],wp[i-1]['lon']) if cells[i-1] is None else cells[i-1];h=G.ij(wp[i+1]['lat'],wp[i+1]['lon']) if cells[i+1] is None else cells[i+1];q=lambda a,b:math.hypot(a[0]-b[0],a[1]-b[1])*G.r
