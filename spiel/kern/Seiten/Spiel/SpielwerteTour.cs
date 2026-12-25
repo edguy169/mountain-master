@@ -185,10 +185,11 @@ public sealed partial class Spielwerte
 
     // ---- Bericht ----------------------------------------------------------------------------------------------------------------------------------------------
 
+    /// <summary>Auf den festen Touren der Kindheit gibt es weder Rekorde noch Ruhm, dort hat die Regie mitgeholfen.</summary>
     public JsonObject Bericht()
     {
         if (_t.Abenteuer?.Bericht is not null) return Abenteuerberichtseite();
-        var zeilen = _t.Expedition ? Expeditionsbericht() : (_kern.Szenen?.Bericht() ?? Array.Empty<Berichtszeile>()).Select(z => Paar(_kern.Texte.Hole(z.Name), Zahlen(z), Berichtart(z))); return new JsonObject { ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year - JahreFrueher), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject(), ["geschichte"] = Kind is not null, ["zeilen"] = Liste(zeilen) };
+        var zeilen = _t.Expedition ? Expeditionsbericht() : (_kern.Szenen?.Bericht() ?? Array.Empty<Berichtszeile>()).Where(z => Lehre is not { Plan.Frei: false } || z.Art is not ("stil" or "geklettert" or "stufe" or "neu" or "ansehen" or "ruhm")).Select(z => Paar(_kern.Texte.Hole(z.Name), Zahlen(z), Berichtart(z))); return new JsonObject { ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year - JahreFrueher), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject(), ["geschichte"] = Kind is not null, ["zeilen"] = Liste(zeilen) };
     }
     /// <summary>Große Zahlen bekommen die Trennzeichen der Sprache.</summary>
     private string Zahlen(Berichtszeile z) => z.Art is "ansehen" or "ruhm" && double.TryParse(z.Wert.Werte.GetValueOrDefault("zahl"), System.Globalization.CultureInfo.InvariantCulture, out double x) ? Fmt.Zahl(x) : _kern.Texte.Hole(z.Wert);

@@ -58,13 +58,14 @@ public sealed class Lehrtour
     internal void Loese() { if (_k.Welt is { } w) w.Wetter.Regie = null; if (_k.Bergtour is { } t) t.Regie = null; _gesperrt.Clear(); if (_k.Szenen is { } s) s.Halt = null; }
 
     /// <summary>Sind sie von selbst umgekehrt, gibt es alles, was weiter oben kommt, heute nicht mehr.</summary>
+    private bool AufEis(Bewegung.Stelle st) => st.Glieder.Any(x => _k.Gelaende!.Gletscher[x.Feld] != 0 || _k.Gelaende.Eis[x.Feld] > 0);
     private void Ueberspringe() { if (Plan.Frei && Gruppe is { } gr && gr.Lebende.Count() < gr.Leute.Count) { _nr = Plan.Lektionen.Length; return; } bool zurueck = (Plan.Selbst || Plan.Frei) && Gruppe is { Umgekehrt: true }; while (_nr < Plan.Lektionen.Length && (!Gilt(Plan.Lektionen[_nr].Wenn) || zurueck && Plan.Lektionen[_nr].Wo is (Lektionsort.Hinauf or Lektionsort.Fels or Lektionsort.Eis or Lektionsort.Oben))) _nr++; }
     /// <summary>Ist die nächste Lektion hier dran?</summary>
     private bool Dran(Berggruppe g) { Ueberspringe(); return _nr < Plan.Lektionen.Length && Plan.Lektionen[_nr].Seite.Length == 0 && Da(Plan.Lektionen[_nr], g); }
     private bool Da(Lektion l, Berggruppe g) => g.Stand != Gruppenstand.Unterwegs || l.Wo switch
     {
         Lektionsort.Unten => true, Lektionsort.Hinauf => g.Abwaerts || g.Geschafft >= l.Anteil, Lektionsort.Fels => g.Abwaerts || g.Geschafft >= l.Anteil && g.Naechste.Klettern || g.Geschafft >= l.Spaetestens || g.Stelle >= g.Weg.Stellen.Count - 1,
-        Lektionsort.Eis => g.Abwaerts || g.Geschafft >= Math.Max(l.Anteil, .85) || g.Geschafft >= l.Anteil && g.Naechste.Glieder.Any(x => _k.Gelaende!.Gletscher[x.Feld] != 0 || _k.Gelaende.Eis[x.Feld] > 0),
+        Lektionsort.Eis => g.Abwaerts || g.Geschafft >= Math.Max(l.Anteil, .85) || AufEis(g.Naechste) && (g.Geschafft >= l.Anteil || !g.Weg.Stellen.Skip(g.Stelle + 1).Any(AufEis)),        // spätestens auf dem letzten Stück Eis, danach kommt nur noch Fels
         Lektionsort.Schwerste => g.Abwaerts || g.Stelle >= g.Weg.Stellen.Count - 1 || g.Geschafft >= l.Anteil && g.Naechste.Wert >= g.Weg.Stellen.Where((_, i) => i > g.Weg.Stellen.Count * l.Anteil).Max(x => x.Wert), Lektionsort.Oben => g.Abwaerts, Lektionsort.Hinunter => g.Abwaerts && g.Stelle >= l.Anteil * g.Weg.Stellen.Count, _ => false,
     };
 

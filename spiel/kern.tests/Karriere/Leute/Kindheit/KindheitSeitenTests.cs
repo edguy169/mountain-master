@@ -40,14 +40,15 @@ public static class KindheitSeitenTests
         }
     }
 
+    /// <summary>Zwei je Region. Fünfzig auf einmal gibt es in der Testkonsole, ganze-kindheit --wild --laden 12 --zahl 50, das dauert rund zehn Minuten.</summary>
     [Pruefung]
-    public static void Fuenfzig_mit_zufaelligen_Klicks_jede_zweite_mit_Laden_mittendrin()
+    public static void Zufaellige_Klicks_jede_zweite_mit_Laden_mittendrin()
     {
-        int geladen = 0, tot = 0; for (int i = 0; i < 50; i++)
+        int geladen = 0, tot = 0; for (int i = 0; i < 14; i++)
         {
             using var g = new GanzeKindheit(1000 + i, false, null, i % 4 < 2 ? "de" : "en") { Stark = i % 3 == 0, EigeneHoechstens = i % 3 }; try { g.Spiele(Regionen[i % 7], i % 2 == 0 ? 12 : 0, true, "", i / 7 % 2); } catch (Exception e) { throw new PruefungFehlt($"Nummer {i}, {Regionen[i % 7]}: {e.Message} {e.StackTrace} nach {g.Weg[Math.Max(0, g.Weg.Length - 300)..]}"); } geladen += g.Geladen; if (g.Kern.Kindheit!.Stand == Kindheitsstand.Gestorben) tot++;
         }
-        Console.WriteLine($"  {geladen} mal geladen, {tot} auf einer eigenen Tour gestorben"); Ist.Wahr(geladen > 100, "geladen wurde oft genug");
+        Console.WriteLine($"  {geladen} mal geladen, {tot} auf einer eigenen Tour gestorben"); Ist.Wahr(geladen > 30, "geladen wurde oft genug");
     }
 
     [Pruefung]

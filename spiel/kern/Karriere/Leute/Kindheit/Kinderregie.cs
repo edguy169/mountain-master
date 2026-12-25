@@ -28,7 +28,7 @@ internal sealed class Kinderregie : IRegie
         // Der Mentor zieht mit am Seil, viel länger als ein geübter Bergsteiger brauchen sie deshalb nirgends
         double hoechstens = Math.Max(.1, st.Minuten / 60 * (g.Abwaerts ? Hinab : Hinan)); return e with { Ausgang = a, Stunden = g.Seile.Count > 0 && !_selbst ? Math.Min(e.Stunden, hoechstens) : e.Stunden, SeilKlemmt = false, Stuecke = e.Stuecke.Select(s => s.Unfaelle.Count == 0 && s.Verloren is null ? s : s with { Verloren = null, Unfaelle = s.Unfaelle.Select(Milde).ToArray() }).ToArray() };
     }
-    private Unfall Milde(Unfall u) => u with { Folge = u.Folge == Unfallfolge.Heil || !_verletzt ? Unfallfolge.Heil : Unfallfolge.Leicht, Stufe = u.Stufe is null ? null : 1, InDerSpalte = false, Lage = null, Gehalten = true, HoeheM = Math.Min(u.HoeheM, 3) };
+    private Unfall Milde(Unfall u) => u with { Folge = u.Folge == Unfallfolge.Heil || !_verletzt ? Unfallfolge.Heil : Unfallfolge.Leicht, Stufe = 1, InDerSpalte = false, Lage = null, Gehalten = true, HoeheM = Math.Min(u.HoeheM, 3) };
 
     public bool HilftHinueber(Berggruppe g) => g.OhneFortschritt > OhneFortschritt;
 

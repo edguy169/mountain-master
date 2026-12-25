@@ -78,6 +78,8 @@ public sealed partial class Spielwerte
 
     // ---- Was der Mentor davon hält (P170, P188) --------------------------------------------------------------------------------------------------------
 
+    /// <summary>ANNAHME: Ab der vierten Nacht rät der Mentor ab, verbieten tut er es nicht.</summary>
+    private const int VieleNaechte = 3;
     private bool ZuLang => _z.GepacktFuer == Packschluessel && _z.Naechte + 1 > Zeittage;
     /// <summary>Er verbietet nur, wobei kein vernünftiger Mensch geht: Sturm, Gewitter, Dauerregen, starker Schneefall, und Lawinenhänge in den zwei Tagen nach einem Sturm.</summary>
     private string Verbot()
@@ -95,7 +97,7 @@ public sealed partial class Spielwerte
     }
     private JsonObject? Eigenblatt(string seite)
     {
-        if (!Eigen || seite != Seitennamen.Ziel && seite != Seitennamen.Route && seite != Seitennamen.Packliste && seite != Seitennamen.Linie) return null; string was = seite == Seitennamen.Ziel ? Rat() : seite == Seitennamen.Packliste && !_t.Laeuft && ZuLang ? Ferien ? "lang" : "schule" : "";
+        if (!Eigen || seite != Seitennamen.Ziel && seite != Seitennamen.Route && seite != Seitennamen.Packliste && seite != Seitennamen.Linie) return null; string was = seite == Seitennamen.Ziel ? Rat() : seite == Seitennamen.Packliste && !_t.Laeuft && ZuLang ? Ferien ? "lang" : "schule" : seite == Seitennamen.Packliste && !_t.Laeuft && _z.GepacktFuer == Packschluessel && _z.Naechte > VieleNaechte ? "weit" : "";
         return new JsonObject
         {
             ["aktiv"] = true, ["zeigt"] = "", ["wartet"] = false, ["text"] = was.Length > 0 ? T("karriere_kindheit.rat_" + was) : "", ["name"] = K(Kind!.Mentor).Vorname, ["gesicht"] = Gesicht(Kind.Mentor), ["fehlt"] = Texteliste(new[] { "wuerfeln", "gegend", "neue_linie" }), ["ueberspringen"] = "", ["tabelle"] = new JsonArray(),

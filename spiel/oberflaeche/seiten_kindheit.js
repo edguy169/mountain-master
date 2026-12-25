@@ -56,6 +56,9 @@
     if (!jetzt) return;
     if (jetzt.zeigt) unten.querySelectorAll(PLATZ[jetzt.zeigt] || '[data-merk="' + jetzt.zeigt + '"]').forEach(function (e) { e.classList.add('leuchtet'); });
     blatt.textContent = '';
+    var titel = /^(ziel|packliste|route|linie)$/.test(document.body.getAttribute('data-steht')) && unten.querySelector('.schritte') && unten.querySelector('.kopf h1');
+    if (titel) titel.textContent = t('seite.alle_kind_titel');
+    blatt.classList.toggle('planung', !!titel);
     if (jetzt.text) blatt.appendChild(h('div', '.papier.sagt', null, h('div', '.blatt', null, [B.gesicht(jetzt.gesicht, '.rundbild.g72'), h('div', '', null, [h('div', '.wer', null, jetzt.name), h('p', '.hand', null, jetzt.text)])])));
     if (jetzt.tabelle.length) blatt.appendChild(h('div', '.papier.vergleich', null, h('div', '.blatt', null, jetzt.tabelle.map(function (z, i) { return h('div', i ? '.vz' : '.vz.oben', null, z.map(function (x) { return h('span', '', null, x); })); }))));
     if (jetzt.ueberspringen) blatt.appendChild(h('button', '.klein.auslassen', { bei: s('lehre', 'ueberspringen'), merk: 'ueberspringen' }, jetzt.ueberspringen));

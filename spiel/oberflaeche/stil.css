@@ -363,6 +363,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .szene .antworten { padding-top: 4px; }
 .szene .moeglich { flex-wrap: wrap; gap: 2px 14px; padding: 8px 16px; }
 .szene .moeglich .was { white-space: nowrap; }
+.szene .moeglich .was:only-child { white-space: normal; }
 .szene .moeglich .zeit { margin-left: auto; text-align: right; }
 .szene .meint, .szene .dunkelwarnung { flex-basis: 100%; font-size: 15px; }
 .notfall { display: flex; align-items: center; gap: 9px; padding: 9px 28px; background: #8E2F24; color: #FBF3EA; font-family: var(--schmal); font-size: 19px; font-weight: 600; letter-spacing: 0.05em; }
@@ -544,7 +545,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .lehrblatt .sagt .blatt { flex-direction: row; align-items: center; gap: 20px; padding: 20px 26px; }
 .lehrblatt .sagt .wer { font-family: var(--schmal); font-size: 20px; font-weight: 600; }
 .lehrblatt .sagt .hand { font-size: 22px; line-height: 1.35; }
-[data-steht="ziel"] .lehrblatt > .auslassen, [data-steht="packliste"] .lehrblatt > .auslassen { left: 260px; top: 27px; bottom: auto; width: auto; }
+.lehrblatt.planung > .auslassen { left: 260px; top: 27px; bottom: auto; width: auto; }
 [data-steht="expedition"] .lehrblatt .sagt { left: 1032px; bottom: 218px; width: 530px; }
 [data-steht="ziel"] .lehrblatt .sagt { left: 752px; bottom: 30px; width: 550px; }
 [data-steht="ziel"] .lehrblatt .sagt .hand { font-size: 19px; }

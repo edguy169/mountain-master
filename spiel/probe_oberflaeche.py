@@ -113,6 +113,7 @@ async def main():
         async def neu(kern,w,h_,punkte=.35):      # ohne Grafikkarte zeichnet die 3D-Ansicht grob, für Fotos punkte=0
             g=await b.new_page(viewport=dict(width=w,height=h_));fehler=[]
             g.on('pageerror',lambda e:fehler.append(str(e)));g.on('console',lambda m:fehler.append(m.text) if m.type=='error' else None)
+            g.on('response',lambda r:fehler.append(f'{r.status} {r.url}') if r.status==404 else None)
             g.on('request',lambda r:fremd.append(r.url) if not r.url.startswith(('http://127.0.0.1','data:','blob:')) else None)
             await g.expose_function('__anKern',lambda n:kern.an(n))
             await g.add_init_script('window.__h=[];window.__vomKern=n=>window.__h.forEach(f=>f({data:n}));window.chrome=window.chrome||{};window.chrome.webview={postMessage:n=>window.__anKern(JSON.stringify(n)),addEventListener:(t,f)=>window.__h.push(f)};')
