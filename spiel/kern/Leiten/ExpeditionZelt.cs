@@ -40,6 +40,19 @@ public sealed partial class Expedition
         var a = Lager[von]; var b = Lager[bis]; double m = von > Fest ? a.MaterialKg : Math.Min(a.MaterialKg, leute * P.Lager.Regeln.SchlafplatzKg), r = von > Fest ? a.Rationen : Math.Min(a.Rationen, leute * Obentage(Letztes - Math.Max(Fest, von)));
         a.MaterialKg -= m; a.Rationen -= r; b.MaterialKg += m; b.Rationen += r; if (bis > Fest) { b.Steht = true; b.Weg = 1; } if (von > Fest && Da.All(x => x.Wo != von || x.Heute is Tagwerk.ZumLager or Tagwerk.Hinunter)) { b.Flaschen += a.Flaschen; a.Flaschen = 0; a.Steht = false; a.Weg = 0; }
     }
+    private double _gipfelweg;
+    /// <summary>
+    /// Reicht die Kraft an einem guten Tag nicht für Gipfel und Rückweg und ist es oben steil, legen sie an diesem Tag Seile, so weit sie kommen, statt im Zelt zu warten. „Liegen die Seile einmal“, kommt die nächste Gruppe schneller hinauf und sicher hinunter (P237, EICHEN-C).
+    /// ANNAHME: Es dauert so viele Arbeitstage wie der Weg zu einem Lager, und ein Arbeitstag hat sechs Stunden.
+    /// </summary>
+    /// <returns>Falsch, wenn es dort nichts zu legen gibt oder alles liegt.</returns>
+    private bool LegtGipfelseile(List<Expeditionsteilnehmer> t, Etappenblick b, double los)
+    {
+        if (b.Hin is null || b.Schwerste < 3 || b.Steil < .2 || _gipfelweg >= P.Aufbau.Wegtage(b.Stunden) || !Gipfelwetter) return false; double tempo = t.Max(Tempo), teil = Math.Min(1, 6 / (tempo * (b.Stunden * 1.17 + b.StundenHinunter))), uhr = Math.Max(6, los);
+        if (t.Any(x => x.M.Koerper.Energie - teil * (Kraft(x, Letztes, Letztes + 1, b.Stunden * tempo * 1.17, .5, b) + Kraft(x, Letztes + 1, Letztes, b.StundenHinunter * tempo, 0, b)) < Basislager.BleibtUebrig)) return false;
+        foreach (var x in t.ToArray()) { Geht(x, Letztes, Letztes + 1, b.Stunden * tempo * 1.17 * teil, uhr, .5, b); if (x.M.Lebt) Geht(x, Letztes + 1, Letztes, b.StundenHinunter * tempo * teil, uhr + 4, 0, b); Trifft(x, b, uhr + 3, t, teil); }
+        _gipfelweg += t.Count >= P.Aufbau.Vorne ? 1 : .6; if (_gipfelweg >= P.Aufbau.Wegtage(b.Stunden)) { Berg.SeileZumGipfel(true); Melde("berg.auftrag_erledigt", 15, Letztes, new[] { t[0].Nummer }); } return true;
+    }
     /// <summary>Hinunter kommt das Zelt wieder mit. Schlafen sie unterwegs, steht es dort.</summary>
     private void ZeltMitHinunter(IReadOnlyList<Expeditionsteilnehmer> t, int von)
     {

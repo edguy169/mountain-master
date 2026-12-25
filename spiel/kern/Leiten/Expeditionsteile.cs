@@ -183,6 +183,8 @@ public interface IExpeditionsberg
     void OhneLager(int lager) { }
     /// <summary>Über diesem Lager hängen keine Seile, dort nimmt die Gipfelgruppe ihr Zelt mit.</summary>
     void SeileNurBis(int lager) { }
+    /// <summary>Auch über dem letzten Lager hängen jetzt Seile an den steilen Stellen.</summary>
+    void SeileZumGipfel(bool liegen) { }
     /// <summary>Lager, die in dieser Nacht zerstört wurden, ab 1.</summary>
     IEnumerable<int> Zerstoert(DateOnly tag, IReadOnlyList<Expeditionslager> lager, Zufall w);
     /// <summary>Der Weg zu diesem Lager ist fertig, an den steilen Stellen hängen jetzt Seile, oder sie sind gerade ausgebessert worden.</summary>

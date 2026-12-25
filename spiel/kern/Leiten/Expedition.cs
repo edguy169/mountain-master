@@ -18,6 +18,10 @@ public sealed class Gipfelangriff
     /// <summary>Lager, in denen sie unterwegs schlafen, das letzte ist das letzte Lager.</summary>
     public required int[] Weg { get; init; }
     public int Gewartet { get; internal set; }
+    /// <summary>Tage, die sie in einem Lager bis 6.500 m auf das Wetterfenster gewartet haben, und ob sie von dort schon losgegangen sind.</summary>
+    public int UntenGewartet { get; internal set; } public bool Aufgebrochen { get; internal set; }
+    /// <summary>Heute bleiben sie dort und warten.</summary>
+    public bool WartetHeute { get; internal set; }
     /// <summary>Nächte, die sie im letzten Lager schon auf Wetter oder Kraft gewartet haben.</summary>
     public int ObenGewartet { get; internal set; }
     /// <summary>Sie waren oben oder drehen um und gehen hinunter.</summary>
@@ -103,7 +107,7 @@ public sealed partial class Expedition
         // Wo unterwegs ein neuer Abschnitt dazwischenliegt, ist der Weg zu den Lagern darüber noch nicht vorbereitet
         bool fehlt = false; foreach (var l in Lager.Skip(1)) { if (fehlt && l.Steht) { l.Steht = false; l.Weg = 0; } fehlt |= !l.Steht; }
         foreach (var x in Leute) { int wo = 0; for (int i = Math.Min(x.Wo, alt.Length - 1); i > 0 && wo == 0; i--) wo = Math.Max(0, Lager.FindIndex(l => ReferenceEquals(l, alt[i]) && l.Steht)); x.Wo = wo; x.GemeldetWo = Math.Min(x.GemeldetWo, Letztes); if (x.Vermisst is { } v && v.Von > wo) x.Vermisst = v with { Von = wo }; x.RundeZiel = -1; x.RundeNaechte = 0; }
-        (Neuland, Rekord) = (neu.Neuland, neu.Rekord); Plan = plan; Berg.SeileNurBis(Fest); Angriff = null; LagerFrage = null; _zerstoert.Clear(); _ungefaehrlich = 0; foreach (var l in Leute) if (plan.Von(l.Nummer) is { } e) (l.Rolle, l.Trupp) = (e.Rolle, e.Gruppe); Melde("berg.plan_geaendert", 9, 0, new[] { Leiter });
+        (Neuland, Rekord) = (neu.Neuland, neu.Rekord); Plan = plan; Berg.SeileNurBis(Fest); _gipfelweg = 0; Berg.SeileZumGipfel(false); Angriff = null; LagerFrage = null; _zerstoert.Clear(); _ungefaehrlich = 0; foreach (var l in Leute) if (plan.Von(l.Nummer) is { } e) (l.Rolle, l.Trupp) = (e.Rolle, e.Gruppe); Melde("berg.plan_geaendert", 9, 0, new[] { Leiter });
     }
     private Expedition(Expeditionsplaner planer, Koerperregeln koerper, Gemuetsregeln gemuet, Basislagerregeln basis, IExpeditionsberg berg, Expeditionsplan plan, DateOnly beginn, int frist, double reserve, Zufall wurf) { P = planer; K = koerper; G = gemuet; Basislager = basis; Berg = berg; Plan = plan; Beginn = beginn; Frist = frist; Reserve = reserve; _w = wurf; }
 
@@ -347,6 +351,7 @@ public sealed partial class Expedition
         foreach (var t in an.Helfer.Select(Von).Where(t => t.Da && !r.ContainsKey(t.Nummer))) { bool hinauf = !an.Zurueck && t.Wo < Fest && t.Wo <= wo && KannArbeiten(t) && t.RundeZiel != -2; int nach = hinauf ? an.Weg.FirstOrDefault(x => x > t.Wo) : 0; r[t.Nummer] = hinauf && nach > 0 && WetterReicht(nach) ? new(t.Nummer, Tagwerk.ZumLager, t.Wo, nach, h) : t.Wo > 0 ? new(t.Nummer, Tagwerk.Hinunter, t.Wo, 0, h) : new(t.Nummer, Tagwerk.Ruhen, 0, 0); }
         if (wo > 0 && !an.Zurueck && KnappHier(wo) && wo < Letztes && !WetterReicht(an.Weg.First(x => x > wo))) { Alle(Tagwerk.Hinunter, 0); return; }          // sie sitzen fest und das Essen geht aus
         if (an.Zurueck) { if (Berg.Wetter(Heute) == Phase.Sturm && wo > 0 && Lager[wo].Rationen > team.Length) Alle(Tagwerk.Ruhen, wo); else Alle(Tagwerk.Hinunter, wo > Plan.Gross + 1 ? Plan.Gross + 1 : 0); return; }
+        if (an.WartetHeute && wo > 0 && wo < Letztes) { Alle(Tagwerk.Ruhen, wo); return; }
         if (wo < Letztes) { int nach = an.Weg.First(x => x > wo); if (team.Any(t => t.Wo == wo && (!Schafft(t, wo, nach, .3, false) || an.Gewartet < 2 && !Ausgeruht(t)))) { Alle(Tagwerk.Ruhen, wo); return; } if (WetterReicht(nach) || Berg.Wetter(Heute) != Phase.Sturm && wo > 0) Alle(Tagwerk.ZumLager, nach); else Alle(Tagwerk.Ruhen, wo); return; }
         Alle(Gipfelwetter ? Tagwerk.Gipfelgang : Tagwerk.Ruhen, Gipfelwetter ? Letztes + 1 : wo);
     }

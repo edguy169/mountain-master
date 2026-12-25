@@ -30,7 +30,7 @@ public sealed class Lagerplaner
     public Lagerregeln Regeln { get; }
     public Packliste Packliste { get; }
     private readonly double[] _abstand, _reserve;
-    private readonly double _hoechstens, _reichtNicht, _gipfeltag, _gipfelNah, _gipfelkraft, _gipfeltagNotfalls, _stur, _laenger, _laengerVorsichtig;
+    private readonly double _hoechstens, _reichtNicht, _gipfeltag, _gipfelNah, _gipfelkraft, _gipfelkraftLeicht, _gipfeltagNotfalls, _stur, _laenger, _laengerVorsichtig;
     private readonly int _steilAb;
     private readonly (int Leute, double Tage) _unter;
     private readonly (double Anteil, double Tage, double Kg) _gross;
@@ -48,7 +48,7 @@ public sealed class Lagerplaner
         static double Z(JsonElement o, string n) => o.GetProperty(n).GetDouble();
         _abstand = Enum.GetNames<Lagerzahl>().Select(n => Z(d.GetProperty("abstand_stunden"), n)).ToArray();
         _reserve = Enum.GetNames<Reserve>().Select(n => Z(d.GetProperty("reserve"), n)).ToArray();
-        NotfallsGefahr = d.GetProperty("notfalls_gefahr_bis").EnumerateArray().Select(x => x.GetDouble()).ToArray(); _hoechstens = Z(d, "hoechstens_stunden"); _reichtNicht = Z(d, "reicht_nicht_unter"); _gipfeltag = Z(d, "gipfeltag_stunden"); _gipfelNah = Z(d, "gipfel_naeher_nie_stunden"); _gipfelkraft = Z(d, "gipfelkraft_hoechstens"); _gipfeltagNotfalls = Z(d, "gipfeltag_notfalls_stunden"); _stur = Z(d, "stur_mal"); _laenger = Z(d, "mehr_lager_wenn_hoechstens_laenger"); _laengerVorsichtig = Z(d, "vorsichtig_hoechstens_laenger"); _steilAb = d.GetProperty("grosses_lager_ab_wert").GetInt32();
+        NotfallsGefahr = d.GetProperty("notfalls_gefahr_bis").EnumerateArray().Select(x => x.GetDouble()).ToArray(); _hoechstens = Z(d, "hoechstens_stunden"); _reichtNicht = Z(d, "reicht_nicht_unter"); _gipfeltag = Z(d, "gipfeltag_stunden"); _gipfelNah = Z(d, "gipfel_naeher_nie_stunden"); _gipfelkraft = Z(d, "gipfelkraft_hoechstens"); _gipfelkraftLeicht = Z(d, "gipfelkraft_ohne_weiteres_lager"); _gipfeltagNotfalls = Z(d, "gipfeltag_notfalls_stunden"); _stur = Z(d, "stur_mal"); _laenger = Z(d, "mehr_lager_wenn_hoechstens_laenger"); _laengerVorsichtig = Z(d, "vorsichtig_hoechstens_laenger"); _steilAb = d.GetProperty("grosses_lager_ab_wert").GetInt32();
         var u = d.GetProperty("unter"); _unter = (u.GetProperty("leute_hoechstens").GetInt32(), Z(u, "tage"));
         var g = d.GetProperty("gross"); _gross = (Z(g, "anteil"), Z(g, "tage"), Z(g, "kg"));
         var o = d.GetProperty("darueber"); _darueber = (Z(o, "anteil"), o.GetProperty("leute")[0].GetInt32(), o.GetProperty("leute")[1].GetInt32(), Z(o, "tage"), Z(o, "seile_kg"), Z(o, "flaschen"));
@@ -77,6 +77,7 @@ public sealed class Lagerplaner
     /// ANNAHME: Ein Zelt mehr muss mindestens 5 Energie bringen, und keine Etappe dauert länger als neun Stunden.
     /// </summary>
     /// <returns>null, wenn der Gipfeltag überall zu lang wäre.</returns>
+    private const double LohntAb = 250;
     private List<Geplant>? Angriff(IReadOnlyList<Platzangebot> plaetze, int hier, Func<int, int, double> stunden, Func<int, double> gipfelUndZurueck, Func<int, double> gipfelKraft, Angriffsblick a)
     {
         const double jeLager = 5, voll = 95; List<Geplant>? beste = null; double wert = double.NegativeInfinity; var moeglich = Enumerable.Range(hier + 1, plaetze.Count - hier - 1).Where(i => plaetze[i].Sicher && (plaetze[i].Wert >= 2 || plaetze[i].StufeMoeglich) && plaetze[i].Hoehe > plaetze[hier].Hoehe + MindestensHoeher && gipfelUndZurueck(i) >= _gipfelNah).ToArray();
@@ -102,7 +103,7 @@ public sealed class Lagerplaner
     public List<Geplant>? WaehleLager(IReadOnlyList<Platzangebot> plaetze, Func<int, int, double> stunden, Func<int, double> gipfelUndZurueck, Lagerzahl zahl = Lagerzahl.Normal, Func<int, int, bool>? anEinemTag = null, Func<int, double>? gipfelKraft = null, Angriffsblick? angriff = null)
     {
         // Reicht von hier die Kraft für Gipfel und Rückweg, mit etwas übrig? Ohne Flasche ist das ganz oben die engere Grenze als die 16 Stunden (EICHEN-C)
-        bool Reicht(int i) => gipfelUndZurueck(i) <= _gipfeltag && (gipfelKraft is null || gipfelKraft(i) <= _gipfelkraft);
+        bool Reicht(int i) => gipfelUndZurueck(i) <= _gipfeltag && (gipfelKraft is null || gipfelKraft(i) <= _gipfelkraft && (angriff is null || gipfelKraft(i) <= _gipfelkraftLeicht));
         double normal = _abstand[(int)zahl];
         var l = new List<Geplant>();
         int hier = 0;
@@ -119,6 +120,7 @@ public sealed class Lagerplaner
                 if (t > Math.Max(_hoechstens, normal)) break;
                 if (tag && !anEinemTag!(hier, i)) break;
                 if (ZuNah(i)) break;
+                if (angriff is not null && plaetze[i].Hoehe > angriff.FestBis && new[] { gut, eng, gutWeit, engWeit }.Any(j => j >= 0 && plaetze[j].Hoehe >= plaetze[hier].Hoehe + LohntAb)) break;          // erst die festen Lager so hoch wie möglich
                 bool nah = t <= normal, istGut = plaetze[i].Sicher && plaetze[i].Wert >= 3;
                 if (nah) weit = i;
                 if (istGut) { gutWeit = i; if (nah) gut = i; }
