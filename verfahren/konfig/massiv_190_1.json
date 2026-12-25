@@ -9,13 +9,13 @@
  "epsg": 32632,
  "halbkugel": "N",
  "scan_quellen": [
-  "rheinland_pfalz",
+  "mapterhorn_1m",
   "copernicus"
  ],
- "hoehen_name": "DGM1, Landesamt für Vermessung und Geobasisinformation Rheinland-Pfalz (1 m)",
+ "hoehen_name": "DGM1, Geobasis NRW (1 m), über Mapterhorn",
  "hinweise_hoehen": [
-  "DGM1, Landesamt für Vermessung und Geobasisinformation Rheinland-Pfalz (1 m), dl-de/by-2-0, Nennung GeoBasis-DE / LVermGeoRP",
-  "Copernicus DEM GLO-30 (30 m), frei auch für Verkauf, Nennung ESA und Copernicus"
+  "Höhen: DGM1, Geobasis NRW, Kacheln © Mapterhorn",
+  "Lage und Namen der Felsen: OpenStreetMap"
  ],
  "hauptwind_grad": 231,
  "baumgrenze": 1700,
@@ -32,394 +32,755 @@
   {
    "id": "NEU|Nideggen in der Eifel|Nideggener Felsen",
    "name": "Nideggener Felsen",
-   "lat": 50.685174,
-   "lon": 6.477545,
-   "z": 299
+   "lat": 50.684663,
+   "lon": 6.478011,
+   "z": 309
   }
  ],
  "wege_zwischen": [
-  "weg_nideggener_felsen_nideggener_felsen_2",
-  "weg_nideggener_felsen_2_nideggener_felsen_3"
+  "weg_affenfelsen_effelsley",
+  "weg_affenfelsen_hirtzley",
+  "weg_hirtzley_hinkelstein"
  ],
  "felsen": [
   {
-   "kurz": "nideggener_felsen",
-   "name": "Nideggener Felsen",
+   "kurz": "felsen_burgseite",
+   "name": "Vogelwand, Kamuckenwand und Affenfelsen",
    "nullpunkt": [
-    321794,
-    5617798
+    321845,
+    5617830
    ],
    "umkreis_m": 60,
    "recherche": "NEU_Nideggen in der Eifel_Nideggener Felsen",
-   "netz_m": 1,
-   "feld_min_m": 10.2,
+   "netz_m": 0.5,
+   "feld_min_m": 6.3,
+   "breite_m": 8,
+   "hoehe_m": 8,
+   "tiefe": 14,
+   "absatz_m": 4,
+   "glatt": 2,
+   "mind_hoehe": 5,
+   "flanke": 2,
+   "laenge_m": 120,
+   "fuss": [
+    [
+     -7,
+     2
+    ],
+    [
+     -11,
+     -3
+    ],
+    [
+     -12.5,
+     -10
+    ],
+    [
+     -12,
+     -17
+    ],
+    [
+     -8,
+     -24
+    ],
+    [
+     -23,
+     -22.5
+    ],
+    [
+     -26.5,
+     -26
+    ],
+    [
+     -28,
+     -30
+    ],
+    [
+     -27.5,
+     -35
+    ],
+    [
+     -25,
+     -39
+    ],
+    [
+     -33,
+     -38
+    ],
+    [
+     -38,
+     -42
+    ],
+    [
+     -38,
+     -48
+    ],
+    [
+     -33,
+     -52
+    ],
+    [
+     -27,
+     -52
+    ],
+    [
+     -24.5,
+     -48.5
+    ],
+    [
+     -2.5,
+     -43
+    ],
+    [
+     -3,
+     -49
+    ],
+    [
+     0,
+     -54
+    ],
+    [
+     5,
+     -55
+    ],
+    [
+     9.5,
+     -52
+    ],
+    [
+     15,
+     -48.5
+    ]
+   ],
+   "umriss": "nach dem Laserscan",
+   "teile": [
+    {
+     "kurz": "vogelwand",
+     "name": "Vogelwand",
+     "nullpunkt": [
+      321845,
+      5617830
+     ],
+     "recherche": "NEU_Nideggen in der Eifel_Nideggener Felsen",
+     "netz_m": 0.5,
+     "feld_min_m": 6.3,
+     "breite_m": 8,
+     "hoehe_m": 8,
+     "tiefe": 14,
+     "absatz_m": 4,
+     "glatt": 2,
+     "mind_hoehe": 5,
+     "flanke": 2,
+     "laenge_m": 120,
+     "fuss": [
+      [
+       -7,
+       2
+      ],
+      [
+       -11,
+       -3
+      ],
+      [
+       -12.5,
+       -10
+      ],
+      [
+       -12,
+       -17
+      ],
+      [
+       -8,
+       -24
+      ]
+     ],
+     "oben": [
+      [
+       -5,
+       -2
+      ],
+      [
+       -6.5,
+       -6
+      ],
+      [
+       -7,
+       -11
+      ],
+      [
+       -6.5,
+       -16
+      ],
+      [
+       -5,
+       -20
+      ]
+     ],
+     "umriss": "nach dem Laserscan",
+     "streifen": [
+      {
+       "name": "MM_NEU_NIDEGGEN_BANANENWEG",
+       "bei": [
+        -12.4,
+        -9.5
+       ]
+      }
+     ]
+    },
+    {
+     "kurz": "kamuckenwand",
+     "name": "Kamuckenwand",
+     "nullpunkt": [
+      321845,
+      5617830
+     ],
+     "recherche": "NEU_Nideggen in der Eifel_Nideggener Felsen",
+     "netz_m": 0.5,
+     "feld_min_m": 6.3,
+     "breite_m": 14,
+     "hoehe_m": 8,
+     "tiefe": 6,
+     "absatz_m": 4,
+     "glatt": 1,
+     "mind_hoehe": 3,
+     "flanke": 6,
+     "laenge_m": 120,
+     "fuss": [
+      [
+       -23,
+       -22.5
+      ],
+      [
+       -26.5,
+       -26
+      ],
+      [
+       -28,
+       -30
+      ],
+      [
+       -27.5,
+       -35
+      ],
+      [
+       -25,
+       -39
+      ]
+     ],
+     "oben": [
+      [
+       -22.5,
+       -27
+      ],
+      [
+       -23,
+       -29
+      ],
+      [
+       -23,
+       -31
+      ],
+      [
+       -23,
+       -33
+      ],
+      [
+       -22.5,
+       -35
+      ]
+     ],
+     "umriss": "nach dem Laserscan",
+     "streifen": [
+      {
+       "name": "MM_NEU_NIDEGGEN_FREI_AB_18",
+       "bei": [
+        -28.0,
+        -31.2
+       ]
+      }
+     ]
+    },
+    {
+     "kurz": "affenfelsen",
+     "name": "Affenfelsen",
+     "nullpunkt": [
+      321845,
+      5617830
+     ],
+     "recherche": "NEU_Nideggen in der Eifel_Nideggener Felsen",
+     "netz_m": 0.5,
+     "feld_min_m": 6.3,
+     "breite_m": 8,
+     "hoehe_m": 8,
+     "tiefe": 14,
+     "absatz_m": 4,
+     "glatt": 2,
+     "mind_hoehe": 5,
+     "flanke": 2,
+     "laenge_m": 120,
+     "fuss": [
+      [
+       -33,
+       -38
+      ],
+      [
+       -38,
+       -42
+      ],
+      [
+       -38,
+       -48
+      ],
+      [
+       -33,
+       -52
+      ],
+      [
+       -27,
+       -52
+      ],
+      [
+       -24.5,
+       -48.5
+      ]
+     ],
+     "oben": [
+      [
+       -31,
+       -43
+      ],
+      [
+       -32.5,
+       -44
+      ],
+      [
+       -32.5,
+       -46
+      ],
+      [
+       -31,
+       -47
+      ],
+      [
+       -29.5,
+       -47
+      ],
+      [
+       -28.5,
+       -45.5
+      ]
+     ],
+     "umriss": "nach dem Laserscan",
+     "streifen": [
+      {
+       "name": "MM_NEU_NIDEGGEN_LEICHTESTER_WEG",
+       "bei": [
+        -38.0,
+        -46.1
+       ]
+      }
+     ]
+    },
+    {
+     "kurz": "aachener_wand",
+     "name": "Aachener Wand",
+     "nullpunkt": [
+      321845,
+      5617830
+     ],
+     "recherche": "NEU_Nideggen in der Eifel_Nideggener Felsen",
+     "netz_m": 0.5,
+     "feld_min_m": 6.3,
+     "breite_m": 8,
+     "hoehe_m": 8,
+     "tiefe": 14,
+     "absatz_m": 4,
+     "glatt": 2,
+     "mind_hoehe": 5,
+     "flanke": 2,
+     "laenge_m": 120,
+     "fuss": [
+      [
+       -2.5,
+       -43
+      ],
+      [
+       -3,
+       -49
+      ],
+      [
+       0,
+       -54
+      ],
+      [
+       5,
+       -55
+      ],
+      [
+       9.5,
+       -52
+      ],
+      [
+       15,
+       -48.5
+      ]
+     ],
+     "oben": [
+      [
+       1,
+       -42
+      ],
+      [
+       1,
+       -46.5
+      ],
+      [
+       2.5,
+       -49
+      ],
+      [
+       5,
+       -49.5
+      ],
+      [
+       8,
+       -46.5
+      ],
+      [
+       12,
+       -42.5
+      ]
+     ],
+     "umriss": "nach dem Laserscan",
+     "streifen": []
+    }
+   ]
+  },
+  {
+   "kurz": "effelsley",
+   "name": "Effelsley",
+   "nullpunkt": [
+    321967,
+    5617618
+   ],
+   "umkreis_m": 60,
+   "recherche": "NEU_Nideggen in der Eifel_Nideggener Felsen",
+   "netz_m": 0.5,
+   "feld_min_m": 6.3,
    "breite_m": 11,
-   "hoehe_m": 11,
-   "tiefe": 20,
+   "hoehe_m": 8.9,
+   "tiefe": 34,
    "absatz_m": 4,
    "glatt": 5,
    "mind_hoehe": 8,
    "flanke": 2,
+   "laenge_m": 120,
    "fuss": [
     [
-     45.6,
-     48.2
+     -21.7,
+     24.6
     ],
     [
-     41.5,
-     51.0
+     -21.2,
+     22.7
     ],
     [
-     37.0,
-     53.1
-    ],
-    [
-     32.3,
-     55.1
-    ],
-    [
-     27.7,
-     57.1
-    ],
-    [
-     23.0,
-     58.9
-    ],
-    [
-     18.2,
-     59.4
-    ],
-    [
-     16.1,
-     55.1
-    ],
-    [
-     15.2,
-     50.1
-    ],
-    [
-     13.8,
-     45.3
-    ],
-    [
-     12.3,
-     40.5
-    ],
-    [
-     10.9,
-     35.7
-    ],
-    [
-     9.5,
-     30.8
-    ],
-    [
-     8.3,
-     25.9
-    ],
-    [
-     7.1,
+     -20.0,
      21.1
     ],
     [
-     5.2,
-     16.4
+     -18.6,
+     19.6
     ],
     [
-     2.9,
-     11.9
+     -17.1,
+     18.2
     ],
     [
-     0.6,
-     7.5
+     -15.5,
+     16.9
     ],
     [
-     -1.1,
-     2.8
+     -13.6,
+     16.2
     ],
     [
-     -2.3,
-     -2.1
+     -11.6,
+     16.0
     ],
     [
-     -3.0,
-     -7.1
+     -9.7,
+     15.2
     ],
     [
-     -5.2,
-     -11.6
+     -8.9,
+     13.4
     ],
     [
-     -8.0,
-     -15.8
+     -8.8,
+     11.3
     ],
     [
-     -9.5,
-     -20.6
-    ],
-    [
-     -10.6,
-     -25.5
-    ],
-    [
-     -12.3,
-     -30.2
-    ],
-    [
-     -13.7,
-     -35.0
-    ],
-    [
-     -14.5,
-     -40.0
-    ],
-    [
-     -15.4,
-     -44.9
-    ],
-    [
-     -16.0,
-     -49.9
-    ],
-    [
-     -16.6,
-     -54.9
-    ],
-    [
-     -14.1,
-     -59.0
+     -8.9,
+     9.3
     ],
     [
      -9.3,
-     -60.5
+     7.3
     ],
     [
-     -4.3,
-     -61.0
+     -10.0,
+     5.4
     ],
     [
-     0.7,
-     -61.8
+     -10.8,
+     3.5
     ],
     [
-     5.6,
-     -62.5
+     -11.3,
+     1.5
     ],
     [
-     10.6,
-     -63.0
+     -11.2,
+     -0.5
     ],
     [
-     15.6,
-     -63.7
+     -10.7,
+     -2.5
     ],
     [
-     20.6,
-     -64.0
+     -9.8,
+     -4.4
     ],
     [
-     23.9,
-     -62.1
+     -8.4,
+     -5.8
+    ],
+    [
+     -6.4,
+     -6.1
+    ],
+    [
+     -4.6,
+     -5.2
+    ],
+    [
+     -3.3,
+     -3.6
+    ],
+    [
+     -2.4,
+     -1.8
+    ],
+    [
+     -1.8,
+     0.2
+    ],
+    [
+     -1.4,
+     2.2
+    ],
+    [
+     -1.1,
+     4.2
+    ],
+    [
+     -0.7,
+     6.2
+    ],
+    [
+     -0.4,
+     8.2
+    ],
+    [
+     -0.3,
+     10.3
+    ],
+    [
+     -0.5,
+     12.3
+    ],
+    [
+     -1.2,
+     14.2
+    ],
+    [
+     -2.3,
+     15.9
+    ],
+    [
+     -4.1,
+     16.9
+    ],
+    [
+     -6.1,
+     17.4
+    ],
+    [
+     -7.1,
+     17.7
     ]
    ],
    "oben": [
     [
-     44.7,
-     47.4
-    ],
-    [
-     40.7,
-     48.4
-    ],
-    [
-     36.6,
-     50.0
-    ],
-    [
-     32.4,
-     51.5
-    ],
-    [
-     28.2,
-     52.4
-    ],
-    [
-     25.3,
-     52.1
-    ],
-    [
-     23.4,
-     51.3
-    ],
-    [
-     22.0,
-     50.0
-    ],
-    [
-     20.6,
-     46.6
-    ],
-    [
-     19.0,
-     42.5
-    ],
-    [
-     17.2,
-     38.4
-    ],
-    [
-     15.8,
-     34.2
-    ],
-    [
-     14.5,
-     29.3
-    ],
-    [
-     13.3,
+     -19.4,
      24.8
     ],
     [
-     12.0,
-     19.3
+     -18.4,
+     24.2
     ],
     [
-     10.3,
-     14.4
+     -17.4,
+     23.2
     ],
     [
-     7.0,
-     9.5
+     -16.1,
+     22.0
     ],
     [
-     4.8,
-     5.6
+     -14.8,
+     21.0
     ],
     [
-     3.3,
-     1.4
+     -13.6,
+     20.4
     ],
     [
-     2.4,
-     -2.9
+     -12.6,
+     20.1
     ],
     [
-     1.0,
-     -8.1
+     -11.2,
+     19.8
     ],
     [
-     -1.1,
-     -13.8
+     -10.0,
+     19.4
     ],
     [
-     -3.2,
-     -17.8
+     -9.5,
+     19.1
     ],
     [
-     -4.9,
-     -21.8
+     -9.1,
+     18.8
     ],
     [
-     -6.5,
-     -26.5
+     -8.7,
+     18.5
     ],
     [
-     -8.4,
-     -31.8
+     -8.3,
+     18.3
     ],
     [
-     -9.2,
-     -36.2
+     -8.0,
+     18.1
     ],
     [
-     -9.3,
-     -40.6
+     -7.9,
+     18.0
     ],
     [
-     -9.9,
-     -45.0
+     -7.9,
+     18.0
     ],
     [
-     -10.9,
-     -49.3
+     -7.9,
+     18.0
     ],
     [
-     -10.8,
-     -53.2
+     -7.9,
+     18.0
     ],
     [
-     -9.9,
-     -54.9
+     -7.9,
+     18.0
     ],
     [
-     -7.4,
-     -56.4
+     -7.9,
+     18.0
     ],
     [
-     -3.1,
-     -57.3
+     -7.9,
+     18.0
     ],
     [
-     1.2,
-     -58.1
+     -7.9,
+     18.0
     ],
     [
-     6.3,
-     -59.1
+     -7.9,
+     18.0
     ],
     [
-     11.0,
-     -59.6
+     -7.9,
+     18.0
     ],
     [
-     16.1,
-     -60.4
+     -7.9,
+     18.0
     ],
     [
-     20.4,
-     -61.1
+     -7.9,
+     18.0
     ],
     [
-     23.4,
-     -61.5
+     -7.9,
+     18.0
+    ],
+    [
+     -7.9,
+     18.0
+    ],
+    [
+     -7.9,
+     18.0
+    ],
+    [
+     -7.9,
+     18.0
+    ],
+    [
+     -7.9,
+     18.0
+    ],
+    [
+     -7.9,
+     18.0
+    ],
+    [
+     -7.9,
+     18.0
+    ],
+    [
+     -7.9,
+     18.0
+    ],
+    [
+     -7.9,
+     18.0
+    ],
+    [
+     -7.9,
+     18.0
     ]
    ],
-   "laenge_m": 400,
    "umriss": "gerechnet",
    "streifen": [
     {
-     "name": "MM_NEU_NIDEGGEN_BANANENWEG",
-     "bei": [
-      16.1,
-      55.1
-     ]
-    },
-    {
-     "name": "MM_NEU_NIDEGGEN_FREI_AB_18",
-     "bei": [
-      2.9,
-      11.9
-     ]
-    },
-    {
-     "name": "MM_NEU_NIDEGGEN_LEICHTESTER_WEG",
-     "bei": [
-      -5.2,
-      -11.6
-     ]
-    },
-    {
      "name": "MM_NEU_NIDEGGEN_NOSVERATU",
      "bei": [
-      0.7,
-      -61.8
+      -1.8,
+      0.4
      ]
     }
    ]
   },
   {
-   "kurz": "nideggener_felsen_2",
-   "name": "Nideggener Felsen, Teil 2",
+   "kurz": "hirtzley",
+   "name": "Hirtzley",
    "nullpunkt": [
     321804,
     5618798
@@ -430,488 +791,376 @@
    "feld_min_m": 10.2,
    "breite_m": 11,
    "hoehe_m": 11,
-   "tiefe": 22,
-   "absatz_m": 5,
+   "tiefe": 25,
+   "absatz_m": 4,
    "glatt": 5,
    "mind_hoehe": 8,
    "flanke": 2,
+   "laenge_m": 120,
    "fuss": [
     [
-     -27.8,
-     40.7
+     -14.0,
+     30.1
     ],
     [
-     -27.0,
-     35.8
-    ],
-    [
-     -25.3,
-     31.1
-    ],
-    [
-     -23.4,
+     -15.6,
      26.4
     ],
     [
-     -22.0,
-     21.5
+     -16.1,
+     22.4
     ],
     [
-     -21.6,
-     16.4
+     -15.0,
+     18.5
     ],
     [
-     -20.6,
-     11.5
+     -13.3,
+     14.8
     ],
     [
-     -19.0,
-     6.7
+     -11.8,
+     11.1
     ],
     [
-     -17.4,
-     1.9
+     -10.6,
+     7.2
     ],
     [
-     -15.7,
-     -2.9
+     -8.9,
+     3.5
     ],
     [
-     -11.4,
-     -4.8
+     -5.7,
+     1.0
     ],
     [
-     -6.7,
-     -3.1
+     -2.0,
+     -0.6
     ],
     [
-     -2.1,
-     -0.9
+     1.9,
+     -1.7
     ],
     [
-     2.9,
-     -0.5
+     5.9,
+     -2.3
     ],
     [
-     7.8,
-     -1.5
+     9.8,
+     -1.3
     ],
     [
-     12.8,
-     -1.1
+     13.2,
+     0.9
     ],
     [
-     15.9,
-     2.4
+     16.6,
+     3.1
     ],
     [
-     14.5,
-     7.3
+     20.2,
+     5.2
     ],
     [
-     12.8,
-     12.0
+     23.6,
+     7.2
     ],
     [
-     11.9,
-     17.0
+     27.6,
+     8.3
     ],
     [
-     9.9,
-     21.7
+     30.9,
+     10.6
     ],
     [
-     8.3,
-     26.5
+     33.6,
+     13.5
     ],
     [
-     7.5,
-     31.5
+     32.9,
+     17.4
     ],
     [
-     6.1,
-     36.3
+     32.3,
+     21.4
     ],
     [
-     4.5,
-     41.1
+     33.3,
+     25.4
     ],
     [
-     1.4,
-     47.4
+     34.2,
+     29.3
+    ],
+    [
+     35.6,
+     33.1
+    ],
+    [
+     37.1,
+     36.9
+    ],
+    [
+     37.2,
+     39.9
     ]
    ],
    "oben": [
     [
-     -26.3,
-     40.2
+     -12.1,
+     29.6
     ],
     [
-     -24.2,
-     36.7
+     -9.7,
+     27.2
     ],
     [
-     -22.1,
-     32.5
-    ],
-    [
-     -19.6,
-     27.6
-    ],
-    [
-     -17.5,
-     22.2
-    ],
-    [
-     -16.6,
-     17.3
-    ],
-    [
-     -15.7,
-     13.5
-    ],
-    [
-     -14.2,
-     9.9
-    ],
-    [
-     -12.5,
-     6.4
-    ],
-    [
-     -10.8,
-     3.9
-    ],
-    [
-     -9.8,
-     3.5
+     -8.2,
+     24.2
     ],
     [
      -7.0,
-     4.3
+     21.0
     ],
     [
-     -3.6,
-     6.1
+     -6.4,
+     17.7
     ],
     [
-     0.3,
-     6.7
+     -6.1,
+     14.3
     ],
     [
-     3.8,
-     7.4
+     -5.1,
+     11.2
     ],
     [
-     5.2,
-     8.1
+     -3.3,
+     8.9
     ],
     [
-     6.1,
-     9.1
+     -1.2,
+     6.9
     ],
     [
-     6.7,
-     10.3
+     0.5,
+     5.8
     ],
     [
-     7.0,
-     13.3
+     2.2,
+     5.5
     ],
     [
-     6.3,
-     17.2
+     4.4,
+     7.1
     ],
     [
      5.1,
-     20.9
+     10.4
     ],
     [
-     3.8,
-     25.4
+     6.6,
+     13.3
     ],
     [
-     3.2,
-     30.8
+     8.9,
+     15.8
     ],
     [
-     2.8,
+     11.8,
+     17.5
+    ],
+    [
+     15.1,
+     17.9
+    ],
+    [
+     18.4,
+     17.4
+    ],
+    [
+     21.5,
+     18.4
+    ],
+    [
+     24.1,
+     20.6
+    ],
+    [
+     26.2,
+     22.9
+    ],
+    [
+     27.6,
+     25.3
+    ],
+    [
+     28.5,
+     28.5
+    ],
+    [
+     29.1,
+     31.9
+    ],
+    [
+     29.7,
      35.2
     ],
     [
-     1.7,
-     40.1
+     31.6,
+     37.9
     ],
     [
-     0.6,
-     46.2
+     34.2,
+     39.5
     ]
    ],
-   "laenge_m": 400,
    "umriss": "gerechnet",
    "streifen": [
     {
      "name": "MM_NEU_NIDEGGEN_MAX_MACHT_MOBIL",
      "bei": [
-      -7.4,
-      -3.3
+      -6.1,
+      1.3
      ]
     },
     {
      "name": "MM_NEU_NIDEGGEN_WEG_DER_JUGEND",
      "bei": [
-      3.6,
-      -0.7
+      6.0,
+      -2.3
      ]
     }
    ]
   },
   {
-   "kurz": "nideggener_felsen_3",
-   "name": "Nideggener Felsen, Teil 3",
+   "kurz": "hinkelstein",
+   "name": "Erster Hinkelstein",
    "nullpunkt": [
-    321489,
-    5619735
+    321289,
+    5619190
    ],
    "umkreis_m": 60,
    "recherche": "NEU_Nideggen in der Eifel_Nideggener Felsen",
    "netz_m": 0.5,
    "feld_min_m": 6.3,
-   "breite_m": 11,
-   "hoehe_m": 8.7,
-   "tiefe": 18,
+   "breite_m": 7.5,
+   "hoehe_m": 7,
+   "tiefe": 16,
    "absatz_m": 4,
    "glatt": 5,
-   "mind_hoehe": 8,
+   "mind_hoehe": 4,
    "flanke": 2,
+   "laenge_m": 120,
    "fuss": [
     [
-     -18.3,
-     -22.9
+     -30.4,
+     -1.0
     ],
     [
-     -15.5,
-     -22.2
+     -31.3,
+     0.8
     ],
     [
-     -12.9,
-     -20.7
+     -33.1,
+     2.0
     ],
     [
-     -10.2,
-     -19.2
+     -35.2,
+     2.5
     ],
     [
-     -7.6,
-     -17.5
+     -37.4,
+     2.7
     ],
     [
-     -5.1,
-     -15.8
+     -39.5,
+     2.7
     ],
     [
-     -2.6,
-     -14.1
+     -41.7,
+     2.7
     ],
     [
-     -0.0,
-     -12.4
+     -43.9,
+     2.6
     ],
     [
-     2.6,
-     -10.9
+     -46.0,
+     2.2
     ],
     [
-     5.1,
-     -9.2
+     -48.1,
+     1.6
     ],
     [
-     6.5,
-     -6.6
+     -50.0,
+     0.7
     ],
     [
-     5.1,
-     -3.9
-    ],
-    [
-     3.2,
-     -1.5
-    ],
-    [
-     1.8,
-     1.1
-    ],
-    [
-     0.5,
-     3.9
-    ],
-    [
-     -1.4,
-     6.3
-    ],
-    [
-     -4.0,
-     7.9
-    ],
-    [
-     -7.0,
-     8.0
-    ],
-    [
-     -9.8,
-     6.8
-    ],
-    [
-     -12.4,
-     5.2
-    ],
-    [
-     -14.9,
-     3.5
-    ],
-    [
-     -17.4,
-     1.7
-    ],
-    [
-     -19.8,
+     -50.7,
      -0.1
-    ],
-    [
-     -22.1,
-     -2.1
-    ],
-    [
-     -24.4,
-     -4.1
-    ],
-    [
-     -26.8,
-     -6.0
-    ],
-    [
-     -28.2,
-     -7.5
     ]
    ],
    "oben": [
     [
-     -17.9,
-     -21.7
+     -31.0,
+     -1.7
     ],
     [
-     -16.2,
-     -20.3
+     -32.4,
+     -1.8
     ],
     [
-     -13.9,
-     -18.7
+     -34.2,
+     -1.4
     ],
     [
-     -11.5,
-     -17.1
-    ],
-    [
-     -9.1,
-     -15.4
-    ],
-    [
-     -6.9,
-     -13.6
-    ],
-    [
-     -5.1,
-     -12.0
-    ],
-    [
-     -3.5,
-     -10.3
-    ],
-    [
-     -2.1,
-     -8.5
-    ],
-    [
-     -1.4,
-     -7.1
-    ],
-    [
-     -1.2,
-     -6.1
-    ],
-    [
-     -1.3,
-     -5.0
-    ],
-    [
-     -1.9,
-     -3.3
-    ],
-    [
-     -2.8,
-     -1.2
-    ],
-    [
-     -3.9,
-     0.7
-    ],
-    [
-     -5.0,
-     1.9
-    ],
-    [
-     -6.1,
-     2.6
-    ],
-    [
-     -7.4,
-     2.8
-    ],
-    [
-     -9.3,
-     2.4
-    ],
-    [
-     -11.4,
-     1.5
-    ],
-    [
-     -13.4,
-     0.3
-    ],
-    [
-     -15.4,
+     -36.1,
      -1.0
     ],
     [
-     -17.8,
-     -2.7
+     -38.1,
+     -0.9
     ],
     [
-     -20.2,
-     -4.3
+     -40.0,
+     -1.0
     ],
     [
-     -22.8,
-     -6.0
+     -42.0,
+     -1.1
     ],
     [
-     -25.7,
-     -7.4
+     -43.9,
+     -1.2
     ],
     [
-     -27.2,
-     -7.8
+     -45.9,
+     -1.2
+    ],
+    [
+     -47.8,
+     -1.2
+    ],
+    [
+     -49.5,
+     -1.0
+    ],
+    [
+     -50.1,
+     -0.8
     ]
    ],
-   "laenge_m": 400,
    "umriss": "gerechnet",
    "streifen": [
     {
      "name": "MM_NEU_NIDEGGEN_FLOHTANZ",
      "bei": [
-      1.8,
-      1.1
+      -33.9,
+      2.2
      ]
     }
    ]
@@ -919,226 +1168,73 @@
  ],
  "linien": {
   "MM_NEU_NIDEGGEN_BANANENWEG": {
-   "wand": "nideggener_felsen",
+   "wand": "vogelwand",
    "bei": [
     [
-     16.1,
-     55.1
+     -12.4,
+     -9.5
     ]
    ]
   },
   "MM_NEU_NIDEGGEN_WEG_DER_JUGEND": {
-   "wand": "nideggener_felsen_2",
+   "wand": "hirtzley",
    "bei": [
     [
-     3.6,
-     -0.7
+     6.0,
+     -2.3
     ]
    ]
   },
   "MM_NEU_NIDEGGEN_FREI_AB_18": {
-   "wand": "nideggener_felsen",
+   "wand": "kamuckenwand",
    "bei": [
     [
-     2.9,
-     11.9
+     -28.0,
+     -31.2
     ]
    ]
   },
   "MM_NEU_NIDEGGEN_MAX_MACHT_MOBIL": {
-   "wand": "nideggener_felsen_2",
+   "wand": "hirtzley",
    "bei": [
     [
-     -7.4,
-     -3.3
+     -6.1,
+     1.3
     ]
    ]
   },
   "MM_NEU_NIDEGGEN_NOSVERATU": {
-   "wand": "nideggener_felsen",
+   "wand": "effelsley",
    "bei": [
     [
-     0.7,
-     -61.8
+     -1.8,
+     0.4
     ]
    ]
   },
   "MM_NEU_NIDEGGEN_FLOHTANZ": {
-   "wand": "nideggener_felsen_3",
+   "wand": "hinkelstein",
    "bei": [
     [
-     1.8,
-     1.1
+     -33.9,
+     2.2
     ]
    ]
   },
   "MM_NEU_NIDEGGEN_LEICHTESTER_WEG": {
-   "wand": "nideggener_felsen",
+   "wand": "affenfelsen",
    "bei": [
     [
-     -5.2,
-     -11.6
+     -38.0,
+     -46.1
     ]
    ]
   },
   "MM_NEU_NIDEGGEN_ABSTIEG": "folgt:MM_NEU_NIDEGGEN_LEICHTESTER_WEG"
  },
- "nachbau": [
-  {
-   "umriss": [
-    [
-     50.6841645,
-     6.4770616
-    ],
-    [
-     50.6842578,
-     6.4770688
-    ],
-    [
-     50.684348,
-     6.4770949
-    ],
-    [
-     50.6844366,
-     6.4771309
-    ],
-    [
-     50.6845283,
-     6.4771482
-    ],
-    [
-     50.6846086,
-     6.4772353
-    ],
-    [
-     50.6847007,
-     6.4772493
-    ],
-    [
-     50.6847859,
-     6.4773062
-    ],
-    [
-     50.6848706,
-     6.4773666
-    ],
-    [
-     50.6849619,
-     6.4773855
-    ],
-    [
-     50.6850538,
-     6.4774017
-    ],
-    [
-     50.6851384,
-     6.4774619
-    ],
-    [
-     50.6852298,
-     6.4774807
-    ],
-    [
-     50.6850883,
-     6.4780027
-    ],
-    [
-     50.6841309,
-     6.477617
-    ]
-   ],
-   "hoehe_m": 17.0,
-   "steil_grad": 82,
-   "rau_m": 0.88,
-   "oben_m": 1.4,
-   "boden_m": 20,
-   "name": "Nideggener Felsen",
-   "vorn_grad": 286,
-   "kurz": "nideggener_felsen"
-  },
-  {
-   "umriss": [
-    [
-     50.6936841,
-     6.477129
-    ],
-    [
-     50.6936805,
-     6.477019
-    ],
-    [
-     50.6936957,
-     6.4768991
-    ],
-    [
-     50.6936582,
-     6.4768069
-    ],
-    [
-     50.6936384,
-     6.4767054
-    ],
-    [
-     50.6941838,
-     6.4764413
-    ],
-    [
-     50.6942607,
-     6.4768037
-    ]
-   ],
-   "hoehe_m": 29.9,
-   "steil_grad": 82,
-   "rau_m": 1.16,
-   "oben_m": 2.5,
-   "boden_m": 20,
-   "name": "Nideggener Felsen",
-   "vorn_grad": 164,
-   "kurz": "nideggener_felsen_2"
-  },
-  {
-   "umriss": [
-    [
-     50.7020653,
-     6.4719128
-    ],
-    [
-     50.7020436,
-     6.4719799
-    ],
-    [
-     50.7020039,
-     6.4720083
-    ],
-    [
-     50.7019599,
-     6.4720276
-    ],
-    [
-     50.7019376,
-     6.4720933
-    ],
-    [
-     50.7017197,
-     6.4716057
-    ],
-    [
-     50.7018433,
-     6.471462
-    ]
-   ],
-   "hoehe_m": 17.5,
-   "steil_grad": 82,
-   "rau_m": 0.89,
-   "oben_m": 1.5,
-   "boden_m": 20,
-   "name": "Nideggener Felsen",
-   "vorn_grad": 56,
-   "kurz": "nideggener_felsen_3"
-  }
- ],
  "offen_punkte": [
-  "Die Felsen sind nachgebaut, weil es keine feinen Höhen gibt. Einstiege und Wandhöhe stammen aus der Recherche, Form und Rückseite sind geschätzt.",
-  "Die Umrisse der Felsen sind aus den Höhen gerechnet. Die Routen liegen in der Reihenfolge der Recherche in der Wand, ihre genaue Linie ist geschätzt."
+  "Die Höhen sind ein Laserscan mit 1 m (über Mapterhorn). Dächer und Überhänge zeigt er nicht, dort sind die Wände etwas zu flach.",
+  "Die Umrisse der Felsen sind aus den Höhen gerechnet. Die Routen liegen in der Reihenfolge der Recherche in der Wand, ihre genaue Linie ist geschätzt.",
+  "Der Erste Hinkelstein ist im Laserscan nur 8 bis 10 m hoch, die Lage stammt aus der Landkarte."
  ]
 }

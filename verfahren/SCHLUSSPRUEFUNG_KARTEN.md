@@ -24,7 +24,7 @@ Vom Auftraggeber am 25.12.2026 gewünscht: alles sammeln und in einem Rutsch erl
 - 16 Ziele fehlen in der Liste der Berge (Karten 145, 146, 148, 152, 154, 157), ebenda Nr 2.
 - Falsche Hakenwerte auf sieben Karten, ebenda Nr 3. Woher Hochträger in Bhutan kommen, ebenda Nr 4.
 - Leere Rechtecke im Satellitenbild (Fund Marmolada, `berichte/NACHT_L.md`): alle Karten absuchen, die vor dem 25.12., 01:50 Uhr gebaut wurden.
-- Peak District und Cornwall mit feinen Höhen neu bauen, wenn der Server wieder geht (`berichte/NACHT_K.md`), ebenso Nideggen und Krakauer Jura.
+- [x] Peak District, Cornwall, Nideggen und Krakauer Jura mit feinen Höhen neu gebaut am 25.12.2026 (`berichte/SCHLUSS_ROUTEN_WELT.md`).
 
 ## Reihenfolge (Auftraggeber, 25.12.2026: berühmte Berge zuerst)
 

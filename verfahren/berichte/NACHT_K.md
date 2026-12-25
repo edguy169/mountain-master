@@ -54,5 +54,5 @@ Fränkische Schweiz, Eldorado und Front Range neu geprüft. Keine Route auf der 
 - Taipan Wall: Das Gelände liegt rund 100 m höher als in der Recherche.
 
 ## Fragen mit Vorschlag
-1. Peak District, Cornwall, Nideggen und Krakauer Jura später mit feinen Höhen neu bauen? Vorschlag: ja, wenn die Dienste erreichbar sind, jeweils ein kurzer Lauf.
+1. Erledigt am 25.12.2026, siehe `SCHLUSS_ROUTEN_WELT.md`. Vorher: Peak District, Cornwall, Nideggen und Krakauer Jura später mit feinen Höhen neu bauen? Vorschlag: ja, wenn die Dienste erreichbar sind, jeweils ein kurzer Lauf.
 2. Der Teufelstisch in der Pfalz sieht wie ein Klotz aus, nicht wie ein Tisch. Vorschlag: bei der nächsten Runde von Hand formen, weil er das Wahrzeichen der Karte ist.
