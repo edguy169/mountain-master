@@ -278,7 +278,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 58.1 Black Cuillin, 177 km²
 - [ ] 59.1 Lake District, 190 km²
 - [x] 60.1 Snowdonia, 191 km², Gipfel weit weg: Snowdon 1,9 km
-- [ ] 167.1 Orkney, 143 km²
+- [x] 167.1 Orkney, 143 km²
 - [x] 89.1 Jotunheimen, 449 km²
 - [x] 90.1 Romsdal Alps, 155 km²
 - [x] 141.1 Lofoten, 283 km²

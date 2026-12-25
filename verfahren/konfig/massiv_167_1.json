@@ -1,0 +1,83 @@
+{
+ "nr": 133,
+ "name": "Orkney",
+ "ordner": "massiv_133_orkney",
+ "stueck": "167.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  133
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32630,
+ "hoehen": [
+  "grossbritannien",
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 100,
+ "schneegrenze": 1700,
+ "hauptwind_grad": 229,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Sandstein",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "St John's Head",
+   "lat": 58.908236,
+   "lon": -3.412943,
+   "z": 346,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_ORKNEY_ST_JOHNS_HEAD",
+   "suche_m": 30,
+   "lage": "höchste Stelle über der Klippe (348 m im Gelände). Die Kartenliste und der Name in der Landkarte liegen am Strand unter der Klippe"
+  },
+  {
+   "name": "Old Man of Hoy",
+   "lat": 58.886489,
+   "lon": -3.430813,
+   "z": 137,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_ORKNEY_OLD_MAN_OF_HOY",
+   "suche_m": 20,
+   "lage": "auf die Spitze der Felsnadel im Gelände gesetzt (132 m im Laserscan), wie in Landkarte und Recherche"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "St John's Head, Westwand 4": 7
+ },
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "leichteste_frei_grund": {
+  "St John's Head, Westwand 4": "Die Route „Big John“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 7. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a020": 7
+ },
+ "folgt_route": {
+  "ROUTE_ST_JOHNS_HEAD_LONGHOPE_ROUTE_FREE_VARIATION": "ROUTE_ST_JOHNS_HEAD_LONGHOPE_ROUTE_ORIGINAL_AID_LINE"
+ },
+ "offen_punkte": [
+  "Der Old Man of Hoy steht im Laserscan als freie Nadel mit 132 m (echt 137 m), es wurde nichts nachgeformt.",
+  "Gipfel des St John's Head auf der höchsten Stelle über der Klippe. Die Kartenliste und der Name in der Landkarte liegen am Strand unter der Klippe.",
+  "Die freie Variante der Longhope Route weicht nur ganz oben ab und lag sonst auf denselben Feldern, sie fiel deshalb aus der Karte. Sie folgt jetzt als Verweis der Longhope Route. Vorschlag, so lassen.",
+  "Die St John's Head Original Route hat in der Recherche keine Linie, weil nicht zu finden war, auf welcher Seite der Klippe sie verläuft. Sie steht deshalb nicht in der Karte. Später nachsehen.",
+  "Alle Linien hat das Programm selbst gelegt, der Verlauf in der Klippe und am Turm ist geschätzt. Am Old Man teilen sich die drei Routen wenige Felder, weil der Turm nur rund 25 m breit ist.",
+  "Das Stück ist ein Ring um beide Ziele mit 48 km² statt 143 km² in der Liste, gut die Hälfte davon ist Meer. Vorschlag, so lassen.",
+  "Gestein Sandstein, brüchig, nach der Recherche. Baumgrenze 100 m und Schneegrenze 1.700 m geschätzt."
+ ]
+}

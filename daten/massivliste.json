@@ -82115,6 +82115,51 @@
 "lon": -3.43214,
 "koord": "gut",
 "neu": false
+},
+{
+"id": "NEBEN_167_1_CUILAGS_433",
+"name": "Cuilags",
+"hoehe": 433.0,
+"wichtig": "C",
+"routen": 0,
+"lat": 58.910377,
+"lon": -3.373385,
+"koord": "gut",
+"neu": true,
+"nebengipfel_von": "OBJ_EUROPE_OUTSIDE_ALPS_ORKNEY_ST_JOHNS_HEAD",
+"schartenhoehe": 316,
+"benannt": true,
+"stueck": "167.1"
+},
+{
+"id": "NEBEN_167_1_MOOR_FEA_304",
+"name": "Moor Fea",
+"hoehe": 304.0,
+"wichtig": "C",
+"routen": 0,
+"lat": 58.879384,
+"lon": -3.406094,
+"koord": "gut",
+"neu": true,
+"nebengipfel_von": "OBJ_EUROPE_OUTSIDE_ALPS_ORKNEY_OLD_MAN_OF_HOY",
+"schartenhoehe": 87,
+"benannt": true,
+"stueck": "167.1"
+},
+{
+"id": "NEBEN_167_1_SUI_FEA_378",
+"name": "Sui Fea",
+"hoehe": 378.0,
+"wichtig": "C",
+"routen": 0,
+"lat": 58.906954,
+"lon": -3.406418,
+"koord": "gut",
+"neu": true,
+"nebengipfel_von": "OBJ_EUROPE_OUTSIDE_ALPS_ORKNEY_ST_JOHNS_HEAD",
+"schartenhoehe": 35,
+"benannt": true,
+"stueck": "167.1"
 }
 ]
 },
