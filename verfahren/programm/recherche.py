@@ -26,6 +26,8 @@ def dateien(K):
     for d in ordner(K):
         for f in sorted(glob.glob(os.path.join(d,'*.json'))):
             D=json.load(open(f,encoding='utf8'))
+            if isinstance(D,dict) and D.get('ziel') not in zi and str(D.get('ziel')).startswith('NEU_'):      # manche Dateien schreiben NEU_Gebiet_Name statt NEU|Gebiet|Name
+                D['ziel']=next((z for z in zi if z.replace('|','_')==D['ziel']),D['ziel'])
             if isinstance(D,dict) and D.get('routen') is not None and (D.get('ziel') in zi or not zi):zahlen(D);o.append((f,D))
     return o,zi
 class Boden:
