@@ -37,3 +37,11 @@ Vom Auftraggeber am 25.12.2026 gewünscht: alles sammeln und in einem Rutsch erl
 **Erste Suche nach Zacken** (`programm/zacken_suchen.py`, Ergebnis `nacht/zacken.json`, 319 Karten): 1.060 von 7.304 Routen auf 180 Karten haben eine verdächtige Stelle. Das ist eine Obergrenze, echte Umwege sind dabei. Umgekehrt findet die Suche Zacken nicht, die nahe an einem Wegpunkt liegen (INXS an der Spitzkoppe). Die Suche erst daran nachstellen. Am meisten: Mont Blanc 83, Everest 52, Eiger 50, Fitz Roy 43, K2 35.
 - Zum Schluss einmal `nachbar.py eintragen` für alle Karten (2.1, 2.3 und 2.5 fehlen die neuen Nachbarn).
 - Basislager Malana (139.1) und Manalsu (140.1) stehen am Rand 600 bis 1.000 m zu hoch.
+
+## Stand (25.12.2026, vormittags)
+
+- [x] Wetter: 24 neue Zonen aus Messdaten (`werkzeug/wetterzonen_neu.py`), alle 975 Ziele der Karten haben eine Zone. Prüfungen Wetter 18 von 18 grün.
+- [x] 16 fehlende Ziele: acht standen mit anderer Schreibweise da, acht sind neu in der Liste.
+- [x] Hakenwerte in der Recherche: 273 Abschnitte nannten die Zahl der Haken statt der Stufe 0 bis 4, berichtigt (Regel nach A-Grad, sonst Art der Stelle). In die Karten kommen sie mit dem Nachtragen der Routen: 05, 74, 81, 88, 99, 104, 108, 113, 125, 130, 199, 248.
+- [ ] Bhutan, Hochträger: `Hochtraeger.cs`, Liste `Herkunft`, nach der Coding-Pause.
+- [ ] Zacken, Lagen, Pendel, Bilder: Reihenfolge oben.

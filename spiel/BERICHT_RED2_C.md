@@ -189,3 +189,7 @@ Verdreht wurde immer nur in einer Kopie außerhalb des Projekts, im Spiel ist ni
 | 49 | `Leiten/ExpeditionTag.cs` | abgesagter Gipfelgang verbraucht die Flaschen | **niemand** | **niemand** |
 | 50 | `Linien/Direttissima.cs` | auch eine krumme Linie ist eine Direttissima | `LinienplanerTests.Direttissima_ist_nur_was_gerade_hinaufgeht` |  |
 | 51 | `Linien/Linienende.cs` | an steckenden Ständen kann man nicht abseilen | `KurzeRoutenTests.Andere_Kletterer_bekommen_kurze_Routen_mit_derselben_Suche` |  |
+
+## Abnahme durch den Betreuer (25.12.2026)
+
+Angenommen. Die zwölf fehlenden Prüfungen und die zwei Vermutungen (Heimweg, solange noch jemand oben ist, und das immer gleiche Ja beim Überspringen) kommen nach der Coding-Pause.
