@@ -223,3 +223,7 @@ An den vorhandenen Rechnungen ändert sich dadurch nichts, die Vergleiche mit de
 Die Prüfung der Höhen in der Fränkischen Schweiz erwartet jetzt 1 m und ist grün.
 
 Ein Gesamtlauf am Ende: 554 grün, 1 rot. **Die rote gehört nicht zu S8:** Die Probe der Seiten (S6) mit zufälligen Klicks bricht bei `profil/aendern` ohne Angaben ab („Sequence contains no elements“). Das stand schon im Bericht zu S8.1.
+
+## Abnahme S8.2 (Betreuer, 25.12.2026)
+
+Angenommen, die Fragen 29 bis 36 gelten wie vorgeschlagen. Die vier roten Prüfungen aus dem Gesamtlauf sind mit FIX-8 und allen Karten grün. Nachgebessert: In „Umgebung“ sah man das Gelände als Kästchen, jetzt gehen Licht und Farben weich ineinander über (`Reliefbild.cs`, `Vergroessert`).

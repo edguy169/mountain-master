@@ -34,6 +34,7 @@ public static class Reliefbild
         int w = a.Px, h = a.Py, n = k.Kachelpunkte + 1; var roh = new byte[(w + 1) * h]; double schritt = a.MeterJePunkt / k.Aufloesung;
         // Ist ein Bildpunkt größer als das Raster, zählt der Höhenunterschied über den ganzen Bildpunkt
         int d = Math.Max(1, (int)Math.Round(schritt)); double licht = 1 / (d * k.Aufloesung) * Math.Clamp(Math.Sqrt(k.Aufloesung * Math.Max(1, schritt) / 100), 1.2, 7); int kx = int.MinValue, ky = 0; Gelaendekachel? t = null;
+        if (schritt < 1) return Vergroessert(k, a, schritt, licht);
         for (int y = 0; y < h; y++)
         {
             int zeile = y * (w + 1) + 1; for (int x = 0; x < w; x++)
@@ -45,6 +46,44 @@ public static class Reliefbild
             }
         }
         return Schreibe(w, h, roh, Palette(k.Bodenarten));
+    }
+
+    /// <summary>
+    /// Ist ein Bildpunkt kleiner als das Raster, wird zwischen den vier nächsten Rasterpunkten gemittelt, sonst sähe man Kästchen. Licht und Farbe gehen fließend über, das Bild hat deshalb keine feste Palette.
+    /// </summary>
+    private static byte[] Vergroessert(Abenteuerkarte k, Kartenausschnitt a, double schritt, double licht)
+    {
+        int w = a.Px, h = a.Py, n = k.Kachelpunkte + 1, i0 = (int)Math.Floor(a.X / k.Aufloesung + .5 * schritt - .5) - 1, j0 = (int)Math.Floor(a.Y / k.Aufloesung + .5 * schritt - .5) - 1, W = (int)Math.Ceiling(w * schritt) + 5, H = (int)Math.Ceiling(h * schritt) + 5;
+        var hell = new double[W * H]; var boden = new int[W * H]; int kx = int.MinValue, ky = 0; Gelaendekachel? t = null;
+        for (int y = 0; y < H; y++) for (int x = 0; x < W; x++)
+        {
+            int i = i0 + x, j = j0 + y, o = y * W + x; boden[o] = -1; if (i < 0 || j < 0) continue;
+            int sx = i / k.Kachelpunkte, sy = j / k.Kachelpunkte; if (sx != kx || sy != ky) { (kx, ky) = (sx, sy); t = k.Kachel(sx, sy); } if (t is null) continue;
+            int u = i - sx * k.Kachelpunkte, v = j - sy * k.Kachelpunkte, l = v * n + u; double g = ((t.Hoehen[l + 1] - t.Hoehen[l]) + (t.Hoehen[l + n] - t.Hoehen[l])) * licht * .7;
+            hell[o] = .62 + g / (1 + Math.Abs(g)) * .6; boden[o] = Math.Min((int)t.Boden[l], 13);
+        }
+        // Die Farbe jedes Punkts samt seinen acht Nachbarn, damit auch die Grenzen zwischen Wald, Fels und Schnee weich sind. Punkte ohne Gelände zählen nicht mit
+        int[] farbe = k.Bodenarten.Select(b => Farbe.GetValueOrDefault(b, 0xB3A78F)).ToArray(); var bunt = new double[W * H * 3];
+        for (int y = 1; y < H - 1; y++) for (int x = 1; x < W - 1; x++)
+        {
+            int o = y * W + x; if (boden[o] < 0) continue; double summe = 0, rot = 0, gruen = 0, blau = 0;
+            for (int q = -1; q <= 1; q++) for (int r = -1; r <= 1; r++) { int b = boden[o + q * W + r]; if (b < 0) continue; double g = (2 - Math.Abs(q)) * (2 - Math.Abs(r)); int f = b < farbe.Length ? farbe[b] : 0xB3A78F; summe += g; rot += g * (f >> 16); gruen += g * (f >> 8 & 255); blau += g * (f & 255); }
+            (bunt[o * 3], bunt[o * 3 + 1], bunt[o * 3 + 2]) = (rot / summe, gruen / summe, blau / summe);
+        }
+        var roh = new byte[(w * 3 + 1) * h]; Span<int> ort = stackalloc int[4]; Span<double> anteil = stackalloc double[4];
+        for (int y = 0; y < h; y++)
+        {
+            double fy = a.Y / k.Aufloesung + (y + .5) * schritt - .5 - j0; int v = (int)fy; fy -= v; int p = y * (w * 3 + 1) + 1;
+            for (int x = 0; x < w; x++, p += 3)
+            {
+                double fx = a.X / k.Aufloesung + (x + .5) * schritt - .5 - i0; int u = (int)fx, z = v * W + u; fx -= u;
+                (ort[0], ort[1], ort[2], ort[3]) = (z, z + 1, z + W, z + W + 1); (anteil[0], anteil[1], anteil[2], anteil[3]) = ((1 - fx) * (1 - fy), fx * (1 - fy), (1 - fx) * fy, fx * fy);
+                double summe = 0, l = 0, rot = 0, gruen = 0, blau = 0; for (int q = 0; q < 4; q++) { int o = ort[q]; if (boden[o] < 0) continue; double g = anteil[q]; summe += g; l += g * hell[o]; rot += g * bunt[o * 3]; gruen += g * bunt[o * 3 + 1]; blau += g * bunt[o * 3 + 2]; }
+                if (summe <= 0) { (roh[p], roh[p + 1], roh[p + 2]) = (0xE0, 0xD7, 0xC3); continue; }
+                l /= summe; (roh[p], roh[p + 1], roh[p + 2]) = (Ton(rot / summe, l, 0), Ton(gruen / summe, l, 1), Ton(blau / summe, l, 2));
+            }
+        }
+        return Schreibe(w, h, roh, null);
     }
 
     // ---- Rand ------------------------------------------------------------------------------------------------------------------------------------------------
@@ -88,19 +127,22 @@ public static class Reliefbild
         for (int x = 0; x < w; x++) Eine(x, w, h); for (int y = 0; y < h; y++) Eine(y * w, 1, w);
     }
 
+    /// <summary>Ein Farbanteil in diesem Licht, Schatten werden etwas bläulich.</summary>
+    private static byte Ton(double v, double licht, int anteil) { double hell = Math.Clamp(licht, 0, 1) / .62; return (byte)Math.Clamp(hell <= 1 ? v * (.42 + .58 * hell) + (1 - hell) * (anteil == 2 ? 14 : 4) : v + (255 - v) * (hell - 1) * .9, 0, 255); }
+
     private static byte[] Palette(IReadOnlyList<string> arten)
     {
         var p = new byte[768]; for (int b = 0; b < Math.Min(14, arten.Count); b++)
         {
-            int f = Farbe.GetValueOrDefault(arten[b], 0xB3A78F); for (int s = 0; s < Stufen; s++) for (int c = 0; c < 3; c++) { double v = f >> (16 - 8 * c) & 255, hell = s / (Stufen - 1.0) / .62; p[(b * Stufen + s) * 3 + c] = (byte)Math.Clamp(hell <= 1 ? v * (.42 + .58 * hell) + (1 - hell) * (c == 2 ? 14 : 4) : v + (255 - v) * (hell - 1) * .9, 0, 255); }
+            int f = Farbe.GetValueOrDefault(arten[b], 0xB3A78F); for (int s = 0; s < Stufen; s++) for (int c = 0; c < 3; c++) p[(b * Stufen + s) * 3 + c] = Ton(f >> (16 - 8 * c) & 255, s / (Stufen - 1.0), c);
         }
         (p[765], p[766], p[767]) = (0xE0, 0xD7, 0xC3); return p;
     }
 
-    private static byte[] Schreibe(int w, int h, byte[] zeilen, byte[] palette, byte[]? deckend = null)
+    private static byte[] Schreibe(int w, int h, byte[] zeilen, byte[]? palette, byte[]? deckend = null)
     {
-        var aus = new MemoryStream(); aus.Write(new byte[] { 137, 80, 78, 71, 13, 10, 26, 10 }); var kopf = new byte[13]; BinaryPrimitives.WriteInt32BigEndian(kopf, w); BinaryPrimitives.WriteInt32BigEndian(kopf.AsSpan(4), h); (kopf[8], kopf[9]) = (8, 3);
-        var z = new MemoryStream(); using (var s = new ZLibStream(z, CompressionLevel.Fastest, true)) s.Write(zeilen); Block(aus, "IHDR"u8, kopf); Block(aus, "PLTE"u8, palette); if (deckend is not null) Block(aus, "tRNS"u8, deckend); Block(aus, "IDAT"u8, z.ToArray()); Block(aus, "IEND"u8, Array.Empty<byte>()); return aus.ToArray();
+        var aus = new MemoryStream(); aus.Write(new byte[] { 137, 80, 78, 71, 13, 10, 26, 10 }); var kopf = new byte[13]; BinaryPrimitives.WriteInt32BigEndian(kopf, w); BinaryPrimitives.WriteInt32BigEndian(kopf.AsSpan(4), h); (kopf[8], kopf[9]) = (8, (byte)(palette is null ? 2 : 3));
+        var z = new MemoryStream(); using (var s = new ZLibStream(z, CompressionLevel.Fastest, true)) s.Write(zeilen); Block(aus, "IHDR"u8, kopf); if (palette is not null) Block(aus, "PLTE"u8, palette); if (deckend is not null) Block(aus, "tRNS"u8, deckend); Block(aus, "IDAT"u8, z.ToArray()); Block(aus, "IEND"u8, Array.Empty<byte>()); return aus.ToArray();
     }
     private static void Block(Stream s, ReadOnlySpan<byte> art, byte[] inhalt)
     {
