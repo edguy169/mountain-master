@@ -258,7 +258,7 @@ public static class Fix4Tests
         // Von 2.000 auf 4.000 m gilt das Wetter in der Mitte, also auf 3.000 m
         var (kern, _) = MitWelt(); int nr = kern.Kartei.Alle.First().Nummer; var welt = kern.Welt!; var tag = new DateOnly(1966, 1, 1); while (Um(3000).Gefuehlt > -30) tag = tag.AddDays(1);
         Wetterschritt Um(double hoehe) => welt.Wetter.Um(welt.Zone, hoehe, tag, 10); Ist.Wahr(Um(4000).Grad < Um(3000).Grad && Um(3000).Grad < Um(2000).Grad, "oben ist es kälter");
-        var stueck = KoerperHilfe.Gang(4) with { Kletterer = nr, Tag = tag, Uhr = 8, HoeheVon = 2000, HoeheBis = 4000 };
+        var stueck = KoerperHilfe.Gang(4) with { Kletterer = nr, Tag = tag, Uhr = 8, HoeheVon = 2000, HoeheBis = 4000, FeldVon = Enumerable.Range(0, welt.Gelaende.N).First(f => !welt.Talwind.ImTal(welt.Gelaende, f)) };
         string Direkt(double hoehe) { var k = new Koerper(kern.Kartei[nr], kern.Koerperregeln); kern.Koerperregeln.Bewege(k, stueck, new Umgebung(tag, hoehe, Um(hoehe).Grad, Um(hoehe).Gefuehlt), new Zufall(1)); return Lies(k); }
         static string Lies(Koerper k) => $"{k.Energie:0.000000} {k.Unterkuehlung:0.000000} {string.Join(" ", k.Speichern().Select(p => p.Key + "=" + p.Value!.ToJsonString()))}";
         kern.VergissKoerper(); kern.TrageEin(new Ergebnis(Ausgang.Geschafft, Hindernis.Keins, 4, new[] { stueck }), new[] { kern.Geher(nr, new Ausstattung()) }); string ist = Lies(kern.Koerper(nr));
