@@ -106,7 +106,7 @@ async def main():
         def translate_path(s,p):      # im Fenster ist das ein eigener Name, siehe Hauptfenster.cs
             if not p.startswith('/karten/'):return super().translate_path(p)
             x=super().translate_path(p[7:]);return KARTEN+x[len(REPO.rstrip('/')):]
-    sv=http.server.ThreadingHTTPServer(('127.0.0.1',0),S);threading.Thread(target=sv.serve_forever,daemon=True).start()
+    sv=http.server.ThreadingHTTPServer(('127.0.0.1',0),S);sv.handle_error=lambda *a:None;threading.Thread(target=sv.serve_forever,daemon=True).start()
     async with async_playwright() as p:
         b=await p.chromium.launch(executable_path=CHROME,args=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--no-sandbox','--enable-webgl'])
         fremd=[]

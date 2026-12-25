@@ -50,7 +50,7 @@ public sealed class Bergnamen
     {
         if (_schon.TryGetValue((kurz, ort), out var da)) return da; string? wird = null; bool passt = false;
         foreach (var (muster, x) in ort ? _orte : _routen) if (muster.IsMatch(kurz)) { (wird, passt) = (muster.Replace(kurz, x, 1), true); break; }
-        return _schon[(kurz, ort)] = passt ? wird : (ort ? _deutscherOrt : _deutscheRoute).IsMatch(kurz) ? null : kurz;
+        return _schon[(kurz, ort)] = passt ? wird : (ort ? _deutscherOrt : _deutscheRoute).IsMatch(kurz) ? null : ort ? kurz : Seiten.Spiel.Titel.Englisch(kurz);
     }
 }
 

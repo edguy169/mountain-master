@@ -1,6 +1,6 @@
 # Bericht S6, Oberfläche
 
-Stand 24.12.2026. Alle fünf Pakete sind fertig und hochgeladen. S6.4 (die Seiten hängen am Spiel) steht gleich hier, die älteren Abschnitte darunter. Alles lief unter Linux mit Chrome und dem echten Kern. Das Fenster selbst ist nur übersetzt und lief noch nie unter Windows.
+Stand 25.12.2026. Alle fünf Pakete und die Nachträge sind fertig und hochgeladen. Die Nachträge stehen gleich hier, die älteren Abschnitte darunter. Alles lief unter Linux mit Chrome und dem echten Kern. Das Fenster selbst ist nur übersetzt und lief noch nie unter Windows.
 
 ## Die Pakete
 
@@ -11,6 +11,79 @@ Stand 24.12.2026. Alle fünf Pakete sind fertig und hochgeladen. S6.4 (die Seite
 | S6.2 Auf Tour | fertig | Expedition, Wer macht morgen was, Planung, Frage, Am Berg, Notfall, Rucksäcke, ganze Tour und Vorräte zum Nachlesen, Bericht |
 | S6.3 3D-Ansicht | fertig | Alle sieben Punkte, siehe Abschnitt S6.3 |
 | S6.4 Seiten am Spiel | fertig | Eine ganze Tour vom Start bis zum Bericht, siehe Abschnitt S6.4 |
+| S6 Nachträge | fertig | Rollen, Sturm, Abstieg, Pendeln, allein weiter, alle Karten, Nächte. Siehe Abschnitt S6 Nachträge |
+
+# S6 Nachträge (25.12.2026)
+
+Alles aus dem Auftrag ab „Nachtrag aus FIX-5b“ ist gebaut. Vor der Tour stehen jetzt alle Karten zur Wahl.
+
+| Punkt | Was jetzt geht |
+|---|---|
+| Rollen im Team | In der Planung steht eine Zeile Rollen. Wer leitet, gibt sie dort mit Pfeilen weiter oder lässt sie jedem Besten geben |
+| Frage im Sturm | Kommt als Blatt mit zwei Antworten, hinausgehen oder abwarten |
+| Nachrichten über andere | Der Filter ist weg, sie kommen alle an |
+| Abstieg nach dem Abbrechen | Im Kopf steht „The way down“. Es gibt nur noch einen Knopf, „Keep going down“. Er läuft bis unten durch und hält nur, wenn jemandem etwas passiert |
+| Pendeln | An der Stelle heißt der Knopf „Swing across“ statt „Go on“. Text, Linie und Meinung zur Route kamen schon richtig an. Nur der Satz, dass die anderen nachkommen, fehlte in `daten/szenen.json` und kam nie |
+| Allein weiter | Die Frage kommt als eigenes Blatt und steht danach auf der Expeditionsseite, bis man antwortet |
+| Alle Karten | Ein Klick auf den Namen der Gegend öffnet ein Blatt: links elf Teile der Welt, rechts die Gegenden, oben eine Suche nach Gegend oder Berg. Kennt man dort im gewählten Jahr noch keine Route, steht das Jahr dabei („from 1978“), und beim Wählen springt das Jahr dorthin |
+| Nächte (Z1) | „about 18 hours, a night to the top“ statt einer Zahl, die von 5 auf 14 springt |
+
+Neue Karten erscheinen von selbst, sobald sie im Kartenprojekt liegen. Ihr Name und ihr Teil der Welt stehen in `kern/Seiten/Spiel/gegenden.json` und `texte/gegenden.*.json`. Fehlen sie dort, nimmt das Spiel den Namen aus der Liste des Kartenprojekts, und eine Prüfung wird rot.
+
+## Dabei gefunden und behoben
+
+- Auf den neuen Karten standen im englischen Spiel deutsche Routennamen. Jetzt übersetzt eine Wortliste (`titel.json`) alles, was kein Eigenname ist, rund 3.500 der 5.600 Namen. Eigennamen wie Schusterweg bleiben.
+- Die 3D-Ansicht schaute auf Berge ohne steile Wand fast senkrecht von oben. Jetzt sieht man K2, Fuji und Mount Vinson schräg von vorn.
+- Über Schnee und Gletscher liefen dünne dunkle Striche, die Ränder der Kacheln. Sie sind weg.
+- Das Schild des eigenen Bergs verschwand manchmal hinter dem eines Nachbarn, jetzt geht es vor.
+- Wer einen Kletterer aus einem anderen Team bearbeitete, brachte das Spiel durcheinander.
+- Nach dem Laden mitten am Berg fehlten Stunden und Nächte bei den Möglichkeiten.
+- Fehlte einer Karte das Gelände, brach die Packliste ab.
+
+## Geprüft
+
+| Prüfung | Ergebnis |
+|---|---|
+| Auf jeder wählbaren Karte eine ganze Tour, ohne Fenster | 308 Karten, keine Fehler, längste Szene 1,7 s |
+| Zehn Karten im Browser: Großglockner (die größte), Fuji, Mount Vinson, Falkenstein, K2, Fitz Roy, Mount Kenya, Cordillera Blanca, Ben Nevis, Denali | @ZEHN@ |
+@REST@
+
+Zum Nachstellen: `probe_oberflaeche.py --nur fotos_nachtraege`, `--nur zehn_karten,karten_fotos`, und für alle Karten `ganze-karten`.
+
+## Fehler an den Karten (für den Betreuer)
+
+1. **Zwölf Karten stehen nicht zur Wahl**, weil keine Route ein Jahr hat oder keine begehbar ist.
+
+| Karte | Warum |
+|---|---|
+| 58 Taranaki, 96 Rucu Pichincha, 113 Moldoveanu, 124 Chibinen, 155 Nideggen, 229 Abuna Yosef | Bei keiner Route steht, seit wann es sie gibt. Die Berge sind längst bestiegen, da fehlt nur die Angabe |
+| 219 Commonwealth Mountain, 239 Mount Elizabeth | Ebenfalls kein Jahr, die Routen von 239 sind als unbestiegen gekennzeichnet |
+| 211 Meili, 220 Kailash | Nur Versuche, unbestiegen. Das stimmt so |
+| 245 Humboldt Mountains | Routen von 2023, das Spiel endet 2020 |
+| 149 Fontainebleau | Jede Route hat nur ein Feld, damit kann man nicht klettern |
+
+2. **1.038 von 6.859 Routen haben kein Jahr** und sind deshalb nie zu sehen. Ganz ohne Jahr sind auch einzelne Berge auf wählbaren Karten, zum Beispiel Galdhøpiggen, Musala, Birkkarspitze, Avalanche Peak, Illiniza Norte, Thabana Ntlenyana und drei Gipfel am Siguniang.
+3. **54 Fuji:** Auf dem Satellitenbild liegen Wolken über dem halben Berg.
+4. **47 Sächsische Schweiz:** Rings um den Falkenstein fehlen Stücke vom Gelände, in der Ferne schweben Inseln am Himmel. Bei Klettergärten ist das wohl überall so.
+5. **14 Denali:** Von weitem sieht man rechts den gezackten Rand der Karte.
+
+## Wie man eine neue Art Tour in die Auswahl hängt (für S8.2)
+
+1. Die Art der Tour als neue Zeile ganz oben auf „Ort und Zeit“: in `SpielwerteZiel.cs` in `Ziel()` eine `Zeile("art", …)` und in `ZielAendern` ein `case "art"`. Die Oberfläche zeigt die Zeile von selbst.
+2. Den Wert im `Zustand` von `Spielwerte.cs` merken, dann wird er mitgespeichert.
+3. Die Gegenden dazu in `Reiseziele.cs`. Bisher liest es nur Ordner mit `massiv_`, die mit `abenteuer_` kämen als zweite Liste daneben. Namen und Teil der Welt in `gegenden.json` und `texte/gegenden.*.json`. Das Blatt zum Wählen nimmt jede Liste.
+4. Je nach Art in `Ziel()` andere Zeilen zeigen, zum Beispiel Etappen statt Route und Stil.
+5. Beim Losgehen in `SpielwerteTour.cs` in `TourStarten` verzweigen. Braucht die Tour eine eigene Seite: Name in `SeitenHilfe.cs`, Klasse in `AufTour.cs`, Eintrag in `Seitenliste.cs`, Zeichnung in `seiten_tour.js` als `B.seiten.NAME`. Danach die Liste in `BRUECKE.md` neu schreiben lassen (`bruecke-liste`).
+
+## Annahmen, als Fragen mit Vorschlag
+
+1. **Routen ohne Jahr.** Sollen sie sichtbar sein, sobald ihr Berg bestiegen ist? Vorschlag: ja, sonst fehlt jede siebte Route, bis die Karten ergänzt sind. Eingebaut ist es nicht, die Regel gehört zum Kern.
+2. **Rollen.** Hochträger bekommen keine, der Leiter darf jede haben außer der des Stellvertreters, und einer darf mehrere haben. Der Vorschlag des Spiels gibt oft alles demselben, weil er überall der Beste ist. Vorschlag: so lassen.
+3. **Frage im Sturm wegklicken.** Dann entscheidet die Figur selbst. Vorschlag: so lassen.
+4. **Halt beim Abstieg.** Gutes Wetter, eine Gruppe ist zurück, wenig Essen und zu wenig Zeit halten nicht mehr an, Unfall, Krankheit und Tod schon. Vorschlag: so lassen.
+5. **Erste Bergwahl.** Zuerst steht der Berg da, nach dem die Karte heißt, sonst der mit den wichtigsten Routen. Vorschlag: so lassen.
+
+Aufgefallen, nicht meins: Bei 14 Grad und klarem Himmel sagt jemand am El Capitan mittags „I'm not going on in this. Let's dig in.“
 
 # S6.4, die Seiten hängen am Spiel
 

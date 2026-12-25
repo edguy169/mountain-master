@@ -54,9 +54,10 @@ async def eine_tour(s,r,nr,kern,ordner,zeiten,log):
         for _ in range(3):
             if r.random()<.7:await klick(M('Random climb'))
         ziel=GEBIETE[(nr//9)%3]
-        for _ in range(4):
-            if ziel in await g.evaluate('window.__text()'):break
-            await klick(M('gebiet1'))
+        # Jede zweite Tour geht in eine der drei gut geprüften Gegenden, sonst irgendwohin auf der Welt
+        if nr%2==0:
+            await klick(M('gebiet_liste'));await g.evaluate("w=>{const e=document.querySelector('[data-merk=suche]');e.value=w;e.dispatchEvent(new Event('input'))}",ziel);await klick('.gegend:first-child')
+        elif r.random()<.5:await klick(M('gebiet_liste'));await klick('.region');await klick('.gegend')
         for z,p in(('berg1',.4),('route1',.6),('stil1',.8),('frei1',.3),('monat1',.3),('jahr1',.3),('tod1',.5),('traeger1',.3),('flaschen1',.3)):
             while r.random()<p and await g.evaluate('w=>window.__finde(w)',M(z)):
                 await klick(M(z));p*=.8
@@ -100,6 +101,7 @@ async def eine_tour(s,r,nr,kern,ordner,zeiten,log):
                 elif z<.95:await klick('.gruppe button, .vorrat .weiter')
                 else:await klick('.nav .navknopf:not(.an), .ich')
             elif w=='morgen':await klick(r.choice(('.aufgabe','.ende .haupt','.ende .haupt','.kreuz, .ende button')))
+            elif w=='rollen':await klick('.dialog .pfeil, .dialog .tinte, .kreuz')
             elif w=='planung':
                 if z<.04:await klick(M('absagen'),False) or await klick(M('zurueck'))
                 elif z<.2:await klick('.papier button, .kasten button')
