@@ -304,7 +304,7 @@ let ortEl=[];
 /** Schilder: art gipfel, huette, lager, ort oder depot, dazu name, x, y (in der Karte), z und, wenn bekannt, feld */
 function schilder(l){const s=opt.schild;s.textContent='';ortEl=l.map(o=>{const e=document.createElement('div'),g=o.art==='gipfel';e.className='ort '+(g?'g':'l art-'+o.art);e.textContent=o.name;s.appendChild(e);return{o,e,v:new THREE.Vector3(o.x,o.z+(g?6:2),o.y),p:g&&!o.nah?0:1}});neu()}
 function orte(){const w=cv.clientWidth,h=cv.clientHeight,frei=[],v=new THREE.Vector3();if(S.F)for(const l of E.leute){const p=feldOrt(l.feld);if(p&&(!p[2]||l.blass)){const b=l.name.length*7+26;frei.push([p[0]+11+b/2,p[1],b])}}      // Namen anderer Leute haben Vorrang
- for(const a of ortEl.slice().sort((a,b)=>(a.o.wichtig?-1:a.p)-(b.o.wichtig?-1:b.p)||a.v.distanceTo(kam.position)-b.v.distanceTo(kam.position))){let x,y,ok;const bw=a.o.name.length*7+26;
+ for(const a of ortEl.slice().sort((a,b)=>(a.o.ziel?-2:a.o.wichtig?-1:a.p)-(b.o.ziel?-2:b.o.wichtig?-1:b.p)||a.v.distanceTo(kam.position)-b.v.distanceTo(kam.position))){let x,y,ok;const bw=a.o.name.length*7+26;
   if(S.vorn){const p=a.o.feld>=0?wandPunkt(a.o.feld):null;ok=!!p;if(p)[x,y]=p}
   else{const d=a.v.distanceTo(kam.position);v.copy(a.v).project(kam);ok=v.z<1&&(a.p===0||d<(a.o.weit||3500))&&!(U.uSicht.value.y>0&&!a.o.wichtig&&a.v.distanceTo(U.uIch.value)>U.uSicht.value.y)&&(a.o.wichtig||!verdeckt(a.v.x,a.v.y+(a.p===0?50:12),a.v.z));x=(v.x*.5+.5)*w;y=(-v.y*.5+.5)*h}
   const mx=a.p?x+14+bw/2:x;ok=ok&&x>4&&y>(a.p?16:44)+(S.obenFrei||0)&&mx+bw/2<w-2&&mx-bw/2>2&&y<h-6;if(ok&&frei.some(f=>Math.abs(f[0]-mx)<(f[2]+bw)/2&&Math.abs(f[1]-y)<24))ok=false;if(ok){frei.push([mx,y,bw]);a.e.style.display='block';a.e.style.left=x+'px';a.e.style.top=y+'px'}else a.e.style.display='none'}}
@@ -361,7 +361,9 @@ function blickAuf(l,ms,rand=1.3){const F=S.F;if(!l.length||!F)return;const lo=[1
  for(const f of l){const p=fp(f);for(let k=0;k<3;k++){lo[k]=Math.min(lo[k],p[k]);hi[k]=Math.max(hi[k],p[k])}st+=F.steil[f];if(F.richtung[f]!==255){const a=F.richtung[f]*2*Math.PI/180,g=.2+F.steil[f]/90;sx+=Math.sin(a)*g;sz-=Math.cos(a)*g}}
  st/=l.length;if(Math.hypot(sx,sz)<1e-3){sx=0;sz=1}const n=Math.hypot(sx,sz),dx=sx/n,dz=sz/n,m=[0,1,2].map(k=>(lo[k]+hi[k])/2),breit=Math.abs(hi[0]-lo[0])*Math.abs(dz)+Math.abs(hi[2]-lo[2])*Math.abs(dx),tief=Math.abs(hi[0]-lo[0])*Math.abs(dx)+Math.abs(hi[2]-lo[2])*Math.abs(dz);
  let el=(st>=60?6:st>=45?16:30)*Math.PI/180;const tan=Math.tan(kam.fov*Math.PI/360),hoch=(hi[1]-lo[1])*Math.cos(el)+tief*Math.sin(el),d=Math.max(260,hoch/(2*tan)*rand,breit/(2*tan*kam.aspect)*rand)+tief*.4,z=new THREE.Vector3(...m),p=new THREE.Vector3();
- const war=kam.position.clone();for(let k=0;k<8;k++){p.set(m[0]+dx*Math.cos(el)*d,m[1]+Math.sin(el)*d,m[2]+dz*Math.cos(el)*d);p.y=Math.max(p.y,hoehe(p.x,p.z)+40);kam.position.copy(p);if([.04,.25,.5,1].every(t=>!verdeckt(m[0],lo[1]+(hi[1]-lo[1])*t+10,m[2])))break;el+=.14}kam.position.copy(war);
+ // Liegt die Linie hinter einem Grat, geht der Blick hoeher, bis man sie sieht. Geprueft werden Stellen auf der Linie selbst, die Mitte des Bergs steckt im Fels
+ const war=kam.position.clone(),stellen=[...Array(9).keys()].map(k=>fp(l[Math.round(k*(l.length-1)/8)]));let gut=null;
+ for(let k=0;k<6;k++,el+=.14){p.set(m[0]+dx*Math.cos(el)*d,m[1]+Math.sin(el)*d,m[2]+dz*Math.cos(el)*d);p.y=Math.max(p.y,hoehe(p.x,p.z)+40);kam.position.copy(p);const zu=stellen.filter(o=>verdeckt(o[0],o[1]+10,o[2])).length;if(!gut||zu<gut.zu)gut={zu,p:p.clone()};if(zu<=1)break}p.copy(gut.p);kam.position.copy(war);
  if(ms===0){flugz=null;strg.target.copy(z);kam.position.copy(p);strg.update();neu()}else flug(z,p,ms)}
 // ---------- Zeichnen und Antippen ----------
 const prt=new THREE.WebGLRenderTarget(1,1),pb=new Uint8Array(4);

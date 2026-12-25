@@ -241,7 +241,7 @@ public sealed partial class Bergansicht
             string name = Ortsname(o.Name);
             if (gipfel && name.StartsWith("Punkt ", StringComparison.Ordinal)) continue;                          // Kuppen ohne Namen heißen in der Karte nach ihrer Höhe
             name = _kern.Bergnamen.Ort(Welt.Gelaende.Ordner, name, _kern.Texte.Sprache == Texte.Grundsprache); name = char.ToUpperInvariant(name[0]) + name[1..]; if (!schon.Add(name)) continue;
-            aus.Add(Schild(gipfel ? T("seite.feld_ort_hoehe", ("ort", name), ("hoehe", Fmt.Meter(o.Z))) : name, o.Art, o.Feld, o.X, o.Y, o.Z, linie.Contains(o.Feld)));
+            var schild = Schild(gipfel ? T("seite.feld_ort_hoehe", ("ort", name), ("hoehe", Fmt.Meter(o.Z))) : name, o.Art, o.Feld, o.X, o.Y, o.Z, linie.Contains(o.Feld)); if (gipfel && name == q.Berg) schild["ziel"] = true; aus.Add(schild);      // der Name des Bergs, auf den man will, geht vor
         }
         if (!aufTour) return aus;
         // Lager und Depots (P325), nur wer den Platz kennt, sieht das Schild (P179)

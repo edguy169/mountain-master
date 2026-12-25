@@ -24,7 +24,7 @@ public sealed class GanzeTour : IDisposable
     private void Hole() { Werte = _s.Werte(Hier); Pruefe(); }
     private void Pruefe()
     {
-        string t = Werte.ToJsonString(); foreach (string x in new[] { "seite.", "szene.", "berg.", "koerper.", "leiten.", "expedition.", "linie.", "NaN" }) Ist.Wahr(!t.Contains("\"" + x, StringComparison.Ordinal) && !t.Contains("[" + x, StringComparison.Ordinal), $"{Hier}: ein Text fehlt, {t[Math.Max(0, t.IndexOf(x, StringComparison.Ordinal) - 40)..][..Math.Min(120, t.Length - Math.Max(0, t.IndexOf(x, StringComparison.Ordinal) - 40))]}");
+        string t = Werte.ToJsonString(); if (Halt is { } was && t.Contains(was, StringComparison.Ordinal)) { Kern.Speichere(); throw new Gefunden(); } foreach (string x in new[] { "seite.", "szene.", "berg.", "koerper.", "leiten.", "expedition.", "linie.", "NaN" }) Ist.Wahr(!t.Contains("\"" + x, StringComparison.Ordinal) && !t.Contains("[" + x, StringComparison.Ordinal), $"{Hier}: ein Text fehlt, {t[Math.Max(0, t.IndexOf(x, StringComparison.Ordinal) - 40)..][..Math.Min(120, t.Length - Math.Max(0, t.IndexOf(x, StringComparison.Ordinal) - 40))]}");
         Ist.Wahr(!System.Text.RegularExpressions.Regex.IsMatch(t, "\\{[a-z_]+\\}"), $"{Hier}: eine Lücke ist leer geblieben");
         Ist.Wahr(Hier == Seitennamen.Frage || !t.Contains("\"gesicht\":{}", StringComparison.Ordinal), $"{Hier}: ein Gesicht fehlt");
         // Wer den Tag im Lager verbringt, liest nur, was dort geschah, nicht den Weg der anderen mit „du“
@@ -51,14 +51,14 @@ public sealed class GanzeTour : IDisposable
     private JsonArray L(string n) => Werte[n]!.AsArray();
 
     /// <summary>Eine ganze Tour vom Start bis zum Bericht.</summary>
-    public void Spiele(int? gebiet = null)
+    public void Spiele(int? gebiet = null, string? karte = null)
     {
         Klick("neue_tour"); Ist.Gleich(Seitennamen.Ziel, Seite, "Single climb"); void Pfeil(string z, int n = 1) { for (int i = 0; i < n; i++) Klick("zeile_aendern", ("zeile", z), ("richtung", 1)); }
-        if (Zufall(4) > 0) Klick("wuerfeln"); if (gebiet is { } g) while (Kern.Werte.Berg3D!.Gegend != Gebiete[g]) Pfeil("gebiet"); if (Zufall(3) == 0) Pfeil("berg", Zufall(4)); if (Zufall(2) == 0) Pfeil("route", Zufall(6)); Pfeil("stil", Zufall(6)); if (Zufall(3) == 0) Pfeil("frei"); if (L("zeilen").Any(z => z!["id"]!.GetValue<string>() == "flaschen") && Zufall(2) == 0) Pfeil("flaschen"); if (Zufall(2) == 0) Pfeil("tod");
+        if (Zufall(4) > 0) Klick("wuerfeln"); if (gebiet is { } g) while (Kern.Werte.Berg3D!.Gegend != Gebiete[g]) Pfeil("gebiet"); if (karte is not null) { Klick("gegend"); Klick("nehmen", ("gegend", karte), ("berg", "")); Ist.Gleich(karte, Kern.Werte.Berg3D!.Gegend, "die gewählte Gegend"); } if (Zufall(3) == 0) Pfeil("berg", Zufall(4)); if (Zufall(2) == 0) Pfeil("route", Zufall(6)); Pfeil("stil", Zufall(6)); if (Zufall(3) == 0) Pfeil("frei"); if (L("zeilen").Any(z => z!["id"]!.GetValue<string>() == "flaschen") && Zufall(2) == 0) Pfeil("flaschen"); if (Zufall(2) == 0) Pfeil("tod");
         Klick("weiter"); if (Zufall(3) > 0) Klick("team_wuerfeln"); else if (Zufall(2) == 0) Klick("aus_vorlage"); if (Zufall(3) == 0) { Klick("neu"); while (Seite != Seitennamen.Team) { if (Zufall(2) == 0) Klick("wuerfeln"); if (!Werte["kann_weiter"]!.GetValue<bool>()) Klick("wuerfeln"); Klick("weiter"); } }
         if (Zufall(4) == 0) { Klick("team_dazu"); Klick("team_wuerfeln"); if (Zufall(2) == 0) Klick("zeile_aendern", ("zeile", "route"), ("richtung", 1)); }
         Klick("weiter"); Ist.Gleich(Seitennamen.Packliste, Seite, "Packliste"); if (Zufall(2) == 0) Klick("verschieben", ("von", 0), ("teil", 0), ("nach", L("spalten").Count - 1)); _aus?.WriteLine($"  {Kern.Werte.Ziel()["titel"]}, {Kern.Werte.Ziel()["zeit"]}, {string.Join(", ", Kern.Werte.Ziel()["zeilen"]!.AsArray().Skip(5).Select(z => z!["wert"]))}, {L("spalten").Count - 1} Leute");
-        Klick("los"); if (Hier == Seitennamen.Frage) Klick("antwort", ("nr", 0)); int ruhig = 0; bool ende = Zufall(6) == 0;
+        Klick("los"); if (Hier == Seitennamen.Frage) Klick("antwort", ("nr", 0)); if (karte is not null) Ist.Gleich(karte, Kern.Gelaende?.Ordner ?? "", "die Karte lädt"); int ruhig = 0; bool ende = Zufall(6) == 0;
         while (Hier != Seitennamen.Bericht)
         {
             Ist.Wahr(Klicks < 6000, "hört nicht auf"); if (Zufall(60) == 0) Lade();
@@ -87,16 +87,32 @@ public sealed class GanzeTour : IDisposable
         if (Werte["kann_absagen"]!.GetValue<bool>()) { Klick("absagen"); Klick("antwort", ("nr", Zufall(12) == 0 ? 0 : 1)); if (Hier != Seitennamen.Planung) return; } Klick("zurueck"); if (Seite != seite) Klick("seite", ("id", seite));
         if (Seite == Seitennamen.AmBerg) { Klick("ganze_tour"); Klick("schliessen"); Klick("rucksaecke"); Klick("zurueck"); } else { Klick("vorraete"); Klick("schliessen"); }
     }
+    /// <summary>Steht dieser Text auf einer Seite, wird gespeichert und aufgehört. So kommen die Bildschirmfotos an Stellen, die selten sind.</summary>
+    public static string? Halt { get; set; }
+    private sealed class Gefunden : Exception { }
     public static readonly string[] Gebiete = { "massiv_09_yosemite", "massiv_06_eiger_moench_jungfrau", "massiv_01_everest" };
     public void Dispose() { _s.Dispose(); Ort.Aufraeumen(_ordner); }
 
+    /// <summary>Für die Konsole: auf jeder Karte eine ganze Tour. Was an einer Karte nicht stimmt, steht dabei.</summary>
+    public static int AlleKarten(int ab, int zahl, string? nur, TextWriter aus)
+    {
+        string[] karten; using (var s = new SeitenTests.Spieler()) karten = new MountainMaster.Kern.Seiten.Spiel.Reiseziele(Ort.Wurzel(), s.Kern.Daten!).Gebiete.Select(g => g.Karte).Where(k => nur is null || nur.Split(',').Any(n => k.Contains(n, StringComparison.Ordinal))).ToArray();
+        int rot = 0; foreach (string karte in karten.Skip(ab).Take(zahl))
+        {
+            var uhr = Stopwatch.StartNew(); GanzeTour? t = null; aus.WriteLine(karte); try { t = new GanzeTour(ab + 7, aus); t.Spiele(null, karte); aus.WriteLine($"    ok, {t.Klicks} Klicks, {uhr.Elapsed.TotalSeconds:0.0} s, längste Szene oder Laden {t.LaengsteSzene:0.00} s ({t.LaengsteWas}), längster Klick sonst {t.LaengsterKlick:0.00} s ({t.LaengsterWas})"); }
+            catch (Exception e) { rot++; aus.WriteLine($"ROT  {karte}: {(e is PruefungFehlt ? e.Message : e.ToString())}\n     Weg:{(t?.Weg is { } w ? w[Math.Max(0, w.Length - 1500)..] : "")}"); var b = new LadeBericht(); DatenLader.LadeMassiv(Ort.Wurzel(), karte, b); foreach (var m in b.Meldungen.Take(5)) aus.WriteLine("     Karte: " + m); }
+            t?.Dispose(); aus.Flush(); GC.Collect();
+        }
+        aus.WriteLine($"{Math.Min(zahl, karten.Length - ab)} Karten, {rot} rot"); return rot;
+    }
+
     /// <summary>Für die Konsole: so viele Touren ohne Oberfläche, mit Zeiten.</summary>
-    public static int Lauf(int ab, int zahl, int? gebiet, TextWriter aus)
+    public static int Lauf(int ab, int zahl, int? gebiet, TextWriter aus, string? nach = null)
     {
         int rot = 0, ruhe = 0; double szene = 0, klick = 0; string sw = "", kw = ""; var uhr = Stopwatch.StartNew(); long klicks = 0; int geladen = 0;
         for (int i = ab; i < ab + zahl; i++)
         {
-            GanzeTour? t = null; try { aus.WriteLine($"Tour {i}"); t = new GanzeTour(i, aus); t.Spiele(gebiet); } catch (Exception e) { rot++; aus.WriteLine($"ROT  Tour {i}: {(e is PruefungFehlt ? e.Message : e.ToString())}\n     Weg:{(t?.Weg is { } w ? w[Math.Max(0, w.Length - 2600)..] : "")}"); }
+            GanzeTour? t = null; try { aus.WriteLine($"Tour {i}"); t = new GanzeTour(i, aus); t.Spiele(gebiet); } catch (Gefunden) { File.Copy(Path.Combine(t!._ordner, "spielstand.json"), nach!, true); aus.WriteLine($"gefunden in Tour {i} nach {t.Klicks} Klicks"); t.Dispose(); return 0; } catch (Exception e) { rot++; aus.WriteLine($"ROT  Tour {i}: {(e is PruefungFehlt ? e.Message : e.ToString())}\n     Weg:{(t?.Weg is { } w ? w[Math.Max(0, w.Length - 2600)..] : "")}"); }
             if (t is null) continue; klicks += t.Klicks; geladen += t.Geladen; ruhe += t.Ruhetage; if (t.LaengsteSzene > szene) (szene, sw) = (t.LaengsteSzene, $"Tour {i} {t.LaengsteWas}"); if (t.LaengsterKlick > klick) (klick, kw) = (t.LaengsterKlick, $"Tour {i} {t.LaengsterWas}"); t.Dispose();
         }
         aus.WriteLine($"{zahl} Touren, {rot} rot, {klicks} Klicks, {geladen} mal geladen, {ruhe} Ruhetage im Lager geprüft, {uhr.Elapsed.TotalSeconds:0} s. Längste Szene oder längster Tag {szene:0.00} s ({sw}), längster Klick sonst {klick:0.00} s ({kw})"); return rot;

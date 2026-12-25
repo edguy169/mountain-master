@@ -129,7 +129,7 @@ public sealed class Berg3DSeite : Seite
             new Angabe("leute", Typ.Liste, "andere, je name, feld und blass (nur gehört, nicht gesehen)"),
             new Angabe("frage", Typ.Zahl, "Feld mit Fragezeichen, wenn man merkt, dass man verirrt ist, sonst minus 1"),
             new Angabe("ich", Typ.Objekt, "die eigene Linie und wo man ist, mit schluessel, route, felder, glied, irr (Irrwege) und sekunden (so lange wandert der Punkt), leer vor der Tour"),
-            new Angabe("schilder", Typ.Liste, "je name, art (gipfel, huette, lager, depot), feld, x, y, z und wichtig"),
+            new Angabe("schilder", Typ.Liste, "je name, art (gipfel, huette, lager, depot), feld, x, y, z und wichtig, dazu ziel (ja) beim Berg, auf den man will"),
             new Angabe("licht", Typ.Objekt, "hoch und richtung der Sonne in Grad, dunkel (so viele Grad unter dem Horizont ist Nacht), halb und weg (schlechte Sicht in Metern, 0 heißt klar) und lampe in Metern"),
             new Angabe("blick", Typ.Objekt, "wohin die Kamera schaut, mit nr (neu heißt hinfliegen), felder, wand (Kennung der Wand von vorn, sonst leer) und wandfelder (was darin in der Mitte steht)")),
         new NachrichtenArt("feld", "Antwort auf feld, die Werte eines Felds, wie die Figur sie kennt",

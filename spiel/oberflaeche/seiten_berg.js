@@ -35,7 +35,7 @@
           return h('button', '.route', { bei: s(r, 'waehlen', { id: x.id }), an: x.an, merk: x.id }, [h('span', '', null, [h('strong', '', null, x.name), x.jahr ? h('span', '.leise', null, x.jahr) : null]), h('span', '.kann.art-' + (x.art || 'ohne'), null, x.kann)]);
         }) : h('p', '.leise', null, t('seite.route_keine'))),
         d.angaben.length ? h('div', '.angaben', null, d.angaben.map(paar)) : null,
-        d.planen ? h('button', '.gross.blau', { bei: s(r, 'planen'), merk: 'planen' }, h('span', '.kurz', null, d.planen)) : null
+        d.planen ? h('button', '.gross.blau', { bei: s(r, 'planen'), merk: 'planen' }, h('span', '.kurz', { 'data-frei': '' }, d.planen)) : null
       ]),
       h('section', '.papier.neueroute', null, h('div', '.blatt', null, [
         h('h2', '', null, t('seite.route_neu')),

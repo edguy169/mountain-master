@@ -224,8 +224,8 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .kastenkopf .leise { font-size: 15px; }
 .weiter { display: flex; align-items: center; gap: 6px; padding: 0; border: 0; background: none; color: #B9CDD7; font-size: 15px; font-weight: 500; white-space: nowrap; }
 .mensch { display: flex; align-items: center; gap: 12px; min-height: 44px; min-width: 0; }
-.mensch .name { flex: 1; font-weight: 600; }
-.menschen { display: grid; grid-template-columns: 1fr 1fr; column-gap: 34px; }
+.mensch .name { flex: 1; min-width: 0; font-weight: 600; overflow: hidden; text-overflow: ellipsis; }
+.menschen { display: grid; grid-template-columns: 1fr 1fr; column-gap: 26px; }
 .seil .menschen { column-gap: 22px; } .seil .mensch { gap: 8px; }
 .paar .wert { font-weight: 500; text-align: right; }
 .koepfe { display: flex; gap: 6px; }
@@ -455,7 +455,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .ergebnis.eng .ergebniszeile { padding-top: 15px; padding-bottom: 15px; }
 
 /* ---- Gegend wählen und Rollen im Team ---- */
-button.wert { width: 100%; border: 1px solid var(--rand); display: flex; align-items: center; justify-content: center; gap: 10px; }
+.zeile button.wert { border: 1px solid var(--rand); display: flex; align-items: center; justify-content: center; gap: 10px; }
 #ueber .dialog.weltliste { width: 1080px; }
 .weltliste .blatt { height: 720px; }
 .weltliste .fragekopf { align-items: center; }
@@ -474,6 +474,7 @@ button.wert { width: 100%; border: 1px solid var(--rand); display: flex; align-i
 .region:hover, .gegend:hover { background: rgba(255, 255, 255, 0.35); }
 .region.gewaehlt, .gegend.gewaehlt { background: var(--tinteblau); color: #FFFFFF; }
 .gegend.gewaehlt .ab { color: #FFFFFF; }
+.dialog.rollen .fragekopf h2 { flex: 1; }
 .dialog.rollen .zeile .name { width: 190px; color: var(--tinte); font-size: 18px; font-weight: 600; }
 .dialog.rollen .zeile .wert { display: flex; align-items: center; justify-content: center; gap: 10px; background: rgba(255, 255, 255, 0.28); border: 1px solid #5B564A; }
 .dialog.rollen .pfeil { color: var(--tinte); background: none; border-color: var(--strich); }

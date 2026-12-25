@@ -75,7 +75,7 @@ public static class PruefungLauf
             string? fehler = null;
             try { m.Invoke(null, null); }
             catch (TargetInvocationException e) when (e.InnerException is PruefungFaelltAus) { aus.WriteLine($"fällt aus {name}: {e.InnerException.Message}"); continue; }
-            catch (TargetInvocationException e) { fehler = e.InnerException is PruefungFehlt ? e.InnerException.Message : $"{e.InnerException?.GetType().Name}: {e.InnerException?.Message}"; }
+            catch (TargetInvocationException e) { fehler = e.InnerException is PruefungFehlt ? e.InnerException.Message : $"{e.InnerException?.GetType().Name}: {e.InnerException?.Message}\n{string.Join('\n', (e.InnerException?.StackTrace ?? "").Split('\n').Take(4))}"; }
             uhr.Stop();
             var z = new Zeitmessung(name, attr!.Grenze, uhr.Elapsed.TotalSeconds);
             tempo.Eintragen(name, attr.Grenze, z.Sekunden);

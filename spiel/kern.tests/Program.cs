@@ -15,7 +15,9 @@ try
         case "proben": return Proben();
         case "alles": { int a = Tests(null); int b = Proben(); return a | b; }
         case "bruecke-stdio": return BrueckeStdio();
-        case "ganze": return MountainMaster.Tests.GanzeTour.Lauf(int.Parse(Option("--ab") ?? "0"), int.Parse(Option("--zahl") ?? "10"), Option("--gebiet") is string ge ? int.Parse(ge) : null, Console.Out) == 0 ? 0 : 1;   // ganze Touren über die Brücke, S6.4
+        case "titel": foreach (string z in File.ReadLines(args[1])) Console.WriteLine(MountainMaster.Kern.Seiten.Spiel.Titel.Englisch(z)); return 0;   // so heißen die Routen auf Englisch
+        case "ganze-karten": return MountainMaster.Tests.GanzeTour.AlleKarten(int.Parse(Option("--ab") ?? "0"), int.Parse(Option("--zahl") ?? "1000"), Option("--nur"), Console.Out) == 0 ? 0 : 1;   // auf jeder Karte eine Tour
+        case "ganze": MountainMaster.Tests.GanzeTour.Halt = Option("--halt"); return MountainMaster.Tests.GanzeTour.Lauf(int.Parse(Option("--ab") ?? "0"), int.Parse(Option("--zahl") ?? "10"), Option("--gebiet") is string ge ? int.Parse(ge) : null, Console.Out, Option("--nach")) == 0 ? 0 : 1;   // ganze Touren über die Brücke, S6.4
         case "protokoll-absturz": return ProtokollTests.StuerzeAb(Option("--pfad")!);   // Hilfe für ProtokollTests, stürzt mit Absicht ab
         case "tour": foreach (var t in MountainMaster.Tests.Bewegung.Probetouren.Alle) if (t.Name.Contains(args[1])) { var e = MountainMaster.Tests.Bewegung.Probetouren.Lauf(t, int.Parse(Option("--nr") ?? "0"), !args.Contains("--ruhig"), null, true, Console.Out); Console.WriteLine($"{e.Ende} {e.Gesamt:0.0} h"); } return 0;
         case "blick": foreach (var t in MountainMaster.Tests.Bewegung.Probetouren.Alle) if (args.Length > 1 && t.Name.Contains(args[1])) MountainMaster.Tests.Bewegung.Probetouren.Blick(t, Console.Out); return 0;

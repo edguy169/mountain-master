@@ -50,11 +50,12 @@
   B.seiten.gegend = function (d) {
     var offen = d.region, liste = h('div', '.gegenden'), links = h('div', '.regionen'), suche = h('input', '', { type: 'text', maxlength: 40, spellcheck: 'false', placeholder: t('seite.gegend_suche'), 'aria-label': t('seite.gegend_suche'), merk: 'suche' });
     function nimm(g, b) { return s('gegend', 'nehmen', { gegend: g.id, berg: b ? b.id : '' }); }
-    function knopf(g, b) { return h('button', g.id === d.gewaehlt && !b ? '.gegend.gewaehlt' : '.gegend', { bei: nimm(g, b), merk: b ? 'berg_' + b.id : g.id }, [h('span', '', null, b ? b.name + ', ' + g.name : g.name), g.ab ? h('span', '.ab', null, g.ab) : null]); }
+    function knopf(g, b) { return h('button', g.id === d.gewaehlt && !b ? '.gegend.gewaehlt' : '.gegend', { bei: nimm(g, b), merk: b ? 'berg_' + b.id : g.id }, [h('span', '', null, !b ? g.name : g.name.indexOf(b.name) >= 0 ? b.name : b.name + ' (' + g.name + ')'), g.ab ? h('span', '.ab', null, g.ab) : null]); }
+    function genau(k, roh) { return k.textContent.toLowerCase().indexOf(roh) >= 0; }      // wer den Mönch mit ö sucht, findet ihn vor dem Mont Blanc
     function male() {
-      var wort = glatt(suche.value.trim()), treffer = [];
-      function passt(x) { return glatt(x.name).indexOf(wort) >= 0; }
-      if (wort) { d.gegenden.filter(passt).forEach(function (g) { treffer.push(knopf(g)); }); d.gegenden.forEach(function (g) { g.berge.filter(passt).forEach(function (b) { treffer.push(knopf(g, b)); }); }); }
+      var wort = glatt(suche.value).replace(/[^a-z0-9]+/g, ' ').trim(), treffer = [];
+      function passt(x) { return (' ' + glatt(x.name).replace(/[^a-z0-9]+/g, ' ')).indexOf(' ' + wort) >= 0; }      // nur am Anfang eines Worts
+      if (wort) { d.gegenden.filter(passt).forEach(function (g) { treffer.push(knopf(g)); }); d.gegenden.forEach(function (g) { g.berge.filter(passt).forEach(function (b) { if (b !== g.berge[0] || !passt(g))  treffer.push(knopf(g, b)); }); }); var roh = suche.value.trim().toLowerCase(); treffer = treffer.filter(function (k) { return genau(k, roh); }).concat(treffer.filter(function (k) { return !genau(k, roh); })); }
       else d.gegenden.forEach(function (g) { if (g.region === offen) treffer.push(knopf(g)); });
       liste.textContent = ''; links.textContent = ''; liste.scrollTop = 0;
       (treffer.length ? treffer.slice(0, 60) : [h('p', '', null, t('seite.gegend_nichts'))]).forEach(function (k) { liste.appendChild(k); });

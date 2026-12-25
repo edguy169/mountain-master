@@ -68,6 +68,13 @@ class Seite:
     async def irgendwohin(s,css=None,merk=None):
         """Klickt und wartet, bis wieder eine Seite steht, egal welche."""
         await s.g.evaluate('document.body.removeAttribute("data-steht")');await s.g.locator(css or f'[data-merk="{merk}"]').first.click(timeout=60000);await s.g.wait_for_function('document.body.getAttribute("data-steht")',timeout=180000)
+    async def waehle(s,karte):
+        """Auf der Seite Ort und Zeit eine Gegend nehmen, über das Blatt mit allen Gegenden."""
+        await s.klick(merk='gebiet_liste',nach='gegend')
+        for r in await s.g.locator('.region').all():
+            await r.click()
+            if await s.g.locator(f'[data-merk="{karte}"]').count():break
+        await s.klick(merk=karte,nach='ziel')
     async def berg(s,sekunden=240):
         """Steht auf der Seite die 3D-Ansicht, wartet er, bis sie fertig gezeichnet ist."""
         if not await s.g.evaluate('!!document.querySelector("#seite .berg3d")'):return

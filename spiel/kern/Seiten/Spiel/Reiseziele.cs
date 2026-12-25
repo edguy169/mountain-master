@@ -39,7 +39,7 @@ public sealed class Reiseziele
         var l = new List<Reisegebiet>();
         foreach (var k in Lies(wurzel))
         {
-            var berge = k.Routen.GroupBy(r => r.Ziel, StringComparer.Ordinal).Where(x => namen.ContainsKey(x.Key)).Select(x => new Reiseberg(x.Key, namen[x.Key].Name, namen[x.Key].Hoehe, x.ToArray(), frueh.Contains(x.Key))).Where(b => Bekannte(b, Weltjahr.Letztes).Count > 0).OrderByDescending(b => Wichtig(b)).ThenByDescending(b => b.Hoehe).ToArray();
+            var berge = k.Routen.GroupBy(r => r.Ziel, StringComparer.Ordinal).Where(x => namen.ContainsKey(x.Key)).Select(x => new Reiseberg(x.Key, namen[x.Key].Name, namen[x.Key].Hoehe, x.ToArray(), frueh.Contains(x.Key))).Where(b => Bekannte(b, Weltjahr.Letztes).Count > 0).OrderByDescending(b => Heisst(k.Name, b.Name)).ThenByDescending(b => Wichtig(b)).ThenByDescending(b => b.Hoehe).ToArray();
             if (berge.Length > 0) l.Add(new(k.Ordner, "gegenden.massiv_" + k.Ordner[Massivordner.Length..], k.Name, wo.GetValueOrDefault(k.Ordner, ""), Enumerable.Range(Weltjahr.Erstes, Weltjahr.Letztes - Weltjahr.Erstes + 1).First(j => berge.Any(b => Bekannte(b, j).Count > 0)), berge));
         }
         Gebiete = l.OrderBy(x => Array.IndexOf(Zuerst, x.Karte) is var i and >= 0 ? i : Zuerst.Length).ThenBy(x => Regionen.ToList().IndexOf(x.Region) is var r and >= 0 ? r : int.MaxValue).ThenBy(x => x.Kartenname, StringComparer.Ordinal).ToArray();
@@ -56,6 +56,8 @@ public sealed class Reiseziele
         var namen = new Dictionary<string, string>(StringComparer.Ordinal); foreach (string o in Karten.Ordner(wurzel).Select(o => Path.Combine(o, "index.json")).Where(File.Exists)) try { using var d = JsonDocument.Parse(File.ReadAllBytes(o)); if (d.RootElement.ValueKind == JsonValueKind.Array) foreach (var x in d.RootElement.EnumerateArray()) namen.TryAdd(x.GetProperty("ordner").GetString()!, x.GetProperty("name").GetString()!); } catch (Exception e) when (e is JsonException or IOException or KeyNotFoundException) { }
         var l = new Kartenrouten[pfade.Length]; Parallel.For(0, pfade.Length, i => { string ordner = Path.GetFileName(pfade[i]); l[i] = new(ordner, namen.GetValueOrDefault(ordner, ordner), Massiv.LiesNurRouten(pfade[i], new LadeBericht())); }); lock (Gelesen) Gelesen[schluessel] = l; return l;
     }
+    /// <summary>Der Berg, nach dem die Karte heißt, steht zuerst da: am Denali der Denali und nicht sein Nachbar mit den vielen Wänden.</summary>
+    private static bool Heisst(string karte, string berg) => berg.Split(' ', '-').Any(w => w.Length > 1 && w is not ("Mount" or "Peak" or "Monte" or "Mont" or "Cerro" or "Punta" or "Pico" or "Nevado" or "Piz" or "Great" or "Wand" or "von" or "des" or "del" or "der" or "the") && karte.Split(' ', ',', '/', '-').Contains(w, StringComparer.OrdinalIgnoreCase));
     private static int Wichtig(Reiseberg b) => b.Routen.Count(r => r.Wichtig == "A");
 
     /// <summary>Die Routen, die man in diesem Jahr kennt, die älteste zuerst. Dieselbe Regel wie in der 3D-Ansicht (P168, P335).</summary>
