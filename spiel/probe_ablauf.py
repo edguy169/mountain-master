@@ -209,6 +209,7 @@ async def zum_start(s):
         n=await s.g.evaluate('document.body.getAttribute("data-steht")')
         if n=='start':return
         if n=='berg':await s.irgendwohin(merk='spiel2')
+        elif n=='abenteuer':await s.irgendwohin(css='[data-merk="bericht"], [data-merk="wahl0"], [data-merk="ereignis"]')
         elif n=='expedition' and await s.g.locator('[data-merk="ereignis"]').count() and not await s.g.locator('[data-merk="tag"]').count():await s.irgendwohin(merk='ereignis')      # abgesagt, es geht nur noch hinunter
         elif n in('expedition','rucksaecke'):await s.klick(merk='navplanung',nach='planung');await s.klick(merk='absagen',nach='frage');await s.irgendwohin(merk='antwort0')
         elif n=='planung':await s.irgendwohin(merk='zurueck') if await s.g.locator('[data-merk="absagen"]').count()==0 else await s.klick(merk='absagen',nach='frage')

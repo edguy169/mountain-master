@@ -19,7 +19,7 @@ async def aufschlagen(s,teil):
 
 def fotos(deutsch,w,h):
     async def lauf(neu,ok,ordner):
-        from probe_ablauf import sprache
+        from probe_ablauf import sprache,zum_start
         s=await neu(w,h);g=s.g;wie=f'{"de" if deutsch else "en"} {w}';await sprache(s,deutsch);da=lambda m:g.locator(M(m)).count()
         async def seite(n):
             await s.pruefe(f'{wie} {n}');await s.foto(f'abenteuer_{n}.jpg' if not deutsch and w==1920 else f'pruefung/abenteuer_{n}_{"de" if deutsch else "en"}_{w}.jpg')
@@ -28,7 +28,8 @@ def fotos(deutsch,w,h):
             if await da('ereignis'):await s.klick(merk='ereignis',nach='abenteuer');return True
             return False
         async def los(teil,jahre=0,alles=False):
-            await s.klick(css='.start .haupt',nach='ziel');k=await aufschlagen(s,teil)
+            if await g.evaluate('document.body.getAttribute("data-steht")')=='start':await s.klick(css='.start .haupt',nach='ziel')
+            k=await aufschlagen(s,teil)
             if alles:await seite('auswahl')
             await s.klick(merk=k,nach='ziel')
             for _ in range(jahre):await s.klick(merk='jahr1')
@@ -38,25 +39,22 @@ def fotos(deutsch,w,h):
             if alles:await seite('team')
             await s.klick(css=F,nach='proviant')
         await los('SKI_TO_THE_SOUTH_POLE',5,True);await seite('vorraete');await s.klick(css=F,nach='abenteuer');await seite('los')
-        gefragt=False
-        for i in range(400):
-            if await da('wahl0') and not gefragt:gefragt=True;await seite('frage')
-            if i>8 and await da('ereignis'):break
-            if not await schritt():break
-        ok(gefragt,f'{wie}, unterwegs wird gefragt');await seite('unterwegs')
+        for i in range(30):
+            if i>8 and await da('ereignis') or not await schritt():break
+        await seite('unterwegs')
         if await da('karte1'):await s.klick(merk='karte1');await seite('umgebung');await s.klick(merk='karte0')
         await s.klick(merk='ganze_tour',nach='blatt');await seite('tagebuch');await s.klick(css='.kreuz',nach='abenteuer')
         if await da('sonst_umkehren'):await s.klick(merk='sonst_umkehren',nach='frage');await seite('umkehren');await s.klick(css='.kreuz',nach='abenteuer')
         for i in range(600):
             if not await schritt():break
-        await s.klick(merk='bericht',nach='bericht');await seite('bericht');await s.klick(css=F)
-        for _ in range(4):
-            if await g.evaluate('document.body.getAttribute("data-steht")')=='start':break
-            await s.irgendwohin(merk='zurueck') if await da('zurueck') else await s.irgendwohin(css='.fuss button')
+        await s.klick(merk='bericht',nach='bericht');await seite('bericht');await s.klick(css=F,nach='ziel')
         await los('TAKLAMAKAN');await seite('vorraete_wueste');await s.klick(css=F,nach='abenteuer')
         for i in range(12):
             if not await schritt():break
-        await seite('wueste');ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:3]))
+        await seite('wueste');await zum_start(s);await los('NEW_ZEALAND');await s.klick(css=F,nach='abenteuer')      # hier liegen Flüsse im Weg
+        for i in range(80):
+            if await da('wahl0') or not await schritt():break
+        ok(await da('wahl0'),f'{wie}, unterwegs wird gefragt');await seite('frage');ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:3]))
     return lauf
 
 async def ein_abenteuer(s,r,nr,kern,ordner,zeiten,log):
@@ -89,7 +87,7 @@ async def ein_abenteuer(s,r,nr,kern,ordner,zeiten,log):
             while r.random()<.4 and await da(M(z)):await klick(M(z))
         frei='Not final' in await g.evaluate('window.__text()');log.append(await g.evaluate('document.querySelector(".unterschrift").innerText.replace(/\\n/g,", ")'));await klick(F)
         if (await sieh())['seite']!='team':raise Exception('nach dem Ziel kommt nicht das Team')
-        for _ in range(r.randint(0,3)):await klick('.dazu .gross, [data-merk="aus_vorlage"], .fuss .gross:not(.haupt)',False)
+        for _ in range(r.randint(0,3)):await klick('.dazu .gross, [data-merk="aus_vorlage"], [data-merk="Random team"]',False)
         for _ in range(30):
             w=(await sieh())['seite']
             if w=='team':
@@ -122,6 +120,7 @@ async def ein_abenteuer(s,r,nr,kern,ordner,zeiten,log):
                 elif z<.07:await klick('.umschalter button, .einteilen button, .seil .weiter',False)
                 elif await da('.antworten .moeglich'):await klick('.antworten .moeglich')
                 else:await klick(M('tag') if z<.25 else M('ereignis'))
+            elif w=='rueckfrage':await klick(M('antwort0'))      # eine andere Tour war noch gespeichert
             elif w=='frage':await klick('.antworten button, [data-merk^="antwort"]')
             elif w in('blatt','profil','menue'):await klick('.kreuz, .fuss button')
             else:raise Exception('unerwartete Seite '+w)

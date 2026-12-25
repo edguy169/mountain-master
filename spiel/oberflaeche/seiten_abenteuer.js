@@ -102,8 +102,8 @@
           kastenkopf(t('seite.abenteuer_gruppe'), h('button', '.weiter', { bei: s(a, 'ganze_tour'), merk: 'ganze_tour' }, [t('seite.abenteuer_tagebuch'), B.zeichen('vor', 16, 1.7)])),
           h('div', '.menschen', null, d.leute.map(function (m) { return h('div', '.mensch', null, [B.gesicht(m.gesicht, '.rundbild.g36'), h('span', '.name', null, m.name), h('span', '.stand.art-' + (m.art || 'ohne'), null, [B.zeichen(m.art === 'ok' ? 'ok' : 'warn', 16, 2), m.text])]); }))
         ]),
-        h('section', '.kasten.vorrat.unterwegs', null, [kastenkopf(t('seite.abenteuer_vorraete')), d.vorraete.map(paar), d.zeilen.length ? h('div', '.einteilen', null, zeilen(a, d.zeilen)) : null]),
-        d.wetter.length ? h('section', '.kasten.wetter.unterwegs', null, [kastenkopf(t('seite.abenteuer_wetter')), h('div', '.tage', null, d.wetter.map(function (w) { return h('div', w.achtung ? '.tag.achtung' : '.tag', null, [h('span', '', null, w.tag), B.zeichen(w.zeichen, 30, 1.6, w.zeichen === 'klar' ? 'sonne' : ''), h('span', '', null, w.wort)]); }))]) : null
+        d.wetter.length ? h('section', '.kasten.wetter.unterwegs', null, [h('div', '.tage', null, d.wetter.map(function (w) { return h('div', w.achtung ? '.tag.achtung' : '.tag', null, [h('span', '', null, w.tag), B.zeichen(w.zeichen, 30, 1.6, w.zeichen === 'klar' ? 'sonne' : ''), h('span', '', null, w.wort)]); }))]) : null,
+        h('section', '.kasten.vorrat.unterwegs', null, [kastenkopf(t('seite.abenteuer_vorraete')), h('div', '.zweier', null, d.vorraete.map(paar)), d.zeilen.length ? h('div', '.einteilen', null, zeilen(a, d.zeilen)) : null])
       ])
     ]));
   };
