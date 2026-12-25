@@ -19,7 +19,7 @@ Läuft seit dem 24.12.2026, 22:21 Uhr. Eine Zeile je Karte, laufend ergänzt.
 | 224.1 Llullaillaco | 253 km² | 13.780 | 7, 3 | 5,6 | ja, ja | keine |
 | 228.1 Popocatépetl und Iztaccíhuatl | 365 km² | 56.159 | 11, 4 | 15,8 | ja, ja | keine Route, zwei Gipfel in der Kartenliste 0,2 und 0,5 km daneben, berichtigt |
 | 279.1 Colima | 87 km² | 20.869 | 5, 2 | 6,2 | ja, ja | keine |
-
+| 280.1 Costa Rica, Irazú | 106 km² | 21.915 | 2, 2 | 6,4 | ja, ja | Gipfel in der Kartenliste 375 m daneben, berichtigt |
 
 ## Annahmen je Karte
 
@@ -38,7 +38,7 @@ Läuft seit dem 24.12.2026, 22:21 Uhr. Eine Zeile je Karte, laufend ergänzt.
 - **224.1 Llullaillaco.** Kein Wald, Schneegrenze 6.200 m geschätzt, Bild aus dem Südsommer. Kein Gletscher im Archiv, nur ein Schneefeld westlich des Gipfels. Größer als in der Liste, weil die Route aus Chile weit im Nordwesten beginnt.
 - **228.1 Popocatépetl.** Kein Eis mehr am Popocatépetl, 0,19 km² am Iztaccíhuatl. Baumgrenze 4.000 m, Schneegrenze 5.000 m geschätzt.
 - **279.1 Colima.** Baumgrenze 4.000 m geschätzt, kein Eis.
-
+- **280.1 Irazú.** Baumgrenze 3.300 m geschätzt, kahl nur an den Kratern, beide Kraterseen drin.
 
 ## Hängt
 
