@@ -16,6 +16,7 @@ Läuft seit dem 24.12.2026, 22:31 Uhr. Eine Zeile je Karte, laufend ergänzt.
 | 222.1 Koh-e Bandaka | 183 km² (Liste 150) | 88.202 | 7, 4 | 29,7 | ja, ja | 2 Einstiege hinter einem Nachbargipfel, berichtigt |
 | 220.1 Baba Tangi | 115 km² (Liste 113) | 43.531 | 2, 2 | 12,0 | ja, ja | 0 falsch gemeldet |
 | 221.1 Koh-i-Marchech | 571 km² (Liste 560) | 230.148 | 21, 18 | 38,2 | ja, ja | 4 Einstiege auf der falschen Seite, berichtigt |
+| 219.1 Noshaq und Tirich Mir | 1.537 km² (Liste 1.325) | 688.942 | 83, 42 | 108,3 | ja, ja | 82 von 546 über 300 m verschoben, bis 3,4 km |
 
 ## Höhen der NASA
 
@@ -55,6 +56,7 @@ Die ersten vier brauchen den Schlüssel also nicht und werden zuerst gebaut.
 - **222.1.** Nur rund 40 % NASA, der Rest 30 m. Südwand und Nordgrat begannen hinter einem Nachbargipfel, jetzt unter der Wand (geschätzt).
 - **220.1.** Nur rund 28 % NASA, Grate und Wände sind weich. Das Basislager steht am Hang über dem Kezget-Tal statt im Talgrund. Gestein, Schnee- und Baumgrenze geschätzt.
 - **221.1.** Rund 45 % NASA, im Norden nur 30 m. Gipfel auf die Höhe der Kartenliste gebracht, am stärksten Askival (plus 147 m) und Marchech (plus 119 m). Mondi, Khabud und Sisgeikh wurden 57 bis 67 m gesenkt, dort ist vielleicht die Liste zu niedrig. Moruisg steht mit 5.784 statt 6.060 m im Gelände, seine Lage ist unsicher. Fünf Routen gehen zwischendurch 160 bis 250 m bergab.
+- **219.1.** 45 % NASA, der Rest 30 m, dort sind die Wände zu weich. Darban Zom ist um 119 m auf 7.219 m hochgezogen und dadurch zu spitz. Eine Meldung der Lageprüfung (Istor-o-Nal Südwestgrat) angesehen, der Weg geht über die Felsnadel nördlich des Gipfels, kein Fehler. **Später nachsehen:** Sechs Anmärsche queren einen Seitenkamm und gehen 780 bis 980 m bergab (Langar Zom 2025, Shoghordok An 1977, Akher Chioh Nordgrat und Kotale Bardar, Urgent Ostgletscher, Secret Line). Der Nordgrat am Tirich Mir quert oben durch die Wand.
 
 ## Hängt
 
@@ -69,3 +71,5 @@ Der Vorschlag ist jeweils schon umgesetzt.
 3. **199.1 in zwei Karten teilen, weil die Ziele 20 km auseinanderliegen?** Vorschlag: nein, dazwischen stehen bekannte Berge (Pik Alexander Blok, Piramidalny, Asan).
 4. **239.1, The Spear und Dankova 1998 noch richten?** Vorschlag: ja, mit dem Nachtragen von Routen, ohne Neubau.
 5. **Nordostwand des Bandaka von 1977 nachtragen?** Sie fehlt in der Recherche, obwohl sie die berühmteste Route am Berg ist. Vorschlag: ja, recherchieren und ohne Neubau einsetzen.
+6. **Darban Zom auf 7.119 m setzen?** Die Kartenliste sagt 7.219 m, Landkarte 7.119 m, Gelände rund 7.100 m. Vorschlag: ja, wohl ein Zahlendreher in der Liste. Danach 219.1 neu rechnen, die Linien bleiben.
+7. **Die sechs Anmärsche in 219.1 richten?** Vorschlag: ja, mit dem Nachtragen von Routen, ohne Neubau.

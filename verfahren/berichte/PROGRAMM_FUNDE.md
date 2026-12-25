@@ -122,3 +122,5 @@ Trafen die ersten vier Aufnahmen einer Bildkachel nur einen Zipfel des Ausschnit
 
 - Copernicus mit 30 m fehlt für Aserbaidschan (N41 E047 und E048, Fehler 404). `werkzeug/daten.py` hält fehlende Kacheln für Meer und stürzt ab, wenn alle fehlen. An 74.1 mit den 90-m-Kacheln umgangen. Vorschlag: bei 404 die 90-m-Kachel als Ersatz laden und das melden. Karten in Armenien und Aserbaidschan trifft es genauso.
 - Behoben: Gletscher als runde Scheiben (kleine Gletscher im Kaukasus). Neuer Schalter `eis_bild`, siehe Anleitung.
+
+- **Überhang mit Eiswert über nacktem Fels (Liste O, 25.12.2026, nicht geändert).** Abschnitte „Dach und Überhang“ mit Eiswert machen `widerspruch.py` rot. Umgehung: Eis mit `abschnitt_korrektur` auf 0.

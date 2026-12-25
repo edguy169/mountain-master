@@ -1,0 +1,340 @@
+{
+ "nr": 179,
+ "name": "High Hindu Kush, Noshaq",
+ "ordner": "massiv_179_high_hindu_kush_noshaq",
+ "stueck": "219.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  179
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32643,
+ "hoehen": [
+  "nasa_hma"
+ ],
+ "rgi": 14,
+ "halbkugel": "N",
+ "baumgrenze": 3300,
+ "schneegrenze": 5000,
+ "hauptwind_grad": 262,
+ "gestein": {
+  "standard": "Schiefer",
+  "fest": 2,
+  "flaechen": [],
+  "text": "Geschätzt, keine geologische Karte. Schiefer als Grundgestein, Granit am Saraghrar nach der Recherche",
+  "gebiete": [
+   {
+    "name": "Saraghrar",
+    "gestein": "Granit",
+    "fest": 1,
+    "umkreis": [
+     36.5475,
+     72.11667,
+     5000
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Tirich Mir",
+   "lat": 36.254955,
+   "lon": 71.841807,
+   "z": 7708,
+   "id": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_TIRICH_MIR",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 60 m neben der Kartenliste"
+  },
+  {
+   "name": "Noshaq",
+   "lat": 36.433154,
+   "lon": 71.829912,
+   "z": 7492,
+   "id": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_NOSHAQ",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 41 m neben der Kartenliste"
+  },
+  {
+   "name": "Istor-o-Nal",
+   "lat": 36.376354,
+   "lon": 71.897411,
+   "z": 7403,
+   "id": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_ISTOR_O_NAL",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 31 m neben der Kartenliste"
+  },
+  {
+   "name": "Saraghrar",
+   "lat": 36.548191,
+   "lon": 72.115824,
+   "z": 7349,
+   "id": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_SARAGHRAR",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 106 m neben der Kartenliste"
+  },
+  {
+   "name": "Shingeik Zom",
+   "lat": 36.433089,
+   "lon": 71.868388,
+   "z": 7291,
+   "id": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_SHINGEIK_ZOM",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 130 m neben der Kartenliste"
+  },
+  {
+   "name": "Darban Zom",
+   "lat": 36.447989,
+   "lon": 71.84905,
+   "z": 7219,
+   "id": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_DARBAN_ZOM",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 44 m neben der Kartenliste"
+  },
+  {
+   "name": "Langar Zom",
+   "lat": 36.580007,
+   "lon": 72.082683,
+   "z": 7070,
+   "id": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_LANGAR_ZOM",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 31 m neben der Kartenliste"
+  },
+  {
+   "name": "Udren Zom",
+   "lat": 36.536714,
+   "lon": 71.987046,
+   "z": 7108,
+   "id": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_UDREN_ZOM",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 22 m neben der Kartenliste"
+  },
+  {
+   "name": "Shakawr",
+   "lat": 36.55556,
+   "lon": 71.98944,
+   "z": 7084,
+   "id": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_SHAKAWR",
+   "suche_m": 150
+  },
+  {
+   "name": "Urgent",
+   "lat": 36.659234,
+   "lon": 72.161569,
+   "z": 7038,
+   "id": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_URGENT",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 22 m neben der Kartenliste"
+  },
+  {
+   "name": "Akher Chioh",
+   "lat": 36.67194,
+   "lon": 72.23056,
+   "z": 7020,
+   "id": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_AKHER_CHIOH",
+   "suche_m": 150
+  },
+  {
+   "name": "Koh-e-Tez",
+   "lat": 36.6634,
+   "lon": 72.209,
+   "z": 7015,
+   "id": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_KOH_E_TEZ",
+   "suche_m": 150
+  },
+  {
+   "name": "Lunkho-i-Dosare",
+   "lat": 36.775337,
+   "lon": 72.395232,
+   "z": 6901,
+   "id": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_LUNKHO_I_DOSARE",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 36 m neben der Kartenliste"
+  },
+  {
+   "name": "Lunkho-i-Hawar",
+   "lat": 36.7775,
+   "lon": 72.4378,
+   "z": 6895,
+   "id": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_LUNKHO_I_HAWAR",
+   "suche_m": 150
+  },
+  {
+   "name": "Koh-i-Hevad",
+   "lat": 36.828877,
+   "lon": 72.42873,
+   "z": 6849,
+   "id": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_KOH_I_HEVAD",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 22 m neben der Kartenliste"
+  },
+  {
+   "name": "Koh-i-Nadir Shah",
+   "lat": 36.546874,
+   "lon": 71.94019,
+   "z": 6814,
+   "id": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_KOH_I_NADIR_SHAH",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 36 m neben der Kartenliste"
+  },
+  {
+   "name": "Gumbaz-e-Safed",
+   "lat": 36.461642,
+   "lon": 71.806775,
+   "z": 6800,
+   "id": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_GUMBAZ_E_SAFED",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 40 m neben der Kartenliste"
+  },
+  {
+   "name": "Koh-i-Kishmi Khan",
+   "lat": 36.578353,
+   "lon": 71.899507,
+   "z": 6745,
+   "id": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_KOH_I_KISHMI_KHAN",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 122 m neben der Kartenliste"
+  },
+  {
+   "name": "Koh-i-Mandaras",
+   "lat": 36.50306,
+   "lon": 71.88861,
+   "z": 6629,
+   "id": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_KOH_I_MANDARAS",
+   "suche_m": 150
+  },
+  {
+   "name": "Koh-i-Warg",
+   "lat": 36.587817,
+   "lon": 71.851527,
+   "z": 6136,
+   "id": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_KOH_I_WARG",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 60 m neben der Kartenliste"
+  },
+  {
+   "name": "Koh-i-Spurditsch",
+   "lat": 36.590403,
+   "lon": 71.836895,
+   "z": 5842,
+   "id": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_KOH_I_SPURDITSCH",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 20 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "e01a313": 4,
+  "Nordwand 66": 4,
+  "Shingeik Zom, Südostwand 3": 4,
+  "Koh-i-Warg, Ostwand 3": 4,
+  "e02a273": 3,
+  "e04a080": 4,
+  "e04a102": 4,
+  "e04a105": 4,
+  "e04a147": 4,
+  "e04a190": 3,
+  "e04a191": 3,
+  "e06a226": 4,
+  "Nordostwand 247": 4,
+  "Nordwand 200": 4,
+  "Südwand 281": 4,
+  "e10a126": 4
+ },
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "hma_kacheln": [
+  300,
+  301,
+  333,
+  334
+ ],
+ "luecke_glatt": [],
+ "zu_pruefen": [],
+ "rgi_dazu": [
+  13
+ ],
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "res": 10,
+ "gras_bis": 4100,
+ "hoehen_name": "NASA HMA 8 m (Kacheln 300, 301, 333, 334, 2002 bis 2016), Lücken Copernicus GLO-30, gerechnet auf 10 m",
+ "abschnitt_korrektur": [
+  {
+   "route": "MM_NEU_KOH_I_MANDARAS_NORDWAND_KING_ZAWADA_1977",
+   "abschnitt": "Überhängender Felsriegel",
+   "setze": {
+    "eis": 0
+   },
+   "grund": "Überhängender nackter Fels ohne Eis im Gelände, das Eis liegt in den Abschnitten daneben"
+  },
+  {
+   "route": "MM_NEU_SARAGHRAR_NORDWESTWAND_2021",
+   "abschnitt": "250 m senkrechte Granitwand mit Überhang",
+   "setze": {
+    "eis": 0
+   },
+   "grund": "Überhängender nackter Fels ohne Eis im Gelände, das Eis liegt in den Abschnitten daneben"
+  }
+ ],
+ "grenze_ring": {
+  "kern_m": 1000,
+  "schliessen_m": 2500,
+  "weit_m": 2000
+ },
+ "leichteste_frei_grund": {
+  "e01a313": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 4, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)",
+  "Nordwand 66": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 4, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)",
+  "Shingeik Zom, Südostwand 3": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 4, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)",
+  "Koh-i-Warg, Ostwand 3": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 4, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)",
+  "e02a273": "Die Routen „Südwestflanke, neue Linie (Versuch 1971)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 3. (aus den echten Routen, stueck.py wandwerte)",
+  "e04a080": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 4, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)",
+  "e04a102": "Die Routen „Polnischer Weg 1973 zum Hauptgipfel“, „Südgipfel 1973“, „Südostgipfel (Hind) 1973“, „Nordgrat bis zum Nordgipfel 1976“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
+  "e04a105": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 4, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)",
+  "e04a147": "Die Route „Polnischer Weg 1973 zum Hauptgipfel“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e04a190": "Die Route „Mittelgipfel 1977 (Japaner)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e04a191": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 3, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)",
+  "e06a226": "Die Route „Südsüdwestsporn“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Nordostwand 247": "Die Routen „Schneerinne von Norden (erster Versuch 1929)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
+  "Nordwand 200": "Die Routen „Schneerinne von Norden (erster Versuch 1929)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
+  "Südwand 281": "Die Route „Großes Couloir und Grat (Amerikaner 1955)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e10a126": "Die Route „Erstbesteigung 1962 (hier über die Westseite)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a313": 4,
+  "e02a040": 4,
+  "e02a074": 4,
+  "e02a079": 4,
+  "e02a273": 3,
+  "e04a080": 4,
+  "e04a102": 4,
+  "e04a105": 4,
+  "e04a147": 4,
+  "e04a190": 3,
+  "e04a191": 3,
+  "e06a226": 4,
+  "e07a026": 4,
+  "e07a046": 4,
+  "e07a049": 4,
+  "e10a126": 4
+ },
+ "offen_punkte": [
+  "Höhen rund zur Hälfte aus der NASA-Messung mit 8 m, der Rest aus Copernicus mit 30 m. Dort sind die Wände zu weich.",
+  "Fast alle Lagen der Recherche sind geschätzt. Die Linien hat das Programm auf Grate, Rinnen und Gletscher gelegt. Von Hand berichtigt sind nur der Normalweg am Tirich Mir ab Lager 3 und der Sattel vor dem Gipfel des Istor-o-Nal.",
+  "Mehrere Anmärsche queren zwischen zwei Lagern einen Seitenkamm, weil die Recherche dort nur grobe Punkte nennt, am stärksten Nordwestwand Langar Zom 2025, Ostgletscher Urgent, Kotale Bardar am Akher Chioh und Secret Line am Tirich Mir.",
+  "Darban Zom ist im Gelände zu niedrig und um rund 120 m auf 7.219 m angehoben, OpenStreetMap nennt 7.119 m.",
+  "Die Karte ist größer als in der Liste, weil der lange Anmarsch durch das Qadzi-Deh-Tal und das Barum-Tal dazugehören.",
+  "Gestein geschätzt, Schiefer als Grundgestein, Granit am Saraghrar nach der Recherche.",
+  "Baumgrenze 3.300 m, Wiese bis 4.100 m und Schneegrenze 5.000 m geschätzt.",
+  "Der Nordgrat am Tirich Mir quert im oberen Teil sichtbar durch die Wand, die genaue Linie ist geschätzt."
+ ],
+ "namen": {
+  "Tirich Mir": "Tirich Mir Ost"
+ }
+}
