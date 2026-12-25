@@ -608,7 +608,7 @@
    "name": "Südostgrat von der Oberen Bielenlücke",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1901,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -803,7 +803,8 @@
    "gesucht": [
     "Galenstock Südostgrat Obere Bielenlücke Tourenbericht Seillängen 5a Platte"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_GALENSTOCK_NORDGRAT",

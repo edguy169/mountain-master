@@ -2818,7 +2818,7 @@
    "name": "Abstieg über den Südgrat, die Scharte und die Südrinne",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1971,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2976,8 +2976,9 @@
    "gesucht": [
     "Incredible Hulk descent gully rappel chockstone walk off description"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": false,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_orte": "Ein Hüttenbau gibt es nicht. Für die Übernachtung am Lager braucht es eine Genehmigung, Einzelheiten nicht gelesen.",

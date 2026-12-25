@@ -307,9 +307,9 @@
    "name": "Nordwand",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1964,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "D, 55 bis 65 Grad",
@@ -501,16 +501,17 @@
     "Quitaraju north face route first ascent 1936 west ridge Jancarurish description",
     "Quitaraju north face climb ice route from Alpamayo high camp 800 m",
     "Nevado Quitaraju cara norte escalada directa primera ascensión"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_QUITARAJU_LEICHTESTER_WEG",
    "name": "Leichtester Weg (heute über die Nordwand)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1964,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "D",
@@ -702,16 +703,17 @@
     "Quitaraju north face route first ascent 1936 west ridge Jancarurish description",
     "Quitaraju new route south face OR southeast face OR east ridge American Alpine Journal"
    ],
-   "gleich_wie": "ROUTE_QUITARAJU_NORTH_FACE"
+   "gleich_wie": "ROUTE_QUITARAJU_NORTH_FACE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_QUITARAJU_ABSTIEG",
    "name": "Abstieg über die Nordwand mit Abseilen",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1972,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -813,7 +815,8 @@
     "Quitaraju north face route first ascent 1936 west ridge Jancarurish description",
     "Quitaraju new route south face OR southeast face OR east ridge American Alpine Journal",
     "Quitaraju south face Slovenian route OR southeast ridge first ascent 1970s OR 1980s Alpine Journal Peru"
-   ]
+   ],
+   "jahr_genau": "wahrscheinlich"
   },
   {
    "id": "MM_NEU_QUITARAJU_NORDWAND_DIREKT_1972",

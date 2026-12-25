@@ -152,7 +152,7 @@
    "name": "South Face (Hochstetter Buttress)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1975,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -253,7 +253,8 @@
     "Hochstetter Dome climbnz routes South Face North Face first ascent 1883 traverse",
     "Hochstetter Dome South Face buttress ice gully climb traverse Whymper Glacier",
     "Guy McKinnon solo North Face Hochstetter Dome 2006 new route South Face"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_HOCHSTETTER_DOME_NORTH_FACE",
@@ -392,7 +393,7 @@
    "name": "Eisrinne neben dem Hochstetter Buttress",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1984,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -465,7 +466,8 @@
    ],
    "offen": "Nur als Begehung erwähnt.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_HOCHSTETTER_DOME_LEICHTESTER_WEG",

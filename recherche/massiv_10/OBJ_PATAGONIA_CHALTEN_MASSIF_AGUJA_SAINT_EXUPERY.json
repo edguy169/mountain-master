@@ -1401,7 +1401,7 @@
    "name": "Super Trek (Variante der Chiaro di Luna)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1997,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1537,8 +1537,8 @@
     "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/exupery/chiaro.html"
    ],
    "offen": "Nur der Name ist belegt. Pataclimb führt die Variante im Verzeichnis der Chiaro di Luna, die Seite enthält keine Angaben zu Jahr, Erstbegehern, Länge oder Grad. Wegpunkte und Abschnitte sind deshalb dieselben wie bei der Chiaro di Luna und nur geraten.",
-   "vor_1963": null,
-   "jahr_genau": null,
+   "vor_1963": false,
+   "jahr_genau": "geschätzt",
    "gleich_wie": "ROUTE_AGUJA_SAINT_EXUPRY_CHIARO_DI_LUNA"
   },
   {
@@ -3304,7 +3304,7 @@
   },
   {
    "id": "ROUTE_AGUJA_SAINT_EXUPRY_SOUTH_FACE_BLOOD_ON_THE_TRACKS",
-   "name": "Blood on the Tracks (alter Eintrag, liegt an der Aguja Rafael Juárez)",
+   "name": "Blood on the Tracks",
    "art": "ATTEMPT",
    "wichtig": "C",
    "jahr": null,
@@ -3387,7 +3387,7 @@
     "Condorito Aguja Saint-Exupéry Kurt Albert Bernd Arnold Egbert Dozekal 1998 first ascent date",
     "Abruf https://publications.americanalpineclub.org/articles/12200627502/South-America-Argentina-and-Chile-Southern-Patagonia-Argentina-Chalten-Massif-Aguja-Rafael-Juarez-Blood-on-the-Tracks-and-Desmochado-The-Sound-and-the-Fury"
    ],
-   "offen": "Nur der Name ist belegt. Blood on the Tracks liegt nach dem AAJ 2006 an der Aguja Rafael Juárez, nicht an der Saint-Exupéry, der alte Eintrag war falsch zugeordnet. Die Route wird in der Datei der Rafael Juárez geführt. Dieser Eintrag zeigt nur den Zustieg und ist ein Versuch ohne Bedeutung für diesen Berg.",
+   "offen": "Nur der Name ist belegt. Blood on the Tracks liegt nach dem AAJ 2006 an der Aguja Rafael Juárez, nicht an der Saint-Exupéry, der alte Eintrag war falsch zugeordnet. Die Route wird in der Datei der Rafael Juárez geführt. Dieser Eintrag zeigt nur den Zustieg und ist ein Versuch ohne Bedeutung für diesen Berg. Name in der Recherche war „Blood on the Tracks (alter Eintrag, liegt an der Aguja Rafael Juárez)“.",
    "vor_1963": null,
    "jahr_genau": null,
    "endet_unter_gipfel": true

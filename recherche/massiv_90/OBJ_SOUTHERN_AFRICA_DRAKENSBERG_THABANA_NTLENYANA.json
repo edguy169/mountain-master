@@ -42,7 +42,7 @@
    "name": "Von Sani Top",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1951,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -240,15 +240,16 @@
     "Thabana Ntlenyana hike from Sani mountain lodge Black Mountain Hodgson's Peaks route guide distance waypoints",
     "Thabana Ntlenyana GPS track Sani Top Mangaung valley Sehonghong river pass to summit"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_THABANA_NTLENYANA_MOHLESI_VALLEY_RIDGE_APPROACH",
    "name": "Aus dem Mohlesi-Tal über den Rücken",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1955,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -418,15 +419,16 @@
     "Thabana Ntlenyana Mohlesi ridge route from Mohlesi valley trip report summit from west saddle",
     "Mohlesi river Lesotho hike Thabana Ntlenyana south peak ridge camp kraal ascent report"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_THABANA_NTLENYANA_LEICHTESTER_WEG",
    "name": "Leichtester Weg (von Sani Top)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1951,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -624,16 +626,17 @@
     "Thabana Ntlenyana hike from Sani mountain lodge Black Mountain Hodgson's Peaks route guide distance waypoints",
     "Thabana Ntlenyana GPS track Sani Top Mangaung valley Sehonghong river pass to summit"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "verlauf": "gelaende",
-   "gleich_wie": "ROUTE_THABANA_NTLENYANA_SANI_PASS_SUMMIT_ROUTE"
+   "gleich_wie": "ROUTE_THABANA_NTLENYANA_SANI_PASS_SUMMIT_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_THABANA_NTLENYANA_ABSTIEG",
    "name": "Abstieg nach Sani Top",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1951,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -831,9 +834,10 @@
     "Thabana Ntlenyana hike from Sani mountain lodge Black Mountain Hodgson's Peaks route guide distance waypoints",
     "Thabana Ntlenyana GPS track Sani Top Mangaung valley Sehonghong river pass to summit"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "verlauf": "gelaende",
-   "gleich_wie": "ROUTE_THABANA_NTLENYANA_SANI_PASS_SUMMIT_ROUTE"
+   "gleich_wie": "ROUTE_THABANA_NTLENYANA_SANI_PASS_SUMMIT_ROUTE",
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_fehlend": "Keine Kletterrouten bekannt, der Gipfel ist eine flache Kuppe."

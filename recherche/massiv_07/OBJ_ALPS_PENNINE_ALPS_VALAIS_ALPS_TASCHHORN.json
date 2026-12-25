@@ -295,7 +295,7 @@
    "name": "Nordwestflanke von der Domhütte",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1876,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -397,7 +397,8 @@
     "Abruf https://summitpost.org/t-schhorn/150704",
     "Abruf https://en.wikipedia.org/wiki/T%C3%A4schhorn"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_TAESCHHORN_TEUFELSGRAT",
@@ -673,7 +674,7 @@
    "name": "Leichtester Weg: Mischabelgrat vom Mischabeljoch-Biwak",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1876,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -778,15 +779,16 @@
     "Abruf https://en.wikipedia.org/wiki/T%C3%A4schhorn",
     "Abruf https://summitpost.org/t-schhorn/150704"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_TAESCHHORN_MISCHABELGRAT"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_TAESCHHORN_MISCHABELGRAT",
+   "jahr_genau": "wahrscheinlich"
   },
   {
    "id": "MM_NEU_TAESCHHORN_ABSTIEG",
    "name": "Üblicher Abstieg: Mischabelgrat zum Mischabeljoch",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1876,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -891,8 +893,9 @@
     "Abruf https://en.wikipedia.org/wiki/T%C3%A4schhorn",
     "Abruf https://summitpost.org/t-schhorn/150704"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_TAESCHHORN_MISCHABELGRAT"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_TAESCHHORN_MISCHABELGRAT",
+   "jahr_genau": "wahrscheinlich"
   }
  ]
 }

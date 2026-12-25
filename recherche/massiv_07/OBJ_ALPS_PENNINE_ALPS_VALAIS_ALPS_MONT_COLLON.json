@@ -227,7 +227,7 @@
    "name": "Südgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1886,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -307,14 +307,15 @@
     "Abruf https://en.wikipedia.org/wiki/Mont_Collon",
     "Abruf https://www.summitpost.org/view_object.php?object_id=403787"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MONT_COLLON_NORTH_FACE",
    "name": "Nordwand",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1901,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -395,14 +396,15 @@
     "Abruf https://www.summitpost.org/view_object.php?object_id=403787",
     "Abruf https://www.summitpost.org/mont-collon-3637m-north-face/891906/c-403787"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MONT_COLLON_NORTH_FACE_TRYPTIKON_1989",
    "name": "Nordwand, Tryptikon",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1989,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -482,14 +484,15 @@
     "Abruf https://www.summitpost.org/view_object.php?object_id=403787",
     "Abruf https://en.wikipedia.org/wiki/Mont_Collon"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MONT_COLLON_VOIE_DU_SOLEIL_LEVANT",
    "name": "Voie du Soleil Levant (Südostsporn)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1906,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -569,7 +572,8 @@
     "Abruf https://www.bergwelten.com/t/b/44756",
     "Abruf https://en.wikipedia.org/wiki/Mont_Collon"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MONT_COLLON_LEICHTESTER_WEG",

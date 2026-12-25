@@ -344,7 +344,7 @@
    "name": "Williamson Bowl / East Face Route",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1896,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -447,7 +447,8 @@
     "Mount Williamson east face climbing route Bairs Creek snow climb",
     "Mount Williamson North Face 1957 Mendenhall first ascent route"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_WILLIAMSON_SOUTHEAST_RIDGE",
@@ -840,7 +841,7 @@
    "name": "Südostgrat über George Creek",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1884,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -966,15 +967,16 @@
     "Mount Williamson southeast ridge George Creek route description",
     "Mount Williamson southeast ridge George Creek two towers east face chute trip report"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_WILLIAMSON_SOUTHEAST_RIDGE"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_WILLIAMSON_SOUTHEAST_RIDGE",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_MOUNT_WILLIAMSON_ABSTIEG",
    "name": "Abstieg über die Westseite",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1896,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1103,9 +1105,10 @@
     "Mount Williamson West Face trip report black stained rock gully chimney summit plateau feet",
     "Mt Williamson Leconte route class 3 chimney trip report crack above chute notch traverse right"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "verlauf": "gelaende",
-   "gleich_wie": "ROUTE_MOUNT_WILLIAMSON_WEST_FACE_SHEPHERD_PASS_ROUTE"
+   "gleich_wie": "ROUTE_MOUNT_WILLIAMSON_WEST_FACE_SHEPHERD_PASS_ROUTE",
+   "jahr_genau": "belegt"
   }
  ],
  "bemerkung_orte": "",

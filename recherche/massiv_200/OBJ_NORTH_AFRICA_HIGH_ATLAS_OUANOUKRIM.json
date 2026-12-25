@@ -400,7 +400,7 @@
    "name": "Nordostcouloir zum Ras",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1937,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -555,14 +555,15 @@
     "Seite geöffnet https://www.altituderando.com/Ras-n-Ouanoukrim-4083m-et-Timzguida-4089m (Ras, Nordseite)"
    ],
    "offen": "Neigung und Grad belegt, Fußpunkt geschätzt. Erstbegeher und Jahr nicht gefunden. Vom Ras zum Timesguida geht es kurz runter.",
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_OUANOUKRIM_W_COULOIR",
    "name": "Westcouloir des Timesguida",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1937,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -693,7 +694,8 @@
     "Ouanoukrim Timesguida première ascension 1936 arête couloir course Haut Atlas"
    ],
    "offen": "Nur Neigung und Zustieg über das Tizi n'Ougane belegt, die Linie ist geschätzt. Nach dem Pass geht es runter. Erstbegeher und Jahr nicht gefunden.",
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_OUANOUKRIM_NORDGRAT_TADAT_AKIOUD",

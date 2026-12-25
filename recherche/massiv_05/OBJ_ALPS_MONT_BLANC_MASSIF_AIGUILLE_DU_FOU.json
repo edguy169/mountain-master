@@ -41,7 +41,7 @@
  "routen": [
   {
    "id": "ROUTE_AIGUILLE_DU_FOU_FONTAINE_LEDGES_NORMAL_ROUTE",
-   "name": "Normalweg über die Fontaine-Bänder (nur Name)",
+   "name": "Normalweg über die Fontaine-Bänder",
    "art": "ROUTE",
    "wichtig": "C",
    "jahr": 1901,
@@ -154,7 +154,7 @@
     "Abruf https://summitpost.org/aiguille-du-fou/150997",
     "Abruf https://www.gulliver.it/?p=410857"
    ],
-   "offen": "Nur der Name ist belegt. SummitPost nennt als Erstbesteigung des Fou den 16. Juli 1901 durch E. Fontaine und J. Ravanel, nach Fontaine sind die schwer zu verfolgenden Bänder benannt, und sagt, der Fou werde meist zusammen mit der Blaitière bestiegen. Keine gelesene Seite nennt Verlauf, Grad oder Länge des Normalwegs, Höhen, Lage und Werte sind geschätzt. Das Jahr 1963 aus daten/routen.json passt nicht zu SummitPost, die Hüttenliste ordnet die Fou-Wege der Hütte Envers (2.493 m) zu. Der Beginn an dieser Hütte ist deshalb angenommen."
+   "offen": "Nur der Name ist belegt. SummitPost nennt als Erstbesteigung des Fou den 16. Juli 1901 durch E. Fontaine und J. Ravanel, nach Fontaine sind die schwer zu verfolgenden Bänder benannt, und sagt, der Fou werde meist zusammen mit der Blaitière bestiegen. Keine gelesene Seite nennt Verlauf, Grad oder Länge des Normalwegs, Höhen, Lage und Werte sind geschätzt. Das Jahr 1963 aus daten/routen.json passt nicht zu SummitPost, die Hüttenliste ordnet die Fou-Wege der Hütte Envers (2.493 m) zu. Der Beginn an dieser Hütte ist deshalb angenommen. Name in der Recherche war „Normalweg über die Fontaine-Bänder (nur Name)“."
   },
   {
    "id": "ROUTE_AIGUILLE_DU_FOU_SOUTH_FACE_AMERICAN_ROUTE",
@@ -747,7 +747,7 @@
   },
   {
    "id": "ROUTE_AIGUILLE_DU_FOU_FOU_BLAITI_RE_TRAVERSE",
-   "name": "Überschreitung Fou und Blaitière (nur Name)",
+   "name": "Überschreitung Fou und Blaitière",
    "art": "ROUTE",
    "wichtig": "C",
    "jahr": 1963,
@@ -860,15 +860,15 @@
     "Abruf https://summitpost.org/aiguille-du-fou/150997",
     "Abruf https://www.gulliver.it/?p=410857"
    ],
-   "offen": "Nur der Name ist belegt. SummitPost nennt nur, dass der Fou meist zusammen mit der Aiguille de Blaitière bestiegen wird, Gulliver nennt als Abstiegsmöglichkeit die Fortsetzung der Überschreitung der Aiguilles de Chamonix. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Länge, Lage und Werte sind geschätzt, das Jahr 1963 stammt aus daten/routen.json ohne Quelle. Der Beginn an der Hütte Envers ist nach der Hüttenliste angenommen."
+   "offen": "Nur der Name ist belegt. SummitPost nennt nur, dass der Fou meist zusammen mit der Aiguille de Blaitière bestiegen wird, Gulliver nennt als Abstiegsmöglichkeit die Fortsetzung der Überschreitung der Aiguilles de Chamonix. Keine gelesene Seite nennt Verlauf, Erstbegeher, Grad oder Länge, Lage und Werte sind geschätzt, das Jahr 1963 stammt aus daten/routen.json ohne Quelle. Der Beginn an der Hütte Envers ist nach der Hüttenliste angenommen. Name in der Recherche war „Überschreitung Fou und Blaitière (nur Name)“."
   },
   {
    "id": "MM_NEU_AIGUILLE_DU_FOU_BALADE_AU_CLAIR_DE_LUNE",
    "name": "Südwand, Balade au Clair de Lune",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "jahr_genau": "wahrscheinlich",
+   "jahr": 1982,
+   "jahr_genau": "geschätzt",
    "erstbegeher": "Jean-Marc Boivin, Eric Bellin und Martial Moioli, frühe 1980er Jahre (Hilfsklettern), freie Begehung Fabien Dugit und Cédric Lachat 2015",
    "rang_bis_1962": null,
    "frei_bis_1962": null,

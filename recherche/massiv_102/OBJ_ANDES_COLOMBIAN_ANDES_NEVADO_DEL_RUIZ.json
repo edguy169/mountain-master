@@ -169,9 +169,9 @@
    "name": "Gletscherroute von Norden ab Arenales",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1946,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -293,7 +293,8 @@
     "Nevado del Ruiz glaciar Arenales ruta ascenso cumbre andinismo",
     "Nevado del Ruiz climbing route west slopes Arenales Brisas glacier summit description",
     "Nevado del Ruiz escalada ruta Las Brisas cumbre Arenas primera ascensión 1936"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_NEVADO_DEL_RUIZ_LEICHTESTER_WEG",
@@ -411,9 +412,9 @@
    "name": "Abstieg über die Westhänge",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1936,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -511,7 +512,8 @@
     "Nevado del Ruiz climbing route west slopes Arenales Brisas glacier summit description",
     "Nevado del Ruiz escalada ruta Las Brisas cumbre Arenas primera ascensión 1936",
     "Nevado del Ruiz glaciar Arenales ruta ascenso cumbre andinismo"
-   ]
+   ],
+   "jahr_genau": "belegt"
   }
  ]
 }

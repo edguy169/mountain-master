@@ -361,7 +361,7 @@
    "name": "Üblicher Abstieg über den Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1865,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -510,8 +510,9 @@
     "Hochfeiler Normalweg Hochfeilerhütte Südwestgrat Gehzeit Schwierigkeit Beschreibung",
     "Hochfeiler Nordwand Erstbegehung Südwestgrat Hochfeilerhütte Erstbesteigung Paul Grohmann"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_HOCHFEILER_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_HOCHFEILER_LEICHTESTER_WEG",
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_HOCHFEILER_NORTH_FACE",

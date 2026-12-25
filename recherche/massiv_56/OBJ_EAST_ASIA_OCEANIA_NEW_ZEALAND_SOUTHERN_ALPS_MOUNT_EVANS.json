@@ -172,7 +172,7 @@
    "name": "West Ridge",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -270,7 +270,8 @@
    "vor_1963": false,
    "gesucht": [
     "Mt Evans Westland climbnz West Ridge Red Lion Col first ascent Pascoe 1934 route East Face"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_EVANS_EAST_FACE",
@@ -383,7 +384,7 @@
    "name": "North East Ridge",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -482,14 +483,15 @@
    "gesucht": [
     "Mt Evans Ramsay Face route first ascent Bracken Snowfield Evans Glacier climb",
     "Mt Evans Westland climbnz West Ridge Red Lion Col first ascent Pascoe 1934 route East Face"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_EVANS_EAST_RIDGE",
    "name": "East Ridge (The Golden Road)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -589,14 +591,15 @@
     "Mount Evans Ramsay Face first ascent 1934 climbnz Red Lion routes Mount Whitcombe neighbour",
     "Mt Evans Ramsay Face route first ascent Bracken Snowfield Evans Glacier climb"
    ],
-   "fest": "lose"
+   "fest": "lose",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_EVANS_NORTH_FACE_VARIATION",
    "name": "North Face, Variante zum North East Ridge",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -669,14 +672,15 @@
    ],
    "offen": "Jahr und Erstbegeher fehlen.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_EVANS_NORTH_WEST_RIDGE",
    "name": "North West Ridge",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -749,14 +753,15 @@
    ],
    "offen": "Nur der Name ist belegt.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_EVANS_LEICHTESTER_WEG",
    "name": "Leichtester Weg (West Ridge)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -855,14 +860,15 @@
    "gesucht": [
     "Mt Evans Westland climbnz West Ridge Red Lion Col first ascent Pascoe 1934 route East Face"
    ],
-   "gleich_wie": "MM_NEU_MOUNT_EVANS_WEST_RIDGE"
+   "gleich_wie": "MM_NEU_MOUNT_EVANS_WEST_RIDGE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_EVANS_ABSTIEG",
    "name": "Abstieg über den West Ridge zum Red Lion Col",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -961,7 +967,8 @@
    "gesucht": [
     "Mt Evans Westland climbnz West Ridge Red Lion Col first ascent Pascoe 1934 route East Face"
    ],
-   "gleich_wie": "MM_NEU_MOUNT_EVANS_WEST_RIDGE"
+   "gleich_wie": "MM_NEU_MOUNT_EVANS_WEST_RIDGE",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

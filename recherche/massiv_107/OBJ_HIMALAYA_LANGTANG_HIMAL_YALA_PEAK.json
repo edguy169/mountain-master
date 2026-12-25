@@ -90,7 +90,7 @@
    "name": "Normalweg von Südwesten",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1955,
    "erstbegeher": "unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -216,12 +216,12 @@
     "Yala Peak first ascent Graham Foster 1955",
     "Abruf https://www.summitpost.org/yala-peak/154124"
    ],
-   "vor_1963": null,
-   "jahr_genau": "unbekannt"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_YALA_PEAK_NORTHEAST_RIDGE",
-   "name": "Nordostgrat (nicht belegt)",
+   "name": "Nordostgrat",
    "art": "ATTEMPT",
    "wichtig": "C",
    "jahr": null,
@@ -296,7 +296,7 @@
     "https://en.wikipedia.org/wiki/Yala_Peak",
     "https://www.summitpost.org/yala-peak/154124"
    ],
-   "offen": "Die Liste nennt 1965. Keine Quelle beschreibt eine Route über den Nordostgrat. Reine Schätzung.",
+   "offen": "Die Liste nennt 1965. Keine Quelle beschreibt eine Route über den Nordostgrat. Reine Schätzung. Name in der Recherche war „Nordostgrat (nicht belegt)“.",
    "gesucht": [
     "Yala Peak 5500 first ascent route southwest ridge climbing Langtang trekking peak",
     "Yala Peak northeast ridge route Tsergo Ri high camp 5100m southwest ridge summit",
@@ -311,7 +311,7 @@
    "name": "Leichtester Weg: Normalweg von Südwesten",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1955,
    "erstbegeher": "unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -437,8 +437,8 @@
     "Yala Peak first ascent Graham Foster 1955",
     "Abruf https://www.summitpost.org/yala-peak/154124"
    ],
-   "vor_1963": null,
-   "jahr_genau": "unbekannt",
+   "vor_1963": true,
+   "jahr_genau": "geschätzt",
    "gleich_wie": "ROUTE_YALA_PEAK_SOUTH_RIDGE_NORMAL_ROUTE"
   },
   {
@@ -446,7 +446,7 @@
    "name": "Abstieg: Normalweg von Südwesten",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1955,
    "erstbegeher": "unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -572,8 +572,8 @@
     "Yala Peak first ascent Graham Foster 1955",
     "Abruf https://www.summitpost.org/yala-peak/154124"
    ],
-   "vor_1963": null,
-   "jahr_genau": "unbekannt",
+   "vor_1963": true,
+   "jahr_genau": "geschätzt",
    "gleich_wie": "ROUTE_YALA_PEAK_SOUTH_RIDGE_NORMAL_ROUTE"
   }
  ],

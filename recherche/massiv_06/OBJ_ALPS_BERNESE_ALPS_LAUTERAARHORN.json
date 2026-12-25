@@ -1144,7 +1144,7 @@
    "name": "Südwand, Felsen am Westrand der Rinne und Südostgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1852,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1295,15 +1295,15 @@
     "Treffer https://summitpost.org/routes-on-lauteraarhorn-and/6500",
     "Lauteraarhorn Besteigung Couloir Felsen Strahleggfirn SAC Die Alpen Aufstieg Bericht"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_LAUTERAARHORN_LEICHTESTER_WEG",
    "name": "Leichtester Weg (Südwand-Rinne und Südostgrat vom Aarbiwak)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1842,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1494,8 +1494,8 @@
     "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aarbiwak-sac-2147000001/mountain-hiking/from-the-grimselhospiz-1213",
     "Treffer https://www.refuges.info/point/3587/cabane-non-gardee/aarbiwak/en/"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "jahr_genau": "geschätzt",
    "gleich_wie": "ROUTE_LAUTERAARHORN_SOUTH_FACE_COULOIR_AND_SOUTHEAST_SOUTH_RIDGE"
   },
   {
@@ -1503,7 +1503,7 @@
    "name": "Üblicher Abstieg (Südwand-Rinne zum Aarbiwak)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1842,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1694,8 +1694,8 @@
     "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aarbiwak-sac-2147000001/mountain-hiking/from-the-grimselhospiz-1213",
     "Treffer https://www.refuges.info/point/3587/cabane-non-gardee/aarbiwak/en/"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "jahr_genau": "geschätzt",
    "gleich_wie": "MM_NEU_LAUTERAARHORN_LEICHTESTER_WEG"
   }
  ]

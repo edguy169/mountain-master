@@ -357,7 +357,7 @@
    "name": "Üblicher Abstieg über den Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1913,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -506,8 +506,9 @@
     "Großer Donnerkogel Abstieg Weg 628 Unterer Törleggsattel Gablonzer Hütte Westseite",
     "Donnerkogel normal route Gosaukamm hiking description west side Gablonzer hut summit"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_DONNERKOGEL_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_DONNERKOGEL_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_GROSSER_DONNERKOGEL_PREUSS_HISTORIC_CLIMBING_LINE",

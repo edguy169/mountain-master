@@ -1475,7 +1475,7 @@
    "name": "Südostwand über den Contact Pass",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1909,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1600,15 +1600,16 @@
     "Temple Crag southeast face class 3 route South Fork Big Pine scramble summit description",
     "Temple Crag descent Contact Pass rappel directions from summit"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_TEMPLE_CRAG_SOUTHEAST_FACE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_TEMPLE_CRAG_SOUTHEAST_FACE",
+   "jahr_genau": "wahrscheinlich"
   },
   {
    "id": "MM_NEU_TEMPLE_CRAG_ABSTIEG",
    "name": "Abstieg über den Contact Pass",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1909,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1756,8 +1757,9 @@
     "Temple Crag descent Contact Pass rappel directions from summit",
     "Temple Crag Southeast Face class 2-3 from Contact Pass route description"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_orte": "",

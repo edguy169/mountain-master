@@ -717,7 +717,7 @@
    "name": "Leichtester Weg: Nordostgrat (Route von 1953)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1953,
    "erstbegeher": "Siehe Route von 1953",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -862,15 +862,16 @@
    "gesucht": [
     "Seite geöffnet https://en.wikipedia.org/wiki/Chamar_(mountain) (Besteigungen)"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_CHAMAR_NORTHEAST_FIRST_ASCENT_ROUTE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_CHAMAR_NORTHEAST_FIRST_ASCENT_ROUTE",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_CHAMAR_ABSTIEG",
    "name": "Abstieg über den Nordostgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1953,
    "erstbegeher": "Neuseeländer 1953",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -993,7 +994,8 @@
    "gesucht": [
     "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/CHMN53101/1953 (Rückweg)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   }
  ]
 }

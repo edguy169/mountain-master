@@ -1340,9 +1340,9 @@
    "name": "Nordwestflanke",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1989,
    "erstbegeher": "",
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Grade II, Class 3",
@@ -1465,7 +1465,8 @@
    "quellen": [
     "https://summitpost.org/northwest-face/1073505"
    ],
-   "offen": "Beschrieben auf SummitPost, ohne Jahr und Erstbegeher. Grade II, Class 3, bis etwa 35 Grad. Punkte geschätzt."
+   "offen": "Beschrieben auf SummitPost, ohne Jahr und Erstbegeher. Grade II, Class 3, bis etwa 35 Grad. Punkte geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_INCAHUASI_LEICHTESTER_WEG",

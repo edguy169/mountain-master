@@ -272,7 +272,7 @@
    "name": "North Ridge",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1972,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -424,7 +424,8 @@
    "gesucht": [
     "Matthes Crest traverse 5.7 first ascent 1947 Charles Wilts south to north description"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MATTHES_CREST_ANDURIL",
@@ -545,7 +546,7 @@
    "name": "Ostwand unter dem Nordgipfel",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1950,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -645,14 +646,15 @@
     "Matthes Crest east face 4th class route to north summit description",
     "Matthes Crest east face class 4 route to north summit descent Echo Ridge scramble"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MATTHES_CREST_ABSTIEG",
    "name": "Abseilen nach Westen vom Nordgipfel",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1947,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -758,8 +760,9 @@
     "Matthes Crest rappel west side from north summit two rappels descent",
     "Matthes Crest traverse 5.7 first ascent 1947 Charles Wilts south to north description"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_orte": "",

@@ -1237,7 +1237,7 @@
    "name": "Südwestwand (5B)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1997,
    "erstbegeher": "unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1338,7 +1338,8 @@
     "пик Слесова 4240 маршруты список 6А Мороз 1988 Русский щит Перестройка крэк стена даек Одесский маршрут Асан"
    ],
    "offen": "Nur als Route 5B an der Südwestwand genannt, Jahr und Erstbegeher unbekannt. Linie geschätzt.",
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PIK_SLESOVA_ITALIENER_SUED",
@@ -2053,7 +2054,7 @@
    "name": "Leichtester Weg (Südwestwand (5B))",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1997,
    "erstbegeher": "unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2150,8 +2151,9 @@
    ],
    "gesucht": [],
    "offen": "Leichteste genannte Kategorie ist 5B (Südwestwand und Perestroika Crack).",
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_PIK_SLESOVA_SUEDWESTWAND"
+   "vor_1963": false,
+   "gleich_wie": "MM_NEU_PIK_SLESOVA_SUEDWESTWAND",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PIK_SLESOVA_ABSTIEG",

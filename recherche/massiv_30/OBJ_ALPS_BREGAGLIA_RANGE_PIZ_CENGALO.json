@@ -1849,8 +1849,8 @@
    "name": "Nordpfeiler Ost (Kasper-Koch)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
-   "jahr_genau": "wahrscheinlich",
+   "jahr": 1939,
+   "jahr_genau": "geschätzt",
    "erstbegeher": "Kasper und Koch",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1860,7 +1860,7 @@
    "wert_eis": 2,
    "mixed": false,
    "linie_art": "pfeiler",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Capanna Sciora",

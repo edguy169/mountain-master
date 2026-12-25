@@ -1006,7 +1006,7 @@
    "name": "Abstieg durch die Owens Rinne",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1872,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1138,8 +1138,9 @@
     "Mount Ritter Owens Chute descent loose description Southeast Glacier",
     "Mount Ritter Southeast Glacier route description class 3 Owens chute Ediza Lake first ascent Clyde"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_orte": "",

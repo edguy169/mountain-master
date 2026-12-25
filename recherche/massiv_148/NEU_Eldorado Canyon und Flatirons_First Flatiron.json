@@ -212,7 +212,7 @@
    "name": "North Arete",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1956,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -335,14 +335,15 @@
    "gesucht": [
     "First Flatiron North Arete 5.4 route description pitches"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_FIRST_FLATIRON_BAKERS_WAY",
    "name": "Baker's Way",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1956,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -429,14 +430,15 @@
     "mountainproject Ruper FA Kor Culp; Redguard route FA Dale Johnson; Swanson Arete FA; Calypso Eldorado FA",
     "Bastille Crack 1954 Army climbers; West Buttress Bastille FA Kor 1959; Northwest Corner; Hair City FA Eldorado mountainproject"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_FIRST_FLATIRON_LEICHTESTER_WEG",
    "name": "North Arete",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1956,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -559,15 +561,16 @@
    "gesucht": [
     "First Flatiron North Arete 5.4 route description pitches"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_FIRST_FLATIRON_NORTH_ARETE"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_FIRST_FLATIRON_NORTH_ARETE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_FIRST_FLATIRON_ABSTIEG",
    "name": "Abseilen nach Westen",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1960,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -645,8 +648,9 @@
    "gesucht": [
     "First Flatiron descent rappel west 80 feet from summit"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_orte": "",

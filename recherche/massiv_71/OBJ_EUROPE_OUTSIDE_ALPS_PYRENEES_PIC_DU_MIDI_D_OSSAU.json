@@ -1745,9 +1745,9 @@
    "name": "Abstieg über die Voie Normale",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1797,
    "erstbegeher": "unbekannt",
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": 4,
    "frei_bis_1962": null,
    "grad_original": "Abseilen an den Kaminen, sonst II",
@@ -1943,7 +1943,8 @@
     "https://rocacalenta.com/2026/08/pilar-sud-ossau.html"
    ],
    "offen": "Wegpunkte in Aufstiegsrichtung. Die Längen der Abseilstellen sind geschätzt (Topo empfiehlt 20 bis 25 m Seil). Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "belegt"
   }
  ]
 }

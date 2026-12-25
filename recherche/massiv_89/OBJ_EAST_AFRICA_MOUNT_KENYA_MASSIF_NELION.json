@@ -778,7 +778,7 @@
    "name": "Abseilen über den Normalweg",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1929,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -978,7 +978,8 @@
    ],
    "offen": "Rückweg. Wegpunkte in Aufstiegsrichtung. Gebohrte Abseilpiste laut UKC, etwa alle 25 m ein Haken, rund 3 Stunden. Die Piste ist neuzeitlich. Höhen und Lage geschätzt.",
    "gesucht": [],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_NELION_BROCHEREL_COULOIR",

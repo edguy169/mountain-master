@@ -2454,7 +2454,7 @@
    "name": "Labyrinth Wall Direct",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1971,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2556,7 +2556,8 @@
     "https://www.mountainproject.com/area/107340314/big-wall"
    ],
    "offen": "Jahr und Erstbegeher nicht gelesen, sieben Seillängen. Linie auf der Karte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CANNON_CLIFF_BENEDICTUS_MASTERPIECE",
@@ -2669,7 +2670,7 @@
    "name": "The British Were Coming",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1969,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2744,14 +2745,15 @@
     "https://www.mountainproject.com/area/107340309/duet-area-etc"
    ],
    "offen": "Acht Seillängen. Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CANNON_CLIFF_GHOSTRIDER",
    "name": "Ghostrider",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1971,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2848,14 +2850,15 @@
     "https://www.mountainproject.com/route/109513958/ghostrider"
    ],
    "offen": "Verbindung mehrerer Routen ohne die Hakenleitern. Jahr, Erstbegeher und Grad nicht gelesen. Linie auf der Karte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CANNON_CLIFF_ONE_DROP_OF_WATER",
    "name": "One Drop of Water",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1971,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2929,14 +2932,15 @@
     "https://www.mountainproject.com/route/107700304"
    ],
    "offen": "Jahr, Erstbegeher und Grad nicht gelesen. Linie auf der Karte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CANNON_CLIFF_VITAL_PHENOMENA",
    "name": "Vital Phenomena",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1971,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3033,7 +3037,8 @@
     "https://www.mountainproject.com/route/115400864/vital-phenomena"
    ],
    "offen": "Zwischen Sam's Swan Song und Ghostrider, drei Längen. Jahr, Erstbegeher und Grad nicht gelesen. Linie auf der Karte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CANNON_CLIFF_MAGICAL_MYSTERY_TOUR",
@@ -3214,11 +3219,11 @@
    "name": "Leichtester Weg (Kinsman Ridge Trail)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1929,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "Wanderweg",
    "grad_uiaa": null,
    "wert_fels": 1,
@@ -3542,18 +3547,19 @@
     "https://summitpost.org/cannon-mountain-nh/climbers-log/151501/p3"
    ],
    "offen": "Wanderweg auf den Gipfel hinter der Wand, Jahr nicht gelesen.",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CANNON_CLIFF_ABSTIEG",
    "name": "Abstieg nach Norden zum Profile Lake",
    "art": "ABSTIEG",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1929,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": null,
    "grad_uiaa": null,
    "wert_fels": 2,
@@ -3646,7 +3652,8 @@
     "https://mountainproject.com/route/105884815/moby-grape?print=1"
    ],
    "offen": "Es geht runter. Weg oben schwer zu finden, Verlauf geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

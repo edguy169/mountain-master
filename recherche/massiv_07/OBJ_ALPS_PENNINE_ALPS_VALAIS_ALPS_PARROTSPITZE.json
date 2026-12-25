@@ -339,7 +339,7 @@
    "name": "Ostgrat von der Capanna Barba Ferrero (Via degli Inglesi)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1862,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -416,7 +416,8 @@
     "Parrotspitze 4436 Westgrat Seserjoch Erstbesteigung 1863 Route Schwierigkeit",
     "Abruf https://www.summitpost.org/mountain/rock/150775/parrotspitze.html"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_PARROTSPITZE_LEICHTESTER_WEG",
@@ -585,7 +586,7 @@
    "name": "Üblicher Abstieg: Nordostgrat zum Seserjoch",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1863,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -709,8 +710,9 @@
     "Abruf https://www.summitpost.org/mountain/rock/150775/parrotspitze.html",
     "Abruf https://summitpost.org/punta-parrot-traverse/162274"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_PARROTSPITZE_NORDOSTGRAT_SESERJOCH"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_PARROTSPITZE_NORDOSTGRAT_SESERJOCH",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

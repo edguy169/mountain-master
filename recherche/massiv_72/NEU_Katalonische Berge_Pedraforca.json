@@ -542,8 +542,8 @@
    "name": "Pollegó Inferior Südwand, Pany-Haus",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1944,
+   "jahr_genau": "geschätzt",
    "erstbegeher": "Jordi Panyella",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -553,7 +553,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Einstieg in der Südwand",
@@ -652,8 +652,8 @@
    "name": "Leichtester Weg (über den Coll del Verdet)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1928,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -663,7 +663,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "flanke",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Refugi Lluís Estasen",
@@ -785,8 +785,8 @@
    "name": "Üblicher Abstieg (Enforcadura und Geröllrinne)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1928,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -796,7 +796,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "flanke",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Refugi Lluís Estasen",

@@ -197,9 +197,9 @@
    "name": "Direkte Nordwand",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1955,
    "erstbegeher": "unbekannt",
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": 4,
    "frei_bis_1962": null,
    "grad_original": "ED",
@@ -313,16 +313,17 @@
     "https://www.summitpost.org/vignemale-massif/151265",
     "https://www.pyrenees-passion.info/pyreneisme/conquete-grands-sommets-pyrenees/histoire-de-la-conquete-du-vignemale/"
    ],
-   "offen": "Belegt sind nur Wandseite, Grad ED und eine Länge von 300 m (Forum) oder 600 m (SummitPost). Erstbegeher und Jahr wurden nicht sicher gelesen. Die Liste nennt 1930, dafür gibt es keine Quelle. Die Werte je Abschnitt sind geschätzt. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt."
+   "offen": "Belegt sind nur Wandseite, Grad ED und eine Länge von 300 m (Forum) oder 600 m (SummitPost). Erstbegeher und Jahr wurden nicht sicher gelesen. Die Liste nennt 1930, dafür gibt es keine Quelle. Die Werte je Abschnitt sind geschätzt. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_POINTE_CHAUSENQUE_COULOIR_DE_L_Y",
    "name": "Couloir en Y",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1965,
    "erstbegeher": "unbekannt",
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": 4,
    "frei_bis_1962": null,
    "grad_original": "TD+",
@@ -429,7 +430,8 @@
     "https://www.ukhillwalking.com/forums/rock_talk/le_vignemale_pyrenees-109127"
    ],
    "offen": "Die Rinne endet zwischen Piton Carré und Pointe Chausenque am Ossoue Gletscher, nicht auf dem Gipfel. Erstbegeher und Jahr wurden nicht gefunden. Die Liste nennt 1965, dafür gibt es keine Quelle. Winkel und Werte je Abschnitt sind geschätzt. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_POINTE_CHAUSENQUE_EPERON_NORD_OUEST",

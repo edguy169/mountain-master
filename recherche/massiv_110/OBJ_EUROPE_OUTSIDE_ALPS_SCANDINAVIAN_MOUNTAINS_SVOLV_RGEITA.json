@@ -220,7 +220,7 @@
    "name": "Vestpillaren",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1935,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -323,7 +323,8 @@
     "Svolværgeita ny rute 1916 Geita vestsiden pilaren Norsk Fjeldsport klatrehistorie Svolvær",
     "Svolvaergeita climbing history 1916 second route west side early Norwegian climbers Goat pillar"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_SVOLVAERGEITA_HIGHWAY_TO_HEAVEN",
@@ -615,7 +616,7 @@
    "name": "Abstieg durch Abseilen",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1935,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -691,8 +692,9 @@
    ],
    "offen": "Abseilen vom obersten Stand (41 m), dann zu Fuß ins Tal. Gipfelhöhe 355 m (peakbook.org); die 569 m der Liste sind der Berg Fløya dahinter. Linie und Höhen geschätzt.",
    "gesucht": [],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_fehlend": "Gipfelhöhe 355 m statt 569 m der Liste (das ist der Berg Fløya). Nicht aufgenommen, weil keine große Wand: Forsida (1947, Høyer, Krane), Baksida (1928, Bommen, Lyche), Rapellruta, Vegetarianeren, Angel Wings."

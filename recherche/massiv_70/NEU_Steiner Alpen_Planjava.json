@@ -64,8 +64,8 @@
    "name": "Westweg vom Kamniško sedlo",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1880,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -75,7 +75,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "flanke",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Kamniško sedlo",
@@ -173,8 +173,8 @@
    "name": "Durch das Repov kot über Srebrno sedlo",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1947,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -184,7 +184,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "grat",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Kamniška Bistrica",
@@ -459,8 +459,8 @@
    "name": "Westwand: Skozi rov in okno (Stollen und Fenster)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1946,
+   "jahr_genau": "geschätzt",
    "erstbegeher": "Vinko Modec",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -470,7 +470,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "kamin",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Kamniško sedlo",
@@ -716,8 +716,8 @@
    "name": "Nordwestgrat (Severozahodni greben)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1946,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -727,7 +727,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "grat",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Kamniško sedlo",
@@ -1212,8 +1212,8 @@
    "name": "Leichtester Weg vom Kamniško sedlo",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1880,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1223,7 +1223,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "flanke",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Kamniško sedlo",
@@ -1318,8 +1318,8 @@
    "name": "Abstieg zum Kamniško sedlo",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1880,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1329,7 +1329,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "flanke",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Kamniško sedlo",

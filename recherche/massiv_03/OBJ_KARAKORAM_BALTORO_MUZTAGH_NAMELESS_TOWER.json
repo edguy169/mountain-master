@@ -26,36 +26,39 @@
   },
   {
    "art": "lager",
-   "name": "Basislager auf dem Trango-Gletscher (Höhe geschätzt, 4150 m)",
+   "name": "Basislager auf dem Trango-Gletscher (4150 m)",
    "lat": 35.74278,
    "lon": 76.17361,
    "z": 4150,
    "genau": "geschätzt",
    "baujahr": 1975,
    "lager": 0,
-   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1976_files/AJ%201976%2045-47%20Anthoine%20Trango.pdf"
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1976_files/AJ%201976%2045-47%20Anthoine%20Trango.pdf",
+   "offen": "Name war „Basislager auf dem Trango-Gletscher (Höhe geschätzt, 4150 m)“."
   },
   {
    "art": "lager",
-   "name": "Boulder Camp unter einem Block am Fuß des Couloirs (Höhe geschätzt, 4750 m)",
+   "name": "Boulder Camp unter einem Block am Fuß des Couloirs (4750 m)",
    "lat": 35.745,
    "lon": 76.16472,
    "z": 4750,
    "genau": "geschätzt",
    "baujahr": 1975,
    "lager": 1,
-   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1976_files/AJ%201976%2045-47%20Anthoine%20Trango.pdf"
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1976_files/AJ%201976%2045-47%20Anthoine%20Trango.pdf",
+   "offen": "Name war „Boulder Camp unter einem Block am Fuß des Couloirs (Höhe geschätzt, 4750 m)“."
   },
   {
    "art": "markant",
-   "name": "Schneefeld in Wandmitte der Südwestwand mit Eishöhle (Höhe geschätzt, 5700 m)",
+   "name": "Schneefeld in Wandmitte der Südwestwand mit Eishöhle (5700 m)",
    "lat": 35.75583,
    "lon": 76.1975,
    "z": 5700,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1976_files/AJ%201976%2045-47%20Anthoine%20Trango.pdf"
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1976_files/AJ%201976%2045-47%20Anthoine%20Trango.pdf",
+   "offen": "Name war „Schneefeld in Wandmitte der Südwestwand mit Eishöhle (Höhe geschätzt, 5700 m)“."
   }
  ],
  "bemerkung_orte": "Gipfelhöhe 6239 m nach Alpinist und der Liste (Kurtyka nannte 6251 m, das Himalayan Journal 1976 6257 m). Die Koordinate der Liste (35.76667, 76.18333) liegt zwischen Great Trango und Nameless Tower und ist für beide Ziele dieselbe; im Höhengitter liegt der Nameless Tower bei etwa 35.7585, 76.2025 (dort rund 6050 m, der Turm ist für das 30-m-Gitter zu schmal), der Great Trango weiter nordwestlich bei etwa 35.78, 76.18 (rund 6200 m). Gipfelpunkt und Wegpunkte nutzen deshalb die Lage aus dem Gitter und gelten als geschätzt. Alle anderen Punkte aus dem Höhengitter (Copernicus 30 m) auf die genannte Höhe gelegt und deshalb geschätzt. Das Gestein (guter Granit) steht in einem Suchtreffer von oocities.org. Das Basislager (4150 m) leite ich aus den 1850 m Abstieg vom höchsten Punkt von 1975 ab, das Boulder Camp ist auf 4750 m geschätzt.",
@@ -85,7 +88,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Schneefeld in Wandmitte der Südwestwand mit Eishöhle (Höhe geschätzt, 5700 m)",
+     "name": "Schneefeld in Wandmitte der Südwestwand mit Eishöhle (5700 m)",
      "lat": 35.75583,
      "lon": 76.1975,
      "z": 5700,
@@ -1212,7 +1215,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Schneefeld in Wandmitte der Südwestwand mit Eishöhle (Höhe geschätzt, 5700 m)",
+     "name": "Schneefeld in Wandmitte der Südwestwand mit Eishöhle (5700 m)",
      "lat": 35.75583,
      "lon": 76.1975,
      "z": 5700,
@@ -1301,7 +1304,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Schneefeld in Wandmitte der Südwestwand mit Eishöhle (Höhe geschätzt, 5700 m)",
+     "name": "Schneefeld in Wandmitte der Südwestwand mit Eishöhle (5700 m)",
      "lat": 35.75583,
      "lon": 76.1975,
      "z": 5700,
@@ -1642,7 +1645,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Schneefeld in Wandmitte der Südwestwand mit Eishöhle (Höhe geschätzt, 5700 m)",
+     "name": "Schneefeld in Wandmitte der Südwestwand mit Eishöhle (5700 m)",
      "lat": 35.75583,
      "lon": 76.1975,
      "z": 5700,
@@ -1753,7 +1756,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Schneefeld in Wandmitte der Südwestwand mit Eishöhle (Höhe geschätzt, 5700 m)",
+     "name": "Schneefeld in Wandmitte der Südwestwand mit Eishöhle (5700 m)",
      "lat": 35.75583,
      "lon": 76.1975,
      "z": 5700,

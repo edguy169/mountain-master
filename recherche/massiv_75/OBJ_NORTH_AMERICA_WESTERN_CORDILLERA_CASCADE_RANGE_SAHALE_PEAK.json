@@ -232,9 +232,9 @@
    "name": "Quien Sabe Glacier Route",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1950,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Class 3 bis 4, Firn bis etwa 35 Grad",
@@ -403,16 +403,17 @@
     "Seite geöffnet: https://www.mountaineers.org/activities/routes-places/boston-basin-area-review/sahale-peak-quien-sabe-glacier (Quien Sabe Glacier)",
     "Seite geöffnet: https://www.mountainproject.com/route/107848161/quien-sabe-glacier (Quien Sabe Glacier)"
    ],
-   "offen": "Erstbegehung nicht belegt. Der alte Bestand nennt 1950 ohne Quelle. Punkte geschätzt"
+   "offen": "Erstbegehung nicht belegt. Der alte Bestand nennt 1950 ohne Quelle. Punkte geschätzt",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_SAHALE_PEAK_SOUTH_FACE_RIDGE",
    "name": "South Face / Ridge",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1907,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "nicht belegt",
@@ -580,7 +581,8 @@
     "Sahale Peak south face south ridge climb 1950 first ascent route description",
     "\"Sahale\" \"south face\" climb rock route chimney Doubtful Lake side"
    ],
-   "offen": "Nur der Name ist belegt. Keine gelesene Quelle beschreibt diese Route. Linie und Werte grob geschätzt"
+   "offen": "Nur der Name ist belegt. Keine gelesene Quelle beschreibt diese Route. Linie und Werte grob geschätzt",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_SAHALE_PEAK_LEICHTESTER_WEG",

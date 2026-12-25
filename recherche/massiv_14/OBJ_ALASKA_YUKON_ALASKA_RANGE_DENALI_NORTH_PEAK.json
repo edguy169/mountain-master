@@ -1238,7 +1238,7 @@
    "name": "Leichtester Weg, West Buttress zum Denali Pass und über die Westflanke",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1965,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1522,14 +1522,15 @@
     "Abruf https://americanalpineclub.org/publications/aaj/mount-mckinley-the-west-buttress-1951/",
     "Abruf https://summitpost.org/route/159690/west-buttress.html"
    ],
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_DENALI_NORTH_PEAK_ABSTIEG",
    "name": "Üblicher Abstieg, Westflanke zum Denali Pass und West Buttress",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1965,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1810,7 +1811,8 @@
     "Abruf https://www.mountainproject.com/route/107221642/muldrow-glacier"
    ],
    "vor_1963": false,
-   "gleich_wie": "MM_NEU_DENALI_NORTH_PEAK_LEICHTESTER_WEG"
+   "gleich_wie": "MM_NEU_DENALI_NORTH_PEAK_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

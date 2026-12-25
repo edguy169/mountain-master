@@ -657,7 +657,7 @@
    "name": "Westsüdwestgrat vom Tizi n'Ouanoums zum Toubkal West",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1940,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -829,8 +829,9 @@
     "Toubkal Lépiney 1936 arête ouest-nord-ouest face ouest voie escalade Toubkal camptocamp"
    ],
    "offen": "Seillängen belegt, Höhen der Türme geschätzt. Erstbegeher und Jahr nicht gefunden. Endet am Westgipfel (4.030 m), von dort leicht weiter zum Hauptgipfel.",
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_JEBEL_TOUBKAL_WNW_GRAT",
@@ -1114,7 +1115,7 @@
    "name": "Toubkal West Spur (Wintersporn zum Toubkal West)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1927,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1231,8 +1232,9 @@
     "Seite geöffnet https://Summitpost.org/toubkal-winter-climbing/782786"
    ],
    "offen": "Nur Lage (Sporn fast direkt über den Hütten) und Art belegt. Linie, Grad, Jahr und Erstbegeher nicht gefunden.",
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_JEBEL_TOUBKAL_LEICHTESTER_WEG",

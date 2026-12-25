@@ -2190,7 +2190,7 @@
    "name": "Leichtester Weg, Ham and Eggs",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1975,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2360,14 +2360,15 @@
     "Treffer https://explorersweb.com/?p=58453"
    ],
    "vor_1963": false,
-   "gleich_wie": "ROUTE_MOOSE_S_TOOTH_HAM_AND_EGGS"
+   "gleich_wie": "ROUTE_MOOSE_S_TOOTH_HAM_AND_EGGS",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_MOOSE_S_TOOTH_ABSTIEG",
    "name": "Üblicher Abstieg, Ham and Eggs abseilend",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1975,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2537,7 +2538,8 @@
     "Abruf https://americanalpineclub.org/publications/aaj/mooses-tooth-levitation-and-hail-marys-and-various-activity/"
    ],
    "vor_1963": false,
-   "gleich_wie": "ROUTE_MOOSE_S_TOOTH_HAM_AND_EGGS"
+   "gleich_wie": "ROUTE_MOOSE_S_TOOTH_HAM_AND_EGGS",
+   "jahr_genau": "belegt"
   }
  ]
 }

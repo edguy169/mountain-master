@@ -46,7 +46,7 @@
    "name": "Zwischenfall (rechter Kamin)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1979,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -112,14 +112,15 @@
     "Weißenstein bei Neuhaus Pegnitz Kletterfels Erschließung Geschichte erste Routen 1970er Zwischenfall Boulderwandl Eieruhr Erstbegeher",
     "frankenjura.com Weißenstein Dampfhammer Krampfhammer Panische Zeiten Verlobungsweg Zwischenfall Boulderwandl Route Neigung Erstbegehung"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_WEISSENSTEIN_BOULDERWANDL",
    "name": "Boulderwandl",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1935,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -185,14 +186,15 @@
     "Weißenstein bei Neuhaus Pegnitz Kletterfels Erschließung Geschichte erste Routen 1970er Zwischenfall Boulderwandl Eieruhr Erstbegeher",
     "frankenjura.com Weißenstein Dampfhammer Krampfhammer Panische Zeiten Verlobungsweg Zwischenfall Boulderwandl Route Neigung Erstbegehung"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_WEISSENSTEIN_EIERUHR",
    "name": "Eieruhr",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1985,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -258,7 +260,8 @@
     "Weißenstein bei Neuhaus Pegnitz Kletterfels Erschließung Geschichte erste Routen 1970er Zwischenfall Boulderwandl Eieruhr Erstbegeher",
     "frankenjura.com Weißenstein Dampfhammer Krampfhammer Panische Zeiten Verlobungsweg Zwischenfall Boulderwandl Route Neigung Erstbegehung"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_WEISSENSTEIN_ANNELORE",
@@ -723,7 +726,7 @@
    "name": "Ablassen vom Umlenker",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1979,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -790,7 +793,8 @@
     "Weißenstein bei Neuhaus Pegnitz Kletterfels Erschließung Geschichte erste Routen 1970er Zwischenfall Boulderwandl Eieruhr Erstbegeher",
     "frankenjura.com Weißenstein Dampfhammer Krampfhammer Panische Zeiten Verlobungsweg Zwischenfall Boulderwandl Route Neigung Erstbegehung"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

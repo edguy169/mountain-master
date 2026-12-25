@@ -236,7 +236,7 @@
    "name": "Nordwand über den Sattel zwischen Ost- und Westgipfel",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1933,
    "erstbegeher": "Unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -340,7 +340,8 @@
     "Seite geöffnet https://summitx.info/en/objects/ranges/12542765/materials?page=2 (Nordwand über den Sattel)",
     "Seite geöffnet https://summitx.info/en/articles/64798530 (Akkem-Seite)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_BELUKHA_BELUKHA_EASTWEST_TRAVERSE",
@@ -1176,7 +1177,7 @@
    "name": "Abstieg auf demselben Weg zum Tomsker Biwak",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1914,
    "erstbegeher": "Üblicher Rückweg",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1347,7 +1348,8 @@
    "gesucht": [
     "Seite geöffnet https://summitpost.org/normal-east-belukha-from-russia/164804 (Abstieg)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   }
  ]
 }

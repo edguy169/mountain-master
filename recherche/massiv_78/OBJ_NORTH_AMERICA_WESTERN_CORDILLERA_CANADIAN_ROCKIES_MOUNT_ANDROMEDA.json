@@ -576,11 +576,11 @@
    "name": "Nordwestgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1960,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": null,
    "grad_uiaa": null,
    "wert_fels": 3,
@@ -748,7 +748,8 @@
     "https://www.summitpost.org/mount-andromeda/150407",
     "https://www.mountainproject.com/area/119355727/mount-andromeda?print=1"
    ],
-   "offen": "In keiner gelesenen Seite als Route beschrieben, auch der Bericht im AAJ 1937 über die Saison 1936 erwähnt den Berg nicht. Linie, Gelände und Schwierigkeit geschätzt. Das alte Jahr 1936 ist nicht belegt."
+   "offen": "In keiner gelesenen Seite als Route beschrieben, auch der Bericht im AAJ 1937 über die Saison 1936 erwähnt den Berg nicht. Linie, Gelände und Schwierigkeit geschätzt. Das alte Jahr 1936 ist nicht belegt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ANDROMEDA_PHOTO_FINISH",
@@ -1944,11 +1945,11 @@
    "name": "North East Face Practice Gullies",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1960,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "III, Schnee 40 bis 45 Grad",
    "grad_uiaa": null,
    "wert_fels": 0,
@@ -2043,7 +2044,8 @@
     "https://www.summitpost.org/mount-andromeda/150407"
    ],
    "offen": "Drei kurze Rinnen, endet am Grat unter dem Gipfel. Punkte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ANDROMEDA_OSTGRAT",

@@ -563,7 +563,7 @@
    "name": "Sacred Ground",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1982,
    "erstbegeher": [
     "Jay Smith"
    ],
@@ -689,7 +689,7 @@
     "Sacred Ground Castleton Tower 5.12 Jay Smith first ascent"
    ],
    "vor_1963": false,
-   "jahr_genau": "belegt"
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CASTLETON_TOWER_IVORY_TOWER",
@@ -830,7 +830,7 @@
    "name": "Black Sun",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1979,
    "erstbegeher": [
     "Ed Webster",
     "Hopkins",
@@ -959,7 +959,7 @@
     "mountainproject Black Sun 5.10 Castleton Tower trad 4 pitches"
    ],
    "vor_1963": false,
-   "jahr_genau": "belegt"
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CASTLETON_TOWER_BURNING_INSIDE",
@@ -1237,7 +1237,7 @@
    "name": "Hollowpoint",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1982,
    "erstbegeher": [
     "Jay Smith",
     "Paul Teare"
@@ -1317,7 +1317,8 @@
     "Hollowpoint 5.11d Castleton Tower Jay Smith Paul Teare"
    ],
    "vor_1963": false,
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CASTLETON_TOWER_THE_ARROWHEAD",
@@ -1539,7 +1540,7 @@
    "name": "Abstieg, Abseilen über die Nordwand",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1961,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1687,7 +1688,8 @@
    "gesucht": [
     "Castleton North Chimney trip report rappel North Face 70m rope base"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

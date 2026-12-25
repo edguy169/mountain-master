@@ -86,7 +86,7 @@
    "name": "Valea Rea und Viștea Mare",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -227,14 +227,15 @@
     "Valea Rea Moldoveanu cel mai scurt traseu istorie prima dată urcat ciobani geografi Viștea Mare an",
     "Moldoveanu prima ascensiune 1877 Vârful Moldoveanu 2544 istorie prima urcare cunoscută"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOLDOVEANU_FAGARAS_MAIN_RIDGE_VIA_VISTEA_MARE",
    "name": "Hauptkamm der Făgăraș über die Viștea Mare",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -366,14 +367,15 @@
     "prima traversare integrală creasta Făgărașului istorie an turiști SKV Moldoveanu Viștea Mare",
     "Moldoveanu prima ascensiune 1877 Vârful Moldoveanu 2544 istorie prima urcare cunoscută"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOLDOVEANU_GALBENA_RIDGE_VALEA_REA_CIRCUIT",
    "name": "Galbena-Kamm aus dem Valea Rea",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -534,14 +536,15 @@
     "Caldarea Galbena Stâna lui Burnei Vârful Galbena Moldoveanu traseu Izvorul Roșu istorie marcaj",
     "Moldoveanu prima ascensiune 1877 Vârful Moldoveanu 2544 istorie prima urcare cunoscută"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOLDOVEANU_LEICHTESTER_WEG",
    "name": "Leichtester Weg durch das Valea Rea",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -679,15 +682,16 @@
    "gesucht": [
     "Valea Rea Moldoveanu cel mai scurt traseu istorie prima dată urcat ciobani geografi Viștea Mare an"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_MOLDOVEANU_VALEA_REA_VISTEA_MARE_ROUTE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MOLDOVEANU_VALEA_REA_VISTEA_MARE_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOLDOVEANU_ABSTIEG",
    "name": "Abstieg durch das Valea Rea",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -825,8 +829,9 @@
    "gesucht": [
     "Valea Rea Portița Viștei Vârful Moldoveanu traseu Stâna Burnei Valea Rea durata bandă"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_MOLDOVEANU_VALEA_REA_VISTEA_MARE_ROUTE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MOLDOVEANU_VALEA_REA_VISTEA_MARE_ROUTE",
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_fehlend": "Die weiteren langen Zustiege (Valea Viștei von Victoria, Sâmbăta, Muntele Scărișoara, Picuiata) sind Wanderwege und nicht einzeln eingetragen."

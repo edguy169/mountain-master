@@ -556,7 +556,7 @@
    "name": "Kat Walk und Rinne zum Higher Cathedral Rock",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1954,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -701,7 +701,9 @@
     "https://summitpost.org/cathedral-rocks-spires/climbers-log/151611/d-5754"
    ],
    "offen": "Lage der Linie geschätzt, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Leichteste Route und üblicher Abstieg, Verlauf und Grad geschätzt. Steht nicht in daten/routen.json. Die schwerste Stelle (3) setzt das Programm auf das steilste Kletterfeld des Wegs.",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt",
+   "vor_1963": true
   }
  ]
 }

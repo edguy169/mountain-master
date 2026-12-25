@@ -970,7 +970,7 @@
    "name": "Westwand, Route Theytaz",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1895,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1098,7 +1098,8 @@
     "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/weisshorn-vs-2191/alpinism/",
     "Abruf https://www.ukhillwalking.com/forums/expedition+alpine/west_face_of_the_weisshorn-751060"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_WEISSHORN_SOUTHEAST_FACE",

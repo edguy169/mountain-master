@@ -428,7 +428,7 @@
    "name": "Abstieg über die Südostrinne",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1929,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -550,14 +550,15 @@
    ],
    "offen": "Rückweg. Wegpunkte in Aufstiegsrichtung. Ohne Schnee lässt sich die Rinne auch abklettern (III). Höhen geschätzt.",
    "gesucht": [],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_POINT_JOHN_SUEDWESTWAND",
    "name": "Südwestwand (frei 2004)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1975,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -688,7 +689,8 @@
    ],
    "offen": "März 2004 erstmals frei durch Felix Berg und Charles Kamau. Die Route endet am Südwestgrat, der letzte Gratabschnitt und die Höhen sind geschätzt.",
    "gesucht": [],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_fehlend": "Point-John-Couloir (Eis) ist nur dem Namen nach gefunden und fehlt. Gipfellage nach Höhenraster etwas nordöstlich der Koordinate in massivliste.json."

@@ -1798,7 +1798,7 @@
    "name": "Leichtester Weg, Westgrat",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1954,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2007,15 +2007,16 @@
     "Abruf https://www.alpineinstitute.com/?p=108233",
     "Treffer https://www.mountainproject.com/v/mt-hunter-west-ridge-via-northwest-basin/106218978"
    ],
-   "vor_1963": false,
-   "gleich_wie": "ROUTE_MOUNT_HUNTER_WEST_RIDGE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MOUNT_HUNTER_WEST_RIDGE",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_MOUNT_HUNTER_ABSTIEG",
    "name": "Üblicher Abstieg, Westgrat abseilend und gehend",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1954,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2224,8 +2225,9 @@
     "Abruf https://www.mountainproject.com/route/110633362/deprivation",
     "Abruf https://www.mountainproject.com/route/108486270/the-moonflower-buttress-biblerklewin"
    ],
-   "vor_1963": false,
-   "gleich_wie": "ROUTE_MOUNT_HUNTER_WEST_RIDGE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MOUNT_HUNTER_WEST_RIDGE",
+   "jahr_genau": "belegt"
   }
  ]
 }

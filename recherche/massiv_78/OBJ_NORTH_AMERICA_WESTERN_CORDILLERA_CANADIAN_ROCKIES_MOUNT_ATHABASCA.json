@@ -866,11 +866,11 @@
    "name": "Über den AA-Sattel",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1930,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "II",
    "grad_uiaa": "I",
    "wert_fels": 1,
@@ -1105,18 +1105,19 @@
     "https://en.wikipedia.org/wiki/Mount_Athabasca"
    ],
    "offen": "Erstbegeher unbekannt. Kurz vor dem höchsten Punkt geht es ein Stück runter. Linie nach der Beschreibung geschätzt.",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ATHABASCA_BYPASS",
    "name": "Bypass",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1957,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "III, 5.5, WI3",
    "grad_uiaa": "IV",
    "wert_fels": 4,
@@ -1325,18 +1326,19 @@
    "quellen": [
     "https://www.mountainproject.com/route/113317105/bypass"
    ],
-   "offen": "Erstbegeher und Jahr unbekannt. Welche Rinne unten genommen wird, ist frei. Linie geschätzt."
+   "offen": "Erstbegeher und Jahr unbekannt. Welche Rinne unten genommen wird, ist frei. Linie geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ATHABASCA_HOURGLASS",
    "name": "Nordwand, The Hourglass",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1957,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "III, AI3-4",
    "grad_uiaa": null,
    "wert_fels": 1,
@@ -1500,18 +1502,19 @@
     "https://www.mountainproject.com/route/119256084/the-hourglass",
     "https://en.wikipedia.org/wiki/Mount_Athabasca"
    ],
-   "offen": "Erstbegeher und Jahr unbekannt. Linie geschätzt, rechte Seite der Nordwand."
+   "offen": "Erstbegeher und Jahr unbekannt. Linie geschätzt, rechte Seite der Nordwand.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ATHABASCA_NORDWAND_VARIANTE",
    "name": "Nordwand, linker Ausstieg",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1957,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "III, WI4 M4",
    "grad_uiaa": null,
    "wert_fels": 5,
@@ -1720,14 +1723,15 @@
    "quellen": [
     "https://www.mountainproject.com/route/111661981/north-face-var"
    ],
-   "offen": "Bildet sich nur manchmal. Erstbegeher unsicher. Linie geschätzt."
+   "offen": "Bildet sich nur manchmal. Erstbegeher unsicher. Linie geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ATHABASCA_NORDWAND_CARMAN",
    "name": "Nordwand, Route Carman, Chouinard, Plenier",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": "Peter T. Carman, Yvon Chouinard, Francois Plenier",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1917,7 +1921,8 @@
    "quellen": [
     "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-rockies-mount-athabaska/"
    ],
-   "offen": "Begangen in einem August, veröffentlicht 1971, das Jahr steht nicht dabei. Ohne Stufenschlagen geklettert. Grad unbekannt, Linie und Schwierigkeit geschätzt."
+   "offen": "Begangen in einem August, veröffentlicht 1971, das Jahr steht nicht dabei. Ohne Stufenschlagen geklettert. Grad unbekannt, Linie und Schwierigkeit geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ATHABASCA_SLAWINSKI_TAKEDA",
@@ -2145,7 +2150,7 @@
    "name": "Westpfeiler, The Abdominal Drain",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2013,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2246,7 +2251,8 @@
     "https://gripped.com/?p=32435"
    ],
    "offen": "Nur Name und Grad belegt. Endet oben auf dem Pfeiler am Nordwestgrat, nicht auf dem höchsten Punkt. Lage am Pfeiler und Abschnitte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ATHABASCA_EAST_CHIMNEY",
@@ -2362,7 +2368,7 @@
    "name": "Westpfeiler, Tourist Trap Chimney",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2013,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2461,7 +2467,8 @@
     "https://publications.americanalpineclub.org/articles/13201215538.pdf"
    ],
    "offen": "Laut AAJ von Hamill eröffnet, Jahr und voller Name nicht genannt. Möglicherweise dieselbe Linie wie der East Chimney. Endet oben auf dem Pfeiler am Nordwestgrat, nicht auf dem höchsten Punkt. Lage am Pfeiler und Abschnitte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ATHABASCA_LEICHTESTER_WEG",

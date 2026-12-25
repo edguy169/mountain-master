@@ -924,7 +924,7 @@
    "name": "Hammad's Way",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1952,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1244,7 +1244,7 @@
     "Jebel Rum Hammad Abstieg Großer Siq Traverse Bohrhaken Beduinenweg Tourenbericht",
     "Wadi Rum Bedouin routes Jebel Rum hunters ibex generations Hammad's route grandfather before 1950 Tony Howard history"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte_recherche": [
     {
      "name": "Einstieg über Wadi Shellali",
@@ -1443,14 +1443,15 @@
      "alle_tage": null,
      "quelle": "https://www.summitpost.org/hammad-route/475462"
     }
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_JEBEL_RUM_EL_THALAMIYYA",
    "name": "El Thalamiyya",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1984,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1649,7 +1650,7 @@
     "Thalamiyya Jebel Rum Beduinenroute Schlucht Kletterbericht Gipfel",
     "Al Thalamiyya Jebel Rum east face ravine climb terraces domes report"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "wegpunkte_recherche": [
     {
      "name": "Fuß der Thalamiyya-Schlucht",
@@ -1729,14 +1730,15 @@
      "alle_tage": null,
      "quelle": "https://www.wadirumtrail.org/classic-bedouin-climbs"
     }
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_JEBEL_RUM_RIJM_ASSAF",
    "name": "Rijm Assaf",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1952,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1976,7 +1978,7 @@
     "Rijm Assaf Jebel Rum ascent report cairn overhang Bedouin guide ridge slabs",
     "Rijm Assaf Jebel Rum Wadi Shelaali Aufstieg Überhang Steinhaufen Grat"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte_recherche": [
     {
      "name": "Eingang zum Wadi Shellali",
@@ -2111,14 +2113,15 @@
      "alle_tage": null,
      "quelle": "https://sterling-adventures.co.uk/2012/11/29/in-the-footsteps-of-the-bedouin"
     }
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_JEBEL_RUM_EYE_OF_RUM_HISTORICAL_FOREIGN_NAME_EYE_OF_ALLAH",
    "name": "Eye of Rum (früher Eye of Allah)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1984,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2386,7 +2389,7 @@
     "Eye of Allah Jebel Rum trip report chimney Great Siq mushroom cave pitches",
     "Jebel Rum Eye of Allah Beduinenweg Auge Kamin Siq Seillängen Bericht"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "endet_unter_gipfel": true,
    "wegpunkte_recherche": [
     {
@@ -2563,7 +2566,8 @@
      "alle_tage": null,
      "quelle": "https://www.summitpost.org/eye-of-allah/477822"
     }
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_JEBEL_RUM_GOLDFINGER",
@@ -10736,7 +10740,7 @@
    "name": "Abstieg über Hammad's Way mit Abseilen",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1952,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -11018,7 +11022,7 @@
     "Jebel Rum Hammad Abstieg Großer Siq Traverse Bohrhaken Beduinenweg Tourenbericht",
     "Wadi Rum Bedouin routes Jebel Rum hunters ibex generations Hammad's route grandfather before 1950 Tony Howard history"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte_recherche": [
     {
      "name": "Einstieg über Wadi Shellali",
@@ -11261,7 +11265,8 @@
      "alle_tage": null,
      "quelle": "https://climbing7.com/?p=41361"
     }
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   }
  ]
 }

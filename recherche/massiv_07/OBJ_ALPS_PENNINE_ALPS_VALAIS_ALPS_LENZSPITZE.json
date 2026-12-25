@@ -449,7 +449,7 @@
    "name": "Leichtester Weg: Südgrat von der Domhütte",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1888,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -553,15 +553,16 @@
     "Abruf https://en.wikipedia.org/wiki/Lenzspitze",
     "Abruf https://summitpost.org/lenzspitze/150653"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_LENZSPITZE_SOUTH_RIDGE_FROM_DOMH_TTE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_LENZSPITZE_SOUTH_RIDGE_FROM_DOMH_TTE",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_LENZSPITZE_ABSTIEG",
    "name": "Üblicher Abstieg: Südgrat zur Domhütte",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1888,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -665,8 +666,9 @@
     "Abruf https://en.wikipedia.org/wiki/Lenzspitze",
     "Abruf https://summitpost.org/lenzspitze/150653"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_LENZSPITZE_SOUTH_RIDGE_FROM_DOMH_TTE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_LENZSPITZE_SOUTH_RIDGE_FROM_DOMH_TTE",
+   "jahr_genau": "belegt"
   }
  ]
 }

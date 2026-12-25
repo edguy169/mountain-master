@@ -903,9 +903,9 @@
    "name": "Corredor de Esparrets",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1872,
    "erstbegeher": "unbekannt",
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "45 Grad im Mittel, bis 50, 700 m, davon 350 m Rinne",
@@ -1011,7 +1011,8 @@
    "quellen": [
     "https://pakocrestas.wordpress.com/2020/02/02/monte-perdido-3-335-metros-pared-norte-resenas-de-escalada-en-hielo-nieve-y-mixto/"
    ],
-   "offen": "Neu gegenüber der Liste. Jahr und Erstbegeher fanden sich nicht. Wegen der Ostlage früh sehr gefährdet. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt."
+   "offen": "Neu gegenüber der Liste. Jahr und Erstbegeher fanden sich nicht. Wegen der Ostlage früh sehr gefährdet. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_MONTE_PERDIDO_LEICHTESTER_WEG",

@@ -985,7 +985,7 @@
    "name": "Leichtester Weg: Nordwand",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1979,
    "erstbegeher": "Siehe Erstbesteigung",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1130,8 +1130,9 @@
    "gesucht": [
     "Seite geöffnet https://explorersweb.com/?p=80495 (Übersicht)"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_SALASUNGO_NORTH_FACE"
+   "vor_1963": false,
+   "gleich_wie": "ROUTE_SALASUNGO_NORTH_FACE",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_SALASUNGO_ABSTIEG",

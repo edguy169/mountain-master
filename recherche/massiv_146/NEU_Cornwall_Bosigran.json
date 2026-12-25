@@ -1138,7 +1138,7 @@
    "name": "Leichtester Weg (Fußweg zur Oberkante)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1902,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1195,15 +1195,16 @@
    ],
    "offen": "Verlauf und Höhen geschätzt.",
    "gesucht": [],
-   "vor_1963": null,
-   "endet_unter_gipfel": false
+   "vor_1963": true,
+   "endet_unter_gipfel": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_BOSIGRAN_ABSTIEG",
    "name": "Abstieg auf dem Fußweg",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1902,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1260,9 +1261,10 @@
    ],
    "offen": "Verlauf und Höhen geschätzt.",
    "gesucht": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "endet_unter_gipfel": false,
-   "gleich_wie": "MM_NEU_BOSIGRAN_LEICHTESTER_WEG"
+   "gleich_wie": "MM_NEU_BOSIGRAN_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

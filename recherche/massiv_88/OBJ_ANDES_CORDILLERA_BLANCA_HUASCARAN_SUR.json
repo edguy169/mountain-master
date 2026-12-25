@@ -550,9 +550,9 @@
    "name": "Abstieg über die Garganta",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1932,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "wie Aufstieg, mit Abseilstelle",
@@ -782,7 +782,8 @@
    "gesucht": [
     "Huascarán Garganta normal route camp 1 camp 2 altitude description"
    ],
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_HUASCAR_N_SUR_NORTHEAST_SPANISH_RIDGE",

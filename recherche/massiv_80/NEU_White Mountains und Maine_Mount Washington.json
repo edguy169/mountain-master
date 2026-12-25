@@ -32,11 +32,11 @@
    "name": "South Gully",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1928,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": null,
    "grad_uiaa": null,
    "wert_fels": 0,
@@ -112,7 +112,8 @@
     "https://en.wikipedia.org/wiki/Huntington_Ravine"
    ],
    "offen": "Südlichste Rinne. Jahr, Erstbegeher und Grad nicht gelesen. Linie auf der Karte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_WASHINGTON_ODELL_GULLY",
@@ -228,11 +229,11 @@
    "name": "Pinnacle Gully",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1928,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "WI3",
    "grad_uiaa": null,
    "wert_fels": 0,
@@ -331,7 +332,8 @@
     "https://publications.americanalpineclub.org/articles/12197013902"
    ],
    "offen": "Jahr und Erstbegeher nicht gelesen, trotz drei Suchen. Linie auf der Karte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_WASHINGTON_CENTRAL_GULLY",
@@ -447,11 +449,11 @@
    "name": "Diagonal Gully",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1928,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": null,
    "grad_uiaa": null,
    "wert_fels": 0,
@@ -524,18 +526,19 @@
     "https://en.wikipedia.org/wiki/Huntington_Ravine"
    ],
    "offen": "Wird oft zum Abstieg genutzt. Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_WASHINGTON_YALE_GULLY",
    "name": "Yale Gully",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1928,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "Grade II",
    "grad_uiaa": null,
    "wert_fels": 0,
@@ -634,7 +637,8 @@
     "https://summitpost.org/yale-gully-hungtington-ravine/156672"
    ],
    "offen": "Erstbegeher laut Seite unbekannt. Linie auf der Karte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_WASHINGTON_DAMNATION_GULLY",
@@ -797,11 +801,11 @@
    "name": "North Gully",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1928,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "WI3",
    "grad_uiaa": null,
    "wert_fels": 2,
@@ -898,7 +902,8 @@
     "https://summitpost.org/north-gully-huntington-ravine/156666"
    ],
    "offen": "Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_WASHINGTON_HENDERSON_RIDGE",
@@ -1302,11 +1307,11 @@
    "name": "Pinnacle Direct",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1927,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": null,
    "grad_uiaa": null,
    "wert_fels": 6,
@@ -1376,7 +1381,8 @@
     "https://www.mountainproject.com/route/106601602/pinnacle-direct-rock-climb"
    ],
    "offen": "Direkte Variante, 4 Seillängen. Jahr, Erstbegeher und Grad nicht gelesen. Linie auf der Karte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_WASHINGTON_RESISTANCE",
@@ -1466,11 +1472,11 @@
    "name": "Damnation Buttress",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1928,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "5.6 WI3- M3-",
    "grad_uiaa": null,
    "wert_fels": 5,
@@ -1564,18 +1570,19 @@
     "https://www.mountainproject.com/area/105890655/huntington-ravine-winter-ice"
    ],
    "offen": "Felsband links der Damnation Gully, fünf Seillängen. Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_WASHINGTON_CLOUDWALKER",
    "name": "Cloudwalker",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1927,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "WI4- M4",
    "grad_uiaa": null,
    "wert_fels": 5,
@@ -1646,18 +1653,19 @@
     "https://www.mountainproject.com/area/105890655/huntington-ravine-winter-ice"
    ],
    "offen": "Zwei Seillängen, Lage geschätzt. Jahr und Erstbegeher nicht gelesen.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_WASHINGTON_LEICHTESTER_WEG",
    "name": "Leichtester Weg (Tuckerman Ravine Trail)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1642,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "Wanderweg",
    "grad_uiaa": null,
    "wert_fels": 1,
@@ -2004,18 +2012,19 @@
     "https://en.wikipedia.org/wiki/Huntington_Ravine"
    ],
    "offen": "Wanderweg vom Pinkham Notch durch die Tuckerman Ravine. Jahr nicht gelesen.",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_WASHINGTON_HUNTINGTON_RAVINE_TRAIL",
    "name": "Huntington Ravine Trail",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "Wanderweg",
    "grad_uiaa": null,
    "wert_fels": 1,
@@ -2247,18 +2256,19 @@
     "https://en.wikipedia.org/wiki/Huntington_Ravine"
    ],
    "offen": "Steiler Wanderweg durch die Huntington Ravine, oben bis zum Alpine Garden aus der Karte, das letzte Stück zum Gipfel ist gerade gezogen.",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_WASHINGTON_ABSTIEG",
    "name": "Abstieg über den Lion Head Trail",
    "art": "ABSTIEG",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1642,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "Wanderweg",
    "grad_uiaa": null,
    "wert_fels": 1,
@@ -2445,7 +2455,8 @@
    ],
    "offen": "Es geht runter. Üblicher Abstieg aus den Rinnen.",
    "verlauf": "gelaende",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

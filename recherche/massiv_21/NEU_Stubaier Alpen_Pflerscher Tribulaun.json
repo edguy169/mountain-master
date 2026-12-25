@@ -234,7 +234,7 @@
    "name": "Üblicher Abstieg über den Normalweg zur Tribulaunhütte",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1874,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -406,8 +406,9 @@
    "gesucht": [
     "Pflerscher Tribulaun Normalweg Sandesjoch Verlauf Rinne Band Kletterstellen Tourenbericht"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_PFLERSCHER_TRIBULAUN_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_PFLERSCHER_TRIBULAUN_LEICHTESTER_WEG",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_PFLERSCHER_TRIBULAUN_NORDWESTWAND_1945",

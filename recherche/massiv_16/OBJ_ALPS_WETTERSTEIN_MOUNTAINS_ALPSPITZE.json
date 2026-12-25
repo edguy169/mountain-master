@@ -292,7 +292,7 @@
    "name": "Alpspitz-Ferrata durch die Nordwand",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1975,
    "erstbegeher": "Klettersteig, Erbauer nicht gefunden",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -462,7 +462,8 @@
     "Alpspitze Nordwand Kletterrouten Erstbegehung Wetterstein Alpspitze",
     "Alpspitze Erstbesteigung Ostgrat Normalweg Alpspitz-Ferrata Schöngänge"
    ],
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_ALPSPITZE_NORTH_FACE_INNOVATION_1999",
@@ -1678,7 +1679,7 @@
    "name": "Üblicher Abstieg über Ostgrat und Nordwandsteig",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1825,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1895,9 +1896,10 @@
     "Alpspitze Nordwand Kletterrouten Erstbegehung Wetterstein Alpspitze",
     "Alpspitze Erstbesteigung Ostgrat Normalweg Alpspitz-Ferrata Schöngänge"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "verlauf": "gelaende",
-   "gleich_wie": "ROUTE_ALPSPITZE_OSTGRAT_NORMAL_ALPINE_ROUTE"
+   "gleich_wie": "ROUTE_ALPSPITZE_OSTGRAT_NORMAL_ALPINE_ROUTE",
+   "jahr_genau": "wahrscheinlich"
   }
  ]
 }

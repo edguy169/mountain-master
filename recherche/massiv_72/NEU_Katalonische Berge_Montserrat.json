@@ -476,8 +476,8 @@
    "name": "Paret de Diables, Sánchez-Martínez",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1970,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -487,7 +487,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
-   "vor_1963": null,
+   "vor_1963": false,
    "wegpunkte": [
     {
      "name": "Einstieg unter der Paret de Diables",
@@ -765,8 +765,8 @@
    "name": "Paret de l'Aeri, Easy Rider",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1970,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -776,7 +776,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
-   "vor_1963": null,
+   "vor_1963": false,
    "wegpunkte": [
     {
      "name": "Einstieg am Ende der Canal de l'Aeri",
@@ -875,8 +875,8 @@
    "name": "Leichtester Weg (Wanderweg von Sant Joan auf den Sant Jeroni)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1935,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -886,7 +886,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "flanke",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Bergstation Sant Joan",
@@ -1007,8 +1007,8 @@
    "name": "Üblicher Abstieg (Wanderweg zurück nach Sant Joan)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1935,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1018,7 +1018,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "flanke",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Bergstation Sant Joan",

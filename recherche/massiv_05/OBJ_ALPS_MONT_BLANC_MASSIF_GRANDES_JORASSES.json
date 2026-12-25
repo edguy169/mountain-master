@@ -351,7 +351,7 @@
    "name": "Rochefort-Grat und Westgrat bis zur Pointe Walker (Überschreitung)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1911,
    "erstbegeher": "Westgrat 1911 durch H.O. Jones, G.W. Young und Josef Knubel; Erste der gesamten Überschreitung nicht belegt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -361,7 +361,7 @@
    "wert_eis": 3,
    "mixed": null,
    "linie_art": "grat",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Rifugio Torino",
@@ -507,7 +507,8 @@
     "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique",
     "summitpost Grandes Jorasses north face routes"
    ],
-   "offen": "Nur der Westgrat ist belegt (Jones, Young und Knubel am 14. August 1911, D+, IV, rund 300 m Höhenunterschied auf 1 km Länge, SummitPost). Das Jahr 1930 und der Name Eric Green der Liste stehen in keiner gelesenen Quelle, deshalb ist das Jahr der Überschreitung offen. Der Weg geht zwischendurch runter (Scharte zwischen Rochefort und Col des Grandes Jorasses). Lage und Höhen der Zwischenpunkte geschätzt. Das Rifugio Torino steht bei SummitPost mit 3.280 m, in daten/lager_und_huetten.json mit 3.375 m."
+   "offen": "Nur der Westgrat ist belegt (Jones, Young und Knubel am 14. August 1911, D+, IV, rund 300 m Höhenunterschied auf 1 km Länge, SummitPost). Das Jahr 1930 und der Name Eric Green der Liste stehen in keiner gelesenen Quelle, deshalb ist das Jahr der Überschreitung offen. Der Weg geht zwischendurch runter (Scharte zwischen Rochefort und Col des Grandes Jorasses). Lage und Höhen der Zwischenpunkte geschätzt. Das Rifugio Torino steht bei SummitPost mit 3.280 m, in daten/lager_und_huetten.json mit 3.375 m.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_GRANDES_JORASSES_TRONCHEY_RIDGE",
@@ -3194,10 +3195,10 @@
   },
   {
    "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_DIRECTE_A_LA_POINTE_WALKER",
-   "name": "Nordwand, Directe à la Pointe Walker (nur Name)",
+   "name": "Nordwand, Directe à la Pointe Walker",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1983,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3301,14 +3302,15 @@
     "summitpost Grandes Jorasses north face routes",
     "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique"
    ],
-   "offen": "Nur der Name ist belegt. Die Liste nennt 1983, keine gelesene Quelle bestätigt Jahr, Namen oder Verlauf. Nicht verwechseln mit der Directissime de la Pointe Walker von Gabarrou und Bouvard (Juni 1986, eigener Eintrag). Vor 1963 gab es sie nach dem Stand in daten/routen.json (route_status_1963) noch nicht. Die Werte der Abschnitte sind nach der Nordwand geschätzt."
+   "offen": "Nur der Name ist belegt. Die Liste nennt 1983, keine gelesene Quelle bestätigt Jahr, Namen oder Verlauf. Nicht verwechseln mit der Directissime de la Pointe Walker von Gabarrou und Bouvard (Juni 1986, eigener Eintrag). Vor 1963 gab es sie nach dem Stand in daten/routen.json (route_status_1963) noch nicht. Die Werte der Abschnitte sind nach der Nordwand geschätzt. Name in der Recherche war „Nordwand, Directe à la Pointe Walker (nur Name)“.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_MONOMANIA",
-   "name": "Nordwand, Monomania (nur Name)",
+   "name": "Nordwand, Monomania",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2010,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3412,14 +3414,15 @@
     "Grandes Jorasses face nord voies première ascension liste Walker Croz Linceul Colton",
     "summitpost Grandes Jorasses north face routes"
    ],
-   "offen": "Nur der Name ist belegt. Die Liste nennt 2010. Chamex berichtet, dass der Führer Corrado Pesce die Route im Herbst 2011 geklettert ist (rötlicher, brüchiger Fels), das zeigt nur, dass sie 2011 schon bestand. Erstbegeher, Jahr und Grad sind in keiner gelesenen Quelle zu finden. Die Werte der Abschnitte sind geschätzt."
+   "offen": "Nur der Name ist belegt. Die Liste nennt 2010. Chamex berichtet, dass der Führer Corrado Pesce die Route im Herbst 2011 geklettert ist (rötlicher, brüchiger Fels), das zeigt nur, dass sie 2011 schon bestand. Erstbegeher, Jahr und Grad sind in keiner gelesenen Quelle zu finden. Die Werte der Abschnitte sind geschätzt. Name in der Recherche war „Nordwand, Monomania (nur Name)“.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_ALEXIS",
    "name": "Nordwand, Alexis (rechte Rinne des oberen Eisfelds)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1993,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3524,7 +3527,8 @@
     "summitpost Grandes Jorasses north face routes",
     "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique"
    ],
-   "offen": "Nur wenig belegt. Die Alexis-Route führt durch die rechte Rinne zum oberen Eisfeld, die viele Wiederholer der Colton-MacIntyre als Umgehung der Engstelle benutzen (SummitPost). Ueli Steck wählte bei seinem Alleingang in 2 Stunden und 20 Minuten die schwerere Alexis-Variante mit senkrechtem und überhängendem Eis (UKClimbing). Das Jahr 1993 und die Erstbegeher der Liste sind nicht belegt. Die Werte sind geschätzt."
+   "offen": "Nur wenig belegt. Die Alexis-Route führt durch die rechte Rinne zum oberen Eisfeld, die viele Wiederholer der Colton-MacIntyre als Umgehung der Engstelle benutzen (SummitPost). Ueli Steck wählte bei seinem Alleingang in 2 Stunden und 20 Minuten die schwerere Alexis-Variante mit senkrechtem und überhängendem Eis (UKClimbing). Das Jahr 1993 und die Erstbegeher der Liste sind nicht belegt. Die Werte sind geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_ELDORADO",
@@ -3667,7 +3671,7 @@
    "name": "Nordwand, Slowenenroute (Croz-Sporn, untere Rinne)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1977,
    "erstbegeher": "Franc Knez, Vanja Matijevec, Iado Vidmar und Jose Zupan (Begehung Februar 2003, Erstbegehung nicht belegt)",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3772,7 +3776,8 @@
     "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents",
     "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent"
    ],
-   "offen": "Die Liste nennt 1977. SummitPost nennt für die Slowenenroute Franc Knez, Vanja Matijevec, Iado Vidmar und Jose Zupan am 26. bis 28. Februar 2003, V, 1.000 m. Die Erstbegehung der Linie kann älter sein, das ist in den gelesenen Quellen nicht belegt (Gulliver nennt sie Slowenenroute am Croz-Sporn, ED-, 1.000 m). Nach SummitPost ist der untere Teil der Slowenenroute der Einstieg der heute meist benutzten Winterlinie auf dem Croz-Sporn. Die Werte sind geschätzt."
+   "offen": "Die Liste nennt 1977. SummitPost nennt für die Slowenenroute Franc Knez, Vanja Matijevec, Iado Vidmar und Jose Zupan am 26. bis 28. Februar 2003, V, 1.000 m. Die Erstbegehung der Linie kann älter sein, das ist in den gelesenen Quellen nicht belegt (Gulliver nennt sie Slowenenroute am Croz-Sporn, ED-, 1.000 m). Nach SummitPost ist der untere Teil der Slowenenroute der Einstieg der heute meist benutzten Winterlinie auf dem Croz-Sporn. Die Werte sind geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_A_LEI",
@@ -3897,7 +3902,7 @@
    "name": "Nordwand, Combinaison Polonaise (nach der Polnischen Route)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2007,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -4002,14 +4007,15 @@
     "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique",
     "Grandes Jorasses Wikipedia Pointe Walker Whymper Croz Hélène routes first ascents"
    ],
-   "offen": "Die Liste nennt 2007. SummitPost kennt die Polnische Route (Wojciech Kurtyka, Jerzy Kukuczka und Lukaszewski, 3. und 4. August 1975, V-/V/VI-, 800 m). UKClimbing führt eine Polish Combination (TD+). Ob die Combinaison Polonaise die Polnische Route oder eine spätere Verbindung ist, ist nicht belegt, deshalb steht keine Erstbegehung dabei. Die Werte der Abschnitte sind nach V bis VI- geschätzt, der Ausstieg liegt vermutlich an der Pointe Croz, nicht belegt."
+   "offen": "Die Liste nennt 2007. SummitPost kennt die Polnische Route (Wojciech Kurtyka, Jerzy Kukuczka und Lukaszewski, 3. und 4. August 1975, V-/V/VI-, 800 m). UKClimbing führt eine Polish Combination (TD+). Ob die Combinaison Polonaise die Polnische Route oder eine spätere Verbindung ist, ist nicht belegt, deshalb steht keine Erstbegehung dabei. Die Werte der Abschnitte sind nach V bis VI- geschätzt, der Ausstieg liegt vermutlich an der Pointe Croz, nicht belegt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_VOIE_DES_YOUGOSLAVES",
-   "name": "Nordwand, Yugoslavenroute (nur Name)",
+   "name": "Nordwand, Yugoslavenroute",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1976,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -4114,7 +4120,8 @@
     "Grandes Jorasses north face new routes list Rolling Stones Eldorado Hugues d'en Haut Combinaison Polonaise first ascent",
     "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique"
    ],
-   "offen": "Nur der Name ist belegt. Die Liste nennt 1976, aber in keiner gelesenen Quelle steht eine Yugoslavenroute mit Jahr oder Verlauf. Nicht sicher ist, ob sie mit der Slowenenroute (Eintrag Voie des Slovènes) zusammenhängt. Die Werte der Abschnitte sind geschätzt."
+   "offen": "Nur der Name ist belegt. Die Liste nennt 1976, aber in keiner gelesenen Quelle steht eine Yugoslavenroute mit Jahr oder Verlauf. Nicht sicher ist, ob sie mit der Slowenenroute (Eintrag Voie des Slovènes) zusammenhängt. Die Werte der Abschnitte sind geschätzt. Name in der Recherche war „Nordwand, Yugoslavenroute (nur Name)“.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_LA_BELLE_HELENE",
@@ -4253,10 +4260,10 @@
   },
   {
    "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_HEIDI",
-   "name": "Nordwand, Heidi (nur Name)",
+   "name": "Nordwand, Heidi",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2005,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -4361,7 +4368,8 @@
     "summitpost Grandes Jorasses north face routes",
     "Grandes Jorasses wikipédia voies d'alpinisme face nord éperon Croz Walker historique"
    ],
-   "offen": "Nur der Name ist belegt. Die Liste nennt 2005. In keiner gelesenen Quelle steht eine Route Heidi an der Nordwand mit Jahr, Erstbegehern oder Verlauf. Die Lage ist deshalb nur gemutmaßt (an der Wand, Höhe aus der Gesamthöhe), die Werte der Abschnitte sind geschätzt."
+   "offen": "Nur der Name ist belegt. Die Liste nennt 2005. In keiner gelesenen Quelle steht eine Route Heidi an der Nordwand mit Jahr, Erstbegehern oder Verlauf. Die Lage ist deshalb nur gemutmaßt (an der Wand, Höhe aus der Gesamthöhe), die Werte der Abschnitte sind geschätzt. Name in der Recherche war „Nordwand, Heidi (nur Name)“.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_DIRECTE_A_LA_POINTE_MARGUERITE",

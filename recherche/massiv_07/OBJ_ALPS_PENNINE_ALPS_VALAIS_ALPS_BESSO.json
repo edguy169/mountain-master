@@ -359,7 +359,7 @@
    "name": "Nordwestcouloir",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1865,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -439,14 +439,15 @@
     "Abruf https://www.summitpost.org/mountain/rock/152121/besso.html",
     "Abruf https://en.wikipedia.org/wiki/Besso_(mountain)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_BESSO_NORTHWEST_PILLAR",
    "name": "Nordwestpfeiler",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1906,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -526,14 +527,15 @@
     "Abruf https://www.summitpost.org/mountain/rock/152121/besso.html",
     "Abruf https://en.wikipedia.org/wiki/Besso_(mountain)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_BESSO_NORTH_NORTHWEST_RIDGE",
    "name": "Nordnordwestgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1882,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -613,14 +615,15 @@
     "Abruf https://www.summitpost.org/mountain/rock/152121/besso.html",
     "Abruf https://en.wikipedia.org/wiki/Besso_(mountain)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_BESSO_LEICHTESTER_WEG",
    "name": "Leichtester Weg: Südflanke und Südostgrat von der Cabane du Mountet",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1862,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -726,15 +729,16 @@
     "Abruf https://en.wikipedia.org/wiki/Besso_(mountain)",
     "Abruf https://www.summitpost.org/mountain/rock/152121/besso.html"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_BESSO_VOIE_DES_DAMES_SOUTH_FACE_AND_SOUTHEAST_RIDGE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_BESSO_VOIE_DES_DAMES_SOUTH_FACE_AND_SOUTHEAST_RIDGE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_BESSO_ABSTIEG",
    "name": "Üblicher Abstieg: Südostgrat und Südflanke zur Cabane du Mountet",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1862,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -840,8 +844,9 @@
     "Abruf https://en.wikipedia.org/wiki/Besso_(mountain)",
     "Abruf https://www.summitpost.org/mountain/rock/152121/besso.html"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_BESSO_VOIE_DES_DAMES_SOUTH_FACE_AND_SOUTHEAST_RIDGE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_BESSO_VOIE_DES_DAMES_SOUTH_FACE_AND_SOUTHEAST_RIDGE",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

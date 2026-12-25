@@ -130,7 +130,7 @@
    "name": "Obere Westwand (Normalweg)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1920,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -192,7 +192,8 @@
     "frankenjura.com Krottenseer Turm Chasin' the Trane Richard Holzberger Gedenkweg Westwand Route Neigung Erstbegehung",
     "thecrag Waldkopf Krottensee routes Action Directe first ascent Güllich other routes at Waldkopf"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KROTTENSEER_TURM_HOLZBERGER_GEDENKWEG",
@@ -270,7 +271,7 @@
    "name": "Südwestkante",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1982,
    "erstbegeher": [
     "Norbert Bätz"
    ],
@@ -333,7 +334,8 @@
     "frankenjura.com Krottenseer Turm Chasin' the Trane Richard Holzberger Gedenkweg Westwand Route Neigung Erstbegehung",
     "thecrag Waldkopf Krottensee routes Action Directe first ascent Güllich other routes at Waldkopf"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KROTTENSEER_TURM_WESTWAND",
@@ -630,7 +632,7 @@
    "name": "Abseilen vom Turm",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1920,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -693,7 +695,8 @@
     "frankenjura.com Krottenseer Turm Chasin' the Trane Richard Holzberger Gedenkweg Westwand Route Neigung Erstbegehung",
     "thecrag Waldkopf Krottensee routes Action Directe first ascent Güllich other routes at Waldkopf"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

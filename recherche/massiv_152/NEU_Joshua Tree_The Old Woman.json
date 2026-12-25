@@ -631,7 +631,7 @@
    "name": "Toe Jam",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1952,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -730,16 +730,17 @@
    "gesucht": [
     "Toe Jam Old Woman Joshua Tree 5.7 route description crack length descent"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "endet_unter_gipfel": true,
-   "gleich_wie": "MM_NEU_OLD_WOMAN_TOE_JAM"
+   "gleich_wie": "MM_NEU_OLD_WOMAN_TOE_JAM",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_OLD_WOMAN_ABSTIEG",
    "name": "Abseilen auf der Ostseite",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1952,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -818,7 +819,8 @@
    "gesucht": [
     "The Old Woman Joshua Tree descent rappel east side"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_orte": "",

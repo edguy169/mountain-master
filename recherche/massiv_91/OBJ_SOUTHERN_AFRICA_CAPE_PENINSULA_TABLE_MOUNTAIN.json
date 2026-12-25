@@ -263,7 +263,7 @@
    "name": "India Venster",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1920,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -473,9 +473,10 @@
     "India Venster route Table Mountain stages chains ledge traverse to plateau description",
     "Platteklip Gorge India Venster Kasteelspoort history"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "endet_unter_gipfel": true,
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_TABLE_MOUNTAIN_KASTEELSPOORT",

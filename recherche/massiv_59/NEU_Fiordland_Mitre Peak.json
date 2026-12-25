@@ -171,7 +171,7 @@
    "name": "South Face",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1971,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -267,14 +267,15 @@
    ],
    "offen": "Nur Name und Wandseite belegt. Grad, Jahr und Verlauf unbekannt, Linie und Werte geschätzt.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MITRE_PEAK_NORTH_FACE",
    "name": "North Face",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1971,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -370,14 +371,15 @@
    ],
    "offen": "Nur Name und Wandseite belegt. Grad, Jahr und Verlauf unbekannt, Linie und Werte geschätzt.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MITRE_PEAK_WEST_RIDGE",
    "name": "West Ridge",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1971,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -473,14 +475,15 @@
    ],
    "offen": "Nur Name und Lage belegt. Grad, Jahr und Verlauf unbekannt, Linie und Werte geschätzt.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MITRE_PEAK_ORIGINAL_TRAVERSE",
    "name": "Original Traverse",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1971,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -499,7 +502,8 @@
    "offen": "Nur der Name ist belegt, weder Seite noch Verlauf. Ob es diese Begehung vor 1963 gab, ist offen.",
    "vor_1963": false,
    "gesucht": [],
-   "ohne_linie": true
+   "ohne_linie": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MITRE_PEAK_LEICHTESTER_WEG",

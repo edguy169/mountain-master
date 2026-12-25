@@ -240,7 +240,7 @@
    "name": "Organ Pipes / Zustieg über den Grat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1871,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -341,7 +341,8 @@
     "Organ Pipes approach to Champagne Castle escarpment traverse hike Cathedral to Champagne Castle route",
     "Champagne Castle ridge scramble from Organ Pipes pass climbing route name history"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CHAMPAGNE_CASTLE_LEICHTESTER_WEG",
@@ -861,7 +862,7 @@
    "name": "Frontal Route",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1910,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1006,15 +1007,16 @@
    "gesucht": [
     "Champagne Castle Frontal Route C grade MCSA route description pitches"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CHAMPAGNE_CASTLE_SUEDOSTGRAT",
    "name": "South East Ridge",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1925,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1115,15 +1117,16 @@
     "\"Champagne Castle\" \"South East Ridge\" Monk's Cowl climbing guide KZN mountain club cathkin route descriptions",
     "Champagne Castle south east ridge E grade first ascent Drakensberg Cathkin area 3246 buttress climb"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CHAMPAGNE_CASTLE_SHIPS_PROW_PASS",
    "name": "Ship's Prow Pass",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1871,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1273,7 +1276,8 @@
     "Ship's Prow Pass Champagne Castle trip report boulder gully fork scramble top altitude",
     "drakensberghikes Ship's Prow Pass location decimal coordinates altitude"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_fehlend": "Nachbarzacken (Cathkin Peak, Monk's Cowl) sind eigene Berge und nicht enthalten."

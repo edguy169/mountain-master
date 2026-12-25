@@ -233,7 +233,7 @@
    "name": "Nordostarm des Ostgrates",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1921,
    "erstbegeher": null,
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
@@ -330,14 +330,15 @@
     "https://de.wikipedia.org/wiki/M%C3%B6nch_(Berg)"
    ],
    "offen": "Jahr und Erstbegeher fehlen in allen geöffneten Seiten (SAC-Archiv nennt nur Führerauflagen). Das Jahr 1930 der alten Liste stammt von dort und ist nicht belegt. Grad SAC AD, Führer ZS, de.wikipedia ZS mit III+ (3 bis 4 Stunden SAC, 4 bis 5 Stunden de.wikipedia). rang 4, frei true sind Annahmen für eine klassische Gratroute. SAC: 560 m Aufstieg und 120 m Abstieg, das passt zum Start an der Hütte. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie des Grats ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4110 m nach daten/massivliste.json (de.wikipedia 4110 m, SAC und SummitPost 4107 m, Höhengitter 4107 m), die Abweichung ist die alte Messung. vor_1963 offen, in vier Suchen fand sich weder Jahr noch Erstbegeher, SAC nennt die Route 'selten begangen'.",
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOENCH_NORTHEAST_RIDGE",
    "name": "Nordostgrat",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1921,
    "erstbegeher": null,
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
@@ -434,7 +435,8 @@
     "https://de.wikipedia.org/wiki/M%C3%B6nch_(Berg)"
    ],
    "offen": "Jahr und Erstbegeher fehlen in allen geöffneten Seiten (altes Jahr 1930 nicht belegt). Grad: SAC AD+ (4 bis 5 Stunden, 570 m und 120 m Abstieg), Führer ZS+, de.wikipedia ZS. wert_fels 4 ist eine Schätzung aus AD+, die Quellen nennen keinen UIAA-Wert. SummitPost nennt den Nordostgrat der Lauper-Route ab etwa 4030 m (SummitPost Lauper), das ist ein anderer Teil. rang 4 und frei true sind Annahmen. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie des Grats ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4110 m nach daten/massivliste.json (de.wikipedia 4110 m, SAC und SummitPost 4107 m, Höhengitter 4107 m), die Abweichung ist die alte Messung. vor_1963 offen, in vier Suchen fand sich weder Jahr noch Erstbegeher.",
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOENCH_SOUTHWEST_RIDGE",
@@ -1323,7 +1325,7 @@
    "name": "Nordwand, Siegrist-Steck (Mönchexpress)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2001,
    "erstbegeher": "Stephan Siegrist, Ueli Steck",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1442,7 +1444,8 @@
     "https://alpinist.com/?p=57780"
    ],
    "offen": "Das SAC-Archiv führt \"Nordwand, Route Siegrist-Steck (Mönchexpress)\" mit dem Grad AS (Führer 2010). Nacharbeit 3.2 hat mehrere Suchen gemacht (Mönchexpress, Siegrist, Steck, Mönch Nordwand) und keine Beschreibung gefunden. Alpinist 2004 (Steck) erzählt die Überschreitung von Eiger, Mönch und Jungfrau in 25 Stunden, der Mönch wurde dabei vom Eigerjoch her erreicht, es ist keine Nordwandroute. Jahr, Länge, Verlauf und Höhen stehen in keiner geöffneten Seite. Der Verlauf ist ein Platzhalter aus dem Grad. Nacharbeit 3.2 hat die Wegpunkte so gelegt, dass sie zum Gelände passen (vorher bis 290 m daneben), sie liegen östlich der Lauper-Route, weil dort sonst nichts liegt. Alle Wegpunkt-Koordinaten außer dem Gipfel sind geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MONCH_NORTH_FACE_RENSHAWWILKINSON",

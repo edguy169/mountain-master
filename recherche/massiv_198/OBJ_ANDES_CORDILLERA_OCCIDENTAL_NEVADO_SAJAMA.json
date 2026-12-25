@@ -1308,9 +1308,9 @@
    "name": "Westgletscher und Südwestgrat",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1971,
    "erstbegeher": "",
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "PD, bis 55 Grad",
@@ -1434,7 +1434,8 @@
     "https://summitpost.org/west-glacier-southwest-ridge-normal/157546",
     "https://americanalpineclub.org/publications/aaj/sajama-west-face-and-northwest-ridge-days-to-remember/"
    ],
-   "offen": "Ohne Jahr und Erstbegeher. Verlauf nach SummitPost, Punkte geschätzt."
+   "offen": "Ohne Jahr und Erstbegeher. Verlauf nach SummitPost, Punkte geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_NEVADO_SAJAMA_VERSUCH_NORDSEITE_1931",

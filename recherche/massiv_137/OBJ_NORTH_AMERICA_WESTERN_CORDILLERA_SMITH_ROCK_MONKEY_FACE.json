@@ -476,7 +476,7 @@
    "name": "West Face (technisch)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1960,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -600,7 +600,8 @@
    "gesucht": [
     "Seite geöffnet https://www.summitpost.org/route/166514/west-face-aid-route.html West Face"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MONKEY_FACE_WEST_FACE_VARIATION",
@@ -942,7 +943,7 @@
    "name": "The Northwest Corner",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1985,
    "erstbegeher": [
     "Alan Watts"
    ],
@@ -1043,14 +1044,15 @@
    "gesucht": [
     "\"The Northwest Corner\" Monkey Face Smith Rock 5.12a three pitches Alan Watts"
    ],
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MONKEY_FACE_ASTRO_MONKEY",
    "name": "Astro Monkey",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1978,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1149,15 +1151,16 @@
    "gesucht": [
     "Seite geöffnet https://rakkup.com/guidebook/smith-rock-climbing/astro-monkey/c10461 Astro Monkey"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": false,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MONKEY_FACE_THE_BACKBONE",
    "name": "The Backbone",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1983,
    "erstbegeher": [
     "Alan Watts",
     "Ron Kauk"
@@ -1282,7 +1285,8 @@
    "gesucht": [
     "The Backbone 5.13a Monkey Face Smith Rock Kauk Watts arete pitches"
    ],
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MONKEY_FACE_LEICHTESTER_WEG",
@@ -1445,7 +1449,7 @@
    "name": "Abstieg über den Nasenblock mit freiem Abseilen",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1960,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1522,7 +1526,8 @@
    "gesucht": [
     "Seite geöffnet https://www.mountainproject.com/route/105791058/pioneer-route Abstieg"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

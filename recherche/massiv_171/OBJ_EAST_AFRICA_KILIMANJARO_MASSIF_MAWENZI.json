@@ -339,7 +339,7 @@
    "name": "Nordostgrat über die Nordecke",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1922,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -464,7 +464,8 @@
     "Tilman Shipton 1930 Nordecke aus den Suchtreffern"
    ],
    "offen": "Jahr und Erstbegeher fehlen. Vom Gipfel der Nordecke geht es kurz runter in die Scharte.",
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MAWENZI_NORDECKE_1930",
@@ -758,7 +759,7 @@
    "name": "Ostwand durch die Rinne Thomson's Horror",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1965,
    "erstbegeher": [
     "Thomson",
     "Edwards"
@@ -883,7 +884,8 @@
     "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1972_files/AJ 1972 80-85 Howell Africa.pdf (Thomson Horror)"
    ],
    "offen": "Erste Begehung der Ostwand, Jahr fehlt, um 1971 schon mehrere Jahre her. Unterer Teil geschätzt.",
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MAWENZI_OSTWAND_LATHAM_1970",
@@ -1001,7 +1003,7 @@
    "name": "Ostwand des Südgipfels (Lörtscher allein)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": [
     "Fritz Lörtscher"
    ],
@@ -1078,15 +1080,16 @@
     "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ 1971 138-142 Lortscher Mawenzi.pdf (Ostwand Südgipfel)"
    ],
    "offen": "Nur der Name ist belegt. Allein, nachdem der Führer Kisaka umkehrte. Jahr fehlt, gedruckt 1971.",
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": false,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MAWENZI_GRATUEBERSCHREITUNG",
    "name": "Gratüberschreitung von Süd nach Nord (Lörtscher)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": [
     "Fritz Lörtscher"
    ],
@@ -1209,7 +1212,8 @@
     "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ 1971 138-142 Lortscher Mawenzi.pdf (Überschreitung Nordgrat)"
    ],
    "offen": "Verlauf nur als Gipfelfolge belegt, zwischen den Spitzen geht es runter und wieder auf, mit Abseilen an der Latham-Spitze. Jahr fehlt, gedruckt 1971.",
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MAWENZI_LEICHTESTER_WEG",

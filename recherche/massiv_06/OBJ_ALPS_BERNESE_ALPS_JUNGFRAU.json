@@ -450,7 +450,7 @@
    "name": "Nordwestgrat (Rotbrättgrat)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1926,
    "erstbegeher": null,
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
@@ -549,7 +549,8 @@
     "https://www.alpinejournal.org.uk/Contents/Contents_1917_files/AJ%201917%20Vol%2031%20210-217%20Farrar%20Jungfrau.pdf"
    ],
    "offen": "Der Rotbrättgrat wurde nach dem Alpine Journal 1933 im Jahr 1926 durch Gertsch und Fuchs von Norden erreicht, das ist nicht die Erstbegehung des Grates, deshalb ist jahr leer. Grad: SAC D (1550 m), de.wikipedia S, 8 bis 12 Stunden ab Silberhornhütte (2663 m). wert_fels 4 ist eine Schätzung, kein UIAA-Wert genannt. rang 4, frei true sind Annahmen. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m. vor_1963 offen. Das Alpine Journal 1933 nennt Versuche von Fellenberg am Rotbrättgrat 1863 (Name der Quelle als Rotbrettgrat), ein Erfolgsjahr der ganzen Route steht in drei Suchen nirgends.",
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_JUNGFRAU_GUGGI_ROUTE",
@@ -755,7 +756,7 @@
    "name": "Ostwand, Route Rubi",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1935,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -851,7 +852,8 @@
     "https://www.alpinejournal.org.uk/Contents/Contents_1933_files/AJ45%201933%2044-62%20Lauper%20N%20Faces%20Jungfrau%20Monch%20Eiger.pdf"
    ],
    "offen": "Das SAC-Archiv führt nur den Namen im Führer 2010 ohne Grad, ohne Jahr und ohne Erstbegeher. Alles darüber hinaus ist Platzhalter aus dem Namen. Die Werte fels 4 und eis 4 sind reine Schätzung. Der Rang ist offen, weil nicht klar ist, ob sie vor 1963 begangen wurde. Alle Wegpunkt-Koordinaten sind geschätzt und aus dem Höhengitter (swissALTI3D 2 m) an die gewollte Höhe angepasst, die Linie ist nicht beschrieben. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Gipfelhöhe 4158 m nach daten/massivliste.json, das Höhengitter gibt 4158,2 m. vor_1963 offen. Das Wort Rubi deutet auf den Führer Adolf Rubi (er führte 1934 am Mönch), das ist aber nur ein Namensvergleich und kein Beleg. Drei Suchen nach Jahr und Erstbegeher fanden nichts. Nur der Name ist belegt. Nacharbeit 3.2 hat mit mehreren Suchen (Jungfrau Ostwand Rubi, Jungfraufirn, Erstbegehung) nach der Route gesucht und nichts gefunden. Das Alpine Journal 1933 erwähnt keine Ostwand, nur Christian Rubi, der 1930 die Guggi-Route abstieg und 1931 über das kleine Hängegletscherchen zwischen Nordwest- und Rotbrettgrat abstieg. Die Linie bleibt ein Platzhalter, Stufe C.",
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_JUNGFRAU_NORTHWEST_FISCHER_RIB",

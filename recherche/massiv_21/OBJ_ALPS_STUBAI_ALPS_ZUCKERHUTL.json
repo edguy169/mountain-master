@@ -385,7 +385,7 @@
    "name": "Üblicher Abstieg über den Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1863,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -534,8 +534,9 @@
     "Zuckerhütl Pfaffensattel east ridge ascent description grade metres",
     "Zuckerhütl Ostgrat vom Pfaffensattel Firnflanke Fels Tourenbericht Schneide"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_ZUCKERHUTL_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_ZUCKERHUTL_LEICHTESTER_WEG",
+   "jahr_genau": "wahrscheinlich"
   },
   {
    "id": "ROUTE_ZUCKERHUTL_SULZENAUFERNER_APPROACH_TO_PFAFFENSATTEL",

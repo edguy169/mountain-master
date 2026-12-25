@@ -47,7 +47,7 @@
    "name": "Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1994,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -156,14 +156,15 @@
     "Stuhlfels Normalweg III+ 4 Seillängen Hausen im Tal Erstbegehung",
     "Seite geöffnet https://www.mountainproject.com/route/111961176/normalweg Normalweg"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_STUHL_IRISWEG",
    "name": "Irisweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1925,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -240,15 +241,16 @@
     "Stuhlfels Irisweg Südostpfeiler Neue Route Seillängen Beschreibung Erstbegeher",
     "Seite geöffnet https://www.taeve-supertramp.de/klettern-donautal/ Irisweg"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_STUHL_GOTZMANNKANTE",
    "name": "Gotzmannkante (direkter Einstieg)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1925,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -307,15 +309,16 @@
    "gesucht": [
     "Seite geöffnet https://www.taeve-supertramp.de/klettern-donautal/ Gotzmannkante direkter Einstieg"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_STUHL_MOOSWAENDCHEN",
    "name": "Mooswändchen",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1925,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -390,14 +393,15 @@
    "gesucht": [
     "Seite geöffnet https://www.taeve-supertramp.de/klettern-donautal/ Mooswändchen"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_STUHL_LISA",
    "name": "Lisa (Übungsfels)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1910,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -457,15 +461,16 @@
    "gesucht": [
     "Seite geöffnet https://www.taeve-supertramp.de/klettern-donautal/ Lisa"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_STUHL_RINNE",
    "name": "Rinne (Übungsfels)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1910,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -525,15 +530,16 @@
    "gesucht": [
     "Seite geöffnet https://www.taeve-supertramp.de/klettern-donautal/ Rinne"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_STUHL_VERBINDUNG",
    "name": "Verbindung",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1953,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -592,14 +598,15 @@
    "gesucht": [
     "Seite geöffnet https://www.thecrag.com/es/escalar/germany/schwaebische-alb/donautal/routes/with-gear-style/trad Verbindung"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_STUHL_FRUEHSPORTWEG",
    "name": "Frühsportweg",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1953,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -658,7 +665,8 @@
    "gesucht": [
     "Stuhlfels Ostwand Frühsportweg Ostpfeiler 6- Klettern Donautal"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_STUHL_SOCKELWAND",
@@ -804,7 +812,7 @@
    "name": "Leichtester Weg (Normalweg)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1994,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -913,15 +921,16 @@
     "Stuhlfels Normalweg III+ 4 Seillängen Hausen im Tal Erstbegehung",
     "Seite geöffnet https://www.mountainproject.com/route/111961176/normalweg Normalweg"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_STUHL_NORMALWEG"
+   "vor_1963": false,
+   "gleich_wie": "MM_NEU_STUHL_NORMALWEG",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_STUHL_ABSTIEG",
    "name": "Abstieg seitlich vom Gipfel zur Ostseite",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1994,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -994,7 +1003,8 @@
    ],
    "offen": "Verlauf geschätzt.",
    "gesucht": [],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

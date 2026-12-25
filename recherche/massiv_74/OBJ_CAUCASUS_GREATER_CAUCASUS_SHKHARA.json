@@ -1937,9 +1937,9 @@
    "name": "Westschchara, Nordwand des Ostgratsporns",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1982,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "6 (russisch)",
@@ -2034,7 +2034,8 @@
    ],
    "offen": "Bekannt aus der zweiten Begehung (15. bis 20. Juli 1982, Gruppe Lager Elbrus). Jahr und Namen der Erstbegeher nicht gefunden. 1157 m, Wandlänge 1730 m. Endet auf der Westschchara.",
    "gesucht": [],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_SHKHARA_UEBERSCHREITUNG_WEST_OST_1931",
@@ -2405,9 +2406,9 @@
    "name": "Südpfeiler des Mittelgipfels (Tewdoraschwili)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1933,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": null,
@@ -2482,7 +2483,8 @@
     "Seite geöffnet https://americanalpineclub.org/publications/aaj/thirteen-days-on-shkhara-a-new-route-and-first-winter-ascent-from-the-south/ Tevdorashvili Route",
     "Шхара Центральная по южному контрфорсу маршрут Тевдорашвили восхождение год"
    ],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

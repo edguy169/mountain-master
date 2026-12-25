@@ -483,7 +483,7 @@
    "name": "Südwestgrat direkt über den Felskamm",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 2011,
    "erstbegeher": "unbekannt, begangen 2011 von Maxim Bouev und Gefährten",
    "vor_1963": false,
    "rang_bis_1962": null,
@@ -629,14 +629,15 @@
    "gesucht": [
     "Seite geöffnet: https://publications.americanalpineclub.org/articles/12201213900 (on or close to the crest 50 degrees)",
     "Watkins Mountains Mt Augustine Courtauld AAJ 2011 Bouev first ascent Gunnbjornsfjeld south-southwest ridge"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_GUNNBJ_RN_FJELD_SUEDWESTGRAT",
    "name": "Südwestgrat, heutiger Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": "unbekannt",
    "vor_1963": false,
    "rang_bis_1962": null,
@@ -807,14 +808,15 @@
     "Seite geöffnet: https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402 (SW ridge route card)",
     "Seite geöffnet: https://mountainguides.com/wordpress/2017/06/23/img-news/climbing-mt-gunnbjorn-in-greenland/ (saddle and steepening ridge)",
     "Gunnbjorn Fjeld normal route ski mountaineering camp summit ridge description"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_GUNNBJ_RN_FJELD_LEICHTESTER_WEG",
    "name": "Leichtester Weg: Südwestgrat",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": "unbekannt",
    "vor_1963": false,
    "rang_bis_1962": null,
@@ -985,14 +987,15 @@
     "Seite geöffnet: https://www.ukclimbing.com/articles/destinations/gunnbjornsfjeld__sw_ridge_east_greenland-4402 (PD)",
     "Gunnbjorn new route face first ascent couloir ski descent Greenland highest"
    ],
-   "gleich_wie": "MM_NEU_GUNNBJ_RN_FJELD_SUEDWESTGRAT"
+   "gleich_wie": "MM_NEU_GUNNBJ_RN_FJELD_SUEDWESTGRAT",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_GUNNBJ_RN_FJELD_ABSTIEG",
    "name": "Abstieg über den Südwestgrat",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": "unbekannt",
    "vor_1963": false,
    "rang_bis_1962": null,
@@ -1164,7 +1167,8 @@
     "Gunnbjorn Fjeld normal route ski mountaineering camp summit ridge description",
     "Gunnbjorn new route face first ascent couloir ski descent Greenland highest"
    ],
-   "gleich_wie": "MM_NEU_GUNNBJ_RN_FJELD_SUEDWESTGRAT"
+   "gleich_wie": "MM_NEU_GUNNBJ_RN_FJELD_SUEDWESTGRAT",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

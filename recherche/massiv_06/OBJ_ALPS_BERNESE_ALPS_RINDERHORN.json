@@ -339,7 +339,7 @@
    "name": "Westgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1864,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -439,7 +439,8 @@
     "Rinderhorn Ostgrat Zackenpass Westgrat Route",
     "Abruf https://summitpost.org/rinderhorn/151460"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RINDERHORN_LEICHTESTER_WEG",

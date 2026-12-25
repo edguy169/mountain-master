@@ -1401,7 +1401,7 @@
    "name": "Üblicher Abstieg durch die Westschlucht mit Abseilen",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1908,
    "erstbegeher": "Erstbegeher nicht gefunden",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1529,8 +1529,9 @@
    "gesucht": [
     "Oberreintalturm Abstieg Westschlucht Abseilpiste Abseilstellen Beschreibung"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

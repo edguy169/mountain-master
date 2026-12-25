@@ -1054,7 +1054,7 @@
    "name": "Abstieg über das North Couloir",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1931,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1181,9 +1181,10 @@
     "Mount Sill Swiss Arete route description pitches traverse corner descent North Couloir",
     "Mount Sill routes Swiss Arete North Couloir East Face Larry's Pillar first ascent"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "verlauf": "gelaende",
-   "gleich_wie": "ROUTE_MOUNT_SILL_NORTH_COULOIR"
+   "gleich_wie": "ROUTE_MOUNT_SILL_NORTH_COULOIR",
+   "jahr_genau": "belegt"
   }
  ],
  "bemerkung_orte": "",

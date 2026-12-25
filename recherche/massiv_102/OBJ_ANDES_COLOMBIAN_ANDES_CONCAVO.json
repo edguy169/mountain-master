@@ -45,9 +45,9 @@
    "name": "Normalweg von der Laguna Grande über den Gletscher",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1925,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -169,19 +169,20 @@
     "Cóncavo Cocuy nevado ruta ascenso cumbre escalada",
     "El Cóncavo summitpost glacier direct normal route north face Laguna Grande de la Sierra",
     "Concavo peak Sierra Nevada del Cocuy first ascent new route face American Alpine Journal"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CONCAVO_NORDWAND_POLEN",
    "name": "Rechter Teil der Nordwand (polnische Route)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1980,
    "erstbegeher": [
     "Naszynski",
     "Nowacki"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "UIAA III bis IV, etwa 800 m",
@@ -279,16 +280,17 @@
     "Concavo peak Sierra Nevada del Cocuy first ascent new route face American Alpine Journal",
     "El Cóncavo summitpost glacier direct normal route north face Laguna Grande de la Sierra",
     "Cóncavo Cocuy nevado ruta ascenso cumbre escalada"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CONCAVO_GLETSCHER_DIREKT",
    "name": "Direkt über den Gletscher",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2005,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -385,7 +387,8 @@
    "gesucht": [
     "El Cóncavo summitpost glacier direct normal route north face Laguna Grande de la Sierra",
     "Cóncavo Cocuy nevado ruta ascenso cumbre escalada"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CONCAVO_CONSPIRACION_ECUATORIANA",
@@ -456,9 +459,9 @@
    "name": "Leichtester Weg (Normalweg)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1925,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -579,16 +582,17 @@
    "gesucht": [
     "El Cóncavo summitpost glacier direct normal route north face Laguna Grande de la Sierra"
    ],
-   "gleich_wie": "ROUTE_CONCAVO_HISTORIC_NORMAL_RIDGE"
+   "gleich_wie": "ROUTE_CONCAVO_HISTORIC_NORMAL_RIDGE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CONCAVO_ABSTIEG",
    "name": "Abstieg zur Laguna Grande",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1925,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -709,7 +713,8 @@
     "El Cóncavo summitpost glacier direct normal route north face Laguna Grande de la Sierra",
     "Cóncavo Cocuy nevado ruta ascenso cumbre escalada",
     "Concavo peak Sierra Nevada del Cocuy first ascent new route face American Alpine Journal"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   }
  ]
 }

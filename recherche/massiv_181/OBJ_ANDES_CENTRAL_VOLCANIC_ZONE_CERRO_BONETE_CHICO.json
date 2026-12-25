@@ -170,9 +170,9 @@
    "name": "Südwestwand",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 2004,
    "erstbegeher": "",
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "max. 55 Grad, Class 3",
@@ -320,7 +320,8 @@
     "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-pissis-bonete-region-various-activity/",
     "https://www.summitpost.org/users/corax/19208"
    ],
-   "offen": "Erstbegehung nicht gefunden, Jahr leer (die alte Angabe 2004 ließ sich nicht belegen). Janne Corax ging die Wand allein, laut AAJ vermutlich als zweite Begehung. Verlauf nach seiner Beschreibung, nur das Lager hat belegte Koordinaten. Höchstens 55 Grad, Fels Klasse 3."
+   "offen": "Erstbegehung nicht gefunden, Jahr leer (die alte Angabe 2004 ließ sich nicht belegen). Janne Corax ging die Wand allein, laut AAJ vermutlich als zweite Begehung. Verlauf nach seiner Beschreibung, nur das Lager hat belegte Koordinaten. Höchstens 55 Grad, Fels Klasse 3.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_BONETE_CHICO_SUEDWEST_SATTEL",
@@ -577,9 +578,9 @@
    "name": "Westsüdwestroute der Expeditionen aus Mar del Plata",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 2001,
    "erstbegeher": "Expeditionen aus Mar del Plata",
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": null,
@@ -703,7 +704,8 @@
    "quellen": [
     "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/"
    ],
-   "offen": "Nur belegt, dass zwischen 1998 und 2005 eine Route von Westsüdwest eröffnet wurde. Genaues Jahr, Namen und Verlauf fehlen. Linie, Gelände und Schwierigkeit geschätzt."
+   "offen": "Nur belegt, dass zwischen 1998 und 2005 eine Route von Westsüdwest eröffnet wurde. Genaues Jahr, Namen und Verlauf fehlen. Linie, Gelände und Schwierigkeit geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_BONETE_CHICO_MENDIZALE",

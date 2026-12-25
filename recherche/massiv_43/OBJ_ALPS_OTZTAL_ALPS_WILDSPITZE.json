@@ -431,7 +431,7 @@
    "name": "Üblicher Abstieg über den Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1848,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -603,8 +603,9 @@
     "Wildspitze normal route Mitterkarjoch couloir southwest ridge south summit description",
     "Wildspitze via normale da Vent rifugio Breslauer Mitterkarjoch cresta sud-ovest"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_WILDSPITZE_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_WILDSPITZE_LEICHTESTER_WEG",
+   "jahr_genau": "wahrscheinlich"
   },
   {
    "id": "ROUTE_WILDSPITZE_SOUTHEAST_RIDGE_VIA_OETZTALER_URKUND",

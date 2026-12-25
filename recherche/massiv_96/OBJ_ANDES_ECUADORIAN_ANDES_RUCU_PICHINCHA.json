@@ -56,9 +56,9 @@
    "name": "Normalweg von der Seilbahn",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "UIAA I bis II",
@@ -181,16 +181,17 @@
     "Rucu Pichincha climbing route summit scramble Paso de la Muerte rock routes first ascent history",
     "Rucu Pichincha integral de los Pichinchas travesía arista Padre Encantado Guagua",
     "Rucu Pichincha ruta normal arenal cumbre desde teleférico descripción escalada"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RUCU_PICHINCHA_PASO_DE_LA_MUERTE",
    "name": "Ostgrat über den Paso de la Muerte",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1940,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -288,16 +289,17 @@
    "offen": "Nur für Geübte. Linie geschätzt.",
    "gesucht": [
     "Rucu Pichincha climbing route summit scramble Paso de la Muerte rock routes first ascent history"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RUCU_PICHINCHA_FELSGRAT_DIREKT",
    "name": "Direkt über den Felsrücken",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1925,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -393,16 +395,17 @@
    "offen": "Linie geschätzt.",
    "gesucht": [
     "Rucu Pichincha climbing route summit scramble Paso de la Muerte rock routes first ascent history"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_RUCU_PICHINCHA_RIDGE_TRAVERSE_ALTERNATE_SUMMIT_ROUTE",
    "name": "Überschreitung der Pichinchas vom Padre Encantado",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1950,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -479,7 +482,8 @@
     "Rucu Pichincha climbing route summit scramble Paso de la Muerte rock routes first ascent history",
     "Rucu Pichincha integral de los Pichinchas travesía arista Padre Encantado Guagua",
     "Rucu Pichincha ruta normal arenal cumbre desde teleférico descripción escalada"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RUCU_PICHINCHA_VIA_DE_LAS_AGUJAS",
@@ -514,9 +518,9 @@
    "name": "Leichtester Weg (Normalweg)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "UIAA I bis II",
@@ -637,16 +641,17 @@
    "gesucht": [
     "Rucu Pichincha climbing route summit scramble Paso de la Muerte rock routes first ascent history"
    ],
-   "gleich_wie": "ROUTE_RUCU_PICHINCHA_HISTORIC_NORMAL_ROUTE"
+   "gleich_wie": "ROUTE_RUCU_PICHINCHA_HISTORIC_NORMAL_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RUCU_PICHINCHA_ABSTIEG",
    "name": "Abstieg zur Seilbahn",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -765,7 +770,8 @@
    "offen": "Nachmittags droht Gewitter.",
    "gesucht": [
     "Rucu Pichincha climbing route summit scramble Paso de la Muerte rock routes first ascent history"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   }
  ]
 }

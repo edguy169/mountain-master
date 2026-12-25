@@ -48,9 +48,9 @@
    "name": "Normalweg (Südostgrat vom Sattel)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1946,
    "erstbegeher": "",
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "PD bis AD",
@@ -174,7 +174,8 @@
     "https://www.andeanascents.com/pomerape-volcano",
     "https://en.wikipedia.org/wiki/Pomerape"
    ],
-   "offen": "Wikipedia nennt den Ostgrat (PD), Andean Ascents den Südostgrat mit 200 m bei rund 60 Grad (AD). Ohne Jahr. Punkte geschätzt."
+   "offen": "Wikipedia nennt den Ostgrat (PD), Andean Ascents den Südostgrat mit 200 m bei rund 60 Grad (AD). Ohne Jahr. Punkte geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_POMERAPE_ERSTBESTEIGUNG_1946",
@@ -347,9 +348,9 @@
    "name": "Nordostrampe",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1956,
    "erstbegeher": "",
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "leicht",
@@ -473,16 +474,17 @@
     "https://www.summitpost.org/pomerape/153961",
     "https://www.andeanascents.com/pomerape-volcano"
    ],
-   "offen": "Leichte Schneerampe auf ein großes Gletscherplateau. Ohne Jahr, Punkte geschätzt."
+   "offen": "Leichte Schneerampe auf ein großes Gletscherplateau. Ohne Jahr, Punkte geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_POMERAPE_SUEDWAND_RINNE",
    "name": "Südwand, breite Rinne zur Südkuppe",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1964,
    "erstbegeher": "",
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "PD, bis 55 Grad",
@@ -630,16 +632,17 @@
     "https://www.summitpost.org/pomerape/153961"
    ],
    "offen": "Endet auf der Südkuppe (6232 m). Ohne Jahr und Erstbegeher. Punkte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_POMERAPE_PARINACOTAPOMERAPE_TRAVERSE",
    "name": "Überschreitung Parinacota und Pomerape",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1964,
    "erstbegeher": "",
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "nicht angegeben",
@@ -809,16 +812,17 @@
     "https://www.summitpost.org/pomerape/153961",
     "https://en.wikipedia.org/wiki/Pomerape"
    ],
-   "offen": "Keine Quelle zu einer Erstbegehung. Linie über den Sattel geschätzt, sie geht vom Parinacota erst runter."
+   "offen": "Keine Quelle zu einer Erstbegehung. Linie über den Sattel geschätzt, sie geht vom Parinacota erst runter.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_POMERAPE_LEICHTESTER_WEG",
    "name": "Leichtester Weg (Nordostrampe)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1956,
    "erstbegeher": "",
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "leicht",
@@ -942,16 +946,17 @@
     "https://www.andeanascents.com/pomerape-volcano"
    ],
    "offen": "Gleiche Linie wie die Nordostrampe.",
-   "gleich_wie": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_POMERAPE_NORDOSTRAMPE"
+   "gleich_wie": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_POMERAPE_NORDOSTRAMPE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_POMERAPE_ABSTIEG",
    "name": "Abstieg über die Nordostrampe",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1956,
    "erstbegeher": "",
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "leicht",
@@ -1075,7 +1080,8 @@
     "https://www.andeanascents.com/pomerape-volcano"
    ],
    "offen": "Gleiche Linie wie die Nordostrampe.",
-   "gleich_wie": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_POMERAPE_NORDOSTRAMPE"
+   "gleich_wie": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_POMERAPE_NORDOSTRAMPE",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

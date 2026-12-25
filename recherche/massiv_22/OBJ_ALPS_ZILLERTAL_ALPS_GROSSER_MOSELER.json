@@ -394,7 +394,7 @@
    "name": "Üblicher Abstieg über den Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1865,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -566,8 +566,9 @@
     "Großer Möseler Normalweg Furtschaglhaus Furtschaglkees Schwierigkeit Südflanke Neves",
     "Großer Möseler Nordwand Erstbegehung Furtschaglhaus Normalweg Westgrat Erstbesteigung 1865"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_MOSELER_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_MOSELER_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOSELER_SUEDGRAT_1865",

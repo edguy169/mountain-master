@@ -43,14 +43,15 @@
   },
   {
    "art": "scharte",
-   "name": "Sattel zwischen Gasherbrum II und Gasherbrum III (7550 m laut Seyfferth)",
+   "name": "Sattel zwischen Gasherbrum II und Gasherbrum III (7550 m)",
    "lat": 35.7585,
    "lon": 76.6473,
    "z": 7550,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Gasherbrum%20II%201975_2.pdf"
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Gasherbrum%20II%201975_2.pdf",
+   "offen": "Name war „Sattel zwischen Gasherbrum II und Gasherbrum III (7550 m laut Seyfferth)“."
   },
   {
    "art": "lager",
@@ -752,7 +753,7 @@
   },
   {
    "id": "ROUTE_GASHERBRUM_II_WEST_SPUR_LANG_ROUTE",
-   "name": "Westsporn (Lang): linker Rücken der Südwestwand, Linie unsicher",
+   "name": "Westsporn (Lang): linker Rücken der Südwestwand",
    "art": "ROUTE",
    "wichtig": "C",
    "jahr": 1990,
@@ -850,7 +851,7 @@
     "https://publications.americanalpineclub.org/articles/13201215051/Gasherbrum-II-Southwest-Face",
     "https://www.himalaya-info.org/gasherbrum_ii_geschichte.htm"
    ],
-   "offen": "Nur der Name ist belegt. Das AAJ von 2018 schreibt, Georg Rüdiger Lang habe den linken Rücken (Westsporn) „möglicherweise 1990“ begangen, im Rahmen einer zwölfköpfigen internationalen Expedition; es sei unklar, ob er diese Linie oder die Nordwestwand (1975 von den Polen) stieg. Eine zweite Quelle fand ich nicht. Alles Weitere ist geschätzt.",
+   "offen": "Nur der Name ist belegt. Das AAJ von 2018 schreibt, Georg Rüdiger Lang habe den linken Rücken (Westsporn) „möglicherweise 1990“ begangen, im Rahmen einer zwölfköpfigen internationalen Expedition; es sei unklar, ob er diese Linie oder die Nordwestwand (1975 von den Polen) stieg. Eine zweite Quelle fand ich nicht. Alles Weitere ist geschätzt. Name in der Recherche war „Westsporn (Lang): linker Rücken der Südwestwand, Linie unsicher“.",
    "gesucht": [
     "Abruf https://publications.americanalpineclub.org/articles/13201215051/Gasherbrum-II-Southwest-Face",
     "Abruf https://www.himalaya-info.org/gasherbrum_ii_geschichte.htm",
@@ -990,7 +991,7 @@
    "name": "Verbindung zwischen Sattel Gasherbrum II und III und Gipfel Gasherbrum II (Sattelroute)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1975,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1123,8 +1124,8 @@
     "Abruf https://www.himalaya-info.org/gasherbrum_ii_geschichte.htm",
     "Abruf https://publications.americanalpineclub.org/articles/13201216026.pdf"
    ],
-   "vor_1963": null,
-   "jahr_genau": "unbekannt",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
    "gleich_wie": "ROUTE_GASHERBRUM_II_NORTHWEST_FACE"
   },
   {

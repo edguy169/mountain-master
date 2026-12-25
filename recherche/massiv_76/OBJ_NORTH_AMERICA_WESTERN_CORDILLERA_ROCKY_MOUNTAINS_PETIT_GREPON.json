@@ -543,7 +543,7 @@
    "name": "North Face",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1961,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -629,14 +629,15 @@
     "Petit Grepon standard route 5.6 north side from col behind spire pitches",
     "\"Petit Grepon\" \"north face\" first ascent Kor climb Cathedral Spires 1960s Davidson Buckingham"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_PETIT_GREPON_EAST_FACE",
    "name": "East Face",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1961,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -738,14 +739,15 @@
     "Petit Grepon Neathawk Collett direct start Southwest Corner 2012",
     "Petit Grepon East Face route climbing Sky Pond description"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PETIT_GREPON_LEICHTESTER_WEG",
    "name": "Rückseite von der Scharte",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1961,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -831,15 +833,16 @@
     "Petit Grepon standard route 5.6 north side from col behind spire pitches",
     "\"Petit Grepon\" \"north face\" first ascent Kor climb Cathedral Spires 1960s Davidson Buckingham"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_PETIT_GREPON_NORTH_FACE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_PETIT_GREPON_NORTH_FACE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PETIT_GREPON_ABSTIEG",
    "name": "Abseilen zum Einstieg der Südwand",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1961,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -947,8 +950,9 @@
     "Petit Grepon South Face pitch by pitch lengths pizza pan belay 5.8 chimney",
     "Petit Grepon North Face Standard Route 5.6 descent rappel Sharkstooth col pitches"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_orte": "",

@@ -275,8 +275,8 @@
    "name": "Leichtester Weg: Meitin-Grat",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "vor_1963": null,
+   "jahr": 1884,
+   "vor_1963": true,
    "erstbegeher": "siehe Meitin-Grat",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -485,15 +485,16 @@
     "Combin de Valsorey première ascension Meitin arête histoire Grand Combin 1859 Deville Corridor"
    ],
    "offen": "Wann und von wem der Meitin-Grat zuerst begangen wurde, steht in den gelesenen Quellen nicht. Die Erstbesteigung durch den Corridor von der Nordseite war nach SummitPost 1857 (Benjamin und Maurice Felley mit Jouvence Bruchez), die Südwestwand erstieg J.H. Isler mit Joseph Gillioz am 16. September 1872. Der Gipfel hat 4184 m bei Wikipedia, SAC und Bergwelten (4185 m), das Höhengitter liest dort rund 40 m zu tief. Die Höhen sind belegt für Hütte 3030 m, Col du Meitin 3611 m, Einstieg am Grat 3670 m (60 m über dem Col, Fatmap), die Höhe 4000 m am Ende des ersten Wulsts und 4100 m am Fuß des dritten Wulsts (Fatmap, SummitPost), alle übrigen Zwischenpunkte und die Lage der Wegpunkte sind geschätzt. Das Höhengitter liest am Col du Meitin 3497 m statt 3611 m. Der Zeitaufwand der Hütte bis zum Gipfel ist 4 bis 5 Stunden nach Gulliver, 5 Stunden nach SummitPost. Die Stufen sind III+/IV mit heiklem Fels, die Bergwelten-Quelle nennt als Schlüsselstelle eine Länge III in einer Ecke. Nach SummitPost ist die Südwestwand von der Valsorey-Hütte über das Biwak Biagio Musso leichter (PD, II, 5 Stunden), ihre Linie ist nicht gelesen und hier nicht eingetragen. Der SAC nennt als einzige Route zum Gipfel die Nordwestflanke direkt (D, 1270 m Aufstieg, 6:30 bis 8:30 Stunden), ebenfalls ohne Linie.",
-   "gleich_wie": "MM_NEU_COMBIN_DE_VALSOREY_MEITIN_GRAT"
+   "gleich_wie": "MM_NEU_COMBIN_DE_VALSOREY_MEITIN_GRAT",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_COMBIN_DE_VALSOREY_ABSTIEG",
    "name": "Abstieg: Meitin-Grat zurück, Abseilen an den Ständen",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "vor_1963": null,
+   "jahr": 1884,
+   "vor_1963": true,
    "erstbegeher": "siehe Meitin-Grat",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -703,7 +704,7 @@
    ],
    "offen": "Abstieg nach SummitPost und Fatmap auf der Aufstiegslinie (zwei Abseilstände am dritten Wulst), oder vom Gipfel über Geröll zum Col du Sonadon und von dort über die Südseite zurück zum Gletscher, dabei hoch über den Schneefeldern bleiben, weil in den eisigen Couloirs darunter Steine fallen. Die Aufstiegslinie ist als Platzhalter übernommen, die Höhen laufen rückwärts.",
    "gleich_wie": "MM_NEU_COMBIN_DE_VALSOREY_MEITIN_GRAT",
-   "jahr_genau": null
+   "jahr_genau": "belegt"
   }
  ]
 }

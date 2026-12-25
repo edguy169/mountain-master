@@ -68,7 +68,7 @@
    "name": "Mount Whitney Trail",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1904,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -178,7 +178,8 @@
     "Mount Whitney Trail Beschreibung Etappen Trail Camp Trail Crest Kilometer Höhenmeter",
     "Whitney hikers trail summit from Trail Crest Keeler Needle windows final slope description"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_WHITNEY_WEST_SLOPES",
@@ -1400,7 +1401,7 @@
    "name": "Wanderweg über Trail Crest",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1904,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1510,15 +1511,16 @@
     "Mount Whitney Trail Beschreibung Etappen Trail Camp Trail Crest Kilometer Höhenmeter",
     "Whitney hikers trail summit from Trail Crest Keeler Needle windows final slope description"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_MOUNT_WHITNEY_MOUNT_WHITNEY_TRAIL"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MOUNT_WHITNEY_MOUNT_WHITNEY_TRAIL",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_WHITNEY_ABSTIEG",
    "name": "Abstieg über die Mountaineer’s Route",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1873,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1605,9 +1607,10 @@
     "Mountaineer's Route final 400 notch gully trip report Whitney snow class 3",
     "Mount Whitney Mountaineers Route Beschreibung Rinne Scharte Iceberg Lake Höhenmeter"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "verlauf": "gelaende",
-   "gleich_wie": "ROUTE_MOUNT_WHITNEY_MOUNTAINEERS_ROUTE"
+   "gleich_wie": "ROUTE_MOUNT_WHITNEY_MOUNTAINEERS_ROUTE",
+   "jahr_genau": "belegt"
   }
  ],
  "bemerkung_orte": "",

@@ -207,7 +207,7 @@
    "name": "Südwestgrat vom Nordarm des Ruth-Gletschers",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1981,
    "erstbegeher": "Heinz Strobach, Heinz Rückert und Günther Bühler (Deutscher Alpenverein, 27. Mai, Jahr nicht genannt)",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -337,14 +337,15 @@
     "Abruf https://summitpost.org/mount-silverthrone/150663",
     "Mount Silverthrone second ascent 1960s 1970s climb Silverthrone AAJ Ruth Glacier Traleika first repeat"
    ],
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_SILVERTHRONE_WEST_FACE_DIRECT",
    "name": "Westwand direkt (Laron 2011)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 2011,
    "erstbegeher": "Erstbegeher nicht genannt, Wiederholung oder Besteigung von Laron am 2. September 2011 laut SummitPost",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -489,14 +490,15 @@
     "Treffer http://www.supertopo.com/rock-climbing/Alaska-USA-Mount-Silverthrone-West-Face",
     "Mount Silverthrone second ascent 1960s 1970s climb Silverthrone AAJ Ruth Glacier Traleika first repeat"
    ],
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_SILVERTHRONE_SOUTH_ICEFALL_ROUTE",
    "name": "Südseite über den südlichen Eisbruch (Skiaufstieg Hackett)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1980,
    "erstbegeher": "Steven Hackett, Rod Newcomb, Dean Moore und Jake Elkins (AAJ 1981, Jahr der Besteigung nicht genannt)",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -603,14 +605,15 @@
     "Mount Silverthrone second ascent 1960s 1970s climb Silverthrone AAJ Ruth Glacier Traleika first repeat"
    ],
    "vor_1963": false,
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_SILVERTHRONE_LEICHTESTER_WEG",
    "name": "Leichtester Weg, Nordgrat vom Brooks-Gletscher",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1945,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -745,15 +748,16 @@
     "Abruf https://summitpost.org/mount-silverthrone/150663",
     "Treffer http://www.supertopo.com/rock-climbing/Alaska-USA-Mount-Silverthrone-West-Face"
    ],
-   "vor_1963": false,
-   "gleich_wie": "ROUTE_MOUNT_SILVERTHRONE_NORTH_RIDGE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MOUNT_SILVERTHRONE_NORTH_RIDGE",
+   "jahr_genau": "wahrscheinlich"
   },
   {
    "id": "MM_NEU_MOUNT_SILVERTHRONE_ABSTIEG",
    "name": "Üblicher Abstieg, Nordgrat zum Brooks-Gletscher",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1945,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -888,8 +892,9 @@
     "Abruf https://summitpost.org/mount-silverthrone/150663",
     "Abruf https://americanalpineclub.org/publications/aaj/mt-silverthrone-to-mt-brooks-traverse/"
    ],
-   "vor_1963": false,
-   "gleich_wie": "ROUTE_MOUNT_SILVERTHRONE_NORTH_RIDGE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MOUNT_SILVERTHRONE_NORTH_RIDGE",
+   "jahr_genau": "wahrscheinlich"
   }
  ]
 }

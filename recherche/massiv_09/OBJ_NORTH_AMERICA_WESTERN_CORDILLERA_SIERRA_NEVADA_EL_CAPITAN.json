@@ -4575,7 +4575,7 @@
    "name": "East Ledges",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1910,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -4748,14 +4748,16 @@
    "stufe": "C",
    "quellen": [],
    "offen": "Lage der Linie geschätzt, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Üblicher Abstieg, Verlauf geschätzt. Steht nicht in daten/routen.json. Die schwerste Stelle (3) setzt das Programm auf das steilste Kletterfeld des Wegs. Abseilstellen stehen dort, wo der Weg im Höhenmodell über Gelände ab 60 Grad führt. Die Felder behalten dort ihre eigene Schwierigkeit, im Aufstieg muss man sie klettern.",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt",
+   "vor_1963": true
   },
   {
    "id": "MM_NEU_EL_CAPITAN_WANDERWEG",
    "name": "Wanderweg von Norden",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1953,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -4884,7 +4886,9 @@
    "stufe": "C",
    "quellen": [],
    "offen": "Lage der Linie geschätzt, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Leichtester Weg auf den Gipfel, Verlauf geschätzt. Steht nicht in daten/routen.json.",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt",
+   "vor_1963": true
   },
   {
    "id": "MM_NEU_EL_CAPITAN_REACH_FOR_THE_SKY",

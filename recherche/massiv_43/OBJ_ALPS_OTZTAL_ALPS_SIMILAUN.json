@@ -311,7 +311,7 @@
    "name": "Üblicher Abstieg über den Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1834,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -436,8 +436,9 @@
     "Similaun west ridge normal route from Similaunhütte glacier description",
     "Similaun via normale dal Rifugio Similaun ghiacciaio cresta ovest"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_SIMILAUN_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_SIMILAUN_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_SIMILAUN_MARZELL_RIDGE",

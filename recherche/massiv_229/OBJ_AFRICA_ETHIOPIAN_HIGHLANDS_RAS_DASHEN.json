@@ -53,7 +53,7 @@
    "name": "Normalweg von Ambiko",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1841,
    "erstbegeher": [],
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
@@ -156,14 +156,15 @@
     "Seite geöffnet https://mountain-paths.com/how-to-climb-ras-dashen (Weg über Chiro Leba und Ambiko)"
    ],
    "offen": "Erste Begehung dieses Weges nicht belegt. Wegpunkte geschätzt. Das Geländemodell gibt am Gipfel nur 4.524 m.",
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RAS_DASHEN_SIMIEN_TREK",
    "name": "Von Sankaber über den Bwahit-Pass",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": [],
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
@@ -357,14 +358,15 @@
     "Ras Dashen climbing first ascent 1841 Galinier Ferret trek route Chiro Leba Ambikwa summit scramble"
    ],
    "offen": "Üblicher ganzer Anmarsch. Vom Pass geht es weit runter ins Tal und wieder hoch. Wegpunkte geschätzt.",
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RAS_DASHEN_WESTGIPFEL",
    "name": "Über den hohen Kamm und den Westgipfel",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1990,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -485,7 +487,8 @@
     "Seite geöffnet https://www.ii.uib.no/~petter/mountains/4000mtn/dashen.html (Westgipfel)"
    ],
    "offen": "Nur aus einem Bericht von 2019. Wegpunkte geschätzt, der Westgipfel ist ein bis zwei Meter niedriger.",
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RAS_DASHEN_FERRET_GALINIER_1841",
@@ -580,7 +583,7 @@
    "name": "Leichtester Weg (von Ambiko)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1841,
    "erstbegeher": [],
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
@@ -683,15 +686,16 @@
     "Seite geöffnet https://mountain-paths.com/how-to-climb-ras-dashen (Weg über Chiro Leba und Ambiko)"
    ],
    "offen": "Gleiche Linie wie der Normalweg von Ambiko.",
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_RAS_DASHEN_STANDARD_HIGHLAND_SUMMIT_ROUTE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_RAS_DASHEN_STANDARD_HIGHLAND_SUMMIT_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RAS_DASHEN_ABSTIEG",
    "name": "Üblicher Abstieg (nach Ambiko)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1841,
    "erstbegeher": [],
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
@@ -794,8 +798,9 @@
     "Seite geöffnet https://mountain-paths.com/how-to-climb-ras-dashen (Weg über Chiro Leba und Ambiko)"
    ],
    "offen": "Gleiche Linie abwärts.",
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_RAS_DASHEN_STANDARD_HIGHLAND_SUMMIT_ROUTE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_RAS_DASHEN_STANDARD_HIGHLAND_SUMMIT_ROUTE",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

@@ -744,9 +744,9 @@
    "name": "Abstieg durch Abseilen über die Südwestwand",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1975,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "etwa 10 Abseilstellen",
@@ -890,7 +890,8 @@
    "offen": "Linie und Höhen geschätzt.",
    "gesucht": [
     "Alpamayo pared suroeste canaleta central ruta francesa directa primera ascensión 1980 Ferrari"
-   ]
+   ],
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_ALPAMAYO_SENSATIONS_OF_HISTORY",
@@ -2107,9 +2108,9 @@
    "name": "Südwestwand ganz links zum Westgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1975,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -2278,7 +2279,8 @@
     "Alpamayo west ridge far left southwest face new route AAJ Kitaraju Loyaqjirka",
     "Alpamayo 1979 new route left side southwest face to west ridge climbers",
     "Alpamayo west ridge from southwest face far left variant ski Valeruz route AAJ 1980 1981"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   }
  ]
 }

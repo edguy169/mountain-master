@@ -405,9 +405,9 @@
    "name": "Abstieg über den Nordwestgrat",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1939,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "wie Aufstieg, mit Abseilen",
@@ -559,7 +559,8 @@
    "gesucht": [
     "Tocllaraju northwest ridge normal route first ascent 1939 description"
    ],
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_TOCLLARAJU_NORDGRAT_1959",

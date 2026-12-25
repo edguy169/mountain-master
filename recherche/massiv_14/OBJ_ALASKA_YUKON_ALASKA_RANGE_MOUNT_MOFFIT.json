@@ -32,47 +32,51 @@
   },
   {
    "art": "lager",
-   "name": "Basislager am Fuß des Blitz-Grats (4.750 Fuß, Lage aus dem Gitter)",
+   "name": "Basislager am Fuß des Blitz-Grats (4.750 Fuß)",
    "lat": 63.612,
    "lon": -146.435,
    "z": 1453,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://publications.americanalpineclub.org/articles/12194233500"
+   "quelle": "https://publications.americanalpineclub.org/articles/12194233500",
+   "offen": "Name war „Basislager am Fuß des Blitz-Grats (4.750 Fuß, Lage aus dem Gitter)“."
   },
   {
    "art": "lager",
-   "name": "Hochlager zwischen Seracs (9.700 Fuß, Lage aus dem Gitter)",
+   "name": "Hochlager zwischen Seracs (9.700 Fuß)",
    "lat": 63.5815,
    "lon": -146.43,
    "z": 2957,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://publications.americanalpineclub.org/articles/12194233500"
+   "quelle": "https://publications.americanalpineclub.org/articles/12194233500",
+   "offen": "Name war „Hochlager zwischen Seracs (9.700 Fuß, Lage aus dem Gitter)“."
   },
   {
    "art": "markant",
-   "name": "Schulter auf 8.100 Fuß (Lage aus dem Gitter)",
+   "name": "Schulter auf 8.100 Fuß",
    "lat": 63.5905,
    "lon": -146.434,
    "z": 2469,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://publications.americanalpineclub.org/articles/12194233500"
+   "quelle": "https://publications.americanalpineclub.org/articles/12194233500",
+   "offen": "Name war „Schulter auf 8.100 Fuß (Lage aus dem Gitter)“."
   },
   {
    "art": "scharte",
-   "name": "Sattel am Fuß des Westgrats (Lage und Höhe aus dem Gitter)",
+   "name": "Sattel am Fuß des Westgrats",
    "lat": 63.5305,
    "lon": -146.531,
    "z": 2792,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://tokairservice.com/eastern-alaska-range/mount-moffit"
+   "quelle": "https://tokairservice.com/eastern-alaska-range/mount-moffit",
+   "offen": "Name war „Sattel am Fuß des Westgrats (Lage und Höhe aus dem Gitter)“."
   }
  ],
  "bemerkung_orte": "Gipfel nach Wikipedia (63 34 06 N, 146 23 55 W), Höhe 3.969 m (Liste und AAJ), das Höhengitter zeigt 3.963 m. Zwischenpunkte sind aus dem Höhengitter berechnet, deshalb geschätzt.",
@@ -95,21 +99,21 @@
    "linie_art": "grat",
    "wegpunkte": [
     {
-     "name": "Basislager am Fuß des Blitz-Grats (4.750 Fuß, Lage aus dem Gitter)",
+     "name": "Basislager am Fuß des Blitz-Grats (4.750 Fuß)",
      "lat": 63.612,
      "lon": -146.435,
      "z": 1453,
      "genau": "geschätzt"
     },
     {
-     "name": "Schulter auf 8.100 Fuß (Lage aus dem Gitter)",
+     "name": "Schulter auf 8.100 Fuß",
      "lat": 63.5905,
      "lon": -146.434,
      "z": 2469,
      "genau": "geschätzt"
     },
     {
-     "name": "Hochlager zwischen Seracs (9.700 Fuß, Lage aus dem Gitter)",
+     "name": "Hochlager zwischen Seracs (9.700 Fuß)",
      "lat": 63.5815,
      "lon": -146.43,
      "z": 2957,
@@ -264,7 +268,7 @@
   },
   {
    "id": "ROUTE_MOUNT_MOFFIT_WEST_RIDGE",
-   "name": "Westgrat (Südwestgrat, keine Begehung belegt)",
+   "name": "Westgrat (Südwestgrat)",
    "art": "ROUTE",
    "wichtig": "C",
    "jahr": null,
@@ -279,7 +283,7 @@
    "linie_art": "grat",
    "wegpunkte": [
     {
-     "name": "Sattel am Fuß des Westgrats (Lage und Höhe aus dem Gitter)",
+     "name": "Sattel am Fuß des Westgrats",
      "lat": 63.5305,
      "lon": -146.531,
      "z": 2792,
@@ -387,7 +391,7 @@
     "https://americanalpineclub.org/publications/aaj/mt-moffit-enthalpy-ridge-northeast-ridge/",
     "https://en.wikipedia.org/wiki/Mount_Moffit"
    ],
-   "offen": "Dieser Eintrag ist rein geschätzt. Tok Air Service nennt als einzige Route auf der Westseite den Nordwestgrat, keine gelesene Quelle nennt eine Begehung eines Westgrats oder Südwestgrats. Nur der AAJ-Bericht über die Entropy Wall erwähnt, dass die Seilschaft beim Abstieg zuerst fälschlich auf den Südwestgrat kam und zurückging, der Grat ist also bekannt, aber nicht als Route beschrieben. Verlauf aus dem Höhengitter (Sattel auf rund 2.790 m, Westgrat zum Gipfel), die Abschnitte sind Annahmen. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.963 m gegen 3.969 m) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. Nachtrag 1963. vor_1963 false, weil die Erstbesteigung 1942 über den westlichen Nordgrat führte und die zweite Besteigung des Berges erst 1975 gelang.",
+   "offen": "Dieser Eintrag ist rein geschätzt. Tok Air Service nennt als einzige Route auf der Westseite den Nordwestgrat, keine gelesene Quelle nennt eine Begehung eines Westgrats oder Südwestgrats. Nur der AAJ-Bericht über die Entropy Wall erwähnt, dass die Seilschaft beim Abstieg zuerst fälschlich auf den Südwestgrat kam und zurückging, der Grat ist also bekannt, aber nicht als Route beschrieben. Verlauf aus dem Höhengitter (Sattel auf rund 2.790 m, Westgrat zum Gipfel), die Abschnitte sind Annahmen. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.963 m gegen 3.969 m) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. Nachtrag 1963. vor_1963 false, weil die Erstbesteigung 1942 über den westlichen Nordgrat führte und die zweite Besteigung des Berges erst 1975 gelang. Name in der Recherche war „Westgrat (Südwestgrat, keine Begehung belegt)“.",
    "gesucht": [
     "Mt. Moffit Hayes Range northwest ridge southwest face climbing",
     "Mount Moffit Alaska Range first ascent route",
@@ -402,7 +406,7 @@
   },
   {
    "id": "ROUTE_MOUNT_MOFFIT_SOUTH_FACE",
-   "name": "Südseite (keine Begehung belegt)",
+   "name": "Südseite",
    "art": "ROUTE",
    "wichtig": "C",
    "jahr": null,
@@ -508,7 +512,7 @@
     "https://en.wikipedia.org/wiki/Mount_Moffit",
     "https://americanalpineclub.org/publications/aaj/mt-moffit-enthalpy-ridge-northeast-ridge/"
    ],
-   "offen": "Dieser Eintrag ist rein geschätzt. Keine gelesene Quelle nennt eine Südwand oder eine Route auf der Südseite des Moffit (Tok Air Service nennt nur Nordwestgrat und Nordwand, die Seite von Wikipedia hat ein Foto von Süden). Verlauf aus dem Höhengitter, die Abschnitte sind Annahmen. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.963 m gegen 3.969 m) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. Nachtrag 1963. vor_1963 false, weil die Erstbesteigung 1942 über den westlichen Nordgrat führte und die zweite Besteigung des Berges erst 1975 gelang.",
+   "offen": "Dieser Eintrag ist rein geschätzt. Keine gelesene Quelle nennt eine Südwand oder eine Route auf der Südseite des Moffit (Tok Air Service nennt nur Nordwestgrat und Nordwand, die Seite von Wikipedia hat ein Foto von Süden). Verlauf aus dem Höhengitter, die Abschnitte sind Annahmen. Koordinaten und Höhen der Zwischenpunkte stammen aus dem Höhengitter (Copernicus 30 m, höchste Zelle 3.963 m gegen 3.969 m) und sind geschätzt. Winkel sind, wo kein Bericht sie nennt, aus dem Gitter und eher zu flach. Nachtrag 1963. vor_1963 false, weil die Erstbesteigung 1942 über den westlichen Nordgrat führte und die zweite Besteigung des Berges erst 1975 gelang. Name in der Recherche war „Südseite (keine Begehung belegt)“.",
    "gesucht": [
     "Mt. Moffit Hayes Range northwest ridge southwest face climbing",
     "Mount Moffit Alaska Range first ascent route",
@@ -1176,7 +1180,7 @@
    "name": "Leichtester Weg, Nordwestgrat",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1942,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1188,21 +1192,21 @@
    "linie_art": "grat",
    "wegpunkte": [
     {
-     "name": "Basislager am Fuß des Blitz-Grats (4.750 Fuß, Lage aus dem Gitter)",
+     "name": "Basislager am Fuß des Blitz-Grats (4.750 Fuß)",
      "lat": 63.612,
      "lon": -146.435,
      "z": 1453,
      "genau": "geschätzt"
     },
     {
-     "name": "Schulter auf 8.100 Fuß (Lage aus dem Gitter)",
+     "name": "Schulter auf 8.100 Fuß",
      "lat": 63.5905,
      "lon": -146.434,
      "z": 2469,
      "genau": "geschätzt"
     },
     {
-     "name": "Hochlager zwischen Seracs (9.700 Fuß, Lage aus dem Gitter)",
+     "name": "Hochlager zwischen Seracs (9.700 Fuß)",
      "lat": 63.5815,
      "lon": -146.43,
      "z": 2957,
@@ -1350,15 +1354,16 @@
     "Treffer https://en.wikipedia.org/wiki/Mount_Moffit",
     "Treffer https://cavac.at/cavacopedia/Mount%20Moffit"
    ],
-   "vor_1963": false,
-   "gleich_wie": "ROUTE_MOUNT_MOFFIT_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MOUNT_MOFFIT_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "jahr_genau": "genau"
   },
   {
    "id": "MM_NEU_MOUNT_MOFFIT_ABSTIEG",
    "name": "Üblicher Abstieg, Nordwestgrat",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1942,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1370,21 +1375,21 @@
    "linie_art": "grat",
    "wegpunkte": [
     {
-     "name": "Basislager am Fuß des Blitz-Grats (4.750 Fuß, Lage aus dem Gitter)",
+     "name": "Basislager am Fuß des Blitz-Grats (4.750 Fuß)",
      "lat": 63.612,
      "lon": -146.435,
      "z": 1453,
      "genau": "geschätzt"
     },
     {
-     "name": "Schulter auf 8.100 Fuß (Lage aus dem Gitter)",
+     "name": "Schulter auf 8.100 Fuß",
      "lat": 63.5905,
      "lon": -146.434,
      "z": 2469,
      "genau": "geschätzt"
     },
     {
-     "name": "Hochlager zwischen Seracs (9.700 Fuß, Lage aus dem Gitter)",
+     "name": "Hochlager zwischen Seracs (9.700 Fuß)",
      "lat": 63.5815,
      "lon": -146.43,
      "z": 2957,
@@ -1532,8 +1537,9 @@
     "Abruf https://americanalpineclub.org/publications/aaj/the-entropy-wall-a-direct-route-up-mt-moffits-north-face/",
     "Abruf https://americanalpineclub.org/publications/aaj/mt-moffit-enthalpy-ridge-northeast-ridge/"
    ],
-   "vor_1963": false,
-   "gleich_wie": "ROUTE_MOUNT_MOFFIT_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MOUNT_MOFFIT_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "jahr_genau": "genau"
   }
  ]
 }

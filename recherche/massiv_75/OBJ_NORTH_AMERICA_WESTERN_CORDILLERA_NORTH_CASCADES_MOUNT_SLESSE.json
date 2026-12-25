@@ -1787,9 +1787,9 @@
    "name": "Üblicher Abstieg (Crossover Pass)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1927,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": null,
@@ -1979,7 +1979,8 @@
     "Mount Slesse southwest route Crossover descent scramble description notch first ascent 1927 line",
     "Seite geöffnet: https://www.mountainproject.com/v/northeast-buttress/106108831 (Northeast Buttress)"
    ],
-   "offen": "Als Aufstiegslinie eingetragen, gegangen wird sie abwärts. runter nach dem Crossover Pass. Abschnitt 2019 abgerutscht, Lage prüfen. Punkte geschätzt"
+   "offen": "Als Aufstiegslinie eingetragen, gegangen wird sie abwärts. runter nach dem Crossover Pass. Abschnitt 2019 abgerutscht, Lage prüfen. Punkte geschätzt",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

@@ -368,9 +368,9 @@
    "name": "Abstieg über Nordgrat und Nordostwand",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1948,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "mit Abseilen",
@@ -469,7 +469,8 @@
    "gesucht": [
     "Seite geöffnet https://publications.americanalpineclub.org/articles/12199018701 descent",
     "Nevado Santa Cruz 1948 Marmillod cara noreste arista norte ruta original cara oeste primera"
-   ]
+   ],
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_SANTA_CRUZ_NORDSPORN_1977",
@@ -1627,11 +1628,11 @@
    "name": "Südwestwand (Route Sombardier)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1979,
    "erstbegeher": [
     "Sombardier"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -1754,16 +1755,17 @@
     "Santa Cruz 6241 Peru south face OR west face OR southwest ridge new route American Alpine Journal",
     "Santa Cruz Peru southwest ridge 1980 first ascent OR German direct south face 1977 OR west face original party",
     "Nevado Santa Cruz 1948 Marmillod cara noreste arista norte ruta original cara oeste primera"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_SANTA_CRUZ_WEST_FACE_TO_WEST_RIDGE",
    "name": "Westwand mit Ausstieg über den Westgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1988,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -1909,7 +1911,8 @@
     "Santa Cruz 6241 Peru south face OR west face OR southwest ridge new route American Alpine Journal",
     "Santa Cruz Peru southwest ridge 1980 first ascent OR German direct south face 1977 OR west face original party",
     "Nevado Santa Cruz 1948 Marmillod cara noreste arista norte ruta original cara oeste primera"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_SANTA_CRUZ_WESTWAND_1988",

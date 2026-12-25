@@ -39,7 +39,7 @@
  "routen": [
   {
    "id": "ROUTE_MX_MALYOVITSA_NORTH_WALL",
-   "name": "Nordostwand, Klassische Führe (Nordwand der Liste)",
+   "name": "Nordostwand, Klassische Führe",
    "art": "ROUTE",
    "wichtig": "A",
    "jahr": 1938,
@@ -161,7 +161,7 @@
     "https://www.summitpost.org/malyovitsa/155165",
     "https://en.wikipedia.org/wiki/Malyovitsa"
    ],
-   "offen": "Die Angaben zur Wandhöhe schwanken zwischen 124 und 300 m, Wikipedia nennt etwa 200 m. Erste Winterbegehung 1959 durch Atanasov und Beshev. Verlauf in der Wand geschätzt.",
+   "offen": "Die Angaben zur Wandhöhe schwanken zwischen 124 und 300 m, Wikipedia nennt etwa 200 m. Erste Winterbegehung 1959 durch Atanasov und Beshev. Verlauf in der Wand geschätzt. Name in der Recherche war „Nordostwand, Klassische Führe (Nordwand der Liste)“.",
    "gesucht": [
     "Seite geöffnet https://www.climbingguidebg.com/bg/cdb-info?idroute=620 (Klassische Führe)",
     "Seite geöffnet https://en.wikipedia.org/wiki/Malyovitsa (Nordwand)",
@@ -177,7 +177,7 @@
    "name": "Nordostwand, Diagonale",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1925,
    "erstbegeher": "Nicht angegeben",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -298,14 +298,15 @@
    "gesucht": [
     "Seite geöffnet https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide (Routenliste)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MALYOVITSA_NASKO",
    "name": "Nordostwand, Nasko",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1940,
    "erstbegeher": "Nicht angegeben",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -426,14 +427,15 @@
    "gesucht": [
     "Seite geöffnet https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide (Routenliste)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MALYOVITSA_KAMINITE",
    "name": "Nordostwand, Kaminite (die Kamine)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1960,
    "erstbegeher": "Nicht angegeben",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -554,14 +556,15 @@
    "gesucht": [
     "Seite geöffnet https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide (Routenliste)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MALYOVITSA_KAVKAZ",
    "name": "Nordostwand, Kavkaz",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1960,
    "erstbegeher": "Nicht angegeben",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -682,14 +685,15 @@
    "gesucht": [
     "Seite geöffnet https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide (Routenliste)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MALYOVITSA_SINEVA",
    "name": "Nordostwand, Sineva",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1972,
    "erstbegeher": "Nicht angegeben",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -810,14 +814,15 @@
    "gesucht": [
     "Seite geöffnet https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide (Routenliste)"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MALYOVITSA_NORDWESTGRAT",
    "name": "Nordwestgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1910,
    "erstbegeher": "Nicht angegeben",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -915,14 +920,15 @@
    "gesucht": [
     "Seite geöffnet https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide (Nordwestwand)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MALYOVITSA_NORDOSTGRAT",
    "name": "Direkt über den Nordostgrat",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": "Unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1068,14 +1074,15 @@
     "Seite geöffnet https://www.10adventures.com/hikes/rila/malyovitsa-hike/ (Nordostgrat)",
     "Malyovitsa north face climbing routes grades Savadzhiev route V+ Vezhdite ridge climbing"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MALYOVITSA_OSTGRAT",
    "name": "Winterweg über den Ostgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": "Unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1219,14 +1226,15 @@
    "gesucht": [
     "Seite geöffnet https://www.10adventures.com/hikes/rila/malyovitsa-hike/ (Ostgrat)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MALYOVITSA_RILAKLOSTER",
    "name": "Von Süden vom Rilakloster über Damga",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": "Unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1347,14 +1355,15 @@
    "gesucht": [
     "Seite geöffnet https://www.summitpost.org/malyovitsa/155165 (Zugänge)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MALYOVITSA_LEICHTESTER_WEG",
    "name": "Leichtester Weg: über Hirschsee und Nordrücken",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": "Üblicher Sommerweg",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1500,14 +1509,15 @@
     "Seite geöffnet https://www.10adventures.com/hikes/rila/malyovitsa-hike/ (üblicher Weg)",
     "Мальовица северна стена 1938 първо изкачване алпинизъм маршрут Рила"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MALYOVITSA_ABSTIEG",
    "name": "Abstieg über den Nordrücken zur Hütte",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": "Üblicher Rückweg",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1651,7 +1661,8 @@
    "gesucht": [
     "Seite geöffnet https://www.10adventures.com/hikes/rila/malyovitsa-hike/ (Abstieg)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

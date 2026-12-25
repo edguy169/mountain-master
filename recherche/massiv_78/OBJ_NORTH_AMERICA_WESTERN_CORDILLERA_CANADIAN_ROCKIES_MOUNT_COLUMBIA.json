@@ -493,11 +493,11 @@
    "name": "Westgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1940,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": null,
    "grad_uiaa": null,
    "wert_fels": 3,
@@ -618,7 +618,8 @@
     "https://www.summitpost.org/mount-columbia/150402",
     "https://mountainproject.com/area/106998822/mount-columbia-3747m"
    ],
-   "offen": "In keiner gelesenen Seite als Route beschrieben. Linie, Gelände und Schwierigkeit geschätzt, das alte Jahr 1972 ist nicht belegt."
+   "offen": "In keiner gelesenen Seite als Route beschrieben. Linie, Gelände und Schwierigkeit geschätzt, das alte Jahr 1972 ist nicht belegt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_COLUMBIA_SUEDGRAT",

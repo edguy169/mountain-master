@@ -64,7 +64,7 @@
    "name": "Naro-Moru-Weg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1920,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -190,8 +190,9 @@
     "Naro Moru Route Mount Kenya Wanderung Beschreibung Höhenmeter Mackinder's Camp Point Lenana Tagesetappe",
     "Mackinder's Camp to Point Lenana summit night hike scree Austrian Hut fixed ladder description"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_POINT_LENANA_CHOGORIA_ROUTE",
@@ -335,7 +336,7 @@
    "name": "Sirimon-Weg",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1920,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -437,15 +438,16 @@
     "Sirimon Route Mount Kenya Wanderung Shipton's Camp Point Lenana Aufstieg Harris Tarn Beschreibung",
     "Shipton's Camp to Point Lenana trip report north side scree Harris Tarn scramble hours"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_POINT_LENANA_LEICHTESTER_WEG",
    "name": "Leichtester Weg (Naro Moru)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1920,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -571,16 +573,17 @@
     "Naro Moru Route Mount Kenya Wanderung Beschreibung Höhenmeter Mackinder's Camp Point Lenana Tagesetappe",
     "Mackinder's Camp to Point Lenana summit night hike scree Austrian Hut fixed ladder description"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "verlauf": "gelaende",
-   "gleich_wie": "ROUTE_POINT_LENANA_NARO_MORU_ROUTE"
+   "gleich_wie": "ROUTE_POINT_LENANA_NARO_MORU_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_POINT_LENANA_ABSTIEG",
    "name": "Abstieg nach Naro Moru",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1920,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -706,9 +709,10 @@
     "Naro Moru Route Mount Kenya Wanderung Beschreibung Höhenmeter Mackinder's Camp Point Lenana Tagesetappe",
     "Mackinder's Camp to Point Lenana summit night hike scree Austrian Hut fixed ladder description"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "verlauf": "gelaende",
-   "gleich_wie": "ROUTE_POINT_LENANA_NARO_MORU_ROUTE"
+   "gleich_wie": "ROUTE_POINT_LENANA_NARO_MORU_ROUTE",
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_fehlend": "Restliche Zustiegswege durch Wald und Moor (Meru, Kamweti, Burguret, Timau) sind nicht aufgenommen."

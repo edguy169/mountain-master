@@ -323,7 +323,7 @@
    "name": "Nordostgrat",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1992,
    "erstbegeher": "Unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -444,7 +444,8 @@
    "gesucht": [
     "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_2009_files/AJ%202009%20104-110%20Lloyd%20Mongolia.pdf (Nordostgrat)"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KHUITEN_EAST_RIDGE_1992",
@@ -772,7 +773,7 @@
    "name": "Leichtester Weg: Potanin-Gletscher und Nordgrat",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1956,
    "erstbegeher": "Üblicher Weg",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -894,15 +895,16 @@
    "gesucht": [
     "Seite geöffnet https://summitpost.org/mount-kh-iten/933720 (üblicher Weg)"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_KHITEN_PEAK_POTANIN_GLACIER_ROUTE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_KHITEN_PEAK_POTANIN_GLACIER_ROUTE",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_KHUITEN_ABSTIEG",
    "name": "Abstieg über Nordgrat und Potanin-Gletscher",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1956,
    "erstbegeher": "Üblicher Rückweg",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1024,7 +1026,8 @@
    "gesucht": [
     "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-mongolia-altai-mountains-huiten-a-k-a-khuiten-uul-first-winter-ascent-of-north-ridge/ (Abstieg)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   }
  ]
 }

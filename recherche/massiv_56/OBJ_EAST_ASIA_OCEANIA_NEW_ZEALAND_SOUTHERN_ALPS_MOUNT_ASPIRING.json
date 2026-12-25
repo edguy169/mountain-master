@@ -671,7 +671,7 @@
    "name": "Santa Claws",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1973,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -767,14 +767,15 @@
    ],
    "offen": "Namen und Jahr fehlen.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ASPIRING_MIXED_ASPIRATIONS",
    "name": "Mixed Aspirations",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1973,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -872,14 +873,15 @@
    "vor_1963": false,
    "gesucht": [
     "Seite geöffnet: https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face (Mixed Aspirations)"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ASPIRING_24_HOUR_PARTY_PEOPLE",
    "name": "24 Hour Party People",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1976,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -977,7 +979,8 @@
    "vor_1963": false,
    "gesucht": [
     "Seite geöffnet: https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face (24 Hour Party People)"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ASPIRING_WHISTON_HYSLOP",
@@ -1196,7 +1199,7 @@
    "name": "Shooting Star",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1973,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1294,14 +1297,15 @@
    "vor_1963": false,
    "gesucht": [
     "Seite geöffnet: https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face (Shooting Star)"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ASPIRING_SHOOTING_THAR",
    "name": "Shooting Thar",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1973,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1397,14 +1401,15 @@
    ],
    "offen": "Winterverbindung. Namen und Jahr fehlen.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ASPIRING_LEO_HUGO",
    "name": "Leo Hugo",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1973,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1500,14 +1505,15 @@
    ],
    "offen": "Beginnt links der Shiny Beast. Wo oben ausgestiegen wird, ist nicht belegt.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ASPIRING_SHINY_BEAST",
    "name": "Shiny Beast",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1973,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1603,14 +1609,15 @@
    ],
    "offen": "Neun Seillängen, mit Biwak unter dem Grat. Jahr und Namen fehlen.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ASPIRING_KIA_RAPU",
    "name": "Kia rapu i tōku māramatanga",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1973,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1706,14 +1713,15 @@
    ],
    "offen": "300 m bis zum Grat. Jahr und Namen fehlen.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ASPIRING_CHOCOLATE_FISH",
    "name": "Chocolate Fish Route",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1973,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1809,14 +1817,15 @@
    ],
    "offen": "Variante als Zustieg zum Coxcomb. Jahr und Namen fehlen.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ASPIRING_THALES",
    "name": "Thales",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1973,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1912,7 +1921,8 @@
    ],
    "offen": "Belegt ist nur der Name in der Südwand. Linie und Werte sind frei geschätzt.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ASPIRING_COXCOMB_RIDGE",
@@ -2179,7 +2189,7 @@
    "name": "North Buttress",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1973,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2301,7 +2311,8 @@
    "gesucht": [
     "Mount Aspiring Tititea climbnz North West Ridge South West Ridge Coxcomb South Face first ascent",
     "Seite geöffnet: https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea (North Buttress)"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ASPIRING_WEST_FACE_1909",
@@ -2416,7 +2427,7 @@
    "name": "Shipowner Ridge",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1972,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2537,14 +2548,15 @@
    "vor_1963": false,
    "gesucht": [
     "Seite geöffnet: https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge (Shipowner Ridge)"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ASPIRING_THE_RAMP",
    "name": "The Ramp",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1973,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2665,7 +2677,8 @@
    "vor_1963": false,
    "gesucht": [
     "Seite geöffnet: https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge (The Ramp)"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ASPIRING_LEICHTESTER_WEG",

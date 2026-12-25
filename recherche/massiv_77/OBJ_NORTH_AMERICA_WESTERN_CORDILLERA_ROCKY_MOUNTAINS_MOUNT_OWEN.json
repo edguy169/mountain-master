@@ -53,9 +53,9 @@
    "name": "West Ledges",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1935,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "II, 5.1",
@@ -202,7 +202,8 @@
     "Mount Owen 1930 first ascent route Underhill Fryxell Valhalla west side ledges summit knob account Teton Glacier",
     "Mount Owen \"West Ledges\" Teton first climbed by Petzoldt route Valhalla Canyon"
    ],
-   "offen": "Jahr und Erstbegeher nicht belegt. Der alte Name Erstbegehungsroute ist nicht bestätigt, Mountain Project ordnet die Erstbesteigung 1930 dem Ostgrat zu. Verlauf geschätzt"
+   "offen": "Jahr und Erstbegeher nicht belegt. Der alte Name Erstbegehungsroute ist nicht bestätigt, Mountain Project ordnet die Erstbesteigung 1930 dem Ostgrat zu. Verlauf geschätzt",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOUNT_OWEN_EAST_RIDGE",

@@ -409,9 +409,9 @@
    "name": "Südwand",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1978,
    "erstbegeher": "unbekannt",
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "kein Grad bekannt",
@@ -547,7 +547,8 @@
     "Kun south face first ascent attempt Colin Haley Nun Kun expedition south side route",
     "Kun 7077 m routes first ascent 1913 Piacenza northeast ridge; new routes south face, north ridge, west face ascents",
     "Kun peak Ladakh new route AAJ southwest face OR south face OR north face OR east ridge first ascent expedition"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KUN_LEICHTESTER_WEG",

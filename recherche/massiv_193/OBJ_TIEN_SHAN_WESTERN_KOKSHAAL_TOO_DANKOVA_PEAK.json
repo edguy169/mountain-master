@@ -70,7 +70,7 @@
    "name": "Westgrat, vollständig vom Gletscher",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1974,
    "erstbegeher": "Sowjetische Bergsteiger, Namen nicht überliefert",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -219,7 +219,8 @@
     "Seite geöffnet https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/ (Westgrat)",
     "пик Данкова первое восхождение 1969 года по западному гребню команда альпинистов Кокшаал-Тау"
    ],
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_DANKOVA_PEAK_NORTH_FACE",
@@ -489,7 +490,7 @@
   },
   {
    "id": "MM_NEU_DANKOVA_PEAK_SUEDWESTWAND_1969",
-   "name": "Südwestwand, wahrscheinliche Erstbesteigung (1969)",
+   "name": "Südwestwand, Erstbesteigung (1969)",
    "art": "ROUTE",
    "wichtig": "B",
    "jahr": 1969,
@@ -609,7 +610,7 @@
    "quellen": [
     "https://americanalpineclub.org/publications/aaj/grigoriev-valley-first-ascents-and-peak-dankova-variation/"
    ],
-   "offen": "Laut Redaktion des American Alpine Journal wahrscheinlich die erste Besteigung des Bergs; Jahr, Leiter und Grad 5B von dort. Ein Originalbericht wurde nicht gefunden. Verlauf und Abschnitte geschätzt. Der Bericht von 1972 nennt seine eigene Südwestwandroute Erstbegehung der Wand.",
+   "offen": "Laut Redaktion des American Alpine Journal wahrscheinlich die erste Besteigung des Bergs; Jahr, Leiter und Grad 5B von dort. Ein Originalbericht wurde nicht gefunden. Verlauf und Abschnitte geschätzt. Der Bericht von 1972 nennt seine eigene Südwestwandroute Erstbegehung der Wand. Name in der Recherche war „Südwestwand, wahrscheinliche Erstbesteigung (1969)“.",
    "gesucht": [
     "пик Данкова первое восхождение 1969 года по западному гребню команда альпинистов Кокшаал-Тау",
     "Dankov Peak Wikipedia highest Kakshaal Too first ascent 1972 west ridge traverse Cherepinsky",

@@ -63,7 +63,7 @@
  "routen": [
   {
    "id": "ROUTE_AIGUILLE_DU_PEIGNE_SOUTH_RIDGE_NORMAL_ROUTE",
-   "name": "Normalweg über den Südgrat (nur Name mit Angaben)",
+   "name": "Normalweg über den Südgrat",
    "art": "ROUTE",
    "wichtig": "C",
    "jahr": null,
@@ -177,7 +177,7 @@
     "Abruf https://www.ukclimbing.com/logbook/c.php?i=72202",
     "Abruf https://summitpost.org/arete-des-papillons/341384"
    ],
-   "offen": "Nur der Name ist belegt. Ein UKC-Artikel nennt den Normalweg der Peigne AD+ 4c, ein gutes Kletterabenteuer, bei dem die Wegfindung der Schlüssel ist. Rockfax (UKC) beschreibt, dass der Normalweg zur Brèche (3.043 m) führt und dort die Südwestgrat-Variante abzweigt, 20 m am Grat mit Rissen 4b, dann weiter zum Gipfelblock, der Abstieg läuft über Abseile (25 m) am Weg zurück. SummitPost beschreibt den Abstieg des Normalwegs über steile Bänder auf der rechten Seite und ein Abseilen zum kleinen Gletscher. Weder Verlauf noch Erstbegeher des Normalwegs stehen in einer gelesenen Quelle, das Jahr 1901 aus daten/routen.json ist ohne Quelle und steht nicht als Jahr. Zustieg ab Plan de l’Aiguille (2.207 m nach Hüttenliste), alle Höhen dazwischen sind geschätzt."
+   "offen": "Nur der Name ist belegt. Ein UKC-Artikel nennt den Normalweg der Peigne AD+ 4c, ein gutes Kletterabenteuer, bei dem die Wegfindung der Schlüssel ist. Rockfax (UKC) beschreibt, dass der Normalweg zur Brèche (3.043 m) führt und dort die Südwestgrat-Variante abzweigt, 20 m am Grat mit Rissen 4b, dann weiter zum Gipfelblock, der Abstieg läuft über Abseile (25 m) am Weg zurück. SummitPost beschreibt den Abstieg des Normalwegs über steile Bänder auf der rechten Seite und ein Abseilen zum kleinen Gletscher. Weder Verlauf noch Erstbegeher des Normalwegs stehen in einer gelesenen Quelle, das Jahr 1901 aus daten/routen.json ist ohne Quelle und steht nicht als Jahr. Zustieg ab Plan de l’Aiguille (2.207 m nach Hüttenliste), alle Höhen dazwischen sind geschätzt. Name in der Recherche war „Normalweg über den Südgrat (nur Name mit Angaben)“."
   },
   {
    "id": "ROUTE_AIGUILLE_DU_PEIGNE_PAPILLONS_RIDGE",
@@ -329,8 +329,8 @@
    "name": "Contamine-Labrunie-Vaucher, Südwestwand des Gendarme Rouge",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "jahr_genau": "wahrscheinlich",
+   "jahr": 1965,
+   "jahr_genau": "geschätzt",
    "erstbegeher": "Contamine, Labrunie und Vaucher (Jahr nicht belegt)",
    "rang_bis_1962": null,
    "frei_bis_1962": null,

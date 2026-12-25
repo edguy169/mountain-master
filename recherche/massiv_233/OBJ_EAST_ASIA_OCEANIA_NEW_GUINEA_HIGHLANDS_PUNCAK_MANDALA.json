@@ -177,7 +177,7 @@
    "name": "Nordseite über Platten (heutiger Weg)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 2013,
    "erstbegeher": "unbekannt, begangen 2013 von Dan Zokaites und Anthony Nightingale",
    "vor_1963": false,
    "rang_bis_1962": null,
@@ -301,14 +301,15 @@
     "mountainguides Trikora Mandala 2013 trip report Zokaites Mandala summit route slabs high camp north side",
     "summitpost Puncak Mandala route cave camp summit ridge Stangl 2012 ascent description",
     "Puncak Mandala Juliana Top first ascent 1959 Dutch Star Mountains expedition route"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PUNCAK_MANDALA_LEICHTESTER_WEG",
    "name": "Leichtester Weg: Nordseite",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 2013,
    "erstbegeher": "unbekannt, begangen 2013 von Dan Zokaites und Anthony Nightingale",
    "vor_1963": false,
    "rang_bis_1962": null,
@@ -433,14 +434,15 @@
     "summitpost Puncak Mandala route cave camp summit ridge Stangl 2012 ascent description",
     "Puncak Mandala Juliana Top first ascent 1959 Dutch Star Mountains expedition route"
    ],
-   "gleich_wie": "MM_NEU_PUNCAK_MANDALA_NORDSEITE"
+   "gleich_wie": "MM_NEU_PUNCAK_MANDALA_NORDSEITE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PUNCAK_MANDALA_ABSTIEG",
    "name": "Abstieg über die Nordseite",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 2013,
    "erstbegeher": "unbekannt, begangen 2013 von Dan Zokaites und Anthony Nightingale",
    "vor_1963": false,
    "rang_bis_1962": null,
@@ -565,7 +567,8 @@
     "summitpost Puncak Mandala route cave camp summit ridge Stangl 2012 ascent description",
     "Puncak Mandala Juliana Top first ascent 1959 Dutch Star Mountains expedition route"
    ],
-   "gleich_wie": "MM_NEU_PUNCAK_MANDALA_NORDSEITE"
+   "gleich_wie": "MM_NEU_PUNCAK_MANDALA_NORDSEITE",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

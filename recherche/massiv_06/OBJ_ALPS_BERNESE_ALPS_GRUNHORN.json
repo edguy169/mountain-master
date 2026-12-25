@@ -405,7 +405,7 @@
   },
   {
    "id": "ROUTE_GRUNHORN_NORTHEAST_RIDGE",
-   "name": "Nordostgrat vom Fieschergletscher (Lage nur nach dem Raster)",
+   "name": "Nordostgrat vom Fieschergletscher",
    "art": "ROUTE",
    "wichtig": "C",
    "jahr": 1913,
@@ -541,7 +541,7 @@
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/archive",
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-konkordiahuette-3158"
    ],
-   "offen": "Nur Name, Jahr und Begeher sind belegt, Verlauf und Grad nicht. Der Platzhalter in daten/routen.json (1895, „Mathias Nicolas“, Quelle „gewürfelt“) ist nicht belegt. Wikipedia nennt als Erstbegehung der Nordostgrat-Route den 26. August 1913 durch D. von Bethmann-Hollweg und O. Supersaxo; keine zweite Quelle, kein Grad, keine Beschreibung, auch nicht auf dem SAC-Portal (vier Suchen, auch auf Deutsch). Ob Supersaxo ein Führer war und in welchem Stil die beiden gingen, steht nicht in den gelesenen Quellen, deshalb Rang und frei offen. Der Verlauf ist nach dem Raster gelegt: vom Gipfel läuft nach Nordosten (Richtung 45 Grad) eine Rippe zum oberen Fieschergletscher (3220 m, Höhe 820 m unter dem Gipfel) ab; die Hütte ist der Ausgangspunkt auf der Ostseite, den Weg dahin legt SAC-Portal (Finsteraarhornhütte, Grünhornlücke, Fieschergletscher). Ob die Begeher 1913 diese Rippe meinten oder den Grat zum Klein Grünhorn (Nordnordwest), ist nicht belegt. Hangneigung, Fels IV und Eis 2 sind geschätzt. Das Raster liest den Grat unterhalb des Gipfels bis 80 m zu niedrig. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 120 m zu niedrig (Raster 3926 m gegen 4043 m).",
+   "offen": "Nur Name, Jahr und Begeher sind belegt, Verlauf und Grad nicht. Der Platzhalter in daten/routen.json (1895, „Mathias Nicolas“, Quelle „gewürfelt“) ist nicht belegt. Wikipedia nennt als Erstbegehung der Nordostgrat-Route den 26. August 1913 durch D. von Bethmann-Hollweg und O. Supersaxo; keine zweite Quelle, kein Grad, keine Beschreibung, auch nicht auf dem SAC-Portal (vier Suchen, auch auf Deutsch). Ob Supersaxo ein Führer war und in welchem Stil die beiden gingen, steht nicht in den gelesenen Quellen, deshalb Rang und frei offen. Der Verlauf ist nach dem Raster gelegt: vom Gipfel läuft nach Nordosten (Richtung 45 Grad) eine Rippe zum oberen Fieschergletscher (3220 m, Höhe 820 m unter dem Gipfel) ab; die Hütte ist der Ausgangspunkt auf der Ostseite, den Weg dahin legt SAC-Portal (Finsteraarhornhütte, Grünhornlücke, Fieschergletscher). Ob die Begeher 1913 diese Rippe meinten oder den Grat zum Klein Grünhorn (Nordnordwest), ist nicht belegt. Hangneigung, Fels IV und Eis 2 sind geschätzt. Das Raster liest den Grat unterhalb des Gipfels bis 80 m zu niedrig. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 120 m zu niedrig (Raster 3926 m gegen 4043 m). Name in der Recherche war „Nordostgrat vom Fieschergletscher (Lage nur nach dem Raster)“.",
    "gesucht": [
     "Gross Grünhorn Erstbesteigung 1865 Südwestgrat Grünegghorn Konkordiahütte Normalweg Nordostgrat",
     "Grünhorn Ostwand Ostflanke Erstbegehung Gross Grünhorn Südostgrat Erstbegehung Geschichte",
@@ -565,7 +565,7 @@
   },
   {
    "id": "ROUTE_GRUNHORN_SOUTHEAST_RIDGE",
-   "name": "Südostgrat und Südostflanke von der Finsteraarhornhütte (Lage nur nach dem Raster)",
+   "name": "Südostgrat und Südostflanke von der Finsteraarhornhütte",
    "art": "ROUTE",
    "wichtig": "B",
    "jahr": 1913,
@@ -725,7 +725,7 @@
     "https://www.bergwelten.com/t/b/44754",
     "https://www.thomascrauwels.ch/de/blog/gross-grunhorn-alpes-bernoises/"
    ],
-   "offen": "Belegt ist nur der Eintrag bei SummitPost nach Munter („Berner Alpen“): „SE-ridge and -face from the Finsteraarhorn hut: 5 h, III, G 5-6“, der Rest der Beschreibung fehlt. Die Linie ist nach dem Raster gelegt: von der Hütte nach Westen über den Fieschergletscher zum Fuß der Rippe, die vom Gipfel nach Südosten (Richtung 130 Grad) abfällt, und auf ihr zum Gipfel; die Rippe ist rund 900 m hoch (Fuß 3135 m). Hangneigung, Eis 2 und Haken sind geschätzt; Fels III steht in der Quelle. Der Südostgrat endet im Raster 120 m unter dem Gipfel; es ist deshalb keine feine Linie, die Rippe kann auch weiter nördlich oder südlicher laufen. Die Höhe der Hütte (3048 m) ist die SAC-Höhe, der Fieschergletscher liegt im Raster bei 2990 bis 3050 m, deshalb fehlt ein Zwischenpunkt auf dem Gletscher. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 120 m zu niedrig (Raster 3926 m gegen 4043 m). Nachtrag 1963. Erste Begehung des Südostgrats am 26. August 1913 (Crauwels).",
+   "offen": "Belegt ist nur der Eintrag bei SummitPost nach Munter („Berner Alpen“): „SE-ridge and -face from the Finsteraarhorn hut: 5 h, III, G 5-6“, der Rest der Beschreibung fehlt. Die Linie ist nach dem Raster gelegt: von der Hütte nach Westen über den Fieschergletscher zum Fuß der Rippe, die vom Gipfel nach Südosten (Richtung 130 Grad) abfällt, und auf ihr zum Gipfel; die Rippe ist rund 900 m hoch (Fuß 3135 m). Hangneigung, Eis 2 und Haken sind geschätzt; Fels III steht in der Quelle. Der Südostgrat endet im Raster 120 m unter dem Gipfel; es ist deshalb keine feine Linie, die Rippe kann auch weiter nördlich oder südlicher laufen. Die Höhe der Hütte (3048 m) ist die SAC-Höhe, der Fieschergletscher liegt im Raster bei 2990 bis 3050 m, deshalb fehlt ein Zwischenpunkt auf dem Gletscher. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 120 m zu niedrig (Raster 3926 m gegen 4043 m). Nachtrag 1963. Erste Begehung des Südostgrats am 26. August 1913 (Crauwels). Name in der Recherche war „Südostgrat und Südostflanke von der Finsteraarhornhütte (Lage nur nach dem Raster)“.",
    "gesucht": [
     "Gross Grünhorn Erstbesteigung 1865 Südwestgrat Grünegghorn Konkordiahütte Normalweg Nordostgrat",
     "Grünhorn Ostwand Ostflanke Erstbegehung Gross Grünhorn Südostgrat Erstbegehung Geschichte",
@@ -750,10 +750,10 @@
   },
   {
    "id": "ROUTE_GRUNHORN_EAST_FACE",
-   "name": "Ostwand, Ostpfeiler von der Finsteraarhornhütte (Lage nur nach dem Raster)",
+   "name": "Ostwand, Ostpfeiler von der Finsteraarhornhütte",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1913,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -886,7 +886,7 @@
     "https://www.planetmountain.com/en/news/alpinism/grunhorn-direttissima-climbed-by-dani-arnold-and-stephan-ruoss-in-bernese-oberland.html",
     "https://www.montagna.tv/124778/dani-arnold-scova-una-parete-inviolata-sul-grunhorn-ed-apre-con-stephan-ruoss-exile-on-main-street/"
    ],
-   "offen": "Nur der Name ist belegt. Der Platzhalter in daten/routen.json (1905, „Philippe Petit“, Quelle „gewürfelt“) ist nicht belegt; Jahr und Begeher stehen in keiner gelesenen Quelle (sechs Suchen). Bei SummitPost steht nach Munter („Berner Alpen“) nur „E-pillar, 10 h from the Finsteraarhorn hut, V-, G 8“; ich habe sie dieser Route zugeordnet, weil sie die einzige Ostroute der Quellen ist; ob der Ostpfeiler mit der „Ostwand“ des Spiels gemeint ist, ist nicht belegt (Stufe C). Die Linie liegt nach dem Raster: Fuß am Fieschergletscher (3120 m), die ostsüdöstliche Rippe (Richtung 105 Grad vom Gipfel) zu einem Absatz auf 3450 m und die Gipfelwand darüber; die Wand ist rund 920 m hoch; das Raster liest die oberen Punkte bis 65 m zu niedrig. Grade (Fels V-, Eis 2) nach Munter, Hangneigung und Haken sind geschätzt. 2018 entstand rechts oder links davon die Route Exile on Main Street (eigener Eintrag), in den Presseberichten heißt es, an der Wand habe es keine Route gegeben; das passt nicht zu einem Ostpfeiler und bleibt offen. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 120 m zu niedrig (Raster 3926 m gegen 4043 m).",
+   "offen": "Nur der Name ist belegt. Der Platzhalter in daten/routen.json (1905, „Philippe Petit“, Quelle „gewürfelt“) ist nicht belegt; Jahr und Begeher stehen in keiner gelesenen Quelle (sechs Suchen). Bei SummitPost steht nach Munter („Berner Alpen“) nur „E-pillar, 10 h from the Finsteraarhorn hut, V-, G 8“; ich habe sie dieser Route zugeordnet, weil sie die einzige Ostroute der Quellen ist; ob der Ostpfeiler mit der „Ostwand“ des Spiels gemeint ist, ist nicht belegt (Stufe C). Die Linie liegt nach dem Raster: Fuß am Fieschergletscher (3120 m), die ostsüdöstliche Rippe (Richtung 105 Grad vom Gipfel) zu einem Absatz auf 3450 m und die Gipfelwand darüber; die Wand ist rund 920 m hoch; das Raster liest die oberen Punkte bis 65 m zu niedrig. Grade (Fels V-, Eis 2) nach Munter, Hangneigung und Haken sind geschätzt. 2018 entstand rechts oder links davon die Route Exile on Main Street (eigener Eintrag), in den Presseberichten heißt es, an der Wand habe es keine Route gegeben; das passt nicht zu einem Ostpfeiler und bleibt offen. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 120 m zu niedrig (Raster 3926 m gegen 4043 m). Name in der Recherche war „Ostwand, Ostpfeiler von der Finsteraarhornhütte (Lage nur nach dem Raster)“.",
    "gesucht": [
     "Gross Grünhorn Erstbesteigung 1865 Südwestgrat Grünegghorn Konkordiahütte Normalweg Nordostgrat",
     "Grünhorn Ostwand Ostflanke Erstbegehung Gross Grünhorn Südostgrat Erstbegehung Geschichte",
@@ -905,8 +905,8 @@
     "Abruf https://www.planetmountain.com/en/news/alpinism/grunhorn-direttissima-climbed-by-dani-arnold-and-stephan-ruoss-in-bernese-oberland.html",
     "Abruf https://www.montagna.tv/124778/dani-arnold-scova-una-parete-inviolata-sul-grunhorn-ed-apre-con-stephan-ruoss-exile-on-main-street/"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_GRUNHORN_WESTFLANKE_EWIGSCHNEEFELD_1865",
@@ -1083,7 +1083,7 @@
   },
   {
    "id": "MM_NEU_GRUNHORN_WESTWAND_1950",
-   "name": "Westwand (Van der Leck, Lage nur nach dem Raster)",
+   "name": "Westwand (Van der Leck)",
    "art": "ROUTE",
    "wichtig": "C",
    "jahr": 1950,
@@ -1203,7 +1203,7 @@
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/857/ski_tour/",
     "https://peakbook.org/peakbook-element/10515/Gr%C3%BCnhorn.html"
    ],
-   "offen": "Nur Name, Jahr und Begeher sind belegt, Verlauf und Grad nicht. Wikipedia schreibt: im Sommer 1950 durchstieg G. Van der Leck die Westwand; keine zweite Quelle, kein Grad, keine Beschreibung (zwei Suchen). Das SAC-Portal nennt „die zerrissene Westwand“ nur als Skiabfahrt, die man nicht ohne Aufstieg fahren soll. Ob diese Wand mit der Westflanke der Erstbesteigung von 1865 zusammenfällt, ist nicht belegt. Die Linie ist nach dem Raster entlang der Breite 46,532 gelegt, vom Ewigschneefeld (3196 m) zum Gipfel, rund 850 m. Rang und frei bleiben offen, weil der Stil nicht bekannt ist. Hangneigung und Grade sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 120 m zu niedrig (Raster 3926 m gegen 4043 m).",
+   "offen": "Nur Name, Jahr und Begeher sind belegt, Verlauf und Grad nicht. Wikipedia schreibt: im Sommer 1950 durchstieg G. Van der Leck die Westwand; keine zweite Quelle, kein Grad, keine Beschreibung (zwei Suchen). Das SAC-Portal nennt „die zerrissene Westwand“ nur als Skiabfahrt, die man nicht ohne Aufstieg fahren soll. Ob diese Wand mit der Westflanke der Erstbesteigung von 1865 zusammenfällt, ist nicht belegt. Die Linie ist nach dem Raster entlang der Breite 46,532 gelegt, vom Ewigschneefeld (3196 m) zum Gipfel, rund 850 m. Rang und frei bleiben offen, weil der Stil nicht bekannt ist. Hangneigung und Grade sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 120 m zu niedrig (Raster 3926 m gegen 4043 m). Name in der Recherche war „Westwand (Van der Leck, Lage nur nach dem Raster)“.",
    "gesucht": [
     "Gross Grünhorn Erstbesteigung 1865 Südwestgrat Grünegghorn Konkordiahütte Normalweg Nordostgrat",
     "Grünhorn Ostwand Ostflanke Erstbegehung Gross Grünhorn Südostgrat Erstbegehung Geschichte",
@@ -1225,7 +1225,7 @@
   },
   {
    "id": "MM_NEU_GRUNHORN_WESTPFEILER_1967",
-   "name": "Westpfeiler (Blum und Frei, Lage nur nach dem Raster)",
+   "name": "Westpfeiler (Blum und Frei)",
    "art": "ROUTE",
    "wichtig": "C",
    "jahr": 1967,
@@ -1345,7 +1345,7 @@
     "https://summitpost.org/mountain/150805",
     "https://peakbook.org/peakbook-element/10515/Gr%C3%BCnhorn.html"
    ],
-   "offen": "Nur Name, Jahr und Begeher sind belegt, Verlauf und Grad nicht. Wikipedia schreibt: der Westpfeiler wurde am 27. August 1967 von C. Blum und U. Frei „schließlich“ geklettert; keine zweite Quelle, kein Grad (vier Suchen). Das Jahr liegt nach 1962: Rang und frei entfallen. Die Linie ist nach dem Raster gelegt (Rippe in Richtung 285 Grad vom Gipfel zum Ewigschneefeld, rund 750 m); ob der Pfeiler diese Rippe ist, ist nicht belegt. Grad (Fels V) und Hangneigung sind geschätzt. Möglicherweise ist C. Blum der Christoph Blum, der 2018 Dani Arnold die Ostwand empfahl (Planet Mountain); das ist nicht belegt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 120 m zu niedrig (Raster 3926 m gegen 4043 m).",
+   "offen": "Nur Name, Jahr und Begeher sind belegt, Verlauf und Grad nicht. Wikipedia schreibt: der Westpfeiler wurde am 27. August 1967 von C. Blum und U. Frei „schließlich“ geklettert; keine zweite Quelle, kein Grad (vier Suchen). Das Jahr liegt nach 1962: Rang und frei entfallen. Die Linie ist nach dem Raster gelegt (Rippe in Richtung 285 Grad vom Gipfel zum Ewigschneefeld, rund 750 m); ob der Pfeiler diese Rippe ist, ist nicht belegt. Grad (Fels V) und Hangneigung sind geschätzt. Möglicherweise ist C. Blum der Christoph Blum, der 2018 Dani Arnold die Ostwand empfahl (Planet Mountain); das ist nicht belegt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 120 m zu niedrig (Raster 3926 m gegen 4043 m). Name in der Recherche war „Westpfeiler (Blum und Frei, Lage nur nach dem Raster)“.",
    "gesucht": [
     "Gross Grünhorn Erstbesteigung 1865 Südwestgrat Grünegghorn Konkordiahütte Normalweg Nordostgrat",
     "Grünhorn Ostwand Ostflanke Erstbegehung Gross Grünhorn Südostgrat Erstbegehung Geschichte",
@@ -1498,7 +1498,7 @@
    "name": "Leichtester Weg (Normalweg über das Grünegghorn)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1865,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1780,8 +1780,8 @@
     "Treffer https://www.lehmanns.ch/media/691411/1",
     "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/archive"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "jahr_genau": "geschätzt",
    "gleich_wie": "ROUTE_GRUNHORN_FROM_KONKORDIAHUTTE_SOUTHWEST_ROUTE"
   },
   {
@@ -1789,7 +1789,7 @@
    "name": "Üblicher Abstieg (Weg des Aufstiegs)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1865,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2071,8 +2071,8 @@
     "Treffer https://www.lehmanns.ch/media/691411/1",
     "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/gruenegghorn-854/archive"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "jahr_genau": "geschätzt",
    "gleich_wie": "MM_NEU_GRUNHORN_LEICHTESTER_WEG"
   }
  ]

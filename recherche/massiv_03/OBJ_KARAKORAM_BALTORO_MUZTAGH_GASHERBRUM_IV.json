@@ -859,7 +859,7 @@
   },
   {
    "id": "ATTEMPT_GASHERBRUM_IV_1980_052",
-   "name": "Versuch 1980: Amerikaner an Südwand und Südgrat (Ostseite laut Wikipedia), bis rund 6900 m",
+   "name": "Versuch 1980: Amerikaner an Südwand und Südgrat, bis rund 6900 m",
    "art": "ATTEMPT",
    "wichtig": "C",
    "jahr": 1980,
@@ -935,7 +935,7 @@
     "https://explorersweb.com/dmitry-golovchenko-gasherbrum-iv/",
     "https://www.wikiwand.com/en/articles/Gasherbrum_IV"
    ],
-   "offen": "Nur Name, Jahr und Höhe sind belegt. Der Eintrag heißt in `daten/routen.json` „East Face“. Seyfferth schreibt „amerikanischer Versuch an der Südwand und am Südgrat, ca. 6900 m“; Golovchenko schreibt „1980, Südwand“; Wikipedia (Wikiwand) nennt „Ostwand, wegen Wetters gescheitert“. Ich nehme die Höhe von Seyfferth und gebe die Wand mit beiden Namen an. Die Lage des Punktes bei 6000 m ist geschätzt.",
+   "offen": "Nur Name, Jahr und Höhe sind belegt. Der Eintrag heißt in `daten/routen.json` „East Face“. Seyfferth schreibt „amerikanischer Versuch an der Südwand und am Südgrat, ca. 6900 m“; Golovchenko schreibt „1980, Südwand“; Wikipedia (Wikiwand) nennt „Ostwand, wegen Wetters gescheitert“. Ich nehme die Höhe von Seyfferth und gebe die Wand mit beiden Namen an. Die Lage des Punktes bei 6000 m ist geschätzt. Name in der Recherche war „Versuch 1980: Amerikaner an Südwand und Südgrat (Ostseite laut Wikipedia), bis rund 6900 m“.",
    "gesucht": [
     "Abruf https://www.himalaya-info.org/PDF-Dateien/Gasherbrum%20IV.pdf",
     "Abruf https://explorersweb.com/dmitry-golovchenko-gasherbrum-iv/",
@@ -1124,7 +1124,7 @@
   },
   {
    "id": "MM_NEU_GASHERBRUM_IV_LEICHTESTER_WEG",
-   "name": "Leichtester Weg: Nordwestgrat (laut Wikipedia die leichteste Route)",
+   "name": "Leichtester Weg: Nordwestgrat",
    "art": "ROUTE",
    "wichtig": "A",
    "jahr": 1986,
@@ -1292,7 +1292,7 @@
     "https://www.himalaya-info.org/PDF-Dateien/Gasherbrum%20IV.pdf",
     "https://alpinist.com/?p=54800"
    ],
-   "offen": "Gleiche Linie wie ROUTE_GASHERBRUM_IV_NORTHWEST_RIDGE. Wikipedia führt den Nordwestgrat als leichteste Route. Vor 1986 war die einzige Route der Nordostgrat von 1958.",
+   "offen": "Gleiche Linie wie ROUTE_GASHERBRUM_IV_NORTHWEST_RIDGE. Wikipedia führt den Nordwestgrat als leichteste Route. Vor 1986 war die einzige Route der Nordostgrat von 1958. Name in der Recherche war „Leichtester Weg: Nordwestgrat (laut Wikipedia die leichteste Route)“.",
    "gesucht": [
     "Abruf https://www.himalaya-info.org/PDF-Dateien/Gasherbrum%20IV.pdf",
     "Suchtreffer zur Suche himalaya-info.org Gasherbrum IV Geschichte Erstbesteigung 1958 Bonatti Mauri Nordostgrat Shining Wall 1985: Wikipedia Gasherbrum IV (Easiest route: Northwest Ridge)"
@@ -1306,7 +1306,7 @@
    "name": "Üblicher Abstieg: Nordwestgrat (Kurtyka und Schauer stiegen 1985 so ab)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1986,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,

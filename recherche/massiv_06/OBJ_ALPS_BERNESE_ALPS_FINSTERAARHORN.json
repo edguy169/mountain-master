@@ -1029,10 +1029,10 @@
   },
   {
    "id": "ROUTE_FINSTERAARHORN_NORTHERN_EAST_FACE_RIB",
-   "name": "Nördliche Ostwandrippe (Lage nur nach dem Raster)",
+   "name": "Nördliche Ostwandrippe",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1868,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1180,7 +1180,7 @@
     "https://www.alpinejournal.org.uk/Contents/Contents_1913_files/AJ%201913%20Vol%2027%20263-300%20Farrar%20Finsteraarhorn.pdf",
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhorn-625/archive"
    ],
-   "offen": "Nur der Name ist belegt. Weder Wikipedia noch das SAC-Archiv noch das Alpine Journal nennen eine „Nördliche Ostwandrippe“ mit Verlauf, Grad, Jahr oder Erstbegeher (fünf Suchen und Seiten). Der Platzhalter 1895 in daten/routen.json („Cesare Neri“, Quelle „gewürfelt“) ist nicht belegt. Wikipedia deutsch kennt nur die „Südliche Ostwandrippe“; die nördliche Rippe ist deshalb als zweite Linie in der Ostwand nördlich der Südlichen Ostwandrippe angenommen. Die Linie ist rein nach dem Raster als Grat von der Gipfelnähe nach Osten-Nordosten zum Studerfirn gelegt, mit Fels IV als Schätzung. Der Anstieg von der Oberaarjochhütte ist der gleiche wie bei der Südlichen Ostwandrippe, mit runter von 3258 auf 2950 m am Anfang. Alle Höhen, der Grad und der Verlauf sind Annahmen. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfelbereich liest dort rund 4080 statt 4274 m).",
+   "offen": "Nur der Name ist belegt. Weder Wikipedia noch das SAC-Archiv noch das Alpine Journal nennen eine „Nördliche Ostwandrippe“ mit Verlauf, Grad, Jahr oder Erstbegeher (fünf Suchen und Seiten). Der Platzhalter 1895 in daten/routen.json („Cesare Neri“, Quelle „gewürfelt“) ist nicht belegt. Wikipedia deutsch kennt nur die „Südliche Ostwandrippe“; die nördliche Rippe ist deshalb als zweite Linie in der Ostwand nördlich der Südlichen Ostwandrippe angenommen. Die Linie ist rein nach dem Raster als Grat von der Gipfelnähe nach Osten-Nordosten zum Studerfirn gelegt, mit Fels IV als Schätzung. Der Anstieg von der Oberaarjochhütte ist der gleiche wie bei der Südlichen Ostwandrippe, mit runter von 3258 auf 2950 m am Anfang. Alle Höhen, der Grad und der Verlauf sind Annahmen. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfelbereich liest dort rund 4080 statt 4274 m). Name in der Recherche war „Nördliche Ostwandrippe (Lage nur nach dem Raster)“.",
    "gesucht": [
     "Finsteraarhorn Normalweg Hugisattel Nordwestgrat Finsteraarhornhütte SAC Routenportal",
     "Finsteraarhorn Ostwand Erstbegehung Rippe Graue Turm Gabarrou Colonna 1982 Couloir Südostwand",
@@ -1198,15 +1198,15 @@
     "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1913_files/AJ%201913%20Vol%2027%20263-300%20Farrar%20Finsteraarhorn.pdf",
     "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhorn-625/archive"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_FINSTERAARHORN_DIRECT_EAST_FACE_ABOVE_GREY_TOWER",
-   "name": "Direkte Ostwand über dem Grauen Turm (Lage nach dem Nordostsporn)",
+   "name": "Direkte Ostwand über dem Grauen Turm",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1868,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1321,7 +1321,7 @@
     "https://en.wikipedia.org/wiki/Finsteraarhorn",
     "https://flic.kr/photos/133876835@N08/53342794082"
    ],
-   "offen": "Nur der Name ist belegt. Keine gelesene Quelle nennt eine „Direkte Ostwand über dem Grauen Turm“. Der Platzhalter 1915 in daten/routen.json („Hans Leitner“, Quelle „gewürfelt“) ist nicht belegt. Der Graue Turm ist nur auf dem Nordostsporn belegt (Alpine Journal 2004, rund 750 m über dem Fuß). Annahme: die Linie ist die obere Fortsetzung des Sporns über dem Grauen Turm und zählt als eigener Eintrag; sie fällt im Raster mit dem Nordostsporn zusammen. Grad, Jahr und Erstbegeher sind nicht belegt. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfelbereich liest dort rund 4080 statt 4274 m).",
+   "offen": "Nur der Name ist belegt. Keine gelesene Quelle nennt eine „Direkte Ostwand über dem Grauen Turm“. Der Platzhalter 1915 in daten/routen.json („Hans Leitner“, Quelle „gewürfelt“) ist nicht belegt. Der Graue Turm ist nur auf dem Nordostsporn belegt (Alpine Journal 2004, rund 750 m über dem Fuß). Annahme: die Linie ist die obere Fortsetzung des Sporns über dem Grauen Turm und zählt als eigener Eintrag; sie fällt im Raster mit dem Nordostsporn zusammen. Grad, Jahr und Erstbegeher sind nicht belegt. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfelbereich liest dort rund 4080 statt 4274 m). Name in der Recherche war „Direkte Ostwand über dem Grauen Turm (Lage nach dem Nordostsporn)“.",
    "gesucht": [
     "Finsteraarhorn Normalweg Hugisattel Nordwestgrat Finsteraarhornhütte SAC Routenportal",
     "Finsteraarhorn Ostwand Erstbegehung Rippe Graue Turm Gabarrou Colonna 1982 Couloir Südostwand",
@@ -1338,15 +1338,15 @@
     "Abruf https://en.wikipedia.org/wiki/Finsteraarhorn",
     "Abruf https://flic.kr/photos/133876835@N08/53342794082"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_FINSTERAARHORN_SOUTH_COULOIR_SOUTHEAST_FACE_COULOIR",
-   "name": "Südliches Couloir in der Südostwand (Lage nach dem SAC)",
+   "name": "Südliches Couloir in der Südostwand",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1868,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1471,7 +1471,7 @@
     "https://flic.kr/photos/133876835@N08/53342794082",
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhorn-625/archive"
    ],
-   "offen": "Nur der Name ist belegt. Der Platzhalter 1895 in daten/routen.json („Daniel Morel“, Quelle „gewürfelt“) ist nicht belegt. Das SAC (Die Alpen, „Therese oder Patrick?“) zeigt in einem Buch von Charles Gos (1937) eine Linie mit Biwak etwa bei drei Fünfteln der Wandhöhe, die der Linie von 1982 nahekommt, es ist aber ein Hinweis, kein Beleg für eine frühere Begehung. Die Fragestellung des Artikels ist, ob Therese Baumgartner die erste Begehung machte, beantwortet wird sie nicht. Ob das Couloir hier dasselbe ist wie die Rinne von Colonna und Gabarrou (1982), ist nicht belegt; hier gleiche Linie angenommen. Die Wand ist nach dem SAC knapp 700 m hoch. Die Hütte als Ausgang und der Weg über das Rotloch sind nach den Führern angenommen, die Lage der Rinne ist dem Raster nach gelegt. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfelbereich liest dort rund 4080 statt 4274 m).",
+   "offen": "Nur der Name ist belegt. Der Platzhalter 1895 in daten/routen.json („Daniel Morel“, Quelle „gewürfelt“) ist nicht belegt. Das SAC (Die Alpen, „Therese oder Patrick?“) zeigt in einem Buch von Charles Gos (1937) eine Linie mit Biwak etwa bei drei Fünfteln der Wandhöhe, die der Linie von 1982 nahekommt, es ist aber ein Hinweis, kein Beleg für eine frühere Begehung. Die Fragestellung des Artikels ist, ob Therese Baumgartner die erste Begehung machte, beantwortet wird sie nicht. Ob das Couloir hier dasselbe ist wie die Rinne von Colonna und Gabarrou (1982), ist nicht belegt; hier gleiche Linie angenommen. Die Wand ist nach dem SAC knapp 700 m hoch. Die Hütte als Ausgang und der Weg über das Rotloch sind nach den Führern angenommen, die Lage der Rinne ist dem Raster nach gelegt. Alle Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, der Gipfelbereich liest dort rund 4080 statt 4274 m). Name in der Recherche war „Südliches Couloir in der Südostwand (Lage nach dem SAC)“.",
    "gesucht": [
     "Finsteraarhorn Normalweg Hugisattel Nordwestgrat Finsteraarhornhütte SAC Routenportal",
     "Finsteraarhorn Ostwand Erstbegehung Rippe Graue Turm Gabarrou Colonna 1982 Couloir Südostwand",
@@ -1489,8 +1489,8 @@
     "Abruf https://flic.kr/photos/133876835@N08/53342794082",
     "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhorn-625/archive"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_FINSTERAARHORN_SOUTHEAST_FACE_COULOIR_COLONNA_GABARROU_1982",

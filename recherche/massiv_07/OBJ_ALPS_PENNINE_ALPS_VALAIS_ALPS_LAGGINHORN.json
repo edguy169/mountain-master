@@ -544,7 +544,7 @@
    "name": "Süd-Nord-Überschreitung vom Lagginjoch (Südgrat)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1866,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -671,7 +671,8 @@
     "Abruf https://saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/lagginhorn",
     "Abruf https://summitpost.org/mountain/150308"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_LAGGINHORN_LEICHTESTER_WEG",

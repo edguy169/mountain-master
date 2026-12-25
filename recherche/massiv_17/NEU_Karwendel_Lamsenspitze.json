@@ -777,7 +777,7 @@
    "name": "Klettersteig durch den Brudertunnel",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1975,
    "erstbegeher": "Baujahr und Erbauer nicht gefunden",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -968,8 +968,9 @@
    "gesucht": [
     "Lamsenspitze Brudertunnel Klettersteig Verlauf Höhenmeter Lamsenjochhütte Gipfel Beschreibung"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": false,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

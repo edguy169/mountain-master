@@ -1895,7 +1895,7 @@
    "name": "North West Couloir",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1983,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1992,7 +1992,8 @@
    "offen": "Oft als Abstieg benutzt, Steinschlag unten. Endet am Low Peak.",
    "vor_1963": false,
    "gesucht": [],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_AORAKI_EARLE_RIDGE",
@@ -2216,7 +2217,7 @@
    "name": "Bowie Couloir",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1983,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2337,7 +2338,8 @@
    "vor_1963": false,
    "gesucht": [
     "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook (Bowie Couloir)"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_AORAKI_BOWIE_LOWER_BUTTRESS",
@@ -2426,7 +2428,7 @@
    "name": "Bowie Face",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1987,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2547,7 +2549,8 @@
    "vor_1963": false,
    "gesucht": [
     "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/kirikirikatata-mt-cook-range/aoraki-mt-cook (Bowie Face)"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_AORAKI_GUNBARRELS_LEFT",
@@ -3018,7 +3021,7 @@
    "name": "East Face, Great Gully Variante",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1983,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3137,14 +3140,15 @@
    ],
    "offen": "Jahr und Namen fehlen. Es geht kurz runter. kurz bergab.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_AORAKI_RUMBLESTILTSKIN",
    "name": "East Face, Rumblestiltskin",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1987,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3265,14 +3269,15 @@
    "vor_1963": false,
    "gesucht": [
     "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face (East Face, Rumblestiltskin)"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_AORAKI_BOOGIE",
    "name": "East Face, Boogie Til You Puke",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1987,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3391,14 +3396,15 @@
    ],
    "offen": "Jahr und Namen fehlen. Es geht kurz runter. kurz bergab.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_AORAKI_JONES",
    "name": "East Face, Jones Route",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1983,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3519,14 +3525,15 @@
    "vor_1963": false,
    "gesucht": [
     "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki/mt-cook-range/aoraki-mt-cook/east-face (East Face, Jones Route)"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_AORAKI_HIGH_PEAK_ROUTE",
    "name": "East Face, High Peak Route (zerstört 1991)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3622,14 +3629,15 @@
    ],
    "offen": "War einmal der übliche Weg durch die Ostwand. Der Felssturz 1991 hat sie zerstört.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_AORAKI_SKIERS",
    "name": "East Face, Right Side (Skiroute)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1983,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3725,7 +3733,8 @@
    ],
    "offen": "Jahr und Namen fehlen.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_AORAKI_SHEILA_CENTRAL",
@@ -3940,7 +3949,7 @@
    "name": "Ministry of Silly Walks",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1987,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -4036,14 +4045,15 @@
    ],
    "offen": "Rechts eine schmale Eisspur hinauf. Jahr und Namen fehlen, rund 650 m.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_AORAKI_PILGRIM",
    "name": "Pilgrim",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1987,
    "erstbegeher": "Caleb Jennings, Kim Ladiges",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -4139,7 +4149,8 @@
    ],
    "offen": "Jahr fehlt. Linie geschätzt.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_AORAKI_CREAMER",

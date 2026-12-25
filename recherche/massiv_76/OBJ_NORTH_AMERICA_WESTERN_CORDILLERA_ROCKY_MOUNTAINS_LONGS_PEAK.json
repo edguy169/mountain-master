@@ -98,7 +98,7 @@
    "name": "Keyhole Route",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -247,14 +247,15 @@
     "Longs Peak Keyhole Route Loft Route Keplinger Couloir description Trough Narrows Homestretch elevation",
     "Longs Peak Diamond routes first ascents list Casual Route D1 D7 Yellow Wall Keyhole history"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_LONGS_PEAK_NORTH_FACE_CABLES_ROUTE",
    "name": "North Face / Cables Route",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1925,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -373,7 +374,8 @@
     "Longs Peak Cables Route 160 feet pitch eyebolts 3 rappels ice step Chasm View elevation",
     "Longs Peak Stettner's Ledges 1927 Alexander's Chimney Kiener's Route Cables Route first ascent history"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_LONGS_PEAK_KIENER_S_ROUTE",
@@ -518,7 +520,7 @@
    "name": "Loft Route",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1878,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -654,7 +656,8 @@
     "Longs Peak Loft Route 3rd class downclimb 100 feet Keplinger 300 feet traverse summit trip report distance elevation",
     "Longs Peak Keyhole Route Loft Route Keplinger Couloir description Trough Narrows Homestretch elevation"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_LONGS_PEAK_DIAMOND_CASUAL_ROUTE",
@@ -1975,7 +1978,7 @@
    "name": "Keyhole Route",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2124,15 +2127,16 @@
     "Longs Peak Keyhole Route Loft Route Keplinger Couloir description Trough Narrows Homestretch elevation",
     "Longs Peak Diamond routes first ascents list Casual Route D1 D7 Yellow Wall Keyhole history"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_LONGS_PEAK_KEYHOLE_ROUTE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_LONGS_PEAK_KEYHOLE_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_LONGS_PEAK_ABSTIEG",
    "name": "Abstieg über die Nordwand",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1925,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2251,9 +2255,10 @@
     "Longs Peak Cables Route 160 feet pitch eyebolts 3 rappels ice step Chasm View elevation",
     "Longs Peak Stettner's Ledges 1927 Alexander's Chimney Kiener's Route Cables Route first ascent history"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "verlauf": "gelaende",
-   "gleich_wie": "ROUTE_LONGS_PEAK_NORTH_FACE_CABLES_ROUTE"
+   "gleich_wie": "ROUTE_LONGS_PEAK_NORTH_FACE_CABLES_ROUTE",
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_orte": "",

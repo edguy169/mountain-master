@@ -1720,7 +1720,7 @@
    "name": "Nordwestwand, Deo Gratias",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1989,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1800,7 +1800,8 @@
     "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1996_files/AJ%201996%20234-247%20Alps%20Pyrenees.pdf",
     "Abruf https://summitpost.org/mountain/150210"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_DENT_BLANCHE_NORTHWEST_FACE_MARIANNE_1993",

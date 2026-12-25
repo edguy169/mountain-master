@@ -806,7 +806,7 @@
    "name": "Güntherweg",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 2000,
    "erstbegeher": null,
    "rang_bis_1962": 5,
    "frei_bis_1962": true,
@@ -960,14 +960,15 @@
    "gesucht": [
     "Hochschwab Güntherweg Südwand Seillängen Riss Kamin Bericht Erstbegehung"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_HOCHSCHWAB_ST_ILGNERWEG",
    "name": "St. Ilgnerweg",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2000,
    "erstbegeher": null,
    "rang_bis_1962": 5,
    "frei_bis_1962": true,
@@ -1068,7 +1069,8 @@
     "Hochschwab Erstbesteigung Normalweg Schiestlhaus G'hacktes Fleischer Biwak Südwandführe 1920er",
     "Hochschwab Südwand Güntherweg Himmelsleiter Lufthammer Traumfenster Zauberlehrling Erstbegeher Jahr"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_HOCHSCHWAB_HIMMELSLEITER",
@@ -1360,7 +1362,7 @@
    "name": "Zauberlehrling",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2000,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1461,14 +1463,15 @@
     "Hochschwab Erstbesteigung Normalweg Schiestlhaus G'hacktes Fleischer Biwak Südwandführe 1920er",
     "Hochschwab Südwand Güntherweg Himmelsleiter Lufthammer Traumfenster Zauberlehrling Erstbegeher Jahr"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_HOCHSCHWAB_HEXENMEISTER",
    "name": "Hexenmeister",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2000,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1569,7 +1572,8 @@
     "Hochschwab Erstbesteigung Normalweg Schiestlhaus G'hacktes Fleischer Biwak Südwandführe 1920er",
     "Hochschwab Südwand Güntherweg Himmelsleiter Lufthammer Traumfenster Zauberlehrling Erstbegeher Jahr"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_HOCHSCHWAB_LUFTHAMMER",

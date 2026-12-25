@@ -2374,7 +2374,7 @@
    "name": "Südwand durch den Schacht",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1972,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2493,15 +2493,15 @@
    ],
    "offen": "Nur der Name ist belegt. Erstbegehung durch den \"Schacht\" der Südwand, als 6B vorgeschlagen, 1160 m Höhe, 2382 m Länge. Jahr und Erstbegeher habe ich nicht gefunden. Alle Punkte, Bausteine und Grade geschätzt.",
    "gesucht": [],
-   "vor_1963": null,
-   "jahr_genau": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ENGELS_PEAK_ZURGWAND",
    "name": "Vom Surgwand-Pass",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1966,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2597,8 +2597,8 @@
    ],
    "offen": "Nur der Name ist belegt. 5B vom Surgwand-Pass, bis 1967 begangen, Jahr und Erstbegeher unbekannt. Alle Punkte, Bausteine und Grade geschätzt.",
    "gesucht": [],
-   "vor_1963": null,
-   "jahr_genau": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ENGELS_PEAK_LEICHTESTER_WEG",

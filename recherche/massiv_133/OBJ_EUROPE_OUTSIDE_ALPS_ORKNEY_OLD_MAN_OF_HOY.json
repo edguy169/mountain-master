@@ -701,8 +701,8 @@
    "name": "Üblicher Abstieg (Abseilen über die Ostwand)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1966,
+   "jahr_genau": "belegt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -712,7 +712,7 @@
    "wert_eis": null,
    "mixed": null,
    "linie_art": "wand",
-   "vor_1963": null,
+   "vor_1963": false,
    "wegpunkte": [
     {
      "name": "Fuß des Turms an der Ostseite",

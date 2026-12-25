@@ -208,7 +208,7 @@
    "name": "Üblicher Abstieg über den Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1836,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -354,8 +354,9 @@
    "gesucht": [
     "Hochtor Josefinensteig von der Heßhütte Gugelgrat Routenbeschreibung Tourenbericht"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_HOCHTOR_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_HOCHTOR_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_HOCHTOR_SCHNEELOCHWEG",

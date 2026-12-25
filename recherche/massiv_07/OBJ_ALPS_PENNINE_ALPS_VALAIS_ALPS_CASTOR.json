@@ -626,7 +626,7 @@
    "name": "Nordseite / NNE-Rippe",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1871,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -705,7 +705,8 @@
     "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/314/archive/",
     "Abruf https://www.summitpost.org/castor/150540"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CASTOR_LEICHTESTER_WEG",

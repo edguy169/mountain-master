@@ -375,7 +375,7 @@
    "name": "Üblicher Abstieg über den Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1867,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -525,8 +525,9 @@
     "Olperer Besteigung Olpererhütte Riepengrat Schneegupf Geraer Hütte Nordgrat Überschreitung Gehzeit",
     "Olperer Nordgrat Riepengrat Südostgrat Erstbegehung 1867 Grohmann Schneegupf Anstiege"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_OLPERER_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_OLPERER_LEICHTESTER_WEG",
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_OLPERER_NORDGRAT",

@@ -381,7 +381,7 @@
   },
   {
    "id": "ROUTE_KULA_KANGRI_SOUTHEAST_SPUR_1937_CLAIMED_ROUTE",
-   "name": "Südostsporn (Listeneintrag \"1937\", nicht belegt)",
+   "name": "Südostsporn",
    "art": "ATTEMPT",
    "wichtig": "B",
    "jahr": null,
@@ -479,7 +479,7 @@
     "https://en.wikipedia.org/wiki/Kula_Kangri",
     "https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet"
    ],
-   "offen": "Für eine Besteigung oder einen Versuch 1937 am Kula Kangri fand sich keine Quelle. Vermutlich eine Verwechslung mit dem Chomolhari, den F. Spencer Chapman 1937 über den Südostsporn bestieg. Die Linie ist vollständig geschätzt, nur die Seite stammt aus dem Listennamen.",
+   "offen": "Für eine Besteigung oder einen Versuch 1937 am Kula Kangri fand sich keine Quelle. Vermutlich eine Verwechslung mit dem Chomolhari, den F. Spencer Chapman 1937 über den Südostsporn bestieg. Die Linie ist vollständig geschätzt, nur die Seite stammt aus dem Listennamen. Name in der Recherche war „Südostsporn (Listeneintrag 1937, nicht belegt)“.",
    "gesucht": [
     "Kula Kangri 1937 Spencer Chapman claim southeast spur first ascent",
     "Seite geöffnet https://en.wikipedia.org/wiki/Kula_Kangri (keine Angabe zu 1937)",
@@ -492,7 +492,7 @@
    "name": "Leichtester Weg: Westgrat (Route von 1986)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1986,
    "erstbegeher": "Siehe Route von 1986",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -660,15 +660,16 @@
    "gesucht": [
     "Seite geöffnet https://publications.americanalpineclub.org/articles/12199529903/Asia-Tibet-Kula-Kangri-Second-Ascent (üblicher Weg)"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_KULA_KANGRI_JAPANESE_1986_ROUTE"
+   "vor_1963": false,
+   "gleich_wie": "ROUTE_KULA_KANGRI_JAPANESE_1986_ROUTE",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_KULA_KANGRI_ABSTIEG",
    "name": "Abstieg über Westgrat und Nordflanke",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1986,
    "erstbegeher": "Siehe Aufstieg",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -791,7 +792,8 @@
    "gesucht": [
     "Seite geöffnet https://himalayanclub.org/hj/43/1/the-ascent-of-kula-kangri-from-tibet (Rückweg)"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "belegt"
   }
  ]
 }

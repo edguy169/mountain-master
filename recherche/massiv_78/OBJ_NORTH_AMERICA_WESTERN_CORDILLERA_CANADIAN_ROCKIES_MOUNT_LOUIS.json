@@ -212,9 +212,9 @@
    "name": "Gmoser Route",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1961,
    "erstbegeher": "Hans Gmoser",
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": 3,
    "frei_bis_1962": true,
    "grad_original": "III, 5.8, heute oft 5.10a",
@@ -384,7 +384,8 @@
     "Gmoser Route Mount Louis pitches 5.8 corner slabs rib chimneys summitpost",
     "Seite geöffnet: https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/ (alle Routen)"
    ],
-   "offen": "Jahr widersprüchlich, Quellen nennen 1956, 1961 und 1964. Punkte geschätzt"
+   "offen": "Jahr widersprüchlich, Quellen nennen 1956, 1961 und 1964. Punkte geschätzt",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOUNT_LOUIS_KOR_FULLER_ROUTE",
@@ -885,9 +886,9 @@
    "name": "Diamond Face",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1978,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "5.12a",
@@ -1034,7 +1035,8 @@
     "Mount Louis \"Diamond Face\" 1978 climbed by 5.12 east face first ascent Canadian Alpine Journal",
     "Seite geöffnet: https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/ (alle Routen)"
    ],
-   "offen": "Jahr 1978 nicht bestätigt, Erstbegeher nicht belegt. Linie und Feldwerte geschätzt"
+   "offen": "Jahr 1978 nicht bestätigt, Erstbegeher nicht belegt. Linie und Feldwerte geschätzt",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_LOUIS_GARGOYLE",

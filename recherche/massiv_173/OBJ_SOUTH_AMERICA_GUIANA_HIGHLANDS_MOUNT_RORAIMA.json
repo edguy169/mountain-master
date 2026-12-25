@@ -657,9 +657,9 @@
    "name": "Deutsche Route (Venezuela)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1990,
    "erstbegeher": "",
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "IV 5.12",
@@ -760,7 +760,8 @@
     "https://americanalpineclub.org/publications/aaj/south-america-venezuela-mt-roraima-german-route-and-bungle-in-the-jungle/"
    ],
    "offen": "Nur belegt, dass sie nahe dem Wanderweg beginnt und IV 5.12 hat. Erstbegeher und Jahr unbekannt, im Dezember 2000 wiederholt. Lage und Länge geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOUNT_RORAIMA_GUERRA_DE_LUZ_E_TREVAS",

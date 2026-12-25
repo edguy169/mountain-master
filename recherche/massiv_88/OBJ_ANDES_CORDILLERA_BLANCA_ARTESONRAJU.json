@@ -60,9 +60,9 @@
    "name": "Südostwand (Normalweg)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1932,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "D+, 800 m, 45 bis 55 Grad",
@@ -208,16 +208,17 @@
     "Seite geöffnet https://summitpost.org/artesonraju/150268 SE face",
     "Seite geöffnet https://www.alpineinstitute.com/route-profile-southeast-face-of-artesonraju/ Southeast Face",
     "Artesonraju southeast face route Paron camp first ascent 1932 north ridge"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ARTESONRAJU_LEICHTESTER_WEG",
    "name": "Leichtester Weg (Südostwand)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1932,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "D",
@@ -362,16 +363,17 @@
     "Seite geöffnet https://www.wikipedia.org/wiki/Artesonraju easiest route",
     "Artesonraju southeast face route Paron camp first ascent 1932 north ridge"
    ],
-   "gleich_wie": "ROUTE_ARTESONRAJU_SOUTHEAST_FACE_NORMAL_ROUTE"
+   "gleich_wie": "ROUTE_ARTESONRAJU_SOUTHEAST_FACE_NORMAL_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ARTESONRAJU_ABSTIEG",
    "name": "Abstieg über die Südostwand",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1932,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "mit Abseilen",
@@ -476,7 +478,8 @@
    "offen": "Abseilstrecke geschätzt.",
    "gesucht": [
     "Seite geöffnet https://www.alpineinstitute.com/route-profile-southeast-face-of-artesonraju/ descent"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_ARTESONRAJU_NORTH_RIDGE",
@@ -635,9 +638,9 @@
    "name": "Südwestwand",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1975,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "TD, 50 bis 80 Grad, 700 m",
@@ -798,21 +801,22 @@
     "Seite geöffnet https://summitpost.org/artesonraju/150268 SW face",
     "Seite geöffnet https://explorersweb.com/?p=115832 Southwest Face",
     "Artesonraju south face OR southwest face new route AAJ first ascent"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ARTESONRAJU_SUEDOSTGRAT",
    "name": "Südostgrat (Koch und Gefährten)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1966,
    "erstbegeher": [
     "Alfred Koch",
     "Peter Gessner",
     "Helmut Schmidt",
     "Michl Steinbeis"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -955,7 +959,8 @@
    "gesucht": [
     "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-cordillera-yarumaria-and-artesonraju-and-alpamayo/ southeast ridge",
     "Artesonraju 1965 Hartman Reiss Schatz Steiger route 1971 east ridge Janis Lowe Ortenburger"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ARTESONRAJU_SUEDOSTKANTE_VARIANTE_2007",
@@ -1798,12 +1803,12 @@
    "name": "Südwand (Tordoya und Morales)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1981,
    "erstbegeher": [
     "Américo Tordoya",
     "B. Morales"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -1929,7 +1934,8 @@
    "offen": "20. August, Jahr nicht genannt, Bericht im Jahrbuch 1982. Ob eigene Linie, ist offen. Linie geschätzt.",
    "gesucht": [
     "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-artesonraju-south-face/ Club Andino Peruano"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   }
  ]
 }

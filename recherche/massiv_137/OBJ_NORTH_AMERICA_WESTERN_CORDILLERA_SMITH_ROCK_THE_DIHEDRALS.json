@@ -432,7 +432,7 @@
    "name": "Sunshine Dihedral",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1965,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -508,15 +508,16 @@
    "gesucht": [
     "Sunshine Dihedral Smith Rock 5.12 two pitches first free ascent Watts Lester"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": false,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_THE_DIHEDRALS_MOONSHINE_DIHEDRAL",
    "name": "Moonshine Dihedral",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1965,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -616,8 +617,9 @@
     "Moonshine Dihedral Smith Rock 5.9 two pitches Fry Thomas 1972",
     "Seite geöffnet https://cascadeclimbers.com/forum/topic/72231-dean-fry Moonshine Dihedral"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": false,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_THE_DIHEDRALS_LATIN_LOVER",
@@ -798,7 +800,7 @@
    "name": "Latest Rage",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1984,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -875,7 +877,7 @@
     "Latest Rage 5.12b Smith Rock arete Alan Watts first ascent"
    ],
    "vor_1963": false,
-   "jahr_genau": "belegt",
+   "jahr_genau": "geschätzt",
    "endet_unter_gipfel": true
   },
   {
@@ -988,7 +990,7 @@
    "name": "Cinnamon Slab",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1965,
    "erstbegeher": [
     "Bob Bauman"
    ],
@@ -1082,15 +1084,16 @@
    "gesucht": [
     "Cinnamon Slab Smith Rock 5.6 trad two pitches Bauman rappel"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": false,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_THE_DIHEDRALS_LEICHTESTER_WEG",
    "name": "Leichtester Weg (Left Slab Crack)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1966,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1149,15 +1152,16 @@
    "gesucht": [
     "Left Slab Crack Smith Rock 5.4 Dihedrals trad"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": false,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_THE_DIHEDRALS_ABSTIEG",
    "name": "Abstieg, Abseilen über Cinnamon Slab",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1966,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1234,8 +1238,9 @@
    ],
    "offen": "Abseilen über Cinnamon Slab ist belegt, die Zahl der Abseilstellen ist geschätzt. Höhen geschätzt.",
    "gesucht": [],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": false,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

@@ -969,7 +969,7 @@
    "name": "Südseite (Cara Sur) zum Südgipfel",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1968,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1050,8 +1050,9 @@
     "Cotopaxi Cara Sur ruta campo alto Morurco glaciar pendiente cumbre sur descripción",
     "Cotopaxi south route climb high camp 4,780 glacier 5,000 south summit slope 40 degrees description trip report"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": false,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_COTOPAXI_LEICHTESTER_WEG",
@@ -1225,7 +1226,7 @@
    "name": "Abstieg über Rompecorazones",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1968,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1381,8 +1382,9 @@
    "gesucht": [
     "Cotopaxi descenso desde la cumbre al refugio José Rivas bajada ruta tiempo grietas"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_COTOPAXI_ROMPE_CORAZONES_ROUTE"
+   "vor_1963": false,
+   "gleich_wie": "ROUTE_COTOPAXI_ROMPE_CORAZONES_ROUTE",
+   "jahr_genau": "wahrscheinlich"
   }
  ]
 }

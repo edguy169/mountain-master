@@ -216,7 +216,7 @@
    "name": "Rothorngrat (Südwestgrat)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1901,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -297,7 +297,8 @@
     "Abruf https://en.wikipedia.org/wiki/Zinalrothorn",
     "Abruf https://www.via-ferrata.de/gipfeldatenbank/bergtour/zinalrothorn?tab=reviews"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_ZINALROTHORN_NORTH_RIDGE",

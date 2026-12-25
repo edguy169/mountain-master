@@ -229,7 +229,7 @@
    "name": "Schwarzberggrat von Mattmark",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1864,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -308,14 +308,15 @@
     "Abruf https://saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/strahlhorn",
     "Abruf https://www.bergwelten.com/a/bergportrait-strahlhorn-4-190-m"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_STRAHLHORN_EAST_FACE_ORIGINAL_ROUTE",
    "name": "Ostwand, Originalroute",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1882,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -394,14 +395,15 @@
     "Abruf https://www.bergwelten.com/a/bergportrait-strahlhorn-4-190-m",
     "Abruf https://saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/strahlhorn"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_STRAHLHORN_NORDOSTGRAT",
    "name": "Nordostgrat von der Britanniahütte",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1864,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -480,7 +482,8 @@
     "Abruf https://www.summitpost.org/strahlhorn/150523",
     "Abruf https://saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/strahlhorn"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_STRAHLHORN_LEICHTESTER_WEG",

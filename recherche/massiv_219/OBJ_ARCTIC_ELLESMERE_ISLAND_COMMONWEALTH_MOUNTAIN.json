@@ -42,7 +42,7 @@
    "name": "Gletscher und Südwestrücken",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1967,
    "erstbegeher": "unbekannt",
    "vor_1963": false,
    "rang_bis_1962": null,
@@ -147,14 +147,15 @@
     "\"Commonwealth Mountain\" Ellesmere ascent expedition Challenger Mountains climbed 1967 OR 1972 American Alpine Journal",
     "peakbagger Commonwealth Mountain Nunavut 2225 first ascent"
    ],
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_COMMONWEALTH_LEICHTESTER_WEG",
    "name": "Leichtester Weg: Südwestrücken",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1967,
    "erstbegeher": "unbekannt",
    "vor_1963": false,
    "rang_bis_1962": null,
@@ -257,14 +258,15 @@
     "Seite geöffnet: https://en.wikipedia.org/wiki/Challenger_Mountains (range)"
    ],
    "verlauf": "gelaende",
-   "gleich_wie": "ROUTE_COMMONWEALTH_MOUNTAIN_FIRST_ASCENT_GLACIER_RIDGE_ROUTE"
+   "gleich_wie": "ROUTE_COMMONWEALTH_MOUNTAIN_FIRST_ASCENT_GLACIER_RIDGE_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_COMMONWEALTH_ABSTIEG",
    "name": "Abstieg über den Südwestrücken",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1967,
    "erstbegeher": "unbekannt",
    "vor_1963": false,
    "rang_bis_1962": null,
@@ -367,7 +369,8 @@
     "Seite geöffnet: https://www.peakbagger.com/peak.aspx?pid=662 (map)"
    ],
    "verlauf": "gelaende",
-   "gleich_wie": "ROUTE_COMMONWEALTH_MOUNTAIN_FIRST_ASCENT_GLACIER_RIDGE_ROUTE"
+   "gleich_wie": "ROUTE_COMMONWEALTH_MOUNTAIN_FIRST_ASCENT_GLACIER_RIDGE_ROUTE",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

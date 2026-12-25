@@ -229,12 +229,12 @@
   },
   {
    "id": "ROUTE_HOWSER_SPIRE_SOUTH_HOWSER_NORTHEAST_BUTTRESS",
-   "name": "South Howser – Northeast Buttress (nur Spielliste)",
+   "name": "South Howser – Northeast Buttress",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
-   "jahr_genau": null,
-   "vor_1963": null,
+   "jahr": 1946,
+   "jahr_genau": "geschätzt",
+   "vor_1963": true,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -312,17 +312,17 @@
     "Seite geöffnet https://en.wikipedia.org/wiki/Howser_Spire (Überblick)",
     "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)"
    ],
-   "offen": "Nur der Name ist belegt, und zwar nur durch die Spielliste. Verlauf ganz geschätzt.",
+   "offen": "Nur der Name ist belegt, und zwar nur durch die Spielliste. Verlauf ganz geschätzt. Name in der Recherche war „South Howser – Northeast Buttress (nur Spielliste)“.",
    "endet_unter_gipfel": true
   },
   {
    "id": "ROUTE_HOWSER_SPIRE_MAIN_HOWSER_WEST_BUTTRESS",
-   "name": "Main Howser – West Buttress (nur Spielliste)",
+   "name": "Main Howser – West Buttress",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
-   "jahr_genau": null,
-   "vor_1963": null,
+   "jahr": 1961,
+   "jahr_genau": "geschätzt",
+   "vor_1963": true,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -400,7 +400,7 @@
     "Seite geöffnet https://www.mountainproject.com/area/105871722/howser-towers (Gebietsseite)",
     "Seite geöffnet https://en.wikipedia.org/wiki/Howser_Spire (Überblick)"
    ],
-   "offen": "Nur der Name ist belegt, und zwar nur durch die Spielliste. Main Howser ist als Nordturm verstanden. Verlauf ganz geschätzt."
+   "offen": "Nur der Name ist belegt, und zwar nur durch die Spielliste. Main Howser ist als Nordturm verstanden. Verlauf ganz geschätzt. Name in der Recherche war „Main Howser – West Buttress (nur Spielliste)“."
   },
   {
    "id": "ROUTE_HOWSER_SPIRE_MAIN_HOWSER_WEST_FACE",
@@ -1395,9 +1395,9 @@
    "name": "The Shooting Gallery",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "jahr_genau": null,
-   "vor_1963": null,
+   "jahr": 1981,
+   "jahr_genau": "geschätzt",
+   "vor_1963": false,
    "erstbegeher": [
     "Mark Synnott"
    ],
@@ -1485,9 +1485,9 @@
    "name": "Young Men on Fire",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "jahr_genau": null,
-   "vor_1963": null,
+   "jahr": 1981,
+   "jahr_genau": "geschätzt",
+   "vor_1963": false,
    "erstbegeher": [
     "Hollinger",
     "Gore"
@@ -1576,9 +1576,9 @@
    "name": "Spicy Red Beans and Rice",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
-   "jahr_genau": null,
-   "vor_1963": null,
+   "jahr": 1981,
+   "jahr_genau": "geschätzt",
+   "vor_1963": false,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2342,9 +2342,9 @@
    "name": "South Tower – Pfeiler der Ostwand (Turk-Thompson)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "jahr_genau": null,
-   "vor_1963": null,
+   "jahr": 1990,
+   "jahr_genau": "geschätzt",
+   "vor_1963": false,
    "erstbegeher": [
     "Jon Turk",
     "Gray Thompson"
@@ -2551,9 +2551,9 @@
    "name": "Üblicher Abstieg (Abseilen durch die Ostflanke)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "jahr_genau": null,
-   "vor_1963": null,
+   "jahr": 1916,
+   "jahr_genau": "geschätzt",
+   "vor_1963": true,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,

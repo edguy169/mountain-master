@@ -377,7 +377,7 @@
    "name": "Nordwand von der Cabane des Vignettes",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1906,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -456,7 +456,8 @@
     "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/89/archive",
     "Abruf https://www.ukclimbing.com/logbook/c.php?i=736045"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PIGNE_D_AROLLA_LEICHTESTER_WEG",

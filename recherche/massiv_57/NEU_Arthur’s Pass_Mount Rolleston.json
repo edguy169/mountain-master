@@ -53,7 +53,7 @@
    "name": "Rome Ridge",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1965,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -223,7 +223,8 @@
    "gesucht": [
     "climbnz Mount Rolleston Arthur's Pass routes Rome Ridge Otira Face",
     "Mt Rolleston Rome Ridge first ascent climbnz Low Peak Shark's Tooth grade"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ROLLESTON_OTIRA_SLIDE",
@@ -625,7 +626,7 @@
    "name": "Otira Couloir",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -721,14 +722,15 @@
    ],
    "offen": "Als gefährlich beschrieben. Jahr und Erstbegeher fehlen.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ROLLESTON_MIDDLE_DIRECT",
    "name": "Middle Direct (Arête links der Mittelrinne)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -803,7 +805,8 @@
    "offen": "Endet am Middle Peak. Zuordnung des Namens zur Arête angenommen.",
    "vor_1963": false,
    "gesucht": [],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ROLLESTON_HEADSTONE_GULLY",
@@ -997,7 +1000,7 @@
    "name": "Westweg",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1975,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1071,14 +1074,15 @@
    "offen": "Nur Name, Grad und Länge belegt. Linie frei geschätzt.",
    "vor_1963": false,
    "gesucht": [],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ROLLESTON_PHILISTINE_RIDGE",
    "name": "Philistine Rolleston Überschreitung",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1177,14 +1181,15 @@
    "vor_1963": false,
    "gesucht": [
     "climbnz Mt Rolleston High Peak Southern Face, Eastern Ridge, Sampson's Couloir Southwest Ridge, Philistine Ridge route"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ROLLESTON_CROW_WEST_RIDGE",
    "name": "High Peak vom Crow Glacier (West Ridge)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1307,14 +1312,15 @@
    "gesucht": [
     "climbnz Mt Rolleston High Peak Southern Face, Eastern Ridge, Sampson's Couloir Southwest Ridge, Philistine Ridge route",
     "Mt Rolleston first ascent 1912 route High Peak Crow Névé Goldney Ridge Otira Slide"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ROLLESTON_CROW_DIRECT",
    "name": "High Peak Direct vom Crow Glacier (Südwand)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1414,14 +1420,15 @@
    "gesucht": [
     "climbnz Mt Rolleston High Peak Southern Face, Eastern Ridge, Sampson's Couloir Southwest Ridge, Philistine Ridge route",
     "climbnz Mount Rolleston Arthur's Pass routes Rome Ridge Otira Face"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ROLLESTON_CROW_EAST_RIDGE",
    "name": "High Peak vom Crow Glacier (East Ridge)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1521,14 +1528,15 @@
    "gesucht": [
     "climbnz Mt Rolleston High Peak Southern Face, Eastern Ridge, Sampson's Couloir Southwest Ridge, Philistine Ridge route",
     "Mt Rolleston Rome Ridge first ascent climbnz Low Peak Shark's Tooth grade"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ROLLESTON_CROW_FACE_LEFT_RIB",
    "name": "Low Peak Crow Face, Left Rib",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1602,14 +1610,15 @@
    "offen": "320 m, endet am Low Peak.",
    "vor_1963": false,
    "gesucht": [],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ROLLESTON_SAMPSONS_COULOIR",
    "name": "Sampson's Couloir (Southwest Ridge)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1706,7 +1715,8 @@
    ],
    "offen": "Lage nur grob geschätzt. Jahr, Erstbegeher und Grad fehlen.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ROLLESTON_LEICHTESTER_WEG",

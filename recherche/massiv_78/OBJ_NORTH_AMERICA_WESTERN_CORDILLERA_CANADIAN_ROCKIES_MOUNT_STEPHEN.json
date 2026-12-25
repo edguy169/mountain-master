@@ -235,11 +235,11 @@
    "name": "Nordgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1931,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "III 5.7, von anderen IV",
    "grad_uiaa": "V",
    "wert_fels": 5,
@@ -384,7 +384,8 @@
     "https://en.wikipedia.org/wiki/Mount_Stephen",
     "https://summitpost.org/mount-stephen/155053"
    ],
-   "offen": "Erstbegeher und Jahr nicht gefunden, das alte Jahr 1893 ist nicht belegt. Verlauf in Worten belegt, Linie im Höhenraster geschätzt."
+   "offen": "Erstbegeher und Jahr nicht gefunden, das alte Jahr 1893 ist nicht belegt. Verlauf in Worten belegt, Linie im Höhenraster geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOUNT_STEPHEN_EAST_FACE",

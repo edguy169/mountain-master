@@ -75,9 +75,9 @@
    "name": "Sulphide Glacier und Central Gully",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1949,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Class 3 bis 4",
@@ -247,16 +247,17 @@
     "Seite geöffnet: https://summitpost.org/sulphide-glacier/155524 (Sulphide Glacier und Central Gully)",
     "Seite geöffnet: https://www.summitpost.org/mountain/rock/150347/mount-shuksan.html (Routen mit Landmarken)"
    ],
-   "offen": "Erstbegeher dieser Linie nicht belegt. Punkte geschätzt"
+   "offen": "Erstbegeher dieser Linie nicht belegt. Punkte geschätzt",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOUNT_SHUKSAN_SOUTHEAST_RIDGE",
    "name": "Southeast Rib",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1945,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Grade I, 5.4, 3 Seillängen",
@@ -472,16 +473,17 @@
     "Seite geöffnet: https://summitpost.org/sulphide-glacier-southeast-rib/213771 (Southeast Rib)",
     "Seite geöffnet: https://www.summitpost.org/mount-shuksan/150347 (Routenübersicht)"
    ],
-   "offen": "Erstbegeher und Jahr nicht belegt. Punkte geschätzt"
+   "offen": "Erstbegeher und Jahr nicht belegt. Punkte geschätzt",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOUNT_SHUKSAN_FISHER_CHIMNEYS",
    "name": "Fisher Chimneys",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1963,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Grade III, Class 4, 50 Grad Firn",
@@ -766,16 +768,17 @@
     "Seite geöffnet: https://mountaineers.org/explore/routes-places/mt-shuksan-fisher-chimneys (Fisher Chimneys)",
     "Seite geöffnet: https://www.summitpost.org/mountain/rock/150347/mount-shuksan.html (Routen mit Landmarken)"
    ],
-   "offen": "Erstbegeher und Jahr nicht belegt. Punkte geschätzt. runter im Hells Highway und auf dem Weg zum Lake Ann möglich"
+   "offen": "Erstbegeher und Jahr nicht belegt. Punkte geschätzt. runter im Hells Highway und auf dem Weg zum Lake Ann möglich",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOUNT_SHUKSAN_NORTH_FACE",
    "name": "North Face",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1949,
    "erstbegeher": "Fasset, Hanft, Thompson",
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "40 bis 50 Grad Firn und Eis",
@@ -992,7 +995,8 @@
     "Seite geöffnet: https://www.mountainproject.com/route/107476295/north-face (North Face)",
     "Seite geöffnet: https://www.summitpost.org/mountain/rock/150347/mount-shuksan.html (Routen mit Landmarken)"
    ],
-   "offen": "Jahr nicht gelesen. runter zum White Salmon Creek. Punkte geschätzt"
+   "offen": "Jahr nicht gelesen. runter zum White Salmon Creek. Punkte geschätzt",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOUNT_SHUKSAN_HANGING_GLACIER_ROUTE",
@@ -2127,9 +2131,9 @@
    "name": "Leichtester Weg (Sulphide Glacier)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1949,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Class 3 bis 4",
@@ -2296,16 +2300,17 @@
    ],
    "gesucht": [],
    "offen": "Leichtester Weg zum Gipfel",
-   "gleich_wie": "ROUTE_MOUNT_SHUKSAN_SULPHIDE_GLACIER_CENTRAL_GULLY"
+   "gleich_wie": "ROUTE_MOUNT_SHUKSAN_SULPHIDE_GLACIER_CENTRAL_GULLY",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_SHUKSAN_ABSTIEG",
    "name": "Üblicher Abstieg (Sulphide Glacier)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1949,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Class 3 bis 4",
@@ -2472,7 +2477,8 @@
    ],
    "gesucht": [],
    "offen": "Abseilen durch die Südrinne, dann über den Sulphide Gletscher",
-   "gleich_wie": "ROUTE_MOUNT_SHUKSAN_SULPHIDE_GLACIER_CENTRAL_GULLY"
+   "gleich_wie": "ROUTE_MOUNT_SHUKSAN_SULPHIDE_GLACIER_CENTRAL_GULLY",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

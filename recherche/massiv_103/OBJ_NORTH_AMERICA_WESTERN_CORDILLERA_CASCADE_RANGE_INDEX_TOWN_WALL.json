@@ -1163,9 +1163,9 @@
    "name": "Godzilla",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1954,
    "erstbegeher": "Don Harder, Donn Heller",
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "5.9, eine Länge von 32 m",
@@ -1264,16 +1264,17 @@
     "City Park Index crack first ascent Skinner 1986 aid first ascent pitch length"
    ],
    "offen": "Jahr nicht belegt. Punkte geschätzt",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_INDEX_TOWN_WALL_LEICHTESTER_WEG",
    "name": "Leichtester Weg (DGS)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1964,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "etwa 5.8+, drei Längen",
@@ -1416,16 +1417,17 @@
     "Davis-Holland route Index Upper Town Wall first ascent pitches description",
     "Index climbing history 1960s Town Wall first routes Beckey Davis Holland aid lines The Ave"
    ],
-   "offen": "Laut Quelle fast der leichteste Weg auf die obere Wand. Jahr nicht belegt. Punkte geschätzt"
+   "offen": "Laut Quelle fast der leichteste Weg auf die obere Wand. Jahr nicht belegt. Punkte geschätzt",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_INDEX_TOWN_WALL_ABSTIEG",
    "name": "Üblicher Abstieg (Upper Town Wall)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1964,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "etwa 5.8+, drei Längen",
@@ -1566,7 +1568,8 @@
    ],
    "gesucht": [],
    "offen": "Abseilen über die Route oder zu Fuß über den Upper Town Wall Trail. Gezeichnet ist die Aufstiegslinie",
-   "gleich_wie": "MM_NEU_INDEX_TOWN_WALL_LEICHTESTER_WEG"
+   "gleich_wie": "MM_NEU_INDEX_TOWN_WALL_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

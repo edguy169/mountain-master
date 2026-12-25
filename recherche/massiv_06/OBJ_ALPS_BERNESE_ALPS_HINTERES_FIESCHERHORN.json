@@ -286,7 +286,7 @@
    "name": "Südwestrippe und oberer Teil des Südostgrats (von der Konkordiahütte)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1895,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -508,15 +508,15 @@
     "Abruf https://en.wikipedia.org/wiki/Hinteres_Fiescherhorn",
     "Treffer https://summitpost.org/fiescherhorn/climbers-log/150694"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_HINTERES_FIESCHERHORN_LEICHTESTER_WEG",
    "name": "Leichtester Weg (von Norden über den Nordgrat)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1885,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -730,7 +730,7 @@
     "Abruf https://en.wikipedia.org/wiki/Hinteres_Fiescherhorn",
     "Abruf https://www.myswitzerland.com/en-th/destinations/hinter-fiescherhorn-4025m-asl/"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "jahr_genau": "wahrscheinlich",
    "gleich_wie": "ROUTE_HINTERES_FIESCHERHORN_NORTH_ROUTE_FROM_FINSTERAARHORNHUTTE"
   },
@@ -739,7 +739,7 @@
    "name": "Üblicher Abstieg (Nordgrat zurück zum Plateau und zur Finsteraarhornhütte)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1885,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -953,7 +953,7 @@
     "Abruf https://en.wikipedia.org/wiki/Hinteres_Fiescherhorn",
     "Abruf https://www.myswitzerland.com/en-th/destinations/hinter-fiescherhorn-4025m-asl/"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "jahr_genau": "wahrscheinlich",
    "gleich_wie": "MM_NEU_HINTERES_FIESCHERHORN_LEICHTESTER_WEG"
   }

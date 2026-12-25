@@ -1157,7 +1157,7 @@
    "name": "Leichtester Weg (zu Fuß über den Uberfall-Abstieg)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1941,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1214,15 +1214,16 @@
    ],
    "offen": "Lage geschätzt. Der Abstieg am Uberfall wurde bei der Nachprüfung nicht neu gelesen.",
    "gesucht": [],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_THE_TRAPPS_ABSTIEG",
    "name": "Abstieg zu Fuß am Uberfall oder Abseilen an festen Ständen",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1941,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1279,9 +1280,10 @@
    ],
    "offen": "Lage geschätzt. Der Abstieg am Uberfall wurde bei der Nachprüfung nicht neu gelesen.",
    "gesucht": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "endet_unter_gipfel": true,
-   "gleich_wie": "MM_NEU_THE_TRAPPS_LEICHTESTER_WEG"
+   "gleich_wie": "MM_NEU_THE_TRAPPS_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

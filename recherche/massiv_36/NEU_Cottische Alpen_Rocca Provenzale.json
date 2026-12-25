@@ -442,7 +442,7 @@
    "name": "Ostwand, Via Motti",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": "Gian Piero Motti und Begleiter (Name nach der Route, nicht belegt)",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -674,14 +674,15 @@
    "gesucht": [
     "Rocca Provenzale via Motti parete est relazione tiri L1 L2 L3 gradi metri"
    ],
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ROCCA_PROVENZALE_BONELLI",
    "name": "Ostwand, Via Bonelli",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1887,
    "erstbegeher": "Bonelli (Name nach der Route)",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -764,7 +765,8 @@
    "gesucht": [
     "Rocca Provenzale via Motti 1967 parete Est; via Balzola; via Bonelli prima salita; Gian Piero Motti Rocca Provenzale"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ROCCA_PROVENZALE_ATTILA",

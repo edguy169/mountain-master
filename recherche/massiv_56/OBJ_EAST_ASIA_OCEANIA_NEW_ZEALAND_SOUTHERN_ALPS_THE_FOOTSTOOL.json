@@ -175,7 +175,7 @@
    "name": "Footstolen",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1990,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -278,7 +278,8 @@
     "Footstool East Face Footstolen East Ridge Couloir Route Dingle Button 1979 Sefton traverse climbnz Main Divide route",
     "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool (Footstolen)",
     "Footstool east face climb report Footstolen East Face Direct ice route Tewaewae Glacier"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_THE_FOOTSTOOL_DIRECT_EAST_FACE",
@@ -394,7 +395,7 @@
    "name": "Couloir Route",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1979,
    "erstbegeher": "Graeme Dingle, Jill Tremain",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -495,14 +496,15 @@
     "Footstool East Face Footstolen East Ridge Couloir Route Dingle Button 1979 Sefton traverse climbnz Main Divide route",
     "The Footstool New Zealand climbnz routes first ascent 1894 Main Divide East Face Footstolen traverse",
     "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/footstool (Couloir Route)"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_THE_FOOTSTOOL_REQUIEM_FOR_A_DREAM",
    "name": "Requiem for a Dream",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1979,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -599,7 +601,8 @@
    ],
    "offen": "Rinnen 200 m links vom Hauptcouloir, rund 300 m.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_THE_FOOTSTOOL_WOMBATS_ON_HEAT",
@@ -711,7 +714,7 @@
    "name": "East Ridge",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1914,
    "erstbegeher": "Jack Clarke",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -807,10 +810,11 @@
     "https://en.wikipedia.org/wiki/The_Footstool"
    ],
    "offen": "Erstbegeher nach Wikipedia mit Jack Clarke, weitere Namen und Jahr wurden nicht gelesen.",
-   "vor_1963": false,
+   "vor_1963": true,
    "gesucht": [
     "The Footstool New Zealand climbnz routes first ascent 1894 Main Divide East Face Footstolen traverse"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_THE_FOOTSTOOL_LEICHTESTER_WEG",

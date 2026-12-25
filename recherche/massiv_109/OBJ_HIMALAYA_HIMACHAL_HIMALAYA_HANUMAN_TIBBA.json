@@ -189,7 +189,7 @@
   },
   {
    "id": "ROUTE_HANUMAN_TIBBA_NORTH_FACE",
-   "name": "Nordwand (nicht belegt)",
+   "name": "Nordwand",
    "art": "ATTEMPT",
    "wichtig": "C",
    "jahr": null,
@@ -264,7 +264,7 @@
     "https://www.himalayanclub.org/hj/27/8/bruces-solang-weisshorn/",
     "https://publications.americanalpineclub.org/articles/12196740400/Asia-India-Punjab-Hanuman-Tibba-or-Bruces-Solang-Weisshorn"
    ],
-   "offen": "Im alten Stand 1965. Keine Quelle gefunden. Laut AAJ war 1966 erst die zweite Besteigung, 1965 ist also nicht möglich.",
+   "offen": "Im alten Stand 1965. Keine Quelle gefunden. Laut AAJ war 1966 erst die zweite Besteigung, 1965 ist also nicht möglich. Name in der Recherche war „Nordwand (nicht belegt)“.",
    "gesucht": [
     "Hanuman Tibba first ascent southwest ridge Solang Kullu route",
     "Hanuman Tibba north face expedition Himalayan Journal new route",
@@ -281,7 +281,7 @@
    "name": "Südostgrat über den Tentu-Pass",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1966,
    "erstbegeher": "unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -407,8 +407,8 @@
     "Abruf https://www.himalayanclub.org/hj/31/25/punjab-1970/",
     "Abruf https://www.himalayanclub.org/hj/27/8/bruces-solang-weisshorn/"
    ],
-   "vor_1963": null,
-   "jahr_genau": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_HANUMAN_TIBBA_SUEDWAND_OSTGRAT",
@@ -706,7 +706,7 @@
    "name": "Leichtester Weg: Südostgrat",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1966,
    "erstbegeher": "unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -832,8 +832,8 @@
     "Abruf https://www.himalayanclub.org/hj/31/25/punjab-1970/",
     "Abruf https://www.himalayanclub.org/hj/27/8/bruces-solang-weisshorn/"
    ],
-   "vor_1963": null,
-   "jahr_genau": null,
+   "vor_1963": false,
+   "jahr_genau": "geschätzt",
    "gleich_wie": "MM_NEU_HANUMAN_TIBBA_SUEDOSTGRAT"
   },
   {
@@ -841,7 +841,7 @@
    "name": "Üblicher Abstieg: Südostgrat",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1966,
    "erstbegeher": "unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -967,8 +967,8 @@
     "Abruf https://www.himalayanclub.org/hj/31/25/punjab-1970/",
     "Abruf https://www.himalayanclub.org/hj/27/8/bruces-solang-weisshorn/"
    ],
-   "vor_1963": null,
-   "jahr_genau": null,
+   "vor_1963": false,
+   "jahr_genau": "geschätzt",
    "gleich_wie": "MM_NEU_HANUMAN_TIBBA_SUEDOSTGRAT"
   }
  ]

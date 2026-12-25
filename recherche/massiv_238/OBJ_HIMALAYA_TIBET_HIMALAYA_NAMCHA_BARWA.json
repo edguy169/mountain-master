@@ -292,7 +292,7 @@
   },
   {
    "id": "ROUTE_NAMCHA_BARWA_NORTHEAST_RIDGE_FACE_ATTEMPT_LINES",
-   "name": "Nordostgrat und Nordostseite (kein Versuch belegt)",
+   "name": "Nordostgrat und Nordostseite",
    "art": "ATTEMPT",
    "wichtig": "C",
    "jahr": null,
@@ -390,7 +390,7 @@
     "https://en.wikipedia.org/wiki/Namcha_Barwa",
     "https://explorersweb.com/?p=72019"
    ],
-   "offen": "In den geöffneten Quellen steht kein Versuch über Nordostgrat oder Nordostwand. Linie nur geschätzt, zwischen Vorgipfel und Gipfel geht es runter und wieder hinauf.",
+   "offen": "In den geöffneten Quellen steht kein Versuch über Nordostgrat oder Nordostwand. Linie nur geschätzt, zwischen Vorgipfel und Gipfel geht es runter und wieder hinauf. Name in der Recherche war „Nordostgrat und Nordostseite (kein Versuch belegt)“.",
    "gesucht": [
     "Namcha Barwa northeast ridge north face attempt Chinese 1983 reconnaissance west ridge Gyala Peri side",
     "Namcha Barwa northeast ridge attempt OR west face climbers since 1992 permit closed no second ascent",
@@ -510,7 +510,7 @@
    "name": "Leichtester Weg: Südsüdwestgrat",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1992,
    "erstbegeher": "Siehe Erstbesteigung",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -724,8 +724,9 @@
    "gesucht": [
     "Seite geöffnet https://en.wikipedia.org/wiki/Namcha_Barwa (leichtester Weg)"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_NAMCHA_BARWA_SOUTH_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
+   "vor_1963": false,
+   "gleich_wie": "ROUTE_NAMCHA_BARWA_SOUTH_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_NAMCHA_BARWA_ABSTIEG",

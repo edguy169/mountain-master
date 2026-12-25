@@ -1096,7 +1096,7 @@
    "name": "Guides Route an der Cima Piccola",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1909,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1205,8 +1205,9 @@
     "Treffer https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439",
     "Treffer https://summitpost.org/cima-piccola-sw-face-normal-route-innerkofler-route/748856"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_PICCOLISSIMA_PREUSS_ROUTE",
@@ -1643,7 +1644,7 @@
    "name": "Via degli Italiani an der Cima Ovest",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1959,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1752,7 +1753,8 @@
     "Treffer https://giovanemontagna.org//public/images/rivista/articoli/2009_04_03_Lavaredo.pdf",
     "Treffer https://www.planetmountain.com/en/routes/italo-svizzera-cima-ovest-di-lavaredo.html"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_HASSE_BRANDLER",
@@ -2914,7 +2916,7 @@
    "name": "Vrata Modrosti",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1990,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3017,7 +3019,8 @@
     "Treffer https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439",
     "Treffer https://www.planetmountain.com/en/news/alpinism/tre-cime-di-lavaredo-rock-climbing-in-the-dolomites.html"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_TRE_CIME_DI_LAVAREDO_SPECCHIO_DI_MONICA",
@@ -3135,7 +3138,7 @@
    "name": "Le Voci del Coro",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2001,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3260,14 +3263,15 @@
     "Treffer https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439",
     "Treffer https://www.planetmountain.com/en/news/alpinism/tre-cime-di-lavaredo-rock-climbing-in-the-dolomites.html"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_TRE_CIME_DI_LAVAREDO_AU_MILIEU_DE_NULLE_PART",
    "name": "Au Milieu de Nulle Part",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2005,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3369,7 +3373,8 @@
     "Treffer https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439",
     "Treffer https://www.planetmountain.com/en/news/alpinism/tre-cime-di-lavaredo-rock-climbing-in-the-dolomites.html"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_TRE_CIME_DI_LAVAREDO_DAS_PHANTOM_DER_ZINNE",
@@ -3532,7 +3537,7 @@
    "name": "Yellowstone",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1992,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3657,7 +3662,8 @@
     "Tre Cime di Lavaredo Cima Grande Nordwand Comici Dimai Hasse Brandler Dülfer Dibona Erstbegeher Schwierigkeit",
     "Treffer https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_TRE_CIME_DI_LAVAREDO_FOREVER_YOUNG_MAROS_CERVIENKA_MEMORIAL_ROUTE",
@@ -3955,7 +3961,7 @@
    "name": "Robinson Crusoe",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2004,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -4080,15 +4086,16 @@
     "Treffer https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439",
     "Treffer https://www.planetmountain.com/it/notizie/arrampicata/tour-estivo-tra-mesules-e-tre-cime.html"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": false,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_TRE_CIME_DI_LAVAREDO_MOC_MISLI",
    "name": "Moč Misli",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1990,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -4191,7 +4198,8 @@
     "Treffer https://www.thecrag.com/en/climbing/italy/dolomites/cortina-dampezzo-area/area/12519439",
     "Treffer https://www.planetmountain.com/en/news/alpinism/tre-cime-di-lavaredo-rock-climbing-in-the-dolomites.html"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_TRE_CIME_DI_LAVAREDO_ISO_2000",

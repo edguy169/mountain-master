@@ -517,7 +517,7 @@
    "name": "Fingergrip",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1952,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -645,7 +645,8 @@
     "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
     "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_TAHQUITZ_ROCK_OPEN_BOOK",
@@ -789,7 +790,7 @@
    "name": "The Swallow",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1953,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -916,7 +917,8 @@
     "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
     "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_TAHQUITZ_ROCK_THE_BLANK",
@@ -1240,7 +1242,7 @@
    "name": "Chingadera",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1954,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1368,7 +1370,8 @@
     "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
     "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_TAHQUITZ_ROCK_JONAH",
@@ -2373,7 +2376,7 @@
    "name": "White Maiden's Walkway",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1961,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2501,7 +2504,8 @@
     "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
     "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_TAHQUITZ_ANGELS_FRIGHT",
@@ -2666,7 +2670,7 @@
    "name": "The Trough",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1936,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2792,15 +2796,16 @@
     "Tahquitz The Trough 5.4 pitch by pitch trip report",
     "Tahquitz north side descent walk off Lunch Rock class 3 gully"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_TAHQUITZ_ROCK_THE_TROUGH"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_TAHQUITZ_ROCK_THE_TROUGH",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_TAHQUITZ_ROCK_ABSTIEG",
    "name": "Abstieg über die Nordseite",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1936,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2902,8 +2907,9 @@
    "gesucht": [
     "Tahquitz north side descent walk off Lunch Rock class 3 gully"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_orte": "",

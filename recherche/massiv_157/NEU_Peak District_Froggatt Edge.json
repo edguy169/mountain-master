@@ -995,7 +995,7 @@
    "name": "Leichtester Weg (zu Fuß durch die breite Lücke am Südende)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1906,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1052,14 +1052,15 @@
    ],
    "offen": "Lage der Lücke geschätzt.",
    "gesucht": [],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_FROGGATT_ABSTIEG",
    "name": "Abstieg durch die Lücke am Südende",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1906,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1116,8 +1117,9 @@
    ],
    "offen": "Gleiche Linie wie der leichteste Weg.",
    "gesucht": [],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_FROGGATT_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_FROGGATT_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

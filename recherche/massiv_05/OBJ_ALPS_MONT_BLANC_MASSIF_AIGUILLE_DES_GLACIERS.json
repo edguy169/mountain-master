@@ -277,9 +277,9 @@
    "name": "Abstieg: auf dem Südwestgrat zurück zum Refuge Robert Blanc",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "jahr_genau": null,
-   "vor_1963": null,
+   "jahr": 1878,
+   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
    "erstbegeher": "siehe Südwestgrat",
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
@@ -592,7 +592,7 @@
   },
   {
    "id": "ROUTE_AIGUILLE_DES_GLACIERS_NORTHEAST_RIDGE",
-   "name": "Nordgrat (in der Quelle ohne Nordostgrat, nächste belegte Linie)",
+   "name": "Nordgrat",
    "art": "ROUTE",
    "wichtig": "B",
    "jahr": 1901,
@@ -662,12 +662,12 @@
     "Aiguille des Glaciers face ouest-nord-ouest première ascension histoire versant des Glaciers Robert Blanc arête nord",
     "\"Aiguille des Glaciers\" arête nord première ascension Dôme de Neige épaule 1900 Alpine Journal north ridge first ascent"
    ],
-   "offen": "Ein Nordostgrat ist in keiner gelesenen Quelle genannt. SummitPost nennt den Nordgrat (AD, 1600 m), den Ostsporn (D, IV, 500 m) und weitere Linien, die Zuordnung zum Namen Nordostgrat ist ein Behelf. Nachtrag 1963. Jahr und Erstbegeher gelten für den Nordgrat (25. Juli 1901). Der Ausgangspunkt der 1600 m ist nicht genannt, die Route beginnt hier erst bei rund 3400 m und die Wegpunkte sind aus dem Höhengitter geschätzt.",
+   "offen": "Ein Nordostgrat ist in keiner gelesenen Quelle genannt. SummitPost nennt den Nordgrat (AD, 1600 m), den Ostsporn (D, IV, 500 m) und weitere Linien, die Zuordnung zum Namen Nordostgrat ist ein Behelf. Nachtrag 1963. Jahr und Erstbegeher gelten für den Nordgrat (25. Juli 1901). Der Ausgangspunkt der 1600 m ist nicht genannt, die Route beginnt hier erst bei rund 3400 m und die Wegpunkte sind aus dem Höhengitter geschätzt. Name in der Recherche war „Nordgrat (in der Quelle ohne Nordostgrat, nächste belegte Linie)“.",
    "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_AIGUILLE_DES_GLACIERS_NORTH_FACE",
-   "name": "Westnordwestwand (in der Quelle ohne Nordwand, nächste belegte Wand)",
+   "name": "Westnordwestwand",
    "art": "ROUTE",
    "wichtig": "B",
    "jahr": 1911,
@@ -753,7 +753,7 @@
     "Aiguille des Glaciers parete Ovest prima ascensione Imer 1° ascensione versante Ovest-Nord-Ovest angeloelli Trélatête",
     "angeloelli Aiguille des Glaciers 3817 1° ascensione 1878 Del Carretto Gonella cresta Sud; cresta Nord; parete Ovest-Nord-Ovest prima ascensione"
    ],
-   "offen": "Eine Nordwand ist in keiner gelesenen Quelle genannt, SummitPost nennt die Westnordwestwand mit D+ und 1100 m Höhenunterschied, die hier als Behelf dient. Der Wandfuß (3817 minus 1100 m, also 2717 m) und die Wandmitte sind aus dem Höhengitter geschätzt. Nachtrag 1963. angeloelli nennt im Juli 1911 eine Begehung der Westseite über das Eisfeld zwischen den beiden westlichen Felsspornen (AD). Sie liegt der hier geführten Wand am nächsten, die Gleichheit der Linie ist nicht gesichert.",
+   "offen": "Eine Nordwand ist in keiner gelesenen Quelle genannt, SummitPost nennt die Westnordwestwand mit D+ und 1100 m Höhenunterschied, die hier als Behelf dient. Der Wandfuß (3817 minus 1100 m, also 2717 m) und die Wandmitte sind aus dem Höhengitter geschätzt. Nachtrag 1963. angeloelli nennt im Juli 1911 eine Begehung der Westseite über das Eisfeld zwischen den beiden westlichen Felsspornen (AD). Sie liegt der hier geführten Wand am nächsten, die Gleichheit der Linie ist nicht gesichert. Name in der Recherche war „Westnordwestwand (in der Quelle ohne Nordwand, nächste belegte Wand)“.",
    "jahr_genau": "wahrscheinlich"
   }
  ]

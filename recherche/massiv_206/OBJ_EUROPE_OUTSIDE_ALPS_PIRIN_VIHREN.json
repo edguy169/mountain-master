@@ -75,7 +75,7 @@
    "name": "Von der Vihren-Hütte über den Kabata-Sattel",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1925,
    "erstbegeher": "Unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -153,14 +153,15 @@
     "Vihren north face climbing route first ascent 1934; Koncheto Kutelo Vihren ridge; Vihren summit trail from Vihren hut and from Kabata",
     "Вихрен северна стена маршрут първо изкачване 1934; Синаница източна стена 1949 първо изкачване"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_VIHREN_NORTH_RIDGE_PREMKATA_ROUTE",
    "name": "Über die Premkata-Scharte und den Nordgrat",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1944,
    "erstbegeher": "Unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -261,7 +262,8 @@
     "Вихрен северна стена маршрут първо изкачване 1934; Синаница източна стена 1949 първо изкачване",
     "climbingguidebg Синаница масив маршрути Джамджиев ръб Вихрен алпийски маршрут"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_VIHREN_NORTH_FACE",
@@ -401,7 +403,7 @@
    "name": "Überschreitung Koncheto, Kutelo, Vihren",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1934,
    "erstbegeher": "Unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -526,14 +528,15 @@
     "Кончето Кутело Вихрен билен преход въже заслон Кончето маршрут",
     "Вихрен северна стена маршрут първо изкачване 1934; Синаница източна стена 1949 първо изкачване"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_VIHREN_DZHAMDZHIEV",
    "name": "Dzhamdzhiev-Grat",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1935,
    "erstbegeher": "Benannt nach einem in den 1930ern dort Verunglückten",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -632,7 +635,8 @@
     "Seite geöffnet https://summitpost.org/djamdjiev-ridge/168136 (Grat)",
     "climbingguidebg Синаница масив маршрути Джамджиев ръб Вихрен алпийски маршрут"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_VIHREN_DREIECK_1947",
@@ -1284,7 +1288,7 @@
    "name": "Leichtester Weg: über den Kabata-Sattel",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1925,
    "erstbegeher": "Üblicher Weg",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1359,15 +1363,16 @@
    "gesucht": [
     "Seite geöffnet https://en.wikipedia.org/wiki/Vihren (üblicher Weg)"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_VIHREN_VIHREN_HUT_SOUTH_ROUTE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_VIHREN_VIHREN_HUT_SOUTH_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_VIHREN_ABSTIEG",
    "name": "Abstieg über den Kabata-Sattel",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1925,
    "erstbegeher": "Üblicher Rückweg",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1442,7 +1447,8 @@
    "gesucht": [
     "Seite geöffnet https://en.wikipedia.org/wiki/Vihren (Abstieg)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

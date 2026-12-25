@@ -554,12 +554,12 @@
   },
   {
    "id": "ROUTE_CAYAMBE_WEST_FACE",
-   "name": "Westwand (alte Liste)",
+   "name": "Westwand",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1905,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -653,12 +653,13 @@
     "https://summitpost.org/normal-route/157420",
     "https://alpenglowexpeditions.com/wp-content/uploads/2023/08/Ecuador-Climbing-School-Open-Enrollment.pdf"
    ],
-   "offen": "Keine eigene Beschreibung gefunden. Jahr aus der alten Liste nicht belegt. Linie geschätzt.",
+   "offen": "Keine eigene Beschreibung gefunden. Jahr aus der alten Liste nicht belegt. Linie geschätzt. Name in der Recherche war „Westwand (alte Liste)“.",
    "gesucht": [
     "Cayambe volcano routes normal route refugio Ruales glacier description west face north side new route American Alpine Journal",
     "Cayambe west face direct Espinoza glacier route Cumbre Máxima description",
     "Cayambe primera ascensión 1880 ruta normal glaciar Hermoso cumbre máxima pared oeste escalada"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CAYAMBE_OSTGIPFEL_1974",
@@ -874,9 +875,9 @@
    "name": "Abstieg über den Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1880,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -1043,7 +1044,8 @@
    "gesucht": [
     "Cayambe volcano routes normal route refugio Ruales glacier description west face north side new route American Alpine Journal",
     "Cayambe primera ascensión 1880 ruta normal glaciar Hermoso cumbre máxima pared oeste escalada"
-   ]
+   ],
+   "jahr_genau": "belegt"
   }
  ]
 }

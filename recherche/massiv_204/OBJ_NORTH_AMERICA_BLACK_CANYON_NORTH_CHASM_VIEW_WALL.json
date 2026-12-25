@@ -381,9 +381,9 @@
    "name": "Journey Home",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1979,
    "erstbegeher": "Bryan Becker, Ed Webster (Jahr nicht genannt)",
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "IV 5.10",
@@ -482,7 +482,8 @@
     "Seite geöffnet: https://summitpost.org/journey-home-iv-5-10/1054186 (Journey Home)",
     "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-black-canyon-of-the-gunnison-river/ (Journey Home)",
     "Journey Home North Chasm View Wall first ascent 1976 OR 1977 Black Canyon FA Webster Becker Leisure Climb FA"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_NCV_GOSS_LOGAN",
@@ -1027,9 +1028,9 @@
    "name": "The Diagonal",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1979,
    "erstbegeher": "Layton Kor, Wayne Goss (frei: Earl Wiggins, Jim Dunn)",
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "A5 (frei 5.12-)",
@@ -1127,16 +1128,17 @@
    "gesucht": [
     "Seite geöffnet: https://climbingzine.com/in-the-company-of-friends-by-ed-webster/ (Diagonal)",
     "Seite geöffnet: https://www.mountainproject.com/v/109512492 (Diagonal)"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_NCV_LEICHTESTER_WEG",
    "name": "Leichtester Weg: oben herum zum Rand",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1964,
    "erstbegeher": "unbekannt",
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Wanderung",
@@ -1212,16 +1214,17 @@
     "Seite geöffnet: https://www.mountainproject.com/area/105745058/north-chasm-view-wall (Approach rim)",
     "Seite geöffnet: https://www.mountainproject.com/v/109512492 (campground)"
    ],
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_NCV_ABSTIEG",
    "name": "Abstieg: vom Rand zu Fuß zum Zeltplatz",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1964,
    "erstbegeher": "unbekannt",
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Wanderung",
@@ -1298,7 +1301,8 @@
     "Seite geöffnet: https://www.mountainproject.com/area/105745058/north-chasm-view-wall (campground)"
    ],
    "verlauf": "gelaende",
-   "gleich_wie": "MM_NEU_NCV_LEICHTESTER_WEG"
+   "gleich_wie": "MM_NEU_NCV_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

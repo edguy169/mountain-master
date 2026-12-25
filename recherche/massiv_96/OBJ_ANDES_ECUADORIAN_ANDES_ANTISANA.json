@@ -215,9 +215,9 @@
    "name": "Heutiger Normalweg über die Westflanke",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1880,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -338,16 +338,17 @@
    "gesucht": [
     "Antisana 5758 normal route description first ascent 1880 Whymper summit Máxima other routes south summit east face",
     "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215737.pdf normal west face route"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_ANTISANA_SOUTHWEST_RIDGE",
-   "name": "Südwestrücken (alte Liste)",
+   "name": "Südwestrücken",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1993,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -441,21 +442,22 @@
     "https://www.summitpost.org/mountain/rock/153309/antisana.html",
     "https://publications.americanalpineclub.org/articles/13201215737.pdf"
    ],
-   "offen": "Die alte Liste nennt 1955, nicht belegt. Linie geschätzt.",
+   "offen": "Die alte Liste nennt 1955, nicht belegt. Linie geschätzt. Name in der Recherche war „Südwestrücken (alte Liste)“.",
    "gesucht": [
     "Antisana 5758 normal route description first ascent 1880 Whymper summit Máxima other routes south summit east face",
     "Antisana escalada cumbre máxima ruta normal cara oeste arista suroeste cara este primera ascensión",
     "Antisana southwest ridge OR east face new route climbed American Alpine Journal Ecuador"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_ANTISANA_EAST_FACE",
-   "name": "Ostwand (alte Liste)",
+   "name": "Ostwand",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1993,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -549,12 +551,13 @@
     "https://www.summitpost.org/mountain/rock/153309/antisana.html",
     "https://publications.americanalpineclub.org/articles/13201215737.pdf"
    ],
-   "offen": "Die alte Liste nennt 1955, nicht belegt. Linie geschätzt.",
+   "offen": "Die alte Liste nennt 1955, nicht belegt. Linie geschätzt. Name in der Recherche war „Ostwand (alte Liste)“.",
    "gesucht": [
     "Antisana 5758 normal route description first ascent 1880 Whymper summit Máxima other routes south summit east face",
     "Antisana escalada cumbre máxima ruta normal cara oeste arista suroeste cara este primera ascensión",
     "Antisana southwest ridge OR east face new route climbed American Alpine Journal Ecuador"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ANTISANA_SI_HAY_MERENGUE_2020",
@@ -1730,9 +1733,9 @@
    "name": "Leichtester Weg (Westflanke)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1880,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -1854,16 +1857,17 @@
     "Antisana 5758 normal route description first ascent 1880 Whymper summit Máxima other routes south summit east face",
     "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215737.pdf normal route"
    ],
-   "gleich_wie": "MM_NEU_ANTISANA_WESTFLANKE_HEUTE"
+   "gleich_wie": "MM_NEU_ANTISANA_WESTFLANKE_HEUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ANTISANA_ABSTIEG",
    "name": "Abstieg über die Westflanke",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1880,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -1982,7 +1986,8 @@
    "offen": "Früh absteigen.",
    "gesucht": [
     "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215737.pdf descent"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   }
  ]
 }

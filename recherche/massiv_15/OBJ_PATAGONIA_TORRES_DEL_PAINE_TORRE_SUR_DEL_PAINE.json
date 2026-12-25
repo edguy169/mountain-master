@@ -531,7 +531,7 @@
    "name": "Il Lungo Sogno (Westgrat, Nordseite)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1992,
    "erstbegeher": "Erstbegeher nicht genannt; Seán Villanueva O'Driscoll stieg die Route im Februar 2024 am Anfang seiner Traverse",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -596,8 +596,8 @@
     "Abruf https://pataclimb.com/knowledge/mm_en.html"
    ],
    "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Pataclimb beschreibt eine schöne Route, die zuerst eine auffällige Verschneidung auf der Nordseite des Westgrats nimmt. Weder Jahr noch Erstbegeher sind genannt. Die Haken Angabe und die Höhen sind angesetzt. ",
-   "vor_1963": null,
-   "jahr_genau": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_TORRE_SUR_DEL_PAINE_WALL_OF_PAINE",
@@ -674,7 +674,7 @@
   },
   {
    "id": "ROUTE_TORRES_DEL_PAINE_SOUTH_TOWER_SOUTH_FACE_BRITISH_ROUTE",
-   "name": "South Face British Route (alter Eintrag, nicht belegt)",
+   "name": "South Face British Route",
    "art": "ATTEMPT",
    "wichtig": "C",
    "jahr": null,
@@ -739,7 +739,7 @@
     "Torre Sur south tower Paine Wall of Paine east face attempt",
     "Abruf https://www.thecrag.com/en/climbing/chile/area/13904166246"
    ],
-   "offen": "Nur der Name ist belegt. Eine Route mit diesem Namen fand sich in keiner gelesenen Quelle. Die britische Wall of Paine liegt an der Südostwand und ist als eigener Eintrag aufgeführt. Der Eintrag zeigt nur angesetzte Höhen.",
+   "offen": "Nur der Name ist belegt. Eine Route mit diesem Namen fand sich in keiner gelesenen Quelle. Die britische Wall of Paine liegt an der Südostwand und ist als eigener Eintrag aufgeführt. Der Eintrag zeigt nur angesetzte Höhen. Name in der Recherche war „South Face British Route (alter Eintrag, nicht belegt)“.",
    "vor_1963": null,
    "jahr_genau": null,
    "endet_unter_gipfel": true

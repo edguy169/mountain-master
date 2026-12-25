@@ -409,7 +409,7 @@
    "name": "Üblicher Abstieg über den Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1799,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -582,8 +582,9 @@
     "Großglockner Normalweg Stüdlhütte Ködnitzkees Erzherzog-Johann-Hütte Glocknerleitl Kleinglockner Scharte Höhen",
     "Grossglockner normal route Adlersruhe Glocknerleitl Kleinglockner Glocknerscharte climbing description"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_KLEINGLOCKNER_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_KLEINGLOCKNER_LEICHTESTER_WEG",
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_KLEINGLOCKNER_THEO_RIML_GEDACHTNISWEG",

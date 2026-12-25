@@ -1520,7 +1520,7 @@
    "name": "Leichtester Weg (von hinten über Festvåg)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1978,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1626,15 +1626,16 @@
    "gesucht": [
     "Presten The Journey climb central wall beside Ypperstepresten descent path saddle"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": false,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PRESTEN_ABSTIEG",
    "name": "Abstieg nach Festvåg",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1978,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1738,9 +1739,10 @@
    ],
    "offen": "Abstieg nach Osten in den Sattel, über den Grat zum Wanderweg, 1 bis 2 Stunden. Im Aufstiegssinn geht es vom Grat runter in den Sattel. Gipfelhöhe 520 m nach camptocamp.org und Höhenmodell (Liste nennt 590 m). Linie und Höhen geschätzt.",
    "gesucht": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "verlauf": "gelaende",
-   "gleich_wie": "MM_NEU_PRESTEN_LEICHTESTER_WEG"
+   "gleich_wie": "MM_NEU_PRESTEN_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_fehlend": "Gipfelhöhe 520 m statt 590 m der Liste (camptocamp.org, Höhenmodell). Nicht aufgenommen: Himmelen kan vente (kein Jahr), Ypperstepresten, Klokkeren und Biskopen (nur Wandteile), Joika Ekspressen (Verbindung bestehender Wege), Bendelormen, Stålormsrisset, Thunder in Paradise (ohne Verlauf)."

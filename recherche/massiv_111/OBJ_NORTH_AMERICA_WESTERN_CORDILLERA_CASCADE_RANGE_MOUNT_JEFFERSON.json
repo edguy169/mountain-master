@@ -482,9 +482,9 @@
    "name": "Nordgrat",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1913,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "rund 45 Grad im Mittel, Gipfelturm 5.3 (Mazamas, Mountain Project)",
@@ -661,7 +661,8 @@
     "Mount Jefferson Whitewater Glacier North Ridge route 5.3 summit pinnacle description camp 7100",
     "Mount Jefferson north ridge first ascent 1903 OR 1915 Mazamas history north side pinnacle"
    ],
-   "offen": "Jahr und Erstbegeher nicht belegt. Spätere Besteigungen gingen laut Mazamas von 1907 über die Nordseite, welcher Weg genau ist offen. Gratlinie aus dem Höhenmodell, Abschnitte geschätzt"
+   "offen": "Jahr und Erstbegeher nicht belegt. Spätere Besteigungen gingen laut Mazamas von 1907 über die Nordseite, welcher Weg genau ist offen. Gratlinie aus dem Höhenmodell, Abschnitte geschätzt",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_JEFFERSON_LEICHTESTER_WEG",

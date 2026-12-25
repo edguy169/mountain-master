@@ -53,7 +53,7 @@
    "name": "Heutiger Normalweg über Schweizermulde und Imhofsattel",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1870,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -176,14 +176,15 @@
     "Drusenfluh Normalweg Schweizermulde Imhofsattel Zudrellband Tourenbericht",
     "hikr Drusenfluh Gipfel Zudrellband Imhofsattel Abstieg Bericht"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "sicher"
   },
   {
    "id": "MM_NEU_DRUSENFLUH_ABSTIEG",
    "name": "Abstieg über Zudrellband und Imhofsattel",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1870,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -306,8 +307,9 @@
     "Drusenfluh Normalweg Schweizermulde Imhofsattel Zudrellband Tourenbericht",
     "hikr Drusenfluh Gipfel Zudrellband Imhofsattel Abstieg Bericht"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_DRUSENFLUH_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_DRUSENFLUH_LEICHTESTER_WEG",
+   "jahr_genau": "sicher"
   },
   {
    "id": "ROUTE_DRUSENFLUH_IMHOF_ROUTE_FIRST_ASCENT_LINE",

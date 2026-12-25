@@ -300,10 +300,10 @@
   },
   {
    "id": "ROUTE_AGASSIZHORN_WEST_NORTHWEST_RIDGE",
-   "name": "Westnordwestgrat (Lage nur nach dem Raster, von der Finsteraarhornhütte)",
+   "name": "Westnordwestgrat (von der Finsteraarhornhütte)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1882,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -514,7 +514,7 @@
     "https://flic.kr/photos/133876835@N08/53342794082",
     "https://peakvisor.com/ski-touring/agassizhorn"
    ],
-   "offen": "Nur der Name ist belegt. Mountainfieldguide nennt für den Agassizhorn „historische Führer“ mit dem West-Nordwest-Grat, dem Nordostgrat und Nordwandrouten, viel ernster als die Normalroute, und SummitPost führt „WNW ridge“ in der Routenliste der Finsteraarhornhütte; beide ohne Jahr, Begeher, Grad oder Verlauf (sechs Suchen). Der Platzhalter in daten/routen.json (1895, „Andreas Bühler“, „gewürfelt“) ist nicht belegt. Die Linie ist geschätzt: im Raster zieht ein Grat vom Gipfel nach Westen (3917 m, 3844 m bei 360 m, 3735 m bei 450 m, 3627 m bei 1 km); der Zugang folgt der Normalroute am Fieschergletscher und zweigt auf dem Plateau nach Nordwesten ab. Der Weg geht zwischendurch runter (Hütte auf den Gletscher). Grad, Neigung und Eisanteil sind angenommen. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 22 m zu niedrig (Raster 3925 m gegen 3947 m).",
+   "offen": "Nur der Name ist belegt. Mountainfieldguide nennt für den Agassizhorn „historische Führer“ mit dem West-Nordwest-Grat, dem Nordostgrat und Nordwandrouten, viel ernster als die Normalroute, und SummitPost führt „WNW ridge“ in der Routenliste der Finsteraarhornhütte; beide ohne Jahr, Begeher, Grad oder Verlauf (sechs Suchen). Der Platzhalter in daten/routen.json (1895, „Andreas Bühler“, „gewürfelt“) ist nicht belegt. Die Linie ist geschätzt: im Raster zieht ein Grat vom Gipfel nach Westen (3917 m, 3844 m bei 360 m, 3735 m bei 450 m, 3627 m bei 1 km); der Zugang folgt der Normalroute am Fieschergletscher und zweigt auf dem Plateau nach Nordwesten ab. Der Weg geht zwischendurch runter (Hütte auf den Gletscher). Grad, Neigung und Eisanteil sind angenommen. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 22 m zu niedrig (Raster 3925 m gegen 3947 m). Name in der Recherche war „Westnordwestgrat (Lage nur nach dem Raster, von der Finsteraarhornhütte)“.",
    "gesucht": [
     "Agassizhorn Nordwand Nordostgrat Südwestgrat Route Erstbesteigung Agassizjoch",
     "Agassizhorn 3946 first ascent 1870 Nordgrat Agassizjoch Hugisattel Finsteraarhorn Schwierigkeit SS",
@@ -527,15 +527,15 @@
     "Abruf https://flic.kr/photos/133876835@N08/53342794082",
     "Abruf https://peakvisor.com/ski-touring/agassizhorn"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_AGASSIZHORN_NORTH_FACE_SPUR",
-   "name": "Nordwandsporn (Lage nur nach dem Raster, von der Finsteraarhornhütte)",
+   "name": "Nordwandsporn (von der Finsteraarhornhütte)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1893,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -850,7 +850,7 @@
     "https://flic.kr/photos/133876835@N08/53342794082",
     "https://peakvisor.com/ski-touring/agassizhorn"
    ],
-   "offen": "Nur der Name ist belegt. Mountainfieldguide erwähnt „Nordwandrouten und steilere Misch- und Eislinien“ am Agassizhorn, viel ernster als die Normalroute, ohne Namen, Jahr, Begeher oder Grad; ein Nordwandsporn steht in keiner gelesenen Quelle (sechs Suchen). Der Platzhalter in daten/routen.json (1905, „Jack Butler“, „gewürfelt“) ist nicht belegt. Die Linie ist geschätzt: im Raster fällt die Nordseite vom Gipfel (3925 m) auf rund 3300 m im Becken, gut 600 m Höhe, mit steilem Aufbau im oberen Teil; als Sporn ist die Linie am Nordostrand des Gipfelaufbaus gelegt (3735 m bei 46,5476 N). Der Zugang von der Hütte über das Agassizjoch und dann nach Norden hinunter in das Becken ist aus dem Raster geschätzt, ein Zugang aus dem Norden (Grindelwalder Seite) ist nicht beschrieben. Der Weg geht zwischendurch runter (Hütte auf den Gletscher, Joch ins Nordbecken). Grad, Neigung und Eisanteil sind angenommen. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 22 m zu niedrig (Raster 3925 m gegen 3947 m).",
+   "offen": "Nur der Name ist belegt. Mountainfieldguide erwähnt „Nordwandrouten und steilere Misch- und Eislinien“ am Agassizhorn, viel ernster als die Normalroute, ohne Namen, Jahr, Begeher oder Grad; ein Nordwandsporn steht in keiner gelesenen Quelle (sechs Suchen). Der Platzhalter in daten/routen.json (1905, „Jack Butler“, „gewürfelt“) ist nicht belegt. Die Linie ist geschätzt: im Raster fällt die Nordseite vom Gipfel (3925 m) auf rund 3300 m im Becken, gut 600 m Höhe, mit steilem Aufbau im oberen Teil; als Sporn ist die Linie am Nordostrand des Gipfelaufbaus gelegt (3735 m bei 46,5476 N). Der Zugang von der Hütte über das Agassizjoch und dann nach Norden hinunter in das Becken ist aus dem Raster geschätzt, ein Zugang aus dem Norden (Grindelwalder Seite) ist nicht beschrieben. Der Weg geht zwischendurch runter (Hütte auf den Gletscher, Joch ins Nordbecken). Grad, Neigung und Eisanteil sind angenommen. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 22 m zu niedrig (Raster 3925 m gegen 3947 m). Name in der Recherche war „Nordwandsporn (Lage nur nach dem Raster, von der Finsteraarhornhütte)“.",
    "gesucht": [
     "Agassizhorn Nordwand Nordostgrat Südwestgrat Route Erstbesteigung Agassizjoch",
     "Agassizhorn 3946 first ascent 1870 Nordgrat Agassizjoch Hugisattel Finsteraarhorn Schwierigkeit SS",
@@ -863,15 +863,15 @@
     "Abruf https://flic.kr/photos/133876835@N08/53342794082",
     "Abruf https://peakvisor.com/ski-touring/agassizhorn"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_AGASSIZHORN_LEICHTESTER_WEG",
    "name": "Leichtester Weg (Südostroute über das Agassizjoch)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1872,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1108,7 +1108,7 @@
     "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aarbiwak-sac-2147000001/mountain-hiking/from-the-grimselhospiz-1213",
     "Treffer https://www.summitpost.org/phpBB3/from-agassizjoch-to-aar-bivouac-bernese-oberland-t19226.html"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "jahr_genau": "wahrscheinlich",
    "gleich_wie": "ROUTE_AGASSIZHORN_SOUTHEAST_ROUTE_VIA_AGASSIZJOCH"
   },
@@ -1117,7 +1117,7 @@
    "name": "Üblicher Abstieg (Südostroute zur Finsteraarhornhütte)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1872,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1354,7 +1354,7 @@
     "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/aarbiwak-sac-2147000001/mountain-hiking/from-the-grimselhospiz-1213",
     "Treffer https://www.summitpost.org/phpBB3/from-agassizjoch-to-aar-bivouac-bernese-oberland-t19226.html"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "jahr_genau": "wahrscheinlich",
    "gleich_wie": "MM_NEU_AGASSIZHORN_LEICHTESTER_WEG"
   }

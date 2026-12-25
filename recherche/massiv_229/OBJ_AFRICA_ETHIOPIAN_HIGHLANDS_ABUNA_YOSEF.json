@@ -53,7 +53,7 @@
    "name": "Hochlandweg von Lalibela",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": [],
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
@@ -155,14 +155,15 @@
     "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Abuna_Yosef (Höhe und Lage)"
    ],
    "offen": "Mehrtageswanderung, erste Begehung nicht belegt, Einheimische waren lange oben. Wegpunkte geschätzt. Das Geländemodell gibt 4.246 m, Touranbieter nennen für den nahen Rim Gedel 4.284 m.",
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ABUNA_YOSEF_WENDATCH",
    "name": "Von Osten über Wendatch",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": [],
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
@@ -238,14 +239,15 @@
     "Abuna Yosef trek summit route Lalibela Ad Medhane Alem Rim Gedel community lodges climb 4260"
    ],
    "offen": "Laut Wikipedia der leichteste Zugang. Linie und Wegpunkte geschätzt.",
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ABUNA_YOSEF_LEICHTESTER_WEG",
    "name": "Leichtester Weg (über Wendatch)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": [],
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
@@ -321,15 +323,16 @@
     "Abuna Yosef trek summit route Lalibela Ad Medhane Alem Rim Gedel community lodges climb 4260"
    ],
    "offen": "Gleiche Linie wie der Weg über Wendatch.",
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_ABUNA_YOSEF_WENDATCH"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_ABUNA_YOSEF_WENDATCH",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ABUNA_YOSEF_ABSTIEG",
    "name": "Üblicher Abstieg (nach Lalibela)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": [],
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
@@ -431,8 +434,9 @@
     "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Abuna_Yosef (Höhe und Lage)"
    ],
    "offen": "Gleiche Linie wie der Hochlandweg, abwärts.",
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_ABUNA_YOSEF_STANDARD_HIGHLAND_SUMMIT_ROUTE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_ABUNA_YOSEF_STANDARD_HIGHLAND_SUMMIT_ROUTE",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

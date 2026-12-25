@@ -481,9 +481,9 @@
    "name": "Leuthold Couloir",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1867,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Grade II bis III, AI1, Schnee bis 45 Grad",
@@ -682,16 +682,17 @@
     "Leuthold Couloir named for Joe Leuthold first ascent 1943 OR 1946 OR 1955 Mount Hood history",
     "Joseph R. Leuthold first ascents Mount Hood couloir AAJ obituary"
    ],
-   "offen": "Jahr und Erstbegeher nicht belegt, der alte Stand (1864) ist durch keine Quelle gedeckt. Verlauf belegt, Punkte geschätzt"
+   "offen": "Jahr und Erstbegeher nicht belegt, der alte Stand (1864) ist durch keine Quelle gedeckt. Verlauf belegt, Punkte geschätzt",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOUNT_HOOD_REID_GLACIER_HEADWALL",
    "name": "Reid Glacier Headwall",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1882,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Grade III, AI3, bis 60 Grad",
@@ -860,7 +861,8 @@
     "\"Reid Headwall\" Mount Hood first ascent 1938 OR 1957 history climbers Wy'east",
     "Mount Hood Reid Glacier Headwall trip report bergschrund gullies 60 degrees"
    ],
-   "offen": "Jahr und Erstbegeher nicht belegt. Laut Quellen keine feste Linie, gezeichnet ist eine der Rinnen, Lage geschätzt"
+   "offen": "Jahr und Erstbegeher nicht belegt. Laut Quellen keine feste Linie, gezeichnet ist eine der Rinnen, Lage geschätzt",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_HOOD_YOCUM_RIDGE",

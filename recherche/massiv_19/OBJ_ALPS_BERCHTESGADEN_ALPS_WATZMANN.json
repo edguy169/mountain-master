@@ -2218,7 +2218,7 @@
    "name": "Üblicher Abstieg über das Hocheck zum Watzmannhaus",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1868,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2389,8 +2389,9 @@
     "Watzmannhaus Hocheck Normalweg Höhenmeter Schulter Notunterstand Drahtseile Wegbeschreibung Überschreitung Südspitze",
     "Watzmann Hocheck Normalweg Hochstieg Drahtseile Tourenbericht Aufstieg ab Watzmannhaus"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_WATZMANN_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_WATZMANN_LEICHTESTER_WEG",
+   "jahr_genau": "belegt"
   }
  ]
 }

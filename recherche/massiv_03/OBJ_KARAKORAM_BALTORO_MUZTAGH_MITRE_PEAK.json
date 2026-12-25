@@ -19,25 +19,27 @@
   },
   {
    "art": "lager",
-   "name": "Fuß des Berges auf dem Baltoro-Gletscher, Aufbruch am 30. Mai 1980 (Höhe geschätzt, 4600 m)",
+   "name": "Fuß des Berges auf dem Baltoro-Gletscher, Aufbruch am 30. Mai 1980 (4600 m)",
    "lat": 35.69972,
    "lon": 76.45833,
    "z": 4600,
    "genau": "geschätzt",
    "baujahr": 1980,
    "lager": 0,
-   "quelle": "https://explorersweb.com/sole-ascent-mitre-peak/"
+   "quelle": "https://explorersweb.com/sole-ascent-mitre-peak/",
+   "offen": "Name war „Fuß des Berges auf dem Baltoro-Gletscher, Aufbruch am 30. Mai 1980 (Höhe geschätzt, 4600 m)“."
   },
   {
    "art": "markant",
-   "name": "Übergang hinter dem Gipfel am Crescent Moon Ridge, Depot (geschätzt, 5710 m)",
+   "name": "Übergang hinter dem Gipfel am Crescent Moon Ridge, Depot (5710 m)",
    "lat": 35.68833,
    "lon": 76.47722,
    "z": 5710,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://explorersweb.com/sole-ascent-mitre-peak/"
+   "quelle": "https://explorersweb.com/sole-ascent-mitre-peak/",
+   "offen": "Name war „Übergang hinter dem Gipfel am Crescent Moon Ridge, Depot (geschätzt, 5710 m)“."
   }
  ],
  "bemerkung_orte": "Gipfelhöhe 6010 m aus der Liste. Der Höchstpunkt im Höhengitter (6071 m) liegt rund 1,7 km südwestlich der Listenkoordinate (35.70, 76.48); die Wegpunkte und der Gipfelpunkt folgen dem Höhengitter (Copernicus 30 m) und sind geschätzt. SummitPost gibt andere Koordinaten (35.7233, 76.4977) und im Höhengitter rund 5953 m an.",
@@ -60,7 +62,7 @@
    "linie_art": "flanke",
    "wegpunkte": [
     {
-     "name": "Fuß des Berges auf dem Baltoro-Gletscher, Aufbruch am 30. Mai 1980 (Höhe geschätzt, 4600 m)",
+     "name": "Fuß des Berges auf dem Baltoro-Gletscher, Aufbruch am 30. Mai 1980 (4600 m)",
      "lat": 35.69972,
      "lon": 76.45833,
      "z": 4600,
@@ -74,7 +76,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Übergang hinter dem Gipfel am Crescent Moon Ridge, Depot (geschätzt, 5710 m)",
+     "name": "Übergang hinter dem Gipfel am Crescent Moon Ridge, Depot (5710 m)",
      "lat": 35.68833,
      "lon": 76.47722,
      "z": 5710,
@@ -179,7 +181,7 @@
   },
   {
    "id": "ROUTE_MITRE_PEAK_WEST_RIDGE_SOUTHWEST_SIDE_ROUTE",
-   "name": "Westgrat, Südwestseite (unbelegt): Versuche ohne Genehmigung, Jahre nicht bekannt",
+   "name": "Westgrat, Südwestseite: Versuche ohne Genehmigung",
    "art": "ATTEMPT",
    "wichtig": "C",
    "jahr": null,
@@ -254,7 +256,7 @@
     "https://explorersweb.com/sole-ascent-mitre-peak/",
     "https://www.summitpost.org/mountain/rock/150985/mitre-peak.html"
    ],
-   "offen": "Nur der Name ist belegt. Der Eintrag in `daten/routen.json` nennt 1983 und „West Ridge / Southwest Side“. Für 1983 fand ich in keiner Quelle eine Besteigung oder einen Versuch am Mitre Peak (der AAJ-Bericht „Lobsang Spire“ von 1983 betrifft einen anderen Berg). Belegt sind nur: zwei Versuche amerikanischer Expeditionen ohne Genehmigung, beide gescheitert, Jahre nicht genannt (explorersweb, nach Aussage von Einheimischen), und ein polnischer Versuch 2020 (explorersweb, ohne Route). SummitPost schreibt, die Frage des Erstbesteigers sei umstritten, weil es wiederholte Versuche ohne Genehmigung gab und die Aufzeichnungen unzuverlässig seien. Welche Seite oder welchen Grat diese Versuche nahmen, steht nirgends. Ich habe den Eintrag als Versuch ohne Jahr angelegt; Punkte, Höhen und Abschnitte sind vollständig geschätzt.",
+   "offen": "Nur der Name ist belegt. Der Eintrag in `daten/routen.json` nennt 1983 und „West Ridge / Southwest Side“. Für 1983 fand ich in keiner Quelle eine Besteigung oder einen Versuch am Mitre Peak (der AAJ-Bericht „Lobsang Spire“ von 1983 betrifft einen anderen Berg). Belegt sind nur: zwei Versuche amerikanischer Expeditionen ohne Genehmigung, beide gescheitert, Jahre nicht genannt (explorersweb, nach Aussage von Einheimischen), und ein polnischer Versuch 2020 (explorersweb, ohne Route). SummitPost schreibt, die Frage des Erstbesteigers sei umstritten, weil es wiederholte Versuche ohne Genehmigung gab und die Aufzeichnungen unzuverlässig seien. Welche Seite oder welchen Grat diese Versuche nahmen, steht nirgends. Ich habe den Eintrag als Versuch ohne Jahr angelegt; Punkte, Höhen und Abschnitte sind vollständig geschätzt. Name in der Recherche war „Westgrat, Südwestseite (unbelegt): Versuche ohne Genehmigung, Jahre nicht bekannt“.",
    "gesucht": [
     "Abruf https://explorersweb.com/sole-ascent-mitre-peak/",
     "Suchtreffer zur Suche Mitre Peak Karakoram Baltoro first ascent 1980 1983 Mitre Peak 6010 climbed route: SummitPost (https://www.summitpost.org/mountain/rock/150985/mitre-peak.html)",
@@ -282,7 +284,7 @@
    "linie_art": "flanke",
    "wegpunkte": [
     {
-     "name": "Fuß des Berges auf dem Baltoro-Gletscher, Aufbruch am 30. Mai 1980 (Höhe geschätzt, 4600 m)",
+     "name": "Fuß des Berges auf dem Baltoro-Gletscher, Aufbruch am 30. Mai 1980 (4600 m)",
      "lat": 35.69972,
      "lon": 76.45833,
      "z": 4600,
@@ -296,7 +298,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Übergang hinter dem Gipfel am Crescent Moon Ridge, Depot (geschätzt, 5710 m)",
+     "name": "Übergang hinter dem Gipfel am Crescent Moon Ridge, Depot (5710 m)",
      "lat": 35.68833,
      "lon": 76.47722,
      "z": 5710,
@@ -401,7 +403,7 @@
    "name": "Üblicher Abstieg: gleiche Linie wie der Aufstieg 1980",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1980,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -413,7 +415,7 @@
    "linie_art": "flanke",
    "wegpunkte": [
     {
-     "name": "Fuß des Berges auf dem Baltoro-Gletscher, Aufbruch am 30. Mai 1980 (Höhe geschätzt, 4600 m)",
+     "name": "Fuß des Berges auf dem Baltoro-Gletscher, Aufbruch am 30. Mai 1980 (4600 m)",
      "lat": 35.69972,
      "lon": 76.45833,
      "z": 4600,
@@ -427,7 +429,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Übergang hinter dem Gipfel am Crescent Moon Ridge, Depot (geschätzt, 5710 m)",
+     "name": "Übergang hinter dem Gipfel am Crescent Moon Ridge, Depot (5710 m)",
      "lat": 35.68833,
      "lon": 76.47722,
      "z": 5710,

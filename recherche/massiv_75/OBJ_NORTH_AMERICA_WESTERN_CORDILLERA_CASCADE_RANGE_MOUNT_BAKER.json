@@ -86,9 +86,9 @@
    "name": "Coleman Deming Route",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1868,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Grade II, Schnee",
@@ -304,16 +304,17 @@
     "Seite geöffnet: https://summitpost.org/coleman-deming-glaciers/155420 (Coleman Deming)",
     "Seite geöffnet: https://summitpost.org/mountains/mountain_link.pl/mountain_id/9 (Routenübersicht)"
    ],
-   "offen": "Erstbegehung dieser Linie nicht belegt. Erstbesteiger 1868 (Coleman) kamen über Marmot Ridge, Coleman Gletscher und Roman Wall. Höhen aus dem Gelände"
+   "offen": "Erstbegehung dieser Linie nicht belegt. Erstbesteiger 1868 (Coleman) kamen über Marmot Ridge, Coleman Gletscher und Roman Wall. Höhen aus dem Gelände",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOUNT_BAKER_EASTON_GLACIER_ROUTE",
    "name": "Easton Glacier Route",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1910,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Grade III, Schnee",
@@ -529,7 +530,8 @@
     "Seite geöffnet: https://summitpost.org/easton-glacier/155616 (Easton Glacier)",
     "Seite geöffnet: https://summitpost.org/mountains/mountain_link.pl/mountain_id/9 (Routenübersicht)"
    ],
-   "offen": "Erstbegehung nicht belegt. Höhen aus dem Gelände"
+   "offen": "Erstbegehung nicht belegt. Höhen aus dem Gelände",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOUNT_BAKER_NORTH_RIDGE",
@@ -1328,9 +1330,9 @@
    "name": "Coleman Headwall",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1948,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "AI3 bis AI4, etwa 750 m Wand",
@@ -1569,16 +1571,17 @@
     "Coleman Headwall Mount Baker first ascent 1957 Ed Cooper",
     "Seite geöffnet: https://summitpost.org/coleman-headwall/157636 (Coleman Headwall)"
    ],
-   "offen": "Erstbegeher und Jahr nicht gefunden. Punkte geschätzt"
+   "offen": "Erstbegeher und Jahr nicht gefunden. Punkte geschätzt",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_BAKER_LEICHTESTER_WEG",
    "name": "Leichtester Weg (Easton Glacier)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1910,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Grade III, Schnee",
@@ -1791,16 +1794,17 @@
    ],
    "gesucht": [],
    "offen": "Leichtester Weg zum Gipfel",
-   "gleich_wie": "ROUTE_MOUNT_BAKER_EASTON_GLACIER_ROUTE"
+   "gleich_wie": "ROUTE_MOUNT_BAKER_EASTON_GLACIER_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_BAKER_ABSTIEG",
    "name": "Üblicher Abstieg (Coleman Deming)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1868,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Grade II, Schnee",
@@ -2013,7 +2017,8 @@
    ],
    "gesucht": [],
    "offen": "Üblicher Abstieg der Nordrouten über Roman Wall und Coleman Gletscher",
-   "gleich_wie": "ROUTE_MOUNT_BAKER_COLEMANDEMING_ROUTE"
+   "gleich_wie": "ROUTE_MOUNT_BAKER_COLEMANDEMING_ROUTE",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

@@ -531,9 +531,9 @@
    "name": "Abstieg über den Südwestgrat",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1932,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "mit Abseilen",
@@ -631,7 +631,8 @@
    "offen": "Abseilhöhe geschätzt.",
    "gesucht": [
     "Seite geöffnet https://summitpost.org/south-west-ridge/341162 descent"
-   ]
+   ],
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_CHOPICALQUI_SOUTHEAST_RIDGE",
@@ -819,9 +820,9 @@
    "name": "Ostwand direkt",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1980,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -921,7 +922,8 @@
     "Chopicalqui east face direct OR west face new route Kozjek OR Slovenians AAJ first ascent",
     "Chopicalqui cara este primera ascensión ruta directa OR \"arista noroeste\" Chopicalqui",
     "Chopicalqui East Face first ascent 1980s expedition climb Publication American Alpine Journal Chopicalqui northwest face"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CHOPICALQUI_NORDWESTGRAT_VORGIPFEL_1968",

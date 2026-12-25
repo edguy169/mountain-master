@@ -267,9 +267,9 @@
    "name": "Leichtester Weg über die Nordostflanke",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1939,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "D, Felsband UIAA IV",
@@ -460,16 +460,17 @@
    "gesucht": [
     "Ranrapalca north face northeast ridge first ascent 1939 route",
     "Nevado Ranrapalca cara norte arista noreste ruta primera ascensión"
-   ]
+   ],
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_RANRAPALCA_ABSTIEG",
    "name": "Abstieg über die Nordostflanke",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1939,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "wie Aufstieg, mit Abseilen",
@@ -660,16 +661,17 @@
    "gesucht": [
     "Ranrapalca north face northeast ridge first ascent 1939 route"
    ],
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_RANRAPALCA_NORTHWEST_ISHINCA_FACE_ROUTES",
    "name": "Nordwestgrat zwischen Nord- und Westwand",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1960,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -775,7 +777,8 @@
     "Ranrapalca northwest face ridge Ishinca side route 1960 first ascent",
     "Ranrapalca cara noroeste arista noroeste escalada 1960 primera",
     "Ranrapalca first ascents all routes history Cordillera Blanca AAJ"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_RANRAPALCA_SOUTHWEST_FACE_DIRECT",

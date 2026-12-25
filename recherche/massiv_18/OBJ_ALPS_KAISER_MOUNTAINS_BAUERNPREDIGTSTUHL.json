@@ -414,7 +414,7 @@
    "name": "Stroblwand",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1985,
    "erstbegeher": "nicht gefunden",
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
@@ -516,7 +516,8 @@
     "Bauernpredigtstuhl \"Stroblwand\" OR \"Südwestschlucht\" Kletterroute Erstbegeher",
     "thecrag Bauernpredigtstuhl Routen Erstbegehung Westwand Südwestschlucht 1901 Stroblwand Rittlerkante"
    ],
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_BAUERNPREDIGTSTUHL_ALTE_WESTWAND",
@@ -1153,7 +1154,7 @@
    "name": "Üblicher Abstieg über die Abseilpiste nach Süden und Westen",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1904,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1330,7 +1331,8 @@
    "gesucht": [
     "Bauernpredigtstuhl Abstieg Abseilpiste 4x20 m Gratsporn Scharte Beschreibung"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

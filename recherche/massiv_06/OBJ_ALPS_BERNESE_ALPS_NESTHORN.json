@@ -1034,7 +1034,7 @@
    "name": "Nordnordwestgrat über Punkt 3404 m (historische Route von Kirkpatrick und Hope)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1875,
    "erstbegeher": "Kirkpatrick und Hope (Vornamen nicht belegt)",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1243,8 +1243,8 @@
     "Abruf https://www.bergsteigen.com/touren/eisklettern/nesthaekchen-nesthorn/",
     "Abruf https://www.bergsteigen.com/touren/eisklettern/kuckucksnest-nesthorn-nordwestpfeiler/"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_NESTHORN_KUCKUCKSNEST_NORDWESTPFEILER",

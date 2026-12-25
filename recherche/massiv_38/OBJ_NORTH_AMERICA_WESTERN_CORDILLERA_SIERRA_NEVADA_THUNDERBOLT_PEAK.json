@@ -334,7 +334,7 @@
    "name": "North Couloir",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1938,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -458,7 +458,8 @@
     "Thunderbolt Peak East Face route Northwest Ridge West Face first ascent Palisades",
     "Thunderbolt Peak East Face Zig Zag route Secor East Couloir"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_THUNDERBOLT_NORTHWEST_RIDGE",
@@ -722,7 +723,7 @@
    "name": "East Couloir",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1938,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -863,14 +864,15 @@
     "North Palisade routes U-Notch couloir LeConte route Clyde couloir traverse Thunderbolt to Sill Palisade traverse first ascent",
     "North Palisade west side chutes class 5 climbing route"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_THUNDERBOLT_EAST_FACE_RIGHT",
    "name": "East Face, Right Side",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1938,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1011,14 +1013,15 @@
     "North Palisade routes U-Notch couloir LeConte route Clyde couloir traverse Thunderbolt to Sill Palisade traverse first ascent",
     "North Palisade west side chutes class 5 climbing route"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_THUNDERBOLT_EAST_FACE_ZIG_ZAG",
    "name": "East Face Zig Zag",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1938,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1176,14 +1179,15 @@
     "North Palisade routes U-Notch couloir LeConte route Clyde couloir traverse Thunderbolt to Sill Palisade traverse first ascent",
     "North Palisade west side chutes class 5 climbing route"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_THUNDERBOLT_NORTHEAST_COULOIR",
    "name": "Northeast Couloir",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1938,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1302,7 +1306,8 @@
     "North Palisade routes U-Notch couloir LeConte route Clyde couloir traverse Thunderbolt to Sill Palisade traverse first ascent",
     "North Palisade west side chutes class 5 climbing route"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_THUNDERBOLT_PEAK_THUNDERBOLTSILL_TRAVERSE",
@@ -1560,7 +1565,7 @@
    "name": "Südwestrinne Nummer 1",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1933,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1685,15 +1690,16 @@
     "Thunderbolt Peak Sierra routes Underhill couloir southwest chute north couloir summit block 1931",
     "Thunderbolt Peak Underhill Couloir route description chockstone chimney pitches"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_THUNDERBOLT_PEAK_SOUTHWEST_CHUTE_NORMAL_ROUTE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_THUNDERBOLT_PEAK_SOUTHWEST_CHUTE_NORMAL_ROUTE",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_THUNDERBOLT_PEAK_ABSTIEG",
    "name": "Abstieg durch die Südwestrinne",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1933,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1818,9 +1824,10 @@
     "Thunderbolt Peak Sierra routes Underhill couloir southwest chute north couloir summit block 1931",
     "Thunderbolt Peak Underhill Couloir route description chockstone chimney pitches"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "verlauf": "gelaende",
-   "gleich_wie": "ROUTE_THUNDERBOLT_PEAK_SOUTHWEST_CHUTE_NORMAL_ROUTE"
+   "gleich_wie": "ROUTE_THUNDERBOLT_PEAK_SOUTHWEST_CHUTE_NORMAL_ROUTE",
+   "jahr_genau": "belegt"
   }
  ],
  "bemerkung_orte": "",

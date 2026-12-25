@@ -160,7 +160,7 @@
    "name": "Südostwand vom Piodegletscher (von der Capanna Gugliermina)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1882,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -238,14 +238,15 @@
     "Ludwigshöhe 4341 Lysjoch Normalweg Erstbesteigung 1822 Ludwig von Welden Schwarzhorn Corno Nero",
     "Abruf https://www.summitpost.org/view_object.php?object_id=150818"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_LUDWIGSHOEHE_LEICHTESTER_WEG",
    "name": "Leichtester Weg: Normalweg vom Lysjoch",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1822,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -351,15 +352,16 @@
     "Abruf https://zermatt.swiss/Media/Attraktionen/Ludwigshoehe",
     "Abruf https://www.bergwelten.com/a/bergportrait-ludwigshoehe-4-341-m"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_LUDWIGSHOHE_NORMAL_ROUTE_FROM_LYSJOCH"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_LUDWIGSHOHE_NORMAL_ROUTE_FROM_LYSJOCH",
+   "jahr_genau": "wahrscheinlich"
   },
   {
    "id": "MM_NEU_LUDWIGSHOEHE_ABSTIEG",
    "name": "Üblicher Abstieg: über den Aufstiegsweg zum Lysjoch und zur Capanna Gnifetti",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1822,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -465,8 +467,9 @@
     "Abruf https://zermatt.swiss/Media/Attraktionen/Ludwigshoehe",
     "Abruf https://www.bergwelten.com/a/bergportrait-ludwigshoehe-4-341-m"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_LUDWIGSHOHE_NORMAL_ROUTE_FROM_LYSJOCH"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_LUDWIGSHOHE_NORMAL_ROUTE_FROM_LYSJOCH",
+   "jahr_genau": "wahrscheinlich"
   }
  ]
 }

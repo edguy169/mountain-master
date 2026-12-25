@@ -173,12 +173,12 @@
   },
   {
    "id": "ROUTE_MX_MONOLITH_PEAK_WEST_COULOIR",
-   "name": "West Couloir (nur Spielliste)",
+   "name": "West Couloir",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
-   "jahr_genau": null,
-   "vor_1963": null,
+   "jahr": 1963,
+   "jahr_genau": "geschätzt",
+   "vor_1963": false,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -256,7 +256,7 @@
     "Seite geöffnet https://open-tacos-5vf8thgf5-openbeta-dev.vercel.app/climb/08eddae2-2efa-5f45-b15b-ec9ca8e6d46a/northwest-facebeckey-route (Northwest Face)",
     "Seite geöffnet https://www.mountainproject.com/area/classics/111042620/monolith-cirque (Monolith Cirque)"
    ],
-   "offen": "Nur der Name ist belegt, und zwar nur durch die Spielliste. Ein Bericht erwähnt eine steile Abstiegsrinne neben dem Monolith, sagt aber nicht, dass sie diese ist. Verlauf ganz geschätzt."
+   "offen": "Nur der Name ist belegt, und zwar nur durch die Spielliste. Ein Bericht erwähnt eine steile Abstiegsrinne neben dem Monolith, sagt aber nicht, dass sie diese ist. Verlauf ganz geschätzt. Name in der Recherche war „West Couloir (nur Spielliste)“."
   },
   {
    "id": "MM_NEU_MONOLITH_PEAK_NORTHWEST_FACE",
@@ -536,7 +536,7 @@
   },
   {
    "id": "MM_NEU_MONOLITH_PEAK_CHILDREN_OF_THE_SUN",
-   "name": "Children of the Sun (erst 1988 genannt)",
+   "name": "Children of the Sun",
    "art": "ROUTE",
    "wichtig": "A",
    "jahr": 2022,
@@ -668,16 +668,16 @@
     "Seite geöffnet https://www.mountainproject.com/area/classics/111042620/monolith-cirque (Monolith Cirque)",
     "Monolith Peak Wind River Range climbing routes first ascent"
    ],
-   "offen": "Belegt: im August 2022 technisch als \"1988\" (VI 5.12+ A3), 2024 von Barlerin mit Birdwell und Richardson frei; 14 Seillängen, VI 5.13-, deutlich rechts von Discovery. Lage und Höhen sind geschätzt. Fehlt in der Spielliste."
+   "offen": "Belegt: im August 2022 technisch als \"1988\" (VI 5.12+ A3), 2024 von Barlerin mit Birdwell und Richardson frei; 14 Seillängen, VI 5.13-, deutlich rechts von Discovery. Lage und Höhen sind geschätzt. Fehlt in der Spielliste. Name in der Recherche war „Children of the Sun (erst 1988 genannt)“."
   },
   {
    "id": "MM_NEU_MONOLITH_PEAK_LEICHTESTER_WEG",
    "name": "Leichtester Weg (über das Plateau vom Dog Tooth)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "jahr_genau": null,
-   "vor_1963": null,
+   "jahr": 1963,
+   "jahr_genau": "geschätzt",
+   "vor_1963": false,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -808,9 +808,9 @@
    "name": "Üblicher Abstieg (Plateau und Lizard Head Meadows)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "jahr_genau": null,
-   "vor_1963": null,
+   "jahr": 1963,
+   "jahr_genau": "geschätzt",
+   "vor_1963": false,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,

@@ -2252,7 +2252,7 @@
    "name": "Leichtester Weg, Sultana Ridge",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1979,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2427,14 +2427,15 @@
     "Treffer https://www.nps.gov/dena/planyourvisit/mountaineering-reports-79-89.htm"
    ],
    "vor_1963": false,
-   "gleich_wie": "ROUTE_MOUNT_FORAKER_SULTANA_RIDGE"
+   "gleich_wie": "ROUTE_MOUNT_FORAKER_SULTANA_RIDGE",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_MOUNT_FORAKER_ABSTIEG",
    "name": "Üblicher Abstieg, Südostgrat",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1963,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2639,7 +2640,8 @@
     "Mount Foraker Pink Panther East Face 1984 Vachon Gagnon Dery Sanders American Alpine Journal"
    ],
    "vor_1963": false,
-   "gleich_wie": "ROUTE_MOUNT_FORAKER_SOUTHEAST_RIDGE"
+   "gleich_wie": "ROUTE_MOUNT_FORAKER_SOUTHEAST_RIDGE",
+   "jahr_genau": "belegt"
   }
  ]
 }

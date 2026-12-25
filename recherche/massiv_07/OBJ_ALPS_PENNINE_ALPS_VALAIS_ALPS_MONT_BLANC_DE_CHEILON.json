@@ -460,7 +460,7 @@
    "name": "Nordwestgrat (Arête Gallet)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1887,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -539,14 +539,15 @@
     "Abruf https://summitpost.org/mountain/150218",
     "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/feedback/route-description/mont-blanc-de-cheilon-367/alpinism/from-the-cabane-des-dix-via-the-wnw-ridge-and-the-sw-ridge-803"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MONT_BLANC_DE_CHEILON_JENKINS_GRAT",
    "name": "Nordnordostgrat (Jenkins-Grat)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1887,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -624,7 +625,8 @@
     "Abruf https://summitpost.org/mountain/150218",
     "Abruf https://www.summitpost.org/show/mountain_link.pl/mountain_id/34"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MONT_BLANC_DE_CHEILON_LEICHTESTER_WEG",

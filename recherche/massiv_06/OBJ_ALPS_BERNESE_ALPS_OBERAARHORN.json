@@ -227,10 +227,10 @@
   },
   {
    "id": "ROUTE_OBERAARHORN_WEST_RIDGE",
-   "name": "Westgrat (Lage nur nach dem Raster, von der Oberaarjochhütte)",
+   "name": "Westgrat (von der Oberaarjochhütte)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1870,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -391,7 +391,7 @@
     "https://www.summitpost.org/view_object.php?object_id=389152",
     "https://Www.wikipedia.org/wiki/Oberaarhorn"
    ],
-   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle steht ein Westgrat des Oberaarhorns, weder Jahr noch Begeher noch Grad (acht Suchen, auch SAC-Portal, Archiv Berner Alpen, Wikipedia, Bergwelten). Der Platzhalter in daten/routen.json (1905, „Malcolm Holmes“, „gewürfelt“, Jahr der Quelle 1930) ist nicht belegt. Die Linie ist geschätzt: im Raster zieht vom Gipfel ein Grat nach Westen über rund 400 m auf etwa 3370 m und steigt dann wieder zu einem Punkt bei 3454 m; der Zugang über den Studergletscher westlich der Hütte (das SAC-Portal nennt dort den Studergletscher mit Spalten und das Obers Studerjoch auf 3398 m) ist aus dem Raster geschätzt. Der Weg geht zwischendurch runter (von der Hütte auf den Studergletscher). Grad und Länge der Felsstrecke sind angenommen. Der Punkt „Westgrat unter dem Gipfel“ liegt im Raster 50 m tiefer. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia) und der Oberaarjochhütte (SummitPost), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 86 m zu niedrig (Raster 3545 m gegen 3631 m).",
+   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle steht ein Westgrat des Oberaarhorns, weder Jahr noch Begeher noch Grad (acht Suchen, auch SAC-Portal, Archiv Berner Alpen, Wikipedia, Bergwelten). Der Platzhalter in daten/routen.json (1905, „Malcolm Holmes“, „gewürfelt“, Jahr der Quelle 1930) ist nicht belegt. Die Linie ist geschätzt: im Raster zieht vom Gipfel ein Grat nach Westen über rund 400 m auf etwa 3370 m und steigt dann wieder zu einem Punkt bei 3454 m; der Zugang über den Studergletscher westlich der Hütte (das SAC-Portal nennt dort den Studergletscher mit Spalten und das Obers Studerjoch auf 3398 m) ist aus dem Raster geschätzt. Der Weg geht zwischendurch runter (von der Hütte auf den Studergletscher). Grad und Länge der Felsstrecke sind angenommen. Der Punkt „Westgrat unter dem Gipfel“ liegt im Raster 50 m tiefer. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia) und der Oberaarjochhütte (SummitPost), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 86 m zu niedrig (Raster 3545 m gegen 3631 m). Name in der Recherche war „Westgrat (Lage nur nach dem Raster, von der Oberaarjochhütte)“.",
    "gesucht": [
     "Oberaarhorn Südgrat Normalweg Oberaarjochhütte Route",
     "Oberaarhorn 3631 first ascent 1828 Blanchard Hugi history",
@@ -407,15 +407,15 @@
     "Treffer https://www.summitpost.org/view_object.php?object_id=389152",
     "Treffer https://Www.wikipedia.org/wiki/Oberaarhorn"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_OBERAARHORN_NORTHEAST_RIDGE",
-   "name": "Nordostgrat (Lage nur nach dem Raster, von der Oberaarjochhütte)",
+   "name": "Nordostgrat (von der Oberaarjochhütte)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1870,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -615,7 +615,7 @@
     "https://www.summitpost.org/view_object.php?object_id=389152",
     "https://Www.wikipedia.org/wiki/Oberaarhorn"
    ],
-   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle steht ein Nordostgrat des Oberaarhorns, weder Jahr noch Begeher noch Grad (acht Suchen). Der Platzhalter in daten/routen.json (1905, „Alexander Lewis“, „gewürfelt“) ist nicht belegt. Die Linie ist geschätzt: im Raster zieht ein Grat vom Gipfel nach Nordosten (3475 m bei 200 m, 3351 m bei 400 m, 3271 m bei 700 m) und fällt dann zum Oberaargletscher auf rund 3120 m; der Zugang von der Hütte über das Oberaarjoch (3205 m, Wikipedia) und den Oberaargletscher ist aus dem Raster geschätzt. Der Weg geht zwischendurch runter (Hütte zum Joch zum Gletscher). Neigung 38 Grad und Eisanteil sind angenommen. Der Punkt „Gipfelaufbau“ liegt im Raster 26 m tiefer. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia) und der Oberaarjochhütte (SummitPost), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 86 m zu niedrig (Raster 3545 m gegen 3631 m).",
+   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle steht ein Nordostgrat des Oberaarhorns, weder Jahr noch Begeher noch Grad (acht Suchen). Der Platzhalter in daten/routen.json (1905, „Alexander Lewis“, „gewürfelt“) ist nicht belegt. Die Linie ist geschätzt: im Raster zieht ein Grat vom Gipfel nach Nordosten (3475 m bei 200 m, 3351 m bei 400 m, 3271 m bei 700 m) und fällt dann zum Oberaargletscher auf rund 3120 m; der Zugang von der Hütte über das Oberaarjoch (3205 m, Wikipedia) und den Oberaargletscher ist aus dem Raster geschätzt. Der Weg geht zwischendurch runter (Hütte zum Joch zum Gletscher). Neigung 38 Grad und Eisanteil sind angenommen. Der Punkt „Gipfelaufbau“ liegt im Raster 26 m tiefer. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia) und der Oberaarjochhütte (SummitPost), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 86 m zu niedrig (Raster 3545 m gegen 3631 m). Name in der Recherche war „Nordostgrat (Lage nur nach dem Raster, von der Oberaarjochhütte)“.",
    "gesucht": [
     "Oberaarhorn Südgrat Normalweg Oberaarjochhütte Route",
     "Oberaarhorn 3631 first ascent 1828 Blanchard Hugi history",
@@ -631,15 +631,15 @@
     "Treffer https://www.summitpost.org/view_object.php?object_id=389152",
     "Treffer https://Www.wikipedia.org/wiki/Oberaarhorn"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_OBERAARHORN_NORTH_FACE_AND_NORTHEAST_RIDGE",
-   "name": "Nordwand und Nordostgrat (Lage nur nach dem Raster, von der Oberaarjochhütte)",
+   "name": "Nordwand und Nordostgrat (von der Oberaarjochhütte)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1893,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -900,7 +900,7 @@
     "https://www.summitpost.org/view_object.php?object_id=389152",
     "https://Www.wikipedia.org/wiki/Oberaarhorn"
    ],
-   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle steht eine Nordwand des Oberaarhorns, weder Jahr noch Begeher noch Grad (acht Suchen). Der Platzhalter in daten/routen.json (1895, „Daniel Legrand“, „gewürfelt“, Jahr der Quelle 1930) ist nicht belegt. Die Linie ist geschätzt: im Raster fällt die Nordseite vom Gipfel (3545 m) auf rund 3120 m im Becken, gut 400 m Höhe, mit etwa 45 bis 50 Grad im oberen Teil; der Ausstieg ist auf den Nordostgrat gelegt, weil der Name beides nennt. Der Zugang von der Hütte über das Oberaarjoch, den Oberaargletscher und den Sattel im Nordgrat (3304 m im Raster) ist aus dem Raster geschätzt. Der Weg geht zwischendurch runter (Hütte zum Joch, Sattel ins Becken). Grad, Eisneigung und Eisanteil sind angenommen. Der Punkt „Gipfelaufbau“ liegt im Raster 26 m tiefer. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia) und der Oberaarjochhütte (SummitPost), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 86 m zu niedrig (Raster 3545 m gegen 3631 m).",
+   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle steht eine Nordwand des Oberaarhorns, weder Jahr noch Begeher noch Grad (acht Suchen). Der Platzhalter in daten/routen.json (1895, „Daniel Legrand“, „gewürfelt“, Jahr der Quelle 1930) ist nicht belegt. Die Linie ist geschätzt: im Raster fällt die Nordseite vom Gipfel (3545 m) auf rund 3120 m im Becken, gut 400 m Höhe, mit etwa 45 bis 50 Grad im oberen Teil; der Ausstieg ist auf den Nordostgrat gelegt, weil der Name beides nennt. Der Zugang von der Hütte über das Oberaarjoch, den Oberaargletscher und den Sattel im Nordgrat (3304 m im Raster) ist aus dem Raster geschätzt. Der Weg geht zwischendurch runter (Hütte zum Joch, Sattel ins Becken). Grad, Eisneigung und Eisanteil sind angenommen. Der Punkt „Gipfelaufbau“ liegt im Raster 26 m tiefer. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia) und der Oberaarjochhütte (SummitPost), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 86 m zu niedrig (Raster 3545 m gegen 3631 m). Name in der Recherche war „Nordwand und Nordostgrat (Lage nur nach dem Raster, von der Oberaarjochhütte)“.",
    "gesucht": [
     "Oberaarhorn Südgrat Normalweg Oberaarjochhütte Route",
     "Oberaarhorn 3631 first ascent 1828 Blanchard Hugi history",
@@ -915,8 +915,8 @@
     "Treffer https://www.summitpost.org/view_object.php?object_id=389152",
     "Treffer https://Www.wikipedia.org/wiki/Oberaarhorn"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_OBERAARHORN_LEICHTESTER_WEG",

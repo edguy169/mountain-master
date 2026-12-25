@@ -1597,7 +1597,7 @@
    "name": "Rechte Kante der Nordwand (Prudnikow)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1961,
    "erstbegeher": "W. Prudnikow",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1717,15 +1717,15 @@
    ],
    "offen": "Nur der Name ist belegt. Weg über die rechte Kante der Nordwand, 5B, Prudnikow, Jahr nicht gefunden. Alle Punkte, Bausteine und Grade geschätzt.",
    "gesucht": [],
-   "vor_1963": null,
-   "jahr_genau": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KARL_MARX_PEAK_KAWUNENKO",
    "name": "Von Südwesten (Kawunenko)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1971,
    "erstbegeher": "W. Kawunenko",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1821,8 +1821,8 @@
    ],
    "offen": "Nur der Name ist belegt. 5A von Südwesten, W. Kawunenko, Jahr nicht gefunden. Alle Punkte, Bausteine und Grade geschätzt.",
    "gesucht": [],
-   "vor_1963": null,
-   "jahr_genau": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KARL_MARX_PEAK_NORDWESTGRAT_1971",

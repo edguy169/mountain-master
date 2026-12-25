@@ -759,7 +759,7 @@
    "name": "Leichtester Weg (Südostgrat über den Fieschersattel)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1871,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -999,8 +999,8 @@
     "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157",
     "Treffer https://wikiwand.com/en/articles/Gross_Fiescherhorn"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "jahr_genau": "belegt",
    "gleich_wie": "ROUTE_GROSS_FIESCHERHORN_SOUTHEAST_RIDGE"
   },
   {
@@ -1008,7 +1008,7 @@
    "name": "Üblicher Abstieg (Südostgrat zum Fieschersattel und zurück zur Mönchsjochhütte)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1871,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1248,8 +1248,8 @@
     "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/finsteraarhornhuette-sac-2147000095/ski-touring/from-jungfraujoch-via-the-fieschersattel-3157",
     "Treffer https://wikiwand.com/en/articles/Gross_Fiescherhorn"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "jahr_genau": "belegt",
    "gleich_wie": "MM_NEU_GROSS_FIESCHERHORN_LEICHTESTER_WEG"
   }
  ]

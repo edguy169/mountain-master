@@ -75,7 +75,7 @@
    "name": "Momella-Weg über Saddle Hut und Rhino Point",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1904,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -252,14 +252,15 @@
     "Mount Meru Tanzania climbing routes history first ascent west face crater wall Momella route"
    ],
    "offen": "Wann der heutige Weg zuerst begangen wurde, steht nirgends. Hinter dem Rhino Point geht es etwa 100 m runter. Zwischenpunkte am Grat geschätzt.",
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOUNT_MERU_ASH_CONE_ROUTE",
    "name": "Auf den Aschekegel im Krater",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1904,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -360,8 +361,9 @@
     "peakbook Mount Meru ash cone 3664 aus den Suchtreffern"
    ],
    "offen": "Erste Begehung und genaue Linie sind nicht belegt. Der Park erlaubt den Kegel nur mit Sondererlaubnis. Ziel ist der Kegel, nicht der Hauptgipfel.",
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_MERU_ERSTBESTEIGUNG_1904",
@@ -458,7 +460,7 @@
    "name": "Über die Nord- und Westhänge (bis 1967)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1930,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -534,14 +536,15 @@
     "Mountain Club of Kenya Meru Tanzania north ridge west route climbed 1950s 1960s crater wall face climbing Alpine Journal East African notes Meru"
    ],
    "offen": "Nur der Name ist belegt. Vor 1967 ging man auch über Nord- und Westhänge, heute verboten. Linie geschätzt.",
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_MERU_LEICHTESTER_WEG",
    "name": "Leichtester Weg (Momella-Weg)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1904,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -718,15 +721,16 @@
     "Mount Meru Tanzania climbing routes history first ascent west face crater wall Momella route"
    ],
    "offen": "Gleiche Linie wie der Momella-Weg, hinter dem Rhino Point kurz runter.",
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_MOUNT_MERU_MOMELLA_SOCIALIST_PEAK_ROUTE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MOUNT_MERU_MOMELLA_SOCIALIST_PEAK_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_MERU_ABSTIEG",
    "name": "Üblicher Abstieg (Momella-Weg zurück)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1904,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -903,8 +907,9 @@
     "Mount Meru Tanzania climbing routes history first ascent west face crater wall Momella route"
    ],
    "offen": "Gleiche Linie abwärts, vor dem Rhino Point etwa 100 m Gegenanstieg, sonst nur runter.",
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_MOUNT_MERU_MOMELLA_SOCIALIST_PEAK_ROUTE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MOUNT_MERU_MOMELLA_SOCIALIST_PEAK_ROUTE",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

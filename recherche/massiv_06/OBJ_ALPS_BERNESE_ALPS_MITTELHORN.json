@@ -373,7 +373,7 @@
    "name": "Südostgrat vom Sattel am Rosenhorn (von der Dossenhütte)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1871,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -650,15 +650,15 @@
     "Treffer https://summitpost.org/wetterhorn/climbers-log/150630",
     "Treffer https://en.wikipedia.org/wiki/Rosenhorn"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MITTELHORN_SOUTH_SPUR",
-   "name": "Südsporn (Lage nur nach dem Raster, von der Glecksteinhütte)",
+   "name": "Südsporn (von der Glecksteinhütte)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1893,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -855,7 +855,7 @@
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/glecksteinhuette-sac-2147000118",
     "https://en.wikipedia.org/wiki/Mittelhorn"
    ],
-   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle steht ein Südsporn des Mittelhorns, weder Jahr noch Begeher noch Grad (elf Suchen, auch SAC-Portal, Die Alpen, hikr). Der Platzhalter in daten/routen.json ist nicht belegt. Die Linie ist geschätzt: im Raster zieht ein Sporn vom Gipfel nach Süden (3646 m bei 150 m, 3504 m bei 300 m, 3331 m bei 600 m, 3041 m bei 1,5 km) und endet oberhalb der Glecksteinhütte; der Zugang von der Hütte nach Osten ist ebenfalls aus dem Raster geschätzt. Grad und Länge der Felsstrecke sind angenommen, nicht belegt. Das Raster liest den Gipfel 42 m zu niedrig. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel, weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 40 m zu niedrig (Raster 3671 m gegen 3702 m am Gipfel).",
+   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle steht ein Südsporn des Mittelhorns, weder Jahr noch Begeher noch Grad (elf Suchen, auch SAC-Portal, Die Alpen, hikr). Der Platzhalter in daten/routen.json ist nicht belegt. Die Linie ist geschätzt: im Raster zieht ein Sporn vom Gipfel nach Süden (3646 m bei 150 m, 3504 m bei 300 m, 3331 m bei 600 m, 3041 m bei 1,5 km) und endet oberhalb der Glecksteinhütte; der Zugang von der Hütte nach Osten ist ebenfalls aus dem Raster geschätzt. Grad und Länge der Felsstrecke sind angenommen, nicht belegt. Das Raster liest den Gipfel 42 m zu niedrig. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel, weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 40 m zu niedrig (Raster 3671 m gegen 3702 m am Gipfel). Name in der Recherche war „Südsporn (Lage nur nach dem Raster, von der Glecksteinhütte)“.",
    "gesucht": [
     "Mittelhorn Wetterhorn Erstbesteigung Westgrat Wettersattel Nordwestflanke Route",
     "Mittelhorn 3704 Nordwand Erstbegehung Südostgrat Südsporn Gleckstein Glecksteinhütte",
@@ -873,15 +873,15 @@
     "Abruf https://en.wikipedia.org/wiki/Mittelhorn",
     "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/glecksteinhuette-sac-2147000118"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MITTELHORN_NORTH_FACE",
-   "name": "Nordwand (Lage nur nach dem Raster, von der Dossenhütte)",
+   "name": "Nordwand (von der Dossenhütte)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1893,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1126,7 +1126,7 @@
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rosenhorn-1529/alpinism/from-the-dossenhuette-191",
     "https://en.wikipedia.org/wiki/Mittelhorn"
    ],
-   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle steht eine Nordwand des Mittelhorns, weder Jahr noch Begeher noch Grad (elf Suchen, auch Eistour, SAC-Portal, Die Alpen). Der Platzhalter in daten/routen.json ist nicht belegt. Die Linie ist geschätzt: im Raster fällt die Nordseite vom Gipfel (3671 m) auf rund 3200 m im Becken des oberen Rosenlauigletschers, rund 450 m Höhe; die Wegpunkte laufen geradlinig nach Norden. Der Zugang von der Dossenhütte über den Dossensattel ist nach der Wetterhorn-Datei dieses Repos geschätzt. Der Weg geht zwischendurch runter (Dossensattel zum Rosenlauigletscher). Grad, Eisneigung und Eisanteil sind angenommen. Das Raster liest den Gipfel 31 m zu niedrig; der Dossensattel liegt im Raster 60 m tiefer (2975 m gegen 3035 m). Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel, weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 40 m zu niedrig (Raster 3671 m gegen 3702 m am Gipfel).",
+   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle steht eine Nordwand des Mittelhorns, weder Jahr noch Begeher noch Grad (elf Suchen, auch Eistour, SAC-Portal, Die Alpen). Der Platzhalter in daten/routen.json ist nicht belegt. Die Linie ist geschätzt: im Raster fällt die Nordseite vom Gipfel (3671 m) auf rund 3200 m im Becken des oberen Rosenlauigletschers, rund 450 m Höhe; die Wegpunkte laufen geradlinig nach Norden. Der Zugang von der Dossenhütte über den Dossensattel ist nach der Wetterhorn-Datei dieses Repos geschätzt. Der Weg geht zwischendurch runter (Dossensattel zum Rosenlauigletscher). Grad, Eisneigung und Eisanteil sind angenommen. Das Raster liest den Gipfel 31 m zu niedrig; der Dossensattel liegt im Raster 60 m tiefer (2975 m gegen 3035 m). Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel, weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfelaufbau rund 40 m zu niedrig (Raster 3671 m gegen 3702 m am Gipfel). Name in der Recherche war „Nordwand (Lage nur nach dem Raster, von der Dossenhütte)“.",
    "gesucht": [
     "Mittelhorn Wetterhorn Erstbesteigung Westgrat Wettersattel Nordwestflanke Route",
     "Mittelhorn 3704 Nordwand Erstbegehung Südostgrat Südsporn Gleckstein Glecksteinhütte",
@@ -1144,15 +1144,15 @@
     "Treffer https://summitpost.org/wetterhorn/climbers-log/150630",
     "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rosenhorn-1529/alpinism/from-the-dossenhuette-191"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MITTELHORN_LEICHTESTER_WEG",
    "name": "Leichtester Weg (Westgrat vom Wettersattel)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1845,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1410,8 +1410,8 @@
     "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/glecksteinhuette-sac-2147000118",
     "Treffer https://caingram.powweb.com/Europe/Bernese_oberland/wetterhorn_routes.htm"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "jahr_genau": "geschätzt",
    "gleich_wie": "ROUTE_MITTELHORN_NORTHWEST_FLANK_AND_WEST_RIDGE_FROM_WETTERSATTEL"
   },
   {
@@ -1419,7 +1419,7 @@
    "name": "Üblicher Abstieg (Westgrat zum Wettersattel)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1845,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1677,8 +1677,8 @@
     "Treffer https://sac-cas.ch/en/huts-and-tours/sac-route-portal/glecksteinhuette-sac-2147000118",
     "Treffer https://caingram.powweb.com/Europe/Bernese_oberland/wetterhorn_routes.htm"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "jahr_genau": "geschätzt",
    "gleich_wie": "MM_NEU_MITTELHORN_LEICHTESTER_WEG"
   }
  ]

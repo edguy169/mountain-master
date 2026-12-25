@@ -182,9 +182,9 @@
    "name": "Südwand, heutige Variante",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1963,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "D+/TD, AI4, M4, 800 m",
@@ -307,16 +307,17 @@
     "El Altar Obispo routes first ascent 1963 Marino Tremonti Italian route south face",
     "Seite geöffnet https://mountainproject.com/route/113940222/el-obispo-italian-route-modern modern variation",
     "Seite geöffnet https://www.summitpost.org/el-obispo-italian-route-modern/1015819 mixed terrain"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_EL_ALTAR_EL_OBISPO_LEICHTESTER_WEG",
    "name": "Leichtester Weg (Südwand)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1963,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "D+/TD, AI4, M4, 800 m",
@@ -438,16 +439,17 @@
     "El Altar Obispo routes first ascent 1963 Marino Tremonti Italian route south face",
     "Seite geöffnet https://mountainproject.com/route/113940222/el-obispo-italian-route-modern normal way"
    ],
-   "gleich_wie": "ROUTE_EL_ALTAR_EL_OBISPO_SOUTH_FACE_TECHNICAL_ROUTE"
+   "gleich_wie": "ROUTE_EL_ALTAR_EL_OBISPO_SOUTH_FACE_TECHNICAL_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_EL_ALTAR_EL_OBISPO_ABSTIEG",
    "name": "Abstieg mit Abseilen über die Südseite",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1963,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -544,7 +546,8 @@
    "offen": "Abseilstände an alten Schlingen. 1981 auch über den langen Ostgrat zum Sattel vor der Monja Grande.",
    "gesucht": [
     "Seite geöffnet https://mountainproject.com/route/113940222/el-obispo-italian-route-modern rappel stations"
-   ]
+   ],
+   "jahr_genau": "belegt"
   }
  ]
 }

@@ -1288,7 +1288,7 @@
    "name": "Nordgrat (Calvo, de la Cruz)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2001,
    "erstbegeher": "Ramiro Calvo, Nicolás de la Cruz",
    "vor_1963": false,
    "rang_bis_1962": null,
@@ -1436,14 +1436,15 @@
    "quellen": [
     "https://pataclimb.com/climbingareas/sanlorenzo.html"
    ],
-   "offen": "Nur belegt, dass es die Route gibt (Anfang der 2000er, Start am Campamento De Agostini). Jahr, Verlauf und Grad fehlen, Linie geschätzt."
+   "offen": "Nur belegt, dass es die Route gibt (Anfang der 2000er, Start am Campamento De Agostini). Jahr, Verlauf und Grad fehlen, Linie geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_LORENZO_SUEDGRAT",
    "name": "Südgrat über den Südgipfel",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1986,
    "erstbegeher": "nicht bekannt",
    "vor_1963": false,
    "rang_bis_1962": null,
@@ -1573,7 +1574,8 @@
    "quellen": [
     "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483"
    ],
-   "offen": "Nur eine kurze Erwähnung: Zugang über den Río del Salto, Eisflanke zum Südgrat, Südgipfel nach Osten umgehen. Begeher und Jahr fehlen."
+   "offen": "Nur eine kurze Erwähnung: Zugang über den Río del Salto, Eisflanke zum Südgrat, Südgipfel nach Osten umgehen. Begeher und Jahr fehlen.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_LORENZO_LEICHTESTER_WEG",

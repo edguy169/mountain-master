@@ -210,9 +210,9 @@
    "name": "Nordgrat über die Eisrampe",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1975,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "AI3, Grad III, Rampe 50 bis 80 Grad",
@@ -327,7 +327,8 @@
     "Vallunaraju north ridge route AI3 first ascent",
     "Vallunaraju arista norte ruta rampa de hielo Quebrada Llaca",
     "Vallunaraju north ridge climb ramp east side Llaca first ascent year"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_VALLUNARAJU_SUEDWAND_2010",
@@ -1016,9 +1017,9 @@
    "name": "Abstieg über den Südwestgletscher",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1949,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "PD",
@@ -1146,16 +1147,17 @@
     "Vallunaraju normal route first ascent description andeshandbook"
    ],
    "gleich_wie": "ROUTE_VALLUNARAJU_STANDARD_GLACIER_NORMAL_ROUTE",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_VALLUNARAJU_CANALETA_WESTWAND",
    "name": "Westwand, Canaleta",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2009,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "bis rund 60 Grad, 4 Seillängen",
@@ -1281,7 +1283,8 @@
    "offen": "Die Führer nennen die Variante Canaleta. Belegt nur durch eine Begehung am 13. Juli 2009. Erste Begehung unbekannt, Linie geschätzt.",
    "gesucht": [
     "Nevado Vallunaraju primera ascensión 1949 Szepessy ruta normal cara sur cara oeste"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   }
  ]
 }

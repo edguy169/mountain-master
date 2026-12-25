@@ -406,7 +406,7 @@
    "name": "Südwestgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1870,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -508,14 +508,15 @@
     "Abruf https://summitpost.org/bl-emlisalphorn/899525",
     "Abruf https://summitpost.org/bl-emlisalp-group/150804"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_BLUEEMLISALPHORN_WEST_FLANK",
    "name": "Westflanke",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1870,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -617,7 +618,8 @@
     "Abruf https://summitpost.org/bl-emlisalphorn/899525",
     "Abruf https://summitpost.org/bl-emlisalp-group/150804"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_BLUEEMLISALPHORN_NORTHEAST_RIDGE_VIA_MORGENHORN_AND_WYSSI_FRAU",

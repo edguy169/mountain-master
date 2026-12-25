@@ -525,7 +525,7 @@
    "name": "Üblicher Abstieg über den Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1800,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -745,8 +745,9 @@
     "Grossglockner normal route Adlersruhe Glocknerleitl Kleinglockner Glocknerscharte climbing description",
     "Grossglockner via normale Adlersruhe Kleinglockner forcella descrizione salita"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_GROSSGLOCKNER_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_GROSSGLOCKNER_LEICHTESTER_WEG",
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_GROSSGLOCKNER_ST_DLGRAT",

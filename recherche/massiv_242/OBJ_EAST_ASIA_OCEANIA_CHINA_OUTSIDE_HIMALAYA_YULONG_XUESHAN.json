@@ -441,7 +441,7 @@
    "name": "Abstieg auf dem Aufstiegsweg",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1987,
    "erstbegeher": "Rückweg 1987",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -541,7 +541,8 @@
    "gesucht": [
     "Seite geöffnet https://publications.americanalpineclub.org/articles/12198826502 (Abstieg)"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "belegt"
   }
  ]
 }

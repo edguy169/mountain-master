@@ -540,7 +540,7 @@
    "name": "North Face",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1944,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -685,15 +685,16 @@
    "gesucht": [
     "The Maiden Flatirons North Face Crow's Nest rappel pitches"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_THE_MAIDEN_NORTH_FACE"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_THE_MAIDEN_NORTH_FACE",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_THE_MAIDEN_ABSTIEG",
    "name": "Abseilen über den Westüberhang",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1944,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -797,8 +798,9 @@
    "gesucht": [
     "The Maiden Flatirons North Face Crow's Nest rappel pitches"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_orte": "",

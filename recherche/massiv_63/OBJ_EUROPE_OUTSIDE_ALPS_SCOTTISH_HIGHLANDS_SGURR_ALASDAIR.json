@@ -319,8 +319,8 @@
    "name": "South Face Gully",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1921,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -330,7 +330,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "rinne",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Zeltplatz Glenbrittle",

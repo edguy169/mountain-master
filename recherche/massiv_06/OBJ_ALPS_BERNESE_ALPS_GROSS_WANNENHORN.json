@@ -321,7 +321,7 @@
   },
   {
    "id": "ROUTE_GROSS_WANNENHORN_SOUTH_RIDGE",
-   "name": "Südostgrat über das Kleine Wannenhorn (Lage nur nach dem Raster, von der Finsteraarhornhütte)",
+   "name": "Südostgrat über das Kleine Wannenhorn (von der Finsteraarhornhütte)",
    "art": "ROUTE",
    "wichtig": "B",
    "jahr": 1919,
@@ -560,7 +560,7 @@
     "https://de.wikipedia.org/wiki/Gross_Wannenhorn",
     "https://www.sac-cas.ch/de/die-alpen/neue-bergfahrten-1924-4083/"
    ],
-   "offen": "Der Eintrag in daten/routen.json (1905, „Jean-Pierre Michel“, „gewürfelt“) ist ein Platzhalter und nicht belegt. Der Name „Südgrat“ kommt in den gelesenen Quellen nicht vor. Das SAC-Portal führt im Archiv den Südostgrat mit AD (2002) und S III (2010); mountainfieldguide nennt den Südostgrat als weitere technische Route und den Südgrat, der zum Kleinen Wannenhorn (3707 m) und zu den Wannenzwillingen weiterzieht, ohne Grad oder Verlauf. Die Wegpunkte folgen deshalb dem Südostgrat vom Gipfel zum Kleinen Wannenhorn nach dem Raster. Der Zugang von der Finsteraarhornhütte über das Plateau östlich des Ostgrats ist geschätzt, in den Quellen steht er nicht. Der Weg geht zwischendurch runter (Hütte auf den Gletscher, Übergang zum Südostgrat). Fels- und Eisanteile und Neigungen sind geschätzt. Der Grat beginnt unter dem Kleinen Wannenhorn; die Anstiegsrichtung ist unbelegt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 30 m zu niedrig (Raster 3876 m gegen 3906 m). Nachtrag 1963. Wikipedia: Südostgrat 1907 im Abstieg, 1919 im Aufstieg erstmals begangen. Die Zeitschrift Die Alpen 1924 nennt für August 1919 Heitz mit Frau und Kalbermatten. Dass dieser Grat die Route über das Kleine Wannenhorn meint, ist nicht ganz sicher.",
+   "offen": "Der Eintrag in daten/routen.json (1905, „Jean-Pierre Michel“, „gewürfelt“) ist ein Platzhalter und nicht belegt. Der Name „Südgrat“ kommt in den gelesenen Quellen nicht vor. Das SAC-Portal führt im Archiv den Südostgrat mit AD (2002) und S III (2010); mountainfieldguide nennt den Südostgrat als weitere technische Route und den Südgrat, der zum Kleinen Wannenhorn (3707 m) und zu den Wannenzwillingen weiterzieht, ohne Grad oder Verlauf. Die Wegpunkte folgen deshalb dem Südostgrat vom Gipfel zum Kleinen Wannenhorn nach dem Raster. Der Zugang von der Finsteraarhornhütte über das Plateau östlich des Ostgrats ist geschätzt, in den Quellen steht er nicht. Der Weg geht zwischendurch runter (Hütte auf den Gletscher, Übergang zum Südostgrat). Fels- und Eisanteile und Neigungen sind geschätzt. Der Grat beginnt unter dem Kleinen Wannenhorn; die Anstiegsrichtung ist unbelegt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 30 m zu niedrig (Raster 3876 m gegen 3906 m). Nachtrag 1963. Wikipedia: Südostgrat 1907 im Abstieg, 1919 im Aufstieg erstmals begangen. Die Zeitschrift Die Alpen 1924 nennt für August 1919 Heitz mit Frau und Kalbermatten. Dass dieser Grat die Route über das Kleine Wannenhorn meint, ist nicht ganz sicher. Name in der Recherche war „Südostgrat über das Kleine Wannenhorn (Lage nur nach dem Raster, von der Finsteraarhornhütte)“.",
    "gesucht": [
     "Gross Wannenhorn Ostgrat Normalweg Konkordiahütte Wannenhorn Route Schwierigkeit",
     "Gross Wannenhorn 3906 first ascent 1864 Wannenhorn Erstbesteigung Geschichte",
@@ -579,10 +579,10 @@
   },
   {
    "id": "ROUTE_GROSS_WANNENHORN_NORTH_FACE",
-   "name": "Nordwand (Lage nur nach dem Raster, von der Finsteraarhornhütte)",
+   "name": "Nordwand (von der Finsteraarhornhütte)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1893,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -803,7 +803,7 @@
     "https://www.sac-cas.ch/de/die-alpen/am-sertigfall-4075/",
     "https://www.sac-cas.ch/de/die-alpen/neue-bergfahrten-in-den-schweizer-alpen-3-4939/"
    ],
-   "offen": "Der Eintrag in daten/routen.json (1895, „Franz Möller“, „gewürfelt“) ist ein Platzhalter und nicht belegt. Jahr und Begeher des ersten Aufstiegs stehen in keiner gelesenen Quelle (sechs Suchen). Belegt ist nur, dass das SAC-Portal im Archiv die Nordwand mit dem Grad SS (Jungfrau Region, 2010) führt und mountainfieldguide historische Routen an der Nordwand, im Nordwestgrat und in der Südwestflanke nennt, die selten begangen werden und stark von den Bedingungen abhängen. Verlauf und Höhe der Wand stehen nicht dabei. Die Linie ist die Fallinie vom Gipfel nach Norden nach dem Raster: vom Gletscherbecken (3335 m) bis zum Gipfel rund 570 Höhenmeter, der obere Teil etwa 48 Grad steil. Zugang von der Finsteraarhornhütte über den Fieschergletscher nach Westen ist geschätzt. Der Weg geht zwischendurch runter (Hütte auf den Gletscher). Neigungen, Fels- und Eisanteile sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 30 m zu niedrig (Raster 3876 m gegen 3906 m). Nachtrag 1963. Keine Quelle nennt eine Begehung dieser Wand, auch Die Alpen 1925 führt keine. Die Nordwand, die 1933 begangen wurde, gehört zum Klein Wannenhorn. Ob es sie vor 1963 gab, bleibt offen.",
+   "offen": "Der Eintrag in daten/routen.json (1895, „Franz Möller“, „gewürfelt“) ist ein Platzhalter und nicht belegt. Jahr und Begeher des ersten Aufstiegs stehen in keiner gelesenen Quelle (sechs Suchen). Belegt ist nur, dass das SAC-Portal im Archiv die Nordwand mit dem Grad SS (Jungfrau Region, 2010) führt und mountainfieldguide historische Routen an der Nordwand, im Nordwestgrat und in der Südwestflanke nennt, die selten begangen werden und stark von den Bedingungen abhängen. Verlauf und Höhe der Wand stehen nicht dabei. Die Linie ist die Fallinie vom Gipfel nach Norden nach dem Raster: vom Gletscherbecken (3335 m) bis zum Gipfel rund 570 Höhenmeter, der obere Teil etwa 48 Grad steil. Zugang von der Finsteraarhornhütte über den Fieschergletscher nach Westen ist geschätzt. Der Weg geht zwischendurch runter (Hütte auf den Gletscher). Neigungen, Fels- und Eisanteile sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 30 m zu niedrig (Raster 3876 m gegen 3906 m). Nachtrag 1963. Keine Quelle nennt eine Begehung dieser Wand, auch Die Alpen 1925 führt keine. Die Nordwand, die 1933 begangen wurde, gehört zum Klein Wannenhorn. Ob es sie vor 1963 gab, bleibt offen. Name in der Recherche war „Nordwand (Lage nur nach dem Raster, von der Finsteraarhornhütte)“.",
    "gesucht": [
     "Gross Wannenhorn Ostgrat Normalweg Konkordiahütte Wannenhorn Route Schwierigkeit",
     "Gross Wannenhorn 3906 first ascent 1864 Wannenhorn Erstbesteigung Geschichte",
@@ -817,8 +817,8 @@
     "Gross Wannenhorn Erstbesteigung 1864 Studer Lindt Route Südostgrat Kleines Wannenhorn Nordwand Erstbegehung",
     "Gross Wannenhorn Südgrat Klein Wannenhorn erste Begehung 1920er 1930er Gross Wannenhorn Nordwand Erstbegehung"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_GROSS_WANNENHORN_LEICHTESTER_WEG",

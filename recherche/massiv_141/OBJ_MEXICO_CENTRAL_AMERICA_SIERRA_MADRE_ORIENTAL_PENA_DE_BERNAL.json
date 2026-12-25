@@ -187,11 +187,11 @@
    "name": "La Bernalina",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1963,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": false,
    "grad_original": "5.9",
    "grad_uiaa": "VI",
    "wert_fels": 6,
@@ -381,14 +381,15 @@
     "https://www.mountainproject.com/area/106121301/pena-de-bernal",
     "https://summitpost.org/bernalina/157860"
    ],
-   "offen": "In der alten Liste als Classic Rock Face Route geführt, hier der Bernalina zugeordnet. Erstbegeher und Jahr unbekannt. Mountain Project nennt 5.7, theCrag 5.9."
+   "offen": "In der alten Liste als Classic Rock Face Route geführt, hier der Bernalina zugeordnet. Erstbegeher und Jahr unbekannt. Mountain Project nennt 5.7, theCrag 5.9.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PENA_DE_BERNAL_VIA_DEL_PADRE",
    "name": "Vía del Padre",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1963,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -510,14 +511,15 @@
     "https://www.mountainproject.com/area/106121301/pena-de-bernal"
    ],
    "offen": "Rechts neben der Bernalina. Wo sie endet, steht nicht da. Linie geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PENA_DE_BERNAL_HORIZONTE_DE_ESTRELLAS",
    "name": "Horizonte de Estrellas",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1963,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -639,14 +641,15 @@
     "https://www.mountainproject.com/area/121863795/bernalina-wall"
    ],
    "offen": "Nur Name, Grad und vier Längen belegt. Linie geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PENA_DE_BERNAL_ASUNTOS_EXTERIORES",
    "name": "Asuntos Exteriores",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1963,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -793,14 +796,15 @@
     "https://www.mountainproject.com/route/109904521/asuntos-exteriores"
    ],
    "offen": "theCrag nennt fünf Längen und 5.10a, Mountain Project vier Längen und 5.9. Linie geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PENA_DE_BERNAL_LAS_PLACAS_ROSAS",
    "name": "Las Placas Rosas, El camino del Yiyo",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1963,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -900,14 +904,15 @@
     "https://www.thecrag.com/en/climbing/mexico/area/301001517/routes/with-grade/YDS:5.10a:5.10a"
    ],
    "offen": "Mehrseillängenroute an der Bernalina Wand, nur die ersten zwei Längen belegt. Linie geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PENA_DE_BERNAL_FILO_SUROESTE",
    "name": "Filo Suroeste",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1963,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1076,7 +1081,8 @@
     "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/264075546",
     "https://thecrag.com/routes/at/301001517/with-gear-style/sport/"
    ],
-   "offen": "Start oben an der Rampe links vom schwarzen Streifen. Dass sie bis zum höchsten Punkt führt, ist angenommen. Linie geschätzt."
+   "offen": "Start oben an der Rampe links vom schwarzen Streifen. Dass sie bis zum höchsten Punkt führt, ist angenommen. Linie geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PENA_DE_BERNAL_FILO_NOROCCIDENTAL",
@@ -1284,7 +1290,7 @@
    "name": "Alas del Viento",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1963,
    "erstbegeher": "Jerry Daniels, Annette Daniels",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1452,14 +1458,15 @@
     "https://www.mountainproject.com/route/121877397/alas-del-viento-wings-of-the-wind",
     "https://www.outdooractive.com/en/climbingspot/crag/chichi-dho-eco-park/307899420/"
    ],
-   "offen": "Sieben Längen am Sporn, dann ab Ende der zweiten Länge des Filo Noroccidental noch sechs. Jahr unbekannt. Linie geschätzt."
+   "offen": "Sieben Längen am Sporn, dann ab Ende der zweiten Länge des Filo Noroccidental noch sechs. Jahr unbekannt. Linie geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PENA_DE_BERNAL_CADENA_NEBULAR",
    "name": "Cadena Nebular",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1984,
    "erstbegeher": "Santiago Vaca, Rodrigo Ramos",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1604,14 +1611,15 @@
     "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/2322092700",
     "https://freeman.la/cadena-nebular-nuevo-multilargo-pena-bernal/"
    ],
-   "offen": "Jahr auf den gelesenen Seiten nicht genannt. Linie geschätzt."
+   "offen": "Jahr auf den gelesenen Seiten nicht genannt. Linie geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PENA_DE_BERNAL_GONDWANA",
    "name": "Gondwana",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1984,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1780,14 +1788,15 @@
     "https://www.mountainproject.com/route/116540580/gondwana"
    ],
    "offen": "Wo die Route endet, steht nicht da. Linie geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PENA_DE_BERNAL_KING_KONG",
    "name": "King Kong, la bestia electromecánica",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1963,
    "erstbegeher": "Carlos García, Mathias Holger",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2004,7 +2013,8 @@
     "https://www.mountainproject.com/area/106121301/pena-de-bernal"
    ],
    "offen": "Eingerichtet im Winter 2015/16. Wo sie endet, steht nicht da. Linie geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PENA_DE_BERNAL_ESPOLON_CENTRAL",
@@ -2211,7 +2221,7 @@
    "name": "El Día del Cactus",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1984,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2426,14 +2436,15 @@
     "https://www.outdooractive.com/en/climbingspot/crag/chichi-dho-eco-park/307899420/"
    ],
    "offen": "Erstbegeher und Jahr nicht eindeutig zu lesen. Linie geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PENA_DE_BERNAL_GODZILLA",
    "name": "Godzilla",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1963,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2556,14 +2567,15 @@
     "https://www.mountainproject.com/area/106121301/pena-de-bernal"
    ],
    "offen": "Vier Längen, 134 Meter. Linie geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PENA_DE_BERNAL_METEORO_PEGASO",
    "name": "Meteoro Pegaso",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1984,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2709,14 +2721,15 @@
     "https://www.thecrag.com/de/klettern/mexico/bernal-qro/gpx"
    ],
    "offen": "Nur Name, Grad, Länge und Zahl der Längen belegt. Linie geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PENA_DE_BERNAL_TIERRA_DE_CUERVOS",
    "name": "Tierra de Cuervos",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1984,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2862,7 +2875,8 @@
     "https://www.thecrag.com/de/klettern/mexico/bernal-qro/gpx"
    ],
    "offen": "Nur Name, Grad, Länge und Zahl der Längen belegt. Linie geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PENA_DE_BERNAL_LEICHTESTER_WEG",

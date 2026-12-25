@@ -275,9 +275,9 @@
    "name": "Höchster Gipfel von Westen über den Gletscher",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1951,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "AD",
@@ -396,7 +396,8 @@
    "offen": "Der Gletscher ist stark geschrumpft. Linie geschätzt.",
    "gesucht": [
     "Carihuairazo 5018 climbing routes Mocha summit Maxima first ascent 1951 1880 Whymper description"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_CARIHUAIRAZO_RIDGE_TRAVERSE_ALTERNATE_SUMMIT_ROUTE",
@@ -570,9 +571,9 @@
    "name": "Abstieg vom Turm und über den Grat",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1951,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -668,7 +669,8 @@
    "offen": "Vom Turm wird abgeseilt. Geschätzt.",
    "gesucht": [
     "Carihuairazo 5018 climbing routes Mocha summit Maxima first ascent 1951 1880 Whymper description"
-   ]
+   ],
+   "jahr_genau": "belegt"
   }
  ]
 }

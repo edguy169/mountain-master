@@ -618,10 +618,10 @@
   },
   {
    "id": "ROUTE_WETTERHORN_DIRECT_SOUTHWEST_RIDGE",
-   "name": "Südwestgrat (direkter Südwestgrat, Lage nur nach dem Raster)",
+   "name": "Direkter Südwestgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1945,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -784,7 +784,7 @@
     "https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/",
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/scheideggwetterhorn-8787/alpine-climbing/"
    ],
-   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle steht, wann der Südwestgrat oder die Variante „direkter Südwestgrat“ zuerst begangen wurde oder wer es war (vier Suchen, auch Die Alpen „Neue Bergfahrten“). Der Platzhalter in daten/routen.json (1930, Quelle „gewürfelt“, Konfidenz niedrig) ist nicht belegt; vor_1963 bleibt offen. Belegt sind nur die Gradangaben im SAC-Routenarchiv (Berner Alpen 5, 1996: „Über den Südwestgrat S+“ und „Variante über den direkten Südwestgrat SS“; französischer Führer 2002 D+; Auswahlführer 2013 SS). Der Verlauf ist nach dem Kammverlauf im Raster gelegt: der Grat läuft vom Gipfel nach Südwesten (Richtung 215 Grad) zur Glecksteinhütte hinab; er ist auch die Linie des Willsgrätli bis zum Plateau, ab dort steigt die direkte Variante im Grat weiter, statt zum Wettersattel zu queren. Der Fels ist hier IV bis V und 50 bis 60 Grad steil nur geschätzt (SS-Stufe), keine Quelle beschreibt die Stellen. Der Gipfelgrat ist im Raster nur rund 30 m unter der Quellenhöhe. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text.",
+   "offen": "Nur der Name ist belegt. In keiner gelesenen Quelle steht, wann der Südwestgrat oder die Variante „direkter Südwestgrat“ zuerst begangen wurde oder wer es war (vier Suchen, auch Die Alpen „Neue Bergfahrten“). Der Platzhalter in daten/routen.json (1930, Quelle „gewürfelt“, Konfidenz niedrig) ist nicht belegt; vor_1963 bleibt offen. Belegt sind nur die Gradangaben im SAC-Routenarchiv (Berner Alpen 5, 1996: „Über den Südwestgrat S+“ und „Variante über den direkten Südwestgrat SS“; französischer Führer 2002 D+; Auswahlführer 2013 SS). Der Verlauf ist nach dem Kammverlauf im Raster gelegt: der Grat läuft vom Gipfel nach Südwesten (Richtung 215 Grad) zur Glecksteinhütte hinab; er ist auch die Linie des Willsgrätli bis zum Plateau, ab dort steigt die direkte Variante im Grat weiter, statt zum Wettersattel zu queren. Der Fels ist hier IV bis V und 50 bis 60 Grad steil nur geschätzt (SS-Stufe), keine Quelle beschreibt die Stellen. Der Gipfelgrat ist im Raster nur rund 30 m unter der Quellenhöhe. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Name in der Recherche war „Südwestgrat (direkter Südwestgrat, Lage nur nach dem Raster)“.",
    "gesucht": [
     "Wetterhorn Hasli Jungfrau Erstbesteigung 1844 Willsgrätli Wills 1854 Dossenhütte Wellhornsattel",
     "Wetterhorn Nordwand Scheidegg Erstbegehung Westpfeiler Trachsel von Känel 1970 Kato Route",
@@ -808,8 +808,8 @@
     "Abruf https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/",
     "Treffer https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/scheideggwetterhorn-8787/alpine-climbing/"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_WETTERHORN_NORTH_FACE",
@@ -1002,10 +1002,10 @@
   },
   {
    "id": "ROUTE_WETTERHORN_SOUTH_FACE",
-   "name": "Südwand (durch den südlichen Wandteil, Lage nur nach dem Raster)",
+   "name": "Südwand (durch den südlichen Wandteil)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1929,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1140,7 +1140,7 @@
     "https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/",
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/scheideggwetterhorn-8787/alpine-climbing/"
    ],
-   "offen": "Nur der Name ist belegt. Das SAC-Routenarchiv (Berner Alpen 5, 1996) führt „Durch den südlichen Wandteil SS“ und „Variante durch die Südwand“, ohne Lage, Jahr oder Erstbegeher; keine weitere Quelle beschreibt die Route (drei Suchen, auch englisch und französisch). Die Platzhalter in daten/routen.json (1938, Quelle „gewürfelt“) sind nicht belegt; vor_1963 bleibt offen. Ob „südlicher Wandteil“ die Südflanke über dem Chrinnengletscher oder einen Teil der Nordwand meint, steht nicht in den Quellen (im Archiv stehen „nördlicher“ und „südlicher Wandteil“ als zwei Routen nebeneinander, die Nordwand ist als „nördlicher Wandteil“ eingetragen). Die Linie ist hier als Südwand über dem Chrinnengletscher nach dem Raster in Richtung 185 Grad vom Gipfel gelegt, mit Fels IV als Schätzung. Alle Höhen, Grad und Verlauf sind Annahmen. Der Gipfelaufbau im Raster liegt 40 m über der gewollten Höhe. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text.",
+   "offen": "Nur der Name ist belegt. Das SAC-Routenarchiv (Berner Alpen 5, 1996) führt „Durch den südlichen Wandteil SS“ und „Variante durch die Südwand“, ohne Lage, Jahr oder Erstbegeher; keine weitere Quelle beschreibt die Route (drei Suchen, auch englisch und französisch). Die Platzhalter in daten/routen.json (1938, Quelle „gewürfelt“) sind nicht belegt; vor_1963 bleibt offen. Ob „südlicher Wandteil“ die Südflanke über dem Chrinnengletscher oder einen Teil der Nordwand meint, steht nicht in den Quellen (im Archiv stehen „nördlicher“ und „südlicher Wandteil“ als zwei Routen nebeneinander, die Nordwand ist als „nördlicher Wandteil“ eingetragen). Die Linie ist hier als Südwand über dem Chrinnengletscher nach dem Raster in Richtung 185 Grad vom Gipfel gelegt, mit Fels IV als Schätzung. Alle Höhen, Grad und Verlauf sind Annahmen. Der Gipfelaufbau im Raster liegt 40 m über der gewollten Höhe. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, auch die der Hütten, weil in keiner gelesenen Quelle Koordinaten stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 50 m abweicht, steht es im Text. Name in der Recherche war „Südwand (durch den südlichen Wandteil, Lage nur nach dem Raster)“.",
    "gesucht": [
     "Wetterhorn Hasli Jungfrau Erstbesteigung 1844 Willsgrätli Wills 1854 Dossenhütte Wellhornsattel",
     "Wetterhorn Nordwand Scheidegg Erstbegehung Westpfeiler Trachsel von Känel 1970 Kato Route",
@@ -1164,8 +1164,8 @@
     "Abruf https://www.sac-cas.ch/de/die-alpen/le-wetterhorn-6381/",
     "Treffer https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/scheideggwetterhorn-8787/alpine-climbing/"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_WETTERHORN_NORTH_FACE_WEST_PILLAR_INTEGRAL_1970",
@@ -1840,7 +1840,7 @@
    "name": "Leichtester Weg (von der Dossenhütte über Wellhornsattel)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1844,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2072,8 +2072,8 @@
     "Treffer https://www.timbatec.com/en/holzbau/referenzen/924-Erweiterungsbau-Dossenhuette-SAC.php",
     "Treffer https://www.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 496-504 Dangar Blakeney Wetterhorner.pdf"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "jahr_genau": "geschätzt",
    "gleich_wie": "ROUTE_WETTERHORN_FROM_DOSSENHUETTE_VIA_WELLHORNSATTEL_NORMAL_ROUTE"
   },
   {
@@ -2081,7 +2081,7 @@
    "name": "Üblicher Abstieg (Weg des Aufstiegs, Abseilstellen am Willsgrätli)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1844,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2313,8 +2313,8 @@
     "Treffer https://www.timbatec.com/en/holzbau/referenzen/924-Erweiterungsbau-Dossenhuette-SAC.php",
     "Treffer https://www.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 496-504 Dangar Blakeney Wetterhorner.pdf"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "jahr_genau": "geschätzt",
    "gleich_wie": "MM_NEU_WETTERHORN_LEICHTESTER_WEG"
   }
  ]

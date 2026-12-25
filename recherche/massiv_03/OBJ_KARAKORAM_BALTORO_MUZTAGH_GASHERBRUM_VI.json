@@ -163,7 +163,7 @@
   },
   {
    "id": "ROUTE_GASHERBRUM_VI_NORTHWEST_FACE_RIDGE_LINE",
-   "name": "Nordwestwand und Grat zur Nordwestschulter (nicht belegt)",
+   "name": "Nordwestwand und Grat zur Nordwestschulter",
    "art": "ATTEMPT",
    "wichtig": "C",
    "jahr": null,
@@ -238,7 +238,7 @@
     "https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/",
     "https://publications.americanalpineclub.org/articles/13201213884.pdf"
    ],
-   "offen": "Nur der Name ist belegt. Der Eintrag in `daten/routen.json` nennt 1990. In keiner gelesenen Quelle steht ein Versuch an der Nordwestwand oder am Nordwestgrat; explorersweb schreibt in der Bildunterschrift, die Nordwestwand sei nie versucht worden und lawinengefährdet, und nennt die Nordwestschulter mit 6839 m. Alle Punkte und Abschnitte sind geschätzt.",
+   "offen": "Nur der Name ist belegt. Der Eintrag in `daten/routen.json` nennt 1990. In keiner gelesenen Quelle steht ein Versuch an der Nordwestwand oder am Nordwestgrat; explorersweb schreibt in der Bildunterschrift, die Nordwestwand sei nie versucht worden und lawinengefährdet, und nennt die Nordwestschulter mit 6839 m. Alle Punkte und Abschnitte sind geschätzt. Name in der Recherche war „Nordwestwand und Grat zur Nordwestschulter (nicht belegt)“.",
    "gesucht": [
     "Abruf https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/",
     "Abruf https://publications.americanalpineclub.org/articles/13201213884.pdf",
@@ -541,7 +541,7 @@
   },
   {
    "id": "MM_NEU_GASHERBRUM_VI_LEICHTESTER_WEG",
-   "name": "Leichtester Weg (Berg unbestiegen): Südostwand bis zum höchsten belegten Punkt 1998",
+   "name": "Leichtester Weg (Berg unbestiegen): Südostwand bis zum höchsten Punkt von 1998",
    "art": "ROUTE",
    "wichtig": "A",
    "jahr": null,
@@ -616,7 +616,7 @@
     "https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/",
     "https://publications.americanalpineclub.org/articles/13201213884.pdf"
    ],
-   "offen": "Der Berg ist unbestiegen. Dieser Eintrag nimmt die Linie, die am höchsten kam (Südostwand, 6900 m, 1998); gleiche Linie wie MM_NEU_GASHERBRUM_VI_SUEDOSTWAND_VERSUCH_1998. Hansen und Dujmovits halten alle Linien am Berg für lawinengefährdet oder durch die Felsbarriere am Südwestgrat gesperrt (AAJ 2017, explorersweb).",
+   "offen": "Der Berg ist unbestiegen. Dieser Eintrag nimmt die Linie, die am höchsten kam (Südostwand, 6900 m, 1998); gleiche Linie wie MM_NEU_GASHERBRUM_VI_SUEDOSTWAND_VERSUCH_1998. Hansen und Dujmovits halten alle Linien am Berg für lawinengefährdet oder durch die Felsbarriere am Südwestgrat gesperrt (AAJ 2017, explorersweb). Name in der Recherche war „Leichtester Weg (Berg unbestiegen): Südostwand bis zum höchsten belegten Punkt 1998“.",
    "gesucht": [
     "Abruf https://explorersweb.com/team-to-attempt-unclimbed-gasherbrum-vi/",
     "Abruf https://publications.americanalpineclub.org/articles/13201213884.pdf",

@@ -425,7 +425,7 @@
    "name": "Üblicher Abstieg über den Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1841,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -596,8 +596,9 @@
     "Grossvenediger from Neue Prager Hütte route description Schlatenkees glacier",
     "Großvenediger Erstbesteigung 1841 Nordwand Erstbegehung Nordgrat Westgrat Kürsingerhütte Neue Prager Hütte Defreggerhaus Anstiege"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_GROSSVENEDIGER_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_GROSSVENEDIGER_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_GROSSVENEDIGER_SOUTH_ASCENT_VIA_DEFREGGERHAUS_RAINERTOERL",

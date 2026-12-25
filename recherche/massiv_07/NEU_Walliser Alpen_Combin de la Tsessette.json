@@ -400,8 +400,8 @@
    "name": "Leichtester Weg: Überschreitung von der Valsorey-Hütte",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "vor_1963": null,
+   "jahr": 1928,
+   "vor_1963": true,
    "erstbegeher": "siehe Überschreitung",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -725,15 +725,16 @@
     "Combin de Valsorey première ascension Meitin arête histoire Grand Combin 1859 Deville Corridor"
    ],
    "offen": "Die Quellen beschreiben die Tsessette nur als Teil der West-Ost-Überschreitung von der Valsorey-Hütte, die Zeit vom Gipfel der Valsorey zur Tsessette ist rund 1 Stunde 30 (Gulliver), vom Grafeneire sind es 30 Minuten. Die Linie bis zur Valsorey ist die des Meitin-Grats (siehe dort, Höhen und Wegpunkte geschätzt, belegt sind Hütte, Col du Meitin und die Höhen von 3670, 4000 und 4100 m). Für den Teil danach nennt Bergwelten nur die Höhen 4128 m (Sattel), 4314 m (Grafeneire) und rund 4150 m (Fuß der Mur de la Côte), die Höhe des Sattels vor der Tsessette (4070 m) ist aus den 80 Höhenmetern des Abstiegs geschätzt. Die Neigung der Mur de la Côte ist nirgends genannt, 50 Grad ist geschätzt (nur: steil, bei Eis schwierig, Abseilen an Eisschrauben möglich). Der Aufstieg geht von der Valsorey runter zum Sattel und von der Croissant-Seite zur Mur de la Côte, deshalb läuft die Höhe nicht nur aufwärts. Lage der Wegpunkte und Höhengitter: am Gipfel liest es 4127 m statt 4132 m, bei den anderen Gipfeln rund 40 m zu tief. Die Tsessette hat bei Wikipedia 4132 m, früher 4135 m, bei SummitPost 4141 m, bei Gulliver 4140 m. Nach Wikipedia ist die leichteste Route die von der Panossière-Hütte über die Mur de la Côte und den Col du Croissant, ihre Linie, ihre Höhen und der Zeitaufwand sind nicht gelesen und hier nicht eingetragen.",
-   "gleich_wie": "MM_NEU_COMBIN_DE_LA_TSESSETTE_UEBERSCHREITUNG_VON_DER_VALSOREY_HUETTE"
+   "gleich_wie": "MM_NEU_COMBIN_DE_LA_TSESSETTE_UEBERSCHREITUNG_VON_DER_VALSOREY_HUETTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_COMBIN_DE_LA_TSESSETTE_ABSTIEG",
    "name": "Abstieg: Südostgrat mit 8 Abseilstellen, Tour de Boussine, Arête de Boussine nach Mauvoisin",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "vor_1963": null,
+   "jahr": 1928,
+   "vor_1963": true,
    "erstbegeher": "siehe Überschreitung",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1058,7 +1059,7 @@
    ],
    "offen": "Der übliche Abstieg nach Bergwelten und Gulliver: vom Gipfel dem Südostgrat folgen bis zu einem rund 150 m hohen steilen Abbruch mit großem Steinmann, dort 8 Abseilstellen bis 25 m (Stände seit 2017, mit Kette und Ringen, nicht immer leicht zu finden, 50-m-Seil nötig), auf den Grat in rund 3900 m, dann Joch (3734 m) und Tour de Boussine (3831 m, nach Gulliver der heikelste und riskanteste Teil, brüchige Absätze und loser Boden), Ostgrat bis Punkt 3386 m, Südflanke zum Boussine-Gletscher und über Charmontane nach Mauvoisin, 3 bis 4 Stunden vom Tour de Boussine. Alternativ zurück über die Aufstiegslinie. Die Linie des Abstiegs ist nicht eingetragen, die Aufstiegslinie ist als Platzhalter übernommen, sie geht teils runter und die Höhen laufen rückwärts.",
    "gleich_wie": "MM_NEU_COMBIN_DE_LA_TSESSETTE_UEBERSCHREITUNG_VON_DER_VALSOREY_HUETTE",
-   "jahr_genau": null
+   "jahr_genau": "geschätzt"
   }
  ]
 }

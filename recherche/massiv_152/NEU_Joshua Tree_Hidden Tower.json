@@ -119,7 +119,7 @@
    "name": "Splotch",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1978,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -196,14 +196,15 @@
     "Splotch Hidden Tower Joshua Tree 5.6 route description",
     "Sail Away Joshua Tree Hidden Tower 5.8 route description length flake"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_HIDDEN_TOWER_ABSTIEG",
    "name": "Abseilen vom Gipfelhaken",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1978,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -282,7 +283,8 @@
    "gesucht": [
     "Hidden Tower Joshua Tree descent rappel anchor"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_orte": "",

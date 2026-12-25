@@ -255,9 +255,9 @@
    "name": "Südgrat, aserbaidschanischer Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1849,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": true,
    "grad_original": "1B (russisch), SummitPost F",
@@ -395,7 +395,8 @@
     "Базардюзю восхождение по юго-западному гребню маршрут 1Б описание",
     "Bazardüzü first ascent 1849 Alexandrov normal route from Kurush east ridge Azerbaijan side Laza climbing route",
     "Bazarduzu south route Yatuxdere camp Laza trip report ridge climb altitude"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_BAZARDUZU_LEICHTESTER_WEG",
@@ -1150,9 +1151,9 @@
    "name": "Nordpfeiler",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1980,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "4A (russisch)",
@@ -1246,16 +1247,17 @@
     "https://summitx.info/en/articles/64758129"
    ],
    "offen": "Nur der Name ist belegt. Mit Grad 4A in einer Liste vom Dezember 1985, Verlauf und Jahr unbekannt, Linie ganz geschätzt. vor_1963 ist nicht belegt.",
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_BAZARDUZU_NORDHANG_RECHTER_PFEILER",
    "name": "Rechter Pfeiler der Nordflanke",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1940,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "4B (russisch)",
@@ -1351,16 +1353,17 @@
    "offen": "Nur der Name ist belegt (summitx führt den Eintrag mit 4B, der angehängte Bericht beschreibt die Ostkante). Kann mit Nordpfeiler oder Ostkante dieselbe Route sein. Linie ganz geschätzt.",
    "gesucht": [
     "Базардюзю по правому контрфорсу северного склона 4Б маршрут первопрохождение год"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_BAZARDUZU_WESTGRAT",
    "name": "Westgrat vom Wachtschag-Pass",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1975,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": true,
    "grad_original": "2A (russisch)",
@@ -1457,16 +1460,17 @@
    "offen": "Grad und Name belegt, 1979 als Abstieg erwähnt. Jahr und Erstbegeher unbekannt. Höhen und Gratverlauf geschätzt.",
    "gesucht": [
     "Базардюзю по Западному гребню с перевала Вахчаг 2А описание маршрута"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_BAZARDUZU_WESTHANG",
    "name": "Westhang von Kurusch",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1849,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": true,
    "grad_original": "PD (SummitPost), Schutthang",
@@ -1569,7 +1573,8 @@
    "offen": "Jahr und Erstbegeher unbekannt. Koordinaten geschätzt, Lagerhöhen aus SummitPost.",
    "gesucht": [
     "Базардюзю по Западному гребню с перевала Вахчаг 2А описание маршрута"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_fehlend": "Keine Höhendaten für diese Gegend. Baujahr der Leonow-Hütte unbekannt. Weitere aserbaidschanische Zugänge (von Chinalug) nicht beschrieben."

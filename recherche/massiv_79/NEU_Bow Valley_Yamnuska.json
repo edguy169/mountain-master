@@ -867,9 +867,9 @@
    "name": "West Col Wanderweg",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1953,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": 3,
    "frei_bis_1962": true,
    "grad_original": "Gehgelände mit leichten Kletterstellen",
@@ -1016,16 +1016,17 @@
     "Mount Yamnuska scramble route east end walk off trail descent scree",
     "Seite geöffnet: https://en.wikipedia.org/wiki/Mount_Yamnuska (Übersicht)"
    ],
-   "offen": "Erstbegehung unbekannt. Wegverlauf nach Karte, West Col Weg 2021 neu gebaut"
+   "offen": "Erstbegehung unbekannt. Wegverlauf nach Karte, West Col Weg 2021 neu gebaut",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_YAMNUSKA_LEICHTESTER_WEG",
    "name": "Leichtester Weg (West Col)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1953,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": 3,
    "frei_bis_1962": true,
    "grad_original": "Gehgelände mit leichten Kletterstellen",
@@ -1169,16 +1170,17 @@
    ],
    "gesucht": [],
    "offen": "Laut Alberta Parks weniger ausgesetzt als die Ostseite",
-   "gleich_wie": "MM_NEU_YAMNUSKA_WEST_COL"
+   "gleich_wie": "MM_NEU_YAMNUSKA_WEST_COL",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_YAMNUSKA_ABSTIEG",
    "name": "Üblicher Abstieg (West Col)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1953,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": 3,
    "frei_bis_1962": true,
    "grad_original": "Gehgelände mit leichten Kletterstellen",
@@ -1322,7 +1324,8 @@
    ],
    "gesucht": [],
    "offen": "Abstieg zum West Col, steil und lose",
-   "gleich_wie": "MM_NEU_YAMNUSKA_WEST_COL"
+   "gleich_wie": "MM_NEU_YAMNUSKA_WEST_COL",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

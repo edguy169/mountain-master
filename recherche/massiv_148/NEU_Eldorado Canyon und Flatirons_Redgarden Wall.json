@@ -227,7 +227,7 @@
    "name": "Swanson Arete",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1956,
    "erstbegeher": [
     "Stan Shepard"
    ],
@@ -316,8 +316,9 @@
     "mountainproject Ruper FA Kor Culp; Redguard route FA Dale Johnson; Swanson Arete FA; Calypso Eldorado FA",
     "Bastille Crack 1954 Army climbers; West Buttress Bastille FA Kor 1959; Northwest Corner; Hair City FA Eldorado mountainproject"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_REDGARDEN_WALL_YELLOW_SPUR",
@@ -1595,7 +1596,7 @@
    "name": "Swanson Arete",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1956,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1682,16 +1683,17 @@
     "mountainproject Ruper FA Kor Culp; Redguard route FA Dale Johnson; Swanson Arete FA; Calypso Eldorado FA",
     "Bastille Crack 1954 Army climbers; West Buttress Bastille FA Kor 1959; Northwest Corner; Hair City FA Eldorado mountainproject"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "gleich_wie": "MM_NEU_REDGARDEN_WALL_SWANSON_ARETE",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_REDGARDEN_WALL_ABSTIEG",
    "name": "Abstieg über die Rückseite",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1956,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1793,8 +1795,9 @@
     "Redgarden Wall descent East Slabs rappel description from top",
     "Redgarden Wall walk off East Slabs descent route from Tower One description"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_orte": "",

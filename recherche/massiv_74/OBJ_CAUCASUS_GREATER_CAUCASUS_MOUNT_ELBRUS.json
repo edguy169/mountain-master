@@ -458,9 +458,9 @@
    "name": "Nordweg über die Lenz-Felsen",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1884,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": null,
@@ -583,7 +583,8 @@
     "Seite geöffnet https://mountainproject.com/route/112092184/elbrus-north-route Elbrus North Route",
     "Seite geöffnet https://bask.ru/zapiski-gida-elbrus-s-yuga-ili-s-severa-kuda-idti-v-pervyi-raz северный маршрут",
     "SummitPost Elbrus north route description Lenz rocks 4600 saddle camp Emmanuel glade"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ELBRUS_EAST_SUMMIT_1829",
@@ -699,9 +700,9 @@
    "name": "Von Osten über den Atschkerjakol-Lavastrom",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1884,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "2A (russisch)",
@@ -825,16 +826,17 @@
     "Seite geöffnet https://en.wikipedia.org/wiki/Elbrus_climbing_routes Irykchat route",
     "Эльбрус маршруты классификация 2А с юга 2Б с востока по Ачкерьякольскому лавовому потоку"
    ],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOUNT_ELBRUS_EAST_SUMMITWEST_SUMMIT_TRAVERSE",
    "name": "Überschreitung Ostgipfel zum Westgipfel",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1884,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": null,
@@ -957,16 +959,17 @@
     "Seite geöffnet https://m.vk.ru/@ez_july-travers-elbrusa-v-u-solo Восточная вершина седло Западная вершина",
     "история траверс обеих вершин Эльбруса первый 1933 первое зимнее восхождение на Эльбрус 1934 Гусев Корзун первые спортивные маршруты Кюкюртлю стена 1961",
     "Seite geöffnet https://summitpost.org/standard-route-south-face-azau-valley/165446 East Summit passed on the way"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOUNT_ELBRUS_KUKURTLIU_ROUTE_WEST_SIDE",
    "name": "Westseite über Chotju-Tau und die Kjukjurtlju-Kuppel",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1884,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": null,
@@ -1090,7 +1093,8 @@
     "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Elbrus West route Koupol",
     "Seite geöffnet https://m.vk.ru/@mountainnews-pogibshie-na-elbruse-istoricheskii-analiz-i-vyvody маршрут с запада",
     "Seite geöffnet https://summitx.info/media/1/d0upVduUPmV8OJv1Ax34au563YwPcR1r/2.4.319%20%20%D0%AD%D0%BB%D1%8C%D0%B1%D1%80%D1%83%D1%81%202%D0%91.pdf Zustieg über den Chotju-Tau-Pass"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ELBRUS_WEST_SHOULDER",
@@ -1229,9 +1233,9 @@
    "name": "Von Westen durch den Eisbruch",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1884,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": null,
@@ -1328,7 +1332,8 @@
    "gesucht": [
     "Seite geöffnet https://m.vk.ru/@mountainnews-pogibshie-na-elbruse-istoricheskii-analiz-i-vyvody маршрут с запада ледопад",
     "Эльбрус Западная классифицированные маршруты по западной стене, юго-западному ребру, северо-западному контрфорсу первовосхождение"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_ELBRUS_KUKURTLIU_SOUTH_FACE_NEKRASOV",

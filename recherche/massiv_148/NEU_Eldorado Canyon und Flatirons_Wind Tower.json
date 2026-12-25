@@ -373,7 +373,7 @@
    "name": "The Bomb",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1959,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -460,15 +460,16 @@
     "mountainproject Ruper FA Kor Culp; Redguard route FA Dale Johnson; Swanson Arete FA; Calypso Eldorado FA",
     "Bastille Crack 1954 Army climbers; West Buttress Bastille FA Kor 1959; Northwest Corner; Hair City FA Eldorado mountainproject"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_WIND_TOWER_THE_BOMB"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_WIND_TOWER_THE_BOMB",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_WIND_TOWER_ABSTIEG",
    "name": "Abstieg über den Grat und die Platten",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1956,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -546,8 +547,9 @@
    "gesucht": [
     "Wind Ridge Eldorado Wind Tower pitch by pitch description"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_orte": "",

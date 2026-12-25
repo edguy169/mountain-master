@@ -600,7 +600,7 @@
    "name": "Creasta Coștila-Gălbinele",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1946,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -699,15 +699,16 @@
    "gesucht": [
     "Creasta Coștila-Gălbinele traseu alpin premieră an 5A lungimi Peretele Gălbinelelor"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_COSTILA_LEICHTESTER_WEG",
    "name": "Fahrweg von der Cabana Babele zum Sender",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1940,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -791,14 +792,15 @@
    "gesucht": [
     "Vârful Coștila 2490 m cum se ajunge cel mai ușor traseu de pe platoul Bucegi Babele releu"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_COSTILA_ABSTIEG",
    "name": "Rückweg über die Hochfläche nach Babele",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1940,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -874,8 +876,9 @@
    "gesucht": [
     "Vârful Coștila 2490 m cum se ajunge cel mai ușor traseu de pe platoul Bucegi Babele releu"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_COSTILA_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_COSTILA_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_fehlend": "An den Wänden der Coștila stehen viele weitere Kletterwege (Peretele Văii Albe 350 bis 400 m). Nicht eingetragen, weil Jahr und Verlauf noch nicht einzeln gesucht sind, etwa Traseul Central 1977, Fisura Roșie 1955, Surplomba Mare."

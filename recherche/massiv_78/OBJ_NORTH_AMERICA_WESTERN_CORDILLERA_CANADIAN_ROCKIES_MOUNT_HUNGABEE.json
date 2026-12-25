@@ -71,11 +71,11 @@
    "name": "Westgrat (Normalweg)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1903,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": true,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "III 5.4",
    "grad_uiaa": "IV",
    "wert_fels": 4,
@@ -266,14 +266,15 @@
     "https://en.wikipedia.org/wiki/Mount_Hungabee"
    ],
    "offen": "Linie folgt dem Weg in OpenStreetMap. Die Erstbesteigung lief laut SummitPost nicht hier, sondern über Südwestwand und Südrinnen. Im Dezember 1966 erste Winterbegehung (Greenwood, Locke, Scott) mit einer Variante durch eine Rinne.",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_HUNGABEE_STANIER",
    "name": "Westgrat direkt (Stanier-Variante)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1974,
    "erstbegeher": "Larry Stanier",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -439,7 +440,8 @@
     "https://stevensong.com/canadian-rockies/bc-rockies/hungabee-mountain/",
     "https://mountainconditions.ca/reports/mount-hungabee-upper-w-face-variant"
    ],
-   "offen": "Umgeht die steinschlägigste Zone des alten Wegs. Jahr nicht gefunden. Linie oberhalb der Abzweigung geschätzt."
+   "offen": "Umgeht die steinschlägigste Zone des alten Wegs. Jahr nicht gefunden. Linie oberhalb der Abzweigung geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_HUNGABEE_SUEDWESTWAND",
@@ -571,14 +573,14 @@
   },
   {
    "id": "ROUTE_MOUNT_HUNGABEE_EAST_RIDGE",
-   "name": "Südostgrat (alter Eintrag Ostgrat)",
+   "name": "Südostgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1931,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": null,
    "grad_uiaa": null,
    "wert_fels": 5,
@@ -698,18 +700,19 @@
     "https://www.summitpost.org/hungabee-mountain/806443",
     "https://wikwiand-revamp.pages.dev/en/Wenkchemna_Peak"
    ],
-   "offen": "Eine Route namens Ostgrat nicht gefunden, auf der Ostseite steht eine Wand. Gemeint ist wohl der Südostgrat (Vermutung). SummitPost nennt ihn lang und gefährlich, eine Begehung ist nicht belegt. Das alte Jahr 1950 ist nicht belegt. Linie dem Grat im Höhenraster nachgezogen."
+   "offen": "Eine Route namens Ostgrat nicht gefunden, auf der Ostseite steht eine Wand. Gemeint ist wohl der Südostgrat (Vermutung). SummitPost nennt ihn lang und gefährlich, eine Begehung ist nicht belegt. Das alte Jahr 1950 ist nicht belegt. Linie dem Grat im Höhenraster nachgezogen. Name in der Recherche war „Südostgrat (alter Eintrag Ostgrat)“.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_HUNGABEE_NORDGRAT",
    "name": "Nordgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1931,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": null,
    "grad_uiaa": null,
    "wert_fels": 5,
@@ -824,18 +827,19 @@
    "quellen": [
     "https://www.summitpost.org/hungabee-mountain/806443"
    ],
-   "offen": "Laut SummitPost vom Sattel zum Ringrose Peak aus begangen, Fels etwas besser. Jahr und Erstbegeher nicht genannt. Linie und Werte geschätzt."
+   "offen": "Laut SummitPost vom Sattel zum Ringrose Peak aus begangen, Fels etwas besser. Jahr und Erstbegeher nicht genannt. Linie und Werte geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_HUNGABEE_NORDOSTWAND",
    "name": "Nordostwand",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1974,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": false,
    "grad_original": "mehrere schwere Seillängen der 5. Klasse",
    "grad_uiaa": null,
    "wert_fels": 6,
@@ -950,18 +954,19 @@
    "quellen": [
     "https://www.summitpost.org/hungabee-mountain/806443"
    ],
-   "offen": "Laut SummitPost die sportlichste bisher begangene Route. Jahr, Erstbegeher und Verlauf nicht genannt. Linie und Werte geschätzt."
+   "offen": "Laut SummitPost die sportlichste bisher begangene Route. Jahr, Erstbegeher und Verlauf nicht genannt. Linie und Werte geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_HUNGABEE_LEICHTESTER_WEG",
    "name": "Leichtester Weg (Westgrat)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1903,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": true,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "III 5.4",
    "grad_uiaa": "IV",
    "wert_fels": 4,
@@ -1149,18 +1154,19 @@
    ],
    "offen": "Gleiche Linie wie der Westgrat.",
    "verlauf": "gelaende",
-   "gleich_wie": "ROUTE_MOUNT_HUNGABEE_WEST_RIDGE_FIRST_ASCENT_ROUTE"
+   "gleich_wie": "ROUTE_MOUNT_HUNGABEE_WEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_HUNGABEE_ABSTIEG",
    "name": "Abstieg (Westgrat)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1903,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": true,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "III 5.4",
    "grad_uiaa": "IV",
    "wert_fels": 4,
@@ -1348,7 +1354,8 @@
    ],
    "offen": "Üblicher Abstieg, Wegpunkte in Aufstiegsrichtung. Oben gibt es Abseilstellen.",
    "verlauf": "gelaende",
-   "gleich_wie": "ROUTE_MOUNT_HUNGABEE_WEST_RIDGE_FIRST_ASCENT_ROUTE"
+   "gleich_wie": "ROUTE_MOUNT_HUNGABEE_WEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

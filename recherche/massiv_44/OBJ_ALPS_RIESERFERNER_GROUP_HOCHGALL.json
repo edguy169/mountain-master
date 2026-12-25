@@ -503,7 +503,7 @@
    "name": "Üblicher Abstieg über den Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1868,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -723,8 +723,9 @@
     "Collalto Hochgall cresta nord-ovest rifugio Roma Kasseler Grauer Nöckl via normale descrizione",
     "Hochgall Barmer Hütte Normalweg Ostflanke Nordostgrat Kasseler Hütte Graues Nöckl Gehzeit"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_HOCHGALL_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_HOCHGALL_LEICHTESTER_WEG",
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_HOCHGALL_NORMAL_ROUTE",

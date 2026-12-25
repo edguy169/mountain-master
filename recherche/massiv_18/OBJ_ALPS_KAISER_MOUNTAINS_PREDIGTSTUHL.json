@@ -876,7 +876,7 @@
    "name": "Nordostpfeiler",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1990,
    "erstbegeher": "nicht gefunden",
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
@@ -977,14 +977,15 @@
     "Predigtstuhl \"Nordostpfeiler\" \"Nordwestrisse\" Erstbegehung Stiebritz Hasse",
     "Predigtstuhl direct northwest cracks northeast pillar climbing topo"
    ],
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_PREDIGTSTUHL_NORTHWEST_FACE_DIREKTE_NORDWESTRISSE",
    "name": "Direkte Nordwestrisse",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2010,
    "erstbegeher": "nicht gefunden",
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
@@ -1085,7 +1086,8 @@
     "Predigtstuhl \"Nordostpfeiler\" \"Nordwestrisse\" Erstbegehung Stiebritz Hasse",
     "Predigtstuhl direct northwest cracks northeast pillar climbing topo"
    ],
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_PREDIGTSTUHL_WEST_FACE_BELLISSIMA",
@@ -1201,7 +1203,7 @@
    "name": "Vinzpeter",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2010,
    "erstbegeher": "nicht gefunden",
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
@@ -1302,14 +1304,15 @@
     "Bellissima Vinzpeter \"Spiel der Narren\" Erstbegehung Kronthaler Bielmeier Brunner",
     "Predigtstuhl Bellissima Vinzpeter \"Spiel der Narren\" topo grade climbing"
    ],
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_PREDIGTSTUHL_WEST_FACE_SPIEL_DER_NARREN",
    "name": "Spiel der Narren",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2010,
    "erstbegeher": "nicht gefunden",
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
@@ -1410,14 +1413,15 @@
     "Bellissima Vinzpeter \"Spiel der Narren\" Erstbegehung Kronthaler Bielmeier Brunner",
     "Predigtstuhl Bellissima Vinzpeter \"Spiel der Narren\" topo grade climbing"
    ],
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_PREDIGTSTUHL_MIDDLE_SUMMIT_WEST_FACE_WO_DER_HASE_LAUFT",
    "name": "Wo der Hase läuft (Mittelgipfel)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2010,
    "erstbegeher": "nicht gefunden",
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
@@ -1495,7 +1499,8 @@
     "\"Wo der Hase läuft\" Gröber Haas Phantom Meyer Schwarz Predigtstuhl Erstbegehung",
     "Predigtstuhl Phantom \"Wo der Hase läuft\" climbing route Wilder Kaiser"
    ],
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_PREDIGTSTUHL_WEST_FACE_PHANTOM",
@@ -2569,7 +2574,7 @@
    "name": "Üblicher Abstieg durch den Botzongkamin",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1895,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2699,7 +2704,8 @@
     "Predigtstuhl Angermannrinne Normalweg Abseilen Botzongkamin Beschreibung",
     "Botzongkamin Abseilen Predigtstuhl Abstieg Abseilstellen Botzongkessel"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

@@ -383,7 +383,7 @@
    "name": "Curtain Route (Normalweg)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -505,7 +505,8 @@
    "gesucht": [
     "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks (Curtain Route)",
     "Mount Hicks first ascent West Ridge Barcham Waterhouse Hicks-Dampier ridge route"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_HICKS_NORTH_WEST_RIDGE",
@@ -621,7 +622,7 @@
    "name": "North Rib (Biscuit Tin)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1983,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -742,14 +743,15 @@
    "vor_1963": false,
    "gesucht": [
     "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks (North Rib)"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_HICKS_RED_WALL",
    "name": "Red Wall",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1983,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -847,7 +849,8 @@
    "vor_1963": false,
    "gesucht": [
     "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks (Red Wall)"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOUNT_HICKS_DINGLEBUTTON",
@@ -3273,7 +3276,7 @@
    "name": "Leichtester Weg (Curtain Route)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3395,7 +3398,8 @@
    "gesucht": [
     "Mount Hicks first ascent West Ridge Barcham Waterhouse Hicks-Dampier ridge route"
    ],
-   "gleich_wie": "MM_NEU_MOUNT_HICKS_CURTAIN_ROUTE"
+   "gleich_wie": "MM_NEU_MOUNT_HICKS_CURTAIN_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_HICKS_ABSTIEG",

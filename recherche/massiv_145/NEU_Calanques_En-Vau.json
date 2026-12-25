@@ -438,7 +438,7 @@
    "name": "Super Sirène",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1948,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -547,14 +547,15 @@
     "En Vau Super Sirène 6b voie description longueurs ouvreurs",
     "Seite geöffnet https://www.gulliver.it/?p=174513 Super Sirène"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ENVAU_EPERON_DES_AMERICAINS",
    "name": "Éperon des Américains",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1948,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -678,14 +679,15 @@
     "En Vau Eperon des Américains voie Hemming 6c description",
     "Seite geöffnet https://www.gulliver.it/?p=167481 Eperon des Américains"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ENVAU_TRAVERSEE_RAMOND",
    "name": "Traversée Ramond",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1939,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -776,14 +778,15 @@
    "gesucht": [
     "Seite geöffnet https://www.gulliver.it/?p=363334 Traversée Ramond"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ENVAU_INTEGRALE_DU_POUCE",
    "name": "Intégrale du Pouce",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1940,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -875,14 +878,15 @@
    "gesucht": [
     "En Vau Intégrale du Pouce voie d'escalade longueurs description"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ENVAU_SIRENE_LIAUTARD",
    "name": "Sirène Liautard",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1939,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -942,7 +946,8 @@
    "gesucht": [
     "En Vau Sirène Liautard voie escalade longueurs première ascension Liautard"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ENVAU_DIRECTE_DE_DROITE",
@@ -1105,7 +1110,7 @@
    "name": "Leichtester Weg (Pfad vom Talgrund aufs Plateau)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1913,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1178,14 +1183,15 @@
    ],
    "offen": "Verlauf geschätzt.",
    "gesucht": [],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ENVAU_ABSTIEG",
    "name": "Abstieg über den Pfad ins Tal",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1913,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1258,8 +1264,9 @@
    ],
    "offen": "Gleiche Linie wie der leichteste Weg.",
    "gesucht": [],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_ENVAU_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_ENVAU_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

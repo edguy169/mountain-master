@@ -35,7 +35,7 @@
    "name": "Daniel Westseite",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1950,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -98,7 +98,8 @@
     "thecrag Röthelfels Main sector Devil's Crack Ratte Daniel Südwand Depotweg Welzenbach Gedenkweg Erstbegehung",
     "frankenjura.com Röthelfels Treusteiner Weg R2 Hermann Buhl Gedenkweg Gerades Geiereck Daniel Westseite Route Neigung"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ROETHELFELS_R2",
@@ -765,7 +766,7 @@
    "name": "Pfad über das Felsentor",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1929,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -843,8 +844,9 @@
     "thecrag Röthelfels Main sector Devil's Crack Ratte Daniel Südwand Depotweg Welzenbach Gedenkweg Erstbegehung",
     "frankenjura.com Röthelfels Treusteiner Weg R2 Hermann Buhl Gedenkweg Gerades Geiereck Daniel Westseite Route Neigung"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

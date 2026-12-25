@@ -283,8 +283,8 @@
    "name": "Nordseite über den Ibón de Salterillo",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1852,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -294,7 +294,7 @@
    "wert_eis": 1,
    "mixed": null,
    "linie_art": "flanke",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Refugio de la Renclusa",
@@ -846,8 +846,8 @@
    "name": "Llosás-Grat",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1930,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -857,7 +857,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "grat",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Brecha Inferior de Llosás",
@@ -1293,8 +1293,8 @@
    "name": "Leichtester Weg (Nordseite über den Portillón Superior)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1842,
+   "jahr_genau": "belegt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1304,7 +1304,7 @@
    "wert_eis": 2,
    "mixed": null,
    "linie_art": "gletscher",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Refugio de la Renclusa",
@@ -1478,8 +1478,8 @@
    "name": "Üblicher Abstieg (zurück über den Portillón Superior)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1842,
+   "jahr_genau": "belegt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1489,7 +1489,7 @@
    "wert_eis": 2,
    "mixed": null,
    "linie_art": "gletscher",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Refugio de la Renclusa",

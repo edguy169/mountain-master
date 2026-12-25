@@ -366,8 +366,8 @@
    "name": "Leichtester Weg: Normalweg Nordostflanke über den Col de la Gouille",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "vor_1963": null,
+   "jahr": 1779,
+   "vor_1963": true,
    "erstbegeher": "siehe Normalweg",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -511,15 +511,16 @@
     "Mont Vélan north face Tseudet glacier central spur Cabane de Valsorey grade AD 1939 route"
    ],
    "offen": "Der Dateneintrag heißt Südwestgrat, die Normalroute ist aber die Nordostflanke über den Col de la Gouille, so steht sie bei SAC. Sie wird dem Eintrag zugeordnet. Die Hütte stand nach SummitPost erst nach 1945, die alte Route von 1824 und 1826 lief von Gran Plan über den Valsorey-Gletscher auf dieselbe Linie. Der Abstieg von 50 m am Col (86 m insgesamt nach SAC) ist nicht als eigener Abschnitt eingetragen. Höhen: Hütte 2642 m (SAC, SummitPost nennt 2569 m), Col 3148 m (SAC) und 3149 m (SummitPost), Gipfel 3720 m (SAC-Text), 3722 m (SAC-Titel), 3727 m (Wikipedia) und 3734 m (SummitPost), die Liste führt 3765 m. Lage der Wegpunkte aus dem Höhengitter geschätzt, die Namen Tête de Riondet und Col des Chamois sind nicht als Wegpunkte eingetragen.",
-   "gleich_wie": "ROUTE_MONT_V_LAN_SOUTHWEST_RIDGE_NORMAL_ROUTE"
+   "gleich_wie": "ROUTE_MONT_V_LAN_SOUTHWEST_RIDGE_NORMAL_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MONT_V_LAN_ABSTIEG",
    "name": "Abstieg: Normalweg über den Col de la Gouille zur Cabane du Vélan",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "vor_1963": null,
+   "jahr": 1779,
+   "vor_1963": true,
    "erstbegeher": "siehe Normalweg",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -663,7 +664,8 @@
     "Mont Vélan north face Tseudet glacier central spur Cabane de Valsorey grade AD 1939 route"
    ],
    "offen": "Der Dateneintrag heißt Südwestgrat, die Normalroute ist aber die Nordostflanke über den Col de la Gouille, so steht sie bei SAC. Sie wird dem Eintrag zugeordnet. Die Hütte stand nach SummitPost erst nach 1945, die alte Route von 1824 und 1826 lief von Gran Plan über den Valsorey-Gletscher auf dieselbe Linie. Der Abstieg von 50 m am Col (86 m insgesamt nach SAC) ist nicht als eigener Abschnitt eingetragen. Höhen: Hütte 2642 m (SAC, SummitPost nennt 2569 m), Col 3148 m (SAC) und 3149 m (SummitPost), Gipfel 3720 m (SAC-Text), 3722 m (SAC-Titel), 3727 m (Wikipedia) und 3734 m (SummitPost), die Liste führt 3765 m. Lage der Wegpunkte aus dem Höhengitter geschätzt, die Namen Tête de Riondet und Col des Chamois sind nicht als Wegpunkte eingetragen.",
-   "gleich_wie": "ROUTE_MONT_V_LAN_SOUTHWEST_RIDGE_NORMAL_ROUTE"
+   "gleich_wie": "ROUTE_MONT_V_LAN_SOUTHWEST_RIDGE_NORMAL_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MONT_V_LAN_WESTGRAT_MURITH_1779",

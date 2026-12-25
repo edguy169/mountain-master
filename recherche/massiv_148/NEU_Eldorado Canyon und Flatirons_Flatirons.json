@@ -190,7 +190,7 @@
    "name": "East Face Left",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1956,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -300,14 +300,15 @@
     "mountainproject Ruper FA Kor Culp; Redguard route FA Dale Johnson; Swanson Arete FA; Calypso Eldorado FA",
     "Bastille Crack 1954 Army climbers; West Buttress Bastille FA Kor 1959; Northwest Corner; Hair City FA Eldorado mountainproject"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_FLATIRONS_FRIDAYS_FOLLY",
    "name": "Friday's Folly",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1958,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -394,14 +395,15 @@
     "mountainproject Ruper FA Kor Culp; Redguard route FA Dale Johnson; Swanson Arete FA; Calypso Eldorado FA",
     "Bastille Crack 1954 Army climbers; West Buttress Bastille FA Kor 1959; Northwest Corner; Hair City FA Eldorado mountainproject"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_FLATIRONS_LEICHTESTER_WEG",
    "name": "Standard East Face",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1906,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -548,15 +550,16 @@
    "gesucht": [
     "Third Flatiron Standard East Face pitch by pitch lengths eyebolts"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_FLATIRONS_STANDARD_EAST_FACE"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_FLATIRONS_STANDARD_EAST_FACE",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_FLATIRONS_ABSTIEG",
    "name": "Abseilen nach Westen",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1906,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -687,8 +690,9 @@
    "gesucht": [
     "Third Flatiron descent rappels west side lengths Friday's Folly ledge"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_orte": "",

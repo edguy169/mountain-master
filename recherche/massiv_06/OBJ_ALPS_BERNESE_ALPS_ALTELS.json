@@ -393,7 +393,7 @@
    "name": "Nordgrat ab Gasteretal",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1884,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -495,7 +495,8 @@
     "Altels Wikipedia Erstbesteigung Eislawine 1895 Berg Berner Alpen Altels",
     "Abruf https://www.bergwelten.com/t/b/35353"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ALTELS_LEICHTESTER_WEG",

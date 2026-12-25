@@ -161,7 +161,7 @@
    "name": "Nordostwand",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1906,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -241,14 +241,15 @@
     "Abruf https://summitpost.org/bishorn/150214",
     "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/189/archive"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_BISHORN_BISHORN_WEISSHORN_TRAVERSE_VIA_SOUTHWEST_RIDGE",
    "name": "Bishorn und Weisshorn, Überschreitung über den Südwestgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1894,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -327,7 +328,8 @@
     "Abruf https://summitpost.org/bishorn/150214",
     "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/189/archive"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_BISHORN_LEICHTESTER_WEG",

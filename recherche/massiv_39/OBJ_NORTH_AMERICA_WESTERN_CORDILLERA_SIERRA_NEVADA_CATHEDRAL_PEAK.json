@@ -826,7 +826,7 @@
    "name": "North Buttress, Grand Central",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2010,
    "erstbegeher": [
     "Tom Rogers",
     "Dave Mahler",
@@ -987,14 +987,15 @@
     "Cathedral Peak Tuolumne Southeast Buttress 5.6 first ascent pitches East Face North Face routes"
    ],
    "vor_1963": false,
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CATHEDRAL_PEAK_LEICHTESTER_WEG",
    "name": "Westseite von den Cathedral Lakes (John Muir Route)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1869,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1142,14 +1143,15 @@
     "Cathedral Peak Tuolumne Southeast Buttress 5.6 first ascent pitches East Face North Face routes",
     "Cathedral Peak Tuolumne descent north side gully to base of southeast buttress directions"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CATHEDRAL_PEAK_ABSTIEG",
    "name": "Abstieg über die Nordschulter zum Fuß des Südostpfeilers",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1869,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1274,8 +1276,9 @@
     "Cathedral Peak Tuolumne descent north side gully to base of southeast buttress directions",
     "Cathedral Peak Tuolumne mountaineers route class 4 west side John Muir gully description"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_orte": "",

@@ -366,10 +366,10 @@
   },
   {
    "id": "ROUTE_LAUTERBRUNNER_BREITHORN_NORTHEAST_RIDGE",
-   "name": "Nordostgrat vom Schmadrijoch (Lage nur nach dem Raster, von der Schmadrihütte)",
+   "name": "Nordostgrat vom Schmadrijoch (von der Schmadrihütte)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1875,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -568,7 +568,7 @@
     "https://www.mountain-forecast.com/peaks/Breithorn-Lauterbrunnen",
     "https://www.bergwelten.com/h/schmadrihuette"
    ],
-   "offen": "Nur der Name ist belegt. Mountainfieldguide nennt für den Nordostgrat nur den Zugang vom Schmadrijoch, über Gletscher, dann Schnee und Fels, ohne Jahr, Begeher, Grad oder Länge; das SAC-Heft Die Alpen nennt zwei schmale Grate, die den Nordabfall stützen, einen zum wilden Schmadrijoch und einen zur Wetterlücke. Der Platzhalter in daten/routen.json (1915, „Daniel Gaillard“, „gewürfelt“, Jahr „geschätzt“) ist nicht belegt. Die Linie ist geschätzt: im Raster zieht ein Grat vom Gipfel nach Ostnordost zum Joch (3745 m, 3562 m bei 0,6 km, 3406 m bei 1,0 km, rund 3300 m am Joch); die Höhe des Jochs (3316 m) ist aus der Schartenhöhe der Wikipedia (464 m) gerechnet. Der Zugang von der Schmadrihütte (2262 m) über den Gletscher ist geschätzt, die Hütte liegt nur nach dem Raster (Mountain-Forecast: 2,6 km vom Gipfel). Neigungen, Fels- und Eisanteile und Grad sind geschätzt. Die obersten Punkte nahe dem Gipfel weichen bis zu 40 m vom Raster ab. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 35 m zu niedrig (Raster 3745 m gegen 3780 m).",
+   "offen": "Nur der Name ist belegt. Mountainfieldguide nennt für den Nordostgrat nur den Zugang vom Schmadrijoch, über Gletscher, dann Schnee und Fels, ohne Jahr, Begeher, Grad oder Länge; das SAC-Heft Die Alpen nennt zwei schmale Grate, die den Nordabfall stützen, einen zum wilden Schmadrijoch und einen zur Wetterlücke. Der Platzhalter in daten/routen.json (1915, „Daniel Gaillard“, „gewürfelt“, Jahr „geschätzt“) ist nicht belegt. Die Linie ist geschätzt: im Raster zieht ein Grat vom Gipfel nach Ostnordost zum Joch (3745 m, 3562 m bei 0,6 km, 3406 m bei 1,0 km, rund 3300 m am Joch); die Höhe des Jochs (3316 m) ist aus der Schartenhöhe der Wikipedia (464 m) gerechnet. Der Zugang von der Schmadrihütte (2262 m) über den Gletscher ist geschätzt, die Hütte liegt nur nach dem Raster (Mountain-Forecast: 2,6 km vom Gipfel). Neigungen, Fels- und Eisanteile und Grad sind geschätzt. Die obersten Punkte nahe dem Gipfel weichen bis zu 40 m vom Raster ab. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Wikipedia), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfel rund 35 m zu niedrig (Raster 3745 m gegen 3780 m). Name in der Recherche war „Nordostgrat vom Schmadrijoch (Lage nur nach dem Raster, von der Schmadrihütte)“.",
    "gesucht": [
     "Lauterbrunnen Breithorn Nordwand Erstbegehung Route Schwierigkeit Wandhöhe",
     "Breithorn Lauterbrunnen 3780 Westgrat Normalweg Gletscherhorn Erstbesteigung 1865 Tschingelhornhütte Mutthornhütte",
@@ -585,8 +585,8 @@
     "Treffer https://www.mountain-forecast.com/peaks/Breithorn-Lauterbrunnen",
     "Treffer https://www.bergwelten.com/h/schmadrihuette"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_LAUTERBRUNNER_BREITHORN_NORTH_FACE_CHERVET_RIB",

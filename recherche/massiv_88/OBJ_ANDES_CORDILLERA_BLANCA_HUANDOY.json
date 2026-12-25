@@ -404,9 +404,9 @@
    "name": "Abstieg vom Nordgipfel durch die Garganta",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1932,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "mit Abseilen",
@@ -504,7 +504,8 @@
    "offen": "Ablauf geschätzt.",
    "gesucht": [
     "Seite geöffnet https://explorersweb.com/?p=106303 descent"
-   ]
+   ],
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_HUANDOY_NORDWEST_1954",
@@ -1457,11 +1458,11 @@
    "name": "Nordwestwand am Rand der Nordwand (Solo)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2000,
    "erstbegeher": [
     "Sean"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -1580,7 +1581,8 @@
    "offen": "Nur Vorname gelesen, Jahr um 2000 nicht belegt. Linie geschätzt.",
    "gesucht": [
     "Seite geöffnet https://publications.americanalpineclub.org/articles/12200127401/South-America-Peru-Cordillera-Blanca-Huandoy-Norte-North-Face-Attempt-and-Northwest-Face-Solo-Ascent Northwest Face solo"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_HUANDOY_POLEN_1976",
@@ -2007,9 +2009,9 @@
    "name": "Huandoy Este, Nordostwand",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1952,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -2112,16 +2114,17 @@
     "Huandoy East 1952 first ascent north ridge Hoessly Hoyt Siri Steck expedition",
     "Nevado Huandoy Este arista norte cara noreste primera ascensión 1952 OR 1953 ruta"
    ],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_HUANDOY_HUANDOY_ESTE_NORTH_RIDGE_HOESSLY_HOYT",
    "name": "Huandoy Este, Nordgrat",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1952,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "UIAA IV bis V, dann Firn",
@@ -2246,7 +2249,8 @@
     "Huandoy East 1952 first ascent north ridge Hoessly Hoyt Siri Steck expedition",
     "Nevado Huandoy Este arista norte cara noreste primera ascensión 1952 OR 1953 ruta"
    ],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_HUANDOY_ESTE_NORDOSTGRAT_1975",
@@ -2632,12 +2636,12 @@
    "name": "Huandoy Este, Sudor Peruano",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1976,
    "erstbegeher": [
     "Diomedes Mojica",
     "Wilder Alva Chinchay"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "MD+, 75 bis 90 Grad, M5, UIAA 5+, 480 m",
@@ -2734,7 +2738,8 @@
    "gesucht": [
     "Seite geöffnet https://explorersweb.com/?p=106303 Sudor Peruano"
    ],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_HUANDOY_HUANDOY_OESTE_NORTHEAST_RIDGE",
@@ -4316,14 +4321,14 @@
    "name": "Südwestgrat",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1989,
    "erstbegeher": [
     "Bianchi",
     "Beguin",
     "Philippe-Floras",
     "Brochot"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -4443,7 +4448,8 @@
    "gesucht": [
     "Seite geöffnet https://publications.americanalpineclub.org/articles/12199018701 southwest ridge"
    ],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
   }
  ]
 }

@@ -316,7 +316,7 @@
    "name": "Anglo-Americana, Variante directa",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 2002,
    "erstbegeher": "Keine Erstbegeher genannt (Pataclimb 1.2)",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -490,8 +490,8 @@
     "Abruf https://pataclimb.com/climbingareas/chalten/fitzgroup/innominata/anglo.html"
    ],
    "offen": "Die Variante verlässt die Anglo-Americana zwei Längen unter dem Gipfel und folgt einem steilen Riss direkt zum Gipfel. Pataclimb nennt sie die bevorzugte Linie. Jahr und Begeher nennt die Seite nicht. Die Höhen und die Aufteilung sind angesetzt.",
-   "vor_1963": null,
-   "jahr_genau": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_AGUJA_RAFAEL_JUAREZ_LEICHTESTER_WEG",
@@ -3414,7 +3414,7 @@
   },
   {
    "id": "ROUTE_AGUJA_RAFAEL_JUREZ_AUSTRACA_ROUTE",
-   "name": "Austriaca (alter Eintrag, liegt an der Aguja Saint-Exupéry)",
+   "name": "Austriaca",
    "art": "ATTEMPT",
    "wichtig": "C",
    "jahr": null,
@@ -3497,7 +3497,7 @@
     "Odell Rafael Juárez east face new route 2023 Yacaré Villanueva Whittaker",
     "Aguja Rafael Juárez west ridge Crouch Donini McSorley Walsh 2005 first free"
    ],
-   "offen": "Nur der Name ist belegt. Die Austriaca ist eine Route der Aguja Saint-Exupéry und Aguja de l'S, der alte Eintrag war der Rafael Juárez falsch zugeordnet und trug 1970. Pataclimb nennt für die Austriaca den Zustieg von Polacos durch das Couloir zum Col de los Austriacos. Dieser Eintrag zeigt nur diesen Zustieg und endet unter dem Gipfel, er ist ein Versuch ohne Bedeutung für diesen Berg.",
+   "offen": "Nur der Name ist belegt. Die Austriaca ist eine Route der Aguja Saint-Exupéry und Aguja de l'S, der alte Eintrag war der Rafael Juárez falsch zugeordnet und trug 1970. Pataclimb nennt für die Austriaca den Zustieg von Polacos durch das Couloir zum Col de los Austriacos. Dieser Eintrag zeigt nur diesen Zustieg und endet unter dem Gipfel, er ist ein Versuch ohne Bedeutung für diesen Berg. Name in der Recherche war „Austriaca (alter Eintrag, liegt an der Aguja Saint-Exupéry)“.",
    "vor_1963": null,
    "jahr_genau": null,
    "endet_unter_gipfel": true

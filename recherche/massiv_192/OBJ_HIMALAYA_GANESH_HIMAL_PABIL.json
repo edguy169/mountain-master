@@ -783,7 +783,7 @@
    "name": "Leichtester Weg: Südwand und Südostgrat",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1978,
    "erstbegeher": "Siehe Erstbesteigung",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -974,8 +974,9 @@
    "gesucht": [
     "Seite geöffnet https://himalayanclub.org/hj/42/6/ganesh-himal/ (Übersicht)"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_PABIL_HISTORIC_FIRST_ASCENT_ROUTE"
+   "vor_1963": false,
+   "gleich_wie": "ROUTE_PABIL_HISTORIC_FIRST_ASCENT_ROUTE",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_PABIL_ABSTIEG",

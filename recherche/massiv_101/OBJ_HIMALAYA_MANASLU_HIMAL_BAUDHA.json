@@ -37,25 +37,27 @@
   },
   {
    "art": "lager",
-   "name": "Lager 1 (Lage geschätzt)",
+   "name": "Lager 1",
    "lat": 28.38417,
    "lon": 84.70417,
    "z": 4600,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970"
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970",
+   "offen": "Name war „Lager 1 (Lage geschätzt)“."
   },
   {
    "art": "lager",
-   "name": "Lager 2 (Lage geschätzt)",
+   "name": "Lager 2",
    "lat": 28.37833,
    "lon": 84.6975,
    "z": 5300,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970"
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/BAUD70101/1970",
+   "offen": "Name war „Lager 2 (Lage geschätzt)“."
   },
   {
    "art": "lager",
@@ -138,7 +140,7 @@
  "routen": [
   {
    "id": "ROUTE_BAUDHA_SOUTH_RIDGE_FIRST_ASCENT_ROUTE",
-   "name": "Ostwand, erste Besteigung (1970; in der Liste als Südgrat)",
+   "name": "Ostwand, erste Besteigung (1970)",
    "art": "ROUTE",
    "wichtig": "A",
    "jahr": 1970,
@@ -160,14 +162,14 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Lager 1 (Lage geschätzt)",
+     "name": "Lager 1",
      "lat": 28.38417,
      "lon": 84.70417,
      "z": 4600,
      "genau": "geschätzt"
     },
     {
-     "name": "Lager 2 (Lage geschätzt)",
+     "name": "Lager 2",
      "lat": 28.37833,
      "lon": 84.6975,
      "z": 5300,
@@ -260,7 +262,7 @@
     "https://himalayan-database.climbing-history.org/peak/BAUD",
     "https://www.himalayanclub.org/hj/30/38/expedition-notes/"
    ],
-   "offen": "Die Himalayan Database nennt für 1970 die Ostwand. Beim Versuch stürzte die Gruppe am 23. April, ein Mann starb.",
+   "offen": "Die Himalayan Database nennt für 1970 die Ostwand. Beim Versuch stürzte die Gruppe am 23. April, ein Mann starb. Name in der Recherche war „Ostwand, erste Besteigung (1970; in der Liste als Südgrat)“.",
    "gesucht": [
     "Ngadi Chuli Peak 29 first ascent 1979 Japanese route 1970 Watanabe claim; Baudha Himal first ascent 1970 route",
     "Baudha Peak 6672 first ascent 1970 Keio University Japanese route ridge camps",
@@ -499,14 +501,14 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Lager 1 (Lage geschätzt)",
+     "name": "Lager 1",
      "lat": 28.38417,
      "lon": 84.70417,
      "z": 4600,
      "genau": "geschätzt"
     },
     {
-     "name": "Lager 2 (Lage geschätzt)",
+     "name": "Lager 2",
      "lat": 28.37833,
      "lon": 84.6975,
      "z": 5300,
@@ -636,14 +638,14 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Lager 1 (Lage geschätzt)",
+     "name": "Lager 1",
      "lat": 28.38417,
      "lon": 84.70417,
      "z": 4600,
      "genau": "geschätzt"
     },
     {
-     "name": "Lager 2 (Lage geschätzt)",
+     "name": "Lager 2",
      "lat": 28.37833,
      "lon": 84.6975,
      "z": 5300,

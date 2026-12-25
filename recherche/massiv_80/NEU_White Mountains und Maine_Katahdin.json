@@ -366,11 +366,11 @@
    "name": "Pamola IV Ridge",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1935,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "5.5 bis 5.6",
    "grad_uiaa": "V",
    "wert_fels": 5,
@@ -445,7 +445,8 @@
     "https://www.mountainproject.com/route/108004661/pamola-iv-ridge"
    ],
    "offen": "Elf Seillängen. Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KATAHDIN_THE_CHIMNEY",
@@ -538,11 +539,11 @@
    "name": "Waterfall Gully",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1935,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "WI4",
    "grad_uiaa": null,
    "wert_fels": 0,
@@ -661,18 +662,19 @@
     "https://summitpost.org/waterfall-gully-winter-iv-4-4/164176"
    ],
    "offen": "Zwischen The Chimney und Cilley Barber. Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KATAHDIN_FLATIRON",
    "name": "Flatiron",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1935,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "5.8",
    "grad_uiaa": "VI-",
    "wert_fels": 6,
@@ -769,18 +771,19 @@
     "https://www.mountainproject.com/area/105949051/katahdin"
    ],
    "offen": "Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KATAHDIN_WIND_IN_THE_WILLOWS",
    "name": "The Wind in the Willows",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1935,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "5.9",
    "grad_uiaa": "VI",
    "wert_fels": 6,
@@ -876,18 +879,19 @@
     "https://www.mountainproject.com/area/105949051/katahdin"
    ],
    "offen": "Vier Seillängen neben dem Armadillo. Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KATAHDIN_RADIO_NOWHERE",
    "name": "Radio Nowhere",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1935,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": null,
    "grad_uiaa": null,
    "wert_fels": 5,
@@ -957,18 +961,19 @@
     "https://mountainproject.com/route/112043771/radio-nowhere?print=1"
    ],
    "offen": "Jahr, Erstbegeher und Grad nicht gelesen. Linie auf der Karte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KATAHDIN_PAMOLA_III",
    "name": "Pamola III (West Ridge)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1923,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": null,
    "grad_uiaa": null,
    "wert_fels": 4,
@@ -1038,18 +1043,19 @@
     "https://www.mountainproject.com/route/111687229/pamola-west-ridgepamola-iii"
    ],
    "offen": "Fünf Seillängen. Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KATAHDIN_PAMOLAS_FURY_LEFT",
    "name": "Pamola's Fury Left",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1935,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "WI3",
    "grad_uiaa": null,
    "wert_fels": 0,
@@ -1120,18 +1126,19 @@
     "https://www.mountainproject.com/area/105949051/katahdin"
    ],
    "offen": "Linke der zwei Rinnen zum Pamola. Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KATAHDIN_CHIMNEY_FIRE",
    "name": "Chimney Fire",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1923,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": null,
    "grad_uiaa": null,
    "wert_fels": 3,
@@ -1201,18 +1208,19 @@
     "https://www.mountainproject.com/route/125744722/chimney-fire-seeley-marjerison"
    ],
    "offen": "Jahr und Erstbegeher nicht gelesen (der Seitenname nennt Seeley und Marjerison). Linie auf der Karte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KATAHDIN_KNIFE_EDGE",
    "name": "Knife Edge über Pamola",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1910,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "Wanderweg mit leichter Kletterei",
    "grad_uiaa": null,
    "wert_fels": 3,
@@ -1353,18 +1361,19 @@
     "https://www.openstreetmap.org/#map=15/45.9050/-68.9150",
     "https://www.mountainproject.com/route/106020335/the-armadillo?print=1"
    ],
-   "offen": "Zwischen Pamola und Chimney Peak geht es kurz runter. Jahr nicht gelesen. Linie geschätzt."
+   "offen": "Zwischen Pamola und Chimney Peak geht es kurz runter. Jahr nicht gelesen. Linie geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KATAHDIN_LEICHTESTER_WEG",
    "name": "Leichtester Weg (Saddle Trail)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1804,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "Wanderweg",
    "grad_uiaa": null,
    "wert_fels": 1,
@@ -1642,18 +1651,19 @@
     "https://www.mountainproject.com/route/106020335/the-armadillo?print=1"
    ],
    "offen": "Vom Chimney Pond. Laut Quelle der leichteste Abstieg. Jahr nicht gelesen.",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KATAHDIN_HUNT_TRAIL",
    "name": "Hunt Trail",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "Wanderweg",
    "grad_uiaa": null,
    "wert_fels": 1,
@@ -2069,18 +2079,19 @@
     "https://www.outdoors.org/resources/amc-outdoors/history/a-history-of-mount-katahdin/"
    ],
    "offen": "Wanderweg von Südwesten, nur der Teil im Kartenausschnitt. Jahr nicht gelesen.",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KATAHDIN_ABOL_TRAIL",
    "name": "Abol Trail",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "Wanderweg",
    "grad_uiaa": null,
    "wert_fels": 1,
@@ -2473,18 +2484,19 @@
     "https://www.outdoors.org/resources/amc-outdoors/history/a-history-of-mount-katahdin/"
    ],
    "offen": "Wanderweg von Süden, nur der Teil im Kartenausschnitt. Jahr nicht gelesen.",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KATAHDIN_ABSTIEG",
    "name": "Abstieg über den Saddle Trail",
    "art": "ABSTIEG",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1804,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "Wanderweg",
    "grad_uiaa": null,
    "wert_fels": 1,
@@ -2763,7 +2775,8 @@
    ],
    "offen": "Es geht runter. Üblicher Abstieg.",
    "verlauf": "gelaende",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

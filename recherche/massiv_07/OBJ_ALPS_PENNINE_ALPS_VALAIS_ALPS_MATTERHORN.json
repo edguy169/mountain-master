@@ -2029,7 +2029,7 @@
    "name": "Nordwand, Anthamatten-Route",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 2008,
    "erstbegeher": "Sam Anthamatten (Partner nicht gelesen)",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2110,14 +2110,15 @@
     "Matterhorn Nordwand Anthamatten Route 2008 Erstbegehung Simon Anthamatten neue Route",
     "Matterhorn Zmutt Nose Piola Steiner 1981 Gogna Cerruti 1969 Aux Amis Disparus Free Tibet routes"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MATTERHORN_NORTH_FACE_JAPANESE_ROUTE_1972",
    "name": "Nordwand, Japanische Route",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1972,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2198,7 +2199,8 @@
     "Matterhorn Nordwand Anthamatten Route 2008 Erstbegehung Simon Anthamatten neue Route",
     "Matterhorn Zmutt Nose Piola Steiner 1981 Gogna Cerruti 1969 Aux Amis Disparus Free Tibet routes"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MATTERHORN_NORTH_FACE_CZECHOSLOVAKIAN_DIRECT_1972",
@@ -2294,7 +2296,7 @@
    "name": "Nordwand, Tschechoslowakische Route",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1983,
    "erstbegeher": "tschechoslowakische Seilschaft (Namen nicht gelesen)",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2375,7 +2377,8 @@
     "Matterhorn Nordwand Anthamatten Route 2008 Erstbegehung Simon Anthamatten neue Route",
     "Matterhorn Zmutt Nose Piola Steiner 1981 Gogna Cerruti 1969 Aux Amis Disparus Free Tibet routes"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MATTERHORN_SOUTH_FACE_CASAROTTO_GRASSI_1983",
@@ -2586,7 +2589,7 @@
    "name": "Südwand, Trije Musketirji",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1983,
    "erstbegeher": "nicht gelesen (der Name ist slowenisch)",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2667,7 +2670,8 @@
     "Matterhorn north face Czechoslovakian Direct 1972 Japanese Route Freedom 2001 Schweizernase Anthamatten 2008 first ascent",
     "Matterhorn Nordwand Routen Liste Schmidt Bonatti Direkte Japaner Tschechoslowaken Freedom Schweizernase Anthamatten"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MATTERHORN_SOUTH_FACE_PER_NIO_2000",
@@ -3061,7 +3065,7 @@
    "name": "Pic Muzio, Süd-Südostwand, Lanfranconi-Zucchi",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1965,
    "erstbegeher": "Lanfranconi und Zucchi (Vornamen nicht gelesen)",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3142,15 +3146,16 @@
     "Matterhorn Hörnli ridge SAC route portal Hörnlihütte Solvay hut Hörnligrat Erstbesteigung 1865",
     "Matterhorn north face Japanese route 1972 Czechoslovak route 1972 1983 Slovenian south face Trije Musketirji"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": false,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MATTERHORN_SE_PILLAR_PIC_MUZIO_MACHETTO_1970",
    "name": "Pic Muzio, Südostpfeiler, Machetto-Route",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": "Machetto (Vorname nicht gelesen)",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3231,8 +3236,9 @@
     "Matterhorn Hörnli ridge SAC route portal Hörnlihütte Solvay hut Hörnligrat Erstbesteigung 1865",
     "Matterhorn north face Japanese route 1972 Czechoslovak route 1972 1983 Slovenian south face Trije Musketirji"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": false,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MATTERHORN_SOUTH_FACE_DIRETTA_ALLO_SCUDO_2018",

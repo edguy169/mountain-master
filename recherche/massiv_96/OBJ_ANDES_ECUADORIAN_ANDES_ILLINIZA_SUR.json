@@ -56,9 +56,9 @@
    "name": "Normalweg über die Nordflanke",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1880,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "AD, III",
@@ -180,7 +180,8 @@
     "Illiniza Norte normal route Paso de la Muerte first ascent 1912 Nicolás Martínez; Illiniza Sur first ascent 1880 Carrel",
     "Seite geöffnet https://summitpost.org/mountain/151054 Normal Route",
     "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215740.pdf normal route"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_ILLINIZA_SUR_SOUTH_TECHNICAL_RIDGE_ROUTE",
@@ -354,9 +355,9 @@
    "name": "La Rampa (Nordwand)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1977,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "D bis D+, 80 Grad",
@@ -454,19 +455,20 @@
    "gesucht": [
     "Illiniza Norte normal route Paso de la Muerte first ascent 1912 Nicolás Martínez; Illiniza Sur first ascent 1880 Carrel",
     "Seite geöffnet https://summitpost.org/mountain/151054 La Rampa"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ILLINIZA_SUR_LA_ARANA",
    "name": "La Araña (Westflanke)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1996,
    "erstbegeher": [
     "Joe Deck",
     "Larry Goolsby"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -563,7 +565,8 @@
    "offen": "Am 4. September, Jahr nicht genannt, Bericht von 1997. Rechts vom Normalweg. Linie geschätzt.",
    "gesucht": [
     "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215740.pdf La Araña"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ILLINIZA_SUR_RAZUYAKU_2020",
@@ -900,9 +903,9 @@
    "name": "Ostgrat (Celso Zuquillo)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1974,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "PD+",
@@ -1022,18 +1025,19 @@
    "offen": "Linie geschätzt.",
    "gesucht": [
     "Seite geöffnet https://summitpost.org/mountain/151054 East Ridge"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ILLINIZA_SUR_OSTWAND_QUINTERO",
    "name": "Ostwand (Alleingang Quintero)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2005,
    "erstbegeher": [
     "Santiago Quintero"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -1129,19 +1133,20 @@
    "offen": "Jahr nicht bekannt. Linie geschätzt.",
    "gesucht": [
     "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215740.pdf east face solo"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ILLINIZA_SUR_SUEDOSTWAND_FELSROUTEN",
    "name": "Felsrouten in der Südostwand",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1972,
    "erstbegeher": [
     "Nicolas Corti",
     "Andres Herrera"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "bis TD+, 6b+, etwa 200 m",
@@ -1215,7 +1220,8 @@
    "gesucht": [
     "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215740.pdf southeast wall"
    ],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ILLINIZA_SUR_NORDOST_1974",
@@ -1328,9 +1334,9 @@
    "name": "Leichtester Weg (Nordflanke)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1880,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "AD, III",
@@ -1452,16 +1458,17 @@
     "Illiniza Norte normal route Paso de la Muerte first ascent 1912 Nicolás Martínez; Illiniza Sur first ascent 1880 Carrel",
     "Seite geöffnet https://summitpost.org/mountain/151054 normal"
    ],
-   "gleich_wie": "ROUTE_ILLINIZA_SUR_NORTH_NORMAL_GLACIER_ROUTE"
+   "gleich_wie": "ROUTE_ILLINIZA_SUR_NORTH_NORMAL_GLACIER_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ILLINIZA_SUR_ABSTIEG",
    "name": "Abstieg über den Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1880,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -1557,7 +1564,8 @@
    "offen": "Teils abseilen.",
    "gesucht": [
     "Seite geöffnet https://summitpost.org/mountain/151054 descent"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   }
  ]
 }

@@ -423,9 +423,9 @@
    "name": "Ruta Directa-Espinazo (Südgrat)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1858,
    "erstbegeher": "unbekannt",
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Klasse 2 bis 3, Firn bis 50 Grad",
@@ -569,16 +569,17 @@
    "gesucht": [
     "Seite geöffnet: https://summitpost.org/ruta-directa-espinazo/162508 (Directa-Espinazo)",
     "Seite geöffnet: https://www.summitpost.org/pico-de-orizaba/150192/p2 (South side)"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_PICO_DE_ORIZABA_ESPOLN_DE_ORO",
    "name": "Espolón de Oro (über den Sarcófago-Sattel)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1968,
    "erstbegeher": "unbekannt",
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "mäßiger Gletscher, Grat lose",
@@ -747,7 +748,8 @@
     "Seite geöffnet: https://summitpost.org/espol-n-de-oro/159636 (Espolón de Oro)",
     "\"Espolón de Oro\" Pico de Orizaba primera ascensión 1968 alpinistas ruta apertura",
     "Citlaltépetl rutas de ascenso Glaciar de Jamapa Espolón de Oro cara sur cara oeste Chichimeco primer ascenso"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ORIZABA_SERPENTS_HEAD",

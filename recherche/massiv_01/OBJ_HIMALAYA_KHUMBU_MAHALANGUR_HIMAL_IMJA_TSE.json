@@ -587,7 +587,7 @@
    "name": "Üblicher Abstieg: auf dem Aufstiegsweg über Kopfwand, Gletscher und Hochlager zurück zum Basislager",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1956,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -762,7 +762,7 @@
     "Abruf https://www.mountainproject.com/area/109968874/imja-tse-island-peak",
     "Abruf https://de.wikipedia.org/wiki/Imja_Tse"
    ],
-   "vor_1963": false,
+   "vor_1963": true,
    "jahr_genau": "belegt",
    "gleich_wie": "ROUTE_IMJA_TSE_SOUTH_RIDGE_NORMAL_ROUTE"
   },
@@ -866,7 +866,7 @@
   },
   {
    "id": "MM_NEU_IMJA_TSE_SUEDWESTGIPFEL_1953",
-   "name": "Südwestgipfel 1953 (Training der britischen Everest Expedition): vom See am Imja Gletscher über das Lager auf 18.000 Fuß, Weg nur dem Namen nach belegt",
+   "name": "Südwestgipfel 1953 (Training der britischen Everest Expedition): vom See am Imja Gletscher über das Lager auf 18.000 Fuß",
    "art": "ROUTE",
    "wichtig": "B",
    "jahr": 1953,
@@ -946,7 +946,7 @@
     "https://www.thecrag.com/en/climbing/nepal/area/878669313",
     "https://summitpost.org/mountain/151130"
    ],
-   "offen": "Nur der Name und das Ziel sind belegt, der Weg ist es nicht. Himalayan Journal 18 (Wylie, Everest 1953): nach dem 6. April 1953 lagerten Evans, Gregory, Wylie, Tensing und sieben Sherpas am Kopf des Imja Gletschers an einem See, legten ein weiteres Lager auf etwa 18.000 Fuß und bestiegen einen Gipfel von rund 20.000 Fuß, den sie Island Peak nannten; Tensing führte sehr kompetent den größten Teil, die Sherpas übten dabei mit Sauerstoff im offenen Kreislauf. Der Text nennt weder Datum noch Route noch Neigung und sagt nicht, ob alle den Gipfel erreichten. Wikipedia, SummitPost und Alpine Ascents schreiben, die Briten hätten den Südwestgipfel erreicht, nicht den Hauptgipfel; die Himalayan Database (IMJA53101) führt Route \"SW Smt\", höchsten Punkt 6100 m, als Mitglieder Hunt (Leiter, persönlicher Höchstpunkt 0), Evans, Gregory, Wylie und Tenzing (je 6100 m und der Vermerk \"SW Summit\"), alle mit \"Summit Success False\", als Lagerplatz \"SW-Smt (April)\", ohne Daten und Literatur. thecrag führt eine Route \"South Face\" mit den vier Namen ohne Jahr. Zweite Besteigung. 1955 Erwin Schneider (Himalayan Database IMJA55101, \"2nd of SW Smt\", höchster Punkt 6100 m; AAJ 1956 \"Lhotse, 1955\": zweite Besteigung des Island Peak beim Kartieren des Imja Khola Beckens, ohne Datum und Route); gleiche Linie nicht belegt. Rang 2 und Frei ja sind meine Einstufung (sieben Sherpas dabei, Schneeanstieg). Name und Jahr des Gipfels: Island Peak wurde nach thecrag schon 1951 von Shiptons Gruppe benannt, nach Wikipedia 1953, nach SummitPost 1951 oder 1952. Die Höhe des Seelagers (5100 m) und die Lagen sind geschätzt, die 5486 m sind 18.000 Fuß umgerechnet. Der Eintrag endet am Südwestgipfel unter dem Hauptgipfel. Stufe C.",
+   "offen": "Nur der Name und das Ziel sind belegt, der Weg ist es nicht. Himalayan Journal 18 (Wylie, Everest 1953): nach dem 6. April 1953 lagerten Evans, Gregory, Wylie, Tensing und sieben Sherpas am Kopf des Imja Gletschers an einem See, legten ein weiteres Lager auf etwa 18.000 Fuß und bestiegen einen Gipfel von rund 20.000 Fuß, den sie Island Peak nannten; Tensing führte sehr kompetent den größten Teil, die Sherpas übten dabei mit Sauerstoff im offenen Kreislauf. Der Text nennt weder Datum noch Route noch Neigung und sagt nicht, ob alle den Gipfel erreichten. Wikipedia, SummitPost und Alpine Ascents schreiben, die Briten hätten den Südwestgipfel erreicht, nicht den Hauptgipfel; die Himalayan Database (IMJA53101) führt Route \"SW Smt\", höchsten Punkt 6100 m, als Mitglieder Hunt (Leiter, persönlicher Höchstpunkt 0), Evans, Gregory, Wylie und Tenzing (je 6100 m und der Vermerk \"SW Summit\"), alle mit \"Summit Success False\", als Lagerplatz \"SW-Smt (April)\", ohne Daten und Literatur. thecrag führt eine Route \"South Face\" mit den vier Namen ohne Jahr. Zweite Besteigung. 1955 Erwin Schneider (Himalayan Database IMJA55101, \"2nd of SW Smt\", höchster Punkt 6100 m; AAJ 1956 \"Lhotse, 1955\": zweite Besteigung des Island Peak beim Kartieren des Imja Khola Beckens, ohne Datum und Route); gleiche Linie nicht belegt. Rang 2 und Frei ja sind meine Einstufung (sieben Sherpas dabei, Schneeanstieg). Name und Jahr des Gipfels: Island Peak wurde nach thecrag schon 1951 von Shiptons Gruppe benannt, nach Wikipedia 1953, nach SummitPost 1951 oder 1952. Die Höhe des Seelagers (5100 m) und die Lagen sind geschätzt, die 5486 m sind 18.000 Fuß umgerechnet. Der Eintrag endet am Südwestgipfel unter dem Hauptgipfel. Stufe C. Name in der Recherche war „Südwestgipfel 1953 (Training der britischen Everest Expedition): vom See am Imja Gletscher über das Lager auf 18.000 Fuß, Weg nur dem Namen nach belegt“.",
    "gesucht": [
     "Imja Tse Island Peak first ascent 1953 Tenzing Norgay Charles Wylie Himalayan Database",
     "Island Peak SW summit 1953 Wylie Evans Gregory Tenzing oxygen training Imja glacier camp 18,000 ft route",
@@ -967,7 +967,7 @@
   },
   {
    "id": "MM_NEU_IMJA_TSE_NORDGRAT_1958",
-   "name": "Nordgrat über den hohen Sattel auf 5700 m, Briten und Italiener 1958: Weg nur dem Namen nach belegt",
+   "name": "Nordgrat über den hohen Sattel auf 5700 m, Briten und Italiener 1958",
    "art": "ROUTE",
    "wichtig": "B",
    "jahr": 1958,
@@ -1045,7 +1045,7 @@
     "https://americanalpineclub.org/publications/aaj/himalaya-nepal-ama-dablam/",
     "https://en.wikipedia.org/wiki/Island_Peak"
    ],
-   "offen": "Nur der Name und die Besteigung sind belegt, der Weg ist es nicht. Die Himalayan Database (IMJA58301) führt eine britische Expedition unter Alfred Gregory mit Piero Ghiglione, Cyril Levene und Richard Cook, alle am Gipfel, Route \"N Ridge\", höchster Punkt 6165 m, ohne Daten, Lager und Literatur; die Expedition war nach dem AAJ 1959 (Gregory, Ama Dablam) zwei Monate im Oktober und November 1958 in der Everest Region und bestieg nahe dem oberen Imja Tal \"a fine mountain of 20,300 feet\", ohne den Berg zu nennen. Ein italienischer Zeitungstext (L'Europeo), den die Himalayan Database zu Cho Polu (CHOP58301) in Google Übersetzung als Routennotiz wiedergibt, schreibt, Gregory, Ghiglione, Cook und Levene mit Trägern seien zum Island Peak gegangen und Gregory und Ghiglione hätten ihn nach sechs Stunden Kletterei bestiegen; Daten nennt er nicht. Weg. Das Himalayan Journal 68 (2012, Abbey) schreibt \"reportedly\", der Berg sei 1958 über den Nordgrat bestiegen worden, nachdem man einen hohen Sattel auf 5700 m vom Lhotse Shar Gletscher aus erreicht habe; eine eigene Fußnote dazu gibt es nicht. Der Sattel liegt nach meiner Annahme im Nordgrat nördlich des Gipfels, die Lage ist aus dem Höhengitter geschätzt; die Höhe des Gletscherpunkts (5300 m) ist ebenfalls geschätzt, die Quelle nennt keine. Das Himalayan Journal 68 schreibt zudem, von Norden und Nordwesten werde der Berg selten versucht. Die englische Wikipedia nennt \"North Ridge PD+\" als leichteste Route; ob sie dieselbe Linie meint, steht nirgends. Rang 3 und Frei ja sind meine Einstufung (Träger oberhalb des Basislagers sind nicht genannt). Stufe C, weil fast alles geschätzt ist.",
+   "offen": "Nur der Name und die Besteigung sind belegt, der Weg ist es nicht. Die Himalayan Database (IMJA58301) führt eine britische Expedition unter Alfred Gregory mit Piero Ghiglione, Cyril Levene und Richard Cook, alle am Gipfel, Route \"N Ridge\", höchster Punkt 6165 m, ohne Daten, Lager und Literatur; die Expedition war nach dem AAJ 1959 (Gregory, Ama Dablam) zwei Monate im Oktober und November 1958 in der Everest Region und bestieg nahe dem oberen Imja Tal \"a fine mountain of 20,300 feet\", ohne den Berg zu nennen. Ein italienischer Zeitungstext (L'Europeo), den die Himalayan Database zu Cho Polu (CHOP58301) in Google Übersetzung als Routennotiz wiedergibt, schreibt, Gregory, Ghiglione, Cook und Levene mit Trägern seien zum Island Peak gegangen und Gregory und Ghiglione hätten ihn nach sechs Stunden Kletterei bestiegen; Daten nennt er nicht. Weg. Das Himalayan Journal 68 (2012, Abbey) schreibt \"reportedly\", der Berg sei 1958 über den Nordgrat bestiegen worden, nachdem man einen hohen Sattel auf 5700 m vom Lhotse Shar Gletscher aus erreicht habe; eine eigene Fußnote dazu gibt es nicht. Der Sattel liegt nach meiner Annahme im Nordgrat nördlich des Gipfels, die Lage ist aus dem Höhengitter geschätzt; die Höhe des Gletscherpunkts (5300 m) ist ebenfalls geschätzt, die Quelle nennt keine. Das Himalayan Journal 68 schreibt zudem, von Norden und Nordwesten werde der Berg selten versucht. Die englische Wikipedia nennt \"North Ridge PD+\" als leichteste Route; ob sie dieselbe Linie meint, steht nirgends. Rang 3 und Frei ja sind meine Einstufung (Träger oberhalb des Basislagers sind nicht genannt). Stufe C, weil fast alles geschätzt ist. Name in der Recherche war „Nordgrat über den hohen Sattel auf 5700 m, Briten und Italiener 1958: Weg nur dem Namen nach belegt“.",
    "gesucht": [
     "\"Imja Tse\" OR \"Island Peak\" north ridge route Gregory 1958 ascent Ghiglione Levene Cook",
     "Piero Ghiglione 1958 Nepal Island Peak Imja Tse Gregory expedition ascent",

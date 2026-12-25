@@ -1474,8 +1474,8 @@
    "name": "Nordostwand (De Angeli und Mozzanica)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
-   "jahr_genau": "wahrscheinlich",
+   "jahr": 1890,
+   "jahr_genau": "geschätzt",
    "erstbegeher": "De Angeli und Mozzanica",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1485,7 +1485,7 @@
    "wert_eis": 5,
    "mixed": false,
    "linie_art": "wand",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Chamanna da Tschierva",

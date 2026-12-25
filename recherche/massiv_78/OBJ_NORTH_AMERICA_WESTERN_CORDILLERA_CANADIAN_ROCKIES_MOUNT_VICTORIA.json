@@ -310,7 +310,7 @@
   },
   {
    "id": "ROUTE_MOUNT_VICTORIA_NORTHWEST_RIDGE",
-   "name": "Nordgrat zum Nordgipfel (alter Eintrag Northwest Ridge)",
+   "name": "Nordgrat zum Nordgipfel",
    "art": "ROUTE",
    "wichtig": "B",
    "jahr": 1900,
@@ -477,7 +477,7 @@
     "https://stevensong.com/canadian-rockies/banff/mount-victoria-north-peak/",
     "https://mountainconditions.ca/node/4825"
    ],
-   "offen": "Unter dem Namen Northwest Ridge und dem alten Jahr 1903 keine Quelle gefunden. Eingetragen ist der belegte Grat vom Sattel Victoria-Collier zum Nordgipfel (in den Quellen Nordost- oder Nordgrat), die Zuordnung ist unsicher. Endet am Nordgipfel.",
+   "offen": "Unter dem Namen Northwest Ridge und dem alten Jahr 1903 keine Quelle gefunden. Eingetragen ist der belegte Grat vom Sattel Victoria-Collier zum Nordgipfel (in den Quellen Nordost- oder Nordgrat), die Zuordnung ist unsicher. Endet am Nordgipfel. Name in der Recherche war „Nordgrat zum Nordgipfel (alter Eintrag Northwest Ridge)“.",
    "jahr_genau": "belegt",
    "endet_unter_gipfel": true,
    "verlauf": "gelaende"
@@ -621,11 +621,11 @@
    "name": "Lefroy und Victoria über den Abbot Pass",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1930,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": null,
    "grad_uiaa": null,
    "wert_fels": 2,
@@ -861,7 +861,8 @@
     "https://summitpost.org/mt-victoria-south-summit/climbers-log/150583",
     "https://summitpost.org/south-east-ridge/210293"
    ],
-   "offen": "Die Wegpunkte laufen zuerst vom Lefroy zum Pass runter. Für die Überschreitung 1984 des alten Eintrags keine Quelle gefunden, Jahr und Erstbegeher offen. Belegt ist nur, dass beide Gipfel an einem Tag bestiegen werden. Linie aus Westwand Lefroy und Südostgrat Victoria zusammengesetzt, geschätzt."
+   "offen": "Die Wegpunkte laufen zuerst vom Lefroy zum Pass runter. Für die Überschreitung 1984 des alten Eintrags keine Quelle gefunden, Jahr und Erstbegeher offen. Belegt ist nur, dass beide Gipfel an einem Tag bestiegen werden. Linie aus Westwand Lefroy und Südostgrat Victoria zusammengesetzt, geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_VICTORIA_UEBERSCHREITUNG",
@@ -1104,11 +1105,11 @@
    "name": "Südwestwand über die Huber Ledges",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1907,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "II",
    "grad_uiaa": null,
    "wert_fels": 2,
@@ -1247,7 +1248,8 @@
     "https://summitpost.org/southwest-face-ii/323870",
     "https://Summitpost.Org/northeast-face-ii/climbers-log/322159/d-58015"
    ],
-   "offen": "Jahr und Erstbegeher nicht gefunden. Linie geschätzt."
+   "offen": "Jahr und Erstbegeher nicht gefunden. Linie geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_VICTORIA_LEICHTESTER_WEG",

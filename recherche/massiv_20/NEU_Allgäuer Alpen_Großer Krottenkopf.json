@@ -268,7 +268,7 @@
    "name": "Nordgrat",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1855,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -424,14 +424,15 @@
    "gesucht": [
     "Großer Krottenkopf Nordgrat Hermannskarscharte III Stellen Beschreibung hikr"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_GROSSER_KROTTENKOPF_NORDOSTRINNE",
    "name": "Rinne der Nordostwand",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1855,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -506,14 +507,15 @@
    "gesucht": [
     "Großer Krottenkopf Allgäuer Alpen Erstbesteigung Normalweg Kemptner Hütte Nordwand Route"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_GROSSER_KROTTENKOPF_NORDOSTWAND",
    "name": "Nordostwand",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1875,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -588,14 +590,15 @@
    "gesucht": [
     "Großer Krottenkopf Allgäuer Alpen Erstbesteigung Normalweg Kemptner Hütte Nordwand Route"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_GROSSER_KROTTENKOPF_OSTWAND",
    "name": "Ostwand",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1940,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -670,14 +673,15 @@
    "gesucht": [
     "Großer Krottenkopf Allgäuer Alpen Erstbesteigung Normalweg Kemptner Hütte Nordwand Route"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_GROSSER_KROTTENKOPF_WESTWAND",
    "name": "Westwand",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1940,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -752,14 +756,15 @@
    "gesucht": [
     "Großer Krottenkopf Allgäuer Alpen Erstbesteigung Normalweg Kemptner Hütte Nordwand Route"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_GROSSER_KROTTENKOPF_SUEDWESTWAND",
    "name": "Südwestflanke",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1875,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -834,7 +839,8 @@
    "gesucht": [
     "Großer Krottenkopf Allgäuer Alpen Erstbesteigung Normalweg Kemptner Hütte Nordwand Route"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_orte": "Baujahr der Kemptner Hütte 1891 laut hoehenrausch.de.",

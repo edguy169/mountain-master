@@ -184,7 +184,7 @@
    "name": "Leichtester Weg: Treppenweg der Hinterseite",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1618,
    "erstbegeher": "Touristenweg",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -259,14 +259,15 @@
    "gesucht": [
     "Seite geöffnet https://touch.travel.qunar.com/poi/718966 (Hinterseite)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_LOTUS_PEAK_ABSTIEG",
    "name": "Abstieg über die Hinterseite",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1618,
    "erstbegeher": "Üblicher Rückweg",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -342,7 +343,8 @@
    "gesucht": [
     "Seite geöffnet https://touch.travel.qunar.com/poi/718966 (Abstieg hinten)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

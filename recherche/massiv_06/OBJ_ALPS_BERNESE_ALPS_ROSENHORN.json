@@ -354,7 +354,7 @@
    "name": "Rosenhorn und Mittelhorn über das Mitteljoch (von der Dossenhütte)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1871,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -576,8 +576,8 @@
     "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/rosenhorn-1529/archive/",
     "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rosenhorn-1529/alpinism/from-the-dossenhuette-191"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ROSENHORN_GLECKSTEIN_ROSENEGG",
@@ -1089,7 +1089,7 @@
    "name": "Leichtester Weg (Normalweg über die Dossenhütte)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1844,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1340,8 +1340,8 @@
     "Treffer https://en.wikipedia.org/wiki/Wetterhorn",
     "Treffer https://www.plattformj.ch/artikel/208390/"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "jahr_genau": "geschätzt",
    "gleich_wie": "ROUTE_ROSENHORN_NORMAL_ROUTE_FROM_ROSENLAUI_DOSSENH_TTE"
   },
   {
@@ -1349,7 +1349,7 @@
    "name": "Üblicher Abstieg (Normalweg zurück zur Dossenhütte)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1844,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1600,8 +1600,8 @@
     "Treffer https://en.wikipedia.org/wiki/Wetterhorn",
     "Treffer https://www.plattformj.ch/artikel/208390/"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "jahr_genau": "geschätzt",
    "gleich_wie": "MM_NEU_ROSENHORN_LEICHTESTER_WEG"
   }
  ]

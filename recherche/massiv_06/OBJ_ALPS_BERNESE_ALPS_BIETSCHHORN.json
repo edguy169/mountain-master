@@ -962,7 +962,7 @@
    "name": "Südwand, Route Tissières und de Rham",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1945,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1095,15 +1095,15 @@
     "Abruf https://www.summitpost.org/bietschhorn/153306",
     "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1897_files/AJ%201897%20Vol%2018%20474-478%20Farrar%20Bietschhorn.pdf"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_BIETSCHHORN_SOUTH_RIDGE",
    "name": "Südgrat (Grat zwischen Thieregghorn und Bietschhorn)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1884,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1275,8 +1275,8 @@
     "Abruf https://www.summitpost.org/bietschhorn/153306",
     "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/178/archive/"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich",
+   "vor_1963": true,
+   "jahr_genau": "geschätzt",
    "gleich_wie": "ROUTE_BIETSCHHORN_SOUTHEAST_RIDGE"
   },
   {
@@ -1284,7 +1284,7 @@
    "name": "Südwestpfeiler",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1884,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1417,15 +1417,15 @@
     "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1930_files/AJ42%201930%20236-241%20Lauper%20Bietschhorn.pdf",
     "Treffer https://www.ukclimbing.com/logbook/crag.php?id=19488"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_BIETSCHHORN_NORTH_FACE",
    "name": "Nordwand über dem Nestgletscher",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1867,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1551,8 +1551,8 @@
     "Abruf https://mail.alpinejournal.org.uk/Contents/Contents_1937_files/AJ49%20268-270%20Expeditions.pdf",
     "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/178/archive/"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_BIETSCHHORN_SOUTH_FACE_WILDNIS_2004",

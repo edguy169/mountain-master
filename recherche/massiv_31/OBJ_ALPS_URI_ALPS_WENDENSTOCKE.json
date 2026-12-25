@@ -89,10 +89,10 @@
  "routen": [
   {
    "id": "MM_NEU_WENDENSTOCKE_LEICHTESTER_WEG",
-   "name": "Leichtester Weg auf den Gross Wendenstock von Norden (Verlauf angenommen)",
+   "name": "Leichtester Weg auf den Gross Wendenstock von Norden",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1959,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -187,20 +187,21 @@
     "https://www.sac-cas.ch/de/die-alpen/les-wendenstoecke-12719/",
     "https://www.thecrag.com/es/escalar/switzerland/alpen/berner-oberland/area/2418625056/guide"
    ],
-   "offen": "Keine Quelle nennt den Verlauf. Vollständig geschätzt: die Wände zeigen nach Süden, die Rückseite ist flacher.",
+   "offen": "Keine Quelle nennt den Verlauf. Vollständig geschätzt: die Wände zeigen nach Süden, die Rückseite ist flacher. Name in der Recherche war „Leichtester Weg auf den Gross Wendenstock von Norden (Verlauf angenommen)“.",
    "gesucht": [
     "Gross Wendenstock 3042 Normalweg Nordseite Wendengletscher Besteigung Route Gipfel",
     "Gross Wendenstock 3042 hikr Besteigung Normalroute Grassen Biwak Tourenbericht",
     "Grosser Wendenstock Skitour Gipfel Aufstieg Wendengletscher Couloir"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_WENDENSTOCKE_ABSTIEG",
    "name": "Abstieg von den Wandrouten (Abseilen) und zu Fuß zur Wendenalp",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1959,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -301,8 +302,9 @@
     "Gross Wendenstock 3042 hikr Besteigung Normalroute Grassen Biwak Tourenbericht",
     "Grosser Wendenstock Skitour Gipfel Aufstieg Wendengletscher Couloir"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_WENDENSTOCKE_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_WENDENSTOCKE_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_WENDENSTOCKE_TALLISTOCK_SOUTH_WALL_NIEDERMANNOHNGEMACH",
@@ -4228,7 +4230,7 @@
    "name": "Rockmantic",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1990,
    "erstbegeher": "Claude und Yves Remy",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -4325,14 +4327,15 @@
    "offen": "Keine Quelle nennt den Verlauf. Jahr nicht genannt, sicher nach 1980. Abschnitte und Wegpunkte geschätzt.",
    "gesucht": [],
    "vor_1963": false,
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_WENDENSTOCKE_VIRUS",
    "name": "Virus",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1992,
    "erstbegeher": "Claude und Yves Remy",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -4429,7 +4432,8 @@
    "offen": "Keine Quelle nennt den Verlauf. Jahr nicht genannt, sicher nach 1980. Abschnitte nur aus Grad und Wandbild geschätzt.",
    "gesucht": [],
    "vor_1963": false,
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_WENDENSTOCKE_SPASSPARTOUT",

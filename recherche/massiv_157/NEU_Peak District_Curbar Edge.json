@@ -668,7 +668,7 @@
    "name": "Beech Gully",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1922,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -727,14 +727,15 @@
    "gesucht": [
     "Seite geöffnet https://en.wikipedia.org/wiki/Curbar_Edge Beech Gully"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CURBAR_CAMPION_GROOVE",
    "name": "Campion Groove",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1926,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -793,7 +794,8 @@
    "gesucht": [
     "Seite geöffnet https://en.wikipedia.org/wiki/Curbar_Edge Campion Groove"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CURBAR_PMC1",
@@ -870,7 +872,7 @@
    "name": "Leichtester Weg (zu Fuß von Curbar Gap)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1948,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -928,14 +930,15 @@
    ],
    "offen": "Verlauf geschätzt.",
    "gesucht": [],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CURBAR_ABSTIEG",
    "name": "Abstieg zu Fuß nach Curbar Gap",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1948,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -993,8 +996,9 @@
    ],
    "offen": "Gleiche Linie wie der leichteste Weg.",
    "gesucht": [],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_CURBAR_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_CURBAR_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

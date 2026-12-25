@@ -729,7 +729,7 @@
    "name": "Leichtester Weg: Südostseite (Route von 1955)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1955,
    "erstbegeher": "Siehe Route von 1955",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -851,15 +851,16 @@
    "gesucht": [
     "Seite geöffnet https://explorersweb.com/forgotten-7000ers-yangra-kangri/ (Besteigungen seit 1955)"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_YANGRA_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_YANGRA_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_YANGRA_ABSTIEG",
    "name": "Abstieg über Südostwand und Gletscher",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1955,
    "erstbegeher": "Lambert und Kogan 1955",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -966,7 +967,8 @@
    "gesucht": [
     "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN155301/1955 (Lager)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   }
  ]
 }

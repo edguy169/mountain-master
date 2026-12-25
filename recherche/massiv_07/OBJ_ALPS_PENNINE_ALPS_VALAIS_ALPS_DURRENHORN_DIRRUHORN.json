@@ -346,7 +346,7 @@
    "name": "Leichtester Weg: Firncouloir zum Dirrujoch, dann Felsen zum Gipfel",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1879,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -475,15 +475,16 @@
     "Abruf https://bielefeldt.de/nadelgrate.htm",
     "Abruf https://www.summitpost.org/show/mountain_link.pl/mountain_id/26"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_DURRENHORN_DIRRUHORN_DIRRUJOCH_COULOIR"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_DURRENHORN_DIRRUHORN_DIRRUJOCH_COULOIR",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_DURRENHORN_DIRRUHORN_ABSTIEG",
    "name": "Üblicher Abstieg: über das Dirrujoch und das Firncouloir zur Bordierhütte",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1879,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -612,8 +613,9 @@
     "Abruf https://bielefeldt.de/nadelgrate.htm",
     "Abruf https://www.summitpost.org/show/mountain_link.pl/mountain_id/26"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_DURRENHORN_DIRRUHORN_DIRRUJOCH_COULOIR"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_DURRENHORN_DIRRUHORN_DIRRUJOCH_COULOIR",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

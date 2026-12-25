@@ -2169,7 +2169,7 @@
    "name": "Kurzer Abstieg durch den Stopselzieher",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1879,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2317,9 +2317,10 @@
     "Zugspitze Erstbesteigung 1820 Naus Reintal Höllental Route 1876 Jubiläumsgrat 1897 Stopselzieher Münchner Haus Geschichte",
     "Zugspitze Nordwand Klettern Eisenzeit Orinoco Flow Erstbegehung Nordwand Durchsteigung Geschichte Route Länge"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "verlauf": "gelaende",
-   "gleich_wie": "ROUTE_ZUGSPITZE_STOPSELZIEHER"
+   "gleich_wie": "ROUTE_ZUGSPITZE_STOPSELZIEHER",
+   "jahr_genau": "wahrscheinlich"
   }
  ]
 }

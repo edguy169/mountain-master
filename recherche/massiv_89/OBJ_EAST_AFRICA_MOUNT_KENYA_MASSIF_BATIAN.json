@@ -1687,7 +1687,7 @@
    "name": "East Gate",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1978,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1811,14 +1811,15 @@
     "thecrag East Gate route Nelion Mount Kenya description chimney ledges",
     "\"East Gate\" Nelion 1970s Allan Howell new route Mount Kenya east side climb report"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_BATIAN_EASTERN_GROOVE",
    "name": "Eastern Groove",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1978,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1942,7 +1943,8 @@
     "\"Eastern Groove\" Mount Kenya first ascent climbers groove east face Nelion",
     "thecrag Mount Kenya Nelion east face routes groove corner topo description"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_BATIAN_EAST_FACE",
@@ -2489,7 +2491,7 @@
    "name": "Abstieg über den Nelion",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1929,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2663,7 +2665,8 @@
    "gesucht": [
     "Nelion normal route trip report pitch count rabbit hole One O'Clock gully Baillie's bivouac Gates of Mist"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_BATIAN_MACKINDERS",

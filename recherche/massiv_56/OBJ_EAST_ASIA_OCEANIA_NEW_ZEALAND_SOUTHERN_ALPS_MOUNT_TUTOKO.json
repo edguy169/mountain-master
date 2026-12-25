@@ -301,7 +301,7 @@
    "name": "South East Ridge and Snowface (Winter)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1972,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -397,7 +397,8 @@
    ],
    "offen": "Erste Winterbegehung ohne Namen und Jahr.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_TUTOKO_AGE_GLACIER_FACE",
@@ -868,7 +869,7 @@
    "name": "West Face (McKinnon)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1971,
    "erstbegeher": "Guy McKinnon",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -992,14 +993,15 @@
    "gesucht": [
     "Seite geöffnet: https://climbnz.org.nz/nz/si/darrans/darran-mountains/mt-tutoko (West Face)",
     "Mount Tutoko climbnz North-West Ridge South East Ridge Donne Face first ascent route description"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_TUTOKO_WEST_FACE_TO_NW_RIDGE",
    "name": "West Face to North West Ridge",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1972,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1118,7 +1120,8 @@
    ],
    "offen": "Ohne Jahr und Namen. 18 Stunden bis zur Straße zurück.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_TUTOKO_LEICHTESTER_WEG",

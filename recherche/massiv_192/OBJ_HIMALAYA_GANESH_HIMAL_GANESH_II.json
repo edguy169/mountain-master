@@ -625,7 +625,7 @@
    "name": "Leichtester Weg: Nordseite (Route von 1981)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1981,
    "erstbegeher": "Siehe Route von 1981",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -747,15 +747,16 @@
    "gesucht": [
     "Seite geöffnet https://himalayanclub.org/hj/42/6/ganesh-himal/ (Zugang)"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_GANESH_II_NORTH_RIDGE_1981"
+   "vor_1963": false,
+   "gleich_wie": "MM_NEU_GANESH_II_NORTH_RIDGE_1981",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_GANESH_II_ABSTIEG",
    "name": "Abstieg über die Nordseite",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1981,
    "erstbegeher": "Warth und Sherpas",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -862,7 +863,8 @@
    "gesucht": [
     "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN281302/1981 (Rückweg)"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

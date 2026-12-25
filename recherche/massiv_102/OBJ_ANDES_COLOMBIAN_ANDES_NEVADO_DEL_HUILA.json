@@ -201,9 +201,9 @@
    "name": "Normalweg zum Pico Norte",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1944,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -325,7 +325,8 @@
     "Nevado del Huila ascenso cumbre norte ruta normal escalada",
     "Colombia Nevado del Huila first ascent climbing route glacier American Alpine Journal",
     "Nevado del Huila rutas pico norte pico central pico sur ascenso normal"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_NEVADO_DEL_HUILA_SOUTH_SUMMIT_ROUTE",
@@ -442,12 +443,12 @@
    "name": "Westwand des Pico Norte (polnische Route)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1980,
    "erstbegeher": [
     "Nowacki",
     "Olszewski"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "UIAA III, etwa 1000 m",
@@ -544,21 +545,22 @@
    "gesucht": [
     "Colombia Nevado del Huila first ascent climbing route glacier American Alpine Journal",
     "Nevado del Huila rutas pico norte pico central pico sur ascenso normal"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_NEVADO_DEL_HUILA_ACHICUE",
    "name": "Achicué (Südostseite zum Pico Sur)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1969,
    "erstbegeher": [
     "Alejandro Sánchez",
     "Carlos Higuera",
     "David Martínez",
     "José Cano"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "AD, 60 Grad",
@@ -657,7 +659,8 @@
     "Colombia Nevado del Huila first ascent climbing route glacier American Alpine Journal",
     "Nevado del Huila rutas pico norte pico central pico sur ascenso normal"
    ],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_NEVADO_DEL_HUILA_LA_CRESTA",
@@ -696,14 +699,14 @@
    "name": "Überschreitung aller vier Gipfel von Nord nach Süd",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1969,
    "erstbegeher": [
     "Alex Torres",
     "Luis Silva",
     "Thomas Palmer",
     "Timothée Callec"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -826,7 +829,8 @@
     "Nevado del Huila pico central cumbre sur primera ascensión ruta",
     "Colombia Nevado del Huila first ascent climbing route glacier American Alpine Journal"
    ],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_NEVADO_DEL_HUILA_LEICHTESTER_WEG",
@@ -965,9 +969,9 @@
    "name": "Abstieg über die Westhänge",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1944,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -1088,7 +1092,8 @@
    "gesucht": [
     "Nevado del Huila ascenso cumbre norte ruta normal escalada",
     "Nevado del Huila rutas pico norte pico central pico sur ascenso normal"
-   ]
+   ],
+   "jahr_genau": "belegt"
   }
  ]
 }

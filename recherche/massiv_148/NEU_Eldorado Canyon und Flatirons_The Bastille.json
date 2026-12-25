@@ -380,7 +380,7 @@
    "name": "The Bastille Crack",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1954,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -525,15 +525,16 @@
    "gesucht": [
     "Bastille Crack pitch by pitch description 350 feet Eldorado descent gully"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_BASTILLE_BASTILLE_CRACK"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_BASTILLE_BASTILLE_CRACK",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_BASTILLE_ABSTIEG",
    "name": "Abstieg nach Südosten und über den Pfad",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1954,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -631,8 +632,9 @@
    "gesucht": [
     "Bastille Crack pitch by pitch description 350 feet Eldorado descent gully"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_orte": "",

@@ -234,9 +234,9 @@
    "name": "East End / EEOR Route",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1898,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": 3,
    "frei_bis_1962": true,
    "grad_original": "Kraxelei ohne Seil",
@@ -384,16 +384,17 @@
     "East End of Rundle first ascent history EEOR summit name who climbed first"
    ],
    "offen": "Endet auf dem Ostgipfel des Rundle, nicht auf dem höchsten Punkt. Jahr und Erstbegeher nicht gefunden. Linie nach OpenStreetMap",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOUNT_RUNDLE_RUNDLE_TRAVERSE",
    "name": "Rundle Traverse",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1971,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": 3,
    "frei_bis_1962": true,
    "grad_original": "III, 5.5",
@@ -633,7 +634,8 @@
     "Mount Rundle Traverse 5.5 peak VII headwall rappel route description mountainproject",
     "first complete traverse of Mount Rundle all eleven peaks year climbers"
    ],
-   "offen": "Elf Gipfel von Ost nach West, geht mehrmals runter und wieder hoch. Jahr und erste Begeher nicht gefunden. Linie nach OpenStreetMap"
+   "offen": "Elf Gipfel von Ost nach West, geht mehrmals runter und wieder hoch. Jahr und erste Begeher nicht gefunden. Linie nach OpenStreetMap",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_RUNDLE_REPROBATE",

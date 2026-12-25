@@ -396,7 +396,7 @@
    "name": "Ostrippe des Hauptgipfels von der Dammahütte",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1874,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -509,14 +509,15 @@
    "gesucht": [
     "Dammastock Ostrippe Dammahütte Kletterroute Beschreibung Seillängen Topo"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_DAMMASTOCK_NORDGRAT",
    "name": "Nordgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1874,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -596,7 +597,8 @@
    ],
    "offen": "Nur der Name ist belegt. Grad WS aus dem SAC-Archiv, Zustieg und Verlauf vollständig geschätzt.",
    "gesucht": [],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_orte": "Baujahr der Dammahütte steht in keiner gelesenen Quelle.",

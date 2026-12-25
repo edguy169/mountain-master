@@ -41,47 +41,51 @@
   },
   {
    "art": "lager",
-   "name": "Lager I auf dem Westpfeiler (8.500 Fuß, Lage aus dem Gitter)",
+   "name": "Lager I auf dem Westpfeiler (8.500 Fuß)",
    "lat": 63.627,
    "lon": -147.286,
    "z": 2591,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1976/PDF/AAJ_1976_20_2_295.pdf"
+   "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1976/PDF/AAJ_1976_20_2_295.pdf",
+   "offen": "Name war „Lager I auf dem Westpfeiler (8.500 Fuß, Lage aus dem Gitter)“."
   },
   {
    "art": "lager",
-   "name": "Lager II in der geschützten Mulde (10.200 Fuß, Lage aus dem Gitter)",
+   "name": "Lager II in der geschützten Mulde (10.200 Fuß)",
    "lat": 63.622,
    "lon": -147.271,
    "z": 3109,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1976/PDF/AAJ_1976_20_2_295.pdf"
+   "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1976/PDF/AAJ_1976_20_2_295.pdf",
+   "offen": "Name war „Lager II in der geschützten Mulde (10.200 Fuß, Lage aus dem Gitter)“."
   },
   {
    "art": "lager",
-   "name": "Basislager auf dem Yanert-Gletscher (6.400 Fuß, Lage aus dem Gitter)",
+   "name": "Basislager auf dem Yanert-Gletscher (6.400 Fuß)",
    "lat": 63.6255,
    "lon": -147.307,
    "z": 1951,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1976/PDF/AAJ_1976_20_2_295.pdf"
+   "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1976/PDF/AAJ_1976_20_2_295.pdf",
+   "offen": "Name war „Basislager auf dem Yanert-Gletscher (6.400 Fuß, Lage aus dem Gitter)“."
   },
   {
    "art": "lager",
-   "name": "Lager auf 9.000 Fuß über dem Eisbruch (Lage aus dem Gitter)",
+   "name": "Lager auf 9.000 Fuß über dem Eisbruch",
    "lat": 63.6295,
    "lon": -147.274,
    "z": 2743,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://www.tokairservice.com/eastern-alaska-range/mount-deborah"
+   "quelle": "https://www.tokairservice.com/eastern-alaska-range/mount-deborah",
+   "offen": "Name war „Lager auf 9.000 Fuß über dem Eisbruch (Lage aus dem Gitter)“."
   }
  ],
  "bemerkung_orte": "Gipfel nach Wikipedia (63 38 15 N, 147 14 14 W), Höhe 3.761 m, das Höhengitter zeigt 3.719 m. Der Sattel zum Hess steht im AAJ mit 9.400 Fuß, das Gitter zeigt 2.809 m. Zwischenpunkte sind aus dem Höhengitter berechnet, deshalb geschätzt.",
@@ -350,7 +354,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Lager auf 9.000 Fuß über dem Eisbruch (Lage aus dem Gitter)",
+     "name": "Lager auf 9.000 Fuß über dem Eisbruch",
      "lat": 63.6295,
      "lon": -147.274,
      "z": 2743,
@@ -807,7 +811,7 @@
    "name": "Westwand, heutiger Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1981,
    "erstbegeher": "Erstbegeher nicht gefunden, Bericht im AAJ 1982 nach Tok Air Service",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -826,7 +830,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Lager auf 9.000 Fuß über dem Eisbruch (Lage aus dem Gitter)",
+     "name": "Lager auf 9.000 Fuß über dem Eisbruch",
      "lat": 63.6295,
      "lon": -147.274,
      "z": 2743,
@@ -953,7 +957,8 @@
     "Abruf https://publications.americanalpineclub.org/articles/12195503900",
     "Mount Deborah second ascent 1975 1976 Alaska second ascent of Mount Deborah AAJ"
    ],
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_DEBORAH_WEST_BUTTRESS_SOUTH_RIDGE",
@@ -972,21 +977,21 @@
    "linie_art": "pfeiler",
    "wegpunkte": [
     {
-     "name": "Basislager auf dem Yanert-Gletscher (6.400 Fuß, Lage aus dem Gitter)",
+     "name": "Basislager auf dem Yanert-Gletscher (6.400 Fuß)",
      "lat": 63.6255,
      "lon": -147.307,
      "z": 1951,
      "genau": "geschätzt"
     },
     {
-     "name": "Lager I auf dem Westpfeiler (8.500 Fuß, Lage aus dem Gitter)",
+     "name": "Lager I auf dem Westpfeiler (8.500 Fuß)",
      "lat": 63.627,
      "lon": -147.286,
      "z": 2591,
      "genau": "geschätzt"
     },
     {
-     "name": "Lager II in der geschützten Mulde (10.200 Fuß, Lage aus dem Gitter)",
+     "name": "Lager II in der geschützten Mulde (10.200 Fuß)",
      "lat": 63.622,
      "lon": -147.271,
      "z": 3109,
@@ -1251,7 +1256,7 @@
    "name": "Leichtester Weg, Westwand",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1981,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1270,7 +1275,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Lager auf 9.000 Fuß über dem Eisbruch (Lage aus dem Gitter)",
+     "name": "Lager auf 9.000 Fuß über dem Eisbruch",
      "lat": 63.6295,
      "lon": -147.274,
      "z": 2743,
@@ -1394,14 +1399,15 @@
     "Treffer https://en.wikipedia.org/wiki/Mount_Deborah"
    ],
    "vor_1963": false,
-   "gleich_wie": "MM_NEU_MOUNT_DEBORAH_WEST_FACE"
+   "gleich_wie": "MM_NEU_MOUNT_DEBORAH_WEST_FACE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_DEBORAH_ABSTIEG",
    "name": "Üblicher Abstieg, Westwand in Gegenrichtung mit rund 20 Abseilstellen",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1981,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1420,7 +1426,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Lager auf 9.000 Fuß über dem Eisbruch (Lage aus dem Gitter)",
+     "name": "Lager auf 9.000 Fuß über dem Eisbruch",
      "lat": 63.6295,
      "lon": -147.274,
      "z": 2743,
@@ -1544,7 +1550,8 @@
     "Abruf https://americanalpineclub.org/publications/aaj/deborahs-north-face/"
    ],
    "vor_1963": false,
-   "gleich_wie": "MM_NEU_MOUNT_DEBORAH_WEST_FACE"
+   "gleich_wie": "MM_NEU_MOUNT_DEBORAH_WEST_FACE",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

@@ -197,9 +197,9 @@
    "name": "Nordgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": "unbekannt",
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "etwa II",
@@ -277,7 +277,8 @@
     "Nevado de Colima climbing route La Joya Picacho north ridge",
     "Seite geöffnet: https://summitpost.org/nevado-de-colima-zapotepetl/climbers-log/151282 (North Ridge gesucht)",
     "Seite geöffnet: https://summitpost.org/ruta-normal-normal-route/157168 (keine Nordroute beschrieben)"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_COLIMA_OSTGRAT",

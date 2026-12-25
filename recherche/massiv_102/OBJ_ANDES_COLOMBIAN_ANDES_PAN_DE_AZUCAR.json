@@ -190,9 +190,9 @@
    "name": "Von Norden über den Paso de Bellavista",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1963,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -314,7 +314,8 @@
     "Pan de Azúcar Cocuy ruta ascenso cumbre glaciar Púlpito del Diablo",
     "Pan de Azucar Sierra Nevada del Cocuy first ascent east face route climbing",
     "Pan de Azúcar El Cocuy ruta normal Hotelito glaciar cumbre pared este vía"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PAN_DE_AZUCAR_PARA_QUE_TE_ENAMORES",
@@ -653,9 +654,9 @@
    "name": "Abstieg nach Westen",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1938,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -776,7 +777,8 @@
     "Pan de Azúcar El Cocuy ruta normal Hotelito glaciar cumbre pared este vía",
     "Pan de Azúcar Cocuy ruta ascenso cumbre glaciar Púlpito del Diablo",
     "Pan de Azucar Sierra Nevada del Cocuy first ascent east face route climbing"
-   ]
+   ],
+   "jahr_genau": "wahrscheinlich"
   }
  ]
 }

@@ -464,7 +464,7 @@
    "name": "Westwand, Petit Lumignon",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2003,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -544,14 +544,15 @@
     "Abruf https://en.wikipedia.org/wiki/Dent_d'Herens",
     "Abruf https://www.planetmountain.com/en/news/alpinism/francois-cazzanelli-giuseppe-vidoni-establish-l-esprit-des-murailles-grandes-murailles.html"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_DENT_D_HERENS_WEST_FACE_AMMAZZA_GEKO_2005",
    "name": "Westwand, Ammazza Geko",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2005,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -631,14 +632,15 @@
     "Abruf https://en.wikipedia.org/wiki/Dent_d'Herens",
     "Abruf https://www.planetmountain.com/en/news/alpinism/francois-cazzanelli-giuseppe-vidoni-establish-l-esprit-des-murailles-grandes-murailles.html"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_DENT_D_HERENS_NORTHEAST_BUTTRESS_BON_NOEL_2014",
    "name": "Nordostpfeiler, Bon Noel",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2014,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -718,7 +720,8 @@
     "Abruf https://en.wikipedia.org/wiki/Dent_d'Herens",
     "Abruf https://www.planetmountain.com/en/news/alpinism/francois-cazzanelli-giuseppe-vidoni-establish-l-esprit-des-murailles-grandes-murailles.html"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_DENT_D_HERENS_LEICHTESTER_WEG",
@@ -863,7 +866,7 @@
    "name": "Üblicher Abstieg: Westgrat zum Rifugio Aosta",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1873,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1013,8 +1016,9 @@
     "Abruf https://www.bergwelten.com/t/b/44181",
     "Abruf https://en.wikipedia.org/wiki/Dent_d'Herens"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_DENT_D_HERENS_WEST_RIDGE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_DENT_D_HERENS_WEST_RIDGE",
+   "jahr_genau": "belegt"
   }
  ]
 }

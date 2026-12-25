@@ -56,9 +56,9 @@
    "name": "Normalweg über den Südostgrat",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1912,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "I, F",
@@ -203,7 +203,8 @@
     "Illiniza Norte normal route Paso de la Muerte first ascent 1912 Nicolás Martínez; Illiniza Sur first ascent 1880 Carrel",
     "Seite geöffnet https://www.summitpost.org/illiniza-norte-iliniza-norte/151055 Southeast Ridge",
     "Illiniza Norte ridge traverse alternate route La Canaleta southeast ridge climbing variants"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ILLINIZA_NORTE_ERSTBESTEIGUNG_1912",
@@ -244,9 +245,9 @@
    "name": "Nordwand zur Nordostschulter",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1974,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "I, F",
@@ -366,7 +367,8 @@
    "gesucht": [
     "Illiniza Norte normal route Paso de la Muerte first ascent 1912 Nicolás Martínez; Illiniza Sur first ascent 1880 Carrel",
     "Seite geöffnet https://www.summitpost.org/illiniza-norte-iliniza-norte/151055 North Face"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_ILLINIZA_NORTE_RIDGE_TRAVERSE_ALTERNATE_SUMMIT_ROUTE",
@@ -404,9 +406,9 @@
    "name": "Leichtester Weg (Südostgrat)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1912,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "I, F",
@@ -551,16 +553,17 @@
     "Illiniza Norte normal route Paso de la Muerte first ascent 1912 Nicolás Martínez; Illiniza Sur first ascent 1880 Carrel",
     "Seite geöffnet https://www.summitpost.org/illiniza-norte-iliniza-norte/151055 normal route"
    ],
-   "gleich_wie": "ROUTE_ILLINIZA_NORTE_HISTORIC_NORMAL_ROUTE"
+   "gleich_wie": "ROUTE_ILLINIZA_NORTE_HISTORIC_NORMAL_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ILLINIZA_NORTE_ABSTIEG",
    "name": "Abstieg über die Nordseite",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1974,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "I",
@@ -679,7 +682,8 @@
    "offen": "Empfohlen, wenn der Grat schlecht ist.",
    "gesucht": [
     "Seite geöffnet https://www.summitpost.org/illiniza-norte-iliniza-norte/151055 descent"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   }
  ]
 }

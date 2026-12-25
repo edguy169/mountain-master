@@ -1034,9 +1034,9 @@
    "name": "Leichtester Weg: oben herum zum Rand",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1962,
    "erstbegeher": "unbekannt",
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Wanderung",
@@ -1112,16 +1112,17 @@
     "Seite geöffnet: https://www.mountainproject.com/area/105745310/the-painted-wall (rim)",
     "Seite geöffnet: https://www.nps.gov/places/overlook_paintedwall.htm (Overlook)"
    ],
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PAINTED_ABSTIEG",
    "name": "Abstieg: oben zu Fuß zurück",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1962,
    "erstbegeher": "unbekannt",
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Wanderung",
@@ -1198,7 +1199,8 @@
     "Painted Wall descent North Rim walk back"
    ],
    "verlauf": "gelaende",
-   "gleich_wie": "MM_NEU_PAINTED_LEICHTESTER_WEG"
+   "gleich_wie": "MM_NEU_PAINTED_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

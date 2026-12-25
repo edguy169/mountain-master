@@ -158,7 +158,7 @@
    "name": "Spirito Libero (Nordseite zum Nordgipfel)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 2010,
    "erstbegeher": "Erstbegeher nicht genannt; Wiederholungen Iñaki Coussirat, Cristóbal und Juan Señoret 2015 (Aufstieg), Seán Villanueva O'Driscoll 2024 (Abstieg)",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -226,8 +226,8 @@
     "Abruf https://publications.americanalpineclub.org/articles/13201216892"
    ],
    "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Die Quellen nennen kein Jahr und keine Erstbegeher. Die Route führt von Norden zum Nordgipfel, der etwas niedriger ist als der Südgipfel, der Eintrag endet deshalb unter dem Gipfel. Der Ausgangspunkt liegt an der Scharte unter der Peineta. Die Haken Angabe und die Höhen sind angesetzt.  Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
-   "vor_1963": null,
-   "jahr_genau": null,
+   "vor_1963": false,
+   "jahr_genau": "geschätzt",
    "endet_unter_gipfel": true
   },
   {
@@ -675,7 +675,7 @@
   },
   {
    "id": "ROUTE_TORRES_DEL_PAINE_NORTH_TOWER_SOUTH_FACE_RIDGE_LINES",
-   "name": "South Face und Ridge Lines (alter Eintrag, nicht belegt)",
+   "name": "South Face und Ridge Lines",
    "art": "ATTEMPT",
    "wichtig": "C",
    "jahr": null,
@@ -740,14 +740,14 @@
     "Torre Norte del Paine Maury the Jewish Tapeworm south summit",
     "Abruf https://pataclimb.com/knowledge/mm_en.html"
    ],
-   "offen": "Nur der Name ist belegt. Eine Route mit diesem Namen fand sich in keiner gelesenen Quelle. Die Monzino folgt dem Südgrat und ist als eigener Eintrag aufgeführt. Der Eintrag zeigt nur angesetzte Höhen. Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "offen": "Nur der Name ist belegt. Eine Route mit diesem Namen fand sich in keiner gelesenen Quelle. Die Monzino folgt dem Südgrat und ist als eigener Eintrag aufgeführt. Der Eintrag zeigt nur angesetzte Höhen. Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht. Name in der Recherche war „South Face und Ridge Lines (alter Eintrag, nicht belegt)“.",
    "vor_1963": null,
    "jahr_genau": null,
    "endet_unter_gipfel": true
   },
   {
    "id": "ROUTE_TORRE_NORTE_DEL_PAINE_SOUTH_FACE",
-   "name": "South Face (alter Eintrag, nicht belegt)",
+   "name": "South Face",
    "art": "ATTEMPT",
    "wichtig": "C",
    "jahr": null,
@@ -812,7 +812,7 @@
     "Torre Norte del Paine Maury the Jewish Tapeworm south summit",
     "Abruf https://pataclimb.com/knowledge/mm_en.html"
    ],
-   "offen": "Nur der Name ist belegt. Eine Südwandroute am Turm fand sich in keiner gelesenen Quelle. Der Eintrag zeigt nur angesetzte Höhen. Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "offen": "Nur der Name ist belegt. Eine Südwandroute am Turm fand sich in keiner gelesenen Quelle. Der Eintrag zeigt nur angesetzte Höhen. Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht. Name in der Recherche war „South Face (alter Eintrag, nicht belegt)“.",
    "vor_1963": null,
    "jahr_genau": null,
    "endet_unter_gipfel": true

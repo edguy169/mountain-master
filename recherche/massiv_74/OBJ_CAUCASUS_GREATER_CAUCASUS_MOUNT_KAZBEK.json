@@ -745,9 +745,9 @@
    "name": "Überschreitung von Nord nach Süd",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1878,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": null,
@@ -938,7 +938,8 @@
     "траверс Казбека первопрохождение Майли-хох Казбек траверс категория альпинисты 1930-х",
     "Kazbek traverse from Russia to Georgia Karmadon Maili plateau to Bethlemi hut traverse first",
     "Казбек траверс с севера на юг отчет перевальный маршрут Кармадон Гергети"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_KAZBEK_NORDWESTHANG_1990",
@@ -1076,7 +1077,7 @@
    "name": "Drachenwand in der Ostwand",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2002,
    "erstbegeher": "Gezi Kachabrischwili, Zura Kutschawa, Lewan Tatarschwili",
    "vor_1963": false,
    "rang_bis_1962": null,
@@ -1175,7 +1176,8 @@
    "gesucht": [
     "Казбек «стена Дракона» восточная стена маршрут 5Б первопрохождение",
     "Kazbek East Face Dragon wall Kakhabrishvili Tatarashvili winter first ascent"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_KAZBEK_OSTWAND_EISFALL_2016",

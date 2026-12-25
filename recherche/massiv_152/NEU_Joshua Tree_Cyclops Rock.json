@@ -139,7 +139,7 @@
    "name": "The Eye",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1957,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -238,15 +238,16 @@
    "gesucht": [
     "The Eye Cyclops Rock Joshua Tree 5.1 route description crack gully"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_CYCLOPS_ROCK_THE_EYE"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_CYCLOPS_ROCK_THE_EYE",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_CYCLOPS_ROCK_ABSTIEG",
    "name": "Abstieg über die Rückseite",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1957,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -346,7 +347,8 @@
    "gesucht": [
     "Cyclops Rock Joshua Tree descent walk off east side downclimb"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_orte": "",

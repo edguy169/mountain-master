@@ -601,8 +601,8 @@
    "name": "Südwestgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
-   "jahr_genau": "wahrscheinlich",
+   "jahr": 1868,
+   "jahr_genau": "geschätzt",
    "erstbegeher": "unbekannt",
    "rang_bis_1962": 2,
    "frei_bis_1962": true,
@@ -612,7 +612,7 @@
    "wert_eis": 2,
    "mixed": false,
    "linie_art": "grat",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Chamanna da Tschierva",

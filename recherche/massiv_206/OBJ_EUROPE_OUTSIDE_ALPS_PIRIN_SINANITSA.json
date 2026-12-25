@@ -39,7 +39,7 @@
  "routen": [
   {
    "id": "ROUTE_MX_SINANITSA_EAST_WALL",
-   "name": "Nordostwand, klassische Führe (Ostwand der Liste)",
+   "name": "Nordostwand, klassische Führe",
    "art": "ROUTE",
    "wichtig": "A",
    "jahr": 1949,
@@ -138,7 +138,7 @@
     "https://aroundus.com/p/56411826-sinanitsa",
     "https://peakvisor.com/peak/sinanitsa.html"
    ],
-   "offen": "Etwa 230 m, vier Seillängen. Verlauf in der Wand und Bausteine geschätzt.",
+   "offen": "Etwa 230 m, vier Seillängen. Verlauf in der Wand und Bausteine geschätzt. Name in der Recherche war „Nordostwand, klassische Führe (Ostwand der Liste)“.",
    "gesucht": [
     "Seite geöffnet https://summitpost.org/sinanitza/469179 (Nordostwand)",
     "Seite geöffnet https://aroundus.com/p/56411826-sinanitsa (Erstbegeher)",
@@ -154,7 +154,7 @@
    "name": "Nordostwand, Führe Ilinden",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1974,
    "erstbegeher": "Unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -252,14 +252,15 @@
    "gesucht": [
     "Seite geöffnet https://summitpost.org/sinanitza/469179 (Ilinden)"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_SINANITSA_OSTGRAT",
    "name": "Normalweg über den Ostgrat",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1949,
    "erstbegeher": "Unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -336,14 +337,15 @@
     "Seite geöffnet https://summitpost.org/sinanitza/469179 (Ostgrat)",
     "Синаница връх изкачване алпийски маршрут източна стена 1949 категория Пирин алпинисти"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_SINANITSA_LEICHTESTER_WEG",
    "name": "Leichtester Weg: Ostgrat",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1949,
    "erstbegeher": "Üblicher Weg",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -418,15 +420,16 @@
    "gesucht": [
     "Seite geöffnet https://summitpost.org/sinanitza/469179 (üblicher Weg)"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_SINANITSA_OSTGRAT"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_SINANITSA_OSTGRAT",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_SINANITSA_ABSTIEG",
    "name": "Abstieg über den Ostgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1949,
    "erstbegeher": "Üblicher Rückweg",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -501,7 +504,8 @@
    "gesucht": [
     "Seite geöffnet https://summitpost.org/sinanitza/469179 (Abstieg)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

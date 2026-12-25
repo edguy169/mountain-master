@@ -431,7 +431,7 @@
    "name": "Western Front",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1974,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -534,14 +534,15 @@
     "\"Fishhook Arete\" Mount Russell first ascent 1974 climbers",
     "Mount Russell Western Front route first ascent 5.10 south face"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RUSSELL_STAR_TREKKIN",
    "name": "Star Trekkin’",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1974,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -644,14 +645,15 @@
     "\"Fishhook Arete\" Mount Russell first ascent 1974 climbers",
     "Mount Russell Western Front route first ascent 5.10 south face"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RUSSELL_BLOODY_CORNER",
    "name": "Bloody Corner",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1974,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -770,7 +772,8 @@
     "\"Fishhook Arete\" Mount Russell first ascent 1974 climbers",
     "Mount Russell Western Front route first ascent 5.10 south face"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RUSSELL_SOUTH_FACE_EAST_CHUTE",
@@ -1133,7 +1136,7 @@
    "name": "Ostgrat von Tulainyo Lake",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1972,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1236,15 +1239,16 @@
     "Russell East Ridge trip report Russell-Carillon saddle south side ledges ridge traverse east peak",
     "Mount Russell East Ridge Rockwell variation approach Carillon col class 3 summit traverse crux mantle"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_MOUNT_RUSSELL_EAST_ARTE"
+   "vor_1963": false,
+   "gleich_wie": "ROUTE_MOUNT_RUSSELL_EAST_ARTE",
+   "jahr_genau": "genau"
   },
   {
    "id": "MM_NEU_MOUNT_RUSSELL_ABSTIEG",
    "name": "Abstieg durch die Südwandrinne",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 2017,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1346,9 +1350,10 @@
    "gesucht": [
     "Mount Russell South Face descent gully class 3 headwall from saddle below east summit description"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "verlauf": "gelaende",
-   "gleich_wie": "MM_NEU_RUSSELL_SOUTH_FACE_WEST_CHUTE"
+   "gleich_wie": "MM_NEU_RUSSELL_SOUTH_FACE_WEST_CHUTE",
+   "jahr_genau": "genau"
   }
  ],
  "bemerkung_orte": "",

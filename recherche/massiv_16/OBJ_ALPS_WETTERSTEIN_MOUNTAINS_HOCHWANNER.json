@@ -1673,7 +1673,7 @@
    "name": "Üblicher Abstieg wie Aufstieg ins Gaistal",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1870,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1844,9 +1844,10 @@
     "Hochwanner Nordwand Erstbegehung 1904 Heis, Südriss, Normalweg Mitterjöchl Erstbesteigung Hermann von Barth Steinernes Hüttl",
     "Hochwanner Nordwand Direkte Nordwand Bauer Gruber 1923 Kletterbericht Verlauf Reintal"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "verlauf": "gelaende",
-   "gleich_wie": "ROUTE_HOCHWANNER_SOUTH_ROUTE_VIA_MITTERJOECHL_NORMAL_ROUTE"
+   "gleich_wie": "ROUTE_HOCHWANNER_SOUTH_ROUTE_VIA_MITTERJOECHL_NORMAL_ROUTE",
+   "jahr_genau": "wahrscheinlich"
   }
  ]
 }

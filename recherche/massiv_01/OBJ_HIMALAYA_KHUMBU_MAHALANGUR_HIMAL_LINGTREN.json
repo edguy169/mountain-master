@@ -333,7 +333,7 @@
    "name": "Üblicher Abstieg: auf dem Aufstiegsweg über den Südwestgrat und den Sattel zurück zum West-Rongbuk-Gletscher",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1935,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -441,13 +441,13 @@
     "Abruf https://en.wikipedia.org/wiki/Lingtren",
     "Abruf https://himalayan-database.climbing-history.org/expedition/LING35201/1935"
    ],
-   "vor_1963": false,
+   "vor_1963": true,
    "jahr_genau": "belegt",
    "gleich_wie": "ROUTE_LINGTREN_WEST_RIDGE_FIRST_ASCENT_ROUTE"
   },
   {
    "id": "ROUTE_LINGTREN_NORTH_FACE",
-   "name": "Nordwand (nur der Name ist belegt, Verlauf geschätzt)",
+   "name": "Nordwand",
    "art": "ROUTE",
    "wichtig": "C",
    "jahr": null,
@@ -533,7 +533,7 @@
     "https://de.wikipedia.org/wiki/Lingtren",
     "https://www.summitpost.org/phpBB3/post850288.html"
    ],
-   "offen": "Nur der Name ist belegt. Der Eintrag der Liste heißt North Face und trägt das Jahr 1965. Keine Quelle nennt eine Nordwand oder eine Besteigung oder einen Versuch 1965: die Himalayan Database führt für den Lingtren nur 1935 und 2024, Wikipedia englisch und deutsch kennen nur die Erstbesteigung 1935, Peakbook nennt keine Besteigung. Das Jahr ist darum nicht übernommen. Wikipedia schreibt, der Berg gehöre zu einem Gebilde, das nach Norden in den West-Rongbuk-Gletscher reicht; mehr zur Nordseite steht nicht da. Die Linie ist ein Strich vom Basislager über den West-Rongbuk-Gletscher zum Gipfel, alle Steilheiten sind geschätzt. vor_1963 steht auf false, weil keine Quelle eine Begehung vor 1963 außer 1935 kennt; die Linie von 1935 verläuft von Norden und kann mit dieser Nordseite zusammenfallen (die Himalayan Database nennt sie \"SW Ridge from N\"), das ist offen.",
+   "offen": "Nur der Name ist belegt. Der Eintrag der Liste heißt North Face und trägt das Jahr 1965. Keine Quelle nennt eine Nordwand oder eine Besteigung oder einen Versuch 1965: die Himalayan Database führt für den Lingtren nur 1935 und 2024, Wikipedia englisch und deutsch kennen nur die Erstbesteigung 1935, Peakbook nennt keine Besteigung. Das Jahr ist darum nicht übernommen. Wikipedia schreibt, der Berg gehöre zu einem Gebilde, das nach Norden in den West-Rongbuk-Gletscher reicht; mehr zur Nordseite steht nicht da. Die Linie ist ein Strich vom Basislager über den West-Rongbuk-Gletscher zum Gipfel, alle Steilheiten sind geschätzt. vor_1963 steht auf false, weil keine Quelle eine Begehung vor 1963 außer 1935 kennt; die Linie von 1935 verläuft von Norden und kann mit dieser Nordseite zusammenfallen (die Himalayan Database nennt sie \"SW Ridge from N\"), das ist offen. Name in der Recherche war „Nordwand (nur der Name ist belegt, Verlauf geschätzt)“.",
    "gesucht": [
     "Lingtren north face Pumori Lingtren climb Khumbu route description",
     "Lingtren 6713 attempt north face West Rongbuk glacier Tibet expedition climbers",

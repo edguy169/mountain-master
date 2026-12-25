@@ -1317,14 +1317,15 @@
   },
   {
    "art": "markant",
-   "name": "Unbekannter Einstieg Nordseite",
+   "name": "Einstieg Nordseite",
    "lat": 38.98389,
    "lon": 71.97417,
    "z": 4900,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": null
+   "quelle": null,
+   "offen": "Name war „Unbekannter Einstieg Nordseite“."
   }
  ],
  "routen": [
@@ -7052,7 +7053,7 @@
    "name": "Route Belica und Marek (Tschechoslowakei)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1967,
    "erstbegeher": "Belica, Marek",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -7071,7 +7072,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Unbekannter Einstieg Nordseite",
+     "name": "Einstieg Nordseite",
      "lat": 38.98389,
      "lon": 71.97417,
      "z": 4900,
@@ -7199,8 +7200,8 @@
     "mountain.ru пик Коммунизма история восхождений все маршруты 1933 Абалаков 1959 Буревестник ребро 1968 Бородкин",
     "Seite geöffnet https://www.centralasia-travel.com/ru/expeditions/communism/1"
    ],
-   "vor_1963": null,
-   "jahr_genau": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ISMOIL_SOMONI_LEICHTESTER_WEG",

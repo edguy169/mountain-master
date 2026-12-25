@@ -352,9 +352,9 @@
    "name": "Nordwand",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1930,
    "erstbegeher": "unbekannt",
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": 4,
    "frei_bis_1962": null,
    "grad_original": "unbekannt",
@@ -444,7 +444,8 @@
     "https://www.apnp.fr/le-balaitous-3-146-m/",
     "https://www.etonnantes-pyrenees.com/pic-du-balaitous-3144-m-objet-de-convoitise/"
    ],
-   "offen": "Bekannt ist nur, dass es steile Nordwände gibt. Einen bestimmten Durchstieg, Jahr, Grad und Erstbegeher nannte keine gelesene Quelle. Die Liste nennt 1835, dafür gibt es keine Quelle. Werte und Abschnitte sind geschätzt. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt."
+   "offen": "Bekannt ist nur, dass es steile Nordwände gibt. Einen bestimmten Durchstieg, Jahr, Grad und Erstbegeher nannte keine gelesene Quelle. Die Liste nennt 1835, dafür gibt es keine Quelle. Werte und Abschnitte sind geschätzt. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_BALAITOUS_ARETE_NORD_OCCIDENTALE",

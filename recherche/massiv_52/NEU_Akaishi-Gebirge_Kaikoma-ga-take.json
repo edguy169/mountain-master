@@ -277,7 +277,7 @@
    "name": "Weg vom Kitazawa Pass über Komatsumine (北沢峠コース)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": [],
    "rang_bis_1962": 6,
    "frei_bis_1962": true,
@@ -399,15 +399,16 @@
    "gesucht": [
     "甲斐駒ヶ岳 北沢峠 仙水峠 駒津峰 直登コース 標高 登山道 開削 竹沢長衛 歴史"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KAIKOMA_LEICHTESTER_WEG",
    "name": "Leichtester Weg (vom Kitazawa Pass)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": [],
    "rang_bis_1962": 6,
    "frei_bis_1962": true,
@@ -529,16 +530,17 @@
     "甲斐駒ヶ岳 北沢峠 仙水峠 駒津峰 直登コース 標高 登山道 開削 竹沢長衛 歴史",
     "甲斐駒ヶ岳 黒戸尾根 開山 弘幡行者 標高 五合目 七丈小屋 登山道 歴史"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "gleich_wie": "MM_NEU_KAIKOMA_KITAZAWA_PASS",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KAIKOMA_ABSTIEG",
    "name": "Abstieg über den Sensui Pass",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -683,8 +685,9 @@
    "gesucht": [
     "甲斐駒ヶ岳 北沢峠 仙水峠 駒津峰 直登コース 標高 登山道 開削 竹沢長衛 歴史"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KAIKOMA_OKUHEKI_CHUORYO",
@@ -958,7 +961,7 @@
    "name": "Marishiten Mittelwand, Doppyo Route (摩利支天中央壁独標ルート)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1971,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1034,8 +1037,9 @@
    "gesucht": [
     "甲斐駒ヶ岳 摩利支天 中央壁 左ルンゼ 正面壁 登攀ルート 初登 東京白稜会 恩田善雄"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": false,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KAIKOMA_A_FLANKE_AKAKUMO",

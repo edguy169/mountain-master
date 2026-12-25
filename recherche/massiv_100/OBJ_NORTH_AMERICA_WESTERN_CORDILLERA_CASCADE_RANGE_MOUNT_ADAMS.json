@@ -265,9 +265,9 @@
    "name": "North Cleaver (Nordgrat)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1864,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Class 2 bis 3, bis etwa 40 Grad",
@@ -459,7 +459,8 @@
     "Mount Adams North Ridge first ascent history climbers north side 1878 OR 1924 Cleaver",
     "Mount Adams North Cleaver trip report base of ridge elevation Iceberg Lake high camp summit ice cap"
    ],
-   "offen": "Erstbegehung nicht belegt. Höhen aus dem Geländemodell, Punkte auf dem Grat geschätzt"
+   "offen": "Erstbegehung nicht belegt. Höhen aus dem Geländemodell, Punkte auf dem Grat geschätzt",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOUNT_ADAMS_ADAMS_GLACIER",

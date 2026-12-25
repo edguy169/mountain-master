@@ -265,9 +265,9 @@
    "name": "Halo Ridge",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1920,
    "erstbegeher": "unbekannt",
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "schwere Klasse 2",
@@ -459,16 +459,17 @@
     "Seite geöffnet: https://www.14ers.com/route.php?route=holy3 (Halo Ridge)",
     "Seite geöffnet: https://summitpost.org/halo-ridge/781445 (Halo Ridge)",
     "Seite geöffnet: https://summitpost.org/mountain/150470 (Halo Ridge)"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOUNT_OF_THE_HOLY_CROSS_CROSS_COULOIR",
    "name": "Cross Couloir (Ostrinne, das Kreuz)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1932,
    "erstbegeher": "unbekannt; Fritiof Fryxell durchstieg die Rinne (Bericht 1933)",
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Grad III, Firn bis 45 Grad",
@@ -660,7 +661,8 @@
     "Seite geöffnet: https://www.summitpost.org/cross-couloir/204209 (Cross Couloir)",
     "Cross Couloir Holy Cross first ascent 1928 OR 1933 first ski descent history climbers",
     "\"Cross Couloir\" Holy Cross first climbed first ascent couloir 1930s mountaineers history Colorado Mountain Club"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_HOLY_CROSS_ANGELICA",

@@ -778,14 +778,15 @@
   },
   {
    "art": "markant",
-   "name": "Pik Babuschkina (Lage unsicher)",
+   "name": "Pik Babuschkina",
    "lat": 39.05611,
    "lon": 72.04667,
    "z": 5600,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": null
+   "quelle": null,
+   "offen": "Name war „Pik Babuschkina (Lage unsicher)“."
   },
   {
    "art": "markant",
@@ -4009,7 +4010,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Pik Babuschkina (Lage unsicher)",
+     "name": "Pik Babuschkina",
      "lat": 39.05611,
      "lon": 72.04667,
      "z": 5600,

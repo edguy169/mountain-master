@@ -359,7 +359,7 @@
    "name": "Leichtester Weg: Westgrat (Route von 1987)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1987,
    "erstbegeher": "Siehe Route von 1987",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -504,15 +504,16 @@
    "gesucht": [
     "Seite geöffnet https://en.wikipedia.com/wiki/Labuche_Kang (leichteste Route)"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_LAPCHE_KANG_I_WEST_RIDGE_FIRST_ASCENT_ROUTE"
+   "vor_1963": false,
+   "gleich_wie": "ROUTE_LAPCHE_KANG_I_WEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_LAPCHE_KANG_I_ABSTIEG",
    "name": "Abstieg über den Westgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1987,
    "erstbegeher": "Siehe Aufstieg",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -635,7 +636,8 @@
    "gesucht": [
     "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-tibet-labuche-kung/ (Fixseile)"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "belegt"
   }
  ]
 }

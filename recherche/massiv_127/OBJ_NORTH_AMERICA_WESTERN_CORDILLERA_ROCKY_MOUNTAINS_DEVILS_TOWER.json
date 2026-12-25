@@ -2139,11 +2139,11 @@
    "name": "TAD",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1959,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "5.7",
    "grad_uiaa": "V+",
    "wert_fels": 5,
@@ -2236,18 +2236,19 @@
     "https://www.mountainproject.com/route/105714794/tad",
     "https://www.mountainproject.com/area/105714267/devils-tower"
    ],
-   "offen": "Rechts neben Soler. Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt."
+   "offen": "Rechts neben Soler. Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_DEVILS_TOWER_PATENT_PENDING",
    "name": "Patent Pending",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1965,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": false,
    "grad_original": "5.8+",
    "grad_uiaa": "VI-",
    "wert_fels": 6,
@@ -2362,18 +2363,19 @@
    "quellen": [
     "https://www.mountainproject.com/v/patent-pending/105714821"
    ],
-   "offen": "Etwa 195 Meter, Zustieg von Nordosten. Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt."
+   "offen": "Etwa 195 Meter, Zustieg von Nordosten. Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_DEVILS_TOWER_BROKEN_TREE",
    "name": "Broken Tree",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1965,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": false,
    "grad_original": "5.10b",
    "grad_uiaa": "VII-",
    "wert_fels": 7,
@@ -2444,7 +2446,8 @@
     "https://www.mountainproject.com/route/105715166/broken-tree"
    ],
    "offen": "Rechts von New Wave, endet auf der Teachers Lounge. Jahr und Erstbegeher nicht gelesen. Linie auf der Karte geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_DEVILS_TOWER_CASPER_COLLEGE",
@@ -2763,11 +2766,11 @@
    "name": "Devil's Delight Direct",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1959,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": "5.7",
    "grad_uiaa": "V+",
    "wert_fels": 5,
@@ -2905,7 +2908,8 @@
    "quellen": [
     "https://www.mountainproject.com/route/126158744/devils-delight-direct"
    ],
-   "offen": "Vier Seillängen rechts vom Wiessner Riss. Jahr und Erstbegeher nicht gelesen, Höhen und Bausteine geschätzt. Linie auf der Karte geschätzt."
+   "offen": "Vier Seillängen rechts vom Wiessner Riss. Jahr und Erstbegeher nicht gelesen, Höhen und Bausteine geschätzt. Linie auf der Karte geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_DEVILS_TOWER_ADVENTUROUS_DAZE",

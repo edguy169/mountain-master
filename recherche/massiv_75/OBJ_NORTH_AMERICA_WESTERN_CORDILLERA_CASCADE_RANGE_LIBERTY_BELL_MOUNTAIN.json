@@ -980,7 +980,7 @@
    "name": "Freedom Rider",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1966,
    "erstbegeher": "Steve Risse, Bryan Burdo",
    "vor_1963": false,
    "rang_bis_1962": null,
@@ -1175,16 +1175,17 @@
     "Seite geöffnet: https://www.mountainproject.com/route/109496572/freedom-rider (Freedom Rider)",
     "Seite geöffnet: https://blakeclimbs.blogspot.com/2014/07/independence-route-and-east-face-info.html (Independence Route)"
    ],
-   "offen": "Jahr nicht gelesen. runter beim Quergang in der sechsten Länge. Punkte geschätzt"
+   "offen": "Jahr nicht gelesen. runter beim Quergang in der sechsten Länge. Punkte geschätzt",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_LIBERTY_BELL_MOUNTAIN_NORTH_FACE",
    "name": "North Face",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1971,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Grade II, 5.8, etwa 300 m Wandhöhe",
@@ -1374,7 +1375,8 @@
     "Liberty Bell Northwest Face route first ascent pitches description",
     "Seite geöffnet: https://summitpost.org/north-face/668157 (North Face)"
    ],
-   "offen": "Erstbegehung nicht belegt. Punkte geschätzt"
+   "offen": "Erstbegehung nicht belegt. Punkte geschätzt",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_LIBERTY_BELL_MOUNTAIN_LEICHTESTER_WEG",

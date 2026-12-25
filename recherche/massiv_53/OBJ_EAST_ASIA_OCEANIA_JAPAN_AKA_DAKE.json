@@ -762,7 +762,7 @@
    "name": "Akadake Hauptgrat, Westwand (赤岳主稜)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1935,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -979,14 +979,15 @@
     "大同心正面壁 雲稜ルート 初登 小同心クラック 初登攀 昭和 八ヶ岳 冬季登攀の歴史 赤岳西壁主稜",
     "横岳西壁 大同心 小同心 初登攀者 昭和初期 1930年代 八ヶ岳 岩登り 記録 赤岳西壁 北峰リッジ 初登"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_AKA_DAKE_SHODOSHIN_CRACK",
    "name": "Yokodake Westwand, Shodoshin Riss (小同心クラック)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1949,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1204,15 +1205,16 @@
     "大同心正面壁 雲稜ルート 初登 小同心クラック 初登攀 昭和 八ヶ岳 冬季登攀の歴史 赤岳西壁主稜",
     "横岳西壁 大同心 小同心 初登攀者 昭和初期 1930年代 八ヶ岳 岩登り 記録 赤岳西壁 北峰リッジ 初登"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_AKA_DAKE_DAIDOSHIN_UNRYO",
    "name": "Daidoshin Stirnwand, Unryo Route (大同心正面壁雲稜ルート)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1949,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1429,8 +1431,9 @@
     "八ヶ岳 積雪期初登攀 大同心 小同心クラック 横岳西壁 開拓史 昭和",
     "大同心正面壁 雲稜ルート 初登 小同心クラック 初登攀 昭和 八ヶ岳 冬季登攀の歴史 赤岳西壁主稜"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_fehlend": "Nicht einzeln gesucht sind die Winterrouten Nakayama Grat (中山尾根), Sekison Grat (石尊稜), Amida Nordgrat und Südgrat, die Kenkai und Shinkyoji Grate von der Ostseite und die weiteren Daidoshin Routen (Südgrat 南稜, Nordwestgrat 北西稜)."

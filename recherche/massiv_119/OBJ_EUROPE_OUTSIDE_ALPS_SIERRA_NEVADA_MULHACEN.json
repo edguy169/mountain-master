@@ -642,9 +642,9 @@
    "name": "Überschreitung des Hauptkamms (Integral de los tresmiles), Teilstück Siete Lagunas, Nordostgrat, Mulhacén",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": "unbekannt",
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "kein Grad; Nordostgrat mit leicht technischen Stellen",
@@ -752,7 +752,8 @@
     "https://en.wikipedia.org/wiki/Mulhac%C3%A9n",
     "https://abierta.ugr.es/pluginfile.php/116246/mod_page/content/8/1.4_es.pdf"
    ],
-   "offen": "Die ganze Überschreitung ist rund 40 km lang und läuft von Jérez del Marquesado nach Westen; eingetragen ist nur das Stück am Mulhacén im Aufstieg, der weitere Weg zum Veleta fehlt. Erste Begehung nicht gefunden. Der Wert 1 für den Grat ist aus der Beschreibung geschätzt."
+   "offen": "Die ganze Überschreitung ist rund 40 km lang und läuft von Jérez del Marquesado nach Westen; eingetragen ist nur das Stück am Mulhacén im Aufstieg, der weitere Weg zum Veleta fehlt. Erste Begehung nicht gefunden. Der Wert 1 für den Grat ist aus der Beschreibung geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_SIERRA_NEVADA_MULHACEN_LEICHTESTER_WEG",

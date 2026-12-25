@@ -332,9 +332,9 @@
    "name": "Nordostrippe",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1964,
    "erstbegeher": "",
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "leichte Kraxelei",
@@ -458,16 +458,17 @@
     "http://www.boliviaclimbinginfo.org/cordillera-occidental/parinacota/",
     "https://www.summitpost.org/parinacota/150957"
    ],
-   "offen": "Rippe mit etwas Kraxelei, ohne Jahr und Erstbegeher. Punkte geschätzt."
+   "offen": "Rippe mit etwas Kraxelei, ohne Jahr und Erstbegeher. Punkte geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_PARINACOTA_PARINACOTAPOMERAPE_TRAVERSE",
    "name": "Überschreitung Parinacota und Pomerape",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1964,
    "erstbegeher": "",
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "nicht angegeben",
@@ -638,7 +639,8 @@
     "https://en.wikipedia.org/wiki/Pomerape"
    ],
    "offen": "Keine Quelle zu einer Erstbegehung. Linie über den Sattel geschätzt, sie geht erst runter und dann wieder hinauf.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_OBJ_ANDES_CORDILLERA_OCCIDENTAL_PARINACOTA_LEICHTESTER_WEG",

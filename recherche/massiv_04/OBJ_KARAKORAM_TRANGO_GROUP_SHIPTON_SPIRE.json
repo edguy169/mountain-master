@@ -26,25 +26,27 @@
   },
   {
    "art": "lager",
-   "name": "Basislager auf dem Trango-Gletscher (4400 m nach AAJ 2005, Lage geschätzt)",
+   "name": "Basislager auf dem Trango-Gletscher (4400 m)",
    "lat": 35.76611,
    "lon": 76.12389,
    "z": 4400,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": 0,
-   "quelle": "https://publications.americanalpineclub.org/articles/12200534602"
+   "quelle": "https://publications.americanalpineclub.org/articles/12200534602",
+   "offen": "Name war „Basislager auf dem Trango-Gletscher (4400 m nach AAJ 2005, Lage geschätzt)“."
   },
   {
    "art": "lager",
-   "name": "Vorgeschobenes Basislager unter dem Shipton Spire (4450 m nach Vidal, Lage geschätzt)",
+   "name": "Vorgeschobenes Basislager unter dem Shipton Spire (4450 m)",
    "lat": 35.76417,
    "lon": 76.11972,
    "z": 4450,
    "genau": "geschätzt",
    "baujahr": 2007,
    "lager": 1,
-   "quelle": "https://www.planetmountain.com/en/news/alpinism/silvia-vidal-on-shipton-spire-trango-pakistan.html"
+   "quelle": "https://www.planetmountain.com/en/news/alpinism/silvia-vidal-on-shipton-spire-trango-pakistan.html",
+   "offen": "Name war „Vorgeschobenes Basislager unter dem Shipton Spire (4450 m nach Vidal, Lage geschätzt)“."
   },
   {
    "art": "scharte",
@@ -1066,7 +1068,7 @@
   },
   {
    "id": "ATTEMPT_SHIPTON_SPIRE_2013_012",
-   "name": "Bismillah, Versuch 2013 (nur der Name ist belegt)",
+   "name": "Bismillah, Versuch 2013",
    "art": "ATTEMPT",
    "wichtig": "C",
    "jahr": 2013,
@@ -1140,7 +1142,7 @@
    "quellen": [
     "https://alpinist.com/?p=58012"
    ],
-   "offen": "Nur der Name ist belegt. Fünf Suchen (Name allein, Name mit Jahr, Shipton Spire 2013, Trango-Gletscher 2013 mit thecrag) fanden keinen Bericht über einen Versuch „Bismillah“ im Jahr 2013 (nur Treffer zu 1997 bis 2007 und zum Versuch von 2016); die gelesenen Seiten kennen nur die Versuche 2016 (Fixe-Koshkil, Westwand, nur Ankündigung) und 2024 (singingrock, Women and Chalk). Der Verlauf, die Mannschaft und die Höhe sind nicht belegt. Alle Punkte und Abschnitte sind geschätzt.",
+   "offen": "Nur der Name ist belegt. Fünf Suchen (Name allein, Name mit Jahr, Shipton Spire 2013, Trango-Gletscher 2013 mit thecrag) fanden keinen Bericht über einen Versuch „Bismillah“ im Jahr 2013 (nur Treffer zu 1997 bis 2007 und zum Versuch von 2016); die gelesenen Seiten kennen nur die Versuche 2016 (Fixe-Koshkil, Westwand, nur Ankündigung) und 2024 (singingrock, Women and Chalk). Der Verlauf, die Mannschaft und die Höhe sind nicht belegt. Alle Punkte und Abschnitte sind geschätzt. Name in der Recherche war „Bismillah, Versuch 2013 (nur der Name ist belegt)“.",
    "gesucht": [
     "Suchtreffer zur Suche Shipton Spire Bismillah 2013 new route attempt Karakoram: keine Quelle zu Bismillah, nur Treffer zu Ship of Fools und Women and Chalk (https://alpinist.com/?p=56448)",
     "Suchtreffer zur Suche \"Bismillah\" Shipton Spire route 2013 climbers: keine Quelle zu einem Versuch Bismillah (https://alpinist.com/?p=57751)",
@@ -1269,7 +1271,7 @@
   },
   {
    "id": "MM_NEU_SHIPTON_SPIRE_RUSSEN_SUEDOSTWAND_2007",
-   "name": "Südostwand der Russen 2007 (Name nicht genannt)",
+   "name": "Südostwand der Russen 2007",
    "art": "ROUTE",
    "wichtig": "B",
    "jahr": 2007,
@@ -1368,7 +1370,7 @@
     "https://www.ukclimbing.com/news/item.php?id=38975",
     "https://mail.alpinejournal.org.uk/Contents/Contents_2007_files/AJ 2007 308-314 Pakistan.pdf"
    ],
-   "offen": "Belegt (Alpinist, Treffer von UKC): 20 Tage in der Wand im Kapselstil plus eine Woche Schlechtwetter; zwischen Baltese Falcon und Women and Chalk; Gipfel am 30. Juli 2007 (UKC: „5852 m“). Die Russen wollten zunächst die Südwand versuchen, der Zugang war zu gefährlich. Der Name der Route steht nicht in den gelesenen Quellen. Höhen geschätzt.",
+   "offen": "Belegt (Alpinist, Treffer von UKC): 20 Tage in der Wand im Kapselstil plus eine Woche Schlechtwetter; zwischen Baltese Falcon und Women and Chalk; Gipfel am 30. Juli 2007 (UKC: „5852 m“). Die Russen wollten zunächst die Südwand versuchen, der Zugang war zu gefährlich. Der Name der Route steht nicht in den gelesenen Quellen. Höhen geschätzt. Name in der Recherche war „Südostwand der Russen 2007 (Name nicht genannt)“.",
    "gesucht": [
     "Abruf https://alpinist.com/?p=56448",
     "Suchtreffer zur Suche Shipton Spire 2007 Russian southeast face route name; Khanadan Buttress McMahon Wharton 2002 Shipton Spire south face: UKC: Russen, 20 Tage, Gipfel am 30. Juli, Südostwand (https://www.ukclimbing.com/news/item.php?id=38975)",

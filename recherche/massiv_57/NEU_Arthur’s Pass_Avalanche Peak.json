@@ -24,7 +24,7 @@
    "name": "Avalanche Peak Track",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -124,14 +124,15 @@
    "vor_1963": false,
    "gesucht": [
     "Avalanche Peak Arthur's Pass Avalanche Peak Track Scotts Track route description DOC first ascent"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_AVALANCHE_PEAK_SCOTTS",
    "name": "Scotts Track",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -232,14 +233,15 @@
    "gesucht": [
     "Avalanche Peak Arthur's Pass Avalanche Peak Track Scotts Track route description DOC first ascent",
     "climbnz Avalanche Peak Arthur's Pass climbing routes south face couloir winter ice Crow face"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_AVALANCHE_PEAK_CROW_SEITE",
    "name": "Von der Crow Seite (Geröllrinne und Südgrat)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -338,14 +340,15 @@
    "vor_1963": false,
    "gesucht": [
     "climbnz Avalanche Peak Arthur's Pass climbing routes south face couloir winter ice Crow face"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_AVALANCHE_PEAK_LEICHTESTER_WEG",
    "name": "Leichtester Weg (Scotts Track)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -444,14 +447,15 @@
    "gesucht": [
     "climbnz Avalanche Peak Arthur's Pass climbing routes south face couloir winter ice Crow face"
    ],
-   "gleich_wie": "MM_NEU_AVALANCHE_PEAK_SCOTTS"
+   "gleich_wie": "MM_NEU_AVALANCHE_PEAK_SCOTTS",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_AVALANCHE_PEAK_ABSTIEG",
    "name": "Abstieg über den Scotts Track",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -550,7 +554,8 @@
    "gesucht": [
     "Avalanche Peak Arthur's Pass Avalanche Peak Track Scotts Track route description DOC first ascent"
    ],
-   "gleich_wie": "MM_NEU_AVALANCHE_PEAK_SCOTTS"
+   "gleich_wie": "MM_NEU_AVALANCHE_PEAK_SCOTTS",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

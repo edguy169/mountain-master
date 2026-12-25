@@ -480,7 +480,7 @@
    "name": "Südwestpfeiler",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1974,
    "erstbegeher": "Unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -555,14 +555,15 @@
    "gesucht": [
     "Seite geöffnet https://adventuresnepal.com/nepal/peak-climbing/paldor-peakclimbing.htm (Routenliste)"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PALDOR_LEICHTESTER_WEG",
    "name": "Leichtester Weg: Nordostgrat",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1949,
    "erstbegeher": "Siehe Nordostgrat",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -707,15 +708,16 @@
    "gesucht": [
     "Seite geöffnet https://alpineadventureclub.com/paldor-peak-climbing.html (Vergleich)"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_PALDOR_NORTHEAST_RIDGE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_PALDOR_NORTHEAST_RIDGE",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_PALDOR_ABSTIEG",
    "name": "Abstieg über den Nordostgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1949,
    "erstbegeher": "Üblicher Rückweg",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -862,7 +864,8 @@
    "gesucht": [
     "Seite geöffnet https://alpineadventureclub.com/paldor-peak-climbing.html (Abstieg)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   }
  ]
 }

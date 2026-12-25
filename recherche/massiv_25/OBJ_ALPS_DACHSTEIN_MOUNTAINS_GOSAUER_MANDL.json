@@ -278,7 +278,7 @@
    "name": "Üblicher Abstieg über den Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1913,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -382,8 +382,9 @@
     "Gosauer Mandl Gratüberschreitung Gosaukamm Kamm Route Mandlkar",
     "Gosauer Mandl Nordkante Erstbegehung Gosau Kletterei Hinterer Gosausee Mandl 2011m Dachstein"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_GOSAUER_MANDL_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_GOSAUER_MANDL_LEICHTESTER_WEG",
+   "jahr_genau": "wahrscheinlich"
   },
   {
    "id": "ROUTE_GOSAUER_MANDL_GOSAUKAMM_RIDGE_TRAVERSE_LINE",

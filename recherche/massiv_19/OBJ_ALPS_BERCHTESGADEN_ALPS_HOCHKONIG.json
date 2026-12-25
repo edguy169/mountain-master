@@ -494,7 +494,7 @@
    "name": "Üblicher Abstieg durch das Ochsenkar zum Arthurhaus",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1826,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -691,8 +691,9 @@
     "Hochkönig Torsäule Übergossene Alm Steig Tourenbericht Arthurhaus Matrashaus Leitern",
     "Hochkoenig normal route Arthurhaus Ochsenkar ascent description"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_HOCHK_NIG_OCHSENKAR_BERGOSSENE_ALM_NORMAL_ROUTE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_HOCHK_NIG_OCHSENKAR_BERGOSSENE_ALM_NORMAL_ROUTE",
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_HOCHK_NIG_BIRGKAR_ROUTE",

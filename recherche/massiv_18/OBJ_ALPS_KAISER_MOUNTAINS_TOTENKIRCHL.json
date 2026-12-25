@@ -816,7 +816,7 @@
    "name": "Felsenwunder",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1990,
    "erstbegeher": "nicht gefunden",
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
@@ -918,14 +918,15 @@
     "Totenkirchl Felsenwunder Erstbegeher Jahr Schwierigkeitsgrad",
     "\"Felsenwunder\" Wilder Kaiser Westwand Route Stadler Führer"
    ],
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_TOTENKIRCHL_EAST_FACE_DIRECT_EAST_WALL",
    "name": "Direkte Ostwand",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1985,
    "erstbegeher": "nicht gefunden",
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
@@ -1027,7 +1028,8 @@
     "Totenkirchl Ostwand direkter Anstieg Winklerschlucht Seite Erstbegeher direkte Route",
     "Totenkirchl east face direct climb Kaisergebirge topo pitches"
    ],
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_TOTENKIRCHL_PIAZ",
@@ -2309,7 +2311,7 @@
    "name": "Üblicher Abstieg über den Führerweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1881,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2535,7 +2537,8 @@
    "gesucht": [
     "Totenkirchl Abstieg über Führerweg abseilen Abseilstellen Beschreibung Terrassen"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   }
  ]
 }

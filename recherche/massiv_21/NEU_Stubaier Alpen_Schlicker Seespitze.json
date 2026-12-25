@@ -187,7 +187,7 @@
    "name": "Üblicher Abstieg zum Seejöchl",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1879,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -311,8 +311,9 @@
    "gesucht": [
     "Schlicker Seespitze Normalweg Seejöchl Nordgrat Aufstieg Beschreibung Höhen"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_SCHLICKER_SEESPITZE_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_SCHLICKER_SEESPITZE_LEICHTESTER_WEG",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_SCHLICKER_SEESPITZE_SEEGRUBE",
@@ -425,7 +426,7 @@
    "name": "Ethikpause (Südostwand)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1974,
    "erstbegeher": "Erstbegeher nicht gefunden",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -524,7 +525,8 @@
     "Schlicker Seespitze Ethikpause Klettertour Seillängen Topo"
    ],
    "vor_1963": false,
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

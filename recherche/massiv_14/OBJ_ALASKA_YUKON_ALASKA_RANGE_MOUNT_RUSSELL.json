@@ -32,25 +32,27 @@
   },
   {
    "art": "lager",
-   "name": "Landeplatz auf dem oberen Yentna-Gletscher (8.200 Fuß, Lage aus dem Gitter)",
+   "name": "Landeplatz auf dem oberen Yentna-Gletscher (8.200 Fuß)",
    "lat": 62.8325,
    "lon": -151.79,
    "z": 2500,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://www.nps.gov/dena/blogs/mount-russell-patrol-report-part-1.htm"
+   "quelle": "https://www.nps.gov/dena/blogs/mount-russell-patrol-report-part-1.htm",
+   "offen": "Name war „Landeplatz auf dem oberen Yentna-Gletscher (8.200 Fuß, Lage aus dem Gitter)“."
   },
   {
    "art": "lager",
-   "name": "Lager I auf 7.000 Fuß an der Nordwestseite (Lage aus dem Gitter)",
+   "name": "Lager I auf 7.000 Fuß an der Nordwestseite",
    "lat": 62.828,
    "lon": -151.956,
    "z": 2134,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://publications.americanalpineclub.org/articles/12196339000"
+   "quelle": "https://publications.americanalpineclub.org/articles/12196339000",
+   "offen": "Name war „Lager I auf 7.000 Fuß an der Nordwestseite (Lage aus dem Gitter)“."
   },
   {
    "art": "scharte",
@@ -65,14 +67,15 @@
   },
   {
    "art": "markant",
-   "name": "Flache Stelle auf 9.600 Fuß am Fuß des oberen Südgrats (Lage aus dem Gitter)",
+   "name": "Flache Stelle auf 9.600 Fuß am Fuß des oberen Südgrats",
    "lat": 62.789,
    "lon": -151.8905,
    "z": 2926,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/"
+   "quelle": "https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/",
+   "offen": "Name war „Flache Stelle auf 9.600 Fuß am Fuß des oberen Südgrats (Lage aus dem Gitter)“."
   }
  ],
  "bemerkung_orte": "Gipfel nach Wikipedia (62 47 56 N, 151 52 55 W), Höhe 3.557 m (11.670 Fuß), das Höhengitter zeigt 3.520 m. Der Bavarian Col ist nur nach dem Gitter bestimmt, die Quelle nennt keine Höhe. Zwischenpunkte sind aus dem Höhengitter berechnet, deshalb geschätzt.",
@@ -95,7 +98,7 @@
    "linie_art": "grat",
    "wegpunkte": [
     {
-     "name": "Landeplatz auf dem oberen Yentna-Gletscher (8.200 Fuß, Lage aus dem Gitter)",
+     "name": "Landeplatz auf dem oberen Yentna-Gletscher (8.200 Fuß)",
      "lat": 62.8325,
      "lon": -151.79,
      "z": 2500,
@@ -401,7 +404,7 @@
    "linie_art": "flanke",
    "wegpunkte": [
     {
-     "name": "Lager I auf 7.000 Fuß an der Nordwestseite (Lage aus dem Gitter)",
+     "name": "Lager I auf 7.000 Fuß an der Nordwestseite",
      "lat": 62.828,
      "lon": -151.956,
      "z": 2134,
@@ -782,7 +785,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Flache Stelle auf 9.600 Fuß am Fuß des oberen Südgrats (Lage aus dem Gitter)",
+     "name": "Flache Stelle auf 9.600 Fuß am Fuß des oberen Südgrats",
      "lat": 62.789,
      "lon": -151.8905,
      "z": 2926,
@@ -908,7 +911,7 @@
    "name": "Leichtester Weg, Nordgrat vom Yentna-Gletscher",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1972,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -920,7 +923,7 @@
    "linie_art": "grat",
    "wegpunkte": [
     {
-     "name": "Landeplatz auf dem oberen Yentna-Gletscher (8.200 Fuß, Lage aus dem Gitter)",
+     "name": "Landeplatz auf dem oberen Yentna-Gletscher (8.200 Fuß)",
      "lat": 62.8325,
      "lon": -151.79,
      "z": 2500,
@@ -1039,14 +1042,15 @@
     "Treffer https://en.wikipedia.org/wiki/Mount_Russell_(Alaska)"
    ],
    "vor_1963": false,
-   "gleich_wie": "ROUTE_MOUNT_RUSSELL_NORTH_RIDGE_FIRST_ASCENT_ROUTE"
+   "gleich_wie": "ROUTE_MOUNT_RUSSELL_NORTH_RIDGE_FIRST_ASCENT_ROUTE",
+   "jahr_genau": "genau"
   },
   {
    "id": "MM_NEU_MOUNT_RUSSELL_ABSTIEG",
    "name": "Üblicher Abstieg, Südwand und Südgrat in Gegenrichtung",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 2017,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1198,7 +1202,8 @@
     "Abruf https://americanalpineclub.org/publications/aaj/mt-russell-east-face-and-south-ridge/"
    ],
    "vor_1963": false,
-   "gleich_wie": "ROUTE_MOUNT_RUSSELL_SOUTH_FACE"
+   "gleich_wie": "ROUTE_MOUNT_RUSSELL_SOUTH_FACE",
+   "jahr_genau": "genau"
   }
  ]
 }

@@ -221,8 +221,8 @@
    "name": "Gesicherter Südgrat, Zugang über Kriška stena",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1890,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -232,7 +232,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "grat",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Krnica",
@@ -879,8 +879,8 @@
    "name": "Leichtester Weg aus der Vrata",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1880,
+   "jahr_genau": "belegt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -890,7 +890,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "grat",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Aljažev dom v Vratih",
@@ -1031,8 +1031,8 @@
    "name": "Abstieg in die Vrata",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1880,
+   "jahr_genau": "belegt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1042,7 +1042,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "grat",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Aljažev dom v Vratih",

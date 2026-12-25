@@ -52,7 +52,7 @@
  "routen": [
   {
    "id": "ROUTE_DENT_DU_REQUIN_SOUTHEAST_SIDE_NORMAL_ROUTE",
-   "name": "Normalweg, Ostwand unten und Südostgrat (nur Name mit Angaben)",
+   "name": "Normalweg, Ostwand unten und Südostgrat",
    "art": "ROUTE",
    "wichtig": "C",
    "jahr": null,
@@ -183,7 +183,7 @@
     "Abruf https://www.summitpost.org/view_object.php?object_id=151000",
     "Abruf https://www.gulliver.it/?p=237821"
    ],
-   "offen": "Nur der Name ist belegt. SummitPost nennt als Normalweg die Südwestwand, AD-, guter Granit mit einigen leichten Rissen, 3 bis 4 Stunden von der Requin-Hütte (2.516 m). Gulliver nennt als normalsten noch möglichen Weg einen, der im unteren Teil der Ostwand folgt und sich dann dem Südostgrat (Arête du Chapeau à Cornes, AD, 300 m) anschließt, mit einer Einschartung im Nordostgrat (IV). SummitPost und Gulliver widersprechen sich in der Seite (Südwest gegen Ost und Südost), der Verlauf bleibt deshalb ungeklärt. Die Erstbesteigung war nach SummitPost am 25. Juli 1893 durch Hastings, Mummery, Collie und Slingsby, welche Linie sie nahmen, steht in keiner gelesenen Quelle. Der Name David Gray und das Jahr 1865 in daten/routen.json stimmen mit keiner gelesenen Quelle überein und stehen nicht als Erstbegeher. Alle Teilhöhen und Werte sind geschätzt."
+   "offen": "Nur der Name ist belegt. SummitPost nennt als Normalweg die Südwestwand, AD-, guter Granit mit einigen leichten Rissen, 3 bis 4 Stunden von der Requin-Hütte (2.516 m). Gulliver nennt als normalsten noch möglichen Weg einen, der im unteren Teil der Ostwand folgt und sich dann dem Südostgrat (Arête du Chapeau à Cornes, AD, 300 m) anschließt, mit einer Einschartung im Nordostgrat (IV). SummitPost und Gulliver widersprechen sich in der Seite (Südwest gegen Ost und Südost), der Verlauf bleibt deshalb ungeklärt. Die Erstbesteigung war nach SummitPost am 25. Juli 1893 durch Hastings, Mummery, Collie und Slingsby, welche Linie sie nahmen, steht in keiner gelesenen Quelle. Der Name David Gray und das Jahr 1865 in daten/routen.json stimmen mit keiner gelesenen Quelle überein und stehen nicht als Erstbegeher. Alle Teilhöhen und Werte sind geschätzt. Name in der Recherche war „Normalweg, Ostwand unten und Südostgrat (nur Name mit Angaben)“."
   },
   {
    "id": "ROUTE_DENT_DU_REQUIN_EAST_FACE",

@@ -328,7 +328,7 @@
    "name": "Üblicher Abstieg über den Schönen Fleck zur Blaueishütte",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1833,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -572,8 +572,9 @@
     "Hochkalter Schöner Fleck Tourenbericht Kletterstelle Wandl Rotpalfen Aufstieg",
     "Hochkalter normal route from Blaueishütte ascent description ridge"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_HOCHKALTER_SCHONER_FLECK_ROTPALFEN_KLEINKALTER_NORMAL_ROUTE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_HOCHKALTER_SCHONER_FLECK_ROTPALFEN_KLEINKALTER_NORMAL_ROUTE",
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_HOCHKALTER_OFENTAL_ROUTE",

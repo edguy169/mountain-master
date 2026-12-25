@@ -915,9 +915,9 @@
    "name": "Phoenix, East Buttress",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 2000,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "E2 5c",
@@ -1018,7 +1018,8 @@
     "https://rockfax.digital/guides/crag.php?id=1399"
    ],
    "offen": "Jahr und Erstbegeher nicht belegt. Der Verlauf folgt der Variante mit Arete Finish. Die Linie auf der Karte und die Höhen sind geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_SCAFELL_ICHABOD_EAST_BUTTRESS",
@@ -1135,7 +1136,7 @@
    "name": "The Lord of the Rings",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1974,
    "erstbegeher": "J. Adams und C. Read",
    "vor_1963": false,
    "rang_bis_1962": null,
@@ -1262,16 +1263,17 @@
     "https://www.ukclimbing.com/logbook/crags/scafell_east_buttress-681/the_lord_of_the_rings-7030"
    ],
    "offen": "Quergang über die ganze Wand, 14 Seillängen, rund 340 m, geht stellenweise wieder runter. Jahr nicht belegt, die zweite Begehung war im Mai 1975. Nur die wichtigsten Stellen sind eingetragen. Die Linie auf der Karte und die Höhen sind geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_SCAFELL_INCUBUS",
    "name": "Incubus",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 2000,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "E5 6b",
@@ -1374,7 +1376,8 @@
     "https://www.ukclimbing.com/photos/dbpage.php?id=426403"
    ],
    "offen": "Belegt sind Wand, Sektor, drei Längen mit 63 m und ihre Grade, der genaue Verlauf ist frei geschätzt. Die zweite Begehung war 1973, das Jahr der ersten ist nicht belegt. Als Erstbegeher kommen C. Read und J. Adams in Frage, die Quelle ist nicht eindeutig. Die Linie auf der Karte und die Höhen sind geschätzt.",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_SCAFELL_TALBOT_HORIZON",

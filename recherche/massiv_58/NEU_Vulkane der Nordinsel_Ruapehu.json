@@ -64,7 +64,7 @@
    "name": "Skyline Ridge",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -164,14 +164,15 @@
    "gesucht": [
     "Ruapehu Tahurangi Skyline Ridge Summit Col Route Ringatoto Ridge West Ridge Mangaehuehu Headwall Wahianoa Glacier description",
     "Ruapehu Mangaehuehu Headwall Tahurangi ice route I,5 first ascent climbnz"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RUAPEHU_SUMMIT_COL",
    "name": "Summit Col Route",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -270,14 +271,15 @@
    "vor_1963": false,
    "gesucht": [
     "Ruapehu Tahurangi Skyline Ridge Summit Col Route Ringatoto Ridge West Ridge Mangaehuehu Headwall Wahianoa Glacier description"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RUAPEHU_WEST_RIDGE",
    "name": "West Ridge",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -376,14 +378,15 @@
    "gesucht": [
     "Ruapehu Tahurangi Skyline Ridge Summit Col Route Ringatoto Ridge West Ridge Mangaehuehu Headwall Wahianoa Glacier description",
     "climbnz Ruapehu Tahurangi summit routes Girdlestone Peak Pinnacle Ridge Mitre Peak Te Heuheu"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RUAPEHU_RINGATOTO_RIDGE",
    "name": "Ringatoto Ridge (East Ridge)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -505,14 +508,15 @@
    "vor_1963": false,
    "gesucht": [
     "climbnz Ruapehu Tahurangi summit routes Girdlestone Peak Pinnacle Ridge Mitre Peak Te Heuheu"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RUAPEHU_GIRDLESTONE_TRAVERSE",
    "name": "Girdlestone Tahurangi Überschreitung",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -611,7 +615,8 @@
    "vor_1963": false,
    "gesucht": [
     "Ruapehu Pinnacle Ridge Traverse Girdlestone–Tahurangi Traverse route description climbnz"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RUAPEHU_MANGAEHUEHU_HEADWALL",
@@ -724,7 +729,7 @@
    "name": "Crater Face",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -798,14 +803,15 @@
    ],
    "offen": "Auf fallendes Eis achten. Vulkangefahr am Kratersee.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RUAPEHU_WAHIANOA_GLACIER",
    "name": "Wahianoa Gletscher",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -902,14 +908,15 @@
    ],
    "offen": "Name und Grad belegt, Verlauf angenommen.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RUAPEHU_GLACIER_KNOB",
    "name": "Von Whakapapa über den Glacier Knob",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1009,14 +1016,15 @@
    "gesucht": [
     "Ruapehu Whakapapa Summit Plateau route Glacier Knob Turoa Tukino Te Heuheu Paretetaitonga Girdlestone ridge climbnz"
    ],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RUAPEHU_WHAKAPAPA_GLACIER",
    "name": "Von Whakapapa über den Whakapapa Gletscher zum Paretetaitonga",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1114,14 +1122,15 @@
    "offen": "Endet am Paretetaitonga.",
    "vor_1963": false,
    "gesucht": [],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RUAPEHU_TUROA_PARE_COL",
    "name": "Von Turoa über den Pare Col",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1218,14 +1227,15 @@
    "offen": "Endet auf dem Plateau, zuletzt kurz runter.",
    "vor_1963": false,
    "gesucht": [],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RUAPEHU_TUKINO_WHANGAEHU",
    "name": "Von Tukino über den Whangaehu Gletscher",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1299,14 +1309,15 @@
    "offen": "Nur Name belegt. Endet am Kraterrand. Vulkangefahr.",
    "vor_1963": false,
    "gesucht": [],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RUAPEHU_TUKINO_MANGATOETOENUI",
    "name": "Von Tukino über den Mangatoetoenui Gletscher",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1380,7 +1391,8 @@
    "offen": "Nur Name belegt. Endet am Plateaurand.",
    "vor_1963": false,
    "gesucht": [],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RUAPEHU_PINNACLE_RIDGE",
@@ -1605,7 +1617,7 @@
    "name": "Te Heuheu, Whakapapa Route",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1702,14 +1714,15 @@
    "offen": "550 m. Endet am Te Heuheu.",
    "vor_1963": false,
    "gesucht": [],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RUAPEHU_TE_HEUHEU_SOUTH_FACE",
    "name": "Te Heuheu South Face",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1783,14 +1796,15 @@
    "offen": "150 m. Endet am Te Heuheu.",
    "vor_1963": false,
    "gesucht": [],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RUAPEHU_TE_HEUHEU_EAST_RIDGE",
    "name": "Te Heuheu East Ridge",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1864,14 +1878,15 @@
    "offen": "1000 m. Endet am Te Heuheu.",
    "vor_1963": false,
    "gesucht": [],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RUAPEHU_GIRDLESTONE_COL",
    "name": "Girdlestone vom Mangaehuehu Col",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1945,7 +1960,8 @@
    "offen": "250 m. Endet am Girdlestone.",
    "vor_1963": false,
    "gesucht": [],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RUAPEHU_ERSTBESTEIGUNG_1879",
@@ -1982,7 +1998,7 @@
    "name": "Leichtester Weg (Skyline Ridge)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2081,14 +2097,15 @@
    "gesucht": [
     "Ruapehu Tahurangi Skyline Ridge Summit Col Route Ringatoto Ridge West Ridge Mangaehuehu Headwall Wahianoa Glacier description"
    ],
-   "gleich_wie": "MM_NEU_RUAPEHU_SKYLINE_RIDGE"
+   "gleich_wie": "MM_NEU_RUAPEHU_SKYLINE_RIDGE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RUAPEHU_ABSTIEG",
    "name": "Abstieg über den Skyline Ridge",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2187,7 +2204,8 @@
    "gesucht": [
     "Ruapehu Tahurangi Skyline Ridge Summit Col Route Ringatoto Ridge West Ridge Mangaehuehu Headwall Wahianoa Glacier description"
    ],
-   "gleich_wie": "MM_NEU_RUAPEHU_SKYLINE_RIDGE"
+   "gleich_wie": "MM_NEU_RUAPEHU_SKYLINE_RIDGE",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

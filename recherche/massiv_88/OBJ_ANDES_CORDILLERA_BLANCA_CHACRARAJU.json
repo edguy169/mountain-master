@@ -433,9 +433,9 @@
    "name": "Abstieg über die Nordostwand",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1956,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "mit Abseilen",
@@ -551,7 +551,8 @@
    "offen": "Ablauf des Abstiegs nicht beschrieben, Abseilstrecke geschätzt.",
    "gesucht": [
     "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-chacraraju-and-taulliraju-cordillera-blanca/ descent"
-   ]
+   ],
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_CHACRARAJU_EAST_PEAK_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
@@ -694,7 +695,7 @@
   },
   {
    "id": "ROUTE_CHACRARAJU_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
-   "name": "Nordostgrat (doppelter Eintrag zum Ostgipfel)",
+   "name": "Nordostgrat zum Ostgipfel",
    "art": "ROUTE",
    "wichtig": "C",
    "jahr": 1962,
@@ -799,7 +800,7 @@
     "https://en.wikipedia.org/wiki/Chacraraju",
     "https://alpinist.com/?p=49160"
    ],
-   "offen": "Meint nach den Quellen dieselbe Route wie der Nordostgrat am Ostgipfel. Das Jahr 1976 in der alten Liste ist nicht belegt.",
+   "offen": "Meint nach den Quellen dieselbe Route wie der Nordostgrat am Ostgipfel. Das Jahr 1976 in der alten Liste ist nicht belegt. Name in der Recherche war „Nordostgrat (doppelter Eintrag zum Ostgipfel)“.",
    "gesucht": [
     "Seite geöffnet https://en.wikipedia.org/wiki/Chacraraju Northeast Ridge",
     "Seite geöffnet https://alpinist.com/?p=49160 Northeast Ridge",
@@ -1079,12 +1080,12 @@
    "name": "Ostwand, The Devil's Reach Around",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 2017,
    "erstbegeher": [
     "Alik Berg",
     "Quentin Lindfield Roberts"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "M6, 5.10, 90 Grad",
@@ -1205,19 +1206,20 @@
     "Seite geöffnet https://alpinist.com/?p=49160 Devils Reach Around",
     "Chacraraju Este east face Slovenian route 1999 Shriek of Black Stone OR southeast ridge"
    ],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CHACRARAJU_COROMINAS_BARO",
    "name": "Ostgipfel, Nordostwand und Nordostgrat (Corominas und Baró)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2011,
    "erstbegeher": [
     "Jordi Corominas",
     "Oriol Baró"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -1337,7 +1339,8 @@
    "gesucht": [
     "Chacraraju Oeste west face OR southwest first ascent route cara oeste"
    ],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_CHACRARAJU_SOUTH_FACE",
@@ -2045,12 +2048,12 @@
    "name": "Südwand, Varco und Moffat",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 2000,
    "erstbegeher": [
     "John Varco",
     "Steve Moffat"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "WI5, 5.9, 600 m",
@@ -2171,20 +2174,21 @@
     "Seite geöffnet https://publications.americanalpineclub.org/articles/12200230002/South-America-Peru-Cordillera-Blanca-Chacaraju-Oeste-South-Face Varco Moffat",
     "Chacraraju south face French Direct 1983 OR Yugoslav route 1982 OR Richey route grade"
    ],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CHACRARAJU_SHUMAQ_WARMI",
    "name": "Südwand, Shumaq Warmi",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 2010,
    "erstbegeher": [
     "Raymond Eckland",
     "Jon Zerain",
     "Josue Sanchez"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "ED, VI, WI4+, M5, 90 Grad, 850 m",
@@ -2343,7 +2347,8 @@
    "gesucht": [
     "Seite geöffnet https://explorersweb.com/a-bold-new-route-on-perus-most-difficult-peak/ Shumaq Warmi",
     "Chacraraju Oeste west face OR southwest first ascent route cara oeste"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CHACRARAJU_SENOR_DE_LAS_TORRES",
@@ -2527,12 +2532,12 @@
    "name": "Nordwand direkt zum Nordgrat (Husička und Hapala)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1986,
    "erstbegeher": [
     "Břetislav Husička",
     "Petr Hapala"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -2653,7 +2658,8 @@
     "Seite geöffnet https://publications.americanalpineclub.org/articles/12198719103/South-America-Peru-Cordillera-Blanca-Cayesh-and-Chacraraju-Ascents-and-Tragedy north face direct",
     "Chacraraju north face 1986 Husicka Hapala route"
    ],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_CHACRARAJU_WEST_FACE",
@@ -3425,12 +3431,12 @@
    "name": "Ostgipfel Südwand, En el Alto",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1979,
    "erstbegeher": [
     "Didier Jourdain",
     "Aymeric Clouet"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "M6, WI5+, 800 m",
@@ -3550,7 +3556,8 @@
    "gesucht": [
     "Seite geöffnet https://alpinist.com/?p=57915 En el Alto"
    ],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CHACRARAJU_ESTE_JAEGER_DIREKTAUSSTIEG",

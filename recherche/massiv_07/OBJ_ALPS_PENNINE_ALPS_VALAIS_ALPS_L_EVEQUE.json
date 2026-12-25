@@ -351,7 +351,7 @@
    "name": "Südostwand, linker Pfeiler (Route Neuenschwander)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1983,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -429,14 +429,15 @@
     "L'Évêque SW ridge Col de l'Évêque Refuge des Bouquetins AD+ 4a Mitre de l'Évêque arête sud-ouest",
     "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/leveque-582/archive/"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_L_V_QUE_LEICHTESTER_WEG",
    "name": "Leichtester Weg: Nordseite und Nordostgrat von der Cabane des Vignettes",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1867,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -565,15 +566,16 @@
     "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/leveque-582/archive/",
     "Abruf https://www.gulliver.it/?p=521502"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_L_V_QUE_NORTH_FACE_FROM_CABANE_DES_VIGNETTES"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_L_V_QUE_NORTH_FACE_FROM_CABANE_DES_VIGNETTES",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_L_V_QUE_ABSTIEG",
    "name": "Üblicher Abstieg: über die Aufstiegsroute zur Cabane des Vignettes",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1867,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -702,8 +704,9 @@
     "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/leveque-582/archive/",
     "Abruf https://www.gulliver.it/?p=521502"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_L_V_QUE_NORTH_FACE_FROM_CABANE_DES_VIGNETTES"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_L_V_QUE_NORTH_FACE_FROM_CABANE_DES_VIGNETTES",
+   "jahr_genau": "belegt"
   }
  ]
 }

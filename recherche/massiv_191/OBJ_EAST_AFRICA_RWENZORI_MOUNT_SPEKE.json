@@ -189,7 +189,7 @@
    "name": "Heutiger Weg vom Stuhlmann-Pass über Gratrücken und Speke-Gletscher",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1930,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -313,7 +313,8 @@
     "uib.no Beschreibung Vittorio Emanuele aus den Suchtreffern"
    ],
    "offen": "Heutiger Trekkingweg. Wer ihn zuerst ging, ist nicht belegt, die Besteigung 1906 zählt bei der Westgrat-Route. Der Gletscher ist fast weg.",
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_SPEKE_GRATUEBERSCHREITUNG",
@@ -634,7 +635,7 @@
    "name": "Leichtester Weg (heutiger Weg vom Stuhlmann-Pass)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1930,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -758,15 +759,16 @@
     "uib.no Beschreibung Vittorio Emanuele aus den Suchtreffern"
    ],
    "offen": "Gleiche Linie wie der heutige Weg.",
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_MOUNT_SPEKE_VITTORIO_EMANUELE_PEAK_VIA_STUHLMANN_PASS"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MOUNT_SPEKE_VITTORIO_EMANUELE_PEAK_VIA_STUHLMANN_PASS",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_SPEKE_ABSTIEG",
    "name": "Üblicher Abstieg (zur Bujuku-Hütte)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1930,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -890,8 +892,9 @@
     "uib.no Beschreibung Vittorio Emanuele aus den Suchtreffern"
    ],
    "offen": "Gleiche Linie, insgesamt runter, an der Kraxelstufe oft abgeseilt.",
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_MOUNT_SPEKE_VITTORIO_EMANUELE_PEAK_VIA_STUHLMANN_PASS"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MOUNT_SPEKE_VITTORIO_EMANUELE_PEAK_VIA_STUHLMANN_PASS",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

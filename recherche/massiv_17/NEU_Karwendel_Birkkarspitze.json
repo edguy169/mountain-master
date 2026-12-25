@@ -338,7 +338,7 @@
    "name": "Brendelsteig, Überschreitung der drei Ödkarspitzen zum Schlauchkarsattel und Westgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1870,
    "erstbegeher": "Nicht gefunden. Der Steig ist nach Brendel benannt, Jahr und Erbauer habe ich nicht gefunden",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -457,15 +457,16 @@
    ],
    "offen": "Nur grob beschrieben. Der Weg führt runter zum Schlauchkarsattel (2635 m) und wieder hinauf, deshalb ein Wegpunkt tiefer als der vorige",
    "gesucht": [],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_BIRKKARSPITZE_SUEDANSTIEG",
    "name": "Südanstieg aus dem Hinterautal durch Birkkarklamm und westliches Birkkar",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1870,
    "erstbegeher": "Nicht gefunden",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -586,8 +587,9 @@
    ],
    "offen": "Höhe und Lage der Kastenalm und der Zwischenpunkte geschätzt",
    "gesucht": [],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

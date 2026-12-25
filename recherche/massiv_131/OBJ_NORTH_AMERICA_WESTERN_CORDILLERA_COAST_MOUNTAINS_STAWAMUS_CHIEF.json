@@ -1956,9 +1956,9 @@
    "name": "Leichtester Weg (Wanderweg auf der Rückseite)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1959,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Wanderweg",
@@ -2101,16 +2101,17 @@
    "gesucht": [
     "Stawamus Chief hiking trail Third Peak backside trail route description BC Parks"
    ],
-   "offen": "Verlauf aus OpenStreetMap"
+   "offen": "Verlauf aus OpenStreetMap",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_STAWAMUS_CHIEF_ABSTIEG",
    "name": "Üblicher Abstieg (Wanderweg auf der Rückseite)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1959,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Wanderweg",
@@ -2252,7 +2253,8 @@
    ],
    "gesucht": [],
    "offen": "Zurück über denselben Wanderweg",
-   "gleich_wie": "MM_NEU_STAWAMUS_CHIEF_LEICHTESTER_WEG"
+   "gleich_wie": "MM_NEU_STAWAMUS_CHIEF_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

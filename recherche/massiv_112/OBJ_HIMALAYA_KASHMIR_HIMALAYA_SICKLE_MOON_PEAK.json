@@ -267,9 +267,9 @@
    "name": "Nordwand",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1975,
    "erstbegeher": "unbekannt",
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "kein Grad bekannt",
@@ -391,7 +391,8 @@
     "Sickle Moon peak north face Kiar nullah attempt Japanese expedition route",
     "Sickle Moon Peak 6574 m first ascent 1975 High Altitude Warfare School north face 1986 south face southeast ridge routes",
     "Sickle Moon 1975 Indian High Altitude Warfare School first ascent route north ridge Himalayan Journal; 1986 French expedition Sickle Moon"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_SICKLE_MOON_LEICHTESTER_WEG",

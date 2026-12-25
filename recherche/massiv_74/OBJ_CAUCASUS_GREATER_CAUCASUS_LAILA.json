@@ -46,9 +46,9 @@
    "name": "Klassischer Weg von Zchumari",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1901,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "2A (russisch)",
@@ -149,16 +149,17 @@
     "Seite geöffnet https://www.summitpost.org/view_object.php?object_id=646810 approach Zkhumari Layla Pass",
     "Laila Svaneti 4008 m first ascent route north face couloir ridge climbing Laila peak Georgia alpinism history",
     "Лайла вершина Сванетия 4008 м альпинистские маршруты перевал Чижди ледник Лайлчала 2Б 3А описание восхождения"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_LAILA_LEICHTESTER_WEG",
    "name": "Leichtester Weg: klassischer Weg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1901,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "2A (russisch)",
@@ -260,16 +261,17 @@
     "Laila Svaneti 4008 m first ascent route north face couloir ridge climbing Laila peak Georgia alpinism history",
     "Лайла вершина Сванетия 4008 м альпинистские маршруты перевал Чижди ледник Лайлчала 2Б 3А описание восхождения"
    ],
-   "gleich_wie": "ROUTE_LAILA_TSKHUMARI_LAILCHALA_GLACIER_CLASSIC_ROUTE"
+   "gleich_wie": "ROUTE_LAILA_TSKHUMARI_LAILCHALA_GLACIER_CLASSIC_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_LAILA_ABSTIEG",
    "name": "Abstieg über den klassischen Weg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1901,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "2A (russisch)",
@@ -371,16 +373,17 @@
     "Laila Svaneti 4008 m first ascent route north face couloir ridge climbing Laila peak Georgia alpinism history",
     "Лайла вершина Сванетия 4008 м альпинистские маршруты перевал Чижди ледник Лайлчала 2Б 3А описание восхождения"
    ],
-   "gleich_wie": "ROUTE_LAILA_TSKHUMARI_LAILCHALA_GLACIER_CLASSIC_ROUTE"
+   "gleich_wie": "ROUTE_LAILA_TSKHUMARI_LAILCHALA_GLACIER_CLASSIC_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_LAILA_TVIBERI_CHIZHDI_PASS_ROUTE",
    "name": "Von Twiberi über den Tschischdi-Pass",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1901,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": null,
@@ -504,16 +507,17 @@
     "Seite geöffnet https://www.summitpost.org/mount-layla-laila/climbers-log/646810 approach from Chizhdi Pass",
     "Seite geöffnet https://caucasus-trekking.com/treks/laila approach Tviberi Chizhdi pass Laila base camp",
     "перевал Чижди Лайла восхождение из долины Твибери маршрут на вершину Лайла с севера ледник"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_LAILA_WEST_FACE",
    "name": "Westflanke über den Südostgletscher",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1930,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "PD",
@@ -611,16 +615,17 @@
    "gesucht": [
     "Seite geöffnet https://www.summitpost.org/layla-west-face/649040 Layla West Face PD",
     "Seite geöffnet https://www.summitpost.org/mount-layla-laila/climbers-log/646810 West Face Normal Route 2010"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_LAILA_WEST_RIDGE",
    "name": "Westgrat vom Dschwari-Pass mit Südumgehung",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 2015,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": null,
@@ -739,16 +744,17 @@
    "offen": "Im August 2023 begangen und als neuerer Weg ohne die schlimmen Randklüfte beschrieben. Jahr der ersten Begehung unbekannt. Punkte geschätzt.",
    "gesucht": [
     "Seite geöffnet https://www.summitpost.org/mount-layla-laila/climbers-log/646810 west ridge from Jvari Pass 2023"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_LAILA_NORTH_SUMMIT_TRAVERSE",
    "name": "Über den Nordgipfel zum Hauptgipfel",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1901,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": null,
@@ -890,7 +896,8 @@
    "offen": "Hin und zurück etwa 40 Minuten zwischen den beiden Gipfeln. Kein Grad und kein Jahr genannt. Punkte geschätzt. Zwischendurch geht es ein Stück runter.",
    "gesucht": [
     "Seite geöffnet https://no.wikiloc.com/mountaineering-trails/laila-4008-m-climb-49407001 North Laila traverse to Laila Main"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_LAILA_SOUTH_APPROACH_ROLLESTON",

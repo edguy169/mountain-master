@@ -479,7 +479,7 @@
    "name": "Üblicher Abstieg über den Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1861,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -676,8 +676,9 @@
     "Weisskugel normal route Hintereisferner Hintereisjoch summit ridge description",
     "Palla Bianca via normale ghiacciaio Hintereisferner Hintereisjoch cresta finale Muro di Mazia"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_WEISSKUGEL_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_WEISSKUGEL_LEICHTESTER_WEG",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_WEISSKUGEL_MATSCHER_FERNER",

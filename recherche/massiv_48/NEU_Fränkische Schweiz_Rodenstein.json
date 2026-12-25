@@ -35,7 +35,7 @@
    "name": "Schlaifhausener Kante",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1965,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -136,7 +136,8 @@
     "Walberla Rodenstein Klettern Erstbegehung 1950er Überhang Route Erstbegeher Frankenjura Walberlakante",
     "thecrag Rodenstein Walberla routes First ascent 1950s Winterleitenweg Frankenschnellweg Südecke"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RODENSTEIN_WINTERLEITENWEG",
@@ -215,7 +216,7 @@
    "name": "Edelweißverschneidung",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1965,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -276,7 +277,8 @@
     "Walberla Rodenstein Klettern Erstbegehung 1950er Überhang Route Erstbegeher Frankenjura Walberlakante",
     "thecrag Rodenstein Walberla routes First ascent 1950s Winterleitenweg Frankenschnellweg Südecke"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RODENSTEIN_SCHIEFE_VERSCHNEIDUNG",
@@ -426,7 +428,7 @@
    "name": "Edelweißkante",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -487,14 +489,15 @@
     "Walberla Rodenstein Klettern Erstbegehung 1950er Überhang Route Erstbegeher Frankenjura Walberlakante",
     "thecrag Rodenstein Walberla routes First ascent 1950s Winterleitenweg Frankenschnellweg Südecke"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RODENSTEIN_ALTER_ZINNENWEG",
    "name": "Alter Zinnenweg",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -555,7 +558,8 @@
     "Walberla Rodenstein Klettern Erstbegehung 1950er Überhang Route Erstbegeher Frankenjura Walberlakante",
     "thecrag Rodenstein Walberla routes First ascent 1950s Winterleitenweg Frankenschnellweg Südecke"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RODENSTEIN_FRANKENSCHNELLWEG",
@@ -634,7 +638,7 @@
    "name": "Sekundant",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1961,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -696,14 +700,15 @@
     "Walberla Rodenstein Klettern Erstbegehung 1950er Überhang Route Erstbegeher Frankenjura Walberlakante",
     "thecrag Rodenstein Walberla routes First ascent 1950s Winterleitenweg Frankenschnellweg Südecke"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RODENSTEIN_ABSTIEG",
    "name": "Ablassen vom Ring am Gipfelblock",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1965,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -766,7 +771,8 @@
     "Walberla Rodenstein Klettern Erstbegehung 1950er Überhang Route Erstbegeher Frankenjura Walberlakante",
     "thecrag Rodenstein Walberla routes First ascent 1950s Winterleitenweg Frankenschnellweg Südecke"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

@@ -75,8 +75,8 @@
    "name": "Spiterstulen-Route über Svellnose und Keilhaus topp",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1900,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -86,7 +86,7 @@
    "wert_eis": 1,
    "mixed": null,
    "linie_art": "grat",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Spiterstulen",
@@ -184,8 +184,8 @@
    "name": "Juvasshytta und Styggebreen",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1900,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -195,7 +195,7 @@
    "wert_eis": 2,
    "mixed": null,
    "linie_art": "gletscher",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Juvasshytta",
@@ -311,8 +311,8 @@
    "name": "Überschreitung Glittertind und Galdhøpiggen",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1900,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -322,7 +322,7 @@
    "wert_eis": 2,
    "mixed": null,
    "linie_art": "grat",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Glittertinden",
@@ -469,8 +469,8 @@
    "name": "Leichtester Weg von Spiterstulen (ohne Gletscherseil)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1900,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -480,7 +480,7 @@
    "wert_eis": 1,
    "mixed": null,
    "linie_art": "grat",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Spiterstulen",
@@ -576,8 +576,8 @@
    "name": "Abstieg nach Spiterstulen",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1900,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -587,7 +587,7 @@
    "wert_eis": 1,
    "mixed": null,
    "linie_art": "grat",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Spiterstulen (Ziel)",

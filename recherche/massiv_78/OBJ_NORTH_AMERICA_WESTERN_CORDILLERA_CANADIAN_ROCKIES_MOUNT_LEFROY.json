@@ -212,11 +212,11 @@
    "name": "Ostgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1922,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": null,
    "grad_uiaa": null,
    "wert_fels": 4,
@@ -337,18 +337,19 @@
    "quellen": [
     "https://summitpost.org/mountain/154350"
    ],
-   "offen": "Zu dieser Route keine Quelle gefunden, auch nicht zum alten Jahr 1903. Die angegebene Quelle belegt nur den Berg. Linie dem Grat im Höhenraster nachgezogen, Werte geschätzt."
+   "offen": "Zu dieser Route keine Quelle gefunden, auch nicht zum alten Jahr 1903. Die angegebene Quelle belegt nur den Berg. Linie dem Grat im Höhenraster nachgezogen, Werte geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOUNT_LEFROY_NORTH_FACE",
    "name": "Nordwand",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1922,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "grad_original": null,
    "grad_uiaa": null,
    "wert_fels": 3,
@@ -468,7 +469,8 @@
     "https://mattruta.com/2021/05/04/mt-lefroy/",
     "https://summitpost.org/mountain/154350"
    ],
-   "offen": "Belegt ist nur, dass die Nordwand begangen wird (Versuch über der Randkluft abgebrochen, 2021). Zum alten Jahr 1950 und zu Erstbegehern nichts gefunden. Linie und Werte geschätzt."
+   "offen": "Belegt ist nur, dass die Nordwand begangen wird (Versuch über der Randkluft abgebrochen, 2021). Zum alten Jahr 1950 und zu Erstbegehern nichts gefunden. Linie und Werte geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_LEFROY_NORDGRAT_AEMMER",

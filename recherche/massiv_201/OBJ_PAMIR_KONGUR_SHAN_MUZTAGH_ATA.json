@@ -489,7 +489,7 @@
    "name": "Heutiger Normalweg am Nordrand der Westflanke",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1980,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -615,8 +615,8 @@
     "Seite geöffnet https://www.summitpost.org/view_object.php?object_id=151886 (Muztagh Ata Normalweg)",
     "Seite geöffnet https://summitx.info/en/articles/64804791 (Muztagh Ata Nordwestgrat)"
    ],
-   "vor_1963": null,
-   "jahr_genau": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MUZTAGH_ATA_SHIPTON_1947",
@@ -1195,7 +1195,7 @@
    "name": "Leichtester Weg: Heutiger Normalweg am Nordrand der Westflanke",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1980,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1321,8 +1321,8 @@
     "Seite geöffnet https://www.summitpost.org/view_object.php?object_id=151886 (Muztagh Ata Normalweg)",
     "Seite geöffnet https://summitx.info/en/articles/64804791 (Muztagh Ata Nordwestgrat)"
    ],
-   "vor_1963": null,
-   "jahr_genau": null,
+   "vor_1963": false,
+   "jahr_genau": "geschätzt",
    "gleich_wie": "MM_NEU_MUZTAGH_ATA_NORDWESTHANG"
   },
   {
@@ -1330,7 +1330,7 @@
    "name": "Üblicher Abstieg: Heutiger Normalweg am Nordrand der Westflanke",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1980,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1456,8 +1456,8 @@
     "Seite geöffnet https://www.summitpost.org/view_object.php?object_id=151886 (Muztagh Ata Normalweg)",
     "Seite geöffnet https://summitx.info/en/articles/64804791 (Muztagh Ata Nordwestgrat)"
    ],
-   "vor_1963": null,
-   "jahr_genau": null,
+   "vor_1963": false,
+   "jahr_genau": "geschätzt",
    "gleich_wie": "MM_NEU_MUZTAGH_ATA_NORDWESTHANG"
   }
  ]

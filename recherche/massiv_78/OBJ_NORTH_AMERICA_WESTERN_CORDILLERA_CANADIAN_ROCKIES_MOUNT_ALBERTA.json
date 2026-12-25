@@ -199,11 +199,11 @@
    "name": "Nordostgrat",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 2007,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "vor_1963": null,
+   "vor_1963": false,
    "grad_original": "V 5.10",
    "grad_uiaa": "VII",
    "wert_fels": 7,
@@ -347,7 +347,8 @@
     "https://alpinist.com/?p=56149",
     "https://mountainconditions.ca/node/249"
    ],
-   "offen": "Erstbegeher und Jahr nicht gefunden. Gilt als der übliche schwere Weg. Punkte geschätzt."
+   "offen": "Erstbegeher und Jahr nicht gefunden. Gilt als der übliche schwere Weg. Punkte geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOUNT_ALBERTA_NORTH_FACE_BLANCHARDELZINGA",

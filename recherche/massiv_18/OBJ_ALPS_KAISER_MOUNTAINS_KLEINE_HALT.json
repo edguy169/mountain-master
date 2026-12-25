@@ -611,7 +611,7 @@
    "name": "Wetterhex",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2005,
    "erstbegeher": "Max Schneider und Gefährten",
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
@@ -735,7 +735,8 @@
     "Kleine Halt Wetterhex Zechpreller Genial diagonal Kolosseum Erstbegehung Kaisertal Kletterroute Erstbegeher",
     "stadler-markus Kletterrouten an der Kleinen Halt Herzogkante Erstbegeher Otto Herzog Kolosseum Genial Diagonal Zechpreller Wetterhex"
    ],
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_KLEINE_HALT_NORTHWEST_FACE_GENIAL_DIAGONAL",
@@ -876,7 +877,7 @@
    "name": "Zechpreller (Ostwand)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2005,
    "erstbegeher": "Name im Verzeichnis nur abgekürzt (Th.)",
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
@@ -978,7 +979,8 @@
     "Kleine Halt Wetterhex Zechpreller Genial diagonal Kolosseum Erstbegehung Kaisertal Kletterroute Erstbegeher",
     "stadler-markus Kletterrouten an der Kleinen Halt Herzogkante Erstbegeher Otto Herzog Kolosseum Genial Diagonal Zechpreller Wetterhex"
    ],
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_KLEINE_HALT_NORTHWEST_FACE_VIA_AQUA",
@@ -1804,7 +1806,7 @@
    "name": "Üblicher Abstieg über den Kaiserschützensteig",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1895,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1950,7 +1952,8 @@
    "gesucht": [
     "Kleine Halt Abstieg Westgrat Kaiserschützensteig Kletterer Beschreibung Scharlinger Boden drahtseilversichert"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

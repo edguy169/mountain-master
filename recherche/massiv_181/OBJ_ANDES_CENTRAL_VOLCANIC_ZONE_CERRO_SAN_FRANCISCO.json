@@ -208,9 +208,9 @@
    "name": "Nordroute vom Paso de San Francisco",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1913,
    "erstbegeher": "",
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "ohne Grad",
@@ -357,16 +357,17 @@
     "https://summitpost.org/north-route/178020",
     "https://summitpost.org/mountain/155181"
    ],
-   "offen": "Ohne Jahr und Erstbegeher. Verlauf nach SummitPost, Punkte geschätzt. Liegt nahe beim Normalweg."
+   "offen": "Ohne Jahr und Erstbegeher. Verlauf nach SummitPost, Punkte geschätzt. Liegt nahe beim Normalweg.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_SAN_FRANCISCO_SUEDWAND",
    "name": "Südwand",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 2001,
    "erstbegeher": "Marcelo Scanu",
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "steil, ohne Grad",
@@ -489,16 +490,17 @@
    "quellen": [
     "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf"
    ],
-   "offen": "Scanu allein, mehr als zehn Jahre vor 2012, genaues Jahr nicht gefunden. 2012 zweite Begehung durch Txikon, Nogueras oder Ibarra. Verlauf und Neigung geschätzt."
+   "offen": "Scanu allein, mehr als zehn Jahre vor 2012, genaues Jahr nicht gefunden. 2012 zweite Begehung durch Txikon, Nogueras oder Ibarra. Verlauf und Neigung geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_CERRO_SAN_FRANCISCO_HIGH_RIDGE_SUMMIT_TRAVERSE",
    "name": "Westgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2010,
    "erstbegeher": "",
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "nicht angegeben",
@@ -621,7 +623,8 @@
    "quellen": [
     "https://summitpost.org/chile-2022-a-month-alone/1071349"
    ],
-   "offen": "Nur belegt, dass ein Alleingänger 2022 den Westgrat ging. Erstbegehung unbekannt. Der alte Name (Gratüberschreitung) wurde diesem Grat zugeordnet. Linie geschätzt."
+   "offen": "Nur belegt, dass ein Alleingänger 2022 den Westgrat ging. Erstbegehung unbekannt. Der alte Name (Gratüberschreitung) wurde diesem Grat zugeordnet. Linie geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_SAN_FRANCISCO_LEICHTESTER_WEG",

@@ -413,7 +413,7 @@
    "name": "Leichtester Weg: vom Nadelhorn über das Stecknadeljoch",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1887,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -577,15 +577,16 @@
     "Abruf https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7",
     "Abruf https://en.wikipedia.org/wiki/Stecknadelhorn"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_STECKNADELHORN_NADELGRAT_TRAVERSE_VIA_STECKNADELHORN"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_STECKNADELHORN_NADELGRAT_TRAVERSE_VIA_STECKNADELHORN",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_STECKNADELHORN_ABSTIEG",
    "name": "Üblicher Abstieg: zurück zum Nadelhorn, Windjoch und zur Mischabelhütte",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1887,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -749,8 +750,9 @@
     "Abruf https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7",
     "Abruf https://en.wikipedia.org/wiki/Stecknadelhorn"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_STECKNADELHORN_NADELGRAT_TRAVERSE_VIA_STECKNADELHORN"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_STECKNADELHORN_NADELGRAT_TRAVERSE_VIA_STECKNADELHORN",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

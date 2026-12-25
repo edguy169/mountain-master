@@ -115,7 +115,7 @@
  "routen": [
   {
    "id": "ROUTE_CINQUE_TORRI_CINQUE_TORRI_CLASSIC_TOWER_CLIMBING_CIRCUIT",
-   "name": "Cinque Torri Classic Tower Climbing Circuit, Verlauf nicht belegt",
+   "name": "Cinque Torri Classic Tower Climbing Circuit",
    "art": "ROUTE",
    "wichtig": "C",
    "jahr": 1930,
@@ -214,7 +214,7 @@
     "https://www.dolomiti.org/en/cortina/experiences/climbing/climbing-cinque-torri/",
     "https://www.mountainproject.com/area/106502648/cinque-torri-group"
    ],
-   "offen": "Nur der Name ist belegt. Er stammt aus daten/routen.json. Keine gelesene Seite kennt einen Weg mit dem Namen Classic Tower Climbing Circuit, die Seite dolomiti.org wurde nur als Suchtreffer gesehen. Planetmountain und mountainproject nennen kein Gebiet mit einem solchen Rundweg, sie führen stattdessen einzelne klassische Routen an den Türmen. Das Jahr 1930 stimmt mit der Erstbegehung der Via delle Guide (15. Juli 1930, summitpost und mountainproject) überein, ob der Eintrag so gemeint ist, steht nirgends. Die Wegpunkte sind Platzhalter auf der Luftlinie zur Cima Sud, der Rang 3 ist angenommen. Die echten Routen stehen in den übrigen Einträgen dieser Datei.",
+   "offen": "Nur der Name ist belegt. Er stammt aus daten/routen.json. Keine gelesene Seite kennt einen Weg mit dem Namen Classic Tower Climbing Circuit, die Seite dolomiti.org wurde nur als Suchtreffer gesehen. Planetmountain und mountainproject nennen kein Gebiet mit einem solchen Rundweg, sie führen stattdessen einzelne klassische Routen an den Türmen. Das Jahr 1930 stimmt mit der Erstbegehung der Via delle Guide (15. Juli 1930, summitpost und mountainproject) überein, ob der Eintrag so gemeint ist, steht nirgends. Die Wegpunkte sind Platzhalter auf der Luftlinie zur Cima Sud, der Rang 3 ist angenommen. Die echten Routen stehen in den übrigen Einträgen dieser Datei. Name in der Recherche war „Cinque Torri Classic Tower Climbing Circuit, Verlauf nicht belegt“.",
    "gesucht": [
     "Cinque Torri climbing routes Torre Grande Torre Latina Torre Romana Torre Quarta Torre Inglese classic routes first ascent",
     "Cinque Torri Torre Grande via Dimai Nascè via delle Guide Torre Inglese Torre Latina Torre Romana vie classiche prima salita anno",
@@ -880,7 +880,7 @@
    "name": "Leichtester Weg, Normalweg der Cima Nord",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1927,
    "erstbegeher": "Nicht genannt, die Seite von summitpost nennt weder Erstbegeher noch Jahr",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1033,14 +1033,15 @@
     "Treffer https://summitpost.org/torre-quarta-alta/1007383",
     "Treffer https://www.dolomiti.org/en/cortina/experiences/climbing/climbing-cinque-torri/"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CINQUE_TORRI_ABSTIEG",
    "name": "Üblicher Abstieg, über den Normalweg der Cima Nord",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1927,
    "erstbegeher": "Nicht genannt, die Seite von summitpost nennt weder Erstbegeher noch Jahr",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1190,8 +1191,9 @@
     "Abruf https://planetmountain.com/en/crags/cinque-torri.html",
     "Abruf https://www.mountainproject.com/route/106502679/via-delle-guide"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_CINQUE_TORRI_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_CINQUE_TORRI_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

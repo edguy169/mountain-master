@@ -511,7 +511,7 @@
    "name": "Right On",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1971,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -634,16 +634,17 @@
    "gesucht": [
     "Right On Saddle Rocks Joshua Tree 5.5 pitches description"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "gleich_wie": "MM_NEU_SADDLE_ROCKS_RIGHT_ON",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_SADDLE_ROCKS_ABSTIEG",
    "name": "Abseilen auf der Rückseite",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -722,8 +723,9 @@
    "gesucht": [
     "Saddle Rocks Joshua Tree descent rappel notch walk off"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": false,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_orte": "",

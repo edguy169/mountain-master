@@ -43,14 +43,15 @@
   },
   {
    "art": "lager",
-   "name": "Basislager auf dem Südgasherbrum-Gletscher (5100 m laut AAJ 1995 und Kurtyka 1983 mit 16.750 Fuß)",
+   "name": "Basislager auf dem Südgasherbrum-Gletscher (5100 m)",
    "lat": 35.695,
    "lon": 76.645,
    "z": 5100,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://publications.americanalpineclub.org/articles/12199528801/Asia-Pakistan-Gasherbrum-I"
+   "quelle": "https://publications.americanalpineclub.org/articles/12199528801/Asia-Pakistan-Gasherbrum-I",
+   "offen": "Name war „Basislager auf dem Südgasherbrum-Gletscher (5100 m laut AAJ 1995 und Kurtyka 1983 mit 16.750 Fuß)“."
   },
   {
    "art": "lager",
@@ -65,25 +66,27 @@
   },
   {
    "art": "lager",
-   "name": "Lager 2 knapp über dem Gasherbrum La (6450 m laut AAJ 1995 und Seyfferth 1986)",
+   "name": "Lager 2 knapp über dem Gasherbrum La (6450 m)",
    "lat": 35.738,
    "lon": 76.672,
    "z": 6450,
    "genau": "geschätzt",
    "baujahr": 1995,
    "lager": 2,
-   "quelle": "https://publications.americanalpineclub.org/articles/12199528801/Asia-Pakistan-Gasherbrum-I"
+   "quelle": "https://publications.americanalpineclub.org/articles/12199528801/Asia-Pakistan-Gasherbrum-I",
+   "offen": "Name war „Lager 2 knapp über dem Gasherbrum La (6450 m laut AAJ 1995 und Seyfferth 1986)“."
   },
   {
    "art": "lager",
-   "name": "Lager 3 am Ende der Japanerrinne auf einem kleinen Plateau (7050 m laut Seyfferth)",
+   "name": "Lager 3 am Ende der Japanerrinne auf einem kleinen Plateau (7050 m)",
    "lat": 35.73,
    "lon": 76.686,
    "z": 7050,
    "genau": "geschätzt",
    "baujahr": 1986,
    "lager": 3,
-   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Gasherbrum%20I%201986.pdf"
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Gasherbrum%20I%201986.pdf",
+   "offen": "Name war „Lager 3 am Ende der Japanerrinne auf einem kleinen Plateau (7050 m laut Seyfferth)“."
   },
   {
    "art": "lager",
@@ -1561,7 +1564,7 @@
    "name": "Üblicher Abstieg: über die Japanerrinne zu Lager 2 und über den Gletscher zum Basislager",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1986,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,

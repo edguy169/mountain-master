@@ -403,7 +403,7 @@
    "name": "Üblicher Abstieg über den Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1797,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -574,8 +574,9 @@
     "Wiesbachhorn Kaindlgrat normal route description Heinrich-Schwaiger-Haus ascent",
     "Großes Wiesbachhorn Kaindlgrat Normalweg Heinrich-Schwaiger-Haus Nordwestwand Bratschenkopf Erstbesteigung Anstiege"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_WIESBACHHORN_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_WIESBACHHORN_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_GROES_WIESBACHHORN_NORDWESTWAND",

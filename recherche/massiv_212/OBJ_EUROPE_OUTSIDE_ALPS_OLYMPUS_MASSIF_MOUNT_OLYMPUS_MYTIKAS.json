@@ -64,7 +64,7 @@
    "name": "Prionia, Agapitos-Hütte, Skala und Kakoskala",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1923,
    "erstbegeher": "Unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -191,7 +191,8 @@
     "Όλυμπος Μύτικας αναρριχητικές διαδρομές Λούκι Κακόσκαλα Στεφάνι πρώτη ανάβαση ορθοπλαγιά 1930s Comici Μύτικα δυτική",
     "Mytikas west face rock climbing route first ascent Michailidis OR Comici 1934 Mytika; Στεφάνι Μύτικας τραβέρσα"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOUNT_OLYMPUS_MYTIKAS_LOUKI_COULOIR",
@@ -309,7 +310,7 @@
    "name": "Gratüberschreitung von Westen: Skala und Mytikas",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1923,
    "erstbegeher": "Unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -433,14 +434,15 @@
     "Όλυμπος Μύτικας αναρριχητικές διαδρομές Λούκι Κακόσκαλα Στεφάνι πρώτη ανάβαση ορθοπλαγιά 1930s Comici Μύτικα δυτική",
     "Mytikas west face rock climbing route first ascent Michailidis OR Comici 1934 Mytika; Στεφάνι Μύτικας τραβέρσα"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOUNT_OLYMPUS_MYTIKAS_MYTIKASSTEFANI_TRAVERSE",
    "name": "Überschreitung Stefani und Mytikas",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1925,
    "erstbegeher": "Unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -541,7 +543,8 @@
     "Όλυμπος Μύτικας αναρριχητικές διαδρομές Λούκι Κακόσκαλα Στεφάνι πρώτη ανάβαση ορθοπλαγιά 1930s Comici Μύτικα δυτική",
     "Mytikas west face rock climbing route first ascent Michailidis OR Comici 1934 Mytika; Στεφάνι Μύτικας τραβέρσα"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MYTIKAS_PETROSTROUGA_MUSES_LOUKI",
@@ -703,7 +706,7 @@
    "name": "Leichtester Weg: über Skala und Kakoskala",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1923,
    "erstbegeher": "Üblicher Weg",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -825,15 +828,16 @@
    "gesucht": [
     "Seite geöffnet https://virtualmountains.co.uk/esc/Greece/GR_Info.html (üblicher Weg)"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_MOUNT_OLYMPUS_MYTIKAS_PRIONIA_SPILIOS_AGAPITOS_SKALA_KAKOSKALA"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MOUNT_OLYMPUS_MYTIKAS_PRIONIA_SPILIOS_AGAPITOS_SKALA_KAKOSKALA",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MYTIKAS_ABSTIEG",
    "name": "Abstieg über Kakoskala, Skala und Agapitos-Hütte",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1923,
    "erstbegeher": "Üblicher Rückweg",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -954,7 +958,8 @@
    "gesucht": [
     "Seite geöffnet https://www.topoguide.gr/mountains/macedonia/advs_olymbos/routes/olymbos_Agapitos_Zonaria_Louki_Kakoskala_en.php (Abstieg)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

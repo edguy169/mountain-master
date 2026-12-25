@@ -177,7 +177,7 @@
    "name": "La Diagonal",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1977,
    "erstbegeher": [
     "Antoine Fabre",
     "Grinell"
@@ -290,14 +290,15 @@
     "Suesca ruta La Diagonal 5.7 escalada largos Fabre Gaviria"
    ],
    "vor_1963": false,
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_SUESCA_CAEC",
    "name": "CAEC",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1977,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -390,15 +391,16 @@
    "gesucht": [
     "Suesca El Gran Diedro 5.11c CAEC 5.6 ruta trad largos"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": false,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_SUESCA_LA_CLAVICULA",
    "name": "La Clavícula",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1977,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -491,15 +493,16 @@
     "Suesca La Clavícula LP Mañana Gris ruta mountainproject",
     "\"La Clavícula\" Suesca dihedral left of Libro Negro pitches 5.6"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": false,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_SUESCA_LP",
    "name": "LP",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1977,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -608,14 +611,15 @@
     "Suesca La Clavícula LP Mañana Gris ruta mountainproject",
     "Suesca LP route pitch description roof hand crack 5.8 trad 4 pitches"
    ],
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_SUESCA_MANANA_GRIS",
    "name": "Mañana Gris",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1977,
    "erstbegeher": [
     "Alberto Castro",
     "Gonzalo Ospina"
@@ -711,14 +715,15 @@
     "Suesca La Clavícula LP Mañana Gris ruta mountainproject"
    ],
    "vor_1963": false,
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_SUESCA_EL_GRAN_DIEDRO",
    "name": "El Gran Diedro",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1984,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -810,8 +815,9 @@
    "gesucht": [
     "Suesca El Gran Diedro 5.11c CAEC 5.6 ruta trad largos"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": false,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_SUESCA_PUNOS",
@@ -905,7 +911,7 @@
    "name": "HI TEC (High Tech)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1995,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -984,7 +990,8 @@
     "Suesca climbing history Daniel Anker Nueva Era Puños Felipe Errázuriz HI TEC 5.13"
    ],
    "vor_1963": false,
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_SUESCA_NUEVA_ERA",
@@ -1077,7 +1084,7 @@
    "name": "Leichtester Weg (Fußweg zur Oberkante)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1938,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1134,15 +1141,16 @@
    ],
    "offen": "Belegt ist nur, dass man oben zu Fuß absteigt. Der Weg ist geschätzt.",
    "gesucht": [],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_SUESCA_ABSTIEG",
    "name": "Abstieg zu Fuß von der Oberkante",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1938,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1199,9 +1207,10 @@
    ],
    "offen": "Gleiche Linie wie der leichteste Weg, begangen wird sie abwärts.",
    "gesucht": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "endet_unter_gipfel": true,
-   "gleich_wie": "MM_NEU_SUESCA_LEICHTESTER_WEG"
+   "gleich_wie": "MM_NEU_SUESCA_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

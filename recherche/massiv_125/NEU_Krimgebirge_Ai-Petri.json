@@ -1112,7 +1112,7 @@
    "name": "Leichtester Weg über den Taraktasch-Pfad",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1961,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1210,14 +1210,15 @@
    "gesucht": [
     "Таракташская тропа от водопада Учан-Су на плато Ай-Петри высота начала длина подъема описание"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_AI_PETRI_ABSTIEG",
    "name": "Abstieg auf dem Pfad nach Mischor",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1961,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1316,7 +1317,8 @@
    "gesucht": [
     "классификатор скальных маршрутов Крыма Ай-Петри перечень автор первопрохождения год категория"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_fehlend": "Ohne beschriebenen Verlauf nicht eingetragen, obwohl im Verzeichnis: Перья (5Б, 1971, Ch. Kornys), ЭКС 2005, Südwestgrat 2А 1971, Камины, Кенсицкого, Табличка 1968, Пиноккио 1994, Ostrinne 1Б 1970, Глаз 1982, Aschenwand 1973, Südpfeiler 1971 und 1975, Акула 2005, Лишаева. Dazu neuere 6А ohne Jahr und viele Sportrouten."

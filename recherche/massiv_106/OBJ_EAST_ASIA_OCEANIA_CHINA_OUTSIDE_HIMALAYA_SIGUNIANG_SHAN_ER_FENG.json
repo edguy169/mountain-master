@@ -55,7 +55,7 @@
    "name": "Normalweg aus dem Haizi Tal",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": "nicht überliefert",
    "vor_1963": false,
    "rang_bis_1962": null,
@@ -205,14 +205,15 @@
     "二峰登顶记录 绝望坡 垭口 山脊 最后路绳 坡度60度 凌晨出发 经历",
     "四姑娘山大峰 攀登路线 大本营海拔 垭口 冲顶 坡度"
    ],
-   "offen": "Jahr der ersten Begehung nicht überliefert. Belegt: Basislager um 4300 m, Weg durch das Tal, Geröllhang (Hang der Verzweiflung), Sattel 5000 m, 50 bis 60 Grad Schutt und im Schnee mehrere Seilstücke. Keine Quelle nennt Höhen und Längen der Seilstücke. Lagen geschätzt"
+   "offen": "Jahr der ersten Begehung nicht überliefert. Belegt: Basislager um 4300 m, Weg durch das Tal, Geröllhang (Hang der Verzweiflung), Sattel 5000 m, 50 bis 60 Grad Schutt und im Schnee mehrere Seilstücke. Keine Quelle nennt Höhen und Längen der Seilstücke. Lagen geschätzt",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_SIGUNIANG_SHAN_ER_FENG_PEAK_TRAVERSE_LINKING_RIDGE",
    "name": "Gratüberschreitung vom Da Feng zum Er Feng",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": "nicht überliefert",
    "vor_1963": false,
    "rang_bis_1962": null,
@@ -361,14 +362,15 @@
     "二峰三峰连穿 三峰垭口 路线 下降 路绳 一日连登 大峰二峰三峰 李宗利 穿越",
     "大姑娘山 翻越到二峰 大峰下到垭口 U型岩槽 爬升 难度 连登游记"
    ],
-   "offen": "Belegt: geführte Überschreitung beider Gipfel an einem Tag, am kurzen Seil. Es geht vom Da Feng erst runter zur Scharte. Keine Quelle nennt Seillängen oder Grade. Lagen geschätzt"
+   "offen": "Belegt: geführte Überschreitung beider Gipfel an einem Tag, am kurzen Seil. Es geht vom Da Feng erst runter zur Scharte. Keine Quelle nennt Seillängen oder Grade. Lagen geschätzt",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_SIGUNIANG_SHAN_ER_FENG_LEICHTESTER_WEG",
    "name": "Leichtester Weg: Normalweg aus dem Haizi Tal",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": "nicht überliefert",
    "vor_1963": false,
    "rang_bis_1962": null,
@@ -520,14 +522,15 @@
    ],
    "offen": "Gleich dem Normalweg",
    "gleich_wie": "ROUTE_SIGUNIANG_SHAN_ER_FENG_STANDARD_HAIZI_VALLEY_SUMMIT_ROUTE",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_SIGUNIANG_SHAN_ER_FENG_ABSTIEG",
    "name": "Abstieg über den Normalweg",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": "nicht überliefert",
    "vor_1963": false,
    "rang_bis_1962": null,
@@ -679,7 +682,8 @@
    ],
    "offen": "Üblich ist der Abstieg auf dem Anstieg. Punkte und Abschnitte in Aufstiegsrichtung",
    "gleich_wie": "ROUTE_SIGUNIANG_SHAN_ER_FENG_STANDARD_HAIZI_VALLEY_SUMMIT_ROUTE",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

@@ -973,7 +973,7 @@
    "name": "Leichtester Weg, Westseite",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1957,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1100,15 +1100,16 @@
     "Treffer https://peakvisor.com/peak/mount-barrille.html",
     "Treffer https://summitpost.org/the-ruth-glacier-and-meeting-a-climbing-legend/634115"
    ],
-   "vor_1963": false,
-   "gleich_wie": "ROUTE_MOUNT_BARRILL_WEST_RIDGE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MOUNT_BARRILL_WEST_RIDGE",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_MOUNT_BARRILL_ABSTIEG",
    "name": "Üblicher Abstieg, Westseite zum Mountain House",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1957,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1236,8 +1237,9 @@
     "Abruf https://americanalpineclub.org/publications/aaj/mt-barrill-birthday-party/",
     "Abruf https://mountainproject.com/route/120960092/cobra-pillar"
    ],
-   "vor_1963": false,
-   "gleich_wie": "ROUTE_MOUNT_BARRILL_WEST_RIDGE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MOUNT_BARRILL_WEST_RIDGE",
+   "jahr_genau": "belegt"
   }
  ]
 }

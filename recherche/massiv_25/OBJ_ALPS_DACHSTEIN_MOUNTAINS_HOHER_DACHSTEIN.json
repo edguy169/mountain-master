@@ -439,7 +439,7 @@
    "name": "Üblicher Abstieg über den Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1843,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -612,8 +612,9 @@
     "Hoher Dachstein Südwand Steinerweg 1909 Pichlweg 1901 Westgrat Randkluftanstieg Schulteranstieg Erstbegehung",
     "Dachstein Südwand Direttissima 1967 Schlömmer Perner Ramsauer Weg 1968 Erstbegehung Schwierigkeit"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_HOHER_DACHSTEIN_RANDKLUFT_NORTHEAST_FLANK"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_HOHER_DACHSTEIN_RANDKLUFT_NORTHEAST_FLANK",
+   "jahr_genau": "wahrscheinlich"
   },
   {
    "id": "ROUTE_HOHER_DACHSTEIN_SHOULDER_ROUTE",

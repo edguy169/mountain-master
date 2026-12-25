@@ -2481,7 +2481,7 @@
    "name": "Leichtester Weg, West Face Couloir",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1989,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2621,14 +2621,15 @@
     "Treffer https://www.skywardmountaineering.com/alpine-climbing/alaska/mount-huntington-west-face-couloir"
    ],
    "vor_1963": false,
-   "gleich_wie": "ROUTE_MOUNT_HUNTINGTON_WEST_FACE_COULOIR"
+   "gleich_wie": "ROUTE_MOUNT_HUNTINGTON_WEST_FACE_COULOIR",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_MOUNT_HUNTINGTON_ABSTIEG",
    "name": "Üblicher Abstieg, West Face Couloir",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1989,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2768,7 +2769,8 @@
     "Treffer https://www.skywardmountaineering.com/alpine-climbing/alaska/mount-huntington-west-face-couloir"
    ],
    "vor_1963": false,
-   "gleich_wie": "ROUTE_MOUNT_HUNTINGTON_WEST_FACE_COULOIR"
+   "gleich_wie": "ROUTE_MOUNT_HUNTINGTON_WEST_FACE_COULOIR",
+   "jahr_genau": "belegt"
   }
  ]
 }

@@ -201,7 +201,7 @@
    "name": "Abstieg über Gyojadani",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1931,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -211,7 +211,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "flanke",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Daisen Tempeldorf",
@@ -345,14 +345,15 @@
    "offen": "Lage geschätzt, Alter des Wegs nicht gefunden. Kein Grad in den Quellen.",
    "gesucht": [],
    "verlauf": "gelaende",
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_DAISEN_BESSAN_MITTELRIPPE",
    "name": "Bessan Buttress, Mittelrippe (別山バットレス中央稜)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1935,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -362,7 +363,7 @@
    "wert_eis": 4,
    "mixed": null,
    "linie_art": "pfeiler",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Talboden Motodani unter der Nordwand",
@@ -501,14 +502,15 @@
     "大山 別山バットレス中央稜 ピッチ 取付き 末端壁 グレード 弥山沢",
     "大山北壁 別山 初登攀 昭和初期 冬季 鳥取 登攀の歴史"
    ],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_DAISEN_MISEN_WESTGRAT",
    "name": "Misen Grat, Westrippe (弥山尾根西稜)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1939,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -518,7 +520,7 @@
    "wert_eis": 3,
    "mixed": null,
    "linie_art": "grat",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Talboden Motodani an der Schutzhütte",
@@ -640,7 +642,8 @@
     "大山北壁 弥山尾根西稜 ピッチ 取付き 元谷 グレード ルート概要",
     "伯耆大山 北壁 弥山尾根 初登攀 昭和 山岳会 開拓史"
    ],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_DAISEN_BESSAN_GRAT",
@@ -1298,7 +1301,7 @@
    "name": "Takisawa Grat (滝沢尾根)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1939,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1397,15 +1400,16 @@
     "大山北壁 大屏風岩 小屏風岩 滝沢 中ノ沢 登攀ルート 岩壁",
     "大山 登攀の歴史 初登攀 弥山尾根 別山尾根 滝沢 中ノ沢 昭和 広島山岳会 冬季初登攀"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_DAISEN_MISEN_OSTRIPPE",
    "name": "Misen Grat, Ostrippe (弥山尾根東稜)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1939,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1504,8 +1508,9 @@
     "大山北壁 弥山尾根東稜 別山尾根 七合尾根 冬季登攀 取付き",
     "大山 登攀の歴史 初登攀 弥山尾根 別山尾根 滝沢 中ノ沢 昭和 広島山岳会 冬季初登攀"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_fehlend": "Weitere in der Klettergeschichte genannte Ziele sind nicht einzeln erfasst, darunter der Grat an der 7. und 8. Station, Tengusawa, Ninosawa, Sambonyari und die Westwand des Sankoho (1951). Die Lage aller Wege in der Nordwand ist geschätzt, die Wände verändern sich durch Einstürze."

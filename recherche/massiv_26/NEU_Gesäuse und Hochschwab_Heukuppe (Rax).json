@@ -221,7 +221,7 @@
    "name": "Üblicher Abstieg über den Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1883,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -369,8 +369,9 @@
    "gesucht": [
     "Rax Schlangenweg Preiner Gscheid Karl-Ludwig-Haus Heukuppe Wegbeschreibung"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_HEUKUPPE_RAX_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_HEUKUPPE_RAX_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_HEUKUPPE_RAX_REISSTALERSTEIG",

@@ -490,9 +490,9 @@
    "name": "Abstieg über den Weg der Führer",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1978,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "mit Abseilen",
@@ -623,7 +623,8 @@
    "offen": "Lage der Abseilstellen geschätzt.",
    "gesucht": [
     "Taulliraju 1978 French guides route south-southeast ridge Jaeger southwest face Italian south buttress first ascent"
-   ]
+   ],
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_TAULLIRAJU_NORTH_RIDGE_FIRST_ASCENT_ROUTE",

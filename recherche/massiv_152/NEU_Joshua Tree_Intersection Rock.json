@@ -32,7 +32,7 @@
    "name": "Upper Right Ski Track",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1963,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -138,14 +138,15 @@
     "\"Sexy Grandma\" OR \"Orphan\" Old Woman Joshua Tree FA 1970s; Geronimo; Dogleg first ascent",
     "\"Sail Away\" Hidden Tower Joshua Tree 5.8 first ascent year"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_INTERSECTION_ROCK_ORIGINAL_ZIGZAG",
    "name": "Original Zigzag",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1967,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -244,7 +245,8 @@
    "gesucht": [
     "Original Zigzag Intersection Rock Joshua Tree description pitches Upper Right Ski Track descent"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_INTERSECTION_ROCK_MIKES_BOOKS",
@@ -364,7 +366,7 @@
    "name": "Overhang Bypass",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1965,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -485,7 +487,8 @@
    "gesucht": [
     "Overhang Bypass 5.7 Intersection Rock traverse description length"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_INTERSECTION_ROCK_THE_FLAKE",
@@ -804,7 +807,7 @@
    "name": "Upper Right Ski Track",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1963,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -910,15 +913,16 @@
     "\"Sexy Grandma\" OR \"Orphan\" Old Woman Joshua Tree FA 1970s; Geronimo; Dogleg first ascent",
     "\"Sail Away\" Hidden Tower Joshua Tree 5.8 first ascent year"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_INTERSECTION_ROCK_UPPER_RIGHT_SKI_TRACK"
+   "vor_1963": false,
+   "gleich_wie": "MM_NEU_INTERSECTION_ROCK_UPPER_RIGHT_SKI_TRACK",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_INTERSECTION_ROCK_ABSTIEG",
    "name": "Abseilen nach Norden und abklettern",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1966,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -997,7 +1001,8 @@
    "gesucht": [
     "Intersection Rock Joshua Tree descent rappel downclimb route"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_orte": "",

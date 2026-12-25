@@ -19,69 +19,75 @@
   },
   {
    "art": "lager",
-   "name": "Basislager am Hayes-Gletscher (4.900 Fuß, Lage aus dem Gitter)",
+   "name": "Basislager am Hayes-Gletscher (4.900 Fuß)",
    "lat": 63.6855,
    "lon": -146.727,
    "z": 1494,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://publications.americanalpineclub.org/articles/12194232300"
+   "quelle": "https://publications.americanalpineclub.org/articles/12194232300",
+   "offen": "Name war „Basislager am Hayes-Gletscher (4.900 Fuß, Lage aus dem Gitter)“."
   },
   {
    "art": "lager",
-   "name": "Landeplatz auf dem Trident-Gletscher (7.000 Fuß, Lage aus dem Gitter)",
+   "name": "Landeplatz auf dem Trident-Gletscher (7.000 Fuß)",
    "lat": 63.61,
    "lon": -146.659,
    "z": 2134,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://tokairservice.com/eastern-alaska-range/mount-hayes"
+   "quelle": "https://tokairservice.com/eastern-alaska-range/mount-hayes",
+   "offen": "Name war „Landeplatz auf dem Trident-Gletscher (7.000 Fuß, Lage aus dem Gitter)“."
   },
   {
    "art": "markant",
-   "name": "Levi's Bump auf dem Ostgrat (9.800 Fuß, Lage aus dem Gitter)",
+   "name": "Levi's Bump auf dem Ostgrat (9.800 Fuß)",
    "lat": 63.6245,
    "lon": -146.682,
    "z": 2987,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://tokairservice.com/eastern-alaska-range/mount-hayes"
+   "quelle": "https://tokairservice.com/eastern-alaska-range/mount-hayes",
+   "offen": "Name war „Levi's Bump auf dem Ostgrat (9.800 Fuß, Lage aus dem Gitter)“."
   },
   {
    "art": "markant",
-   "name": "Notch Camp am Einschnitt im Nordgrat (Höhe geschätzt)",
+   "name": "Notch Camp am Einschnitt im Nordgrat",
    "lat": 63.6435,
    "lon": -146.714,
    "z": 3050,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://publications.americanalpineclub.org/articles/12194232300"
+   "quelle": "https://publications.americanalpineclub.org/articles/12194232300",
+   "offen": "Name war „Notch Camp am Einschnitt im Nordgrat (Höhe geschätzt)“."
   },
   {
    "art": "markant",
-   "name": "Südgipfel (Höhe geschätzt, Gitter 3.728 m)",
+   "name": "Südgipfel",
    "lat": 63.556,
    "lon": -146.602,
    "z": 3750,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://publications.americanalpineclub.org/articles/13201213126/Mt-Hayes-Northeast-Face-to-South-Buttress-Thicker-Than-Thieves"
+   "quelle": "https://publications.americanalpineclub.org/articles/13201213126/Mt-Hayes-Northeast-Face-to-South-Buttress-Thicker-Than-Thieves",
+   "offen": "Name war „Südgipfel (Höhe geschätzt, Gitter 3.728 m)“."
   },
   {
    "art": "scharte",
-   "name": "Sattel zwischen Südgipfel und Hauptgipfel (Lage und Höhe aus dem Gitter)",
+   "name": "Sattel zwischen Südgipfel und Hauptgipfel",
    "lat": 63.5845,
    "lon": -146.648,
    "z": 2880,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://alpinist.com/newswire/trio-makes-15000-traverse-in-hayes-range/"
+   "quelle": "https://alpinist.com/newswire/trio-makes-15000-traverse-in-hayes-range/",
+   "offen": "Name war „Sattel zwischen Südgipfel und Hauptgipfel (Lage und Höhe aus dem Gitter)“."
   }
  ],
  "bemerkung_orte": "Gipfel nach Wikipedia (63 37 15 N, 146 42 55 W), Höhe 4.216 m (13.832 Fuß), das Höhengitter zeigt 4.185 m. Zwischenpunkte sind aus dem Höhengitter berechnet, deshalb geschätzt. Der Südgipfel liegt nach dem Gitter auf 3.728 m, der AAJ rechnet 1.300 Fuß unter dem Hauptgipfel (rund 3.820 m).",
@@ -104,7 +110,7 @@
    "linie_art": "grat",
    "wegpunkte": [
     {
-     "name": "Landeplatz auf dem Trident-Gletscher (7.000 Fuß, Lage aus dem Gitter)",
+     "name": "Landeplatz auf dem Trident-Gletscher (7.000 Fuß)",
      "lat": 63.61,
      "lon": -146.659,
      "z": 2134,
@@ -252,7 +258,7 @@
    "name": "Westgrat (Begehung in den 1970ern vom Turkey-Gletscher)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1975,
    "erstbegeher": "Namen unbekannt, Begehung in den 1970er Jahren vom Turkey-Gletscher nach Auskunft örtlicher Bergsteiger",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -385,14 +391,14 @@
     "Mount Hayes second ascent third ascent history 1941 Washburn north ridge later ascents before 1970 AAJ Hayes Range"
    ],
    "vor_1963": false,
-   "jahr_genau": null
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOUNT_HAYES_SOUTH_FACE",
    "name": "Südpfeiler vom Susitna-Gletscher zum Südgipfel und über den Verbindungsgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1980,
    "erstbegeher": "Namen der ersten Begeher unbekannt, nach Benowitz oft begangen vom Susitna- und Turkey-Gletscher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -425,7 +431,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Südgipfel (Höhe geschätzt, Gitter 3.728 m)",
+     "name": "Südgipfel",
      "lat": 63.556,
      "lon": -146.602,
      "z": 3750,
@@ -604,7 +610,7 @@
     "Mount Hayes second ascent third ascent history 1941 Washburn north ridge later ascents before 1970 AAJ Hayes Range"
    ],
    "vor_1963": false,
-   "jahr_genau": null
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MOUNT_HAYES_NORTH_RIDGE_FIRST_ASCENT",
@@ -623,7 +629,7 @@
    "linie_art": "grat",
    "wegpunkte": [
     {
-     "name": "Basislager am Hayes-Gletscher (4.900 Fuß, Lage aus dem Gitter)",
+     "name": "Basislager am Hayes-Gletscher (4.900 Fuß)",
      "lat": 63.6855,
      "lon": -146.727,
      "z": 1494,
@@ -1280,7 +1286,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Südgipfel (Höhe geschätzt, Gitter 3.728 m)",
+     "name": "Südgipfel",
      "lat": 63.556,
      "lon": -146.602,
      "z": 3750,
@@ -1506,7 +1512,7 @@
    "name": "Leichtester Weg, Ostgrat",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1972,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1518,7 +1524,7 @@
    "linie_art": "grat",
    "wegpunkte": [
     {
-     "name": "Landeplatz auf dem Trident-Gletscher (7.000 Fuß, Lage aus dem Gitter)",
+     "name": "Landeplatz auf dem Trident-Gletscher (7.000 Fuß)",
      "lat": 63.61,
      "lon": -146.659,
      "z": 2134,
@@ -1657,14 +1663,15 @@
     "Treffer https://en.wikipedia.org/wiki/Mount_Hayes"
    ],
    "vor_1963": false,
-   "gleich_wie": "ROUTE_MOUNT_HAYES_EAST_RIDGE_FIRST_ASCENT_ROUTE"
+   "gleich_wie": "ROUTE_MOUNT_HAYES_EAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "jahr_genau": "genau"
   },
   {
    "id": "MM_NEU_MOUNT_HAYES_ABSTIEG",
    "name": "Üblicher Abstieg, Ostgrat zum Trident-Gletscher",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1972,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1676,7 +1683,7 @@
    "linie_art": "grat",
    "wegpunkte": [
     {
-     "name": "Landeplatz auf dem Trident-Gletscher (7.000 Fuß, Lage aus dem Gitter)",
+     "name": "Landeplatz auf dem Trident-Gletscher (7.000 Fuß)",
      "lat": 63.61,
      "lon": -146.659,
      "z": 2134,
@@ -1815,7 +1822,8 @@
     "Abruf https://publications.americanalpineclub.org/articles/13201213126/Mt-Hayes-Northeast-Face-to-South-Buttress-Thicker-Than-Thieves"
    ],
    "vor_1963": false,
-   "gleich_wie": "ROUTE_MOUNT_HAYES_EAST_RIDGE_FIRST_ASCENT_ROUTE"
+   "gleich_wie": "ROUTE_MOUNT_HAYES_EAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "jahr_genau": "genau"
   }
  ]
 }

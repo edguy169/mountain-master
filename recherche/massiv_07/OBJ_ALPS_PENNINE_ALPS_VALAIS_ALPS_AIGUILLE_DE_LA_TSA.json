@@ -181,7 +181,7 @@
    "name": "Nordwestwand",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1971,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -262,14 +262,15 @@
     "Abruf https://summitpost.org/aiguille-de-la-tsa/353794",
     "Abruf https://www.novo-monde.com/en/climbing-aiguille-de-la-tsa/"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_AIGUILLE_DE_LA_TSA_NORTHWEST_FACE_FISSURE_1976",
    "name": "Nordwestwand und Fissure",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1976,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -350,7 +351,8 @@
     "Abruf https://summitpost.org/aiguille-de-la-tsa/353794",
     "Abruf https://www.novo-monde.com/en/climbing-aiguille-de-la-tsa/"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_AIGUILLE_DE_LA_TSA_LEICHTESTER_WEG",

@@ -55,7 +55,7 @@
    "name": "Normalweg aus dem Changping Tal",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1985,
    "erstbegeher": "nicht überliefert",
    "vor_1963": false,
    "rang_bis_1962": null,
@@ -208,14 +208,15 @@
     "四姑娘山三峰 攀登记录 冲顶 垭口 路绳 最后岩壁 上升器 大本营4400 登顶全过程",
     "Siguniang San Feng 5355 climb fixed ropes saddle summit pitches trip report"
    ],
-   "offen": "Die alte Bezeichnung nennt das Haizi Tal, begangen wird aber von der Seite des Changping Tals. Belegt: Lager 4300 bis 4450 m, Rinne 30 bis 40 Grad zum Sattel auf 5000 m, Südostgrat, Fixseile nahe am Gipfel in drei Stücken, Querung kurz vor dem Gipfel. Höhen der Seile und der Querung geschätzt. Jahr der ersten Begehung nicht überliefert"
+   "offen": "Die alte Bezeichnung nennt das Haizi Tal, begangen wird aber von der Seite des Changping Tals. Belegt: Lager 4300 bis 4450 m, Rinne 30 bis 40 Grad zum Sattel auf 5000 m, Südostgrat, Fixseile nahe am Gipfel in drei Stücken, Querung kurz vor dem Gipfel. Höhen der Seile und der Querung geschätzt. Jahr der ersten Begehung nicht überliefert",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_SIGUNIANG_SHAN_SAN_FENG_PEAK_TRAVERSE_LINKING_RIDGE",
    "name": "Verbindungsgrat zwischen Er Feng und San Feng",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 2012,
    "erstbegeher": "nicht überliefert",
    "vor_1963": false,
    "rang_bis_1962": null,
@@ -364,14 +365,15 @@
     "大峰二峰连登 U型槽 垭口 横切 路线 绳索 从大峰到二峰 穿越攀登记录",
     "四姑娘山二峰到三峰 山脊 连接路线 横切 下到三峰垭口 穿越记录"
    ],
-   "offen": "Belegt ist die Verbindung als Überschreitung aller drei Gipfel, dabei in umgekehrter Richtung beschrieben. Es geht vom Er Feng runter zum Sattel. Winterüberschreitung in 13 Stunden durch Li Zongli. Keine Quelle nennt den Verlauf in Seillängen. Grade geschätzt"
+   "offen": "Belegt ist die Verbindung als Überschreitung aller drei Gipfel, dabei in umgekehrter Richtung beschrieben. Es geht vom Er Feng runter zum Sattel. Winterüberschreitung in 13 Stunden durch Li Zongli. Keine Quelle nennt den Verlauf in Seillängen. Grade geschätzt",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_SIGUNIANG_SHAN_SAN_FENG_LEICHTESTER_WEG",
    "name": "Leichtester Weg: Normalweg aus dem Changping Tal",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1985,
    "erstbegeher": "nicht überliefert",
    "vor_1963": false,
    "rang_bis_1962": null,
@@ -526,14 +528,15 @@
    ],
    "offen": "Gleich dem Normalweg",
    "gleich_wie": "ROUTE_SIGUNIANG_SHAN_SAN_FENG_STANDARD_HAIZI_VALLEY_SUMMIT_ROUTE",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_SIGUNIANG_SHAN_SAN_FENG_ABSTIEG",
    "name": "Abstieg über den Normalweg",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1985,
    "erstbegeher": "nicht überliefert",
    "vor_1963": false,
    "rang_bis_1962": null,
@@ -688,7 +691,8 @@
    ],
    "offen": "Üblich ist der Abstieg auf dem Anstieg. Punkte und Abschnitte in Aufstiegsrichtung",
    "gleich_wie": "ROUTE_SIGUNIANG_SHAN_SAN_FENG_STANDARD_HAIZI_VALLEY_SUMMIT_ROUTE",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

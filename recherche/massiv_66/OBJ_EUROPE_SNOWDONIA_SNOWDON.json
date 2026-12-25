@@ -1201,9 +1201,9 @@
    "name": "Crib Goch Ridge (Ostgrat und Überschreitung)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Scramble Grade 1",
@@ -1373,7 +1373,8 @@
     "https://www.summitpost.org/crib-goch/296764",
     "https://www.blacks.co.uk/blogs/article/crib-goch-snowdonia-scramble-guide"
    ],
-   "offen": "Jahr und Erstbegeher nicht belegt. Die Linie geht an den Sätteln kurz runter. Die Linie auf der Karte und die Höhen sind geschätzt."
+   "offen": "Jahr und Erstbegeher nicht belegt. Die Linie geht an den Sätteln kurz runter. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_OBJ_EUROPE_SNOWDONIA_SNOWDON_LEICHTESTER_WEG",

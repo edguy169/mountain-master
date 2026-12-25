@@ -358,7 +358,7 @@
    "name": "Polemonium–North Palisade Traverse",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1929,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -459,7 +459,8 @@
     "North Palisade big wall route southwest face buttress V first ascent granite pitches Starlight buttress",
     "Polemonium Peak first ascent traverse to North Palisade U-Notch route history"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_NORTH_PALISADE_THUNDERBOLTSILL_TRAVERSE_SEGMENT",
@@ -1063,7 +1064,7 @@
    "name": "LeConte Route von Südwesten",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1903,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1212,15 +1213,16 @@
     "North Palisade Southwest Chute LeConte Catwalk trip report second chute bowl summit block class 4",
     "North Palisade routes U-Notch couloir LeConte route Clyde couloir traverse Thunderbolt to Sill Palisade traverse first ascent"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_NORTH_PALISADE_LECONTE_ROUTE_NORTHEAST_FACE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_NORTH_PALISADE_LECONTE_ROUTE_NORTHEAST_FACE",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_NORTH_PALISADE_ABSTIEG",
    "name": "Abstieg durch die Südwestrinne",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1903,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1369,9 +1371,10 @@
     "North Palisade Southwest Chute LeConte Catwalk trip report second chute bowl summit block class 4",
     "North Palisade routes U-Notch couloir LeConte route Clyde couloir traverse Thunderbolt to Sill Palisade traverse first ascent"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "verlauf": "gelaende",
-   "gleich_wie": "ROUTE_NORTH_PALISADE_LECONTE_ROUTE_NORTHEAST_FACE"
+   "gleich_wie": "ROUTE_NORTH_PALISADE_LECONTE_ROUTE_NORTHEAST_FACE",
+   "jahr_genau": "belegt"
   }
  ],
  "bemerkung_orte": "",

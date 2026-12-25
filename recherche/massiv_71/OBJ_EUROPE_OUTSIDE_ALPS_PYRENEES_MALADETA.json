@@ -208,8 +208,8 @@
    "name": "Cresta de los Portillones",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1842,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -219,7 +219,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "grat",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Portillón Superior",
@@ -294,8 +294,8 @@
    "name": "Vía Directa in der Südwand",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1972,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -305,7 +305,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "pfeiler",
-   "vor_1963": null,
+   "vor_1963": false,
    "wegpunkte": [
     {
      "name": "Ibón de Cregüeña",
@@ -405,8 +405,8 @@
    "name": "Merlin-Diedro (Südwand)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1940,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -416,7 +416,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Einstieg zum Diedro",
@@ -513,8 +513,8 @@
    "name": "Südgrat vom Pico Abadías",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1842,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -524,7 +524,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "grat",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Ibón de Cregüeña Ostufer",
@@ -621,8 +621,8 @@
    "name": "Sommerweg über Collado Maldito",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1842,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -632,7 +632,7 @@
    "wert_eis": 1,
    "mixed": null,
    "linie_art": "gletscher",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Refugio de la Renclusa",
@@ -774,8 +774,8 @@
    "name": "Leichtester Weg (Collado de la Rimaya im Frühjahr)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1817,
+   "jahr_genau": "belegt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -785,7 +785,7 @@
    "wert_eis": 3,
    "mixed": null,
    "linie_art": "rinne",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Refugio de la Renclusa",
@@ -906,8 +906,8 @@
    "name": "Üblicher Abstieg (Rimaya-Rinne)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1817,
+   "jahr_genau": "belegt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -917,7 +917,7 @@
    "wert_eis": 3,
    "mixed": null,
    "linie_art": "rinne",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Refugio de la Renclusa",

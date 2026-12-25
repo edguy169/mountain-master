@@ -159,7 +159,7 @@
    "name": "Cresta Signal (Ost-Nordost-Grat)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1887,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -239,14 +239,15 @@
     "Abruf https://www.summitpost.org/signalkuppe-punta-gnifetti/150348",
     "Abruf https://thebmc.co.uk/barmasse-completes-his-trilogy"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_SIGNALKUPPE_EAST_FACE_DIRECTE_POUR_TOBIAS_1998",
    "name": "Ostwand, Directe pour Tobias",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1998,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -327,7 +328,8 @@
     "Abruf https://en.wikipedia.org/wiki/Signalkuppe",
     "Abruf https://www.summitpost.org/signalkuppe-punta-gnifetti/150348"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_SIGNALKUPPE_SOUTHEAST_FACE_VIAGGIO_NELLA_MEMORIA_2011",

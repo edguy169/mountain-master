@@ -979,7 +979,7 @@
    "name": "Mikado",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1996,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1038,14 +1038,15 @@
    "gesucht": [
     "Seite geöffnet https://api.camptocamp.org/routes/938540 Mikado"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CANDELLE_PILIER_BALAFRE",
    "name": "Pilier Balafré",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1941,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1120,7 +1121,8 @@
    "gesucht": [
     "Seite geöffnet https://api.camptocamp.org/routes/938531 Pilier Balafré"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CANDELLE_LEICHTESTER_WEG",
@@ -1244,7 +1246,7 @@
    "name": "Abstieg über die Nordseite mit Abseilen",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1927,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1318,7 +1320,8 @@
    ],
    "offen": "Verlauf geschätzt.",
    "gesucht": [],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

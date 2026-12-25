@@ -180,12 +180,12 @@
   },
   {
    "id": "ROUTE_SANGAY_WEST_RIDGE",
-   "name": "Westrücken (alte Liste)",
+   "name": "Westrücken",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1955,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -279,12 +279,13 @@
     "https://summitpost.org/normal-route-southwest-face/167514",
     "https://americanalpineclub.org/publications/aaj/south-america-ecuador-sangay/"
    ],
-   "offen": "Die alte Liste nennt 1955, in den gelesenen Texten kommt kein eigener Westgrat vor. Linie geschätzt.",
+   "offen": "Die alte Liste nennt 1955, in den gelesenen Texten kommt kein eigener Westgrat vor. Linie geschätzt. Name in der Recherche war „Westrücken (alte Liste)“.",
    "gesucht": [
     "Sangay volcano climbing route description first ascent 1929 La Playa northwest flank",
     "Seite geöffnet https://summitpost.org/normal-route-southwest-face/167514 other routes",
     "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-ecuador-sangay/ west side"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_SANGAY_OSTFLANKE_1966",
@@ -647,9 +648,9 @@
    "name": "Abstieg nach La Playa",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1929,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -745,7 +746,8 @@
    "offen": "Etwa drei Stunden.",
    "gesucht": [
     "Seite geöffnet https://summitpost.org/normal-route-southwest-face/167514 descent"
-   ]
+   ],
+   "jahr_genau": "belegt"
   }
  ]
 }

@@ -486,7 +486,7 @@
    "name": "Leichtester Weg: Westflanke von der Britanniahütte",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1859,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -644,15 +644,16 @@
     "Abruf https://summitpost.org/mountain/150763",
     "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rimpfischhorn-7752/alpinism/from-the-britanniahuette-via-the-west-flank-965"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_RIMPFISCHHORN_WESTFLANKE_BRITANNIAHUETTE"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_RIMPFISCHHORN_WESTFLANKE_BRITANNIAHUETTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RIMPFISCHHORN_ABSTIEG",
    "name": "Üblicher Abstieg: über die Westflanke zur Britanniahütte",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1859,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -810,8 +811,9 @@
     "Abruf https://summitpost.org/mountain/150763",
     "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rimpfischhorn-7752/alpinism/from-the-britanniahuette-via-the-west-flank-965"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_RIMPFISCHHORN_WESTFLANKE_BRITANNIAHUETTE"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_RIMPFISCHHORN_WESTFLANKE_BRITANNIAHUETTE",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

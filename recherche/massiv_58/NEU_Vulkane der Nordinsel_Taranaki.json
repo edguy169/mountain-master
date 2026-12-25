@@ -53,7 +53,7 @@
    "name": "North Ridge (Summit Track)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1885,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -196,18 +196,19 @@
     "https://planmywalk.nz/tracks/taranaki-maunga-summit-climb"
    ],
    "offen": "Markierter Sommerweg. Harry Peters fand 1885 einen Weg, der beliebt wurde, die Seite ist nicht belegt.",
-   "vor_1963": false,
+   "vor_1963": true,
    "gesucht": [
     "Mount Taranaki summit route North Egmont Northern Route Syme Hut southern route East Ridge climbing description",
     "climbnz Taranaki North Ridge route Tahurangi Lodge The Lizard Surrey Road ramp Teds Alley"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_TARANAKI_SOUTH_FACE",
    "name": "South Face über Fanthams Peak",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -330,14 +331,15 @@
    "gesucht": [
     "Mount Taranaki summit route North Egmont Northern Route Syme Hut southern route East Ridge climbing description",
     "Taranaki summit from Dawson Falls Fanthams Peak South Face Sisters West Ridge winter route climbnz"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_TARANAKI_EAST_RIDGE",
    "name": "East Ridge und Sharks Tooth",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -461,14 +463,15 @@
    "gesucht": [
     "Mount Taranaki summit route North Egmont Northern Route Syme Hut southern route East Ridge climbing description",
     "climbnz Taranaki East Ridge Curtis Ridge Shark's Tooth winter climbing routes grade"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_TARANAKI_SURREY_ROAD",
    "name": "Surrey Road",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -567,14 +570,15 @@
    "vor_1963": false,
    "gesucht": [
     "climbnz Taranaki North Ridge route Tahurangi Lodge The Lizard Surrey Road ramp Teds Alley"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_TARANAKI_LIZARD_RAMPE",
    "name": "Rampe zum Lizard unter der Surrey Road",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -670,14 +674,15 @@
    ],
    "offen": "Name der Variante nicht gelesen.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_TARANAKI_TEDS_ALLEY",
    "name": "Teds Alley",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -800,14 +805,15 @@
    "gesucht": [
     "climbnz Taranaki North Ridge route Tahurangi Lodge The Lizard Surrey Road ramp Teds Alley",
     "climbnz Taranaki East Ridge Curtis Ridge Shark's Tooth winter climbing routes grade"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_TARANAKI_CURTIS_RIDGE",
    "name": "Curtis Ridge",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -907,14 +913,15 @@
    "gesucht": [
     "climbnz Taranaki East Ridge Curtis Ridge Shark's Tooth winter climbing routes grade"
    ],
-   "fest": "lose"
+   "fest": "lose",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_TARANAKI_MANGANUI_COULOIR",
    "name": "Curtis Ridge, Upper Manganui Couloir",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -987,14 +994,15 @@
    ],
    "offen": "Nur Name und Grad belegt.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_TARANAKI_MACKAY_ROCKS",
    "name": "Curtis Ridge, Mackay Rocks",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1067,7 +1075,8 @@
    ],
    "offen": "Zuordnung der Lage angenommen.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_TARANAKI_SHARKS_TOOTH_CRATER_FACE",
@@ -1155,7 +1164,7 @@
    "name": "West Ridge",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1970,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1228,7 +1237,8 @@
    ],
    "offen": "Nur knapp erwähnt, Linie frei geschätzt.",
    "vor_1963": false,
-   "gesucht": []
+   "gesucht": [],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_TARANAKI_ERSTBESTEIGUNG_1839",
@@ -1265,7 +1275,7 @@
    "name": "Leichtester Weg (North Ridge)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1885,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1406,18 +1416,19 @@
     "https://climbnz.org.nz/nz/ni/taranaki/taranaki-mt-egmont/summit-climbs-north-egmont/north-ridge"
    ],
    "offen": "Meistbegangener und am besten markierter Weg.",
-   "vor_1963": false,
+   "vor_1963": true,
    "gesucht": [
     "climbnz Taranaki North Ridge route Tahurangi Lodge The Lizard Surrey Road ramp Teds Alley"
    ],
-   "gleich_wie": "MM_NEU_TARANAKI_NORTH_RIDGE"
+   "gleich_wie": "MM_NEU_TARANAKI_NORTH_RIDGE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_TARANAKI_ABSTIEG",
    "name": "Abstieg über den North Ridge",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1885,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1558,11 +1569,12 @@
     "https://climbnz.org.nz/nz/ni/taranaki/taranaki-mt-egmont/summit-climbs-from-north-egmont"
    ],
    "offen": "Von der Quelle als Abstieg empfohlen.",
-   "vor_1963": false,
+   "vor_1963": true,
    "gesucht": [
     "climbnz Taranaki North Ridge route Tahurangi Lodge The Lizard Surrey Road ramp Teds Alley"
    ],
-   "gleich_wie": "MM_NEU_TARANAKI_NORTH_RIDGE"
+   "gleich_wie": "MM_NEU_TARANAKI_NORTH_RIDGE",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

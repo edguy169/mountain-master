@@ -67,9 +67,9 @@
    "name": "Normalweg über El Castillo",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1880,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "PD, Hänge bis 60 Grad",
@@ -237,7 +237,8 @@
     "Chimborazo routes Whymper El Castillo normal Thielmann direct Sun Ridge north ridge first ascent climbing history",
     "Seite geöffnet https://www.summitpost.org/chimborazo/150349 normal route El Castillo",
     "Seite geöffnet https://www.summitpost.org/chimborazo/150349 climbing routes table"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_CHIMBORAZO_WHYMPER_DIRECT_EL_CORREDOR",
@@ -561,9 +562,9 @@
    "name": "Nordseite über El Castillo",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1905,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "II",
@@ -705,16 +706,17 @@
    "offen": "Linie geschätzt.",
    "gesucht": [
     "Chimborazo routes Whymper El Castillo normal Thielmann direct Sun Ridge north ridge first ascent climbing history"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CHIMBORAZO_THIELMANN_GLETSCHER",
    "name": "Nordseite über den Thielmann Gletscher",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1905,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "II bis III, 40 Grad",
@@ -857,7 +859,8 @@
    "gesucht": [
     "Chimborazo routes Whymper El Castillo normal Thielmann direct Sun Ridge north ridge first ascent climbing history",
     "Seite geöffnet https://www.summitpost.org/chimborazo/150349 Thielmann Glacier"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CHIMBORAZO_WESTWAND_1996",
@@ -1315,9 +1318,9 @@
    "name": "Leichtester Weg (über El Castillo)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1880,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "PD, Hänge bis 60 Grad",
@@ -1485,16 +1488,17 @@
     "Chimborazo routes Whymper El Castillo normal Thielmann direct Sun Ridge north ridge first ascent climbing history",
     "Seite geöffnet https://www.summitpost.org/chimborazo/150349 normal"
    ],
-   "gleich_wie": "ROUTE_CHIMBORAZO_EL_CASTILLO_WHYMPER_NORMAL_ROUTE"
+   "gleich_wie": "ROUTE_CHIMBORAZO_EL_CASTILLO_WHYMPER_NORMAL_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CHIMBORAZO_ABSTIEG",
    "name": "Abstieg über den Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1880,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -1613,7 +1617,8 @@
    "offen": "Früh absteigen wegen Steinschlag.",
    "gesucht": [
     "Seite geöffnet https://www.summitpost.org/chimborazo/150349 rockfall"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   }
  ]
 }

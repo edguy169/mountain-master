@@ -53,7 +53,7 @@
    "name": "Normalweg über den Giant's-Castle-Pass",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1941,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -202,14 +202,15 @@
     "Giant's Castle summit from top of Giant's Castle Pass hike report contour round south scramble",
     "Giant's Castle Pass trip report contour path Giant's Hut ridge scree cave hours"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_GIANTS_CASTLE_LEICHTESTER_WEG",
    "name": "Leichtester Weg (Pass)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1941,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -358,15 +359,16 @@
     "Giant's Castle summit from top of Giant's Castle Pass hike report contour round south scramble",
     "Giant's Castle Pass trip report contour path Giant's Hut ridge scree cave hours"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_GIANT_S_CASTLE_STANDARD_ESCARPMENT_ROUTE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_GIANT_S_CASTLE_STANDARD_ESCARPMENT_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_GIANTS_CASTLE_ABSTIEG",
    "name": "Abstieg über den Pass",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1941,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -515,8 +517,9 @@
     "Giant's Castle summit from top of Giant's Castle Pass hike report contour round south scramble",
     "Giant's Castle Pass trip report contour path Giant's Hut ridge scree cave hours"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_GIANT_S_CASTLE_STANDARD_ESCARPMENT_ROUTE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_GIANT_S_CASTLE_STANDARD_ESCARPMENT_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_GIANTS_CASTLE_SCHOLES",

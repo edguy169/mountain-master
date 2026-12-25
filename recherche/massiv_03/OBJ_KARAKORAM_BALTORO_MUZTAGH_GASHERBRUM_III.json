@@ -63,14 +63,15 @@
   },
   {
    "art": "lager",
-   "name": "Lager 3 1975 am Fuß der Felspyramide des Gasherbrum II (9. Juli, Höhe nicht genannt)",
+   "name": "Lager 3 1975 am Fuß der Felspyramide des Gasherbrum II (9. Juli)",
    "lat": 35.748,
    "lon": 76.64,
    "z": 7150,
    "genau": "geschätzt",
    "baujahr": 1975,
    "lager": 3,
-   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Gasherbrum%20III.pdf"
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Gasherbrum%20III.pdf",
+   "offen": "Name war „Lager 3 1975 am Fuß der Felspyramide des Gasherbrum II (9. Juli, Höhe nicht genannt)“."
   },
   {
    "art": "markant",
@@ -707,7 +708,7 @@
    "name": "Üblicher Abstieg: Südostwand zum Sattel und über die Normalroute des Gasherbrum II",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1975,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,

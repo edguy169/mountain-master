@@ -544,7 +544,7 @@
    "name": "East Ridge",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1931,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -717,7 +717,8 @@
     "Mount Conness East Ridge from Saddlebag Lake class 3 scramble description SummitPost",
     "Mount Conness SummitPost routes West Ridge North Ridge East Ridge first ascent history 1869 Clarence King"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MOUNT_CONNESS_HARDING_ROUTE_SOUTHWEST_FACE",
@@ -1149,7 +1150,7 @@
    "name": "Südhang von den Young Lakes",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1864,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1310,14 +1311,15 @@
     "Mount Conness from Young Lakes south slope class 2 route description",
     "Mount Conness class 2 from Young Lakes west slopes route Secor first ascent 1864 Clarence King route taken"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CONNESS_ABSTIEG",
    "name": "Abstieg über den Südostgrat und zum Alpine Lake",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1866,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1466,8 +1468,9 @@
     "Mount Conness descent East Ridge plateau waterfall chute back to Saddlebag Lake directions",
     "Mount Conness East Ridge from Saddlebag Lake class 3 scramble description SummitPost"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_orte": "",

@@ -394,7 +394,7 @@
    "name": "Leichtester Weg: Plaine Morte und Südwestgrat von der Wildstrubelhütte",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1858,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -544,15 +544,16 @@
     "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildstrubel-lenkerstrubel-2218/alpinism/from-west-over-the-glacier-de-la-plaine-morte-45",
     "Abruf https://en.wikipedia.org/wiki/Wildstrubel"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_WILDSTRUBEL_PLAINE_MORTE_SUEDWESTGRAT"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_WILDSTRUBEL_PLAINE_MORTE_SUEDWESTGRAT",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_WILDSTRUBEL_ABSTIEG",
    "name": "Üblicher Abstieg: über die Aufstiegslinie zur Wildstrubelhütte",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1858,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -702,8 +703,9 @@
     "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/wildstrubel-lenkerstrubel-2218/alpinism/from-west-over-the-glacier-de-la-plaine-morte-45",
     "Abruf https://en.wikipedia.org/wiki/Wildstrubel"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_WILDSTRUBEL_PLAINE_MORTE_SUEDWESTGRAT"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_WILDSTRUBEL_PLAINE_MORTE_SUEDWESTGRAT",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_WILDSTRUBEL_PLAINE_MORTE_SUEDWESTGRAT",
@@ -870,7 +872,7 @@
    "name": "Nordcouloir von der Fluhseehütte (Abstieg zur Lämmerenhütte)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1864,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1013,7 +1015,8 @@
     "Fellenberg Tritten 1856 Wildstrubel Aufstieg von der Lenk Flueseeli Couloir Nordflanke Route der Erstbesteiger Nordcouloir erstmals",
     "Wildstrubel Nordcouloir Erstbegehung Erstbefahrung Flueseehütte Couloir Westgipfel erstmals durchstiegen"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

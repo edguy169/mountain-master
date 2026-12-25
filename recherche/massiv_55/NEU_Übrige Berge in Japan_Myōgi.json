@@ -372,7 +372,7 @@
    "name": "Überschreitung des südlichen Kamms (表妙義縦走)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1925,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -542,15 +542,16 @@
     "妙義山 表妙義縦走 白雲山 相馬岳 中間道 タルワキ沢 コース 鎖場 標高",
     "妙義山 岩場 クライミングルート 金洞山 星穴岳 表妙義 登攀 初登攀 開拓史"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MYOGI_ABSTIEG",
    "name": "Abstieg über Ibara Grat und Horikiri (茨尾根)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1979,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -672,15 +673,16 @@
    "gesucht": [
     "妙義山 表妙義縦走 白雲山 相馬岳 中間道 タルワキ沢 コース 鎖場 標高"
    ],
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": false,
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MYOGI_SOMA_NORDGRAT",
    "name": "Soma Nordgrat (相馬岳北稜)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1925,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -779,14 +781,15 @@
     "妙義 筆頭岩 クライミング ルート ピッチ 金鶏山 相馬岳北稜 バリエーション 登攀",
     "妙義 相馬岳北稜 バリエーションルート 取付き ピナクル 懸垂 登攀記録 詳細"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MYOGI_HOSHIANA",
    "name": "Lochberg Hoshiana (星穴岳)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1925,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -911,8 +914,9 @@
     "星穴岳 中之岳神社 西岳 射抜き穴 結び穴 懸垂下降 クライミング ピッチ ルート図 由来",
     "妙義山 修験 開山 岩登りの歴史 星穴岳 初登頂 昭和 上毛 登攀史 木戸壁 開拓"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MYOGI_KIDO_RECHTE_KANTE",

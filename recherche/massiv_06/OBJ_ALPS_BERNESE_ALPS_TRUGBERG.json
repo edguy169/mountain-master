@@ -501,7 +501,7 @@
    "name": "Westwandrippe (von der Mönchsjochhütte über den Jungfraufirn)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1893,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -665,15 +665,15 @@
     "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2039/archive",
     "Abruf https://Summitpost.org/trugberg/268842"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_TRUGBERG_NORTHEAST_FACE",
    "name": "Nordostwand vom Ewigschneefeld (von der Mönchsjochhütte)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1893,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -912,8 +912,8 @@
     "Trugberg Erstbesteigung Route Nordwestgrat Mönchsjoch 1871 Trugberg Nordostwand Erstbegehung",
     "Trugberg Nordostwand Ewigschneefeld Erstbegehung Jahr"
    ],
-   "vor_1963": null,
-   "jahr_genau": "wahrscheinlich"
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_TRUGBERG_LEICHTESTER_WEG",

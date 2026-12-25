@@ -429,7 +429,7 @@
    "name": "North Dome Gully",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1959,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -574,7 +574,9 @@
     "https://www.summitpost.org/mountain/151630"
    ],
    "offen": "Lage der Linie geschätzt, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Leichteste Route und üblicher Abstieg, Verlauf geschätzt. Steht nicht in daten/routen.json.",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt",
+   "vor_1963": true
   }
  ]
 }

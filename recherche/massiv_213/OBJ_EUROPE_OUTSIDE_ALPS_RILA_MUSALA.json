@@ -53,7 +53,7 @@
    "name": "Borovets, Musala-Hütte, Eissee",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1889,
    "erstbegeher": "Unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -180,14 +180,15 @@
     "Musala peak routes Borovets gondola Yastrebets Musala hut Ledeno Ezero; north wall of Musala climbing first ascent; Deno Musala ridge traverse Maritsa valley route",
     "Мусала северна стена алпийски маршрут първо изкачване зимно Мусала 1920 1923 туристи изкачване история"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MUSALA_MARITSA_VALLEY_ROUTE",
    "name": "Aus dem Maritsa-Tal über Zavrachitsa und Marishki Chal",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": "Unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -311,14 +312,15 @@
     "връх Мусала изкачване маршрути Боровец хижа Мусала Ледено езеро; от долината на Марица; билен преход Дено - Мусала - Маришки чал; първо изкачване",
     "Musala peak routes Borovets gondola Yastrebets Musala hut Ledeno Ezero; north wall of Musala climbing first ascent; Deno Musala ridge traverse Maritsa valley route"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_MUSALA_RILA_HIGH_RIDGE_TRAVERSE_VIA_MUSALA",
    "name": "Rila-Höhenweg über Musala (von Westen und Süden)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": "Unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -419,14 +421,15 @@
     "Deno Irechek Musala ridge and Rila high ridge traverse Marishki chal Musala route description билен преход Маришки чал Мусала",
     "връх Мусала изкачване маршрути Боровец хижа Мусала Ледено езеро; от долината на Марица; билен преход Дено - Мусала - Маришки чал; първо изкачване"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MUSALA_DENO_IRECHEK",
    "name": "Grat über Deno, Irechek und Malka Musala",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1910,
    "erstbegeher": "Unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -572,14 +575,15 @@
     "Seite geöffnet https://summitpost.org/deno-ire-269-ek-malka-musala-musala/165646 (Grat)",
     "Deno Irechek Musala ridge and Rila high ridge traverse Marishki chal Musala route description билен преход Маришки чал Мусала"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MUSALA_WINTERWEG",
    "name": "Winterweg über den Nordostrücken",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": "Unbekannt",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -700,14 +704,15 @@
    "gesucht": [
     "Seite geöffnet https://summitpost.org/borovetz-mussala/159904 (Winter)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MUSALA_LEICHTESTER_WEG",
    "name": "Leichtester Weg: mit der Bahn nach Yastrebets",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1889,
    "erstbegeher": "Üblicher Weg",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -807,14 +812,15 @@
     "Seite geöffnet https://www.bdz.bg/en/a/musala (kürzester Weg)",
     "Seite geöffnet https://summitpost.org/borovetz-mussala/159904 (Seilbahn)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_MUSALA_ABSTIEG",
    "name": "Abstieg über den Eissee nach Yastrebets",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": "Üblicher Rückweg",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -912,7 +918,8 @@
    "gesucht": [
     "Seite geöffnet https://summitpost.org/borovetz-mussala/159904 (Abstieg)"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

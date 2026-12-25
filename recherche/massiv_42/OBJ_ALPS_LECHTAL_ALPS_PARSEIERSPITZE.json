@@ -1054,7 +1054,7 @@
    "name": "Südgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1875,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1131,14 +1131,15 @@
     "Parseierspitze Nordwand Nordostwand Eiswand Erstbegehung Skitour Befahrung Kletterer",
     "Parseierspitze Ostgrat Patrolscharte 1875 Anselm Klotz erste Begehung Lechtaler Seite Westwand 1895"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PARSEIERSPITZE_NORDGRAT",
    "name": "Nordgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1875,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1215,14 +1216,15 @@
     "Parseierspitze Nordwand Nordostwand Eiswand Erstbegehung Skitour Befahrung Kletterer",
     "Parseierspitze Ostgrat Patrolscharte 1875 Anselm Klotz erste Begehung Lechtaler Seite Westwand 1895"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PARSEIERSPITZE_WEISSER_TURM",
    "name": "Weißer Turm und Gipfelturm über den Nordgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1940,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1299,14 +1301,15 @@
     "Parseierspitze Nordwand Nordostwand Eiswand Erstbegehung Skitour Befahrung Kletterer",
     "Parseierspitze Ostgrat Patrolscharte 1875 Anselm Klotz erste Begehung Lechtaler Seite Westwand 1895"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PARSEIERSPITZE_NORDOSTWAND",
    "name": "Nordostwand",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1875,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1383,7 +1386,8 @@
     "Parseierspitze Nordwand Nordostwand Eiswand Erstbegehung Skitour Befahrung Kletterer",
     "Parseierspitze Ostgrat Patrolscharte 1875 Anselm Klotz erste Begehung Lechtaler Seite Westwand 1895"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_orte": "Baujahre der Hütten nicht gefunden."

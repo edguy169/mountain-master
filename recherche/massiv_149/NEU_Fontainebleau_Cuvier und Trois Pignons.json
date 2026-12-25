@@ -698,7 +698,7 @@
    "name": "Le Toit du Cul de Chien",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1953,
    "erstbegeher": [
     "Jo Montchaussé"
    ],
@@ -776,14 +776,15 @@
     "Toit du Cul de Chien Trois Pignons bloc première ascension cotation description",
     "Seite geöffnet https://climbing-history.org/climb/8067/le-toit-du-cul-de-chien Le Toit du Cul de Chien"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_BLEAU_PTIT_TOIT",
    "name": "Le P'tit Toit (95.2)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1953,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -858,7 +859,8 @@
    "gesucht": [
     "Seite geöffnet https://fontainebleaupassion.blogspot.com/2015/01/p-toit.html Le P'tit Toit"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_BLEAU_LEICHTESTER_WEG",
@@ -936,7 +938,7 @@
    "name": "Abstieg über die Rückseite des Blocks",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1908,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1009,7 +1011,8 @@
    ],
    "offen": "Verlauf geschätzt, Rückseite nicht belegt.",
    "gesucht": [],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

@@ -227,7 +227,7 @@
    "name": "Westroute über den Col du Mont Rouge",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1875,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -307,14 +307,15 @@
     "Abruf https://www.summitpost.org/mountain/rock/150679/ruinette-la.html",
     "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_LA_RUINETTE_SOUTHEAST_RIDGE",
    "name": "Südostgrat",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1875,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -417,14 +418,15 @@
     "Abruf https://www.summitpost.org/mountain/rock/150679/ruinette-la.html",
     "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_LA_RUINETTE_NORTHEAST_RIDGE_FROM_MONT_BLANC_DE_CHEILON",
    "name": "Nordostgrat vom Mont Blanc de Cheilon",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1875,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -504,14 +506,15 @@
     "Abruf https://www.summitpost.org/mountain/rock/150679/ruinette-la.html",
     "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_LA_RUINETTE_NORTHWEST_ICE_FACE_ARLETTAZ_FELLAY",
    "name": "Nordwest-Eiswand (Arlettaz-Fellay)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1890,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -591,7 +594,8 @@
     "Abruf https://www.summitpost.org/mountain/rock/150679/ruinette-la.html",
     "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/la-ruinette-1600/alpinism/from-the-cabane-de-chanrion-via-the-south-west-ridge-802"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_LA_RUINETTE_LEICHTESTER_WEG",

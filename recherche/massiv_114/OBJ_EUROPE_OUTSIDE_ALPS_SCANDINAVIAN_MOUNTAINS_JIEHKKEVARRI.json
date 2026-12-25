@@ -75,7 +75,7 @@
    "name": "Von Westen über den Holmbukttinden (Normalweg)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1898,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -246,14 +246,15 @@
     "Jiehkkevárri Holmbukttinden vestfra toppturrute 1899 førstebestigning Slingsby Hastings Lyngen",
     "Holmbukttinden normalvei til Jiehkkevárri fra Indre Holmbukt renne nordryggen Salen Kveita beskrivelse"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_JIEHKKEVARRI_BLAISEN_DIRECT_GLACIER_ROUTE",
    "name": "Direkt über den Blåisen",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -377,14 +378,15 @@
     "Jiehkkevárri Blåisen rute opp breen toppturbeskrivelse sprekker Lyngsdalen Holmbukt",
     "Blåisen glacier direct route Jiehkkevarri Blue Ice Glacier crevasses ski ascent northwest"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_JIEHKKEVARRI_FUGLEDALSBREEN_ROUTE",
    "name": "Über den Fugledalsbreen und die Kveita",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -532,14 +534,15 @@
     "Fugledalsbreen Jiehkkevárri ascent from Fugledalen couloir to Holmbukttinden pass description",
     "Fugledalsbreen Fugledalsskardet Jiehkkevárri rute Fugledalen nedkjøring Kveita"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_JIEHKKEVARRI_FORNESBREEN_ROUTE",
    "name": "Von Norden über den Fornesbreen",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -709,14 +712,15 @@
     "Jiehkkevárri via Fornesbreen topptur ski rute fra Fornes beskrivelse",
     "Fornesbreen Fornesdalen Jiehkkevarri glacier route north valley descent Fornes"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_JIEHKKEVARRI_LYNGSDALEN_EAST_ROUTE",
    "name": "Von Osten aus dem Lyngsdalen",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -843,7 +847,8 @@
     "Lyngsdalen route Jiehkkevarri from the east direct to summit Lyngsdalen glacier ascent description",
     "Lyngsdalen Dalbotn Jiehkkevárri bestigning fra øst bre rygg til toppen turrapport"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_JIEHKKEVARRI_SOUTHEAST_FACE",
@@ -980,7 +985,7 @@
    "name": "Leichtester Weg über den Holmbukttinden",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1898,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1149,16 +1154,17 @@
    "gesucht": [
     "Jiehkkevárri summitpost routes Holmbukttinden Blåisen Fugledalsbreen Fornesbreen Lyngsdalen"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "gleich_wie": "ROUTE_JIEHKKEVARRI_HOLMBUKTTINDEN_WEST_ROUTE",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_JIEHKKEVARRI_ABSTIEG",
    "name": "Abstieg über Kveita und Fugledalsbreen",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1304,9 +1310,10 @@
    "gesucht": [
     "Jiehkkevárri summitpost routes Holmbukttinden Blåisen Fugledalsbreen Fornesbreen Lyngsdalen"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "gleich_wie": "ROUTE_JIEHKKEVARRI_FUGLEDALSBREEN_ROUTE",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "geschätzt"
   }
  ],
  "bemerkung_fehlend": "Die Nordostrinne ist eine neuere Skiabfahrt mit Eisschlag von oben, ohne belegte Erstbegehung, deshalb nicht eingetragen. Der Südgrat wird laut AAC gelegentlich begangen, ein Verlauf ist nicht beschrieben. Das Jahr 1899 bei Wikipedia ist falsch, das Alpine Journal belegt 1897."

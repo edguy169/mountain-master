@@ -2862,7 +2862,7 @@
    "name": "Leichtester Weg (Ostgrat von der Chambe-Hütte)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1969,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3009,14 +3009,15 @@
     "Seite geöffnet https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf (route)"
    ],
    "offen": "Der Wanderführer nennt den Ostgrat als üblichen Weg auf und ab. Verlauf im Einzelnen und Höhen sind geschätzt. Jahr und erste Begeher unbekannt.",
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CHAMBE_PEAK_ABSTIEG",
    "name": "Üblicher Abstieg (Ostgrat zur Chambe-Hütte)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1969,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3163,15 +3164,16 @@
     "Seite geöffnet https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf (route)"
    ],
    "offen": "Gleiche Linie, abwärts.",
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_CHAMBE_PEAK_LEICHTESTER_WEG"
+   "vor_1963": false,
+   "gleich_wie": "MM_NEU_CHAMBE_PEAK_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CHAMBE_PEAK_WEST_RIDGE_TRAVERSE",
    "name": "West Ridge Traverse",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1976,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3293,7 +3295,8 @@
     "Seite geöffnet https://besthike.com/wp-content/uploads/2023/01/hiking-guide-to-mount-mulanje.pdf (nur erwähnt)"
    ],
    "offen": "Belegt ist nur, dass es eine Überschreitung über den Westgrat ohne Weg gibt. Linie und Schwierigkeit sind geschätzt.",
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

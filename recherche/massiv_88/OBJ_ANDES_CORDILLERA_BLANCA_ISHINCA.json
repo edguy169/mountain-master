@@ -496,9 +496,9 @@
    "name": "Südostgrat von der Quebrada Cojup",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 2008,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -578,7 +578,8 @@
    "offen": "Nur durch einen Eintrag im Gipfelbuch von 2008 belegt. Jahr der ersten Begehung, Grad und Linie unbekannt, Werte geschätzt.",
    "gesucht": [
     "Ishinca south face east ridge new route AAJ"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_ISHINCA_LEICHTESTER_WEG",
@@ -728,9 +729,9 @@
    "name": "Abstieg über den Südwestgrat",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1954,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "F",
@@ -858,7 +859,8 @@
     "Ishinca northwest slopes southwest ridge normal route first ascent"
    ],
    "gleich_wie": "ROUTE_ISHINCA_ALTERNATE_RIDGE_GLACIER_ROUTE",
-   "verlauf": "gelaende"
+   "verlauf": "gelaende",
+   "jahr_genau": "belegt"
   }
  ]
 }

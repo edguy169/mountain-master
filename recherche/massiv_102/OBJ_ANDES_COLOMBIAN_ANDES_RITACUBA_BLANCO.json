@@ -56,9 +56,9 @@
    "name": "Normalweg über den Gletscher von Westen",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1946,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "leicht",
@@ -182,7 +182,8 @@
     "Ritacuba Blanco ruta normal cara oeste ascenso cumbre Cocuy",
     "Ritacuba Blanco escalada pared este arista norte vía nueva primera ascensión 1946",
     "Ritacuba Blanco north ridge new route east face Cocuy American Alpine Journal"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RITACUBA_BLANCO_TIERRA_DE_CONDORES",
@@ -582,9 +583,9 @@
    "name": "Leichtester Weg (Gletscher von Westen)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1946,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "leicht",
@@ -705,16 +706,17 @@
    "gesucht": [
     "Ritacuba Blanco ruta normal cara oeste ascenso cumbre Cocuy"
    ],
-   "gleich_wie": "ROUTE_RITACUBA_BLANCO_WEST_NORMAL_GLACIER_ROUTE"
+   "gleich_wie": "ROUTE_RITACUBA_BLANCO_WEST_NORMAL_GLACIER_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_RITACUBA_BLANCO_ABSTIEG",
    "name": "Abstieg nach Westen",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1946,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -836,7 +838,8 @@
     "Ritacuba Blanco ruta normal cara oeste ascenso cumbre Cocuy",
     "Ritacuba Blanco escalada pared este arista norte vía nueva primera ascensión 1946",
     "Ritacuba Blanco north ridge new route east face Cocuy American Alpine Journal"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   }
  ]
 }

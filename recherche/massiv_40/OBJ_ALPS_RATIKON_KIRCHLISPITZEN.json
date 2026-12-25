@@ -61,10 +61,10 @@
  "routen": [
   {
    "id": "MM_NEU_KIRCHLISPITZEN_LEICHTESTER_WEG",
-   "name": "Leichtester Weg über die Nordseite (geschätzt)",
+   "name": "Leichtester Weg über die Nordseite",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1957,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -135,16 +135,17 @@
    "quellen": [
     "https://en.wikipedia.org/wiki/Kirchlispitzen"
    ],
-   "offen": "In keiner gelesenen Quelle beschrieben, ganz geschätzt.",
+   "offen": "In keiner gelesenen Quelle beschrieben, ganz geschätzt. Name in der Recherche war „Leichtester Weg über die Nordseite (geschätzt)“.",
    "gesucht": [],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KIRCHLISPITZEN_ABSTIEG",
    "name": "Abstieg über die Bänder nach Nordosten zum Schweizertor",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1957,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -244,8 +245,9 @@
    "gesucht": [
     "Kirchlispitzen Abstieg Schweizertor Bänder Kletterer Gipfel 7. Kirchlispitze Abseilen"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_KIRCHLISPITZEN_SOUTH_FACE_NIEDERMANNHIEBELER",

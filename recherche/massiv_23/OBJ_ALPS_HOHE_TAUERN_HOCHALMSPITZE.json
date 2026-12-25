@@ -1130,7 +1130,7 @@
    "name": "Von der Osnabrücker Hütte über die Preimlscharte",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1877,
    "erstbegeher": null,
    "rang_bis_1962": 2,
    "frei_bis_1962": true,
@@ -1309,14 +1309,15 @@
    "gesucht": [
     "Hochalmspitze Osnabrücker Hütte Preimlscharte Großelendkees Anstieg Rinne Beschreibung"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_HOCHALMSPITZE_VILLACHER_HUETTE",
    "name": "Von der Villacher Hütte über das Hochalmkees",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1877,
    "erstbegeher": null,
    "rang_bis_1962": 2,
    "frei_bis_1962": true,
@@ -1440,14 +1441,15 @@
    "gesucht": [
     "Hochalmspitze Villacher Hütte Hochalmkees Anstieg Lassacher Schulter Tourenbericht"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_HOCHALMSPITZE_SUEDPFEILER",
    "name": "Südpfeiler",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1940,
    "erstbegeher": null,
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
@@ -1522,7 +1524,8 @@
    "gesucht": [
     "Hochalmspitze Südpfeiler Kletterei Seillängen Topo Tourenbericht Gneis 5"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_HOCHALMSPITZE_KLEINER_SUEDPFEILER",

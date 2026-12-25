@@ -849,7 +849,7 @@
    "name": "Mississippi Buttress Direct",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1947,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -925,7 +925,8 @@
    "gesucht": [
     "Mississippi Buttress Direct Stanage VS 4c first ascent pitch description"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_STANAGE_OLD_FRIENDS",
@@ -963,7 +964,7 @@
    "name": "Leichtester Weg (zu Fuß durch die Rinne links vom Mississippi Buttress)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1914,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1021,14 +1022,15 @@
    ],
    "offen": "Die Quelle nennt die Rinne als Abstieg. Verlauf geschätzt.",
    "gesucht": [],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_STANAGE_ABSTIEG",
    "name": "Abstieg durch die Rinne links vom Mississippi Buttress",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1914,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1086,8 +1088,9 @@
    ],
    "offen": "Gleiche Linie wie der leichteste Weg.",
    "gesucht": [],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_STANAGE_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_STANAGE_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

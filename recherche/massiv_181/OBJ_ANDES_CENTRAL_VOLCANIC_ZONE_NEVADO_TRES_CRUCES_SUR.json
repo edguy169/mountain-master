@@ -643,9 +643,9 @@
    "name": "Direkte Südroute der Expeditionen aus Mar del Plata",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 2001,
    "erstbegeher": "Expeditionen aus Mar del Plata",
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "nicht angegeben",
@@ -768,7 +768,8 @@
    "quellen": [
     "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-northern-andes-argentina-ten-years-of-exploration-in-the-puna-de-atacama/"
    ],
-   "offen": "Zwischen 1998 und 2005, genaues Jahr nicht gefunden. Verlauf geschätzt."
+   "offen": "Zwischen 1998 und 2005, genaues Jahr nicht gefunden. Verlauf geschätzt.",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_NEVADO_TRES_CRUCES_SUR_RUTA_ETXERAT",

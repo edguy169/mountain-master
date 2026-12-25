@@ -1431,9 +1431,9 @@
    "name": "Abstieg über den Glacier d’Ossoue",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1837,
    "erstbegeher": "unbekannt",
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": 4,
    "frei_bis_1962": null,
    "grad_original": "F+, Gipfelfels II abklettern",
@@ -1540,7 +1540,8 @@
    ],
    "offen": "Gleiche Linie wie die Voie Normale, oben einige Meter abklettern. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
    "verlauf": "gelaende",
-   "gleich_wie": "ROUTE_PIQUE_LONGUE_DU_VIGNEMALE_VOIE_NORMALE_VIA_GLACIER_DOSSOUE"
+   "gleich_wie": "ROUTE_PIQUE_LONGUE_DU_VIGNEMALE_VOIE_NORMALE_VIA_GLACIER_DOSSOUE",
+   "jahr_genau": "belegt"
   }
  ]
 }

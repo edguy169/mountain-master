@@ -481,9 +481,9 @@
    "name": "Abstieg wie der Aufstieg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1951,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "PD",
@@ -581,7 +581,8 @@
     "Seite geöffnet https://www.summitpost.org/pisco-oeste-western-pisco/150282 descent",
     "Nevado Pisco normal route southwest ridge description Refugio Perú moraine first ascent 1951 other routes south face",
     "Pisco Oeste 5752 new route south face OR northeast face OR east ridge Bouchard route Peru"
-   ]
+   ],
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_PISCO_SUEDOSTPFEILER_1976",
@@ -1515,12 +1516,12 @@
    "name": "El Camino Secreto de Hermann Kichner (Südwand)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 2002,
    "erstbegeher": [
     "Florian Burger",
     "Beto Pinto"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "5.10- A1, 50 bis 90 Grad",
@@ -1664,7 +1665,8 @@
     "Seite geöffnet https://alpinist.com/?p=52912 El Camino Secreto",
     "Nevado Pisco normal route southwest ridge description Refugio Perú moraine first ascent 1951 other routes south face",
     "Pisco Oeste 5752 new route south face OR northeast face OR east ridge Bouchard route Peru"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PISCO_VIA_TRAVERSIADE",

@@ -242,8 +242,8 @@
    "name": "Espadas-Grat (Überschreitung zum Posets)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1866,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -253,7 +253,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "grat",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Collado de Eriste",
@@ -413,8 +413,8 @@
    "name": "Nordgrat",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1866,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -424,7 +424,7 @@
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "grat",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Auslauf des Nordgrats",
@@ -532,8 +532,8 @@
    "name": "Westseite von Viadós (Nordgrat von Westen)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1866,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -543,7 +543,7 @@
    "wert_eis": 1,
    "mixed": null,
    "linie_art": "flanke",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Granjas de Viadós",
@@ -686,8 +686,8 @@
    "name": "Jean-Arlaud-Rinne",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1866,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -697,7 +697,7 @@
    "wert_eis": 3,
    "mixed": null,
    "linie_art": "rinne",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Fuß des Gletschers",
@@ -801,8 +801,8 @@
    "name": "Nordseite von Estós über die beiden Gletscher",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1866,
+   "jahr_genau": "geschätzt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -812,7 +812,7 @@
    "wert_eis": 1,
    "mixed": null,
    "linie_art": "gletscher",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Refugio de Estós",
@@ -955,8 +955,8 @@
    "name": "Leichtester Weg (Ruta Real)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1856,
+   "jahr_genau": "belegt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -966,7 +966,7 @@
    "wert_eis": 2,
    "mixed": null,
    "linie_art": "rinne",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Refugio Ángel Orús",
@@ -1110,8 +1110,8 @@
    "name": "Üblicher Abstieg (Canal Fonda)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "jahr_genau": null,
+   "jahr": 1856,
+   "jahr_genau": "belegt",
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1121,7 +1121,7 @@
    "wert_eis": 2,
    "mixed": null,
    "linie_art": "rinne",
-   "vor_1963": null,
+   "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Refugio Ángel Orús",

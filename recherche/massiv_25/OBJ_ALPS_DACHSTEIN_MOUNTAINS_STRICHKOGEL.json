@@ -366,7 +366,7 @@
    "name": "Üblicher Abstieg über den Normalweg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -515,8 +515,9 @@
     "Strichkogel Gosaukamm Wanderung Tiefenkar Schartl Gipfel Theodor Körner Hütte",
     "Strichkogel hike from Stuhlalm ascent route description Gosaukamm"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_STRICHKOGEL_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_STRICHKOGEL_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_STRICHKOGEL_GOSAUKAMM_RIDGE_TRAVERSE_LINE",

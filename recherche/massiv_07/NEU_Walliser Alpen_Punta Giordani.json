@@ -44,7 +44,7 @@
    "name": "Leichtester Weg: von Punta Indren über den Indrengletscher",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1801,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -201,7 +201,8 @@
     "Abruf https://www.summitpost.org/view_object.php?object_id=155131",
     "Abruf https://alpinejournal.org.uk/Contents/Contents_1884_files/AJ 1884 Vol 12 65-77 Conway Monte Rosa.pdf"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_PUNTA_GIORDANI_VON_MANTOVA_UEBER_INDRENGLETSCHER",
@@ -342,7 +343,7 @@
    "name": "Üblicher Abstieg: Aufstiegsroute zurück nach Punta Indren",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1801,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -499,8 +500,9 @@
     "Abruf https://www.summitpost.org/view_object.php?object_id=155131",
     "Abruf https://alpinejournal.org.uk/Contents/Contents_1884_files/AJ 1884 Vol 12 65-77 Conway Monte Rosa.pdf"
    ],
-   "vor_1963": null,
-   "gleich_wie": "MM_NEU_PUNTA_GIORDANI_LEICHTESTER_WEG"
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_PUNTA_GIORDANI_LEICHTESTER_WEG",
+   "jahr_genau": "geschätzt"
   }
  ]
 }

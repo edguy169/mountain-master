@@ -4469,7 +4469,7 @@
    "name": "Üblicher Abstieg zum Ellmauer Tor",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1886,
    "erstbegeher": "kein Erstbegeher",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -4594,7 +4594,8 @@
    "gesucht": [
     "Fleischbank Abstieg Herrweg Abseilpiste Christaturmscharte Beschreibung"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   }
  ]
 }

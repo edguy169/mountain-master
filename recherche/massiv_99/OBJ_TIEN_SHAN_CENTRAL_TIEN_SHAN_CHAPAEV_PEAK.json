@@ -669,9 +669,9 @@
    "name": "Leichtester Weg: Westsattel und Ostgrat",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1937,
    "erstbegeher": "üblicher Weg zum Westsattel des Khan Tengri",
-   "vor_1963": false,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "kein Grad gelesen",
@@ -816,16 +816,17 @@
     "пик Чапаева 6371 маршруты первовосхождение 1937 по восточному гребню 5А северный гребень с ледника Северный Иныльчек южная стена Шашка Урубко",
     "восхождение на пик Чапаева 6371 с перемычки по восточному гребню; по северному гребню 1995 казахстанские альпинисты",
     "пик Чапаева по западной части южной стены 1980 Жура 6Б"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_CHAPAEV_ABSTIEG",
    "name": "Abstieg: Ostgrat und Semjonowski-Gletscher",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1937,
    "erstbegeher": "Linie des leichtesten Wegs",
-   "vor_1963": false,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Abklettern und Abseilen",
@@ -972,7 +973,8 @@
     "пик Чапаева 1937 Тютюнников первое восхождение маршрут ледник Семеновского описание",
     "пик Чапаева 6371 маршруты первовосхождение 1937 по восточному гребню 5А северный гребень с ледника Северный Иныльчек южная стена Шашка Урубко",
     "восхождение на пик Чапаева 6371 с перемычки по восточному гребню; по северному гребню 1995 казахстанские альпинисты"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   }
  ]
 }

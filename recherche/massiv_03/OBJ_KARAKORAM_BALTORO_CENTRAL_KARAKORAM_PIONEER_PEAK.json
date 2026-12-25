@@ -19,25 +19,27 @@
   },
   {
    "art": "lager",
-   "name": "Basislager am Fuß des Golden Throne (Höhe geschätzt, 5100 m)",
+   "name": "Basislager am Fuß des Golden Throne (5100 m)",
    "lat": 35.68667,
    "lon": 76.655,
    "z": 5100,
    "genau": "geschätzt",
    "baujahr": 1892,
    "lager": 0,
-   "quelle": "https://www.himalaya-info.org/PDF-Dateien/K2%201856%20-%201934.pdf"
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/K2%201856%20-%201934.pdf",
+   "offen": "Name war „Basislager am Fuß des Golden Throne (Höhe geschätzt, 5100 m)“."
   },
   {
    "art": "lager",
-   "name": "Hochlager auf dem Plateau über dem Eisbruch (geschätzt, 5750 m)",
+   "name": "Hochlager auf dem Plateau über dem Eisbruch (5750 m)",
    "lat": 35.67,
    "lon": 76.655,
    "z": 5750,
    "genau": "geschätzt",
    "baujahr": 1892,
    "lager": 1,
-   "quelle": "https://alpinejournal.org.uk/Contents/Contents_1893_files/AJ%201893%20Vol%2016%20413-422%20Conway%20Karakorams.pdf"
+   "quelle": "https://alpinejournal.org.uk/Contents/Contents_1893_files/AJ%201893%20Vol%2016%20413-422%20Conway%20Karakorams.pdf",
+   "offen": "Name war „Hochlager auf dem Plateau über dem Eisbruch (geschätzt, 5750 m)“."
   }
  ],
  "bemerkung_orte": "Gipfelhöhe 6501 m aus der Liste (Wikipedia). Lager aus dem Höhengitter (Copernicus 30 m) auf die geschätzte Höhe gelegt und deshalb geschätzt. Die Höhe des Gipfels wird in den Quellen sehr verschieden angegeben (6501 bis 7010 m).",
@@ -60,14 +62,14 @@
    "linie_art": "grat",
    "wegpunkte": [
     {
-     "name": "Basislager am Fuß des Golden Throne (Höhe geschätzt, 5100 m)",
+     "name": "Basislager am Fuß des Golden Throne (5100 m)",
      "lat": 35.68667,
      "lon": 76.655,
      "z": 5100,
      "genau": "geschätzt"
     },
     {
-     "name": "Hochlager auf dem Plateau über dem Eisbruch (geschätzt, 5750 m)",
+     "name": "Hochlager auf dem Plateau über dem Eisbruch (5750 m)",
      "lat": 35.67,
      "lon": 76.655,
      "z": 5750,
@@ -152,14 +154,14 @@
    "linie_art": "grat",
    "wegpunkte": [
     {
-     "name": "Basislager am Fuß des Golden Throne (Höhe geschätzt, 5100 m)",
+     "name": "Basislager am Fuß des Golden Throne (5100 m)",
      "lat": 35.68667,
      "lon": 76.655,
      "z": 5100,
      "genau": "geschätzt"
     },
     {
-     "name": "Hochlager auf dem Plateau über dem Eisbruch (geschätzt, 5750 m)",
+     "name": "Hochlager auf dem Plateau über dem Eisbruch (5750 m)",
      "lat": 35.67,
      "lon": 76.655,
      "z": 5750,
@@ -239,14 +241,14 @@
    "linie_art": "grat",
    "wegpunkte": [
     {
-     "name": "Basislager am Fuß des Golden Throne (Höhe geschätzt, 5100 m)",
+     "name": "Basislager am Fuß des Golden Throne (5100 m)",
      "lat": 35.68667,
      "lon": 76.655,
      "z": 5100,
      "genau": "geschätzt"
     },
     {
-     "name": "Hochlager auf dem Plateau über dem Eisbruch (geschätzt, 5750 m)",
+     "name": "Hochlager auf dem Plateau über dem Eisbruch (5750 m)",
      "lat": 35.67,
      "lon": 76.655,
      "z": 5750,

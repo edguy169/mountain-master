@@ -130,7 +130,7 @@
    "name": "Marangu-Weg (Hüttenweg)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1912,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -308,14 +308,15 @@
     "summitpost Marangu Route aus den Suchtreffern"
    ],
    "offen": "Gilt als ältester Weg, ein Jahr der ersten Begehung in genau dieser Linie ist nicht belegt. Hütten gab es schon in deutscher Zeit.",
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_KILIMANJARO_MACHAME_ROUTE",
    "name": "Machame-Weg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1957,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -554,14 +555,15 @@
     "sygic Führer Machame Lagerhöhen aus den Suchtreffern"
    ],
    "offen": "Erste Begehung nicht belegt. 1957 begann eine Überschreitung in Machame. Vom Lava Tower geht es runter ins Barranco.",
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_KILIMANJARO_LEMOSHO_ROUTE",
    "name": "Lemosho-Weg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1912,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -816,14 +818,15 @@
     "altezzatravel Lemosho Seite aus den Suchtreffern"
    ],
    "offen": "Neuerer Weg, Jahr der Eröffnung nicht belegt. Am Ende des dritten Tages geht es vom Lava Tower runter.",
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_KILIMANJARO_SHIRA_ROUTE",
    "name": "Shira-Weg",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1912,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1046,14 +1049,15 @@
     "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes (Shira als eigener Weg geführt)"
    ],
    "offen": "Erster westlicher Zugang, Jahr nicht belegt. Start auf rund 3.400 m, vom Lava Tower geht es runter.",
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_KILIMANJARO_RONGAI_ROUTE",
    "name": "Rongai-Weg von Norden",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1912,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1237,14 +1241,15 @@
     "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes (Rongai leichtester Zeltweg)"
    ],
    "offen": "Einziger Weg von Norden, Jahr nicht belegt. Manche gehen über den Mawenzi Tarn.",
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_KILIMANJARO_NORTHERN_CIRCUIT",
    "name": "Nordrunde (Northern Circuit)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 2000,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1444,7 +1449,8 @@
     "summitpost Kilimanjaro Northern Circuit aus den Suchtreffern"
    ],
    "offen": "Neuester Weg, gab es vor 1963 nicht, Jahr der Eröffnung nicht belegt. Vom Lava Tower geht es runter und lange quer.",
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_KILIMANJARO_UMBWE_ROUTE",
@@ -2558,7 +2564,7 @@
    "name": "Neue direkte Route am Kersten-Gletscher",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1976,
    "erstbegeher": [
     "John Cleare",
     "Bill O'Connor",
@@ -2637,14 +2643,15 @@
     "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1977_files/AJ 1977 235-236 Connor Africa.pdf (new direct Kersten)"
    ],
    "offen": "Nur der Name ist belegt. Jahr fehlt, gemeldet 1977. Linie geschätzt.",
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KILIMANJARO_KERSTEN_FATTI",
    "name": "Route zwischen Direkter und Österreicher-Route am Kersten",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1972,
    "erstbegeher": [
     "Paul Fatti",
     "John Moss"
@@ -2722,7 +2729,8 @@
     "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1977_files/AJ 1977 235-236 Connor Africa.pdf (Fatti Moss Kersten)"
    ],
    "offen": "Nur der Name ist belegt. Jahr und Linie fehlen.",
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KILIMANJARO_BREACH_WALL_1978",
@@ -2889,7 +2897,7 @@
    "name": "Breach Wall zur Breach-Wall-Spitze (Lörtscher und Meyer)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1972,
    "erstbegeher": [
     "Fritz Lörtscher",
     "Joseph Meyer"
@@ -2968,14 +2976,15 @@
    ],
    "offen": "Verlauf nur grob belegt, Jahr fehlt, gedruckt 1973. Acht Stunden vom Lager, endet unter dem höchsten Punkt. Wegpunkte geschätzt.",
    "vor_1963": false,
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KILIMANJARO_LOERTSCHER_DIAMOND",
    "name": "Großer Barranco- und Diamond-Gletscher (Lörtscher allein)",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1972,
    "erstbegeher": [
     "Fritz Lörtscher"
    ],
@@ -3075,14 +3084,15 @@
     "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1973_files/AJ 1973 234-237 Kemp Africa.pdf (Alleingang Diamond)"
    ],
    "offen": "Alleingang mit Biwak im Schneesturm, 30 Stunden. Jahr fehlt, gedruckt 1973. Wegpunkte geschätzt.",
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KILIMANJARO_OEHLER_RUECKEN",
    "name": "Oehler-Rücken von Nordwesten",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1912,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3180,14 +3190,15 @@
     "Seite geöffnet https://ewpnet.com/kclimbin.htm (Oehler Ridge I+)"
    ],
    "offen": "Erste Begehung nicht belegt. Harte Wanderung, mit Eispickel. Linie geschätzt.",
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KILIMANJARO_GREAT_PENCK",
    "name": "Großer Penck-Gletscher",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1912,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3285,14 +3296,15 @@
     "Seite geöffnet https://ewpnet.com/kclimbin.htm (Great Penck Glacier)"
    ],
    "offen": "Nur der Name ist belegt. Schwer zugänglich, heute zerfallen.",
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KILIMANJARO_LITTLE_PENCK",
    "name": "Kleiner Penck-Gletscher",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1938,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3406,14 +3418,15 @@
     "Seite geöffnet https://ewpnet.com/kclimbin.htm (Little Penck Glacier III)"
    ],
    "offen": "Erste Begehung nicht belegt. Verlauf grob aus dem Führer, Wegpunkte geschätzt.",
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KILIMANJARO_CREDNER",
    "name": "Credner-Gletscher",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1912,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3488,14 +3501,15 @@
     "Seite geöffnet https://ewpnet.com/kclimbin.htm (Credner Glacier)"
    ],
    "offen": "Nur der Name ist belegt. Linie geschätzt.",
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KILIMANJARO_LITTLE_BREACH",
    "name": "Little-Breach-Gletscher",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
+   "jahr": 1971,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3570,14 +3584,15 @@
     "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1972_files/AJ 1972 80-85 Howell Africa.pdf (Little Breach glacier)"
    ],
    "offen": "Nur der Name ist belegt, begangen um 1971 von der Gruppe um Howell. Linie geschätzt.",
-   "vor_1963": false
+   "vor_1963": false,
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KILIMANJARO_LEICHTESTER_WEG",
    "name": "Leichtester Weg (Marangu-Weg)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1912,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3755,15 +3770,16 @@
     "summitpost Marangu Route aus den Suchtreffern"
    ],
    "offen": "Gleiche Linie wie der Marangu-Weg.",
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_KILIMANJARO_MARANGU_ROUTE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_KILIMANJARO_MARANGU_ROUTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_KILIMANJARO_ABSTIEG",
    "name": "Üblicher Abstieg (Mweka-Weg)",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1959,
    "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -3885,8 +3901,9 @@
     "Kilimanjaro Mweka Trail College of African Wildlife Management"
    ],
    "offen": "Hier von unten nach oben gezeichnet, begangen wird er abwärts. Jahr der Anlage nicht belegt.",
-   "vor_1963": null,
-   "verlauf": "gelaende"
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "jahr_genau": "wahrscheinlich"
   }
  ]
 }

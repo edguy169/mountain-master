@@ -412,7 +412,7 @@
    "name": "Leichtester Weg: Nordwestgrat von der Cabane de Moiry",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1873,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -557,15 +557,16 @@
     "Abruf https://www.summitpost.org/route/156990/nw-ridge-normal-route.html",
     "Abruf https://en.wikipedia.org/wiki/Grand_Cornier"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_GRAND_CORNIER_NORTHWEST_RIDGE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_GRAND_CORNIER_NORTHWEST_RIDGE",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_GRAND_CORNIER_ABSTIEG",
    "name": "Üblicher Abstieg: Nordwestgrat zurück zur Cabane de Moiry",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1873,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -710,8 +711,9 @@
     "Abruf https://www.summitpost.org/route/156990/nw-ridge-normal-route.html",
     "Abruf https://en.wikipedia.org/wiki/Grand_Cornier"
    ],
-   "vor_1963": null,
-   "gleich_wie": "ROUTE_GRAND_CORNIER_NORTHWEST_RIDGE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_GRAND_CORNIER_NORTHWEST_RIDGE",
+   "jahr_genau": "belegt"
   }
  ]
 }

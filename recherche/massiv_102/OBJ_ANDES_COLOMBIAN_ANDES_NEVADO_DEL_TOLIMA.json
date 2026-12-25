@@ -67,9 +67,9 @@
    "name": "Normalweg von Süden über Las Latas und die Canaleta",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 2015,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -191,16 +191,17 @@
     "Nevado del Tolima ruta sur Cañón del Combeima ascenso cumbre primera ascensión",
     "Nevado del Tolima Colombia climbing routes first ascent south face new route",
     "Nevado del Tolima routes La Canaleta Las Latas north side first ascent 1943"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "ROUTE_NEVADO_DEL_TOLIMA_NORTH_EL_SILENCIO_ROUTE",
    "name": "Route von Norden über Arenales und den Schimmer-Gletscher",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1900,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -299,16 +300,17 @@
     "Nevado del Tolima ruta norte El Silencio ascenso cumbre glaciar",
     "Nevado del Tolima Colombia climbing routes first ascent south face new route",
     "Nevado del Tolima routes La Canaleta Las Latas north side first ascent 1943"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_NEVADO_DEL_TOLIMA_LAS_LATAS_SICHERE_VARIANTE",
    "name": "Las Latas, sichere Variante ohne Canaleta",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1910,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "bis 40 Grad",
@@ -429,7 +431,8 @@
     "Nevado del Tolima routes La Canaleta Las Latas north side first ascent 1943",
     "Nevado del Tolima ruta norte El Silencio ascenso cumbre glaciar",
     "Nevado del Tolima ruta sur Cañón del Combeima ascenso cumbre primera ascensión"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_NEVADO_DEL_TOLIMA_OSTFELSEN_VARIANTE",
@@ -602,9 +605,9 @@
    "name": "Leichtester Weg (sichere Latas-Variante)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
+   "jahr": 1910,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "bis 40 Grad",
@@ -725,16 +728,17 @@
    "gesucht": [
     "Nevado del Tolima routes La Canaleta Las Latas north side first ascent 1943"
    ],
-   "gleich_wie": "MM_NEU_NEVADO_DEL_TOLIMA_LAS_LATAS_SICHERE_VARIANTE"
+   "gleich_wie": "MM_NEU_NEVADO_DEL_TOLIMA_LAS_LATAS_SICHERE_VARIANTE",
+   "jahr_genau": "geschätzt"
   },
   {
    "id": "MM_NEU_NEVADO_DEL_TOLIMA_ABSTIEG",
    "name": "Abstieg nach Süden über Las Latas",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1910,
    "erstbegeher": [],
-   "vor_1963": null,
+   "vor_1963": true,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "",
@@ -856,7 +860,8 @@
     "Nevado del Tolima ruta sur Cañón del Combeima ascenso cumbre primera ascensión",
     "Nevado del Tolima Colombia climbing routes first ascent south face new route",
     "Nevado del Tolima ruta norte El Silencio ascenso cumbre glaciar"
-   ]
+   ],
+   "jahr_genau": "geschätzt"
   }
  ]
 }

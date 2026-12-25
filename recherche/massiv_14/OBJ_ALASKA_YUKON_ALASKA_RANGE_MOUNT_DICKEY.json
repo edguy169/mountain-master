@@ -1508,7 +1508,7 @@
    "name": "Leichtester Weg, West Face",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1955,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1622,15 +1622,16 @@
     "Treffer https://www.alpineinstitute.com/moderate-snow-climbs-in-the-alaska-range-ruth-gorge/",
     "Treffer https://www.mountainproject.com/v/105976844"
    ],
-   "vor_1963": false,
-   "gleich_wie": "ROUTE_MOUNT_DICKEY_WEST_FACE_FIRST_ASCENT_ROUTE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MOUNT_DICKEY_WEST_FACE_FIRST_ASCENT_ROUTE",
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_MOUNT_DICKEY_ABSTIEG",
    "name": "Üblicher Abstieg, West Face über den 747 Pass",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
+   "jahr": 1955,
    "erstbegeher": null,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -1744,8 +1745,9 @@
     "Abruf https://publications.americanalpineclub.org/articles/13201215289.pdf",
     "Abruf https://publications.americanalpineclub.org/articles/13201216844"
    ],
-   "vor_1963": false,
-   "gleich_wie": "ROUTE_MOUNT_DICKEY_WEST_FACE_FIRST_ASCENT_ROUTE"
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MOUNT_DICKEY_WEST_FACE_FIRST_ASCENT_ROUTE",
+   "jahr_genau": "belegt"
   }
  ]
 }
