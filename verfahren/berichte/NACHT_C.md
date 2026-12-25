@@ -20,6 +20,7 @@ Beginn 24.12.2026, 22:20 Uhr. Eine Zeile je fertige Karte, laufend ergänzt. Imm
 | 70.1 Ushba, Besengi | 890 (Liste 952) | 278649 | 97, dazu 14 | 38,0 | ja, ja | 6 Wegpunkte lagen falsch (Dych-Tau Ostgipfel, Pik Puschkin, Westliche Mischirgi, Scharte, Nordgrat und Sattel der Ushba) | Auf 10 m gerechnet. Ushba und Laila hängen über einen Talstreifen an der Besengi-Gruppe. **Später nachsehen:** Dych-Tau Ostgipfel, Pik Puschkin und Mischirgi im Modell bis 175 m zu niedrig, Dschanga Südgrat, Zacken am Fuß der Ushba Westwand (Myschljajew) |
 | 71.1 Elbrus | 170 (Liste 113) | 34655 | 14, dazu 2 | 10,8 | ja, ja | Ostgipfel, Priut 11 und Prijut Maria fehlten, nach der Landkarte ergänzt | Schneegrenze 3800. **Später nachsehen:** Prijut Maria steht etwas oberhalb von Priut 11, Pastuchow-Felsen, Start im Irik-Tal, Zacken am Fuß der Kjukjurtlju-Wand |
 | 72.1 Kasbek | 138 (Liste 113) | 41414 | 6, dazu 2 | 11,0 | ja, ja | Heiße Quellen am Nordweg standen am Hang statt im Tal, Nordweg und Überschreitung neu gelegt, Normalweg bis zum Sabertse Pass verlängert | Stepanzminda und die Gergeti Kirche liegen 3 bis 5 km außerhalb. **Später nachsehen:** Lage der Quellen, Schneegrenze, Ostwandrouten |
+| 254.1 Belucha | 117 (Liste 113) | 42562 | 8, dazu 2 | 10,0 | ja, ja | keine, Überschreitung am Sattel geglättet | Gneis, Baumgrenze 2200 und Schneegrenze 3000 geschätzt. **Später nachsehen:** Westgipfel (Hauptpunkt laut Landkarte 650 m weiter südlich) |
 
 ## Hängt
 
