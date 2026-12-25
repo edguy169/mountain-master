@@ -74,3 +74,5 @@ Vorschlag nach der Nacht: Liegt der gefundene Wandpunkt am oberen Rand des Netze
 - **Route ganz ohne Wegpunkte (Liste G, 25.12.2026, nicht geändert).** `wegpunkte.py` um Zeile 178 bricht ab (Inferno Route, 75.1). Vorschlag: solche Routen überspringen. Umgehung: `wegpunkte_genau`.
 
 - **Rücken nach der Himmelsrichtung trifft auch Zustiege (Liste G, 25.12.2026, nicht geändert).** Am Forbidden Peak kamen Zustiegspunkte auf die falsche Bergseite. Vorschlag: nur Punkte ab Wandfuß oder Gratbeginn rücken. Umgehung: `"richtung_selbst": false`.
+
+- **Handgesetzte Lager werden verschoben (Liste O, 25.12.2026, nicht geändert).** `wegpunkte.py` ab Zeile 84, `richtung_selbst` verschiebt auch Lager und übergeht `wegpunkte_korrektur`. Vorschlag: Lager und Punkte von Hand auslassen. Umgehung: `richtung_selbst` auf false.

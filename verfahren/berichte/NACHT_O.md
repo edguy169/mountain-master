@@ -11,6 +11,7 @@ Läuft seit dem 24.12.2026, 22:31 Uhr. Eine Zeile je Karte, laufend ergänzt.
 | 124.1 Khan Tengri und Pobeda | 620 km² (Liste 757) | 274.013 | 46, 12 | 51,5 | ja, ja | 185 von 310, bis 8 km |
 | 87.1 Ala Archa | 100 km² (Liste 154) | rund 53.000 | 47, 6 | 17,7 | ja, ja | Korona 410 m daneben (vierter statt sechster Turm), 0 falsch gemeldet |
 | 239.1 Kokshaal-Too | 593 km² (Liste 448) | 212.916 | 30, 4 | 37,3 | ja, ja | 0 falsch gemeldet, Pik Sabor geklärt |
+| 88.1 Pik Talgar | 225 km² (Liste 299) | 99.635 | 4, 4 | 31,9 | ja, ja | 0 falsch gemeldet |
 
 ## Höhen der NASA
 
@@ -45,6 +46,7 @@ Die ersten vier brauchen den Schlüssel also nicht und werden zuerst gebaut.
 - **124.1.** 87 % NASA, Lücken vor allem in den steilen Wänden, die dadurch zu weich sind. Marmorwand 6.146 statt 6.400 m (Gelände 6.130 m), Kartenliste berichtigt. Gestein und der Südgrat des Pobeda von China geschätzt. Am Pobeda Ost und Pik Walichanow steht je eine kleine künstliche Spitze.
 - **87.1.** 90 % NASA. Free Korea Peak in der Kartenliste auf 4.777 m berichtigt (Landkarte und Messung), in der Karte 4.765 m. Die Koronahütten fehlen in der Landkarte, das Biwak ist geschätzt. Der 18 km lange Zustieg zur Südseite des Free Korea ist geschätzt.
 - **239.1.** Ab hier nach „Sparsam bauen“. 86 % NASA, die steilsten Wände nur 30 m. **Bekannt falsch, von der Prüfung nicht gemeldet:** The Spear (2016) läuft neben Lost in China statt in der Wandmitte, Dankova 1998 beginnt im Osten statt am Grigorjew-Gletscher. Basislager geschätzt.
+- **88.1.** 93 % NASA. Lager am Bogdanowitsch-Gletscher geschätzt (Lagerplatz Nunatak der Landkarte). Der Nordostgrat geht zwischendurch 152 m bergab. Einige Gipfelnamen stehen in russischer Beugung (Gorina, Aristowa).
 
 ## Hängt
 
