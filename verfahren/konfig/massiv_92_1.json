@@ -1,0 +1,79 @@
+{
+ "nr": 85,
+ "name": "Bariloche mit Frey, Tronador",
+ "ordner": "massiv_85_bariloche_mit_frey_tronador",
+ "stueck": "92.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  85
+ ],
+ "landschaft": [
+  "grob",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32719,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 17,
+ "halbkugel": "S",
+ "bild_monate": [
+  1,
+  2,
+  3
+ ],
+ "baumgrenze": 1600,
+ "schneegrenze": 2000,
+ "hauptwind_grad": 274,
+ "res": 5,
+ "bild_res": 10,
+ "schattenseite": "Süd",
+ "spalten_geschaetzt": null,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 2,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Tronador",
+   "lat": -41.160826,
+   "lon": -71.888295,
+   "z": 3491,
+   "id": "NEU|Bariloche mit Frey|Tronador",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 65 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "offen_punkte": [
+  "Alle Höhen stammen aus dem 30-m-Modell von Copernicus.",
+  "Alle Linien hat das Programm selbst auf Grate, Rinnen und Wege gelegt, die Punkte der Recherche sind geschätzt.",
+  "Baumgrenze 1600 m und Schneegrenze 2000 m sind Erfahrungswerte für die Gegend, nicht nachgeschlagen. Gestein Andesit nach der Recherche (erloschener Vulkan).",
+  "Cumbre Chilena: Der Weg vom Reichert-Sattel um den Gipfel auf den Nordgrat ist geschätzt, ebenso die Lage der Südwand am Pico Argentino. Beide von Hand auf die Seite gesetzt, die der Name nennt."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}
