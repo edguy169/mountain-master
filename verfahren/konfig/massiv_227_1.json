@@ -1,0 +1,197 @@
+{
+ "nr": 184,
+ "name": "Mulanje Massif",
+ "ordner": "massiv_184_mulanje_massif",
+ "stueck": "227.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  184
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32736,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "S",
+ "bild_monate": [
+  3,
+  4,
+  5
+ ],
+ "baumgrenze": 1900,
+ "schneegrenze": 9999,
+ "hauptwind_grad": 120,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Syenit",
+  "fest": 0,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Gordon's Gully",
+    "gestein": "Loser, plattiger Granit",
+    "fest": 2,
+    "umkreis": [
+     -15.8979,
+     35.5304,
+     130
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Chambe Peak",
+   "lat": -15.898276,
+   "lon": 35.526191,
+   "z": 2557,
+   "id": "OBJ_SOUTHERN_AFRICA_MULANJE_MASSIF_CHAMBE_PEAK",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 149 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "Chambe Peak, Nordwestwand": 6
+ },
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "lawine_faktor": 0,
+ "gras_bis": 2600,
+ "leichteste_frei_grund": {
+  "Chambe Peak, Nordwestwand": "Die Route „West Face Direct“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 6. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a000": 6
+ },
+ "offen_punkte": [
+  "Der höchste Punkt des Chambe Peak liegt nach den freien Höhen 149 m südlich des Punkts in OpenStreetMap und Kartenliste. Die Höhe 2.557 m kommt aus der Recherche, die freien Höhen zeigen dort rund 2.510 m und wurden angehoben.",
+  "Es gibt frei nur 30-m-Höhen. Die Westwand ist in der Karte etwas flacher und glatter als in Wirklichkeit, Kamine und Dächer sind nicht zu sehen.",
+  "Fast alle Kletterrouten sind in der Recherche nur mit Name, Länge und Grad belegt. Ihre Linien sind gerechnet und geschätzt, an der Südostwand liegen sie eng nebeneinander.",
+  "Der leichteste Weg folgt dem Kamm des Ostgrats von der Chambe-Hütte. Wo genau man auf den Grat kommt, ist geschätzt.",
+  "Die Karte zeigt nur den Nordwesten des Massivs mit dem Chambe Peak, nicht den Sapitwa.",
+  "Waldgrenze mit 1.900 m und die Grenze zum Grasland sind geschätzt.",
+  "Das Satellitenbild stammt vom Ende der Regenzeit, damit Felder, Tee und Busch grün sind. In der Trockenzeit ist die Ebene braun."
+ ],
+ "wegpunkte_berichtigt": {
+  "ROUTE_CHAMBE_PEAK_NKHALANGO_KHOSWE|Fuß des Risssystems links der Roschnik-Route": [
+   -15.899204,
+   35.519917,
+   1855
+  ],
+  "ROUTE_CHAMBE_PEAK_NKHALANGO_KHOSWE|Unterer Risszug": [
+   -15.898965,
+   35.520919,
+   2000
+  ],
+  "ROUTE_CHAMBE_PEAK_NKHALANGO_KHOSWE|Eingang in Shelobs Kamin": [
+   -15.898784,
+   35.521718,
+   2130
+  ],
+  "ROUTE_CHAMBE_PEAK_NKHALANGO_KHOSWE|Ausgang aus Shelobs Kamin": [
+   -15.898581,
+   35.523033,
+   2310
+  ],
+  "ROUTE_CHAMBE_PEAK_NKHALANGO_KHOSWE|Grasbüschel unter dem Ausstieg": [
+   -15.898429,
+   35.524261,
+   2408
+  ]
+ },
+ "wegpunkte_neu": {
+  "MM_NEU_CHAMBE_PEAK_LEICHTESTER_WEG": {
+   "punkte": [
+    [
+     "Chambe-Hütte",
+     -15.90817,
+     35.54337,
+     1850
+    ],
+    [
+     "Punkt",
+     -15.9045,
+     35.5418,
+     1857
+    ],
+    [
+     "Fuß des Ostgrats",
+     -15.901,
+     35.5412,
+     1872
+    ],
+    [
+     "Untere Gratstufe im Osten",
+     -15.899,
+     35.5402,
+     2030
+    ],
+    [
+     "Punkt",
+     -15.8976,
+     35.5388,
+     2148
+    ],
+    [
+     "Punkt",
+     -15.897,
+     35.537,
+     2178
+    ],
+    [
+     "Punkt",
+     -15.897,
+     35.535,
+     2218
+    ],
+    [
+     "Felsschulter am Ostgrat",
+     -15.8972,
+     35.5335,
+     2260
+    ],
+    [
+     "Punkt",
+     -15.8971,
+     35.5318,
+     2247
+    ],
+    [
+     "Oberer Ostgrat",
+     -15.897,
+     35.53,
+     2366
+    ],
+    [
+     "Punkt",
+     -15.8973,
+     35.5284,
+     2475
+    ],
+    [
+     "Chambe Peak",
+     -15.898276,
+     35.526191,
+     2557
+    ]
+   ],
+   "enden": [
+    1872,
+    2030,
+    2260,
+    2366
+   ]
+  }
+ },
+ "wegpunkte_grund": "Leichtester Weg auf den Kamm des Ostgrats gelegt, Nkhalango Khoswe gerade durch die Westwand"
+}
