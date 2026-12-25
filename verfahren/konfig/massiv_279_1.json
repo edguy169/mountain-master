@@ -1,0 +1,77 @@
+{
+ "nr": 227,
+ "name": "Colima Volcanic Complex",
+ "ordner": "massiv_227_colima_volcanic_complex",
+ "stueck": "279.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  227
+ ],
+ "landschaft": [
+  "grob",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32613,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  12,
+  1,
+  2
+ ],
+ "baumgrenze": 4000,
+ "schneegrenze": 5350,
+ "hauptwind_grad": 229,
+ "res": 5,
+ "bild_res": 10,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 2,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Nevado de Colima",
+   "lat": 19.56334,
+   "lon": -103.60829,
+   "z": 4260,
+   "id": "OBJ_MEXICO_CENTRAL_AMERICA_SIERRA_NEVADA_NEVADO_DE_COLIMA",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 4200,
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Die Linien hat das Programm selbst gelegt, sie sind geschätzt. La Joya steht nach der Recherche (geschätzt).",
+  "Baumgrenze 4000 m ist geschätzt. Schnee und Eis gibt es hier nicht dauerhaft.",
+  "Der tätige Volcán de Colima liegt knapp südlich außerhalb der Karte, Ziel ist nur der Nevado de Colima."
+ ]
+}
