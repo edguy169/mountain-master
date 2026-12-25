@@ -28,6 +28,8 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 | [x] | massiv_06_bluemlisalp | 27 | 9 | 0 | 0 | 6 | ja, ja |
 | [x] | massiv_14_deborah | 39 | 0 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_14_russell | 10 | 0 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_29_bernina_bergell | 138 | 9 | 0 | 0 | 1 | ja, ja |
+| [x] | massiv_16_wetterstein_und_karwendel | 35 | 0 | 0 | 0 | 0 | ja, ja |
 
 ## Behalten wie vorher oder nachzusehen
 
@@ -69,3 +71,7 @@ Fertig, 145 Karten, siehe `SCHLUSS_ROUTEN_WELT.md`.
 - massiv_01_everest, Nordgipfel (Mera North) über die Gletscherhänge im Norden, Franzosen 1973: Weg nur dem Namen nach belegt: neue Lage nicht eingebaut, die Linie läge bei [[19248, 43695], [19259, 43684]] über 100 m neben der alten, obwohl sich dort keine Lage ändert, bleibt
 - massiv_03_k2, Eternal Flame (Ewige Flamme), Südpfeiler: Pendel Pendel nicht eingesetzt, kein Platz auf rund 5600 m
 - massiv_06_bluemlisalp, Normalweg von Süden ab Cabane des Audannes (Col des Eaux Froides und Glacier de Téné): neue Lage passt nicht in die Linie, bleibt
+- massiv_29_bernina_bergell, Englische Route: schwerste Stelle wäre (7, 1) statt (8, 1), bleibt
+- massiv_29_bernina_bergell, Via Nardella (Nordostpfeiler): schwerste Stelle wäre (8, 1) statt (8, 2), bleibt
+- massiv_29_bernina_bergell, Dixan: Neverland verlöre die schwerste Stelle, bleibt
+- massiv_29_bernina_bergell, Jumar Iscariota: Pendel Pendel nicht eingesetzt, kein Platz auf rund 2850 m
