@@ -1,6 +1,6 @@
 # Auftrag World Mode, die Themen
 
-Stand 25.12.2026. Vorbereitet und vom Auftraggeber gewünscht sind **Zeit, Leute und Geld**. Die übrigen fünf (Beziehungen, Planung, Expeditionen, Ruhm, Seiten) folgen erst nach zwei Prüfungen (RED 3). Plan `konzept/Codingplan_World_Mode_v8.md`, Konzept `konzept/Konzept_v451.txt`.
+Stand 25.12.2026. Vorbereitet und vom Auftraggeber gewünscht sind **Zeit, Leute und Geld**. Die übrigen fünf (Beziehungen, Planung, Expeditionen, Ruhm, Seiten) folgen erst nach zwei Prüfungen (RED 3). Plan `konzept/Codingplan_World_Mode_v9.md`, Konzept `konzept/Konzept_v451.txt`.
 
 ## Für alle Themen
 

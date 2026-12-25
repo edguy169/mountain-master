@@ -1,4 +1,4 @@
-# Mountain Master Coding-Plan World Mode v8
+# Mountain Master Coding-Plan World Mode v9
 
 Dec 25, 2026 · @Pascal
 
@@ -16,7 +16,7 @@ Der World Mode ist die Karriere rund um die Touren aus dem Prototyp. Man fängt 
 
 ## Pakete in Reihenfolge
 
-39 Pakete in neun Strängen. Die Reihenfolge folgt P135: zuerst Kalender, dann andere Kletterer und Chronik, zuletzt Alltag und Geld.
+40 Pakete in neun Strängen. Die Reihenfolge folgt P135: zuerst Kalender, dann andere Kletterer und Chronik, zuletzt Alltag und Geld.
 
 | Nr. | Paket | Was es kann | Konzept | Vorlage in verfahren/spiel | Braucht |
 | --- | --- | --- | --- | --- | --- |
@@ -53,6 +53,7 @@ Der World Mode ist die Karriere rund um die Touren aus dem Prototyp. Man fängt 
 | WM6.5 | Karriereende | Ruhiger werden, Halbrente, Rente, Ehrungen, Tod und in derselben Welt weiterspielen, aus der Halbrente zurückkommen, mit dem eigenen Kind weiterspielen | P22, P280, P289, P290, P291, P292, P295, P199, P296 | ruhiger | WM3.1, WM1.4 |
 | WM7.1 | Zuhause und Planung | Home, Planung, Reise, Kletterer, neue Route nach den Entwürfen | P304 | Entwürfe in oberflaeche/ | WM0.1 |
 | WM7.2 | Welt und Archiv | Welt, Berg mit Geschichte, alle Kletterer, eigene Geschichte | P304 | Entwürfe in oberflaeche/ | WM6.2 |
+| WM7.5 | Kindheit spielbar | Die Szenen der Kindheit auf Seiten mit Bild und Karte. Mit 14 die Linie selbst neu zeichnen. Eigene Touren von 15 bis 17 mit derselben Planung, denselben Karten und Gefahren wie als Erwachsener, dazu der Mentor, der abrät oder bei Sturm verbietet. Der Kern dafür steht (`Kindheit.EigeneTour`, `MentorVerbietet`) | P186, P188 | jugend | WM7.1, WM3.3 |
 | WM7.3 | Ereignisse zuhause | Liste der Ereignisse durchgehen und Texte auf Englisch schreiben | P40, P230, P258 | keine | WM3 bis WM6 |
 | WM7.4 | Deutsche Texte | Alles übersetzen, wenn die englischen Texte feststehen | P330 | keine | WM7.3 |
 | WM8.1 | RED 4 | Zwei Prüfungen, Fehler im Code und Konzept gegen Code. Danach beheben | alle | keine | WM0 bis WM7 |
@@ -86,7 +87,7 @@ Entschieden am 24.12.2026. Statt sechs Wellen gibt es acht Themen mit je einem C
 | 5 Expeditionen | Expeditionen/ | WM4.1, WM4.2, WM4.3, WM4.4 |
 | 6 Geld | Geld/ | WM5.1, WM5.2, WM5.3, WM5.4 |
 | 7 Ruhm | Ruhm/ | WM6.1, WM6.2, WM6.3, WM6.5, WM6.4 |
-| 8 Seiten | kern/Seiten/Karriere/ und oberflaeche/ | WM7.1, WM7.2 |
+| 8 Seiten | kern/Seiten/Karriere/ und oberflaeche/ | WM7.1, WM7.2, WM7.5 |
 
 Ergänzt am 25.12.2026 aus RED 3 (Konzept gegen Code): Fünf Dinge standen im Konzept, aber in keinem Paket. Sie gehören jetzt zu WM1.3, WM3.2, WM4.3 und WM6.5.
 
