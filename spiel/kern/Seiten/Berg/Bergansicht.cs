@@ -340,7 +340,7 @@ public sealed partial class Bergansicht
             LinieImBild(q, linien, ringe, marken);
             (zeigt, blick) = (Array.Empty<int>(), GezeigteRoute(q)?.Felder ?? Bergfelder(q));
             blickNr = $"plan|{q.Ziel}|{_route}";       // von den Routen her bleibt die Kamera, wo sie war
-            if (Entwurf(q) is { } e) vorn = e.Felder;
+            if (Entwurf(q) is { } e) { vorn = e.Felder; if (_kern.Werte.TourLaeuft) (blick, blickNr) = (e.Felder, $"umplanen|{q.Ziel}"); }      // unterwegs geht es um den eigenen Weg, nicht um den ganzen Berg
         }
         else
         {
