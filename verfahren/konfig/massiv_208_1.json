@@ -1,0 +1,139 @@
+{
+ "nr": 169,
+ "name": "Sentinel Range",
+ "ordner": "massiv_169_sentinel_range",
+ "stueck": "208.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  169
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32716,
+ "hoehen": [
+  "antarktis",
+  "copernicus"
+ ],
+ "rgi": 19,
+ "halbkugel": "S",
+ "bild_monate": [
+  12,
+  1
+ ],
+ "eis_antarktis": true,
+ "baumgrenze": 0,
+ "schneegrenze": 400,
+ "hauptwind_grad": 262,
+ "gestein": {
+  "standard": "Quarzit",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Vinson Massif",
+   "lat": -78.525479,
+   "lon": -85.617359,
+   "z": 4892,
+   "id": "OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_VINSON_MASSIF",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 20 m neben der Kartenliste"
+  },
+  {
+   "name": "Mount Tyree",
+   "lat": -78.40852,
+   "lon": -85.866785,
+   "z": 4852,
+   "id": "OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_TYREE",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 368 m neben der Kartenliste"
+  },
+  {
+   "name": "Mount Shinn",
+   "lat": -78.46361,
+   "lon": -85.72472,
+   "z": 4661,
+   "id": "OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_SHINN",
+   "suche_m": 150
+  },
+  {
+   "name": "Mount Gardner",
+   "lat": -78.40235,
+   "lon": -85.979461,
+   "z": 4587,
+   "id": "OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_GARDNER",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 438 m neben der Kartenliste"
+  },
+  {
+   "name": "Mount Craddock",
+   "lat": -78.63112,
+   "lon": -85.21829,
+   "z": 4368,
+   "id": "OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_CRADDOCK",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 120 m neben der Kartenliste"
+  },
+  {
+   "name": "Mount Epperly",
+   "lat": -78.446034,
+   "lon": -85.880826,
+   "z": 4359,
+   "id": "OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_EPPERLY",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 818 m neben der Kartenliste"
+  },
+  {
+   "name": "Mount Ostenso",
+   "lat": -78.3264,
+   "lon": -86.104,
+   "z": 4058,
+   "id": "OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_OSTENSO",
+   "suche_m": 150,
+   "z_liste": 4180
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "wegpunkte_berichtigt": {
+  "Landeplatz Flowers Hills": [
+   -78.455022,
+   -85.010007,
+   2327
+  ]
+ },
+ "wegpunkte_grund": "Der Landeplatz in den Flowers Hills liegt 12 km östlich außerhalb der Karte. Der Punkt steht jetzt am Ostrand der Karte auf dem Hansen-Gletscher",
+ "wegpunkte_korrektur": [
+  {
+   "name": "Landeplatz Flowers Hills",
+   "lat": -78.455,
+   "lon": -85.01,
+   "z": 1225,
+   "z_neu": 2327,
+   "grund": "Der Landeplatz in den Flowers Hills liegt 12 km östlich außerhalb der Karte. Der Punkt steht jetzt am Ostrand der Karte auf dem Hansen-Gletscher"
+  }
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Antarktis: Alles außer Fels ist Eis, die Felsflächen stammen aus der Landkarte und dem Bild. Die Farben können gemalt sein, wo kein brauchbares Satellitenbild vorliegt.",
+  "Gestein Quarzit laut Recherche. Schneegrenze und Baumgrenze spielen hier keine Rolle, alles liegt im ewigen Eis.",
+  "Alle Linien hat das Programm selbst auf das Gelände gelegt (im Mittel 290 m verschoben). Die Lagen der Recherche sind geschätzt, von Hand geprüft wurde keine einzelne Route.",
+  "Mount Craddock: Die Recherche lag 1,8 km daneben auf einem Nachbargipfel mit 4.403 m. Der Gipfel steht jetzt auf der Spitze mit genau 4.368 m, die Kartenliste hatte recht.",
+  "Mount Ostenso: Im Höhenmodell (REMA) ist der Gipfel 4.058 m hoch, im Umkreis von 5 km gibt es keine Spitze mit 4.180 m. Die Karte zeigt 4.058 m, die Liste nennt 4.180 m. Später nachsehen.",
+  "Vinson, Ostseite über den Hansen-Gletscher: Der Landeplatz in den Flowers Hills liegt 12 km östlich außerhalb der Karte, die Route beginnt am Ostrand der Karte.",
+  "Zwei Einträge der Recherche haben keine Linie (Übergang Craddock zum Vinson, Überschreitung im Hauptkamm am Ostenso), beide sind nicht belegt.",
+  "Lageprüfung: Westsporn am Craddock liegt eher nordwestlich als westlich (gemessen 330 statt 270 Grad), nur ein Hinweis.",
+  "Mount Tyree steht in der Landkarte 1,4 km neben der höchsten Spitze. Genommen ist die Spitze mit 4.846 m im Höhenmodell.",
+  "Grenze als Ring um alle Routen (682 km², Liste 604), weil es auf dem Eisschild keine Täler gibt."
+ ]
+}
