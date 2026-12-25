@@ -1,0 +1,4371 @@
+{
+ "stand": "gerechnet von lagen.py rechnen",
+ "routen": {
+  "ROUTE_LIBERTY_BELL_MOUNTAIN_SOUTHWEST_GULLY_FIRST_ASCENT_ROUTE": [
+   {
+    "name": "Abzweig Kletterpfad am Blue Lake Weg",
+    "lat": 48.512577,
+    "lon": -120.665641,
+    "z": 1857,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.51256,
+    "lon": -120.664829,
+    "z": 1883,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.512909,
+    "lon": -120.664271,
+    "z": 1909,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.512884,
+    "lon": -120.663054,
+    "z": 1965,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.512857,
+    "lon": -120.661701,
+    "z": 2012,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kletterpfad zur Westrinne",
+    "lat": 48.513728,
+    "lon": -120.660306,
+    "z": 2108,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.513998,
+    "lon": -120.660294,
+    "z": 2127,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rinne unter der Scharte",
+    "lat": 48.514515,
+    "lon": -120.659187,
+    "z": 2225,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Einstieg knapp unter der Scharte",
+    "lat": 48.514776,
+    "lon": -120.658768,
+    "z": 2265,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Band über dem ersten Kamin",
+    "lat": 48.514864,
+    "lon": -120.658629,
+    "z": 2290,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Großes Band über dem zweiten Kamin",
+    "lat": 48.514953,
+    "lon": -120.658625,
+    "z": 2312,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kleines Dach",
+    "lat": 48.515043,
+    "lon": -120.658621,
+    "z": 2328,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Fuß der Reibungsplatte",
+    "lat": 48.51522,
+    "lon": -120.658477,
+    "z": 2341,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Liberty Bell Mountain",
+    "lat": 48.515485,
+    "lon": -120.658194,
+    "z": 2353,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_LIBERTY_BELL_MOUNTAIN_LIBERTY_CRACK": [
+   {
+    "name": "Haarnadelkurve unter dem Washington Pass",
+    "lat": 48.514666,
+    "lon": -120.644554,
+    "z": 1583,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.515051,
+    "lon": -120.645755,
+    "z": 1607,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.514896,
+    "lon": -120.646981,
+    "z": 1667,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.514741,
+    "lon": -120.648207,
+    "z": 1733,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rinne durch die unterste Felsstufe",
+    "lat": 48.514847,
+    "lon": -120.649015,
+    "z": 1780,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.514872,
+    "lon": -120.650232,
+    "z": 1889,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.5149,
+    "lon": -120.651585,
+    "z": 1957,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.515107,
+    "lon": -120.65293,
+    "z": 2005,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.514966,
+    "lon": -120.654832,
+    "z": 1993,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Wandfuß links unter dem Liberty Crack",
+    "lat": 48.515345,
+    "lon": -120.655763,
+    "z": 2005,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Stand unter dem Dach",
+    "lat": 48.515345,
+    "lon": -120.655763,
+    "z": 2035,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Über dem Lithuanian Lip",
+    "lat": 48.515261,
+    "lon": -120.656038,
+    "z": 2058,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Ende der dünnen Risse",
+    "lat": 48.515285,
+    "lon": -120.657255,
+    "z": 2105,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Rotten Block",
+    "lat": 48.515291,
+    "lon": -120.657526,
+    "z": 2195,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Baumband über den Rampen",
+    "lat": 48.515384,
+    "lon": -120.657657,
+    "z": 2265,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Band nach der Verschneidung",
+    "lat": 48.515389,
+    "lon": -120.657928,
+    "z": 2315,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Liberty Bell Mountain",
+    "lat": 48.515485,
+    "lon": -120.658194,
+    "z": 2353,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_LIBERTY_BELL_MOUNTAIN_DIRECT_EAST_FACE_THIN_RED_LINE": [
+   {
+    "name": "Haarnadelkurve unter dem Washington Pass",
+    "lat": 48.514666,
+    "lon": -120.644554,
+    "z": 1583,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.515051,
+    "lon": -120.645755,
+    "z": 1607,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.514896,
+    "lon": -120.646981,
+    "z": 1667,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.514741,
+    "lon": -120.648207,
+    "z": 1733,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rinne durch die unterste Felsstufe",
+    "lat": 48.514847,
+    "lon": -120.649015,
+    "z": 1780,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.514976,
+    "lon": -120.650905,
+    "z": 1942,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.515015,
+    "lon": -120.652799,
+    "z": 1995,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.514966,
+    "lon": -120.654832,
+    "z": 1993,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Wandfuß in der Mitte der Ostwand",
+    "lat": 48.515438,
+    "lon": -120.655894,
+    "z": 2012,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Stand unter dem großen Dach",
+    "lat": 48.515446,
+    "lon": -120.6563,
+    "z": 2062,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Lippe des großen Dachs",
+    "lat": 48.515465,
+    "lon": -120.657247,
+    "z": 2112,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Winziges Band nach der sechsten Länge",
+    "lat": 48.515468,
+    "lon": -120.657382,
+    "z": 2160,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "M und M Band",
+    "lat": 48.515471,
+    "lon": -120.657518,
+    "z": 2240,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Oberer Wandteil",
+    "lat": 48.515474,
+    "lon": -120.657653,
+    "z": 2310,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Liberty Bell Mountain",
+    "lat": 48.515485,
+    "lon": -120.658194,
+    "z": 2353,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_LIBERTY_BELL_MOUNTAIN_FREEDOM_RIDER": [
+   {
+    "name": "Haarnadelkurve unter dem Washington Pass",
+    "lat": 48.514666,
+    "lon": -120.644554,
+    "z": 1583,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.515051,
+    "lon": -120.645755,
+    "z": 1607,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.514896,
+    "lon": -120.646981,
+    "z": 1667,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.514741,
+    "lon": -120.648207,
+    "z": 1733,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rinne durch die unterste Felsstufe",
+    "lat": 48.514847,
+    "lon": -120.649015,
+    "z": 1780,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.514886,
+    "lon": -120.650909,
+    "z": 1946,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.514928,
+    "lon": -120.652938,
+    "z": 2007,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Einstieg links vom Liberty Crack",
+    "lat": 48.514879,
+    "lon": -120.654972,
+    "z": 2008,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Band mit Baum nach der fünften Länge",
+    "lat": 48.515008,
+    "lon": -120.656862,
+    "z": 2140,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Rotten Block",
+    "lat": 48.515291,
+    "lon": -120.657526,
+    "z": 2195,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Unter der letzten Länge des Liberty Crack",
+    "lat": 48.515294,
+    "lon": -120.657661,
+    "z": 2265,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Medusa Dach",
+    "lat": 48.515299,
+    "lon": -120.657932,
+    "z": 2318,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Liberty Bell Mountain",
+    "lat": 48.515485,
+    "lon": -120.658194,
+    "z": 2353,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_LIBERTY_BELL_MOUNTAIN_LEICHTESTER_WEG": [
+   {
+    "name": "Abzweig Kletterpfad am Blue Lake Weg",
+    "lat": 48.512577,
+    "lon": -120.665641,
+    "z": 1857,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.51256,
+    "lon": -120.664829,
+    "z": 1883,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.512909,
+    "lon": -120.664271,
+    "z": 1909,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.512884,
+    "lon": -120.663054,
+    "z": 1965,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.512857,
+    "lon": -120.661701,
+    "z": 2012,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kletterpfad zur Westrinne",
+    "lat": 48.513728,
+    "lon": -120.660306,
+    "z": 2108,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.513998,
+    "lon": -120.660294,
+    "z": 2127,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rinne unter der Scharte",
+    "lat": 48.514515,
+    "lon": -120.659187,
+    "z": 2225,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Einstieg knapp unter der Scharte",
+    "lat": 48.514776,
+    "lon": -120.658768,
+    "z": 2265,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Band über dem ersten Kamin",
+    "lat": 48.514864,
+    "lon": -120.658629,
+    "z": 2290,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Großes Band über dem zweiten Kamin",
+    "lat": 48.514953,
+    "lon": -120.658625,
+    "z": 2312,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kleines Dach",
+    "lat": 48.515043,
+    "lon": -120.658621,
+    "z": 2328,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Fuß der Reibungsplatte",
+    "lat": 48.51522,
+    "lon": -120.658477,
+    "z": 2341,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Liberty Bell Mountain",
+    "lat": 48.515485,
+    "lon": -120.658194,
+    "z": 2353,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_LIBERTY_BELL_MOUNTAIN_ABSTIEG": [
+   {
+    "name": "Abzweig Kletterpfad am Blue Lake Weg",
+    "lat": 48.512577,
+    "lon": -120.665641,
+    "z": 1857,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.51256,
+    "lon": -120.664829,
+    "z": 1883,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.512909,
+    "lon": -120.664271,
+    "z": 1909,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.512884,
+    "lon": -120.663054,
+    "z": 1965,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.512857,
+    "lon": -120.661701,
+    "z": 2012,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kletterpfad zur Westrinne",
+    "lat": 48.513728,
+    "lon": -120.660306,
+    "z": 2108,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.513998,
+    "lon": -120.660294,
+    "z": 2127,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rinne unter der Scharte",
+    "lat": 48.514515,
+    "lon": -120.659187,
+    "z": 2225,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Einstieg knapp unter der Scharte",
+    "lat": 48.514776,
+    "lon": -120.658768,
+    "z": 2265,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Band über dem ersten Kamin",
+    "lat": 48.514864,
+    "lon": -120.658629,
+    "z": 2290,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Großes Band über dem zweiten Kamin",
+    "lat": 48.514953,
+    "lon": -120.658625,
+    "z": 2312,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kleines Dach",
+    "lat": 48.515043,
+    "lon": -120.658621,
+    "z": 2328,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Fuß der Reibungsplatte",
+    "lat": 48.51522,
+    "lon": -120.658477,
+    "z": 2341,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Liberty Bell Mountain",
+    "lat": 48.515485,
+    "lon": -120.658194,
+    "z": 2353,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MOUNT_GOODE_SOUTHWEST_COULOIR_FIRST_ASCENT_ROUTE": [
+   {
+    "name": "Park Creek Weg",
+    "lat": 48.465576,
+    "lon": -120.921873,
+    "z": 1600,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.466743,
+    "lon": -120.92169,
+    "z": 1619,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.468001,
+    "lon": -120.921638,
+    "z": 1640,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.468711,
+    "lon": -120.921068,
+    "z": 1667,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.46951,
+    "lon": -120.920494,
+    "z": 1698,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.470499,
+    "lon": -120.920454,
+    "z": 1730,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.470762,
+    "lon": -120.920037,
+    "z": 1743,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.470747,
+    "lon": -120.919226,
+    "z": 1774,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.471799,
+    "lon": -120.917695,
+    "z": 1878,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.471789,
+    "lon": -120.917154,
+    "z": 1894,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.472226,
+    "lon": -120.916459,
+    "z": 1936,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.472676,
+    "lon": -120.916441,
+    "z": 1982,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.472861,
+    "lon": -120.916704,
+    "z": 1994,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.473665,
+    "lon": -120.9164,
+    "z": 2043,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.474029,
+    "lon": -120.916656,
+    "z": 2072,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.474739,
+    "lon": -120.916086,
+    "z": 2126,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.475818,
+    "lon": -120.916042,
+    "z": 2188,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hochlager auf der Südseite",
+    "lat": 48.476986,
+    "lon": -120.915994,
+    "z": 2252,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.477344,
+    "lon": -120.915844,
+    "z": 2273,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.478136,
+    "lon": -120.914864,
+    "z": 2322,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.478925,
+    "lon": -120.913749,
+    "z": 2377,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Morsche Rippe unter der Rinne",
+    "lat": 48.479285,
+    "lon": -120.913734,
+    "z": 2400,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.479644,
+    "lon": -120.91372,
+    "z": 2421,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.480529,
+    "lon": -120.912871,
+    "z": 2448,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Schwarze Stufen",
+    "lat": 48.481583,
+    "lon": -120.911475,
+    "z": 2580,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Versteckte Seitenrinne",
+    "lat": 48.481845,
+    "lon": -120.911058,
+    "z": 2681,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Black Tooth Notch",
+    "lat": 48.482832,
+    "lon": -120.910882,
+    "z": 2719,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Oberer Nordostpfeiler",
+    "lat": 48.483014,
+    "lon": -120.91101,
+    "z": 2770,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Mount Goode",
+    "lat": 48.483107,
+    "lon": -120.911141,
+    "z": 2779,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MOUNT_GOODE_NORTHEAST_BUTTRESS": [
+   {
+    "name": "Weg am North Fork Bridge Creek",
+    "lat": 48.50042,
+    "lon": -120.888633,
+    "z": 1004,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.499536,
+    "lon": -120.889482,
+    "z": 1015,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.498574,
+    "lon": -120.891012,
+    "z": 1059,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.497523,
+    "lon": -120.892544,
+    "z": 1114,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.496359,
+    "lon": -120.892863,
+    "z": 1158,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.495577,
+    "lon": -120.894385,
+    "z": 1274,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.494613,
+    "lon": -120.895778,
+    "z": 1352,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.493806,
+    "lon": -120.895947,
+    "z": 1392,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.493014,
+    "lon": -120.896927,
+    "z": 1445,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.492477,
+    "lon": -120.897085,
+    "z": 1471,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.491953,
+    "lon": -120.897919,
+    "z": 1519,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.491683,
+    "lon": -120.89793,
+    "z": 1534,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.490894,
+    "lon": -120.899046,
+    "z": 1588,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.490099,
+    "lon": -120.89989,
+    "z": 1649,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.48965,
+    "lon": -120.899909,
+    "z": 1677,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Zunge des Goode Glacier",
+    "lat": 48.489213,
+    "lon": -120.900604,
+    "z": 1750,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.488766,
+    "lon": -120.900758,
+    "z": 1774,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.487886,
+    "lon": -120.901877,
+    "z": 1863,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.487019,
+    "lon": -120.903672,
+    "z": 1954,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß des Nordostpfeilers",
+    "lat": 48.486062,
+    "lon": -120.905471,
+    "z": 2070,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.486077,
+    "lon": -120.906282,
+    "z": 2164,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Grathöhe am unteren Pfeiler",
+    "lat": 48.485468,
+    "lon": -120.90739,
+    "z": 2302,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Amphitheater im Pfeiler",
+    "lat": 48.484598,
+    "lon": -120.90905,
+    "z": 2500,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Weißer Turm",
+    "lat": 48.483894,
+    "lon": -120.909891,
+    "z": 2650,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Mount Goode",
+    "lat": 48.483107,
+    "lon": -120.911141,
+    "z": 2779,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_GOODE_LEICHTESTER_WEG": [
+   {
+    "name": "Park Creek Weg",
+    "lat": 48.465576,
+    "lon": -120.921873,
+    "z": 1600,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.466743,
+    "lon": -120.92169,
+    "z": 1619,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.468001,
+    "lon": -120.921638,
+    "z": 1640,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.468711,
+    "lon": -120.921068,
+    "z": 1667,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.46951,
+    "lon": -120.920494,
+    "z": 1698,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.47014,
+    "lon": -120.920469,
+    "z": 1719,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.470859,
+    "lon": -120.920439,
+    "z": 1743,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.471469,
+    "lon": -120.919332,
+    "z": 1799,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.472168,
+    "lon": -120.918221,
+    "z": 1892,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.47289,
+    "lon": -120.918326,
+    "z": 1947,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.473415,
+    "lon": -120.917493,
+    "z": 2011,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.474134,
+    "lon": -120.917464,
+    "z": 2066,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.474309,
+    "lon": -120.917186,
+    "z": 2082,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.475031,
+    "lon": -120.917292,
+    "z": 2136,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.475473,
+    "lon": -120.916868,
+    "z": 2163,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.476282,
+    "lon": -120.916834,
+    "z": 2213,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hochlager auf der Südseite",
+    "lat": 48.476986,
+    "lon": -120.915994,
+    "z": 2252,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.477344,
+    "lon": -120.915844,
+    "z": 2273,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.478136,
+    "lon": -120.914864,
+    "z": 2322,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.478925,
+    "lon": -120.913749,
+    "z": 2377,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Morsche Rippe unter der Rinne",
+    "lat": 48.479285,
+    "lon": -120.913734,
+    "z": 2400,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.480529,
+    "lon": -120.912871,
+    "z": 2448,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Schwarze Stufen",
+    "lat": 48.481583,
+    "lon": -120.911475,
+    "z": 2580,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Versteckte Seitenrinne",
+    "lat": 48.481845,
+    "lon": -120.911058,
+    "z": 2681,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Black Tooth Notch",
+    "lat": 48.482832,
+    "lon": -120.910882,
+    "z": 2719,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Oberer Nordostpfeiler",
+    "lat": 48.483014,
+    "lon": -120.91101,
+    "z": 2770,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Mount Goode",
+    "lat": 48.483107,
+    "lon": -120.911141,
+    "z": 2779,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_GOODE_ABSTIEG": [
+   {
+    "name": "Park Creek Weg",
+    "lat": 48.465576,
+    "lon": -120.921873,
+    "z": 1600,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.466743,
+    "lon": -120.92169,
+    "z": 1619,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.468001,
+    "lon": -120.921638,
+    "z": 1640,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.468711,
+    "lon": -120.921068,
+    "z": 1667,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.46951,
+    "lon": -120.920494,
+    "z": 1698,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.47014,
+    "lon": -120.920469,
+    "z": 1719,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.470859,
+    "lon": -120.920439,
+    "z": 1743,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.471469,
+    "lon": -120.919332,
+    "z": 1799,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.472168,
+    "lon": -120.918221,
+    "z": 1892,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.47289,
+    "lon": -120.918326,
+    "z": 1947,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.473415,
+    "lon": -120.917493,
+    "z": 2011,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.474134,
+    "lon": -120.917464,
+    "z": 2066,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.474309,
+    "lon": -120.917186,
+    "z": 2082,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.475031,
+    "lon": -120.917292,
+    "z": 2136,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.475473,
+    "lon": -120.916868,
+    "z": 2163,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.476282,
+    "lon": -120.916834,
+    "z": 2213,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hochlager auf der Südseite",
+    "lat": 48.476986,
+    "lon": -120.915994,
+    "z": 2252,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.477344,
+    "lon": -120.915844,
+    "z": 2273,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.478136,
+    "lon": -120.914864,
+    "z": 2322,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.478925,
+    "lon": -120.913749,
+    "z": 2377,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Morsche Rippe unter der Rinne",
+    "lat": 48.479285,
+    "lon": -120.913734,
+    "z": 2400,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.480529,
+    "lon": -120.912871,
+    "z": 2448,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Schwarze Stufen",
+    "lat": 48.481583,
+    "lon": -120.911475,
+    "z": 2580,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Versteckte Seitenrinne",
+    "lat": 48.481845,
+    "lon": -120.911058,
+    "z": 2681,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Black Tooth Notch",
+    "lat": 48.482832,
+    "lon": -120.910882,
+    "z": 2719,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Oberer Nordostpfeiler",
+    "lat": 48.483014,
+    "lon": -120.91101,
+    "z": 2770,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Mount Goode",
+    "lat": 48.483107,
+    "lon": -120.911141,
+    "z": 2779,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_SAHALE_PEAK_SAHALE_GLACIER_ROUTE": [
+   {
+    "name": "Parkplatz Cascade Pass",
+    "lat": 48.475531,
+    "lon": -121.075183,
+    "z": 1111,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.474987,
+    "lon": -121.074933,
+    "z": 1111,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.473697,
+    "lon": -121.073088,
+    "z": 1125,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.473501,
+    "lon": -121.072148,
+    "z": 1141,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.473132,
+    "lon": -121.071621,
+    "z": 1154,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.473119,
+    "lon": -121.070809,
+    "z": 1172,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.472559,
+    "lon": -121.069613,
+    "z": 1200,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.471729,
+    "lon": -121.068426,
+    "z": 1239,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.470807,
+    "lon": -121.067108,
+    "z": 1284,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.470443,
+    "lon": -121.066852,
+    "z": 1303,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.47042,
+    "lon": -121.0655,
+    "z": 1373,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.4694,
+    "lon": -121.063644,
+    "z": 1507,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.469381,
+    "lon": -121.062563,
+    "z": 1541,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.469273,
+    "lon": -121.061484,
+    "z": 1578,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.46905,
+    "lon": -121.060298,
+    "z": 1614,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Cascade Pass",
+    "lat": 48.4684,
+    "lon": -121.0585,
+    "z": 1646,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.469198,
+    "lon": -121.057022,
+    "z": 1739,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.470003,
+    "lon": -121.056721,
+    "z": 1788,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.470973,
+    "lon": -121.055601,
+    "z": 1865,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.471693,
+    "lon": -121.055574,
+    "z": 1901,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.472504,
+    "lon": -121.055678,
+    "z": 1908,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.472873,
+    "lon": -121.056205,
+    "z": 1908,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.473233,
+    "lon": -121.056192,
+    "z": 1902,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.474233,
+    "lon": -121.05683,
+    "z": 1924,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.475132,
+    "lon": -121.056796,
+    "z": 1941,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.476031,
+    "lon": -121.056761,
+    "z": 1967,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.47693,
+    "lon": -121.056727,
+    "z": 1984,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.477913,
+    "lon": -121.056283,
+    "z": 2000,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Sahale Arm",
+    "lat": 48.478793,
+    "lon": -121.055167,
+    "z": 2029,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.479328,
+    "lon": -121.054876,
+    "z": 2029,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.480557,
+    "lon": -121.05307,
+    "z": 2037,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.480737,
+    "lon": -121.053063,
+    "z": 2043,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.481703,
+    "lon": -121.051673,
+    "z": 2086,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.482577,
+    "lon": -121.050151,
+    "z": 2132,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.483541,
+    "lon": -121.048625,
+    "z": 2201,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.483811,
+    "lon": -121.048615,
+    "z": 2205,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.484426,
+    "lon": -121.047779,
+    "z": 2229,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Sahale Glacier Camp",
+    "lat": 48.485404,
+    "lon": -121.047065,
+    "z": 2296,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.485754,
+    "lon": -121.04651,
+    "z": 2306,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.485741,
+    "lon": -121.045698,
+    "z": 2314,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.486967,
+    "lon": -121.043756,
+    "z": 2374,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Mitte des Sahale Glacier",
+    "lat": 48.488046,
+    "lon": -121.043715,
+    "z": 2450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.488837,
+    "lon": -121.042602,
+    "z": 2475,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.489713,
+    "lon": -121.041214,
+    "z": 2508,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.489872,
+    "lon": -121.03999,
+    "z": 2527,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Sattel unter dem Gipfelblock",
+    "lat": 48.490753,
+    "lon": -121.038873,
+    "z": 2620,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Sahale Peak",
+    "lat": 48.49111,
+    "lon": -121.038724,
+    "z": 2633,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_SAHALE_PEAK_QUIEN_SABE_GLACIER_ROUTE": [
+   {
+    "name": "Parkplatz Boston Basin",
+    "lat": 48.480556,
+    "lon": -121.079729,
+    "z": 980,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.481187,
+    "lon": -121.079841,
+    "z": 980,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.48163,
+    "lon": -121.079418,
+    "z": 998,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.48208,
+    "lon": -121.079401,
+    "z": 1007,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.483075,
+    "lon": -121.07977,
+    "z": 1016,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.483885,
+    "lon": -121.079739,
+    "z": 1035,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.484586,
+    "lon": -121.07863,
+    "z": 1088,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.485287,
+    "lon": -121.077521,
+    "z": 1106,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.485444,
+    "lon": -121.076161,
+    "z": 1156,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.485422,
+    "lon": -121.074809,
+    "z": 1230,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.485685,
+    "lon": -121.074393,
+    "z": 1249,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.485678,
+    "lon": -121.073987,
+    "z": 1264,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.486379,
+    "lon": -121.072878,
+    "z": 1314,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.487172,
+    "lon": -121.0719,
+    "z": 1342,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.487802,
+    "lon": -121.071876,
+    "z": 1354,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.48824,
+    "lon": -121.071183,
+    "z": 1370,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.488959,
+    "lon": -121.071156,
+    "z": 1376,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.489921,
+    "lon": -121.069495,
+    "z": 1446,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.490973,
+    "lon": -121.067831,
+    "z": 1528,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.491243,
+    "lon": -121.06782,
+    "z": 1540,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.491856,
+    "lon": -121.06685,
+    "z": 1585,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.492036,
+    "lon": -121.066843,
+    "z": 1592,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.493,
+    "lon": -121.065317,
+    "z": 1677,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.49336,
+    "lon": -121.065304,
+    "z": 1694,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.49371,
+    "lon": -121.064749,
+    "z": 1710,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.49398,
+    "lon": -121.064738,
+    "z": 1696,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Boston Basin unteres Lager",
+    "lat": 48.494769,
+    "lon": -121.06349,
+    "z": 1733,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.494651,
+    "lon": -121.06187,
+    "z": 1760,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.494714,
+    "lon": -121.060243,
+    "z": 1802,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.494687,
+    "lon": -121.05862,
+    "z": 1840,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.494862,
+    "lon": -121.058343,
+    "z": 1847,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.494834,
+    "lon": -121.056719,
+    "z": 1892,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.495097,
+    "lon": -121.056303,
+    "z": 1909,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.495074,
+    "lon": -121.05495,
+    "z": 1949,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.49525,
+    "lon": -121.054673,
+    "z": 1955,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.495144,
+    "lon": -121.05373,
+    "z": 1989,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.495125,
+    "lon": -121.052647,
+    "z": 2026,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.495282,
+    "lon": -121.051288,
+    "z": 2068,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß des Quien Sabe Glacier",
+    "lat": 48.495259,
+    "lon": -121.049935,
+    "z": 2096,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.495241,
+    "lon": -121.048853,
+    "z": 2128,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.495223,
+    "lon": -121.04777,
+    "z": 2164,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.496007,
+    "lon": -121.046251,
+    "z": 2235,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.496067,
+    "lon": -121.044489,
+    "z": 2291,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.496037,
+    "lon": -121.04273,
+    "z": 2321,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Linke Gletscherseite",
+    "lat": 48.496383,
+    "lon": -121.041905,
+    "z": 2350,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.49627,
+    "lon": -121.040556,
+    "z": 2383,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.496244,
+    "lon": -121.039068,
+    "z": 2420,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Unter dem Sharkfin Tower",
+    "lat": 48.495504,
+    "lon": -121.037878,
+    "z": 2501,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.494969,
+    "lon": -121.038169,
+    "z": 2501,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.494144,
+    "lon": -121.037253,
+    "z": 2590,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Boston Sahale Col",
+    "lat": 48.493874,
+    "lon": -121.037264,
+    "z": 2590,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.493683,
+    "lon": -121.036594,
+    "z": 2633,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.492964,
+    "lon": -121.036622,
+    "z": 2611,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.491823,
+    "lon": -121.038291,
+    "z": 2629,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Sahale Peak",
+    "lat": 48.49111,
+    "lon": -121.038724,
+    "z": 2633,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_SAHALE_PEAK_LEICHTESTER_WEG": [
+   {
+    "name": "Parkplatz Cascade Pass",
+    "lat": 48.475531,
+    "lon": -121.075183,
+    "z": 1111,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.474987,
+    "lon": -121.074933,
+    "z": 1111,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.473697,
+    "lon": -121.073088,
+    "z": 1125,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.473501,
+    "lon": -121.072148,
+    "z": 1141,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.473132,
+    "lon": -121.071621,
+    "z": 1154,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.473119,
+    "lon": -121.070809,
+    "z": 1172,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.472559,
+    "lon": -121.069613,
+    "z": 1200,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.471729,
+    "lon": -121.068426,
+    "z": 1239,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.470807,
+    "lon": -121.067108,
+    "z": 1284,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.470443,
+    "lon": -121.066852,
+    "z": 1303,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.47042,
+    "lon": -121.0655,
+    "z": 1373,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.4694,
+    "lon": -121.063644,
+    "z": 1507,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.469381,
+    "lon": -121.062563,
+    "z": 1541,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.469273,
+    "lon": -121.061484,
+    "z": 1578,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.46905,
+    "lon": -121.060298,
+    "z": 1614,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Cascade Pass",
+    "lat": 48.4684,
+    "lon": -121.0585,
+    "z": 1646,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.469198,
+    "lon": -121.057022,
+    "z": 1739,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.470003,
+    "lon": -121.056721,
+    "z": 1788,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.470973,
+    "lon": -121.055601,
+    "z": 1865,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.471693,
+    "lon": -121.055574,
+    "z": 1901,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.472504,
+    "lon": -121.055678,
+    "z": 1908,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.472873,
+    "lon": -121.056205,
+    "z": 1908,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.473233,
+    "lon": -121.056192,
+    "z": 1902,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.474233,
+    "lon": -121.05683,
+    "z": 1924,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.475132,
+    "lon": -121.056796,
+    "z": 1941,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.476031,
+    "lon": -121.056761,
+    "z": 1967,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.47693,
+    "lon": -121.056727,
+    "z": 1984,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.477913,
+    "lon": -121.056283,
+    "z": 2000,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Sahale Arm",
+    "lat": 48.478793,
+    "lon": -121.055167,
+    "z": 2029,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.479328,
+    "lon": -121.054876,
+    "z": 2029,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.480557,
+    "lon": -121.05307,
+    "z": 2037,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.480737,
+    "lon": -121.053063,
+    "z": 2043,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.481703,
+    "lon": -121.051673,
+    "z": 2086,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.482577,
+    "lon": -121.050151,
+    "z": 2132,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.483541,
+    "lon": -121.048625,
+    "z": 2201,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.483811,
+    "lon": -121.048615,
+    "z": 2205,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.484426,
+    "lon": -121.047779,
+    "z": 2229,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Sahale Glacier Camp",
+    "lat": 48.485404,
+    "lon": -121.047065,
+    "z": 2296,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.485754,
+    "lon": -121.04651,
+    "z": 2306,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.485741,
+    "lon": -121.045698,
+    "z": 2314,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.486967,
+    "lon": -121.043756,
+    "z": 2374,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Mitte des Sahale Glacier",
+    "lat": 48.488046,
+    "lon": -121.043715,
+    "z": 2450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.488837,
+    "lon": -121.042602,
+    "z": 2475,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.489713,
+    "lon": -121.041214,
+    "z": 2508,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.489872,
+    "lon": -121.03999,
+    "z": 2527,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Sattel unter dem Gipfelblock",
+    "lat": 48.490753,
+    "lon": -121.038873,
+    "z": 2620,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Sahale Peak",
+    "lat": 48.49111,
+    "lon": -121.038724,
+    "z": 2633,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_SAHALE_PEAK_ABSTIEG": [
+   {
+    "name": "Parkplatz Cascade Pass",
+    "lat": 48.475531,
+    "lon": -121.075183,
+    "z": 1111,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.474987,
+    "lon": -121.074933,
+    "z": 1111,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.473697,
+    "lon": -121.073088,
+    "z": 1125,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.473501,
+    "lon": -121.072148,
+    "z": 1141,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.473132,
+    "lon": -121.071621,
+    "z": 1154,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.473119,
+    "lon": -121.070809,
+    "z": 1172,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.472559,
+    "lon": -121.069613,
+    "z": 1200,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.471729,
+    "lon": -121.068426,
+    "z": 1239,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.470807,
+    "lon": -121.067108,
+    "z": 1284,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.470443,
+    "lon": -121.066852,
+    "z": 1303,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.47042,
+    "lon": -121.0655,
+    "z": 1373,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.4694,
+    "lon": -121.063644,
+    "z": 1507,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.469381,
+    "lon": -121.062563,
+    "z": 1541,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.469273,
+    "lon": -121.061484,
+    "z": 1578,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.46905,
+    "lon": -121.060298,
+    "z": 1614,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Cascade Pass",
+    "lat": 48.4684,
+    "lon": -121.0585,
+    "z": 1646,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.469198,
+    "lon": -121.057022,
+    "z": 1739,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.470003,
+    "lon": -121.056721,
+    "z": 1788,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.470973,
+    "lon": -121.055601,
+    "z": 1865,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.471693,
+    "lon": -121.055574,
+    "z": 1901,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.472504,
+    "lon": -121.055678,
+    "z": 1908,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.472873,
+    "lon": -121.056205,
+    "z": 1908,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.473233,
+    "lon": -121.056192,
+    "z": 1902,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.474233,
+    "lon": -121.05683,
+    "z": 1924,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.475132,
+    "lon": -121.056796,
+    "z": 1941,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.476031,
+    "lon": -121.056761,
+    "z": 1967,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.47693,
+    "lon": -121.056727,
+    "z": 1984,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.477913,
+    "lon": -121.056283,
+    "z": 2000,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Sahale Arm",
+    "lat": 48.478793,
+    "lon": -121.055167,
+    "z": 2029,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.479328,
+    "lon": -121.054876,
+    "z": 2029,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.480557,
+    "lon": -121.05307,
+    "z": 2037,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.480737,
+    "lon": -121.053063,
+    "z": 2043,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.481703,
+    "lon": -121.051673,
+    "z": 2086,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.482577,
+    "lon": -121.050151,
+    "z": 2132,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.483541,
+    "lon": -121.048625,
+    "z": 2201,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.483811,
+    "lon": -121.048615,
+    "z": 2205,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.484426,
+    "lon": -121.047779,
+    "z": 2229,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Sahale Glacier Camp",
+    "lat": 48.485404,
+    "lon": -121.047065,
+    "z": 2296,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.485754,
+    "lon": -121.04651,
+    "z": 2306,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.485741,
+    "lon": -121.045698,
+    "z": 2314,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.486967,
+    "lon": -121.043756,
+    "z": 2374,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Mitte des Sahale Glacier",
+    "lat": 48.488046,
+    "lon": -121.043715,
+    "z": 2450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.488837,
+    "lon": -121.042602,
+    "z": 2475,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.489713,
+    "lon": -121.041214,
+    "z": 2508,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.489872,
+    "lon": -121.03999,
+    "z": 2527,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Sattel unter dem Gipfelblock",
+    "lat": 48.490753,
+    "lon": -121.038873,
+    "z": 2620,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Sahale Peak",
+    "lat": 48.49111,
+    "lon": -121.038724,
+    "z": 2633,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_LIBERTY_BELL_MOUNTAIN_INDEPENDENCE_ROUTE": [
+   {
+    "name": "Haarnadelkurve unter dem Washington Pass",
+    "lat": 48.514666,
+    "lon": -120.644554,
+    "z": 1583,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.515051,
+    "lon": -120.645755,
+    "z": 1607,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.514896,
+    "lon": -120.646981,
+    "z": 1667,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.514741,
+    "lon": -120.648207,
+    "z": 1733,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rinne durch die unterste Felsstufe",
+    "lat": 48.514847,
+    "lon": -120.649015,
+    "z": 1780,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.515066,
+    "lon": -120.6509,
+    "z": 1931,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.515287,
+    "lon": -120.652922,
+    "z": 1998,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.515756,
+    "lon": -120.653848,
+    "z": 1953,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.515789,
+    "lon": -120.655471,
+    "z": 1969,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Wandfuß rechts in der Ostwand",
+    "lat": 48.515623,
+    "lon": -120.656156,
+    "z": 2015,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Stand über der dritten Länge",
+    "lat": 48.515637,
+    "lon": -120.656833,
+    "z": 2085,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kamin über der Hakenleiste",
+    "lat": 48.515642,
+    "lon": -120.657103,
+    "z": 2125,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Ende der sechsten Länge",
+    "lat": 48.515555,
+    "lon": -120.657243,
+    "z": 2175,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "M und M Band",
+    "lat": 48.515471,
+    "lon": -120.657518,
+    "z": 2240,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Oberer Wandteil",
+    "lat": 48.515474,
+    "lon": -120.657653,
+    "z": 2310,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Liberty Bell Mountain",
+    "lat": 48.515485,
+    "lon": -120.658194,
+    "z": 2353,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_LIBERTY_BELL_MOUNTAIN_NORTH_FACE": [
+   {
+    "name": "Haarnadelkurve unter dem Washington Pass",
+    "lat": 48.514666,
+    "lon": -120.644554,
+    "z": 1583,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.51541,
+    "lon": -120.645738,
+    "z": 1598,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.516421,
+    "lon": -120.646775,
+    "z": 1608,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.517519,
+    "lon": -120.647672,
+    "z": 1618,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.517266,
+    "lon": -120.648496,
+    "z": 1672,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.517277,
+    "lon": -120.649038,
+    "z": 1704,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.517463,
+    "lon": -120.6493,
+    "z": 1774,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.517485,
+    "lon": -120.650382,
+    "z": 1799,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.517509,
+    "lon": -120.6516,
+    "z": 1802,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.517787,
+    "lon": -120.651993,
+    "z": 1802,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.518177,
+    "lon": -120.653465,
+    "z": 1815,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.518548,
+    "lon": -120.65399,
+    "z": 1801,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.518578,
+    "lon": -120.655478,
+    "z": 1822,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.518609,
+    "lon": -120.656967,
+    "z": 1850,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.518889,
+    "lon": -120.657495,
+    "z": 1850,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Spur zur Blockhalde unter der Nordwand",
+    "lat": 48.5189,
+    "lon": -120.658037,
+    "z": 1850,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.518375,
+    "lon": -120.658738,
+    "z": 1891,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.518015,
+    "lon": -120.658754,
+    "z": 1914,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.517577,
+    "lon": -120.659316,
+    "z": 1951,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.517127,
+    "lon": -120.659337,
+    "z": 1987,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Blockiger Wandfuß Nord",
+    "lat": 48.516757,
+    "lon": -120.658813,
+    "z": 2090,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Schräge Rinne nach Westen",
+    "lat": 48.516479,
+    "lon": -120.658419,
+    "z": 2160,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Plattenband jenseits der Rinne",
+    "lat": 48.516386,
+    "lon": -120.658288,
+    "z": 2185,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Steiler Kamin",
+    "lat": 48.516108,
+    "lon": -120.657894,
+    "z": 2270,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Blockbänder",
+    "lat": 48.516108,
+    "lon": -120.657894,
+    "z": 2305,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.515754,
+    "lon": -120.658182,
+    "z": 2335,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Liberty Bell Mountain",
+    "lat": 48.515485,
+    "lon": -120.658194,
+    "z": 2353,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_GOODE_NORTH_SIDE_1954": [
+   {
+    "name": "Weg am North Fork Bridge Creek",
+    "lat": 48.50042,
+    "lon": -120.888633,
+    "z": 1004,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.499536,
+    "lon": -120.889482,
+    "z": 1015,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.498574,
+    "lon": -120.891012,
+    "z": 1059,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.497523,
+    "lon": -120.892544,
+    "z": 1114,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.496359,
+    "lon": -120.892863,
+    "z": 1158,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.495577,
+    "lon": -120.894385,
+    "z": 1274,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.494613,
+    "lon": -120.895778,
+    "z": 1352,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.493806,
+    "lon": -120.895947,
+    "z": 1392,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.493014,
+    "lon": -120.896927,
+    "z": 1445,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.492477,
+    "lon": -120.897085,
+    "z": 1471,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.491953,
+    "lon": -120.897919,
+    "z": 1519,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.491683,
+    "lon": -120.89793,
+    "z": 1534,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.490894,
+    "lon": -120.899046,
+    "z": 1588,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.490099,
+    "lon": -120.89989,
+    "z": 1649,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.48965,
+    "lon": -120.899909,
+    "z": 1677,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Zunge des Goode Glacier",
+    "lat": 48.489213,
+    "lon": -120.900604,
+    "z": 1750,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.488771,
+    "lon": -120.901028,
+    "z": 1782,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.48878,
+    "lon": -120.901569,
+    "z": 1789,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.488346,
+    "lon": -120.902399,
+    "z": 1844,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.488288,
+    "lon": -120.904161,
+    "z": 1886,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.488322,
+    "lon": -120.906055,
+    "z": 1935,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.488877,
+    "lon": -120.906844,
+    "z": 1937,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.489173,
+    "lon": -120.908321,
+    "z": 1944,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.489193,
+    "lon": -120.909403,
+    "z": 1971,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.48903,
+    "lon": -120.910357,
+    "z": 2016,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.48887,
+    "lon": -120.911446,
+    "z": 2059,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gletscher unter der Nordwestseite",
+    "lat": 48.488081,
+    "lon": -120.912561,
+    "z": 2150,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.487204,
+    "lon": -120.913815,
+    "z": 2292,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.486487,
+    "lon": -120.91398,
+    "z": 2374,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Northwest Notch",
+    "lat": 48.485678,
+    "lon": -120.914013,
+    "z": 2500,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Nordwand über der Scharte",
+    "lat": 48.484565,
+    "lon": -120.912164,
+    "z": 2652,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Nordgipfel des Goode",
+    "lat": 48.483755,
+    "lon": -120.912198,
+    "z": 2769,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.483204,
+    "lon": -120.911543,
+    "z": 2779,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Goode",
+    "lat": 48.483107,
+    "lon": -120.911141,
+    "z": 2779,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MOUNT_GOODE_NORTHWEST_BUTTRESS": [
+   {
+    "name": "Weg am North Fork Bridge Creek",
+    "lat": 48.50042,
+    "lon": -120.888633,
+    "z": 1004,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.499536,
+    "lon": -120.889482,
+    "z": 1015,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.498574,
+    "lon": -120.891012,
+    "z": 1059,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.497523,
+    "lon": -120.892544,
+    "z": 1114,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.496359,
+    "lon": -120.892863,
+    "z": 1158,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.495577,
+    "lon": -120.894385,
+    "z": 1274,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.494613,
+    "lon": -120.895778,
+    "z": 1352,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.493806,
+    "lon": -120.895947,
+    "z": 1392,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.493014,
+    "lon": -120.896927,
+    "z": 1445,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.492477,
+    "lon": -120.897085,
+    "z": 1471,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.491953,
+    "lon": -120.897919,
+    "z": 1519,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.491683,
+    "lon": -120.89793,
+    "z": 1534,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.490894,
+    "lon": -120.899046,
+    "z": 1588,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.490099,
+    "lon": -120.89989,
+    "z": 1649,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.48965,
+    "lon": -120.899909,
+    "z": 1677,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Zunge des Goode Glacier",
+    "lat": 48.489213,
+    "lon": -120.900604,
+    "z": 1750,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.488771,
+    "lon": -120.901028,
+    "z": 1782,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.48878,
+    "lon": -120.901569,
+    "z": 1789,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.488346,
+    "lon": -120.902399,
+    "z": 1844,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.488288,
+    "lon": -120.904161,
+    "z": 1886,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.488322,
+    "lon": -120.906055,
+    "z": 1935,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.488877,
+    "lon": -120.906844,
+    "z": 1937,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.489173,
+    "lon": -120.908321,
+    "z": 1944,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.489193,
+    "lon": -120.909403,
+    "z": 1971,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.48903,
+    "lon": -120.910357,
+    "z": 2016,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.48887,
+    "lon": -120.911446,
+    "z": 2059,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gletscher unter der Nordwestseite",
+    "lat": 48.488081,
+    "lon": -120.912561,
+    "z": 2150,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.487381,
+    "lon": -120.913673,
+    "z": 2268,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.487026,
+    "lon": -120.913958,
+    "z": 2320,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß des Nordwestpfeilers",
+    "lat": 48.486754,
+    "lon": -120.913834,
+    "z": 2350,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.486205,
+    "lon": -120.913315,
+    "z": 2415,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Mitte des Nordwestpfeilers",
+    "lat": 48.485369,
+    "lon": -120.911861,
+    "z": 2551,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.484557,
+    "lon": -120.911759,
+    "z": 2659,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.483666,
+    "lon": -120.912201,
+    "z": 2772,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Goode",
+    "lat": 48.483107,
+    "lon": -120.911141,
+    "z": 2779,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_SAHALE_PEAK_SOUTH_FACE_RIDGE": [
+   {
+    "name": "Parkplatz Cascade Pass",
+    "lat": 48.475531,
+    "lon": -121.075183,
+    "z": 1111,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.474987,
+    "lon": -121.074933,
+    "z": 1111,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.473697,
+    "lon": -121.073088,
+    "z": 1125,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.473501,
+    "lon": -121.072148,
+    "z": 1141,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.473132,
+    "lon": -121.071621,
+    "z": 1154,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.473119,
+    "lon": -121.070809,
+    "z": 1172,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.472559,
+    "lon": -121.069613,
+    "z": 1200,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.471729,
+    "lon": -121.068426,
+    "z": 1239,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.470807,
+    "lon": -121.067108,
+    "z": 1284,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.470443,
+    "lon": -121.066852,
+    "z": 1303,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.47042,
+    "lon": -121.0655,
+    "z": 1373,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.4694,
+    "lon": -121.063644,
+    "z": 1507,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.469381,
+    "lon": -121.062563,
+    "z": 1541,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.469273,
+    "lon": -121.061484,
+    "z": 1578,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.46905,
+    "lon": -121.060298,
+    "z": 1614,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Cascade Pass",
+    "lat": 48.4684,
+    "lon": -121.0585,
+    "z": 1646,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.469198,
+    "lon": -121.057022,
+    "z": 1739,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.470003,
+    "lon": -121.056721,
+    "z": 1788,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.470973,
+    "lon": -121.055601,
+    "z": 1865,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.471693,
+    "lon": -121.055574,
+    "z": 1901,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.472504,
+    "lon": -121.055678,
+    "z": 1908,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.472873,
+    "lon": -121.056205,
+    "z": 1908,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.473233,
+    "lon": -121.056192,
+    "z": 1902,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.474233,
+    "lon": -121.05683,
+    "z": 1924,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.475132,
+    "lon": -121.056796,
+    "z": 1941,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.476031,
+    "lon": -121.056761,
+    "z": 1967,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.47693,
+    "lon": -121.056727,
+    "z": 1984,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.477913,
+    "lon": -121.056283,
+    "z": 2000,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Sahale Arm",
+    "lat": 48.478793,
+    "lon": -121.055167,
+    "z": 2029,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.479328,
+    "lon": -121.054876,
+    "z": 2029,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.480557,
+    "lon": -121.05307,
+    "z": 2037,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.480737,
+    "lon": -121.053063,
+    "z": 2043,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.481703,
+    "lon": -121.051673,
+    "z": 2086,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.482577,
+    "lon": -121.050151,
+    "z": 2132,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.483541,
+    "lon": -121.048625,
+    "z": 2201,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.483811,
+    "lon": -121.048615,
+    "z": 2205,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.484426,
+    "lon": -121.047779,
+    "z": 2229,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Sahale Glacier Camp",
+    "lat": 48.485404,
+    "lon": -121.047065,
+    "z": 2296,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 48.485667,
+    "lon": -121.046649,
+    "z": 2307,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.485653,
+    "lon": -121.045837,
+    "z": 2311,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.48643,
+    "lon": -121.043912,
+    "z": 2352,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.486423,
+    "lon": -121.043507,
+    "z": 2351,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.487036,
+    "lon": -121.042536,
+    "z": 2378,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.487737,
+    "lon": -121.041426,
+    "z": 2420,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.487717,
+    "lon": -121.040209,
+    "z": 2420,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.487694,
+    "lon": -121.038856,
+    "z": 2416,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß der Südflanke",
+    "lat": 48.487864,
+    "lon": -121.038308,
+    "z": 2420,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 48.488669,
+    "lon": -121.038006,
+    "z": 2477,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 48.489499,
+    "lon": -121.039192,
+    "z": 2531,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Südflanke unter dem Gipfel",
+    "lat": 48.489944,
+    "lon": -121.038904,
+    "z": 2550,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Sahale Peak",
+    "lat": 48.49111,
+    "lon": -121.038724,
+    "z": 2633,
+    "genau": "belegt"
+   }
+  ]
+ },
+ "orte": {
+  "Gipfel Südturm|2380": [
+   48.512281,
+   -120.655498
+  ],
+  "Gipfel Forbidden Peak|2684": [
+   48.511599,
+   -121.058516
+  ],
+  "Gipfel Liberty Bell Mountain|2353": [
+   48.515485,
+   -120.658194
+  ],
+  "Gipfel Sahale Peak|2633": [
+   48.49111,
+   -121.038724
+  ],
+  "Spitze des Nordturms|2365": [
+   48.51291,
+   -120.655469
+  ],
+  "Haarnadelkurve unter dem Washington Pass|1583": [
+   48.514666,
+   -120.644554
+  ],
+  "Boston Basin oberes Lager|1904": [
+   48.501321,
+   -121.062564
+  ],
+  "Scharte zwischen Liberty Bell und Concord Tower|2275": [
+   48.514774,
+   -120.658633
+  ],
+  "Gipfel Mount Goode|2779": [
+   48.483107,
+   -120.911141
+  ],
+  "Cascade Pass|1646": [
+   48.467614,
+   -121.059112
+  ],
+  "Sahale Glacier Camp|2296": [
+   48.485404,
+   -121.047065
+  ]
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "nr": 75,
+ "name": "North Cascades, Early Winters Spires",
+ "ordner": "massiv_75_north_cascades_early_winters_spires",
+ "stueck": "75.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  75
+ ],
+ "landschaft": "sierra",
+ "grenzen": null,
+ "epsg": 32610,
+ "hoehen": [
+  "usa",
+  "copernicus"
+ ],
+ "rgi": 2,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2000,
+ "schneegrenze": 2300,
+ "hauptwind_grad": 253,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Mount Goode",
+    "gestein": "Gneis",
+    "fest": 1,
+    "umkreis": [
+     48.48309,
+     -120.91117,
+     5500
+    ]
+   },
+   {
+    "name": "Forbidden Peak",
+    "gestein": "Gneis",
+    "fest": 1,
+    "umkreis": [
+     48.51166,
+     -121.05839,
+     5500
+    ]
+   },
+   {
+    "name": "Sahale Peak",
+    "gestein": "Gneis",
+    "fest": 1,
+    "umkreis": [
+     48.49124,
+     -121.039,
+     5500
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Mount Goode",
+   "lat": 48.48291,
+   "lon": -120.91094,
+   "z": 2804,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_GOODE",
+   "suche_m": 150
+  },
+  {
+   "name": "Forbidden Peak",
+   "lat": 48.51166,
+   "lon": -121.05839,
+   "z": 2680,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_FORBIDDEN_PEAK",
+   "suche_m": 150
+  },
+  {
+   "name": "Sahale Peak",
+   "lat": 48.49124,
+   "lon": -121.039,
+   "z": 2642,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_SAHALE_PEAK",
+   "suche_m": 150
+  },
+  {
+   "name": "Early Winters Spires",
+   "lat": 48.51227,
+   "lon": -120.65536,
+   "z": 2380,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_EARLY_WINTERS_SPIRES",
+   "suche_m": 150
+  },
+  {
+   "name": "Liberty Bell Mountain",
+   "lat": 48.5154,
+   "lon": -120.658,
+   "z": 2353,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_LIBERTY_BELL_MOUNTAIN",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "Liberty Bell Mountain, Nordwand": 5,
+  "Early Winters Spires, Ostwand": 6,
+  "e04a120": 5
+ },
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "res": 5,
+ "bild_res": 10,
+ "grenze": {
+  "prom": 150,
+  "dazu": [
+   [
+    48.4912,
+    -120.9309
+   ],
+   [
+    48.4955,
+    -121.0367
+   ],
+   [
+    48.5113,
+    -121.0581
+   ],
+   [
+    48.5048,
+    -120.789
+   ],
+   [
+    48.49,
+    -120.8177
+   ],
+   [
+    48.524,
+    -120.904
+   ],
+   [
+    48.4967,
+    -120.6285
+   ],
+   [
+    48.4853,
+    -120.7448
+   ],
+   [
+    48.5266,
+    -120.7039
+   ],
+   [
+    48.4949,
+    -120.999
+   ],
+   [
+    48.4836,
+    -120.9117
+   ],
+   [
+    48.5241,
+    -120.6199
+   ]
+  ],
+  "weg": []
+ },
+ "wegpunkte_genau": [
+  "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_EARLY_WINTERS_SPIRES",
+  "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_FORBIDDEN_PEAK"
+ ],
+ "offen_punkte": [
+  "Grenze: Die Karte umfasst die fünf Ziele und die Berge auf der Linie dazwischen, von Forbidden Peak über Mount Goode bis Liberty Bell. Der Rand folgt den Tälern, 247 km² statt der geschätzten 509 km² in der Liste.",
+  "Höhen: vollständig vom Geologischen Dienst der USA, auf 5 m gerechnet.",
+  "Gestein: Granit an Liberty Bell und den Early Winters Spires, Gneis im Umkreis von 5,5 km um Mount Goode, Forbidden Peak und Sahale Peak, nach der Recherche. Der Umriss dazwischen ist geschätzt, am Sahale Peak auch die Zuordnung.",
+  "Baumgrenze 2000 m und Schneegrenze 2300 m sind geschätzt.",
+  "Early Winters Spires: Die Lagen der Recherche passen auf wenige Meter zu den Türmen und wurden beibehalten.",
+  "Inferno Route am Südturm: In der Recherche ohne Linie, Wandseite unbekannt, deshalb ohne Felder in der Karte.",
+  "Forbidden Peak: Das automatische Rücken nach der Himmelsrichtung im Namen verschob die Zustiege auf die falsche Seite, deshalb gelten hier die Lagen der Recherche, deren Höhen zum Gelände passen.",
+  "Cascade Pass liegt genau auf dem Rand der Karte. Der Weg zum Sahale Arm läuft deshalb rund 90 m nördlich des Passes vorbei."
+ ],
+ "leichteste_frei_grund": {
+  "Liberty Bell Mountain, Nordwand": "Die Routen „Liberty Crack“, „Thin Red Line (direkte Ostwand)“, „North Face“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 5. (aus den echten Routen, stueck.py wandwerte)",
+  "Early Winters Spires, Ostwand": "Die Route „Nordturm, East Buttress“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 6. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e04a120": "Die Route „Beckey Route (Südwestwand), Erstbesteigungsweg“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e04a000": 5,
+  "e04a004": 6,
+  "e04a120": 5
+ }
+}

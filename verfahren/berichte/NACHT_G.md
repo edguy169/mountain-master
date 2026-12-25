@@ -12,7 +12,10 @@ Begonnen 24.12.2026, 22:20 Uhr. Je Karte ein eigener Agent, gebaut mit `verfahre
 | 84.1 Mount Edith Cavell | 24.215 | 10, 2 | 7,5 | ja, ja |
 | 198.1 Bugaboos | 33.278 | 50, 5 | 11,0 | ja, ja |
 | 215.1 Selkirk, Mount Sir Donald | 35.876 | 14, 1 | 10,0 | ja, ja |
-| 165.1 Squamish, Stawamus Chief | 8.893 | 12, 1 | 4,4 | ja, ja |
+| 165.1 Squamish, Stawamus Chief | 8.893 | 12, 1 | 4,6 | ja, ja |
+| 226.1 Waddington Range | 71.832 | 54, 8 | 18,0 | ja, ja |
+| 218.1 Mackenzie, Lotus Flower Tower | 51.607 | 4, 2 | 15,4 | ja, ja |
+| 75.1 North Cascades | 114.425 | 27, 10 | 37,1 | ja, ja |
 
 ## Lagen, die falsch waren, und Annahmen
 
@@ -36,6 +39,12 @@ Ab hier sparsam gebaut: das Programm legt die Linien, von Hand nur Falsches.
 
 **165.1 Squamish** (19 km², der Ring um den Chief reicht). Feine Höhen an allen Wänden. Gipfel 100 m auf den höchsten Punkt gerückt, Wanderweg nach der Landkarte. Eine Meldung bleibt: Squamish Buttress heißt auch South Arete, der Pfeiler schaut aber nach Nordwesten. Cobra Crack steht nicht in der Recherche und fehlt.
 
+**226.1 Waddington Range** (261 km²). Die groben Höhen lagen an den Graten bis 300 m zu tief, im steilen Gelände stecken deshalb amtliche kanadische Höhen (nach neuem Laden `verfahren/nacht/flicken_226_1.py` laufen lassen). Alle vier Zielgipfel lagen falsch, bis 950 m, jetzt nach der Landkarte. Eine Meldung bleibt: Der Versuch von 1934 beginnt wie in der Recherche im Südwesten. Die Serra-Überschreitungen sind je einen Punkt zu schwer.
+
+**218.1 Lotus Flower Tower** (111 km²). In den arktischen Höhen fehlte der Turm fast ganz, geflickt mit amtlichen kanadischen Höhen (`verfahren/nacht/flicken_218_1.py`), Südostwand auf 78 Grad nachgeformt (geschätzt). Alle Linien von Hand. Beide Südostwandrouten zeigen im Gesamtwert Eis 3, obwohl kein Abschnitt Eis hat. Im Westen ist der Rand an zwei Stellen ausgefranst.
+
+**75.1 North Cascades** (247 km², Täler enger um die Ziele). Höhen mit 10 m. Die Inferno Route fehlt, die Recherche hat dafür keine Linie. Cascade Pass liegt genau auf dem Rand. Gestein zwischen Ost und West geschätzt geteilt.
+
 ## Hängt
 
 Bisher keine.
@@ -51,3 +60,4 @@ Bisher keine.
 - `bilder.py`: Meer und Land auf Meereshöhe fehlten in der Übersicht, sie werden jetzt gezeichnet.
 - `wasser.py`: Schalter `meer_unter` für unruhiges Meer in Laserdaten (Squamish).
 - `lage.py`: bricht nicht mehr ab, wenn Zwischenpunkte keinen Namen haben.
+- `neu.py`: Gletscher in Kanada bis 66 Grad Nord, vorher fehlte dort alles Eis.

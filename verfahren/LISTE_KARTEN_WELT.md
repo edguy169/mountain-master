@@ -136,9 +136,9 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 84.1 Kanadische Rockies, Mount Edith Cavell | 1 | 113 | Kanada HRDEM, wo vorhanden |
 | [x] | 198.1 Bugaboos | 3 | 148 | Kanada HRDEM, wo vorhanden |
 | [x] | 215.1 Selkirk Mountains | 1 | 113 | Kanada HRDEM, wo vorhanden |
-| [ ] | 226.1 Waddington Range | 4 | 178 | Kanada HRDEM, wo vorhanden |
+| [x] | 226.1 Waddington Range | 4 | 178 | Kanada HRDEM, wo vorhanden |
 | [x] | 165.1 Squamish / Sea-to-Sky | 1 | 113 | Kanada HRDEM, wo vorhanden |
-| [ ] | 218.1 Mackenzie Mountains | 1 | 113 | ArcticDEM 2 m |
+| [x] | 218.1 Mackenzie Mountains | 1 | 113 | ArcticDEM 2 m |
 
 ## W6 Yukon, Baffin, Grönland, Ellesmere
 
@@ -179,7 +179,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 
 | | Karte | Ziele | km² | Höhen |
 |---|---|---|---|---|
-| [ ] | 75.1 North Cascades, Early Winters Spires | 5 | 509 | USGS 3DEP 10 m, oft 1 m |
+| [x] | 75.1 North Cascades, Early Winters Spires | 5 | 509 | USGS 3DEP 10 m, oft 1 m |
 | [ ] | 132.1 Central Washington Cascades, Mount Stuart | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
 | [ ] | 133.1 Central Washington Cascades, Mount Index | 2 | 178 | USGS 3DEP 10 m, oft 1 m |
 | [ ] | 78.1 Teton Range | 3 | 226 | USGS 3DEP 10 m, oft 1 m |

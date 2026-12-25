@@ -1,0 +1,306 @@
+{
+ "nr": 178,
+ "name": "Mackenzie Mountains",
+ "ordner": "massiv_178_mackenzie_mountains",
+ "stueck": "218.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  178
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32609,
+ "hoehen": [
+  "kanada",
+  "arktis",
+  "copernicus"
+ ],
+ "rgi": 2,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1450,
+ "schneegrenze": 2200,
+ "hauptwind_grad": 270,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Lotus Flower Tower",
+   "lat": 62.114169,
+   "lon": -127.696641,
+   "z": 2570,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_MACKENZIE_MOUNTAINS_LOTUS_FLOWER_TOWER",
+   "suche_m": 70,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 61 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Canadian Digital Elevation Model (CDEM), Natural Resources Canada, Open Government Licence Canada, wo ArcticDEM Löcher hat"
+ ],
+ "zu_pruefen": [],
+ "grenze_ring": {
+  "kern_m": 2600,
+  "schliessen_m": 3000,
+  "weit_m": 4600
+ },
+ "gipfel_heben": true,
+ "formen": [
+  {
+   "name": "Lotus Flower Tower Südostwand",
+   "linie": [
+    [
+     62.1111,
+     -127.69866
+    ],
+    [
+     62.11154,
+     -127.69848
+    ],
+    [
+     62.11207,
+     -127.69807
+    ],
+    [
+     62.1126,
+     -127.69728
+    ],
+    [
+     62.11313,
+     -127.69611
+    ],
+    [
+     62.11366,
+     -127.69532
+    ],
+    [
+     62.11419,
+     -127.69453
+    ],
+    [
+     62.11473,
+     -127.69393
+    ],
+    [
+     62.115,
+     -127.69392
+    ]
+   ],
+   "halb": 130,
+   "grad": 78,
+   "weit": 260,
+   "quelle": "Lage aus CDEM und Sentinel-2, Steilheit geschätzt nach 600 m Wand mit 18 Seillängen"
+  }
+ ],
+ "wegpunkte_neu": {
+  "ROUTE_LOTUS_FLOWER_TOWER_SOUTHEAST_FACE": {
+   "punkte": [
+    [
+     "Fairy Meadows",
+     62.1117,
+     -127.6873,
+     1940
+    ],
+    [
+     "Fuß der Südostwand",
+     62.113246,
+     -127.694935,
+     2020
+    ],
+    [
+     "Großes Band mit Biwakplatz",
+     62.113582,
+     -127.695555,
+     2281
+    ],
+    [
+     "Dach in der Kopfwand",
+     62.113799,
+     -127.695957,
+     2461
+    ],
+    [
+     "Gipfel Lotus Flower Tower",
+     62.114169,
+     -127.696641,
+     2570
+    ]
+   ],
+   "enden": [
+    2020,
+    2281,
+    2461
+   ]
+  },
+  "MM_NEU_LOTUS_FLOWER_TOWER_SE_FACE_LEFT": {
+   "punkte": [
+    [
+     "Fairy Meadows",
+     62.1117,
+     -127.6873,
+     1940
+    ],
+    [
+     "Fuß der Südostwand, linker Einstieg",
+     62.112853,
+     -127.695593,
+     2021
+    ],
+    [
+     "Linker Riss unter dem Band",
+     62.113138,
+     -127.695943,
+     2202
+    ],
+    [
+     "Großes Band mit Biwakplatz",
+     62.113582,
+     -127.695555,
+     2281
+    ],
+    [
+     "Linke Kopfwand",
+     62.11349,
+     -127.696376,
+     2451
+    ],
+    [
+     "Gipfel Lotus Flower Tower",
+     62.114169,
+     -127.696641,
+     2570
+    ]
+   ],
+   "enden": [
+    2021,
+    2202,
+    2281,
+    2451
+   ]
+  },
+  "MM_NEU_LOTUS_FLOWER_TOWER_EAST_BUTTRESS": {
+   "punkte": [
+    [
+     "Fairy Meadows",
+     62.1117,
+     -127.6873,
+     1940
+    ],
+    [
+     "Fuß des Ostpfeilers",
+     62.114235,
+     -127.69366,
+     2051
+    ],
+    [
+     "Mitte des Ostpfeilers",
+     62.114348,
+     -127.69435,
+     2248
+    ],
+    [
+     "Ostzacken neben dem Hauptgipfel",
+     62.114522,
+     -127.695411,
+     2490
+    ]
+   ],
+   "enden": [
+    2051,
+    2248
+   ]
+  },
+  "ROUTE_LOTUS_FLOWER_TOWER_ORIGINAL_RIDGE_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Fairy Meadows",
+     62.1117,
+     -127.6873,
+     1940
+    ],
+    [
+     "Gletscher unter dem Parrot Beak",
+     62.1183,
+     -127.693,
+     2051
+    ],
+    [
+     "Scharte zwischen Parrot Beak und Tathagata",
+     62.1186,
+     -127.7003,
+     2577
+    ],
+    [
+     "Tathagata Tower",
+     62.11755,
+     -127.7,
+     2595
+    ],
+    [
+     "Scharte vor dem Lotus Flower Tower",
+     62.1156,
+     -127.6977,
+     2509
+    ],
+    [
+     "Gipfel Lotus Flower Tower",
+     62.114169,
+     -127.696641,
+     2570
+    ]
+   ],
+   "enden": [
+    2051,
+    2577,
+    2595,
+    2509
+   ]
+  },
+  "MM_NEU_LOTUS_FLOWER_TOWER_ABSTIEG": {
+   "punkte": [
+    [
+     "Fairy Meadows",
+     62.1117,
+     -127.6873,
+     1940
+    ],
+    [
+     "Fuß der Südostwand",
+     62.113246,
+     -127.694935,
+     2020
+    ],
+    [
+     "Gipfel Lotus Flower Tower",
+     62.114169,
+     -127.696641,
+     2570
+    ]
+   ],
+   "enden": [
+    2020
+   ]
+  }
+ },
+ "wegpunkte_grund": "nach Satellitenbild, Höhenlinien und Beschreibung",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Die kanadischen 2-m-Höhen decken hier 0 Prozent, es gelten die 2-m-Höhen ArcticDEM.",
+  "ArcticDEM hat in dieser Gegend Löcher, der Lotus Flower Tower fehlte rund 350 m, der Mount Harrison Smith rund 700 m. Dort sind die amtlichen Höhen CDEM von NRCan eingesetzt. Das geschah in der Rohdatei roh_arktis.npy außerhalb des Programms und muss nach neuem Laden wiederholt werden, oder man nimmt die Quelle fertige_karte.",
+  "Die Südostwand ist auf 78 Grad nachgeformt, die Steilheit ist geschätzt. Der Gipfel ist um 30 m auf 2570 m angehoben.",
+  "Der Lotus Flower Tower liegt in der Landkarte 185 m weiter südöstlich am Wandfuß. Hier gilt der höchste Punkt des Kamms.",
+  "Baumgrenze 1450 m und Schneegrenze 2200 m sind geschätzt.",
+  "Alle Routen sind nach Gelände und Beschreibung gelegt, die genaue Linie in der Wand ist geschätzt."
+ ]
+}

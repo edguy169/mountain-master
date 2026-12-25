@@ -1,0 +1,10426 @@
+{
+ "stand": "gerechnet von lagen.py rechnen",
+ "routen": {
+  "ROUTE_MOUNT_COMBATANT_SOUTH_RIDGE": [
+   {
+    "name": "Einstieg am Inzisor",
+    "lat": 51.3863,
+    "lon": -125.23975,
+    "z": 2900,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.386112,
+    "lon": -125.240172,
+    "z": 2900,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385001,
+    "lon": -125.241843,
+    "z": 2900,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385262,
+    "lon": -125.242287,
+    "z": 2972,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385891,
+    "lon": -125.242318,
+    "z": 3057,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386414,
+    "lon": -125.243205,
+    "z": 3163,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.387672,
+    "lon": -125.243267,
+    "z": 3308,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kopf des Inzisors",
+    "lat": 51.388932,
+    "lon": -125.243185,
+    "z": 3420,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Ende des Jawbone-Grats",
+    "lat": 51.390095,
+    "lon": -125.243529,
+    "z": 3520,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Fuß des Toothless Tower",
+    "lat": 51.390721,
+    "lon": -125.243704,
+    "z": 3600,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.391081,
+    "lon": -125.243721,
+    "z": 3622,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Combatant",
+    "lat": 51.392036,
+    "lon": -125.245493,
+    "z": 3762,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_TIEDEMANN_SOUTHWEST_BARTIZANS": [
+   {
+    "name": "Einstieg am Bartizan-Grat",
+    "lat": 51.381173,
+    "lon": -125.239787,
+    "z": 2450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.381004,
+    "lon": -125.239204,
+    "z": 2450,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.381296,
+    "lon": -125.238069,
+    "z": 2450,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.381318,
+    "lon": -125.23692,
+    "z": 2450,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38125,
+    "lon": -125.235767,
+    "z": 2450,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.381435,
+    "lon": -125.235489,
+    "z": 2480,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.382693,
+    "lon": -125.23555,
+    "z": 2629,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.383398,
+    "lon": -125.236303,
+    "z": 2690,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38419,
+    "lon": -125.237204,
+    "z": 2808,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385266,
+    "lon": -125.2374,
+    "z": 2942,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Zweiter Gratturm",
+    "lat": 51.386428,
+    "lon": -125.237744,
+    "z": 3050,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.387686,
+    "lon": -125.237806,
+    "z": 3135,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388057,
+    "lon": -125.237249,
+    "z": 3236,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.389045,
+    "lon": -125.237297,
+    "z": 3357,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Einmündung in die alte Rinne",
+    "lat": 51.39012,
+    "lon": -125.237493,
+    "z": 3450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.390918,
+    "lon": -125.238107,
+    "z": 3491,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.391907,
+    "lon": -125.238155,
+    "z": 3587,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392982,
+    "lon": -125.238352,
+    "z": 3749,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Tiedemann",
+    "lat": 51.393913,
+    "lon": -125.236672,
+    "z": 3838,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_SERRA_PEAKS_SERRA_II_SOUTH_RIDGE": [
+   {
+    "name": "Sunny Knob",
+    "lat": 51.372207,
+    "lon": -125.20041,
+    "z": 2030,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.372836,
+    "lon": -125.20044,
+    "z": 2056,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.373554,
+    "lon": -125.200475,
+    "z": 2091,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.37435,
+    "lon": -125.201231,
+    "z": 2140,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.374976,
+    "lon": -125.201405,
+    "z": 2171,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.375689,
+    "lon": -125.201727,
+    "z": 2201,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.376302,
+    "lon": -125.202618,
+    "z": 2227,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.376999,
+    "lon": -125.203802,
+    "z": 2278,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.377898,
+    "lon": -125.203845,
+    "z": 2336,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.378796,
+    "lon": -125.203888,
+    "z": 2386,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.379695,
+    "lon": -125.203931,
+    "z": 2434,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.380566,
+    "lon": -125.20541,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.381106,
+    "lon": -125.205436,
+    "z": 2535,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.381628,
+    "lon": -125.206323,
+    "z": 2579,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.382162,
+    "lon": -125.206637,
+    "z": 2610,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.383061,
+    "lon": -125.20668,
+    "z": 2653,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.383956,
+    "lon": -125.206867,
+    "z": 2684,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.384855,
+    "lon": -125.20691,
+    "z": 2737,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß des Phantom Tower",
+    "lat": 51.385966,
+    "lon": -125.205238,
+    "z": 2935,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Große Scharte hinter dem Phantom Tower",
+    "lat": 51.386426,
+    "lon": -125.204686,
+    "z": 3050,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.387536,
+    "lon": -125.203014,
+    "z": 3249,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388797,
+    "lon": -125.202931,
+    "z": 3378,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Grathöhe am Serra II",
+    "lat": 51.390142,
+    "lon": -125.203139,
+    "z": 3450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.390951,
+    "lon": -125.203178,
+    "z": 3524,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Serra II",
+    "lat": 51.391762,
+    "lon": -125.203074,
+    "z": 3605,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_SERRA_PEAKS_STRAIGHT_NO_CHASER": [
+   {
+    "name": "Sunny Knob",
+    "lat": 51.372207,
+    "lon": -125.20041,
+    "z": 2030,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.372836,
+    "lon": -125.20044,
+    "z": 2056,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.373554,
+    "lon": -125.200475,
+    "z": 2091,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.37435,
+    "lon": -125.201231,
+    "z": 2140,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.374976,
+    "lon": -125.201405,
+    "z": 2171,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.375689,
+    "lon": -125.201727,
+    "z": 2201,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.376909,
+    "lon": -125.203797,
+    "z": 2272,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.377808,
+    "lon": -125.20384,
+    "z": 2331,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.378707,
+    "lon": -125.203884,
+    "z": 2381,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.379695,
+    "lon": -125.203931,
+    "z": 2434,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.380566,
+    "lon": -125.20541,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.381103,
+    "lon": -125.20558,
+    "z": 2537,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.381626,
+    "lon": -125.206467,
+    "z": 2579,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.382701,
+    "lon": -125.206662,
+    "z": 2640,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.383777,
+    "lon": -125.206858,
+    "z": 2677,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.384945,
+    "lon": -125.206914,
+    "z": 2742,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß des Phantom Tower",
+    "lat": 51.385966,
+    "lon": -125.205238,
+    "z": 2935,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Große Scharte hinter dem Phantom Tower",
+    "lat": 51.386426,
+    "lon": -125.204686,
+    "z": 3050,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.387536,
+    "lon": -125.203014,
+    "z": 3249,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388258,
+    "lon": -125.202905,
+    "z": 3314,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Direkte Wandstufe unter dem Südgrat",
+    "lat": 51.389151,
+    "lon": -125.203236,
+    "z": 3380,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.390319,
+    "lon": -125.203292,
+    "z": 3452,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Serra II",
+    "lat": 51.391762,
+    "lon": -125.203074,
+    "z": 3605,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MOUNT_COMBATANT_SOUTHWEST_BUTTRESS": [
+   {
+    "name": "Combatant Col",
+    "lat": 51.386601,
+    "lon": -125.256869,
+    "z": 3010,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.386893,
+    "lon": -125.255734,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.387277,
+    "lon": -125.254459,
+    "z": 3029,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388018,
+    "lon": -125.253346,
+    "z": 3063,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388029,
+    "lon": -125.252771,
+    "z": 3073,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388307,
+    "lon": -125.252354,
+    "z": 3086,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Bergschrund unter dem Skywalk-Pfeiler",
+    "lat": 51.388506,
+    "lon": -125.251357,
+    "z": 3103,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.389227,
+    "lon": -125.251249,
+    "z": 3133,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.390061,
+    "lon": -125.249996,
+    "z": 3222,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Grathöhe am Skywalk-Pfeiler",
+    "lat": 51.390173,
+    "lon": -125.248852,
+    "z": 3350,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.390549,
+    "lon": -125.248008,
+    "z": 3470,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.390818,
+    "lon": -125.248021,
+    "z": 3485,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Südwestgipfel des Combatant",
+    "lat": 51.391374,
+    "lon": -125.247186,
+    "z": 3620,
+    "genau": "geschätzt"
+   }
+  ],
+  "ROUTE_MOUNT_COMBATANT_WALK_ON_THE_WILD_SIDE": [
+   {
+    "name": "Combatant Col",
+    "lat": 51.386601,
+    "lon": -125.256869,
+    "z": 3010,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.387179,
+    "lon": -125.254885,
+    "z": 3024,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388012,
+    "lon": -125.253633,
+    "z": 3058,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388026,
+    "lon": -125.252915,
+    "z": 3071,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß links am Skywalk-Pfeiler",
+    "lat": 51.388773,
+    "lon": -125.251514,
+    "z": 3110,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.389772,
+    "lon": -125.250988,
+    "z": 3160,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Ausstieg am Pfeiler",
+    "lat": 51.390771,
+    "lon": -125.250462,
+    "z": 3330,
+    "genau": "geschätzt"
+   }
+  ],
+  "ROUTE_MOUNT_COMBATANT_BELLIGERENCE": [
+   {
+    "name": "Einstieg links am Inzisor",
+    "lat": 51.386556,
+    "lon": -125.240481,
+    "z": 2920,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.387699,
+    "lon": -125.241831,
+    "z": 3066,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kopf des Inzisors links",
+    "lat": 51.388932,
+    "lon": -125.243185,
+    "z": 3420,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Ende des Jawbone-Grats",
+    "lat": 51.390095,
+    "lon": -125.243529,
+    "z": 3520,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Fuß des Toothless Tower",
+    "lat": 51.390721,
+    "lon": -125.243704,
+    "z": 3600,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.391777,
+    "lon": -125.244905,
+    "z": 3746,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Combatant",
+    "lat": 51.392036,
+    "lon": -125.245493,
+    "z": 3762,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_COMBATANT_KSHATRYA": [
+   {
+    "name": "Combatant Col",
+    "lat": 51.386601,
+    "lon": -125.256869,
+    "z": 3010,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.38664,
+    "lon": -125.254859,
+    "z": 3020,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386681,
+    "lon": -125.252705,
+    "z": 3051,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385636,
+    "lon": -125.250929,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385748,
+    "lon": -125.249785,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386121,
+    "lon": -125.249084,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386132,
+    "lon": -125.24851,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385708,
+    "lon": -125.247195,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385014,
+    "lon": -125.245868,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385022,
+    "lon": -125.245437,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385763,
+    "lon": -125.244323,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38569,
+    "lon": -125.243458,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385349,
+    "lon": -125.242435,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385902,
+    "lon": -125.241743,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386804,
+    "lon": -125.241643,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.387536,
+    "lon": -125.240961,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Bergschrund unter dem Kshatrya-Pfeiler",
+    "lat": 51.3885,
+    "lon": -125.242301,
+    "z": 3185,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gendarm am Kshatrya-Pfeiler",
+    "lat": 51.389292,
+    "lon": -125.243203,
+    "z": 3450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.38991,
+    "lon": -125.243808,
+    "z": 3552,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.391168,
+    "lon": -125.243869,
+    "z": 3644,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Combatant",
+    "lat": 51.392036,
+    "lon": -125.245493,
+    "z": 3762,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_COMBATANT_PEACEFUL_WARRIOR": [
+   {
+    "name": "Combatant Col",
+    "lat": 51.386601,
+    "lon": -125.256869,
+    "z": 3010,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.38689,
+    "lon": -125.255877,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386907,
+    "lon": -125.255016,
+    "z": 3020,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.387378,
+    "lon": -125.253889,
+    "z": 3038,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.3874,
+    "lon": -125.25274,
+    "z": 3062,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388141,
+    "lon": -125.251627,
+    "z": 3097,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388155,
+    "lon": -125.250909,
+    "z": 3115,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388433,
+    "lon": -125.250491,
+    "z": 3132,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Linker Fuß des rechten Pfeilers",
+    "lat": 51.388645,
+    "lon": -125.248777,
+    "z": 3200,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.389114,
+    "lon": -125.247794,
+    "z": 3303,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Einmündung in den Kshatrya",
+    "lat": 51.389675,
+    "lon": -125.246671,
+    "z": 3470,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.390604,
+    "lon": -125.245135,
+    "z": 3638,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.391323,
+    "lon": -125.245171,
+    "z": 3706,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Combatant",
+    "lat": 51.392036,
+    "lon": -125.245493,
+    "z": 3762,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_COMBATANT_DEFIANCE": [
+   {
+    "name": "Einstieg in der Südostwand des Inzisors",
+    "lat": 51.386472,
+    "lon": -125.24019,
+    "z": 2910,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.387612,
+    "lon": -125.241683,
+    "z": 3048,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Band unter dem Kopf des Inzisors",
+    "lat": 51.388753,
+    "lon": -125.243176,
+    "z": 3390,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.389379,
+    "lon": -125.243351,
+    "z": 3481,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Ende des Jawbone-Grats",
+    "lat": 51.390095,
+    "lon": -125.243529,
+    "z": 3520,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Fuß des Toothless Tower",
+    "lat": 51.390721,
+    "lon": -125.243704,
+    "z": 3600,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.391777,
+    "lon": -125.244905,
+    "z": 3746,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Combatant",
+    "lat": 51.392036,
+    "lon": -125.245493,
+    "z": 3762,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MOUNT_TIEDEMANN_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE": [
+   {
+    "name": "Fuß des Chaos-Eisbruchs",
+    "lat": 51.414977,
+    "lon": -125.249781,
+    "z": 2165,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.414258,
+    "lon": -125.249746,
+    "z": 2354,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.413126,
+    "lon": -125.247821,
+    "z": 2431,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.412407,
+    "lon": -125.247786,
+    "z": 2478,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.411275,
+    "lon": -125.245861,
+    "z": 2602,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.410039,
+    "lon": -125.24465,
+    "z": 2746,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Unter der Eisklippe",
+    "lat": 51.408716,
+    "lon": -125.243291,
+    "z": 2900,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.407483,
+    "lon": -125.241936,
+    "z": 3044,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.406247,
+    "lon": -125.240725,
+    "z": 3144,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.405014,
+    "lon": -125.239371,
+    "z": 3216,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.40378,
+    "lon": -125.238016,
+    "z": 3343,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.402702,
+    "lon": -125.237964,
+    "z": 3399,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.401624,
+    "lon": -125.237911,
+    "z": 3420,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.400546,
+    "lon": -125.237858,
+    "z": 3413,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oberer Eisbruch",
+    "lat": 51.399468,
+    "lon": -125.237806,
+    "z": 3450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.398215,
+    "lon": -125.237457,
+    "z": 3532,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.397137,
+    "lon": -125.237404,
+    "z": 3568,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nördlicher Gipfelgrat",
+    "lat": 51.395969,
+    "lon": -125.237347,
+    "z": 3680,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.395699,
+    "lon": -125.237334,
+    "z": 3683,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.395261,
+    "lon": -125.236738,
+    "z": 3720,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.394632,
+    "lon": -125.236707,
+    "z": 3768,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Tiedemann",
+    "lat": 51.393913,
+    "lon": -125.236672,
+    "z": 3838,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MOUNT_TIEDEMANN_SOUTH_FACE": [
+   {
+    "name": "Tiedemann Glacier unter der Südwand",
+    "lat": 51.3822,
+    "lon": -125.237825,
+    "z": 2500,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.382902,
+    "lon": -125.238722,
+    "z": 2572,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.383801,
+    "lon": -125.238766,
+    "z": 2672,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.384789,
+    "lon": -125.238814,
+    "z": 2792,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.384963,
+    "lon": -125.23911,
+    "z": 2806,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Zentrales Couloir",
+    "lat": 51.386216,
+    "lon": -125.239459,
+    "z": 2900,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.387125,
+    "lon": -125.238928,
+    "z": 3016,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388037,
+    "lon": -125.238254,
+    "z": 3128,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Sperrfels in der Südwand",
+    "lat": 51.388947,
+    "lon": -125.237723,
+    "z": 3300,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.38959,
+    "lon": -125.237036,
+    "z": 3427,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.390219,
+    "lon": -125.237067,
+    "z": 3443,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hängendes Eisfeld",
+    "lat": 51.390937,
+    "lon": -125.237102,
+    "z": 3500,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.391928,
+    "lon": -125.237007,
+    "z": 3578,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.39292,
+    "lon": -125.236911,
+    "z": 3700,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Tiedemann",
+    "lat": 51.393913,
+    "lon": -125.236672,
+    "z": 3838,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MOUNT_TIEDEMANN_SOUTH_BUTTRESS": [
+   {
+    "name": "Fuß des Asperity Couloirs",
+    "lat": 51.380399,
+    "lon": -125.223797,
+    "z": 2450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.381444,
+    "lon": -125.225573,
+    "z": 2666,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38222,
+    "lon": -125.227335,
+    "z": 2752,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.382835,
+    "lon": -125.228083,
+    "z": 2752,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.383197,
+    "lon": -125.227957,
+    "z": 2847,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte hinter dem Tiedemann Tower",
+    "lat": 51.383715,
+    "lon": -125.229132,
+    "z": 2850,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.384959,
+    "lon": -125.229911,
+    "z": 2926,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386293,
+    "lon": -125.230695,
+    "z": 3009,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.387537,
+    "lon": -125.231474,
+    "z": 3124,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388869,
+    "lon": -125.232401,
+    "z": 3246,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Zweiter Turm",
+    "lat": 51.3902,
+    "lon": -125.233329,
+    "z": 3400,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.390998,
+    "lon": -125.233942,
+    "z": 3478,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.391795,
+    "lon": -125.234556,
+    "z": 3577,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Ostgrat",
+    "lat": 51.392334,
+    "lon": -125.234583,
+    "z": 3720,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.393053,
+    "lon": -125.234618,
+    "z": 3765,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393576,
+    "lon": -125.235506,
+    "z": 3780,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Tiedemann",
+    "lat": 51.393913,
+    "lon": -125.236672,
+    "z": 3838,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MOUNT_TIEDEMANN_SOUTH_PILLAR": [
+   {
+    "name": "Einstieg an der Südsäule",
+    "lat": 51.381367,
+    "lon": -125.234336,
+    "z": 2440,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.382543,
+    "lon": -125.233962,
+    "z": 2553,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.383807,
+    "lon": -125.233736,
+    "z": 2659,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385073,
+    "lon": -125.233366,
+    "z": 2796,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Plinth",
+    "lat": 51.386339,
+    "lon": -125.232997,
+    "z": 2900,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.387496,
+    "lon": -125.233628,
+    "z": 3025,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388746,
+    "lon": -125.23412,
+    "z": 3154,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Prow",
+    "lat": 51.389993,
+    "lon": -125.234756,
+    "z": 3300,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.39106,
+    "lon": -125.235383,
+    "z": 3453,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Tortoise Back",
+    "lat": 51.39213,
+    "lon": -125.235866,
+    "z": 3600,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.393023,
+    "lon": -125.236197,
+    "z": 3712,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Tiedemann",
+    "lat": 51.393913,
+    "lon": -125.236672,
+    "z": 3838,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_TIEDEMANN_TOWER_SOUTH_FACE": [
+   {
+    "name": "Fuß des Tiedemann Tower",
+    "lat": 51.378661,
+    "lon": -125.225294,
+    "z": 2300,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.379647,
+    "lon": -125.225485,
+    "z": 2410,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Wandmitte am Turm",
+    "lat": 51.380723,
+    "lon": -125.225681,
+    "z": 2600,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Tiedemann Tower",
+    "lat": 51.3817,
+    "lon": -125.226304,
+    "z": 2893,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_TIEDEMANN_LEICHTESTER_WEG": [
+   {
+    "name": "Fuß des Chaos-Eisbruchs",
+    "lat": 51.414977,
+    "lon": -125.249781,
+    "z": 2165,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.414258,
+    "lon": -125.249746,
+    "z": 2354,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.413126,
+    "lon": -125.247821,
+    "z": 2431,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.412407,
+    "lon": -125.247786,
+    "z": 2478,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.411275,
+    "lon": -125.245861,
+    "z": 2602,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.410039,
+    "lon": -125.24465,
+    "z": 2746,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Unter der Eisklippe",
+    "lat": 51.408716,
+    "lon": -125.243291,
+    "z": 2900,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.407483,
+    "lon": -125.241936,
+    "z": 3044,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.406247,
+    "lon": -125.240725,
+    "z": 3144,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.405014,
+    "lon": -125.239371,
+    "z": 3216,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.40378,
+    "lon": -125.238016,
+    "z": 3343,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.402702,
+    "lon": -125.237964,
+    "z": 3399,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.401624,
+    "lon": -125.237911,
+    "z": 3420,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.400546,
+    "lon": -125.237858,
+    "z": 3413,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oberer Eisbruch",
+    "lat": 51.399468,
+    "lon": -125.237806,
+    "z": 3450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.398302,
+    "lon": -125.237605,
+    "z": 3523,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.397134,
+    "lon": -125.237548,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nördlicher Gipfelgrat",
+    "lat": 51.395969,
+    "lon": -125.237347,
+    "z": 3680,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.395699,
+    "lon": -125.237334,
+    "z": 3683,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.395261,
+    "lon": -125.236738,
+    "z": 3720,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.394632,
+    "lon": -125.236707,
+    "z": 3768,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Tiedemann",
+    "lat": 51.393913,
+    "lon": -125.236672,
+    "z": 3838,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_TIEDEMANN_ABSTIEG": [
+   {
+    "name": "Fuß des Chaos-Eisbruchs",
+    "lat": 51.414977,
+    "lon": -125.249781,
+    "z": 2165,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.414258,
+    "lon": -125.249746,
+    "z": 2354,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.413126,
+    "lon": -125.247821,
+    "z": 2431,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.412407,
+    "lon": -125.247786,
+    "z": 2478,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.411275,
+    "lon": -125.245861,
+    "z": 2602,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.410039,
+    "lon": -125.24465,
+    "z": 2746,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Unter der Eisklippe",
+    "lat": 51.408716,
+    "lon": -125.243291,
+    "z": 2900,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.407483,
+    "lon": -125.241936,
+    "z": 3044,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.406247,
+    "lon": -125.240725,
+    "z": 3144,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.405014,
+    "lon": -125.239371,
+    "z": 3216,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.40378,
+    "lon": -125.238016,
+    "z": 3343,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.402702,
+    "lon": -125.237964,
+    "z": 3399,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.401624,
+    "lon": -125.237911,
+    "z": 3420,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.400546,
+    "lon": -125.237858,
+    "z": 3413,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oberer Eisbruch",
+    "lat": 51.399468,
+    "lon": -125.237806,
+    "z": 3450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.398302,
+    "lon": -125.237605,
+    "z": 3523,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.397134,
+    "lon": -125.237548,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nördlicher Gipfelgrat",
+    "lat": 51.395969,
+    "lon": -125.237347,
+    "z": 3680,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.395699,
+    "lon": -125.237334,
+    "z": 3683,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.395261,
+    "lon": -125.236738,
+    "z": 3720,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.394632,
+    "lon": -125.236707,
+    "z": 3768,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Tiedemann",
+    "lat": 51.393913,
+    "lon": -125.236672,
+    "z": 3838,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MOUNT_WADDINGTON_SOUTH_FACE_SOUTHEAST_CHIMNEY_NORMAL_ROUTE": [
+   {
+    "name": "Dais Glacier",
+    "lat": 51.362035,
+    "lon": -125.289995,
+    "z": 2528,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.362066,
+    "lon": -125.288417,
+    "z": 2588,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362097,
+    "lon": -125.286838,
+    "z": 2643,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362931,
+    "lon": -125.285587,
+    "z": 2710,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363147,
+    "lon": -125.28373,
+    "z": 2792,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363183,
+    "lon": -125.281864,
+    "z": 2866,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363739,
+    "lon": -125.28103,
+    "z": 2901,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.36377,
+    "lon": -125.279451,
+    "z": 2955,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.364329,
+    "lon": -125.278473,
+    "z": 2990,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.364359,
+    "lon": -125.276894,
+    "z": 3027,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.365008,
+    "lon": -125.275921,
+    "z": 3053,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.36503,
+    "lon": -125.274772,
+    "z": 3084,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.365145,
+    "lon": -125.273485,
+    "z": 3119,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.366071,
+    "lon": -125.272094,
+    "z": 3148,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.366998,
+    "lon": -125.270703,
+    "z": 3162,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.367924,
+    "lon": -125.269312,
+    "z": 3180,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oberer Dais Glacier",
+    "lat": 51.368738,
+    "lon": -125.269065,
+    "z": 3189,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.369572,
+    "lon": -125.267813,
+    "z": 3243,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Bergschrund unter der Südwand",
+    "lat": 51.370403,
+    "lon": -125.266705,
+    "z": 3357,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.371304,
+    "lon": -125.266606,
+    "z": 3431,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rinne rechts in der Südwand",
+    "lat": 51.37223,
+    "lon": -125.265215,
+    "z": 3659,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Schneefleck in der Südwand",
+    "lat": 51.372326,
+    "lon": -125.264932,
+    "z": 3720,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Mount Waddington",
+    "lat": 51.373614,
+    "lon": -125.263415,
+    "z": 4019,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_WADDINGTON_BRAVO_GLACIER_SOUTHEAST_CHIMNEYS": [
+   {
+    "name": "Rainy Knob",
+    "lat": 51.361139,
+    "lon": -125.205482,
+    "z": 2043,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.36111,
+    "lon": -125.207061,
+    "z": 2124,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.361543,
+    "lon": -125.207944,
+    "z": 2154,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.361872,
+    "lon": -125.20954,
+    "z": 2165,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.361938,
+    "lon": -125.210836,
+    "z": 2186,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362,
+    "lon": -125.212275,
+    "z": 2222,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362251,
+    "lon": -125.213293,
+    "z": 2246,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362218,
+    "lon": -125.215015,
+    "z": 2265,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Unterer Bravo Glacier",
+    "lat": 51.362001,
+    "lon": -125.217016,
+    "z": 2317,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.362608,
+    "lon": -125.218194,
+    "z": 2388,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362589,
+    "lon": -125.219199,
+    "z": 2437,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363011,
+    "lon": -125.220656,
+    "z": 2501,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362989,
+    "lon": -125.221804,
+    "z": 2527,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363057,
+    "lon": -125.222957,
+    "z": 2606,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363384,
+    "lon": -125.224697,
+    "z": 2764,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363798,
+    "lon": -125.226584,
+    "z": 2770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oberer Bravo Glacier",
+    "lat": 51.36404,
+    "lon": -125.228033,
+    "z": 2770,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.36392,
+    "lon": -125.229607,
+    "z": 2814,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.3638,
+    "lon": -125.231182,
+    "z": 2936,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362779,
+    "lon": -125.232856,
+    "z": 2941,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362749,
+    "lon": -125.234435,
+    "z": 2970,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362716,
+    "lon": -125.236157,
+    "z": 3041,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362683,
+    "lon": -125.237879,
+    "z": 3129,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.36265,
+    "lon": -125.239602,
+    "z": 3170,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362912,
+    "lon": -125.240045,
+    "z": 3168,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Spearman Saddle",
+    "lat": 51.362783,
+    "lon": -125.24205,
+    "z": 3201,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.362775,
+    "lon": -125.242481,
+    "z": 3231,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363295,
+    "lon": -125.243512,
+    "z": 3243,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.36363,
+    "lon": -125.244821,
+    "z": 3235,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.364054,
+    "lon": -125.246135,
+    "z": 3250,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.365192,
+    "lon": -125.247771,
+    "z": 3241,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.366327,
+    "lon": -125.249551,
+    "z": 3249,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.367459,
+    "lon": -125.251474,
+    "z": 3331,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.368599,
+    "lon": -125.252967,
+    "z": 3428,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Bergschrund unter dem Tooth",
+    "lat": 51.369731,
+    "lon": -125.25489,
+    "z": 3577,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.3706,
+    "lon": -125.256513,
+    "z": 3635,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.371557,
+    "lon": -125.258141,
+    "z": 3672,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte zwischen Tooth und Gipfelturm",
+    "lat": 51.372515,
+    "lon": -125.259769,
+    "z": 3713,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Fuß des Gipfelkamins",
+    "lat": 51.372499,
+    "lon": -125.26063,
+    "z": 3760,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.372488,
+    "lon": -125.261204,
+    "z": 3781,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.373097,
+    "lon": -125.26224,
+    "z": 3846,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.373631,
+    "lon": -125.262554,
+    "z": 3875,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Waddington",
+    "lat": 51.373614,
+    "lon": -125.263415,
+    "z": 4019,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_WADDINGTON_FLAVELLE_LANE": [
+   {
+    "name": "Combatant Col",
+    "lat": 51.386601,
+    "lon": -125.256869,
+    "z": 3010,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.385768,
+    "lon": -125.258122,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.384594,
+    "lon": -125.258352,
+    "z": 3012,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.383333,
+    "lon": -125.258433,
+    "z": 3026,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.382778,
+    "lon": -125.259268,
+    "z": 3027,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.382149,
+    "lon": -125.259237,
+    "z": 3043,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.380852,
+    "lon": -125.261185,
+    "z": 3160,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.379684,
+    "lon": -125.261128,
+    "z": 3379,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß der Nordwand",
+    "lat": 51.379319,
+    "lon": -125.261397,
+    "z": 3437,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.378314,
+    "lon": -125.26221,
+    "z": 3589,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rinne in der Nordwand",
+    "lat": 51.377312,
+    "lon": -125.262879,
+    "z": 3717,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Ausstieg zum Nordwestgipfel",
+    "lat": 51.376119,
+    "lon": -125.264113,
+    "z": 3870,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Nordwestgipfel",
+    "lat": 51.375193,
+    "lon": -125.265505,
+    "z": 4000,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_WADDINGTON_MCNERTHNEY_PILLAR": [
+   {
+    "name": "Combatant Col",
+    "lat": 51.386601,
+    "lon": -125.256869,
+    "z": 3010,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.38586,
+    "lon": -125.257983,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.384782,
+    "lon": -125.25793,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.384504,
+    "lon": -125.258347,
+    "z": 3013,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.383513,
+    "lon": -125.258442,
+    "z": 3023,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.382435,
+    "lon": -125.258389,
+    "z": 3042,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.381357,
+    "lon": -125.258336,
+    "z": 3063,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.380278,
+    "lon": -125.258283,
+    "z": 3135,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.378982,
+    "lon": -125.260231,
+    "z": 3427,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß des Pfeilers",
+    "lat": 51.378628,
+    "lon": -125.259926,
+    "z": 3432,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.377707,
+    "lon": -125.26103,
+    "z": 3580,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Pfeilermitte",
+    "lat": 51.376784,
+    "lon": -125.262278,
+    "z": 3700,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.376034,
+    "lon": -125.263822,
+    "z": 3835,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nordwestgipfel",
+    "lat": 51.375193,
+    "lon": -125.265505,
+    "z": 4000,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_WADDINGTON_KIWI_ROUTE": [
+   {
+    "name": "Combatant Col",
+    "lat": 51.386601,
+    "lon": -125.256869,
+    "z": 3010,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.38586,
+    "lon": -125.257983,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.3847,
+    "lon": -125.257494,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.383535,
+    "lon": -125.257293,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.382457,
+    "lon": -125.25724,
+    "z": 3027,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.381379,
+    "lon": -125.257187,
+    "z": 3052,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.380211,
+    "lon": -125.25713,
+    "z": 3100,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Linker Teil der Nordwand",
+    "lat": 51.379192,
+    "lon": -125.25866,
+    "z": 3296,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.378911,
+    "lon": -125.259221,
+    "z": 3376,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.377656,
+    "lon": -125.259016,
+    "z": 3439,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.377196,
+    "lon": -125.259568,
+    "z": 3505,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.376836,
+    "lon": -125.25955,
+    "z": 3523,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Schnee- und Eisrippe",
+    "lat": 51.376373,
+    "lon": -125.260246,
+    "z": 3600,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.375815,
+    "lon": -125.261224,
+    "z": 3677,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.375082,
+    "lon": -125.261907,
+    "z": 3738,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Band zum Gipfelturm",
+    "lat": 51.374257,
+    "lon": -125.262728,
+    "z": 3850,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Mount Waddington",
+    "lat": 51.373614,
+    "lon": -125.263415,
+    "z": 4019,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_WADDINGTON_NW_SUMMIT_SOUTHWEST_BUTTRESS": [
+   {
+    "name": "Dais Glacier",
+    "lat": 51.362035,
+    "lon": -125.289995,
+    "z": 2528,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.362063,
+    "lon": -125.28856,
+    "z": 2583,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362094,
+    "lon": -125.286981,
+    "z": 2639,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362928,
+    "lon": -125.28573,
+    "z": 2703,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363147,
+    "lon": -125.28373,
+    "z": 2792,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.36352,
+    "lon": -125.28303,
+    "z": 2821,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363537,
+    "lon": -125.282169,
+    "z": 2859,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.364464,
+    "lon": -125.280778,
+    "z": 2917,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.36521,
+    "lon": -125.279379,
+    "z": 2972,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.366137,
+    "lon": -125.277988,
+    "z": 3018,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.366156,
+    "lon": -125.276983,
+    "z": 3045,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.366805,
+    "lon": -125.27601,
+    "z": 3066,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.366816,
+    "lon": -125.275436,
+    "z": 3078,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.367287,
+    "lon": -125.27431,
+    "z": 3105,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.367402,
+    "lon": -125.273022,
+    "z": 3128,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.367779,
+    "lon": -125.272179,
+    "z": 3141,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.367792,
+    "lon": -125.271461,
+    "z": 3153,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.368163,
+    "lon": -125.270905,
+    "z": 3161,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oberer Dais Glacier",
+    "lat": 51.368738,
+    "lon": -125.269065,
+    "z": 3189,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.369727,
+    "lon": -125.269114,
+    "z": 3200,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.370799,
+    "lon": -125.269455,
+    "z": 3237,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.371875,
+    "lon": -125.269652,
+    "z": 3303,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß des Südwestpfeilers",
+    "lat": 51.37295,
+    "lon": -125.269848,
+    "z": 3478,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.37322,
+    "lon": -125.269862,
+    "z": 3522,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.373775,
+    "lon": -125.269027,
+    "z": 3709,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Pfeilerkopf",
+    "lat": 51.373972,
+    "lon": -125.268175,
+    "z": 3800,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.374353,
+    "lon": -125.267044,
+    "z": 3864,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nordwestgipfel",
+    "lat": 51.375193,
+    "lon": -125.265505,
+    "z": 4000,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_WADDINGTON_LEICHTESTER_WEG": [
+   {
+    "name": "Rainy Knob",
+    "lat": 51.361139,
+    "lon": -125.205482,
+    "z": 2043,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.36111,
+    "lon": -125.207061,
+    "z": 2124,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.361543,
+    "lon": -125.207944,
+    "z": 2154,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.361872,
+    "lon": -125.20954,
+    "z": 2165,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.361938,
+    "lon": -125.210836,
+    "z": 2186,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362,
+    "lon": -125.212275,
+    "z": 2222,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362251,
+    "lon": -125.213293,
+    "z": 2246,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362218,
+    "lon": -125.215015,
+    "z": 2265,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Unterer Bravo Glacier",
+    "lat": 51.362001,
+    "lon": -125.217016,
+    "z": 2317,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.362608,
+    "lon": -125.218194,
+    "z": 2388,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362589,
+    "lon": -125.219199,
+    "z": 2437,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363011,
+    "lon": -125.220656,
+    "z": 2501,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362989,
+    "lon": -125.221804,
+    "z": 2527,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363057,
+    "lon": -125.222957,
+    "z": 2606,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363384,
+    "lon": -125.224697,
+    "z": 2764,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363798,
+    "lon": -125.226584,
+    "z": 2770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oberer Bravo Glacier",
+    "lat": 51.36404,
+    "lon": -125.228033,
+    "z": 2770,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.36392,
+    "lon": -125.229607,
+    "z": 2814,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.3638,
+    "lon": -125.231182,
+    "z": 2936,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362779,
+    "lon": -125.232856,
+    "z": 2941,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362749,
+    "lon": -125.234435,
+    "z": 2970,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362716,
+    "lon": -125.236157,
+    "z": 3041,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362683,
+    "lon": -125.237879,
+    "z": 3129,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.36265,
+    "lon": -125.239602,
+    "z": 3170,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362912,
+    "lon": -125.240045,
+    "z": 3168,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Spearman Saddle",
+    "lat": 51.362783,
+    "lon": -125.24205,
+    "z": 3201,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.362775,
+    "lon": -125.242481,
+    "z": 3231,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363295,
+    "lon": -125.243512,
+    "z": 3243,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.36363,
+    "lon": -125.244821,
+    "z": 3235,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.364054,
+    "lon": -125.246135,
+    "z": 3250,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.365018,
+    "lon": -125.247475,
+    "z": 3246,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.365981,
+    "lon": -125.248815,
+    "z": 3236,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.3672,
+    "lon": -125.250887,
+    "z": 3308,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.368425,
+    "lon": -125.252671,
+    "z": 3413,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Bergschrund unter dem Tooth",
+    "lat": 51.369731,
+    "lon": -125.25489,
+    "z": 3577,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.370689,
+    "lon": -125.256518,
+    "z": 3632,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.371557,
+    "lon": -125.258141,
+    "z": 3672,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte zwischen Tooth und Gipfelturm",
+    "lat": 51.372515,
+    "lon": -125.259769,
+    "z": 3713,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Fuß des Gipfelkamins",
+    "lat": 51.372499,
+    "lon": -125.26063,
+    "z": 3760,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.37249,
+    "lon": -125.261061,
+    "z": 3774,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.373187,
+    "lon": -125.262244,
+    "z": 3845,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.373631,
+    "lon": -125.262554,
+    "z": 3875,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Waddington",
+    "lat": 51.373614,
+    "lon": -125.263415,
+    "z": 4019,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_WADDINGTON_ABSTIEG": [
+   {
+    "name": "Rainy Knob",
+    "lat": 51.361139,
+    "lon": -125.205482,
+    "z": 2043,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.36111,
+    "lon": -125.207061,
+    "z": 2124,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.361543,
+    "lon": -125.207944,
+    "z": 2154,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.361872,
+    "lon": -125.20954,
+    "z": 2165,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.361938,
+    "lon": -125.210836,
+    "z": 2186,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362,
+    "lon": -125.212275,
+    "z": 2222,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362251,
+    "lon": -125.213293,
+    "z": 2246,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362218,
+    "lon": -125.215015,
+    "z": 2265,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Unterer Bravo Glacier",
+    "lat": 51.362001,
+    "lon": -125.217016,
+    "z": 2317,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.362608,
+    "lon": -125.218194,
+    "z": 2388,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362589,
+    "lon": -125.219199,
+    "z": 2437,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363011,
+    "lon": -125.220656,
+    "z": 2501,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362989,
+    "lon": -125.221804,
+    "z": 2527,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363057,
+    "lon": -125.222957,
+    "z": 2606,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363384,
+    "lon": -125.224697,
+    "z": 2764,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363798,
+    "lon": -125.226584,
+    "z": 2770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oberer Bravo Glacier",
+    "lat": 51.36404,
+    "lon": -125.228033,
+    "z": 2770,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.36392,
+    "lon": -125.229607,
+    "z": 2814,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.3638,
+    "lon": -125.231182,
+    "z": 2936,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362779,
+    "lon": -125.232856,
+    "z": 2941,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362749,
+    "lon": -125.234435,
+    "z": 2970,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362716,
+    "lon": -125.236157,
+    "z": 3041,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362683,
+    "lon": -125.237879,
+    "z": 3129,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.36265,
+    "lon": -125.239602,
+    "z": 3170,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362912,
+    "lon": -125.240045,
+    "z": 3168,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Spearman Saddle",
+    "lat": 51.362783,
+    "lon": -125.24205,
+    "z": 3201,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.362775,
+    "lon": -125.242481,
+    "z": 3231,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363295,
+    "lon": -125.243512,
+    "z": 3243,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.36363,
+    "lon": -125.244821,
+    "z": 3235,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.364054,
+    "lon": -125.246135,
+    "z": 3250,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.365018,
+    "lon": -125.247475,
+    "z": 3246,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.365981,
+    "lon": -125.248815,
+    "z": 3236,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.3672,
+    "lon": -125.250887,
+    "z": 3308,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.368425,
+    "lon": -125.252671,
+    "z": 3413,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Bergschrund unter dem Tooth",
+    "lat": 51.369731,
+    "lon": -125.25489,
+    "z": 3577,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.370689,
+    "lon": -125.256518,
+    "z": 3632,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.371557,
+    "lon": -125.258141,
+    "z": 3672,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte zwischen Tooth und Gipfelturm",
+    "lat": 51.372515,
+    "lon": -125.259769,
+    "z": 3713,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Fuß des Gipfelkamins",
+    "lat": 51.372499,
+    "lon": -125.26063,
+    "z": 3760,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.373013,
+    "lon": -125.261949,
+    "z": 3816,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Waddington",
+    "lat": 51.373614,
+    "lon": -125.263415,
+    "z": 4019,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_SERRA_PEAKS_THUNDERBIRD": [
+   {
+    "name": "Couloir östlich der Asperity-Südwand",
+    "lat": 51.385215,
+    "lon": -125.221156,
+    "z": 2850,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.385594,
+    "lon": -125.220169,
+    "z": 2942,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386065,
+    "lon": -125.219041,
+    "z": 3067,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386097,
+    "lon": -125.217318,
+    "z": 3100,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386293,
+    "lon": -125.216465,
+    "z": 3200,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.387499,
+    "lon": -125.214511,
+    "z": 3100,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß des Südpfeilers",
+    "lat": 51.387862,
+    "lon": -125.214385,
+    "z": 3100,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.389122,
+    "lon": -125.214302,
+    "z": 3160,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Mitte des Südpfeilers",
+    "lat": 51.390478,
+    "lon": -125.213936,
+    "z": 3350,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.390838,
+    "lon": -125.213954,
+    "z": 3395,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Serra V",
+    "lat": 51.391309,
+    "lon": -125.212827,
+    "z": 3580,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_SERRA_PEAKS_DUCK_N_COVER": [
+   {
+    "name": "Tellot Glacier unter Serra III",
+    "lat": 51.396057,
+    "lon": -125.20903,
+    "z": 3240,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.395433,
+    "lon": -125.208713,
+    "z": 3299,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.394698,
+    "lon": -125.20954,
+    "z": 3300,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393873,
+    "lon": -125.210363,
+    "z": 3300,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Verstecktes Couloir in der Nordflanke",
+    "lat": 51.39322,
+    "lon": -125.211625,
+    "z": 3300,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.392387,
+    "lon": -125.212879,
+    "z": 3363,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Schulter des Serra V",
+    "lat": 51.391937,
+    "lon": -125.212857,
+    "z": 3470,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Serra V",
+    "lat": 51.391309,
+    "lon": -125.212827,
+    "z": 3580,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_SERRA_PEAKS_NOREASTER": [
+   {
+    "name": "Oberer Tellot Glacier",
+    "lat": 51.397251,
+    "lon": -125.202906,
+    "z": 3215,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.396963,
+    "lon": -125.203899,
+    "z": 3215,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.396035,
+    "lon": -125.205435,
+    "z": 3215,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.395686,
+    "lon": -125.204843,
+    "z": 3284,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.394787,
+    "lon": -125.2048,
+    "z": 3366,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393894,
+    "lon": -125.20447,
+    "z": 3433,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte zwischen Serra II und III",
+    "lat": 51.392906,
+    "lon": -125.204422,
+    "z": 3475,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Bandsystem in der Nordostseite",
+    "lat": 51.392301,
+    "lon": -125.203099,
+    "z": 3540,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Serra II",
+    "lat": 51.391762,
+    "lon": -125.203074,
+    "z": 3605,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MOUNT_COMBATANT_COMBATANTWADDINGTON_TRAVERSE_LINE": [
+   {
+    "name": "Hauptgipfel des Waddington",
+    "lat": 51.373701,
+    "lon": -125.263563,
+    "z": 4019,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.374959,
+    "lon": -125.263625,
+    "z": 3862,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.376217,
+    "lon": -125.263687,
+    "z": 3811,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.377562,
+    "lon": -125.263897,
+    "z": 3768,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.377747,
+    "lon": -125.263619,
+    "z": 3739,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.377966,
+    "lon": -125.261618,
+    "z": 3603,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.378429,
+    "lon": -125.260922,
+    "z": 3524,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.378878,
+    "lon": -125.260944,
+    "z": 3483,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.379605,
+    "lon": -125.260549,
+    "z": 3371,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.380425,
+    "lon": -125.260015,
+    "z": 3189,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.381413,
+    "lon": -125.260063,
+    "z": 3085,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.382491,
+    "lon": -125.260116,
+    "z": 3042,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.383572,
+    "lon": -125.260026,
+    "z": 3011,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.384313,
+    "lon": -125.258913,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.384855,
+    "lon": -125.258796,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385408,
+    "lon": -125.258104,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385768,
+    "lon": -125.258122,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Combatant Col",
+    "lat": 51.386601,
+    "lon": -125.256869,
+    "z": 3010,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.386879,
+    "lon": -125.256452,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.387508,
+    "lon": -125.256483,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388619,
+    "lon": -125.254813,
+    "z": 3051,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.389731,
+    "lon": -125.253142,
+    "z": 3109,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.390845,
+    "lon": -125.251328,
+    "z": 3274,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.390872,
+    "lon": -125.249892,
+    "z": 3348,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Westwand des Combatant",
+    "lat": 51.3909,
+    "lon": -125.248456,
+    "z": 3450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.390908,
+    "lon": -125.248025,
+    "z": 3489,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nordgipfel des Combatant",
+    "lat": 51.391924,
+    "lon": -125.246638,
+    "z": 3700,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Mount Combatant",
+    "lat": 51.392036,
+    "lon": -125.245493,
+    "z": 3762,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_COMBATANT_NORTHWEST_RIDGE": [
+   {
+    "name": "Scimitar Glacier",
+    "lat": 51.398244,
+    "lon": -125.264056,
+    "z": 2700,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.397634,
+    "lon": -125.26302,
+    "z": 2746,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.396938,
+    "lon": -125.261835,
+    "z": 2803,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.396219,
+    "lon": -125.2618,
+    "z": 2843,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.3955,
+    "lon": -125.261764,
+    "z": 2893,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.394542,
+    "lon": -125.260135,
+    "z": 2989,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393497,
+    "lon": -125.258359,
+    "z": 3120,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393519,
+    "lon": -125.25721,
+    "z": 3158,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393544,
+    "lon": -125.255917,
+    "z": 3202,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392761,
+    "lon": -125.254585,
+    "z": 3244,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.39189,
+    "lon": -125.253105,
+    "z": 3250,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß des Nordwestgrats",
+    "lat": 51.391901,
+    "lon": -125.25253,
+    "z": 3300,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.391928,
+    "lon": -125.251094,
+    "z": 3467,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393132,
+    "lon": -125.249284,
+    "z": 3619,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393418,
+    "lon": -125.248436,
+    "z": 3655,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393438,
+    "lon": -125.247431,
+    "z": 3678,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392915,
+    "lon": -125.246542,
+    "z": 3693,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nordgipfel des Combatant",
+    "lat": 51.391924,
+    "lon": -125.246638,
+    "z": 3700,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Mount Combatant",
+    "lat": 51.392036,
+    "lon": -125.245493,
+    "z": 3762,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_COMBATANT_LEICHTESTER_WEG": [
+   {
+    "name": "Scimitar Glacier",
+    "lat": 51.398244,
+    "lon": -125.264056,
+    "z": 2700,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.397025,
+    "lon": -125.261983,
+    "z": 2797,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.396126,
+    "lon": -125.261939,
+    "z": 2849,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.395228,
+    "lon": -125.261894,
+    "z": 2902,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.394248,
+    "lon": -125.261415,
+    "z": 2961,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393638,
+    "lon": -125.260378,
+    "z": 3033,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392942,
+    "lon": -125.259194,
+    "z": 3095,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392969,
+    "lon": -125.257758,
+    "z": 3139,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392817,
+    "lon": -125.256313,
+    "z": 3184,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392845,
+    "lon": -125.254877,
+    "z": 3237,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.391887,
+    "lon": -125.253248,
+    "z": 3244,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß des Nordwestgrats",
+    "lat": 51.391901,
+    "lon": -125.25253,
+    "z": 3300,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.391928,
+    "lon": -125.251094,
+    "z": 3467,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393132,
+    "lon": -125.249284,
+    "z": 3619,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393418,
+    "lon": -125.248436,
+    "z": 3655,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393438,
+    "lon": -125.247431,
+    "z": 3678,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392915,
+    "lon": -125.246542,
+    "z": 3693,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nordgipfel des Combatant",
+    "lat": 51.391924,
+    "lon": -125.246638,
+    "z": 3700,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Mount Combatant",
+    "lat": 51.392036,
+    "lon": -125.245493,
+    "z": 3762,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_COMBATANT_ABSTIEG": [
+   {
+    "name": "Scimitar Glacier",
+    "lat": 51.398244,
+    "lon": -125.264056,
+    "z": 2700,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.397025,
+    "lon": -125.261983,
+    "z": 2797,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.396126,
+    "lon": -125.261939,
+    "z": 2849,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.395228,
+    "lon": -125.261894,
+    "z": 2902,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.394248,
+    "lon": -125.261415,
+    "z": 2961,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393638,
+    "lon": -125.260378,
+    "z": 3033,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392942,
+    "lon": -125.259194,
+    "z": 3095,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392969,
+    "lon": -125.257758,
+    "z": 3139,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392817,
+    "lon": -125.256313,
+    "z": 3184,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392845,
+    "lon": -125.254877,
+    "z": 3237,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.391887,
+    "lon": -125.253248,
+    "z": 3244,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß des Nordwestgrats",
+    "lat": 51.391901,
+    "lon": -125.25253,
+    "z": 3300,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.391928,
+    "lon": -125.251094,
+    "z": 3467,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393132,
+    "lon": -125.249284,
+    "z": 3619,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393418,
+    "lon": -125.248436,
+    "z": 3655,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393438,
+    "lon": -125.247431,
+    "z": 3678,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392915,
+    "lon": -125.246542,
+    "z": 3693,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nordgipfel des Combatant",
+    "lat": 51.391924,
+    "lon": -125.246638,
+    "z": 3700,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Mount Combatant",
+    "lat": 51.392036,
+    "lon": -125.245493,
+    "z": 3762,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_TIEDEMANN_RANGE_TRAVERSE_1985": [
+   {
+    "name": "Hauptgipfel des Combatant",
+    "lat": 51.392474,
+    "lon": -125.24609,
+    "z": 3762,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.391777,
+    "lon": -125.244905,
+    "z": 3746,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.391799,
+    "lon": -125.243756,
+    "z": 3636,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.391824,
+    "lon": -125.242464,
+    "z": 3515,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Chaos Col",
+    "lat": 51.391413,
+    "lon": -125.240431,
+    "z": 3400,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.392056,
+    "lon": -125.239744,
+    "z": 3500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Westgrat des Tiedemann",
+    "lat": 51.392791,
+    "lon": -125.238917,
+    "z": 3700,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.39381,
+    "lon": -125.237386,
+    "z": 3807,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Tiedemann",
+    "lat": 51.393913,
+    "lon": -125.236672,
+    "z": 3838,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MOUNT_WADDINGTON_NORTHWEST_SUMMIT_MAIN_SUMMIT_ROUTE": [
+   {
+    "name": "Fury Gap",
+    "lat": 51.391265,
+    "lon": -125.330986,
+    "z": 2500,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.390656,
+    "lon": -125.329949,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38996,
+    "lon": -125.328764,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.389908,
+    "lon": -125.326892,
+    "z": 2511,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.389947,
+    "lon": -125.324882,
+    "z": 2554,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.389773,
+    "lon": -125.324586,
+    "z": 2566,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.389813,
+    "lon": -125.322575,
+    "z": 2616,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.389853,
+    "lon": -125.320565,
+    "z": 2678,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.389896,
+    "lon": -125.318411,
+    "z": 2729,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.389846,
+    "lon": -125.316396,
+    "z": 2756,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.389886,
+    "lon": -125.314385,
+    "z": 2794,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.389928,
+    "lon": -125.312231,
+    "z": 2888,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.389313,
+    "lon": -125.311481,
+    "z": 2933,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Unterer Nordwestgrat",
+    "lat": 51.388954,
+    "lon": -125.311463,
+    "z": 2951,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.388508,
+    "lon": -125.311297,
+    "z": 2990,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.387727,
+    "lon": -125.30982,
+    "z": 3015,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.387188,
+    "lon": -125.309793,
+    "z": 3039,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386666,
+    "lon": -125.308905,
+    "z": 3081,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.3867,
+    "lon": -125.307181,
+    "z": 3092,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386265,
+    "lon": -125.306441,
+    "z": 3164,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386282,
+    "lon": -125.305579,
+    "z": 3177,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38647,
+    "lon": -125.305158,
+    "z": 3165,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386501,
+    "lon": -125.303578,
+    "z": 3159,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386532,
+    "lon": -125.301999,
+    "z": 3162,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386718,
+    "lon": -125.30172,
+    "z": 3154,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386751,
+    "lon": -125.299997,
+    "z": 3163,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386788,
+    "lon": -125.298131,
+    "z": 3175,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Biwak am Nordwestgrat",
+    "lat": 51.386443,
+    "lon": -125.297395,
+    "z": 3200,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.385491,
+    "lon": -125.295478,
+    "z": 3259,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.384781,
+    "lon": -125.295012,
+    "z": 3291,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.384242,
+    "lon": -125.294985,
+    "z": 3307,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.383548,
+    "lon": -125.293656,
+    "z": 3266,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.382675,
+    "lon": -125.292319,
+    "z": 3282,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.382689,
+    "lon": -125.291601,
+    "z": 3277,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.382254,
+    "lon": -125.290861,
+    "z": 3309,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38229,
+    "lon": -125.288994,
+    "z": 3346,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.382568,
+    "lon": -125.288577,
+    "z": 3365,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.382594,
+    "lon": -125.287285,
+    "z": 3380,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.382622,
+    "lon": -125.285849,
+    "z": 3396,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.381925,
+    "lon": -125.284665,
+    "z": 3422,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38142,
+    "lon": -125.282915,
+    "z": 3421,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.380642,
+    "lon": -125.281295,
+    "z": 3504,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.380032,
+    "lon": -125.280259,
+    "z": 3578,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.379333,
+    "lon": -125.279218,
+    "z": 3642,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.378996,
+    "lon": -125.278052,
+    "z": 3694,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.378842,
+    "lon": -125.276751,
+    "z": 3694,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.378687,
+    "lon": -125.27545,
+    "z": 3694,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.378086,
+    "lon": -125.273983,
+    "z": 3697,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.378108,
+    "lon": -125.272834,
+    "z": 3695,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Angel Glacier",
+    "lat": 51.378133,
+    "lon": -125.271542,
+    "z": 3697,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.378156,
+    "lon": -125.270393,
+    "z": 3716,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.377285,
+    "lon": -125.268913,
+    "z": 3801,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oberer Angel Glacier",
+    "lat": 51.376327,
+    "lon": -125.267285,
+    "z": 3888,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Nordwestgipfel",
+    "lat": 51.375282,
+    "lon": -125.265509,
+    "z": 4000,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.374746,
+    "lon": -125.265339,
+    "z": 3920,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Waddington",
+    "lat": 51.373614,
+    "lon": -125.263415,
+    "z": 4019,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_WADDINGTON_NORTHWEST_SUMMIT_1928_MUNDAY": [
+   {
+    "name": "Fury Gap",
+    "lat": 51.391265,
+    "lon": -125.330986,
+    "z": 2500,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.390047,
+    "lon": -125.328912,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.390062,
+    "lon": -125.328194,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.390716,
+    "lon": -125.326933,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.390725,
+    "lon": -125.326502,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.39184,
+    "lon": -125.32469,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392958,
+    "lon": -125.322734,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.394256,
+    "lon": -125.320788,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.394365,
+    "lon": -125.319787,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393947,
+    "lon": -125.318184,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393959,
+    "lon": -125.31761,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.394422,
+    "lon": -125.316914,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.394431,
+    "lon": -125.316484,
+    "z": 2526,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393735,
+    "lon": -125.315298,
+    "z": 2622,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393036,
+    "lon": -125.314257,
+    "z": 2701,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392317,
+    "lon": -125.31422,
+    "z": 2776,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.391598,
+    "lon": -125.314184,
+    "z": 2826,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.390899,
+    "lon": -125.313143,
+    "z": 2836,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.3902,
+    "lon": -125.312101,
+    "z": 2876,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Unterer Nordwestgrat",
+    "lat": 51.388954,
+    "lon": -125.311463,
+    "z": 2951,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.388508,
+    "lon": -125.311297,
+    "z": 2990,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.387727,
+    "lon": -125.30982,
+    "z": 3015,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.387188,
+    "lon": -125.309793,
+    "z": 3039,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386666,
+    "lon": -125.308905,
+    "z": 3081,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.3867,
+    "lon": -125.307181,
+    "z": 3092,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386265,
+    "lon": -125.306441,
+    "z": 3164,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386282,
+    "lon": -125.305579,
+    "z": 3177,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38647,
+    "lon": -125.305158,
+    "z": 3165,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386501,
+    "lon": -125.303578,
+    "z": 3159,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386532,
+    "lon": -125.301999,
+    "z": 3162,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38672,
+    "lon": -125.301577,
+    "z": 3152,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386751,
+    "lon": -125.299997,
+    "z": 3163,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386785,
+    "lon": -125.298274,
+    "z": 3176,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38628,
+    "lon": -125.296524,
+    "z": 3213,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385317,
+    "lon": -125.295182,
+    "z": 3267,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.384152,
+    "lon": -125.29498,
+    "z": 3300,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.383374,
+    "lon": -125.29336,
+    "z": 3265,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.382751,
+    "lon": -125.293042,
+    "z": 3273,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.382316,
+    "lon": -125.292301,
+    "z": 3295,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.382335,
+    "lon": -125.291296,
+    "z": 3297,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.381465,
+    "lon": -125.289816,
+    "z": 3300,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.381499,
+    "lon": -125.288093,
+    "z": 3300,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.381442,
+    "lon": -125.286365,
+    "z": 3300,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38092,
+    "lon": -125.285477,
+    "z": 3284,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.380928,
+    "lon": -125.285046,
+    "z": 3300,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.380667,
+    "lon": -125.284602,
+    "z": 3300,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.379409,
+    "lon": -125.284539,
+    "z": 3195,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Unterer Westgrat bei 3300 m",
+    "lat": 51.378365,
+    "lon": -125.282763,
+    "z": 3300,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.37939,
+    "lon": -125.280945,
+    "z": 3518,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.37942,
+    "lon": -125.279366,
+    "z": 3636,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.378912,
+    "lon": -125.27776,
+    "z": 3697,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.378681,
+    "lon": -125.275737,
+    "z": 3697,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.378252,
+    "lon": -125.274709,
+    "z": 3697,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.37828,
+    "lon": -125.273274,
+    "z": 3677,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Angel Glacier",
+    "lat": 51.378133,
+    "lon": -125.271542,
+    "z": 3697,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.378108,
+    "lon": -125.272834,
+    "z": 3697,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.37739,
+    "lon": -125.272799,
+    "z": 3776,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.376954,
+    "lon": -125.272058,
+    "z": 3806,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.376791,
+    "lon": -125.271188,
+    "z": 3830,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.376095,
+    "lon": -125.270004,
+    "z": 3840,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.375401,
+    "lon": -125.268676,
+    "z": 3905,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.375426,
+    "lon": -125.267384,
+    "z": 3981,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.375454,
+    "lon": -125.265949,
+    "z": 4000,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nordwestgipfel",
+    "lat": 51.375282,
+    "lon": -125.265509,
+    "z": 4000,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MOUNT_WADDINGTON_WADDINGTONCOMBATANT_TRAVERSE_LINE": [
+   {
+    "name": "Fury Gap",
+    "lat": 51.391265,
+    "lon": -125.330986,
+    "z": 2500,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.390656,
+    "lon": -125.329949,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38996,
+    "lon": -125.328764,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.389908,
+    "lon": -125.326892,
+    "z": 2511,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.389947,
+    "lon": -125.324882,
+    "z": 2554,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.389773,
+    "lon": -125.324586,
+    "z": 2566,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.389813,
+    "lon": -125.322575,
+    "z": 2616,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.389853,
+    "lon": -125.320565,
+    "z": 2678,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.389896,
+    "lon": -125.318411,
+    "z": 2729,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.389846,
+    "lon": -125.316396,
+    "z": 2756,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.389886,
+    "lon": -125.314385,
+    "z": 2794,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.389928,
+    "lon": -125.312231,
+    "z": 2888,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.389313,
+    "lon": -125.311481,
+    "z": 2933,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Unterer Nordwestgrat",
+    "lat": 51.388954,
+    "lon": -125.311463,
+    "z": 2951,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.388418,
+    "lon": -125.311293,
+    "z": 2998,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.387637,
+    "lon": -125.309816,
+    "z": 3019,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.387188,
+    "lon": -125.309793,
+    "z": 3039,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386666,
+    "lon": -125.308905,
+    "z": 3081,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.3867,
+    "lon": -125.307181,
+    "z": 3092,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386265,
+    "lon": -125.306441,
+    "z": 3164,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386282,
+    "lon": -125.305579,
+    "z": 3177,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386467,
+    "lon": -125.305301,
+    "z": 3164,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386504,
+    "lon": -125.303434,
+    "z": 3160,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386631,
+    "lon": -125.301572,
+    "z": 3152,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386667,
+    "lon": -125.299706,
+    "z": 3172,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386704,
+    "lon": -125.297839,
+    "z": 3181,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Biwak am Nordwestgrat",
+    "lat": 51.386448,
+    "lon": -125.297107,
+    "z": 3200,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.385671,
+    "lon": -125.295487,
+    "z": 3250,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.384873,
+    "lon": -125.294873,
+    "z": 3287,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.384244,
+    "lon": -125.294841,
+    "z": 3307,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.383374,
+    "lon": -125.29336,
+    "z": 3265,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38231,
+    "lon": -125.292588,
+    "z": 3286,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.381788,
+    "lon": -125.2917,
+    "z": 3333,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.381805,
+    "lon": -125.290839,
+    "z": 3328,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.382638,
+    "lon": -125.289587,
+    "z": 3332,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.382664,
+    "lon": -125.288294,
+    "z": 3372,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38233,
+    "lon": -125.286984,
+    "z": 3377,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.381819,
+    "lon": -125.285522,
+    "z": 3403,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.381838,
+    "lon": -125.284517,
+    "z": 3422,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38151,
+    "lon": -125.282919,
+    "z": 3417,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.380468,
+    "lon": -125.280999,
+    "z": 3525,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.379336,
+    "lon": -125.279075,
+    "z": 3645,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.379176,
+    "lon": -125.278061,
+    "z": 3677,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.37883,
+    "lon": -125.277325,
+    "z": 3697,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.378681,
+    "lon": -125.275737,
+    "z": 3697,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.378249,
+    "lon": -125.274853,
+    "z": 3697,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.378277,
+    "lon": -125.273417,
+    "z": 3676,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Angel Glacier",
+    "lat": 51.378133,
+    "lon": -125.271542,
+    "z": 3697,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.377527,
+    "lon": -125.270362,
+    "z": 3767,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.377543,
+    "lon": -125.269501,
+    "z": 3774,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.377024,
+    "lon": -125.268469,
+    "z": 3828,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oberer Angel Glacier",
+    "lat": 51.376327,
+    "lon": -125.267285,
+    "z": 3888,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.375544,
+    "lon": -125.265953,
+    "z": 4013,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.375184,
+    "lon": -125.265935,
+    "z": 3997,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.374488,
+    "lon": -125.264751,
+    "z": 3888,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Hauptgipfel des Waddington",
+    "lat": 51.373701,
+    "lon": -125.263563,
+    "z": 4019,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.374959,
+    "lon": -125.263625,
+    "z": 3862,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.376217,
+    "lon": -125.263687,
+    "z": 3811,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.377562,
+    "lon": -125.263897,
+    "z": 3768,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.377747,
+    "lon": -125.263619,
+    "z": 3739,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.377966,
+    "lon": -125.261618,
+    "z": 3603,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.378889,
+    "lon": -125.26037,
+    "z": 3445,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.378897,
+    "lon": -125.259939,
+    "z": 3419,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.379268,
+    "lon": -125.259383,
+    "z": 3357,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.379807,
+    "lon": -125.259409,
+    "z": 3300,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.380357,
+    "lon": -125.258862,
+    "z": 3149,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.381076,
+    "lon": -125.258897,
+    "z": 3077,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.381629,
+    "lon": -125.258206,
+    "z": 3056,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.382707,
+    "lon": -125.258259,
+    "z": 3037,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.383875,
+    "lon": -125.258316,
+    "z": 3018,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.384953,
+    "lon": -125.258369,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386121,
+    "lon": -125.258427,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386582,
+    "lon": -125.257875,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Combatant Col",
+    "lat": 51.386601,
+    "lon": -125.256869,
+    "z": 3010,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.386623,
+    "lon": -125.255721,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386022,
+    "lon": -125.254254,
+    "z": 3013,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385971,
+    "lon": -125.252239,
+    "z": 3036,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386009,
+    "lon": -125.250229,
+    "z": 3033,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38675,
+    "lon": -125.249115,
+    "z": 3134,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.387578,
+    "lon": -125.248149,
+    "z": 3211,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388746,
+    "lon": -125.248207,
+    "z": 3246,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.390004,
+    "lon": -125.248268,
+    "z": 3397,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.390279,
+    "lon": -125.247994,
+    "z": 3453,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.390728,
+    "lon": -125.248016,
+    "z": 3480,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.391374,
+    "lon": -125.247186,
+    "z": 3616,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392109,
+    "lon": -125.246359,
+    "z": 3712,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Combatant",
+    "lat": 51.392036,
+    "lon": -125.245493,
+    "z": 3762,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_WADDINGTON_COMPLETE_WEST_RIDGE": [
+   {
+    "name": "Fury Gap",
+    "lat": 51.391265,
+    "lon": -125.330986,
+    "z": 2500,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.390047,
+    "lon": -125.328912,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.390062,
+    "lon": -125.328194,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.390528,
+    "lon": -125.327355,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.390632,
+    "lon": -125.326642,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.39184,
+    "lon": -125.32469,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392958,
+    "lon": -125.322734,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.394256,
+    "lon": -125.320788,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.394365,
+    "lon": -125.319787,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393947,
+    "lon": -125.318184,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393959,
+    "lon": -125.31761,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.394512,
+    "lon": -125.316919,
+    "z": 2500,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.394521,
+    "lon": -125.316488,
+    "z": 2520,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393825,
+    "lon": -125.315303,
+    "z": 2617,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393036,
+    "lon": -125.314257,
+    "z": 2701,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392317,
+    "lon": -125.31422,
+    "z": 2776,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.391598,
+    "lon": -125.314184,
+    "z": 2826,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.390899,
+    "lon": -125.313143,
+    "z": 2836,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.3902,
+    "lon": -125.312101,
+    "z": 2876,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.389313,
+    "lon": -125.311481,
+    "z": 2933,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388508,
+    "lon": -125.311297,
+    "z": 2990,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.387727,
+    "lon": -125.30982,
+    "z": 3015,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.387188,
+    "lon": -125.309793,
+    "z": 3039,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386666,
+    "lon": -125.308905,
+    "z": 3081,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.3867,
+    "lon": -125.307181,
+    "z": 3092,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386265,
+    "lon": -125.306441,
+    "z": 3164,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386386,
+    "lon": -125.304866,
+    "z": 3168,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386417,
+    "lon": -125.303286,
+    "z": 3163,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fireworks Peak",
+    "lat": 51.386448,
+    "lon": -125.301707,
+    "z": 3188,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.386414,
+    "lon": -125.30343,
+    "z": 3162,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386377,
+    "lon": -125.305297,
+    "z": 3172,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385995,
+    "lon": -125.306427,
+    "z": 3181,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385613,
+    "lon": -125.307558,
+    "z": 3164,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385501,
+    "lon": -125.308702,
+    "z": 3133,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385475,
+    "lon": -125.309994,
+    "z": 3120,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Herald Peak",
+    "lat": 51.384922,
+    "lon": -125.310685,
+    "z": 3120,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.385475,
+    "lon": -125.309994,
+    "z": 3120,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385498,
+    "lon": -125.308846,
+    "z": 3128,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385613,
+    "lon": -125.307558,
+    "z": 3164,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385995,
+    "lon": -125.306427,
+    "z": 3181,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386377,
+    "lon": -125.305297,
+    "z": 3172,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386414,
+    "lon": -125.30343,
+    "z": 3162,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386631,
+    "lon": -125.301572,
+    "z": 3152,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386667,
+    "lon": -125.299706,
+    "z": 3172,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386704,
+    "lon": -125.297839,
+    "z": 3181,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38628,
+    "lon": -125.296524,
+    "z": 3213,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385317,
+    "lon": -125.295182,
+    "z": 3267,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.384152,
+    "lon": -125.29498,
+    "z": 3309,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Bodyguard Peak",
+    "lat": 51.383781,
+    "lon": -125.295536,
+    "z": 3316,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.383806,
+    "lon": -125.294244,
+    "z": 3316,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38311,
+    "lon": -125.29306,
+    "z": 3316,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.382403,
+    "lon": -125.292449,
+    "z": 3316,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Councillor Peak",
+    "lat": 51.381695,
+    "lon": -125.291839,
+    "z": 3349,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.381821,
+    "lon": -125.289977,
+    "z": 3349,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.381858,
+    "lon": -125.288111,
+    "z": 3349,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.381805,
+    "lon": -125.286239,
+    "z": 3355,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.381024,
+    "lon": -125.284763,
+    "z": 3349,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.380156,
+    "lon": -125.283139,
+    "z": 3353,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.379715,
+    "lon": -125.282686,
+    "z": 3357,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.378724,
+    "lon": -125.282781,
+    "z": 3349,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.377848,
+    "lon": -125.281587,
+    "z": 3349,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.377854,
+    "lon": -125.2813,
+    "z": 3369,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.378502,
+    "lon": -125.280327,
+    "z": 3498,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.378721,
+    "lon": -125.278325,
+    "z": 3677,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Epaulette Ridge",
+    "lat": 51.379083,
+    "lon": -125.2782,
+    "z": 3678,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.378656,
+    "lon": -125.277029,
+    "z": 3722,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.378409,
+    "lon": -125.275867,
+    "z": 3742,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.377364,
+    "lon": -125.274091,
+    "z": 3784,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.37721,
+    "lon": -125.27279,
+    "z": 3791,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.376704,
+    "lon": -125.27104,
+    "z": 3835,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.376008,
+    "lon": -125.269856,
+    "z": 3843,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.375314,
+    "lon": -125.268528,
+    "z": 3914,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "False Summit",
+    "lat": 51.375168,
+    "lon": -125.266797,
+    "z": 3980,
+    "genau": "belegt"
+   },
+   {
+    "name": "Nordwestgipfel",
+    "lat": 51.375282,
+    "lon": -125.265509,
+    "z": 4000,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.375204,
+    "lon": -125.264931,
+    "z": 4000,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.374855,
+    "lon": -125.264339,
+    "z": 3925,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.374055,
+    "lon": -125.263868,
+    "z": 4000,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Waddington",
+    "lat": 51.373614,
+    "lon": -125.263415,
+    "z": 4019,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_SERRA_PEAKS_MAIN_SUMMIT_RIDGE_ROUTE": [
+   {
+    "name": "Tellot Glacier unter Serra III",
+    "lat": 51.396057,
+    "lon": -125.20903,
+    "z": 3240,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.396155,
+    "lon": -125.208604,
+    "z": 3240,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.395291,
+    "lon": -125.206693,
+    "z": 3240,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.394123,
+    "lon": -125.206637,
+    "z": 3444,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393794,
+    "lon": -125.20504,
+    "z": 3473,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte zwischen Serra II und III",
+    "lat": 51.392906,
+    "lon": -125.204422,
+    "z": 3475,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.393706,
+    "lon": -125.204892,
+    "z": 3475,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393513,
+    "lon": -125.205602,
+    "z": 3550,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393484,
+    "lon": -125.207181,
+    "z": 3556,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392735,
+    "lon": -125.208727,
+    "z": 3537,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Serra III",
+    "lat": 51.391894,
+    "lon": -125.210411,
+    "z": 3631,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.392525,
+    "lon": -125.210298,
+    "z": 3585,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte zwischen Serra III und IV",
+    "lat": 51.392988,
+    "lon": -125.209601,
+    "z": 3520,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.392525,
+    "lon": -125.210298,
+    "z": 3585,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Serra IV (höchster Serra)",
+    "lat": 51.391894,
+    "lon": -125.210411,
+    "z": 3650,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_SERRA_PEAKS_SERRA_TRAVERSE": [
+   {
+    "name": "Radiant Col",
+    "lat": 51.391777,
+    "lon": -125.216587,
+    "z": 3355,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.391973,
+    "lon": -125.215734,
+    "z": 3355,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.391625,
+    "lon": -125.215142,
+    "z": 3409,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.391652,
+    "lon": -125.213706,
+    "z": 3468,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Serra V",
+    "lat": 51.391309,
+    "lon": -125.212827,
+    "z": 3580,
+    "genau": "belegt"
+   },
+   {
+    "name": "Scharte zwischen Serra IV und V",
+    "lat": 51.391864,
+    "lon": -125.211991,
+    "z": 3540,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Serra IV (höchster Serra)",
+    "lat": 51.391894,
+    "lon": -125.210411,
+    "z": 3650,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.392525,
+    "lon": -125.210298,
+    "z": 3585,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte zwischen Serra III und IV",
+    "lat": 51.392988,
+    "lon": -125.209601,
+    "z": 3520,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.392525,
+    "lon": -125.210298,
+    "z": 3585,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Serra III",
+    "lat": 51.391894,
+    "lon": -125.210411,
+    "z": 3631,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.392452,
+    "lon": -125.209432,
+    "z": 3563,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393013,
+    "lon": -125.208309,
+    "z": 3532,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393048,
+    "lon": -125.206442,
+    "z": 3612,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.39271,
+    "lon": -125.205275,
+    "z": 3564,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte zwischen Serra II und III",
+    "lat": 51.392906,
+    "lon": -125.204422,
+    "z": 3475,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.392541,
+    "lon": -125.204692,
+    "z": 3524,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Serra II",
+    "lat": 51.391762,
+    "lon": -125.203074,
+    "z": 3605,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_SERRA_PEAKS_EAST_WEST_TRAVERSE_2023": [
+   {
+    "name": "Oberer Tellot Glacier",
+    "lat": 51.397251,
+    "lon": -125.202906,
+    "z": 3215,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.396966,
+    "lon": -125.203755,
+    "z": 3215,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.39589,
+    "lon": -125.203559,
+    "z": 3402,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.395163,
+    "lon": -125.203956,
+    "z": 3383,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.394433,
+    "lon": -125.204496,
+    "z": 3408,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393535,
+    "lon": -125.204453,
+    "z": 3446,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392759,
+    "lon": -125.20269,
+    "z": 3446,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.391982,
+    "lon": -125.200928,
+    "z": 3441,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.391198,
+    "lon": -125.199596,
+    "z": 3410,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Serra I",
+    "lat": 51.391388,
+    "lon": -125.199031,
+    "z": 3480,
+    "genau": "belegt"
+   },
+   {
+    "name": "Scharte zwischen Serra I und II",
+    "lat": 51.391291,
+    "lon": -125.199457,
+    "z": 3430,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.391631,
+    "lon": -125.20048,
+    "z": 3430,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.391528,
+    "lon": -125.201194,
+    "z": 3457,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.391789,
+    "lon": -125.201637,
+    "z": 3511,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Serra II",
+    "lat": 51.391762,
+    "lon": -125.203074,
+    "z": 3605,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.392745,
+    "lon": -125.203408,
+    "z": 3475,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte zwischen Serra II und III",
+    "lat": 51.392906,
+    "lon": -125.204422,
+    "z": 3475,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.393706,
+    "lon": -125.204892,
+    "z": 3475,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393513,
+    "lon": -125.205602,
+    "z": 3550,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393484,
+    "lon": -125.207181,
+    "z": 3556,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392735,
+    "lon": -125.208727,
+    "z": 3537,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Serra III",
+    "lat": 51.391894,
+    "lon": -125.210411,
+    "z": 3631,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.392525,
+    "lon": -125.210298,
+    "z": 3585,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte zwischen Serra III und IV",
+    "lat": 51.392988,
+    "lon": -125.209601,
+    "z": 3520,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.392525,
+    "lon": -125.210298,
+    "z": 3585,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Serra IV (höchster Serra)",
+    "lat": 51.391894,
+    "lon": -125.210411,
+    "z": 3650,
+    "genau": "belegt"
+   },
+   {
+    "name": "Scharte zwischen Serra IV und V",
+    "lat": 51.391864,
+    "lon": -125.211991,
+    "z": 3540,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_SERRA_PEAKS_SERRA_I_STILETTO_COL_1953": [
+   {
+    "name": "Oberer Tellot Glacier",
+    "lat": 51.397251,
+    "lon": -125.202906,
+    "z": 3215,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.39727,
+    "lon": -125.201901,
+    "z": 3239,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.397455,
+    "lon": -125.201622,
+    "z": 3226,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.397387,
+    "lon": -125.200469,
+    "z": 3344,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.397409,
+    "lon": -125.199319,
+    "z": 3330,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.397596,
+    "lon": -125.198897,
+    "z": 3322,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.397621,
+    "lon": -125.197604,
+    "z": 3313,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.3964,
+    "lon": -125.195533,
+    "z": 3215,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.395412,
+    "lon": -125.195486,
+    "z": 3215,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.394426,
+    "lon": -125.195295,
+    "z": 3215,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393438,
+    "lon": -125.195248,
+    "z": 3215,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392357,
+    "lon": -125.19534,
+    "z": 3215,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.391802,
+    "lon": -125.196175,
+    "z": 3244,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.39099,
+    "lon": -125.19628,
+    "z": 3243,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte zwischen Stiletto und Serra I",
+    "lat": 51.38998,
+    "lon": -125.197382,
+    "z": 3250,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.390416,
+    "lon": -125.198122,
+    "z": 3310,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Ostgrat des Serra I",
+    "lat": 51.39095,
+    "lon": -125.198435,
+    "z": 3370,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Serra I",
+    "lat": 51.391388,
+    "lon": -125.199031,
+    "z": 3480,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_SERRA_PEAKS_LEICHTESTER_WEG": [
+   {
+    "name": "Tellot Glacier unter Serra III",
+    "lat": 51.396057,
+    "lon": -125.20903,
+    "z": 3240,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.396155,
+    "lon": -125.208604,
+    "z": 3240,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.395291,
+    "lon": -125.206693,
+    "z": 3240,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.394123,
+    "lon": -125.206637,
+    "z": 3444,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393794,
+    "lon": -125.20504,
+    "z": 3473,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte zwischen Serra II und III",
+    "lat": 51.392906,
+    "lon": -125.204422,
+    "z": 3475,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.393706,
+    "lon": -125.204892,
+    "z": 3475,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393513,
+    "lon": -125.205602,
+    "z": 3550,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393484,
+    "lon": -125.207181,
+    "z": 3556,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392735,
+    "lon": -125.208727,
+    "z": 3537,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Serra III",
+    "lat": 51.391894,
+    "lon": -125.210411,
+    "z": 3631,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.392525,
+    "lon": -125.210298,
+    "z": 3585,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte zwischen Serra III und IV",
+    "lat": 51.392988,
+    "lon": -125.209601,
+    "z": 3520,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.392525,
+    "lon": -125.210298,
+    "z": 3585,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Serra IV (höchster Serra)",
+    "lat": 51.391894,
+    "lon": -125.210411,
+    "z": 3650,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_SERRA_PEAKS_ABSTIEG": [
+   {
+    "name": "Tellot Glacier unter Serra III",
+    "lat": 51.396057,
+    "lon": -125.20903,
+    "z": 3240,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.396155,
+    "lon": -125.208604,
+    "z": 3240,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.395291,
+    "lon": -125.206693,
+    "z": 3240,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.394123,
+    "lon": -125.206637,
+    "z": 3444,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393794,
+    "lon": -125.20504,
+    "z": 3473,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte zwischen Serra II und III",
+    "lat": 51.392906,
+    "lon": -125.204422,
+    "z": 3475,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.393706,
+    "lon": -125.204892,
+    "z": 3475,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393513,
+    "lon": -125.205602,
+    "z": 3550,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393484,
+    "lon": -125.207181,
+    "z": 3556,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392735,
+    "lon": -125.208727,
+    "z": 3537,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Serra III",
+    "lat": 51.391894,
+    "lon": -125.210411,
+    "z": 3631,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.392525,
+    "lon": -125.210298,
+    "z": 3585,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte zwischen Serra III und IV",
+    "lat": 51.392988,
+    "lon": -125.209601,
+    "z": 3520,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.392525,
+    "lon": -125.210298,
+    "z": 3585,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Serra IV (höchster Serra)",
+    "lat": 51.391894,
+    "lon": -125.210411,
+    "z": 3650,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_COMBATANT_CENTRAL_BUTTRESS_1986": [
+   {
+    "name": "Combatant Col",
+    "lat": 51.386601,
+    "lon": -125.256869,
+    "z": 3010,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.38689,
+    "lon": -125.255877,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.387005,
+    "lon": -125.254589,
+    "z": 3025,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.387283,
+    "lon": -125.254172,
+    "z": 3032,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38731,
+    "lon": -125.252736,
+    "z": 3060,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388144,
+    "lon": -125.251483,
+    "z": 3100,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388157,
+    "lon": -125.250765,
+    "z": 3119,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388435,
+    "lon": -125.250348,
+    "z": 3137,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß des zentralen Pfeilers",
+    "lat": 51.388457,
+    "lon": -125.249199,
+    "z": 3170,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.389193,
+    "lon": -125.248372,
+    "z": 3281,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kopf des zentralen Pfeilers",
+    "lat": 51.390021,
+    "lon": -125.247407,
+    "z": 3450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.391031,
+    "lon": -125.246306,
+    "z": 3627,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Combatant",
+    "lat": 51.392036,
+    "lon": -125.245493,
+    "z": 3762,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_COMBATANT_ANKER_CHIN_VARIATION": [
+   {
+    "name": "Combatant Col",
+    "lat": 51.386601,
+    "lon": -125.256869,
+    "z": 3010,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.38664,
+    "lon": -125.254859,
+    "z": 3020,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386681,
+    "lon": -125.252705,
+    "z": 3051,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385636,
+    "lon": -125.250929,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385748,
+    "lon": -125.249785,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386121,
+    "lon": -125.249084,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386132,
+    "lon": -125.24851,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385708,
+    "lon": -125.247195,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385014,
+    "lon": -125.245868,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385022,
+    "lon": -125.245437,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385763,
+    "lon": -125.244323,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38569,
+    "lon": -125.243458,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385349,
+    "lon": -125.242435,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385902,
+    "lon": -125.241743,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386804,
+    "lon": -125.241643,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.387536,
+    "lon": -125.240961,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Bergschrund unter dem Kshatrya-Pfeiler",
+    "lat": 51.3885,
+    "lon": -125.242301,
+    "z": 3185,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Linke Seite des rechten Pfeilers",
+    "lat": 51.388764,
+    "lon": -125.242602,
+    "z": 3300,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gendarm am Kshatrya-Pfeiler",
+    "lat": 51.389292,
+    "lon": -125.243203,
+    "z": 3450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.39,
+    "lon": -125.243812,
+    "z": 3556,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.391168,
+    "lon": -125.243869,
+    "z": 3644,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Combatant",
+    "lat": 51.392036,
+    "lon": -125.245493,
+    "z": 3762,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_COMBATANT_PERSEVERANCE": [
+   {
+    "name": "Fuß des Perseverance-Pfeilers",
+    "lat": 51.385879,
+    "lon": -125.247635,
+    "z": 3000,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.387056,
+    "lon": -125.247261,
+    "z": 3182,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388322,
+    "lon": -125.246892,
+    "z": 3286,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Mitte des Perseverance-Pfeilers",
+    "lat": 51.389588,
+    "lon": -125.246523,
+    "z": 3450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.390397,
+    "lon": -125.246563,
+    "z": 3555,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Ausstieg zum oberen Grat",
+    "lat": 51.391292,
+    "lon": -125.24675,
+    "z": 3640,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.391831,
+    "lon": -125.246777,
+    "z": 3683,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392109,
+    "lon": -125.246359,
+    "z": 3712,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Combatant",
+    "lat": 51.392036,
+    "lon": -125.245493,
+    "z": 3762,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MOUNT_TIEDEMANN_NORTH_FACE": [
+   {
+    "name": "Fuß des Chaos-Eisbruchs",
+    "lat": 51.414977,
+    "lon": -125.249781,
+    "z": 2165,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.414193,
+    "lon": -125.248449,
+    "z": 2361,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.413409,
+    "lon": -125.247116,
+    "z": 2413,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.412511,
+    "lon": -125.247072,
+    "z": 2469,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.411522,
+    "lon": -125.247023,
+    "z": 2548,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.410534,
+    "lon": -125.246975,
+    "z": 2609,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.41027,
+    "lon": -125.246674,
+    "z": 2623,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.409731,
+    "lon": -125.246648,
+    "z": 2646,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.40886,
+    "lon": -125.245167,
+    "z": 2739,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Unter der Eisklippe",
+    "lat": 51.408716,
+    "lon": -125.243291,
+    "z": 2900,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.407584,
+    "lon": -125.241366,
+    "z": 3085,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.406451,
+    "lon": -125.239441,
+    "z": 3248,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.40647,
+    "lon": -125.238435,
+    "z": 3295,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.406661,
+    "lon": -125.237869,
+    "z": 3291,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.406506,
+    "lon": -125.236568,
+    "z": 3288,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.405621,
+    "lon": -125.235806,
+    "z": 3288,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.404644,
+    "lon": -125.235183,
+    "z": 3294,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.403944,
+    "lon": -125.234142,
+    "z": 3283,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.40316,
+    "lon": -125.23281,
+    "z": 3293,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.402433,
+    "lon": -125.233206,
+    "z": 3291,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.401148,
+    "lon": -125.234581,
+    "z": 3294,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.400339,
+    "lon": -125.234541,
+    "z": 3273,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß des Nordcouloirs",
+    "lat": 51.399438,
+    "lon": -125.234641,
+    "z": 3300,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.399092,
+    "lon": -125.233906,
+    "z": 3300,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.398474,
+    "lon": -125.2333,
+    "z": 3300,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.397837,
+    "lon": -125.233701,
+    "z": 3355,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.397029,
+    "lon": -125.233661,
+    "z": 3397,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.39622,
+    "lon": -125.233622,
+    "z": 3434,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.395479,
+    "lon": -125.234736,
+    "z": 3562,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Ausstieg am Grat",
+    "lat": 51.394739,
+    "lon": -125.23585,
+    "z": 3700,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.394276,
+    "lon": -125.236546,
+    "z": 3799,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Tiedemann",
+    "lat": 51.393913,
+    "lon": -125.236672,
+    "z": 3838,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_TIEDEMANN_SOUTHWEST_BUTTRESS": [
+   {
+    "name": "Einstieg am Südwestpfeiler",
+    "lat": 51.381277,
+    "lon": -125.239074,
+    "z": 2450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.382532,
+    "lon": -125.239279,
+    "z": 2533,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.383787,
+    "lon": -125.239484,
+    "z": 2658,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385042,
+    "lon": -125.239689,
+    "z": 2807,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386297,
+    "lon": -125.239894,
+    "z": 2904,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38755,
+    "lon": -125.240243,
+    "z": 2992,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Pfeilermitte",
+    "lat": 51.388895,
+    "lon": -125.240452,
+    "z": 3100,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.390074,
+    "lon": -125.239935,
+    "z": 3238,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.39134,
+    "lon": -125.239565,
+    "z": 3409,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Pfeilerkopf",
+    "lat": 51.391983,
+    "lon": -125.238878,
+    "z": 3600,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.392903,
+    "lon": -125.237773,
+    "z": 3721,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Tiedemann",
+    "lat": 51.393913,
+    "lon": -125.236672,
+    "z": 3838,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_TIEDEMANN_SOUTH_BUTTRESS_INTEGRALE": [
+   {
+    "name": "Fuß des Tiedemann Tower",
+    "lat": 51.378661,
+    "lon": -125.225294,
+    "z": 2300,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.379644,
+    "lon": -125.225629,
+    "z": 2418,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.380627,
+    "lon": -125.225964,
+    "z": 2625,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Tiedemann Tower",
+    "lat": 51.3817,
+    "lon": -125.226304,
+    "z": 2893,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.382767,
+    "lon": -125.22693,
+    "z": 2850,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.383197,
+    "lon": -125.227957,
+    "z": 2850,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte hinter dem Tiedemann Tower",
+    "lat": 51.383715,
+    "lon": -125.229132,
+    "z": 2850,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.384959,
+    "lon": -125.229911,
+    "z": 2926,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38629,
+    "lon": -125.230838,
+    "z": 3004,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.387535,
+    "lon": -125.231618,
+    "z": 3121,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388869,
+    "lon": -125.232401,
+    "z": 3246,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Zweiter Turm",
+    "lat": 51.3902,
+    "lon": -125.233329,
+    "z": 3400,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.391267,
+    "lon": -125.233956,
+    "z": 3514,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Ostgrat",
+    "lat": 51.392334,
+    "lon": -125.234583,
+    "z": 3720,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.393053,
+    "lon": -125.234618,
+    "z": 3765,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393576,
+    "lon": -125.235506,
+    "z": 3780,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Tiedemann",
+    "lat": 51.393913,
+    "lon": -125.236672,
+    "z": 3838,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_WADDINGTON_STODDARD_BEBIE_COULOIR": [
+   {
+    "name": "Combatant Col",
+    "lat": 51.386601,
+    "lon": -125.256869,
+    "z": 3010,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.38586,
+    "lon": -125.257983,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385125,
+    "lon": -125.258809,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38449,
+    "lon": -125.259065,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.383471,
+    "lon": -125.260596,
+    "z": 3017,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38236,
+    "lon": -125.262266,
+    "z": 3075,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß der rechtsziehenden Rinne",
+    "lat": 51.381161,
+    "lon": -125.263788,
+    "z": 3232,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.381235,
+    "lon": -125.264653,
+    "z": 3288,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.380308,
+    "lon": -125.266045,
+    "z": 3466,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.379679,
+    "lon": -125.266014,
+    "z": 3554,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.378748,
+    "lon": -125.267692,
+    "z": 3695,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.37872,
+    "lon": -125.269128,
+    "z": 3693,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.378428,
+    "lon": -125.270263,
+    "z": 3697,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Angel Glacier",
+    "lat": 51.378133,
+    "lon": -125.271542,
+    "z": 3697,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.377617,
+    "lon": -125.270367,
+    "z": 3760,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.377628,
+    "lon": -125.269792,
+    "z": 3765,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.377111,
+    "lon": -125.268617,
+    "z": 3819,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oberer Angel Glacier",
+    "lat": 51.376327,
+    "lon": -125.267285,
+    "z": 3888,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.375454,
+    "lon": -125.265949,
+    "z": 4012,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.374577,
+    "lon": -125.264756,
+    "z": 3890,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Waddington",
+    "lat": 51.373614,
+    "lon": -125.263415,
+    "z": 4019,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_WADDINGTON_RISSE_ROUTE": [
+   {
+    "name": "Dais Glacier",
+    "lat": 51.362035,
+    "lon": -125.289995,
+    "z": 2528,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.362063,
+    "lon": -125.28856,
+    "z": 2583,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362094,
+    "lon": -125.286981,
+    "z": 2639,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362928,
+    "lon": -125.28573,
+    "z": 2703,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363147,
+    "lon": -125.28373,
+    "z": 2792,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.36352,
+    "lon": -125.28303,
+    "z": 2821,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363537,
+    "lon": -125.282169,
+    "z": 2859,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.364464,
+    "lon": -125.280778,
+    "z": 2917,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.36521,
+    "lon": -125.279379,
+    "z": 2972,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.366137,
+    "lon": -125.277988,
+    "z": 3018,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.366156,
+    "lon": -125.276983,
+    "z": 3045,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.366805,
+    "lon": -125.27601,
+    "z": 3066,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.366816,
+    "lon": -125.275436,
+    "z": 3078,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.367287,
+    "lon": -125.27431,
+    "z": 3105,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.367402,
+    "lon": -125.273022,
+    "z": 3128,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.367779,
+    "lon": -125.272179,
+    "z": 3141,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.367792,
+    "lon": -125.271461,
+    "z": 3153,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.368163,
+    "lon": -125.270905,
+    "z": 3161,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oberer Dais Glacier",
+    "lat": 51.368738,
+    "lon": -125.269065,
+    "z": 3189,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.369738,
+    "lon": -125.26854,
+    "z": 3221,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.370552,
+    "lon": -125.268293,
+    "z": 3274,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Rinne unter dem Nordwestgipfel",
+    "lat": 51.371826,
+    "lon": -125.267494,
+    "z": 3404,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.372556,
+    "lon": -125.266955,
+    "z": 3492,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Strebepfeiler",
+    "lat": 51.373637,
+    "lon": -125.266865,
+    "z": 3700,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.374359,
+    "lon": -125.266757,
+    "z": 3867,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "False Summit",
+    "lat": 51.375168,
+    "lon": -125.266797,
+    "z": 3980,
+    "genau": "belegt"
+   },
+   {
+    "name": "Nordwestgipfel",
+    "lat": 51.375282,
+    "lon": -125.265509,
+    "z": 4000,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_WADDINGTON_COWBOY_WAY": [
+   {
+    "name": "Spearman Saddle",
+    "lat": 51.362783,
+    "lon": -125.24205,
+    "z": 3201,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.362775,
+    "lon": -125.242481,
+    "z": 3231,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363295,
+    "lon": -125.243512,
+    "z": 3243,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.36363,
+    "lon": -125.244821,
+    "z": 3235,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.364054,
+    "lon": -125.246135,
+    "z": 3250,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.364841,
+    "lon": -125.247323,
+    "z": 3250,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.365714,
+    "lon": -125.248659,
+    "z": 3235,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.365695,
+    "lon": -125.249663,
+    "z": 3219,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.365507,
+    "lon": -125.250085,
+    "z": 3201,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.366024,
+    "lon": -125.25126,
+    "z": 3201,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.366451,
+    "lon": -125.25243,
+    "z": 3201,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.366511,
+    "lon": -125.254013,
+    "z": 3201,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß der oberen Südostwand",
+    "lat": 51.366949,
+    "lon": -125.25461,
+    "z": 3300,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.367559,
+    "lon": -125.255645,
+    "z": 3368,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.368008,
+    "lon": -125.255667,
+    "z": 3396,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.36853,
+    "lon": -125.256555,
+    "z": 3508,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.368581,
+    "lon": -125.258569,
+    "z": 3501,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.368843,
+    "lon": -125.259013,
+    "z": 3541,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.369831,
+    "lon": -125.259062,
+    "z": 3650,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.370822,
+    "lon": -125.258967,
+    "z": 3700,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Südostgrat",
+    "lat": 51.37181,
+    "lon": -125.259015,
+    "z": 3700,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.37144,
+    "lon": -125.259572,
+    "z": 3738,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.371404,
+    "lon": -125.261438,
+    "z": 3818,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.371665,
+    "lon": -125.261882,
+    "z": 3842,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.372204,
+    "lon": -125.261909,
+    "z": 3861,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.372727,
+    "lon": -125.262797,
+    "z": 3915,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.373353,
+    "lon": -125.262971,
+    "z": 3973,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Waddington",
+    "lat": 51.373614,
+    "lon": -125.263415,
+    "z": 4019,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_SERRA_PEAKS_SERRA_V_FIRST_ASCENT": [
+   {
+    "name": "Radiant Glacier",
+    "lat": 51.39814,
+    "lon": -125.217757,
+    "z": 2943,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.396969,
+    "lon": -125.217844,
+    "z": 3028,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.395799,
+    "lon": -125.217931,
+    "z": 3078,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Radiant-Wand unter dem Col",
+    "lat": 51.394538,
+    "lon": -125.218014,
+    "z": 3150,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.393373,
+    "lon": -125.217814,
+    "z": 3220,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Radiant Col",
+    "lat": 51.392115,
+    "lon": -125.217753,
+    "z": 3355,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.391502,
+    "lon": -125.216861,
+    "z": 3396,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.391527,
+    "lon": -125.215568,
+    "z": 3395,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Obere Nordwand des Serra V",
+    "lat": 51.391551,
+    "lon": -125.214276,
+    "z": 3450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Serra V",
+    "lat": 51.391309,
+    "lon": -125.212827,
+    "z": 3580,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_COMBATANT_FIRST_ASCENT_1933": [
+   {
+    "name": "Scimitar Glacier",
+    "lat": 51.398244,
+    "lon": -125.264056,
+    "z": 2700,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.397286,
+    "lon": -125.262427,
+    "z": 2773,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.397322,
+    "lon": -125.26056,
+    "z": 2827,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.397361,
+    "lon": -125.258549,
+    "z": 2950,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.3974,
+    "lon": -125.256538,
+    "z": 3097,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.396877,
+    "lon": -125.25565,
+    "z": 3148,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte nordwestlich des Gipfels",
+    "lat": 51.396554,
+    "lon": -125.253765,
+    "z": 3278,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.396279,
+    "lon": -125.254039,
+    "z": 3278,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.395377,
+    "lon": -125.254139,
+    "z": 3278,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.394473,
+    "lon": -125.254382,
+    "z": 3278,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393218,
+    "lon": -125.254176,
+    "z": 3278,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.391985,
+    "lon": -125.252822,
+    "z": 3278,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.390755,
+    "lon": -125.251324,
+    "z": 3278,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.39131,
+    "lon": -125.250489,
+    "z": 3432,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.391765,
+    "lon": -125.250224,
+    "z": 3515,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392484,
+    "lon": -125.250259,
+    "z": 3588,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393132,
+    "lon": -125.249284,
+    "z": 3619,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393418,
+    "lon": -125.248436,
+    "z": 3655,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393438,
+    "lon": -125.247431,
+    "z": 3678,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392915,
+    "lon": -125.246542,
+    "z": 3693,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nordgipfel des Combatant",
+    "lat": 51.391924,
+    "lon": -125.246638,
+    "z": 3700,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Mount Combatant",
+    "lat": 51.392036,
+    "lon": -125.245493,
+    "z": 3762,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MOUNT_WADDINGTON_EAST_SPUR": [
+   {
+    "name": "Oberer Tiedemann Glacier",
+    "lat": 51.378463,
+    "lon": -125.245116,
+    "z": 2563,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.377752,
+    "lon": -125.24465,
+    "z": 2563,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.37748,
+    "lon": -125.24478,
+    "z": 2571,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.377545,
+    "lon": -125.246077,
+    "z": 2667,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.37752,
+    "lon": -125.247369,
+    "z": 2785,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.377335,
+    "lon": -125.247647,
+    "z": 2822,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.377308,
+    "lon": -125.249083,
+    "z": 2954,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.377277,
+    "lon": -125.250662,
+    "z": 3062,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.376994,
+    "lon": -125.251367,
+    "z": 3112,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.37698,
+    "lon": -125.252085,
+    "z": 3153,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.3767,
+    "lon": -125.252646,
+    "z": 3195,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.376585,
+    "lon": -125.253934,
+    "z": 3267,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Ostsporn",
+    "lat": 51.376299,
+    "lon": -125.254782,
+    "z": 3338,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.37626,
+    "lon": -125.256792,
+    "z": 3443,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.375612,
+    "lon": -125.257766,
+    "z": 3508,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.375503,
+    "lon": -125.258766,
+    "z": 3560,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.375556,
+    "lon": -125.260637,
+    "z": 3659,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Schulter am Ostsporn",
+    "lat": 51.37552,
+    "lon": -125.262503,
+    "z": 3760,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.375495,
+    "lon": -125.263795,
+    "z": 3860,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.375218,
+    "lon": -125.264213,
+    "z": 3916,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.374678,
+    "lon": -125.264186,
+    "z": 3936,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Waddington",
+    "lat": 51.373614,
+    "lon": -125.263415,
+    "z": 4019,
+    "genau": "belegt"
+   }
+  ],
+  "ROUTE_MOUNT_WADDINGTON_SOUTH_RIDGE": [
+   {
+    "name": "Oberer Dais Glacier",
+    "lat": 51.368738,
+    "lon": -125.269065,
+    "z": 3189,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.368777,
+    "lon": -125.267056,
+    "z": 3255,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Fuß des Südgrats",
+    "lat": 51.368636,
+    "lon": -125.265037,
+    "z": 3450,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.368653,
+    "lon": -125.264176,
+    "z": 3518,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Grat unter dem Tooth",
+    "lat": 51.369576,
+    "lon": -125.262929,
+    "z": 3653,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.370154,
+    "lon": -125.260946,
+    "z": 3713,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.370179,
+    "lon": -125.259654,
+    "z": 3697,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.370457,
+    "lon": -125.259236,
+    "z": 3708,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.371535,
+    "lon": -125.259289,
+    "z": 3713,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte zwischen Tooth und Gipfelturm",
+    "lat": 51.372515,
+    "lon": -125.259769,
+    "z": 3713,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.371951,
+    "lon": -125.261034,
+    "z": 3789,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.37194,
+    "lon": -125.261608,
+    "z": 3829,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.372727,
+    "lon": -125.262797,
+    "z": 3915,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.373353,
+    "lon": -125.262971,
+    "z": 3973,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Waddington",
+    "lat": 51.373614,
+    "lon": -125.263415,
+    "z": 4019,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_COMBATANT_GREAT_COULOIR": [
+   {
+    "name": "Combatant Col",
+    "lat": 51.386601,
+    "lon": -125.256869,
+    "z": 3010,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": 51.38689,
+    "lon": -125.255877,
+    "z": 3010,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.387182,
+    "lon": -125.254742,
+    "z": 3025,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388015,
+    "lon": -125.253489,
+    "z": 3060,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388026,
+    "lon": -125.252915,
+    "z": 3071,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388495,
+    "lon": -125.251932,
+    "z": 3096,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.38852,
+    "lon": -125.250639,
+    "z": 3130,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Bergschrund am Fuß der Rinne",
+    "lat": 51.389443,
+    "lon": -125.249391,
+    "z": 3207,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.390075,
+    "lon": -125.249278,
+    "z": 3267,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.390793,
+    "lon": -125.249313,
+    "z": 3342,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.391534,
+    "lon": -125.2482,
+    "z": 3466,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Felsige Engstelle der Rinne",
+    "lat": 51.391545,
+    "lon": -125.247625,
+    "z": 3560,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Mount Combatant",
+    "lat": 51.392036,
+    "lon": -125.245493,
+    "z": 3762,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_TIEDEMANN_WEST_FACE": [
+   {
+    "name": "Chaos Col",
+    "lat": 51.391664,
+    "lon": -125.24145,
+    "z": 3400,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.392581,
+    "lon": -125.240488,
+    "z": 3533,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Westflanke",
+    "lat": 51.393589,
+    "lon": -125.239531,
+    "z": 3650,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.393704,
+    "lon": -125.238243,
+    "z": 3771,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393981,
+    "lon": -125.237825,
+    "z": 3790,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Tiedemann",
+    "lat": 51.393913,
+    "lon": -125.236672,
+    "z": 3838,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_MOUNT_WADDINGTON_SOUTH_FACE_VARIATION_1977": [
+   {
+    "name": "Dais Glacier",
+    "lat": 51.362035,
+    "lon": -125.289995,
+    "z": 2528,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.362063,
+    "lon": -125.28856,
+    "z": 2583,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362094,
+    "lon": -125.286981,
+    "z": 2639,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.362928,
+    "lon": -125.28573,
+    "z": 2703,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363147,
+    "lon": -125.28373,
+    "z": 2792,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.36352,
+    "lon": -125.28303,
+    "z": 2821,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.363537,
+    "lon": -125.282169,
+    "z": 2859,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.364464,
+    "lon": -125.280778,
+    "z": 2917,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.36521,
+    "lon": -125.279379,
+    "z": 2972,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.366137,
+    "lon": -125.277988,
+    "z": 3018,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.366156,
+    "lon": -125.276983,
+    "z": 3045,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.366805,
+    "lon": -125.27601,
+    "z": 3066,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.366816,
+    "lon": -125.275436,
+    "z": 3078,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.367287,
+    "lon": -125.27431,
+    "z": 3105,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.367402,
+    "lon": -125.273022,
+    "z": 3128,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.367779,
+    "lon": -125.272179,
+    "z": 3141,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.367792,
+    "lon": -125.271461,
+    "z": 3153,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.368163,
+    "lon": -125.270905,
+    "z": 3161,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oberer Dais Glacier",
+    "lat": 51.368738,
+    "lon": -125.269065,
+    "z": 3189,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.369572,
+    "lon": -125.267813,
+    "z": 3243,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Bergschrund unter der Südwand",
+    "lat": 51.370403,
+    "lon": -125.266705,
+    "z": 3357,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Wandstufe links der Originalroute",
+    "lat": 51.371517,
+    "lon": -125.264892,
+    "z": 3640,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.372326,
+    "lon": -125.264932,
+    "z": 3702,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Mount Waddington",
+    "lat": 51.373614,
+    "lon": -125.263415,
+    "z": 4019,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_SERRA_PEAKS_SERRA_II_III_1950": [
+   {
+    "name": "Oberer Tellot Glacier",
+    "lat": 51.397251,
+    "lon": -125.202906,
+    "z": 3215,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.397151,
+    "lon": -125.203476,
+    "z": 3215,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.396593,
+    "lon": -125.204456,
+    "z": 3215,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.395942,
+    "lon": -125.205575,
+    "z": 3215,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.395493,
+    "lon": -125.205553,
+    "z": 3248,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.394845,
+    "lon": -125.206528,
+    "z": 3301,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.394126,
+    "lon": -125.206494,
+    "z": 3448,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393965,
+    "lon": -125.205479,
+    "z": 3473,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.393617,
+    "lon": -125.204888,
+    "z": 3474,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Scharte zwischen Serra II und III",
+    "lat": 51.392906,
+    "lon": -125.204422,
+    "z": 3475,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.392599,
+    "lon": -125.20642,
+    "z": 3550,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.392201,
+    "lon": -125.208413,
+    "z": 3480,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Serra III",
+    "lat": 51.391894,
+    "lon": -125.210411,
+    "z": 3631,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_SERRA_PEAKS_ATTEMPT_1947": [
+   {
+    "name": "Tiedemann-Seite südlich der Serra",
+    "lat": 51.384501,
+    "lon": -125.211348,
+    "z": 2806,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.385054,
+    "lon": -125.210656,
+    "z": 2806,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.385795,
+    "lon": -125.209542,
+    "z": 2806,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386089,
+    "lon": -125.208263,
+    "z": 2806,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386824,
+    "lon": -125.207436,
+    "z": 2867,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.386834,
+    "lon": -125.206861,
+    "z": 2884,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.387205,
+    "lon": -125.206304,
+    "z": 2945,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.387215,
+    "lon": -125.20573,
+    "z": 2985,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.388048,
+    "lon": -125.204476,
+    "z": 3147,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Firnbecken südlich von Serra I und II",
+    "lat": 51.388403,
+    "lon": -125.204781,
+    "z": 3150,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 51.389105,
+    "lon": -125.205677,
+    "z": 3154,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.389429,
+    "lon": -125.207561,
+    "z": 3177,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 51.390214,
+    "lon": -125.208893,
+    "z": 3305,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Grat unter der Y-Rinne",
+    "lat": 51.390995,
+    "lon": -125.210368,
+    "z": 3566,
+    "genau": "geschätzt"
+   }
+  ]
+ },
+ "orte": {
+  "Combatant Col|3010": [
+   51.386601,
+   -125.256869
+  ],
+  "Tiedemann Tower|2893": [
+   51.3817,
+   -125.226304
+  ],
+  "Rainy Knob|2043": [
+   51.361139,
+   -125.205482
+  ],
+  "Fury Gap|2500": [
+   51.391265,
+   -125.330986
+  ],
+  "The Tooth|3808": [
+   51.370595,
+   -125.261398
+  ],
+  "Serra V|3580": [
+   51.391309,
+   -125.212827
+  ],
+  "Sunny Knob|2030": [
+   51.372207,
+   -125.20041
+  ],
+  "Nordgipfel des Combatant|3700": [
+   51.391924,
+   -125.246638
+  ],
+  "Nordwestgipfel|4000": [
+   51.375282,
+   -125.265509
+  ],
+  "Radiant Col|3355": [
+   51.392115,
+   -125.217753
+  ]
+ }
+}

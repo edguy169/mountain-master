@@ -70,3 +70,7 @@ Vorschlag nach der Nacht: Liegt der gefundene Wandpunkt am oberen Rand des Netze
 
 - **packung.py, Zeile 230 (Nacht A, Ojos del Salado).** Ist das Gitter etwas breiter als 8.192 Spalten (hier 8.202), fehlt beim Zusammensetzen eine Elternkachel und der Lauf bricht mit KeyError (1, 0) ab. Umgangen, indem die Grenze um 2,4 km gekürzt wurde.
 - **wegpunkte.py, Zeile 157 (Nacht A, Ruiz).** `lagen.py rechnen` brach mit IndexError ab, vermutlich wegen zweier Routen ohne Wegpunkte.
+
+- **Route ganz ohne Wegpunkte (Liste G, 25.12.2026, nicht geändert).** `wegpunkte.py` um Zeile 178 bricht ab (Inferno Route, 75.1). Vorschlag: solche Routen überspringen. Umgehung: `wegpunkte_genau`.
+
+- **Rücken nach der Himmelsrichtung trifft auch Zustiege (Liste G, 25.12.2026, nicht geändert).** Am Forbidden Peak kamen Zustiegspunkte auf die falsche Bergseite. Vorschlag: nur Punkte ab Wandfuß oder Gratbeginn rücken. Umgehung: `"richtung_selbst": false`.

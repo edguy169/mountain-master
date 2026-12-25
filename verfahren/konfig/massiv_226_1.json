@@ -1,0 +1,204 @@
+{
+ "nr": 183,
+ "name": "Waddington Range",
+ "ordner": "massiv_183_waddington_range",
+ "stueck": "226.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  183
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32610,
+ "hoehen": [
+  "kanada",
+  "copernicus"
+ ],
+ "rgi": 2,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1700,
+ "schneegrenze": 2200,
+ "hauptwind_grad": 250,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount Waddington",
+   "lat": 51.3737074,
+   "lon": -125.263529,
+   "z": 4019,
+   "id": "OBJ_ALASKA_YUKON_COAST_MOUNTAINS_MOUNT_WADDINGTON",
+   "suche_m": 60,
+   "lage": "Lage der Landkarte, die alten Lagen lagen bis 950 m daneben"
+  },
+  {
+   "name": "Mount Tiedemann",
+   "lat": 51.393935,
+   "lon": -125.236709,
+   "z": 3838,
+   "id": "OBJ_ALASKA_YUKON_COAST_MOUNTAINS_MOUNT_TIEDEMANN",
+   "suche_m": 60,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 36 m neben der Kartenliste"
+  },
+  {
+   "name": "Mount Combatant",
+   "lat": 51.392101,
+   "lon": -125.245604,
+   "z": 3762,
+   "id": "OBJ_ALASKA_YUKON_COAST_MOUNTAINS_MOUNT_COMBATANT",
+   "suche_m": 60,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 57 m neben der Kartenliste"
+  },
+  {
+   "name": "Serra Peaks",
+   "lat": 51.391872,
+   "lon": -125.210374,
+   "z": 3650,
+   "id": "OBJ_ALASKA_YUKON_COAST_MOUNTAINS_SERRA_PEAKS",
+   "suche_m": 60,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 30 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "e01a012": 4,
+  "e02a031": 4,
+  "e02a044": 4
+ },
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gipfel_heben": true,
+ "grenze_ring": {
+  "kern_m": 2300,
+  "schliessen_m": 3000,
+  "weit_m": 4500
+ },
+ "gipfel_dazu": [
+  {
+   "name": "Mount Waddington Nordwestgipfel",
+   "lat": 51.3748,
+   "lon": -125.2655,
+   "z": 4000,
+   "suche_m": 40
+  },
+  {
+   "name": "The Tooth",
+   "lat": 51.3706234,
+   "lon": -125.2614504,
+   "z": 3808,
+   "suche_m": 40
+  },
+  {
+   "name": "Asperity Mountain",
+   "lat": 51.3904489,
+   "lon": -125.2219581,
+   "z": 3723,
+   "suche_m": 40
+  },
+  {
+   "name": "Serra 5",
+   "lat": 51.3913065,
+   "lon": -125.2128554,
+   "z": 3580,
+   "suche_m": 40
+  },
+  {
+   "name": "Serra 3",
+   "lat": 51.3932346,
+   "lon": -125.2069331,
+   "z": 3631,
+   "suche_m": 40
+  },
+  {
+   "name": "Serra 2",
+   "lat": 51.3916011,
+   "lon": -125.2026415,
+   "z": 3605,
+   "suche_m": 40
+  },
+  {
+   "name": "Serra 1",
+   "lat": 51.3911459,
+   "lon": -125.1990796,
+   "z": 3480,
+   "suche_m": 40
+  },
+  {
+   "name": "Stiletto Peak",
+   "lat": 51.3893169,
+   "lon": -125.1934738,
+   "z": 3395,
+   "suche_m": 40
+  }
+ ],
+ "wege_bis_z": 2000,
+ "quellen_dazu": [
+  {
+   "was": "Höhen",
+   "name": "Canadian Digital Elevation Model (CDEM), Natural Resources Canada, Open Government Licence Canada, an steilen Graten"
+  }
+ ],
+ "offen_punkte": [
+  "Copernicus hat hier an den Graten große Fehler (bis über 300 m zu tief). In rund 98 km² steilem Gelände sind deshalb die Höhen des Canadian Digital Elevation Model (CDEM) eingesetzt, weich an Copernicus angeschlossen. Das CDEM ist älter und auf rund 20 m genau.",
+  "Die Gipfel lagen in der Kartenliste bis 950 m daneben, es gelten die Lagen der Landkarte. Waddington, Tiedemann, Combatant, die Serra Peaks und Asperity sind um 1 bis 92 m auf ihre Höhe angehoben.",
+  "Die Serra Peaks sind als Serra 4 (höchster Gipfel) gesetzt.",
+  "Die Routenlinien hat das Programm nach der Recherche auf das Gelände gelegt, der Verlauf in den Wänden ist geschätzt.",
+  "Baumgrenze 1700 m, Schneegrenze 2200 m und Granit im ganzen Gebiet sind geschätzt.",
+  "Die Grenze läuft als Tallinie in einem Ring um alle Ziele und Routen, das Stück hat 261 statt 178 km²."
+ ],
+ "leichteste_frei_grund": {
+  "e01a012": "Die Route „Übergang Waddington nach Combatant (Überschreitung)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e02a031": "Die Route „Great Couloir (Combatant Couloir)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e02a044": "Die Route „Überschreitung vom Combatant zum Asperity“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a012": 4,
+  "e02a031": 4,
+  "e02a044": 4
+ },
+ "wegpunkte_neu": {
+  "MM_NEU_MOUNT_WADDINGTON_SOUTHEAST_RIDGE_ATTEMPT_1934": {
+   "punkte": [
+    [
+     "Dais Glacier",
+     51.362,
+     -125.29,
+     2531
+    ],
+    [
+     "Oberer Dais Glacier",
+     51.366,
+     -125.27,
+     3214
+    ],
+    [
+     "Punkt auf 3406 m",
+     51.3676,
+     -125.2645,
+     3406
+    ],
+    [
+     "Rinne zum Südostgrat",
+     51.3692,
+     -125.2612,
+     3584
+    ]
+   ],
+   "enden": [
+    3214
+   ]
+  }
+ },
+ "wegpunkte_grund": "Rinne auf der Südseite Richtung Südostgrat"
+}
