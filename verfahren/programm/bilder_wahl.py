@@ -65,7 +65,9 @@ def klar(K,A,xa,yb,h,w,res):
             b=lies(i,'B02',100)
             return -1. if b is None else float(((b>0)&(b<.1)).mean())
         with ThreadPoolExecutor(8) as p:q=list(p.map(frei,ids))
-        ids=[i for f,i in sorted(zip(q,ids),reverse=True)[:n] if f>.02];print('Aufnahmen geprüft',len(q),'genommen',len(ids),'am Berg frei bis %.0f %%'%(max(q)*100),flush=True)
+        kach={}
+        for f,i in sorted(zip(q,ids),reverse=True):kach.setdefault(i.split('_')[1],[]).append((f,i))      # je Kachel die freiesten, sonst bleibt ein Teil der Karte leer (Popocatépetl)
+        je=max(15,n//max(1,len(kach)));ids=[i for l in kach.values() for f,i in l[:je] if f>.02];print('Aufnahmen geprüft',len(q),'genommen',len(ids),'am Berg frei bis %.0f %%'%(max(q)*100),flush=True)
     else:ids=list(wahl)
     O=np.lib.format.open_memmap(A+'klar_teil.npy','w+','f4',(len(ids),)+fb+(3,));O[:]=np.nan
     def lege(t):
