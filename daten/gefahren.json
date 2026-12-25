@@ -25,7 +25,7 @@
   "allein_heraus": [1, 1, 0.1, 0]
  },
  "serac": {"_": "P102", "voll": 0.55, "voll_tot": 0.98, "rand_tot": [[0, 0.2], [30, 0.5], [40, 0.85]]},
- "stein": {"_": "P103. In der Karte stehen Treffer je Stunde in Prozent, Tagesmittel und ungefroren", "karte_mal": 0.01, "gefroren_mal": 0.2, "nachmittag_mal": 2, "nachmittag": [12, 18], "_nachmittag": "ANNAHME: von 12 bis 18 Uhr", "tot": 0.4, "ohne_seil_leicht_faellt": 0.5,
+ "stein": {"_": "P103. In der Karte stehen Treffer je Stunde in Prozent, Tagesmittel und ungefroren", "karte_mal": 0.008, "gefroren_mal": 0.2, "nachmittag_mal": 2, "nachmittag": [12, 18], "_nachmittag": "ANNAHME: von 12 bis 18 Uhr", "tot": 0.4, "ohne_seil_leicht_faellt": 0.5,
   "von_oben": {"_": "S3.7: Klettert jemand darüber in brüchigem Fels, kommt doppelt so viel. ANNAHME: Darüber heißt bis 300 m höher und seitlich höchstens 30 m und dazu 40 cm je Meter Höhe neben der Falllinie", "mal": 2, "hoechstens_m": 300, "seitlich_m": 30, "seitlich_je_m": 0.4}},
  "ueberlebt_schwer": 0.3333333333333333,
  "spalten": {

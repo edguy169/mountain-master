@@ -307,7 +307,7 @@ public static class SzenenTests
     public static void Frag_mich_haelt_an_wenn_sich_jemand_verletzt()
     {
         int gefragt = 0, ohne = 0;
-        for (int i = 0; i < 4; i++)
+        for (int i = 0; i < 10; i++)
             foreach (bool verletzt in new[] { false, true })
             {
                 using var k = Szenentouren.Kern(Szenentouren.Alle[2], 700 + i, Spielweise.BeiGefahr, 2, 8); var f = k.Szenen!; var g = k.Bergtour!.Gruppen[0]; bool schon = false; if (verletzt) k.Bergtour.Nachgesehen += _ => { if (!schon && g.Stelle > 2) { schon = true; k.Koerperregeln.Verletze(g.Leute[1].Koerper, Zustandsart.Prellung, Stufe.Leicht); } };

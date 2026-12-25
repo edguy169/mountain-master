@@ -78,6 +78,8 @@ public sealed partial class Spielkern
     private Weg Abstieg(Route auf)
     {
         var g = Gelaende!; Route? ab = null; int oben = auf.Felder[^1]; foreach (int nr in g.RoutenAmZiel(auf.Ziel)) { var r = g.Routen[nr]; if (r.LeichtesterWeg && r.Felder.Length > 1 && r.Felder[^1] == oben && (ab is null || r.LaengeM < ab.LaengeM)) ab = r; }
+        // Ist der eigene Weg nicht schwerer, gehen sie auf ihm zurück: Dort steht ihre Spur, und sie kennen jede Stelle (EICHEN-B). Vom Goûter-Weg gingen sonst alle durch den Eisbruch der Grands Mulets hinunter
+        if (ab is not null && Math.Max(auf.WertFels, auf.WertEis) <= Math.Max(ab.WertFels, ab.WertEis)) ab = auf;
         if (ab is null && Math.Max(auf.WertFels, auf.WertEis) >= Hinuebergehregeln.AbWert && ZuFussHinueber(auf) is { } felder) return Weg.Ueber(g, felder, Unterwegs.Regeln, Welt!.Jahr.Steht, "abstieg");
         return Weg.Auf(g, ab ?? auf, Unterwegs.Regeln, true, Welt!.Jahr.Steht);
     }
