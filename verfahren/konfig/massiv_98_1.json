@@ -1,0 +1,368 @@
+{
+ "nr": 90,
+ "name": "Drakensberg, Mont-aux-Sources",
+ "ordner": "massiv_90_drakensberg_mont_aux_sources",
+ "stueck": "98.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  90
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32735,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "S",
+ "bild_monate": [
+  1,
+  2,
+  3
+ ],
+ "baumgrenze": 1600,
+ "schneegrenze": 9999,
+ "hauptwind_grad": 277,
+ "res": 5,
+ "bild_res": 10,
+ "schattenseite": "Süd",
+ "spalten_geschaetzt": null,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Basalt",
+  "fest": 2,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Sandstein unter dem Basalt",
+    "gestein": "Sandstein",
+    "fest": 2,
+    "z": [
+     0,
+     1900
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Mont-aux-Sources",
+   "lat": -28.77222,
+   "lon": 28.87278,
+   "z": 3282,
+   "id": "OBJ_AFRICA_SOUTHERN_AFRICA_MONT_AUX_SOURCES",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 3500,
+ "schnee_ab": 9999,
+ "orte_dazu": [
+  {
+   "art": "markant",
+   "name": "Tugela Falls",
+   "lat": -28.7524,
+   "lon": 28.8947,
+   "z": 2950,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "OpenStreetMap"
+  },
+  {
+   "art": "markant",
+   "name": "Sentinel",
+   "lat": -28.74144,
+   "lon": 28.89072,
+   "z": 3165,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "OpenStreetMap"
+  },
+  {
+   "art": "markant",
+   "name": "Devil's Tooth",
+   "lat": -28.76068,
+   "lon": 28.93136,
+   "z": 2983,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "OpenStreetMap"
+  },
+  {
+   "art": "markant",
+   "name": "Eastern Buttress",
+   "lat": -28.7623,
+   "lon": 28.9301,
+   "z": 3009,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "OpenStreetMap"
+  }
+ ],
+ "namen_dazu": [
+  {
+   "name": "Eastern Buttress",
+   "lat": -28.7623,
+   "lon": 28.9301,
+   "z": 3009
+  }
+ ],
+ "wandform": {
+  "nur": [
+   [
+    -28.7414,
+    28.8895,
+    420
+   ],
+   [
+    -28.7465,
+    28.893,
+    420
+   ],
+   [
+    -28.7515,
+    28.8965,
+    500
+   ],
+   [
+    -28.7554,
+    28.9025,
+    460
+   ],
+   [
+    -28.7576,
+    28.908,
+    460
+   ],
+   [
+    -28.7606,
+    28.914,
+    460
+   ],
+   [
+    -28.7631,
+    28.92,
+    460
+   ],
+   [
+    -28.7615,
+    28.927,
+    500
+   ],
+   [
+    -28.7615,
+    28.933,
+    450
+   ],
+   [
+    -28.768,
+    28.932,
+    500
+   ]
+  ],
+  "schonen": [
+   {
+    "breit": 45,
+    "linie": [
+     [
+      -28.7387,
+      28.8879
+     ],
+     [
+      -28.7396,
+      28.8868
+     ],
+     [
+      -28.7419,
+      28.8872
+     ],
+     [
+      -28.7444,
+      28.8873
+     ],
+     [
+      -28.7452,
+      28.8839
+     ],
+     [
+      -28.7467,
+      28.88
+     ],
+     [
+      -28.748,
+      28.8807
+     ]
+    ]
+   },
+   {
+    "breit": 30,
+    "linie": [
+     [
+      -28.7442,
+      28.8879
+     ],
+     [
+      -28.7445,
+      28.8889
+     ],
+     [
+      -28.7449,
+      28.8895
+     ],
+     [
+      -28.7451,
+      28.8901
+     ],
+     [
+      -28.7466,
+      28.8909
+     ]
+    ]
+   }
+  ],
+  "glatt_m": 160,
+  "weg_m": 130,
+  "min_hoehe": 150,
+  "pfeiler_m": 6
+ },
+ "offen_punkte": [
+  "Für Südafrika und Lesotho hat das Bauprogramm nur freie Höhen mit 30 m Abstand. Die senkrechten Wände am Amphitheatre, am Sentinel und an der Eastern Buttress sind daraus nachgeformt, Pfeiler und Rinnen darin sind geschätzt.",
+  "Devil's Tooth ist eine schmale Felsnadel und fehlt in den groben Höhen. Auf der Karte steht nur ihr Name am Punkt der Landkarte.",
+  "Die Eastern Buttress ist nach dem Gelände neben Devil's Tooth gesetzt, ihr Name fehlt auf der geladenen Landkarte. Ihre Höhe von 3.009 m ist nicht aus der Recherche und muss nachgesehen werden.",
+  "Der Basalt beginnt über dem Sandstein bei rund 1.900 m. Diese Grenze ist geschätzt.",
+  "Wald gibt es nur in den tiefen Schluchten bis rund 1.700 m, das ist geschätzt. Alles andere ist Grasland.",
+  "Im Südwinter fällt gelegentlich Schnee. Er bleibt nicht liegen, deshalb sind keine Lawinen eingetragen.",
+  "Parkplatz, Weg am Sentinel, Kettenleitern und die Rinne neben dem Sentinel folgen der Landkarte. Die Linien der beiden Kletterrouten in der Amphitheatre-Wand sind geschätzt."
+ ],
+ "orte_korrektur": {
+  "Sentinel-Parkplatz": {
+   "lat": -28.7275,
+   "lon": 28.8909,
+   "z": 2544
+  },
+  "Kettenleitern": {
+   "lat": -28.7468,
+   "lon": 28.8801,
+   "z": 2923
+  }
+ },
+ "wegpunkte_grund": "Parkplatz und Leitern nach OpenStreetMap, Punkte in der Amphitheatre-Wand nach Höhe auf die geformte Wand gelegt",
+ "wegpunkte_berichtigt": {
+  "Wandfuß linker Pfeiler": [
+   -28.754198,
+   28.902643,
+   2410
+  ],
+  "Mitte linker Pfeiler": [
+   -28.75444,
+   28.90222,
+   2519
+  ],
+  "Abseilstelle auf dem linken Pfeiler": [
+   -28.75526,
+   28.90128,
+   2750
+  ],
+  "Grund der Ausstiegsrinne": [
+   -28.75524,
+   28.9013,
+   2724
+  ],
+  "Wandrand über der Ausstiegsrinne": [
+   -28.75558,
+   28.9009,
+   2965
+  ],
+  "Mitte rechter Pfeiler": [
+   -28.74907,
+   28.89624,
+   2641
+  ],
+  "Beginn der Querung über das Grasband": [
+   -28.75004,
+   28.89574,
+   2672
+  ]
+ },
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "zwischenpunkte": [
+  {
+   "route": "MM_NEU_MONT_AUX_SOURCES_PARK_ROSS",
+   "von": "Beginn der Querung über das Grasband",
+   "nach": "Abseilstelle auf dem linken Pfeiler",
+   "punkte": [
+    [
+     "Quergang 1",
+     -28.750222,
+     28.896632,
+     2705
+    ],
+    [
+     "Quergang 2",
+     -28.750662,
+     28.897408,
+     2694
+    ],
+    [
+     "Quergang 3",
+     -28.751286,
+     28.897982,
+     2702
+    ],
+    [
+     "Quergang 4",
+     -28.751955,
+     28.898507,
+     2695
+    ],
+    [
+     "Quergang 5",
+     -28.752626,
+     28.898928,
+     2697
+    ],
+    [
+     "Quergang 6",
+     -28.75325,
+     28.899452,
+     2703
+    ],
+    [
+     "Quergang 7",
+     -28.753887,
+     28.899105,
+     2708
+    ],
+    [
+     "Quergang 8",
+     -28.754283,
+     28.899829,
+     2702
+    ],
+    [
+     "Quergang 9",
+     -28.754723,
+     28.900605,
+     2705
+    ]
+   ],
+   "grund": "Die Querung bleibt auf gleicher Höhe in der Wand, sonst liefe sie über die Hochfläche"
+  }
+ ]
+}
