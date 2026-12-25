@@ -6,6 +6,9 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 |---|---|---|---|---|---|---|---|
 | [x] | massiv_130_damaraland_spitzkoppe | 2 | 0 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_104_rakaposhi_haramosh | 14 | 0 | 0 | 0 | 1 | ja, ja |
+| [x] | massiv_03_k2 | 116 | 0 | 0 | 1 | 1 | ja, ja |
+| [x] | massiv_10_fitz_roy_cerro_torre | 341 | 14 | 0 | 3 | 0 | ja, ja |
+| [x] | massiv_03_broad_peak | 165 | 9 | 0 | 0 | 0 | ja, ja |
 
 ## Behalten wie vorher oder nachzusehen
 
@@ -160,3 +163,18 @@ Macht der Agent für Bilder und Lagen, 145 Karten, alle ohne Haken unten in der 
 | [ ] | massiv_78_kanadische_rockies_mount_edith_cavell | | | | | | |
 | [ ] | massiv_85_bariloche_mit_frey_cerro_catedral | | | | | | |
 | [ ] | massiv_94_garhwal_himalaya_panchachuli_ii | | | | | | |
+- massiv_03_k2, Eternal Flame (Ewige Flamme), Südpfeiler: Pendel Pendel nicht eingesetzt, kein Platz auf rund 5600 m
+- massiv_10_fitz_roy_cerro_torre, Padrijo (Westwand): Von Bürgermeister (Westwand) verlöre die schwerste Stelle, bleibt
+- massiv_10_fitz_roy_cerro_torre, Condori-Korten (Variante der Beger-Jennings): hätte dieselben Felder wie eine andere Route, bleibt
+- massiv_10_fitz_roy_cerro_torre, The Gambler (Ostwand): schwerste Stelle wäre (5, 8) statt (6, 8), bleibt
+- massiv_10_fitz_roy_cerro_torre, Anker-Piola (Ostwand): Beger-Jennings (Ostwand) verlöre die schwerste Stelle, bleibt
+- massiv_10_fitz_roy_cerro_torre, Eslovena (Ostwand): schwerste Stelle wäre (5, 3) statt (7, 3), bleibt
+- massiv_10_fitz_roy_cerro_torre, So Long Charlie (Variante des Couloir Fowler): schwerste Stelle wäre (4, 5) statt (4, 6), bleibt
+- massiv_10_fitz_roy_cerro_torre, Pilar del Quinto Sol (Ostwand): Travesía Cresta Sur (Guillaumet bis zur Scharte zur Mermoz) verlöre die schwerste Stelle, bleibt
+- massiv_10_fitz_roy_cerro_torre, MacLeod-Muskett (Ostwand): schwerste Stelle wäre (1, 5) statt (7, 6), bleibt
+- massiv_10_fitz_roy_cerro_torre, Anglo-Americana (Südsüdost-Sporn): schwerste Stelle wäre (7, 3) statt (8, 4), bleibt
+- massiv_10_fitz_roy_cerro_torre, Al Abordaje! (Nordwestwand des Goretta-Pfeilers): schwerste Stelle wäre (8, 3) statt (8, 4), bleibt
+- massiv_10_fitz_roy_cerro_torre, Potter-Davis (Kopfwand der Ostwand): Extreme Emotions (Ostwand) verlöre die schwerste Stelle, bleibt
+- massiv_10_fitz_roy_cerro_torre, Escama del Dragón (Nordwand): schwerste Stelle wäre (8, 0) statt (8, 2), bleibt
+- massiv_10_fitz_roy_cerro_torre, Southern Cross (Westwand und Südwestwand): Pendel Pendel nicht eingesetzt, kein Platz auf rund 2600 m
+- massiv_10_fitz_roy_cerro_torre, Piola-Anker (Nordgrat): Pendel Pendel nicht eingesetzt, kein Platz auf rund 2395 m
