@@ -1,0 +1,155 @@
+{
+ "nr": 182,
+ "name": "Hispar Muztagh, Kunyang Chhish",
+ "ordner": "massiv_182_hispar_muztagh_kunyang_chhish",
+ "stueck": "134.2",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  182
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32643,
+ "hoehen": [
+  "nasa_hma",
+  "copernicus"
+ ],
+ "rgi": 14,
+ "halbkugel": "N",
+ "res": 10.0,
+ "baumgrenze": 3600,
+ "schneegrenze": 5000,
+ "hauptwind_grad": 263,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 1,
+  "flaechen": [],
+  "text": "Granit nach allgemeiner Kenntnis des Hispar Muztagh"
+ },
+ "gipfel": [
+  {
+   "name": "Distaghil Sar",
+   "lat": 36.325377,
+   "lon": 75.188344,
+   "z": 7885,
+   "id": "OBJ_KARAKORAM_HISPAR_MUZTAGH_DISTAGHIL_SAR",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 50 m neben der Kartenliste"
+  },
+  {
+   "name": "Kunyang Chhish",
+   "lat": 36.206162,
+   "lon": 75.206747,
+   "z": 7852,
+   "id": "OBJ_KARAKORAM_HISPAR_MUZTAGH_KUNYANG_CHHISH",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 134 m neben der Kartenliste"
+  },
+  {
+   "name": "Kanjut Sar",
+   "lat": 36.205617,
+   "lon": 75.416216,
+   "z": 7760,
+   "id": "OBJ_KARAKORAM_HISPAR_MUZTAGH_KANJUT_SAR",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 202 m neben der Kartenliste"
+  },
+  {
+   "name": "Trivor",
+   "lat": 36.28835,
+   "lon": 75.08636,
+   "z": 7577,
+   "id": "OBJ_KARAKORAM_HISPAR_MUZTAGH_TRIVOR",
+   "suche_m": 60,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 94 m neben der Kartenliste"
+  },
+  {
+   "name": "Yukshin Gardan Sar",
+   "lat": 36.250384,
+   "lon": 75.373489,
+   "z": 7530,
+   "id": "OBJ_KARAKORAM_HISPAR_MUZTAGH_YUKSHIN_GARDAN_SAR",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 145 m neben der Kartenliste"
+  },
+  {
+   "name": "Momhil Sar",
+   "lat": 36.3184,
+   "lon": 75.03726,
+   "z": 7343,
+   "id": "OBJ_KARAKORAM_HISPAR_MUZTAGH_MOMHIL_SAR",
+   "suche_m": 60,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 317 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "Südwand 44": 4,
+  "e05a107": 4,
+  "e05a130": 4,
+  "e05a131": 4
+ },
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "hma_kacheln": [
+  336,
+  337
+ ],
+ "luecke_glatt": [],
+ "zu_pruefen": [],
+ "gras_bis": 4500,
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "ziel_nah_m": 2500,
+ "grob_rand": [
+  0.12,
+  0.14,
+  0.12,
+  0.14
+ ],
+ "bild_teile": 24,
+ "bild_anzahl": 4,
+ "wege_bis_z": 5000,
+ "einheit_klein_km2": 50,
+ "einheit_gross_km2": 170,
+ "einheit_km2": 170,
+ "offen_punkte": [
+  "**Höhen am Trivor und Momhil Sar.** Die Messung lag 60 und 80 m über der amtlichen Höhe, die Spitzen sind auf 7.577 und 7.343 m gedrückt.",
+  "**Linien.** Vom Programm auf Grate, Rinnen und Gletscher gelegt, nur wo die Prüfung etwas meldet von Hand.",
+  "**Nachbar.** Zwischen dieser Karte und dem Rakaposhi (134.1) liegt ein Streifen Gebirge, der zu keiner der beiden gehört.",
+  "**Rand.** Im Norden wurde eine rund 40 m dünne Zunge Land am Kartenrand (0,03 km²) weggelassen, dort hätte kein Feld Platz."
+ ],
+ "leichteste_frei_grund": {
+  "Südwand 44": "Die Routen „Südwand (Japaner 2008), Versuch“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
+  "e05a107": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 4, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)",
+  "e05a130": "Die Route „Vom Momhil-Gletscher über den Ostgrat des Momhil Sar zum Nordwestgrat (Japaner 1991, zweite Besteigung)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e05a131": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 4, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e03a043": 4,
+  "e05a107": 4,
+  "e05a130": 4,
+  "e05a131": 4
+ },
+ "spitzen_kappe": [
+  [
+   36.28835,
+   75.08636,
+   400,
+   7577
+  ],
+  [
+   36.3184,
+   75.03726,
+   400,
+   7343
+  ]
+ ],
+ "zipfel_m": 50
+}

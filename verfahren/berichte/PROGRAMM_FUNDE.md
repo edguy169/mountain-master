@@ -129,3 +129,5 @@ Trafen die ersten vier Aufnahmen einer Bildkachel nur einen Zipfel des Ausschnit
 - **Punkt wird still übergangen (Liste N, 25.12.2026).** `lagen.py setzen` nimmt „KENNUNG|Name“ an, `rechnen` beachtet danach nur „Name“ oder „Berg|Name“ (`wegpunkte.py`, Zeile 110). Umgehung: direkt in `konfig/wegpunkte_…json` berichtigen.
 - **`gipfel setzen` kann auf einen Messfehler springen (Liste N).** Am Lapche Kang saß der Gipfel dadurch 280 m daneben auf einem falschen Zacken der NASA-Höhen, danach gab es den Berg zweimal. Liegt der neue Punkt über 150 m neben der Landkarte, mit Copernicus vergleichen.
 - **`karte.py KARTE ab routen` ohne fertigen Bau (Liste N)** bricht mit „roh_01.pkl fehlt“ ab. Dann `ab bau`.
+
+- **Dünne Zungen am Rand des Stücks (Betreuer, 25.12.2026, nicht geändert).** `laden.py`, `dom.npy`: Läuft die Grenze zweimal dicht nebeneinander, bleiben Landstreifen von 20 bis 40 m, in die kein Feld passt, und `pruefen.py` sagt nein (134.2). Dort in `dom.npy` und `einheit.npy` von Hand entfernt. Vorschlag: das eigene Gebiet nach dem Zeichnen der Grenze einmal glätten (öffnen mit 50 m).
