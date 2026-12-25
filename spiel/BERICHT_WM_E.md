@@ -104,3 +104,7 @@ Nach dem Gesamtlauf habe ich noch das Tempo verbessert (Wetter und Jahresdaten w
 **Die Tempoprüfung prüft das Ziel nicht.** Sie wird erst über 4 Sekunden rot. Die Grenze stand erst bei 2,5, ich habe sie am Ende angehoben, damit sie auf diesem langsamen Rechner nicht zufällig rot wird. Beim letzten Lauf davor waren es 1,8 Sekunden. Auf einem schnelleren PC sollte sie auf 0,5 gesetzt werden.
 
 Eine alte Prüfung habe ich geändert: `Eine_Tour_in_der_Karriere_nimmt_der_Welt_niemanden_weg` ging davon aus, dass alle Themen noch Platzhalter sind. Sobald das erste echte Thema da ist, stimmt das nicht mehr.
+
+## Abnahme durch den Betreuer (25.12.2026)
+
+Angenommen nach dem Bericht, alle acht Fragen gelten wie vorgeschlagen. Die Funde in den Daten kommen in die Schlussprüfung der Karten. Tempo auf einem normalen PC und die seltenen Fälle über 5 % werden nach der Pause nachgemessen.

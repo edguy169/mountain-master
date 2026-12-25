@@ -43,3 +43,7 @@ Weitere Tagesabläufe dürfen dazu, zuerst Himalayan Journal, Alpine Journal, Am
 7. **Zu zweit, der andere will nicht mit** (aus S6.4). Leitet der Spieler, fragt das Spiel, ob er allein weitergeht oder abbricht, statt die Expedition zu beenden.
 
 Bericht `spiel/BERICHT_EICHEN_EVEREST.md`.
+
+## Nachtrag (25.12.2026)
+
+Aus dem Gesamtlauf von WM-E sind drei Prüfungen rot. `Ein_treuer_Freund_haelt_sein_Wort` ist seit der Kälte im Zelt rot, bitte mit erledigen. Bei den Proben Bewegung (Pendeln) und Entscheiden (Tabelle fürs Suchen) kennt nur die alte Vorlage die neuen Regeln nicht, die Vorlage angleichen oder diese Fälle ausnehmen.

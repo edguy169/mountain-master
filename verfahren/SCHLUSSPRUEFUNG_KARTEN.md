@@ -17,3 +17,11 @@ Vom Auftraggeber am 25.12.2026 gewünscht: alles sammeln und in einem Rutsch erl
 - 134.1: Lage des Nordgipfels des Malubiting. 2.5: Lage des Basislagers. 145.1: Welche von zwei Spitzen der Cerro Kishtwar ist (OpenStreetMap nennt eine 800 m nördlicher).
 - Streifen ohne Karte zwischen 134.1 und 134.2.
 - 134.2 lässt sich nicht allein aus der Konfig neu bauen, siehe `berichte/PROGRAMM_FUNDE.md` (Landzunge am Rand von Hand entfernt).
+
+## Nachtrag aus WM-E und den Nachtberichten (25.12.2026)
+
+- **Wetter fehlt bei 52 Karten**, dort kann niemand klettern. Liste in `spiel/BERICHT_WM_E.md`, Funde in den Daten, Nr 1. Je Berg eine Gegend in `daten/wetter.json` eintragen. Zuerst machen.
+- 16 Ziele fehlen in der Liste der Berge (Karten 145, 146, 148, 152, 154, 157), ebenda Nr 2.
+- Falsche Hakenwerte auf sieben Karten, ebenda Nr 3. Woher Hochträger in Bhutan kommen, ebenda Nr 4.
+- Leere Rechtecke im Satellitenbild (Fund Marmolada, `berichte/NACHT_L.md`): alle Karten absuchen, die vor dem 25.12., 01:50 Uhr gebaut wurden.
+- Peak District und Cornwall mit feinen Höhen neu bauen, wenn der Server wieder geht (`berichte/NACHT_K.md`), ebenso Nideggen und Krakauer Jura.
