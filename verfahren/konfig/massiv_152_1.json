@@ -1,0 +1,86 @@
+{
+ "nr": 118,
+ "name": "Nordland Mountains",
+ "ordner": "massiv_118_nordland_mountains",
+ "stueck": "152.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  118
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32633,
+ "hoehen": [
+  "norwegen",
+  "arktis",
+  "copernicus"
+ ],
+ "rgi": 8,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 500,
+ "schneegrenze": 1300,
+ "hauptwind_grad": 260,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Stetind",
+   "lat": 68.16512,
+   "lon": 16.59261,
+   "z": 1391,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_STETIND",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "wegpunkte_berichtigt": {
+  "ROUTE_STETIND_NORMALVEIEN_SOUTH_RIDGE|Moräne über dem See": [
+   68.1676,
+   16.571,
+   520
+  ],
+  "ROUTE_STETIND_NORMALVEIEN_SOUTH_RIDGE|Blockfeld unter der Rinne": [
+   68.1611,
+   16.5889,
+   810
+  ],
+  "ROUTE_STETIND_NORMALVEIEN_SOUTH_RIDGE|Geröll unter Halls Fortopp": [
+   68.1609,
+   16.5954,
+   960
+  ],
+  "ROUTE_STETIND_SYDPILLAREN_SOUTH_PILLAR|Moräne über dem See": [
+   68.1676,
+   16.571,
+   520
+  ]
+ },
+ "wegpunkte_grund": "Zustieg wie beim leichtesten Weg, die gerechnete Lage machte einen Umweg von mehreren Kilometern",
+ "offen_punkte": [
+  "Alle Linien am Stetind hat das Programm selbst gelegt, sie sind geschätzt. In der Recherche ist außer dem Gipfel keine Lage belegt.",
+  "Beim Normalweg und beim Südpfeiler machte der gerechnete Zustieg einen Umweg von mehreren Kilometern. Beide Zustiege folgen jetzt dem des leichtesten Wegs vom Parkplatz zur Moräne über dem See.",
+  "Das Stück hat 48 km² statt 113 km² in der Liste. Es ist ein Ring um den Stetind, im Süden und Westen endet es an geraden Linien quer durch das Nachbargebirge am Presttinden.",
+  "Granit mit Festigkeit 0. Baumgrenze 500 m und Schneegrenze 1300 m sind geschätzt."
+ ]
+}
