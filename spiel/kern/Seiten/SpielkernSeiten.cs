@@ -73,7 +73,7 @@ public sealed partial class Spielkern
         else Werte.NeueTour();      // ältere Spielstände haben noch keine, dann ist auch keine Tour begonnen
         _tour = Werte.TourLaeuft ? stand[TourImStand]?.GetValue<string>() ?? "alt" : "";
         // Eine offene Frage steht nach dem Laden wieder da, sonst käme man um die Antwort herum
-        string seite = SeiteNachDemLaden(stand["seite"]?.GetValue<string>() ?? ""); if (seite == Seitennamen.Bericht) seite = Werte.NachBericht();
+        string seite = SeiteNachDemLaden(stand["seite"]?.GetValue<string>() ?? ""); if (seite == Seitennamen.Bericht && Werte.InKindheit) seite = Werte.NachBericht();
         Ablauf.Geladen(seite, Werte.TourLaeuft && stand["ueber"]?.GetValue<string>() == Seitennamen.Frage ? Seitennamen.Frage : null);
     }
 
