@@ -84,7 +84,7 @@ Es gelten alle Regeln oben, mit diesen Änderungen:
 
 Es gelten alle Regeln ganz oben, mit diesen Änderungen:
 
-- Geprüft wird der Stand, an dem das Tag `red3` hängt (`git worktree add /tmp/red3 red3`). Daneben eicht ein anderer Chat die Berge weiter, das geht euch nichts an.
+- Geprüft wird der Stand `6753f0c3` (`git worktree add /tmp/red3 6753f0c3`). Daneben eicht ein anderer Chat die Berge weiter, das geht euch nichts an.
 - Geprüft wird `spiel/kern/Karriere/`: `Geruest`, `Anschluss`, `Fern`, `Zeit`, `Leute`, `Geld`, dazu die eigenen Zahlen in `daten/` und Texte `karriere_*`. Nicht geprüft werden die Regeln am Berg, die Seiten und die fünf Themen, die noch Platzhalter sind (Beziehungen, Planung, Expeditionen, Ruhm, Seiten).
 - Konzept ist v451. Schon entschieden ist, was in den Berichten `BERICHT_WM_G`, `WM_E`, `WM_ZEIT`, `WM_LEUTE` und `WM_GELD` unter den Fragen steht, denn sie sind alle wie vorgeschlagen angenommen. Kein Fund ist auch, was als offene Zeile in `spiel/WM_ANFRAGEN.md`, in `spiel/EICHEN.md` oder unter FIX-9 in `spiel/AUFTRAG_FIX.md` steht. Die Berichte sagen nur, was entschieden ist. Ob etwas wirklich gebaut ist, prüft ihr selbst.
 - Keine Webseiten. Vorhandene Karten reichen, geprüft wird an Eiger, Yosemite und Everest.
