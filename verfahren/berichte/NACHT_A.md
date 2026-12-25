@@ -13,7 +13,7 @@ Läuft seit dem 24.12.2026, 22:21 Uhr. Eine Zeile je Karte, laufend ergänzt.
 | 116.1 Rucu Pichincha | 111 km² | 26.797 | 4, 2 | 7,5 | ja, ja | 3 von 4 Routen (Normalweg lag auf der Südseite), 4 Punkte |
 | 128.1 Nevado del Huila | 132 km² | 32.223 | 6, 2 | 8,2 | ja, ja | 4 von 6 Routen neu gelegt (Normalweg lag in der Westwand) |
 | 229.1 Pico de Orizaba | 113 km² | 17.086 | 7, 2 | 5,9 | ja, ja | keine Route falsch, beide Hütten 0,7 bis 0,8 km daneben |
-| 129.1 Nevado del Ruiz | 440 km² | 64.601 | 6, 4 | 21,1 | ja, ja | Valle de las Tumbas 1,6 km, Gletscherrand am Tolima 300 Höhenmeter, Tolima in der Kartenliste 1 km daneben |
+| 129.1 Nevado del Ruiz | 440 km² | 64.856 | 6, 4 | 21,1 | ja, ja | Valle de las Tumbas 1,6 km, Gletscherrand am Tolima 300 Höhenmeter, Tolima in der Kartenliste 1 km daneben |
 | 230.1 Nevado de Toluca | 124 km² | 14.953 | 7, 2 | 5,6 | ja, ja | Gipfel in der Kartenliste 1,5 km daneben (stand im Krater), berichtigt |
 | 231.1 La Malinche | 230 km² | 25.287 | 5, 2 | 7,4 | ja, ja | keine |
 | 224.1 Llullaillaco | 253 km² | 13.780 | 7, 3 | 5,6 | ja, ja | keine |
@@ -34,7 +34,7 @@ Läuft seit dem 24.12.2026, 22:21 Uhr. Eine Zeile je Karte, laufend ergänzt.
 - **116.1 Rucu Pichincha.** Kein Gletscher. Der Krater des Guagua ist mit drin, die Grenze ist dafür von Hand gelegt. Der Sandhang am Normalweg ist steiles Gehgelände statt Firn. Von der Seilbahn steht nur die Bergstation in der Karte.
 - **128.1 Nevado del Huila.** Gletscher 6,3 km², im Archiv 11,9. Pico Norte und Pico Sur bleiben bei der gemessenen Höhe (5.318 und 5.041 m). „La Cresta, erste Besteigung“ hat keinen beschriebenen Verlauf und fehlt.
 - **229.1 Pico de Orizaba.** Gletscher 0,8 km². Linien vom Programm gelegt. Baumgrenze 4.000 m und Schneegrenze 5.000 m geschätzt.
-- **129.1 Nevado del Ruiz.** Das Eis am Ruiz liegt unter Asche und ist im Satellitenbild nicht zu erkennen, deshalb ist dort das Eis aus dem Archiv über 5.040 m eingetragen (rund 7,6 km²). Auf diesem Eis rechnet das Programm keine Spalten.
+- **129.1 Nevado del Ruiz.** Das Eis am Ruiz liegt unter Asche und ist im Satellitenbild nicht zu erkennen, deshalb ist dort das Eis aus dem Archiv über 5.040 m eingetragen (rund 7,6 km²). Einmal neu gebaut, damit der Steinschlag zum brüchigen Gestein passt und das Eis unter der Asche Spalten hat.
 - **230.1 Nevado de Toluca.** Baumgrenze 4.000 m und Wiese bis 4.400 m geschätzt. Beide Kraterseen sind drin, kein Gletscher.
 - **231.1 La Malinche.** Baumgrenze 4.000 m und Wiese bis 4.300 m geschätzt. Größer als in der Liste, weil die fünf Wege in Dörfern rund um den Berg beginnen.
 - **224.1 Llullaillaco.** Kein Wald, Schneegrenze 6.200 m geschätzt, Bild aus dem Südsommer. Kein Gletscher im Archiv, nur ein Schneefeld westlich des Gipfels. Größer als in der Liste, weil die Route aus Chile weit im Nordwesten beginnt.
