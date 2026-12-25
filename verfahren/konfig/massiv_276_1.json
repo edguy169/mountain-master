@@ -1,0 +1,430 @@
+{
+ "nr": 224,
+ "name": "Sawatch Range",
+ "ordner": "massiv_224_sawatch_range",
+ "stueck": "276.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  224
+ ],
+ "landschaft": "sierra",
+ "grenzen": null,
+ "epsg": 32613,
+ "hoehen": [
+  "usa"
+ ],
+ "rgi": 2,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 3500,
+ "schneegrenze": 4300,
+ "hauptwind_grad": 285,
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount of the Holy Cross",
+   "lat": 39.46694,
+   "lon": -106.48167,
+   "z": 4270,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_MOUNT_OF_THE_HOLY_CROSS",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "zu_pruefen": [],
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "wegpunkte_neu": {
+  "ROUTE_MOUNT_OF_THE_HOLY_CROSS_NORTH_RIDGE_STANDARD_ROUTE": {
+   "punkte": [
+    [
+     "Halfmoon Trailhead",
+     39.50056,
+     -106.4325,
+     3142
+    ],
+    [
+     "Weg",
+     39.496946,
+     -106.437757,
+     3225
+    ],
+    [
+     "Weg",
+     39.494603,
+     -106.441523,
+     3313
+    ],
+    [
+     "Weg",
+     39.495654,
+     -106.445863,
+     3399
+    ],
+    [
+     "Halfmoon Pass",
+     39.493652,
+     -106.453794,
+     3556
+    ],
+    [
+     "Weg",
+     39.490658,
+     -106.465888,
+     3436
+    ],
+    [
+     "Weg",
+     39.489205,
+     -106.467261,
+     3327
+    ],
+    [
+     "East Cross Creek (Balkenbrücke)",
+     39.488816,
+     -106.470933,
+     3256
+    ],
+    [
+     "Weg",
+     39.489557,
+     -106.476274,
+     3326
+    ],
+    [
+     "Weg",
+     39.486816,
+     -106.47835,
+     3406
+    ],
+    [
+     "Baumgrenze am Nordgrat",
+     39.483199,
+     -106.480302,
+     3539
+    ],
+    [
+     "Gratrücken unter 12000 Fuß",
+     39.480827,
+     -106.479436,
+     3656
+    ],
+    [
+     "Weg",
+     39.477664,
+     -106.481059,
+     3784
+    ],
+    [
+     "Weg",
+     39.475531,
+     -106.482464,
+     3906
+    ],
+    [
+     "Weg",
+     39.472674,
+     -106.484379,
+     4033
+    ],
+    [
+     "Flacher Gratabschnitt",
+     39.468083,
+     -106.484883,
+     4117
+    ],
+    [
+     "Scharte oben an der Angelica-Rinne",
+     39.46765,
+     -106.4828,
+     4149
+    ],
+    [
+     "Höchster Punkt Holy Cross",
+     39.46694,
+     -106.48167,
+     4261
+    ]
+   ],
+   "enden": [
+    3556,
+    3256,
+    3539,
+    3656,
+    4117,
+    4149
+   ]
+  },
+  "ROUTE_MOUNT_OF_THE_HOLY_CROSS_HALO_RIDGE_TRAVERSE": {
+   "punkte": [
+    [
+     "Halfmoon Trailhead",
+     39.50056,
+     -106.4325,
+     3142
+    ],
+    [
+     "Wiese unter dem Notch Mountain",
+     39.48139,
+     -106.44722,
+     3528
+    ],
+    [
+     "Notch-Mountain-Hütte",
+     39.46889,
+     -106.45917,
+     3984
+    ],
+    [
+     "Punkt 13248",
+     39.46417,
+     -106.4625,
+     4038
+    ],
+    [
+     "Sattel, tiefster Punkt des Grats",
+     39.455,
+     -106.47,
+     3941
+    ],
+    [
+     "Holy Cross Ridge (Punkt 13831)",
+     39.45889,
+     -106.48583,
+     4217
+    ],
+    [
+     "Sattel vor dem Holy Cross",
+     39.46239,
+     -106.487227,
+     4111
+    ],
+    [
+     "Höchster Punkt Holy Cross",
+     39.46694,
+     -106.48167,
+     4261
+    ]
+   ],
+   "enden": [
+    3528,
+    3984,
+    4038,
+    3941,
+    4217,
+    4111
+   ]
+  },
+  "MM_NEU_HOLY_CROSS_TEARDROP": {
+   "punkte": [
+    [
+     "Halfmoon Trailhead",
+     39.50056,
+     -106.4325,
+     3142
+    ],
+    [
+     "Halfmoon Pass",
+     39.493652,
+     -106.453794,
+     3556
+    ],
+    [
+     "East Cross Creek (Balkenbrücke)",
+     39.488816,
+     -106.470933,
+     3256
+    ],
+    [
+     "Patricia-See",
+     39.479,
+     -106.4714,
+     3506
+    ],
+    [
+     "Bowl-of-Tears-See",
+     39.466,
+     -106.4738,
+     3728
+    ],
+    [
+     "Teardrop-Rinne unten",
+     39.4618,
+     -106.478,
+     3797
+    ],
+    [
+     "Große Platte oben",
+     39.463,
+     -106.4842,
+     3980
+    ],
+    [
+     "Sattel vor dem Holy Cross",
+     39.46239,
+     -106.487227,
+     4111
+    ],
+    [
+     "Höchster Punkt Holy Cross",
+     39.46694,
+     -106.48167,
+     4261
+    ]
+   ],
+   "enden": [
+    3556,
+    3256,
+    3506,
+    3728,
+    3797,
+    3980,
+    4111
+   ]
+  },
+  "ROUTE_MOUNT_OF_THE_HOLY_CROSS_CROSS_COULOIR": {
+   "punkte": [
+    [
+     "Halfmoon Trailhead",
+     39.50056,
+     -106.4325,
+     3142
+    ],
+    [
+     "Halfmoon Pass",
+     39.493652,
+     -106.453794,
+     3556
+    ],
+    [
+     "East Cross Creek (Balkenbrücke)",
+     39.488816,
+     -106.470933,
+     3256
+    ],
+    [
+     "Patricia-See",
+     39.479,
+     -106.4714,
+     3506
+    ],
+    [
+     "Bowl-of-Tears-See",
+     39.4678,
+     -106.4748,
+     3775
+    ],
+    [
+     "Einstieg in die Rinne über den Grashängen",
+     39.4674,
+     -106.4772,
+     3940
+    ],
+    [
+     "Arme des Kreuzes",
+     39.4669,
+     -106.4797,
+     4110
+    ],
+    [
+     "Höchster Punkt Holy Cross",
+     39.46694,
+     -106.48167,
+     4261
+    ]
+   ],
+   "enden": [
+    3556,
+    3256,
+    3506,
+    3775,
+    3940,
+    4110
+   ]
+  },
+  "MM_NEU_HOLY_CROSS_ANGELICA": {
+   "punkte": [
+    [
+     "Halfmoon Trailhead",
+     39.50056,
+     -106.4325,
+     3142
+    ],
+    [
+     "Halfmoon Pass",
+     39.493652,
+     -106.453794,
+     3556
+    ],
+    [
+     "East Cross Creek (Balkenbrücke)",
+     39.488816,
+     -106.470933,
+     3256
+    ],
+    [
+     "Patricia-See",
+     39.479,
+     -106.4714,
+     3506
+    ],
+    [
+     "Becken unter der Rinne",
+     39.4717,
+     -106.4786,
+     3755
+    ],
+    [
+     "Beginn der schmalen Rinne",
+     39.4688,
+     -106.4812,
+     3935
+    ],
+    [
+     "Scharte oben an der Angelica-Rinne",
+     39.46755,
+     -106.482,
+     4162
+    ],
+    [
+     "Höchster Punkt Holy Cross",
+     39.46694,
+     -106.48167,
+     4261
+    ]
+   ],
+   "enden": [
+    3556,
+    3256,
+    3506,
+    3755,
+    3935,
+    4162
+   ]
+  }
+ },
+ "wegpunkte_grund": "nach Satellitenbild, Höhenlinien und Beschreibung",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Höhen des USGS mit 10 m, sie decken alles.",
+  "Baumgrenze 3500 m und Schneegrenze 4300 m sind geschätzt. Die wenigen kleinen Eisflecken kommen aus dem Gletscherarchiv.",
+  "Der Nordgrat folgt dem Weg der Landkarte, Halo Ridge und die Rinnen sind nach Gelände und Beschreibung gelegt.",
+  "Welche Rinne das Cross Couloir und welche der Teardrop ist, ergibt sich nur aus Beschreibung und Gelände, die Lage ist geschätzt.",
+  "Die Notch-Mountain-Hütte ist auf der Landkarte nicht verzeichnet, die Lage kommt aus der Recherche.",
+  "Die Karte hat 99 statt 113 km², die Grenze läuft in einem Ring um den Berg und quert im Süden einen Grat bis 3885 m."
+ ]
+}

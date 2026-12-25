@@ -1,0 +1,531 @@
+{
+ "nr": 222,
+ "name": "Olympic Mountains",
+ "ordner": "massiv_222_olympic_mountains",
+ "stueck": "273.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  222
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32610,
+ "hoehen": [
+  "usa"
+ ],
+ "rgi": 2,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1600,
+ "schneegrenze": 1850,
+ "hauptwind_grad": 243,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Sandstein",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount Olympus",
+   "lat": 47.80131,
+   "lon": -123.71083,
+   "z": 2429,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_OLYMPIC_MOUNTAINS_MOUNT_OLYMPUS",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "zu_pruefen": [],
+ "grob_rand": [
+  0.08,
+  0.12,
+  0.12,
+  0.16
+ ],
+ "orte_korrektur": {
+  "Glacier Pass": {
+   "lat": 47.7992,
+   "lon": -123.6826,
+   "z": 1882
+  },
+  "Blizzard Pass": {
+   "lat": 47.786,
+   "lon": -123.6682,
+   "z": 1970
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_MOUNT_OLYMPUS_BLUE_GLACIER_HOH_RIVER_NORMAL_ROUTE": {
+   "punkte": [
+    [
+     "Glacier Meadows",
+     47.83235,
+     -123.69144,
+     1274
+    ],
+    [
+     "Moräne am Blue Glacier",
+     47.826,
+     -123.6862,
+     1529
+    ],
+    [
+     "Blue Glacier unter dem Snow Dome",
+     47.812,
+     -123.694,
+     1740
+    ],
+    [
+     "Snow Dome",
+     47.8165,
+     -123.7055,
+     2030
+    ],
+    [
+     "Crystal Pass",
+     47.8045,
+     -123.704,
+     2181
+    ],
+    [
+     "Sattel unter dem Vorgipfel",
+     47.8017,
+     -123.7098,
+     2372
+    ],
+    [
+     "Fuß des Gipfelfelsens",
+     47.8014,
+     -123.7106,
+     2410
+    ],
+    [
+     "Gipfel Mount Olympus (Westgipfel)",
+     47.80131,
+     -123.71083,
+     2416
+    ]
+   ],
+   "enden": [
+    1529,
+    1740,
+    2030,
+    2181,
+    2372,
+    2410
+   ]
+  },
+  "MM_NEU_MOUNT_OLYMPUS_NORTH_RIDGE_FACE": {
+   "punkte": [
+    [
+     "Glacier Meadows",
+     47.83235,
+     -123.69144,
+     1274
+    ],
+    [
+     "Moräne am Blue Glacier",
+     47.826,
+     -123.6862,
+     1529
+    ],
+    [
+     "Blue Glacier unter dem Snow Dome",
+     47.812,
+     -123.694,
+     1740
+    ],
+    [
+     "Snow Dome",
+     47.8165,
+     -123.7055,
+     2030
+    ],
+    [
+     "Fuß des Gipfelfelsens",
+     47.8014,
+     -123.7106,
+     2410
+    ],
+    [
+     "Gipfel Mount Olympus (Westgipfel)",
+     47.80131,
+     -123.71083,
+     2416
+    ]
+   ],
+   "enden": [
+    1529,
+    1740,
+    2030,
+    2410
+   ]
+  },
+  "MM_NEU_MOUNT_OLYMPUS_ABSTIEG": {
+   "punkte": [
+    [
+     "Glacier Meadows",
+     47.83235,
+     -123.69144,
+     1274
+    ],
+    [
+     "Moräne am Blue Glacier",
+     47.826,
+     -123.6862,
+     1529
+    ],
+    [
+     "Blue Glacier unter dem Snow Dome",
+     47.812,
+     -123.694,
+     1740
+    ],
+    [
+     "Snow Dome",
+     47.8165,
+     -123.7055,
+     2030
+    ],
+    [
+     "Crystal Pass",
+     47.8045,
+     -123.704,
+     2181
+    ],
+    [
+     "Sattel unter dem Vorgipfel",
+     47.8017,
+     -123.7098,
+     2372
+    ],
+    [
+     "Fuß des Gipfelfelsens",
+     47.8014,
+     -123.7106,
+     2410
+    ],
+    [
+     "Gipfel Mount Olympus (Westgipfel)",
+     47.80131,
+     -123.71083,
+     2416
+    ]
+   ],
+   "enden": [
+    1529,
+    1740,
+    2030,
+    2181,
+    2372,
+    2410
+   ]
+  },
+  "MM_NEU_MOUNT_OLYMPUS_FIRST_ASCENT_1907": {
+   "punkte": [
+    [
+     "Zunge des Humes Glacier",
+     47.7895,
+     -123.6405,
+     1505
+    ],
+    [
+     "Blizzard Pass",
+     47.786,
+     -123.6682,
+     1970
+    ],
+    [
+     "Kopf des Hoh Glacier",
+     47.793,
+     -123.682,
+     1834
+    ],
+    [
+     "Middle Peak",
+     47.79668,
+     -123.70076,
+     2411
+    ],
+    [
+     "Sattel westlich des Middle Peak",
+     47.80004,
+     -123.706534,
+     2307
+    ],
+    [
+     "Gipfel Mount Olympus (Westgipfel)",
+     47.80131,
+     -123.71083,
+     2416
+    ]
+   ],
+   "enden": [
+    1970,
+    1834,
+    2411,
+    2307
+   ]
+  },
+  "MM_NEU_MOUNT_OLYMPUS_BROWNE_1907": {
+   "punkte": [
+    [
+     "Unterhalb des Humes Glacier",
+     47.788,
+     -123.629,
+     1300
+    ],
+    [
+     "Zunge des Humes Glacier",
+     47.7895,
+     -123.6405,
+     1505
+    ],
+    [
+     "Blizzard Pass",
+     47.786,
+     -123.6682,
+     1970
+    ],
+    [
+     "Kopf des Hoh Glacier",
+     47.793,
+     -123.682,
+     1834
+    ],
+    [
+     "Middle Peak",
+     47.79668,
+     -123.70076,
+     2411
+    ]
+   ],
+   "enden": [
+    1505,
+    1970,
+    1834
+   ]
+  },
+  "ROUTE_MOUNT_OLYMPUS_EAST_PEAK_TRAVERSE": {
+   "punkte": [
+    [
+     "Glacier Meadows",
+     47.83235,
+     -123.69144,
+     1274
+    ],
+    [
+     "Moräne am Blue Glacier",
+     47.826,
+     -123.6862,
+     1529
+    ],
+    [
+     "Blue Glacier unter dem Snow Dome",
+     47.812,
+     -123.694,
+     1740
+    ],
+    [
+     "Glacier Pass",
+     47.7992,
+     -123.6826,
+     1882
+    ],
+    [
+     "Oberer Hoh Glacier",
+     47.7945,
+     -123.6862,
+     2065
+    ],
+    [
+     "East Peak",
+     47.79674,
+     -123.69381,
+     2367
+    ],
+    [
+     "Scharte zum Middle Peak",
+     47.796327,
+     -123.695668,
+     2270
+    ],
+    [
+     "Middle Peak",
+     47.79668,
+     -123.70076,
+     2411
+    ],
+    [
+     "Scharte zum Westgipfel",
+     47.80004,
+     -123.706534,
+     2307
+    ],
+    [
+     "Gipfel Mount Olympus (Westgipfel)",
+     47.80131,
+     -123.71083,
+     2416
+    ]
+   ],
+   "enden": [
+    1529,
+    1740,
+    1882,
+    2065,
+    2367,
+    2270,
+    2411,
+    2307
+   ]
+  },
+  "ROUTE_MOUNT_OLYMPUS_BAILEY_RANGE_APPROACH_TRAVERSE": {
+   "punkte": [
+    [
+     "Catwalk am High Divide",
+     47.8915,
+     -123.6727,
+     1570
+    ],
+    [
+     "Cream Lake",
+     47.8611,
+     -123.6019,
+     1294
+    ],
+    [
+     "Bear Pass",
+     47.7988,
+     -123.5866,
+     1701
+    ],
+    [
+     "Queets Basin",
+     47.7888,
+     -123.6122,
+     1278
+    ],
+    [
+     "Zunge des Humes Glacier",
+     47.7895,
+     -123.6405,
+     1505
+    ],
+    [
+     "Blizzard Pass",
+     47.786,
+     -123.6682,
+     1970
+    ],
+    [
+     "Kopf des Hoh Glacier",
+     47.793,
+     -123.682,
+     1834
+    ],
+    [
+     "Sattel westlich des Middle Peak",
+     47.80004,
+     -123.706534,
+     2307
+    ],
+    [
+     "Gipfel Mount Olympus (Westgipfel)",
+     47.80131,
+     -123.71083,
+     2416
+    ]
+   ],
+   "enden": [
+    1294,
+    1701,
+    1278,
+    1505,
+    1970,
+    1834,
+    2307
+   ]
+  },
+  "MM_NEU_MOUNT_OLYMPUS_HUBERT_GLACIER": {
+   "punkte": [
+    [
+     "Fuß des Hubert Glacier",
+     47.787,
+     -123.7078,
+     1535
+    ],
+    [
+     "Oberer Hubert Glacier",
+     47.7922,
+     -123.7035,
+     1894
+    ],
+    [
+     "Grat zum Mount Tom",
+     47.7952,
+     -123.7072,
+     2168
+    ],
+    [
+     "Felsrippe östlich des Westgipfels",
+     47.7985,
+     -123.7062,
+     2329
+    ],
+    [
+     "Fuß des Gipfelfelsens",
+     47.8014,
+     -123.7106,
+     2410
+    ],
+    [
+     "Gipfel Mount Olympus (Westgipfel)",
+     47.80131,
+     -123.71083,
+     2416
+    ]
+   ],
+   "enden": [
+    1894,
+    2168,
+    2329,
+    2410
+   ]
+  }
+ },
+ "wegpunkte_grund": "nach Satellitenbild, Höhenlinien und Beschreibung",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Höhen des USGS mit 10 m, sie decken alles. Der Blue Glacier ist seit der Messung vermutlich dünner geworden.",
+  "Baumgrenze 1600 m und Schneegrenze 1850 m sind geschätzt.",
+  "Der Zustieg läuft über die Moräne auf der Ostseite des Blue Glacier, seine Lage ist geschätzt.",
+  "Glacier Pass und Blizzard Pass liegen an der tiefsten Stelle des Kamms im Gelände, die Zuordnung der Namen ist geschätzt.",
+  "Die Wege von 1907 und die Route über den Hubert Glacier sind nach Beschreibung und Gelände gelegt.",
+  "Die Karte hat 218 statt 113 km², weil der Anmarsch über die Bailey Range bis zum Catwalk dazugehört.",
+  "Das Satellitenbild ist aus neun Aufnahmen von 2024 bis 2026 zusammengesetzt. An rund drei Vierteln der Punkte gab es weniger als vier klare Aufnahmen."
+ ],
+ "bild_klar": [
+  "S2C_10TDT_20260820_0_L2A",
+  "S2A_10TDT_20240830_1_L2A",
+  "S2C_10TDT_20250822_0_L2A",
+  "S2C_10TDT_20260916_0_L2A",
+  "S2C_10UDU_20250822_0_L2A",
+  "S2C_10UDU_20250812_0_L2A",
+  "S2B_10UDU_20250916_0_L2A",
+  "S2A_10UDU_20240906_0_L2A",
+  "S2C_10UDU_20260916_0_L2A"
+ ]
+}

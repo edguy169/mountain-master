@@ -124,3 +124,5 @@ Trafen die ersten vier Aufnahmen einer Bildkachel nur einen Zipfel des Ausschnit
 - Behoben: Gletscher als runde Scheiben (kleine Gletscher im Kaukasus). Neuer Schalter `eis_bild`, siehe Anleitung.
 
 - **Überhang mit Eiswert über nacktem Fels (Liste O, 25.12.2026, nicht geändert).** Abschnitte „Dach und Überhang“ mit Eiswert machen `widerspruch.py` rot. Umgehung: Eis mit `abschnitt_korrektur` auf 0.
+
+- **Satellitenbild mit leeren Streifen (Liste G, 25.12.2026, nicht geändert).** `werkzeug/daten.py`, Funktion `bild`, nimmt je Kachel die Aufnahmen mit den wenigsten Wolken, auch wenn sie nur einen Randstreifen zeigen. Am Mount Olympus war dadurch ein Drittel der Karte braun statt Wald. Vorschlag: Aufnahmen mit viel leerer Fläche auslassen (`s2:nodata_pixel_percentage`). Umgehung: `bild_klar` mit einer Liste voller Aufnahmen. Zu erkennen in `laden_bild.log` („leer“ über 5 %) und an geraden Kanten in der Übersicht.

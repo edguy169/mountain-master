@@ -185,8 +185,8 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 78.1 Teton Range | 3 | 226 | USGS 3DEP 10 m, oft 1 m |
 | [x] | 235.1 Wind River Range, Wolf’s Head | 4 | 231 | USGS 3DEP 10 m, oft 1 m |
 | [x] | 236.1 Wind River Range, Gannett Peak | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
-| [ ] | 276.1 Sawatch Range | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
-| [ ] | 273.1 Olympic Mountains | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
+| [x] | 276.1 Sawatch Range | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
+| [x] | 273.1 Olympic Mountains | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
 | [x] | 85.1 White Mountains und Maine, Mount Washington | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
 | [x] | 86.1 White Mountains und Maine, Katahdin | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
 | [x] | 185.1 Franconia Notch | 1 | 113 | USGS 3DEP 10 m, oft 1 m |

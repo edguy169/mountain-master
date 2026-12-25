@@ -1,6 +1,6 @@
 # Nacht, Liste G, Kanada und USA
 
-Begonnen 24.12.2026, 22:20 Uhr. Je Karte ein eigener Agent, gebaut mit `verfahren/programm/`. Vor dem Hochladen hat der leitende Chat Übersicht und Hauptwand angesehen. Bilder in `beispielbilder/nacht_g/`, Geschätztes je Karte in `offen.md`.
+Begonnen 24.12.2026, 22:20 Uhr, fertig 25.12.2026, 03:05 Uhr. Alle 22 Karten sind im Kartenprojekt, keine hängt. Gebaut von drei Agenten mit Opus 5.6. Je Karte ein eigener Agent, gebaut mit `verfahren/programm/`. Vor dem Hochladen hat der leitende Chat Übersicht und Hauptwand angesehen. Bilder in `beispielbilder/nacht_g/`, Geschätztes je Karte in `offen.md`.
 
 | Karte | Felder | Routen, Verweise | MB | Prüfungen |
 |---|---|---|---|---|
@@ -24,6 +24,8 @@ Begonnen 24.12.2026, 22:20 Uhr. Je Karte ein eigener Agent, gebaut mit `verfahre
 | 85.1 Mount Washington | 13.753 | 18, 0 | 6,2 | ja, ja |
 | 86.1 Katahdin | 14.369 | 16, 0 | 6,6 | ja, ja |
 | 185.1 Franconia Notch, Cannon Cliff | 24.046 | 26, 0 | 11,3 | ja, ja |
+| 276.1 Mount of the Holy Cross | 20.584 | 5, 2 | 11,9 | ja, ja |
+| 273.1 Mount Olympus | 85.562 | 7, 2 | 21,4 | ja, ja |
 
 ## Lagen, die falsch waren, und Annahmen
 
@@ -79,6 +81,10 @@ Ab hier sparsam gebaut: das Programm legt die Linien, von Hand nur Falsches.
 ## Schwierigkeit gegen die Recherche verglichen
 
 Über alle Karten der Liste stimmt der schwerste Felswert fast immer. Anders ist er bei acht Routen, North East Face Practice Gullies am Athabasca (1 statt 0), Wanderweg am Chief (2 statt 0), Cilley Barber (2 statt 0) und Waterfall Gully (3 statt 0) am Katahdin, Odell's Gully (3 statt 0) und Damnation Gully (2 statt 0) am Mount Washington und beim Abstieg über den Lion Head Trail (0 statt 1), Duet Direct am Cannon Cliff (6 statt 7). Beim Eis zeigen neun Routen an den Bugaboos, sechs am Teton und einzelne auf anderen Karten zwei oder mehr Stufen Unterschied, meist weil ein Feld am Wandfuß oder Gipfel Schnee trägt.
+
+**276.1 Mount of the Holy Cross** (99 km², Ring um den Gipfel, im Süden quert der Rand einen Grat). Das Programm hatte Teardrop und Cross Couloir aufeinandergelegt, alle fünf Linien von Hand, ihre genaue Lage ist geschätzt.
+
+**273.1 Mount Olympus** (218 km², der Anmarsch über die Bailey Range gehört dazu). Beim ersten Bau war der Norden ohne Satellitenbild und deshalb braun, behoben. Alle sieben Linien von Hand. Namen von Glacier Pass und Blizzard Pass unsicher.
 
 ## Hängt
 
