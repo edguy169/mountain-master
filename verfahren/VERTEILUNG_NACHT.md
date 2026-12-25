@@ -301,7 +301,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 175.1 Adersbach und Teplitz, Felsen
 - [x] 178.1 Böhmisches Paradies, Felsen
 - [x] 168.1 Meteora, Felsen
-- [ ] 180.1 Cornwall, Felsen, Land’s End ohne Lage, Bosigran ohne Lage
+- [x] 180.1 Cornwall, Felsen, Land’s End ohne Lage, Bosigran ohne Lage
 - [x] 195.1 Stolby bei Krasnojarsk, Felsen
 - [x] 194.1 Shawangunks, Felsen, The Trapps ohne Lage
 - [x] 196.1 Suesca, Felsen, Rocas de Suesca ohne Lage
