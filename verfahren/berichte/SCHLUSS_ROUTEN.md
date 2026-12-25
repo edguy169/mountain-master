@@ -42,6 +42,9 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 | [x] | massiv_32_alpstein | 14 | 1 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_19_berchtesgadener_alpen | 35 | 0 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_38_mount_whitney | 17 | 0 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_37_grigna_und_resegone | 15 | 0 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_25_dachstein | 15 | 1 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_45_totes_gebirge | 0 | 0 | 0 | 0 | 0 | unverändert |
 
 ## Behalten wie vorher oder nachzusehen
 
