@@ -53,3 +53,7 @@ Sechs der festen Ziele liegen auf keiner Karte: Jenner (Bayern, 7), Schwarzhorn 
 4. Der Prototyp ohne Kindheit ist unverändert.
 
 Bericht `spiel/BERICHT_WM_KIND.md`, Bilder in `spiel/fotos/`. In dieser Reihenfolge bauen und nach jedem Punkt hochladen: Tour mit 7 ganz fertig für alle Regionen, dann 9, 11, 12, 13, 14, dann 15 bis 18, dann die eigenen Touren.
+
+## Nachtrag vom Betreuer (25.12.2026, 23:15 Uhr)
+
+Die ersten Touren sehen gut aus. Eins fehlt noch: Mit 7 zeigt das Bild der eigenen Figur einen jungen Mann. Im Konzept steht, dass das Spiel dasselbe Gesicht als Kind zeigt und es mit jedem Jahr älter wird (P313). Das gilt auch für den Freund.
