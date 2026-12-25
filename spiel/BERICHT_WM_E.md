@@ -8,7 +8,7 @@ Ferne Touren brauchen die Karte nicht mehr. Zu jeder fertigen Karte gibt es ein 
 
 Zwei Sachen sind nicht ganz wie im Auftrag:
 
-- **Tempo.** 300 Touren in einer Woche dauern auf dem Rechner hier 0,7 bis 1,2 Sekunden statt 0,5, wenn die Berge schon einmal dran waren. Auf den vollen Karten wären es 10 bis 20 Sekunden, das Laden der Karten nicht mitgezählt. Der Rechner hier hat nur einen echten Kern. Die Rechnung verteilt sich je Karte auf alle Kerne, auf einem PC mit vier oder mehr sollte sie unter einer halben Sekunde liegen. Gemessen ist das nicht. Sind die Teams auf alle 313 Karten verstreut, dauert eine Woche hier eher 1,2 bis 2 Sekunden, weil dann ständig neue Blätter aufgeschlagen werden.
+- **Tempo.** 300 Touren in einer Woche dauern auf dem Rechner hier 0,7 bis 1,2 Sekunden statt 0,5, wenn die Berge schon einmal dran waren. Auf den vollen Karten wären es 10 bis 20 Sekunden, das Laden der Karten nicht mitgezählt. Der Rechner hier hat nur einen echten Kern. Die Rechnung verteilt sich je Karte auf alle Kerne, auf einem PC mit vier oder mehr sollte sie unter einer halben Sekunde liegen. Gemessen ist das nicht. Sind die Teams auf alle Karten verstreut, dauert eine Woche hier eher 1,2 bis 2 Sekunden, weil dann ständig neue Blätter aufgeschlagen werden.
 - **Ein Wurf je Etappe.** Fern wird nicht einmal je Etappe gewürfelt, sondern an denselben Stellen und mit denselben Würfeln wie beim Spieler. Deshalb gehen die meisten Touren nah und fern Stunde für Stunde gleich aus. Mit einem Wurf je Etappe müsste man die Chancen von Hand angleichen, und das bei jeder neuen Regel wieder.
 
 ## Was es jetzt gibt
@@ -44,13 +44,13 @@ Beim ersten großen Vergleich gab es fern am Everest 5 % weniger Tote. Die Umweg
 
 ## Größe
 
-313 Blätter, zusammen 49,6 MB, statt vieler Gigabyte Karten.
+319 Blätter, zusammen 51,6 MB, statt vieler Gigabyte Karten.
 
 | Größe je Blatt | Blätter |
 |---|---|
-| bis 100 KB | 190 |
-| 100 bis 500 KB | 97 |
-| 500 KB bis 1 MB | 21 |
+| bis 100 KB | 193 |
+| 100 bis 500 KB | 98 |
+| 500 KB bis 1 MB | 23 |
 | über 1 MB | 5 |
 
 Das mittlere hat 69 KB. Die größten sind Mont Blanc (2,2 MB), Matterhorn und Noshaq (je 1,8 MB), Everest und Eiger (je 1,4 MB). Eine neue Route im Spielstand braucht 7 KB.
@@ -65,7 +65,7 @@ Das dauert je Karte zwischen einer halben Sekunde und gut zwei Minuten (Mont Bla
 
 ## Funde in den Daten, sie treffen auch den Spieler
 
-1. **Bei 52 der 313 Karten fehlt das Wetter der Gegend.** Dort kann niemand klettern, auch der Spieler nicht. Es sind 26 (Gesäuse Heukuppe, Hochschwab), 32, 34 (beide), 36, 37, 55 (Daisen, Myogi, Rishiri), 56 (Mount Earnslaw), 57, 58 (beide), 70, 72 (beide), 80 (beide), 82, 85 (beide), 86, 87, 92, 124, 125, 126 (beide), 142, 143 (beide), 144 bis 146, 147 (beide), 148 bis 162. Einzutragen ist je Berg eine Gegend in `daten/wetter.json`.
+1. **Bei 52 der 319 Karten fehlt das Wetter der Gegend.** Dort kann niemand klettern, auch der Spieler nicht. Es sind 26 (Gesäuse Heukuppe, Hochschwab), 32, 34 (beide), 36, 37, 55 (Daisen, Myogi, Rishiri), 56 (Mount Earnslaw), 57, 58 (beide), 70, 72 (beide), 80 (beide), 82, 85 (beide), 86, 87, 92, 124, 125, 126 (beide), 142, 143 (beide), 144 bis 146, 147 (beide), 148 bis 162. Einzutragen ist je Berg eine Gegend in `daten/wetter.json`.
 2. **16 Ziele fehlen in der Liste der Berge** (Karten 145, 146, 148, 152, 154 und 157). Im World Mode kann dort niemand hinfahren.
 3. **Auf sieben Karten stehen falsche Hakenwerte** (5 bis 20 statt 0 bis 4): Mont Blanc, 74 Ushba, 88 Huascarán Sur, 113 Costila, 125 Krim, 130 Spitzkoppe, 199 Fenriskjeften. Das Spiel liest sie dort als "keine Haken".
 4. **Für Bhutan steht nicht in den Daten, woher Hochträger kommen.** Eine Expedition mit Hochträgern bricht dort ab, fern gehen sie bis dahin ohne.
