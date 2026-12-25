@@ -15,6 +15,7 @@ Beginn 24.12.2026, 22:20 Uhr. Eine Zeile je fertige Karte, laufend ergänzt. Imm
 | 123.1 Juncal, El Plomo | 396 (Liste 369) | 118839 | 15, dazu 4 | 30,0 | ja, ja | El Plomo lag in der Liste 497 m daneben, berichtigt. Linien vom Programm | Andesit fest 3. **Später nachsehen:** Juncal Südwand (Höhe der Cumbre Chilena), Ostseite des El Plomo |
 | 93.1 Cordón del Plata | 126 (Liste 160) | 37619 | 13, dazu 4 | 9,0 | ja, ja | keine, drei Lagerhöhen berichtigt | Andesit, Schneegrenze 4900. Im Farbbild östlich der Mitte ein gerader dunkler Strich, eine Naht der Aufnahmen. **Später nachsehen:** Sattel Plata Vallecitos, Wandpunkte am Plata und Vallecitos |
 | 130.1 Ritacuba Blanco | 251 (Liste 220) | 60095 | 9, dazu 6 | 15,0 | ja, ja | Cóncavo (3,5 km) und Pan de Azúcar (4,9 km) lagen in der Liste falsch, Recherche stimmt, Liste berichtigt. Linien vom Programm | Sandstein fest, Schneegrenze 4800. 9 Routen der Recherche ohne Linie. **Später nachsehen:** Höhe des Pan de Azúcar (5100, 5122 oder 5250 m) |
+| 94.1 Cajón del Maipo | 386 (Liste 397) | 98418 | 21, dazu 6 | 22,9 | ja, ja | Marmolejo (2,3 km) und San José (760 m) lagen in der Liste falsch, berichtigt. Nordostgrat 2007 am El Morado lag auf der Südostseite. Normalweg San José meldet die Prüfung als falsch, die Lager stehen aber genau wie in der Landkarte, so gelassen | Schneegrenze 4700, Gletscher nur helles Eis. **Später nachsehen:** Cráter La Engorda 2017, Höhe der Laguna El Morado, Gestein des El Morado |
 
 ## Hängt
 
