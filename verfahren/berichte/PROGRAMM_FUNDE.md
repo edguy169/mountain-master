@@ -120,3 +120,5 @@ Trafen die ersten vier Aufnahmen einer Bildkachel nur einen Zipfel des Ausschnit
 
 - **Zustiege durch Seen (Liste G, 25.12.2026).** `rechnen` achtet nicht auf Wasser. Bei fertigen Karten zeigt es `python3 verfahren/programm/seen_pruefen.py ORDNER`.
 
+- Copernicus mit 30 m fehlt für Aserbaidschan (N41 E047 und E048, Fehler 404). `werkzeug/daten.py` hält fehlende Kacheln für Meer und stürzt ab, wenn alle fehlen. An 74.1 mit den 90-m-Kacheln umgangen. Vorschlag: bei 404 die 90-m-Kachel als Ersatz laden und das melden. Karten in Armenien und Aserbaidschan trifft es genauso.
+- Behoben: Gletscher als runde Scheiben (kleine Gletscher im Kaukasus). Neuer Schalter `eis_bild`, siehe Anleitung.

@@ -21,11 +21,26 @@ Beginn 24.12.2026, 22:20 Uhr. Eine Zeile je fertige Karte, laufend ergänzt. Imm
 | 71.1 Elbrus | 170 (Liste 113) | 34655 | 14, dazu 2 | 10,8 | ja, ja | Ostgipfel, Priut 11 und Prijut Maria fehlten, nach der Landkarte ergänzt | Schneegrenze 3800. **Später nachsehen:** Prijut Maria steht etwas oberhalb von Priut 11, Pastuchow-Felsen, Start im Irik-Tal, Zacken am Fuß der Kjukjurtlju-Wand |
 | 72.1 Kasbek | 138 (Liste 113) | 41414 | 6, dazu 2 | 11,0 | ja, ja | Heiße Quellen am Nordweg standen am Hang statt im Tal, Nordweg und Überschreitung neu gelegt, Normalweg bis zum Sabertse Pass verlängert | Stepanzminda und die Gergeti Kirche liegen 3 bis 5 km außerhalb. **Später nachsehen:** Lage der Quellen, Schneegrenze, Ostwandrouten |
 | 254.1 Belucha | 117 (Liste 113) | 42562 | 8, dazu 2 | 10,0 | ja, ja | keine, Überschreitung am Sattel geglättet | Gneis, Baumgrenze 2200 und Schneegrenze 3000 geschätzt. **Später nachsehen:** Westgipfel (Hauptpunkt laut Landkarte 650 m weiter südlich) |
+| 73.1 Tebulosmta | 127 (Liste 113) | 46106 | 3, dazu 2 | 11,2 | ja, ja | Gipfel stand in Liste und Recherche 220 m daneben, berichtigt | Gletscher aus dem Satellitenbild, weil das Archiv nur runde Scheiben am falschen Platz hat. Selbsttest 35 von 36 (eine Probe braucht mehr Wände, als die Karte hat). **Später nachsehen:** Lager und Pässe (nicht in der Landkarte), Routen vom Programm um im Mittel 430 m verschoben |
+| 74.1 Basardüsü | 118 (Liste 113) | 27657 | 9, dazu 2 | 7,4 | ja, ja | Lager unter dem Jatuch-Pass (stand am Hang), Berghütte Leonow | Für Aserbaidschan gibt es die freien Höhen nur mit 90 m statt 30 m, Grate und Wände sind runder als in echt. Gletscher aus dem Satellitenbild. **Später nachsehen:** drei Routen gehen zwischendurch 190 bis 260 m bergab |
+| 255.1 Chüiten | 92 (Liste 113) | 16374 | 6, dazu 2 | 6,0 | ja, ja | Gipfel stand in der Liste 650 m daneben, berichtigt nach Recherche und höchster Stelle der Höhen | Gneis, Schneegrenze 3300 geschätzt. **Später nachsehen:** die Landkarte setzt den Gipfel 890 m weiter südwestlich, Südgrat 1992 |
+| 158.1 Krim, Ai-Petri | 88 (Liste 113, dazu Meer) | 20141 | 9 | 4,6 | ja, ja | Gipfel stand in der Liste 320 m daneben, berichtigt. Die Prüfung meldet die Westwand zum Westgipfel als falsch, weil der lange Zustieg von Süden mitzählt, die Wandlinie liegt richtig | Senkrechte Südwand nachgeformt, weil die 30-m-Höhen sie zu flach zeigen, die Zacken fehlen. **Später nachsehen:** Westgipfel und Ostgipfel |
+
+## Alte Karten der Zeile (Matterhorn, Weissmies)
+
+| Karte | Routen und Hütten | Höhen vollständig? | Änderung |
+|---|---|---|---|
+| 3.4 Matterhorn | Einziger Fund ist der leichteste Weg am Breithorn Mittelgipfel. Er kommt von der Bergstation im Westen und steigt dann richtig über Südflanke und Sattel auf, also Fehlalarm | ja, 10230 steile Ausschnitte nachgemessen, auffällig nur 18, die sechs auffälligsten sind Stauseen | keine nötig |
+| 3.5 Weissmies | nichts gemeldet | ja, 5851 steile Ausschnitte nachgemessen, auffällig nur 6 (die meisten am östlichen Kartenrand) | keine nötig |
 
 ## Hängt
 
-Bisher keine.
+Keine Karte.
 
 ## Fragen mit Vorschlag
 
-Bisher keine.
+1. **Höhe von Bolívar und Colón (131.1).** Die Karte hat den Bolívar mit 5720 m als höchsten Gipfel, die Landkarte nennt nach einer Messung von 2017 den Colón. Vorschlag: so lassen, bis jemand die Messung nachgesehen hat.
+2. **Gipfel des Chüiten (255.1).** Landkarte und Höhendaten widersprechen sich um 890 m. Vorschlag: bei der höchsten gemessenen Stelle bleiben, so ist es gebaut.
+3. **Größere Karten als geplant (95.1 Huascarán, 122.1 Mercedario).** Vorschlag: so lassen, beide laufen durch alle Prüfungen.
+
+Alles Übrige, das noch jemand nachschlagen sollte, steht in der Tabelle unter „Später nachsehen“.
