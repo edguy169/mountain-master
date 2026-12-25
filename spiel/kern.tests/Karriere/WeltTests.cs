@@ -103,6 +103,8 @@ public static class WeltTests
         {
             int w = leute[i].Nummer, x = leute[(i + 1) % leute.Count].Nummer;
             foreach (var f in Enum.GetValues<Faehigkeit>()) _ = (k.Leute.Koennen(w, f), k.Leute.FehltForm(w, f));
+            _ = (k.Leute.Rolle(w), k.Leute.Stelle(w), k.Leute.Berufsvorgabe(w), k.Leute.StandAmAnfang(w), k.Leute.Vorgeschichte(w), k.Leute.PartnerAmAnfang(w), k.Leute.MentorenAmAnfang(w), k.Leute.HoertNichtAuf(w), k.Leute.Elternteil(w), k.Leute.KoerperFuerTour(w));
+            _ = (k.Leute.Verfassung(w), k.Leute.Trauer(w), k.Leute.Dauerschaeden(w), k.Leute.HatteSchlaganfall(w), k.Leute.Eingeuebt(w, ""), k.Leute.Wohnland(w), k.Leute.WohntDortSeit(w), k.Leute.Umzug(w, k.Leute.Wohnorte[i % k.Leute.Wohnorte.Count]), k.Leute.NimmtFrauMit(w, x, true), k.Leute.WillFrauenexpedition(w), k.Leute.Kind(w, 1));
             _ = (k.Leute.KrankBis(w), k.Leute.KannKlettern(w), k.Zeit.Reise(w, everest, spaeter));
             _ = (k.Beziehungen.Vertrauen(w, x), k.Beziehungen.Sympathie(w, x), k.Beziehungen.Kennt(w, x), k.Beziehungen.Bekannte(w), k.Beziehungen.HatPartner(w), k.Beziehungen.Kinder(w), k.Beziehungen.WasSagtDieFamilie(w, everest, heute, spaeter), k.Beziehungen.Mentor(w));
             _ = (k.Planung.Bedeutung(w), k.Planung.Lebenstraum(w), k.Planung.Ziele(w), k.Planung.KaemeMit(w, x, everest, heute, spaeter));

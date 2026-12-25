@@ -1,0 +1,171 @@
+{
+ "stand": "WM-LEUTE, 25.12.2026. Was das Konzept in Tabellen sagt und noch in keiner Datei stand, dazu eigene Startwerte. Alles, was annahme heißt, steht nicht im Konzept und ist im Bericht als Frage genannt",
+ "start": {
+  "quelle": "P152, P161, P209",
+  "leute_im_konzept": 843,
+  "gewuerfelt_im_konzept": 620,
+  "alte_verteilung": 450,
+  "dazu": [
+   [["JAPANESE"], 35], [["BRITISH"], 15], [["FRENCH"], 12], [["ITALIAN"], 10], [["POLISH"], 24], [["CZECH", "SLOVAK"], 15], [["RUSSIAN", "KAZAKH", "GEORGIAN", "KYRGYZ"], 16],
+   [["INDIAN"], 18], [["CHINESE"], 7], [["SPANISH"], 5], [["SLOVENIAN"], 3], [["SOUTH_KOREAN"], 10]
+  ],
+  "nicht_in_der_alten_verteilung": ["SOUTH_KOREAN"]
+ },
+ "alter": {
+  "quelle": "Kapitel Wie viel Können jemand bekommt. Über 27 nach der Probe zu P204",
+  "gruppen": [[18, 19], [20, 23], [24, 26], [27, 60]],
+  "start": [5, 20, 20, 55],
+  "nachwuchs": [30, 50, 20, 0],
+  "ueber_27_im_schnitt_dazu": 8
+ },
+ "punkte": {
+  "_": "Anteile in Prozent je Altersgruppe",
+  "14": [17, 0, 0, 0], "20": [33, 25, 0, 0], "30": [50, 38, 43, 43], "40": [0, 25, 29, 28], "50": [0, 12, 14, 14], "65": [0, 0, 9, 9], "80": [0, 0, 5, 5], "100": [0, 0, 0, 1]
+ },
+ "frauen_anteil": { "1963": 0.05, "1970": 0.05, "1980": 0.10, "1990": 0.15, "2000": 0.15, "2010": 0.15, "2020": 0.20 },
+ "nachwuchs": {
+  "quelle": "P152, 37 bis 47 im Jahr bei 843 Leuten, zwölf davon fest verteilt",
+  "von": 37, "bis": 47,
+  "fest": [
+   [["JAPANESE"], 2], [["POLISH"], 2], [["BRITISH"], 1], [["CZECH", "SLOVAK"], 1], [["RUSSIAN", "KAZAKH", "GEORGIAN", "KYRGYZ"], 1], [["CHINESE"], 1], [["INDIAN"], 1], [["SOUTH_KOREAN"], 1]
+  ],
+  "im_wechsel": [["FRENCH", "ITALIAN"], ["SPANISH", "SLOVENIAN"]]
+ },
+ "organisatoren": {
+  "quelle": "P152, P155, P161",
+  "vereine_je_land": { "AMERICAN": 4, "GERMAN": 4, "JAPANESE": 5, "AUSTRIAN": 4, "SWISS": 3, "BRITISH": 3, "FRENCH": 3, "ITALIAN": 3, "CANADIAN": 2, "INDIAN": 1, "SPANISH": 1, "NEW_ZEALANDER": 1, "SOUTH_KOREAN": 1, "ARGENTINIAN": 1, "SLOVENIAN": 1 },
+  "berufe": ["DOCTOR", "LAWYER", "ENGINEER"],
+  "punkte": [30, 40, 50],
+  "annahme": "Gewürfelte Organisatoren haben 30, 40 oder 50 Punkte, gleich oft, mit dem Profil Expeditionsleitung"
+ },
+ "hall_of_fame": {
+  "quelle": "P295. Die Orte sind auf den nächsten Wohnort der Liste gelegt",
+  "orte": { "Tirol": "Innsbruck", "Aostatal": "SUB_EUROPE__ALPS__GRAIAN_ALPS", "Berner Oberland": "SUB_EUROPE__ALPS__BERNESE_ALPS", "Washington": "New York", "Oberstdorf": "SUB_EUROPE__ALPS__WETTERSTEIN_MOUNTAINS", "Chamonix": "SUB_EUROPE__ALPS__MONT_BLANC_MASSIF", "Brenta": "SUB_EUROPE__ALPS__BRENTA_DOLOMITES", "Wales": "SUB_EUROPE__ERYRI_SNOWDONIA__GLYDERAU", "Cambridge": "London", "Boston": "New York", "Vermont": "New York", "Kalifornien": "San Francisco" },
+  "schaeden": { "Erfrierungen an den Händen 1954": "ErfroreneFinger", "Erfrierungen an der Hand 1954": "ErfroreneFinger", "Alte Erfrierungen an den Zehen": "ErfroreneZehen" }
+ },
+ "verwandte": { "quelle": "P203, steht mit den Werten in beziehungen_1963.json" },
+ "passende_paare": {
+  "quelle": "P94, so wie in der Probe zu P204",
+  "passt": [["PATIENT", "PATIENT"], ["SOCIABLE", "SOCIABLE"], ["CAUTIOUS", "CAUTIOUS"], ["RECKLESS", "RECKLESS"], ["TEAM_PLAYER", "TEAM_PLAYER"], ["RESPONSIBLE", "RESPONSIBLE"], ["LOYAL", "LOYAL"], ["SELF_SACRIFICING", "TEAM_PLAYER"], ["INDEPENDENT", "EASYGOING"]],
+  "gegensatz": [["INDEPENDENT", "CONTROLLING"], ["CAUTIOUS", "RECKLESS"], ["TEAM_PLAYER", "SELFISH"], ["RESPONSIBLE", "IRRESPONSIBLE"], ["EMPATHETIC", "CALLOUS"], ["DISCIPLINED", "UNDISCIPLINED"], ["ADAPTABLE", "RIGID"], ["PATIENT", "IMPATIENT"], ["DECISIVE", "INDECISIVE"], ["SOCIABLE", "RESERVED"]]
+ },
+ "fahrweg_mal": 1.25,
+ "bloecke": {
+  "quelle": "P83 und P204",
+  "ost": ["RUSSIAN", "KAZAKH", "GEORGIAN", "KYRGYZ", "POLISH", "CZECH", "SLOVAK"], "ost_orte": ["Dresden", "SUB_EUROPE__ELBE_SANDSTONE_MOUNTAINS__SAXON_SWITZERLAND"], "ost_bis": 1989, "china_bis": 1979,
+  "annahme": "Ab 1980 lernen auch Leute aus China Fremde kennen, dann kommen dort wieder ausländische Expeditionen hin"
+ },
+ "lernen": {
+  "quelle": "P55 und P56",
+  "noetig": [45, 60, 80, 110, 155, 300, 600, 700, 850],
+  "talent": [0.72, 1, 1.22, 1.46, 1.72],
+  "hauptfeld": 1.18, "verwandt": 1.08,
+  "bremse_ab": 4, "bremse_je_punkt": 0.045,
+  "training_punkte_am_tag": 1.15, "daheim_hoechstens": { "Fels": 6, "Eis": 6 }, "eis_monate": [11, 12, 1, 2, 3],
+  "passung": [[-3, 0], [-2, 0.1], [-1, 0.6], [0.5, 0.82], [1.5, 1], [2.5, 0.72], [99, 0.32]]
+ },
+ "alltag": {
+  "annahme": "Andere trainieren nach Pauschale (P145). Trainingstage und Anteile stehen in den Proben zu P267 und P188, die Bergtage in bedeutung_des_kletterns.json. Bergtage, die nicht als Fahrt gerechnet werden, zählen als kleine Touren zuhause ohne Gefahr. Die Stunden je Bergtag sind so gewählt, dass die Jahre aus der Tabelle im Konzept ungefähr herauskommen",
+  "training_im_jahr": { "Hobby": 40, "SehrWichtig": 100, "Lebensinhalt": 110 },
+  "teile": { "Fels": 0.4, "Eis": 0.1, "Ausdauer": 0.25, "Kraft": 0.25 },
+  "stunden_je_bergtag": { "Fels": 0.9, "Eis": 0.6, "Ausdauer": 5, "Kraft": 3.6, "Orientierung": 1.5, "Risiko": 1.7, "Nerven": 1.7, "Ueberleben": 0.7 },
+  "punkte_je_stunde": { "Fels": 0.8, "Eis": 1.2, "Ausdauer": 0.3, "Kraft": 0.3, "Orientierung": 0.4, "Risiko": 0.4, "Nerven": 0.45, "Ueberleben": 1 },
+  "schwerer_als_koennen": { "Hobby": 0, "SehrWichtig": 0.8, "Lebensinhalt": 0.8 },
+  "hoechstens_schwer": { "Fels": 9.5, "Eis": 9.5, "Ausdauer": 7.5, "Kraft": 7, "Orientierung": 8, "Risiko": 8, "Nerven": 9, "Ueberleben": 7 }
+ },
+ "jugend": {
+  "quelle": "Probe zu P188, verfahren/spiel/jugend_probe.py",
+  "stunden_je_tag": [[0, 1.5], [11, 2.5], [15, 3.5]],
+  "fels_anteil": 0.85, "eis_anteil": 0.15, "eis_ab": 12, "eis_schwer_hoechstens": 5,
+  "ausdauer": { "stunden": 6, "schwer_ab": 3, "schwer_hoechstens": 6 }, "kraft": { "stunden": 4, "schwer_ab": 1, "schwer_hoechstens": 4 },
+  "orientierung_stunden": [0.5, 1.5], "risiko_mal": [0.2, 0.6], "nerven_mal": [0.3, 0.7], "naechte_je_tag": 0.2, "nacht_punkte": 1.5, "nacht_schwer": 3, "selbst_ab": 15,
+  "schwere_nach_alter": { "7": 2, "9": 3, "13": 4 },
+  "hoehe": 1, "fuehrung": 2
+ },
+ "kindheit": {
+  "quelle": "P81 und P188",
+  "geboren": "1945-01-01",
+  "startregionen": {
+   "Bayern": { "land": "GERMAN", "orte": { "Berchtesgaden": "SUB_EUROPE__ALPS__BERCHTESGADEN_ALPS", "Garmisch": "SUB_EUROPE__ALPS__WETTERSTEIN_MOUNTAINS", "München": "München", "Nürnberg": "SUB_EUROPE__FRANCONIAN_JURA__NORTHERN_FRANCONIAN_JURA" } },
+   "Österreich": { "land": "AUSTRIAN", "orte": { "Innsbruck": "Innsbruck", "Salzburg": "Salzburg", "Kufstein": "SUB_EUROPE__ALPS__KAISER_MOUNTAINS", "Wien": "Wien" } },
+   "Schweiz": { "land": "SWISS", "orte": { "Grindelwald": "SUB_EUROPE__ALPS__BERNESE_ALPS", "Zermatt": "SUB_EUROPE__ALPS__PENNINE_ALPS", "Zürich": "Zürich" } },
+   "Norditalien": { "land": "ITALIAN", "orte": { "Bozen": "Bozen", "Cortina": "SUB_EUROPE__ALPS__DOLOMITES", "Lecco": "Lecco", "Turin": "Turin" } },
+   "Französische Alpen": { "land": "FRENCH", "orte": { "Chamonix": "SUB_EUROPE__ALPS__MONT_BLANC_MASSIF", "Grenoble": "Grenoble" } },
+   "Rockies": { "land": "AMERICAN", "orte": { "Denver": "Denver" } },
+   "Kalifornien": { "land": "AMERICAN", "orte": { "Los Angeles": "Los Angeles", "San Francisco": "San Francisco", "Bishop": "SUB_NORTH_AMERICA__SIERRA_NEVADA__HIGH_SIERRA" } }
+  },
+  "ziele_im_text": {
+   "Jenner": ["the Jenner", "der Jenner"],
+   "Watzmann bis Hocheck": ["the Watzmann as far as the Hocheck", "der Watzmann bis zum Hocheck"],
+   "Fleischbank, Nordgrat": ["the north ridge of the Fleischbank", "der Nordgrat der Fleischbank"],
+   "Blaueis am Hochkalter": ["the Blaueis glacier on the Hochkalter", "das Blaueis am Hochkalter"],
+   "Großglockner, Nacht auf der Adlersruhe": ["the Großglockner, with a night at the Adlersruhe hut", "der Großglockner mit einer Nacht auf der Adlersruhe"],
+   "Oberreintal im Wetterstein": ["the Oberreintal in the Wetterstein", "das Oberreintal im Wetterstein"],
+   "Piz Palü, dann Piz Bernina Biancograt": ["Piz Palü and then Piz Bernina by the Biancograt", "erst der Piz Palü und dann der Piz Bernina über den Biancograt"],
+   "Stripsenkopf": ["the Stripsenkopf", "der Stripsenkopf"],
+   "Ellmauer Halt, Gamsängersteig": ["the Ellmauer Halt by the Gamsängersteig", "die Ellmauer Halt über den Gamsängersteig"],
+   "Totenkirchl, Führerweg": ["the Totenkirchl by the Führerweg", "das Totenkirchl über den Führerweg"],
+   "Großvenediger": ["the Großvenediger", "der Großvenediger"],
+   "Stripsenjochhaus": ["the Stripsenjoch hut", "das Stripsenjochhaus"],
+   "Männlichen": ["the Männlichen", "der Männlichen"],
+   "Schwarzhorn bei Grindelwald": ["the Schwarzhorn near Grindelwald", "das Schwarzhorn bei Grindelwald"],
+   "Kreuzberge im Alpstein": ["the Kreuzberge in the Alpstein", "die Kreuzberge im Alpstein"],
+   "Aletschgletscher": ["the Aletsch glacier", "der Aletschgletscher"],
+   "Mönch, Bahn aufs Jungfraujoch": ["the Mönch, taking the train up to the Jungfraujoch", "der Mönch, mit der Bahn bis aufs Jungfraujoch"],
+   "Kleine Scheidegg": ["Kleine Scheidegg below the Eiger", "die Kleine Scheidegg unter dem Eiger"],
+   "Mönch, dann Eiger Mittellegigrat": ["the Mönch and then the Eiger by the Mittellegi ridge", "erst der Mönch und dann der Eiger über den Mittellegigrat"],
+   "Seceda": ["the Seceda", "die Seceda"],
+   "Sass Rigais": ["the Sass Rigais", "der Sass Rigais"],
+   "Große Zinne, Normalweg": ["the normal route on the Cima Grande", "die Große Zinne auf dem Normalweg"],
+   "Marmolada, Nordseite": ["the north side of the Marmolada", "die Nordseite der Marmolada"],
+   "Gran Paradiso": ["Gran Paradiso", "der Gran Paradiso"],
+   "Drei-Zinnen-Hütte": ["the Tre Cime hut", "die Drei-Zinnen-Hütte"],
+   "Monte Cevedale, dann Ortler Hintergrat": ["Monte Cevedale and then the Ortler by the Hintergrat", "erst der Monte Cevedale und dann der Ortler über den Hintergrat"],
+   "Brévent": ["Le Brévent", "der Brévent"],
+   "Mont Buet": ["Mont Buet", "der Mont Buet"],
+   "Aiguille de l'Index, Südostgrat": ["the southeast ridge of the Aiguille de l'Index", "der Südostgrat der Aiguille de l'Index"],
+   "Aiguille du Tour": ["the Aiguille du Tour", "die Aiguille du Tour"],
+   "Mont Blanc du Tacul, Seilbahn Aiguille du Midi": ["Mont Blanc du Tacul, taking the cable car to the Aiguille du Midi", "der Mont Blanc du Tacul, mit der Seilbahn bis zur Aiguille du Midi"],
+   "Montenvers": ["Montenvers", "Montenvers"],
+   "Aiguille du Tour, dann Mont Blanc Brenvasporn": ["the Aiguille du Tour and then Mont Blanc by the Brenva Spur", "erst die Aiguille du Tour und dann der Mont Blanc über den Brenvasporn"],
+   "Green Mountain bei Boulder": ["Green Mountain near Boulder", "der Green Mountain bei Boulder"],
+   "Hallett Peak": ["Hallett Peak", "der Hallett Peak"],
+   "Dritter Flatiron, Ostwand": ["the east face of the Third Flatiron", "die Ostwand des dritten Flatiron"],
+   "Andrews Glacier": ["Andrews Glacier", "der Andrews Glacier"],
+   "Longs Peak, Keyhole Route": ["Longs Peak by the Keyhole Route", "der Longs Peak über die Keyhole Route"],
+   "Unter der Ostwand des Longs Peak": ["the camp below the east face of Longs Peak", "der Platz unter der Ostwand des Longs Peak"],
+   "Grand Teton, Nordgrat": ["the north ridge of the Grand Teton", "der Nordgrat des Grand Teton"],
+   "Lembert Dome": ["Lembert Dome", "der Lembert Dome"],
+   "Half Dome, Drahtseile": ["Half Dome by the cables", "der Half Dome über die Drahtseile"],
+   "Tahquitz, The Trough": ["The Trough on Tahquitz", "The Trough am Tahquitz"],
+   "Riss am Tahquitz mit Haken; Palisade Glacier": ["the Palisade Glacier", "der Palisade Glacier"],
+   "Mount Whitney": ["Mount Whitney", "der Mount Whitney"],
+   "Camp 4 im Yosemite": ["Camp 4 in Yosemite", "Camp 4 im Yosemite"],
+   "Half Dome, Nordwestwand": ["the northwest face of Half Dome", "die Nordwestwand des Half Dome"],
+   "Royal Arches im Yosemite": ["the Royal Arches in Yosemite", "die Royal Arches im Yosemite"]
+  },
+  "freie_tage_im_monat": 19,
+  "mentor_1_punkte": 30,
+  "beziehung": { "mentor_1": [72, 70], "mentor_2": [60, 63], "klettergarten": 4 },
+  "gefahr_je_20_tage": { "leicht": [0.02, 0.001], "passend": [0.04, 0.003], "schwer": [0.09, 0.01] }, "allein_mal": [1.3, 2], "verletzt_kostet": 0.25,
+  "pruefung": { "chance_je_versuch": 0.5, "versuche": 5, "verletzt_je_sturz": 0.03 },
+  "kleine_punkte": 6,
+  "erste_neue_route": { "fragen_am": "1963-04-10", "los_ab": "1963-07-01", "umkreis_km": 250 },
+  "annahme": "Eigene Touren von 15 bis 17 werden hier als Pauschale gerechnet, solange sie niemand wirklich spielt. Die Gefahr dabei, je 20 Tourentage verletzt oder tot, ist ein Startwert. Die Prüfung mit 16 ist eine Stelle einen Punkt über dem Können, die Chance je Versuch kommt aus der Tabelle bei P71"
+ },
+ "form": {
+  "quelle": "P62",
+  "je_monat": { "Fels": 0.11, "Eis": 0.08, "Ausdauer": 0.5, "Kraft": 0.25 },
+  "hoechstens": { "Fels": 1, "Eis": 1, "Ausdauer": 2, "Kraft": 1.5 },
+  "zurueck_mal": 3, "tour_haelt_tage": 30, "trainingstage_im_monat_fuer_zwei": 3.5
+ },
+ "gesundheit": {
+  "im_krankenhaus_gewesen": true, "schlaganfall_am_berg_tot": 0.5, "lager_hoehe_mal": 0.6,
+  "annahme": "Wer verletzt nach Hause kommt, geht immer so lange ins Krankenhaus wie nötig. Ein neuer Schlaganfall am Berg endet in der Hälfte der Fälle tödlich, wie ein schweres Hirnödem an einem Tag. Für ferne Fahrten zählt als Höhe am Tag 60 % der Berghöhe und einmal der höchste Punkt",
+  "trauert_ab_sympathie": 60, "eng_ab": 68, "erholt_am_tag": 1.6
+ },
+ "umziehen": {
+  "annahme": "Bis WM0.3 fertig ist, kostet die Fahrt wie in der Probe zu P205, Bahn 8 M je 100 km, Flug über See 100 M und dazu 15 M je 100 km, ab 6.000 km 9 M",
+  "bahn_je_100_km": 8, "flug_fest": 100, "flug_je_100_km": 15, "flug_ab_6000_je_100_km": 9
+ }
+}

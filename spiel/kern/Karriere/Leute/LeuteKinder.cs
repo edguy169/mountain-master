@@ -1,0 +1,125 @@
+using System.Text.Json;
+using System.Text.Json.Nodes;
+
+namespace MountainMaster.Kern.Karriere.Leute;
+
+/// <summary>Kinder, die selbst klettern (P197), und wie man ihnen das Klettern beibringt (P200). Dass es sie gibt, sagt Thema 3.</summary>
+public sealed partial class Leutethema
+{
+    /// <summary>Ein Kind des Spielers. Talent und Charakter stehen von Geburt an fest, nur sieht man sie nicht. Bei den anderen reicht ein Wurf mit 18.</summary>
+    private sealed class Kindstand
+    {
+        public int Eltern, Nummer, Geboren, Stufen, Weitere, Gezwungen; public double Sympathie = 75; public bool Tochter;
+        public Talentstufe Talent; public Schwerpunkt Feld; public List<byte> Eigenschaften = new();
+    }
+    private readonly List<Kindstand> _kinder = new();
+
+    private JsonElement Klettern => K.Regeln.Daten["kinder_klettern"];
+    private JsonElement Kletterkind => K.Regeln.Daten["familie_npc"].GetProperty("kind_klettert");
+
+    private void VerbindeKinder()
+    {
+        Auf<KindGeboren>(m => MerkeKind(m.Elternteil, m.Nummer, m.Tag));
+        Faellig("leute/kind", v => Wird18(v.Wer, (int)v.Zahl));
+    }
+
+    public void MerkeKind(int elternteil, int nummer, DateOnly geboren)
+    {
+        var tag = geboren.AddYears(18);
+        if (tag < K.Heute || K.Bestand.Finde(elternteil) is null || _kinder.Any(k => k.Eltern == elternteil && k.Nummer == nummer)) return;
+        Merke(tag, "leute/kind", elternteil, nummer, "", true);
+        if (elternteil != K.Spieler) return;
+        var a = K.Kern.Anlage; var k = Wer(elternteil); string region = Startregeln.TalentRegion(k.Land, k.Namensliste);
+        var kind = new Kindstand { Eltern = elternteil, Nummer = nummer, Geboren = geboren.DayNumber, Tochter = Wuerfel.Random() < .5, Talent = Wuerfel.Choices(Enum.GetValues<Talentstufe>(), new double[] { 40, 30, 20, 9, 1 })[0], Feld = Kindfeld(k, region) };
+        kind.Eigenschaften = a.Eigenschaften.Wuerfle(Wuerfel, region, kind.Feld);
+        _kinder.Add(kind);
+    }
+
+    private Schwerpunkt Kindfeld(Kletterer eltern, string region) => Wuerfel.Random() < Kletterkind.GetProperty("schwerpunkt_wie_eltern").GetDouble() ? eltern.Schwerpunkt : K.Kern.Anlage.Eigenschaften.WuerfleSchwerpunkt(Wuerfel, region);
+
+    // ---- Beibringen (P200) ----------------------------------------------------------------------------------------------------------------------------------
+
+    private Kindstand? Findekind(int elternteil, int nummer) => _kinder.Find(k => k.Eltern == elternteil && k.Nummer == nummer);
+    private int[] Stufen => Klettern.GetProperty("stufen").EnumerateArray().Select(s => s.GetProperty("ab").GetInt32()).ToArray();
+    private int Alter(Kindstand k) { var g = DateOnly.FromDayNumber(k.Geboren); return K.Heute.Year - g.Year - (K.Heute.DayOfYear < g.DayOfYear ? 1 : 0); }
+    private bool Hat(Kindstand k, string name) => K.Regeln.Daten["kuerzel"].GetProperty("eigenschaften").TryGetProperty(name.ToLowerInvariant(), out var e) && K.Kern.Eigenschaften.Finde(e.GetProperty("kuerzel").GetString()!) is { } x && k.Eigenschaften.Contains(x.Nr);
+    private int Zahl(Kindstand k, JsonElement liste) => liste.EnumerateArray().Count(x => Hat(k, x.GetString()!));
+
+    /// <summary>So viel bringt jede gemeinsame Stufe dafür, dass es mit 18 selbst klettert.</summary>
+    private double JeStufe(Kindstand k)
+    {
+        var c = Klettern.GetProperty("chance_mit_18");
+        if (Zahl(k, c.GetProperty("nie")) > 0) return 0;
+        if (Hat(k, "Abenteuerlustig")) return c.GetProperty("je_stufe_abenteuerlustig").GetDouble();
+        return c.GetProperty("je_stufe").GetDouble() + c.GetProperty("je_stufe_bonus").GetDouble() * Math.Min(c.GetProperty("bonus_hoechstens").GetInt32(), Zahl(k, c.GetProperty("bonus"))) + (Zahl(k, c.GetProperty("abzug")) > 0 ? c.GetProperty("je_stufe_abzug").GetDouble() : 0);
+    }
+
+    /// <summary>ANNAHME: Ein ängstliches Kind will nie, sonst hat es in jedem Monat einen eigenen Kopf, je weniger ihm das Klettern liegt, desto öfter keine Lust.</summary>
+    private bool Will(Kindstand k) => JeStufe(k) is var s and > 0 && Fest("kind", k.Eltern * 40 + k.Nummer, new DateOnly(K.Heute.Year, K.Heute.Month, 1)) >= (s >= .1 ? .1 : .35);
+
+    public Kindauskunft? Kind(int elternteil, int nummer) =>
+        Findekind(elternteil, nummer) is { } k ? new(nummer, Alter(k), k.Stufen, k.Weitere, k.Stufen + k.Weitere > 0 && JeStufe(k) >= .1, Will(k), k.Stufen < Stufen.Length ? Stufen[k.Stufen] : 0) : null;
+
+    public bool KindMitnehmen(int elternteil, int nummer, bool gezwungen = false)
+    {
+        if (Findekind(elternteil, nummer) is not { } k) return false;
+        var ab = Stufen; int alter = Alter(k);
+        if (alter < ab[0] || alter >= 18 || !Will(k) && !gezwungen) return false;
+        if (!Will(k)) { k.Gezwungen++; k.Sympathie += Klettern.GetProperty("gezwungen_sympathie").GetDouble(); }
+        if (k.Stufen < ab.Length && alter >= ab[k.Stufen]) k.Stufen++; else k.Weitere++;
+        return true;
+    }
+
+    // ---- Mit 18 (P197) ------------------------------------------------------------------------------------------------------------------------------------------
+
+    private void Wird18(int elternteil, int nummer)
+    {
+        var kind = Findekind(elternteil, nummer);
+        if (kind is not null) _kinder.Remove(kind);
+        double chance = Kletterkind.GetProperty("chance_mit_18").GetDouble();
+        if (kind is not null)
+        {
+            var c = Klettern.GetProperty("chance_mit_18");
+            chance = JeStufe(kind) == 0 ? 0 : kind.Stufen == 0 ? c.GetProperty("nie_mitgenommen").GetDouble() : JeStufe(kind) * kind.Stufen + c.GetProperty("gezwungen_je_tour").GetDouble() * kind.Gezwungen;
+        }
+        // Mit niedrigem Talent klettert es höchstens als Hobby und wird keine feste Figur
+        if (Wuerfel.Random() >= chance || kind is { Talent: Talentstufe.Niedrig }) return;
+        var e = Wer(elternteil);
+        if (!Startregeln.Aufnahme(e.Land, K.Heute.Year)) return;
+        string region = Startregeln.TalentRegion(e.Land, e.Namensliste), ort = K.Kern.Anlage.Namen.GibtOrt(e.Land, e.Heimat) ? e.Heimat : K.Kern.Anlage.Namen.Orte(e.Land).First();
+        byte[]? werte = null;
+        if (kind is { Stufen: > 0 })
+        {
+            string art = kind.Stufen < 3 ? "wenig" : kind.Stufen >= Stufen.Length && kind.Weitere >= 15 ? "alles" : "normal";
+            werte = new Jugend(K.Regeln.Daten["kindheit"], R).Beispiel(art, kind.Talent, kind.Feld);
+        }
+        var k = Wuerfle(Wuerfel, e.Land, true, new Vorgabe(18, Ort: ort, Nachname: e.Nachname.Length > 0 ? e.Nachname : null, Liste: e.Namensliste, Feld: kind?.Feld ?? Kindfeld(e, region), Talent: kind?.Talent, Werte: werte, Frau: kind?.Tochter));
+        if (kind is not null) k.Eigenschaften = kind.Eigenschaften;
+        k.Heimat = e.Heimat;
+        Nimm(k, new Person { Eltern = elternteil });
+        Ersetzt(e.Land);
+        // Freunde der Eltern sind von Anfang an Bekannte
+        if (K.Bestand.Lebt(elternteil))
+        {
+            foreach (int f in K.Beziehungen.Bekannte(elternteil).Where(f => f != k.Nummer && K.Beziehungen.Sympathie(elternteil, f) >= R.TrauertAb).Take(R.BekannteHoechstens)) Kennen(k.Nummer, f, R.Bekannte.V, R.Bekannte.S);
+            double um = R.Paarpunkte(k, e, Verwandte.GetProperty("passendes_paar").GetDouble(), Verwandte.GetProperty("gegensatz").GetDouble()); var w = Verwandte.GetProperty("beziehung").GetProperty("Eltern und Kind");
+            Kennen(k.Nummer, elternteil, w[0].GetDouble() + um, (kind?.Sympathie ?? w[1].GetDouble()) + um);
+        }
+        ErsteKontakte(k);
+        Melde(new KindKlettert(k.Nummer, elternteil));
+    }
+
+    private void SchreibeKinder(JsonObject teil)
+    {
+        if (_kinder.Count > 0) teil["kinder"] = new JsonArray(_kinder.Select(k => (JsonNode?)new JsonArray(k.Eltern, k.Nummer, k.Geboren, k.Stufen, k.Weitere, k.Gezwungen, k.Sympathie, k.Tochter ? 1 : 0, (int)k.Talent, (int)k.Feld,
+            new JsonArray(k.Eigenschaften.Select(e => (JsonNode?)K.Kern.Eigenschaften[e].Code).ToArray()))).ToArray());
+    }
+    private void LiesKinder(JsonObject teil)
+    {
+        foreach (var n in teil["kinder"]?.AsArray() ?? new JsonArray())
+        {
+            int Z(int i) => n![i]!.GetValue<int>();
+            _kinder.Add(new Kindstand { Eltern = Z(0), Nummer = Z(1), Geboren = Z(2), Stufen = Z(3), Weitere = Z(4), Gezwungen = Z(5), Sympathie = n![6]!.GetValue<double>(), Tochter = Z(7) != 0, Talent = (Talentstufe)Z(8), Feld = (Schwerpunkt)Z(9), Eigenschaften = n[10]!.AsArray().Select(e => K.Kern.Eigenschaften.Finde(e!.GetValue<string>())!.Nr).ToList() });
+        }
+    }
+}
