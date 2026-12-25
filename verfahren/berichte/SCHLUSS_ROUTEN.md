@@ -4,8 +4,8 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 
 | | Karte | Zacken vorher | danach | Felder mit berichtigten Haken | Pendel neu | Routen mit neuer Lage | prüfen, widerspruch |
 |---|---|---|---|---|---|---|---|
-| [x] | massiv_130_damaraland_spitzkoppe | 4 | 0 | 19 | 0 | 0 | ja, ja |
-| [x] | massiv_104_rakaposhi_haramosh | 14 | 0 | 23 | 0 | 1 | ja, ja |
+| [x] | massiv_130_damaraland_spitzkoppe | 2 | 0 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_104_rakaposhi_haramosh | 14 | 0 | 0 | 0 | 1 | ja, ja |
 
 ## Behalten wie vorher oder nachzusehen
 

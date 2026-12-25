@@ -153,6 +153,11 @@ class Karte(RN.Karte):
         q=copy.deepcopy(q);RN.nummern(q['wegpunkte']);RN.nummern(r['wegpunkte']);P=s.verlauf(D,q);wn=q.get('_wpn') or q['wegpunkte'];wx=q['_wp'];W={w['_nm']:n for n,w in enumerate(r['wegpunkte'])};al={}
         if basis is None:al={w['_nm']:(w['lat'],w['lon'],w['z']) for w in r['wegpunkte']}
         elif len(alt)==len(q['wegpunkte']):al={w['_nm']:a for w,a in zip(q['wegpunkte'],alt)}
+        else:      # Punkte kamen dazu oder fielen weg: was noch an derselben Stelle liegt, ist unverändert
+            i=0
+            for w in q['wegpunkte']:
+                g=next((x for x in range(i,len(alt)) if m((w['lat'],w['lon']),alt[x])<5),None)
+                if g is not None:al[w['_nm']]=alt[g];i=g+1
         bew=[n for n,w in enumerate(wn) if w['_nm'] not in al or m((w['lat'],w['lon']),al[w['_nm']])>20 or abs((w['z'] or 0)-(al[w['_nm']][2] or 0))>30]
         if not bew:return None
         dab={x['_nm'] for x in wn};bq=[w['_nm'] for w in q['wegpunkte'] if w['_nm'] in al and m((w['lat'],w['lon']),al[w['_nm']])>20]
@@ -182,10 +187,13 @@ class Karte(RN.Karte):
             if ga<0 or gb<ga or pe_<=pa or any(ga<=g<gb for g in PE.spruenge(r)):melde.append('%s: neue Lage passt nicht in die Linie, bleibt'%r['name']);return None
             st=[o for o in P[pa:pe_+1] if s.feld(o)>=0];Z.append((i,j,np.array([o['p'] for o in st]),[int(s.feld(o)) for o in st],ga,gb,*art))
         X={w['_nm']:(x,y,w) for w,(x,y) in zip(wn,wx)};wp=[dict(w,x=round(X[w['_nm']][0],1),y=round(X[w['_nm']][1],1),z=X[w['_nm']][2]['z'],lat=X[w['_nm']][2]['lat'],lon=X[w['_nm']][2]['lon']) if w['_nm'] in {wn[b]['_nm'] for b in bew} else w for w in r['wegpunkte']]
-        vorher=json.loads(json.dumps({a:b for a,b in r.items() if not a.startswith('_')}));kette=s.zusammen(r,L,Z)
+        for n_,w in enumerate(wn):      # neuer Punkt, den die Karte noch nicht kennt: hinter seinen Vorgänger
+            if w['_nm'] in W or w.get('zwischen'):continue
+            vo=next((x['_nm'] for x in reversed(wn[:n_]) if any(y['_nm']==x['_nm'] for y in wp)),None);i=next((k for k,y in enumerate(wp) if y['_nm']==vo),-1)+1;wp.insert(i,dict(name=w['name'],x=round(X[w['_nm']][0],1),y=round(X[w['_nm']][1],1),z=w['z'],lat=w['lat'],lon=w['lon'],genau=w.get('genau'),_nm=w['_nm']))
+        vorher=json.loads(json.dumps({a:b for a,b in r.items() if not a.startswith('_')}));kette=s.zusammen(r,L,Z);v=RN.verschoben(vorher,dict(linie=kette[2],wegpunkte=wp),spitzen(vorher))
+        if v:melde.append('%s: neue Lage nicht eingebaut, die Linie läge bei %s über 100 m neben der alten, obwohl sich dort keine Lage ändert, bleibt'%(r['name'],v[:2]));return False
         if not s.aendern(r,kette,melde):return False
-        r['wegpunkte']=wp;v=RN.verschoben(vorher,r,spitzen(vorher))
-        if v:melde.append('%s: liegt jetzt bei %s über 100 m neben der alten Linie, dort ändert sich keine Lage (nachsehen)'%(r['name'],v[:2]))
+        r['wegpunkte']=wp
         return True
     # ---------- einsetzen ----------
     def zusammen(s,r,L,Z):

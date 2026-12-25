@@ -662,7 +662,7 @@ def verschoben(alt,e,zack=()):
     if any(k not in namen for k in W0):return []      # ein Punkt fiel weg: die Linie ist mit Absicht anders
     for q in np.flatnonzero(cKDTree(b0).query(b1)[0]>100):
         k=int(np.searchsorted(st,q))
-        if any(be[m] for m in (k-1,k) if 0<=m<len(W)) or any(math.dist(b1[q],z)<250 for z in zack):continue
+        if any(be[m] for m in (k-1,k) if 0<=m<len(W)) or any(be[m] and (math.dist(b1[q],W[m][:2])<600 or (W[m][2] in W0 and math.dist(b1[q],W0[W[m][2]])<600)) for m in range(len(W))) or any(math.dist(b1[q],z)<250 for z in zack):continue
         aus.append(b1[q].round().astype(int).tolist())
     return aus
 def geaendert(J,basis):
