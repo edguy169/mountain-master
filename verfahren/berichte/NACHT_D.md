@@ -19,6 +19,7 @@ Begonnen am 24.12.2026 um 22:35 Uhr. Eine Zeile je fertiger Karte, laufend ergä
 | 298.1 | massiv_243_admiralty_mountains | 24846 | 3, dazu 2 | 6.4 | ja, ja, 35 von 35 | 0 | Landschaft alpen statt Vulkan, Gestein Schiefer brüchig (Recherche: umgewandeltes Sedimentgestein). Ring mit kern_m 3500. Linie vom Programm gelegt. |
 | 294.1 | massiv_239_queen_alexandra_range_mount_elizabeth | 14976 | 3, dazu 0 | 5.1 | ja, ja, 35 von 36 | 0 | Höhen REMA, Farben gemalt, weil es kein Satellitenbild gibt. Laut Recherche unbestiegen, die Linie über die Nordseite ist ein Vorschlag. Sandstein brüchig |
 | 208.1 | massiv_169_sentinel_range | 182667 | 54, dazu 14 | 42.3 | ja, ja, 36 von 36 | 0, prüfen 1 (Westsporn Craddock 330 statt 270 Grad) | Quarzit laut Recherche. Grenze als Ring um die Routen. Linien vom Programm gelegt. Craddock auf die Spitze mit 4368 m gesetzt (Liste stimmt, Recherche lag auf Nachbargipfel 4403). Ostenso mit gemessener Höhe 4058 m statt 4180 m. Landeplatz Flowers Hills an den Ostrand gesetzt.. Zweimal gebaut, weil am Vinson das Satellitenbild fehlte und dort falscher Fels stand |
+| 269.1 | massiv_218_antarctic_peninsula | 77739 | 12, dazu 4 | 20 | ja, ja, 35 von 35 | 0 | Löcher in REMA nordöstlich des Français mit grat_nachformen aufgefüllt (178 Zeilen). Gipfelhöhen aus REMA (2808 und 1513 m). Landschaft alpen statt Vulkan, Granit mittelfest. baumgrenze -500 und gras_bis -100, damit am Ufer kein Wald und Gras steht. Grenze als Ring, 400 km². Linien vom Programm gelegt. Zweimal gebaut, weil das Meer zuerst als Eis galt |
 <!--KARTEN-->
 
 ## Alte Karten berichtigt
@@ -52,4 +53,5 @@ Begonnen am 24.12.2026 um 22:35 Uhr. Eine Zeile je fertiger Karte, laufend ergä
 - **213.1.** offen_punkte sind nach dem letzten Bau in die Konfig geschrieben, die Karte selbst ist danach nicht neu gebaut. Vorschlag: reicht, wenn fertig.py die Konfig liest, sonst vorher karte.py 213.1 ab routen.
 - **293.1.** Der Eintrag Erstbesteigung durch Wissenschaftler hat in der Recherche keine Wegpunkte und ist deshalb keine Route der Karte, gebaut ist nur der Vorschlag über die Nordosthänge samt leichtestem Weg und Abstieg. Vorschlag: so lassen. Die Grenze hat im Osten eine gerade Kante über das Eis (Rand des Rings), 90 statt 113 km². Vorschlag: so lassen.
 - **208.1.** Ostenso: REMA misst 4058 m, Liste 4180 m. Vorschlag: 4058 m nehmen, Eintrag steht in liste.json, später im Netz nachsehen.
+- **269.1.** Sollen die Höhen der Liste (2760 und 1600 m) oder die gemessenen gelten? Vorschlag: die gemessenen
 <!--FRAGEN-->
