@@ -57,6 +57,9 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 | [x] | massiv_41_silvretta | 0 | 0 | 0 | 0 | 0 | unverändert |
 | [x] | massiv_47_saechsische_schweiz | 0 | 0 | 0 | 0 | 0 | unverändert |
 | [x] | massiv_48_fraenkische_schweiz | 0 | 0 | 0 | 0 | 0 | unverändert |
+| [x] | massiv_168_panmah_muztagh | 0 | 0 | 0 | 0 | 0 | unverändert |
+| [x] | massiv_182_hispar_muztagh_kunyang_chhish | 1 | 0 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_197_academy_of_sciences_range | 7 | 0 | 0 | 0 | 0 | ja, ja |
 
 ## Behalten wie vorher oder nachzusehen
 
@@ -104,3 +107,6 @@ Fertig, 145 Karten, siehe `SCHLUSS_ROUTEN_WELT.md`.
 - massiv_29_bernina_bergell, Jumar Iscariota: Pendel Pendel nicht eingesetzt, kein Platz auf rund 2850 m
 - massiv_27_ortler_adamello_brenta, Maestri-Claus, Nordwand: schwerste Stelle wäre (5, 0) statt (6, 0), bleibt
 - massiv_32_alpstein, III. Kreuzberg Schmales Südrippli: III. Kreuzberg Sandührliweg verlöre die schwerste Stelle, bleibt
+- massiv_168_panmah_muztagh, Südwestsporn, Westgrat und Westgipfel (Erstbesteigung 1977): Pendel Pendel nicht eingesetzt, kein Platz auf rund 7200 m
+- massiv_168_panmah_muztagh, Südpfeiler und Gipfelwand (Huber, Stöcker, Wolf 2001): Pendel Pendel nicht eingesetzt, kein Platz auf rund 7180 m
+- massiv_182_hispar_muztagh_kunyang_chhish, Südwand und Südgrat (Polen 1971, Erstbesteigung): Pendel Pendel nicht eingesetzt, kein Platz auf rund 7300 m
