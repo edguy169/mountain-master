@@ -322,7 +322,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 26.1 Alpstein, 189 km²
 - [x] 28.1 Vercors und Chartreuse, Grand Veymont, 157 km²
 - [x] 29.1 Vercors und Chartreuse, Dent de Crolles, 113 km²
-- [ ] 32.1 Grigna und Resegone, 255 km²
+- [x] 32.1 Grigna und Resegone, 255 km²
 
 Japan und Huangshan macht seit 00:45 Uhr Liste P (E-Chat), diese Karten hier nicht mehr bauen.
 
