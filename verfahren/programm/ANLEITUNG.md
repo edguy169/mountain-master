@@ -144,6 +144,8 @@ Eine Datei in `quellen/` mit `NAME`, `LIZENZ` und `hoehen(B,epsg,ziel,form,res,d
 - Bei `rechnen` werden Berge, an denen viele Routen eng nebeneinander liegen, besser von Hand gesetzt. Danach immer das Bild ansehen.
 - **Immer bewölkte Berge** (Tropen, Neuguinea, Westküsten): `"bild_klar": 40` in der Konfig sucht selbst die 40 Aufnahmen, auf denen der Berg am freiesten ist, und nimmt je Bildpunkt nur klare Stellen. Am Gletscher gilt eine der dunkelsten, so macht Neuschnee ihn nicht größer. Dauert ein bis drei Minuten. Danach `bild.npy` und `eis.npy` löschen und `ab laden`.
 - Vulkane der Tropen: `vulkan.eis_heute` schneidet das Gletscherarchiv auf das heutige Eis zu. Seit dem 24.12.2026 um 23 Uhr zählen auch graue, schmutzige Zungen (`{"hell": 0.42, "zunge": [0.145, 0.84]}`), vorher fehlten bis zu ein Viertel der Fläche. Das Ergebnis immer mit dem Satellitenbild vergleichen.
+- Grönland am Inlandeis: Das Gletscherarchiv kennt dort fast kein Eis. `eis_antarktis: true` nimmt das Eis aus dem Satellitenbild.
+- `grenze_ring` mit `weit_m` über 3500 wächst über das Höhengitter hinaus, dann fehlen Randfelder.
 - Fertige Nachbarn legen Grenze, Netz und Höhen am Rand fest. Das neue Stück passt sich an, der Nachbar bleibt unverändert.
 - Wald endet 100 m über der Baumgrenze, Wiese bei `gras_bis` (sonst 400 m darüber). Im Himalaya und Karakorum reicht die Wiese höher, dort `gras_bis` rund 800 m über der Baumgrenze setzen.
 - Flacher Gletscher (unter 18 Grad) mitten in einem Felsabschnitt ab Fels 3 bleibt Gehgelände, als eigener Abschnitt „Flacher Gletscher dazwischen“.

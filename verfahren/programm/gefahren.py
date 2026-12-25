@@ -92,7 +92,7 @@ def rechnen(nr):
     if K.get('spalten_bild') and os.path.exists(A+'bild.npy'):      # G9: auf breiten, flachen und schnellen Gletschern dehnt sich das Eis stark, ohne dass überall Spalten offen sind. Wo es flach ist und das Satellitenbild glatt, eine Stufe weniger
         import cv2
         b=np.load(A+'bild.npy').mean(2)[:H10,:W10];b=np.pad(b,((0,H10-b.shape[0]),(0,W10-b.shape[1])),mode='edge').astype('f4');hp=b-cv2.GaussianBlur(b,(0,0),2.5);un=np.sqrt(cv2.GaussianBlur(hp*hp,(0,0),6))/np.maximum(cv2.GaussianBlur(b,(0,0),6),.05);zs=cv2.GaussianBlur(z10,(0,0),12);gy,gx=np.gradient(zs,Z);fl=(np.hypot(gx,gy)<math.tan(math.radians(K.get('spalten_flach',8))))&e10
-        grenze=float(np.percentile(un[fl][::7],K.get('spalten_glatt',60)));m=fl&(un<grenze)&(out['spalten']>1);out['spalten'][m]-=1;print('Spalten am Bild zurückgenommen km²',round(float(m.sum())*Z*Z/1e6,1),flush=True);del b,hp,un,zs,gx,gy
+        grenze=float(np.percentile(un[fl][::7],K.get('spalten_glatt',60))) if fl.any() else 0.;m=fl&(un<grenze)&(out['spalten']>1);out['spalten'][m]-=1;print('Spalten am Bild zurückgenommen km²',round(float(m.sum())*Z*Z/1e6,1),flush=True);del b,hp,un,zs,gx,gy
     O.update(out);O['wind']=np.array(wi,'f4');print('Spalten km² je Stufe',[round(float((out['spalten']==i).sum())*Z*Z/1e6,1) for i in (1,2,3)],'Randkluft km',round(float(out['randkluft'].sum())*Z/1e3),'gemessen',round(float((out['spalten_quelle']==1).sum())/max(1,int(e10.sum()))*100),'%',flush=True)
     print('Wechten km Grat je Stufe',[round(float((out['wechte']==i).sum())*Z*Z/60/1e4,1) for i in (1,2,3)],'Hauptwind aus',round(float(wi[0])),'Grad',flush=True)
     # was unter mittleren und großen Wechten liegt: Abbruch fällt auf die Seite, zu der sie überhängt
