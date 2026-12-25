@@ -1,0 +1,1534 @@
+{
+ "stand": "gerechnet von lagen.py rechnen",
+ "routen": {
+  "MM_NEU_CERRO_CATEDRAL_PRINCIPAL_NORMAL_1943": [
+   {
+    "name": "Einstieg Nordwand Principal",
+    "lat": -41.203437,
+    "lon": -71.504413,
+    "z": 2320,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Stand über dem Handriss",
+    "lat": -41.203617,
+    "lon": -71.50442,
+    "z": 2340,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Schulterriss-Stand",
+    "lat": -41.203704,
+    "lon": -71.504543,
+    "z": 2362,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kaminausstieg",
+    "lat": -41.203792,
+    "lon": -71.504665,
+    "z": 2385,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Fuß der Gipfelplatte",
+    "lat": -41.203972,
+    "lon": -71.504672,
+    "z": 2397,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Torre Principal",
+    "lat": -41.204241,
+    "lon": -71.504682,
+    "z": 2409,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_PRINCIPAL_CLEMENSO": [
+   {
+    "name": "Einstieg Ostwand",
+    "lat": -41.20455,
+    "lon": -71.502905,
+    "z": 2260,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Erstes Band",
+    "lat": -41.204453,
+    "lon": -71.503259,
+    "z": 2290,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Zweites Band",
+    "lat": -41.204447,
+    "lon": -71.503498,
+    "z": 2315,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Höhle mit Dreiecksform",
+    "lat": -41.20453,
+    "lon": -71.503859,
+    "z": 2350,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Fuß des Gipfelblocks",
+    "lat": -41.204339,
+    "lon": -71.504328,
+    "z": 2388,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Torre Principal",
+    "lat": -41.204241,
+    "lon": -71.504682,
+    "z": 2409,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_PRINCIPAL_SINIESTRO_TOTAL": [
+   {
+    "name": "Einstieg Westwand unter der Rampe",
+    "lat": -41.204827,
+    "lon": -71.506732,
+    "z": 2240,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Band nach der Plattenrampe",
+    "lat": -41.204653,
+    "lon": -71.506487,
+    "z": 2270,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Pendelstelle",
+    "lat": -41.204655,
+    "lon": -71.506368,
+    "z": 2292,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Großes schräges Band",
+    "lat": -41.204568,
+    "lon": -71.506245,
+    "z": 2312,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Band über dem Faustriss",
+    "lat": -41.204401,
+    "lon": -71.505643,
+    "z": 2355,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Ostwärts gequert zum Gipfelblock",
+    "lat": -41.204321,
+    "lon": -71.505162,
+    "z": 2390,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Torre Principal",
+    "lat": -41.204241,
+    "lon": -71.504682,
+    "z": 2409,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_CAMPANILE_FONROUGE_BERTONCELJ_1960": [
+   {
+    "name": "Einstieg Nordostwand",
+    "lat": -41.209493,
+    "lon": -71.495103,
+    "z": 1965,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Große Verschneidung unten",
+    "lat": -41.209385,
+    "lon": -71.495934,
+    "z": 2000,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Ende der Fixseile, halbe Wand",
+    "lat": -41.209555,
+    "lon": -71.496417,
+    "z": 2030,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Überhänge und Kamine",
+    "lat": -41.209812,
+    "lon": -71.497023,
+    "z": 2065,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Unter der Spitze",
+    "lat": -41.209894,
+    "lon": -71.497384,
+    "z": 2088,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Campanile Esloveno",
+    "lat": -41.209786,
+    "lon": -71.498215,
+    "z": 2100,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_CAMPANILE_IMAGINATE": [
+   {
+    "name": "Einstieg Nordseite",
+    "lat": -41.209483,
+    "lon": -71.49558,
+    "z": 1985,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Band am Zackenblock",
+    "lat": -41.208202,
+    "lon": -71.496485,
+    "z": 2000,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Mitte der großen Sichel",
+    "lat": -41.208202,
+    "lon": -71.496485,
+    "z": 2030,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Höhle über der Schuppe",
+    "lat": -41.208639,
+    "lon": -71.497098,
+    "z": 2055,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Stand über dem Dach",
+    "lat": -41.209077,
+    "lon": -71.497711,
+    "z": 2078,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -41.209339,
+    "lon": -71.498079,
+    "z": 2094,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Campanile Esloveno",
+    "lat": -41.209786,
+    "lon": -71.498215,
+    "z": 2100,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_AGUJA_FREY_SIFUENTES_WEBER": [
+   {
+    "name": "Einstieg am Vorbau, Nordseite",
+    "lat": -41.199232,
+    "lon": -71.486485,
+    "z": 1785,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Stand unter dem Handriss",
+    "lat": -41.199412,
+    "lon": -71.486492,
+    "z": 1800,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Stand an der großen Schuppe",
+    "lat": -41.199592,
+    "lon": -71.486498,
+    "z": 1828,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Quergang unter dem Dach",
+    "lat": -41.199772,
+    "lon": -71.486505,
+    "z": 1848,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Aguja Frey",
+    "lat": -41.199772,
+    "lon": -71.486505,
+    "z": 1870,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_AGUJA_FREY_LOST_FINGERS": [
+   {
+    "name": "Einstieg kurzer Fingerriss mit Dächlein",
+    "lat": -41.199394,
+    "lon": -71.487326,
+    "z": 1780,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Stand mit drei Haken",
+    "lat": -41.199494,
+    "lon": -71.486852,
+    "z": 1808,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Stand an der Zacke rechts vom großen Dach",
+    "lat": -41.199679,
+    "lon": -71.486621,
+    "z": 1838,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Aguja Frey",
+    "lat": -41.199772,
+    "lon": -71.486505,
+    "z": 1870,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_LA_VIEJA_SUDAFRICANA": [
+   {
+    "name": "Einstieg Nordwand Vieja",
+    "lat": -41.203222,
+    "lon": -71.497727,
+    "z": 1990,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Hängestand unter dem Dach",
+    "lat": -41.203304,
+    "lon": -71.498088,
+    "z": 2012,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Über dem breiten Kamin",
+    "lat": -41.203569,
+    "lon": -71.498336,
+    "z": 2036,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Aguja La Vieja",
+    "lat": -41.203569,
+    "lon": -71.498336,
+    "z": 2060,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_LA_VIEJA_DEL_FRENTE": [
+   {
+    "name": "Einstieg links in der Ostwand",
+    "lat": -41.203402,
+    "lon": -71.497734,
+    "z": 1985,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Quergang zum zweiten Riss",
+    "lat": -41.203577,
+    "lon": -71.497979,
+    "z": 2010,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Stand nach der ersten langen Seillänge",
+    "lat": -41.203569,
+    "lon": -71.498336,
+    "z": 2040,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Aguja La Vieja",
+    "lat": -41.203569,
+    "lon": -71.498336,
+    "z": 2060,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_ABUELO_DEL_TECHO": [
+   {
+    "name": "Einstieg Nordwand Abuelo",
+    "lat": -41.200841,
+    "lon": -71.49537,
+    "z": 1880,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Stand nach der ersten Seillänge",
+    "lat": -41.20111,
+    "lon": -71.495416,
+    "z": 1898,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Unter dem Dach",
+    "lat": -41.201379,
+    "lon": -71.495498,
+    "z": 1918,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Über der Schlüsselseillänge",
+    "lat": -41.201556,
+    "lon": -71.495636,
+    "z": 1936,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel El Abuelo",
+    "lat": -41.201793,
+    "lon": -71.495919,
+    "z": 1950,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_COHETE_OBJETIVO_LUNA": [
+   {
+    "name": "Einstieg am großen Steinmann links",
+    "lat": -41.205814,
+    "lon": -71.494486,
+    "z": 1830,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Stand nach der Schuppe",
+    "lat": -41.206354,
+    "lon": -71.494507,
+    "z": 1855,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Über dem ersten Dach",
+    "lat": -41.206529,
+    "lon": -71.494752,
+    "z": 1882,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Band nach der dritten Seillänge",
+    "lat": -41.206704,
+    "lon": -71.494997,
+    "z": 1910,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Band am Vorturm",
+    "lat": -41.206791,
+    "lon": -71.495119,
+    "z": 1928,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Sattel",
+    "lat": -41.207058,
+    "lon": -71.495249,
+    "z": 1955,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Stand nach dem Kantenausflug",
+    "lat": -41.207233,
+    "lon": -71.495494,
+    "z": 1975,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Stand über dem Schlüsseldach",
+    "lat": -41.207318,
+    "lon": -71.495736,
+    "z": 1998,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Cohete Lunar",
+    "lat": -41.207405,
+    "lon": -71.495858,
+    "z": 2012,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_LEICHTESTER_WEG": [
+   {
+    "name": "Refugio Emilio Frey",
+    "lat": -41.198245,
+    "lon": -71.486328,
+    "z": 1759,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": -41.198304,
+    "lon": -71.487761,
+    "z": 1759,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Laguna Toncek",
+    "lat": -41.198363,
+    "lon": -71.489195,
+    "z": 1770,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": -41.198993,
+    "lon": -71.489218,
+    "z": 1770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.199602,
+    "lon": -71.490196,
+    "z": 1770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.200389,
+    "lon": -71.491299,
+    "z": 1805,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Col Parotida",
+    "lat": -41.200924,
+    "lon": -71.491557,
+    "z": 1832,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": -41.201361,
+    "lon": -71.49217,
+    "z": 1828,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.201898,
+    "lon": -71.49231,
+    "z": 1800,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.20251,
+    "lon": -71.493168,
+    "z": 1800,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Schutthang unter La Tapia",
+    "lat": -41.202495,
+    "lon": -71.493883,
+    "z": 1800,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Lengawald am Cohete Lunar",
+    "lat": -41.203811,
+    "lon": -71.495483,
+    "z": 1850,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -41.204772,
+    "lon": -71.496832,
+    "z": 1956,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.205487,
+    "lon": -71.497097,
+    "z": 1980,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.206297,
+    "lon": -71.497128,
+    "z": 1980,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.207107,
+    "lon": -71.497159,
+    "z": 1980,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.207848,
+    "lon": -71.496233,
+    "z": 1980,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.208208,
+    "lon": -71.496247,
+    "z": 1980,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.209131,
+    "lon": -71.495208,
+    "z": 1973,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Unteres Valle Campanile",
+    "lat": -41.209671,
+    "lon": -71.495229,
+    "z": 1980,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -41.210751,
+    "lon": -71.49527,
+    "z": 2017,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.211921,
+    "lon": -71.495314,
+    "z": 2050,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.213001,
+    "lon": -71.495356,
+    "z": 2072,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Langer Schutthang",
+    "lat": -41.214173,
+    "lon": -71.495281,
+    "z": 2150,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -41.215163,
+    "lon": -71.495318,
+    "z": 2258,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.215425,
+    "lon": -71.495686,
+    "z": 2291,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.216145,
+    "lon": -71.495714,
+    "z": 2335,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.216407,
+    "lon": -71.496081,
+    "z": 2340,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nordwestseite unter dem Gipfelblock",
+    "lat": -41.2164,
+    "lon": -71.496439,
+    "z": 2340,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Cerro Catedral Sur",
+    "lat": -41.217233,
+    "lon": -71.495397,
+    "z": 2388,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_ABSTIEG": [
+   {
+    "name": "Refugio Emilio Frey",
+    "lat": -41.198245,
+    "lon": -71.486328,
+    "z": 1759,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": -41.198304,
+    "lon": -71.487761,
+    "z": 1759,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Laguna Toncek",
+    "lat": -41.198363,
+    "lon": -71.489195,
+    "z": 1770,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": -41.198993,
+    "lon": -71.489218,
+    "z": 1770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.199602,
+    "lon": -71.490196,
+    "z": 1770,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.200389,
+    "lon": -71.491299,
+    "z": 1805,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Col Parotida",
+    "lat": -41.200924,
+    "lon": -71.491557,
+    "z": 1832,
+    "genau": "belegt"
+   },
+   {
+    "name": null,
+    "lat": -41.201361,
+    "lon": -71.49217,
+    "z": 1828,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.201898,
+    "lon": -71.49231,
+    "z": 1800,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.20251,
+    "lon": -71.493168,
+    "z": 1800,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Schutthang unter La Tapia",
+    "lat": -41.202495,
+    "lon": -71.493883,
+    "z": 1800,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Lengawald am Cohete Lunar",
+    "lat": -41.203811,
+    "lon": -71.495483,
+    "z": 1850,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -41.204772,
+    "lon": -71.496832,
+    "z": 1956,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.20576,
+    "lon": -71.496988,
+    "z": 1980,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.20675,
+    "lon": -71.497026,
+    "z": 1980,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.207861,
+    "lon": -71.495637,
+    "z": 1980,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.20867,
+    "lon": -71.495668,
+    "z": 1980,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.209131,
+    "lon": -71.495208,
+    "z": 1973,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Unteres Valle Campanile",
+    "lat": -41.209671,
+    "lon": -71.495229,
+    "z": 1980,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -41.210751,
+    "lon": -71.49527,
+    "z": 2017,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.211921,
+    "lon": -71.495314,
+    "z": 2050,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.213001,
+    "lon": -71.495356,
+    "z": 2072,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Langer Schutthang",
+    "lat": -41.214173,
+    "lon": -71.495281,
+    "z": 2150,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -41.215163,
+    "lon": -71.495318,
+    "z": 2258,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.215425,
+    "lon": -71.495686,
+    "z": 2291,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.216145,
+    "lon": -71.495714,
+    "z": 2335,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": -41.216407,
+    "lon": -71.496081,
+    "z": 2340,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Nordwestseite unter dem Gipfelblock",
+    "lat": -41.2164,
+    "lon": -71.496439,
+    "z": 2340,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Cerro Catedral Sur",
+    "lat": -41.217233,
+    "lon": -71.495397,
+    "z": 2388,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_CAMPANILE_NORMAL_1952": [
+   {
+    "name": "Einstieg Südost",
+    "lat": -41.211662,
+    "lon": -71.495694,
+    "z": 2000,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Unterer Gratabsatz",
+    "lat": -41.211472,
+    "lon": -71.495947,
+    "z": 2030,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Mittlerer Gratabsatz",
+    "lat": -41.211281,
+    "lon": -71.4962,
+    "z": 2058,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Unter der Spitze",
+    "lat": -41.211091,
+    "lon": -71.496454,
+    "z": 2082,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Campanile Esloveno",
+    "lat": -41.2109,
+    "lon": -71.496707,
+    "z": 2100,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_PRINCIPAL_FONROUGE_INSUA": [
+   {
+    "name": "Unterer Nordwandfuß",
+    "lat": -41.202717,
+    "lon": -71.504386,
+    "z": 2235,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Unterer Wandteil",
+    "lat": -41.203072,
+    "lon": -71.504638,
+    "z": 2280,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Wandmitte nordseitig",
+    "lat": -41.203342,
+    "lon": -71.504648,
+    "z": 2330,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Oberer Riss",
+    "lat": -41.203702,
+    "lon": -71.504662,
+    "z": 2370,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Torre Principal",
+    "lat": -41.204241,
+    "lon": -71.504682,
+    "z": 2409,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_PRINCIPAL_KOEPCKE_INSUA": [
+   {
+    "name": "Westwandfuß rechts",
+    "lat": -41.203655,
+    "lon": -71.506807,
+    "z": 2225,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Unterer Riss",
+    "lat": -41.203933,
+    "lon": -71.506459,
+    "z": 2275,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Wandmitte West",
+    "lat": -41.204033,
+    "lon": -71.505986,
+    "z": 2330,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Oberer Wandteil West",
+    "lat": -41.204136,
+    "lon": -71.505394,
+    "z": 2375,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Torre Principal",
+    "lat": -41.204241,
+    "lon": -71.504682,
+    "z": 2409,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_PRINCIPAL_MURTAGH_HOWARD": [
+   {
+    "name": "Nordwandfuß links",
+    "lat": -41.203175,
+    "lon": -71.504045,
+    "z": 2265,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Unterer Teil links",
+    "lat": -41.203445,
+    "lon": -71.504056,
+    "z": 2300,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Wandmitte links",
+    "lat": -41.203712,
+    "lon": -71.504185,
+    "z": 2345,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Oben links der Normalroute",
+    "lat": -41.203979,
+    "lon": -71.504315,
+    "z": 2385,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Torre Principal",
+    "lat": -41.204241,
+    "lon": -71.504682,
+    "z": 2409,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_PRINCIPAL_CHOCOLATE_LIQUIDO": [
+   {
+    "name": "Einstieg auf Höhe Normalweg, rechts davon",
+    "lat": -41.203614,
+    "lon": -71.504539,
+    "z": 2345,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Erster Stand rechts",
+    "lat": -41.203702,
+    "lon": -71.504662,
+    "z": 2362,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Zweiter Stand rechts",
+    "lat": -41.203792,
+    "lon": -71.504665,
+    "z": 2380,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Kurz unter dem Gipfel",
+    "lat": -41.203972,
+    "lon": -71.504672,
+    "z": 2395,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Torre Principal",
+    "lat": -41.204241,
+    "lon": -71.504682,
+    "z": 2409,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_PRINCIPAL_SARANDONGA": [
+   {
+    "name": "Ostwandfuß rechts",
+    "lat": -41.204278,
+    "lon": -71.503014,
+    "z": 2275,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Unterer Stand Ostwand Principal",
+    "lat": -41.20418,
+    "lon": -71.503368,
+    "z": 2305,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Wandmitte Ost",
+    "lat": -41.204262,
+    "lon": -71.503729,
+    "z": 2340,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Oberer Stand Ost",
+    "lat": -41.204254,
+    "lon": -71.504087,
+    "z": 2370,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Unter dem Gipfelblock",
+    "lat": -41.204249,
+    "lon": -71.504325,
+    "z": 2392,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Torre Principal",
+    "lat": -41.204241,
+    "lon": -71.504682,
+    "z": 2409,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_PRINCIPAL_NO_TEOLVIDAREMOS": [
+   {
+    "name": "Südwandfuß",
+    "lat": -41.205668,
+    "lon": -71.505333,
+    "z": 2290,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Unterer Stand Süd",
+    "lat": -41.205247,
+    "lon": -71.504005,
+    "z": 2320,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Wandmitte Süd",
+    "lat": -41.205062,
+    "lon": -71.504237,
+    "z": 2350,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Oberer Stand Süd",
+    "lat": -41.204607,
+    "lon": -71.504458,
+    "z": 2382,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Torre Principal",
+    "lat": -41.204241,
+    "lon": -71.504682,
+    "z": 2409,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_PRINCIPAL_HOT_DOG": [
+   {
+    "name": "Ostwandfuß links",
+    "lat": -41.204807,
+    "lon": -71.503511,
+    "z": 2300,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Erster Stand links",
+    "lat": -41.2048,
+    "lon": -71.503869,
+    "z": 2330,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Zweiter Stand links",
+    "lat": -41.204704,
+    "lon": -71.504104,
+    "z": 2362,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Unter dem Gipfelblock links",
+    "lat": -41.204427,
+    "lon": -71.504451,
+    "z": 2392,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Torre Principal",
+    "lat": -41.204241,
+    "lon": -71.504682,
+    "z": 2409,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_PRINCIPAL_VERSUCH_MEILING_1937": [
+   {
+    "name": "Südwandfuß unter Meilings Linie",
+    "lat": -41.205435,
+    "lon": -71.503655,
+    "z": 2285,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Umkehrpunkt von Wechler",
+    "lat": -41.204884,
+    "lon": -71.504111,
+    "z": 2345,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Höchster Punkt Meiling, 2 m unter dem Gipfel",
+    "lat": -41.204241,
+    "lon": -71.504682,
+    "z": 2407,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_CAMPANILE_BERTONCELJ_FONROUGE_1962": [
+   {
+    "name": "Einstieg Ostwand Campanile",
+    "lat": -41.209658,
+    "lon": -71.495825,
+    "z": 2000,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Unterer Stand",
+    "lat": -41.209822,
+    "lon": -71.496547,
+    "z": 2035,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Oberer Stand",
+    "lat": -41.209995,
+    "lon": -71.496911,
+    "z": 2070,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -41.209974,
+    "lon": -71.497864,
+    "z": 2100,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Campanile Esloveno",
+    "lat": -41.209786,
+    "lon": -71.498215,
+    "z": 2100,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_CAMPANILE_BUCH_GOIN": [
+   {
+    "name": "Einstieg Ostwand rechts",
+    "lat": -41.209655,
+    "lon": -71.495944,
+    "z": 2005,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Erster Stand Buch",
+    "lat": -41.209732,
+    "lon": -71.496543,
+    "z": 2032,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Zweiter Stand Buch",
+    "lat": -41.209817,
+    "lon": -71.496785,
+    "z": 2060,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Dritter Stand Buch",
+    "lat": -41.209989,
+    "lon": -71.497149,
+    "z": 2082,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": -41.209974,
+    "lon": -71.497864,
+    "z": 2100,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel Campanile Esloveno",
+    "lat": -41.209786,
+    "lon": -71.498215,
+    "z": 2100,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_CAMPANILE_EXCUSE_ME_SENORA": [
+   {
+    "name": "Einstieg Nordost rechts",
+    "lat": -41.209488,
+    "lon": -71.495341,
+    "z": 1975,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Erste Stufe",
+    "lat": -41.20965,
+    "lon": -71.496182,
+    "z": 2015,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Zweite Stufe",
+    "lat": -41.20982,
+    "lon": -71.496666,
+    "z": 2050,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Dritte Stufe",
+    "lat": -41.209989,
+    "lon": -71.497149,
+    "z": 2085,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Campanile Esloveno",
+    "lat": -41.209786,
+    "lon": -71.498215,
+    "z": 2100,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_AGUJA_FREY_NORMAL_CLERCH_1956": [
+   {
+    "name": "Einstieg Südwand",
+    "lat": -41.199862,
+    "lon": -71.486509,
+    "z": 1850,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Mitte der Südwand",
+    "lat": -41.199859,
+    "lon": -71.486628,
+    "z": 1860,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Aguja Frey",
+    "lat": -41.199772,
+    "lon": -71.486505,
+    "z": 1870,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_LA_VIEJA_NORMAL_1960": [
+   {
+    "name": "Einstieg Westwand Vieja",
+    "lat": -41.203566,
+    "lon": -71.498455,
+    "z": 2028,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Mitte der Westwand",
+    "lat": -41.203564,
+    "lon": -71.498574,
+    "z": 2045,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Aguja La Vieja",
+    "lat": -41.203569,
+    "lon": -71.498336,
+    "z": 2060,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_ABUELO_NACA_NACA": [
+   {
+    "name": "Einstieg Ñaca Ñaca",
+    "lat": -41.200906,
+    "lon": -71.496506,
+    "z": 1860,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Unterer Riss Abuelo",
+    "lat": -41.201133,
+    "lon": -71.496455,
+    "z": 1885,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Band in der Nordwestwand",
+    "lat": -41.20136,
+    "lon": -71.49638,
+    "z": 1910,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Fuß des Westkamins am Gipfelblock",
+    "lat": -41.201588,
+    "lon": -71.496233,
+    "z": 1930,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel El Abuelo",
+    "lat": -41.201793,
+    "lon": -71.495919,
+    "z": 1950,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_M2_DEL_DIEDRO": [
+   {
+    "name": "Einstieg links am Sockel",
+    "lat": -41.202169,
+    "lon": -71.494348,
+    "z": 1880,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Beginn der Verschneidung",
+    "lat": -41.202119,
+    "lon": -71.494584,
+    "z": 1890,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Stand unter der Nadelspitze",
+    "lat": -41.202069,
+    "lon": -71.494821,
+    "z": 1900,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Aguja M2",
+    "lat": -41.20202,
+    "lon": -71.494998,
+    "z": 1907,
+    "genau": "geschätzt"
+   }
+  ],
+  "MM_NEU_CERRO_CATEDRAL_M2_SOCOTROCO": [
+   {
+    "name": "Einstieg",
+    "lat": -41.202525,
+    "lon": -71.49454,
+    "z": 1830,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Mitte",
+    "lat": -41.202341,
+    "lon": -71.494712,
+    "z": 1845,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Oben",
+    "lat": -41.202176,
+    "lon": -71.494861,
+    "z": 1880,
+    "genau": "geschätzt"
+   },
+   {
+    "name": "Gipfel Aguja M2",
+    "lat": -41.20202,
+    "lon": -71.494998,
+    "z": 1907,
+    "genau": "geschätzt"
+   }
+  ]
+ },
+ "orte": {
+  "Refugio Emilio Frey|1759": [
+   -41.198245,
+   -71.486328
+  ],
+  "Col Parotida|1832": [
+   -41.200924,
+   -71.491557
+  ],
+  "Cerro Catedral Sur|2388": [
+   -41.217233,
+   -71.495397
+  ],
+  "Aguja Frey|1870": [
+   -41.199772,
+   -71.486505
+  ]
+ }
+}

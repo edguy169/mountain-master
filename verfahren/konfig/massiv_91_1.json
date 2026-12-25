@@ -1,0 +1,79 @@
+{
+ "nr": 85,
+ "name": "Bariloche mit Frey, Cerro Catedral",
+ "ordner": "massiv_85_bariloche_mit_frey_cerro_catedral",
+ "stueck": "91.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  85
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32719,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 17,
+ "halbkugel": "S",
+ "bild_monate": [
+  1,
+  2,
+  3
+ ],
+ "baumgrenze": 1700,
+ "schneegrenze": 2400,
+ "hauptwind_grad": 275,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Cerro Catedral",
+   "lat": -41.217022,
+   "lon": -71.495777,
+   "z": 2405,
+   "id": "NEU|Bariloche mit Frey|Cerro Catedral",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 75 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "offen_punkte": [
+  "Alle Höhen stammen aus dem 30-m-Modell von Copernicus. Die Granitnadeln um das Refugio Frey sind darin zu flach, die Schwierigkeit tragen die Abschnitte aus der Recherche.",
+  "Alle Linien hat das Programm selbst auf Grate, Rinnen und Wege gelegt, die Punkte der Recherche sind geschätzt.",
+  "Baumgrenze 1700 m (Lenga) und Schneegrenze 2400 m sind Erfahrungswerte für die Gegend, nicht nachgeschlagen. Gestein Granit nach dem Namen der Nadeln.",
+  "Cerro Catedral heißt in der Kartenliste der Südgipfel (2388 m). Die Torre Principal (2409 m) steht 1,5 km nördlich und ist als Nebengipfel gehoben, ebenso die Nadeln, die im Gelände fehlen.",
+  "Aguja M2 ist eine 27 m hohe Nadel, die im 30-m-Gelände fehlt. Ihre beiden Routen stehen rund 60 m südöstlich versetzt am Hang, damit sie nicht auf den Routen am El Abuelo liegen. Die Prüfung meldet deshalb die Westseite als falsch."
+ ],
+ "gipfel_dazu": [
+  {
+   "name": "Torre Principal",
+   "lat": -41.2044,
+   "lon": -71.5046,
+   "z": 2409,
+   "suche_m": 100
+  },
+  {
+   "name": "Cohete Lunar",
+   "lat": -41.207,
+   "lon": -71.4955,
+   "z": 2012,
+   "suche_m": 60
+  }
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}

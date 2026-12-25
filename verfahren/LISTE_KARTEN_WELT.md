@@ -121,7 +121,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 211.1 Cordillera Darwin, Monte Sarmiento | 1 | 113 | Copernicus 30 m |
 | [x] | 212.1 Cordillera Darwin, Monte Darwin | 1 | 113 | Copernicus 30 m |
 | [ ] | 213.1 Cordillera Darwin, Monte Italia | 1 | 113 | Copernicus 30 m |
-| [ ] | 91.1 Bariloche mit Frey, Cerro Catedral | 1 | 113 | Copernicus 30 m |
+| [x] | 91.1 Bariloche mit Frey, Cerro Catedral | 1 | 113 | Copernicus 30 m |
 | [x] | 92.1 Bariloche mit Frey, Tronador | 1 | 113 | Copernicus 30 m |
 
 ## W5 Kanada
