@@ -16,6 +16,7 @@ Begonnen am 24.12.2026 um 22:35 Uhr. Eine Zeile je fertiger Karte, laufend ergä
 | 91.1 | massiv_85_bariloche_mit_frey_cerro_catedral | 20413 | 29, dazu 1 | 5.7 | ja, ja, 34 von 34 | 2, einzeln angesehen: die Aguja M2 ist eine 27 m hohe Nadel, die im Gelände fehlt, ihre beiden Routen stehen rund 60 m versetzt | Granit fest, Baumgrenze 1700 m, Schneegrenze 2400 m geschätzt. Torre Principal 2409 m und Cohete Lunar als Nebengipfel gehoben, El Abuelo nicht. Die kleinen Nadeln sind im 30-m-Gelände zu flach. Später nachsehen: Nadeln um das Refugio Frey als Klettergarten bauen |
 | 213.1 | massiv_172_cordillera_darwin_monte_italia | 22481 | 2, dazu 2 | 6.6 | ja, ja, 35 von 35 | 0 | Gebaut an der Stelle der Recherche (2062 m), OpenStreetMap und Gelände bestätigen sie, alle Wegpunkte der Recherche passen auf wenige Meter zum Gelände. grob_rand vor dem Laden erweitert, Grenze mit grenze_ring, keine geraden Kanten. Granit nach Recherche, Baumgrenze 500 m, Schneegrenze 800 m. Alle Linien vom Programm. |
 | 293.1 | massiv_239_queen_alexandra_range_mount_kirkpatrick | 10076 | 1, dazu 2 | 3.9 | ja, ja, 35 von 35 | 0 | Höhen REMA, Gipfel auf den höchsten Punkt gerückt (4507 m im Gelände, Karte nennt 4528 m). Farben gemalt, weil es kein Satellitenbild gibt. Sandstein und Tuff mit Dolerit, brüchig, nach Recherche. grob_rand auf 0,6 Grad in der Länge vergrößert, keine Randwarnung mehr. Die Linie über die Nordosthänge ist ein Vorschlag der Recherche, vom Programm gelegt. |
+| 298.1 | massiv_243_admiralty_mountains | 24846 | 3, dazu 2 | 6.4 | ja, ja, 35 von 35 | 0 | Landschaft alpen statt Vulkan, Gestein Schiefer brüchig (Recherche: umgewandeltes Sedimentgestein). Ring mit kern_m 3500. Linie vom Programm gelegt. |
 <!--KARTEN-->
 
 ## Alte Karten berichtigt
@@ -34,6 +35,7 @@ Begonnen am 24.12.2026 um 22:35 Uhr. Eine Zeile je fertiger Karte, laufend ergä
 - 92.1. lagepruefung.py misst die Himmelsrichtung immer vom Ziel der Karte aus, auch bei Routen auf Nebengipfel. Vorschlag: bei Routen, deren letzter Wegpunkt ein anderer Gipfel ist, von diesem aus messen.
 - 212.1. neu.py nimmt bei weit entferntem Gipfel die Lage der Recherche, lädt die groben Höhen aber weiter um den Kasten der Kartenliste, der Gipfel lag deshalb zuerst außerhalb (laden.py Zeile 139, grob_laden mit stueck_daten grenzen). Vorschlag: Kasten um den Gipfel der Konfig legen, wenn er außerhalb liegt.
 - 293.1. Die Vorgabe grob_rand rechnet in Grad, bei 84 Grad Süd ist ein Zehntelgrad Länge nur 1,1 km. Vorschlag: den Rand in laden.py Zeile 115 in Kilometern rechnen.
+- 298.1. neu.py wählt Vulkan, sobald im Gestein der Recherche das Wort Vulkangestein vorkommt, auch bei 'Sedimentgestein mit etwas Vulkangestein'. Vorschlag: nur wenn es das Hauptgestein ist.
 <!--PROGRAMM-->
 
 ## Fragen mit Vorschlag

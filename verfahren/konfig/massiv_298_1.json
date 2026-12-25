@@ -1,0 +1,65 @@
+{
+ "nr": 243,
+ "name": "Admiralty Mountains",
+ "ordner": "massiv_243_admiralty_mountains",
+ "stueck": "298.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  243
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32759,
+ "hoehen": [
+  "antarktis",
+  "copernicus"
+ ],
+ "rgi": 19,
+ "halbkugel": "S",
+ "bild_monate": [
+  12,
+  1
+ ],
+ "eis_antarktis": true,
+ "baumgrenze": 0,
+ "schneegrenze": 800,
+ "hauptwind_grad": 269,
+ "res": 5,
+ "bild_res": 10,
+ "grenze_ring": {
+  "kern_m": 3500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Schiefer",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount Minto",
+   "lat": -71.78699,
+   "lon": 168.749758,
+   "z": 4163,
+   "id": "OBJ_ANTARCTICA_TRANSANTARCTIC_MOUNTAINS_MOUNT_MINTO",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 35 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Antarktis: Alles außer Fels ist Eis, Felsflächen aus Landkarte und Bild. Die Farben können gemalt sein, wo kein brauchbares Satellitenbild vorliegt.",
+  "Gestein laut Recherche umgewandeltes Sedimentgestein, brüchig. Eingetragen als Schiefer. Das Programm hatte wegen des Worts Vulkangestein eine Vulkanlandschaft gewählt, das ist berichtigt.",
+  "Die Linie am Südgrat hat das Programm gelegt, die Wegpunkte der Recherche sind geschätzt. Der Fels am Gratfuß (leichte Felsen bis 3.476 m) ist im Bild fast nur als Schnee zu sehen.",
+  "Grenze als Ring um Gipfel und Route mit 3,5 km Kern (129 km², Liste 113), damit der Bergfuß ringsum drin ist. Am Rand läuft sie an einer Stelle über 3.200 m, weil dort kein Tal ist.",
+  "Baumgrenze 0, Schneegrenze spielt keine Rolle, alles liegt im ewigen Eis."
+ ]
+}
