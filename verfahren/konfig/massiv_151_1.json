@@ -1,0 +1,65 @@
+{
+ "nr": 117,
+ "name": "Kebnekaise Massif",
+ "ordner": "massiv_117_kebnekaise_massif",
+ "stueck": "151.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  117
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32634,
+ "hoehen": [
+  "arktis",
+  "copernicus"
+ ],
+ "rgi": 8,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 700,
+ "schneegrenze": 1500,
+ "hauptwind_grad": 267,
+ "res": 5,
+ "bild_res": 10,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Amphibolit",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Kebnekaise",
+   "lat": 67.90464,
+   "lon": 18.52836,
+   "z": 2097,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_KEBNEKAISE",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Alle Linien hat das Programm selbst gelegt, sie sind geschätzt. Durlings led läuft von Singistugorna erst durch das Haupttal nach Osten und dann von Süden zur alten Gipfelhütte, der echte Weg ist nicht belegt und sollte später nachgesehen werden.",
+  "Die Route über den Rabots Gletscher kommt eher von Nordwesten als genau von Westen zum Gipfel.",
+  "Höhen aus dem arktischen 2 m Netz, Schweden hat im Programm keine eigene Quelle. Löcher gab es keine. Der Südgipfel ist im Gelände 2088 m hoch, weil seine Eiskappe geschmolzen ist, die Recherche nennt noch 2096 m.",
+  "Das Programm hatte den Berg wegen der Basaltgänge im Gestein als Vulkan eingestuft. Das ist von Hand entfernt, der Kebnekaise ist kein Vulkan.",
+  "Amphibolit mit Festigkeit 1. Baumgrenze 700 m und Schneegrenze 1500 m sind geschätzt. Zwei der drei Hütten stehen nicht als Punkt in der Landkarte, ihre Lage stammt aus der Recherche."
+ ]
+}
