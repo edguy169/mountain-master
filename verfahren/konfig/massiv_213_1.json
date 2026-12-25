@@ -1,0 +1,69 @@
+{
+ "nr": 172,
+ "name": "Cordillera Darwin, Monte Italia",
+ "ordner": "massiv_172_cordillera_darwin_monte_italia",
+ "stueck": "213.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  172
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32719,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 17,
+ "halbkugel": "S",
+ "bild_monate": [
+  1,
+  2,
+  3
+ ],
+ "baumgrenze": 500,
+ "schneegrenze": 800,
+ "hauptwind_grad": 269,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Granit",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Monte Italia",
+   "lat": -54.877351,
+   "lon": -69.229921,
+   "z": 2062,
+   "id": "OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_ITALIA",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 45 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "gras_bis": 750,
+ "grob_rand": [
+  0.08,
+  0.1,
+  0.06,
+  0.12
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Alle Höhen stammen aus dem 30-m-Modell von Copernicus, der Eispilz am Gipfel fehlt darin.",
+  "Die Kartenliste nennt den Gipfel 1,2 km südsüdwestlich mit 2350 m, dort steht nur ein Vorgipfel von 1830 m. Gebaut ist die Stelle der Recherche, dort steht in OpenStreetMap Cerro Italia mit 2062 m.",
+  "Der Verlauf der Erstbesteigung von 1937 steht nirgends, die Linie über den Südwestgrat ist geschätzt. Bei der Route von 1956 sind Lager, Gletscher, Hochfläche und Eiswände belegt, die genaue Lage ist geschätzt. Alle Linien hat das Programm gelegt.",
+  "Gestein Granit nach der Recherche (Nordwand), Baumgrenze 500 m und Schneegrenze 800 m sind Erfahrungswerte, nicht nachgeschlagen."
+ ]
+}
