@@ -1,0 +1,66 @@
+{
+ "nr": 247,
+ "name": "Schweizerland",
+ "ordner": "massiv_247_schweizerland",
+ "stueck": "302.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  247
+ ],
+ "landschaft": "alaska",
+ "grenzen": null,
+ "epsg": 32624,
+ "hoehen": [
+  "arktis",
+  "copernicus"
+ ],
+ "rgi": 5,
+ "halbkugel": "N",
+ "baumgrenze": 0,
+ "schneegrenze": 1100,
+ "hauptwind_grad": 152,
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mont Forel",
+   "lat": 66.935381,
+   "lon": -36.787379,
+   "z": 3377,
+   "id": "OBJ_ARCTIC_GREENLAND_MONT_FOREL",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 290 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 0,
+ "res": 10,
+ "bild_monate": [
+  7,
+  8
+ ],
+ "grenze_ring": {
+  "kern_m": 2500,
+  "schliessen_m": 3000,
+  "weit_m": 3500
+ },
+ "eis_antarktis": true,
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Das Gletscherarchiv kennt am Mont Forel fast kein Eis (0,1 km², der Berg hängt am Inlandeis). Deshalb gilt wie in der Antarktis alles als Eis, was nicht Fels ist (Schalter eis_antarktis, Fels nach Bild und Steilheit, 10 % der Fläche).",
+  "Höhe des Mont Forel. Kartenliste 3.377 m, Landkarte 3.391 m, ArcticDEM 3.396 m. Der höchste Punkt liegt 290 m neben der Lage der Liste und 24 m neben der Landkarte, der Gipfel ist dorthin gerückt, die Zahl der Liste ist geblieben.",
+  "Gneis, fest (geschätzt). Kein Wald, keine Wiese, Firnlinie 1.100 m geschätzt.",
+  "Alle Linien hat das Programm selbst gelegt, nichts von Hand. Keine Wege oder Hütten in der Landkarte.",
+  "Die Grenze ist ein Ring um den Berg (81 km², die Liste nennt 113), sie läuft über das Eis."
+ ]
+}

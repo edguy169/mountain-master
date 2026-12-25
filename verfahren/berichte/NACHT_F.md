@@ -18,6 +18,8 @@ Angefangen am 24.12.2026 um 22:20 Uhr. Eine Zeile je fertiger Karte.
 | 241.1 | Scott Island towers | 127, davon 92 Meer | 17.154 | 5, 1 | 4,5 | ja, ja | Gipfel auf den Ships Prow gesetzt, 6,9 km neben der Recherche, vier Routen von Hand dorthin gelegt | Höhe dort gemessen 425 m, die Recherche nennt 650 m, siehe Frage 4 |
 | 270.1 | Barbeau Peak | 82 | 4.625 | 5, 2 | 1,4 | ja, ja | Nordgrat lag auf der Ostseite, drei Routen von Hand gesetzt | Gipfel im Modell 2.586 statt 2.616 m. Fast nur flaches Eis, die Grenze läuft im Ring darüber |
 | 271.1 | Commonwealth Mountain | 73 | 7.231 | 1, 2 | 1,6 | ja, ja | keine | Gipfel gemessen 2.275 statt 2.225 m, gebaut ist der Messwert, siehe Frage 5. Eine Route läuft in Stufen über große Eisfelder |
+| 302.1 | Mont Forel (Schweizerland) | 81 | 22.912 | 6, 3 | 4,9 | ja, ja | keine, Gipfel um 290 m auf die Spitze gerückt | Gipfel im Modell 3.396 statt 3.377 m. Das Gletscherarchiv kennt dort fast kein Eis, das Eis kommt aus dem Satellitenbild. Gneis geschätzt |
+| 304.1 | Gunnbjørn Fjeld (Watkins Range) | 153 | 27.019 | 5, 2 | 4 | ja, ja | keine | Gipfel im Modell 3.689 statt 3.694 m. Basalt. Die Zustiege von Osten queren einen Felskamm, nicht nachgeprüft |
 
 ## Hängt
 
@@ -34,6 +36,7 @@ Angefangen am 24.12.2026 um 22:20 Uhr. Eine Zeile je fertiger Karte.
 | `lagen.py rechnen` überdeckt von Hand gesetzte Punkte ohne Meldung | gesetzte Lagen gehen verloren | wird umgangen, steht als Hinweis im Auftrag der Agenten |
 | Das Meer ist im ArcticDEM unruhig und wurde Wald und Wiese | falscher Boden in Fjorden | behoben, große Flächen unter 3 m sind jetzt Meer |
 | Ein sehr weiter Ring (`grenze_ring`, `weit_m` 4500) wächst über das Höhengitter hinaus | Randfelder fehlen, die Prüfung sagt nein | nicht geändert, bis 3500 geht es |
+| Bau bricht ab, wenn ein Stück kein flaches Eis hat (`gefahren.py`). Am Rand des Inlandeises kennt das Gletscherarchiv kaum Eis | Absturz am Mont Forel | Absturz behoben, für das Eis hilft der Schalter `eis_antarktis` |
 | Für Baffin und Ellesmere fehlten die Gletscherdaten | Karten ohne Eis | die richtigen Gletscherdaten sind eingetragen |
 
 ## Fragen mit Vorschlag

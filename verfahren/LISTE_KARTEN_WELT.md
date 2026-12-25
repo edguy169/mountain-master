@@ -158,7 +158,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 270.1 Ellesmere Island, Barbeau Peak | 1 | 113 | ArcticDEM 2 m |
 | [x] | 271.1 Ellesmere Island, Commonwealth Mountain | 1 | 113 | ArcticDEM 2 m |
 | [x] | 244.1 Südgrönland, Tasermiut | 5 | 218 | ArcticDEM 2 m |
-| [ ] | 302.1 Schweizerland | 1 | 113 | ArcticDEM 2 m |
+| [x] | 302.1 Schweizerland | 1 | 113 | ArcticDEM 2 m |
 | [ ] | 304.1 Watkins Range | 1 | 113 | ArcticDEM 2 m |
 
 ## W7 Antarktis
