@@ -111,7 +111,7 @@ def rechnen(nr):
             f=finde(G,L,p['name'],p['lat'],p['lon'],p['z'])
             if f:fest[k]=G.ij(f[1],f[2]);bericht.append((D['name'],p['name'],p['z'],'OSM '+f[3],round(f[4]),round(f[5])));continue
             i,j=G.ij(p['lat'],p['lon'])
-            if p.get('genau')=='belegt' and abs(float(G.z[i,j])-p['z'])<=40:fest[k]=(i,j)
+            if p.get('genau')=='belegt' and 0<=i<G.z.shape[0] and 0<=j<G.z.shape[1] and abs(float(G.z[i,j])-p['z'])<=40:fest[k]=(i,j)
     gesetzt=dict(fest);n_alt=0;schlecht=[]
     def holen(p):      # gleicher Name und gleiche Höhe heißt nur derselbe Punkt, wenn auch die Lage der Recherche in der Nähe liegt („Wandmitte“ gibt es an mehreren Wänden)
         c=gesetzt.get((p['name'],p['z']))

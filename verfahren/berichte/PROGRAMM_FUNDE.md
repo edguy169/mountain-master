@@ -82,3 +82,4 @@ Vorschlag nach der Nacht: Liegt der gefundene Wandpunkt am oberen Rand des Netze
 - **Bilder aus `kletter.py` bleiben schwarz (Liste H, 25.12.2026, nicht geändert).** `foto()`, vor der Aufnahme `MM.bild()` abwarten.
 
 - **Abseilen und leichtester Weg vertauscht (Liste H, 25.12.2026, nicht geändert).** `kletter.py neu` macht aus dem Abseilen einen Verweis auf den leichtesten Weg und lässt den leichtesten Weg als eigene Linie stehen. Umgehung: in der Konfig berichtigen.
+- **J, 25.12.2026. `lagen.py gipfel setzen` rückt weiter als `suche_m`** (Svolværgeita, 1,5 km auf einen fremden Gipfel). Vorschlag: nie weiter rücken als `suche_m`. Außerdem liest `lagepruefung.py` Himmelsrichtungen aus Eigennamen (West Indian Face).
