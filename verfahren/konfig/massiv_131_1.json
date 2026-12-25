@@ -1,0 +1,74 @@
+{
+ "nr": 102,
+ "name": "Colombian Andes, Pico Simón Bolívar",
+ "ordner": "massiv_102_colombian_andes_pico_simon_bolivar",
+ "stueck": "131.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  102
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32618,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 16,
+ "halbkugel": "N",
+ "bild_monate": [
+  12,
+  1,
+  2
+ ],
+ "baumgrenze": 3800,
+ "schneegrenze": 4800,
+ "gras_bis": 4750,
+ "hauptwind_grad": 86,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Granit",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Pico Simón Bolívar",
+   "lat": 10.83487,
+   "lon": -73.69052,
+   "z": 5720,
+   "id": "OBJ_ANDES_COLOMBIAN_ANDES_PICO_SIMON_BOLIVAR",
+   "suche_m": 150
+  },
+  {
+   "name": "Pico Cristóbal Colón",
+   "lat": 10.83889,
+   "lon": -73.68611,
+   "z": 5712,
+   "id": "OBJ_ANDES_COLOMBIAN_ANDES_PICO_CRISTOBAL_COLON",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Der Pico Simón Bolívar ist in den Höhen 156 m niedriger als die 5720 m der Liste und wurde angehoben. OpenStreetMap nennt nach einer Messung von 2017 nur 5648 m für den Bolívar und 5685 m für den Colón. Später nachsehen, welche Höhen gelten sollen.",
+  "Durch das Anheben liegt die Scharte zwischen Colón und Bolívar im Gelände auf 5614 m statt 5550 m.",
+  "Die Kartenliste nennt für den Bolívar die Lage des Colón, genommen ist die Lage der Recherche, sie stimmt mit OpenStreetMap überein.",
+  "Gestein Granit, brüchig, nach der Recherche. Baumgrenze 3800 m und Schneegrenze 4800 m wie in der Sierra Nevada del Cocuy.",
+  "Alle Linien hat das Programm selbst gelegt. Lager und Wandpunkte sind geschätzt, in OpenStreetMap gibt es dort keine Lager.",
+  "Die Lageprüfung meldet den Versuch von 1939 als falsch, weil im Namen Westseite steht. Gemeint ist der westliche Rand des Südgletschers, die Route liegt richtig südöstlich unter dem Colón.",
+  "Der Versuch am Südostgrat beginnt am Pico Santander, der laut OpenStreetMap genau südlich des Bolívar steht."
+ ]
+}
