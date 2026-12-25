@@ -173,7 +173,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 294.1 Queen Alexandra Range, Mount Elizabeth | 1 | 113 | REMA 2 m |
 | [x] | 298.1 Admiralty Mountains | 1 | 113 | REMA 2 m |
 | [x] | 300.1 Humboldt Mountains | 1 | 113 | Copernicus 30 m |
-| [ ] | 301.1 Royal Society Range | 1 | 113 | REMA 2 m |
+| [x] | 301.1 Royal Society Range | 1 | 113 | REMA 2 m |
 
 ## W8 USA, Granit und Hochgebirge
 
