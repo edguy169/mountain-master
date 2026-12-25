@@ -112,7 +112,7 @@ def bild(la0,lo0,la1,lo1,epsg,ziel,form,zeit='2019-01-01/2026-10-31',monate=None
             if any(y is None for y in b):continue
             if (b[0]>0).mean()<.02:
                 leer+=1
-                if leer>3:break      # die Kachel streift den Ausschnitt nur am Rand
+                if leer>(3 if n else 14):break      # die Kachel streift den Ausschnitt nur am Rand. Manche Überflüge treffen nur einen Zipfel der Kachel, deshalb erst nach 14 aufgeben (Marmolada)
                 continue
             v=x['properties'];az,el=v.get('view:sun_azimuth'),v.get('view:sun_elevation');a=np.stack(b,-1)
             if einzeln is not None and az is not None:

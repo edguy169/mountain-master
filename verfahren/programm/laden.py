@@ -106,6 +106,13 @@ def bild(d,K,A,xa,yb,h,w,res):
                     else:time.sleep(10)
                     if v>5 and not m:raise
             else:raise RuntimeError('Bild geht nicht: '+letzter)
+            for v in range(3):      # antwortet das Archiv bei einer Kachel nicht, bleibt ein ganzes Rechteck leer und wird später zu Fels (Marmolada, 25.12.2026). Dann noch einmal, nur Leeres wird gefüllt
+                leer=b[r0:r1].sum(2)<=0
+                if leer.mean()<.02:break
+                print('Streifen',t,'zu %.0f %% leer, wird noch einmal geladen'%(100*leer.mean()),flush=True);time.sleep(20*(v+1))
+                try:n_=d.bild(*B,K['epsg'],from_origin(xa,yb-r0*rb,rb,rb),(r1-r0,fb[1]),monate=K.get('bild_monate'),anzahl=int(K.get('bild_anzahl',6)),info={});neu=leer&(n_.sum(2)>0);b[r0:r1][neu]=n_[neu]
+                except Exception as e:print('ging nicht',repr(e)[:150],flush=True);continue
+                if neu.sum()<.02*leer.sum():break      # wirklich nichts da
             auf+=[a for a in i_.get('aufnahmen',[]) if a not in auf]
         d.requests.post=alt;info['aufnahmen']=auf;t=sorted(str(a.get('datum',a) if isinstance(a,dict) else a) for a in auf)
         if t and isinstance(auf[0],dict) and auf[0].get('datum'):info['datum']='%s bis %s'%(t[0][:4],t[-1][:4])

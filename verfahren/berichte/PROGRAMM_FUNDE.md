@@ -104,3 +104,6 @@ Nacht C, 25.12.2026
 - Bildwahl prüft nicht, ob die klarsten Aufnahmen das ganze Stück decken. An 197.1 waren 56 %, an 93.1 69 % des Bilds leer. Umgangen mit `bild_aufnahmen` oder `bild_anzahl` 24.
 - `vulkan.eis_heute` hat die Helligkeit .42 fest, im Schatten verschwindet Eis (Aconcagua Südwand).
 - Rückt ein Randpunkt die Grenze des Rings über das Gitter hinaus, meldet `pruefen.py` nur „Randfelder fehlen“.
+## Leere Rechtecke im Satellitenbild (Liste L, 25.12.2026, behoben)
+
+Trafen die ersten vier Aufnahmen einer Bildkachel nur einen Zipfel des Ausschnitts, gab das Programm die ganze Kachel auf. Der Teil blieb leer und wurde zu nacktem Fels. An der Marmolada war so ein Rechteck von rund 12 mal 12 km braun, beide Prüfungen sagten trotzdem ja. Behoben in `werkzeug/daten.py` und `programm/laden.py`. Zu erkennen in schon gebauten Karten an der Warnung „Satellitenbild ist zu … % leer“ in `laden_bild.log` oder an einem braunen Rechteck mit geraden Kanten in der Übersicht. Reparieren geht ohne neue Höhen: Bild neu laden, nur die betroffenen Einheiten (`einheit_NN.pkl`, `roh_NN.pkl`) löschen und `karte.py` weiterlaufen lassen.
