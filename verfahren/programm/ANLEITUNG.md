@@ -147,6 +147,7 @@ Eine Datei in `quellen/` mit `NAME`, `LIZENZ` und `hoehen(B,epsg,ziel,form,res,d
 - Vulkane der Tropen: `vulkan.eis_heute` schneidet das Gletscherarchiv auf das heutige Eis zu. Seit dem 24.12.2026 um 23 Uhr zählen auch graue, schmutzige Zungen (`{"hell": 0.42, "zunge": [0.145, 0.84]}`), vorher fehlten bis zu ein Viertel der Fläche. Das Ergebnis immer mit dem Satellitenbild vergleichen.
 - Grönland am Inlandeis: Das Gletscherarchiv kennt dort fast kein Eis. `eis_antarktis: true` nimmt das Eis aus dem Satellitenbild.
 - `grenze_ring` mit `weit_m` über 3500 wächst über das Höhengitter hinaus, dann fehlen Randfelder.
+- Grenze einer schon gebauten Karte geändert: `~/mm_arbeit/SCHLUESSEL` und den alten Ordner unter `massive/` löschen, sonst übernimmt das Laden das alte Gitter und schneidet am alten Rand ab (Fund Rila).
 - Fertige Nachbarn legen Grenze, Netz und Höhen am Rand fest. Das neue Stück passt sich an, der Nachbar bleibt unverändert.
 - Wald endet 100 m über der Baumgrenze, Wiese bei `gras_bis` (sonst 400 m darüber). Im Himalaya und Karakorum reicht die Wiese höher, dort `gras_bis` rund 800 m über der Baumgrenze setzen.
 - Flacher Gletscher (unter 18 Grad) mitten in einem Felsabschnitt ab Fels 3 bleibt Gehgelände, als eigener Abschnitt „Flacher Gletscher dazwischen“.

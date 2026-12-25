@@ -23,13 +23,40 @@ Begonnen am 24.12.2026 um 22:19 Uhr. Gebaut mit `verfahren/programm/`, je Karte 
 
 ## Hängt
 
-Bisher nichts.
+Nichts. Alle 16 Karten sind fertig.
 
 ## Später nachsehen
 
 - **Hohe Tatra, polnischer Teil.** Die Laserdaten des Landes kommen über die Kacheln von Mapterhorn. Nennung steht dabei, die Bedingungen von Mapterhorn sind noch nicht nachgelesen. Ist das Weitergeben dort nicht erlaubt, den polnischen Teil (20 %) mit Copernicus neu bauen.
 - **Steiner und Julische Alpen, Tatra.** Der Verlauf einzelner Wandrouten (Skuta Nordwand, Planjava Südostwand, Sphinx am Triglav) ist geschätzt.
+- **Pirin, Rila, Olymp, Coștila, Moldoveanu.** Frei gibt es dort nur grobe Höhen (30 m). Die Wände sind deshalb zu flach, am deutlichsten Vihren Nordwand, Malyovitsa Nordostwand, Coștila Ostwand und die Megala Kazania am Olymp. Die Wandrouten liegen eng beieinander und haben kleine Haken. Der Gipfelgrat am Olymp ist nachgeformt, sonst fehlten dem Mytikas 148 m.
+- **Kakalos-Hütte am Olymp.** In der Landkarte nicht mit Namen zu finden, Lage geschätzt.
+- **Rocca Provenzale (Cottische Alpen).** Verlauf der drei Ostwandrouten geschätzt.
+- **Urner Alpen.** Leichtester Weg auf den Gross Wendenstock schon in der Recherche nur angenommen.
+- **Hochalmspitze.** Kleine Schleife am Großen Gößspitz.
+- **Steinschlag** ist nach der Regel des Programms gerechnet, nicht Route für Route angesehen.
 
 ## Fragen mit Vorschlag
 
+1. **Englische Kartennamen.** Drei Karten heißen „Southern Carpathians, Coștila“, „Southern Carpathians, Moldoveanu“ und „Olympus Massif“, so steht es in der Kartenliste. Vorschlag „Bucegi, Coștila“, „Fogarascher Gebirge, Moldoveanu“ und „Olymp“.
+2. **Piz Morteratsch, Südwestgrat (Bernina).** Die Recherche nennt die Route Südwestgrat, beschreibt aber den Weg über die Fuorcla Prievlusa, und die liegt südöstlich vom Gipfel. Name und Beschreibung passen nicht zusammen. Vorschlag, die Linie so lassen und den Namen bei der Namensrunde der Schlussprüfung klären.
+
 ## Berichtigte alte Karten
+
+| Karte | Funde | Ergebnis |
+|---|---|---|
+| 25.1 Bernina und Bergell | Chamanna Coaz 1,3 km daneben | Berichtigt, ohne Neubau. Die Hütte steht jetzt nach der Landkarte (2.607 m im Gelände, soll 2.610 m), der Westgrat am Piz Roseg beginnt dort. Version 2 im Kartenprojekt, beide Prüfungen ja |
+| 25.1 Bernina und Bergell | Südwestgrat Piz Morteratsch | Nicht geändert, siehe Frage 2 |
+| 24.1 Ortler, Adamello, Brenta | Campanile Basso, Spigolo Graffer, Via Armani, Spigolo Fox | Fehlalarm. Die Kletterstellen liegen auf der richtigen Seite, nachgemessen zum Gipfel (Graffer 48 Grad, Armani 3 bis 27 Grad, Fox 108 bis 152 Grad). Der Turm ist nur rund 80 m breit und die Zustiege führen außen herum, das misst die Prüfung mit |
+
+Höhen in beiden Karten nachgesehen (569 steile Ausschnitte von 2 km Breite). Keine Lücke, an der Bernina auch kein auffällig glattes Gebiet. Am Ortler ist ein Ausschnitt ganz im Nordwesten glatter als die übrigen, dort steht keine Route im Verdacht, nicht weiter untersucht.
+
+## Am Programm geändert
+
+- Höhen aus Slowenien (1 m), der Slowakei (2 m) und Polen angeschlossen.
+- Eine von Hand berichtigte Hütte gilt jetzt auch als Start der Routen.
+- In Italien kommt der Laserscan Piemont vor den alten französischen Höhen.
+
+## Wer gebaut hat
+
+Drei Agenten auf dem stärksten Modell bis 02:16 Uhr, dann war dessen Kontingent bis 31.12. verbraucht. Ein neuer Agent auf dem nächststärkeren Modell hat Urner Alpen, Olymp und Rila fertig gemacht.
