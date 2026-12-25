@@ -34,6 +34,7 @@ public sealed partial class Zeitthema
     }
     public override IReadOnlyList<Reiseangebot> Weiterreise(string von, string nach, DateOnly tag) => Angebote(Z.Anmarsch(von, tag.Year, false, K.Kern.Marschregeln).Start, Z.Anmarsch(nach, tag.Year, false, K.Kern.Marschregeln).Start, tag);
     public override Frachtauskunft Fracht(int wer, string ziel, DateOnly tag, bool perSchiff) => Z.Reisen.Fracht(tag, perSchiff, Z.Reisen.DurchSuez(Zuhause(wer), Z.Anmarsch(ziel, tag.Year, false, K.Kern.Marschregeln).Start));
+    public override double Freigepaeck(Reiseart art, double kannTragen, Fahrzeug fahrzeug = Fahrzeug.Keins, int leute = 1) => Z.Reisen.Freigepaeck(art, kannTragen, fahrzeug, leute);
     public override Anmarschauskunft Anmarsch(string ziel, int jahr, bool fliegen = false) => Z.Anmarsch(ziel, jahr, fliegen, K.Kern.Marschregeln).Weg;
 
     /// <summary>

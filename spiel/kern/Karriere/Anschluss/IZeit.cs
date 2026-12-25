@@ -59,6 +59,8 @@ public interface IZeit
     IReadOnlyList<Reiseangebot> Weiterreise(string von, string nach, DateOnly tag);
     /// <summary>Was Fracht dorthin kostet und wann sie da ist (P73, P139).</summary>
     Frachtauskunft Fracht(int wer, string ziel, DateOnly tag, bool perSchiff);
+    /// <summary>So viele kg darf jeder ohne Aufpreis mitnehmen (P132). Bei Trampen, Bahn und Bus ist es, was er tragen kann.</summary>
+    double Freigepaeck(Reiseart art, double kannTragen, Fahrzeug fahrzeug = Fahrzeug.Keins, int leute = 1);
     /// <summary>Der Anmarsch in diesem Jahr (P74).</summary>
     /// <param name="fliegen">Bis zum Flugplatz oder Basislager fliegen, wenn es das dort schon gibt.</param>
     Anmarschauskunft Anmarsch(string ziel, int jahr, bool fliegen = false);
@@ -80,7 +82,7 @@ public interface IZeit
     // ---- Bitten ----
     /// <summary>
     /// Der Spieler betritt den Berg seiner laufenden Fahrt: Lädt die Karte, baut ihre Welt mit der Saat der Karriere und holt dazu, was andere dort zurückgelassen haben und wer gerade unterwegs ist (P115, P116).
-    /// Gibt nein, wenn die Karte auf diesem Rechner fehlt. Dann läuft die Fahrt wie bei allen anderen fern (P329).
+    /// Noch einmal gerufen stellt es nur die Teams wieder dazu, etwa nachdem die Seite mit <see cref="Spielkern.BeginneMitAnderen"/> neu angefangen hat. Gibt nein, wenn die Karte auf diesem Rechner fehlt. Dann läuft die Fahrt wie bei allen anderen fern (P329).
     /// </summary>
     bool BetrittBerg();
     /// <summary>Der Spieler ist fertig: Alle auf der Karte klettern zu Ende, und was dort hängt, steht und an Spur liegt, bleibt in der Welt.</summary>

@@ -58,6 +58,7 @@ public class ZeitPlatzhalter : Thema, IZeit
     public virtual IReadOnlyList<Reiseangebot> Reisearten(int wer, string ziel, DateOnly tag, Fahrzeug fahrzeug = Fahrzeug.Keins, int leute = 1) { var r = Reise(wer, ziel, tag); return new[] { new Reiseangebot(Reiseart.Bahn, r.Kosten / 2, r.TageHin, "", "") }; }
     public virtual IReadOnlyList<Reiseangebot> Weiterreise(string von, string nach, DateOnly tag) { double km = Entfernung(K.Regeln.Berge[von], K.Regeln.Berge[nach]); return new[] { new Reiseangebot(Reiseart.Bahn, (int)(km * .08), Math.Ceiling(km / 900), "", "") }; }
     public virtual Frachtauskunft Fracht(int wer, string ziel, DateOnly tag, bool perSchiff) => perSchiff ? new(.5, 42, 56) : new(8, 0, 0);
+    public virtual double Freigepaeck(Reiseart art, double kannTragen, Fahrzeug fahrzeug = Fahrzeug.Keins, int leute = 1) => kannTragen;
     public virtual Anmarschauskunft Anmarsch(string ziel, int jahr, bool fliegen = false) { var b = K.Regeln.Berge[ziel]; return new("", "", 0, b.Hoehe, Gehtage(b), 0); }
     public virtual bool IstHausberg(int wer, string ziel) => K.Regeln.Berge[ziel].Laender.Contains(K.Regeln.LandDeutsch(K.Bestand[wer].Kletterer.Land));
     public virtual IReadOnlyList<string> Hausberge(int wer) => K.Regeln.Berge.In(K.Regeln.LandDeutsch(K.Bestand[wer].Kletterer.Land)).Select(b => b.Id).ToArray();

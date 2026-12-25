@@ -97,13 +97,14 @@ public static class WeltTests
         const string everest = "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST";
         var (heute, spaeter) = (k.Heute, k.Heute.AddDays(40));
         _ = (k.Zeit.GuteMonate(everest), k.Zeit.Bergtage(everest, Fahrtart.Expedition), k.Zeit.WerIstAm(everest), k.Ruhm.SchonGeschafft(everest), k.Ruhm.ChronikAm(everest), k.Expeditionen.Genehmigung(everest, spaeter, 6), k.Fern.HatBlatt(everest), k.Fern.Routen(everest));
-        foreach (var f in k.Fahrten.Alle) _ = k.Expeditionen.DarfLos(f.Nr);
+        _ = (k.Zeit.Monatswerte(everest), k.Zeit.Anmarsch(everest, heute.Year, true), k.Zeit.Weiterreise(everest, everest, heute), k.Zeit.Sicherheit(everest, spaeter), k.Zeit.Freigepaeck(Reiseart.Bahn, 32), k.Zeit.InDerNaehe());
+        foreach (var f in k.Fahrten.Alle) _ = (k.Expeditionen.DarfLos(f.Nr), k.Zeit.Entfuehrt(f.Nr));
         var leute = k.Bestand.Lebende;
         for (int i = 0; i < leute.Count; i++)
         {
             int w = leute[i].Nummer, x = leute[(i + 1) % leute.Count].Nummer;
             foreach (var f in Enum.GetValues<Faehigkeit>()) _ = (k.Leute.Koennen(w, f), k.Leute.FehltForm(w, f));
-            _ = (k.Leute.KrankBis(w), k.Leute.KannKlettern(w), k.Zeit.Reise(w, everest, spaeter));
+            _ = (k.Leute.KrankBis(w), k.Leute.KannKlettern(w), k.Zeit.Reise(w, everest, spaeter), k.Zeit.Reisearten(w, everest, spaeter), k.Zeit.Fracht(w, everest, spaeter, true), k.Zeit.IstHausberg(w, everest), k.Zeit.Hausberge(w), k.Zeit.WohnenNah(w, x));
             _ = (k.Beziehungen.Vertrauen(w, x), k.Beziehungen.Sympathie(w, x), k.Beziehungen.Kennt(w, x), k.Beziehungen.Bekannte(w), k.Beziehungen.HatPartner(w), k.Beziehungen.Kinder(w), k.Beziehungen.WasSagtDieFamilie(w, everest, heute, spaeter), k.Beziehungen.Mentor(w));
             _ = (k.Planung.Bedeutung(w), k.Planung.Lebenstraum(w), k.Planung.Ziele(w), k.Planung.KaemeMit(w, x, everest, heute, spaeter));
             _ = (k.Expeditionen.Verein(w), k.Expeditionen.Organisiert(w), k.Expeditionen.Eingelagert(w, everest));
