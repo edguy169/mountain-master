@@ -29,6 +29,7 @@ Begonnen 24.12.2026, 22:19. Laufend ergänzt.
 | 168.1 | Meteora | 1.157 | 13 | Beide Prüfungen ja. Türme nach den Umrissen der Landkarte nachgebaut, Recherche lag bis 540 m daneben. Turmformen und Routenverlauf geschätzt, eine Route ohne Linie. |
 | 194.1 | Shawangunks | 185 | 12 | Beide Prüfungen ja. Umriss aus dem Laserscan gerechnet. Die Routen liegen auf 180 m Wand zusammengerückt, in Wirklichkeit verteilen sie sich über die ganze Klippe. |
 | 43.2 | Ogawayama, Yaneiwa | 445 | 12 | Beide Prüfungen ja. Drei Türme aus dem Laserscan, Recherche lag bis 400 m daneben. Einstiege geschätzt. |
+| 191.1 | Peak District | 721 | 36 | Beide Prüfungen ja. Kanten nachgebaut und mit 22 bis 34 m zu hoch, die feinen englischen Höhen waren die ganze Nacht gesperrt. Später neu bauen. |
 
 ## Hängt
 

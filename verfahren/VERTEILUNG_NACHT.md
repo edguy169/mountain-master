@@ -295,7 +295,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 184.1 Fontainebleau, Felsen, Cuvier und Trois Pignons ohne Lage
 - [x] 188.1 Krakauer Jura, Felsen, Gipfel weit weg: Mirów und Podlesice 2,9 km
 - [x] 190.1 Nideggen in der Eifel, Felsen
-- [ ] 191.1 Peak District, Felsen, Stanage Edge ohne Lage, Curbar Edge ohne Lage, Froggatt Edge ohne Lage
+- [x] 191.1 Peak District, Felsen, Stanage Edge ohne Lage, Curbar Edge ohne Lage, Froggatt Edge ohne Lage
 - [ ] 192.1 Peilstein, Felsen
 - [x] 193.1 Pfälzer Felsenland, Felsen
 - [x] 175.1 Adersbach und Teplitz, Felsen
