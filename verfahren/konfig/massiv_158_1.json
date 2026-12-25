@@ -1,0 +1,98 @@
+{
+ "nr": 125,
+ "name": "Krimgebirge",
+ "ordner": "massiv_125_krimgebirge",
+ "stueck": "158.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  125
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32636,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  6,
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1150,
+ "schneegrenze": 3100,
+ "hauptwind_grad": 260,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Ai-Petri",
+   "lat": 44.4492,
+   "lon": 34.0558,
+   "z": 1234,
+   "id": "NEU|Krimgebirge|Ai-Petri",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 1600,
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Gipfel. Die Kartenliste lag 320 m daneben, die Recherche liegt 18 m neben der höchsten Stelle der Höhendaten. Vorschlag zur Berichtigung der Liste liegt bei.",
+  "Die Linien hat das Programm selbst gelegt (rechnen), im Mittel 80 m neben den Punkten der Recherche. Von Hand ist nichts berichtigt.",
+  "Westwand zum Westgipfel. Die Lageprüfung meldet Falsch (gemessen Südsüdost statt West). Das kommt vom langen Zustieg von der Lichtung Chosta-Basch im Süden. Die Wandlinie selbst liegt südwestlich des Hauptgipfels und endet am Westgipfel (253 Grad, 550 m vom Hauptgipfel). So belassen, Lage geschätzt. Dasselbe gilt für den Westgrat (Prüfen).",
+  "Westgipfel, Ostgipfel und die Lichtung Chosta-Basch sind in der Recherche geschätzt und in OpenStreetMap nicht benannt. Der Ostgipfel liegt im Gelände auf 1024 m statt 1100 m.",
+  "Die Höhen sind grob (30 m). Die Zacken am Gipfel und die senkrechte Wand sind deshalb runder und flacher als in Wirklichkeit, die Karte hat nur 3 Wandnetze.",
+  "Gestein Kalk, fest. Die Festigkeit ist geschätzt.",
+  "Baumgrenze 1150 m und Gras bis 1600 m sind geschätzt, damit die Hochfläche (Jaila) Wiese ist und nicht Wald. Der Vorschlag des Programms war 2250 m.",
+  "Satellitenbild Juni bis September. Die Grenze ist ein Ring um alle Routen (88 km², Liste 113), im Südosten endet die Karte am Meer.",
+  "Südwand des Ai-Petri nachgeformt, in den freien 30-m-Höhen ist sie zu flach. Zacken und Türme fehlen weiter."
+ ],
+ "wandform": {
+  "nur": [
+   [
+    44.44437,
+    34.05077,
+    380
+   ],
+   [
+    44.44499,
+    34.05597,
+    350
+   ],
+   [
+    44.44778,
+    34.06075,
+    350
+   ],
+   [
+    44.45087,
+    34.06422,
+    350
+   ],
+   [
+    44.45428,
+    34.06725,
+    300
+   ]
+  ]
+ }
+}
