@@ -1,0 +1,903 @@
+{
+ "nr": 92,
+ "name": "Cederberg",
+ "ordner": "massiv_92_cederberg",
+ "stueck": "103.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  92
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32734,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "S",
+ "bild_monate": [
+  2,
+  3,
+  4,
+  10,
+  11
+ ],
+ "baumgrenze": 500,
+ "schneegrenze": 9999,
+ "hauptwind_grad": 293,
+ "gestein": {
+  "standard": "Quarzsandstein",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Tafelberg",
+   "lat": -32.41194,
+   "lon": 19.20528,
+   "z": 1969,
+   "id": "NEU|Cederberg|Tafelberg",
+   "suche_m": 150
+  },
+  {
+   "name": "Sneeuberg",
+   "lat": -32.50722,
+   "lon": 19.15278,
+   "z": 2027,
+   "id": "NEU|Cederberg|Sneeuberg",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "Tafelberg, Südwestwand": 4
+ },
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "lawine_faktor": 0,
+ "schattenseite": "Süd",
+ "grenze_linie": [
+  [
+   -32.4024,
+   19.19
+  ],
+  [
+   -32.4013,
+   19.21
+  ],
+  [
+   -32.401,
+   19.234
+  ],
+  [
+   -32.41,
+   19.246
+  ],
+  [
+   -32.425,
+   19.247
+  ],
+  [
+   -32.4386,
+   19.2381
+  ],
+  [
+   -32.455,
+   19.226
+  ],
+  [
+   -32.472,
+   19.23
+  ],
+  [
+   -32.492,
+   19.242
+  ],
+  [
+   -32.51,
+   19.236
+  ],
+  [
+   -32.531,
+   19.222
+  ],
+  [
+   -32.531,
+   19.19
+  ],
+  [
+   -32.531,
+   19.165
+  ],
+  [
+   -32.533,
+   19.14
+  ],
+  [
+   -32.515,
+   19.122
+  ],
+  [
+   -32.49,
+   19.117
+  ],
+  [
+   -32.468,
+   19.119
+  ],
+  [
+   -32.445,
+   19.108
+  ],
+  [
+   -32.42,
+   19.103
+  ],
+  [
+   -32.407,
+   19.108
+  ],
+  [
+   -32.404,
+   19.13
+  ],
+  [
+   -32.4,
+   19.15
+  ],
+  [
+   -32.4005,
+   19.177
+  ]
+ ],
+ "wandform": {
+  "weg_m": 50,
+  "ab": 40,
+  "voll": 50,
+  "min_hoehe": 60,
+  "glatt_m": 30,
+  "pfeiler_m": 6,
+  "pfeiler_breit": 35,
+  "nur": [
+   [
+    -32.4115,
+    19.2045,
+    420
+   ]
+  ],
+  "schonen": [
+   {
+    "name": "Normalweg",
+    "breit": 40,
+    "linie": [
+     [
+      -32.4135,
+      19.20173
+     ],
+     [
+      -32.41355,
+      19.20201
+     ],
+     [
+      -32.41372,
+      19.20259
+     ],
+     [
+      -32.41373,
+      19.20326
+     ],
+     [
+      -32.41378,
+      19.20344
+     ],
+     [
+      -32.41361,
+      19.20341
+     ],
+     [
+      -32.41373,
+      19.20388
+     ],
+     [
+      -32.41386,
+      19.20424
+     ],
+     [
+      -32.41377,
+      19.20451
+     ],
+     [
+      -32.41394,
+      19.20484
+     ],
+     [
+      -32.41404,
+      19.20521
+     ],
+     [
+      -32.41405,
+      19.20565
+     ],
+     [
+      -32.41419,
+      19.20607
+     ],
+     [
+      -32.41434,
+      19.2066
+     ],
+     [
+      -32.41445,
+      19.207
+     ],
+     [
+      -32.41452,
+      19.20713
+     ],
+     [
+      -32.41468,
+      19.20721
+     ],
+     [
+      -32.41479,
+      19.20743
+     ],
+     [
+      -32.41494,
+      19.20775
+     ],
+     [
+      -32.41502,
+      19.20814
+     ],
+     [
+      -32.41502,
+      19.20842
+     ],
+     [
+      -32.41492,
+      19.20879
+     ],
+     [
+      -32.41489,
+      19.2091
+     ],
+     [
+      -32.41472,
+      19.20934
+     ],
+     [
+      -32.41445,
+      19.20957
+     ],
+     [
+      -32.41432,
+      19.20959
+     ],
+     [
+      -32.41413,
+      19.20937
+     ],
+     [
+      -32.41402,
+      19.20915
+     ],
+     [
+      -32.41389,
+      19.20913
+     ],
+     [
+      -32.41374,
+      19.20918
+     ],
+     [
+      -32.41357,
+      19.2093
+     ],
+     [
+      -32.41344,
+      19.2091
+     ],
+     [
+      -32.41335,
+      19.2089
+     ],
+     [
+      -32.41316,
+      19.20842
+     ],
+     [
+      -32.41303,
+      19.20816
+     ],
+     [
+      -32.41308,
+      19.20788
+     ],
+     [
+      -32.41288,
+      19.20762
+     ],
+     [
+      -32.41279,
+      19.20724
+     ],
+     [
+      -32.41279,
+      19.20693
+     ],
+     [
+      -32.41268,
+      19.20676
+     ],
+     [
+      -32.41239,
+      19.20652
+     ],
+     [
+      -32.41222,
+      19.20622
+     ],
+     [
+      -32.41211,
+      19.20579
+     ],
+     [
+      -32.412,
+      19.20541
+     ],
+     [
+      -32.41199,
+      19.20497
+     ]
+    ]
+   }
+  ]
+ },
+ "tuerme": [
+  {
+   "name": "The Spout",
+   "lat": -32.416,
+   "lon": 19.2089,
+   "z": 1964,
+   "flanke": 70,
+   "grat_m": 30,
+   "grat_grad": 130
+  }
+ ],
+ "orte_korrektur": {
+  "Welbedacht-Höhle": {
+   "lat": -32.4088,
+   "lon": 19.1823,
+   "z": 1380
+  },
+  "Spout-Höhle": {
+   "lat": -32.41499,
+   "lon": 19.20735,
+   "z": 1836
+  },
+  "Sattel zwischen Tafelberg und Spout": {
+   "lat": -32.41402,
+   "lon": 19.20915,
+   "z": 1895
+  },
+  "Sattel unter dem Gipfel": {
+   "lat": -32.51196,
+   "lon": 19.154805,
+   "z": 1835
+  }
+ },
+ "wegpunkte_neu": {
+  "MM_NEU_TAFELBERG_LEICHTESTER_WEG": {
+   "punkte": [
+    [
+     "Parkplatz Welbedacht",
+     -32.4115,
+     19.165,
+     1056
+    ],
+    [
+     "Punkt",
+     -32.4095,
+     19.1745,
+     1254
+    ],
+    [
+     "Welbedacht-Höhle",
+     -32.409,
+     19.1822,
+     1387
+    ],
+    [
+     "Fahrspur über Welbedacht",
+     -32.4121,
+     19.1932,
+     1534
+    ],
+    [
+     "Punkt",
+     -32.41271,
+     19.19809,
+     1656
+    ],
+    [
+     "Punkt",
+     -32.4135,
+     19.20173,
+     1688
+    ],
+    [
+     "Punkt",
+     -32.41394,
+     19.20484,
+     1797
+    ],
+    [
+     "Spout-Höhle unter dem Sattel",
+     -32.41452,
+     19.20713,
+     1863
+    ],
+    [
+     "Punkt",
+     -32.41492,
+     19.2086,
+     1864
+    ],
+    [
+     "Sattel zwischen Tafelberg und Spout",
+     -32.41402,
+     19.20915,
+     1895
+    ],
+    [
+     "Fuß der Gipfelrinne bei der Pillar Box",
+     -32.41357,
+     19.2092,
+     1895
+    ],
+    [
+     "Punkt",
+     -32.4133,
+     19.2088,
+     1908
+    ],
+    [
+     "Spreizschritt in die Wasserrinne",
+     -32.41316,
+     19.20842,
+     1913
+    ],
+    [
+     "Ausstieg an der Kette",
+     -32.41288,
+     19.20762,
+     1928
+    ],
+    [
+     "Gipfel Tafelberg",
+     -32.41194,
+     19.20528,
+     1968
+    ]
+   ],
+   "enden": [
+    1387,
+    1863,
+    1895,
+    1908,
+    1913,
+    1928
+   ]
+  },
+  "MM_NEU_SNEEUBERG_LEICHTESTER_WEG": {
+   "punkte": [
+    [
+     "Eikeboom",
+     -32.45467,
+     19.17006,
+     916
+    ],
+    [
+     "Punkt",
+     -32.454841,
+     19.169931,
+     916
+    ],
+    [
+     "Punkt",
+     -32.455224,
+     19.168921,
+     921
+    ],
+    [
+     "Punkt",
+     -32.45875,
+     19.162913,
+     955
+    ],
+    [
+     "Punkt",
+     -32.461701,
+     19.16021,
+     972
+    ],
+    [
+     "Punkt",
+     -32.463625,
+     19.158576,
+     1000
+    ],
+    [
+     "Punkt",
+     -32.464183,
+     19.156879,
+     1017
+    ],
+    [
+     "Punkt",
+     -32.46452,
+     19.155884,
+     1037
+    ],
+    [
+     "Punkt",
+     -32.464674,
+     19.155402,
+     1048
+    ],
+    [
+     "Punkt",
+     -32.464969,
+     19.154319,
+     1072
+    ],
+    [
+     "Punkt",
+     -32.465011,
+     19.156159,
+     1085
+    ],
+    [
+     "Punkt",
+     -32.46593,
+     19.157321,
+     1092
+    ],
+    [
+     "Punkt",
+     -32.466261,
+     19.157921,
+     1104
+    ],
+    [
+     "Punkt",
+     -32.466366,
+     19.157006,
+     1119
+    ],
+    [
+     "Punkt",
+     -32.466879,
+     19.156197,
+     1149
+    ],
+    [
+     "Punkt",
+     -32.467976,
+     19.155022,
+     1165
+    ],
+    [
+     "Punkt",
+     -32.469102,
+     19.155895,
+     1177
+    ],
+    [
+     "Punkt",
+     -32.470233,
+     19.157685,
+     1177
+    ],
+    [
+     "Punkt",
+     -32.471767,
+     19.159561,
+     1196
+    ],
+    [
+     "Punkt",
+     -32.475312,
+     19.15952,
+     1233
+    ],
+    [
+     "Punkt",
+     -32.476663,
+     19.162945,
+     1223
+    ],
+    [
+     "Punkt",
+     -32.478727,
+     19.165193,
+     1230
+    ],
+    [
+     "Punkt",
+     -32.480252,
+     19.167328,
+     1253
+    ],
+    [
+     "Punkt",
+     -32.481474,
+     19.166132,
+     1277
+    ],
+    [
+     "Punkt",
+     -32.481967,
+     19.160701,
+     1273
+    ],
+    [
+     "Punkt",
+     -32.482533,
+     19.160247,
+     1277
+    ],
+    [
+     "Punkt",
+     -32.485615,
+     19.160129,
+     1299
+    ],
+    [
+     "Punkt",
+     -32.486171,
+     19.156524,
+     1313
+    ],
+    [
+     "Sneeuberg-Hütte",
+     -32.48676,
+     19.15253,
+     1316
+    ],
+    [
+     "Punkt",
+     -32.490059,
+     19.15182,
+     1322
+    ],
+    [
+     "Punkt",
+     -32.492163,
+     19.154878,
+     1336
+    ],
+    [
+     "Punkt",
+     -32.494769,
+     19.156602,
+     1382
+    ],
+    [
+     "Punkt",
+     -32.495963,
+     19.157453,
+     1409
+    ],
+    [
+     "Punkt",
+     -32.497352,
+     19.156478,
+     1420
+    ],
+    [
+     "Punkt",
+     -32.499085,
+     19.158029,
+     1423
+    ],
+    [
+     "Punkt",
+     -32.500773,
+     19.160221,
+     1402
+    ],
+    [
+     "Punkt",
+     -32.502899,
+     19.162061,
+     1365
+    ],
+    [
+     "Punkt",
+     -32.506119,
+     19.164234,
+     1400
+    ],
+    [
+     "Biwakplatz am Abzweig",
+     -32.507188,
+     19.165097,
+     1418
+    ],
+    [
+     "Punkt",
+     -32.507789,
+     19.164744,
+     1429
+    ],
+    [
+     "Punkt",
+     -32.508337,
+     19.163708,
+     1472
+    ],
+    [
+     "Punkt",
+     -32.509068,
+     19.162626,
+     1515
+    ],
+    [
+     "Punkt",
+     -32.510333,
+     19.162079,
+     1554
+    ],
+    [
+     "Punkt",
+     -32.510592,
+     19.159353,
+     1607
+    ],
+    [
+     "Punkt",
+     -32.511189,
+     19.158113,
+     1672
+    ],
+    [
+     "Punkt",
+     -32.511127,
+     19.157403,
+     1717
+    ],
+    [
+     "Punkt",
+     -32.511214,
+     19.156651,
+     1761
+    ],
+    [
+     "Punkt",
+     -32.511384,
+     19.156343,
+     1776
+    ],
+    [
+     "Punkt",
+     -32.511742,
+     19.155944,
+     1799
+    ],
+    [
+     "Sattel unter dem Gipfel",
+     -32.51196,
+     19.154805,
+     1835
+    ],
+    [
+     "Nische am Grat",
+     -32.511192,
+     19.154829,
+     1858
+    ],
+    [
+     "Breites ausgesetztes Band",
+     -32.51007,
+     19.154999,
+     1907
+    ],
+    [
+     "Erster Kamin mit Tunnel",
+     -32.509284,
+     19.154834,
+     1946
+    ],
+    [
+     "Punkt",
+     -32.508503,
+     19.154592,
+     1955
+    ],
+    [
+     "Zweiter Kamin beim großen Block",
+     -32.508168,
+     19.153794,
+     1970
+    ],
+    [
+     "Letzter kurzer Kamin",
+     -32.50722,
+     19.15278,
+     2024
+    ],
+    [
+     "Gipfel Sneeuberg",
+     -32.50722,
+     19.15278,
+     2024
+    ]
+   ],
+   "enden": [
+    1316,
+    1418,
+    1835,
+    1858,
+    1907,
+    1946,
+    1955,
+    1970,
+    2024
+   ]
+  },
+  "MM_NEU_TAFELBERG_CENTRAL_DIRECT": {
+   "punkte": [
+    [
+     "Einstieg rechts vom Frontal",
+     -32.41283,
+     19.20383,
+     1804
+    ],
+    [
+     "Wandmitte",
+     -32.412448,
+     19.204344,
+     1878
+    ],
+    [
+     "Massive helle Schuppe am oberen Rand",
+     -32.4124,
+     19.2047,
+     1950
+    ],
+    [
+     "Gipfel Tafelberg",
+     -32.41194,
+     19.20523,
+     1968
+    ]
+   ],
+   "enden": [
+    1878,
+    1950
+   ]
+  }
+ },
+ "wegpunkte_grund": "Normalweg nach dem Weg in OpenStreetMap über den Sattel zwischen Tafelberg und Spout im Südosten, am Sneeuberg nach den Wegen Sneeuberg, Duiwelsgat und Descent gully",
+ "leichteste_frei_grund": {
+  "Tafelberg, Südwestwand": "Die Route „Tafelberg Frontal“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e02a004": 4
+ },
+ "offen_punkte": [
+  "Die Karte ist 164 km² groß statt der geplanten 250. Sie reicht vom Uitkykpass bis zum Dwarsrivier und enthält beide Ziele, alle Routen und die Orte der Recherche.",
+  "Es gibt frei nur 30-m-Höhen. Die Gipfelwand des Tafelbergs ist darin verwaschen und wurde steiler nachgeformt, Bänder, Risse und Kamine sind geschätzt.",
+  "The Spout steht nach OpenStreetMap südöstlich des Tafelbergs und nicht nordwestlich wie in der Recherche. Seine Form ist ein einfacher Felsturm von 1.964 m, rund 100 m über den freien Höhen.",
+  "Der Normalweg am Tafelberg und der am Sneeuberg folgen den Wegen in OpenStreetMap. Die Höhen einzelner Wegpunkte weichen deshalb von der Recherche ab, die Spout-Höhle liegt rund 100 m höher.",
+  "Die neun Kletterrouten an der Südwestwand des Tafelbergs liegen eng nebeneinander, ihre Lage ist geschätzt. Am linken Wandende laufen fünf Linien in einem Punkt zusammen.",
+  "Im Südwinter fällt dort gelegentlich Schnee. Dauerhafter Schnee und Lawinen sind nicht eingetragen.",
+  "Der Bewuchs ist Buschland und steht in der Karte als Wiese. Einzelne Zedern und Bäume an den Bächen fehlen."
+ ],
+ "gras_bis": 2100
+}
