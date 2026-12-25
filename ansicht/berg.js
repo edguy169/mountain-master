@@ -165,7 +165,7 @@ const himmel=new THREE.Mesh(new THREE.SphereGeometry(150000,24,12),new THREE.Sha
 himmel.frustumCulled=false;himmel.renderOrder=1e9;szene.add(himmel);
 const welt=new THREE.Group();szene.add(welt);let kacheln=new Map(),wandnetze=[];
 async function ladeMassiv(e){
- for(const k of kacheln.values())k.weg();kacheln=new Map();kq.clear();while(welt.children.length)welt.remove(welt.children[0]);wandnetze=[];S.paint=[];S.route=null;S.hover=-1;S.W=null;WV.w=null;S.vorn=false;E=leereEbene();
+ for(const k of kacheln.values())k.weg();kacheln=new Map();kq.clear();for(const t of S.bildCache.values())t.then(b=>b.dispose()).catch(()=>{});S.bildCache=new Map();while(welt.children.length)welt.remove(welt.children[0]);wandnetze=[];S.paint=[];S.route=null;S.hover=-1;S.W=null;WV.w=null;S.vorn=false;E=leereEbene();
  const O=(e.basis||BASIS)+e.ordner+'/';S.O=O;const K=S.K=await hol(O+'massiv.json','json');const fjp=hol(O+'felder.json','json'),[fj,fb,nb,ro,or]=await Promise.all([fjp,fjp.then(fj=>fj.datei?hol(O+fj.datei,'gz').then(b=>felderAus(b,fj)):hol(O+'felder.bin')),opt.ohneNachbarn?null:hol(O+'nachbarn.json','json').then(nj=>nj.datei?hol(O+nj.datei,'gz').then(nachbarnAus):hol(O+'nachbarn.bin')),hol(O+'routen.json','json'),hol(O+'orte.json','json')]);
  S.fj=fj;S.n=fj.n;S.F=spalten(fj,fb);S.routen=ro.map(r=>{if(!r.folgt)return r;const z=ro.find(q=>q.id===r.folgt);return z?{...z,id:r.id,name:r.name,offen:r.offen,quellen:r.quellen,folgt:r.folgt}:r}).filter(r=>r.felder.length||!r.folgt);S.orte=or;
  if(nb)nachbarliste(nb);
@@ -216,7 +216,8 @@ function muster(n,fein){const s=mobil?4:fein?1:2;if(teile[s])return teile[s];con
  return teile[s]={s,g,uv:new THREE.BufferAttribute(uv,2),ix:new THREE.BufferAttribute(new Uint32Array(ix),1),rand}}
 class Kachel{
  constructor(st,X,Y){this.st=st;this.X=X;this.Y=Y;this.z='neu';const r=S.K.pyramide.stufen[st].res;this.res=r;this.x0=X*512*r;this.y0=Y*512*r;this.gr=512*r}
- async lade(){if(this.z!=='neu')return;this.z='lädt';try{const k=await holKachel(this.st,this.X,this.Y),n=513,r=this.res,h=k.h;
+ async lade(){if(this.z!=='neu')return;this.z='lädt';const O=S.O;try{const k=await holKachel(this.st,this.X,this.Y);if(S.O!==O)return;      // inzwischen eine andere Gegend, deren Kacheln heissen genauso
+  const n=513,r=this.res,h=k.h;
   const nd=new Uint8Array(n*n*4),q=1/(2*r);let lo=1e9,hi=-1e9;for(let i=0;i<n;i++){const z=i*n,zo=i?z-n:z,zu=i<n-1?z+n:z;for(let j=0;j<n;j++){const v=h[z+j],nx=(h[j?z+j-1:z]-h[j<n-1?z+j+1:z+j])*q,nz=(h[zo+j]-h[zu+j])*q,l=127.5/Math.sqrt(nx*nx+1+nz*nz),o=4*(z+j);nd[o]=nx*l+127.5;nd[o+1]=l+127.5;nd[o+2]=nz*l+127.5;nd[o+3]=255;if(v<lo)lo=v;if(v>hi)hi=v}}
   const tn=new THREE.DataTexture(nd,n,n,THREE.RGBAFormat);tn.minFilter=tn.magFilter=THREE.LinearFilter;tn.needsUpdate=true;const ti=idTex(k.id,n,n);
   // Bild: eigenes oder Ausschnitt des Vorfahren

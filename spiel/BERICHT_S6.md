@@ -33,6 +33,7 @@ Neue Karten erscheinen von selbst, sobald sie im Kartenprojekt liegen. Ihr Name 
 ## Dabei gefunden und behoben
 
 - Auf den neuen Karten standen im englischen Spiel deutsche Routennamen. Jetzt übersetzt eine Wortliste (`titel.json`) alles, was kein Eigenname ist, rund 3.500 der 5.600 Namen. Eigennamen wie Schusterweg bleiben.
+- Wer nacheinander zwei Gegenden in 3D ansah, bekam auf der zweiten die Satellitenbilder der ersten. So lag am Everest grüne Alpenwiese, auch auf dem alten Foto. Jetzt stimmen die Bilder.
 - Die 3D-Ansicht schaute auf Berge ohne steile Wand fast senkrecht von oben. Jetzt sieht man K2, Fuji und Mount Vinson schräg von vorn.
 - Über Schnee und Gletscher liefen dünne dunkle Striche, die Ränder der Kacheln. Sie sind weg.
 - Das Schild des eigenen Bergs verschwand manchmal hinter dem eines Nachbarn, jetzt geht es vor.
@@ -46,8 +47,11 @@ Neue Karten erscheinen von selbst, sobald sie im Kartenprojekt liegen. Ihr Name 
 | Prüfung | Ergebnis |
 |---|---|
 | Auf jeder wählbaren Karte eine ganze Tour, ohne Fenster | 308 Karten, keine Fehler, längste Szene 1,7 s |
-| Zehn Karten im Browser: Großglockner (die größte), Fuji, Mount Vinson, Falkenstein, K2, Fitz Roy, Mount Kenya, Cordillera Blanca, Ben Nevis, Denali | @ZEHN@ |
-@REST@
+| Zehn Karten im Browser: Großglockner (die größte), Fuji, Mount Vinson, Falkenstein, K2, Fitz Roy, Mount Kenya, Cordillera Blanca, Ben Nevis, Denali | Alle öffnen in 3D und die Tour geht los, die Karte ist nach 1,3 bis 4,3 s da (Grenze 5) |
+| 100 ganze Touren im Browser, jede zweite irgendwo auf der Welt | grün, 2.126 Schritte, 39 mal zugemacht und wieder geladen |
+| 150 weitere ganze Touren ohne Fenster | grün |
+| Neue Seiten und Texte in beiden Größen, Englisch und Deutsch | nichts abgeschnitten, nichts übereinander |
+@GESAMT@
 
 Zum Nachstellen: `probe_oberflaeche.py --nur fotos_nachtraege`, `--nur zehn_karten,karten_fotos`, und für alle Karten `ganze-karten`.
 
@@ -67,6 +71,7 @@ Zum Nachstellen: `probe_oberflaeche.py --nur fotos_nachtraege`, `--nur zehn_kart
 3. **54 Fuji:** Auf dem Satellitenbild liegen Wolken über dem halben Berg.
 4. **47 Sächsische Schweiz:** Rings um den Falkenstein fehlen Stücke vom Gelände, in der Ferne schweben Inseln am Himmel. Bei Klettergärten ist das wohl überall so.
 5. **14 Denali:** Von weitem sieht man rechts den gezackten Rand der Karte.
+6. **Bemerkungen im Routennamen:** Bei neun Routen steht ein Vermerk im Namen, den der Spieler liest, zum Beispiel „Nordgrat, Verlauf nicht belegt“ (vier auf 08 Drei Zinnen, drei auf 01 Everest, eine auf 03 Broad Peak, eine auf 68 Hohe Tatra). In Klammern gesetzt, wäre er unsichtbar.
 
 ## Wie man eine neue Art Tour in die Auswahl hängt (für S8.2)
 
