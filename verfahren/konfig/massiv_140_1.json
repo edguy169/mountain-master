@@ -1,0 +1,546 @@
+{
+ "nr": 109,
+ "name": "Himachal Himalaya, Hanuman Tibba",
+ "ordner": "massiv_109_himachal_himalaya_hanuman_tibba",
+ "stueck": "140.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  109
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32643,
+ "hoehen": [
+  "nasa_hma"
+ ],
+ "rgi": 14,
+ "halbkugel": "N",
+ "bild_monate": [
+  9,
+  10
+ ],
+ "baumgrenze": 3600,
+ "schneegrenze": 4900,
+ "hauptwind_grad": 263,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": [],
+  "gebiete": [],
+  "text": "nach allgemeiner Kenntnis der Gegend"
+ },
+ "gipfel": [
+  {
+   "name": "Hanuman Tibba",
+   "lat": 32.341994,
+   "lon": 77.041033,
+   "z": 5982,
+   "id": "OBJ_HIMALAYA_HIMACHAL_HIMALAYA_HANUMAN_TIBBA",
+   "suche_m": 300,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 86 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Höhen: High Mountain Asia 8-meter DEM Mosaics V1 (D. Shean, NASA NSIDC DAAC, 2017)",
+  "Höhen in den Lücken: Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Gletscher: Randolph Glacier Inventory (CC BY 4.0)",
+  "Fließgeschwindigkeit: NASA ITS_LIVE",
+  "Wind: NOAA/NCEP Reanalysis"
+ ],
+ "zu_pruefen": [],
+ "hma_kacheln": [
+  503
+ ],
+ "hoehen_name": "NASA HMA 8 m (Kacheln 503, 2002 bis 2016), Lücken Copernicus GLO-30, gerechnet auf 10 m",
+ "gras_bis": 4300,
+ "grob_rand": [
+  0.12,
+  0.14,
+  0.12,
+  0.14
+ ],
+ "ziel_nah_m": 2500,
+ "bild_teile": 6,
+ "bild_anzahl": 4,
+ "schnee_ab": 4400,
+ "wege_bis_z": 5000,
+ "einheit_klein_km2": 50,
+ "einheit_gross_km2": 170,
+ "offen_punkte": [
+  "**Lagen.** Die Routen hat das Programm auf Grate, Rinnen und Gletscher gelegt, sie sind geschätzt.",
+  "**Gestein.** Nach allgemeiner Kenntnis der Gegend."
+ ],
+ "orte_korrektur": {
+  "Basislager im Manalsu-Tal": {
+   "lat": 32.3028,
+   "lon": 77.0786,
+   "z": 4502
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_HANUMAN_TIBBA_SOUTHWEST_RIDGE_NORMAL_ROUTE": {
+   "punkte": [
+    [
+     "Basislager Beas Kund",
+     32.360545,
+     77.081403,
+     3595
+    ],
+    [
+     "Punkt auf 3607 m",
+     32.359841,
+     77.080325,
+     3607
+    ],
+    [
+     "Punkt auf 3625 m",
+     32.358959,
+     77.079136,
+     3625
+    ],
+    [
+     "Punkt auf 3633 m",
+     32.358967,
+     77.078605,
+     3633
+    ],
+    [
+     "Punkt auf 3643 m",
+     32.358529,
+     77.077851,
+     3643
+    ],
+    [
+     "Punkt auf 3656 m",
+     32.358363,
+     77.076997,
+     3656
+    ],
+    [
+     "Punkt auf 3674 m",
+     32.357744,
+     77.076239,
+     3674
+    ],
+    [
+     "Punkt auf 3696 m",
+     32.357853,
+     77.075073,
+     3696
+    ],
+    [
+     "Punkt auf 3707 m",
+     32.357872,
+     77.073904,
+     3707
+    ],
+    [
+     "Punkt auf 3728 m",
+     32.358074,
+     77.072634,
+     3728
+    ],
+    [
+     "Punkt auf 3747 m",
+     32.358093,
+     77.071465,
+     3747
+    ],
+    [
+     "Punkt auf 3767 m",
+     32.358112,
+     77.070297,
+     3767
+    ],
+    [
+     "Punkt auf 3791 m",
+     32.358133,
+     77.069023,
+     3791
+    ],
+    [
+     "Punkt auf 3814 m",
+     32.3577,
+     77.06795,
+     3814
+    ],
+    [
+     "Punkt auf 3843 m",
+     32.35772,
+     77.066676,
+     3843
+    ],
+    [
+     "Punkt auf 3856 m",
+     32.357369,
+     77.066136,
+     3856
+    ],
+    [
+     "Punkt auf 3894 m",
+     32.357391,
+     77.064755,
+     3894
+    ],
+    [
+     "Punkt auf 3939 m",
+     32.357416,
+     77.063268,
+     3939
+    ],
+    [
+     "Punkt auf 3990 m",
+     32.35744,
+     77.061781,
+     3990
+    ],
+    [
+     "Punkt auf 4044 m",
+     32.357462,
+     77.060401,
+     4044
+    ],
+    [
+     "Punkt auf 4110 m",
+     32.357487,
+     77.058914,
+     4110
+    ],
+    [
+     "Punkt auf 4190 m",
+     32.357511,
+     77.057427,
+     4190
+    ],
+    [
+     "Punkt auf 4279 m",
+     32.357445,
+     77.055937,
+     4279
+    ],
+    [
+     "Punkt auf 4301 m",
+     32.357268,
+     77.055721,
+     4301
+    ],
+    [
+     "Punkt auf 4390 m",
+     32.357374,
+     77.054767,
+     4390
+    ],
+    [
+     "Punkt auf 4498 m",
+     32.35739,
+     77.053811,
+     4498
+    ],
+    [
+     "Punkt auf 4569 m",
+     32.356684,
+     77.052839,
+     4569
+    ],
+    [
+     "Punkt auf 4641 m",
+     32.355888,
+     77.051865,
+     4641
+    ],
+    [
+     "Punkt auf 4700 m",
+     32.355813,
+     77.050907,
+     4700
+    ],
+    [
+     "Punkt auf 4821 m",
+     32.354929,
+     77.049824,
+     4821
+    ],
+    [
+     "Punkt auf 4841 m",
+     32.354747,
+     77.049926,
+     4841
+    ],
+    [
+     "Punkt auf 4907 m",
+     32.354399,
+     77.049175,
+     4907
+    ],
+    [
+     "Solang-Pass (Bruce-Pass)",
+     32.353865,
+     77.048738,
+     4969
+    ],
+    [
+     "Punkt auf 4852 m",
+     32.3551,
+     77.0443,
+     4852
+    ],
+    [
+     "Punkt auf 4707 m",
+     32.3523,
+     77.0356,
+     4707
+    ],
+    [
+     "Punkt auf 4609 m",
+     32.3467,
+     77.0279,
+     4609
+    ],
+    [
+     "Punkt auf 4646 m",
+     32.3425,
+     77.024,
+     4646
+    ],
+    [
+     "Punkt auf 4980 m",
+     32.3397,
+     77.0274,
+     4980
+    ],
+    [
+     "Querung der Westseite",
+     32.3366,
+     77.0318,
+     5270
+    ],
+    [
+     "Punkt auf 5216 m",
+     32.3345,
+     77.0365,
+     5216
+    ],
+    [
+     "Fuß des Südgrats",
+     32.3356,
+     77.0388,
+     5528
+    ],
+    [
+     "Punkt auf 5683 m",
+     32.3383,
+     77.0388,
+     5683
+    ],
+    [
+     "Punkt auf 5824 m",
+     32.3397,
+     77.0392,
+     5824
+    ],
+    [
+     "Gipfel Hanuman Tibba",
+     32.341994,
+     77.041033,
+     5982
+    ]
+   ],
+   "enden": [
+    4969,
+    5270,
+    5528
+   ]
+  },
+  "MM_NEU_HANUMAN_TIBBA_SUEDWAND_OSTGRAT": {
+   "punkte": [
+    [
+     "Basislager im Manalsu-Tal",
+     32.3028,
+     77.0786,
+     4502
+    ],
+    [
+     "Punkt auf 4698 m",
+     32.3101,
+     77.0748,
+     4698
+    ],
+    [
+     "Lager 1 über den Moränen",
+     32.3158,
+     77.0692,
+     4825
+    ],
+    [
+     "Punkt auf 4946 m",
+     32.3229,
+     77.0681,
+     4946
+    ],
+    [
+     "Punkt auf 5013 m",
+     32.327,
+     77.06,
+     5013
+    ],
+    [
+     "Lager 2 unter dem Eisbruch",
+     32.326875,
+     77.050148,
+     4888
+    ],
+    [
+     "Punkt auf 4940 m",
+     32.327694,
+     77.049741,
+     4940
+    ],
+    [
+     "Punkt auf 4957 m",
+     32.328144,
+     77.049751,
+     4957
+    ],
+    [
+     "Punkt auf 4970 m",
+     32.328786,
+     77.049128,
+     4970
+    ],
+    [
+     "Punkt auf 4989 m",
+     32.329871,
+     77.04894,
+     4989
+    ],
+    [
+     "Punkt auf 5044 m",
+     32.330875,
+     77.048219,
+     5044
+    ],
+    [
+     "Punkt auf 5093 m",
+     32.331778,
+     77.048134,
+     5093
+    ],
+    [
+     "Eisstufen der Südwand",
+     32.332872,
+     77.047415,
+     5118
+    ],
+    [
+     "Punkt auf 5132 m",
+     32.333233,
+     77.047423,
+     5132
+    ],
+    [
+     "Punkt auf 5143 m",
+     32.3336,
+     77.047006,
+     5143
+    ],
+    [
+     "Punkt auf 5193 m",
+     32.334412,
+     77.047024,
+     5193
+    ],
+    [
+     "Punkt auf 5209 m",
+     32.334687,
+     77.046712,
+     5209
+    ],
+    [
+     "Punkt auf 5252 m",
+     32.335769,
+     77.046736,
+     5252
+    ],
+    [
+     "Punkt auf 5394 m",
+     32.336941,
+     77.046763,
+     5394
+    ],
+    [
+     "Punkt auf 5469 m",
+     32.338115,
+     77.046683,
+     5469
+    ],
+    [
+     "Punkt auf 5515 m",
+     32.33929,
+     77.046497,
+     5515
+    ],
+    [
+     "Ausstieg zum Ostgrat",
+     32.339658,
+     77.04608,
+     5568
+    ],
+    [
+     "Punkt auf 5701 m",
+     32.34067,
+     77.044828,
+     5701
+    ],
+    [
+     "Punkt auf 5738 m",
+     32.340863,
+     77.044089,
+     5738
+    ],
+    [
+     "Gelbe Felsaufschwünge",
+     32.340877,
+     77.043239,
+     5762
+    ],
+    [
+     "Punkt auf 5776 m",
+     32.340885,
+     77.042708,
+     5776
+    ],
+    [
+     "Punkt auf 5875 m",
+     32.34144,
+     77.041871,
+     5875
+    ],
+    [
+     "Gipfel Hanuman Tibba",
+     32.341994,
+     77.041033,
+     5982
+    ]
+   ],
+   "enden": [
+    4825,
+    4888,
+    5118,
+    5568,
+    5762
+   ]
+  }
+ },
+ "wegpunkte_grund": "Nach der Beschreibung auf das Gelände gelegt.",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}

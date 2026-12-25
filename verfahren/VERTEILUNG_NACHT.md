@@ -352,7 +352,7 @@ Er steht im Auftrag des Auftraggebers. Als eine Zeile `Authorization: Bearer <Sc
 - [x] 251.1 Kongur Shan, Muztagh Ata, 113 km²
 - [ ] 250.1 Kongur Tagh, 221 km²
 - [x] 139.1 Himachal Himalaya, Indrasan, 141 km²
-- [ ] 140.1 Himachal Himalaya, Hanuman Tibba, 113 km²
+- [x] 140.1 Himachal Himalaya, Hanuman Tibba, 113 km²
 
 ## Liste N, Himalaya und China
 
