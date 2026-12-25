@@ -14,7 +14,7 @@ Reserviert am 24.12.2026, 22:21 Uhr. 10 Karten, die sechs in Japan und Huangshan
 | 28.1 Vercors, Grand Veymont und Mont Aiguille | fertig 25.12., 02:45 | 88 | 28.806 | 17 | 9,3 | ja, ja | 1 Route falsche Seite (Mont Aiguille, Direktissima Ostwand), von Hand gesetzt | Mont Aiguille im Gelände rund 20 m niedriger als auf der Landkarte. Kleiner als die Liste, Grenze als Ring um Gipfel und Routen. Baumgrenze 1750 und Schneegrenze 3050 angenommen |
 | 29.1 Chartreuse, Dent de Crolles | fertig 25.12., 02:46 | 55 | 24.042 | 9 | 7,9 | ja, ja | keine | Südpfeiler läuft in der Mitte ein Stück zurück nach unten. Kleiner als die Liste, Grenze als Ring um Gipfel und Routen. Baumgrenze 1700 und Schneegrenze 3000 angenommen |
 | 32.1 Grigna und Resegone | fertig 25.12., 02:49 | 197 | 112.387 | 28 | 24,6 | ja, ja | 7 Linien am falschen Turm oder auf der falschen Seite (Magnaghi, Sigaro, Torre Costanza, Sasso Cavallo, Pizzo della Pieve), berichtigt | Grenze als Ring um Gipfel, Routen und Hütten, sonst 387 km². Baumgrenze 1800 und Schneegrenze 2900 angenommen |
-X
+
 
 ## Hängt
 
