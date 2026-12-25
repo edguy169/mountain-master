@@ -105,7 +105,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 122.1 Principal Cordillera, Cerro Mercedario | 3 | 328 | Copernicus 30 m |
 | [x] | 123.1 Principal Cordillera, Cerro Juncal | 2 | 369 | Copernicus 30 m |
 | [x] | 93.1 Cordón del Plata | 2 | 160 | Copernicus 30 m |
-| [ ] | 94.1 Cajón del Maipo | 3 | 397 | Copernicus 30 m |
+| [x] | 94.1 Cajón del Maipo | 3 | 397 | Copernicus 30 m |
 | [x] | 130.1 Colombian Andes, Ritacuba Blanco | 3 | 220 | Copernicus 30 m |
 | [ ] | 131.1 Colombian Andes, Pico Simón Bolívar | 2 | 113 | Copernicus 30 m |
 
