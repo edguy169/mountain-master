@@ -52,7 +52,7 @@ public sealed partial class Szenenfolge
             bool erste = Tagebuch.Count == 0 && !Gefragt && !_b.Begonnen; if (erste) Hole();                         // der Aufbruch
             if (!Gefragt && !Vorbei(g)) Tritt();
             bool passiert = _wartet.Any(s => _r.IstSzene(s.Kennung)); var bis = g.Jetzt; int feld = g.Feld; if (!Gefragt && passiert && !Vorbei(g) && g.NeuEntscheiden) Tritt();      // sie reden gleich darüber, das gehört in dieselbe Szene
-            if (_b.Gruppe is not { } jetzt) { Schluss(); break; } g = jetzt; bool ende = Vorbei(g); var f = _t.Frage; var not = _t.Notfrage; int? wie = null; if (not is not null && Spielweise == Spielweise.Ueberspringen) { _t.AntworteNotfall(not.Rat); not = null; } var team = Teamfrage; if (team is not null && Spielweise == Spielweise.Ueberspringen) { AntworteTeam(true); team = null; }
+            if (_b.Gruppe is not { } jetzt) { Schluss(); break; } g = jetzt; bool ende = Vorbei(g); var f = _t.Frage; var not = _t.Notfrage; int? wie = null; if (not is not null && Spielweise == Spielweise.Ueberspringen) { _t.AntworteNotfall(not.Rat); not = null; } var team = Teamfrage; if (team is not null && Spielweise == Spielweise.Ueberspringen) { _k.Gemeinschaft!.AntworteSelbst(); Hole(); team = null; }
             if (f is not null && Spielweise == Spielweise.Ueberspringen) wie = f.Rat.Nr; else if (f is not null) wie = Nebensache(f);
             passiert = _wartet.Any(s => _r.IstSzene(s.Kennung)); bool gefragt = f is not null && wie is null || not is not null || team is not null, zeigen = Spielweise switch { Spielweise.Selbst => true, Spielweise.BeiGefahr => gefragt || ende, _ => false };
             if (gefragt || passiert || ende || Tagebuch.Count == 0)

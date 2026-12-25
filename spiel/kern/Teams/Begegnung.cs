@@ -81,15 +81,22 @@ public sealed partial class Gemeinschaft
     private void ZusammenWeiter(Team t, Berggruppe g, Team o, Berggruppe b)
     {
         if (g.Stelle >= g.Weg.Stellen.Count || b.Stelle >= b.Weg.Stellen.Count || g.Abwaerts != b.Abwaerts || g.Weg.Route?.Id is not { } route && g.Weg.Stellen[0].Linie is null || g.Umgekehrt != b.Umgekehrt || g.Weg.Stellen.Count != b.Weg.Stellen.Count || g.Naechste.FeldVon != b.Naechste.FeldVon || g.Weg.Stellen[^1].FeldBis != b.Weg.Stellen[^1].FeldBis) return;
-        if (!_gefragt.Add(Paar(g, b))) return; var a1 = t.Sprecher(g); var b1 = o.Sprecher(b); if (Lohnt(t, g, a1, o, b, b1) is not { } s1 || Lohnt(o, b, b1, t, g, a1) is not { } s2) return;
-        bool namenlos = t.Art == Teamart.Hobby || o.Art == Teamart.Hobby, land = a1.Wer.Land == b1.Wer.Land, not = s1.A.GefahrAllein > s1.A.Grenze || s2.A.GefahrAllein > s2.A.Grenze; var p1 = a1.Jetzt(g.Jetzt); var p2 = b1.Jetzt(b.Jetzt); bool ja, jb;
-        var wie = R.Konkurrenz.TunSichZusammen(t.Will, o.Will, R.Konkurrenz.Punkte(p1.Wesen, a1.Ziel, p1.Sympathie(p2), Lage(s1, s2)), R.Konkurrenz.Punkte(p2.Wesen, b1.Ziel, p2.Sympathie(p1), Lage(s2, s1)), land);
-        if (wie == Konkurrenz.Zusammen.WieSonst || not) (ja, jb) = E.Zusammen(p1, p2, s1.A, s2.A);
-        else { if (SindKonkurrenten(t, o)) { t.Tour!.Melde(g, "berg.konkurrenten"); o.Tour!.Melde(b, "berg.konkurrenten"); } ja = jb = wie == Konkurrenz.Zusammen.Geteilt && s1.A.TempoDerAnderen >= .8 && s2.A.TempoDerAnderen >= .8 && s1.A.IhrSchwaechster > -2 && s2.A.IhrSchwaechster > -2; }
+        if (!_gefragt.Add(Paar(g, b)) || WollenZusammen(t, g, o, b) is not var (ja, jb, streng, seil)) return; bool namenlos = t.Art == Teamart.Hobby || o.Art == Teamart.Hobby; if (streng) { t.Tour!.Melde(g, "berg.konkurrenten"); o.Tour!.Melde(b, "berg.konkurrenten"); }
         // Der Spieler wird gefragt, wenn der andere will
-        foreach (var (er, meine, seine, will) in new[] { (o, g, b, jb), (t, b, g, ja) }) if (FragtIhn(meine)) { if (!will) { if (ReferenceEquals(meine, g)) ja = false; else jb = false; break; } Spieler!.Tour!.Melde(meine, "berg.zusammen_frage", new[] { er.Sprecher(seine).Nummer }); _fragen.Add(new(Teamfragenart.Zusammen, meine, er, seine, !namenlos && (s1.Seil || s2.Seil))); return; }
+        foreach (var (er, meine, seine, will) in new[] { (o, g, b, jb), (t, b, g, ja) }) if (FragtIhn(meine)) { if (!will) { if (ReferenceEquals(meine, g)) ja = false; else jb = false; break; } Spieler!.Tour!.Melde(meine, "berg.zusammen_frage", new[] { er.Sprecher(seine).Nummer }); _fragen.Add(new(Teamfragenart.Zusammen, meine, er, seine, !namenlos && seil)); return; }
         if (!ja || !jb) { if (ja || jb) { t.Tour!.Melde(g, "berg.getrennt_weiter"); o.Tour!.Melde(b, "berg.getrennt_weiter"); } return; }
-        Verbinde(t, g, o, b, !namenlos && (s1.Seil || s2.Seil));
+        Verbinde(t, g, o, b, !namenlos && seil);
+    }
+    /// <summary>Was jeder der beiden Führer davon hält, zusammen weiterzugehen (P170, P285). Gehen sie schon lose zusammen, geht es nur noch ums Seil, dann zählt keine Konkurrenz mehr.</summary>
+    /// <returns>null, wenn sich vor ihnen nichts vergleichen lässt. Streng heißt, sie wollen beide als Erste hinauf.</returns>
+    private (bool Ja, bool Jb, bool Streng, bool Seil)? WollenZusammen(Team t, Berggruppe g, Team o, Berggruppe b)
+    {
+        var a1 = t.Sprecher(g); var b1 = o.Sprecher(b); if (Lohnt(t, g, a1, o, b, b1) is not { } s1 || Lohnt(o, b, b1, t, g, a1) is not { } s2) return null;
+        bool land = a1.Wer.Land == b1.Wer.Land, not = s1.A.GefahrAllein > s1.A.Grenze || s2.A.GefahrAllein > s2.A.Grenze; var p1 = a1.Jetzt(g.Jetzt); var p2 = b1.Jetzt(b.Jetzt); bool ja, jb, streng = false;
+        var wie = R.Konkurrenz.TunSichZusammen(t.Will, o.Will, R.Konkurrenz.Punkte(p1.Wesen, a1.Ziel, p1.Sympathie(p2), Lage(s1, s2)), R.Konkurrenz.Punkte(p2.Wesen, b1.Ziel, p2.Sympathie(p1), Lage(s2, s1)), land);
+        if (wie == Konkurrenz.Zusammen.WieSonst || not || SindZusammen(g, b)) (ja, jb) = E.Zusammen(p1, p2, s1.A, s2.A);
+        else { streng = SindKonkurrenten(t, o); ja = jb = wie == Konkurrenz.Zusammen.Geteilt && s1.A.TempoDerAnderen >= .8 && s2.A.TempoDerAnderen >= .8 && s1.A.IhrSchwaechster > -2 && s2.A.IhrSchwaechster > -2; }
+        return (ja, jb, streng, s1.Seil || s2.Seil);
     }
 
     private readonly record struct Sicht(Entscheidung.Anschluss A, bool Seil, double Stunden, bool ZuSchwer);

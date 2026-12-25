@@ -30,6 +30,13 @@ public sealed partial class Gemeinschaft
         if (f.Ihre.Not is null) return; if (!ja) { f.Andere.Tour!.Melde(f.Ihre, "berg.hilfe_verweigert", new[] { t.Sprecher(f.Gruppe).Nummer }); return; }
         f.Andere.Tour!.RuftAndere(f.Ihre, Kraeftig(t, f.Gruppe).ToArray(), f.Da, true); Aufbruch(f.Andere, f.Ihre, _ => f.Kraft);
     }
+    /// <summary>Der Spieler überspringt, und eine Frage steht noch offen: Sein Kletterer wägt ab wie jeder andere Leiter.</summary>
+    public void AntworteSelbst()
+    {
+        if (Frage is not { } f) throw new InvalidOperationException("Es hat niemand gefragt"); var t = Spieler!; if (f.Art == Teamfragenart.Zusammen) { Antworte(f.Gruppe.Stand == Gruppenstand.Unterwegs && f.Ihre.Stand == Gruppenstand.Unterwegs && WollenZusammen(t, f.Gruppe, f.Andere, f.Ihre) is { Ja: true }); return; }
+        if (f.Gruppe.Stand != Gruppenstand.Unterwegs || f.Ihre.Stand != Gruppenstand.Unterwegs || f.Ihre.Not is null || f.Andere.Tour!.RuftAndere(f.Ihre, Kraeftig(t, f.Gruppe).ToArray(), f.Da) is null) { Antworte(false); return; }
+        _fragen.RemoveAt(0); Aufbruch(f.Andere, f.Ihre, _ => f.Kraft);
+    }
     /// <summary>Etwas ist gerechnet, für die Anzeige und die Prüfungen.</summary>
     public Action<Team, Berggruppe>? NachSchritt { get; set; }
     internal Func<Berggruppe, (Weg Weg, int Stelle)?>? Umweg; internal Func<bool, int>? Namenloser; internal Func<Firmenteam, IExpeditionsberg?>? Firmenberg; internal Action<Team>? Fort;

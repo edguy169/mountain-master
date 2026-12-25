@@ -34,6 +34,8 @@ public sealed class Hochtraegerregeln
     private static readonly Dictionary<string, string> Herkunft = new(StringComparer.Ordinal)
     {
         ["Nepal"] = "NEPALESE", ["Indien"] = "INDIAN", ["Pakistan"] = "PAKISTANI", ["China"] = "CHINESE", ["Peru"] = "PERUVIAN", ["Bolivien"] = "BOLIVIAN", ["Ecuador"] = "ECUADORIAN", ["Kolumbien"] = "COLOMBIAN", ["Argentinien"] = "ARGENTINIAN", ["Chile"] = "CHILEAN",
+        // ANNAHME (FIX-7, Frage): Bhutanische Kletterer kennt das Spiel nicht, auch keine Namen. Dorthin kommen alle Hochträger aus Nepal, so wie die Spitzenleute im ganzen Himalaya
+        ["Bhutan"] = "NEPALESE",
     };
 
     private readonly Stufe[] _stufen;
@@ -55,6 +57,8 @@ public sealed class Hochtraegerregeln
                 foreach (var z in zl.EnumerateArray()) if (z.TryGetProperty("id", out var id) && id.ValueKind == JsonValueKind.String) _land.TryAdd(id.GetString()!, land.GetString()!.Split(';')[0].Trim());
     }
 
+    /// <summary>Weiß das Spiel, woher die Hochträger dieses Landes kommen?</summary>
+    public static bool Kennt(string land) => Herkunft.ContainsKey(land);
     /// <summary>Lohn am Tag in M.</summary>
     public double AmTag(Hochtraegerstufe s) => _stufen[(int)s].AmTag;
     /// <summary>Geld für die Familie, wenn er stirbt.</summary>
@@ -118,7 +122,7 @@ public sealed partial class Spielkern
         if (wunsch.Count != 4 || wunsch.Any(n => n < 0)) throw new ArgumentException("vier Zahlen, einfach zuerst", nameof(wunsch));
         var l = new List<Kletterer>();
         if (jahr.Hochtraeger(ziel, landDerSeite) is not { } stand) return l;
-        string land = Hochtraegerregeln.LandAm(ziel, landDerSeite);
+        string land = Hochtraegerregeln.LandAm(ziel, landDerSeite); if (!MountainMaster.Kern.Hochtraegerregeln.Kennt(land)) return l;          // ANNAHME: am Roraima, sonst ist jedes Land bekannt
         // Wer aus dieser Saison schon dabei ist, zählt mit
         int Schon(Hochtraegerstufe s) => Kartei.Alle.Count(k => k.Hochtraeger == s);
         var zahl = MountainMaster.Kern.Hochtraegerregeln.Bekommt(stand, wunsch, (Schon(Hochtraegerstufe.SehrGut), Schon(Hochtraegerstufe.Spitze)));
