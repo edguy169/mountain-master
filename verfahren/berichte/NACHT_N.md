@@ -29,7 +29,7 @@ Läuft seit dem 24.12.2026, 22:31 Uhr. Eine Zeile je Karte, laufend ergänzt.
 | 105.1 Garhwal Himalaya, Meru Peak | NASA 8 m (92 % gemessen), sonst Copernicus | 1.578 km² | 715.327 | 80, 26 | 125,7 | ja, ja | alle Linien geprüft und gesetzt. Vasudhara Tal lag 6,9 km falsch, Nandanvan 3,7, Kedar Tal 3,3, Kamet Lager 3 und 4 auf der falschen Seite |
 | 263.1 Meili Snow Mountains | NASA 8 m (44 % gemessen), sonst Copernicus | 298 km² | 135.631 | 3, 4 | 18,3 | ja, ja | keine falsch gemeldet, Linien vom Programm |
 | 288.1 Labuche / Lapche Kang Group | NASA 8 m (95 % gemessen) | 97 km² | 33.017 | 2, 2 | 5,5 | ja, ja | keine falsch gemeldet, Linien vom Programm. Gipfel saß zuerst 280 m daneben auf einem Messfehler, berichtigt |
-| 261.1 Gurans Himal, Api | NASA 8 m (56,8 % gemessen), sonst Copernicus | 301,0 km² | 137.676 | 8, 2 | 22,2 | ja, ja | keine falsch gemeldet, Linien vom Programm |
+| 261.1 Gurans Himal, Api | NASA 8 m (56,8 % gemessen), sonst Copernicus | 301,0 km² | 137.676 | 8, 2 | 22,2 | ja, ja | keine falsch gemeldet, Linien vom Programm. Drei Startpunkte im Süden lagen auf dem Berg gegenüber, von Hand ins Tal gelegt |
 | 262.1 Gurans Himal, Saipal | NASA 8 m (67 % gemessen), sonst Copernicus | 250 km² | 110.210 | 6, 2 | 15,4 | ja, ja | keine falsch gemeldet, Linien vom Programm |
 
 ## Gipfellagen, vor dem Bau geprüft
