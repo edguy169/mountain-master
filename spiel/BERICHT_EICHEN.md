@@ -221,3 +221,7 @@ Daran wurde nichts geändert.
 - Ben Nevis, Mountain Track steht mit Fels 4, Zugspitze durchs Reintal mit Fels 7. Beides sind Wanderwege.
 - Mont Blanc: Der leichteste Weg hinunter endet auf 3.072 m und nicht am Ausgangspunkt.
 - Cho Oyu: sehr viel Gletscherbruch auf dem Normalweg, dort sterben die meisten.
+
+## Prüfung durch den Betreuer (25.12.2026)
+
+Teil 1 ist angenommen, Teil 2 zum Teil. Matterhorn, Westflanke, Nordwand mit Können 6 und die Gipfel der großen Everest-Expeditionen passen. Alle fünf Fragen gelten wie vorgeschlagen. Was noch fehlt, macht die zweite Runde EICHEN-C (`spiel/AUFTRAG_EICHEN.md`). Die Zahlen im Konzept werden erst danach nachgezogen.

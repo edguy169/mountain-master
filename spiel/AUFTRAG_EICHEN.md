@@ -46,3 +46,22 @@ Gut genug ist es, wenn Gipfel höchstens 10 Punkte daneben liegen, Tote höchste
 - `spiel/EICHEN.md` aufgeräumt, Erledigtes nach unten.
 - Prüfungen, die alte Zahlen erwarten, angepasst. Höchstens ein Gesamtlauf ganz am Ende.
 - Nach Teil 1 und nach jedem Schritt in Teil 2 hochladen und weitermachen.
+
+# Zweite Runde, EICHEN-C (25.12.2026, freigegeben)
+
+Dieselben Grenzen und Regeln wie oben, dieselben Messwerkzeuge. Es geht nur noch um das, was nicht passt. **Fertig ist ein Punkt erst, wenn das Ziel erreicht ist.** Reicht eine Zahl nicht, ist das Verhalten falsch, dann bis zur Ursache verfolgen (`bergspur`) und dort ändern. „Offen“ als Ergebnis gilt nur mit dem Nachweis, was versucht wurde und warum es nicht ging.
+
+1. **Kleine Expeditionen auf Achttausender (das Wichtigste).** Ohne viele Hochträger kommen heute 0 bis 3 % hinauf, an der Annapurna 49 %. In der Zeit, in der das Spiel spielt, war genau das der große Umbruch. Ziel in den 1980ern: Annapurna, Manaslu und Dhaulagiri 15 bis 35 % der Leute, Cho Oyu 1998 30 bis 50 %, K2, Broad Peak, Nanga Parbat, Lhotse und Kangchendzönga 10 bis 35 % (geschätzt, für Pakistan gibt es keine Zahl). Tote 1,5 bis 4 von 100, Cho Oyu höchstens 1. Einen einzelnen Lauf ganz verfolgen: Warum reicht die Kraft über 7.000 m nicht? Gehen sie zwischen den Runden ins Basislager zurück und erholen sich dort, warten sie unten statt oben auf das gute Wetter, tragen sie zu viel, bauen sie ein Lager zu viel? Dieselben Leute mit Können 8 ohne Flasche müssen am Everest weiter zu den Tabellen im Konzept passen (B1).
+2. **Kilimandscharo und andere hohe Berge mit Hütten oder Wegen.** Ziel 50 bis 70 % oben, höchstens 0,05 Tote von 100. Wer über rund 4.000 m will, schläft auf mehreren Hütten oder Zeltplätzen immer etwas höher, wie es jeder Führer macht, und geht bei Kopfweh hinunter. Das gilt im Spiel für alle, nicht nur im Messwerkzeug. Auch Mont Blanc, Elbrus, Rainier, Mount Kenya und Toubkal danach ansehen.
+3. **The Nose.** Ziel 50 bis 65 % oben, drei bis fünf Tage für gewöhnliche Seilschaften, höchstens 0,15 Tote. An einer großen Wand klettert man nicht die Nacht durch, wenn es einen Schlafplatz oder ein Portaledge gibt. Wer nach dem ersten Tag weniger als die Hälfte des Geplanten geschafft hat, denkt ans Umkehren (Frage 4). Sehr schnelle Seilschaften mit Können 8 dürfen es weiter an einem Tag schaffen.
+4. **Everest.** Mitglieder 1,5 bis 3 Tote von 100, davon höchstens die Hälfte im Eis, der Rest Lawinen, Absturz, Kälte und Höhe. Die Gipfel bleiben, wie sie sind.
+5. **Denali.** 45 bis 60 % der Leute oben, höchstens 0,45 Tote. Es fehlt Zeit, zuerst nachsehen, wo die 28 Tage bleiben.
+6. **Mont Blanc** höchstens 0,08 Tote, vor allem Steine im Couloir. Liegt es an der Karte, das genaue Feld nennen.
+7. **Mittellegigrat** höchstens 0,3 Tote. Die Gipfel dürfen bleiben.
+8. **Verirren (X5).** Auf markierten Wegen und auf einer Spur nur ein Fünftel so oft wie im Gelände.
+9. **Gelockerte Prüfungen zurück.** Die drei gelockerten Prüfungen gelten wieder wie vorher. Aufopfernde helfen öfter als Egoisten, das wird an einer Stelle geprüft, die gefährlich genug ist. Die Schätzung nach einem Umweg liegt wieder höchstens bei jedem Vierten weit daneben. Zu viert am Everest merken es wieder 7 von 10 rechtzeitig.
+10. **Umwege suchen** dauert 0,34 statt höchstens 0,2 Sekunden (`Umwege_fuehren_ueber_Bekanntes`), das wird schneller.
+
+**Gegenprobe, die bisher nicht gemessen wurde und an der nie gedreht wird:** Gasherbrum II, Pik Lenin, Mount Kenya, Grand Teton, Großglockner, Piz Bernina, Huascarán. Liegen dort Tote über 1 von 100 (über 6.500 m über 4), stimmt noch etwas nicht.
+
+Am Ende eine Tabelle mit allen Bergen, vorher, nach Runde 1 und jetzt. Danach die Probe der Welt ohne Spieler von 1963 bis 1973 noch einmal. Nah und fern müssen weiter gleich ausgehen.

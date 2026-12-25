@@ -148,7 +148,7 @@ S4b arbeitet gleichzeitig an den Seiten für die Abenteuer (`kern/Seiten`, `spie
 
 # FIX-9, Welt und Berg verbinden (vorbereitet, noch nicht freigegeben)
 
-Kommt nach EICHEN-B, weil es Regeln am Berg betrifft. Zeilen in `spiel/WM_ANFRAGEN.md`.
+Kommt nach EICHEN-C und FIX-10, weil es Regeln am Berg betrifft. Zeilen in `spiel/WM_ANFRAGEN.md`.
 
 1. **Geschichte dieser Welt (3, 12, 18).** Auf der Karte des Spielers gelten in der Karriere die Routen, Namen und Rekorde dieser Welt, nicht die der echten Geschichte. Bei einer einzelnen Tour bleibt alles, wie es ist. Gilt auch nach dem Laden.
 2. **Lernen auf Expeditionen (17).** Wer eine Expedition mit dem Spieler macht, lernt dabei dasselbe wie auf einer fernen.
@@ -158,6 +158,7 @@ Kommt nach EICHEN-B, weil es Regeln am Berg betrifft. Zeilen in `spiel/WM_ANFRAG
 6. **Körper bei fernen Touren (27).** Ferne Touren beginnen mit dem Körper aus der Welt, mit Verletzungen, Eingeübtem und Schlaganfall. Danach fällt das Nachtragen weg.
 7. **Was man von einer Bergseite sieht und welche Ausrüstung eine Route braucht (43),** aus der Karte statt geschätzt.
 8. **Tragtiere (P349, Konzept v452).** Je Basislager in `daten/anmarsch.json` eintragen, welches Tier es gibt (Yak, Maultier, Pferd, Kamel oder keins), nie über Gletscher. Mieten beim Planen des Anmarschs, je Tier ein Träger dazu, Last, Kosten, Umweg bei kaputter Brücke, Verletzte tragen, auch auf dem Rückmarsch. Der Leiter schlägt selbst welche vor, wo sie passen. Bild und Name auf der Packseite. Auf Abenteuern den Kaufpreis der Kamele und das Geld zurück am Ende, sobald die Karriere läuft. Bei einer einzelnen Tour kostet nichts.
+9. **Große Projekte (Frage 1 in `spiel/BERICHT_EICHEN.md`).** Hat jemand eine Route als Ziel oder Lebenstraum vorgemerkt, gilt sie auch auf der Tour als großes Projekt, auch bei fernen Touren. Sonst geht fast niemand an die Eiger-Nordwand.
 
 # FIX-10, Funde aus RED 3 und herrenlose Anfragen (25.12.2026, freigegeben)
 
