@@ -55,25 +55,25 @@ Drei Sachen warten auf andere:
 
 ## Probe über 57 Jahre ohne Spieler
 
-Mit den 843 Leuten aus dem Konzept, nichts daran gedreht. Beziehungen, Ansehen, Planung und Expeditionen sind dabei noch Platzhalter.
+Mit den 843 Leuten aus dem Konzept, nichts daran gedreht. Beziehungen, Ansehen, Planung und Expeditionen sind dabei noch Platzhalter. Vermisste zählen in der Tabelle nicht zu denen am Berg.
 
 | Bis Ende | Leben | Alter Mitte | über 60 | Beste zehn Fels | Beste zehn Höhe | Neu | Tot | davon am Berg | davon vermisst | davon Alter |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Anfang 1963 | 843 | 29 | 6 | 9 bis 10 | 8 bis 10 | | | | | |
-| 1969 | 1.011 | 33 | 34 | 9 bis 10 | 8 bis 9 | 303 | 135 | 80 | 50 | 4 |
-| 1979 | 1.167 | 37 | 81 | 9 bis 10 | 7 bis 10 | 443 | 287 | 175 | 90 | 22 |
-| 1989 | 1.222 | 39 | 123 | 9 | 7 bis 8 | 433 | 378 | 264 | 61 | 45 |
-| 1999 | 1.342 | 41 | 192 | 9 | 7 bis 8 | 437 | 317 | 178 | 71 | 68 |
-| 2009 | 1.398 | 41 | 268 | 8 bis 9 | 8 | 452 | 396 | 221 | 68 | 105 |
-| 2019 | 1.316 | 41 | 270 | 8 bis 9 | 8 | 447 | 529 | 281 | 99 | 149 |
+| 1969 | 1.033 | 33 | 35 | 8 bis 10 | 8 bis 10 | 307 | 117 | 57 | 51 | 9 |
+| 1979 | 1.199 | 37 | 77 | 9 bis 10 | 8 bis 10 | 417 | 251 | 134 | 96 | 20 |
+| 1989 | 1.274 | 40 | 137 | 9 | 7 bis 9 | 440 | 365 | 193 | 111 | 54 |
+| 1999 | 1.329 | 41 | 222 | 9 | 7 bis 8 | 417 | 362 | 186 | 107 | 66 |
+| 2009 | 1.326 | 41 | 263 | 8 bis 9 | 7 bis 8 | 442 | 445 | 217 | 109 | 119 |
+| 2019 | 1.319 | 42 | 260 | 8 bis 9 | 7 bis 8 | 424 | 431 | 213 | 90 | 128 |
 
 Dazu kommen elf einzelne Fälle, neun Unfälle und zwei Schlaganfälle in der Höhe.
 
 Was auffällt:
 
-- **Fast alle sterben am Berg.** Im Jahr sind das 2 bis 3 von 100, die klettern. Das liegt an den Zielen, die der Platzhalter für die Planung aussucht, und am Eichen, nicht am Altern
-- **Die ganz Guten werden weniger.** 1999 haben 22 Leute Fels 9 oder mehr, 2019 nur noch einer. Die Vorgefertigten sind dann weg, und die Vorlage rechnet bei 620 Gewürfelten mit fünf
-- **In der Höhe kommt niemand mehr über 8.** Dafür muss man auf hohe Berge, und das plant der Platzhalter kaum
+- **Die meisten sterben am Berg.** Im Jahr sind das 2 bis 3 von 100, die klettern. Das liegt an den Zielen, die der Platzhalter für die Planung aussucht, und am Eichen, nicht am Altern
+- **Die ganz Guten werden weniger.** 1979 haben 23 Leute Fels 9 oder mehr, 1999 noch 14 und 2019 drei. Die Vorgefertigten sind dann weg, und die Vorlage rechnet bei 620 Gewürfelten mit fünf
+- **In der Höhe kommt nach 1990 niemand mehr über 8.** Dafür muss man auf hohe Berge, und das plant der Platzhalter kaum
 - **Die Welt wächst** von 843 auf rund 1.300 Leute, weil niemand aufhört und aus der Welt verschwindet. Die Alten bleiben als Bekannte da
 
 ## Fragen mit Vorschlag
@@ -104,6 +104,12 @@ In `WeltTests` gab es eine Stelle, die nur mit Glück grün war: Am 15. Juli 196
 
 ## Geprüft
 
-27 eigene Prüfungen, dazu die gemeinsamen der Welt, alle grün (GESAMT).
+27 eigene Prüfungen, dazu die gemeinsamen der Welt, alle grün. Zwei Wochen mit 1.000 Leuten dauern unter einer halben Sekunde, auch nach 50 Jahren.
+
+Der eine Gesamtlauf am Ende hatte 738 grüne und 5 rote Prüfungen:
+
+- `SpielstaendeTests` rechnete damit, dass in 40 Tagen niemand Neues kommt. Angepasst, grün
+- Die 50 Jahre lagen einmal 3 Tausendstel Sekunden über der Grenze, während alles andere mitlief. Allein gelaufen grün
+- `Fix5bTests.Aufbruch_nach_der_Regel`, `TeamsMiteinanderTests.Gespeichert_und_geladen_geht_es_genauso_weiter` und `HaushaltTests.Beim_Spieler_steht_jede_Buchung_da...` waren auch ohne dieses Thema rot. Sie gehören zum Berg und zum Geld
 
 Die Probe noch einmal: in `spiel/kern.tests` `dotnet run -c Release -- leute --jahre 50`.

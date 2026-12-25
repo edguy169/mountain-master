@@ -8,7 +8,7 @@ public static class FamilieTests
 {
     private static Karrierewelt Neu(string? ort = null, string land = "GERMAN")
     {
-        var k = Weltprobe.Neu(60, 2, Themenwahl.Nur("leute"), true);
+        var k = Weltprobe.Neu(240, 2, Themenwahl.Nur("leute"), true);
         if (ort is not null) { var ich = k.Bestand[k.Spieler].Kletterer; (ich.Land, ich.Heimat) = (land, ort); }
         return k;
     }
@@ -44,18 +44,15 @@ public static class FamilieTests
     [Pruefung]
     public static void Ein_Kind_lernt_in_Stufen_und_klettert_mit_achtzehn_vielleicht_selbst()
     {
-        int klettern = 0;
-        for (int s = 0; s < 12; s++)
-        {
-            var k = Weltprobe.Neu(40, 20 + s, Themenwahl.Nur("leute"), true); int w = k.Spieler;
-            k.Verteiler.Hoere<KindKlettert>("pruefung", m => { if (m.Elternteil == w) { klettern++; Ist.Gleich(w, k.Leute.Elternteil(m.Wer), "wessen Kind"); Ist.Wahr(k.Bestand.Alter(m.Wer) is 18 or 17, "Alter"); } });
-            k.Leute.MerkeKind(w, 1, new DateOnly(1950, 5, 5));
-            Ist.Wahr(k.Leute.Kind(w, 1) is { Alter: 12, Stufen: 0 }, "zwölf Jahre alt, noch nie mit");
-            if (s % 2 == 0) for (int i = 0; i < 8; i++) k.Leute.KindMitnehmen(w, 1);
-            if (s == 0) { Ist.Wahr(k.Leute.Kind(w, 1)!.Stufen > 0, "es hat etwas gelernt"); k = Weltprobe.NachDemLaden(k); Ist.Wahr(k.Leute.Kind(w, 1)!.Stufen > 0, "auch nach dem Laden"); continue; }
-            Weltprobe.Laufe(k, new DateOnly(1968, 5, 10));
-        }
-        Console.WriteLine($"  Von 11 Kindern klettern {klettern} selbst");
-        Ist.Wahr(klettern is > 0 and < 11, $"manche klettern selbst, hier {klettern}");
+        var k = Weltprobe.Neu(200, 20, Themenwahl.Nur("leute"), true); int w = k.Spieler, klettern = 0, geuebte = 0; const int N = 60;
+        k.Verteiler.Hoere<KindKlettert>("pruefung", m => { if (m.Elternteil == w) { klettern++; Ist.Gleich(w, k.Leute.Elternteil(m.Wer), "wessen Kind"); Ist.Gleich(18, k.Bestand.Alter(m.Wer), "Alter"); } });
+        for (int nr = 1; nr <= N; nr++) k.Leute.MerkeKind(w, nr, new DateOnly(1950, 5, 5));
+        Ist.Wahr(k.Leute.Kind(w, 1) is { Alter: 12, Stufen: 0 }, "zwölf Jahre alt, noch nie mit");
+        for (int nr = 1; nr <= N; nr += 2) { for (int i = 0; i < 8; i++) k.Leute.KindMitnehmen(w, nr); if (k.Leute.Kind(w, nr)!.Stufen > 0) geuebte++; }
+        Ist.Wahr(geuebte is > N / 4 and < N / 2, $"die meisten haben Lust und lernen etwas, hier {geuebte} von {N / 2}");
+        Ist.Gleich(k.Leute.Kind(w, 1), Weltprobe.NachDemLaden(k).Leute.Kind(w, 1), "auch nach dem Laden");
+        Weltprobe.Laufe(k, new DateOnly(1968, 5, 10));
+        Console.WriteLine($"  Von {N} Kindern, die Hälfte davon oft mitgenommen, klettern {klettern} selbst");
+        Ist.Wahr(klettern is > 0 and < N / 2, $"manche klettern selbst, hier {klettern}");
     }
 }

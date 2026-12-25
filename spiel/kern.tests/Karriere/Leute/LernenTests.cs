@@ -7,7 +7,7 @@ namespace MountainMaster.Tests.Karriere.Leute;
 /// <summary>Lernen und Form (P55, P56, P57, P62, P71, P95).</summary>
 public static class LernenTests
 {
-    private static Karrierewelt Neu() => Weltprobe.Neu(60, 2, Themenwahl.Nur("leute"), true);
+    private static Karrierewelt Neu() => Weltprobe.Neu(240, 2, Themenwahl.Nur("leute"), true);
 
     [Pruefung]
     public static void Wer_an_der_Grenze_klettert_lernt_mehr_und_ueber_die_Grenze_geht_nichts()

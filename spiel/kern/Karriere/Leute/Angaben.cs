@@ -83,7 +83,7 @@ internal sealed class Gesundheit
     /// <summary>Verfassung und Trauer an dem Tag, der dabeisteht (P54).</summary>
     public double Kopf = 100, Trauer; public int KopfAm, TrauerAm;
 
-    public bool Leer(int heute) => KrankBis <= heute && Leiden.Count == 0 && Dauer.Count == 0 && !Schlaganfall && !Infarkt && !Herzschaden && Kopf >= 100 && Trauer <= 0;
+    public bool Leer(int heute) => KrankBis < heute && Leiden.Count == 0 && Dauer.Count == 0 && !Schlaganfall && !Infarkt && !Herzschaden && Kopf >= 100 && Trauer <= 0;
 
     public JsonNode Schreibe() => new JsonObject
     {

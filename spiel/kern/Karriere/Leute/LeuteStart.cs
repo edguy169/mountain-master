@@ -16,12 +16,14 @@ public sealed partial class Leutethema
         _neu = true;
         _groesse = zahl / R.LeuteImKonzept;
         NimmAusDerKindheit();
-        foreach (var (name, f) in K.Regeln.Figuren) if (f.GetProperty("entry_year").GetInt32() <= K.Heute.Year) NimmFigur(name, f);
-        foreach (var x in K.Regeln.Daten["hall_of_fame_lebende"].GetProperty("leute").EnumerateArray()) NimmLegende(x);
+        // Ist die Welt kleiner als alle, die feststehen, wie in manchen Prüfungen, ist mit dem letzten Platz Schluss
+        bool Platz() => K.Bestand.AnzahlLebende < zahl;
+        foreach (var (name, f) in K.Regeln.Figuren) if (Platz() && f.GetProperty("entry_year").GetInt32() <= K.Heute.Year) NimmFigur(name, f);
+        foreach (var x in K.Regeln.Daten["hall_of_fame_lebende"].GetProperty("leute").EnumerateArray()) if (Platz()) NimmLegende(x);
         // Bei einer kleinen Welt, wie in den Prüfungen, sind es entsprechend weniger
         double anteil = Math.Min(1, _groesse);
-        foreach (var (land, stelle) in OffeneStellen()) if (anteil >= 1 || Wuerfel.Random() < anteil) NimmOrganisator(land, stelle, true);
-        for (int i = 0; i < (int)Math.Round(Gaeste * anteil); i++) NimmGast(true);
+        foreach (var (land, stelle) in OffeneStellen()) if (Platz() && (anteil >= 1 || Wuerfel.Random() < anteil)) NimmOrganisator(land, stelle, true);
+        for (int i = 0; i < (int)Math.Round(Gaeste * anteil) && Platz(); i++) NimmGast(true);
         int fehlt = zahl - K.Bestand.AnzahlLebende;
         while (fehlt > 0)
         {

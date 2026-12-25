@@ -7,7 +7,7 @@ namespace MountainMaster.Tests.Karriere.Leute;
 /// <summary>Der Körper für eine Tour, Verletzungen, Älterwerden, Trauer (P54, P62, P65, P121, P210, P299).</summary>
 public static class GesundheitTests
 {
-    private static Karrierewelt Neu(int leute = 60) => Weltprobe.Neu(leute, 2, Themenwahl.Nur("leute"), true);
+    private static Karrierewelt Neu(int leute = 240) => Weltprobe.Neu(leute, 2, Themenwahl.Nur("leute"), true);
     private static Leuteregeln R => Leuteregeln.Von(KletterHilfe.Kern.Karriereregeln, KletterHilfe.Kern.Anlage);
 
     /// <summary>Genau gerechnet wie in altern_probe: gesund 79 und 84, zehn Schäden 76, nach Infarkt 72, nach beidem 66.</summary>
@@ -27,7 +27,7 @@ public static class GesundheitTests
     [Pruefung]
     public static void Verletzt_heilt_und_der_Koerper_weiss_es()
     {
-        var k = Weltprobe.Neu(60, 2, mitSpieler: true); int w = k.Spieler; int genesen = 0; k.Verteiler.Hoere<Genesen>("pruefung", m => genesen += m.Wer == w ? 1 : 0);
+        var k = Weltprobe.Neu(240, 2, mitSpieler: true); int w = k.Bestand.Lebende.First(p => p.Nummer != k.Spieler && k.Leute.KannKlettern(p.Nummer) && k.Fahrten.Naechste(p.Nummer) is null).Nummer; int genesen = 0; k.Verteiler.Hoere<Genesen>("pruefung", m => genesen += m.Wer == w ? 1 : 0);
         double vorher = k.Leute.Koennen(w, Faehigkeit.Fels);
         k.Leute.Erkrankt(w, Zustandsart.Beinbruch, Stufe.Schwer);
         var bis = k.Leute.KrankBis(w); Ist.Wahr(bis > k.Heute.AddDays(30), "ein gebrochenes Bein dauert");
