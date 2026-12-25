@@ -16,7 +16,7 @@ Der World Mode ist die Karriere rund um die Touren aus dem Prototyp. Man fängt 
 
 ## Pakete in Reihenfolge
 
-40 Pakete in neun Strängen. Die Reihenfolge folgt P135: zuerst Kalender, dann andere Kletterer und Chronik, zuletzt Alltag und Geld.
+41 Pakete in neun Strängen. Die Reihenfolge folgt P135: zuerst Kalender, dann andere Kletterer und Chronik, zuletzt Alltag und Geld.
 
 | Nr. | Paket | Was es kann | Konzept | Vorlage in verfahren/spiel | Braucht |
 | --- | --- | --- | --- | --- | --- |
@@ -54,6 +54,7 @@ Der World Mode ist die Karriere rund um die Touren aus dem Prototyp. Man fängt 
 | WM7.1 | Zuhause und Planung | Home, Planung, Reise, Kletterer, neue Route nach den Entwürfen, New career und Liste der Spielstände im Menü, von der Karriere auf die Karte des Bergs und zurück, mit eigener Ausrüstung (Anfragen 1, 7, 19, 36, 42 in `spiel/WM_ANFRAGEN.md`) | P304 | Entwürfe in oberflaeche/ | WM0.1 |
 | WM7.2 | Welt und Archiv | Welt, Berg mit Geschichte, alle Kletterer, eigene Geschichte | P304 | Entwürfe in oberflaeche/ | WM6.2 |
 | WM7.5 | Kindheit als Tutorial | Alle festen Touren von 7 bis 17 wirklich auf der Karte klettern und dabei jede Bedienung selbst lernen, eigene Touren von 15 bis 17, Seiten und Bilder. Auftrag `spiel/AUFTRAG_KINDHEIT.md`, eigener Chat, läuft schon vor den übrigen Seiten | P35, P186, P188 | jugend | WM1.5, S6 |
+| WM7.6 | Führungen selbst spielen | Als Bergführer mit seinen Kunden wirklich auf die Karte gehen oder die Führung überspringen, einstellbar für alle und für jede einzelne. Der Kern rechnet sie schon (Anfrage 42) | P36, P90 | keine | WM7.1, WM5.1 |
 | WM7.3 | Ereignisse zuhause | Liste der Ereignisse durchgehen und Texte auf Englisch schreiben | P40, P230, P258 | keine | WM3 bis WM6 |
 | WM7.4 | Deutsche Texte | Alles übersetzen, wenn die englischen Texte feststehen | P330 | keine | WM7.3 |
 | WM8.1 | RED 4 | Zwei Prüfungen, Fehler im Code und Konzept gegen Code. Danach beheben | alle | keine | WM0 bis WM7 |
@@ -73,7 +74,9 @@ Entschieden am 24.12.2026. Statt sechs Wellen gibt es acht Themen mit je einem C
 | Erste drei Themen | 3 Chats | Zeit, Leute, Geld (`spiel/AUFTRAG_WM_THEMEN.md`) | neben dem Eichen der Berge, vorbereitet am 25.12.2026 |
 | Kindheit | 1 Chat | WM7.5, Kindheit als echtes Tutorial | neben RED 3 und dem Eichen |
 | RED 3 | 2 Prüfungen | Fehler im Code und Konzept gegen Code, für Gerüst, ferne Touren, Zeit, Leute und Geld. Danach beheben | wenn die ersten drei Themen angenommen sind |
-| Zweite Themen | 3 Chats | Beziehungen, Ruhm, Planung | erst nach RED 3 |
+| FIX-9 | 1 Chat | Welt und Berg verbinden (`spiel/AUFTRAG_FIX.md`) | nach dem Eichen der Berge |
+| FIX-10 | 1 Chat | Funde aus RED 3 und herrenlose Anfragen | wenn beide Prüfer fertig sind |
+| Zweite Themen | 3 Chats | Beziehungen, Ruhm, Planung | erst nach FIX-10 |
 | Letzte Themen | 2 Chats | Expeditionen, Seiten | danach |
 | Prüfer | 1 Chat | setzt laufend zusammen, testet das Ganze, schreibt auf, was rot ist und wem es gehört | mit den Themen |
 | Abnahme | Betreuer | prüft, legt Fragen vor | danach |
@@ -88,7 +91,7 @@ Entschieden am 24.12.2026. Statt sechs Wellen gibt es acht Themen mit je einem C
 | 5 Expeditionen | Expeditionen/ | WM4.1, WM4.2, WM4.3, WM4.4 |
 | 6 Geld | Geld/ | WM5.1, WM5.2, WM5.3, WM5.4 |
 | 7 Ruhm | Ruhm/ | WM6.1, WM6.2, WM6.3, WM6.5, WM6.4 |
-| 8 Seiten | kern/Seiten/Karriere/ und oberflaeche/ | WM7.1, WM7.2 |
+| 8 Seiten | kern/Seiten/Karriere/ und oberflaeche/ | WM7.1, WM7.2, WM7.6 |
 
 Ergänzt am 25.12.2026 aus RED 3 (Konzept gegen Code): Fünf Dinge standen im Konzept, aber in keinem Paket. Sie gehören jetzt zu WM1.3, WM3.2, WM4.3 und WM6.5.
 
