@@ -1,0 +1,109 @@
+{
+ "nr": 86,
+ "name": "Cordón del Plata",
+ "ordner": "massiv_86_cordon_del_plata",
+ "stueck": "93.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  86
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32719,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 17,
+ "halbkugel": "S",
+ "bild_monate": [
+  1,
+  2,
+  3
+ ],
+ "baumgrenze": 2600,
+ "schneegrenze": 4900,
+ "hauptwind_grad": 283,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Cerro El Plata",
+   "lat": -33.01581,
+   "lon": -69.45531,
+   "z": 5968,
+   "id": "NEU|Cordón del Plata|Cerro El Plata",
+   "suche_m": 150
+  },
+  {
+   "name": "Cerro Vallecitos",
+   "lat": -32.98281,
+   "lon": -69.43831,
+   "z": 5461,
+   "id": "NEU|Cordón del Plata|Cerro Vallecitos",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 3900,
+ "bild_anzahl": 24,
+ "wegpunkte_berichtigt": {
+  "Las Veguitas": [
+   -32.976287,
+   -69.370057,
+   3221
+  ],
+  "Piedra Grande": [
+   -32.981325,
+   -69.389218,
+   3569
+  ],
+  "La Hoyada": [
+   -32.990187,
+   -69.426446,
+   4653
+  ]
+ },
+ "orte_korrektur": {
+  "Las Veguitas": {
+   "lat": -32.976287,
+   "lon": -69.370057,
+   "z": 3221
+  },
+  "Piedra Grande": {
+   "lat": -32.981325,
+   "lon": -69.389218,
+   "z": 3569
+  },
+  "La Hoyada": {
+   "lat": -32.990187,
+   "lon": -69.426446,
+   "z": 4653
+  }
+ },
+ "wegpunkte_grund": "Lage nach OpenStreetMap, Höhe aus dem Gelände.",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Gestein als brüchiges Vulkangestein (Andesit) angesetzt, die Recherche nennt die Art nur geschätzt.",
+  "Schneegrenze 4900 m und Baumgrenze 2600 m wie am Aconcagua angesetzt, nicht nachgeschlagen.",
+  "Farbbild aus Januar bis März, aus 24 Aufnahmen gemittelt, weil sechs das Stück nicht deckten.",
+  "Las Veguitas, Piedra Grande und La Hoyada stehen an der Lage aus OpenStreetMap, die Höhen kommen aus dem Gelände (3221, 3568 und 4653 m).",
+  "Alle Linien hat das Programm selbst gelegt. Die Punkte in den Wänden sind geschätzt und nicht einzeln nachgeschlagen.",
+  "Der Sattel zwischen Plata und Vallecitos ist geschätzt, OpenStreetMap zeigt einen Pass auf 5200 m rund 400 m daneben."
+ ]
+}
