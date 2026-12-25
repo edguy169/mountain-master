@@ -17,8 +17,8 @@
  ],
  "rgi": 15,
  "halbkugel": "N",
- "baumgrenze": 3800,
- "schneegrenze": 5300,
+ "baumgrenze": 3900,
+ "schneegrenze": 5200,
  "hauptwind_grad": 271,
  "grenze_ring": {
   "kern_m": 1500,
@@ -33,26 +33,63 @@
  "gipfel": [
   {
    "name": "Api",
-   "lat": 30.00528,
-   "lon": 80.92972,
+   "lat": 30.005573,
+   "lon": 80.929958,
    "z": 7132,
    "id": "OBJ_HIMALAYA_GURANS_HIMAL_API",
-   "suche_m": 150
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 36 m neben der Kartenliste"
   }
  ],
  "waende": [],
- "leichteste_frei": {},
+ "leichteste_frei": {
+  "Api, Südostwand 3": 3,
+  "Südwestwand 5": 4
+ },
  "gipfel_heben": true,
  "hinweise_hoehen": [
   "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
  ],
- "zu_pruefen": [
-  "gestein",
-  "baumgrenze",
-  "schneegrenze"
- ],
  "hma_kacheln": [
   605
  ],
- "luecke_glatt": []
+ "luecke_glatt": [],
+ "gras_bis": 4700,
+ "offen_punkte": [
+  "Baumgrenze (3.900 m), Wiesengrenze (4.700 m), Schneegrenze (5.200 m) und Gneis sind geschätzt.",
+  "Alle Linien hat das Programm gelegt (lagen.py rechnen), Lager und Wegpunkte sind geschätzt.",
+  "Basislager am Südfuß, Wandfuß Südost und Fuß der Südwestwand sind von Hand in den Talgrund südlich des Api gesetzt, geschätzt."
+ ],
+ "grob_rand": [
+  0.08,
+  0.13,
+  0.09,
+  0.12
+ ],
+ "wegpunkte_berichtigt": {
+  "Basislager am Südfuß": [
+   29.955044,
+   80.949374,
+   3778
+  ],
+  "Wandfuß Südost": [
+   29.973363,
+   80.946566,
+   3957
+  ],
+  "Fuß der Südwestwand": [
+   29.972622,
+   80.910391,
+   4138
+  ]
+ },
+ "wegpunkte_grund": "Lager lagen auf dem Berg gegenüber, in den Talgrund südlich des Api gesetzt, geschätzt",
+ "leichteste_frei_grund": {
+  "Api, Südostwand 3": "Die Routen „Südwand und Ostgrat (Italiener 1978)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 3. (aus den echten Routen, stueck.py wandwerte)",
+  "Südwestwand 5": "Die Routen „Südwand über den Südsporn (Briten 1980, Versuch)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a027": 3,
+  "e01a047": 4
+ }
 }
