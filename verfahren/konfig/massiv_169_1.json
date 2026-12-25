@@ -33,7 +33,7 @@
  },
  "gestein": {
   "standard": "Kalk",
-  "fest": 2,
+  "fest": 0,
   "flaechen": []
  },
  "gipfel": [
@@ -329,6 +329,8 @@
   "Es gibt keinen Gipfel. Als Ziel steht der Rand der Hochfläche am Belvédère de la Carelle mit 1.054 m aus dem Gelände (Recherche 1.030 m).",
   "Die Wegpunkte der Recherche lagen 30 bis 70 m zu weit hinten auf der Hochfläche. Sie sind quer zur Wand zur Schlucht geschoben, bis ihre Höhe im Gelände stimmt. Jede Route steigt gerade am Rand aus. Die Reihenfolge entlang der Wand stammt aus der Recherche, der genaue Verlauf ist geschätzt.",
   "Das Stück hat 65 km² statt 113 km² in der Liste, die Grenze ist ein Ring um die Wand. Vorschlag, so lassen, es gibt nur dieses eine Ziel.",
-  "Baumgrenze 1.900 m und Schneegrenze 3.200 m sind geschätzt und liegen über dem ganzen Stück."
- ]
+  "Baumgrenze 1.900 m und Schneegrenze 3.200 m sind geschätzt und liegen über dem ganzen Stück.",
+  "Festigkeit des Gesteins am 25.12.2026 an die Recherche angeglichen und neu gebaut (Version 2)."
+ ],
+ "version": 2
 }
