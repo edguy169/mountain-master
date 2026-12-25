@@ -21,6 +21,7 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 | [x] | massiv_07_weissmies | 4 | 0 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_05_mont_blanc | 531 | 24 | 345 | 3 | 2 | ja, ja |
 | [x] | massiv_09_yosemite | 14 | 0 | 0 | 0 | 32 | ja, ja |
+| [x] | massiv_08_tre_cime | 118 | 12 | 0 | 0 | 0 | ja, ja |
 
 ## Behalten wie vorher oder nachzusehen
 
@@ -201,3 +202,7 @@ Macht der Agent für Bilder und Lagen, 145 Karten, alle ohne Haken unten in der 
 - massiv_05_mont_blanc, Westnordwestwand (in der Quelle ohne Nordwand, nächste belegte Wand): schwerste Stelle wäre (2, 3) statt (3, 3), bleibt
 - massiv_05_mont_blanc, Richard Cranium Memorial, Nordwestwand: schwerste Stelle wäre (4, 5) statt (5, 5), bleibt
 - massiv_05_mont_blanc, Rébuffat-Terray, Nordwand: Pendel Pendel nicht eingesetzt, kein Platz auf rund 3200 m
+- massiv_08_tre_cime, A quarant'anni dalla cima, Pilastro: liefe im schweren Abschnitt über einen Weg, bleibt
+- massiv_08_tre_cime, Au Milieu de Nulle Part: liefe im schweren Abschnitt über einen Weg, bleibt
+- massiv_08_tre_cime, ISO 2000 an der Nordwand der Cima Grande: liefe im schweren Abschnitt über einen Weg, bleibt
+- massiv_08_tre_cime, Leichtester Weg, Normalweg der Cima Nord: Via Finlandia, Ostwand der Cima Nord verlöre die schwerste Stelle, bleibt

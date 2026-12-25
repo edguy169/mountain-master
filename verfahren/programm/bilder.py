@@ -63,7 +63,7 @@ def blick(nr,art,aus,zx,zy,zz,grad,weit,breite,hoch=None,W=1600,HB=1100):
     L.strahl(Z.ctypes.data_as(ctypes.c_void_p),Z.shape[0],Z.shape[1],ctypes.c_float(res),f8(o-off),f8(m),f8(re),f8(up),W,HB,ctypes.c_double(fx),ctypes.c_double(max(20,ent-ra*1.3) if art=='vorn' else 20),ctypes.c_double(fern),A.ctypes.data_as(ctypes.c_void_p))
     A[...,0]+=off[0];A[...,1]+=off[1];ok=np.isfinite(A[...,3])&(A[...,2]>-100);P=[];Q=[]
     mx0,mx1,my0,my1=[float(q) for q in (A[...,0][ok].min(),A[...,0][ok].max(),A[...,1][ok].min(),A[...,1][ok].max())]
-    for e in D.kopf['wandnetze_liste']:
+    for e in D.kopf.get('wandnetze_liste',[]):
         if not(mx0-900<e['ort'][0]<mx1+900 and my0-900<e['ort'][1]<my1+900):continue
         n=D.wand(e['kurz']);g=n['g'];h=np.broadcast_to((n['h0']+np.arange(n['nv'])*n['dh'])[:,None],g.shape);P.append(np.stack([n['X'][g],n['Y'][g],h[g]],1));Q.append(n['feld'][g])
     ii,jj=np.nonzero(Fd<D.n);P.append(np.stack([(jj+j0+.5)*res,(ii+i0+.5)*res,Z[ii,jj]],1));Q.append(Fd[ii,jj]);P=np.concatenate(P);Q=np.concatenate(Q);id_=np.full((HB,W),D.n,np.int64);dd,k=cKDTree(P).query(A[ok][:,:3],workers=2);id_[ok]=np.where(dd<40,Q[k],D.n)
