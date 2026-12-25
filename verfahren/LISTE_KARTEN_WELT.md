@@ -245,7 +245,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 154.1 Korsika | 1 | 113 | IGN Frankreich 1 bis 5 m |
 | [x] | 150.1 Apennin | 1 | 113 | Copernicus 30 m |
 | [x] | 169.1 Verdon Gorge | 1 | 113 | IGN Frankreich 1 bis 5 m |
-| [ ] | 179.1 Calanques | 2 | Felsen | IGN Frankreich 1 bis 5 m |
+| [x] | 179.1 Calanques | 2 | Felsen | IGN Frankreich 1 bis 5 m |
 | [ ] | 189.1 La Pedriza | 1 | Felsen | Copernicus 30 m |
 | [x] | 248.1 High Atlas, Jebel Toubkal | 2 | 161 | Copernicus 30 m |
 | [x] | 249.1 High Atlas, M'Goun | 1 | 113 | Copernicus 30 m |

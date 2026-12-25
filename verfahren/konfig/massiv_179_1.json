@@ -1,0 +1,119 @@
+{
+ "nr": 145,
+ "name": "Calanques",
+ "ordner": "massiv_145_calanques",
+ "stueck": "179.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  145
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32631,
+ "hoehen": [
+  "frankreich",
+  "frankreich_alt",
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1900,
+ "schneegrenze": 3200,
+ "hauptwind_grad": 320,
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Grande Candelle",
+   "lat": 43.2123515,
+   "lon": 5.4661027,
+   "z": 465,
+   "id": "NEU_Calanques_Grande Candelle",
+   "suche_m": 150
+  },
+  {
+   "name": "En-Vau",
+   "lat": 43.2042,
+   "lon": 5.495,
+   "z": 125,
+   "id": "NEU_Calanques_En-Vau",
+   "suche_m": 60
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "folgt_route": {
+  "MM_NEU_ENVAU_ROUTE_DAVID": "MM_NEU_ENVAU_DIRECTE_DE_DROITE"
+ },
+ "wegpunkte_berichtigt": {
+  "MM_NEU_CANDELLE_MIKADO|Einstieg Mikado": [
+   43.212522,
+   5.467091,
+   394
+  ],
+  "MM_NEU_CANDELLE_MIKADO|Wandmitte Mikado": [
+   43.212458,
+   5.466541,
+   424
+  ]
+ },
+ "wegpunkte_neu": {
+  "MM_NEU_ENVAU_DIRECTE_DE_DROITE": {
+   "punkte": [
+    [
+     "Einstieg Directe de Droite de la Diagonale (Petite Aiguille)",
+     43.202672,
+     5.49745,
+     10
+    ],
+    [
+     "Mitte Directe de Droite de la Diagonale (Petite Aiguille)",
+     43.202672,
+     5.497388,
+     18
+    ],
+    [
+     "Ausstieg Directe de Droite de la Diagonale (Petite Aiguille)",
+     43.202672,
+     5.497326,
+     25
+    ]
+   ],
+   "enden": [
+    19
+   ]
+  }
+ },
+ "wegpunkte_grund": "Die Petite Aiguille steht als Nadel im Gelände genau dort, wo die Landkarte sie nennt, 110 m westlich der Recherche. Mikado nach Nordosten gerückt, damit sie nicht auf dem Pilier Balafré liegt.",
+ "offen_punkte": [
+  "Gebaut als gewöhnliches kleines Stück und nicht als Klettergarten, weil die Wände im gemessenen Gelände stehen. Die Kartenliste führt die Calanques als Klettergarten. Die Konfig ist deshalb von Hand angelegt. Vorschlag, so lassen.",
+  "Grande Candelle liegt dort, wo Recherche und Landkarte sie nennen (43.21235, 5.46610, 465 m). Die Gegend um 5.452 ist die Aiguille de Sugiton.",
+  "En-Vau hat keinen Gipfel, als Ziel steht das Plateau über der Bucht beim Belvédère d'En-Vau.",
+  "Die Petite Aiguille steht als Nadel im Gelände (27 m) genau am Namen der Landkarte, 110 m westlich der Recherche. Die Directe de Droite liegt jetzt dort. Die Route von Louis David folgt ihr als Verweis, weil beide auf der kleinen Nadel dieselben Felder hätten.",
+  "Mikado ist an der Grande Candelle nach Ostnordost gerückt, sonst lag sie auf dem Pilier Balafré und fiel aus der Karte. Lage geschätzt.",
+  "Alle übrigen Linien hat das Programm selbst gelegt, der Verlauf ist geschätzt. In En-Vau liegen laut Landkarte Saphir rund 100 m westlicher und der Pouce rund 200 m nördlicher als in der Recherche, das ist nicht berichtigt. Später nachsehen.",
+  "Der Col de la Candelle liegt laut Landkarte gleich nördlich des Gipfels (430 m), die Recherche nennt ihn westlich mit 390 m.",
+  "Das Stück ist ein Ring um beide Ziele mit 51 km², ein grosser Teil ist Meer. Baumgrenze und Schneegrenze liegen über dem ganzen Stück.",
+  "Das Meer steht im Laserscan nicht ganz eben, grosse Flächen an der Küste erschienen als Fels. Jetzt gilt alles Zusammenhängende bis 0,6 m Höhe als Wasser."
+ ],
+ "meer_unter": 0.6
+}
