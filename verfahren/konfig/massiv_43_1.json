@@ -1,0 +1,309 @@
+{
+ "nr": 52,
+ "name": "Akaishi-Gebirge, Aka-dake",
+ "ordner": "massiv_52_akaishi_gebirge_aka_dake",
+ "stueck": "43.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  52,
+  53,
+  55
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32654,
+ "hoehen": [
+  "japan",
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  8,
+  9,
+  10
+ ],
+ "baumgrenze": 2600,
+ "schneegrenze": 9999,
+ "hauptwind_grad": 272,
+ "gestein": {
+  "standard": "Sandstein",
+  "fest": 1,
+  "flaechen": [
+   {
+    "name": "Kaikoma",
+    "gestein": "Granit",
+    "fest": 0,
+    "umkreis": [
+     35.75778,
+     138.23667,
+     5500
+    ]
+   },
+   {
+    "name": "Kita-dake",
+    "gestein": "Hornstein",
+    "fest": 1,
+    "umkreis": [
+     35.67432,
+     138.23874,
+     2000
+    ]
+   },
+   {
+    "name": "Yatsugatake",
+    "gestein": "Andesit",
+    "fest": 2,
+    "umkreis": [
+     35.97056,
+     138.37,
+     11000
+    ]
+   },
+   {
+    "name": "Mizugaki",
+    "gestein": "Granit",
+    "fest": 0,
+    "umkreis": [
+     35.89333,
+     138.59194,
+     7000
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Kita-dake",
+   "lat": 35.67432,
+   "lon": 138.23874,
+   "z": 3193,
+   "id": "OBJ_EAST_ASIA_OCEANIA_JAPAN_KITA_DAKE",
+   "suche_m": 150
+  },
+  {
+   "name": "Kaikoma-ga-take",
+   "lat": 35.757937,
+   "lon": 138.236833,
+   "z": 2967,
+   "id": "NEU|Akaishi-Gebirge|Kaikoma-ga-take",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 21 m neben der Kartenliste"
+  },
+  {
+   "name": "Aka-dake",
+   "lat": 35.970797,
+   "lon": 138.370073,
+   "z": 2899,
+   "id": "OBJ_EAST_ASIA_OCEANIA_JAPAN_AKA_DAKE",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 25 m neben der Kartenliste"
+  },
+  {
+   "name": "Mizugaki",
+   "lat": 35.89333,
+   "lon": 138.59194,
+   "z": 2230,
+   "id": "NEU|Übrige Berge in Japan|Mizugaki",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "offen_punkte": [
+  "Gestein nach der Recherche, die Grenzen als Kreise um die Berge geschätzt. Baumgrenze 2600 m geschätzt."
+ ],
+ "grenze_ring": {
+  "kern_m": 1000,
+  "schliessen_m": 3000,
+  "weit_m": 2500
+ },
+ "namen_umschrift": {
+  "三峰岳": "Mount Mibu",
+  "黒檜山": "Mt. Kurobei",
+  "中白根山": "Mount Nakashirane",
+  "横川岳": "Mt. Yokokawa",
+  "北岳": "Mount Kita",
+  "間ノ岳": "Mt. Ai",
+  "仙丈ヶ岳": "Mount Senjo",
+  "小仙丈ヶ岳": "Mount Ko-Senjo",
+  "伊那荒倉岳": "Mount Ina-Arakura",
+  "大仙丈ヶ岳": "Mount Dai-Senjo",
+  "藪沢大滝ノ頭": "Yabusawa Ōtaki-no-atama",
+  "高嶺": "Mount Takane",
+  "赤薙沢ノ頭": "Mount Akanagisawanokashira",
+  "ミヨシの頭": "Miyoshi-no-atama",
+  "アサヨ峰": "Mount Asayo",
+  "小太郎山": "Mount Kotaro",
+  "前小太郎山": "Mount Mae-Kotaro",
+  "摩利支天": "Mount Marishiten",
+  "前屏風ノ頭": "Maebyoubu no Atama",
+  "日向山": "Mt. Hinata",
+  "栗沢山": "Mount Kurisawa",
+  "双児山": "Mount Futago",
+  "鋸岳": "Mt. Nokogiri",
+  "駒ヶ岳": "Mount Kaikoma",
+  "黒戸山": "Mt. Kuroto",
+  "駒津峰": "Mount Komatsu",
+  "嫦娥岳": "Mt. Joga",
+  "坊主山": "Mt. Bozu",
+  "三ッ頭": "Mount Mitsugashira",
+  "烏帽子岳": "Mt. Eboshi",
+  "横岳": "Yoko-dake",
+  "編笠山": "Mount Amigasa",
+  "大岩山": "Mt. Oiwa",
+  "鞍掛山": "Mt. Kurakake",
+  "雨乞岳": "Mt. Amagoi",
+  "入笠山": "Mt. Nyugasa",
+  "大沢山": "Mount Osawa",
+  "小泉山": "Mount Koizumi",
+  "大泉山": "Mount Oizumi",
+  "薬師ヶ岳": "Mount Yakushi",
+  "観音ヶ岳": "Mount Kannon",
+  "地蔵ヶ岳": "Mt. Jizo",
+  "辻山": "Mount Tsuji",
+  "赤抜沢ノ頭": "Mount Akanukesawa",
+  "燕頭山": "Mt. Tsubakuroatama",
+  "甘利山": "Amariyama",
+  "奥甘利山": "Mt. Okuamari",
+  "千頭星山": "Mt. Sentoboshi",
+  "離山": "Mt. Hanare",
+  "御所山": "Mt. Gosho",
+  "中山": "Mount Naka",
+  "天女山": "Mount Tennyo",
+  "硫黄岳": "Io-dake",
+  "奥ノ院": "Mt. Okunoin",
+  "赤岳": "Mount Aka",
+  "赤岩ノ頭": "Mt. Akaiwanoatama",
+  "天狗岳": "Mount Nishi-Tengu",
+  "峰の松目": "Mount Minenomatsume",
+  "権現岳": "Mount Gongen",
+  "西岳": "Mt. Nishidake",
+  "阿弥陀岳": "Mount Amida",
+  "根石岳": "Neishi-dake",
+  "東天狗岳": "Mount Higashi Tengu",
+  "牛首山": "Mt. Ushikubi",
+  "ニュウ": "Mount Nyu",
+  "稲子岳": "Mt. Inago",
+  "地蔵ノ頭": "Jizo-no-kashira",
+  "二十三夜峰": "23 Night Peak",
+  "台座の頭": "Daiza-no-kashira",
+  "三叉峰": "Sange-mine",
+  "鉾岳": "Hoko-dake",
+  "日ノ岳": "Hino-take",
+  "旭岳": "Mount Asahi",
+  "立場岳": "Mt. Tatsuba",
+  "美濃戸中山": "Mount Minotochu",
+  "御小屋山": "Mt. Okoya",
+  "旭山": "Mt. Asahi",
+  "金ヶ岳": "Mt. Kanagatake",
+  "曲岳": "Mt. Magari",
+  "茅ヶ岳": "Mt. Kayagatake",
+  "飯盛山": "Mt. Meshimori",
+  "横尾山": "Mt. Yokoo",
+  "美し森": "Mt. Utsukushimori",
+  "湯村山": "Mount Yumura",
+  "鷹の巣山": "Mt. Takanosu",
+  "兜山": "Mt. Kabuto",
+  "帯那山": "Mt. Obina",
+  "升形山": "Mt. Masugata",
+  "黒富士": "Mt. Kurofuji",
+  "鬼頬山": "Mt. Onigawa",
+  "太刀岡山": "Mt. Tachioka",
+  "水ヶ森": "Mt. Mizugamori",
+  "砂払ノ頭": "Sunaharai no atama",
+  "瑞牆山": "Mt. Mizugaki",
+  "金峰山": "Mt. Kinpu",
+  "鉄山": "Kuroganeyama",
+  "千代ノ吹上": "Chiyonofukiage",
+  "朝日岳": "Mt. Asahi",
+  "小川山": "Mt. Ogawa",
+  "大日岩": "Dainichi-iwa",
+  "飯森山": "Mt. Iimori",
+  "五里山": "Mt. Gori",
+  "鷹見岩": "Mt. Takami-iwa",
+  "前御座山": "Mt. Mae-ogura",
+  "前衛峰": "Mt. Zenei"
+ },
+ "orte_korrektur": {
+  "Nanajo Hütte": {
+   "lat": 35.763663,
+   "lon": 138.246808,
+   "z": 2399
+  },
+  "Felsbiwak an der 8. Station": {
+   "lat": 35.760945,
+   "lon": 138.244193,
+   "z": 2640
+  },
+  "Chouei Hütte": {
+   "lat": 35.7387,
+   "lon": 138.2158,
+   "z": 1987
+  },
+  "Sensui Hütte": {
+   "lat": 35.7431,
+   "lon": 138.2252,
+   "z": 2141
+  },
+  "Sensui Pass": {
+   "lat": 35.7457,
+   "lon": 138.2342,
+   "z": 2264
+  },
+  "Kitazawa Pass": {
+   "lat": 35.7422,
+   "lon": 138.2135,
+   "z": 2037
+  },
+  "Kata Hütte": {
+   "lat": 35.6794,
+   "lon": 138.2377,
+   "z": 3012
+  },
+  "Hirogawara": {
+   "lat": 35.6978,
+   "lon": 138.2693,
+   "z": 1519
+  },
+  "Akadake Tenboso": {
+   "lat": 35.9751,
+   "lon": 138.3717,
+   "z": 2730
+  },
+  "Minodo": {
+   "lat": 35.986701,
+   "lon": 138.325074,
+   "z": 1728
+  },
+  "Fujimidaira Hütte": {
+   "lat": 35.88248,
+   "lon": 138.58731,
+   "z": 1810
+  },
+  "Gyoja Hütte": {
+   "lat": 35.979016,
+   "lon": 138.364699,
+   "z": 2350
+  },
+  "Akadake Kosen": {
+   "lat": 35.98679,
+   "lon": 138.36024,
+   "z": 2215
+  }
+ },
+ "wegpunkte_grund": "Hütten und Wege nach OpenStreetMap, Nanajo, Fujimidaira und Gyoja Hütte nach der Höhe am Weg geschätzt",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "waende_weglassen": [
+  [
+   5524,
+   39641
+  ]
+ ]
+}
