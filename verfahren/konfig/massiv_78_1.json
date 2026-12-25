@@ -27,7 +27,7 @@
  "hauptwind_grad": 283,
  "gestein": {
   "standard": "Gneis",
-  "fest": 0,
+  "fest": 1,
   "flaechen": [],
   "gebiete": [
    {
@@ -43,7 +43,7 @@
    {
     "name": "Mount Moran",
     "gestein": "Granit",
-    "fest": 0,
+    "fest": 1,
     "umkreis": [
      43.83505,
      -110.77653,
@@ -118,7 +118,7 @@
  "offen_punkte": [
   "Grenze: Die Karte umfasst den hohen Kamm vom South Teton bis Mount Moran mit dem Ostfuß bis ans flache Tal, 119 km² statt der geschätzten 226 km² in der Liste. Das ebene Jackson Hole ist weggelassen.",
   "Höhen: vollständig vom Geologischen Dienst der USA, auf 5 m gerechnet.",
-  "Gestein: Gneis, dazu Granit um Mount Owen und Mount Moran nach der Recherche. Die Umrisse und die Festigkeit fest sind geschätzt. Der schwarze Basaltgang und der Sandstein auf dem Gipfel des Mount Moran sind nicht getrennt.",
+  "Gestein: Gneis, dazu Granit um Mount Owen und Mount Moran nach der Recherche. Die Umrisse sind geschätzt, die Festigkeit folgt der Recherche. Der schwarze Basaltgang und der Sandstein auf dem Gipfel des Mount Moran sind nicht getrennt.",
   "Baumgrenze 2950 m und Schneegrenze 3400 m sind geschätzt.",
   "Underhill Ridge und Petzoldt Ridge am Grand Teton: Das Programm legte beide in die Rinne der Owen-Spalding Route, deshalb gelten hier die Lagen der Recherche an der Südostseite."
  ],

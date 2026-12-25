@@ -17,7 +17,7 @@ Begonnen 24.12.2026, 22:20 Uhr. Je Karte ein eigener Agent, gebaut mit `verfahre
 | 218.1 Mackenzie, Lotus Flower Tower | 51.607 | 4, 2 | 15,4 | ja, ja |
 | 75.1 North Cascades | 114.425 | 27, 10 | 37,1 | ja, ja |
 | 132.1 Mount Stuart | 38.676 | 8, 2 | 18,4 | ja, ja |
-| 78.1 Teton Range | 68.745 | 28, 6 | 21,0 | ja, ja |
+| 78.1 Teton Range | 69.131 | 28, 6 | 21,1 | ja, ja |
 | 133.1 Mount Index | 39.951 | 15, 2 | 13,6 | ja, ja |
 | 235.1 Wind River, Wolf's Head | 82.962 | 51, 6 | 34,3 | ja, ja |
 | 236.1 Gannett Peak | 25.540 | 8, 2 | 9,1 | ja, ja |
@@ -78,7 +78,7 @@ Ab hier sparsam gebaut: das Programm legt die Linien, von Hand nur Falsches.
 
 ## Schwierigkeit gegen die Recherche verglichen
 
-Über alle Karten der Liste stimmt der schwerste Felswert fast immer. Anders ist er bei sieben Routen, North East Face Practice Gullies am Athabasca (1 statt 0), Wanderweg am Chief (2 statt 0), Cilley Barber (2 statt 0) und Waterfall Gully (3 statt 0) am Katahdin, Odell's Gully (3 statt 0) und Damnation Gully (2 statt 0) am Mount Washington, Duet Direct am Cannon Cliff (6 statt 7). Beim Eis zeigen neun Routen an den Bugaboos, sechs am Teton und einzelne auf anderen Karten zwei oder mehr Stufen Unterschied, meist weil ein Feld am Wandfuß oder Gipfel Schnee trägt.
+Über alle Karten der Liste stimmt der schwerste Felswert fast immer. Anders ist er bei acht Routen, North East Face Practice Gullies am Athabasca (1 statt 0), Wanderweg am Chief (2 statt 0), Cilley Barber (2 statt 0) und Waterfall Gully (3 statt 0) am Katahdin, Odell's Gully (3 statt 0) und Damnation Gully (2 statt 0) am Mount Washington und beim Abstieg über den Lion Head Trail (0 statt 1), Duet Direct am Cannon Cliff (6 statt 7). Beim Eis zeigen neun Routen an den Bugaboos, sechs am Teton und einzelne auf anderen Karten zwei oder mehr Stufen Unterschied, meist weil ein Feld am Wandfuß oder Gipfel Schnee trägt.
 
 ## Hängt
 
