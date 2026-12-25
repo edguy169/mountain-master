@@ -20,6 +20,8 @@ Läuft seit dem 24.12.2026, 22:21 Uhr. Eine Zeile je Karte, laufend ergänzt.
 | 228.1 Popocatépetl und Iztaccíhuatl | 365 km² | 56.159 | 11, 4 | 15,8 | ja, ja | keine Route, zwei Gipfel in der Kartenliste 0,2 und 0,5 km daneben, berichtigt |
 | 279.1 Colima | 87 km² | 20.869 | 5, 2 | 6,2 | ja, ja | keine |
 | 280.1 Costa Rica, Irazú | 106 km² | 21.915 | 2, 2 | 6,4 | ja, ja | Gipfel in der Kartenliste 375 m daneben, berichtigt |
+| 283.1 Guatemala, Tajumulco | 108 km² | 33.912 | 3, 2 | 8,7 | ja, ja | Gipfel in der Kartenliste 1,2 km daneben, berichtigt |
+| 223.1 Ojos del Salado | 1.618 km² | 77.505 | 36, 10 | 18,4 | ja, ja | Refugio Tejos 0,9 km daneben |
 
 ## Annahmen je Karte
 
@@ -39,6 +41,8 @@ Läuft seit dem 24.12.2026, 22:21 Uhr. Eine Zeile je Karte, laufend ergänzt.
 - **228.1 Popocatépetl.** Kein Eis mehr am Popocatépetl, 0,19 km² am Iztaccíhuatl. Baumgrenze 4.000 m, Schneegrenze 5.000 m geschätzt.
 - **279.1 Colima.** Baumgrenze 4.000 m geschätzt, kein Eis.
 - **280.1 Irazú.** Baumgrenze 3.300 m geschätzt, kahl nur an den Kratern, beide Kraterseen drin.
+- **283.1 Tajumulco.** Baumgrenze 3.950 m, kahl nur der Gipfelkegel.
+- **223.1 Ojos del Salado.** Größer als in der Liste, sonst fiel der Tres Cruces Sur heraus. Raster 10 m, Schneegrenze 6.300 m geschätzt. Gletscher 42,8 km² (Archiv 51,8), wohl eher zu groß, weil im Bild Schnee liegt.
 
 ## Hängt
 
@@ -56,3 +60,4 @@ Der Vorschlag ist jeweils schon gebaut.
 - 228.1: La Joya liegt laut Landkarte rund 1 km weiter westlich als in der Recherche. Vorschlag: bei der nächsten Berichtigung auf die Landkarte setzen.
 - 279.1: Der tätige Volcán de Colima liegt knapp südlich außerhalb, weil er in der Recherche keine Route hat. Vorschlag: so lassen.
 - 279.1: Bei La Joya passen Recherche (nordöstlich) und Normalweg (Südosten) nicht ganz zusammen. Vorschlag: später an der Landkarte nachsehen.
+- 223.1: Gletscher später mit einem schneefreien Bild nachmessen? Vorschlag: ja, bei der nächsten Runde.
