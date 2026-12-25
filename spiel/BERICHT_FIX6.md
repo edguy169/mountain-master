@@ -81,3 +81,7 @@ Ausgedachter Everest aus den Prüfungen, je 60 Expeditionen. Die Werte bleiben f
 - **S6:** Nach dem Abbrechen ist die Expedition nicht sofort vorbei, `Expedition.ZiehtAb` ist dann wahr. Die Seite könnte das sagen, etwa mit „Abstieg“ im Kopf. Einen neuen Text habe ich dafür nicht angelegt.
 - **S6 und S4d:** Der neue Knopf im Notfall heißt `Nothandlung.SauerstoffGeben` und kommt von selbst in die Szenen.
 - **WM:** Ausgeloste feste Partner beim Start der Karriere mit `Seilpartner.BeginneFest(a, b)` eintragen.
+
+## Abnahme durch den Betreuer (25.12.2026)
+
+Angenommen, beide Fragen wie vorgeschlagen. Der Knopf, der bis unten durchläuft, und das Wort „Abstieg“ im Kopf der Seite kommen mit dem Nachtrag für S6 nach der Pause.

@@ -1,6 +1,8 @@
-# Auftrag Eichen am Everest, Kraft und Erholung (S4e, wartet auf FIX-6 und die Kälte im Zelt aus FIX-W)
+# Auftrag Eichen am Everest, Kraft und Erholung (S4e, freigegeben am 25.12.2026)
 
 **Entscheidung des Auftraggebers (24.12.2026).** Eingestellt werden Kraft und Erholung **für alle**, nicht nur für die Hochträger. Alle benutzen dasselbe System, es gibt keine eigene Regel für Hochträger. An den Tagen im Planer wird nicht gedreht, bis das System stimmt. Verglichen wird mit echten Expeditionen.
+
+**Stand:** FIX-6 und die Kälte im Zelt (P347) sind eingebaut. Die Zahlen unten sind von davor, deshalb zuerst neu messen. Der Wetter-Agent des Betreuers rechnet den Everest gerade ebenfalls vorher und nachher, Ergebnis in `BERICHT_FIX_W.md`.
 
 ## Was gemessen ist
 
