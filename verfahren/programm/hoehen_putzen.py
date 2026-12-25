@@ -104,11 +104,11 @@ def nachformen(K,G,z,heben=True):
         if min(a0,b0)<0 or a0+2*r>=ny or b0+2*r>=nx:continue
         ii,jj=np.mgrid[a0:a0+2*r+1,b0:b0+2*r+1].astype('f8');w=np.radians(g.get('grat_grad',45));ex,ey=np.sin(w),-np.cos(w);u=np.clip((jj-j0)*ex+(ii-i0)*ey,-g.get('grat_m',60)/2/res,g.get('grat_m',60)/2/res);dx,dy=jj-j0-u*ex,ii-i0-u*ey;d=np.maximum(np.hypot(dx,dy)*res-8,0);t=np.arctan2(dy,dx);ph=(g['lat']*1e4)%6.28
         neu=g['z']-np.abs(u)*res*.12-d*np.tan(np.radians(g.get('flanke',78)))/(1+.16*np.sin(3*t+ph)+.10*np.sin(7*t+2*ph));S=z[a0:a0+2*r+1,b0:b0+2*r+1];m=neu>S;print('Turm',g['name'],'angehoben',int(m.sum()),'Punkte, höchstens %.0f m'%float((neu-S)[m].max() if m.any() else 0),flush=True);S[m]=neu[m]
-    for la,lo,r_,h_ in K.get('spitzen_kappe',[]):      # Nadeln, an denen das Radar über den Gipfel hinausschießt: die obersten 120 m werden auf die bekannte Höhe zusammengedrückt
+    for la,lo,r_,h_ in K.get('spitzen_kappe',[]):      # Nadeln, an denen das Radar über den Gipfel hinausschießt: die obersten 120 m werden auf die bekannte Höhe zusammengedrückt. Zum Rand des Kreises läuft das weich aus, bei breiten Gipfeln den Radius groß wählen (600 bis 1000 m), sonst bleibt eine Stufe
         i,j=(int(round(q)) for q in rc(la,lo));r=int(r_/res)
         if min(i,j)<r or i+r>=ny or j+r>=nx:continue
         S=z[i-r:i+r+1,j-r:j+r+1];o=float(S.max())
-        if o>h_:b=h_-120;m=S>b;S[m]=b+(S[m]-b)*120/(o-b);p_,q_=np.unravel_index(S.argmax(),S.shape);yy,xx=np.mgrid[:S.shape[0],:S.shape[1]];S[:]=np.maximum(S,h_-np.hypot(yy-p_,xx-q_)*res*1.6);print('Spitze gekappt von %.0f auf %.0f m'%(o,h_),flush=True)      # dazu mindestens so breit wie ein Kegel mit 58 Grad, sonst geht die Spitze im Wandnetz verloren
+        if o>h_:b=h_-120;p_,q_=np.unravel_index(S.argmax(),S.shape);yy,xx=np.mgrid[:S.shape[0],:S.shape[1]];w_=np.clip((r-np.hypot(yy-r,xx-r))/max(1.,.6*r),0,1);w_=w_*w_*(3-2*w_);neu=np.where(S>b,b+(S-b)*120/(o-b),S);S[:]=np.minimum(S+w_*(neu-S),np.maximum(h_,neu));S[:]=np.maximum(S,h_-np.hypot(yy-p_,xx-q_)*res*1.6);print('Spitze gekappt von %.0f auf %.0f m'%(o,h_),flush=True)      # dazu mindestens so breit wie ein Kegel mit 58 Grad, sonst geht die Spitze im Wandnetz verloren
     for g in (K['gipfel']+K.get('gipfel_dazu',[]) if heben else []):
         i,j=rc(g['lat'],g['lon']);i,j=int(round(i)),int(round(j));r=min(int(g.get('suche_m',300)/res),i,j,ny-1-i,nx-1-j)
         if r<3 or not g.get('z'):continue
