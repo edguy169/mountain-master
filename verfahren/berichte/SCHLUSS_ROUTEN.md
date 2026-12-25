@@ -4,8 +4,8 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 
 | | Karte | Zacken vorher | danach | Felder mit berichtigten Haken | Pendel neu | Routen mit neuer Lage | prüfen, widerspruch |
 |---|---|---|---|---|---|---|---|
-| [x] | massiv_130_damaraland_spitzkoppe | 2 | 0 | 0 | 0 | 0 | ja, ja |
-| [x] | massiv_104_rakaposhi_haramosh | 14 | 0 | 0 | 0 | 1 | ja, ja |
+| [x] | massiv_130_damaraland_spitzkoppe | 6 | 0 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_104_rakaposhi_haramosh | 28 | 0 | 0 | 0 | 1 | ja, ja |
 | [x] | massiv_10_fitz_roy_cerro_torre | 341 | 14 | 0 | 3 | 0 | ja, ja |
 | [x] | massiv_03_broad_peak | 165 | 9 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_02_rolwaling_cho_oyu | 72 | 0 | 0 | 0 | 1 | ja, ja |
@@ -66,7 +66,7 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 | [x] | massiv_81_ala_archa_kyrgyz_ala_too | 5 | 2 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_85_bariloche_mit_frey_cerro_catedral | 2 | 1 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_94_garhwal_himalaya_meru_peak | 19 | 17 | 0 | 0 | 0 | ja, ja |
-| [x] | massiv_08_dolomiten_marmolada | 0 | 0 | 0 | 0 | 0 | unverändert |
+| [x] | massiv_08_dolomiten_marmolada | 56 | 0 | 0 | 0 | 0 | unverändert |
 
 ## Behalten wie vorher oder nachzusehen
 
@@ -127,3 +127,11 @@ Fertig, 145 Karten, siehe `SCHLUSS_ROUTEN_WELT.md`.
 - massiv_85_bariloche_mit_frey_cerro_catedral, Torre Principal, Siniestro Total (Westwand): Pendel Pendel nicht eingesetzt, kein Platz auf rund 2292 m
 - massiv_94_garhwal_himalaya_meru_peak, Westgrat (indisch-französisch 1985): schwerste Stelle wäre (5, 5) statt (7, 5), bleibt
 - massiv_94_garhwal_himalaya_meru_peak, Nordpfeiler, Moveable Feast (2016): Pendel Pendel nicht eingesetzt, kein Platz auf rund 6000 m
+
+## Später nachsehen
+
+- Mera Peak (Everest-Karte): Der Mera La ist in der Recherche 462 m gerückt, zwei Routen behalten ihre alte Linie, weil die neue anderswo weggelaufen wäre.
+- Annapurna II, Südseite: Das Gelände hat am Pfeiler unter dem Gipfel eine gerade senkrechte Kante (Bild `beispielbilder/schluss/Annapurna_II_Sued_vorher_nachher.jpg`). Das ist ein Fehler im Gelände, nicht in der Route.
+- Für 14 Pendel aus der Recherche gibt es in der Karte an der genannten Höhe keinen passenden Platz (kein Feld ab 60 Grad mit einem Ziel bis 28 m daneben). Diese Routen gehen dort ohne Pendel.
+- Bei den Pendeln ohne genaue Lage sind Stand, Seite und Weite geschätzt, die Recherche nennt nur Abschnitt und ungefähre Höhe.
+- Wer eine Karte neu baut, bekommt das Glätten automatisch (`karte.py`). Die neue Regel in `bau.py` am oberen Rand der Wandnetze ist nur dort drin, noch keine Karte ist damit neu gebaut.

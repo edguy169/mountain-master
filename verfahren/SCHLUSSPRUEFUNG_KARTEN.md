@@ -44,7 +44,7 @@ Vom Auftraggeber am 25.12.2026 gewünscht: alles sammeln und in einem Rutsch erl
 - [x] 16 fehlende Ziele: acht standen mit anderer Schreibweise da, acht sind neu in der Liste.
 - [x] Hakenwerte in der Recherche: 273 Abschnitte nannten die Zahl der Haken statt der Stufe 0 bis 4, berichtigt (Regel nach A-Grad, sonst Art der Stelle). In die Karten kommen sie mit dem Nachtragen der Routen: 05, 74, 81, 88, 99, 104, 108, 113, 125, 130, 199, 248.
 - [ ] Bhutan, Hochträger: `Hochtraeger.cs`, Liste `Herkunft`, nach der Coding-Pause.
-- [ ] Zacken, Lagen, Pendel, Bilder: Reihenfolge oben.
+- [x] Zacken und Pendel im Grundspiel und an den berühmten Bergen, Stand je Karte in `berichte/SCHLUSS_ROUTEN.md`.
 
 ## Bilder, Lagen, Orte und Nachbarn (25.12.2026)
 
