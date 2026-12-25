@@ -8,7 +8,7 @@ Der World Mode ist die Karriere rund um die Touren aus dem Prototyp. Man fängt 
 
 | Was schon da ist | Woher |
 | --- | --- |
-| Alle Regeln, fertig besprochen und geprüft | Konzept v450, Punkte 8 bis 11 und 9.2a bis 9.8 |
+| Alle Regeln, fertig besprochen und geprüft | Konzept v451, Punkte 8 bis 11 und 9.2a bis 9.8 |
 | Rund 70 Probeprogramme mit Zahlen | verfahren/spiel/ |
 | Daten zu Kletterern, Ländern, Löhnen, Vereinen, Geldgebern, Orten und Namen | daten/ |
 | Entwürfe aller Seiten | oberflaeche/ |
