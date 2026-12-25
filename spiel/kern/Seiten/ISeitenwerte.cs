@@ -124,7 +124,7 @@ public interface ISeitenwerte
     void AbenteuerZeile(string id, int richtung);
     void AbenteuerKarte(bool nah);
     /// <summary>Eine Reliefkarte als Bild, leer wenn es die Kennung nicht gibt.</summary>
-    string Reliefdaten(string schluessel);
+    (string Bild, string Rand) Reliefdaten(string schluessel);
 
     // ---- Für die 3D-Ansicht (S6.3)
     /// <summary>Ort, Zeit und Figur für die 3D-Ansicht, null wenn es von diesem Berg noch keine Karte gibt.</summary>

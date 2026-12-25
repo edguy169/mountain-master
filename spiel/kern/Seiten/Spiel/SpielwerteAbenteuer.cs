@@ -267,7 +267,7 @@ public sealed partial class Spielwerte
 
     private readonly Dictionary<string, (Abenteuerkarte Karte, Kartenausschnitt Aus)> _reliefs = new(StringComparer.Ordinal);
     /// <summary>Das fertige Bild zu einer Kennung aus <see cref="Relief"/>, leer wenn es sie nicht gibt.</summary>
-    public string Reliefdaten(string schluessel) => _reliefs.TryGetValue(schluessel, out var r) ? "data:image/png;base64," + Convert.ToBase64String(Reliefbild.Png(r.Karte, r.Aus)) : "";
+    public (string Bild, string Rand) Reliefdaten(string schluessel) { if (!_reliefs.TryGetValue(schluessel, out var r)) return ("", ""); string Als(byte[] b) => b.Length == 0 ? "" : "data:image/png;base64," + Convert.ToBase64String(b); return (Als(Reliefbild.Png(r.Karte, r.Aus)), Als(Reliefbild.Rand(r.Karte, r.Aus))); }
     private const double NahAb = 150;
 
     /// <summary>Die Reliefkarte mit Linie, Orten, eigener Position und Tagesziel. Alles in Punkten der Fläche, auf der sie steht.</summary>

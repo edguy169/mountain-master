@@ -103,10 +103,10 @@ public sealed partial class Abenteuer
     {
         var n = Gr.Wasser(g.AmWasser!)!; var w = Heutiges(g); var leute = g.Lebende.Where(l => l.Koerper.EntscheidetMit).ToList(); bool hindurch = false; if (leute.Count > 0)
         {
-            var ps = leute.Select(l => l.Jetzt(Morgen)).ToArray(); var hin = Reicht(g, !g.GibtAuf, g.AufgebenBis ?? Karte.LaengeKm); double weg = Math.Max(.01, 1 - n.UmwegStunden / U.R.GehenStunden / Math.Max(1, Math.Min(EssenTage(g) + Fehlen(g), WasserTage(g)))), stunden = hin.Tage * 24; var grob = w.Sturm ? Bergwetter.Gut : w.Grob;
-            var ms = leute.Select(l => (IReadOnlyList<Moeglichkeit>)new[] { new Moeglichkeit(Was.Weiter) { Stunden = stunden, Chance = Erwischt(g, l, n, w) * (n.Folge[0] + n.Folge[1]), Wetter = grob, Rueckweg = hin.Rueckweg, VorratKnapp = hin.Knapp }, new Moeglichkeit(Was.Umweg) { Stunden = stunden + n.UmwegStunden * 3, Wetter = grob, Rueckweg = hin.Rueckweg * weg, VorratKnapp = hin.Knapp } }).ToArray();
+            var ps = leute.Select(l => l.Jetzt(Morgen)).ToArray(); var hin = Reicht(g, !g.GibtAuf, g.AufgebenBis ?? Karte.LaengeKm); double weg = Math.Max(.01, 1 - n.UmwegStunden / U.R.GehenStunden / Math.Max(1, Math.Min(EssenTage(g) + Fehlen(g), WasserTage(g)))), stunden = hin.Tage * 24; var grob = w.Sturm ? Bergwetter.Gut : w.Grob; double sonst = Risiko(g, 20, Geher(g).Count()); bool keine = !Dienst.Hubschrauber;      // was danach kommt, kommt auf beiden Wegen
+            var ms = leute.Select(l => (IReadOnlyList<Moeglichkeit>)new[] { new Moeglichkeit(Was.Weiter) { Stunden = stunden, Chance = 1 - (1 - sonst) * (1 - Erwischt(g, l, n, w) * (n.Folge[0] + n.Folge[1])), Wetter = grob, Rueckweg = hin.Rueckweg, VorratKnapp = hin.Knapp, KeineRettung = keine }, new Moeglichkeit(Was.Umweg) { Stunden = stunden + n.UmwegStunden * 3, Chance = sonst, Wetter = grob, KeineRettung = keine, Rueckweg = hin.Rueckweg * weg, VorratKnapp = hin.Knapp } }).ToArray();
             var grenzen = leute.Select((l, i) => U.E.Grenze(ps[i], new Zielumstand(l.Ziel, Neuland, g.Km > Karte.LaengeKm / 2, false, false, l.Familie, l.NachScheitern))).ToArray(); int sp = leute.FindIndex(l => l.Spieler), wahl = antwort && sp >= 0 ? wunsch switch { Abenteuertat.Hindurch => 0, Abenteuertat.Umweg => 1, _ => -1 } : sp >= 0 && Wasserwahl != Wasserwahl.Fragen ? Wasserwahl == Wasserwahl.Hindurch ? 0 : 1 : -1;
-            if (sp >= 0 && wahl < 0) { var rat = U.E.Will(ps[sp], ms[sp], grenzen[sp], ps); Frage = new Abenteuerfrage(g.Nr, Lagenart.GefahrVoraus, 0, new[] { new Abenteuerwahl(Abenteuertat.Hindurch, U.E.Gefahr(ps[sp], ms[sp][0], ps), hin.Tage) { Meinung = Entscheidungstexte.Meinung(U.E, ps[sp], ms[sp][0], U.E.Gefahr(ps[sp], ms[sp][0], ps), grenzen[sp]) }, new Abenteuerwahl(Abenteuertat.Umweg, U.E.Gefahr(ps[sp], ms[sp][1], ps), hin.Tage + n.UmwegStunden / U.R.GehenStunden) { Meinung = Entscheidungstexte.Meinung(U.E, ps[sp], ms[sp][1], U.E.Gefahr(ps[sp], ms[sp][1], ps), grenzen[sp]) } }, rat.Nr) { Worum = Wasserwort(g.AmWasser!) }; return false; }
+            if (sp >= 0 && wahl < 0) { var rat = U.E.Will(ps[sp], ms[sp], grenzen[sp], ps); var ge = ms[sp].Select(m => U.E.Gefahr(ps[sp], m, ps)).ToArray(); var sagt = Meinungen(ps[sp], ms[sp], ge, grenzen[sp]); Frage = new Abenteuerfrage(g.Nr, Lagenart.GefahrVoraus, 0, new[] { new Abenteuerwahl(Abenteuertat.Hindurch, ge[0], hin.Tage) { Meinung = sagt[0] }, new Abenteuerwahl(Abenteuertat.Umweg, ge[1], hin.Tage + n.UmwegStunden / U.R.GehenStunden) { Meinung = sagt[1] } }, rat.Nr) { Worum = Wasserwort(g.AmWasser!) }; return false; }
             var chef = Array.Find(ps, p => p.Nummer == g.Leiter); var b = U.E.Einigen(ps, ms, grenzen, Lagenart.GefahrVoraus, chef, spieler: wahl >= 0 ? (ps[sp], wahl) : null); hindurch = b.Plan == 0 && b.Haltungen.All(h => h != Haltung.WeigertSich);
         }
         bool eis = g.AmWasser == "offenes_wasser"; g.AmWasser = null; var a = Karte.AbschnittBei(g.Km); double uhr = g.RestUhr; if (!hindurch) { g.UmwegStunden = n.UmwegStunden; Melde(g, eis ? "abenteuer.rinne_umweg" : "abenteuer.fluss_umweg", null, null, uhr % 24); return true; }
@@ -137,6 +137,18 @@ public sealed partial class Abenteuer
     private static int AufKamelen(Abenteuergruppe g) => Math.Min(g.Kamele, g.Mitgenommen.Count);
 
     // ---- Wie gefährlich ihnen das vorkommt ------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>So viel gefährlicher muss etwas sein, dass man es merkt: eine Stufe der Chance aus P170.</summary>
+    private const double Merklich = 9;
+    /// <summary>
+    /// Was er zu jeder Möglichkeit sagt, gerechnet und gesagt wie am Berg. ANNAHME (Nachtrag zu S8.2): Kommt bei zweien derselbe Satz heraus und führen beide zum selben Ziel, dann ist ihm die merklich gefährlichere eine Stufe weniger geheuer.
+    /// </summary>
+    private string[] Meinungen(Person p, IReadOnlyList<Moeglichkeit> alle, IReadOnlyList<double> gefahr, double grenze)
+    {
+        var aus = alle.Select((m, i) => Entscheidungstexte.Meinung(U.E, p, m, gefahr[i], grenze)).ToArray(); var je = (string[])aus.Clone();
+        for (int i = 0; i < aus.Length; i++) for (int k = 0; k < aus.Length; k++) if (alle[i].ZumZiel == alle[k].ZumZiel && je[i] == je[k] && gefahr[i] - gefahr[k] >= Merklich) aus[i] = Entscheidungstexte.Bedenklicher(je[i]);
+        return aus;
+    }
 
     /// <summary>Chance, dass es einen auf den nächsten Kilometern schwer erwischt, mit Spalten und allem, was in der Karte steht.</summary>
     private double Risiko(Abenteuergruppe g, double km, int leute)

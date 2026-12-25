@@ -481,8 +481,9 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .dialog.rollen .pfeil:disabled { color: #A59C88; border-color: #B9AE97; }
 
 /* ---- Abenteuer ohne Klettern (S8.2) ---- */
-.relief { position: relative; flex: none; overflow: hidden; background: #E0D7C3; }
-.relief .gelaende { position: absolute; inset: 0; width: 100%; height: 100%; }
+.relief { position: relative; flex: none; overflow: hidden; background: #E0D7C3 url("bild/papier.jpg"); }
+.papier .relief { background: none; }
+.relief .gelaende { position: absolute; inset: 0; width: 100%; height: 100%; -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
 .relief .gelaende:not([src]) { visibility: hidden; }
 .reliefwege { position: absolute; inset: 0; width: 100%; height: 100%; }
 .reliefwege path { fill: none; stroke-linejoin: round; stroke-linecap: round; }

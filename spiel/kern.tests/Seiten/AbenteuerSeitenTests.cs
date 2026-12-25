@@ -65,6 +65,25 @@ public static class AbenteuerSeitenTests
         Ist.Wahr(gefragt > 3, $"sonst wird gefragt, {gefragt} mal");
     }
 
+    /// <summary>Was der Spieler zu Möglichkeiten meint, passt zur Gefahr, so wie er sie einschätzt (Nachtrag zu S8.2). Alle Fragen aller Abenteuer.</summary>
+    [Pruefung]
+    public static void Die_Meinung_passt_zur_Gefahr()
+    {
+        var paare = new SortedDictionary<string, int>(StringComparer.Ordinal); int andere = 0; var wort = new[] { "entscheiden.meinung_wohl", "entscheiden.meinung_zu_heiss", "entscheiden.meinung_zu_gefaehrlich", "entscheiden.meinung_niemals" };
+        for (int saat = 0; saat < 60; saat++)
+        {
+            var k = new Spielkern(Ort.Wurzel(), 700 + saat); k.Starte(); var a = k.Abenteuerregeln.Alle.ElementAt(saat % k.Abenteuerregeln.Alle.Count); var stufe = (Vorlagenstufe)(4 + saat / 20 * 2); var los = new DateOnly(2000, a.LosMonat, 5);
+            var leute = Enumerable.Range(0, 3).Select(i => k.AbenteuerMitglied(Teams.AusVorlage(k.Anlage, k.Kartei, k.Wuerfel, new Vorlage(Schwerpunkt.UeberlebenEntdecken, stufe), 2000).Nummer, i == 0)).ToArray(); var t = k.BeginneAbenteuer(a.Ziel, los, leute, leute[0].Nummer); var r = new Random(saat);
+            for (int i = 0; i < 300 && !t.Fertig; i++)
+            {
+                t.Ereignisse.Clear(); if (t.Frage is not { } f) { k.AbenteuerTag(); continue; }
+                var w = f.Wahlen; if (f.Worum is not null) { string p = f.Worum + ": " + wort.ToList().IndexOf(w[0].Meinung!) + "/" + wort.ToList().IndexOf(w[1].Meinung!) + (Math.Abs(w[0].Gefahr - w[1].Gefahr) < 9 ? " gleich gefährlich" : ""); paare[p] = paare.GetValueOrDefault(p) + 1; if (w[0].Gefahr - w[1].Gefahr >= 9) Ist.Wahr(w[0].Meinung != w[1].Meinung || w[0].Meinung!.EndsWith("gefaehrlich", StringComparison.Ordinal) || w[0].Meinung!.EndsWith("niemals", StringComparison.Ordinal), $"{a.Kurz}: hindurch {w[0].Gefahr:0} und außen herum {w[1].Gefahr:0} klingen gleich"); } else andere++;
+                Ist.Wahr(w.All(x => x.Meinung is not null), "jede Möglichkeit hat eine Meinung"); k.BeantworteAbenteuer(f.Worum is null ? f.Rat : r.Next(2));
+            }
+        }
+        Console.WriteLine("       " + string.Join(", ", paare.Select(x => $"{x.Key} {x.Value} mal")) + $", andere Fragen {andere}"); Ist.Wahr(paare.Where(x => !x.Key.Contains("gleich", StringComparison.Ordinal)).Sum(x => x.Value) > 10, "Wasser, bei dem es einen Unterschied macht");
+    }
+
     /// <summary>Ab 2010 kommt auf Grönland selten jemand geflogen (Frage 25), in bewohnten Gegenden holt einer Leute aus dem Dorf (Frage 26).</summary>
     [Pruefung]
     public static void Hilfe_auf_Groenland_und_aus_dem_Dorf()

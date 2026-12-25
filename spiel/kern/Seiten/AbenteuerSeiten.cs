@@ -58,7 +58,7 @@ public sealed class ReliefSeite : Seite
     private readonly Spielkern _kern;
     public ReliefSeite(Spielkern kern) => _kern = kern;
     public override string Name => Seitennamen.Relief;
-    public override IReadOnlyList<NachrichtenArt> Liefert { get; } = new[] { new NachrichtenArt("bild", "Antwort auf holen", new Angabe("schluessel", Typ.Text, "Kennung der Karte"), new Angabe("bild", Typ.Text, "das Bild (data:image/png), leer wenn es die Kennung nicht gibt")) };
+    public override IReadOnlyList<NachrichtenArt> Liefert { get; } = new[] { new NachrichtenArt("bild", "Antwort auf holen", new Angabe("schluessel", Typ.Text, "Kennung der Karte"), new Angabe("bild", Typ.Text, "das Bild (data:image/png), leer wenn es die Kennung nicht gibt"), new Angabe("rand", Typ.Text, "wie deckend es ist, als Maske darüber (data:image/png), leer wenn überall ganz")) };
     public override IReadOnlyList<NachrichtenArt> Auswahlen { get; } = new[] { new NachrichtenArt("holen", "Das Bild zu einer Karte (Antwort bild)", new Angabe("schluessel", Typ.Text, "Kennung der Karte")) };
-    public override void BeiAuswahl(string art, JsonObject daten, Bruecke bruecke) { string s = daten["schluessel"]!.GetValue<string>(); bruecke.Senden(Name, "bild", new JsonObject { ["schluessel"] = s, ["bild"] = _kern.Werte.Reliefdaten(s) }); }
+    public override void BeiAuswahl(string art, JsonObject daten, Bruecke bruecke) { string s = daten["schluessel"]!.GetValue<string>(); var (bild, rand) = _kern.Werte.Reliefdaten(s); bruecke.Senden(Name, "bild", new JsonObject { ["schluessel"] = s, ["bild"] = bild, ["rand"] = rand }); }
 }

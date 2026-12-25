@@ -485,7 +485,7 @@ Der Kern liefert
 
 | Art | Was es ist | Angaben |
 |---|---|---|
-| `bild` | Antwort auf holen | `schluessel` (text, Kennung der Karte), `bild` (text, das Bild (data:image/png), leer wenn es die Kennung nicht gibt) |
+| `bild` | Antwort auf holen | `schluessel` (text, Kennung der Karte), `bild` (text, das Bild (data:image/png), leer wenn es die Kennung nicht gibt), `rand` (text, wie deckend es ist, als Maske darüber (data:image/png), leer wenn überall ganz) |
 
 Die Seite schickt als Auswahl
 

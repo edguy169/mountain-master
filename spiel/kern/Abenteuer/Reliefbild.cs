@@ -47,6 +47,44 @@ public static class Reliefbild
         return Schreibe(w, h, roh, Palette(k.Bodenarten));
     }
 
+    // ---- Rand ------------------------------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>
+    /// Wie deckend das Gelände an jeder Stelle ist. Am Rand der Kacheln läuft es weich ins Papier aus, ohne ihre Ecken und Stufen (Nachtrag zu S8.2). Gröber als das Bild, die Seite legt es als Maske darüber.
+    /// </summary>
+    /// <returns>Leer, wenn der ganze Ausschnitt Gelände hat.</returns>
+    public static byte[] Rand(Abenteuerkarte k, Kartenausschnitt a)
+    {
+        double kachel = k.Kachelpunkte * k.Aufloesung; int grob = Math.Clamp((int)Math.Round(kachel / a.MeterJePunkt / 16), 2, 8), w = (a.Px + grob - 1) / grob, h = (a.Py + grob - 1) / grob; double meter = a.MeterJePunkt * grob, gross = kachel / meter; int r = Math.Clamp((int)Math.Round(gross * .85), 1, 40), m = 3 * r + 2, W = w + 2 * m, H = h + 2 * m;
+        var weg = new double[W * H]; var da = new double[W * H]; bool ganz = true; for (int y = 0; y < H; y++) for (int x = 0; x < W; x++) { bool ist = k.HatKachel((int)Math.Floor((a.X + (x - m + .5) * meter) / kachel), (int)Math.Floor((a.Y + (y - m + .5) * meter) / kachel)); (weg[y * W + x], da[y * W + x]) = ist ? (1e12, 1) : (0, 0); ganz &= ist; }
+        if (ganz) return Array.Empty<byte>();
+        // Wie viel Gelände rundherum liegt. Über mehr als eine Kachel verwischt, werden aus Stufen gerade Linien
+        for (int i = 0; i < 3; i++) Verwische(da, W, H, r); Abstand(weg, W, H);
+        // Schmale Streifen wie am Amazonas sollen in der Mitte trotzdem deckend sein, also zählt, was an der Route üblich ist
+        var route = new List<double>(); for (int i = 0; i <= 200; i++) { var (x, y) = k.Lage(k.LaengeKm * i / 200); int u = (int)((x - a.X) / meter) + m, v = (int)((y - a.Y) / meter) + m; if (u >= 0 && v >= 0 && u < W && v < H) route.Add(da[v * W + u]); } route.Sort(); double oben = Math.Min(.93, route.Count == 0 ? 1 : route[route.Count / 4]), unten = oben * .7;
+        double Weich(double x) { x = Math.Clamp(x, 0, 1); return x * x * (3 - 2 * x); }
+        var roh = new byte[(w + 1) * h]; for (int y = 0; y < h; y++) for (int x = 0; x < w; x++) { int i = (y + m) * W + x + m; roh[y * (w + 1) + 1 + x] = (byte)Math.Round(255 * Weich((da[i] - unten) / (oben - unten)) * Weich((Math.Sqrt(weg[i]) - .7) / (gross * .4))); }
+        return Schreibe(w, h, roh, new byte[768], Enumerable.Range(0, 256).Select(i => (byte)i).ToArray());
+    }
+
+    /// <summary>Quadrat des Abstands zur nächsten 0, erst je Spalte, dann je Zeile.</summary>
+    private static void Abstand(double[] f, int w, int h)
+    {
+        void Eine(int start, int schritt, int n)
+        {
+            var g = new double[n]; for (int i = 0; i < n; i++) g[i] = f[start + i * schritt]; var v = new int[n]; var z = new double[n + 1]; int k = 0; (z[0], z[1]) = (double.NegativeInfinity, double.PositiveInfinity);
+            for (int q = 1; q < n; q++) { double s; while (true) { int p = v[k]; s = (g[q] + (double)q * q - g[p] - (double)p * p) / (2.0 * (q - p)); if (s > z[k] || k == 0) break; k--; } if (s <= z[k]) { v[k] = q; z[k + 1] = double.PositiveInfinity; continue; } k++; (v[k], z[k], z[k + 1]) = (q, s, double.PositiveInfinity); }
+            k = 0; for (int q = 0; q < n; q++) { while (z[k + 1] < q) k++; f[start + q * schritt] = g[v[k]] + (double)(q - v[k]) * (q - v[k]); }
+        }
+        for (int x = 0; x < w; x++) Eine(x, w, h); for (int y = 0; y < h; y++) Eine(y * w, 1, w);
+    }
+
+    private static void Verwische(double[] f, int w, int h, int r)
+    {
+        void Eine(int start, int schritt, int n) { var g = new double[n]; for (int i = 0; i < n; i++) g[i] = f[start + i * schritt]; double s = 0; for (int i = -r; i <= r; i++) s += g[Math.Clamp(i, 0, n - 1)]; for (int i = 0; i < n; i++) { f[start + i * schritt] = s / (2 * r + 1); s += g[Math.Min(n - 1, i + r + 1)] - g[Math.Max(0, i - r)]; } }
+        for (int x = 0; x < w; x++) Eine(x, w, h); for (int y = 0; y < h; y++) Eine(y * w, 1, w);
+    }
+
     private static byte[] Palette(IReadOnlyList<string> arten)
     {
         var p = new byte[768]; for (int b = 0; b < Math.Min(14, arten.Count); b++)
@@ -56,10 +94,10 @@ public static class Reliefbild
         (p[765], p[766], p[767]) = (0xE0, 0xD7, 0xC3); return p;
     }
 
-    private static byte[] Schreibe(int w, int h, byte[] zeilen, byte[] palette)
+    private static byte[] Schreibe(int w, int h, byte[] zeilen, byte[] palette, byte[]? deckend = null)
     {
         var aus = new MemoryStream(); aus.Write(new byte[] { 137, 80, 78, 71, 13, 10, 26, 10 }); var kopf = new byte[13]; BinaryPrimitives.WriteInt32BigEndian(kopf, w); BinaryPrimitives.WriteInt32BigEndian(kopf.AsSpan(4), h); (kopf[8], kopf[9]) = (8, 3);
-        var z = new MemoryStream(); using (var s = new ZLibStream(z, CompressionLevel.Fastest, true)) s.Write(zeilen); Block(aus, "IHDR"u8, kopf); Block(aus, "PLTE"u8, palette); Block(aus, "IDAT"u8, z.ToArray()); Block(aus, "IEND"u8, Array.Empty<byte>()); return aus.ToArray();
+        var z = new MemoryStream(); using (var s = new ZLibStream(z, CompressionLevel.Fastest, true)) s.Write(zeilen); Block(aus, "IHDR"u8, kopf); Block(aus, "PLTE"u8, palette); if (deckend is not null) Block(aus, "tRNS"u8, deckend); Block(aus, "IDAT"u8, z.ToArray()); Block(aus, "IEND"u8, Array.Empty<byte>()); return aus.ToArray();
     }
     private static void Block(Stream s, ReadOnlySpan<byte> art, byte[] inhalt)
     {

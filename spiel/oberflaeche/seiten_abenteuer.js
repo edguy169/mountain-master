@@ -13,8 +13,8 @@
     warten.delete(d.schluessel);
     if (!d.bild) return;
     if (bilder.size > 40) bilder.delete(bilder.keys().next().value);
-    bilder.set(d.schluessel, d.bild);
-    w.forEach(function (f) { f(d.bild); });
+    bilder.set(d.schluessel, d);
+    w.forEach(function (f) { f(d); });
   });
   function hole(schluessel, ruf) {
     if (bilder.has(schluessel)) return ruf(bilder.get(schluessel));
@@ -26,7 +26,10 @@
   /** Karte mit Linie, Orten, eigener Position und Tagesziel. ecke kommt oben rechts hin. */
   B.relief = function (r, ecke) {
     var bild = h('img', '.gelaende', { alt: '', draggable: 'false' });
-    hole(r.bild, function (b) { bild.src = b; });
+    hole(r.bild, function (b) {
+      bild.src = b.bild;
+      if (b.rand) bild.style.webkitMaskImage = bild.style.maskImage = 'url("' + b.rand + '")';      // am Rand läuft das Gelände ins Papier aus
+    });
     var e = svg('svg', { viewBox: '0 0 ' + r.breite + ' ' + r.hoehe, 'aria-hidden': 'true', class: 'reliefwege' });
     function dazu(name, eigen) { e.appendChild(svg(name, eigen)); }
     if (r.linie.length) { dazu('path', { d: pfad(r.linie), class: 'saum' }); dazu('path', { d: pfad(r.linie), class: r.gegangen.length || r.hier.length ? 'offen' : 'gegangen' }); }

@@ -133,6 +133,8 @@ public sealed class Abenteuerkarte
 
     public int Kacheln => _kacheln.Count; public int Kachelpunkte => _kachel;
     /// <summary>null, wenn es dort keine gibt, denn die Karte reicht nur ein Stück neben die Route.</summary>
+    /// <summary>Gibt es dort Gelände? Entpackt nichts.</summary>
+    public bool HatKachel(int spalte, int zeile) => _kacheln.ContainsKey((spalte, zeile));
     public Gelaendekachel? Kachel(int spalte, int zeile)
     {
         if (_offen.TryGetValue((spalte, zeile), out var schon)) return schon; if (!_kacheln.TryGetValue((spalte, zeile), out var wo)) return null;

@@ -28,4 +28,6 @@ public static class Entscheidungstexte
     public static string Schluessel(Spielweise w) => Weisen[(int)w];
     /// <summary>Was jemand zu einer Möglichkeit sagt: Er fühlt sich wohl, es wird ihm zu heiß, es ist ihm zu gefährlich, oder er macht es auf keinen Fall.</summary>
     public static string Meinung(Entscheidung e, Person p, Moeglichkeit m, double gefahr, double grenze) => Meinungen[e.Verboten(p, m) ? 3 : gefahr <= grenze - e.Abstand(p) ? 0 : gefahr <= grenze ? 1 : 2];
+    /// <summary>Eine Stufe bedenklicher. Weiter als „zu gefährlich" geht es damit nicht.</summary>
+    public static string Bedenklicher(string meinung) => Array.IndexOf(Meinungen, meinung) is >= 0 and < 2 and var i ? Meinungen[i + 1] : meinung;
 }

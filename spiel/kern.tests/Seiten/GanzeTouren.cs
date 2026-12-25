@@ -96,7 +96,7 @@ public sealed class GanzeTour : IDisposable
         Ist.Wahr(L("zeilen").Count >= 4, "der Bericht ist leer"); if (Zufall(3) == 0) Lade(); string aus = string.Join("; ", L("zeilen").Select(z => $"{z!["name"]}: {z["wert"]}")); Klick("nachlesen"); Klick("schliessen"); Klick("neue_tour"); Ist.Gleich(Seitennamen.Ziel, Seite, "danach geht es von vorn los"); return titel + " | " + aus;
     }
     /// <summary>Zu jeder Karte gibt es ein Bild.</summary>
-    private void Bild() => Ist.Wahr(Kern.Werte.Reliefdaten(Werte["relief"]!["bild"]!.GetValue<string>()).StartsWith("data:image/png;base64,iVBOR", StringComparison.Ordinal), "das Bild der Karte fehlt");
+    private void Bild() => Ist.Wahr(Kern.Werte.Reliefdaten(Werte["relief"]!["bild"]!.GetValue<string>()).Bild.StartsWith("data:image/png;base64,iVBOR", StringComparison.Ordinal), "das Bild der Karte fehlt");
 
     /// <summary>Für die Konsole: zuerst jedes Abenteuer einmal ganz, danach zufällige.</summary>
     public static int Abenteuer(int ab, int zahl, string? nur, TextWriter aus)
