@@ -157,8 +157,8 @@ def laden_karte(nr,was=('z','eis','bild','osm')):
     for f in ('z','z_roh','bild','eis','eis_archiv'):      # nach einem Abbruch mit anderer Grenze kann ein altes Raster in anderer Größe liegen, dann läge alles verschoben
         f=A+f+'.npy'
         if not os.path.exists(f):continue
-        q=[a/b for a,b in zip(G['form'],np.load(f,mmap_mode='r').shape[:2])]      # das Bild darf ein ganzes Vielfaches gröber sein
-        if max(abs(v-round(q[0])) for v in q)>.02:os.remove(f);print('Altes Raster in anderer Größe gelöscht',f,flush=True)
+        q=np.load(f,mmap_mode='r').shape;t=max(1,round(G['form'][0]/q[0]))      # das Bild darf ein ganzes Vielfaches gröber sein
+        if any(abs(G['form'][i]/t-q[i])>1 for i in(0,1)):os.remove(f);print('Altes Raster in anderer Größe gelöscht',f,flush=True)
     if not os.path.exists(A+'dom.npy'):
         if kasten:m=int(400/res);dom=np.full(form,2,'u1');dom[m:-m,m:-m]=1
         else:
