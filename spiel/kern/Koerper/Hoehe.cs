@@ -69,6 +69,12 @@ public sealed partial class Koerperregeln
         return Math.Max(-_gesundJeTag, _krankJe1000 * (luecke * k.HoehenGlueck - Vertraegt(k)) / 1000);
     }
 
+    /// <summary>Wie höhenkrank er wäre, wenn er so viele Nächte in dieser Höhe bleibt, ohne etwas zu verändern. Damit rechnet er, bevor er oben auf besseres Wetter wartet (P170).</summary>
+    public Stufe KrankNach(Koerper k, double schlaf, int naechte, bool flasche)
+    {
+        double a = k.Anpassung, krank = k.Hoehenkrankheit; for (int i = 0; i < naechte; i++) { a = AnpassungNach(k, a, schlaf, schlaf); krank = Math.Clamp(krank + KrankAenderung(k, schlaf, a, flasche), 0, 100); } return StufeAb(_krankAb, krank);
+    }
+
     /// <summary>
     /// So hoch ist er angepasst, wenn er nach einem normalen Anmarsch am Ausgangspunkt der Tour steht (P323, P64). Zählt mit seinem Glück der Tour. Unter 2.500 m sind es 2.500 m wie bei jedem.
     /// </summary>

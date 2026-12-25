@@ -102,6 +102,8 @@ public sealed partial class Bergtour
 
         void Dazu(Wahl w, Func<int, Moeglichkeit> je, int? feld = null) { bool keine = KeineRettung(feld ?? g.Feld); b.Wahlen.Add(w); b.Je.Add(Enumerable.Range(0, n).Select(i => je(i) with { KeineRettung = keine }).ToArray()); }
         (int Seil, int Platz) Wo(int i) { for (int s = 0; s < b.Seile.Count; s++) { int p = Array.IndexOf(b.Seile[s], leute[i]); if (p >= 0) return (s, p); } return (0, 0); }
+        // So viele Nächte bis sechs Uhr früh liegen in dieser Zeit, und so krank macht die Höhe hier bis dahin
+        int Oben(int i, double stunden) => _amAusgangspunkt ? 0 : (int)_k.KrankNach(leute[i].Koerper, _g.Z[g.Feld], DateOnly.FromDateTime(jetzt.AddHours(stunden - 6)).DayNumber - DateOnly.FromDateTime(jetzt.AddHours(-6)).DayNumber, leute[i].Koerper.Flasche);
         double Tage(double stunden) => stunden / 10;               // ANNAHME: zehn Stunden unterwegs sind ein Tag
 
         // Ein Stück weiter auf diesem Weg, so wie es nach einer Pause aussieht
@@ -126,7 +128,7 @@ public sealed partial class Bergtour
                 return new Moeglichkeit(was)
                 {
                     Stunden = ziel, Naechte = (int)Math.Round(spaeter / Nachtstunden) + (biwak ? 1 : 0), Nachtstunden = spaeter + (biwak ? vorher : 0), Chance = c, Summe = x[s].Summe[p], Fehlversuche = vorher < 1 && t == g.Technik && anders is null ? fehl : 0, Wetter = wetter ?? x[s].Wetter, Rueckweg = Math.Min(9, r), Nacht = dunkel2 ?? x[s].ImDunkeln,
-                    VorratKnapp = knapp, WegWeit = knapp && Tage(ziel + (g.Abwaerts ? 0 : g.PlanAb!.Stunden)) > 1, Stilbruch = stilbruch,
+                    HoeheDanach = was is Was.Warten or Was.Biwak ? Oben(i, vorher) : 0, VorratKnapp = knapp, WegWeit = knapp && Tage(ziel + (g.Abwaerts ? 0 : g.PlanAb!.Stunden)) > 1, Stilbruch = stilbruch,
                 };
             }, weg.Stellen[bis - 1].FeldBis);
         }
@@ -152,7 +154,7 @@ public sealed partial class Bergtour
             if (beste is null)
             {
                 // So kommen sie hier nicht weiter. Bleiben können sie trotzdem, wenn es gar nicht anders geht
-                Dazu(wahl, i => new Moeglichkeit(was) { Stunden = stunden + plan.StundenAb[ab], Naechte = was == Was.Biwak ? 1 : 0, Nachtstunden = was == Was.Biwak ? stunden : 0, Chance = warten[i], Wetter = schlimm, Nacht = false, Rueckweg = 1, VorratKnapp = leute[i].Rationen - stunden / 24 < 1, Summe = -E.R.ZuSchwerAb }); return;
+                Dazu(wahl, i => new Moeglichkeit(was) { Stunden = stunden + plan.StundenAb[ab], Naechte = was == Was.Biwak ? 1 : 0, Nachtstunden = was == Was.Biwak ? stunden : 0, Chance = warten[i], Wetter = schlimm, Nacht = false, Rueckweg = 1, HoeheDanach = Oben(i, stunden), VorratKnapp = leute[i].Rationen - stunden / 24 < 1, Summe = -E.R.ZuSchwerAb }); return;
             }
             Weiter(was, Technik.Ueblich, beste, wahl, stunden, kraft, warten, gutDanach ? Bergwetter.Gut : null, false);
         }
@@ -180,7 +182,8 @@ public sealed partial class Bergtour
         // Oben genauso: Kennen sie einen leichteren Weg hinunter als den geplanten, können sie den nehmen (P170, Abstieg)
         if (g.Abwaerts && g.Stelle == 0 && !g.Umgekehrt && !g.NurHinunter && AndereWegeHinunter is not null && Enumerable.Range(0, n).Any(i => Enumerable.Range(0, b.Wahlen.Count).All(w => E.Gefahr(b.Personen[i], b.Je[w][i], b.Personen) > b.Grenzen[i] - E.Abstand(b.Personen[i]))))
         {
-            Stueckblick[]? beste = null; Weg? hinunter = null; foreach (var w in AndereWegeHinunter(g)) if (Blick(b, Technik.Ueblich, jetzt, w, 0, true) is { } x && (beste is null || x.Max(s => s.Schlimm.Max()) < beste.Max(s => s.Schlimm.Max()))) (beste, hinunter) = (x, w);
+            // Höchstens dreimal so lang wie der geplante, samt dem Weg unten herum zurück (P170)
+            Stueckblick[]? beste = null; Weg? hinunter = null; double hoechstens = E.R.UmwegHoechstensMal * (g.PlanAb!.Stunden + RueckwegStunden(g.Ab)); foreach (var w in AndereWegeHinunter(g)) if (PlanHinunter(g, w, g.Gut).Stunden + RueckwegStunden(w) <= hoechstens && Blick(b, Technik.Ueblich, jetzt, w, 0, true) is { } x && (beste is null || x.Max(s => s.Schlimm.Max()) < beste.Max(s => s.Schlimm.Max()))) (beste, hinunter) = (x, w);
             if (beste is not null && (ueblich is null || beste.Max(s => s.Schlimm.Max()) < ueblich.Max(s => s.Schlimm.Max()))) Weiter(Was.Umweg, Technik.Ueblich, beste, new Wahl(Was.Umweg, Technik.Ueblich, 0, (hinunter!, 0)), anders: PlanHinunter(g, hinunter!, g.Gut));
         }
         var ohne = leute.Where(l => l.HatLuft && !l.Koerper.Flasche).ToArray();

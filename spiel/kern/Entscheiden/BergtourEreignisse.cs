@@ -178,13 +178,14 @@ public sealed partial class Bergtour
     /// Die Tour endet erst, wenn alle wieder dort sind, wo sie losgingen. Der Weg unten herum kostet Zeit und Kraft und ist ein einziges Ereignis.
     /// ANNAHMEN: Unten droht nichts mehr. Wer nicht mehr selbst gehen kann, wird abgeholt. Wer keine Kraft mehr hat, schläft erst.
     /// </summary>
+    private bool _untenHerum;
     private void GehenZurueck(Berggruppe g, List<Mitglied> leute)
     {
         if (g.Daheim >= 0 || Rueckweg(g.Weg.Stellen[^1].FeldBis) is not { } weg) return; var gehen = leute.Where(l => l.Lebt && l.Koerper.Gehen.Kann == Kann.Selbst).ToList(); if (gehen.Count == 0) return;
         Melde(g, "berg.rueckweg", null, new object[] { OrtAn(Verlauf.Ausgangspunkt) }); int nacht = 0;
         foreach (var st in weg.Stellen)
         {
-            if (nacht < 10 && gehen.Any(l => l.Lebt && l.Koerper.Energie <= 10)) { nacht++; Ruhe(g, 9, true); }
+            if (nacht < 10 && gehen.Any(l => l.Lebt && l.Koerper.Energie <= 10)) { nacht++; _untenHerum = true; Ruhe(g, 9, true, basis: true); _untenHerum = _amAusgangspunkt = false; }
             gehen.RemoveAll(l => !l.Lebt); if (gehen.Count == 0) return; var b = st.Klettern ? null : V.Stelle(gehen, st, Technik.Ueblich, g.Jetzt); double h = b?.Stunden ?? st.Minuten / 60; var (tag, uhr) = Vorausschau.Zeit(g.Jetzt);
             var stuecke = _u.Vorschau(gehen.Select(l => l.Geher).ToArray(), st, b?.Wie ?? new Vorgehen(), tag, uhr, h); for (int i = 0; i < gehen.Count; i++) _k.Bewege(gehen[i].Koerper, stuecke[i], _welt.Luft(st.FeldVon, tag, uhr), _w, Meldungen, false); Vor(g, h);
         }

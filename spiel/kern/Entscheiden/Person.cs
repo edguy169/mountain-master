@@ -65,6 +65,8 @@ public sealed record Moeglichkeit(Was Art)
     /// <summary>Können minus Schwere an der schwersten Stelle davon, null wenn nichts schwer ist.</summary>
     public double? Summe { get; init; }
     public int Fehlversuche { get; init; }
+    /// <summary>So höhenkrank ist er, wenn er so lange hier oben bleibt, 0 bis 3. Nur beim Warten und Biwakieren.</summary>
+    public int HoeheDanach { get; init; }
     public Bergwetter Wetter { get; init; }
     /// <summary>Stunden bis seine Energie oder Flasche leer ist, geteilt durch die Stunden, die er noch braucht.</summary>
     public double Rueckweg { get; init; } = 9;
