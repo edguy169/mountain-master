@@ -89,6 +89,6 @@ Die Blöcke sind 5 m hoch und rundum etwa 25 m lang. Zwei Felder übereinander w
 
 ## Routen mit nur einem Feld
 
-47 Routen auf 14 Karten hatten eine Linie, aber nur ein Feld, und waren im Spiel nicht kletterbar: Peak District 23, Pfälzer Felsenland 8, Krakauer Jura 3, Donautal, Nideggen und Fränkische Schweiz je 2, Yosemite, Smith Rock, Adersbach, Calanques, Cornwall, Ogawayama, Sächsische Schweiz und Cerro Catedral je 1. Sie beginnen jetzt im Feld vor dem Einstieg (`programm/anlauf.py`). Ein Feld oben kam nicht dazu, die Routen enden wie alle anderen dort an der Oberkante. Beide Prüfungen auf allen 14 Karten ja, Etappenblätter neu, je Karte eine Tour gespielt, keine rot.
+48 Routen auf 14 Karten hatten eine Linie, aber nur ein Feld, und waren im Spiel nicht kletterbar: Peak District 23, Pfälzer Felsenland 8, Krakauer Jura 3, Donautal, Nideggen und Fränkische Schweiz je 2, Yosemite, Smith Rock, Adersbach, Calanques, Cornwall, Ogawayama, Sächsische Schweiz und Cerro Catedral je 1. Sie beginnen jetzt im Feld vor dem Einstieg (`programm/anlauf.py`). Ein Feld oben kam nicht dazu, die Routen enden wie alle anderen dort an der Oberkante. Beide Prüfungen auf allen 14 Karten ja, Etappenblätter neu, je Karte eine Tour gespielt, keine rot.
 
 Am Lost Arrow Spire Tip beginnt die Route in einem Wandfeld an der Scharte, weil es dort kein Gelände gibt. Bei Aguja La Vieja liegt das Feld davor 62 m vom Einstieg und 26 m tiefer.
