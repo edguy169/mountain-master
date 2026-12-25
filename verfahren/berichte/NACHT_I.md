@@ -49,7 +49,7 @@ Nichts. Alle 16 Karten sind fertig.
 | 25.1 Bernina und Bergell | Südwestgrat Piz Morteratsch | Nicht geändert, siehe Frage 2 |
 | 24.1 Ortler, Adamello, Brenta | Campanile Basso, Spigolo Graffer, Via Armani, Spigolo Fox | Fehlalarm. Die Kletterstellen liegen auf der richtigen Seite, nachgemessen zum Gipfel (Graffer 48 Grad, Armani 3 bis 27 Grad, Fox 108 bis 152 Grad). Der Turm ist nur rund 80 m breit und die Zustiege führen außen herum, das misst die Prüfung mit |
 
-Höhen in beiden Karten nachgesehen (569 steile Ausschnitte von 2 km Breite). Keine Lücke, an der Bernina auch kein auffällig glattes Gebiet. Am Ortler ist ein Ausschnitt ganz im Nordwesten glatter als die übrigen, dort steht keine Route im Verdacht, nicht weiter untersucht.
+Höhen in beiden Karten nachgesehen (569 steile Ausschnitte von 2 km Breite). Keine Lücke, an der Bernina auch kein auffällig glattes Gebiet. Am Ortler ist ein Ausschnitt ganz im Nordwesten glatter als die übrigen, dort verläuft keine Route. Den Grund habe ich nicht weiter untersucht, es gehört in die Schlussprüfung.
 
 ## Am Programm geändert
 
