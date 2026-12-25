@@ -240,6 +240,8 @@ public sealed partial class Bergtour
         if (FragtSpieler(leute)) V.Vergiss();          // was der Spieler zu sehen bekommt, hängt nicht daran, wer vorher schon gefragt hat, sonst stünde nach dem Laden etwas anderes da
         var b = Sammle(g, leute, lage); if (b.Klar >= 0) { Fuehre(g, b, b.Klar); return; }
         if (b.Haengt is { } fest) { Hilfe(g, fest, Kern.Notfall.Notart.Haengt); return; }
+        // Führt nichts mehr weiter, ohne dass sie fast sicher abstürzen, bleiben sie sitzen und rufen Hilfe (EICHEN-B). Der Spieler entscheidet das selbst
+        if (Rettung is not null && !FragtSpieler(leute) && b.Je.Count > 0 && b.Je.All(w => w.Any(m => m.Chance >= E.R.SitztFestAb))) { BeginneNot(g, leute[0], Kern.Notfall.Notart.SitzenFest); return; }
         if (lage == Lagenart.Umkehrzeit) Abgesprochen(b);
         // Der Spieler wählt selbst, wenn er dabei ist und gefragt werden will. Im Sturm und bei Panik gilt für ihn dasselbe wie für alle
         int sp = leute.FindIndex(l => l.Spieler);

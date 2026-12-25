@@ -63,6 +63,8 @@ public sealed class Entscheidungsregeln
     public double RueckwegUnbekanntMal { get; }
     /// <summary>So viel länger als der geplante darf ein anderer Weg hinunter höchstens sein (P170).</summary>
     public double UmwegHoechstensMal { get; }
+    /// <summary>Ist alles, was sie noch tun können, so gefährlich, bleiben sie sitzen und rufen Hilfe.</summary>
+    public double SitztFestAb { get; }
     public double KeineRettung { get; }
     /// <summary>Darunter reicht es für den Rückweg sicher nicht.</summary>
     public double RueckwegSicherNicht { get; }
@@ -114,7 +116,7 @@ public sealed class Entscheidungsregeln
         _helfen = Zuege(d.GetProperty("helfen")); _helfenNah = Zuege(d.GetProperty("helfen_nahe_menschen")); _spanneVon = d.GetProperty("helfen_spanne")[0].GetDouble(); _spanneBis = d.GetProperty("helfen_spanne")[1].GetDouble();
         var s = d.GetProperty("stimme"); StimmeKoennen = Z(s, "koennen"); StimmeFuehrung = Z(s, "fuehrung"); StimmeWissen = Z(s, "wissen"); StimmeVertrauen = Z(s, "vertrauen"); StimmeFuehrerExpedition = Z(s, "fuehrer_expedition"); StimmeFuehrerFreunde = Z(s, "fuehrer_freunde"); StimmeRolle = Z(s, "rolle");
         var m = d.GetProperty("mitgehen"); VertrauenJe = Z(m, "vertrauen_je"); FuehrungJe = Z(m, "fuehrung_je"); Auftrag = Z(m, "auftrag"); Murrt = Z(m, "murrt"); Widerspricht = Z(m, "widerspricht"); Weigert = Z(m, "weigert"); _mitgehen = Zuege(m);
-        VerfassungNurRunter = Z(d, "verfassung_unter_geht_nicht_weiter_hoch"); DableibenAnteil = Z(d, "dableiben_anteil_der_grenze"); UmwegHoechstensMal = Z(d, "umweg_hoechstens_mal"); RueckwegUnbekanntMal = Z(d, "rueckweg_unbekannt_mal"); KeineRettung = Z(d.GetProperty("keine_rettung_zuschlag"), "punkte"); VermisstNachStunden = Z(d, "vermisst_nach_stunden");
+        VerfassungNurRunter = Z(d, "verfassung_unter_geht_nicht_weiter_hoch"); DableibenAnteil = Z(d, "dableiben_anteil_der_grenze"); UmwegHoechstensMal = Z(d, "umweg_hoechstens_mal"); SitztFestAb = Z(d, "sitzt_fest_ab"); RueckwegUnbekanntMal = Z(d, "rueckweg_unbekannt_mal"); KeineRettung = Z(d.GetProperty("keine_rettung_zuschlag"), "punkte"); VermisstNachStunden = Z(d, "vermisst_nach_stunden");
         var g = d.GetProperty("grenze_dazu"); _bescheidenVorAnderen = Z(g, "bescheiden vor anderen (P297)"); _unsicherGescheitert = Z(g, "unsicher nach einer gescheiterten Tour (P297)");
         var k = d.GetProperty("koennen_je_lage"); string[] lagen = { "stelle", "stelle", "gefahr", "wetter", "koerper", "ausruestung", "verirrt", "not", "planen", "rueckzug", "rueckzug", "rueckzug" };
         _koennen = lagen.Select(n =>

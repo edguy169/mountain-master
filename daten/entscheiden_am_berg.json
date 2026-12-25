@@ -266,5 +266,7 @@
  "keine_rettung_zuschlag": {"punkte": 10, "nur": ["vorsichtig", "ängstlich", "verantwortungsbewusst"], "quelle": "P151, P170"},
  "gefahr_auf_dem_stueck": ["Sturz", "Stein", "Lawine", "Serac", "Spalte", "Wechte", "altes Fixseil"],
  "rueckweg_unbekannt_mal": 1.6,
- "umweg_hoechstens_mal": 3
+ "umweg_hoechstens_mal": 3,
+ "_sitzt_fest_ab": "ANNAHME (EICHEN-B): Trifft es bei allem, was sie noch tun können, jemanden mit dieser Chance, bleiben sie sitzen und rufen Hilfe",
+ "sitzt_fest_ab": 0.5
 }
