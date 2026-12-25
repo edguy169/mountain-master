@@ -41,6 +41,8 @@ Bisher keine.
 - 171.1 Smith Rock: Überhänge und Höhlen am Monkey Face (Bohn Street, Mundhöhle, Westhöhle), Verlauf von Astro Monkey. Gipfelhöhe laut Laserscan 1.000 m, laut Landkarte 1.036 m.
 - 100.1 Champagne Castle: Der Monk's Cowl ist nachgeformt und wirkt zu breit und oben zu flach, der Sterkhorn zu rund. South Gully und South East Ridge meldet die Prüfung als falsche Seite, sie liegen aber dort, wo die Recherche sie beschreibt.
 - 186.1 Hell's Gate: Höhe und Grundriss von Fischer's Tower (Recherche rund 40 m), Seite von Recompense, Compensation und The Groove. Der Pfeiler Fischer's Cliff ist nicht nachgebaut.
+- 174.1 Peña de Bernal: Den freien Höhen fehlen 172 m, der Felsen ist nachgeformt. Lage der Kapelle geschätzt, der Normalweg macht davor einen Haken, Linien der Nordseite kreuzen sich teils.
+- 299.1 Hoggar: Lager und Vierkantfels geschätzt, kleiner Haken im Normalweg.
 
 ## Alte Karte Wadi Rum
 
