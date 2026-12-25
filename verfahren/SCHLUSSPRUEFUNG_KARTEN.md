@@ -25,3 +25,13 @@ Vom Auftraggeber am 25.12.2026 gewünscht: alles sammeln und in einem Rutsch erl
 - Falsche Hakenwerte auf sieben Karten, ebenda Nr 3. Woher Hochträger in Bhutan kommen, ebenda Nr 4.
 - Leere Rechtecke im Satellitenbild (Fund Marmolada, `berichte/NACHT_L.md`): alle Karten absuchen, die vor dem 25.12., 01:50 Uhr gebaut wurden.
 - Peak District und Cornwall mit feinen Höhen neu bauen, wenn der Server wieder geht (`berichte/NACHT_K.md`), ebenso Nideggen und Krakauer Jura.
+
+## Reihenfolge (Auftraggeber, 25.12.2026: berühmte Berge zuerst)
+
+1. Wetter für die 52 Karten, sonst kann man dort nicht klettern. Dazu die 16 fehlenden Ziele.
+2. Programm gegen Zacken berichtigen, an Eiger, Spitzkoppe und Mont Blanc proben.
+3. **Berühmte Berge:** Everest, K2 und die übrigen Achttausender, Eiger, Matterhorn, Mont Blanc, Yosemite, Fitz Roy und Cerro Torre, Drei Zinnen und Marmolada, Denali. Je Karte alles auf einmal: Zacken, Lagen der Routen, Pendel, Bilder ansehen.
+4. Übriges Grundspiel, dann nach Zahl der Zacken.
+5. Rest nur mit Programm, Bilder nur bei Auffälligem. Zum Schluss alle Etappenblätter neu.
+
+**Erste Suche nach Zacken** (`programm/zacken_suchen.py`, Ergebnis `nacht/zacken.json`, 319 Karten): 1.060 von 7.304 Routen auf 180 Karten haben eine verdächtige Stelle. Das ist eine Obergrenze, echte Umwege sind dabei. Umgekehrt findet die Suche Zacken nicht, die nahe an einem Wegpunkt liegen (INXS an der Spitzkoppe). Die Suche erst daran nachstellen. Am meisten: Mont Blanc 83, Everest 52, Eiger 50, Fitz Roy 43, K2 35.
