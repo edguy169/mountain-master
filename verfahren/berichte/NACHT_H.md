@@ -47,10 +47,17 @@ Bisher keine.
 - 174.1 Peña de Bernal: Den freien Höhen fehlen 172 m, der Felsen ist nachgeformt. Lage der Kapelle geschätzt, der Normalweg macht davor einen Haken, Linien der Nordseite kreuzen sich teils.
 - 299.1 Hoggar: Lager und Vierkantfels geschätzt, kleiner Haken im Normalweg.
 - 282.1 Ras Dashen: Die Hänge im Westen stehen meist als Geröll, dort könnten Äcker sein. Der Anmarsch von Sankaber beginnt erst im Meshaha-Tal.
+- 281.1 Abuna Yosef: Touranbieter nennen für den nahen Rim Gedel 4.284 m, das wäre höher als der Abuna Yosef (4.260 m). Der Weg von Lalibela beginnt erst am Rand der Karte.
+- 99.1 Giant's Castle: Drei Kletterrouten beginnen laut Recherche auf einem Grasband mitten in der Wand, das Band fehlt im Gelände. Die Eastern Gully ist leicht, liegt aber in steiler Wand ohne sichtbare Rinne. Sherman's Route ist zackig. Raster 7 statt 5 m, weil der Speicher sonst nicht reicht.
+- 237.1 Rwenzori: Knapp ein Viertel der Fläche gilt als lawinengefährdet, das ist vermutlich zu viel. Das Programm nimmt Schnee schon 300 m unter der Baumgrenze an.
 
 ## Alte Karte Wadi Rum
 
-Kommt nach der Liste.
+Nichts zu berichtigen, die Karte bleibt bei Version 2.
+
+- In der Fundliste in `BP.md` steht für Wadi Rum kein Eintrag.
+- Die neue Lageprüfung meldet nichts Falsches. Sie kann hier aber kaum etwas messen, keine der 24 Routen nennt eine Himmelsrichtung im Namen, und Hütten gibt es keine.
+- Höhenkacheln fehlten nicht. Das ganze Stück liegt in einer einzigen Kachel, das Höhenraster hat keine Lücke.
 
 ## Fragen mit Vorschlag
 
