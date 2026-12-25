@@ -36,6 +36,7 @@ Neue Karten erscheinen von selbst, sobald sie im Kartenprojekt liegen. Ihr Name 
 - Wer nacheinander zwei Gegenden in 3D ansah, bekam auf der zweiten die Satellitenbilder der ersten. So lag am Everest grüne Alpenwiese, auch auf dem alten Foto. Jetzt stimmen die Bilder.
 - Die 3D-Ansicht schaute auf Berge ohne steile Wand fast senkrecht von oben. Jetzt sieht man K2, Fuji und Mount Vinson schräg von vorn.
 - Über Schnee und Gletscher liefen dünne dunkle Striche, die Ränder der Kacheln. Sie sind weg.
+- Beim Ändern der Route unterwegs zeigt die Ansicht jetzt den eigenen Weg aus der Nähe statt den ganzen Berg.
 - Das Schild des eigenen Bergs verschwand manchmal hinter dem eines Nachbarn, jetzt geht es vor.
 - Wer nach dem Hinüberpendeln an der Nose umkehrte, sah statt der 3D-Ansicht eine Fehlermeldung.
 - Wer einen Kletterer aus einem anderen Team bearbeitete, brachte das Spiel durcheinander.
@@ -47,7 +48,7 @@ Neue Karten erscheinen von selbst, sobald sie im Kartenprojekt liegen. Ihr Name 
 | Prüfung | Ergebnis |
 |---|---|
 | Auf jeder wählbaren Karte eine ganze Tour, ohne Fenster | 308 Karten, keine Fehler, längste Szene 1,7 s |
-| Zehn Karten im Browser: Großglockner (die größte), Fuji, Mount Vinson, Falkenstein, K2, Fitz Roy, Mount Kenya, Cordillera Blanca, Ben Nevis, Denali | Alle öffnen in 3D und die Tour geht los, die Karte ist nach 1,3 bis 4,3 s da (Grenze 5) |
+| Zehn Karten im Browser: Großglockner (die größte), Fuji, Mount Vinson, Falkenstein, K2, Fitz Roy, Mount Kenya, Cordillera Blanca, Ben Nevis, Denali | Alle öffnen in 3D und die Tour geht los, die Karte ist nach 1,3 bis 4,5 s da (Grenze 5) |
 | 100 ganze Touren im Browser, jede zweite irgendwo auf der Welt | grün, 2.126 Schritte, 39 mal zugemacht und wieder geladen |
 | 150 weitere ganze Touren ohne Fenster | grün |
 | Neue Seiten und Texte in beiden Größen, Englisch und Deutsch | nichts abgeschnitten, nichts übereinander |
