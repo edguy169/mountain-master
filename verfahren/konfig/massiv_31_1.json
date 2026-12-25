@@ -1,0 +1,230 @@
+{
+ "nr": 36,
+ "name": "Cottische Alpen",
+ "ordner": "massiv_36_cottische_alpen",
+ "stueck": "31.1",
+ "art": "Massiv",
+ "welle": 2,
+ "recherche": [
+  36
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32632,
+ "hoehen": [
+  "frankreich",
+  "piemont",
+  "italien5",
+  "frankreich_alt",
+  "italien",
+  "copernicus"
+ ],
+ "rgi": 11,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2200,
+ "schneegrenze": 3100,
+ "hauptwind_grad": 292,
+ "gestein": {
+  "standard": "Grünschiefer",
+  "fest": 2,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "gestein": "Quarzit",
+    "fest": 0,
+    "umkreis": [
+     44.5142,
+     6.9258,
+     1800
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Monviso",
+   "lat": 44.667438,
+   "lon": 7.089979,
+   "z": 3841,
+   "id": "NEU|Cottische Alpen|Monviso",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 140 m neben der Kartenliste"
+  },
+  {
+   "name": "Rocca Provenzale",
+   "lat": 44.509258,
+   "lon": 6.922105,
+   "z": 2402,
+   "id": "NEU|Cottische Alpen|Rocca Provenzale",
+   "suche_m": 30,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 341 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "Monviso, Nordostwand": 4,
+  "Monviso, Ostwand": 4,
+  "Westwand": 4,
+  "Südwand": 4,
+  "e01a023": 4,
+  "e01a053": 4
+ },
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "leichteste_frei_grund": {
+  "Monviso, Nordostwand": "Die Route „Nordwand, Couloir Coolidge“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Monviso, Ostwand": "Die Route „Ostgrat (Cresta Est) mit Torrione Saint Robert“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Westwand": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 4, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)",
+  "Südwand": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 4, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a023": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 4, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a053": "Die Route „Nordwand, Couloir Coolidge“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a000": 4,
+  "e01a001": 4,
+  "e01a006": 4,
+  "e01a007": 4,
+  "e01a023": 4,
+  "e01a053": 4
+ },
+ "wegpunkte_berichtigt": {
+  "Rifugio Vallanta": [
+   44.66568,
+   7.06444,
+   2450
+  ],
+  "Rifugio Quintino Sella": [
+   44.66565,
+   7.10973,
+   2640
+  ],
+  "Gipfel Rocca Provenzale mit Kreuz": [
+   44.509258,
+   6.922105,
+   2402
+  ],
+  "Forcella Provenzale zum Nachbarturm": [
+   44.509673,
+   6.922657,
+   2330
+  ],
+  "Fuß des Südgrats": [
+   44.505432,
+   6.919662,
+   1900
+  ],
+  "Kleine Wiese": [
+   44.505994,
+   6.920837,
+   2030
+  ],
+  "Breites Band": [
+   44.506993,
+   6.921305,
+   2120
+  ],
+  "Kamine und steile Platten": [
+   44.508034,
+   6.921645,
+   2250
+  ],
+  "Schlussgrat": [
+   44.508801,
+   6.921744,
+   2350
+  ],
+  "Gipfel Rocca Provenzale": [
+   44.509258,
+   6.922105,
+   2402
+  ],
+  "Einstieg Via Motti, 40 m rechts der Bonino-Perino-Girodo": [
+   44.508022,
+   6.92347,
+   2100
+  ],
+  "Unter den roten Dächern": [
+   44.508156,
+   6.923402,
+   2130
+  ],
+  "Kante nach 2. Seillänge": [
+   44.508426,
+   6.923393,
+   2150
+  ],
+  "Terrasse am Fuß des Risses": [
+   44.508606,
+   6.923386,
+   2180
+  ],
+  "Unter dem Kamin": [
+   44.508733,
+   6.922942,
+   2250
+  ],
+  "Ausstieg auf dem Sporn": [
+   44.509174,
+   6.922423,
+   2370
+  ],
+  "Einstieg Ostwand": [
+   44.508022,
+   6.92347,
+   2100
+  ],
+  "Unterer Wandteil": [
+   44.508425,
+   6.92333,
+   2180
+  ],
+  "Ausstiegsrinne": [
+   44.509085,
+   6.922489,
+   2340
+  ],
+  "Einstieg rechts des Diedro Beppe Musso": [
+   44.507798,
+   6.923478,
+   2100
+  ],
+  "Stufen und Risse": [
+   44.508379,
+   6.923269,
+   2190
+  ],
+  "Oberes Wandende": [
+   44.508683,
+   6.922692,
+   2300
+  ],
+  "Südgrat beim Normalweg": [
+   44.508945,
+   6.922242,
+   2370
+  ]
+ },
+ "wegpunkte_grund": "Rocca Provenzale liegt laut OpenStreetMap (Rocca Croce Provenzale) 600 m südwestlich der Lage der Recherche, alle Punkte um denselben Betrag verschoben",
+ "orte_korrektur": {
+  "Rifugio Quintino Sella": {
+   "lat": 44.66565,
+   "lon": 7.10973,
+   "z": 2640
+  }
+ },
+ "offen_punkte": [
+  "Rocca Provenzale: Die Recherche hatte den Berg 600 m zu weit nordöstlich. Gipfel jetzt auf der Rocca Croce Provenzale der Landkarte (im Gelände 2.404 m), alle Punkte der Routen dort um denselben Betrag verschoben, im Einzelnen geschätzt."
+ ]
+}
