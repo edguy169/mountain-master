@@ -152,3 +152,5 @@ Eine Datei in `quellen/` mit `NAME`, `LIZENZ` und `hoehen(B,epsg,ziel,form,res,d
 - Wald endet 100 m über der Baumgrenze, Wiese bei `gras_bis` (sonst 400 m darüber). Im Himalaya und Karakorum reicht die Wiese höher, dort `gras_bis` rund 800 m über der Baumgrenze setzen.
 - Flacher Gletscher (unter 18 Grad) mitten in einem Felsabschnitt ab Fels 3 bleibt Gehgelände, als eigener Abschnitt „Flacher Gletscher dazwischen“.
 - Angehobene Nebengipfel (`gipfel_dazu`) behalten in der Karte ihren Namen aus der Konfig. Abschalten mit `gipfel_dazu_namen` false.
+- „Formregeln“ offen wegen einzelner Felder, die zu schmal oder zu lang sind: `zusammen` legt sie jetzt selbst zum Nachbarfeld. Hilft das nicht, ist es meist eine dünne Zunge am Rand des Stücks (`zipfel_m` größer als 25 hilft nur neben Wasser). `MM_DUMP=datei.npz` vor `pruefen_karte.py KARTE pruefen` nennt die Felder.
+- Steht in OpenStreetMap ein Gipfel falsch, der schon als Ziel in der Karte ist: `"namen_umschrift":{"Name":""}` lässt den zweiten Namen weg.

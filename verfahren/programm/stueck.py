@@ -151,16 +151,16 @@ def inseln(E):
             else:t[m]=v
         print('Inseln von Einheiten zur Einheit daneben gelegt:',zahl-aus_,'Punkte, hinter fremdem Gelände, nicht mehr im Stück:',aus_,flush=True);del lab,klein
     return E
-def zipfel(nr,E,breit_m=25.,nah_m=30.):
+def zipfel(nr,E,breit_m=None,nah_m=30.):
     """Die Grenze einer Einheit läuft oft ein paar Meter neben einem Fluss oder See her. Dazwischen bleibt ein Streifen Land, der für ein Feld zu schmal ist.
-    Land, das schmaler als 25 m zwischen Wasser und einer Grenze liegt (höchstens 30 m von ihr), kommt deshalb zur Einheit auf der anderen Seite."""
+    Land, das schmaler als 25 m (Konfig zipfel_m) zwischen Wasser und einer Grenze liegt (höchstens 30 m von ihr), kommt deshalb zur Einheit auf der anderen Seite."""
     import cv2
     from pyproj import Transformer
     A=arbeit(nr);K=konfig(nr);res=float(K['res']);gi=json.load(open(A+'gitter.json'));aff=gi['ziel'];T=Transformer.from_crs(4326,K['epsg'],always_xy=True);ny,nx=E.shape;o=json.load(open(A+'osm.json'));dom=np.load(A+'dom.npy')
     pl=lambda l:np.array([[(X-aff[2])/aff[0]-.5,(Y-aff[5])/aff[4]-.5] for X,Y in (T.transform(lo,la) for la,lo in l)],np.int32).reshape(-1,1,2);import wasser;W=np.array(wasser.raster(K,A),'u1')
     for f in o.get('wasser_linien',[]) if K.get('wasser_linien',True) else []:
         if f.get('art') in('river',):cv2.polylines(W,[pl(f['linie'])],False,1,3)
-    W=W>0;E=E.copy();k=int(breit_m/res);kern=np.ones((k,k),'u1');zahl=0
+    W=W>0;E=E.copy();breit_m=breit_m or float(K.get('zipfel_m',25.));k=int(breit_m/res);kern=np.ones((k,k),'u1');zahl=0
     for e in range(1,int(E.max())+1):
         ii=np.flatnonzero((E==e).any(1));jj=np.flatnonzero((E==e).any(0));sl=(slice(max(ii[0]-8,0),ii[-1]+9),slice(max(jj[0]-8,0),jj[-1]+9));ich=E[sl]==e;land=ich&~W[sl]
         duenn=land&~(cv2.morphologyEx(land.astype('u1'),cv2.MORPH_OPEN,kern)>0);fremd=(~ich)&(dom[sl]>0);nah=cv2.dilate(fremd.astype('u1'),np.ones((2*int(nah_m/res)+1,)*2,'u1'))>0
@@ -383,24 +383,48 @@ def routen_verbinden(routen,P,F,raus,verschoben):
     for r in out:
         if r['felder']:seh.setdefault((r['ziel'],frozenset(r['felder'])),[]).append(r['name'])
     print('Gleiche Routen am selben Berg',[v for v in seh.values() if len(v)>1],flush=True);return out,sorted(set(raus)),sorted(set(verschoben))
+def schmale(nr,E):
+    """Selten bleibt im Gelände ein einzelnes Feld zu schmal oder zu lang, und pruefen.py sagt dann nein. Es kommt zu dem Nachbarfeld gleicher Art, mit dem es zusammen in die Formregeln passt.
+    Felder mit Route, Ort, Grat, Weg oder Wasser bleiben, wie sie sind"""
+    import form
+    K=konfig(nr);res=float(K['res'])
+    if K.get('felsen'):return E
+    F=E['F'];n=E['nf'];n0=E['n0'];i0,i1,j0,j1=E['fen'];ids=E['ids'];z=np.asarray(np.load(arbeit(nr)+'z.npy',mmap_mode='r')[i0:i1,j0:j1],'f8');gy,gx=np.gradient(z,res);ar=res*res*np.sqrt(1+gx*gx+gy*gy);g=(ids>=0)&(ids<n0);yy,xx=np.nonzero(g);zg=z[g];ag=ar[g];del z,gy,gx,ar
+    zu=lambda l,m:form.masse(*form.summen(l[m],xx[m]*res,yy[m]*res,zg[m],ag[m],n));l=ids[g].astype(np.int64);M=zu(l,np.ones(len(l),bool));fest=np.zeros(n,bool);fest[np.array([f for r in E['routen'] for f in r['felder']]+[o['feld'] for o in E['orte']],int)]=True;frei=(F['grat']==1)|(F['art']==3)|(F['art']==0)|fest;frei[n0:]=True
+    um=np.arange(n);P=E['P']
+    for f in np.flatnonzero(form.verstoss(M,frei)[0]).tolist():
+        if um[f]!=f or (um==f).sum()>1:continue
+        kand=[]
+        for q in np.unique(np.r_[P[P[:,0]==f,1],P[P[:,1]==f,0]]).tolist():
+            if q==f or q>=n0 or frei[q] or um[q]!=q or F['art'][q]!=F['art'][f] or max(F['zmax'][q],F['zmax'][f])-min(F['zmin'][q],F['zmin'][f])>form.HOCH-2:continue
+            m=(l==f)|(l==q);N_=zu(np.where(m,q,l),m)
+            if not form.verstoss(N_,np.zeros(n,bool))[0][q]:kand.append((float(N_['L'][q]/N_['W'][q]),q))
+        if kand:q=min(kand)[1];um[f]=q;F['zmin'][q]=min(F['zmin'][q],F['zmin'][f]);F['zmax'][q]=max(F['zmax'][q],F['zmax'][f]);F['flaeche'][q]+=F['flaeche'][f]
+    if (um==np.arange(n)).all():return E
+    E=umlegen(E,um,'Zu schmale Felder zum Nachbarfeld gelegt:');P=np.sort(E['P'],1).astype(np.int64);s,ix,wo=np.unique(P[:,0]*E['nf']+P[:,1],return_index=True,return_inverse=True)      # zwei gemeinsame Kanten sind jetzt eine
+    if len(s)<len(P):E['Pl']=np.minimum(np.bincount(wo.ravel(),E['Pl'],len(s)),np.iinfo(E['Pl'].dtype).max if E['Pl'].dtype.kind in 'iu' else np.inf).astype(E['Pl'].dtype);E['P']=E['P'][ix];E['Pdz']=E['Pdz'][ix]
+    return E
 def winzlinge(nr,E):
     """An der festen Grenze zu einem fertigen Nachbarn bleiben manchmal ein bis drei Punkte, die nur ueber Eck am eigenen Gelaende haengen. Sie dem Nachbarn zu geben geht nicht (er ist fertig),
     ein eigenes Feld waere zu klein. Sie gehoeren zu dem Feld, das sie ueber Eck beruehren."""
-    p=arbeit(nr)+'fest.npy'
+    E=schmale(nr,E);p=arbeit(nr)+'fest.npy'
     if not os.path.exists(p):return E
     ids=E['ids'];um=np.arange(E['nf']);lab,n=ndi.label(ids>=0);gr=np.bincount(lab.ravel());kl=np.flatnonzero((gr>0)&(gr<=3));kl=kl[kl>0]      # Stuecke, die ueber keine Kante am uebrigen Gelaende haengen
     ort=ndi.find_objects(lab) if len(kl) else []
     for c in kl:
         s_=ort[c-1];sl=(slice(max(s_[0].start-1,0),s_[0].stop+1),slice(max(s_[1].start-1,0),s_[1].stop+1));a=ids[sl];ich=lab[sl]==c;k=a[(a>=0)&~ich];k=k[k<E['n0']]
         if len(k):um[np.unique(a[ich])]=np.bincount(k).argmax()
-    weg=um!=np.arange(E['nf'])
+    return umlegen(E,um,'Winzige Felder an der festen Grenze zum Feld über Eck gelegt:')
+def umlegen(E,um,was):
+    """Felder zu anderen legen (um: neues Feld je Feld), alle Verweise wandern mit"""
+    ids=E['ids'];weg=um!=np.arange(E['nf'])
     if not weg.any():return E
     neu=np.cumsum(~weg)-1;m=neu[um];E=dict(E);E['ids']=np.where(ids>=0,m[np.maximum(ids,0)],-1).astype(np.int32);E['F']={k:a[~weg] for k,a in E['F'].items()};P=m[E['P']];ok=P[:,0]!=P[:,1];E['P']=P[ok];E['Pl']=E['Pl'][ok];E['Pdz']=E['Pdz'][ok];d=int(weg.sum());E['n0']-=d;W=[]
     for w in E['W']:
         w=dict(w,off=w['off']-d)
         if w.get('bild') is not None:b=dict(w['bild']);fb=b['feld'].astype(np.int64);g=fb<E['nf'];fb[g]=m[fb[g]];b['feld']=fb.astype(b['feld'].dtype);w['bild']=b
         W.append(w)
-    E['W']=W;E['routen']=[dict(r,felder=[int(m[x]) for x in r['felder']]) for r in E['routen']];E['orte']=[dict(o,feld=int(m[o['feld']])) for o in E['orte']];E['nf']-=d;print('Winzige Felder an der festen Grenze zum Feld über Eck gelegt:',d,flush=True);return E
+    E['W']=W;E['routen']=[dict(r,felder=[int(m[x]) for x in r['felder']]) for r in E['routen']];E['orte']=[dict(o,feld=int(m[o['feld']])) for o in E['orte']];E['nf']-=d;print(was,d,flush=True);return E
 def sandboden(F,G,P,z,res,bild,S,B):
     """Wüste: welche Felder Sand sind. Nur der Boden wird eingetragen, Felder, Werte und Nachbarn bleiben. Loser Sand ist im Satellitenbild deutlich röter (Rot durch Blau ab S.rot)
     als fester Wüstenboden aus Kies, der bleibt Geröll. Schutt am Wandfuß (unter einer Wand und ab S.schutt_ab Grad) bleibt auch Geröll. Ein Feld ist Sand, wenn mehr als die Hälfte Sand ist.
