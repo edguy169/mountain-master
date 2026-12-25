@@ -79,3 +79,26 @@ Es gelten alle Regeln oben, mit diesen Änderungen:
 **RED-C, dazu besonders:** Speichern und Laden mitten im Notfall, mit mehreren Teams, in der Expedition und in einer offenen Frage. Gruppen, die sich teilen, verlieren, zusammengehen oder aussterben. Der Letzte im Team stirbt, der Leiter stirbt, der Spieler stirbt. 100 gewürfelte Expeditionen ganz durch. Tourende mit Verletzten, Vermissten und Toten. Kein Lauf hängt, bricht ab oder läuft unendlich. Wieder an mindestens 30 Stellen etwas verdrehen und nachsehen, ob eine Prüfung rot wird. Bericht: `spiel/BERICHT_RED2_C.md`.
 
 **RED-K, dazu besonders:** die 41 offenen Regeln der ersten Runde und alle Zeilen „Kommt noch“ mit S4 oder S5. Alle Regeln, die seit v446 dazukamen oder geändert wurden (P337 bis P343). Ob die Entscheidungen aus den Abnahmen wirklich eingebaut sind. Texte: passt der Satz zur Lage, zum Ort und zur Zahl der Leute, an je 50 ganzen Touren je Karte. Liste in `spiel/RED_K_LISTE.md` weiterführen, Bericht: `spiel/BERICHT_RED2_K.md`.
+
+# Runde 3, World Mode Schritt 1 (freigegeben am 25.12.2026)
+
+Es gelten alle Regeln ganz oben, mit diesen Änderungen:
+
+- Geprüft wird der Stand, an dem das Tag `red3` hängt (`git worktree add /tmp/red3 red3`). Daneben eicht ein anderer Chat die Berge weiter, das geht euch nichts an.
+- Geprüft wird `spiel/kern/Karriere/`: `Geruest`, `Anschluss`, `Fern`, `Zeit`, `Leute`, `Geld`, dazu die eigenen Zahlen in `daten/` und Texte `karriere_*`. Nicht geprüft werden die Regeln am Berg, die Seiten und die fünf Themen, die noch Platzhalter sind (Beziehungen, Planung, Expeditionen, Ruhm, Seiten).
+- Konzept ist v451. Schon entschieden ist, was in den Berichten `BERICHT_WM_G`, `WM_E`, `WM_ZEIT`, `WM_LEUTE` und `WM_GELD` unter den Fragen steht, denn sie sind alle wie vorgeschlagen angenommen. Kein Fund ist auch, was als offene Zeile in `spiel/WM_ANFRAGEN.md`, in `spiel/EICHEN.md` oder unter FIX-9 in `spiel/AUFTRAG_FIX.md` steht. Die Berichte sagen nur, was entschieden ist. Ob etwas wirklich gebaut ist, prüft ihr selbst.
+- Keine Webseiten. Vorhandene Karten reichen, geprüft wird an Eiger, Yosemite und Everest.
+
+**RED3-C, Code.** Jede Datei in den Ordnern oben einmal ganz lesen. Besonders auslösen:
+
+1. **Ganze Welten.** Mindestens zehn Welten mit verschiedener Saat bis 2020, ohne Spieler. Nichts bricht ab, hängt oder wird langsamer. Niemand ist doppelt da, negativ alt, auf zwei Fahrten, tot und unterwegs, mit zwei Berufen oder zwei Wohnungen.
+2. **Speichern und Laden** an zufälligen Tagen, auch in der Kindheit, auf der Reise, am Berg, mit offener Frage, während einer Entführung, mit laufendem Kredit und Vertrag. Danach muss alles genau gleich weitergehen.
+3. **Geld.** Nichts entsteht oder verschwindet. Über ein Jahr je Person Einnahmen minus Ausgaben gegen das Konto rechnen, für den Spieler und für andere, dazu Tod, Umzug, Kündigung, abgesagte Fahrt, Rückzahlung und Vertragsende mittendrin.
+4. **Zusammenspiel.** Wo zwei Themen dasselbe tun, zählt es doppelt oder gar nicht? Reise bezahlt, Verletzung, Lernen, Umzug, Tod, Urlaub, Ausrüstung.
+5. **Fragen ändert nichts.** Jede Frage in den Anschlüssen tausendmal stellen, danach läuft die Welt gleich weiter wie ohne.
+6. **Besondere Leute und Tage.** Spieler tot, letzter seines Landes, China, Ostblock vor und nach 1989, Kind mit 4 und mit 18, Geburtstag am 29. Februar, Silvester, Südhalbkugel.
+7. **Prüfungen, die nichts prüfen.** An mindestens 30 Stellen etwas verdrehen und nachsehen, ob eine Prüfung rot wird.
+
+Bericht: `spiel/BERICHT_RED3_C.md`.
+
+**RED3-K, Konzept.** Erst die Regeln aus dem Konzept sammeln, dann im Code suchen, nie umgekehrt. Es geht um alle P-Nummern der Pakete WM0.1 bis WM0.4, WM1.1 bis WM1.5 und WM5.1 bis WM5.4 im Plan `konzept/Codingplan_World_Mode_v7.md`, dazu alles, worauf diese Stellen verweisen. Jede Tabelle Zeile für Zeile nachrechnen, auch zwischen den Zeilen und an den Rändern. Zeiten beachten: Vieles gilt nur in bestimmten Jahren oder Ländern. Regeln, die ein späteres Thema betreffen, bekommen „Kommt noch“ mit Paketnummer. Steht eine Regel in keinem Paket, heißt sie „Vergessen“, das ist besonders wichtig. Liste in `spiel/RED_K_LISTE_WM.md`, Bericht: `spiel/BERICHT_RED3_K.md`.
