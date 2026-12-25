@@ -143,11 +143,12 @@ public sealed partial class Spielwerte
         return new JsonObject
         {
             ["kann_vorspulen"] = !_t.Unterwegs, ["abstieg"] = ZiehtAb && !_t.Unterwegs, ["heute"] = _t.Unterwegs ? "" : Lagermeldung, ["jetzt"] = Liste(Jetzt().Select((d, i) => new JsonObject { ["nr"] = i, ["titel"] = d.Titel, ["knoepfe"] = Texteliste(d.Knoepfe.Select(k => k.Text)) })), ["berg"] = Bergzeichnung(), ["gruppen"] = gruppen, ["andere"] = Andereteams(),
-            ["wetterquelle"] = T("seite.spiel_vom_himmel"), ["wetter"] = Liste(Aussichten(6).Skip(1).Select((p, i) => new JsonObject { ["tag"] = Fmt.Wochentag(Tourtag.AddDays(i + 1)), ["zeichen"] = Wetterzeichen[(int)p], ["wort"] = T(p == Phase.Gut ? "seite.spiel_v_gut" : p == Phase.Schlecht ? "seite.spiel_v_schlecht" : "seite.spiel_v_sturm"), ["achtung"] = p == Phase.Sturm })),
+            ["wetterquelle"] = T("seite.spiel_vom_himmel"), ["wetter"] = Liste(Aussichten(6).Skip(1).Select((p, i) => Tagesblick(Tourtag.AddDays(i + 1), p))),
             ["vorraete"] = Liste(Vorratsteile().Take(1).SelectMany(v => v.Zeilen).Take(4).Select(z => Paar(z.Name, z.Wert, z.Art))), ["plan"] = Termine(), ["leiste"] = Leiste(Seitennamen.Expedition),
         };
     }
     /// <summary>Was die eigene Figur für die nächsten Tage erwartet, ab heute (P173). Ob es stimmt, weiß sie nicht.</summary>
+    private JsonObject Tagesblick(DateOnly tag, Phase p) => new() { ["tag"] = Fmt.Wochentag(tag), ["zeichen"] = Wetterzeichen[(int)p], ["wort"] = T(p == Phase.Gut ? "seite.spiel_v_gut" : p == Phase.Schlecht ? "seite.spiel_v_schlecht" : "seite.spiel_v_sturm"), ["achtung"] = p == Phase.Sturm };
     private IReadOnlyList<Phase> Aussichten(int tage) => _kern.Welt!.Vorhersage.Fuer(_kern.Welt.Zone, Tourtag, tage, Wetterquelle.NurHimmel, _kern.Koerper(_t.Ich).Koennen(Faehigkeit.Risiko));
 
     /// <summary>Der Umriss der Linie von der Seite, mit Lagern, Gipfel und wo man gerade ist, auf einer Fläche von 716 mal 372.</summary>
@@ -269,6 +270,7 @@ public sealed partial class Spielwerte
     public JsonObject Frage()
     {
         JsonObject Bau(string titel, IEnumerable<string> antworten, string gedanke = "") => new() { ["titel"] = titel, ["gedanke"] = gedanke, ["name"] = "", ["gesicht"] = new JsonObject(), ["antworten"] = Texteliste(antworten) }; if (_t.Frage == KeineLager) return Bau(T("seite.spiel_keine_lager"), new[] { T("seite.spiel_keine_lager_ja"), T("allgemein.zurueck") });
+        if (_t.Frage is AbenteuerUmkehren or AbenteuerAllein or AbenteuerHilfe) return Bau(T(_t.Frage == AbenteuerUmkehren ? "seite.abenteuer_frage_umkehren" : _t.Frage == AbenteuerAllein ? "seite.abenteuer_frage_allein" : "seite.abenteuer_frage_hilfe"), new[] { T(_t.Frage == AbenteuerUmkehren ? "entscheiden.was_umkehren" : _t.Frage == AbenteuerAllein ? "entscheiden.was_allein" : "seite.abenteuer_tat_hilfe"), T("seite.abenteuer_frage_nein") });
         if (_t.Frage == AlleinWeiter) return Bau(T("seite.spiel_allein_frage"), new[] { T("seite.spiel_allein_ja"), T("seite.spiel_allein_nein") });
         if (_t.Frage == Sturm) return Bau(T(Leitentexte.Sturm.Frage), new[] { T(Leitentexte.Sturm.Hinaus), T(Leitentexte.Sturm.Drinnen) });
         if (_t.Frage == LagerWeg && Ex?.LagerFrage is { } f) return Bau(T(Leitentexte.Schluessel(Haltegrund.LagerWeg)), f.Wege.Select(w => T(Leitentexte.Schluessel(w.Art))).Append(T(Leitentexte.Schluessel(Auswegart.Schluss)))); return Bau(T("seite.spiel_absagen_frage"), new[] { T("seite.spiel_absagen_ja"), T("seite.spiel_absagen_nein") });
@@ -280,6 +282,7 @@ public sealed partial class Spielwerte
         switch (f)
         {
             case KeineLager: if (nr != 0) return Seitennamen.Packliste; SetzeStil(Expeditionsart.Alpinstil); return _kern.GeheLos();
+            case AbenteuerUmkehren or AbenteuerAllein or AbenteuerHilfe when nr == 0 && Ab is not null: return Tu(f == AbenteuerUmkehren ? Kern.Abenteuer.Abenteuertat.Umkehren : f == AbenteuerAllein ? Kern.Abenteuer.Abenteuertat.Allein : Kern.Abenteuer.Abenteuertat.HilfeRufen);
             case Absagen when nr == 0: _kern.RaeumeTourAb(); _t = new Tourstand(); return Seitennamen.Ziel;
             case Abbrechen or Aufgeben when nr == 0 && Ex is { } x: x.BrichAb(); return NachTag();
             case AlleinWeiter: if (nr >= 0) Ex?.GehtAllein(nr == 0); return nr < 0 || Ex is null ? Seitennamen.Expedition : NachTag();

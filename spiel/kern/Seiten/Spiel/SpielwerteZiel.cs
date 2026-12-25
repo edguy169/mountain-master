@@ -65,34 +65,38 @@ public sealed partial class Spielwerte
 
     private void SetzeJahr(int jahr)
     {
-        int um = jahr - _z.Jahr; if (um == 0) return; _z.Jahr = jahr;
-        // Alle bleiben so alt, wie sie gewählt sind. Frisuren gibt es je Jahrzehnt andere (P325)
-        foreach (var k in _z.Teams.SelectMany(t => t.Leute).Select(K)) { k.Geburtstag = k.Geburtstag.AddYears(um); k.Entstanden = jahr; if (k.Wahl is { } w && _kern.Anlage.Frisuren(k.Frau, jahr) is var f && !f.Contains(w.Frisur)) k.Wahl = w with { Frisur = f[0] }; }
+        if (jahr == _z.Jahr) return; VerschiebeAlter(jahr);
         if (!Berge(Gebiet).Any(b => b.Id == _z.Berg)) { NimmBerg(Berge(Gebiet)[0]); }
         var r = Routen(Berg); if (_z.Linien.Gewaehlt is { Eigene: false }) _z.Linien.Gewaehlt = null; if (r.All(x => x.Id != _z.Route)) _z.Route = (r.FirstOrDefault(x => x.Wichtig == "A") ?? r[0]).Id;      // die Route bleibt, wenn es sie in diesem Jahr schon gibt
         foreach (var t in _z.Teams.Skip(1)) PasseZielAn(t);
+    }
+    /// <summary>Alle bleiben so alt, wie sie gewählt sind. Frisuren gibt es je Jahrzehnt andere (P325).</summary>
+    private void VerschiebeAlter(int jahr)
+    {
+        int um = jahr - _z.Jahr; if (um == 0) return; _z.Jahr = jahr;
+        foreach (var k in _z.Teams.SelectMany(t => t.Leute).Select(K)) { k.Geburtstag = k.Geburtstag.AddYears(um); k.Entstanden = jahr; if (k.Wahl is { } w && _kern.Anlage.Frisuren(k.Frau, jahr) is var f && !f.Contains(w.Frisur)) k.Wahl = w with { Frisur = f[0] }; }
     }
     private void PasseZielAn(TeamStand t) { var b = Berge(Gebiet).FirstOrDefault(x => x.Id == t.Berg) ?? Berg; if (t.Berg != b.Id) (t.Berg, t.Route) = (b.Id, ""); if (Routen(b) is var r && r.All(x => x.Id != t.Route)) t.Route = r[0].Id; }
 
     public JsonObject Ziel()
     {
-        Sicher(); var g = Gebiet; var b = Berg; var berge = Berge(g); int routen = Routen(b).Count; var l = new List<JsonNode?>
+        Sicher(); if (IstAbenteuer) return Abenteuerauswahlseite(); var g = Gebiet; var b = Berg; var berge = Berge(g); int routen = Routen(b).Count; var l = new List<JsonNode?>
         {
-            Zeile("gebiet", "seite.ziel_gebiet", Gebietsname(g), Gebiete.Count), Zeile("berg", "seite.ziel_berg", Bergname(b), berge.Count), Zeile("jahr", "seite.ziel_jahr", _z.Jahr.ToString()), Zeile("monat", "seite.ziel_monat", Fmt.Monat(_z.Monat)),
+            Zeile("art", "seite.ziel_art", T("seite.ziel_art_klettern"), Abenteuerziele.Length + 1), Zeile("gebiet", "seite.ziel_gebiet", Gebietsname(g), Gebiete.Count), Zeile("berg", "seite.ziel_berg", Bergname(b), berge.Count), Zeile("jahr", "seite.ziel_jahr", _z.Jahr.ToString()), Zeile("monat", "seite.ziel_monat", Fmt.Monat(_z.Monat)),
             Zeile("route", "seite.ziel_route", Zielname, routen + (_z.Linien.Gewaehlt is null ? 0 : 1)), Zeile("stil", "seite.ziel_stil", T(Stile.First(s => s.Art == _z.Stil).Name)),
         };
         if (MitTraegern) { l.Add(Zeile("traeger", "seite.ziel_traeger", _z.Hochtraeger.ToString())); l.Add(Zeile("flaschen", "seite.ziel_flaschen", JaNein(_z.Flaschen))); }
         if (_z.Stil != Expeditionsart.AlleinOhneSeil) l.Add(Zeile("frei", "seite.ziel_frei", JaNein(_z.Frei)));
         l.Add(Zeile("tod", "seite.ziel_tod", T(_z.EndgueltigerTod ? "seite.spiel_tod_endgueltig" : "seite.spiel_tod_frei")));
-        return new JsonObject { ["zeilen"] = Liste(l), ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_z.Monat, _z.Jahr), ["bild"] = Bilder.GetValueOrDefault(b.Id, ""), ["profil"] = Profil(Zielroute ?? Routen(b)[0]), ["karte"] = true };
+        return new JsonObject { ["zeilen"] = Liste(l), ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_z.Monat, _z.Jahr), ["bild"] = Bilder.GetValueOrDefault(b.Id, ""), ["profil"] = Profil(Zielroute ?? Routen(b)[0]), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject() };
     }
     /// <summary>Alle Gegenden und Berge auf einem Blatt, nach Teilen der Welt. Wo man in diesem Jahr noch keine Route kennt, steht das Jahr dabei, ab dem es eine gibt.</summary>
     public JsonObject Gegend()
     {
-        Sicher(); string Region(string r) => r.Length > 0 ? r : _ziele!.Regionen[^1];      // eine neue Karte, die noch in keinem Teil der Welt steht, ist trotzdem zu finden
+        Sicher(); if (IstAbenteuer) return Abenteuerblatt(); string Region(string r) => r.Length > 0 ? r : _ziele!.Regionen[^1];      // eine neue Karte, die noch in keinem Teil der Welt steht, ist trotzdem zu finden
         return new JsonObject
         {
-            ["gewaehlt"] = _z.Gebiet, ["region"] = Region(Gebiet.Region), ["regionen"] = Liste(_ziele!.Regionen.Where(r => _ziele.Gebiete.Any(g => Region(g.Region) == r)).Select(r => (JsonNode?)new JsonObject { ["id"] = r, ["name"] = T("gegenden.region_" + r) })),
+            ["titel"] = T("seite.gegend_titel"), ["suche"] = T("seite.gegend_suche"), ["gewaehlt"] = _z.Gebiet, ["region"] = Region(Gebiet.Region), ["regionen"] = Liste(_ziele!.Regionen.Where(r => _ziele.Gebiete.Any(g => Region(g.Region) == r)).Select(r => (JsonNode?)new JsonObject { ["id"] = r, ["name"] = T("gegenden.region_" + r) })),
             ["gegenden"] = Liste(_ziele.Gebiete.Select(g => (g, Name: Gebietsname(g))).Select(x => (JsonNode?)new JsonObject
             {
                 ["id"] = x.g.Karte, ["name"] = x.Name, ["region"] = Region(x.g.Region), ["ab"] = x.g.Ab <= _z.Jahr ? "" : T("seite.gegend_ab", ("jahr", x.g.Ab.ToString())),
@@ -103,7 +107,7 @@ public sealed partial class Spielwerte
     /// <summary>Eine Gegend vom Blatt. Kennt man dort in diesem Jahr noch nichts, springt das Jahr dahin, wo es losgeht.</summary>
     public void GegendNehmen(string karte, string berg)
     {
-        Sicher(); if (_t.Laeuft || _ziele!.Gebiete.FirstOrDefault(g => g.Karte == karte) is not { } g) return; NimmGebiet(g, g.Ab > _z.Jahr ? g.Ab : null, berg);
+        Sicher(); if (IstAbenteuer) { if (!_t.Laeuft && Abenteuerziele.FirstOrDefault(x => x.Ziel == karte) is { } ab) NimmAbenteuer(ab); return; } if (_t.Laeuft || _ziele!.Gebiete.FirstOrDefault(g => g.Karte == karte) is not { } g) return; NimmGebiet(g, g.Ab > _z.Jahr ? g.Ab : null, berg);
     }
     private string JaNein(bool ja) => T(ja ? "seite.spiel_ja" : "seite.spiel_nein");
 
@@ -117,7 +121,7 @@ public sealed partial class Spielwerte
 
     public void ZielAendern(string zeile, int richtung)
     {
-        Sicher(); if (_t.Laeuft) return;
+        Sicher(); if (_t.Laeuft) return; if (zeile == "art") { WechsleArt(); return; } if (IstAbenteuer) { AbenteuerAendern(zeile, richtung); return; }
         switch (zeile)
         {
             case "gebiet": NimmGebiet(Naechstes(Gebiete, Gebiet, richtung)); break;
@@ -135,7 +139,7 @@ public sealed partial class Spielwerte
 
     public void ZielWuerfeln()
     {
-        Sicher(); if (_t.Laeuft) return; int jahr = (int)W.RandInt(Weltjahr.Erstes, Weltjahr.Letztes); NimmGebiet(W.Choice(_ziele!.Gebiete.Where(g => g.Ab <= jahr).ToList()), jahr); _z.Monat = (int)W.RandInt(1, 12); NimmBerg(W.Choice(Berge(Gebiet).ToList())); _z.Route = W.Choice(Routen(Berg).ToList()).Id;
+        Sicher(); if (_t.Laeuft) return; if (IstAbenteuer) { AbenteuerWuerfeln(); return; } int jahr = (int)W.RandInt(Weltjahr.Erstes, Weltjahr.Letztes); NimmGebiet(W.Choice(_ziele!.Gebiete.Where(g => g.Ab <= jahr).ToList()), jahr); _z.Monat = (int)W.RandInt(1, 12); NimmBerg(W.Choice(Berge(Gebiet).ToList())); _z.Route = W.Choice(Routen(Berg).ToList()).Id;
     }
 
     // ---- Für die 3D-Ansicht -------------------------------------------------------------------------------------------------------
@@ -148,7 +152,7 @@ public sealed partial class Spielwerte
     {
         get
         {
-            if (!Bereit || _z.Teams.Count == 0 || _z.Teams[0].Leute.Count == 0) return null; int ich = _t.Laeuft || _t.Bericht is not null ? _t.Ich : _z.Teams[0].Leute[0];
+            if (!Bereit || IstAbenteuer || _z.Teams.Count == 0 || _z.Teams[0].Leute.Count == 0) return null; int ich = _t.Laeuft || _t.Bericht is not null ? _t.Ich : _z.Teams[0].Leute[0];
             if (_kern.Kartei.Finde(ich) is not { } k) return null; return new Bergfrage(_z.Gebiet, _z.Berg, Bergname(Berg), _z.Jahr, Heute, ich, Plankopf(k), k.Vorname, _z.Weltsaat, _z.Stil, _z.Frei);
         }
     }

@@ -8,7 +8,7 @@
   function s(seite, art, daten) { return function () { Bruecke.senden(seite, art, daten); }; }
 
   // ---- Rahmen: links das Menü, oben die Leiste ----
-  var NAVZEICHEN = { berg: 'tour', expedition: 'zelt', planung: 'plan' };
+  var NAVZEICHEN = { abenteuer: 'plan', berg: 'tour', expedition: 'zelt', planung: 'plan' };
   function rahmen(seite, l, rechts, inhalt) {
     return h('div', '.tour', null, [
       h('nav', '.nav', { 'aria-label': t('seite.alle_nav') }, [
@@ -241,7 +241,7 @@
     return [
       B.kopf(t('seite.bericht_titel'), null, 0, s('bericht', 'menue')),
       h('main', '.haupt-links.bericht', null, [
-        B.papier('', [h('div', '.bergbild', null, B.platz3d('bericht')), h('div', '.unterschrift', null, [h('h2', '', null, d.titel), h('span', '', null, d.zeit)])]),
+        B.papier('', [d.abenteuer ? B.relief(d.relief) : h('div', '.bergbild', null, B.platz3d('bericht')), h('div', '.unterschrift', null, [h('h2', '', null, d.titel), h('span', '', null, d.zeit)])]),
         h('section', '.rechts-spalte', null, [
           h('div', d.zeilen.length > 8 ? '.kasten.ergebnis.eng' : '.kasten.ergebnis', { id: 'ergebnis' }, d.zeilen.map(function (z, i) {
             return h('div', '.ergebniszeile', null, [h('span', '.name', null, i && d.zeilen[i - 1].name === z.name ? '' : z.name), z.art ? h('span', '.wert', null, stand({ art: z.art, text: z.wert })) : h('span', '.wert', null, z.wert)]);

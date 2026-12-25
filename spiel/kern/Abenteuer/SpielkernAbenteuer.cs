@@ -34,6 +34,9 @@ public sealed partial class Spielkern
         LadeAbenteuerregeln(); if (_abenteuerkarte?.Ziel == ziel) return _abenteuerkarte; string pfad = Abenteuerliste.FirstOrDefault(x => x.Ziel == ziel).Pfad is { } da ? da : throw new ArgumentException("Von diesem Abenteuer gibt es keine Karte: " + ziel, nameof(ziel)); return _abenteuerkarte = Kern.Abenteuer.Abenteuerkarte.Lade(pfad, _abenteuerregeln!);
     }
 
+    /// <summary>Die Karte, die zuletzt gelesen wurde, leer wenn noch keine.</summary>
+    public string Abenteuerordner => _abenteuerkarte?.Ordner ?? "";
+
     /// <summary>Das Abenteuer, das gerade läuft, null zuhause.</summary>
     public Abenteuer.Abenteuer? Abenteuer { get; private set; }
 
@@ -54,14 +57,28 @@ public sealed partial class Spielkern
     /// <param name="leiter">null ist, wer am besten führt.</param>
     /// <param name="nachschub">Orte aus <see cref="Kern.Abenteuer.Abenteuer.Bestellbar"/>, wohin sie Nachschub bestellen. null bestellt überall, wo es geht.</param>
     /// <param name="saat">Für das Wetter, ohne Angabe wird sie ausgewürfelt.</param>
-    public Abenteuer.Abenteuer BeginneAbenteuer(string ziel, DateOnly los, IReadOnlyList<Mitglied> leute, int? leiter = null, IReadOnlyList<int>? nachschub = null, int? kamele = null, double? rationen = null, bool funk = true, long? saat = null)
+    public Abenteuer.Abenteuer BeginneAbenteuer(string ziel, DateOnly los, IReadOnlyList<Mitglied> leute, int? leiter = null, IReadOnlyList<int>? nachschub = null, int? kamele = null, double? rationen = null, bool funk = true, long? saat = null, bool schlitten = true, Wasserwahl wasser = Wasserwahl.Fragen)
     {
-        var karte = Abenteuerkarte(ziel); _abenteuerSaat = saat ?? Wuerfel.RandInt(1, int.MaxValue); var stand = Abenteuerbuch.Von(ziel); var t = new Abenteuer.Abenteuer(karte, Abenteuerumfeld, new(new Wetter(Daten!["wetter"], _abenteuerSaat), Wetterzone(ziel)), AbenteuerRettung(karte, los.Year), los, stand.Begangen == 0, Wuerfel, Beziehungen) { Bezahlt = Einsaetze.Add };
+        var karte = Abenteuerkarte(ziel); _abenteuerSaat = saat ?? Wuerfel.RandInt(1, int.MaxValue); var stand = Abenteuerbuch.Von(ziel); var t = new Abenteuer.Abenteuer(karte, Abenteuerumfeld, new(new Wetter(Daten!["wetter"], _abenteuerSaat), Wetterzone(ziel)), AbenteuerRettung(karte, los.Year), los, stand.Begangen == 0, Wuerfel, Beziehungen) { Bezahlt = Einsaetze.Add, Schlitten = schlitten, Wasserwahl = wasser };
         t.Beginne(leute, leiter ?? leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Fuehrung))!.Nummer, nachschub ?? Kern.Abenteuer.Abenteuer.Bestellbar(karte, los.Year).Select(o => o.Nr).ToArray(), kamele, rationen, funk); Abenteuer = t; return t;
     }
     /// <summary>Wer von außen kommt (P151). An den Polen kommt selten jemand, sobald es dort Flüge gibt (S8.1, Frage 18).</summary>
     public Rettungsdienst AbenteuerRettung(Abenteuerkarte karte, int jahr) { var d = Notfallregeln.Dienst(Notfallregeln.Region(karte.Nr), jahr); return d.Stufe == Rettungsstufe.Niemand && Abenteuerregeln.Gefahr.RettungAb(karte.Ziel) is { } ab && jahr >= ab ? d with { Stufe = Rettungsstufe.Selten } : d; }
     private string Wetterzone(string ziel) => new Wetter(Daten!["wetter"], 1).ZoneAmBerg(ziel) ?? throw new InvalidDataException("Wetterzone " + ziel);
+
+    /// <summary>Was diese Leute einpacken würden (S8.2). Es wird nichts gewürfelt, und es läuft danach auch kein Abenteuer.</summary>
+    public (Abenteuer.Abenteuer Tour, Abenteuergruppe Gruppe) AbenteuerVorschlag(string ziel, DateOnly los, IReadOnlyList<int> leute, IReadOnlyList<int> nachschub, int? kamele, bool funk, bool schlitten)
+    {
+        var karte = Abenteuerkarte(ziel); var t = new Abenteuer.Abenteuer(karte, Abenteuerumfeld, new(_vorschlagWetter ??= new Wetter(Daten!["wetter"], 1), Wetterzone(ziel)), AbenteuerRettung(karte, los.Year), los, false, new Zufall(1)) { Schlitten = schlitten };
+        var m = leute.Select(n => new Mitglied(new Geher(Kartei[n], new Koerper(Kartei[n], Koerperregeln), new Ausstattung()).NachCharakter(Blick.Von(Kartei[n], Eigenschaften).Zuege, Abenteuerumfeld.Bw), Wesenszuege.Von(Kartei[n], Eigenschaften)) { Blick = Blick.Von(Kartei[n], Eigenschaften) }).ToArray();
+        return (t, t.Packvorschlag(m, m.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Fuehrung))!.Nummer, nachschub, kamele, null, funk));
+    }
+    private Wetter? _vorschlagWetter;
+    /// <summary>Was man am Himmel über dem laufenden Abenteuer sieht.</summary>
+    public Vorhersage AbenteuerVorhersage { get { if (Abenteuer is not { } t) throw new InvalidOperationException("Es läuft kein Abenteuer"); if (_abenteuerVorhersage is not { } v || !ReferenceEquals(v.Fuer, t.Wetter.W)) _abenteuerVorhersage = v = (t.Wetter.W, new Vorhersage(t.Wetter.W, Daten!["werte_nach_jahr"])); return v.Himmel; } }
+    private (Wetter Fuer, Vorhersage Himmel)? _abenteuerVorhersage;
+    /// <summary>Das laufende Abenteuer ist weg, ohne dass etwas gezählt wird.</summary>
+    internal void VergissAbenteuer() => Abenteuer = null;
 
     /// <summary>Ein Tag, danach wird gespeichert.</summary>
     public void AbenteuerTag(Abenteuertat? wunsch = null) { (Abenteuer ?? throw new InvalidOperationException("Es läuft kein Abenteuer")).Tag(wunsch); NachEntscheidung(); }

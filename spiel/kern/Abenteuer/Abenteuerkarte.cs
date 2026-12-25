@@ -52,7 +52,7 @@ public sealed class Abenteuerkarte
     public IReadOnlyList<(string Art, int? Jahr, string Wer)> Rekorde { get; }
 
     // Die Linie, spaltenweise
-    private readonly double[] _km, _z; private readonly byte[] _spalten; private readonly int[] _abschnitt;
+    private readonly double[] _km, _z, _x, _y; private readonly byte[] _spalten; private readonly int[] _abschnitt;
     public int Punkte { get; }
     public double Breite { get; }
 
@@ -65,7 +65,7 @@ public sealed class Abenteuerkarte
     {
         static double[] L(JsonElement e, string n) => e.GetProperty(n).EnumerateArray().Select(x => x.GetDouble()).ToArray(); static int? J(JsonElement e, string n) => e.TryGetProperty(n, out var v) && v.ValueKind == JsonValueKind.Number ? v.GetInt32() : null; static string? T(JsonElement e, string n) => e.TryGetProperty(n, out var v) && v.ValueKind == JsonValueKind.String ? v.GetString() : null;
         Ordner = ordner; Ziel = k.GetProperty("ziel").GetString()!; Name = k.GetProperty("name").GetString()!; Nr = k.GetProperty("nr").GetInt32(); Kennung = r.GetProperty("kennung").GetString()!;
-        var p = r.GetProperty("punkte"); _km = L(p, "km"); _z = L(p, "z"); _spalten = L(p, "spalten").Select(x => (byte)x).ToArray(); int n = _km.Length; if (n < 2 || _z.Length != n || _spalten.Length != n) throw new InvalidDataException("punkte");
+        var p = r.GetProperty("punkte"); _km = L(p, "km"); _z = L(p, "z"); _x = L(p, "x"); _y = L(p, "y"); _spalten = L(p, "spalten").Select(x => (byte)x).ToArray(); int n = _km.Length; if (n < 2 || _z.Length != n || _spalten.Length != n || _x.Length != n || _y.Length != n) throw new InvalidDataException("punkte");
         for (int i = 1; i < n; i++) if (_km[i] <= _km[i - 1]) throw new InvalidDataException("km"); LaengeKm = Math.Min(endeKm ?? double.MaxValue, _km[^1]); Punkte = endeKm is null ? n : Array.FindLastIndex(_km, x => x <= LaengeKm + 1e-6) + 1; Breite = L(p, "lat")[Punkte - 1];
         var l = new List<Abschnitt>(); foreach (var a in r.GetProperty("abschnitte").EnumerateArray())
         {
@@ -93,6 +93,13 @@ public sealed class Abenteuerkarte
         return new(Path.GetFileName(Path.TrimEndingDirectorySeparator(pfad)), k.RootElement, r.RootElement, Dateizugriff.LiesAlles(Path.Combine(pfad, k.RootElement.GetProperty("gelaende").GetProperty("datei").GetString()!)), regeln.Angabe(ziel).EndeKm);
     }
 
+    /// <summary>Kilometer und ab wann man hinkommt, ohne das Gelände zu lesen. Für die Liste, in der man wählt (S8.2).</summary>
+    public static (string Ordner, double LaengeKm, int? AnreiseAb) LiesKopf(string pfad)
+    {
+        using var k = JsonDocument.Parse(Dateizugriff.LiesAlles(Path.Combine(pfad, "karte.json"))); using var r = JsonDocument.Parse(Dateizugriff.LiesAlles(Path.Combine(pfad, k.RootElement.GetProperty("route").GetString()!)));
+        return (Path.GetFileName(Path.TrimEndingDirectorySeparator(pfad)), k.RootElement.GetProperty("laenge_km").GetDouble(), r.RootElement.TryGetProperty("anreise", out var a) && a.ValueKind == JsonValueKind.Object && a.TryGetProperty("ab_jahr", out var j) && j.ValueKind == JsonValueKind.Number ? j.GetInt32() : null);
+    }
+
     /// <summary>Alle Abenteuerkarten, die es auf diesem Rechner gibt. Was in daten/abenteuer.json gestrichen ist oder dort fehlt, gibt es nicht.</summary>
     /// <returns>Kennung des Ziels und Pfad des Ordners.</returns>
     public static IReadOnlyList<(string Ziel, string Name, string Pfad)> Liste(IEnumerable<string> kartenordner, Abenteuerregeln regeln)
@@ -117,12 +124,14 @@ public sealed class Abenteuerkarte
     public int PunktBei(double km) { int i = Array.BinarySearch(_km, 0, Punkte, km); return i >= 0 ? i : Math.Clamp(~i - 1, 0, Punkte - 1); }
     public double KmVon(int punkt) => _km[punkt];
     public double Hoehe(double km) { int i = PunktBei(km); return i >= Punkte - 1 ? _z[Punkte - 1] : _z[i] + (_z[i + 1] - _z[i]) * Math.Clamp((km - _km[i]) / (_km[i + 1] - _km[i]), 0, 1); }
+    /// <summary>Wo auf der Karte dieser Kilometer liegt, in Metern von der Ecke links oben.</summary>
+    public (double X, double Y) Lage(double km) { int i = PunktBei(km); if (i >= Punkte - 1) return (_x[Punkte - 1], _y[Punkte - 1]); double t = Math.Clamp((km - _km[i]) / (_km[i + 1] - _km[i]), 0, 1); return (_x[i] + (_x[i + 1] - _x[i]) * t, _y[i] + (_y[i + 1] - _y[i]) * t); }
     /// <summary>Spalten auf dem Stück nach diesem Punkt, 0 keine bis 3 sehr viele.</summary>
     public int Spalten(int punkt) => _spalten[punkt];
 
     // ---- Das Gelände, für die Ansicht ------------------------------------------------------------------------------------------------------------------
 
-    public int Kacheln => _kacheln.Count;
+    public int Kacheln => _kacheln.Count; public int Kachelpunkte => _kachel;
     /// <summary>null, wenn es dort keine gibt, denn die Karte reicht nur ein Stück neben die Route.</summary>
     public Gelaendekachel? Kachel(int spalte, int zeile)
     {

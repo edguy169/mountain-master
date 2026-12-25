@@ -26,7 +26,7 @@ public sealed partial class Spielwerte : ISeitenwerte
     {
         _kopf.Bereite(); _ziele = null;
         if (_kern.Daten is not { } d || !_kern.Bericht.Ok) return;
-        _ziele = new Reiseziele(_kern.Wurzel, d);
+        _ziele = new Reiseziele(_kern.Wurzel, d); LiesAbenteuerziele();
         // Einmal mit eigenem Würfel und eigener Kartei durchgespielt, dann steht die erste Tour nach dem Klick sofort da
         if (Bereit) _ = Teams.Gewuerfelt(_kern.Anlage, new Kartei(), new Zufall(1), Anspruch.Aus(6, 4, 3000), 1, 1975);
     }
@@ -51,7 +51,7 @@ public sealed partial class Spielwerte : ISeitenwerte
     // ---- Leute ------------------------------------------------------------------------------------------------------------
 
     private Kletterer K(int nummer) => _kern.Kartei[nummer];
-    private DateOnly Anfang => new(_z.Jahr, _z.Monat, 1);
+    private DateOnly Anfang => IstAbenteuer && Wahl.Ziel.Length > 0 ? Abenteuerbeginn : new(_z.Jahr, _z.Monat, 1);
     private DateOnly Heute => _t.Laeuft || _t.Bericht is not null ? Tourtag : Anfang;
 
     /// <summary>In den Daten heißen Städte deutsch. Bergregionen haben überall denselben Namen.</summary>
@@ -90,7 +90,7 @@ public sealed partial class Spielwerte : ISeitenwerte
             _z = stand["vorher"].Deserialize<Zustand>() ?? throw new FormatException("vorher"); _t = stand["tour"].Deserialize<Tourstand>() ?? new Tourstand(); _neu = null;
             if (_z.Teams.Count == 0 && !_t.Laeuft && _t.Bericht is null) return;           // gespeichert, bevor eine Tour angefangen war
             if (_z.Teams.Count == 0 || _z.Teams[0].Leute.Count == 0 || _z.Teams.SelectMany(x => x.Leute).Any(i => _kern.Kartei.Finde(i) is null)) throw new FormatException("teams");
-            _ = Berg; if (_z.Neu is { } e) _neu = Entwurf(e); _kern.Ansicht.Vergiss();
+            _ = Berg; if (IstAbenteuer) { _ = Ziel1; StelleFrageWieder(); if (_t.Laeuft && _kern.Abenteuer is null) throw new FormatException("abenteuer"); } if (_z.Neu is { } e) _neu = Entwurf(e); _kern.Ansicht.Vergiss();
             ZeigeAlles();
         }
         catch { (_z, _t, _neu) = (z, t, n); throw; }
@@ -100,7 +100,7 @@ public sealed partial class Spielwerte : ISeitenwerte
     private void ZeigeAlles()
     {
         Ziel(); Team(); Profil(); if (_neu is not null) { Heimat(); Aussehen(); Talent(); Charakter(); }
-        if (_t.Bericht is not null) Bericht(); if (!_t.Laeuft) return;
+        if (_t.Bericht is not null) Bericht(); if (_t.Abenteuer is not null) { if (_t.Laeuft) Abenteuerseite(); return; } if (IstAbenteuer && !_t.Laeuft) Proviant(); if (!_t.Laeuft) return;
         Expedition(); Planung(); Packliste(); if (_t.Unterwegs) AmBerg();
     }
 
@@ -114,11 +114,11 @@ public sealed partial class Spielwerte : ISeitenwerte
     public void NeueTour()
     {
         if (!Bereit) return; var alt = _z; bool danach = _t.Bericht is not null; var bleiben = danach ? _t.Leute.Where(n => _kern.Kartei.Finde(n) is not null && !_kern.Koerper(n).Tot).ToList() : new List<int>(); int ich = _t.Ich;
-        _kern.RaeumeTourAb(); _t = new Tourstand(); _neu = null;
+        _kern.RaeumeTourAb(); _t = new Tourstand(); _neu = null; if (alt.Abenteuer is { } da) da.Essen = da.Kamele = null;
         if (danach && bleiben.Contains(ich))
         {
             foreach (var k in _kern.Kartei.Alle.Where(k => !bleiben.Contains(k.Nummer)).ToArray()) _kern.Kartei.Entferne(k);
-            bleiben.Remove(ich); bleiben.Insert(0, ich); _z = new Zustand { Gebiet = alt.Gebiet, Berg = alt.Berg, Route = alt.Route, Jahr = alt.Jahr, Monat = alt.Monat, Stil = alt.Stil, Frei = alt.Frei, Hochtraeger = alt.Hochtraeger, Flaschen = alt.Flaschen, EndgueltigerTod = alt.EndgueltigerTod, Weltsaat = Saat(), Teams = { new TeamStand { Leute = bleiben } }, Woher = alt.Woher.Where(x => bleiben.Contains(x.Key)).ToDictionary(x => x.Key, x => x.Value) };
+            bleiben.Remove(ich); bleiben.Insert(0, ich); _z = new Zustand { Bewaehrt = true, Art = alt.Art, Abenteuer = alt.Abenteuer, Gebiet = alt.Gebiet, Berg = alt.Berg, Route = alt.Route, Jahr = alt.Jahr, Monat = alt.Monat, Stil = alt.Stil, Frei = alt.Frei, Hochtraeger = alt.Hochtraeger, Flaschen = alt.Flaschen, EndgueltigerTod = alt.EndgueltigerTod, Weltsaat = Saat(), Teams = { new TeamStand { Leute = bleiben } }, Woher = alt.Woher.Where(x => bleiben.Contains(x.Key)).ToDictionary(x => x.Key, x => x.Value) };
             return;
         }
         _kern.Kartei.Leeren(); _z = new Zustand { Weltsaat = Saat(), Jahr = 1975, Monat = 6, EndgueltigerTod = danach ? alt.EndgueltigerTod : true, Teams = { new TeamStand() } };

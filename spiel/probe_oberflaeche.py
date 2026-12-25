@@ -118,7 +118,7 @@ async def main():
             await g.add_init_script('window.__h=[];window.__vomKern=n=>window.__h.forEach(f=>f({data:n}));window.chrome=window.chrome||{};window.chrome.webview={postMessage:n=>window.__anKern(JSON.stringify(n)),addEventListener:(t,f)=>window.__h.push(f)};')
             kern.seiten=[g];await g.goto(f'http://127.0.0.1:{sv.server_port}/spiel/oberflaeche/index.html'+(f'?bildpunkte={punkte}' if punkte else ''));s=Seite(g,kern);s.fehler=fehler;await s.steht('start');return s
         for name,f in ABLAUF:
-            if (not any(n in name for n in NUR) if NUR else name.startswith('touren_')):continue      # die ganzen Touren laufen nur für sich, sonst wäre die Probe zu lang
+            if (not any(n in name for n in NUR) if NUR else name.startswith(('touren_','abenteuer_'))):continue      # die ganzen Touren laufen nur für sich, sonst wäre die Probe zu lang
             print('\n== '+name,flush=True);ordner=os.path.join(tmp,name);kern=Kern();await kern.start(ordner);a=time.time()
             try:await f(functools.partial(neu,kern),ok,ordner)
             except Exception as e:

@@ -206,7 +206,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .nav .logo { width: 136px; height: 140px; align-self: center; margin-bottom: 16px; }
 .navknopf { display: flex; align-items: center; gap: 12px; height: 52px; padding: 0 14px; border-radius: 4px; background: rgba(44, 52, 58, 0.55); border: 1px solid var(--kante); color: #CDD4D7; font-family: var(--schmal); font-size: 19px; font-weight: 600; letter-spacing: 0.05em; text-align: left; }
 .navknopf.an { background: var(--gewaehlt); border-color: var(--blau); color: var(--weiss); }
-.ich { margin-top: auto; display: flex; align-items: center; gap: 12px; padding: 16px 0 0; border: 0; border-top: 1px solid var(--kante); background: none; text-align: left; font-family: var(--schmal); font-size: 20px; font-weight: 600; line-height: 1.1; }
+.nav .ich { margin-top: auto; display: flex; align-items: center; gap: 12px; padding: 16px 0 0; border: 0; border-top: 1px solid var(--kante); background: none; text-align: left; font-family: var(--schmal); font-size: 20px; font-weight: 600; line-height: 1.1; }
 .rest { flex: 1; min-width: 0; display: flex; flex-direction: column; }
 .leiste { height: 84px; flex: none; padding: 0 28px; display: flex; align-items: center; gap: 26px; border-bottom: 1px solid var(--kante); background: rgba(18, 22, 25, 0.45); color: #D5DBDE; white-space: nowrap; }
 .leiste .datum { font-family: var(--schmal); font-size: 28px; font-weight: 600; color: var(--weiss); }
@@ -479,3 +479,38 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .dialog.rollen .zeile .wert { display: flex; align-items: center; justify-content: center; gap: 10px; background: rgba(255, 255, 255, 0.28); border: 1px solid #5B564A; }
 .dialog.rollen .pfeil { color: var(--tinte); background: none; border-color: var(--strich); }
 .dialog.rollen .pfeil:disabled { color: #A59C88; border-color: #B9AE97; }
+
+/* ---- Abenteuer ohne Klettern (S8.2) ---- */
+.relief { position: relative; flex: none; overflow: hidden; background: #E0D7C3; }
+.relief .gelaende { position: absolute; inset: 0; width: 100%; height: 100%; }
+.relief .gelaende:not([src]) { visibility: hidden; }
+.reliefwege { position: absolute; inset: 0; width: 100%; height: 100%; }
+.reliefwege path { fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.reliefwege .saum { stroke: rgba(255, 252, 243, 0.75); stroke-width: 7; }
+.reliefwege .gegangen { stroke: #B23A2C; stroke-width: 4; }
+.reliefwege .offen { stroke: #B23A2C; stroke-width: 3; stroke-dasharray: 7 7; }
+.reliefwege .depot { fill: #B23A2C; stroke: #23221E; stroke-width: 1.5; }
+.reliefwege .ort-start, .reliefwege .ort-ziel { fill: #B23A2C; stroke: #23221E; stroke-width: 2; }
+.reliefwege .ort-punkt { fill: #F6F1E4; stroke: #23221E; stroke-width: 1.6; }
+.reliefwege .hof { fill: rgba(232, 174, 92, 0.45); }
+.reliefwege .hier { fill: #E8AE5C; stroke: #23221E; stroke-width: 2.5; }
+.reliefwege .tagesziel { fill: #F6F1E4; stroke: #2C4756; stroke-width: 3; }
+.ortsname { position: absolute; font-size: 15px; line-height: 20px; font-weight: 600; color: var(--tinte); white-space: nowrap; text-shadow: 0 0 3px #F6F1E4, 0 0 3px #F6F1E4, 0 0 5px #F6F1E4, 0 0 5px #F6F1E4; }
+.ortsname.rechts { transform: translate(11px, -50%); } .ortsname.links { transform: translate(calc(-100% - 11px), -50%); } .ortsname.oben { transform: translate(-50%, -31px); } .ortsname.unten { transform: translate(-50%, 11px); }
+.massstab { position: absolute; left: 16px; bottom: 14px; height: 7px; border: 2px solid var(--tinte); border-top: 0; color: var(--tinte); }
+.massstab span { position: absolute; left: 0; bottom: 6px; font-size: 14px; font-weight: 600; white-space: nowrap; text-shadow: 0 0 3px #F6F1E4, 0 0 5px #F6F1E4; }
+.relief .ecke { position: absolute; right: 14px; top: 14px; }
+.unterschrift.abenteuer h2 { font-size: 27px; } .unterschrift.abenteuer { font-size: 16px; }
+.vorraete { overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--rand) transparent; }
+.vorraete > * { flex-shrink: 0; }
+.ziel .kasten.vorraete { justify-content: flex-start; gap: 14px; }
+.vorraete .titelzeile { margin-top: 8px; }
+.folgen { display: flex; flex-direction: column; gap: 9px; padding-top: 16px; border-top: 1px solid var(--kastenrand); font-size: 17px; }
+.wert.art-achtung { color: var(--achtung); font-weight: 600; } .wert.art-ok { color: var(--gut); }
+.szene h3 { font-size: 23px; font-weight: 600; }
+.szene .antworten:empty { display: none; }
+.szene .nebenbei { display: flex; flex-wrap: wrap; gap: 8px; }
+.kasten.unterwegs { flex: none; }
+.einteilen { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; padding-top: 12px; border-top: 1px solid var(--kastenrand); }
+.einteilen .zeile .name { width: 128px; } .einteilen .zeile .wert { height: 40px; font-size: 16px; } .einteilen .pfeil { width: 44px; height: 40px; }
+.bericht .relief { margin: 0; }

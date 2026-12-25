@@ -694,5 +694,21 @@
   "2": {"person": "dich", "text": "You are out. Somebody asks what your name is, and you have to think."},
   "3": {"person": "er", "text": "They lift {wen} in, and the door shuts. It is warm in there, and it smells of petrol."},
   "4": {"person": "er", "text": "{wen} is in good hands, and holds on to one of them."}
+ },
+ "abenteuer.holt_hilfe": {
+  "1": {"person": "du", "text": "You take a bottle and half the bread and walk towards the nearest village. Looking back does not help, so you do it only twice."},
+  "2": {"person": "du", "text": "Somebody has to fetch people, and everybody is looking at your boots."},
+  "3": {"person": "du", "text": "You go for help with a light pack and long steps. It is strange how fast you are when it is not about you."},
+  "4": {"person": "du", "text": "You tell them you will be back before they miss you. Then you walk, and you practise what to say at the first door."},
+  "5": {"person": "er", "text": "{wer} sets off for the nearest village alone. The rest of you put up the tent and learn how to wait."},
+  "6": {"person": "er", "text": "Somebody has to fetch people. {wer} is already tying both boots."},
+  "7": {"person": "er", "text": "{wer} goes for help with a light pack and long steps. You count the days on your fingers."},
+  "8": {"person": "er", "text": "{wer} nods, takes a bottle and walks off towards the village. You watch until there is nothing left to watch."}
+ },
+ "abenteuer.hilfe_aus_dorf": {
+  "1": "People from the village come with poles, blankets and a pot of soup. They have done this before. You have not.",
+  "2": "Eight people and a stretcher made of two saplings. By evening you are in a room with a door. That was the trip.",
+  "3": "They arrive talking and leave talking, and in between they pick up what you could not carry.",
+  "4": "The whole village seems to have come. Nobody asks for money. Everybody asks what you were doing out here."
  }
 }

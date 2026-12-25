@@ -2,6 +2,339 @@
  "stand": "24.12.2026, FIX-5c",
  "regel": "Kurze englische Namen von Orten und Routen für die Texte am Berg (Entscheidung zu Frage 1 in BERICHT_S5T.md). Gilt, bis die Karte selbst einen englischen Namen hat. Wer hier fehlt, heißt wie in der Karte, ohne das, was in Klammern steht",
  "karten": {
+  "abenteuer_alaska_yukon": {
+   "orte": {
+    "Von Alaska in den Yukon": "From Alaska to the Yukon",
+    "Pazifikküste südlich des Malaspina": "Pacific coast south of the Malaspina",
+    "Rand des Malaspina-Gletschers": "Edge of the Malaspina Glacier",
+    "Unterer Seward-Gletscher": "Lower Seward Glacier",
+    "Oberer Seward-Gletscher": "Upper Seward Glacier",
+    "Anstieg zur Wasserscheide": "Climb to the divide",
+    "Oberer Kaskawulsh": "Upper Kaskawulsh",
+    "Zunge des Kaskawulsh": "Toe of the Kaskawulsh",
+    "Südende des Kluane Lake": "South end of Kluane Lake",
+    "Von der Küste zum Gletscherrand": "From the coast to the ice",
+    "Aufstieg am Seward": "Up the Seward",
+    "Oberer Seward": "Upper Seward",
+    "Querung an der Wasserscheide": "Across the divide",
+    "Zum Kaskawulsh": "To the Kaskawulsh",
+    "Kaskawulsh hinunter": "Down the Kaskawulsh",
+    "Slims-Tal zum Kluane Lake": "Slims valley to Kluane Lake",
+    "Hochlager Glacier Divide": "Glacier Divide high camp",
+    "Hochlager Kaskawulsh-Gletscher": "Kaskawulsh Glacier high camp"
+   },
+   "routen": {}
+  },
+  "abenteuer_amazonas_fuss": {
+   "orte": {
+    "Zu Fuß am Amazonas entlang": "On foot along the Amazon",
+    "San Francisco am Apurímac": "San Francisco on the Apurímac",
+    "Gegend von Iquitos": "Near Iquitos",
+    "Atlantikküste bei Marudá": "Atlantic coast at Marudá",
+    "Bergwald am Fuß der Anden": "Forest at the foot of the Andes",
+    "Ucayali-Tiefland": "Ucayali lowlands",
+    "Oberes Amazonasbecken": "Upper Amazon basin",
+    "Mittellauf bis Manaus": "Middle Amazon to Manaus",
+    "Unterlauf bis zum Meer": "Lower Amazon to the sea"
+   },
+   "routen": {}
+  },
+  "abenteuer_antarktis_quer": {
+   "orte": {
+    "Durch die Antarktis von Küste zu Küste": "Across Antarctica from coast to coast",
+    "Südpol": "South Pole",
+    "Plateau-Depot über dem Skelton-Gletscher": "Plateau Depot above the Skelton Glacier",
+    "Schelfeis und Anstieg nach South Ice": "Ice shelf and up to South Ice",
+    "Anstieg zum Pol": "Up to the Pole",
+    "Polarplateau nach Norden": "North across the plateau",
+    "Abstieg über den Skelton-Gletscher": "Down the Skelton Glacier",
+    "Ross-Schelfeis bis Scott Base": "Ross Ice Shelf to Scott Base",
+    "Amundsen-Scott Südpolstation": "Amundsen-Scott South Pole Station"
+   },
+   "routen": {}
+  },
+  "abenteuer_gobi": {
+   "orte": {
+    "Längs durch die Gobi": "The length of the Gobi",
+    "Mandach": "Mandakh",
+    "Gurwantes": "Gurvantes",
+    "Echiin Gol": "Ekhiin Gol",
+    "Schinedschinst": "Shinejinst",
+    "Stadt Altai": "Altai town",
+    "Bulgan im Westen": "Bulgan in the west",
+    "Ostgobi": "Eastern Gobi",
+    "Südgobi mit Dünen und Bergen": "Southern Gobi, dunes and hills",
+    "Steinwüste nach Westen": "Stony desert to the west",
+    "Am Altai entlang": "Along the Altai"
+   },
+   "routen": {}
+  },
+  "abenteuer_grand_canyon": {
+   "orte": {
+    "Durch den Grand Canyon und zurück": "Across the Grand Canyon and back",
+    "Cottonwood Campground, Rückweg": "Cottonwood Campground, way back",
+    "Phantom Ranch, Rückweg": "Phantom Ranch, way back",
+    "South Kaibab Trailhead, Ziel": "South Kaibab Trailhead, finish",
+    "South Kaibab hinunter": "Down the South Kaibab",
+    "Durch die Schlucht nach Norden": "North through the canyon",
+    "North Kaibab hinauf": "Up the North Kaibab",
+    "North Kaibab hinunter": "Down the North Kaibab",
+    "Zurück zur Phantom Ranch": "Back to Phantom Ranch",
+    "South Kaibab hinauf": "Up the South Kaibab"
+   },
+   "routen": {}
+  },
+  "abenteuer_groenland_laengs": {
+   "orte": {
+    "Längs durch Grönland": "The length of Greenland",
+    "Südrand bei Narsarsuaq": "Southern edge near Narsarsuaq",
+    "Südliches Inlandeis": "Southern ice sheet",
+    "Höhe von DYE-2": "Level with DYE-2",
+    "Zentrales Inlandeis West": "Central ice sheet, west",
+    "Scheitel bei Summit": "High point near Summit",
+    "Nördliches Zentralplateau": "North central plateau",
+    "Nordwestliches Inlandeis": "Northwestern ice sheet",
+    "Humboldtgletscher, Nordrand": "Humboldt Glacier, northern edge",
+    "Aufstieg vom Südrand": "Up from the southern edge",
+    "Weg zum Scheitel": "To the high point",
+    "Nördliches Hochplateau": "Northern high plateau",
+    "Abstieg nach Nordwesten": "Down to the northwest",
+    "Humboldtgletscher": "Humboldt Glacier"
+   },
+   "routen": {}
+  },
+  "abenteuer_groenland_quer": {
+   "orte": {
+    "Quer durch Grönland": "Across Greenland",
+    "Umivik, Ostküste": "Umivik, east coast",
+    "Randeis oberhalb Umivik": "Ice edge above Umivik",
+    "Aufstieg zum Plateau": "Up to the plateau",
+    "Scheitel des Inlandeises": "High point of the ice sheet",
+    "Westliches Plateau": "Western plateau",
+    "Westlicher Eisrand": "Western edge of the ice",
+    "Austmannadalen, Fjordende Ameralik": "Austmannadalen, head of Ameralik",
+    "Eisbruch der Ostküste": "Icefall of the east coast",
+    "Hochplateau mit Scheitel": "High plateau",
+    "Abstieg nach Westen": "Down to the west",
+    "Fjord nach Nuuk mit dem Boot": "By boat down the fjord to Nuuk"
+   },
+   "routen": {}
+  },
+  "abenteuer_jostedalsbreen": {
+   "orte": {
+    "Über den Jostedalsbreen": "Across the Jostedalsbreen",
+    "Erdal bei Stryn": "Erdal near Stryn",
+    "Rand des Gletschers im Norden": "Northern edge of the glacier",
+    "Plateau westlich der Lodalskåpa": "Plateau west of Lodalskåpa",
+    "Plateau am Høgste Breakulen": "Plateau at Høgste Breakulen",
+    "Mittleres Südplateau": "Middle of the southern plateau",
+    "Flatbreen und Flatbrehytta": "Flatbreen and Flatbrehytta",
+    "Aufstieg aus Erdal": "Up from Erdal",
+    "Nördliches Plateau": "Northern plateau",
+    "Südliches Plateau": "Southern plateau",
+    "Abstieg über Flatbreen": "Down the Flatbreen",
+    "Von der Hütte nach Fjærland": "From the hut to Fjærland"
+   },
+   "routen": {}
+  },
+  "abenteuer_neuseeland": {
+   "orte": {
+    "Durch die Neuseeländischen Alpen": "Along the Southern Alps",
+    "Godley-Tal bei Aoraki Mount Cook": "Godley Valley near Aoraki Mount Cook",
+    "Oberes Rakaia-Gebiet": "Upper Rakaia",
+    "Südliche Alpen bis Haast": "Southern Alps to Haast",
+    "Haast bis Godley-Tal": "Haast to the Godley Valley",
+    "Godley bis Rakaia": "Godley to Rakaia",
+    "Rakaia bis Arthur's Pass": "Rakaia to Arthur's Pass",
+    "Arthur's Pass bis Nelson Lakes": "Arthur's Pass to Nelson Lakes"
+   },
+   "routen": {}
+  },
+  "abenteuer_nordpol": {
+   "orte": {
+    "Auf Skiern zum Nordpol": "On skis to the North Pole",
+    "Ende des Schelfeises": "Edge of the ice shelf",
+    "Zone der Presseisrücken": "Pressure ridges",
+    "Mittleres Packeis": "Middle of the pack ice",
+    "Nördliches Packeis": "Northern pack ice",
+    "Geografischer Nordpol": "North Pole",
+    "Schelfeis bis zur Küstenrinne": "Ice shelf to the shore lead",
+    "Presseisrücken vor der Küste": "Pressure ridges off the coast"
+   },
+   "routen": {}
+  },
+  "abenteuer_patagonien_nord": {
+   "orte": {
+    "Über das Nördliche Eisfeld in Patagonien": "Across the Northern Icefield in Patagonia",
+    "Laguna San Rafael, Gletscherfront": "Laguna San Rafael, glacier front",
+    "Rand des Plateaus am Glaciar San Rafael": "Edge of the plateau above Glaciar San Rafael",
+    "Plateau südwestlich des San Valentín": "Plateau southwest of San Valentín",
+    "Plateau Mitte": "Middle of the plateau",
+    "Plateau westlich des Cerro Arenales": "Plateau west of Cerro Arenales",
+    "Oberer Glaciar Steffen": "Upper Glaciar Steffen",
+    "Front Glaciar Steffen": "Front of Glaciar Steffen",
+    "Aufstieg über den Glaciar San Rafael": "Up Glaciar San Rafael",
+    "Plateau unter dem San Valentín": "Plateau below San Valentín",
+    "Nördliches Plateau": "Northern plateau",
+    "Plateau zum Cerro Arenales": "Plateau to Cerro Arenales",
+    "Abstieg zum oberen Steffen": "Down to the upper Steffen",
+    "Glaciar Steffen bis zur Front": "Glaciar Steffen to its front"
+   },
+   "routen": {}
+  },
+  "abenteuer_patagonien_sued": {
+   "orte": {
+    "Über das Südliche Eisfeld in Patagonien": "Across the Southern Icefield in Patagonia",
+    "Strand im Fiordo Calvo, Lager 1": "Beach in Fiordo Calvo, Camp 1",
+    "Lager 2 am unteren Calvo-Gletscher": "Camp 2 on the lower Calvo Glacier",
+    "Depotlager auf 2400 Fuß, frei von Eistürmen": "Depot camp clear of the seracs",
+    "Lager 5 im Firn": "Camp 5 in the firn",
+    "Lager 6": "Camp 6",
+    "Lager 7, ab etwa 5000 Fuß harter Schnee": "Camp 7 on hard snow",
+    "Calvo-Pass bei Lager 10, Wasserscheide und Grenze Chile/Argentinien": "Calvo Pass at Camp 10",
+    "Querung des Südarms des Bismarck-Gletschers (Perito Moreno)": "South arm of the Bismarck Glacier",
+    "Lager 11 auf Fels am Gletscherrand": "Camp 11 on rock beside the glacier",
+    "Ufer Brazo Rico an der Gletscherfront": "Shore of Brazo Rico",
+    "Eisfall des Calvo-Gletschers": "Calvo Glacier icefall",
+    "Firnbecken bis zum harten Schnee": "Firn basin to the hard snow",
+    "Oberes Eisfeld bis zum Calvo-Pass": "Upper icefield to Calvo Pass",
+    "Höherer Arm des Bismarck-Gletschers bis Lager 11": "Higher arm of the Bismarck Glacier to Camp 11",
+    "Gletscherrand am Bismarck-Gletscher": "Edge of the Bismarck Glacier",
+    "Moräne und Südbuchenwald bis zum See": "Moraine and beech forest to the lake"
+   },
+   "routen": {}
+  },
+  "abenteuer_patagonien_sued_laengs": {
+   "orte": {
+    "Längs über das Südliche Eisfeld in Patagonien": "The length of the Southern Icefield in Patagonia",
+    "Front Glaciar Jorge Montt": "Front of Glaciar Jorge Montt",
+    "Aufstieg auf den Nordteil": "Up to the northern part",
+    "Unterer Nordteil": "Lower northern part",
+    "Ende der Spaltenzone": "End of the crevasses",
+    "Nordrand Falla Reichert": "Falla Reichert, northern edge",
+    "Südrand Falla Reichert, Kartenlage unsicher": "Falla Reichert, southern edge",
+    "Depotbereich südlich der Falla": "Depot south of the Falla",
+    "Zentralplateau": "Central plateau",
+    "Südplateau": "Southern plateau",
+    "Unterer Glaciar Balmaceda": "Lower Glaciar Balmaceda",
+    "Ufer Seno de la Última Esperanza": "Shore of Seno Última Esperanza",
+    "Einstieg Glaciar Jorge Montt": "Onto Glaciar Jorge Montt",
+    "Unterer Nordteil des Eisfelds": "Lower north of the icefield",
+    "Zerrissenes Eis mit Spaltensuche": "Broken ice, looking for a way",
+    "Anmarsch zur Falla Reichert": "Up to the Falla Reichert",
+    "Querung der Falla Reichert": "Across the Falla Reichert",
+    "Depot und Weg nach Süden": "Depot and on to the south",
+    "Ausstieg über Glaciar Balmaceda": "Down Glaciar Balmaceda",
+    "Gletscherrand bis zum Fjord": "From the ice to the fjord"
+   },
+   "routen": {}
+  },
+  "abenteuer_sahara_nord_sued": {
+   "orte": {
+    "Durch die Sahara von Nord nach Süd": "Across the Sahara from north to south",
+    "Nördliche Steinwüste": "Northern stony desert",
+    "Plateau Tademaït": "Tademaït Plateau",
+    "Schluchten von Arak": "Arak gorges",
+    "Ahaggar-Bergland": "Ahaggar highlands",
+    "Sandebenen nach Süden": "Sand plains to the south",
+    "Übergang in den Niger": "Into Niger",
+    "Fort in Tamanrasset (Charles de Foucauld)": "Fort at Tamanrasset"
+   },
+   "routen": {}
+  },
+  "abenteuer_sahara_west_ost": {
+   "orte": {
+    "Durch die Sahara von West nach Ost": "Across the Sahara from west to east",
+    "Nguigmi am Tschadsee": "Nguigmi on Lake Chad",
+    "Nil bei Dongola": "The Nile at Dongola",
+    "Atlantik bis Adrar": "Atlantic to the Adrar",
+    "Mauretanien nach Osten": "East through Mauritania",
+    "Mali bis Aïr": "Mali to the Aïr",
+    "Niger bis Tschadsee": "Niger to Lake Chad",
+    "Tschad": "Chad",
+    "Sudan bis zum Nil": "Sudan to the Nile",
+    "Am Nil nach Norden": "North along the Nile"
+   },
+   "routen": {}
+  },
+  "abenteuer_suedgeorgien": {
+   "orte": {
+    "Auf Shackletons Weg über Südgeorgien": "Shackleton's way across South Georgia",
+    "Shackleton Gap und Aufstieg": "Shackleton Gap",
+    "Trident-Grat": "Trident Ridge",
+    "Crean-Gletscher": "Crean Glacier",
+    "Fortuna-Gletscher": "Fortuna Glacier",
+    "Walfangstation Stromness": "Stromness whaling station",
+    "King Haakon Bay zum Gap": "King Haakon Bay to the Gap",
+    "Aufstieg zum Trident-Grat": "Up to the Trident Ridge",
+    "Abstieg auf den Crean-Gletscher": "Down to the Crean Glacier",
+    "Crean- und Fortuna-Gletscher": "Crean and Fortuna glaciers",
+    "Abstieg zur Fortuna Bay": "Down to Fortuna Bay",
+    "Übergang nach Stromness": "Over to Stromness",
+    "Walfangstation Stromness (heute verfallen)": "Stromness whaling station"
+   },
+   "routen": {}
+  },
+  "abenteuer_suedpol": {
+   "orte": {
+    "Auf Skiern zum Südpol": "On skis to the South Pole",
+    "Aufstieg bei den Wilson-Nunatakern": "Up past the Wilson Nunataks",
+    "Messpunkt 80,6 Grad Süd": "80.6 degrees south",
+    "Messpunkt 81,6 Grad Süd": "81.6 degrees south",
+    "Erster Nachschub bei 83 Grad": "First supplies at 83 degrees",
+    "Dritter Nachschub bei 87 Grad": "Third supplies at 87 degrees",
+    "Letzter Breitengrad (89 Grad)": "The last degree",
+    "Geografischer Südpol": "South Pole",
+    "Aufstieg vom Schelfeis durch die Spaltenzone": "Up from the ice shelf through the crevasses",
+    "Offene Schneefläche": "Open snow",
+    "Erste höhere Windrippen": "First high sastrugi",
+    "Weg zum Thiel Corner": "To Thiel Corner",
+    "Anstieg auf das Polarplateau": "Up to the polar plateau",
+    "Hohes Plateau mit bis zu 1 m hohen Sastrugi": "High plateau with big sastrugi",
+    "Letzter Breitengrad zur Station": "The last degree to the station",
+    "Amundsen-Scott-Station am Südpol": "Amundsen-Scott South Pole Station"
+   },
+   "routen": {}
+  },
+  "abenteuer_taklamakan": {
+   "orte": {
+    "Durch die Taklamakan": "Across the Taklamakan",
+    "Merket, Westrand": "Merket, western edge",
+    "Mazar Tagh am Hotan-Fluss": "Mazar Tagh on the Hotan River",
+    "Tal des Keriya-Flusses": "Keriya River valley",
+    "Mitte der Wüste bei Tazhong": "Middle of the desert near Tazhong",
+    "Östliches Dünenmeer": "Eastern sea of dunes",
+    "Luobuzhuang, Ostrand": "Luobuzhuang, eastern edge",
+    "Westlicher Dünengürtel": "Western dunes",
+    "Zwischen Hotan und Keriya": "Between the Hotan and the Keriya",
+    "Zentrales Dünenmeer": "Central sea of dunes",
+    "Östlicher Teil": "Eastern part"
+   },
+   "routen": {}
+  },
+  "abenteuer_tenere": {
+   "orte": {
+    "Durch die Ténéré": "Across the Ténéré",
+    "Arbre du Ténéré": "Tree of Ténéré",
+    "Vom Aïr in die Ebene": "From the Aïr to the plain",
+    "Offene Sandebene": "Open sand plain",
+    "Dünenkorridore nach Bilma": "Dune corridors to Bilma",
+    "Brunnen am Arbre du Ténéré": "Well at the Tree of Ténéré"
+   },
+   "routen": {}
+  },
+  "abenteuer_thar": {
+   "orte": {
+    "Durch die Thar": "Across the Thar",
+    "Grenze bei Munabao": "Border at Munabao",
+    "Umarkot (Thar, Pakistan)": "Umarkot",
+    "Steppe bis Barmer": "Steppe to Barmer",
+    "Dünen an der Grenze": "Dunes along the border",
+    "Sindh-Thar": "Sindh Thar",
+    "Bewässertes Land bis Mirpur Khas": "Irrigated land to Mirpur Khas"
+   },
+   "routen": {}
+  },
   "massiv_09_yosemite": {
    "orte": {
     "Fuß der Nose": "the foot of the Nose",

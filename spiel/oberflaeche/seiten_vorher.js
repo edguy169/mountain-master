@@ -11,7 +11,7 @@
     return liste.map(function (z) { return B.zeile(z, function (id, r) { Bruecke.senden(seite, 'zeile_aendern', { zeile: id, richtung: r }); }, oeffnet === z.id ? s(seite, z.id === 'gebiet' ? 'gegend' : z.id) : null); });
   }
   function texte(schluessel) { return schluessel.map(function (k) { return t(k); }); }
-  function tourkopf(seite, nr) { return B.kopf(t('seite.alle_tour_titel'), texte(['seite.alle_tour_1', 'seite.alle_tour_2', 'seite.alle_tour_3']), nr, s(seite, 'menue')); }
+  function tourkopf(seite, nr, abenteuer) { return B.kopf(t(abenteuer ? 'seite.alle_abenteuer_titel' : 'seite.alle_tour_titel'), texte(['seite.alle_tour_1', 'seite.alle_tour_2', 'seite.alle_tour_3']), nr, s(seite, 'menue')); }
   function kreuz(seite) { return h('button', '.kreuz', { bei: s(seite, 'schliessen'), beschriftung: t('seite.alle_schliessen') }, B.zeichen('kreuz', 22)); }
 
   B.seiten.start = function (d) {
@@ -31,12 +31,12 @@
 
   B.seiten.ziel = function (d) {
     return [
-      tourkopf('ziel', 0),
+      tourkopf('ziel', 0, d.abenteuer),
       h('main', '.haupt-links.ziel', null, [
-        B.papier('', [B.bergbild(d.bild, d.titel, d.profil), h('div', '.unterschrift', null, [h('h2', '', null, d.titel), h('span', '', null, d.zeit)]), d.karte ? h('button', '.tinte.in3d', { bei: s('ziel', 'in_3d'), merk: 'in_3d' }, t('seite.alle_in_3d')) : null]),
+        B.papier('', [d.abenteuer ? B.relief(d.relief) : B.bergbild(d.bild, d.titel, d.profil), h('div', d.abenteuer ? '.unterschrift.abenteuer' : '.unterschrift', null, [h('h2', '', null, d.titel), h('span', '', null, d.zeit)]), d.karte ? h('button', '.tinte.in3d', { bei: s('ziel', 'in_3d'), merk: 'in_3d' }, t('seite.alle_in_3d')) : null]),
         h('section', '.rechts-spalte', null, [
           h('div', '.kasten', null, zeilen('ziel', d.zeilen, 'gebiet')),
-          B.fuss(B.gross(t('seite.ziel_wuerfeln'), s('ziel', 'wuerfeln'), '', 'wuerfel'),
+          B.fuss(B.gross(t(d.abenteuer ? 'seite.ziel_abenteuer_wuerfeln' : 'seite.ziel_wuerfeln'), s('ziel', 'wuerfeln'), '', 'wuerfel'),
             [B.gross(t('allgemein.zurueck'), s('ziel', 'zurueck')), B.gross(t('seite.alle_weiter'), s('ziel', 'weiter'), 'haupt')])
         ])
       ])
@@ -48,7 +48,7 @@
 
   // ---- Alle Gegenden: links die Teile der Welt, rechts was es dort gibt. Wer oben etwas eintippt, sucht in allen ----
   B.seiten.gegend = function (d) {
-    var offen = d.region, liste = h('div', '.gegenden'), links = h('div', '.regionen'), suche = h('input', '', { type: 'text', maxlength: 40, spellcheck: 'false', placeholder: t('seite.gegend_suche'), 'aria-label': t('seite.gegend_suche'), merk: 'suche' });
+    var offen = d.region, liste = h('div', '.gegenden'), links = h('div', '.regionen'), suche = h('input', '', { type: 'text', maxlength: 40, spellcheck: 'false', placeholder: d.suche, 'aria-label': d.suche, merk: 'suche' });
     function nimm(g, b) { return s('gegend', 'nehmen', { gegend: g.id, berg: b ? b.id : '' }); }
     function knopf(g, b) { return h('button', g.id === d.gewaehlt && !b ? '.gegend.gewaehlt' : '.gegend', { bei: nimm(g, b), merk: b ? 'berg_' + b.id : g.id }, [h('span', '', null, !b ? g.name : g.name.indexOf(b.name) >= 0 ? b.name : b.name + ' (' + g.name + ')'), g.ab ? h('span', '.ab', null, g.ab) : null]); }
     function genau(k, roh) { return k.textContent.toLowerCase().indexOf(roh) >= 0; }      // wer den Mönch mit ö sucht, findet ihn vor dem Mont Blanc
@@ -66,7 +66,7 @@
     d.gegenden.sort(function (a, b) { return glatt(a.name) < glatt(b.name) ? -1 : 1; });
     male();
     return h('section', '.papier.dialog.weltliste', { role: 'dialog' }, h('div', '.blatt', null, [
-      h('div', '.fragekopf', null, [h('h2', '', null, t('seite.gegend_titel')), suche, h('button', '.kreuz.dunkel', { bei: s('gegend', 'schliessen'), beschriftung: t('seite.alle_schliessen') }, B.zeichen('kreuz', 20))]),
+      h('div', '.fragekopf', null, [h('h2', '', null, d.titel), suche, h('button', '.kreuz.dunkel', { bei: s('gegend', 'schliessen'), beschriftung: t('seite.alle_schliessen') }, B.zeichen('kreuz', 20))]),
       h('div', '.welt', null, [links, liste])
     ]));
   };
@@ -100,7 +100,7 @@
       ])
     ]);
     return [
-      tourkopf('team', 1),
+      tourkopf('team', 1, d.abenteuer),
       h('main', '.haupt-ganz', null, [
         d.teams.length ? h('div', '.reiter', null, d.teams.map(function (n, i) { return h('button', '', { bei: s('team', 'team_zeigen', { team: i }), an: i === d.gezeigt, merk: 'team' + i }, n); })) : null,
         h('div', '.spalten', { id: 'spalten' }, [
@@ -108,7 +108,7 @@
           d.leute.map(mitglied),
           dazu
         ]),
-        B.fuss([B.gross(t('seite.team_wuerfeln'), s('team', 'team_wuerfeln'), '', 'wuerfel'), B.gross(t('seite.team_anderes'), s('team', 'team_dazu'), '', 'plus')],
+        B.fuss([B.gross(t('seite.team_wuerfeln'), s('team', 'team_wuerfeln'), '', 'wuerfel'), d.abenteuer ? null : B.gross(t('seite.team_anderes'), s('team', 'team_dazu'), '', 'plus')],
           [d.grund ? h('span', '.grund', null, d.grund) : null, B.gross(t('allgemein.zurueck'), s('team', 'zurueck')), B.gross(t('seite.alle_weiter'), s('team', 'weiter'), d.kann_weiter ? 'haupt' : 'aus')])
       ])
     ];

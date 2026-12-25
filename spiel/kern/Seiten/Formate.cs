@@ -38,6 +38,12 @@ public sealed class Formate
     /// <summary>Höhe oder Strecke, gerechnet wird immer in Metern.</summary>
     public string Meter(double meter) => Fuss ? T("seite.fmt_fuss", ("zahl", Zahl(meter / 0.3048))) : T("seite.fmt_meter", ("zahl", Zahl(meter)));
 
+    /// <summary>Kilometer oder Meilen, nur die Zahl.</summary>
+    public double Km(double km) => Fuss ? km / 1.609344 : km;
+    public string Strecke(double km) => T(Fuss ? "seite.fmt_meilen" : "seite.fmt_km", ("zahl", Zahl(Km(km), km < 10 ? 1 : 0)));
+    /// <summary>12 July 1964</summary>
+    public string TagMonatJahr(DateOnly t) => T("seite.fmt_tag_monat_jahr", ("tag", t.Day), ("monat", Monat(t.Month)), ("jahr", t.Year));
+
     public string Temperatur(double celsius) => Fuss ? T("seite.fmt_fahrenheit", ("zahl", Zahl(celsius * 1.8 + 32))) : T("seite.fmt_celsius", ("zahl", Zahl(celsius)));
 
     /// <summary>Nur Zahl und Gradzeichen, für die schmale Vorhersage.</summary>

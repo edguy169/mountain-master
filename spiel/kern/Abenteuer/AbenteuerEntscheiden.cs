@@ -14,6 +14,8 @@ public sealed partial class Abenteuer
     /// <param name="antwort">Er hat auf die offene Frage geantwortet.</param>
     private Abenteuertat? Entscheide(Abenteuergruppe g, Abenteuertat? wunsch, bool antwort)
     {
+        // Wer wieder gehen kann, wartet nicht auf die Leute aus dem Dorf
+        if (g.AusDemDorf && g.Lebende.All(KannGehen)) { g.AusDemDorf = false; g.HilfeAb = null; (g.NeuEntscheiden, g.Anlass) = (true, Lagenart.Koerper); }
         if (g.HilfeAb is not null) return Abenteuertat.Warten; if (g.InSpalte.Count > 0) { if (g.InSpalte.Keys.Any(n => g.Von(n).Lebt)) RufeHilfe(g, g.InSpalte.Keys.First(), true); return Abenteuertat.Warten; }
         if (WartetAufHirten(g)) return Abenteuertat.Warten;
         if (Not(g, wunsch, antwort) is not var (offen, tat)) return null; if (offen) return tat;
@@ -98,7 +100,7 @@ public sealed partial class Abenteuer
         int sp = leute.FindIndex(l => l.Spieler), wahl = wunsch is { } wu ? taten.FindIndex(t => t == wu || wu == Abenteuertat.Weiter && t == Abenteuertat.Aussitzen) : -1; if (wahl < 0 && g.GibtAuf && wunsch == Abenteuertat.Weiter) wahl = 0;
         if (sp >= 0 && g.NeuEntscheiden && wahl < 0)
         {
-            var rat = U.E.Will(ps[sp], ms[sp], grenzen[sp], ps, g.GibtAuf); Frage = new Abenteuerfrage(g.Nr, g.Anlass, Schlimmster(g), taten.Select((t, i) => new Abenteuerwahl(t, U.E.Gefahr(ps[sp], ms[sp][i], ps), tage[i])).ToArray(), rat.Nr); return null;
+            var rat = U.E.Will(ps[sp], ms[sp], grenzen[sp], ps, g.GibtAuf); Frage = new Abenteuerfrage(g.Nr, g.Anlass, Schlimmster(g), taten.Select((t, i) => { double ge = U.E.Gefahr(ps[sp], ms[sp][i], ps); return new Abenteuerwahl(t, ge, tage[i]) { Meinung = Entscheidungstexte.Meinung(U.E, ps[sp], ms[sp][i], ge, grenzen[sp]) }; }).ToArray(), rat.Nr); return null;
         }
         var anlass = g.Anlass; g.NeuEntscheiden = false; g.GefragtAm = TagNr; if (wahl < 0 && sp >= 0) return plan; if (wahl >= 0 && taten[wahl] == Abenteuertat.Allein) { Trenne(g, new[] { leute[sp] }, true); return Plan(g); }
         if (wahl < normal && sp < 0) ms = Sicht(normal); int zurueckNr = taten.IndexOf(Abenteuertat.Umkehren); if (zurueckNr < 0) return hilfe && aus.Rueckweg < 1 && RufeHilfe(g, g.Leiter, false) ? Abenteuertat.Warten : plan;

@@ -37,6 +37,9 @@ public sealed class Entwurfstand
 /// <summary>Alles, was man vor der Tour gewählt hat. Steht so im Spielstand.</summary>
 public sealed class Zustand
 {
+    /// <summary>klettern oder abenteuer (S8.2).</summary>
+    public string Art { get; set; } = "klettern";
+    public Abenteuerauswahl? Abenteuer { get; set; }
     /// <summary>Ordner der Karte, Kennung des Bergs und der Route.</summary>
     public string Gebiet { get; set; } = ""; public string Berg { get; set; } = ""; public string Route { get; set; } = "";
     public int Jahr { get; set; } = 1963; public int Monat { get; set; } = 6;
@@ -56,6 +59,8 @@ public sealed class Zustand
     public Dictionary<int, int> Woher { get; set; } = new();
     public Entwurfstand? Neu { get; set; }
     public int Profil { get; set; }
+    /// <summary>Die Leute haben schon eine Tour hinter sich und bleiben, auch wenn sie einmal gewürfelt waren.</summary>
+    public bool Bewaehrt { get; set; }
     /// <summary>Je Person ein Rucksack, zuletzt was am Ausgangspunkt bleibt. Null, solange noch keiner gepackt hat.</summary>
     public List<List<Packstueck>>? Packliste { get; set; }
     /// <summary>Wofür gepackt ist. Ändert sich etwas davon, packt die Figur neu.</summary>
@@ -75,6 +80,8 @@ public sealed class Tourstand
     /// <summary>Die Szenen laufen. Vorher und dazwischen sind sie am Ausgangspunkt oder in einem Lager.</summary>
     public bool Unterwegs { get; set; }
     public bool Expedition { get; set; }
+    /// <summary>Null, wenn geklettert wird.</summary>
+    public Abenteuerstandseite? Abenteuer { get; set; }
     /// <summary>Gerade läuft nur eine Erkundung, die eigentliche Tour kommt danach.</summary>
     public bool Erkundet { get; set; }
     /// <summary>Die Nummer der eigenen Figur auf dieser Tour.</summary>

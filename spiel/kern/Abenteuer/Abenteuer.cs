@@ -37,6 +37,10 @@ public sealed partial class Abenteuer
     public Action<Rettungseinsatz>? Bezahlt { get; set; }
     /// <summary>Nach jedem Tag, etwa um zu speichern.</summary>
     public Action? TagVorbei { get; set; }
+    /// <summary>Was der Spieler ein für alle Mal zum Wasser im Weg gesagt hat.</summary>
+    public Wasserwahl Wasserwahl { get; set; }
+    /// <summary>Ziehen sie auf Schnee und Eis einen Schlitten, oder tragen sie alles?</summary>
+    public bool Schlitten { get; set; } = true;
     private int _dran;
 
     public Abenteuer(Abenteuerkarte karte, Abenteuerumfeld umfeld, Abenteuerwetter wetter, Rettungsdienst dienst, DateOnly beginn, bool neuland, Zufall wurf, Beziehungen? beziehungen = null)
@@ -61,7 +65,7 @@ public sealed partial class Abenteuer
     // ---- Last (P66, P344) -----------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Was jemand hier voll beladen mitnimmt. Auf Schnee und Eis zieht er dreimal so viel auf dem Schlitten.</summary>
-    public double KannTragen(Mitglied m, Abschnitt a, double hoehe) { bool eis = _boden[a.Nr].Eis; return U.Bw.KannTragen(m.Koerper.Koennen(Faehigkeit.Kraft), hoehe, eis ? Bewegungsregeln.Lastgelaende.Schnee : Bewegungsregeln.Lastgelaende.Weg) * (eis ? U.R.SchlittenMal : 1); }
+    public double KannTragen(Mitglied m, Abschnitt a, double hoehe) { bool eis = _boden[a.Nr].Eis; return U.Bw.KannTragen(m.Koerper.Koennen(Faehigkeit.Kraft), hoehe, eis ? Bewegungsregeln.Lastgelaende.Schnee : Bewegungsregeln.Lastgelaende.Weg) * (eis && Schlitten ? U.R.SchlittenMal : 1); }
     /// <summary>Zelte, Schlafsäcke, Seile und Funk.</summary>
     public double GepaeckKg(Abenteuergruppe g) { int n = g.Lebende.Count(); return n * (U.Lager.SchlafplatzKg + _schlafsackKg) + (_seil ? (n + 1) / 2 * _seilKg : 0) + (g.Funk ? U.FunkKg(Beginn.Year) : 0); }
     /// <summary>Was die Leute selbst schleppen, ohne das, was die Kamele tragen.</summary>
@@ -161,6 +165,30 @@ public sealed partial class Abenteuer
 
     private DateTime Morgen => Heute.ToDateTime(new TimeOnly(7, 0)); private DateTime Abends => Heute.ToDateTime(new TimeOnly(18, 0));
     private void Melde(Abenteuergruppe g, string was, IReadOnlyList<int>? leute = null, IReadOnlyList<object>? werte = null, double uhr = 8) => Ereignisse.Add(Abenteuerereignis.Neu(was, Heute, uhr, g.Km, g.Nr, leute, werte));
+
+    /// <summary>Was sie einpacken würden, gerechnet vor der Tour (S8.2). Die Körper sind ausgeruht, gewürfelt wird nichts, und niemand geht los.</summary>
+    public Abenteuergruppe Packvorschlag(IReadOnlyList<Mitglied> leute, int leiter, IEnumerable<int> nachschub, int? kamele, double? rationen, bool funk)
+    {
+        var g = new Abenteuergruppe { Leiter = leiter, Funk = funk, Medizin = U.R.MedizinJePerson * leute.Count }; g.Leute.AddRange(leute); foreach (int nr in nachschub) g.Nachschub.Add(nr); if (Wueste) g.Kamele = kamele ?? KameleFuer(g); Packe(g); if (rationen is { } ra) g.Rationen = ra; return g;
+    }
+    /// <summary>Packt Essen für so viele Tage ein.</summary>
+    public void TeileEssenEin(Abenteuergruppe g, double tage) => g.Rationen = tage * g.Lebende.Count() / U.Lager.ReichtMal(Ueberleben(g));
+    /// <summary>So viele Tage sind es bis zum nächsten Essen, am Start also, wie weit das Eingepackte reichen muss.</summary>
+    public double BisZumEssen(Abenteuergruppe g) => TageBisEssen(g);
+    /// <summary>Der nächste Ort mit Essen auf ihrem Weg, sonst das Ende.</summary>
+    public double EssenBeiKm(Abenteuergruppe g) => NaechstesEssen(g);
+    public double WasserBeiKm(Abenteuergruppe g) => NaechsterBrunnen(g);
+    /// <summary>Wie voll sie auf dem schwersten Stück bis zum nächsten Essen beladen sind, 1 heißt voll. Mehr geht nur, indem sie das Stück mehrmals gehen.</summary>
+    public double Beladen(Abenteuergruppe g) { double nach = NaechstesEssen(g), a = 0; foreach (var x in Karte.Abschnitte) if (x.Bis > Math.Min(g.Km, nach) && x.Von < Math.Max(g.Km, nach)) a = Math.Max(a, Anteil(g, x, Karte.Hoehe((x.Von + x.Bis) / 2))); return a; }
+    /// <summary>So weit kommen sie heute etwa, wenn nichts dazwischenkommt.</summary>
+    public double Tagesziel(Abenteuergruppe g)
+    {
+        if (!Geher(g).Any()) return g.Km; double ziel = g.WasserBis ?? g.AufgebenBis ?? (g.Richtung > 0 ? Karte.LaengeKm : 0), km = g.Km, tag = 1; for (int i = 0; i < 50 && tag > 1e-6 && (ziel - km) * g.Richtung > 1e-6; i++)
+        {
+            var a = Karte.AbschnittBei(g.Richtung > 0 ? km : Math.Max(0, km - 1e-6)); double hoehe = Karte.Hoehe(km), an = Anteil(g, a, hoehe), jeTag = StundenAmTag(g, a, hoehe, an) / StundenJeKm(g, a, hoehe, g.Richtung, an), ende = g.Richtung > 0 ? Math.Min(ziel, a.Bis) : Math.Max(ziel, a.Von), weit = Math.Min(Math.Abs(ende - km), jeTag * tag); if (weit < 1e-6) weit = Math.Min(jeTag * tag, .01); km += g.Richtung * weit; tag -= weit / jeTag;
+        }
+        return Math.Clamp(km, 0, Karte.LaengeKm);
+    }
 
     // ---- Losgehen ---------------------------------------------------------------------------------------------------------------------------------------
 

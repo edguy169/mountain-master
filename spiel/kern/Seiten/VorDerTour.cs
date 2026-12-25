@@ -35,10 +35,12 @@ public sealed class ZielSeite : WerteSeite
         new Angabe("zeit", Typ.Text, "Monat und Jahr"),
         new Angabe("bild", Typ.Text, "Datei des Fotos in bild/, leer wenn es keins gibt"),
         new Angabe("profil", Typ.Liste, "Umriss der Route von der Seite für Berge ohne Foto, Punkte mit x und y von 0 bis 1"),
-        new Angabe("karte", Typ.Wahrheit, "ja, wenn es den Berg in 3D gibt"))
+        new Angabe("karte", Typ.Wahrheit, "ja, wenn es den Berg in 3D gibt"),
+        new Angabe("abenteuer", Typ.Wahrheit, "ja, wenn ein Abenteuer ohne Klettern gewählt ist"),
+        new Angabe("relief", Typ.Objekt, SeitenHilfe.ReliefText))
     {
         MitMenue();
-        Auswahl("in_3d", "See it in 3D (Antwort zeige)", _ => kern.Ansicht.Beginne(kern.Werte.GeplanteRoute));
+        Auswahl("in_3d", "See it in 3D (Antwort zeige)", _ => W.IstAbenteuer ? null : kern.Ansicht.Beginne(kern.Werte.GeplanteRoute));
         Auswahl("zeile_aendern", "Ein Pfeil an einer Zeile (Antwort werte)", d => { W.ZielAendern(Text(d, "zeile"), Zahl(d, "richtung")); return null; }, SeitenHilfe.ZeileAendern);
         Auswahl("gegend", "Klick auf den Namen der Gegend, öffnet die Liste aller Gegenden (Antwort zeige)", _ => Seitennamen.Gegend);
         Auswahl("wuerfeln", "Random climb (Antwort werte)", _ => { W.ZielWuerfeln(); return null; });
@@ -52,10 +54,12 @@ public sealed class ZielSeite : WerteSeite
 public sealed class GegendSeite : WerteSeite
 {
     public GegendSeite(Spielkern kern) : base(kern, Seitennamen.Gegend, "Alle Gegenden zur Auswahl, ein Blatt über Ort und Zeit. Das Suchfeld filtert nur die Anzeige",
+        new Angabe("titel", Typ.Text, "Überschrift"),
+        new Angabe("suche", Typ.Text, "Hinweis im Suchfeld"),
         new Angabe("gewaehlt", Typ.Text, "id der Gegend, die gerade gewählt ist"),
         new Angabe("region", Typ.Text, "Teil der Welt, der zuerst offen ist"),
         new Angabe("regionen", Typ.Liste, "Teile der Welt, je id und name"),
-        new Angabe("gegenden", Typ.Liste, "je Gegend id, name, region, ab (leer, sonst fertiger Text, ab wann man dort eine Route kennt) und berge (id und name)"))
+        new Angabe("gegenden", Typ.Liste, "je Gegend id, name, region, ab (leer, sonst fertiger Text, ab wann man dort eine Route kennt, bei Abenteuern dazu die Länge) und berge (id und name)"))
     {
         Auswahl("nehmen", "Eine Gegend oder ein Berg darin (Antwort zeige)", d => { W.GegendNehmen(Text(d, "gegend"), Text(d, "berg")); return Seitennamen.Ziel; }, new Angabe("gegend", Typ.Text, "id der Gegend"), new Angabe("berg", Typ.Text, "id des Bergs, leer für den ersten der Gegend"));
         Auswahl("schliessen", "Das Kreuz (Antwort zeige)", _ => Seitennamen.Ziel);
@@ -71,6 +75,7 @@ public sealed class TeamSeite : WerteSeite
         new Angabe("gezeigt", Typ.Zahl, "Nummer des gezeigten Teams, 0 ist das eigene"),
         new Angabe("ziel", Typ.Liste, "Nur bei weiteren Teams, wohin sie gehen. " + SeitenHilfe.ZeilenText),
         new Angabe("leute", Typ.Liste, "je Person nr, name, wer (Alter und Ort), woher (selbst erstellt, Vorlage oder gewürfelt), ich (ja oder nein), werte (Liste aus name und wert) und gesicht"),
+        new Angabe("abenteuer", Typ.Wahrheit, "ja vor einem Abenteuer, dann gibt es keine weiteren Teams"),
         new Angabe("vorlage", Typ.Text, "Name der gewählten Vorlage"),
         new Angabe("kann_weiter", Typ.Wahrheit, "nein, solange einem Team Leute fehlen"),
         new Angabe("grund", Typ.Text, "warum es nicht weitergeht, sonst leer"))
@@ -89,7 +94,7 @@ public sealed class TeamSeite : WerteSeite
         Auswahl("weg", "Remove (Antwort werte)", d => { W.PersonWeg(Zahl(d, "nr")); return null; }, nr);
         Auswahl("profil", "Profile (Antwort zeige)", d => { W.ProfilWaehlen(Zahl(d, "nr")); return Seitennamen.Profil; }, nr);
         Auswahl("zurueck", "Back (Antwort zeige)", _ => Seitennamen.Ziel);
-        Auswahl("weiter", "Next (Antwort zeige)", _ => Seitennamen.Packliste);
+        Auswahl("weiter", "Next (Antwort zeige)", _ => W.IstAbenteuer ? Seitennamen.Proviant : Seitennamen.Packliste);
     }
 
     protected override JsonObject Werte() => W.Team();

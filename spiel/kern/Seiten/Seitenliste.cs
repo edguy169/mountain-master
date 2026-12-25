@@ -9,5 +9,6 @@ public static class Seitenliste
         new PacklisteSeite(k), new MenueSeite(k), new ProfilSeite(k), new EinstellungenSeite(k), new GesichtSeite(k),
         new ExpeditionSeite(k), new MorgenSeite(k), new PlanungSeite(k), new RollenSeite(k), new FrageSeite(k), new BergSeite(k), new BlattSeite(k), new BerichtSeite(k), new RueckfrageSeite(k),
         new RouteSeite(k), new LinieSeite(k), new Berg3DSeite(k),
+        new ProviantSeite(k), new AbenteuerSeite(k), new ReliefSeite(k),
     };
 }

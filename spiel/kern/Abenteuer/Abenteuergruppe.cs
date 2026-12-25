@@ -6,7 +6,10 @@ namespace MountainMaster.Kern.Abenteuer;
 public enum Abenteuerstand : byte { Unterwegs, AmZiel, Aufgegeben, Gerettet, Tot }
 
 /// <summary>Was die Gruppe an einem Tag tut (P344).</summary>
-public enum Abenteuertat : byte { Weiter, Pause, Aussitzen, Umkehren, HilfeRufen, Allein, Mitnehmen, Warten, Zuruecklassen, ZumWasser, Hindurch, Umweg }
+public enum Abenteuertat : byte { Weiter, Pause, Aussitzen, Umkehren, HilfeRufen, Allein, Mitnehmen, Warten, Zuruecklassen, ZumWasser, Hindurch, Umweg, HilfeHolen }
+
+/// <summary>Was der Spieler tut, wenn Wasser im Weg liegt: gefragt werden oder immer dasselbe (S8.1b, Frage 20).</summary>
+public enum Wasserwahl : byte { Fragen, Umweg, Hindurch }
 
 /// <summary>Wie sie die Vorräte einteilen. Von selbst gibt es halbe Rationen, sobald sie sonst nicht reichen (P170).</summary>
 public enum Einteilung : byte { VonSelbst, Voll, Halb }
@@ -57,6 +60,8 @@ public sealed class Abenteuergruppe
     public int Verirrtage { get; internal set; }
     /// <summary>Hilfe ist gerufen und kommt frühestens an diesem Tag.</summary>
     public DateOnly? HilfeAb { get; internal set; }
+    /// <summary>Die Hilfe kommt zu Fuß aus dem nächsten Dorf und nicht geflogen (S8.1b, Frage 26).</summary>
+    public bool AusDemDorf { get; internal set; }
     /// <summary>Wen sie mitnehmen, weil er nicht mehr allein gehen kann.</summary>
     public HashSet<int> Mitgenommen { get; } = new();
     public Abenteuertat Heute { get; internal set; }
@@ -74,7 +79,11 @@ public sealed class Abenteuergruppe
 /// <summary>Was der Spieler tun kann.</summary>
 /// <param name="Gefahr">Wie gefährlich es seinem Kletterer vorkommt, 0 bis 100 (P170).</param>
 /// <param name="Tage">So viele Tage schätzt er noch.</param>
-public sealed record Abenteuerwahl(Abenteuertat Tat, double Gefahr, double Tage);
+public sealed record Abenteuerwahl(Abenteuertat Tat, double Gefahr, double Tage)
+{
+    /// <summary>Was sein Kletterer davon hält, als Schlüssel in den Texten.</summary>
+    public string? Meinung { get; init; }
+}
 /// <summary>Der Spieler muss entscheiden, denn etwas hat sich geändert.</summary>
 /// <param name="Wer">Um wen es geht, 0 um alle.</param>
 /// <param name="Rat">Nummer in den Wahlen, was sein Kletterer von sich aus täte.</param>

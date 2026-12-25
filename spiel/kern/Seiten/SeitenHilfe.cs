@@ -8,11 +8,11 @@ public static class Seitennamen
     public const string Start = "start", Ziel = "ziel", Team = "team", Heimat = "heimat", Aussehen = "aussehen", Talent = "talent",
         Charakter = "charakter", Packliste = "packliste", Einstellungen = "einstellungen", Menue = "menue", Profil = "profil", Gesicht = "gesicht",
         Expedition = "expedition", Planung = "planung", AmBerg = "berg", Bericht = "bericht", Morgen = "morgen", Frage = "frage", Blatt = "blatt", Rueckfrage = "rueckfrage",
-        Berg3D = "berg3d", Route = "route", Linie = "linie", Rollen = "rollen", Gegend = "gegend";
+        Berg3D = "berg3d", Route = "route", Linie = "linie", Rollen = "rollen", Gegend = "gegend", Proviant = "proviant", Abenteuer = "abenteuer", Relief = "relief";
 
     public static readonly IReadOnlySet<string> Ueber = new HashSet<string> { Menue, Profil, Morgen, Frage, Blatt, Rueckfrage, Rollen, Gegend };
     /// <summary>Seiten, die es nur gibt, solange eine Tour läuft.</summary>
-    public static readonly IReadOnlySet<string> AufTour = new HashSet<string> { Expedition, Planung, AmBerg };
+    public static readonly IReadOnlySet<string> AufTour = new HashSet<string> { Expedition, Planung, AmBerg, Abenteuer };
 }
 
 /// <summary>Was jede Seite gleich macht: ihre Texte schicken und sagen, welche Seite die Oberfläche zeigt.</summary>
@@ -27,6 +27,8 @@ internal static class SeitenHilfe
         "Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt)",
         new Angabe("seite", Typ.Text, "Name der Seite"),
         new Angabe("ueber", Typ.Wahrheit, "ja, wenn sie über der Seite darunter liegt, wie das Menü"));
+
+    public const string ReliefText = "Reliefkarte eines Abenteuers, leer beim Klettern: bild (Kennung für die Seite relief), breite und hoehe der Fläche, linie, gegangen (Punkte), orte (je x, y, name, seite (rechts, links, oben, unten, leer ohne Namen) und art), hier und tagesziel (x und y oder leer), massstab (breite und text), nah und kann_nah";
 
     /// <summary>Eine Zeile mit zwei Pfeilen. Gleich auf allen Seiten, auf denen man etwas durchklickt.</summary>
     public const string ZeilenText = "Zeilen mit zwei Pfeilen, je Zeile id, name (fertiger Text), wert (fertiger Text) und frei (nein, wenn es nur einen Wert gibt)";

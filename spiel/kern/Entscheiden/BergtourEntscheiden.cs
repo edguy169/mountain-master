@@ -220,7 +220,8 @@ public sealed partial class Bergtour
 
     /// <summary>ANNAHME: Kurz am Gipfel bleiben ist eine Viertelstunde, länger als eine Stunde bleibt niemand.</summary>
     private const double KurzStunden = .25, GipfelStunden = 1;
-    private bool FragtSpieler(IReadOnlyList<Mitglied> leute) => Spielweise != Spielweise.Ueberspringen && leute.Any(l => l.Spieler);
+    private bool _wieder;            // die Frage stand vor dem Speichern schon da
+    private bool FragtSpieler(IReadOnlyList<Mitglied> leute) => (_wieder || Spielweise != Spielweise.Ueberspringen) && leute.Any(l => l.Spieler);
     /// <summary>
     /// Kann hierher keine Rettung kommen (P151)? Kommt sie nur zu Fuß bis zum Fuß der Route oder gar nicht, dann nirgends am Berg. Mit dem Hubschrauber hängt es an Höhe, Gelände und Jahr. Eine Bergrettung steigt überall hinauf.
     /// </summary>
@@ -239,10 +240,10 @@ public sealed partial class Bergtour
         if (lage == Lagenart.Umkehrzeit) Abgesprochen(b);
         // Der Spieler wählt selbst, wenn er dabei ist und gefragt werden will. Im Sturm und bei Panik gilt für ihn dasselbe wie für alle
         int sp = leute.FindIndex(l => l.Spieler);
-        if (sp >= 0 && Spielweise != Spielweise.Ueberspringen && b.Wahlen.Count > 1)
+        if (sp >= 0 && (_wieder || Spielweise != Spielweise.Ueberspringen) && b.Wahlen.Count > 1)
         {
             var ms = b.JePerson(); var w = new Wunsch[leute.Count]; for (int i = 0; i < w.Length; i++) w[i] = E.Will(b.Personen[i], ms[i], b.Grenzen[i], b.Personen, g.Abwaerts);
-            if (Spielweise == Spielweise.Selbst || w[sp].Art != Wunschart.Gern || FragtTrotzdem(b, ms[sp][w[sp].Nr]))
+            if (_wieder || Spielweise == Spielweise.Selbst || w[sp].Art != Wunschart.Gern || FragtTrotzdem(b, ms[sp][w[sp].Nr]))
             {
                 _offen = b; Frage = new Spielerfrage(g, lage, leute[sp], ms[sp], ms[sp].Select(m => E.Gefahr(b.Personen[sp], m, b.Personen)).ToArray(), b.Grenzen[sp], w[sp], leute.Select((l, i) => (l, w[i])).Where(x => !x.l.Spieler).ToArray()); return;
             }

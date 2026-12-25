@@ -42,7 +42,7 @@ public sealed class GanzeTour : IDisposable
     /// <summary>Mitten im Spiel aufhören, in einem neuen Kern weitermachen. Es muss dasselbe dastehen.</summary>
     private void Lade()
     {
-        string vorher = Werte.ToJsonString(), seite = Hier; bool selbst = Kern.SpeichertVonSelbst; if (selbst) Ist.Wahr(Kern.Beende(), "beendet"); else Ist.Wahr(Kern.Speichere(), "gespeichert"); _s.Dispose(); _s = new SeitenTests.Spieler(_ordner, 5); Drueber = null; Seite = Seitennamen.Start; Hole(); Klick("laden"); Geladen++;
+        string vorher = Werte.ToJsonString(), seite = Hier, wurf = string.Join(",", Kern.Wuerfel.Zustand.Z.Take(3)) + Kern.Wuerfel.Zustand.Pos; bool selbst = Kern.SpeichertVonSelbst; if (selbst) Ist.Wahr(Kern.Beende(), "beendet"); else Ist.Wahr(Kern.Speichere(), "gespeichert"); _s.Dispose(); _s = new SeitenTests.Spieler(_ordner, 5); Drueber = null; Seite = Seitennamen.Start; Hole(); Klick("laden"); Geladen++; if (Kern.Werte.IstAbenteuer) Ist.Gleich(wurf, string.Join(",", Kern.Wuerfel.Zustand.Z.Take(3)) + Kern.Wuerfel.Zustand.Pos, "das Laden würfelt nicht");
         Ist.Gleich(seite, Hier, "Laden zeigt die Seite von eben" + (seite == Hier ? "" : ", " + string.Join(" ", _s.Antworten.Select(x => x.ToJsonString())))[..Math.Min(1500, seite == Hier ? 0 : ", ".Length + string.Join(" ", _s.Antworten.Select(x => x.ToJsonString())).Length)]); string nachher = Werte.ToJsonString(); if (vorher != nachher) { int i = 0; while (i < Math.Min(vorher.Length, nachher.Length) && vorher[i] == nachher[i]) i++; throw new PruefungFehlt($"nach dem Laden steht auf {seite} etwas anderes: {vorher[Math.Max(0, i - 80)..Math.Min(vorher.Length, i + 80)]} statt {nachher[Math.Max(0, i - 80)..Math.Min(nachher.Length, i + 80)]}"); }
     }
 
@@ -75,6 +75,41 @@ public sealed class GanzeTour : IDisposable
             }
         }
         Ist.Wahr(L("zeilen").Count >= 4, "der Bericht ist leer"); _aus?.WriteLine("    " + string.Join("; ", L("zeilen").Select(z => $"{z!["name"]}: {z["wert"]}"))); if (Zufall(3) == 0) Lade(); if (Zufall(2) == 0) { Klick("nachlesen"); Klick("schliessen"); } Klick("neue_tour"); Ist.Gleich(Seitennamen.Ziel, Seite, "danach geht es von vorn los");
+    }
+    /// <summary>Ein ganzes Abenteuer ohne Klettern (S8.2). Jedes zweite wird mittendrin zugemacht und neu geladen, am liebsten, wenn gerade eine Frage offen ist.</summary>
+    /// <param name="ziel">Kennung, ohne Angabe wird gewürfelt.</param>
+    /// <param name="bisZumEnde">Gibt nie von selbst auf, damit jedes Abenteuer einmal ganz drankommt.</param>
+    public string SpieleAbenteuer(string? ziel, bool bisZumEnde, bool laden)
+    {
+        void Pfeil(string z) => Klick("zeile_aendern", ("zeile", z), ("richtung", Zufall(2) * 2 - 1)); Klick("neue_tour"); Pfeil("art"); if (ziel is null) Klick("wuerfeln"); else { Klick("gegend"); Klick("nehmen", ("gegend", ziel), ("berg", "")); } if (!bisZumEnde) foreach (string z in new[] { "monat", "jahr", "tod" }) if (Zufall(3) == 0) Pfeil(z);
+        string titel = Werte["titel"]!.GetValue<string>() + ", " + Werte["zeit"]!.GetValue<string>(); Klick("weiter"); Klick("team_wuerfeln"); if (Zufall(4) == 0 && !bisZumEnde) Klick("aus_vorlage"); if (Zufall(5) == 0) Lade(); Klick("weiter"); Ist.Gleich(Seitennamen.Proviant, Seite, "Vorräte");
+        if (!bisZumEnde) { foreach (var z in L("zeilen").ToArray()) if (Zufall(3) == 0) Pfeil(z!["id"]!.GetValue<string>()); foreach (var o in L("nachschub").ToArray()) if (Zufall(3) == 0) Klick("nachschub", ("nr", o!["nr"]!.DeepClone())); if (Zufall(4) == 0) Klick("neu_packen"); if (Zufall(6) == 0) { Klick("zurueck"); Klick("weiter"); } }
+        if (Zufall(4) == 0) Lade(); Klick("los"); Ist.Gleich(Seitennamen.Abenteuer, Seite, "unterwegs"); int ladeBei = laden ? Zufall(25) : int.MaxValue, vorher = Geladen;
+        while (Hier != Seitennamen.Bericht)
+        {
+            Ist.Wahr(Klicks < 8000, "hört nicht auf"); if (Hier == Seitennamen.Frage) { if (Zufall(3) == 0) Lade(); Klick("antwort", ("nr", Zufall(2))); continue; } Ist.Gleich(Seitennamen.Abenteuer, Hier, "unerwartete Seite"); Szenen++; var wahl = L("wahl"); bool ende = Werte["ende"]!.GetValue<bool>();
+            if (Szenen >= ladeBei && (wahl.Count > 0 || Szenen >= ladeBei + 15 || ende)) { Lade(); ladeBei = Szenen + 40 + Zufall(80); continue; }
+            Ist.Wahr(wahl.Count > 0 || Werte["kann_weiter"]!.GetValue<bool>() || ende, "Sackgasse, nichts zu drücken"); Ist.Wahr(L("text").Count + L("zitate").Count > 0 || wahl.Count > 0, "die Szene ist leer"); if (ende && vorher == Geladen && laden) Lade();
+            if (wahl.Count > 0) { var geht = wahl.Where(w => !bisZumEnde || w!["art"]!.GetValue<string>().Length == 0).ToList(); if (geht.Count == 0) geht = wahl.ToList(); Klick("wahl", ("nr", (bisZumEnde ? geht[0] : geht[Zufall(geht.Count)])!["nr"]!.DeepClone())); continue; }
+            int wurf = Zufall(bisZumEnde ? 20 : 60); if (ende || wurf < 14) Klick("weiter", ("wie", "ereignis")); else if (wurf < 17) Klick("weiter", ("wie", "tag")); else if (wurf == 17) { Klick("karte", ("nah", Zufall(2) == 0)); Bild(); } else if (wurf == 18) { Klick("ganze_tour"); Klick("schliessen"); Klick("ich"); Klick("schliessen"); } else if (wurf == 19) Pfeil(L("zeilen")[Zufall(L("zeilen").Count)]!["id"]!.GetValue<string>()); else if (wurf < 24 && L("sonst") is { Count: > 0 } so) Klick("sonst", ("id", so[Zufall(so.Count)]!["id"]!.DeepClone())); else Klick("weiter", ("wie", "ereignis"));
+        }
+        Ist.Wahr(L("zeilen").Count >= 4, "der Bericht ist leer"); if (Zufall(3) == 0) Lade(); string aus = string.Join("; ", L("zeilen").Select(z => $"{z!["name"]}: {z["wert"]}")); Klick("nachlesen"); Klick("schliessen"); Klick("neue_tour"); Ist.Gleich(Seitennamen.Ziel, Seite, "danach geht es von vorn los"); return titel + " | " + aus;
+    }
+    /// <summary>Zu jeder Karte gibt es ein Bild.</summary>
+    private void Bild() => Ist.Wahr(Kern.Werte.Reliefdaten(Werte["relief"]!["bild"]!.GetValue<string>()).StartsWith("data:image/png;base64,iVBOR", StringComparison.Ordinal), "das Bild der Karte fehlt");
+
+    /// <summary>Für die Konsole: zuerst jedes Abenteuer einmal ganz, danach zufällige.</summary>
+    public static int Abenteuer(int ab, int zahl, string? nur, TextWriter aus)
+    {
+        string[] ziele; using (var s = new SeitenTests.Spieler()) ziele = s.Kern.Abenteuerliste.Select(x => x.Ziel).Where(x => nur is null || x.Contains(nur, StringComparison.OrdinalIgnoreCase)).ToArray(); int rot = 0, geladen = 0; double lang = 0, klick = 0; string lw = "", kw = "";
+        for (int i = ab; i < ab + zahl; i++)
+        {
+            var uhr = Stopwatch.StartNew(); GanzeTour? t = null; bool fest = i < ziele.Length || nur is not null;
+            try { t = new GanzeTour(i); string was = t.SpieleAbenteuer(fest ? ziele[i % ziele.Length] : null, i < ziele.Length, i % 2 == 1); aus.WriteLine($"ok {i} {was} | {t.Klicks} Klicks, {t.Geladen} mal geladen, {uhr.Elapsed.TotalSeconds:0.0} s"); }
+            catch (Exception e) { rot++; aus.WriteLine($"ROT {i} {(fest ? ziele[i % ziele.Length] : "")}: {(e is PruefungFehlt ? e.Message[..Math.Min(1800, e.Message.Length)] : e.ToString())}\n     Weg:{(t?.Weg is { } w ? w[Math.Max(0, w.Length - 700)..] : "")}"); }
+            if (t is not null) { geladen += t.Geladen; if (t.LaengsteSzene > lang) (lang, lw) = (t.LaengsteSzene, $"{i} {t.LaengsteWas}"); if (t.LaengsterKlick > klick) (klick, kw) = (t.LaengsterKlick, $"{i} {t.LaengsterWas}"); t.Dispose(); } aus.Flush();
+        }
+        aus.WriteLine($"{zahl} Abenteuer, {rot} rot, {geladen} mal geladen, längster Schritt {lang:0.00} s ({lw}), längster Klick sonst {klick:0.00} s ({kw})"); return rot;
     }
     private void TeileEin()
     {

@@ -4,6 +4,11 @@ using MountainMaster.Kern.Welt;
 
 namespace MountainMaster.Kern.Abenteuer;
 
+/// <summary>Ein ausgesuchter Satz. Namen und Orte bleiben Nummern, bis ihn <see cref="Abenteuererzaehler.Lies"/> in der eingestellten Sprache vorliest.</summary>
+/// <param name="Gesprochen">Das sagt wer wörtlich.</param>
+/// <param name="Werte">Was in die Lücken kommt, ort ist die Nummer aus der Karte, wer und wen sind Nummern der Kartei.</param>
+public sealed record Abenteuersatz(string Kennung, string Schluessel, DateOnly Tag, double Uhr, Dictionary<string, string> Werte, bool Gesprochen = false);
+
 /// <summary>
 /// Sucht zu einem Ereignis den Satz, der passt (P39). Für alles, was es am Berg auch gibt, nimmt er die Sätze vom Berg und lässt die weg, in denen Berg, Wand oder Gipfel vorkommen (daten/abenteuer.json, bergwoerter).
 /// </summary>
@@ -25,22 +30,33 @@ public sealed class Abenteuererzaehler
     }
 
     /// <summary>Der fertige Satz, null wenn es keinen gibt.</summary>
-    public string? Satz(Abenteuerereignis e)
+    public string? Satz(Abenteuerereignis e) => Waehle(e) is { } s ? Lies(_k, _t.Karte, s) : null;
+    /// <summary>Was schon erzählt ist, das Älteste zuerst, damit sich nach dem Laden nichts anders wiederholt.</summary>
+    public void Erinnere(IEnumerable<string> schluessel) { foreach (string s in schluessel) _dran[s] = ++_zahl; }
+
+    /// <summary>Liest einen Satz vor. In einem englischen Satz heißen die Orte englisch, auch wenn das Spiel auf Deutsch steht und es den Satz noch nicht auf Deutsch gibt.</summary>
+    public static string Lies(Spielkern k, Abenteuerkarte karte, Abenteuersatz s)
+    {
+        string roh = k.Texte.Hole(s.Schluessel); bool englisch = k.Texte.Sprache == Texte.Grundsprache || roh == (s.Schluessel.StartsWith(Bergtexte.Vorsilbe, StringComparison.Ordinal) ? k.Texte.Berg : k.Texte.Abenteuer).Englisch(s.Schluessel);
+        return Luecke.Replace(roh, m => m.Groups[1].Value switch { "uhr" => $"{(int)s.Uhr:00}:{(int)(s.Uhr % 1 * 60):00}", "ort" => k.Bergnamen.Ort(karte.Ordner, karte.Orte[int.Parse(s.Werte["ort"], System.Globalization.CultureInfo.InvariantCulture)].Name, englisch), "wer" or "wen" => k.Kartei.Finde(int.Parse(s.Werte[m.Groups[1].Value], System.Globalization.CultureInfo.InvariantCulture))?.Vorname ?? "?", var x => s.Werte[x] });
+    }
+
+    /// <summary>Sucht den Satz aus und merkt ihn sich, null wenn es keinen gibt.</summary>
+    public Abenteuersatz? Waehle(Abenteuerereignis e)
     {
         var art = e.WieAmBerg ? Entscheiden.Bergereignisse.Hole(e.Kennung) is var b ? (b.Leute, b.Werte) : default : Abenteuerereignisse.Finde(e.Kennung) is { } a ? (a.Leute, a.Werte) : throw new ArgumentException(e.Kennung, nameof(e)); int? wer = null, wen = null; string? ursache = null, begegnung = null; var werte = new Dictionary<string, string>(StringComparer.Ordinal);
-        for (int i = 0; i < art.Leute.Count; i++) { if (art.Leute[i] == "wer") wer = e.Beteiligte[i]; else wen = e.Beteiligte[i]; werte[art.Leute[i]] = Name(e.Beteiligte[i]); }
-        for (int i = 0; i < art.Werte.Count; i++) { if (art.Werte[i] == "begegnung") { begegnung = (string)e.Werte[i]; continue; } int z = Convert.ToInt32(e.Werte[i], System.Globalization.CultureInfo.InvariantCulture); if (art.Werte[i] == "ort") { if (z >= 0) werte["ort"] = _t.Karte.Orte[z].Name; } else if (art.Werte[i] == "ursache") ursache = Szenen.Erzaehler.Wort((Todesursache)z); else werte[art.Werte[i]] = z.ToString(System.Globalization.CultureInfo.InvariantCulture); }
+        for (int i = 0; i < art.Leute.Count; i++) { if (art.Leute[i] == "wer") wer = e.Beteiligte[i]; else wen = e.Beteiligte[i]; werte[art.Leute[i]] = e.Beteiligte[i].ToString(System.Globalization.CultureInfo.InvariantCulture); }
+        for (int i = 0; i < art.Werte.Count; i++) { if (art.Werte[i] == "begegnung") { begegnung = (string)e.Werte[i]; continue; } int z = Convert.ToInt32(e.Werte[i], System.Globalization.CultureInfo.InvariantCulture); if (art.Werte[i] == "ort") { if (z >= 0) werte["ort"] = z.ToString(System.Globalization.CultureInfo.InvariantCulture); } else if (art.Werte[i] == "ursache") ursache = Szenen.Erzaehler.Wort((Todesursache)z); else werte[art.Werte[i]] = z.ToString(System.Globalization.CultureInfo.InvariantCulture); }
         int wieviele = _t.Gruppen[e.Gruppe].Lebende.Count(); var boden = _t.Boden(_t.Karte.AbschnittBei(e.Km)); var w = _t.Wetter.Am(e.Tag, _t.Karte.Hoehe(e.Km), boden.Boden == Untergrund.Dschungel); var s = w.Schritte[1]; var wetter = new List<string>(); if (s.RegenMm + s.SchneeCm <= 0 && !s.Nebel) wetter.Add(w.Phase == Phase.Gut ? "klar" : "trueb"); if (w.Sturm) wetter.Add("sturm"); else if (s.Wind == Windstufe.Kraeftig) wetter.Add("wind"); if (s.RegenMm > 0) wetter.Add("regen"); if (s.SchneeCm > 0) wetter.Add("schneefall"); if (s.Nebel) wetter.Add("nebel"); if (s.Grad < 0) wetter.Add("frost");
         var lage = new Berglage(wer == _spieler && wer is not null ? "du" : wen == _spieler && wen is not null ? "dich" : wer is null && wen is null ? null : "er", null, wetter, w.Dunkel || e.Uhr is < 6 or > 21 ? "nacht" : e.Uhr < 11 ? "morgen" : e.Uhr < 14 ? "mittag" : e.Uhr < 18 ? "nachmittag" : "abend", null, wieviele <= 1, e.Tag.Year, _t.Karte.Hoehe(e.Km), null, boden.Eis, null, null, e.Zustand is { } zu ? new[] { Szenen.Erzaehler.Wort(zu) } : null, null, ursache) { Gegend = Gegend(_t.Angabe, boden), Wer = begegnung };
         Bergfassung? best = null; (int, int, uint) wert = default; foreach (var f in Passende(_k, e.Kennung, lage))
         {
             if (Luecke.Matches(_k.Texte.Hole(f.Schluessel)).Any(m => m.Groups[1].Value != "uhr" && !werte.ContainsKey(m.Groups[1].Value))) continue; (int, int, uint) x = (-_dran.GetValueOrDefault(f.Schluessel), f.Genau - f.Worte.Count(w => w.Was == "leute"), Streu(f.Schluessel, e.Tag.DayNumber)); if (best is null || x.CompareTo(wert) > 0) (best, wert) = (f, x);
         }
-        if (best is null) return null; _dran[best.Schluessel] = ++_zahl; string roh = _k.Texte.Hole(best.Schluessel); return Luecke.Replace(roh, m => m.Groups[1].Value == "uhr" ? $"{(int)e.Uhr:00}:{(int)(e.Uhr % 1 * 60):00}" : werte[m.Groups[1].Value]);
+        if (best is null) return null; _dran[best.Schluessel] = ++_zahl; return new(e.Kennung, best.Schluessel, e.Tag, e.Uhr, werte, best.Gesprochen);
     }
     /// <summary>Unter gleich guten Sätzen entscheidet der Tag, damit nicht jedes Abenteuer mit demselben anfängt.</summary>
     private static uint Streu(string s, int tag) { uint h = 2166136261 ^ (uint)tag; foreach (char c in s) h = unchecked((h ^ c) * 16777619); return h; }
     /// <summary>Das Wort für die Gegend, nach dem sich Sätze unterscheiden.</summary>
     public static string Gegend(Abenteuerangabe a, Bodenart b) => b.Boden == Untergrund.Packeis ? "packeis" : b.Boden == Untergrund.Dschungel ? "dschungel" : b.Eis ? "eis" : a.Art == Abenteuerart.Wueste ? "wueste" : "land";
-    private string Name(int nr) => _k.Kartei.Finde(nr)?.Vorname ?? "?";
 }

@@ -150,6 +150,8 @@ public sealed class BerichtSeite : WerteSeite
         new Angabe("titel", Typ.Text, "Berg und Route"),
         new Angabe("zeit", Typ.Text, "Monat und Jahr"),
         new Angabe("karte", Typ.Wahrheit, "ja, wenn die fertige Linie in 3D zu sehen ist"),
+        new Angabe("abenteuer", Typ.Wahrheit, "ja nach einem Abenteuer ohne Klettern"),
+        new Angabe("relief", Typ.Objekt, SeitenHilfe.ReliefText),
         new Angabe("zeilen", Typ.Liste, "Ausgang, Dauer, Gipfel, Verletzungen, Erfrierungen und was neu ist, je name, wert und art"))
     {
         MitMenue();

@@ -28,14 +28,14 @@ public sealed partial class Spielwerte
                     ["ich"] = ich, ["werte"] = Faehigkeitsliste(k), ["gesicht"] = Gesicht(k),
                 };
             })),
-            ["vorlage"] = T(Bezeichnungen.Schluessel(Stufen[_z.Vorlage])), ["kann_weiter"] = leeres < 0, ["grund"] = leeres < 0 ? "" : T("seite.spiel_team_leer", ("nr", leeres + 1)),
+            ["abenteuer"] = IstAbenteuer, ["vorlage"] = T(Bezeichnungen.Schluessel(Stufen[_z.Vorlage])), ["kann_weiter"] = leeres < 0, ["grund"] = leeres < 0 ? "" : T("seite.spiel_team_leer", ("nr", leeres + 1)),
         };
     }
     private static readonly Vorlagenstufe[] Stufen = Enum.GetValues<Vorlagenstufe>();
     private Reiseberg Zielberg(TeamStand t) => ReferenceEquals(t, _z.Teams[0]) ? Berg : Gebiet.Berge.FirstOrDefault(b => b.Id == t.Berg) ?? Berg;
 
     public void TeamZeigen(int team) { if (team >= 0 && team < _z.Teams.Count) _z.GezeigtesTeam = team; }
-    public void TeamDazu() { Sicher(); if (_t.Laeuft || _z.Teams.Count >= HoechstensTeams) return; var t = new TeamStand { Berg = _z.Berg }; PasseZielAn(t); _z.Teams.Add(t); _z.GezeigtesTeam = _z.Teams.Count - 1; }
+    public void TeamDazu() { Sicher(); if (_t.Laeuft || IstAbenteuer || _z.Teams.Count >= HoechstensTeams) return; var t = new TeamStand { Berg = _z.Berg }; PasseZielAn(t); _z.Teams.Add(t); _z.GezeigtesTeam = _z.Teams.Count - 1; }
     public void TeamWeg() { if (Eigenes || _t.Laeuft) return; foreach (int n in Gezeigt.Leute.ToArray()) Weg(Gezeigt, n); _z.Teams.RemoveAt(_z.GezeigtesTeam); _z.GezeigtesTeam = 0; }
     public void TeamZielAendern(string zeile, int richtung)
     {
@@ -45,8 +45,8 @@ public sealed partial class Spielwerte
     /// <summary>Alle neu, passend zur Route, so viele wie der Stil üblicherweise hat (P29). Man selbst bleibt.</summary>
     public void TeamWuerfeln()
     {
-        Sicher(); if (_t.Laeuft) return; var t = Gezeigt; foreach (int n in t.Leute.Skip(Eigenes ? 1 : 0).ToArray()) Weg(t, n); if (Eigenes && Allein) SetzeStil(Expeditionsart.Alpinstil);
-        var (von, bis) = !Eigenes ? (2, 4) : _z.Stil switch { Expeditionsart.Belagerung => (8, 12), Expeditionsart.Unterstuetzt => (2, 8), Expeditionsart.Selbststaendig => (2, 6), _ => (2, 4) };
+        Sicher(); if (_t.Laeuft) return; var t = Gezeigt; foreach (int n in t.Leute.Skip(Eigenes ? 1 : 0).ToArray()) Weg(t, n); if (Eigenes && Allein && !IstAbenteuer) SetzeStil(Expeditionsart.Alpinstil);
+        var (von, bis) = !Eigenes || IstAbenteuer ? (2, 4) : _z.Stil switch { Expeditionsart.Belagerung => (8, 12), Expeditionsart.Unterstuetzt => (2, 8), Expeditionsart.Selbststaendig => (2, 6), _ => (2, 4) };
         int zahl = (int)W.RandInt(von, bis) - (Eigenes ? 1 : 0); foreach (var k in Gewuerfelt(t, zahl, null)) Nimm(t, k, -VorlageVon(k));
     }
     private static int VorlageVon(Kletterer k) => k.Koennen.Max() + (k.Schwerpunkt == Schwerpunkt.Allrounder ? 1 : 0) is var s ? Math.Clamp(s, (int)Vorlagenstufe.Amateur, (int)Vorlagenstufe.Elite) : 0;
@@ -54,7 +54,7 @@ public sealed partial class Spielwerte
     /// <summary>Leute, die zur Route passen (P334). Ist die Gegend schon betreten, sieht der Kern dafür die ganze Route an, sonst zählt ihre schwerste Stelle.</summary>
     private List<Kletterer> Gewuerfelt(TeamStand t, int zahl, Vorlagenstufe? stufe)
     {
-        var route = ReferenceEquals(t, _z.Teams[0]) ? Zielroute : Zielberg(t).Routen.FirstOrDefault(r => r.Id == t.Route);
+        if (IstAbenteuer) return AbenteuerGewuerfelt(zahl, stufe); var route = ReferenceEquals(t, _z.Teams[0]) ? Zielroute : Zielberg(t).Routen.FirstOrDefault(r => r.Id == t.Route);
         if (route is not null && _kern.Gelaende?.Ordner == _z.Gebiet && _kern.Welt?.Jahr.Jahr == _z.Jahr) return _kern.Zufallsteam(route.Id, zahl, _z.Jahr, stufe, _z.Frei);
         return Teams.Gewuerfelt(_kern.Anlage, _kern.Kartei, W, Verlangt(t), zahl, _z.Jahr, stufe);
     }

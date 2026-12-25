@@ -52,6 +52,8 @@ public sealed partial class Abenteuer
         if (g.Zuletzt.TryGetValue(Hirten, out int hirten) && TagNr >= hirten && !w.Sturm) { Melde(g, "abenteuer.hirten", null, null, 10); Beende(g, false); return; }
         if (g.HilfeAb is { } ab && Heute >= ab)
         {
+            // Die Leute aus dem Dorf tragen ihn hinaus, damit ist es vorbei
+            if (g.AusDemDorf) { if (w.Sturm) return; Melde(g, "abenteuer.hilfe_aus_dorf", null, null, 10); Beende(g, false); return; }
             // Er fliegt nur bei Tag und nie bei Sturm, Schneefall oder Nebel (P151)
             if (w.Sturm || w.SchlechteSicht) { Melde(g, "berg.hubschrauber_wartet"); return; }
             Melde(g, "berg.rettung_da", null, null, 10); var leute = g.Lebende.ToArray(); foreach (var l in leute) { Melde(g, "berg.gerettet", new[] { l.Nummer }, null, 11); U.G.InSicherheit(l.Koerper, l.Gemuet, Morgen); U.G.Erlebt(l.Koerper, l.Gemuet, l.Wesen, Erlebnis.Gerettet, Morgen, _w, sicher: true); U.G.Erlebt(l.Koerper, l.Gemuet, l.Wesen, Erlebnis.ZielNichtGeschafft, Morgen, _w, (int)l.Ziel, sicher: true); }

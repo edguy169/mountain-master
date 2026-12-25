@@ -84,6 +84,8 @@ public static class Abenteuerereignisse
         new("abenteuer.essen_zurueck", false, Keine, new[] { "zahl" }, "Sie können nicht mehr alles tragen und lassen Essen zurück, zahl sind die Rationen"),
         new("abenteuer.wartet_am_brunnen", false, Keine, Keine, "Sie kommen vom Brunnen nicht mehr weg und warten dort auf Hirten"),
         new("abenteuer.hirten", false, Keine, Keine, "Hirten kommen zum Brunnen und nehmen sie mit, das Abenteuer ist vorbei"),
+        new("abenteuer.holt_hilfe", false, new[] { "wer" }, Keine, "Er geht allein zum nächsten Dorf und holt Leute"),
+        new("abenteuer.hilfe_aus_dorf", false, Keine, Keine, "Leute aus dem Dorf kommen und tragen den Verletzten hinaus, das Abenteuer ist vorbei"),
         new("abenteuer.auf_kamel", false, new[] { "wen" }, Keine, "Ein Kamel trägt einen, der nicht mehr gehen kann"),
     };
     private static readonly Dictionary<string, Art> _nach = Alle.ToDictionary(a => a.Kennung, StringComparer.Ordinal);

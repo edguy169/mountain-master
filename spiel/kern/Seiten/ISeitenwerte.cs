@@ -110,6 +110,22 @@ public interface ISeitenwerte
 
     JsonObject Bericht();
 
+    // ---- Abenteuer ohne Klettern (S8.2)
+    /// <summary>Ja, wenn statt einer Klettertour ein Abenteuer gewählt ist.</summary>
+    bool IstAbenteuer { get; }
+    JsonObject Proviant();
+    void ProviantAendern(string zeile, int richtung);
+    void NachschubUmschalten(int ort);
+    void ProviantNeu();
+    JsonObject Abenteuerseite();
+    string AbenteuerWeiter(string wie);
+    string AbenteuerTun(string was);
+    string AbenteuerWahl(int nr);
+    void AbenteuerZeile(string id, int richtung);
+    void AbenteuerKarte(bool nah);
+    /// <summary>Eine Reliefkarte als Bild, leer wenn es die Kennung nicht gibt.</summary>
+    string Reliefdaten(string schluessel);
+
     // ---- Für die 3D-Ansicht (S6.3)
     /// <summary>Ort, Zeit und Figur für die 3D-Ansicht, null wenn es von diesem Berg noch keine Karte gibt.</summary>
     Bergfrage? Berg3D { get; }

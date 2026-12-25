@@ -126,8 +126,8 @@
   "_kamel": "Ab so vielen Tagen ohne Brunnen stirbt jedes Kamel mit dieser Chance je Tag (Frage 4, rund 10 Tage)",
   "hirten_tage": [4, 12],
   "_hirten_tage": "Wer zweimal vergeblich vom selben Brunnen losgegangen ist, wartet so lange, bis Hirten zum Tränken kommen und ihn mitnehmen",
-  "rettung_ab": {"ADV_ANTARCTICA_SOUTH_POLE_SKI_TO_THE_SOUTH_POLE": 1985, "ADV_ANTARCTICA_CONTINENTAL_TRAVERSE_ANTARCTICA_TRANSCONTINENTAL_CROSSING": 1985, "ADV_ARCTIC_NORTH_POLE_SKI_TO_THE_NORTH_POLE": 1971},
-  "_rettung_ab": "Ab diesem Jahr gibt es Flüge, dann kommt selten jemand (Frage 18). Antarktis nach route.json am Südpol, Nordpol nach den Charterflügen von Weldy Phipps ab Resolute (uphere.ca/node/1922)"
+  "rettung_ab": {"ADV_ANTARCTICA_SOUTH_POLE_SKI_TO_THE_SOUTH_POLE": 1985, "ADV_ANTARCTICA_CONTINENTAL_TRAVERSE_ANTARCTICA_TRANSCONTINENTAL_CROSSING": 1985, "ADV_ARCTIC_NORTH_POLE_SKI_TO_THE_NORTH_POLE": 1971, "ADV_ARCTIC_GREENLAND_ICE_SHEET_GREENLAND_EAST_WEST_CROSSING": 2010, "ADV_ARCTIC_GREENLAND_ICE_SHEET_GREENLAND_LONGITUDINAL_CROSSING": 2010},
+  "_rettung_ab": "Ab diesem Jahr gibt es Flüge, dann kommt selten jemand (Frage 18). Antarktis nach route.json am Südpol, Nordpol nach den Charterflügen von Weldy Phipps ab Resolute (uphere.ca/node/1922). Grönland ab 2010 (Frage 25, Auftrag S8.2)"
  },
  "_bergwoerter": "Sätze vom Berg, in denen so ein Wort steht, kommen auf einem Abenteuer nicht vor (P39)",
  "bergwoerter": ["mountains?", "still up there", "alone up there", "on up", "up, \\S+ down", "going down", "start down", "(get|got|take|takes|brought|brings) (\\S+ )?down", "you go down(?! under)", "we[rn]\\} goes down(?! without)", "summits?", "walls?", "rocks?", "rockface", "climb\\w*", "faces?", "ridges?", "ledges?", "pitch\\w*", "belay\\w*", "abseil\\w*", "routes?", "couloirs?", "gull(y|ies)", "anchors?", "holds", "tops?", "peaks?", "slopes?", "valleys?", "base camp", "descen\\w*", "ascen\\w*", "down (there|below)", "way down", "going up", "gipfel", "huts?", "handholds?", "footholds?", "corniches?", "camp \\w+ is gone", "rope lengths?", "inside the cloud"],

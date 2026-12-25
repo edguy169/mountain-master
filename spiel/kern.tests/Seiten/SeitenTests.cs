@@ -44,9 +44,9 @@ public static class SeitenTests
         _ => a.Typ switch { Typ.Zahl => r.Next(-1, 6), Typ.Wahrheit => r.Next(2) == 0, _ => new[] { "", "x", "Łucja <b>", new string('a', 500) }[r.Next(4)] },
     };
 
-    private static string Gegend(Spieler s) => s.Kern.Gelaende?.Ordner ?? "";
+    internal static string Gegend(Spieler s) => (s.Kern.Gelaende?.Ordner ?? "") + "|" + s.Kern.Abenteuerordner;
     /// <summary>So lange darf ein Klick dauern: am Berg und im Lager vergeht Zeit im Spiel, da ist es die nächste Szene. Ein Vorschlag für eine Linie sucht den ganzen Berg ab, auf großen Karten dauert das bis zu einer halben Sekunde.</summary>
-    internal static double Grenze(string seite, string art, bool betreten) => betreten ? Grenzen.GegendSekunden : seite is Seitennamen.AmBerg or Seitennamen.Expedition or Seitennamen.Frage || art is "los" or "vorschlagen" ? Grenzen.SzeneSekunden : Grenzen.KlickSekunden;
+    internal static double Grenze(string seite, string art, bool betreten) => betreten ? Grenzen.GegendSekunden : seite is Seitennamen.AmBerg or Seitennamen.Expedition or Seitennamen.Frage or Seitennamen.Abenteuer || art is "los" or "vorschlagen" ? Grenzen.SzeneSekunden : Grenzen.KlickSekunden;
 
     // ---- Alle Karten zur Auswahl (S6, Nachtrag) -----------------------------------------------------------------------------------------------------
 

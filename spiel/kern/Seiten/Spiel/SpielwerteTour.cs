@@ -19,7 +19,7 @@ public sealed partial class Spielwerte
     /// <summary>Alle, die gerade bei einem sind: in den Szenen die Gruppe am Berg, sonst wer im selben Lager ist.</summary>
     private IReadOnlyList<Mitglied> Seilschaft => (_t.Unterwegs || Ex is null) && Gruppe is { } g ? g.Leute : Ex is { } x && x.Leute.FirstOrDefault(l => l.Nummer == _t.Ich) is { } ich ? x.Leute.Where(l => l.Da && l.Wo == ich.Wo && !l.Hochtraeger || l == ich).Select(l => l.M).ToArray() : Array.Empty<Mitglied>();
     private Szene? Szene => _t.Unterwegs ? _kern.Szenen?.Offen ?? _kern.Szenen?.Tagebuch.LastOrDefault() : null;
-    private DateOnly Tourtag => _t.Bericht is { } b ? b.Tag : Szene is { } s ? s.Tag : Ex is { } x ? x.Heute : Gruppe is { } g ? DateOnly.FromDateTime(g.Jetzt) : _t.Beginn;
+    private DateOnly Tourtag => _t.Bericht is { } b ? b.Tag : Ab is { } ab ? ab.Heute : Szene is { } s ? s.Tag : Ex is { } x ? x.Heute : Gruppe is { } g ? DateOnly.FromDateTime(g.Jetzt) : _t.Beginn;
     private int Meer(int feld) => _kern.Gelaende is { } g && feld >= 0 && feld < g.N ? (int)Math.Round((double)g.Z[feld]) : 0;
 
     /// <summary>Wo die Tour anfängt: der nächste Platz mit Namen am Fuß der Route, sonst einfach der Ausgangspunkt (Annahme, im Bericht S6).</summary>
@@ -36,7 +36,7 @@ public sealed partial class Spielwerte
 
     public string TourStarten()
     {
-        Sicher(); Packe(); if (_kern.Welt is null || _z.Packliste is null) return Seitennamen.Packliste; int ich = _z.Teams[0].Leute[0]; _t = new Tourstand { Laeuft = true, Ich = ich, Leute = _z.Teams[0].Leute.ToList(), Beginn = Anfang, Expedition = MitLagern };
+        Sicher(); if (IstAbenteuer) return StarteAbenteuer(); Packe(); if (_kern.Welt is null || _z.Packliste is null) return Seitennamen.Packliste; int ich = _z.Teams[0].Leute[0]; _t = new Tourstand { Laeuft = true, Ich = ich, Leute = _z.Teams[0].Leute.ToList(), Beginn = Anfang, Expedition = MitLagern };
         foreach (int n in _t.Leute) _kern.Ansicht.LerneBilder(n, _z.Berg);                                                         // die Bilder vom Berg haben alle gesehen (P223)
         if (MitLagern) { if (!StarteExpedition()) { _t = new Tourstand { Frage = KeineLager }; return Seitennamen.Frage; } } else StelleTour(Anfang, true);
         // Dazu die anderen am Berg (P328). Die selbst angelegten Teams gehen am selben Tag los
@@ -68,14 +68,18 @@ public sealed partial class Spielwerte
         if (_t.Expedition) _kern.SchliesseExpedition(); var ort = Tourort; _t.Bericht = new Tourbericht { Tag = Tourtag, Linie = Tourlinie, Glied = ort?.Glied ?? 0 }; _t.Laeuft = false; _t.Unterwegs = false; _t.Frage = ""; _kern.BeendeMitAnderen(); return Seitennamen.Bericht;
     }
 
-    public string TourSeite => _t.Unterwegs ? Seitennamen.AmBerg : Seitennamen.Expedition;
+    public string TourSeite => _t.Abenteuer is not null ? Seitennamen.Abenteuer : _t.Unterwegs ? Seitennamen.AmBerg : Seitennamen.Expedition;
 
     // ---- Leiste oben und Menü links -------------------------------------------------------------------------------------------------------------
 
     private static readonly string[] Wetterzeichen = { "klar", "wolken", "schnee" };
     private (string Zeichen, string Text) Himmel(int feld, DateOnly tag, double uhr)
     {
-        var w = _kern.Welt!; var x = feld >= 0 ? w.WetterAn(feld, tag, uhr) : w.Wetter.Um(w.Zone, Meer(feld), tag, uhr); string wort = x.Gewitter ? "seite.spiel_w_gewitter" : x.SchneeCm > 0 ? "seite.spiel_w_schnee" : x.RegenMm > 0 ? "seite.spiel_w_regen" : x.Nebel ? "seite.spiel_w_nebel" : x.Wind >= Windstufe.Sturm ? "seite.spiel_w_sturm" : x.Wind >= Windstufe.Kraeftig ? "seite.spiel_w_windig" : x.Phase == Phase.Gut ? "seite.spiel_w_klar" : "seite.spiel_w_bewoelkt";
+        var w = _kern.Welt!; var x = feld >= 0 ? w.WetterAn(feld, tag, uhr) : w.Wetter.Um(w.Zone, Meer(feld), tag, uhr); return Himmelwort(x);
+    }
+    private (string Zeichen, string Text) Himmelwort(Wetterschritt x)
+    {
+        string wort = x.Gewitter ? "seite.spiel_w_gewitter" : x.SchneeCm > 0 ? "seite.spiel_w_schnee" : x.RegenMm > 0 ? "seite.spiel_w_regen" : x.Nebel ? "seite.spiel_w_nebel" : x.Wind >= Windstufe.Sturm ? "seite.spiel_w_sturm" : x.Wind >= Windstufe.Kraeftig ? "seite.spiel_w_windig" : x.Phase == Phase.Gut ? "seite.spiel_w_klar" : "seite.spiel_w_bewoelkt";
         return (Wetterzeichen[x.SchneeCm > 0 || x.RegenMm > 0 || x.Gewitter ? 2 : x.Phase == Phase.Gut && !x.Nebel ? 0 : 1], T("seite.spiel_grad_wetter", ("grad", Fmt.Temperatur(x.Grad)), ("wetter", T(wort))));
     }
 
@@ -173,14 +177,15 @@ public sealed partial class Spielwerte
     public JsonObject Blatt()
     {
         JsonObject Teil(string titel, IEnumerable<JsonObject> zeilen) => new() { ["titel"] = titel, ["zeilen"] = Liste(zeilen) }; if (_t.Blatt == "vorraete") return new JsonObject { ["titel"] = T("seite.blatt_vorraete"), ["art"] = "vorraete", ["teile"] = Liste(Vorratsteile().Select(x => Teil(x.Titel, x.Zeilen.Select(z => new JsonObject { ["links"] = z.Name, ["rechts"] = z.Wert })))) };
-        return new JsonObject { ["titel"] = Titel, ["art"] = "tagebuch", ["teile"] = Liste(_t.Tagebuch.Concat(_t.Expedition && !_t.Unterwegs ? Array.Empty<Tagebucheintrag>() : Szenentagebuch()).Concat(Lagertagebuch()).GroupBy(z => z.Tag).OrderBy(g => g.Key).Select(g => Teil(Fmt.Tag(g.Key), g.OrderBy(z => z.Uhr).Where(z => z.Text.Length > 0).Select(z => new JsonObject { ["links"] = Fmt.Uhr(z.Uhr % 24), ["rechts"] = z.Text })))) };
+        if (_t.Abenteuer is not null) return Abenteuertagebuch(); return new JsonObject { ["titel"] = Titel, ["art"] = "tagebuch", ["teile"] = Liste(_t.Tagebuch.Concat(_t.Expedition && !_t.Unterwegs ? Array.Empty<Tagebucheintrag>() : Szenentagebuch()).Concat(Lagertagebuch()).GroupBy(z => z.Tag).OrderBy(g => g.Key).Select(g => Teil(Fmt.Tag(g.Key), g.OrderBy(z => z.Uhr).Where(z => z.Text.Length > 0).Select(z => new JsonObject { ["links"] = Fmt.Uhr(z.Uhr % 24), ["rechts"] = z.Text })))) };
     }
 
     // ---- Bericht ----------------------------------------------------------------------------------------------------------------------------------------------
 
     public JsonObject Bericht()
     {
-        var zeilen = _t.Expedition ? Expeditionsbericht() : (_kern.Szenen?.Bericht() ?? Array.Empty<Berichtszeile>()).Select(z => Paar(_kern.Texte.Hole(z.Name), Zahlen(z), Berichtart(z))); return new JsonObject { ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year), ["karte"] = true, ["zeilen"] = Liste(zeilen) };
+        if (_t.Abenteuer?.Bericht is not null) return Abenteuerberichtseite();
+        var zeilen = _t.Expedition ? Expeditionsbericht() : (_kern.Szenen?.Bericht() ?? Array.Empty<Berichtszeile>()).Select(z => Paar(_kern.Texte.Hole(z.Name), Zahlen(z), Berichtart(z))); return new JsonObject { ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject(), ["zeilen"] = Liste(zeilen) };
     }
     /// <summary>Große Zahlen bekommen die Trennzeichen der Sprache.</summary>
     private string Zahlen(Berichtszeile z) => z.Art is "ansehen" or "ruhm" && double.TryParse(z.Wert.Werte.GetValueOrDefault("zahl"), System.Globalization.CultureInfo.InvariantCulture, out double x) ? Fmt.Zahl(x) : _kern.Texte.Hole(z.Wert);

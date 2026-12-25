@@ -447,9 +447,9 @@ public static class SpielstandSeitenTests
                 string vorher = liefVorher ? Bild(s.Kern) : "", datei = liefVorher ? File.ReadAllText(s.Kern.SpielstandPfad!) : "";
                 var daten = new JsonObject();
                 foreach (var a in art.Angaben) daten[a.Name] = SeitenTests.Wert(a, werte, r);
-                string gegend = s.Kern.Gelaende?.Ordner ?? ""; var uhr = System.Diagnostics.Stopwatch.StartNew();
+                string gegend = SeitenTests.Gegend(s); var uhr = System.Diagnostics.Stopwatch.StartNew();
                 var antwort = s.Sende(seite, art.Art, daten); double t = uhr.Elapsed.TotalSeconds;
-                if (art.Art != "laden" && t > SeitenTests.Grenze(seite, art.Art, gegend != (s.Kern.Gelaende?.Ordner ?? ""))) zuLange.Add($"{seite}/{art.Art} {t:0.00} s");
+                if (art.Art != "laden" && t > SeitenTests.Grenze(seite, art.Art, gegend != SeitenTests.Gegend(s))) zuLange.Add($"{seite}/{art.Art} {t:0.00} s");
                 if (liefVorher && art.Art == "laden") GleichesBild(vorher, Bild(s.Kern), "mit endgültigem Tod lädt nichts");
                 if (art.Art == "laden" && !liefVorher) geladen++;
                 if (s.Kern.SpeichertVonSelbst && art.Art is "wahl" or "vorspulen" or "fertig" or "los")
