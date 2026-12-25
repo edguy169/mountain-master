@@ -120,3 +120,14 @@ RED-C läuft noch. Seine sicheren Funde stehen in `spiel/BERICHT_RED2_C.md` und 
 
 - `TeamsMiteinanderTests.Gespeichert_und_geladen_geht_es_genauso_weiter` ist rot, weil mit den neuen Werten in den Beispielen niemand mehr an ein gemeinsames Seil geht. Ein Beispiel suchen, in dem das vorkommt.
 - Andere Teams mit Lagern (`LegeExpeditionAn` in `kern/Teams`) kennen Rivalen, Zuschauer und den Block im Kopf noch nicht. So anschließen wie die Expedition des Spielers.
+
+# FIX-7, Reste aus RED-C und dem Wetter (S4c, freigegeben am 25.12.2026, 12:00 Uhr)
+
+1. **Zwölf fehlende Prüfungen.** Liste „Noch unbemerkt“ in `spiel/BERICHT_RED2_C.md`. Je Stelle eine Prüfung, die rot wird, wenn man die Stelle so verdreht, wie es dort steht. Beweisen, danach die Verdrehung zurücknehmen. Bemerkt sie inzwischen schon eine Prüfung, reicht das als Eintrag.
+2. **Zwei Vermutungen ansehen.** `BeginneRueckmarsch` fragt nicht, ob noch jemand oben ist. Beim Überspringen antwortet das Spiel auf Fragen anderer Teams immer mit Ja, es soll dieselbe Abwägung nehmen wie andere Leiter. Die übrigen sechs im Bericht nur lesen und kurz beantworten.
+3. **Bhutan.** Für Bhutan steht nicht fest, woher Hochträger kommen, eine Expedition mit Hochträgern bricht dort ab (`Kletterer/Hochtraeger.cs`, Liste `Herkunft`). Besten Vorschlag einbauen und als Frage vorlegen.
+4. **Monsun (W2).** In Nepal gibt es im Juli an 63 statt 96 % der Tage Niederschlag. Mehr Tage mit Niederschlag, dafür weniger je Tag, die Menge im Monat bleibt.
+5. **Kurze Schauer (B5).** Im Sommer dauert ein Teil des Regens nur zwei bis drei Stunden statt acht. Zahl der Regentage und Menge bleiben.
+6. **Harter Firn.** `Bewegung/Verhaeltnisse.cs` rechnet die Schneegrenze noch mit der alten Temperatur, auf die neue umstellen.
+
+Bei 4 bis 6 je 1.000 Touren Eiger-Nordwand, Westflanke und The Nose vorher und nachher auf demselben Stand. S4e ändert gleichzeitig `kern/Leiten`, `kern/Koerper` und den Wind in Tälern, dort nichts anfassen außer für die Prüfungen aus Punkt 1. Bericht `spiel/BERICHT_FIX7.md`.

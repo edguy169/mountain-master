@@ -98,3 +98,14 @@ Zwei Seiten fehlen noch: Rollen im Team vergeben (`Expedition.Rollen`, `GibRolle
 **Aus FIX-5c:** In `kern/Seiten/Spiel/SpielwerteExpedition.cs` fällt die Zeile weg, die vor `Lagerszenen.Tag()` mit `RemoveAll` und `Bekommtmit` alles streicht. Sonst kommen keine Nachrichten über andere an.
 
 **Aus FIX-6:** Nach dem Abbrechen steigt die Expedition erst ab (`Expedition.ZiehtAb`). Im Kopf der Seite „Abstieg“ zeigen, und „Weiter“ läuft von selbst bis unten durch und hält nur an, wenn etwas passiert.
+
+## Freigabe der Nachträge (25.12.2026, 12:00 Uhr)
+
+Der Nachtrag aus FIX-5b samt den Punkten aus FIX-5c und FIX-6 ist freigegeben. Dazu:
+
+1. **Pendeln** (S4b, `spiel/BERICHT_PENDELN.md`): Knöpfe und Texte auf der Seite Am Berg ansehen, ob alles ankommt, was der Kern liefert.
+2. **Allein weiter** (S4e): Die Frage „Außer dir geht keiner mehr mit. Gehst du allein weiter?“ auf der Expeditionsseite prüfen.
+3. **Alle 320 Karten.** Beim Aussuchen vor der Tour alle Gebirge aus dem Kartenprojekt anbieten, auch die Karten der letzten Nacht. Zehn Karten aus verschiedenen Gegenden öffnen (darunter eine Kletterwand, ein Vulkan, eine aus der Antarktis und die größte), je eine Tour losgehen lassen. Fehler der Karten in den Bericht, nicht selbst beheben, dort arbeitet der Betreuer.
+4. **Nächte einzeln nennen (Z1)**, wenn der Kletterer schätzt, wie lange es noch dauert.
+
+Danach folgt S8.2, die Seiten für die Abenteuer, das macht S4b. Deshalb am Ende im Bericht in wenigen Zeilen, wie man eine neue Art Tour in die Auswahl hängt.

@@ -47,3 +47,14 @@ Bericht `spiel/BERICHT_EICHEN_EVEREST.md`.
 ## Nachtrag (25.12.2026)
 
 Aus dem Gesamtlauf von WM-E sind drei Prüfungen rot. `Ein_treuer_Freund_haelt_sein_Wort` ist seit der Kälte im Zelt rot, bitte mit erledigen. Bei den Proben Bewegung (Pendeln) und Entscheiden (Tabelle fürs Suchen) kennt nur die alte Vorlage die neuen Regeln nicht, die Vorlage angleichen oder diese Fälle ausnehmen.
+
+# Zweiter Teil, Planer, Hochträger und Eisbruch (S4e, freigegeben am 25.12.2026, 12:00 Uhr)
+
+1. **Lager 1 im Planer.** Der Leiter setzt Lager 1 so, dass die Etappe mit Last an einem Tag hin und zurück geht, gerechnet mit den Leuten, die dort tragen.
+2. **Mindestausdauer der Hochträger**, einfach 4, solide 4, sehr gut 5, Spitze 6. Erst nach Punkt 1, danach plant der Leiter auch damit.
+3. **Weniger Wind im Eisbruch und im Tal darüber (T11).** Beides liegt im Windschatten. Eine einfache Regel, die auch für andere tief eingeschnittene Täler und Becken gilt, kein Sonderfall nur für den Everest. An der Prüfung des Wetters vorbei nichts ändern, am Grat bleibt der Wind, wie er gemessen ist.
+4. **Eisbruch (T6).** Zuerst die Stufe für brechendes Eis in der Karte prüfen, dann die Chance. Maßstab: 1963 ein Toter bei den Amerikanern, bei Hunderten Durchgängen.
+5. **Durst und Erfrierungen (P348).** Wer seit mindestens einem Tag nichts getrunken hat, sammelt überall 1,5 mal so viele Frostpunkte (`daten/koerper.json`, `frost_mal`, und `FrostJeStunde` in `Kaelte.cs`). Danach K2 1986 mit Abstieg nachrechnen, Ziel alle schwer erfroren. Kommt es nicht hin, nicht an der Zahl drehen, sondern im Bericht vorlegen.
+6. **Messen** wie im ersten Teil, je 60 Expeditionen für 19 und 37 sowie 12 und 20, je 30 für die anderen. Ziele: rund 80 %, rund die Hälfte, erster Gipfel bis Tag 55, an guten Tagen ruht rund ein Drittel, nicht mehr Tote als vor dem ersten Teil. The Nose, Eiger und Westflanke müssen gleich bleiben, außer durch Punkt 3 und 5.
+
+Bericht in `spiel/BERICHT_EICHEN_EVEREST.md` ergänzen, Eichliste nachziehen.
