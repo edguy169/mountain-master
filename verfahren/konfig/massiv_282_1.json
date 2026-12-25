@@ -1,0 +1,166 @@
+{
+ "nr": 229,
+ "name": "Ethiopian Highlands, Ras Dashen",
+ "ordner": "massiv_229_ethiopian_highlands_ras_dashen",
+ "stueck": "282.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  229
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32637,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  9,
+  10,
+  11
+ ],
+ "baumgrenze": 3200,
+ "schneegrenze": 9999,
+ "hauptwind_grad": 83,
+ "res": 5,
+ "bild_res": 10,
+ "gestein": {
+  "standard": "Basalt",
+  "fest": 1
+ },
+ "gipfel": [
+  {
+   "name": "Ras Dashen",
+   "lat": 13.23643,
+   "lon": 38.36846,
+   "z": 4550,
+   "id": "OBJ_AFRICA_ETHIOPIAN_HIGHLANDS_RAS_DASHEN",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "gras_bis": 4500,
+ "grenze_punkte": [
+  {
+   "name": "P0",
+   "lat": 13.2138,
+   "lon": 38.2702,
+   "art": "tal"
+  },
+  {
+   "name": "P1",
+   "lat": 13.2029,
+   "lon": 38.2948,
+   "art": "tal"
+  },
+  {
+   "name": "P2",
+   "lat": 13.1994,
+   "lon": 38.3222,
+   "art": "tal"
+  },
+  {
+   "name": "P3",
+   "lat": 13.1933,
+   "lon": 38.35,
+   "art": "tal"
+  },
+  {
+   "name": "P4",
+   "lat": 13.1993,
+   "lon": 38.385,
+   "art": "tal"
+  },
+  {
+   "name": "P5",
+   "lat": 13.2131,
+   "lon": 38.402,
+   "art": "tal"
+  },
+  {
+   "name": "P6",
+   "lat": 13.2359,
+   "lon": 38.4097,
+   "art": "tal"
+  },
+  {
+   "name": "P7",
+   "lat": 13.2544,
+   "lon": 38.3976,
+   "art": "tal"
+  },
+  {
+   "name": "P8",
+   "lat": 13.2732,
+   "lon": 38.3858,
+   "art": "tal"
+  },
+  {
+   "name": "P9",
+   "lat": 13.2766,
+   "lon": 38.3588,
+   "art": "tal"
+  },
+  {
+   "name": "P10",
+   "lat": 13.2686,
+   "lon": 38.3359,
+   "art": "tal"
+  },
+  {
+   "name": "P11",
+   "lat": 13.271,
+   "lon": 38.3112,
+   "art": "tal"
+  },
+  {
+   "name": "P12",
+   "lat": 13.2649,
+   "lon": 38.2945,
+   "art": "tal"
+  },
+  {
+   "name": "P13",
+   "lat": 13.2497,
+   "lon": 38.292,
+   "art": "tal"
+  },
+  {
+   "name": "P14",
+   "lat": 13.2413,
+   "lon": 38.2841,
+   "art": "tal"
+  },
+  {
+   "name": "P15",
+   "lat": 13.228,
+   "lon": 38.2827,
+   "art": "tal"
+  },
+  {
+   "name": "P16",
+   "lat": 13.2198,
+   "lon": 38.2766,
+   "art": "tal"
+  }
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "schnee_ab": 9999,
+ "lawine_faktor": 0,
+ "offen_punkte": [
+  "Der Anmarsch von Sankaber über den Bwahit-Pass beginnt in der Karte erst im Meshaha-Tal, der Teil davor liegt im Westen außerhalb.",
+  "Lager Chennek liegt außerhalb der Karte.",
+  "Alle Wegpunkte der Routen sind geschätzt, der Weg von Ferret und Galinier (1841) ist unbekannt.",
+  "Das grobe Höhenmodell zeigt den Gipfel rund 25 m zu niedrig, er ist auf 4.550 m angehoben.",
+  "Baumgrenze (3.200 m, darüber kaum Bäume) und Obergrenze der Wiesen (4.500 m) sind geschätzt. Wiese und Geröll trennt das Programm nach dem Satellitenbild, Felder der Bauern sind nicht eigens eingetragen.",
+  "Schnee fällt dort selten und bleibt nicht liegen, deshalb gibt es keine Lawinen und kein Eis."
+ ]
+}
