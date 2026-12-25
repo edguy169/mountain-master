@@ -1,6 +1,6 @@
 # Bericht FIX-W, Wetter in kalten und stürmischen Gegenden
 
-Stand 24.12.2026. Auftrag in `spiel/AUFTRAG_FIX.md`, letzter Abschnitt.
+Stand 25.12.2026. Auftrag in `spiel/AUFTRAG_FIX.md`, letzter Abschnitt.
 
 ## Kurz gesagt
 
@@ -78,9 +78,9 @@ Die Zahlen stehen in `daten/koerper.json` unter `zelt_mit_schlafsack`, die Rechn
 
 Mit Können 5 kommt weiter keiner zum Nordpol, sie geben auf, weil das Essen nicht reicht. Die Antarktis quer dauert mit Können 5 bis in den Herbst, und dann wird es zu kalt. Beides ist glaubhaft.
 
-**Eiger, je 1.000 Touren.** Nordwand und Westflanke sind vorher und jetzt bis auf die letzte Zahl gleich. Dort wird im Biwaksack geschlafen, nicht im Zelt.
+**Eiger, je 1.000 Touren.** Nordwand und Westflanke sind vorher und jetzt bis auf die letzte Zahl gleich. Vermutlich, weil dort niemand im Zelt schläft.
 
-**Everest, je 30 Expeditionen, 1963**
+**Everest 1963, je 30 oder 60 Expeditionen**
 
 | Team | Wetter und Zelt | Expeditionen | Mit Gipfel | Oben im Schnitt | Tote je 100 Leute | Mit Toten | Erster Gipfel |
 |---|---|---|---|---|---|---|---|
@@ -226,7 +226,7 @@ Beide Fälle beruhten darauf, dass der Wind ins Zelt weht.
 
 - **Fremde Prüfungen, die auch rot werden könnten.** `Jeder_Schluessel_im_Code_hat_einen_englischen_Text` (die Namen `felder.mmf` und `nachbarn.mmn`) gehört WM-E.
 - `Sturm_auf_8300_m` ist grün, rechnet aber mit minus 50 Grad in der Luft selbst. So kalt ist es dort nie, sie prüft also nur noch die Tabelle.
-- **Offen.** Die Szenenprüfungen und der Notfall auf dem allerletzten Stand liefen beim Schreiben noch. Die fünf schwächeren Everest-Teams aus `BERICHT_S4e.md` sind nicht neu gerechnet.
+- **Offen.** Alle 17 Szenenprüfungen sind auf dem letzten Stand grün. Die acht Notfalltouren waren mit der neuen Kälte grün, ein zweiter Lauf auf dem letzten Stand brach ab, weil der Speicher des Rechners nicht reichte. Die fünf schwächeren Everest-Teams aus `BERICHT_S4e.md` sind nicht neu gerechnet.
 - In `wetter.py` habe ich eine alte Grenze gelockert: Der Mai am Everest musste 1,6-mal so viele gute Tage haben wie der Juli, jetzt 1,25-mal. Mit dem gemessenen Wind sind es 34 gegen 25 %.
 - Einen Gesamtlauf aller Prüfungen habe ich nicht gemacht, nur die betroffenen Gruppen. Einige Prüfungen brauchten hier länger als ihre fünf Sekunden, weil auf dem Rechner viel nebenher lief.
 
