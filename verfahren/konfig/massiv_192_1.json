@@ -1,0 +1,738 @@
+{
+ "nr": 158,
+ "name": "Peilstein",
+ "ordner": "massiv_158_peilstein",
+ "stueck": "192.1",
+ "art": "Klettergarten",
+ "welle": 3,
+ "landschaft": "klettergarten",
+ "epsg": 32633,
+ "halbkugel": "N",
+ "scan_quellen": [
+  "oesterreich",
+  "copernicus"
+ ],
+ "hoehen_name": "ALS-DTM, Bundesamt für Eich- und Vermessungswesen (1 m)",
+ "hinweise_hoehen": [
+  "ALS-DTM, Bundesamt für Eich- und Vermessungswesen (1 m), CC BY 4.0, Nennung BEV",
+  "Copernicus DEM GLO-30 (30 m), frei auch für Verkauf, Nennung ESA und Copernicus"
+ ],
+ "hauptwind_grad": 259,
+ "baumgrenze": 1950,
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 0
+ },
+ "felsfarbe": [
+  0.72,
+  0.7,
+  0.65
+ ],
+ "gipfel": [
+  {
+   "id": "NEU|Peilstein|Peilstein",
+   "name": "Peilstein",
+   "lat": 48.0147756,
+   "lon": 16.0521394,
+   "z": 718.9
+  }
+ ],
+ "wege_zwischen": [],
+ "felsen": [
+  {
+   "kurz": "peilstein",
+   "name": "Peilstein",
+   "nullpunkt": [
+    578444,
+    5318503
+   ],
+   "umkreis_m": 60,
+   "recherche": "NEU_Peilstein_Peilstein",
+   "fuss": [
+    [
+     -277,
+     -147
+    ],
+    [
+     -250,
+     -95
+    ],
+    [
+     -212,
+     -90
+    ],
+    [
+     -175,
+     -35
+    ],
+    [
+     -60,
+     -20
+    ],
+    [
+     18,
+     -25
+    ]
+   ],
+   "teile": [
+    {
+     "nullpunkt": [
+      578444,
+      5318503
+     ],
+     "recherche": "NEU_Peilstein_Peilstein",
+     "netz_m": 0.5,
+     "feld_min_m": 6.3,
+     "breite_m": 11,
+     "hoehe_m": 12,
+     "tiefe": 22,
+     "absatz_m": 5,
+     "oben_plus": 2,
+     "glatt": 4,
+     "mind_hoehe": 8,
+     "flanke": 2,
+     "suche": 4000,
+     "kurz": "grosse_wand",
+     "name": "Große Peilsteinwand",
+     "fuss": [
+      [
+       -158,
+       -21
+      ],
+      [
+       -170,
+       -21
+      ],
+      [
+       -181,
+       -23
+      ],
+      [
+       -188,
+       -31
+      ],
+      [
+       -193,
+       -38
+      ],
+      [
+       -199,
+       -46
+      ],
+      [
+       -205,
+       -54
+      ],
+      [
+       -208,
+       -62
+      ],
+      [
+       -207,
+       -70
+      ]
+     ],
+     "oben": [
+      [
+       -160,
+       -29
+      ],
+      [
+       -167,
+       -29
+      ],
+      [
+       -173,
+       -31
+      ],
+      [
+       -176,
+       -36
+      ],
+      [
+       -180,
+       -42
+      ],
+      [
+       -185,
+       -49
+      ],
+      [
+       -192,
+       -54
+      ],
+      [
+       -197,
+       -62
+      ],
+      [
+       -197,
+       -69
+      ]
+     ],
+     "streifen": [
+      {
+       "name": "HUGO_FABIAN_RISS",
+       "bei": [
+        -186,
+        -29
+       ]
+      },
+      {
+       "name": "D_ALTEN_MOSER",
+       "bei": [
+        -195,
+        -41
+       ]
+      },
+      {
+       "name": "BG_KAMIN",
+       "bei": [
+        -204,
+        -53
+       ]
+      }
+     ]
+    },
+    {
+     "nullpunkt": [
+      578444,
+      5318503
+     ],
+     "recherche": "NEU_Peilstein_Peilstein",
+     "netz_m": 0.5,
+     "feld_min_m": 6.3,
+     "breite_m": 11,
+     "hoehe_m": 12,
+     "tiefe": 22,
+     "absatz_m": 5,
+     "oben_plus": 2,
+     "glatt": 4,
+     "mind_hoehe": 8,
+     "flanke": 2,
+     "suche": 4000,
+     "kurz": "vegetarierwand",
+     "name": "Vegetarierwand",
+     "fuss": [
+      [
+       -203,
+       -76
+      ],
+      [
+       -209,
+       -76
+      ],
+      [
+       -215,
+       -80
+      ],
+      [
+       -219,
+       -85
+      ],
+      [
+       -218,
+       -92
+      ],
+      [
+       -215,
+       -100
+      ],
+      [
+       -212,
+       -105
+      ],
+      [
+       -207,
+       -111
+      ],
+      [
+       -206,
+       -116
+      ]
+     ],
+     "oben": [
+      [
+       -198,
+       -80
+      ],
+      [
+       -197,
+       -84
+      ],
+      [
+       -198,
+       -87
+      ],
+      [
+       -202,
+       -89
+      ],
+      [
+       -204,
+       -93
+      ],
+      [
+       -204,
+       -100
+      ],
+      [
+       -203,
+       -106
+      ],
+      [
+       -202,
+       -110
+      ],
+      [
+       -202,
+       -115
+      ]
+     ],
+     "streifen": [
+      {
+       "name": "VEGETARIERKANTE",
+       "bei": [
+        -219,
+        -85
+       ]
+      },
+      {
+       "name": "TERZETTKAMIN",
+       "bei": [
+        -216,
+        -98
+       ]
+      },
+      {
+       "name": "ALPENKLUBSTEIG",
+       "bei": [
+        -207,
+        -111
+       ]
+      }
+     ]
+    },
+    {
+     "nullpunkt": [
+      578444,
+      5318503
+     ],
+     "recherche": "NEU_Peilstein_Peilstein",
+     "netz_m": 0.5,
+     "feld_min_m": 6.3,
+     "breite_m": 11,
+     "hoehe_m": 12,
+     "tiefe": 26,
+     "absatz_m": 5,
+     "oben_plus": 2,
+     "glatt": 4,
+     "mind_hoehe": 8,
+     "flanke": 2,
+     "suche": 4000,
+     "kurz": "cimone",
+     "name": "Cimone",
+     "rund": true,
+     "fuss": [
+      [
+       -231,
+       -66
+      ],
+      [
+       -236,
+       -57
+      ],
+      [
+       -244,
+       -57
+      ],
+      [
+       -250,
+       -57
+      ],
+      [
+       -256,
+       -50
+      ],
+      [
+       -261,
+       -53
+      ],
+      [
+       -262,
+       -62
+      ],
+      [
+       -261,
+       -70
+      ],
+      [
+       -256,
+       -76
+      ],
+      [
+       -254,
+       -85
+      ],
+      [
+       -250,
+       -90
+      ],
+      [
+       -245,
+       -88
+      ],
+      [
+       -243,
+       -82
+      ],
+      [
+       -236,
+       -79
+      ],
+      [
+       -231,
+       -74
+      ]
+     ],
+     "oben": [
+      [
+       -238,
+       -72
+      ],
+      [
+       -239,
+       -70
+      ],
+      [
+       -242,
+       -69
+      ],
+      [
+       -245,
+       -68
+      ],
+      [
+       -247,
+       -68
+      ],
+      [
+       -248,
+       -69
+      ],
+      [
+       -249,
+       -70
+      ],
+      [
+       -249,
+       -72
+      ],
+      [
+       -248,
+       -74
+      ],
+      [
+       -247,
+       -76
+      ],
+      [
+       -246,
+       -77
+      ],
+      [
+       -244,
+       -77
+      ],
+      [
+       -243,
+       -77
+      ],
+      [
+       -241,
+       -77
+      ],
+      [
+       -239,
+       -75
+      ]
+     ],
+     "streifen": [
+      {
+       "name": "PAM_PAM_PFEILER",
+       "bei": [
+        -262,
+        -63
+       ]
+      }
+     ]
+    },
+    {
+     "nullpunkt": [
+      578444,
+      5318503
+     ],
+     "recherche": "NEU_Peilstein_Peilstein",
+     "netz_m": 0.5,
+     "feld_min_m": 6.3,
+     "breite_m": 11,
+     "hoehe_m": 12,
+     "tiefe": 22,
+     "absatz_m": 5,
+     "oben_plus": 2,
+     "glatt": 4,
+     "mind_hoehe": 8,
+     "flanke": 2,
+     "suche": 4000,
+     "kurz": "uhuwinkel",
+     "name": "Uhuwinkel",
+     "fuss": [
+      [
+       -269,
+       -131
+      ],
+      [
+       -270,
+       -137
+      ],
+      [
+       -274,
+       -142
+      ],
+      [
+       -277,
+       -147
+      ],
+      [
+       -280,
+       -152
+      ],
+      [
+       -285,
+       -155
+      ]
+     ],
+     "oben": [
+      [
+       -263,
+       -135
+      ],
+      [
+       -263,
+       -140
+      ],
+      [
+       -266,
+       -146
+      ],
+      [
+       -269,
+       -150
+      ],
+      [
+       -273,
+       -155
+      ],
+      [
+       -280,
+       -160
+      ]
+     ],
+     "streifen": [
+      {
+       "name": "JAHNPFEILER",
+       "bei": [
+        -276,
+        -145
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "linien": {
+  "MM_NEU_PEILSTEIN_HUGO_FABIAN_RISS": {
+   "wand": "grosse_wand",
+   "bei": [
+    [
+     -186,
+     -29
+    ]
+   ]
+  },
+  "MM_NEU_PEILSTEIN_D_ALTEN_MOSER": {
+   "wand": "grosse_wand",
+   "bei": [
+    [
+     -195,
+     -41
+    ]
+   ]
+  },
+  "MM_NEU_PEILSTEIN_BG_KAMIN": {
+   "wand": "grosse_wand",
+   "bei": [
+    [
+     -204,
+     -53
+    ]
+   ]
+  },
+  "MM_NEU_PEILSTEIN_VEGETARIERKANTE": {
+   "wand": "vegetarierwand",
+   "bei": [
+    [
+     -219,
+     -85
+    ]
+   ]
+  },
+  "MM_NEU_PEILSTEIN_TERZETTKAMIN": {
+   "wand": "vegetarierwand",
+   "bei": [
+    [
+     -216,
+     -98
+    ]
+   ]
+  },
+  "MM_NEU_PEILSTEIN_ALPENKLUBSTEIG": {
+   "wand": "vegetarierwand",
+   "bei": [
+    [
+     -207,
+     -111
+    ]
+   ]
+  },
+  "MM_NEU_PEILSTEIN_PAM_PAM_PFEILER": {
+   "wand": "cimone",
+   "bei": [
+    [
+     -262,
+     -63
+    ]
+   ]
+  },
+  "MM_NEU_PEILSTEIN_JAHNPFEILER": {
+   "wand": "uhuwinkel",
+   "bei": [
+    [
+     -276,
+     -145
+    ]
+   ]
+  },
+  "MM_NEU_PEILSTEIN_LEICHTESTER_WEG": {
+   "hang": 1,
+   "bei": [
+    [
+     -223,
+     -68
+    ],
+    [
+     -224,
+     -91
+    ],
+    [
+     -216,
+     -131
+    ],
+    [
+     18,
+     -25
+    ]
+   ],
+   "umweg": {
+    "0": [
+     [
+      -228,
+      -85
+     ]
+    ],
+    "1": [
+     [
+      -222,
+      -98
+     ],
+     [
+      -215,
+      -103
+     ],
+     [
+      -215,
+      -109
+     ],
+     [
+      -214,
+      -114
+     ],
+     [
+      -213,
+      -118
+     ],
+     [
+      -210,
+      -121
+     ],
+     [
+      -212,
+      -123
+     ]
+    ],
+    "2": [
+     [
+      -206,
+      -138
+     ],
+     [
+      -197,
+      -142
+     ],
+     [
+      -183,
+      -138
+     ],
+     [
+      -176,
+      -130
+     ],
+     [
+      -173,
+      -119
+     ],
+     [
+      -159,
+      -103
+     ],
+     [
+      -120,
+      -65
+     ],
+     [
+      -60,
+      -35
+     ]
+    ]
+   }
+  },
+  "MM_NEU_PEILSTEIN_ABSTIEG": "folgt:MM_NEU_PEILSTEIN_LEICHTESTER_WEG"
+ },
+ "offen_punkte": [
+  "Die Felsen sind nach den Namen der Landkarte gesetzt, die Umrisse stammen aus dem Laserscan. Wo genau an der Wand die einzelnen Routen beginnen, ist geschätzt.",
+  "Der Uhuwinkel mit dem Jahnpfeiler hat in der Landkarte keinen Namen. Er liegt nach der Beschreibung zwischen Falkenwand und Hahnenkamm.",
+  "Der leichteste Weg beginnt unter den Wänden und nicht am Parkplatz Holzschlag, der weit außerhalb der Karte liegt. Er folgt der in der Landkarte benannten Cimone-Rinne. Der Weg vom Ausstieg zum Gipfel ist teilweise geschätzt."
+ ],
+ "orte_lage": {
+  "Peilstein": {
+   "lat": 48.0147756,
+   "lon": 16.0521394
+  },
+  "Peilsteinhaus": {
+   "lat": 48.0149613,
+   "lon": 16.051513
+  }
+ },
+ "feldgroesse_m": 40
+}

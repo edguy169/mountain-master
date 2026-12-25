@@ -31,6 +31,7 @@ Begonnen 24.12.2026, 22:19. Laufend ergänzt.
 | 43.2 | Ogawayama, Yaneiwa | 445 | 12 | Beide Prüfungen ja. Drei Türme aus dem Laserscan, Recherche lag bis 400 m daneben. Einstiege geschätzt. |
 | 191.1 | Peak District | 721 | 36 | Beide Prüfungen ja. Kanten nachgebaut und mit 22 bis 34 m zu hoch, die feinen englischen Höhen waren die ganze Nacht gesperrt. Später neu bauen. |
 | 180.1 | Cornwall | 747 | 24 | Beide Prüfungen ja. Klippen nachgebaut. Commando Ridge lag 250 m daneben, berichtigt. Sieben Routen am Land’s End ohne Linie, Verlauf unbekannt. |
+| 192.1 | Peilstein | 304 | 10 | Beide Prüfungen ja. Vier Wände aus dem Laserscan nach den Namen der Landkarte. Einstiege und Lage des Uhuwinkels geschätzt. |
 
 ## Hängt
 Keine Karte. Peilstein (192.1) ist als letzte in Arbeit.
