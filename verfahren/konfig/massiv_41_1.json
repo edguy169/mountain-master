@@ -1,0 +1,112 @@
+{
+ "nr": 49,
+ "name": "Hida-Gebirge, Norden",
+ "ordner": "massiv_49_hida_gebirge_norden",
+ "stueck": "41.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  49,
+  50
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32653,
+ "hoehen": [
+  "japan",
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  8,
+  9,
+  10
+ ],
+ "baumgrenze": 2450,
+ "schneegrenze": 4200,
+ "hauptwind_grad": 273,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Tsurugi-dake",
+   "lat": 36.623325,
+   "lon": 137.617055,
+   "z": 2999,
+   "id": "OBJ_EAST_ASIA_OCEANIA_JAPAN_TSURUGI_DAKE",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 32 m neben der Kartenliste"
+  },
+  {
+   "name": "Shirouma-dake",
+   "lat": 36.75855,
+   "lon": 137.75843,
+   "z": 2932,
+   "id": "NEU|Hida-Gebirge|Shirouma-dake",
+   "suche_m": 150
+  },
+  {
+   "name": "Kashimayari-ga-take",
+   "lat": 36.624541,
+   "lon": 137.747071,
+   "z": 2889,
+   "id": "OBJ_EAST_ASIA_OCEANIA_JAPAN_KASHIMAYARI_GA_TAKE",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 72 m neben der Kartenliste"
+  },
+  {
+   "name": "Goryū-dake",
+   "lat": 36.658385,
+   "lon": 137.752748,
+   "z": 2814,
+   "id": "OBJ_EAST_ASIA_OCEANIA_JAPAN_GORYU_DAKE",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 99 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 2850,
+ "offen_punkte": [
+  "Geschätzt: Baumgrenze 2450 m, Wiese bis 2850 m, Gestein Granit überall.",
+  "Unterer Komado Grat und Talschlucht der Arasawa Innenwand sind geschätzt."
+ ],
+ "grenze_ring": {
+  "kern_m": 1200,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "orte_korrektur": {
+  "Kenzanso (früher Tsurugisawa Hütte)": {
+   "lat": 36.60927,
+   "lon": 137.61223,
+   "z": 2469
+  },
+  "Babajima Haus": {
+   "lat": 36.64723,
+   "lon": 137.55403,
+   "z": 747
+  },
+  "Goryu Sanso": {
+   "lat": 36.66363,
+   "lon": 137.7602,
+   "z": 2490
+  },
+  "Hakuba Sanso": {
+   "lat": 36.75529,
+   "lon": 137.75706,
+   "z": 2830
+  }
+ },
+ "wegpunkte_grund": "OpenStreetMap"
+}

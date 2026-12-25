@@ -326,7 +326,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 254.1 Altai, Belukha | 1 | 113 | Copernicus 30 m |
 | [ ] | 255.1 Altai, Khüiten Peak | 1 | 113 | Copernicus 30 m |
 | [x] | 40.1 Hida-Gebirge, Hotaka-dake | 4 | 204 | Copernicus 30 m |
-| [ ] | 41.1 Hida-Gebirge, Norden | 4 | 440 | Copernicus 30 m |
+| [x] | 41.1 Hida-Gebirge, Norden | 4 | 440 | Copernicus 30 m |
 | [x] | 42.1 Tanigawa-Gebirge | 2 | 127 | Copernicus 30 m |
 | [ ] | 43.1 Akaishi-Gebirge, Aka-dake | 4 | 730 | Copernicus 30 m |
 | [x] | 47.1 Übrige Berge in Japan, Myōgi | 1 | 113 | Copernicus 30 m |

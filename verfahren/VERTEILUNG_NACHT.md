@@ -329,7 +329,7 @@ Japan und Huangshan macht seit 00:45 Uhr Liste P (E-Chat), diese Karten hier nic
 ## Liste P, Japan und Huangshan (E-Chat, seit 00:45 Uhr)
 
 - [x] 40.1 Hida-Gebirge, Hotaka-dake, 204 km², Kita-Hotaka-dake mit Takidani ohne Lage, Byōbu-iwa am Hotaka ohne Lage
-- [ ] 41.1 Hida-Gebirge, Norden, 440 km²
+- [x] 41.1 Hida-Gebirge, Norden, 440 km²
 - [x] 42.1 Tanigawa-Gebirge, 127 km²
 - [ ] 43.1 Akaishi-Gebirge, Aka-dake, 730 km²
 - [x] 47.1 Übrige Berge in Japan, Myōgi, 113 km²
