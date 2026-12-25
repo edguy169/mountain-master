@@ -229,7 +229,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [ ] 257.1 Ndoto Mountains, 113 km²
 - [x] 97.1 Mount Kenya, 134 km²
 - [x] 98.1 Drakensberg, Mont-aux-Sources, 113 km², Gipfel weit weg: Mont-aux-Sources 1,9 km
-- [ ] 99.1 Drakensberg, Giant's Castle, 382 km²
+- [x] 99.1 Drakensberg, Giant's Castle, 382 km²
 - [x] 100.1 Drakensberg, Champagne Castle, 113 km²
 - [x] 237.1 Rwenzori, 283 km², Gipfel weit weg: Mount Baker 2,7 km
 - [x] 227.1 Mulanje Massif, 113 km²
