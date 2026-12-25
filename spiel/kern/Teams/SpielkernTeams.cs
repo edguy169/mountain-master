@@ -158,7 +158,7 @@ public sealed partial class Spielkern
     {
         var x = Gemeinschaft ?? throw new InvalidOperationException("Erst BeginneMitAnderen"); var r = Gelaende!.Route(route) ?? throw new ArgumentException("Diese Route gibt es hier nicht: " + route); var linie = Linien.Linie.Aus(r); if (PlaneExpedition(leiter, leute, hochtraeger, linie, tag, flaschen) is not { } v) return null; var karte = v.Karte;
         BeginneTour(leute.Select(l => l.Nummer), karte.Feld(0), tag); var e = new Expedition(Expeditionsplaner, Koerperregeln, Gemuetsregeln, Basislagerregeln, karte, v.Plan, leute.Select(l => new Expeditionsteilnehmer(l) { Hochtraeger = hochtraeger.Contains(l.Nummer) }), leiter, tag, tage, karte.Feld(0), l => FeldVon(karte, l), Wuerfel) { Gipfelhoehe = Gelaende.Z[linie.Ziel] };
-        (e.Neuland, e.Rekord) = WasNeuWaere(linie, v.Plan.Flaschen, tag.AddDays((int)v.Plan.Tage)); MitNachbarn(MitUmstaenden(e)); return x.Nimm(new Team { Nr = x.NaechsteNr, Art = Teamart.Eigen, Expedition = e, Karte = karte, Linie = linie, Ziel = r.Ziel, Route = route, Will = will, TageUebrig = tage });
+        (e.Neuland, e.Rekord) = WasNeuWaere(linie, v.Plan.Flaschen, tag.AddDays((int)v.Plan.Tage)); MitNachbarn(MitUmstaenden(e)); e.MitRollen(); return x.Nimm(new Team { Nr = x.NaechsteNr, Art = Teamart.Eigen, Expedition = e, Karte = karte, Linie = linie, Ziel = r.Ziel, Route = route, Will = will, TageUebrig = tage });
     }
 
     // ---- Firmen (P166) ----------------------------------------------------------------------------------------------------------------------------------------

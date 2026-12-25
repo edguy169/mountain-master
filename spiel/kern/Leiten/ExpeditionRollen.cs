@@ -13,6 +13,8 @@ public sealed partial class Expedition
     /// ANNAHME: Der Leiter behält das Leiten und gibt die Rollen anderen. Hochträger bekommen keine, und die Verbindung gibt es nur, wenn welche dabei sind.
     /// </summary>
     public IReadOnlyDictionary<Teamrolle, int> Rollen { get { if (!_vergeben) { _vergeben = true; foreach (var r in Leiten.Rollen.Alle) Besetze(r); } return _rollen; } }
+    /// <summary>Beim Beginn, sobald feststeht, wer da ist. Sonst stünden sie erst im Spielstand, wenn jemand sie angesehen hat.</summary>
+    internal Expedition MitRollen() { _vergeben = false; _ = Rollen; return this; }
     public int? Rolle(Teamrolle r) => Rollen.TryGetValue(r, out int n) ? n : null;
     private bool GibtEsRolle(Teamrolle r) => Leute.Count >= Leiten.Rollen.AbLeuten && (r != Teamrolle.Verbindung || Leute.Any(x => x.Hochtraeger));
     private void Besetze(Teamrolle r) { _rollen.Remove(r); if (GibtEsRolle(r) && Leiten.Rollen.Bester(r, Da.Where(x => !x.Hochtraeger && x.Nummer != Leiter && !x.BleibtUnten || r == Teamrolle.Arzt && !x.Hochtraeger && x.Nummer != Leiter).Select(x => new Rollenanwaerter(x.Nummer, x.M.Wer, Chef.M.Vertraut?.Invoke(x.Nummer) ?? 50, x.ArztVonBeruf)), _eisroute ??= SchwersteIstEis()) is { } n) _rollen[r] = n; }

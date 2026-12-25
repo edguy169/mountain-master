@@ -95,7 +95,7 @@ public sealed partial class Spielkern
     {
         var m = Marsch is { Angekommen: true } a ? a : throw new InvalidOperationException("Sie sind noch nicht da"); var da = m.Leute.Where(l => l.M.Lebt && !l.Aufgegeben).ToArray(); int leiter = da.Any(l => l.Nummer == m.Leiter) ? m.Leiter : da.MaxBy(l => l.M.Koerper.Koennen(Faehigkeit.Fuehrung))!.Nummer;
         var x = BeginneExpedition(vorhaben, da.Select(l => l.M).Concat(hochtraeger).ToArray(), hochtraeger.Select(h => h.Nummer).ToHashSet(), leiter, m.Heute, tage, gehtage, nurDieExpedition); foreach (var l in da) if (m.FehltNoch(l) is > 0 and var n) x.Von(l.Nummer).KommtAm = m.Heute.AddDays(n);
-        x.Verliere(m.Verloren); Marsch = null; return x;
+        x.Verliere(m.Verloren); Marsch = null; return x.MitRollen();
     }
 
     // ---- Tage im Basislager, mit Speichern (P78, P325) ----------------------------------------------------------------------------------------------

@@ -58,7 +58,7 @@ public sealed class Bergfassung
             bool ja = was switch
             {
                 "gelaende" => Eins(werte, l.Gelaende), "wetter" => Mehrere(werte, l.Wetter), "zeit" => Eins(werte, l.Zeit), "eigenschaft" => Mehrere(werte, l.Eigenschaften),
-                "leute" => werte[0] switch { "zweit" => l.Zahl == 2, "viele" => l.Zahl >= 3, _ => l.Allein is bool a && werte[0] == (a ? "allein" : "gruppe") }, "richtung" => Eins(werte, l.Richtung), "boden" => l.SchneeLiegt,
+                "leute" => werte[0] switch { "zweit" => l.Zahl == 2, "viele" => l.Zahl >= 3, _ => l.Allein is bool a && werte[0] == (a ? "allein" : "gruppe") }, "richtung" => Eins(werte, l.Richtung), "boden" => l.SchneeLiegt == (werte[0] == "schnee"),
                 "schnee" => Eins(werte, l.Schnee), "teil" => Eins(werte, l.Teil), "zustand" => Mehrere(werte, l.Zustaende), "unterkunft" => Eins(werte, l.Unterkunft),
                 "ursache" => Eins(werte, l.Ursache), "stelle" => Eins(werte, l.Stelle), "hilfe" => Eins(werte, l.Hilfe), "gegend" => Eins(werte, l.Gegend), "wer" => Eins(werte, l.Wer),
                 _ => false,

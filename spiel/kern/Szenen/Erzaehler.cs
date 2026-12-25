@@ -145,7 +145,7 @@ public sealed class Erzaehler
     private List<string> Wetterworte(int feld, DateOnly tag, double uhr, Bewegung.Wetterlage w)
     {
         var l = new List<string>(3); var welt = _k.Welt!; bool trocken = !w.Niederschlag && !w.Gewitter && !w.Nebel; var u = welt.Luft(feld, tag, uhr);
-        if (trocken) l.Add(welt.Wetter.Um(welt.Zone, _k.Gelaende!.Z[feld], tag, uhr).Phase == Phase.Gut ? "klar" : "trueb"); if (w.Sturm) l.Add("sturm"); else if (w.Wind == Windstufe.Kraeftig) l.Add("wind");
+        if (trocken) l.Add(welt.Wetter.Um(welt.Zone, _k.Gelaende!.Z[feld], tag, uhr).Phase == Phase.Gut ? "klar" : "trueb"); if (trocken && !w.Sturm) l.Add("gut"); if (w.Sturm) l.Add("sturm"); else if (w.Wind == Windstufe.Kraeftig) l.Add("wind");
         if (w.Niederschlag) l.Add(w.Grad > 1 ? "regen" : "schneefall"); if (w.Nebel) l.Add("nebel"); if (w.Gewitter) l.Add("gewitter"); if (w.Gefroren) l.Add("frost"); if (u.Gefuehlt < _r.KaelteUnter) l.Add("kalt"); return l;
     }
 
