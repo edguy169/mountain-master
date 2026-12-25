@@ -102,6 +102,12 @@ public interface ILeute
     void Trainiert(int wer, Faehigkeit f, double tage);
     /// <summary>Er hat sich zuhause erholt.</summary>
     void Erholt(int wer, double tage);
+    /// <summary>Er war im Klettergarten oder am gefrorenen Wasserfall. Dort geht es auch über das hinaus, was man zuhause lernt (P56).</summary>
+    void Klettergarten(int wer, Faehigkeit f, double tage) => Trainiert(wer, f, tage);
+    /// <summary>Er hat so viele Tage gearbeitet. Passende Arbeit bringt Lernpunkte und hält die Form (P56, P62).</summary>
+    void HatGearbeitet(int wer, string beruf, double tage) { }
+    /// <summary>Der Spieler hat den heutigen Tag zuhause verbracht. <paramref name="ruhe"/> ist der Teil des freien Tages, an dem er sich ausgeruht hat (P134).</summary>
+    void LebteTag(int wer, bool arbeitet, double ruhe) { }
     /// <summary>Er hat sich verletzt oder ist krank und fällt bis zu diesem Tag aus. Liegt er schon länger, gilt das spätere Datum.</summary>
     void Verletze(int wer, DateOnly bis, int schwere);
     /// <summary>Der eine Weg, auf dem jemand stirbt, egal wo und woran. Meldet <see cref="Gestorben"/>. Ist er schon tot, passiert nichts.</summary>

@@ -116,6 +116,7 @@ public sealed partial class Fernthema : FernPlatzhalter
         if (a.Haken is not null || a.Seile is not null) { var g = Gegend(x.Karte); g.Sichere(); g.Zustand.Haken = Bergzustand.HakenPlus(g.Zustand.Haken, a.Haken); g.Zustand.Seile = Bergzustand.SeilePlus(g.Zustand.Seile, a.Seile, Wetter.TagNr(K.Heute) - R.SeileTage); g.Neu(); }
         foreach (var (wer, was) in a.Gelernt) if (was.Length > 0 && K.Bestand.Lebt(wer)) Melde(new AmBergGelernt(wer, was));
         foreach (var (wer, zu, v, s) in a.Folgen) if (K.Bestand.Lebt(wer) && K.Bestand.Lebt(zu)) K.Beziehungen.Aendere(wer, zu, v, s);
+        foreach (var (kosten, fuer) in a.Rettung) K.Zeit.Gerettet(f, fuer, kosten);
         foreach (int w in a.SahAlles) if (K.Bestand.Lebt(w)) Sah(w, x.Route); Melde(new FerneTourVorbei(f, a.Hoechster, a.Stunden, a.Versuche, x.Expedition, a.Hochtraegertote));
         bool neu = a.Geschafft && Begangen(x.Karte, x.Route) is { } e && e.Tag == a.Gipfeltag && e.Leute.Any(a.Durch.Contains); K.Zeit.BeendeBerg(f, new Bergergebnis(a.Oben.Where(f.Leute.Contains).ToArray(), a.Oben.Length > 0 || a.Geschafft ? a.Gipfeltag : null, x.Route, neu, a.Flaschen));
     }

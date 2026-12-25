@@ -63,6 +63,13 @@ public sealed partial class Geldthema
         return Dienst(Beruf(wer), g, ImSueden(wer), IstSpieler(wer), tag);
     }
 
+    public string LerntBei(int wer, DateOnly tag)
+    {
+        if (!Arbeitet(wer, tag)) return "";
+        var g = _geld[wer]; string b = Beruf(wer);
+        return b != Berufe.Student ? b : g.Lernt == Berufe.Lehrer && Studientag(g, ImSueden(wer), tag) ? "LEHRAMT" : "";
+    }
+
     // ---- Urlaub ---------------------------------------------------------------------------------------------------------------------
 
     public int Urlaubsrest(int wer, int jahr)

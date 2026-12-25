@@ -82,14 +82,16 @@ internal sealed class Gesundheit
     public bool Schlaganfall, Infarkt, Herzschaden;
     /// <summary>Verfassung und Trauer an dem Tag, der dabeisteht (P54).</summary>
     public double Kopf = 100, Trauer; public int KopfAm, TrauerAm;
+    /// <summary>So voll konnte die Energie an dem Tag noch werden (P60).</summary>
+    public double Zehrt = 100; public int ZehrtAm;
 
-    public bool Leer(int heute) => KrankBis < heute && Leiden.Count == 0 && Dauer.Count == 0 && !Schlaganfall && !Infarkt && !Herzschaden && Kopf >= 100 && Trauer <= 0;
+    public bool Leer(int heute) => KrankBis < heute && Leiden.Count == 0 && Dauer.Count == 0 && !Schlaganfall && !Infarkt && !Herzschaden && Kopf >= 100 && Trauer <= 0 && Zehrt >= 100;
 
     public JsonNode Schreibe() => new JsonObject
     {
         ["bis"] = KrankBis, ["leiden"] = new JsonArray(Leiden.Select(l => (JsonNode?)new JsonArray((int)l.Art, (int)l.Stufe, l.Ab, l.Tage, l.Rest)).ToArray()),
         ["dauer"] = new JsonArray(Dauer.Select(d => (JsonNode?)new JsonArray((int)d.Art, (int)d.Stufe)).ToArray()),
-        ["herz"] = (Schlaganfall ? 1 : 0) + (Infarkt ? 2 : 0) + (Herzschaden ? 4 : 0), ["kopf"] = new JsonArray(Kopf, KopfAm, Trauer, TrauerAm),
+        ["herz"] = (Schlaganfall ? 1 : 0) + (Infarkt ? 2 : 0) + (Herzschaden ? 4 : 0), ["kopf"] = Zehrt >= 100 ? new JsonArray(Kopf, KopfAm, Trauer, TrauerAm) : new JsonArray(Kopf, KopfAm, Trauer, TrauerAm, Zehrt, ZehrtAm),
     };
     public static Gesundheit Lies(JsonNode n)
     {
@@ -97,6 +99,7 @@ internal sealed class Gesundheit
         foreach (var l in n["leiden"]!.AsArray()) g.Leiden.Add(new((Zustandsart)l![0]!.GetValue<int>(), (Stufe)l[1]!.GetValue<int>(), l[2]!.GetValue<int>(), l[3]!.GetValue<int>(), l[4]!.GetValue<double>()));
         foreach (var d in n["dauer"]!.AsArray()) g.Dauer.Add(new((Zustandsart)d![0]!.GetValue<int>(), (Stufe)d[1]!.GetValue<int>()));
         var k = n["kopf"]!; (g.Kopf, g.KopfAm, g.Trauer, g.TrauerAm) = (k[0]!.GetValue<double>(), k[1]!.GetValue<int>(), k[2]!.GetValue<double>(), k[3]!.GetValue<int>());
+        if (k.AsArray().Count > 4) (g.Zehrt, g.ZehrtAm) = (k[4]!.GetValue<double>(), k[5]!.GetValue<int>());
         return g;
     }
 }

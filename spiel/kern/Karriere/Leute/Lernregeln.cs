@@ -25,7 +25,7 @@ public sealed partial class Leuteregeln
     private readonly double[] _teile = new double[Begriffe.AnzahlFaehigkeiten], _jeBergtag = new double[Begriffe.AnzahlFaehigkeiten], _hoechstensSchwer = new double[Begriffe.AnzahlFaehigkeiten];
 
     // Gesundheit
-    public double SchlaganfallTot { get; private set; } public double LagerhoeheMal { get; private set; } public double TrauertAb { get; private set; } public double EngAb { get; private set; } public double ErholtAmTag { get; private set; }
+    public double SchlaganfallTot { get; private set; } public double LagerhoeheMal { get; private set; } public double TrauertAb { get; private set; } public double EngAb { get; private set; }
     private Tabelle _sterben = null!; private double _frauenMal, _infarktMal, _schlagMal, _aelterJe, _aelterHoechstens;
     /// <summary>Trauer, die im Monat vergeht, nach Charakter, und was eine Tour dazu tut (P54).</summary>
     public double TrauerMonat { get; private set; } public double TrauerVerschlossen { get; private set; } public double TrauerGesellig { get; private set; } public double TrauerEhrgeizig { get; private set; } public double TrauerNachTour { get; private set; } public double TrauerHoechstens { get; private set; }
@@ -35,6 +35,7 @@ public sealed partial class Leuteregeln
         static double Z(JsonElement e, string n) => e.GetProperty(n).GetDouble();
         static double[] Zahlen(JsonElement e) => e.EnumerateArray().Select(x => x.GetDouble()).ToArray();
         static void Je(JsonElement e, double[] l) { foreach (var p in e.EnumerateObject()) l[(int)Enum.Parse<Faehigkeit>(p.Name)] = p.Value.GetDouble(); }
+        LiesAlltag();
         var d = D.GetProperty("lernen");
         (_noetig, _talent, _haupt, _verwandt, _bremseAb, _bremse) = (Zahlen(d.GetProperty("noetig")), Zahlen(d.GetProperty("talent")), Z(d, "hauptfeld"), Z(d, "verwandt"), Z(d, "bremse_ab"), Z(d, "bremse_je_punkt"));
         _passung = d.GetProperty("passung").EnumerateArray().Select(x => (x[0].GetDouble(), x[1].GetDouble())).ToArray();
@@ -58,7 +59,7 @@ public sealed partial class Leuteregeln
         for (int i = 0; i < stunden.Length; i++) _jeBergtag[i] *= stunden[i];
 
         var g = D.GetProperty("gesundheit");
-        (SchlaganfallTot, LagerhoeheMal, TrauertAb, EngAb, ErholtAmTag) = (Z(g, "schlaganfall_am_berg_tot"), Z(g, "lager_hoehe_mal"), Z(g, "trauert_ab_sympathie"), Z(g, "eng_ab"), Z(g, "erholt_am_tag"));
+        (SchlaganfallTot, LagerhoeheMal, TrauertAb, EngAb) = (Z(g, "schlaganfall_am_berg_tot"), Z(g, "lager_hoehe_mal"), Z(g, "trauert_ab_sympathie"), Z(g, "eng_ab"));
         var s = r.Daten["altern"];
         _sterben = new Tabelle(s.GetProperty("chance_im_jahr"));
         (_frauenMal, _infarktMal, _schlagMal, _aelterJe, _aelterHoechstens) = (Z(s, "frauen_mal"), Z(s.GetProperty("vorerkrankung_mal"), "Herzinfarkt"), Z(s.GetProperty("vorerkrankung_mal"), "Schlaganfall"), Z(s, "dauerschaden_macht_aelter_jahre"), Z(s, "dauerschaden_hoechstens_jahre"));

@@ -7,7 +7,7 @@ namespace MountainMaster.Kern.Karriere.Zeit;
 /// Thema 1, Zeit (WM0.2 bis WM0.4): wie man wohin kommt und was es kostet, wann es dort gut ist, wer am Berg nah beim Spieler ist und wer fern gerechnet wird, und welche Karten geladen sind.
 /// Die Teile: Reisen, unsichere Gegenden, was am Berg geschieht, und die Karten.
 /// </summary>
-public sealed partial class Zeitthema : ZeitPlatzhalter
+public sealed partial class Zeitthema : ZeitPlatzhalter, IZeit
 {
     public override int Version => 1;
     private Zielregeln? _ziele;

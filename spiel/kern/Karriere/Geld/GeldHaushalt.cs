@@ -217,13 +217,14 @@ public sealed partial class Geldthema
         return Erdteil(a) != Erdteil(b);
     }
 
-    partial void ZiehtKosten(int wer, Geldstand g, string altesLand, string neuesLand, double km)
+    partial void ZiehtKosten(int wer, Geldstand g, string altesLand, string neuesLand, double km, int fahrpreis)
     {
         bool see = UeberSee(altesLand, neuesLand);
         double strasse = km * 1.3;      // Umweg über Land wie bei jeder Reise (P73)
         int koepfe = 1 + (K.Beziehungen.HatPartner(wer) ? 1 : 0) + K.Beziehungen.Kinder(wer);
         // ANNAHME: Mit dem Zug für 8 M je 100 km, über See mit dem Flugzeug (P73)
         double fahrt = see ? (100 + .15 * Math.Min(km, 6000) + .09 * Math.Max(0, km - 6000)) * R.Flugpreis(K.Heute.Year) : strasse * .08;
+        if (fahrpreis > 0) fahrt = fahrpreis;      // Anfrage 30, sonst die eigene Schätzung
         int kosten = R.Umzug(g.Wohnung, strasse, see, R.Lebenskosten(altesLand, K.Heute.Year)) + (int)Math.Round(fahrt * koepfe);
         if (see && g.Fahrzeug != Fahrzeug.Keins) kosten += K.Regeln.Daten["umziehen"].GetProperty("fahrzeug_ueber_see").GetProperty(g.Fahrzeug == Fahrzeug.Motorrad ? "motorrad" : "auto").GetInt32();
         // ANNAHME: Wer wegzieht, verkauft das Eigene. Behalten und weiter Instandhaltung zahlen lohnt sich ohne Miete nicht

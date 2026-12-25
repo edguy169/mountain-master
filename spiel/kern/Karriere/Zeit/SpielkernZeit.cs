@@ -18,6 +18,12 @@ public sealed partial class Spielkern
         if (Karrierewelt is not { SpielerAmBerg: { } f } k) return; k.Verteiler.Schritt(() => k.Fern.Rechne(f)); for (int i = 0; i < 400 && k.SpielerAmBerg is not null; i++) k.FolgeDemBerg(k.Heute.AddDays(1));
     }
 
+    /// <summary>
+    /// Was dieser Kletterer in der Karriere wirklich besitzt, mit seinem Zustand, für den Rucksack vor der Tour (Anfrage 36). null, wenn keine Karriere läuft oder er nicht am Berg des Spielers ist. Dann gilt die übliche Grundausstattung.
+    /// Nach der Tour trägt das Thema Zeit von selbst ein, was davon angeschlagen, kaputt oder verloren ist.
+    /// </summary>
+    public Bewegung.Ausstattung? AusstattungAusDerWelt(int wer) => Karrierewelt is { SpielerAmBerg: { } f } k && f.Leute.Contains(wer) && k.Bestand.Lebt(wer) ? k.Geld.FuerDenBerg(wer, f.Leute) : null;
+
     /// <summary>Setzt eine Karte ein, die schon geladen ist.</summary>
     internal void Uebernimm(Massiv m, Gelaende g) { if (ReferenceEquals(Gelaende, g)) return; Verlasse(); (Massiv, Gelaende) = (m, g); }
 

@@ -71,7 +71,7 @@ public sealed partial class Leutethema
         var will = w.Select(k => Wuerfel.Random() < Partnerchance(k)).ToArray();
         foreach (var (_, _, i, j, _) in kand) if (will[i] && will[j] && partner[i] == -1 && partner[j] == -1) (partner[i], partner[j]) = (j, i);
         var truppe = new HashSet<int>[n]; for (int i = 0; i < n; i++) truppe[i] = new();
-        var platz = w.Select((k, i) => Truppengroesse(k, alter[i]) - 1).ToArray();
+        var platz = w.Select((k, i) => Truppengroesse(k, alter[i]) - (partner[i] == -1 ? 0 : 1)).ToArray();
         foreach (var (weit, _, i, j, s) in kand)
         {
             if (weit || s < R.Mindestens || partner[i] == j) continue;

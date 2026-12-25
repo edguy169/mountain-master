@@ -11,6 +11,10 @@ public enum Personenart : byte
     Hochtraeger,
     /// <summary>Gehört zur Familie eines anderen und klettert nicht.</summary>
     Angehoeriger,
+    /// <summary>Ein reicher Gast, der sich auf Berge führen lässt (P152).</summary>
+    Gast,
+    /// <summary>Eine Legende von früher. Sie zieht nicht mehr selbst los, berät und nimmt Schützlinge.</summary>
+    Legende,
 }
 
 /// <summary>Jemand in der Welt. Name, Können und Charakter stehen am Kletterer, alles andere hängen die Themen an.</summary>

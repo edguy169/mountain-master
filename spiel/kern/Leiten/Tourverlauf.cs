@@ -118,6 +118,8 @@ public sealed class Tourverlauf
     public List<Gipfelgang> Gipfel { get; } = new();
     public List<Tourvorfall> Vorfaelle { get; } = new();
     public List<Tourrast> Rasten { get; } = new();
+    /// <summary>Wer von hier aus einem anderen Team in Not geholfen hat (P116).</summary>
+    public SortedSet<int> Geholfen { get; } = new();
 
     /// <summary>Wann alle wieder unten oder tot waren, null solange die Tour läuft.</summary>
     public (DateOnly Tag, double Uhr)? Ende { get; set; }
@@ -148,13 +150,20 @@ public sealed class Tourverlauf
     private sealed record Abbild(string Gegend, DateOnly Beginn, double BeginnUhr, int Ausgangspunkt, Expeditionsart Geplant, bool FreiGeplant, bool Expedition, int? Zielgipfel, string? Ziellinie,
         List<Tourteilnehmer> Teilnehmer, List<Tourstueck> Stuecke, List<Gipfelgang> Gipfel, List<Tourvorfall> Vorfaelle, List<Tourrast> Rasten, DateOnly? EndeTag, double EndeUhr, int Geschaut = 0, int VorherGewartet = 0, int VorherErkundet = 0);
 
-    public JsonObject Speichern() => JsonSerializer.SerializeToNode(new Abbild(Gegend, Beginn, BeginnUhr, Ausgangspunkt, Geplant, FreiGeplant, Expedition, Zielgipfel, Ziellinie, Teilnehmer, Stuecke, Gipfel, Vorfaelle, Rasten, Ende?.Tag, Ende?.Uhr ?? 0, Geschaut, Vorher.Gewartet, Vorher.Erkundet))!.AsObject();
+    public JsonObject Speichern()
+    {
+        var o = Abgebildet();
+        if (Geholfen.Count > 0) o["Geholfen"] = new JsonArray(Geholfen.Select(x => (JsonNode?)x).ToArray());
+        return o;
+    }
+    private JsonObject Abgebildet() => JsonSerializer.SerializeToNode(new Abbild(Gegend, Beginn, BeginnUhr, Ausgangspunkt, Geplant, FreiGeplant, Expedition, Zielgipfel, Ziellinie, Teilnehmer, Stuecke, Gipfel, Vorfaelle, Rasten, Ende?.Tag, Ende?.Uhr ?? 0, Geschaut, Vorher.Gewartet, Vorher.Erkundet))!.AsObject();
 
     public static Tourverlauf Laden(JsonObject o)
     {
         var a = o.Deserialize<Abbild>() ?? throw new InvalidDataException("Tourverlauf leer");
         var t = new Tourverlauf { Gegend = a.Gegend, Beginn = a.Beginn, BeginnUhr = a.BeginnUhr, Ausgangspunkt = a.Ausgangspunkt, Geplant = a.Geplant, FreiGeplant = a.FreiGeplant, Expedition = a.Expedition, Zielgipfel = a.Zielgipfel, Ziellinie = a.Ziellinie, Geschaut = a.Geschaut, Vorher = (a.VorherGewartet, a.VorherErkundet) };
         t.Teilnehmer.AddRange(a.Teilnehmer); t.Stuecke.AddRange(a.Stuecke); t.Gipfel.AddRange(a.Gipfel); t.Vorfaelle.AddRange(a.Vorfaelle); t.Rasten.AddRange(a.Rasten);
+        foreach (var x in o["Geholfen"]?.AsArray() ?? new JsonArray()) t.Geholfen.Add(x!.GetValue<int>());
         if (a.EndeTag is { } e) t.Ende = (e, a.EndeUhr);
         return t;
     }

@@ -16,7 +16,7 @@ public class PlanungPlatzhalter : Thema, IPlanung
     protected override void Verbinde()
     {
         _plan = NeueAngaben("plan", (Plan p) => p.Naechste, n => new Plan { Naechste = n.GetValue<long>() });
-        _hohe = K.Regeln.Berge.Alle.Where(b => b.Hoehe >= 6500).ToList();
+        _hohe = K.Regeln.Berge.Alle.Where(b => b.Hoehe >= 6500 || b.Routen > 0 && K.Regeln.IstExpedition(b.Id)).ToList();
         foreach (var l in K.Regeln.Daten["lebenstraum_1963"].GetProperty("leute").EnumerateArray()) if (l.GetProperty("nr").ValueKind == System.Text.Json.JsonValueKind.Number) _traeume[l.GetProperty("name").GetString()!] = l.GetProperty("nr").GetInt32();
         Faellig("planung/planen", v => { DenktNach(v.Wer, 183); Plane(v.Wer); });
         Auf<Gestorben>(m => { _plan.Entferne(m.Wer); _jeLand[K.Bestand[m.Wer].Kletterer.Land].Remove(m.Wer); });
@@ -43,7 +43,7 @@ public class PlanungPlatzhalter : Thema, IPlanung
         var berg = Wuerfel.Choice(gross ? _hohe : land);
         var ab = Abreise(berg);
         if (K.Expeditionen.Genehmigung(berg.Id, ab, 1).Stand == Genehmigungsstand.Gesperrt) return;
-        var art = berg.Hoehe >= 6500 ? Fahrtart.Expedition : Fahrtart.Tour;
+        var art = K.Regeln.Fahrtart(berg.Id);
         int bergtage = K.Zeit.Bergtage(berg.Id, art);
         var bis = ab.AddDays(bergtage + K.Zeit.Reise(wer, berg.Id, ab).TageZurueck + 30);
         if (!K.Fahrten.Frei(wer, ab, bis)) return;

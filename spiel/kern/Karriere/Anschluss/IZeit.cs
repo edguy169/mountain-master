@@ -55,6 +55,8 @@ public interface IZeit
     /// <summary>Alle Arten, wie diese Person von zuhause dorthin kommt, das Billigste zuerst (P73). Gezählt wird bis zum ersten Tag des Anmarschs.</summary>
     /// <param name="leute">So viele fahren im selben Auto.</param>
     IReadOnlyList<Reiseangebot> Reisearten(int wer, string ziel, DateOnly tag, Fahrzeug fahrzeug = Fahrzeug.Keins, int leute = 1);
+    /// <summary>Was eine Person für die einfache Fahrt von einem Wohnort zum anderen zahlt, mit dem Zug und über See mit dem Flugzeug (P205). 0, wenn man es nicht weiß.</summary>
+    int Fahrpreis(string von, string nach, DateOnly tag) => 0;
     /// <summary>Von einem Berg gleich zum nächsten, ohne heimzufahren (P226).</summary>
     IReadOnlyList<Reiseangebot> Weiterreise(string von, string nach, DateOnly tag);
     /// <summary>Was Fracht dorthin kostet und wann sie da ist (P73, P139).</summary>
@@ -79,7 +81,12 @@ public interface IZeit
     /// <summary>Alle Teams im Gebiet, in dem der Spieler gerade am Berg ist, auch die in den Nachbarstücken (P116, P312).</summary>
     IReadOnlyList<TeamInDerNaehe> InDerNaehe();
 
+    /// <summary>Bergführer, die heute mit Kunden im selben Gebiet unterwegs sind wie der Spieler, auch in den Nachbarstücken (P90, Anfrage 37).</summary>
+    IReadOnlyList<(int Wer, Fuehrung Tour)> FuehrerInDerNaehe() => Array.Empty<(int, Fuehrung)>();
+
     // ---- Bitten ----
+    /// <summary>Diese Leute wurden auf der Fahrt gerettet oder haben anderen in Not geholfen. Sie sind bei der Arbeit entschuldigt, und was der Einsatz kostet, teilen sich die Geretteten (P79, P151).</summary>
+    void Gerettet(Fahrt f, IReadOnlyList<int> leute, int kosten) { }
     /// <summary>
     /// Der Spieler betritt den Berg seiner laufenden Fahrt: Lädt die Karte, baut ihre Welt mit der Saat der Karriere und holt dazu, was andere dort zurückgelassen haben und wer gerade unterwegs ist (P115, P116).
     /// Noch einmal gerufen stellt es nur die Teams wieder dazu, etwa nachdem die Seite mit <see cref="Spielkern.BeginneMitAnderen"/> neu angefangen hat. Gibt nein, wenn die Karte auf diesem Rechner fehlt. Dann läuft die Fahrt wie bei allen anderen fern (P329).

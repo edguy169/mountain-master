@@ -64,7 +64,7 @@ public class RuhmPlatzhalter : Thema, IRuhm
     public virtual double Ansehen(int wer) => Heute(_name[wer].Ansehen, _name[wer].Jahr);
     public virtual double Ruhm(int wer) => Heute(_name[wer].Ruhm, _name[wer].Jahr);
     public virtual double Lebenswerk(int wer) => _name[wer].Lebenswerk;
-    public virtual Karrierestand Stand(int wer) => K.Bestand[wer].Art == Personenart.Organisator ? Karrierestand.Halbrente : K.Bestand.Alter(wer) > 70 ? Karrierestand.Rente : Karrierestand.Aktiv;
+    public virtual Karrierestand Stand(int wer) => K.Bestand[wer].Art is Personenart.Organisator or Personenart.Gast or Personenart.Legende ? Karrierestand.Halbrente : K.Bestand.Alter(wer) > 70 ? Karrierestand.Rente : Karrierestand.Aktiv;
     /// <summary>Wer Ende 1962 noch unbestiegen war, steht in daten/erstbesteigungen.json. Nach Routen wird hier nicht unterschieden.</summary>
     public virtual bool SchonGeschafft(string ziel, string route = "") => _oben.Contains(ziel) || !_frei1962.Contains(ziel);
     public virtual IReadOnlyList<Chronikeintrag> ChronikAm(string ziel) => _chronik.Where(e => e.Ziel == ziel).ToArray();

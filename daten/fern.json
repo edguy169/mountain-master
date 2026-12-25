@@ -5,7 +5,7 @@
   "fels_je_stunde": 0.8, "eis_je_stunde": 1.2, "ausdauer_je_stunde": 0.3, "kraft_je_stunde": 0.3, "orientierung_je_stunde": 0.4, "risiko_je_stunde": 0.4, "nerven_je_stunde": 0.45,
   "ausdauer_schwere": [[0, 4], [6, 6], [10, 7.5]],
   "kraft_schwere": [[0, 0], [10, 3], [20, 5], [25, 6], [30, 7]],
-  "hoehe_je_tag": [[3000, 1, 2, 4], [4000, 2, 3.5, 5], [5000, 3, 4.5, 6], [6000, 10, 5.5, 7], [7000, 40, 7, 8], [8000, 150, 7.5, 9]], "hoehe_ohne_flasche": [300, 8, 10],
+  "hoehe_je_tag": [[3000, 1, 2, 4], [4000, 2, 3.5, 5], [5000, 3, 4.5, 6], [6000, 10, 5.5, 7], [7000, 40, 7, 8], [8000, 150, 7.5, 9]], "hoehe_ohne_flasche": [300, 8, 10], "hoehe_mit_flasche": {"ab": 7000, "mal": 0.5, "schwere_weniger": 0.5}, "gescheitert_mal": 0.25,
   "nacht": [[0, 1.5, 3], [5000, 3, 5], [7000, 5, 7]],
   "ungeplantes_biwak": [40, 6], "schwere_notlage": [120, 8], "andere_gerettet": [60, 7],
   "fuehrung_klein": [1.5, 4], "fuehrung_gross": [3, 7], "fuehrung_notlage": [80, 8], "gross_ab_leuten": 8,
@@ -17,8 +17,8 @@
  },
  "rueckmarsch_mal": 0.8,
  "expedition": {
-  "ab_hoehe": 4850, "ab_leuten": 2, "ohne_plan_bis": 6000, "hochtraeger_je_kletterer": 1.5, "flaschen_ab_hoehe": 8000, "flaschen_ab_hoehe_seit_1978": 8400, "leistung_kg": 6,
-  "annahme": "Bis das Thema Expeditionen mehr sagt: Eine Expedition auf einen Berg ab 4.850 m (Denali, Logan, Vinson, EICHEN-B, vorher 6.500) mit mindestens zwei Leuten (EICHEN-B, vorher vier) baut Lager auf, wo es Hochträger gibt mit anderthalb je Kletterer. Findet der Leiter keine Plätze für Lager, versuchen sie es bis 6.000 m als einfaches Team, höher gar nicht. Flaschen nehmen sie ab 8.000 m, seit 1978 erst ab 8.400 m"
+  "ab_hoehe": 4850, "mit_huette_auch": ["OBJ_CAUCASUS_GREATER_CAUCASUS_MOUNT_ELBRUS", "OBJ_CAUCASUS_GREATER_CAUCASUS_MOUNT_KAZBEK", "OBJ_MEXICO_CENTRAL_AMERICA_TRANS_MEXICAN_VOLCANIC_BELT_POPOCATEPETL", "OBJ_MEXICO_CENTRAL_AMERICA_TRANS_MEXICAN_VOLCANIC_BELT_IZTACCIHUATL", "OBJ_MEXICO_CENTRAL_AMERICA_TRANS_MEXICAN_VOLCANIC_BELT_PICO_DE_ORIZABA"], "huette_im_umkreis_km": 3, "ab_leuten": 2, "ohne_plan_bis": 6000, "hochtraeger_je_kletterer": 1.5, "flaschen_ab_hoehe": 8000, "flaschen_ab_hoehe_seit_1978": 8400, "leistung_kg": 6,
+  "annahme": "Bis das Thema Expeditionen mehr sagt: Eine Expedition auf einen Berg ab 4.850 m (Denali, Logan, Vinson, EICHEN-B, vorher 6.500) mit mindestens zwei Leuten (EICHEN-B, vorher vier) baut Lager auf, wo es Hochträger gibt mit anderthalb je Kletterer. Findet der Leiter keine Plätze für Lager, versuchen sie es bis 6.000 m als einfaches Team, höher gar nicht. Berge mit einer Hütte sind auch darüber normale Touren (FIX-10). Welche eine haben, steht in lager_und_huetten.json, fünf bekannte Vulkane und Kaukasusberge fehlen dort und stehen deshalb hier. Flaschen nehmen sie ab 8.000 m, seit 1978 erst ab 8.400 m"
  },
  "routenwahl": { "reserve": 1, "annahme": "Steht im Plan keine Route, nehmen sie eine bekannte, bei der ihr Können (die Mitte zwischen dem Besten und dem Schwächsten) in Fels und Eis mindestens einen Punkt über der Route liegt, die schweren lieber als die leichten. Das eigentliche Aussuchen (P219, P220) macht das Thema Planung" },
  "wissen": { "touren_je_kletterer": 40, "annahme": "Je Kletterer bleiben die letzten 40 Routen mit freier Sicht im Kopf" },

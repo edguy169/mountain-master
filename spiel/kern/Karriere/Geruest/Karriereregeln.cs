@@ -42,6 +42,26 @@ public sealed class Karriereregeln
         foreach (string datei in new[] { "figuren_alt", "figuren_neu" })
             foreach (var f in daten[datei].GetProperty("figuren").EnumerateArray()) figuren[f.GetProperty("name").GetString()!] = f;
         Figuren = figuren;
+        _expedition = new(() => Expeditionsberge(daten["fern"].GetProperty("expedition"), daten["lager_und_huetten"]));
+    }
+
+    private readonly Lazy<HashSet<string>> _expedition;
+    /// <summary>
+    /// Auf diesen Berg geht man mit Lagern: ab 4.850 m, wenn keine Hütte in der Nähe steht, und alles ab 6.500 m. Danach richten sich Planung, Geld und die fernen Touren gemeinsam.
+    /// </summary>
+    public bool IstExpedition(string ziel) => _expedition.Value.Contains(ziel);
+    /// <summary>Was als Fahrt zu diesem Berg üblich ist.</summary>
+    public Fahrtart Fahrtart(string ziel) => IstExpedition(ziel) ? Karriere.Fahrtart.Expedition : Karriere.Fahrtart.Tour;
+
+    private HashSet<string> Expeditionsberge(JsonElement d, JsonElement lager)
+    {
+        const double Immer = 6500;
+        double ab = d.GetProperty("ab_hoehe").GetDouble(), km = d.GetProperty("huette_im_umkreis_km").GetDouble();
+        var mit = d.GetProperty("mit_huette_auch").EnumerateArray().Select(x => x.GetString()!).ToHashSet(StringComparer.Ordinal);
+        foreach (var l in lager.EnumerateArray())
+            if (l.GetProperty("camp_type").GetString() is "HUT" or "BIVOUAC_HUT" or "PERMANENT_SHELTER") mit.UnionWith((l.GetProperty("objective_ids").GetString() ?? "").Split(';', StringSplitOptions.TrimEntries | StringSplitOptions.RemoveEmptyEntries));
+        var huetten = mit.Select(Berge.Finde).OfType<Berginfo>().Where(b => b.Hoehe >= ab - 1000).ToArray();
+        return Berge.Alle.Where(b => b.Hoehe >= Immer || b.Hoehe >= ab && !huetten.Any(h => Math.Abs(h.Breite - b.Breite) < 1 && Zeit.Reiseregeln.Luftlinie(b.Breite, b.Laenge, h.Breite, h.Laenge) <= km)).Select(b => b.Id).ToHashSet(StringComparer.Ordinal);
     }
 
     /// <summary>Der deutsche Name eines Landes, so steht er in den meisten Dateien in daten/. Die Kletterer tragen das Kürzel, etwa GERMAN.</summary>

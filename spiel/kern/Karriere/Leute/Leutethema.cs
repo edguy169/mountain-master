@@ -29,6 +29,7 @@ public sealed partial class Leutethema : Thema, ILeute
         Auf<Geburtstag>(m => { HoleNach(m.Wer); Altere(m.Wer, m.Alter); });
         VerbindeNachwuchs();
         VerbindeLernen();
+        VerbindeRueckblick();
         VerbindeGesundheit();
         VerbindeUmzug();
         VerbindeKinder();
@@ -45,7 +46,7 @@ public sealed partial class Leutethema : Thema, ILeute
     /// <summary>Wen Thema 2 selbst in die Welt bringt, hat seine Angaben schon. Alle anderen, etwa der Spieler, bekommen sie hier.</summary>
     protected override void Kommt(Mensch p)
     {
-        if (_person.Finde(p.Nummer) is null) _person[p.Nummer] = new Person { Rolle = p.Art == Personenart.Organisator ? Leuterolle.Organisator : Leuterolle.Kletterer };
+        if (_person.Finde(p.Nummer) is null) _person[p.Nummer] = new Person { Rolle = p.Art switch { Personenart.Organisator => Leuterolle.Organisator, Personenart.Gast => Leuterolle.Gast, Personenart.Legende => Leuterolle.Legende, _ => Leuterolle.Kletterer } };
         _person[p.Nummer].Gerechnet = Tag;
         _lern[p.Nummer] = Anfangsform(p.Nummer);
         InsVerzeichnis(p.Kletterer);
@@ -53,10 +54,10 @@ public sealed partial class Leutethema : Thema, ILeute
 
     protected override void Lies(JsonObject teil)
     {
-        LiesKinder(teil); LiesNachwuchs(teil); LiesFahrten(teil); LiesGeuebt(teil); LiesKindheit(teil);
+        LiesKinder(teil); LiesNachwuchs(teil); LiesFahrten(teil); LiesGeuebt(teil); LiesKindheit(teil); LiesAlltag(teil);
         foreach (var p in K.Bestand.Lebende) InsVerzeichnis(p.Kletterer);
     }
-    protected override void Schreibe(JsonObject teil) { SchreibeKinder(teil); SchreibeNachwuchs(teil); SchreibeFahrten(teil); SchreibeGeuebt(teil); SchreibeKindheit(teil); }
+    protected override void Schreibe(JsonObject teil) { SchreibeKinder(teil); SchreibeNachwuchs(teil); SchreibeFahrten(teil); SchreibeGeuebt(teil); SchreibeKindheit(teil); SchreibeAlltag(teil); }
 
     // ---- Wer wo wohnt, zum Nachschlagen ohne alle durchzugehen ------------------------------------------------------------------------
 

@@ -50,7 +50,7 @@ public sealed partial class Geldthema
     /// </summary>
     partial void KommtAusruestung(Mensch p, Geldstand g)
     {
-        if (p.Art is Personenart.Organisator or Personenart.Angehoeriger) return;
+        if (p.Art is Personenart.Organisator or Personenart.Gast or Personenart.Legende or Personenart.Angehoeriger) return;
         var k = p.Kletterer;
         int fels = k[Faehigkeit.Fels], eis = k[Faehigkeit.Eis], jahr = K.Heute.Year;
         var teile = R.Braucht(eis >= 3 ? 4000 : 2000, Math.Min(6, fels), Math.Min(5, eis), 600, false, 10, jahr).ToList();

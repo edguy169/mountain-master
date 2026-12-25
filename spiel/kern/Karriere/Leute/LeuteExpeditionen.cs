@@ -68,9 +68,12 @@ public sealed partial class Leutethema
         int tage = K.Zeit.Bergtage(berg.Id, Fahrtart.Expedition);
         if (stand == "erkundung") tage = Math.Max(10, tage / 2);       // ANNAHME: Wer nur erkundet, bleibt halb so lang
         string route = e.TryGetProperty("route", out var r) && r.ValueKind == JsonValueKind.String ? K.Fern.Routen(berg.Id).FirstOrDefault(x => x.Name.Contains(r.GetString()!, StringComparison.OrdinalIgnoreCase))?.Id ?? "" : "";
+        // Wer im Dezember angekommen ist, hat schon einen Teil seiner Zeit hinter sich
+        bool schonDort = stand == "am_berg";
+        if (schonDort) { abreise = K.Heute; tage = Math.Max(10, tage - (K.Heute.DayNumber - monat.DayNumber - (int)(Fest("startfahrt_tag", nr) * 20))); }
         for (int versuch = 0; versuch < 3 && team.Contains(leiter); versuch++)
         {
-            var g = K.Fahrten.Plane(new Fahrtplan(Kennung, Fahrtart.Expedition, berg.Id, route, leiter, team, abreise, tage));
+            var g = K.Fahrten.Plane(new Fahrtplan(Kennung, Fahrtart.Expedition, berg.Id, route, leiter, team, abreise, tage), schonDort);
             if (g.Fahrt is { } f)
             {
                 _startfahrten[f.Nr] = new(f.Nr, e.GetProperty("team").GetString()!, stand, e.TryGetProperty("hochtraeger", out var h) ? h.GetInt32() : 0, e.TryGetProperty("fortschritt", out var x) ? x.GetString() ?? "" : "", nr);

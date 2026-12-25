@@ -92,13 +92,14 @@ public sealed class Fahrten
     // ---- Planen ---------------------------------------------------------------------------------------------------------------
 
     /// <summary>Trägt eine Fahrt ein. Kann jemand in dieser Zeit nicht, wird nichts eingetragen und das Ergebnis nennt ihn.</summary>
-    public Planergebnis Plane(Fahrtplan p)
+    /// <param name="schonDort">Sie sind am Tag der Abreise schon am Berg, wie die Expeditionen, die am 1. Januar 1963 unterwegs waren (P230).</param>
+    public Planergebnis Plane(Fahrtplan p, bool schonDort = false)
     {
         if (p.Abreise < _k.Heute) throw new ArgumentException("Die Abreise ist schon vorbei");
         if (p.Bergtage < 1) throw new ArgumentException("Eine Fahrt hat mindestens einen Tag am Berg");
         if (!p.Leute.Contains(p.Leiter) || p.Leute.Distinct().Count() != p.Leute.Count) throw new ArgumentException("Der Leiter fährt mit, und jeder nur einmal");
         _ = _k.Regeln.Berge[p.Ziel];
-        var (ab, bis, zurueck, tage) = Zeiten(p.Leiter, p.Ziel, p.Abreise, p.Bergtage);
+        var (ab, bis, zurueck, tage) = Zeiten(p.Leiter, p.Ziel, p.Abreise, p.Bergtage, schonDort);
         var nein = p.Leute.Where(w => !_k.Bestand.Lebt(w) || !Frei(w, p.Abreise, zurueck)).ToArray();
         if (nein.Length > 0) return new Planergebnis(null, nein);
         var f = new Fahrt { Nr = _naechste++, Von = p.Von, Art = p.Art, Ziel = p.Ziel, Route = p.Route, Leiter = p.Leiter, LeuteListe = p.Leute.ToList(), Abreise = p.Abreise, BergAb = ab, BergBis = bis, Rueckkehr = zurueck, TageZurueck = tage };
@@ -108,11 +109,11 @@ public sealed class Fahrten
         return new Planergebnis(f, nein);
     }
 
-    private (DateOnly BergAb, DateOnly BergBis, DateOnly Rueckkehr, int TageZurueck) Zeiten(int leiter, string ziel, DateOnly abreise, int bergtage)
+    private (DateOnly BergAb, DateOnly BergBis, DateOnly Rueckkehr, int TageZurueck) Zeiten(int leiter, string ziel, DateOnly abreise, int bergtage, bool schonDort = false)
     {
         var r = _k.Zeit.Reise(leiter, ziel, abreise);
         if (r.TageHin < 0 || r.TageZurueck < 0) throw new InvalidOperationException("Eine Reise dauert nicht weniger als keinen Tag");
-        var ab = abreise.AddDays(r.TageHin);
+        var ab = abreise.AddDays(schonDort ? 0 : r.TageHin);
         var bis = ab.AddDays(bergtage - 1);
         return (ab, bis, bis.AddDays(1 + r.TageZurueck), r.TageZurueck);
     }
@@ -160,7 +161,17 @@ public sealed class Fahrten
         if (f.Leute.Count == 0) { Platze(f, Platzgrund.NiemandDa); return; }
         if (_k.Planung.FaehrtTrotzdem(f, wer) is not { } leiter) { Platze(f, Platzgrund.ZuWenigLeute); return; }
         if (!f.Leute.Contains(leiter)) throw new InvalidOperationException("Der neue Leiter fährt gar nicht mit");
+        if (f.Leiter == leiter) return;
         f.Leiter = leiter;
+        ReiseWieDerLeiter(f);
+    }
+
+    /// <summary>Die Reisetage zählen vom Wohnort des Leiters. Hat einer danach schon etwas anderes vor, bleibt es bei den alten Tagen.</summary>
+    private void ReiseWieDerLeiter(Fahrt f)
+    {
+        var (ab, bis, zurueck, tage) = Zeiten(f.Leiter, f.Ziel, f.Abreise, f.BergBis.DayNumber - f.BergAb.DayNumber + 1);
+        if (ab == f.BergAb && zurueck == f.Rueckkehr || f.Leute.Any(w => !Frei(w, f.Rueckkehr, zurueck, f))) return;
+        (f.BergAb, f.BergBis, f.Rueckkehr, f.TageZurueck) = (ab, bis, zurueck, tage);
     }
 
     public void SageAb(Fahrt f, Platzgrund grund) { NurGeplant(f); Platze(f, grund); }

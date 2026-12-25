@@ -113,6 +113,12 @@ public class LeutePlatzhalter : Thema, ILeute
         if (wer != K.Spieler && K.SpielerLebt && K.Beziehungen.Kennt(K.Spieler, wer)) K.Halte(Anhaltegrund.UnfallBeiFreunden, wer);
     }
 
+    public virtual void VomBerg(int wer, Koerper koerper, string ziel = "", double trauer = 0)
+    {
+        var l = koerper.Leiden.Where(x => x.Stufe >= Stufe.Mittel).ToArray();
+        if (l.Length > 0) Verletze(wer, K.Heute.AddDays(l.Max(x => (int)Math.Ceiling(x.Heiltage * x.Rest))), (int)l.Max(x => x.Stufe));
+    }
+
     public virtual void Stirbt(int wer, Todesart art, string ziel = "", Todesursache ursache = Todesursache.Keine)
     {
         if (!K.Bestand.IstGestorben(wer)) return;

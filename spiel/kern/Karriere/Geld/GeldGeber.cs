@@ -138,7 +138,7 @@ public sealed partial class Geldthema
     {
         string ziel = K.Planung.Lebenstraum(wer)?.Berg is { Length: > 0 } t ? t : K.Planung.Ziele(wer).FirstOrDefault(z => z.Berg.Length > 0)?.Berg ?? "";
         if (ziel.Length == 0) return false;
-        bool hoch = K.Regeln.Berge[ziel].Hoehe >= R.D.GetProperty("fahrt").GetProperty("ab_hoehe_expedition").GetInt32();
+        bool hoch = K.Regeln.IstExpedition(ziel);
         return !KannBezahlen(wer, ziel, hoch ? Fahrtart.Expedition : Fahrtart.Tour, 4, K.Heute.AddYears(1), hoch ? 40 : 7);
     }
 

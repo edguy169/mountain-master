@@ -7,7 +7,7 @@ public class ZeitPlatzhalter : Thema, IZeit
 
     protected override void Verbinde()
     {
-        K.Kalender.Biete("klettergarten", a => K.Leute.Trainiert(a.Wer, Faehigkeit.Fels, a.Anteil));
+        K.Kalender.Biete("klettergarten", a => K.Leute.Klettergarten(a.Wer, a.Angabe == Begriffe.FaehigkeitCodes[(int)Faehigkeit.Eis] ? Faehigkeit.Eis : Faehigkeit.Fels, a.Anteil));
     }
 
     public virtual Reiseweg Reise(int wer, string ziel, DateOnly tag)

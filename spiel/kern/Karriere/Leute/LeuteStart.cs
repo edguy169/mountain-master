@@ -102,8 +102,8 @@ public sealed partial class Leutethema
         var k = Baue(name, false, new DateOnly(geboren, 1, 1).AddDays((int)(Fest("legende", geboren) * 364)), land, h.GetProperty("orte").TryGetProperty(heimat, out var o) ? o.GetString()! : heimat,
             x.GetProperty("talent").GetString() switch { "Gut" => Talentstufe.Gut, "Elite" => Talentstufe.Elite, _ => Talentstufe.Aussergewoehnlich },
             (Schwerpunkt)Array.IndexOf(Begriffe.SchwerpunktInDaten.ToArray(), x.GetProperty("schwerpunkt").GetString()), werte, codes);
-        // Sie klettern nichts Großes mehr, beraten und nehmen Schützlinge. Für das Gerüst stehen sie deshalb bei denen, die nicht mehr selbst losziehen
-        Nimm(k, new Person { Rolle = Leuterolle.Legende, Stand = x.GetProperty("stand").GetString() == "Rente" ? Karrierestand.Rente : Karrierestand.Halbrente, Beruf = K.Regeln.Daten["kuerzel"].GetProperty("berufe").GetProperty(beruf == "Ohne Arbeit" ? "Keine" : beruf).GetString()! }, Personenart.Organisator);
+        // Sie klettern nichts Großes mehr, beraten und nehmen Schützlinge.
+        Nimm(k, new Person { Rolle = Leuterolle.Legende, Stand = x.GetProperty("stand").GetString() == "Rente" ? Karrierestand.Rente : Karrierestand.Halbrente, Beruf = K.Regeln.Daten["kuerzel"].GetProperty("berufe").GetProperty(beruf == "Ohne Arbeit" ? "Keine" : beruf).GetString()! }, Personenart.Legende);
         if (x.GetProperty("vorgeschichte").GetString() is { } v && h.GetProperty("schaeden").TryGetProperty(v, out var s)) Krank(k.Nummer).Dauer.Add(new(Enum.Parse<Zustandsart>(s.GetString()!), Stufe.Mittel));
     }
 
@@ -162,7 +162,7 @@ public sealed partial class Leutethema
         else if (was.StartsWith("Australien", StringComparison.Ordinal)) land = Wuerfel.Choice(new[] { "AUSTRALIAN", "NEW_ZEALANDER" });
         else land = R.Laender.First(l => K.Regeln.LandDeutsch(l) == was);
         var k = Wuerfle(Wuerfel, land, false, new Vorgabe((int)Wuerfel.RandInt(alter[0].GetInt32(), alter[1].GetInt32()), Wuerfel.Choice(new[] { 14, 20 }), Hoechstens: g.GetProperty("klettern")[1].GetInt32()));
-        return Nimm(k, new Person { Rolle = Leuterolle.Gast, Beruf = "WEALTHY", Stand = Karrierestand.Halbrente }, Personenart.Organisator);
+        return Nimm(k, new Person { Rolle = Leuterolle.Gast, Beruf = "WEALTHY", Stand = Karrierestand.Halbrente }, Personenart.Gast);
     }
 
     public int NeuerOrganisator(string land, string stelle) => NimmOrganisator(land, stelle, false).Nummer;

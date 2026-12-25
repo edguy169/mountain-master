@@ -71,6 +71,7 @@ public sealed partial class Geldthema
         double anteil = Math.Min(t.Anteil, R.Fuehrertage(t.Tag.Month, ImSueden(t.Wer)) - g.Gefuehrt);
         if (anteil <= 0) return;        // mehr Kunden gibt es in diesem Monat nicht
         g.Gefuehrt += anteil;
+        K.Leute.HatGearbeitet(t.Wer, Berufe.Bergfuehrer, anteil);
         Bekomme(t.Wer, (int)Math.Round(anteil * R.Tageslohn(Berufe.Bergfuehrer, Land(t.Wer), t.Tag.Year, K.Ruhm.Lebenswerk(t.Wer))), Einnahme.Fuehren);
         if (Fuehrt(t.Wer, t.Tag) is { } f && t.Tag == f.Von.AddDays(f.Tage - 1)) Melde(new Gefuehrt(t.Wer, f));
     }

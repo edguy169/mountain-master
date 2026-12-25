@@ -75,8 +75,26 @@ public sealed partial class Zeitthema
         var da = K.Fern.AufDieKarte(); var letzter = _nachgeholt.TryGetValue(karte, out var n) ? n : DateOnly.MinValue; var frueh = K.Heute.AddDays(-365); k.HoleBergNach(letzter > frueh ? letzter : frueh, K.Heute); _nachgeholt[karte] = K.Heute;
         _hier = karte; k.BeginneMitAnderen(K.Heute, false); foreach (var (fahrt, tour) in da) { _nahe[fahrt.Nr] = new Nah { Nr = fahrt.Nr, VonFern = true, Tour = tour, Route = fahrt.Route }; } Haenge();
         if (Z.Stueck(f.Ziel) is { } stueck) Karten.Bereite(stueck.Nachbarn.Select(x => Z.StueckNr(x.Stueck)?.Ziele.Select(Regal.KarteVon).FirstOrDefault(y => y is not null)).OfType<string>(), karte);
-        _tick = Merke(K.Heute.AddDays(1), "zeit/tag"); Melde(new KarteGewechselt(karte)); return true;
+        KennenDieGegend(f.Leute); _tick = Merke(K.Heute.AddDays(1), "zeit/tag"); Melde(new KarteGewechselt(karte)); return true;
     }
+
+    /// <summary>
+    /// Was sie von diesen Bergen schon kennen: jede Route, die sie selbst geklettert sind, und an ihren Hausbergen 90 % der Felder aller bekannten Routen. Wer umgezogen ist, kennt die neuen erst nach zwölf Monaten (P82, P205).
+    /// </summary>
+    private void KennenDieGegend(IEnumerable<int> leute)
+    {
+        if (K.Kern.Welt is not { } welt || K.Kern.Gelaende is not { } g) return; var seit = K.Heute.AddMonths(-K.Regeln.Daten["umziehen"].GetProperty("hausberge_bekannt_nach_monaten").GetInt32());
+        foreach (int w in leute.Where(K.Bestand.Lebt))
+        {
+            var karte = welt.Karte(w); bool wohnt = K.Leute.WohntDortSeit(w) <= seit; var nah = new Dictionary<string, bool>(StringComparer.Ordinal);
+            foreach (var r in g.Routen)
+            {
+                if (K.Leute.Eingeuebt(w, r.Id).Geklettert) { karte.Geklettert(r.Felder); continue; } if (!wohnt || welt.Jahr.Routen[r.Nr] != Routenstand.Bekannt || K.Regeln.Berge.Finde(r.Ziel) is null) continue;
+                if (!nah.TryGetValue(r.Ziel, out bool hier)) nah[r.Ziel] = hier = IstHausberg(w, r.Ziel); if (hier) karte.Geklettert(r.Felder.Where(f => Fest("hausberg", w * 1_000_003 + f) < HausbergKennt));
+            }
+        }
+    }
+    private const double HausbergKennt = .9;
 
     /// <summary>Stellt alle Teams der Welt, die noch klettern, zu den anderen am Berg. Die Seite kann die Gemeinschaft neu begonnen haben, dann kommen sie dort wieder dazu.</summary>
     private void Haenge()
@@ -108,7 +126,7 @@ public sealed partial class Zeitthema
         var leute = f.Leute.Where(K.Bestand.Lebt).ToArray(); if (leute.Length == 0) { Fertig(n, new Fernausgang { Ende = K.Heute }); return; }
         if (w.Vorhersage.Fuer(w.Zone, K.Heute, letzte ? 1 : Math.Min(tage, FernR.TageVoraus), Wetterquelle.NurHimmel, leute.Max(l => K.Bestand[l].Kletterer[Faehigkeit.Risiko])).Any(p => p != Phase.Gut)) return;
         foreach (int a in leute) foreach (int b in leute) if (a != b) k.Beziehungen.Setze(a, b, K.Beziehungen.Vertrauen(a, b), K.Beziehungen.Sympathie(a, b));
-        var team = k.LegeTeamAn(leute, n.Route, K.Heute, Wichtig(f.Leiter, f.Ziel), WollenSie(f), false, Math.Max(1, n.Bis.DayNumber - K.Heute.DayNumber)); (n.Tour, n.TeamNr) = (team.Tour, team.Nr);
+        KennenDieGegend(leute); var team = k.LegeTeamAn(leute, n.Route, K.Heute, Wichtig(f.Leiter, f.Ziel), WollenSie(f), false, Math.Max(1, n.Bis.DayNumber - K.Heute.DayNumber)); (n.Tour, n.TeamNr) = (team.Tour, team.Nr);
     }
 
     /// <summary>Was auf der Karte geschah, in derselben Form wie bei einer fernen Tour.</summary>
@@ -123,8 +141,20 @@ public sealed partial class Zeitthema
     private void Folgen(Fahrt f, Fernausgang a)
     {
         foreach (var e in a.Ereignisse) if (e.Art != Fernart.Verletzt) K.Leute.Stirbt(e.Wer, e.Art == Fernart.Tot ? Todesart.AmBerg : Todesart.Verschollen, f.Ziel, (Todesursache)e.Zahl); else if (K.Bestand.Lebt(e.Wer)) Verletze(e.Wer, (Zustandsart)(e.Zahl / 10), (Stufe)(e.Zahl % 10), e.Tage);
+        Einsaetze(f); foreach (var (kosten, fuer) in a.Rettung) Gerettet(f, fuer, kosten);
         foreach (var (wer, was) in a.Gelernt) if (was.Length > 0 && K.Bestand.Lebt(wer)) Melde(new AmBergGelernt(wer, was)); foreach (var (wer, zu, v, s) in a.Folgen) if (K.Bestand.Lebt(wer) && K.Bestand.Lebt(zu)) K.Beziehungen.Aendere(wer, zu, v, s);
     }
+    public void Gerettet(Fahrt f, IReadOnlyList<int> leute, int kosten)
+    {
+        var da = leute.Where(w => f.Leute.Contains(w) && K.Bestand.Lebt(w)).ToArray(); if (da.Length == 0) return;
+        if (kosten > 0) K.Geld.BezahleRettung(da, f.Ziel, kosten); foreach (int w in da) K.Geld.Entschuldige(w, f.Nr);
+    }
+    /// <summary>Die Einsätze auf der Karte des Spielers, die dieser Fahrt galten (Anfrage 37).</summary>
+    private void Einsaetze(Fahrt f)
+    {
+        var l = K.Kern.Einsaetze; for (int i = 0; i < l.Count; i++) if (l[i].Fuer.Any(f.Leute.Contains)) { Gerettet(f, l[i].Fuer, (int)Math.Round(l[i].KostenM)); l.RemoveAt(i--); }
+    }
+
     private void Verletze(int wer, Zustandsart art, Stufe stufe, int tage) { Melde(new AmBergVerletzt(wer, art, stufe, tage)); if (stufe >= Stufe.Mittel) K.Leute.Verletze(wer, K.Heute.AddDays(tage), (int)stufe); }
 
     private void Eroeffne(Nah n, Fahrt f, Fernausgang a)
@@ -167,8 +197,11 @@ public sealed partial class Zeitthema
         foreach (int w in leute)
         {
             var x = k.Koerper(w); if (x.Tot) { K.Leute.Stirbt(w, k.Verschollene.Verschwunden.Any(v => v.Nummer == w) ? Todesart.Verschollen : Todesart.AmBerg, f.Ziel, x.Ursache); continue; }
-            foreach (var l in x.Leiden) { int tage = (int)Math.Ceiling(l.Heiltage * l.Rest); if (tage >= 3) Verletze(w, l.Art, l.Stufe, tage); }
+            K.Leute.VomBerg(w, x, f.Ziel);      // Verletzungen, bleibende Schäden, Verfassung und was die Höhe gekostet hat (Anfrage 30)
         }
+        // Die Rechnung der Rettung, wer entschuldigt ist, und was von der Ausrüstung heil geblieben ist (Anfragen 36 und 37)
+        Einsaetze(f); if (k.Bergtour is { } tour) Gerettet(f, tour.Verlauf.Vorfaelle.Where(x => x.Art == Vorfallart.Gerettet).Select(x => x.Kletterer).Concat(tour.Verlauf.Geholfen).Distinct().ToArray(), 0);
+        var gepaeck = k.Bergtour is { } t1 ? t1.Gruppen.SelectMany(g => g.Leute) : k.Expedition?.Leute.Select(x => x.M) ?? Array.Empty<Mitglied>(); foreach (var m in gepaeck.DistinctBy(l => l.Nummer).Where(m => leute.Contains(m.Nummer) && K.Bestand.Lebt(m.Nummer))) K.Geld.NachDerTour(m.Nummer, m.Geher.Ausstattung);
         foreach (int a in leute) foreach (int b in leute) if (a != b && K.Bestand.Lebt(a) && K.Bestand.Lebt(b)) { double v = k.Beziehungen.Vertrauen(a, b) - K.Beziehungen.Vertrauen(a, b), s = k.Beziehungen.Sympathie(a, b) - K.Beziehungen.Sympathie(a, b); if (Math.Abs(v) >= .05 || Math.Abs(s) >= .05) K.Beziehungen.Aendere(a, b, Math.Round(v, 2), Math.Round(s, 2)); }
         if (e.NeueRoute && e.Route.Length > 0 && k.Gelaende!.Route(e.Route) is null && k.Linienbuch.Finde(e.Route) is { } linie) K.Fern.NeueRoute(e.Route, f.Ziel, NameNach(f.Leiter), linie.Felder, e.Oben, e.Gipfeltag ?? K.Heute);
         else if (e.NeueRoute && k.Gelaende!.Route(e.Route) is { } r) K.Fern.NeueRoute(e.Route, f.Ziel, r.Name, r.Felder, e.Oben, e.Gipfeltag ?? K.Heute);
@@ -201,6 +234,12 @@ public sealed partial class Zeitthema
         foreach (string z in hier.Ziele) foreach (var f in WerIstAm(z)) if (f != ich) aus.Add(new(f, _nahe.GetValueOrDefault(f.Nr)?.Tour is { Fertig: false }, 0));
         foreach (var (nr, hoch) in hier.Nachbarn) if (Z.StueckNr(nr) is { } s) foreach (string z in s.Ziele) foreach (var f in WerIstAm(z)) aus.Add(new(f, false, Math.Round(Z.Hilfsweg(z, ich.Ziel, hoch), 1)));
         return aus;
+    }
+
+    public IReadOnlyList<(int Wer, Fuehrung Tour)> FuehrerInDerNaehe()
+    {
+        if (K.SpielerAmBerg is not { } ich || Z.Stueck(ich.Ziel) is not { } hier) return Array.Empty<(int, Fuehrung)>(); var ziele = hier.Ziele.Concat(hier.Nachbarn.SelectMany(n => Z.StueckNr(n.Stueck)?.Ziele ?? Array.Empty<string>())).ToHashSet(StringComparer.Ordinal); var aus = new List<(int, Fuehrung)>();
+        foreach (var p in K.Bestand.Lebende) if (p.Nummer != K.Spieler && K.Geld.Fuehrt(p.Nummer, K.Heute) is { } t && ziele.Contains(t.Ziel) && K.Fahrten.Laufende(p.Nummer) is null) aus.Add((p.Nummer, t)); return aus;
     }
 
     // ---- Spielstand -----------------------------------------------------------------------------------------------------------------------

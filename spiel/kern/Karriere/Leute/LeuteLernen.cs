@@ -22,7 +22,7 @@ public sealed partial class Leutethema
         Auf<VomBergZurueck>(m => { if (m.Ergebnis.Route.Length > 0) foreach (int w in m.Ergebnis.Oben) if (K.Bestand.Lebt(w)) Uebt(w, m.Ergebnis.Route, 0); });
         Auf<BerufGewechselt>(m => { if (m.Alt == Bergfuehrer || m.Neu == Bergfuehrer) StelleForm(m.Wer); });
         K.Kalender.Biete("training", t => Trainiert(t.Wer, Array.IndexOf(Begriffe.FaehigkeitCodes.ToArray(), t.Angabe) is >= 0 and var f ? (Faehigkeit)f : Faehigkeit.Ausdauer, t.Anteil));
-        K.Kalender.Biete("erholung", t => Erholt(t.Wer, t.Anteil));
+        K.Kalender.Biete("erholung", _ => { });       // was der Tag bringt, rechnet LebteTag
     }
 
     private static readonly string[] GestiegenText =
@@ -70,15 +70,23 @@ public sealed partial class Leutethema
     public void Trainiert(int wer, Faehigkeit f, double tage)
     {
         if (tage <= 0 || !K.Bestand.Lebt(wer) || KrankBis(wer) is not null) return;       // wer verletzt ist, kann nicht trainieren
-        double bis = R.Daheim(f, K.Heute.Month);
+        double bis = R.Daheim(f, Wintermonat(wer));
         if (bis <= 0) return;       // alles andere lernt man draußen
+        HatTrainiert(wer);
         Dazu(wer, f, tage * R.PunkteJeTrainingstag, null, bis);
         Halte(wer, f, Math.Min(R.TourHaelt, tage * R.TrainingHaelt), true);
     }
 
-    public void Erholt(int wer, double tage)
+    /// <summary>Der Monat, wie er auf der Nordhalbkugel hieße. Im Süden ist alles um sechs Monate verschoben (P14).</summary>
+    private int Wintermonat(int wer) => R.Orte.Lage(Wer(wer).Heimat) is { Breite: < 0 } ? (K.Heute.Month + 5) % 12 + 1 : K.Heute.Month;
+
+    /// <summary>Im Klettergarten geht es auch über das hinaus, was man zuhause lernt (P56). ANNAHME: Ein Tag bringt dort so viele Punkte wie ein Trainingstag. Eis gibt es nur im Winter.</summary>
+    public void Klettergarten(int wer, Faehigkeit f, double tage)
     {
-        if (tage > 0 && _krank.Finde(wer) is { } g && g.Kopf < 100) { double v = Verfassung(wer); (g.Kopf, g.KopfAm) = (Math.Min(100, Math.Round(v + 3 * tage, 3)), Tag); }
+        if (tage <= 0 || f > Faehigkeit.Eis || !K.Bestand.Lebt(wer) || KrankBis(wer) is not null || R.Daheim(f, Wintermonat(wer)) <= 0) return;
+        HatTrainiert(wer);
+        Dazu(wer, f, tage * R.PunkteJeTrainingstag, null);
+        Halte(wer, f, Math.Min(R.TourHaelt, tage * R.TrainingHaelt), true);
     }
 
     // ---- Der Alltag der anderen (P145) ---------------------------------------------------------------------------------------------------------------------
@@ -98,6 +106,9 @@ public sealed partial class Leutethema
         double jahre = tage / 365.25, berg = R.BergtageImJahr(b) * jahre;
         // Tage auf gerechneten Fahrten zählen schon dort
         int ab = (int)Math.Min(p.Unterwegs, Math.Ceiling(berg)); p.Unterwegs -= ab; berg = Math.Max(0, berg - ab);
+        // Was er bei der Arbeit lernt, auch in zwei Hälften
+        foreach (var (beruf, zahl) in Arbeitstage(wer, tage))
+            foreach (var (f, punkte, schwere) in R.Arbeit(beruf)) for (int h = 0; h < 2; h++) Dazu(wer, f, punkte * zahl / 2, schwere);
         for (int i = 0; i < Begriffe.AnzahlFaehigkeiten; i++)
         {
             var f = (Faehigkeit)i;

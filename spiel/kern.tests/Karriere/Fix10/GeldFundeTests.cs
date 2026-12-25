@@ -25,9 +25,10 @@ public static class GeldFundeTests
         p.Bis(1963, 3, 1);
         int voll = p.G.Lohn(p.Ich), urlaub = p.G.Urlaubsrest(p.Ich, 1963);
         p.G.NimmFrei(p.Ich, T(1963, 3, 4), T(1963, 3, 15));
-        var f = Plane(p, Fahrtart.Klettergarten, Eiger, T(1963, 3, 11), 8, p.Ich);
-        Ist.Gleich(T(1963, 3, 21), f.Rueckkehr, "zurück am 21. März");
+        var f = Plane(p, Fahrtart.Klettergarten, Eiger, T(1963, 3, 11), 9, p.Ich);
+        var zurueck = T(1963, 1, 1); p.K.Verteiler.Hoere<FahrtVorbei>("pruefung", m => { if (m.Fahrt == f) zurueck = m.Tag; });
         p.Bis(1963, 4, 1);
+        Ist.Gleich(T(1963, 3, 21), zurueck, "zurück am 21. März");
         // 4. bis 8., 11. bis 15. und 18. bis 20. März sind 13 Arbeitstage
         Etwa(voll - Math.Max(0, 13 - urlaub) * voll / 21.7, Lohn(p, T(1963, 4, 1)), .01, $"Lohn für März mit {urlaub} Urlaubstagen");
         Ist.Gleich(0, p.G.Urlaubsrest(p.Ich, 1963), "der Urlaub ist weg, mehr nicht");

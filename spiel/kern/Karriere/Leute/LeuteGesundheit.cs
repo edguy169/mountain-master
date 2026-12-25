@@ -110,6 +110,7 @@ public sealed partial class Leutethema
             foreach (var l in g.Leiden) if (l.Noch(Tag) > 0) k._leiden.Add(AlsLeiden(l));
             k._dauer.AddRange(g.Dauer);
             (k.HatteSchlaganfall, k.Herzschaden, k.Verfassung) = (g.Schlaganfall, g.Herzschaden, Verfassung(wer));
+            k.Energie = Math.Min(k.Energie, k.Obergrenze = Obergrenze(wer, g));
         }
         double[] form = new double[4]; bool fehlt = false;
         for (int i = 0; i < 4; i++) fehlt |= (form[i] = FehltForm(wer, (Faehigkeit)i)) > 0;
@@ -144,6 +145,7 @@ public sealed partial class Leutethema
         foreach (var d in koerper.Dauerschaeden) if (!g.Dauer.Contains(d)) { g.Dauer.Add(d); Melde(new SchadenGeblieben(wer, d.Art, d.Stufe)); }
         (g.Schlaganfall, g.Herzschaden) = (g.Schlaganfall || koerper.HatteSchlaganfall, g.Herzschaden || koerper.Herzschaden);
         (g.Kopf, g.KopfAm) = (Math.Round(koerper.Verfassung, 3), Tag);
+        (g.Zehrt, g.ZehrtAm) = (Math.Round(koerper.Obergrenze, 2), Tag);
         if (trauer > g.Trauer) (g.Trauer, g.TrauerAm) = (Math.Round(Math.Min(R.TrauerHoechstens, trauer), 3), Tag);
         if (bis > 0) Verletze(wer, K.Heute.AddDays(bis), (int)schlimmste);
         Raeume(wer);
@@ -226,7 +228,7 @@ public sealed partial class Leutethema
     }
 
     /// <summary>Zuhause erholt sich der Kopf jeden Tag ein Stück, aber nie über das hinaus, was die Trauer zulässt.</summary>
-    public double Verfassung(int wer) => _krank.Finde(wer) is not { } g ? 100 : Math.Min(100 - Trauer(wer), g.Kopf + (Tag - g.KopfAm) * R.ErholtAmTag);
+    public double Verfassung(int wer) => _krank.Finde(wer) is not { } g ? 100 : Math.Min(100 - Trauer(wer), Kopf(wer, g));
 
     /// <summary>Ehrgeizigen und Abenteuerlustigen hilft die nächste Tour, Geselligen eine mit Freunden.</summary>
     private void TrauerNachTour(int wer)
@@ -250,7 +252,7 @@ public sealed partial class Leutethema
             var k = Wer(w); var naehe = s >= R.EngAb ? Naehe.Eng : s >= R.TrauertAb ? Naehe.Freund : Naehe.Team;
             double v = K.Kern.Gemuetsregeln.Verlust(da ? Erlebnis.TodDaneben : Erlebnis.TodGehoert, Wesenszuege.Von(k, K.Kern.Eigenschaften), k[Faehigkeit.Nerven], 100, 0, naehe, 0, PartnerAmAnfang(w) == m.Wer);
             if (v <= 0) continue;
-            double kopf = Verfassung(w), trauer = Trauer(w); var g = Krank(w);
+            double trauer = Trauer(w); var g = Krank(w); double kopf = Verfassung(w);
             (g.Trauer, g.TrauerAm) = (Math.Round(Math.Min(R.TrauerHoechstens, trauer + v), 3), Tag);
             (g.Kopf, g.KopfAm) = (Math.Round(Math.Clamp(kopf - v, 0, 100), 3), Tag);
         }

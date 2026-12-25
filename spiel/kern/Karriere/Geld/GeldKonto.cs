@@ -121,6 +121,10 @@ public sealed partial class Geldthema
         Buche(ich, (int)Math.Round(LohnFuer(ich, g, jahr, monat)), nameof(Einnahme.Lohn));
         g.Gefuehrt = 0;
         SpielerKosten(ich, g, jahr, monat);
+        // Der Monat in zwei Zahlen (P77). Gezählt wird, was seit dem letzten Monatsanfang gebucht wurde
+        var seit = K.Heute.AddMonths(-1); int ein = 0, aus = 0, stand = Kontostand(g);
+        foreach (var b in _buchungen) if (b.Tag > seit) { if (b.Betrag > 0) ein += b.Betrag; else aus -= b.Betrag; }
+        K.Rueckblick.Trage(Rueckblickteil.Geld, TextRef.Von(stand < 0 ? "karriere_rueckblick.schulden" : "karriere_rueckblick.geld", ("ein", ein), ("aus", aus), ("stand", Math.Abs(stand))));
     }
     partial void SpielerKosten(int ich, Geldstand g, int jahr, int monat);
 

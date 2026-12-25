@@ -3,13 +3,19 @@ namespace MountainMaster.Kern.Karriere.Zeit;
 // Reisen, Kosten, Anmarsch und gute Monate (WM0.3, P73, P74, P132, P244)
 public sealed partial class Zeitthema
 {
-    private readonly Dictionary<(string Von, string Nach, int Monat), IReadOnlyList<Reiseangebot>> _angebote = new();
+    private readonly Dictionary<(string Von, string Nach, int Monat, Fahrzeug Eigen, int Leute), IReadOnlyList<Reiseangebot>> _angebote = new();
     private readonly Dictionary<string, (string Id, double Km)[]> _nah = new(StringComparer.Ordinal);
     private readonly Dictionary<string, double> _hoehenmeter = new(StringComparer.Ordinal);
 
     private void VerbindeReisen()
     {
         Auf<FahrtBeginnt>(m => ReiseBeginnt(m.Fahrt));
+        // Zurück heißt es für den Rückblick am Monatsende, sobald der Berg hinter ihm liegt (P77)
+        Auf<VomBergZurueck>(m =>
+        {
+            if (K.SpielerLebt && m.Fahrt.Leute.Contains(K.Spieler)) K.Rueckblick.Trage(Rueckblickteil.Reisen, TextRef.Von(m.Ergebnis.Oben.Contains(K.Spieler) ? "karriere_rueckblick.reise_oben" : "karriere_rueckblick.reise",
+                ("ziel", K.Regeln.Berge[m.Fahrt.Ziel].Name), ("tage", m.Fahrt.Rueckkehr.DayNumber - m.Fahrt.Abreise.DayNumber)));
+        });
         // Eine neue Route kann kürzer sein als alle bisher, dann wird neu nachgesehen
         Auf<RouteEroeffnet>(m => _hoehenmeter.Remove(m.Ziel));
     }
@@ -21,16 +27,24 @@ public sealed partial class Zeitthema
         string land = K.Regeln.LandDeutsch(k.Land); var b = K.Regeln.Berge.In(land); return b.Count > 0 ? new Reisepunkt(k.Heimat, land, b[0].Breite, b[0].Laenge) : new Reisepunkt(k.Heimat, land, 47, 11);
     }
 
-    private IReadOnlyList<Reiseangebot> Angebote(Reisepunkt a, Reisepunkt b, DateOnly tag)
+    private IReadOnlyList<Reiseangebot> Angebote(Reisepunkt a, Reisepunkt b, DateOnly tag, Fahrzeug eigen = Fahrzeug.Keins, int leute = 1)
     {
         // Preise ändern sich nur am 1. Januar und wenn der Suezkanal zu- oder aufgeht, gemerkt wird je Monat
-        var k = (a.Name, b.Name + b.Breite.ToString("0.000", System.Globalization.CultureInfo.InvariantCulture) + b.Laenge.ToString("0.000", System.Globalization.CultureInfo.InvariantCulture), Reiseregeln.Monat(tag)); if (_angebote.TryGetValue(k, out var l)) return l;
-        if (_angebote.Count > 4000) _angebote.Clear(); return _angebote[k] = Z.Reisen.Angebote(a, b, tag);
+        var k = (a.Name, b.Name + b.Breite.ToString("0.000", System.Globalization.CultureInfo.InvariantCulture) + b.Laenge.ToString("0.000", System.Globalization.CultureInfo.InvariantCulture), Reiseregeln.Monat(tag), eigen, leute); if (_angebote.TryGetValue(k, out var l)) return l;
+        if (_angebote.Count > 4000) _angebote.Clear(); return _angebote[k] = Z.Reisen.Angebote(a, b, tag, eigen, leute);
     }
 
     public override IReadOnlyList<Reiseangebot> Reisearten(int wer, string ziel, DateOnly tag, Fahrzeug fahrzeug = Fahrzeug.Keins, int leute = 1)
     {
-        var (a, b) = (Zuhause(wer), Z.Anmarsch(ziel, tag.Year, false, K.Kern.Marschregeln).Start); return fahrzeug == Fahrzeug.Keins ? Angebote(a, b, tag) : Z.Reisen.Angebote(a, b, tag, fahrzeug, leute);
+        var (a, b) = (Zuhause(wer), Z.Anmarsch(ziel, tag.Year, false, K.Kern.Marschregeln).Start); return Angebote(a, b, tag, fahrzeug == Fahrzeug.Keins ? Eigenes(wer) : fahrzeug, leute);
+    }
+    /// <summary>Sein eigenes Auto oder Motorrad (Anfrage 37).</summary>
+    private Fahrzeug Eigenes(int wer) => K.Bestand.Lebt(wer) ? K.Geld.Haushalt(wer).Fahrzeug : Fahrzeug.Keins;
+
+    public int Fahrpreis(string von, string nach, DateOnly tag)
+    {
+        if (von == nach || Z.Reisen.Heimat(von) is not { } a || Z.Reisen.Heimat(nach) is not { } b) return 0;
+        var l = Angebote(a, b, tag); var womit = l.FirstOrDefault(x => x.Art == Reiseart.Bahn) ?? l.FirstOrDefault(x => x.Art == Reiseart.Flugzeug) ?? l.FirstOrDefault(x => x.Art != Reiseart.Trampen); return womit?.Preis ?? 0;
     }
     public override IReadOnlyList<Reiseangebot> Weiterreise(string von, string nach, DateOnly tag) => Angebote(Z.Anmarsch(von, tag.Year, false, K.Kern.Marschregeln).Start, Z.Anmarsch(nach, tag.Year, false, K.Kern.Marschregeln).Start, tag);
     public override Frachtauskunft Fracht(int wer, string ziel, DateOnly tag, bool perSchiff) => Z.Reisen.Fracht(tag, perSchiff, Z.Reisen.DurchSuez(Zuhause(wer), Z.Anmarsch(ziel, tag.Year, false, K.Kern.Marschregeln).Start));
@@ -42,7 +56,7 @@ public sealed partial class Zeitthema
     /// </summary>
     private (Reiseangebot Womit, Anmarschauskunft Weg, int Tage, int Kosten) Plan(int wer, string ziel, DateOnly tag)
     {
-        var (weg, start) = Z.Anmarsch(ziel, tag.Year, false, K.Kern.Marschregeln); var l = Angebote(Zuhause(wer), start, tag); 
+        var (weg, start) = Z.Anmarsch(ziel, tag.Year, false, K.Kern.Marschregeln); var l = Angebote(Zuhause(wer), start, tag, Eigenes(wer));
         // Ist der Leiter unterwegs gestorben, fragen die anderen trotzdem noch nach seinem Weg. Sein Geld gibt es dann nicht mehr
         bool lebt = K.Bestand.Lebt(wer); double tageswert = Math.Max(Z.Reisen.TagMindestensWert, lebt ? K.Geld.Lohn(wer) / 30.0 : 0); int konto = lebt ? K.Geld.Konto(wer) : int.MaxValue;
         var flug = Z.Anmarsch(ziel, tag.Year, true, K.Kern.Marschregeln).Weg; var b = Z.Reisen.Bergflug; int fliegt = 0;
@@ -63,7 +77,17 @@ public sealed partial class Zeitthema
     /// <summary>Jeder zahlt seine eigene Fahrt, wenn es losgeht, hin und zurück. Reicht das Geld nicht, legen es die anderen aus und niemand bucht etwas. ANNAHME, denn wer es sich nicht leisten kann, plant so etwas gar nicht erst.</summary>
     private void ReiseBeginnt(Fahrt f)
     {
-        foreach (int w in f.Leute) if (K.Bestand.Lebt(w) && Reise(w, f.Ziel, f.Abreise).Kosten is > 0 and var m) K.Geld.Zahle(w, m, Zahlgrund.Reise);
+        var da = f.Leute.Where(K.Bestand.Lebt).ToArray(); var preis = da.ToDictionary(w => w, w => (Womit: Plan(w, f.Ziel, f.Abreise).Womit, M: Reise(w, f.Ziel, f.Abreise).Kosten)); var sitzt = new HashSet<int>();
+        // Wer ein Auto hat, nimmt mit, wer in der Nähe wohnt, und alle im Auto teilen sich das Benzin (P73). ANNAHME: Das machen sie, wenn es für jeden darin billiger ist als seine eigene Fahrt und sie rechtzeitig ankommen
+        foreach (int fahrer in da)
+        {
+            var eigen = Eigenes(fahrer); if (eigen is Fahrzeug.Keins or Fahrzeug.Motorrad || sitzt.Contains(fahrer) || preis[fahrer].Womit.Art == Reiseart.Trampen) continue;
+            if (Reisearten(fahrer, f.Ziel, f.Abreise).FirstOrDefault(x => x.Art == Reiseart.Auto) is not { } auto || (int)Math.Ceiling(auto.Tage - .5) > f.BergAb.DayNumber - f.Abreise.DayNumber) continue;
+            var mit = da.Where(w => w != fahrer && !sitzt.Contains(w) && preis[w].Womit.Art != Reiseart.Trampen && WohnenNah(w, fahrer)).Take(Z.Reisen.Fahrzeuge[eigen].Plaetze - 1).Prepend(fahrer).ToArray();
+            int teil = (int)Math.Round(2.0 * auto.Preis / mit.Length); if (mit.Length < 2 || mit.Any(w => 2 * preis[w].Womit.Preis < teil)) continue;
+            foreach (int w in mit) { sitzt.Add(w); preis[w] = (preis[w].Womit, preis[w].M - 2 * preis[w].Womit.Preis + teil); }
+        }
+        foreach (int w in da) if (preis[w].M > 0) K.Geld.Zahle(w, preis[w].M, Zahlgrund.Reise);
         if (Fest("verspaetung", f.Nr, f.Abreise) < Z.Reisen.VerspaetungChance && f.BergAb > f.Abreise) Melde(new Verspaetung(f));
     }
 

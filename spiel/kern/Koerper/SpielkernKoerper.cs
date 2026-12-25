@@ -31,7 +31,13 @@ public sealed partial class Spielkern
     }
 
     /// <summary>Alle wieder gesund und ausgeruht, für eine neue einzelne Tour mit denselben Leuten.</summary>
-    public void VergissKoerper() => _koerper.Clear();
+    /// <summary>In der Karriere behalten alle, die gerade mit dem Spieler am Berg sind, ihren Körper aus der Welt, denn dort steht, was sie mitgebracht haben (Anfrage 30).</summary>
+    public void VergissKoerper()
+    {
+        var da = Karrierewelt?.SpielerAmBerg?.Leute.Where(_koerper.ContainsKey).Select(w => (Wer: w, Koerper: _koerper[w])).ToArray();
+        _koerper.Clear();
+        if (da is not null) foreach (var (wer, k) in da) _koerper[wer] = k;
+    }
 
     /// <summary>Alle stehen am Ausgangspunkt, die Tour beginnt (P323): Glück der Tour, trocken, und angepasst wie nach einem normalen Anmarsch dorthin.</summary>
     /// <param name="ausgangspunkt">Feld von Basislager, Hütte oder Zeltplatz.</param>

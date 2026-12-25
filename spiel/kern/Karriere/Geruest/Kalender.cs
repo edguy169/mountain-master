@@ -87,9 +87,13 @@ public sealed class Kalender
     {
         int ich = _k.Spieler;
         var b = Am(_k.Heute);
-        if (_k.Geld.Arbeitet(ich, _k.Heute)) Tu(b.Erste, _k.Regeln.Beruf(_k.Geld.Beruf(ich)).Abend, true);
+        bool arbeitet = _k.Geld.Arbeitet(ich, _k.Heute);
+        if (arbeitet) Tu(b.Erste, _k.Regeln.Beruf(_k.Geld.Beruf(ich)).Abend, true);
         else if (b.Zweite is null) Tu(b.Erste, 1, false);
         else { Tu(b.Erste, _k.Regeln.GeteilterTag, false); Tu(b.Zweite, _k.Regeln.GeteilterTag, false); }
+        // Wozu nichts mehr angeboten wird, das ist freie Zeit
+        double Ruhe(Tat t) => t.Was == "erholung" || !_taten.ContainsKey(t.Was) ? 1 : 0;
+        _k.Leute.LebteTag(ich, arbeitet, b.Zweite is { } z ? (Ruhe(b.Erste) + Ruhe(z)) / 2 : Ruhe(b.Erste));
 
         void Tu(Tat t, double anteil, bool abend)
         {

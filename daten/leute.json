@@ -64,6 +64,18 @@
   "training_punkte_am_tag": 1.15, "daheim_hoechstens": { "Fels": 6, "Eis": 6 }, "eis_monate": [11, 12, 1, 2, 3],
   "passung": [[-3, 0], [-2, 0.1], [-1, 0.6], [0.5, 0.82], [1.5, 1], [2.5, 0.72], [99, 0.32]]
  },
+ "beruf_lernen": {
+  "quelle": "P56, Tabelle Lernen im Beruf. Punkte je normale Arbeitswoche und wie schwer die Arbeit ist. Auf Lehramt halb so viel an den Studientagen",
+  "MOUNTAIN_GUIDE": {"tage": 6, "Orientierung": [5, 7], "Risiko": [5, 7], "Fuehrung": [4, 6], "Ausdauer": [2, 6], "Fels": [1, 5], "Eis": [1, 5]},
+  "GENERAL_WORKER": {"tage": 5, "Ausdauer": [2, 4], "Kraft": [1, 4]},
+  "FACTORY_INDUSTRIAL": {"tage": 5, "Ausdauer": [1.5, 4], "Kraft": [1, 4]},
+  "TRADESPERSON": {"tage": 5, "Kraft": [2, 5], "Ausdauer": [1, 4]},
+  "SKI_WORK": {"tage": 6, "Ausdauer": [3.8, 5], "Kraft": [2.3, 4]},
+  "FORESTRY": {"tage": 6, "Kraft": [4.5, 5], "Ausdauer": [3, 5]},
+  "CONSTRUCTION": {"tage": 5, "Kraft": [3.1, 5], "Ausdauer": [1.9, 4]},
+  "TEACHER": {"tage": 5, "Fuehrung": [1.5, 5]},
+  "LEHRAMT": {"tage": 5, "Fuehrung": [0.75, 5]}
+ },
  "alltag": {
   "annahme": "Andere trainieren nach Pauschale (P145). Trainingstage und Anteile stehen in den Proben zu P267 und P188, die Bergtage in bedeutung_des_kletterns.json. Bergtage, die nicht als Fahrt gerechnet werden, zählen als kleine Touren zuhause ohne Gefahr. Die Stunden je Bergtag sind so gewählt, dass die Jahre aus der Tabelle im Konzept ungefähr herauskommen",
   "training_im_jahr": { "Hobby": 40, "SehrWichtig": 100, "Lebensinhalt": 110 },
@@ -162,7 +174,7 @@
  "gesundheit": {
   "im_krankenhaus_gewesen": true, "schlaganfall_am_berg_tot": 0.5, "lager_hoehe_mal": 0.6,
   "annahme": "Wer verletzt nach Hause kommt, geht immer so lange ins Krankenhaus wie nötig. Ein neuer Schlaganfall am Berg endet in der Hälfte der Fälle tödlich, wie ein schweres Hirnödem an einem Tag. Für ferne Fahrten zählt als Höhe am Tag 60 % der Berghöhe und einmal der höchste Punkt",
-  "trauert_ab_sympathie": 60, "eng_ab": 68, "erholt_am_tag": 1.6
+  "trauert_ab_sympathie": 60, "eng_ab": 68, "obergrenze_zurueck_je_woche": 25, "arbeitstage_je_woche": 5
  },
  "umziehen": {
   "annahme": "Bis WM0.3 fertig ist, kostet die Fahrt wie in der Probe zu P205, Bahn 8 M je 100 km, Flug über See 100 M und dazu 15 M je 100 km, ab 6.000 km 9 M",

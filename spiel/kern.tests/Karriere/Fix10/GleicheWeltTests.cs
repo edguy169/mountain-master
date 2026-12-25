@@ -31,6 +31,25 @@ public static class GleicheWeltTests
         }
     }
 
+    /// <summary>Dasselbe an der Wurzel: Jedes Blatt, das gerade offen ist, kennt jede Route, die in dieser Welt eröffnet wurde, mit ihrem Jahr.</summary>
+    [Pruefung]
+    public static void Ein_offenes_Blatt_kennt_die_neuen_Routen()
+    {
+        const System.Reflection.BindingFlags Alles = (System.Reflection.BindingFlags)(-1);
+        var (k, _) = Fern.Fernwelt.Neu(600, 3); k.BisZu(T(1963, 6, 20)); var ziele = Fern.Fernwelt.Ziele(k).Where(z => k.Regeln.Berge[z].Hoehe is > 2000 and < 4500).Take(12).ToArray(); var w = new Zufall("neue routen"); int neu = 0, offen = 0;
+        k.Verteiler.Hoere<RouteEroeffnet>("pruefung", _ => neu++);
+        for (int t = 0; t < 90; t++)
+        {
+            Fern.Fernwelt.Schicke(k, ziele, 8, w, true); k.Weiter();
+            foreach (var g in ((System.Collections.IDictionary)k.Fern.GetType().GetField("_gegenden", Alles)!.GetValue(k.Fern)!).Values)
+            {
+                if (g!.GetType().GetField("_blatt", Alles)!.GetValue(g) is not Kern.Karriere.Fern.Etappenblatt b) continue; var zustand = g.GetType().GetProperty("Zustand")!.GetValue(g)!;
+                foreach (System.Collections.DictionaryEntry e in (System.Collections.IDictionary)(zustand.GetType().GetProperty("Begangen")?.GetValue(zustand) ?? zustand.GetType().GetField("Begangen")!.GetValue(zustand)!)) { offen++; var tag = (DateOnly)e.Value!.GetType().GetProperty("Tag")!.GetValue(e.Value)!; Ist.Gleich<int?>(tag.Year, b.Route((string)e.Key)?.Jahr, $"am {k.Heute}, Route {e.Key}"); }
+            }
+        }
+        Console.WriteLine($"  {neu} neue Routen, {offen} mal nachgesehen"); Ist.Wahr(neu > 0 && offen > 0, "es kommen welche dazu, solange das Blatt offen ist");
+    }
+
     [Pruefung]
     public static void Am_Tag_der_Rueckkehr_darf_man_gleich_wieder_los()
     {

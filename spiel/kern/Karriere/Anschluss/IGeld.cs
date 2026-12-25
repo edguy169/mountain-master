@@ -144,6 +144,8 @@ public interface IGeld
     string Beruf(int wer);
     /// <summary>Arbeitet er an diesem Tag? Nein am Wochenende, im Urlaub, außerhalb der Saison oder krank.</summary>
     bool Arbeitet(int wer, DateOnly tag);
+    /// <summary>In welchem Beruf er an diesem Tag etwas lernt, leer, wenn er nicht arbeitet. An den Studientagen auf Lehramt heißt es LEHRAMT (P56).</summary>
+    string LerntBei(int wer, DateOnly tag) => Arbeitet(wer, tag) ? Beruf(wer) : "";
     /// <summary>M im Monat, mit dem Lohn seines Landes (P160). Saisonarbeit und Führen sind gleichmäßig aufs Jahr verteilt.</summary>
     int Lohn(int wer);
     /// <summary>Der Kontostand heute. Bei anderen wird erst hier nachgerechnet, was seit dem letzten Mal dazukam (P145). Unter null sind es Schulden.</summary>

@@ -58,6 +58,7 @@ public sealed partial class Leutethema
         double km = R.Orte.Km(k.Heimat, heimat);
         double kosten = see ? Z(w, "hoechstens") : Math.Min(Z(w, "hoechstens"), (Z(w, "fest") + Z(w, "je_100_km") * km / 100) * Leben(von));
         double fahrt = see ? Z(f, "flug_fest") + Z(f, "flug_je_100_km") * Math.Min(km, 6000) / 100 + Z(f, "flug_ab_6000_je_100_km") * Math.Max(0, km - 6000) / 100 : Z(f, "bahn_je_100_km") * km / 100;
+        if (K.Zeit.Fahrpreis(k.Heimat, heimat, K.Heute) is > 0 and var preis) fahrt = preis;      // Anfrage 30
         string wo = ausland ? "ausland" : "inland";
         bool abschluss = ausland && K.Geld.Beruf(wer) is "TEACHER" or "DOCTOR" or "LAWYER";
         return new(true, "", ausland, (int)Math.Round(kosten), (int)Math.Round(fahrt * personen), (int)Z(w, "packtage"), Monatsanfang(K.Heute.AddMonths(d.GetProperty("vorlauf_monate").GetProperty(wo).GetInt32())),

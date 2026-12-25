@@ -38,7 +38,7 @@ public sealed partial class Geldthema
         if (K.Leute.Berufsvorgabe(p.Nummer) is { Length: > 0 } fest) beruf = fest;
         else if (K.Regeln.Figuren.TryGetValue(p.Name, out var f)) beruf = f.GetProperty("job_id").GetString()!;
         // Wer Expeditionen organisiert, hat einen gut bezahlten Beruf (P152). Reich ist jeder Zehnte
-        else if (p.Art == Personenart.Organisator) beruf = Wuerfel.Choices(new[] { Berufe.Arzt, Berufe.Anwalt, Berufe.Ingenieur, Berufe.Buero, Berufe.Reich }, new double[] { 30, 20, 20, 20, 10 })[0];
+        else if (p.Art is Personenart.Organisator or Personenart.Gast or Personenart.Legende) beruf = Wuerfel.Choices(new[] { Berufe.Arzt, Berufe.Anwalt, Berufe.Ingenieur, Berufe.Buero, Berufe.Reich }, new double[] { 30, 20, 20, 20, 10 })[0];
         else if (p.Art is Personenart.Hochtraeger or Personenart.Angehoeriger) beruf = Berufe.Hilfsarbeit;      // ANNAHME: zuhause Hilfsarbeit, bis P165 mehr sagt
         else
         {
@@ -246,7 +246,7 @@ public sealed partial class Geldthema
         string alt = R.Land(k.Land, von, K.Heute.Year), neu = R.Land(k.Land, nach, K.Heute.Year);
         double km = R.Lage(von) is { } a && R.Lage(nach) is { } b ? Geldregeln.Km(a, b) : 0;
         var u = K.Regeln.Daten["umziehen"];
-        ZiehtKosten(wer, g, alt, neu, km);
+        ZiehtKosten(wer, g, alt, neu, km, K.Zeit.Fahrpreis(von, nach, K.Heute));
         MerkeStufe(wer, g);
         if (!Berufe.OhneDienst(g.Beruf) && km > u.GetProperty("stelle_bleibt_bis_km").GetDouble())
         {
@@ -270,5 +270,5 @@ public sealed partial class Geldthema
         }
         Rechne(wer, g);
     }
-    partial void ZiehtKosten(int wer, Geldstand g, string altesLand, string neuesLand, double km);
+    partial void ZiehtKosten(int wer, Geldstand g, string altesLand, string neuesLand, double km, int fahrpreis);
 }

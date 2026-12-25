@@ -41,7 +41,7 @@ public sealed partial class Leutethema
 
     private Kindstand? Findekind(int elternteil, int nummer) => _kinder.Find(k => k.Eltern == elternteil && k.Nummer == nummer);
     private int[] Stufen => Klettern.GetProperty("stufen").EnumerateArray().Select(s => s.GetProperty("ab").GetInt32()).ToArray();
-    private int Alter(Kindstand k) { var g = DateOnly.FromDayNumber(k.Geboren); return K.Heute.Year - g.Year - (K.Heute.DayOfYear < g.DayOfYear ? 1 : 0); }
+    private int Alter(Kindstand k) { var g = DateOnly.FromDayNumber(k.Geboren); return K.Heute.Year - g.Year - ((K.Heute.Month, K.Heute.Day).CompareTo((g.Month, g.Day)) < 0 ? 1 : 0); }
     private bool Hat(Kindstand k, string name) => K.Regeln.Daten["kuerzel"].GetProperty("eigenschaften").TryGetProperty(name.ToLowerInvariant(), out var e) && K.Kern.Eigenschaften.Finde(e.GetProperty("kuerzel").GetString()!) is { } x && k.Eigenschaften.Contains(x.Nr);
     private int Zahl(Kindstand k, JsonElement liste) => liste.EnumerateArray().Count(x => Hat(k, x.GetString()!));
 
