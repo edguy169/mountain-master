@@ -18,6 +18,9 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 | [x] | massiv_107_shishapangma | 43 | 3 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_06_eiger_moench_jungfrau | 269 | 7 | 0 | 0 | 52 | ja, ja |
 | [x] | massiv_07_matterhorn | 182 | 0 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_07_weissmies | 4 | 0 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_05_mont_blanc | 531 | 24 | 345 | 3 | 2 | ja, ja |
+| [x] | massiv_09_yosemite | 14 | 0 | 0 | 0 | 32 | ja, ja |
 
 ## Behalten wie vorher oder nachzusehen
 
@@ -189,3 +192,12 @@ Macht der Agent für Bilder und Lagen, 145 Karten, alle ohne Haken unten in der 
 - massiv_10_fitz_roy_cerro_torre, Piola-Anker (Nordgrat): Pendel Pendel nicht eingesetzt, kein Platz auf rund 2395 m
 - massiv_95_kangchenjunga, Dome Kang über den Sattel zum Jongsang (2012): liefe im schweren Abschnitt über einen Weg, bleibt
 - massiv_06_eiger_moench_jungfrau, Südwand von Biwak im Bietschtal (Zsigmondy, Purtscheller, Schulz): schwerste Stelle wäre (4, 1) statt (4, 2), bleibt
+- massiv_05_mont_blanc, Normalweg von der Conscrits-Hütte über den Col des Dômes zum Hauptdom: schwerste Stelle wäre (0, 2) statt (1, 2), bleibt
+- massiv_05_mont_blanc, Ostwand, Mer-de-Glace-Wand (Knubel-Riss): schwerste Stelle wäre (6, 2) statt (7, 2), bleibt
+- massiv_05_mont_blanc, Südwand, Burgasser-Route: liefe im schweren Abschnitt über einen Weg, bleibt
+- massiv_05_mont_blanc, Voyage selon Gulliver (Südwand): schwerste Stelle wäre (7, 1) statt (8, 1), bleibt
+- massiv_05_mont_blanc, Voie Petit (Ostwand): schwerste Stelle wäre (8, 1) statt (9, 1), bleibt
+- massiv_05_mont_blanc, Nordwand, klassische Route Gonella-Berthod: schwerste Stelle wäre (0, 4) statt (4, 4), bleibt
+- massiv_05_mont_blanc, Westnordwestwand (in der Quelle ohne Nordwand, nächste belegte Wand): schwerste Stelle wäre (2, 3) statt (3, 3), bleibt
+- massiv_05_mont_blanc, Richard Cranium Memorial, Nordwestwand: schwerste Stelle wäre (4, 5) statt (5, 5), bleibt
+- massiv_05_mont_blanc, Rébuffat-Terray, Nordwand: Pendel Pendel nicht eingesetzt, kein Platz auf rund 3200 m
