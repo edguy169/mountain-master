@@ -107,6 +107,10 @@ def rechnen(nr):
         for p in [p for r in D['routen'] for p in r['wegpunkte']]+(D.get('orte') or []):
             k=(p['name'],p['z'])
             if k in fest:continue
+            b=G.K.get('wegpunkte_berichtigt',{});b=b.get(D['name']+'|'+p['name']) or b.get(p['name'])      # von Hand berichtigte Hütte oder Scharte gilt auch als Start der Routen (seit 25.12.2026)
+            if b:
+                c=G.ij(b[0],b[1])
+                if 5<c[0]<G.z.shape[0]-5 and 5<c[1]<G.z.shape[1]-5:fest[k]=c;continue
             if (p['name'],p['z']) in korr or (p['name'],None) in korr:q=korr.get(k) or korr[(p['name'],None)];fest[k]=G.ij(q['lat'],q['lon']);continue
             f=finde(G,L,p['name'],p['lat'],p['lon'],p['z'])
             if f:fest[k]=G.ij(f[1],f[2]);bericht.append((D['name'],p['name'],p['z'],'OSM '+f[3],round(f[4]),round(f[5])));continue
