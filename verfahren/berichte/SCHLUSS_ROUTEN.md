@@ -16,6 +16,8 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 | [x] | massiv_13_nanga_parbat | 29 | 12 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_95_kangchenjunga | 113 | 1 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_107_shishapangma | 43 | 3 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_06_eiger_moench_jungfrau | 269 | 7 | 0 | 0 | 52 | ja, ja |
+| [x] | massiv_07_matterhorn | 182 | 0 | 0 | 0 | 0 | ja, ja |
 
 ## Behalten wie vorher oder nachzusehen
 
@@ -186,3 +188,4 @@ Macht der Agent für Bilder und Lagen, 145 Karten, alle ohne Haken unten in der 
 - massiv_10_fitz_roy_cerro_torre, Southern Cross (Westwand und Südwestwand): Pendel Pendel nicht eingesetzt, kein Platz auf rund 2600 m
 - massiv_10_fitz_roy_cerro_torre, Piola-Anker (Nordgrat): Pendel Pendel nicht eingesetzt, kein Platz auf rund 2395 m
 - massiv_95_kangchenjunga, Dome Kang über den Sattel zum Jongsang (2012): liefe im schweren Abschnitt über einen Weg, bleibt
+- massiv_06_eiger_moench_jungfrau, Südwand von Biwak im Bietschtal (Zsigmondy, Purtscheller, Schulz): schwerste Stelle wäre (4, 1) statt (4, 2), bleibt
