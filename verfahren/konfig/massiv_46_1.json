@@ -1,0 +1,106 @@
+{
+ "nr": 55,
+ "name": "Übrige Berge in Japan, Rishiri",
+ "ordner": "massiv_55_uebrige_berge_in_japan_rishiri",
+ "stueck": "46.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  55
+ ],
+ "landschaft": [
+  "alpen",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32654,
+ "hoehen": [
+  "japan",
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 700,
+ "schneegrenze": 3000,
+ "hauptwind_grad": 282,
+ "res": 5,
+ "bild_res": 10,
+ "schattenseite": "Nord",
+ "spalten_geschaetzt": null,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 3,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Rishiri",
+   "lat": 45.18028,
+   "lon": 141.24139,
+   "z": 1721,
+   "id": "NEU|Übrige Berge in Japan|Rishiri",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "gras_bis": 1500,
+ "vulkan": {
+  "asche_bis": 38,
+  "lava_ab": 28,
+  "lava_hoch": 3.0,
+  "eis_heute": false,
+  "gras_bis": 1500
+ },
+ "offen_punkte": [
+  "Gestein: Andesit und lockere Schlacke, am Gipfelaufbau sehr brüchig. Ohne Nachschlagen im Netz gesetzt, geschätzt.",
+  "Baumgrenze 700 m, Gebüsch und Wiese bis 1500 m, kein Eis: geschätzt.",
+  "Insel: Das Meer ist Wasser und kein Gelände. Das Ziel der Karte liegt wie in der Recherche an der Nordspitze (1719 m), an der die Wege enden. Die Südspitze (1721 m, 200 m weiter südlich, Lage aus der Landkarte) ist als Nebengipfel eingetragen. Die Höhe 1721 m in der Kartenliste gehört zur Südspitze.",
+  "Lagen: Alle Linien hat das Programm selbst gelegt (rechnen). Wegpunkte können ein paar hundert Meter daneben liegen und gelten als geschätzt.",
+  "Südgrat: Der obere Grat hat Fels 4 statt 3 (Recherche), weil er im Gelände über 60 Grad steil ist. In den Quellen steht kein Grad, geschätzt. Die Linie liegt dort von Hand auf der Gratschneide."
+ ],
+ "gipfel_dazu": [
+  {
+   "name": "Südspitze",
+   "lat": 45.17852,
+   "lon": 141.24214,
+   "z": 1721,
+   "suche_m": 60
+  }
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "abschnitt_korrektur": [
+  {
+   "route": "MM_NEU_RISHIRI_SUEDGRAT",
+   "abschnitt": "Oberer Grat",
+   "setze": {
+    "fels": 4
+   },
+   "grund": "Zwischen 1500 und 1660 m ist der Grat im Gelände über 60 Grad steil. Mit Fels 3 hielt das Programm diese Stelle im Aufstieg für eine Abseilstelle. Die Quellen nennen keinen Grad, Fels 4 ist auch der Wert der ganzen Route. Geschätzt."
+  }
+ ]
+}

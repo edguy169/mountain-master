@@ -1,0 +1,2509 @@
+{
+ "stand": "gerechnet von lagen.py rechnen",
+ "routen": {
+  "MM_NEU_RISHIRI_OSHIDOMARI": [
+   {
+    "name": "Oshidomari Zeltplatz Hokuroku",
+    "lat": 45.211743,
+    "lon": 141.213628,
+    "z": 357,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.21075,
+    "lon": 141.215152,
+    "z": 371,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.209757,
+    "lon": 141.216804,
+    "z": 404,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.208763,
+    "lon": 141.218456,
+    "z": 437,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.207682,
+    "lon": 141.218961,
+    "z": 469,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.207143,
+    "lon": 141.218704,
+    "z": 486,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.206332,
+    "lon": 141.218701,
+    "z": 513,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.205972,
+    "lon": 141.218954,
+    "z": 528,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.20516,
+    "lon": 141.21997,
+    "z": 568,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.204978,
+    "lon": 141.22086,
+    "z": 594,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.204165,
+    "lon": 141.222131,
+    "z": 639,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.203353,
+    "lon": 141.223401,
+    "z": 682,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.202542,
+    "lon": 141.223907,
+    "z": 718,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.20164,
+    "lon": 141.22454,
+    "z": 763,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.20083,
+    "lon": 141.224537,
+    "z": 802,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.20002,
+    "lon": 141.224534,
+    "z": 845,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.199028,
+    "lon": 141.225676,
+    "z": 879,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.197945,
+    "lon": 141.226944,
+    "z": 902,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.196862,
+    "lon": 141.228468,
+    "z": 979,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.19605,
+    "lon": 141.229229,
+    "z": 1018,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oshidomari Chokan Berg",
+    "lat": 45.195239,
+    "lon": 141.229735,
+    "z": 1049,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.194337,
+    "lon": 141.230495,
+    "z": 1083,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.193435,
+    "lon": 141.231382,
+    "z": 1117,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.193073,
+    "lon": 141.232399,
+    "z": 1130,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.193071,
+    "lon": 141.233163,
+    "z": 1152,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.19262,
+    "lon": 141.234052,
+    "z": 1170,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oshidomari Nothuette Oshidomari",
+    "lat": 45.192166,
+    "lon": 141.235706,
+    "z": 1228,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.191805,
+    "lon": 141.236341,
+    "z": 1255,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.190905,
+    "lon": 141.236337,
+    "z": 1233,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.190005,
+    "lon": 141.236079,
+    "z": 1229,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.189105,
+    "lon": 141.235948,
+    "z": 1253,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.188205,
+    "lon": 141.236071,
+    "z": 1272,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.187214,
+    "lon": 141.236194,
+    "z": 1306,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.186402,
+    "lon": 141.237337,
+    "z": 1353,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.18541,
+    "lon": 141.238096,
+    "z": 1407,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oshidomari neunte Station",
+    "lat": 45.184597,
+    "lon": 141.239366,
+    "z": 1478,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.184056,
+    "lon": 141.239873,
+    "z": 1504,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oshidomari Kutsugata Abzweig oben",
+    "lat": 45.182975,
+    "lon": 141.240123,
+    "z": 1568,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.182615,
+    "lon": 141.240121,
+    "z": 1584,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.182164,
+    "lon": 141.240628,
+    "z": 1616,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.181264,
+    "lon": 141.240625,
+    "z": 1675,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 45.180362,
+    "lon": 141.241512,
+    "z": 1719,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_RISHIRI_LEICHTESTER_WEG": [
+   {
+    "name": "Leicht Zeltplatz Hokuroku",
+    "lat": 45.211743,
+    "lon": 141.213628,
+    "z": 357,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.21075,
+    "lon": 141.215152,
+    "z": 371,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.209757,
+    "lon": 141.216804,
+    "z": 404,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.208763,
+    "lon": 141.218456,
+    "z": 437,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.207682,
+    "lon": 141.218961,
+    "z": 469,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.207143,
+    "lon": 141.218704,
+    "z": 486,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.206332,
+    "lon": 141.218701,
+    "z": 513,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.205972,
+    "lon": 141.218954,
+    "z": 528,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.20516,
+    "lon": 141.21997,
+    "z": 568,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.204978,
+    "lon": 141.22086,
+    "z": 594,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.204165,
+    "lon": 141.222131,
+    "z": 639,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.203353,
+    "lon": 141.223401,
+    "z": 682,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.202542,
+    "lon": 141.223907,
+    "z": 718,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.20164,
+    "lon": 141.22454,
+    "z": 763,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.20083,
+    "lon": 141.224537,
+    "z": 802,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.20002,
+    "lon": 141.224534,
+    "z": 845,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.199028,
+    "lon": 141.225676,
+    "z": 879,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.197945,
+    "lon": 141.226944,
+    "z": 902,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.196862,
+    "lon": 141.228468,
+    "z": 979,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.19605,
+    "lon": 141.229229,
+    "z": 1018,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Leicht Chokan Berg",
+    "lat": 45.195239,
+    "lon": 141.229735,
+    "z": 1049,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.194337,
+    "lon": 141.230495,
+    "z": 1083,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.193435,
+    "lon": 141.231382,
+    "z": 1117,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.193073,
+    "lon": 141.232399,
+    "z": 1130,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.193071,
+    "lon": 141.233163,
+    "z": 1152,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.19262,
+    "lon": 141.234052,
+    "z": 1170,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Leicht Nothuette Oshidomari",
+    "lat": 45.192166,
+    "lon": 141.235706,
+    "z": 1228,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.191805,
+    "lon": 141.236341,
+    "z": 1255,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.190905,
+    "lon": 141.236337,
+    "z": 1233,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.190005,
+    "lon": 141.236079,
+    "z": 1229,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.189105,
+    "lon": 141.235948,
+    "z": 1253,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.188205,
+    "lon": 141.236071,
+    "z": 1272,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.187214,
+    "lon": 141.236194,
+    "z": 1306,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.186402,
+    "lon": 141.237337,
+    "z": 1353,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.18541,
+    "lon": 141.238096,
+    "z": 1407,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Leicht neunte Station",
+    "lat": 45.184597,
+    "lon": 141.239366,
+    "z": 1478,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.184056,
+    "lon": 141.239873,
+    "z": 1504,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Leicht Kutsugata Abzweig oben",
+    "lat": 45.182975,
+    "lon": 141.240123,
+    "z": 1568,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.182615,
+    "lon": 141.240121,
+    "z": 1584,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.182164,
+    "lon": 141.240628,
+    "z": 1616,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.181264,
+    "lon": 141.240625,
+    "z": 1675,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 45.180362,
+    "lon": 141.241512,
+    "z": 1719,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_RISHIRI_ABSTIEG": [
+   {
+    "name": "Abstieg Zeltplatz Hokuroku",
+    "lat": 45.211743,
+    "lon": 141.213628,
+    "z": 357,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.21075,
+    "lon": 141.215152,
+    "z": 371,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.209757,
+    "lon": 141.216804,
+    "z": 404,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.208763,
+    "lon": 141.218456,
+    "z": 437,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.207682,
+    "lon": 141.218961,
+    "z": 469,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.207143,
+    "lon": 141.218704,
+    "z": 486,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.206332,
+    "lon": 141.218701,
+    "z": 513,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.205972,
+    "lon": 141.218954,
+    "z": 528,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.20516,
+    "lon": 141.21997,
+    "z": 568,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.204978,
+    "lon": 141.22086,
+    "z": 594,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.204165,
+    "lon": 141.222131,
+    "z": 639,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.203353,
+    "lon": 141.223401,
+    "z": 682,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.202542,
+    "lon": 141.223907,
+    "z": 718,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.20164,
+    "lon": 141.22454,
+    "z": 763,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.20083,
+    "lon": 141.224537,
+    "z": 802,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.20002,
+    "lon": 141.224534,
+    "z": 845,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.199028,
+    "lon": 141.225676,
+    "z": 879,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.197945,
+    "lon": 141.226944,
+    "z": 902,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.196862,
+    "lon": 141.228468,
+    "z": 979,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.19605,
+    "lon": 141.229229,
+    "z": 1018,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abstieg Chokan Berg",
+    "lat": 45.195239,
+    "lon": 141.229735,
+    "z": 1049,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.194337,
+    "lon": 141.230495,
+    "z": 1083,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.193435,
+    "lon": 141.231382,
+    "z": 1117,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.193073,
+    "lon": 141.232399,
+    "z": 1130,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.193071,
+    "lon": 141.233163,
+    "z": 1152,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.19262,
+    "lon": 141.234052,
+    "z": 1170,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abstieg Nothuette Oshidomari",
+    "lat": 45.192166,
+    "lon": 141.235706,
+    "z": 1228,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.191805,
+    "lon": 141.236341,
+    "z": 1255,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.190905,
+    "lon": 141.236337,
+    "z": 1233,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.190005,
+    "lon": 141.236079,
+    "z": 1229,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.189105,
+    "lon": 141.235948,
+    "z": 1253,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.188205,
+    "lon": 141.236071,
+    "z": 1272,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.187214,
+    "lon": 141.236194,
+    "z": 1306,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.186402,
+    "lon": 141.237337,
+    "z": 1353,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.18541,
+    "lon": 141.238096,
+    "z": 1407,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abstieg neunte Station",
+    "lat": 45.184597,
+    "lon": 141.239366,
+    "z": 1478,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.184056,
+    "lon": 141.239873,
+    "z": 1504,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Abstieg Kutsugata Abzweig oben",
+    "lat": 45.182975,
+    "lon": 141.240123,
+    "z": 1568,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.182615,
+    "lon": 141.240121,
+    "z": 1584,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.182164,
+    "lon": 141.240628,
+    "z": 1616,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.181264,
+    "lon": 141.240625,
+    "z": 1675,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 45.180362,
+    "lon": 141.241512,
+    "z": 1719,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_RISHIRI_KUTSUGATA": [
+   {
+    "name": "Kutsugata Aussichtsplatz Mikaeri",
+    "lat": 45.185492,
+    "lon": 141.194945,
+    "z": 521,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.185489,
+    "lon": 141.196473,
+    "z": 544,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.185306,
+    "lon": 141.198127,
+    "z": 573,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.185303,
+    "lon": 141.199781,
+    "z": 595,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.18521,
+    "lon": 141.201436,
+    "z": 611,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.185117,
+    "lon": 141.20309,
+    "z": 627,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.185025,
+    "lon": 141.204745,
+    "z": 646,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.185021,
+    "lon": 141.206527,
+    "z": 673,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.185018,
+    "lon": 141.208436,
+    "z": 705,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.185014,
+    "lon": 141.210345,
+    "z": 742,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.185011,
+    "lon": 141.212128,
+    "z": 761,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.185007,
+    "lon": 141.214037,
+    "z": 800,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kutsugata Nothuette Kutsugata",
+    "lat": 45.185004,
+    "lon": 141.215946,
+    "z": 850,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.184641,
+    "lon": 141.2176,
+    "z": 903,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.184547,
+    "lon": 141.219254,
+    "z": 957,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.184005,
+    "lon": 141.220397,
+    "z": 997,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.184002,
+    "lon": 141.221798,
+    "z": 1030,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.184,
+    "lon": 141.223198,
+    "z": 1070,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.183729,
+    "lon": 141.223579,
+    "z": 1081,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.183185,
+    "lon": 141.225358,
+    "z": 1118,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.182552,
+    "lon": 141.227138,
+    "z": 1184,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.181468,
+    "lon": 141.228788,
+    "z": 1268,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kutsugata Berg Sancho",
+    "lat": 45.181286,
+    "lon": 141.229806,
+    "z": 1316,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.181013,
+    "lon": 141.231205,
+    "z": 1367,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.18011,
+    "lon": 141.232856,
+    "z": 1448,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.180108,
+    "lon": 141.233492,
+    "z": 1447,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.180645,
+    "lon": 141.235276,
+    "z": 1449,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.180641,
+    "lon": 141.236931,
+    "z": 1495,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Kutsugata Kutsugata Abzweig",
+    "lat": 45.180548,
+    "lon": 141.238712,
+    "z": 1574,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.180546,
+    "lon": 141.239731,
+    "z": 1614,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.180903,
+    "lon": 141.241005,
+    "z": 1698,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 45.180362,
+    "lon": 141.241512,
+    "z": 1719,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_RISHIRI_ONIWAKI": [
+   {
+    "name": "Oniwaki Ortsrand Oniwaki",
+    "lat": 45.150016,
+    "lon": 141.285017,
+    "z": 323,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.150649,
+    "lon": 141.283748,
+    "z": 349,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.151553,
+    "lon": 141.282353,
+    "z": 360,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.152186,
+    "lon": 141.280957,
+    "z": 374,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.15327,
+    "lon": 141.279436,
+    "z": 390,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.154445,
+    "lon": 141.277787,
+    "z": 405,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.155528,
+    "lon": 141.276266,
+    "z": 404,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.156702,
+    "lon": 141.274745,
+    "z": 400,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.156972,
+    "lon": 141.274746,
+    "z": 408,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.157785,
+    "lon": 141.273605,
+    "z": 451,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.158689,
+    "lon": 141.272337,
+    "z": 490,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.158871,
+    "lon": 141.271447,
+    "z": 507,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.159951,
+    "lon": 141.271198,
+    "z": 429,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.160313,
+    "lon": 141.270691,
+    "z": 426,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.160766,
+    "lon": 141.269548,
+    "z": 437,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.161219,
+    "lon": 141.268278,
+    "z": 451,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.16167,
+    "lon": 141.267644,
+    "z": 458,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.161853,
+    "lon": 141.266627,
+    "z": 468,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.162215,
+    "lon": 141.265483,
+    "z": 483,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.162309,
+    "lon": 141.263829,
+    "z": 503,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.16258,
+    "lon": 141.263449,
+    "z": 510,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.162581,
+    "lon": 141.26294,
+    "z": 515,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.163395,
+    "lon": 141.261544,
+    "z": 539,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.163668,
+    "lon": 141.260146,
+    "z": 553,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.164752,
+    "lon": 141.258496,
+    "z": 581,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.165024,
+    "lon": 141.257607,
+    "z": 590,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.165476,
+    "lon": 141.256591,
+    "z": 603,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.16665,
+    "lon": 141.254815,
+    "z": 638,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.167735,
+    "lon": 141.253038,
+    "z": 676,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.168909,
+    "lon": 141.251262,
+    "z": 747,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oniwaki Ruecken Oniwaki",
+    "lat": 45.170171,
+    "lon": 141.250249,
+    "z": 816,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.170803,
+    "lon": 141.249488,
+    "z": 856,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.171704,
+    "lon": 141.249111,
+    "z": 916,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.171975,
+    "lon": 141.24873,
+    "z": 943,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.173235,
+    "lon": 141.248863,
+    "z": 1106,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oniwaki Berg Oniwaki",
+    "lat": 45.173773,
+    "lon": 141.249629,
+    "z": 1167,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.174313,
+    "lon": 141.249631,
+    "z": 1208,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.174763,
+    "lon": 141.250015,
+    "z": 1252,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.175213,
+    "lon": 141.250017,
+    "z": 1297,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.175392,
+    "lon": 141.250272,
+    "z": 1325,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.175842,
+    "lon": 141.250274,
+    "z": 1363,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.176471,
+    "lon": 141.250659,
+    "z": 1426,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.177284,
+    "lon": 141.24939,
+    "z": 1434,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.177286,
+    "lon": 141.248499,
+    "z": 1449,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.177289,
+    "lon": 141.24748,
+    "z": 1491,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.177832,
+    "lon": 141.246083,
+    "z": 1510,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Oniwaki Kamm Oniwaki",
+    "lat": 45.177833,
+    "lon": 141.245446,
+    "z": 1513,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.178104,
+    "lon": 141.245066,
+    "z": 1539,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.178106,
+    "lon": 141.24392,
+    "z": 1595,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.177929,
+    "lon": 141.242647,
+    "z": 1676,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.1782,
+    "lon": 141.242266,
+    "z": 1695,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.17856,
+    "lon": 141.242268,
+    "z": 1703,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.179191,
+    "lon": 141.241761,
+    "z": 1698,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 45.180362,
+    "lon": 141.241512,
+    "z": 1721,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_RISHIRI_OSTGRAT": [
+   {
+    "name": "Ostgrat Einstieg Ostgrat",
+    "lat": 45.178036,
+    "lon": 141.274975,
+    "z": 508,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.178396,
+    "lon": 141.274722,
+    "z": 508,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.178757,
+    "lon": 141.274724,
+    "z": 508,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.179115,
+    "lon": 141.275235,
+    "z": 508,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.179475,
+    "lon": 141.275236,
+    "z": 508,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.180014,
+    "lon": 141.276003,
+    "z": 508,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.180284,
+    "lon": 141.276004,
+    "z": 508,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.180736,
+    "lon": 141.275115,
+    "z": 508,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.180829,
+    "lon": 141.27397,
+    "z": 518,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.18101,
+    "lon": 141.273589,
+    "z": 508,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.180832,
+    "lon": 141.272697,
+    "z": 508,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.180744,
+    "lon": 141.271679,
+    "z": 508,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.181286,
+    "lon": 141.271045,
+    "z": 535,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.18111,
+    "lon": 141.269262,
+    "z": 610,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.181024,
+    "lon": 141.26748,
+    "z": 689,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.180577,
+    "lon": 141.266205,
+    "z": 761,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.180581,
+    "lon": 141.264677,
+    "z": 805,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.180584,
+    "lon": 141.26315,
+    "z": 875,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.180136,
+    "lon": 141.26213,
+    "z": 916,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.179419,
+    "lon": 141.260981,
+    "z": 978,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Ostgrat Grat Ost Mitte",
+    "lat": 45.179331,
+    "lon": 141.26009,
+    "z": 978,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.178884,
+    "lon": 141.258815,
+    "z": 1064,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.178886,
+    "lon": 141.257797,
+    "z": 1109,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.178618,
+    "lon": 141.256777,
+    "z": 1147,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.17844,
+    "lon": 141.255758,
+    "z": 1168,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.177993,
+    "lon": 141.254611,
+    "z": 1220,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.177456,
+    "lon": 141.253336,
+    "z": 1263,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.177907,
+    "lon": 141.252574,
+    "z": 1263,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.178988,
+    "lon": 141.252579,
+    "z": 1178,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.178989,
+    "lon": 141.252197,
+    "z": 1193,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.17944,
+    "lon": 141.251563,
+    "z": 1206,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.178994,
+    "lon": 141.249906,
+    "z": 1263,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.179265,
+    "lon": 141.249398,
+    "z": 1263,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Ostgrat Grat Ost oben",
+    "lat": 45.179534,
+    "lon": 141.249654,
+    "z": 1263,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.178727,
+    "lon": 141.24825,
+    "z": 1371,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.17792,
+    "lon": 141.246847,
+    "z": 1489,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Ostgrat Kamm unter dem Suedgipfel",
+    "lat": 45.177922,
+    "lon": 141.245956,
+    "z": 1513,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.178104,
+    "lon": 141.245066,
+    "z": 1539,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.178106,
+    "lon": 141.24392,
+    "z": 1595,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.177929,
+    "lon": 141.242647,
+    "z": 1676,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.1782,
+    "lon": 141.242266,
+    "z": 1695,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.17856,
+    "lon": 141.242268,
+    "z": 1703,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.179191,
+    "lon": 141.241761,
+    "z": 1698,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 45.180362,
+    "lon": 141.241512,
+    "z": 1721,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_RISHIRI_SUEDGRAT": [
+   {
+    "name": "Suedgrat Einstieg Suedgrat",
+    "lat": 45.168208,
+    "lon": 141.242224,
+    "z": 1058,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.168567,
+    "lon": 141.242734,
+    "z": 1098,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.169107,
+    "lon": 141.242737,
+    "z": 1119,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.169914,
+    "lon": 141.24414,
+    "z": 1204,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.170274,
+    "lon": 141.244141,
+    "z": 1205,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.170455,
+    "lon": 141.243888,
+    "z": 1214,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.171085,
+    "lon": 141.24389,
+    "z": 1247,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.171354,
+    "lon": 141.244273,
+    "z": 1274,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.172165,
+    "lon": 141.244022,
+    "z": 1327,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.173065,
+    "lon": 141.243899,
+    "z": 1366,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Suedgrat Zacken Suedgrat",
+    "lat": 45.173788,
+    "lon": 141.242757,
+    "z": 1422,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.174238,
+    "lon": 141.242758,
+    "z": 1459,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.17496,
+    "lon": 141.242125,
+    "z": 1513,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.17532,
+    "lon": 141.242127,
+    "z": 1525,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.175566,
+    "lon": 141.242605,
+    "z": 1507,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.175881,
+    "lon": 141.24267,
+    "z": 1545,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.176197,
+    "lon": 141.24248,
+    "z": 1561,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.176512,
+    "lon": 141.242418,
+    "z": 1595,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.176827,
+    "lon": 141.242547,
+    "z": 1659,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.177142,
+    "lon": 141.242548,
+    "z": 1683,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.177457,
+    "lon": 141.242486,
+    "z": 1688,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.177772,
+    "lon": 141.242296,
+    "z": 1707,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.178087,
+    "lon": 141.242234,
+    "z": 1692,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.17856,
+    "lon": 141.24214,
+    "z": 1714,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.179461,
+    "lon": 141.241762,
+    "z": 1693,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 45.180362,
+    "lon": 141.241512,
+    "z": 1721,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_RISHIRI_SENHOSHI": [
+   {
+    "name": "Senhoshi Einstieg Senhoshi",
+    "lat": 45.167971,
+    "lon": 141.226062,
+    "z": 947,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.1686,
+    "lon": 141.226955,
+    "z": 947,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.169589,
+    "lon": 141.227468,
+    "z": 947,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.170217,
+    "lon": 141.228361,
+    "z": 947,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.170306,
+    "lon": 141.228871,
+    "z": 947,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.170845,
+    "lon": 141.229382,
+    "z": 947,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.170844,
+    "lon": 141.229764,
+    "z": 947,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.171203,
+    "lon": 141.230274,
+    "z": 947,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.171744,
+    "lon": 141.230149,
+    "z": 968,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.172281,
+    "lon": 141.231678,
+    "z": 947,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.17264,
+    "lon": 141.232189,
+    "z": 947,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.172728,
+    "lon": 141.232826,
+    "z": 947,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.173267,
+    "lon": 141.233591,
+    "z": 947,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Senhoshi Grat Senhoshi",
+    "lat": 45.174167,
+    "lon": 141.233722,
+    "z": 968,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.175064,
+    "lon": 141.234999,
+    "z": 1094,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.175425,
+    "lon": 141.235,
+    "z": 1078,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.176053,
+    "lon": 141.235766,
+    "z": 1137,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.176681,
+    "lon": 141.236787,
+    "z": 1181,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.1765,
+    "lon": 141.237168,
+    "z": 1171,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.177217,
+    "lon": 141.238571,
+    "z": 1279,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.177035,
+    "lon": 141.239843,
+    "z": 1416,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.177304,
+    "lon": 141.240353,
+    "z": 1509,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Senhoshi Kamm Senhoshi",
+    "lat": 45.177844,
+    "lon": 141.240483,
+    "z": 1565,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.178833,
+    "lon": 141.240614,
+    "z": 1673,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.179103,
+    "lon": 141.240997,
+    "z": 1669,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.179191,
+    "lon": 141.241634,
+    "z": 1691,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 45.180362,
+    "lon": 141.241512,
+    "z": 1721,
+    "genau": "belegt"
+   }
+  ],
+  "MM_NEU_RISHIRI_WESTWAND": [
+   {
+    "name": "Westwand Wandfuss West",
+    "lat": 45.179567,
+    "lon": 141.233999,
+    "z": 1393,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.179926,
+    "lon": 141.234637,
+    "z": 1393,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.179923,
+    "lon": 141.236164,
+    "z": 1395,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Westwand Wandmitte West",
+    "lat": 45.18001,
+    "lon": 141.237692,
+    "z": 1466,
+    "genau": "geschätzt"
+   },
+   {
+    "name": null,
+    "lat": 45.180097,
+    "lon": 141.238965,
+    "z": 1562,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": null,
+    "lat": 45.180275,
+    "lon": 141.240239,
+    "z": 1614,
+    "genau": "geschätzt",
+    "zwischen": true
+   },
+   {
+    "name": "Gipfel",
+    "lat": 45.180362,
+    "lon": 141.241512,
+    "z": 1719,
+    "genau": "belegt"
+   }
+  ]
+ },
+ "orte": {}
+}
