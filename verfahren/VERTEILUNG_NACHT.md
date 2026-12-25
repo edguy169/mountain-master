@@ -270,7 +270,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 150.1 Apennin, 113 km²
 - [x] 169.1 Verdon Gorge, 113 km², Gipfel weit weg: Escalès Wall 2,7 km
 - [x] 179.1 Calanques, Felsen, Grande Candelle ohne Lage, En-Vau ohne Lage
-- [ ] 189.1 La Pedriza, Felsen, El Yelmo ohne Lage
+- [x] 189.1 La Pedriza, Felsen, El Yelmo ohne Lage
 - [x] 248.1 High Atlas, Jebel Toubkal, 161 km²
 - [x] 249.1 High Atlas, M'Goun, 113 km²
 - [x] 56.1 Ben Nevis und Glencoe, 294 km²

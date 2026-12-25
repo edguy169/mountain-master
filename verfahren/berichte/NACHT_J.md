@@ -28,6 +28,7 @@ Begonnen am 24.12.2026 um 22:20 Uhr. 27 Karten, je Karte ein eigener Agent, drei
 | 148.1 Lyngen | 184 km² | 53.753 | 6, 2 | 17,7 | ja, ja | 0 | Linien vom Programm, auf dem Gletscher gerade Striche |
 | 249.1 M'Goun | 252 km² | 51.711 | 3, 2 | 15,0 | ja, ja | 0 | Größer als die Liste, weil die Überschreitung in Agouti beginnt. Nur 30-m-Höhen |
 | 179.1 Calanques | 51 km² | 14.600 | 21, 3 | 4,0 | ja, ja | 3 Routen | Als gewöhnliches Stück gebaut, die Wände stehen im Gelände. In En-Vau liegen zwei Routen 100 bis 200 m daneben (später nachsehen) |
+| 189.1 La Pedriza | 24 km² | 10.267 | 7, 1 | 2,8 | ja, ja | 0 | Als gewöhnliches Stück gebaut. Gipfelfelsen in den 5-m-Höhen geglättet, der leichteste Weg auf den Yelmo ist im Modell leichter als Grad 2 |
 
 ## Hängt
 

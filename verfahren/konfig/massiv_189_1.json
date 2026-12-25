@@ -1,0 +1,73 @@
+{
+ "nr": 154,
+ "name": "La Pedriza",
+ "ordner": "massiv_154_la_pedriza",
+ "stueck": "189.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  154
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32630,
+ "hoehen": [
+  "spanien",
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1900,
+ "schneegrenze": 3200,
+ "hauptwind_grad": 315,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "El Yelmo",
+   "lat": 40.7587,
+   "lon": -3.87078,
+   "z": 1717,
+   "id": "NEU_La Pedriza_El Yelmo",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "abschnitt_korrektur": [
+  {
+   "route": "MM_NEU_EL_YELMO_VALENTINA",
+   "abschnitt": "Westkante zum Gipfel",
+   "setze": {
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Der Gipfelgrat ist im Gelände breit, als Felsgrat wurde das Gipfelfeld ein zu schmaler Streifen"
+  }
+ ],
+ "offen_punkte": [
+  "Gebaut als gewöhnliches kleines Stück und nicht als Klettergarten. Die Kartenliste führt La Pedriza als Klettergarten, die Konfig ist deshalb von Hand angelegt. Vorschlag, so lassen.",
+  "El Yelmo liegt nach Landkarte und Gelände bei 40.7587, 3.8708 West. Die Landkarte nennt ihn Peña del Yelmo mit 1718 m.",
+  "Alle Linien hat das Programm selbst gelegt, der Verlauf ist geschätzt. Guirles-Campos ist etwas zur Seite gerückt, weil sie sonst fast auf Yan San Po lag. Später nachsehen.",
+  "Die spanischen Höhen haben 5 m Raster. Die Südwand steht darin flacher als in Wirklichkeit, und die vielen kleinen Türme der Pedriza sind geglättet.",
+  "Der letzte Abschnitt der Valentina heißt in der Karte leichter Fels statt Felsgrat, weil der Gipfelgrat im Gelände breit ist. Die Schwierigkeit ist unverändert.",
+  "Das Stück ist ein Ring um den Gipfel. Die übrigen Türme der Pedriza haben keine Routen, weil die Recherche nur El Yelmo kennt."
+ ]
+}

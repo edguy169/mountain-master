@@ -89098,6 +89098,21 @@
 "lon": -3.87091,
 "koord": "gut",
 "neu": true
+},
+{
+"id": "NEBEN_189_1_PUNKT_1_715_1715",
+"name": "Punkt 1.715",
+"hoehe": 1715.0,
+"wichtig": "C",
+"routen": 0,
+"lat": 40.763687,
+"lon": -3.862572,
+"koord": "gut",
+"neu": true,
+"nebengipfel_von": "NEU_La Pedriza_El Yelmo",
+"schartenhoehe": 263,
+"benannt": false,
+"stueck": "189.1"
 }
 ]
 },
