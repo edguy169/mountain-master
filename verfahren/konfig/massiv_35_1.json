@@ -1,0 +1,68 @@
+{
+ "nr": 40,
+ "name": "Rätikon",
+ "ordner": "massiv_40_raetikon",
+ "stueck": "35.1",
+ "art": "Massiv",
+ "welle": 2,
+ "recherche": [
+  40
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32632,
+ "hoehen": [
+  "schweiz",
+  "oesterreich",
+  "italien5",
+  "italien",
+  "copernicus"
+ ],
+ "rgi": 11,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1900,
+ "schneegrenze": 2800,
+ "hauptwind_grad": 279,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Drusenfluh",
+   "lat": 47.02897,
+   "lon": 9.80153,
+   "z": 2827,
+   "id": "OBJ_ALPS_RATIKON_DRUSENFLUH",
+   "suche_m": 150
+  },
+  {
+   "name": "Kirchlispitzen",
+   "lat": 47.038844,
+   "lon": 9.76882,
+   "z": 2551,
+   "id": "OBJ_ALPS_RATIKON_KIRCHLISPITZEN",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 29 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}
