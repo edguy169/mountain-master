@@ -1,0 +1,152 @@
+{
+ "nr": 244,
+ "name": "Hoggar / Ahaggar",
+ "ordner": "massiv_244_hoggar_ahaggar",
+ "wasser_linien": false,
+ "stueck": "299.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  244
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32631,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 9999,
+ "schneegrenze": 9999,
+ "hauptwind_grad": 261,
+ "res": 5,
+ "bild_res": 10,
+ "gestein": {
+  "standard": "Trachyt und Phonolith",
+  "fest": 2,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Sockel",
+    "gestein": "Granit und Gneis",
+    "fest": 1,
+    "umkreis": [
+     23.2888,
+     5.5339,
+     9000
+    ],
+    "z": [
+     1000,
+     2150
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Mount Tahat",
+   "lat": 23.2887,
+   "lon": 5.5339,
+   "z": 2908,
+   "id": "OBJ_AFRICA_SAHARA_MOUNT_TAHAT",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "lawine_faktor": 0,
+ "wueste": {
+  "fels_ab_m": 15,
+  "fels_ab_grad": 28
+ },
+ "sand": {
+  "rot": 2.45,
+  "schutt_ab": 6.0,
+  "steil_bis": 12.0
+ },
+ "grenze_linie": [
+  [
+   23.34,
+   5.533
+  ],
+  [
+   23.33,
+   5.56
+  ],
+  [
+   23.312,
+   5.577
+  ],
+  [
+   23.29,
+   5.582
+  ],
+  [
+   23.268,
+   5.579
+  ],
+  [
+   23.249,
+   5.568
+  ],
+  [
+   23.243,
+   5.545
+  ],
+  [
+   23.245,
+   5.52
+  ],
+  [
+   23.256,
+   5.498
+  ],
+  [
+   23.275,
+   5.483
+  ],
+  [
+   23.297,
+   5.484
+  ],
+  [
+   23.318,
+   5.492
+  ],
+  [
+   23.334,
+   5.51
+  ]
+ ],
+ "orte_ohne": [
+  "Assekrem"
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "orte_korrektur": {
+  "Lager am Fuß des Tahat": {
+   "lat": 23.266359,
+   "lon": 5.520516,
+   "z": 2208
+  }
+ },
+ "wegpunkte_grund": "Lager auf 2.200 m im Tal südwestlich des Tahat, wo die Routen beginnen",
+ "offen_punkte": [
+  "Die Flüsse in OpenStreetMap sind hier Trockentäler, die nur nach seltenem Regen Wasser führen. Sie sind deshalb nicht als Wasser eingetragen. Wird die Karte ganz neu geladen, müssen sie noch einmal aus den Rohdaten genommen werden.",
+  "Das Lager am Fuß des Tahat ist geschätzt. Es liegt jetzt rund 600 m südwestlich der Recherche im Tal auf 2.200 m, dort beginnen auch die Routen.",
+  "Vierkantfels, Felsband und die Linien der beiden Wege sind geschätzt.",
+  "Die Karte ist 86 km² groß statt der geplanten 113. Der Assekrem liegt 10 km östlich und gehört nicht dazu.",
+  "Die Gesteine sind nach Höhe geschätzt, Granit und Gneis bis 2.150 m, darüber Trachyt und Phonolith.",
+  "Loser Sand ist im Satellitenbild nicht zu erkennen, der Boden steht überall als Stein und Geröll."
+ ]
+}
