@@ -15,6 +15,7 @@ Läuft seit dem 24.12.2026, 22:31 Uhr. Eine Zeile je Karte, laufend ergänzt.
 | 259.1 Karl Marx und Engels | 187 km² (Liste 155) | 77.849 | 26, 4 | 27,1 | ja, ja | 0 falsch gemeldet |
 | 222.1 Koh-e Bandaka | 183 km² (Liste 150) | 88.202 | 7, 4 | 29,7 | ja, ja | 2 Einstiege hinter einem Nachbargipfel, berichtigt |
 | 220.1 Baba Tangi | 115 km² (Liste 113) | 43.531 | 2, 2 | 12,0 | ja, ja | 0 falsch gemeldet |
+| 221.1 Koh-i-Marchech | 571 km² (Liste 560) | 230.148 | 21, 18 | 38,2 | ja, ja | 4 Einstiege auf der falschen Seite, berichtigt |
 
 ## Höhen der NASA
 
@@ -53,6 +54,7 @@ Die ersten vier brauchen den Schlüssel also nicht und werden zuerst gebaut.
 - **259.1.** 74 % NASA. Die Grenze läuft im Süden und Westen stellenweise als Ring über Grate statt im Tal, der Pik Tadschikistan liegt außerhalb. Der Südgrat am Marx liegt eher südwestlich. Gestein, Schnee- und Baumgrenze geschätzt.
 - **222.1.** Nur rund 40 % NASA, der Rest 30 m. Südwand und Nordgrat begannen hinter einem Nachbargipfel, jetzt unter der Wand (geschätzt).
 - **220.1.** Nur rund 28 % NASA, Grate und Wände sind weich. Das Basislager steht am Hang über dem Kezget-Tal statt im Talgrund. Gestein, Schnee- und Baumgrenze geschätzt.
+- **221.1.** Rund 45 % NASA, im Norden nur 30 m. Gipfel auf die Höhe der Kartenliste gebracht, am stärksten Askival (plus 147 m) und Marchech (plus 119 m). Mondi, Khabud und Sisgeikh wurden 57 bis 67 m gesenkt, dort ist vielleicht die Liste zu niedrig. Moruisg steht mit 5.784 statt 6.060 m im Gelände, seine Lage ist unsicher. Fünf Routen gehen zwischendurch 160 bis 250 m bergab.
 
 ## Hängt
 

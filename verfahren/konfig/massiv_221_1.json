@@ -1,0 +1,548 @@
+{
+ "nr": 180,
+ "name": "Central Hindu Kush, Koh-i-Marchech",
+ "ordner": "massiv_180_central_hindu_kush_koh_i_marchech",
+ "stueck": "221.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  180
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32642,
+ "hoehen": [
+  "nasa_hma"
+ ],
+ "rgi": 14,
+ "halbkugel": "N",
+ "baumgrenze": 3300,
+ "schneegrenze": 4900,
+ "hauptwind_grad": 264,
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Mondi und Jumi",
+    "gestein": "Granit",
+    "fest": 1,
+    "umkreis": [
+     35.7895,
+     70.921,
+     3000
+    ]
+   }
+  ],
+  "text": "Granit an Mondi und Jumi nach der Recherche, sonst Gneis angenommen, keine geologische Karte"
+ },
+ "gipfel": [
+  {
+   "name": "Koh-i-Marchech",
+   "lat": 35.870182,
+   "lon": 71.068147,
+   "z": 6200,
+   "id": "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_MARCHECH",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der Höhen gerückt"
+  },
+  {
+   "name": "Koh-i-Chrebek",
+   "lat": 35.930815,
+   "lon": 71.080477,
+   "z": 6290,
+   "id": "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_CHREBEK",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der Höhen gerückt"
+  },
+  {
+   "name": "Koh-i-Mondi",
+   "lat": 35.790632,
+   "lon": 70.918599,
+   "z": 6234,
+   "id": "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_MONDI",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der Höhen gerückt"
+  },
+  {
+   "name": "Shakh-i-Khabud",
+   "lat": 35.857915,
+   "lon": 71.026303,
+   "z": 6190,
+   "id": "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_SHAKH_I_KHABUD",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der Höhen gerückt"
+  },
+  {
+   "name": "Koh-i-Sisgeikh",
+   "lat": 35.903645,
+   "lon": 71.072231,
+   "z": 6130,
+   "id": "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_SISGEIKH",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der Höhen gerückt"
+  },
+  {
+   "name": "Koh-i-Tundy Shagai Shah",
+   "lat": 35.7111,
+   "lon": 71.008321,
+   "z": 6121,
+   "id": "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_TUNDY_SHAGAI_SHAH",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der Höhen gerückt"
+  },
+  {
+   "name": "Koh-i-Parshui",
+   "lat": 35.689777,
+   "lon": 71.016626,
+   "z": 6010,
+   "id": "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_PARSHUI",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der Höhen gerückt"
+  },
+  {
+   "name": "Koh-i-Jumi",
+   "lat": 35.788105,
+   "lon": 70.924402,
+   "z": 6000,
+   "id": "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_JUMI",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der Höhen gerückt"
+  },
+  {
+   "name": "Koh-i-Askival",
+   "lat": 35.851325,
+   "lon": 71.110618,
+   "z": 5870,
+   "id": "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_ASKIVAL",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der Höhen gerückt"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "e03a037": 3
+ },
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Höhen: High Mountain Asia 8-meter DEM Mosaics V1 (D. Shean, NASA NSIDC DAAC, 2017)",
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "hma_kacheln": [
+  332,
+  333
+ ],
+ "luecke_glatt": [],
+ "zu_pruefen": [],
+ "res": 10,
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "gras_bis": 4100,
+ "grob_rand": [
+  0.06,
+  0.07,
+  0.06,
+  0.07
+ ],
+ "grenze_punkte": [
+  {
+   "name": "Tschauir unten",
+   "lat": 35.85,
+   "lon": 70.9,
+   "art": "tal"
+  },
+  {
+   "name": "Rücken östlich des Tschauir",
+   "lat": 35.845,
+   "lon": 70.935,
+   "art": "pass"
+  },
+  {
+   "name": "Mittleres Tal",
+   "lat": 35.86,
+   "lon": 70.956,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm westlich des Kabud",
+   "lat": 35.885,
+   "lon": 70.985,
+   "art": "pass"
+  },
+  {
+   "name": "Scharan-Tal",
+   "lat": 35.915,
+   "lon": 71.012,
+   "art": "tal"
+  },
+  {
+   "name": "Scharan-Tal unten",
+   "lat": 35.945,
+   "lon": 70.997,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm nördlich des Chrebek",
+   "lat": 35.96,
+   "lon": 71.055,
+   "art": "pass"
+  },
+  {
+   "name": "Tal nordöstlich des Chrebek",
+   "lat": 35.955,
+   "lon": 71.11,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm östlich des Chrebek",
+   "lat": 35.925,
+   "lon": 71.14,
+   "art": "pass"
+  },
+  {
+   "name": "Sujengal unten",
+   "lat": 35.885,
+   "lon": 71.155,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm östlich des Askival",
+   "lat": 35.85,
+   "lon": 71.14,
+   "art": "pass"
+  },
+  {
+   "name": "Schkurigal",
+   "lat": 35.8,
+   "lon": 71.105,
+   "art": "tal"
+  },
+  {
+   "name": "Schkurigal unten",
+   "lat": 35.755,
+   "lon": 71.108,
+   "art": "tal"
+  },
+  {
+   "name": "Sujingal",
+   "lat": 35.7,
+   "lon": 71.105,
+   "art": "tal"
+  },
+  {
+   "name": "Sujingal oben",
+   "lat": 35.688,
+   "lon": 71.085,
+   "art": "tal"
+  },
+  {
+   "name": "Kanigal",
+   "lat": 35.675,
+   "lon": 71.055,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm südlich des Parshui",
+   "lat": 35.668,
+   "lon": 71.02,
+   "art": "pass"
+  },
+  {
+   "name": "Tal südwestlich des Parshui",
+   "lat": 35.675,
+   "lon": 70.99,
+   "art": "tal"
+  },
+  {
+   "name": "Parshui-Tal",
+   "lat": 35.7,
+   "lon": 70.956,
+   "art": "tal"
+  },
+  {
+   "name": "Parshui-Gabelung",
+   "lat": 35.713,
+   "lon": 70.925,
+   "art": "tal"
+  },
+  {
+   "name": "Tal südwestlich des Mondi",
+   "lat": 35.735,
+   "lon": 70.885,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm westlich des Mondi",
+   "lat": 35.785,
+   "lon": 70.88,
+   "art": "pass"
+  },
+  {
+   "name": "Tal westlich des Mondi",
+   "lat": 35.815,
+   "lon": 70.885,
+   "art": "tal"
+  }
+ ],
+ "spitzen_kappe": [
+  [
+   35.790632,
+   70.918599,
+   250,
+   6234
+  ],
+  [
+   35.857915,
+   71.026303,
+   250,
+   6190
+  ],
+  [
+   35.903645,
+   71.072231,
+   250,
+   6130
+  ]
+ ],
+ "namen_umschrift": {
+  "کوشان مجنان": "Kuschan-e Mudschnan",
+  "Kōh-e Tūlōksā": "Koh-e Tuloksa"
+ },
+ "schnee_ab": 4400,
+ "lawine_faktor_grund": "Annahme wie im Pamir: Juli bis September ist es meist trocken, der meiste Schnee fällt im Winter und Frühjahr. Gilt nur für die Stufe der Anzeige",
+ "hoehen_name": "NASA HMA 8 m (Kacheln 332 und 333), Lücken Copernicus GLO-30, gerechnet auf 10 m",
+ "offen_punkte": [
+  "Die 8-m-Messung fehlt im Norden (Chrebek, Sisgeikh, Marchech, Khabud, Askival), dort stehen 30-m-Höhen. Das ist mehr als die Hälfte der Karte.",
+  "Marchech und Askival sind um 119 und 147 m auf die Höhe der Liste angehoben, Mondi, Khabud und Sisgeikh um 57 bis 67 m abgesenkt. Die Höhen der Liste stammen aus alten Vermessungen.",
+  "Baumgrenze 3.300 m, Wiese bis 4.100 m und Schneegrenze 4.900 m sind angenommen.",
+  "Der Moruisg, Nordgipfel des Marchech, steht am nächsten eigenen Gipfel im Gelände (5.784 m in den groben Höhen, laut Recherche 6.060 m). Geschätzt."
+ ],
+ "wegpunkte_korrektur": [
+  {
+   "name": "Süd-Chrebek-Gletscher",
+   "z": 4800,
+   "lat": 35.901,
+   "lon": 71.1145,
+   "grund": "Am Gelände gesetzt, die Stelle der Recherche lag auf der falschen Seite"
+  },
+  {
+   "name": "Lager K.I am Fuß des Südcouloirs",
+   "z": 5150,
+   "lat": 35.916,
+   "lon": 71.085,
+   "grund": "Am Gelände gesetzt, die Stelle der Recherche lag auf der falschen Seite"
+  },
+  {
+   "name": "Lager K.II, in den Hang gehackt",
+   "z": 5450,
+   "lat": 35.919442,
+   "lon": 71.081398,
+   "grund": "Am Gelände gesetzt, die Stelle der Recherche lag auf der falschen Seite"
+  },
+  {
+   "name": "Obere Rinne",
+   "z": 5750,
+   "lat": 35.9262,
+   "lon": 71.0812,
+   "grund": "Am Gelände gesetzt, die Stelle der Recherche lag auf der falschen Seite"
+  },
+  {
+   "name": "Lager K.III auf dem Firnfeld",
+   "z": 6000,
+   "lat": 35.928542,
+   "lon": 71.081636,
+   "grund": "Am Gelände gesetzt, die Stelle der Recherche lag auf der falschen Seite"
+  },
+  {
+   "name": "Lager III auf dem Nord-Sui-Gletscher",
+   "z": 4950,
+   "lat": 35.904166,
+   "lon": 71.104486,
+   "grund": "Am Gelände gesetzt, die Stelle der Recherche lag auf der falschen Seite"
+  },
+  {
+   "name": "Gletscherbecken Nord",
+   "z": 5300,
+   "lat": 35.906,
+   "lon": 71.088,
+   "grund": "Am Gelände gesetzt, die Stelle der Recherche lag auf der falschen Seite"
+  },
+  {
+   "name": "Fuß des Nordostgrats",
+   "z": 5600,
+   "lat": 35.907238,
+   "lon": 71.083405,
+   "grund": "Am Gelände gesetzt, die Stelle der Recherche lag auf der falschen Seite"
+  },
+  {
+   "name": "Firnschulter Nordost",
+   "z": 5900,
+   "lat": 35.905798,
+   "lon": 71.078048,
+   "grund": "Am Gelände gesetzt, die Stelle der Recherche lag auf der falschen Seite"
+  }
+ ],
+ "orte_korrektur": {
+  "Koh-i-Askival|Lager V": {
+   "lat": 35.849042,
+   "lon": 71.096828,
+   "z": 4858
+  },
+  "Koh-i-Chrebek|Lager II am Shosh-Gletscher": {
+   "lat": 35.901074,
+   "lon": 71.121355,
+   "z": 4661
+  },
+  "Koh-i-Jumi|Lager I im Darrah-i-Chauir": {
+   "lat": 35.833509,
+   "lon": 70.920627,
+   "z": 4143
+  },
+  "Koh-i-Mondi|Lager I im Darrah-i-Chauir": {
+   "lat": 35.833509,
+   "lon": 70.920627,
+   "z": 4143
+  },
+  "Koh-i-Parshui|Basislager an der Parshui-Gabelung": {
+   "lat": 35.710922,
+   "lon": 70.919892,
+   "z": 3711
+  },
+  "Koh-i-Sisgeikh|Lager III Nord-Sui-Gletscher": {
+   "lat": 35.904166,
+   "lon": 71.104486,
+   "z": 4958
+  },
+  "Koh-i-Tundy Shagai Shah|Basislager Suingal-Tal": {
+   "lat": 35.700063,
+   "lon": 71.058659,
+   "z": 3970
+  },
+  "Koh-i-Tundy Shagai Shah|Hochlager 1965": {
+   "lat": 35.705347,
+   "lon": 70.98563,
+   "z": 4811
+  },
+  "Koh-i-Marchech|Moruisg Nordgipfel": {
+   "lat": 35.883247,
+   "lon": 71.068487,
+   "z": 5784
+  }
+ },
+ "namen_dazu": [
+  {
+   "name": "Moruisg",
+   "lat": 35.883247,
+   "lon": 71.068487,
+   "z": 5784
+  }
+ ],
+ "wegpunkte_neu": {
+  "MM_NEU_KOH_I_MARCHECH_MORUSG_1965": {
+   "punkte": [
+    [
+     "Süd-Sui-Gletscher",
+     35.882,
+     71.096,
+     4975
+    ],
+    [
+     "Lager IV im Sattel zu den Rum-Bergen",
+     35.882,
+     71.0785,
+     5257
+    ],
+    [
+     "Steile erste Flanke",
+     35.8825,
+     71.0735,
+     5344
+    ],
+    [
+     "Querung unter der Wechte",
+     35.883,
+     71.0705,
+     5625
+    ],
+    [
+     "Gipfel Moruisg (Nordgipfel)",
+     35.883247,
+     71.068487,
+     5785
+    ]
+   ],
+   "enden": [
+    5257,
+    5344,
+    5625
+   ]
+  },
+  "MM_NEU_KOH_I_MARCHECH_MORUSG_NORDOSTGRAT": {
+   "punkte": [
+    [
+     "Basislager Suyengal",
+     35.882565,
+     71.153427,
+     3988
+    ],
+    [
+     "Zwischenpunkt",
+     35.8955,
+     71.125,
+     4563
+    ],
+    [
+     "Zwischenpunkt",
+     35.892,
+     71.105,
+     4841
+    ],
+    [
+     "Zwischenpunkt",
+     35.89,
+     71.093,
+     4997
+    ],
+    [
+     "Hochlager 5350 m",
+     35.8895,
+     71.0835,
+     5337
+    ],
+    [
+     "Kotale Bardar",
+     35.8868,
+     71.075,
+     5458
+    ],
+    [
+     "Nordostgrat",
+     35.885,
+     71.0708,
+     5568
+    ],
+    [
+     "Gipfel Moruisg (Nordgipfel)",
+     35.883247,
+     71.068487,
+     5785
+    ]
+   ],
+   "enden": [
+    5337,
+    5458,
+    5568
+   ]
+  }
+ },
+ "leichteste_frei_grund": {
+  "e03a037": "Die Route „Gratsattel und Südsüdost-Gletscher (Erstbesteigung 1965)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e03a037": 3
+ }
+}
