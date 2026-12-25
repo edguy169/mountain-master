@@ -59,7 +59,7 @@ Werkzeug `verfahren/routen_glatt.py`. Felder, Höhen und Nachbarn bleiben, geän
 | [x] | massiv_48_fraenkische_schweiz | 0 | 0 | 0 | 0 | 0 | unverändert |
 | [x] | massiv_168_panmah_muztagh | 0 | 0 | 0 | 0 | 0 | unverändert |
 | [x] | massiv_182_hispar_muztagh_kunyang_chhish | 1 | 0 | 0 | 0 | 0 | ja, ja |
-| [x] | massiv_197_academy_of_sciences_range | 7 | 0 | 0 | 0 | 0 | ja, ja |
+| [x] | massiv_197_academy_of_sciences_range | 57 | 0 | 0 | 0 | 0 | ja, ja |
 | [x] | massiv_71_pyrenaeen_mallos_de_riglos | 0 | 0 | 0 | 0 | 0 | unverändert |
 | [x] | massiv_75_north_cascades_early_winters_spires | 0 | 0 | 0 | 0 | 0 | unverändert |
 | [x] | massiv_78_kanadische_rockies_north_twin_peak | 5 | 0 | 0 | 0 | 0 | ja, ja |
