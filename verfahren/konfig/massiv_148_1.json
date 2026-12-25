@@ -1,0 +1,69 @@
+{
+ "nr": 114,
+ "name": "Lyngen Alps",
+ "ordner": "massiv_114_lyngen_alps",
+ "stueck": "148.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  114
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32634,
+ "hoehen": [
+  "norwegen",
+  "arktis",
+  "copernicus"
+ ],
+ "rgi": 8,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 400,
+ "schneegrenze": 1100,
+ "hauptwind_grad": 268,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Gabbro",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Jiehkkevárri",
+   "lat": 69.46929,
+   "lon": 19.8791,
+   "z": 1834,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_JIEHKKEVARRI",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "e01a062": 4
+ },
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "leichteste_frei_grund": {
+  "e01a062": "Die Route „Südostwand (Arctic Brenva)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a062": 4
+ },
+ "offen_punkte": [
+  "Alle Linien hat das Programm selbst gelegt, sie sind geschätzt. In der Recherche ist keine Linie ganz belegt.",
+  "Das Stück hat 184 km² statt 113 km² in der Liste, weil die Routen von der Holmbukta im Westen, aus dem Lyngsdalen im Osten und von Norden über den Fornesbreen alle hineinpassen müssen.",
+  "Die Route von Norden über den Fornesbreen und der Anfang der Südostwand laufen auf dem Gletscher als gerade Striche.",
+  "Gabbro mit Festigkeit 1. Baumgrenze 400 m und Schneegrenze 1100 m sind geschätzt. Am Fjord kommen die Höhen aus dem arktischen Netz, zwei kleine Löcher wurden gefüllt."
+ ]
+}

@@ -263,7 +263,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 89.1 Jotunheimen | 2 | 449 | Copernicus 30 m |
 | [x] | 90.1 Romsdal Alps | 2 | 155 | Copernicus 30 m |
 | [x] | 141.1 Lofoten | 2 | 283 | Copernicus 30 m |
-| [ ] | 148.1 Lyngen Alps | 1 | 113 | Copernicus 30 m |
+| [x] | 148.1 Lyngen Alps | 1 | 113 | Copernicus 30 m |
 | [x] | 151.1 Kebnekaise Massif | 1 | 113 | Copernicus 30 m |
 | [x] | 152.1 Nordland Mountains | 1 | 113 | Copernicus 30 m |
 | [ ] | 157.1 Chibinen | 1 | 113 | Copernicus 30 m |
