@@ -321,7 +321,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 70.1 Kaukasus, Ushba | 7 | 952 | Copernicus 30 m |
 | [x] | 71.1 Kaukasus, Mount Elbrus | 1 | 113 | Copernicus 30 m |
 | [x] | 72.1 Kaukasus, Mount Kazbek | 1 | 113 | Copernicus 30 m |
-| [ ] | 73.1 Kaukasus, Tebulosmta | 1 | 113 | Copernicus 30 m |
+| [x] | 73.1 Kaukasus, Tebulosmta | 1 | 113 | Copernicus 30 m |
 | [ ] | 74.1 Kaukasus, Mount Bazardüzü | 1 | 113 | Copernicus 30 m |
 | [x] | 254.1 Altai, Belukha | 1 | 113 | Copernicus 30 m |
 | [ ] | 255.1 Altai, Khüiten Peak | 1 | 113 | Copernicus 30 m |

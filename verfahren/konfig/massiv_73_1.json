@@ -1,0 +1,72 @@
+{
+ "nr": 74,
+ "name": "Kaukasus, Tebulosmta",
+ "ordner": "massiv_74_kaukasus_tebulosmta",
+ "stueck": "73.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  74
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32638,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 12,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2500,
+ "schneegrenze": 3350,
+ "hauptwind_grad": 265,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Schiefer",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Tebulosmta",
+   "lat": 42.574086,
+   "lon": 45.314461,
+   "z": 4493,
+   "id": "OBJ_CAUCASUS_GREATER_CAUCASUS_TEBULOSMTA",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 221 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Gipfel. Kartenliste und Recherche lagen rund 220 m neben dem höchsten Punkt (dort 4316 m). Der Gipfel steht jetzt auf der höchsten Stelle der Höhendaten, OpenStreetMap nennt ihn dort mit 4494 m. Vorschlag zur Berichtigung der Liste liegt bei.",
+  "Gletscher. Das Gletscherarchiv führt die Gletscher hier nur als Kreise (5,5 km², runde Scheiben statt echter Umrisse), so stehen sie auch in der Karte. Die Eisflächen stimmen deshalb in Form und Lage nicht, am größten ist der Fehler östlich des Gipfels. Nicht berichtigt.",
+  "Die Linien der drei Routen hat das Programm selbst gelegt (rechnen), im Mittel 430 m neben den Punkten der Recherche. Von Hand ist nichts berichtigt, die Lageprüfung meldet nichts Falsches.",
+  "Lager und Pässe der Recherche haben in OpenStreetMap keinen Treffer (3 ohne Treffer), ihre Lage ist geschätzt.",
+  "Gestein Schiefer, brüchig, nach der Recherche.",
+  "Baumgrenze 2500 m und Schneegrenze 3350 m sind die Vorschläge des Programms und nicht nachgeschlagen.",
+  "Der Selbsttest meldet Leichter Weg durch die Wand nicht gefunden. Die Karte hat fast keine Wände (2 Wandnetze), nach der Anleitung ist das kein Fehler der Karte.",
+  "Gletscher aus dem Satellitenbild, weil das Archiv sie hier nur als runde Scheiben an falscher Stelle führt. Schneeflecken des Sommers können dabei sein."
+ ],
+ "eis_bild": {
+  "weiter_m": 2500,
+  "hell": 0.3,
+  "klein": 40000
+ }
+}
