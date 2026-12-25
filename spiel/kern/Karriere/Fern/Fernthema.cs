@@ -55,7 +55,7 @@ public sealed partial class Fernthema : FernPlatzhalter
     {
         if (!HatBlatt(f.Ziel) || Waehle(f) is not { } route) { base.Rechne(f); return; }
         string karte = _regal.KarteVon(f.Ziel)!; double gehtage = K.Zeit.Reise(f.Leiter, f.Ziel, K.Heute).Gehtage; int hin = (int)Math.Ceiling(gehtage), zurueck = (int)Math.Ceiling(gehtage * R.RueckmarschMal); var ab = K.Heute.AddDays(hin); var bis = f.BergBis.AddDays(-zurueck);
-        var b = Blatt(karte); var r = b.Route(route)!; bool gross = f.Art == Fahrtart.Expedition && f.Leute.Count >= 4 && b.Hoehe(r.Felder[^1]) >= R.ExpeditionAb && !b.EndetInDerWand(r.Felder[^1]);
+        var b = Blatt(karte); var r = b.Route(route)!; bool gross = f.Art == Fahrtart.Expedition && f.Leute.Count >= R.ExpeditionLeute && b.Hoehe(r.Felder[^1]) >= R.ExpeditionAb && !b.EndetInDerWand(r.Felder[^1]);
         bool wartet = _fahrten.Values.Any(y => y.Aus is null && y.Rechnet is null); _fahrten[f.Nr] = new Fernfahrt { Nr = f.Nr, Karte = karte, Route = route, Ziel = f.Ziel, Leiter = f.Leiter, Leute = f.Leute.ToArray(), Ab = ab, Bis = bis < ab ? ab : bis, Rueckweg = zurueck, Expedition = gross };
         if (!wartet) Merke(K.Heute, "fern/rechnen");
     }

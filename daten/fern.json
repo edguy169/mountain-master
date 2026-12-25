@@ -17,8 +17,8 @@
  },
  "rueckmarsch_mal": 0.8,
  "expedition": {
-  "ab_hoehe": 4850, "hochtraeger_je_kletterer": 1.5, "flaschen_ab_hoehe": 8000, "flaschen_ab_hoehe_seit_1978": 8400, "leistung_kg": 6,
-  "annahme": "Bis das Thema Expeditionen mehr sagt: Eine Expedition auf einen Berg ab 4.850 m (Denali, Logan, Vinson, EICHEN-B, vorher 6.500) mit mindestens vier Leuten baut Lager auf, wo es Hochträger gibt mit anderthalb je Kletterer. Flaschen nehmen sie ab 8.000 m, seit 1978 erst ab 8.400 m"
+  "ab_hoehe": 4850, "ab_leuten": 2, "ohne_plan_bis": 6000, "hochtraeger_je_kletterer": 1.5, "flaschen_ab_hoehe": 8000, "flaschen_ab_hoehe_seit_1978": 8400, "leistung_kg": 6,
+  "annahme": "Bis das Thema Expeditionen mehr sagt: Eine Expedition auf einen Berg ab 4.850 m (Denali, Logan, Vinson, EICHEN-B, vorher 6.500) mit mindestens zwei Leuten (EICHEN-B, vorher vier) baut Lager auf, wo es Hochträger gibt mit anderthalb je Kletterer. Findet der Leiter keine Plätze für Lager, versuchen sie es bis 6.000 m als einfaches Team, höher gar nicht. Flaschen nehmen sie ab 8.000 m, seit 1978 erst ab 8.400 m"
  },
  "routenwahl": { "reserve": 1, "annahme": "Steht im Plan keine Route, nehmen sie eine bekannte, bei der ihr Können (die Mitte zwischen dem Besten und dem Schwächsten) in Fels und Eis mindestens einen Punkt über der Route liegt, die schweren lieber als die leichten. Das eigentliche Aussuchen (P219, P220) macht das Thema Planung" },
  "wissen": { "touren_je_kletterer": 40, "annahme": "Je Kletterer bleiben die letzten 40 Routen mit freier Sicht im Kopf" },

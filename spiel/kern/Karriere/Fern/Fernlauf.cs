@@ -97,7 +97,11 @@ internal sealed class Fernlauf
         List<Mitglied> ht;
         // Zu manchen Ländern, etwa Bhutan, steht noch nicht in den Daten, woher Hochträger kommen. Dann gehen sie ohne. ANNAHME
         try { ht = _k.StelleHochtraeger(_x.Ziel, Spielkern.Hochtraegerwunsch((int)Math.Round(_leute.Count * _r.HochtraegerJe)), basis, _x.Ab); } catch (ArgumentException) { ht = new(); } var nr = ht.Select(h => h.Nummer).ToHashSet(); var alle = l.Concat(ht).ToArray(); bool flaschen = gipfel >= (jahr >= 1978 ? _r.FlaschenSeit78 : _r.Flaschen);
-        if (_k.PlaneExpedition(_x.Leiter, alle, nr, linie, _x.Ab, flaschen) is not { } plan) { _k.Frisch(); return null; }
+        if (_k.PlaneExpedition(_x.Leiter, alle, nr, linie, _x.Ab, flaschen) is not { } plan)
+        {
+            // So hoch geht niemand als einfaches Team los, ohne Lager und ohne sich an die Höhe zu gewöhnen. Sie sehen sich den Berg an und reisen wieder ab (EICHEN-B)
+            _k.Frisch(); if (gipfel < _r.OhnePlanBis) return null; Anfang(); var nichts = new Fernausgang { Ende = _x.Bis > _x.Ab ? _x.Bis : _x.Ab }; Schluss(nichts); return nichts;
+        }
         var hakenVorher = _k.Unterwegs.Rechnung.Stecken!.Speichern(); int seilVorher = _k.Unterwegs.Fixseile.Naechste; var e = _k.BeginneExpedition(plan, alle, nr, _x.Leiter, _x.Ab, Math.Max(10, _x.Bis.DayNumber - _x.Ab.DayNumber + 1), gehtage);
         var a = new Fernausgang { Ende = _x.Ab, Versuche = 1, Flaschen = plan.Plan.Flaschen }; var zettel = l.ToDictionary(m => m.Nummer, _ => new Fernregeln.Zettel()); bool eis = route.WertEis > route.WertFels; var vorher = new Dictionary<int, (int Wo, bool Oben, bool Lebt)>(); double Hoch(int wo) => wo < e.Lager.Count ? e.Lager[wo].Hoehe : gipfel;
         while (e.Stand == Expeditionsstand.Laeuft)

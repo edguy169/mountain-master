@@ -16,7 +16,7 @@ public sealed class Fernregeln
     private readonly JsonElement _l; private readonly double _fels, _eis, _ausdauer, _kraft, _orientierung, _risiko, _nerven; private readonly (double Ab, double Schwere)[] _tag, _last; private readonly (double Ab, double Punkte, double Schwere, int Bis)[] _hoehe; private readonly (double Ab, double Punkte, double Schwere)[] _nacht;
     private readonly (double Punkte, double Schwere, int Bis) _ohneFlasche; private readonly (double P, double S) _biwak, _notlage, _gerettet, _klein, _gross, _durchNot; private readonly int _grossAb;
     public int TageVoraus { get; } public int Versuche { get; } public int Ruhetage { get; } public double StundenJeTag { get; } public double RueckmarschMal { get; } public int TourenImKopf { get; } public int SeileTage { get; }
-    public double ExpeditionAb { get; } public double HochtraegerJe { get; } public double Flaschen { get; } public double FlaschenSeit78 { get; } public double Reserve { get; }
+    public double ExpeditionAb { get; } public int ExpeditionLeute { get; } public double OhnePlanBis { get; } public double HochtraegerJe { get; } public double Flaschen { get; } public double FlaschenSeit78 { get; } public double Reserve { get; }
 
     public Fernregeln(JsonElement d)
     {
@@ -25,7 +25,7 @@ public sealed class Fernregeln
         _tag = T("ausdauer_schwere").Select(z => (z[0], z[1])).ToArray(); _last = T("kraft_schwere").Select(z => (z[0], z[1])).ToArray(); _hoehe = T("hoehe_je_tag").Select(z => (z[0], z[1], z[2], (int)z[3])).ToArray(); _nacht = T("nacht").Select(z => (z[0], z[1], z[2])).ToArray(); var o = _l.GetProperty("hoehe_ohne_flasche"); _ohneFlasche = (o[0].GetDouble(), o[1].GetDouble(), o[2].GetInt32());
         _biwak = Zwei("ungeplantes_biwak"); _notlage = Zwei("schwere_notlage"); _gerettet = Zwei("andere_gerettet"); _klein = Zwei("fuehrung_klein"); _gross = Zwei("fuehrung_gross"); _durchNot = Zwei("fuehrung_notlage"); _grossAb = _l.GetProperty("gross_ab_leuten").GetInt32();
         var w = d.GetProperty("warten"); TageVoraus = (int)Z(w, "tage_voraus"); Versuche = (int)Z(w, "versuche"); Ruhetage = (int)Z(w, "ruhetage"); StundenJeTag = Z(w, "stunden_je_tag"); RueckmarschMal = Z(d, "rueckmarsch_mal"); TourenImKopf = (int)Z(d.GetProperty("wissen"), "touren_je_kletterer"); SeileTage = (int)Z(d, "seile_tage");
-        var x = d.GetProperty("expedition"); ExpeditionAb = Z(x, "ab_hoehe"); HochtraegerJe = Z(x, "hochtraeger_je_kletterer"); Flaschen = Z(x, "flaschen_ab_hoehe"); FlaschenSeit78 = Z(x, "flaschen_ab_hoehe_seit_1978"); Reserve = Z(d.GetProperty("routenwahl"), "reserve");
+        var x = d.GetProperty("expedition"); ExpeditionAb = Z(x, "ab_hoehe"); ExpeditionLeute = (int)Z(x, "ab_leuten"); OhnePlanBis = Z(x, "ohne_plan_bis"); HochtraegerJe = Z(x, "hochtraeger_je_kletterer"); Flaschen = Z(x, "flaschen_ab_hoehe"); FlaschenSeit78 = Z(x, "flaschen_ab_hoehe_seit_1978"); Reserve = Z(d.GetProperty("routenwahl"), "reserve");
     }
 
     private static T Ab<T>(T[] l, Func<T, double> ab, double x) { var r = l[0]; foreach (var z in l) if (x >= ab(z)) r = z; return r; }
