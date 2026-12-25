@@ -68,7 +68,7 @@ public sealed partial class Zeitthema
 
     public override bool BetrittBerg()
     {
-        if (K.SpielerAmBerg is not { } f || Regal.KarteVon(f.Ziel) is not { } karte || !Karten.GibtEs(karte)) return false; if (_hier == karte) return true; if (_hier.Length > 0) VerlaesstBerg();
+        if (K.SpielerAmBerg is not { } f || Regal.KarteVon(f.Ziel) is not { } karte || !Karten.GibtEs(karte)) return false; if (_hier == karte) { Haenge(); return true; } if (_hier.Length > 0) VerlaesstBerg();
         var geladen = Karten.Hole(karte); if (geladen.Gelaende is not { } gelaende) return false; var k = K.Kern; k.Uebernimm(geladen.Massiv!, gelaende); int jahr = Math.Clamp(K.Heute.Year, Weltjahr.Erstes, Weltjahr.Letztes); k.BaueWelt(jahr, K.Saat);
         // Was sie voneinander halten, nehmen sie mit an den Berg (Anfrage 4)
         foreach (int a in f.Leute) foreach (int b in f.Leute) if (a != b) k.Beziehungen.Setze(a, b, K.Beziehungen.Vertrauen(a, b), K.Beziehungen.Sympathie(a, b));

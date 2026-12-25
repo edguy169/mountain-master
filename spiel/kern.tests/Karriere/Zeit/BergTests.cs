@@ -72,6 +72,19 @@ public static class BergTests
         Console.WriteLine($"  Bis zu {nebenan} Teams neben dem Spieler, {o.Von<Gipfel>().Count()} mal ein Gipfel, {o.Von<Gestorben>().Count()} Tote, {o.Von<AmBergGelernt>().Count()} haben etwas gelernt, {vorher} waren vorher schon weg");
     }
 
+    /// <summary>Expeditionen vom Frühjahr haben Seile und Lager dagelassen. Bis zum Herbst haben Lawinen, Steine und Stürme ihren Teil davon geholt (P115, P118).</summary>
+    [Pruefung]
+    public static void Wer_spaeter_kommt_findet_den_Berg_so_vor_wie_die_Monate_davor_ihn_gelassen_haben()
+    {
+        if (Ort.Karte(Ort.Everest) is null) throw new PruefungFaelltAus("die Karte vom Everest liegt nur in mountain-master-maps und ist hier nicht da"); var (k, o) = Neu(300, 9, true); k.Geld.Bekomme(k.Spieler, 20000, Einnahme.Sonstiges);
+        for (int i = 0; i < 4; i++) { var l = Freie(k, 6, i * 7); Stark(k, l); foreach (int w in l) k.Geld.Bekomme(w, 20000, Einnahme.Sonstiges); k.Fahrten.Plane(new Fahrtplan("probe", Fahrtart.Expedition, ReisenTests.Everest, "ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL", l[0], l, new DateOnly(1963, 2, 1), 100)); }
+        k.Fahrten.Plane(new Fahrtplan("probe", Fahrtart.Expedition, ReisenTests.Everest, "", k.Spieler, new[] { k.Spieler }, new DateOnly(1963, 8, 15), 90)); while (k.SpielerAmBerg is null) k.Weiter(20); int fahrten = o.Von<FerneTourVorbei>().Count(x => x.Expedition);
+        var uhr = System.Diagnostics.Stopwatch.StartNew(); Ist.Wahr(k.Kern.KarriereBetrittBerg(), "die Karte ist da"); double s = uhr.Elapsed.TotalSeconds; int seile = k.Kern.Unterwegs.Fixseile.Anzahl, lager = k.Kern.Lagerbuch.Alle.Count(x => !x.Weg), weg = k.Kern.Lagerbuch.Alle.Count(x => x.Weg), kaputt = k.Kern.Lagerbuch.Alle.Where(x => !x.Weg).Sum(x => x.Zelte.Count(z => z == MountainMaster.Kern.Bewegung.Geraetezustand.Kaputt)), zelte = k.Kern.Lagerbuch.Alle.Where(x => !x.Weg).Sum(x => x.Zelte.Count);
+        Console.WriteLine(string.Create(CultureInfo.InvariantCulture, $"  {fahrten} Expeditionen im Frühjahr. Im Herbst hängen noch {seile} Stück Seil, {lager} Lager stehen, {weg} sind verschüttet, von {zelte} Zelten sind {kaputt} kaputt. Betreten in {s:0.0} s"));
+        Ist.Wahr(fahrten == 4 && lager + weg > 0, "sie haben etwas dagelassen"); Ist.Wahr(k.Kern.Lagerbuch.Alle.All(x => x.Weg || x.Stand == Kern.Welt.Wetter.TagNr(k.Heute)), "alle Lager sind bis heute gerechnet");
+        k.Verteiler.Schritt(k.Zeit.VerlaesstBerg); Ist.Wahr(k.Kern.KarriereBetrittBerg(), "noch einmal"); Ist.Gleich(seile, k.Kern.Unterwegs.Fixseile.Anzahl, "am selben Tag noch einmal betreten ändert nichts an den Seilen");
+    }
+
     [Pruefung]
     public static void Speichern_mitten_am_Berg_geht_genau_gleich_weiter()
     {

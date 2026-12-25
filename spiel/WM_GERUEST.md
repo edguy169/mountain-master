@@ -22,7 +22,7 @@ Alles liegt in `spiel/kern/Karriere/`. `Karrierewelt` (in den Themen kurz `K`) h
 | Thema | Besitzt | Fragt andere | Meldet |
 |---|---|---|---|
 | Gerüst | Datum, Wochenplan, wer lebt, Geburtstage, alle Fahrten von bis, offene Fragen an den Spieler | alle | `Geburtstag`, `PersonDazu`, `MonatVorbei`, `JahrBeginnt`, `FahrtGeplant`, `FahrtBeginnt`, `AmBergAngekommen`, `VomBergZurueck`, `FahrtVorbei`, `FahrtGeplatzt`, `NichtDabei` |
-| 1 Zeit | Wege und Reisetage, gute Monate, wer am Berg genau und wer fern gerechnet wird, geladene Karten, verlassene Lager | Können (2), Vertrauen (3), Ausrüstung (6), ferne Touren | `Gipfel`, `KarteGewechselt` |
+| 1 Zeit | Wege und Reisetage, gute Monate, wer am Berg genau und wer fern gerechnet wird, geladene Karten, verlassene Lager | Können (2), Vertrauen (3), Ausrüstung (6), ferne Touren | `Gipfel`, `KarteGewechselt`, `Verspaetung`, `Zwischenfall`, `Freigekommen`, `KonkurrenzAmBerg`, `WarSchonJemandOben` |
 | Ferne Touren (WM-E) | Etappenblätter, Routen und mögliche Linien, was sich an ihnen in der Welt geändert hat | wie Thema 1 | nichts, es ruft `K.Zeit.BeendeBerg` |
 | 2 Leute | Können und Form, Gesundheit, Tod, Nachwuchs, Wohnort, Kindheit | Beruf (6), Fahrten (Gerüst), Bedeutung des Kletterns (4) | `Gestorben`, `Verletzt`, `Genesen`, `Umgezogen`, `KoennenGestiegen` |
 | 3 Beziehungen | Vertrauen, Sympathie, wer wen kennt, Partner, Kinder, Mentor, gebrochene Absprachen | Charakter (Kletterer), Fahrten, Geld (6) | `Kennengelernt`, `Zerstritten`, `Zusammengekommen`, `Geheiratet`, `KindGeboren`, `Getrennt`, `MentorGefunden`, `AbspracheGebrochen` |
