@@ -1,0 +1,161 @@
+{
+ "nr": 63,
+ "name": "Black Cuillin",
+ "ordner": "massiv_63_black_cuillin",
+ "stueck": "58.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  63
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32629,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 600,
+ "schneegrenze": 1850,
+ "hauptwind_grad": 245,
+ "gestein": {
+  "standard": "Gabbro",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Sgùrr Alasdair",
+   "lat": 57.20697,
+   "lon": -6.223325,
+   "z": 992,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_SGURR_ALASDAIR",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 39 m neben der Kartenliste"
+  },
+  {
+   "name": "Sgùrr Dearg - Inaccessible Pinnacle",
+   "lat": 57.213275,
+   "lon": -6.2347013,
+   "z": 986,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_SGURR_DEARG_INACCESSIBLE_PINNACLE",
+   "suche_m": 40,
+   "lage": "nach der Landkarte (OpenStreetMap)"
+  },
+  {
+   "name": "Sgùrr nan Gillean",
+   "lat": 57.248627,
+   "lon": -6.192999,
+   "z": 964,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_SGURR_NAN_GILLEAN",
+   "suche_m": 40,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 40 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "gipfel_heben": true,
+ "grenze_punkte": [
+  {
+   "name": "P1",
+   "lat": 57.294,
+   "lon": -6.17,
+   "art": "tal"
+  },
+  {
+   "name": "P2",
+   "lat": 57.255,
+   "lon": -6.148,
+   "art": "tal"
+  },
+  {
+   "name": "P3",
+   "lat": 57.228,
+   "lon": -6.128,
+   "art": "tal"
+  },
+  {
+   "name": "P4",
+   "lat": 57.222,
+   "lon": -6.14,
+   "art": "pass"
+  },
+  {
+   "name": "P5",
+   "lat": 57.197,
+   "lon": -6.16,
+   "art": "tal"
+  },
+  {
+   "name": "P6",
+   "lat": 57.165,
+   "lon": -6.175,
+   "art": "tal"
+  },
+  {
+   "name": "P7",
+   "lat": 57.16,
+   "lon": -6.235,
+   "art": "tal"
+  },
+  {
+   "name": "P8",
+   "lat": 57.175,
+   "lon": -6.29,
+   "art": "tal"
+  },
+  {
+   "name": "P9",
+   "lat": 57.203,
+   "lon": -6.302,
+   "art": "tal"
+  },
+  {
+   "name": "P10",
+   "lat": 57.245,
+   "lon": -6.305,
+   "art": "tal"
+  },
+  {
+   "name": "P11",
+   "lat": 57.268,
+   "lon": -6.262,
+   "art": "pass"
+  },
+  {
+   "name": "P12",
+   "lat": 57.284,
+   "lon": -6.205,
+   "art": "tal"
+  }
+ ],
+ "tuerme": [
+  {
+   "name": "Inaccessible Pinnacle",
+   "lat": 57.213275,
+   "lon": -6.2347013,
+   "z": 986,
+   "flanke": 72,
+   "grat_m": 30,
+   "grat_grad": 110
+  }
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Annahme. Die Grenze ist von Hand gelegt (Sligachan, Glen Sligachan, Druim Hain, Loch Scavaig, Küste, Loch Brittle, Glen Brittle, Bealach a' Mhaim), weil die Rechnung von selbst 612 km² ergab. Jetzt 124 km² statt 177 km² in der Liste. Im Süden liegt ein Streifen Meer in der Karte, im Nordwesten etwas Moorland jenseits von Glen Brittle.",
+  "Annahme. Es gibt nur 30-m-Höhen, der Laserscan deckt hier nichts. Die drei Gipfel waren darin 23 bis 65 m zu niedrig und sind auf ihre echte Höhe gehoben, Lage nach der Landkarte. Der Grat der Cuillin ist dadurch zu rund und zu grün, die vielen Türme und Scharten fehlen (an der Gratüberschreitung sind Gars-bheinn, Caisteal a' Garbh-choire und Thearlaich Dubh Gap rund 50 m zu niedrig). Später nachsehen, ob es feinere freie Höhen für Skye gibt.",
+  "Annahme. Der Inaccessible Pinnacle fehlte im Gelände und ist als Turm nachgeformt (30 m langer Grat Richtung Ostsüdost, Flanken 72 Grad, Gipfel 986 m). Er sieht eher wie ein Klotz als wie eine dünne Finne aus. Mit 50 m Gratlänge entstand ein zu schmales Feld, deshalb 30 m.",
+  "Annahme. Alle Linien hat das Programm selbst gelegt (im Mittel 233 m verschoben), die Lagen bleiben geschätzt. Die Glen Brittle Memorial Hut liegt 190 m neben der Landkarte, das bleibt so.",
+  "Annahme. Gestein Gabbro, fest (Stufe 0). Baumgrenze 600 m geschätzt, Gletscher gibt es keine."
+ ]
+}

@@ -19,6 +19,9 @@ Begonnen am 24.12.2026 um 22:20 Uhr. 27 Karten, je Karte ein eigener Agent, drei
 | 154.1 Korsika, Monte Cinto | 122 km² | 67.534 | 5, 2 | 19,0 | ja, ja | 0 | Alle Linien vom Programm, geschätzt |
 | 141.1 Lofoten | 126 km² | 43.960 | 12, 3 | 12,0 | ja, ja | 2 Gipfel | Grenze von Hand an der Küste. Svolværgeita ist nach Gelände und Recherche rund 355 m hoch, die Liste nannte 569 m |
 | 89.1 Jotunheimen | 568 km² | 134.375 | 11, 4 | 46,1 | ja, ja | 0 | Grenze von Hand durch die Täler. Der Glittertind liegt außerhalb, die Überschreitung dorthin folgt der Route von Spiterstulen |
+| 58.1 Black Cuillin | 124 km² | 22.008 | 11, 4 | 5,2 | ja, ja | 3 Gipfel gehoben | Nur 30-m-Höhen, Grat zu rund. Inaccessible Pinnacle nachgeformt. Linien vom Programm, geschätzt |
+| 152.1 Stetind | 48 km² | 13.522 | 8, 2 | 5,8 | ja, ja | 2 Zustiege | Linien vom Programm, geschätzt. Im Süden und Westen endet die Karte an geraden Linien |
+| 169.1 Verdon, L'Escalès | 65 km² | 26.998 | 10, 0 | 9,0 | ja, ja | 10 Routen (Ausstiege), Ziel in der Liste 2,7 km daneben | Reihenfolge in der Wand aus der Recherche, Verlauf geschätzt |
 
 ## Hängt
 
