@@ -137,6 +137,9 @@ Was auffällt:
 | Spielstand nach 50 Jahren | 4,7 MB, er wächst nur mit den Leuten und der Chronik |
 | Drei Jahre mit 1.000 Leuten | 2.603 Fahrten, 75 abgesagt, 1.649 Gipfel, 80 Tote |
 | Eigene Prüfungen | 42, alle in Ordnung |
+| Ein Gesamtlauf am Ende | 758 in Ordnung, 13 rot |
+
+Von den 13 fehlten 8 nur die Karten aus dem Kartenprojekt, und eine war zu langsam, weil nebenher anderes lief. Mit Karten und allein sind diese neun in Ordnung. Die übrigen vier waren schon vor dem vierten Paket rot, das ist am Stand davor nachgeprüft: `Fix5bTests.Aufbruch_nach_der_Regel`, `SpaehenTests.Alle_zwei_Wochen_nachrechnen` und `TeamsMiteinanderTests.Gespeichert_und_geladen_geht_es_genauso_weiter` am Berg, und `SpielstaendeTests.Tour_und_Karriere_liegen_nebeneinander_und_beruehren_sich_nicht`, wo 178 statt 160 Leute in der Welt sind. EICHEN-B und WM-LEUTE haben seitdem Neues hochgeladen.
 
 ## Noch nicht gesehen
 
