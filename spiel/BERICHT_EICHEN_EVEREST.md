@@ -143,3 +143,88 @@ Neue Prüfungen in `kern.tests/Leiten/EichenTests.cs`.
 Angenommen, alle fünf Fragen gelten wie vorgeschlagen. Die vier neuen Prüfungen sind auch beim Betreuer grün. Die rote Prüfung `Ferne_Touren_laufen…` ist behoben: Auf vier Etappenblättern (145, 146, 154, 157) stand noch die alte Schreibweise der Berge, sie sind neu geschrieben, die Prüfung ist grün.
 
 Nach der Coding-Pause in dieser Reihenfolge: Der Planer achtet darauf, dass Lager 1 mit Last an einem Tag hin und zurück geht, danach Mindestausdauer der Hochträger 4, 4, 5 und 6. Dann Eisbruch (T6) und weniger Wind im Eisbruch und im Tal darüber.
+
+# Zweiter Teil, Planer, Hochträger und Eisbruch (25.12.2026)
+
+## Kurz gesagt
+
+- **Alle sechs Punkte sind gebaut und gemessen**, in der verlangten Reihenfolge.
+- **Mit 19 und 37 Leuten kommen 87 % hinauf** (Ziel rund 80), der erste Gipfel um Tag 55, Tote 0,8 von 100 (vor dem ersten Teil 0,9). Damit sind dort alle Ziele erreicht oder nah dran.
+- **Mit 12 und 20 sind es nur 35 bis 40 %** (Ziel rund die Hälfte), der erste Gipfel um Tag 65. Eine kleine Regel mehr im Planer bringt 65 %, siehe Frage 1.
+- **K2 1986 passt noch nicht:** 69 % schwer erfroren, 31 % tief, das Ziel sind alle. An der Zahl habe ich nicht gedreht, siehe Frage 2.
+- **An guten Tagen ruht weiter gut die Hälfte**, nicht ein Drittel, siehe Frage 3.
+- The Nose, Eiger und Westflanke sind gleich geblieben, bis auf Kleinigkeiten an der Nose durch den Wind.
+
+## Was jetzt gilt
+
+| Punkt | Regel | Wo |
+|---|---|---|
+| 1 Lager 1 | Der Leiter setzt es nur so weit weg, dass jeder Träger mit voller Last an einem Tag hin und zurück kommt. Ohne Hochträger zählen alle. Schafft es keiner bis zu einem brauchbaren Platz, gilt die alte Regel | `Lagerplaner.cs`, `Expedition.cs` |
+| 2 Hochträger | Ausdauer mindestens 4, 4, 5 und 6, bezahlt aus ihren Punkten. Sie sind also nicht insgesamt besser | `daten/hochtraeger.json` |
+| 3 Wind | Steigt das Gelände in mindestens 5 von 8 Richtungen innerhalb von 3 km um 400 m oder mehr, kommt nur halb so viel Wind an. Das gilt in jedem Tal der Welt, am Berg, im Lager, für die Kälte und in der Anzeige | `Talwind.cs`, `daten/lager.json` |
+| 4 Eisbruch | Drei Felder am Anfang (5.486, 5.525 und 5.546 m) standen auf der höchsten Stufe, der ganze Rest auf der mittleren. Jetzt hat der Eisbruch überall die mittlere | Karte vom Everest, Recherche |
+| 5 Durst | Ab einem Tag ohne Trinken 1,5 mal so viele Frostpunkte, an Füßen und Händen | `daten/koerper.json`, `Kaelte.cs` |
+
+**Zu Punkt 1.** Am Everest steht Lager 1 damit auf 6.276 m. Ich hatte auch verlangt, dass die Kraft für hin und zurück reicht. Dann rückt es auf 6.172 m, und nur 23 % kommen hinauf (40 Läufe). Deshalb zählt nur die Zeit.
+
+**Zu Punkt 3.** Am Everest liegen Basislager, Eisbruch, das Tal darüber und die Lhotse-Flanke geschützt. Ab dem Südsattel bleibt der Wind, wie er war. Im Basislager gab es in 60 Tagen ab dem 10. März in der Prüfung vorher 12 Sturmtage, jetzt keinen. Westflanke und Nordwand am Eiger liegen ganz im Wind. Das Wetter selbst und der Schnee sind nicht angefasst.
+
+Damit ferne Touren dasselbe rechnen, steht der Schutz jetzt auch auf allen 319 Etappenblättern. Neue Blätter bekommen ihn von allein.
+
+**Zu Punkt 4, die Chance.** Einmal hin und zurück trifft einen jetzt mit 0,83 % Eis, vorher waren es 1,1 %. Mit 19 und 37 Leuten sind es 435 Wege durch den Eisbruch je Expedition, und Eis tötet in rund jeder dritten Expedition einen. Die Amerikaner verloren 1963 mit einem Team dieser Größe einen Mann. Das Spiel liegt also nicht darüber, deshalb habe ich die Chance nicht gesenkt.
+
+## Gemessen
+
+Beginn am 25. März 1963. Das Wetter hat sich nebenher durch FIX-7 geändert (Monsun, kurze Schauer), das steckt in den neuen Zahlen mit drin.
+
+| Kletterer und Hochträger, Können | Läufe | am Gipfel, erster Teil → jetzt | erster Gipfel, Tag | Tote je 100 |
+|---|---|---|---|---|
+| 19 und 37, 8 | 60 | 80 % → 87 % | 54 → 55 | 1,2 → 0,8 |
+| 12 und 20, 8 | 60 | 43 % → 35 % | 67 → 65 | 0,9 → 1,5 |
+| 12 und 20, 6 | 30 | 0 % → 0 % | keiner | 1,7 → 1,7 |
+| 12 und 20, 4 | 30 | 0 % → 0 % | keiner | 2,1 → 1,0 |
+| 8 und 4, 8 | 30 | 0 % → 0 % | keiner | 1,1 → 1,4 |
+| 8 und 4, 6 | 30 | 0 % → 0 % | keiner | 2,2 → 1,1 |
+| 4 allein, 8 | 200 | 0 % → 0 % | keiner | 0,8 → 2,0 |
+
+Bei 4 allein waren 30 Läufe im ersten Teil zu wenig. Auch ohne Wind, Eisbruch und Durst kommen dort über 200 Läufe 2,0 heraus.
+
+12 und 20 schwankt stark. Zwei andere Reihen mit je 60 Läufen kamen auf 38 und 40 % und auf 0,8 Tote, noch ohne das neue Wetter. Über alle Läufe mit den zwei großen Teams sind es rund 1,0 Tote von 100, bei gut 12.000 Leuten. Im ersten Teil waren es 1,2, davor 0,9. **Ob es noch mehr sind als ganz am Anfang, lässt sich daraus nicht sagen.**
+
+**Wer ruht (12 und 20, 12 Läufe, gute Tage im Aufbau).** 54 % ruhen, 9 % werden geschont, 36 % sind unterwegs. Die größten Gruppen: Kraft reicht noch nicht für den Weg zu Lager 1 (10 %), gemeinsame Ruhe unten und oben (16 %), geschont (6 %), nichts zu tun (6 %).
+
+**Hochträger.** Einfache tragen jetzt 3,2 Lasten statt 1,2.
+
+**K2 1986** mit Gipfeltag, fünf Tagen Sturm und Abstieg:
+
+| | schwer | tief | leicht |
+|---|---|---|---|
+| vorher | 1 % | 61 % | 38 % |
+| jetzt | 69 % | 31 % | 0 % |
+
+**Andere Touren**, je 1.000 zu zweit, vorher und nachher auf demselben Stand mit dem neuen Wetter:
+
+| Route | Können | oben | Tote | Stunden hinauf |
+|---|---|---|---|---|
+| The Nose 1963 | 6 | 939 → 940 | 6 → 6 | 142,2 → 142,7 |
+| The Nose 1963 | 4 | 41 → 42 | 7 → 7 | 267,2 → 267,5 |
+| The Nose 1975 | 6 | 969 → 969 | 6 → 6 | 48,0 → 47,9 |
+| The Nose 1975 | 4 | 336 → 339 | 12 → 12 | 111,8 → 111,8 |
+| Eiger-Nordwand 1966 | 6 | 5 → 5 | 108 → 108 | 65,5 → 65,5 |
+| Eiger-Westflanke 1966 | 4 | 557 → 557 | 16 → 16 | 13,4 → 13,4 |
+
+Die sechs langen Abenteuer vom ersten Teil, je 50 Läufe mit Können 5 und 8, sind genau gleich.
+
+## Annahmen, so eingebaut
+
+- Die Zahlen zum Tal (3 km, 400 m, 5 von 8 Richtungen, halber Wind).
+- Für die Kälte in den Lagern zählt das Feld am Weg, das auf derselben Höhe liegt.
+- Der Khumbu-Eisbruch ist überall gleich gefährlich.
+- Verlassene Zelte im Tal gehen langsamer kaputt, weil auch dort weniger Wind zählt.
+
+## Fragen mit Vorschlag
+
+1. **Soll die Regel für Lager 1 auch für die Lager darüber gelten?** Heute steht Lager 4 so hoch (7.669 m), dass die langsamen Träger mit Last nicht an einem Tag hin und zurück kommen. Mit der Regel für alle Lager steht es auf 7.615 m, und mit 12 und 20 kommen 65 statt 40 % hinauf. Es starben dabei aber 1,5 statt 0,8 von 100, weil mehr Leute länger oben sind (je 60 Läufe). Verlangt war nur Lager 1, deshalb ist es nicht drin. Vorschlag: ja, aber erst beim großen Eichen über viele Berge.
+2. **K2 1986, soll man im Zelt ohne Essen und Gas über 7.000 m frieren?** Heute erfriert im Zelt niemand, auch nicht ohne Gas. Die schlimmen Fälle entstehen erst beim Abstieg. Vorschlag: Über 7.000 m im Zelt ohne Essen und Gas gilt die Zeile, die zwei Stufen kälter ist. Das hatte FIX-W schon gerechnet, dort passte es genau. Mit dem Durst zusammen muss man es neu rechnen.
+3. **An guten Tagen ruht gut die Hälfte statt ein Drittel.** Vorschlag: so lassen und beim großen Eichen ansehen. Mehr Arbeit hieße mehr Wege durch den Eisbruch und mehr Tote.
+4. **Konzept nachziehen.** In der Tabelle der Hochträger steht für die Einfachen Ausdauer 3 im Schnitt, jetzt sind es 4. Vorschlag: im Konzept auf 4 ändern und den Windschutz im Tal bei P118 dazuschreiben.
