@@ -1,0 +1,279 @@
+{
+ "nr": 90,
+ "name": "Drakensberg, Giant's Castle",
+ "ordner": "massiv_90_drakensberg_giant_s_castle",
+ "stueck": "99.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  90
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32735,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "S",
+ "bild_monate": [
+  1,
+  2,
+  3
+ ],
+ "baumgrenze": 1600,
+ "schneegrenze": 9999,
+ "hauptwind_grad": 275,
+ "res": 7,
+ "bild_res": 14,
+ "schattenseite": "Süd",
+ "spalten_geschaetzt": null,
+ "gestein": {
+  "standard": "Basalt",
+  "fest": 2,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Sandstein unter dem Basalt",
+    "gestein": "Sandstein",
+    "fest": 2,
+    "z": [
+     0,
+     1900
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Thabana Ntlenyana",
+   "lat": -29.46833,
+   "lon": 29.26917,
+   "z": 3482,
+   "id": "OBJ_SOUTHERN_AFRICA_DRAKENSBERG_THABANA_NTLENYANA",
+   "suche_m": 150
+  },
+  {
+   "name": "Giant's Castle",
+   "lat": -29.34613,
+   "lon": 29.48273,
+   "z": 3315,
+   "id": "OBJ_AFRICA_SOUTHERN_AFRICA_GIANT_S_CASTLE",
+   "suche_m": 40
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 3600,
+ "schnee_ab": 9999,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "wandform": {
+  "glatt_m": 160,
+  "weg_m": 130,
+  "min_hoehe": 150,
+  "pfeiler_m": 6,
+  "nur": [
+   [
+    -29.3452,
+    29.4835,
+    330
+   ],
+   [
+    -29.345,
+    29.479,
+    280
+   ]
+  ]
+ },
+ "offen_punkte": [
+  "Für Südafrika und Lesotho hat das Bauprogramm nur freie Höhen mit 30 m Abstand. Die Karte ist sehr groß und deshalb auf 7 m statt 5 m gerechnet. Die Nordwand am Giant's Castle ist daraus steiler nachgeformt, Pfeiler und Rinnen darin sind geschätzt.",
+  "Der Gipfel des Giant's Castle liegt im Gelände rund 90 m westlich des Punkts der Recherche. Die Kletterrouten sind mit ihm verschoben, ihr genauer Verlauf ist geschätzt.",
+  "Die Makaza ist ein gefrorener Wasserfall und gibt es nur in kalten Wintern. Auf der Karte steht sie immer mit Eis. Ihre Lage in der Schlucht auf der Südseite ist geschätzt.",
+  "Der Basalt beginnt über dem Sandstein bei rund 1.900 m. Diese Grenze ist geschätzt.",
+  "Wald gibt es nur in den tiefen Schluchten bis rund 1.700 m, das ist geschätzt. Alles andere ist Grasland.",
+  "Im Südwinter fällt gelegentlich Schnee. Er bleibt nicht liegen, deshalb sind keine Lawinen eingetragen.",
+  "In der Ostrinne liegt nur in kalten Wintern Eis. Auf der Karte ist sie leichter Fels."
+ ],
+ "grob_rand": [
+  0.12,
+  0.12,
+  0.08,
+  0.12
+ ],
+ "wegpunkte_berichtigt": {
+  "MM_NEU_GIANTS_CASTLE_SCHOLES|Einstieg Schole's Route": [
+   -29.344476,
+   29.48192,
+   3085
+  ],
+  "MM_NEU_GIANTS_CASTLE_SCHOLES|Ende der ersten Seillänge in der Rinne": [
+   -29.344534,
+   29.481949,
+   3132
+  ],
+  "MM_NEU_GIANTS_CASTLE_SCHOLES|Über dem engen Kamin": [
+   -29.344563,
+   29.481963,
+   3143
+  ],
+  "MM_NEU_GIANTS_CASTLE_SCHOLES|Stand unter der Querung": [
+   -29.344592,
+   29.481977,
+   3169
+  ],
+  "MM_NEU_GIANTS_CASTLE_SCHOLES|Beginn der Kante": [
+   -29.34465,
+   29.482006,
+   3214
+  ],
+  "MM_NEU_GIANTS_CASTLE_SCHOLES|Ende der Kante": [
+   -29.344708,
+   29.482034,
+   3261
+  ],
+  "MM_NEU_GIANTS_CASTLE_COLLI_EXTENDENTICUM|Einstieg Colli Extendenticum": [
+   -29.344402,
+   29.481535,
+   3060
+  ],
+  "MM_NEU_GIANTS_CASTLE_COLLI_EXTENDENTICUM|Colli Extendenticum Stand 1": [
+   -29.344456,
+   29.481572,
+   3110
+  ],
+  "MM_NEU_GIANTS_CASTLE_COLLI_EXTENDENTICUM|Colli Extendenticum Stand 2": [
+   -29.34451,
+   29.48161,
+   3160
+  ],
+  "MM_NEU_GIANTS_CASTLE_COLLI_EXTENDENTICUM|Colli Extendenticum Stand 3": [
+   -29.344591,
+   29.481666,
+   3230
+  ],
+  "MM_NEU_GIANTS_CASTLE_COLLI_EXTENDENTICUM|Colli Extendenticum Stand 4": [
+   -29.345536,
+   29.482319,
+   3290
+  ],
+  "MM_NEU_GIANTS_CASTLE_LAMMERGEIER|Einstieg Lammergeier": [
+   -29.344541,
+   29.482436,
+   3060
+  ],
+  "MM_NEU_GIANTS_CASTLE_LAMMERGEIER|Lammergeier Stand 1": [
+   -29.344666,
+   29.482459,
+   3130
+  ],
+  "MM_NEU_GIANTS_CASTLE_LAMMERGEIER|Lammergeier Stand 2": [
+   -29.344759,
+   29.482476,
+   3200
+  ],
+  "MM_NEU_GIANTS_CASTLE_LAMMERGEIER|Lammergeier Stand 3": [
+   -29.345289,
+   29.482574,
+   3290
+  ],
+  "MM_NEU_GIANTS_CASTLE_SHERMANS|Kleine Bucht mit Kamin im oberen Grasband": [
+   -29.344845,
+   29.483503,
+   3090
+  ],
+  "MM_NEU_GIANTS_CASTLE_SHERMANS|Bolzenstand über dem Kamin": [
+   -29.344896,
+   29.483603,
+   3100
+  ],
+  "MM_NEU_GIANTS_CASTLE_SHERMANS|Große schräge Platte": [
+   -29.345132,
+   29.484126,
+   3112
+  ],
+  "MM_NEU_GIANTS_CASTLE_SHERMANS|Abseilstand auf dem Band": [
+   -29.345196,
+   29.484358,
+   3122
+  ],
+  "MM_NEU_GIANTS_CASTLE_SHERMANS|Kurz vor der Gratkante, 80 m östlich": [
+   -29.345513,
+   29.485152,
+   3126
+  ],
+  "MM_NEU_GIANTS_CASTLE_SHERMANS|Beginn des breiten Gratrückens": [
+   -29.345596,
+   29.485326,
+   3136
+  ],
+  "MM_NEU_GIANTS_CASTLE_SUEDOSTGRAT|Fuß des Südostgrats": [
+   -29.349416,
+   29.49016,
+   3049
+  ],
+  "MM_NEU_GIANTS_CASTLE_SUEDOSTGRAT|Gratstufe im Südostgrat": [
+   -29.348881,
+   29.488446,
+   3100
+  ],
+  "MM_NEU_GIANTS_CASTLE_SUEDOSTGRAT|Schulter im Südostgrat": [
+   -29.347413,
+   29.485903,
+   3150
+  ],
+  "MM_NEU_GIANTS_CASTLE_SUEDOSTGRAT|Oberer Südostgrat": [
+   -29.347102,
+   29.484669,
+   3240
+  ],
+  "MM_NEU_GIANTS_CASTLE_MAKAZA|Fuß der Makaza in der Schlucht": [
+   -29.35541,
+   29.47177,
+   2910
+  ],
+  "MM_NEU_GIANTS_CASTLE_MAKAZA|Ende der ersten Eisstufe": [
+   -29.35459,
+   29.47168,
+   2955
+  ],
+  "MM_NEU_GIANTS_CASTLE_MAKAZA|Unter der Schlusswand": [
+   -29.353,
+   29.472,
+   3045
+  ]
+ },
+ "wegpunkte_grund": "Routen mit dem Gipfel auf die Wand im Gelände gelegt",
+ "abschnitt_korrektur": [
+  {
+   "route": "MM_NEU_GIANTS_CASTLE_EASTERN_GULLY",
+   "abschnitt": "Kleiner Wasserfall, manchmal heikel",
+   "setze": {
+    "eis": 0,
+    "fels": 2,
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Eis gibt es dort nur in kalten Wintern"
+  },
+  {
+   "route": "MM_NEU_GIANTS_CASTLE_EASTERN_GULLY",
+   "abschnitt": "Durchgehende Rinne mit flachem Firneis",
+   "setze": {
+    "eis": 0,
+    "fels": 2,
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Eis gibt es dort nur in kalten Wintern"
+  }
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}
