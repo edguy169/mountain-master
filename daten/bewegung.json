@@ -26,6 +26,7 @@
   "jahr_mal": [[1963, 1.3], [1970, 1.15], [1980, 1.05], [1990, 1]],
   "eisgeraete_ab_wert": 5,
   "abklettern": {"punkte": -0.5, "zeit": 1.2},
+  "firn_mal": {"_": "EICHEN-B: Auf Firn bis Wert 4 tritt man Stufen und geht hinunter meist einfach. Rund 250 Höhenmeter in der Stunde hinauf und 500 hinunter (ANNAHME nach den Zeiten am Denali, Mont Blanc und Everest), vorher galten die Minuten vom Fels", "hinauf": 0.7, "hinunter": 0.35, "bis_wert": 4},
   "zu_dritt_mal": 1.3,
   "verliert": {"_": "P125, je Fehlversuch, dann mit tauben Fingern. Im Fels Hammer oder Handschuh, im Eis Pickel oder Handschuh, beides gleich oft (Annahme)", "chance": 0.02, "taub": 0.05, "hammer_bis_jahr": 1979}, "gestuetzt_zeit_mal": 2, "fehlversuch_minuten": 25,
   "ziehen_minuten": 20,
