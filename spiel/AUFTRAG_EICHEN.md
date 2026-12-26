@@ -128,3 +128,12 @@ Die Fragen aus dem Nachtrag zu FIX-9 gelten wie vorgeschlagen, bei der Umkehrzei
 17. **Broad Peak und Gasherbrum II zu tödlich** (6,7 und 4,6 Tote von 100 Mitgliedern, 31 und 16 % oben). Am Broad Peak sterben zwei Drittel durch Absturz, meist beim Abstieg, am Gasherbrum II zwei Drittel im Eis. Beide gelten als die leichteren Achttausender, sie dürfen nicht tödlicher sein als K2 (2,3). Cho Oyu (1,7) ebenso noch zu tödlich, Ziel höchstens 1.
 
 Reihenfolge: 13 und 17 zuerst, dabei jedes Mal sagen, ob es am System oder an der Karte liegt. Dieselbe Ursache an mehreren Bergen einmal im System beheben, nicht je Berg.
+
+18. **Nach Können und Charakter getrennt messen (vom Auftraggeber, 26.12.2026).** Bisher wird je Berg nur mit den Teams gemessen, die dort üblich waren (Achttausender: Können 6 bis 8), und der Charakter ist ausgelost, aber nirgends getrennt ausgewiesen. Eine einzige Quote je Berg reicht nicht. Ein Weg, der für Können 6 ein Lager mehr braucht, ist für Können 9 oder 10 an einem Tag vom letzten Lager hinauf und zurück zu schaffen.
+    - **Tafel Können:** Nanga Parbat, Annapurna, Manaslu, Lhotse, K2, Everest, Eiger-Nordwand, Westflanke, The Nose, je mit Können 4, 6, 8 und 10 (Alpen und The Nose auch 5). Dazu an zwei Achttausendern ein starkes Zweierteam (Können 9 und 10) ohne Träger im Alpine style.
+    - **Tafel Charakter:** dieselben Berge mit Können 7, einmal nur Waghalsige, einmal gewöhnliche, einmal nur Vorsichtige, und einmal mit guter und einmal mit schlechter Einschätzung der Gefahr (Fähigkeit Risiko 4 und 9) bei sonst gleichem Können.
+    - **Muss stimmen:** Mehr Können heißt mehr oben und nie mehr Tote, ohne Sprung von fast null auf fast alle zwischen zwei Stufen. Waghalsige kommen öfter hinauf und sterben öfter, Vorsichtige umgekehrt. Wer Gefahr schlecht einschätzt, stirbt öfter, kommt aber nicht öfter hinauf.
+    - **Fällt heute schon auf** (Betreuer, 100 Expeditionen): Annapurna Können 6 zu 92 % oben, Können 8 nur zu 57 %, also verkehrt herum. Manaslu Können 6 zu 3 %, Können 7 zu 79 %, also ein Sprung. Beides klären.
+    - Die Quote mit gemischten Teams bleibt der Vergleich mit den echten Zahlen. Die beiden Tafeln kommen in den Bericht und werden nach jeder Änderung am System neu gerechnet, zum Suchen reichen 100 Expeditionen je Feld.
+    - Bei 13 (lange Etappe über dem letzten Lager) deshalb nichts auf Können 7 zuschneiden: Fixseile und Halt unterwegs ja, aber Starke müssen weiter in einem Zug gehen dürfen.
+
