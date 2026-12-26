@@ -15,12 +15,14 @@ public sealed partial class Bergtour
     private void PlaneNaechte(Berggruppe g)
     {
         foreach (int i in g.Nachtplan.Keys.Where(i => i >= g.Stelle).ToArray()) g.Nachtplan.Remove(i); if (g.Abwaerts || g.NurHin || g.NurHinunter || Verlauf.Expedition || g.SeiltAb || g.Leute.Any(l => l.Spieler)) return; var st = g.Auf.Stellen; double ziel = _g.Z[st[^1].FeldBis]; if (ziel < HochAb) return;
-        var auf = g.PlanAuf!.StundenAb; var ab = g.PlanAb!; if (auf[0] + ab.Stunden <= OhneNachtBis) return; var leute = g.Lebende.ToArray(); var gut = V.GuteZeit(g.Beginn, ziel).Date.AddHours(17);
+        var auf = g.PlanAuf!.StundenAb; var ab = g.PlanAb!; bool AnHuette(int feld) { foreach (int o in _g.OrteAmFeld(feld)) if (_g.Orte[o].Art == "huette") return true; return false; }
+        // Wer an einer Hütte losgeht, hat dort schon geschlafen
+        if (auf[0] + ab.Stunden <= (AnHuette(st[0].FeldVon) ? GipfeltagBis : OhneNachtBis)) return; var leute = g.Lebende.ToArray(); var gut = V.GuteZeit(g.Beginn, ziel).Date.AddHours(17);
         // Plätze, an denen sie gut schlafen, und wie weit es vom Gipfel zurück dorthin ist
         var plaetze = new List<int>(); for (int i = 1; i < st.Count; i++) if (V.SichererPlatz(leute, st[i].FeldVon, g.Zelt, gut)) plaetze.Add(i); if (plaetze.Count == 0) return;
         double Zurueck(int i) { double z = _g.Z[st[i].FeldVon]; for (int k = 0; k < g.Ab.Stellen.Count; k++) if (_g.Z[g.Ab.Stellen[k].FeldVon] <= z + 30) return ab.Stunden - ab.StundenAb[k]; return ab.Stunden; }
         // Reicht der nächste Tag von einer Hütte aus für Gipfel und Rückweg, schlafen sie dort und nicht im Zelt weiter oben
-        bool Reicht(int i) => auf[i] + Zurueck(i) <= GipfeltagBis; bool Huette(int i) { foreach (int o in _g.OrteAmFeld(st[i].FeldVon)) if (_g.Orte[o].Art == "huette") return true; return false; }
+        bool Reicht(int i) => auf[i] + Zurueck(i) <= GipfeltagBis; bool Huette(int i) => AnHuette(st[i].FeldVon);
         var stand = leute.Select(l => (A: l.Koerper.Anpassung, K: l.Koerper.Hoehenkrankheit)).ToArray(); (double A, double K)[] Nacht(double z) => leute.Select((l, i) => _k.NachNacht(l.Koerper, stand[i].A, stand[i].K, z)).ToArray();
         int start = g.Stelle, hier = start, ruhe = 0, nacht = 0; bool erste = true;
         while (nacht < NaechteBis && (hier == 0 && start == 0 || auf[hier] + Zurueck(hier) > GipfeltagBis))
@@ -59,5 +61,25 @@ public sealed partial class Bergtour
         bool letzte = g.Nachtplan.Keys.All(i => i <= g.Stelle) && g.Nachtplan[g.Stelle] <= 0; double hinauf = g.PlanAuf!.StundenAb[g.Stelle]; double los = letzte ? Math.Clamp(12 - 1.2 * hinauf, 0, 6) : 6;
         var bis = g.Jetzt.Date.AddHours(los); while ((bis - g.Jetzt).TotalHours < 5) bis = bis.AddDays(1);
         Melde(g, "berg.biwak", null, new object[] { OrtAn(g.Feld) }); Ruhe(g, (bis - g.Jetzt).TotalHours, true); g.NeuEntscheiden = false; g.GefragtAn = -1; if (g.Lebende.Any()) SetzeUmkehrzeit(g); return true;
+    }
+
+    // ANNAHMEN: So lange sind sie auf den Beinen, bevor sie abends an Schlafen denken, und so kurz vor dem Ziel klettern sie noch im Dunkeln fertig. Ab diesem Können in Ausdauer geht eine lange Route auch in einem Zug
+    private const double WachBis = 8, FertigIn = 2, OhneSchlafAb = 8, EinZugBis = 24;
+    /// <summary>
+    /// Durch die Nacht klettert man nicht, wenn man hier schlafen kann, auf einem Absatz oder im Portaledge. Weiter geht es, wenn es hell wird (EICHEN-C). Nach dem ersten Tag sehen sie auch, ob der Plan aufgeht: Haben sie nicht einmal die Hälfte von dem geschafft, was sie wollten, kehren viele um.
+    /// </summary>
+    private bool SchlaeftImFels(Berggruppe g, List<Mitglied> leute)
+    {
+        if (g.Abwaerts || g.NurHin || g.Verirrt || Verlauf.Expedition || g.Stelle >= g.Weg.Stellen.Count || leute.Any(l => l.Spieler)) return false; var st = g.Weg.Stellen[g.Stelle]; if (!st.Klettern || !V.Lage(g.Feld, g.Jetzt).Dunkel) return false;
+        var rast = Verlauf.Rasten.LastOrDefault(r => leute.Any(l => r.Leute.Contains(l.Nummer))); var wach = rast is null ? g.Beginn : rast.Bis.ToDateTime(TimeOnly.MinValue).AddHours(rast.BisUhr); if ((g.Jetzt - wach).TotalHours < WachBis || g.PlanAuf!.StundenAb[g.Stelle] < FertigIn || g.PlanAuf.Stunden < WachBis) return false;      // Touren, die an einem Tag gehen, kehren zur Umkehrzeit um
+       
+        if (g.PlanAuf.Stunden <= EinZugBis && leute.All(l => l.Koerper.Koennen(Faehigkeit.Ausdauer) >= OhneSchlafAb)) return false; if (!V.KannSchlafen(leute, g.Feld, g.Zelt, g.Jetzt)) return false;
+        if (rast is null && !g.Neuland)
+        {
+            double geschafft = g.PlanAuf.StundenAb[0] - g.PlanAuf.StundenAb[g.Stelle], wollten = Math.Min(g.PlanAuf.Stunden, (g.Jetzt - g.Beginn).TotalHours); var fuehrt = Planer(g);
+            if (geschafft < wollten / 2 && fuehrt.Ziel < Zielgewicht.Traum && !fuehrt.Wesen.Hat(Wesen.Stur | Wesen.Ehrgeizig)) { KehreUm(g); return true; }
+        }
+        var (hell, _) = V.Hell(g.Jetzt.Hour >= 12 ? g.Jetzt.AddDays(1) : g.Jetzt); if (hell <= g.Jetzt) return false;
+        Melde(g, _g.Steil[g.Feld] >= 60 && _g.Lager[g.Feld] < 1 ? "berg.biwak_im_seil" : "berg.biwak", null, _g.Steil[g.Feld] >= 60 && _g.Lager[g.Feld] < 1 ? null : new object[] { OrtAn(g.Feld) }); Ruhe(g, Math.Max(1, (hell - g.Jetzt).TotalHours), true); g.GefragtAn = -1; if (g.Lebende.Any()) SetzeUmkehrzeit(g); return true;
     }
 }
