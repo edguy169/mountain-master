@@ -220,6 +220,8 @@ public sealed partial class Expedition
         foreach (var x in t) NutzeAb(x, b, t, true); SchwererTag(Tourlage.WeiterOderUmkehren, t);
         // Mal hat man einen guten Tag, mal einen schlechten. Und an der Flasche geht manchmal das Gerät kaputt, wie unterwegs auch (P98)
         var form = t.ToDictionary(x => x.Nummer, _ => _w.Gauss(0, P.Aufbau.Gipfeltag.Tagesform)); var kaputt = new HashSet<int>(); if (luft) foreach (var x in t) if (_w.Random() < E.R.GeraetKaputt(Heute.Year) && _w.Random() >= E.R.GeraetFlicken * x.M.Koerper.Koennen(Faehigkeit.Ueberleben)) kaputt.Add(x.Nummer);
+        // Der Plan rechnet oben mit Seilen: Erst hängt das Gipfelteam sie auf, an einem anderen Tag geht es hinauf
+        if (Plan.Gipfelseile && LegtGipfelseile(t, b, los)) { foreach (var x in t) LegtFlaschenAb(x); if (t.All(x => !x.M.Lebt)) Schluss(false, Umkehrgrund.Unfall); else if (WartetOben(an, t.Count, true)) Melde("berg.ruhetag", 15, Letztes, dazu: Nr(t)); else Schluss(false, Umkehrgrund.Kraft); return; }
         // Jeder schätzt selbst, ob es für den Rückweg noch reicht, und kann sich irren. Der Irrtum ist so groß wie beim Leiter (P68), nur zählt hier sein Überleben (Konzept, Höhe: „Reicht es noch für den Rückweg?“)
         var irrt = t.ToDictionary(x => x.Nummer, x => P.Lager.Irrtum(x.M.Koerper.Koennen(Faehigkeit.Ueberleben), _w.Uniform(-1, 1)));
         // Vor dem Losgehen und auf halbem Weg reden sie, ob sie weitergehen

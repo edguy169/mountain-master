@@ -16,6 +16,13 @@ public sealed class Fernregeln
     private readonly JsonElement _l; private readonly double _fels, _eis, _ausdauer, _kraft, _orientierung, _risiko, _nerven; private readonly (double Ab, double Schwere)[] _tag, _last; private readonly (double Ab, double Punkte, double Schwere, int Bis)[] _hoehe; private readonly (double Ab, double Punkte, double Schwere)[] _nacht;
     private readonly (double Punkte, double Schwere, int Bis) _ohneFlasche; private readonly (double P, double S) _biwak, _notlage, _gerettet, _klein, _gross, _durchNot; private readonly int _grossAb; private readonly double _flascheAb, _flascheMal, _flascheWeniger, _gescheitert;
     public int TageVoraus { get; } public int Versuche { get; } public int Ruhetage { get; } public double StundenJeTag { get; } public double RueckmarschMal { get; } public int TourenImKopf { get; } public int SeileTage { get; }
+    private readonly (double Ab, double Hoehe)[] _flascheErst;
+    /// <summary>Nehmen sie Flaschen mit? Seit 1978 geht es an den meisten Achttausendern auch ohne, aber nur für Leute, die die Höhe dafür haben (EICHEN-C).</summary>
+    public bool MitFlaschen(double gipfel, int jahr, IEnumerable<Kletterer> kletterer)
+    {
+        if (jahr < 1978) return gipfel >= Flaschen; if (gipfel >= FlaschenSeit78) return true; double braucht = 0; foreach (var (ab, h) in _flascheErst) if (gipfel >= ab) braucht = h;
+        return braucht > 0 && kletterer.Select(l => (double)l[Faehigkeit.Hoehe]).OrderDescending().Take(4).DefaultIfEmpty(5).Average() < braucht;
+    }
     public double ExpeditionAb { get; } public int ExpeditionLeute { get; } public double OhnePlanBis { get; } public double HochtraegerJe { get; } public double Flaschen { get; } public double FlaschenSeit78 { get; } public double Reserve { get; }
 
     public Fernregeln(JsonElement d)
@@ -25,7 +32,7 @@ public sealed class Fernregeln
         _tag = T("ausdauer_schwere").Select(z => (z[0], z[1])).ToArray(); _last = T("kraft_schwere").Select(z => (z[0], z[1])).ToArray(); _hoehe = T("hoehe_je_tag").Select(z => (z[0], z[1], z[2], (int)z[3])).ToArray(); _nacht = T("nacht").Select(z => (z[0], z[1], z[2])).ToArray(); var o = _l.GetProperty("hoehe_ohne_flasche"); _ohneFlasche = (o[0].GetDouble(), o[1].GetDouble(), o[2].GetInt32()); var mit = _l.GetProperty("hoehe_mit_flasche"); (_flascheAb, _flascheMal, _flascheWeniger, _gescheitert) = (Z(mit, "ab"), Z(mit, "mal"), Z(mit, "schwere_weniger"), Z(_l, "gescheitert_mal"));
         _biwak = Zwei("ungeplantes_biwak"); _notlage = Zwei("schwere_notlage"); _gerettet = Zwei("andere_gerettet"); _klein = Zwei("fuehrung_klein"); _gross = Zwei("fuehrung_gross"); _durchNot = Zwei("fuehrung_notlage"); _grossAb = _l.GetProperty("gross_ab_leuten").GetInt32();
         var w = d.GetProperty("warten"); TageVoraus = (int)Z(w, "tage_voraus"); Versuche = (int)Z(w, "versuche"); Ruhetage = (int)Z(w, "ruhetage"); StundenJeTag = Z(w, "stunden_je_tag"); RueckmarschMal = Z(d, "rueckmarsch_mal"); TourenImKopf = (int)Z(d.GetProperty("wissen"), "touren_je_kletterer"); SeileTage = (int)Z(d, "seile_tage");
-        var x = d.GetProperty("expedition"); ExpeditionAb = Z(x, "ab_hoehe"); ExpeditionLeute = (int)Z(x, "ab_leuten"); OhnePlanBis = Z(x, "ohne_plan_bis"); HochtraegerJe = Z(x, "hochtraeger_je_kletterer"); Flaschen = Z(x, "flaschen_ab_hoehe"); FlaschenSeit78 = Z(x, "flaschen_ab_hoehe_seit_1978"); Reserve = Z(d.GetProperty("routenwahl"), "reserve");
+        var x = d.GetProperty("expedition"); ExpeditionAb = Z(x, "ab_hoehe"); ExpeditionLeute = (int)Z(x, "ab_leuten"); OhnePlanBis = Z(x, "ohne_plan_bis"); HochtraegerJe = Z(x, "hochtraeger_je_kletterer"); Flaschen = Z(x, "flaschen_ab_hoehe"); FlaschenSeit78 = Z(x, "flaschen_ab_hoehe_seit_1978"); _flascheErst = x.GetProperty("ohne_flasche_koennen").EnumerateArray().Select(p => (p[0].GetDouble(), p[1].GetDouble())).ToArray(); Reserve = Z(d.GetProperty("routenwahl"), "reserve");
     }
 
     private static T Ab<T>(T[] l, Func<T, double> ab, double x) { var r = l[0]; foreach (var z in l) if (x >= ab(z)) r = z; return r; }

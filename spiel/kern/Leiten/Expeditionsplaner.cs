@@ -34,6 +34,8 @@ public sealed record Bergprofil(IReadOnlyList<Platzangebot> Plaetze, Func<int, i
 public sealed record Expeditionsplan(Lagerzahl Zahl, IReadOnlyList<Geplant> Lager, double Basis, double[] Hoehen, int Gross, Lagerbedarf[] Bedarf, Reserve Reserve, bool Flaschen, int Gipfelgruppe, int Gipfelgruppen, (double Mitte, double Von, double Bis) Aufbau, double RundenTage, double Tage, IReadOnlyList<Eingeteilt> Leute, IReadOnlyDictionary<int, Rundenplan> Runden, IReadOnlyList<int> ZuWenigHoehe)
 {
     public double Kg => Bedarf.Sum(b => b.Kg);
+    /// <summary>Der Plan geht nur auf, wenn auch über dem letzten Lager Seile hängen. Das Gipfelteam legt sie zuerst.</summary>
+    public bool Gipfelseile { get; init; }
     public Eingeteilt? Von(int nummer) => Leute.FirstOrDefault(l => l.Wer == nummer);
 }
 
