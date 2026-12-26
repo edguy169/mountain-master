@@ -11,9 +11,11 @@ namespace MountainMaster.Kern.Seiten.Spiel;
 public sealed partial class Spielwerte
 {
     private const string Essen = "essen";
-    private string Packschluessel => string.Join('|', _z.Gebiet, _z.Berg, Planlinie is { Eigene: true } l ? string.Join(',', l.Felder) : Planlinie.Route, _z.Jahr, _z.Monat, _z.Stil, _z.Frei, _z.Hochtraeger, string.Join(',', _z.Teams[0].Leute));
+    private string Packschluessel => string.Join('|', _z.Gebiet, _z.Berg, Gewaehlte is { Eigene: true } l ? string.Join(',', l.Felder) : Gewaehlte.Route, _z.Jahr, _z.Monat, _z.Stil, _z.Frei, _z.Hochtraeger, string.Join(',', _z.Teams[0].Leute));
     /// <summary>Die Linie, die man vorhat.</summary>
-    private Planlinie Planlinie => _t.Packt && _t.NeueLinie is { } neu ? neu : _z.Linien.Gewaehlt ?? new Planlinie { Route = _z.Route, Gegend = _z.Gebiet, Ziel = _z.Berg };
+    private Planlinie Gewaehlte => _t.Packt && _t.NeueLinie is { } neu ? neu : _z.Linien.Gewaehlt ?? new Planlinie { Route = _z.Route, Gegend = _z.Gebiet, Ziel = _z.Berg };
+    /// <summary>Die Linie, die man vorhat. Wer frei klettern will, geht an Pendeln außen herum, wenn es geht.</summary>
+    private Planlinie Planlinie => Gewaehlte is var l && (!_t.Laeuft || _t.Packt) && _z.Frei && !l.Eigene && FreieLinie(l.Route) is { } frei ? frei : l;
 
     public void NeuPacken() { if (AufTour) return; Sicher(); _z.Packliste = null; _z.Tragtiere = null; Packe(); }
     /// <summary>Hat sich an Route, Zeit oder Team etwas geändert, wird neu gepackt. Sonst bleibt, was der Spieler verschoben hat.</summary>

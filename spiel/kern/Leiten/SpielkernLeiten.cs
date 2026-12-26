@@ -94,7 +94,7 @@ public sealed partial class Spielkern
         Lernbuch = Karrierewelt is { SpielerAmBerg: not null } kw ? new(new(Karriereregeln.Daten["fern"]), leute.Select(l => l.Nummer).Where(n => !hochtraeger.Contains(n)), linie.Route is { } lr ? lr.WertEis > lr.WertFels : linie.Felder.Max(f => Gelaende!.Eis[f]) > linie.Felder.Max(f => Gelaende!.Fels[f]), Gelaende!.Z[linie.Ziel], plan.Flaschen) : null;
         return Expedition = Verbinde(new Expedition(Expeditionsplaner, Koerperregeln, Gemuetsregeln, Basislagerregeln, karte, plan, leute.Select(l => new Expeditionsteilnehmer(l) { Hochtraeger = hochtraeger.Contains(l.Nummer) }), leiter, beginn, tage, karte.Feld(0), l => FeldVon(karte, l), Wuerfel) { Gipfelhoehe = Gelaende!.Z[linie.Ziel], Gehtage = gehtage, NurDieExpedition = nurDieExpedition, Beziehungen = Beziehungen, Abnutzung = Abnutzung, FunkKommtDurch = Welt!.Jahr.FunkspruchKommtDurch, Neuland = neu, Rekord = rekord }).MitRollen();
     }
-    private static int FeldVon(Expeditionskarte k, Geplant l) => l.Platz == 0 ? k.Feld(0) : k.Hinauf.Stellen[k.Stellen[l.Platz]].FeldVon;
+    private static int FeldVon(Expeditionskarte k, Geplant l) => l.Platz == 0 ? k.Feld(0) : k.Zeltfeld(k.Stellen[l.Platz]);
     /// <summary>Sie sind fertig. Die Hochträger gehen heim und werden nicht behalten (P164).</summary>
     public void BeendeExpedition() => BeendeExpedition(Expedition?.Lager[0].Rationen ?? 0);
     /// <param name="reste">So viele Rationen bleiben im Lager liegen.</param>

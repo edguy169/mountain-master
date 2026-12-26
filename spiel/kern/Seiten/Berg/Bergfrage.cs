@@ -45,6 +45,8 @@ public sealed class Planlinie
     public string Ziel { get; set; } = "";
     /// <summary>Name der Route auf der Karte.</summary>
     public string Name { get; set; } = "";
+    /// <summary>Diese Route der Karte ist es, nur geht die Linie an den Pendeln außen herum, damit alles frei geklettert ist. Sonst leer.</summary>
+    public string Umgeht { get; set; } = "";
     /// <summary>Höhenmeter, damit man eigene Linien auseinanderhält.</summary>
     public double Hoehenmeter { get; set; }
 

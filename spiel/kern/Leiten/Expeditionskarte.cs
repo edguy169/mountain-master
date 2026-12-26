@@ -197,7 +197,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
         double langsam = 400 / (150 + 50 * Math.Max(1, ausdauer)); var stelle = new List<int> { 0 }; var pl = new List<Platzangebot>(); bool steil = false; var (d, uhr) = Vorausschau.Zeit(wann); pl.Add(new(Hinauf.Stellen[0].FeldVon, _g.Z[Hinauf.Stellen[0].FeldVon], 3, true));
         for (int i = 1; i < n; i++)
         {
-            int f = Hinauf.Stellen[i].FeldVon; steil |= Hinauf.Stellen[i - 1].Klettern; bool stufe = _v.L.Moeglich(_v.U.Rechnung, f, 0).Any(b => b.Was == Unterkunft.Zelt); if (_g.Lager[f] < 2 && !stufe) continue;
+            int f = Zeltfeld(i); steil |= Hinauf.Stellen[i - 1].Klettern; bool stufe = _v.L.Moeglich(_v.U.Rechnung, f, 0).Any(b => b.Was == Unterkunft.Zelt); if (_g.Lager[f] < 2 && !stufe) continue;
             pl.Add(new(f, _g.Z[f], _g.Lager[f], sicher(f), stufe, steil)); stelle.Add(i);
         }
         Stellen = stelle.ToArray(); int von = stelle[^1]; bool grau = false; double schwer = 0; bool grat = false; for (int i = von; i < n; i++) { var s = Hinauf.Stellen[i]; schwer = Math.Max(schwer, s.Wert); grau |= unbekannt(s.FeldBis); grat |= _g.Grat[s.FeldBis] != 0; }
@@ -206,6 +206,10 @@ public sealed class Expeditionskarte : IExpeditionsberg
         int hart = 0; for (int i = 1; i < n; i++) if (Hinauf.Stellen[i].Wert > Hinauf.Stellen[hart].Wert) hart = i;
         return new Bergprofil(pl, (a, b) => (_auf[stelle[a]] - _auf[stelle[b]]) * langsam * 1.17, (a, b) => _auf[stelle[a]] - _auf[stelle[b]], a => (luft[stelle[a]] + frei[stelle[a]]) * (amGipfel is { } ag ? 400 / (150 + 50 * Math.Max(1, ag)) : langsam), schwer >= 3 || grau ? Gipfelgelaende.SteilOderUnbekannt : grat ? Gipfelgelaende.GratUndFirn : Gipfelgelaende.LeichterSchnee, _g.Fels[Hinauf.Stellen[hart].FeldVon] == 0, traegt is null ? null : AnEinemTag, gipfelKraft is null || flaschen ? null : a => gipfelKraft(luft[stelle[a]], steilAuf[stelle[a]], frei[stelle[a]], _g.Z[Hinauf.Stellen[stelle[a]].FeldVon]), flaschen ? null : angriff?.Invoke((a, b) => (luft[stelle[a]] - luft[stelle[b]], steilAuf[stelle[a]] - steilAuf[stelle[b]], _g.Z[Hinauf.Stellen[stelle[a]].FeldVon], _g.Z[Hinauf.Stellen[stelle[b]].FeldVon])));
     }
+    /// <summary>
+    /// Wo das Zelt steht, wenn hier eine neue Stelle anfängt: auf ihrem ersten Feld. Auf einer Linie, die keine Route der Karte ist, endet die Stelle davor oft gerade auf dem Band, dann steht es dort (SPIELTEST-1).
+    /// </summary>
+    internal int Zeltfeld(int stelle) { int f = Hinauf.Stellen[stelle].FeldVon; if (stelle == 0 || Hinauf.Route is not null || _g.Lager[f] >= 2) return f; var davor = Hinauf.Stellen[stelle - 1]; return davor.Ort >= 0 && _g.Lager[davor.FeldBis] >= 2 ? davor.FeldBis : f; }
     /// <summary>Zu jedem Platz aus <see cref="Profil"/> die Stelle auf der Linie.</summary>
     public int[] Stellen { get; private set; } = Array.Empty<int>();
 }

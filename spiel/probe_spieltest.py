@@ -15,7 +15,7 @@ async def wo(s):return await s.g.evaluate('document.body.getAttribute("data-steh
 
 async def spieltest(neu,ok,ordner):
     s=await neu(1600,900,0);g=s.g
-    await zum_ziel(s,'El Capitan','Nose',1968,'November','On our own','Yes');await s.foto('spieltest_route.jpg')
+    await zum_ziel(s,'El Capitan','Nose',1968,'November','On our own','Yes');await g.wait_for_selector('.zielhinweis',timeout=60000);await s.pruefe('Ziel mit frei');await s.foto('spieltest_route.jpg');ok('free' in await s.text('.zielhinweis'),'bei frei steht da, was an den Pendeln passiert')
     await s.klick(css='.fuss .haupt',nach='team')
     while await g.locator('[data-merk=weg1]').count():await s.klick(merk='weg1')
     await s.klick(css='.fuss .haupt',nach='packliste');await s.pruefe('Packliste');await s.foto('spieltest_packliste.jpg')
@@ -47,4 +47,20 @@ async def ohne_route(neu,ok,ordner):
     await s.klick(merk='planen',nach='packliste');await s.pruefe('Packen für die neue Route');await s.klick(css='.fuss .haupt',nach='expedition');await s.pruefe('mit Route am Ausgangspunkt');await s.foto('spieltest_start.jpg')
     ok(await g.locator('button',has_text='Change the route').count()>0,'die Route lässt sich noch wechseln');await s.klick(css='.vorrat >> nth=1 >> .weiter',nach='planung');await s.pruefe('Planung');await s.foto('spieltest_planung.jpg')
     ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
-SPIELTEST=[('ohne_route',ohne_route),('spieltest',spieltest),('steile_wand',wand)]
+async def karte_laedt(neu,ok,ordner):
+    import asyncio
+    s=await neu(1600,900,0);g=s.g;bremse=asyncio.Event()
+    async def langsam(r):await bremse.wait();await r.continue_()
+    await g.route('**/waende/*',langsam)
+    await zum_ziel(s,'El Capitan','Nose',1968,'June','Alpine style','No');await s.klick(css='.in3d');await g.wait_for_selector('.kartelaedt .skizze',timeout=60000);await g.wait_for_function("/\\d+ %/.test(document.querySelector('.kartelaedt').innerText)",timeout=60000)
+    text=await s.text('.kartelaedt');ok('%' in text,'beim Laden steht der Anteil: '+text.replace('\n',' '));ok(await g.locator('.kartelaedt .skizze path').count()==1,'die Route ist schon da')
+    await g.wait_for_timeout(500);await g.screenshot(path=FOTOS()+'/spieltest_karte_laedt.jpg',type='jpeg',quality=88)
+    await g.wait_for_function("document.querySelector('.kartelaedt p')",timeout=40000);text=await s.text('.kartelaedt p');ok('walls' in text,'nach 20 Sekunden steht da, woran es liegt: '+text);bremse.set();await g.wait_for_function("document.querySelector('.kartelaedt').hidden",timeout=90000);ok(True,'danach ist der Berg da')
+    ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
+async def karte_fehlt(neu,ok,ordner):
+    s=await neu(1600,900,0);g=s.g
+    async def weg(r):await r.fulfill(status=404,body='')
+    await g.route('**/routen.json',weg);await zum_ziel(s,'El Capitan','Nose',1968,'June','Alpine style','No');await s.klick(css='.in3d');await g.wait_for_selector('.kartelaedt p',timeout=60000);text=await s.text('.kartelaedt p');ok('routen.json' in text,'fehlt eine Datei, steht da, welche: '+text);await g.screenshot(path=FOTOS()+'/spieltest_karte_fehlt.jpg',type='jpeg',quality=88)
+def FOTOS():
+    import os;return os.path.join(os.path.dirname(os.path.abspath(__file__)),'fotos')
+SPIELTEST=[('karte_laedt',karte_laedt),('karte_fehlt',karte_fehlt),('ohne_route',ohne_route),('spieltest',spieltest),('steile_wand',wand)]

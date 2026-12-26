@@ -10,18 +10,25 @@ karte.hidden = laden.hidden = true;
 wand.style.display = 'none';
 
 let seite = null, rechts = null, ordner = '', stand = '', wissen = null, schnee = null, bild = null, geladen = false, blickNr = null, vorn = false, farbe = 0, t0 = 0, nummer = 0, erste = true;
+let teil = 0, umriss = null, ziel0 = '', route0 = '', spaet = 0, kaputt = '';
 
 // Nur für Proben ohne Grafikkarte: ?bildpunkte=0.3 zeichnet gröber und dafür schneller
 const PROBE = parseFloat(new URLSearchParams(location.search).get('bildpunkte')) || 0;
 function pixel() { const r = gl.getBoundingClientRect(); return PROBE || (gl.clientWidth ? r.width / gl.clientWidth : 1) * window.devicePixelRatio; }
-const A = baueBerg({
+let A;
+try { A = baueBerg({
   leinwand: gl, ebene, wand, wandbild, schild, basis: '../../massive/', pixel, schrift: 'Barlow', ohnePng: true, ohneNachbarn: true,
   spanne: (von, bis) => t('seite.alle_3d_spanne', { von, bis }),
   tipp: f => Bruecke.senden(KANAL, 'feld', { seite, feld: f }),
   strich: felder => Bruecke.senden(KANAL, 'strich', { seite, felder }),
   marke: nr => Bruecke.senden(KANAL, 'marke', { seite, nr }),
-  bewegt: steuere, grob: PROBE > 0
-});
+  bewegt: steuere, grob: PROBE > 0, anteil: a => { teil = a; melde(); }, routen: r => { umriss = r; melde(); }
+}); } catch (e) {
+  // Ohne WebGL geht die Ansicht gar nicht. Die Seiten gehen trotzdem, dort steht, woran es liegt
+  window.Berg3D = { stelle: () => h('div', '.kartelaedt', null, [h('strong', '', null, t('seite.alle_3d_kaputt')), h('p', '', null, t('seite.alle_3d_grund_grafik'))]), verlassen() { }, ansicht: null };
+  if (document.querySelector('.berg3d-wartet')) Bruecke.senden(document.body.getAttribute('data-steht'), 'start_fragen');
+  throw e;
+}
 
 async function auspacken(text) {
   if (!text) return null;
@@ -29,11 +36,30 @@ async function auspacken(text) {
   return new Uint8Array(await new Response(new Blob([roh]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
 }
 
+/** Was gerade noch fehlt, für den, der schon lange wartet. */
+function fehltNoch() {
+  if (geladen) return 'seite.alle_3d_grund_kern';
+  const u = [...A.S.holt.keys()].join(' ');
+  return !u ? 'seite.alle_3d_grund_rechnet' : /waende|ansicht/.test(u) ? 'seite.alle_3d_grund_waende' : /massiv\.json|felder|routen|orte/.test(u) ? 'seite.alle_3d_grund_karte' : 'seite.alle_3d_grund_hoehen';
+}
+/** Die Route von der Seite, solange der Berg noch lädt. Sie steht in einer der ersten Dateien. */
+function skizze() {
+  const r = umriss && !geladen && (umriss.find(x => x.id === route0) || umriss.find(x => x.ziel === ziel0 && x.linie && x.linie.length > 1)); if (!r || !r.linie || r.linie.length < 2) return null;
+  const l = r.linie, a = l[0], z = l[l.length - 1], dx = z[0] - a[0], dy = z[1] - a[1], n = Math.hypot(dx, dy) || 1, q = l.map(p => [((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / n, p[2]]), xs = q.map(p => p[0]), ys = q.map(p => p[1]);
+  const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys), m = Math.min(300 / Math.max(1, x1 - x0), 170 / Math.max(1, y1 - y0)), e = B.svg('svg', { viewBox: '0 0 320 190', class: 'skizze', 'aria-hidden': 'true' });
+  e.append(B.svg('path', { d: B.pfad(q.map(p => [Math.round(160 + (p[0] - (x0 + x1) / 2) * m), Math.round(180 - (p[1] - y0) * m)])) })); return e;
+}
 function melde() {
   const da = geladen && wissen && bild;
   laden.hidden = !!da;
   laden.classList.toggle('klein', geladen);
-  laden.textContent = t('seite.alle_3d_laedt');
+  if (da) { clearTimeout(spaet); return; }
+  laden.textContent = '';
+  if (kaputt) { laden.append(h('strong', '', null, t('seite.alle_3d_kaputt')), h('p', '', null, kaputt)); return; }
+  const p = Math.round(teil * 100), linie = skizze(); if (linie) laden.append(linie);
+  laden.append(h('span', '', null, geladen || !teil ? t('seite.alle_3d_laedt') : t('seite.alle_3d_laedt_anteil', { zahl: p })));
+  if (!geladen) laden.append(h('div', '.ladebalken', null, h('i', '', { stil: { width: p + '%' } })));
+  if (t0 && performance.now() - t0 > 20000) laden.append(h('p', '', null, t(fehltNoch())));
 }
 
 /** Solange der Kern noch rechnet, zeigt die Ansicht schon den nackten Berg und lädt sein Gelände. Farben und Linien kommen mit dem Wissen. */
@@ -45,7 +71,7 @@ function vorschau(ziel, route) {
   A.sicht(0, 0, 0);
   A.sonne(50, 200, 6);
   A.schilder([]);
-  A.zeig({});
+  A.zeig(l.length ? { linien: [{ art: 'weg', route: l[0] }] } : {});      // die Linie ist schon da, bevor alles fein geladen ist
   A.ich(null);
   A.blickAuf((alle.length ? alle : r.filter(x => x.ziel === ziel)).flatMap(x => x.felder), 0);
   A.an(true);
@@ -57,14 +83,20 @@ const NEBENAN = location.pathname.replace(/spiel\/oberflaeche\/.*$/, 'karten/');
 async function lade(neu, ziel, route, nebenan) {
   A.an(false);
   erste = true;
-  ordner = neu; geladen = false; wissen = schnee = bild = null; stand = ''; blickNr = null; vorn = false; melde();
-  const n = ++nummer;
+  ordner = neu; geladen = false; wissen = schnee = bild = null; stand = ''; blickNr = null; vorn = false; teil = 0; umriss = null; kaputt = ''; ziel0 = ziel; route0 = route; melde();
+  const n = ++nummer; clearTimeout(spaet); spaet = setTimeout(function nochmal() { if (n === nummer) { melde(); spaet = setTimeout(nochmal, 3000); } }, 20100);
   try {
     await A.ladeMassiv({ ordner: neu, basis: nebenan ? NEBENAN : '../../massive/' });
     if (n !== nummer) return;
     geladen = true;
     if (wissen && bild) anwenden(true); else { vorschau(ziel, route); melde(); }
-  } catch (e) { console.error(e); laden.textContent = t('seite.alle_3d_kaputt'); }
+  } catch (e) { 
+    if (n !== nummer) return;
+    console.error(e); clearTimeout(spaet);
+    const m = /([^/ ]+) (\d+|null)$/.exec(e && e.message || '');
+    kaputt = !m ? t('seite.alle_3d_grund_sonst', { text: String(e && e.message || e) }) : t(m[2] === '404' ? 'seite.alle_3d_grund_fehlt' : 'seite.alle_3d_grund_lesen', { datei: m[1] });
+    melde();
+  }
 }
 
 /** Gibt der Ansicht, was der Kern geschickt hat. Alles auf einmal, wenn die Karte neu ist, sonst nur, was sich geändert hat. */

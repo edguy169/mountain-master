@@ -36,7 +36,7 @@
       h('main', '.haupt-links.ziel', null, [
         B.papier('', [d.abenteuer ? B.relief(d.relief) : B.bergbild(d.bild, d.titel, d.profil), h('div', d.abenteuer ? '.unterschrift.abenteuer' : '.unterschrift', null, [h('h2', '', null, d.titel), h('span', '', null, d.zeit)]), d.karte ? h('button', '.tinte.in3d', { bei: s('ziel', 'in_3d'), merk: 'in_3d' }, t('seite.alle_in_3d')) : null]),
         h('section', '.rechts-spalte', null, [
-          h('div', '.kasten', null, zeilen('ziel', d.zeilen, 'gebiet')),
+          h('div', '.kasten', null, [zeilen('ziel', d.zeilen, 'gebiet'), d.hinweis ? h('p', '.zielhinweis', { role: 'status' }, [B.zeichen('warn', 20, 2), h('span', '', null, d.hinweis)]) : null]),
           B.fuss(B.gross(t(d.abenteuer ? 'seite.ziel_abenteuer_wuerfeln' : 'seite.ziel_wuerfeln'), s('ziel', 'wuerfeln'), '', 'wuerfel'),
             [B.gross(t('allgemein.zurueck'), s('ziel', 'zurueck')), B.gross(t('seite.alle_weiter'), s('ziel', 'weiter'), 'haupt')])
         ])

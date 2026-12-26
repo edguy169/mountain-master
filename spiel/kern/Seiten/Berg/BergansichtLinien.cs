@@ -101,6 +101,7 @@ public sealed partial class Bergansicht
             angaben.Add(Zeile(T("seite.route_schwerste"), Schwerste(q, l)));
             angaben.Add(Zeile(T("seite.route_naechte"), m.Tage <= 1 ? T("seite.route_naechte_keine") : Fmt.Zahl(m.Tage - 1)));
             foreach (var z in Wert(q, l)) angaben.Add(z);
+            if (_kern.Werte.Freihinweis(r.Id) is { Length: > 0 }) angaben.Add(Zeile(T("seite.frei_zeile"), T(_kern.Werte.GehtFrei(r.Id) ? "seite.frei_zeile_aussen" : "seite.frei_zeile_nein")));
             plan = _kern.Werte.TourLaeuft && !_kern.Werte.KannWechseln ? "" : T("seite.route_planen", ("route", Routenname(r.Id, r.Name)));
         }
         return new JsonObject

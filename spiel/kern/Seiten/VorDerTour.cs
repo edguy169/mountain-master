@@ -39,7 +39,8 @@ public sealed class ZielSeite : WerteSeite
         new Angabe("profil", Typ.Liste, "Umriss der Route von der Seite für Berge ohne Foto, Punkte mit x und y von 0 bis 1"),
         new Angabe("karte", Typ.Wahrheit, "ja, wenn es den Berg in 3D gibt"),
         new Angabe("abenteuer", Typ.Wahrheit, "ja, wenn ein Abenteuer ohne Klettern gewählt ist"),
-        new Angabe("relief", Typ.Objekt, SeitenHilfe.ReliefText))
+        new Angabe("relief", Typ.Objekt, SeitenHilfe.ReliefText),
+        new Angabe("hinweis", Typ.Text, "was frei klettern auf einer Route mit Pendeln heißt, sonst leer"))
     {
         MitMenue();
         Auswahl("in_3d", "See it in 3D (Antwort zeige)", _ => W.IstAbenteuer ? null : kern.Ansicht.Beginne(kern.Werte.GeplanteRoute));
@@ -50,7 +51,10 @@ public sealed class ZielSeite : WerteSeite
         Auswahl("weiter", "Next (Antwort zeige)", _ => W.KinderSeite(Seitennamen.Ziel, true) ?? Seitennamen.Team);
     }
 
-    protected override JsonObject Werte() => W.Ziel();
+    protected override JsonObject Werte() { var o = W.Ziel(); o["hinweis"] ??= ""; return o; }
+
+    /// <summary>Will man eine Route mit Pendeln frei klettern, sieht der Kern in der Karte nach, ob es außen herum geht, und schickt die Seite dann noch einmal. Der Klick selbst wartet nicht darauf.</summary>
+    public override void BeiAuswahl(string art, JsonObject daten, Bruecke bruecke) { base.BeiAuswahl(art, daten, bruecke); if (art is "zeile_aendern" or "start_fragen" or "wuerfeln" && Kern.Ablauf.Seite == Name && W.PruefeFrei()) bruecke.Senden(Name, "werte", Werte()); }
 }
 
 public sealed class GegendSeite : WerteSeite

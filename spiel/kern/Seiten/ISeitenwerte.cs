@@ -168,6 +168,10 @@ public interface ISeitenwerte
     void RouteNehmen(Planlinie linie);
     /// <summary>Ja, solange man am Berg den Weg noch ändern kann.</summary>
     bool KannUmplanen { get; }
+    /// <summary>Was „frei“ auf dieser Route mit Pendeln heißt, sonst leer (P346).</summary>
+    string Freihinweis(string route);
+    bool GehtFrei(string route);
+    bool PruefeFrei();
     /// <summary>Unten am Ausgangspunkt kann man die Route noch wechseln (P323).</summary>
     bool KannWechseln { get; }
     /// <summary>Es ist noch keine Route gewählt, man sieht sich den Berg erst an.</summary>

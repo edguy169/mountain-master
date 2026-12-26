@@ -27,6 +27,18 @@ public static class Spieltest
             Nimm(t, "Salathé"); t.Klick("zurueck"); Ist.Wahr(S(t.Werte["berg"]!["titel"]).Contains("Nose", StringComparison.Ordinal), "nach Back gilt die alte Route"); Nimm(t, "Salathé"); t.Klick("los"); Ist.Wahr(S(t.Werte["berg"]!["titel"]).Contains("Salathé", StringComparison.Ordinal), "die neue Route gilt: " + S(t.Werte["berg"]!["titel"])); Ist.Wahr(Jetzt(t).Length > 20, "und es steht da, was dran ist");
         }
     }
+    /// <summary>Frei heißt an der Nose außen herum, und auf einer Wand ohne Umgehung steht vorher da, dass es nicht frei geht (Punkt 6).</summary>
+    [Pruefung] public static void Frei_ohne_Pendel()
+    {
+        using var t = new GanzeTour(4); Stufe = "Elite"; try { StelleEin(t, Plaene["nose2"] with { Stil = "Alpine style", Jahr = 1994, Monat = 6 }); } finally { Stufe = null; }
+        t.Klick("los"); var g = t.Kern.Bergtour!.Gruppen[0]; Ist.Wahr(g.Frei, "sie klettern frei"); Ist.Wahr(!g.Auf.HatPendel, "der Weg pendelt nicht"); Ist.Wahr(S(t.Werte["berg"]!["titel"]).Contains("The Nose, free", StringComparison.Ordinal), S(t.Werte["berg"]!["titel"])); Ist.Gleich("ROUTE_EL_CAPITAN_THE_NOSE", t.Kern.Bergtour.Verlauf.Ziellinie, "es zählt als The Nose");
+    }
+    /// <summary>Steht neben dem Pendel nichts Kletterbares, geht es nicht frei. Sonst führt die Umgehung über Nachbarfelder und ohne Pendel hinüber.</summary>
+    [Pruefung] public static void Umgehung_suchen()
+    {
+        var g = MountainMaster.Tests.Welt.Probenhilfe.Gelaende(Ort.Yosemite); var nose = g.Route("ROUTE_EL_CAPITAN_THE_NOSE")!; var pendel = nose.Pendel.Select(x => x.Glied).ToArray(); var keine = Array.Empty<MountainMaster.Kern.Route>();
+        Ist.Wahr(MountainMaster.Kern.Linien.Umgehung.Suche(g, nose.Felder, pendel, keine, _ => false) is null, "ringsum glatt, dann geht es nicht"); var frei = MountainMaster.Kern.Linien.Umgehung.Suche(g, nose.Felder, pendel, keine)!; Ist.Gleich(0, MountainMaster.Kern.Linien.Umgehung.Pendel(g, frei).Length, "kein Pendel mehr"); Ist.Gleich(nose.Felder[^1], frei[^1], "oben dasselbe Ende"); Ist.Wahr(frei.Except(nose.Felder).Count() >= pendel.Length, "an jedem Pendel ein neues Stück"); Ist.Gleich(frei.Length, frei.Distinct().Count(), "kein Feld zweimal");
+    }
     private static void Nimm(GanzeTour t, string route) { int n = t.Werte["jetzt"]!.AsArray()[0]!["knoepfe"]!.AsArray().Select(S).ToList().FindIndex(x => x is "Choose a route" or "Change the route"); if (n >= 0) t.Klick("jetzt", ("nr", 0), ("knopf", n)); else { t.Klick("plan"); t.Klick("aendern", ("id", "route")); } Ist.Gleich(Seitennamen.Route, t.Seite, "die Seite mit den Routen"); var r = t.Werte["routen"]!.AsArray().First(x => S(x!["name"]).Contains(route, StringComparison.Ordinal))!; if (!r["an"]!.GetValue<bool>()) t.Klick("waehlen", ("id", S(r["id"]))); t.Klick("planen"); }
     private static void Pruefe(string plan, string stufe) { using var t = new GanzeTour(2); Streng = true; Stufe = stufe; try { StelleEin(t, Plaene[plan]); string b = Spiele(t, Plaene[plan]); if (plan != "everest") Ist.Wahr(b.Contains("Summit:", StringComparison.Ordinal), "so kommt er nicht hinauf: " + b); } finally { Streng = false; Stufe = null; } }
 
@@ -96,6 +108,7 @@ public static class Spieltest
     /// <summary>Für die Konsole.</summary>
     public static int Lauf(string plan, int ab, int zahl, TextWriter aus)
     {
+        if (plan == "umgehung") { var k = KletterHilfe.Neu(1); k.Betrete(Ort.Karte("massiv_09_yosemite")!); var g = k.Gelaende!; foreach (var r in g.Routen.Where(r => r.Pendel.Length > 0)) foreach (int jahr in new[] { 1970, 2015 }) { var f = MountainMaster.Kern.Linien.Umgehung.Suche(g, r.Felder, r.Pendel.Select(p => p.Glied).ToArray(), g.Routen.Where(x => x.Ziel == r.Ziel && !x.OhneLinie && x.Felder.Length > 1 && (x.Jahr ?? 0) <= jahr)); aus.WriteLine($"{r.Name} {jahr}: vorher {r.Felder.Length} Felder, schwerste {r.Felder.Max(x => g.Fels[x])}, Pendel {string.Join(",", r.Pendel.Select(p => p.Glied))}, frei " + (f is null ? "nein" : $"{f.Length} Felder, schwerste {f.Max(x => g.Fels[x])}, neu {string.Join(" ", f.Except(r.Felder).Select(x => $"{g.Z[x]:0}m/{g.Fels[x]}"))}")); } return 0; }
         int rot = 0; for (int i = ab; i < ab + zahl; i++) { using var t = new GanzeTour(i); try { var p = Plaene[plan]; StelleEin(t, p); aus.WriteLine($"== {plan} {i}"); aus.WriteLine("BERICHT " + Spiele(t, p, aus) + $" | {t.Klicks} Klicks"); } catch (Exception e) { rot++; aus.WriteLine("ROT " + (e is PruefungFehlt ? e.Message : e.ToString()) + "\n  Weg:" + t.Weg[Math.Max(0, t.Weg.Length - 700)..]); } aus.Flush(); }
         return rot;
     }

@@ -20,7 +20,7 @@ public sealed partial class Spielwerte
     public string? Routenname(string id) => _kern.Gelaende?.Route(id) is { NurHier: true } hier ? hier.Name : _ziele?.Gebiete.OrderBy(g => g.Karte == _z.Gebiet ? 0 : 1).SelectMany(g => g.Berge.SelectMany(b => b.Routen).Select(r => (g.Karte, r))).FirstOrDefault(x => x.r.Id == id) is { r: { } r } x ? OhneArtikel(_kern.Bergnamen.Route(x.Karte, r, Englisch)) : null;
     /// <summary>Im Satz heißt es „the South Col Route“, als Titel nur „South Col Route“.</summary>
     private static string OhneArtikel(string n) => n.StartsWith("the ", StringComparison.Ordinal) ? char.ToUpperInvariant(n[4]) + n[5..] : n;
-    private string Linienname(Planlinie p) => p.Eigene ? T("seite.feld_linie", ("hoehe", Fmt.Meter(p.Hoehenmeter))) : Routenname(p.Route) ?? p.Name;
+    private string Linienname(Planlinie p) => p.Umgeht.Length > 0 ? _z.Frei && (_t.Laeuft || _t.Bericht is not null) ? T("seite.route_frei_name", ("route", Routenname(p.Umgeht) ?? p.Name)) : Routenname(p.Umgeht) ?? p.Name : p.Eigene ? T("seite.feld_linie", ("hoehe", Fmt.Meter(p.Hoehenmeter))) : Routenname(p.Route) ?? p.Name;
     private string Zielname => OhneRoute ? T("seite.route_erst_ansehen") : _z.Linien.Gewaehlt is { } l ? Linienname(l) : Zielroute is { } r ? Routenname(r.Id)! : "";
     /// <summary>Welche Wand oder Linie geplant ist, für den Titel über Bild und Bericht.</summary>
     private string Titel => OhneRoute ? Bergname(Berg) : T("seite.spiel_berg_route", ("berg", Bergname(Berg)), ("route", Zielname));
@@ -80,7 +80,7 @@ public sealed partial class Spielwerte
 
     public JsonObject Ziel()
     {
-        Sicher(); if (Kinderplanung) return Kinderziel(); if (Eigen) return Eigenziel(); if (IstAbenteuer) return Abenteuerauswahlseite(); var g = Gebiet; var b = Berg; var berge = Berge(g); int routen = Routen(b).Count; var l = new List<JsonNode?>
+        Sicher(); VergissFreieLinie(); if (Kinderplanung) return Kinderziel(); if (Eigen) return Eigenziel(); if (IstAbenteuer) return Abenteuerauswahlseite(); var g = Gebiet; var b = Berg; var berge = Berge(g); int routen = Routen(b).Count; var l = new List<JsonNode?>
         {
             Zeile("art", "seite.ziel_art", T("seite.ziel_art_klettern"), Abenteuerziele.Length + 1), Zeile("gebiet", "seite.ziel_gebiet", Gebietsname(g), Gebiete.Count), Zeile("berg", "seite.ziel_berg", Bergname(b), berge.Count), Zeile("jahr", "seite.ziel_jahr", _z.Jahr.ToString()), Zeile("monat", "seite.ziel_monat", Fmt.Monat(_z.Monat)),
             Zeile("route", "seite.ziel_route", Zielname, routen + (_z.Linien.Gewaehlt is null ? 0 : 1) + 1), Zeile("stil", "seite.ziel_stil", T(Stile.First(s => s.Art == _z.Stil).Name)),
@@ -88,7 +88,7 @@ public sealed partial class Spielwerte
         if (MitTraegern) { l.Add(Zeile("traeger", "seite.ziel_traeger", _z.Hochtraeger.ToString())); l.Add(Zeile("flaschen", "seite.ziel_flaschen", JaNein(_z.Flaschen))); }
         if (_z.Stil != Expeditionsart.AlleinOhneSeil) l.Add(Zeile("frei", "seite.ziel_frei", JaNein(_z.Frei)));
         l.Add(Zeile("tod", "seite.ziel_tod", T(_z.EndgueltigerTod ? "seite.spiel_tod_endgueltig" : "seite.spiel_tod_frei")));
-        return new JsonObject { ["zeilen"] = Liste(l), ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_z.Monat, _z.Jahr), ["bild"] = Bilder.GetValueOrDefault(b.Id, ""), ["profil"] = Profil(Zielroute ?? Routen(b)[0]), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject() };
+        return new JsonObject { ["zeilen"] = Liste(l), ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_z.Monat, _z.Jahr), ["bild"] = Bilder.GetValueOrDefault(b.Id, ""), ["profil"] = Profil(Zielroute ?? Routen(b)[0]), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject(), ["hinweis"] = OhneRoute || _z.Linien.Gewaehlt is not null || Zielroute is not { } zr ? "" : Freihinweis(zr.Id) };
     }
     /// <summary>Alle Gegenden und Berge auf einem Blatt, nach Teilen der Welt. Wo man in diesem Jahr noch keine Route kennt, steht das Jahr dabei, ab dem es eine gibt.</summary>
     public JsonObject Gegend()

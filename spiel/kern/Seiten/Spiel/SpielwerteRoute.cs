@@ -33,6 +33,7 @@ public sealed partial class Spielwerte
     }
     private void Gilt(Planlinie linie)
     {
+        if (Planlinie is { Umgeht.Length: > 0 } frei) linie = frei;
         _t.Packt = _t.OhneRoute = _z.ErstAnsehen = false; _t.NeueLinie = null; _t.Gruende.Clear(); _t.VonHand.Clear(); NimmLinie(linie);
     }
     /// <summary>Steht schon etwas am Berg, wird umgebaut (P171): Lager, die auch auf der neuen Linie liegen, bleiben.</summary>

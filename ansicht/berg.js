@@ -133,16 +133,17 @@ const leereEbene=()=>({linien:[],ringe:[],marken:[],leute:[],frage:-1,ich:null})
  *  pixel() (Bildpunkte je Seitenpunkt), foto, schrift, schilder (Ortsnamen aus der Karte zeigen), ohneNachbarn, ohnePng, dazu die Rufe lade(n), geladen(K), tipp(feld), strich(felder), marke(nr), bewegt(), spanne(von,bis). */
 export function baueBerg(opt){
 const FOTO=!!opt.foto,BASIS=opt.basis,ruf=(n,...a)=>opt[n]&&opt[n](...a);
-const S={zustand:0,farbe:0,haken:0,blind:false,route:null,hover:-1,lade:0,bytes:0,t0:performance.now(),vorn:false,stift:false,still:false,folgt:false,pr:1,tief:0,az:0};
+const S={zustand:0,farbe:0,haken:0,blind:false,route:null,hover:-1,lade:0,holt:new Map(),hat:0,soll:0,bytes:0,t0:performance.now(),vorn:false,stift:false,still:false,folgt:false,pr:1,tief:0,az:0};
 let dirty=true,E=leereEbene(),WV={w:null,z:1,x:0,y:0,bild:null};const neu=()=>{dirty=true};
 // Im Artifact liegen Binaerdateien verlustfrei als PNG vor (ansicht/packen.py), lokal und auf GitHub im Original
 async function ausPng(u){if(S.teile===undefined)S.teile=await fetch(opt.teile||'teile.json').then(r=>r.ok?r.json():{}).catch(()=>({}));const nt=S.teile[u];
  if(nt){const p=await Promise.all([...Array(nt).keys()].map(i=>einPng(u+'.'+i))),o=new Uint8Array(p.reduce((s,b)=>s+b.byteLength,0));let q=0;for(const b of p){o.set(new Uint8Array(b),q);q+=b.byteLength}return o.buffer}return einPng(u)}
 async function einPng(u){const r=await fetch(u+'.png');if(!r.ok)throw new Error(u+' '+r.status);S.bytes+=+(r.headers.get('content-length')||0);const bm=await createImageBitmap(await r.blob(),{colorSpaceConversion:'none',premultiplyAlpha:'none'}),c=new OffscreenCanvas(bm.width,bm.height),x=c.getContext('2d',{willReadFrequently:true});x.drawImage(bm,0,0);
  const d=x.getImageData(0,0,bm.width,bm.height).data,n=bm.width*bm.height,o=new Uint8Array(n*3);for(let i=0,j=0;i<n;i++){o[j++]=d[4*i];o[j++]=d[4*i+1];o[j++]=d[4*i+2]}const l=o[0]|o[1]<<8|o[2]<<16|o[3]<<24;return o.buffer.slice(4,4+l)}
-async function hol(u,art){S.lade++;lade();try{if(art!=='json'){if(S.png)return await ausPng(u);const r=await fetch(u).catch(()=>null);if(!r||!r.ok){if(opt.ohnePng)throw new Error(u+' '+(r&&r.status));const b=await ausPng(u);S.png=true;return b}S.bytes+=+(r.headers.get('content-length')||0);return art==='gz'?await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer():await r.arrayBuffer()}
- const r=await fetch(u);if(!r.ok)throw new Error(u+' '+r.status);S.bytes+=+(r.headers.get('content-length')||0);return await r.json()}finally{S.lade--;lade()}}
-function lade(){ruf('lade',S.lade);if(!S.lade)neu()}
+async function hol(u,art){S.lade++;S.holt.set(u,(S.holt.get(u)||0)+1);lade();try{if(art!=='json'){if(S.png)return await ausPng(u);const r=await fetch(u).catch(()=>null);if(!r||!r.ok){if(opt.ohnePng)throw new Error(u+' '+(r&&r.status));const b=await ausPng(u);S.png=true;return b}S.bytes+=+(r.headers.get('content-length')||0);return art==='gz'?await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer():await r.arrayBuffer()}
+ const r=await fetch(u).catch(()=>null);if(!r||!r.ok)throw new Error(u+' '+(r&&r.status));S.bytes+=+(r.headers.get('content-length')||0);return await r.json()}finally{S.lade--;const m=S.holt.get(u)-1;if(m)S.holt.set(u,m);else S.holt.delete(u);S.hat++;lade()}}
+// Wie viel vom ersten Laden schon da ist, 0 bis 1. Wie viele Dateien es werden, steht in massiv.json
+function lade(){ruf('lade',S.lade);if(S.soll)ruf('anteil',Math.min(1,S.hat/S.soll));if(!S.lade)neu()}
 const pal=()=>S.blind?PALB:PAL;
 function wert(i){const F=S.F;let w=Math.max(F.fels[i],F.eis[i]);if(S.haken&&F.fels[i]>=6&&F.haken[i])w=Math.max(Math.min(F.fels[i],HW[F.haken[i]]),F.eis[i]);return w}
 function gefahr(i){const F=S.F;return Math.max(F.gefahr_law[i],F.gefahr_stein[i],F.gefahr_serac[i])}
@@ -166,7 +167,7 @@ himmel.frustumCulled=false;himmel.renderOrder=1e9;szene.add(himmel);
 const welt=new THREE.Group();szene.add(welt);let kacheln=new Map(),wandnetze=[];
 async function ladeMassiv(e){
  for(const k of kacheln.values())k.weg();kacheln=new Map();kq.clear();for(const t of S.bildCache.values())t.then(b=>b.dispose()).catch(()=>{});S.bildCache=new Map();while(welt.children.length)welt.remove(welt.children[0]);wandnetze=[];S.paint=[];S.route=null;S.hover=-1;S.W=null;WV.w=null;S.vorn=false;E=leereEbene();
- const O=(e.basis||BASIS)+e.ordner+'/';S.O=O;const K=S.K=await hol(O+'massiv.json','json');const fjp=hol(O+'felder.json','json'),[fj,fb,nb,ro,or]=await Promise.all([fjp,fjp.then(fj=>fj.datei?hol(O+fj.datei,'gz').then(b=>felderAus(b,fj)):hol(O+'felder.bin')),opt.ohneNachbarn?null:hol(O+'nachbarn.json','json').then(nj=>nj.datei?hol(O+nj.datei,'gz').then(nachbarnAus):hol(O+'nachbarn.bin')),hol(O+'routen.json','json'),hol(O+'orte.json','json')]);
+ const O=(e.basis||BASIS)+e.ordner+'/';S.O=O;S.hat=0;S.soll=0;const K=S.K=await hol(O+'massiv.json','json');{const v=K.pyramide.vorhanden,st=K.pyramide.stufen[Math.min(1,K.pyramide.stufen.length-1)].stufe;S.soll=5+v[st].length+(st>0?v[st-1].length:0)+(K.wandnetze_dateien?0:((K.wandnetze||[]).length?1:0)+(K.ansichten_datei?1:0))}lade();const rop=hol(O+'routen.json','json');rop.then(r=>ruf('routen',r)).catch(()=>{});const fjp=hol(O+'felder.json','json'),[fj,fb,nb,ro,or]=await Promise.all([fjp,fjp.then(fj=>fj.datei?hol(O+fj.datei,'gz').then(b=>felderAus(b,fj)):hol(O+'felder.bin')),opt.ohneNachbarn?null:hol(O+'nachbarn.json','json').then(nj=>nj.datei?hol(O+nj.datei,'gz').then(nachbarnAus):hol(O+'nachbarn.bin')),rop,hol(O+'orte.json','json')]);
  S.fj=fj;S.n=fj.n;S.F=spalten(fj,fb);S.routen=ro.map(r=>{if(!r.folgt)return r;const z=ro.find(q=>q.id===r.folgt);return z?{...z,id:r.id,name:r.name,offen:r.offen,quellen:r.quellen,folgt:r.folgt}:r}).filter(r=>r.felder.length||!r.folgt);S.orte=or;
  if(nb)nachbarliste(nb);
  U.uGr.value.set(K.groesse[0],K.groesse[1]);if(K.felsfarbe)U.uFels.value.set(...K.felsfarbe);U.uRes.value=K.raster.res;U.uMaskeGr.value.set(K.raster.nx,K.raster.ny);
