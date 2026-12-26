@@ -197,6 +197,4 @@ Mancher steht in mehreren Zeilen.
 
 ### Prüfungen
 
-Sechs neue, dazu die 23 alten, alle grün. Auch grün sind Reisen, Geld, Gerüst, Texte und Welt mit Laden, zwei Wochen dauern 1,4 Sekunden. Die Prüfung über 50 Jahre läuft gerade noch. Kein Gesamtlauf.
-
-Rot sind zwei Prüfungen der Kartendaten. In Yosemite gibt es seit heute eine Route mehr (125 statt 124), die Prüfungen erwarten noch die alte Zahl. Das gehört zum Kartenchat.
+Sechs neue, dazu die 23 alten, alle grün. Auch grün sind Reisen, Geld, Gerüst, Texte und Welt mit Laden, zwei Wochen dauern 1,4 Sekunden. Die Prüfung über 50 Jahre ist wieder grün, sie dauert 12,5 Minuten, erlaubt sind 20. Kein Gesamtlauf.
