@@ -110,7 +110,9 @@ public sealed class Berggruppe
     internal DateTime Gut;                       // so rechnen sie, wenn sie mit gutem Wetter planen
     internal readonly Dictionary<(Weg, int), bool> Schlafplatz = new();
     /// <summary>Plätze auf Wegen, die sie nur einmal überlegt und nicht genommen haben, vergessen sie. Sonst weiß die Gruppe nach dem Laden etwas anderes als ohne Laden.</summary>
-    internal void VergissPlaetze() { foreach (var x in Schlafplatz.Keys.Where(x => !ReferenceEquals(x.Item1, Auf) && !ReferenceEquals(x.Item1, Ab) && !ReferenceEquals(x.Item1, _planZurueck?.Weg)).ToArray()) Schlafplatz.Remove(x); }
+    /// <summary>Was eine Nacht vor einer Stelle jedem bringt, nur für die laufende Beratung.</summary>
+    internal readonly Dictionary<(Weg, int), double[]> NachtAn = new();
+    internal void VergissPlaetze() { NachtAn.Clear(); foreach (var x in Schlafplatz.Keys.Where(x => !ReferenceEquals(x.Item1, Auf) && !ReferenceEquals(x.Item1, Ab) && !ReferenceEquals(x.Item1, _planZurueck?.Weg)).ToArray()) Schlafplatz.Remove(x); }
     internal (Weg, int) GewartetAn;              // vor dieser Stelle standen sie schon Schlange
     internal bool Kletterten, Gebaut;
     /// <summary>Haken, die sie bisher stecken ließen.</summary>

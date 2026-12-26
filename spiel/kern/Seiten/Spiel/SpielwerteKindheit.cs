@@ -198,7 +198,7 @@ public sealed partial class Spielwerte
         return new JsonObject
         {
             ["karte"] = true, ["umplanen"] = false, ["spielweise"] = 0, ["notfall"] = s.Notfall, ["titel"] = Kindertext(l.Text(s.Id)), ["text"] = string.Join(' ', text), ["zitate"] = s.Wer.Length > 0 && _kern.Texte.Gibt(sagt) ? Liste(new JsonNode?[] { new JsonObject { ["text"] = T("seite.spiel_zitat", ("text", Kindertext(sagt))), ["gesicht"] = Gesicht(l.Wer(s.Wer)) } }) : new JsonArray(),
-            ["wahl"] = Liste(l.Knoepfe.Select((x, i) => (JsonNode?)new JsonObject { ["nr"] = i, ["name"] = Kindertext(l.Text(s.Id + "_" + x.Id)), ["zeit"] = "", ["meinung"] = "", ["art"] = "", ["geht"] = !l.Wartet })), ["leute"] = Liste(g.Leute.Select(m => Mensch(m.Wer, m.Koerper))), ["essen"] = "",
+            ["wahl"] = Liste(l.Knoepfe.Select((x, i) => (JsonNode?)new JsonObject { ["nr"] = i, ["name"] = Kindertext(l.Text(s.Id + "_" + x.Id)), ["zeit"] = "", ["meinung"] = "", ["art"] = "", ["geht"] = !l.Wartet })), ["leute"] = Liste(g.Leute.Select(m => Mensch(m.Wer, m.Koerper))), ["bis_ziel"] = "", ["essen"] = "",
             ["heute"] = Liste(l.Erlebt.Where(e => e.Wann.Date == g.Jetzt.Date && _kern.Texte.Gibt(l.Text(e.Id))).Select(e => (JsonNode?)new JsonObject { ["uhr"] = Fmt.Uhr(e.Wann.Hour), ["text"] = Kindertext(l.Text(e.Id)) })), ["leiste"] = Leiste(Seitennamen.AmBerg),
         };
     }

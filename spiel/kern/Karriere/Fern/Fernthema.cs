@@ -77,7 +77,7 @@ public sealed partial class Fernthema : FernPlatzhalter
         foreach (var x in neue) if (x.Expedition) Beginne(x);
         // Was die Rechnung von der Welt wissen muss, wird vorher gefragt, danach fragt sie nichts mehr. Dann rechnet jede Karte für sich
         var arbeit = neue.Where(x => !x.Expedition).GroupBy(x => x.Karte).Select(g => (Gegend: Gegend(g.Key), Laeufe: g.Select(x => (Fahrt: x, Lauf: Lauf(x))).ToArray())).OrderByDescending(a => a.Laeufe.Length).ToArray();
-        void Karte((Ferngegend Gegend, (Fernfahrt Fahrt, Fernlauf Lauf)[] Laeufe) a) { var k = a.Gegend.Kern(K, _regal); a.Gegend.HoleSeileNach(k, K.Heute); foreach (var (x, l) in a.Laeufe) x.Aus = l.Auf(k).Tour(); }
+        void Karte((Ferngegend Gegend, (Fernfahrt Fahrt, Fernlauf Lauf)[] Laeufe) a) { a.Gegend.HoleSeileNach(K, _regal); var k = a.Gegend.Kern(K, _regal); foreach (var (x, l) in a.Laeufe) x.Aus = l.Auf(k).Tour(); }
         // Die allererste rechnet allein, sie baut die Regeln auf, die danach alle benutzen
         int ab = 0; if (!_warm && arbeit.Length > 0) { Karte(arbeit[0]); _warm = true; ab = 1; } if (arbeit.Length - ab == 1) Karte(arbeit[ab]); else if (arbeit.Length > ab) Parallel.ForEach(arbeit.Skip(ab), Karte);
         foreach (var x in neue) MerkeNaechstes(x); Raeume();
@@ -85,7 +85,7 @@ public sealed partial class Fernthema : FernPlatzhalter
     /// <summary>Eine Expedition dauert Wochen und ist teurer. Sie rechnet auf ihrem eigenen Blatt nebenher und muss erst fertig sein, wenn sie im Basislager ankommt.</summary>
     private void Beginne(Fernfahrt x)
     {
-        var g = Gegend(x.Karte); var k = g.Eigener(K, _regal); g.HoleSeileNach(k, K.Heute, true); var lauf = Lauf(x, true).Auf(k); double gehtage = x.Ab.DayNumber - K.Heute.DayNumber; x.Rechnet = Task.Run(() => lauf.Expedition(gehtage) ?? lauf.Tour()!);
+        var g = Gegend(x.Karte); g.HoleSeileNach(K, _regal); var k = g.Eigener(K, _regal); var lauf = Lauf(x, true).Auf(k); double gehtage = x.Ab.DayNumber - K.Heute.DayNumber; x.Rechnet = Task.Run(() => lauf.Expedition(gehtage) ?? lauf.Tour()!);
     }
     private bool _warm;
     /// <summary>Beste Zeiten in Hundertstelstunden, je Nummer der Route.</summary>

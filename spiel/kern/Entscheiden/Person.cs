@@ -60,6 +60,10 @@ public sealed record Moeglichkeit(Was Art)
     /// <summary>So viele Nächte stecken in den <see cref="Stunden"/>, und so lange dauern sie zusammen. Die Seiten nennen sie einzeln (Z1).</summary>
     public int Naechte { get; init; }
     public double Nachtstunden { get; init; }
+    /// <summary>So lange dauert der Schritt selbst, den sie jetzt täten, etwa bis zum nächsten Platz, bis zum Morgen oder das Hinüberpendeln. Umkehren zählt ganz bis unten.</summary>
+    public double Schritt { get; init; }
+    /// <summary>Das Essen reicht nicht für die Zeit bis zum Ziel. Nur ein Hinweis, die Gefahr rechnet mit <see cref="VorratKnapp"/>.</summary>
+    public bool EssenFehlt { get; init; }
     /// <summary>Chance, dass es ihn auf dem nächsten Stück schwer erwischt oder tötet.</summary>
     public double Chance { get; init; }
     /// <summary>Können minus Schwere an der schwersten Stelle davon, null wenn nichts schwer ist.</summary>

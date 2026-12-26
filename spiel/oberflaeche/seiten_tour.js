@@ -204,6 +204,7 @@
             h('h1', '', null, d.titel),
             h('p', '', null, d.text),
             d.zitate.map(function (z) { return h('div', '.zitat', null, [B.gesicht(z.gesicht, '.rundbild.g42'), h('p', '.hand', null, z.text)]); }),
+            d.bis_ziel ? h('p', '.bisziel', null, d.bis_ziel) : null,
             h('div', '.antworten', null, d.wahl.map(function (w) {
               return h('button', '.moeglich', { bei: s(b, 'wahl', { nr: w.nr }), aus: !w.geht, merk: 'wahl' + w.nr }, [
                 h('span', '.was', null, w.name),

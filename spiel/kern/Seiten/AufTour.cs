@@ -119,8 +119,9 @@ public sealed class BergSeite : TourSeite
         new Angabe("titel", Typ.Text, "Überschrift der Szene"),
         new Angabe("text", Typ.Text, "höchstens vier Sätze"),
         new Angabe("zitate", Typ.Liste, "was die anderen sagen, je text und gesicht"),
-        new Angabe("wahl", Typ.Liste, "Möglichkeiten, je nr, name, zeit (oder der Grund, warum es nicht geht), meinung (was der eigene Kletterer davon hält), art (achtung, wenn er abrät) und geht"),
+        new Angabe("wahl", Typ.Liste, "Möglichkeiten, je nr, name, zeit (wie lange dieser Schritt dauert, oder der Grund, warum es nicht geht), meinung (was der eigene Kletterer davon hält), art (achtung, wenn er abrät) und geht"),
         new Angabe("leute", Typ.Liste, "die Seilschaft, je name, text, art und gesicht"),
+        new Angabe("bis_ziel", Typ.Text, "wie lange es bis oben oder unten noch dauert, steht einmal über den Möglichkeiten, leer ohne Auswahl"),
         new Angabe("essen", Typ.Text, "wie lange das Essen reicht"),
         new Angabe("heute", Typ.Liste, "die letzten drei Dinge, je uhr und text"))
     {

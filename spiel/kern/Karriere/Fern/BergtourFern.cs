@@ -29,11 +29,11 @@ public sealed partial class Bergtour
             var ms = new Moeglichkeit[b.Je.Count]; for (int w = 0; w < ms.Length; w++) ms[w] = b.Je[w][i]; var will = E.Will(b.Personen[i], ms, b.Grenzen[i], b.Personen, b.G.Abwaerts); if (will.Art != Wunschart.Gern || wahl >= 0 && will.Nr != wahl) return false; wahl = will.Nr;
             if (!b.G.Abwaerts && E.Verboten(b.Personen[i], ms[wahl])) return false;
         }
-        if (bleiben && Naechte(b.G, b.Leute, energie, b.Braucht!) is > 0 and var ohne)
+        if (bleiben && BisZumZiel(b.G, b.Leute, energie, b.Braucht!, b.BisZiel, b.G.Weg, b.G.Stelle, b.G.Plan).Dazu is > 0 and var ohne)
         {
-            var g = b.G; var kraft = new double[n]; var braucht = Array.ConvertAll(b.Braucht!, x => x * Ausgeruht); double Danach(Func<int, double> dazu) { for (int i = 0; i < n; i++) kraft[i] = Math.Min(b.Leute[i].Koerper.Obergrenze, energie[i] + dazu(i)); return Naechte(g, b.Leute, kraft, braucht); }
-            var hell = V.Hell(g.Jetzt.Hour >= 12 ? g.Jetzt.AddDays(1) : g.Jetzt).Von; if (hell <= g.Jetzt) hell = V.Hell(g.Jetzt.AddDays(1)).Von; double h = Math.Max(1, (hell - g.Jetzt).TotalHours); if (h + Danach(i => NachtBringt(g, b.Leute, i) * Math.Min(1, h / 8)) > ohne) b.OhneBiwak = true;
-            var u = Um(g.Feld, g.Jetzt); if (1 + Danach(i => _k.PauseBringt(b.Leute[i].Koerper, 1, u, b.Leute[i].Koerper.Flasche)) > ohne) b.OhnePause = true; if (!b.OhneBiwak || !b.OhnePause) return false;
+            var g = b.G; var kraft = new double[n]; var braucht = Array.ConvertAll(b.Braucht!, x => x * Ausgeruht); double Danach(double nach, Func<int, double> dazu) { for (int i = 0; i < n; i++) kraft[i] = Math.Min(b.Leute[i].Koerper.Obergrenze, energie[i] + dazu(i)); return BisZumZiel(g, b.Leute, kraft, braucht, b.BisZiel, g.Weg, g.Stelle, g.Plan, nach).Dazu; }
+            var hell = V.Hell(g.Jetzt.Hour >= 12 ? g.Jetzt.AddDays(1) : g.Jetzt).Von; if (hell <= g.Jetzt) hell = V.Hell(g.Jetzt.AddDays(1)).Von; double h = Math.Max(1, (hell - g.Jetzt).TotalHours); if (h + Danach(h, i => NachtBringt(g, b.Leute, i) * Math.Min(1, h / 8)) > ohne) b.OhneBiwak = true;
+            var u = Um(g.Feld, g.Jetzt); if (1 + Danach(1, i => _k.PauseBringt(b.Leute[i].Koerper, 1, u, b.Leute[i].Koerper.Flasche)) > ohne) b.OhnePause = true; if (!b.OhneBiwak || !b.OhnePause) return false;
         }
         b.Klar = wahl; return true;
     }

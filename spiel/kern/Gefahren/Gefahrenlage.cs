@@ -160,9 +160,12 @@ public sealed class Gefahrenlage
     /// <param name="kletterer">Nummern aller, die dort sind.</param>
     public void Einschlaege(int f, DateOnly tag, double uhr, double stunden, IReadOnlyList<int> kletterer, List<(double Nach, Einschlag Was, int Wen)> ziel)
     {
-        double bis = uhr + stunden, beginn = Kletternde.Zeit(tag, uhr);
+        double bis = uhr + stunden, beginn = Kletternde.Zeit(tag, uhr); Span<double> grenze = stackalloc double[6]; if (!Hoechstens(f, grenze)) { ziel.Sort(Reihenfolge); return; }
+        long wurfNr = (long)_g.WurfNr(f) * 8; int ersterTag = Wetter.TagNr(tag);
         for (double voll = Math.Floor(uhr); voll < bis; voll++)
         {
+            // Fast jede Stunde ist der Wurf so hoch, dass selbst beim schlimmsten Schnee und Wetter nichts käme. Dann braucht es keinen Blick auf Schnee und Wetter
+            if (!KoennteTreffen(grenze, wurfNr, ersterTag * 24L + (long)voll, kletterer)) continue;
             var e = Echt(f, tag, Math.Max(uhr, voll), Array.Empty<int>(), beginn, false);
             if (e.JeStunde <= 0) continue;
             var (d, h) = Verhaeltnisse.Zeit(tag, voll);
@@ -181,7 +184,27 @@ public sealed class Gefahrenlage
                 }
             }
         }
-        ziel.Sort((a, b) => a.Nach != b.Nach ? a.Nach.CompareTo(b.Nach) : a.Was.CompareTo(b.Was));
+        ziel.Sort(Reihenfolge);
+    }
+    private static readonly Comparison<(double Nach, Einschlag Was, int Wen)> Reihenfolge = (a, b) => a.Nach != b.Nach ? a.Nach.CompareTo(b.Nach) : a.Was.CompareTo(b.Was);
+
+    /// <summary>Was an diesem Feld bei jedem Schnee und Wetter höchstens je Stunde droht, je Art. Nein, wenn dort nie etwas herunterkommt. Steine mit denen, die jemand von oben lostritt.</summary>
+    private bool Hoechstens(int f, Span<double> g)
+    {
+        double lawine = 0; if (_g.LawinenRichtung[f] != 0) for (int l = 0; l < _g.Lawinen.Length; l++) lawine += (double)_g.Lawinen[l][f] * R.VonSelbst((Lawinenstufe)l);      // die Summe aller Stufen, mehr als jede einzelne
+        (g[0], g[1], g[2], g[3], g[4], g[5]) = (lawine / 24, _g.Serac[f] * R.SeracKarte / 24, Math.Min(1, _g.Stein[f] * R.SteinKarte * Math.Max(1, Math.Max(R.SteinGefroren, R.SteinNachmittag)) * R.ObenMal), (double)_g.WechteMittel[f] / 24, (double)_g.WechteGross[f] / 24, _g.Grat[f] != 0 || _gipfel[f] ? _s.R.BlitzJeStunde : 0);
+        double alles = 0; for (int i = 0; i < 6; i++) alles += g[i] *= 1 + 1e-9; return alles > 0;
+    }
+    /// <summary>Mehr als das droht hier je Stunde bei keinem Schnee und keinem Wetter.</summary>
+    public double Hoechstens(int f, Einschlag was) { Span<double> g = stackalloc double[6]; Hoechstens(f, g); return g[(int)was]; }
+    private bool KoennteTreffen(ReadOnlySpan<double> grenze, long wurfNr, long stunde, IReadOnlyList<int> kletterer)
+    {
+        for (int was = 0; was < 6; was++)
+        {
+            if (grenze[was] <= 0) continue; long stelle = ((wurfNr + was) << 20) + stunde; if (was != (int)Einschlag.Stein) { if (_wurf[stelle] < grenze[was]) return true; continue; }
+            for (int i = 0; i < kletterer.Count; i++) if (new FesterWurfZu(_wurf, kletterer[i])[stelle] < grenze[was]) return true;
+        }
+        return false;
     }
 
     /// <summary>

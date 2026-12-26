@@ -236,7 +236,7 @@ public sealed partial class Szenenfolge
         var vorher = nimmt.Where(s => s.Kennung.Length > 0 && Davor(s)).OrderBy(s => s.Zeit).ThenBy(s => folge.IndexOf(s)).ToArray(); var jetzt = nimmt.Where(s => !vorher.Contains(s)).OrderBy(s => _r.IstSzene(s.Kennung) ? 0 : 1).ThenBy(s => s.Zeit).ThenBy(s => folge.IndexOf(s)).ToArray(); if (jetzt.Length == 0 && gesagt.Count == 0) (vorher, jetzt) = (vorher[..^1], vorher[^1..]);
         foreach (var s in vorher.Concat(jetzt).Concat(gesagt)) Erzaehler.Gelesen(s); _wartet.Clear(); var o = _k.Gelaende!.OrteAmFeld(hier).Where(x => g.WarOben || _k.Gelaende.Orte[x].Art != "gipfel").OrderBy(x => nimmt.Any(s => s.Ort == x) ? 0 : 1).ToArray();
         var ganzOben = nimmt.FirstOrDefault(s => s.Kennung is "berg.gipfel" or "berg.route_zu_ende");       // von dort geht es gleich auf einem anderen Weg hinunter
-        return new Szene { Nr = Tagebuch.Count, Tag = tag, Uhr = uhr, Feld = ganzOben?.Ort is < 0 and { } z ? -1 - z : hier, Ort = ganzOben?.Ort ?? (o.Length > 0 ? o[0] : nimmt.FirstOrDefault(s => s.Kennung is "berg.platz_erreicht" or "berg.markante_stelle" && s.Feld == hier && s.Ort is >= 0)?.Ort ?? -1 - hier), Ergebnis = vorher, Jetzt = jetzt, Gesagt = gesagt, Notfall = not is not null || vorher.Concat(jetzt).Any(s => _r.IstNotfall(s.Kennung)), Uebersprungen = uebersprungen, Wahlen = not is not null ? Knoepfe(not) : team is not null ? Knoepfe(team) : f is null ? Array.Empty<Szenenwahl>() : Knoepfe(g, f) };
+        return new Szene { Nr = Tagebuch.Count, Tag = tag, Uhr = uhr, Feld = ganzOben?.Ort is < 0 and { } z ? -1 - z : hier, Ort = ganzOben?.Ort ?? (o.Length > 0 ? o[0] : nimmt.FirstOrDefault(s => s.Kennung is "berg.platz_erreicht" or "berg.markante_stelle" && s.Feld == hier && s.Ort is >= 0)?.Ort ?? -1 - hier), Ergebnis = vorher, Jetzt = jetzt, Gesagt = gesagt, Notfall = not is not null || vorher.Concat(jetzt).Any(s => _r.IstNotfall(s.Kennung)), Uebersprungen = uebersprungen, BisZiel = not is null && team is null && f is not null ? BisZiel(g, f) : null, Wahlen = not is not null ? Knoepfe(not) : team is not null ? Knoepfe(team) : f is null ? Array.Empty<Szenenwahl>() : Knoepfe(g, f) };
     }
     /// <summary>Stehen sie noch an dem Ort, von dem der Satz redet? Ein Absatz in der Wand liegt oft ein Stück neben dem Ende der Seillänge. Hat dieses Ende selbst einen Namen, sind sie dort und nicht mehr am Absatz.</summary>
     private bool AmOrt(int ort, int satz, int feld)
@@ -289,16 +289,29 @@ public sealed partial class Szenenfolge
         return h < 1 ? TextRef.Von(hinauf ? "szene.dauer_kurz_hinauf" : "szene.dauer_kurz_hinunter") : h == 1 ? TextRef.Von(hinauf ? "szene.dauer_eine_hinauf" : "szene.dauer_eine_hinunter") : TextRef.Von(hinauf ? "szene.dauer_hinauf" : "szene.dauer_hinunter", ("zahl", h));
     }
 
+    /// <summary>Wie lange es noch bis zum Ziel dauert, wenn sie jetzt weitergehen (EICHEN-D, Punkt 9). Gehen sie ohnehin nicht weiter, gilt die schnellste Möglichkeit, die zum Ziel führt.</summary>
+    private static TextRef? BisZiel(Berggruppe g, Spielerfrage f)
+    {
+        var hin = f.Moeglich.Where(m => m.ZumZiel && !m.Allein).ToArray(); if (hin.Length == 0) return null; var gleich = hin.Where(m => m.Art is not (Was.Biwak or Was.Pause or Was.Warten or Was.Bleiben)).ToArray(); var m = (gleich.Length > 0 ? gleich : hin).MinBy(m => m.Stunden)!;
+        return Dauer(m.Stunden, !g.Abwaerts, g.Art == Gruppenart.Expedition && g.Auftrag && !g.Gipfeltag, m.Naechte, m.Nachtstunden);
+    }
+    /// <summary>Wie lange ein einzelner Schritt dauert, unter einer Stunde auf fünf Minuten genau.</summary>
+    private static TextRef? Schrittdauer(double stunden)
+    {
+        if (stunden <= 0) return null; int min = Math.Max(5, (int)Math.Round(stunden * 12, MidpointRounding.AwayFromZero) * 5), h = (int)Math.Round(stunden, MidpointRounding.AwayFromZero);
+        return min < 55 ? TextRef.Von("szene.schritt_minuten", ("zahl", min)) : stunden < 1.25 ? TextRef.Von("szene.schritt_stunde") : stunden < 1.75 ? TextRef.Von("szene.schritt_anderthalb") : TextRef.Von("szene.schritt_stunden", ("zahl", h));
+    }
+
     /// <summary>Angeboten wird, was in dieser Lage geht, mit geschätzter Dauer. Zweimal dasselbe gibt es nicht.</summary>
     private IReadOnlyList<Szenenwahl> Knoepfe(Berggruppe g, Spielerfrage f)
     {
         var l = new List<Szenenwahl>(); var ich = f.Wer.Jetzt(g.Jetzt);
         for (int i = 0; i < f.Moeglich.Count; i++)
         {
-            var m = f.Moeglich[i]; string was = m.Art == Was.Weiter && g.Naechste.Pendel is { Zurueck: false } ? "szene.wahl_pendeln" : Entscheidungstexte.Schluessel(m.Art); bool hinauf = m.ZumZiel && !g.Abwaerts;
-            var dauer = Dauer(m.Stunden, hinauf, g.Art == Gruppenart.Expedition && g.Auftrag && !g.Gipfeltag, m.Naechte, m.Nachtstunden);
+            var m = f.Moeglich[i]; string was = m.Art == Was.Weiter && g.Naechste.Pendel is { Zurueck: false } ? "szene.wahl_pendeln" : Entscheidungstexte.Schluessel(m.Art);
+            var dauer = m.Art == Was.Umkehren ? Dauer(m.Schritt, false) : Schrittdauer(m.Schritt);
             int doppelt = l.FindIndex(x => x.Art == m.Art && x.Dauer?.Schluessel == dauer?.Schluessel && (dauer is null || dauer.Werte.All(w => x.Dauer!.Werte.GetValueOrDefault(w.Key) == w.Value))); if (doppelt >= 0) { if (i == f.Rat.Nr) l[doppelt] = l[doppelt] with { Nr = i, Rat = true }; continue; }
-            l.Add(new Szenenwahl(i, m.Art, was, dauer, Entscheidungstexte.Meinung(_t.E, ich, m, f.Gefahr[i], f.Grenze), i == f.Rat.Nr));
+            l.Add(new Szenenwahl(i, m.Art, was, dauer, Entscheidungstexte.Meinung(_t.E, ich, m, f.Gefahr[i], f.Grenze), i == f.Rat.Nr, EssenFehlt: m.EssenFehlt && m.ZumZiel));
         }
         if (!g.Abwaerts && g.Naechste.Klettern && f.Moeglich[f.Rat.Nr].Summe is < 3 && l.All(x => x.Art != Was.Haken) && Ausstattung.Beste(g.Lebende.Select(x => x.Geher).ToArray(), Teil.Trittleitern) is null) l.Add(new Szenenwahl(-1, Was.Haken, Entscheidungstexte.Schluessel(Was.Haken), null, null, false, "szene.grund_keine_trittleitern"));
         return l;
