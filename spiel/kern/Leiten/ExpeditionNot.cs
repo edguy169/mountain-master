@@ -101,7 +101,7 @@ public sealed partial class Expedition
             var sichert = sturm ? WerSichert(l, hier) : null; var (alt, neu) = Berg.Nacht(l.Feld, Heute, hier.Select(x => x.M.Koerper).ToArray(), flach, !sturm || sichert is not null); if (neu is not { } n || alt is not { } a) continue;
             if (n.Angeschlagen > a.Angeschlagen) Melde("berg.zelt_beschaedigt", 3, i); if (n.Kaputt > a.Kaputt) { Melde("berg.zelt_kaputt", 3, i, werte: new[] { Ort(i) }); GibtNach(l, hier, a.Brauchbar, n.Kaputt - a.Kaputt); l.MaterialKg = Math.Max(0, l.MaterialKg - 2 * P.Lager.Regeln.SchlafplatzKg * (n.Kaputt - a.Kaputt)); }
             else if (sichert is not null && Berg.Wetter(Heute.AddDays(-1)) != Phase.Sturm && n.Angeschlagen == a.Angeschlagen) Melde("berg.zelt_gesichert", 22, i, new[] { sichert.Nummer });
-            if (n.Brauchbar == 0 && a.Brauchbar > 0) { l.Steht = false; _zerstoert.Add(i); Melde("berg.lager_weg", 4, i, werte: new[] { Ort(i) }); Raeume(i); }
+            if (n.Brauchbar == 0 && a.Brauchbar > 0) { l.Steht = false; _zerstoert.Add(i); Melde("berg.lager_weg", 4, i, werte: new[] { Ort(i) }); OhneLagerHinunter(i, hier); Raeume(i); }
             else if (n.Angeschlagen > 0 && hier.Where(x => x.Heute is Tagwerk.Ruhen or Tagwerk.Frei).MaxBy(x => x.M.Koerper.Koennen(Faehigkeit.Ueberleben)) is { } fl && P.Lager.Regeln.KannFlicken(fl.M.Koerper.Koennen(Faehigkeit.Ueberleben))) Berg.FlickeZelt(l.Feld, fl.M.Koerper.Koennen(Faehigkeit.Ueberleben));
         }
     }
