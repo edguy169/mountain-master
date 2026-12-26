@@ -8,7 +8,7 @@
  "rettung": {
   "_": "P151. Hubschrauberhöhe steht in werte_nach_jahr.json, die Stufen in rettung_regionen.json",
   "bergrettung_stunden": [1, 3], "selten_tage": [1, 3], "trupp_leute": 6, "trupp_punkte": [40, 50], "leiter_punkte": [50, 65],
-  "bergrettung_am_seil_ab": 1970, "einsatz_m": 10000,
+  "bergrettung_am_seil_ab": 1970, "telefon_ab": 1998, "einsatz_m": 10000,
   "jahre": [1963, 1970, 1980, 1990, 2000, 2010, 2020], "flug_m": [1000, 950, 850, 750, 650, 600, 550]
  },
  "beziehung": {"_": "P130, Vertrauen und Sympathie dessen, um den es ging", "gerettet": [28, 27], "zurueckgelassen": [-20, -24]},

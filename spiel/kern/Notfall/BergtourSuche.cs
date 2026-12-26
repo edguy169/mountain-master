@@ -28,7 +28,7 @@ public sealed partial class Bergtour
         {
             if (!r.Vermisst || g.Not?.Gemeldet is not null || g.Jetzt < g.Beginn.AddHours(12)) return; var ab = g.VermisstStand.Gruppen == Gruppen.Count && Fern is not null ? g.VermisstStand.Ab : VermisstAb(g); if (g.Jetzt < ab) { g.VermisstStand = (Gruppen.Count, ab); return; } if (Fern is not null) { ab = VermisstAb(g); g.VermisstStand = default; if (g.Jetzt < ab) return; }
             // Mit Funk melden sie sich, solange jemand reden kann. Dann sucht sie keiner
-            if (Funkt(g) && HoertWer(g) && g.Lebende.Any(l => l.Koerper.EntscheidetMit)) return; double kommt = r.Dienst.Stufe switch { Rettungsstufe.Selten => 24, Rettungsstufe.Niemand => 0, _ => 2 };
+            if ((Funkt(g) && HoertWer(g) || KannAnrufen(g)) && g.Lebende.Any(l => l.Koerper.EntscheidetMit)) return; double kommt = r.Dienst.Stufe switch { Rettungsstufe.Selten => 24, Rettungsstufe.Niemand => 0, _ => 2 };
             g.Suche = new Suche { Vermisst = ab, Naechste = ab.AddHours(kommt) }; MeldeDraussen(g, "berg.vermisst", new[] { g.Lebende.First().Nummer }, ab);
         }
         if (g.Suche.Aufgegeben is { } seit && g.Stelle >= g.Weg.Stellen.Count) { g.GlaubtenSeit = seit; g.Suche = null; return; }

@@ -356,6 +356,7 @@ public static class Bergereignisse
         new("berg.fremder_in_not", Ereignisgruppe.Not, false, Keine, Keine, "Jemand aus einer anderen Gruppe braucht Hilfe"),
         new("berg.wird_begleitet", Ereignisgruppe.Not, false, new[] { "wer", "wen" }, Keine, "wer bringt wen hinunter"),
         new("berg.wird_getragen", Ereignisgruppe.Not, false, new[] { "wen" }, Keine, "Sie tragen ihn"),
+        new("berg.ruft_an", Ereignisgruppe.Not, false, new[] { "wer" }, Keine, "Sie rufen die Bergrettung an, mit dem Telefon oder von einer Hütte"),
         new("berg.hilfe_gerufen", Ereignisgruppe.Not, false, new[] { "wer" }, Keine, "Hilfe ist gerufen"),
         new("berg.rettung_da", Ereignisgruppe.Not, false, Keine, Keine, "Die Rettung ist da"),
         new("berg.rettung_gescheitert", Ereignisgruppe.Not, false, new[] { "wen" }, Keine, "Sie konnten ihm nicht mehr helfen"),

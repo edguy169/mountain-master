@@ -14,7 +14,7 @@ public sealed class Teamregeln
     private readonly SortedDictionary<int, double> _schwere = new(); private readonly (double Bis, double Mal)[] _zustieg; private readonly double _zustiegWeiter; private readonly double _bestes, _maessig, _schlecht, _sturm;
     public double HoechstensM { get; }
     private readonly Dictionary<string, (int Ab, double Gruppen, int Hoechstens)[]> _los = new(StringComparer.Ordinal); private readonly int[] _jahre; private readonly double[] _malJeJahr;
-    private readonly Dictionary<string, int[]> _guteMonate = new(StringComparer.Ordinal);
+    private readonly Dictionary<string, int[]> _guteMonate = new(StringComparer.Ordinal), _vonHand = new(StringComparer.Ordinal);
     // Begegnen
     public double RufweiteM { get; } public double VorlassenUnter { get; }
     /// <summary>So weit auseinander stehen Basislager, deren Leute sich besuchen.</summary>
@@ -43,6 +43,7 @@ public sealed class Teamregeln
             _los[p.Name] = p.Value.ValueKind == JsonValueKind.String ? new[] { Eine(0, p.Value) } : p.Value.EnumerateObject().Select(j => Eine(int.Parse(j.Name, CultureInfo.InvariantCulture), j.Value)).OrderBy(j => j.Item1).ToArray();
         }
         (_jahre, _malJeJahr) = Jahreswerte.Tabelle(los.GetProperty("mal_je_jahr"));
+        foreach (var k in daten["reisezeit"].GetProperty("von_hand").GetProperty("zonen").EnumerateObject()) _vonHand[k.Name] = k.Value.EnumerateArray().Select(x => x.GetInt32()).ToArray();
         foreach (var k in daten["reisezeit"].GetProperty("klima").EnumerateObject()) { var m = k.Value.GetProperty("gute_monate").EnumerateArray().Select(x => x.GetInt32()).ToArray(); foreach (var z in k.Value.GetProperty("zonen").EnumerateArray()) _guteMonate[z.GetString()!] = m; }
         var b = d.GetProperty("begegnen"); RufweiteM = Z(b, "rufweite_m"); VorlassenUnter = Z(b, "vorlassen_unter_tempo"); BesuchM = Z(b, "besuch_m"); FernAbM = Z(d.GetProperty("fern"), "ab_m"); StolzGibtZuAb = Z(d.GetProperty("steine"), "stolz_gibt_zu_ab_sympathie");
         Konkurrenz = new Konkurrenz(daten["am_selben_berg"]); Firmen = new Firmenregeln(daten["firmen_am_berg"], d.GetProperty("firmen"), daten["jahreszeiten"]);
@@ -55,7 +56,8 @@ public sealed class Teamregeln
     public double Schwere(int stufe) { foreach (var (bis, mal) in _schwere) if (stufe <= bis) return mal; return 0; }
     public double Zustieg(double stunden) { foreach (var (bis, mal) in _zustieg) if (stunden <= bis) return mal; return _zustiegWeiter; }
     /// <summary>Ist in diesem Monat Saison? Es zählen die guten Monate der Gegend (P244).</summary>
-    public bool Saison(string zone, int monat) => _guteMonate.TryGetValue(zone, out var m) && Array.IndexOf(m, monat) >= 0;
+    /// <param name="inDerKarriere">In heißen Felsgebieten gelten dort die Monate von Hand, wie bei der Planung und auf der Weltkarte (FIX-9). Eine einzelne Tour rechnet wie bisher.</param>
+    public bool Saison(string zone, int monat, bool inDerKarriere = false) => inDerKarriere && _vonHand.TryGetValue(zone, out var h) ? Array.IndexOf(h, monat) >= 0 : _guteMonate.TryGetValue(zone, out var m) && Array.IndexOf(m, monat) >= 0;
 
     /// <summary>
     /// Das Wetter zur Startzeit ändert die Menge. Bestes Wetter ist ein guter Tag, mäßig ist die gute Lage mit Wind, Nebel oder etwas Niederschlag (ANNAHME, das Konzept nennt nur die Namen).

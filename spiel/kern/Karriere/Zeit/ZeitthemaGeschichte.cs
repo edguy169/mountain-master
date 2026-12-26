@@ -38,9 +38,11 @@ public sealed partial class Zeitthema
     /// <summary>Alles, was die Karte des Spielers von dieser Welt wissen muss. Neue Routen kommen von den fernen Touren, erste Besteigungen und Rekorde aus der Chronik, der Rest von hier.</summary>
     private Weltgeschichte Geschichte(Gelaende g)
     {
-        var w = new Weltgeschichte(); foreach (var r in K.Fern.Eroeffnet(g)) w.Dazu(r); foreach (string p in _vergeben) w.Vergeben(p); foreach (string r in g.Routen.Select(r => r.Id).Concat(w.Routen.Select(r => r.Id))) if (K.Fern.Bestzeit(r) is > 0 and var h) w.Zeit(r, h);
+        var w = new Weltgeschichte(); foreach (var r in K.Fern.Eroeffnet(g)) w.Dazu(Benannt(r)); foreach (string p in _vergeben) w.Vergeben(p); foreach (string r in g.Routen.Select(r => r.Id).Concat(w.Routen.Select(r => r.Id))) if (K.Fern.Bestzeit(r) is > 0 and var h) w.Zeit(r, h);
         foreach (string z in g.Ziele) Trage(w, z); return w;
     }
+    /// <summary>Hat der Spieler seiner Route selbst einen Namen gegeben, heißt sie auf der Karte so.</summary>
+    private Neuroute Benannt(Neuroute r) => K.Ruhm.Routenname(r.Ziel, r.Id) is { Length: > 0 } n && n != r.Name ? r with { Name = n } : r;
     private void Trage(Weltgeschichte w, string ziel)
     {
         string name = K.Kern.Wertregeln.AngabeZu(ziel)?.Name ?? ""; if (_aufAchttausendern.TryGetValue(ziel, out var l)) w.Oben(ziel, l.Count);
@@ -53,7 +55,7 @@ public sealed partial class Zeitthema
     /// <summary>Der Spieler ist noch am Berg und jemand anderes war dort der Erste. Neue Felder bekommt seine Karte erst beim nächsten Mal, aber Rekorde zählen ab sofort richtig.</summary>
     private void Frische(string ziel, string route)
     {
-        if (K.Kern.Gelaende is not { Geschichte: { } w } g || K.Kern.Welt is null) return; foreach (var r in K.Fern.Eroeffnet(g)) w.Dazu(r); foreach (string p in _vergeben) w.Vergeben(p); if (K.Fern.Bestzeit(route) is > 0 and var h) w.Zeit(route, h); Trage(w, ziel); K.Kern.Tourwertung.Buch.Neues(ziel, route);
+        if (K.Kern.Gelaende is not { Geschichte: { } w } g || K.Kern.Welt is null) return; foreach (var r in K.Fern.Eroeffnet(g)) w.Dazu(Benannt(r)); foreach (string p in _vergeben) w.Vergeben(p); if (K.Fern.Bestzeit(route) is > 0 and var h) w.Zeit(route, h); Trage(w, ziel); K.Kern.Tourwertung.Buch.Neues(ziel, route);
     }
 
     private void SchreibeGeschichte(JsonObject teil)

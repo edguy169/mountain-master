@@ -7896,6 +7896,30 @@
    ]
   },
   {
+   "nr": 463,
+   "regel": [
+    "P151"
+   ],
+   "wo": "Am Berg",
+   "wann": "Sie rufen die Bergrettung selbst an, ab 1998 mit dem eigenen Telefon, vorher von einer bewirtschafteten Hütte",
+   "auswahl": [
+    "warten",
+    "weiter hinunter"
+   ],
+   "beispiel": "Er hat die Bergrettung am Telefon",
+   "kennung": "berg.ruft_an",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
    "nr": 409,
    "regel": [
     "P151",

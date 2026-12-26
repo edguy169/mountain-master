@@ -100,6 +100,8 @@ public sealed partial class Koerperregeln
             var hoechstens = f switch { Faehigkeit.Kraft => _alterKraft, Faehigkeit.Ausdauer => _alterAusdauer, Faehigkeit.Fels when feldwert >= _dauerAbWert => _alterWand, Faehigkeit.Eis when feldwert >= _dauerAbWert => _alterTritt, _ => null };
             if (hoechstens is not null) s = Math.Max(s, k.Wer[f] - hoechstens[k.Alt + DauerJahre(k)]);
         }
+        // Wer lange nichts getan hat, dem fehlt Form (P62). Sie kommt zu allem anderen dazu, nur in der Karriere (FIX-9)
+        if (k.FormFehlt is { } form && i < form.Length) s += form[i];
         return s;
     }
 

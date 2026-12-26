@@ -15,7 +15,6 @@ public sealed partial class Leutethema
         Faellig("leute/herz", v => HerzOderSchlaganfall(v.Wer, (Zustandsart)v.Zahl));
         Faellig("leute/tod", v => StirbtImAlter(v.Wer));
         Auf<AmBergVerletzt>(m => VomBergVerletzt(m.Wer, m.Art, m.Stufe, m.Tage));
-        Auf<FerneTourVorbei>(NachFernerTour);
         // Sobald die Karte des Spielers steht, bekommen er und seine Leute ihre Körper aus der Welt
         Auf<KarteGewechselt>(_ => { if (K.SpielerAmBerg is { } f) K.Kern.KoerperAusDerWelt(f.Leute); });
         Auf<FahrtVorbei>(m => { foreach (int w in m.Fahrt.Leute) if (K.Bestand.Lebt(w)) TrauerNachTour(w); });
@@ -118,12 +117,14 @@ public sealed partial class Leutethema
         return k;
     }
 
+    public Koerper? KoerperAmBerg(int wer) => _krank.Finde(wer) is null && Wer(wer).Alter(K.Heute) <= 32 && Enumerable.Range(0, 4).All(i => FehltForm(wer, (Faehigkeit)i) <= 0) ? null : KoerperFuerTour(wer);
+
     public double Koennen(int wer, Faehigkeit f)
     {
         var k = Wer(wer);
         // Wer jung und gesund ist, bei dem zählt nur die Form
         if (_krank.Finde(wer) is null && k.Alter(K.Heute) <= 32) return Math.Max(0, k[f] - FehltForm(wer, f));
-        return Math.Max(0, KoerperFuerTour(wer).Koennen(f) - FehltForm(wer, f));
+        return KoerperFuerTour(wer).Koennen(f);
     }
 
     public void VomBerg(int wer, Koerper koerper, string ziel = "", double trauer = 0)
@@ -149,42 +150,6 @@ public sealed partial class Leutethema
         if (trauer > g.Trauer) (g.Trauer, g.TrauerAm) = (Math.Round(Math.Min(R.TrauerHoechstens, trauer), 3), Tag);
         if (bis > 0) Verletze(wer, K.Heute.AddDays(bis), (int)schlimmste);
         Raeume(wer);
-    }
-
-    // ---- Zu früh wieder los und in die Höhe (P121, P210) ----------------------------------------------------------------------------------------------------------------------
-
-    /// <summary>
-    /// Solange die ferne Rechnung den Körper aus der Welt noch nicht kennt (WM_ANFRAGEN 9), kommt hier dazu, was sie nicht weiß: Rückfälle, wenn noch etwas nicht verheilt war, und die Gefahr nach
-    /// einem Schlaganfall.
-    /// </summary>
-    private void NachFernerTour(FerneTourVorbei m)
-    {
-        int von = m.Fahrt.BergAb.DayNumber, tage = Tag - von + 1;
-        foreach (int w in m.Fahrt.Leute)
-        {
-            if (!K.Bestand.Lebt(w) || _krank.Finde(w) is not { } g) continue;
-            if (g.Schlaganfall && SchlaganfallInDerHoehe(w, m, tage)) continue;
-            foreach (var l in g.Leiden.Where(l => l.Ab < von && l.Bis > von).ToArray())
-            {
-                var k = KoerperFuerTour(w); double heil = 1;
-                for (int t = von; t < Math.Min(Tag, l.Bis); t++) { var x = AlsLeiden(l); x.Rest = l.Noch(t); heil *= 1 - Koerperlich.RueckfallChance(k, x); }
-                if (Wuerfel.Random() < heil) continue;
-                var stufe = Koerperlich.Gibt(l.Art, (Stufe)Math.Min(4, (int)l.Stufe + 1)) ? (Stufe)Math.Min(4, (int)l.Stufe + 1) : l.Stufe;
-                g.Leiden.Remove(l);
-                Erkrankt(w, l.Art, stufe);
-            }
-        }
-    }
-
-    private bool SchlaganfallInDerHoehe(int wer, FerneTourVorbei m, int tage)
-    {
-        double berg = K.Regeln.Berge[m.Fahrt.Ziel].Hoehe, lager = Math.Min(m.Hoechster, berg * R.LagerhoeheMal), gut = 1; var k = KoerperFuerTour(wer);
-        double Je(double hoehe) => Koerperlich.SchlaganfallJeTag(k, K.Heute, hoehe);
-        gut = Math.Pow(1 - Je(lager), Math.Max(0, tage - 1)) * (1 - Je(m.Hoechster));
-        if (Wuerfel.Random() < gut) return false;
-        if (Wuerfel.Random() < R.SchlaganfallTot) { Stirbt(wer, Todesart.Krankheit, m.Fahrt.Ziel, Todesursache.Oedem); return true; }
-        HerzOderSchlaganfall(wer, Zustandsart.Schlaganfall, true);
-        return true;
     }
 
     // ---- Älter werden (WM1.4: P65, P299) ---------------------------------------------------------------------------------------------------------------------------------------

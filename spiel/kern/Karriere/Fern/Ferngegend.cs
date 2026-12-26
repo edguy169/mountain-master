@@ -31,7 +31,7 @@ internal sealed class Ferngegend
 
     private Spielkern Neu(Spielkern haupt, Etappenblatt b, int jahr, long saat)
     {
-        var k = haupt.FuerBlatt(b, jahr, saat); Setze(k, b, Zustand.Haken, Zustand.Seile, Zustand.Spur); return k;
+        var k = haupt.FuerBlatt(b, jahr, saat); k.Welt!.InDerKarriere = true; Setze(k, b, Zustand.Haken, Zustand.Seile, Zustand.Spur); return k;
     }
     internal static void Setze(Spielkern k, Etappenblatt b, JsonObject? haken, JsonObject? seile, IEnumerable<(int Feld, int Minute)> spur)
     {

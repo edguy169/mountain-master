@@ -41,7 +41,7 @@ public sealed partial class Spielkern
     /// <summary>Ein Mitglied mit seinen Sachen. Der Spieler wird am Berg gefragt, alle anderen entscheiden selbst.</summary>
     internal Mitglied MitgliedMit(Rucksack r, bool spieler)
     {
-        var m = Mitglied(r.Wer, r.Ausstattung, r.Kg); if (spieler) m = new Mitglied(m.Geher, m.Wesen) { Karte = m.Karte, Blick = m.Blick, Gemuet = m.Gemuet, Spieler = true, Vertraut = m.Vertraut, Mag = m.Mag, Steht = m.Steht }; m.Ziel = Zielgewicht.Gross; m.Rationen = r.Rationen; return m;
+        var m = Mitglied(r.Wer, r.Ausstattung, r.Kg); if (spieler) m = new Mitglied(m.Geher, m.Wesen) { Karte = m.Karte, Blick = m.Blick, Gemuet = m.Gemuet, Spieler = true, Vertraut = m.Vertraut, Mag = m.Mag, Steht = m.Steht }; m.Ziel = Karrierewelt is { SpielerAmBerg: { } f } kw && f.Leute.Contains(r.Wer) && Karriere.Zeit.Zielwert.Von(kw, r.Wer, f.Ziel, f.Route) == Zielgewicht.Traum ? Zielgewicht.Traum : Zielgewicht.Gross; m.Rationen = r.Rationen; return m;
     }
 
     /// <summary>Die eigene Seilschaft am Ausgangspunkt, fertig zum Losgehen. Wann sie aufbricht, rechnet wie bei allen der, der am besten plant (P177).</summary>

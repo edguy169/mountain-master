@@ -2499,6 +2499,12 @@
   "4": {"person": "er", "hilfe": "bote", "text": "{wer} runs down to fetch help, in great leaps, and is out of sight in no time."},
   "5": {"person": "er", "hilfe": "funk", "text": "{wer} has got through on the radio. Twice {wer} has to spell the name of the place."}
  },
+ "berg.ruft_an": {
+  "1": "The mountain rescue is on the phone. They want to know where you are, how many you are, and whether anybody is bleeding.",
+  "2": {"person": "du", "text": "You ring them yourself. The voice at the other end is so calm that you become calm too."},
+  "3": {"person": "er", "text": "{wer} has got the rescue on the phone and shouts the name of the mountain into it, twice."},
+  "4": "One call, and somewhere down there people are running for their gear."
+ },
  "berg.keine_hilfe": {
   "1": "Nobody is coming. Nobody can. There is only you.",
   "2": "You are too far away from everything. If it is to be done, you will have to do it yourselves.",

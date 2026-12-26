@@ -47,6 +47,8 @@ public sealed class Notfallregeln
     public (double Von, double Bis) SeltenTage { get; }
     /// <summary>ANNAHME: P151 sagt nur "am selben Tag".</summary>
     public (double Von, double Bis) SchnellStunden { get; }
+    /// <summary>Ab diesem Jahr hat auf Bergen mit Bergrettung jede Gruppe ein Telefon dabei (Frage 1 in BERICHT_EICHEN_C).</summary>
+    public int TelefonAb { get; }
     public int TruppLeute { get; }
     public int[] TruppPunkte { get; }
     public int[] LeiterPunkte { get; }
@@ -70,7 +72,7 @@ public sealed class Notfallregeln
     {
         E = e; Krise = krise; static double Z(JsonElement x, string n) => x.GetProperty(n).GetDouble(); static (double, double) Spanne(JsonElement x, string n) => (x.GetProperty(n)[0].GetDouble(), x.GetProperty(n)[1].GetDouble());
         var d = daten("notfall"); var t = d.GetProperty("tragen"); _gehen = Z(t, "gehen_zeit_mal"); _flach = Z(t, "flach_zeit_mal"); _schnee = Z(t, "schnee_m_je_stunde"); _steil = Z(t, "steil_m_je_stunde"); _ueber7000 = Z(t, "ueber_7000_zeit_mal"); _ueber8000 = Z(t, "ueber_8000_m_je_stunde"); StundenAmTag = Z(t, "stunden_am_tag");
-        var r = d.GetProperty("rettung"); BergrettungStunden = Spanne(r, "bergrettung_stunden"); SeltenTage = Spanne(r, "selten_tage"); TruppLeute = (int)Z(r, "trupp_leute"); TruppPunkte = Jahreswerte.Ganze(r.GetProperty("trupp_punkte")); LeiterPunkte = Jahreswerte.Ganze(r.GetProperty("leiter_punkte")); _seilAb = (int)Z(r, "bergrettung_am_seil_ab"); _einsatz = Z(r, "einsatz_m"); _flugJahre = Jahreswerte.Ganze(r.GetProperty("jahre")); _flug = Jahreswerte.Zahlen(r.GetProperty("flug_m"));
+        var r = d.GetProperty("rettung"); BergrettungStunden = Spanne(r, "bergrettung_stunden"); SeltenTage = Spanne(r, "selten_tage"); TruppLeute = (int)Z(r, "trupp_leute"); TelefonAb = (int)Z(r, "telefon_ab"); TruppPunkte = Jahreswerte.Ganze(r.GetProperty("trupp_punkte")); LeiterPunkte = Jahreswerte.Ganze(r.GetProperty("leiter_punkte")); _seilAb = (int)Z(r, "bergrettung_am_seil_ab"); _einsatz = Z(r, "einsatz_m"); _flugJahre = Jahreswerte.Ganze(r.GetProperty("jahre")); _flug = Jahreswerte.Zahlen(r.GetProperty("flug_m"));
         var a = d.GetProperty("annahmen"); SchnellStunden = Spanne(a, "schnell_stunden"); LandenBisGrad = Z(a, "landen_bis_grad"); SchneehangAbGrad = Z(a, "schneehang_ab_grad"); RufweiteM = Z(a, "rufweite_m"); HelferEnergieAb = Z(a, "helfer_energie_ab"); SuchrundeStunden = Z(a, "suchrunde_stunden"); RundenAmTag = (int)Z(a, "runden_am_tag"); ToterHoechstensM = Z(a, "toter_hoechstens_m");
         var b = d.GetProperty("beziehung"); HatGerettet = Spanne(b, "gerettet"); HatZurueckgelassen = Spanne(b, "zurueckgelassen");
         var g = d.GetProperty("gegenden"); static Dictionary<string, string> W(JsonElement x) => x.EnumerateObject().ToDictionary(p => p.Name, p => p.Value.GetString()!, StringComparer.Ordinal);
@@ -102,6 +104,8 @@ public sealed class Notfallregeln
         return new(region, s, jahr, Jahreswerte.InStufen(Jahreswerte.Ganze(_jahreswerte.GetProperty("jahre")), Jahreswerte.Zahlen(_jahreswerte.GetProperty("in_stufen").GetProperty("hubschrauber_rettet_bis_m")), jahr), Jahreswerte.InStufen(_flugJahre, _flug, jahr), _einsatz, s == Rettungsstufe.Schnell || s == Rettungsstufe.Bergrettung && jahr >= _seilAb);
     }
 
+    /// <summary>Hat jede Gruppe hier ein Telefon dabei?</summary>
+    public bool Telefon(Rettungsdienst d) => d.Stufe == Rettungsstufe.Bergrettung && d.Jahr >= TelefonAb;
     /// <summary>Kann der Hubschrauber jemanden von hier holen, wenn das Wetter passt?</summary>
     public bool KannHolen(Rettungsdienst d, double hoehe, double grad) => d.Hubschrauber && hoehe <= d.HubschrauberBisM && (d.AmSeil || grad <= LandenBisGrad);
     /// <summary>Er fliegt nur bei Tag und nie bei Sturm, Schneefall oder Nebel. ANNAHME: Regen und Gewitter zählen wie Schneefall.</summary>
