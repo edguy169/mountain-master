@@ -30,6 +30,8 @@ public sealed class Gipfelwahl
         a = d.GetProperty("sagt_ja"); _abstand = Z(a, "abstand"); _vertrauen = L(a, "vertrauen"); _besser = L(a, "besser"); _gleich = L(a, "gleich"); _schlechter = L(a, "schlechter");
     }
 
+    /// <summary>So viel darf die schwerste Stelle für einen zu schwer sein.</summary>
+    public double HoechstensZuSchwer => _schwer;
     public bool KommtInFrage(in Anwaerter a) => a.Obergrenze >= _energie && a.Wer.Verletzt <= _verletzt && a.ZuSchwer <= _schwer;
 
     /// <summary>Wie gut er dafür ist, 0 bis 100: Mittel aus Höhe, Ausdauer und Können für die schwerste Stelle, mal 10, davon so viel Prozent, wie hoch seine Energie noch steigen kann.</summary>

@@ -143,15 +143,15 @@ public sealed partial class Expedition
     private (double MaterialKg, double Rationen, double Flaschen) Uebrig_(int von) { var l = Lager[von]; if (von == 0) return (l.MaterialKg, Math.Max(0, l.Rationen - Da.Count() * 5), l.Flaschen); var b = Plan.Bedarf[von - 1]; return (Math.Max(0, l.MaterialKg - b.MaterialKg / 2), Math.Max(0, l.Rationen - b.Rationen / 2), Math.Max(0, l.Flaschen - (von == Letztes ? b.Flaschen : 0))); }
     private double FlascheKg => Plan.Bedarf.Length == 0 || Plan.Bedarf[^1].Flaschen <= 0 ? 6 : Math.Max(1, (Plan.Bedarf[^1].Kg - Plan.Bedarf[^1].MaterialKg - Plan.Bedarf[^1].Rationen * P.Lager.Regeln.RationKg) / Plan.Bedarf[^1].Flaschen);
     private double Kg((double M, double R, double F) x) => x.M + x.R * P.Lager.Regeln.RationKg + x.F * FlascheKg;
-    /// <summary>Liegt überall, was dort liegen soll? Die Reserve darf angebrochen sein, dafür ist sie da.</summary>
-    public bool Voll { get { if (NaechstesLager <= Letztes) return false; for (int i = 1; i <= Letztes; i++) if (Kg(Fehlt(i)) > Math.Max(.1, Reserve / (1 + Reserve)) * Plan.Bedarf.Skip(i - 1).Sum(b => b.Kg)) return false; return true; } }
+    /// <summary>Liegt überall, was dort liegen soll? Die Reserve darf angebrochen sein, dafür ist sie da. Zu zweit oder allein geht für weniger als eine halbe Traglast niemand mehr, dann zählt es auch als da (SPIELTEST-1).</summary>
+    public bool Voll { get { if (NaechstesLager <= Letztes) return false; for (int i = 1; i <= Letztes; i++) if (Kg(Fehlt(i)) > Math.Max(Math.Max(.1, Reserve / (1 + Reserve)) * Plan.Bedarf.Skip(i - 1).Sum(b => b.Kg), Da.Count() <= 2 ? P.Aufbau.Traegt(5, (HoeheVon(i) + HoeheVon(i - 1)) / 2) / 2 : 0)) return false; return true; } }
 
     /// <summary>
     /// Für wie viele Gipfelleute reicht, was im letzten Lager wirklich liegt: Schlafplätze, zwei Tage Essen und drei Flaschen für jeden (P98). Dauert es länger, als der Plan im schlechten Fall vorsah, rechnet der Leiter damit weiter und schickt eine
     /// kleinere Gruppe, statt zu warten, bis alle zu müde sind.
     /// </summary>
     public int ReichtFuer { get { if (Letztes == 0) return 0; var l = Lager[Fest]; return l.Steht ? (int)Math.Min(Schlafplaetze(Fest), Math.Min(l.Rationen / Obentage(Letztes - Fest), Plan.Flaschen ? l.Flaschen / 3 : 99) + 1e-9) : 0; } }
-    public bool GenugFuerEine => ReichtFuer >= 2;
+    public bool GenugFuerEine => ReichtFuer >= (Da.Count() == 1 ? 1 : 2);
     private bool Bereit => Voll || TagNr >= Plan.Aufbau.Bis && GenugFuerEine;
     /// <summary>Wie krank jemand ist, soweit es der Leiter weiß.</summary>
     private Krankenrat Rat(Expeditionsteilnehmer t) => !t.Bekannt ? Krankenrat.Nichts : L.Kranker(Jetzt(Chef), t.M.Koerper.Hoehenkrankheit, t.KrankGestern, Koerperregeln.HatOedem(t.M.Koerper), Arzt(t) is { } a ? AlsArzt(a) : null);
@@ -328,7 +328,7 @@ public sealed partial class Expedition
     /// <summary>
     /// Kann er auf dem Weg zu diesem Lager Seile legen? Nach allen Abzügen muss er einen Punkt besser sein als die schwerste Stelle, egal ob Kletterer oder Hochträger (P163). ANNAHME: Einer vorn, der es kann, reicht, die anderen sichern und tragen nach.
     /// </summary>
-    public bool LegtSeile(Expeditionsteilnehmer t, int lager) { var b = Berg.Etappe(lager - 1, Heute, false); return t.M.Koerper.Koennen(b.Eis ? Faehigkeit.Eis : Faehigkeit.Fels) >= b.Schwerste + 1; }
+    public bool LegtSeile(Expeditionsteilnehmer t, int lager) { var b = Berg.Etappe(lager - 1, Heute, false); return Frei == false && LegtMitHaken(t, b) || t.M.Koerper.Koennen(b.Eis ? Faehigkeit.Eis : Faehigkeit.Fels) >= b.Schwerste + 1; }
     /// <summary>Einen Trupp mit Lasten führt ein Kletterer oder ein Hochträger mit Führung ab 5 (P98, P163).</summary>
     public static bool FuehrtTrupp(Expeditionsteilnehmer t) => !t.Hochtraeger || t.M.Koerper.Koennen(Faehigkeit.Fuehrung) >= Expeditionsplaner.TruppFuehrenAb;
     /// <summary>
@@ -357,7 +357,7 @@ public sealed partial class Expedition
         if (wo > 0 && !an.Zurueck && KnappHier(wo) && wo < Letztes && !WetterReicht(an.Weg.First(x => x > wo))) { Alle(Tagwerk.Hinunter, 0); return; }          // sie sitzen fest und das Essen geht aus
         if (an.Zurueck) { if (Berg.Wetter(Heute) == Phase.Sturm && wo > 0 && Lager[wo].Rationen > team.Length) Alle(Tagwerk.Ruhen, wo); else Alle(Tagwerk.Hinunter, wo > Plan.Gross + 1 ? Plan.Gross + 1 : 0); return; }
         if (an.WartetHeute && wo > 0 && wo < Letztes) { Alle(Tagwerk.Ruhen, wo); return; }
-        if (wo < Letztes) { int nach = an.Weg.First(x => x > wo); if (team.Any(t => t.Wo == wo && (!Schafft(t, wo, nach, .3, false) || an.Gewartet < 2 && !Ausgeruht(t)))) { Alle(Tagwerk.Ruhen, wo); return; } if (WetterReicht(nach) || Berg.Wetter(Heute) != Phase.Sturm && wo > 0) Alle(Tagwerk.ZumLager, nach); else Alle(Tagwerk.Ruhen, wo); return; }
+        if (wo < Letztes) { int nach = an.Weg.First(x => x > wo); /* Ist das Stück selbst für Ausgeruhte zu lang, schlafen sie im Lager dazwischen, sonst säßen sie für immer fest (SPIELTEST-1) */ while (nach > wo + 1 && Lager[nach - 1].Steht && team.All(t => t.M.Koerper.Energie >= .95 * t.M.Koerper.Obergrenze) && team.Any(t => t.Wo == wo && !Schafft(t, wo, nach, .3, false))) nach--; if (team.Any(t => t.Wo == wo && (!Schafft(t, wo, nach, .3, false) || an.Gewartet < 2 && !Ausgeruht(t)))) { Alle(Tagwerk.Ruhen, wo); return; } if (WetterReicht(nach) || Berg.Wetter(Heute) != Phase.Sturm && wo > 0) Alle(Tagwerk.ZumLager, nach); else Alle(Tagwerk.Ruhen, wo); return; }
         Alle(Gipfelwetter ? Tagwerk.Gipfelgang : Tagwerk.Ruhen, Gipfelwetter ? Letztes + 1 : wo);
     }
 

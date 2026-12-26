@@ -96,7 +96,7 @@ public sealed class TeamSeite : WerteSeite
         Auswahl("weg", "Remove (Antwort werte)", d => { W.PersonWeg(Zahl(d, "nr")); return null; }, nr);
         Auswahl("profil", "Profile (Antwort zeige)", d => { W.ProfilWaehlen(Zahl(d, "nr")); return Seitennamen.Profil; }, nr);
         Auswahl("zurueck", "Back (Antwort zeige)", _ => Seitennamen.Ziel);
-        Auswahl("weiter", "Next (Antwort zeige)", _ => W.IstAbenteuer ? Seitennamen.Proviant : Seitennamen.Packliste);
+        Auswahl("weiter", "Next (Antwort zeige)", _ => W.IstAbenteuer ? Seitennamen.Proviant : W.OhneRoute && !W.TourLaeuft ? kern.GeheLos() : Seitennamen.Packliste);
     }
 
     protected override JsonObject Werte() => W.Team();
@@ -179,7 +179,10 @@ public sealed class PacklisteSeite : WerteSeite
 {
     public PacklisteSeite(Spielkern kern) : base(kern, Seitennamen.Packliste, "Eine Spalte je Person und eine für das, was am Ausgangspunkt bleibt. Unterwegs öffnen die Rucksäcke dieselbe Seite (P325)",
         new Angabe("auf_tour", Typ.Wahrheit, "ja, wenn man sie unterwegs öffnet"),
-        new Angabe("spalten", Typ.Liste, "je name, gewicht (fertiger Text), zu_viel (ja oder nein), gesicht (fehlt bei der letzten Spalte) und teile mit name und gewicht"),
+        new Angabe("spalten", Typ.Liste, "je name, gewicht (fertiger Text), zu_viel (ja oder nein), gesicht (fehlt bei der letzten Spalte) und teile mit name, gewicht und wofuer (ein Satz, wofür es auf dieser Route gut ist)"),
+        new Angabe("gepackt", Typ.Text, "wer für welche Route gepackt hat, unterwegs leer"),
+        new Angabe("fehlt", Typ.Liste, "was nötig ist und in keinem Rucksack steckt, je name und grund"),
+        new Angabe("lager", Typ.Liste, "was für jedes Lager bereitliegt, je name und was (fertiger Text), sonst leer"),
         new Angabe("tragtiere", Typ.Liste, "leer, wenn es auf dem Weg ins Basislager keine Tragtiere gibt, sonst ein Eintrag: art (Bild), name und traeger (fertige Texte), mehr und weniger (ja, wenn der Knopf geht) und in der Karriere kosten"))
     {
         MitMenue();
@@ -187,8 +190,8 @@ public sealed class PacklisteSeite : WerteSeite
         Auswahl("verschieben", "Ein Teil in eine andere Spalte gezogen (Antwort werte)", d => { W.Verschieben(Zahl(d, "von"), Zahl(d, "teil"), Zahl(d, "nach")); return null; },
             new Angabe("von", Typ.Zahl, "Nummer der Spalte"), new Angabe("teil", Typ.Zahl, "Nummer des Teils darin"), new Angabe("nach", Typ.Zahl, "Nummer der neuen Spalte"));
         Auswahl("neu_packen", "Pack again, die Figur packt noch einmal selbst (Antwort werte)", _ => { W.NeuPacken(); return null; });
-        Auswahl("zurueck", "Back (Antwort zeige)", _ => W.TourLaeuft ? W.TourSeite : W.KinderSeite(Seitennamen.Packliste, false) ?? Seitennamen.Team);
-        Entscheidung("los", "Start climb (Antwort zeige)", _ => W.TourLaeuft ? W.TourSeite : kern.GeheLos());
+        Auswahl("zurueck", "Back (Antwort zeige)", _ => W.Packt ? W.PackenAbbrechen() : W.TourLaeuft ? W.TourSeite : W.KinderSeite(Seitennamen.Packliste, false) ?? Seitennamen.Team);
+        Entscheidung("los", "Start climb (Antwort zeige)", _ => W.Packt ? W.FertigGepackt() : W.TourLaeuft ? W.TourSeite : kern.GeheLos());
     }
     protected override JsonObject Werte() => W.Packliste();
 }

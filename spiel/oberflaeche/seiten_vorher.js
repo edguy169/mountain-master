@@ -197,6 +197,9 @@
       if (genommen && genommen.von !== nach) Bruecke.senden('packliste', 'verschieben', { von: genommen.von, teil: genommen.teil, nach: nach });
       genommen = null;
     }
+    // Zeigt man auf ein Teil, steht oben, wofür es auf dieser Route gut ist
+    var satz = h('p', '.packsatz', { id: 'packsatz' }, d.gepackt);
+    function erklaere(teil) { satz.textContent = ''; satz.appendChild(h('strong', '', null, teil.name)); satz.appendChild(document.createTextNode(' ' + teil.wofuer)); }
     function spalte(sp, i) {
       var k = h('section', '.kasten.pack', null, [
         h('div', '.oben', null, [
@@ -207,17 +210,19 @@
         ]),
         h('div', '.liste', { id: 'pack' + i }, sp.teile.map(function (teil, j) {
           var e = h('div', '.teil', { draggable: 'true', tabindex: 0, role: 'button', merk: 'teil' + i + '_' + j }, [h('span', '', null, teil.name), h('span', '', null, teil.gewicht)]);
+          e.addEventListener('mouseenter', function () { erklaere(teil); }); e.addEventListener('focus', function () { if (e.matches(':focus-visible')) erklaere(teil); });
           function nimm() {
             document.querySelectorAll('.teil.genommen').forEach(function (x) { x.classList.remove('genommen'); });
             genommen = { von: i, teil: j };
-            e.classList.add('genommen');
+            e.classList.add('genommen'); erklaere(teil);
           }
           e.addEventListener('dragstart', function (x) { x.dataTransfer.setData('text/plain', teil.name); x.dataTransfer.effectAllowed = 'move'; nimm(); });
           e.addEventListener('dragend', function () { genommen = null; e.classList.remove('genommen'); });
           e.addEventListener('click', function (x) { if (!genommen || genommen.von === i) { x.stopPropagation(); nimm(); } });
           e.addEventListener('keydown', function (x) { if (x.key === 'Enter') nimm(); });
           return e;
-        }))
+        })),
+        i === d.spalten.length - 1 && d.lager.length ? h('div', '.packlager', null, [h('h3', '', null, t('seite.packliste_lager')), d.lager.map(function (l) { return h('div', '.zeile2', null, [h('strong', '', null, l.name), h('span', '', null, l.was)]); })]) : null
       ]);
       k.addEventListener('dragover', function (x) { x.preventDefault(); k.classList.add('hier'); });
       k.addEventListener('dragleave', function (x) { if (!k.contains(x.relatedTarget)) k.classList.remove('hier'); });
@@ -228,6 +233,8 @@
     return [
       d.auf_tour ? B.kopf(t('seite.packliste_rucksaecke'), null, 0, s('packliste', 'menue')) : tourkopf('packliste', 2),
       h('main', '.haupt-ganz.packen', null, [
+        satz,
+        d.fehlt.length ? h('section', '.packfehlt', { role: 'status' }, [h('h3', '', null, [B.zeichen('warn', 20, 2), t('seite.packliste_fehlt')]), d.fehlt.map(function (f) { return h('p', '', null, [h('strong', '', null, f.name), ' ' + f.grund]); })]) : null,
         h('div', '.spalten', { id: 'spalten' }, d.spalten.map(spalte)),
         (d.tragtiere || []).map(function (x) { return h('section', '.kasten.tragtiere', { id: 'tragtiere' }, [
           B.zeichen(x.art, 46, 1.5),

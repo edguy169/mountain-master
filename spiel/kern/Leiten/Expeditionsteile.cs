@@ -148,6 +148,10 @@ public readonly record struct Etappenblick(double Stunden, double StundenHinunte
 {
     /// <summary>Was einem gewöhnlichen, ausgeruhten Kletterer allein hinauf und allein hinunter droht, null, wenn der Berg es nicht trennt.</summary>
     public Wegblick? Hin { get; init; } public Wegblick? Her { get; init; }
+    /// <summary>Der schwerste Wert, wenn man an den Felsstellen Haken nimmt, 0 ohne Angabe.</summary>
+    public double Haken { get; init; }
+    /// <summary>Das schwerste Pendel, 0 ohne. Das übt man so oft, bis es klappt.</summary>
+    public double Pendel { get; init; }
     /// <summary>Hängen hier Seile an den steilen Stellen? Dann zählt das eigene Können beim Klettern nicht.</summary>
     public bool Seile { get; init; }
     /// <summary>Woran es liegt, wenn es einen trifft: gewürfelt nach den Anteilen von Sturz, Stein, Eis, Lawine, Spalte und Blitz, nicht immer das häufigste (EICHEN-B).</summary>

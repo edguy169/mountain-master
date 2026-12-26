@@ -100,17 +100,17 @@ public sealed class Lagerplaner
     /// <param name="anEinemTag">Kommen die Träger mit Last an einem Tag zu diesem Platz und zurück ins Basislager? Danach richtet sich Lager 1, denn dorthin geht jede Last. Ohne Angabe zählt es nicht.</param>
     /// <summary>ANNAHME: Ein Lager weniger als so viele Meter über dem vorigen lohnt sich nicht, dann lieber eines, zu dem die Lasten in zwei Tagen kommen.</summary>
     private const double MindestensHoeher = 250;
-    public List<Geplant>? WaehleLager(IReadOnlyList<Platzangebot> plaetze, Func<int, int, double> stunden, Func<int, double> gipfelUndZurueck, Lagerzahl zahl = Lagerzahl.Normal, Func<int, int, bool>? anEinemTag = null, Func<int, double>? gipfelKraft = null, Angriffsblick? angriff = null)
+    public List<Geplant>? WaehleLager(IReadOnlyList<Platzangebot> plaetze, Func<int, int, double> stunden, Func<int, double> gipfelUndZurueck, Lagerzahl zahl = Lagerzahl.Normal, Func<int, int, bool>? anEinemTag = null, Func<int, double>? gipfelKraft = null, Angriffsblick? angriff = null, double? gipfeltag = null)
     {
         // Reicht von hier die Kraft für Gipfel und Rückweg, mit etwas übrig? Ohne Flasche ist das ganz oben die engere Grenze als die 16 Stunden (EICHEN-C)
-        bool Reicht(int i) => gipfelUndZurueck(i) <= _gipfeltag && (gipfelKraft is null || gipfelKraft(i) <= _gipfelkraft && (angriff is null || gipfelKraft(i) <= _gipfelkraftLeicht));
+        bool Reicht(int i) => gipfelUndZurueck(i) <= (gipfeltag ?? _gipfeltag) && (gipfelKraft is null || gipfelKraft(i) <= _gipfelkraft && (angriff is null || gipfelKraft(i) <= _gipfelkraftLeicht));
         double normal = _abstand[(int)zahl];
         var l = new List<Geplant>();
         int hier = 0;
         while (!Reicht(hier))
         {
             // So kurz unter dem Gipfel baut niemand mehr ein Lager. Bringt keins darunter etwas, wird der Gipfeltag eben länger (EICHEN-C)
-            bool ZuNah(int i) => gipfelUndZurueck(i) < _gipfelNah;
+            bool ZuNah(int i) => gipfelUndZurueck(i) < (gipfeltag is { } wand ? wand / 4 : _gipfelNah);          // in einer großen Wand lohnt sich auch ein Band knapp unter dem Rand
             int weit = hier, gut = -1, eng = -1;          // höchster Platz überhaupt, höchster guter, höchster enger
             int gutWeit = -1, engWeit = -1;                // höchster guter und höchster enger bis neun Stunden
             int ab = hier; bool tag = anEinemTag is not null && Enumerable.Range(hier + 1, plaetze.Count - hier - 1).TakeWhile(i => stunden(ab, i) <= Math.Max(_hoechstens, normal)).Any(i => plaetze[i].Hoehe > plaetze[ab].Hoehe + MindestensHoeher && plaetze[i].Sicher && (plaetze[i].Wert >= 2 || plaetze[i].StufeMoeglich) && anEinemTag(ab, i));

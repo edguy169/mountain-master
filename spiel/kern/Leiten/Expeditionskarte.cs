@@ -49,10 +49,10 @@ public sealed class Expeditionskarte : IExpeditionsberg
     public Etappenblick Etappe(int von, DateOnly tag, bool flasche)
     {
         if (tag != _tag) { _heute.Clear(); _tag = tag; } von = Math.Min(von, Lager.Length - 2); if (_heute.TryGetValue((von, flasche), out var b)) return b; bool gipfel = von == Lager.Length - 2, frei = gipfel ? !_seileOben : von >= _seileBis;
-        double auf = 0, ab = 0, steil = 0, heil = 1, tot = 0, summe = 0, wert = 0; var ursache = new double[6]; int schwerste = 0, n = Lager[von + 1] - Lager[von]; var wer = flasche ? _mitLuft : _wer; var wann = tag.ToDateTime(new TimeOnly(9, 0)); var eis = new List<(double Bis, double Droht)>(n); var hin = new (double Std, Bedrohung? Droht)[n]; var her = new (double Std, Bedrohung? Droht)[n];
+        double auf = 0, ab = 0, steil = 0, heil = 1, tot = 0, summe = 0, wert = 0, haken = 0, pendel = 0; var ursache = new double[6]; int schwerste = 0, n = Lager[von + 1] - Lager[von]; var wer = flasche ? _mitLuft : _wer; var wann = tag.ToDateTime(new TimeOnly(9, 0)); var eis = new List<(double Bis, double Droht)>(n); var hin = new (double Std, Bedrohung? Droht)[n]; var her = new (double Std, Bedrohung? Droht)[n];
         for (int i = 0; i < n; i++)
         {
-            var st = Hinauf.Stellen[Lager[von] + i]; hin[i].Std = Zeit(wer, st, wann, false, !frei, out hin[i].Droht); her[i].Std = Zeit(_wer, Zurueck(Lager[von] + i), wann, true, !frei, out her[i].Droht); auf += hin[i].Std; ab += her[i].Std; if (st.Klettern) steil += hin[i].Std * (1 - _v.U.Rechnung.GehAnteil(st)); if (st.Wert > wert) (wert, schwerste) = (st.Wert, Lager[von] + i); eis.Add((auf, hin[i].Droht is { } o ? 1 - (1 - o.Serac) * (1 - o.Lawine) * (1 - o.Stein) : 0));          // auch Steine liegen fest, solange es gefroren ist (P103)
+            var st = Hinauf.Stellen[Lager[von] + i]; hin[i].Std = Zeit(wer, st, wann, false, !frei, out hin[i].Droht); her[i].Std = Zeit(_wer, Zurueck(Lager[von] + i), wann, true, !frei, out her[i].Droht); auf += hin[i].Std; ab += her[i].Std; if (st.Klettern) steil += hin[i].Std * (1 - _v.U.Rechnung.GehAnteil(st)); if (st.Wert > wert) (wert, schwerste) = (st.Wert, Lager[von] + i); if (st.Pendel is null) haken = Math.Max(haken, MitHaken(st)); else pendel = Math.Max(pendel, st.Wert); eis.Add((auf, hin[i].Droht is { } o ? 1 - (1 - o.Serac) * (1 - o.Lawine) * (1 - o.Stein) : 0));          // auch Steine liegen fest, solange es gefroren ist (P103)
         }
         double gefroren = GefrorenBis(eis);
         // Zwischen den Lagern zählt, was zu der Uhrzeit abgeht, zu der sie dort sind: Los geht es nach P176, hinunter gleich danach. Die Gehzeit bleibt die vom Vormittag
@@ -76,13 +76,16 @@ public sealed class Expeditionskarte : IExpeditionsberg
         }
         var hinauf = Richtung(hin, false); var hinab = Richtung(her, true);
         int u = 0; for (int k = 1; k < 6; k++) if (ursache[k] > ursache[u]) u = k; int f = Hinauf.Stellen.Count == 0 ? 0 : Hinauf.Stellen[schwerste].FeldVon;
-        return _heute[(von, flasche)] = new(Math.Max(.1, auf), Math.Max(.05, ab), 1 - heil, summe <= 0 ? .5 : Math.Clamp(tot / summe, 0, 1), wert, _g.Fels[f] == 0, (Unfallursache)u, auf <= 0 ? 0 : steil / auf, gefroren, ursache) { Hin = hinauf, Her = hinab, Seile = !frei };
+        return _heute[(von, flasche)] = new(Math.Max(.1, auf), Math.Max(.05, ab), 1 - heil, summe <= 0 ? .5 : Math.Clamp(tot / summe, 0, 1), wert, _g.Fels[f] == 0, (Unfallursache)u, auf <= 0 ? 0 : steil / auf, gefroren, ursache) { Hin = hinauf, Her = hinab, Seile = !frei, Haken = haken, Pendel = pendel };
     }
     /// <summary>
     /// Am Firnhang kann man auch ausrutschen, wo man geht (Konzept: „Abrutschen“, im harten Firn hält der Pickel fast nichts). Gestürzt wird so oft wie beim Klettern mit derselben Summe, und nur ein Teil lässt sich nicht mehr bremsen.
     /// ANNAHME: Das zählt ab 25 Grad. Ausgeruht passiert es fast nie, erschöpft oft, das rechnet die Expedition für jeden dazu (EICHEN-C).
     /// </summary>
     private double Hang(Stelle st, bool frei) { if (st.Klettern || !frei) return 0; double lang = 0; foreach (var g in st.Glieder) if (_g.Steil[g.Feld] >= 25 && (_v.U.Rechnung.IstFirn(g.Feld) || _v.U.Rechnung.IstEis(g.Feld))) lang += g.LaengeM; return lang; }
+    /// <summary>Wie schwer die Stelle ist, wenn man im Fels Haken nimmt, wo es damit leichter ist. ANNAHME: Wer Seile legt, setzt Bohrhaken, wo es kaum Risse gibt, denn dafür haben sie mehrere Tage Zeit (P70).</summary>
+    private const int NurBohrhaken = 4;
+    private double MitHaken(Stelle st) { if (st.Wert < 3) return st.Wert; var h = _v.U.Rechnung.R.Haken; double w = 0; foreach (var g in st.Glieder) { int f = g.Feld; w = Math.Max(w, Math.Max(_g.Eis[f], _g.Fels[f] < 3 ? _g.Fels[f] : Math.Min(_g.Fels[f], Math.Min(h.Wert(_v.U.Rechnung.Risse(f)), h.Wert(NurBohrhaken))))); } return Math.Min(w, st.Wert); }
     public double RutschtMal { get; init; }
     /// <summary>So viel vom eigenen Sturz bleibt am Fixseil.</summary>
     public double FixseilSturz { get; init; }

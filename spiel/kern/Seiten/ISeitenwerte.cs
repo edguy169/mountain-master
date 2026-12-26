@@ -168,6 +168,15 @@ public interface ISeitenwerte
     void RouteNehmen(Planlinie linie);
     /// <summary>Ja, solange man am Berg den Weg noch ändern kann.</summary>
     bool KannUmplanen { get; }
+    /// <summary>Unten am Ausgangspunkt kann man die Route noch wechseln (P323).</summary>
+    bool KannWechseln { get; }
+    /// <summary>Es ist noch keine Route gewählt, man sieht sich den Berg erst an.</summary>
+    bool OhneRoute { get; }
+    /// <summary>Unten wird gerade für eine neue Route gepackt.</summary>
+    bool Packt { get; }
+    string NachRoute { get; }
+    string PackenAbbrechen();
+    string FertigGepackt();
     /// <summary>Wie eine Route in der gewählten Sprache heißt, null wenn nur die Karte einen Namen hat.</summary>
     string? Routenname(string id);
     /// <summary>Datum, Ort, Wetter und Menü links für Seiten, die es auch auf Tour gibt. Leer, solange keine Tour läuft.</summary>

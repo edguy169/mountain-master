@@ -27,13 +27,14 @@ public sealed class ExpeditionSeite : TourSeite
         new Angabe("kann_vorspulen", Typ.Wahrheit, "nein, solange die eigene Seilschaft am Berg ist"),
         new Angabe("abstieg", Typ.Wahrheit, "ja, wenn die Expedition abgebrochen ist und nur noch heruntersteigt, dann gibt es statt der drei Knöpfe oben nur Weiter"),
         new Angabe("heute", Typ.Text, "was die eigene Figur zuletzt im Lager mitbekommen hat, sonst leer"),
-        new Angabe("jetzt", Typ.Liste, "höchstens drei Dinge, je nr, titel und knoepfe (Texte)"),
-        new Angabe("berg", Typ.Objekt, "Umriss der Linie auf einer Fläche von 716 mal 372: titel, begangen und offen (Punkte des Wegs), lager (je name, hoehe, x, y, schild (Höhe des Schilds), steht, vorrat, leute), hier (die eigene Seilschaft am Berg, sonst leer), gipfel, karte"),
+        new Angabe("jetzt", Typ.Liste, "höchstens drei Dinge, je nr, titel, grund (warum das dran ist oder warum nichts, sonst leer) und knoepfe (Texte)"),
+        new Angabe("berg", Typ.Objekt, "Umriss der Linie auf einer Fläche von 716 mal 372: titel, begangen und offen (Punkte des Wegs), lager (je name, hoehe, x, y, schild (Höhe des Schilds), steht, vorrat, leute), hier (die eigene Seilschaft am Berg, sonst leer), gipfel, karte. In einer großen Wand statt dessen titel, karte und wand: umriss, toene (Relief, je Kästchen eine Ziffer) und spalten, fertig, offen, seile (Punkte), plaetze (je art unten, lager, geplant, band oder ziel, name, hoehe, x, y, schild, stand, leute) und hier"),
         new Angabe("gruppen", Typ.Liste, "Seilschaften, je nr, ort, leute (name, text, art, gesicht), traeger (fertiger Text, wie viele Hochträger dabei sind) und morgen (was sie heute tun, leer, solange sie am Berg ist)"),
         new Angabe("andere", Typ.Liste, "die selbst angelegten weiteren Teams, je name und wert"),
         new Angabe("wetterquelle", Typ.Text, "woher die Vorhersage kommt"),
         new Angabe("wetter", Typ.Liste, "fünf Tage, je tag, zeichen, wort und achtung"),
         new Angabe("vorraete", Typ.Liste, "je name, wert und art"),
+        new Angabe("ablauf", Typ.Liste, "der ganze Ablauf mit Lagern, je name, wert und stand (fertig, jetzt oder leer), sonst leer"),
         new Angabe("plan", Typ.Liste, "die nächsten Termine, je name und wert"))
     {
         Entscheidung("jetzt", "Ein Knopf unter Was jetzt (Antwort zeige)", d => W.JetztErledigen(Zahl(d, "nr"), Zahl(d, "knopf")), new Angabe("nr", Typ.Zahl, "nr des Dings"), new Angabe("knopf", Typ.Zahl, "Nummer des Knopfs"));

@@ -188,7 +188,7 @@ public sealed class Erzaehler
     public string Ortsname(int ort, bool? englisch = null)
     {
         bool en = englisch ?? _k.Texte.Sprache == Texte.Grundsprache; var g = _k.Gelaende!; if (ort >= 0 && _namen.OrtImSatz(g.Ordner, g.Orte[ort].Name, en) is { } name) return name; if (ort >= 0) ort = -1 - g.Orte[ort].Feld;
-        if (Lager?.Invoke(-1 - ort) is { } lager) return lager == 0 ? _k.Texte.HoleIn(en, "szene.basislager") : _k.Texte.HoleIn(en, "szene.lager", ("zahl", lager));
+        if (Lager?.Invoke(-1 - ort) is { } lager) return lager > 0 && g.Wand[-1 - ort] > 0 && g.OrteAmFeld(-1 - ort).Where(o => g.Orte[o].Art == "lager").Select(o => _namen.OrtImSatz(g.Ordner, g.Orte[o].Name, en)).FirstOrDefault(n => n is not null) is { } band ? band : lager == 0 ? _k.Texte.HoleIn(en, "szene.basislager") : _k.Texte.HoleIn(en, "szene.lager", ("zahl", lager));
         return _k.Texte.HoleIn(en, "szene.ort_hoehe", ("hoehe", _fmt.Meter(Math.Round(g.Z[-1 - ort] / 10.0) * 10)));
     }
     public string Linienname(string linie, bool? englisch = null) { bool en = englisch ?? _k.Texte.Sprache == Texte.Grundsprache; return _k.Gelaende!.Route(linie) is { } r ? _namen.RouteImSatz(_k.Gelaende.Ordner, r, en) ?? _k.Texte.HoleIn(en, "szene.die_route") : _k.Texte.HoleIn(en, "szene.eigene_linie"); }

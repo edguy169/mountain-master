@@ -170,6 +170,11 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .tragtiere h2 { font-size: 22px; font-weight: 600; margin-right: 8px; }
 .tragtiere .zahl { min-width: 130px; text-align: center; font-weight: 600; }
 .tragtiere .kosten { margin-left: auto; font-weight: 600; }
+.packsatz { flex: none; font-size: 20px; line-height: 1.35; min-height: 27px; } .packsatz strong { font-weight: 600; margin-right: 6px; }
+.packfehlt { flex: none; max-height: 132px; overflow-y: auto; padding: 12px 18px; border: 1px solid var(--achtung); border-radius: 4px; font-size: 17px; line-height: 1.4; scrollbar-width: thin; scrollbar-color: var(--rand) transparent; }
+.packfehlt h3 { display: flex; align-items: center; gap: 8px; font-size: 19px; font-weight: 600; color: var(--achtung); } .packfehlt strong { font-weight: 600; margin-right: 6px; }
+.packlager { flex: none; padding-top: 12px; border-top: 1px solid var(--kastenrand); display: flex; flex-direction: column; gap: 6px; font-size: 17px; }
+.packlager h3 { font-size: 19px; font-weight: 600; color: var(--sand); } .packlager .zeile2 { display: flex; justify-content: space-between; gap: 14px; } .packlager strong { font-weight: 600; } .packlager span { text-align: right; color: var(--hell); }
 .pack { gap: 8px; padding: 18px; }
 .pack .oben { display: flex; align-items: center; gap: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--kastenrand); }
 .pack h2 { font-size: 24px; font-weight: 600; line-height: 1.1; }
@@ -257,6 +262,12 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .ding { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; }
 .ding + .ding { border-left: 1px solid #B9AE97; padding-left: 28px; }
 .ding h3 { font-size: 24px; line-height: 1.14; font-weight: 600; }
+.ding .grund { font-size: 17px; line-height: 1.35; color: #45423A; max-width: 62ch; }
+.ablauf { display: flex; align-items: center; gap: 9px; font-size: 16px; color: var(--hell); }
+.ablauf i { width: 11px; height: 11px; flex: none; border-radius: 50%; border: 1.5px solid var(--leise); }
+.ablauf span { flex: 1; } .ablauf strong { font-weight: 500; }
+.ablauf.fertig i { background: var(--leise); }
+.ablauf.jetzt { color: var(--weiss); font-weight: 600; } .ablauf.jetzt strong { font-weight: 600; } .ablauf.jetzt i { background: var(--sand); border-color: var(--sand); }
 .streifen .hand { flex: 1 1 0; min-width: 0; max-height: 162px; overflow-y: auto; }
 .ding + .hand { padding-left: 28px; }
 .expedition .mitte { flex: 1; min-height: 0; display: flex; gap: 18px; }
@@ -265,9 +276,20 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .bergkarte .oben { display: flex; align-items: center; }
 .bergkarte h2 { font-size: 25px; line-height: 1; font-weight: 700; }
 .bergkarte .spaeter { position: absolute; z-index: 2; right: 40px; bottom: 18px; color: #45423A; }
-.zeichnungsflaeche { position: absolute; left: 22px; bottom: 0; width: 716px; height: 372px; }
+.zeichnungsflaeche { position: absolute; left: 22px; bottom: 0; width: 716px; height: 372px; transform-origin: 50% 100%; }
 .linien { position: absolute; inset: 0; width: 100%; height: 100%; }
 .bergbild.ohne .linien { position: static; }
+.wand .relief { position: absolute; inset: 0; width: 716px; height: 372px; -webkit-mask-image: linear-gradient(to right, transparent, #000 9%, #000 91%, transparent); }
+.wandkante { fill: none; stroke: #6B6353; stroke-width: 1.2; opacity: .5; }
+.wandseil { fill: none; stroke: #F4EFE2; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+.wandband { stroke: #45423A; stroke-width: 3; stroke-linecap: round; } .wandband.lager { stroke: #A32E22; stroke-width: 6; } .wandband.geplant { stroke: #A32E22; stroke-dasharray: 5 4; } .wandband.unten { stroke: #A32E22; stroke-width: 6; }
+.wandstrich { fill: none; stroke: #45423A; stroke-width: .8; opacity: .55; }
+.wandschild { position: absolute; transform: translateY(-50%); display: flex; align-items: center; gap: 8px; padding: 1px 7px; border-radius: 3px; background: rgba(228, 220, 200, .82); font-size: 15px; line-height: 1.25; color: #45423A; white-space: nowrap; }
+.wandschild strong { font-size: 16px; font-weight: 600; color: var(--tinte); } .wandschild.band strong { font-weight: 500; }
+.wandschild .koepfe { gap: 0; } .wandschild .koepfe .gesicht + .gesicht { margin-left: -9px; } .wandschild .vorrat { display: inline; padding: 0; margin-left: 8px; line-height: inherit; }
+.wandzeichen { position: absolute; right: 22px; top: 66px; display: flex; align-items: center; gap: 8px; padding: 2px 8px; border-radius: 3px; background: rgba(228, 220, 200, .82); font-size: 15px; color: #45423A; }
+.wand .oben h2 { position: relative; z-index: 1; }
+.wandzeichen .probe { width: 34px; height: 10px; }
 .lagerschild { position: absolute; display: flex; align-items: center; gap: 8px; font-size: 15px; line-height: 1.2; color: #45423A; white-space: nowrap; }
 .lagerschild strong { font-size: 16px; font-weight: 600; color: var(--tinte); }
 .lagerschild .koepfe { gap: 0; }

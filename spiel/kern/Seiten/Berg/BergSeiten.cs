@@ -54,8 +54,8 @@ public sealed class RouteSeite : BergplanSeite
         new Angabe("gemerkt", Typ.Liste, "eigene Linien für später, je nr und name"))
     {
         Auswahl("waehlen", "Eine Route in der Liste, noch einmal hebt es auf (Antwort werte)", Tu((_, d) => A.WaehleRoute(Text(d, "id"))), new Angabe("id", Typ.Text, "id der Route"));
-        Auswahl("planen", "Die gewählte Route planen (Antwort zeige)", _ => A.Frage is { } q && A.Offen(q) && A.PlaneRoute(q) ? Seitennamen.Ziel : null);
-        Auswahl("zeichnen", "Draw a line (Antwort zeige)", _ => { A.Dann(q => { if (W.TourLaeuft) A.BeginneUmplanen(q); else A.BeginneNeu(q, true); }); return Seitennamen.Linie; });
+        Auswahl("planen", "Die gewählte Route planen (Antwort zeige)", _ => A.Frage is { } q && A.Offen(q) && A.PlaneRoute(q) ? W.TourLaeuft ? W.NachRoute : Seitennamen.Ziel : null);
+        Auswahl("zeichnen", "Draw a line (Antwort zeige)", _ => { A.Dann(q => { if (W.TourLaeuft && !W.KannWechseln) A.BeginneUmplanen(q); else A.BeginneNeu(q, true); }); return Seitennamen.Linie; });
         Auswahl("vorschlagen", "Die Figur schlägt Linien vor (Antwort zeige)", _ => { A.Dann(A.SchlageVor); return Seitennamen.Linie; });
         Auswahl("weiter", "An einer gemerkten Linie weitermachen (Antwort zeige)", d => { int nr = Zahl(d, "nr"); A.Dann(q => A.MacheWeiter(q, nr)); return Seitennamen.Linie; }, new Angabe("nr", Typ.Zahl, "Nummer der Linie"));
         Auswahl("zurueck", "Der Pfeil neben dem Titel (Antwort zeige)", _ => W.TourLaeuft ? Seitennamen.Expedition : Seitennamen.Ziel);
@@ -88,8 +88,8 @@ public sealed class LinieSeite : BergplanSeite
         Auswahl("vorschlag", "Eine vorgeschlagene Linie nehmen (Antwort werte)", Tu((q, d) => A.NimmVorschlag(q, Zahl(d, "nr"))), nr);
         Auswahl("umweg", "Einen Umweg nehmen (Antwort werte)", Tu((q, d) => A.NimmUmweg(q, Zahl(d, "nr"))), nr);
         Auswahl("merken", "Save for later (Antwort zeige)", _ => { if (A.Frage is { } q && A.Offen(q)) A.Merke(q); return W.TourLaeuft ? W.TourSeite : Seitennamen.Route; });
-        Entscheidung("planen", "Diese Linie planen (Antwort zeige)", _ => A.Frage is { } q && A.Offen(q) && A.Plane(q) ? W.TourLaeuft ? W.TourSeite : W.KinderSeite(Seitennamen.Linie, true) ?? Seitennamen.Ziel : null);
-        Auswahl("zurueck", "Der Pfeil neben dem Titel (Antwort zeige)", _ => W.TourLaeuft ? W.TourSeite : W.KinderSeite(Seitennamen.Linie, false) ?? Seitennamen.Route);
+        Entscheidung("planen", "Diese Linie planen (Antwort zeige)", _ => A.Frage is { } q && A.Offen(q) && A.Plane(q) ? W.TourLaeuft ? W.NachRoute : W.KinderSeite(Seitennamen.Linie, true) ?? Seitennamen.Ziel : null);
+        Auswahl("zurueck", "Der Pfeil neben dem Titel (Antwort zeige)", _ => W.KannWechseln ? Seitennamen.Route : W.TourLaeuft ? W.TourSeite : W.KinderSeite(Seitennamen.Linie, false) ?? Seitennamen.Route);
     }
     protected override JsonObject Inhalt(Bergfrage q) => A.Linienseite(q);
     protected override JsonObject Leer() => new()

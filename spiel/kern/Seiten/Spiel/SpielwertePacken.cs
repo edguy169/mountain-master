@@ -11,17 +11,15 @@ namespace MountainMaster.Kern.Seiten.Spiel;
 public sealed partial class Spielwerte
 {
     private const string Essen = "essen";
-    private string Packschluessel => string.Join('|', _z.Gebiet, _z.Berg, _z.Linien.Gewaehlt is { Eigene: true } l ? string.Join(',', l.Felder) : Zielroute?.Id, _z.Jahr, _z.Monat, _z.Stil, _z.Frei, _z.Hochtraeger, string.Join(',', _z.Teams[0].Leute));
+    private string Packschluessel => string.Join('|', _z.Gebiet, _z.Berg, Planlinie is { Eigene: true } l ? string.Join(',', l.Felder) : Planlinie.Route, _z.Jahr, _z.Monat, _z.Stil, _z.Frei, _z.Hochtraeger, string.Join(',', _z.Teams[0].Leute));
     /// <summary>Die Linie, die man vorhat.</summary>
-    private Planlinie Planlinie => _z.Linien.Gewaehlt ?? new Planlinie { Route = _z.Route, Gegend = _z.Gebiet, Ziel = _z.Berg };
+    private Planlinie Planlinie => _t.Packt && _t.NeueLinie is { } neu ? neu : _z.Linien.Gewaehlt ?? new Planlinie { Route = _z.Route, Gegend = _z.Gebiet, Ziel = _z.Berg };
 
-    public void NeuPacken() { if (_t.Laeuft) return; Sicher(); _z.Packliste = null; _z.Tragtiere = null; Packe(); }
+    public void NeuPacken() { if (AufTour) return; Sicher(); _z.Packliste = null; _z.Tragtiere = null; Packe(); }
     /// <summary>Hat sich an Route, Zeit oder Team etwas geändert, wird neu gepackt. Sonst bleibt, was der Spieler verschoben hat.</summary>
     private void Packe()
     {
-        if (_z.Packliste is not null && _z.GepacktFuer == Packschluessel || !Betritt()) return; var leute = _z.Teams[0].Leute.Select(K).ToArray(); int n = leute.Length; var linie = _kern.Ansicht.LinieAus(Planlinie); var (auf, ab) = _kern.Wege(linie, _z.Berg, leute[0].Nummer);
-        var liste = _kern.Lagerplaner.Packliste; var rechnung = _kern.Unterwegs.Rechnung; double ration = _kern.Lagerregeln.RationKg, hoch = auf.Stellen.Max(s => (double)_kern.Gelaende!.Z[s.FeldBis]);
-        var p = liste.Baue(Kern.Packliste.Felder(auf, rechnung, Anfang), Kern.Packliste.Felder(ab, rechnung, Anfang), leute.Select(k => ((double)k[Faehigkeit.Fels], (double)k[Faehigkeit.Eis])).ToArray(), _z.Jahr, (Stil)(5 - (int)_z.Stil), _z.Frei, lagerAusMaterial: MitLagern, hochtraeger: _z.Hochtraeger, naechteMindestens: Kindernaechte);
+        if (_z.Packliste is not null && _z.GepacktFuer == Packschluessel || !Betritt()) return; var leute = _z.Teams[0].Leute.Select(K).ToArray(); int n = leute.Length; var (p, hoch) = Bedarf(); var liste = _kern.Lagerplaner.Packliste; double ration = _kern.Lagerregeln.RationKg;
         var packs = leute.Select(_ => new List<Packstueck>()).ToList(); var bleibt = new List<Packstueck>(); var gemeinsam = new List<Packstueck>();
         foreach (var z in p.Zeilen.Where(z => !z.FuerHochtraeger))
         {
@@ -35,6 +33,13 @@ public sealed partial class Spielwerte
         if (Lehre?.Hat("wand") == true && Kindernaechte > 0 && packs.All(p => p.All(x => x.Teil != Teil.Nachzug)) && _kern.Lagerplaner.Packliste.Markt.Teil(Teil.Nachzug).Modelle.LastOrDefault(m => m.GibtEs(_z.Jahr)) is { } zug) packs[^1].Add(new Packstueck { Teil = Teil.Nachzug, Modell = zug.Id, Kg = zug.Kg });      // in Kalifornien ziehen sie die Säcke nach
         packs.Add(bleibt); _z.Packliste = packs; _z.Naechte = p.Naechte; _z.GepacktFuer = Packschluessel;
     }
+    /// <summary>Was die eigene Figur für diese Linie, dieses Team und diese Zeit für nötig hält, und wie hoch es hinaufgeht.</summary>
+    private (Packergebnis Liste, double Hoch) Bedarf()
+    {
+        if (_bedarfFuer == Packschluessel && _bedarf is { } da) return da; var leute = _z.Teams[0].Leute.Select(K).ToArray(); var (auf, ab) = _kern.Wege(_kern.Ansicht.LinieAus(Planlinie), _z.Berg, leute[0].Nummer); var rechnung = _kern.Unterwegs.Rechnung; double hoch = auf.Stellen.Max(s => (double)_kern.Gelaende!.Z[s.FeldBis]);
+        _bedarfFuer = Packschluessel; return (_bedarf = (_kern.Lagerplaner.Packliste.Baue(Kern.Packliste.Felder(auf, rechnung, Anfang), Kern.Packliste.Felder(ab, rechnung, Anfang), leute.Select(k => ((double)k[Faehigkeit.Fels], (double)k[Faehigkeit.Eis])).ToArray(), _z.Jahr, (Stil)(5 - (int)_z.Stil), _z.Frei, lagerAusMaterial: MitLagern, hochtraeger: _z.Hochtraeger, naechteMindestens: Kindernaechte), hoch)).Value;
+    }
+    private (Packergebnis Liste, double Hoch)? _bedarf; private string? _bedarfFuer;
     private double[] Kann(IReadOnlyList<Kletterer> leute, double hoehe) => leute.Select(k => _kern.Unterwegs.Regeln.KannTragen(k[Faehigkeit.Kraft], hoehe, Bewegungsregeln.Lastgelaende.Steil)).ToArray();
 
     private string Teilname(Packstueck x)
@@ -45,17 +50,18 @@ public sealed partial class Spielwerte
 
     public JsonObject Packliste()
     {
-        Sicher(); if (!_t.Laeuft) Packe(); var leute = _t.Laeuft ? Seilschaft.Select(m => m.Nummer).ToList() : _z.Teams[0].Leute; var packs = _t.Laeuft ? Rucksaecke() : _z.Packliste ?? leute.Select(_ => new List<Packstueck>()).Append(new()).ToList();
-        bool karte = _t.Laeuft || Betritt(); double hoch = karte && _kern.Gelaende is { } g && _kern.Ansicht.LinieAus(Planlinie) is var l ? l.Felder.Max(f => (double)g.Z[f]) : Berg.Hoehe; var kann = karte ? Kann(leute.Select(K).ToArray(), hoch) : leute.Select(_ => double.MaxValue).ToArray(); bool gezogen = packs.Any(p => p.Any(x => x.Teil == Teil.Nachzug));
+        Sicher(); if (!AufTour) Packe(); var leute = AufTour ? Seilschaft.Select(m => m.Nummer).ToList() : _z.Teams[0].Leute; var packs = AufTour ? Rucksaecke() : _z.Packliste ?? leute.Select(_ => new List<Packstueck>()).Append(new()).ToList();
+        bool karte = AufTour || Betritt(); double hoch = karte && _kern.Gelaende is { } g && _kern.Ansicht.LinieAus(Planlinie) is var l ? l.Felder.Max(f => (double)g.Z[f]) : Berg.Hoehe; var kann = karte ? Kann(leute.Select(K).ToArray(), hoch) : leute.Select(_ => double.MaxValue).ToArray(); bool gezogen = packs.Any(p => p.Any(x => x.Teil == Teil.Nachzug));
         var aus = new JsonObject
         {
-            ["auf_tour"] = _t.Laeuft,
+            ["auf_tour"] = AufTour,
             ["spalten"] = Liste(packs.Select((teile, i) =>
             {
-                double kg = teile.Sum(x => x.Kg); bool person = i < leute.Count; var o = new JsonObject { ["name"] = person ? K(leute[i]).Name : T("seite.spiel_bleibt", ("ort", Startort)), ["gewicht"] = Fmt.Gewicht(kg), ["zu_viel"] = person && !gezogen && kg > kann[i], ["teile"] = Liste(teile.Select(x => new JsonObject { ["name"] = Teilname(x), ["gewicht"] = Fmt.Gewicht(x.Kg) })) };
+                double kg = teile.Sum(x => x.Kg); bool person = i < leute.Count; var o = new JsonObject { ["name"] = person ? K(leute[i]).Name : T("seite.spiel_bleibt", ("ort", Startort)), ["gewicht"] = Fmt.Gewicht(kg), ["zu_viel"] = person && !gezogen && kg > kann[i], ["teile"] = Liste(teile.Select(x => new JsonObject { ["name"] = Teilname(x), ["gewicht"] = Fmt.Gewicht(x.Kg), ["wofuer"] = Wofuer(x.Teil) })) };
                 if (person) o["gesicht"] = Gesicht(leute[i]); return o;
             })),
         };
+        aus["gepackt"] = AufTour || !karte ? "" : T(leute.Count == 1 ? "seite.pack_gepackt_allein" : "seite.pack_gepackt", ("name", K(leute[0]).Vorname), ("route", Linienname(Planlinie))); aus["fehlt"] = AufTour || !karte ? new JsonArray() : Fehlendes(); aus["lager"] = AufTour || !karte ? new JsonArray() : Lagerbedarf();
         aus["tragtiere"] = Kolonnenseite() is { } tiere ? new JsonArray(tiere) : new JsonArray(); return aus;
     }
 
@@ -78,7 +84,7 @@ public sealed partial class Spielwerte
 
     public void Verschieben(int von, int teil, int nach)
     {
-        if (_t.Laeuft) { GibWeiter(von, teil, nach); return; } if (_z.Packliste is not { } p || von < 0 || von >= p.Count || nach < 0 || nach >= p.Count || von == nach || teil < 0 || teil >= p[von].Count) return;
+        if (AufTour) { GibWeiter(von, teil, nach); return; } if (_z.Packliste is not { } p || von < 0 || von >= p.Count || nach < 0 || nach >= p.Count || von == nach || teil < 0 || teil >= p[von].Count) return;
         var x = p[von][teil]; p[von].RemoveAt(teil); if (x.Teil == Essen && p[nach].FirstOrDefault(y => y.Teil == Essen) is { } da) { da.Menge += x.Menge; da.Kg += x.Kg; } else p[nach].Add(x); if (Kinderplanung) Lehre!.Getan("packen");
     }
 

@@ -46,6 +46,8 @@ public sealed class Zustand
     public Expeditionsart Stil { get; set; } = Expeditionsart.Alpinstil;
     /// <summary>Niemand zieht sich an einem Haken hoch (P126).</summary>
     public bool Frei { get; set; }
+    /// <summary>Statt einer Route: erst ansehen. Die Tour beginnt dann am Ausgangspunkt ohne Linie.</summary>
+    public bool ErstAnsehen { get; set; }
     /// <summary>Wie viele Hochträger mitgehen, 0 wo es keine gibt oder der Stil keine hat.</summary>
     public int Hochtraeger { get; set; }
     /// <summary>Vom Spieler gewählte Zahl der Tragtiere, null nimmt den Vorschlag des Leiters (P349).</summary>
@@ -94,6 +96,11 @@ public sealed class Tourstand
     public Abenteuerstandseite? Abenteuer { get; set; }
     /// <summary>Gerade läuft nur eine Erkundung, die eigentliche Tour kommt danach.</summary>
     public bool Erkundet { get; set; }
+    /// <summary>Sie sehen sich den Berg erst an und haben noch keine Route.</summary>
+    public bool OhneRoute { get; set; }
+    /// <summary>Unten wird gerade für diese neue Linie gepackt. Sie gilt erst, wenn das fertig ist.</summary>
+    public bool Packt { get; set; }
+    public Planlinie? NeueLinie { get; set; }
     /// <summary>So viele Tage vergingen vor der Erkundung unten und mit ihr, für den Bericht.</summary>
     public int TageGewartet { get; set; }
     public int TageErkundet { get; set; }

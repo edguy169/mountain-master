@@ -62,8 +62,11 @@ public sealed partial class Spielkern
         // Reicht die Kraft auf keinem Weg für den Gipfel, planen sie trotzdem und sehen, wie weit sie kommen. Ob sie es sich zutrauen, ist nicht Sache des Plans
         // Ist der Gipfeltag sonst nicht zu schaffen, plant er auch über dem letzten Lager feste Seile, so wie in der Rinne am Lhotse (P98, EICHEN-C)
         // Gibt es so keine Reihe von Lagern, nimmt er die am wenigsten gefährlichen Plätze, wie es an Annapurna und K2 alle taten (EICHEN-B, Frage im Bericht)
-        Expeditionsplan? plan = null; foreach (bool kraft in new[] { true, false }) { foreach (double notfalls in Lagerplaner.NotfallsGefahr.Prepend(ruhig)) { ruhig = notfalls; foreach (bool seile in new[] { false, true }) { foreach (double langsam in leute.Select(l => (double)l.Wer[Faehigkeit.Ausdauer]).Distinct().Order()) if ((plan = Expeditionsplaner.Plane(chef.Jetzt(wann), team, karte.Profil(langsam, beginn, flaschen, sicher, grau, leute.Where(l => !hochtraeger.Contains(l.Nummer)).Min(l => (double)l.Wer[Faehigkeit.Ausdauer]), Traegt, kraft ? Gipfelkraft : null, kraft ? Angriff : null, seile), beginn.Year, flaschen, zufall: zufall, reserve: reserve, zahl: zahl, mehrRunden: mehrRunden, nurDieExpedition: nurDieExpedition)) is not null) break; if (plan is not null) { plan = plan with { Gipfelseile = seile }; break; } } if (plan is not null) break; } if (plan is not null) break; } if (plan is null) return null;
+        bool ZuLang(Expeditionsplan p) { karte.Setze(p.Lager.Select(l => karte.Stellen[l.Platz]).ToArray()); var b = karte.Etappe(p.Lager.Count, DateOnly.FromDateTime(gut), flaschen); return b.Steil >= .5 && b.Stunden + b.StundenHinunter > LangerGipfeltag; }
+        // In einer großen Wand, in der es oben länger als einen Tag dauern würde, rückt er mit einem Lager mehr näher heran (SPIELTEST-1)
+        var plan = Suche(null); if (plan is not null && ZuLang(plan)) plan = Suche(WandtagHoechstens) ?? plan; if (plan is null) return null;
         karte.Setze(plan.Lager.Select(l => karte.Stellen[l.Platz]).ToArray()); return new(plan, karte, linie);
+        Expeditionsplan? Suche(double? gipfeltag) { double ruhigVorher = ruhig; Expeditionsplan? plan = null; foreach (bool kraft in new[] { true, false }) { foreach (double notfalls in Lagerplaner.NotfallsGefahr.Prepend(ruhig)) { ruhig = notfalls; foreach (bool seile in gipfeltag is null ? new[] { false, true } : new[] { false }) { foreach (double langsam in leute.Select(l => (double)l.Wer[Faehigkeit.Ausdauer]).Distinct().Order()) if ((plan = Expeditionsplaner.Plane(chef.Jetzt(wann), team, karte.Profil(langsam, beginn, flaschen, sicher, grau, leute.Where(l => !hochtraeger.Contains(l.Nummer)).Min(l => (double)l.Wer[Faehigkeit.Ausdauer]), Traegt, kraft ? Gipfelkraft : null, kraft ? Angriff : null, seile) with { GipfeltagHoechstens = gipfeltag }, beginn.Year, flaschen, zufall: zufall, reserve: reserve, zahl: zahl, mehrRunden: mehrRunden, nurDieExpedition: nurDieExpedition)) is not null) break; if (plan is not null) { plan = plan with { Gipfelseile = seile }; break; } } if (plan is not null) break; } if (plan is not null) break; } if (plan is null) ruhig = ruhigVorher; return plan; }
     }
 
     private static readonly Person _gewoehnlich = new(Enumerable.Repeat(5.0, 10).ToArray());
@@ -98,7 +101,7 @@ public sealed partial class Spielkern
     private void BeendeExpedition(double reste) { if (Expedition is { } alt) { WerNochDraussenIst(alt, reste); Entlasse(alt); } VergissExpedition(); }
     private void VergissExpedition() { Expedition = null; _expeditionskarte = null; _expeditionslinie = null; _etappe = null; _etappenauftrag = null; }
 
-    private Expedition Verbinde(Expedition x) { x.AndereRoute = SucheAndereRoute; x.Genau = NimmEtappe; x.Umplanen = Umplanen; x.KleineresZiel = SucheKleineresZiel; return MitUmstaenden(x); }
+    private Expedition Verbinde(Expedition x) { x.Hakenregeln = Unterwegs.Regeln.Haken; x.AndereRoute = SucheAndereRoute; x.Genau = NimmEtappe; x.Umplanen = Umplanen; x.KleineresZiel = SucheKleineresZiel; return MitUmstaenden(x); }
 
     /// <summary>Eine andere Linie zum selben Gipfel, gesucht auf der Karte des Leiters (P171, P225). Er nimmt nur, was ihm bekannt genug ist, und keine, die fast dieselbe ist.</summary>
     private Routenplan? SucheAndereRoute(Expedition x)
@@ -113,6 +116,13 @@ public sealed partial class Spielkern
         return null;
     }
 
+    /// <summary>Der Spieler nimmt eine andere Linie zum selben Berg, während schon etwas steht (P171). Lager, die auch darauf liegen, bleiben. Falsch, wenn dort keine Lager gehen.</summary>
+    public bool BaueUm(Expedition x, Linie linie)
+    {
+        var leute = x.Da.Select(l => l.M).ToArray(); var ht = x.Da.Where(l => l.Hochtraeger).Select(l => l.Nummer).ToHashSet(); if (PlaneExpedition(x.Leiter, leute, ht, linie, x.Heute, x.Plan.Flaschen, x.Plan.Reserve) is not { } v) return false; var (neu, rekord) = WasNeuWaere(v.Linie, x.Plan.Flaschen, x.Heute.AddDays((int)v.Plan.Tage));
+        x.Umstellen(new Routenplan(v.Plan, v.Karte, l => { (_expeditionskarte, _expeditionslinie) = (v.Karte, v.Linie); return FeldVon(v.Karte, l); }, 0, 0, neu, rekord)); return true;
+    }
+
     // ---- Wer mit dem Spieler geht, wird Feld für Feld gerechnet (P117, P222) ------------------------------------------------------------------------------------
 
     /// <summary>
@@ -124,13 +134,19 @@ public sealed partial class Spielkern
         if (x.Da.FirstOrDefault(l => l.M.Spieler) is not { } ich || auftraege.FirstOrDefault(a => a.Wer == ich.Nummer) is not { Wer: > 0 } a || a.Nach == a.Von) return null; bool zurueck = a.Was is Tagwerk.LastenTragen or Tagwerk.WegVorbereiten or Tagwerk.SeilePruefen or Tagwerk.Gipfelgang; int von = Math.Min(a.Von, a.Nach), bis = Math.Max(a.Von, a.Nach);
         var mit = auftraege.Where(b => b.Was == a.Was && b.Von == a.Von && b.Nach == a.Nach && b.Gruppe == a.Gruppe).Select(b => x.Von(b.Wer)).Where(l => l.Da).ToArray(); bool arbeit = a.Was == Tagwerk.WegVorbereiten; double wegtage = arbeit ? x.P.Aufbau.Wegtage(x.Berg.Etappe(von, x.Heute, false)) : 1; var heute = arbeit ? x.WegHeute(mit, bis) : default;
         var f = _expeditionskarte!.Felder(von, bis, arbeit ? (x.Lager[bis].Weg + heute.Tage) / wegtage : 1); if (f.Length < 2) return null; if (arbeit) _expeditionskarte.HaengeSeile(f, bis, x.Heute); _etappenweg = arbeit ? heute.Tage : 0; var regeln = Unterwegs.Regeln;
-        var auf = Weg.Ueber(Gelaende!, f, regeln, Welt!.Jahr.Steht, "expedition"); var ab = auf.HatPendel ? auf.Hinunter("expedition", Unterwegs.Fixseile.Liegt) : Weg.Ueber(Gelaende!, f.Reverse().ToArray(), regeln, Welt.Jahr.Steht, "expedition"); double los = a.Was == Tagwerk.Gipfelgang ? Math.Max(0, Leiterregeln.Aufbruch(x.Jetzt(mit[0]), auf.Stellen.Sum(s => s.Minuten) / 60) ?? 3) : x.Aufbruch(mit, a.Von, a.Nach, zurueck ? .8 : .5);
+        var auf = Weg.Ueber(Gelaende!, f, regeln, Welt!.Jahr.Steht, "expedition"); var ab = auf.HatPendel ? auf.Hinunter("expedition", Unterwegs.Fixseile.Liegt) : Weg.Ueber(Gelaende!, f.Reverse().ToArray(), regeln, Welt.Jahr.Steht, "expedition"); var stueck = x.Berg.Etappe(Math.Min(von, x.Letztes), x.Heute, false); bool wand = stueck.Steil >= .5 && !stueck.Eis, tage = a.Was == Tagwerk.Gipfelgang && wand && stueck.Stunden + stueck.StundenHinunter > LangerGipfeltag;
+        double los = a.Was == Tagwerk.Gipfelgang ? Math.Max(0, Leiterregeln.Aufbruch(x.Jetzt(mit[0]), auf.Stellen.Sum(s => s.Minuten) / 60) ?? 3) : x.Aufbruch(mit, a.Von, a.Nach, zurueck ? .8 : .5);
+        // In einer Felswand klettert keiner im Dunkeln los, sie warten, bis es hell wird. Dauert es länger als einen Tag, biwakieren sie unterwegs, statt am Abend umzukehren (SPIELTEST-1)
+        if (wand) los = Math.Max(los, Math.Ceiling((Vorausschau.Hell(x.Heute.ToDateTime(new TimeOnly(12, 0))).Von - x.Heute.ToDateTime(TimeOnly.MinValue)).TotalHours * 2) / 2);
         var t = NeueTour(new Tourverlauf { Gegend = Welt.Gelaende.Ordner, Beginn = x.Heute, BeginnUhr = los, Ausgangspunkt = f[0], Expedition = true }); var fuehrer = Leiterregeln.Gruppenfuehrer(mit.Select(x.Jetzt).ToArray(), auf.Stellen.Max(s => s.Wert), x.Jetzt(x.Chef)).Nummer;
-        var g = new Berggruppe { Auf = auf, Ab = ab, Art = Gruppenart.Expedition, Auftrag = true, Leiter = x.Jetzt(x.Chef), Beginn = x.Heute.ToDateTime(TimeOnly.MinValue).AddHours(los), Fuehrer = mit.First(l => l.Nummer == fuehrer).M, Gipfeltag = a.Was == Tagwerk.Gipfelgang, NurHin = !zurueck && a.Nach > a.Von, NurHinunter = a.Nach < a.Von, Neuland = x.Neuland };
+        var g = new Berggruppe { Auf = auf, Ab = ab, Art = Gruppenart.Expedition, Auftrag = true, Leiter = x.Jetzt(x.Chef), Beginn = x.Heute.ToDateTime(TimeOnly.MinValue).AddHours(los), Fuehrer = mit.First(l => l.Nummer == fuehrer).M, Gipfeltag = a.Was == Tagwerk.Gipfelgang, NurHin = !zurueck && a.Nach > a.Von, NurHinunter = a.Nach < a.Von, Neuland = x.Neuland, Frei = x.Frei == true };
         // Funk haben sie, wenn die Expedition welchen hat. ANNAHME: Aus dem Lager nehmen sie je Kopf eine Einheit Medizin mit, der Rest kommt zurück
-        g.Funk = x.Funk; g.Medizin = Math.Min(x.Lager[0].Medizin, mit.Length); x.Lager[0].Medizin -= g.Medizin; g.Leute.AddRange(mit.Select(l => l.M)); (t.Rivale, t.Zuschauer) = (x.RivaleDa!(x), x.ZuschauerBei!(x, von)); if (arbeit) LegtSeile(g, von, bis, x.Lager[bis].Weg / wegtage, heute.Stunden); t.Beginne(g);
+        g.Funk = x.Funk; g.Medizin = Math.Min(x.Lager[0].Medizin, mit.Length); x.Lager[0].Medizin -= g.Medizin; g.Leute.AddRange(mit.Select(l => l.M));
+        // Essen nehmen sie aus dem Lager mit, für heute einen Tag, für mehrere Tage in der Wand so viel, wie die dauern, und zwei dazu
+        double fuerTage = tage ? Math.Ceiling((stueck.Stunden + stueck.StundenHinunter) / 10) + 2 : 1.5; foreach (var l in mit) { double nimmt = Math.Clamp(fuerTage - l.M.Rationen, 0, x.Lager[a.Von].Rationen / mit.Length); l.M.Rationen += nimmt; x.Lager[a.Von].Rationen -= nimmt; }
+        (t.Rivale, t.Zuschauer) = (x.RivaleDa!(x), x.ZuschauerBei!(x, von)); if (arbeit) LegtSeile(g, von, bis, x.Lager[bis].Weg / wegtage, heute.Stunden); t.Beginne(g);
         // Wer nur für den Tag am Weg arbeitet oder trägt, dreht rechtzeitig um, auch wenn er nicht ganz hinkommt
-        if (zurueck && g.Umkehrzeit is null) { var (_, dunkel) = Vorausschau.Hell(g.Beginn); var spaet = g.Beginn.Date.AddHours(Leiterregeln.Umkehrzeit(x.Jetzt(x.Chef), (dunkel - g.Beginn.Date).TotalHours, g.PlanZurueck!.Stunden)); g.Umkehrzeit = spaet > g.Beginn.AddHours(1) ? spaet : g.Beginn.AddHours(4); }
+        if (tage) g.Umkehrzeit = null; else if (zurueck && g.Umkehrzeit is null) { var (_, dunkel) = Vorausschau.Hell(g.Beginn); var spaet = g.Beginn.Date.AddHours(Leiterregeln.Umkehrzeit(x.Jetzt(x.Chef), (dunkel - g.Beginn.Date).TotalHours, g.PlanZurueck!.Stunden)); g.Umkehrzeit = spaet > g.Beginn.AddHours(1) ? spaet : g.Beginn.AddHours(4); }
         _etappe = t; _etappenauftrag = a; return t;
     }
 
@@ -143,6 +159,8 @@ public sealed partial class Spielkern
         var zwei = g.Leute.OrderBy(l => l.Wer[Faehigkeit.Ausdauer]).Take(2).ToArray(); double weg = Vorausschau.Strecke(zwei, g.Auf, g.Beginn, false, false).Stunden + Vorausschau.Strecke(zwei, g.Ab, g.Beginn, true, false).Stunden;
         foreach (var s in neu) s.Seilarbeit = Math.Max(0, stunden - weg) * s.Minuten / minuten; Vorausschau.Vergiss();
     }
+    /// <summary>ANNAHME: Dauern Hinweg und Rückweg am Gipfeltag länger, planen sie im steilen Fels mit Nächten in der Wand.</summary>
+    private const double LangerGipfeltag = 18, WandtagHoechstens = 12;
     private double _etappenweg;
     /// <summary>Welchen Teil vom Stück, das sie sich vorgenommen hatten, sie heute geschafft haben. Wo sie umgekehrt sind, hört das Seil auf.</summary>
     private double Seilstueck(Bergtour t, Expedition x, Tagesauftrag a)

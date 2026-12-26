@@ -45,7 +45,42 @@
   function px(x, y) { return { left: x + 'px', top: y + 'px' }; }
 
   // ---- Expedition ----
+  /** Ist das Blatt niedriger als die Zeichnung, wird sie kleiner, statt oben abgeschnitten zu sein. */
+  function passt(karte) {
+    var blatt = karte.querySelector('.blatt'), z = karte.querySelector('.zeichnungsflaeche');
+    new ResizeObserver(function () { var m = Math.min(1, blatt.clientHeight / 372); z.style.transform = m < 1 ? 'scale(' + m + ')' : ''; }).observe(blatt);
+    return karte;
+  }
+  /** Die Wand von vorn: Licht und Schatten aus der Karte, die Linie hinauf, Bänder und Schlafplätze mit Namen. */
+  function wandzeichnung(b) {
+    var w = b.wand, zeilen = w.toene.length / w.spalten, bild = document.createElement('canvas'); bild.width = w.spalten; bild.height = zeilen; bild.className = 'relief';
+    var z = bild.getContext('2d'), daten = z.createImageData(w.spalten, zeilen);
+    for (var i = 0; i < w.toene.length; i++) { var n = +w.toene[i] / 9; daten.data[4 * i] = 146 + n * 72; daten.data[4 * i + 1] = 134 + n * 70; daten.data[4 * i + 2] = 112 + n * 66; daten.data[4 * i + 3] = 255; }
+    z.putImageData(daten, 0, 0);
+    bild.style.clipPath = 'polygon(' + [[0, 372]].concat([[0, w.umriss[0][1]]], w.umriss, [[716, w.umriss[w.umriss.length - 1][1]], [716, 372]]).map(function (p) { return (p[0] / 7.16).toFixed(2) + '% ' + (p[1] / 3.72).toFixed(2) + '%'; }).join(',') + ')';
+    function feld(breite, hoehe, teile, k) { var e = svg('svg', { viewBox: '0 0 ' + breite + ' ' + hoehe, 'aria-hidden': 'true', class: k }); teile.forEach(function (x) { e.appendChild(x); }); return e; }
+    var teile = [svg('path', { d: pfad(w.umriss), class: 'wandkante' })], hier = w.hier.hoehe ? w.hier : null;
+    if (w.seile.length > 1) teile.push(svg('path', { d: pfad(w.seile), class: 'wandseil' }));
+    if (w.offen.length > 1) teile.push(svg('path', { d: pfad(w.offen), class: 'berglinie-offen' }));
+    if (w.fertig.length > 1) teile.push(svg('path', { d: pfad(w.fertig), class: 'berglinie' }));
+    w.plaetze.forEach(function (p) {
+      if (p.art !== 'ziel') teile.push(svg('path', { d: 'M' + (p.x - 11) + ',' + p.y + 'h22', class: 'wandband ' + p.art }));
+      teile.push(svg('path', { d: 'M' + (p.x - 16) + ',' + p.y + 'L' + (p.x - 34) + ',' + p.schild + 'H252', class: 'wandstrich' }));
+    });
+    if (hier) teile.push(svg('circle', { cx: hier.x, cy: hier.y, r: 7, class: 'hier' }));
+    function koepfe(l) { return l.length ? h('span', '.koepfe', null, l.map(function (g) { return B.gesicht(g, '.rundbild.g30'); })) : null; }
+    return passt(h('section', '.papier.bergkarte.wand', null, h('div', '.blatt', null, [
+      h('div', '.oben', null, [h('h2', '', null, b.titel), h('span', '.spaeter', null, h('button', '.tinte.niedrig', { bei: s('expedition', 'in_3d'), aus: !b.karte, merk: 'in_3d' }, t('seite.alle_in_3d')))]),
+      h('div', '.zeichnungsflaeche', null, [
+        bild, feld(716, 372, teile, 'linien'),
+        w.plaetze.map(function (p) { return h('div', '.wandschild.' + p.art, { stil: { right: '468px', top: p.schild + 'px' } }, [koepfe(p.leute), h('span', '', null, [h('strong', '', null, p.name), ' ' + p.hoehe, p.stand ? h('span', '.vorrat', null, p.stand) : null])]); }),
+        hier ? h('div', '.lagerschild.hier', { stil: { left: (hier.x + 16) + 'px', top: Math.min(hier.y - 10, 332) + 'px' } }, [koepfe(hier.leute), h('span', '', null, h('strong', '', null, hier.hoehe))]) : null,
+        w.seile.length > 1 ? h('div', '.wandzeichen', null, [feld(34, 10, [svg('path', { d: 'M4,5H30', class: 'wandseil' }), svg('path', { d: 'M4,5H30', class: 'berglinie' })], 'probe'), t('seite.expedition_seile')]) : null
+      ])
+    ])));
+  }
   function bergzeichnung(b) {
+    if (b.wand) return wandzeichnung(b);
     var teile = [svg('path', { d: pfad(b.offen), class: 'berglinie-offen' }), svg('path', { d: pfad(b.begangen), class: 'berglinie' })];
     b.lager.forEach(function (l) { teile.push(svg('path', { d: 'M' + (l.x - 10) + ',' + l.y + 'L' + l.x + ',' + (l.y - 17) + 'L' + (l.x + 10) + ',' + l.y + 'Z', class: l.steht ? 'zelt' : 'zelt-geplant' })); });
     var hier = b.hier.hoehe ? b.hier : null;
@@ -57,13 +92,13 @@
         h('span', '', null, [h('strong', '', null, o.name), ' ' + o.hoehe, o.vorrat ? h('span', '.vorrat', null, o.vorrat) : null])
       ]);
     }
-    return h('section', '.papier.bergkarte', null, h('div', '.blatt', null, [
+    return passt(h('section', '.papier.bergkarte', null, h('div', '.blatt', null, [
       h('div', '.oben', null, [h('h2', '', null, b.titel), h('span', '.spaeter', null, h('button', '.tinte.niedrig', { bei: s('expedition', 'in_3d'), aus: !b.karte, merk: 'in_3d' }, t('seite.alle_in_3d')))]),
       h('div', '.zeichnungsflaeche', null, [
         B.umriss(b.begangen.concat(b.offen.slice(1)), 716, 372, teile), b.lager.map(schild), schild(b.gipfel),
         hier ? h('div', '.lagerschild.hier', { stil: hier.x > 500 ? { right: (716 - hier.x + 16) + 'px', top: Math.min(hier.y + 6, 332) + 'px' } : { left: (hier.x + 16) + 'px', top: Math.min(hier.y + 6, 332) + 'px' } }, [h('span', '.koepfe', null, hier.leute.map(function (g) { return B.gesicht(g, '.rundbild.g30'); })), h('span', '', null, h('strong', '', null, hier.hoehe))]) : null
       ])
-    ]));
+    ])));
   }
 
   B.seiten.expedition = function (d) {
@@ -72,9 +107,10 @@
     var jetzt = d.jetzt.length ? d.jetzt.map(function (j, i) {
       return h('div', '.ding', null, [
         h('h3', '', null, j.titel),
+        j.grund ? h('p', '.grund', null, j.grund) : null,
         h('div', '.knoepfe', null, j.knoepfe.map(function (k, n) { return tinte(k, s(e, 'jetzt', { nr: j.nr, knopf: n }), i === 0 && n === 0, 'jetzt' + j.nr + '_' + n); }))
       ]);
-    }) : h('div', '.ding', null, h('h3', '', null, t('seite.expedition_nichts')));
+    }) : null;
     return rahmen(e, d.leiste, !d.kann_vorspulen ? null : d.abstieg ? h('button', '.spulen.haupt', { bei: vor('ereignis'), merk: 'ereignis' }, [t('seite.expedition_hinunter'), B.zeichen('vor', 18, 1.7)]) : [
       h('button', '.spulen', { bei: vor('tag'), merk: 'tag' }, t('seite.expedition_tag')),
       h('button', '.spulen', { bei: vor('woche'), merk: 'woche' }, t('seite.expedition_woche')),
@@ -107,7 +143,7 @@
           }))
         ]),
         h('section', '.kasten.vorrat', null, [kastenkopf(t('seite.expedition_vorraete'), weiter(t('seite.expedition_alle'), s(e, 'vorraete'))), d.vorraete.map(function (v) { return paar(v.name, v.wert, v.art); })]),
-        h('section', '.kasten.vorrat', null, [kastenkopf(t('seite.expedition_plan'), weiter(t('seite.expedition_aendern'), s(e, 'plan'))), d.plan.map(function (v) { return paar(v.name, v.wert); })])
+        h('section', '.kasten.vorrat', null, [kastenkopf(t('seite.expedition_plan'), weiter(t('seite.expedition_aendern'), s(e, 'plan'))), d.ablauf.map(function (v) { return h('div', '.ablauf' + (v.stand ? '.' + v.stand : ''), null, [h('i'), h('span', '', null, v.name), h('strong', '', null, v.wert)]); }), d.ablauf.length && d.plan.length === 2 ? paar(d.plan[0].name + ' ' + d.plan[0].wert, d.plan[1].name + ' ' + d.plan[1].wert) : d.plan.map(function (v) { return paar(v.name, v.wert); })])
       ])
     ]));
   };
