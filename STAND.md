@@ -96,6 +96,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | WM-RUHM | World Mode, Thema Ruhm. Auftrag `spiel/AUFTRAG_WM_THEMEN.md` | Fertig am 26.12.2026, geprüft und angenommen. Alle fünf Pakete gebaut, Anfragen 32, 41, 55 und 61 erledigt. Die Seiten dafür fehlen noch (Anfragen 44 bis 48). 17 Fragen mit Vorschlag in `spiel/BERICHT_WM_RUHM.md` |
 | WM-PLANUNG | World Mode, Thema Planung. Auftrag `spiel/AUFTRAG_WM_THEMEN.md` | Fertig, geprüft und angenommen (26.12.2026), Nachtrag P350 freigegeben. Bericht `spiel/BERICHT_WM_PLANUNG.md` |
 | RED4-C, RED4-K | Doppelte Prüfung von Beziehungen, Ruhm und Planung. Auftrag `spiel/AUFTRAG_RED.md`, Runde 4 | Freigegeben am 26.12.2026 |
+| RED4-K | Konzept gegen Code: Regeln aus Konzept v452 gesammelt, Liste in `spiel/RED_K_LISTE_WM.md` ab K332 | Läuft seit 26.12.2026 |
 | RED4-C | Prüfung Code, Beziehungen, Ruhm und Planung. Bericht `spiel/BERICHT_RED4_C.md` | Läuft (26.12.2026) |
 | RED 3 | Zwei Prüfungen für Gerüst, ferne Touren, Zeit, Leute und Geld. Auftrag `spiel/AUFTRAG_RED.md`, Runde 3 | Beide fertig (25.12.2026). RED3-K 25 Funde (1 A, 13 B, 11 C), RED3-C 11 Funde (2 A, 6 B, 3 C) und 10 Stellen ohne Prüfung |
 | FIX-10 | Funde aus RED 3 beheben. Auftrag `spiel/AUFTRAG_FIX.md` | Fertig (26.12.2026), geprüft und angenommen. Alle Funde, Anfragen und Prüfungen erledigt, 20 Welten ohne Abweichung. Bericht `spiel/BERICHT_FIX10.md` mit acht Fragen. |

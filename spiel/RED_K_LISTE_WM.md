@@ -448,3 +448,428 @@ Stand geprüft: Commit 6753f0c3, Konzept v451. Die Funde (R Nummern) stehen mit 
 | K294 | P32/P211/P308 | 16671-16813 | Chronik, Verschwunden, Hall of Fame (Kommt WM6.2) | Kommt noch (WM6.2) |
 | K300 | P33/P127/P86/P191/P193/P194/P293 | 16871-17940 | Wert, Ansehen, Ruhm, News (Kommt WM6.1/6.3) | Kommt noch (WM6.1, WM6.3) |
 | K301 | P22/P199 | 17968-17992 | Karriereende: nach Tod Rückblick, neuer Kletterer oder Neustart; Aufhören jederzeit; mit Kind ab 18 weiter (Kommt WM6.5) | Vergessen zum Teil (R24), sonst kommt noch (WM6.5) |
+
+<!-- RED4 Anfang -->
+# RED4-K: Beziehungen, Ruhm, Planung (Konzept v452, Stand e99533fd)
+
+Regeln zuerst aus dem Konzept gesammelt (Zeilen aus Konzept_v452.txt), danach im Code gesucht.
+
+
+## Beziehungen: Arten, Werte, Anlässe (WM2.1)
+
+| Nr | P oder § | Zeile | Soll | Ergebnis |
+|---|---|---|---|---|
+| K332 | §Bez | 10860 | Arten Bekannter, Freund, enger, bester Freund, fester Seilpartner, Teamkollege, Rivale, Familie | offen |
+| K333 | P51 | 10880 | Rivale ist nicht Feind; Charakter und Art des Siegs entscheiden; gezeigte Route stehlen ärgert auch Gelassene | offen |
+| K334 | §Bez | 10890 | Kleine Teams binden und brechen schneller; große Expeditionen Streit ums Gipfelteam, faire Auswahl kostet weniger Freunde; Eigenschaften färben | offen |
+| K335 | P130 | 10900 | Bekannter einmal geteilt, endet nie; Freund 3 gemeinsame aus 1 Vorhaben, V>=57 S>=58, endet unter 42/38 | offen |
+| K336 | P130 | 10905 | Enger Freund 8 aus 2 Vorhaben, 67/68, endet 50/45, mindestens 3 gute Anlässe | offen |
+| K337 | P130 | 10910 | Bester Freund 16 aus 3 Vorhaben über 2 Jahre, 77/78, endet 58/55, mindestens 7 gute Anlässe | offen |
+| K338 | §Bez | 10915 | Fester Seilpartner ab 3 Touren am selben Seil in 2 Vorhaben; Teamkollege 3 Vorhaben in 2 Jahren | offen |
+| K339 | P130 | 10920 | Rivale ab 3 Punkten: Platz/Gipfel/Rekord verloren 0,9 fair, 1,3 strittig, 1,7 unfair; kleineres Ziel 70 % | offen |
+| K340 | P130 | 10930 | Zwei Werte 0-100, Start 50, je Richtung; Vertrauen höchstens Sympathie+30 | offen |
+| K341 | P130 | 10935 | Sympathie unter 50 erholt sich, Abstand halbiert je Jahr; Gelassene doppelt, Stolze/Streitlustige halb | offen |
+| K342 | P130 | 10940 | Freund oder Verwandter durch ihn tot: halber Verlust bleibt; Vertrauen erholt sich nicht von selbst | offen |
+| K343 | §Bez | 10945 | Lage zählt: Berg vor allem Können, Seil/Tour Können+Vertrauen, Geschichte Vertrauen, Zelt/Freundschaft Sympathie | offen |
+| K344 | P130 | 11040 | Gut zusammengearbeitet +4/+5; geholfen +8/+9; gerettet +28/+27 (P48) | offen |
+| K345 | P130 | 11045 | Großes geschafft +6/+9; Wort gehalten +7/+3; gebrochen -11/-10; egoistisch -7/-10; schwerer Streit -7/-14 | offen |
+| K346 | P130 | 11050 | Zurückgelassen -20/-24; Entschuldigung angenommen +2/+8; schlecht geführt schwer verletzt -17/-14, tot -28/-27 | offen |
+| K347 | P130 | 11060 | Camp: Ziel +5/+6; Etappenziel +2,5/+2,5; eigene Fehler gescheitert -2/-2; Wetter 0/+0,5; recht behalten +5/+0,5 | offen |
+| K348 | P130 | 11065 | Alle in Gefahr -10/-6; Unglück verhindert +8/+4; schlecht geführt gerade gut -8/-6, leicht verletzt -12/-10, fast tot -22/-19 | offen |
+| K349 | P130 | 11070 | Aufgabe zutrauen +3/+3; gut erledigt +5/+3; verpatzt -5/-3; Leiter redet rein -5/-8; Hochträger entdeckt +8/+6 | offen |
+| K350 | P130 | 11080 | Unfair nicht ins Gipfelteam: -2/-1 gegen Leiter, 0/-2 gegen den, der den Platz bekam | offen |
+| K351 | P130 | 11085 | Ziehen, Last, Sauerstoff, Pflegen = geholfen; weglaufen, drücken, zu viel nehmen, Kranke liegen lassen = egoistisch | offen |
+| K352 | P119 | 11090 | Fehler zugeben = Entschuldigung über „Streit klären“ | offen |
+| K353 | P49 | 11095 | Zeugen wirken zu 55 %, Hörensagen 30 % nur wenn nah am Betroffenen | offen |
+| K354 | P130 | 11100 | Schuld des Leiters nur, wenn jemand glaubt, er habe falsch entschieden | offen |
+| K355 | P50 | 12842 | Lange im Zelt schweißt zusammen oder macht unerträglich, je nach Charakter; je länger, desto stärker | offen |
+| K356 | P94 | 10636 | Schwere Tage: je Anlass einmal je Paar gewürfelt, Tabelle Sturmtage, Umkehr, Gipfelteam, Arbeit, Essen, Verletzte | offen |
+| K357 | P52/53 | 17950 | Kein Pflichtklicken; Ausnahme Toter auf eigener Tour: einmal eine Szene; Buchrechte stehen in der Einladung | offen |
+| K358 | P54 | 12460 | Trauer um Angehörige/Freunde; Gesellige heilt Tour mit Freund | offen |
+| K359 | P130 | 12460 | Am Berg: Hilfe, Rettung, Zurücklassen, Umkehr, Tempostreit, Fehler zugeben/herausreden wirken auf Beziehungen | offen |
+| K360 | P130 | 12490 | Im Camp: Gipfelteam, Versprechen, Aufgabe, Vorräte, Streit, Sturmtage, Krankenpflege, Hochträger | offen |
+| K361 | P49 | 12511 | Geändert wird nur bei dem, der davon weiß und was er glaubt; persönlich nur Betroffene, Dabeigewesene, enge Freunde, Familie | offen |
+| K362 | P130 | 12526 | Dabei gewesen erkennt Wahrheit nach Risikoeinschätzung 3=50 %, 5=67 %, 8=89 %, 10=100 % | offen |
+| K363 | P130 | 12531 | Nicht erkannt: Vertrauen ab 50 unschuldig, darunter schuldig | offen |
+| K364 | P130 | 12534 | Nicht dabei: Urteil des Erzählers, bei zwei Fassungen der mit mehr Vertrauen, auch später | offen |
+| K365 | P130 | 12538 | Schuldig: Werte der Tabelle; unschuldig: nichts | offen |
+| K366 | P130 | 12816 | Ruf: Zuverlässig (10 gute Touren, 5 Jahre kein Wortbruch) 60; Guter Leiter (5 geleitete ohne eigene Schuld) 60 | offen |
+| K367 | P130 | 12825 | Egoistisch (3x) 40; Rücksichtslos (2x Gefahr/schlecht geführt) 35; Lässt Leute zurück (1x mit Chance) 25 | offen |
+| K368 | P130 | 12835 | Ruf zählt, was mindestens die Hälfte der lebenden Dabeigewesenen glaubt; schlechtester gilt | offen |
+| K369 | P130 | 12841 | Nach 10 Jahren zählt ein Anlass nicht mehr, außer Zurücklassen | offen |
+| K370 | P130 | 12843 | Ruf kennt jeder, der einen Dabeigewesenen kennt; ab Ansehen 300 die ganze Szene; Spieler sieht ihn in Worten | offen |
+| K371 | P297 | 18225 | Nur Fels/Felskletterer Zielwahl; vertrauensvoll/misstrauisch +-10 Startvertrauen; Treu: Wortbruch doppelt, bricht Freund nie | offen |
+| K372 | P297 | 18240 | Streitlustig: schwerer Streit mal 1,5 für beide; Abgebrüht: Tod kostet bei Mitfühlenden 5 Sympathie | offen |
+| K373 | P297 | 18255 | Stolz entschuldigt sich nur ab Sympathie 68; Bescheiden immer, mit Zuschauern 10 % weniger Gefahr | offen |
+| K374 | P297 | 18250 | Unsicher nach gescheiterter Tour 10 % weniger Gefahr; Verschlossen doppelt so viele Abende | offen |
+
+## Kennen und Kennenlernen (WM2.2)
+
+| Nr | P oder § | Zeile | Soll | Ergebnis |
+|---|---|---|---|---|
+| K375 | P305 | 11110 | 0 gemeinsame Touren: Können Spanne 3, nur Partnerruf; 1-2: Spanne 1, je Tour zwei Eigenschaften; ab 3 genau, alle | offen |
+| K376 | P305 | 11115 | Bekannte Taten zählen als Tour (höchstens 1 unter Können bzw. schwerer als Tabelle; ohne Seil 1 schwerer bei Nerven); 3 = bekannt, nur diese Fähigkeit | offen |
+| K377 | P305 | 11120 | Ab Stufe 7 kennt jeder die Tour, leichtere nur aus eigenen News | offen |
+| K378 | P305 | 11125 | 3 Taten gleicher Art zeigen Vorliebe; ab Ruhm 300 zwei auffälligste Eigenschaften | offen |
+| K379 | P305 | 11130 | Jede Fähigkeit einzeln; Schätzung je Paar+Fähigkeit fest; engere Spanne liegt in weiterer | offen |
+| K380 | P305 | 11135 | Ohne Tour/Tat: Stolze wirken +1, Bescheidene -1, in 1 von 6 liegt der Wert außerhalb | offen |
+| K381 | P305 | 11140 | Nach 5 Jahren ohne Tour/Tat wieder Spanne 1 | offen |
+| K382 | P204/305 | 11145 | 1963: Partner und Mentor wie nach 3 Touren, Truppe wie nach 1, Bekannte wie keine | offen |
+| K383 | P305 | 11150 | Leiter rechnen mit der Mitte der Spanne, am Berg zählt das wahre Können | offen |
+| K384 | P87 | 11160 | Tour: alle lernen sich kennen; Basislager/Hütte: alle gleichzeitig dort; Zeltplatz: alle, die dort campen | offen |
+| K385 | P87 | 11165 | Klettergarten: je Tag 5 % jemand bis 250 km, beste Fähigkeit höchstens 2 auseinander; ein Abend | offen |
+| K386 | P87 | 11170 | Passpunkte: P94-Paar +1, Schwerpunkt +1, gesellig ohne Gegensatz 1, Gegensatz -2 | offen |
+| K387 | P87 | 11175 | >=2: +1 je Abend bis 70; 1: +1 je 2 bis 70; 0: +1 je 3 bis 55; <0: -1 je 3, nie unter 40; Abende zählen über Jahre | offen |
+| K388 | P87 | 11185 | Abende ändern kein Vertrauen; höhere/niedrigere Werte bleiben; eigenes Team ausgenommen | offen |
+| K389 | P87 | 11190 | Freunde von Freunden: Gesellige fragen immer, ob jemand mitdarf, Verschlossene nie, andere nur für enge Freunde | offen |
+
+## Ziele und Lebenstraum (WM3.1)
+
+| Nr | P oder § | Zeile | Soll | Ergebnis |
+|---|---|---|---|---|
+| K390 | P216 | 13422 | Jeder hat Lebenstraum und Zwischenziele; Größe zählt am eigenen Stand | offen |
+| K391 | P216 | 13431 | Schritte: je Stufe über schwerster Tour 1; je volle 1.000 m über höchstem Punkt 1; je erstes Mal (weit, Winter, allein, ohne O2) 1 | offen |
+| K392 | P216 | 13436 | Noch niemand +1; gilt als unmöglich 3 statt 1 | offen |
+| K393 | P216 | 13445 | 0 und 2 Stufen leichter/1000 m niedriger: locker (Training); 0: normal; 1-2: großes Projekt; ab 3: Lebenstraum | offen |
+| K394 | P216 | 13462 | Probe: 7000er für Alpen-Kletterer 3; Profi 0; 16 J. Stufe 5 Eiger 3, Nanga 8, nach Eiger 4 | offen |
+| K395 | P216 | 13468 | Traum-Berg Wert>=50 oder >6.000 m; 3-5 Schritte, Ehrgeizige bis 6, ohne Ehrgeiz genau 3 | offen |
+| K396 | P216 | 13472 | Nur was er für möglich hält (außer Visionär) und wohin er darf; fremde Gegend zählt halb | offen |
+| K397 | P229 | 13476 | Vorliebe doppelt, Eigenschaft 1,4, mind. eine Vorliebe; Würfel unter den 5 passendsten; sonst größtes Projekt | offen |
+| K398 | P216 | 13482 | Spieler wählt aus Liste, 5 Vorschläge, kann auch ohne | offen |
+| K399 | P216 | 13486 | Offene Ziele: Berg/Route/Zahl gesucht; „100 neue Routen“ wird 25/50; Zwischenziele 1-2 Schritte näher | offen |
+| K400 | P216 | 13490 | Sammlungen: fehlende Tour großes Projekt, letzte Lebenstraum | offen |
+| K401 | P216 | 13493 | Traum bleibt bis geschafft oder aufgegeben; Frage nach jedem 3. Scheitern (Ungeduldig/entmutigt 2., Stur nie) | offen |
+| K402 | P216/289 | 13496 | Wechsel = aufgeben außer neuer größer; Aufgeben -10 Verfassung, auch Spieler; erfüllt: nächster größer, sonst P213 | offen |
+| K403 | P280 | 13503 | Anderer schneller: Traum bleibt, „als Erster“ fällt weg; Sammeln unberührt; irgendwo Erster: nächster freier Berg | offen |
+| K404 | P280 | 13515 | Bestimmter Berg/Wand: -5 Verfassung, Ziel 1 Schritt kleiner; >=3 Traum, 1-2 Projekt+neuer Traum, 0 normal+neuer | offen |
+| K405 | P280 | 13541 | Meiste dasselbe; wetteifernd/ehrgeizig neue Route oder Winter (wieder Erster); leicht entmutigt lässt es | offen |
+| K406 | P216 | 13551 | Gesperrtes Land: Traum wartet; Erster nur wo frei und erlaubt; Spieler entscheidet selbst | offen |
+| K407 | P216 | 13563 | 173 Ziele, 106 Lebensträume, 6 nur Organisatoren; alle 50 Eigenschaften und Vorlieben; jedes hat „geschafft“ | offen |
+| K408 | P229 | 14751 | Vorgefertigte: Träume ausgesucht, von Hand gesetzte Liste; Spätere suchen beim Anfangen | offen |
+| K409 | P267 | 14472 | Bedeutung: +1 ehrgeizig, entschlossen, abenteuerlustig, unabhängig, wetteifernd, visionär, undiszipliniert; -1 Gegenliste; Elite +1, außergewöhnlich +2 | offen |
+| K410 | P267 | 14490 | Unter 0 Hobby 30 %, 0-1 sehr wichtig 59 %, ab 2 Lebensinhalt 11 %; Elite/außergew. mindestens 0, 36 % Lebensinhalt | offen |
+| K411 | P267 | 14496 | Bergtage rund 15/40/100; frei nehmen; Berufswechsel nie/nur wenn nötig/sobald | offen |
+| K412 | P267 | 14533 | Beruf je Gruppe nach Tabelle 1963/2020; ehrgeizig/diszipliniert Studienberufe 2,5x, Gegenteil 0,4x | offen |
+| K413 | P270 | 14719 | Reicht Erspartes+sicheres Einkommen kein Jahr: Familie beim Risiko halb | offen |
+| K414 | P270 | 14736 | Halbrente erst, wenn anderes die Familie ernährt, bis dahin „ruhiger“; Traum 60 Gefahr mit Kindern 56/72 % | offen |
+| K415 | P30 | 13356 | Alle planen selbst; gleiche Logik für eigene Projekte und Einladungen | offen |
+| K416 | P59 | 18487 | Möglich ist nicht dasselbe wie es wert sein | offen |
+
+## Saison, Jahre, Geld und Beruf (WM3.2)
+
+| Nr | P oder § | Zeile | Soll | Ergebnis |
+|---|---|---|---|---|
+| K417 | P217 | 13732 | Vom Traum zum Projekt, Jahresziel, Tour; neu geprüft wenn letzte Tour vorbei/geplatzt oder Anlass, spätestens nach halbem Jahr | offen |
+| K418 | P343 | 13738 | Jährliches zu einer Person am Geburtstag (Beruf, Wohnort, Partner); am 1. Januar nur Kalendersachen | offen |
+| K419 | P217 | 13750 | Lage-Tabelle Können/Organisation bestimmt Jahresziel; verletzt: auskurieren | offen |
+| K420 | P217 | 13770 | Traut sich bei höchstens 2 fehlenden Schritten; vorsichtig 1, waghalsig 3; Abenteuer: höchstens 2 Punkte fehlen | offen |
+| K421 | P217 | 14080 | Voraus: Traum offen, großes Projekt 3 Jahre, normal halbes Jahr, Training Wochen | offen |
+| K422 | P217 | 14089 | Fristen rückwärts über Jahre, Vorbereitung und Geld drin; große zuerst; keine zwei Touren zugleich | offen |
+| K423 | P217 | 14095 | Fehlt etwas bei Prüfung: kleiner, 1 Jahr verschieben oder absagen | offen |
+| K424 | P217 | 14115 | Sucht Touren auf oder über seinem Können; Lerntabelle 8 auf 9: 77/94/129/774/nie | offen |
+| K425 | P217 | 14141 | Freie Zeit mit dem, was er mag; fehlende Fähigkeit zuerst; Profi rund 24 schwere Touren in 120 Tagen | offen |
+| K426 | P217 | 14152 | Spieler bekommt Vorschlag mit Begründung | offen |
+| K427 | P218 | 14154 | Freinehmen fast immer möglich, unbezahlt; Lohnausfall ist Teil der Kosten | offen |
+| K428 | P218 | 14160 | Saisonarbeiter in freien Monaten; Lehrer/Studenten Ferien, sonst Wiedereinstieg nach nächsten Sommerferien | offen |
+| K429 | P85 | 1689 | Fr und So Abend je halber Reisetag; zwei volle Klettertage bis 125 km Trampen/200 Motorrad/250 Auto | offen |
+| K430 | P228 | 14380 | Beruf wechseln jederzeit (außer Staatskader); Voraussetzungen Tabelle | offen |
+| K431 | P228 | 14434 | Lebensinhalt wechselt wenn Beruf Tour verbaut; sehr wichtig nur wenn großes Ziel in 3 J. nicht geht | offen |
+| K432 | P228 | 14438 | Fehlt Zeit: Bergführer, sonst Saison/Teilzeit; fehlt Geld: besser bezahlt; Studium nur Junge mit Abitur | offen |
+| K433 | P300 | 14446 | Lehre mit 15 kein Abitur; Lehre ab 18 3 Jahre 200 M; in Lehre nur Urlaub | offen |
+| K434 | P271 | 14578 | Profi: Lebensinhalt sparsam 1 Jahr; sehr wichtig normal mit Familie 2 J.; Hobby wie Lohn 2 J. | offen |
+| K435 | P271 | 14591 | Vorsichtig/ängstlich/verantwortungsbewusst +1 Jahr; waghalsig/selbstsicher/ungeduldig -1, nie vor 1 | offen |
+| K436 | P271 | 14595 | Zählt Buch, Vorträge, Presse, Film, Werbung, Fixum; Vorschuss nur im Jahr des Buchs; kein Expeditionsgeld | offen |
+| K437 | P271 | 14603 | Zurück in Job wenn Geld kein halbes Jahr reicht; unter 1 Jahr erst große Tour | offen |
+| K438 | P268 | 14620 | Einmal im Jahr Wohnen/Arbeit: Lebensinhalt meiste Klettertage bei bezahltem Leben; sehr wichtig näher an Berge; Hobby nie | offen |
+| K439 | P268 | 14642 | Zelt nur bei 3+ Punkten; Umzug dorthin wo im 250 km die meisten Listenziele; höchstens alle 3 Jahre | offen |
+| K440 | P268/264 | 14652 | Ehrgeizig/wetteifernd/stolz/diszipliniert mieten wieder; raus bei Kind oder Partnerwunsch | offen |
+| K441 | P320 | 14660 | Bergführer: Lebensinhalt sobald erlaubt (21, gut genug); sonst wenn er mehr verdient; mit Familie nicht allein | offen |
+| K442 | P269 | 14682 | Gefahrpunkte: <0 nicht weniger; 0: 10/5 %; 1: 20/10 %; ab 2: 30/15 % (Hobby mit Kindern / Lebensinhalt nur Partner) | offen |
+| K443 | P269 | 14716 | Bei jeder Geburt Traum prüfen; ungefährlicheren suchen, sonst Halbrente | offen |
+| K444 | P288 | 5367 | Nur wo ein Team je Berg: Monatsende, wer zuerst, dann Staat/Verein, Ansehen; ein Platz je Leiter | offen |
+
+## Route und Ziel aussuchen (WM3.3)
+
+| Nr | P oder § | Zeile | Soll | Ergebnis |
+|---|---|---|---|---|
+| K445 | P219 | 14186 | Weg fällt: Jahreszeit, Genehmigung, zu schwer, zu teuer; großes Projekt nur was Traum näher bringt | offen |
+| K446 | P219 | 14190 | Kein Würfel; malnehmen: mag 2x, Eigenschaft 1,4, Erstes 1,4, Freund 1,4, eigene neue Route 2x, Teilprojekt halb | offen |
+| K447 | P219 | 14214 | Sucher/mag neue/alle anderen: 27/50/24 % (Elite), 8/23/69 % | offen |
+| K448 | P219 | 14232 | Merkliste höchstens 10, erst wenn er sich traut; Sucher holt 3, andere 1; fremde Erstbegehung streicht | offen |
+| K449 | P219 | 14239 | Spieler hat dieselben Stufen; nichts versteckt; erste Idee vom Mentor | offen |
+| K450 | P221 | 5615 | Von selbst: Route sofort; im Vorbeigehen Sucher 2/3, mag neue 1/3; Erzähltes eine Stufe schlechter; fremde Route nach halbem Jahr | offen |
+| K451 | P221 | 5630 | Bild 10 M und freier Abend; Freundesbilder; Fernglas 1 Tag; Lager-Zuschauen Gefahr | offen |
+| K452 | P222 | 5843 | Kurzer Weg für Ferne: Prozent unbekannt je Linie, Formel; traut sich bei höchstens 5/15/30 % | offen |
+| K453 | P222 | 5856 | Sucher fragen jährlich für 3 Linien, andere nur für großes Projekt/Traum | offen |
+| K454 | P223 | 5741 | Bilder: nach 1 Woche Post; 1963 Alpen/USA 80 %, Himalaya 40 %, sonst 20 % | offen |
+| K455 | P223 | 5838 | Fragen verrät das Vorhaben; Absage verrät Konkurrent | offen |
+| K456 | P224 | 5695 | Grifflos vom Bild nicht erkennbar: Platte +2, Wand +1 | offen |
+| K457 | P225 | 14262 | Mehrere Versuche: Wand als Erkundung; großer Berg bis nächstes Lager | offen |
+| K458 | P225 | 14282 | Zu wenig bekannt: mit Plan B ja; abenteuerlustig 10/40/80 % Erspartes, meiste 10/10/40, vorsichtig nur vor Ort; kein Kredit | offen |
+| K459 | P225 | 14328 | Noch ein Versuch nur: Zeit für 4 Ruhetage, Verfassung 40 (Training 60), Energie-Obergrenze 70, höchstens 2 zu schwer | offen |
+| K460 | P225 | 14356 | Vorbei: Ziel bleibt auf Merkliste, muss sich wieder durchsetzen; zu schwer: übt vorher | offen |
+| K461 | P231 | 14302 | Erkundung ist Vorbereitungstour im Budget; erst Bilder/Freunde; lohnt nicht wenn > halbe Expedition | offen |
+| K462 | P226 | 2975 | Ohne Rückreise: Zimmer 80 M Nepal/160 M Deutschland; Miete läuft; kein Arbeiten; Antrag von überall | offen |
+| K463 | P226 | 3003 | Nach jeder Tour Frage heim/bleiben/weiterziehen; pleite trampt heim (nicht über Meer) | offen |
+| K464 | P226 | 3010 | Andere genauso: heim bei Arbeit, Familie, kein Geld, Verfassung unter 40 | offen |
+| K465 | P227 | 14380 | Besseres Angebot: beides geht: Kleineres schieben; Wechsel nur mind. eine Stufe größer | offen |
+| K466 | P227 | 14391 | Verlust höchstens 10 % Erspartes (Traum 20 %); bezahlbar; Zusage: Wortbruch, >3 Monate halb; Treue/Verantwortungsbewusste nur für Traum, Treue beim Freund nie | offen |
+| K467 | P183 | 3396 | Gipfel und Route zwei Ziele; wer sich weigern würde, sagt ab; Spieler/Anführer-Regel | offen |
+| K468 | P285 | 15203 | Konkurrent nur bei Erster/neue Route/allein/schnell/erster des Landes; Punkte-Tabelle; beide >=0 | offen |
+| K469 | P285 | 15255 | Ja-Anteile: Fremde alleine möglich 1 %/0; Freunde 38/4; zu schwer 81/67, Freunde 98/94, Rivalen 4/1 | offen |
+| K470 | P286 | 15275 | Ziel weg: 1 anders, 2 anderes eigenes Ziel, 3 Freund/kleiner Gipfel ab Verfassung 60, 4 heim (sofort unter 40) | offen |
+
+## Einladen, Mitkommen, Absagen (WM3.4)
+
+| Nr | P oder § | Zeile | Soll | Ergebnis |
+|---|---|---|---|---|
+| K471 | P149 | 12865 | Fünf Arten: geteilt, eingeladen, Selbstkosten, Gast (höchstens 10.000 M), Pro | offen |
+| K472 | P149 | 12886 | Leiter rechnet 1-5; höchstens 2 Gäste, nur mit Basislager; Beispiel Everest | offen |
+| K473 | P235 | 13060 | Eigenes Team: Ja wenn Platz und Nutzen (Geld, Stärke, Sympathie 50); Nein bei gleichem Erstziel | offen |
+| K474 | P235 | 13078 | Erteilte Genehmigung öffentlich; anschreiben darf jeder; 6 Monate Frist; Sowjetunion/China nicht | offen |
+| K475 | P84 | 13090 | Erreichen: kennen; gemeinsamer Bekannter (Vertrauen 50, nur eine Stufe); Ansehen 300/1000/3000 | offen |
+| K476 | P84 | 13130 | Fristen 2 Tage/4 Wochen/6 Monate, Antwort 1/3 Tage/2 Wochen (ab 2000 3 Tage), über Bekannte doppelt | offen |
+| K477 | P84 | 13138 | Zu schwach Scheinende fallen weg (P305); dann P204-Passung, dann Sympathie; Spieler steht auf den Listen | offen |
+| K478 | P84 | 13142 | Absage nimmt keiner übel; Abspringen ohne guten Grund Wortbruch, >3 Monate halb | offen |
+| K479 | P298 | 13366 | Ja nur mit Zeit/Geld/Gesundheit, Vertrauen 40, Grund (Projekt/Traum, mag, Freund 58, lernt); höchste Grenze zählt | offen |
+| K480 | P298 | 13385 | Expedition: Training reicht nur als Vorbereitung; ohne Grund nur gegen Geld | offen |
+| K481 | P298 | 13391 | Probe: Wochenende eigenes Niveau alle Ja; 2 zu leicht nur Freunde; 7000er Fremder 48 % | offen |
+| K482 | P232 | 12916 | Grund und Geld getrennt; Grund erzählt er ab Sympathie 68 | offen |
+| K483 | P233 | 12950 | Pro-Preis: Projekt 0, normal Lohnausfall, ohne Lust x2; Gefahr je Stufe 1 Jahreslohn; nur Geldbedarf und Typ | offen |
+| K484 | P233 | 12978 | Vorsichtig/verantwortungsbewusst mit Familie keine Gefahr; meiste 1 Stufe; waghalsig/verantwortungslos 2 | offen |
+| K485 | P234 | 13001 | Ein Angebot, ein Gegenangebot, ja/nein; Geld, Aufgabe, Höhe, Rechte, eigenes Team | offen |
+| K486 | P234 | 13021 | Hoch so weit er schafft, max 2 zu schwer; Versprechen nur was da ist; egoistische versprechen mehr | offen |
+| K487 | P234 | 13028 | Pokern: eine Stufe weniger Lust; unter echtem Preis Nein; Leiter merkt Bluff ab 68 | offen |
+| K488 | P234 | 13033 | Versprechen gebrochen ohne guten Grund voll; guter Grund: wer es einsieht, sonst halb | offen |
+| K489 | P247 | 13174 | An jeder Frist Prüfung; Ersatz, kleiner, 1 Jahr schieben, dann absagen; Stellvertreter | offen |
+| K490 | P247 | 13191 | Verlorenes Geld: <1 Monatslohn sagt ab; bis 1 Jahr Sture/Ungeduldige/Traum fahren; mehr: fast alle | offen |
+| K491 | P247 | 13209 | Geldgeber-Geld: mit gutem Grund nichts, sonst schlechte Tour; Kader: nur Staat sagt ab | offen |
+| K492 | P247 | 13223 | Umbuchen halbe Gebühr, 1 Jahr, einmal; Posten statt Klettern | offen |
+
+## Tricks und Geschichten (WM4.5)
+
+| Nr | P oder § | Zeile | Soll | Ergebnis |
+|---|---|---|---|---|
+| K493 | P239 | 12540 | Spieler kann jeden Trick machen und erleben; Gipfel nie erfindbar | offen |
+| K494 | P239 | 12552 | Tricks: Plan verheimlichen, Berg falsch, gegen Absprache, Opfer beschuldigen; danach entschuldigen oder schweigen | offen |
+| K495 | P239 | 12569 | Vorwurf Überleben (Flaschen, Essen, Zelt) zählt als egoistisch des Anklägers | offen |
+| K496 | P239 | 12575 | Mitwisser: treu/verantwortungsbewusst/mitfühlend sofort, sonst bei Sympathie <30 oder mit 60, jährlich 1.1. | offen |
+| K497 | P239 | 12582 | News nach P194; Folgen: falsch=egoistisch; Absprache=Wortbruch; fast tot=schlecht geführt; zu Unrecht: Ruf wandert | offen |
+| K498 | P240 | 12603 | Anstand 36, Sympathie 1 je 5 um 50, Eigenschaften +10/+5/-8/-10; Versuchung 12/20/+6/8/6/4; kein Würfel | offen |
+| K499 | P240 | 12615 | Schwere -20/0/4/14; Anteile 66/93, 3/15, <1/5, 0/<1 %; Freund 60: 5 % | offen |
+| K500 | P240 | 12640 | Auswahl nur in passender Lage (8 Lagen), ab 18, Kindheit nie | offen |
+| K501 | P240 | 12681 | Figur sagt Meinung; gegen sie handeln -10 Verfassung; Belogene sehen nur Aussage; falsches Ziel halb gelogen | offen |
+| K502 | P238 | 5585 | Jeder entscheidet, wie viel er erzählt (alles, Teil, nichts, falsch); Lüge fällt auf ab 2 daneben | offen |
+
+## Ohne Genehmigung (nur Anschluss)
+
+| Nr | P oder § | Zeile | Soll | Ergebnis |
+|---|---|---|---|---|
+| K503 | P281-284 | 12692 | Gehört zu Seiten/Expedition, hier nicht geprüft außer Anschluss an Beziehungen/Ruhm | offen |
+
+## Partner kennenlernen (WM2.2/P198)
+
+| Nr | P oder § | Zeile | Soll | Ergebnis |
+|---|---|---|---|---|
+| K504 | P198 | 11590 | Ab 18 Schalter niemand/Frauen/Männer/beide, jederzeit | offen |
+| K505 | P198 | 11605 | Zuhause je Woche 2,5 %; Treffen kostet freien Tag, Art wählbar; +6/+2/-5 | offen |
+| K506 | P198 | 11621 | Paar ab 68; nichts nach 6 Treffen, unter 45 oder 8 Wochen ohne Meldung; Tabelle 86/56/25, 64/32/9, 33/9/1 | offen |
+| K507 | P198 | 11646 | Person von außen: Name, Alter, Beruf, Eigenschaften; Fähigkeiten 1, Sportliche 2-3; Talent nie Elite | offen |
+| K508 | P198 | 11650 | Aus der Szene: ab Freund, beide Single, meist 2 Treffen; andere fragen den Spieler | offen |
+| K509 | P198 | 11653 | Nein: halb nur Freund oder Orientierung; kein Sympathieverlust; erneut nach 1 Jahr | offen |
+| K510 | P198 | 11657 | Orientierung einmal gewürfelt, 4 % eigenes/beide, nie angezeigt | offen |
+| K511 | P198 | 11661 | Partner lernt wie alle, kommt mit wenn er sich traut; Nichtkletterer: ängstlich/vorsichtig schwerer | offen |
+| K512 | P198 | 11664 | Eigenschaften außen: abenteuerlustig u.a. halb, vorsichtig u.a. doppelt; nie Visionär/Felskletterer/nur Fels | offen |
+| K513 | P198 | 11671 | Berufe Frauen Tabelle 1963/2020; Männer P159 ohne Bergführer und Saison | offen |
+
+## Privatleben (WM5.5)
+
+| Nr | P oder § | Zeile | Soll | Ergebnis |
+|---|---|---|---|---|
+| K514 | P262 | 11701 | Nur vier Dinge: Wegsein, Geld, wer mitkommt, hält er zu einem; kein Kleinkram, keine Balken | offen |
+| K515 | P306 | 11721 | Urlaub: Wochenende +1, 1 Woche +3, 2 +5; max 6 in 12 Monaten, nicht über 80; 20 M/Person/Tag, Kinder halb; Verfassung +4 je Tag | offen |
+| K516 | P306 | 11738 | Versprochene Reise: 1 Woche bis 12 Monate nach Rückkehr, sonst Wortbruch | offen |
+| K517 | P306 | 11744 | Probe: 5 Monate/Jahr weg nach 4 Jahren; mit 2 Wochen Urlaub hält es; 6 Monate nie | offen |
+| K518 | P201 | 11751 | Zusammenziehen/heiraten wenn beide wollen; ein Konto mit Lohn des Partners | offen |
+| K519 | P201 | 11760 | Kind: je Monat 20/15/8/3/0 % nach Alter der Mutter; 9 Monate | offen |
+| K520 | P201 | 11773 | Mutter Pause ab Monat 2 bis 1 Jahr nach Geburt; Klettergarten/Wandern ab 3 Monaten danach; alle Kletterinnen | offen |
+| K521 | P202 | 11781 | Lebenshaltung je Person, Kind halb bis 18; Normal 280/140 M; unterwegs nur eigener Teil weg | offen |
+| K522 | P255 | 11805 | Wegsein normal 3 Monate in 12, nur ohne Partner; Faktoren 2/1,5/1,25/0,8/0,6/1,25/0,5 | offen |
+| K523 | P255 | 11828 | Darüber 5, 10, 15 Sympathie je Monat; zuhause +1 je Monat bis 80; keine Erholung unter 50 | offen |
+| K524 | P255 | 11834 | Unter 45 denkt er ans Gehen; keine Zahlen; merkt an Worten, Figur warnt beim Planen | offen |
+| K525 | P256 | 11851 | Länger als 4 Wochen: fragt je Typ (abenteuerlustig, klettert, gesellig; ängstlich nie) | offen |
+| K526 | P256 | 11862 | Posten Arzt/Funk/Beobachter/Kamera/Hilft mit je nach Eignung | offen |
+| K527 | P256 | 11881 | Ja +6 und Wegsein zählt nicht; andere Reise: Wort; Nein -5 | offen |
+| K528 | P256 | 11895 | Leiter/ohne Chef darf jeden mit, Teilnehmer nur Geeignete; kein Ärger wenn es nicht geht; Risiko wie Angehörige | offen |
+| K529 | P196 | 11906 | Bei 2 % der Expeditionen bringt Leiter Partner mit, wird richtiger Mensch | offen |
+| K530 | P257 | 11922 | Stufen Normal/Groß/Gefährlich/Wahnsinn mit Schwellen; ohne Seil ab Fels 4, große Wand ab 300 m | offen |
+| K531 | P257 | 11945 | Ruhig bis 2; abenteuerlustig/waghalsig/furchtlos +1, ängstlich/vorsichtig -1, Kind <6 -1 | offen |
+| K532 | P257 | 11958 | Darüber 5/15/30; bei gleicher Stufe höchstens einmal in 12 Monaten; fragt nur dann | offen |
+| K533 | P257 | 11962 | Wahrheit / „halb so wild“ (nicht bei Bergwert 100, Vertrauen<50) / nichts | offen |
+| K534 | P257 | 11972 | Auffliegen bei schwerer Verletzung, Teamtod, News: Wortbruch plus Ärger | offen |
+| K535 | P307 | 11981 | Bleibt ruhig bis bekannte Stufe (max Charaktergrenze 3/2); nach 3 heilen Touren +1; Lüge/Verletzung/Tod: zurück | offen |
+| K536 | P307 | 11992 | Höchstens 3, abenteuerlustig 4, ängstlich 2 | offen |
+| K537 | P198 | 12000 | Wer klettert oder Ruhm 300: weiß es; sonst einmal Frage vor dem Paar: Wahrheit (5/15/30), herunterspielen, ausweichen | offen |
+| K538 | P198 | 12013 | Bekannt ist höchste Stufe 3x in 2 Jahren oder einmal ab Schwere 7; Tabelle Beispiele | offen |
+| K539 | P259 | 12045 | Stufe 1-5 gemeinsames Geld, normal 2; Eigenschaften +-, Sympathie 80 +1, Kinder -1, Traum +1 | offen |
+| K540 | P259 | 12075 | Darüber 5/15/30; heimlich fällt am Monatsende auf und zählt als Wortbruch; Haus nie heimlich; Geldgeber zählt nicht | offen |
+| K541 | P259 | 12090 | Haus beleihen: normal 0, Traum 3, mit Liebe 19, mit Kindern 3 % | offen |
+| K542 | P260 | 12095 | Verheiratet wohnt zusammen; fragen nach 6 Monaten; Punkte nach Jahr 2/1/0/-1/-2; Länder +10 Jahre; erneut nach 1 Jahr | offen |
+| K543 | P261 | 12122 | Heirat ab Sympathie 75; Wartezeit 1/1,5/2,5/3 Jahre, will selbst 2/3/5/6; Faktoren Eigenschaften | offen |
+| K544 | P261 | 12140 | Wer fragt nach Punkten (Frau 1963 2, 1990 1, 2020 0); Mann fragt fast immer | offen |
+| K545 | P261 | 12155 | Hinhalten 5/10/15 je Jahr, geduldig halb, ungeduldig doppelt; „eigener Kopf“ fragt nie | offen |
+| K546 | P261 | 12162 | Spieler kann auch am Berg fragen | offen |
+| K547 | P263 | 12170 | Haken „Wir wollen ein Kind“; Partner mit wenn zusammen und 75; Wille 88 % 1960 / 75 % 2020; spricht 2 Jahre nach Hochzeit an | offen |
+| K548 | P263 | 12182 | Mutter zuhause, Lohn weg; nach Pause umstellen (Vater oder Mutter) | offen |
+| K549 | P264 | 12191 | Anteil ins Leben nach Punkten 25/40/55/70 %, ab 2 auch Zelt; häuslich 65 % / lebt lieber 35 % | offen |
+| K550 | P264 | 12221 | Leben = Miete/Rate, Lebensstil, Auto, Rücklage; erstes halbes Jahr still, dann 5 je 15 Punkte halbjährlich; normaler Lohn zählt | offen |
+| K551 | P264 | 12271 | Anzahlung 20 % da: Häuslicher will kaufen, Geld dann Haus-Geld (Stufe 3) | offen |
+| K552 | P265 | 12276 | Trennpunkt 45, Eigenschaften +-5, Treu -10, verheiratet 15/10/5 tiefer, Kinder -5 | offen |
+| K553 | P265 | 12300 | Darunter 2/5/10/15/20: 10/25/50/75/90 % je Anlass; ohne Anlass 5/10 % je Monat | offen |
+| K554 | P265 | 12321 | Erst Aussprache (entschuldigen, versprechen, nichts); gut erst 10 darüber; Spieler kann sich trennen | offen |
+| K555 | P266 | 12356 | Mit umziehen: Punkte nach Entfernung/Sprache; Aussteiger kommt immer mit; Nein: bleiben, allein (Wegsein), trennen | offen |
+| K556 | P202 | 12386 | Trennung: Konto und Schulden halb, Haus verkauft/ausbezahlt, Kinder zum Anwesenderen, 140 M je Kind, Kontakt bleibt | offen |
+| K557 | P200 | 12398 | Stufen ab 7/9/12/13/15, Kinder je Erwachsenem 3/3/2/2/2, kostet freie Tage; Zwingen -5 Sympathie; keine Unfälle unter 15 | offen |
+| K558 | P200 | 12431 | Mit 18 entscheidet es: Chance je Stufe 20/12/10/8/5/0 %, alle fünf 100/62/52/42/27/nie; Zwang -10 % | offen |
+| K559 | P196 | 11240 | NPC-Lebenslauf einmal gewürfelt: Tabelle Single/zusammen/verheiratet/getrennt/Kinder 1963 und 2020 | offen |
+| K560 | P196 | 11270 | NPC-Partner meist außerhalb, nur Name; 1 von 5 wenn enger Freund frei; Sympathie 80; in Nachrichten/Nachrufen | offen |
+| K561 | P196 | 11290 | NPC-Entscheidungen zählen Partner/Kinder (P269); Trennung nach Heiratsjahr und Bedeutung; Hälfte findet wieder; Kinder bei Mutter, Vater zahlt | offen |
+| K562 | P272 | 11300 | Partnereinkommen: keine Kinder voll; jüngstes <1 nichts; bis 14 30->70 % Mütter halb; danach voll; Trennung: weg + Unterhalt | offen |
+| K563 | P196 | 11330 | Kletterpaar: enger Freund 68, beide frei, max 10 Jahre, 20 %; Lebenslauf, Trennung nach P265, gemeinsames Konto, kein Lügen | offen |
+| K564 | P196 | 11400 | Ehrgeizige Kletterinnen: 50 % keine Kinder, 40 % erst 35-39 | offen |
+| K565 | P195 | 18550 | Block fällt in kleinen Schritten, nur wenn davon gehört; Visionäre warten nicht; Spieler ohne Block | offen |
+| K566 | P195 | 18470 | Wer dem Leiter 60 vertraut, glaubt ihm; Können/Risiko prüft jeder selbst | offen |
+| K567 | P197/199 | 11421 | Nur Anschluss: Kinder der Kletterer, Weiterspielen mit Kind ab 18 | offen |
+| K568 | P199 | 17978 | Nach Tod/Aufhören mit eigenem Kind ab 18 weiterspielen | offen |
+
+## Mentor (WM5.6)
+
+| Nr | P oder § | Zeile | Soll | Ergebnis |
+|---|---|---|---|---|
+| K569 | P273 | 11140 | Unter 30, Klettern sehr wichtig: einmal im Jahr einen der 10 Besten erreichbaren fragen; Probetour 1 über; Scheitern nur bei Umkehr/Rettung | offen |
+| K570 | P273 | 11160 | Mentor 1 Punkt besser, 8 Jahre älter, einer (Halbrente 2), Spieler immer 2 | offen |
+| K571 | P273 | 11170 | Nie: egoistisch, kalt, verantwortungslos, misstrauisch, panisch; andere brauchen 2 Punkte; Anteile 19/33/51 und 33/51/61 % | offen |
+| K572 | P273 | 11185 | Vorteile: mit auf Touren als eingeladen, trifft seine Leute, erzählt ehrlich alles, legt Wort ein; kein Lernbonus | offen |
+| K573 | P273 | 11190 | Mentor: halbe Freude bei Erfolg, treuer Partner, Führung wächst, in Chronik des Schützlings | offen |
+| K574 | P273 | 11195 | Wort einlegen: freier Platz, nur mit Aufgabe in seinem Können, Leiter ab Vertrauen 60 (kontrollierend 75), nicht Kader; halbe Vertrauensänderung trifft Mentor | offen |
+| K575 | P273 | 11205 | Selbstkosten zahlen: aufopfernd/mitfühlend, höchstens halbes Erspartes | offen |
+| K576 | P273 | 11215 | Ende wenn weniger als 0,5 unter ihm: Freunde; Stolze/Wetteifernde auch Rivalen | offen |
+| K577 | P273 | 11225 | Probe: rund 6 neue Paare je Jahr, 1 von 10 unter 35 hatte Mentor, >5 Jahre, >80 % Mentoren in Halbrente | offen |
+
+## Ansehen, Wert, Ruhm (WM6.1)
+
+| Nr | P oder § | Zeile | Soll | Ergebnis |
+|---|---|---|---|---|
+| K578 | P32 | 16665 | Jede Tour ein Chronikeintrag, auch Versuch, Umkehr, Rettung, Tod; Rekorde aus Chronik gelesen; Geschichte bis 1962 | offen |
+| K579 | P33 | 16865 | Wert = Berg x Route x Länge x Rekorde x Rang + große Preise, ohne Obergrenze | offen |
+| K580 | P315/317 | 16873 | Bergwerte zwei Spalten (Ruhm/Szene) Tabelle; Nebengipfel 8000 immer unter Hauptgipfel | offen |
+| K581 | P317 | 16937 | Berg ab 7.000 mind. 25/50, Achttausender 50/100 | offen |
+| K582 | P127 | 16908 | Stufen dazu: Höhe 1/1/2/3, Gefahr 1/2/3, Winter 1/2, Gescheiterte 1, je Gruppe nur höchste | offen |
+| K583 | P127 | 16941 | Fremde Fixseile eine Stufe weniger | offen |
+| K584 | P127 | 16946 | Faktor je Stufe 0,2/0,5/1/2/3/5/7/10/15/23/x1,5 | offen |
+| K585 | P340 | 16972 | Ab 500 Hm voll, darunter anteilig; Beispiele Jebel Rum | offen |
+| K586 | P33 | 16986 | Gipfel als Erster voller Wert; Wandende zählt als Route ohne Gipfel; Verlängern; Teil; Verbinden | offen |
+| K587 | P33 | 17008 | Rekordtabelle Erster/Wiederholung/danach: Berg 5/2/1, Route 3/1,5/1, ohne O2 2/1,75/1,5, Winter/Überschreitung 2/1,5/1,1 | offen |
+| K588 | P33 | 17025 | Frei, Rang, Schnellste Zeit (10 %); Faktoren malnehmen, Berg/Route nur höher | offen |
+| K589 | P318 | 17048 | Zuschlag <50 Leute mal 2, 50-199 mal 1,5, je Berg, nicht mit Rekord malnehmen, auch Ruhm | offen |
+| K590 | P193 | 17077 | Direttissima mal 1,5 (zusammen 4,5); 1/10 Wandhöhe, Wand ab 300 m, einmal je Wand; max 3 Bohrhaken je 100 m; auch Ruhm | offen |
+| K591 | P316 | 17112 | Überschreitung: alle Gipfel zusammen mal 2/1,5/1,1 plus Preise; ab 2 Gipfel oder 7000er andere Seite (<=30 %) | offen |
+| K592 | P316 | 17152 | Neu wenn halbe Verbindungen neu; Alpen bis Stufe 6 gemacht; erste Achttausender-Überschreitung 5.000; Ruhm anders | offen |
+| K593 | P126 | 17180 | Rang 1-6 Zuschlag 1/1,05/1,1/1,25/1,5/1,5; 2-4 erst ab 6.000; Rekord ab Rang 3; es zählt was passiert ist | offen |
+| K594 | P47 | 17235 | Frei voller Wert, Haken niedriger, Bohrhaken Wert 4; einmal gezogen nicht frei | offen |
+| K595 | P47 | 17256 | Erste freie Begehung mal 1,25, je Begehung ab 7 +0,05 bis 2; Berg +0,25; Sachsen 2 | offen |
+| K596 | P33 | 17371 | Beste Leistung voll, jede weitere 5 % weniger; gleiche Route nur mit neuem Rekord/frei | offen |
+| K597 | P189 | 17377 | Rollen 100/80/40/25/10 %; ohne Chef (Freunde) voll; beste Rolle zählt | offen |
+| K598 | P190 | 17437 | Höchster Punkt: 3/10/25 % bzw. 0/10/25; nur bester eigener Versuch; Team wie P189 | offen |
+| K599 | P190 | 17463 | Gleiches für Winter und ohne O2 an Achttausendern | offen |
+| K600 | P127 | 17472 | Große Preise Tabelle 40.000/10.000/25.000/15.000/5.000/1.500, nicht malgenommen, im Team geteilt | offen |
+| K601 | P127 | 17534 | Sammelziele 10 % je Berg bis 150 %, Faktor 5/2/1, 3/1,5/1, 2, 1,25; 14 Achttausender Werte | offen |
+| K602 | P212 | 16780 | Hall of Fame ab 2.000 Lebenswerk (tot, aufgehört/Halbrente, oder 45), Preis ab 1.000; Januar | offen |
+| K603 | P292 | 16785 | Ehrung: Verfassung +10/+5, Ruhm Zehntel Lebenswerk x Vermarktung (Unterschied), zuhören wie 3.000/1.000 | offen |
+| K604 | P212 | 16800 | Startwerte 1963 für 194 Leute; 63 in Hall of Fame zum Start | offen |
+| K605 | P34 | 17641 | Ansehen und Ruhm getrennt, dazu Ruf in Worten; Karrierestand nur Beschreibung; am Berg hilft Ansehen nichts | offen |
+| K606 | P86 | 17669 | Lebenswerk sinkt nie; Grundlage Hälfte ab 300; 1.1. minus 10 % über Grundlage; unter 300 -20 %, unter 10 = 0 | offen |
+| K607 | P86 | 17693 | Neue Tour voller Wert zum Ansehen, höchstens Lebenswerk; Tabelle 600/1200/3700/13000 | offen |
+| K608 | P191 | 17712 | Ruhm = (Berg x Rekorde + 1/10 große Preise) x Vermarktung; ohne Rekord nichts außer Drama (x2) | offen |
+| K609 | P191 | 17724 | Vermarktung 0,1, +0,2 Interviews, +0,3 Vorträge, Buch/Film +0,35 bis 1,5; kosten Zeit | offen |
+| K610 | P191 | 17742 | Zweites Buch halb; Buch/Film nach Ankommen 0,35/0,5/0,75/1,5; Veröffentlichen nach Einladung | offen |
+| K611 | P191 | 17780 | Erste Frau: weltberühmte Gipfel und 6 Nordwände, Ruhm mal 5, Szene wie Wiederholung | offen |
+| K612 | P191 | 17786 | Erster des Landes Everest Ruhm mal 5; für tot gehalten und zurück feste 300 | offen |
+| K613 | P191 | 17797 | Proben Messner 3.460, Herzog 4.000, Tabei 440 usw. | offen |
+| K614 | P191 | 17820 | Ab 100 Lokal, 300 Land, 2.000 weltweit, 5.000 Legende mit Schulen, Straßen, Hütten | offen |
+| K615 | P88 | 17830 | Ruhm sinkt wie Ansehen; Tabelle 200/440/3000/8000 | offen |
+| K616 | P332 | 16928 | Winter zählt für alle als Stufe | offen |
+
+## Chronik, Namen, Verschwunden (WM6.2)
+
+| Nr | P oder § | Zeile | Soll | Ergebnis |
+|---|---|---|---|---|
+| K617 | P32 | 16667 | Eintrag: wer, Rolle, Berg, Linie, Stil, frei, Bohrhaken, Winter, ohne O2, Überschreitung, höchster Punkt, Ausgang | offen |
+| K618 | P32 | 16681 | Andere holen und brechen Rekorde; Altersrekorde ohne Zuschlag | offen |
+| K619 | P308 | 16684 | Verschwunden wenn niemand sah und Suche endet; fern: allein oder ganze Seilschaft; Profil zuletzt gesehen | offen |
+| K620 | P308 | 16698 | Finden 20 m 50 %, 100 m 20 %; schlechte Sicht 5 m 20 %; fern Route 50 %/0,5 %; Gletscher 40-90 Jahre | offen |
+| K621 | P308 | 16707 | Gefunden: Ursache, halb wie weit; Chronik berichtigt, Ansehen bleibt | offen |
+| K622 | P211 | 16720 | Berg/Route zeigt wer wann Erster; Profil: aktiv ja, Hall of Fame ja (tot ganze Seite), andere nein | offen |
+| K623 | P211 | 16740 | 55 Hall of Fame, 22 leben; Routen mit Namen/Jahr; 1.625 von 1.639 | offen |
+| K624 | P211 | 16846 | Erfundene Menschennamen; Schalter echte Routennamen; neue benennt der Erste | offen |
+| K625 | P337 | 7875 | Steckende Haken je Jahr aus der Chronik (Anschluss) | offen |
+
+## News und Nachrichten (WM6.3)
+
+| Nr | P oder § | Zeile | Soll | Ergebnis |
+|---|---|---|---|---|
+| K626 | P194 | 17862 | News monatlich nur lesen; Nachrichten sofort, Antwort nur bei Entscheidung | offen |
+| K627 | P194 | 17873 | Gemeldet: Erstbesteigung, neue Route, Rekorde, große Expeditionen, Rettungen, Tote, Aufhören/Comeback, Weltänderungen | offen |
+| K628 | P194 | 17882 | Eigene Ziele und Bekannte immer; Wiederholung ohne Rekord nicht | offen |
+| K629 | P327 | 17884 | Neuerungen immer: Ausrüstung im Januar, Länder, Kortison 1/1976, Lungenmittel 11/1989 | offen |
+| K630 | P194 | 17891 | Schwellen Region 25/100, Land 100/300, Welt 500/3.000 | offen |
+| K631 | P194 | 17917 | Reihenfolge eigene Ziele, Bekannte, höchster Wert; keine Obergrenze | offen |
+| K632 | P194 | 17923 | Alpen/Nordamerika/Japan selber Monat, sonst bis 1989 einen später; am Berg erst nach Rückkehr | offen |
+| K633 | P194/304 | 17927 | Ältere Ausgaben blätterbar; alles über Berg auf seiner Seite | offen |
+| K634 | P194 | 17929 | Man selbst steht drin; falsche Nachrufe mit Korrektur | offen |
+| K635 | P194 | 17933 | Nachrichten: Partner verletzt/tot, Einladung, Mentor/Freund/Familie, Gerücht, Sponsor/Verlag | offen |
+| K636 | P194 | 17947 | Von wem und wann je nach Beziehung; Briefe/Telegramme; am Berg nur was Basislager erreicht | offen |
+| K637 | P52 | 17950 | Kein Pflichtklicken; Toter auf eigener Tour: eine Szene | offen |
+
+## Vermarktung (WM6.4)
+
+| Nr | P oder § | Zeile | Soll | Ergebnis |
+|---|---|---|---|---|
+| K638 | P53 | 13281 | Rechte in der Einladung: Leiter / erst Leiter / jeder | offen |
+| K639 | P294 | 13299 | Schlagzeile immer; was jeder darf je Stufe; vor Einladungen festgelegt | offen |
+| K640 | P294 | 13315 | Vorab verkauft: alles Leiter; Verein/Staat: erst Leiter; Freunde: jeder; Charakter +-; Nachverhandeln einmal; Sympathie 68 | offen |
+| K641 | P294 | 13332 | Trotzdem veröffentlichen nach P240 (+10/+10/+5); Ruhm bleibt, Geld an Leiter, Wortbruch; Anteile 3/12/26/68 % | offen |
+| K642 | P293 | 17759 | Andere vermarkten nach Charakter; dieselben Tage; wer nie unterschreibt nichts; Probe 23/63/15 % | offen |
+| K643 | P253 | 16157 | Förderer/Stiftung jeder; Firma 10/20 Tage; Unabhängige/Verschlossene/ohne Ehrgeiz nur in Not, 2-3 nie | offen |
+| K644 | P143 | 15919 | Wert = 10 M x Ruhm + 20 M x Geschichte; Geschichte Rekord, Drama Berg x2, Gipfel x0,5, nichts 0 | offen |
+| K645 | P143 | 15935 | Buch ganz, Vortrag 1/60, Interviews 1/15, Exklusiv 1/3, Film 2/3 ab 2.000, Werbung ab 300 | offen |
+| K646 | P143 | 15871 | Verträge: frei, erst Tour, nur Tour; Vorschuss 50 % (70); Frist 3 Jahre; Flop/Erfolg; Geschichte 15/70/12 % | offen |
+| K647 | P254 | 15968 | Buch 80 Schreibtage im Wochenplan, Basislager halber Tag; Lesungen 1-5 nach Vorschuss, sechs Monate | offen |
+| K648 | P254 | 16009 | Lesung 1 Tag, Honorar ab Ruhm 300; nicht gemacht: nächster Vertrag schlechter; Film Vorführungen | offen |
+
+## Karriereende (WM6.5)
+
+| Nr | P oder § | Zeile | Soll | Ergebnis |
+|---|---|---|---|---|
+| K649 | P22 | 17963 | Tod: Rückblick, neuer Kletterer selbe Welt oder neu 1963; zwei Speichermodi | offen |
+| K650 | P22 | 17967 | Aufhören jederzeit mit Rückblick, alter lebt weiter und kann Mentor sein | offen |
+| K651 | §End | 17972 | Rückblick: Touren, Erstbesteigungen, Rekorde, Partner, Rivalen, Rettungen, Verletzungen, Ansehen, Ruhm, Platz | offen |
+| K652 | §End | 17975 | Was bleibt: Chronik, eigene Routen, bei Legenden Schule; andere hören auf, selten zurück | offen |
+| K653 | P213 | 17984 | Aktiv / Halbrente / Ganz aufgehört (Eigenschaft Klettert nicht); Halbrente in den News | offen |
+| K654 | P280/289 | 18001 | Erfüllt, nicht mehr geglaubt, Risiko nicht wert: neuer Traum, ruhiger oder Halbrente | offen |
+| K655 | P290 | 18009 | Halbrente: keine großen Projekte, Gefahr 25; Abenteuer Grenze 40 mit Charakter; Ansehen/Ruhm normal | offen |
+| K656 | P296 | 18024 | Comeback wieder aktiv; Ehrung bleibt; Kindheitsfreund höchstens Halbrente solange Spieler klettert | offen |
+| K657 | P287 | 18025 | Spieler hat keine Halbrente | offen |
+| K658 | P289 | 18028 | Frage nur bei Anlass: Traum erfüllt/aufgegeben/3x gescheitert, Dauerschaden, toter Freund, Kind, 40 und alle 5 | offen |
+| K659 | P289 | 18039 | Grundwert 2; Alter -1..-11; Schaden/Tote je -1 max -3; Bedeutung +2/-1; Eigenschaften +-1; davon leben +1 | offen |
+| K660 | P289 | 18061 | >=0 voll; -1/-2 ruhiger; -3..-5 Halbrente; <=-6 Rente; nur abwärts | offen |
+| K661 | P289 | 18071 | Verteilung 30/40/50/60/70/80 Jahre; Halbrente Mitte 50, Rente Mitte 70 | offen |
+| K662 | P290 | 18108 | Ehrgeizig/wetteifernd große Ziele doppelt, ohne Ehrgeiz halb; davon leben: verkäufliches doppelt; erst kleineres Ziel | offen |
+| K663 | P290 | 18120 | Abenteuer-Anteile Tabelle; nächstes Ziel nach Erfolg | offen |
+| K664 | P291 | 18143 | Rente wenn Körper auch kleine nicht schafft oder -6; Angefangenes zu Ende; Mentor ja; nie zurück | offen |
+| K665 | P299 | 18149 | 1.1. Alterstod 40:0,1 ... 100:40 %; Infarkt x2, Schlag x2, Schaden +0,3 Jahre (max 3), Frauen 0,6; auch Spieler | offen |
+| K666 | P299 | 18191 | Lebenserwartung Mann 79 / Frau 84; Nachruf in News, Trauer | offen |
+| K667 | P295 | 16750 | Hall-of-Fame-Lebende mit Charakter, Werten, Beruf; 20 Halbrente, 2 Rente; 8 nehmen Schützlinge gern, 13 nur große, 1 keinen | offen |
+| K668 | P296 | 18205 | Comeback: Grundwert+Bedeutung+Charakter >=4 (2 %), Anlass, Körper; in News | offen |
+| K669 | P248 | 18272 | Nach Schlimmem: meiste weiter; ängstlich/vorsichtig/entmutigt (mitfühlend bei Toten) fragen sich; stur usw. erst recht | offen |
+<!-- RED4 Ende -->
