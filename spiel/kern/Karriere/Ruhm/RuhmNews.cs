@@ -21,12 +21,12 @@ public sealed partial class Ruhmthema
     private void VerbindeNews()
     {
         var d = R.D.GetProperty("news"); _huerdeTour = d.GetProperty("tour").EnumerateArray().Select(x => x.GetDouble()).ToArray(); _huerdePerson = d.GetProperty("person").EnumerateArray().Select(x => x.GetDouble()).ToArray(); _gross = d.GetProperty("gross").GetInt32(); _spaetBis = d.GetProperty("spaeter_bis").GetInt32(); _schnell = d.GetProperty("schnelle_gebirge").EnumerateArray().Select(x => x.GetString()!).ToArray();
-        Auf<NeuesModell>(m => { if (K.Heute.Year > Startregeln.ErstesJahr) Neuerung(K.Heute, Newsart.Ausruestung, Ruhmtexte.Von("news_modell", ("was", Ruhmtexte.Schluessel("welt.geraet_" + m.Modell)))); });
+        Auf<NeuesModell>(m => { if (K.Heute.Year > Startregeln.ErstesJahr) Neuerung(K.Heute, Newsart.Ausruestung, Ruhmtexte.Von("karriere_ruhm.news_modell", ("was", Ruhmtexte.Schluessel("welt.geraet_" + m.Modell)))); });
         Auf<MonatVorbei>(m => { Weltneuerungen(m.Jahr, m.Monat); Drucke(m.Jahr, m.Monat); });
         Auf<FahrtVorbei>(m => { if (K.Spieler != 0 && m.Fahrt.Leute.Contains(K.Spieler)) Liefere(); });
-        Auf<KindKlettert>(m => { double w = Lebenswerk(m.Elternteil); if (w > 0) Melden(Newsart.Neuling, Ruhmtexte.Von("news_kind", ("wer", NameVon(m.Wer)), ("eltern", NameVon(m.Elternteil))), "", new[] { m.Wer }, w, true); });
-        Auf<Gefunden>(m => { var wer = m.Wer > 0 ? new[] { m.Wer } : Array.Empty<int>(); double w = m.Wer > 0 ? Lebenswerk(m.Wer) : R.Start.TryGetValue(m.Name, out var s) ? s.GetProperty("lebenswerk").GetDouble() : 0; Melden(Newsart.Gefunden, Ruhmtexte.Von(m.WarErster ? "news_gefunden_erster" : m.WarOben ? "news_gefunden_oben" : "news_gefunden", ("wer", m.Name), ("ziel", Bergname(m.Ziel)), ("jahr", m.VermisstSeit.Year), ("finder", NameVon(m.VonWem))), m.Ziel, wer, m.WarErster ? Math.Max(w, _huerdePerson[2]) : w, true); });
-        Auf<Gestorben>(m => { if (m.Art is not (Todesart.AmBerg or Todesart.Verschollen)) Melden(Newsart.Gestorben, Ruhmtexte.Von("news_tot_" + (m.Art == Todesart.Unfall ? "unfall" : "alter"), ("wer", NameVon(m.Wer)), ("alter", K.Bestand.Alter(m.Wer))), "", new[] { m.Wer }, AnsehenOderEhrung(m.Wer), true); });
+        Auf<KindKlettert>(m => { double w = Lebenswerk(m.Elternteil); if (w > 0) Melden(Newsart.Neuling, Ruhmtexte.Von("karriere_ruhm.news_kind", ("wer", NameVon(m.Wer)), ("eltern", NameVon(m.Elternteil))), "", new[] { m.Wer }, w, true); });
+        Auf<Gefunden>(m => { var wer = m.Wer > 0 ? new[] { m.Wer } : Array.Empty<int>(); double w = m.Wer > 0 ? Lebenswerk(m.Wer) : R.Start.TryGetValue(m.Name, out var s) ? s.GetProperty("lebenswerk").GetDouble() : 0; Melden(Newsart.Gefunden, Ruhmtexte.Von(m.WarErster ? "karriere_ruhm.news_gefunden_erster" : m.WarOben ? "karriere_ruhm.news_gefunden_oben" : "karriere_ruhm.news_gefunden", ("wer", m.Name), ("ziel", Bergname(m.Ziel)), ("jahr", m.VermisstSeit.Year), ("finder", NameVon(m.VonWem))), m.Ziel, wer, m.WarErster ? Math.Max(w, _huerdePerson[2]) : w, true); });
+        Auf<Gestorben>(m => { if (m.Art is not (Todesart.AmBerg or Todesart.Verschollen)) Melden(Newsart.Gestorben, Ruhmtexte.Von("karriere_ruhm.news_tot_" + (m.Art == Todesart.Unfall ? "unfall" : "alter"), ("wer", NameVon(m.Wer)), ("alter", K.Bestand.Alter(m.Wer)), ("familie", Hinterlaesst(m.Wer))), "", new[] { m.Wer }, AnsehenOderEhrung(m.Wer), true); });
     }
 
     private string NameVon(int wer) => K.Bestand.Finde(wer)?.Name ?? "";
@@ -49,27 +49,27 @@ public sealed partial class Ruhmthema
     private void TourInDieNews(Fahrt f, Toureintrag t, IReadOnlyList<Chronikeintrag> neu, int[] geheim)
     {
         if (K.Spieler == 0) return; string ziel = Bergname(t.Ziel); var leute = t.Oben.Count > 0 ? t.Oben.ToArray() : t.Oben.Concat(t.Dabei).ToArray();
-        foreach (int w in t.Tote) Melden(Newsart.Gestorben, Ruhmtexte.Von(t.Ausgang == Tourausgang.Verschwunden ? "news_verschwunden" : "news_tot_berg", ("wer", NameVon(w)), ("ziel", ziel)), t.Ziel, new[] { w }, AnsehenOderEhrung(w), true);
-        if (t.Ausgang == Tourausgang.Verschwunden) { Melden(Newsart.Vermisst, Ruhmtexte.Von("news_vermisst", ("ziel", ziel), ("wer", Namen(leute))), t.Ziel, leute, Math.Max(t.Expedition ? W.AngabeZu(t.Ziel)?.Ruhm * 10 ?? 0 : 0, leute.Max(AnsehenOderEhrung)), true); return; }
+        foreach (int w in t.Tote) Melden(Newsart.Gestorben, Ruhmtexte.Von(t.Ausgang == Tourausgang.Verschwunden ? "karriere_ruhm.news_verschwunden" : "karriere_ruhm.news_tot_berg", ("wer", NameVon(w)), ("ziel", ziel), ("familie", Hinterlaesst(w))), t.Ziel, new[] { w }, AnsehenOderEhrung(w), true);
+        if (t.Ausgang == Tourausgang.Verschwunden) { Melden(Newsart.Vermisst, Ruhmtexte.Von("karriere_ruhm.news_vermisst", ("ziel", ziel), ("wer", Namen(leute))), t.Ziel, leute, Math.Max(t.Expedition ? W.AngabeZu(t.Ziel)?.Ruhm * 10 ?? 0 : 0, leute.Max(AnsehenOderEhrung)), true); return; }
         // Das Wichtigste zuerst: Berg vor Route vor Stil
         var e = neu.Where(x => x.Art is not (Chronikart.HoechsterPunkt or Chronikart.Sammelziel)).OrderBy(x => Rangfolge(x.Art)).FirstOrDefault();
         if (e is not null)
         {
-            string route = Routenname(e.Ziel, e.Route); string art = "news_" + e.Art.ToString().ToLowerInvariant();
+            string route = Routenname(e.Ziel, e.Route); string art = "karriere_ruhm.news_" + e.Art.ToString().ToLowerInvariant();
             Melden(Newsart.Rekord, Ruhmtexte.Von(e.Art == Chronikart.NeueRoute && route.Length == 0 ? art + "_ohne_namen" : art, ("ziel", Bergname(e.Ziel)), ("route", route), ("wer", Namen(e.Art is Chronikart.ErsteFrau or Chronikart.ErsterAusDemLand ? e.Wer : t.Oben)), ("land", e.Art == Chronikart.ErsterAusDemLand ? Ruhmtexte.Schluessel("kletterer.land_" + Land(e.Wer[0]).ToLowerInvariant()) : "")), e.Ziel, leute, t.Wert, false);
         }
-        else if (t.Oben.Count > 0) { bool gross = t.Expedition && (W.AngabeZu(t.Ziel)?.Hoehe ?? 0) >= 7000; Melden(gross ? Newsart.Expedition : Newsart.Tour, Ruhmtexte.Von(gross ? "news_expedition" : "news_tour", ("ziel", ziel), ("wer", Namen(t.Oben))), t.Ziel, leute, t.Wert, false, gross); }
-        else if (neu.FirstOrDefault(x => x.Art == Chronikart.HoechsterPunkt) is not null) Melden(Newsart.Rekord, Ruhmtexte.Von("news_hoechsterpunkt", ("ziel", ziel), ("hoehe", (int)t.Hoechster), ("wer", Namen(leute))), t.Ziel, leute, Math.Max(t.Wert, (W.AngabeZu(t.Ziel)?.Szene ?? 0)), false);
-        if (t.Drama && t.Tote.Count == 0) Melden(Newsart.Unglueck, Ruhmtexte.Von("news_knapp", ("ziel", ziel), ("wer", Namen(leute))), t.Ziel, leute, leute.Max(AnsehenOderEhrung), true);
+        else if (t.Oben.Count > 0) { bool gross = t.Expedition && (W.AngabeZu(t.Ziel)?.Hoehe ?? 0) >= 7000; Melden(gross ? Newsart.Expedition : Newsart.Tour, Ruhmtexte.Von(gross ? "karriere_ruhm.news_expedition" : "karriere_ruhm.news_tour", ("ziel", ziel), ("wer", Namen(t.Oben))), t.Ziel, leute, t.Wert, false, gross); }
+        else if (neu.FirstOrDefault(x => x.Art == Chronikart.HoechsterPunkt) is not null) Melden(Newsart.Rekord, Ruhmtexte.Von("karriere_ruhm.news_hoechsterpunkt", ("ziel", ziel), ("hoehe", (int)t.Hoechster), ("wer", Namen(leute))), t.Ziel, leute, Math.Max(t.Wert, (W.AngabeZu(t.Ziel)?.Szene ?? 0)), false);
+        if (t.Drama && t.Tote.Count == 0) Melden(Newsart.Unglueck, Ruhmtexte.Von("karriere_ruhm.news_knapp", ("ziel", ziel), ("wer", Namen(leute))), t.Ziel, leute, leute.Max(AnsehenOderEhrung), true);
         foreach (var s in neu.Where(x => x.Art == Chronikart.Sammelziel)) ListeInDieNews(s);
     }
     /// <summary>Alle hielten ihn für tot, und er kam zurück (P191). Erst steht sein Nachruf in der Zeitung, einen Monat später die Berichtigung.</summary>
     private void Totgeglaubt(int wer)
     {
-        string ziel = K.Fahrten.Laufende(wer)?.Ziel ?? ""; Melden(Newsart.Gestorben, Ruhmtexte.Von("news_nachruf", ("wer", NameVon(wer)), ("ziel", Bergname(ziel))), ziel, new[] { wer }, Math.Max(AnsehenOderEhrung(wer), _huerdePerson[0]), true);
-        Melden(Newsart.Berichtigung, Ruhmtexte.Von("news_berichtigung", ("wer", NameVon(wer)), ("ziel", Bergname(ziel))), ziel, new[] { wer }, Math.Max(AnsehenOderEhrung(wer), _huerdePerson[0]), true, spaeter: 1);
+        string ziel = K.Fahrten.Laufende(wer)?.Ziel ?? ""; Melden(Newsart.Gestorben, Ruhmtexte.Von("karriere_ruhm.news_nachruf", ("wer", NameVon(wer)), ("ziel", Bergname(ziel))), ziel, new[] { wer }, Math.Max(AnsehenOderEhrung(wer), _huerdePerson[0]), true);
+        Melden(Newsart.Berichtigung, Ruhmtexte.Von("karriere_ruhm.news_berichtigung", ("wer", NameVon(wer)), ("ziel", Bergname(ziel))), ziel, new[] { wer }, Math.Max(AnsehenOderEhrung(wer), _huerdePerson[0]), true, spaeter: 1);
     }
-    private void ListeInDieNews(Chronikeintrag s) => Melden(Newsart.Rekord, Ruhmtexte.Von("news_liste_" + s.Route, ("wer", Namen(s.Wer))), "", s.Wer.ToArray(), _name.Finde(s.Wer[0])?.Taten.FirstOrDefault(t => _id[t.Was] == "liste|" + s.Route)?.Wert ?? 0, false);
+    private void ListeInDieNews(Chronikeintrag s) => Melden(Newsart.Rekord, Ruhmtexte.Von("karriere_ruhm.news_liste_" + s.Route, ("wer", Namen(s.Wer))), "", s.Wer.ToArray(), _name.Finde(s.Wer[0])?.Taten.FirstOrDefault(t => _id[t.Was] == "liste|" + s.Route)?.Wert ?? 0, false);
     private static int Rangfolge(Chronikart a) => a switch { Chronikart.Erstbesteigung => 0, Chronikart.ErsteOhneFlasche => 1, Chronikart.ErsterAllein => 2, Chronikart.ErsteFrau => 3, Chronikart.ErsteImWinter => 4, Chronikart.Direttissima => 5, Chronikart.Ueberschreitung => 6, Chronikart.NeueRoute => 7, Chronikart.ErsterAlpinstil => 8, Chronikart.ErsterAusDemLand => 9, Chronikart.ErsteFrei => 10, _ => 11 };
 
     // ---- Die Seite eines Monats --------------------------------------------------------------------------------------------------------------------------
@@ -112,7 +112,7 @@ public sealed partial class Ruhmthema
         foreach (var n in _neuerungen[jahr * 12 + monat - 1])
         {
             // Wessen alter Traumberg jetzt frei wird, den packt es vielleicht noch einmal (P296)
-            if (n.Text == "news_land_auf") TraumbergFrei(z => K.Regeln.Berge.Finde(z)?.Laender.Contains(n.Land) == true); else if (n.Text == "news_berg_auf") TraumbergFrei(z => z == n.Ziel);
+            if (n.Text == "karriere_ruhm.news_land_auf") TraumbergFrei(z => K.Regeln.Berge.Finde(z)?.Laender.Contains(n.Land) == true); else if (n.Text == "karriere_ruhm.news_berg_auf") TraumbergFrei(z => z == n.Ziel);
             Neuerung(new DateOnly(jahr, monat, 1), n.Art, n.Land.Length > 0 ? Ruhmtexte.Von(n.Text, ("land", Ruhmtexte.Land(n.Land))) : n.Ziel.Length > 0 ? Ruhmtexte.Von(n.Text, ("ziel", Bergname(n.Ziel))) : Ruhmtexte.Von(n.Text), n.Ziel);
         }
     }
@@ -148,15 +148,15 @@ public sealed partial class Ruhmregeln
             {
                 case "genehmigungen.json":
                     var g = daten["genehmigungen"]; var laender = g.GetProperty("laender").EnumerateArray().Select(x => (Land: x.GetProperty("land").GetString()!, Von: x.GetProperty("von").GetInt32(), Zu: x.GetProperty("art").GetString() == "zu")).ToArray();
-                    foreach (var land in laender.GroupBy(x => x.Land)) foreach (var (a, b) in land.OrderBy(x => x.Von).Zip(land.OrderBy(x => x.Von).Skip(1))) if (a.Zu != b.Zu) l.Add(new(b.Von * 12, Newsart.Land, b.Zu ? "news_land_zu" : "news_land_auf", land.Key, ""));
+                    foreach (var land in laender.GroupBy(x => x.Land)) foreach (var (a, b) in land.OrderBy(x => x.Von).Zip(land.OrderBy(x => x.Von).Skip(1))) if (a.Zu != b.Zu) l.Add(new(b.Von * 12, Newsart.Land, b.Zu ? "karriere_ruhm.news_land_zu" : "karriere_ruhm.news_land_auf", land.Key, ""));
                     foreach (var x in g.GetProperty("gesperrte_berge").EnumerateArray())
                     {
                         string ziel = x.GetProperty("ziele")[0].GetString()!; int von = x.GetProperty("von").GetInt32(), bis = x.GetProperty("bis").GetInt32();
-                        if (von > Startregeln.ErstesJahr) l.Add(new(von * 12, Newsart.Land, "news_berg_zu", "", ziel)); if (bis < 9999) l.Add(new((bis + 1) * 12, Newsart.Land, "news_berg_auf", "", ziel));
+                        if (von > Startregeln.ErstesJahr) l.Add(new(von * 12, Newsart.Land, "karriere_ruhm.news_berg_zu", "", ziel)); if (bis < 9999) l.Add(new((bis + 1) * 12, Newsart.Land, "karriere_ruhm.news_berg_auf", "", ziel));
                     }
                     break;
                 case "versorgen_am_berg.json":
-                    foreach (var x in Suche(daten["versorgen_am_berg"], "news")) foreach (var n in x.EnumerateArray()) { int jahr = n.GetProperty("jahr").GetInt32(); l.Add(new(jahr * 12 + n.GetProperty("monat").GetInt32() - 1, Newsart.Medizin, "news_medizin_" + jahr, "", "")); }
+                    foreach (var x in Suche(daten["versorgen_am_berg"], "news")) foreach (var n in x.EnumerateArray()) { int jahr = n.GetProperty("jahr").GetInt32(); l.Add(new(jahr * 12 + n.GetProperty("monat").GetInt32() - 1, Newsart.Medizin, "karriere_ruhm.news_medizin_" + jahr, "", "")); }
                     break;
                 case "ausruestung.json": break;     // meldet das Thema Geld im Januar (NeuesModell)
                 default: throw new InvalidOperationException("Diese Quelle für Neuerungen kennt niemand");

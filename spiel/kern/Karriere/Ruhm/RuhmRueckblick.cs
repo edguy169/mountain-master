@@ -7,13 +7,13 @@ public sealed partial class Ruhmthema
 {
     /// <summary>Ein Kind des Spielers. Wer ist 0, solange es nicht selbst klettert.</summary>
     private sealed record Kind(int Nummer, int Geboren, int Wer);
-    private readonly List<Kind> _kinder = new(); private int _gerettet, _geholfen, _schwer, _fuerWen; private DateOnly _seit;
+    private readonly List<Kind> _kinder = new(); private int _gerettet, _geholfen, _schwer, _fuerWen; private DateOnly _seit; private int[] _rivalen = Array.Empty<int>(), _mentoren = Array.Empty<int>();
 
     private void VerbindeRueckblick()
     {
         Auf<Verletzt>(m => { if (m.Wer == K.Spieler && m.Schwere >= 3) _schwer++; });
         Auf<KindKlettert>(m => { if (m.Elternteil != K.Spieler) return; int i = _kinder.FindIndex(k => k.Wer == 0 && DateOnly.FromDayNumber(k.Geboren).AddYears(18) is var t && Math.Abs(t.DayNumber - K.Heute.DayNumber) <= 2); if (i >= 0) _kinder[i] = _kinder[i] with { Wer = m.Wer }; });
-        Auf<Gestorben>(m => { if (m.Wer == K.Spieler) Melde(new KarriereVorbei(m.Wer)); });
+        Auf<Gestorben>(m => { if (m.Wer == K.Spieler) (_rivalen, _mentoren) = (K.Beziehungen.Rivalen(m.Wer).ToArray(), K.Beziehungen.Mentoren(m.Wer).ToArray()); if (m.Wer == K.Spieler) Melde(new KarriereVorbei(m.Wer)); });
     }
 
     /// <summary>Was der Spieler am Berg an Rettungen erlebt hat, steht im Tourverlauf des Kerns, solange seine Tour noch da ist.</summary>
@@ -27,10 +27,11 @@ public sealed partial class Ruhmthema
     {
         if (K.Bestand.Finde(wer) is not { } p || _name.Finde(wer) is not { } n) return null; var touren = TourenVon(wer); var chronik = ChronikVon(wer); double werk = Lebenswerk(wer);
         var partner = touren.SelectMany(t => t.Oben.Concat(t.Dabei)).Where(w => w != wer).GroupBy(w => w).Select(g => (g.Key, g.Count())).OrderByDescending(x => x.Item2).ThenBy(x => x.Key).Take(5).ToArray();
-        var rivalen = K.Bestand.Lebt(wer) ? K.Beziehungen.Bekannte(wer).Where(w => K.Beziehungen.Sympathie(wer, w) < L.RivaleUnter).OrderBy(w => K.Beziehungen.Sympathie(wer, w)).Take(3).ToArray() : Array.Empty<int>();
+        // Mit wem er sich maß, und wer ihn gefördert hat. Beides führt das Thema Beziehungen, Tote vergisst es, deshalb hält Ruhm es für den Spieler fest
+        var rivalen = K.Bestand.Lebt(wer) ? K.Beziehungen.Rivalen(wer) : wer == _fuerWen ? _rivalen : Array.Empty<int>(); var mentoren = K.Bestand.Lebt(wer) ? K.Beziehungen.Mentoren(wer) : wer == _fuerWen ? _mentoren : Array.Empty<int>();
         int platz = 1 + K.Bestand.Alle.Count(x => x.Nummer != wer && Lebenswerk(x.Nummer) > werk) + R.Start.Values.Count(s => s.GetProperty("gestorben").ValueKind == System.Text.Json.JsonValueKind.Number && s.GetProperty("lebenswerk").GetDouble() > werk); bool ich = wer == _fuerWen;
         return new Karriererueckblick(wer, ich ? _seit : p.Seit, p.Todestag ?? K.Heute, touren.Count, touren.Count(t => t.Oben.Contains(wer)), Leistungen(wer).Where(l => l.Art is not Leistungsart.Ehrung).Take(10).ToArray(), chronik, partner, rivalen, ich ? _gerettet : 0, ich ? _geholfen : 0, ich ? _schwer : 0,
-            Ansehen(wer), Ruhm(wer), werk, Ehrung(wer), platz, chronik.Where(e => e.Art == Chronikart.NeueRoute).Select(e => Routenname(e.Ziel, e.Route)).Where(r => r.Length > 0).Distinct().ToArray(), NachIhmBenannt(wer));
+            Ansehen(wer), Ruhm(wer), werk, Ehrung(wer), platz, chronik.Where(e => e.Art == Chronikart.NeueRoute).Select(e => Routenname(e.Ziel, e.Route)).Where(r => r.Length > 0).Distinct().ToArray(), NachIhmBenannt(wer), mentoren);
     }
 
     public bool HoereAuf()
@@ -44,11 +45,11 @@ public sealed partial class Ruhmthema
     private int Kindalter(Kind k) { var g = DateOnly.FromDayNumber(k.Geboren); return K.Heute.Year - g.Year - ((K.Heute.Month, K.Heute.Day).CompareTo((g.Month, g.Day)) < 0 ? 1 : 0); }
     internal DateOnly? Geboren(int kind) => _kinder.FirstOrDefault(k => k.Nummer == kind) is { } k ? DateOnly.FromDayNumber(k.Geboren) : null;
 
-    private void SchreibeRueckblick(JsonObject teil) { teil["ich"] = new JsonArray(K.Spieler, _seit.DayNumber, _gerettet, _geholfen, _schwer); teil["kinder"] = Zahlen(_kinder.SelectMany(k => new[] { k.Nummer, k.Geboren, k.Wer })); }
+    private void SchreibeRueckblick(JsonObject teil) { teil["ich"] = new JsonArray(K.Spieler, _seit.DayNumber, _gerettet, _geholfen, _schwer); if (_rivalen.Length + _mentoren.Length > 0) (teil["rivalen"], teil["mentoren"]) = (Zahlen(_rivalen), Zahlen(_mentoren)); teil["kinder"] = Zahlen(_kinder.SelectMany(k => new[] { k.Nummer, k.Geboren, k.Wer })); }
     private void LiesRueckblick(JsonObject teil)
     {
         var a = Zahlen(teil["ich"]); foreach (var p in K.Bestand.Alle) if (_name.Finde(p.Nummer) is { Stand: Karrierestand.Halbrente } && p.Lebt) _halbrente.Add(p.Nummer);
-        if (a[0] == K.Spieler) { (_fuerWen, _seit, _gerettet, _geholfen, _schwer) = (a[0], DateOnly.FromDayNumber(a[1]), a[2], a[3], a[4]); var k = Zahlen(teil["kinder"]); for (int i = 0; i < k.Length; i += 3) _kinder.Add(new(k[i], k[i + 1], k[i + 2])); return; }
+        if (a[0] == K.Spieler) { (_fuerWen, _seit, _gerettet, _geholfen, _schwer) = (a[0], DateOnly.FromDayNumber(a[1]), a[2], a[3], a[4]); (_rivalen, _mentoren) = (Zahlen(teil["rivalen"]), Zahlen(teil["mentoren"])); var k = Zahlen(teil["kinder"]); for (int i = 0; i < k.Length; i += 3) _kinder.Add(new(k[i], k[i + 1], k[i + 2])); return; }
         // Jemand anderes spielt ab jetzt weiter: Briefe und Fragen des alten Spielers gehen ihn nichts an, die Zeitung bleibt
         (_fuerWen, _seit, _fuer) = (K.Spieler, K.Heute, 0); _post.Clear(); _unterwegs.Clear(); _imKasten.Clear();
     }
@@ -72,7 +73,8 @@ public static class Weiterspielen
             int alt = k.Spieler; var e = k.Bestand[alt].Kletterer; var geboren = ((Ruhmthema)k.Ruhm).Geboren(nummer)!.Value; var a = kern.Anlage; var r = kern.Wuerfel;
             var n = NeuerKletterer.Gewuerfelt(a, kern.Kartei, r, Math.Clamp(k.Heute.Year, Welt_Jahr0, Welt_Jahr1), true); n.Frau = kind.Tochter; if (a.Namen.GibtOrt(e.Land, e.Heimat)) n.SetzeHeimat(e.Land, e.Heimat); n.Alter = n.AlterWahl.OrderBy(x => Math.Abs(x - kind.Alter)).First();
             // Talent wird normal gewürfelt, der Schwerpunkt ist in drei von vier Fällen wie beim Elternteil (P197)
-            string region = Startregeln.TalentRegion(e.Land, e.Namensliste); var talent = r.Choices(Enum.GetValues<Talentstufe>(), new double[] { 40, 30, 20, 9, 1 })[0]; n.Talent = talent; if (n.Pruefe().Count > 0) n.Talent = Talentstufe.Gut;      // im Staatskader nimmt man nur Talentierte, das Kind klettert auch ohne ihn n.Schwerpunkt = r.Random() < k.Regeln.Daten["familie_npc"].GetProperty("kind_klettert").GetProperty("schwerpunkt_wie_eltern").GetDouble() ? e.Schwerpunkt : a.Eigenschaften.WuerfleSchwerpunkt(r, region);
+            string region = Startregeln.TalentRegion(e.Land, e.Namensliste); var talent = r.Choices(Enum.GetValues<Talentstufe>(), new double[] { 40, 30, 20, 9, 1 })[0]; n.Talent = talent; if (n.Pruefe().Count > 0) n.Talent = Talentstufe.Gut;      // im Staatskader nimmt man nur Talentierte, das Kind klettert auch ohne ihn
+            n.Schwerpunkt = r.Random() < k.Regeln.Daten["familie_npc"].GetProperty("kind_klettert").GetProperty("schwerpunkt_wie_eltern").GetDouble() ? e.Schwerpunkt : a.Eigenschaften.WuerfleSchwerpunkt(r, region);
             n.WuerfleName(r); if (e.Nachname.Length > 0) n.Nachname = e.Nachname; n.WuerfleAussehen(r); n.VerteilePunkte(r); n.WuerfleCharakter(r); var neu = n.Fertig(kern.Kartei, r);
             (neu.Talent, neu.Geburtstag, neu.Land, neu.Heimat, neu.Namensliste) = (talent, geboren, e.Land, e.Heimat, e.Namensliste); wer = neu.Nummer; k.Bestand.Nimm(neu);
             foreach (int f in Freunde(k, alt)) k.Beziehungen.LerntKennen(wer, f, Kennenlernort.VonFrueher);
@@ -86,6 +88,6 @@ public static class Weiterspielen
     private static Karrierewelt Welt(Spielkern kern) => Geht(kern) ? kern.Karrierewelt! : throw new InvalidOperationException("Der Spieler klettert noch");
     private static Karrierewelt Uebergib(Spielkern kern, int neu)
     {
-        var s = kern.Speicherstand(); var welt = s.Stand["karriere"]!.AsObject(); welt["spieler"] = neu; welt["fragen"]!["offen"] = new JsonArray(); welt["rueckblick"] = new JsonArray(); welt.Remove("halte"); kern.Uebernehme(s); return kern.Karrierewelt!;
+        if (kern.Karrierewelt is { SpielerLebt: true, Ruhm: Ruhmthema r }) r.GibtAb(); var s = kern.Speicherstand(); var welt = s.Stand["karriere"]!.AsObject(); welt["spieler"] = neu; welt["fragen"]!["offen"] = new JsonArray(); welt["rueckblick"] = new JsonArray(); welt.Remove("halte"); kern.Uebernehme(s); return kern.Karrierewelt!;
     }
 }

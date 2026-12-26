@@ -31,8 +31,8 @@ public sealed partial class Ruhmthema
         if (K.Bestand.Lebt(wer)) Zaehle(wer, "ehrung|hall_of_fame", "", 0, n.Lebenswerk * Ehren.GetProperty("ruhm_anteil").GetDouble(), W.NurSchlagzeile, 0, true);
         Melde(new Geehrt(wer, art)); if (K.Bestand.Lebt(wer)) Freude(wer, Ehren.GetProperty("verfassung").GetProperty(art).GetInt32());
         // Die Fachzeitung ehrt selbst, also steht es immer drin
-        if (K.Spieler != 0) _ereignisse.Add(new(Monat(K.Heute), K.Heute, Newsart.Ehrung, Ruhmtexte.Von("news_" + art, ("wer", NameVon(wer))), "", new[] { wer }, n.Lebenswerk, true, true, true));
-        if (wer == K.Spieler) Schicke(Postart.Glueckwunsch, Postweg.Brief, 0, wer, "", Ruhmtexte.Von("post_" + art), 0);
+        if (K.Spieler != 0) _ereignisse.Add(new(Monat(K.Heute), K.Heute, Newsart.Ehrung, Ruhmtexte.Von("karriere_ruhm.news_" + art, ("wer", NameVon(wer))), "", new[] { wer }, n.Lebenswerk, true, true, true));
+        if (wer == K.Spieler) Schicke(Postart.Glueckwunsch, Postweg.Brief, 0, wer, "", Ruhmtexte.Von("karriere_ruhm.post_" + art), 0);
     }
 
     /// <summary>Eine Ehrung tut gut. Ist er gerade krank, freut er sich, sobald er wieder gesund ist.</summary>
@@ -76,7 +76,7 @@ public sealed partial class Ruhmthema
             // Wer inzwischen gefunden wurde, ist nicht mehr vermisst
             weg &= _vermisst.Any(v => v.Wer == 0 && v.Name == name); bool start = R.Start.TryGetValue(name, out var s);
             return new Altprofil(name, x.GetProperty("geboren").GetInt32(), jahr, Kuerzel(x.GetProperty("land").GetString()!), x.GetProperty("heimat").GetString()!, talent, feld, Faehigkeiten.Select(n => w.GetProperty(n).GetInt32()).ToArray(), K.Kern.Eigenschaften.Alle.Where(e => namen.Contains(e.NameInDaten.ToLowerInvariant())).Select(e => e.Code).ToArray(),
-                Ruhmtexte.Von(wo ? weg ? "tod_am_berg_vermisst" : "tod_am_berg" : "tod", ("ursache", Ruhmtexte.Schluessel("karriere_ruhm.tod_" + ursache)), ("ziel", ort), ("jahr", jahr)), start ? s.GetProperty("lebenswerk").GetDouble() : 0, start ? s.GetProperty("ruhm_lebenswerk").GetDouble() : 0, AlteErfolge(name).Concat(AlteRouten(name)).OrderBy(e => e.Tag).ToArray(),
+                Ruhmtexte.Von(wo ? weg ? "karriere_ruhm.tod_am_berg_vermisst" : "karriere_ruhm.tod_am_berg" : "karriere_ruhm.tod", ("ursache", Ruhmtexte.Schluessel("karriere_ruhm.tod_" + ursache)), ("ziel", ort), ("jahr", jahr)), start ? s.GetProperty("lebenswerk").GetDouble() : 0, start ? s.GetProperty("ruhm_lebenswerk").GetDouble() : 0, AlteErfolge(name).Concat(AlteRouten(name)).OrderBy(e => e.Tag).ToArray(),
                 start ? s.GetProperty("touren").EnumerateArray().Select(t => new Leistungseintrag(t.GetProperty("jahr").GetInt32(), BergAus(t.GetProperty("tour").GetString()!), t.GetProperty("tour").GetString()!, t.GetProperty("ansehen").GetDouble(), Rund(t.GetProperty("ruhm_basis").GetDouble() * t.GetProperty("vermarktung").GetDouble()), 0, Leistungsart.Frueher)).OrderByDescending(t => t.Ansehen).Take(10).ToArray() : Array.Empty<Leistungseintrag>());
         }
         return null;
@@ -107,9 +107,9 @@ public sealed partial class Ruhmthema
         if (jetzt == Bekanntheit.Legende)
         {
             // Erst die Schule im Heimatort, dann die Straße, dann eine Hütte. Bei jeder Legende bleibt alles drei
-            _benannt[wer] = 7; Melden(Newsart.Ehrung, Ruhmtexte.Von("news_legende", ("wer", NameVon(wer)), ("ort", K.Kern.Anlage.OrtsName(K.Bestand[wer].Kletterer.Heimat))), "", new[] { wer }, Math.Max(_huerdePerson[2], AnsehenOderEhrung(wer)), true);
+            _benannt[wer] = 7; Melden(Newsart.Ehrung, Ruhmtexte.Von("karriere_ruhm.news_legende", ("wer", NameVon(wer)), ("ort", K.Kern.Anlage.OrtsName(K.Bestand[wer].Kletterer.Heimat))), "", new[] { wer }, Math.Max(_huerdePerson[2], AnsehenOderEhrung(wer)), true);
         }
-        if (wer == K.Spieler) Schicke(Postart.Glueckwunsch, Postweg.Brief, 0, wer, "", Ruhmtexte.Von(jetzt switch { Bekanntheit.ImOrt => "post_ruhm_ort", Bekanntheit.ImLand => "post_ruhm_land", Bekanntheit.Weltweit => "post_ruhm_welt", _ => "post_ruhm_legende" }, ("ort", K.Kern.Anlage.OrtsName(K.Bestand[wer].Kletterer.Heimat))), 7);
+        if (wer == K.Spieler) Schicke(Postart.Glueckwunsch, Postweg.Brief, 0, wer, "", Ruhmtexte.Von(jetzt switch { Bekanntheit.ImOrt => "karriere_ruhm.post_ruhm_ort", Bekanntheit.ImLand => "karriere_ruhm.post_ruhm_land", Bekanntheit.Weltweit => "karriere_ruhm.post_ruhm_welt", _ => "karriere_ruhm.post_ruhm_legende" }, ("ort", K.Kern.Anlage.OrtsName(K.Bestand[wer].Kletterer.Heimat))), 7);
     }
 
     private void SchreibeEhrung(JsonObject teil) { teil["kandidaten"] = Zahlen(_kandidaten); teil["benannt"] = Zahlen(_benannt.SelectMany(p => new[] { p.Key, p.Value })); }

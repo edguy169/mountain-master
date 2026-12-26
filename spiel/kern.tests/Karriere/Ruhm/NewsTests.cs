@@ -59,6 +59,18 @@ public static class NewsTests
         Ist.Wahr(!p.R.Post.Any(n => n.Art == Postart.Gestorben), "wer dabei war, bekommt keinen Brief darüber");
     }
 
+    /// <summary>Anfrage 61: Hochzeit, Kinder, Streit und wen ein Toter zurücklässt.</summary>
+    [Pruefung]
+    public static void Auch_das_Leben_steht_in_der_Zeitung()
+    {
+        var p = Ruhmprobe.Neu(spieler: true, saat: 3); var k = p.K; int ich = k.Spieler; var l = p.Leute(6); foreach (int w in l) p.Mag[(ich, w)] = 80; (p.Partner[l[0]], p.Partner[l[1]]) = (l[1], l[0]); p.Kinder[l[0]] = new[] { new DateOnly(1960, 3, 1), new DateOnly(1962, 3, 1), new DateOnly(1940, 1, 1) };
+        k.Verteiler.Melde(new Geheiratet(l[0], l[1])); k.Verteiler.Melde(new Geheiratet(l[1], l[0])); k.Verteiler.Melde(new KindGeboren(l[0], 3)); k.Verteiler.Melde(new KindGeboren(l[1], 3, true)); k.Verteiler.Melde(new TrickAufgeflogen(l[2], ich, Trick.OpferBeschuldigen, 0)); p.Kinder[l[3]] = new[] { new DateOnly(1961, 1, 1) }; k.Leute.Stirbt(l[3], Todesart.Unfall);
+        // Am Berg: Das Team kommt erst nach dem Laden zurück, die Familie steht trotzdem dabei
+        p.VorDemEnde = f => k.Leute.Stirbt(l[0], Todesart.AmBerg, f.Ziel, Todesursache.Lawine); p.Tour(Ruhmprobe.Eiger, Ruhmprobe.Heckmair, new[] { l[0], l[4] }, _ => Bergergebnis.Umgekehrt); Bis(p, 1963, 3, 2); var news = k.Ruhm.Zeitung.SelectMany(z => z.Meldungen).ToArray(); k.Kern.Texte.WaehleSprache("de"); foreach (var n in news) Console.WriteLine("  " + Satz(p, n.Text)); foreach (var n in p.R.Post) Console.WriteLine("  Post: " + Satz(p, n.Text));
+        Ist.Gleich(1, news.Count(n => n.Text.Schluessel.EndsWith("news_hochzeit")), "eine Hochzeit"); Ist.Gleich(1, news.Count(n => n.Text.Schluessel.EndsWith("news_kind_geboren")), "ein Kind"); Ist.Gleich(1, news.Count(n => n.Art == Newsart.Streit), "ein Streit"); Ist.Wahr(news.Any(n => Satz(p, n.Text).EndsWith("Zurück bleibt ein Kind.")), "Nachruf mit Kind"); Ist.Wahr(news.Any(n => n.Wer.Contains(l[0]) && Satz(p, n.Text).EndsWith("und 2 Kinder.")), "der Tote am Berg mit Familie, das große Kind zählt nicht");
+        Ist.Wahr(p.R.Post.Any(n => n.Art == Postart.Streit) && p.R.Post.Count(n => n.Art == Postart.Privat) == 2, "Post von Freunden");
+    }
+
     [Pruefung]
     public static void Alle_Texte_gibt_es_auf_Englisch_und_Deutsch()
     {
@@ -66,10 +78,10 @@ public static class NewsTests
         Dictionary<string, string> Lies(string s) => System.Text.Json.JsonSerializer.Deserialize<Dictionary<string, string>>(File.ReadAllText(Path.Combine(wurzel, $"karriere_ruhm.{s}.json")))!; var en = Lies("en"); var de = Lies("de"); Ist.Gleich(string.Join(",", en.Keys.Order()), string.Join(",", de.Keys.Order()), "beide Sprachen");
         foreach (string t in en.Values.Concat(de.Values)) Ist.Wahr(!t.Contains('–') && !t.Contains('—'), t);
         // Jede Kennung im Code hat einen Text
-        string quellen = Path.Combine(kern.Wurzel, "spiel", "kern", "Karriere", "Ruhm"); if (!Directory.Exists(quellen)) return; foreach (string datei in Directory.GetFiles(quellen, "*.cs")) foreach (System.Text.RegularExpressions.Match m in System.Text.RegularExpressions.Regex.Matches(File.ReadAllText(datei), "Ruhmtexte\\.Von\\(\"([a-z_0-9]+)\"[,)]")) Ist.Wahr(en.ContainsKey("karriere_ruhm." + m.Groups[1].Value), m.Groups[1].Value);
+        string quellen = Path.Combine(kern.Wurzel, "spiel", "kern", "Karriere", "Ruhm"); if (!Directory.Exists(quellen)) return; foreach (string datei in Directory.GetFiles(quellen, "*.cs")) foreach (System.Text.RegularExpressions.Match m in System.Text.RegularExpressions.Regex.Matches(File.ReadAllText(datei), "Ruhmtexte\\.Von\\(\"karriere_ruhm\\.([a-z_0-9]+)\"[,)]")) Ist.Wahr(en.ContainsKey("karriere_ruhm." + m.Groups[1].Value), m.Groups[1].Value);
         foreach (var a in Enum.GetValues<Chronikart>().Where(a => a is not Chronikart.Sammelziel)) Ist.Wahr(en.ContainsKey("karriere_ruhm.news_" + a.ToString().ToLowerInvariant()), a.ToString()); foreach (var l in Ruhmregeln.Von(new Karriereregeln(kern.Daten!), kern.Wertregeln).Listen) Ist.Wahr(en.ContainsKey("karriere_ruhm.news_liste_" + l.Id) && en.ContainsKey("karriere_ruhm.liste_" + l.Id), l.Id);
         foreach (var t in new[] { typeof(Szenestufe), typeof(Bekanntheit), typeof(Einstellung), typeof(Karrierestand), typeof(Chronikart), typeof(Leistungsart), typeof(Tourausgang), typeof(Ehrenart), typeof(Vermarktung) }) foreach (Enum e in Enum.GetValues(t)) Ist.Wahr(en.ContainsKey(Ruhmtexte.Name(e).Schluessel), t.Name + " " + e);
         foreach (string f in new[] { "buch", "film" }) for (int i = 1; i <= 6; i++) Ist.Wahr(en.ContainsKey($"karriere_ruhm.{f}_titel_{i}"), f + i);
-        foreach (var n in Ruhmregeln.Neuerungen(kern.Daten!).SelectMany(g => g)) { Ist.Wahr(en.ContainsKey("karriere_ruhm." + n.Text), n.Text); if (n.Land.Length > 0) Ist.Wahr(en.ContainsKey(Ruhmtexte.Land(n.Land)[1..]), n.Land); }
+        foreach (var n in Ruhmregeln.Neuerungen(kern.Daten!).SelectMany(g => g)) { Ist.Wahr(en.ContainsKey(n.Text), n.Text); if (n.Land.Length > 0) Ist.Wahr(en.ContainsKey(Ruhmtexte.Land(n.Land)[1..]), n.Land); }
     }
 }

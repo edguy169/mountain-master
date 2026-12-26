@@ -57,7 +57,7 @@ public sealed partial class Ruhmthema
         // Wer ganz aufhört, klettert nicht mehr. Das steht dann auch bei seinen Eigenschaften (P213)
         if (neu == Karrierestand.Rente && K.Kern.Eigenschaften.Finde("NO_CLIMBING") is { } nie && !K.Bestand[wer].Kletterer.Hat(nie)) { K.Bestand[wer].Kletterer.Eigenschaften.Add(nie.Nr); _zuege.Remove(wer); }
         Melde(new KarriereGeaendert(wer, alt, neu));
-        Melden(neu == Karrierestand.Aktiv ? Newsart.Comeback : Newsart.Aufgehoert, Ruhmtexte.Von(neu switch { Karrierestand.Aktiv => "news_comeback", Karrierestand.Halbrente => "news_halbrente", _ => "news_rente" }, ("wer", NameVon(wer)), ("alter", K.Bestand.Alter(wer))), "", new[] { wer }, AnsehenOderEhrung(wer), true);
+        Melden(neu == Karrierestand.Aktiv ? Newsart.Comeback : Newsart.Aufgehoert, Ruhmtexte.Von(neu switch { Karrierestand.Aktiv => "karriere_ruhm.news_comeback", Karrierestand.Halbrente => "karriere_ruhm.news_halbrente", _ => "karriere_ruhm.news_rente" }, ("wer", NameVon(wer)), ("alter", K.Bestand.Alter(wer))), "", new[] { wer }, AnsehenOderEhrung(wer), true);
         if (wer != K.Spieler) K.Planung.PlaneNeu(wer);
     }
 
@@ -94,7 +94,8 @@ public sealed partial class Ruhmthema
 
     // ---- Comeback (P296) ---------------------------------------------------------------------------------------------------------------------------------------------
 
-    private bool Rivale(int wer, int anderer) => K.Beziehungen.Kennt(wer, anderer) && K.Beziehungen.Sympathie(wer, anderer) < L.RivaleUnter || Zuege(wer).Contains("wetteifernd") && Zuege(anderer).Contains("wetteifernd");
+    /// <summary>Ein Rivale ist, gegen wen er schon oft genug verloren hat (P130). Zwei Wetteifernde messen sich auch so.</summary>
+    private bool Rivale(int wer, int anderer) => K.Beziehungen.Rivalen(wer).Contains(anderer) || Zuege(wer).Contains("wetteifernd") && Zuege(anderer).Contains("wetteifernd");
     private void TraumbergFrei(Func<string, bool> gehtJetzt) { foreach (int w in _halbrente.ToArray()) if (_name[w].Traumberg is > 0 and var t && gehtJetzt(_id[t])) KommtZurueck(w, _id[t]); }
 
     /// <summary>Er kommt nur, wenn er noch Feuer hat und sein Körper das Ziel noch schafft. ANNAHME für den Körper: höchstens so weit unter der leichtesten Route wie jeder andere, und Höhe 5 ab 7.000 m.</summary>
@@ -118,13 +119,13 @@ public sealed class Lustregeln
     public static Lustregeln Von(Datenbestand d) => Schon.GetValue(d, x => new Lustregeln(x));
     private readonly JsonElement _d; private readonly (int Ab, int Punkte)[] _alter; private readonly Dictionary<string, int> _zuege; private readonly int _start, _schaden, _toter, _hoechstens, _davonLeben;
     private readonly (int Nr, string[] Mag, string[] Charakter, int Schritte, bool Gross, bool Verkauft)[] _ziele; private readonly int? _stur; private readonly int _normal, _ungeduldig; private readonly double _malEhrgeiz, _malOhne, _malVerkauft;
-    public int FeuerAb { get; } public double KoerperAb { get; } public double RivaleUnter { get; } public int LeitenAb { get; }
+    public int FeuerAb { get; } public double KoerperAb { get; } public int LeitenAb { get; }
 
     private Lustregeln(Datenbestand daten)
     {
         _d = daten["ruhiger_werden"]; int I(JsonElement e, string n) => e.GetProperty(n).GetInt32(); (_start, _schaden, _toter, _hoechstens, _davonLeben) = (I(_d, "start"), I(_d, "je_bleibender_schaden"), I(_d, "je_toter_freund"), I(_d, "hoechstens_je"), I(_d, "muss_davon_leben"));
         _alter = _d.GetProperty("alter").EnumerateObject().Select(p => (int.Parse(p.Name, System.Globalization.CultureInfo.InvariantCulture), p.Value.GetInt32())).OrderBy(x => x.Item1).ToArray(); _zuege = _d.GetProperty("eigenschaften").EnumerateObject().ToDictionary(p => p.Name, p => p.Value.GetInt32(), StringComparer.Ordinal);
-        FeuerAb = I(_d.GetProperty("comeback"), "feuer_ab"); var e = daten["ruhm"].GetProperty("karriereende"); (KoerperAb, RivaleUnter, LeitenAb) = (e.GetProperty("koerper_ab").GetDouble(), e.GetProperty("rivale_unter").GetDouble(), I(e, "leiten_ab"));
+        FeuerAb = I(_d.GetProperty("comeback"), "feuer_ab"); var e = daten["ruhm"].GetProperty("karriereende"); (KoerperAb, LeitenAb) = (e.GetProperty("koerper_ab").GetDouble(), I(e, "leiten_ab"));
         var h = _d.GetProperty("halbrente_ziele"); int[] Liste(string n) => h.GetProperty(n).EnumerateArray().Select(x => x.GetInt32()).ToArray(); var gross = Liste("gross"); var verkauft = Liste("verkauft_sich"); var mal = h.GetProperty("mal");
         (_malEhrgeiz, _malOhne, _malVerkauft) = (mal.GetProperty("gross_und_ehrgeizig_oder_wetteifernd").GetDouble(), mal.GetProperty("gross_und_ohne_ehrgeiz").GetDouble(), mal.GetProperty("verkauft_sich_und_er_lebt_davon").GetDouble());
         var ziele = daten["ziele"].GetProperty("ziele").EnumerateArray().ToDictionary(z => z.GetProperty("nr").GetInt32());

@@ -122,7 +122,7 @@ public sealed partial class Ruhmthema
     private void Kommtdran(Arbeit a)
     {
         // Solange er unterwegs ist, bleibt es liegen
-        if (a.Was != Vermarktung.Film && K.Fahrten.Laufende(a.Wer) is { } f) { a.Bis = f.Rueckkehr.AddDays(Math.Max(1, f.Rueckkehr.DayNumber - f.Abreise.DayNumber) / 2); Merke(a.Bis, "ruhm/arbeit", a.Wer, a.Nr); return; }
+        if (a.Was != Vermarktung.Film && K.Fahrten.Laufende(a.Wer) is { } f) { a.Bis = f.Rueckkehr.AddDays(Math.Max(1, (f.Rueckkehr.DayNumber - f.Abreise.DayNumber) / 2)); if (a.Bis <= K.Heute) a.Bis = K.Heute.AddDays(1); Merke(a.Bis, "ruhm/arbeit", a.Wer, a.Nr); return; }
         Fertig(a);
     }
 
@@ -141,6 +141,12 @@ public sealed partial class Ruhmthema
             default: Erscheint(a, wert); break;
         }
     }
+    /// <summary>Der alte Spieler lebt ohne ihn weiter. Was er angefangen hat, macht er fertig wie jeder andere.</summary>
+    internal void GibtAb()
+    {
+        foreach (var a in _arbeit.Values.Where(a => a.Wer == K.Spieler && a.Bis == DateOnly.MaxValue)) { a.Bis = K.Heute.AddDays(Math.Max(1, (int)Math.Ceiling(a.Was == Vermarktung.Buch ? Schreibdauer(a.Wer) * 7 * Resttage(a) / V.Schreibtage : Resttage(a) * 2))); Merke(a.Bis, "ruhm/arbeit", a.Wer, a.Nr); }
+        _lesungen.Clear();
+    }
     private static int Ganz(double x) => (int)Math.Round(x);
     /// <summary>Der Vertrag, wenn es ihn noch gibt. Nach Ablauf der Frist ist er weg.</summary>
     private int Vertrag(Arbeit a) => a.Vertrag > 0 && K.Geld.Medienvertraege(a.Wer).Any(m => m.Nr == a.Vertrag) ? a.Vertrag : 0;
@@ -156,13 +162,13 @@ public sealed partial class Ruhmthema
         int nr = Vertrag(a); if (nr == 0) nr = K.Geld.VerkaufeDanach(wer, a.Fahrt, Punkte(wer, a.Fahrt), film ? Medium.Film : Medium.Buch, MalWert(a.Fahrt, film)); int geld = Ganz(wert * V.G.Medienanteil(film ? Medium.Film : Medium.Buch) * MalWert(a.Fahrt, film) * mal); int vorschuss = K.Geld.Medienvertraege(wer).FirstOrDefault(m => m.Nr == nr)?.Vorschuss ?? 0;
         Mehr(wer, a.Fahrt, a.Was, V.Ankommen(mal) * halb); if (nr > 0) K.Geld.MedienFertig(nr, geld); else geld = 0; if (a.Trotzdem > 0) K.Geld.GegenDieRechte(wer, a.Fahrt, geld);
         var buch = new Buchangabe(wer, a.Fahrt, t.Ziel, K.Heute, film, Titel(a.Fahrt, wer, t.Ziel, film), mal, geld); _buecher.Add(buch); Melde(new BuchErschienen(wer, (film ? "film|" : "buch|") + a.Fahrt));
-        Melden(Newsart.Buch, Ruhmtexte.Von((film ? "news_film" : "news_buch") + (mal >= 3 ? "_bestseller" : ""), ("wer", NameVon(wer)), ("ziel", Bergname(t.Ziel))), t.Ziel, new[] { wer }, mal >= 3 ? Math.Max(AnsehenOderEhrung(wer), Ruhm(wer)) : AnsehenOderEhrung(wer), true);
-        if (wer == K.Spieler) K.Rueckblick.Trage(Rueckblickteil.Geld, Ruhmtexte.Von((film ? "film" : "buch") + "_da_" + (mal < 1 ? "schlecht" : mal < 1.2 ? "normal" : mal < 3 ? "gut" : "bestseller"), ("ziel", Bergname(t.Ziel)), ("geld", geld)));
+        Melden(Newsart.Buch, Ruhmtexte.Von("karriere_ruhm.news_" + (film ? "film" : "buch") + (mal >= 3 ? "_bestseller" : ""), ("wer", NameVon(wer)), ("ziel", Bergname(t.Ziel))), t.Ziel, new[] { wer }, mal >= 3 ? Math.Max(AnsehenOderEhrung(wer), Ruhm(wer)) : AnsehenOderEhrung(wer), true);
+        if (wer == K.Spieler) K.Rueckblick.Trage(Rueckblickteil.Geld, Ruhmtexte.Von((film ? "karriere_ruhm.film_da_" : "karriere_ruhm.buch_da_") + (mal < 1 ? "schlecht" : mal < 1.2 ? "normal" : mal < 3 ? "gut" : "bestseller"), ("ziel", Bergname(t.Ziel)), ("geld", geld)));
         // Lesungen gehören zum Vertrag (P254). Die anderen planen sie zwischen ihre Touren
         if (nr == 0) return; int soll = V.Lesungen(vorschuss); if (wer != K.Spieler) { if (Ruhm(wer) >= V.BezahltAb) K.Geld.Bekomme(wer, Ganz(soll * V.G.Vortragshonorar(Erzaehlwert(wer, a.Fahrt))), Einnahme.Vortrag); return; }
-        var l = new Lesereise { Wer = wer, Fahrt = a.Fahrt, Soll = soll, Film = film, Bis = K.Heute.AddMonths(V.LesungenMonate) }; l.Termin = K.Kalender.Trage(l.Bis.AddMonths(-1), "ruhm", Ruhmtexte.Von("termin_lesungen", ("ziel", Bergname(t.Ziel)), ("zahl", soll))); _lesungen.Add(l); Merke(l.Bis, "ruhm/lesungen", wer, a.Fahrt, film ? "film" : "buch");
+        var l = new Lesereise { Wer = wer, Fahrt = a.Fahrt, Soll = soll, Film = film, Bis = K.Heute.AddMonths(V.LesungenMonate) }; l.Termin = K.Kalender.Trage(l.Bis.AddMonths(-1), "ruhm", Ruhmtexte.Von("karriere_ruhm.termin_lesungen", ("ziel", Bergname(t.Ziel)), ("zahl", soll))); _lesungen.Add(l); Merke(l.Bis, "ruhm/lesungen", wer, a.Fahrt, film ? "film" : "buch");
     }
-    private TextRef Titel(int fahrt, int wer, string ziel, bool film) => Ruhmtexte.Von((film ? "film_titel_" : "buch_titel_") + (1 + (int)(Fest("titel", wer, new DateOnly(1963, 1, 1).AddDays(fahrt % 30000)) * V.TitelZahl)), ("ziel", Bergname(ziel)));
+    private TextRef Titel(int fahrt, int wer, string ziel, bool film) => Ruhmtexte.Von((film ? "karriere_ruhm.film_titel_" : "karriere_ruhm.buch_titel_") + (1 + (int)(Fest("titel", wer, new DateOnly(1963, 1, 1).AddDays(fahrt % 30000)) * V.TitelZahl)), ("ziel", Bergname(ziel)));
 
     // ---- Wer das Buch eines Toten übernimmt (P142) --------------------------------------------------------------------------------------------------------
 
@@ -172,7 +178,7 @@ public sealed partial class Ruhmthema
         if (Stoff(fahrt) is not { } t) return;
         var wer = t.Oben.Concat(t.Dabei).Distinct().Where(w => w != tot && K.Bestand.Lebt(w) && _name.Finde(w) is not null && !Gemacht(w, fahrt, Vermarktung.Buch) && (w == K.Spieler || Machart(w) >= 1) && K.Geld.BietetDanach(w, Punkte(w, fahrt), Medium.Buch, MalWert(fahrt, false)) is not null).OrderByDescending(w => K.Beziehungen.Kennt(w, tot) ? K.Beziehungen.Sympathie(w, tot) : 0).ThenBy(w => w).FirstOrDefault();
         if (wer == 0) return; if (wer != K.Spieler) { Beginne(wer, fahrt, Vermarktung.Buch, 0, 0); return; }
-        K.Fragen.Stelle("ruhm/erbe", Ruhmtexte.Von("erbe_frage", ("wer", NameVon(tot)), ("ziel", Bergname(t.Ziel))), new[] { Ruhmtexte.Von("erbe_ja"), Ruhmtexte.Von("erbe_nein") }, 0, 1, K.Heute.AddDays(30), 0, fahrt);
+        K.Fragen.Stelle("ruhm/erbe", Ruhmtexte.Von("karriere_ruhm.erbe_frage", ("wer", NameVon(tot)), ("ziel", Bergname(t.Ziel))), new[] { Ruhmtexte.Von("karriere_ruhm.erbe_ja"), Ruhmtexte.Von("karriere_ruhm.erbe_nein") }, 0, 1, K.Heute.AddDays(30), 0, fahrt);
     }
 
     // ---- Der Spieler (P293, P294) -------------------------------------------------------------------------------------------------------------------------
@@ -219,13 +225,13 @@ public sealed partial class Ruhmthema
         {
             if (spaeter || K.Geld.Rechte(fahrt) != Rechtestufe.AllesDemLeiter) return;
             // Jeder fragt sich das nach derselben Regel. Hier ist es nur der Vorschlag seiner Figur
-            K.Fragen.Stelle("ruhm/trotzdem", Ruhmtexte.Von("trotzdem_frage", ("wer", NameVon(t.Leiter)), ("ziel", ziel)), new[] { Ruhmtexte.Von("trotzdem_nein"), Ruhmtexte.Von("trotzdem_ja") }, Traut(K.Spieler, t) ? 1 : 0, 0, K.Heute.AddDays(30), 0, fahrt); return;
+            K.Fragen.Stelle("ruhm/trotzdem", Ruhmtexte.Von("karriere_ruhm.trotzdem_frage", ("wer", NameVon(t.Leiter)), ("ziel", ziel)), new[] { Ruhmtexte.Von("karriere_ruhm.trotzdem_nein"), Ruhmtexte.Von("karriere_ruhm.trotzdem_ja") }, Traut(K.Spieler, t) ? 1 : 0, 0, K.Heute.AddDays(30), 0, fahrt); return;
         }
         var darf = wege.Where(w => (w.Erlaubt || trotzdem) && w.Was != Vermarktung.Film).Select(w => w.Was).ToArray(); if (!spaeter && !trotzdem && wege.Any(w => !w.Erlaubt)) Merke(K.Heute.AddYears(1).AddDays(1), "ruhm/markt", K.Spieler, fahrt, "spaeter"); if (darf.Length == 0) return;
         // Jede Antwort nimmt die davor mit dazu
-        var antworten = new List<TextRef> { Ruhmtexte.Von("vermarkten_nichts") }; foreach (var w in darf) antworten.Add(Ruhmtexte.Von((antworten.Count > 1 ? "vermarkten_dazu_" : "vermarkten_") + w.ToString().ToLowerInvariant(), ("tage", w == Vermarktung.Interviews ? V.InterviewTage : w == Vermarktung.Vortraege ? V.ReiseAb : V.Schreibtage), ("geld", wege.First(x => x.Was == w).Vorschuss)));
+        var antworten = new List<TextRef> { Ruhmtexte.Von("karriere_ruhm.vermarkten_nichts") }; foreach (var w in darf) antworten.Add(Ruhmtexte.Von((antworten.Count > 1 ? "karriere_ruhm.vermarkten_dazu_" : "karriere_ruhm.vermarkten_") + w.ToString().ToLowerInvariant(), ("tage", w == Vermarktung.Interviews ? V.InterviewTage : w == Vermarktung.Vortraege ? V.ReiseAb : V.Schreibtage), ("geld", wege.First(x => x.Was == w).Vorschuss)));
         int art = Machart(K.Spieler), vorschlag = art == 0 ? 0 : art == 1 ? Array.IndexOf(darf, Vermarktung.Interviews) + 1 : darf.Length;
-        K.Fragen.Stelle("ruhm/vermarkten", Ruhmtexte.Von("vermarkten_frage", ("ziel", ziel)), antworten, vorschlag, 0, K.Heute.AddDays(30), 0, fahrt, (trotzdem ? "!" : "") + string.Join(',', darf.Select(w => (int)w)));
+        K.Fragen.Stelle("ruhm/vermarkten", Ruhmtexte.Von("karriere_ruhm.vermarkten_frage", ("ziel", ziel)), antworten, vorschlag, 0, K.Heute.AddDays(30), 0, fahrt, (trotzdem ? "!" : "") + string.Join(',', darf.Select(w => (int)w)));
     }
 
     private void NimmtSichVor(int fahrt, string darf, int wahl)
@@ -277,7 +283,7 @@ public sealed partial class Ruhmthema
     private void LesungenVorbei(int fahrt, bool film)
     {
         int i = _lesungen.FindIndex(l => l.Fahrt == fahrt && l.Film == film); if (i < 0) return; var l = _lesungen[i]; _lesungen.RemoveAt(i); if (l.Gemacht >= l.Soll || K.Leute.KrankBis(l.Wer) is not null) return;
-        K.Geld.LesungenAusgelassen(l.Wer); if (l.Wer == K.Spieler) Schicke(Postart.Verlag, Postweg.Brief, 0, l.Wer, _touren[_stoff[fahrt]].Ziel, Ruhmtexte.Von("post_lesungen", ("ziel", Bergname(_touren[_stoff[fahrt]].Ziel))), 3);
+        K.Geld.LesungenAusgelassen(l.Wer); if (l.Wer == K.Spieler) Schicke(Postart.Verlag, Postweg.Brief, 0, l.Wer, _touren[_stoff[fahrt]].Ziel, Ruhmtexte.Von("karriere_ruhm.post_lesungen", ("ziel", Bergname(_touren[_stoff[fahrt]].Ziel))), 3);
     }
 
     /// <summary>Im Basislager und auf dem Schiff zählt ein freier Tag wie ein halber Schreibtag (P254). ANNAHME: Wie viele Tage frei waren, sagt die Tour noch nicht, deshalb ein fester Teil.</summary>
@@ -291,7 +297,7 @@ public sealed partial class Ruhmthema
     private void Werbung()
     {
         if (!K.SpielerLebt || Ruhm(K.Spieler) is var r && r < V.BezahltAb || K.Geld.Beruf(K.Spieler) == Berufe.Staat) return; int geld = Ganz(r * V.WerbungJeRuhm);
-        K.Fragen.Stelle("ruhm/werbung", Ruhmtexte.Von("werbung_frage", ("geld", geld)), new[] { Ruhmtexte.Von("werbung_ja"), Ruhmtexte.Von("werbung_nein") }, V.MagNicht.Any(Zuege(K.Spieler).Contains) ? 1 : 0, 1, K.Heute.AddDays(30), 0, geld);
+        K.Fragen.Stelle("ruhm/werbung", Ruhmtexte.Von("karriere_ruhm.werbung_frage", ("geld", geld)), new[] { Ruhmtexte.Von("karriere_ruhm.werbung_ja"), Ruhmtexte.Von("karriere_ruhm.werbung_nein") }, V.MagNicht.Any(Zuege(K.Spieler).Contains) ? 1 : 0, 1, K.Heute.AddDays(30), 0, geld);
     }
 
     // ---- Spielstand -----------------------------------------------------------------------------------------------------------------------------------------

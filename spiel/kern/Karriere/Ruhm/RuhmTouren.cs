@@ -41,6 +41,8 @@ public sealed partial class Ruhmthema
         bool winter = W.IstWinter(tag, berg.Breite), neueRoute = route.Length > 0 && !RouteBekannt(f.Ziel, route) && (eroeffnet is null || eroeffnet.Leute.Any(f.Leute.Contains)), unbestiegen = R.Unbestiegen(f.Ziel) && (_chronikAm.GetValueOrDefault(f.Ziel) ?? Keine).All(i => _chronik[i].Art != Chronikart.Erstbesteigung);
         // War ein anderes Team vor ihnen oben und ist nur noch nicht zurück, sind sie nicht die Ersten
         bool zuSpaet = gipfel && unbestiegen && _neu.Values.Any(x => x.Ziel == f.Ziel && x.Am < tag && !x.Leute.Any(f.Leute.Contains) && !EndetInDerWand(x.Ziel, x.Route));
+        // Beide Teams hielten sich für die Ersten, das bleibt umstritten (P51, P130)
+        if (zuSpaet) foreach (int w in durch) foreach (int x in _neu.Values.Where(x => x.Ziel == f.Ziel && x.Am < tag).SelectMany(x => x.Leute).Where(K.Bestand.Lebt).Distinct().Order().ToArray()) if (K.Bestand.Lebt(w) && w != x && K.Beziehungen.Kennt(w, x)) K.Beziehungen.VerliertGegen(w, x, Verlorenart.Umstritten);
         int rang = Rang(f, e, fern), stelle = K.Fern.Routen(f.Ziel).FirstOrDefault(r => r.Id == route)?.Fels ?? 0; bool frei = wertung ? e.Wertung!.Beste?.Gipfel.All(g => g.Frei) ?? true : durch.Length > 0 && durch.Max(w => K.Bestand[w].Kletterer[Faehigkeit.Fels]) >= stelle;
         var angaben = new Tourangaben(f.Ziel, route, gipfel, neueRoute && durch.Length > 0, tag, winter, e.Flaschen, rang, frei, fern?.Stunden ?? 0); double hoechster = Math.Max(fern?.Hoechster ?? 0, gipfel ? berg.Hoehe : 0);
         if (geheim.Length > 0) hoechster = Math.Min(hoechster, berg.Hoehe * .9);       // gesehen hat sie nur jemand weiter unten

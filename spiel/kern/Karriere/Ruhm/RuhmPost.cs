@@ -15,8 +15,8 @@ public sealed partial class Ruhmthema
         var d = R.D.GetProperty("post"); (_eng, _bekannt) = (d.GetProperty("eng_ab").GetDouble(), d.GetProperty("bekannt_ab").GetDouble()); (_telegrammBis, _emailAb, _postHoechstens) = (d.GetProperty("telegramm_bis").GetInt32(), d.GetProperty("email_ab").GetInt32(), d.GetProperty("hoechstens").GetInt32());
         Faellig("ruhm/post", v => { if (_unterwegs.Remove(v.Zahl, out var n)) Bringe(n); });
         Auf<FahrtVorbei>(m => { if (K.Spieler != 0 && m.Fahrt.Leute.Contains(K.Spieler)) { var l = _imKasten.ToArray(); _imKasten.Clear(); foreach (var n in l) Bringe(n); } });
-        Auf<Gestorben>(m => { if (MeinPartner(m.Wer) && !WarDabei(m.Wer)) Erfahre(Postart.Gestorben, m.Wer, m.Art is Todesart.AmBerg ? "post_tot_berg" : m.Art == Todesart.Verschollen ? "post_verschwunden" : "post_tot", m.Ziel); });
-        Auf<Verletzt>(m => { if (m.Schwere >= 3 && K.Bestand.Lebt(m.Wer) && MeinPartner(m.Wer) && !WarDabei(m.Wer)) Erfahre(Postart.Verletzt, m.Wer, "post_verletzt", K.Fahrten.Laufende(m.Wer)?.Ziel ?? ""); });
+        Auf<Gestorben>(m => { if (MeinPartner(m.Wer) && !WarDabei(m.Wer)) Erfahre(Postart.Gestorben, m.Wer, m.Art is Todesart.AmBerg ? "karriere_ruhm.post_tot_berg" : m.Art == Todesart.Verschollen ? "karriere_ruhm.post_verschwunden" : "karriere_ruhm.post_tot", m.Ziel); });
+        Auf<Verletzt>(m => { if (m.Schwere >= 3 && K.Bestand.Lebt(m.Wer) && MeinPartner(m.Wer) && !WarDabei(m.Wer)) Erfahre(Postart.Verletzt, m.Wer, "karriere_ruhm.post_verletzt", K.Fahrten.Laufende(m.Wer)?.Ziel ?? ""); });
         Auf<FahrtGeplant>(m => Geruecht(m.Fahrt));
         K.Fragen.BeiAntwort("ruhm/abschied", (f, wahl) => Abschied((int)f.Zahl, wahl));
     }
@@ -61,12 +61,12 @@ public sealed partial class Ruhmthema
         {
             var freunde = K.Beziehungen.Bekannte(ich).Where(w => !f.Leute.Contains(w) && Nah(w) >= _eng).OrderByDescending(Nah).ThenBy(w => w).Take(2).ToList(); if (K.Beziehungen.Mentor(ich) is { } m && K.Bestand.Lebt(m) && !f.Leute.Contains(m)) { freunde.Remove(m); freunde.Insert(0, m); }
             bool gross = neu.Any(e => e.Wer.Contains(ich) && e.Art != Chronikart.HoechsterPunkt) || t.Oben.Contains(ich) && Leistungen(ich).FirstOrDefault() is { } l && l.FahrtNr == f.Nr;
-            if (gross) foreach (int w in freunde.Take(2)) Schicke(Postart.Glueckwunsch, Postweg.Brief, w, ich, t.Ziel, Ruhmtexte.Von(w == K.Beziehungen.Mentor(ich) ? "post_glueckwunsch_mentor" : "post_glueckwunsch", ("ziel", ziel)), (int)Wuerfel.RandInt(8, 25));
-            if (t.Drama) { if (K.Beziehungen.HatPartner(ich)) Schicke(Postart.Sorge, Postweg.Brief, 0, ich, t.Ziel, Ruhmtexte.Von("post_familie", ("ziel", ziel)), (int)Wuerfel.RandInt(1, 5)); else if (freunde.Count > 0 && !gross) Schicke(Postart.Sorge, Postweg.Brief, freunde[0], ich, t.Ziel, Ruhmtexte.Von("post_sorge", ("ziel", ziel)), (int)Wuerfel.RandInt(5, 20)); }
+            if (gross) foreach (int w in freunde.Take(2)) Schicke(Postart.Glueckwunsch, Postweg.Brief, w, ich, t.Ziel, Ruhmtexte.Von(w == K.Beziehungen.Mentor(ich) ? "karriere_ruhm.post_glueckwunsch_mentor" : "karriere_ruhm.post_glueckwunsch", ("ziel", ziel)), (int)Wuerfel.RandInt(8, 25));
+            if (t.Drama) { if (K.Beziehungen.HatPartner(ich)) Schicke(Postart.Sorge, Postweg.Brief, 0, ich, t.Ziel, Ruhmtexte.Von("karriere_ruhm.post_familie", ("ziel", ziel)), (int)Wuerfel.RandInt(1, 5)); else if (freunde.Count > 0 && !gross) Schicke(Postart.Sorge, Postweg.Brief, freunde[0], ich, t.Ziel, Ruhmtexte.Von("karriere_ruhm.post_sorge", ("ziel", ziel)), (int)Wuerfel.RandInt(5, 20)); }
             foreach (int w in t.Tote) if (w != ich) FrageAbschied(w, t.Ziel); return;
         }
         if (t.Oben.Count == 0 || !(neu.Count > 0 || t.Wert >= R.D.GetProperty("post").GetProperty("gruss_ab_wert").GetDouble())) return;
-        if (t.Oben.Where(w => K.Bestand.Lebt(w) && K.Beziehungen.Kennt(ich, w) && Nah(w) >= _eng).OrderByDescending(Nah).ThenBy(w => w).FirstOrDefault() is > 0 and var freund) Schicke(Postart.VonEinerTour, Postweg.Brief, freund, freund, t.Ziel, Ruhmtexte.Von("post_gruss", ("ziel", ziel), ("route", Routenname(t.Ziel, t.Route))), (int)Wuerfel.RandInt(5, 20));
+        if (t.Oben.Where(w => K.Bestand.Lebt(w) && K.Beziehungen.Kennt(ich, w) && Nah(w) >= _eng).OrderByDescending(Nah).ThenBy(w => w).FirstOrDefault() is > 0 and var freund) Schicke(Postart.VonEinerTour, Postweg.Brief, freund, freund, t.Ziel, Ruhmtexte.Von("karriere_ruhm.post_gruss", ("ziel", ziel), ("route", Routenname(t.Ziel, t.Route))), (int)Wuerfel.RandInt(5, 20));
     }
 
     /// <summary>Jemand plant etwas, das der Spieler auch will. Wer beide kennt, erzählt es ihm, solange noch Zeit ist, selbst schneller zu sein, mitzumachen oder abzuwarten.</summary>
@@ -75,13 +75,13 @@ public sealed partial class Ruhmthema
         if (!K.SpielerLebt || f.Leute.Contains(K.Spieler) || f.Ziel.Length == 0) return; var ich = K.Spieler; if (!K.Planung.Ziele(ich).Append(K.Planung.Lebenstraum(ich)).OfType<Vorsatz>().Any(v => v.Berg == f.Ziel)) return;
         if (NochOffen(f.Ziel, f.Route).Count == 0) return; var d = R.D.GetProperty("post"); double chance = d.GetProperty(f.Leute.Any(w => K.Beziehungen.Kennt(ich, w)) ? "geruecht_bekannt" : "geruecht_fremd").GetDouble(); if (Fest("geruecht", f.Nr) >= chance) return;
         int tage = 5 + (int)(Fest("geruecht_tage", f.Nr) * 25); if (K.Heute.AddDays(tage) >= f.Abreise) tage = Math.Max(0, f.Abreise.DayNumber - K.Heute.DayNumber - 1); int bote = Bote(f.Leiter);
-        Schicke(Postart.Geruecht, Postweg.Brief, bote, f.Leiter, f.Ziel, Ruhmtexte.Von("post_geruecht", ("wer", NameVon(f.Leiter)), ("ziel", Bergname(f.Ziel)), ("monat", Ruhmtexte.Schluessel("karriere_ruhm.monat_" + f.Abreise.Month))), tage);
+        Schicke(Postart.Geruecht, Postweg.Brief, bote, f.Leiter, f.Ziel, Ruhmtexte.Von("karriere_ruhm.post_geruecht", ("wer", NameVon(f.Leiter)), ("ziel", Bergname(f.Ziel)), ("monat", Ruhmtexte.Schluessel("karriere_ruhm.monat_" + f.Abreise.Month))), tage);
     }
 
     // ---- Ein Toter auf der eigenen Tour (P52, P194) ---------------------------------------------------------------------------------------------------------------
 
     /// <summary>Einmal gibt es dann eine Szene. ANNAHME: zur Beerdigung gehen, die nächste Tour für ihn machen oder allein sein wollen.</summary>
-    private void FrageAbschied(int wer, string ziel) => K.Fragen.Stelle("ruhm/abschied", Ruhmtexte.Von("abschied_frage", ("wer", NameVon(wer)), ("ziel", Bergname(ziel))), new[] { Ruhmtexte.Von("abschied_beerdigung"), Ruhmtexte.Von("abschied_tour"), Ruhmtexte.Von("abschied_allein") }, 0, 2, K.Heute.AddDays(14), 0, wer);
+    private void FrageAbschied(int wer, string ziel) => K.Fragen.Stelle("ruhm/abschied", Ruhmtexte.Von("karriere_ruhm.abschied_frage", ("wer", NameVon(wer)), ("ziel", Bergname(ziel))), new[] { Ruhmtexte.Von("karriere_ruhm.abschied_beerdigung"), Ruhmtexte.Von("karriere_ruhm.abschied_tour"), Ruhmtexte.Von("karriere_ruhm.abschied_allein") }, 0, 2, K.Heute.AddDays(14), 0, wer);
     private void Abschied(int wer, int wahl)
     {
         if (!K.SpielerLebt) return; var d = R.D.GetProperty("post").GetProperty("abschied");
@@ -91,7 +91,7 @@ public sealed partial class Ruhmthema
     }
     /// <summary>Für wen der Spieler seine nächste Tour macht. Kommt er oben an, steht es in seinem Rückblick.</summary>
     private int _fuer;
-    private void FuerEinenToten(Toureintrag t) { if (_fuer == 0 || !t.Oben.Contains(K.Spieler)) return; K.Rueckblick.Trage(Rueckblickteil.Reisen, Ruhmtexte.Von("tour_fuer", ("wer", NameVon(_fuer)), ("ziel", Bergname(t.Ziel)))); _fuer = 0; }
+    private void FuerEinenToten(Toureintrag t) { if (_fuer == 0 || !t.Oben.Contains(K.Spieler)) return; K.Rueckblick.Trage(Rueckblickteil.Reisen, Ruhmtexte.Von("karriere_ruhm.tour_fuer", ("wer", NameVon(_fuer)), ("ziel", Bergname(t.Ziel)))); _fuer = 0; }
 
     private static JsonArray Briefe(IEnumerable<Nachricht> l) => new(l.Select(n => (JsonNode?)new JsonArray(n.Nr, n.Tag.DayNumber, (int)n.Art, (int)n.Weg, n.VonWem, n.Ueber, n.Ziel, Textstand.Schreibe(n.Text), n.Gelesen)).ToArray());
     private static IEnumerable<Nachricht> Briefe(JsonNode? l) => l!.AsArray().Select(n => new Nachricht(n![0]!.GetValue<long>(), DateOnly.FromDayNumber(n[1]!.GetValue<int>()), (Postart)n[2]!.GetValue<int>(), (Postweg)n[3]!.GetValue<int>(), n[4]!.GetValue<int>(), n[5]!.GetValue<int>(), n[6]!.GetValue<string>(), Textstand.Lies(n[7]!.AsArray()), n[8]!.GetValue<bool>()));

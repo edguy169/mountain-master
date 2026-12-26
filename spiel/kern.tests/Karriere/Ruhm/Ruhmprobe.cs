@@ -22,11 +22,14 @@ internal sealed class Ruhmprobe
         public override Bedeutung Bedeutung(int wer) => _p.Wichtig.GetValueOrDefault(wer, Kern.Karriere.Bedeutung.SehrWichtig);
         public override IReadOnlyList<Vorsatz> Ziele(int wer) => Lebenstraum(wer) is { } t ? new[] { t } : Array.Empty<Vorsatz>();
     }
-    private sealed class Freunde(Ruhmprobe p) : BeziehungenPlatzhalter
+    private sealed class Freunde(Ruhmprobe p) : BeziehungenPlatzhalter, IBeziehungen
     {
         public override double Sympathie(int wer, int zu) => p.Mag.TryGetValue((wer, zu), out double s) ? s : base.Sympathie(wer, zu);
         public override bool Kennt(int wer, int zu) => p.Mag.ContainsKey((wer, zu)) || base.Kennt(wer, zu);
         public override IReadOnlyList<int> Bekannte(int wer) => base.Bekannte(wer).Concat(p.Mag.Keys.Where(k => k.Item1 == wer).Select(k => k.Item2)).Where(K.Bestand.Lebt).Distinct().Order().ToArray();
+        public int PartnerNummer(int wer) => p.Partner.GetValueOrDefault(wer);
+        public IReadOnlyList<DateOnly> KinderVon(int wer) => p.Kinder.TryGetValue(wer, out var l) ? l : Array.Empty<DateOnly>();
+        public IReadOnlyList<int> Rivalen(int wer) => p.Gegner.TryGetValue(wer, out var l) ? l : Array.Empty<int>();
         public override int? Mentor(int wer) => p.Lehrer.TryGetValue(wer, out int m) ? m : null;
     }
     private sealed class Uhr(Ruhmprobe p) : ZeitPlatzhalter
@@ -38,7 +41,7 @@ internal sealed class Ruhmprobe
     private sealed class Seiten : SeitenPlatzhalter { public override bool FragtSpieler => true; }
     public sealed class Ohr : Thema { public override string Kennung => "ohr"; public readonly List<Meldung> Alle = new(); protected override void Verbinde() => Auf<Meldung>(Alle.Add); }
 
-    public readonly Dictionary<int, Vorsatz?> Traum = new(); public readonly Dictionary<int, Bedeutung> Wichtig = new(); public readonly Dictionary<(int, int), double> Mag = new(); public readonly Dictionary<int, int> Lehrer = new();
+    public readonly Dictionary<int, Vorsatz?> Traum = new(); public readonly Dictionary<int, Bedeutung> Wichtig = new(); public readonly Dictionary<(int, int), double> Mag = new(); public readonly Dictionary<int, int> Lehrer = new(), Partner = new(); public readonly Dictionary<int, DateOnly[]> Kinder = new(); public readonly Dictionary<int, int[]> Gegner = new();
     public Func<Fahrt, Bergergebnis> Ausgang = _ => Bergergebnis.Umgekehrt; public Action<Fahrt>? VorDemEnde;
     public Karrierewelt K { get; private set; } = null!; public Ohr O { get; private set; } = null!;
     public Ruhmthema R => (Ruhmthema)K.Ruhm;

@@ -79,11 +79,12 @@ public enum Benanntes : byte { Schule, Strasse, Huette }
 /// <param name="Groesste">Die größten Leistungen, höchstens zehn.</param>
 /// <param name="Rekorde">Alles, was er als Erster gemacht hat.</param>
 /// <param name="Partner">Mit wem er am meisten unterwegs war, das Häufigste zuerst, mit der Zahl der Touren.</param>
-/// <param name="Rivalen">Mit wem er sich gar nicht verstand.</param>
+/// <param name="Rivalen">Gegen wen er etwas gutzumachen hatte.</param>
+/// <param name="Mentoren">Wer ihm das Klettern beigebracht oder ihn gefördert hat (P273).</param>
 /// <param name="Platz">Sein Platz in der Geschichte nach dem Lebenswerk, 1 ist der Größte. Alle zählen, auch die Toten von früher.</param>
 /// <param name="Routennamen">Routen, die er als Erster kletterte, mit ihrem Namen.</param>
 public sealed record Karriererueckblick(int Wer, DateOnly Von, DateOnly Bis, int Touren, int Gipfel, IReadOnlyList<Leistungseintrag> Groesste, IReadOnlyList<Chronikeintrag> Rekorde, IReadOnlyList<(int Wer, int Touren)> Partner, IReadOnlyList<int> Rivalen, int Gerettet, int Geholfen, int SchwerVerletzt,
-    double Ansehen, double Ruhm, double Lebenswerk, Ehrenart Ehrung, int Platz, IReadOnlyList<string> Routennamen, IReadOnlyList<Benanntes> NachIhm);
+    double Ansehen, double Ruhm, double Lebenswerk, Ehrenart Ehrung, int Platz, IReadOnlyList<string> Routennamen, IReadOnlyList<Benanntes> NachIhm, IReadOnlyList<int> Mentoren);
 /// <summary>Ein Kind des Spielers, mit dem man weiterspielen kann (P199).</summary>
 /// <param name="Wer">Seine Nummer in der Welt, 0 wenn es noch nicht klettert.</param>
 /// <param name="Nummer">Das wievielte Kind es ist.</param>
@@ -109,7 +110,7 @@ public sealed record Buchangabe(int Wer, int FahrtNr, string Ziel, DateOnly Tag,
 public sealed record Lesepflicht(int FahrtNr, string Ziel, bool Film, int Soll, int Gemacht, DateOnly Bis);
 
 /// <summary>Worum es in einer Meldung geht (P194, P327).</summary>
-public enum Newsart : byte { Rekord, Expedition, Tour, Vermisst, Unglueck, Gestorben, Aufgehoert, Comeback, Neuling, Gefunden, Ehrung, Land, Ausruestung, Medizin, Berichtigung, Buch }
+public enum Newsart : byte { Rekord, Expedition, Tour, Vermisst, Unglueck, Gestorben, Aufgehoert, Comeback, Neuling, Gefunden, Ehrung, Land, Ausruestung, Medizin, Berichtigung, Buch, Privat, Streit }
 
 /// <summary>Eine Meldung in der Zeitung der Szene (P194).</summary>
 /// <param name="Text">Für den fertigen Satz <c>Ruhmtexte.Satz</c> nehmen, denn ein Name darin kann selbst ein Text sein.</param>
@@ -121,7 +122,7 @@ public sealed record Zeitungsausgabe(int Jahr, int Monat, IReadOnlyList<Zeitungs
 
 /// <summary>Wie eine Nachricht kommt (P194).</summary>
 public enum Postweg : byte { Brief, Telegramm, Anruf, EMail }
-public enum Postart : byte { Gestorben, Verletzt, Glueckwunsch, Geruecht, VonEinerTour, Sorge, Verlag }
+public enum Postart : byte { Gestorben, Verletzt, Glueckwunsch, Geruecht, VonEinerTour, Sorge, Verlag, Privat, Streit }
 /// <summary>Eine persönliche Nachricht an den Spieler. Zu entscheiden gibt es hier nichts, Einladungen und Angebote kommen als Fragen.</summary>
 /// <param name="VonWem">0 bei der Familie.</param>
 /// <param name="Ueber">Um wen es geht, sonst 0.</param>

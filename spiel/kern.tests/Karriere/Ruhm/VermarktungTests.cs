@@ -78,4 +78,13 @@ public static class VermarktungTests
         int frei = p.R.AbendeFrei(ich); foreach (var t in Enum.GetValues<DayOfWeek>()) k.Kalender.SetzeWochentag(t, new Tagesplan(new Kern.Karriere.Tat("vortrag"))); var ab = new DateOnly(k.Heute.Year + 1, 1, 1); while (k.Heute < ab) Tag(p); Ist.Gleich(40, p.R.AbendeFrei(ich), "neues Jahr"); while (k.Heute.Month == 1) Tag(p); Ist.Gleich(20, p.R.AbendeFrei(ich), "zwanzig im Januar"); while (k.Heute.Month < 4) Tag(p); Ist.Gleich(0, p.R.AbendeFrei(ich), "mehr geht nicht");
     }
     private static void Tag(Ruhmprobe p) { foreach (var q in p.K.Fragen.Offen.ToArray()) p.K.Fragen.Beantworte(q.Nr, 0); p.K.Weiter(1); }
+
+    /// <summary>Anfrage 55: Fällt etwas am letzten Tag eines Wochenendes an, muss es auf einen späteren Tag warten, sonst steht die Welt.</summary>
+    [Pruefung]
+    public static void Ein_Wochenende_haelt_die_Arbeit_nur_auf()
+    {
+        var p = Ruhmprobe.Neu(geld: true); var l = Reiche(p, 1); int a = l[0]; SetzeZuege(p, a, "Gelassen"); Erste(p, l, Fahrtart.Tour); while (p.R.Vermarktungsarbeiten(a).Count == 0) p.K.Weiter(1);
+        while (p.R.Vermarktungsarbeiten(a) is { Count: > 0 } offen && p.K.Heute.Year == 1963) { if (offen[0].Bis is { } bis && bis.DayNumber - p.K.Heute.DayNumber is >= 2 and <= 4 && p.K.Fahrten.Von(a).Count == 0) p.Tour(Ruhmprobe.Eiger, "", l, _ => Bergergebnis.Umgekehrt, Fahrtart.Tour, Math.Max(1, bis.DayNumber - p.K.Heute.DayNumber - 2)); p.K.Weiter(1); }
+        Ist.Gleich(0, p.R.Vermarktungsarbeiten(a).Count, "am Ende sind die Interviews gegeben");
+    }
 }
