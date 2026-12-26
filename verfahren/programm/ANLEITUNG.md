@@ -42,6 +42,10 @@ Den Befehl `karte.py` einfach dreimal starten. `sperre.py` teilt Kerne und Speic
 
 Probe an einem Ausschnitt, ohne die Karte anzufassen: `ausschnitt.py KARTE p1 SÜD WEST NORD OST`, dann `vergleich.py ../../massive/probe_SCHLUESSEL_p1 ORDNER_DER_FERTIGEN_KARTE bild.png`.
 
+## Kurze schwere Stellen und Steine (seit 26.12.2026)
+Nennt ein Abschnitt der Recherche eine kurze Stelle („eine Stelle V“, „zwei Seillängen Grad V“, „kurzer Überhang“, „Eis bis 60 Grad“), sind nur so viele Felder so schwer, der Rest ist leichter (`stelle.py`). Von Hand im Abschnitt: `stelle_m` (Länge der Stelle, 0 heißt der ganze Abschnitt), `stelle_zahl`, `sonst_fels`, `sonst_eis`, `neigung`, `stein_hoechstens` (Prozent je Stunde), `fixseile`.
+Steine bleiben auf flachem Gletscher liegen, außer direkt am Fuß einer Felswand. Eine fertige Karte berichtigt `python3 ../karten_eichen.py richte ORDNER`, auch nach `routen_nachtragen.py`.
+
 ## Lagen setzen
 
 **Zuerst immer `lagen.py KARTE rechnen` (seit 24.12.2026, 23:40 Uhr).** Das Programm legt alle Routen selbst. Von Hand (`setzen`) nur, was `lagepruefung.py` als FALSCH meldet, dazu höchstens fünf berühmte Routen (Bekanntheit A). Alles andere bleibt als geschätzt stehen. Die Erfahrung aus der Probe weiter unten, dass alles von Hand gelegt wurde, gilt nicht mehr.
