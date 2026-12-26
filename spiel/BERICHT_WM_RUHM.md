@@ -145,7 +145,7 @@ Was auffällt:
 - **Zu viele Comebacks.** Im Konzept ist es selten. Der Grund war ein Fehler: Jede Bestzeit an einem Berg zählte als Angriff auf alle alten Rekorde dort. Jetzt zählt nur noch, wenn es wirklich der eigene Rekord ist. In der kleineren Welt gab es danach bis 1973 keines. Die großen Zahlen oben sind von vorher
 - **Bestzeiten sind der häufigste Rekord**, 3.969 in 50 Jahren, dazu 1.971 neue Routen (Frage 13)
 - **3.431 Bücher und 307 Filme**, also fast 70 Bücher im Jahr auf der ganzen Welt. Je Buch kommen im Schnitt 6.800 M heraus, 112 wurden Bestseller. 79-mal hat jemand gegen die Absprache veröffentlicht. Etwa 75 Leute leben vom Klettern
-- **Die Probe dauert lange.** 50 Jahre brauchten gut eine Stunde, fast alles davon sind ferne Touren. Ruhm selbst braucht davon kaum etwas
+- **50 Jahre dauern 23 Minuten**, am meisten davon brauchen ferne Touren und das Planen
 
 ## Offene Fragen, mit Vorschlag
 
@@ -173,4 +173,14 @@ So, wie es unter Vorschlag steht, ist es gebaut. Sagst du nichts, bleibt es so.
 
 ## Gemessen
 
-GEMESSEN_PLATZ
+| Was | Ergebnis |
+|---|---|
+| Zwei Wochen mit 1.000 Leuten | 0,2 Sekunden in einer ruhigen Zeit, 1,3 im Hochsommer, erlaubt sind 2 |
+| Dasselbe nach 50 Jahren | 1,1 Sekunden. Ruhm ist nicht unter den fünf größten Posten |
+| Spielstand nach 50 Jahren | 23 MB mit 134.723 Einträgen in der Chronik, er wächst nur mit den Leuten und der Chronik |
+| Eigene Prüfungen | 37, alle in Ordnung |
+| Ein Gesamtlauf | 852 in Ordnung, 2 rot. Das eine waren meine Texte, das ist behoben. Beim anderen ging der Speicher aus, allein ist es in Ordnung. Die letzte Prüfung hat der Rechner abgebrochen, sie lief danach allein |
+
+**Noch rot ist eine Prüfung**, die über 50 Jahre. Was sie misst, stimmt, aber sie dauert 23 Minuten, erlaubt sind 20. Das steht als Anfrage 71 bei Fern und Planung.
+
+Der Gesamtlauf war, bevor Planung und Beziehungen dazukamen. Danach liefen nur die betroffenen Prüfungen, sie sind bis auf diese eine in Ordnung.
