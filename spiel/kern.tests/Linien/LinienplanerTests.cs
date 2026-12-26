@@ -22,6 +22,7 @@ public static class LinienplanerTests
         var p = new Linienplaner(w, BewegungHilfe.Regeln, new Linienregeln(JahrTests.Daten["linien"]), new Linienbuch(g));
         bool eiger = gegend == Ort.Eiger;
         var ab = g.Orte.First(o => o.Name.StartsWith(eiger ? "Kleine Scheidegg" : "Camp 4 "));
+        p.Bild.Bereite();          // wie im Spiel beim Öffnen des Berges
         return Lagen[(gegend, jahr)] = new(w, g, p, ab.Feld >= 0 ? ab.Feld : g.FelderInDerNaehe(ab.X, ab.Y, 200)[0], g.Orte.First(o => o.Art == "gipfel" && o.Name == (eiger ? "Eiger" : "El Capitan")).Feld);
     }
     private static Route Route(Gelaende g, string name) => g.Routen.First(r => r.Felder.Length > 1 && r.Name.Contains(name));

@@ -440,7 +440,7 @@ public sealed class Linienplaner
             double alt = Math.Max(_bild.Kosten(linie.Ab(0).AsSpan(a, b - a + 1), art0), .25);
             var art = new Bergbild.Suchart
             {
-                Pendeln = true, HoechstensKosten = alt * Regeln.UmwegMal,
+                Pendeln = true, HoechstensKosten = alt * Regeln.UmwegMal, Mindestens = _bild.Luftlinie(new[] { linie.Felder[b] }),
                 Darf = f => !wo.Contains(f) && (bisher.Contains(f) || (linie.Platz(f) < 0 && !_bild.Grau[f] && Schlimm(f, stelle.Art) <= grenze)),
             };
             for (int versuch = 0; versuch < Regeln.Umwege * 2 && aus.Count < Regeln.Umwege; versuch++)

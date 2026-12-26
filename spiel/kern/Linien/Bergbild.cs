@@ -163,6 +163,8 @@ public sealed class Bergbild
         public bool Pendeln { get; init; }
         /// <summary>Weiter wird nicht gesucht.</summary>
         public double HoechstensKosten { get; init; } = double.PositiveInfinity;
+        /// <summary>Was es von jedem Feld bis zum Ziel mindestens kostet. Felder, über die der Weg zu lang würde, schaut sie dann gar nicht erst an.</summary>
+        internal double[]? Mindestens { get; init; }
     }
 
     /// <summary>Kosten einer Kette wie in der Suche, um zwei Wege zu vergleichen.</summary>
@@ -203,7 +205,7 @@ public sealed class Bergbild
         _rundeNr++; _zielNr++; _laenge = 0;
         foreach (int z in ziele) _ziel[z] = _zielNr;
         foreach (int s in starts) Trage(ref _k[s], s, 0, -1);
-        bool nieZuSchwer = art.ZuSchwerMal <= 0, nurBekanntes = art.NurBekanntes; double grau = 1 + art.GrauExtra, zuMal = nieZuSchwer ? 1 : art.ZuSchwerMal; var darf = Mit(art.Darf); int runde = _rundeNr;
+        bool nieZuSchwer = art.ZuSchwerMal <= 0, nurBekanntes = art.NurBekanntes; double grau = 1 + art.GrauExtra, zuMal = nieZuSchwer ? 1 : art.ZuSchwerMal; var darf = Mit(art.Darf); int runde = _rundeNr; var rest = art.Mindestens; double bis = art.HoechstensKosten;
         var pendel = art.Pendeln ? _pendel ??= Pendelnetz.Von(_g, _r.Pendeln) : null; var (von, nachbar, stunden) = (_b.NachbarVon, _b.Nachbar, _b.Stunden);
         while (_laenge > 0)
         {
@@ -223,7 +225,7 @@ public sealed class Bergbild
             {
                 int g = nachbar[s]; ref var kg = ref _k[g];
                 if (kg.Runde == runde && kg.Platz < 0) continue;
-                if (_sperre[g] == _sperreNr || nieZuSchwer && kg.Zu || nurBekanntes && kg.Grau || darf is not null && !darf(g)) continue;
+                if (_sperre[g] == _sperreNr || nieZuSchwer && kg.Zu || nurBekanntes && kg.Grau) continue; if (rest is not null && w + rest[g] * Sicher > bis) continue; if (darf is not null && !darf(g)) continue;
                 Trage(ref kg, g, w + stunden[s] * (k1 + K(kg, grau, zuMal)) / 2, f);
             }
             // Wohin er pendelt, das muss er gesehen haben
