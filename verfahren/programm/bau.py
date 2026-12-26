@@ -6,7 +6,7 @@ from scipy.spatial import cKDTree
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H)
 from laden import konfig,arbeit,P as WURZEL
 from recherche import recherche
-import form,dolomit,gestein_karte
+import form,dolomit,gestein_karte,stelle
 from pyproj import Transformer
 L=ctypes.CDLL(os.path.join(H,'kern.so'))
 FP=np.ctypeslib.ndpointer(np.float32,flags='C');IP=np.ctypeslib.ndpointer(np.int32,flags='C')
@@ -990,6 +990,15 @@ class Massiv:
                 F['haken'][f]=hk;F['h_haken'][f]=1 if a.get('haken') else 3
             # ein flacher Absatz mitten in einer schweren Wand ist nicht so schwer wie die Wand: der Wert des Abschnitts gilt nur, so weit die Steilheit des Felds dazu passt.
             # Die schwerste Stelle setzt der nächste Schritt auf ein steiles Feld
+            leicht_={}      # kurze schwere Stelle (KARTEN-E, stelle.py): nur so viele Felder sind schwer, wie sie lang ist
+            for n_,(D,r,ket,lin,net,sek,tk,tl) in enumerate(alle):
+                if len(ket)<2:continue
+                p_=np.c_[F['x'][ket],F['y'][ket],F['z'][ket]].astype(float);d_=np.linalg.norm(np.diff(p_,axis=0),axis=1)/2;l_=np.r_[d_,0]+np.r_[0,d_]
+                for j_ in set(int(j) for j in sek):
+                    a_=r['abschnitte'][j_];q_=[(f,float(l_[i])) for i,f in enumerate(ket) if int(sek[i])==j_ and not r['_abm'][i] and f in fw and fw[f][3]==n_ and fw[f][4] is a_]
+                    leicht_.update({(n_,f):v for f,v in stelle.weich(a_,q_,F['steil'],F['steil']).items()} if q_ else {})
+            for f,e in list(fw.items()):
+                if (e[3],f) in leicht_:v_=leicht_[(e[3],f)];fw[f]=(*e[:4],dict(e[4],fels=v_[0],eis=v_[1],griffe=None))
             for f,e in fw.items():
                 st_=int(F['steil'][f]);kf=2 if st_<30 else 3 if st_<40 else 5 if st_<50 else 6 if st_<58 else 9;ke=2 if st_<32 else 3 if st_<42 else 4 if st_<50 else 5 if st_<60 else 9;af=int(e[4].get('fels') or 0);ae=int(e[4].get('eis') or 0)
                 if s.K.get('eisbruch_ab_grad') and F['spalten'][f]==3 and F['gletscher'][f] and st_>=s.K['eisbruch_ab_grad']:ke=max(ke,int(s.K.get('eisbruch_wert',3)))      # im Eisbruch zählt nicht die mittlere Neigung, sonst wäre die Spur der Route leichter als das Eis daneben

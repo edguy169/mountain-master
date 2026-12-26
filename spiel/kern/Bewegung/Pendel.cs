@@ -60,7 +60,7 @@ public static class Pendelnetz
 {
     private static readonly ConditionalWeakTable<Gelaende, Dictionary<int, Pendel[]>> Bekannt = new();
 
-    public static Dictionary<int, Pendel[]> Von(Gelaende g, Pendelregeln r) => Bekannt.GetValue(g, _ =>
+    public static Dictionary<int, Pendel[]> Von(Gelaende gelaende, Pendelregeln r) => Bekannt.GetValue(gelaende.Feldgrund, g =>
     {
         g.Pendeln ??= r; var aus = new List<Pendel>[g.N]; var hier = Enumerable.Range(0, g.N).Where(f => g.Steil[f] >= r.WandAb && g.Fels[f] > 0).ToArray();
         // Seitlich zählt bis zum Rand des Ziels, ein Feld ist selten breiter als 60 m

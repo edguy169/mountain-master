@@ -57,7 +57,9 @@ public sealed partial class Etappenblatt
     public required Func<Einblick[]> Blickquelle { get; init; }
 
     /// <summary>Das Gelände für den Rechenkern. Es enthält nur, was im Blatt steht, gerechnet wird darauf wie auf jeder Karte.</summary>
-    public Gelaende Gelaende => _gelaende ??= new Gelaende(Massiv.Aus(this)) { Schutz = Schutz, VonKarte = (AufKarte, KartenN) };
+    public Gelaende Gelaende => _gelaende ??= Grundblatt?.Gelaende.MitRouten(Routen) ?? new Gelaende(Massiv.Aus(this)) { Schutz = Schutz, VonKarte = (AufKarte, KartenN) };
+    /// <summary>Hat es dieselben Felder wie ein anderes und nur andere Routen, teilen sich beide das Gelände (FIX-9).</summary>
+    internal Etappenblatt? Grundblatt { get; private set; }
     private Gelaende? _gelaende;
 
     private Dictionary<string, Route>? _nachId;

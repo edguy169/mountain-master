@@ -355,7 +355,8 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.himalaya-info.org/PDF-Dateien/K2%201954.pdf"
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/K2%201954.pdf",
+     "stein_hoechstens": 0
     },
     {
      "name": "Von Lager 1 auf dem Schuttkegel am Fuß des Sporns (5400 m) bis Lager 2 auf dem Schneesattel links der Rippe (5880 m), steile Rippe aus Fels und Schnee mit Fixseilen, Steinschlag an den Lagern",
@@ -371,7 +372,8 @@
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.himalaya-info.org/PDF-Dateien/K2%201954.pdf"
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/K2%201954.pdf",
+     "stein_hoechstens": 0.1
     },
     {
      "name": "Von Lager 2 auf dem Schneesattel links der Rippe (5880 m) bis Lager 3 auf dem Felssattel (6310 m), steile Rippe aus Fels und Schnee mit Fixseilen, Steinschlag an den Lagern",
@@ -387,7 +389,8 @@
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.himalaya-info.org/PDF-Dateien/K2%201954.pdf"
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/K2%201954.pdf",
+     "stein_hoechstens": 0.1
     },
     {
      "name": "Von Lager 3 auf dem Felssattel (6310 m) bis Lager 4 unter dem House-Kamin (6550 m), steile Rippe aus Fels und Schnee mit Fixseilen, Steinschlag an den Lagern",
@@ -403,7 +406,8 @@
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.himalaya-info.org/PDF-Dateien/K2%201954.pdf"
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/K2%201954.pdf",
+     "stein_hoechstens": 0.1
     },
     {
      "name": "Von Lager 4 unter dem House-Kamin (6550 m) bis Lager 5 über dem House-Kamin (6700 m), House-Kamin, rund 45 m, vereist",

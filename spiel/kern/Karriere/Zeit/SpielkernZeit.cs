@@ -46,17 +46,18 @@ public sealed partial class Spielkern
     /// Was von selbst herunterkam, seit zuletzt jemand hingesehen hat (P115): Lawinen, Eis und Wechten nehmen Lager und Seile mit, Steine einzelne Seile. Es sind dieselben festen Würfe wie bei allen, die dort gestanden hätten.
     /// ANNAHME: Gerechnet wird je Feld, auf dem etwas hängt oder steht. Eine Lawine, die ein Lager streift, trifft das Seil daneben nur, wenn sie auch über dessen Feld geht.
     /// </summary>
-    internal (int Lager, int Seile) HoleBergNach(DateOnly von, DateOnly bis)
+    /// <param name="seileVon">Für die Seile ist bis zu diesem Tag schon nachgeholt. Ein Lager weiß selbst, bis wann.</param>
+    internal (int Lager, int Seile) HoleBergNach(DateOnly von, DateOnly bis, DateOnly seileVon)
     {
         var u = Unterwegs; int lager = 0, seile = 0; var l = new List<(double Nach, Gefahren.Einschlag Was, int Wen)>(); var wem = new[] { Gefahren.Gefahrenlage.Seil }; int abNr = Wetter.TagNr(von);
-        var seit = new SortedDictionary<int, int>(); foreach (var s in u.Fixseile.Stuecke) seit[s.Feld] = Math.Min(seit.GetValueOrDefault(s.Feld, int.MaxValue), s.Gelegt); foreach (var x in Lagerbuch.Alle) if (!x.Weg && !x.Leer) seit[x.Feld] = Math.Min(seit.GetValueOrDefault(x.Feld, int.MaxValue), x.Stand);
+        var seit = new SortedDictionary<int, int>(); foreach (var s in u.Fixseile.Stuecke) seit[s.Feld] = Math.Min(seit.GetValueOrDefault(s.Feld, int.MaxValue), Math.Max(s.Gelegt, Wetter.TagNr(seileVon))); foreach (var x in Lagerbuch.Alle) if (!x.Weg && !x.Leer) seit[x.Feld] = Math.Min(seit.GetValueOrDefault(x.Feld, int.MaxValue), x.Stand);
         foreach (var (feld, stand) in seit)
         {
             int ab = Math.Max(abNr, stand), tage = Wetter.TagNr(bis) - ab; if (tage <= 0) continue; l.Clear(); var beginn = Wetter.Weltbeginn.AddDays(ab); u.Gefahren.Einschlaege(feld, beginn, 0, tage * 24, wem, l); bool hin = false;
             foreach (var (nach, was, _) in l)
             {
-                if (was == Gefahren.Einschlag.Blitz || hin) continue; if (was == Gefahren.Einschlag.Stein) { if (u.Fixseile.Steinschlag(feld)) seile++; continue; }
-                int vorher = u.Fixseile.Anzahl; u.Fixseile.Loesche(new[] { feld }); seile += vorher - u.Fixseile.Anzahl; lager += Lagerbuch.Zerstoere(new[] { feld }, beginn.AddDays((int)(nach / 24))).Count; hin = true;
+                if (was == Gefahren.Einschlag.Blitz || hin) continue; bool neu = ab + (int)(nach / 24) >= Wetter.TagNr(seileVon); if (was == Gefahren.Einschlag.Stein) { if (neu && u.Fixseile.Steinschlag(feld)) seile++; continue; }
+                if (neu) { int vorher = u.Fixseile.Anzahl; u.Fixseile.Loesche(new[] { feld }); seile += vorher - u.Fixseile.Anzahl; } lager += Lagerbuch.Zerstoere(new[] { feld }, beginn.AddDays((int)(nach / 24))).Count; hin = neu;
             }
         }
         Lagerbuch.HoleNach(bis); return (lager, seile);

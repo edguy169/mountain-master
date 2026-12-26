@@ -45,6 +45,12 @@ internal sealed class Ferngegend
         if (_kern is not { } k || _blatt is not { } b) return; int Um(int f) => b.AufKarte[f]; var st = k.Unterwegs.Rechnung.Stecken!; st.VergissEigene(); var h = st.Speichern(); Zustand.Haken = h["linien"]!.AsObject().Count == 0 ? null : Bergzustand.HakenUm(h, Um);
         Zustand.Seile = k.Unterwegs.Fixseile.Anzahl == 0 ? null : Bergzustand.SeileUm(k.Unterwegs.Fixseile.Speichern(), Um); Zustand.Spur = k.Welt!.Spuren.Abzug().Select(s => (Um(s.Feld), s.Minute)).ToArray();
     }
+    /// <summary>Lawinen und Eis reißen Fixseile weg, Steine einzelne Stücke, mit denselben festen Würfen wie auf der Karte des Spielers (FIX-9). Die Lager holt dieselbe Rechnung nach, sobald jemand die Karte betritt, bis dahin sieht sie niemand.</summary>
+    /// <param name="nebenher">Ein eigener Kern neben dem der Gegend. Was er nachholt, holt der andere auch noch nach.</param>
+    public void HoleSeileNach(Spielkern k, DateOnly heute, bool nebenher = false)
+    {
+        if (Zustand.SeileBis >= heute.DayNumber) return; if (k.Unterwegs.Fixseile.Anzahl > 0) { var frueh = heute.AddDays(-365); var von = Zustand.SeileBis > frueh.DayNumber ? DateOnly.FromDayNumber(Zustand.SeileBis) : frueh; k.HoleBergNach(von, heute, von); } if (!nebenher) Zustand.SeileBis = heute.DayNumber;
+    }
     /// <summary>Alte Spuren sind verweht und zugeschneit. Einmal am Tag, bevor dort jemand losgeht.</summary>
     public static void RaeumeAuf(Spielkern k, DateOnly tag) { if (k.Welt!.Spuren.Anzahl > 0) k.Welt.Spuren.RaeumeAuf(tag, 0); }
 

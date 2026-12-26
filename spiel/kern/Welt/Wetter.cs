@@ -47,7 +47,7 @@ public sealed class Wetter
     private readonly Dictionary<string, Wetterzone> _zonen;
     private readonly Dictionary<string, string> _zoneAmBerg;
     private readonly Dictionary<string, Lage> _lagen = new(StringComparer.Ordinal);
-    private readonly Dictionary<(double Breite, int Tag), (double, double)?> _hell = new();
+    private readonly System.Collections.Concurrent.ConcurrentDictionary<(double Breite, int Tag), (double, double)?> _hell = new();
 
     // Zahlen aus daten/wetter.json
     private readonly double _pGrund, _pNiederschlag, _pSturm, _sturmMal;
@@ -130,7 +130,7 @@ public sealed class Wetter
     {
         public readonly List<Wetterzone> Zonen = new();
         private readonly double[] _fenster = new double[12], _schlecht = new double[12], _sturm = new double[12];
-        private readonly List<Wetterphase> _phasen = new();
+        private readonly List<Wetterphase> _phasen = new(); private volatile Wetterphase[] _fertig = Array.Empty<Wetterphase>();
         private Zufall? _r;
         private double _t;
         private bool _gut = true;
@@ -164,17 +164,16 @@ public sealed class Wetter
         /// <summary>Die Phase, die zu diesem Zeitpunkt läuft (Tage seit Weltbeginn).</summary>
         public Wetterphase An(double zeit)
         {
-            lock (_phasen)
+            // Fertige Phasen ändern sich nie. Gesperrt wird nur, wenn neue dazukommen, lesen dürfen alle zugleich
+            var l = _fertig;
+            if (l.Length == 0 || l[^1].Bis <= zeit) lock (_phasen) { while (_phasen.Count == 0 || _phasen[^1].Bis <= zeit + 400) Weiter(); _fertig = l = _phasen.ToArray(); }
+            int lo = 0, hi = l.Length - 1;         // die erste, die später endet
+            while (lo < hi)
             {
-                while (_phasen.Count == 0 || _phasen[^1].Bis <= zeit) Weiter();
-                int lo = 0, hi = _phasen.Count - 1;         // die erste, die später endet
-                while (lo < hi)
-                {
-                    int m = (lo + hi) / 2;
-                    if (_phasen[m].Bis <= zeit) lo = m + 1; else hi = m;
-                }
-                return _phasen[lo];
+                int m = (lo + hi) / 2;
+                if (l[m].Bis <= zeit) lo = m + 1; else hi = m;
             }
+            return l[lo];
         }
 
         private void Weiter()
@@ -355,11 +354,9 @@ public sealed class Wetter
     public (double Von, double Bis)? Hell(string zone, DateOnly tag)
     {
         double b = _zonen[zone].Breite;
-        lock (_hell)
-        {
-            if (!_hell.TryGetValue((b, tag.DayOfYear), out var h)) _hell[(b, tag.DayOfYear)] = h = Tageslicht.Hell(b, tag, _dunkelGrad);
-            return h;
-        }
+        // Viele ferne Touren fragen gleichzeitig, gerechnet kommt für denselben Tag immer dasselbe heraus
+        if (!_hell.TryGetValue((b, tag.DayOfYear), out var h)) _hell[(b, tag.DayOfYear)] = h = Tageslicht.Hell(b, tag, _dunkelGrad);
+        return h;
     }
 
     public bool Dunkel(string zone, DateOnly tag, double stunde) => Tageslicht.Sonne(_zonen[zone].Breite, tag, stunde) < -_dunkelGrad;

@@ -61,6 +61,11 @@ public sealed partial class Gemeinschaft
     }
     /// <summary>Wer im selben Team ist, zählt als Team, wen man schon kennt, als Bekannter, alle anderen sind Fremde (P170).</summary>
     private Naehe Naehe(int wer, int zu) => _teamVon.TryGetValue(wer, out var a) && _teamVon.TryGetValue(zu, out var b) && a != b ? KenntSich?.Invoke(wer, zu) == true ? Entscheiden.Naehe.Bekannter : Entscheiden.Naehe.Fremder : Entscheiden.Naehe.Team;
+    /// <summary>Dieses Team holt jemand weg, seine Uhr bleibt stehen (FIX-9).</summary>
+    internal void Entlasse(Bergtour tour)
+    {
+        if (Teams.Find(t => ReferenceEquals(t.Tour, tour)) is not { } alt || alt == Spieler) return; foreach (var v in Zusammen.Where(v => v.TeamA == alt || v.TeamB == alt).ToArray()) Trenne(v); _fragen.RemoveAll(f => f.Andere == alt); Loest(alt); Teams.Remove(alt); foreach (var l in alt.Leute) _teamVon.Remove(l.Nummer); foreach (var g in tour.Gruppen) { if (_wo.Remove(g, out var b)) Raeume(b); _laesstVor.Remove(g); } V.Vergiss();
+    }
     internal Func<int, int, bool>? KenntSich;
     internal int NaechsteNr => _naechstes;
     /// <summary>Die Tour des Spielers beginnt oder ist zu Ende.</summary>

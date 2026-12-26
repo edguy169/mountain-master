@@ -45,15 +45,16 @@ public sealed partial class Zeitthema
 
     public override void RechneBerg(Fahrt f)
     {
-        if (GehtSchief(f)) return;
+        var schluss = GehtSchief(f);
         // Im selben Stück wie der Spieler klettert man auf seiner Karte. Nachbarstücke rechnen fern, das sind dieselben Regeln und dieselben Würfe (P122). Große Expeditionen auch, bis es das Thema Expeditionen gibt
         if (_hier.Length > 0 && K.Kern.Gemeinschaft is not null && Regal.KarteVon(f.Ziel) == _hier && f.Art is Fahrtart.Tour or Fahrtart.Klettergarten && Waehle(f) is { } route)
         {
             double g = K.Zeit.Reise(f.Leiter, f.Ziel, f.Abreise).Gehtage; int zurueck = (int)Math.Ceiling(g * FernR.RueckmarschMal); var ab = K.Heute.AddDays((int)Math.Ceiling(g)); var bis = f.BergBis.AddDays(-zurueck);
             _nahe[f.Nr] = new Nah { Nr = f.Nr, VonFern = false, Route = route, Ab = ab, Bis = bis < ab ? ab : bis, Rueckweg = zurueck }; return;
         }
-        K.Fern.Rechne(f);
+        RechneFern(f);
     }
+    private void RechneFern(Fahrt f) { if (_trifftAm.TryGetValue(f.Nr, out var tag)) K.Fern.RechneBis(f, tag); else K.Fern.Rechne(f); }
 
     /// <summary>Steht im Plan keine Route, die es auf dieser Karte gibt, nehmen sie eine bekannte, die zu ihnen passt, nach derselben Regel wie die fernen Teams.</summary>
     private string? Waehle(Fahrt f)
@@ -72,7 +73,7 @@ public sealed partial class Zeitthema
         var geladen = Karten.Hole(karte); if (geladen.Gelaende is not { } gelaende) return false; var k = K.Kern; k.Uebernimm(geladen.Massiv!, gelaende.Mit(Geschichte(gelaende.Grund))); int jahr = Math.Clamp(K.Heute.Year, Weltjahr.Erstes, Weltjahr.Letztes); k.BaueWelt(jahr, K.Saat);
         // Was sie voneinander halten, nehmen sie mit an den Berg (Anfrage 4)
         foreach (int a in f.Leute) foreach (int b in f.Leute) if (a != b) k.Beziehungen.Setze(a, b, K.Beziehungen.Vertrauen(a, b), K.Beziehungen.Sympathie(a, b));
-        var da = K.Fern.AufDieKarte(); var letzter = _nachgeholt.TryGetValue(karte, out var n) ? n : DateOnly.MinValue; var frueh = K.Heute.AddDays(-365); k.HoleBergNach(letzter > frueh ? letzter : frueh, K.Heute); _nachgeholt[karte] = K.Heute;
+        var da = K.Fern.AufDieKarte(); var letzter = _nachgeholt.TryGetValue(karte, out var n) ? n : DateOnly.MinValue; if (K.Fern.SeileBis(karte) is var sb && sb > letzter) letzter = sb; var frueh = K.Heute.AddDays(-365); k.HoleBergNach(frueh, K.Heute, letzter > frueh ? letzter : frueh); _nachgeholt[karte] = K.Heute;
         _hier = karte; k.BeginneMitAnderen(K.Heute, false); foreach (var (fahrt, tour) in da) { _nahe[fahrt.Nr] = new Nah { Nr = fahrt.Nr, VonFern = true, Tour = tour, Route = fahrt.Route }; } Haenge();
         if (Z.Stueck(f.Ziel) is { } stueck) Karten.Bereite(stueck.Nachbarn.Select(x => Z.StueckNr(x.Stueck)?.Ziele.Select(Regal.KarteVon).FirstOrDefault(y => y is not null)).OfType<string>(), karte);
         KennenDieGegend(f.Leute); _tick = Merke(K.Heute.AddDays(1), "zeit/tag"); Melde(new KarteGewechselt(karte)); return true;
@@ -116,11 +117,11 @@ public sealed partial class Zeitthema
         if (n.Aus is not null) return;
         if (n.Tour is { } t)
         {
-            if (zuEnde) t.Laufe(); if (!t.Fertig) return; var a = Ausgang(n, f, t); n.Tour = null; n.Versuche++; bool heil = a.Ereignisse.Count == 0;
+            if (zuEnde) Fernlauf.LaufeBis(t, _trifftAm.TryGetValue(n.Nr, out var sch) ? sch : null); if (!t.Fertig && !zuEnde) return; var a = Ausgang(n, f, t); n.Tour = null; n.Versuche++; bool heil = a.Ereignisse.Count == 0;
             Folgen(f, a); if (a.Geschafft) Eroeffne(n, f, a); var wieder = a.Ende.AddDays(1 + FernR.Ruhetage);
             if (!a.Geschafft && heil && n.Versuche < FernR.Versuche && wieder <= n.Bis && !zuEnde) { n.Ab = wieder; return; } Fertig(n, a); return;
         }
-        if (zuEnde) { _nahe.Remove(n.Nr); K.Fern.Rechne(f); return; }
+        if (zuEnde) { _nahe.Remove(n.Nr); RechneFern(f); return; }
         if (K.Heute > n.Bis) { Fertig(n, new Fernausgang { Ende = K.Heute }); return; } if (K.Heute < n.Ab || k.Gemeinschaft is null) return;
         var r = k.Gelaende!.Route(n.Route)!; var (auf, ab) = k.Wege(r); double stunden = auf.Stellen.Sum(s => s.Minuten) / 60 + ab.Stellen.Sum(s => s.Minuten) / 60; int tage = Math.Max(1, (int)Math.Ceiling(stunden / FernR.StundenJeTag)); var w = k.Welt!; bool letzte = K.Heute.AddDays(tage) > n.Bis;
         var leute = f.Leute.Where(K.Bestand.Lebt).ToArray(); if (leute.Length == 0) { Fertig(n, new Fernausgang { Ende = K.Heute }); return; }
@@ -165,6 +166,14 @@ public sealed partial class Zeitthema
 
     private string NameNach(int wer) { var k = K.Bestand[wer].Kletterer; return K.Kern.Texte.HoleIn(true, "karriere_fern.route_nach_einem", ("name", k.Nachname.Length > 0 ? k.Nachname : k.Vorname)); }
 
+    /// <summary>Jemand holt sie heute weg, mitten in der Tour oder auf dem Weg. Was bis heute geschah, gilt (FIX-9, Anfrage 24).</summary>
+    private bool HoltSieWeg(Fahrt f)
+    {
+        if (!_nahe.TryGetValue(f.Nr, out var n)) return K.Fern.BrichAb(f); if (n.Tour is { } t) K.Kern.Gemeinschaft?.Entlasse(t);
+        if (n.VonFern) { _nahe.Remove(f.Nr); if (n.Tour is { } t0) K.Fern.RechneZuEnde(f, t0); return K.Fern.BrichAb(f); }
+        if (n.Tour is { } t1) { n.Aus = Ausgang(n, f, t1); n.Tour = null; Folgen(f, n.Aus); if (n.Aus.Geschafft) Eroeffne(n, f, n.Aus); } if (n.Aus is null) { _nahe.Remove(f.Nr); return false; } NahDaheim(f.Nr); return true;
+    }
+
     private void Fertig(Nah n, Fernausgang a) { n.Aus = a; Merke(K.Heute.AddDays(n.Rueckweg), "zeit/daheim", 0, n.Nr); }
     private void NahDaheim(int nr)
     {
@@ -184,7 +193,7 @@ public sealed partial class Zeitthema
 
     public override void BeendeBerg(Fahrt f, Bergergebnis ergebnis)
     {
-        _trifft.Remove(f.Nr); if (_hier.Length > 0 && SpieltSelbst(f)) { SpielerFolgen(f, ergebnis); VerlaesstBerg(); }
+        _trifft.Remove(f.Nr); _trifftAm.Remove(f.Nr); if (_hier.Length > 0 && SpieltSelbst(f)) { SpielerFolgen(f, ergebnis); VerlaesstBerg(); }
         if (ergebnis.Oben.Count > 0 && !K.Ruhm.SchonGeschafft(f.Ziel)) foreach (var g in WerIstAm(f.Ziel)) if (g != f && _nahe.GetValueOrDefault(g.Nr)?.Aus is null && WollenSie(g) == Zielart.AlsErster) Melde(new WarSchonJemandOben(g, f));
         f.TageZurueck += NochGefangen(f); base.BeendeBerg(f, ergebnis);
     }
@@ -217,7 +226,7 @@ public sealed partial class Zeitthema
     private void SindAndereDa(Fahrt f)
     {
         var andere = WerIstAm(f.Ziel); if (andere.Count < 2 || WollenSie(f) != Zielart.AlsErster) return; var r = K.Kern.Teamregeln.Konkurrenz;
-        foreach (var g in andere) if (g != f && !_trifft.ContainsKey(g.Nr) && K.Bestand.Lebt(f.Leiter) && K.Bestand.Lebt(g.Leiter))
+        foreach (var g in andere) if (g != f && (!_trifft.ContainsKey(g.Nr) || _trifftAm.ContainsKey(g.Nr)) && K.Bestand.Lebt(f.Leiter) && K.Bestand.Lebt(g.Leiter))
         {
             bool land = K.Bestand[f.Leiter].Kletterer.Land == K.Bestand[g.Leiter].Kletterer.Land; double P(Fahrt x, Fahrt y) => r.Punkte(Wesenszuege.Von(K.Bestand[x.Leiter].Kletterer, K.Kern.Eigenschaften), Wichtig(x.Leiter, x.Ziel), K.Beziehungen.Sympathie(x.Leiter, y.Leiter), AlleinZuSchwer(x) ? Konkurrenz.Lage.AlleinZuSchwer : Konkurrenz.Lage.Keine);
             Melde(new KonkurrenzAmBerg(g, f, r.TunSichZusammen(Zielart.AlsErster, Zielart.AlsErster, P(g, f), P(f, g), land) == Konkurrenz.Zusammen.Geteilt));

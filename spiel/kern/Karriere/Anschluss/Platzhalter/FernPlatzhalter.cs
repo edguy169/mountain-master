@@ -17,10 +17,15 @@ public class FernPlatzhalter : Thema, IFern
     public virtual double Unbekannt(int wer, string ziel, string route, double amAnfang = 1) => Routen(ziel).Any(r => r.Id == route && r.Bekannt) ? 0 : amAnfang;
     public virtual IReadOnlyList<(Fahrt Fahrt, Entscheiden.Bergtour Tour)> AufDieKarte() => Array.Empty<(Fahrt, Entscheiden.Bergtour)>();
     public virtual IReadOnlyList<Welt.Neuroute> Eroeffnet(Welt.Gelaende karte) => Array.Empty<Welt.Neuroute>();
+    public virtual double Bestzeit(string route) => 0;
+    public virtual void MerkeZeit(string route, double stunden) { }
+    public virtual DateOnly SeileBis(string karte) => DateOnly.MinValue;
     public virtual void VonDerKarte() { }
     public virtual void RechneZuEnde(Fahrt f, Entscheiden.Bergtour tour) => throw new InvalidOperationException("Der Platzhalter gibt keine Tour auf die Karte");
     public virtual void NeueRoute(string id, string ziel, string name, IReadOnlyList<int> felder, IReadOnlyList<int> leute, DateOnly tag) { }
 
+    public virtual void RechneBis(Fahrt f, DateOnly schluss) { }
+    public virtual bool BrichAb(Fahrt f) => false;
     public virtual void Rechne(Fahrt f) => Merke(Naechste(f), "fern/etappe", 0, f.Nr);
 
     /// <summary>Alle sieben Tage einmal nachsehen und am letzten Tag Schluss machen.</summary>

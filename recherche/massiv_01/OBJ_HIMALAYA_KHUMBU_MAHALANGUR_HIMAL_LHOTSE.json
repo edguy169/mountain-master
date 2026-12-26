@@ -396,7 +396,8 @@
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "serac", "gefahr_stufe": 2,
+     "gefahr": "serac",
+     "gefahr_stufe": 2,
      "alle_tage": null,
      "quelle": "https://www.alanarnette.com/everest/everestsouthroutes.php"
     },
@@ -494,7 +495,8 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://adventureconsultants.com/files/Trip-Notes-Himalaya/Lhotse-2026-Trip-Notes.pdf"
+     "quelle": "https://adventureconsultants.com/files/Trip-Notes-Himalaya/Lhotse-2026-Trip-Notes.pdf",
+     "neigung": true
     },
     {
      "name": "Engstelle mit rotem Felsband, Kamin (bei trockenem Jahr kurze Felsstelle in der Couloir-Mitte)",
@@ -510,7 +512,10 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/everest-lhotse-1956/"
+     "quelle": "https://americanalpineclub.org/publications/aaj/everest-lhotse-1956/",
+     "stelle_m": 10,
+     "sonst_fels": 3,
+     "sonst_eis": 3
     },
     {
      "name": "Oberes Couloir, Eisschneide und Gratschneide nach links zum Gipfel",
@@ -526,7 +531,8 @@
      "markant": true,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://www.himalayanclub.org/hj/20/1/the-swiss-expedition-to-everest-and-lhotse-1956/"
+     "quelle": "https://www.himalayanclub.org/hj/20/1/the-swiss-expedition-to-everest-and-lhotse-1956/",
+     "neigung": true
     }
    ],
    "stufe": "B",
@@ -645,7 +651,8 @@
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "serac", "gefahr_stufe": 2,
+     "gefahr": "serac",
+     "gefahr_stufe": 2,
      "alle_tage": null,
      "quelle": "https://www.alanarnette.com/everest/everestsouthroutes.php"
     },
@@ -883,7 +890,8 @@
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "serac", "gefahr_stufe": 2,
+     "gefahr": "serac",
+     "gefahr_stufe": 2,
      "alle_tage": null,
      "quelle": "https://www.alanarnette.com/everest/everestsouthroutes.php"
     },
@@ -1122,7 +1130,8 @@
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "serac", "gefahr_stufe": 2,
+     "gefahr": "serac",
+     "gefahr_stufe": 2,
      "alle_tage": null,
      "quelle": "https://www.alanarnette.com/everest/everestsouthroutes.php"
     },
