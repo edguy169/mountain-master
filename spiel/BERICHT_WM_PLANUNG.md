@@ -119,3 +119,84 @@ Zwei sind rot:
 ## Abnahme durch den Betreuer (26.12.2026)
 
 Die 23 eigenen Prüfungen sind hier grün. Angenommen, die Fragen 1 bis 10 wie vorgeschlagen. Zu 11: S4e hat die Prüfung über 50 Jahre inzwischen auf neun Minuten gebracht, sie wird bei seiner Abgabe nachgemessen. Die Probe wird nach dem Thema Expeditionen wiederholt (Zahl der Leute über 6.000 m).
+
+## Nachtrag: Was einer überhaupt klettert (P350, 26.12.2026)
+
+**Kurz gesagt.** Statt drei von vier Kletterern war jetzt gut die Hälfte je an einem Berg über 6.000 m. Alle finden weiter genug Ziele, sie fahren sogar etwas öfter. Die meisten, denen große Höhe nicht liegt und die trotzdem hinkommen, sind eingeladen oder träumen davon.
+
+### Was gebaut ist
+
+- **Eine Abfrage für alles.** Sie sagt, ob ein Ziel zu jemandem passt: ganz, halb oder gar nicht. Sie gilt bei großen Projekten, Merkliste, neuen Routen, kleineren Zielen, Weiterziehen, besserem Angebot, Ersatzzielen, Umziehen und Einladungen.
+- **Talent zählt mit,** neben den Vorlieben.
+- **Etwas Großes in fremder Art** plant keiner von sich aus. Normale Touren schon, sie gefallen ihm halb so gut, und seine anderen Vorlieben zählen dort nicht.
+- **Der Lebenstraum geht vor.** Wer vom Everest träumt, plant auch dort.
+- **Höhe allein** ist über 6.000 m kein Schritt nach oben mehr, wenn sie nicht zu ihm passt.
+- **Der Spieler** bekommt Vorschläge nach seinem Talent, seinen Vorlieben und dem, was er schon gemacht hat. Planen darf er alles.
+
+### Probe über 50 Jahre ohne Spieler
+
+Beide Male dieselbe Welt mit 1.000 Leuten am Anfang, nur diese Regel ist anders. An den Regeln ist für die Probe nichts gedreht.
+
+| | vorher | nachher |
+|---|---|---|
+| Kletterer | 3.333 | 3.301 |
+| je über 6.000 m | 2.490 (75 %) | 1.773 (54 %) |
+| Fahrten über 6.000 m | 5.100 | 3.992 |
+| verschiedene Berge in 50 Jahren | 707 | 708 |
+| Touren im Jahr, Hobby | 3,7 bis 4,4 | 3,7 bis 4,5 |
+| Touren im Jahr, guter Kletterer | 5,0 bis 5,7 | 5,2 bis 6,2 |
+| Touren im Jahr, einer der 30 Besten | 5,1 bis 7,7 | 7,5 bis 9,0 |
+
+**Nach Talent,** je zuerst vorher, dann nachher:
+
+| Talent | Leute | je über 6.000 m | Touren im Jahr | Jahre ohne Tour | neue Routen El Capitan | neue Routen über 6.000 m | große Wände ab 6.000 m |
+|---|---|---|---|---|---|---|---|
+| Allrounder | 536, 570 | 74 %, 49 % | 5,4, 5,9 | 7 %, 7 % | 3, 4 | 51, 13 | 111, 162 |
+| Fels und Big Wall | 491, 512 | 72 %, 49 % | 5,6, 6,3 | 5 %, 5 % | 36, 30 | 26, 6 | 252, 489 |
+| Eis und Mixed | 529, 528 | 72 %, 50 % | 4,9, 5,4 | 8 %, 7 % | 3, 1 | 17, 10 | 117, 87 |
+| Höhe | 424, 383 | 78 %, 74 % | 4,3, 4,4 | 10 %, 9 % | 1, 0 | 16, 23 | 69, 49 |
+| Ausdauer und Tempo | 510, 483 | 71 %, 48 % | 4,9, 5,7 | 6 %, 6 % | 0, 0 | 14, 12 | 57, 72 |
+| Überleben und Entdecken | 400, 418 | 80 %, 50 % | 5,2, 5,8 | 9 %, 7 % | 4, 6 | 7, 19 | 85, 119 |
+| Expeditionsleitung | 443, 407 | 78 %, 62 % | 4,7, 4,8 | 8 %, 9 % | 2, 1 | 17, 9 | 122, 65 |
+
+Neue Routen zählen je Person, die dabei war. Bei den großen Wänden zählt, wer die Fahrt geplant hat. Alle Zahlen kommen aus einem einzigen Lauf, kleine Unterschiede sind Zufall.
+
+**Warum es immer noch gut die Hälfte ist.** In der Welt nachher liegt große Höhe 1.397 Kletterern, durch Talent oder Vorliebe. Von ihnen waren 1.047 dort. Von den 1.904 anderen waren es 726, mit zusammen 5.865 Teilnahmen:
+
+| Wie sie hinkommen | Teilnahmen | Leute |
+|---|---|---|
+| Ein Freund fragt | 1.580 | 407 |
+| Eingeladen, und es ist ihr Lebenstraum | 1.511 | 318 |
+| Eingeladen, und es ist ein großes Projekt für sie, das wenigstens halb passt | 1.218 | 211 |
+| Selbst geplant, es ist ihr Lebenstraum | 973 | 212 |
+| Selbst geplant, große Wand ab 6.000 m | 351 | 53 |
+| Selbst geplant, ein Schritt zum Lebenstraum | 121 | 48 |
+| Eingeladen, und sie lernen etwas dabei | 59 | 50 |
+| Expeditionen, die 1963 schon feststanden, und anderes | 52 | 52 |
+
+Mancher steht in mehreren Zeilen.
+
+**Auffällig**
+
+- Fels und Big Wall plant fast doppelt so viele große Wände ab 6.000 m wie vorher, vor allem am Great Trango Tower und am Nameless Tower. Das ist erlaubt, wenn sie Fels und Höhe können, und ihr einziger eigener Weg in die Höhe.
+- Der verbotene Machapuchare wird weiter angesteuert, gut 500-mal. Das löst erst das Thema Expeditionen.
+
+### Fragen, so ist es jetzt eingebaut
+
+| Nr. | Frage | Vorschlag, schon eingebaut |
+|---|---|---|
+| 12 | Jemand träumt von einem Berg in fremder Art. Darf er dafür auch andere Berge dieser Art planen? | Ja, aber nur solche, die ihn dem Traum näher bringen, etwa einen Siebentausender vor dem Everest |
+| 13 | Ab wann schlägt die Figur dem Spieler auch etwas außerhalb seines Talents vor? | Sobald er einmal auf einem Berg über 6.000 m stand oder eine große Wand geklettert ist |
+| 14 | Kleinere Ziele neben dem Lebenstraum in fremder Art? | Er nimmt sich nur welche vor, bei denen es mindestens einen passenden Berg gibt. Nur der Lebenstraum geht vor |
+| 15 | Darf der Lebenstraum selbst in fremder Art liegen? | Ja, wie bisher. Er wird nach seinen Vorlieben ausgesucht. Das ist der größte Hebel, falls es noch zu viele über 6.000 m sind: Den Traum seltener in fremder Art auswürfeln |
+
+### Unterwegs gefunden
+
+- **Die Welt brach 1977 ab,** weil beim Telefonieren am Berg niemand in der Gruppe anrufen konnte (Anfrage 72). S4e hat es behoben. In der Probe vorher habe ich den Tag umgangen, dafür fielen 18 von rund 119.000 Fahrten aus. Nachher kam es nicht vor.
+- **Nach dem Laden ging die Welt anders weiter.** Zwei Ursachen, beide behoben: Beim Umziehen zählten neue Routen nicht sofort mit, und beim Reisepreis wurden zwei Orte mit demselben Namen verwechselt. Das zweite lag im Thema Zeit.
+
+### Prüfungen
+
+Sechs neue, dazu die 23 alten, alle grün. Auch grün sind Reisen, Geld, Gerüst, Texte und Welt mit Laden, zwei Wochen dauern 1,4 Sekunden. Die Prüfung über 50 Jahre läuft gerade noch. Kein Gesamtlauf.
+
+Rot sind zwei Prüfungen der Kartendaten. In Yosemite gibt es seit heute eine Route mehr (125 statt 124), die Prüfungen erwarten noch die alte Zahl. Das gehört zum Kartenchat.
