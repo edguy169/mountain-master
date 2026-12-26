@@ -99,7 +99,7 @@ public static class WeltTests
     {
         const string everest = "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST";
         var (heute, spaeter) = (k.Heute, k.Heute.AddDays(40));
-        _ = (k.Zeit.GuteMonate(everest), k.Zeit.Bergtage(everest, Fahrtart.Expedition), k.Zeit.WerIstAm(everest), k.Ruhm.SchonGeschafft(everest), k.Ruhm.ChronikAm(everest), k.Expeditionen.Genehmigung(everest, spaeter, 6), k.Fern.HatBlatt(everest), k.Fern.Routen(everest), k.Fern.SeileBis("massiv_01_everest"), k.Fern.Bestzeit(""));
+        _ = (k.Zeit.GuteMonate(everest), k.Zeit.Bergtage(everest, Fahrtart.Expedition), k.Zeit.WerIstAm(everest), k.Ruhm.SchonGeschafft(everest), k.Ruhm.ChronikAm(everest), k.Expeditionen.Genehmigung(everest, spaeter, 6), k.Fern.HatBlatt(everest), k.Fern.Routen(everest), k.Fern.SeileBis("massiv_01_everest"), k.Fern.Bestzeit(""), k.Fern.SeitenNachSicht(everest), k.Fern.SeiteVon(everest, "ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL"), k.Fern.SiehtSeite(everest, "ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL", "sued"), k.Fern.Packt(everest, "ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL", 5, 5, spaeter));
         _ = (k.Zeit.Monatswerte(everest), k.Zeit.Anmarsch(everest, heute.Year, true), k.Zeit.Weiterreise(everest, everest, heute), k.Zeit.Sicherheit(everest, spaeter), k.Zeit.Freigepaeck(Reiseart.Bahn, 32), k.Zeit.InDerNaehe());
         foreach (var f in k.Fahrten.Alle) _ = (k.Expeditionen.DarfLos(f.Nr), k.Zeit.Entfuehrt(f.Nr));
         _ = (k.Geld.AlleGeber(heute.Year), k.Geld.Geberkasse("verein_01"));

@@ -141,6 +141,8 @@ public sealed partial class Geldthema
 
     public IReadOnlyList<string> Braucht(int wer, string ziel, string route, Fahrtart art)
     {
+        // Steht die Route fest, gilt dieselbe Packliste wie am Berg (FIX-9). Eine Expedition packt anders, dort bleibt es bei den Grenzen aus P140
+        if (art != Fahrtart.Expedition && K.Fern.Packt(ziel, route, (int)K.Leute.Koennen(wer, Faehigkeit.Fels), (int)K.Leute.Koennen(wer, Faehigkeit.Eis), K.Heute) is { } genau) return genau;
         var (fels, eis) = Schwerste(ziel, route);
         double hm = 0;
         if (route.Length > 0) foreach (var x in K.Fern.Routen(ziel)) if (x.Id == route) hm = x.Hoehenmeter;
@@ -249,13 +251,14 @@ public sealed partial class Geldthema
 
     /// <summary>
     /// Zuerst gibt es Bilder von Seiten, die man von vielen bekannten Routen gut sieht, versteckte und abgelegene kommen zuletzt. Was es einmal gibt, gibt es immer.
-    /// ANNAHME: Berge mit fünf und mehr Routen sind früher dran, Berge ohne Route später. Wie gut man eine Seite wirklich sieht, weiß erst die Karte.
+    /// Welche Seite eines Bergs man am besten sieht, kommt aus der Karte (FIX-9). ANNAHME: Berge mit fünf und mehr Routen sind früher dran, Berge ohne Route später.
     /// </summary>
     public bool GibtBild(string ziel, string seite)
     {
         if (!Seiten.Contains(seite)) throw new ArgumentException("Eine Bergseite ist nord, ost, sued oder west, nicht " + seite);
         var b = K.Regeln.Berge[ziel];
-        double rang = Fest("bild/" + ziel + "/" + seite);
+        // Jeder Berg zieht vier Plätze, und den vordersten bekommt die Seite, die man am besten sieht
+        double rang = K.Fern.SeitenNachSicht(ziel) is { Count: 4 } sicht ? Seiten.Select(s => Fest("bild/" + ziel + "/" + s)).Order().ElementAt(sicht.ToList().IndexOf(seite)) : Fest("bild/" + ziel + "/" + seite);
         if (b.Routen >= 5) rang *= .85; else if (b.Routen == 0) rang = Math.Min(.9999, rang * 1.05);
         return rang < R.Bilderanteil(b, K.Heute.Year);
     }
@@ -278,8 +281,8 @@ public sealed partial class Geldthema
 
     public Bildantwort FragtNachBild(int wer, int gefragt, string ziel, string seite)
     {
-        // Ein Bild hat, wer eins gekauft hat oder dort oben war. ANNAHME: Von welcher Route man welche Seite sieht, weiß erst die Karte
-        if (!HatBild(gefragt, ziel, seite) && !K.Ruhm.ChronikVon(gefragt).Any(e => e.Ziel == ziel)) return Bildantwort.HatKeins;
+        // Ein Bild hat, wer eins gekauft hat oder auf einer Route war, von der man die Seite sieht. ANNAHME: Weiß man die Route nicht, zählt es
+        if (!HatBild(gefragt, ziel, seite) && !K.Ruhm.ChronikVon(gefragt).Any(e => e.Ziel == ziel && K.Fern.SiehtSeite(ziel, e.Route, seite) != false)) return Bildantwort.HatKeins;
         if (K.Planung.Lebenstraum(gefragt)?.Berg == ziel || K.Planung.Ziele(gefragt).Any(z => z.Berg == ziel)) return Bildantwort.HatSelbstEtwasVor;
         var k = Wer(gefragt);
         bool nurEnge = R.Hat(k, "wetteifernd") || R.Hat(k, "egoistisch");

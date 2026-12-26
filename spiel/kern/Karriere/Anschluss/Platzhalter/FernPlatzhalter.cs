@@ -17,6 +17,10 @@ public class FernPlatzhalter : Thema, IFern
     public virtual double Unbekannt(int wer, string ziel, string route, double amAnfang = 1) => Routen(ziel).Any(r => r.Id == route && r.Bekannt) ? 0 : amAnfang;
     public virtual IReadOnlyList<(Fahrt Fahrt, Entscheiden.Bergtour Tour)> AufDieKarte() => Array.Empty<(Fahrt, Entscheiden.Bergtour)>();
     public virtual IReadOnlyList<Welt.Neuroute> Eroeffnet(Welt.Gelaende karte) => Array.Empty<Welt.Neuroute>();
+    public virtual IReadOnlyList<string> SeitenNachSicht(string ziel) => Array.Empty<string>();
+    public virtual string SeiteVon(string ziel, string route) => "";
+    public virtual bool? SiehtSeite(string ziel, string route, string seite) => null;
+    public virtual IReadOnlyList<string>? Packt(string ziel, string route, int fels, int eis, DateOnly tag) => null;
     public virtual double Bestzeit(string route) => 0;
     public virtual void MerkeZeit(string route, double stunden) { }
     public virtual DateOnly SeileBis(string karte) => DateOnly.MinValue;

@@ -89,4 +89,16 @@ public static class BergWeltTests
         using (var k = KletterHilfe.Neu(1)) { k.Betrete(Ort.Eiger); var g = k.Gelaende!; var b = Kern.Karriere.Fern.Blattregal.Von(k).Hole(Ort.Eiger).Gelaende; HashSet<string> Nah(Gelaende x) => x.Routen.Where(r => r.Felder.Length > 1 && g.Route(r.Id) is not null).SelectMany(r => r.Felder.SelectMany(f => x.OrteInDerNaehe(x.X[f], x.Y[f], 300)).Where(o => x.Orte[o].Art == "huette").Select(o => r.Id + " " + x.Orte[o].Name)).ToHashSet(); var karte = Nah(g); var blatt = Nah(b); Console.WriteLine($"       Hütten an Routen: {karte.Count} auf der Karte, {blatt.Count} auf dem Blatt, es fehlen {string.Join(", ", karte.Except(blatt).Take(3))}"); }
         Ist.Wahr(huette > 0, "einmal ruft einer von der Mittellegihütte");
     }
+
+    [Pruefung]
+    public static void Bergseite_und_Ausruestung_kommen_aus_der_Karte()
+    {
+        var (k, _) = Probe9.Neu(120, 7, false, "geld", "leute"); string nose = k.Regeln.Berge.Alle.First(b => b.Id.EndsWith("EL_CAPITAN", StringComparison.Ordinal)).Id; int w = Probe9.Freie(k, 1)[0]; for (int f = 0; f < 10; f++) k.Bestand[w].Kletterer.Koennen[f] = 6;
+        Ist.Gleich("nord", k.Fern.SeiteVon(Probe9.Eiger, Heckmair), "die Heckmair-Route liegt in der Nordwand"); Ist.Gleich("west", k.Fern.SeiteVon(Probe9.Eiger, "MM_NEU_EIGER_ABSTIEG"), "die Westflanke im Westen"); Ist.Gleich(true, k.Fern.SiehtSeite(Probe9.Eiger, Heckmair, "nord"), "von dort sieht man die Nordseite"); Ist.Wahr(k.Fern.SiehtSeite(Probe9.Eiger, Heckmair, "sued") == false, "aber nicht die Südseite");
+        var sicht = k.Fern.SeitenNachSicht(Probe9.Eiger); var gibt = Bergseiten().Where(s => k.Geld.GibtBild(Probe9.Eiger, s)).ToArray(); int falsch = 0, berge = 0; foreach (var b in k.Regeln.Berge.Alle.Where(b => k.Fern.HatBlatt(b.Id)).Take(150)) { berge++; var l = k.Fern.SeitenNachSicht(b.Id); var ja = l.Select(s => k.Geld.GibtBild(b.Id, s)).ToArray(); for (int i = 1; i < 4; i++) if (ja[i] && !ja[i - 1]) falsch++; }
+        var wand = k.Geld.Braucht(w, Probe9.Eiger, Heckmair, Fahrtart.Tour); var flanke = k.Geld.Braucht(w, Probe9.Eiger, "MM_NEU_EIGER_ABSTIEG", Fahrtart.Tour); string big = k.Fern.Routen(nose).First(r => r.Bekannt && r.Name.Contains("Nose")).Id; var yos = k.Geld.Braucht(w, nose, big, Fahrtart.Tour);
+        Console.WriteLine($"       Eiger, am besten sieht man: {string.Join(", ", sicht)}, Bilder gibt es von: {string.Join(", ", gibt)}\n       Nordwand: {string.Join(", ", wand)}\n       Westflanke: {string.Join(", ", flanke)}\n       The Nose: {string.Join(", ", yos)}");
+        Ist.Gleich(0, falsch, $"an {berge} Bergen gibt es zuerst Bilder von der Seite, die man am besten sieht"); Ist.Wahr(wand.Contains("biwaksack") && wand.Contains(Kern.Bewegung.Teil.Steigeisen), "in der Nordwand übernachtet man"); Ist.Wahr(flanke.Count < wand.Count, "die Westflanke braucht weniger"); Ist.Wahr(yos.Contains(Kern.Bewegung.Teil.Nachzug) && !yos.Contains(Kern.Bewegung.Teil.Steigeisen), "an der Nose zieht man nach und braucht keine Steigeisen");
+    }
+    private static string[] Bergseiten() => new[] { "nord", "ost", "sued", "west" };
 }

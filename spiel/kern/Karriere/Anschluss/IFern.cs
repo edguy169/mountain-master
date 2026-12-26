@@ -29,6 +29,15 @@ public interface IFern
     /// <summary>Alle Routen dieser Karte, die in dieser Welt seit 1963 zum ersten Mal jemand geklettert ist, mit ihren Feldern, wenn die Karte sie nicht schon als Route kennt.</summary>
     IReadOnlyList<Welt.Neuroute> Eroeffnet(Welt.Gelaende karte);
 
+    /// <summary>Die vier Bergseiten nord, ost, sued und west, die man von den bekannten Routen am besten sieht zuerst (P223). Leer, wenn es kein Etappenblatt gibt.</summary>
+    IReadOnlyList<string> SeitenNachSicht(string ziel);
+    /// <summary>In welcher Bergseite diese Route oder mögliche Linie liegt, leer, wenn man es nicht weiß.</summary>
+    string SeiteVon(string ziel, string route);
+    /// <summary>Sieht man diese Bergseite von der Route aus? Nichts, wenn man es nicht weiß.</summary>
+    bool? SiehtSeite(string ziel, string route, string seite);
+    /// <summary>Was man für diese Route einpackt, dieselbe Packliste wie am Berg (P140), für zwei mit diesem Können. null, wenn die Route auf keinem Etappenblatt steht. Material wie Fixseile und Schlingen ist nicht dabei.</summary>
+    IReadOnlyList<string>? Packt(string ziel, string route, int fels, int eis, DateOnly tag);
+
     /// <summary>Die beste Zeit hinauf in dieser Welt, in Stunden, 0 ohne. Eine Expedition hat keine.</summary>
     double Bestzeit(string route);
     /// <summary>Bis zu welchem Tag schon nachgeholt ist, was Lawinen und Steine auf dieser Karte von den Fixseilen weggerissen haben, damit derselbe Stein nicht zweimal fällt.</summary>
