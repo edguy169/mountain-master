@@ -133,3 +133,8 @@ Im Basislager verstehen sich mehr gut als in der Vorlage. Die Regel ist dieselbe
 - **Rot:** Die Prüfung über 50 Jahre hält alle ihre Grenzen für Tempo und Größe ein, dauert selbst aber 66 Minuten und ist damit über ihrer Grenze von 20. Die Zeit geht in ferne Touren und Planung. Seitdem haben S4e und Planung daran gearbeitet, neu gemessen ist es nicht
 - **Rot:** Eine Prüfung für Spielstände einzelner Touren, sie hat nichts mit Beziehungen zu tun. Steht schon als Anfrage 70 bei S4e
 - Jede P-Nummer ist am Ende noch einmal mit dem Konzept verglichen. Dabei kamen dazu: nur im Tausch erzählen, Reisekosten beim Wegfahren, der Partner als Teilnehmer, und dass eine verschwiegene Tour durch die Zeitung auffliegt
+
+
+## Abnahme durch den Betreuer (26.12.2026)
+
+Die 24 eigenen Prüfungen und die gemeinsamen zu Tempo und Fragen sind hier grün. Angenommen, alle 14 Fragen wie vorgeschlagen. Frage 14 (guter Leiter erst mit mindestens zwei anderen) und 12 kommen in FIX-11. Die Probe über 50 Jahre muss wieder unter 20 Minuten laufen, auch das steht dort.

@@ -16,3 +16,17 @@ Beim Eichen der Berge kamen Fehler in den Karten heraus. Die Tabelle steht in `s
 **Grenzen.** An Regeln und Zahlen des Spiels wird nichts geändert. Keine Webseiten, die Recherche liegt im Projekt. Bis zu drei Helfer sind für den Kartenbau erlaubt. Rohdaten nicht hochladen.
 
 **Fertig heißt:** Für die acht Karten steht im Bericht `verfahren/berichte/KARTEN_EICHEN.md` je Stelle Ist, Soll und Jetzt. Für alle anderen die Liste mit der Zahl der geänderten Felder. Keine Route ist dadurch leichter geworden, als ihre schwerste Stelle in der Recherche sagt.
+
+
+# Folgeauftrag, Linien aus zu steilen Wänden holen (26.12.2026, freigegeben)
+
+Auf 82 Karten sind 361 Abschnitte mindestens 25 Grad steiler als in der Recherche, meist weil ein geschätzter Punkt die Linie in eine Wand gezogen hat (Frage 3 in `verfahren/berichte/KARTEN_EICHEN.md`).
+
+1. **Zuerst die 24 auf Normalwegen,** zum Beispiel Mount Aspiring, Barre des Écrins und Breithorn. Dasselbe Verfahren wie am Cho Oyu: Liegt daneben Gelände mit der Neigung aus der Recherche, läuft die Linie dort.
+2. **Danach alle übrigen,** in derselben Reihenfolge.
+3. Gibt es daneben kein passendes Gelände, bleibt die Linie, und die Stelle kommt mit Grund in die Liste. Belegte Punkte werden nicht verschoben, nur geschätzte.
+4. Keine Route kreuzt danach eine andere oder liegt auf ihr, wo sie es vorher nicht tat. Die schwerste Stelle bleibt, was die Recherche sagt.
+5. Damit neue Karten den Fehler nicht wieder bekommen, prüft das Bauprogramm künftig selbst, ob eine Linie viel steiler ist als in der Recherche, und meldet es.
+6. Je geänderter Karte beide Prüfungen und das Etappenblatt neu. Eiger und Yosemite liegen auch in `massive/` im Spielprojekt, dort dieselben Dateien hinkopieren.
+
+**Fertig heißt:** Tabelle im Bericht mit Karte, Route, Stelle, Recherche, vorher und jetzt, für die 24 einzeln, für den Rest je Karte die Zahl.

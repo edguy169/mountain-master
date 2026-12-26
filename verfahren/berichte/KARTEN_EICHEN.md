@@ -66,3 +66,13 @@ Geschätzt sind die Zahl von 0,1 am K2, die neue Lage der Punkte an Cho Oyu und 
 - `verfahren/karten_eichen.py`: `liste` zählt, `richte KARTE` berichtigt eine fertige Karte.
 - `verfahren/programm/stelle.py`: beide Regeln, auch für den Neubau.
 - `verfahren/pruefen.py` rechnet die Form der Felder schneller, am Mont Blanc in einer halben Minute statt mehreren. Das Ergebnis ist Wort für Wort gleich, keine Regel ist anders.
+
+
+## Abnahme durch den Betreuer (26.12.2026)
+
+Beide Prüfungen stehen bei allen 338 Karten mit Prüfdatei auf ja. Stichprobe nachgemessen mit je 60 Expeditionen: Cho Oyu 27 statt 16 % oben und 3,3 Tote von 100 Mitgliedern, Nanga Parbat weiter 0 %. Angenommen.
+
+1. Eiger: Karte nach `massive/` geholt, Etappenblatt neu geschrieben.
+2. Feste Seile liest das Spiel mit EICHEN-D.
+3. Alle 361 Abschnitte, siehe `verfahren/AUFTRAG_KARTEN_EICHEN.md`, Folgeauftrag.
+4. Lhotse so lassen.

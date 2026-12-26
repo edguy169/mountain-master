@@ -99,9 +99,10 @@ EICHEN-C ist geprüft. Alle fünf Fragen gelten wie vorgeschlagen. Regeln und Gr
 **Vorgezogen (26.12.2026): Punkt 8 und 9 macht S4e schon jetzt, gleich nach FIX-9.** Dafür dürfen die Zahlen am Berg geändert werden, die diese Schätzung betreffen. Der Rest wartet weiter.
 
 1. **Berichtigte Karten neu messen,** ohne etwas zu drehen: Nanga Parbat, Kangchendzönga, Lhotse, Cho Oyu, Annapurna, K2, Mont Blanc, Rainier.
+   Stand mit den neuen Karten (Betreuer, je 60 Expeditionen): Nanga Parbat 0 % oben, Lhotse 5 %, K2 14 % und 3,2 Tote, Cho Oyu 27 % und 3,3 Tote von 100 Mitgliedern, Annapurna 37 % und 1,0, alle im Eis. Die Haken in alten Routen (Anfrage 53) kommen hier mit dazu.
 2. **Mehr Schnee auf der Südseite des Himalaya** um die Annapurna, rund doppelt so viel, für die ganze Gegend. Ziel Annapurna 10 bis 25 % oben, 1,5 bis 4 Tote.
 3. **Everest.** Nach dem ersten Gipfel darf jedes gesunde Mitglied noch einmal gehen, solange Wetter und Vorräte reichen. Ziel 18 bis 30 % der Mitglieder oben, 1,5 bis 3 Tote, höchstens die Hälfte im Eis.
-4. **Mittellegigrat.** Feste Seile am Großen Turm aus der Recherche. Ziel höchstens 0,3 Tote.
+4. **Mittellegigrat.** Feste Seile am Großen Turm aus der Recherche. Sie stehen als `fixseile` in der Karte, das Spiel liest die Angabe noch nicht. Ziel höchstens 0,3 Tote.
 5. **Elbrus.** Gipfelhang Eis 2 statt 3. Dann neu messen.
 6. **Eiger-Nordwand, Können 7 und 8.** 59 und 86 % statt 40 und 70, Westflanke 0,43 statt höchstens 0,3 Tote.
 7. **Ganze Teams,** die in der Welt ohne Spieler umkommen (Vinson, Kyzyl Asker, Mount Hunter, Nuptse): je eines verfolgen und die Ursache nennen.

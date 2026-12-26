@@ -180,3 +180,12 @@ Beide Prüfer haben abgegeben. Lesen: `spiel/WM_GERUEST.md`, `spiel/BERICHT_RED3
 6. **Expeditionen ab 4.850 m** für Berge ohne Hütten auch in Planung und Geld statt 6.500 m (Frage 3 in `spiel/BERICHT_EICHEN.md`), damit Denali, Logan und Vinson mit Lagern geplant werden.
 
 **Fertig heißt:** je Fund eine Zeile im Bericht `spiel/BERICHT_FIX10.md` (nachgestellt, behoben, Prüfung), Anfragen auf erledigt, drei Welten bis 1985 neu gezählt wie in RED3-K, `WeltTests` grün und nicht langsamer. Höchstens ein Gesamtlauf ganz am Ende.
+
+
+# FIX-11, gesammelt, kommt nach RED 4
+
+1. Den Ruf „guter Leiter“ zählen nur Touren, auf denen mindestens zwei andere dabei waren (`spiel/BERICHT_WM_BEZIEHUNGEN.md`, Frage 14).
+2. `daten/kennenlernen.json`: Ab Ruhm 300 weiß der Partner alles schon, wie im Konzept.
+3. Im Urlaub zu zweit hilft es Geselligen extra gegen Trauer (Frage 10).
+4. **Tempo.** Die Prüfung über 50 Jahre dauerte 66 statt höchstens 20 Minuten. Die Hochsommerwoche braucht 1,3 statt 0,4 Sekunden, fast alles davon ferne Touren. Zuerst neu messen, wenn der Nachtrag zu FIX-9 fertig ist.
+5. Anfrage 51 (wer schreibt, trainiert nicht).

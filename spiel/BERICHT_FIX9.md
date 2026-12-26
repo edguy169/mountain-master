@@ -46,3 +46,8 @@ Alle zehn Punkte sind gebaut. Am Berg gilt jetzt, was in der Welt passiert ist. 
 - Das Spiel braucht in der Karriere mehr Arbeitsspeicher, 1,1 bis 1,6 GB statt 0,7 bis 0,9, weil die Berge offen bleiben. Dafür rechnen 300 Fahrten in einer Woche in 0,5 bis 1,1 statt 2 bis 3 Sekunden. Das Ziel von 0,5 wird also nicht immer erreicht.
 - Die genaue Wertung ferner Touren (Anfrage 12) ist noch leer.
 - Einige Seiten der Karriere gibt es noch nicht. Dort merkt der Spieler es bisher nur an Werten, Nachrichten und der Karte.
+
+
+## Abnahme durch den Betreuer (26.12.2026)
+
+Die 28 Prüfungen zu FIX-9 (Geschichte, Lernen, Abbruch, Berg und Welt, Tragtiere, Notfall) und die zehn zum Pendeln sind grün. Angenommen, alle drei Fragen wie vorgeschlagen, die Haken in alten Routen kommen mit EICHEN-D. Die Seite für den Anmarsch gehört zu Expeditionen und Seiten. Der Nachtrag wird für sich geprüft.
