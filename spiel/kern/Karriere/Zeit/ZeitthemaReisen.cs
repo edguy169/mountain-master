@@ -3,7 +3,7 @@ namespace MountainMaster.Kern.Karriere.Zeit;
 // Reisen, Kosten, Anmarsch und gute Monate (WM0.3, P73, P74, P132, P244)
 public sealed partial class Zeitthema
 {
-    private readonly Dictionary<(string Von, string Nach, int Monat, Fahrzeug Eigen, int Leute), IReadOnlyList<Reiseangebot>> _angebote = new();
+    private readonly Dictionary<(Reisepunkt Von, Reisepunkt Nach, int Monat, Fahrzeug Eigen, int Leute), IReadOnlyList<Reiseangebot>> _angebote = new();
     private readonly Dictionary<string, (string Id, double Km)[]> _nah = new(StringComparer.Ordinal);
     private readonly Dictionary<string, double> _hoehenmeter = new(StringComparer.Ordinal);
 
@@ -29,8 +29,8 @@ public sealed partial class Zeitthema
 
     private IReadOnlyList<Reiseangebot> Angebote(Reisepunkt a, Reisepunkt b, DateOnly tag, Fahrzeug eigen = Fahrzeug.Keins, int leute = 1)
     {
-        // Preise ändern sich nur am 1. Januar und wenn der Suezkanal zu- oder aufgeht, gemerkt wird je Monat
-        var k = (a.Name, b.Name + b.Breite.ToString("0.000", System.Globalization.CultureInfo.InvariantCulture) + b.Laenge.ToString("0.000", System.Globalization.CultureInfo.InvariantCulture), Reiseregeln.Monat(tag), eigen, leute); if (_angebote.TryGetValue(k, out var l)) return l;
+        // Preise ändern sich nur am 1. Januar und wenn der Suezkanal zu- oder aufgeht, gemerkt wird je Monat. Zwei Orte können gleich heißen, deshalb zählt der ganze Ort, nicht nur sein Name
+        var k = (a, b, Reiseregeln.Monat(tag), eigen, leute); if (_angebote.TryGetValue(k, out var l)) return l;
         if (_angebote.Count > 4000) _angebote.Clear(); return _angebote[k] = Z.Reisen.Angebote(a, b, tag, eigen, leute);
     }
 

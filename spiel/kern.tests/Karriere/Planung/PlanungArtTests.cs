@@ -61,6 +61,14 @@ public static class PlanungArtTests
     }
 
     [Pruefung]
+    public static void Eine_Einladung_in_fremde_Art_zaehlt_als_etwas_das_er_nicht_mag()       // P298
+    {
+        var k = Weltprobe.Neu(40); int fragt = Dazu(k, Schwerpunkt.Hoehe, "GERMAN", "München", 9, 9, 9), fels = Dazu(k, Schwerpunkt.FelsBigWall, "GERMAN", "München", 9, 9, 9, "mag berühmte Ziele", "mag angesehene Ziele", "waghalsig"), hoch = Dazu(k, Schwerpunkt.Hoehe, "GERMAN", "München", 9, 9, 9, "mag berühmte Ziele", "mag angesehene Ziele", "waghalsig"); foreach (int w in new[] { fels, hoch }) { k.Beziehungen.LerntKennen(fragt, w, Kennenlernort.Klettergarten); k.Planung.SetzeTraum(w, null); }
+        int ja = 0, felsJa = 0; foreach (var berg in k.Regeln.Berge.Alle.Where(x => x.Hoehe >= 6000 && k.Fern.HatBlatt(x.Id))) { var l = k.Planung.WerKaemeMit(fragt, berg.Id, "", T(1965, 7, 1), T(1965, 9, 1)); var (a, b) = (l.First(m => m.Wer == fels), l.First(m => m.Wer == hoch)); if (b is not { Ja: true, Grund: Jagrund.Mag }) continue; ja++; Ist.Wahr(a.Grund != Jagrund.Mag || Wand(k, berg.Id, k.Fern.Routen(berg.Id).Where(r => r.Bekannt).MinBy(r => Math.Max(r.Fels, r.Eis))!.Id), "der Felskletterer mag das nicht: " + berg.Name); if (a.Ja) felsJa++; }
+        Console.WriteLine($"  Der Höhenbergsteiger kommt bei {ja} Bergen mit, weil er sie mag, der Felskletterer bei {felsJa} davon"); Ist.Wahr(ja > 3 && felsJa < ja, "der Höhenbergsteiger hat Lust, der Felskletterer seltener");
+    }
+
+    [Pruefung]
     public static void Dem_Spieler_schlaegt_seine_Figur_vor_was_passt_und_verbietet_nichts()
     {
         var kern = KletterHilfe.Neu(3); kern.Texte.WaehleSprache("de"); var x = Mensch(kern, Schwerpunkt.FelsBigWall, "GERMAN", "München", 9, 8, 9, "ehrgeizig"); var k = kern.BeginneKarriere(new Karriereangaben(150, x.Nummer, 3, Themenwahl.Echt.Statt("seiten", () => new Fragt()))); int ich = x.Nummer; ((Geldthema)k.Geld).BeginneMit(ich, Berufe.Reich, 900000); k.Planung.SetzeTraum(ich, null);

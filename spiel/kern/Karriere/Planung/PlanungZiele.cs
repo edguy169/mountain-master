@@ -322,8 +322,9 @@ public sealed partial class Planungsthema
         if (_kopf.GetValueOrDefault(wer) is not { } k) return (Zielgewicht.Normal, Zielgewicht.Training); var g = Zielgewicht.Training; var rt = Zielgewicht.Training;
         // Ein Ziel ist ein Gipfel oder eine Wand. Wer die Eiger-Nordwand will, dem ist der Gipfel nebensächlich (P183)
         void Von(Vorsatzstand v, Zielgewicht z) { var s = R.Ziel(v.Nr).Suche; if (!(v.Berg == ziel || v.Berg.Length == 0 && s.AmBerg && (s.Berge.Contains(ziel) || k.Plaene.Any(p => p.Ziel == ziel && p.Art == Vorhabenart.Traum)))) return; bool wand = s.Wand.Length > 0 || (s.Wie & (Zielart.Neu | Zielart.Frei)) != 0 || v.EigeneArt == 1; if (wand) { if (z > rt) rt = z; } else if (z > g) g = z; }
-        if (k.Traum is { } t) Von(t, Zielgewicht.Traum); foreach (var x in k.Kleine) Von(x, Zielgewicht.Gross); if (k.Merkliste.Any(m => m.Route == route && route.Length > 0) && rt < Zielgewicht.Gross) rt = Zielgewicht.Gross;
-        var er = Arten(wer, k); var hier = Route(ziel, route) ?? LeichtesteRoute(ziel); var groesse = WieGross(k, R.Berg(ziel), hier, false, false, null, er).Item2; var von = groesse switch { Zielgroesse.Locker => Zielgewicht.Training, Zielgroesse.Normal => Zielgewicht.Normal, _ => Zielgewicht.Gross }; if (von == Zielgewicht.Gross && wer != K.Spieler && PasstZuIhm(k, er, R.Berg(ziel), hier) <= 0) von = Zielgewicht.Normal; return (g > von ? g : von, rt);
+        var er = Arten(wer, k); var hier = Route(ziel, route) ?? LeichtesteRoute(ziel); bool fremd = wer != K.Spieler && PasstZuIhm(k, er, R.Berg(ziel), hier) <= 0;      // Nur sein Lebenstraum macht ihm etwas Fremdes groß (P350)
+        if (k.Traum is { } t) Von(t, Zielgewicht.Traum); foreach (var x in k.Kleine) Von(x, fremd ? Zielgewicht.Normal : Zielgewicht.Gross); if (!fremd && k.Merkliste.Any(m => m.Route == route && route.Length > 0) && rt < Zielgewicht.Gross) rt = Zielgewicht.Gross;
+        var groesse = WieGross(k, R.Berg(ziel), hier, false, false, null, er).Item2; var von = groesse switch { Zielgroesse.Locker => Zielgewicht.Training, Zielgroesse.Normal => Zielgewicht.Normal, _ => Zielgewicht.Gross }; if (von == Zielgewicht.Gross && fremd) von = Zielgewicht.Normal; return (g > von ? g : von, rt);
     }
     private Zielgewicht Gewicht(int wer, string ziel, string route) { var (a, b) = WieWichtig(wer, ziel, route); return a > b ? a : b; }
 
