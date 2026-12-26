@@ -1,8 +1,8 @@
-# Mountain Master Coding-Plan Prototyp v10
+# Mountain Master Coding-Plan Prototyp v11
 
 Dec 21, 2026 · @Pascal
 
-v10 (27.12.2026): Neu ist S7.4, Tour auf Zeit. Die Lücke hat der Auftraggeber beim Spielen gefunden, die Prüfungen nicht.
+v10 (27.12.2026): Neu ist S7.4, Tour auf Zeit. Die Lücke hat der Auftraggeber beim Spielen gefunden, die Prüfungen nicht. v11: S7.4 braucht eine eigene Zeitschätzung für schnelles Gehen.
 
 ## Ziel und Umfang
 
@@ -83,7 +83,7 @@ Der Prototyp hat 40 Pakete in neun Strängen. S0 kommt zuerst. Danach laufen S1,
 | S7.1 | Probetouren | Je Gebiet eine Tour von unten bis oben, dazu feste Szenarien für jede Regel | P135 | alle | alles |
 | S7.2 | Paket für itch.io | Installer, Einstellungen, Beenden, Testversion | P313, P324 | keine | S7.1 |
 | S7.3 | Deutsche Texte | Alle Texte auf Deutsch, wenn die englischen nach den Probetouren feststehen | P330 | keine | S7.1 |
-| S7.4 | Tour auf Zeit (Speed) | Im Single Climb wählbar. Die Uhr läuft sichtbar mit, man sieht die bisherige Bestzeit und wie man dagegen liegt, eine neue Bestzeit steht im Bericht und in der Chronik. Wertung für Bestzeiten gibt es im Kern schon, es fehlt die Wahl und alles, was der Spieler davon sieht. Noch nicht freigegeben | P38, P96, P97, Ablauf einer Tour | keine | nächste Version |
+| S7.4 | Tour auf Zeit (Speed) | Im Single Climb wählbar. Die Uhr läuft sichtbar mit, man sieht die bisherige Bestzeit und wie man dagegen liegt, eine neue Bestzeit steht im Bericht und in der Chronik. Wertung für Bestzeiten gibt es im Kern schon, es fehlt die Wahl und alles, was der Spieler davon sieht. Dazu eine eigene Zeitschätzung, wie schnell man wohin kommt (leichtes Gepäck, schnelle Gangart, wenig Rast, gleichzeitiges Klettern), denn die heutige Schätzung des Leiters rechnet immer mit zwei gewöhnlichen Leuten in üblicher Gangart. Noch nicht freigegeben | P38, P96, P97, Ablauf einer Tour | keine | nächste Version |
 
 Die Seiten in S6 werden zuerst mit festen Beispielwerten gebaut und hängen sich an den Kern, sobald das passende Paket fertig ist.
 

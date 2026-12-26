@@ -144,3 +144,13 @@ Reihenfolge: 13 und 17 zuerst, dabei jedes Mal sagen, ob es am System oder an de
     - **Zwei Ausreißer:** Kangchendzönga Felder 23089 und 23090 (8.097 und 8.115 m) mit 71 und 65 Grad mitten in einer Rampe von 45 Grad. An der Quote ändert das nichts, als Kartenfehler melden.
     - **Wirkung:** Fels oben auf 2 bringt Lhotse von 13 auf 22 % der Mitglieder, Kangchendzönga von 17 auf 22 %. Eis dazu auf 2 bringt 67 und 38 %. Der größte Hebel ist also, wie schwer dem Team Eis 3 in dieser Höhe fällt und ob dort feste Seile hängen. Das ist System. In echt hängen in beiden Rinnen Fixseile bis unter den Gipfel.
 
+## Punkt 20 (27.12.2026): Stimmt die Zeitschätzung des Leiters?
+
+Verdacht des Auftraggebers, nicht gemessen: Die Schätzung, wie schnell man wohin kommt, kann ein Grund für die Eichprobleme sein.
+
+So rechnet das Spiel heute: `SpielkernLeiten.Karte` nimmt zwei gewöhnliche Leute (Ausdauer 5, Fels und Eis mindestens so hoch wie die schwerste Stelle), `Expeditionskarte.Etappe` rechnet Stelle für Stelle mit `Technik.Ueblich` um 9 Uhr, `ExpeditionTag` streckt das nur noch nach der Ausdauer des Teams (`Tempo`). Danach richten sich Lagerplan, Aufbruch und Umkehrzeit.
+
+Messen: an Everest, Lhotse, Kangchendzönga, K2 und Nanga Parbat je Etappe und vor allem am Gipfeltag die geschätzte neben die wirklich gebrauchte Zeit stellen, für schwache, mittlere und starke Teams. Weicht es deutlich ab, die Schätzung berichtigen und neu messen. Weicht es nicht ab, so in den Bericht schreiben.
+
+Nicht Teil davon: die Tour auf Zeit (Coding-Plan v11, S7.4). Sie ist nicht freigegeben.
+
