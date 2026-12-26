@@ -1,0 +1,752 @@
+{
+ "stand": "WM6.1 bis WM6.5, Konzept v452. Was hier steht, liest nur Karriere/Ruhm. Der Wert einer Tour kommt aus tourwert.json",
+ "rueckgang": {
+  "_": "P86 und P88, am 1. Januar. Für Ansehen und Ruhm gleich",
+  "grundlage_ab": 300,
+  "grundlage": 0.5,
+  "mit_grundlage": 0.1,
+  "ohne_grundlage": 0.2,
+  "weg_unter": 10,
+  "weitere_mal": 0.95
+ },
+ "ruhm_stufen": {
+  "_": "P191. Was ab diesem Ruhm in der Welt passiert",
+  "ort": 100,
+  "land": 300,
+  "welt": 2000,
+  "legende": 5000
+ },
+ "vermarktung": {
+  "_": "P191",
+  "schlagzeile": 0.1,
+  "interviews": 0.2,
+  "vortraege": 0.3,
+  "ankommen": [
+   [
+    0.7,
+    0.35
+   ],
+   [
+    1,
+    0.5
+   ],
+   [
+    1.5,
+    0.75
+   ],
+   [
+    3,
+    1.5
+   ]
+  ],
+  "_ankommen": "Wie es ankommt aus geld_auftreiben.json (P143), daneben was es für den Ruhm zählt",
+  "zweites_buch": 0.5
+ },
+ "uebliche_tour": {
+  "_": "P212, gewürfelte Kletterer: Bergansehen der üblichen Touren und wie oft, ausgezählt aus uebliche_touren in startansehen_1963.json",
+  "berge": [
+   [
+    20,
+    0.55
+   ],
+   [
+    40,
+    0.32
+   ],
+   [
+    70,
+    0.13
+   ]
+  ]
+ },
+ "fern": {
+  "_": "ANNAHME, solange der Kern am Berg ferne Touren nicht selbst wertet: Eine Stufe Gefahr ab 7.000 m, zwei an einem Hauptgipfel ab 8.000 m, zwei wo bis 1962 mindestens zehn Leute starben (tote_bis_1962.json) und die Route ab schwer hat. Mit Haken zählt eine Stelle höchstens mit_haken_wert",
+  "gefahr_7000": 1,
+  "gefahr_8000": 2,
+  "gefahr_toter_berg": 2,
+  "schwer_ab": 5,
+  "mit_haken_wert": 6,
+  "drama_schwere": 4
+ },
+ "geschichte": {
+  "_": "ANNAHME: Schwere alte Routen sind bis 1962 nicht allein und nicht im Winter gemacht, wenn erfolge_bis_1962.json nichts anderes sagt",
+  "schwer_ab": 7,
+  "everest_laender": [
+   "NEW_ZEALANDER",
+   "NEPALESE",
+   "INDIAN",
+   "SWISS",
+   "CHINESE"
+  ],
+  "_everest_laender": "Von dort stand bis 1962 schon jemand oben (P191), Tsering Norbu zählt für Nepal und Indien",
+  "alte_jahre": [
+   1840,
+   1935
+  ]
+ },
+ "sammelziele": {
+  "_": "P127. je_berg vom Wert der eigenen besten Tour ohne Rekorde und Preise, höchstens hoechstens",
+  "je_berg": 0.1,
+  "hoechstens": 1.5,
+  "liste": [
+   5,
+   2,
+   1
+  ],
+  "stil": [
+   3,
+   1.5,
+   1
+  ],
+  "halbe_zeit": 2,
+  "schneller": 1.25,
+  "schneller_ab": 0.9,
+  "listen": [
+   {
+    "id": "achttausender",
+    "ziele": [
+     {
+      "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST"
+     },
+     {
+      "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MAKALU"
+     },
+     {
+      "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LHOTSE"
+     },
+     {
+      "ziel": "OBJ_HIMALAYA_MAHALANGUR_HIMAL_CHO_OYU"
+     },
+     {
+      "ziel": "OBJ_KARAKORAM_BALTORO_MUZTAGH_K2"
+     },
+     {
+      "ziel": "OBJ_KARAKORAM_BALTORO_MUZTAGH_BROAD_PEAK"
+     },
+     {
+      "ziel": "OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_II"
+     },
+     {
+      "ziel": "OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_I"
+     },
+     {
+      "ziel": "OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_I"
+     },
+     {
+      "ziel": "OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_I"
+     },
+     {
+      "ziel": "OBJ_HIMALAYA_OUTSIDE_NEPAL_WESTERN_HIMALAYA_NANGA_PARBAT"
+     },
+     {
+      "ziel": "OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA"
+     },
+     {
+      "ziel": "OBJ_HIMALAYA_MANASLU_HIMAL_MANASLU"
+     },
+     {
+      "ziel": "OBJ_HIMALAYA_JUGAL_HIMAL_SHISHAPANGMA"
+     }
+    ],
+    "preis": [
+     25000,
+     5000
+    ],
+    "preis_winter": 25000
+   },
+   {
+    "id": "viertausender",
+    "ziele": [
+     {
+      "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES"
+     },
+     {
+      "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC"
+     },
+     {
+      "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_VERTE"
+     },
+     {
+      "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_BLANCHE_DE_PEUTEREY"
+     },
+     {
+      "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_PILIER_D_ANGLE"
+     },
+     {
+      "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_DENT_DU_GEANT"
+     },
+     {
+      "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_PIC_LUIGI_AMEDEO"
+     },
+     {
+      "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLES_DU_DIABLE"
+     },
+     {
+      "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC_DU_TACUL"
+     },
+     {
+      "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_LES_DROITES"
+     },
+     {
+      "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_MAUDIT"
+     },
+     {
+      "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_BIONNASSAY"
+     },
+     {
+      "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BROUILLARD"
+     },
+     {
+      "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_ROCHEFORT"
+     },
+     {
+      "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_JARDIN"
+     },
+     {
+      "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_DOME_DE_ROCHEFORT"
+     },
+     {
+      "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_DOME_DU_GOUTER"
+     },
+     {
+      "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_GRANDE_ROCHEUSE"
+     },
+     {
+      "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC_DE_COURMAYEUR"
+     },
+     {
+      "ziel": "OBJ_ALPS_BERNESE_ALPS_JUNGFRAU"
+     },
+     {
+      "ziel": "OBJ_ALPS_BERNESE_ALPS_MONCH"
+     },
+     {
+      "ziel": "OBJ_ALPS_BERNESE_ALPS_ALETSCHHORN"
+     },
+     {
+      "ziel": "OBJ_ALPS_BERNESE_ALPS_FINSTERAARHORN"
+     },
+     {
+      "ziel": "OBJ_ALPS_BERNESE_ALPS_SCHRECKHORN"
+     },
+     {
+      "ziel": "OBJ_ALPS_BERNESE_ALPS_LAUTERAARHORN"
+     },
+     {
+      "ziel": "OBJ_ALPS_BERNESE_ALPS_GRUNHORN"
+     },
+     {
+      "ziel": "OBJ_ALPS_BERNESE_ALPS_GROSS_FIESCHERHORN"
+     },
+     {
+      "ziel": "OBJ_ALPS_BERNESE_ALPS_HINTERES_FIESCHERHORN"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MATTERHORN"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_WEISSHORN"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BREITHORN"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_CASTOR"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_POLLUX"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DENT_BLANCHE"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_GRAND_COMBIN"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DUFOURSPITZE_MONTE_ROSA"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LISKAMM"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_TASCHHORN"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DOM"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DENT_D_HERENS"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_WEISSMIES"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_SIGNALKUPPE_PUNTA_GNIFETTI"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_OBER_GABELHORN"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ZINALROTHORN"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ALPHUBEL"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BISHORN"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LAGGINHORN"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LENZSPITZE"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_STRAHLHORN"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_NADELHORN"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ALLALINHORN"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_RIMPFISCHHORN"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_NORDEND_MONTE_ROSA"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DURRENHORN_DIRRUHORN"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_HOHBERGHORN"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LUDWIGSHOHE"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_PARROTSPITZE"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_STECKNADELHORN"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_VINCENT_PYRAMID"
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ZUMSTEINSPITZE_MONTE_ROSA"
+     },
+     {
+      "ziel": "OBJ_ALPS_BERNINA_RANGE_PIZ_BERNINA"
+     },
+     {
+      "ziel": "OBJ_ALPS_ECRINS_MASSIF_BARRE_DES_ECRINS"
+     },
+     {
+      "ziel": "OBJ_ALPS_GRAIAN_ALPS_GRAN_PARADISO"
+     },
+     {
+      "ziel": "NEU|Mont Blanc|Grandes Jorasses, Pointe Whymper"
+     },
+     {
+      "ziel": "NEU|Mont Blanc|Grandes Jorasses, Pointe Croz"
+     },
+     {
+      "ziel": "NEU|Mont Blanc|Grandes Jorasses, Pointe Marguerite"
+     },
+     {
+      "ziel": "NEU|Mont Blanc|Grandes Jorasses, Pointe Elena"
+     },
+     {
+      "ziel": "NEU|Mont Blanc|Aiguilles du Diable, Pointe Carmen"
+     },
+     {
+      "ziel": "NEU|Mont Blanc|Aiguilles du Diable, Pointe Médiane"
+     },
+     {
+      "ziel": "NEU|Mont Blanc|Aiguilles du Diable, Pointe Chaubert"
+     },
+     {
+      "ziel": "NEU|Mont Blanc|Aiguilles du Diable, Corne du Diable"
+     },
+     {
+      "ziel": "NEU|Mont Blanc|Punta Baretti"
+     },
+     {
+      "ziel": "NEU|Walliser Alpen|Liskamm Westgipfel"
+     },
+     {
+      "ziel": "NEU|Walliser Alpen|Schwarzhorn (Corno Nero)"
+     },
+     {
+      "ziel": "NEU|Walliser Alpen|Combin de Valsorey"
+     },
+     {
+      "ziel": "NEU|Walliser Alpen|Combin de la Tsessette"
+     },
+     {
+      "ziel": "NEU|Walliser Alpen|Breithorn Mittelgipfel"
+     },
+     {
+      "ziel": "NEU|Walliser Alpen|Östliches Breithorn"
+     },
+     {
+      "ziel": "NEU|Walliser Alpen|Breithorn, Gendarm"
+     },
+     {
+      "ziel": "NEU|Walliser Alpen|Breithorn, Roccia Nera"
+     },
+     {
+      "ziel": "NEU|Walliser Alpen|Punta Giordani"
+     },
+     {
+      "ziel": "NEU|Écrins|Dôme de Neige des Écrins"
+     }
+    ],
+    "schon": 2
+   },
+   {
+    "id": "nordwaende_3",
+    "ziele": [
+     {
+      "ziel": "OBJ_ALPS_BERNESE_ALPS_EIGER",
+      "routen": [
+       "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE",
+       "ROUTE_EIGER_NORTH_FACE_HARLIN_DIRECT",
+       "ROUTE_EIGER_NORTH_FACE_JAPANESE_DIRETTISSIMA",
+       "ROUTE_EIGER_NORTH_FACE_GHILINI_PIOLA_DIRETTISSIMA",
+       "ROUTE_EIGER_NORTH_FACE_PACIENCIA",
+       "ROUTE_EIGER_NORTH_FACE_ODYSSEE",
+       "ROUTE_EIGER_NORTH_FACE_NORTH_PILLAR_POLISH_ROUTE",
+       "ROUTE_EIGER_NORTH_FACE_NORTH_PILLAR_MESSNER_ROUTE",
+       "ROUTE_EIGER_NORTH_FACE_DIRECT_NORTH_PILLAR",
+       "ROUTE_EIGER_NORTH_FACE_CZECH_PILLAR",
+       "ROUTE_EIGER_NORTH_FACE_CZECH_ROUTE_2",
+       "ROUTE_EIGER_NORTH_FACE_LES_PORTES_DU_CHAOS",
+       "ROUTE_EIGER_NORTH_FACE_DIRECT_WEST_RIDGE",
+       "ROUTE_EIGER_NORTH_FACE_NORTH_DIHEDRAL",
+       "ROUTE_EIGER_NORTH_FACE_KNEZ_ROUTE",
+       "ROUTE_EIGER_NORTH_FACE_OCHSNERBRUNNER_ROUTE",
+       "ROUTE_EIGER_NORTH_FACE_IDEAL_DIRETTISSIMA",
+       "ROUTE_EIGER_NORTH_FACE_SPIT_VERDONESQUE_EDENTE",
+       "ROUTE_EIGER_NORTH_FACE_HIEBELER_MEMORIAL_ROUTE",
+       "ROUTE_EIGER_NORTH_FACE_SLOVENIAN_ROUTE",
+       "ROUTE_EIGER_NORTH_FACE_EIGERSANCTION",
+       "ROUTE_EIGER_NORTH_FACE_GELBER_ENGEL",
+       "ROUTE_EIGER_NORTH_FACE_LOCHERSPIEL",
+       "ROUTE_EIGER_NORTH_FACE_METANOIA",
+       "ROUTE_EIGER_NORTH_FACE_LE_CHANT_DU_CYGNE",
+       "ROUTE_EIGER_NORTH_FACE_YETI",
+       "ROUTE_EIGER_NORTH_FACE_SYMPHONIE_DE_LIBERTE",
+       "ROUTE_EIGER_NORTH_FACE_LA_VIDA_ES_SILBAR",
+       "ROUTE_EIGER_NORTH_FACE_DEEP_BLUE_SEA",
+       "ROUTE_EIGER_NORTH_FACE_THE_YOUNG_SPIDER",
+       "ROUTE_EIGER_NORTH_FACE_GRIFF_INS_LICHT",
+       "ROUTE_EIGER_NORTH_FACE_RUSSIAN_DIRETTISSIMA",
+       "ROUTE_EIGER_NORTH_FACE_MAGIC_MUSHROOM"
+      ]
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MATTERHORN",
+      "routen": [
+       "ROUTE_MATTERHORN_NORTH_FACE_SCHMID_ROUTE",
+       "ROUTE_MATTERHORN_NORTH_FACE_BONATTI_DIRECT",
+       "ROUTE_MATTERHORN_NORTH_FACE_JAPANESE_ROUTE_1972",
+       "ROUTE_MATTERHORN_NORTH_FACE_CZECHOSLOVAKIAN_DIRECT_1972",
+       "ROUTE_MATTERHORN_NORTH_FACE_CZECHOSLOVAKIAN_ROUTE_1983",
+       "ROUTE_MATTERHORN_NORTH_FACE_FREEDOM_2001",
+       "ROUTE_MATTERHORN_NORTH_FACE_ANTHAMATTEN_ROUTE_2008",
+       "ROUTE_MATTERHORN_NORTH_FACE_SCHWEIZERNASE_2017"
+      ]
+     },
+     {
+      "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES",
+      "routen": [
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_CROZ_SPUR",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_WALKER_SPUR_CASSIN",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_THE_SHROUD",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_COLTON_MACINTYRE",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_BONATTI_VAUCHER",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_PETIT_MACINTYRE",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_DIRECTISSIME_POINTE_WALKER",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_COULOIR_DES_JAPONAIS",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_GOUSSEAULTDESMAISON",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_DIRECTE_DE_LAMITIE",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_ROLLING_STONES",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_NO_SIESTA",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_EXTREME_DREAM",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_MANITUA",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_HUGUES_DEN_HAUT",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_DIRECTE_A_LA_POINTE_WALKER",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_MONOMANIA",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_ALEXIS",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_ELDORADO",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_VOIE_DES_SLOVENES",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_A_LEI",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_COMBINAISON_POLONAISE",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_VOIE_DES_YOUGOSLAVES",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_LA_BELLE_HELENE",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_HEIDI",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_DIRECTE_A_LA_POINTE_MARGUERITE",
+       "ROUTE_GRANDES_JORASSES_POINTE_MARGUERITE_NORTH_FACE_COUZYDESMAISON"
+      ]
+     }
+    ],
+    "schon": 2
+   },
+   {
+    "id": "nordwaende_6",
+    "ziele": [
+     {
+      "ziel": "OBJ_ALPS_BERNESE_ALPS_EIGER",
+      "routen": [
+       "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE",
+       "ROUTE_EIGER_NORTH_FACE_HARLIN_DIRECT",
+       "ROUTE_EIGER_NORTH_FACE_JAPANESE_DIRETTISSIMA",
+       "ROUTE_EIGER_NORTH_FACE_GHILINI_PIOLA_DIRETTISSIMA",
+       "ROUTE_EIGER_NORTH_FACE_PACIENCIA",
+       "ROUTE_EIGER_NORTH_FACE_ODYSSEE",
+       "ROUTE_EIGER_NORTH_FACE_NORTH_PILLAR_POLISH_ROUTE",
+       "ROUTE_EIGER_NORTH_FACE_NORTH_PILLAR_MESSNER_ROUTE",
+       "ROUTE_EIGER_NORTH_FACE_DIRECT_NORTH_PILLAR",
+       "ROUTE_EIGER_NORTH_FACE_CZECH_PILLAR",
+       "ROUTE_EIGER_NORTH_FACE_CZECH_ROUTE_2",
+       "ROUTE_EIGER_NORTH_FACE_LES_PORTES_DU_CHAOS",
+       "ROUTE_EIGER_NORTH_FACE_DIRECT_WEST_RIDGE",
+       "ROUTE_EIGER_NORTH_FACE_NORTH_DIHEDRAL",
+       "ROUTE_EIGER_NORTH_FACE_KNEZ_ROUTE",
+       "ROUTE_EIGER_NORTH_FACE_OCHSNERBRUNNER_ROUTE",
+       "ROUTE_EIGER_NORTH_FACE_IDEAL_DIRETTISSIMA",
+       "ROUTE_EIGER_NORTH_FACE_SPIT_VERDONESQUE_EDENTE",
+       "ROUTE_EIGER_NORTH_FACE_HIEBELER_MEMORIAL_ROUTE",
+       "ROUTE_EIGER_NORTH_FACE_SLOVENIAN_ROUTE",
+       "ROUTE_EIGER_NORTH_FACE_EIGERSANCTION",
+       "ROUTE_EIGER_NORTH_FACE_GELBER_ENGEL",
+       "ROUTE_EIGER_NORTH_FACE_LOCHERSPIEL",
+       "ROUTE_EIGER_NORTH_FACE_METANOIA",
+       "ROUTE_EIGER_NORTH_FACE_LE_CHANT_DU_CYGNE",
+       "ROUTE_EIGER_NORTH_FACE_YETI",
+       "ROUTE_EIGER_NORTH_FACE_SYMPHONIE_DE_LIBERTE",
+       "ROUTE_EIGER_NORTH_FACE_LA_VIDA_ES_SILBAR",
+       "ROUTE_EIGER_NORTH_FACE_DEEP_BLUE_SEA",
+       "ROUTE_EIGER_NORTH_FACE_THE_YOUNG_SPIDER",
+       "ROUTE_EIGER_NORTH_FACE_GRIFF_INS_LICHT",
+       "ROUTE_EIGER_NORTH_FACE_RUSSIAN_DIRETTISSIMA",
+       "ROUTE_EIGER_NORTH_FACE_MAGIC_MUSHROOM"
+      ]
+     },
+     {
+      "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MATTERHORN",
+      "routen": [
+       "ROUTE_MATTERHORN_NORTH_FACE_SCHMID_ROUTE",
+       "ROUTE_MATTERHORN_NORTH_FACE_BONATTI_DIRECT",
+       "ROUTE_MATTERHORN_NORTH_FACE_JAPANESE_ROUTE_1972",
+       "ROUTE_MATTERHORN_NORTH_FACE_CZECHOSLOVAKIAN_DIRECT_1972",
+       "ROUTE_MATTERHORN_NORTH_FACE_CZECHOSLOVAKIAN_ROUTE_1983",
+       "ROUTE_MATTERHORN_NORTH_FACE_FREEDOM_2001",
+       "ROUTE_MATTERHORN_NORTH_FACE_ANTHAMATTEN_ROUTE_2008",
+       "ROUTE_MATTERHORN_NORTH_FACE_SCHWEIZERNASE_2017"
+      ]
+     },
+     {
+      "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES",
+      "routen": [
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_CROZ_SPUR",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_WALKER_SPUR_CASSIN",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_THE_SHROUD",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_COLTON_MACINTYRE",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_BONATTI_VAUCHER",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_PETIT_MACINTYRE",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_DIRECTISSIME_POINTE_WALKER",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_COULOIR_DES_JAPONAIS",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_GOUSSEAULTDESMAISON",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_DIRECTE_DE_LAMITIE",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_ROLLING_STONES",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_NO_SIESTA",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_EXTREME_DREAM",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_MANITUA",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_HUGUES_DEN_HAUT",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_DIRECTE_A_LA_POINTE_WALKER",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_MONOMANIA",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_ALEXIS",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_ELDORADO",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_VOIE_DES_SLOVENES",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_A_LEI",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_COMBINAISON_POLONAISE",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_VOIE_DES_YOUGOSLAVES",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_LA_BELLE_HELENE",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_HEIDI",
+       "ROUTE_GRANDES_JORASSES_NORTH_FACE_DIRECTE_A_LA_POINTE_MARGUERITE",
+       "ROUTE_GRANDES_JORASSES_POINTE_MARGUERITE_NORTH_FACE_COUZYDESMAISON"
+      ]
+     },
+     {
+      "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_DRU",
+      "routen": [
+       "ROUTE_AIGUILLE_DU_DRU_NORTH_FACE_ALLAIN_LEININGER",
+       "ROUTE_AIGUILLE_DU_DRU_NORTH_FACE_VOIE_DES_GUIDES",
+       "ROUTE_AIGUILLE_DU_DRU_NORTH_FACE_TUCCINARDISCHMUTZ",
+       "ROUTE_AIGUILLE_DU_DRU_NORTH_FACE_CECCHINELSTOLZENBERG",
+       "ROUTE_AIGUILLE_DU_DRU_NORTH_FACE_CEST_ARRIVE_DEMAIN",
+       "ROUTE_AIGUILLE_DU_DRU_NORTH_FACE_DIRECTISSIME_JEAN_CLAUDE_BERTRAND",
+       "ROUTE_AIGUILLE_DU_DRU_NORTH_FACE_FREEDOM"
+      ]
+     },
+     {
+      "ziel": "OBJ_ALPS_BREGAGLIA_RANGE_PIZ_BADILE",
+      "routen": [
+       "ROUTE_PIZ_BADILE_NORTHEAST_FACE_CASSIN_ROUTE",
+       "ROUTE_PIZ_BADILE_NORTH_FACE_PANORAMICA",
+       "ROUTE_PIZ_BADILE_NORTH_FACE_ESTASI",
+       "ROUTE_PIZ_BADILE_NORTH_FACE_DIRETTA_DEL_POPOLO",
+       "ROUTE_PIZ_BADILE_NORTH_FACE_VIA_BELICAKOLLER",
+       "ROUTE_PIZ_BADILE_NORTH_FACE_ENGLISH_ROUTE",
+       "ROUTE_PIZ_BADILE_NORTH_FACE_VIA_NARDELLA",
+       "ROUTE_PIZ_BADILE_NORTH_FACE_MEMENTO_MORI",
+       "ROUTE_PIZ_BADILE_NORTH_FACE_FAVOLA_RIBELLE",
+       "ROUTE_PIZ_BADILE_NORTH_FACE_MOSCACIECA",
+       "ROUTE_PIZ_BADILE_NORTH_FACE_LA_STORIA_LUNGA",
+       "ROUTE_PIZ_BADILE_NORTH_FACE_ANOTHER_DAY_IN_PARADISE",
+       "ROUTE_PIZ_BADILE_NORTH_FACE_PETER_PAN",
+       "ROUTE_PIZ_BADILE_NORTH_FACE_DIXAN",
+       "ROUTE_PIZ_BADILE_NORTH_FACE_TUMITURBI"
+      ]
+     },
+     {
+      "ziel": "OBJ_ALPS_DOLOMITES_TRE_CIME_DI_LAVAREDO",
+      "routen": [
+       "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_NORTH_FACE_COMICI_DIMAI",
+       "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_HASSE_BRANDLER",
+       "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_NORTH_FACE_CAMILLOTTO_PELLISSIER",
+       "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_NORTH_FACE_VIA_DEGLI_SPAGNOLI"
+      ]
+     }
+    ],
+    "schon": 2
+   },
+   {
+    "id": "seven_summits",
+    "ziele": [
+     {
+      "ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST"
+     },
+     {
+      "ziel": "OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI"
+     },
+     {
+      "ziel": "OBJ_CAUCASUS_GREATER_CAUCASUS_MOUNT_ELBRUS"
+     },
+     {
+      "ziel": "OBJ_ANDES_PRINCIPAL_CORDILLERA_ACONCAGUA"
+     },
+     {
+      "ziel": "OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_VINSON_MASSIF"
+     },
+     {
+      "ziel": "OBJ_EAST_AFRICA_KILIMANJARO_MASSIF_KILIMANJARO"
+     },
+     {
+      "ziel": "OBJ_EAST_ASIA_OCEANIA_NEW_GUINEA_HIGHLANDS_PUNCAK_JAYA"
+     }
+    ]
+   },
+   {
+    "id": "schneeleopard",
+    "ziele": [
+     {
+      "ziel": "OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_KHAN_TENGRI"
+     },
+     {
+      "ziel": "OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_JENGISH_CHOKUSU"
+     },
+     {
+      "ziel": "OBJ_PAMIR_ACADEMY_OF_SCIENCES_RANGE_ISMOIL_SOMONI_PEAK"
+     },
+     {
+      "ziel": "OBJ_PAMIR_ACADEMY_OF_SCIENCES_RANGE_PEAK_OZODI"
+     },
+     {
+      "ziel": "OBJ_PAMIR_TRANS_ALAY_RANGE_LENIN_PEAK"
+     }
+    ]
+   }
+  ],
+  "_schon": "So oft gab es die Liste vor 1963 schon. ANNAHME: Zu den Seven Summits gehört die Puncak Jaya"
+ },
+ "news": {
+  "_": "P194. Hürden für eigene Region, eigenes Land, Rest der Welt. gross: So viele stehen oben als Meldung (ANNAHME), der Rest als Schlagzeile",
+  "tour": [
+   25,
+   100,
+   500
+  ],
+  "person": [
+   100,
+   300,
+   3000
+  ],
+  "gross": 5,
+  "spaeter_bis": 1989,
+  "schnelle_gebirge": [
+   "OBJ_ALPS",
+   "NEU|Mont Blanc",
+   "NEU|Walliser Alpen",
+   "OBJ_NORTH_AMERICA",
+   "OBJ_EUROPE"
+  ],
+  "_schnelle_gebirge": "Alpen, Nordamerika und Japan, dort nach dem Land. ANNAHME: Die übrigen Berge in Europa auch"
+ },
+ "post": {
+  "_": "P194. eng_ab und bekannt_ab sind Sympathie. ANNAHME: alle Tage und Chancen",
+  "eng_ab": 68,
+  "bekannt_ab": 58,
+  "eng_tage": [
+   0,
+   2
+  ],
+  "bekannt_tage": [
+   14,
+   60
+  ],
+  "fern_tage": [
+   60,
+   180
+  ],
+  "nie": 0.5,
+  "telegramm_bis": 1979,
+  "email_ab": 1996,
+  "hoechstens": 300,
+  "gruss_ab_wert": 100,
+  "geruecht_bekannt": 0.9,
+  "geruecht_fremd": 0.35,
+  "abschied": [
+   3,
+   5
+  ],
+  "_abschied": "Vertrauen und Sympathie bei den Freunden des Toten, wenn man zur Beerdigung geht"
+ },
+ "karriereende": {
+  "_": "ANNAHME, Zahlen zu ruhiger_werden.json, die im Konzept fehlen: In Halbrente reicht der Körper nicht mehr, wenn Ausdauer und Kraft unter koerper_ab liegen. Ein Rivale ist jemand unter dieser Sympathie. Expeditionen leiten in Halbrente ab Führung leiten_ab",
+  "koerper_ab": 2,
+  "rivale_unter": 35,
+  "leiten_ab": 5
+ },
+ "ehrungen": {
+  "_": "P212 und P292, am 1. Januar",
+  "hall_of_fame_ab": 2000,
+  "preis_ab": 1000,
+  "alter": 45,
+  "verfassung": {
+   "hall_of_fame": 10,
+   "preis": 5
+  },
+  "ruhm_anteil": 0.1,
+  "gehoer": {
+   "hall_of_fame": 3000,
+   "preis": 1000
+  },
+  "kind_bis_alter": 25,
+  "schon_drin_seit": 1962
+ }
+}
