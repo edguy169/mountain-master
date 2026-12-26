@@ -117,3 +117,14 @@ Die Fragen aus dem Nachtrag zu FIX-9 gelten wie vorgeschlagen, bei der Umkehrzei
 10. Danach alle Berge neu, dann die Welt 1963 bis 1973 und die Gegenprobe.
 11. **Umkehrzeit in Wänden, in denen man schläft.** Zwei Stunden unter dem Rand kehren an The Nose manche um zehn Uhr morgens um. Sie gilt dort nicht mehr, wenn die Gruppe Schlafzeug und Essen für die Nacht dabeihat und das Wetter hält. Fehlt eines davon, gilt sie wie bisher. Ziel The Nose weiter 50 bis 65 % oben, höchstens 0,15 Tote.
 12. **Die vier Vergleiche mit den alten Rechenvorlagen** (Entscheiden, Körper, Lagerplan, Leiten) an die geeichten Regeln anpassen, ganz zum Schluss.
+
+**Zwischenmessung des Betreuers (26.12.2026, 22:40 Uhr, je 60 Expeditionen, nur grob).** Vor dem Abgeben klären:
+
+13. **Nanga Parbat 0 % oben,** auch mit der berichtigten Karte. Mitglieder sterben zu 56 % im Eis, umgekehrt wird fast immer wegen der Zeit. Eine Expedition Tag für Tag verfolgen und die Stelle nennen, an der es hängt. Dasselbe am Kangchendzönga (4 %, 68 % im Eis) und Lhotse (7 %).
+14. **Annapurna 48 % oben,** Ziel 10 bis 25 %. Die Toten (3,2) und ihre Ursache (84 % Lawine) passen jetzt. Es kommen aber zu viele hinauf. Nicht über noch mehr Tote lösen, sondern darüber, dass Teams nach Lawinen und bei viel Schnee abbrechen.
+15. **Verdursten** kommt am Manaslu (14 %), Kangchendzönga (11 %) und Dhaulagiri (10 % der Toten) vor. In echt ist das an diesen Bergen keine eigene Todesursache, dort schmilzt man Schnee. Ursache suchen wie am Mount Moran.
+16. **Everest:** 17 % der Mitglieder oben (Ziel 18 bis 30) und 1,1 Tote (Ziel 1,5 bis 3). Die Ursachen passen (Absturz vor Kälte und Eis). Nicht auf Kosten der Ursachen nachdrehen.
+
+17. **Broad Peak und Gasherbrum II zu tödlich** (6,7 und 4,6 Tote von 100 Mitgliedern, 31 und 16 % oben). Am Broad Peak sterben zwei Drittel durch Absturz, meist beim Abstieg, am Gasherbrum II zwei Drittel im Eis. Beide gelten als die leichteren Achttausender, sie dürfen nicht tödlicher sein als K2 (2,3). Cho Oyu (1,7) ebenso noch zu tödlich, Ziel höchstens 1.
+
+Reihenfolge: 13 und 17 zuerst, dabei jedes Mal sagen, ob es am System oder an der Karte liegt. Dieselbe Ursache an mehreren Bergen einmal im System beheben, nicht je Berg.
