@@ -76,7 +76,25 @@ public sealed partial class Spielkern
             double lang = ohne.Stunden + ohne.StundenHinunter, kurz = mit.Stunden + mit.StundenHinunter;
             if (kurz <= SeileSparen * lang || kurz <= lang && mit.Chance <= SeileSicherer * ohne.Chance) plan = plan with { Gipfelseile = true };
         }
+        // Wer schnell gehen kann und will, plant sein oberstes Lager ein Stück tiefer und geht den letzten Tag in einem Zug (Punkt 21). Vorsichtige tun das nie
+        if (!flaschen && hochtraeger.Count == 0 && leute.Count <= Expeditionsplaner.KleinBis && plan.Lager.Count >= 2 && leute.All(l => !l.Spieler) && !chef.Wesen.Hat(Wesen.Vorsichtig)) plan = MitSchnellemZug(plan) ?? plan;
         karte.Setze(plan.Lager.Select(l => karte.Stellen[l.Platz]).ToArray()); return new(plan, karte, linie);
+        Expeditionsplan? MitSchnellemZug(Expeditionsplan voll)
+        {
+            var am = DateOnly.FromDateTime(gut); karte.Setze(voll.Lager.Select(l => karte.Stellen[l.Platz]).ToArray()); var ueblich = karte.Etappe(voll.Lager.Count, am, false); double deckel = g.Z[karte.Feld(voll.Lager.Count - 1)];
+            if (!Reicht(voll.Lager.SkipLast(1).ToArray())) return null;
+            var vorher = sicher; sicher = f => vorher(f) && g.Z[f] <= deckel; var neu = Suche(null); sicher = vorher;
+            return neu is not null && neu.Lager.Count > 0 && neu.Lager.Count < voll.Lager.Count && Reicht(neu.Lager) ? neu with { Gipfelseile = false } : null;
+            // Vom letzten Lager dieses Plans zum Gipfel und zurück: Die Kraft muss reichen. Wer nicht waghalsig ist, verlangt dazu, dass es nicht gefährlicher ist als der übliche letzte Tag
+            bool Reicht(IReadOnlyList<Geplant> lager)
+            {
+                karte.Setze(lager.Select(l => karte.Stellen[l.Platz]).ToArray());
+                // Am Gipfeltag sind sie angepasst und ausgeschlafen, so rechnet er auch
+                var war = leute.Select(l => (l.Koerper.Anpassung, l.Koerper.Energie)).ToArray(); foreach (var l in leute) (l.Koerper.Anpassung, l.Koerper.Energie) = (Koerperregeln.AngepasstBis, l.Koerper.Obergrenze);
+                var z = karte.Schnellzug(lager.Count, leute, am, 2, false); bool ja = z is { } x && leute.Select((l, i) => x.Zug.Kraft[i] <= l.Koerper.Obergrenze - Basislagerregeln.BleibtUebrig).All(b => b) && (chef.Wesen.Hat(Wesen.Waghalsig) || x.Blick.Chance <= ueblich.Chance);
+                for (int i = 0; i < war.Length; i++) (leute[i].Koerper.Anpassung, leute[i].Koerper.Energie) = war[i]; return ja;
+            }
+        }
         Expeditionsplan? Suche(double? gipfeltag) { double ruhigVorher = ruhig; Expeditionsplan? plan = null, nie = null; foreach (bool kraft in new[] { true, false }) { foreach (double notfalls in Lagerplaner.NotfallsGefahr.Prepend(ruhig)) { ruhig = notfalls; foreach (bool seile in gipfeltag is null ? new[] { false, true } : new[] { false }) { foreach (double langsam in leute.Select(l => (double)l.Wer[Faehigkeit.Ausdauer]).Distinct().Order()) if ((plan = Expeditionsplaner.Plane(chef.Jetzt(wann), team, karte.Profil(langsam, beginn, flaschen, sicher, grau, leute.Where(l => !hochtraeger.Contains(l.Nummer)).Min(l => (double)l.Wer[Faehigkeit.Ausdauer]), Traegt, kraft ? Gipfelkraft : null, kraft ? Angriff : null, seile) with { GipfeltagHoechstens = gipfeltag }, beginn.Year, flaschen, zufall: zufall, reserve: reserve, zahl: zahl, mehrRunden: mehrRunden, nurDieExpedition: nurDieExpedition)) is not null) break; if (plan is not null && plan.Aufbau.Mitte >= Aufbauplaner.Nie) { nie ??= plan with { Gipfelseile = seile }; plan = null; } if (plan is not null) { plan = plan with { Gipfelseile = seile }; break; } } if (plan is not null) break; } if (plan is not null) break; } if (plan is null) ruhig = ruhigVorher; return plan ?? nie; }
     }
 

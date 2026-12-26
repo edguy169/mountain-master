@@ -149,8 +149,10 @@ public readonly record struct Etappenblick(double Stunden, double StundenHinunte
     /// <summary>Was einem gewöhnlichen, ausgeruhten Kletterer allein hinauf und allein hinunter droht, null, wenn der Berg es nicht trennt.</summary>
     public Wegblick? Hin { get; init; } public Wegblick? Her { get; init; }
     /// <summary>Stunden hinauf für einen mit diesem Tempo. Gute Ausdauer macht nur das Gehen schneller, wie lange er klettert, hängt an seinem Können (EICHEN-D, Punkt 20).</summary>
-    public double Auf(double tempo) => Stunden * Dehnt(tempo, Klettert);
-    public double Ab(double tempo) => StundenHinunter * Dehnt(tempo, KlettertAb);
+    public double Auf(double tempo) => Schnell ? Stunden : Stunden * Dehnt(tempo, Klettert);
+    public double Ab(double tempo) => Schnell ? StundenHinunter : StundenHinunter * Dehnt(tempo, KlettertAb);
+    /// <summary>Ein langer Zug mit leichtem Gepäck in schneller Gangart (Punkt 21). Die Zeiten gelten schon für genau diese Leute.</summary>
+    public bool Schnell { get; init; }
     private static double Dehnt(double tempo, double klettert) => tempo * (1 - Math.Clamp(klettert, 0, 1)) + Math.Max(1, tempo) * Math.Clamp(klettert, 0, 1);
     /// <summary>Anteil der Zeit an Kletterstellen, hinauf und hinunter.</summary>
     public double Klettert { get; init; }
@@ -187,6 +189,8 @@ public interface IExpeditionsberg
     IReadOnlyList<Phase> Vorhersage(DateOnly heute, int tage, double risikoeinschaetzung);
     /// <param name="von">Lager, in dem es losgeht, 0 ist das Basislager. Vom letzten geht es zum Gipfel.</param>
     Etappenblick Etappe(int von, DateOnly tag, bool flasche);
+    /// <summary>Von diesem Lager zum Gipfel und zurück in einem schnellen Zug, mit genau diesen Leuten (Punkt 21). null, wenn es so nicht geht.</summary>
+    Etappenblick? Schnell(int von, IReadOnlyList<Mitglied> leute, DateOnly tag, double los, bool flasche) => null;
     /// <summary>Stürmt es am Gipfel, obwohl der Himmel klar ist? Dann bleibt die Gipfelgruppe im Zelt.</summary>
     bool ObenSturm(DateOnly tag) => false;
     /// <summary>Stürmt es zu dieser Stunde am Gipfel? Das Wetter kann umschlagen, während sie unterwegs sind.</summary>

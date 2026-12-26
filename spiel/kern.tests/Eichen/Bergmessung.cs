@@ -314,6 +314,30 @@ public static class Bergmessung
         }
         Nachsehen = null; Environment.SetEnvironmentVariable("SPURK", null);
     }
+    /// <summary>Punkt 21: Der schnelle Zug ab einem Lager zum Gipfel und zurück, mit zwei ausgeruhten, angepassten Leuten ohne Flasche, neben dem üblichen Weg. "ab" ist die Höhe des Lagers, 0 heißt vom Anfang der Route.</summary>
+    public static void Schnellmessung(string name, double ab, int jahr, int leute, TextWriter aus)
+    {
+        using var haupt = Haupt(); var b = Messberge.Alle(name).First(); if (jahr > 0) b = b with { Jahr = jahr }; var k = Vergleich.FuerBlatt(haupt, Blattregal.Von(haupt).Hole(b.Karte), b.Jahr, 9000);
+        b = b with { Expedition = new[] { (leute, 0) } };
+        foreach (int stufe in new[] { 4, 5, 6, 7, 8, 9, 10 })
+        {
+            Environment.SetEnvironmentVariable("SPURK", $"{stufe}");
+            Nachsehen = (kk, e, beginn) =>
+            {
+                var karte = (Expeditionskarte)e.Berg; var t = e.Leute.ToList(); var wer = t.Select(x => x.M).ToArray(); var tag = beginn.AddDays(30);
+                foreach (var x in t) { for (int f = 0; f < 10; f++) x.M.Wer[(Faehigkeit)f] = stufe; typeof(Koerper).GetProperty("Anpassung")!.SetValue(x.M.Koerper, kk.Koerperregeln.AngepasstBis); typeof(Koerper).GetProperty("Energie")!.SetValue(x.M.Koerper, x.M.Koerper.Obergrenze); x.M.Koerper.Flasche = false; }
+                int ziel = 0; for (int i = 1; i < karte.Hinauf.Stellen.Count; i++) if (ab > 0 && Math.Abs(karte.Hoehe(karte.Hinauf.Stellen[i].FeldVon) - ab) < Math.Abs(karte.Hoehe(karte.Hinauf.Stellen[ziel].FeldVon) - ab)) ziel = i;
+                karte.Setze(ziel > 0 ? new[] { ziel } : Array.Empty<int>()); double tempo = wer.Max(m => 400 / (150 + 50.0 * Math.Max(1, m.Koerper.Koennen(Faehigkeit.Ausdauer))));
+                var sonst = karte.Etappe(99, tag, false); var zug = karte.Schnellzug(99, wer, tag, 2, false);
+                if (zug is not { } z) { aus.WriteLine($"SCHNELL {name,-10} K{stufe,-2} ab {karte.Hoehe(karte.Hinauf.Stellen[ziel].FeldVon):0} m {b.Jahr} zu {leute}: kommt so nicht durch | üblich {sonst.Auf(tempo):0.0} h hinauf, {sonst.Ab(tempo):0.0} h zurück"); return; }
+                double braucht = z.Zug.Kraft.Max(), voll = wer.Min(m => m.Koerper.Obergrenze); bool traut = typeof(Expedition).GetMethod("SchnellerZug", (System.Reflection.BindingFlags)(-1))!.Invoke(e, new object[] { t, sonst, false }) is not null;
+                var frei = z.Zug.Hin.Where(a => a.Stelle.Klettern).ToArray(); string seil = frei.Length == 0 ? "nur Gehen" : $"ohne Seil {100 * frei.Count(a => a.Seil == Seilart.OhneSeil) / frei.Length} %, gleichzeitig {100 * frei.Count(a => a.Seil == Seilart.Gleichzeitig) / frei.Length} %";
+                aus.WriteLine($"SCHNELL {name,-10} K{stufe,-2} ab {karte.Hoehe(karte.Hinauf.Stellen[ziel].FeldVon):0} m {b.Jahr} zu {leute}: {z.Blick.Stunden,5:0.0} h hinauf, {z.Blick.StundenHinunter,5:0.0} h zurück, Kraft {braucht,4:0} von {voll:0}, Unfall {100 * z.Blick.Chance,4:0.0} %, {seil}, {(traut ? "sie tun es" : "sie lassen es")} | üblich {sonst.Auf(tempo),5:0.0} h hinauf, {sonst.Ab(tempo),5:0.0} h zurück, Unfall {100 * sonst.Chance,4:0.0} %");
+            };
+            Expedition(haupt, k, b, b.Route, 1, false, null);
+        }
+        Nachsehen = null; Environment.SetEnvironmentVariable("SPURK", null);
+    }
     public static void Zeiten(string name, TextWriter aus)
     {
         using var haupt = Haupt(); var b = Messberge.Alle(name).First(); var k = Vergleich.FuerBlatt(haupt, Blattregal.Von(haupt).Hole(b.Karte), b.Jahr, 9000); var g = k.Gelaende!; var w = new Zufall($"berge|{b.Name}|0"); var tag = new DateOnly(b.Jahr, b.Monate.Von, 15); var V = k.Vorausschau;

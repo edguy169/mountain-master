@@ -64,21 +64,50 @@ public sealed class Expeditionskarte : IExpeditionsberg
         // ANNAHME: Zwischen den Lagern liegen an den Kletterstellen Fixseile (P98), dort zählt der eigene Sturz nur zu einem Teil: Beim Umhängen und beim Abseilen stürzen Leute auch am Fixseil. Wo keine hängen, zählt er ganz
         // Hinauf und hinunter zählt getrennt, denn wer nur hinaufzieht, ist auch nur einmal darunter (EICHEN-C)
         // Mit Flaschen geht es auch hinunter mit Luft, dafür werden angebrochene Flaschen aufgehoben (Konzept, EICHEN-D)
-        var r = _v.U.Rechnung.R; Wegblick Richtung((double Std, Bedrohung? Droht)[] weg, bool ab)
-        {
-            var oft = new double[6]; double hangSumme = 0, hangMeter = 0, schlimm = 0, toedlich = 0, su = 0, gew = 0, ab0 = 0; var (dd, hh) = Vorausschau.Zeit(wann); var w0 = (flasche ? _mitLuft : _wer)[0].Koerper; bool eisig = _g.Fels[Hinauf.Stellen[schwerste].FeldVon] == 0;
-            for (int i = 0; i < n; i++)
-            {
-                if (weg[i].Droht is not { } d) continue; var st = Hinauf.Stellen[Lager[von] + i]; var w1 = (flasche ? _mitLuft : _wer)[0].Geher; double sturz = frei || !st.Klettern ? d.Sturz : d.Sturz * FixseilSturz, m = _v.U.Rechnung.Summe(w1, ab ? Zurueck(Lager[von] + i) : st, dd, hh, ab, true).Summe, gross = d.Schlimm <= 0 ? 0 : Math.Min(1, d.Tot / d.Schlimm);
-                double hang = Hang(st, frei); if (hang > 0) { hangSumme += hang * m; hangMeter += hang; } var teile = new[] { sturz, d.Stein, d.Serac, d.Lawine, d.Spalte, d.Blitz }; double hier = 1; for (int k = 0; k < 6; k++) { oft[k] += teile[k]; ursache[k] += teile[k]; hier *= 1 - teile[k]; }
-                hier = 1 - hier; heil *= 1 - hier; summe += hier; schlimm += hier; double t = hier * gross; toedlich += t; tot += t; double gw = Math.Max(1e-7, sturz); su += gw * m; ab0 += gw * w1.Koerper.Stellenabzug(_g.Z[st.FeldVon]); gew += gw;
-            }
-            double mitte = gew <= 0 ? 2 : su / gew; return new(oft, schlimm <= 0 ? .5 : Math.Clamp(toedlich / schlimm, 0, 1), mitte, gew <= 0 ? 0 : ab0 / gew, eisig ? Koennen.Eis : Koennen.Fels) { Sturz = fehlt => r.Sturz(Math.Min(mitte, 2) - fehlt) / r.Sturz(Math.Min(mitte, 2)), Rutscht = hangMeter <= 0 || RutschtMal <= 0 ? null : fehlt => RutschtMal * r.Sturz(hangSumme / hangMeter - fehlt) * hangMeter / 100, HangAbzug = w0.Stellenabzug(_g.Z[Hinauf.Stellen[Lager[von]].FeldVon]) };
-        }
-        var hinauf = Richtung(hin, false); var hinab = Richtung(her, true);
+        var bilanz = new Bilanz(ursache); bool eisig = _g.Fels[Hinauf.Stellen[schwerste].FeldVon] == 0; int skill = eisig ? Koennen.Eis : Koennen.Fels; int ab0 = Lager[von];
+        var hinauf = Richtung(Array.ConvertAll(hin, x => x.Droht), ab0, false, frei, wer[0], eisig, skill, 1, wann, bilanz); var hinab = Richtung(Array.ConvertAll(her, x => x.Droht), ab0, true, frei, wer[0], eisig, skill, 1, wann, bilanz); heil = bilanz.Heil; summe = bilanz.Summe; tot = bilanz.Tot;
         int u = 0; for (int k = 1; k < 6; k++) if (ursache[k] > ursache[u]) u = k; int f = Hinauf.Stellen.Count == 0 ? 0 : Hinauf.Stellen[schwerste].FeldVon;
         return _heute[(von, flasche)] = new(Math.Max(.1, auf), Math.Max(.05, ab), 1 - heil, summe <= 0 ? .5 : Math.Clamp(tot / summe, 0, 1), wert, _g.Fels[f] == 0, (Unfallursache)u, auf <= 0 ? 0 : steil / auf, gefroren, ursache) { Hin = hinauf, Her = hinab, Klettert = auf <= 0 ? 0 : klettert / auf, KlettertAb = ab <= 0 ? 0 : klettertAb / ab, Seile = !frei, Haken = haken, Pendel = pendel };
     }
+    private sealed class Bilanz(double[] ursache) { public readonly double[] Ursache = ursache; public double Heil = 1, Summe, Tot; }
+    /// <summary>Was auf dem Weg in eine Richtung droht, Stelle für Stelle aus den Aussichten zusammengezählt.</summary>
+    /// <param name="droht">Je Stelle ab <paramref name="erste"/>, immer von unten nach oben gezählt.</param>
+    /// <param name="wer">Wessen Können und Zustand in den Aussichten steckt.</param>
+    /// <param name="rutschtMal">Wer eilt, rutscht öfter aus.</param>
+    private Wegblick Richtung(IReadOnlyList<Bedrohung?> droht, int erste, bool ab, bool frei, Mitglied wer, bool eisig, int koennen, double rutschtMal, DateTime wann, Bilanz bilanz)
+    {
+        var r = _v.U.Rechnung.R; var oft = new double[6]; double hangSumme = 0, hangMeter = 0, schlimm = 0, toedlich = 0, su = 0, gew = 0, abzug = 0; var (dd, hh) = Vorausschau.Zeit(wann); var w0 = wer.Koerper; var w1 = wer.Geher;
+        for (int i = 0; i < droht.Count; i++)
+        {
+            if (droht[i] is not { } d) continue; var st = Hinauf.Stellen[erste + i];
+            double sturz = frei || !st.Klettern ? d.Sturz : d.Sturz * FixseilSturz, m = _v.U.Rechnung.Summe(w1, ab ? Zurueck(erste + i) : st, dd, hh, ab, true).Summe, gross = d.Schlimm <= 0 ? 0 : Math.Min(1, d.Tot / d.Schlimm);
+            double hang = Hang(st, frei); if (hang > 0) { hangSumme += hang * m; hangMeter += hang; } var teile = new[] { sturz, d.Stein, d.Serac, d.Lawine, d.Spalte, d.Blitz }; double hier = 1; for (int k = 0; k < 6; k++) { oft[k] += teile[k]; bilanz.Ursache[k] += teile[k]; hier *= 1 - teile[k]; }
+            hier = 1 - hier; bilanz.Heil *= 1 - hier; bilanz.Summe += hier; schlimm += hier; double t = hier * gross; toedlich += t; bilanz.Tot += t; double gw = Math.Max(1e-7, sturz); su += gw * m; abzug += gw * w1.Koerper.Stellenabzug(_g.Z[st.FeldVon]); gew += gw;
+        }
+        double mitte = gew <= 0 ? 2 : su / gew, mal = RutschtMal * rutschtMal; return new(oft, schlimm <= 0 ? .5 : Math.Clamp(toedlich / schlimm, 0, 1), mitte, gew <= 0 ? 0 : abzug / gew, koennen) { Sturz = fehlt => r.Sturz(Math.Min(mitte, 2) - fehlt) / r.Sturz(Math.Min(mitte, 2)), Rutscht = hangMeter <= 0 || mal <= 0 ? null : fehlt => mal * r.Sturz(hangSumme / hangMeter - fehlt) * hangMeter / 100, HangAbzug = w0.Stellenabzug(_g.Z[Hinauf.Stellen[erste].FeldVon]) };
+    }
+
+    /// <summary>Der lange Zug von einem Lager zum Gipfel und zurück, schnell und mit den echten Leuten (EICHEN-D, Punkt 21). null, wenn sie so nicht durchkommen.</summary>
+    /// <param name="los">Um wie viel Uhr sie losgehen.</param>
+    public (Etappenblick Blick, Schnellgang.Zug Zug)? Schnellzug(int von, IReadOnlyList<Mitglied> leute, DateOnly tag, double los, bool flasche)
+    {
+        von = Math.Min(von, Lager.Length - 2); int erste = Lager[von], n = Hinauf.Stellen.Count - erste; var wann = tag.ToDateTime(TimeOnly.MinValue).AddHours(los); var vorher = leute.Select(l => l.Koerper.Flasche).ToArray();
+        try
+        {
+            if (flasche) foreach (var l in leute) l.Koerper.Flasche = true;
+            if (Schnellgang.Schaetze(_v, leute, Enumerable.Range(erste, n).Select(i => Hinauf.Stellen[i]).ToArray(), Enumerable.Range(0, n).Select(i => Zurueck(erste + n - 1 - i)).ToArray(), wann) is not { } z) return null;
+            // Am schwersten hat es, wer dort am wenigsten kann, dessen Aussichten stehen in der Bedrohung
+            double schwer = 0; int stelle = erste; for (int i = erste; i < Hinauf.Stellen.Count; i++) if (Hinauf.Stellen[i].Wert > schwer) (schwer, stelle) = (Hinauf.Stellen[i].Wert, i); bool eisig = _g.Fels[Hinauf.Stellen[stelle].FeldVon] == 0; var art = eisig ? Faehigkeit.Eis : Faehigkeit.Fels;
+            var schwaechster = leute.MinBy(l => l.Koerper.Koennen(art))!; var bilanz = new Bilanz(new double[6]); double eilig = _v.U.Rechnung.R.FehlerMal(Gangart.Schnell); var am = tag.ToDateTime(new TimeOnly(9, 0));
+            var hin = Richtung(z.Hin.Select(a => (Bedrohung?)a.Droht).ToArray(), erste, false, true, schwaechster, eisig, (int)schwaechster.Koerper.Koennen(art), eilig, am, bilanz);
+            var her = Richtung(z.Her.Reverse().Select(a => (Bedrohung?)a.Droht).ToArray(), erste, true, true, schwaechster, eisig, (int)schwaechster.Koerper.Koennen(art), eilig, am, bilanz);
+            double klettert = 0; foreach (var a in z.Hin) if (a.Stelle.Klettern) klettert += a.Stunden * (1 - _v.U.Rechnung.GehAnteil(a.Stelle)); int u = 0; for (int k = 1; k < 6; k++) if (bilanz.Ursache[k] > bilanz.Ursache[u]) u = k;
+            return (new(Math.Max(.1, z.Hinauf), Math.Max(.05, z.Hinunter), 1 - bilanz.Heil, bilanz.Summe <= 0 ? .5 : Math.Clamp(bilanz.Tot / bilanz.Summe, 0, 1), schwer, eisig, (Unfallursache)u, z.Hinauf <= 0 ? 0 : klettert / z.Hinauf, 0, bilanz.Ursache) { Hin = hin, Her = her, Schnell = true }, z);
+        }
+        finally { for (int i = 0; i < leute.Count; i++) leute[i].Koerper.Flasche = vorher[i]; }
+    }
+    public Etappenblick? Schnell(int von, IReadOnlyList<Mitglied> leute, DateOnly tag, double los, bool flasche) => Schnellzug(von, leute, tag, los, flasche)?.Blick;
+
     /// <summary>
     /// Am Firnhang kann man auch ausrutschen, wo man geht (Konzept: „Abrutschen“, im harten Firn hält der Pickel fast nichts). Gestürzt wird so oft wie beim Klettern mit derselben Summe, und nur ein Teil lässt sich nicht mehr bremsen.
     /// ANNAHME: Das zählt ab 25 Grad. Ausgeruht passiert es fast nie, erschöpft oft, das rechnet die Expedition für jeden dazu (EICHEN-C).
