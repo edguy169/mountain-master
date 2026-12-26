@@ -27,7 +27,7 @@ Werte je Feld auf der Route. Steinschlag in Prozent je Stunde.
 | Nanga Parbat, 7.807 bis 8.074 m | 33 Felder Fels 5 | Fels 2 bis 3, zwei Seillängen 5 | 31 Felder Fels 3, 2 Felder Fels 5 |
 | Kangchendzönga, 8.444 bis 8.549 m | 5 Felder Fels 5 | Fels 3, nur 6 m sind 5 | 4 Felder Fels 3, 1 Feld Fels 5 |
 | Kangchendzönga, 8.196 bis 8.263 m | 5 von 6 Feldern Eis 4 | Eis 3 | alle Eis 3 |
-| Lhotse, 7.930 bis 8.440 m | 15 Felder Eis 4 | Eis 3 | 12 davon Eis 3, 3 Felder ab 50 Grad bleiben 4 |
+| Lhotse, 7.930 bis 8.440 m | 15 Felder Eis 4 | Eis 3 | 12 davon Eis 3, die 3 Felder über 50 Grad bleiben 4 |
 | Lhotse, 8.328 bis 8.361 m | 2 Felder Fels 5 | Fels 3 | 1 Feld Fels 3, 1 Feld Fels 5 (der Kamin, schwerste Stelle der Route) |
 | Cho Oyu Normalroute, 6.589 bis 7.594 m | 67 Felder, bis 83 Grad, 37 mit Eis 3 bis 4 | 40 bis 45 Grad, Eis 2 bis 3 | 39 Felder, höchstens 49 Grad, 28 mit Eis 2, 3 mit Eis 3, 2 mit Eis 4 (gehören noch zum Eisbruch darunter) |
 | Cho Oyu leichtester Weg, 7.400 bis 7.700 m | bis 82 Grad | wie oben | höchstens 46 Grad |
@@ -55,7 +55,7 @@ Werte je Feld auf der Route. Steinschlag in Prozent je Stunde.
 1. **Eiger liegt doppelt.** Das Spiel nimmt zuerst die Karte aus `massive/` im Spielprojekt, und die ist noch die alte. Dort habe ich nichts hochgeladen, weil neue Karten nur ins Kartenprojekt sollen. **Vorschlag:** Vor EICHEN-D die Eigerkarte aus dem Kartenprojekt herüberkopieren und danach ihr Etappenblatt neu schreiben. Ohne das ist am Mittellegigrat nichts zu messen.
 2. **Feste Seile.** Das Spiel liest die neue Angabe `fixseile` noch nicht. **Vorschlag:** EICHEN-D baut es ein.
 3. **Gelände viel steiler als in der Recherche.** Auf 82 Karten gibt es 361 Abschnitte mit höchstens 50 Grad in der Recherche, die in der Karte mindestens 25 Grad steiler sind, meist wie am Cho Oyu, weil die Linie in eine Wand geraten ist. 24 davon liegen auf Normalwegen, zum Beispiel Mount Aspiring, Barre des Écrins und Breithorn. **Vorschlag:** Zuerst diese 24 mit demselben Verfahren umlegen, der Rest nur, wenn er beim Eichen auffällt.
-4. **Lhotse.** Die Recherche sagt für das Couloir 50 bis 60 Grad, also Eis 4. Ich habe nur Felder ab 50 Grad bei 4 gelassen. **Vorschlag:** So lassen und beim Eichen sehen, ob es reicht.
+4. **Lhotse.** Die Recherche sagt für das Couloir 50 bis 60 Grad, also Eis 4. Ich habe nur Felder über 50 Grad bei 4 gelassen. **Vorschlag:** So lassen und beim Eichen sehen, ob es reicht.
 
 ## Später nachsehen
 
