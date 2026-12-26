@@ -98,7 +98,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | WM-PLANUNG | World Mode, Thema Planung. Auftrag `spiel/AUFTRAG_WM_THEMEN.md` | Fertig, geprüft und angenommen (26.12.2026), Nachtrag P350 in Arbeit: Punkte 1 bis 5 gebaut, die Probe über 50 Jahre läuft. Bericht `spiel/BERICHT_WM_PLANUNG.md` |
 | RED4-C, RED4-K | Doppelte Prüfung von Beziehungen, Ruhm und Planung. Auftrag `spiel/AUFTRAG_RED.md`, Runde 4 | Freigegeben am 26.12.2026 |
 | RED4-K | Konzept gegen Code: Regeln aus Konzept v452 gesammelt, Liste in `spiel/RED_K_LISTE_WM.md` ab K332 | Läuft seit 26.12.2026 |
-| RED4-C | Prüfung Code, Beziehungen, Ruhm und Planung. Bericht `spiel/BERICHT_RED4_C.md` | Läuft (26.12.2026), Zwischenbericht: 2 A, 2 B |
+| RED4-C | Prüfung Code, Beziehungen, Ruhm und Planung. Bericht `spiel/BERICHT_RED4_C.md` | Läuft (26.12.2026), Zwischenbericht: 2 A, 11 B, 1 C |
 | RED 3 | Zwei Prüfungen für Gerüst, ferne Touren, Zeit, Leute und Geld. Auftrag `spiel/AUFTRAG_RED.md`, Runde 3 | Beide fertig (25.12.2026). RED3-K 25 Funde (1 A, 13 B, 11 C), RED3-C 11 Funde (2 A, 6 B, 3 C) und 10 Stellen ohne Prüfung |
 | FIX-10 | Funde aus RED 3 beheben. Auftrag `spiel/AUFTRAG_FIX.md` | Fertig (26.12.2026), geprüft und angenommen. Alle Funde, Anfragen und Prüfungen erledigt, 20 Welten ohne Abweichung. Bericht `spiel/BERICHT_FIX10.md` mit acht Fragen. |
 | RED3-K | Prüfung Konzept gegen Code, World Mode (WM0, WM1, WM5). Berichte `spiel/BERICHT_RED3_K.md`, Liste `spiel/RED_K_LISTE_WM.md` | Fertig mit Nachtrag (25.12.2026). 331 Regeln, 226 stimmen, 39 falsch, halb, fehlend oder vergessen, 41 kommen noch, 25 nicht geprüft (Berg, Seiten). Funde: 1 schwer, 13 mittel, 11 klein. Nachgerechnet und drei Welten gelaufen |

@@ -4,7 +4,7 @@
 
 Schwere: A stürzt ab oder zerstört, B Regel falsch oder fehlt, C Kleinigkeit.
 
-Bisher: 2 A, 2 B.
+Bisher: 2 A, 11 B, 1 C. Dazu 1 A als Nebenfund außerhalb des Auftrags.
 
 ## Funde
 
@@ -42,10 +42,82 @@ Bisher: 2 A, 2 B.
 * Nachstellen: Saat 3, Figur stirbt nach 30 Tagen, neue Figur. Im Spielstand kommt „beziehungen/tag“ null Mal vor. Beim Aufhören einmal.
 * Vorschlag: Beim Übernehmen die Vormerkung neu setzen, wenn keine da ist.
 
+### F5 (B) Ein Mann als Spieler kann sein Kind nie mitnehmen
+
+* Stelle: `Beziehungen/Familie.cs` `BekommtKind` (der Vater bekommt `KindGeboren` mit `Zweiter=true`) und `Leute/LeuteKinder.cs` Zeile 22 (`if (!m.Zweiter) MerkeKind`). `MerkeKind` legt den Kinderstand nur an, wenn der Elternteil der Spieler ist. Die Schwangerschaft liegt immer bei der Frau.
+* Nachstellen: Saat 3, Spieler ist ein Mann, Paar mit einer Kletterin, Kind kommt. `K.Leute.Kind(ich, 1)` gibt nichts. Dasselbe mit einer Spielerin: Kind ist da.
+* Folge: Kein Mitnehmen, keine Ausflüge mit dem Kind (P200). Aus dem Code folgt außerdem: Mit 18 meldet `KindKlettert` die Mutter als Elternteil, `Ruhm/RuhmRueckblick.cs` Zeile 15 verwirft das, und `MitKind` würde ein zweites, neues Kind erfinden.
+* Vorschlag: Beim Spieler als zweitem Elternteil den Kinderstand trotzdem anlegen.
+
+### F6 (B) Zur Beerdigung gehen bewirkt fast nie etwas
+
+* Stelle: `Ruhm/RuhmPost.cs` `Abschied`, `Beziehungen/Beziehungsthema.cs` Zeile 33 („beziehungen/vergessen“ am Tag nach dem Tod).
+* Nachstellen: Spieler und ein Freund kennen den Toten. Antwort „zur Beerdigung“ am Todestag: Sympathie 50 auf 55. Drei Tage später: bleibt 50, weil der Freund den Toten schon nicht mehr kennt. Die Frage kommt erst nach der Tour und darf 14 Tage offen sein.
+* Vorschlag: Beim Stellen der Frage die Freunde des Toten festhalten.
+
+### F7 (B) Eine Schwangerschaft verschwindet, wenn der Vater stirbt oder sich beide trennen
+
+* Stelle: `Beziehungen/Familie.cs` `Ende`, `l.WirdKind.Clear()`; aufgerufen aus `Trenne` und `PartnerGestorben`. `TrenneName` ebenso.
+* Nachstellen: Saat 3, schwangere Spielerin. Ohne alles: 1 Kind. Vater stirbt: 0. Trennung: 0.
+* Erwartet: Das Kind kommt, es bleibt bei der Mutter (P202).
+* Vorschlag: Termine innerhalb der nächsten neun Monate stehen lassen.
+
+### F8 (B) Wer erst später zu einer Fahrt dazukommt: Der Partner wird nie gefragt und hält es für verschwiegen
+
+* Stelle: `Beziehungen/Privatleben.cs` Zeile 84 (nur `FahrtGeplant`), `Geruest/Fahrten.cs` `Dazu` meldet nichts, `NachTourPrivat` nimmt ohne Eintrag `Gesagt.Nichts`.
+* Nachstellen: Saat 3, Spielerin mit Partner. Expedition zum Nanga Parbat. Von Anfang an dabei: Frage `beziehungen/gefahr`. Mit `K.Fahrten.Dazu` dazugekommen (so läuft „planung/dazu“, Mitbringen und Fürsprache): keine Frage.
+* Folge (aus dem Code): Passiert etwas, gilt es als verschwiegen, der Partner ist verärgert. Auch „mitkommen“ wird nie gefragt.
+* Vorschlag: `ErfaehrtPlan` auch beim Dazukommen aufrufen.
+
+### F9 (B) Kinder mit dem neuen Partner zählen nach einer Trennung nicht
+
+* Stelle: `Beziehungen/Familie.cs`, Merker `KinderWeg` gilt für alle Kinder zusammen und wird bei einer neuen Geburt oder Partnerschaft nicht zurückgesetzt.
+* Nachstellen: Saat 3, Spieler Mann: Kind, Trennung (Kind bleibt bei ihr), neue Partnerin, Kind. `Kinder(ich)` ist 0, `KinderVon(ich)` hat 2 Geburtstage.
+* Folge: Er zahlt auch für das Kind, das bei ihm lebt, als wäre es weg, und hat daheim keine Kinder.
+* Vorschlag: Je Kind merken, wo es lebt.
+
+### F10 (B) Nach dem Geständnis behält der Unschuldige den schlechten Ruf
+
+* Stelle: `Beziehungen/Tricks.cs` `StehtRede` baut das Geheimnis mit `Seit = heute` neu, `Folge` streicht den Ruf mit `Remove(g.Seit)` und findet den Tag nicht. Der alte Tag steht nicht in der Angabe der Frage.
+* Nachstellen: Saat 3, Spieler beschuldigt ein Opfer, 20 Tage später fliegt es auf, Antwort „gibt zu“. Schlechter Ruf des Opfers vorher 1, nachher 1.
+* Vorschlag: `Seit` in die Angabe der Frage mit aufnehmen.
+
+### F11 (B) Glaubt man dem Leugnen, wird man jedes Jahr wieder wegen derselben Sache gefragt
+
+* Stelle: `Beziehungen/Tricks.cs` `StehtRede` (Geheimnis kommt zurück) und `MitwisserReden` (jeden 1. Januar).
+* Nachstellen: Saat 3, ein Trick mit einem Mitwisser, der den Spieler nicht leiden kann, immer „streitet ab“, Vertrauen bleibt. Gefragt am 6.1.1963, 1.1.1964, 1965, 1966, 1967, 1968.
+* Vorschlag: Ein geglaubtes Leugnen erledigt diesen Mitwisser.
+
+### F12 (B) „Eigener Weg“ verlangt immer eine neue Route, auch wenn nur der Winter geht
+
+* Stelle: `Planung/PlanungSpieler.cs` Zeile 13 setzt `EigeneArt = 1`. Für alle anderen rechnet `PlanungZiele.cs` Zeile 282 eine 1 (neue Route) oder 2 (Winter).
+* Aus dem Code gelesen. Der Spieler kann so ein Ziel bekommen, das es nicht gibt.
+* Vorschlag: Dieselbe Rechnung wie in `NachSchnellerem`.
+
+### F13 (B) Nach einem Umzug zurück gilt man weiter als getrennt lebend
+
+* Stelle: `Beziehungen/Privatleben.cs` Zeile 481: `ZiehenUm` hört sofort auf, wenn man wieder in den Ort des Partners zieht. `AlleinSeit` wird nur in Zeile 485 zurückgesetzt, dort kommt man dann nicht hin.
+* Aus dem Code gelesen. Folge: Der Partner zählt dauerhaft als weit weg, ohne Lohnanteil (Zeile 410) und nicht zusammenwohnend (Zeile 371).
+* Vorschlag: Beim Zusammentreffen im selben Ort `AlleinSeit = 0`.
+
+### F14 (C) „Nennt ein anderes Ziel“ wird wie Verschweigen geprüft statt wie Lügen
+
+* Stelle: `Beziehungen/Tricks.cs` Zeile 52: `GegenDieArt(Trick.PlanVerheimlichen, …)`. P240: Ausweichen kostet nichts, ein falsches Ziel ist gelogen.
+* Folge: Die 10 Verfassung für „gegen die eigene Art“ hängen an der falschen Probe.
+* Vorschlag: `Trick.FalschesErzaehlen`.
+
+## Nebenfund außerhalb des Auftrags
+
+### N1 (A) Absturz am Berg beim Anrufen um Hilfe
+
+* Stelle: `spiel/kern/Notfall/BergtourNotfall.cs` Zeile 201 `Angerufen`, `wer.Lebende.First(l => l.Koerper.EntscheidetMit)`: Die Gruppe, die anrufen soll, hat keinen mehr, der entscheiden kann. `InvalidOperationException`.
+* Nachstellen: Volle Welt, 200 Leute, Saat 2, deutsche Spielerin, alle Fragen an, am 27.9.1986 bei einer fernen Expedition (`Fernthema.RechneNeue`).
+* Vorschlag: Wie in Zeile 197 auf eine leere Auswahl achten.
+
 ## Was geprüft wurde
 
 * Alle Dateien in `Beziehungen`, `Ruhm`, `Planung` und die drei Anschlüsse ganz gelesen.
-* Sieben Punkte: Punkt 2 läuft, die übrigen folgen.
+* Punkt 1 (ganze Welten) läuft, Punkt 2 und 6 großteils gemacht, 3, 4, 5, 7 folgen.
 
 ## Bekannt, kein Fund
 
