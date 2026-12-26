@@ -137,3 +137,10 @@ Reihenfolge: 13 und 17 zuerst, dabei jedes Mal sagen, ob es am System oder an de
     - Die Quote mit gemischten Teams bleibt der Vergleich mit den echten Zahlen. Die beiden Tafeln kommen in den Bericht und werden nach jeder Änderung am System neu gerechnet, zum Suchen reichen 100 Expeditionen je Feld.
     - Bei 13 (lange Etappe über dem letzten Lager) deshalb nichts auf Können 7 zuschneiden: Fixseile und Halt unterwegs ja, aber Starke müssen weiter in einem Zug gehen dürfen.
 
+19. **Obere Stellen an Lhotse und Kangchendzönga, Urteil des Betreuers (26.12.2026, 23:45 Uhr).** Karte gegen Recherche verglichen, dazu je 100 Expeditionen mit `KARTE=` gerechnet. **Die Karte ist im Großen richtig, nicht pauschal leichter machen.** Rinne und Rampe haben 35 bis 55 Grad und Eis 3, das ist dieselbe Stufe wie Denali West Buttress. Sehr schwer ist je Berg nur eine kurze Stelle (Fels 5).
+    - **Lhotse, Kamin auf rund 8.300 m:** 10 m Fels, in den Quellen nur in trockenen Jahren frei. In einem gewöhnlichen Frühjahr liegt dort Schnee, dann Eis 3 statt Fels 5. Nach dem Schnee der Saison richten, wenn das System das kann, sonst Fels 3.
+    - **Kangchendzönga, Schlussriss auf rund 8.450 m:** 6 m Fels 5. Er lässt sich umgehen (das zweite Gipfelteam 1955 ging über Schnee außen herum, aus dem Gedächtnis des Betreuers, in der Recherche steht nur der Riss). Umgehung Eis 3, Fels 2 eintragen, G1 oder als Kartenfehler melden.
+    - **Flache Stücke:** Felder unter 40 Grad (Lhotse 7.930 bis 7.990 m, Kangchendzönga 8.200 bis 8.260 m und Teile der Rampe) haben Eis 3, sonst bekommen sie im ganzen Bestand meist Eis 2.
+    - **Zwei Ausreißer:** Kangchendzönga Felder 23089 und 23090 (8.097 und 8.115 m) mit 71 und 65 Grad mitten in einer Rampe von 45 Grad. An der Quote ändert das nichts, als Kartenfehler melden.
+    - **Wirkung:** Fels oben auf 2 bringt Lhotse von 13 auf 22 % der Mitglieder, Kangchendzönga von 17 auf 22 %. Eis dazu auf 2 bringt 67 und 38 %. Der größte Hebel ist also, wie schwer dem Team Eis 3 in dieser Höhe fällt und ob dort feste Seile hängen. Das ist System. In echt hängen in beiden Rinnen Fixseile bis unter den Gipfel.
+
