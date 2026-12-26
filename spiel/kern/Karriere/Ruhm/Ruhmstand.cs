@@ -8,6 +8,8 @@ internal sealed class Tat
     /// <summary>Nummer in der Namensliste: die Route, eine Sammelliste oder ein Versuch. 0, wenn es nur eine übliche Tour war.</summary>
     public int Was; public int Ziel, Jahr, Fahrt;
     public double Wert;
+    /// <summary>Was er aus dieser Tour schon gemacht hat, eine Stelle je Art der Vermarktung.</summary>
+    public int Gemacht;
     /// <summary>Ruhm ohne Vermarktung (P191), und was er bisher daraus gemacht hat.</summary>
     public double Basis, Vermarktung;
     public double Ruhm => Basis * Vermarktung;
@@ -38,7 +40,7 @@ internal sealed class Name
     public JsonNode Schreibe()
     {
         var o = new JsonObject { ["w"] = new JsonArray(Ansehen, Ruhm, Lebenswerk, Ruhmeswerk, Jahr) };
-        if (Taten.Count > 0) o["t"] = new JsonArray(Taten.Select(t => (JsonNode?)new JsonArray(t.Was, t.Ziel, t.Jahr, t.Fahrt, t.Wert, t.Basis, t.Vermarktung)).ToArray());
+        if (Taten.Count > 0) o["t"] = new JsonArray(Taten.Select(t => (JsonNode?)(t.Gemacht == 0 ? new JsonArray(t.Was, t.Ziel, t.Jahr, t.Fahrt, t.Wert, t.Basis, t.Vermarktung) : new JsonArray(t.Was, t.Ziel, t.Jahr, t.Fahrt, t.Wert, t.Basis, t.Vermarktung, t.Gemacht))).ToArray());
         if (Alt.Count > 0) o["a"] = new JsonArray(Alt.SelectMany(a => new JsonNode?[] { a.Wert, a.Zahl }).ToArray());
         if (Sammelt.Count > 0) o["s"] = new JsonArray(Sammelt.SelectMany(s => new JsonNode?[] { s.Key, s.Value.Wert, s.Value.Stil, s.Value.Tag }).ToArray());
         if (Voll.Count > 0) o["v"] = new JsonArray(Voll.Select(v => (JsonNode?)v).ToArray());
@@ -49,7 +51,7 @@ internal sealed class Name
     {
         var w = n["w"]!.AsArray(); static double D(JsonNode? x) => x!.GetValue<double>(); static int I(JsonNode? x) => x!.GetValue<int>();
         var a = new Name { Ansehen = D(w[0]), Ruhm = D(w[1]), Lebenswerk = D(w[2]), Ruhmeswerk = D(w[3]), Jahr = I(w[4]) };
-        foreach (var t in n["t"]?.AsArray() ?? new JsonArray()) a.Taten.Add(new Tat { Was = I(t![0]), Ziel = I(t[1]), Jahr = I(t[2]), Fahrt = I(t[3]), Wert = D(t[4]), Basis = D(t[5]), Vermarktung = D(t[6]) });
+        foreach (var t in n["t"]?.AsArray() ?? new JsonArray()) a.Taten.Add(new Tat { Was = I(t![0]), Ziel = I(t[1]), Jahr = I(t[2]), Fahrt = I(t[3]), Wert = D(t[4]), Basis = D(t[5]), Vermarktung = D(t[6]), Gemacht = t.AsArray().Count > 7 ? I(t[7]) : 0 });
         if (n["a"] is JsonArray l) for (int i = 0; i < l.Count; i += 2) a.Alt.Add((D(l[i]), I(l[i + 1])));
         if (n["s"] is JsonArray s) for (int i = 0; i < s.Count; i += 4) a.Sammelt[I(s[i])] = new Sammeltour(D(s[i + 1]), I(s[i + 2]), I(s[i + 3]));
         if (n["v"] is JsonArray v) foreach (var x in v) a.Voll.Add(I(x));

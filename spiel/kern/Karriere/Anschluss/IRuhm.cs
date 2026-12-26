@@ -86,8 +86,27 @@ public sealed record Karriererueckblick(int Wer, DateOnly Von, DateOnly Bis, int
 /// <param name="Nummer">Das wievielte Kind es ist.</param>
 public sealed record Nachfolger(int Nummer, int Wer, int Alter, bool Tochter);
 
+/// <summary>Etwas, das man aus einer Tour noch machen kann (P191, P293, P294).</summary>
+/// <param name="Erlaubt">Nein, wenn die Rechte beim Leiter liegen. Dann geht es nur gegen die Absprache, oder nach einem Jahr, wenn <paramref name="Rechte"/> erst der Leiter heißt.</param>
+/// <param name="Tage">So viele Tage oder Abende kostet es, beim Film keine.</param>
+/// <param name="Geld">Damit kann man ungefähr rechnen.</param>
+/// <param name="Vorschuss">Das zahlt der Verlag oder Sender sofort.</param>
+/// <param name="Ruhm">So viel Ruhm kommt dazu, wenn es normal läuft.</param>
+public sealed record Vermarktungsweg(int FahrtNr, string Ziel, string Route, DateOnly Tag, Vermarktung Was, bool Erlaubt, Rechtestufe Rechte, double Tage, int Geld, int Vorschuss, double Ruhm);
+/// <summary>Woran jemand gerade arbeitet.</summary>
+/// <param name="Bis">An diesem Tag ist es fertig, nichts, wenn es am Spieler liegt.</param>
+/// <param name="Fertig">Von 0 bis 1.</param>
+/// <param name="VertragNr">Der Vertrag bei Verlag, Zeitung oder Sender, 0 ohne.</param>
+/// <param name="Resttage">So viele Tage fehlen noch.</param>
+public sealed record Vermarktungsarbeit(long Nr, int FahrtNr, string Ziel, Vermarktung Was, DateOnly Seit, DateOnly? Bis, double Fertig, int VertragNr, double Resttage);
+/// <summary>Ein Buch oder ein Film über eine Tour in dieser Welt.</summary>
+/// <param name="Ankommen">0,7 schlecht, 1 normal, 1,5 sehr gut, 3 ein Bestseller (P143).</param>
+public sealed record Buchangabe(int Wer, int FahrtNr, string Ziel, DateOnly Tag, bool Film, TextRef Titel, double Ankommen, int Einnahmen);
+/// <summary>Lesungen oder Vorführungen, die der Verlag noch verlangt (P254).</summary>
+public sealed record Lesepflicht(int FahrtNr, string Ziel, bool Film, int Soll, int Gemacht, DateOnly Bis);
+
 /// <summary>Worum es in einer Meldung geht (P194, P327).</summary>
-public enum Newsart : byte { Rekord, Expedition, Tour, Vermisst, Unglueck, Gestorben, Aufgehoert, Comeback, Neuling, Gefunden, Ehrung, Land, Ausruestung, Medizin, Berichtigung }
+public enum Newsart : byte { Rekord, Expedition, Tour, Vermisst, Unglueck, Gestorben, Aufgehoert, Comeback, Neuling, Gefunden, Ehrung, Land, Ausruestung, Medizin, Berichtigung, Buch }
 
 /// <summary>Eine Meldung in der Zeitung der Szene (P194).</summary>
 /// <param name="Text">Für den fertigen Satz <c>Ruhmtexte.Satz</c> nehmen, denn ein Name darin kann selbst ein Text sein.</param>
@@ -99,7 +118,7 @@ public sealed record Zeitungsausgabe(int Jahr, int Monat, IReadOnlyList<Zeitungs
 
 /// <summary>Wie eine Nachricht kommt (P194).</summary>
 public enum Postweg : byte { Brief, Telegramm, Anruf, EMail }
-public enum Postart : byte { Gestorben, Verletzt, Glueckwunsch, Geruecht, VonEinerTour, Sorge }
+public enum Postart : byte { Gestorben, Verletzt, Glueckwunsch, Geruecht, VonEinerTour, Sorge, Verlag }
 /// <summary>Eine persönliche Nachricht an den Spieler. Zu entscheiden gibt es hier nichts, Einladungen und Angebote kommen als Fragen.</summary>
 /// <param name="VonWem">0 bei der Familie.</param>
 /// <param name="Ueber">Um wen es geht, sonst 0.</param>
@@ -179,6 +198,21 @@ public interface IRuhm
     IReadOnlyList<Nachricht> Post => Array.Empty<Nachricht>();
     /// <summary>Bitte: Der Spieler hat diese Nachricht gelesen.</summary>
     void Gelesen(long postNr) { }
+
+    // Vermarktung (P191, P253, P254, P293, P294)
+    /// <summary>Was ein bekannter Name im Monat von allein bringt, also Werbung und Vorträge ohne neue Geschichte. Beim Spieler 0, er bucht selbst.</summary>
+    double NameImMonat(int wer) => 0;
+    /// <summary>Was er aus seinen Touren noch machen kann, die neueste Tour zuerst.</summary>
+    IReadOnlyList<Vermarktungsweg> Vermarktungswege(int wer) => Array.Empty<Vermarktungsweg>();
+    /// <summary>Woran er gerade arbeitet. In dieser Zeit fehlen ihm die Tage für Training und Touren.</summary>
+    IReadOnlyList<Vermarktungsarbeit> Vermarktungsarbeiten(int wer) => Array.Empty<Vermarktungsarbeit>();
+    /// <summary>Alle Bücher und Filme dieser Welt, oder nur seine.</summary>
+    IReadOnlyList<Buchangabe> Buecher(int wer = 0) => Array.Empty<Buchangabe>();
+    IReadOnlyList<Lesepflicht> Lesungen(int wer) => Array.Empty<Lesepflicht>();
+    /// <summary>So viele Vorträge gehen in diesem Jahr noch.</summary>
+    int AbendeFrei(int wer) => 0;
+    /// <summary>Bitte des Spielers: Er fängt damit an. Die Tage legt er danach in den Kalender: interviews, vortrag, schreiben, lesung und firma. Gibt nein, wenn es nicht geht oder nicht erlaubt ist.</summary>
+    bool BeginneVermarktung(int fahrtNr, Vermarktung was, bool gegenDieAbsprache = false) => false;
 }
 
 // Was Thema 7 meldet
@@ -190,6 +224,7 @@ public sealed record BekannterGeworden(int Wer, Bekanntheit Stufe) : Meldung;
 /// <summary>Der Spieler hat aufgehört oder ist tot, der Rückblick auf seine Karriere liegt bereit (P22).</summary>
 public sealed record KarriereVorbei(int Wer) : Meldung;
 public sealed record KarriereGeaendert(int Wer, Karrierestand Alt, Karrierestand Neu) : Meldung;
+/// <param name="Kennung">buch oder film, dahinter die Nummer der Fahrt.</param>
 public sealed record BuchErschienen(int Wer, string Kennung) : Meldung;
 /// <summary>Jemand, der verschwunden war, ist gefunden worden (P308).</summary>
 /// <param name="Wer">0 bei jemandem, der schon vor 1963 verschwand, dann zählt der Name.</param>

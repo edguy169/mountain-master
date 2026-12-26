@@ -103,6 +103,7 @@ public static class WeltTests
         _ = (k.Zeit.Monatswerte(everest), k.Zeit.Anmarsch(everest, heute.Year, true), k.Zeit.Weiterreise(everest, everest, heute), k.Zeit.Sicherheit(everest, spaeter), k.Zeit.Freigepaeck(Reiseart.Bahn, 32), k.Zeit.InDerNaehe());
         foreach (var f in k.Fahrten.Alle) _ = (k.Expeditionen.DarfLos(f.Nr), k.Zeit.Entfuehrt(f.Nr));
         _ = (k.Geld.AlleGeber(heute.Year), k.Geld.Geberkasse("verein_01"));
+        _ = (k.Ruhm.TourenAm(everest), k.Ruhm.Begehungen(everest, ""), k.Ruhm.ToteAm(everest), k.Ruhm.NochOffen(everest), k.Ruhm.HallOfFame, k.Ruhm.Rueckblick(k.Bestand.Lebende[0].Nummer), k.Ruhm.Nachfolger, k.Ruhm.Zeitung, k.Ruhm.NewsUeber(everest), k.Ruhm.Post, k.Ruhm.Routenname(everest, ""));
         foreach (var f in k.Fahrten.Alle) _ = (k.Geld.WasSagtDieStiftung("stiftung_06", f.Nr), k.Geld.Bietet(f.Leiter, f.Nr, Medium.Buch), k.Geld.Rechte(f.Nr), k.Geld.DarfVermarkten(f.Leute[^1], f.Nr, Vermarktung.Buch), k.Geld.VerhandeltRechte(f.Nr, f.Leute[^1], false, false));
         var leute = k.Bestand.Lebende;
         for (int i = 0; i < leute.Count; i++)
@@ -121,7 +122,8 @@ public static class WeltTests
             _ = (k.Geld.Ausruestung(w), k.Geld.Markt(w), k.Geld.Bestellbar(w, true), k.Geld.Braucht(w, everest, "", Fahrtart.Expedition), k.Geld.FuerDenBerg(w), k.Geld.GibtBild(everest, "nord"), k.Geld.HatBild(w, everest, "nord"), k.Geld.HatBuch(w, everest),
                 k.Geld.FragtNachBild(w, x, everest, "nord"), k.Geld.Kosten(w, everest, Fahrtart.Expedition, 4, spaeter, 60), k.Geld.KannBezahlen(w, everest, Fahrtart.Expedition, 4, spaeter, 60));
             _ = (k.Geld.Vertraege(w), k.Geld.VereinNimmt("verein_01", w, true), k.Geld.Passt(w, Foerderziel.Hoehe), k.Geld.Trifft(everest, "", Fahrtart.Expedition, new[] { w, x }), k.Geld.Unterschreibt(w, Geberart.Firma), k.Geld.VeroeffentlichtTrotzdem(w, x, true, true));
-            _ = (k.Ruhm.Ansehen(w), k.Ruhm.Ruhm(w), k.Ruhm.Lebenswerk(w), k.Ruhm.Stand(w), k.Ruhm.ChronikVon(w));
+            _ = (k.Ruhm.Ansehen(w), k.Ruhm.Ruhm(w), k.Ruhm.Lebenswerk(w), k.Ruhm.Stand(w), k.Ruhm.ChronikVon(w), k.Ruhm.Bekannt(w), k.Ruhm.Gehoer(w), k.Ruhm.Leistungen(w), k.Ruhm.Sammlungen(w), k.Ruhm.TourenVon(w), k.Ruhm.NachIhmBenannt(w));
+            _ = (k.Ruhm.Einstellung(w), k.Ruhm.Lust(w), k.Ruhm.ZielInHalbrente(w), k.Ruhm.Ehrung(w), k.Ruhm.NameImMonat(w), k.Ruhm.Vermarktungswege(w), k.Ruhm.Vermarktungsarbeiten(w), k.Ruhm.Buecher(w), k.Ruhm.Lesungen(w), k.Ruhm.AbendeFrei(w), k.Geld.Medienvertraege(w), k.Geld.BietetDanach(w, 300, Medium.Buch));
         }
     }
 

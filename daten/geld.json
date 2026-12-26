@@ -2264,7 +2264,7 @@
   }
  ],
  "annahmen_werte": {
-  "name_bringt_geld_bis_thema_ruhm": true,
+  "name_bringt_geld_bis_thema_ruhm": false,
   "sparziel_im_jahr": {
    "fels": 700,
    "hoch": 1900
@@ -2276,7 +2276,7 @@
   "verein_spart_jahre": 3,
   "auftreiben_nach_tagen": 7,
   "buch_nach_monaten": 18,
-  "buecher_von_selbst_bis_thema_ruhm": true,
+  "buecher_von_selbst_bis_thema_ruhm": false,
   "vorgeschichte_hoehe": [
    4000,
    4800

@@ -178,8 +178,10 @@ public static class GeldgeberTests
         int vb = p.G.Konto(b), va = p.G.Konto(a);
         p.G.GegenDieRechte(b, f.Nr, 500);
         Ist.Wahr(p.G.Konto(b) == vb - 500 && p.G.Konto(a) == va + 500, "das Geld geht an den Leiter");
-        p.Bis(1965, 6, 1);
-        Ist.Wahr(da is { Wer: var w, Einnahmen: > 0 } && w == a, "das Buch ist erschienen");
+        Ist.Wahr(p.G.Medienvertraege(a).Single() is { Was: Medium.Buch } v && v.Nr == nr && v.FahrtNr == f.Nr, "der Vertrag ist offen");
+        p.G.MedienFertig(nr, 12000);        // ob und wann er schreibt, sagt Thema 7
+        p.K.Weiter(1);
+        Ist.Wahr(p.G.Medienvertraege(a).Count == 0 && da is { Wer: var w, Einnahmen: > 0 } && w == a, "das Buch ist erschienen");
     }
 
     [Pruefung]

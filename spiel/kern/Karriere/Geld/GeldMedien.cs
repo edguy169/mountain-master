@@ -71,6 +71,35 @@ public sealed partial class Geldthema
         return m.Nr;
     }
 
+    // ---- Die Geschichte nach der Tour verkaufen (P142) ------------------------------------------------------------------------------------
+
+    public Medienangebot? BietetDanach(int wer, double geschichte, Medium was, double malWert = 1)
+    {
+        if (_geld.Finde(wer) is not { } g || !K.Bestand.Lebt(wer) || ImKader(wer)) return null;
+        var d = R.D.GetProperty("geschichte");
+        double ruhm = K.Ruhm.Ruhm(wer);
+        if (was == Medium.Film && ruhm < d.GetProperty("film_ab_ruhm").GetInt32()) return null;
+        // Die Tour ist vorbei, die Geschichte steht fest. Nach einem Flop zählt eine gute Geschichte wieder voll
+        int erwartet = (int)Math.Round(R.WertDerTour(ruhm, geschichte) * R.Medienanteil(was) * malWert), vor = (int)Math.Round(erwartet * d.GetProperty(g.Verlag == Verlagsruf.Riesenerfolg ? "vorschuss_nach_riesenerfolg" : "vorschuss").GetDouble());
+        return vor < Werte.GetProperty("medien_ab").GetInt32() ? null : new Medienangebot(was, Medienvertragsart.Frei, erwartet, vor);
+    }
+
+    public int VerkaufeDanach(int wer, int fahrtNr, double geschichte, Medium was, double malWert = 1)
+    {
+        if (_medien.Values.Any(m => m.Wer == wer && m.Fahrt == fahrtNr && m.Was == was) || BietetDanach(wer, geschichte, was, malWert) is not { } a) return 0;
+        var m = new Medienvertrag { Nr = _naechsterVertrag++, Wer = wer, Fahrt = fahrtNr, Was = was, Art = a.Art, Vorschuss = a.Vorschuss, Erwartet = a.Erwartet, Privat = a.Vorschuss, Frist = K.Heute.AddYears(R.D.GetProperty("geschichte").GetProperty("frist_jahre").GetInt32()), MitGeschichte = geschichte > 0 };
+        _medien.Add(m.Nr, m);
+        Buche(wer, a.Vorschuss, Woher(was).ToString());
+        Merke(m.Frist, "geld/buchfrist", wer, m.Nr);
+        Melde(new VertragGeschlossen(wer, was == Medium.Film ? Geberart.Sender : Geberart.Verlag, "", a.Vorschuss, fahrtNr));
+        return m.Nr;
+    }
+
+    public IReadOnlyList<Medienvertragsangabe> Medienvertraege(int wer) => _medien.Count == 0 ? Array.Empty<Medienvertragsangabe>() : _medien.Values.Where(m => m.Wer == wer).Select(m => new Medienvertragsangabe(m.Nr, m.Fahrt, m.Was, m.Art, m.Vorschuss, m.Erwartet, m.Frist, m.Aufschub)).ToArray();
+
+    /// <summary>Eine Stufe schlechter. ANNAHME: Ein Neuling bleibt ein Neuling, ein Flop ist es deshalb noch nicht.</summary>
+    public void LesungenAusgelassen(int wer) { if (_geld.Finde(wer) is { } g) g.Verlag = g.Verlag switch { Verlagsruf.Riesenerfolg => Verlagsruf.ZweiErfolge, Verlagsruf.ZweiErfolge => Verlagsruf.Erfolg, Verlagsruf.Erfolg => Verlagsruf.Neuling, var v => v }; }
+
     /// <summary>Ab Ruhm 2.000 fragen Verlag, Zeitung und Sender selbst an (P249). Der Spieler bekommt das beste Angebot gezeigt, die anderen kann er trotzdem nehmen.</summary>
     private void VerlagFragtSpieler(Fahrt f, Fahrtkasse k)
     {
@@ -113,7 +142,7 @@ public sealed partial class Geldthema
             m.MitGeschichte = g > 0;
             double anteil = m.Was != Medium.Film ? 1 : R.Filmanteil(e.Oben.Count > 0, e.Oben.Count == 0, f.Leute.Any(w => _geld.Finde(w) is not null && Beruf(w) == "CAMERA"));
             m.Wert = (int)Math.Round(R.WertDerTour(K.Ruhm.Ruhm(m.Wer), g) * anteil);
-            // ANNAHME: Bis Thema 7 Bücher schreiben lässt, sind sie bei allen außer dem Spieler nach 18 Monaten da
+            // Thema 7 schreibt die Bücher. Ohne es, etwa in einer Prüfung, sind sie nach 18 Monaten da, wenn der Schalter an ist
             if (!IstSpieler(m.Wer) && Werte.GetProperty("buecher_von_selbst_bis_thema_ruhm").GetBoolean()) Merke(K.Heute.AddMonths(m.Was == Medium.Exklusivrechte ? 1 : Werte.GetProperty("buch_nach_monaten").GetInt32()), "geld/buch", m.Wer, m.Nr);
         }
     }

@@ -40,7 +40,24 @@
    ]
   ],
   "_ankommen": "Wie es ankommt aus geld_auftreiben.json (P143), daneben was es für den Ruhm zählt",
-  "zweites_buch": 0.5
+  "zweites_buch": 0.5,
+  "zeit": {
+   "_": "P191, P143, P254. ANNAHME: Interviews dauern 3 Tage. Ab 20 Abenden zählt es als Vortragsreise. Ein Film braucht 12 Monate, bis er läuft. Auf einer Expedition ist ein Drittel der Tage am Berg frei, eine Anreise ab 9 Tagen geht mit dem Schiff",
+   "interviews_tage": 3,
+   "reise_ab_abenden": 20,
+   "abende_im_monat": 20,
+   "abende_im_jahr": 40,
+   "film_monate": 12,
+   "frei_am_berg": 0.33,
+   "schiff_ab_tagen": 9,
+   "geschichte_zaehlt_jahre": 1
+  },
+  "wer": {
+   "_": "P253 und P293, die Eigenschaften stehen in erzaehlen.json und geld_auftreiben.json. ANNAHME: Von sich aus schreibt jemand nur, wenn der Verlag mindestens so viel erwartet",
+   "buch_ab_wert": 2000,
+   "ziel_davon_leben": 133
+  },
+  "titel": 6
  },
  "uebliche_tour": {
   "_": "P212, gewürfelte Kletterer: Bergansehen der üblichen Touren und wie oft, ausgezählt aus uebliche_touren in startansehen_1963.json",

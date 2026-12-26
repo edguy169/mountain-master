@@ -81,7 +81,7 @@ public sealed partial class Ruhmthema
         // Bei einer Überschreitung zählt auch jeder weitere Gipfel
         if (l is { Gipfel.Count: > 1 }) foreach (var g in l.Gipfel.Where(g => g.Ort >= 0 && g.Berg.Id.Length > 0 && g.Berg.Id != f.Ziel)) MerkeNebenbei(g.Berg.Id, frei, winter, flaschen, rang, oben.Length);
         foreach (var x in neu) Rekord(x);
-        neu.AddRange(_listenNeu); _listenNeu.Clear(); TourInDieNews(f, tour, neu, geheim); TourInDiePost(f, tour, neu); FuerEinenToten(tour); ZaehleRettungen(f); NachDerTour(f, oben, drama);
+        MerkeStoff(f, _touren.Count - 1); neu.AddRange(_listenNeu); _listenNeu.Clear(); TourInDieNews(f, tour, neu, geheim); TourInDiePost(f, tour, neu); FuerEinenToten(tour); ZaehleRettungen(f); NachDerTour(f, oben, drama);
         if (geheim.Length > 0 || tote.Length > 0) Verschwinden(f, route, tag, geheim, tote);
     }
 
@@ -130,7 +130,7 @@ public sealed partial class Ruhmthema
         teil["drama"] = Zahlen(_drama); teil["preise"] = new JsonArray(_preisWeg.Select(p => (JsonNode?)p).ToArray());
         foreach (var (name, d) in new[] { ("grenze", _grenze), ("listen", _listenVoll), ("zeiten", _listenZeit) }) { var o = new JsonObject(); foreach (var (k, v) in d) o[k] = v; teil[name] = o; }
         teil["nebenbei"] = new JsonArray(_nebenbei.Select(n => (JsonNode?)new JsonArray(n.Ziel, n.Frei, n.Winter, n.Flaschen, n.Rang, n.Leute)).ToArray());
-        var namen = new JsonObject(); foreach (var (k, v) in _routennamen) namen[k] = v; teil["namen"] = namen; SchreibeVermisste(teil); SchreibeNews(teil); SchreibePost(teil); SchreibeEhrung(teil); SchreibeRueckblick(teil);
+        var namen = new JsonObject(); foreach (var (k, v) in _routennamen) namen[k] = v; teil["namen"] = namen; SchreibeVermisste(teil); SchreibeNews(teil); SchreibePost(teil); SchreibeEhrung(teil); SchreibeRueckblick(teil); SchreibeVermarktung(teil);
     }
 
     private void LiesChronik(JsonObject teil)
@@ -147,6 +147,6 @@ public sealed partial class Ruhmthema
         foreach (var n in teil["neu"]!.AsArray()) { var m = new RouteEroeffnet(n![0]!.GetValue<string>(), n[1]!.GetValue<string>(), n[2]!.GetValue<string>(), Zahlen(n[3]), DateOnly.FromDayNumber(n[4]!.GetValue<int>())); _neu[m.Route] = m; _neuAm[m.Route] = DateOnly.FromDayNumber(n[5]!.GetValue<int>()); }
         foreach (int nr in Zahlen(teil["drama"])) _drama.Add(nr); foreach (var p in teil["preise"]!.AsArray()) _preisWeg.Add(p!.GetValue<string>());
         foreach (var (name, d) in new[] { ("grenze", _grenze), ("listen", _listenVoll), ("zeiten", _listenZeit) }) foreach (var (k, v) in teil[name]!.AsObject()) d[k] = v!.GetValue<int>();
-        foreach (var (k, v) in teil["namen"]!.AsObject()) _routennamen[k] = v!.GetValue<string>(); LiesVermisste(teil); LiesNews(teil); LiesPost(teil); LiesEhrung(teil); LiesRueckblick(teil);
+        foreach (var (k, v) in teil["namen"]!.AsObject()) _routennamen[k] = v!.GetValue<string>(); LiesVermisste(teil); LiesNews(teil); LiesPost(teil); LiesEhrung(teil); LiesRueckblick(teil); LiesVermarktung(teil);
     }
 }

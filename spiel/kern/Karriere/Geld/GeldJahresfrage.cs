@@ -25,9 +25,9 @@ public sealed partial class Geldthema
 
     /// <summary>
     /// Was regelmäßig vom Klettern kommt: das Fixum aus Verträgen und der eigene Name.
-    /// ANNAHME: Bis Thema 7 Werbung und Vorträge selbst bucht, bringt ein Name ab Ruhm 300 hier 10 M je Ruhm und Jahr für Werbung und 40 Vorträge ohne neue Geschichte (P143, P162, wie in profi_probe).
+    /// Werbung und Vorträge ohne neue Geschichte sagt Thema 7, denn das hängt vom Charakter ab (P293). Beim Spieler kommt beides einzeln.
     /// </summary>
-    private double KlettergeldImMonat(int wer) => FixumImMonat(wer) + (NameBringtGeld && !IstSpieler(wer) ? NameBringt(K.Ruhm.Ruhm(wer)) / 12 : 0);
+    private double KlettergeldImMonat(int wer) => FixumImMonat(wer) + (IstSpieler(wer) ? 0 : NameBringtGeld ? NameBringt(K.Ruhm.Ruhm(wer)) / 12 : K.Ruhm.NameImMonat(wer));
     private bool NameBringtGeld => R.D.GetProperty("annahmen_werte").GetProperty("name_bringt_geld_bis_thema_ruhm").GetBoolean();
     public static double NameBringt(double ruhm) => ruhm < 300 ? 0 : 10 * ruhm + 40 * 10 * ruhm / 60;
 
