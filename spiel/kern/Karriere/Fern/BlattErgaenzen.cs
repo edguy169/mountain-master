@@ -26,7 +26,7 @@ public sealed partial class Etappenblatt
     {
         var routen = new List<Route>(Routen.Length + Linien.Length); foreach (var r in Routen) routen.Add(begangen(r.Id) is { } b && (r.Jahr is not int j || b.Jahr < j) ? r.Begangen(b.Jahr, b.Wer) : r.OffenAmAnfang ? r.NochOffen() : r);
         foreach (var l in Linien) { var b = begangen(l.Id); routen.Add(NeueRoute(routen.Count, l.Id, l.Ziel, b?.Name ?? "", b?.Jahr, b?.Wer, l.Felder, l.Fels, l.Eis, l.LaengeM, l.Hoehenmeter)); }
-        return Mit(N, Hangfelder, AufKarte, Spalten, Schutz, WandEnden, Nachbarn, routen.ToArray(), Orte);
+        var neu = Mit(N, Hangfelder, AufKarte, Spalten, Schutz, WandEnden, Nachbarn, routen.ToArray(), Orte); neu.Grundblatt = this; return neu;
     }
 
     internal static Route NeueRoute(int nr, string id, string ziel, string name, int? jahr, string? wer, int[] felder, int fels, int eis, double laenge, double hoehe) => new()

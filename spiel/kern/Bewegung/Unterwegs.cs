@@ -34,15 +34,15 @@ public sealed partial class Unterwegs
     /// <summary>Baut alles für eine Welt zusammen.</summary>
     public static Unterwegs Baue(Datenbestand daten, WeltAmBerg welt)
     {
-        var r = new Bewegungsregeln(daten["bewegung"], daten["entscheiden_am_berg"]); var s = Rechne(daten, welt, r);
-        return new Unterwegs(new Gefahrenlage(s, new Gefahrenregeln(daten["gefahren"])), s, daten["entscheiden_am_berg"]);
+        var r = daten.Einmal(() => new Bewegungsregeln(daten["bewegung"], daten["entscheiden_am_berg"])); var s = Rechne(daten, welt, r);
+        return new Unterwegs(new Gefahrenlage(s, daten.Einmal(() => new Gefahrenregeln(daten["gefahren"]))), s, daten["entscheiden_am_berg"]);
     }
 
     /// <summary>Die Rechnung für eine Stelle samt den Haken, die schon stecken.</summary>
     public static Stellenrechnung Rechne(Datenbestand daten, WeltAmBerg welt, Bewegungsregeln r)
     {
         var ohne = new Stellenrechnung(r, new Verhaeltnisse(welt, r));
-        return new Stellenrechnung(r, ohne.V) { Stecken = new Steckend(welt.Gelaende, new Steckregeln(daten["haken"], daten["wie_viel_los"]), r, welt.Ausruestung, ohne.Risse, welt.Jahr.Jahr) };
+        return new Stellenrechnung(r, ohne.V) { Stecken = new Steckend(welt.Gelaende, daten.Einmal(() => new Steckregeln(daten["haken"], daten["wie_viel_los"])), r, welt.Ausruestung, ohne.Risse, welt.Jahr.Jahr) };
     }
 
     /// <summary>So viel seltener verläuft man sich auf einem markierten Weg oder in einer Spur (X5).</summary>

@@ -12,8 +12,8 @@ namespace MountainMaster.Kern.Karriere.Fern;
 public sealed partial class Fernthema : FernPlatzhalter
 {
     public override int Version => 1;
-    /// <summary>So viele Felder aller aufgeschlagenen Blätter bleiben im Speicher, zusammen rund 350 MB. ANNAHME</summary>
-    private const int OffeneFelder = 700_000;
+    /// <summary>So viele Felder aller aufgeschlagenen Blätter bleiben im Speicher, zusammen rund 600 MB. Damit bleiben alle offen, denn ein Blatt aufzuschlagen dauert so lange wie die Tour darauf (FIX-9). ANNAHME</summary>
+    private const int OffeneFelder = 1_700_000;
     private Blattregal _regal = null!; private Fernregeln? _regeln; private Wissensregeln? _wissen; private Wetter? _wetter; private readonly Dictionary<string, bool> _wetterDa = new(StringComparer.Ordinal);
     private readonly SortedDictionary<int, Fernfahrt> _fahrten = new(); private readonly SortedDictionary<string, Ferngegend> _gegenden = new(StringComparer.Ordinal); private long _uhr;
     private Fernregeln R => _regeln ??= new Fernregeln(K.Regeln.Daten["fern"]);
@@ -51,12 +51,19 @@ public sealed partial class Fernthema : FernPlatzhalter
 
     // ---- Rechnen -------------------------------------------------------------------------------------------------------------------------------------
 
-    public override void Rechne(Fahrt f)
+    public override void Rechne(Fahrt f) => Rechne(f, null);
+    public override void RechneBis(Fahrt f, DateOnly schluss) => Rechne(f, schluss);
+    public override bool BrichAb(Fahrt f)
     {
-        if (!HatBlatt(f.Ziel) || Waehle(f) is not { } route) { base.Rechne(f); return; }
+        if (!_fahrten.TryGetValue(f.Nr, out var x)) return false; Fertig(x); var a = x.Aus!; Erfahre(x, a); _fahrten.Remove(f.Nr); KommHeim(x, a, f); return true;
+    }
+
+    private void Rechne(Fahrt f, DateOnly? schluss)
+    {
+        if (!HatBlatt(f.Ziel) || Waehle(f) is not { } route) { if (schluss is null) base.Rechne(f); return; }
         string karte = _regal.KarteVon(f.Ziel)!; double gehtage = K.Zeit.Reise(f.Leiter, f.Ziel, K.Heute).Gehtage; int hin = (int)Math.Ceiling(gehtage), zurueck = (int)Math.Ceiling(gehtage * R.RueckmarschMal); var ab = K.Heute.AddDays(hin); var bis = f.BergBis.AddDays(-zurueck);
         var b = Blatt(karte); var r = b.Route(route)!; bool gross = f.Art == Fahrtart.Expedition && f.Leute.Count >= R.ExpeditionLeute && b.Hoehe(r.Felder[^1]) >= R.ExpeditionAb && !b.EndetInDerWand(r.Felder[^1]);
-        bool wartet = _fahrten.Values.Any(y => y.Aus is null && y.Rechnet is null); _fahrten[f.Nr] = new Fernfahrt { Nr = f.Nr, Karte = karte, Route = route, Ziel = f.Ziel, Leiter = f.Leiter, Leute = f.Leute.ToArray(), Ab = ab, Bis = bis < ab ? ab : bis, Rueckweg = zurueck, Expedition = gross };
+        bool wartet = _fahrten.Values.Any(y => y.Aus is null && y.Rechnet is null); _fahrten[f.Nr] = new Fernfahrt { Nr = f.Nr, Karte = karte, Route = route, Ziel = f.Ziel, Leiter = f.Leiter, Leute = f.Leute.ToArray(), Ab = ab, Bis = bis < ab ? ab : bis, Rueckweg = zurueck, Expedition = gross, Schluss = schluss };
         if (!wartet) Merke(K.Heute, "fern/rechnen");
     }
 
@@ -66,7 +73,7 @@ public sealed partial class Fernthema : FernPlatzhalter
         foreach (var x in neue) if (x.Expedition) Beginne(x);
         // Was die Rechnung von der Welt wissen muss, wird vorher gefragt, danach fragt sie nichts mehr. Dann rechnet jede Karte für sich
         var arbeit = neue.Where(x => !x.Expedition).GroupBy(x => x.Karte).Select(g => (Gegend: Gegend(g.Key), Laeufe: g.Select(x => (Fahrt: x, Lauf: Lauf(x))).ToArray())).OrderByDescending(a => a.Laeufe.Length).ToArray();
-        void Karte((Ferngegend Gegend, (Fernfahrt Fahrt, Fernlauf Lauf)[] Laeufe) a) { var k = a.Gegend.Kern(K, _regal); foreach (var (x, l) in a.Laeufe) x.Aus = l.Auf(k).Tour(); }
+        void Karte((Ferngegend Gegend, (Fernfahrt Fahrt, Fernlauf Lauf)[] Laeufe) a) { var k = a.Gegend.Kern(K, _regal); a.Gegend.HoleSeileNach(k, K.Heute); foreach (var (x, l) in a.Laeufe) x.Aus = l.Auf(k).Tour(); }
         // Die allererste rechnet allein, sie baut die Regeln auf, die danach alle benutzen
         int ab = 0; if (!_warm && arbeit.Length > 0) { Karte(arbeit[0]); _warm = true; ab = 1; } if (arbeit.Length - ab == 1) Karte(arbeit[ab]); else if (arbeit.Length > ab) Parallel.ForEach(arbeit.Skip(ab), Karte);
         foreach (var x in neue) MerkeNaechstes(x); Raeume();
@@ -74,9 +81,13 @@ public sealed partial class Fernthema : FernPlatzhalter
     /// <summary>Eine Expedition dauert Wochen und ist teurer. Sie rechnet auf ihrem eigenen Blatt nebenher und muss erst fertig sein, wenn sie im Basislager ankommt.</summary>
     private void Beginne(Fernfahrt x)
     {
-        var g = Gegend(x.Karte); var k = g.Eigener(K, _regal); var lauf = Lauf(x, true).Auf(k); double gehtage = x.Ab.DayNumber - K.Heute.DayNumber; x.Rechnet = Task.Run(() => lauf.Expedition(gehtage) ?? lauf.Tour()!);
+        var g = Gegend(x.Karte); var k = g.Eigener(K, _regal); g.HoleSeileNach(k, K.Heute, true); var lauf = Lauf(x, true).Auf(k); double gehtage = x.Ab.DayNumber - K.Heute.DayNumber; x.Rechnet = Task.Run(() => lauf.Expedition(gehtage) ?? lauf.Tour()!);
     }
     private bool _warm;
+    /// <summary>Beste Zeiten in Hundertstelstunden, je Nummer der Route.</summary>
+    private readonly SortedDictionary<int, int> _bestzeit = new();
+    public override double Bestzeit(string route) => _nummer.TryGetValue(route, out int nr) && _bestzeit.TryGetValue(nr, out int h) ? h / 100.0 : 0;
+    public override void MerkeZeit(string route, double stunden) { if (route.Length == 0 || stunden <= 0) return; if (!_nummer.TryGetValue(route, out int nr)) { nr = _nummer[route] = _namen.Count; _namen.Add(route); } int h = Math.Max(1, (int)Math.Round(stunden * 100)); if (!_bestzeit.TryGetValue(nr, out int alt) || h < alt) _bestzeit[nr] = h; }
     private Fernlauf Lauf(Fernfahrt x, bool kopien = false)
     {
         var leute = x.Leute.Select(n => kopien ? K.Bestand[n].Kletterer.Kopie() : K.Bestand[n].Kletterer).ToArray(); var paare = new List<(int, int, double, double)>(); foreach (int a in x.Leute) foreach (int b in x.Leute) if (a != b) paare.Add((a, b, K.Beziehungen.Vertrauen(a, b), K.Beziehungen.Sympathie(a, b)));
@@ -99,15 +110,21 @@ public sealed partial class Fernthema : FernPlatzhalter
     private void Weiter(int nr)
     {
         if (!_fahrten.TryGetValue(nr, out var x)) return; if (K.Fahrten.Finde(nr) is not { Stand: Fahrtstand.AmBerg } f) { _fahrten.Remove(nr); return; }
-        if (x.AufKarte) return; if (x.Aus is null) { if (x.Rechnet is null) Beginne(x); x.Aus = x.Rechnet!.GetAwaiter().GetResult(); x.Rechnet = null; }
-        var a = x.Aus; if (a.Geschafft && a.Gipfeltag is { } g && g <= K.Heute) Eroeffne(x, a, g);
+        if (x.AufKarte) return; Fertig(x); var a = x.Aus!; Erfahre(x, a);
+        if (K.Heute < x.Daheim || x.Bekannt < a.Ereignisse.Count) { MerkeNaechstes(x); return; }
+        _fahrten.Remove(nr); KommHeim(x, a, f);
+    }
+
+    private void Fertig(Fernfahrt x) { if (x.Aus is not null) return; if (x.Rechnet is null) Beginne(x); x.Aus = x.Rechnet!.GetAwaiter().GetResult(); x.Rechnet = null; }
+    /// <summary>Was bis heute geschah, kommt in die Welt.</summary>
+    private void Erfahre(Fernfahrt x, Fernausgang a)
+    {
+        if (a.Geschafft && a.Gipfeltag is { } g && g <= K.Heute) Eroeffne(x, a, g);
         while (x.Bekannt < a.Ereignisse.Count && a.Ereignisse[x.Bekannt] is var e && e.Tag <= K.Heute)
         {
             x.Bekannt++; if (e.Art != Fernart.Verletzt) { K.Leute.Stirbt(e.Wer, e.Art == Fernart.Tot ? Todesart.AmBerg : Todesart.Verschollen, x.Ziel, (Todesursache)e.Zahl); continue; } if (!K.Bestand.Lebt(e.Wer)) continue;
             int stufe = e.Zahl % 10; Melde(new AmBergVerletzt(e.Wer, (Zustandsart)(e.Zahl / 10), (Stufe)stufe, e.Tage)); if (stufe >= (int)Stufe.Mittel) K.Leute.Verletze(e.Wer, e.Tag.AddDays(e.Tage), stufe);
         }
-        if (K.Heute < x.Daheim || x.Bekannt < a.Ereignisse.Count) { MerkeNaechstes(x); return; }
-        _fahrten.Remove(nr); KommHeim(x, a, f);
     }
 
     private void KommHeim(Fernfahrt x, Fernausgang a, Fahrt f)
@@ -154,11 +171,12 @@ public sealed partial class Fernthema : FernPlatzhalter
 
     protected override void Schreibe(JsonObject teil)
     {
-        teil["fahrten"] = new JsonArray(_fahrten.Values.Select(x => (JsonNode?)x.Speichern()).ToArray()); var o = new JsonObject(); foreach (var g in _gegenden.Values) { g.Sichere(); if (!g.Zustand.Leer) o[g.Karte] = g.Zustand.Speichern(); } teil["berge"] = o; if (_namen.Count > 0) teil["namen"] = new JsonArray(_namen.Select(n => (JsonNode?)n).ToArray());
+        teil["fahrten"] = new JsonArray(_fahrten.Values.Select(x => (JsonNode?)x.Speichern()).ToArray()); var o = new JsonObject(); foreach (var g in _gegenden.Values) { g.Sichere(); if (!g.Zustand.Leer) o[g.Karte] = g.Zustand.Speichern(); } teil["berge"] = o; if (_bestzeit.Count > 0) teil["bestzeit"] = Bergzustand.Zahlen(_bestzeit.SelectMany(b => new[] { b.Key, b.Value })); if (_namen.Count > 0) teil["namen"] = new JsonArray(_namen.Select(n => (JsonNode?)n).ToArray());
     }
     protected override void Lies(JsonObject teil)
     {
         _fahrten.Clear(); foreach (var n in teil["fahrten"]!.AsArray()) { var x = Fernfahrt.Laden(n!.AsObject()); _fahrten[x.Nr] = x; } _gegenden.Clear(); foreach (var (karte, z) in teil["berge"]!.AsObject()) _gegenden[karte] = new Ferngegend(karte, Bergzustand.Laden(z!.AsObject()));
+        _bestzeit.Clear(); if (teil["bestzeit"] is JsonArray bz) foreach (var (nr, h) in Bergzustand.Paare(bz)) _bestzeit[nr] = h;
         _namen.Clear(); _nummer.Clear(); foreach (var n in teil["namen"]?.AsArray() ?? new JsonArray()) { _nummer[n!.GetValue<string>()] = _namen.Count; _namen.Add(n.GetValue<string>()); }
     }
     /// <summary>Ein Spielstand von vor den Etappenblättern: Fahrten, die der Platzhalter angefangen hat, fangen am Fuß des Bergs noch einmal an.</summary>

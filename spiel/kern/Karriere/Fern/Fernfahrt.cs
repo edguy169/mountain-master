@@ -53,6 +53,8 @@ internal sealed class Fernfahrt
     public required DateOnly Ab { get; init; } public required DateOnly Bis { get; init; }
     public required int Rueckweg { get; init; } public required bool Expedition { get; init; }
     public Fernausgang? Aus; public Task<Fernausgang>? Rechnet { get; set; }
+    /// <summary>An diesem Morgen ist für sie Schluss, egal wie weit sie sind: entführt, überfallen oder heimgeschickt (FIX-9). null, wenn nichts dazwischenkommt.</summary>
+    public DateOnly? Schluss { get; init; }
     /// <summary>So viele Ereignisse kennt die Welt schon.</summary>
     public int Bekannt;
     /// <summary>Der Spieler ist dort, das Team klettert gerade auf der Karte.</summary>
@@ -62,11 +64,11 @@ internal sealed class Fernfahrt
     public JsonObject Speichern()
     {
         if (Aus is null && Rechnet is not null) Aus = Rechnet.GetAwaiter().GetResult();
-        return new JsonObject { ["nr"] = Nr, ["karte"] = Karte, ["route"] = Route, ["ziel"] = Ziel, ["leute"] = Bergzustand.Zahlen(Leute.Prepend(Leiter)), ["zahlen"] = Bergzustand.Zahlen(new[] { Ab.DayNumber, Bis.DayNumber, Rueckweg, Expedition ? 1 : 0, Bekannt, AufKarte ? 1 : 0 }), ["aus"] = Aus?.Speichern() };
+        return new JsonObject { ["nr"] = Nr, ["karte"] = Karte, ["route"] = Route, ["ziel"] = Ziel, ["leute"] = Bergzustand.Zahlen(Leute.Prepend(Leiter)), ["zahlen"] = Bergzustand.Zahlen(new[] { Ab.DayNumber, Bis.DayNumber, Rueckweg, Expedition ? 1 : 0, Bekannt, AufKarte ? 1 : 0 }.Concat(Schluss is { } sch ? new[] { sch.DayNumber } : Array.Empty<int>())), ["aus"] = Aus?.Speichern() };
     }
     public static Fernfahrt Laden(JsonObject o)
     {
         var l = o["leute"]!.AsArray().Select(x => x!.GetValue<int>()).ToArray(); var z = o["zahlen"]!.AsArray().Select(x => x!.GetValue<int>()).ToArray();
-        return new Fernfahrt { Nr = o["nr"]!.GetValue<int>(), Karte = o["karte"]!.GetValue<string>(), Route = o["route"]!.GetValue<string>(), Ziel = o["ziel"]!.GetValue<string>(), Leiter = l[0], Leute = l[1..], Ab = DateOnly.FromDayNumber(z[0]), Bis = DateOnly.FromDayNumber(z[1]), Rueckweg = z[2], Expedition = z[3] != 0, Bekannt = z[4], AufKarte = z[5] != 0, Aus = o["aus"] is JsonObject a ? Fernausgang.Laden(a) : null };
+        return new Fernfahrt { Nr = o["nr"]!.GetValue<int>(), Karte = o["karte"]!.GetValue<string>(), Route = o["route"]!.GetValue<string>(), Ziel = o["ziel"]!.GetValue<string>(), Leiter = l[0], Leute = l[1..], Ab = DateOnly.FromDayNumber(z[0]), Bis = DateOnly.FromDayNumber(z[1]), Rueckweg = z[2], Expedition = z[3] != 0, Bekannt = z[4], AufKarte = z[5] != 0, Schluss = z.Length > 6 ? DateOnly.FromDayNumber(z[6]) : null, Aus = o["aus"] is JsonObject a ? Fernausgang.Laden(a) : null };
     }
 }

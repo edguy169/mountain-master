@@ -27,6 +27,8 @@ public sealed class Gelaende
     public Weltgeschichte? Geschichte { get; private set; }
     /// <summary>Dasselbe Gelände mit den Routen aus den Büchern.</summary>
     public Gelaende Grund { get; private set; }
+    /// <summary>Was nur an den Feldern hängt, wird hier einmal gerechnet und gilt für alle, die sich diese Felder teilen.</summary>
+    internal Gelaende Feldgrund { get; private set; }
     public IReadOnlyList<Bergort> Orte { get; }
     public IReadOnlyList<Wandnetz> Wandnetze { get; }
     public Hoehengitter? Hoehen { get; }
@@ -95,9 +97,10 @@ public sealed class Gelaende
 
     private Dictionary<string, Route> _routeNachId;
     private Dictionary<string, int[]> _routenAmZiel;
-    private Dictionary<int, int[]> _routenAmFeld;
-    private Dictionary<int, int>[] _platzInRoute;
-    private int[][] _abschnittJeGlied;
+    // Diese drei werden erst nachgeschlagen, wenn jemand fragt. Auf einem Etappenblatt stehen hunderte mögliche Linien, gefragt wird nach einer (FIX-9)
+    private Dictionary<int, int[]>? _routenAmFeld;
+    private Dictionary<int, int>?[] _platzInRoute;
+    private int[]?[] _abschnittJeGlied;
     private readonly Dictionary<int, int[]> _orteAmFeld;
     private readonly Dictionary<string, Wandnetz> _wandNachKurz;
     private readonly Umkreis _felderNah, _orteNah;
@@ -128,7 +131,7 @@ public sealed class Gelaende
         (Berg, SchrittHoehe) = BaueBerg(m.Nachbarn);
         m.PaareFreigeben();
 
-        Grund = this; SchlageRoutenNach();
+        Grund = this; Feldgrund = this; SchlageRoutenNach();
         _orteAmFeld = Orte.Where(o => o.Feld >= 0).GroupBy(o => o.Feld).ToDictionary(g => g.Key, g => g.Select(o => o.Nr).ToArray());
         _wandNachKurz = new Dictionary<string, Wandnetz>(StringComparer.Ordinal);
         foreach (var w in Wandnetze) _wandNachKurz.TryAdd(w.Kurz, w);
@@ -148,31 +151,31 @@ public sealed class Gelaende
         g.Routen = routen; g.SchlageRoutenNach(); return g;
     }
 
-    [System.Diagnostics.CodeAnalysis.MemberNotNull(nameof(_routeNachId), nameof(_routenAmZiel), nameof(_routenAmFeld), nameof(_platzInRoute), nameof(_abschnittJeGlied))]
+    /// <summary>Dieselben Felder mit anderen Routen, für ein Etappenblatt. Geteilt wird alles, was sich nie ändert.</summary>
+    internal Gelaende MitRouten(IReadOnlyList<Route> routen) { var g = (Gelaende)MemberwiseClone(); g.Grund = g; g.Feldgrund = Feldgrund; g._pendel = new(); g.Routen = routen; g.SchlageRoutenNach(); return g; }
+
+    [System.Diagnostics.CodeAnalysis.MemberNotNull(nameof(_routeNachId), nameof(_routenAmZiel), nameof(_platzInRoute), nameof(_abschnittJeGlied))]
     private void SchlageRoutenNach()
     {
         _routeNachId = new Dictionary<string, Route>(StringComparer.Ordinal);
         foreach (var r in Routen) _routeNachId.TryAdd(r.Id, r);
         _routenAmZiel = Routen.GroupBy(r => r.Ziel, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.Select(r => r.Nr).ToArray(), StringComparer.Ordinal);
-        var amFeld = new Dictionary<int, List<int>>();
-        _platzInRoute = new Dictionary<int, int>[Routen.Count];
-        _abschnittJeGlied = new int[Routen.Count][];
-        foreach (var r in Routen)
-        {
-            var platz = _platzInRoute[r.Nr] = new Dictionary<int, int>(r.Felder.Length);
-            for (int i = 0; i < r.Felder.Length; i++)
-                if (platz.TryAdd(r.Felder[i], i))
-                {
-                    if (!amFeld.TryGetValue(r.Felder[i], out var l)) amFeld[r.Felder[i]] = l = new List<int>();
-                    l.Add(r.Nr);
-                }
-            foreach (var p in r.Pendel) _pendel.TryAdd((r.Felder[p.Glied], r.Felder[p.Glied + 1]), p.Als(r));
-            var glied = _abschnittJeGlied[r.Nr] = new int[r.Felder.Length];
-            Array.Fill(glied, -1);
-            for (int a = 0; a < r.Abschnitte.Length; a++)
-                for (int i = Math.Max(0, r.Abschnitte[a].FelderVon); i <= Math.Min(r.Abschnitte[a].FelderBis, glied.Length - 1); i++) glied[i] = a;
-        }
-        _routenAmFeld = amFeld.ToDictionary(p => p.Key, p => p.Value.ToArray());
+        _platzInRoute = new Dictionary<int, int>?[Routen.Count]; _abschnittJeGlied = new int[]?[Routen.Count]; _routenAmFeld = null;
+        foreach (var r in Routen) foreach (var p in r.Pendel) _pendel.TryAdd((r.Felder[p.Glied], r.Felder[p.Glied + 1]), p.Als(r));
+    }
+    private Dictionary<int, int> PlaetzeIn(int route)
+    {
+        if (_platzInRoute[route] is { } da) return da; var f = Routen[route].Felder; var platz = new Dictionary<int, int>(f.Length); for (int i = 0; i < f.Length; i++) platz.TryAdd(f[i], i); return _platzInRoute[route] = platz;
+    }
+    private int[] AbschnitteIn(int route)
+    {
+        if (_abschnittJeGlied[route] is { } da) return da; var r = Routen[route]; var glied = new int[r.Felder.Length]; Array.Fill(glied, -1);
+        for (int a = 0; a < r.Abschnitte.Length; a++) for (int i = Math.Max(0, r.Abschnitte[a].FelderVon); i <= Math.Min(r.Abschnitte[a].FelderBis, glied.Length - 1); i++) glied[i] = a; return _abschnittJeGlied[route] = glied;
+    }
+    private Dictionary<int, int[]> AmFeld()
+    {
+        if (_routenAmFeld is { } da) return da; var l = new Dictionary<int, List<int>>(); foreach (var r in Routen) foreach (int f in r.Felder) { if (!l.TryGetValue(f, out var x)) l[f] = x = new List<int>(); if (x.Count == 0 || x[^1] != r.Nr) x.Add(r.Nr); }
+        return _routenAmFeld = l.ToDictionary(p => p.Key, p => p.Value.ToArray());
     }
 
     private static readonly double[] _jeMeter = Enumerable.Range(0, 65536).Select(l => l / 3500.0).ToArray();
@@ -225,11 +228,11 @@ public sealed class Gelaende
     /// <summary>Die Berge, zu denen es in dieser Gegend Routen gibt.</summary>
     public IReadOnlyCollection<string> Ziele => _routenAmZiel.Keys;
     /// <summary>Nummern der Routen, die über dieses Feld gehen.</summary>
-    public IReadOnlyList<int> RoutenAmFeld(int feld) => _routenAmFeld.GetValueOrDefault(feld) ?? Keine;
+    public IReadOnlyList<int> RoutenAmFeld(int feld) => AmFeld().GetValueOrDefault(feld) ?? Keine;
     /// <summary>Das wievielte Glied der Route das Feld ist, -1 wenn die Route dort nicht läuft.</summary>
-    public int PlatzInRoute(int route, int feld) => _platzInRoute[route].GetValueOrDefault(feld, -1);
+    public int PlatzInRoute(int route, int feld) => PlaetzeIn(route).GetValueOrDefault(feld, -1);
     /// <summary>Der Abschnitt, zu dem ein Glied der Route gehört, null wenn keiner.</summary>
-    public Abschnitt? AbschnittAn(int route, int glied) => _abschnittJeGlied[route][glied] is int a and >= 0 ? Routen[route].Abschnitte[a] : null;
+    public Abschnitt? AbschnittAn(int route, int glied) => AbschnitteIn(route)[glied] is int a and >= 0 ? Routen[route].Abschnitte[a] : null;
 
     /// <summary>Nummern der Orte (Gipfel, Hütten, Lager ...) auf diesem Feld.</summary>
     public IReadOnlyList<int> OrteAmFeld(int feld) => _orteAmFeld.GetValueOrDefault(feld) ?? Keine;

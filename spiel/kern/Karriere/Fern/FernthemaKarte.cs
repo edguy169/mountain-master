@@ -41,17 +41,18 @@ public sealed partial class Fernthema
         return g.Zustand.Begangen.Values.Select(b => new Neuroute(b.Route, b.Ziel, b.Name, b.Tag.Year, b.Wer, karte.Grund.Route(b.Route) is { Felder.Length: > 1 } || !passt || Blatt(karte.Ordner).Route(b.Route) is not { } r ? Array.Empty<int>() : Array.ConvertAll(r.Felder, f => Blatt(karte.Ordner).AufKarte[f]))).ToArray();
     }
 
+    public override DateOnly SeileBis(string karte) => _gegenden.TryGetValue(karte, out var g) && g.Zustand.SeileBis > 0 ? DateOnly.FromDayNumber(g.Zustand.SeileBis) : DateOnly.MinValue;
     public override void VonDerKarte()
     {
         var k = K.Kern; if (Hier is not { } karte || k.Welt is null || !HatKarte(karte, k)) return; var g = Gegend(karte); var b = g.Blatt(_regal); var h = k.Unterwegs.Rechnung.Stecken!.Speichern(); var linien = h["linien"]!.AsObject();
         // Haken auf eigenen Linien bleiben nur, wenn aus der Linie eine Route wurde. Dann kennt sie das Blatt
-        foreach (var (id, _) in linien.ToArray()) if (b.Route(id) is null) linien.Remove(id); h["neu"] = new JsonObject(); g.Neu(); g.Zustand.Haken = linien.Count == 0 ? null : h; g.Zustand.Seile = k.Unterwegs.Fixseile.Anzahl == 0 ? null : Bergzustand.SeilePlus(null, k.Unterwegs.Fixseile.Speichern(), Welt.Wetter.TagNr(K.Heute) - R.SeileTage); g.Zustand.Spur = k.Welt.Spuren.Abzug(); g.Zustand.Lager = Bergzustand.LagerUm(k.Lagerbuch.Speichern()["liste"], f => f, null, Welt.Wetter.TagNr(K.Heute) - R.SeileTage);
+        foreach (var (id, _) in linien.ToArray()) if (b.Route(id) is null) linien.Remove(id); h["neu"] = new JsonObject(); g.Neu(); g.Zustand.SeileBis = K.Heute.DayNumber; g.Zustand.Haken = linien.Count == 0 ? null : h; g.Zustand.Seile = k.Unterwegs.Fixseile.Anzahl == 0 ? null : Bergzustand.SeilePlus(null, k.Unterwegs.Fixseile.Speichern(), Welt.Wetter.TagNr(K.Heute) - R.SeileTage); g.Zustand.Spur = k.Welt.Spuren.Abzug(); g.Zustand.Lager = Bergzustand.LagerUm(k.Lagerbuch.Speichern()["liste"], f => f, null, Welt.Wetter.TagNr(K.Heute) - R.SeileTage);
     }
     private bool HatKarte(string karte, Spielkern k) => _regal.Kopf(karte) is { } kopf && kopf.KartenN == k.Gelaende!.N && WetterDa(karte);
 
     public override void RechneZuEnde(Fahrt f, Bergtour tour)
     {
-        if (!_fahrten.TryGetValue(f.Nr, out var x) || !x.AufKarte) throw new InvalidOperationException("Dieses Team kam nicht von einer fernen Tour"); tour.Laufe(); var leute = x.Leute.Select(n => K.Bestand[n].Kletterer).ToArray(); var r = Blatt(x.Karte).Route(x.Route)!; var auf = Blatt(x.Karte).AufKarte;
+        if (!_fahrten.TryGetValue(f.Nr, out var x) || !x.AufKarte) throw new InvalidOperationException("Dieses Team kam nicht von einer fernen Tour"); Fernlauf.LaufeBis(tour, x.Schluss); var leute = x.Leute.Select(n => K.Bestand[n].Kletterer).ToArray(); var r = Blatt(x.Karte).Route(x.Route)!; var auf = Blatt(x.Karte).AufKarte;
         x.Aus = new Fernlauf(x, leute, R, K.Saat, Array.Empty<(int, int, double, double)>(), _ => false).Auf(K.Kern).VonDerKarte(tour, auf[r.Felder[0]], auf[r.Felder[^1]]); x.Bekannt = 0; x.AufKarte = false; MerkeNaechstes(x);
     }
 

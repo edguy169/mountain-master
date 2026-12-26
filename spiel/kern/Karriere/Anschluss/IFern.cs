@@ -29,9 +29,21 @@ public interface IFern
     /// <summary>Alle Routen dieser Karte, die in dieser Welt seit 1963 zum ersten Mal jemand geklettert ist, mit ihren Feldern, wenn die Karte sie nicht schon als Route kennt.</summary>
     IReadOnlyList<Welt.Neuroute> Eroeffnet(Welt.Gelaende karte);
 
+    /// <summary>Die beste Zeit hinauf in dieser Welt, in Stunden, 0 ohne. Eine Expedition hat keine.</summary>
+    double Bestzeit(string route);
+    /// <summary>Bis zu welchem Tag schon nachgeholt ist, was Lawinen und Steine auf dieser Karte von den Fixseilen weggerissen haben, damit derselbe Stein nicht zweimal fällt.</summary>
+    DateOnly SeileBis(string karte);
+
     // ---- Bitten ----
     /// <summary>Rechnet diese Fahrt, die heute am Berg ankommt, bis zum Ende des Rückmarschs. Ist sie fertig, ruft es <see cref="IZeit.BeendeBerg"/>, an dem Tag, an dem es so weit ist.</summary>
     void Rechne(Fahrt f);
+    /// <summary>Dasselbe, aber am Morgen dieses Tages ist Schluss, egal wie weit sie sind. Wer sie wegholt, ruft an diesem Tag <see cref="BrichAb"/>. Sind sie vorher fertig, ist es wie sonst.</summary>
+    void RechneBis(Fahrt f, DateOnly schluss);
+    /// <summary>Diese Fahrt hört heute auf. Was bis heute geschah, gilt: Gipfel, Tote, Verletzungen, was sie gelernt haben und was am Berg blieb. Danach ist sie über <see cref="IZeit.BeendeBerg"/> vom Berg zurück. Nein, wenn sie hier niemand rechnet, dann ist nichts geschehen.</summary>
+    bool BrichAb(Fahrt f);
+
+    /// <summary>So lange hat jemand hinauf gebraucht. Behalten wird nur die beste Zeit.</summary>
+    void MerkeZeit(string route, double stunden);
 
     // ---- Der Spieler kommt auf eine Karte oder geht wieder ----
     /// <summary>
@@ -42,6 +54,7 @@ public interface IFern
     /// <summary>Der Spieler verlässt die Karte. Was dort steckt, hängt und an Spur liegt, gilt ab jetzt auch für die fernen Touren.</summary>
     void VonDerKarte();
     /// <summary>Ein Team, das mit <see cref="AufDieKarte"/> kam, ist noch unterwegs, aber der Spieler geht. Es klettert gleich auf der Karte zu Ende, und die Welt erfährt es an den richtigen Tagen. Muss vor <see cref="VonDerKarte"/> kommen.</summary>
+    /// <param name="tour">Hört die Fahrt vorher auf, klettern sie nur bis dahin.</param>
     void RechneZuEnde(Fahrt f, Entscheiden.Bergtour tour);
     /// <summary>Auf der geladenen Karte ist jemand eine Route als Erster geklettert. Ihr Blatt entsteht sofort und steht im Spielstand (P345).</summary>
     /// <param name="name">Leer heißt, sie bekommt wie bei den fernen Touren einen Namen nach dem Ersten.</param>

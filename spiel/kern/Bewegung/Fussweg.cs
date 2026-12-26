@@ -15,7 +15,7 @@ public static class Fussweg
     private const double SchnellstensMJeStunde = 6000;
 
     /// <summary>Die Felder von hier nach dort, null wenn es auf dieser Karte keinen Weg gibt.</summary>
-    public static int[]? Suche(Gelaende g, int von, int nach) => Bekannt.GetOrCreateValue(g).GetOrAdd((von, nach), k => Rechne(g, k.Item1, k.Item2));
+    public static int[]? Suche(Gelaende g, int von, int nach) => Bekannt.GetOrCreateValue(g.Feldgrund).GetOrAdd((von, nach), k => Rechne(g, k.Item1, k.Item2));
 
     private static int[]? Rechne(Gelaende g, int von, int nach)
     {

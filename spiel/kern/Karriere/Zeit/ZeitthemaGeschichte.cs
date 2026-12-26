@@ -10,22 +10,19 @@ public sealed partial class Zeitthema
     private readonly SortedSet<string> _vergeben = new(StringComparer.Ordinal);
     /// <summary>Wer seit 1963 auf welchem Achttausender stand (P318).</summary>
     private readonly SortedDictionary<string, SortedSet<int>> _aufAchttausendern = new(StringComparer.Ordinal);
-    /// <summary>Die beste bekannte Zeit hinauf je Route, in Stunden. Eine Expedition hat keine.</summary>
-    private readonly SortedDictionary<string, double> _bestzeit = new(StringComparer.Ordinal);
 
     private void VerbindeGeschichte()
     {
         Auf<Gipfel>(m => { MerkeErfolg(m); if (_hier.Length > 0 && Regal.KarteVon(m.Fahrt.Ziel) == _hier) Frische(m.Fahrt.Ziel, m.Ergebnis.Route); });
-        Auf<FerneTourVorbei>(m => { if (m.Stunden > 0 && !m.Expedition && m.Fahrt.Route.Length > 0) Zeit(m.Fahrt.Route, m.Stunden); });
+        Auf<FerneTourVorbei>(m => { if (m.Stunden > 0 && !m.Expedition && m.Fahrt.Route.Length > 0) K.Fern.MerkeZeit(m.Fahrt.Route, m.Stunden); });
         Auf<RouteEroeffnet>(m => { if (_hier.Length > 0 && Regal.KarteVon(m.Ziel) == _hier) Frische(m.Ziel, m.Route); });
     }
-    private void Zeit(string route, double stunden) { if (!_bestzeit.TryGetValue(route, out double h) || stunden < h) _bestzeit[route] = Math.Round(stunden, 2); }
 
     /// <summary>Was an diesem Gipfel das erste Mal war. Für die Tour des Spielers sagt es die genaue Wertung, für alle anderen Fahrt und Ergebnis.</summary>
     private void MerkeErfolg(Gipfel m)
     {
         var e = m.Ergebnis; var r = K.Kern.Wertregeln; if (r.AngabeZu(m.Fahrt.Ziel) is not { } b) return;
-        if (e.Wertung is { } w) foreach (var l in w.Leute.SelectMany(p => p.Leistungen)) { foreach (var p in l.Preise) Vergib(p.Name, b.Name); if (l.Gipfel.Count == 1 && l.Stunden > 0) Zeit(l.Gipfel[0].Weg, l.Stunden); }
+        if (e.Wertung is { } w) foreach (var l in w.Leute.SelectMany(p => p.Leistungen)) { foreach (var p in l.Preise) Vergib(p.Name, b.Name); if (l.Gipfel.Count == 1 && l.Stunden > 0) K.Fern.MerkeZeit(l.Gipfel[0].Weg, l.Stunden); }
         if (m.Oben.Any(x => K.Bestand.Finde(x)?.Kletterer.Frau == true)) { _vergeben.Add("frau|" + b.Id); if (e.Route.Length > 0) _vergeben.Add("frau|" + b.Id + "|" + e.Route); }
         if (!b.Hauptgipfel8000) return; if (!_aufAchttausendern.TryGetValue(b.Id, out var l8)) _aufAchttausendern[b.Id] = l8 = new(); l8.UnionWith(m.Oben);
         if (r.IstWinter(e.Gipfeltag ?? K.Heute, b.Breite)) Vergib("achttausender_winter|" + b.Name, b.Name);
@@ -41,7 +38,7 @@ public sealed partial class Zeitthema
     /// <summary>Alles, was die Karte des Spielers von dieser Welt wissen muss. Neue Routen kommen von den fernen Touren, erste Besteigungen und Rekorde aus der Chronik, der Rest von hier.</summary>
     private Weltgeschichte Geschichte(Gelaende g)
     {
-        var w = new Weltgeschichte(); foreach (var r in K.Fern.Eroeffnet(g)) w.Dazu(r); foreach (string p in _vergeben) w.Vergeben(p); foreach (var r in g.Routen) if (_bestzeit.TryGetValue(r.Id, out double h)) w.Zeit(r.Id, h); foreach (var r in w.Routen) if (_bestzeit.TryGetValue(r.Id, out double h)) w.Zeit(r.Id, h);
+        var w = new Weltgeschichte(); foreach (var r in K.Fern.Eroeffnet(g)) w.Dazu(r); foreach (string p in _vergeben) w.Vergeben(p); foreach (string r in g.Routen.Select(r => r.Id).Concat(w.Routen.Select(r => r.Id))) if (K.Fern.Bestzeit(r) is > 0 and var h) w.Zeit(r, h);
         foreach (string z in g.Ziele) Trage(w, z); return w;
     }
     private void Trage(Weltgeschichte w, string ziel)
@@ -56,17 +53,15 @@ public sealed partial class Zeitthema
     /// <summary>Der Spieler ist noch am Berg und jemand anderes war dort der Erste. Neue Felder bekommt seine Karte erst beim nächsten Mal, aber Rekorde zählen ab sofort richtig.</summary>
     private void Frische(string ziel, string route)
     {
-        if (K.Kern.Gelaende is not { Geschichte: { } w } g || K.Kern.Welt is null) return; foreach (var r in K.Fern.Eroeffnet(g)) w.Dazu(r); foreach (string p in _vergeben) w.Vergeben(p); if (_bestzeit.TryGetValue(route, out double h)) w.Zeit(route, h); Trage(w, ziel); K.Kern.Tourwertung.Buch.Neues(ziel, route);
+        if (K.Kern.Gelaende is not { Geschichte: { } w } g || K.Kern.Welt is null) return; foreach (var r in K.Fern.Eroeffnet(g)) w.Dazu(r); foreach (string p in _vergeben) w.Vergeben(p); if (K.Fern.Bestzeit(route) is > 0 and var h) w.Zeit(route, h); Trage(w, ziel); K.Kern.Tourwertung.Buch.Neues(ziel, route);
     }
 
     private void SchreibeGeschichte(JsonObject teil)
     {
         if (_vergeben.Count > 0) teil["vergeben"] = new JsonArray(_vergeben.Select(p => (JsonNode?)p).ToArray()); if (_aufAchttausendern.Count > 0) teil["achttausender"] = new JsonObject(_aufAchttausendern.Select(p => KeyValuePair.Create(p.Key, (JsonNode?)Fern.Bergzustand.Zahlen(p.Value))));
-        if (_bestzeit.Count > 0) teil["bestzeit"] = new JsonObject(_bestzeit.Select(p => KeyValuePair.Create(p.Key, (JsonNode?)JsonValue.Create(p.Value))));
     }
     private void LiesGeschichte(JsonObject teil)
     {
         _vergeben.Clear(); foreach (var p in teil["vergeben"]?.AsArray() ?? new()) _vergeben.Add(p!.GetValue<string>()); _aufAchttausendern.Clear(); foreach (var (z, l) in teil["achttausender"]?.AsObject() ?? new()) _aufAchttausendern[z] = new(l!.AsArray().Select(x => x!.GetValue<int>()));
-        _bestzeit.Clear(); foreach (var (r, h) in teil["bestzeit"]?.AsObject() ?? new()) _bestzeit[r] = h!.GetValue<double>();
     }
 }

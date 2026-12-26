@@ -274,14 +274,16 @@ public sealed class Bergbild
     public void Bereite()
     {
         _pendel ??= Pendelnetz.Von(_g, _r.Pendeln); _pendelHer ??= _pendel.Values.SelectMany(x => x).GroupBy(p => p.Nach).ToDictionary(x => x.Key, x => x.ToArray()); _hin ??= new double[_g.N]; _hinRunde ??= new int[_g.N];
-        if (_knapp is not null) return; var knapp = new List<(int, int, double)>(); var (von, nachbar, stunden) = (_b.NachbarVon, _b.Nachbar, _b.Stunden);
-        for (int f = 0; f < _g.N; f++) for (int s = von[f]; s < von[f + 1]; s++) if (stunden[s] < Luft * Geradeaus(f, nachbar[s])) knapp.Add((f, nachbar[s], stunden[s]));
-        _knapp = knapp.ToArray();
+        _knapp ??= Knappe.GetValue(_g.Feldgrund, _ =>
+        {
+            var knapp = new List<(int, int, double)>(); var (von, nachbar, stunden) = (_b.NachbarVon, _b.Nachbar, _b.Stunden);
+            for (int f = 0; f < _g.N; f++) for (int s = von[f]; s < von[f + 1]; s++) if (stunden[s] < Luft * Geradeaus(f, nachbar[s])) knapp.Add((f, nachbar[s], stunden[s])); return knapp.ToArray();
+        });
     }
 
     /// <summary>So viel von der geraden Strecke rechnet die erste Suche als Mindestes. Die Felder liegen selten näher beieinander, als ihre Mitten vermuten lassen, die wenigen stehen in _knapp.</summary>
     private const double Luft = .9;
-    private (int Von, int Nach, double Stunden)[]? _knapp;
+    private (int Von, int Nach, double Stunden)[]? _knapp; private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<Welt.Gelaende, (int Von, int Nach, double Stunden)[]> Knappe = new();
     /// <summary>Stunden für den geraden Weg über leichtes Gelände, wie in Gelaende.BaueBerg ohne das Hinunter. Schneller geht es nirgends.</summary>
     private double Geradeaus(int a, int b) { double x = _g.X[a] - _g.X[b], y = _g.Y[a] - _g.Y[b]; return Math.Max(0, _g.Z[b] - _g.Z[a]) / 350.0 + Math.Sqrt(x * x + y * y) / 3500; }
 

@@ -44,14 +44,14 @@ public sealed class WeltAmBerg
     public WeltAmBerg(Datenbestand daten, Gelaende gelaende, int jahr, long saat)
     {
         Gelaende = gelaende;
-        Ausruestung = new Ausruestung(daten["ausruestung"]);
+        Ausruestung = daten.Einmal(() => new Ausruestung(daten["ausruestung"]));
         Jahr = new Weltjahr(daten, Ausruestung, gelaende, jahr);
         Wetter = Wetter.Aus(daten, saat);
         Vorhersage = new Vorhersage(Wetter, daten["werte_nach_jahr"]);
         Zone = Wetter.ZoneVon(gelaende) ?? Notzone ?? throw new InvalidDataException($"Keine Wetterzone für {gelaende.Ordner}");
         Schnee = new Schnee(gelaende, Wetter, Zone, daten["schnee"]);
         Talwind = new Talwind(daten["lager"]); Spuren = new Spuren(Schnee);
-        Regeln = new Wissensregeln(daten["wissen_und_wege"], daten["wissen_lernen"]);
+        Regeln = daten.Einmal(() => new Wissensregeln(daten["wissen_und_wege"], daten["wissen_lernen"]));
         Szene = new Szenewissen(gelaende, Jahr);
         Feldschaetzung = new Feldschaetzung(gelaende, Regeln);
         Sicht = new Sicht(gelaende, Regeln);
