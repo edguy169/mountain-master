@@ -129,6 +129,8 @@ public sealed partial class Expedition
         x.Unterwegs += stunden; NimmtSchmerztablette(x, von, uhr); double a = HoeheVon(von), z = HoeheVon(bis); var s = new Stueck { Kletterer = x.Nummer, Tag = Heute, Uhr = uhr % 24, Stunden = stunden, FeldVon = Lager[Math.Min(von, Letztes)].Feld, FeldBis = Lager[Math.Min(bis, Letztes)].Feld, HoeheVon = a, HoeheBis = z, Art = Stueckart.Gehen, Schnee = Schneestufe.Knoecheltief, FertigeSpur = true, LastAnteil = last };
         double steil = z > a ? b.Steil : 0; var luft = Berg.Luft((a + z) / 2, Heute, uhr % 24); K.Bewege(x.M.Koerper, s with { Stunden = stunden * (1 - steil) }, luft, _w, Meldungen, true); if (steil > 0 && x.M.Lebt) K.Bewege(x.M.Koerper, s with { Stunden = stunden * steil, AmFixseil = true, Wert = (int)b.Schwerste }, luft, _w, Meldungen, true);
     }
+    private const double SturmPunkte = 1.5;       // wie im Konzept beim Klettern im Sturm
+    private const double RutschTot = .8;          // ANNAHME: wie beim Sturz vom Firngrat, unten hält oft nichts mehr
     private enum Richtung : byte { HinUndHer, Hinauf, Hinunter }
     /// <summary>
     /// Was ihm auf diesem Weg droht. Steine, Eis und Lawinen treffen jeden gleich, der gleich lange darunter ist. Stürzen kann jeder verschieden oft: Es zählt, was ihm gegenüber einem ausgeruhten Kletterer fehlt, also Müdigkeit, Höhe, Kälte und Dunkelheit, und wo keine Seile hängen, auch sein Können (EICHEN-C).
@@ -136,10 +138,11 @@ public sealed partial class Expedition
     private (double Chance, double Tot, Func<double, Unfallursache> Zieh)? Droht(Expeditionsteilnehmer x, Etappenblick b, double uhr, double mal, Richtung weg)
     {
         if (b.Hin is not { } hin || b.Her is not { } her) return (b.Chance * mal, b.Tot, b.Zieh);
-        var teile = new double[6]; double tot = 0, summe = 0; var k = x.M.Koerper; double kalt = k.Wie(Zustandsart.Unterkuehlung) switch { Stufe.Keine => 0, Stufe.Leicht => .5, _ => 1.5 }, dunkel = uhr % 24 is < 5 or > 19 ? .5 : 0;
+        var teile = new double[6]; double tot = 0, summe = 0; var k = x.M.Koerper; double kalt = k.Wie(Zustandsart.Unterkuehlung) switch { Stufe.Keine => 0, Stufe.Leicht => .5, _ => 1.5 }, dunkel = uhr % 24 is < 5 or > 19 ? .5 : 0; if (x.Heute == Tagwerk.Gipfelgang && Berg.ObenSturm(Heute, uhr)) dunkel += SturmPunkte;
         foreach (var (w, an) in new[] { (hin, weg != Richtung.Hinunter), (her, weg != Richtung.Hinauf) }) if (an)
         {
             double fehlt = k.Stellenabzug(HoeheVon(x.Wo)) - w.Abzug + kalt + dunkel, hier = 0; fehlt = b.Seile ? fehlt / 2 : fehlt + w.Koennen - k.Koennen(b.Eis ? Faehigkeit.Eis : Faehigkeit.Fels);
+            if (w.Rutscht is { } rutscht) { double c = Math.Min(.5, mal * rutscht(k.Stellenabzug(HoeheVon(x.Wo)) - w.HangAbzug + kalt + dunkel + w.Koennen - k.Koennen(Faehigkeit.Eis))); teile[0] += c; hier += c; tot += c * RutschTot - c * w.Tot; }
             for (int i = 0; i < 6; i++) { double c = Math.Min(.9, w.Droht[i] * mal * (i == 0 ? w.Sturz(fehlt) : 1)); teile[i] += c; hier += c; } summe += hier; tot += hier * w.Tot;
         }
         double heil = 1; foreach (double c in teile) heil *= 1 - Math.Min(1, c);
@@ -213,11 +216,12 @@ public sealed partial class Expedition
         double los = L.Aufbruch(f, hinauf, b.Gefroren * t.Max(Tempo)) ?? 0, umkehr = L.Umkehrzeit(f.Nummer == Leiter ? f : chef, 18.5, hinunter), oben = Math.Max(0, los) + hinauf * _w.Uniform(.9, 1.25); Melde("berg.umkehrzeit_ausgemacht", Math.Max(0, los), Letztes, werte: new object[] { umkehr }, dazu: Nr(t));
         void Schluss(bool geschafft, Umkehrgrund grund = Umkehrgrund.Keiner) { foreach (var x in t) LegtFlaschenAb(x); an.Zurueck = true; an.Geschafft = geschafft; an.Grund = grund; }
         Umkehrgrund Warum(double rest) => t.Any(x => !x.M.Lebt || Koerperregeln.Schlimmste(x.M.Koerper) >= Stufe.Mittel) ? Umkehrgrund.Unfall : t.Any(x => x.M.Koerper.Energie < 1.2 * Kosten(x, rest, hinunter, b)) ? Umkehrgrund.Kraft : Umkehrgrund.Verhaeltnisse;
-        void Um(double uhr, Umkehrgrund grund) { Melde("berg.umkehr", uhr, Letztes, werte: new[] { Ort(Letztes + 1) }, dazu: Nr(t)); foreach (var x in t.Where(x => x.M.Lebt)) Geht(x, Letztes + 1, Letztes, hinunter * .6, uhr, .1, b); foreach (var x in t.Where(x => x.M.Lebt).ToArray()) Trifft(x, b, uhr + hinunter * .3, t, b.Her is null ? .2 : .5, Richtung.Hinunter); Schluss(false, grund); }
+        void Um(double uhr, Umkehrgrund grund) { hinunter *= Berg.ObenSturm(Heute, uhr) ? 1.5 : 1; Melde("berg.umkehr", uhr, Letztes, werte: new[] { Ort(Letztes + 1) }, dazu: Nr(t)); foreach (var x in t.Where(x => x.M.Lebt)) Geht(x, Letztes + 1, Letztes, hinunter * .6, uhr, .1, b); foreach (var x in t.Where(x => x.M.Lebt).ToArray()) Trifft(x, b, uhr + hinunter * .3, t, b.Her is null ? .2 : .5, Richtung.Hinunter); Schluss(false, grund); }
         foreach (var x in t) NutzeAb(x, b, t, true); SchwererTag(Tourlage.WeiterOderUmkehren, t);
         // Vor dem Losgehen und auf halbem Weg reden sie, ob sie weitergehen
         for (int halb = 0; halb < 2; halb++)
         {
+            if (halb == 1 && Berg.ObenSturm(Heute, los + hinauf / 2)) { Um(los + hinauf / 2, Umkehrgrund.Wetter); return; }          // das Wetter schlägt um
             pers = t.Where(x => x.M.Lebt).Select(Jetzt).ToArray(); if (pers.Length == 0) { Schluss(false, Umkehrgrund.Unfall); return; } double rest = halb == 0 ? hinauf : hinauf / 2;
             var wege = pers.Select(p => { var x = Von(p.Nummer); double kosten = Kosten(x, rest, hinunter, b); return (IReadOnlyList<Moeglichkeit>)new[] { Sicht(b, p, kosten <= 0 ? 9 : x.M.Koerper.Energie / kosten) with { Stunden = rest, Chance = b.Chance * (halb == 0 ? 1 : .6) }, new Moeglichkeit(Was.Umkehren) { Stunden = hinunter * halb / 2, Chance = b.Chance * .2 * halb, ZumZiel = false } }; }).ToArray();
             var be = E.Einigen(pers, wege, pers.Select(p => E.Grenze(p, Umstand(Von(p.Nummer), Letztes, halb > 0))).ToArray(), Lagenart.NeueStelle, pers.FirstOrDefault(p => p.Nummer == fuehrer.Nummer), Gruppenart.Expedition, Rolle(Teamrolle.Kletterchef) is int kc ? pers.FirstOrDefault(p => p.Nummer == kc) : null, auftrag: true, eis: b.Eis);
@@ -235,7 +239,8 @@ public sealed partial class Expedition
             if (!frei) { Melde("berg.umkehrzeit_gebrochen", umkehr, Letztes, new[] { fuehrer.Nummer }, new object[] { umkehr }); Folge(fuehrer.Nummer, Leiter, Folgeart.AbspracheGebrochenGutGegangen); }
         }
         foreach (var x in t) { x.WarOben = true; G.Erlebt(x.M.Koerper, x.M.Gemuet, x.M.Wesen, Erlebnis.ZielGeschafft, Uhr(oben % 24), _w, (int)x.M.Ziel); } Melde("berg.gipfel", oben % 24, Letztes, werte: new[] { Ort(Letztes + 1), oben % 24 }, dazu: Nr(t)); Gipfel.Add((Heute, Nr(t))); Geschafft(t);
-        foreach (var x in t.ToArray()) { Geht(x, Letztes + 1, Letztes, hinunter * (dunkel ? 1.5 : 1), oben, .1, b); Trifft(x, b, oben + hinunter / 2, t, b.Her is null ? dunkel ? .8 : .4 : dunkel ? 1.5 : 1, Richtung.Hinunter); }
+        bool sturm = Berg.ObenSturm(Heute, oben + hinunter / 2); if (sturm) { Melde("berg.sturm", (oben + 1) % 24, Letztes, dazu: Nr(t)); dunkel |= oben + 1.5 * hinunter > 19; }
+        foreach (var x in t.ToArray()) { Geht(x, Letztes + 1, Letztes, hinunter * (dunkel ? 1.5 : 1) * (sturm ? 1.5 : 1), oben, .1, b); Trifft(x, b, oben + hinunter / 2, t, b.Her is null ? dunkel ? .8 : .4 : dunkel ? 1.5 : 1, Richtung.Hinunter); }
         Schluss(true);
     }
     /// <summary>Zusammen oben: Ist es für beide ein großes Ziel, zählt es mehr (P130).</summary>

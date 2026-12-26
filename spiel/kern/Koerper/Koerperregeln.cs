@@ -32,7 +32,7 @@ public sealed partial class Koerperregeln
     private readonly double _dauerJahre, _dauerJahreBis;
     // Auszehrung
     private readonly double[] _zehrAb, _zehr, _festAb, _fest;
-    private readonly double _zehrFlasche, _zehrNie, _festHoehle;
+    private readonly double _zehrFlasche, _zehrNie, _festHoehle, _basisBis;
     /// <summary>So oft wacht man nachts rechtzeitig auf, wenn man normal schläft.</summary>
     internal double RechtzeitigWach { get; }
     private readonly Tabelle _zehrKoennen;
@@ -82,7 +82,7 @@ public sealed partial class Koerperregeln
 
         var a = d.GetProperty("auszehrung");
         (_zehrAb, _zehr) = Reihe(a.GetProperty("je_woche_ab_m")); (_festAb, _fest) = Reihe(a.GetProperty("festsitzen_je_tag_ab_m")); (_zurueckAb, _zurueck) = Reihe(a.GetProperty("zurueck_je_woche"));
-        _zehrKoennen = new Tabelle(a.GetProperty("nach_koennen")); _zehrFlasche = Z(a, "mit_flasche_mal"); _zehrNie = Z(a, "nie_unter"); _festHoehle = Z(a, "festsitzen_schneehoehle_ohne_schlafsack_mal");
+        _zehrKoennen = new Tabelle(a.GetProperty("nach_koennen")); _zehrFlasche = Z(a, "mit_flasche_mal"); _basisBis = Z(a, "basislager_bis_m"); _zehrNie = Z(a, "nie_unter"); _festHoehle = Z(a, "festsitzen_schneehoehle_ohne_schlafsack_mal");
         double appetit = Z(a, "appetit");
 
         _energieAbzug = new Tabelle(d.GetProperty("energie_abzug_klettern"));
@@ -365,7 +365,7 @@ public sealed partial class Koerperregeln
         double hoch = Math.Max(t.Schlafhoehe, t.HoechsterPunkt ?? k.HoechsterHeute);
         PasseAn(k, t.Schlafhoehe, hoch, k.SchliefMitFlasche, m);
         Oedem(k, t, r, m);
-        if (!k.Tot) Zehre(k, t.Schlafhoehe, k.SchliefMitFlasche);
+        if (!k.Tot) Zehre(k, t.Wo == Aufenthalt.Basislager && t.Schlafhoehe <= _basisBis ? Math.Min(t.Schlafhoehe, 5000) : t.Schlafhoehe, k.SchliefMitFlasche);          // im Basislager kommt es zurück, auch wenn es wie am Cho Oyu etwas über 5.500 m liegt (P60, EICHEN-C)
         if (!k.Tot) IssUndTrink(k, t, m);
         if (!k.Tot) HitzeAmTag(k, m);
         if (!k.Tot) Krankheiten(k, t, hoch, r, m);

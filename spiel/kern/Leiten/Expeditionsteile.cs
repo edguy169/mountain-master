@@ -164,6 +164,9 @@ public sealed record Wegblick(double[] Droht, double Tot, double Summe, double A
 {
     /// <summary>Wievielmal so oft einer stürzt, dem so viele Punkte fehlen.</summary>
     public required Func<double, double> Sturz { get; init; }
+    /// <summary>Wie oft einer beim Gehen am steilen Firnhang ausrutscht und nicht mehr bremsen kann, dem gegenüber dem gewöhnlichen Kletterer so viele Punkte fehlen. null, wo es keinen gibt.</summary>
+    public Func<double, double>? Rutscht { get; init; }
+    public double HangAbzug { get; init; }
 }
 
 /// <summary>Was die Expedition vom Berg und vom Wetter braucht.</summary>
@@ -175,6 +178,8 @@ public interface IExpeditionsberg
     Etappenblick Etappe(int von, DateOnly tag, bool flasche);
     /// <summary>Stürmt es am Gipfel, obwohl der Himmel klar ist? Dann bleibt die Gipfelgruppe im Zelt.</summary>
     bool ObenSturm(DateOnly tag) => false;
+    /// <summary>Stürmt es zu dieser Stunde am Gipfel? Das Wetter kann umschlagen, während sie unterwegs sind.</summary>
+    bool ObenSturm(DateOnly tag, double stunde) => false;
     /// <summary>Das Wetter dort oben an diesem Tag.</summary>
     Umgebung Luft(double hoehe, DateOnly tag, double stunde);
     /// <summary>Hat eine Lawine, Eis oder eine Wechte das Lager auf diesem Feld weggerissen? Danach ist der Platz wieder frei.</summary>

@@ -35,6 +35,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
         return f.ToArray();
     }
 
+    public bool ObenSturm(DateOnly tag, double stunde) => _welt.WetterAn(Hinauf.Stellen[^1].FeldBis, stunde >= 24 ? tag.AddDays(1) : tag, stunde % 24) is var w && (w.Wind >= Windstufe.Sturm || w.Phase == Phase.Sturm);
     public bool ObenSturm(DateOnly tag) => _welt.WetterAn(Hinauf.Stellen[^1].FeldBis, tag, 6).Wind >= Windstufe.Sturm;
     public Phase Wetter(DateOnly tag) => _welt.Vorhersage.Tagesphase(_zone, tag);
     public IReadOnlyList<Phase> Vorhersage(DateOnly heute, int tage, double risiko) => _welt.Vorhersage.Fuer(_zone, heute, tage, _quelle, risiko);
@@ -64,14 +65,14 @@ public sealed class Expeditionskarte : IExpeditionsberg
         // Hinauf und hinunter zählt getrennt, denn wer nur hinaufzieht, ist auch nur einmal darunter (EICHEN-C)
         var r = _v.U.Rechnung.R; Wegblick Richtung((double Std, Bedrohung? Droht)[] weg, bool ab)
         {
-            var oft = new double[6]; double schlimm = 0, toedlich = 0, su = 0, gew = 0, ab0 = 0; var (dd, hh) = Vorausschau.Zeit(wann); bool eisig = _g.Fels[Hinauf.Stellen[schwerste].FeldVon] == 0;
+            var oft = new double[6]; double hangSumme = 0, hangMeter = 0, schlimm = 0, toedlich = 0, su = 0, gew = 0, ab0 = 0; var (dd, hh) = Vorausschau.Zeit(wann); var w0 = (flasche && !ab ? _mitLuft : _wer)[0].Koerper; bool eisig = _g.Fels[Hinauf.Stellen[schwerste].FeldVon] == 0;
             for (int i = 0; i < n; i++)
             {
                 if (weg[i].Droht is not { } d) continue; var st = Hinauf.Stellen[Lager[von] + i]; var w1 = (flasche && !ab ? _mitLuft : _wer)[0].Geher; double sturz = frei || !st.Klettern ? d.Sturz : d.Sturz * FixseilSturz, m = _v.U.Rechnung.Summe(w1, ab ? Zurueck(Lager[von] + i) : st, dd, hh, ab, true).Summe, gross = d.Schlimm <= 0 ? 0 : Math.Min(1, d.Tot / d.Schlimm);
-                double rutscht = Rutscht(st, m, frei); sturz = 1 - (1 - sturz) * (1 - rutscht); var teile = new[] { sturz, d.Stein, d.Serac, d.Lawine, d.Spalte, d.Blitz }; double hier = 1; for (int k = 0; k < 6; k++) { oft[k] += teile[k]; ursache[k] += teile[k]; hier *= 1 - teile[k]; }
+                double hang = Hang(st, frei); if (hang > 0) { hangSumme += hang * m; hangMeter += hang; } var teile = new[] { sturz, d.Stein, d.Serac, d.Lawine, d.Spalte, d.Blitz }; double hier = 1; for (int k = 0; k < 6; k++) { oft[k] += teile[k]; ursache[k] += teile[k]; hier *= 1 - teile[k]; }
                 hier = 1 - hier; heil *= 1 - hier; summe += hier; schlimm += hier; double t = hier * gross; toedlich += t; tot += t; double gw = Math.Max(1e-7, sturz); su += gw * m; ab0 += gw * w1.Koerper.Stellenabzug(_g.Z[st.FeldVon]); gew += gw;
             }
-            double mitte = gew <= 0 ? 2 : su / gew; return new(oft, schlimm <= 0 ? .5 : Math.Clamp(toedlich / schlimm, 0, 1), mitte, gew <= 0 ? 0 : ab0 / gew, eisig ? Koennen.Eis : Koennen.Fels) { Sturz = fehlt => r.Sturz(Math.Min(mitte, 2) - fehlt) / r.Sturz(Math.Min(mitte, 2)) };
+            double mitte = gew <= 0 ? 2 : su / gew; return new(oft, schlimm <= 0 ? .5 : Math.Clamp(toedlich / schlimm, 0, 1), mitte, gew <= 0 ? 0 : ab0 / gew, eisig ? Koennen.Eis : Koennen.Fels) { Sturz = fehlt => r.Sturz(Math.Min(mitte, 2) - fehlt) / r.Sturz(Math.Min(mitte, 2)), Rutscht = hangMeter <= 0 || RutschtMal <= 0 ? null : fehlt => RutschtMal * r.Sturz(hangSumme / hangMeter - fehlt) * hangMeter / 100, HangAbzug = w0.Stellenabzug(_g.Z[Hinauf.Stellen[Lager[von]].FeldVon]) };
         }
         var hinauf = Richtung(hin, false); var hinab = Richtung(her, true);
         int u = 0; for (int k = 1; k < 6; k++) if (ursache[k] > ursache[u]) u = k; int f = Hinauf.Stellen.Count == 0 ? 0 : Hinauf.Stellen[schwerste].FeldVon;
@@ -81,10 +82,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
     /// Am Firnhang kann man auch ausrutschen, wo man geht (Konzept: „Abrutschen“, im harten Firn hält der Pickel fast nichts). Gestürzt wird so oft wie beim Klettern mit derselben Summe, und nur ein Teil lässt sich nicht mehr bremsen.
     /// ANNAHME: Das zählt ab 25 Grad. Ausgeruht passiert es fast nie, erschöpft oft, das rechnet die Expedition für jeden dazu (EICHEN-C).
     /// </summary>
-    private double Rutscht(Stelle st, double summe, bool frei)
-    {
-        if (st.Klettern || !frei || RutschtMal <= 0) return 0; double lang = 0; foreach (var g in st.Glieder) if (_g.Steil[g.Feld] >= 25 && (_v.U.Rechnung.IstFirn(g.Feld) || _v.U.Rechnung.IstEis(g.Feld))) lang += g.LaengeM; return lang <= 0 ? 0 : RutschtMal * _v.U.Rechnung.R.Sturz(summe) * lang / 100;
-    }
+    private double Hang(Stelle st, bool frei) { if (st.Klettern || !frei) return 0; double lang = 0; foreach (var g in st.Glieder) if (_g.Steil[g.Feld] >= 25 && (_v.U.Rechnung.IstFirn(g.Feld) || _v.U.Rechnung.IstEis(g.Feld))) lang += g.LaengeM; return lang; }
     public double RutschtMal { get; init; }
     /// <summary>So viel vom eigenen Sturz bleibt am Fixseil.</summary>
     public double FixseilSturz { get; init; }

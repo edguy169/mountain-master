@@ -56,6 +56,7 @@
   "mit_flasche_mal": 0.5,
   "appetit": 0.12,
   "zurueck_je_woche": {"0": 25, "4500": 10},
+  "_basislager": "EICHEN-C, ANNAHME: Bis zu dieser Höhe zählt das Basislager als Basislager, dort kommen 10 je Woche zurück", "basislager_bis_m": 5800,
   "nie_unter": 30,
   "festsitzen_je_tag_ab_m": {"7000": 5, "7500": 19, "8000": 38, "8500": 60},
   "festsitzen_schneehoehle_ohne_schlafsack_mal": 2
