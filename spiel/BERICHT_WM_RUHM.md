@@ -8,7 +8,7 @@ Alle fünf Pakete sind gebaut, die Anfragen 32 und 41 sind erledigt, ebenso 55 u
 
 **Die Seiten dafür fehlen noch.** Alles unten ist im Spiel da und rechnet mit, aber Zeitung, Post, Hall of Fame, Rückblick und Vermarktung kann der Spieler erst öffnen, wenn das Thema Seiten sie baut (Anfragen 44 bis 48). Fragen, Termine und der Rückblick am Monatsende kommen schon jetzt über die vorhandenen Wege.
 
-**Die Probe über 50 Jahre zeigt, dass ohne die Themen Planung und Expeditionen kaum jemand groß wird.** Mehr dazu unten.
+**Die Probe über 50 Jahre zeigt lebendige Alpen, aber keine Rekorde auf den Achttausendern.** Dorthin fahren viele, oben kommt fast niemand an. Das hängt an den Expeditionen und nicht am Ruhm, mehr dazu unten.
 
 ## Stand der Pakete
 
@@ -103,43 +103,49 @@ Alle Fragen und Beschäftigungen gibt es. Eine eigene Seite, auf der man sieht, 
 
 ## Probe über 50 Jahre ohne Spieler
 
-Eine Welt mit 1.000 Leuten, nichts daran gedreht.
+Eine Welt mit 1.000 Leuten, mit den Themen Planung und Beziehungen, aber noch ohne Expeditionen. Nichts daran gedreht.
 
 **Wann die großen Ziele fallen**
 
 | Jahr | Was |
 |---|---|
-| 1963 | Die Ersten aus einem neuen Land auf dem Everest |
-| 1982 | Cerro Torre und Annapurna Middle Peak zum ersten Mal bestiegen |
-| 1983 | K2 ohne Sauerstoff |
-| nie | Shishapangma, Everest ohne Sauerstoff, Everest allein, irgendein Achttausender im Winter, alle 14 Achttausender, Seven Summits |
+| 1963 | Cerro Torre zum ersten Mal bestiegen, erste Frau durch eine Wand am Eiger, die Ersten aus einem neuen Land auf dem Everest |
+| 1965 | Alle drei großen Nordwände, danach schaffen es noch elf andere |
+| 1967 | Alle sechs großen Nordwände |
+| 1971 | Erste Frau auf dem Cerro Torre |
+| 1974 | Zum ersten Mal allein durch eine Wand am Matterhorn, 2008 an den Grandes Jorasses |
+| nie | Shishapangma, Everest ohne Sauerstoff oder allein, ein Achttausender im Winter, alle 14 Achttausender, Seven Summits |
 
 **Wer oben steht, zum 1. Januar**
 
-| Jahr | Vorn in der Szene | Am berühmtesten | Ruhm ab 300 |
+| Jahr | Vorn in der Szene | Am berühmtesten | Leute mit Ruhm ab 300 |
 |---|---|---|---|
-| 1973 | Tsering Norbu 18.960, Maurice Hertaud 9.999, Attilio Compagni 8.210 | Tsering Norbu 3.381 | 19 |
-| 1983 | Maurice Hertaud 9.467, Attilio Compagni 7.569, Lucien Terral 5.741 | Maurice Hertaud 2.062 | 16 |
-| 1993 | Maurice Hertaud 9.282, Lucien Terral 5.671, Vittorio Bernaschi 5.540 | Maurice Hertaud 2.022 | 9 |
-| 2003 | Konrad Dürnberger 4.023, Ernst Fässler 3.721, Étienne Roubier 3.329 | Étienne Roubier 1.880 | 5 |
-| 2013 | Konrad Dürnberger 3.964, Martin Warden 2.454, Michel Vaudrin 2.266 | Konrad Dürnberger 436 | 3 |
+| 1973 | Tsering Norbu 18.944, Lucien Terral 11.792, Maurice Hertaud 9.999 | Tsering Norbu 3.339 | 67 |
+| 1983 | Tsering Norbu 17.600, Lucien Terral 12.579, Maurice Hertaud 9.467 | Lucien Terral 3.409 | 101 |
+| 1993 | Tsering Norbu 17.132, Roy Robson 11.259, Maurice Hertaud 9.282 | Lynn Hale 3.425 | 80 |
+| 2003 | Tsering Norbu 16.968, Paul Walsh 7.261, Pete Creswell 6.721 | Tsering Norbu 2.998 | 52 |
+| 2013 | Pete Creswell 8.749, Rodolfo Cabrera 6.334, Roy Thomas 6.297 | Andrew Collins 2.229 | 64 |
 
 **Wer aufhört, je Jahrzehnt**
 
 | Bis | Halbrente, Alter in der Mitte | Rente, Alter in der Mitte | Comeback |
 |---|---|---|---|
-| 1973 | 67, mit 50 | 6, mit 65 | 0 |
-| 1983 | 136, mit 45 | 38, mit 65 | 0 |
-| 1993 | 244, mit 53 | 54, mit 65 | 0 |
-| 2003 | 320, mit 55 | 120, mit 65 | 0 |
-| 2013 | 364, mit 55 | 202, mit 70 | 1 |
+| 1973 | 107, mit 45 | 8, mit 65 | 1 |
+| 1983 | 329, mit 45 | 53, mit 64 | 18 |
+| 1993 | 339, mit 45 | 126, mit 55 | 50 |
+| 2003 | 265, mit 45 | 235, mit 65 | 36 |
+| 2013 | 218, mit 45 | 207, mit 65 | 19 |
 
 Was auffällt:
 
-- **Es kommen keine neuen Stars nach.** Oben stehen 50 Jahre lang die Leute von 1963. Das liegt nicht am Ruhm. Bis das Thema Planung fertig ist, sucht sich niemand ein großes Ziel aus, und Vereine und Staaten schicken noch keine Expeditionen los. Nach diesen beiden Themen sollte die Probe noch einmal laufen
-- **Schnellste Zeiten sind der häufigste Rekord**, 973 in 50 Jahren. Weil in der Zeitung nur die wichtigen stehen, stört das den Spieler nicht, in der Chronik eines Bergs aber vielleicht schon (Frage 13)
-- **1.053 Bücher und 24 Filme**, also etwa 20 Bücher im Jahr auf der ganzen Welt. Je Buch kommen im Schnitt 2.500 M heraus, 36 wurden Bestseller. 26-mal hat jemand gegen die Absprache veröffentlicht
-- **Halbrente geht man früher als im Konzept**, bis 1983 schon mit 45 bis 50. Warum, ist nicht untersucht. Vermutlich kommen Tote unter Freunden und bleibende Schäden öfter vor als in der Vorlage geschätzt
+- **Auf den Achttausendern fällt kein Rekord, weil fast niemand ankommt.** In einer kleineren Welt nachgezählt waren es bis 1973 24 Touren, und nur eine kam oben an. Heute fahren sechs Leute ohne Hochträger los. Das ändert sich erst mit dem Thema Expeditionen, danach sollte die Probe noch einmal laufen. Es steht als Punkt in `spiel/EICHEN.md`
+- **Es kommen neue Namen nach**, aber langsam. 50 Jahre lang führt, wer 1963 schon einen großen Preis hatte. Auch das liegt an den Achttausendern, denn dort gibt es die großen Preise
+- **Die Hall of Fame wird sehr voll.** Nach 50 Jahren sind 439 Leute dazugekommen, dazu 718 Preise. Viele neue Routen und Bestzeiten summieren sich (Frage 17)
+- **Halbrente geht man mit 45, im Konzept sind es Mitte 50.** Gestorben sind in 50 Jahren 1.584 Leute am Berg. Vermutlich verliert jeder öfter Freunde als in der Vorlage geschätzt, und danach fragt man sich, ob man noch will. Die Regel selbst trifft die Tabelle im Konzept
+- **Zu viele Comebacks.** Im Konzept ist es selten. Der Grund war ein Fehler: Jede Bestzeit an einem Berg zählte als Angriff auf alle alten Rekorde dort. Jetzt zählt nur noch, wenn es wirklich der eigene Rekord ist. In der kleineren Welt gab es danach bis 1973 keines. Die großen Zahlen oben sind von vorher
+- **Bestzeiten sind der häufigste Rekord**, 3.969 in 50 Jahren, dazu 1.971 neue Routen (Frage 13)
+- **3.431 Bücher und 307 Filme**, also fast 70 Bücher im Jahr auf der ganzen Welt. Je Buch kommen im Schnitt 6.800 M heraus, 112 wurden Bestseller. 79-mal hat jemand gegen die Absprache veröffentlicht. Etwa 75 Leute leben vom Klettern
+- **Die Probe dauert lange.** 50 Jahre brauchten gut eine Stunde, fast alles davon sind ferne Touren. Ruhm selbst braucht davon kaum etwas
 
 ## Offene Fragen, mit Vorschlag
 
@@ -163,6 +169,7 @@ So, wie es unter Vorschlag steht, ist es gebaut. Sagst du nichts, bleibt es so.
 | 14 | Ab wann jemand von sich aus ein Buch schreibt | Wenn der Verlag mindestens 2.000 M erwartet, sonst lohnen 80 Schreibtage nicht |
 | 15 | Bekommt man für Vorträge unter Ruhm 300 Geld? | Nein, nur die Reise, wie bei den Lesungen. Vom Ruhm zählen sie trotzdem |
 | 16 | Wie lange eine Geschichte bei Vorträgen zieht | Ein Jahr, danach zählt nur noch der Name |
+| 17 | Kommen zu viele in die Hall of Fame? | Erst nach dem Thema Expeditionen noch einmal zählen. Wenn es dann immer noch so viele sind, zählen Bestzeiten nicht mehr fürs Lebenswerk |
 
 ## Gemessen
 
