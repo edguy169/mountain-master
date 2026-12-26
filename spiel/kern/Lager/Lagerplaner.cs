@@ -129,6 +129,8 @@ public sealed class Lagerplaner
             }
             double kaeme = plaetze[weit].Hoehe - plaetze[hier].Hoehe;
             if (gut < 0 || plaetze[gut].Hoehe - plaetze[hier].Hoehe < _reichtNicht * kaeme) gut = gutWeit >= 0 ? gutWeit : gut;
+            // Ein guter Platz gleich nebenan bringt nichts, dann lieber ein enger weiter oben (EICHEN-C)
+            if (gut >= 0 && plaetze[gut].Hoehe - plaetze[hier].Hoehe < MindestensHoeher && Math.Max(eng, engWeit) is >= 0 and var besser && plaetze[besser].Hoehe >= plaetze[gut].Hoehe + MindestensHoeher) { gut = -1; if (eng < 0) eng = engWeit; }
             // Für Lager 1 gilt dieselbe Regel auch bei engen Plätzen, sonst stünde es noch unter dem Eisbruch
             if (tag && gut < 0 && engWeit >= 0 && (eng < 0 || plaetze[eng].Hoehe - plaetze[hier].Hoehe < _reichtNicht * (plaetze[engWeit].Hoehe - plaetze[hier].Hoehe))) eng = engWeit;
             int wahl = gut >= 0 ? gut : eng;
