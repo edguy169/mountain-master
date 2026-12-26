@@ -108,10 +108,19 @@ Was sich gegen denselben Lauf vor FIX-10 geändert hat (Welt 1): Führung liegt 
 
 ## Prüfläufe
 
-- `WeltTests` grün. Zwei Wochen mit 1.000 Leuten dauern 0,35 Sekunden, nach 50 Jahren 0,40 (vorher bis 0,6). Der Spielstand hat nach 50 Jahren 6,5 MB und wächst nur mit Leuten und Chronik.
-- Die längste einzelne Woche in 23 Jahren dauert 1,7 Sekunden, erlaubt sind 2.
-- Gerüst, Spielstände, Karriereseiten und Kindheit grün.
-- @GESAMT@
+- `WeltTests` grün. Zwei Wochen mit 1.000 Leuten dauern 0,3 bis 0,5 Sekunden, nach 50 Jahren 0,3 (vorher bis 0,6). Einmal war die Prüfung nach 50 Jahren knapp rot, beim zweiten Mal allein auf dem Rechner grün. Die Messung schwankt.
+- Die längste einzelne Woche in 23 Jahren dauert 1,7 Sekunden, erlaubt sind 2. Die ganzen 23 Jahre dauern rund ein Zehntel länger als vor FIX-10, weil es mehr Expeditionen gibt.
+- Der Gesamtlauf am Ende brach nach etwa zwei Dritteln ab, weil der Speicher nicht reichte. Die fehlenden Prüfungen liefen danach einzeln, es ist also alles einmal gelaufen. Alles aus der Karriere ist grün.
+- Die Prüfung der Wetterzonen erwartete für das Yosemite noch die alte Zone, sie ist angepasst.
+
+Diese Prüfungen sind rot und gehören nicht zu FIX-10.
+
+| Prüfung | Woher |
+|---|---|
+| `Fix6Tests.Fund_7_Zu_Ende_ist_es_erst_unten`, `Fix6Tests.Andere_Teams_mit_Lagern_kennen_Rivalen_und_Zuschauer` | Seit EICHEN-C (`282920f9`). **Am Berg geht es nach dem Laden anders weiter.** Vor diesem Stand grün |
+| `Fix5bTests` (3), `Fix6Tests.Fund_2_Weniger_Lager_teilt_neu_ein` | Vor EICHEN-C grün, am Berg wird noch geeicht. Nach dem letzten Zwischenstand nicht noch einmal gelaufen |
+| `SpaehenTests.Alle_zwei_Wochen_nachrechnen` | Schon vor FIX-10 rot, Regeln am Berg |
+| `MengenTests.Speicher_Spielstand_und_Zeit_wachsen_nur_mit_der_Zahl` | Braucht 5,1 statt 5 Sekunden, schon vor FIX-10 zu langsam |
 
 ## Fragen, jeweils mit Vorschlag
 

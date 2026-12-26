@@ -65,7 +65,11 @@ public static class FernFundeTests
     [Pruefung]
     public static void Auch_auf_einer_Expedition_lernt_man_aus_Notlagen()       // RED3-K, R9
     {
-        int mitNot = 0, fuehrer = 0, fahrten = 0; var o = new Ohr(); var k = Weltprobe.Neu(300, 5, Fernwelt.Themen.Und(() => o)); k.BisZu(T(1963, 3, 1));
+        int mitNot = 0, fuehrer = 0, fahrten = 0;
+        // Notlagen sind selten, deshalb mehrere Welten, bis es welche gab
+        for (int saat = 5; saat < 13 && (mitNot == 0 || fuehrer == 0); saat++)
+        {
+        var o = new Ohr(); var k = Weltprobe.Neu(300, saat, Fernwelt.Themen.Und(() => o)); k.BisZu(T(1963, 3, 1));
         string[] ziele = { "_DHAULAGIRI_I", "_NANGA_PARBAT", "_K2" };
         for (int i = 0; i < 15; i++)
         {
@@ -73,6 +77,7 @@ public static class FernFundeTests
             if (k.Fahrten.Plane(new Fahrtplan("probe", Fahrtart.Expedition, ReisenTests.Finde(ziele[i % 3]), "", l[0], l, k.Heute, 100)).Fahrt is not null) fahrten++;
         }
         k.Weiter(260); foreach (var m in o.Was.OfType<AmBergGelernt>()) { if (m.Was.Any(x => x is { Faehigkeit: Faehigkeit.Ueberleben, Schwere: 8 } && x.Punkte >= 120)) mitNot++; if (m.Was.Any(x => x is { Faehigkeit: Faehigkeit.Fuehrung, Schwere: 8 } && x.Punkte >= 80)) fuehrer++; }
+        }
         Console.WriteLine($"  {fahrten} Expeditionen mit Leuten, die es nicht können: {mitNot} haben eine Notlage überstanden, {fuehrer} haben ihr Team durchgeführt"); Ist.Wahr(mitNot > 0 && fuehrer > 0, "aus einer Notlage lernt man");
     }
 

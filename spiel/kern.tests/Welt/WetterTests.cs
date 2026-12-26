@@ -265,7 +265,7 @@ public static class WetterTests
     public static void Jede_Gegend_kennt_ihre_Zone()
     {
         var w = Neu();
-        Ist.Gleich("CALIFORNIA_SIERRA_NEVADA", w.ZoneVon(Probenhilfe.Gelaende(Ort.Yosemite)), "Yosemite");
+        Ist.Gleich("YOSEMITE_VALLEY", w.ZoneVon(Probenhilfe.Gelaende(Ort.Yosemite)), "Yosemite");
         Ist.Gleich(Eiger, w.ZoneVon(Probenhilfe.Gelaende(Ort.Eiger)), "Eiger");
     }
 }

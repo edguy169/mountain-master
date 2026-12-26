@@ -55,11 +55,12 @@ public static class GleicheWeltTests
     {
         foreach (int bergtage in new[] { 1, 2, 3 })
         {
-            var k = Weltprobe.Neu(200, 1, Themenwahl.Echt);
+            var k = Weltprobe.Neu(200, 1, Themenwahl.Nur("leute", "geld", "zeit").Statt("planung", () => new Fern.Fernwelt.Ruhe()));
             var w = k.Bestand.Lebende.Where(p => k.Leute.KannKlettern(p.Nummer) && k.Fahrten.Von(p.Nummer).Count == 0).Select(p => p.Nummer).Take(2).ToArray();
             string ziel = k.Regeln.Berge.Alle.First(b => k.Zeit.IstHausberg(w[0], b.Id)).Id;
             var eins = k.Fahrten.Plane(new Fahrtplan("geruest", Fahrtart.Tour, ziel, "", w[0], w, k.Heute.AddDays(3), bergtage)).Fahrt!;
             var zwei = k.Fahrten.Plane(new Fahrtplan("geruest", Fahrtart.Tour, ziel, "", w[0], w, eins.Rueckkehr, 2)).Fahrt!;
+            // Kämen sie später vom Berg als geplant, wäre es ein anderer Fall
             var was = new List<string>();
             k.Verteiler.Hoere<FahrtVorbei>("pruefung", m => { if (m.Fahrt == eins) was.Add("vorbei"); });
             k.Verteiler.Hoere<FahrtBeginnt>("pruefung", m => { if (m.Fahrt == zwei) was.Add("beginnt"); });
