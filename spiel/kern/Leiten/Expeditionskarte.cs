@@ -52,7 +52,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
         double auf = 0, ab = 0, steil = 0, heil = 1, tot = 0, summe = 0, wert = 0; var ursache = new double[6]; int schwerste = 0, n = Lager[von + 1] - Lager[von]; var wer = flasche ? _mitLuft : _wer; var wann = tag.ToDateTime(new TimeOnly(9, 0)); var eis = new List<(double Bis, double Droht)>(n); var hin = new (double Std, Bedrohung? Droht)[n]; var her = new (double Std, Bedrohung? Droht)[n];
         for (int i = 0; i < n; i++)
         {
-            var st = Hinauf.Stellen[Lager[von] + i]; hin[i].Std = Zeit(wer, st, wann, false, !frei, out hin[i].Droht); her[i].Std = Zeit(_wer, Zurueck(Lager[von] + i), wann, true, !frei, out her[i].Droht); auf += hin[i].Std; ab += her[i].Std; if (st.Klettern) steil += hin[i].Std * (1 - _v.U.Rechnung.GehAnteil(st)); if (st.Wert > wert) (wert, schwerste) = (st.Wert, Lager[von] + i); eis.Add((auf, hin[i].Droht is { } o ? 1 - (1 - o.Serac) * (1 - o.Lawine) : 0));
+            var st = Hinauf.Stellen[Lager[von] + i]; hin[i].Std = Zeit(wer, st, wann, false, !frei, out hin[i].Droht); her[i].Std = Zeit(_wer, Zurueck(Lager[von] + i), wann, true, !frei, out her[i].Droht); auf += hin[i].Std; ab += her[i].Std; if (st.Klettern) steil += hin[i].Std * (1 - _v.U.Rechnung.GehAnteil(st)); if (st.Wert > wert) (wert, schwerste) = (st.Wert, Lager[von] + i); eis.Add((auf, hin[i].Droht is { } o ? 1 - (1 - o.Serac) * (1 - o.Lawine) * (1 - o.Stein) : 0));          // auch Steine liegen fest, solange es gefroren ist (P103)
         }
         double gefroren = GefrorenBis(eis);
         // Zwischen den Lagern zählt, was zu der Uhrzeit abgeht, zu der sie dort sind: Los geht es nach P176, hinunter gleich danach. Die Gehzeit bleibt die vom Vormittag
@@ -155,14 +155,22 @@ public sealed class Expeditionskarte : IExpeditionsberg
     /// <summary>Ein Lager geht verloren, wenn eine Lawine oder ein Serac darüber kommt, oder wenn im Sturm die Zelte brechen. ANNAHME: Dafür müsste jedes Zelt in einer Nacht zweimal schlechter werden (P123).</summary>
     public IEnumerable<int> Zerstoert(DateOnly tag, IReadOnlyList<Expeditionslager> lager, Zufall w)
     {
-        var weg = new List<int>();
+        var weg = new List<int>(); _woran.Clear();
         for (int i = 1; i < lager.Count; i++) if (lager[i].Steht)
         {
-            int f = lager[i].Feld; double c = _v.U.Gefahren.LawinenJeTag(f, tag, 20) + _g.Serac[f] * _v.U.Gefahren.R.SeracKarte; var wind = _welt.WetterAn(f, tag, 22).Wind;
+            int f = lager[i].Feld; double schnee = _v.U.Gefahren.LawinenJeTag(f, tag, 20), c = schnee + _g.Serac[f] * _v.U.Gefahren.R.SeracKarte, berg = c; var wind = _welt.WetterAn(f, tag, 22).Wind;
             if (Buch is null && wind >= Windstufe.Sturm) { double z = _v.L.ZeltSchlechter(_g.Grat[f] != 0 ? Windschutz.Ausgesetzt : Windschutz.Normal, wind, tag.Year, false, true, 5); c = 1 - (1 - Math.Min(1, c)) * (1 - z * z); }
-            if (c > 0 && w.Random() < c) weg.Add(i);
+            if (c > 0 && w.Random() is var u && u < c) { weg.Add(i); if (u < berg) _woran[i] = (u < schnee ? Unfallursache.Lawine : Unfallursache.Eisschlag, f); }
         }
         return weg;
+    }
+    private readonly Dictionary<int, (Unfallursache Woran, int Feld)> _woran = new();
+    /// <summary>Ein Zelt schützt nicht vor Lawinen und Eisschlag. Wer darin liegt, den trifft es wie unterwegs, und graben können nur die anderen, die auch dort waren (EICHEN-C).</summary>
+    public (Unfallursache Woran, Unfallfolge Folge)? ImLager(int lager, int leute, Zufall w)
+    {
+        if (!_woran.TryGetValue(lager, out var x)) return null; var tr = _v.U.Treffer;
+        if (x.Woran == Unfallursache.Lawine) { var m = _v.U.Gefahren.R.Mitgerissen; return (x.Woran, Gefahren.Treffer.Wirf(tr.LawineTot(false, Math.Max(0, leute - 1), null), m.Schwer, m.Leicht, w)); }
+        var (tot, schwer, leicht) = tr.Serac(_g.Steil[x.Feld]); return (x.Woran, Gefahren.Treffer.Wirf(tot, schwer, leicht, w));
     }
 
     // ---- Zum Planen ----------------------------------------------------------------------------------------------------------------------------------------

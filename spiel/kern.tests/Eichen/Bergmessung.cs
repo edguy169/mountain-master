@@ -96,6 +96,19 @@ public static class Bergmessung
         {
             var d = beginn.AddDays(t); var ka = (Expeditionskarte)e.Berg; spur.WriteLine($"   Schnee {d:dd.MM.} {e.Berg.Wetter(d)}: " + string.Join(" | ", Enumerable.Range(0, e.Letztes + 1).Select(s => $"{e.Berg.Etappe(s, d, false).Stunden * 400 / (150 + 50.0 * Math.Max(1, e.Leute[0].M.Wer[Faehigkeit.Ausdauer])):0.0} h " + string.Join("", Enumerable.Range(ka.Lager[s], ka.Lager[s + 1] - ka.Lager[s]).GroupBy(i => (int)k.Welt!.Schnee.Lage(d, 9).Stufe(ka.Hinauf.Stellen[i].FeldBis)).OrderBy(q => q.Key).Select(q => $"{q.Key}x{q.Count()} ")))));
         }
+        if (spur is not null && Environment.GetEnvironmentVariable("WEG") is not null)
+        {
+            var gel = k.Welt!.Gelaende; var sts = ((Expeditionskarte)e.Berg).Hinauf.Stellen; foreach (var bnd in sts.GroupBy(qq => (int)(gel.Z[qq.FeldVon] / 200)))
+            {
+                var fel = bnd.SelectMany(qq => qq.Glieder).Select(qq => qq.Feld).ToArray(); double M(Func<int, double> wer_) => fel.Average(wer_);
+                spur.WriteLine($"   Weg {bnd.Key * 200} m: {bnd.Count()} Stellen, {bnd.Sum(qq => qq.LaengeM):0} m, steil {M(qq => gel.Steil[qq]):0} (höchstens {fel.Max(qq => gel.Steil[qq])}), Eis {M(qq => gel.Eis[qq]):0.0} (höchstens {fel.Max(qq => gel.Eis[qq])}), Fels höchstens {fel.Max(qq => gel.Fels[qq])}, Lawinenhang {M(qq => gel.LawinenHang[qq] != 0 ? 100 : 0):0} %, von oben {string.Join("/", gel.Lawinen.Select(la => $"{M(qq => la[qq]):0.0}"))}, Serac {M(qq => gel.Serac[qq]) * 1000:0.00} je 1000 Tage, Stein {M(qq => gel.Stein[qq]) * 1e6:0}");
+            }
+        }
+        if (spur is not null && Environment.GetEnvironmentVariable("LAWINE") is not null) for (int s0 = 0; s0 <= e.Letztes; s0++)
+        {
+            var ale = Enumerable.Range(0, b.Tage).Select(t => e.Berg.Etappe(s0, beginn.AddDays(t), false)).ToArray(); var sch = e.Lager[s0];
+            spur.WriteLine($"   Lawine {s0}: Mittel {ale.Average(q => q.Anteile![3]) * 100:0.000} %, Mitte {ale.Select(q => q.Anteile![3]).Order().ElementAt(b.Tage / 2) * 100:0.0000} %, höchstens {ale.Max(q => q.Anteile![3]) * 100:0.00} %, Tage über ,1 %: {ale.Count(q => q.Anteile![3] > .001)}, Eis {ale.Average(q => q.Anteile![2]) * 100:0.000} %; Neuschnee " + string.Join(" ", Enumerable.Range(0, b.Tage).Select(t => $"{k.Welt!.Schnee.Lage(beginn.AddDays(t), 9).Neuschnee(((Expeditionskarte)e.Berg).Hinauf.Stellen[((Expeditionskarte)e.Berg).Lager[s0]].FeldVon):0}")));
+        }
         int Zu() => (int)typeof(Expedition).GetField("_ungefaehrlich", (System.Reflection.BindingFlags)(-1))!.GetValue(e)!; var runde = typeof(Expedition).GetMethod("BrauchtRunde", (System.Reflection.BindingFlags)(-1))!;
         string Woran_()
         {

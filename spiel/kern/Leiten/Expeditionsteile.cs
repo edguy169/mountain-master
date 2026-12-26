@@ -192,6 +192,8 @@ public interface IExpeditionsberg
     void SeileZumGipfel(bool liegen) { }
     /// <summary>Lager, die in dieser Nacht zerstört wurden, ab 1.</summary>
     IEnumerable<int> Zerstoert(DateOnly tag, IReadOnlyList<Expeditionslager> lager, Zufall w);
+    /// <summary>Was einem geschieht, der in dem Lager schlief, das gerade weggerissen wurde. null, wenn nur die Zelte im Sturm brachen.</summary>
+    (Bewegung.Unfallursache Woran, Bewegung.Unfallfolge Folge)? ImLager(int lager, int leute, Zufall w) => null;
     /// <summary>Der Weg zu diesem Lager ist fertig, an den steilen Stellen hängen jetzt Seile, oder sie sind gerade ausgebessert worden.</summary>
     void Vorbereitet(int lager, DateOnly tag) { }
     /// <summary>Einer schaut einen Tag lang mit dem Fernglas hinauf und trägt es in seine Karte ein (P104, P110). Gibt, wie viele Felder er gesehen hat, 0 bei schlechter Sicht oder ohne Karte.</summary>
