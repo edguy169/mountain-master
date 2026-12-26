@@ -53,7 +53,7 @@ public sealed partial class Spielkern
         return AndereAmBerg(x).Where(t => t.Ziel == ziel && Konkurrenz.Konkurrenten(will, t.Will, x.Chef.M.Wer.Land == t.Sprecher().Wer.Land));
     }
     private static IEnumerable<int> Felder(Team t) => t.Expedition is { } e ? e.Da.Select(l => e.Lager[Math.Min(l.Wo, e.Letztes)].Feld).Distinct() : t.Tour!.Gruppen.Where(g => g.Stand is Gruppenstand.Unterwegs or Gruppenstand.BeiAnderen && g.Lebende.Any()).Select(g => g.Feld);
-    private bool RivaleIstVorne(Expedition x) { double hoch = x.Lager[^1].Hoehe; return RivalenVon(x).Any(t => Felder(t).Any(f => Gelaende!.Z[f] >= hoch)); }
+    private bool RivaleIstVorne(Expedition x) { double hoch = x.Lager[^1].Hoehe; return RivalenVon(x).Any(t => Felder(t).Any(f => Gelaende!.Z[f] > hoch + 1)); }
     /// <summary>ANNAHME: Gerechnet wird in ganzen Etappen, also zählt, wen man vom Lager unten oder oben sieht. In Rufweite zählt er auch bei Nebel.</summary>
     private bool SiehtJemandZu(Expedition x, int von)
     {

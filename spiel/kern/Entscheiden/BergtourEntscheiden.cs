@@ -59,7 +59,10 @@ public sealed partial class Bergtour
     /// <summary>Stunden für die Nächte, die er bis zum Ziel noch braucht, weil die Kraft nicht reicht. So sieht er, dass Klettern bei Nacht keine Zeit spart, wenn er danach doch schlafen muss.</summary>
     private double Naechte(Berggruppe g, IReadOnlyList<Mitglied> leute, double[] energie, double[] braucht)
     {
-        double n = 0; for (int i = 0; i < leute.Count; i++) n = Math.Max(n, Math.Ceiling((braucht[i] - Math.Max(0, energie[i] - 10)) / Math.Max(5, NachtBringt(g, leute, i)) - 1e-9)); return n * Nachtstunden;
+        // Geschlafen wird am nächsten guten Platz, nicht dort, wo sie gerade im Seil hängen. Sonst sähe derselbe Weg von jeder Stelle aus anders lang aus (EICHEN-C)
+        bool noetig = false; for (int i = 0; i < leute.Count; i++) noetig |= braucht[i] > Math.Max(0, energie[i] - 10); if (!noetig) return 0; double[]? dort = null; int platz = Schlafplatz(g, leute, g.Weg, g.Stelle, out bool da);
+        if (da && platz > g.Stelle) { int f = g.Weg.Stellen[platz].FeldVon; var abends = g.Gut.AddHours(12); var (_, plaetze, _, nass) = V.Nachtlager(leute, f, g.Zelt, abends); var (d, h) = Vorausschau.Zeit(abends); var u = _welt.Luft(f, d, h, nass: nass); dort = leute.Select((l, k) => _k.NachtBringt(l.Koerper, 8, plaetze[k], u, l.Koerper.Flasche)).ToArray(); }
+        double n = 0; for (int i = 0; i < leute.Count; i++) n = Math.Max(n, Math.Ceiling((braucht[i] - Math.Max(0, energie[i] - 10)) / Math.Max(5, Math.Max(NachtBringt(g, leute, i), dort?[i] ?? 0)) - 1e-9)); return n * Nachtstunden;
     }
     private const double Nachtstunden = 9;
     private double NachtBringt(Berggruppe g, IReadOnlyList<Mitglied> leute, int i)

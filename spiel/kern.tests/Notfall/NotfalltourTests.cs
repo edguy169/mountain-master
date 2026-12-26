@@ -79,7 +79,7 @@ public static class NotfalltourTests
             var wesen = gut ? Wesen.Aufopfernd | Wesen.Mitfuehlend : Wesen.Egoistisch | Wesen.Gefuehlskalt; using var l = Eiger(1973 + s, 2, 1966, Westflanke, .5); var team = new Team(l, wesen, 8); l.Tour.Rettung = new Notfalldienst(l.Kern.Notfallregeln, l.Kern.Notfallregeln.Dienst("Tibet", 1966)) { Bleibt = l.Kern.Verschollene.Dazu }; l.Tour.Rettung.Andere.Add(team); if (l.Gruppe.Abwaerts || l.Tour.Fertig || l.Gruppe.Lebende.Count() < 2) continue; Bricht(l, 1, Stufe.SehrSchwer); Laufe(l); Stimmt(l, "anderes Team"); bool da = l.Hat("notfall.helfer_da") > 0; if (gut) n++;
             if (da && gut) gute++; else if (da) egoisten++; if (da && gut && s == 0) Ist.Wahr(l.Hat("berg.gerettet") == 1, "sie bringen ihn hinunter: " + Kurz(l));
         }
-        Console.WriteLine($"       bei {n} Unfällen kamen {gute} Mal die Aufopfernden und {egoisten} Mal die Egoisten"); Ist.Wahr(gute >= egoisten && gute * 2 >= n, "Aufopfernde kommen, Egoisten nie öfter");
+        Console.WriteLine($"       bei {n} Unfällen kamen {gute} Mal die Aufopfernden und {egoisten} Mal die Egoisten"); Ist.Wahr(gute > egoisten && gute * 2 >= n, "Aufopfernde kommen, Egoisten seltener");
     }
     private sealed class Team : INotfallhelfer
     {
