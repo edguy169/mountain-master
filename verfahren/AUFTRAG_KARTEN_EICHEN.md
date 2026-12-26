@@ -30,3 +30,12 @@ Auf 82 Karten sind 361 Abschnitte mindestens 25 Grad steiler als in der Recherch
 6. Je geänderter Karte beide Prüfungen und das Etappenblatt neu. Eiger und Yosemite liegen auch in `massive/` im Spielprojekt, dort dieselben Dateien hinkopieren.
 
 **Fertig heißt:** Tabelle im Bericht mit Karte, Route, Stelle, Recherche, vorher und jetzt, für die 24 einzeln, für den Rest je Karte die Zahl.
+
+
+# Nachtrag, freie Umgehung an der Nose (26.12.2026, freigegeben)
+
+Nach dem Folgeauftrag. The Nose hat zwei Pendel, frei ging sie erst 1993 über Umgehungen (Risse neben dem Pendel zu den Stovelegs, Jardine Traverse statt King Swing).
+
+1. Beide Umgehungen in die Recherche und die Karte Yosemite eintragen, als eigene Route „The Nose, frei“ mit Jahr 1993, nach `verfahren/AUFTRAG_NACHTRAGEN.md` ohne Neubau. Sie teilt sich mit der Nose alles außer den beiden Umgehungen, hat kein Pendel und ihre schwersten Stellen am Great Roof und an der Changing Corners. Genaue Lagen sind geschätzt und in der Konfig so gekennzeichnet.
+2. Alle anderen Routen mit Pendel in allen Karten durchgehen. Sagt die Recherche, dass die Route frei geklettert wurde, dort dasselbe. Sonst nur in die Liste.
+3. Beide Prüfungen, Etappenblatt neu, Dateien auch nach `massive/` ins Spielprojekt.
