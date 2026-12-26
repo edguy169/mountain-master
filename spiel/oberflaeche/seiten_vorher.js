@@ -231,7 +231,7 @@
         h('div', '.spalten', { id: 'spalten' }, d.spalten.map(spalte)),
         (d.tragtiere || []).map(function (x) { return h('section', '.kasten.tragtiere', { id: 'tragtiere' }, [
           B.zeichen(x.art, 46, 1.5),
-          h('h2', '', null, t('seite.tier_titel')),
+          h('h2', '', null, t('seite.packliste_anmarsch')),
           B.pfeil(-1, x.name, function (r) { Bruecke.senden('packliste', 'tragtiere_aendern', { richtung: r }); }, 'tier', !x.weniger),
           h('span', '.zahl', null, x.name),
           B.pfeil(1, x.name, function (r) { Bruecke.senden('packliste', 'tragtiere_aendern', { richtung: r }); }, 'tier', !x.mehr),
