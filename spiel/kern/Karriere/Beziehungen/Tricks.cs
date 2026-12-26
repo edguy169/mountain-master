@@ -85,6 +85,31 @@ public sealed partial class Beziehungsthema
 
     public Bergerzaehlung FragtNachBerg(int wer, int gefragt, string ziel, string linie, bool imTausch = false)
     {
+        var x = HoertVomBerg(wer, gefragt, ziel, linie, imTausch);
+        if (IstSpieler(wer) && Lebt(gefragt)) SchreibeErzaehlt(x, ziel, linie);
+        return x;
+    }
+
+    /// <summary>Der Spieler sieht nur, was der andere sagt (P240). Passt es gar nicht zur eigenen Schätzung, sagt seine Figur das dazu. Ob es gelogen war, sagt das Spiel nicht.</summary>
+    private void SchreibeErzaehlt(Bergerzaehlung x, string ziel, string linie)
+    {
+        var wer = ("wer", (object)Name(x.Wer)); var berg = ("ziel", (object)(K.Regeln.Berge.Finde(ziel)?.Name ?? ""));
+        if (x.Lebensgefaehrlich) Schreibe(x.Wer, TextRef.Von("karriere_beziehungen.berg_toedlich", wer, berg));
+        if (x.WieViel != Erzaehlt.Alles || !x.Weiss) { if (!x.Lebensgefaehrlich) Schreibe(x.Wer, TextRef.Von(x.Weiss ? "karriere_beziehungen.berg_sagt_nichts" : "karriere_beziehungen.berg_weiss_nichts", wer, berg)); return; }
+        var r = K.Fern.Routen(ziel).First(r => r.Id == linie); int ich = Kenntnis(K.Spieler, ziel, r);
+        var eigen = Spanne(K.Spieler, r, linie, ich);
+        Schreibe(x.Wer, TextRef.Von(ich >= 0 && (x.Von > eigen.Bis || x.Bis < eigen.Von) ? "karriere_beziehungen.berg_passt_nicht" : "karriere_beziehungen.berg_sagt", wer, berg, ("von", (int)Math.Round(x.Von)), ("bis", (int)Math.Round(x.Bis))));
+    }
+
+    /// <summary>So schwer hält jemand eine Linie. Wo die Wahrheit in der Spanne liegt, hängt fest an ihm und der Linie.</summary>
+    private (double Von, double Bis) Spanne(int wer, Fernroute r, string linie, int breit)
+    {
+        double von = Math.Max(r.Fels, r.Eis) - breit * Math.Round(Fest("erzaehlt", wer, DateOnly.FromDayNumber(1 + Math.Abs(Kurz(linie)) % 3000000)), 1);
+        return (von, von + breit);
+    }
+
+    private Bergerzaehlung HoertVomBerg(int wer, int gefragt, string ziel, string linie, bool imTausch)
+    {
         var nichts = new Bergerzaehlung(gefragt, false, Erzaehlt.Nichts, 0, 0, false, false);
         if (wer == gefragt || !Lebt(wer) || !Lebt(gefragt) || K.Fern.Routen(ziel).FirstOrDefault(x => x.Id == linie) is not { } r) return nichts;
         WeissPlan(gefragt, wer, ziel);      // wer fragt, verrät sich
@@ -94,16 +119,16 @@ public sealed partial class Beziehungsthema
         var x = new Entscheiden.Person { Nummer = gefragt, Wesen = Wesen(gefragt) };
         var viel = ohneGrenze ? Erzaehlt.Alles : D.Erzaehlen.WasErSagt(x, Sympathie(gefragt, wer), will, imTausch);
         bool toedlich = r.Gefahr >= 2;
-        if (viel != Erzaehlt.Alles) return new(gefragt, true, viel, 0, 0, viel != Erzaehlt.Nichts && toedlich, genau <= 1);
-        // Er selbst kennt es auf so viele Punkte genau, und jeder erzählt eine Stufe ungenauer. Wo die Wahrheit liegt, hängt fest an ihm und der Linie
-        int breit = ohneGrenze ? genau : Math.Min(3, genau + 1); double wahr = Math.Max(r.Fels, r.Eis), von = wahr - breit * Math.Round(Fest("erzaehlt", gefragt, DateOnly.FromDayNumber(1 + Math.Abs(Kurz(linie)) % 3000000)), 1);
-        var spanne = (Von: von, Bis: von + breit);
+        bool dort = genau <= 1 || K.Ruhm.TourenVon(gefragt).Any(t => t.Ziel == ziel);
+        if (viel != Erzaehlt.Alles) return new(gefragt, true, viel, 0, 0, viel != Erzaehlt.Nichts && toedlich, dort);
+        // Er selbst kennt es auf so viele Punkte genau, und jeder erzählt eine Stufe ungenauer
+        int breit = ohneGrenze ? genau : Math.Min(3, genau + 1); var spanne = Spanne(gefragt, r, linie, breit);
         if (!ohneGrenze && WuerdeTricksen(gefragt, Trick.FalschesErzaehlen, wer, K.Planung.Lebenstraum(gefragt)?.Berg == ziel, will))
         {
             spanne = D.Erzaehlen.Gelogen(spanne);
             Geheim(new(gefragt, wer, Trick.FalschesErzaehlen, 0, Tag, false, 1, ziel, Array.Empty<int>(), Array.Empty<int>()));
         }
-        return new(gefragt, true, viel, Math.Round(Math.Clamp(spanne.Von, 1, 10), 1), Math.Round(Math.Clamp(spanne.Bis, 1, 10), 1), toedlich, genau <= 1);
+        return new(gefragt, true, viel, Math.Round(Math.Clamp(spanne.Von, 1, 10), 1), Math.Round(Math.Clamp(spanne.Bis, 1, 10), 1), toedlich, dort);
     }
     private static int Kurz(string s) { unchecked { int h = 17; foreach (char c in s) h = h * 31 + c; return h == int.MinValue ? 0 : h; } }
 
@@ -136,15 +161,25 @@ public sealed partial class Beziehungsthema
         if (!K.Ruhm.ChronikVon(K.Spieler).Any(e => e.Ziel == ziel) && !K.Fern.Routen(ziel).Any(r => !r.Bekannt && Kenntnis(K.Spieler, ziel, r) is >= 0 and <= 2)) return;
         _fragtWieder = Tag + 30; WeissPlan(K.Spieler, wer, ziel);
         bool luegt = WuerdeTricksen(K.Spieler, Trick.FalschesErzaehlen, wer, K.Planung.Lebenstraum(K.Spieler)?.Berg == ziel, WillEs(K.Spieler, ziel));
-        K.Fragen.Stelle("beziehungen/fragt_nach_berg", TextRef.Von("karriere_beziehungen.frage_nach_berg", ("wer", Name(wer)), ("ziel", b.Name)), new[] { TextRef.Von("karriere_beziehungen.antwort_erzaehlt_alles"), TextRef.Von("karriere_beziehungen.antwort_nur_gefahren"), TextRef.Von("karriere_beziehungen.antwort_erzaehlt_nichts"), TextRef.Von("karriere_beziehungen.antwort_schwerer_als_wahr"), TextRef.Von("karriere_beziehungen.antwort_leichter_als_wahr") },
+        K.Fragen.Stelle("beziehungen/fragt_nach_berg", TextRef.Von("karriere_beziehungen.frage_nach_berg", ("wer", Name(wer)), ("ziel", b.Name)), new[] { TextRef.Von("karriere_beziehungen.antwort_erzaehlt_alles"), TextRef.Von("karriere_beziehungen.antwort_nur_gefahren"), TextRef.Von("karriere_beziehungen.antwort_erzaehlt_nichts"), TextRef.Von("karriere_beziehungen.antwort_schwerer_als_wahr"), TextRef.Von("karriere_beziehungen.antwort_leichter_als_wahr"), TextRef.Von("karriere_beziehungen.antwort_nur_im_tausch") },
             luegt ? 3 : Sympathie(K.Spieler, wer) >= D.Berg.Grundwert ? 0 : 1, 2, K.Heute.AddDays(14), wer, 0, ziel, Anhaltegrund.Einladung);
     }
     private void ErzaehltDenBerg(int wer, string ziel, int wahl)
     {
         if (!Lebt(wer)) return;
-        if (wahl == 0) { var (v, s, _) = D.Berg.Werte(Folgeart.Geredet); Wirkt(wer, K.Spieler, v, s); Pruefe(wer, K.Spieler); return; }
+        if (wahl == 5 && !Tauscht(wer, ziel)) return;
+        if (wahl is 0 or 5) { var (v, s, _) = D.Berg.Werte(Folgeart.Geredet); Wirkt(wer, K.Spieler, v, s); Pruefe(wer, K.Spieler); return; }
         if (wahl < 3) return;
         GegenDieArt(Trick.FalschesErzaehlen, wer, ziel); Geheim(new(K.Spieler, wer, Trick.FalschesErzaehlen, 0, Tag, false, 1, ziel, Array.Empty<int>(), Array.Empty<int>()));
+    }
+
+    /// <summary>Er erzählt nur, wenn er dafür etwas über ein eigenes Ziel erfährt (P238). Hat der andere nichts zu bieten, wird nichts daraus.</summary>
+    private bool Tauscht(int wer, string nicht)
+    {
+        int ich = K.Spieler;
+        foreach (string z in K.Planung.Ziele(ich).Select(x => x.Berg).Prepend(K.Planung.Lebenstraum(ich)?.Berg ?? "").Where(b => b.Length > 0 && b != nicht).Distinct())
+            if (K.Fern.Routen(z).FirstOrDefault(r => Kenntnis(ich, z, r) is not 0 && Kenntnis(wer, z, r) is >= 0 and <= 2) is { } r) { FragtNachBerg(ich, wer, z, r.Id, true); return true; }
+        Schreibe(wer, TextRef.Von("karriere_beziehungen.tausch_nichts", ("wer", Name(wer)))); return false;
     }
 
     /// <summary>Jemand, der dasselbe will, fragt, was er vorhat. Geht nur, solange die Genehmigung nicht erteilt ist, denn die ist öffentlich.</summary>

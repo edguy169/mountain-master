@@ -147,7 +147,8 @@ public interface IBeziehungen
     /// <summary>Der Spieler klärt etwas mit seinem Partner.</summary>
     Privatantwort Frage(Privatfrage was) => Privatantwort.GehtNicht;
     /// <summary>Er fährt mit dem Partner oder der ganzen Familie weg, ohne zu klettern (P306). Gibt nein, wenn Zeit, Urlaub oder Geld fehlen.</summary>
-    bool FahrtZusammenWeg(DateOnly von, int tage, bool mitKindern = true) => false;
+    /// <param name="ziel">Wohin, wenn es ein Berg der Welt ist. Dann kommen die Kosten der Reise dazu.</param>
+    bool FahrtZusammenWeg(DateOnly von, int tage, bool mitKindern = true, string ziel = "") => false;
     /// <summary>Er nimmt gemeinsames Geld für den Berg (P259). Heimlich fällt es am Monatsende auf. Gibt nein, wenn der Partner für das Haus nicht unterschreibt.</summary>
     bool NimmtGemeinsamesGeld(int wer, Geldstufe stufe, bool lebenstraum, bool heimlich = false) => true;
     /// <summary>Der Spieler fragt jemanden, ob er sein Mentor wird (P273). Bei Ja planen sie gleich eine Probetour, und wenn sie klappt, ist er es.</summary>

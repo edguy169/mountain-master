@@ -491,12 +491,12 @@ public sealed partial class Beziehungsthema
 
     // ---- Zusammen wegfahren (P306) ----------------------------------------------------------------------------------------------------------------------------------------------------
 
-    public bool FahrtZusammenWeg(DateOnly von, int tage, bool mitKindern = true)
+    public bool FahrtZusammenWeg(DateOnly von, int tage, bool mitKindern = true, string ziel = "")
     {
         if (!HabPartner || tage < 1 || von < K.Heute || Z.UrlaubBis > Tag) return false;
         int ich = K.Spieler, kinder = mitKindern ? Kinder(ich) : 0; var bis = von.AddDays(tage - 1);
         if (!K.Fahrten.Frei(ich, von, bis.AddDays(1)) || !K.Fahrten.Frei(Er, von, bis.AddDays(1)) || !K.Geld.Urlaub(ich, von, bis).Geht) return false;
-        int kosten = (int)Math.Round(tage * D.Urlaub.JeTag * (2 + kinder * D.Urlaub.Kind));
+        double koepfe = 2 + kinder * D.Urlaub.Kind; int kosten = (int)Math.Round((tage * D.Urlaub.JeTag + (ziel.Length > 0 && K.Regeln.Berge.Finde(ziel) is not null ? K.Zeit.Reise(ich, ziel, von).Kosten : 0)) * koepfe);
         if (!K.Geld.Zahle(ich, kosten, Zahlgrund.Familie)) return false;
         K.Geld.NimmFrei(ich, von, bis);
         for (int i = 0; i < tage; i++) K.Kalender.SetzeTag(von.AddDays(i), new Tagesplan(new Tat("familie")));
@@ -570,7 +570,10 @@ public sealed partial class Beziehungsthema
         bool klettert = K.Leute.KannKlettern(er);
         if ((w & (Entscheiden.Wesen.Abenteuerlustig | Entscheiden.Wesen.Gesellig)) == 0 && !klettert) return;
         // Kein Ärger, wenn es wirklich nicht geht: Er bestimmt nicht, wer mitdarf, oder niemand kann auf die Kinder aufpassen
-        if (f.Leiter != K.Spieler || Kinder(K.Spieler) > 0 || Babypause(er) is not null || !K.Fahrten.Frei(er, f.Abreise, f.Rueckkehr)) return;
+        // Als Teilnehmer darf man nur jemanden mitbringen, der gut genug klettert, und der Leiter muss einem trauen. Posten im Basislager vergibt Thema 5
+        bool passt = klettert && K.Planung.KaemeMit(er, f.Leiter, f.Ziel, f.Abreise, f.Rueckkehr).Ja;
+        if (klettert && !passt && (w & (Entscheiden.Wesen.Abenteuerlustig | Entscheiden.Wesen.Gesellig)) == 0 || f.Leiter != K.Spieler && (!passt || Vertrauen(f.Leiter, K.Spieler) < D.Fuersprache.Vertraut)) return;
+        if (Kinder(K.Spieler) > 0 || Babypause(er) is not null || !K.Fahrten.Frei(er, f.Abreise, f.Rueckkehr)) return;
         Stelle("mitkommen", TextRef.Von((w & Entscheiden.Wesen.Abenteuerlustig) != 0 || klettert ? "karriere_beziehungen.frage_mitkommen_berg" : "karriere_beziehungen.frage_mitkommen_lager", ("wer", Name(er)), ("ziel", K.Regeln.Berge[f.Ziel].Name)), new[] { "komm_mit", "andere_reise", "nein_bleib" }, 0, 2, Math.Max(0, Math.Min(14, f.Abreise.DayNumber - Tag - 1)), er, f.Nr);
     }
     private void NimmtPartnerMit(int nr, int wahl)
@@ -580,7 +583,8 @@ public sealed partial class Beziehungsthema
         if (wahl == 0)
         {
             // Wer klettert, geht mit ins Team, alle anderen helfen im Basislager und kosten die Selbstkosten und die Reise
-            bool team = K.Leute.KannKlettern(er) && K.Planung.KaemeMit(er, ich, f.Ziel, f.Abreise, f.Rueckkehr).Ja && K.Fahrten.Dazu(f, er);
+            bool team = K.Leute.KannKlettern(er) && K.Planung.KaemeMit(er, f.Leiter, f.Ziel, f.Abreise, f.Rueckkehr).Ja && K.Fahrten.Dazu(f, er);
+            if (!team && f.Leiter != ich) return;
             if (!team)
             {
                 int kosten = K.Geld.Kosten(ich, f.Ziel, f.Art, f.Leute.Count + 1, f.Abreise, f.BergBis.DayNumber - f.BergAb.DayNumber + 1).Selbstkosten + K.Zeit.Reise(ich, f.Ziel, f.Abreise).Kosten;
