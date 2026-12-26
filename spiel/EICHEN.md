@@ -2,7 +2,6 @@
 
 Was nach dem Programmieren an Zahlen eingestellt werden muss. Jeder Chat ergänzt hier, was ihm auffällt. Am Code ändert sich dadurch nichts, nur an den Dateien in `daten/`.
 
-**Für EICHEN-B, vom Betreuer (25.12.2026, 20:20 Uhr):** `Fix5bTests.Aufbruch_nach_der_Regel` und `SpaehenTests.Alle_zwei_Wochen_nachrechnen` sind rot. Bitte ansehen und diese Zeile löschen.
 
 | Nr. | Was auffällt | Vorschlag | Woher |
 |---|---|---|---|
@@ -36,12 +35,11 @@ Was nach dem Programmieren an Zahlen eingestellt werden muss. Jeder Chat ergänz
 | WL2 | World Mode, erst nach dem Thema Planung. Im Jahr sterben 2 bis 3 von 100 Kletterern am Berg | Nach dem Eichen der Berge und mit echter Planung neu messen. Zum Vergleich französische Bergführer 0,33 von 100 | WM-LEUTE |
 | WG1 | World Mode, erst nach dem Thema Planung. Außerhalb von Nepal sparen fast alle viel, in der Mitte 21.594 M nach 20 Jahren | Erst sehen, was echte Ziele und Expeditionen kosten, dann am Überschuss drehen | WM-GELD |
 | WG2 | World Mode, erst nach dem Thema Planung. Zehn von 25 Leuten wurden später Bergführer | Zählen, wie viele es in der ganzen Welt sind | WM-GELD |
-| X1 | Kleine Expeditionen kommen auf die meisten Achttausender fast nie hinauf (0 bis 3 % der Leute, echt rund ein Viertel), auf die Annapurna dagegen zu oft (49 statt 24 %) | Zuerst die Kraft über 7.000 m für Leute ohne Flasche ansehen. Zahlen einzeln zu drehen half nicht. Frage 5 in `spiel/BERICHT_EICHEN.md` | EICHEN-B |
-| X2 | The Nose heute, 87 statt 55 % oben in gut zwei statt vier bis fünf Tagen | Aufgeben, wenn es viel langsamer geht als gedacht, und nachts nicht weiterklettern. Frage 4 | EICHEN-B |
-| X3 | Am Everest sterben mit 1 von 100 nur halb so viele wie in echt, fast zwei Drittel im Eis | Stürze und Lawinen auf Expeditionen, vor allem im Lager | EICHEN-B |
-| X4 | Am Mittellegigrat 0,48 und am Mont Blanc 0,25 Tote von 100 (Ziel 0,2 und 0,04) | Mittellegigrat: Stürze an der Felsstelle auf 3.900 m. Mont Blanc: Steine am Couloir, auch auf der Karte ansehen | EICHEN-B |
-| X5 | Auf markierten Wegen verirren sie sich bei Nacht und Nebel zu oft, am Kilimandscharo mehrmals je Tour (D8) | Auf Wegen seltener als im Gelände. Das Konzept nennt überall 5 % je Stelle, deshalb nicht geändert | EICHEN-B |
-| X6 | Kilimandscharo, 3,5 Tote von 100 und nur 13 % oben (Gegenprobe) | Als Fahrt über mehrere Tage mit Führer rechnen, nicht als Tour in einem Zug | EICHEN-B |
+| X1 | Annapurna, 36 % oben statt 10 bis 25 und nur 0,7 statt 1,5 bis 4 Tote. Es schneit dort im Spiel nicht mehr als am Everest | Niederschlag für den Annapurna Himal verdoppeln, Frage 2 in `spiel/BERICHT_EICHEN_C.md` | EICHEN-C |
+| X3 | Am Everest sterben 0,7 statt 1,5 bis 3 von 100 Mitgliedern, zwei Drittel im Eis. Nur 9 von 100 kommen hinauf (echt 22) | Mehr Mitgliedern einen Versuch geben, Frage 3 in `spiel/BERICHT_EICHEN_C.md` | EICHEN-C |
+| X4 | Mittellegigrat 0,34 und Mont Blanc 0,15 Tote von 100 (Ziel 0,3 und 0,08) | Mont Blanc wartet auf die Karte und auf Frage 1 in `spiel/BERICHT_EICHEN_C.md`. Mittellegigrat: feste Seile am Großen Turm eintragen | EICHEN-C |
+| X7 | Kartenfehler an Nanga Parbat, Kangchendzönga, Lhotse, Cho Oyu, K2, Annapurna, Mont Blanc und Rainier | Liste mit Feldern in `spiel/BERICHT_EICHEN_C.md`. Danach mit `berge` neu messen, ohne Regeln zu ändern | EICHEN-C |
+| X8 | Am Kilimandscharo brauchen sie rund zehn statt vier bis sieben Tage | Gipfel und Tote stimmen. Erst ansehen, wenn Touren mit Firma gebaut sind | EICHEN-C |
 
 Erledigt:
 
@@ -64,3 +62,4 @@ Erledigt:
 - Eisbruch am Khumbu (T6) und Wind in Tälern (T11), am 25.12.2026 mit EICHEN-E.
 - Ganze Teams sterben auf abgelegenen Bergen (WZ1), am 25.12.2026 mit EICHEN-B. Dort gingen zwei oder drei Leute ohne Lager los. Von 1963 bis 1973 sterben jetzt 118 statt 216 Leute am Berg.
 - Sprung der Gefahr an der Japaner-Direttissima, am 25.12.2026 mit EICHEN-B, die Gefahr steigt jetzt gleichmäßig.
+- Kleine Expeditionen auf Achttausender (X1), The Nose (X2), Verirren auf Wegen (X5) und Kilimandscharo (X6), am 26.12.2026 mit EICHEN-C. Manaslu 26, Dhaulagiri 19, K2 17 und Broad Peak 29 % der Leute oben, The Nose 64 % und am dritten Tag oben, Kilimandscharo 53 % und 0,02 Tote.
