@@ -22,7 +22,11 @@ public sealed class Gelaende
     public Berg Berg { get; }
     /// <summary>Höhenunterschied je Schritt in Metern, an derselben Stelle wie <see cref="Berg.Nachbar"/>.</summary>
     public short[] SchrittHoehe { get; }
-    public IReadOnlyList<Route> Routen { get; }
+    public IReadOnlyList<Route> Routen { get; private set; }
+    /// <summary>Was seit 1963 in dieser Karriere geschah, null bei einer einzelnen Tour. Dann gilt die echte Geschichte.</summary>
+    public Weltgeschichte? Geschichte { get; private set; }
+    /// <summary>Dasselbe Gelände mit den Routen aus den Büchern.</summary>
+    public Gelaende Grund { get; private set; }
     public IReadOnlyList<Bergort> Orte { get; }
     public IReadOnlyList<Wandnetz> Wandnetze { get; }
     public Hoehengitter? Hoehen { get; }
@@ -89,11 +93,11 @@ public sealed class Gelaende
 
     public const byte Wanderweg = 0, Gehgelaende = 1, Klettern = 2, Wasser = 3;
 
-    private readonly Dictionary<string, Route> _routeNachId;
-    private readonly Dictionary<string, int[]> _routenAmZiel;
-    private readonly Dictionary<int, int[]> _routenAmFeld;
-    private readonly Dictionary<int, int>[] _platzInRoute;
-    private readonly int[][] _abschnittJeGlied;
+    private Dictionary<string, Route> _routeNachId;
+    private Dictionary<string, int[]> _routenAmZiel;
+    private Dictionary<int, int[]> _routenAmFeld;
+    private Dictionary<int, int>[] _platzInRoute;
+    private int[][] _abschnittJeGlied;
     private readonly Dictionary<int, int[]> _orteAmFeld;
     private readonly Dictionary<string, Wandnetz> _wandNachKurz;
     private readonly Umkreis _felderNah, _orteNah;
@@ -124,6 +128,29 @@ public sealed class Gelaende
         (Berg, SchrittHoehe) = BaueBerg(m.Nachbarn);
         m.PaareFreigeben();
 
+        Grund = this; SchlageRoutenNach();
+        _orteAmFeld = Orte.Where(o => o.Feld >= 0).GroupBy(o => o.Feld).ToDictionary(g => g.Key, g => g.Select(o => o.Nr).ToArray());
+        _wandNachKurz = new Dictionary<string, Wandnetz>(StringComparer.Ordinal);
+        foreach (var w in Wandnetze) _wandNachKurz.TryAdd(w.Kurz, w);
+        _felderNah = new Umkreis(X, Y, 100);
+        _orteNah = new Umkreis(Orte.Select(o => (float)o.X).ToArray(), Orte.Select(o => (float)o.Y).ToArray(), 1000);
+        _gipfel = Orte.Where(o => o.Art == "gipfel").Select(o => o.Nr).ToArray();
+    }
+
+    /// <summary>
+    /// Dasselbe Gelände mit den Routen dieser Welt. Felder, Nachbarn und Orte sind dieselben im Speicher, nur die Routen sind neu nachgeschlagen (FIX-9).
+    /// </summary>
+    public Gelaende Mit(Weltgeschichte geschichte)
+    {
+        var g = (Gelaende)Grund.MemberwiseClone(); g.Geschichte = geschichte; g._pendel = new(Grund._pendel); var routen = geschichte.Anwenden(Grund.Routen);
+        // Eine Route, die keine Karte kennt, bekommt ihre Werte von den Feldern
+        for (int i = Grund.Routen.Count; i < routen.Length; i++) { var f = routen[i].Felder; double lang = 0, hoch = 0; foreach (var x in Bewegung.Weg.Glieder(g, f, 1)) { lang += x.LaengeM; hoch += Math.Max(0, x.Hoehenmeter); } routen[i] = routen[i].MitWerten(f.Max(x => (int)Fels[x]), f.Max(x => (int)Eis[x]), lang, hoch); }
+        g.Routen = routen; g.SchlageRoutenNach(); return g;
+    }
+
+    [System.Diagnostics.CodeAnalysis.MemberNotNull(nameof(_routeNachId), nameof(_routenAmZiel), nameof(_routenAmFeld), nameof(_platzInRoute), nameof(_abschnittJeGlied))]
+    private void SchlageRoutenNach()
+    {
         _routeNachId = new Dictionary<string, Route>(StringComparer.Ordinal);
         foreach (var r in Routen) _routeNachId.TryAdd(r.Id, r);
         _routenAmZiel = Routen.GroupBy(r => r.Ziel, StringComparer.Ordinal).ToDictionary(g => g.Key, g => g.Select(r => r.Nr).ToArray(), StringComparer.Ordinal);
@@ -146,12 +173,6 @@ public sealed class Gelaende
                 for (int i = Math.Max(0, r.Abschnitte[a].FelderVon); i <= Math.Min(r.Abschnitte[a].FelderBis, glied.Length - 1); i++) glied[i] = a;
         }
         _routenAmFeld = amFeld.ToDictionary(p => p.Key, p => p.Value.ToArray());
-        _orteAmFeld = Orte.Where(o => o.Feld >= 0).GroupBy(o => o.Feld).ToDictionary(g => g.Key, g => g.Select(o => o.Nr).ToArray());
-        _wandNachKurz = new Dictionary<string, Wandnetz>(StringComparer.Ordinal);
-        foreach (var w in Wandnetze) _wandNachKurz.TryAdd(w.Kurz, w);
-        _felderNah = new Umkreis(X, Y, 100);
-        _orteNah = new Umkreis(Orte.Select(o => (float)o.X).ToArray(), Orte.Select(o => (float)o.Y).ToArray(), 1000);
-        _gipfel = Orte.Where(o => o.Art == "gipfel").Select(o => o.Nr).ToArray();
     }
 
     private static readonly double[] _jeMeter = Enumerable.Range(0, 65536).Select(l => l / 3500.0).ToArray();
@@ -196,7 +217,7 @@ public sealed class Gelaende
     internal Bewegung.Pendelregeln? Pendeln { get; set; }
     internal bool PendelInRoute(int a, int b) => _pendel.ContainsKey((a, b));
     internal IEnumerable<Bewegung.Pendel> PendelInRouten => _pendel.Values;
-    private readonly Dictionary<(int, int), Bewegung.Pendel> _pendel = new();
+    private Dictionary<(int, int), Bewegung.Pendel> _pendel = new();
 
     public Route? Route(string id) => _routeNachId.GetValueOrDefault(id);
     /// <summary>Nummern der Routen an einem Berg (Kennung OBJ_...).</summary>

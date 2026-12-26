@@ -20,7 +20,7 @@ public sealed partial class Spielkern
 
     private void SpeichereWelt(JsonObject stand)
     {
-        if (Welt is not null) stand[WeltAmBerg.ImStand] = Welt.Speichern();
+        if (Welt is not { } w) return; var o = w.Speichern(); if (w.Gelaende.Geschichte is { } g) o["geschichte"] = g.Speichern(); stand[WeltAmBerg.ImStand] = o;
     }
 
     /// <summary>Stellt die Welt aus dem Spielstand her. Dazu wird die Gegend betreten, wenn sie es nicht schon ist.</summary>
@@ -40,6 +40,8 @@ public sealed partial class Spielkern
             var b = Betrete(gegend);
             if (Gelaende is null) throw new SpielstandException("welt.gegend_fehlt", ("gegend", gegend), ("meldungen", b.Meldungen.Count));
         }
+        // Welche Routen und Rekorde hier gelten, steht dabei. Ohne Eintrag gilt die echte Geschichte
+        var g = o["geschichte"] is JsonObject x ? Gelaende!.Mit(Weltgeschichte.Laden(x)) : Gelaende!.Grund; if (!ReferenceEquals(g, Gelaende)) Gelaende = g;
         Welt = WeltAmBerg.Laden(o, Daten!, Gelaende!);
     }
 }

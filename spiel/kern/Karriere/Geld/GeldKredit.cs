@@ -48,6 +48,8 @@ public sealed partial class Geldthema
 
     public int TrautSichKredit(int wer, bool traum)
     {
+        // Mit gemeinsamem Konto entscheidet er das nicht allein (P259, Anfrage 38)
+        if (K.Beziehungen.GeldGrenze(wer, traum) < (int)Geldstufe.Kredit) return 0;
         var a = Kreditrahmen(wer).FirstOrDefault(x => x.Jahre == 5);
         return a is null ? 0 : (int)(a.Hoechstens * R.TrautSich(Wer(wer), traum));
     }

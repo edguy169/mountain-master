@@ -77,7 +77,7 @@ public sealed class Weltjahr
         var liste = _listen.GetValue(daten, d => new Listen(d)); ErfolgeBis1962 = liste.Erfolge.Where(e => ziele.Contains(e.Ziel)).ToArray();
 
         // Bestiegen ist ein Berg, sobald eine seiner Routen gemacht ist oder eine Leistung an ihm im Stand von 1962 steht
-        var bestiegen = gelaende.Routen.Where(r => StandVon(r, jahr) == Routenstand.Bekannt).Select(r => r.Ziel).Concat(ErfolgeBis1962.Select(e => e.Ziel)).ToHashSet(StringComparer.Ordinal);
+        var bestiegen = gelaende.Routen.Where(r => StandVon(r, jahr) == Routenstand.Bekannt).Select(r => r.Ziel).Concat(ErfolgeBis1962.Select(e => e.Ziel)).Concat(ziele.Where(z => gelaende.Geschichte?.Bestiegen(z) < jahr)).ToHashSet(StringComparer.Ordinal);
         Routen = gelaende.Routen.Select(r => StandVon(r, jahr, bestiegen.Contains(r.Ziel))).ToArray();
 
         var medizin = daten["versorgen_am_berg"].GetProperty("hoehenmedizin");
@@ -108,7 +108,7 @@ public sealed class Weltjahr
     public static Routenstand StandVon(Route r, int jahr, bool bergBestiegen = false)
     {
         bool? schon = r.Jahr is int j ? j < jahr : r.Vor1963 is true ? true : r.Vor1963 is null && r.LeichtesterWeg ? bergBestiegen : null;
-        if (schon is null) return Routenstand.Ungeklaert;
+        if (r.NieBegangen) return Routenstand.NochNicht; if (schon is null) return Routenstand.Ungeklaert;
         if (schon is false) return Routenstand.NochNicht;
         return r.Versuch ? Routenstand.Versuch : Routenstand.Bekannt;
     }

@@ -42,10 +42,10 @@ public sealed class Bergnamen
     public static string Kurz(string name) { string s = Klammer.Replace(name, "").Split(" / ")[0].Trim(); return s.Length == 0 ? name : s; }
     /// <summary>Wie der Ort auf den Seiten heißt. Wer nicht in der Liste steht, heißt wie in der Karte.</summary>
     public string Ort(string karte, string name, bool englisch) => !englisch ? Kurz(name) : _karten.TryGetValue(karte, out var k) && k.Orte.TryGetValue(name, out var n) ? n : Seiten.Spiel.Titel.Englisch(Punkt.Replace(Kurz(name), "Point $1$2"), true);
-    public string Route(string karte, Route r, bool englisch) => englisch && _karten.TryGetValue(karte, out var k) && k.Routen.TryGetValue(r.Id, out var n) ? n : englisch ? Seiten.Spiel.Titel.Englisch(Kurz(r.Name)) : Kurz(r.Name);
+    public string Route(string karte, Route r, bool englisch) => r.NurHier ? r.Name : englisch && _karten.TryGetValue(karte, out var k) && k.Routen.TryGetValue(r.Id, out var n) ? n : englisch ? Seiten.Spiel.Titel.Englisch(Kurz(r.Name)) : Kurz(r.Name);
     /// <summary>Wie er in einem Satz heißt, dort steht nie eine deutsche Beschreibung im englischen Text. null heißt, dafür gibt es keinen Namen.</summary>
     public string? OrtImSatz(string karte, string name, bool englisch) => !englisch || _karten.TryGetValue(karte, out var k) && k.Orte.ContainsKey(name) ? Ort(karte, name, englisch) : Uebersetzt(Kurz(name), true);
-    public string? RouteImSatz(string karte, Route r, bool englisch) => !englisch || _karten.TryGetValue(karte, out var k) && k.Routen.ContainsKey(r.Id) ? Route(karte, r, englisch) : Uebersetzt(Kurz(r.Name), false);
+    public string? RouteImSatz(string karte, Route r, bool englisch) => r.NurHier || !englisch || _karten.TryGetValue(karte, out var k) && k.Routen.ContainsKey(r.Id) ? Route(karte, r, englisch) : Uebersetzt(Kurz(r.Name), false);
     private string? Uebersetzt(string kurz, bool ort)
     {
         if (_schon.TryGetValue((kurz, ort), out var da)) return da; string? wird = null; bool passt = false;

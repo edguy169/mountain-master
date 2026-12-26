@@ -17,7 +17,7 @@ public sealed partial class Spielwerte
 
     private string Gebietsname(Reisegebiet g) => _kern.Texte.Gibt(g.Name) ? T(g.Name) : g.Kartenname;
     private string Bergname(Reiseberg b) => _z.Kinderberg.Length > 0 && b.Id == _z.Berg ? _kern.Bergnamen.Ort(_z.Gebiet, _z.Kinderberg, Englisch) : _kern.Bergnamen.Ort(_z.Gebiet, b.Name, Englisch);
-    public string? Routenname(string id) => _ziele?.Gebiete.OrderBy(g => g.Karte == _z.Gebiet ? 0 : 1).SelectMany(g => g.Berge.SelectMany(b => b.Routen).Select(r => (g.Karte, r))).FirstOrDefault(x => x.r.Id == id) is { r: { } r } x ? OhneArtikel(_kern.Bergnamen.Route(x.Karte, r, Englisch)) : null;
+    public string? Routenname(string id) => _kern.Gelaende?.Route(id) is { NurHier: true } hier ? hier.Name : _ziele?.Gebiete.OrderBy(g => g.Karte == _z.Gebiet ? 0 : 1).SelectMany(g => g.Berge.SelectMany(b => b.Routen).Select(r => (g.Karte, r))).FirstOrDefault(x => x.r.Id == id) is { r: { } r } x ? OhneArtikel(_kern.Bergnamen.Route(x.Karte, r, Englisch)) : null;
     /// <summary>Im Satz heißt es „the South Col Route“, als Titel nur „South Col Route“.</summary>
     private static string OhneArtikel(string n) => n.StartsWith("the ", StringComparison.Ordinal) ? char.ToUpperInvariant(n[4]) + n[5..] : n;
     private string Linienname(Planlinie p) => p.Eigene ? T("seite.feld_linie", ("hoehe", Fmt.Meter(p.Hoehenmeter))) : Routenname(p.Route) ?? p.Name;

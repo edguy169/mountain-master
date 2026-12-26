@@ -2,6 +2,7 @@ using System.Text.Json.Nodes;
 using MountainMaster.Kern.Bewegung;
 using MountainMaster.Kern.Entscheiden;
 using MountainMaster.Kern.Linien;
+using MountainMaster.Kern.Welt;
 
 namespace MountainMaster.Kern.Karriere.Fern;
 
@@ -34,6 +35,12 @@ public sealed partial class Fernthema
         return aus;
     }
 
+    public override IReadOnlyList<Neuroute> Eroeffnet(Gelaende karte)
+    {
+        if (!_gegenden.TryGetValue(karte.Ordner, out var g) || g.Zustand.Begangen.Count == 0) return Array.Empty<Neuroute>(); bool passt = _regal.Kopf(karte.Ordner)?.KartenN == karte.N;
+        return g.Zustand.Begangen.Values.Select(b => new Neuroute(b.Route, b.Ziel, b.Name, b.Tag.Year, b.Wer, karte.Grund.Route(b.Route) is { Felder.Length: > 1 } || !passt || Blatt(karte.Ordner).Route(b.Route) is not { } r ? Array.Empty<int>() : Array.ConvertAll(r.Felder, f => Blatt(karte.Ordner).AufKarte[f]))).ToArray();
+    }
+
     public override void VonDerKarte()
     {
         var k = K.Kern; if (Hier is not { } karte || k.Welt is null || !HatKarte(karte, k)) return; var g = Gegend(karte); var b = g.Blatt(_regal); var h = k.Unterwegs.Rechnung.Stecken!.Speichern(); var linien = h["linien"]!.AsObject();
@@ -50,7 +57,7 @@ public sealed partial class Fernthema
 
     public override void NeueRoute(string id, string ziel, string name, IReadOnlyList<int> felder, IReadOnlyList<int> leute, DateOnly tag)
     {
-        var k = K.Kern; if (Hier is not { } karte) throw new InvalidOperationException("Dafür muss die Karte geladen sein"); var g = Gegend(karte); if (g.Zustand.Begangen.ContainsKey(id)) return; var wer = leute.Order().ToArray();
+        var k = K.Kern; if (Hier is not { } karte) throw new InvalidOperationException("Dafür muss die Karte geladen sein"); var g = Gegend(karte); if (g.Zustand.Begangen.ContainsKey(id)) return; var wer = leute.Order().ToArray(); if (name.Length == 0) name = NameFuer(g, ziel, wer, K.Fahrten.Laufende(wer[0])?.Leiter ?? wer[0]);
         if (HatKarte(karte, k) && g.Blatt(_regal).Route(id) is null)
         {
             var daten = K.Regeln.Daten; Blattbauer.Grob = k.Unterwegs.Regeln.Etappen; var s = Blattbauer.FuerRoute(k.Massiv!, k.Gelaende!, k.Lagerregeln, new Linienregeln(daten["linien"]), g.Grundblatt(_regal), id, ziel, name, tag.Year, string.Join(", ", wer.Take(4).Select(w => K.Bestand.Finde(w)?.Name ?? "")), felder); g.Sichere(); g.Zustand.Stuecke.Add(Blattdatei.Schreibe(s)); g.Neu();

@@ -132,7 +132,14 @@ public sealed partial class Beziehungsthema
         return PlaneProbetour(wen) ? Privatantwort.Ja : Privatantwort.GehtNicht;
     }
     /// <summary>Man kennt sich, oder ein Bekannter kennt ihn, dem man vertraut (P84).</summary>
-    private bool Erreicht(int wer, int wen) => Kennt(wer, wen) || _kennt.Finde(wer) is { } b && b.Leute.Any(k => Lebt(k.Wer) && k.Vertrauen >= D.Berg.Grundwert && Kennt(k.Wer, wen));
+    private bool Erreicht(int wer, int wen) => Kennt(wer, wen) || HoertZu(wen, wer) || _kennt.Finde(wer) is { } b && b.Leute.Any(k => Lebt(k.Wer) && k.Vertrauen >= D.Berg.Grundwert && Kennt(k.Wer, wen));
+
+    /// <summary>Ab Ansehen 300 hören im eigenen Land auch Fremde zu, die selbst unter 1.000 haben, ab 1.000 alle dort und im Ausland alle unter 3.000, ab 3.000 jeder (P84).</summary>
+    private bool HoertZu(int fremder, int wem)
+    {
+        double a = K.Ruhm.Gehoer(wem), b = K.Ruhm.Ansehen(fremder); bool land = Wer(fremder).Land == Wer(wem).Land;
+        return a >= 3000 || a >= 1000 && (land || b < 3000) || a >= 300 && land && b < 1000;
+    }
 
     /// <summary>Eine Route bei ihm in der Nähe, deren schwerste Stelle einen Punkt schwerer ist, als man kann. ANNAHME: in den nächsten sechs Wochen, sobald beide frei haben.</summary>
     private bool PlaneProbetour(int mentor)

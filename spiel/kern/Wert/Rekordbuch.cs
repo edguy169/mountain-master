@@ -77,6 +77,8 @@ public sealed class Rekordbuch
 
     private Bisher Aus(Route r)
     {
+        // In der Karriere zählt, was in dieser Welt geschah. Eine Route aus demselben Jahr kennt die Szene noch nicht, gemacht ist sie trotzdem
+        if (Welt?.Route(r.Id) is { } hier) return Neu(r, Math.Max(1, hier.Jahr < Jahr ? Seilschaften(r) : 1)) with { BesteZeit = Welt.Bestzeit(r.Id) };
         var stand = _welt.Jahr.Routen[r.Nr];
         if (stand is Routenstand.NochNicht or Routenstand.Versuch) return new Bisher();
         // Solange der Berg frei ist, hat auch keine Route ohne Jahr und kein Versuch hinaufgeführt
@@ -90,9 +92,32 @@ public sealed class Rekordbuch
         bool haken = r.FreiBis1962 is null ? MitHaken(r) : !r.FreiBis1962.Value && !(r.WertFels < 7 && zahl > 1);
         return new Bisher
         {
-            Begangen = zahl, Frei = haken ? 0 : zahl, ErstMitHaken = haken, Winter = viele ? 2 : winter ? 1 : 0, HoechsterRang = allein ? 5 : rang, MitDiesemRang = allein ? viele ? 2 : 1 : zahl,
+            Begangen = zahl, Frei = haken ? 0 : zahl, ErstMitHaken = haken, Winter = viele ? 2 : winter ? 1 : 0, HoechsterRang = allein ? 5 : rang, MitDiesemRang = allein ? viele ? 2 : 1 : zahl, BesteZeit = Welt?.Bestzeit(r.Id),
         };
     }
+    /// <summary>Eine Route, die in dieser Welt seit 1963 dazukam, mit so vielen Seilschaften seitdem.</summary>
+    private Bisher Neu(Route r, double n)
+    {
+        int zahl = n < 1.5 ? 1 : 2; bool viele = n >= _r.Viele, haken = MitHaken(r) && !(r.WertFels < 7 && zahl > 1);
+        return new Bisher { Begangen = zahl, Frei = haken ? 0 : zahl, ErstMitHaken = haken, Winter = viele ? 2 : 0, HoechsterRang = viele ? 5 : zahl == 1 ? _r.RangNeu : _r.RangWiederholt, MitDiesemRang = viele ? 2 : zahl };
+    }
+
+    // ---- Diese Welt oder die echte Geschichte (FIX-9) ------------------------------------------------------------------------------------------
+
+    /// <summary>In der Karriere, was seit 1963 in dieser Welt geschah. Bei einer einzelnen Tour nichts, dann gelten die echten Jahre.</summary>
+    private Weltgeschichte? Welt => _g.Geschichte;
+    /// <summary>Hat das vor diesem Jahr schon jemand geschafft? In der Karriere zählt die echte Geschichte nur bis Ende 1962.</summary>
+    private bool Schon(string preis, int? inEcht) => Welt is { } w ? inEcht < Weltjahr.Erstes || w.Weg(preis) : inEcht < Jahr;
+    /// <summary>Eine erste Frau am Gipfel, in der Wand oder ein anderes erstes Mal mit eigenem Jahr.</summary>
+    public bool SchonGemacht(string was, int? inEcht) => _weg.Contains(was) || Schon(was, inEcht);
+    /// <summary>Die höchste Stufe, die es in diesem Stil auf der Welt schon gab.</summary>
+    public int Weltgrenze(string stil)
+    {
+        if (Welt is not { } w) return _r.Weltgrenze(stil, Jahr); int s = _r.Weltgrenze(stil, Weltjahr.Erstes); string vorn = "weltgrenze|" + stil + "|";
+        foreach (string p in w.Preise.Concat(_weg)) if (p.StartsWith(vorn, StringComparison.Ordinal)) s = Math.Max(s, int.Parse(p.AsSpan(vorn.Length), System.Globalization.CultureInfo.InvariantCulture)); return s;
+    }
+    /// <summary>Während der Spieler am Berg ist, war dort jemand anderes oben oder hat eine neue Route gemacht. Das Buch schlägt beides neu nach.</summary>
+    public void Neues(string ziel, string route) { _berg.Remove(ziel); _route.Remove(route); }
 
     /// <summary>Neue Linien, die auf keiner Karte stehen und seit dem Anfang dieses Jahres jemand geklettert hat. Wer sie später wiederholt oder verlängert, hat keine ganz neue Route (P340).</summary>
     public IReadOnlyList<(string Id, int[] Felder)> Eigene => _eigene;
@@ -107,7 +132,7 @@ public sealed class Rekordbuch
     /// Stand Anfang dieses Jahres noch niemand auf diesem Gipfel? Das sagt die Liste der Erstbesteigungen. Kennt sie das Jahr nicht, zählt eine Route der Karte, die seit 1963 bis dahin jemand gemacht hat.
     /// Eine Route ohne Jahr macht einen freien Gipfel nicht bestiegen.
     /// </summary>
-    private bool NochFrei(Bergangabe a) => a.FreiEnde1962 == true && (a.Erstbestiegen is int j ? j >= Jahr : !_g.RoutenAmZiel(Kennung(a)).Select(nr => _g.Routen[nr]).Any(r => !r.Versuch && r.Jahr >= Weltjahr.Erstes && r.Jahr < Jahr));
+    private bool NochFrei(Bergangabe a) => Welt is { } w ? a.FreiEnde1962 == true && w.Bestiegen(Kennung(a)) is null && !w.Routen.Any(r => r.Ziel == Kennung(a)) : a.FreiEnde1962 == true && (a.Erstbestiegen is int j ? j >= Jahr : !_g.RoutenAmZiel(Kennung(a)).Select(nr => _g.Routen[nr]).Any(r => !r.Versuch && r.Jahr >= Weltjahr.Erstes && r.Jahr < Jahr));
 
     /// <summary>Was es auf dem Berg mit dieser Kennung schon gab, null wenn sie niemand kennt.</summary>
     public Bisher? AmZiel(string ziel) => _r.AngabeZu(ziel) is { } a ? AmBerg(a) : null;
@@ -121,17 +146,19 @@ public sealed class Rekordbuch
         if (a.Erschlossen) return _berg[id] = new Bisher { Begangen = 2, Frei = 2, Winter = 2, HoechsterRang = 5, MitDiesemRang = 2 };
         var routen = _g.RoutenAmZiel(id).Select(nr => AnRoute(_g.Routen[nr].Id)).Where(x => x.Begangen > 0).ToArray();
         // Nach der Liste bestiegen, auch wenn keine Route davon weiß: Mit Jahr war es mindestens einmal, ohne Jahr zählt es wie oft gemacht
-        bool frei = NochFrei(a); int mindestens = frei || a.FreiEnde1962 is null ? 0 : a.Erstbestiegen is null ? 2 : 1;
-        int n = frei ? 0 : Math.Clamp(routen.Sum(x => x.Begangen), mindestens, 2), rang = routen.Select(x => x.HoechsterRang).DefaultIfEmpty(0).Max(), menschen = a.Hauptgipfel8000 ? _r.MenschenOben(a.Name, Jahr - 1) : 0;
+        bool frei = NochFrei(a); int mindestens = frei || a.FreiEnde1962 is null ? 0 : a.Erstbestiegen is null && Welt is null ? 2 : 1;
+        int n = frei ? 0 : Math.Clamp(routen.Sum(x => x.Begangen), mindestens, 2), rang = routen.Select(x => x.HoechsterRang).DefaultIfEmpty(0).Max(), menschen = a.Hauptgipfel8000 ? Oben(a) : 0;
         if (a.Hauptgipfel8000 && menschen > 0) n = Math.Max(n, menschen > 4 ? 2 : 1);
-        int Seit(string preis, int sonst) => _r.PreisGibtEs(preis, a.Name) ? _r.Preis(preis, a.Name).InEcht is int j && j < Jahr ? 2 : 0 : sonst;
-        int ohne = a.Hauptgipfel8000 ? a.Name switch { "Mount Everest" => _r.Preis("everest_ohne_flasche").InEcht < Jahr ? 2 : 0, "K2" => _r.Preis("k2_ohne_flasche").InEcht < Jahr ? 2 : 0, _ => Seit("achttausender_ohne_flasche", 2) } : n;
+        int Seit(string preis, int sonst) => _r.PreisGibtEs(preis, a.Name) ? Schon(preis + "|" + a.Name, _r.Preis(preis, a.Name).InEcht) ? Welt is null ? 2 : 1 : 0 : sonst;
+        int ohne = a.Hauptgipfel8000 ? a.Name switch { "Mount Everest" => Schon("everest_ohne_flasche", _r.Preis("everest_ohne_flasche").InEcht) ? Welt is null ? 2 : 1 : 0, "K2" => Schon("k2_ohne_flasche", _r.Preis("k2_ohne_flasche").InEcht) ? Welt is null ? 2 : 1 : 0, _ => Seit("achttausender_ohne_flasche", 2) } : n;
         double? hoch = _g.RoutenAmZiel(id).Select(nr => _g.Routen[nr]).Where(r => (r.Versuch || frei) && r.Felder.Length > 0 && r.Jahr < Jahr).Select(r => (double?)r.Felder.Max(f => _g.Z[f])).DefaultIfEmpty(null).Max();
         return _berg[id] = new Bisher { Begangen = n, Frei = routen.Any(x => x.Frei > 0) ? 2 : 0, Winter = a.Hauptgipfel8000 ? Seit("achttausender_winter", 0) : 0, OhneFlasche = ohne, HoechsterRang = rang, MitDiesemRang = n, HoechsterPunkt = hoch };
     }
 
     /// <summary>So viele Menschen waren vor dieser Tour auf einem der 14 Hauptgipfel (P318).</summary>
-    public int Menschen(Bergangabe b) => _r.MenschenOben(b.Name, Jahr - 1) is var n && n == int.MaxValue ? n : n + _menschen.GetValueOrDefault(Kennung(b));
+    public int Menschen(Bergangabe b) => Oben(b) is var n && n == int.MaxValue ? n : n + _menschen.GetValueOrDefault(Kennung(b));
+
+    private int Oben(Bergangabe b) => Welt is not { } w ? _r.MenschenOben(b.Name, Jahr - 1) : _r.MenschenOben(b.Name, Weltjahr.Erstes - 1) is var n && n == int.MaxValue ? n : n + w.Menschen(Kennung(b));
 
     /// <summary>
     /// Wie viele an einer Linie schon scheiterten, bevor sie jemand schaffte: Versuche in der Karte, die zu mehr als 70 % auf ihr liegen.
@@ -146,7 +173,7 @@ public sealed class Rekordbuch
     /// <param name="schwerste">Schwerste Stelle der Verbindung. In erschlossenen Gebirgen gilt sie bis Wert 6 als gemacht.</param>
     public int Verbindung(int a, int b, int schwerste) => _kante.TryGetValue(Kante(a, b), out int n) ? n : Gipfel(a).Erschlossen && Gipfel(b).Erschlossen && schwerste <= _r.VerbindungBis ? 2 : 0;
     /// <summary>Wie oft ein einzelner Berg ab 7.000 m schon überschritten wurde.</summary>
-    public int Ueberschritten(int ort) => _kante.TryGetValue((Kennung(Gipfel(ort)), ""), out int n) ? n : Gipfel(ort).Hauptgipfel8000 && Gipfel(ort).Name == "Mount Everest" && _r.Preis("ueberschreitung_achttausender").InEcht < Jahr ? 1 : 0;
+    public int Ueberschritten(int ort) => _kante.TryGetValue((Kennung(Gipfel(ort)), ""), out int n) ? n : Gipfel(ort).Hauptgipfel8000 && Gipfel(ort).Name == "Mount Everest" && Schon("ueberschreitung_achttausender", _r.Preis("ueberschreitung_achttausender").InEcht) ? 1 : 0;
 
     /// <summary>Neu ist sie, wenn mindestens die Hälfte der Verbindungen noch niemand in einem Zug gemacht hat.</summary>
     public (Rekordstufe Stufe, double Mal) Ueberschreitung(IReadOnlyList<int> wieOft)
@@ -161,7 +188,7 @@ public sealed class Rekordbuch
     public bool GeradeGemacht(int wand, int gipfel) { if (!_gerade.TryGetValue((wand, gipfel), out bool x)) _gerade[(wand, gipfel)] = x = Direttissima.SchonGemacht(_welt, wand, gipfel, _l); return x; }
 
     /// <summary>Ist ein großer Preis noch zu haben? In Klammern steht bei manchen der Berg.</summary>
-    public bool NochDa(string name, int? inEcht) => !_weg.Contains(name) && !(inEcht < Jahr);
+    public bool NochDa(string name, int? inEcht) => !_weg.Contains(name) && !Schon(name, inEcht);
 
     // ---- Nachtragen -------------------------------------------------------------------------------------------------------------------------------
 

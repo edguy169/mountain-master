@@ -67,7 +67,7 @@ public sealed partial class Bergansicht
 
     // ---- Bekannte Routen -----------------------------------------------------------------------------------------------------------------
 
-    private List<Route> Routen(Bergfrage q) => G.RoutenAmZiel(q.Ziel).Where(Welt.Jahr.Kennt).Select(r => G.Routen[r]).Where(r => !r.OhneLinie && r.GleichWie is null && r.Felder.Length > 1 && _kern.Werte.DarfWaehlen(q.Gegend, r.Id))
+    private List<Route> Routen(Bergfrage q) => G.RoutenAmZiel(q.Ziel).Where(r => Welt.Jahr.Kennt(r) || G.Routen[r].NurHier && G.Routen[r].Jahr <= Welt.Jahr.Jahr).Select(r => G.Routen[r]).Where(r => !r.OhneLinie && r.GleichWie is null && r.Felder.Length > 1 && _kern.Werte.DarfWaehlen(q.Gegend, r.Id))
         .OrderBy(r => r.Jahr ?? int.MaxValue).ThenBy(r => r.Nr).ToList();
 
     private Route? GezeigteRoute(Bergfrage q) => Routen(q).FirstOrDefault(r => r.Id == _route);
@@ -110,7 +110,7 @@ public sealed partial class Bergansicht
         };
     }
 
-    private string Routenname(string id, string name) => _kern.Werte.Routenname(id) ?? Ortsname(name);
+    private string Routenname(string id, string name) => G.Route(id) is { NurHier: true } r ? r.Name : _kern.Werte.Routenname(id) ?? Ortsname(name);
     /// <summary>Eigene Linien heißen nach ihrer Höhe, dazu steht, ob etwas unbekannt ist.</summary>
     private string Linienname(Bergfrage q, Planlinie p)
     {

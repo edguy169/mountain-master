@@ -17,6 +17,8 @@ internal sealed class Zweisam
     public readonly List<(int Tag, int Stufe, int Schwere)> Touren = new();
     /// <summary>Was er ihm über eine Fahrt gesagt hat.</summary>
     public readonly Dictionary<int, (int Stufe, Gesagt Was)> Gesagt = new();
+    /// <summary>Touren, von denen er noch nicht die Wahrheit weiß: Tag, Stufe, ob gelogen, Ziel.</summary>
+    public readonly List<(int Tag, int Stufe, int Luege, string Ziel)> Unklar = new();
     /// <summary>Ärger der letzten zwölf Monate, weil er zu lange weg war (P255).</summary>
     public readonly List<(int Tag, double Minus)> WegAerger = new();
     public int AlleinSeit;
@@ -33,7 +35,7 @@ internal sealed class Zweisam
     {
         ["n"] = new JsonArray((int)Offen, OffenGefragt ? 1 : 0, Schwarm, Treffen, Zuletzt, NachDemBeruf ? 1 : 0, Ruhig, Gute, AlleinSeit, Gewarnt ? 1 : 0, Entschuldigt ? 1 : 0, ZuhauseBis, WillSeit, Hingehalten, NeinZusammen, NeinUmzug, ReiseBis, WohntSeit, Kaufwunsch, Kinderwunsch ? 1 : 0, PartnerWill ? 1 : 0,
             Angesprochen ? 1 : 0, VaterZuhause ? 1 : 0, Heimlich, UrlaubBis, UrlaubTage, UrlaubKinder ? 1 : 0),
-        ["frei"] = Angespart, ["letzter"] = Liste(Letzter), ["geld"] = Liste(Geld), ["nein"] = Liste(Nein.OrderBy(x => x.Key).SelectMany(x => new[] { x.Key, x.Value })), ["touren"] = Liste(Touren.SelectMany(t => new[] { t.Tag, t.Stufe, t.Schwere })),
+        ["unklar"] = new JsonArray(Unklar.SelectMany(x => new JsonNode?[] { x.Tag, x.Stufe, x.Luege, x.Ziel }).ToArray()), ["frei"] = Angespart, ["letzter"] = Liste(Letzter), ["geld"] = Liste(Geld), ["nein"] = Liste(Nein.OrderBy(x => x.Key).SelectMany(x => new[] { x.Key, x.Value })), ["touren"] = Liste(Touren.SelectMany(t => new[] { t.Tag, t.Stufe, t.Schwere })),
         ["gesagt"] = Liste(Gesagt.OrderBy(x => x.Key).SelectMany(x => new[] { x.Key, x.Value.Stufe, (int)x.Value.Was })), ["weg"] = new JsonArray(WegAerger.SelectMany(x => new JsonNode?[] { x.Tag, x.Minus }).ToArray()), ["reisen"] = new JsonArray(Reisen.SelectMany(x => new JsonNode?[] { x.Tag, x.Plus }).ToArray()),
     };
     private static JsonArray Liste(IEnumerable<int> l) => new(l.Select(x => (JsonNode?)x).ToArray());
@@ -45,6 +47,7 @@ internal sealed class Zweisam
         L("letzter").CopyTo(z.Letzter, 0); L("geld").CopyTo(z.Geld, 0);
         foreach (var x in L("nein").Chunk(2)) z.Nein[x[0]] = x[1]; foreach (var x in L("touren").Chunk(3)) z.Touren.Add((x[0], x[1], x[2])); foreach (var x in L("gesagt").Chunk(3)) z.Gesagt[x[0]] = (x[1], (Gesagt)x[2]);
         foreach (var x in j["weg"]!.AsArray().Chunk(2)) z.WegAerger.Add((x[0]!.GetValue<int>(), x[1]!.GetValue<double>())); foreach (var x in j["reisen"]!.AsArray().Chunk(2)) z.Reisen.Add((x[0]!.GetValue<int>(), x[1]!.GetValue<double>()));
+        foreach (var x in j["unklar"]!.AsArray().Chunk(4)) z.Unklar.Add((x[0]!.GetValue<int>(), x[1]!.GetValue<int>(), x[2]!.GetValue<int>(), x[3]!.GetValue<string>()));
         return z;
     }
 }
@@ -83,12 +86,12 @@ public sealed partial class Beziehungsthema
         Auf<FahrtVorbei>(m => WiederZuhause(m.Fahrt));
         Auf<FahrtGeplatzt>(m => Z.Gesagt.Remove(m.Fahrt.Nr));
         Auf<Umgezogen>(m => ZiehenUm(m.Wer, m.Nach));
-        Auf<Gestorben>(m => { if (m.Art is Todesart.AmBerg or Todesart.Verschollen && m.Ziel.Length > 0) _toteAm[m.Ziel] = _toteAm.GetValueOrDefault(m.Ziel) + 1; });
         Auf<Geheiratet>(m => { if (IstSpieler(m.Wer)) { Z.WohntSeit = Z.WohntSeit == 0 ? Tag : Z.WohntSeit; Schreibe(m.Partner, TextRef.Von("karriere_beziehungen.geheiratet", ("wer", Name(m.Partner)))); } });
         Auf<KindGeboren>(m => { if (IstSpieler(m.Elternteil)) { Z.Kinderwunsch = false; Schreibe(Er, TextRef.Von("karriere_beziehungen.kind_da")); } });
         Faellig("beziehungen/urlaub", _ => UrlaubVorbei());
         Faellig("beziehungen/versprochen", v => { if (K.SpielerLebt && HabPartner && Z.ReiseBis == (int)v.Zahl) { Z.ReiseBis = 0; BrichtVersprechen("karriere_beziehungen.reise_vergessen"); } });
         Faellig("beziehungen/daheim", v => { if (K.SpielerLebt && HabPartner && Z.ZuhauseBis == (int)v.Zahl) { Z.ZuhauseBis = 0; HaeltWort(K.Spieler, Er, true); } });
+        Auf<ZeitungDa>(_ => LiestZeitung());
         VerbindeGlaube();
     }
 
@@ -105,14 +108,12 @@ public sealed partial class Beziehungsthema
     {
         teil["zweisam"] = Z.Schreibe();
         if (_begleiter.Count > 0) teil["begleiter"] = new JsonArray(_begleiter.OrderBy(x => x.Key).SelectMany(x => new JsonNode?[] { x.Key, x.Value }).ToArray());
-        if (_toteAm.Count > 0) teil["tote"] = new JsonObject(_toteAm.OrderBy(x => x.Key, StringComparer.Ordinal).Select(x => KeyValuePair.Create(x.Key, (JsonNode?)x.Value)));
         SchreibeGlaube(teil); SchreibeMentor(teil); SchreibeTricks(teil);
     }
     private void LiesPrivat(JsonObject teil)
     {
         if (teil["zweisam"] is { } z) Z = Zweisam.Lies(z);
         foreach (var x in (teil["begleiter"]?.AsArray() ?? new JsonArray()).Chunk(2)) _begleiter[x[0]!.GetValue<int>()] = x[1]!.GetValue<int>();
-        foreach (var x in teil["tote"]?.AsObject() ?? new JsonObject()) _toteAm[x.Key] = x.Value!.GetValue<int>();
         LiesGlaube(teil); LiesMentor(teil); LiesTricks(teil);
     }
 
@@ -521,13 +522,11 @@ public sealed partial class Beziehungsthema
 
     // ---- Der Partner und die Tour (P256, P257, P307) -----------------------------------------------------------------------------------------------------------------------------------
 
-    private readonly Dictionary<string, int> _toteAm = new(StringComparer.Ordinal);
-
     /// <summary>Wie gefährlich eine Fahrt klingt. ANNAHME: Eine große Wand über mehrere Tage ist eine Route in der Wand ab 20 Stunden.</summary>
     private int Klingt(string ziel, string route, DateOnly ab, DateOnly bis, int leute)
     {
         var b = K.Regeln.Berge[ziel]; var r = route.Length > 0 ? K.Fern.Routen(ziel).FirstOrDefault(x => x.Id == route) : null;
-        return D.Klingt(b.Hoehe, (bis.DayNumber - ab.DayNumber) / 7.0, r is { InDerWand: true, Stunden: >= 20 }, D.VieleTote(ziel, _toteAm.GetValueOrDefault(ziel)), K.Regeln.Jahreszeiten.Winterbegehung(b.Breite, ab), leute == 1);
+        return D.Klingt(b.Hoehe, (bis.DayNumber - ab.DayNumber) / 7.0, r is { InDerWand: true, Stunden: >= 20 }, D.VieleTote(ziel, K.Ruhm.ToteAm(ziel)), K.Regeln.Jahreszeiten.Winterbegehung(b.Breite, ab), leute == 1);
     }
     private int RuhigBis(Leben l) => (l.Partner == 0 ? D.RuhigBis(0) : IstSpieler(_leben[l.Partner].Partner) ? Z.Ruhig : D.RuhigBis(Zuege(l.Partner))) - (KleinesKind(l) ? D.Gefahr.KindMinus : 0);
 
@@ -630,6 +629,8 @@ public sealed partial class Beziehungsthema
         bool flog = was != Gesagt.Wahrheit && (schwer || tot || inDenNews);
         // Hat er am Anfang heruntergespielt, was er so macht, fliegt auch das jetzt auf
         bool alteLuege = Z.Gesagt.ContainsKey(0) && (schwer || tot || inDenNews) && stufe > Z.Ruhig; if (alteLuege) Z.Gesagt.Remove(0);
+        // Steht es erst später in der Zeitung, erfährt er es dann (P257)
+        if (was != Gesagt.Wahrheit && !flog) Z.Unklar.Add((Tag, stufe, was == Gesagt.HalbSoWild ? 1 : 0, f.Ziel));
         int vorher = RuhigBis(Ich), start = D.RuhigBis(Zuege(Er));
         if (flog && was == Gesagt.HalbSoWild || alteLuege) { HaeltWort(ich, Er, false); Schreibe(Er, TextRef.Von("karriere_beziehungen.luege_fliegt_auf", ("wer", Name(Er)))); }
         if (flog || alteLuege) { if (!Sorge(stufe)) return; }
@@ -637,6 +638,20 @@ public sealed partial class Beziehungsthema
         if (was != Gesagt.Wahrheit || stufe <= vorher) return;
         if (++Z.Gute < D.Gefahr.Touren || Z.Ruhig >= D.RuhigHoechstens(Zuege(Er))) return;
         (Z.Ruhig, Z.Gute) = (Z.Ruhig + D.Gefahr.Mehr, 0); Schreibe(Er, TextRef.Von("karriere_beziehungen.traut_dir_mehr_zu", ("wer", Name(Er))));
+    }
+
+    /// <summary>Der Partner liest auch Zeitung. Was man ihm verschwiegen oder heruntergespielt hat, fliegt damit auf.</summary>
+    private void LiestZeitung()
+    {
+        if (!HabPartner) { Z.Unklar.Clear(); return; }
+        foreach (var x in Z.Unklar.ToArray())
+        {
+            if (x.Tag < Tag - 120) { Z.Unklar.Remove(x); continue; }
+            if (!K.Ruhm.NewsUeber(x.Ziel).Any(n => n.Wer.Contains(K.Spieler) && n.Tag.DayNumber >= x.Tag - 60)) continue;
+            Z.Unklar.Remove(x);
+            if (x.Luege != 0) { HaeltWort(K.Spieler, Er, false); Schreibe(Er, TextRef.Von("karriere_beziehungen.luege_fliegt_auf", ("wer", Name(Er)))); (Z.Ruhig, Z.Gute) = (D.RuhigBis(Zuege(Er)), 0); }
+            if (!Sorge(x.Stufe)) return;
+        }
     }
 
     /// <summary>Bei Bekannten erfährt man von Hochzeit, Geburt und Trennung (P196).</summary>

@@ -10,6 +10,12 @@ public sealed partial class Beziehungsthema
 
     private void VerbindeGlaube()
     {
+        Auf<RekordGeschafft>(m =>
+        {
+            if (m.Eintrag.Tag.Year < Startregeln.ErstesJahr || K.Regeln.Berge.Finde(m.Eintrag.Ziel) is not { } b) return;
+            if (m.Eintrag.Art == Chronikart.ErsterAlpinstil) Schafft(Wagnis.Alpinstil, b.Hoehe);
+            else if (m.Eintrag.Art == Chronikart.ErsteFrei && K.Fern.Routen(b.Id).FirstOrDefault(r => r.Id == m.Eintrag.Route) is { } r2) Schafft(Wagnis.FreiKlettern, r2.Fels);
+        });
         var v = D.Vor1963;
         _geschafft[(int)Wagnis.OhneFlasche] = (v.OhneFlasche, v.OhneFlasche, 0); _geschafft[(int)Wagnis.Alpinstil] = (v.Alpinstil, v.Alpinstil, 0); _geschafft[(int)Wagnis.FreiKlettern] = (v.Frei, v.Frei, 0); _geschafft[(int)Wagnis.AchttausenderImWinter] = (0, 0, 0);
     }
@@ -21,15 +27,13 @@ public sealed partial class Beziehungsthema
     }
     private double Weiss(Wagnis was) => _geschafft[(int)was] is var (alt, neu, jahr) && jahr < K.Heute.Year ? neu : alt;
 
-    /// <summary>ANNAHME: Alpinstil heißt hier höchstens vier Leute, und ohne Flaschen. Ob Hochträger dabei waren, sagt erst Thema 5. Frei geklettert gilt eine Route, wenn einer im Team so gut im Fels ist, wie sie schwer ist.</summary>
+    /// <summary>Ohne Flaschen und im Winter sagt es die Tour selbst, was im Alpinstil und frei geschafft ist, die Chronik.</summary>
     private void NachTourGlaube(Fahrt f, Bergergebnis e, int[] da)
     {
         if (e.Oben.Count == 0 || !e.Oben.Any(Lebt)) return;
         var b = K.Regeln.Berge[f.Ziel];
         if (!e.Flaschen) Schafft(Wagnis.OhneFlasche, b.Hoehe);
-        if (!e.Flaschen && f.Leute.Count <= 4) Schafft(Wagnis.Alpinstil, b.Hoehe);
         if (b.Achttausender && K.Regeln.Jahreszeiten.Winterbegehung(b.Breite, e.Gipfeltag ?? K.Heute)) Schafft(Wagnis.AchttausenderImWinter, 1);
-        if (f.Route.Length > 0 && K.Fern.Routen(f.Ziel).FirstOrDefault(r => r.Id == f.Route) is { } r && r.Fels > _geschafft[(int)Wagnis.FreiKlettern].Neu && e.Oben.Any(w => Wer(w)[Faehigkeit.Fels] >= r.Fels)) Schafft(Wagnis.FreiKlettern, r.Fels);
     }
 
     /// <summary>Einen Schritt weiter als das, wovon man gehört hat, kann jeder denken. Darüber hinaus nur, wenn der Leiter visionär ist, und mit kommt, wer ihm vertraut. Der Spieler zählt immer als visionär.</summary>

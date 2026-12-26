@@ -43,6 +43,8 @@ public sealed class Fernregeln
     {
         private readonly SortedDictionary<(Faehigkeit F, int Halbe, int Bis), double> _p = new();
         public void Dazu(Faehigkeit f, double punkte, double schwere, int bis = 10) { if (punkte > 0) { var k = (f, (int)Math.Round(schwere * 2), bis); _p[k] = _p.GetValueOrDefault(k) + punkte; } }
+        internal System.Text.Json.Nodes.JsonArray Speichern() => new(_p.Select(x => (System.Text.Json.Nodes.JsonNode?)new System.Text.Json.Nodes.JsonArray((int)x.Key.F, x.Key.Halbe, x.Key.Bis, x.Value)).ToArray());
+        internal static Zettel Laden(System.Text.Json.Nodes.JsonArray l) { var z = new Zettel(); foreach (var x in l) { var a = x!.AsArray(); z._p[((Faehigkeit)a[0]!.GetValue<int>(), a[1]!.GetValue<int>(), a[2]!.GetValue<int>())] = a[3]!.GetValue<double>(); } return z; }
         public Lernstoff[] Fertig() => _p.Select(x => new Lernstoff(x.Key.F, Math.Round(x.Value, 2), x.Key.Halbe / 2.0, x.Key.Bis)).ToArray();
     }
 

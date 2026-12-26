@@ -216,7 +216,8 @@ internal sealed partial class Beziehungsdaten
         int x = (hoehe >= 8000 || vieleTote) && (winter || allein) ? 4 : arg ? 3 : gross ? 2 : 1;
         return ohneSeil && fels >= Gefahr.Seilfels ? wand >= Gefahr.GrosseWand ? 4 : Math.Min(4, x + 1) : x;
     }
-    public bool VieleTote(string ziel, int seit1963) => _tote.GetValueOrDefault(ziel) + seit1963 >= _toteAb;
+    /// <param name="inDerChronik">Alle Toten an diesem Berg nach der Chronik, 0 wenn man es dort nicht weiß.</param>
+    public bool VieleTote(string ziel, int inDerChronik) => Math.Max(_tote.GetValueOrDefault(ziel), inDerChronik) >= _toteAb;
     public bool Weltberuehmt(string ziel) => _bergwert.GetValueOrDefault(ziel) >= _weltberuehmt;
     public double Bergwert(string ziel) => _bergwert.GetValueOrDefault(ziel);
 

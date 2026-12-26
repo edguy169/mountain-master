@@ -63,19 +63,30 @@ public sealed class Route
     {
         Nr = Nr, Id = Id, Ziel = Ziel, Name = Name, Jahr = Jahr, Vor1963 = Vor1963, Erstbegeher = Erstbegeher, Versuch = Versuch, LeichtesterWeg = LeichtesterWeg, Grad = Grad, Stufe = Stufe,
         GleichWie = GleichWie, Folgt = Folgt, Wichtig = Wichtig, RangBis1962 = RangBis1962, FreiBis1962 = FreiBis1962,
-        WertFels = WertFels, WertEis = WertEis, Wand = Wand, LaengeM = LaengeM, Hoehenmeter = Hoehenmeter, OhneLinie = OhneLinie, Felder = felder, Abschnitte = Abschnitte, Pendel = Pendel, Linie = Array.Empty<(double, double, double)>(),
+        WertFels = WertFels, WertEis = WertEis, Wand = Wand, LaengeM = LaengeM, Hoehenmeter = Hoehenmeter, OhneLinie = OhneLinie, Felder = felder, Abschnitte = Abschnitte, Pendel = Pendel, Linie = Array.Empty<(double, double, double)>(), NurHier = NurHier, NieBegangen = NieBegangen,
     };
 
     /// <summary>Am 1. Januar 1963 hat sie noch niemand geklettert. Ab da ist die Welt frei, also ist sie nur eine mögliche Linie (P6).</summary>
     internal bool OffenAmAnfang => Vor1963 != true && Jahr is >= Startregeln.ErstesJahr;
     /// <summary>In dieser Welt war jemand früher da als in der Geschichte.</summary>
-    internal Route Begangen(int jahr, string wer) => Mit(jahr, wer);
+    /// <param name="name">So heißt sie hier. Ohne Angabe bleibt der Name der Karte.</param>
+    internal Route Begangen(int jahr, string wer, string? name = null) => Mit(jahr, wer, name);
     /// <summary>In dieser Welt noch nicht geklettert.</summary>
-    internal Route NochOffen() => Mit(null, null);
-    private Route Mit(int? jahr, string? wer) => new()
+    internal Route NochOffen() => Mit(null, null, null);
+    /// <summary>Sie gibt es auf keiner Karte, nur in dieser Welt, oder sie ist hier zum ersten Mal geklettert worden. Dann gilt ihr Name von hier und nicht der aus den Büchern (FIX-9).</summary>
+    public bool NurHier { get; internal init; }
+    /// <summary>In Wirklichkeit gibt es sie, in dieser Welt ist sie noch niemand gegangen.</summary>
+    public bool NieBegangen { get; internal init; }
+    private Route Mit(int? jahr, string? wer, string? name) => new()
     {
-        Nr = Nr, Id = Id, Ziel = Ziel, Name = Name, Jahr = jahr, Vor1963 = false, Erstbegeher = wer, Versuch = false, LeichtesterWeg = LeichtesterWeg, Grad = Grad, Stufe = Stufe, GleichWie = GleichWie, Folgt = Folgt, Wichtig = Wichtig, RangBis1962 = RangBis1962, FreiBis1962 = FreiBis1962,
+        NurHier = name is not null, NieBegangen = jahr is null, Nr = Nr, Id = Id, Ziel = Ziel, Name = name ?? Name, Jahr = jahr, Vor1963 = false, Erstbegeher = wer, Versuch = false, LeichtesterWeg = LeichtesterWeg, Grad = Grad, Stufe = Stufe, GleichWie = GleichWie, Folgt = Folgt, Wichtig = Wichtig, RangBis1962 = RangBis1962, FreiBis1962 = FreiBis1962,
         WertFels = WertFels, WertEis = WertEis, Wand = Wand, LaengeM = LaengeM, Hoehenmeter = Hoehenmeter, OhneLinie = OhneLinie, Felder = Felder, Abschnitte = Abschnitte, Pendel = Pendel, Linie = Linie,
+    };
+
+    internal Route MitWerten(int fels, int eis, double lang, double hoch) => new()
+    {
+        Nr = Nr, Id = Id, Ziel = Ziel, Name = Name, Jahr = Jahr, Vor1963 = Vor1963, Erstbegeher = Erstbegeher, Versuch = Versuch, LeichtesterWeg = LeichtesterWeg, Grad = Grad, Stufe = Stufe, GleichWie = GleichWie, Folgt = Folgt, Wichtig = Wichtig, RangBis1962 = RangBis1962, FreiBis1962 = FreiBis1962,
+        WertFels = fels, WertEis = eis, Wand = Wand, LaengeM = lang, Hoehenmeter = hoch, OhneLinie = OhneLinie, Felder = Felder, Abschnitte = Abschnitte, Pendel = Pendel, Linie = Linie, NurHier = NurHier, NieBegangen = NieBegangen,
     };
 
     /// <summary>
