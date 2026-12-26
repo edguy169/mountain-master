@@ -136,4 +136,4 @@ Der eine Gesamtlauf dauerte 42 Minuten. Was dabei rot war und von mir kam, ist b
 
 ## Abnahme des Nachtrags (Betreuer, 26.12.2026)
 
-Angenommen. Nachgeprüft wurden neun Gruppen von Prüfungen (55 Prüfungen), alle grün, dazu das Bild vom Pendel. Fragen 1 und 2 wie vorgeschlagen. Frage 3 gilt nur, wenn die Gruppe Schlafzeug und Essen für die Nacht dabeihat und das Wetter hält.
+Angenommen. Nachgeprüft wurden neun Gruppen von Prüfungen (52 Prüfungen), alle grün, dazu das Bild vom Pendel. Fragen 1 und 2 wie vorgeschlagen. Frage 3 gilt nur, wenn die Gruppe Schlafzeug und Essen für die Nacht dabeihat und das Wetter hält.
