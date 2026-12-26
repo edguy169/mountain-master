@@ -41,7 +41,7 @@ public static class EreignisTests
     {
         var g = Bewegung.BewegungHilfe.Welt(Ort.Yosemite, 1975, 1).Gelaende; int unten = g.Route("MM_NEU_EL_CAPITAN_EAST_LEDGES")!.Felder[0], start = g.Route("ROUTE_EL_CAPITAN_THE_NOSE")!.Felder[0]; var f = Fussweg.Suche(g, unten, start)!; Ist.Wahr(f[0] == unten && f[^1] == start, "von dort nach dort"); for (int i = 1; i < f.Length; i++) Ist.Wahr(g.SindNachbarn(f[i - 1], f[i]), "Feld neben Feld");
         double weit = Weg.Ueber(g, f, Bewegung.BewegungHilfe.Regeln).LaengeM; int klettern = f.Count(x => Math.Max(g.Fels[x], g.Eis[x]) >= 3); Console.WriteLine($"       {f.Length} Felder, {weit:0} m, davon {klettern} mit Klettern"); Ist.Wahr(weit is > 1000 and < 9000 && klettern <= 2, "zu Fuß unten herum");
-        int da = 0; for (int nr = 0; nr < 6; nr++)
+        int da = 0; for (int nr = 0; nr < 14 && da < 6; nr++)
         {
             var l = Umkehrtouren.Lauf(Umkehrtouren.Alle[1], nr, 6); if (l.Stand != Gruppenstand.Unten || !l.Gruppe.WarOben) continue; da++; var e = l.Tour.Ereignisse; int weg = e.FindIndex(x => x.Kennung == "berg.rueckweg"), ende = e.FindIndex(x => x.Kennung == "berg.zurueck"); Ist.Wahr(weg >= 0 && ende > weg, "erst der Weg zurück, dann das Ende"); Ist.Gleich(1, e.Count(x => x.Kennung == "berg.rueckweg"), "ein einziges Ereignis");
             double h = (e[ende].Tag.DayNumber - e[weg].Tag.DayNumber) * 24 + e[ende].Uhr - e[weg].Uhr; Ist.Wahr(h is > .4 and < 30, $"es kostet Zeit: {h:0.0} h"); Ist.Gleich(start, l.Gruppe.Feld, "wieder am Einstieg"); Ist.Gleich(start, e[ende].Feld, "dort endet sie");
