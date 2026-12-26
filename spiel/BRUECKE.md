@@ -461,7 +461,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Eine Spalte je Person und eine für das, was am Ausgangspunkt bleibt. Unterwegs öffnen die Rucksäcke dieselbe Seite (P325) | `auf_tour` (wahrheit, ja, wenn man sie unterwegs öffnet), `spalten` (liste, je name, gewicht (fertiger Text), zu_viel (ja oder nein), gesicht (fehlt bei der letzten Spalte) und teile mit name und gewicht) |
+| `werte` | Eine Spalte je Person und eine für das, was am Ausgangspunkt bleibt. Unterwegs öffnen die Rucksäcke dieselbe Seite (P325) | `auf_tour` (wahrheit, ja, wenn man sie unterwegs öffnet), `spalten` (liste, je name, gewicht (fertiger Text), zu_viel (ja oder nein), gesicht (fehlt bei der letzten Spalte) und teile mit name und gewicht), `tragtiere` (liste, leer, wenn es auf dem Weg ins Basislager keine Tragtiere gibt, sonst ein Eintrag: art (Bild), name und traeger (fertige Texte), mehr und weniger (ja, wenn der Knopf geht) und in der Karriere kosten) |
 
 Die Seite schickt als Auswahl
 
@@ -469,6 +469,7 @@ Die Seite schickt als Auswahl
 |---|---|---|
 | `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
 | `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `tragtiere_aendern` | Ein Tragtier mehr oder weniger (Antwort werte) | `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
 | `verschieben` | Ein Teil in eine andere Spalte gezogen (Antwort werte) | `von` (zahl, Nummer der Spalte), `teil` (zahl, Nummer des Teils darin), `nach` (zahl, Nummer der neuen Spalte) |
 | `neu_packen` | Pack again, die Figur packt noch einmal selbst (Antwort werte) | keine |
 | `zurueck` | Back (Antwort zeige) | keine |
