@@ -83,35 +83,53 @@ Die 28 Prüfungen zu FIX-9 (Geschichte, Lernen, Abbruch, Berg und Welt, Tragtier
 
 Der Spieler selbst an The Nose, sechs Touren mit starken Leuten, liegt im Mittel 0,1 Nächte daneben.
 
-**Viele Nächte können trotzdem richtig sein.** Im Foto `pendeln.jpg` ist der Spieler ein Anfänger mit Fels 4 und Kraft 19 von 100. Er bekommt am Pendel 8 Nächte angezeigt. Ich habe das weitergespielt. Nach dreieinhalb Tagen hatten sie rund die Hälfte und noch 3 bis 4 Nächte vor sich.
+**Viele Nächte können trotzdem richtig sein.** Eine geprüfte Tour stand mit einem Anfänger (Fels 4, Kraft 19 von 100) am selben Pendel, angezeigt wurden 8 Nächte. Ich habe das weitergespielt. Nach dreieinhalb Tagen hatten sie rund die Hälfte und noch 3 bis 4 Nächte vor sich.
 
 ## 3. Zeit an den Möglichkeiten
 
-- Über den Möglichkeiten steht etwa „About 33 hours, 3 nights to the top“, am Knopf „about 50 minutes“, auch auf Deutsch. Die Stunden sind reine Kletterzeit, Rasten und Nächte stecken in den Nächten.
+- Über den Möglichkeiten steht etwa „About 18 hours, a night to the top“, am Knopf „about an hour“, auch auf Deutsch. Die Stunden sind reine Kletterzeit, Rasten und Nächte stecken in den Nächten.
 - Beim Umkehren steht, wie lange es bis unten dauert, denn das ist der ganze Schritt.
-- **Pendeln dauert zu zweit 50 statt 20 Minuten.** So steht es im Konzept (P346). 20 Minuten ablassen, 10 Minuten je Versuch und 20 Minuten, bis der Zweite drüben ist.
+- **Pendeln dauert zu zweit 50 statt 20 Minuten.** So steht es im Konzept (P346). 20 Minuten ablassen, 10 Minuten je Versuch und 20 Minuten für jeden, der nachkommt.
 - Die Probe der Oberfläche fand den Knopf für die einzelne Tour nicht mehr, seit oben „Neue Karriere“ steht. Das ist behoben.
 
 ## Neu gemessen
 
-10.000 Touren je Berg. „Davor“ ist der Stand direkt vor diesem Umbau.
+10.000 Touren je Berg, auf den Karten vom Abend des 26.12. mit den neuen Linien aus KARTEN-E. „Davor“ ist der Stand direkt vor diesem Umbau.
 
 | Berg | Oben nach EICHEN-C | Davor | Jetzt | Tote nach EICHEN-C | Davor | Jetzt | Ziel |
 |---|---|---|---|---|---|---|---|
-| The Nose | 64 % | 63 % | 57 % | 0,13 | 0,10 | 0,13 | 50 bis 65 %, höchstens 0,15, bleibt erreicht |
+| The Nose | 64 % | 63 % | 57 % | 0,13 | 0,10 | 0,15 (Schwankung 0,03) | 50 bis 65 %, höchstens 0,15, bleibt erreicht |
 | Matterhorn | 69 % | 69 % | 69 % | 0,16 | 0,14 | 0,13 | 0,2 Tote, bleibt erreicht |
-| Eiger, Westflanke | 58 % | 57 % | 57 % | 0,43 | 0,43 | 0,45 (Schwankung 0,05) | war offen |
-| Mittellegigrat | 91 % | 91 % | 91 % | 0,34 | 0,37 | 0,34 (Schwankung 0,04) | war knapp offen |
-| Nordwand, Können 6 | 17 % | 16 % | 17 % | 5,77 | 5,83 | 5,82 | war offen |
-| Nordwand, Können 7 | 59 % | 57 % | 59 % | 3,85 | 3,73 | 4,00 (Schwankung 0,15) | war offen |
-| Nordwand, Können 8 | 86 % | 86 % | 86 % | 3,33 | 3,35 | 3,24 | war offen |
+| Eiger, Westflanke | 58 % | 57 % | 57 % | 0,43 | 0,43 | 0,47 (Schwankung 0,05) | war offen |
+| Mittellegigrat | 91 % | 91 % | 91 % | 0,34 | 0,37 | 0,37 (Schwankung 0,04) | war knapp offen |
+| Nordwand, Können 6 | 17 % | 16 % | 17 % | 5,77 | 5,83 | 5,98 (Schwankung 0,19) | war offen |
+| Nordwand, Können 7 | 59 % | 57 % | 60 % | 3,85 | 3,73 | 4,03 (Schwankung 0,15) | war offen |
+| Nordwand, Können 8 | 86 % | 86 % | 86 % | 3,33 | 3,35 | 3,31 | war offen |
 
 **Was sich verschoben hat und warum.** An keiner Zahl wurde gedreht.
 - An The Nose kommen 6 von 100 Teams weniger hinauf, das liegt näher an echt (55 %). In 600 verglichenen Touren kehrten 39 statt 19 Teams zur ausgemachten Umkehrzeit um, fast alle auf rund 2.070 m, zwei Stunden unter dem Rand. Die alte Regel macht morgens eine Umkehrzeit aus, sobald sie es an diesem Tag hinauf und hinunter schaffen könnten. Weil sie jetzt anders rasten und schlafen, stehen mehr Teams morgens schon so weit oben, dass das zutrifft. Die Regel selbst habe ich nicht angefasst, siehe Frage 3.
-- In der Nordwand mit Können 7 kommen 2 von 100 Teams mehr hinauf als direkt davor, genau so viele wie nach EICHEN-C. Vorher sah eine Rast so aus, als brächte sie nichts. Jetzt rasten sie rechtzeitig, und seltener geht jemandem die Kraft aus.
+- In der Nordwand mit Können 7 kommen 3 von 100 Teams mehr hinauf als direkt davor und 1 mehr als nach EICHEN-C. Vorher sah eine Rast so aus, als brächte sie nichts. Jetzt rasten sie rechtzeitig, und seltener geht jemandem die Kraft aus.
 
 ## Fragen mit Vorschlag
 
 1. **Pendeln.** Soll am Knopf die Zeit für die ganze Seilschaft stehen (50 Minuten) oder nur für den Ersten (30 Minuten)? Vorschlag: für alle, so lange ist man wirklich beschäftigt.
-2. **Nordwand mit Können 7** bleibt bei 59 statt 40 % und damit offen. Vorschlag: mit dem Rest von EICHEN-D, wenn die Karten berichtigt sind.
+2. **Nordwand mit Können 7** bleibt bei 60 statt 40 % und damit offen. Vorschlag: mit dem Rest von EICHEN-D, wenn die Karten berichtigt sind.
 3. **Umkehrzeit in großen Wänden.** Zwei Stunden unter dem Rand kehren manche um zehn Uhr morgens um, obwohl sie Essen haben und in der Wand schlafen können. Vorschlag: In Wänden, in denen man schlafen kann, gilt keine Umkehrzeit. Das kommt mit dem Rest von EICHEN-D, weil sich dabei die Zahl an The Nose ändert.
+
+## Prüfungen
+
+Der eine Gesamtlauf dauerte 42 Minuten. Was dabei rot war und von mir kam, ist behoben und einzeln nachgeprüft. Nach den Korrekturen liefen nur noch die betroffenen Prüfungen, kein zweiter Gesamtlauf.
+
+**Dabei gefunden und behoben**
+- Rief ein Bote aus der Hütte an und verunglückte danach selbst, brach das Spiel ab. Der Anruf gilt jetzt trotzdem.
+- Lud man eine einzelne Tour, während eine Karriere offen war, bekamen die Leute Übung aus der Karriere mit.
+- Im Spielstand stand bei Fixseilen, wie oft jemand nachgesehen hatte. Jetzt steht dort nur, was mit dem Seil passiert ist.
+- Wer wartet und dadurch nicht früher oben ist, wartet nicht mehr. Sonst wären langsame Teams morgens eine Stunde am Fuß geblieben.
+
+**Drei Prüfungen angepasst**
+- An der Engstelle und bei den Fragen an The Nose werden 12 statt 4 Touren gezählt, sonst entscheidet der Zufall. Verlangt wird dasselbe.
+- Das Gewicht einer Rolle bei der Abstimmung wird an ausgeruhten Leuten gemessen, nicht an erschöpften nach der Tour.
+
+**Noch rot, nicht von hier**
+- `KindheitSeitenTests.Alle_sieben_Regionen` und `NachtraegeTests.Eine_Gegend_vom_Blatt`, beide schon vorher.
+- Vier Vergleiche mit den alten Rechenvorlagen (Entscheiden, Körper, Lagerplan, Leiten). Sie waren schon nach EICHEN-C rot, weil die Vorlagen die geeichten Regeln nicht kennen. Vorschlag: Vorlagen anpassen, sobald EICHEN-D fertig ist.
