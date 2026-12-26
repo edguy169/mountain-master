@@ -99,7 +99,8 @@ def pruefen(nr):
     S=np.zeros((D.n,11));lo=np.full(D.n,1e9);hi=np.full(D.n,-1e9);rand=np.zeros(D.n,bool);F=D.F
     def dazu(l,x,y,z,ar):
         nonlocal S,lo,hi
-        s_,a_,b_=form.summen(l.astype(np.int64),x,y,z,ar,D.n);S+=s_;lo=np.minimum(lo,a_);hi=np.maximum(hi,b_)
+        if not len(l):return
+        o_=int(l.min());e_=int(l.max())+1;s_,a_,b_=form.summen(l.astype(np.int64)-o_,x,y,z,ar,e_-o_);S[o_:e_]+=s_;lo[o_:e_]=np.minimum(lo[o_:e_],a_);hi[o_:e_]=np.maximum(hi[o_:e_],b_)      # nur die Nummern, die hier vorkommen: dasselbe Ergebnis, bei tausenden Wänden zehnmal schneller
     for X,Y in py['vorhanden'][str(fein)]:
         z,f=D.kachel(fein,X,Y);i0,j0=Y*512,X*512;hh=min(512,ny-i0);ww=min(512,nx-j0);gy,gx=np.gradient(z,res);ar=res*res*np.sqrt(1+gx*gx+gy*gy);sel=~mk[i0:i0+hh,j0:j0+ww]
         ok=f<D.n;sel&=ok[:hh,:ww];rf_=lambda v:rand.__setitem__(v[v<D.n],True);inn=ok.copy();inn[1:]&=ok[:-1];inn[:-1]&=ok[1:];inn[:,1:]&=ok[:,:-1];inn[:,:-1]&=ok[:,1:];rf_(f[ok&~inn])      # Felder an der Grenze des Stuecks zaehlen wie Felder am Rand des Rasters
