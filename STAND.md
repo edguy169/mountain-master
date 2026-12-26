@@ -94,7 +94,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | WM-KIND | Kindheit als echtes Tutorial auf den Karten (S6). Auftrag `spiel/AUFTRAG_KINDHEIT.md` | Fertig (26.12.2026), geprüft und angenommen. Von 4 bis 18 auf den Karten spielbar: feste Touren, Wochenplan, eigene Touren, erste neue Route, Rückblick, Kindergesichter. Alle sieben Regionen und 50 zufällige Kindheiten über die echten Knöpfe durchgespielt, einzelne Touren rechnen wie vorher. Einstieg über „New career“ im Startmenü. Sieben Fragen mit Vorschlag im Bericht `spiel/BERICHT_WM_KIND.md`, Bilder in `spiel/fotos/kindheit/` |
 | WM-BEZIEHUNGEN | World Mode, Thema Beziehungen. Auftrag `spiel/AUFTRAG_WM_THEMEN.md` | Fertig (26.12.2026), geprüft und angenommen. Alle fünf Pakete gebaut, Probe über 50 Jahre gelaufen, 14 Fragen mit Vorschlag im Bericht `spiel/BERICHT_WM_BEZIEHUNGEN.md`. Offen bei anderen: Seiten (56), einzelne Anlässe vom Berg (57), Posten im Basislager (59) |
 | WM-RUHM | World Mode, Thema Ruhm. Auftrag `spiel/AUFTRAG_WM_THEMEN.md` | Fertig am 26.12.2026, geprüft und angenommen. Alle fünf Pakete gebaut, Anfragen 32, 41, 55 und 61 erledigt. Die Seiten dafür fehlen noch (Anfragen 44 bis 48). 17 Fragen mit Vorschlag in `spiel/BERICHT_WM_RUHM.md` |
-| WM-PLANUNG | World Mode, Thema Planung. Auftrag `spiel/AUFTRAG_WM_THEMEN.md` | Fertig, geprüft und angenommen (26.12.2026). Bericht `spiel/BERICHT_WM_PLANUNG.md` |
+| WM-PLANUNG | World Mode, Thema Planung. Auftrag `spiel/AUFTRAG_WM_THEMEN.md` | Fertig, geprüft und angenommen (26.12.2026), Nachtrag P350 freigegeben. Bericht `spiel/BERICHT_WM_PLANUNG.md` |
 | RED4-C, RED4-K | Doppelte Prüfung von Beziehungen, Ruhm und Planung. Auftrag `spiel/AUFTRAG_RED.md`, Runde 4 | Freigegeben am 26.12.2026 |
 | RED4-C | Prüfung Code, Beziehungen, Ruhm und Planung. Bericht `spiel/BERICHT_RED4_C.md` | Läuft (26.12.2026) |
 | RED 3 | Zwei Prüfungen für Gerüst, ferne Touren, Zeit, Leute und Geld. Auftrag `spiel/AUFTRAG_RED.md`, Runde 3 | Beide fertig (25.12.2026). RED3-K 25 Funde (1 A, 13 B, 11 C), RED3-C 11 Funde (2 A, 6 B, 3 C) und 10 Stellen ohne Prüfung |
@@ -133,7 +133,7 @@ Ab Schritt 4 gilt die Regel für Nebengipfel (P215, `REGELN.md` Abschnitt 3). Im
 
 **Dritte Kartenwelle vorbereitet (24.12.2026).** Der Rest der Welt sind 270 Karten in 17 Paketen, Aufteilung in `verfahren/LISTE_KARTEN_WELT.md`. Der Auftraggeber wartet damit, bis das gemeinsame Bauprogramm fertig ist (24.12.2026). Das beginnt, sobald die Dolomiten fertig sind (Auftrag BP).
 
-**Coding-Plan World Mode v12 (25.12.2026).** 41 Pakete in neun Strängen, `konzept/Codingplan_World_Mode_v13.md`. Gerüst, ferne Touren und Daten sind fertig. Zuerst Zeit, Leute und Geld, daneben werden die Berge geeicht. Dann zwei Prüfungen (RED 3, Fehler im Code und Konzept gegen Code), erst danach die übrigen fünf Themen (vom Auftraggeber am 25.12.2026 entschieden).
+**Coding-Plan World Mode v12 (25.12.2026).** 41 Pakete in neun Strängen, `konzept/Codingplan_World_Mode_v14.md`. Gerüst, ferne Touren und Daten sind fertig. Zuerst Zeit, Leute und Geld, daneben werden die Berge geeicht. Dann zwei Prüfungen (RED 3, Fehler im Code und Konzept gegen Code), erst danach die übrigen fünf Themen (vom Auftraggeber am 25.12.2026 entschieden).
 
 **Blüemlisalp (3.3) und Gran Paradiso (30.1) angenommen (24.12.2026).** `FERTIG` beim Betreuer bei beiden ja. Bilder und Bericht kommen mit den Écrins.
 

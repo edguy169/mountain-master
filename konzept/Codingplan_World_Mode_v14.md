@@ -1,4 +1,4 @@
-# Mountain Master Coding-Plan World Mode v13
+# Mountain Master Coding-Plan World Mode v14
 
 Dec 25, 2026 · @Pascal
 
@@ -33,7 +33,7 @@ Der World Mode ist die Karriere rund um die Touren aus dem Prototyp. Man fängt 
 | WM2.2 | Kennenlernen | Klettergarten, Hütte, Verein, Tour, wen man kennt und was man voneinander weiß | P87, P198, P305, P306 | begegnung, kennenlernen, kennen, zusammen_weg | WM2.1 |
 | WM3.1 | Ziele und Lebenstraum | Was jemand will und wie wichtig es ihm ist, Traum aufgeben oder verschieben, was die Leute 1963 im Kopf bremst, obwohl sie es könnten | P216, P229, P267, P270, P280, P30, P59 | ziele, traum_weg, bedeutung | WM1.1 |
 | WM3.2 | Saison und Jahre planen | Was dieses Jahr und die nächsten Jahre dran ist, Zeit, Geld und Familie, Wochenendtouren mit halben Reisetagen am Freitag und Sonntag, fester Partner im Wochenplan, wo und wovon man lebt, umziehen wollen | P217, P218, P228, P288, P343, P85, P268 | saison | WM3.1, WM0.1 |
-| WM3.3 | Route aussuchen und vorbereiten | Wissen über den Berg, Bilder, erkunden, mehrere Versuche, weiterziehen, besseres Angebot | P219, P221, P222, P223, P224, P225, P226, P227, P231, P183, P285, P286 | route_waehlen, versuche, weiterziehen, angebote, umplanen | WM3.2, S4b |
+| WM3.3 | Route aussuchen und vorbereiten | Wissen über den Berg, Bilder, erkunden, mehrere Versuche, weiterziehen, besseres Angebot | P219, P221, P222, P223, P224, P225, P226, P227, P231, P183, P285, P286, P350 | route_waehlen, versuche, weiterziehen, angebote, umplanen | WM3.2, S4b |
 | WM3.4 | Mitkommen und absagen | Wen man fragt, wer zusagt, wer absagt, was es auslöst | P149, P233, P235, P247, P298 | mitkommen, absagen, einladung | WM3.2, WM2.1 |
 | WM4.1 | Einladungen und eigene Expeditionen | Einladung mit Rechten und Pflichten, Team zusammenstellen, Größe, vorbereiten, einlagern, Liste, bis wann was erledigt sein muss | P84, P133, P232, P241, P242, P243, P245, P248, P92 | organisieren, teamgroesse, einlagern | WM3.4 |
 | WM4.2 | Genehmigungen | 12 Länder, Sperrjahre, Warteliste, ohne Genehmigung gehen und die Folgen | P12, P75, P281, P282, P283, P284 | genehmigung, ohne_genehmigung | WM4.1 |

@@ -1,6 +1,6 @@
 # Auftrag World Mode, die Themen
 
-Stand 26.12.2026. Zeit, Leute und Geld sind fertig und geprüft. **Freigegeben sind jetzt Beziehungen, Ruhm und Planung**, sie laufen nebeneinander. Danach prüft RED 4, erst dann kommen Expeditionen und Seiten. Plan `konzept/Codingplan_World_Mode_v13.md`, Konzept `konzept/Konzept_v452.txt`.
+Stand 26.12.2026. Zeit, Leute und Geld sind fertig und geprüft. **Freigegeben sind jetzt Beziehungen, Ruhm und Planung**, sie laufen nebeneinander. Danach prüft RED 4, erst dann kommen Expeditionen und Seiten. Plan `konzept/Codingplan_World_Mode_v14.md`, Konzept `konzept/Konzept_v452.txt`.
 
 ## Für alle Themen
 
@@ -109,3 +109,16 @@ Ordner `Planung/`, Bericht `spiel/BERICHT_WM_PLANUNG.md`. Anfragen 11, 21, 33, 3
 5. Stiftungen verlangen eine Route jetzt von allen, nicht nur vom Spieler (Frage 1 in `spiel/BERICHT_FIX10.md`).
 
 Probe am Ende: 50 Jahre ohne Spieler. Je Jahrzehnt, wie viele Touren ein Hobbykletterer, ein guter und einer der Besten im Jahr macht, wohin sie fahren, wie viele Fahrten platzen und warum, und wie viele je auf einen Berg über 6.000 m kommen (Anfrage 33). Nichts daran drehen.
+
+## Nachtrag zu Thema 4, was einer überhaupt klettert (P350, 26.12.2026, freigegeben, WM Zeit)
+
+Vom Auftraggeber: Dass drei von vier Leuten auf Berge über 6.000 m fahren, liegt nicht zuerst am Preis, sondern daran, dass viele darauf gar keine Lust haben. Dasselbe gilt für jede andere Art zu klettern.
+
+1. **P350 bauen,** Konzept v453, direkt vor „Wer nach neuen Routen sucht (P219)“. Es betrifft große Projekte, Merkliste und neue Routen, erreichbare Ziele am Geburtstag, Weiterziehen, besseres Angebot, Ersatzziele (P286), Umziehen und die Antwort auf Einladungen (P298). Überall dieselbe eine Abfrage, ob ein Ziel zu seiner Art passt.
+2. **Talent zählt mit** (Schwerpunkt Höhe, Fels und Big Wall), nicht nur die Vorlieben.
+3. **Der Schritt nach oben** (`WieGross`, 1.000 m aus P216) hört bei 6.000 m auf, wenn große Höhe nicht zu ihm passt.
+4. **Vorschläge für den Spieler** nach Talent und bisherigen Touren. Verboten wird ihm nichts.
+5. **Prüfungen.** Ein Felskletterer mit genug Können und Geld plant nie von sich aus einen Achttausender, außer es ist sein Lebenstraum. Ein Höhenbergsteiger plant keine neue Route am El Capitan als großes Projekt. Jeder findet weiter genug Ziele, keiner sitzt nur noch zuhause.
+6. **Probe** über 50 Jahre ohne Spieler wie im Bericht, vorher und nachher: wer je über 6.000 m war, nach Talent getrennt, Touren im Jahr, Zahl der verschiedenen Berge, neue Routen an El Capitan und an Bergen über 6.000 m nach Talent. Nichts daran drehen.
+
+Ergebnis in `spiel/BERICHT_WM_PLANUNG.md`, eigener Abschnitt.
