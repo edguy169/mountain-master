@@ -18,10 +18,10 @@ Gespielt wurde immer mit dem ersten Knopf unter „What now?“, so wie jemand, 
 
 | Tour | Ergebnis |
 |---|---|
-| The Nose, November 1968, allein, On our own, frei, Fels 4 | Schon am ersten Tag steht da, dass hier jemand mit Fels 8 vorsteigen müsste. Knöpfe: Route wechseln oder abbrechen. Vorher stand 90 Tage lang nichts da |
-| Dieselbe Tour, Fels 6 | Das Spiel bietet an, Haken zu nehmen. Damit nach 25 Tagen oben |
-| Dieselbe Tour, Fels 8 | ERGEBNIS_ELITE |
-| Dieselbe Tour zu zweit, Fels 8 | Nach 12 Tagen oben |
+| The Nose, November 1968, allein, On our own, frei, Fels 4 | Schon am ersten Tag steht da, dass hier jemand mit Fels 8 vorsteigen muss und er nur 4 hat. Knöpfe: Route wechseln oder abbrechen. Vorher stand 90 Tage lang nichts da |
+| Dieselbe Tour, Fels 6 und 7 | Das Spiel sagt, dass es frei nicht reicht, und bietet an, Haken zu nehmen. Damit war er in allen zwölf Touren nach 17 bis 27 Tagen oben |
+| Dieselbe Tour, Fels 8 | Die Seile zum ersten Lager gehen frei, weiter oben braucht es auch hier Haken. In fünf von sechs Touren oben, einmal abgestürzt |
+| Dieselbe Tour zu zweit, Fels 7 und 8 | In elf von zwölf Touren nach 12 bis 27 Tagen oben, einmal abgestürzt |
 | Everest, Südsattel, April 1975, 6 Leute und Hochträger | Läuft bis zum Bericht, jeden Tag steht da, was dran ist. Der Gipfel klappte nicht, die Zeit war um |
 
 ## Was dabei noch kaputt war und jetzt geht
@@ -38,9 +38,13 @@ Gespielt wurde immer mit dem ersten Knopf unter „What now?“, so wie jemand, 
 2. **Haken nehmen, obwohl man frei gepackt hat?** Vorschlag: Ja, im Basislager liegen genug. Die Tour ist dann nicht mehr frei.
 3. **Losgehen ohne gutes Wetter?** Vorschlag: Der Knopf „Start anyway“ steht da, solange man nur noch auf das Wetter wartet.
 4. **Wann ist es eine große Wand?** Vorschlag: mehr als 250 Höhenmeter, davon mindestens 60 % steiler als 60 Grad.
-5. **Wie weit darf die Umgehung eines Pendels weg sein?** Vorschlag: bis 130 m und höchstens Wert 9. Zuerst zählt eine Route der Karte, die auf dieselbe Linie trifft, sonst ein kletterbares Stück daneben. Gibt G1 die freie Nose von 1993 in die Karte, nimmt das Spiel ab 1993 sie. Vorher geht es über Nachbarstücke der Karte, schwerste Stelle 8.
+5. **Wie weit darf die Umgehung eines Pendels weg sein?** Vorschlag: bis 130 m und höchstens Wert 9. Zuerst zählt eine Route der Karte, die auf dieselbe Linie trifft, sonst ein kletterbares Stück daneben. Die freie Nose von G1 steht seit heute in der Karte, ab 1993 nimmt das Spiel sie. Vorher geht es über Nachbarstücke der Karte, schwerste Stelle 8.
 6. **Route im Basislager wechseln, solange nichts am Berg steht.** Vorschlag: Der Plan fängt neu an, auch die Zählung der Tage. Steht schon ein Lager, wird umgebaut, und Lager auf der neuen Linie bleiben.
 
 ## Geprüft
 
-GEPRUEFT
+- `durchklicken`, `spielstand` und `halten` sind grün, ebenso die neuen Proben zu diesem Auftrag (`probe_spieltest.py`), auch auf Deutsch im kleinen Fenster.
+- Neu sind sieben Prüfungen in `kern.tests/Seiten/Spieltest.cs`: Sie spielen die Tour des Auftraggebers, dieselbe zu zweit und den Everest bis zum Bericht und verlangen, dass unter „What now?“ immer ein Grund steht.
+- Einmal alles, der letzte Teil danach einzeln, weil der Rechner hier zu wenig Speicher hatte. Rot sind zwei Prüfungen, und beide sind es auch ohne diese Änderungen: „Eine gesperrte Liste der Gegenden wird gemeldet“ und „Tausende zufällige Klicks“. Die zweite klickt zufällig herum und kommt dabei nicht immer auf jede Seite.
+- In der Probe `berg3d_klicken` sind drei Punkte rot, auch das war vorher schon so (Linie mit der Maus ziehen, Umwege, Wand von vorn).
+- Die Prüfung, die in Yosemite die Routen zählt, kennt jetzt die neue freie Nose (125 statt 124).
