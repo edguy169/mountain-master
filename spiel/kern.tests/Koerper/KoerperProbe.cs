@@ -11,6 +11,7 @@ public sealed class KoerperProbe : IProbe
     public string Grenze => "test";
     public string PythonSkript => "spiel/kern.tests/Koerper/koerper_probe.py";
     public string Referenz => "koerper_referenz.json";
+    public bool NurReferenz => true;
 
     private static string Z(double x) => (x == 0 ? 0 : x).ToString("F6", CultureInfo.InvariantCulture);
     private static List<double> Anmarsch(double bis, int tage) => Enumerable.Range(0, tage).Select(i => 2800 + (bis - 2800) * Math.Min(1, (i + 1.0) / (tage - 1))).ToList();

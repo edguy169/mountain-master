@@ -13,6 +13,7 @@ public sealed class EntscheidenProbe : IProbe
     public string Grenze => "test";
     public string PythonSkript => "spiel/kern.tests/Entscheiden/entscheiden_vergleich.py";
     public string Referenz => "entscheiden_referenz.json";
+    public bool NurReferenz => true;
 
     internal static readonly Lazy<Entscheidung> Regeln = new(() => new Entscheidung(new Entscheidungsregeln(JahrTests.Daten["entscheiden_am_berg"])));
     private static readonly string[] Eig = "waghalsig vorsichtig stur ungeduldig wetteifernd unabhaengig teamspieler egoistisch geborener_anfuehrer konfliktscheu treu optimistisch pessimistisch selbstsicher unsicher starr mitfuehlend gefuehlskalt verantwortungsbewusst verantwortungslos ehrgeizig ohne_ehrgeiz stolz bescheiden entschlossen unentschlossen kontrollierend gelassen gesellig misstrauisch aufopfernd abenteuerlustig".Split(' ');

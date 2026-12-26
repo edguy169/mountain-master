@@ -17,6 +17,7 @@ public sealed class LeitenProbe : IProbe
     public string Grenze => "test";
     public string PythonSkript => "spiel/kern.tests/Leiten/leiten_vergleich.py";
     public string Referenz => "leiten_referenz.json";
+    public bool NurReferenz => true;
 
     private static readonly string[] Eig = "waghalsig vorsichtig stur ungeduldig geduldig wetteifernd unabhaengig teamspieler egoistisch geborener_anfuehrer konfliktscheu treu starr mitfuehlend gefuehlskalt abgebrueht verantwortungsbewusst verantwortungslos ehrgeizig ohne_ehrgeiz stolz bescheiden kontrollierend gelassen gesellig verschlossen misstrauisch aengstlich diszipliniert undiszipliniert".Split(' ');
     private static readonly Bergwetter[] Wetter4 = { Bergwetter.Gut, Bergwetter.Wind, Bergwetter.Schnee, Bergwetter.Sturm };

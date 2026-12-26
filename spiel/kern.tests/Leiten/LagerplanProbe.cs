@@ -12,6 +12,7 @@ public sealed class LagerplanProbe : IProbe
     public string Grenze => "test";
     public string PythonSkript => "spiel/kern.tests/Leiten/lagerplan_vergleich.py";
     public string Referenz => "lagerplan_referenz.json";
+    public bool NurReferenz => true;
 
     public static readonly Lazy<Aufbauplaner> A = new(() => new Aufbauplaner(JahrTests.Daten["expedition"]));
     private static readonly (double, double)[] Ohne = { (0, 1), (3000, 1), (4000, 1.1), (5000, 1.3), (6000, 1.6), (7000, 2.2), (8000, 3.7), (8500, 4.9), (8850, 5.5) };

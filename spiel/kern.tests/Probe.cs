@@ -19,6 +19,11 @@ public interface IProbe
     JsonObject Lauf(bool voll);
     /// <summary>Braucht das Python-Gegenstück numpy und scipy? Fehlen sie, gilt die Referenzdatei.</summary>
     bool BrauchtNumpy => false;
+    /// <summary>
+    /// Die Rechenvorlage in Python ist überholt, seit die Regeln an der Wirklichkeit geeicht sind (EICHEN-D). Verglichen wird dann mit dem festgehaltenen Stand des Spiels in referenz/.
+    /// Ändert sich eine Regel mit Absicht, schreibt MM_REFERENZ_SCHREIBEN=1 den neuen Stand.
+    /// </summary>
+    bool NurReferenz => false;
 }
 
 public sealed record ProbenErgebnis(string Name, bool Gleich, bool PythonVerglichen, string PythonQuelle, double PythonSekunden, double CSharpSekunden, string Grenze, IReadOnlyList<string> Unterschiede)
@@ -46,7 +51,7 @@ public static class Probenvergleich
     public static ProbenErgebnis Eine(IProbe p, string wurzel, string? python, TextWriter aus, Tempo tempo)
     {
         string? exe = python ?? PythonFinden();
-        bool live = exe is not null && File.Exists(Path.Combine(wurzel, p.PythonSkript)) && (!p.BrauchtNumpy || HatNumpy(exe));
+        bool live = !p.NurReferenz && exe is not null && File.Exists(Path.Combine(wurzel, p.PythonSkript)) && (!p.BrauchtNumpy || HatNumpy(exe));
         // Mit Python läuft die kurze Fassung. Ohne Python wird gegen die Datei in referenz/ verglichen, die Python mit --voll geschrieben hat.
         bool voll = !live;
 
@@ -54,6 +59,11 @@ public static class Probenvergleich
         JsonObject cs = p.Lauf(voll);
         uhr.Stop();
         double csSek = uhr.Elapsed.TotalSeconds;
+        if (p.NurReferenz && Environment.GetEnvironmentVariable("MM_REFERENZ_SCHREIBEN") == "1")
+        {
+            var neu = new JsonObject { ["ergebnis"] = cs.DeepClone(), ["zeit_s"] = Math.Round(csSek, 3) };
+            foreach (string ordner in new[] { Path.Combine(wurzel, "spiel", "kern.tests", "referenz"), Path.Combine(AppContext.BaseDirectory, "referenz") }) File.WriteAllText(Path.Combine(ordner, p.Referenz), neu.ToJsonString() + "\n");
+        }
 
         JsonNode? py;
         double pySek;
@@ -69,7 +79,7 @@ public static class Probenvergleich
             if (!File.Exists(ref_)) throw new FileNotFoundException("Referenzdatei fehlt: " + ref_);
             var doc = JsonNode.Parse(File.ReadAllText(ref_))!;
             py = doc["ergebnis"]; pySek = doc["zeit_s"]!.GetValue<double>();
-            quelle = "Referenzdatei (Python nicht gefunden, Zeit stammt vom Rechner, der sie schrieb)";
+            quelle = p.NurReferenz ? "festgehaltener Stand des Spiels, ohne Python" : "Referenzdatei (Python nicht gefunden, Zeit stammt vom Rechner, der sie schrieb)";
         }
         tempo.Eintragen($"Probe {p.Name} in C#", p.Grenze, csSek);
         tempo.Eintragen($"Probe {p.Name} in Python", p.Grenze, pySek);
