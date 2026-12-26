@@ -154,3 +154,13 @@ Messen: an Everest, Lhotse, Kangchendzönga, K2 und Nanga Parbat je Etappe und v
 
 Nicht Teil davon: die Tour auf Zeit (Coding-Plan v11, S7.4). Sie ist nicht freigegeben.
 
+## Punkt 21 (27.12.2026, freigegeben): Speed im Kern, für die Figuren und die Eichung
+
+Nach Punkt 20 bauen. Nur der Kern, nichts Sichtbares für den Spieler.
+
+a) **Zeitschätzung für schnelles Gehen.** Mit den echten Leuten des Teams: leichtes Gepäck, schnelle Gangart (`Gangart.Schnell`), wenig Rast, gleichzeitig oder ohne Seil, wo sie es sich zutrauen (`Seilart`). Auch als langer Zug von einem hohen Lager zum Gipfel und zurück, etwa von Lager 3. Grundlage sind im Konzept P96 und P97 und „Wie lange eine Strecke dauert“. Keine neuen Zahlen ohne Grund, und jede neue steht im Bericht.
+b) **Für die Figuren benutzbar.** Ein Leiter oder Einzelgänger kann sich nach Können und Charakter dafür entscheiden, plant damit und geht so. Er trägt auch die Folgen (Kraft, Nacht draußen, Sturz ohne Seil). Die Funktion so bauen, dass der World Mode sie später ohne Umbau nutzt.
+c) **In der Eichung anwendbar.** Messberge mit schnellen Teams, mindestens Everest ab Südsattel ohne Flaschen und eine große Wand. Die Zeiten neben die Richtzeiten aus dem Konzept stellen. Schwache Teams sollen dabei scheitern, nicht schnell sein.
+
+Später, nicht jetzt: Wahl „Speed“ im Spiel, sichtbare Uhr, Anzeige der Bestzeit.
+
