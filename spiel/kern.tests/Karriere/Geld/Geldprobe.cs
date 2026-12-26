@@ -30,10 +30,12 @@ internal sealed class Geldprobe
         public override Bedeutung Bedeutung(int wer) => p.Wichtig.GetValueOrDefault(wer, MountainMaster.Kern.Karriere.Bedeutung.Hobby);
         public override Vorsatz? Lebenstraum(int wer) => null;
     }
-    private sealed class Familie(Geldprobe p) : BeziehungenPlatzhalter
+    private sealed class Familie(Geldprobe p) : BeziehungenPlatzhalter, IBeziehungen
     {
         public override bool HatPartner(int wer) => p.Partner.Contains(wer);
         public override int Kinder(int wer) => p.Kinder.GetValueOrDefault(wer);
+        /// <summary>Wie in der Vorlage: ein Partner mit Hilfsarbeit, mit Kindern bleibt er zuhause.</summary>
+        Partnerarbeit? IBeziehungen.Partnerarbeit(int wer) => HatPartner(wer) && Kinder(wer) == 0 ? new(MountainMaster.Kern.Karriere.Geld.Berufe.Hilfsarbeit, 1) : null;
         public override double Sympathie(int wer, int zu) => p.Sympathie.GetValueOrDefault((wer, zu), 50);
     }
     private sealed class Name(Geldprobe p) : RuhmPlatzhalter
