@@ -48,3 +48,7 @@ Gespielt wurde immer mit dem ersten Knopf unter „What now?“, so wie jemand, 
 - Einmal alles, der letzte Teil danach einzeln, weil der Rechner hier zu wenig Speicher hatte. Rot sind zwei Prüfungen, und beide sind es auch ohne diese Änderungen: „Eine gesperrte Liste der Gegenden wird gemeldet“ und „Tausende zufällige Klicks“. Die zweite klickt zufällig herum und kommt dabei nicht immer auf jede Seite.
 - In der Probe `berg3d_klicken` sind drei Punkte rot, auch das war vorher schon so (Linie mit der Maus ziehen, Umwege, Wand von vorn).
 - Die Prüfung, die in Yosemite die Routen zählt, kennt jetzt die neue freie Nose (125 statt 124).
+
+## Abnahme (Betreuer, 26.12.2026)
+
+Angenommen, alle sechs Fragen wie vorgeschlagen. Die sieben neuen Prüfungen sind auch hier grün. Das ganze Paket (Vorabversion 4) wurde in einen leeren Ordner entpackt und von dort unter Linux geprüft: Startbildschirm ohne Meldung, alle Karten vollständig, `durchklicken`, `ohne_route`, `karte_laedt` und `spieltest` grün.

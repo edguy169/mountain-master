@@ -182,3 +182,7 @@ Kaum Rivalen (Anfrage 57), rund drei Viertel haben den Ruf „guter Leiter“ (F
 ## Nicht geprüft
 
 Regeln am Berg, Expeditionen und Seiten (laut Auftrag). Dazu Beruf, Miete und Rechte, soweit sie zum Thema Geld gehören, was auf der Karte passiert, und Teile der Wertrechnung (K579 bis K581, K586, K588, K594, K595). Die Vorlagen der Themen laufen alle durch. Die meisten Vorlagen habe ich nur mit dem Konzept verglichen, nicht Zeile für Zeile mit dem Spiel.
+
+## Abnahme (Betreuer, 26.12.2026)
+
+Angenommen. Die Funde stehen gesammelt in FIX-11 (`spiel/AUFTRAG_FIX.md`), F12 beim Thema Expeditionen. F1 deckt sich mit dem ersten Fund von RED4-C, beide haben ihn unabhängig nachgestellt.

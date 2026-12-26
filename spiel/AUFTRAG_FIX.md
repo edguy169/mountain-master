@@ -182,7 +182,7 @@ Beide Prüfer haben abgegeben. Lesen: `spiel/WM_GERUEST.md`, `spiel/BERICHT_RED3
 **Fertig heißt:** je Fund eine Zeile im Bericht `spiel/BERICHT_FIX10.md` (nachgestellt, behoben, Prüfung), Anfragen auf erledigt, drei Welten bis 1985 neu gezählt wie in RED3-K, `WeltTests` grün und nicht langsamer. Höchstens ein Gesamtlauf ganz am Ende.
 
 
-# FIX-11, gesammelt, kommt nach RED 4
+# FIX-11, gesammelt, kommt nach RED 4 (World Mode pausiert seit 26.12.2026, nicht starten, bis der Auftraggeber es sagt)
 
 1. Den Ruf „guter Leiter“ zählen nur Touren, auf denen mindestens zwei andere dabei waren (`spiel/BERICHT_WM_BEZIEHUNGEN.md`, Frage 14).
 2. `daten/kennenlernen.json`: Ab Ruhm 300 weiß der Partner alles schon, wie im Konzept.
@@ -192,3 +192,13 @@ Beide Prüfer haben abgegeben. Lesen: `spiel/WM_GERUEST.md`, `spiel/BERICHT_RED3
 
 
 Dazu aus den Anfragen, ebenfalls FIX-11: 54 (freie Tage im Basislager), 57 (einzelne Anlässe vom Berg, nach EICHEN-D), 65 (dort bleiben ohne Rückreise), 67 Punkt 1 (ohne Seil, frei und auf Zeit bei fernen Touren). 66 gehört zu Expeditionen, 70 und 71 macht S4e gerade.
+
+**Funde aus RED4-K** (`spiel/BERICHT_RED4_K.md`, alle 23 Vorschläge angenommen, mit diesen Zusätzen):
+
+- Zuerst F1 bis F3 (Weiterspielen nach Tod oder Aufhören). Das sind dieselben Stellen wie F1 bis F4 in `spiel/BERICHT_RED4_C.md`, einmal beheben.
+- F6 (Touren schwerer als das eigene Können): Vor und nach der Änderung die Toten der Welt messen, sonst sterben zu viele.
+- F12 (Verhandeln, P234) gehört zum Thema Expeditionen und wird dort gebaut, nicht hier.
+- F21 (Altersrekorde) gehört in die Chronik und wird gebaut, nicht gestrichen.
+- Dazu die Vermutung aus dem Bericht nachsehen, warum so viele Tote als verschwunden gelten (bis zu 175 von 424, das Konzept nennt rund 5 %).
+
+Die Funde aus RED4-C kommen dazu, sobald der Bericht fertig ist.
