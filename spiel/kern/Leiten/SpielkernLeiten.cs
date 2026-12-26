@@ -69,6 +69,13 @@ public sealed partial class Spielkern
         // Ist oben alles unbekannt, etwa an einem unbestiegenen Berg, suchen sie ihre Plätze unterwegs und zelten trotzdem (EICHEN-D, vorher zogen sie ohne Zelt los und erfroren)
         if (plan is null) { auchUnbekannt = true; plan = Suche(null); }
         if (plan is null) return null;
+        // Über dem letzten Lager lässt der Leiter Seile legen, wo sie seinem Team wirklich helfen: Der Gipfeltag wird damit kürzer, oder er bleibt so lang und ist weniger gefährlich. Starke sind ohne oft schneller, wer allein im Alpinstil geht, legt keine (EICHEN-D, ANNAHME)
+        if (!plan.Gipfelseile && !(!flaschen && hochtraeger.Count == 0 && leute.Count <= Expeditionsplaner.KleinBis))
+        {
+            karte.Setze(plan.Lager.Select(l => karte.Stellen[l.Platz]).ToArray()); var am = DateOnly.FromDateTime(gut); var ohne = karte.Etappe(plan.Lager.Count, am, flaschen); karte.SeileZumGipfel(true); var mit = karte.Etappe(plan.Lager.Count, am, flaschen); karte.SeileZumGipfel(false);
+            double lang = ohne.Stunden + ohne.StundenHinunter, kurz = mit.Stunden + mit.StundenHinunter;
+            if (kurz <= SeileSparen * lang || kurz <= lang && mit.Chance <= SeileSicherer * ohne.Chance) plan = plan with { Gipfelseile = true };
+        }
         karte.Setze(plan.Lager.Select(l => karte.Stellen[l.Platz]).ToArray()); return new(plan, karte, linie);
         Expeditionsplan? Suche(double? gipfeltag) { double ruhigVorher = ruhig; Expeditionsplan? plan = null, nie = null; foreach (bool kraft in new[] { true, false }) { foreach (double notfalls in Lagerplaner.NotfallsGefahr.Prepend(ruhig)) { ruhig = notfalls; foreach (bool seile in gipfeltag is null ? new[] { false, true } : new[] { false }) { foreach (double langsam in leute.Select(l => (double)l.Wer[Faehigkeit.Ausdauer]).Distinct().Order()) if ((plan = Expeditionsplaner.Plane(chef.Jetzt(wann), team, karte.Profil(langsam, beginn, flaschen, sicher, grau, leute.Where(l => !hochtraeger.Contains(l.Nummer)).Min(l => (double)l.Wer[Faehigkeit.Ausdauer]), Traegt, kraft ? Gipfelkraft : null, kraft ? Angriff : null, seile) with { GipfeltagHoechstens = gipfeltag }, beginn.Year, flaschen, zufall: zufall, reserve: reserve, zahl: zahl, mehrRunden: mehrRunden, nurDieExpedition: nurDieExpedition)) is not null) break; if (plan is not null && plan.Aufbau.Mitte >= Aufbauplaner.Nie) { nie ??= plan with { Gipfelseile = seile }; plan = null; } if (plan is not null) { plan = plan with { Gipfelseile = seile }; break; } } if (plan is not null) break; } if (plan is not null) break; } if (plan is null) ruhig = ruhigVorher; return plan ?? nie; }
     }
@@ -165,6 +172,8 @@ public sealed partial class Spielkern
     }
     /// <summary>ANNAHME: Dauern Hinweg und Rückweg am Gipfeltag länger, planen sie im steilen Fels mit Nächten in der Wand.</summary>
     private const double LangerGipfeltag = 18, WandtagHoechstens = 12;
+    /// <summary>Ab hier lohnen sich Seile über dem letzten Lager: ein Zehntel Zeit gespart, oder nur halb so gefährlich.</summary>
+    private const double SeileSparen = .9, SeileSicherer = .5;
     private double _etappenweg;
     /// <summary>Welchen Teil vom Stück, das sie sich vorgenommen hatten, sie heute geschafft haben. Wo sie umgekehrt sind, hört das Seil auf.</summary>
     private double Seilstueck(Bergtour t, Expedition x, Tagesauftrag a)

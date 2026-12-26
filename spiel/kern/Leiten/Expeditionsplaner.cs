@@ -107,7 +107,7 @@ public sealed class Expeditionsplaner
         }
     }
 
-    private const int KleinBis = 6;
+    public const int KleinBis = 6;
     /// <summary>So oft geht an einem Tag etwas schief, je nach Führung (Vorlage planer2.py): 25 % bei 2, 10 % bei 6, 2 % bei 10.</summary>
     public static double Pech(double fuehrung) { double[] x = { 2, 4, 6, 8, 10 }, y = { .25, .18, .10, .05, .02 }; if (fuehrung <= 2) return y[0]; for (int i = 1; i < 5; i++) if (fuehrung <= x[i]) return y[i - 1] + (y[i] - y[i - 1]) * (fuehrung - x[i - 1]) / 2; return y[^1]; }
 
