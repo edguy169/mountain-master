@@ -43,8 +43,8 @@ public sealed partial class Spielkern
         // Hält der Leiter es ohne Flasche für unmöglich, denkt er nicht einmal darüber nach und plant mit (P195)
         if (!flaschen && !chef.Spieler && !chef.Wesen.Hat(Wesen.Visionaer) && Glaube.GiltAlsUnmoeglich(Unmoegliches.OhneFlasche, beginn.Year, g.Z[linie.Ziel], Hoechstes(b => b.OhneFlasche > 0))) flaschen = true;
         // Wo ein Lager sicher ist und was oben unbekannt ist, sagt ihm seine eigene Karte
-        Func<int, bool> sicher = _ => true, grau = _ => false; double ruhig = Linienplaner.Regeln.GefahrRuhigBis;
-        if (chef.Karte is { } k) { var bild = Linienplaner.Bild.Lies(k, Linien.Plankopf.Von(chef.Wer, Eigenschaften), tag); var schaetzt = linie.Felder.Distinct().ToDictionary(f => f, f => (bild.Gefahr[f], bild.Grau[f])); sicher = f => schaetzt.TryGetValue(f, out var x) && !x.Item2 && x.Item1 <= ruhig; grau = f => schaetzt.TryGetValue(f, out var x) && x.Item2; }
+        Func<int, bool> sicher = _ => true, grau = _ => false; double ruhig = Linienplaner.Regeln.GefahrRuhigBis; bool auchUnbekannt = false;
+        if (chef.Karte is { } k) { var bild = Linienplaner.Bild.Lies(k, Linien.Plankopf.Von(chef.Wer, Eigenschaften), tag); var schaetzt = linie.Felder.Distinct().ToDictionary(f => f, f => (bild.Gefahr[f], bild.Grau[f])); sicher = f => schaetzt.TryGetValue(f, out var x) && (auchUnbekannt || !x.Item2) && x.Item1 <= ruhig; grau = f => schaetzt.TryGetValue(f, out var x) && x.Item2; }
         var gut = v.GuteZeit(wann, g.Z[linie.Ziel]); var (gt, gu) = Vorausschau.Zeit(gut); var hart = weg.Stellen.Where(s => s.Klettern).ToArray();
         var team = leute.Select(l => new Expeditionsmitglied(l.Jetzt(wann), l.Wer, hochtraeger.Contains(l.Nummer), hart.Length == 0 ? -9 : -hart.Min(s => Unterwegs.Rechnung.Summe(l.Geher, s, gt, gu, false).Summe), l.Ziel, l.Koerper.Obergrenze, Leiter: l.Nummer == leiter)).ToArray();
         // Geplant wird für den Langsamsten. ANNAHME: Gibt es für ihn keinen Weg mit Schlafplätzen, etwa weil er durch einen Eisbruch den ganzen Tag brauchte, zählt der Nächstschnellere, und er selbst trägt nur, so weit er kommt
@@ -64,7 +64,10 @@ public sealed partial class Spielkern
         // Gibt es so keine Reihe von Lagern, nimmt er die am wenigsten gefährlichen Plätze, wie es an Annapurna und K2 alle taten (EICHEN-B, Frage im Bericht)
         bool ZuLang(Expeditionsplan p) { karte.Setze(p.Lager.Select(l => karte.Stellen[l.Platz]).ToArray()); var b = karte.Etappe(p.Lager.Count, DateOnly.FromDateTime(gut), flaschen); return b.Steil >= .5 && b.Stunden + b.StundenHinunter > LangerGipfeltag; }
         // In einer großen Wand, in der es oben länger als einen Tag dauern würde, rückt er mit einem Lager mehr näher heran (SPIELTEST-1)
-        var plan = Suche(null); if (plan is not null && ZuLang(plan)) plan = Suche(WandtagHoechstens) ?? plan; if (plan is null) return null;
+        var plan = Suche(null); if (plan is not null && ZuLang(plan)) plan = Suche(WandtagHoechstens) ?? plan;
+        // Ist oben alles unbekannt, etwa an einem unbestiegenen Berg, suchen sie ihre Plätze unterwegs und zelten trotzdem (EICHEN-D, vorher zogen sie ohne Zelt los und erfroren)
+        if (plan is null) { auchUnbekannt = true; plan = Suche(null); }
+        if (plan is null) return null;
         karte.Setze(plan.Lager.Select(l => karte.Stellen[l.Platz]).ToArray()); return new(plan, karte, linie);
         Expeditionsplan? Suche(double? gipfeltag) { double ruhigVorher = ruhig; Expeditionsplan? plan = null; foreach (bool kraft in new[] { true, false }) { foreach (double notfalls in Lagerplaner.NotfallsGefahr.Prepend(ruhig)) { ruhig = notfalls; foreach (bool seile in gipfeltag is null ? new[] { false, true } : new[] { false }) { foreach (double langsam in leute.Select(l => (double)l.Wer[Faehigkeit.Ausdauer]).Distinct().Order()) if ((plan = Expeditionsplaner.Plane(chef.Jetzt(wann), team, karte.Profil(langsam, beginn, flaschen, sicher, grau, leute.Where(l => !hochtraeger.Contains(l.Nummer)).Min(l => (double)l.Wer[Faehigkeit.Ausdauer]), Traegt, kraft ? Gipfelkraft : null, kraft ? Angriff : null, seile) with { GipfeltagHoechstens = gipfeltag }, beginn.Year, flaschen, zufall: zufall, reserve: reserve, zahl: zahl, mehrRunden: mehrRunden, nurDieExpedition: nurDieExpedition)) is not null) break; if (plan is not null) { plan = plan with { Gipfelseile = seile }; break; } } if (plan is not null) break; } if (plan is not null) break; } if (plan is null) ruhig = ruhigVorher; return plan; }
     }
