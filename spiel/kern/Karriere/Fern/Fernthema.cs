@@ -36,7 +36,7 @@ public sealed partial class Fernthema : FernPlatzhalter
     private Erstbegehung? Begangen(string karte, string route) => _gegenden.TryGetValue(karte, out var g) ? g.Zustand.Begangen.GetValueOrDefault(route) : null;
 
     /// <summary>Kannte man sie schon am 1. Januar 1963?</summary>
-    private static bool VonFrueher(Route r) => !r.Versuch && (r.Vor1963 == true || r.Jahr < Startregeln.ErstesJahr || r.Vor1963 is null && r.Jahr is null && r.LeichtesterWeg);
+    private static bool VonFrueher(Route r) => Weltgeschichte.VonFrueher(r);
 
     public override IReadOnlyList<Fernroute> Routen(string ziel)
     {

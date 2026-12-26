@@ -69,7 +69,7 @@ public sealed partial class Zeitthema
     public override bool BetrittBerg()
     {
         if (K.SpielerAmBerg is not { } f || Regal.KarteVon(f.Ziel) is not { } karte || !Karten.GibtEs(karte)) return false; if (_hier == karte) { Haenge(); return true; } if (_hier.Length > 0) VerlaesstBerg();
-        var geladen = Karten.Hole(karte); if (geladen.Gelaende is not { } gelaende) return false; var k = K.Kern; k.Uebernimm(geladen.Massiv!, gelaende); int jahr = Math.Clamp(K.Heute.Year, Weltjahr.Erstes, Weltjahr.Letztes); k.BaueWelt(jahr, K.Saat);
+        var geladen = Karten.Hole(karte); if (geladen.Gelaende is not { } gelaende) return false; var k = K.Kern; k.Uebernimm(geladen.Massiv!, gelaende.Mit(Geschichte(gelaende.Grund))); int jahr = Math.Clamp(K.Heute.Year, Weltjahr.Erstes, Weltjahr.Letztes); k.BaueWelt(jahr, K.Saat);
         // Was sie voneinander halten, nehmen sie mit an den Berg (Anfrage 4)
         foreach (int a in f.Leute) foreach (int b in f.Leute) if (a != b) k.Beziehungen.Setze(a, b, K.Beziehungen.Vertrauen(a, b), K.Beziehungen.Sympathie(a, b));
         var da = K.Fern.AufDieKarte(); var letzter = _nachgeholt.TryGetValue(karte, out var n) ? n : DateOnly.MinValue; var frueh = K.Heute.AddDays(-365); k.HoleBergNach(letzter > frueh ? letzter : frueh, K.Heute); _nachgeholt[karte] = K.Heute;
@@ -193,7 +193,8 @@ public sealed partial class Zeitthema
     private void SpielerFolgen(Fahrt f, Bergergebnis e)
     {
         var k = K.Kern; var leute = f.Leute.Where(K.Bestand.Lebt).ToArray();
-        if (k.Bergtour is { Fertig: true } t) foreach (var (wer, was) in FernR.Gelernt(t.Verlauf, k.Gelaende!, t.Gruppen.SelectMany(g => g.Leute).DistinctBy(l => l.Nummer).ToArray(), f.Leiter)) if (was.Length > 0 && leute.Contains(wer) && !k.Koerper(wer).Tot) Melde(new AmBergGelernt(wer, was));
+        if (k.Lernbuch is { } lb) foreach (var (wer, was) in lb.Fertig()) { if (was.Length > 0 && leute.Contains(wer) && !k.Koerper(wer).Tot) Melde(new AmBergGelernt(wer, was)); }
+        else if (k.Bergtour is { Fertig: true, Verlauf.Expedition: false } t) foreach (var (wer, was) in FernR.Gelernt(t.Verlauf, k.Gelaende!, t.Gruppen.SelectMany(g => g.Leute).DistinctBy(l => l.Nummer).ToArray(), f.Leiter)) if (was.Length > 0 && leute.Contains(wer) && !k.Koerper(wer).Tot) Melde(new AmBergGelernt(wer, was));
         foreach (int w in leute)
         {
             var x = k.Koerper(w); if (x.Tot) { K.Leute.Stirbt(w, k.Verschollene.Verschwunden.Any(v => v.Nummer == w) ? Todesart.Verschollen : Todesart.AmBerg, f.Ziel, x.Ursache); continue; }
@@ -203,8 +204,8 @@ public sealed partial class Zeitthema
         Einsaetze(f); if (k.Bergtour is { } tour) Gerettet(f, tour.Verlauf.Vorfaelle.Where(x => x.Art == Vorfallart.Gerettet).Select(x => x.Kletterer).Concat(tour.Verlauf.Geholfen).Distinct().ToArray(), 0);
         var gepaeck = k.Bergtour is { } t1 ? t1.Gruppen.SelectMany(g => g.Leute) : k.Expedition?.Leute.Select(x => x.M) ?? Array.Empty<Mitglied>(); foreach (var m in gepaeck.DistinctBy(l => l.Nummer).Where(m => leute.Contains(m.Nummer) && K.Bestand.Lebt(m.Nummer))) K.Geld.NachDerTour(m.Nummer, m.Geher.Ausstattung);
         foreach (int a in leute) foreach (int b in leute) if (a != b && K.Bestand.Lebt(a) && K.Bestand.Lebt(b)) { double v = k.Beziehungen.Vertrauen(a, b) - K.Beziehungen.Vertrauen(a, b), s = k.Beziehungen.Sympathie(a, b) - K.Beziehungen.Sympathie(a, b); if (Math.Abs(v) >= .05 || Math.Abs(s) >= .05) K.Beziehungen.Aendere(a, b, Math.Round(v, 2), Math.Round(s, 2)); }
-        if (e.NeueRoute && e.Route.Length > 0 && k.Gelaende!.Route(e.Route) is null && k.Linienbuch.Finde(e.Route) is { } linie) K.Fern.NeueRoute(e.Route, f.Ziel, NameNach(f.Leiter), linie.Felder, e.Oben, e.Gipfeltag ?? K.Heute);
-        else if (e.NeueRoute && k.Gelaende!.Route(e.Route) is { } r) K.Fern.NeueRoute(e.Route, f.Ziel, r.Name, r.Felder, e.Oben, e.Gipfeltag ?? K.Heute);
+        if (e.NeueRoute && e.Route.Length > 0 && k.Gelaende!.Route(e.Route) is null && k.Linienbuch.Finde(e.Route) is { } linie) K.Fern.NeueRoute(e.Route, f.Ziel, "", linie.Felder, e.Oben, e.Gipfeltag ?? K.Heute);
+        else if (e.NeueRoute && k.Gelaende!.Route(e.Route) is { } r) K.Fern.NeueRoute(e.Route, f.Ziel, "", r.Felder, e.Oben, e.Gipfeltag ?? K.Heute);
     }
 
     // ---- Zwei Teams am selben Berg (P116, P285) ----------------------------------------------------------------------------------------

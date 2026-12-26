@@ -17,11 +17,11 @@ public sealed partial class Zeitthema : ZeitPlatzhalter, IZeit
     protected override void Verbinde()
     {
         base.Verbinde();
-        VerbindeReisen(); VerbindeGefahr(); VerbindeBerg();
+        VerbindeReisen(); VerbindeGefahr(); VerbindeBerg(); VerbindeGeschichte();
     }
 
-    protected override void Schreibe(JsonObject teil) { SchreibeGefahr(teil); SchreibeBerg(teil); }
-    protected override void Lies(JsonObject teil) { LiesGefahr(teil); LiesBerg(teil); }
+    protected override void Schreibe(JsonObject teil) { SchreibeGefahr(teil); SchreibeBerg(teil); SchreibeGeschichte(teil); }
+    protected override void Lies(JsonObject teil) { LiesGefahr(teil); LiesBerg(teil); LiesGeschichte(teil); }
     /// <summary>In einem alten Stand gab es dieses Thema noch nicht. Es hat keine Angaben je Person, laufende Fahrten rechnet weiter, wer sie schon hat.</summary>
     protected override void Nachtragen() { }
 }

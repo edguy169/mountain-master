@@ -24,11 +24,14 @@ public sealed partial class Spielkern
     /// </summary>
     public Bewegung.Ausstattung? AusstattungAusDerWelt(int wer) => Karrierewelt is { SpielerAmBerg: { } f } k && f.Leute.Contains(wer) && k.Bestand.Lebt(wer) ? k.Geld.FuerDenBerg(wer, f.Leute) : null;
 
+    /// <summary>Was die Leute auf der Expedition des Spielers lernen (FIX-9). Es bleibt auf dem Rückmarsch da und geht erst zuhause an die Welt. Außerhalb der Karriere zählt niemand mit.</summary>
+    internal Karriere.Fern.Expeditionslernen? Lernbuch { get; private set; }
+
     /// <summary>Setzt eine Karte ein, die schon geladen ist.</summary>
-    internal void Uebernimm(Massiv m, Gelaende g) { if (ReferenceEquals(Gelaende, g)) return; Verlasse(); (Massiv, Gelaende) = (m, g); }
+    public void Uebernimm(Massiv m, Gelaende g) { if (ReferenceEquals(Gelaende, g)) return; Verlasse(); (Massiv, Gelaende) = (m, g); }
 
     /// <summary>Alles weg, was zur letzten Tour gehört, auch die Karte. Zuhause braucht sie niemand, und im Spielstand hätte sie nichts verloren.</summary>
-    internal void VerlasseBerg() { if (Bergtour is { Fertig: false } || Expedition is { Stand: Leiten.Expeditionsstand.Laeuft } || Abenteuer is not null) return; RaeumeTourAb(); Verlasse(); }
+    internal void VerlasseBerg() { if (Bergtour is { Fertig: false } || Expedition is { Stand: Leiten.Expeditionsstand.Laeuft } || Abenteuer is not null) return; Lernbuch = null; RaeumeTourAb(); Verlasse(); }
 
     /// <summary>Stellt ein Team, das schon unterwegs ist, zu den anderen am Berg.</summary>
     internal Team StelleDazu(Bergtour tour, string ziel, string route, Zielart will, double tage) { var x = Gemeinschaft!; Beziehungen.Verbinde(tour.Gruppen.SelectMany(g => g.Leute).ToArray()); return x.Nimm(new Team { Nr = x.NaechsteNr, Art = Teamart.Eigen, Tour = tour, Ziel = ziel, Route = route, Will = will, TageUebrig = tage }); }

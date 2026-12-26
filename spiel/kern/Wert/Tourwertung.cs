@@ -291,8 +291,8 @@ public sealed class Tourwertung
         double frau = 1;
         if (k >= 0 && _istFrau(k) && b.Begangen > 0)
         {
-            if (gipfel && berg.Ruhm >= 100 && !berg.Erschlossen && !(_r.FrauGipfelJahr.TryGetValue(berg.Name, out int j) && j < Buch.Jahr)) frau = _r.FrauGipfel;
-            else if (_r.FrauWaende.TryGetValue(berg.Id, out var w) && w.Route == weg && w.Jahr >= Buch.Jahr) frau = _r.FrauWand;
+            if (gipfel && berg.Ruhm >= 100 && !berg.Erschlossen && !Buch.SchonGemacht("frau|" + berg.Id, _r.FrauGipfelJahr.TryGetValue(berg.Name, out int j) ? j : null)) frau = _r.FrauGipfel;
+            else if (_r.FrauWaende.TryGetValue(berg.Id, out var w) && w.Route == weg && !Buch.SchonGemacht("frau|" + berg.Id + "|" + weg, w.Jahr)) frau = _r.FrauWand;
         }
         if (!(frau > 1 && hoechster.Item1 == Rekordart.WenigeOben && frau >= hoechster.Item3)) { Dazu(hoechster.Item1, hoechster.Item2, hoechster.Item3); if (hoechster.Item1 == Rekordart.WenigeOben) frau = 1; }
         Dazu(Rekordart.ErsteFrau, Rekordstufe.Erster, frau);
@@ -384,7 +384,7 @@ public sealed class Tourwertung
             // Weltgrenze: Niemand hat in diesem Stil je eine gleich hohe Stufe geschafft. Nur für Routen bis oben (P340). Je Tour nur einmal, und nicht neben dem Preis für die Wand ohne Seil
             if (!wand && !g.InDerWand && b.Ruhm >= _r.WeltgrenzeBergwert && b.Hoehe < _r.WeltgrenzeUnterM && !aus.Any(p => p.Name.StartsWith("weltgrenze", StringComparison.Ordinal)))
                 foreach (var (stil, gilt, stufe) in new[] { ("allein_winter", l.Rang >= 5 && winter, g.Stufe), ("allein", l.Rang >= 5, g.Stufe), ("frei", g.Frei, g.Rechnung.Stelle) })
-                    if (gilt && stufe >= _r.WeltgrenzeAb && stufe > _r.Weltgrenze(stil, Buch.Jahr) && Nimm("weltgrenze", _r.Preis("weltgrenze"), $"weltgrenze|{stil}|{stufe}")) break;
+                    if (gilt && stufe >= _r.WeltgrenzeAb && stufe > Buch.Weltgrenze(stil) && Nimm("weltgrenze", _r.Preis("weltgrenze"), $"weltgrenze|{stil}|{stufe}")) break;
         }
         return aus;
     }

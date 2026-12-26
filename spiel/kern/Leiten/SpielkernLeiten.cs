@@ -88,6 +88,7 @@ public sealed partial class Spielkern
     public Expedition BeginneExpedition(Expeditionsvorhaben vorhaben, IReadOnlyList<Mitglied> leute, IReadOnlySet<int> hochtraeger, int leiter, DateOnly beginn, int tage, double gehtage = 1, bool nurDieExpedition = false)
     {
         var (plan, karte, linie) = vorhaben; (_expeditionskarte, _expeditionslinie) = (karte, linie); _etappe = null; foreach (var l in leute) Altere(l.Geher, beginn); var (neu, rekord) = WasNeuWaere(linie, plan.Flaschen, beginn.AddDays((int)plan.Tage));
+        Lernbuch = Karrierewelt is { SpielerAmBerg: not null } kw ? new(new(Karriereregeln.Daten["fern"]), leute.Select(l => l.Nummer).Where(n => !hochtraeger.Contains(n)), linie.Route is { } lr ? lr.WertEis > lr.WertFels : linie.Felder.Max(f => Gelaende!.Eis[f]) > linie.Felder.Max(f => Gelaende!.Fels[f]), Gelaende!.Z[linie.Ziel], plan.Flaschen) : null;
         return Expedition = Verbinde(new Expedition(Expeditionsplaner, Koerperregeln, Gemuetsregeln, Basislagerregeln, karte, plan, leute.Select(l => new Expeditionsteilnehmer(l) { Hochtraeger = hochtraeger.Contains(l.Nummer) }), leiter, beginn, tage, karte.Feld(0), l => FeldVon(karte, l), Wuerfel) { Gipfelhoehe = Gelaende!.Z[linie.Ziel], Gehtage = gehtage, NurDieExpedition = nurDieExpedition, Beziehungen = Beziehungen, Abnutzung = Abnutzung, FunkKommtDurch = Welt!.Jahr.FunkspruchKommtDurch, Neuland = neu, Rekord = rekord }).MitRollen();
     }
     private static int FeldVon(Expeditionskarte k, Geplant l) => l.Platz == 0 ? k.Feld(0) : k.Hinauf.Stellen[k.Stellen[l.Platz]].FeldVon;
@@ -184,13 +185,13 @@ public sealed partial class Spielkern
 
     private void SpeichereExpedition(JsonObject stand)
     {
-        if (Expedition is not { } x) return; var o = x.Speichern(Entscheiden.Bergtour.Speichern); o["linie"] = _expeditionslinie!.Speichern(); o["stellen"] = new JsonArray(_expeditionskarte!.Lager[1..^1].Select(n => (JsonNode?)n).ToArray()); o["koennen"] = new JsonArray(_expeditionskarte.Koennen.Fels, _expeditionskarte.Koennen.Eis, _expeditionskarte.Koennen.Hoehe);
+        if (Lernbuch is { } lb) stand["expeditionslernen"] = lb.Speichern(); if (Expedition is not { } x) return; var o = x.Speichern(Entscheiden.Bergtour.Speichern); o["linie"] = _expeditionslinie!.Speichern(); o["stellen"] = new JsonArray(_expeditionskarte!.Lager[1..^1].Select(n => (JsonNode?)n).ToArray()); o["koennen"] = new JsonArray(_expeditionskarte.Koennen.Fels, _expeditionskarte.Koennen.Eis, _expeditionskarte.Koennen.Hoehe);
         if (_etappenauftrag is { } a) o["etappe"] = new JsonArray(a.Wer, (int)a.Was, a.Von, a.Nach, a.Gruppe, a.Leicht ? 1 : 0, _etappenweg); stand[ExpeditionImStand] = o;
     }
     /// <summary>Nach der Tour laden, denn die laufende Etappe des Spielers steht dort.</summary>
     private void LadeExpedition(JsonObject stand, Zufall wuerfel)
     {
-        VergissExpedition(); if (stand[ExpeditionImStand] is not JsonObject o) return;
+        VergissExpedition(); Lernbuch = stand["expeditionslernen"] is JsonObject lb ? Karriere.Fern.Expeditionslernen.Laden(lb, new(Karriereregeln.Daten["fern"])) : null; if (stand[ExpeditionImStand] is not JsonObject o) return;
         try
         {
             _expeditionslinie = Linie.Laden(o["linie"]!.AsObject(), Gelaende!); _expeditionskarte = Karte(_expeditionslinie.Weg(Gelaende!, Unterwegs.Regeln, false, Welt!.Jahr.Steht), o["stellen"]!.AsArray().Select(n => n!.GetValue<int>()).ToArray(), _expeditionslinie, o["koennen"] is JsonArray kn ? (kn[0]!.GetValue<int>(), kn[1]!.GetValue<int>(), kn[2]!.GetValue<int>()) : default);

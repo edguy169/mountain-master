@@ -26,6 +26,9 @@ public interface IFern
     /// <param name="amAnfang">Ohne eigene Touren in der Gegend. 1 ohne Bild, mit einem gekauften Bild der Anteil, der darauf verdeckt ist.</param>
     double Unbekannt(int wer, string ziel, string route, double amAnfang = 1);
 
+    /// <summary>Alle Routen dieser Karte, die in dieser Welt seit 1963 zum ersten Mal jemand geklettert ist, mit ihren Feldern, wenn die Karte sie nicht schon als Route kennt.</summary>
+    IReadOnlyList<Welt.Neuroute> Eroeffnet(Welt.Gelaende karte);
+
     // ---- Bitten ----
     /// <summary>Rechnet diese Fahrt, die heute am Berg ankommt, bis zum Ende des Rückmarschs. Ist sie fertig, ruft es <see cref="IZeit.BeendeBerg"/>, an dem Tag, an dem es so weit ist.</summary>
     void Rechne(Fahrt f);
@@ -41,6 +44,7 @@ public interface IFern
     /// <summary>Ein Team, das mit <see cref="AufDieKarte"/> kam, ist noch unterwegs, aber der Spieler geht. Es klettert gleich auf der Karte zu Ende, und die Welt erfährt es an den richtigen Tagen. Muss vor <see cref="VonDerKarte"/> kommen.</summary>
     void RechneZuEnde(Fahrt f, Entscheiden.Bergtour tour);
     /// <summary>Auf der geladenen Karte ist jemand eine Route als Erster geklettert. Ihr Blatt entsteht sofort und steht im Spielstand (P345).</summary>
+    /// <param name="name">Leer heißt, sie bekommt wie bei den fernen Touren einen Namen nach dem Ersten.</param>
     /// <param name="felder">Die Felder auf der Karte, von unten nach oben.</param>
     void NeueRoute(string id, string ziel, string name, IReadOnlyList<int> felder, IReadOnlyList<int> leute, DateOnly tag);
 }
