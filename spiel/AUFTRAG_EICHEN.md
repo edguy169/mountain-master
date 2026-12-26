@@ -96,6 +96,8 @@ Am Ende eine Tabelle mit allen Bergen, vorher, nach Runde 1 und jetzt. Danach di
 
 EICHEN-C ist geprüft. Alle fünf Fragen gelten wie vorgeschlagen. Regeln und Grenzen wie in der zweiten Runde.
 
+**Vorgezogen (26.12.2026): Punkt 8 und 9 macht S4e schon jetzt, gleich nach FIX-9.** Dafür dürfen die Zahlen am Berg geändert werden, die diese Schätzung betreffen. Der Rest wartet weiter.
+
 1. **Berichtigte Karten neu messen,** ohne etwas zu drehen: Nanga Parbat, Kangchendzönga, Lhotse, Cho Oyu, Annapurna, K2, Mont Blanc, Rainier.
 2. **Mehr Schnee auf der Südseite des Himalaya** um die Annapurna, rund doppelt so viel, für die ganze Gegend. Ziel Annapurna 10 bis 25 % oben, 1,5 bis 4 Tote.
 3. **Everest.** Nach dem ersten Gipfel darf jedes gesunde Mitglied noch einmal gehen, solange Wetter und Vorräte reichen. Ziel 18 bis 30 % der Mitglieder oben, 1,5 bis 3 Tote, höchstens die Hälfte im Eis.
