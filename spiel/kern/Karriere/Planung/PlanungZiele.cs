@@ -7,11 +7,10 @@ public sealed partial class Planungsthema
 {
     private readonly Dictionary<int, Bergblick[]> _kandidaten = new(); private Dictionary<string, System.Text.Json.JsonElement>? _traum1963;
     /// <summary>Bis zu diesen Höhen hat es schon jemand geschafft (P195, P242). Es spricht sich erst nach einem halben Jahr herum.</summary>
-    private double _ohneBis, _alpinBis; private bool _winterGeschafft;
 
     private void VerbindeZiele()
     {
-        Auf<VomBergZurueck>(m => { foreach (int w in m.Fahrt.Leute) if (K.Bestand.Lebt(w)) WarAmBerg(w, m.Fahrt, m.Ergebnis); if (m.Ergebnis.Oben.Count > 0) SprichtSichHerum(m.Fahrt, m.Ergebnis); });
+        Auf<VomBergZurueck>(m => { foreach (int w in m.Fahrt.Leute) if (K.Bestand.Lebt(w)) WarAmBerg(w, m.Fahrt, m.Ergebnis); });
         Auf<RouteEroeffnet>(m => { _routen.Remove(m.Ziel); _bekannte.Remove(m.Ziel); if (_gemerkt.Remove(m.Route, out var l)) foreach (int w in l) if (_kopf.TryGetValue(w, out var k)) k.Merkliste.RemoveAll(x => x.Route == m.Route); });
         Auf<Gipfel>(m => { if (_alsErster.TryGetValue(m.Fahrt.Ziel, out var l)) foreach (int w in l.ToArray()) if (!m.Oben.Contains(w)) AndererWarSchneller(w, m.Fahrt.Ziel); });
         Auf<BerufGewechselt>(m => Sonst(m.Wer, "beruf:" + m.Neu)); Auf<BuchErschienen>(m => Sonst(m.Wer, "buch")); Auf<MedienErschienen>(m => { if (m.Was == Medium.Buch && m.Mal >= 2) Sonst(m.Wer, "buch"); }); Auf<Umgezogen>(m => Sonst(m.Wer, "umzug")); Auf<Geehrt>(m => Sonst(m.Wer, "ehrung:" + m.Ehrung)); Auf<Genesen>(m => Sonst(m.Wer, "genesen"));
@@ -133,7 +132,7 @@ public sealed partial class Planungsthema
     {
         if (_kopf.GetValueOrDefault(wer) is not { } k) return Array.Empty<Vorsatz>(); var l = new List<Vorsatz>(); if (k.Traum is { } t) l.Add(t.Vorsatz);
         // Was er sich fest vorgenommen hat, gehört dazu, auch wenn es kein Ziel von der Liste ist
-        foreach (var p in k.Plaene) if (p.Art is Vorhabenart.Projekt or Vorhabenart.Traum or Vorhabenart.Erkundung && !l.Any(x => x.Berg == p.Ziel)) l.Add(new Vorsatz(0, p.Ziel)); l.AddRange(k.Kleine.Select(z => z.Vorsatz)); return l;
+        foreach (var p in k.Plaene) if (p.Art is Vorhabenart.Projekt or Vorhabenart.Traum or Vorhabenart.Erkundung && !l.Any(x => x.Berg == p.Ziel)) l.Add(new Vorsatz(0, p.Ziel, p.Route)); l.AddRange(k.Kleine.Select(z => z.Vorsatz)); return l;
     }
     public IReadOnlyList<Zielstand> Zielstaende(int wer) => _kopf.GetValueOrDefault(wer) is not { } k ? Array.Empty<Zielstand>() : k.Kleine.Prepend(k.Traum).OfType<Vorsatzstand>().Select(v => new Zielstand(v.Vorsatz, v.Geschafft.Count, v.Zahl, SchritteZu(wer, k, v), v.Gescheitert)).ToArray();
 
@@ -178,7 +177,7 @@ public sealed partial class Planungsthema
     private int SchritteZu(int wer, Denkstand k, Zielangabe z, int weniger = 0)
     {
         if (z.FesteSchritte > 0) return z.FesteSchritte; if (z.Stufe == 0) return z.Suche.StufeAb > 0 ? R.Schritte(k.Stufe, k.Hoch, z.Suche.StufeAb, k.Hoch, 0, false, false) : z.Suche.Abenteuer.Length > 0 ? 4 : z.Suche.WertAb > 0 ? 3 : 1;
-        bool unmoeglich = z.Unmoeglich && !Bewiesen(z), niemand = z.Niemand && !(z.Suche.Wie == Zielart.OhneFlasche && _ohneBis >= z.Hoehe || (z.Suche.Wie & Zielart.Winter) != 0 && z.Suche.Acht && _winterGeschafft); return Math.Max(0, R.Schritte(k.Stufe, k.Hoch, z.Stufe, z.Hoehe, Planungsregeln.Zahl((UInt128)(ushort)(z.ErsteMale & ~k.Kennt)), niemand, unmoeglich) - weniger);
+        bool unmoeglich = z.Unmoeglich && !Moeglich(wer, z), niemand = z.Niemand && !SchonGemacht(z); return Math.Max(0, R.Schritte(k.Stufe, k.Hoch, z.Stufe, z.Hoehe, Planungsregeln.Zahl((UInt128)(ushort)(z.ErsteMale & ~k.Kennt)), niemand, unmoeglich) - weniger);
     }
     private int SchritteZu(int wer, Denkstand k, Vorsatzstand v) => SchritteZu(wer, k, R.Ziel(v.Nr));
 
@@ -286,25 +285,23 @@ public sealed partial class Planungsthema
 
     // ---- Was die Leute im Kopf bremst (P59, P195, P242) ----------------------------------------------------------------------------------------------
 
-    /// <summary>Der höchste Gipfel, auf dem bis Ende 1962 schon jemand ohne Flasche war. ANNAHME: aus dem Konzept, 1963 kann man bis 8.517 m denken, also 350 m weniger.</summary>
-    private double OhneFlasche1963() => 8517 - (R.Denkbar(0));
-    /// <summary>Hat es schon jemand gezeigt, sodass es nicht mehr als unmöglich gilt?</summary>
-    private bool Bewiesen(Zielangabe z) { var s = z.Suche; return (s.Wie & Zielart.Winter) != 0 ? _winterGeschafft : (s.Wie & Zielart.Klein) != 0 ? R.Denkbar(_alpinBis) >= z.Hoehe : (s.Wie & Zielart.OhneFlasche) != 0 ? R.Denkbar(_ohneBis) >= z.Hoehe : false; }
-    private bool Moeglich(int wer, Zielangabe z) => Bewiesen(z) || R.Hat(Wesen(wer), "visionär");
+    /// <summary>Hält er dieses Ziel für möglich? Was die Welt schon gesehen hat und wer weiter denkt, weiß das Thema Beziehungen.</summary>
+    private bool Moeglich(int wer, Zielangabe z) { var s = z.Suche; return Wagt(s) is { } was ? K.Beziehungen.HaeltFuerMoeglich(wer, wer, was, z.Hoehe) : R.Hat(Wesen(wer), "visionär"); }
+    private static Wagnis? Wagt(Zielsuche s) => (s.Wie & Zielart.Winter) != 0 && s.Acht ? Wagnis.AchttausenderImWinter : (s.Wie & Zielart.Klein) != 0 ? Wagnis.Alpinstil : (s.Wie & Zielart.OhneFlasche) != 0 ? Wagnis.OhneFlasche : null;
+    /// <summary>Hat es schon jemand geschafft, was am Anfang noch niemand geschafft hatte?</summary>
+    private bool SchonGemacht(Zielangabe z)
+    {
+        var s = z.Suche; if (Wagt(s) is not { } was || was == Wagnis.Alpinstil) return false; var art = was == Wagnis.OhneFlasche ? Chronikart.ErsteOhneFlasche : Chronikart.ErsteImWinter;
+        return (s.Berge.Length > 0 ? s.Berge : s.Acht ? R.Berge.Where(b => b.Hoehe >= 8000).Select(b => b.Id) : Array.Empty<string>()).Any(b => K.Ruhm.SchonGeschafft(b) && !K.Ruhm.NochOffen(b).Contains(art));
+    }
 
     public Ansicht WasDenktEr(int wer, Kopfblock block, double hoehe, int leiter = 0)
     {
-        bool denkbar = block switch { Kopfblock.OhneFlasche => hoehe <= R.Denkbar(_ohneBis), Kopfblock.Alpinstil => hoehe <= R.Denkbar(_alpinBis), _ => _winterGeschafft }; bool Visionaer(int x) => x != 0 && K.Bestand.Lebt(x) && (R.Hat(Wesen(x), "visionär") || x == K.Spieler);
-        if (!denkbar && !Visionaer(wer) && !(Visionaer(leiter) && leiter != wer && K.Beziehungen.Vertrauen(wer, leiter) >= 60)) return Ansicht.GehtNicht;
+        var was = block switch { Kopfblock.OhneFlasche => Wagnis.OhneFlasche, Kopfblock.Alpinstil => Wagnis.Alpinstil, _ => Wagnis.AchttausenderImWinter }; if (!K.Beziehungen.HaeltFuerMoeglich(wer, wer, was, hoehe) && (leiter == 0 || leiter == wer || !K.Bestand.Lebt(leiter) || !K.Beziehungen.HaeltFuerMoeglich(wer, leiter, was, hoehe))) return Ansicht.GehtNicht;
         // Es zu glauben heißt noch nicht, es zu wollen. Dafür muss er gut genug sein, und es muss ihm die Gefahr wert sein
         var w = Wesen(wer); double h = K.Leute.Koennen(wer, Faehigkeit.Hoehe), braucht = hoehe >= 8500 ? 9 : hoehe >= 8000 ? 8 : 7; double gefahr = R.Gefahr(h - braucht, hoehe, h, false, 0, block == Kopfblock.AchttausenderImWinter, false, false) + 8; return gefahr <= Grenze(wer, w, Zielgewicht.Gross) ? Ansicht.WillEs : Ansicht.ZuRiskant;
     }
 
-    private void SprichtSichHerum(Fahrt f, Bergergebnis e)
-    {
-        double h = K.Regeln.Berge[f.Ziel].Hoehe; if (h < 7000) return; void Bald(string was) => Merke(K.Heute.AddMonths(6), "planung/glaube", 0, (long)h, was); if (!e.Flaschen && h > _ohneBis) Bald("ohne"); if (!e.Flaschen && f.Leute.Count <= 4 && h > _alpinBis && f.Art != Fahrtart.Expedition) Bald("alpin"); if (h >= 8000 && Winter(R.Berg(f.Ziel), e.Gipfeltag ?? K.Heute) && !_winterGeschafft) Bald("winter");
-    }
-    private void GlaubeFaellig(Vormerkung v) { if (v.Angabe == "ohne") _ohneBis = Math.Max(_ohneBis, v.Zahl); else if (v.Angabe == "alpin") _alpinBis = Math.Max(_alpinBis, v.Zahl); else _winterGeschafft = true; }
 
     /// <summary>Zählt dieser Tag dort als Winter (P246)?</summary>
     private bool Winter(Bergblick b, DateOnly tag) => K.Regeln.Jahreszeiten.Winterbegehung(b.Info.Breite, tag);

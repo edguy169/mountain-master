@@ -11,6 +11,8 @@ public sealed partial class Planungsthema
 
     private void VerbindeSaison()
     {
+        // Wer hört, dass ein anderer dasselbe vorhat, schaut, ob er schneller sein kann (P238)
+        Auf<PlanVerraten>(m => { if (_kopf.TryGetValue(m.An, out var k) && !SelbstDran(m.An) && (k.Traum?.Berg == m.Ziel || k.Kleine.Any(z => z.Berg == m.Ziel)) && !k.Plaene.Any(p => p.Ziel == m.Ziel)) PlaneNeu(m.An); });
         // Ist die letzte geplante Tour vorbei oder geplatzt, wird neu geplant (P217)
         Auf<FahrtVorbei>(m => { _fahrten.Remove(m.Fahrt.Nr); foreach (int w in m.Fahrt.Leute) Fertig(w, m.Fahrt.Nr); });
         Auf<VomBergZurueck>(m => ZiehtWeiter(m.Fahrt, m.Ergebnis));
@@ -35,7 +37,7 @@ public sealed partial class Planungsthema
     {
         if (!_kopf.TryGetValue(wer, out var k) || SelbstDran(wer)) return; k.Naechste = 0; DenktNach(wer, R.NeuNachdenken); if (!Klettert(wer) || K.Ruhm.Stand(wer) == Karrierestand.Rente || K.Bestand.Alter(wer) < 18) return;
         // Verletzt oder krank: auskurieren, danach wird neu geplant
-        if (K.Leute.KrankBis(wer) is { } krank) { DenktNach(wer, Math.Clamp(Tag(krank) - HeuteNr + 1, 1, R.NeuNachdenken)); return; } if (K.Fahrten.Laufende(wer) is not null) return;
+        if (K.Leute.KrankBis(wer) is { } krank) { DenktNach(wer, Math.Clamp(Tag(krank) - HeuteNr + 1, 1, R.NeuNachdenken)); return; } if (K.Fahrten.Laufende(wer) is not null) return; if (K.Beziehungen.Babypause(wer) is { } pause && pause > K.Heute) { DenktNach(wer, Math.Clamp(Tag(pause) - HeuteNr, 1, R.NeuNachdenken)); return; }
         var w = Wesen(wer); var kraft = Kraefte(wer); if (k.Traum is null && !k.Aufgegeben) NeuerTraum(wer, k); SucheLinien(wer, k, w, kraft); PlaneGrosses(wer, k, w); PlaneTouren(wer, k, w, kraft); PlaneWochenenden(wer, k);
     }
 
@@ -65,8 +67,12 @@ public sealed partial class Planungsthema
     /// <summary>Was er bis zum Stichtag aufbringt: Erspartes, was bis dahin dazukommt, und für ein großes Ziel der Kredit, den er sich traut (P220).</summary>
     private int Aufbringen(int wer, Fahrtart art, DateOnly ab, bool traum, long ausser = 0)
     {
-        double monate = Math.Max(0, Tag(ab) - (art == Fahrtart.Expedition ? R.FristExpedition : R.FristTour) - HeuteNr) / 30.4; int mehr = K.Geld.Ueberschuss(wer); double da = K.Geld.Konto(wer) + mehr * monate * (mehr > 0 ? R.SparenMal : 1) - Zurueckgelegt(wer, ausser); if (art == Fahrtart.Expedition || traum) da += K.Geld.TrautSichKredit(wer, traum); return (int)da;
+        double monate = Math.Max(0, Tag(ab) - (art == Fahrtart.Expedition ? R.FristExpedition : R.FristTour) - HeuteNr) / 30.4; int mehr = K.Geld.Ueberschuss(wer); double da = Eigenes(wer, art, traum) + mehr * monate * (mehr > 0 ? R.SparenMal : 1) - Zurueckgelegt(wer, ausser); if ((art == Fahrtart.Expedition || traum) && K.Beziehungen.GeldGrenze(wer, traum) >= (int)Geldstufe.Kredit) da += K.Geld.TrautSichKredit(wer, traum); return (int)da;
     }
+    /// <summary>Bei gemeinsamem Geld redet der Partner mit (P259): Für eine Expedition gibt es dann vielleicht nur die Hälfte vom Ersparten oder gar nichts.</summary>
+    private double Eigenes(int wer, Fahrtart art, bool traum) { double konto = K.Geld.Konto(wer); if (konto <= 0 || art != Fahrtart.Expedition && !traum) return konto; int bis = K.Beziehungen.GeldGrenze(wer, traum); return bis >= (int)Geldstufe.GanzesErspartes ? konto : bis >= (int)Geldstufe.HalbesErspartes ? konto / 2 : 0; }
+    /// <summary>Der Spieler entscheidet selbst, was er nimmt, aber der Partner merkt es (P259).</summary>
+    private void MerktDerPartner(int wer, Fahrt f, int kosten) { if (f.Art != Fahrtart.Expedition || !K.Beziehungen.HatPartner(wer) || kosten <= 0) return; int konto = K.Geld.Konto(wer); K.Beziehungen.NimmtGemeinsamesGeld(wer, kosten <= konto / 2 ? Geldstufe.HalbesErspartes : kosten <= konto ? Geldstufe.GanzesErspartes : Geldstufe.Kredit, Lebenstraum(wer)?.Berg == f.Ziel); }
 
     /// <summary>
     /// Reicht das Geld? Gefragt wird vorher, für alles zusammen, was er schon vorhat. Auf Stiftung und Verlag baut nur, wer das meiste selbst hat und dessen Antrag noch rechtzeitig dran ist.
@@ -257,13 +263,13 @@ public sealed partial class Planungsthema
     /// </summary>
     private void VorDerFrist(int nr)
     {
-        if (K.Fahrten.Finde(nr) is not { Stand: Fahrtstand.Geplant } f || K.Leute.Startexpedition(nr) is not null) return; int tage = Tag(f.BergBis) - Tag(f.BergAb) + 1; bool Reicht(int w) => ImKader(w) || w == K.Spieler && SelbstDran(w) || Rechnet(w, f, tage);
+        if (K.Fahrten.Finde(nr) is not { Stand: Fahrtstand.Geplant } f || K.Leute.Startexpedition(nr) is not null) return; int tage = Tag(f.BergBis) - Tag(f.BergAb) + 1; if (f.Leute.Contains(K.Spieler) && K.SpielerLebt) MerktDerPartner(K.Spieler, f, Braucht(K.Spieler, f.Ziel, f.Art, f.Leute.Count, f.Abreise, tage)); bool Reicht(int w) => ImKader(w) || w == K.Spieler && SelbstDran(w) || Rechnet(w, f, tage);
         foreach (int w in f.Leute.Where(w => w != f.Leiter && !Reicht(w)).ToArray()) { if (f.Stand != Fahrtstand.Geplant) return; Ersetze(f, w); } if (f.Stand != Fahrtstand.Geplant) return; if (!Reicht(f.Leiter) && !SelbstDran(f.Leiter)) { if (!Verschiebe(f)) K.Fahrten.SageAb(f, Platzgrund.KeinGeld); return; }
     }
     /// <summary>Hat er jetzt, was er am Stichtag zahlen muss?</summary>
     private bool Rechnet(int w, Fahrt f, int tage)
     {
-        bool traum = K.Planung.Lebenstraum(w)?.Berg == f.Ziel; int da = K.Geld.Konto(w) + (f.Art == Fahrtart.Expedition || traum ? K.Geld.TrautSichKredit(w, traum) : 0); int braucht = Braucht(w, f.Ziel, f.Art, f.Leute.Count, f.Abreise, tage) - K.Geld.FehlendeAusruestung(w, f.Ziel, f.Art); return da >= braucht || f.Art == Fahrtart.Expedition && K.Geld.Vertraege(w).Sum(v => v.BeitragRest) + da >= braucht;
+        bool traum = K.Planung.Lebenstraum(w)?.Berg == f.Ziel; int da = (int)Eigenes(w, f.Art, traum) + ((f.Art == Fahrtart.Expedition || traum) && K.Beziehungen.GeldGrenze(w, traum) >= (int)Geldstufe.Kredit ? K.Geld.TrautSichKredit(w, traum) : 0); int braucht = Braucht(w, f.Ziel, f.Art, f.Leute.Count, f.Abreise, tage) - K.Geld.FehlendeAusruestung(w, f.Ziel, f.Art); return da >= braucht || f.Art == Fahrtart.Expedition && K.Geld.Vertraege(w).Sum(v => v.BeitragRest) + da >= braucht;
     }
 
     /// <summary>Ein Jahr später, wenn dann alle können. Geht nur einmal (P247).</summary>
@@ -300,5 +306,5 @@ public sealed partial class Planungsthema
         var b = Bedeutung(wer); if (b == Karriere.Bedeutung.Hobby || ImKader(wer) || !Klettert(wer) || K.Leute.WohntDortSeit(wer).AddYears(R.UmziehenJahre) > K.Heute || K.Ruhm.Stand(wer) != Karrierestand.Aktiv || K.Bestand.Alter(wer) < 18) return null; string daheim = Wer(wer).Heimat; double hier = RundUm(wer, daheim); string? best = null; double wert = Math.Max(20, hier * R.UmziehenMal); bool familie = K.Beziehungen.HatPartner(wer) || K.Beziehungen.Kinder(wer) > 0;
         foreach (string ort in K.Leute.Wohnorte) { if (RundUm(wer, ort) is var x && x <= wert) continue; var u = K.Leute.Umzug(wer, ort, personen: 1 + (K.Beziehungen.HatPartner(wer) ? 1 : 0) + K.Beziehungen.Kinder(wer)); if (!u.Geht || u.Ausland && familie || b == Karriere.Bedeutung.SehrWichtig && !u.StelleBleibt || familie && !u.StelleBleibt) continue; var h = K.Geld.Haushalt(wer); if (K.Geld.Konto(wer) - Zurueckgelegt(wer) < u.Zusammen + (u.MonateOhneLohn + R.UmziehenGeldMonate / 2) * (h.Wohnkosten + h.Leben + h.Raten)) continue; (best, wert) = (ort, x); } return best;
     }
-    private void WoLeben(int wer) { if (WillUmziehen(wer) is { } ort) K.Leute.PlaneUmzug(wer, ort); }
+    private void WoLeben(int wer) { if (WillUmziehen(wer) is { } ort && K.Beziehungen.ZiehtMit(wer, ort)) K.Leute.PlaneUmzug(wer, ort); }
 }

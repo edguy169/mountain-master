@@ -29,7 +29,7 @@ public sealed partial class Planungsthema : Thema, IPlanung
 
     protected override void Verbinde()
     {
-        Faellig("planung/planen", v => Nachdenken(v.Wer)); Faellig("planung/los", v => Losgehen(v.Wer, v.Zahl)); Faellig("planung/frist", v => VorDerFrist((int)v.Zahl)); Faellig("planung/glaube", GlaubeFaellig);
+        Faellig("planung/planen", v => Nachdenken(v.Wer)); Faellig("planung/los", v => Losgehen(v.Wer, v.Zahl)); Faellig("planung/frist", v => VorDerFrist((int)v.Zahl));
         Faellig("planung/dazu", v => { if (v.Angabe == "ja" && K.Fahrten.Finde((int)v.Zahl) is { Stand: Fahrtstand.Geplant } f) { K.Fahrten.Dazu(f, v.Wer); Teilnehmer(f); } });
         VerbindeZiele(); VerbindeSaison(); VerbindeRoute(); VerbindeMitkommen(); VerbindeSpieler();
         Auf<Gestorben>(m => Vergiss(m.Wer));
@@ -39,8 +39,6 @@ public sealed partial class Planungsthema : Thema, IPlanung
     {
         if (!_kopf.Remove(wer, out var k)) return; if (_landsleute.TryGetValue(Wer(wer).Land, out var land)) land.Remove(wer); foreach (var l in _alsErster.Values) l.Remove(wer); foreach (var l in _gemerkt.Values) l.Remove(wer); Suche(wer, k, ""); foreach (var p in k.Plaene) K.Vormerkliste.Streiche(p.Vormerkung); K.Vormerkliste.Streiche(k.Naechste);
     }
-
-    protected override void NeueWelt() { _ohneBis = OhneFlasche1963(); _alpinBis = R.HoechsterAlpin1963; }
 
     protected override void Kommt(Mensch p)
     {
@@ -64,14 +62,14 @@ public sealed partial class Planungsthema : Thema, IPlanung
     {
         var namen = new List<string> { "" }; var nr = new Dictionary<string, int>(StringComparer.Ordinal) { [""] = 0 }; int N(string s) { if (!nr.TryGetValue(s, out int i)) { nr[s] = i = namen.Count; namen.Add(s); } return i; }
         teil["leute"] = new JsonArray(_kopf.Select(x => (JsonNode?)new JsonArray(x.Key, x.Value.Schreibe(N))).ToArray()); teil["fahrten"] = new JsonArray(_fahrten.Select(x => (JsonNode?)new JsonArray(x.Key, x.Value.Plan, (int)x.Value.Art, x.Value.Verschoben)).ToArray());
-        teil["namen"] = new JsonArray(namen.Select(s => (JsonNode?)s).ToArray()); teil["plan"] = _planNr; teil["glaube"] = new JsonArray(_ohneBis, _alpinBis, _winterGeschafft);
+        teil["namen"] = new JsonArray(namen.Select(s => (JsonNode?)s).ToArray()); teil["plan"] = _planNr;
     }
 
     protected override void Lies(JsonObject teil)
     {
         _kopf.Clear(); _fahrten.Clear(); _alsErster.Clear(); _gemerkt.Clear(); _landsleute.Clear(); _sucht.Clear(); var namen = teil["namen"]!.AsArray().Select(n => n!.GetValue<string>()).ToArray(); _planNr = teil["plan"]!.GetValue<long>();
         foreach (var x in teil["leute"]!.AsArray()) { int wer = x![0]!.GetValue<int>(); var k = _kopf[wer] = Denkstand.Lies(x[1]!.AsArray(), namen); Landsmann(wer); if (k.Sucht.Length > 0) Trage(_sucht, k.Sucht, wer); TrageAlsErster(wer, k); foreach (var m in k.Merkliste) Trage(_gemerkt, m.Route, wer); }
-        foreach (var x in teil["fahrten"]!.AsArray()) _fahrten[x![0]!.GetValue<int>()] = new Fahrtnotiz(x[1]!.GetValue<long>(), (Vorhabenart)x[2]!.GetValue<int>(), x[3]!.GetValue<int>()); var g = teil["glaube"]!; (_ohneBis, _alpinBis, _winterGeschafft) = (g[0]!.GetValue<double>(), g[1]!.GetValue<double>(), g[2]!.GetValue<bool>());
+        foreach (var x in teil["fahrten"]!.AsArray()) _fahrten[x![0]!.GetValue<int>()] = new Fahrtnotiz(x[1]!.GetValue<long>(), (Vorhabenart)x[2]!.GetValue<int>(), x[3]!.GetValue<int>());
     }
     private static void Trage(Dictionary<string, SortedSet<int>> l, string was, int wer) { if (!l.TryGetValue(was, out var s)) l[was] = s = new(); s.Add(wer); }
 

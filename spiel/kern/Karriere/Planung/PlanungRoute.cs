@@ -91,15 +91,15 @@ public sealed partial class Planungsthema
 
     // ---- Was er über eine Linie weiß (P221 bis P224) ------------------------------------------------------------------------------------------------
 
-    /// <summary>Von welcher Seite man eine Linie sieht. ANNAHME: Steht es nicht im Namen der Route, gehört sie fest zu einer der vier Seiten.</summary>
-    private string Seite(string route) => route.Contains("NORTH", StringComparison.Ordinal) ? "nord" : route.Contains("SOUTH", StringComparison.Ordinal) ? "sued" : route.Contains("EAST", StringComparison.Ordinal) ? "ost" : route.Contains("WEST", StringComparison.Ordinal) ? "west" : new[] { "nord", "ost", "sued", "west" }[(int)(Fest("seite/" + route) * 4)];
+    /// <summary>Von welcher Seite man eine Linie sieht. Das weiß die Karte. ANNAHME: Weiß sie es nicht, sagt es der Name der Route, sonst gehört sie fest zu einer der vier Seiten.</summary>
+    private string Seite(string ziel, string route) => K.Fern.SeiteVon(ziel, route) is { Length: > 0 } s ? s : route.Contains("NORTH", StringComparison.Ordinal) ? "nord" : route.Contains("SOUTH", StringComparison.Ordinal) ? "sued" : route.Contains("EAST", StringComparison.Ordinal) ? "ost" : route.Contains("WEST", StringComparison.Ordinal) ? "west" : new[] { "nord", "ost", "sued", "west" }[(int)(Fest("seite/" + route) * 4)];
 
     /// <summary>
     /// Der Teil der Linie, den er nicht kennt, 0 bis 1 (P222). Bilder und Freunde zählen mit, und alles, was er auf eigenen Touren in der Gegend gesehen hat. Fragt nur, kauft nichts.
     /// </summary>
     private double Unbekannt(int wer, UInt128 w, Bergblick b, Fernroute r)
     {
-        if (r.Bekannt) return 0; string seite = Seite(r.Id); double offen = K.Geld.HatBild(wer, b.Id, seite) ? R.BildVerdeckt : 1; if (K.Geld.HatBuch(wer, b.Id)) offen *= .9; int gefragt = 0;
+        if (r.Bekannt) return 0; string seite = Seite(b.Id, r.Id); double offen = K.Geld.HatBild(wer, b.Id, seite) ? R.BildVerdeckt : 1; if (K.Geld.HatBuch(wer, b.Id)) offen *= .9; int gefragt = 0;
         foreach (int f in K.Beziehungen.Bekannte(wer).OrderByDescending(x => K.Beziehungen.Sympathie(x, wer)).ThenBy(x => x)) { if (++gefragt > 6 || K.Beziehungen.Sympathie(f, wer) < R.BildSympathie) break; if (_kopf.TryGetValue(f, out var kf) && kf.Oben.Contains(b.Id) && K.Geld.FragtNachBild(wer, f, b.Id, seite) == Bildantwort.Ja) { offen *= R.FreundVerdeckt; break; } }
         // Nur wer in der Gegend war, hat etwas davon gesehen. Alle anderen kennen höchstens Bilder
         return _kopf[wer].Oben.Any(o => R.Finde(o) is { } x && x.Info.Gebiet == b.Info.Gebiet) ? K.Fern.Unbekannt(wer, b.Id, r.Id, offen) : offen;
@@ -114,7 +114,10 @@ public sealed partial class Planungsthema
         var ideen = new List<Routenwahl>(); foreach (var b in berge.DistinctBy(b => b.Id)) foreach (var r in Routen(b.Id)) if (!r.Route.Bekannt && !k.Merkliste.Any(m => m.Route == r.Route.Id) && Bewerte(wer, k, w, kraft, b, r, Zielgewicht.Gross, false, false, 0) is { } x) ideen.Add(x);
         foreach (var x in ideen.OrderByDescending(x => x.Gefallen).ThenBy(x => x.Route, StringComparer.Ordinal).Take(R.Ideen(n)))
         {
-            string seite = Seite(x.Route); if (!K.Geld.HatBild(wer, x.Berg.Id, seite) && K.Geld.GibtBild(x.Berg.Id, seite) && K.Geld.Konto(wer) > 20 * R.BildPreis) K.Geld.BestelleBild(wer, x.Berg.Id, seite); if (Unbekannt(wer, w, x.Berg, x.Blick.Route) <= R.Grau(w)) Merkliste(wer, k, x.Berg.Id, x.Route, false);
+            string seite = Seite(x.Berg.Id, x.Route); if (!K.Geld.HatBild(wer, x.Berg.Id, seite) && K.Geld.GibtBild(x.Berg.Id, seite) && K.Geld.Konto(wer) > 20 * R.BildPreis) K.Geld.BestelleBild(wer, x.Berg.Id, seite); if (Unbekannt(wer, w, x.Berg, x.Blick.Route) > R.Grau(w)) continue;
+            // Wer schon einmal dort war, kann ihn warnen. Wer fragt, verrät aber, was er vorhat (P238)
+            if (K.Beziehungen.Bekannte(wer).Where(f => _kopf.TryGetValue(f, out var kf) && kf.Oben.Contains(x.Berg.Id)).OrderByDescending(f => K.Beziehungen.Sympathie(f, wer)).ThenBy(f => f).FirstOrDefault() is > 0 and var kenner && K.Beziehungen.FragtNachBerg(wer, kenner, x.Berg.Id, x.Route) is { Lebensgefaehrlich: true } && !Mutig(w)) continue;
+            Merkliste(wer, k, x.Berg.Id, x.Route, false);
         }
     }
 
