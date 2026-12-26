@@ -151,13 +151,13 @@ public sealed partial class Planungsthema
     /// </summary>
     private IEnumerable<Routenwahl> Projekte(int wer, Denkstand k, UInt128 w)
     {
-        var kraft = Kraefte(wer); var z = k.Traum is { } t ? R.Ziel(t.Nr) : null; int traut = R.TrautSich(w), luecke = z is null || z.FesteSchritte > 0 || z.Stufe == 0 ? 0 : SchritteZu(wer, k, z) - traut; var l = new List<Routenwahl>(); bool kader = ImKader(wer); var sinn = Sieht(wer, k, w, kraft); var freunde = WillFreund(wer);
+        var kraft = Kraefte(wer); var z = k.Traum is { } t ? R.Ziel(t.Nr) : null; int traut = R.TrautSich(w), luecke = z is null || z.FesteSchritte > 0 || z.Stufe == 0 ? 0 : SchritteZu(wer, k, z) - traut; var l = new List<Routenwahl>(); bool kader = ImKader(wer); var sinn = Sieht(wer, k, w, kraft); var freunde = WillFreund(wer); var weg = luecke > 0 ? Traumart(k) : 0;
         foreach (var b in MitBlatt)
         {
             if (b.Wert < 10 && !b.Expedition && K.Ruhm.SchonGeschafft(b.Id) || kader && !Darf(wer, b, K.Heute)) continue;
             foreach (var r in Machbar(k, b.Id))
             {
-                if (Luft(kraft, b, r.Route) < R.ProjektLuftAb || WieGross(k, b, r, false, false).Item2 != Zielgroesse.Gross) continue; if (Bewerte(sinn, b, r, Zielgewicht.Gross, false, false, R.ProjektLuftAb) is not { } x) continue; double teil = 1;
+                if (Luft(kraft, b, r.Route) < R.ProjektLuftAb || WieGross(k, b, r, false, false, null, sinn.Arten | weg).Item2 != Zielgroesse.Gross) continue; bool alsWeg = weg != 0 && PasstZuIhm(k, sinn.Arten, b, r) < 1 && R.PasstZu(sinn.Arten | weg, b.Hoehe, r.Bigwall, r.Route.Eis > 0) >= 1; if (Bewerte(sinn, b, r, Zielgewicht.Gross, false, false, R.ProjektLuftAb, 0, alsWeg) is not { } x) continue; double teil = 1;
                 if (luecke > 0) { var danach = new Denkstand { Stufe = Math.Max(k.Stufe, r.Stufe), Hoch = Math.Max(k.Hoch, (int)b.Hoehe), Kennt = k.Kennt | (b.Expedition ? Erstmal.Himalaya : 0) | (b.Patagonien ? Erstmal.Patagonien : 0) | (r.Bigwall ? Erstmal.Bigwall : 0) }; int zu = SchritteZu(wer, k, z!) - SchritteZu(wer, danach, z!); if (zu <= 0) continue; teil = Math.Min(1, zu / (double)luecke); }
                 if (k.Kleine.Any(v => v.Berg == b.Id || v.Berg.Length == 0 && R.Ziel(v.Nr).Suche is { AmBerg: true, Berge.Length: > 0 } s && s.Berge.Contains(b.Id))) teil *= R.MalVorliebe; if (freunde.Contains(b.Id)) teil *= R.MalFreund; l.Add(x with { Gefallen = x.Gefallen * teil });
             }
@@ -294,15 +294,15 @@ public sealed partial class Planungsthema
 
     // ---- Wo und wovon man lebt (P268) -----------------------------------------------------------------------------------------------------------------
 
-    private Dictionary<string, double[]>? _orte;
+    private Dictionary<(string, Kletterart), double[]>? _orte;
     /// <summary>
-    /// Wie viel es rund um jeden Wohnort zu klettern gibt, getrennt nach Fels, Eis und Allgemeinem. Einmal gerechnet, die Berge laufen nicht weg.
+    /// Wie viel es rund um jeden Wohnort zu klettern gibt, getrennt nach Fels, Eis und Allgemeinem. Es zählt nur, was zu seiner Art passt (P350). Einmal gerechnet, die Berge laufen nicht weg.
     /// </summary>
-    private double[] RundUm(string ort)
+    private double[] RundUm(string ort, Kletterart er)
     {
-        _orte ??= new(StringComparer.Ordinal); if (_orte.TryGetValue(ort, out var l)) return l; l = new double[3]; if (Z.Reisen.Heimat(ort) is { } p) foreach (var b in MitBlatt) if (Math.Abs(b.Info.Breite - p.Breite) < 2.5 && Z.Reisen.Fahrweg(Reiseregeln.Luftlinie(p.Breite, p.Laenge, b.Info.Breite, b.Info.Laenge)) <= Z.Reisen.HausbergeKm) { double wert = Math.Sqrt(b.Wert); foreach (var r in Routen(b.Id)) if (r.Route.Bekannt) { l[0] += r.Route.Fels >= 5 ? wert : 0; l[1] += r.Route.Eis >= 3 ? wert : 0; l[2] += wert; } } return _orte[ort] = l;
+        _orte ??= new(); if (_orte.TryGetValue((ort, er), out var l)) return l; l = new double[3]; if (Z.Reisen.Heimat(ort) is { } p) foreach (var b in MitBlatt) if (Math.Abs(b.Info.Breite - p.Breite) < 2.5 && Z.Reisen.Fahrweg(Reiseregeln.Luftlinie(p.Breite, p.Laenge, b.Info.Breite, b.Info.Laenge)) <= Z.Reisen.HausbergeKm) { double wert = Math.Sqrt(b.Wert); foreach (var r in Routen(b.Id)) if (r.Route.Bekannt) { double gilt = wert * R.PasstZu(er, b.Hoehe, r.Bigwall, r.Route.Eis > 0); l[0] += r.Route.Fels >= 5 ? gilt : 0; l[1] += r.Route.Eis >= 3 ? gilt : 0; l[2] += gilt; } } return _orte[(ort, er)] = l;
     }
-    private double RundUm(int wer, string ort) { var k = Wer(wer); var l = RundUm(ort); return k.Schwerpunkt switch { Schwerpunkt.FelsBigWall => l[0] * 2, Schwerpunkt.EisMixed => l[1] * 2, _ => l[2] }; }
+    private double RundUm(int wer, string ort) { var k = Wer(wer); var l = RundUm(ort, Arten(wer, _kopf[wer])); return k.Schwerpunkt switch { Schwerpunkt.FelsBigWall => l[0] * 2, Schwerpunkt.EisMixed => l[1] * 2, _ => l[2] }; }
 
     /// <summary>
     /// Wer fürs Klettern lebt, zieht dorthin, wo rund um den Ort am meisten zu holen ist. Wem es sehr wichtig ist, der zieht näher an die Berge, wenn er dieselbe Stelle behält. Wegen eines Hobbys zieht niemand um. Höchstens alle drei Jahre.

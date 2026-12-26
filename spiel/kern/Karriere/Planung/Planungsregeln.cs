@@ -75,7 +75,7 @@ public sealed partial class Planungsregeln
         var f = g.GetProperty("fragt_sich_nach_so_vielen_gescheiterten_reisen"); (_scheitertNormal, _scheitertSchnell) = (I(f, "normal"), I(f, "ungeduldig oder leicht entmutigt"));
         var wo = D.GetProperty("ziele"); Ziele = z.GetProperty("ziele").EnumerateArray().Select(x => LiesZiel(x, wo.GetProperty(x.GetProperty("nr").GetInt32().ToString(CultureInfo.InvariantCulture)))).ToArray(); _ziel = Ziele.ToDictionary(x => x.Nr);
         foreach (var x in Ziele) foreach (string b in x.Suche.Berge) if (!_berg.ContainsKey(b)) throw new InvalidDataException("planung.json: diesen Berg gibt es nicht: " + b);
-        LiesSaison(d); LiesRoute(d); LiesMitkommen(d);
+        LiesSaison(d); LiesRoute(d); LiesMitkommen(d); LiesArt();
     }
 
     internal static double Z(JsonElement e, string n) => e.GetProperty(n).GetDouble();

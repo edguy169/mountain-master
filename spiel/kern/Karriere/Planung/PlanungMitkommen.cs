@@ -22,7 +22,7 @@ public sealed partial class Planungsthema
         // 2. Will er es, und traut er sich? Hier zählt, was ihm der Berg bedeutet, was er mag und wer fragt
         var r = Route(ziel, route) ?? LeichtesteRoute(ziel); if (r is { Bigwall: true } && R.Hat(w, "nie bigwall")) return Nein(Neingrund.MachtErNie); var kraft = Kraefte(wer); double luft = r is null ? 1 : Luft(kraft, b, r.Route); if (luft <= -R.ZuSchwerAb) return Nein(Neingrund.ZuSchwer); var gewicht = Gewicht(wer, ziel, route);
         // Als zweiter Mann reicht es, höchstens zwei Punkte schlechter zu sein als die schwerste Stelle, der andere steigt ja vor
-        double gefahr = R.Gefahr(Math.Max(luft, -1), b.Hoehe, kraft.Hoehe, r is { Route.Bekannt: false }, r?.Route.Gefahr ?? 0, winter, false, false); bool fuerTraum = k.Traum is { } t && b.Expedition && R.Ziel(t.Nr).Hoehe >= 7000 && k.Hoch < b.Hoehe, mag = Planungsregeln.Zahl(Mag(b, r) & w) > 0;
+        double gefahr = R.Gefahr(Math.Max(luft, -1), b.Hoehe, kraft.Hoehe, r is { Route.Bekannt: false }, r?.Route.Gefahr ?? 0, winter, false, false); bool fuerTraum = k.Traum is { } t && b.Expedition && R.Ziel(t.Nr).Hoehe >= 7000 && k.Hoch < b.Hoehe, mag = PasstZuIhm(wer, k, b, r) > 0 && Planungsregeln.Zahl(Mag(b, r) & w) > 0;      // eine fremde Art zählt als etwas, das er nicht mag (P350)
         var (nein, grund, dafuer) = R.Antwort(z => Grenze(wer, w, z, r is { Route.Bekannt: false }), mag, gefahr, 100, K.Beziehungen.Sympathie(wer, fragt), gewicht, luft, art == Fahrtart.Expedition, fuerTraum); if (nein != Neingrund.Keiner) return Nein(nein);
         // 3. Zeit, Familie und Geld
         if (K.Beziehungen.Babypause(wer) is { } pause && pause > von) return Nein(Neingrund.Familie);
@@ -117,7 +117,7 @@ public sealed partial class Planungsthema
 
     public int? VerlangtAlsPro(int wer, string ziel, string route, DateOnly von, DateOnly bis)
     {
-        if (!_kopf.TryGetValue(wer, out var k)) return null; var b = R.Berg(ziel); var w = Wesen(wer); var kraft = Kraefte(wer); var r = Route(ziel, route) ?? LeichtesteRoute(ziel); double luft = r is null ? 1 : Luft(kraft, b, r.Route), gefahr = R.Gefahr(Math.Max(luft, -1), b.Hoehe, kraft.Hoehe, r is { Route.Bekannt: false }, r?.Route.Gefahr ?? 0, false, false, false); var g = Gewicht(wer, ziel, route); bool mag = Planungsregeln.Zahl(Mag(b, r) & w) > 0; int lust = g == Zielgewicht.Traum ? 3 : g == Zielgewicht.Gross ? 2 : mag ? 1 : 0;
+        if (!_kopf.TryGetValue(wer, out var k)) return null; var b = R.Berg(ziel); var w = Wesen(wer); var kraft = Kraefte(wer); var r = Route(ziel, route) ?? LeichtesteRoute(ziel); double luft = r is null ? 1 : Luft(kraft, b, r.Route), gefahr = R.Gefahr(Math.Max(luft, -1), b.Hoehe, kraft.Hoehe, r is { Route.Bekannt: false }, r?.Route.Gefahr ?? 0, false, false, false); var g = Gewicht(wer, ziel, route); bool mag = PasstZuIhm(wer, k, b, r) > 0 && Planungsregeln.Zahl(Mag(b, r) & w) > 0; int lust = g == Zielgewicht.Traum ? 3 : g == Zielgewicht.Gross ? 2 : mag ? 1 : 0;
         // Gefahr verkauft nur, wer Schulden hat oder für ein eigenes großes Ziel spart
         bool braucht = K.Geld.Konto(wer) < 0 || K.Geld.Haushalt(wer).Kreditrest > 0 || k.Plaene.Any(p => p.Gewicht >= Zielgewicht.Gross) || k.Traum is not null && Braucht(wer, ziel, Art(b), 6, von, 30) > K.Geld.Konto(wer); return R.Forderung(Math.Max(K.Geld.Lohn(wer), 1), Math.Max(.25, (Tag(bis) - Tag(von)) / 30.4), lust, gefahr, w, braucht, K.Beziehungen.HatPartner(wer) || K.Beziehungen.Kinder(wer) > 0);
     }

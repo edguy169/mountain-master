@@ -69,7 +69,7 @@ public sealed partial class Planungsthema
         var t = new Tat(b, route, blick, oben, e.NeueRoute, f.Leute, f.Leiter == wer, winter, !e.Flaschen, e.Oben.Count, Tag(e.Gipfeltag ?? K.Heute), f.Nr);
         if (k.Traum is { } traum) { if (Zaehlt(wer, R.Ziel(traum.Nr).Suche, traum, t) is { } was) Geschafft(wer, k, traum, was, t.Tag, true); else if (!oben && WillDorthin(traum, f, k)) Gescheitert(wer, k, traum, w); }
         foreach (var z in k.Kleine.ToArray()) if (Zaehlt(wer, R.Ziel(z.Nr).Suche, z, t) is { } was) Geschafft(wer, k, z, was, t.Tag, false);
-        if (!oben && !b.Abenteuer && blick is not null) Merkliste(wer, k, f.Ziel, route, true); if (oben) k.Merkliste.RemoveAll(m => m.Route == route && Streiche(_gemerkt, route, wer));
+        if (!oben && !b.Abenteuer && blick is not null && (SelbstDran(wer) || PasstZuIhm(wer, k, b, blick) > 0)) Merkliste(wer, k, f.Ziel, route, true); if (oben) k.Merkliste.RemoveAll(m => m.Route == route && Streiche(_gemerkt, route, wer));
     }
     private static bool Streiche(Dictionary<string, SortedSet<int>> l, string was, int wer) { if (l.TryGetValue(was, out var s) && s.Remove(wer) && s.Count == 0) l.Remove(was); return true; }
     private bool WillDorthin(Vorsatzstand t, Fahrt f, Denkstand k) => t.Berg == f.Ziel || k.Plaene.Any(p => p.Fahrt == f.Nr && p.Art == Vorhabenart.Traum) || _fahrten.TryGetValue(f.Nr, out var n) && n.Art == Vorhabenart.Traum && Kandidaten(R.Ziel(t.Nr)).Any(b => b.Id == f.Ziel);
@@ -197,9 +197,9 @@ public sealed partial class Planungsthema
     public IReadOnlyList<Vorsatz> Traumvorschlaege(int wer) => _kopf.GetValueOrDefault(wer) is not { } k ? Array.Empty<Vorsatz>() : Traeume(wer, k, Wesen(wer)).Select(x => new Vorsatz(x.Ziel.Nr, FesterBerg(wer, x.Ziel, 0))).ToArray();
 
     /// <summary>Der Berg dazu, wenn es genau um einen geht. Bei offenen Zielen bleibt es offen, welcher es wird.</summary>
-    private string FesterBerg(int wer, Zielangabe z, double wurf)
+    private string FesterBerg(int wer, Zielangabe z, double wurf, IEnumerable<Bergblick>? auswahl = null)
     {
-        var s = z.Suche; if (s.Berge.Length == 1) return s.Berge[0]; if (!s.Einer && !s.Hoechster || (s.Wie & Zielart.Erste) != 0) return ""; var l = Erreichbar(wer, z).ToList(); if (l.Count == 0) return ""; if (s.Hoechster) return (s.StufeAb > 0 ? l.MaxBy(b => Routen(b.Id).Where(r => r.Route.Bekannt).Select(r => r.Stufe).DefaultIfEmpty(0).Max()) : l.MaxBy(b => (b.Wert >= 50 ? 1e5 : 0) * (z.Nr == 7 ? 1 : 0) + b.Hoehe))!.Id; return l[(int)(wurf * Math.Min(5, l.Count))].Id;
+        var s = z.Suche; if (s.Berge.Length == 1) return s.Berge[0]; if (!s.Einer && !s.Hoechster || (s.Wie & Zielart.Erste) != 0) return ""; var l = (auswahl ?? Erreichbar(wer, z)).ToList(); if (l.Count == 0) return ""; if (s.Hoechster) return (s.StufeAb > 0 ? l.MaxBy(b => Routen(b.Id).Where(r => r.Route.Bekannt).Select(r => r.Stufe).DefaultIfEmpty(0).Max()) : l.MaxBy(b => (b.Wert >= 50 ? 1e5 : 0) * (z.Nr == 7 ? 1 : 0) + b.Hoehe))!.Id; return l[(int)(wurf * Math.Min(5, l.Count))].Id;
     }
 
     private void TraumAmAnfang(Mensch p, Denkstand k, UInt128 w)
@@ -237,10 +237,11 @@ public sealed partial class Planungsthema
     /// <summary>Kleinere Ziele neben dem Traum (P216). ANNAHME: zwei auf einmal, ausgesucht wie der Traum.</summary>
     private void KleineZiele(int wer, Denkstand k, UInt128 w)
     {
+        var er = Arten(wer, k); IEnumerable<Bergblick> Fuer(Zielangabe z) => Erreichbar(wer, z).Where(b => BergFuerIhn(er, b, z.Suche));
         while (k.Kleine.Count < 2)
         {
-            var l = R.Ziele.Where(z => z.Traum == 0 && (z.Mag & w) != 0 && k.Kleine.All(x => x.Nr != z.Nr) && Nur(wer, z.Suche)).Select(z => (Ziel: z, Gewicht: R.Gewicht(z, w))).OrderByDescending(x => x.Gewicht).ThenBy(x => x.Ziel.Nr).Take(R.Beste + 3).Where(x => !x.Ziel.Suche.AmBerg || Erreichbar(wer, x.Ziel).Any()).ToList(); if (l.Count == 0) return;
-            double wurf = Wuerfel.Random() * l.Sum(x => x.Gewicht); var wahl = l[^1].Ziel; foreach (var x in l) if ((wurf -= x.Gewicht) < 0) { wahl = x.Ziel; break; } var v = Fasse(wer, k, wahl, wahl.Suche.Hoechster ? FesterBerg(wer, wahl, 0) : ""); k.Kleine.Add(v); if (K.Heute != Karriereangaben.Beginn) Melde(new ZielGesetzt(wer, v.Vorsatz));
+            var l = R.Ziele.Where(z => z.Traum == 0 && (z.Mag & w) != 0 && k.Kleine.All(x => x.Nr != z.Nr) && Nur(wer, z.Suche)).Select(z => (Ziel: z, Gewicht: R.Gewicht(z, w))).OrderByDescending(x => x.Gewicht).ThenBy(x => x.Ziel.Nr).Where(x => !x.Ziel.Suche.AmBerg || Fuer(x.Ziel).Any()).Take(R.Beste + 3).ToList(); if (l.Count == 0) return;
+            double wurf = Wuerfel.Random() * l.Sum(x => x.Gewicht); var wahl = l[^1].Ziel; foreach (var x in l) if ((wurf -= x.Gewicht) < 0) { wahl = x.Ziel; break; } var v = Fasse(wer, k, wahl, wahl.Suche.Hoechster ? FesterBerg(wer, wahl, 0, Fuer(wahl)) : ""); k.Kleine.Add(v); if (K.Heute != Karriereangaben.Beginn) Melde(new ZielGesetzt(wer, v.Vorsatz));
         }
     }
 
@@ -308,11 +309,12 @@ public sealed partial class Planungsthema
 
     // ---- Wie groß etwas für ihn ist (P183, P216) -----------------------------------------------------------------------------------------------------
 
-    public (int Schritte, Zielgroesse Groesse) WieGross(int wer, string ziel, string route = "") => _kopf.GetValueOrDefault(wer) is not { } k ? (0, Zielgroesse.Normal) : WieGross(k, R.Berg(ziel), Route(ziel, route) ?? LeichtesteRoute(ziel), false, false);
-    private (int, Zielgroesse) WieGross(Denkstand k, Bergblick b, Routenblick? r, bool winter, bool allein, bool? frei = null)
+    public (int Schritte, Zielgroesse Groesse) WieGross(int wer, string ziel, string route = "") => _kopf.GetValueOrDefault(wer) is not { } k ? (0, Zielgroesse.Normal) : WieGross(k, R.Berg(ziel), Route(ziel, route) ?? LeichtesteRoute(ziel), false, false, null, Arten(wer, k));
+    private (int, Zielgroesse) WieGross(Denkstand k, Bergblick b, Routenblick? r, bool winter, bool allein, bool? frei = null, Kletterart er = Kletterart.Hoehe)
     {
         var neu = Erstmal.Nichts; if (b.Expedition) neu |= Erstmal.Himalaya; if (b.Patagonien) neu |= Erstmal.Patagonien; if (r is { Bigwall: true }) neu |= Erstmal.Bigwall; if (winter) neu |= Erstmal.Winter; if (allein) neu |= Erstmal.Allein; int stufe = (r?.Stufe ?? 3) + (winter ? 1 : 0);
-        int n = R.Schritte(k.Stufe, k.Hoch, stufe, b.Hoehe, Planungsregeln.Zahl((UInt128)(ushort)(neu & ~k.Kennt)), (frei ?? !K.Ruhm.SchonGeschafft(b.Id)) || r is { Route.Bekannt: false }, false); return (n, R.Groesse(n, k.Stufe, k.Hoch, stufe, b.Hoehe));
+        // Höhe allein ist kein Schritt nach oben, wenn sie nicht zu ihm passt (P350)
+        double hoehe = (er & Kletterart.Hoehe) == 0 && k.Traum?.Berg != b.Id ? Math.Min(b.Hoehe, R.HoheAb) : b.Hoehe; int n = R.Schritte(k.Stufe, k.Hoch, stufe, hoehe, Planungsregeln.Zahl((UInt128)(ushort)(neu & ~k.Kennt)), (frei ?? !K.Ruhm.SchonGeschafft(b.Id)) || r is { Route.Bekannt: false }, false); return (n, R.Groesse(n, k.Stufe, k.Hoch, stufe, b.Hoehe));
     }
 
     public (Zielgewicht Gipfel, Zielgewicht Route) WieWichtig(int wer, string ziel, string route = "")
@@ -321,7 +323,7 @@ public sealed partial class Planungsthema
         // Ein Ziel ist ein Gipfel oder eine Wand. Wer die Eiger-Nordwand will, dem ist der Gipfel nebensächlich (P183)
         void Von(Vorsatzstand v, Zielgewicht z) { var s = R.Ziel(v.Nr).Suche; if (!(v.Berg == ziel || v.Berg.Length == 0 && s.AmBerg && (s.Berge.Contains(ziel) || k.Plaene.Any(p => p.Ziel == ziel && p.Art == Vorhabenart.Traum)))) return; bool wand = s.Wand.Length > 0 || (s.Wie & (Zielart.Neu | Zielart.Frei)) != 0 || v.EigeneArt == 1; if (wand) { if (z > rt) rt = z; } else if (z > g) g = z; }
         if (k.Traum is { } t) Von(t, Zielgewicht.Traum); foreach (var x in k.Kleine) Von(x, Zielgewicht.Gross); if (k.Merkliste.Any(m => m.Route == route && route.Length > 0) && rt < Zielgewicht.Gross) rt = Zielgewicht.Gross;
-        var groesse = WieGross(k, R.Berg(ziel), Route(ziel, route) ?? LeichtesteRoute(ziel), false, false).Item2; var von = groesse switch { Zielgroesse.Locker => Zielgewicht.Training, Zielgroesse.Normal => Zielgewicht.Normal, _ => Zielgewicht.Gross }; return (g > von ? g : von, rt);
+        var er = Arten(wer, k); var hier = Route(ziel, route) ?? LeichtesteRoute(ziel); var groesse = WieGross(k, R.Berg(ziel), hier, false, false, null, er).Item2; var von = groesse switch { Zielgroesse.Locker => Zielgewicht.Training, Zielgroesse.Normal => Zielgewicht.Normal, _ => Zielgewicht.Gross }; if (von == Zielgewicht.Gross && wer != K.Spieler && PasstZuIhm(k, er, R.Berg(ziel), hier) <= 0) von = Zielgewicht.Normal; return (g > von ? g : von, rt);
     }
     private Zielgewicht Gewicht(int wer, string ziel, string route) { var (a, b) = WieWichtig(wer, ziel, route); return a > b ? a : b; }
 

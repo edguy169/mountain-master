@@ -59,16 +59,19 @@ public sealed partial class Planungsthema
     /// <summary>
     /// Gefällt ihm diese Route, und geht sie überhaupt (P219)? Alles, was passt, wird malgenommen, gewürfelt wird nicht. Nichts, wenn sie wegfällt.
     /// </summary>
-    private Routenwahl? Bewerte(Blick s, Bergblick b, Routenblick r, Zielgewicht gewicht, bool winter, bool allein, double luftAb, double unbekannt = 0)
+    /// <param name="alsWeg">Es bringt ihn seinem Lebenstraum näher, dann ist es nicht fremd (P350).</param>
+    private Routenwahl? Bewerte(Blick s, Bergblick b, Routenblick r, Zielgewicht gewicht, bool winter, bool allein, double luftAb, double unbekannt = 0, bool alsWeg = false)
     {
         double luft = Luft(s.Kraft, b, r.Route); if (luft < luftAb || r.Bigwall && s.NieBigwall || winter && s.NieWinter || allein && s.NieAllein) return null; bool neu = !r.Route.Bekannt;
-        double gefahr = R.Gefahr(luft, b.Hoehe, s.Kraft.Hoehe, neu, r.Route.Gefahr, winter, allein, false); ref double grenze = ref s.Grenzen[(int)gewicht * 2 + (neu ? 1 : 0)]; if (double.IsNaN(grenze)) grenze = Grenze(s.Wer, s.W, gewicht, neu); if (gefahr > grenze) return null; bool frei = !K.Ruhm.SchonGeschafft(b.Id); var (n, g) = WieGross(s.K, b, r, winter, allein, frei);
-        double x = R.Passt(luft) * Math.Pow(R.MalVorliebe, Planungsregeln.Zahl((frei ? r.Mag | s.MagErstes : r.Mag) & s.W) + (winter && s.MagWinter ? 1 : 0) + (allein && s.MagAllein ? 1 : 0)) * Math.Pow(R.MalEigenschaft, Planungsregeln.Zahl((frei ? r.Reiz | s.ReizErstes : r.Reiz) & s.W)); if (neu || frei) x *= R.MalErstes;
+        double gefahr = R.Gefahr(luft, b.Hoehe, s.Kraft.Hoehe, neu, r.Route.Gefahr, winter, allein, false); ref double grenze = ref s.Grenzen[(int)gewicht * 2 + (neu ? 1 : 0)]; if (double.IsNaN(grenze)) grenze = Grenze(s.Wer, s.W, gewicht, neu); if (gefahr > grenze) return null; bool frei = !K.Ruhm.SchonGeschafft(b.Id); var (n, g) = WieGross(s.K, b, r, winter, allein, frei, alsWeg ? s.Arten | Kletterart.Hoehe : s.Arten);
+        // Etwas Großes in einer fremden Art plant keiner von sich aus. Normale Touren schon, aber was er sonst mag, zählt dort nicht (P350)
+        double passt = alsWeg || gewicht == Zielgewicht.Traum ? 1 : PasstZuIhm(s.K, s.Arten, b, r); if (passt <= 0) { if (!s.Alles && (gewicht >= Zielgewicht.Gross || g >= Zielgroesse.Gross || b.Expedition)) return null; double y = R.Passt(luft) * R.MalFremd; if (K.Leute.Eingeuebt(s.Wer, r.Route.Id).Geklettert) y *= R.SchonGemacht; else if (s.K.Oben.Contains(b.Id)) y *= Math.Sqrt(R.SchonGemacht); return new Routenwahl(b, r, luft, gefahr, y, unbekannt, n, g, winter, allein); }
+        double x = passt * R.Passt(luft) * Math.Pow(R.MalVorliebe, Planungsregeln.Zahl((frei ? r.Mag | s.MagErstes : r.Mag) & s.W) + (winter && s.MagWinter ? 1 : 0) + (allein && s.MagAllein ? 1 : 0)) * Math.Pow(R.MalEigenschaft, Planungsregeln.Zahl((frei ? r.Reiz | s.ReizErstes : r.Reiz) & s.W)); if (neu || frei) x *= R.MalErstes;
         if (neu && s.MagNeu) x *= R.MalIdee; if (K.Leute.Eingeuebt(s.Wer, r.Route.Id).Geklettert) x *= R.SchonGemacht; else if (s.K.Oben.Contains(b.Id)) x *= Math.Sqrt(R.SchonGemacht); return new Routenwahl(b, r, luft, gefahr, x, unbekannt, n, g, winter, allein);
     }
     /// <summary>Was sich an jemandem während einer Entscheidung nicht ändert. Bei tausend Bergen lohnt es sich, nur einmal nachzusehen.</summary>
-    private sealed class Blick { public required int Wer; public required Denkstand K; public required UInt128 W, MagErstes, ReizErstes; public required Kraft Kraft; public required bool NieBigwall, NieWinter, NieAllein, MagWinter, MagAllein, MagNeu; public readonly double[] Grenzen = { double.NaN, double.NaN, double.NaN, double.NaN, double.NaN, double.NaN, double.NaN, double.NaN }; }
-    private Blick Sieht(int wer, Denkstand k, UInt128 w, in Kraft kraft) => new() { Wer = wer, K = k, W = w, Kraft = kraft, MagErstes = R.Wort("mag erstbesteigungen"), ReizErstes = R.Wort("abenteuerlustig") | R.Wort("visionär"), NieBigwall = R.Hat(w, "nie bigwall"), NieWinter = R.Hat(w, "nie winter"), NieAllein = R.Hat(w, "nie allein"), MagWinter = R.Hat(w, "mag winter"), MagAllein = R.Hat(w, "mag allein"), MagNeu = R.Hat(w, "mag neue routen") };
+    private sealed class Blick { public required int Wer; public required Denkstand K; public required UInt128 W, MagErstes, ReizErstes; public required Kraft Kraft; public required bool NieBigwall, NieWinter, NieAllein, MagWinter, MagAllein, MagNeu; public required Kletterart Arten; public bool Alles; public readonly double[] Grenzen = { double.NaN, double.NaN, double.NaN, double.NaN, double.NaN, double.NaN, double.NaN, double.NaN }; }
+    private Blick Sieht(int wer, Denkstand k, UInt128 w, in Kraft kraft) => new() { Wer = wer, K = k, W = w, Kraft = kraft, MagErstes = R.Wort("mag erstbesteigungen"), ReizErstes = R.Wort("abenteuerlustig") | R.Wort("visionär"), NieBigwall = R.Hat(w, "nie bigwall"), NieWinter = R.Hat(w, "nie winter"), NieAllein = R.Hat(w, "nie allein"), MagWinter = R.Hat(w, "mag winter"), MagAllein = R.Hat(w, "mag allein"), MagNeu = R.Hat(w, "mag neue routen"), Arten = Arten(wer, k) };
 
     /// <summary>Die Route an einem bestimmten Berg, die ihm für dieses Ziel am besten gefällt.</summary>
     /// <param name="ziel">Muss sie zu einem Ziel von seiner Liste passen, etwa durch die Nordwand führen?</param>
@@ -88,7 +91,7 @@ public sealed partial class Planungsthema
 
     public IReadOnlyList<string> Routen(int wer, string ziel)
     {
-        if (_kopf.GetValueOrDefault(wer) is not { } k || R.Finde(ziel) is not { } b) return Array.Empty<string>(); var sinn = Sieht(wer, k, Wesen(wer), Kraefte(wer)); return Machbar(k, ziel).Select(r => Bewerte(sinn, b, r, Gewicht(wer, ziel, r.Route.Id), false, false, -2)).OfType<Routenwahl>().OrderByDescending(x => x.Gefallen).ThenBy(x => x.Route, StringComparer.Ordinal).Select(x => x.Route).ToArray();
+        if (_kopf.GetValueOrDefault(wer) is not { } k || R.Finde(ziel) is not { } b) return Array.Empty<string>(); var sinn = Sieht(wer, k, Wesen(wer), Kraefte(wer)); sinn.Alles = true; return Machbar(k, ziel).Select(r => Bewerte(sinn, b, r, Gewicht(wer, ziel, r.Route.Id), false, false, -2)).OfType<Routenwahl>().OrderByDescending(x => x.Gefallen).ThenBy(x => x.Route, StringComparer.Ordinal).Select(x => x.Route).ToArray();
     }
 
     // ---- Was er über eine Linie weiß (P221 bis P224) ------------------------------------------------------------------------------------------------
