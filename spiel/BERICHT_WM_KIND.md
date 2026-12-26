@@ -1,6 +1,6 @@
 # Bericht Kindheit als echtes Tutorial (WM-KIND)
 
-Stand 25.12.2026. Auftrag `spiel/AUFTRAG_KINDHEIT.md`, Konzept v452 (P35, P81, P186, P188). Bilder in `spiel/fotos/kindheit/`.
+Stand 26.12.2026. Auftrag `spiel/AUFTRAG_KINDHEIT.md`, Konzept v452 (P35, P81, P186, P188). Bilder in `spiel/fotos/kindheit/`.
 
 ## Was man jetzt spielt
 
@@ -46,7 +46,22 @@ Was noch nicht dran war, fehlt auf den Seiten. Der Mentor zeigt, was als Nächst
 
 Der Aletschgletscher geht auf den Kranzberg, das Blaueis über die Blaueisscharte auf den Hochkalter, der Palisade Glacier auf den Mount Sill, die Kreuzberge auf den dritten. Mit 14 stehen je Region zwei bis sechs leichte Ziele zur Wahl (`daten/kindheit.json`, `auswahl_mit_14`), die Wände für die neue Route stehen unter `neue_route`.
 
-@@PRUEF@@
+## Geprüft
+
+| Was | Ergebnis |
+|---|---|
+| Alle sieben Regionen von 4 bis 18 mit jeder festen Tour, zwei eigenen Touren und der neuen Route, nur über die Knöpfe der Oberfläche | grün, 150 bis 390 Klicks je Region |
+| Liste „Was man danach einmal gemacht hat“ | jeder Punkt wurde mit dem echten Knopf gemacht, auch das Neuzeichnen auf der Karte |
+| Alle Ziele, die man mit 14 wählen kann | grün, rund 100 Durchgänge |
+| 50 Kindheiten mit zufälligen Klicks, jede zweite mit Laden | grün, 543 mal geladen, kein Abbruch, keine Sackgasse, zwei sind auf einer eigenen Tour gestorben |
+| Alles überspringen, gleich mit 18, weiter zur Schule | grün |
+| Bilder | Bayern ganz auf Deutsch in 1920 mal 1080, Kalifornien ganz auf Englisch in 1280 mal 720, jede Tour angesehen. Die anderen fünf Regionen sind gespielt, aber nicht einzeln fotografiert |
+| Einzelne Tour ohne Kindheit | 14 Touren, 3 Abenteuer, 4 Expeditionen und 20 Zufallstouren mit und ohne meinen Umbau gerechnet, alle Ergebnisse gleich |
+| Ein Gesamtlauf am Ende (26.12.2026, Stand 8fe3eda8) | gut 830 Prüfungen grün, 13 rot. Einzeln nachgerechnet sind zwei davon grün, die übrigen elf sind ohne meinen Umbau genauso rot, neun davon rund um Expeditionen und Leute (dort läuft gerade EICHEN-C) und zwei wegen Karten und Dateirechten. Kurz vor Schluss brach der Lauf ab, weil der Speicher nicht reichte (ich hatte nebenher schon nachgerechnet). Die letzten Prüfungen liefen deshalb einzeln und sind hier mitgezählt. |
+
+Beim Ansehen der Bilder und beim Vergleich kamen noch Fehler heraus, alle sind behoben: Der Mentor brach sich mit 13 manchmal das Bein, auf festen Touren gab es Rekorde und Ruhm im Bericht, in Kalifornien fiel er weit über dem Gletscher in die Spalte, ein Bild fehlte, wenn man die Tour mit 14 überspringt, und wer eine einzelne Tour im Bericht lud, landete bei der Auswahl statt im Bericht.
+
+Der dauerhafte Test spielt 14 zufällige Kindheiten statt 50, damit er kurz bleibt. Alle 50 laufen mit `ganze-kindheit --wild --laden 12 --zahl 50`, das dauert rund zehn Minuten.
 
 ## Offene Fragen, mit Vorschlag
 
