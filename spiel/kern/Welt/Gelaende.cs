@@ -148,11 +148,11 @@ public sealed class Gelaende
         var g = (Gelaende)Grund.MemberwiseClone(); g.Geschichte = geschichte; g._pendel = new(Grund._pendel); var routen = geschichte.Anwenden(Grund.Routen);
         // Eine Route, die keine Karte kennt, bekommt ihre Werte von den Feldern
         for (int i = Grund.Routen.Count; i < routen.Length; i++) { var f = routen[i].Felder; double lang = 0, hoch = 0; foreach (var x in Bewegung.Weg.Glieder(g, f, 1)) { lang += x.LaengeM; hoch += Math.Max(0, x.Hoehenmeter); } routen[i] = routen[i].MitWerten(f.Max(x => (int)Fels[x]), f.Max(x => (int)Eis[x]), lang, hoch); }
-        g.Routen = routen; g.SchlageRoutenNach(); return g;
+        g.Routen = routen; g._festeSeile = null; g.SchlageRoutenNach(); return g;
     }
 
     /// <summary>Dieselben Felder mit anderen Routen, für ein Etappenblatt. Geteilt wird alles, was sich nie ändert.</summary>
-    internal Gelaende MitRouten(IReadOnlyList<Route> routen) { var g = (Gelaende)MemberwiseClone(); g.Grund = g; g.Feldgrund = Feldgrund; g._pendel = new(); g.Routen = routen; g.SchlageRoutenNach(); return g; }
+    internal Gelaende MitRouten(IReadOnlyList<Route> routen) { var g = (Gelaende)MemberwiseClone(); g.Grund = g; g.Feldgrund = Feldgrund; g._pendel = new(); g.Routen = routen; g._festeSeile = null; g.SchlageRoutenNach(); return g; }
 
     [System.Diagnostics.CodeAnalysis.MemberNotNull(nameof(_routeNachId), nameof(_routenAmZiel), nameof(_platzInRoute), nameof(_abschnittJeGlied))]
     private void SchlageRoutenNach()
@@ -223,6 +223,9 @@ public sealed class Gelaende
     private Dictionary<(int, int), Bewegung.Pendel> _pendel = new();
 
     public Route? Route(string id) => _routeNachId.GetValueOrDefault(id);
+    /// <summary>Hängt an diesem Feld ein festes Seil, das zur Route gehört, etwa am Großen Turm des Mittellegigrats? Es steht in der Karte, altert nicht und reißt nicht ab (EICHEN-D).</summary>
+    public bool FestesSeil(int feld) => (_festeSeile ??= Routen.SelectMany(r => r.Abschnitte.Where(a => a.Fixseile && a.FelderVon >= 0).SelectMany(a => r.Felder.Skip(a.FelderVon).Take(a.FelderBis - a.FelderVon + 1))).ToHashSet()).Contains(feld);
+    private HashSet<int>? _festeSeile;
     /// <summary>Nummern der Routen an einem Berg (Kennung OBJ_...).</summary>
     public IReadOnlyList<int> RoutenAmZiel(string ziel) => _routenAmZiel.GetValueOrDefault(ziel) ?? Keine;
     /// <summary>Die Berge, zu denen es in dieser Gegend Routen gibt.</summary>

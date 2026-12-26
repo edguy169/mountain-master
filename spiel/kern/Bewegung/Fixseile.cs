@@ -56,7 +56,7 @@ public sealed class Fixseile
     public double KgJeStueck => R.Kg[_welt.Jahr.Jahr];
 
     /// <summary>Hängt an jedem Kletterfeld der Stelle ein Seil?</summary>
-    public bool Liegt(Stelle st) { foreach (var g in st.Glieder) if (!_amFeld.ContainsKey(g.Feld)) return false; return true; }
+    public bool Liegt(Stelle st) { foreach (var g in st.Glieder) if (!_amFeld.ContainsKey(g.Feld) && !_welt.Gelaende.FestesSeil(g.Feld)) return false; return true; }
 
     /// <summary>Legt neue Seile an der Stelle, alte dort sind damit ersetzt. Gibt die Zahl der Stücke.</summary>
     public int Lege(Stelle st, DateOnly tag)

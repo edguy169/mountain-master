@@ -1,7 +1,7 @@
 namespace MountainMaster.Kern;
 
 /// <summary>Ein Abschnitt einer Route. Seine Felder sind die Glieder <see cref="FelderVon"/> bis <see cref="FelderBis"/> der Kette (-1 heißt, er hat kein eigenes).</summary>
-public sealed record Abschnitt(string Name, double Von, double Bis, string Baustein, int Fels, int Eis, int Haken, bool Markant, int FelderVon, int FelderBis, bool Abseilen, double HoeheM);
+public sealed record Abschnitt(string Name, double Von, double Bis, string Baustein, int Fels, int Eis, int Haken, bool Markant, int FelderVon, int FelderBis, bool Abseilen, double HoeheM, bool Fixseile = false);
 
 /// <summary>Ein Pendel in einer Route (P346): vom Feld an der Stelle <paramref name="Glied"/> der Kette zum nächsten, auch wenn sich die beiden nicht berühren.</summary>
 /// <param name="Name">Eigener Name wie "King Swing", sonst null.</param>
