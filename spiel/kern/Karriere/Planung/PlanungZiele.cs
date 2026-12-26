@@ -308,11 +308,11 @@ public sealed partial class Planungsthema
 
     // ---- Wie groß etwas für ihn ist (P183, P216) -----------------------------------------------------------------------------------------------------
 
-    public (int Schritte, Zielgroesse Groesse) WieGross(int wer, string ziel, string route = "") => _kopf.GetValueOrDefault(wer) is not { } k ? (0, Zielgroesse.Normal) : WieGross(k, Wer(wer), R.Berg(ziel), Route(ziel, route) ?? LeichtesteRoute(ziel), false, false);
-    private (int, Zielgroesse) WieGross(Denkstand k, Kletterer x, Bergblick b, Routenblick? r, bool winter, bool allein)
+    public (int Schritte, Zielgroesse Groesse) WieGross(int wer, string ziel, string route = "") => _kopf.GetValueOrDefault(wer) is not { } k ? (0, Zielgroesse.Normal) : WieGross(k, R.Berg(ziel), Route(ziel, route) ?? LeichtesteRoute(ziel), false, false);
+    private (int, Zielgroesse) WieGross(Denkstand k, Bergblick b, Routenblick? r, bool winter, bool allein, bool? frei = null)
     {
         var neu = Erstmal.Nichts; if (b.Expedition) neu |= Erstmal.Himalaya; if (b.Patagonien) neu |= Erstmal.Patagonien; if (r is { Bigwall: true }) neu |= Erstmal.Bigwall; if (winter) neu |= Erstmal.Winter; if (allein) neu |= Erstmal.Allein; int stufe = (r?.Stufe ?? 3) + (winter ? 1 : 0);
-        int n = R.Schritte(k.Stufe, k.Hoch, stufe, b.Hoehe, Planungsregeln.Zahl((UInt128)(ushort)(neu & ~k.Kennt)), !K.Ruhm.SchonGeschafft(b.Id) || r is { Route.Bekannt: false }, false); return (n, R.Groesse(n, k.Stufe, k.Hoch, stufe, b.Hoehe));
+        int n = R.Schritte(k.Stufe, k.Hoch, stufe, b.Hoehe, Planungsregeln.Zahl((UInt128)(ushort)(neu & ~k.Kennt)), (frei ?? !K.Ruhm.SchonGeschafft(b.Id)) || r is { Route.Bekannt: false }, false); return (n, R.Groesse(n, k.Stufe, k.Hoch, stufe, b.Hoehe));
     }
 
     public (Zielgewicht Gipfel, Zielgewicht Route) WieWichtig(int wer, string ziel, string route = "")
@@ -321,7 +321,7 @@ public sealed partial class Planungsthema
         // Ein Ziel ist ein Gipfel oder eine Wand. Wer die Eiger-Nordwand will, dem ist der Gipfel nebensächlich (P183)
         void Von(Vorsatzstand v, Zielgewicht z) { var s = R.Ziel(v.Nr).Suche; if (!(v.Berg == ziel || v.Berg.Length == 0 && s.AmBerg && (s.Berge.Contains(ziel) || k.Plaene.Any(p => p.Ziel == ziel && p.Art == Vorhabenart.Traum)))) return; bool wand = s.Wand.Length > 0 || (s.Wie & (Zielart.Neu | Zielart.Frei)) != 0 || v.EigeneArt == 1; if (wand) { if (z > rt) rt = z; } else if (z > g) g = z; }
         if (k.Traum is { } t) Von(t, Zielgewicht.Traum); foreach (var x in k.Kleine) Von(x, Zielgewicht.Gross); if (k.Merkliste.Any(m => m.Route == route && route.Length > 0) && rt < Zielgewicht.Gross) rt = Zielgewicht.Gross;
-        var groesse = WieGross(k, Wer(wer), R.Berg(ziel), Route(ziel, route) ?? LeichtesteRoute(ziel), false, false).Item2; var von = groesse switch { Zielgroesse.Locker => Zielgewicht.Training, Zielgroesse.Normal => Zielgewicht.Normal, _ => Zielgewicht.Gross }; return (g > von ? g : von, rt);
+        var groesse = WieGross(k, R.Berg(ziel), Route(ziel, route) ?? LeichtesteRoute(ziel), false, false).Item2; var von = groesse switch { Zielgroesse.Locker => Zielgewicht.Training, Zielgroesse.Normal => Zielgewicht.Normal, _ => Zielgewicht.Gross }; return (g > von ? g : von, rt);
     }
     private Zielgewicht Gewicht(int wer, string ziel, string route) { var (a, b) = WieWichtig(wer, ziel, route); return a > b ? a : b; }
 

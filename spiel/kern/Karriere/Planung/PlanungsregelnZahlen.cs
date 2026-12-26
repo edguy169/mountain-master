@@ -9,7 +9,7 @@ public sealed partial class Planungsregeln
     private static readonly string[] Wichtig = { "hobby", "sehr_wichtig", "lebensinhalt" };
 
     // ---- Saison (P217) ------------------------------------------------------------------------------------------------------------------
-    public int NeuNachdenken { get; private set; } public int VorausJahre { get; private set; } public int FragtWochenende { get; private set; } public int FragtTour { get; private set; } public int FragtExpedition { get; private set; } public int WartetWochenenden { get; private set; } public double HalbrenteGefahr { get; private set; }
+    public int NeuNachdenken { get; private set; } public int VorausJahre { get; private set; } public int FragtTour { get; private set; } public int FragtExpedition { get; private set; } public int WartetWochenenden { get; private set; }
     private int[] _wochenenden = null!, _touren = null!; private int _traut, _trautMutig, _trautVorsichtig, _antwortWochenende, _antwortTour, _antwortExped, _antwortExped2000; public int FesteSchritteFehlen { get; private set; }
     public double SparenMal { get; private set; } public double GeldLuft { get; private set; } public double MitHoffnungAb { get; private set; } public int PruefenVorFrist { get; private set; } public int FristTour { get; private set; } public int FristExpedition { get; private set; }
     public int Wochenenden(Bedeutung b) => _wochenenden[(int)b];
@@ -21,8 +21,8 @@ public sealed partial class Planungsregeln
 
     private void LiesSaison(Datenbestand d)
     {
-        var s = D.GetProperty("saison"); (NeuNachdenken, VorausJahre, WartetWochenenden, HalbrenteGefahr, FesteSchritteFehlen) = (I(s, "neu_nachdenken_tage"), I(s, "voraus_jahre"), I(s, "schoenes_wochenende_warten"), Z(s, "halbrente_gefahr"), I(s, "feste_schritte_fehlen_hoechstens"));
-        var f = s.GetProperty("fragen_tage_vorher"); (FragtWochenende, FragtTour, FragtExpedition) = (I(f, "wochenende"), I(f, "tour"), I(f, "expedition")); var a = s.GetProperty("antwort_tage"); (_antwortWochenende, _antwortTour, _antwortExped, _antwortExped2000) = (I(a, "wochenende"), I(a, "tour"), I(a, "expedition"), I(a, "expedition_ab_2000"));
+        var s = D.GetProperty("saison"); (NeuNachdenken, VorausJahre, WartetWochenenden, FesteSchritteFehlen) = (I(s, "neu_nachdenken_tage"), I(s, "voraus_jahre"), I(s, "schoenes_wochenende_warten"), I(s, "feste_schritte_fehlen_hoechstens"));
+        var f = s.GetProperty("fragen_tage_vorher"); (FragtTour, FragtExpedition) = (I(f, "tour"), I(f, "expedition")); var a = s.GetProperty("antwort_tage"); (_antwortWochenende, _antwortTour, _antwortExped, _antwortExped2000) = (I(a, "wochenende"), I(a, "tour"), I(a, "expedition"), I(a, "expedition_ab_2000"));
         _wochenenden = Wichtig.Select(n => I(s.GetProperty("wochenenden_im_halben_jahr"), n)).ToArray(); _touren = Wichtig.Select(n => I(s.GetProperty("touren_im_halben_jahr"), n)).ToArray(); var t = s.GetProperty("traut_sich"); (_traut, _trautMutig, _trautVorsichtig) = (I(t, "normal"), I(t, "waghalsig"), I(t, "vorsichtig"));
         var g = D.GetProperty("geld"); (SparenMal, GeldLuft, MitHoffnungAb, PruefenVorFrist) = (Z(g, "sparen_mal"), Z(g, "luft"), Z(g, "mit_hoffnung_ab"), I(g, "pruefen_vor_frist_tage")); var ff = d["geld"].GetProperty("fahrt").GetProperty("frist_tage"); (FristTour, FristExpedition) = (I(ff, "tour"), I(ff, "expedition"));
 
@@ -93,9 +93,9 @@ public sealed partial class Planungsregeln
         var e = d["entscheiden_am_berg"]; var z = e.GetProperty("ziel"); _zielGrenze = new[] { Z(z, "training"), Z(z, "normal"), Z(z, "gross"), Z(z, "traum") }; var gg = e.GetProperty("grenze"); (_deckel, _gWag, _gVor, _gEhr, _gOhne, _gAben) = (Z(e, "deckel"), Z(gg, "waghalsig"), Z(gg, "vorsichtig"), Z(gg, "ehrgeizig"), Z(gg, "ohne_ehrgeiz"), Z(gg, "abenteuerlustig"));
         var v = d["versuche"]; (_verfassungTraining, _verfassungSonst, _energieAb, _verletztHoechstens, _ruhetage, _zuSchwerAb) = (Z(v.GetProperty("verfassung_ab"), "training"), Z(v.GetProperty("verfassung_ab"), "sonst"), Z(v, "energie_obergrenze_ab"), I(v, "verletzt_hoechstens"), I(v, "ruhetage"), I(v, "zu_schwer_ab")); var a = v.GetProperty("ohne_plan_b").GetProperty("anteil_erspartes"); _ohnePlanB = new[] { Z(a, "normal"), Z(a, "gross"), Z(a, "traum") }; _erkundenAnteil = Z(v.GetProperty("erkunden"), "hoechstens_anteil_expedition");
         var ll = d["lohn_und_leben"]; _lebenJahre = ll.GetProperty("jahre").EnumerateArray().Select(j => j.GetInt32()).ToArray(); _lebenMal = ll.GetProperty("stufen").EnumerateObject().Where(o => o.Value.ValueKind == JsonValueKind.Object).ToDictionary(o => o.Name, o => Z(o.Value, "leben")); _lebenLand = ll.GetProperty("laender").EnumerateObject().Where(o => o.Value.ValueKind == JsonValueKind.Array).ToDictionary(o => o.Name, o => o.Value.EnumerateArray().Select(e => e.GetString()!).ToArray());
-        var w = d["weiterziehen"]; (_heimUnter, _zimmer, _leben) = (Z(w, "geht_heim_bei_verfassung_unter"), Z(w, "zimmer_m_im_monat"), Z(w, "food_und_lifestyle_sparsam")); var am = d["am_selben_berg"].GetProperty("ziel_geht_nicht_mehr"); SofortHeimUnter = Z(am, "sofort_heim_unter_verfassung");
+        var w = d["weiterziehen"]; (_heimUnter, _zimmer, _leben) = (Z(w, "geht_heim_bei_verfassung_unter"), Z(w, "zimmer_m_im_monat"), Z(w, "food_und_lifestyle_sparsam")); var am = d["am_selben_berg"].GetProperty("ziel_geht_nicht_mehr"); _heimUnter = Math.Max(_heimUnter, Z(am, "sofort_heim_unter_verfassung"));
     }
-    public int BildSympathie { get; private set; } public int BildPreis { get; private set; } public double SofortHeimUnter { get; private set; }
+    public int BildSympathie { get; private set; } public int BildPreis { get; private set; }
 
     // ---- Besseres Angebot (P227, Vorlage umplanen_probe) ------------------------------------------------------------------------------------
 
@@ -142,7 +142,7 @@ public sealed partial class Planungsregeln
 
     // ---- Absagen (P247, Vorlage absagen_probe) ------------------------------------------------------------------------------------------------
 
-    private double _abMonatslohn, _abJahreslohn; private int _trotzdemAb, _stur, _ungeduldig, _traumPunkt, _vorsichtig; public double UmbuchenAnteil { get; private set; }
+    private double _abMonatslohn, _abJahreslohn; private int _trotzdemAb, _stur, _ungeduldig, _traumPunkt, _vorsichtig;
     /// <summary>Es fehlt etwas, und kein Ersatz hilft. Fährt er trotzdem, weil sonst zu viel eigenes Geld weg wäre?</summary>
     public bool FaehrtTrotzdem(double weg, double monatslohn, UInt128 w, bool lebenstraum)
     {
@@ -151,7 +151,7 @@ public sealed partial class Planungsregeln
 
     // ---- Selbst organisieren (P241, Vorlage organisieren_probe) ---------------------------------------------------------------------------------
 
-    private int _grenzeJahre; private double _jeSchritt, _fuehrungKlein, _fuehrungBelagerung; private double _denkbarDazu; public double HoechsterAlpin1963 { get; private set; } private UInt128 _fuerSelbst, _fuerMit;
+    private int _grenzeJahre; private double _jeSchritt, _fuehrungKlein, _fuehrungBelagerung; private double _denkbarDazu; private UInt128 _fuerSelbst, _fuerMit;
     public double NoetigeFuehrung(bool expedition, bool belagerung, UInt128 w) => (belagerung ? _fuehrungBelagerung : expedition ? _fuehrungKlein : 0) + (expedition ? (Hat(w, "unsicher") ? 1 : 0) - (Hat(w, "selbstsicher") ? 1 : 0) - (Hat(w, "geborener anführer") ? 1 : 0) : 0);
     /// <summary>Wie viele Jahre es dauert, es zählt, was am längsten dauert.</summary>
     public double Jahre(double kosten, double gespart, double spartImJahr, int schritte, int traut) => Math.Max(spartImJahr > 0 ? Math.Max(0, kosten - gespart) / spartImJahr : kosten <= gespart ? 0 : 99, Math.Max(0, schritte - traut) * _jeSchritt);
@@ -168,8 +168,8 @@ public sealed partial class Planungsregeln
         var e = d["einladung"]; VertrauenAb = Z(e, "vertrauen_ab"); FreundAb = Z(e.GetProperty("gruende").GetProperty("freund"), "sympathie_ab"); TrainingLeichter = Z(e.GetProperty("gruende").GetProperty("training"), "hoechstens_leichter"); var m = D.GetProperty("mitkommen"); (ZuSchwerAb, ZuLeichtAb, GefragtHoechstens, ExpeditionLeute, TourLeute, EngeFreunde) = (I(m, "zu_schwer_ab"), I(m, "zu_leicht_ab"), I(m, "gefragt_hoechstens"), I(m, "expedition_leute"), I(m, "tour_leute"), Z(m, "kennt_sich_sympathie_eng"));
         var k = d["mitkommen"]; var p = k.GetProperty("pro"); var l = p.GetProperty("lohn_mal"); var g = p.GetProperty("gefahr_punkte"); string[] lust = { "keine", "normal", "gross", "traum" }; _lohnMal = lust.Select(n => Z(l, n)).ToArray(); _gefahrPunkte = lust.Select(n => Z(g, n)).ToArray(); _stufeKostet = I(p, "stufe_kostet_monatsloehne"); _hoechsteStufe = Array.IndexOf(lust, p.GetProperty("hoechste_verkaufte_stufe").GetString());
         var v = p.GetProperty("verkauft_stufen"); (_verkauft, _verkauftVorsichtig, _verkauftMutig) = (I(v, "sonst"), I(v, "vorsichtig"), I(v, "waghalsig")); EigenesTeamSympathie = Z(k.GetProperty("eigenes_team"), "freund_ab_sympathie");
-        var a = d["absagen"]; (_abMonatslohn, _abJahreslohn, _trotzdemAb) = (Z(a.GetProperty("stufen"), "1"), Z(a.GetProperty("stufen"), "2"), I(a, "faehrt_trotzdem_ab")); var q = a.GetProperty("punkte"); (_stur, _ungeduldig, _traumPunkt, _vorsichtig) = (I(q, "stur"), I(q, "ungeduldig"), I(q, "lebenstraum"), I(q, "vorsichtig")); UmbuchenAnteil = Z(a.GetProperty("umbuchen"), "preis_anteil_der_gebuehr");
+        var a = d["absagen"]; (_abMonatslohn, _abJahreslohn, _trotzdemAb) = (Z(a.GetProperty("stufen"), "1"), Z(a.GetProperty("stufen"), "2"), I(a, "faehrt_trotzdem_ab")); var q = a.GetProperty("punkte"); (_stur, _ungeduldig, _traumPunkt, _vorsichtig) = (I(q, "stur"), I(q, "ungeduldig"), I(q, "lebenstraum"), I(q, "vorsichtig"));
         var u = d["umplanen"].GetProperty("angebot"); var h = u.GetProperty("verlust_hoechstens"); (_stufenGroesser, _verlustNormal, _verlustGross, _verlustTraum, _wortHalbMonate) = (I(u, "stufen_groesser"), Z(h, "normal"), Z(h, "gross"), Z(h, "traum"), I(u, "wort_halb_ab_monaten")); _wortNurTraum = Woerter(u.GetProperty("wort_brechen_nur_fuer_traum"));
-        var o = d["organisieren"]; (_grenzeJahre, _jeSchritt) = (I(o, "grenze_jahre"), Z(o, "je_fehlender_schritt_jahre")); var f = o.GetProperty("fuehrung_noetig"); (_fuehrungKlein, _fuehrungBelagerung) = (Z(f, "kleine Expedition"), Z(f, "Belagerung")); var b = o.GetProperty("beides_geht"); (_fuerSelbst, _fuerMit) = (Woerter(b.GetProperty("selbst")), Woerter(b.GetProperty("mit"))); var al = o.GetProperty("alpinstil_block"); _denkbarDazu = Z(al, "denkbar_bis_hoeher_als_hoechster"); HoechsterAlpin1963 = Z(al.GetProperty("hoechster_1963"), "hoehe");
+        var o = d["organisieren"]; (_grenzeJahre, _jeSchritt) = (I(o, "grenze_jahre"), Z(o, "je_fehlender_schritt_jahre")); var f = o.GetProperty("fuehrung_noetig"); (_fuehrungKlein, _fuehrungBelagerung) = (Z(f, "kleine Expedition"), Z(f, "Belagerung")); var b = o.GetProperty("beides_geht"); (_fuerSelbst, _fuerMit) = (Woerter(b.GetProperty("selbst")), Woerter(b.GetProperty("mit"))); var al = o.GetProperty("alpinstil_block"); _denkbarDazu = Z(al, "denkbar_bis_hoeher_als_hoechster");
     }
 }
