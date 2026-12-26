@@ -198,3 +198,7 @@ Mancher steht in mehreren Zeilen.
 ### Prüfungen
 
 Sechs neue, dazu die 23 alten, alle grün. Auch grün sind Reisen, Geld, Gerüst, Texte und Welt mit Laden, zwei Wochen dauern 1,4 Sekunden. Die Prüfung über 50 Jahre ist wieder grün, sie dauert 12,5 Minuten, erlaubt sind 20. Kein Gesamtlauf.
+
+### Abnahme P350 (Betreuer, 26.12.2026)
+
+Angenommen, alle 29 Prüfungen der Planung auch hier grün, Fragen 12 bis 15 wie vorgeschlagen. Mit 54 % waren immer noch viele einmal über 6.000 m. Das wird beim Eichen der Welt noch einmal angesehen, der Hebel steht in Frage 15.
