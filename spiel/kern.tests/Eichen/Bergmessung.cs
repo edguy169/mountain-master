@@ -62,14 +62,55 @@ public static class Bergmessung
         for (int f = 0; f < 10; f++) { var x = (Faehigkeit)f; int ab = wer == Schwerpunkt.FelsBigWall && x is Faehigkeit.Eis or Faehigkeit.Hoehe && wer is not (Schwerpunkt.Hoehe or Schwerpunkt.Allrounder) ? 1 : 0; double u = w.Random(); k[x] = Math.Clamp(stufe - ab + (u < .25 ? -1 : u < .5 ? 1 : 0), 1, 10); }
     }
 
+    private static void Praege(Spielkern haupt, Messberg b, Kletterer[] leute)
+    {
+        var alle = haupt.Anlage.Eigenschaften;
+        foreach (var k in leute)
+        {
+            if (b.Risiko > 0) k[Faehigkeit.Risiko] = b.Risiko;
+            if (b.Art is null) continue;
+            foreach (string c in new[] { "RECKLESS", "CAUTIOUS", "FEARLESS", "NERVOUS" }) if (alle.Finde(c) is { } e) k.Eigenschaften.Remove((byte)e.Nr);
+            if (b.Art != "gewoehnlich") k.Eigenschaften.Add((byte)alle.Finde(b.Art == "waghalsig" ? "RECKLESS" : "CAUTIOUS")!.Nr);
+        }
+    }
+
+    // ---- Tafeln nach Können und Charakter (EICHEN-D, Punkt 18) ----------------------------------------------------------------------------------------
+
+    private static readonly string[] TafelBerge = { "nanga", "annapurna", "manaslu", "lhotse", "k2", "everest", "nordwand7", "westflanke", "nose" };
+    public static void Tafel(string nur, int zahl, string welche, TextWriter aus)
+    {
+        using var haupt = Haupt();
+        foreach (string name in nur.Length > 0 ? nur.Split(',') : TafelBerge)
+        {
+            var b = Messberge.Alle(name).First(); bool exp = b.Expedition is not null; var varianten = new List<(string Wie, Messberg B)>();
+            Messberg Mit(params int[] k) => b with { Teams = new[] { new Mischteam(1, exp && k.Length == 2 && k[0] == k[1] ? new[] { k[0] } : k) } };
+            if (welche != "art")
+            {
+                foreach (int k in name is "nordwand7" or "westflanke" or "nose" ? new[] { 4, 5, 6, 8, 10 } : new[] { 4, 6, 8, 10 }) varianten.Add(($"Koennen {k}", Mit(k, k)));
+                if (name is "nanga" or "k2") varianten.Add(("Zwei 9+10 allein", Mit(9, 10) with { Expedition = new[] { (2, 0) } }));
+            }
+            if (welche != "koennen")
+            {
+                var sieben = Mit(7, 7);
+                foreach (string a in new[] { "waghalsig", "gewoehnlich", "vorsichtig" }) varianten.Add((a, sieben with { Art = a }));
+                foreach (int r in new[] { 4, 9 }) varianten.Add(($"Gefahr {r}", sieben with { Art = "gewoehnlich", Risiko = r }));
+            }
+            foreach (var (wie, v) in varianten)
+            {
+                var uhr = Stopwatch.StartNew(); var l = Miss(haupt, v, zahl); var los = l.Where(t => t.Los).ToArray(); int leute = los.Sum(t => t.Leute), alle = los.Sum(t => t.Leute + t.Traeger); var tote = los.SelectMany(t => t.Tote).ToArray();
+                aus.WriteLine($"TAFEL {name,-10} {wie,-16} los {100.0 * los.Length / l.Length,3:0} oben {100.0 * los.Count(t => t.Oben) / Math.Max(1, los.Length),3:0} leute {100.0 * los.Sum(t => t.LeuteOben) / Math.Max(1, leute),3:0} tote {tote.Length * 100.0 / Math.Max(1, alle),6:0.00}  | {Reihe(tote.Select(t => t.Woran), 3)} | {Reihe(los.Where(t => !t.Oben).Select(t => t.Exp ? t.Grund : t.Ursache), 3)} | {uhr.Elapsed.TotalSeconds:0} s"); aus.Flush(); GC.Collect();
+            }
+        }
+    }
+
     // ---- Touren -----------------------------------------------------------------------------------------------------------------------------------
 
     private static string Woran(Todesursache u) => u switch { Todesursache.Sturz => "Absturz", Todesursache.Eisschlag => "Eis", Todesursache.Kaelte => "Kälte", Todesursache.Oedem => "Höhe", _ => u.ToString() };
 
     private static Tour Eine(Spielkern haupt, Spielkern k, Messberg b, string route, int nr, TextWriter? spur = null)
     {
-        var w = new Zufall($"berge|{b.Name}|{nr}"); double x = w.Random() * b.Teams.Sum(t => t.Anteil); int i = 0; while (i < b.Teams.Length - 1 && (x -= b.Teams[i].Anteil) >= 0) i++; var stufen = b.Teams[i].Koennen;
-        var leute = Leute(haupt, b.Wer, stufen, nr, w, b.Jahr); var r = k.Gelaende!.Route(route)!; var welt = k.Welt!; int bis = b.Monate.Bis < b.Monate.Von ? b.Monate.Bis + 12 : b.Monate.Bis; var von = new DateOnly(b.Jahr, b.Monate.Von, 1); int saison = von.AddMonths(bis - b.Monate.Von + 1).DayNumber - von.DayNumber; var tag = von.AddDays((int)w.RandRange(saison));
+        var w = new Zufall($"berge|{b.Name}|{nr}"); double x = w.Random() * b.Teams.Sum(t => t.Anteil); int i = 0; while (i < b.Teams.Length - 1 && (x -= b.Teams[i].Anteil) >= 0) i++; var stufen = Environment.GetEnvironmentVariable("SPURK") is { } sk ? sk.Split('/').Select(int.Parse).ToArray() : b.Teams[i].Koennen;          // SPURK=6: nur dieses Können, für bergspur
+        var leute = Leute(haupt, b.Wer, stufen, nr, w, b.Jahr); Praege(haupt, b, leute); var r = k.Gelaende!.Route(route)!; var welt = k.Welt!; int bis = b.Monate.Bis < b.Monate.Von ? b.Monate.Bis + 12 : b.Monate.Bis; var von = new DateOnly(b.Jahr, b.Monate.Von, 1); int saison = von.AddMonths(bis - b.Monate.Von + 1).DayNumber - von.DayNumber; var tag = von.AddDays((int)w.RandRange(saison));
         // Losgegangen wird wie bei jeder fernen Tour: Für die Tage der Tour, höchstens drei, ist kein schlechtes Wetter angesagt
         var (auf, ab) = Ruf<ValueTuple<Weg, Weg>>(k, "Wege", r); double plan = (auf.Stellen.Sum(s => s.Minuten) + ab.Stellen.Sum(s => s.Minuten)) / 60; int tage = Math.Min(3, Math.Max(1, (int)Math.Ceiling(plan / 9))); double risiko = leute.Max(l => l[Faehigkeit.Risiko]);
         for (int t = 0; t < 60 && welt.Vorhersage.Fuer(welt.Zone, tag, tage, Wetterquelle.NurHimmel, risiko).Any(p => p != Phase.Gut); t++) { tag = tag.AddDays(1); if (tag.DayNumber - von.DayNumber >= saison) tag = von; }          // nach der Saison geht keiner mehr
@@ -113,8 +154,8 @@ public static class Bergmessung
     private static readonly string[] Teile = { Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, Teil.Steigklemmen, "biwaksack", "schlafsack" };
     private static Tour Expedition(Spielkern haupt, Spielkern k, Messberg b, string route, int nr, bool flaschen, TextWriter? spur = null)
     {          // flaschen: Es geht auf einen Achttausender, ob sie welche nehmen, sagt dieselbe Regel wie in der Welt
-        var w = new Zufall($"berge|{b.Name}|{nr}"); double x = w.Random() * b.Teams.Sum(t => t.Anteil); int i = 0; while (i < b.Teams.Length - 1 && (x -= b.Teams[i].Anteil) >= 0) i++; int stufe = b.Teams[i].Koennen[0]; var (kl, tr) = b.Expedition![nr % b.Expedition.Length]; var g = k.Gelaende!; var linie = Linie.Aus(g.Route(route)!); double basis = g.Z[linie.Start];
-        typeof(Spielkern).GetMethod("Frisch", (System.Reflection.BindingFlags)(-1))!.Invoke(k, null); typeof(Spielkern).GetMethod("SetzeWuerfel", (System.Reflection.BindingFlags)(-1))!.Invoke(k, new object[] { w }); var beginn = new DateOnly(b.Jahr, b.Monate.Von, 25); var l = Leute(haupt, b.Wer, Enumerable.Repeat(stufe, kl).ToArray(), nr, w, b.Jahr); for (int j = 0; j < kl; j++) l[j].Nummer = 1_000_000 + nr % 1000 * 100 + j; l[0][Faehigkeit.Fuehrung] = Math.Max(6, stufe);
+        var w = new Zufall($"berge|{b.Name}|{nr}"); double x = w.Random() * b.Teams.Sum(t => t.Anteil); int i = 0; while (i < b.Teams.Length - 1 && (x -= b.Teams[i].Anteil) >= 0) i++; int[] st_ = Environment.GetEnvironmentVariable("SPURK") is { } sk ? sk.Split('/').Select(int.Parse).ToArray() : b.Teams[i].Koennen; int stufe = st_[0]; var (kl, tr) = b.Expedition![nr % b.Expedition.Length]; var g = k.Gelaende!; var linie = Linie.Aus(g.Route(route)!); double basis = g.Z[linie.Start];
+        typeof(Spielkern).GetMethod("Frisch", (System.Reflection.BindingFlags)(-1))!.Invoke(k, null); typeof(Spielkern).GetMethod("SetzeWuerfel", (System.Reflection.BindingFlags)(-1))!.Invoke(k, new object[] { w }); var beginn = new DateOnly(b.Jahr, b.Monate.Von, 25); var l = Leute(haupt, b.Wer, Enumerable.Range(0, kl).Select(j => st_[j % st_.Length]).ToArray(), nr, w, b.Jahr); Praege(haupt, b, l); for (int j = 0; j < kl; j++) l[j].Nummer = 1_000_000 + nr % 1000 * 100 + j; l[0][Faehigkeit.Fuehrung] = Math.Max(6, stufe);
         flaschen = flaschen && new MountainMaster.Kern.Karriere.Fern.Fernregeln(haupt.Daten!["fern"]).MitFlaschen(g.Z[linie.Ziel], b.Jahr, l); var alle = new List<Mitglied>(); foreach (var q in l) { typeof(Kartei).GetMethod("Leihe", (System.Reflection.BindingFlags)(-1))!.Invoke(k.Kartei, new object[] { q }); k.Koerperregeln.BeginneTour(k.Koerper(q.Nummer), w, beginn, basis); var m = k.Mitglied(q.Nummer, Ausstattung.Neueste(k.Welt!.Jahr, Teile), 6); m.Ziel = Zielgewicht.Gross; m.Geher.KenntWeg = true; alle.Add(m); }
         List<Mitglied> ht; try { ht = k.StelleHochtraeger(b.Ziel.Length > 0 ? b.Ziel : g.Route(route)!.Ziel, Spielkern.Hochtraegerwunsch(tr), basis, beginn).ToList(); } catch (ArgumentException) { ht = new(); } alle.AddRange(ht); var nrn = ht.Select(h => h.Nummer).ToHashSet(); var a = new Tour { Exp = true, Leute = kl, Traeger = ht.Count, Koennen = new[] { stufe }, Los = true };
         if (k.PlaneExpedition(l[0].Nummer, alle, nrn, linie, beginn, flaschen) is not { } v) { a.Los = false; (a.Ursache, a.Genau) = ("nicht los", "kein Plan"); return a; }
@@ -174,6 +215,7 @@ public static class Bergmessung
             var um = e.Umgekehrt.Where(g => g != Umkehrgrund.Keiner).ToArray(); var voll = a.Tage.Where(t => t.Key is not ("Aufbau" or "Angriff")).OrderByDescending(t => t.Value).FirstOrDefault();
             a.Grund = um.Length > 0 ? um[^1] switch { Umkehrgrund.Verhaeltnisse or Umkehrgrund.ZuSpaet => "Verhältnisse", Umkehrgrund.Vorraete => "Vorräte", var gu => gu.ToString() } : e.Stand switch { Expeditionsstand.NachUnglueckSchluss or Expeditionsstand.AlleTot => "Unfall", Expeditionsstand.ZuGefaehrlich or Expeditionsstand.KriseOhneAusweg => "Verhältnisse", Expeditionsstand.KeinerMehrFuerDenGipfel => "Krank", _ => voll.Value * 5 < a.Tage.Values.Sum() ? "Weg zu schwer" : voll.Key };
         }
+        spur?.WriteLine($"Stand {e.Stand}, umgekehrt {string.Join(" ", e.Umgekehrt)}, Tag {e.TagNr}");
         k.BeendeExpedition(); return a;
     }
 
@@ -220,7 +262,7 @@ public static class Bergmessung
     public static void Spur(string name, int nr, string suche, int hoechstens, TextWriter aus)
     {
         using var haupt = Haupt(); var b = Messberge.Alle(name).First(); int n = 0;
-        for (int i = nr; n < hoechstens && i < nr + 5000; i++) { var k = Vergleich.FuerBlatt(haupt, Blattregal.Von(haupt).Hole(b.Karte), b.Jahr, 9000 + (b.Expedition is null ? i / 50 : i)); Probekarte(k.Gelaende!, b.Route); var t = new StringWriter(); var a = b.Expedition is null ? Eine(haupt, k, b, b.Route, i, t) : Expedition(haupt, k, b, b.Route, i, k.Gelaende!.Z[k.Gelaende.Route(b.Route)!.Felder[^1]] >= (b.Jahr >= 1978 ? 8700 : 8000), t); t.WriteLine($"oben {a.Oben}, {a.Ganz:0.0} h, Tote {string.Join(", ", a.Tote)}, Grund {a.Ursache} {a.Genau}"); if (suche.Length > 0 && !t.ToString().Contains(suche)) continue; n++; aus.WriteLine(t); }
+        for (int i = nr; n < hoechstens && i < nr + 5000; i++) { var k = Vergleich.FuerBlatt(haupt, Blattregal.Von(haupt).Hole(b.Karte), b.Jahr, 9000 + (b.Expedition is null ? i / 50 : i)); Probekarte(k.Gelaende!, b.Route); var t = new StringWriter(); var a = b.Expedition is null ? Eine(haupt, k, b, b.Route, i, t) : Expedition(haupt, k, b, b.Route, i, k.Gelaende!.Z[k.Gelaende.Route(b.Route)!.Felder[^1]] >= 8000, t); t.WriteLine($"oben {a.Oben}, {a.Ganz:0.0} h, Tote {string.Join(", ", a.Tote)}, Grund {a.Ursache} {a.Genau}"); if (suche.Length > 0 && !t.ToString().Contains(suche)) continue; n++; aus.WriteLine(t); }
     }
     /// <summary>Was der Leiter an Plätzen sieht und welche Lager er daraus macht.</summary>
     public static void Plan(string name, TextWriter aus)

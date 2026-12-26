@@ -18,6 +18,10 @@ public sealed record Messberg(string Name, string Karte, string Route, int Jahr,
     /// <summary>Wie wichtig ihnen die Tour ist. An der Eiger-Nordwand der 1960er war sie für jeden ein großes Projekt.</summary>
     public Zielgewicht Gewicht { get; init; } = Zielgewicht.Normal;
     public string Ab { get; init; } = "";
+    /// <summary>Für die Tafel Charakter (EICHEN-D, Punkt 18): "waghalsig", "gewoehnlich" oder "vorsichtig" für alle, null lässt es ausgelost.</summary>
+    public string? Art { get; init; }
+    /// <summary>Wie gut alle die Gefahr einschätzen, 0 lässt es wie das übrige Können.</summary>
+    public int Risiko { get; init; }
 }
 
 public static class Messberge

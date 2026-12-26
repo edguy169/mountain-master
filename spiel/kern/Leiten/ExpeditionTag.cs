@@ -203,6 +203,8 @@ public sealed partial class Expedition
         foreach (var x in t.Where(x => x.M.Lebt && x.RundeZiel > 0)) { if (x.Wo == 0) { if (x.RundeNaechte >= P.Hoehe.Als(x.RundeZiel - 1, HoeheVon(x.RundeZiel), x.Runden).Naechte && x.M.Koerper.Hoehenkrankheit < P.Hoehe.Kopfweh) { x.Pause = Math.Max(x.Pause, P.Hoehe.Als(x.RundeZiel - 1, HoeheVon(x.RundeZiel), x.Runden).UntenTage); x.Runden++; Melde("berg.angepasst", 18, 0, new[] { x.Nummer }); } x.RundeZiel = -1; x.RundeNaechte = 0; } }
     }
 
+    private const double LangerTag = 18;
+
     // ---- Gipfeltag (P177) -----------------------------------------------------------------------------------------------------------------------------------
 
     private void Gipfelgang(List<Expeditionsteilnehmer> t)
@@ -224,23 +226,32 @@ public sealed partial class Expedition
         var form = t.ToDictionary(x => x.Nummer, _ => _w.Gauss(0, P.Aufbau.Gipfeltag.Tagesform)); var kaputt = new HashSet<int>(); if (luft) foreach (var x in t) if (_w.Random() < E.R.GeraetKaputt(Heute.Year) && _w.Random() >= E.R.GeraetFlicken * x.M.Koerper.Koennen(Faehigkeit.Ueberleben)) kaputt.Add(x.Nummer);
         // Der Plan rechnet oben mit Seilen: Erst hängt das Gipfelteam sie auf, an einem anderen Tag geht es hinauf
         if (Plan.Gipfelseile && LegtGipfelseile(t, b, los)) { foreach (var x in t) LegtFlaschenAb(x); if (t.All(x => !x.M.Lebt)) Schluss(false, Umkehrgrund.Unfall); else if (WartetOben(an, t.Count, true)) Melde("berg.ruhetag", 15, Letztes, dazu: Nr(t)); else Schluss(false, Umkehrgrund.Kraft); return; }
+        bool dunkel, geschlafen = false;
         // Jeder schätzt selbst, ob es für den Rückweg noch reicht, und kann sich irren. Der Irrtum ist so groß wie beim Leiter (P68), nur zählt hier sein Überleben (Konzept, Höhe: „Reicht es noch für den Rückweg?“)
         var irrt = t.ToDictionary(x => x.Nummer, x => P.Lager.Irrtum(x.M.Koerper.Koennen(Faehigkeit.Ueberleben), _w.Uniform(-1, 1)));
         // Vor dem Losgehen und auf halbem Weg reden sie, ob sie weitergehen
         for (int halb = 0; halb < 2; halb++)
         {
-            if (halb == 1 && Berg.ObenSturm(Heute, los + hinauf / 2)) { Um(los + hinauf / 2, Umkehrgrund.Wetter); return; }          // das Wetter schlägt um
+            // Wer für hinauf und zurück länger als einen Tag braucht, schläft auf halbem Weg und geht am Morgen weiter. Stärkere gehen in einem Zug (EICHEN-D, ANNAHME: ab 18 Stunden)
+            if (halb == 1 && hinauf + hinunter > LangerTag)
+            {
+                foreach (var x in t.Where(x => x.M.Lebt)) K.Schlafe(x.M.Koerper, 8, new Rastplatz(Platzart.Zelt), Berg.Luft((HoeheVon(Letztes) + HoeheVon(Letztes + 1)) / 2, Heute, 22), _w, Meldungen);
+                if (t.Any(x => !x.M.Lebt)) { Um(los + hinauf / 2, Umkehrgrund.Unfall); return; }
+                oben = 4 + (oben - Math.Max(0, los)) / 2; geschlafen = true; dunkel = oben + hinunter > 19;
+            }
+            if (halb == 1 && (geschlafen ? Berg.ObenSturm(Heute.AddDays(1), 6) : Berg.ObenSturm(Heute, los + hinauf / 2))) { Um(geschlafen ? 4 : los + hinauf / 2, Umkehrgrund.Wetter); return; }          // das Wetter schlägt um
             pers = t.Where(x => x.M.Lebt).Select(Jetzt).ToArray(); if (pers.Length == 0) { Schluss(false, Umkehrgrund.Unfall); return; } double rest = halb == 0 ? hinauf : hinauf / 2;
             var wege = pers.Select(p => { var x = Von(p.Nummer); double kosten = Kosten(x, rest, hinunter, b) * irrt[x.Nummer]; return (IReadOnlyList<Moeglichkeit>)new[] { Sicht(b, p, kosten <= 0 ? 9 : x.M.Koerper.Energie / kosten) with { Stunden = rest, Chance = b.Chance * (halb == 0 ? 1 : .6) }, new Moeglichkeit(Was.Umkehren) { Stunden = hinunter * halb / 2, Chance = b.Chance * .2 * halb, ZumZiel = false } }; }).ToArray();
             var be = E.Einigen(pers, wege, pers.Select(p => E.Grenze(p, Umstand(Von(p.Nummer), Letztes, halb > 0))).ToArray(), Lagenart.NeueStelle, pers.FirstOrDefault(p => p.Nummer == fuehrer.Nummer), Gruppenart.Expedition, Rolle(Teamrolle.Kletterchef) is int kc ? pers.FirstOrDefault(p => p.Nummer == kc) : null, auftrag: true, eis: b.Eis);
             if (be.Plan != 0 || be.Haltungen.Any(h => h == Haltung.WeigertSich)) { if (halb == 0) { foreach (var x in t) LegtFlaschenAb(x); if (Warum(hinauf) == Umkehrgrund.Kraft) LegtGipfelseile(t, b, los); if (t.All(x => !x.M.Lebt)) { Schluss(false, Umkehrgrund.Unfall); return; } /* noch nicht wieder bei Kräften: eine Nacht mehr, wenn die Höhe es zulässt, sonst hinunter */ if (WartetOben(an, t.Count, Warum(hinauf) == Umkehrgrund.Kraft)) { Melde("berg.ruhetag", los, Letztes, dazu: Nr(t)); return; } Schluss(false, Warum(hinauf)); Melde("berg.umkehr", los, Letztes, werte: new[] { Ort(Letztes) }, dazu: Nr(t)); } else Um(los + hinauf / 2, Warum(rest)); return; }
             if (halb == 1) foreach (var x in t.Where(x => kaputt.Contains(x.Nummer))) { x.M.Koerper.Flasche = false; Melde("berg.flasche_kaputt", los + hinauf / 2, Letztes, new[] { x.Nummer }); }
+            double ab = halb == 0 ? Math.Max(0, los) : geschlafen ? 4 : Math.Max(0, los) + hinauf / 2;
             foreach (var x in t.Where(x => x.M.Lebt).ToArray()) x.M.Koerper.Energie = Math.Clamp(x.M.Koerper.Energie - form[x.Nummer] * Kraft(x, Letztes, Letztes + 1, hinauf / 2, .3, b, x.M.Koerper.Flasche), 0, x.M.Koerper.Obergrenze);
-            foreach (var x in t.Where(x => x.M.Lebt).ToArray()) { Geht(x, Letztes, Letztes + 1, hinauf / 2, Math.Max(0, los) + halb * hinauf / 2, .3, b); Trifft(x, b, Math.Max(0, los) + (halb + .5) * hinauf / 2, t, b.Hin is null ? .3 : .5, Richtung.Hinauf); }
+            foreach (var x in t.Where(x => x.M.Lebt).ToArray()) { Geht(x, Letztes, Letztes + 1, hinauf / 2, ab, .3, b); Trifft(x, b, ab + hinauf / 4, t, b.Hin is null ? .3 : .5, Richtung.Hinauf); }
             if (t.Any(x => !x.M.Lebt || Koerperregeln.Schlimmste(x.M.Koerper) >= Stufe.Mittel || x.M.Koerper.Energie <= 8)) { Um(los + hinauf * (halb + 1) / 2, Warum(0)); return; }
         }
         // Es ist später geworden als ausgemacht: Hält er sich daran? Sonst entscheidet er selbst
-        bool dunkel = oben + hinunter > 19;
+        dunkel = oben + hinunter > 19;
         if (oben > umkehr)
         {
             Melde("berg.umkehrzeit", umkehr, Letztes, new[] { fuehrer.Nummer }, new object[] { umkehr }); f = Jetzt(fuehrer); bool frei = f.Nummer == Leiter || L.FreieHand(chef, f), haelt = L.HaeltAbsprache(f, f.Nummer == Leiter ? null : chef, fuehrer.M.Ziel, oben - umkehr, RivaleDa?.Invoke(this) == true, f.Nummer != Leiter && freund); if (frei && f.Nummer != Leiter) Melde("berg.freie_hand", umkehr, Letztes, new[] { fuehrer.Nummer }); if (Funk && f.Nummer != Leiter && (frei || haelt)) Melde(frei ? "berg.leiter_sagt_ja" : "berg.leiter_sagt_nein", umkehr, Letztes, new[] { Leiter });
