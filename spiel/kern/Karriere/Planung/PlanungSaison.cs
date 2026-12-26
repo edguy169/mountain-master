@@ -296,12 +296,13 @@ public sealed partial class Planungsthema
 
     private Dictionary<(string, Kletterart), double[]>? _orte;
     /// <summary>
-    /// Wie viel es rund um jeden Wohnort zu klettern gibt, getrennt nach Fels, Eis und Allgemeinem. Es zählt nur, was zu seiner Art passt (P350). Einmal gerechnet, die Berge laufen nicht weg.
+    /// Wie viel es rund um jeden Wohnort zu klettern gibt, getrennt nach Fels, Eis und Allgemeinem. Es zählt nur, was zu seiner Art passt (P350). Einmal gerechnet, bis in der Nähe eine neue Route dazukommt.
     /// </summary>
     private double[] RundUm(string ort, Kletterart er)
     {
         _orte ??= new(); if (_orte.TryGetValue((ort, er), out var l)) return l; l = new double[3]; if (Z.Reisen.Heimat(ort) is { } p) foreach (var b in MitBlatt) if (Math.Abs(b.Info.Breite - p.Breite) < 2.5 && Z.Reisen.Fahrweg(Reiseregeln.Luftlinie(p.Breite, p.Laenge, b.Info.Breite, b.Info.Laenge)) <= Z.Reisen.HausbergeKm) { double wert = Math.Sqrt(b.Wert); foreach (var r in Routen(b.Id)) if (r.Route.Bekannt) { double gilt = wert * R.PasstZu(er, b.Hoehe, r.Bigwall, r.Route.Eis > 0); l[0] += r.Route.Fels >= 5 ? gilt : 0; l[1] += r.Route.Eis >= 3 ? gilt : 0; l[2] += gilt; } } return _orte[(ort, er)] = l;
     }
+    private void VergissOrte(string ziel) { if (_orte is null || R.Finde(ziel) is not { } b) return; foreach (var x in _orte.Keys.Where(x => Z.Reisen.Heimat(x.Item1) is { } p && Math.Abs(b.Info.Breite - p.Breite) < 2.5).ToArray()) _orte.Remove(x); }
     private double RundUm(int wer, string ort) { var k = Wer(wer); var l = RundUm(ort, Arten(wer, _kopf[wer])); return k.Schwerpunkt switch { Schwerpunkt.FelsBigWall => l[0] * 2, Schwerpunkt.EisMixed => l[1] * 2, _ => l[2] }; }
 
     /// <summary>

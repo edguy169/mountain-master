@@ -11,7 +11,7 @@ public sealed partial class Planungsthema
     private void VerbindeZiele()
     {
         Auf<VomBergZurueck>(m => { foreach (int w in m.Fahrt.Leute) if (K.Bestand.Lebt(w)) WarAmBerg(w, m.Fahrt, m.Ergebnis); });
-        Auf<RouteEroeffnet>(m => { _routen.Remove(m.Ziel); _bekannte.Remove(m.Ziel); if (_gemerkt.Remove(m.Route, out var l)) foreach (int w in l) if (_kopf.TryGetValue(w, out var k)) k.Merkliste.RemoveAll(x => x.Route == m.Route); });
+        Auf<RouteEroeffnet>(m => { _routen.Remove(m.Ziel); _bekannte.Remove(m.Ziel); VergissOrte(m.Ziel); if (_gemerkt.Remove(m.Route, out var l)) foreach (int w in l) if (_kopf.TryGetValue(w, out var k)) k.Merkliste.RemoveAll(x => x.Route == m.Route); });
         Auf<Gipfel>(m => { if (_alsErster.TryGetValue(m.Fahrt.Ziel, out var l)) foreach (int w in l.ToArray()) if (!m.Oben.Contains(w)) AndererWarSchneller(w, m.Fahrt.Ziel); });
         Auf<BerufGewechselt>(m => Sonst(m.Wer, "beruf:" + m.Neu)); Auf<BuchErschienen>(m => Sonst(m.Wer, "buch")); Auf<MedienErschienen>(m => { if (m.Was == Medium.Buch && m.Mal >= 2) Sonst(m.Wer, "buch"); }); Auf<Umgezogen>(m => Sonst(m.Wer, "umzug")); Auf<Geehrt>(m => Sonst(m.Wer, "ehrung:" + m.Ehrung)); Auf<Genesen>(m => Sonst(m.Wer, "genesen"));
         // Was sich einmal im Jahr je Person ändert, kommt am eigenen Geburtstag (P343)
