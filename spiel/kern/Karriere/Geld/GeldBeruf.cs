@@ -162,7 +162,7 @@ public sealed partial class Geldthema
     private double LohnFuer(int wer, Geldstand g, int jahr, int monat)
     {
         string land = Land(wer), b = Beruf(wer);
-        if (b is Berufe.Bergfuehrer or Berufe.Profi or Berufe.Arbeitslos) return 0;
+        if (b is Berufe.Bergfuehrer or Berufe.Profi or Berufe.Arbeitslos || K.Beziehungen.BleibtZuhause(wer)) return 0;
         DateOnly erster = new(jahr, monat, 1), letzter = erster.AddMonths(1).AddDays(-1);
         double voll = b == Berufe.Student ? Nebenlohn(g, land) : R.InSaison(b, monat, ImSueden(wer)) ? R.Monatslohn(b, land, jahr) : 0;
         var ab = g.BerufSeit > erster ? g.BerufSeit : erster;

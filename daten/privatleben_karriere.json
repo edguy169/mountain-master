@@ -1,0 +1,21 @@
+{
+ "stand": "WM-BEZIEHUNGEN, 26.12.2026. Was in partner.json, familie_npc.json und kennenlernen.json noch fehlte. Alles mit ANNAHME steht nicht im Konzept",
+ "wohnt_zusammen_ohne_trauschein": {"_": "P260, Anteil der Paare, die ohne Trauschein zusammenwohnen. ANNAHME: Bei den anderen Kletterern wird das einmal so ausgelost, statt jedes Jahr gefragt", "1963": 0.05, "1970": 0.24, "1980": 0.58, "1990": 0.88, "2000": 0.98},
+ "treffen": {
+  "_": "P198. ANNAHME: Welche Unternehmung wem gefällt",
+  "kino": {"gefaellt": ["verschlossen", "geduldig"], "gefaellt_nicht": ["ungeduldig", "abenteuerlustig"]},
+  "tanzen": {"gefaellt": ["gesellig", "selbstsicher"], "gefaellt_nicht": ["verschlossen", "unsicher"]},
+  "essen": {"gefaellt": ["gelassen", "treu", "vorsichtig"], "gefaellt_nicht": ["undiszipliniert"]},
+  "wandern": {"gefaellt": ["unabhängig", "gelassen", "abenteuerlustig"], "gefaellt_nicht": ["ängstlich"]},
+  "klettergarten": {"gefaellt": ["furchtlos", "wetteifernd", "abenteuerlustig"], "gefaellt_nicht": ["ängstlich", "vorsichtig", "ohne ehrgeiz"]},
+  "bergtour": {"gefaellt": ["abenteuerlustig", "furchtlos", "waghalsig"], "gefaellt_nicht": ["ängstlich", "vorsichtig", "gesellig"]}
+ },
+ "alter_unterschied": 6,
+ "sprachen": {"_": "P266. ANNAHME: Länder, in denen man sich ohne neue Sprache zurechtfindet", "deutsch": ["Deutschland", "DDR", "Österreich", "Schweiz"], "englisch": ["Großbritannien", "USA", "Kanada", "Australien", "Neuseeland", "Südafrika", "Kenia"], "spanisch": ["Spanien", "Argentinien", "Chile", "Peru", "Bolivien", "Ecuador", "Kolumbien"], "russisch": ["Sowjetunion", "Russland", "Kasachstan", "Kirgistan", "Georgien"], "tschechisch": ["Tschechoslowakei", "Tschechien", "Slowakei"], "nepali": ["Nepal", "Indien"]},
+ "spaeter_laender": {"_": "P260, dort ist alles zehn Jahre später dran", "Südamerika": ["Argentinien", "Chile", "Peru", "Bolivien", "Ecuador", "Kolumbien"]},
+ "zusammen_weg_bis_ziel_tage": 1,
+ "bergwert_weltberuehmt": 100,
+ "tote_gefaehrlich_ab": 10,
+ "begleiter_wird_kletterer": ["abenteuerlustig"],
+ "erkundigt_sich_bei_neuigkeit": 1000
+}

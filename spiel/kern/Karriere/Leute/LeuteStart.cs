@@ -221,6 +221,7 @@ public sealed partial class Leutethema
     {
         var d = Verwandte;
         var w = d.GetProperty("beziehung").GetProperty(was == "Zwillinge" ? "Geschwister" : was);
+        K.Beziehungen.SindVerwandt(a, b);
         double um = R.Paarpunkte(Wer(a), Wer(b), d.GetProperty("passendes_paar").GetDouble(), d.GetProperty("gegensatz").GetDouble());
         Kennen(a, b, w[0].GetDouble() + um, w[1].GetDouble() + um);
     }

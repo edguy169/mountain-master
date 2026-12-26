@@ -12,6 +12,8 @@ public sealed partial class Geldthema
         Faellig("geld/unterhalt", v => { var g = _geld[v.Wer]; if (g.UnterhaltBis <= K.Heute) g.UnterhaltKinder = 0; Rechne(v.Wer, g); });
         Auf<Zusammengekommen>(m => FamilieNeu(m.Wer));
         Auf<Geheiratet>(m => FamilieNeu(m.Wer));
+        Auf<Zusammengezogen>(m => { FamilieNeu(m.Wer); FamilieNeu(m.Partner); });
+        Auf<HaushaltGeaendert>(m => FamilieNeu(m.Wer));
         Auf<KindGeboren>(m => FamilieNeu(m.Elternteil));
         Auf<Getrennt>(m => Trennen(m.Wer, m.Partner));
         Auf<FahrtBeginnt>(m => { if (K.SpielerLebt && m.Fahrt.Leute.Contains(K.Spieler)) _geld[K.Spieler].Unterwegs.Add((m.Fahrt.Abreise, null)); });
@@ -29,8 +31,10 @@ public sealed partial class Geldthema
 
     private bool HatFamilie(int wer) => K.Beziehungen.HatPartner(wer) || K.Beziehungen.Kinder(wer) > 0;
 
-    /// <summary>ANNAHME: Der Partner verdient wie ein Hilfsarbeiter. Sind Kinder zuhause, bleibt einer bei ihnen, und der Lohn fällt weg (P202, P263). Bis Thema 3 es genauer sagt.</summary>
-    private double Partnerlohn(int wer) => K.Beziehungen.HatPartner(wer) && K.Beziehungen.Kinder(wer) == 0 ? R.D.GetProperty("familie").GetProperty("partner_lohn").GetDouble() * R.Lohnstufe(Land(wer), K.Heute.Year) : 0;
+    /// <summary>Was der Partner zum gemeinsamen Konto beiträgt (P272). Klettert er selbst, führt er sein eigenes Konto und zahlt die Hälfte (Anfrage 38).</summary>
+    private double Partnerlohn(int wer) => K.Beziehungen.Partnerarbeit(wer) is { Anteil: > 0, Beruf.Length: > 0 } p ? R.Durchschnittslohn(p.Beruf, Land(wer), K.Heute.Year, 0) * p.Anteil : 0;
+    /// <summary>ANNAHME: Ein Kletterpaar hat zwei Konten, und jeder zahlt die Hälfte. Zusammen ist es dasselbe wie eine Haushaltskasse.</summary>
+    private double Hausanteil(int wer) => K.Beziehungen.HatPartner(wer) && K.Beziehungen.PartnerNummer(wer) is > 0 and var p && K.Beziehungen.KontoBei(p) == 0 && K.Bestand.Lebt(p) ? .5 : 1;
 
     private double Wohnkosten(Geldstand g, double land) => (g.Eigen > 0 ? R.Instandhaltung(g.Wohnung) : R.Miete(g.Wohnung)) * land;
 
@@ -40,13 +44,14 @@ public sealed partial class Geldthema
         // Wer noch zur Schule geht oder lernt, lebt bei den Eltern
         if (K.Bestand.Alter(wer) < 18) return 0;
         double land = R.Lebenskosten(Land(wer), K.Heute.Year);
-        double k = (Wohnkosten(g, land) + R.Leben(a, K.Beziehungen.HatPartner(wer) ? 2 : 1, K.Beziehungen.Kinder(wer)) * land) + R.FahrzeugImMonat(g.Fahrzeug);
+        if (K.Beziehungen.KontoBei(wer) != 0) return 0;       // sein Geld läuft über das gemeinsame Konto
+        double k = (Wohnkosten(g, land) + R.Leben(a, K.Beziehungen.HatPartner(wer) ? 2 : 1, K.Beziehungen.Kinder(wer)) * land) * Hausanteil(wer) + R.FahrzeugImMonat(g.Fahrzeug);
         if (g.UnterhaltKinder > 0) k += g.UnterhaltKinder * R.D.GetProperty("familie").GetProperty("kind_unterhalt").GetDouble() * land;
         if (g.Alpenverein) k += R.D.GetProperty("rettung").GetProperty("alpenverein_im_jahr").GetDouble() / 12;
         return k;
     }
 
-    private double Einnahmen(int wer, Geldstand g) => (g.GesperrtBis > K.Heute ? 0 : Grundlohn(wer, g)) + Partnerlohn(wer) + KlettergeldImMonat(wer);
+    private double Einnahmen(int wer, Geldstand g) => (g.GesperrtBis > K.Heute || K.Beziehungen.KontoBei(wer) != 0 || K.Beziehungen.BleibtZuhause(wer) ? 0 : Grundlohn(wer, g)) + Partnerlohn(wer) + KlettergeldImMonat(wer);
     private static int Raten(Geldstand g) => g.Kredite.Sum(k => k.Rate);
 
     /// <summary>
@@ -83,10 +88,11 @@ public sealed partial class Geldthema
         foreach (var v in VertraegeVon(ich)) Buche(ich, (int)Math.Round(v.Fixum / 12.0), R.Gib(v.Geber).Art == "firma" ? nameof(Einnahme.Firma) : nameof(Einnahme.Foerderer));
         // Erst die Raten, solange Geld da ist, denn die Bank wartet nicht
         ZahleRaten(ich, g);
-        Buche(ich, -(int)Math.Round(Wohnkosten(g, land)), nameof(Zahlgrund.Wohnen));
+        double haus = Hausanteil(ich);
+        Buche(ich, -(int)Math.Round(Wohnkosten(g, land) * haus), nameof(Zahlgrund.Wohnen));
         var a = WieErLebt(ich, g);
         Buche(ich, -(int)Math.Round(R.Leben(a, 1, 0) * land * (1 - WochenanteilIm(g, jahr, monat))), nameof(Zahlgrund.Essen));
-        if (partner || kinder > 0) Buche(ich, -(int)Math.Round(R.Leben(a, partner ? 1 : 0, kinder) * land), nameof(Zahlgrund.Familie));
+        if (partner || kinder > 0) Buche(ich, -(int)Math.Round((haus < 1 ? R.Leben(a, 0, kinder) * haus : R.Leben(a, partner ? 1 : 0, kinder)) * land), nameof(Zahlgrund.Familie));
         if (g.UnterhaltKinder > 0) Buche(ich, -(int)Math.Round(g.UnterhaltKinder * R.D.GetProperty("familie").GetProperty("kind_unterhalt").GetDouble() * land), nameof(Zahlgrund.Familie));
         Buche(ich, -R.FahrzeugImMonat(g.Fahrzeug), nameof(Zahlgrund.Fahrzeug));
         if (g.Alpenverein && monat == 12 && g.VereinBezahlt != jahr) Buche(ich, -R.D.GetProperty("rettung").GetProperty("alpenverein_im_jahr").GetInt32(), nameof(Zahlgrund.Versicherung));

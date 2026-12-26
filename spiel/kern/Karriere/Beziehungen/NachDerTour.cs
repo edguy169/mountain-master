@@ -1,0 +1,204 @@
+using MountainMaster.Kern.Leiten;
+
+namespace MountainMaster.Kern.Karriere.Beziehungen;
+
+// Was eine gemeinsame Tour ändert: Freundschaft, Ruf, wer davon hört und wen man dort kennenlernt (P49, P87, P130)
+public sealed partial class Beziehungsthema
+{
+    /// <summary>Was sich unterwegs zwischen zweien geändert hat, bis die Fahrt vom Berg zurück ist.</summary>
+    private readonly List<(int Fahrt, int Wer, int Zu, double V, double S)> _folgen = new();
+    /// <summary>Was heute jemand am Berg gelernt hat. Kommt am selben Tag wie die Heimkehr.</summary>
+    private readonly Dictionary<int, IReadOnlyList<Fern.Lernstoff>> _gelernt = new();
+    private int _gelerntAm;
+    private void Frisch() { if (_gelerntAm == Tag) return; _gelerntAm = Tag; _gelernt.Clear(); }
+    private void MerkeFolge(Fahrt f, int wer, int zu, double v, double s)
+    {
+        int i = _folgen.FindIndex(x => x.Fahrt == f.Nr && x.Wer == wer && x.Zu == zu);
+        if (i < 0) _folgen.Add((f.Nr, wer, zu, v, s)); else _folgen[i] = (f.Nr, wer, zu, _folgen[i].V + v, _folgen[i].S + s);
+    }
+
+    private void VerbindeTouren()
+    {
+        Auf<AmBergGelernt>(m => { Frisch(); _gelernt[m.Wer] = m.Was; });
+        Auf<VomBergZurueck>(m => { Frisch(); Zurueck(m.Fahrt, m.Ergebnis); });
+        Auf<FahrtVorbei>(m => _folgen.RemoveAll(x => x.Fahrt == m.Fahrt.Nr));       // was danach noch auf der Heimreise geschah
+        Auf<Geburtstag>(m => { if (!IstSpieler(m.Wer) && Lebt(m.Wer)) { ImKlettergarten(m.Wer, GartentageImJahr(m.Wer)); JahrPrivat(m.Wer); } });
+        Faellig("beziehungen/tag", _ => { MerkeSpielertag(); TagDesSpielers(); });
+        Auf<WeltSteht>(_ => { if (K.SpielerLebt) MerkeSpielertag(); foreach (var p in K.Bestand.Lebende) if (K.Geld.Haushalt(p.Nummer).Wohnung == Wohnung.Camping) _camper.Add(p.Nummer); });
+        Auf<WohnungGewechselt>(m => { if (m.Neu == Wohnung.Camping) _camper.Add(m.Wer); else _camper.Remove(m.Wer); });
+    }
+
+    private void Zurueck(Fahrt f, Bergergebnis e)
+    {
+        var da = f.Leute.Where(Lebt).ToArray();
+        for (int i = 0; i < da.Length; i++)
+            for (int j = i + 1; j < da.Length; j++) WarenZusammen(da[i], da[j], f);
+        BekannteTat(f, e, da);
+        RufNachTour(f, da);
+        // Gerechnet wird erst alles Eigene, dann hören es die Freunde
+        foreach (var (_, wer, zu, v, s) in _folgen.Where(x => x.Fahrt == f.Nr).ToArray()) { ErzaehltFreunden(f, wer, zu, v, s); BereutStreit(wer, zu, s); }
+        for (int i = 0; i < da.Length; i++) for (int j = i + 1; j < da.Length; j++) Pruefe(da[i], da[j]);
+        Nachbarn(f, da);
+        NachTourPrivat(f, e, da);
+        _folgen.RemoveAll(x => x.Fahrt == f.Nr);
+        foreach (int w in f.Leute) _gelernt.Remove(w);
+    }
+
+    private void WarenZusammen(int a, int b, Fahrt f)
+    {
+        LerntKennen(a, b, Kennenlernort.Tour);
+        var p = NimmPaar(a, b);
+        if (p.Touren == 0) p.Erste = Tag;
+        else if (Tag - p.Letzte > D.Einschaetzen.Jahre * 365) p.Kam = Veraltet(p.Kam);
+        p.Touren++; p.Letzte = Tag;
+        if (f.Art != Fahrtart.Expedition && f.Leute.Count <= D.Seilpartner.Team) p.AmSeil++;
+        // Es zählen nur die Fähigkeiten, die auf der Tour vorkamen (P305)
+        foreach (int f2 in KamVor(a).Union(KamVor(b))) p.KommtVor(f2);
+    }
+
+    /// <summary>Welche Fähigkeiten auf dieser Tour vorkamen, nach dem, was er dort gelernt hat. ANNAHME: Ohne Angabe vom Berg zählen Fels, Ausdauer und Orientierung.</summary>
+    private IEnumerable<int> KamVor(int wer) => _gelernt.TryGetValue(wer, out var l) ? l.Select(x => (int)x.Faehigkeit) : OhneAngabe;
+    private static readonly int[] OhneAngabe = { (int)Faehigkeit.Fels, (int)Faehigkeit.Ausdauer, (int)Faehigkeit.Orientierung };
+    /// <summary>Nach fünf Jahren ohne Tour weiß man es nicht mehr genau, alles fällt auf eine Tour zurück (P305).</summary>
+    private static int Veraltet(int kam) { int n = 0; for (int f = 0; f < Begriffe.AnzahlFaehigkeiten; f++) if ((kam >> 2 * f & 3) > 0) n |= 1 << 2 * f; return n; }
+
+    // ---- Ruf als Partner (P130) -----------------------------------------------------------------------------------------------------------------
+
+    private Rufstand RufVon(int wer) => _ruf.Finde(wer) ?? (_ruf[wer] = new Rufstand());
+
+    /// <summary>Ein Anlass zählt, wenn mindestens die Hälfte derer, die dabei waren und leben, ihn so sieht.</summary>
+    private void RufNachTour(Fahrt f, int[] da)
+    {
+        if (da.Length < 2) return;
+        foreach (int w in da)
+        {
+            var andere = _folgen.Where(x => x.Fahrt == f.Nr && x.Zu == w).ToArray();
+            bool Sehen(Func<(int Fahrt, int Wer, int Zu, double V, double S), bool> so) => andere.Count(so) >= Math.Max(1, D.Ruf.Anteil * (da.Length - 1));
+            var r = RufVon(w); bool schlecht = false;
+            // ANNAHME: Der Berg meldet je Paar nur die Summe. Beim Leiter ist ein großer Verlust an Vertrauen schlechte Führung, bei allen anderen Eigennutz
+            if (Sehen(x => x.V <= D.Rufanlass.ZurueckV && x.S <= D.Rufanlass.ZurueckS && w != f.Leiter)) { r.Zurueckgelassen++; schlecht = true; }
+            else if (w == f.Leiter && Sehen(x => x.V <= D.Rufanlass.Ruecksicht * D.Berg.DabeiMal)) { r.Ruecksichtslos.Add(Tag); schlecht = true; }
+            else if (Sehen(x => x.V <= D.Rufanlass.Egoistisch * D.Berg.DabeiMal && x.S <= D.Rufanlass.Egoistisch * D.Berg.DabeiMal)) { r.Egoistisch.Add(Tag); schlecht = true; }
+            if (w == f.Leiter) r.Geleitet = schlecht ? 0 : r.Geleitet + 1;
+            if (!schlecht) r.GuteTouren++;
+            Vergesse(r);
+        }
+    }
+    private void Vergesse(Rufstand r) { int ab = K.Heute.AddYears(-D.Ruf.Jahre).DayNumber; r.Ruecksichtslos.RemoveAll(x => x < ab); r.Egoistisch.RemoveAll(x => x < ab); }
+
+    public Partnerruf Ruf(int wer)
+    {
+        if (_ruf.Finde(wer) is not { } r) return Partnerruf.Keiner;
+        int ab = K.Heute.AddYears(-D.Ruf.Jahre).DayNumber;
+        if (r.Zurueckgelassen >= D.Schlechte[Partnerruf.LaesstLeuteZurueck].Mal) return Partnerruf.LaesstLeuteZurueck;
+        if (r.Ruecksichtslos.Count(x => x >= ab) >= D.Schlechte[Partnerruf.Ruecksichtslos].Mal) return Partnerruf.Ruecksichtslos;
+        if (r.Egoistisch.Count(x => x >= ab) >= D.Schlechte[Partnerruf.Egoistisch].Mal) return Partnerruf.Egoistisch;
+        if (r.Geleitet >= D.GuterLeiter.Touren) return Partnerruf.GuterLeiter;
+        return r.GuteTouren >= D.Zuverlaessig.Touren && (r.Bruch == 0 || r.Bruch < K.Heute.AddYears(-D.Zuverlaessig.Jahre).DayNumber) ? Partnerruf.Zuverlaessig : Partnerruf.Keiner;
+    }
+    private double Rufwert(Partnerruf r) => r switch { Partnerruf.Keiner => D.Berg.Grundwert, Partnerruf.Zuverlaessig => D.Zuverlaessig.Vertrauen, Partnerruf.GuterLeiter => D.GuterLeiter.Vertrauen, _ => D.Schlechte[r].Vertrauen };
+
+    /// <summary>Jeder, der jemanden kennt, der dabei war. Ab Ansehen 300 die ganze Szene.</summary>
+    public bool KenntRuf(int wer, int ueber)
+    {
+        if (K.Bestand.Finde(ueber) is null || wer == ueber) return false;
+        if (FindePaar(wer, ueber) is { Touren: > 0 } || K.Ruhm.Ansehen(ueber) >= D.Ruf.Ansehen) return true;
+        if (_kennt.Finde(wer) is not { } b) return false;
+        foreach (var k in b.Leute) if (FindePaar(k.Wer, ueber) is { Touren: > 0 }) return true;
+        return false;
+    }
+
+    // ---- Wer nur davon hört (P49, P130) ------------------------------------------------------------------------------------------------------------
+
+    /// <summary>
+    /// Enge Freunde und Familie des Betroffenen, die nicht dabei waren, übernehmen sein Urteil und reagieren mit 30 %. Wer dem anderen mehr vertraut als dem, der es erzählt, glaubt es nicht.
+    /// ANNAHME: Das gilt nur, wenn sie den anderen selbst kennen. Alle übrigen merken es an seinem Ruf.
+    /// </summary>
+    private void ErzaehltFreunden(Fahrt f, int wer, int zu, double v, double s)
+    {
+        if (Math.Min(v, s) > -D.Weitererzaehlt.Schlecht && s < D.Weitererzaehlt.Gut || _kennt.Finde(wer) is not { } b) return;
+        foreach (int x in b.Leute.Select(k => k.Wer).ToArray())
+        {
+            if (x == zu || f.Leute.Contains(x) || !Lebt(x) || !Nahe(wer, x) || !Kennt(x, zu)) continue;
+            if (s < 0 && Vertrauen(x, zu) > Vertrauen(x, wer)) continue;
+            Wirkt(x, zu, v * D.Berg.GehoertMal, s * D.Berg.GehoertMal);
+            if (IstSpieler(x)) SchreibeGehoert(wer, zu, s > 0);
+            Pruefe(x, zu);
+        }
+    }
+
+    // ---- Wen man dort trifft (P87) ------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Wer auf dem Zeltplatz wohnt. Steht auch in Thema 6, hier nur, um nicht alle zu fragen.</summary>
+    private readonly SortedSet<int> _camper = new();
+
+    /// <summary>Alle Teams, die zur selben Zeit am selben Ziel waren. Wer zuerst heimfährt, bei dem wird gerechnet, so kommt jedes Paar genau einmal dran.</summary>
+    private void Nachbarn(Fahrt f, int[] da)
+    {
+        foreach (var g in K.Zeit.WerIstAm(f.Ziel))
+        {
+            if (g.Nr == f.Nr) continue;
+            int abende = K.Heute.DayNumber - Math.Max(f.BergAb.DayNumber, g.BergAb.DayNumber);
+            if (abende <= 0) continue;
+            foreach (int a in da) foreach (int b in g.Leute) if (a != b && Lebt(b)) Abends(a, b, abende, Kennenlernort.Huette);
+        }
+        if (f.Art == Fahrtart.Expedition || _camper.Count == 0) return;
+        foreach (int c in _camper.ToArray())
+        {
+            if (!Lebt(c)) { _camper.Remove(c); continue; }
+            if (f.Leute.Contains(c) || K.Fahrten.Lage(c) != Lebenslage.Zuhause || !K.Zeit.IstHausberg(c, f.Ziel)) continue;
+            foreach (int a in da) Abends(a, c, D.Abende.Zeltplatz, Kennenlernort.Huette);
+        }
+    }
+
+    /// <summary>
+    /// Ein paar Abende am selben Ort. Wer höchstens 250 km auseinander wohnt, kommt sich doppelt so schnell näher (P73, Anfrage 23). Vertrauen ändert sich dabei nicht, das gibt es nur am Berg.
+    /// </summary>
+    private void Abends(int a, int b, double abende, Kennenlernort wo)
+    {
+        LerntKennen(a, b, wo);
+        if (K.Zeit.WohnenNah(a, b)) abende *= D.Abende.NahMal;
+        var w = D.Passen(Zuege(a), Zuege(b), Wer(a).Schwerpunkt == Wer(b).Schwerpunkt);
+        foreach (var (x, y) in new[] { (a, b), (b, a) })
+        {
+            var k = Trage(x, y); double s = Heute(x, k), neu = Math.Round(D.NachAbenden(w, s, abende), 2);
+            if (neu != s) (k.Sympathie, k.Am, k.Vertrauen) = (neu, Tag, D.Berg.Gedeckelt(k.Vertrauen, neu));
+        }
+        Pruefe(a, b);
+    }
+
+    private int GartentageImJahr(int wer) => K.Leute.KannKlettern(wer) ? D.Abende.Garten[(int)K.Planung.Bedeutung(wer)] : 0;
+
+    /// <summary>An jedem Tag im Klettergarten mit 5 % jemanden, der höchstens 250 km entfernt wohnt und ungefähr gleich gut ist. Die anderen lernen sich einmal im Jahr zusammengerechnet kennen.</summary>
+    private void ImKlettergarten(int wer, int tage)
+    {
+        int mal = 0; for (int i = 0; i < tage; i++) if (Wuerfel.Random() < D.Klettergarten.Chance) mal++;
+        if (mal == 0) return;
+        int beste = Wer(wer).Koennen.Max();
+        var nah = InDerGegend(wer).Where(w => w != wer && Math.Abs(Wer(w).Koennen.Max() - beste) <= D.Klettergarten.Koennen && K.Leute.KannKlettern(w)).ToArray();
+        for (int i = 0; i < mal && nah.Length > 0; i++) Abends(wer, Wuerfel.Choice(nah), 1 / D.Abende.NahMal, Kennenlernort.Klettergarten);     // die 5 % gelten schon für Leute aus der Gegend
+    }
+
+    // Wer wo wohnt, damit niemand alle durchgehen muss
+    private readonly Dictionary<string, SortedSet<int>> _amOrt = new(StringComparer.Ordinal);
+    private void ZumOrt(int wer) { string o = Wer(wer).Heimat; if (!_amOrt.TryGetValue(o, out var l)) _amOrt[o] = l = new(); l.Add(wer); }
+    private void VomOrt(int wer, string ort) { if (_amOrt.TryGetValue(ort, out var l)) l.Remove(wer); }
+    private IEnumerable<int> InDerGegend(int wer)
+    {
+        foreach (string o in Leuteregeln.Orte.Nahe(Wer(wer).Heimat)) if (_amOrt.TryGetValue(o, out var l)) foreach (int w in l) yield return w;
+    }
+
+    // ---- Der Tag des Spielers -----------------------------------------------------------------------------------------------------------------------------------
+
+    private void MerkeSpielertag() { if (K.SpielerLebt) Merke(K.Heute.AddDays(1), "beziehungen/tag", K.Spieler); }
+
+    /// <summary>Steht heute Klettergarten im Wochenplan und er ist zuhause, trifft er vielleicht jemanden.</summary>
+    private void TagDesSpielers()
+    {
+        if (!K.SpielerLebt || K.Lage != Lebenslage.Zuhause) return;
+        int ich = K.Spieler;
+        var plan = K.Kalender.Am(K.Heute);
+        if ((plan.Erste.Was == "klettergarten" || plan.Zweite?.Was == "klettergarten") && K.Leute.KannKlettern(ich) && !K.Geld.Arbeitet(ich, K.Heute)) ImKlettergarten(ich, 1);
+        TagPrivat(ich);
+    }
+}

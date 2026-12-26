@@ -1,0 +1,313 @@
+using System.Text.Json;
+using System.Text.Json.Nodes;
+using MountainMaster.Kern.Leiten;
+
+namespace MountainMaster.Kern.Karriere.Beziehungen;
+
+internal sealed partial class Beziehungsdaten
+{
+    private readonly double[] _trickSchwere = new double[4]; private double _anstand; private double _jeFuenf; private Dictionary<UInt128, double> _anstandMal = null!, _versuchungMal = null!;
+    private double _gross, _traum, _rivale;
+    public Erzaehlregeln Erzaehlen { get; private set; } = null!;
+    public (UInt128 Sofort, double Sympathie, int Alter) Auspacken { get; private set; }
+    public double GegenDieArt { get; private set; }
+
+    private void LiesTricks(JsonElement d)
+    {
+        Erzaehlen = new Erzaehlregeln(d);
+        var t = d.GetProperty("trickst"); var a = t.GetProperty("anstand"); var v = t.GetProperty("versuchung"); var s = t.GetProperty("schwere");
+        (_anstand, _jeFuenf, _gross, _traum, _rivale) = (Z(a, "immer"), Z(a, "sympathie_je_5_ueber_50"), Z(v, "gross"), Z(v, "traum"), Z(v, "rivale_will_dasselbe"));
+        _anstandMal = a.EnumerateObject().Where(p => _nachName.ContainsKey(p.Name)).ToDictionary(p => Bit(p.Name), p => p.Value.GetDouble()); _versuchungMal = v.EnumerateObject().Where(p => _nachName.ContainsKey(p.Name)).ToDictionary(p => Bit(p.Name), p => p.Value.GetDouble());
+        (_trickSchwere[0], _trickSchwere[1], _trickSchwere[2], _trickSchwere[3]) = (Z(s, "plan verheimlichen"), Z(s, "falsches erzählen"), Z(s, "gegen die absprache"), Z(s, "opfer beschuldigen"));
+        var p2 = d.GetProperty("auspacken"); Auspacken = (Maske(p2.GetProperty("sofort")), Z(p2, "spaeter_sympathie_unter"), G(p2, "spaeter_ab_alter")); GegenDieArt = Z(d.GetProperty("spieler"), "gegen_die_eigene_art_kostet_verfassung");
+    }
+
+    /// <summary>Er macht es, wenn die Versuchung größer ist als sein Anstand und die Schwere zusammen (Vorlage tricks_probe). Ohne großes Ziel gibt es nichts, wofür es sich lohnt.</summary>
+    public bool Trickst(UInt128 z, Trick was, double sympathie, bool gross, bool traum, bool andererWillEs)
+    {
+        double a = _anstand + (sympathie - 50) / 5 * _jeFuenf, v = (traum ? _traum : gross ? _gross : 0) + (andererWillEs ? _rivale : 0);
+        foreach (var (b, x) in _anstandMal) if ((z & b) != 0) a += x; foreach (var (b, x) in _versuchungMal) if ((z & b) != 0) v += x;
+        return v > a + _trickSchwere[(int)was];
+    }
+}
+
+/// <summary>Ein Trick, von dem noch nicht jeder weiß.</summary>
+internal sealed record Geheimnis(int Taeter, int Opfer, Trick Was, int Fahrt, int Seit, bool FastTot, double Mal, string Ziel, int[] Mitwisser, int[] Glaeubige);
+
+// Unfaire Tricks und Geschichten (P238, P239, P240)
+public sealed partial class Beziehungsthema
+{
+    private readonly List<Geheimnis> _geheim = new();
+    /// <summary>Wer weiß, dass jemand an einem Berg etwas vorhat, weil der ihn danach gefragt hat: Wer, Wessen Plan, Ziel, Tag.</summary>
+    private readonly List<(int Wer, int Wessen, string Ziel, int Am)> _kenntPlan = new();
+    private int _fragtWieder;
+
+    private void VerbindeTricks()
+    {
+        Auf<JahrBeginnt>(_ => MitwisserReden());
+        Auf<ZielGesetzt>(m => { if (m.Ziel.Berg.Length > 0) FragtDenSpieler(m.Wer, m.Ziel.Berg); });
+        Auf<FahrtGeplant>(m => { if (K.SpielerLebt && m.Fahrt.Leiter == K.Spieler) WasHastDuVor(m.Fahrt); });
+        Auf<FahrtVorbei>(m => { if (K.SpielerLebt && m.Fahrt.Leute.Contains(K.Spieler)) Bericht(m.Fahrt); FalschesFaelltAuf(m.Fahrt); });
+        Frage("fragt_nach_berg", (f, w) => { ErzaehltDenBerg(f.Von, f.Angabe, w); });
+        Frage("was_vor", (f, w) => { if (w == 0) WeissPlan(f.Von, K.Spieler, f.Angabe); else if (w == 2) { GegenDieArt(Trick.PlanVerheimlichen, f.Von, f.Angabe); Geheim(new(K.Spieler, f.Von, Trick.FalschesErzaehlen, (int)f.Zahl, Tag, false, .5, "", Array.Empty<int>(), Array.Empty<int>())); } });
+        Frage("bericht", (f, w) => { if (w == 2 && f.Von != 0) Beschuldige(K.Spieler, f.Von, (int)f.Zahl); });
+        Frage("zur_rede", (f, w) => StehtRede(f.Angabe, w));
+        Frage("opfer", (f, w) => Wehrt(f.Von, w));
+    }
+
+    // ---- Wer trickst (P240) ----------------------------------------------------------------------------------------------------------------------------------
+
+    public bool WuerdeTricksen(int wer, Trick was, int gegen, bool lebenstraum, bool anderer = true) => !(Liiert(wer, gegen) && K.Bestand[gegen].Art == Personenart.Kletterer) && D.Trickst(Zuege(wer), was, Sympathie(wer, gegen), true, lebenstraum, anderer);
+
+    /// <summary>Seine Figur hat eine Meinung. Tut der Spieler etwas, das sie selbst nie täte, kostet es sie so viel wie ein gescheiterter Lebenstraum.</summary>
+    private void GegenDieArt(Trick was, int gegen, string ziel)
+    {
+        int ich = K.Spieler; if (WuerdeTricksen(ich, was, gegen, K.Planung.Lebenstraum(ich)?.Berg == ziel)) return;
+        K.Leute.Belastet(ich, D.GegenDieArt); Schreibe(0, TextRef.Von("karriere_beziehungen.nicht_deine_art"));
+    }
+
+    // ---- Was man sich über einen Berg erzählt (P238) --------------------------------------------------------------------------------------------------------------
+
+    private void WeissPlan(int wer, int wessen, string ziel)
+    {
+        if (ziel.Length == 0 || wer == wessen) return;
+        _kenntPlan.RemoveAll(x => x.Am < Tag - 365 * 3 || !Lebt(x.Wer) || !Lebt(x.Wessen) || x.Wer == wer && x.Wessen == wessen && x.Ziel == ziel);
+        if (_kenntPlan.Count >= 400) _kenntPlan.RemoveAt(0);
+        _kenntPlan.Add((wer, wessen, ziel, Tag)); Melde(new PlanVerraten(wessen, wer, ziel));
+    }
+
+    /// <summary>Wie genau er eine Linie kennt: 0 genau, 1 ziemlich sicher, 2 grob, 3 kaum, -1 gar nicht.</summary>
+    private int Kenntnis(int wer, string ziel, Fernroute r)
+    {
+        double u = K.Fern.Unbekannt(wer, ziel, r.Id);
+        return u <= .05 ? 0 : u <= .35 ? 1 : u <= .7 ? 2 : u < .999 ? 3 : -1;
+    }
+
+    public Bergerzaehlung FragtNachBerg(int wer, int gefragt, string ziel, string linie, bool imTausch = false)
+    {
+        var nichts = new Bergerzaehlung(gefragt, false, Erzaehlt.Nichts, 0, 0, false, false);
+        if (wer == gefragt || !Lebt(wer) || !Lebt(gefragt) || K.Fern.Routen(ziel).FirstOrDefault(x => x.Id == linie) is not { } r) return nichts;
+        WeissPlan(gefragt, wer, ziel);      // wer fragt, verrät sich
+        int genau = Kenntnis(gefragt, ziel, r); if (genau < 0) return nichts;
+        // Kletterpaare wissen dasselbe, und ein Mentor sagt alles, ehrlich und ganz
+        bool ohneGrenze = Liiert(wer, gefragt) || IstMentor(gefragt, wer), will = !K.Ruhm.SchonGeschafft(ziel, linie) && WillEs(gefragt, ziel);
+        var x = new Entscheiden.Person { Nummer = gefragt, Wesen = Wesen(gefragt) };
+        var viel = ohneGrenze ? Erzaehlt.Alles : D.Erzaehlen.WasErSagt(x, Sympathie(gefragt, wer), will, imTausch);
+        bool toedlich = r.Gefahr >= 2;
+        if (viel != Erzaehlt.Alles) return new(gefragt, true, viel, 0, 0, viel != Erzaehlt.Nichts && toedlich, genau <= 1);
+        // Er selbst kennt es auf so viele Punkte genau, und jeder erzählt eine Stufe ungenauer. Wo die Wahrheit liegt, hängt fest an ihm und der Linie
+        int breit = ohneGrenze ? genau : Math.Min(3, genau + 1); double wahr = Math.Max(r.Fels, r.Eis), von = wahr - breit * Math.Round(Fest("erzaehlt", gefragt, DateOnly.FromDayNumber(1 + Math.Abs(Kurz(linie)) % 3000000)), 1);
+        var spanne = (Von: von, Bis: von + breit);
+        if (!ohneGrenze && WuerdeTricksen(gefragt, Trick.FalschesErzaehlen, wer, K.Planung.Lebenstraum(gefragt)?.Berg == ziel, will))
+        {
+            spanne = D.Erzaehlen.Gelogen(spanne);
+            Geheim(new(gefragt, wer, Trick.FalschesErzaehlen, 0, Tag, false, 1, ziel, Array.Empty<int>(), Array.Empty<int>()));
+        }
+        return new(gefragt, true, viel, Math.Round(Math.Clamp(spanne.Von, 1, 10), 1), Math.Round(Math.Clamp(spanne.Bis, 1, 10), 1), toedlich, genau <= 1);
+    }
+    private static int Kurz(string s) { unchecked { int h = 17; foreach (char c in s) h = h * 31 + c; return h == int.MinValue ? 0 : h; } }
+
+    public Planauskunft FragtNachPlan(int wer, int gefragt)
+    {
+        string ziel = K.Fahrten.Naechste(gefragt)?.Ziel ?? K.Planung.Ziele(gefragt).FirstOrDefault(z => z.Berg.Length > 0)?.Berg ?? "";
+        if (ziel.Length == 0) return new(false, "");
+        // Eine erteilte Genehmigung ist öffentlich (P235)
+        bool oeffentlich = K.Fahrten.Naechste(gefragt) is { } f && K.Expeditionen.Genehmigung(ziel, f.Abreise, f.Leute.Count).Stand == Genehmigungsstand.Noetig && K.Expeditionen.DarfLos(f.Nr), traum = K.Planung.Lebenstraum(gefragt)?.Berg == ziel, auch = WillEs(wer, ziel);
+        if (oeffentlich || !WuerdeTricksen(gefragt, Trick.PlanVerheimlichen, wer, traum, auch)) { WeissPlan(wer, gefragt, ziel); return new(true, ziel); }
+        if (!WuerdeTricksen(gefragt, Trick.FalschesErzaehlen, wer, traum, auch)) return new(false, "");
+        // Ein anderes Ziel zu nennen zählt als gelogen, sobald es herauskommt, aber nur halb
+        var falsch = K.Zeit.Hausberge(gefragt).FirstOrDefault(z => z != ziel) ?? ""; if (falsch.Length == 0) return new(false, "");
+        Geheim(new(gefragt, wer, Trick.FalschesErzaehlen, K.Fahrten.Naechste(gefragt)?.Nr ?? 0, Tag, false, .5, "", Array.Empty<int>(), Array.Empty<int>()));
+        return new(true, falsch);
+    }
+
+    /// <summary>Wer selbst dort war oder erfährt, wohin der andere wirklich gefahren ist, merkt die Lüge.</summary>
+    private void FalschesFaelltAuf(Fahrt f)
+    {
+        foreach (var g in _geheim.Where(g => g.Was == Trick.FalschesErzaehlen && (g.Ziel.Length > 0 && g.Ziel == f.Ziel && f.Leute.Contains(g.Opfer) || g.Fahrt == f.Nr && g.Fahrt != 0)).ToArray()) FliegtAuf(g);
+    }
+
+    // ---- Der Spieler wird gefragt (P240) ------------------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Ein Bekannter hat dort etwas vor, und der Spieler weiß etwas darüber. ANNAHME: Höchstens einmal im Monat, sonst nervt es.</summary>
+    private void FragtDenSpieler(int wer, string ziel)
+    {
+        if (!K.SpielerLebt || IstSpieler(wer) || Tag < _fragtWieder || K.Bestand.Alter(K.Spieler) < 18 || !Kennt(wer, K.Spieler) || Liiert(wer, K.Spieler) || K.Regeln.Berge.Finde(ziel) is not { } b) return;
+        if (!K.Ruhm.ChronikVon(K.Spieler).Any(e => e.Ziel == ziel) && !K.Fern.Routen(ziel).Any(r => !r.Bekannt && Kenntnis(K.Spieler, ziel, r) is >= 0 and <= 2)) return;
+        _fragtWieder = Tag + 30; WeissPlan(K.Spieler, wer, ziel);
+        bool luegt = WuerdeTricksen(K.Spieler, Trick.FalschesErzaehlen, wer, K.Planung.Lebenstraum(K.Spieler)?.Berg == ziel, WillEs(K.Spieler, ziel));
+        K.Fragen.Stelle("beziehungen/fragt_nach_berg", TextRef.Von("karriere_beziehungen.frage_nach_berg", ("wer", Name(wer)), ("ziel", b.Name)), new[] { TextRef.Von("karriere_beziehungen.antwort_erzaehlt_alles"), TextRef.Von("karriere_beziehungen.antwort_nur_gefahren"), TextRef.Von("karriere_beziehungen.antwort_erzaehlt_nichts"), TextRef.Von("karriere_beziehungen.antwort_schwerer_als_wahr"), TextRef.Von("karriere_beziehungen.antwort_leichter_als_wahr") },
+            luegt ? 3 : Sympathie(K.Spieler, wer) >= D.Berg.Grundwert ? 0 : 1, 2, K.Heute.AddDays(14), wer, 0, ziel, Anhaltegrund.Einladung);
+    }
+    private void ErzaehltDenBerg(int wer, string ziel, int wahl)
+    {
+        if (!Lebt(wer)) return;
+        if (wahl == 0) { var (v, s, _) = D.Berg.Werte(Folgeart.Geredet); Wirkt(wer, K.Spieler, v, s); Pruefe(wer, K.Spieler); return; }
+        if (wahl < 3) return;
+        GegenDieArt(Trick.FalschesErzaehlen, wer, ziel); Geheim(new(K.Spieler, wer, Trick.FalschesErzaehlen, 0, Tag, false, 1, ziel, Array.Empty<int>(), Array.Empty<int>()));
+    }
+
+    /// <summary>Jemand, der dasselbe will, fragt, was er vorhat. Geht nur, solange die Genehmigung nicht erteilt ist, denn die ist öffentlich.</summary>
+    private void WasHastDuVor(Fahrt f)
+    {
+        if (Tag < _fragtWieder || K.Bestand.Alter(K.Spieler) < 18 || K.Expeditionen.Genehmigung(f.Ziel, f.Abreise, f.Leute.Count).Stand == Genehmigungsstand.Noetig && K.Expeditionen.DarfLos(f.Nr)) return;
+        int wer = Bekannte(K.Spieler).Where(w => !f.Leute.Contains(w) && !Liiert(w, K.Spieler) && WillEs(w, f.Ziel)).OrderByDescending(w => IstRivale(w, K.Spieler)).ThenBy(w => w).FirstOrDefault();
+        if (wer == 0) return;
+        _fragtWieder = Tag + 30;
+        K.Fragen.Stelle("beziehungen/was_vor", TextRef.Von("karriere_beziehungen.frage_was_vor", ("wer", Name(wer))), new[] { TextRef.Von("karriere_beziehungen.antwort_sagt_plan"), TextRef.Von("karriere_beziehungen.antwort_weicht_aus"), TextRef.Von("karriere_beziehungen.antwort_nennt_anderes") }, WuerdeTricksen(K.Spieler, Trick.PlanVerheimlichen, wer, K.Planung.Lebenstraum(K.Spieler)?.Berg == f.Ziel) ? 1 : 0, 1, Frist(f.Abreise, 14), wer, f.Nr, f.Ziel, Anhaltegrund.Einladung);
+    }
+
+    /// <summary>Nach einer Tour, auf der etwas passiert ist, erzählt jeder seine Fassung. Nur beschuldigen kann man, wer dabei war.</summary>
+    private void Bericht(Fahrt f)
+    {
+        var andere = f.Leute.Where(w => !IstSpieler(w)).ToArray(); if (andere.Length == 0 || !K.SpielerLebt) return;
+        bool tot = andere.Any(w => !Lebt(w)), verletzt = f.Leute.Any(w => Lebt(w) && K.Leute.KrankBis(w) is { } b && b.DayNumber - Tag > 28); int streit = andere.Where(Lebt).Where(w => Kennt(w, K.Spieler) && Sympathie(w, K.Spieler) < 40).OrderBy(w => Sympathie(w, K.Spieler)).FirstOrDefault();
+        int wen = streit != 0 ? streit : andere.Where(Lebt).OrderBy(w => Sympathie(K.Spieler, w)).ThenBy(w => w).FirstOrDefault();
+        if (!tot && !verletzt && streit == 0 || wen == 0) return;
+        K.Fragen.Stelle("beziehungen/bericht", TextRef.Von("karriere_beziehungen.frage_bericht", ("ziel", K.Regeln.Berge[f.Ziel].Name)), new[] { TextRef.Von("karriere_beziehungen.antwort_wie_es_war"), TextRef.Von("karriere_beziehungen.antwort_laesst_weg"), TextRef.Von("karriere_beziehungen.antwort_gibt_schuld", ("wer", Name(wen))) }, 0, 1, K.Heute.AddDays(14), wen, f.Nr, "", Anhaltegrund.Einladung);
+    }
+
+    // ---- Dem Opfer die Schuld geben (P239) -------------------------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Nach einem Unglück gibt mancher dem Opfer die Schuld. Glauben tut es, wer ihm mehr vertraut als dem anderen (P130).</summary>
+    private void Beschuldige(int taeter, int opfer, int fahrt, IReadOnlyList<int>? dabei = null)
+    {
+        if (!Lebt(taeter) || K.Bestand.Finde(opfer) is null || taeter == opfer) return;
+        dabei ??= K.Fahrten.Finde(fahrt)?.Leute ?? Array.Empty<int>();
+        if (IstSpieler(taeter)) GegenDieArt(Trick.OpferBeschuldigen, opfer, K.Fahrten.Finde(fahrt)?.Ziel ?? "");
+        var (v, s, _) = D.Berg.Werte(Folgeart.EgoistischGehandelt); var glaubt = new List<int>();
+        foreach (int x in Bekannte(taeter))
+        {
+            if (x == opfer || dabei.Contains(x) || !Kennt(x, opfer) || Vertrauen(x, taeter) < D.Berg.UnschuldigAb || Vertrauen(x, taeter) <= Vertrauen(x, opfer)) continue;
+            Wirkt(x, opfer, v * D.Berg.GehoertMal, s * D.Berg.GehoertMal); glaubt.Add(x);
+        }
+        if (Lebt(opfer)) { Wirkt(opfer, taeter, v, s); if (IstSpieler(opfer)) Schreibe(taeter, TextRef.Von("karriere_beziehungen.gibt_dir_schuld", ("wer", Name(taeter)))); }
+        RufVon(opfer).Egoistisch.Add(Tag);
+        // Wer dabei war, erkennt es, so gut wie er Gefahren einschätzt (P130)
+        var weiss = dabei.Where(w => w != taeter && w != opfer && Lebt(w) && Wuerfel.Random() < Erkennt(w)).ToArray();
+        MerkeTrick(taeter, opfer, Trick.OpferBeschuldigen, weiss, fahrt, glaubt.ToArray(), false);
+    }
+    /// <summary>Mit Risikoeinschätzung 3 die Hälfte der Fälle, mit 5 zwei Drittel, mit 8 fast neun Zehntel und ab 10 immer.</summary>
+    private double Erkennt(int wer) => Math.Clamp(.29 + .072 * Wer(wer)[Faehigkeit.Risiko] + (Wer(wer)[Faehigkeit.Risiko] >= 10 ? 1 : 0), 0, 1);
+
+    /// <summary>Die anderen haben dieselben Lagen: Ging etwas schief und will einer den Berg unbedingt, schiebt er es vielleicht auf den, mit dem er sich gestritten hat.</summary>
+    private void NachTourTricks(Fahrt f, int[] da)
+    {
+        if (da.Length < 2 || !f.Leute.Any(w => !Lebt(w)) && !_folgen.Any(x => x.Fahrt == f.Nr && x.S <= D.Entschuldigung.Streit)) return;
+        foreach (int w in da)
+        {
+            if (IstSpieler(w)) continue;
+            int gegen = _folgen.Where(x => x.Fahrt == f.Nr && x.Zu == w && x.S <= D.Entschuldigung.Streit).OrderBy(x => x.S).Select(x => x.Wer).FirstOrDefault(); if (gegen == 0) continue;
+            if (WuerdeTricksen(w, Trick.OpferBeschuldigen, gegen, K.Planung.Lebenstraum(w)?.Berg == f.Ziel, WillEs(gegen, f.Ziel))) Beschuldige(w, gegen, f.Nr, f.Leute);
+        }
+    }
+
+    // ---- Wie es herauskommt (P239) ---------------------------------------------------------------------------------------------------------------------------------------------------
+
+    private void Geheim(Geheimnis g) { if (_geheim.Count >= 500) _geheim.RemoveAt(0); _geheim.Add(g); }
+
+    public void MerkeTrick(int wer, int gegen, Trick was, IReadOnlyList<int> mitwisser, int fahrtNr = 0, bool fastGestorben = false) => MerkeTrick(wer, gegen, was, mitwisser, fahrtNr, Array.Empty<int>(), fastGestorben);
+    private void MerkeTrick(int wer, int gegen, Trick was, IReadOnlyList<int> mitwisser, int fahrtNr, int[] glaeubige, bool fastTot)
+    {
+        var g = new Geheimnis(wer, gegen, was, fahrtNr, Tag, fastTot, 1, "", mitwisser.Where(x => x != wer && x != gegen).Order().ToArray(), glaeubige);
+        Geheim(g);
+        // Treue, Verantwortungsbewusste und Mitfühlende sagen es gleich nach der Rückkehr
+        foreach (int m in g.Mitwisser) if (Lebt(m) && !IstSpieler(m) && (Zuege(m) & D.Auspacken.Sofort) != 0) { FliegtAuf(g); return; }
+        if (g.Mitwisser.Contains(K.Spieler) && K.SpielerLebt) FragtMitwisser(g);
+    }
+
+    /// <summary>Alle anderen schweigen, bis sie den Täter nicht mehr leiden können oder sechzig werden. Geprüft jedes Jahr am 1. Januar.</summary>
+    private void MitwisserReden()
+    {
+        foreach (var g in _geheim.ToArray())
+        {
+            if (!Lebt(g.Taeter)) { _geheim.Remove(g); continue; }
+            foreach (int m in g.Mitwisser) if (Lebt(m) && !IstSpieler(m) && (Sympathie(m, g.Taeter) < D.Auspacken.Sympathie || K.Bestand.Alter(m) >= D.Auspacken.Alter)) { FliegtAuf(g); break; }
+        }
+    }
+
+    private static readonly int[] Keine = Array.Empty<int>();
+    private void FliegtAuf(Geheimnis g)
+    {
+        if (!_geheim.Remove(g) || !Lebt(g.Taeter)) return;
+        Melde(new TrickAufgeflogen(g.Taeter, g.Opfer, g.Was, g.Fahrt));
+        if (IstSpieler(g.Taeter) && Lebt(g.Opfer))
+        {
+            K.Fragen.Stelle("beziehungen/zur_rede", TextRef.Von("karriere_beziehungen.frage_zur_rede", ("wer", Name(g.Opfer))), new[] { TextRef.Von("karriere_beziehungen.antwort_gibt_zu"), TextRef.Von("karriere_beziehungen.antwort_streitet_ab"), TextRef.Von("karriere_beziehungen.antwort_schiebt_weiter") }, 0, 1, K.Heute.AddDays(14), g.Opfer, 0, g.Opfer + "|" + (int)g.Was + "|" + (g.FastTot ? 1 : 0) + "|" + g.Mal.ToString(System.Globalization.CultureInfo.InvariantCulture) + "|" + g.Fahrt + "|" + string.Join(",", g.Glaeubige) + "|" + string.Join(",", g.Mitwisser));
+            return;
+        }
+        Folge(g, 1);
+        if (!IstSpieler(g.Opfer)) return;
+        K.Fragen.Stelle("beziehungen/opfer", TextRef.Von(g.Was == Trick.OpferBeschuldigen ? "karriere_beziehungen.frage_opfer_beschuldigt" : g.Was == Trick.FalschesErzaehlen ? "karriere_beziehungen.frage_opfer_belogen" : "karriere_beziehungen.frage_opfer_absprache", ("wer", Name(g.Taeter))), new[] { TextRef.Von("karriere_beziehungen.antwort_schweigt"), TextRef.Von("karriere_beziehungen.antwort_stellt_zur_rede"), TextRef.Von("karriere_beziehungen.antwort_macht_oeffentlich") }, 1, 0, K.Heute.AddDays(14), g.Taeter);
+    }
+
+    /// <summary>Falsches erzählt zählt wie egoistisch gehandelt, eine gebrochene Absprache wie ein gebrochenes Wort, und wäre dabei jemand fast gestorben, noch viel mehr.</summary>
+    private void Folge(Geheimnis g, double mal)
+    {
+        if (Lebt(g.Opfer))
+        {
+            if (g.Was == Trick.GegenDieAbsprache && !g.FastTot) HaeltWort(g.Taeter, g.Opfer, false, g.Fahrt, mal);
+            else { var (v, s, _) = D.Berg.Werte(g.FastTot ? Folgeart.SchlechtGefuehrtFastTot : Folgeart.EgoistischGehandelt); Aendere(g.Opfer, g.Taeter, v * mal * g.Mal, s * mal * g.Mal); }
+        }
+        if (g.Mal >= 1) { var r = RufVon(g.Taeter); if (g.Was != Trick.GegenDieAbsprache || g.FastTot) r.Egoistisch.Add(Tag); Vergesse(r); }
+        if (g.Was != Trick.OpferBeschuldigen) return;
+        // Das Opfer verliert den schlechten Ruf, und wer es geglaubt hat, ändert seine Meinung
+        if (_ruf.Finde(g.Opfer) is { } o) o.Egoistisch.Remove(g.Seit);
+        var (v2, s2, _) = D.Berg.Werte(Folgeart.EgoistischGehandelt);
+        foreach (int x in g.Glaeubige) if (Lebt(x)) { if (Lebt(g.Opfer)) Wirkt(x, g.Opfer, -v2 * D.Berg.GehoertMal, -s2 * D.Berg.GehoertMal); Wirkt(x, g.Taeter, v2 * D.Berg.GehoertMal, s2 * D.Berg.GehoertMal); }
+    }
+
+    /// <summary>Jemand stellt den Spieler zur Rede: zugeben und entschuldigen, abstreiten oder die Schuld weitergeben.</summary>
+    private void StehtRede(string angabe, int wahl)
+    {
+        var t = angabe.Split('|'); int[] L(string x) => x.Length == 0 ? Keine : x.Split(',').Select(y => int.Parse(y, System.Globalization.CultureInfo.InvariantCulture)).ToArray(); int Zahl(int i) => int.Parse(t[i], System.Globalization.CultureInfo.InvariantCulture);
+        int ich = K.Spieler; var g = new Geheimnis(ich, Zahl(0), (Trick)Zahl(1), Zahl(4), Tag, Zahl(2) != 0, double.Parse(t[3], System.Globalization.CultureInfo.InvariantCulture), "", L(t[6]), L(t[5]));
+        if (!Lebt(g.Opfer)) { Folge(g, 1); return; }
+        if (wahl == 0) { Folge(g, 1); Entschuldige(ich, g.Opfer); return; }
+        // Ab Vertrauen 50 hält er ihn für unschuldig (P130). Glaubt er es nicht, kommt das Leugnen noch dazu
+        if (Vertrauen(g.Opfer, ich) >= D.Berg.UnschuldigAb) { if (wahl == 2 && g.Mitwisser.FirstOrDefault(Lebt) is var m and > 0) { var (v, s, _) = D.Berg.Werte(Folgeart.EgoistischGehandelt); Wirkt(g.Opfer, m, v, s); } Geheim(g); return; }
+        Folge(g, 1); var (v3, s3, _) = D.Berg.Werte(Folgeart.EgoistischGehandelt); Wirkt(g.Opfer, ich, v3, s3); Schreibe(g.Opfer, TextRef.Von("karriere_beziehungen.glaubt_dir_nicht", ("wer", Name(g.Opfer))));
+    }
+
+    private void Wehrt(int taeter, int wahl)
+    {
+        if (!Lebt(taeter) || wahl == 0) return; int ich = K.Spieler;
+        if (wahl == 1) { if (Beziehungsregeln.EntschuldigtSich(Wesen(taeter), Sympathie(taeter, ich)) && Vertrauen(ich, taeter) >= D.Entschuldigung.Ab) Versoehnen(taeter, ich); else Schreibe(taeter, TextRef.Von("karriere_beziehungen.streitet_ab", ("wer", Name(taeter)))); return; }
+        // Öffentlich: Wer dem Spieler mehr glaubt, denkt danach schlechter über ihn, und der Täter ist sauer
+        var (v, s, _) = D.Berg.Werte(Folgeart.EgoistischGehandelt); foreach (int x in Bekannte(ich)) if (x != taeter && Kennt(x, taeter) && Vertrauen(x, ich) > Vertrauen(x, taeter)) Wirkt(x, taeter, v * D.Berg.GehoertMal, s * D.Berg.GehoertMal);
+        RufVon(taeter).Egoistisch.Add(Tag); Wirkt(taeter, ich, 0, s);
+    }
+    /// <summary>Weiß der Spieler etwas über einen anderen, entscheidet er selbst, ob er schweigt.</summary>
+    private void FragtMitwisser(Geheimnis g) => Schreibe(g.Taeter, TextRef.Von("karriere_beziehungen.du_weisst_es", ("wer", Name(g.Taeter)), ("opfer", Name(g.Opfer))));
+
+    public void ErzaehltUeber(int wer, int an, int ueber, bool wahr)
+    {
+        if (!Lebt(wer) || !Lebt(an) || !Kennt(an, ueber) || an == ueber || Liiert(wer, an) && !wahr) return;
+        var g = _geheim.Find(x => x.Taeter == ueber && x.Mitwisser.Contains(wer)); if (wahr && g is not null) { FliegtAuf(g); return; }
+        if (!wahr && IstSpieler(wer)) GegenDieArt(Trick.OpferBeschuldigen, ueber, "");
+        if (Vertrauen(an, wer) <= Vertrauen(an, ueber)) { if (!wahr) Wirkt(an, wer, D.Berg.Werte(Folgeart.EgoistischGehandelt).Vertrauen, D.Berg.Werte(Folgeart.EgoistischGehandelt).Sympathie); return; }
+        var (v, s, _) = D.Berg.Werte(Folgeart.EgoistischGehandelt); Wirkt(an, ueber, v * D.Berg.GehoertMal, s * D.Berg.GehoertMal);
+        if (!wahr) Geheim(new(wer, ueber, Trick.OpferBeschuldigen, 0, Tag, false, 1, "", new[] { an }, new[] { an }));
+    }
+
+    /// <summary>Wer einem den Plan gezeigt bekam und dann selbst hinfuhr, hat unfair gewonnen (P51). Stritten zwei Teams dort, wer zuerst darf, ist es umstritten.</summary>
+    private Verlorenart WieGewonnen(int verlierer, int sieger, string ziel) => _kenntPlan.Any(x => x.Wer == sieger && x.Wessen == verlierer && x.Ziel == ziel) ? Verlorenart.Unfair : _streitAm.Contains(ziel) ? Verlorenart.Umstritten : Verlorenart.Fair;
+    private readonly SortedSet<string> _streitAm = new(StringComparer.Ordinal);
+
+    private void SchreibeTricks(JsonObject teil)
+    {
+        static JsonArray Liste(int[] l) => new(l.Select(x => (JsonNode?)x).ToArray());
+        if (_geheim.Count > 0) teil["geheim"] = new JsonArray(_geheim.Select(g => (JsonNode?)new JsonArray(g.Taeter, g.Opfer, (int)g.Was, g.Fahrt, g.Seit, g.FastTot ? 1 : 0, g.Mal, g.Ziel, Liste(g.Mitwisser), Liste(g.Glaeubige))).ToArray());
+        if (_kenntPlan.Count > 0) teil["plaene"] = new JsonArray(_kenntPlan.SelectMany(x => new JsonNode?[] { x.Wer, x.Wessen, x.Ziel, x.Am }).ToArray());
+        if (_streitAm.Count > 0) teil["streit_am"] = new JsonArray(_streitAm.Select(x => (JsonNode?)x).ToArray());
+        if (_fragtWieder > 0) teil["fragt_wieder"] = _fragtWieder;
+    }
+    private void LiesTricks(JsonObject teil)
+    {
+        static int[] L(JsonNode n) => n.AsArray().Select(x => x!.GetValue<int>()).ToArray();
+        foreach (var n in teil["geheim"]?.AsArray() ?? new JsonArray()) { int I(int i) => n![i]!.GetValue<int>(); _geheim.Add(new(I(0), I(1), (Trick)I(2), I(3), I(4), I(5) != 0, n![6]!.GetValue<double>(), n[7]!.GetValue<string>(), L(n[8]!), L(n[9]!))); }
+        foreach (var x in (teil["plaene"]?.AsArray() ?? new JsonArray()).Chunk(4)) _kenntPlan.Add((x[0]!.GetValue<int>(), x[1]!.GetValue<int>(), x[2]!.GetValue<string>(), x[3]!.GetValue<int>()));
+        foreach (var x in teil["streit_am"]?.AsArray() ?? new JsonArray()) _streitAm.Add(x!.GetValue<string>());
+        _fragtWieder = teil["fragt_wieder"]?.GetValue<int>() ?? 0;
+    }
+}

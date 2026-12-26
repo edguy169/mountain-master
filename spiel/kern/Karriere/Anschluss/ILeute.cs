@@ -102,6 +102,8 @@ public interface ILeute
     void Trainiert(int wer, Faehigkeit f, double tage);
     /// <summary>Er hat sich zuhause erholt.</summary>
     void Erholt(int wer, double tage);
+    /// <summary>Etwas nimmt ihn mit, das nicht am Berg geschah. Kostet so viele Punkte Verfassung (P240).</summary>
+    void Belastet(int wer, double punkte) { }
     /// <summary>Er war im Klettergarten oder am gefrorenen Wasserfall. Dort geht es auch über das hinaus, was man zuhause lernt (P56).</summary>
     void Klettergarten(int wer, Faehigkeit f, double tage) => Trainiert(wer, f, tage);
     /// <summary>Er hat so viele Tage gearbeitet. Passende Arbeit bringt Lernpunkte und hält die Form (P56, P62).</summary>

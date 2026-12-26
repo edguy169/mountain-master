@@ -93,6 +93,12 @@ public sealed partial class Leutethema
         (g.Kopf, g.KopfAm) = (Math.Min(100, Math.Round(Kopf(wer, g) + Tagesplus(wer, frei), 3)), Tag);
     }
 
+    public void Belastet(int wer, double punkte)
+    {
+        if (punkte <= 0 || !K.Bestand.Lebt(wer)) return;
+        double kopf = Verfassung(wer); var g = Krank(wer); (g.Kopf, g.KopfAm) = (Math.Round(Math.Clamp(kopf - punkte, 0, 100), 3), Tag);
+    }
+
     public void Erholt(int wer, double tage)
     {
         if (tage > 0 && _krank.Finde(wer) is { Kopf: < 100 } g) (g.Kopf, g.KopfAm) = (Math.Min(100, Math.Round(Kopf(wer, g) + tage * Tagesplus(wer, 1), 3)), Tag);

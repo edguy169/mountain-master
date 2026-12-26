@@ -19,7 +19,7 @@ public sealed partial class Leutethema
 
     private void VerbindeKinder()
     {
-        Auf<KindGeboren>(m => MerkeKind(m.Elternteil, m.Nummer, m.Tag));
+        Auf<KindGeboren>(m => { if (!m.Zweiter) MerkeKind(m.Elternteil, m.Nummer, m.Tag); });
         Faellig("leute/kind", v => Wird18(v.Wer, (int)v.Zahl));
     }
 
