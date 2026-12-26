@@ -10,7 +10,35 @@ Stand 26.12.2026. Auftrag `spiel/AUFTRAG_WM_THEMEN.md`, Thema 4. Alle vier Paket
 - **Leute.** Wer mitkommt, hat einen Grund, und wer Nein sagt, auch. Wer etwas Großes will und es nicht leiten kann, schreibt Leute an, die dorthin fahren.
 - **Der Spieler.** Seine Figur schlägt ihm Träume und Touren vor, andere laden ihn ein, und nach einer Tour kann er weiterziehen. Diese Fragen sind fertig und geprüft. **Zu sehen sind sie erst, wenn das Thema Seiten den Spieler wirklich fragt.** Bis dahin antwortet seine Figur für ihn.
 
-@@PROBE@@
+## Probe, 50 Jahre ohne Spieler
+
+1.000 Leute am Anfang, 1.659 am Ende. Nichts daran gedreht.
+
+| Jahre | Fahrten geplant | geplatzt | davon am Geld | Anteil mit Gipfel | in die Alpen | über 6.000 m |
+|---|---|---|---|---|---|---|
+| 1963 bis 1972 | 20.676 | 584 | 15 | 48 % | 38 % | 728 |
+| 1973 bis 1982 | 23.995 | 513 | 28 | 48 % | 37 % | 1.125 |
+| 1983 bis 1992 | 25.390 | 455 | 13 | 51 % | 35 % | 1.183 |
+| 1993 bis 2002 | 27.378 | 452 | 14 | 52 % | 35 % | 1.123 |
+| 2003 bis 2012 | 27.941 | 477 | 17 | 53 % | 34 % | 1.168 |
+
+**Es platzt viel weniger.** Mit dem Platzhalter platzten in 23 Jahren 1.857 von rund 30.000 Fahrten, also 6 %, und 11.376 Leute fielen aus, weil das Geld fehlte. Jetzt sind es in 50 Jahren 2 % der Fahrten, 87 davon am Geld, und 604 Leute fielen am Geld aus. Neun von zehn geplatzten Fahrten platzen, weil am Ende zu wenige Leute übrig sind, meistens durch Verletzung oder weil jemand noch unterwegs ist.
+
+| Touren im Jahr | Hobbykletterer | guter Kletterer | einer der 30 Besten |
+|---|---|---|---|
+| 1963 bis 1972 | 3,6 | 5,0 | 8,2 |
+| 1973 bis 1982 | 4,0 | 5,6 | 6,1 |
+| 1983 bis 1992 | 4,3 | 5,7 | 5,6 |
+| 1993 bis 2002 | 4,4 | 5,9 | 5,9 |
+| 2003 bis 2012 | 4,3 | 5,9 | 6,6 |
+
+Dazu kommen kleine Klettertage daheim, die das Thema Leute zählt. Rund zwei Drittel der Touren gehen nicht in die Alpen, das sind vor allem Nordamerika, Deutschland, Kaukasus und Japan, also oft die Berge vor der eigenen Haustür. Am meisten besucht werden Peilstein, Cuvier, Eiger, Matterhorn, Grandes Jorasses und Half Dome, zusammen rund 600 verschiedene Berge.
+
+**Auffällig ist die Höhe (Anfrage 33).** 2.562 von 3.375 Kletterern waren je an einem Berg über 6.000 m, das sind drei von vier. 1.238 kamen dort hinauf. Vorher war fast niemand dort, jetzt sind es sicher zu viele. Zwei Gründe liegen beim Thema Expeditionen: Eine Expedition ist noch zu billig, und kein Berg ist gesperrt. Der verbotene Machapuchare wird deshalb 609-mal angesteuert. Siehe Frage 1.
+
+859 Lebensträume gingen in Erfüllung.
+
+**Tempo.** Eine ruhige Woche und eine Woche im Hochsommer dauern 1963 zusammen 1,6 Sekunden und 2013 zusammen 1,4 Sekunden, das Ziel sind 2. Davon braucht die Planung rund ein Viertel, den größten Teil braucht die Rechnung der fernen Touren.
 
 ## Jeder Punkt aus dem Auftrag
 

@@ -42,6 +42,8 @@ Was nach dem Programmieren an Zahlen eingestellt werden muss. Jeder Chat ergänz
 | X4 | Mittellegigrat 0,34 und Mont Blanc 0,15 Tote von 100 (Ziel 0,3 und 0,08) | Mont Blanc wartet auf die Karte und auf Frage 1 in `spiel/BERICHT_EICHEN_C.md`. Mittellegigrat: feste Seile am Großen Turm eintragen | EICHEN-C |
 | X7 | Kartenfehler an Nanga Parbat, Kangchendzönga, Lhotse, Cho Oyu, K2, Annapurna, Mont Blanc und Rainier | Liste mit Feldern in `spiel/BERICHT_EICHEN_C.md`. Danach mit `berge` neu messen, ohne Regeln zu ändern | EICHEN-C |
 | X8 | Am Kilimandscharo brauchen sie rund zehn statt vier bis sieben Tage | Gipfel und Tote stimmen. Erst ansehen, wenn Touren mit Firma gebaut sind | EICHEN-C |
+| WP1 | Drei von vier Kletterern waren in 50 Jahren an einem Berg über 6.000 m. Eine Expedition zu sechst kostet je Kopf nur rund 4.500 M, das leiht sich fast jeder, und gesperrte Berge gibt es noch nicht | Erst das Thema Expeditionen bauen (Hochträger, Sperrungen, Genehmigungen), dann neu messen | WM-PLANUNG |
+| WP2 | Bei großen Projekten und Lebensträumen kommen nur 29 bis 41 von 100 Fahrten hinauf, bei normalen Touren die Hälfte. Dafür nehmen sie sich auch Routen vor, die genau so schwer sind wie ihr Können oder einen Punkt schwerer | So lassen. Nach der Messung in Anfrage 11 kommen mit zwei Punkten Luft rund 60 % hinauf, darunter weniger. Nach den Expeditionen noch einmal ansehen | WM-PLANUNG |
 
 Erledigt:
 
