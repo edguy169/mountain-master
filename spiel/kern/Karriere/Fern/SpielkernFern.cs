@@ -59,7 +59,12 @@ public sealed partial class Spielkern
         int gipfel = Gelaende!.OrteAmFeld(auf.Stellen[^1].FeldBis).FirstOrDefault(o => Gelaende.Orte[o].Art == "gipfel", -1);
         var t = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, new Tourverlauf { Gegend = Gelaende.Ordner, Beginn = tag, BeginnUhr = g.Beginn.TimeOfDay.TotalHours, Ausgangspunkt = auf.Stellen[0].FeldVon, FreiGeplant = frei, Zielgipfel = gipfel < 0 ? null : gipfel, Ziellinie = r.Id }, Wuerfel)
         { InDerWand = InDerWand, Eintragen = TrageLinieEin, Nutzt = NutzeAb, NutztFern = Blatt is null ? null : Abnutzung, NutztNachts = NutzeNachts, Rettung = Teamdienst(), SteinVon = SteinVon, Umweg = Umweg, AndereWegeHinunter = AndereWegeHinunter };
-        t.Beginne(g); return t;
+        double andere = AndereAmTag(r, tag); if (andere > 0) t.AndereJeTag = _ => andere; t.Beginne(g); return t;
+    }
+    /// <summary>Gruppen, die an einem schönen Tag außer ihnen auf dieser Route sind. ANNAHME: Außerhalb der Saison ein Zehntel, und je schwerer die Route, desto weniger, wie bei den Hobbygruppen.</summary>
+    private double AndereAmTag(Route r, DateOnly tag)
+    {
+        double schwer = Teamregeln.Schwere(Math.Max(r.WertFels, r.WertEis)); return schwer <= 0 ? 0 : Teamregeln.Los(r.Ziel, tag.Year).Gruppen * schwer * (Teamregeln.Saison(Welt!.Zone, tag.Month) ? 1 : .1);
     }
     /// <summary>Die Tour ist vorbei, ihre Leute sind hier nicht mehr zu Gast.</summary>
     internal void BeendeFern(IReadOnlyList<Kletterer> leute) { foreach (var k in leute) { Kartei.Zurueck(k.Nummer); _koerper.Remove(k.Nummer); Welt?.Vergiss(k.Nummer); } Fernblick?.Vergiss(); Fernblick?.Raeume(); }

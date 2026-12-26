@@ -57,7 +57,20 @@ public sealed partial class Bergtour
             n.Entschieden = true;
         }
         else if (n.Art != Notart.SitzenFest && (!n.Entschieden || g.Jetzt >= n.Wieder)) { if (n.Entschieden && opfer.Koerper.EntscheidetMit && g.Lebende.Count() > 1) Melde(g, "berg.haelt_durch", new[] { opfer.Nummer }); if (!EntscheideNot(g, n, opfer)) return true; if (n.Unterwegs || g.Not is null) return true; }
-        Ruhe(g, WarteStunden(g, n), true); return true;
+        double wartet = WarteStunden(g, n); Ruhe(g, wartet, true); if (g.Not is not null && ReferenceEquals(g.Not, n) && g.Lebende.Any() && AndereKommen(g, wartet)) InSicherheit(g, n, g.Lebende.ToList()); return true;
+    }
+
+    /// <summary>
+    /// So viele andere Gruppen gehen an einem schönen Tag in der Saison diese Route (P80). Nur für Touren, bei denen keine anderen Teams mitgerechnet werden. null heißt, die anderen sind echte Teams.
+    /// </summary>
+    public Func<Berggruppe, double>? AndereJeTag { get; set; }
+    /// <summary>
+    /// Auf einem viel begangenen Berg sitzt niemand wochenlang fest: Die nächste Gruppe findet sie und bringt sie hinunter (EICHEN-C). ANNAHME: nur bis 6.000 m und wo zum Hinunterkommen niemand schwerer als Wert 4 klettern muss, bei schlechtem Wetter kommt ein Fünftel davon.
+    /// </summary>
+    private bool AndereKommen(Berggruppe g, double stunden)
+    {
+        if (AndereJeTag is null || g.Neuland || _g.Z[g.Feld] > 6000) return false; double n = AndereJeTag(g); if (n <= 0) return false; var (weg, ab) = Hinab(g); for (int i = ab; i < weg.Stellen.Count; i++) if (weg.Stellen[i].Wert > 4) return false;
+        if (Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)) is not (Bergwetter.Gut or Bergwetter.Wind)) n *= .2; return _w.Random() < 1 - Math.Exp(-n * stunden / 24);
     }
 
     /// <summary>Sie warten höchstens vier Stunden am Stück, und nie über den Moment hinaus, an dem jemand kommen könnte.</summary>
