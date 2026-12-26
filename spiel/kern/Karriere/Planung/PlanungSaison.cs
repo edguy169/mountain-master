@@ -78,15 +78,16 @@ public sealed partial class Planungsthema
     }
 
     /// <summary>
+    /// Solange er an einem Buch schreibt oder Vorträge hält, nimmt er sich nichts Großes vor (P254, P293).
     /// Wann es passt: ein guter Monat, das Land offen, die Fristen noch zu schaffen, der Kalender frei und das Geld bis dahin da. Je später, desto mehr ist gespart (P217, P244).
     /// </summary>
     private (DateOnly Ab, int Braucht)? Termin(int wer, Denkstand k, Routenwahl x, Zielgewicht gewicht, int leute, int tage, int fruehestens, int spaetestens, out Fehlt fehlt, long ausser = 0)
     {
-        fehlt = Fehlt.Jahreszeit; var b = x.Berg; var art = Art(b); var w = Wesen(wer); bool traum = gewicht == Zielgewicht.Traum; var gut = K.Zeit.GuteMonate(b.Id); int versuche = 0; Fehlt grund = Fehlt.Nichts;
+        fehlt = Fehlt.Jahreszeit; var b = x.Berg; var art = Art(b); var w = Wesen(wer); bool traum = gewicht == Zielgewicht.Traum; int schreibt = gewicht >= Zielgewicht.Gross ? K.Ruhm.Vermarktungsarbeiten(wer).Select(v => v.Bis is { } e ? Tag(e) : 0).DefaultIfEmpty(0).Max() : 0; var gut = K.Zeit.GuteMonate(b.Id); int versuche = 0; Fehlt grund = Fehlt.Nichts;
         for (int d = fruehestens; d <= spaetestens && versuche < 8; d += 15)
         {
             // Geplant wird vom Gipfel zurück: Der Gipfeltag muss in die gute Zeit fallen (P244)
-            var ab = Datum(HeuteNr + d); var gipfel = ab.AddDays((int)(tage * (art == Fahrtart.Expedition ? .7 : .3))); if (x.Winter ? !Winter(b, gipfel) : !gut.Contains(gipfel.Month)) continue; versuche++; var r = K.Zeit.Reise(wer, b.Id, ab); var bis = ab.AddDays(r.TageHin + tage + r.TageZurueck);
+            var ab = Datum(HeuteNr + d); var gipfel = ab.AddDays((int)(tage * (art == Fahrtart.Expedition ? .7 : .3))); if (x.Winter ? !Winter(b, gipfel) : !gut.Contains(gipfel.Month)) continue; if (Tag(ab) <= schreibt) { grund |= Fehlt.Zeit; continue; } versuche++; var r = K.Zeit.Reise(wer, b.Id, ab); var bis = ab.AddDays(r.TageHin + tage + r.TageZurueck);
             if (!Darf(wer, b, ab)) { grund |= Fehlt.Genehmigung; d += 60; continue; } var g = K.Expeditionen.Genehmigung(b.Id, ab, leute); if (g.Stand == Genehmigungsstand.Noetig && ab.AddMonths(-g.VorlaufMonate) < K.Heute) { grund |= Fehlt.Genehmigung; continue; } if (K.Zeit.Sicherheit(b.Id, ab) == Unsicherheit.Krieg && !Mutig(w)) { grund |= Fehlt.Sicherheit; d += 90; continue; }
             if (!Kalenderfrei(wer, k, ab, bis, ausser)) { grund |= Fehlt.Zeit; continue; } if (!DarfFehlen(wer, ab, bis.AddDays(-1), gewicht)) { grund |= Fehlt.Zeit; continue; } var m = Geld(wer, b.Id, art, leute, ab, tage, traum, ausser); if (!m.Ja) { grund |= Fehlt.Geld; continue; } fehlt = Fehlt.Nichts; return (ab, m.Braucht);
         }

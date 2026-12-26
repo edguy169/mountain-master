@@ -99,7 +99,7 @@ public sealed partial class Planungsthema
     private void Geschafft(int wer, Denkstand k, Vorsatzstand v, string was, int tag, bool traum)
     {
         var s = R.Ziel(v.Nr).Suche; if (was.Length == 0) return; v.Geschafft.RemoveAll(g => g.Was == was || s.Fenster > 0 && g.Tag < tag - s.Fenster); v.Geschafft.Add((was, tag)); if (v.Geschafft.Count < v.Zahl) return;
-        if (traum) { NimmTraum(wer, k, null); Melde(new TraumErfuellt(wer, v.Vorsatz)); if (!SelbstDran(wer)) NeuerTraum(wer, k); else FrageNachTraum(wer); } else { k.Kleine.Remove(v); Melde(new ZielErreicht(wer, v.Vorsatz)); if (!SelbstDran(wer)) KleineZiele(wer, k, Wesen(wer)); }
+        if (traum) { NimmTraum(wer, k, null); if (K.Ruhm.Stand(wer) == Karrierestand.Halbrente) k.Halb++; Melde(new TraumErfuellt(wer, v.Vorsatz)); if (SelbstDran(wer)) FrageNachTraum(wer); else DenktNach(wer, 14 + (int)Wuerfel.RandRange(45)); } else { k.Kleine.Remove(v); Melde(new ZielErreicht(wer, v.Vorsatz)); if (!SelbstDran(wer)) KleineZiele(wer, k, Wesen(wer)); }
     }
 
     /// <summary>Ziele, die nicht am Berg geschafft werden: Beruf, Buch, Umzug, Ehrung, Ansehen.</summary>
@@ -225,7 +225,10 @@ public sealed partial class Planungsthema
     /// <summary>Er sucht sich einen neuen Traum. Gewürfelt wird nur unter den fünf, die am besten passen.</summary>
     private bool NeuerTraum(int wer, Denkstand k, int ausser = 0)
     {
-        if (K.Ruhm.Stand(wer) == Karrierestand.Rente) return false; var alt = k.Traum?.Vorsatz; var l = Traeume(wer, k, Wesen(wer), ausser); if (l.Count == 0) { k.Aufgegeben = true; return false; } double wurf = Wuerfel.Random() * l.Sum(x => x.Gewicht); var wahl = l[^1]; foreach (var x in l) if ((wurf -= x.Gewicht) < 0) { wahl = x; break; }
+        var stand = K.Ruhm.Einstellung(wer); if (stand == Einstellung.Rente) return false; var alt = k.Traum?.Vorsatz;
+        // In Halbrente nimmt er sich vor, was dann zu ihm passt (P290). Wer ruhiger geworden ist, sucht sich keinen neuen großen Traum mehr (P289)
+        if (stand == Einstellung.Halbrente && K.Ruhm.ZielInHalbrente(wer, k.Halb) is { } nr && R.GibtZiel(nr)) { NimmTraum(wer, k, Fasse(wer, k, R.Ziel(nr), FesterBerg(wer, R.Ziel(nr), Wuerfel.Random()))); k.Aufgegeben = false; Melde(new TraumGeaendert(wer, alt, k.Traum!.Vorsatz)); return true; } if (stand == Einstellung.Ruhiger) { k.Aufgegeben = true; return false; }
+        var l = Traeume(wer, k, Wesen(wer), ausser == 0 ? k.Zuletzt : ausser); if (l.Count == 0) { k.Aufgegeben = true; return false; } double wurf = Wuerfel.Random() * l.Sum(x => x.Gewicht); var wahl = l[^1]; foreach (var x in l) if ((wurf -= x.Gewicht) < 0) { wahl = x; break; }
         NimmTraum(wer, k, Fasse(wer, k, wahl.Ziel, FesterBerg(wer, wahl.Ziel, Wuerfel.Random()))); k.Aufgegeben = false; if (K.Heute != Karriereangaben.Beginn) Melde(new TraumGeaendert(wer, alt, k.Traum!.Vorsatz)); return true;
     }
 
@@ -244,7 +247,7 @@ public sealed partial class Planungsthema
     private void Gescheitert(int wer, Denkstand k, Vorsatzstand t, UInt128 w) { t.Gescheitert++; if (R.FragtSichNach(w) is { } n && t.Gescheitert % n == 0) FragtSich(wer); }
 
     /// <summary>
-    /// Will er noch? Der Körper und der Kopf entscheiden mit. ANNAHME: Bis das Thema Ruhm fragt, ob jemand ruhiger wird (P289), gibt er auf, wenn seine Verfassung unter 40 liegt, wenn ihm der Traum gefährlicher vorkommt, als er noch in Kauf nimmt, oder wenn er leicht zu entmutigen ist.
+    /// Will er noch? Der Körper und der Kopf entscheiden mit. Ob er überhaupt ruhiger wird, fragt danach das Thema Ruhm (P289). ANNAHME: Er gibt auf, wenn seine Verfassung unter 40 liegt, wenn ihm der Traum gefährlicher vorkommt, als er noch in Kauf nimmt, oder wenn er leicht zu entmutigen ist.
     /// </summary>
     private void FragtSich(int wer)
     {
@@ -253,7 +256,7 @@ public sealed partial class Planungsthema
     }
     private void GibtAuf(int wer, Denkstand k)
     {
-        if (k.Traum is not { } t) return; int nr = t.Nr; NimmTraum(wer, k, null); Enttaeuscht(wer, R.VerfassungAufgeben); foreach (var p in k.Plaene.Where(p => p.Art == Vorhabenart.Traum && p.Fahrt == 0).ToArray()) Streiche(k, p); if (SelbstDran(wer) || !NeuerTraum(wer, k, nr)) Melde(new TraumGeaendert(wer, t.Vorsatz, null)); 
+        if (k.Traum is not { } t) return; int nr = t.Nr; NimmTraum(wer, k, null); k.Zuletzt = nr; Enttaeuscht(wer, R.VerfassungAufgeben); foreach (var p in k.Plaene.Where(p => p.Art == Vorhabenart.Traum && p.Fahrt == 0).ToArray()) Streiche(k, p); Melde(new TraumGeaendert(wer, t.Vorsatz, null)); if (!SelbstDran(wer)) DenktNach(wer, 30 + (int)Wuerfel.RandRange(60));
     }
     private double TraumGefahr(int wer, Denkstand k, Vorsatzstand t)
     {
@@ -269,7 +272,7 @@ public sealed partial class Planungsthema
 
     private void AndererWarSchneller(int wer, string ziel)
     {
-        if (!_kopf.TryGetValue(wer, out var k) || k.Traum is not { } t || t.Berg != ziel || K.Ruhm.ChronikAm(ziel).Any(e => e.Art == Chronikart.Erstbesteigung && e.Wer.Contains(wer))) return; var w = Wesen(wer); bool eigeneArt = Routen(ziel).Any(r => !r.Route.Bekannt && Luft(wer, r.Route) >= 0) || !R.Hat(w, "nie winter");
+        if (!_kopf.TryGetValue(wer, out var k) || k.Traum is not { } t || t.Berg != ziel || K.Ruhm.ChronikAm(ziel).Any(e => e.Art == Chronikart.Erstbesteigung && e.Wer.Contains(wer))) return; var w = Wesen(wer); bool eigeneArt = Routen(ziel).Any(r => !r.Route.Bekannt && Luft(wer, r.Route) >= 0) || !R.Hat(w, "nie winter") && K.Ruhm.NochOffen(ziel).Contains(Chronikart.ErsteImWinter);
         var (weg, verfassung, schritte) = R.WarSchneller(SchritteZu(wer, k, t), w, false, true, eigeneArt); Enttaeuscht(wer, verfassung); Melde(new AndererWarSchneller(wer, t.Vorsatz, weg)); if (SelbstDran(wer)) { FrageSchneller(wer, t, weg); return; } NachSchnellerem(wer, k, t, weg, schritte);
     }
     private void NachSchnellerem(int wer, Denkstand k, Vorsatzstand t, Traumweg weg, int schritte)
@@ -322,10 +325,10 @@ public sealed partial class Planungsthema
     }
     private Zielgewicht Gewicht(int wer, string ziel, string route) { var (a, b) = WieWichtig(wer, ziel, route); return a > b ? a : b; }
 
-    /// <summary>Wie viel er in Kauf nimmt, mit Familie und knappem Geld (P170, P269, P270). In Halbrente nur noch so viel wie beim Training (P213).</summary>
+    /// <summary>Wie viel er in Kauf nimmt, mit Familie und knappem Geld (P170, P269, P270). Wer ruhiger geworden ist, höchstens so viel wie bei einem großen Projekt, in Halbrente nur noch so viel wie beim Training (P213, P289).</summary>
     private double Grenze(int wer, UInt128 w, Zielgewicht z, bool neuland = false)
     {
-        if (K.Ruhm.Stand(wer) == Karrierestand.Halbrente) z = Zielgewicht.Training; bool kinder = K.Beziehungen.Kinder(wer) > 0, partner = K.Beziehungen.HatPartner(wer); return R.Grenze(w, z, neuland, !kinder && !partner ? 1 : R.Familie(w, Bedeutung(wer), kinder, partner, MussVerdienen(wer)));
+        var stand = K.Ruhm.Einstellung(wer); if (stand >= Einstellung.Halbrente) z = Zielgewicht.Training; else if (stand == Einstellung.Ruhiger && z > Zielgewicht.Gross) z = Zielgewicht.Gross; bool kinder = K.Beziehungen.Kinder(wer) > 0, partner = K.Beziehungen.HatPartner(wer); return R.Grenze(w, z, neuland, !kinder && !partner ? 1 : R.Familie(w, Bedeutung(wer), kinder, partner, MussVerdienen(wer)));
     }
     /// <summary>Lebt er vom Klettern, und reicht das Geld kein Jahr (P270)?</summary>
     private bool MussVerdienen(int wer) { if (K.Geld.Beruf(wer) != "PROFESSIONAL_CLIMBER") return false; var h = K.Geld.Haushalt(wer); return K.Geld.Konto(wer) + K.Geld.Klettergeld(wer) < R.KnappMonate * (h.Wohnkosten + h.Leben + h.Raten); }

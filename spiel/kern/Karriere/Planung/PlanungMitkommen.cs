@@ -5,7 +5,7 @@ namespace MountainMaster.Kern.Karriere.Planung;
 // Mitkommen und absagen (WM3.4: P84, P149, P233, P235, P247, P298)
 public sealed partial class Planungsthema
 {
-    private void VerbindeMitkommen() => K.Fragen.BeiAntwort("planung/mitkommen", (f, wahl) => { var a = f.Angabe.Split('|'); Antworte(K.Spieler, f.Von, a[0], a[1], f.Zahl, new Zusage(wahl == 0, wahl == 0 ? Neingrund.Keiner : Neingrund.AnderePlaene)); });
+    private void VerbindeMitkommen() => K.Fragen.BeiAntwort("planung/mitkommen", (f, wahl) => { int i = f.Angabe.LastIndexOf('|'); Antworte(K.Spieler, f.Von, f.Angabe[..i], f.Angabe[(i + 1)..], f.Zahl, new Zusage(wahl == 0, wahl == 0 ? Neingrund.Keiner : Neingrund.AnderePlaene)); });
 
     // ---- Wann einer Ja sagt (P298) ---------------------------------------------------------------------------------------------------------------
 
@@ -48,7 +48,7 @@ public sealed partial class Planungsthema
     {
         var schon = new HashSet<int> { wer }; var l = K.Beziehungen.Bekannte(wer).OrderByDescending(x => (K.Kern.Seilpartner.Fest(wer, x) || K.Leute.PartnerAmAnfang(wer) == x ? 1000 : 0) + K.Beziehungen.Sympathie(wer, x)).ThenBy(x => x).ToArray(); foreach (int x in l) if (schon.Add(x)) yield return x;
         foreach (int x in l.Take(5)) if (K.Beziehungen.Vertrauen(x, wer) >= 50) foreach (int y in K.Beziehungen.Bekannte(x).OrderByDescending(y => K.Beziehungen.Sympathie(x, y)).ThenBy(y => y).Take(5)) if (schon.Add(y) && ErreichbarTrotzMauer(wer, y)) yield return y;
-        if (K.Ruhm.Ansehen(wer) < 300) yield break; string land = Wer(wer).Land; if (_landsleute.GetValueOrDefault(land) is not { Count: > 0 } zufall) yield break; for (int i = 0; i < 4; i++) { int y = zufall[(int)Wuerfel.RandRange(zufall.Count)]; if (K.Bestand.Lebt(y) && schon.Add(y) && K.Ruhm.Ansehen(y) < (K.Ruhm.Ansehen(wer) >= 1000 ? double.MaxValue : 1000)) yield return y; }
+        double gehoer = K.Ruhm.Gehoer(wer); if (gehoer < 300) yield break; string land = Wer(wer).Land; if (_landsleute.GetValueOrDefault(land) is not { Count: > 0 } zufall) yield break; for (int i = 0; i < 4; i++) { int y = zufall[(int)Wuerfel.RandRange(zufall.Count)]; if (K.Bestand.Lebt(y) && schon.Add(y) && K.Ruhm.Ansehen(y) < (gehoer >= 1000 ? double.MaxValue : 1000)) yield return y; }
     }
     /// <summary>Kletterer aus der Sowjetunion und China erreicht bis 1989 niemand von außen (P83).</summary>
     private bool ErreichbarTrotzMauer(int a, int b) => Wer(a).Land == Wer(b).Land || !Startregeln.Staatskader(Wer(b).Land, K.Heute.Year) && !Startregeln.Staatskader(Wer(a).Land, K.Heute.Year);

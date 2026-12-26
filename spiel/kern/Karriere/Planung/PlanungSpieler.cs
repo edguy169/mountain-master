@@ -8,10 +8,10 @@ public sealed partial class Planungsthema
     private void VerbindeSpieler()
     {
         Faellig("planung/spieler", _ => { if (_kopf.GetValueOrDefault(K.Spieler) is not null && K.SpielerLebt) { FrageNachTraum(K.Spieler); SchlagVor(K.Spieler); } }); Faellig("planung/vorschlag", _ => SchlagVor(K.Spieler));
-        K.Fragen.BeiAntwort("planung/traum", (f, wahl) => { var nr = f.Angabe.Split('|'); if (wahl < nr.Length) { var x = nr[wahl].Split(':'); SetzeTraum(K.Spieler, new Vorsatz(int.Parse(x[0], System.Globalization.CultureInfo.InvariantCulture), x[1])); } });
+        K.Fragen.BeiAntwort("planung/traum", (f, wahl) => { var nr = f.Angabe.Split('\n'); if (wahl < nr.Length) { var x = nr[wahl].Split(':', 2); SetzeTraum(K.Spieler, new Vorsatz(int.Parse(x[0], System.Globalization.CultureInfo.InvariantCulture), x[1])); } });
         K.Fragen.BeiAntwort("planung/noch", (_, wahl) => { if (wahl == 1 && _kopf.TryGetValue(K.Spieler, out var k)) { GibtAuf(K.Spieler, k); FrageNachTraum(K.Spieler); } });
         K.Fragen.BeiAntwort("planung/schneller", (f, wahl) => { if (!_kopf.TryGetValue(K.Spieler, out var k) || k.Traum is not { } t) return; if (wahl == 2) { NimmTraum(K.Spieler, k, null); Melde(new TraumGeaendert(K.Spieler, t.Vorsatz, null)); FrageNachTraum(K.Spieler); } else { Streiche(_alsErster, t.Berg, K.Spieler); t.EigeneArt = wahl == 1 ? 1 : 3; } });
-        K.Fragen.BeiAntwort("planung/tour", (f, wahl) => { var l = f.Angabe.Split('|'); if (wahl < l.Length && _kopf.ContainsKey(K.Spieler)) Plane(K.Spieler, Lies(l[wahl])); else Merke(K.Heute.AddDays(60), "planung/vorschlag", K.Spieler); });
+        K.Fragen.BeiAntwort("planung/tour", (f, wahl) => { var l = f.Angabe.Split('\n'); if (wahl < l.Length && _kopf.ContainsKey(K.Spieler)) Plane(K.Spieler, Lies(l[wahl])); else Merke(K.Heute.AddDays(60), "planung/vorschlag", K.Spieler); });
         K.Fragen.BeiAntwort("planung/weiter", (f, wahl) => { if (wahl != 0 || K.Fahrten.Finde((int)f.Zahl) is not { Stand: Fahrtstand.Rueckreise } alt) return; var v = Lies(f.Angabe); if (BesteWahl(K.Spieler, v.Ziel, v.Route) is { } x) Weiter(alt, x, v.Ab, v.Tage); });
         K.Fragen.BeiAntwort("planung/zweiter", (f, wahl) => { if (!_kopf.TryGetValue(f.Von, out var k) || k.Plaene.FirstOrDefault(p => p.Nr == f.Zahl) is not { Fahrt: 0 } p) return; if (wahl != 0 || !K.SpielerLebt || Datum(p.Ab) <= K.Heute || K.Fahrten.Plane(new Fahrtplan(Kennung, Art(R.Berg(p.Ziel)), p.Ziel, p.Route, f.Von, new[] { f.Von, K.Spieler }, Datum(p.Ab), p.Tage)).Fahrt is not { } neu) { k.Plaene.Remove(p); Melde(new Abgesagt(K.Spieler, f.Von, p.Ziel, Neingrund.AnderePlaene)); return; } p.Fahrt = neu.Nr; Notiere(neu, p.Nr, p.Art); Melde(new Zugesagt(K.Spieler, f.Von, p.Ziel)); });
         // Ein fester Partner im Wochenplan (P85): Er kommt jede Woche mit in den Klettergarten, solange er kann und mag
@@ -26,7 +26,7 @@ public sealed partial class Planungsthema
 
     private void FrageNachTraum(int wer)
     {
-        var l = Traumvorschlaege(wer); if (l.Count == 0 || !K.SpielerLebt) return; K.Fragen.Stelle("planung/traum", TextRef.Von("karriere_planung.frage_traum"), l.Select(Zielname).Append(TextRef.Von("karriere_planung.ohne_traum")).ToArray(), 0, l.Count, K.Heute.AddDays(30), 0, 0, string.Join('|', l.Select(v => v.Nr.ToString(System.Globalization.CultureInfo.InvariantCulture) + ":" + v.Berg)));
+        var l = Traumvorschlaege(wer); if (l.Count == 0 || !K.SpielerLebt) return; K.Fragen.Stelle("planung/traum", TextRef.Von("karriere_planung.frage_traum"), l.Select(Zielname).Append(TextRef.Von("karriere_planung.ohne_traum")).ToArray(), 0, l.Count, K.Heute.AddDays(30), 0, 0, string.Join('\n', l.Select(v => v.Nr.ToString(System.Globalization.CultureInfo.InvariantCulture) + ":" + v.Berg)));
     }
 
     public void SetzeTraum(int wer, Vorsatz? traum)
@@ -44,8 +44,9 @@ public sealed partial class Planungsthema
 
     // ---- Was er als Nächstes tun könnte ----------------------------------------------------------------------------------------------------------------
 
-    private static string Schreibe(Tourvorschlag t) => string.Join(';', (int)t.Art, t.Ziel, t.Route, Tag(t.Ab), t.Tage, t.Kosten, string.Join(',', t.Mit));
-    private static Tourvorschlag Lies(string s) { var a = s.Split(';'); int I(int i) => int.Parse(a[i], System.Globalization.CultureInfo.InvariantCulture); return new((Vorhabenart)I(0), a[1], a[2], Datum(I(3)), I(4), I(5), a[6].Length == 0 ? Array.Empty<int>() : a[6].Split(',').Select(x => int.Parse(x, System.Globalization.CultureInfo.InvariantCulture)).ToArray()); }
+    // In Kennungen von Bergen kommen auch Leerzeichen und Striche vor, deshalb trennen Tabulator und Zeilenende
+    private static string Schreibe(Tourvorschlag t) => string.Join('\t', (int)t.Art, t.Ziel, t.Route, Tag(t.Ab), t.Tage, t.Kosten, string.Join(',', t.Mit));
+    private static Tourvorschlag Lies(string s) { var a = s.Split('\t'); int I(int i) => int.Parse(a[i], System.Globalization.CultureInfo.InvariantCulture); return new((Vorhabenart)I(0), a[1], a[2], Datum(I(3)), I(4), I(5), a[6].Length == 0 ? Array.Empty<int>() : a[6].Split(',').Select(x => int.Parse(x, System.Globalization.CultureInfo.InvariantCulture)).ToArray()); }
 
     /// <summary>Der Reihe nach wie bei allen anderen (P217): zuerst der Traum, dann ein großes Projekt, dann eine Tour im nächsten halben Jahr. Mit Leuten, die Ja sagen würden. Rechnet nur, plant nichts.</summary>
     public IReadOnlyList<Tourvorschlag> Vorschlaege(int wer, int hoechstens = 3)
@@ -58,7 +59,7 @@ public sealed partial class Planungsthema
     private void SchlagVor(int wer)
     {
         if (!SelbstDran(wer) || !K.SpielerLebt || K.Fragen.Offen.Any(f => f.Art == "planung/tour")) return; var l = Vorschlaege(wer); if (l.Count == 0) { Merke(K.Heute.AddDays(30), "planung/vorschlag", wer); return; } var t = l.Select(v => TextRef.Von(v.Mit.Count > 0 ? "karriere_planung.vorschlag_mit" : "karriere_planung.vorschlag", ("tour", Routenname(v.Ziel, v.Route)), ("monat", T(Planungstexte.Monat(v.Ab.Month))), ("tage", v.Tage), ("kosten", v.Kosten), ("wer", string.Join(", ", v.Mit.Take(3).Select(m => K.Bestand[m].Name)))));
-        K.Fragen.Stelle("planung/tour", TextRef.Von(l[0].Art switch { Vorhabenart.Traum => "karriere_planung.frage_tour_traum", Vorhabenart.Projekt => "karriere_planung.frage_tour_gross", _ => "karriere_planung.frage_tour" }), t.Append(TextRef.Von("karriere_planung.selbst_planen")).ToArray(), 0, l.Count, K.Heute.AddDays(14), 0, 0, string.Join('|', l.Select(Schreibe)));
+        K.Fragen.Stelle("planung/tour", TextRef.Von(l[0].Art switch { Vorhabenart.Traum => "karriere_planung.frage_tour_traum", Vorhabenart.Projekt => "karriere_planung.frage_tour_gross", _ => "karriere_planung.frage_tour" }), t.Append(TextRef.Von("karriere_planung.selbst_planen")).ToArray(), 0, l.Count, K.Heute.AddDays(14), 0, 0, string.Join('\n', l.Select(Schreibe)));
     }
 
     private Routenwahl? BesteWahl(int wer, string ziel, string route) { if (_kopf.GetValueOrDefault(wer) is not { } k || R.Finde(ziel) is not { } b || Route(ziel, route) is not { } r) return null; var kraft = Kraefte(wer); var (n, g) = WieGross(k, Wer(wer), b, r, false, false); return new Routenwahl(b, r, Luft(kraft, b, r.Route), 0, 1, 0, n, g, false, false); }

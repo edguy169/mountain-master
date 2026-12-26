@@ -31,6 +31,8 @@ internal sealed class Denkstand
     /// <summary>Von hier fährt er gleich weiter (P226), leer sonst.</summary>
     public string Dort = "";
     public long Naechste; public bool Aufgegeben; public int GefragtAm;
+    /// <summary>Wie viele Ziele er in Halbrente schon hinter sich hat (P290), und der Traum, den er zuletzt aufgegeben hat.</summary>
+    public int Halb, Zuletzt;
 
     // Kennungen von Bergen und Routen stehen im Spielstand nur einmal, hier nur ihre Nummer
     public JsonArray Schreibe(Func<string, int> nr)
@@ -38,7 +40,7 @@ internal sealed class Denkstand
         JsonArray Vs(Vorsatzstand v) => new(v.Nr, nr(v.Berg), nr(v.Route), v.Schritte, v.Seit, v.Gescheitert, v.Zahl, v.EigeneArt, new JsonArray(v.Geschafft.SelectMany(g => new JsonNode?[] { nr(g.Was), g.Tag }).ToArray()));
         return new JsonArray(Stufe, Hoch, (int)Kennt, Traum is null ? null : Vs(Traum), new JsonArray(Kleine.Select(v => (JsonNode?)Vs(v)).ToArray()),
             new JsonArray(Plaene.Select(p => (JsonNode?)new JsonArray(p.Nr, (int)p.Art, nr(p.Ziel), nr(p.Route), p.Ab, p.Tage, p.Fahrt, p.Verschoben, p.Kosten, p.Vormerkung)).ToArray()),
-            new JsonArray(Merkliste.SelectMany(m => new JsonNode?[] { nr(m.Ziel), nr(m.Route), m.Gescheitert }).ToArray()), new JsonArray(Oben.Select(o => (JsonNode?)nr(o)).ToArray()), nr(Dort), Naechste, Aufgegeben ? 1 : 0, GefragtAm);
+            new JsonArray(Merkliste.SelectMany(m => new JsonNode?[] { nr(m.Ziel), nr(m.Route), m.Gescheitert }).ToArray()), new JsonArray(Oben.Select(o => (JsonNode?)nr(o)).ToArray()), nr(Dort), Naechste, Aufgegeben ? 1 : 0, GefragtAm, Halb, Zuletzt);
     }
 
     public static Denkstand Lies(JsonArray a, IReadOnlyList<string> namen)
@@ -49,7 +51,7 @@ internal sealed class Denkstand
         {
             Stufe = I(a[0]), Hoch = I(a[1]), Kennt = (Erstmal)I(a[2]), Traum = a[3] is JsonArray t ? Vs(t) : null, Kleine = a[4]!.AsArray().Select(v => Vs(v!.AsArray())).ToList(),
             Plaene = a[5]!.AsArray().Select(p => new Planstand { Nr = p![0]!.GetValue<long>(), Art = (Vorhabenart)I(p[1]), Ziel = N(p[2]), Route = N(p[3]), Ab = I(p[4]), Tage = I(p[5]), Fahrt = I(p[6]), Verschoben = I(p[7]), Kosten = I(p[8]), Vormerkung = p[9]!.GetValue<long>() }).ToList(),
-            Merkliste = a[6]!.AsArray().Chunk(3).Select(m => (N(m[0]), N(m[1]), I(m[2]))).ToList(), Oben = a[7]!.AsArray().Select(N).ToList(), Dort = N(a[8]), Naechste = a[9]!.GetValue<long>(), Aufgegeben = I(a[10]) == 1, GefragtAm = I(a[11]),
+            Merkliste = a[6]!.AsArray().Chunk(3).Select(m => (N(m[0]), N(m[1]), I(m[2]))).ToList(), Oben = a[7]!.AsArray().Select(N).ToList(), Dort = N(a[8]), Naechste = a[9]!.GetValue<long>(), Aufgegeben = I(a[10]) == 1, GefragtAm = I(a[11]), Halb = I(a[12]), Zuletzt = I(a[13]),
         };
     }
 }
