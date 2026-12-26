@@ -48,6 +48,18 @@ public static class EichenTests
         Console.WriteLine($"       {lasten} Lasten hoch oben, davon {hintereinander} am Tag nach der letzten"); Ist.Wahr(lasten > 20, "oben wird getragen"); Ist.Wahr(hintereinander < .15 * lasten, "fast nie zwei Tage nacheinander");
     }
 
+    /// <summary>Wer allein mit Lagern loszieht, bekommt jeden Tag gesagt, was zu tun ist, und kommt auch voran (gemeldet an der Nose, 26.12.2026: Es hieß immer nur Rest, und die Arbeit am Weg zählte nicht).</summary>
+    [Pruefung]
+    public static void Allein_mit_Lagern_geht_es_voran()
+    {
+        int lager = 0, oben = 0; for (int nr = 1; nr <= 12; nr++)
+        {
+            var e = ExpeditionTests.Neu(nr, 1, 0, tage: 60, koennen: 8, flasche: false, spieler: 1, basis: 4500, gipfel: 6500); bool dran = false; while (e.Stand == Expeditionsstand.Laeuft) { dran |= e.Vorschlag().Any(a => a.Was == Tagwerk.WegVorbereiten); e.Tag(); }
+            Ist.Wahr(dran, $"Lauf {nr}: der Weg wird vorgeschlagen"); if (e.Lager.Skip(1).Any(l => l.Steht)) lager++; if (e.Oben.Contains(1)) oben++;
+        }
+        Ist.Wahr(lager >= 10 && oben >= 6, $"von 12 stellen {lager} ein Lager auf und {oben} kommen hinauf");
+    }
+
     /// <summary>Zu zweit, der Spieler leitet, und der andere will nicht mehr mit: Das Spiel fragt, statt die Expedition zu beenden. Sagt er ja, versucht er es allein, sagt er nein, ist Schluss. Leitet er nicht, bleibt alles wie bisher.</summary>
     [Pruefung]
     public static void Der_andere_will_nicht_mit()

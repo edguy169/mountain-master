@@ -21,7 +21,8 @@ public sealed partial class Expedition
     /// <summary>Der Spieler leitet, und außer ihm geht keiner mehr mit: Geht er allein weiter, oder bricht er ab? Antwort über <see cref="GehtAllein"/>.</summary>
     public bool AlleinFrage { get; private set; }
     /// <summary>Er hat sich entschieden, allein weiterzugehen.</summary>
-    public bool Allein { get; private set; }
+    public bool Allein { get => _allein || Leute.Count == 1; private set => _allein = value; }      // wer schon allein losgezogen ist, hat sich damit entschieden (P309)
+    private bool _allein;
     public void GehtAllein(bool ja) { if (!AlleinFrage) return; AlleinFrage = false; if (ja) Allein = true; else Schluss(Leute.Any(l => l.WarOben) ? Expeditionsstand.Fertig : Expeditionsstand.KeinerMehrFuerDenGipfel); }
     private bool FragtAllein() { if (Allein || Leute.Count < 2 || !Chef.M.Spieler || Chef.WarOben || Chef.BleibtUnten) return false; AlleinFrage = true; return true; }
     /// <summary>So viele müssen es mindestens sein, um am Weg zu arbeiten. ANNAHME: Wer sich entschieden hat, allein weiterzugehen, bereitet auch den Weg allein vor, so langsam wie zu zweit.</summary>
