@@ -16,6 +16,8 @@ public sealed class Fixseilstueck
     public bool SchadenSichtbar { get; internal set; }
     /// <summary>Bis zu dieser Woche nach dem Legen ist gerechnet, wie es gealtert ist.</summary>
     internal int Woche { get; set; }
+    /// <summary>In dieser Woche ist zuletzt etwas mit ihm passiert. Nur sie steht im Spielstand, denn wie oft jemand nachgesehen hat, ändert am Seil nichts.</summary>
+    internal int Fest { get; set; }
     /// <summary>Minute seit Weltbeginn, zu der es jemand aus dem Schnee gegraben hat, 0 wenn nie.</summary>
     internal int Frei { get; set; }
     /// <summary>Wie oft es sein Gewicht nicht hält, wenn sich jemand dranhängt.</summary>
@@ -94,7 +96,7 @@ public sealed class Fixseile
         while (s.Woche < bis && s.Zustand != Geraetezustand.Kaputt)
         {
             long stelle = (long)s.Nr << 20 | (uint)++s.Woche;
-            if (_altern[stelle] < p) { s.Zustand++; s.SchadenSichtbar = _sichtbar[stelle] >= R.Versteckt; }
+            if (_altern[stelle] < p) { s.Zustand++; s.SchadenSichtbar = _sichtbar[stelle] >= R.Versteckt; s.Fest = s.Woche; }
         }
         s.Woche = Math.Max(s.Woche, bis);
     }
@@ -120,9 +122,9 @@ public sealed class Fixseile
     public bool Steinschlag(int feld) { if (!_amFeld.TryGetValue(feld, out var s)) return false; Entferne(s[0]); return true; }
 
     /// <summary>Ein Schaden, etwa durch einen Stein.</summary>
-    public void Beschaedige(Fixseilstueck s, bool sichtbar) { if (s.Zustand < Geraetezustand.Kaputt) s.Zustand++; s.SchadenSichtbar = sichtbar; }
+    public void Beschaedige(Fixseilstueck s, bool sichtbar) { if (s.Zustand < Geraetezustand.Kaputt) s.Zustand++; s.SchadenSichtbar = sichtbar; s.Fest = s.Woche; }
     /// <summary>Ausgebessert ist es an diesem Tag wieder gut. Die Wochen bis dahin sind damit abgegolten und werden nicht später nachgeholt.</summary>
-    public void BessereAus(Stelle st, DateOnly tag) { foreach (var s in An(st, tag)) { s.Zustand = Geraetezustand.Gut; s.SchadenSichtbar = false; s.Frei = Welt.Schnee.Minute(tag, 24); } }
+    public void BessereAus(Stelle st, DateOnly tag) { foreach (var s in An(st, tag)) { s.Zustand = Geraetezustand.Gut; s.SchadenSichtbar = false; s.Fest = s.Woche; s.Frei = Welt.Schnee.Minute(tag, 24); } }
 
     /// <summary>
     /// Bemerkt er den Schaden (P99)? Sichtbares sieht jeder, der daran geht, je nach Risikoeinschätzung. Versteckte Schäden findet nur, wer gezielt prüft. Einmal je Kletterer, Stück und Tag.
@@ -156,7 +158,7 @@ public sealed class Fixseile
     public JsonObject Speichern() => new()
     {
         ["naechste"] = _naechste,
-        ["stuecke"] = new JsonArray(_stuecke.Values.Select(s => (JsonNode?)new JsonArray(s.Nr, s.Feld, s.Gelegt, (int)s.Zustand, s.SchadenSichtbar ? 1 : 0, s.Woche, s.Frei)).ToArray()),
+        ["stuecke"] = new JsonArray(_stuecke.Values.Select(s => (JsonNode?)new JsonArray(s.Nr, s.Feld, s.Gelegt, (int)s.Zustand, s.SchadenSichtbar ? 1 : 0, s.Fest, s.Frei)).ToArray()),
         ["felder"] = new JsonArray(_amFeld.OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Value.Prepend(p.Key).Select(i => (JsonNode?)i).ToArray())).ToArray()),
     };
     public void Laden(JsonObject o)
@@ -166,7 +168,7 @@ public sealed class Fixseile
         {
             int Z(int i) => e![i]!.GetValue<int>();
             if (Z(1) < 0 || Z(1) >= _welt.Gelaende.N) throw new InvalidDataException("Seil auf einem Feld, das es nicht gibt");
-            _stuecke[Z(0)] = new Fixseilstueck { Nr = Z(0), Feld = Z(1), Gelegt = Z(2), Zustand = (Geraetezustand)Z(3), SchadenSichtbar = Z(4) != 0, Woche = Z(5), Frei = e!.AsArray().Count > 6 ? Z(6) : 0 };        // ältere Spielstände kennen das Ausgraben noch nicht
+            _stuecke[Z(0)] = new Fixseilstueck { Nr = Z(0), Feld = Z(1), Gelegt = Z(2), Zustand = (Geraetezustand)Z(3), SchadenSichtbar = Z(4) != 0, Woche = Z(5), Fest = Z(5), Frei = e!.AsArray().Count > 6 ? Z(6) : 0 };        // ältere Spielstände kennen das Ausgraben noch nicht
         }
         foreach (var e in o["felder"]!.AsArray())
         {
