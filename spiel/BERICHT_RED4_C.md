@@ -4,7 +4,7 @@
 
 Schwere: A stürzt ab oder zerstört, B Regel falsch oder fehlt, C Kleinigkeit.
 
-Bisher: 2 A, 13 B, 1 C. Dazu 1 A als Nebenfund außerhalb des Auftrags.
+Bisher: 2 A, 15 B, 1 C. Dazu 1 A als Nebenfund außerhalb des Auftrags.
 
 ## Funde
 
@@ -120,6 +120,20 @@ Bisher: 2 A, 13 B, 1 C. Dazu 1 A als Nebenfund außerhalb des Auftrags.
 * Nachstellen: Saat 7, deutsche Spielerin, am 19.12.1980 speichern und laden. Nach höchstens 20 Tagen zieht eine Figur in der geladenen Welt in eine andere Gegend als in der durchgelaufenen (Silvretta statt Walliser Alpen). 1 von 52 Proben.
 * Inzwischen behoben in `cffa232c`. Gegengeprüft: mit dieser Korrektur auf dem Prüfstand 0 von 52 anders.
 
+### F17 (B) Beim Kind zählt nicht der berühmtere Elternteil, sondern die Mutter
+
+* Stelle: `Ruhm/RuhmEhrung.cs` Zeile 49 `Gehoer` nimmt nur `Elternteil(wer)`. Das ist ein einziger Eintrag, und klettern beide Eltern, ist es immer die Mutter (`Leute/LeuteKinder.cs` Zeile 22, `Beziehungen/Familie.cs` Zeile 250). Die Meldung „fängt an zu klettern“ (`Ruhm/RuhmNews.cs` Zeile 27) rechnet genauso.
+* Erwartet: Konzept P197 (Zeile 11442): Für das Kind zählt bis 25 das Lebenswerk des berühmteren Elternteils.
+* Folge: Ist der Vater die Legende und die Mutter eine unbekannte Kletterin, hört niemand auf das Kind, und seine Einladungen und die Meldung bleiben aus. Aus dem Code gelesen.
+* Vorschlag: Bei beiden das größere Lebenswerk nehmen (über den Partner bei der Geburt).
+
+### F18 (B) Wird die Fahrt abgesagt, ist das Geld für den Partner im Basislager weg
+
+* Stelle: `Beziehungen/Privatleben.cs` Zeile 590 bis 592 `NimmtPartnerMit` zahlt Selbstkosten und Reise sofort mit `Geld.Zahle`, am Kostentopf der Fahrt vorbei. Bei `FahrtGeplatzt` (Zeile 87) kommt nichts zurück.
+* Nachstellen: Saat 3, Spieler leitet eine Nanga-Expedition, Partnerin klettert nicht, „komm mit“ wählen, Fahrt absagen. Konto 201.359, nach der Zusage 199.092, nach der Absage weiter 199.092.
+* Erwartet: Konzept (bei den Absagen): Bis zur Abreise ist alles bis auf die Ausrüstung zurückzuholen. Die Kletterer bekommen ihr Geld zurück.
+* Vorschlag: Den Betrag merken und bei Absage zurückgeben, oder erst bei der Abreise abbuchen.
+
 ## Nebenfund außerhalb des Auftrags
 
 ### N1 (A) Absturz am Berg beim Anrufen um Hilfe
@@ -132,7 +146,7 @@ Bisher: 2 A, 13 B, 1 C. Dazu 1 A als Nebenfund außerhalb des Auftrags.
 ## Was geprüft wurde
 
 * Alle Dateien in `Beziehungen`, `Ruhm`, `Planung` und die drei Anschlüsse ganz gelesen.
-* Punkt 1 (ganze Welten) läuft, Punkt 2 und 6 großteils gemacht, 3, 4, 5, 7 folgen.
+* Punkt 1 und 2 laufen noch, 3, 5, 6 gemacht, 4 teilweise, 7 läuft.
 
 ## Bekannt, kein Fund
 
