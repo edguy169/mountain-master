@@ -45,7 +45,7 @@ def fotos_nachtraege(deutsch,w,h):
         if await lade('sturm'):await seite('sturm');await s.irgendwohin(merk='antwort0');await s.pruefe(f'{wie} nach dem Sturm')
         if await lade('allein'):await seite('allein');await s.irgendwohin(merk='antwort0');await s.pruefe(f'{wie} allein weiter')
         if await lade('pendel'):
-            await seite('pendeln');n=t='Hinüberpendeln' if deutsch else 'Swing across';ok(await g.locator('button',has_text=t).count()==1,f'{wie}, ein Knopf zum Hinüberpendeln');await s.irgendwohin(css=f'button:has-text("{t}")');await seite('gependelt')
+            await seite('pendeln');n=t='Hinüberpendeln' if deutsch else 'Swing across';ok(await g.locator('button',has_text=t).count()==1,f'{wie}, ein Knopf zum Hinüberpendeln');zeit=await s.text(f'button:has-text("{t}") .zeit');oben=await s.text('.bisziel');ok(('Minuten' if deutsch else 'minutes') in zeit and ('bis oben' if deutsch else 'to the top') in oben and not any(('bis oben' if deutsch else 'to the top') in x for x in await g.locator('.antworten .zeit').all_inner_texts()),f'{wie}, am Knopf "{zeit}", einmal darüber "{oben}"');await s.irgendwohin(css=f'button:has-text("{t}")');await seite('gependelt')
         ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:3]));await g.close()
     return lauf
 

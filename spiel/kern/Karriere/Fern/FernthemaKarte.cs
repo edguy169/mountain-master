@@ -46,7 +46,7 @@ public sealed partial class Fernthema
     {
         var k = K.Kern; if (Hier is not { } karte || k.Welt is null || !HatKarte(karte, k)) return; var g = Gegend(karte); var b = g.Blatt(_regal); var h = k.Unterwegs.Rechnung.Stecken!.Speichern(); var linien = h["linien"]!.AsObject();
         // Haken auf eigenen Linien bleiben nur, wenn aus der Linie eine Route wurde. Dann kennt sie das Blatt
-        foreach (var (id, _) in linien.ToArray()) if (b.Route(id) is null) linien.Remove(id); h["neu"] = new JsonObject(); g.Neu(); g.Zustand.SeileBis = K.Heute.DayNumber; g.Zustand.Haken = linien.Count == 0 ? null : h; g.Zustand.Seile = k.Unterwegs.Fixseile.Anzahl == 0 ? null : Bergzustand.SeilePlus(null, k.Unterwegs.Fixseile.Speichern(), Welt.Wetter.TagNr(K.Heute) - R.SeileTage); g.Zustand.Spur = k.Welt.Spuren.Abzug(); g.Zustand.Lager = Bergzustand.LagerUm(k.Lagerbuch.Speichern()["liste"], f => f, null, Welt.Wetter.TagNr(K.Heute) - R.SeileTage);
+        foreach (var (id, _) in linien.ToArray()) if (b.Route(id) is null) linien.Remove(id); h["neu"] = new JsonObject(); g.Neu(); g.Zustand.SeileBis = k.Unterwegs.Fixseile.Anzahl > 0 ? K.Heute.DayNumber : 0; g.Zustand.Haken = linien.Count == 0 ? null : h; g.Zustand.Seile = k.Unterwegs.Fixseile.Anzahl == 0 ? null : Bergzustand.SeilePlus(null, k.Unterwegs.Fixseile.Speichern(), Welt.Wetter.TagNr(K.Heute) - R.SeileTage); g.Zustand.Spur = k.Welt.Spuren.Abzug(); g.Zustand.Lager = Bergzustand.LagerUm(k.Lagerbuch.Speichern()["liste"], f => f, null, Welt.Wetter.TagNr(K.Heute) - R.SeileTage);
     }
     private bool HatKarte(string karte, Spielkern k) => _regal.Kopf(karte) is { } kopf && kopf.KartenN == k.Gelaende!.N && WetterDa(karte);
 

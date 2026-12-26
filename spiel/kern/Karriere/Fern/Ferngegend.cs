@@ -49,9 +49,10 @@ internal sealed class Ferngegend
     /// <remarks>Es wird immer hier nachgeholt und gemerkt, bevor jemand einen eigenen Kern für die Gegend bekommt. So wird kein Tag zweimal gerechnet (Anfrage 68).</remarks>
     public void HoleSeileNach(Karrierewelt w, Blattregal regal)
     {
-        int heute = w.Heute.DayNumber; if (Zustand.SeileBis >= heute) return;
-        if ((Offen || Zustand.Seile is not null) && Kern(w, regal) is { Unterwegs.Fixseile.Anzahl: > 0 } k) { var frueh = w.Heute.AddDays(-365); var von = Zustand.SeileBis > frueh.DayNumber ? DateOnly.FromDayNumber(Zustand.SeileBis) : frueh; k.HoleBergNach(von, w.Heute, von); }
-        Zustand.SeileBis = heute;
+        int heute = w.Heute.DayNumber; if (Zustand.SeileBis >= heute || !Offen && Zustand.Seile is null) return; var k = Kern(w, regal); var seile = k.Unterwegs.Fixseile;
+        if (seile.Anzahl > 0) { var frueh = w.Heute.AddDays(-365); var von = Zustand.SeileBis > frueh.DayNumber ? DateOnly.FromDayNumber(Zustand.SeileBis) : frueh; k.HoleBergNach(von, w.Heute, von); }
+        // Ohne Seile gibt es nichts zu merken. Der Tag stünde auch nicht im Spielstand, und nach dem Laden wäre etwas anders
+        Zustand.SeileBis = seile.Anzahl > 0 ? heute : 0;
     }
     /// <summary>Alte Spuren sind verweht und zugeschneit. Einmal am Tag, bevor dort jemand losgeht.</summary>
     public static void RaeumeAuf(Spielkern k, DateOnly tag) { if (k.Welt!.Spuren.Anzahl > 0) k.Welt.Spuren.RaeumeAuf(tag, 0); }
