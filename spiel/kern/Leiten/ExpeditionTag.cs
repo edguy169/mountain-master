@@ -102,14 +102,14 @@ public sealed partial class Expedition
         var oben = new List<Expeditionsteilnehmer>(t); double uhr = Aufbruch(t, von, bis, last, teil), rest = 0; for (int i = von; i < bis; i++) rest += Berg.Etappe(i, Heute, false).Stunden * oben.Max(Tempo) * (1 + .34 * last) * teil;
         for (int i = von; i < bis && oben.Count > 0; i++)
         {
-            var b = Berg.Etappe(i, Heute, false); double h = b.Stunden * oben.Max(Tempo) * (1 + .34 * last) * teil;
+            var b = Berg.Etappe(i, Heute, false); double h = b.Auf(oben.Max(Tempo)) * (1 + .34 * last) * teil;
             bool luft = MitLuft(i, i + 1, oben.Count); if (luft) Lager[i].Flaschen = Math.Max(0, Lager[i].Flaschen - oben.Count * h * Sauerstoff.JeStundeGehen / Sauerstoff.Voll);       // hoch oben gehen sie mit Flasche, wenn genug da sind
             foreach (var x in oben.ToArray())
             {
                 if (luft) { x.M.Koerper.Sauerstoff.Lade(); x.M.Koerper.Flasche = true; }
                 NutzeAb(x, b, oben, x.Heute == Tagwerk.WegVorbereiten); double eigen = h * Eigen(x, oben), ab = !legtAb || last <= OhneLast ? 1 : _abgelegt.Contains(x.Nummer) ? 0 : LegtAb(x, i, eigen, rest, last, uhr, b, luft);
                 if (ab > 0) Geht(x, i, i + 1, eigen * ab, uhr, last, b); if (ab < 1) { _abgelegt.Add(x.Nummer); if (x.M.Lebt) Geht(x, i, i + 1, eigen * (1 - ab) * (1 + .34 * OhneLast) / (1 + .34 * last), uhr + eigen * ab, OhneLast, b); } if (luft) { x.M.Koerper.Flasche = false; x.M.Koerper.Sauerstoff.Ablegen(0); }
-                if (zurueck && x.M.Lebt) Geht(x, i + 1, i, b.StundenHinunter * Tempo(x) * teil, uhr + h, 0, b);
+                if (zurueck && x.M.Lebt) Geht(x, i + 1, i, b.Ab(Tempo(x)) * teil, uhr + h, 0, b);
                 if (Trifft(x, b, uhr + h / 2, oben, teil, zurueck ? Richtung.HinUndHer : Richtung.Hinauf)) { oben.Remove(x); if (x.M.Lebt) x.Wo = i; }
                 else if (x.M.Koerper.Energie <= 5) { oben.Remove(x); x.Wo = i; Melde("berg.erschoepft", uhr + h, i, new[] { x.Nummer }); }
             }
@@ -188,7 +188,7 @@ public sealed partial class Expedition
         double langsam = begleitet is null ? 1 : Math.Max(1, Tempo(begleitet) / t.Max(Tempo)); int von = t[0].Wo; double uhr = von > bis ? Aufbruch(t, von, bis) : 7; foreach (var x in t) NimmtFlasche(x, von);
         for (int i = von; i > bis; i--)
         {
-            var b = Berg.Etappe(i - 1, Heute, false); double h = b.StundenHinunter * t.Where(x => x.M.Lebt).Select(Tempo).DefaultIfEmpty(1).Max() * langsam; if (uhr + h > 19 && i < von) break;      // weiter kommen sie heute nicht
+            var b = Berg.Etappe(i - 1, Heute, false); double h = b.Ab(t.Where(x => x.M.Lebt).Select(Tempo).DefaultIfEmpty(1).Max()) * langsam; if (uhr + h > 19 && i < von) break;      // weiter kommen sie heute nicht
             // Ein Lager weiter unten bleiben sie über Nacht, wenn einer sonst zusammenbräche. Nur ernst Kranke müssen weiter
             if (i < von && (Lager[i].Steht && Lager[i].Rationen >= t.Count || i > Fest && Lager[von].Rationen >= t.Count) && t.All(x => x.M.Koerper.Hoehenkrankheit < 72 && !Koerperregeln.HatOedem(x.M.Koerper)) && t.Any(x => x.M.Lebt && x.M.Koerper.Energie - Kraft(x, i, i - 1, h * Eigen(x, t), .2, b) < Basislager.BleibtUebrig / 2)) break;
             foreach (var x in t.Where(x => x.M.Lebt).ToArray()) { NutzeAb(x, b, t, false); Geht(x, i, i - 1, h * Eigen(x, t), uhr, .2, b); x.Wo = i - 1; Trifft(x, b, uhr + h / 2, t, b.Her is null ? .4 : 1, Richtung.Hinunter); } uhr += h; if (!t.Any(Geht)) break;
@@ -216,7 +216,7 @@ public sealed partial class Expedition
         }
         double vorrat = Lager[Letztes].Flaschen - FuerKranke(Letztes, t); bool luft = Plan.Flaschen && vorrat >= t.Count; var b = Berg.Etappe(Letztes, Heute, luft);
         double je = 0; if (luft) { je = Math.Min(2, Math.Floor(vorrat / t.Count)); foreach (var x in t) { for (int i = 0; i < je; i++) x.M.Koerper.Sauerstoff.Lade(); x.M.Koerper.Flasche = true; } Lager[Letztes].Flaschen -= je * t.Count; }
-        var chef = Jetzt(Chef); var pers = t.Select(Jetzt).ToArray(); var f = L.Gruppenfuehrer(pers, b.Schwerste, chef, b.Eis); var fuehrer = Von(f.Nummer); double hinauf = b.Stunden * t.Max(Tempo), hinunter = b.StundenHinunter * t.Max(Tempo);
+        var chef = Jetzt(Chef); var pers = t.Select(Jetzt).ToArray(); var f = L.Gruppenfuehrer(pers, b.Schwerste, chef, b.Eis); var fuehrer = Von(f.Nummer); double hinauf = b.Auf(t.Max(Tempo)), hinunter = b.Ab(t.Max(Tempo));
         double los = L.Aufbruch(f, hinauf, b.Gefroren * t.Max(Tempo)) ?? 0, umkehr = L.Umkehrzeit(f.Nummer == Leiter ? f : chef, 18.5, hinunter), oben = Math.Max(0, los) + hinauf * Dauert(); bool freund = f.Sympathie(chef) >= Leiterregeln.FreundAb;          // sein Wort gab er, als sie die Zeit ausmachten Melde("berg.umkehrzeit_ausgemacht", Math.Max(0, los), Letztes, werte: new object[] { umkehr }, dazu: Nr(t));
         void Schluss(bool geschafft, Umkehrgrund grund = Umkehrgrund.Keiner) { foreach (var x in t) LegtFlaschenAb(x); an.Zurueck = true; an.Geschafft = geschafft; an.Grund = grund; }
         Umkehrgrund Warum(double rest) => t.Any(x => !x.M.Lebt || Koerperregeln.Schlimmste(x.M.Koerper) >= Stufe.Mittel) ? Umkehrgrund.Unfall : t.Any(x => x.M.Koerper.Energie < 1.2 * Kosten(x, rest, hinunter, b)) ? Umkehrgrund.Kraft : Umkehrgrund.Verhaeltnisse;
@@ -306,10 +306,10 @@ public sealed partial class Expedition
         foreach (var x in Da.Where(x => !x.Hochtraeger && !x.M.Spieler && !x.WarOben && x.Wo >= Math.Max(1, Letztes - 1) && !an.Leute.Contains(x.Nummer) && heute[x.Nummer].Was is Tagwerk.Ruhen or Tagwerk.ZumLager).ToArray())
         {
             if (GiltAlsUnmoeglich?.Invoke(this, true) == true && !Visionaer(x)) continue;          // auf eigene Faust hieße ohne Flasche, daran denkt er nicht einmal (P195)
-            var p = Jetzt(x); var naehe = an.Leute.Select(n => x.M.Naehe(n)).Max(); var vorne = naehe == Naehe.Eng ? Leiterregeln.Vorne.Eng : RivaleVorne?.Invoke(this) == true ? Leiterregeln.Vorne.Rivale : naehe == Naehe.Freund ? Leiterregeln.Vorne.Freund : Leiterregeln.Vorne.Niemand; double hinauf = b.Stunden * Tempo(x), kosten = Kosten(x, hinauf, b.StundenHinunter * Tempo(x), b);
+            var p = Jetzt(x); var naehe = an.Leute.Select(n => x.M.Naehe(n)).Max(); var vorne = naehe == Naehe.Eng ? Leiterregeln.Vorne.Eng : RivaleVorne?.Invoke(this) == true ? Leiterregeln.Vorne.Rivale : naehe == Naehe.Freund ? Leiterregeln.Vorne.Freund : Leiterregeln.Vorne.Niemand; double hinauf = b.Auf(Tempo(x)), kosten = Kosten(x, hinauf, b.Ab(Tempo(x)), b);
             if (!L.Alleingang(p, Umstand(x, Letztes), Sicht(b, p, kosten <= 0 ? 9 : x.M.Koerper.Energie / kosten) with { Allein = true, Stunden = hinauf }, chef, x.M.Koerper.Hoehenkrankheit, x.Enttaeuscht, vorne)) continue;
             x.Heute = Tagwerk.AufEigeneFaust; Melde(vorne == Leiterregeln.Vorne.Niemand ? "berg.auf_eigene_faust" : "berg.hinterher", 9, x.Wo, new[] { x.Nummer }); Folge(x.Nummer, Leiter, Folgeart.AufEigeneFaust); NutzeAb(x, b, new[] { x }, false); Geht(x, Letztes, Letztes + 1, hinauf, 6, .2, b);
-            if (Trifft(x, b, 13, new[] { x }) || x.M.Koerper.Energie <= 8) { FehltEiner(new[] { x }); continue; } x.WarOben = true; Gipfel.Add((Heute, new[] { x.Nummer })); Melde("berg.gipfel", 15, Letztes, werte: new[] { Ort(Letztes + 1), 15.0 }, dazu: new[] { x.Nummer }); Geht(x, Letztes + 1, Letztes, b.StundenHinunter * Tempo(x), 15, .1, b); Trifft(x, b, 17, new[] { x }, .6); if (x.M.Lebt) x.Wo = Letztes; FehltEiner(new[] { x });
+            if (Trifft(x, b, 13, new[] { x }) || x.M.Koerper.Energie <= 8) { FehltEiner(new[] { x }); continue; } x.WarOben = true; Gipfel.Add((Heute, new[] { x.Nummer })); Melde("berg.gipfel", 15, Letztes, werte: new[] { Ort(Letztes + 1), 15.0 }, dazu: new[] { x.Nummer }); Geht(x, Letztes + 1, Letztes, b.Ab(Tempo(x)), 15, .1, b); Trifft(x, b, 17, new[] { x }, .6); if (x.M.Lebt) x.Wo = Letztes; FehltEiner(new[] { x });
         }
     }
 
@@ -330,7 +330,7 @@ public sealed partial class Expedition
         int unten = z - 1; while (unten > 0 && !Lager[unten].Steht) unten--;
         foreach (var x in hier.Where(x => x.M.Lebt))
         {
-            for (int i = z; i > unten && x.M.Lebt; i--) { var b = Berg.Etappe(i - 1, Heute, false); double h = b.StundenHinunter * Tempo(x) * (Berg.Wetter(Heute) == Phase.Sturm ? 1.5 : 1); Geht(x, i, i - 1, h, 29, .2, b); Trifft(x, b, 29 + h / 2, hier, b.Her is null ? .4 : 1, Richtung.Hinunter); }
+            for (int i = z; i > unten && x.M.Lebt; i--) { var b = Berg.Etappe(i - 1, Heute, false); double h = b.Ab(Tempo(x)) * (Berg.Wetter(Heute) == Phase.Sturm ? 1.5 : 1); Geht(x, i, i - 1, h, 29, .2, b); Trifft(x, b, 29 + h / 2, hier, b.Her is null ? .4 : 1, Richtung.Hinunter); }
             if (!x.M.Lebt) Stirbt(x, Todesgrund.Krankheit, 24, hier);
         }
     }

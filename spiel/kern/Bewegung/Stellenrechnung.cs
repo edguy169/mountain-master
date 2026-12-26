@@ -265,6 +265,18 @@ public sealed class Stellenrechnung
     /// Stunden am Fixseil (P2). Hinauf zählt es bis 60 Grad wie Gehen bergauf mit Wert 2, steiler gilt die Zeit ohne Seil der Stelle. Hinunter geht es halb so lang.
     /// Fürs Tempo zählen Ausdauer und Kraft.
     /// </summary>
+    /// <summary>Welcher Teil der Zeit am Fixseil wirklich Klettern ist. Nur den macht gute Ausdauer nicht schneller (EICHEN-D, Punkt 20).</summary>
+    public double FixseilKletterAnteil(Geher wer, Stelle st)
+    {
+        double m = R.SeilMischung(wer.Koennen(Faehigkeit.Ausdauer), wer.Koennen(Faehigkeit.Kraft)), ganz = 0, klettern = 0;
+        foreach (var g in st.Glieder)
+        {
+            int f = g.Feld, w = Schwerster(f); bool geht = G.Steil[f] <= R.Fixseil.SteilAb || w < 3;
+            double x = geht ? R.GehStunden(m, g.LaengeM, Math.Abs(g.Hoehenmeter)) * R.BodenMal(2, Untergrund.Fest, Schneestufe.Keiner, false) * R.HoeheMal(G.Z[f], wer.Koerper.Flasche, false) : R.KletterMinuten(Seilart.OhneSeil, w) / 60 * g.LaengeM / 100 * R.HoeheMal(G.Z[f], wer.Koerper.Flasche, true);
+            ganz += x; if (!geht) klettern += x;
+        }
+        return ganz <= 0 ? 0 : klettern / ganz;
+    }
     public double FixseilStunden(Geher wer, Stelle st, DateOnly tag, double uhr, bool abwaerts, double? last = null)
     {
         double m = R.SeilMischung(wer.Koennen(Faehigkeit.Ausdauer), wer.Koennen(Faehigkeit.Kraft)), t = 0;

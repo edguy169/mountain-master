@@ -148,6 +148,13 @@ public readonly record struct Etappenblick(double Stunden, double StundenHinunte
 {
     /// <summary>Was einem gewöhnlichen, ausgeruhten Kletterer allein hinauf und allein hinunter droht, null, wenn der Berg es nicht trennt.</summary>
     public Wegblick? Hin { get; init; } public Wegblick? Her { get; init; }
+    /// <summary>Stunden hinauf für einen mit diesem Tempo. Gute Ausdauer macht nur das Gehen schneller, wie lange er klettert, hängt an seinem Können (EICHEN-D, Punkt 20).</summary>
+    public double Auf(double tempo) => Stunden * Dehnt(tempo, Klettert);
+    public double Ab(double tempo) => StundenHinunter * Dehnt(tempo, KlettertAb);
+    private static double Dehnt(double tempo, double klettert) => tempo * (1 - Math.Clamp(klettert, 0, 1)) + Math.Max(1, tempo) * Math.Clamp(klettert, 0, 1);
+    /// <summary>Anteil der Zeit an Kletterstellen, hinauf und hinunter.</summary>
+    public double Klettert { get; init; }
+    public double KlettertAb { get; init; }
     /// <summary>Der schwerste Wert, wenn man an den Felsstellen Haken nimmt, 0 ohne Angabe.</summary>
     public double Haken { get; init; }
     /// <summary>Das schwerste Pendel, 0 ohne. Das übt man so oft, bis es klappt.</summary>

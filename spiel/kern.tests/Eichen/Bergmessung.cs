@@ -159,7 +159,7 @@ public static class Bergmessung
         flaschen = flaschen && new MountainMaster.Kern.Karriere.Fern.Fernregeln(haupt.Daten!["fern"]).MitFlaschen(g.Z[linie.Ziel], b.Jahr, l); var alle = new List<Mitglied>(); foreach (var q in l) { typeof(Kartei).GetMethod("Leihe", (System.Reflection.BindingFlags)(-1))!.Invoke(k.Kartei, new object[] { q }); k.Koerperregeln.BeginneTour(k.Koerper(q.Nummer), w, beginn, basis); var m = k.Mitglied(q.Nummer, Ausstattung.Neueste(k.Welt!.Jahr, Teile), 6); m.Ziel = Zielgewicht.Gross; m.Geher.KenntWeg = true; alle.Add(m); }
         List<Mitglied> ht; try { ht = k.StelleHochtraeger(b.Ziel.Length > 0 ? b.Ziel : g.Route(route)!.Ziel, Spielkern.Hochtraegerwunsch(tr), basis, beginn).ToList(); } catch (ArgumentException) { ht = new(); } alle.AddRange(ht); var nrn = ht.Select(h => h.Nummer).ToHashSet(); var a = new Tour { Exp = true, Leute = kl, Traeger = ht.Count, Koennen = new[] { stufe }, Los = true };
         if (k.PlaneExpedition(l[0].Nummer, alle, nrn, linie, beginn, flaschen) is not { } v) { a.Los = false; (a.Ursache, a.Genau) = ("nicht los", "kein Plan"); return a; }
-        var e = k.BeginneExpedition(v, alle, nrn, l[0].Nummer, beginn, b.Tage, 18); spur?.WriteLine($"{b.Name} {nr}: {kl}+{ht.Count} Können {stufe}, Lager {string.Join("/", v.Plan.Hoehen.Select(h => $"{h:0}"))}, Plan {v.Plan.Tage:0} Tage (Aufbau {v.Plan.Aufbau.Mitte:0}, Anpassen {v.Plan.RundenTage:0}), {v.Plan.Kg:0} kg{(v.Plan.Flaschen ? ", mit Flaschen" : "")}{(v.Plan.Gipfelseile ? ", mit Gipfelseilen" : "")}; Lasten je Lager {string.Join("/", v.Plan.Bedarf.Select(q => $"{q.Kg:0}"))}; {string.Join(", ", v.Plan.Leute.GroupBy(q => q.Rolle).Select(q => $"{q.Key} {q.Count()}"))}");
+        var e = k.BeginneExpedition(v, alle, nrn, l[0].Nummer, beginn, b.Tage, 18); if (Nachsehen is { } sehen) { sehen(k, e, beginn); return a; } spur?.WriteLine($"{b.Name} {nr}: {kl}+{ht.Count} Können {stufe}, Lager {string.Join("/", v.Plan.Hoehen.Select(h => $"{h:0}"))}, Plan {v.Plan.Tage:0} Tage (Aufbau {v.Plan.Aufbau.Mitte:0}, Anpassen {v.Plan.RundenTage:0}), {v.Plan.Kg:0} kg{(v.Plan.Flaschen ? ", mit Flaschen" : "")}{(v.Plan.Gipfelseile ? ", mit Gipfelseilen" : "")}; Lasten je Lager {string.Join("/", v.Plan.Bedarf.Select(q => $"{q.Kg:0}"))}; {string.Join(", ", v.Plan.Leute.GroupBy(q => q.Rolle).Select(q => $"{q.Key} {q.Count()}"))}");
         if (spur is not null)
         {
             var kraft = typeof(Expedition).GetMethod("Kraft", (System.Reflection.BindingFlags)(-1))!; double tempo = 400 / (150 + 50.0 * Math.Max(1, e.Leute[0].M.Wer[Faehigkeit.Ausdauer]));
@@ -277,6 +277,43 @@ public static class Bergmessung
     }
     private static Kletterer Leihe(Spielkern k, Kletterer q, DateOnly tag, double basis, Zufall w) { typeof(Kartei).GetMethod("Leihe", (BindingFlags)(-1))!.Invoke(k.Kartei, new object[] { q }); k.Koerperregeln.BeginneTour(k.Koerper(q.Nummer), w, tag, basis); return q; }
     /// <summary>Stelle für Stelle, wie sie gehen, wie lange es dauert und was es kostet, ausgeruht und bei gutem Wetter.</summary>
+    private static Action<Spielkern, Expedition, DateOnly>? Nachsehen;
+    /// <summary>Punkt 20: Je Etappe die Schätzung des Leiters neben der Zeit, die genau die zwei Langsamsten des Teams Stelle für Stelle brauchen.</summary>
+    public static void Schaetzung(string name, TextWriter aus)
+    {
+        using var haupt = Haupt(); var b = Messberge.Alle(name).First(); var k = Vergleich.FuerBlatt(haupt, Blattregal.Von(haupt).Hole(b.Karte), b.Jahr, 9000);
+        foreach (int stufe in new[] { 4, 6, 8, 10 })
+        {
+            Environment.SetEnvironmentVariable("SPURK", $"{stufe}");
+            Nachsehen = (kk, e, beginn) =>
+            {
+                var karte = (Expeditionskarte)e.Berg; var zeit = typeof(Expeditionskarte).GetMethod("Zeit", (System.Reflection.BindingFlags)(-1))!;
+                static double Tempo(Expeditionsteilnehmer x) => 400 / (150 + 50.0 * Math.Max(1, x.M.Koerper.Koennen(Faehigkeit.Ausdauer))) * Math.Min(3, x.M.Koerper.Gehen.Zeit);
+                var zwei = e.Leute.Where(x => !x.Hochtraeger).OrderByDescending(Tempo).Take(2).ToArray(); double tempo = zwei.Max(Tempo);
+                for (int s = 0; s <= e.Letztes; s++)
+                {
+                    bool gipfel = s == e.Letztes; var tag = beginn.AddDays(gipfel ? 40 : 20); var wann = tag.ToDateTime(new TimeOnly(9, 0)); double z0 = e.Lager[s].Hoehe, z1 = gipfel ? e.Gipfelhoehe : e.Lager[s + 1].Hoehe; bool luft = e.Plan.Flaschen && z1 > 7300;
+                    foreach (var x in zwei) { typeof(Koerper).GetProperty("Anpassung")!.SetValue(x.M.Koerper, kk.Koerperregeln.AngepasstBis); if (luft) x.M.Koerper.Sauerstoff.Lade(); x.M.Koerper.Flasche = luft; }
+                    var wer = zwei.Select(x => x.M).ToList();
+                    int fest = (int)typeof(Expedition).GetProperty("Fest", (System.Reflection.BindingFlags)(-1))!.GetValue(e)!; foreach (bool seil in gipfel ? new[] { false, true } : new[] { s < fest })
+                    {
+                        karte.SeileZumGipfel(gipfel && seil); var et = karte.Etappe(s, tag, luft); double auf = 0, ab = 0; int n = karte.Lager[s + 1] - karte.Lager[s], nicht = 0;
+                        for (int i = karte.Lager[s]; i < karte.Lager[s + 1]; i++)
+                        {
+                            var st = karte.Hinauf.Stellen[i]; var zurueck = karte.Hinunter.Stellen[karte.Hinunter.Stellen.Count - 1 - i];
+                            object?[] p1 = { wer, st, wann, false, seil, null }, p2 = { wer, zurueck, wann, true, seil, null };
+                            auf += (double)zeit.Invoke(karte, p1)!; ab += (double)zeit.Invoke(karte, p2)!; if (!(seil && st.Klettern) && p1[5] is null) nicht++;
+                        }
+                        karte.SeileZumGipfel(false);
+                        aus.WriteLine($"SCHAETZUNG {b.Name,-8} K{stufe,-2} {(gipfel ? "Gipfel " : $"Etappe {s}")} {z0,5:0} bis {z1,5:0} m {(gipfel ? seil ? "mit Seil " : "ohne Seil" : "         ")}{(luft ? " Flasche" : "        ")} | Leiter {et.Auf(tempo),5:0.0} hin {et.Ab(tempo),5:0.0} zurück | selbst {auf,5:0.0} hin {ab,5:0.0} zurück | Stellen {n}, für sie nicht gangbar {nicht}");
+                    }
+                }
+            };
+            var w = new Zufall($"berge|{b.Name}|1");
+            Expedition(haupt, k, b, b.Route, 1, k.Gelaende!.Z[k.Gelaende.Route(b.Route)!.Felder[^1]] >= 8000, null);
+        }
+        Nachsehen = null; Environment.SetEnvironmentVariable("SPURK", null);
+    }
     public static void Zeiten(string name, TextWriter aus)
     {
         using var haupt = Haupt(); var b = Messberge.Alle(name).First(); var k = Vergleich.FuerBlatt(haupt, Blattregal.Von(haupt).Hole(b.Karte), b.Jahr, 9000); var g = k.Gelaende!; var w = new Zufall($"berge|{b.Name}|0"); var tag = new DateOnly(b.Jahr, b.Monate.Von, 15); var V = k.Vorausschau;

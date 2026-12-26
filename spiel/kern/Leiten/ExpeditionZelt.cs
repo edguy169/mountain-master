@@ -48,9 +48,9 @@ public sealed partial class Expedition
     /// <returns>Falsch, wenn es dort nichts zu legen gibt oder alles liegt.</returns>
     private bool LegtGipfelseile(List<Expeditionsteilnehmer> t, Etappenblick b, double los)
     {
-        if (b.Hin is null || b.Schwerste < 3 || b.Steil < .2 || _gipfelweg >= GipfelseilTage(b) || !Gipfelwetter) return false; double tempo = t.Max(Tempo), teil = Math.Min(1, 6 / (tempo * (b.Stunden * 1.17 + b.StundenHinunter))), uhr = Math.Max(6, los);
-        if (t.Any(x => x.M.Koerper.Energie - teil * (Kraft(x, Letztes, Letztes + 1, b.Stunden * tempo * 1.17, .5, b, x.M.Koerper.Flasche) + Kraft(x, Letztes + 1, Letztes, b.StundenHinunter * tempo, 0, b, x.M.Koerper.Flasche)) < Basislager.BleibtUebrig)) return false;
-        foreach (var x in t.ToArray()) { Geht(x, Letztes, Letztes + 1, b.Stunden * tempo * 1.17 * teil, uhr, .5, b); if (x.M.Lebt) Geht(x, Letztes + 1, Letztes, b.StundenHinunter * tempo * teil, uhr + 4, 0, b); Trifft(x, b, uhr + 3, t, teil); }
+        if (b.Hin is null || b.Schwerste < 3 || b.Steil < .2 || _gipfelweg >= GipfelseilTage(b) || !Gipfelwetter) return false; double tempo = t.Max(Tempo), teil = Math.Min(1, 6 / (b.Auf(tempo) * 1.17 + b.Ab(tempo))), uhr = Math.Max(6, los);
+        if (t.Any(x => x.M.Koerper.Energie - teil * (Kraft(x, Letztes, Letztes + 1, b.Auf(tempo) * 1.17, .5, b, x.M.Koerper.Flasche) + Kraft(x, Letztes + 1, Letztes, b.Ab(tempo), 0, b, x.M.Koerper.Flasche)) < Basislager.BleibtUebrig)) return false;
+        foreach (var x in t.ToArray()) { Geht(x, Letztes, Letztes + 1, b.Auf(tempo) * 1.17 * teil, uhr, .5, b); if (x.M.Lebt) Geht(x, Letztes + 1, Letztes, b.Ab(tempo) * teil, uhr + 4, 0, b); Trifft(x, b, uhr + 3, t, teil); }
         _gipfelweg += t.Count >= P.Aufbau.Vorne ? 1 : .6; if (_gipfelweg >= GipfelseilTage(b)) { Berg.SeileZumGipfel(true); Melde("berg.auftrag_erledigt", 15, Letztes, new[] { t[0].Nummer }); } return true;
     }
     /// <summary>Über dem letzten Lager kommen Seile nur an die steilen Stellen, nicht über den ganzen Weg (EICHEN-D).</summary>

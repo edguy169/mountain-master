@@ -165,7 +165,7 @@ public sealed partial class Expedition
     /// <summary>Reicht seine Kraft für diese Etappen, und es bleibt noch etwas übrig? Wer sich völlig verausgabt, wird krank (P65).</summary>
     private bool Schafft(Expeditionsteilnehmer t, int von, int bis, double last, bool zurueck)
     {
-        double e = 0; for (int i = von; i < bis; i++) { var b = Berg.Etappe(i, Heute, false); double h = b.Stunden * Tempo(t) * (1 + .34 * last); e += Kraft(t, i, i + 1, h, last, b, MitLuft(i, i + 1, 4)); if (zurueck) e += Kraft(t, i + 1, i, b.StundenHinunter * Tempo(t), 0, b); }
+        double e = 0; for (int i = von; i < bis; i++) { var b = Berg.Etappe(i, Heute, false); double h = b.Auf(Tempo(t)) * (1 + .34 * last); e += Kraft(t, i, i + 1, h, last, b, MitLuft(i, i + 1, 4)); if (zurueck) e += Kraft(t, i + 1, i, b.Ab(Tempo(t)), 0, b); }
         return t.M.Koerper.Energie - e >= Basislager.BleibtUebrig;
     }
     /// <summary>Käme einer mit voller Last an einem Tag zu einem Lager und zurück, mit derselben Stunde Spielraum wie beim Vorschlag für den Tag? Danach sucht der Leiter den Platz für Lager 1 aus.</summary>
@@ -173,24 +173,24 @@ public sealed partial class Expedition
     public const double VolleKraft = 95;
     public static bool TraegtAnEinemTag(Basislagerregeln r, double ausdauer, double stunden, double hinunter) => 400 / (150 + 50 * Math.Max(1, ausdauer)) * (stunden * (1 + .34 * .8) + hinunter) <= r.TagStunden + 1;
     /// <summary>Am Weg wird sechs Stunden am Tag gearbeitet, darauf beruhen die Tage im Plan (P98). Welcher Teil der ganzen Etappe hin und zurück ist das?</summary>
-    private double Wegtag(Expeditionsteilnehmer t, int bis) { var b = Berg.Etappe(bis - 1, Heute, false); return Math.Min(1, 6 / (Tempo(t) * (b.Stunden * 1.17 + b.StundenHinunter))); }
+    private double Wegtag(Expeditionsteilnehmer t, int bis) { var b = Berg.Etappe(bis - 1, Heute, false); return Math.Min(1, 6 / (b.Auf(Tempo(t)) * 1.17 + b.Ab(Tempo(t)))); }
     /// <summary>Wie viel von einem Arbeitstag am Weg er heute noch schafft, 0 bis 1.</summary>
     public double Wegteil(Expeditionsteilnehmer t, int bis)
     {
-        var b = Berg.Etappe(bis - 1, Heute, false); double w = Wegtag(t, bis), e = Kraft(t, bis - 1, bis, b.Stunden * Tempo(t) * 1.17 * w, .5, b, MitLuft(bis - 1, bis, 2)) + Kraft(t, bis, bis - 1, b.StundenHinunter * Tempo(t) * w, 0, b); return Math.Clamp((t.M.Koerper.Energie - Basislager.BleibtUebrig) / Math.Max(1, e), 0, 1);
+        var b = Berg.Etappe(bis - 1, Heute, false); double w = Wegtag(t, bis), e = Kraft(t, bis - 1, bis, b.Auf(Tempo(t)) * 1.17 * w, .5, b, MitLuft(bis - 1, bis, 2)) + Kraft(t, bis, bis - 1, b.Ab(Tempo(t)) * w, 0, b); return Math.Clamp((t.M.Koerper.Energie - Basislager.BleibtUebrig) / Math.Max(1, e), 0, 1);
     }
     /// <summary>Wie viel vom Weg eine Gruppe heute schafft, in Tagen aus dem Plan, und wie viele Stunden sie dafür hin und zurück unterwegs ist. Das gilt beim Einteilen, in der groben Rechnung und Feld für Feld.</summary>
     public (double Tage, double Stunden) WegHeute(IReadOnlyList<Expeditionsteilnehmer> t, int bis)
     {
         if (t.Count == 0) return (0, 0); double weit = Math.Max(.2, t.Min(x => Wegteil(x, bis))), tage = (t.Count >= P.Aufbau.Vorne ? 1 : .6) * weit; var b = Berg.Etappe(bis - 1, Heute, false); double tempo = t.Max(Tempo), ganz = Math.Min(1, (Lager[bis].Weg + tage) / P.Aufbau.Wegtage(b));
-        return (tage, tempo * Math.Max((b.Stunden + b.StundenHinunter) * ganz, (b.Stunden * 1.17 + b.StundenHinunter) * weit * Math.Min(1, 6 / (tempo * (b.Stunden * 1.17 + b.StundenHinunter)))));
+        return (tage, Math.Max((b.Auf(tempo) + b.Ab(tempo)) * ganz, (b.Auf(tempo) * 1.17 + b.Ab(tempo)) * weit * Math.Min(1, 6 / (b.Auf(tempo) * 1.17 + b.Ab(tempo)))));
     }
     /// <summary>Wie lange diese Leute heute für diesen Auftrag brauchen, mit ihrem Tempo und ihrer Last. So lange heißt es beim Einteilen, und danach plant auch der Leiter.</summary>
     public double Dauert(IReadOnlyList<Expeditionsteilnehmer> t, Tagwerk was, int von, int nach)
     {
-        if (t.Count == 0 || nach == von || Math.Max(von, nach) > Lager.Count) return 0; double tempo = t.Max(Tempo); if (nach < von) return tempo * Enumerable.Range(nach, von - nach).Sum(i => Berg.Etappe(i, Heute, false).StundenHinunter);
+        if (t.Count == 0 || nach == von || Math.Max(von, nach) > Lager.Count) return 0; double tempo = t.Max(Tempo); if (nach < von) return Enumerable.Range(nach, von - nach).Sum(i => Berg.Etappe(i, Heute, false).Ab(tempo));
         if (was == Tagwerk.WegVorbereiten) return WegHeute(t, nach).Stunden; double last = was switch { Tagwerk.LastenTragen => .8, Tagwerk.SeilePruefen => .3, _ => nach - von == 1 ? .8 : .5 }, h = 0;
-        for (int i = von; i < nach; i++) { var b = Berg.Etappe(i, Heute, false); h += b.Stunden * (1 + .34 * last) + (was is Tagwerk.LastenTragen or Tagwerk.SeilePruefen or Tagwerk.Gipfelgang ? b.StundenHinunter : 0); } return tempo * h;
+        for (int i = von; i < nach; i++) { var b = Berg.Etappe(i, Heute, false); h += b.Auf(tempo) * (1 + .34 * last) + (was is Tagwerk.LastenTragen or Tagwerk.SeilePruefen or Tagwerk.Gipfelgang ? b.Ab(tempo) : 0); } return h;
     }
     /// <summary>Wie weit die Gruppe des Spielers heute am Weg gekommen ist, in Tagen aus dem Plan. null, wenn er heute nicht dort war.</summary>
     internal double? WegGeschafft { get; set; }
@@ -322,7 +322,7 @@ public sealed partial class Expedition
         if (!Lager[t.Wo + 1].Steht || Kg(Fehlt(t.Wo + 1)) <= P.Aufbau.Traegt(5, HoeheVon(t.Wo + 1)) / 2) return false; var u = Berg.Luft(HoeheVon(t.Wo), Heute, 12);
         return t.Pause <= 0 && Ausgeruht(t) || t.M.Koerper.Energie + K.PauseBringt(t.M.Koerper, RuheStunden, u, false) + K.NachtBringt(t.M.Koerper, SchlafStunden, new Rastplatz(Platzart.Zelt), u, false) >= .88 * t.M.Koerper.Obergrenze;
     }
-    private double Hin_Zurueck(Expeditionsteilnehmer t, int bis) { var b = Berg.Etappe(bis - 1, Heute, false); return Tempo(t) * (b.Stunden * 1.27 + b.StundenHinunter); }
+    private double Hin_Zurueck(Expeditionsteilnehmer t, int bis) { var b = Berg.Etappe(bis - 1, Heute, false); return b.Auf(Tempo(t)) * 1.27 + b.Ab(Tempo(t)); }
     /// <summary>Über dem großen Lager geht nur weiter, wer ausgeruht ist. Einmal müde, holt man das dort oben nicht mehr auf.</summary>
     private bool Ausgeruht(Expeditionsteilnehmer t) => t.Wo <= Plan.Gross || t.M.Koerper.Energie >= .88 * t.M.Koerper.Obergrenze;
     /// <summary>

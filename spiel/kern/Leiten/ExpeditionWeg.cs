@@ -18,7 +18,7 @@ public sealed partial class Expedition
         double ganz = 0, gefroren = 0, schwerste = -1; bool eis = true; var gehen = t.Where(x => x.M.Lebt).ToArray(); if (gehen.Length == 0) return 7; double tempo = gehen.Max(Tempo);
         for (int i = von; i != bis; i += Math.Sign(bis - von))
         {
-            bool auf = bis > von; var b = Berg.Etappe(auf ? i : i - 1, Heute, false); double h = (auf ? b.Stunden * (1 + .34 * last) : b.StundenHinunter) * tempo * teil; if (b.Gefroren > 0) gefroren = ganz + (auf ? Math.Min(1, b.Gefroren / b.Stunden / teil) : 1) * h; ganz += h; if (b.Schwerste > schwerste) (schwerste, eis) = (b.Schwerste, b.Eis);
+            bool auf = bis > von; var b = Berg.Etappe(auf ? i : i - 1, Heute, false); double h = (auf ? b.Auf(tempo) * (1 + .34 * last) : b.Ab(tempo)) * teil; if (b.Gefroren > 0) gefroren = ganz + (auf ? Math.Min(1, b.Gefroren / b.Stunden / teil) : 1) * h; ganz += h; if (b.Schwerste > schwerste) (schwerste, eis) = (b.Schwerste, b.Eis);
         }
         var f = L.Gruppenfuehrer(gehen.Select(Jetzt).ToArray(), schwerste, Jetzt(Chef), eis); return Math.Max(0, L.Aufbruch(f, ganz, gefroren) ?? 0);
     }
