@@ -132,3 +132,8 @@ Diese Prüfungen sind rot und gehören nicht zu FIX-10.
 6. **Mitfahren im Auto.** Vorschlag: Wer in der Nähe wohnt, fährt mit, wenn es für jeden billiger ist und sie rechtzeitig ankommen. So ist es gebaut.
 7. **Getrennte Karten.** Batura und Hispar, die beiden in der Cordillera Darwin und die beiden im Hindukusch liegen unter 30 km auseinander und gehörten nach der Regel zusammen. Sie sind schon einzeln gebaut. Vorschlag: so lassen.
 8. **Expeditionen des Spielers.** Beim Nachsehen aufgefallen, kein Fund aus RED 3: Von einer selbst gespielten Expedition bringt der Spieler noch keine Lernpunkte mit nach Hause, nur von Touren. Vorschlag: in FIX-9 (Welt und Berg verbinden) aufnehmen.
+
+
+## Abnahme durch den Betreuer (26.12.2026)
+
+Die Prüfungen zu FIX-10 liefen hier alle grün (49), auch gleiche Welt nach dem Laden. Angenommen, alle acht Fragen wie vorgeschlagen. Frage 1 macht das Thema Planung, Frage 8 FIX-9. Stürzen im Klettergarten zuhause gehört zum Thema Seiten. Die roten Prüfungen am Berg sind mit EICHEN-C behoben.

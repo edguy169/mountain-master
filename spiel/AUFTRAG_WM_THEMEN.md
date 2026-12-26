@@ -1,6 +1,6 @@
 # Auftrag World Mode, die Themen
 
-Stand 25.12.2026. Vorbereitet und vom Auftraggeber gewünscht sind **Zeit, Leute und Geld**. Die übrigen fünf (Beziehungen, Planung, Expeditionen, Ruhm, Seiten) folgen erst nach zwei Prüfungen (RED 3). Plan `konzept/Codingplan_World_Mode_v12.md`, Konzept `konzept/Konzept_v452.txt`.
+Stand 26.12.2026. Zeit, Leute und Geld sind fertig und geprüft. **Freigegeben sind jetzt Beziehungen, Ruhm und Planung**, sie laufen nebeneinander. Danach prüft RED 4, erst dann kommen Expeditionen und Seiten. Plan `konzept/Codingplan_World_Mode_v13.md`, Konzept `konzept/Konzept_v452.txt`.
 
 ## Für alle Themen
 
@@ -10,7 +10,7 @@ Stand 25.12.2026. Vorbereitet und vom Auftraggeber gewünscht sind **Zeit, Leute
 
 - Nur im eigenen Ordner in `spiel/kern/Karriere/`, dazu eigene Prüfungen in `spiel/kern.tests/Karriere/<Thema>/`, eigene Texte `spiel/texte/karriere_<thema>.en.json` und `.de.json`, eigene Zahlen in `daten/`.
 - **Die Regeln am Berg sind tabu**, denn daneben wird geeicht. Das sind `kern/Bewegung`, `Gefahren`, `Koerper`, `Entscheiden`, `Leiten`, `Lager`, `Notfall`, `Linien`, `Wert`, `Welt`, `Karriere/Fern` und ihre Zahlen in `daten/`. Brauchst du dort etwas, kommt eine Zeile in `spiel/WM_ANFRAGEN.md`, und du baust mit einem Platzhalter weiter. Fällt dir dort eine Zahl auf, kommt sie in `spiel/EICHEN.md`.
-- `kern/Seiten` und `spiel/oberflaeche` gehören bis zur Abgabe S4b, danach dem Thema Seiten. Auch dafür nur Anfragen.
+- `kern/Seiten` und `spiel/oberflaeche` gehören dem Thema Seiten. Auch dafür nur Anfragen.
 - Einen neuen Eintrag im eigenen Anschluss darf man dazulegen. Ändern oder streichen nur, wenn kein anderes Thema ihn benutzt.
 
 **Wie gebaut wird**
@@ -66,3 +66,46 @@ Ordner `Geld/`, Bericht `spiel/BERICHT_WM_GELD.md`.
 4. **Geldgeber (WM5.4**, P142 bis P149, P153 bis P157, P249, P251, P252, P294**).** Firmen, Stiftungen, Förderer, Vereine und Staat mit Bedingungen und Rechten. Ansehen und Ruhm kommen über den Anschluss von Thema 7, solange dort ein Platzhalter steht, reicht der. Daten `geld_auftreiben`, `vereine_und_leiter`. Vorlagen `stiftung_probe`, `rechte_probe`.
 
 Probe am Ende: Je ein Lehrer, Arbeiter, Bergführer, Student und Profi aus fünf Ländern (Deutschland, USA, Großbritannien, Polen, Nepal), 1963 bis 1983 ohne Spieler. Konto, Lohn, Wohnung und wer pleitegeht, als kleine Tabelle. Nichts daran drehen.
+
+## Für Beziehungen, Ruhm und Planung zusätzlich
+
+- Zeit, Leute und Geld sind echt. Zwischen den drei neuen Themen antwortet bis zur Abgabe der Platzhalter. Nach jedem Paket den Stand holen, was die anderen schon haben, benutzen und den eigenen Platzhalter dafür streichen.
+- Am Berg arbeitet daneben S4e (FIX-9). Dessen Ordner bleiben tabu, auch `Karriere/Fern`.
+- `Zeit/`, `Leute/` und `Geld/` nur ändern, wenn dort ein Platzhalter für das eigene Thema herausfliegt. Danach deren Prüfungen laufen lassen.
+- Gerechnet wird Regel für Regel aus dem Konzept. Am Ende noch einmal jede P-Nummer des Themas mit dem Code vergleichen, bevor der Bericht „fertig“ sagt.
+
+## Thema 3, Beziehungen (WM2.1, WM2.2, WM5.5, WM5.6, WM4.5)
+
+Ordner `Beziehungen/`, Bericht `spiel/BERICHT_WM_BEZIEHUNGEN.md`. Anfragen 23, 29, 38.
+
+1. **Beziehungen (WM2.1**, P48 bis P53, P130**).** Vertrauen und Sympathie über Jahre, Streit, Rivalen, Freunde des Betroffenen. Am Berg rechnet S4e schon, dieselben Regeln gelten zuhause. Daten `beziehungen`, `beziehungen_1963`. Vorlage `kletterpaar_probe`.
+2. **Kennenlernen (WM2.2**, P87, P198, P305, P306**).** Klettergarten, Hütte, Verein, Tour, wen man kennt und was man voneinander weiß. Daten `kennen`, `kennenlernen`, `leute_kennenlernen`, `eigenschaften_aenderungen`. Vorlagen `begegnung`, `kennenlernen`, `kennen`, `zusammen_weg` (jeweils `_probe`).
+3. **Privatleben (WM5.5**, P195, P196, P200, P201, P202, P255, P256, P257, P259 bis P263, P265, P266, P272, P307**).** Partner, Hochzeit, Kinder, Trennung, Angst um den Kletterer, Tod in der Familie, der Partner fährt mit, zusammenziehen, umziehen mit Familie. Daten `partner`, `heirat_und_kinder`, `familie_npc`, `glaube`. Vorlagen `partner`, `familie`, `kinder`, `trennung`, `glaube`.
+4. **Mentor (WM5.6**, P273**).** Einen finden und selbst einer werden. Wer aus der Kindheit kommt, behält seine Mentoren. Daten `mentor`. Vorlagen `mentor`, `mentor_welt`.
+5. **Unfaire Tricks und Geschichten (WM4.5**, P238, P239, P240**).** Absprachen brechen, erzählen, lügen, Streit um Gipfel. Daten `erzaehlen`. Vorlagen `tricks`, `erzaehlen`.
+
+Probe am Ende: 50 Jahre ohne Spieler. Je Jahrzehnt, wie viele Freunde, Partner und Rivalen jemand hat, wie viele heiraten, Kinder bekommen und sich trennen. Nichts daran drehen.
+
+## Thema 7, Ruhm (WM6.1, WM6.2, WM6.3, WM6.5, WM6.4)
+
+Ordner `Ruhm/`, Bericht `spiel/BERICHT_WM_RUHM.md`. Anfragen 32, 41. Die Namen im Spiel sind erfunden, nirgends steht, wer in Wirklichkeit gemeint ist.
+
+1. **Ansehen und Ruhm (WM6.1**, P32, P33, P34, P86, P88, P127, P189, P190, P191, P315 bis P318, P332**).** Szene und Öffentlichkeit, Rückgang, Sammelziele, große Preise, Erste Frau, Erster aus dem Land. Der Wert einer Tour kommt aus `kern/Wert`, nicht noch einmal bauen. Daten `startansehen_1963`, `bergwerte`, `tourwert`. Vorlagen `ansehen`, `ansehen_beispiele`, `ruhm`, `direttissima`.
+2. **Chronik (WM6.2**, P32, P211, P337**).** Wer was wann als Erster gemacht hat, Namen für neue Routen, eigene Geschichte jeder Figur. Daten `tote_bis_1962`, `hall_of_fame_tote`, `hall_of_fame_lebende`, `personen_geschichte`, `erstbesteigungen`. Vorlage `namen`.
+3. **News und Post (WM6.3**, P194, P327**).** Zeitung der Szene und persönliche Post getrennt, Neuerungen in der Welt. Daten `neuerungen_news`. Vorlage `news`.
+4. **Karriereende (WM6.5**, P22, P199, P280, P289 bis P292, P295, P296**).** Ruhiger werden, Halbrente, Rente, Ehrungen, Tod und in derselben Welt weiterspielen, Comeback, mit dem eigenen Kind weiterspielen. Daten `ruhiger_werden`. Vorlage `ruhiger`.
+5. **Vermarktung (WM6.4**, P253, P254, P293, P294**).** Bücher, Vorträge, Rechte, Film. Danach in `daten/geld.json` `name_bringt_geld_bis_thema_ruhm` und `buecher_von_selbst_bis_thema_ruhm` auf false. Vorlagen `buch`, `angebote`.
+
+Probe am Ende: 50 Jahre ohne Spieler. Wann fallen die großen Ziele, wer steht je Jahrzehnt ganz oben, wie viele hören auf und in welchem Alter. Nichts daran drehen.
+
+## Thema 4, Planung (WM3.1, WM3.2, WM3.3, WM3.4)
+
+Ordner `Planung/`, Bericht `spiel/BERICHT_WM_PLANUNG.md`. Anfragen 11, 21, 33, 39.
+
+1. **Ziele und Lebenstraum (WM3.1**, P30, P59, P216, P229, P267, P270, P280**).** Was jemand will und wie wichtig es ihm ist, Traum aufgeben oder verschieben, was die Leute 1963 im Kopf bremst. Daten `ziele`, `lebenstraum_1963`, `bedeutung_des_kletterns`, `nach_erlebnis`. Vorlagen `ziele`, `ziel`, `traum_weg`, `bedeutung`.
+2. **Saison und Jahre planen (WM3.2**, P85, P217, P218, P228, P268, P288, P343**).** Was dieses Jahr und die nächsten Jahre dran ist, Zeit, Geld und Familie, Wochenendtouren mit halben Reisetagen am Freitag und Sonntag, fester Partner im Wochenplan, umziehen wollen. Vorher fragen, ob das Geld reicht. Heute platzen Fahrten, weil der Platzhalter das nicht tut (`spiel/BERICHT_FIX10.md`, drei Welten). Vorlagen `saison`, `planen`.
+3. **Route aussuchen und vorbereiten (WM3.3**, P183, P219, P221 bis P227, P231, P285, P286**).** Wissen über den Berg, Bilder, erkunden, mehrere Versuche, weiterziehen, besseres Angebot, Konkurrenten am selben Ziel. Genug Reservetage für das Wetter (Anfrage 11). Daten `route_aussuchen`, `versuche`, `weiterziehen`, `umplanen`, `wissen_lernen`. Vorlagen `route_waehlen`, `versuche`, `weiterziehen`, `angebote`, `umplanen`.
+4. **Mitkommen und absagen (WM3.4**, P149, P233, P235, P247, P298**).** Wen man fragt, wer zusagt, wer absagt, was es auslöst. Daten `mitkommen`, `absagen`. Vorlagen `mitkommen`, `absagen`, `einladung`.
+5. Stiftungen verlangen eine Route jetzt von allen, nicht nur vom Spieler (Frage 1 in `spiel/BERICHT_FIX10.md`).
+
+Probe am Ende: 50 Jahre ohne Spieler. Je Jahrzehnt, wie viele Touren ein Hobbykletterer, ein guter und einer der Besten im Jahr macht, wohin sie fahren, wie viele Fahrten platzen und warum, und wie viele je auf einen Berg über 6.000 m kommen (Anfrage 33). Nichts daran drehen.

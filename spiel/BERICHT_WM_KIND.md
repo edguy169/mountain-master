@@ -80,3 +80,8 @@ Der dauerhafte Test spielt 14 zufällige Kindheiten statt 50, damit er kurz blei
 - Durchspielen in der Testkonsole: `ganze-kindheit --region Bayern --stark --eigene 2 --zeigen`, mit `--wild --laden 12` klickt es zufällig und lädt mittendrin, mit `--nur 14` geht es nur diese Tour.
 - Fotos: `KIND_REGION=0 KIND_AB=14 KIND_BIS=14 KIND_SPRACHE=de python3 spiel/probe_oberflaeche.py --nur kindheit --fotos ORDNER`.
 - Wenn World Mode fertig ist, geht es statt zum Rückblick mit `KarriereNachKindheit` weiter. Die Frage nach der ersten neuen Route stellt die Welt dann selbst, die Seite hier fällt weg oder wird dafür benutzt.
+
+
+## Abnahme durch den Betreuer (26.12.2026)
+
+Alle elf Prüfungen zur Kindheit grün, zwölf Bilder angesehen. Angenommen, alle sieben Fragen wie vorgeschlagen. Zu 5: Die deutschen Texte kommen mit WM7.4. Zu 7: Den Freund im Wochenplan eintragen macht das Thema Seiten.

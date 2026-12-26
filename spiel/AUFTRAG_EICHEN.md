@@ -90,3 +90,17 @@ Dieselben Grenzen und Regeln wie oben, dieselben Messwerkzeuge. Es geht nur noch
 **Gegenprobe, die bisher nicht gemessen wurde und an der nie gedreht wird:** Gasherbrum II, Pik Lenin, Mount Kenya, Grand Teton, Großglockner, Piz Bernina, Huascarán. Liegen dort Tote über 1 von 100 (über 6.500 m über 4), stimmt noch etwas nicht.
 
 Am Ende eine Tabelle mit allen Bergen, vorher, nach Runde 1 und jetzt. Danach die Probe der Welt ohne Spieler von 1963 bis 1973 noch einmal. Nah und fern müssen weiter gleich ausgehen.
+
+
+# Dritte Runde, EICHEN-D (wartet auf die berichtigten Karten und FIX-9)
+
+EICHEN-C ist geprüft. Alle fünf Fragen gelten wie vorgeschlagen. Regeln und Grenzen wie in der zweiten Runde.
+
+1. **Berichtigte Karten neu messen,** ohne etwas zu drehen: Nanga Parbat, Kangchendzönga, Lhotse, Cho Oyu, Annapurna, K2, Mont Blanc, Rainier.
+2. **Mehr Schnee auf der Südseite des Himalaya** um die Annapurna, rund doppelt so viel, für die ganze Gegend. Ziel Annapurna 10 bis 25 % oben, 1,5 bis 4 Tote.
+3. **Everest.** Nach dem ersten Gipfel darf jedes gesunde Mitglied noch einmal gehen, solange Wetter und Vorräte reichen. Ziel 18 bis 30 % der Mitglieder oben, 1,5 bis 3 Tote, höchstens die Hälfte im Eis.
+4. **Mittellegigrat.** Feste Seile am Großen Turm aus der Recherche. Ziel höchstens 0,3 Tote.
+5. **Elbrus.** Gipfelhang Eis 2 statt 3. Dann neu messen.
+6. **Eiger-Nordwand, Können 7 und 8.** 59 und 86 % statt 40 und 70, Westflanke 0,43 statt höchstens 0,3 Tote.
+7. **Ganze Teams,** die in der Welt ohne Spieler umkommen (Vinson, Kyzyl Asker, Mount Hunter, Nuptse): je eines verfolgen und die Ursache nennen.
+8. Danach alle Berge neu, dann die Welt 1963 bis 1973 und die Gegenprobe.

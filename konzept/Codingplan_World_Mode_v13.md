@@ -1,4 +1,4 @@
-# Mountain Master Coding-Plan World Mode v12
+# Mountain Master Coding-Plan World Mode v13
 
 Dec 25, 2026 · @Pascal
 
@@ -33,7 +33,7 @@ Der World Mode ist die Karriere rund um die Touren aus dem Prototyp. Man fängt 
 | WM2.2 | Kennenlernen | Klettergarten, Hütte, Verein, Tour, wen man kennt und was man voneinander weiß | P87, P198, P305, P306 | begegnung, kennenlernen, kennen, zusammen_weg | WM2.1 |
 | WM3.1 | Ziele und Lebenstraum | Was jemand will und wie wichtig es ihm ist, Traum aufgeben oder verschieben, was die Leute 1963 im Kopf bremst, obwohl sie es könnten | P216, P229, P267, P270, P280, P30, P59 | ziele, traum_weg, bedeutung | WM1.1 |
 | WM3.2 | Saison und Jahre planen | Was dieses Jahr und die nächsten Jahre dran ist, Zeit, Geld und Familie, Wochenendtouren mit halben Reisetagen am Freitag und Sonntag, fester Partner im Wochenplan, wo und wovon man lebt, umziehen wollen | P217, P218, P228, P288, P343, P85, P268 | saison | WM3.1, WM0.1 |
-| WM3.3 | Route aussuchen und vorbereiten | Wissen über den Berg, Bilder, erkunden, mehrere Versuche, weiterziehen, besseres Angebot | P219, P221, P222, P223, P224, P225, P226, P227, P231 | route_waehlen, versuche, weiterziehen, angebote, umplanen | WM3.2, S4b |
+| WM3.3 | Route aussuchen und vorbereiten | Wissen über den Berg, Bilder, erkunden, mehrere Versuche, weiterziehen, besseres Angebot | P219, P221, P222, P223, P224, P225, P226, P227, P231, P183, P285, P286 | route_waehlen, versuche, weiterziehen, angebote, umplanen | WM3.2, S4b |
 | WM3.4 | Mitkommen und absagen | Wen man fragt, wer zusagt, wer absagt, was es auslöst | P149, P233, P235, P247, P298 | mitkommen, absagen, einladung | WM3.2, WM2.1 |
 | WM4.1 | Einladungen und eigene Expeditionen | Einladung mit Rechten und Pflichten, Team zusammenstellen, Größe, vorbereiten, einlagern, Liste, bis wann was erledigt sein muss | P84, P133, P232, P241, P242, P243, P245, P248, P92 | organisieren, teamgroesse, einlagern | WM3.4 |
 | WM4.2 | Genehmigungen | 12 Länder, Sperrjahre, Warteliste, ohne Genehmigung gehen und die Folgen | P12, P75, P281, P282, P283, P284 | genehmigung, ohne_genehmigung | WM4.1 |
@@ -51,7 +51,7 @@ Der World Mode ist die Karriere rund um die Touren aus dem Prototyp. Man fängt 
 | WM6.3 | News und Nachrichten | Zeitung der Szene und persönliche Post, getrennt, Neuerungen in der Welt | P194, P327 | news | WM6.2 |
 | WM6.4 | Vermarktung | Bücher, Vorträge, Rechte, Film | P253, P254, P293, P294 | buch, angebote | WM6.1, WM5.2 |
 | WM6.5 | Karriereende | Ruhiger werden, Halbrente, Rente, Ehrungen, Tod und in derselben Welt weiterspielen, aus der Halbrente zurückkommen, mit dem eigenen Kind weiterspielen | P22, P280, P289, P290, P291, P292, P295, P199, P296 | ruhiger | WM3.1, WM1.4 |
-| WM7.1 | Zuhause und Planung | Home, Planung, Reise, Kletterer, neue Route nach den Entwürfen, New career und Liste der Spielstände im Menü, von der Karriere auf die Karte des Bergs und zurück, mit eigener Ausrüstung (Anfragen 1, 7, 19, 36, 42 in `spiel/WM_ANFRAGEN.md`) | P304 | Entwürfe in oberflaeche/ | WM0.1 |
+| WM7.1 | Zuhause und Planung | Den Freund im Wochenplan eintragen, Stürzen im Klettergarten zuhause, nach der Kindheit in die Karriere. Home, Planung, Reise, Kletterer, neue Route nach den Entwürfen, New career und Liste der Spielstände im Menü, von der Karriere auf die Karte des Bergs und zurück, mit eigener Ausrüstung (Anfragen 1, 7, 19, 36, 42 in `spiel/WM_ANFRAGEN.md`) | P304 | Entwürfe in oberflaeche/ | WM0.1 |
 | WM7.2 | Welt und Archiv | Welt, Berg mit Geschichte, alle Kletterer, eigene Geschichte | P304 | Entwürfe in oberflaeche/ | WM6.2 |
 | WM7.5 | Kindheit als Tutorial | Alle festen Touren von 7 bis 17 wirklich auf der Karte klettern und dabei jede Bedienung selbst lernen, eigene Touren von 15 bis 17, Seiten und Bilder. Auftrag `spiel/AUFTRAG_KINDHEIT.md`, eigener Chat, läuft schon vor den übrigen Seiten | P35, P186, P188 | jugend | WM1.5, S6 |
 | WM7.6 | Führungen selbst spielen | Als Bergführer mit seinen Kunden wirklich auf die Karte gehen oder die Führung überspringen, einstellbar für alle und für jede einzelne. Der Kern rechnet sie schon (Anfrage 42) | P36, P90 | keine | WM7.1, WM5.1 |
@@ -76,7 +76,9 @@ Entschieden am 24.12.2026. Statt sechs Wellen gibt es acht Themen mit je einem C
 | RED 3 | 2 Prüfungen | Fehler im Code und Konzept gegen Code, für Gerüst, ferne Touren, Zeit, Leute und Geld. Danach beheben | wenn die ersten drei Themen angenommen sind |
 | FIX-9 | 1 Chat | Welt und Berg verbinden (`spiel/AUFTRAG_FIX.md`) | nach dem Eichen der Berge |
 | FIX-10 | 1 Chat | Funde aus RED 3 und herrenlose Anfragen | wenn beide Prüfer fertig sind |
-| Zweite Themen | 3 Chats | Beziehungen, Ruhm, Planung | erst nach FIX-10 |
+| Karten berichtigen | 1 Chat | Fehler aus dem Eichen, auf allen Karten (`verfahren/AUFTRAG_KARTEN_EICHEN.md`) | seit 26.12.2026, neben FIX-9 |
+| EICHEN-D | 1 Chat | Berge eichen, letzte Runde | nach den Karten und FIX-9 |
+| Zweite Themen | 3 Chats | Beziehungen, Ruhm, Planung (`spiel/AUFTRAG_WM_THEMEN.md`) | freigegeben am 26.12.2026 |
 | RED 4 | 2 Prüfungen | Beziehungen, Ruhm und Planung, Fehler im Code und Konzept gegen Code. Danach beheben (vom Auftraggeber am 25.12.2026 entschieden) | wenn die drei Themen angenommen sind |
 | Letzte Themen | 2 Chats | Expeditionen, Seiten | nach RED 4 |
 | Prüfer | 1 Chat | setzt laufend zusammen, testet das Ganze, schreibt auf, was rot ist und wem es gehört | mit den Themen |

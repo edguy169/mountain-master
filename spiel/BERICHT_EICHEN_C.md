@@ -216,3 +216,8 @@ Alle Klassen, die mit Berg, Körper, Expedition, Notfall, anderen Teams und Spie
 - Ohne Flasche über 8.000 m ab Können 6, über 8.400 m ab Können 7, für Leute in der Welt.
 
 Alle Zahlen stehen in `daten/` und sind dort als Annahme gekennzeichnet.
+
+
+## Abnahme durch den Betreuer (26.12.2026)
+
+Selbst nachgemessen, dreizehn Berge mit je 60 Expeditionen oder 2.000 Touren, die Zahlen stimmen mit dem Bericht überein. Die vorher roten Prüfungen (Fix5b, Fix6 mit Laden, Spaehen, Nachtraege) sind grün. Angenommen, alle fünf Fragen wie vorgeschlagen. Was offen ist, steht als EICHEN-D in `spiel/AUFTRAG_EICHEN.md`, die Karten in `verfahren/AUFTRAG_KARTEN_EICHEN.md`.
