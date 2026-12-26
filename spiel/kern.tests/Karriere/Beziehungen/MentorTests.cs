@@ -25,6 +25,8 @@ public static class MentorTests
         var (k, _) = Beziehungsprobe.Welt(843, 6); var b = k.Beziehungen; int neu = 0, ende = 0; k.Verteiler.Hoere<MentorGefunden>("pruefung", m => { neu++; Ist.Wahr(b.Mentor(m.Schueler) == m.Mentor && b.Schuetzlinge(m.Mentor).Contains(m.Schueler) && b.Kennt(m.Schueler, m.Mentor), "beide wissen es"); }); k.Verteiler.Hoere<MentorZuEnde>("pruefung", _ => ende++);
         Weltprobe.Laufe(k, new DateOnly(1968, 1, 1)); Console.WriteLine($"  In fünf Jahren {neu} neue Paare und {ende} zu Ende, Vorlage rund sechs im Jahr"); Ist.Wahr(neu is >= 5 and <= 90, "ein paar im Jahr");
         foreach (var p in k.Bestand.Lebende) Ist.Wahr(b.Schuetzlinge(p.Nummer).Count <= 2 && b.Schuetzlinge(p.Nummer).All(s => k.Bestand[s].Kletterer.Geburtstag > p.Kletterer.Geburtstag.AddYears(7)), "höchstens zwei, und viel jünger");
+        // Anfrage 69: auch nach vielen gemeinsamen und bekannten Touren
+        foreach (var p in k.Bestand.Lebende) foreach (int s in b.Schuetzlinge(p.Nummer)) foreach (var f in Enum.GetValues<Faehigkeit>()) Ist.Wahr(b.Schaetzt(p.Nummer, s, f).Genau && b.Schaetzt(s, p.Nummer, f).Genau, "Mentor und Schützling kennen sich genau");
         Ist.Gleich(k.Teil(), k.Geladen().Teil(), "nach dem Laden gleich");
         int schueler = k.Bestand.Lebende.First(p => b.Mentor(p.Nummer) is not null).Nummer, m = b.Mentor(schueler)!.Value; Array.Fill(k.Bestand[schueler].Kletterer.Koennen, (byte)8); Array.Fill(k.Bestand[m].Kletterer.Koennen, (byte)5); int vorher = ende; Weltprobe.Laufe(k, k.Heute.AddDays(370)); Ist.Wahr(ende > vorher && b.Mentor(schueler) != m, "eingeholt, dann sind sie einfach Freunde");
     }

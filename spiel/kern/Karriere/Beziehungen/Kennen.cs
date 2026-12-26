@@ -72,7 +72,7 @@ public sealed partial class Beziehungsthema
             if (Taten.Zahl(t.Ueberall, f) is var u and > 0) (mal, am) = (mal + u, Math.Max(am, t.UeberallAm));
             if (Taten.Zahl(t.Gegend, f) is var g and > 0 && K.Zeit.WohnenNah(wer, wen)) (mal, am) = (mal + g, Math.Max(am, t.GegendAm));
         }
-        if (IstMentor(wen, wer) || IstMentor(wer, wen)) return (Math.Max(mal, D.KenntZumStart.Mentor), Tag);
+        if (IstMentor(wen, wer) || IstMentor(wer, wen)) return (Math.Min(3, Math.Max(mal, D.KenntZumStart.Mentor)), Tag);
         return (Math.Min(3, mal), am);
     }
 
