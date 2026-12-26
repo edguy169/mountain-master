@@ -15,7 +15,7 @@ public static class DatenTests
             Ist.Gleich(Datenbestand.Pflicht().Count, daten.Anzahl, "Zahl der Dateien in daten");
             Ist.Wahr(massiv is not null, "Massiv geladen");
             Ist.Gleich(70619, massiv!.N, "Felder");                     // Neubau in Schritt 4c, 53 Routen nachgetragen in 4d (24.12.2026)
-            Ist.Gleich(124, massiv.Routenzahl, "Routen");
+            Ist.Gleich(125, massiv.Routenzahl, "Routen");
             Ist.Gleich(80, massiv.Ortezahl, "Orte");
             Ist.Gleich(205656, massiv.Nachbarn.Length, "Nachbarpaare");
             Ist.Wahr(massiv.Name.Contains("Yosemite"), "Name");
@@ -170,11 +170,11 @@ public static class DatenTests
             byte[] nb = File.ReadAllBytes(Path.Combine(m, "nachbarn.bin"));
             File.WriteAllBytes(Path.Combine(m, "nachbarn.bin"), nb[..(nb.Length - 12)]);                  // ein Paar fehlt
             string kopf = File.ReadAllText(Path.Combine(m, "massiv.json"));
-            File.WriteAllText(Path.Combine(m, "massiv.json"), kopf.Replace("\"routen\": 124", "\"routen\": 123"));
+            File.WriteAllText(Path.Combine(m, "massiv.json"), kopf.Replace("\"routen\": 125", "\"routen\": 124"));
             var b = Laden(t);
             Ist.Wahr(b.Meldungen.Any(x => x.Datei == "massive/massiv_09_yosemite/felder.bin" && x.Schluessel == "massiv.bin_zu_kurz"), "felder.bin zu kurz: " + b);
             Ist.Wahr(b.Meldungen.Any(x => x.Datei == "massive/massiv_09_yosemite/nachbarn.bin" && x.Schluessel == "massiv.nachbarn_laenge"), "nachbarn.bin falsche Länge: " + b);
-            Ist.Wahr(b.Meldungen.Any(x => x.Datei == "massive/massiv_09_yosemite/routen.json" && x.Schluessel == "massiv.routenzahl" && x.Text.Werte["hat"] == "124"), "Routenzahl passt nicht: " + b);
+            Ist.Wahr(b.Meldungen.Any(x => x.Datei == "massive/massiv_09_yosemite/routen.json" && x.Schluessel == "massiv.routenzahl" && x.Text.Werte["hat"] == "125"), "Routenzahl passt nicht: " + b);
         }
         finally { Ort.Aufraeumen(t); }
     }

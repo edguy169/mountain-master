@@ -8,7 +8,7 @@ public static class TeamTests
     private const int Leute = 4;
 
     [Pruefung("gegend")]
-    public static void Jede_Route_in_Yosemite_bekommt_ein_passendes_Team() => JedeRoute("massiv_09_yosemite", 124);
+    public static void Jede_Route_in_Yosemite_bekommt_ein_passendes_Team() => JedeRoute("massiv_09_yosemite", 125);
 
     [Pruefung("gegend")]
     public static void Jede_Route_am_Eiger_bekommt_ein_passendes_Team() => JedeRoute("massiv_06_eiger_moench_jungfrau", 212);

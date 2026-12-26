@@ -165,3 +165,5 @@ Am Ende jedes Baus meldet das Programm jetzt jede Linie, die mindestens 25 Grad 
 - Unter den Normalwegen ist der am Kangchendzönga am weitesten verlegt, 280 m auf dem Plateau.
 
 Werkzeuge: `verfahren/linien_steil.py` sucht sanfteres Gelände, `verfahren/pendel_frei.py` trägt eine freie Route neben ihrem Vorbild ein.
+
+Prüfungen im Spiel: Die Zahl der Routen in Yosemite steht in zwei Prüfungen jetzt auf 125. Die Prüfungen zu Karten und Pendeln sind grün. „Jede Route in Yosemite bekommt ein passendes Team“ ist inhaltlich richtig, braucht auf diesem Rechner aber 5 bis 6 Sekunden statt der erlaubten 5, mit der alten Karte genauso.
