@@ -114,3 +114,36 @@ Der Bericht ist geprüft, die Funde R1 bis R24 stimmen, soweit nachgesehen. Es f
 5. **Wirkt es auch?** Drei Welten von 1963 bis 1985 laufen lassen und zählen, ob das, was es laut Konzept geben muss, wirklich vorkommt: Umzüge, Kündigungen, Kredite, Verträge mit Förderern und Firmen, Kader, Kinder, Unfälle, Herzinfarkt, Raub und Entführung, Führungen, jede Stiftung. Was nie vorkommt, ist ein Fund.
 
 Neue Funde ab R25 in denselben Bericht, die Liste ergänzen. Oben im Bericht die neue Anzahl.
+
+
+# Runde 4, World Mode, Beziehungen, Ruhm und Planung (freigegeben am 26.12.2026)
+
+Es gelten alle Regeln ganz oben, mit diesen Änderungen:
+
+- Geprüft wird der Stand `e99533fd` (`git worktree add /tmp/red4 e99533fd`). Daneben arbeiten andere weiter, das geht euch nichts an. Gebaut und gerechnet wird mit .NET 10 (`apt-get update && apt-get install -y dotnet-sdk-10.0`), Karten mit `MM_KARTEN=<Ordner mit mountain-master-maps>`.
+- Geprüft wird `spiel/kern/Karriere/`: `Beziehungen`, `Ruhm`, `Planung`, ihre Anschlüsse und Zahlen in `daten/`, ihre Texte, und **wie sie mit Zeit, Leute, Geld und den fernen Touren zusammenspielen**. Nicht geprüft werden die Regeln am Berg, Expeditionen und Seiten.
+- Konzept ist v452. Entschieden ist, was in `BERICHT_WM_BEZIEHUNGEN`, `BERICHT_WM_RUHM` und `BERICHT_WM_PLANUNG` unter den Fragen steht. Kein Fund ist, was offen in `spiel/WM_ANFRAGEN.md`, in `spiel/EICHEN.md` oder unter FIX-11 in `spiel/AUFTRAG_FIX.md` steht. Ob etwas wirklich gebaut ist, prüft ihr selbst.
+- Dass Seiten fehlen, ist bekannt. Ein Fund ist es aber, wenn der Kern der Seite nicht alles geben kann, was sie laut Konzept zeigen muss, oder wenn eine Frage den Spieler nie erreicht.
+- Nur prüfen, nichts ändern. Jeder Fund mit Schwere (A stürzt ab oder zerstört, B Regel falsch oder fehlt, C Kleinigkeit), Stelle, Weg zum Nachstellen und Vorschlag.
+
+**RED4-C, Code.** Jede Datei in den drei Ordnern einmal ganz lesen. Besonders auslösen:
+
+1. **Ganze Welten.** Zehn Welten mit verschiedener Saat bis 2020, ohne Spieler. Nichts bricht ab, hängt oder wird langsamer. Niemand ist mit zweien verheiratet, mit Toten befreundet wie mit Lebenden, sein eigener Mentor, Kind älterer Eltern als möglich, in Rente und auf Tour.
+2. **Der Spieler wird gefragt.** Eine Welt mit Spieler, in der jede Frage wirklich gestellt und jede Antwort einmal gewählt wird, auch keine Antwort. Jede Frage, die nie kommt, ist ein Fund.
+3. **Speichern und Laden** an zufälligen Tagen, mit offener Frage, Schwangerschaft, laufendem Buch, Trennung, angefangenem Rennen, versprochenem Urlaub, gebrochener Absprache. Danach genau gleich weiter.
+4. **Doppelt oder gar nicht.** Ansehen, Ruhm, Vertrauen, Geld aus Büchern, Trauer, Lernen und Kosten einer Fahrt je einmal von Hand nachrechnen und mit der Welt vergleichen.
+5. **Fragen ändert nichts.** Jede Frage in den drei Anschlüssen tausendmal stellen, danach läuft die Welt gleich weiter.
+6. **Besondere Leute.** Ostblock, China, Frauen 1963, Kind berühmter Eltern, Spieler tot, Spieler aufgehört, weiter mit dem eigenen Kind, der beste Freund stirbt, der Leiter stirbt unterwegs, der Partner ist selbst Kletterer.
+7. **Prüfungen, die nichts prüfen.** An mindestens 30 Stellen etwas verdrehen und nachsehen, ob eine Prüfung rot wird.
+
+Bericht: `spiel/BERICHT_RED4_C.md`.
+
+**RED4-K, Konzept.** Erst die Regeln aus dem Konzept sammeln, dann im Code suchen, nie umgekehrt. Es geht um alle P-Nummern der Pakete WM2.1, WM2.2, WM3.1 bis WM3.4, WM4.5, WM5.5, WM5.6 und WM6.1 bis WM6.5 im Plan `konzept/Codingplan_World_Mode_v13.md`, dazu alles, worauf diese Stellen verweisen.
+
+1. Jede Regel mit Zahl, Formel oder Tabelle in einem eigenen kleinen Programm gegen den Kern nachrechnen, jede Zeile, dazwischen und an den Rändern. Lesen allein reicht nicht.
+2. Die Vorlagen in `verfahren/spiel/`, die der Auftrag bei den Themen nennt, laufen lassen und vergleichen.
+3. Wirkt es auch? Drei Welten von 1963 bis 1985 laufen lassen und zählen, was es laut Konzept geben muss: Rivalen, Entschuldigungen, Mentoren, Tricks und Lügen, die auffliegen, Trennungen, Träume aufgegeben und erfüllt, weitergezogen, besseres Angebot, erkundet, Halbrente, Comeback, Ehrungen, Bücher, Filme, Überschreitungen, erste Frau. Was nie oder viel zu oft vorkommt, ist ein Fund.
+4. Regeln für ein späteres Thema bekommen „Kommt noch“ mit Paketnummer. Steht eine Regel in keinem Paket, heißt sie „Vergessen“, das ist besonders wichtig.
+5. Bei jeder Regel, die der Spieler merken soll: Sagt der Bericht des Themas wahr, wo er sie merkt?
+
+Liste in `spiel/RED_K_LISTE_WM.md` ergänzen, Bericht: `spiel/BERICHT_RED4_K.md`.

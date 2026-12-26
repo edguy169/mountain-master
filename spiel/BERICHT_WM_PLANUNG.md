@@ -114,3 +114,8 @@ Zwei sind rot:
 
 - Die 50 Jahre mit 1.000 Leuten, wegen der Dauer, siehe Frage 11.
 - `Tour_und_Karriere_liegen_nebeneinander…`: Eine einzelne Tour sieht nach dem Laden etwas anders aus als vorher. Das kommt aus dem Kern am Berg und steht als Anfrage 70 bei S4e.
+
+
+## Abnahme durch den Betreuer (26.12.2026)
+
+Die 23 eigenen Prüfungen sind hier grün. Angenommen, die Fragen 1 bis 10 wie vorgeschlagen. Zu 11: S4e hat die Prüfung über 50 Jahre inzwischen auf neun Minuten gebracht, sie wird bei seiner Abgabe nachgemessen. Die Probe wird nach dem Thema Expeditionen wiederholt (Zahl der Leute über 6.000 m).

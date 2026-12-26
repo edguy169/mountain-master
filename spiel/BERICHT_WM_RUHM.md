@@ -184,3 +184,8 @@ So, wie es unter Vorschlag steht, ist es gebaut. Sagst du nichts, bleibt es so.
 **Noch rot ist eine Prüfung**, die über 50 Jahre. Was sie misst, stimmt, aber sie dauert 23 Minuten, erlaubt sind 20. Das steht als Anfrage 71 bei Fern und Planung.
 
 Der Gesamtlauf war, bevor Planung und Beziehungen dazukamen. Danach liefen nur die betroffenen Prüfungen, sie sind bis auf diese eine in Ordnung.
+
+
+## Abnahme durch den Betreuer (26.12.2026)
+
+Die 37 eigenen Prüfungen sind hier grün, das Tempo passt (Hochsommerwoche 1,6 Sekunden, zwei erlaubt). Angenommen, alle 17 Fragen wie vorgeschlagen. Die Probe wird nach dem Thema Expeditionen wiederholt (Rekorde an Achttausendern, Hall of Fame, Alter der Halbrente).

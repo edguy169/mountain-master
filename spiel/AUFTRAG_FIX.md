@@ -189,3 +189,6 @@ Beide Prüfer haben abgegeben. Lesen: `spiel/WM_GERUEST.md`, `spiel/BERICHT_RED3
 3. Im Urlaub zu zweit hilft es Geselligen extra gegen Trauer (Frage 10).
 4. **Tempo.** Die Prüfung über 50 Jahre dauerte 66 statt höchstens 20 Minuten. Die Hochsommerwoche braucht 1,3 statt 0,4 Sekunden, fast alles davon ferne Touren. Zuerst neu messen, wenn der Nachtrag zu FIX-9 fertig ist.
 5. Anfrage 51 (wer schreibt, trainiert nicht).
+
+
+Dazu aus den Anfragen, ebenfalls FIX-11: 54 (freie Tage im Basislager), 57 (einzelne Anlässe vom Berg, nach EICHEN-D), 65 (dort bleiben ohne Rückreise), 67 Punkt 1 (ohne Seil, frei und auf Zeit bei fernen Touren). 66 gehört zu Expeditionen, 70 und 71 macht S4e gerade.
