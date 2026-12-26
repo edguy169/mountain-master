@@ -5,7 +5,7 @@ Stand 26.12.2026, Chat G1. Auftrag `verfahren/AUFTRAG_KARTEN_EICHEN.md`. Zahl je
 ## Ergebnis
 
 - Beide Fehler im Bauprogramm sind behoben, neue Karten bekommen sie nicht mehr. **Noch nicht an einem ganzen Neubau erprobt**, die Rohdaten liegen hier nicht. Die beiden neuen Rechnungen sind einzeln an der Karte vom Nanga Parbat geprüft.
-- 199 von 320 Karten sind berichtigt. Beide Prüfungen sagen bei jeder ja.
+- 199 von 320 Karten sind berichtigt. Beide Prüfungen sagen bei jeder ja. Die Etappenblätter sind neu, nur das vom Eiger nicht (Frage 1).
 - Kein Neubau. Feldnummern, Gelände, Lage und Neigung aller Felder sind gleich geblieben. Drei Routen laufen auf einem Stück über andere Felder (Cho Oyu zwei, Annapurna eine, siehe unten).
 - Nachgezählt an allen 5.686 Routen dieser Karten: Die schwerste Stelle ist überall gleich schwer wie vorher. Nur fünf Routen am Elbrus sind leichter, weil dort die Recherche selbst berichtigt ist.
 
