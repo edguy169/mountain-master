@@ -17,7 +17,7 @@ async def suche(name):
         p=await asyncio.create_subprocess_exec('timeout','300','dotnet',DLL,'ganze','--ab',str(ab),'--zahl','3000','--halt',halt,'--nach',nach,*(['--gebiet',str(gebiet)] if gebiet is not None else []),stdout=asyncio.subprocess.DEVNULL);await p.wait()
     return nach if os.path.exists(nach) else None
 
-def fotos_nachtraege(deutsch,w,h):
+def fotos_nachtraege(deutsch,w,h,nur_stellen=False):
     async def lauf(neu,ok,ordner):
         from probe_ablauf import sprache,losgehen
         s=await neu(w,h);g=s.g;k=f'{"de" if deutsch else "en"}_{w}';wie=k.replace('_',' ');await sprache(s,deutsch)
@@ -27,16 +27,17 @@ def fotos_nachtraege(deutsch,w,h):
             datei=await suche(name);ok(bool(datei),f'{wie}, Stelle {name} gefunden')
             if not datei:return False
             await s.kern.ende();os.makedirs(ordner,exist_ok=True);shutil.copy(datei,ordner+'/spielstand.json');await s.kern.start(ordner);s.kern.seiten=[g];await g.reload();await s.steht('start');await s.irgendwohin(merk='laden');await g.wait_for_timeout(300);return True
-        # Gegend wählen
-        await s.klick(css='.start .haupt',nach='ziel');await s.klick(merk='gebiet_liste',nach='gegend');await seite('gegend');feld=g.locator('[data-merk="suche"]')
-        await g.locator('[data-merk="region_himalaya"]').click();await g.wait_for_timeout(100);await s.pruefe(f'{wie} gegend, ein anderer Teil der Welt')
-        await feld.fill('mön');await g.wait_for_timeout(100);await seite('gegend_suche');ok('nch' in await s.text('.gegenden button'),f'{wie}, die Suche findet den Mönch')
-        await feld.fill('xyz');await g.wait_for_timeout(100);await s.pruefe(f'{wie} nichts gefunden');ok(await g.locator('.gegenden button').count()==0,f'{wie}, unbekannter Name')
-        await feld.fill('fuji');await g.keyboard.press('Enter');await s.steht('ziel');ok('Fuji' in await s.text('.unterschrift h2'),f'{wie}, Suche und Eingabetaste führen zum Fuji');await s.klick(css='.fuss .gross >> nth=1',nach='start')
-        # Rollen im Team
-        await losgehen(s,0,3,6,vorher=lambda:s.waehle('massiv_01_everest'));await s.klick(merk='navplanung',nach='planung');await seite('planung_rollen');await s.klick(merk='rollen',nach='rollen');await seite('rollen')
-        wert=lambda:g.locator('.dialog.rollen .wert').all_inner_texts();a=await wert();await s.klick(css='.dialog.rollen .pfeil:not([disabled]) >> nth=1');b=await wert();ok(a!=b,f'{wie}, ein Pfeil gibt die Rolle weiter');await s.klick(merk='vorschlagen');ok(await wert()==a,f'{wie}, der Vorschlag nimmt wieder die Besten')
-        await s.klick(merk='fertig',nach='planung')
+        if not nur_stellen:
+            # Gegend wählen
+            await s.klick(merk='neue_tour',nach='ziel');await s.klick(merk='gebiet_liste',nach='gegend');await seite('gegend');feld=g.locator('[data-merk="suche"]')
+            await g.locator('[data-merk="region_himalaya"]').click();await g.wait_for_timeout(100);await s.pruefe(f'{wie} gegend, ein anderer Teil der Welt')
+            await feld.fill('mön');await g.wait_for_timeout(100);await seite('gegend_suche');ok('nch' in await s.text('.gegenden button'),f'{wie}, die Suche findet den Mönch')
+            await feld.fill('xyz');await g.wait_for_timeout(100);await s.pruefe(f'{wie} nichts gefunden');ok(await g.locator('.gegenden button').count()==0,f'{wie}, unbekannter Name')
+            await feld.fill('fuji');await g.keyboard.press('Enter');await s.steht('ziel');ok('Fuji' in await s.text('.unterschrift h2'),f'{wie}, Suche und Eingabetaste führen zum Fuji');await s.klick(css='.fuss .gross >> nth=1',nach='start')
+            # Rollen im Team
+            await losgehen(s,0,3,6,vorher=lambda:s.waehle('massiv_01_everest'));await s.klick(merk='navplanung',nach='planung');await seite('planung_rollen');await s.klick(merk='rollen',nach='rollen');await seite('rollen')
+            wert=lambda:g.locator('.dialog.rollen .wert').all_inner_texts();a=await wert();await s.klick(css='.dialog.rollen .pfeil:not([disabled]) >> nth=1');b=await wert();ok(a!=b,f'{wie}, ein Pfeil gibt die Rolle weiter');await s.klick(merk='vorschlagen');ok(await wert()==a,f'{wie}, der Vorschlag nimmt wieder die Besten')
+            await s.klick(merk='fertig',nach='planung')
         # Seltene Stellen
         if await lade('abstieg'):
             await seite('abstieg');n=0
@@ -58,16 +59,16 @@ async def zehn_karten(neu,ok,ordner):
         s=await neu(1920,1080);g=s.g;kurz=karte.split('_',2)[2]
         try:
             await g.add_init_script(VORAB);await g.reload();await s.steht('start');await g.evaluate(WARTEN)
-            await s.klick(css='.start .haupt',nach='ziel');await s.waehle(karte);titel=await s.text('.unterschrift h2');await s.pruefe(f'{kurz}, Ort und Zeit')
+            await s.klick(merk='neue_tour',nach='ziel');await s.waehle(karte);titel=await s.text('.unterschrift h2');await s.pruefe(f'{kurz}, Ort und Zeit')
             a=time.time();await s.klick(merk='in_3d',nach='route');await g.wait_for_function('document.body.getAttribute("data-berg")!==null&&!!window.Berg3D',timeout=120000);t=time.time()-a;await s.pruefe(f'{kurz} in 3D')
             routen=await g.locator('.route').count();await s.klick(merk='zurueck',nach='ziel');await s.klick(css=F,nach='team');await s.klick(css=F,nach='packliste');await s.klick(css=F,nach='expedition');n=0
             await s.klick(merk='jetzt0_0',nach='berg')
             while n<8 and await g.evaluate('document.body.getAttribute("data-steht")')=='berg':await s.irgendwohin(css='.antworten .moeglich:not([disabled]) >> nth=0');n+=1
             print(f'     {karte} ({was}): {titel}, {routen} Routen, in 3D nach {t:.1f} s',flush=True);ok(routen>0 and n>0 and not s.fehler,f'{kurz}, man sieht die Karte und geht los, {n} Szenen '+' | '.join(s.fehler[:2]));ok(t<GRENZE_GEGEND,f'{kurz}, die Karte ist nach {t:.1f} s da')
             if 'karten_fotos' in ' '.join(sys.argv):
-                await s.kern.ende();shutil.rmtree(ordner,ignore_errors=True);await s.kern.start(ordner);await g.close();s=await neu(1920,1080,0);g=s.g;await s.klick(css='.start .haupt',nach='ziel');await s.waehle(karte);await s.klick(merk='in_3d',nach='route');await s.foto(f'karte_{kurz}.jpg')
+                await s.kern.ende();shutil.rmtree(ordner,ignore_errors=True);await s.kern.start(ordner);await g.close();s=await neu(1920,1080,0);g=s.g;await s.klick(merk='neue_tour',nach='ziel');await s.waehle(karte);await s.klick(merk='in_3d',nach='route');await s.foto(f'karte_{kurz}.jpg')
         except Exception as e:
             ok(False,f'{karte}: {type(e).__name__} {str(e)[:300]}');await g.screenshot(path=f'/tmp/abbruch_{kurz}.jpg',type='jpeg')
         await s.kern.ende();shutil.rmtree(ordner,ignore_errors=True);await s.kern.start(ordner);await g.close()
 
-NACHTRAEGE=[(f'fotos_nachtraege_{"de" if d else "en"}_{w}',fotos_nachtraege(d,w,h)) for d in(False,True) for w,h in((1920,1080),(1280,720))]+[('zehn_karten',zehn_karten)]
+NACHTRAEGE=[(f'fotos_nachtraege_{"de" if d else "en"}_{w}',fotos_nachtraege(d,w,h)) for d in(False,True) for w,h in((1920,1080),(1280,720))]+[(f'fotos_stellen_{"de" if d else "en"}_{w}',fotos_nachtraege(d,w,h,True)) for d,w,h in((False,1920,1080),(True,1280,720))]+[('zehn_karten',zehn_karten)]

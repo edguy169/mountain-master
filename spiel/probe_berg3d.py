@@ -13,7 +13,7 @@ async def wie_viele(s):return int((await s.text('.werte .kastenkopf .leise >> nt
 async def berg3d_klicken(neu,ok,ordner):
     """Ansehen, Feld anklicken, drehen, Farben, Wand von vorn, Linie ziehen, Umweg, Zurücknehmen, fertig machen, merken, vorschlagen, planen."""
     s=await neu(1600,900);g=s.g
-    await s.klick(css='.start .haupt',nach='ziel');await s.klick(merk='in_3d',nach='route');await s.berg();await s.pruefe('Routen')
+    await s.klick(merk='neue_tour',nach='ziel');await s.klick(merk='in_3d',nach='route');await s.berg();await s.pruefe('Routen')
     ok(await g.locator('.route').count()>10,'Liste der bekannten Routen')
     b=await g.locator('canvas.gl').bounding_box()
     await g.mouse.click(b['x']+b['width']*.5,b['y']+b['height']*.5);await g.wait_for_timeout(700);z=await g.locator('.feldkarte .paar').all_inner_texts();ok(len(z)>0 and not await g.locator('.feldkarte').is_hidden(),f'Klick auf ein Feld zeigt {len(z)} Zeilen')
@@ -51,7 +51,7 @@ async def fotos_berg3d(neu,ok,ordner):
             await sprache(s,deutsch)
             async def seite(n):
                 await s.berg();await s.pruefe(f'{wie} {n}');await s.foto(f'{n}.jpg' if haupt else f'pruefung/{n}_{"de" if deutsch else "en"}_{w}.jpg')
-            await s.klick(css='.start .haupt',nach='ziel');await s.klick(merk='in_3d',nach='route');await seite('route')
+            await s.klick(merk='neue_tour',nach='ziel');await s.klick(merk='in_3d',nach='route');await seite('route')
             await s.klick(merk='zeichnen',nach='linie');await s.berg();await ziehe(s,[(.5,.82),(.51,.62),(.53,.45)]);await seite('linie')
             await s.klick(css='.steuer .knopfreihe button >> nth=1');await g.wait_for_timeout(600);await seite('linie_wand')
             await s.klick(css='.steuer .knopfreihe button >> nth=0');await s.klick(merk='zurueck',nach='route');await s.klick(merk='vorschlagen',nach='linie');await seite('linie_vorschlaege')

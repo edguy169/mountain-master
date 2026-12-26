@@ -279,7 +279,7 @@ public sealed partial class Szenenfolge
     /// <param name="naechte">So viele Nächte gehören dazu, und so lange dauern sie. Sie stehen einzeln da, sonst springt die Zahl von 5 auf 14 Stunden (Z1).</param>
     private static TextRef? Dauer(double stunden, bool hinauf, bool etappe = false, int naechte = 0, double nachtstunden = 0)
     {
-        if (naechte > 0 && stunden - nachtstunden < 47.5)
+        if (naechte > 0)
         {
             var werte = new (string, object)[] { ("stunden", Math.Max(2, (int)Math.Round(stunden - nachtstunden, MidpointRounding.AwayFromZero))), ("naechte", naechte) }; bool eine = naechte == 1; if (eine) werte = werte[..1];
             return hinauf && etappe ? TextRef.Von(eine ? "szene.dauer_nacht_etappe" : "szene.dauer_naechte_etappe", werte) : hinauf ? TextRef.Von(eine ? "szene.dauer_nacht_hinauf" : "szene.dauer_naechte_hinauf", werte) : TextRef.Von(eine ? "szene.dauer_nacht_hinunter" : "szene.dauer_naechte_hinunter", werte);

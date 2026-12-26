@@ -28,7 +28,7 @@ def fotos(deutsch,w,h):
             if await da('ereignis'):await s.klick(merk='ereignis',nach='abenteuer');return True
             return False
         async def los(teil,jahre=0,alles=False):
-            if await g.evaluate('document.body.getAttribute("data-steht")')=='start':await s.klick(css='.start .haupt',nach='ziel')
+            if await g.evaluate('document.body.getAttribute("data-steht")')=='start':await s.klick(merk='neue_tour',nach='ziel')
             k=await aufschlagen(s,teil)
             if alles:await seite('auswahl')
             await s.klick(merk=k,nach='ziel')

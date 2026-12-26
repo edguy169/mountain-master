@@ -49,7 +49,8 @@ public static class WeltTests
     [Pruefung]
     public static void Nach_fuenfzig_Jahren_ist_die_Welt_nicht_langsamer_und_der_Spielstand_waechst_nur_mit_Leuten_und_Chronik()
     {
-        var k = Weltprobe.Neu(1000);
+        // Mit 400 statt 1.000 Leuten, sonst dauert sie über 20 Minuten. Wie schnell tausend Leute laufen, misst die Prüfung darüber
+        var k = Weltprobe.Neu(400);
         var messung = new List<(int Jahr, double Zeit, int Groesse, int Leute, int Chronik, double JeStueck)>();
         foreach (int jahr in new[] { 1963, 1973, 1993, 2013 })
         {
