@@ -1,6 +1,6 @@
 # Auftrag S2: Kletterer
 
-Stand 24.12.2026. Freigegeben vom Auftraggeber. Grundlage sind der Coding-Plan (`konzept/Codingplan_Prototyp_v9.md`) und das Konzept (`konzept/Konzept_v454.txt`, per Suche nach der P-Nummer). Bei Widerspruch gilt `konzept/`.
+Stand 24.12.2026. Freigegeben vom Auftraggeber. Grundlage sind der Coding-Plan (`konzept/Codingplan_Prototyp_v9.md`) und das Konzept (`konzept/Konzept_v455.txt`, per Suche nach der P-Nummer). Bei Widerspruch gilt `konzept/`.
 
 ## Regeln für diesen Chat
 
