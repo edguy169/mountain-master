@@ -19,7 +19,7 @@ Stand 26.12.2026. Auftrag `spiel/AUFTRAG_WM_THEMEN.md`, Thema 4. Alle vier Paket
 | P | Stand | Wo der Spieler es merkt |
 |---|---|---|
 | P30 Alle planen selbst | Gebaut | Andere fahren zu ihren eigenen Zielen, man liest es in Chronik und News und trifft sie am Berg |
-| P59 Möglich oder es wert | Gebaut. Was die Welt für möglich hält, kommt von Beziehungen | Andere lehnen ohne Flasche ab, bis es jemand geschafft hat. Beim Planen steht „Das hält niemand für möglich“, Seite Planung |
+| P59 Möglich oder es wert | Gebaut. Was die Welt für möglich hält, kommt von Beziehungen | Was als unmöglich gilt, nimmt sich keiner vor, bis es jemand geschafft hat. Beim Planen steht „Das hält niemand für möglich“, Seite Planung |
 | P183 Gipfel und Route | Gebaut. Die Wahl am Berg gehört S4e, die Gewichte kommen von hier | Zeigt sich am Berg daran, wann die Figur umkehrt oder die Route wechselt |
 | P216 Lebenstraum | Gebaut | Frage auf Home, fünf Vorschläge oder ohne Traum. Fortschritt auf der Seite Planung |
 | P229 Träume der 139 | Gebaut, alle aus der Liste | Seite des Kletterers (Thema 8) |
@@ -29,7 +29,7 @@ Stand 26.12.2026. Auftrag `spiel/AUFTRAG_WM_THEMEN.md`, Thema 4. Alle vier Paket
 | P85 Wochenende | Gebaut, mit festem Partner im Wochenplan | Kalender. Der Eintrag „mit wem“ fehlt noch, Thema 8 |
 | P217 Saison und Jahre | Gebaut, große Projekte bis drei Jahre voraus | Frage auf Home „Was machst du als Nächstes?“, Plan auf der Seite Planung |
 | P218 Der Job | Gebaut, verlorener Lohn zählt zu den Kosten | In den Kosten jedes Vorschlags |
-| P228 Beruf für den Traum | Gebaut, den Wechsel selbst macht Geld | Die Frage kommt vom Thema Geld |
+| P228 Beruf für den Traum | Gebaut, den Wechsel selbst macht Geld | Andere wechseln den Beruf für ihr großes Ziel. Beim Spieler steht beim Planen, ob Zeit oder Geld fehlt, den Beruf wechselt er selbst |
 | P268 Wo man lebt | Gebaut, einmal im Jahr am Geburtstag, nur wenn der Partner mitzieht | Andere ziehen um. Der Spieler entscheidet das selbst |
 | P288 Zwei wollen denselben Platz | Planung reagiert, wer leer ausgeht, nimmt den nächsten Termin. Die Vergabe selbst gehört Expeditionen | Nachricht, wenn die Genehmigung nicht kommt |
 | P343 Übers Jahr verteilt | Gebaut, jeder plant an seinem eigenen Tag | Nichts Sichtbares, die Welt ruckelt nicht am 1. Januar |
@@ -37,10 +37,10 @@ Stand 26.12.2026. Auftrag `spiel/AUFTRAG_WM_THEMEN.md`, Thema 4. Alle vier Paket
 | P221, P222 Was man weiß | Gebaut für alle, die nicht der Spieler sind. Beim Spieler rechnet die Karte Feld für Feld | „Du weißt zu wenig über die Linie“ beim Planen |
 | P223 Bilder | Genutzt, Bilder verkauft das Thema Geld | Knopf „Bilder besorgen“, Thema 8 |
 | P224 Griffe und Risse | Gehört zur Karte, dort schon gebaut. Für ferne Kletterer steckt es in der einen Zahl aus P222 | Auf der Karte |
-| P225 Mehrere Versuche | Gebaut für das Planen, ob er noch einmal hinfährt | Gescheiterte Linien bleiben auf der Merkliste, mit der Zahl der Versuche |
+| P225 Mehrere Versuche | Gebaut. Hat es nicht geklappt, überlegt er zuerst, ob er es gleich noch einmal probiert | Frage auf Home am Ende der Tour. Gescheiterte Linien bleiben auf der Merkliste, mit der Zahl der Versuche |
 | P226 Weiterziehen | Gebaut. Dort bleiben ohne neues Ziel geht noch nicht, Anfrage 65 | Frage auf Home am Ende der Tour |
 | P227 Besseres Angebot | Gebaut | Ein Partner sagt ab, weil er etwas Größeres hat, und man vertraut ihm weniger |
-| P231 Erkunden | Gebaut, lohnt sich nur bei teuren Zielen | Vorschlag „Erst einmal anschauen“ |
+| P231 Erkunden | Gebaut, lohnt sich nur bei teuren Zielen | Bei der Frage nach der nächsten Tour steht dann „Erst einmal anschauen“ dabei |
 | P285 Konkurrenten | Die Rechnung am Berg gab es schon. Der Spieler wird jetzt angehalten | Meldung auf Home |
 | P286 Ziel vor Ort weg | Gebaut, sobald sie unten sind | Meldung, danach die Frage nach dem Weiterziehen |
 | P149 Wer zahlt was | Geteilt und eingeladen sind gebaut. Selbstkosten, Gast und Pro gehören zu Expeditionen, Anfrage 66 | Kosten in jeder Einladung |
