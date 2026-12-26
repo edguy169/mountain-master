@@ -9,7 +9,7 @@ internal sealed class Vorsatzstand
     /// <summary>Er will es auf seine eigene Art schaffen, weil ein anderer schneller war (P280): 1 neue Route, 2 im Winter.</summary>
     public int EigeneArt;
     public List<(string Was, int Tag)> Geschafft = new();
-    public Vorsatz Vorsatz => new(Nr, Berg);
+    public Vorsatz Vorsatz => new(Nr, Berg, Route);
 }
 
 /// <summary>Etwas in seinem Plan. Solange <see cref="Fahrt"/> 0 ist, weiß noch niemand davon.</summary>

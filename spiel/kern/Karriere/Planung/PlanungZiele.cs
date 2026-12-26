@@ -214,10 +214,13 @@ public sealed partial class Planungsthema
     private Vorsatzstand Fasse(int wer, Denkstand k, Zielangabe z, string berg)
     {
         var s = z.Suche; int zahl = s.Alle ? Math.Max(1, s.Berge.Length > 0 ? s.Berge.Length : Erreichbar(wer, z, new DateOnly(2000, 6, 1)).Count()) : s.Zahl; foreach (int kleiner in s.Kleiner) if (k.Stufe < 7 + s.Kleiner.Length - Array.IndexOf(s.Kleiner, kleiner)) zahl = kleiner;
-        var v = new Vorsatzstand { Nr = z.Nr, Berg = berg, Schritte = SchritteZu(wer, k, z), Seit = HeuteNr, Zahl = zahl };
+        var v = new Vorsatzstand { Nr = z.Nr, Berg = berg, Schritte = SchritteZu(wer, k, z), Seit = HeuteNr, Zahl = zahl, Route = Zielroute(z, berg) };
         // Bei Sammlungen zählt, was er schon hat
         if (s.Wie == Zielart.Egal && s.Fenster == 0 && s.Wand.Length == 0 && s.Zaehlt.Length == 0 && s.StufeAb == 0 && zahl > 1) foreach (string id in k.Oben) if (R.Finde(id) is { } b && PasstBerg(wer, s, b) && v.Geschafft.Count < zahl - 1) v.Geschafft.Add((id, HeuteNr)); return v;
     }
+
+    /// <summary>Geht es durch eine bestimmte Wand, etwa die Eiger-Nordwand, gehört die Route zum Ziel. Zuerst die leichteste bekannte dort.</summary>
+    private string Zielroute(Zielangabe z, string berg) { var s = z.Suche; return berg.Length == 0 || s.Wand.Length == 0 || (s.Wie & Zielart.Neu) != 0 || R.Berg(berg).Abenteuer ? "" : Routen(berg).Where(r => r.Route.Bekannt && r.Stufe >= s.StufeAb && s.Wand.Any(x => r.Route.Id.Contains(x, StringComparison.Ordinal))).MinBy(r => r.Stufe)?.Route.Id ?? ""; }
 
     private void NimmTraum(int wer, Denkstand k, Vorsatzstand? neu) { if (k.Traum is { Berg.Length: > 0 } alt) Streiche(_alsErster, alt.Berg, wer); k.Traum = neu; TrageAlsErster(wer, k); }
     private void TrageAlsErster(int wer, Denkstand k) { if (k.Traum is { Berg.Length: > 0, EigeneArt: 0 } t && (R.Ziel(t.Nr).Suche.Wie & Zielart.Erste) != 0) Trage(_alsErster, t.Berg, wer); }

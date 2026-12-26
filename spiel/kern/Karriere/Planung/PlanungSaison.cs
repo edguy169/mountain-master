@@ -171,7 +171,7 @@ public sealed partial class Planungsthema
     private bool Nimm(int wer, Denkstand k, Routenwahl x, Vorhabenart art, out Fehlt fehlt)
     {
         int tage = Bergtage(x.Berg.Id, x.Route), vorher = x.Berg.Expedition ? R.FragtExpedition : R.FragtTour; var gewicht = art == Vorhabenart.Traum ? Zielgewicht.Traum : art == Vorhabenart.Erkundung ? Zielgewicht.Gross : Zielgewicht.Gross; if (Termin(wer, k, x, gewicht, x.Allein ? 1 : Soll(x.Berg), tage, vorher + 5, R.VorausJahre * 365, out fehlt) is not { } t) return false;
-        MerkeVor(wer, k, new Planstand { Nr = _planNr++, Art = art, Ziel = x.Berg.Id, Route = x.Route, Ab = Tag(t.Ab), Tage = tage, Kosten = t.Braucht }, vorher); Melde(new ZielGesetzt(wer, new Vorsatz(art == Vorhabenart.Traum ? k.Traum!.Nr : 0, x.Berg.Id))); return true;
+        if (art == Vorhabenart.Traum && k.Traum!.Route.Length > 0) k.Traum.Route = x.Route; MerkeVor(wer, k, new Planstand { Nr = _planNr++, Art = art, Ziel = x.Berg.Id, Route = x.Route, Ab = Tag(t.Ab), Tage = tage, Kosten = t.Braucht }, vorher); Melde(new ZielGesetzt(wer, new Vorsatz(art == Vorhabenart.Traum ? k.Traum!.Nr : 0, x.Berg.Id))); return true;
     }
     private void MerkeVor(int wer, Denkstand k, Planstand p, int vorher) { p.Vormerkung = Merke(Datum(Math.Max(HeuteNr, p.Ab - vorher)), "planung/los", wer, p.Nr); k.Plaene.Add(p); }
 
