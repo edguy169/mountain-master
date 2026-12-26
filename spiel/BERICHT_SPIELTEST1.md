@@ -46,6 +46,7 @@ Gespielt wurde immer mit dem ersten Knopf unter „What now?“, so wie jemand, 
 - `durchklicken`, `spielstand` und `halten` sind grün, ebenso die neuen Proben zu diesem Auftrag (`probe_spieltest.py`), auch auf Deutsch im kleinen Fenster.
 - Neu sind sieben Prüfungen in `kern.tests/Seiten/Spieltest.cs`: Sie spielen die Tour des Auftraggebers, dieselbe zu zweit und den Everest bis zum Bericht und verlangen, dass unter „What now?“ immer ein Grund steht.
 - Einmal alles, der letzte Teil danach einzeln, weil der Rechner hier zu wenig Speicher hatte. Rot sind zwei Prüfungen, und beide sind es auch ohne diese Änderungen: „Eine gesperrte Liste der Gegenden wird gemeldet“ und „Tausende zufällige Klicks“. Die zweite klickt zufällig herum und kommt dabei nicht immer auf jede Seite.
+- Nachgeholt am späten Abend: Die Prüfungen der Leutewelt und der Szenen, die beim Gesamtlauf fehlten, sind auf dem neuesten Stand grün.
 - In der Probe `berg3d_klicken` sind drei Punkte rot, auch das war vorher schon so (Linie mit der Maus ziehen, Umwege, Wand von vorn).
 - Die Prüfung, die in Yosemite die Routen zählt, kennt jetzt die neue freie Nose (125 statt 124).
 
