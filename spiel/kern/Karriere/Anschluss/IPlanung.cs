@@ -9,17 +9,69 @@ public enum Bedeutung : byte { Hobby, SehrWichtig, Lebensinhalt }
 public sealed record Vorsatz(int Nr, string Berg);
 
 /// <summary>Warum jemand nicht mitkommt (P149, P235, P247).</summary>
-public enum Neingrund : byte { Keiner, KeineZeit, KeinGeld, ZuSchwer, ZuLeicht, MagIhnNicht, Familie, Verletzt, AnderePlaene }
+public enum Neingrund : byte { Keiner, KeineZeit, KeinGeld, ZuSchwer, ZuLeicht, MagIhnNicht, Familie, Verletzt, AnderePlaene, KeineLust, ZuGefaehrlich, Kriegsgebiet, MachtErNie, KeineRechte, DarfNicht, NimmtKeineFrau }
+/// <summary>Warum jemand mitkommt (P298). Zählt mehreres, steht hier, wofür er am meisten in Kauf nimmt.</summary>
+public enum Jagrund : byte { Keiner, Training, Freund, Mag, Ziel }
 
 /// <param name="Grund">Bei einem Ja immer Keiner.</param>
 public sealed record Zusage(bool Ja, Neingrund Grund);
+
+/// <summary>Wie groß ein Ziel für jemanden ist (P216).</summary>
+public enum Zielgroesse : byte { Locker, Normal, Gross, Traum }
+/// <summary>Was er sich vorgenommen hat (P217).</summary>
+public enum Vorhabenart : byte { Wochenende, Tour, Erkundung, Projekt, Traum }
+
+/// <summary>Etwas, das in seinem Plan für die nächsten Jahre steht (P217).</summary>
+/// <param name="Route">Leer, solange sie offen ist.</param>
+/// <param name="Tage">Tage am Berg mit Reserve für das Wetter.</param>
+/// <param name="FahrtNr">0, solange noch niemand gefragt ist.</param>
+public sealed record Vorhaben(Vorhabenart Art, string Ziel, string Route, DateOnly Ab, int Tage, int FahrtNr);
+
+/// <summary>Was ihm noch fehlt, bevor es losgehen kann (P217).</summary>
+[Flags]
+public enum Fehlt : ushort { Nichts = 0, Koennen = 1, Geld = 2, Zeit = 4, Leute = 8, Genehmigung = 16, Fuehrung = 32, Wissen = 64, Gesundheit = 128, Sicherheit = 256, Glaube = 512, Jahreszeit = 1024 }
+/// <summary>Selbst planen, mitgehen oder sich erst in Position bringen (P241).</summary>
+public enum Zielweg : byte { Selbst, Mitgehen, InPosition }
+
+/// <summary>Was seine Figur über einen Berg und eine Route sagt, wenn er dorthin wollte.</summary>
+/// <param name="Schritte">So weit über dem, was er schon geschafft hat (P216).</param>
+/// <param name="Luft">Sein Können minus schwerste Stelle.</param>
+/// <param name="Unbekannt">Teil der Linie, den er nicht kennt, 0 bis 1 (P222).</param>
+/// <param name="Gefahr">Wie gefährlich es ihm vorkommt, <paramref name="Grenze"/> ist, was er dafür in Kauf nimmt (P170).</param>
+/// <param name="Bergtage">Mit Reserve für das Wetter.</param>
+/// <param name="Kosten">M für ihn allein, mit Reise, fehlender Ausrüstung und verlorenem Lohn.</param>
+/// <param name="HatDafuer">So viel bringt er bis dahin auf.</param>
+/// <param name="JahreSelbst">So lange braucht er noch, wenn er es selbst plant, <paramref name="JahreMit"/>, wenn er mitgeht. 99 heißt gar nicht.</param>
+public sealed record Tourauskunft(string Ziel, string Route, int Schritte, Zielgroesse Groesse, double Luft, double Unbekannt, double Gefahr, double Grenze, int Bergtage, int Kosten, int HatDafuer, Fehlt Fehlt, Zielweg Weg, double JahreSelbst, double JahreMit);
+
+/// <summary>Eine Tour, die seine Figur vorschlägt (P217, P219).</summary>
+/// <param name="Mit">Wer mitkäme.</param>
+public sealed record Tourvorschlag(Vorhabenart Art, string Ziel, string Route, DateOnly Ab, int Tage, int Kosten, IReadOnlyList<int> Mit);
+/// <summary>Was jemand antworten würde, und warum.</summary>
+public sealed record Mitkommer(int Wer, bool Ja, Neingrund Nein, Jagrund Grund);
+/// <summary>Eine Linie auf der Merkliste (P219).</summary>
+public sealed record Merklinie(string Ziel, string Route, int Gescheitert);
+/// <summary>Wie weit er mit einem Ziel ist, etwa 3 von 14.</summary>
+public sealed record Zielstand(Vorsatz Ziel, int Geschafft, int Von, int Schritte, int Gescheitert);
+
+/// <summary>Was man 1963 für unmöglich hielt (P195, P242).</summary>
+public enum Kopfblock : byte { OhneFlasche, Alpinstil, AchttausenderImWinter }
+/// <summary>Was jemand darüber denkt (P59).</summary>
+public enum Ansicht : byte { GehtNicht, ZuRiskant, WillEs }
+
+/// <summary>Was aus dem Traum wird, wenn ein anderer schneller war (P280).</summary>
+public enum Traumweg : byte { NichtsAendertSich, NaechsterFreierBerg, Bleibt, BleibtEigeneArt, GrossesProjekt, GrossesProjektEigeneArt, NurNochNormal, LaesstEs }
+/// <summary>Noch ein Versuch (P225)?</summary>
+public enum Versuchsantwort : byte { Ja, KeineZeit, WillNichtMehr, KannNichtMehr, ZuSchwer }
+/// <summary>Was er mit einem besseren Angebot macht (P227).</summary>
+public enum Angebotsantwort : byte { Beides, BleibtNichtGroesser, BleibtZuTeuer, BleibtWortGegeben, Wechselt }
 
 /// <summary>Anschluss von Thema 4, Planung (WM3.1 bis WM3.4): was jemand will, was er wann vorhat und mit wem er geht.</summary>
 public interface IPlanung
 {
     // ---- Fragen ----
     Bedeutung Bedeutung(int wer);
-    /// <summary>Sein Lebenstraum (P216), nichts bei Hobbykletterern oder wenn er ihn aufgegeben hat.</summary>
+    /// <summary>Sein Lebenstraum (P216), nichts, wenn er keinen hat oder ihn aufgegeben hat.</summary>
     Vorsatz? Lebenstraum(int wer);
     /// <summary>Woran er gerade arbeitet, das Wichtigste zuerst (P217).</summary>
     IReadOnlyList<Vorsatz> Ziele(int wer);
@@ -28,7 +80,53 @@ public interface IPlanung
     /// </summary>
     Zusage KaemeMit(int wer, int fragt, string ziel, DateOnly von, DateOnly bis);
 
+    /// <summary>Wie weit er mit seinem Traum und seinen anderen Zielen ist, der Traum zuerst.</summary>
+    IReadOnlyList<Zielstand> Zielstaende(int wer) => Array.Empty<Zielstand>();
+    /// <summary>Fünf Lebensträume, die zu ihm passen, der passendste zuerst (P216).</summary>
+    IReadOnlyList<Vorsatz> Traumvorschlaege(int wer) => Array.Empty<Vorsatz>();
+    /// <summary>Wie viele Schritte dieser Berg über dem liegt, was er schon geschafft hat, und wie groß das für ihn ist (P216).</summary>
+    (int Schritte, Zielgroesse Groesse) WieGross(int wer, string ziel, string route = "") => (0, Zielgroesse.Normal);
+    /// <summary>Wie wichtig ihm der Gipfel und wie wichtig ihm die Route ist (P183). Am Berg zählt das Höhere.</summary>
+    (Entscheiden.Zielgewicht Gipfel, Entscheiden.Zielgewicht Route) WieWichtig(int wer, string ziel, string route = "") => (Entscheiden.Zielgewicht.Normal, Entscheiden.Zielgewicht.Training);
+    /// <summary>Was er für die nächsten Jahre vorhat, das Nächste zuerst (P217).</summary>
+    IReadOnlyList<Vorhaben> Jahresplan(int wer) => Array.Empty<Vorhaben>();
+    /// <summary>Alles, was seine Figur zu einem Berg und einer Route sagt. Ohne Route zählt die, die ihr am besten gefällt.</summary>
+    Tourauskunft? Auskunft(int wer, string ziel, string route, DateOnly ab, int leute = 2) => null;
+    /// <summary>Die Routen an diesem Berg, die ihm am besten gefallen, zuerst (P219). Was nicht geht, fehlt.</summary>
+    IReadOnlyList<string> Routen(int wer, string ziel) => Array.Empty<string>();
+    /// <summary>Was er als Nächstes tun könnte (P217). Beim Spieler ist das die Meinung seiner Figur.</summary>
+    IReadOnlyList<Tourvorschlag> Vorschlaege(int wer, int hoechstens = 3) => Array.Empty<Tourvorschlag>();
+    /// <summary>Linien, über die er genug weiß, um sich zu trauen (P219, P222).</summary>
+    IReadOnlyList<Merklinie> Merkliste(int wer) => Array.Empty<Merklinie>();
+    /// <summary>Alle, die er fragen kann, und was sie sagen würden, wer Ja sagt zuerst (P298).</summary>
+    IReadOnlyList<Mitkommer> WerKaemeMit(int wer, string ziel, string route, DateOnly von, DateOnly bis) => Array.Empty<Mitkommer>();
+    /// <summary>Ziele fürs Wochenende mit den Klettertagen, die dort bleiben, 2 oder 1 (P85). Freitagabend und Sonntagabend zählen je als halber Reisetag.</summary>
+    IReadOnlyList<(string Ziel, int Klettertage)> Wochenendziele(int wer) => Array.Empty<(string, int)>();
+    /// <summary>So viele Tage braucht man an dieser Route, mit Reserve für das Wetter (Anfrage 11).</summary>
+    int Bergtage(string ziel, string route) => 10;
+    /// <summary>Hält er das für möglich, und ist es ihm das wert (P59, P195)? Wer einem Visionär ab 60 vertraut, glaubt es ihm.</summary>
+    /// <param name="hoehe">Höhe des Gipfels.</param>
+    Ansicht WasDenktEr(int wer, Kopfblock block, double hoehe, int leiter = 0) => Ansicht.GehtNicht;
+    /// <summary>Was er als Pro verlangen würde, nichts, wenn er es für kein Geld macht (P233).</summary>
+    int? VerlangtAlsPro(int wer, string ziel, string route, DateOnly von, DateOnly bis) => null;
+    /// <summary>Nimmt dieser Leiter jemanden mit einem eigenen Team auf seine Genehmigung (P235)?</summary>
+    bool NimmtEigenesTeam(int fahrtNr, int wer, bool wollenDasselbeAlsErste) => false;
+    /// <summary>Ein besseres Angebot, obwohl schon etwas geplant ist (P227).</summary>
+    Angebotsantwort BesseresAngebot(int wer, Fahrt alt, string ziel, string route, int kosten) => Angebotsantwort.BleibtNichtGroesser;
+    /// <summary>Noch ein Versuch, wenn es heute nicht geklappt hat (P225)?</summary>
+    Versuchsantwort NochEinVersuch(int wer, string ziel, string route, int tageUebrig, int tageVersuch, int tageHeim) => Versuchsantwort.Ja;
+    /// <summary>Wohin er gern ziehen würde (P268), nichts, wenn es so passt.</summary>
+    string? WillUmziehen(int wer) => null;
+    /// <summary>So viel M braucht er noch für das, was schon in seinem Plan steht.</summary>
+    int Zurueckgelegt(int wer) => 0;
+
     // ---- Bitten ----
+    /// <summary>Der Spieler sucht sich seinen Lebenstraum aus oder spielt ohne (P216). Einen kleineren zu nehmen heißt den alten aufgeben.</summary>
+    void SetzeTraum(int wer, Vorsatz? traum) { }
+    /// <summary>Eine Linie kommt auf die Merkliste oder wird gestrichen, höchstens zehn (P219).</summary>
+    void MerkeLinie(int wer, string ziel, string route, bool streichen = false) { }
+    /// <summary>Plant eine Tour so wie vorgeschlagen und fragt die Leute. Der Spieler darf alles planen, auch wovon seine Figur abrät. Gibt die Fahrt oder nichts, wenn schon er selbst nicht kann.</summary>
+    Fahrt? Plane(int wer, Tourvorschlag t) => null;
     /// <summary>
     /// Fragt ihn wirklich. Die Antwort kommt über <paramref name="antwort"/>, bei anderen sofort, beim Spieler erst, wenn er entschieden hat. Sagt er zu, muss der Fragende ihn
     /// noch selbst auf die Fahrt setzen.
@@ -50,3 +148,16 @@ public sealed record TraumGeaendert(int Wer, Vorsatz? Alt, Vorsatz? Neu) : Meldu
 public sealed record TraumErfuellt(int Wer, Vorsatz Traum) : Meldung;
 public sealed record Zugesagt(int Wer, int Fragt, string Ziel) : Meldung;
 public sealed record Abgesagt(int Wer, int Fragt, string Ziel, Neingrund Grund) : Meldung;
+/// <summary>Ein kleineres Ziel oder ein großes Projekt ist geschafft (P216).</summary>
+public sealed record ZielErreicht(int Wer, Vorsatz Ziel) : Meldung;
+/// <summary>Etwas ist passiert, nach dem er sich fragt, ob er noch will (P248, P289).</summary>
+public sealed record TraumInFrage(int Wer, Vorsatz Traum) : Meldung;
+/// <summary>Ein anderer war an seinem Ziel schneller (P280).</summary>
+public sealed record AndererWarSchneller(int Wer, Vorsatz Traum, Traumweg Weg) : Meldung;
+/// <summary>Eine geplante Fahrt geht erst später los (P247).</summary>
+public sealed record FahrtVerschoben(Fahrt Fahrt, DateOnly Alt) : Meldung;
+/// <summary>Er hat zugesagt und springt doch ab, weil er etwas Größeres vorhat (P84, P227).</summary>
+/// <param name="Mal">1, oder 0,5 mehr als drei Monate vorher.</param>
+public sealed record WortGebrochen(int Wer, int Gegen, int FahrtNr, double Mal) : Meldung;
+/// <summary>Sie fahren nicht heim, sondern gleich weiter (P226).</summary>
+public sealed record ZiehtWeiter(Fahrt Von, Fahrt Nach) : Meldung;
