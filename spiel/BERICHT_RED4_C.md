@@ -4,7 +4,7 @@
 
 Schwere: A stürzt ab oder zerstört, B Regel falsch oder fehlt, C Kleinigkeit.
 
-Bisher: 2 A, 11 B, 1 C. Dazu 1 A als Nebenfund außerhalb des Auftrags.
+Bisher: 2 A, 13 B, 1 C. Dazu 1 A als Nebenfund außerhalb des Auftrags.
 
 ## Funde
 
@@ -106,10 +106,25 @@ Bisher: 2 A, 11 B, 1 C. Dazu 1 A als Nebenfund außerhalb des Auftrags.
 * Folge: Die 10 Verfassung für „gegen die eigene Art“ hängen an der falschen Probe.
 * Vorschlag: `Trick.FalschesErzaehlen`.
 
+### F15 (B) Kinder, die geboren wurden, als ein Elternteil selbst noch ein Kind war
+
+* Stelle: `Beziehungen/Familie.cs` `Verheiratet1963` (Zeile 158 bis 167) gibt beiden die Kinder der Frau, `BringtPartnerMit` (Zeile 280) gibt dem erfundenen Partner alle Kinder des Leiters.
+* Nachstellen: Welt ohne Spieler. Saat 4, Start 1963: Michel Vaudrin (geb. 27.11.1936) hat Kinder vom 11.11.1950, 1953, 1956 und 1959, beim ersten war er 14. Das ist jede neue Welt mit diesem Ehepaar, soweit für seine Frau Kinder gewürfelt werden. Saat 2 bis 1970: Hedwig Schmid (geb. 24.9.1934), mitgebracht von Gerhard Lenz, hat ein Kind vom 4.5.1950, sie war 15.
+* Erwartet: Zum gemeinsamen Kind wird nur, was geboren ist, als beide erwachsen waren. Das Konzept (P203) nennt das Paar nur „Ehepaar“, ohne Kinder.
+* Folge: Solche Kinder zählen beim Unterhalt, beim Alltag und können später selbst klettern.
+* Vorschlag: Beim Zusammenlegen Kinder weglassen, bei denen einer der beiden unter 18 war.
+
+### F16 (B) Geladene Welt läuft anders weiter
+
+* Stelle: `Planung/PlanungSaison.cs` Zeile 297 bis 303, der Merker `_orte` wird bei einer neuen Route nicht geleert.
+* Nachstellen: Saat 7, deutsche Spielerin, am 19.12.1980 speichern und laden. Nach höchstens 20 Tagen zieht eine Figur in der geladenen Welt in eine andere Gegend als in der durchgelaufenen (Silvretta statt Walliser Alpen). 1 von 52 Proben.
+* Inzwischen behoben in `cffa232c`. Gegengeprüft: mit dieser Korrektur auf dem Prüfstand 0 von 52 anders.
+
 ## Nebenfund außerhalb des Auftrags
 
 ### N1 (A) Absturz am Berg beim Anrufen um Hilfe
 
+* Inzwischen auch von WM-PLANUNG gemeldet (`WM_ANFRAGEN` 72, offen).
 * Stelle: `spiel/kern/Notfall/BergtourNotfall.cs` Zeile 201 `Angerufen`, `wer.Lebende.First(l => l.Koerper.EntscheidetMit)`: Die Gruppe, die anrufen soll, hat keinen mehr, der entscheiden kann. `InvalidOperationException`.
 * Nachstellen: Volle Welt, 200 Leute, Saat 2, deutsche Spielerin, alle Fragen an, am 27.9.1986 bei einer fernen Expedition (`Fernthema.RechneNeue`).
 * Vorschlag: Wie in Zeile 197 auf eine leere Auswahl achten.
