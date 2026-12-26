@@ -161,6 +161,7 @@ public sealed partial class Bergtour
             g.VerirrtGemerkt = true; g.NeuEntscheiden = true; g.Anlass = Lagenart.Verirrt; Melde(g, g.Abwaerts && !g.Umgekehrt ? "berg.falsch_abgestiegen" : "berg.verirrt", new[] { leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Orientierung))!.Nummer });
         }
         foreach (var l in leute) if (!l.Koerper.Flasche && l.Flaschenplan == Flaschenplan.AbHoehe && l.HatLuft && _g.Z[g.Feld] >= l.FlascheAbM) Flasche(g, l);
+        if (Aus(g, leute)) KehreUm(g);
         if (SchlaeftHoch(g, leute) || SchlaeftImFels(g, leute)) return;
         if (Anlass(g, leute) is { } lage) { g.NeuEntscheiden = false; Entscheide(g, leute, lage); return; }
         Gehe(g, leute);

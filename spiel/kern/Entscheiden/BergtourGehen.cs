@@ -214,7 +214,7 @@ public sealed partial class Bergtour
     /// <summary>Sie bleiben, wo sie sind. In der Nacht wird geschlafen, höchstens acht Stunden, davor und am Tag gerastet.</summary>
     private void Ruhe(Berggruppe g, double stunden, bool lager, bool basis = false)
     {
-        _amAusgangspunkt = basis; bool imWinter = false; var gewaermt = new HashSet<int>(); if (lager && g.Medizin > 0) Hoehenmedizin(g);
+        _amAusgangspunkt = basis; bool imWinter = false; var gewaermt = new HashSet<int>(); if (lager && g.Medizin > 0) Hoehenmedizin(g); bool krank = g.Lebende.Any(l => l.Koerper.Hoehenkrankheit >= _k.KopfwehAb);
         while (stunden > .01)
         {
             var leute = g.Lebende.ToList(); if (leute.Count == 0) return; int feld = g.Feld;
@@ -238,6 +238,8 @@ public sealed partial class Bergtour
             if (lager && was is not (Unterkunft.Huette or Unterkunft.Zelt)) WaermenFuesse(g, leute, h, gewaermt);
             if (lager && h >= 2) { var ende = g.Jetzt.AddHours(h); Verlauf.Rasten.Add(new Tourrast(leute.Select(l => l.Nummer).ToArray(), feld, tag, uhr, DateOnly.FromDateTime(ende), ende.TimeOfDay.TotalHours, feld == Verlauf.Ausgangspunkt, was is not (Unterkunft.Huette or Unterkunft.Zelt))); }
             Vor(g, h); foreach (var d in danach) d(); stunden -= h;
+            // Wer beim Warten Kopfweh bekommt, sagt es am Morgen, dann reden sie neu (EICHEN-C)
+            if (lager && !basis && stunden > 6 && !krank && !g.Nachtplan.ContainsKey(g.Stelle) && g.Lebende.Any(l => l.Koerper.Hoehenkrankheit >= _k.KopfwehAb)) { g.NeuEntscheiden = true; g.Anlass = Lagenart.Koerper; break; }
             if (danach.Count > 0 && g.NeuEntscheiden) break;                      // es ist etwas passiert, sie reden neu
         }
         g.Gebaut = false; g.NachtFuer = -1;

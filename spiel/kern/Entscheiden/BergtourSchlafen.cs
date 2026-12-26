@@ -64,6 +64,17 @@ public sealed partial class Bergtour
     }
 
     /// <summary>
+    /// Zwei Dinge, bei denen keiner mehr zum Gipfel weitergeht, solange der Rückweg kürzer ist als der Weg darüber (EICHEN-C): Einer von ihnen ist tot, oder Essen und Brennstoff reichen nicht mehr für Gipfel und Rückweg.
+    /// ANNAHME: unter einem Tag Vorrat, oder sie essen schon halbe Rationen und auch die reichen nicht, und es sind noch mehr als zehn Stunden. Der Spieler entscheidet das selbst.
+    /// </summary>
+    private bool Aus(Berggruppe g, List<Mitglied> leute)
+    {
+        if (g.Abwaerts || g.NurHin || g.Verirrt || Verlauf.Expedition || g.Stelle == 0 || g.PlanAb is not { } ab || g.PlanAuf is not { } auf || g.PlanZurueck is not { } zurueck || leute.Any(l => l.Spieler)) return false;
+        double rest = auf.StundenAb[g.Stelle] + ab.Stunden; if (zurueck.StundenAb[g.Auf.Stellen.Count - g.Stelle] >= rest) return false;
+        return g.Leute.Any(l => !l.Lebt) || rest > 10 && leute.Min(l => l.Rationen) is var essen && (essen < 1 || g.HalbeRationen && essen * 2 < rest / 10);
+    }
+
+    /// <summary>
     /// Durch die Nacht klettert man nicht, wenn man hier schlafen kann, auf einem Absatz oder im Portaledge. Weiter geht es, wenn es hell wird (EICHEN-C). Nach dem ersten Tag sehen sie auch, ob der Plan aufgeht: Haben sie nicht einmal die Hälfte von dem geschafft, was sie wollten, kehren viele um.
     /// </summary>
     private bool SchlaeftImFels(Berggruppe g, List<Mitglied> leute)
