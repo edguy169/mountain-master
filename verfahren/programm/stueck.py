@@ -623,6 +623,7 @@ def zusammen(nr,nur=None):
     cv2.imwrite(O+'gelaende/maske.png',MB);cv2.imwrite(O+'gelaende/maske_ansicht.png',(lambda k:MA[:ny//k*k,:nx//k*k].reshape(ny//k,k,nx//k,k).max((1,3)))(int(K.get('maske_ansicht_teiler',2))));cv2.imwrite(O+'gelaende/gebiet.png',drin.astype('u1')*np.uint8(255));zz_=[z[r:r+1024][dom[r:r+1024]>0] for r in range(0,ny,1024)];zmin,zmax=float(min(q.min() for q in zz_ if len(q))),float(max(q.max() for q in zz_ if len(q)));del z,ids,zz_
     # 6. Felder, Nachbarn, Routen, Orte, Kopf
     import stelle;print('Steine enden auf flachem Gletscher:',stelle.steine_beim_bau(F,P,routen,B.recherche(K)),'Felder',flush=True)      # KARTEN-E
+    stelle.linien_melden(F,routen,B.recherche(K))
     sp=[];von=0
     for f_ in ('felder.bin','nachbarn.bin','felder.mmf','nachbarn.mmn'):
         if os.path.exists(O+f_):os.remove(O+f_)

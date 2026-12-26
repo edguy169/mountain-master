@@ -1682,5 +1682,40 @@
    "eis": 4,
    "grund": "Der Wert steht so in der Vergleichstabelle des Konzepts (Abruzzi Fels 5 im House-Kamin, Eis 4 im Flaschenhals), die Recherche hatte ihn um 1 niedriger geschätzt."
   }
+ ],
+ "pendel_frei": [
+  {
+   "route": "MM_NEU_NAMELESS_TOWER_ETERNAL_FLAME_FREI",
+   "vorbild": "ROUTE_NAMELESS_TOWER_ETERNAL_FLAME",
+   "abschnitte": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "umgehung": [
+    {
+     "name": "Umgehung des Pendels an der Südkante",
+     "statt": [
+      565982,
+      565987,
+      565995,
+      566003
+     ],
+     "felder": [
+      565982,
+      565996,
+      566003
+     ],
+     "abschnitt": [
+      "1",
+      "1",
+      "1"
+     ]
+    }
+   ],
+   "lage": "geschätzt",
+   "grund": "Frei ging Eternal Flame erst 2009 (Thomas und Alexander Huber). Jahr belegt, Lage der Umgehung nicht genannt, genommen ist das nächste freie Feld auf der Höhe des Pendels."
+  }
  ]
 }

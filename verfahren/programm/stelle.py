@@ -120,3 +120,26 @@ def steine_beim_bau(F,P,routen,R):
     for f,h in ho.items():
         if F['stein'][f]>h:F['stein'][f]=h;F['gefahr_stein'][f]=int(np.digitize(h,(.01,.04,.12)))
     return len(e)
+# ---------- Linie viel steiler als in der Recherche ----------
+ZU_STEIL=25
+def zu_steil(F,r,A):
+    """Abschnitte einer Route, deren Felder in der Mitte mindestens 25 Grad steiler sind, als die Recherche sagt (20 bis 50 Grad, ab vier Feldern). A: {Platz des Abschnitts: Angaben der Recherche}.
+    Meist hat ein geschätzter Punkt die Linie in eine Wand gezogen. Rückgabe [(Platz, Soll, Ist)]"""
+    import numpy as np
+    aus=[]
+    for x,b in enumerate(r.get('abschnitte') or []):
+        a=A.get(x);k=r['felder'][b['felder_von']:b['felder_bis']+1] if b['felder_bis']>=b['felder_von'] else []
+        if a is None or b.get('abseilen') or len(k)<4:continue
+        sg=ganz(a.get('steil_grad'));m=float(np.median(F['steil'][np.array(k)]))
+        if 20<=sg<=50 and m>=sg+ZU_STEIL:aus.append((x,sg,int(m)))
+    return aus
+def linien_melden(F,routen,R):
+    """beim Bau: meldet jede Linie, die viel steiler läuft als in der Recherche. Leer heißt, alles passt"""
+    A={r['id']:{a['name']:a for a in r['abschnitte']} for D in R for r in D['routen']};aus=[]
+    for r in routen:
+        if not r.get('felder'):continue
+        q=A.get(r['id'],{})
+        for x,sg,m in zu_steil(F,r,{x:q.get(b['name']) for x,b in enumerate(r['abschnitte'])}):aus.append('%s, %s: %d statt %d Grad'%(r['name'],r['abschnitte'][x]['name'][:70],m,sg))
+    print('Linien viel steiler als in der Recherche:',len(aus),'(danach linien_steil.py suche ORDNER --merken und neu legen)' if aus else '',flush=True)
+    for t in aus:print('   ZU STEIL',t,flush=True)
+    return aus

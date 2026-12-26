@@ -104,6 +104,7 @@ def richte(o,probe=False):
             if a and a.get('fixseile') and not b.get('fixseile'):b['fixseile']=True;melde.append('Feste Seile eingetragen: %s, %s'%(r['name'],b['name']))
     werte_neu(S,melde)
     um=umleiten(S,o,melde)
+    if any(u and u.get('verlegt') for u in um):ausgleichen(S,set(vor))
     for r in S.routen:
         if not r.get('felder'):continue
         for f,nf,ne,a in plan(F,r):
@@ -153,13 +154,99 @@ def werte_neu(S,melde):
             for f in r['felder'][b['felder_von']:b['felder_bis']+1]:
                 for sp in ('fels','eis'):
                     if S.F['art'][f]==2 and S.F[sp][f]>T.ganz(b[sp])>0:S.F[sp][f]=T.ganz(b[sp])
+def verlegen(S,r,u,melde):
+    """ein Stück einer Route auf andere Felder, mit Abschnitten, Linie, Wandlinie, Wegpunkten und Werten"""
+    F=S.F;k=r['felder'];p,alt=u['felder'],u['alt'];i=k.index(alt[0]);j=i+len(alt)-1;X=lambda f:np.array([F['x'][f],F['y'][f],F['z'][f]],float);sek=[-1]*len(k)
+    for x,b in enumerate(r['abschnitte']):
+        for q in range(b['felder_von'],b['felder_bis']+1):sek[q]=x
+    kk=k[:i]+p+k[j+1:];ss=sek[:i]+u['abschnitte']+sek[j+1:];r['felder']=[int(f) for f in kk]
+    for x,b in enumerate(r['abschnitte']):h=[t for t,y in enumerate(ss) if y==x];b['felder_von'],b['felder_bis']=(h[0],h[-1]) if h else (0,-1)
+    for y in r.get('pendel') or []:
+        if y['glied']>=j:y['glied']+=len(p)-len(alt)
+    z=S.zaehle();w=set(alt)|set(p)
+    for f in w:F['routen'][f]=z[f]
+    A=np.array(r['linie'],float);t0=int(np.linalg.norm(A-X(alt[0]),axis=1).argmin());t1=t0+int(np.linalg.norm(A[t0:]-X(alt[-1]),axis=1).argmin());r['linie']=r['linie'][:t0]+[[round(float(c),1) for c in X(f)] for f in p]+r['linie'][t1+1:]
+    r['laenge_m']=int(sum(math.dist(a,b) for a,b in zip(r['linie'],r['linie'][1:])))
+    wd=np.bincount(F['wand'][r['felder']].astype(int));wd[0]=0
+    if not wd.any():r['wand']=None;r['linie_wand']=[]
+    else:
+        wi=int(wd.argmax())-1;nz=S.netz(wi)
+        def mitte(f):
+            v,c=np.nonzero(nz['feld']==f);return [round(float(nz['s0']+c.mean()*nz['ds']),1),round(float(X(f)[2]),1)] if len(v) else None
+        if r['wand']!=S.kurz[wi]:r['wand']=S.kurz[wi];r['linie_wand']=[m for m in map(mitte,r['felder']) if m]
+        else:
+            weg=set(alt[1:-1])-set(p);lw=[];ein=False;neu=[m for f in p if F['wand'][f]==wi+1 for m in [mitte(f)] if m]
+            for q in r['linie_wand']:
+                c=min(max(int(round((q[0]-nz['s0'])/nz['ds'])),0),nz['nu']-1);v=min(max(int(round((q[1]-nz['h0'])/nz['dh'])),0),nz['nv']-1)
+                if int(nz['feld'][v,c]) in weg:
+                    if not ein:lw+=neu;ein=True
+                    continue
+                lw.append(q)
+            r['linie_wand']=lw
+    for v in u['verschoben']:
+        for wp in r['wegpunkte']:
+            if wp['name']==v['name'] and wp['z']==v['z']:wp.update({q:v[q] for q in ('x','y','lat','lon')})
+    t=' Nachtrag 26.12.2026 (KARTEN-E): Ein Stück der Linie lief durch viel steileres Gelände als in der Recherche und liegt jetzt auf dem sanfteren Gelände daneben, Lage geschätzt.'
+    if t not in (r.get('offen') or ''):r['offen']=(r.get('offen') or '')+t
+    for q,f in zip(u['abschnitte'],p):      # Werte des Abschnitts auf die neuen Felder
+        if f in alt or q<0:continue
+        a=next((a for _,a in abschnitte(dict(r,abschnitte=[r['abschnitte'][q]]))),None)
+        if a is None:continue
+        af,ae=T.ganz(a['fels']),T.ganz(a['eis'])
+        if max(af,ae)>=3 or F['art'][f]==2:
+            if max(af,ae)==0:
+                if F['boden'][f] in (4,5):ae=1
+                else:af=1
+            if af==0:ae=min(ae,max(T.tab_eis(int(F['steil'][f])),2 if F['steil'][f]<=40 else 3))
+            an=S.ueber(f,r)
+            if an:af,ae=(min(af,int(F['fels'][f])) if F['fels'][f] else af),(min(ae,int(F['eis'][f])) if F['eis'][f] and ae else ae)
+            if max(af,ae)>0:S.setze(f,a,af,ae)
+    for sp in ('fels','eis'):      # die schwerste Stelle des Abschnitts bleibt so schwer, wie die Recherche sagt
+        for q in sorted(set(u['abschnitte'])-{-1}):
+            b=r['abschnitte'][q];m=[f for f in r['felder'][b['felder_von']:b['felder_bis']+1] if F['art'][f]==2]
+            if m and T.ganz(b[sp])>=3 and max(F[sp][f] for f in m)<T.ganz(b[sp]):f=max(m,key=lambda f:(len(S.ueber(f,r))==0,F['steil'][f]));S.setze(f,dict(name='',baustein=None),T.ganz(b['fels']),T.ganz(b['eis']))
+    for f in alt:
+        if F['routen'][f]==0:S.grund(f)
+    melde.append('Verlegt: %s, %s, %d statt %d Felder'%(r['name'],u['stelle'][:50],len(p),len(alt)));return dict(route=r['id'],vorher=len(alt),jetzt=len(p),verlegt=True)
+def ausgleichen(S,vor):
+    """nach dem Verlegen: Kein Feld ist schwerer als die schwerste Stelle einer Route, die darüber führt, und jede Route hat ihre schwerste Stelle in einem Abschnitt, der sie nennt"""
+    F=S.F;N=dict(name='',baustein=None);auf={}
+    R=[r for r in S.routen if r.get('felder') and r['id'] not in vor]
+    def ohne(r):
+        for b in r['abschnitte']:
+            if not b.get('abseilen'):
+                for f in r['felder'][b['felder_von']:b['felder_bis']+1]:yield b,f
+    for r in R:
+        for b,f in ohne(r):auf.setdefault(f,[]).append((r,b))
+    for _ in range(6):
+        fertig=True
+        for r in R:
+            if S.hat_wert(r):continue
+            fertig=False;W=dict(fels=T.ganz(r['wert_fels']),eis=T.ganz(r['wert_eis']))
+            for b,f in ohne(r):
+                if F['art'][f]!=2:continue
+                nf,ne=min(int(F['fels'][f]),W['fels']),min(int(F['eis'][f]),W['eis'])
+                if (nf,ne)!=(int(F['fels'][f]),int(F['eis'][f])):
+                    if max(nf,ne)==0:nf,ne=(0,1) if W['eis'] else (1,0)
+                    S.setze(f,N,nf,ne)
+            for sp in ('fels','eis'):
+                w=W[sp];k=[(b,f) for b,f in ohne(r) if F['art'][f]==2 or w<3]
+                if not k or w==0 or max(int(F[sp][f]) for _,f in k)>=w:continue
+                gut=lambda f:all(T.ganz(q['wert_'+sp])>=w for q,_ in auf[f]);n=max(T.ganz(b[sp]) for b,_ in k);m=[(b,f) for b,f in k if T.ganz(b[sp])>=min(w,n) and gut(f)] or [(b,f) for b,f in k if gut(f)]
+                if not m:continue
+                b,f=max(m,key=lambda t:(-len(auf[t[1]]),int(F[sp][t[1]]),int(F['steil'][t[1]])));o='eis' if sp=='fels' else 'fels';v={sp:w,o:int(F[o][f]) if F['art'][f]==2 else 0};S.setze(f,N,v['fels'],v['eis'])
+        if fertig:break
 def umleiten(S,o,melde):
     """Nur für Stellen aus karten_eichen_wege.json: ein Stück einer Route läuft in der Karte durch eine Wand, die es dort in echt nicht hinaufgeht. Es bekommt die sanften Felder daneben.
     Die Felder selbst, ihre Nummern und das Gelände bleiben"""
     import heapq
     aus=[];F=S.F
     for u in json.load(open(os.path.join(H,'karten_eichen_wege.json'),encoding='utf8')).get(o,[]):
-        r=next(x for x in S.routen if x['id']==u['route']);k=r['felder'];i,j=k.index(u['von']),k.index(u['bis']);X=lambda f:np.array([F['x'][f],F['y'][f],F['z'][f]],float)
+        r=next(x for x in S.routen if x['id']==u['route']);k=r['felder'];X=lambda f:np.array([F['x'][f],F['y'][f],F['z'][f]],float)
+        if u.get('felder'):      # Folgeauftrag: das neue Stück steht schon fest (linien_steil.py)
+            if u['von'] in k and k[k.index(u['von']):k.index(u['von'])+len(u['alt'])]==u['alt']:aus.append(verlegen(S,r,u,melde))
+            continue
+        i,j=k.index(u['von']),k.index(u['bis'])
         if not (F['wand'][k[i:j+1]]>0).any():continue      # schon umgeleitet
         D={k[i]:0.};V={};q=[(0.,k[i])]
         while q:

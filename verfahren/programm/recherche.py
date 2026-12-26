@@ -231,7 +231,23 @@ def lagen(K,R):
                 if q:o['lat'],o['lon']=q
     f=lagedatei(K)
     if os.path.exists(f):import lage;R=lage.setzen(K,R,json.load(open(f,encoding='utf8')))
+    verlegt(K,R)
     return R
+def verlegt(K,R):
+    """Linien, die durch viel steileres Gelände liefen als in der Recherche (KARTEN-E, linien_steil.py): geschätzte Punkte an ihrer neuen Lage und Zwischenpunkte"""
+    f=os.path.join(V,'karten_eichen_wege.json')
+    if not os.path.exists(f):return
+    U=json.load(open(f,encoding='utf8')).get(K.get('ordner'),[])
+    for D in R:
+        for r in D['routen']:
+            for u in U:
+                if u['route']!=r['id'] or not u.get('felder'):continue
+                for v in u['verschoben']:
+                    for p in r['wegpunkte']:
+                        if p['name']==v['name'] and abs(p['z']-v['z'])<=1 and p.get('genau') not in ('belegt','genau',True):p.update(lat=v['lat'],lon=v['lon'],_neu=True)
+                for v in reversed(u['dazu']):
+                    i=next((i for i,p in enumerate(r['wegpunkte']) if p['name']==v['nach'] and abs(p['z']-v['nach_z'])<=1),None)
+                    if i is not None and i<len(r['wegpunkte'])-1:r['wegpunkte'].insert(i+1,dict(name='Zwischenpunkt',lat=v['lat'],lon=v['lon'],z=v['z'],genau='geschätzt',zwischen=True,_neu=True))
 def einfuegen(K,R,nur_anker=False):
     """Zusätzliche Punkte für einzelne Routen (wegpunkte_einfuegen, mit Grund). Mit teilt wird der Abschnitt an dieser Höhe geteilt, der untere Teil bekommt Namen und Wert"""
     for q in K.get('wegpunkte_einfuegen',[]):

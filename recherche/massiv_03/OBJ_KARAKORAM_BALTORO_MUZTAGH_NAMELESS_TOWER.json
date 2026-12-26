@@ -589,6 +589,153 @@
    ]
   },
   {
+   "id": "MM_NEU_NAMELESS_TOWER_ETERNAL_FLAME_FREI",
+   "name": "Eternal Flame, frei",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2009,
+   "erstbegeher": "Thomas und Alexander Huber, 11. bis 14. August 2009",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7c+, frei (Thomas und Alexander Huber 2009)",
+   "grad_uiaa": "X",
+   "wert_fels": 9,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Südcol am Fuß der Südwand (Höhe geschätzt, 5000 m)",
+     "lat": 35.74611,
+     "lon": 76.20472,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Südgrat (Höhe geschätzt, 5400 m)",
+     "lat": 35.7525,
+     "lon": 76.20417,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umgehung des Pendels an der Südkante",
+     "lat": 35.769588,
+     "lon": 76.190906,
+     "z": 5607,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Südkante (Höhe geschätzt, 5800 m)",
+     "lat": 35.75556,
+     "lon": 76.20222,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südkante (Höhe geschätzt, 6100 m)",
+     "lat": 35.7575,
+     "lon": 76.20222,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nameless Tower",
+     "lat": 35.7585,
+     "lon": 76.2025,
+     "z": 6239,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Südcol am Fuß der Südwand (Höhe geschätzt, 5000 m) bis Schulter am Südgrat (Höhe geschätzt, 5400 m), Südcol und gefährliches Couloir zur Schulter (Name „gefährlich“ nach der Liste)",
+     "von_z": 5000,
+     "bis_z": 5400,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57385"
+    },
+    {
+     "name": "Von Schulter am Südgrat (Höhe geschätzt, 5400 m) bis Mitte der Südkante (Höhe geschätzt, 5800 m), Splitterrisse an der Südkante, ohne Pendel",
+     "von_z": 5400,
+     "bis_z": 5800,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57385"
+    },
+    {
+     "name": "Von Mitte der Südkante (Höhe geschätzt, 5800 m) bis Obere Südkante (Höhe geschätzt, 6100 m), zentrale Rissysteme, schwerste Seillängen 7c+, alles frei",
+     "von_z": 5800,
+     "bis_z": 6100,
+     "baustein": "Riss",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57385"
+    },
+    {
+     "name": "Von Obere Südkante (Höhe geschätzt, 6100 m) bis Gipfel Nameless Tower, direkter Ausstieg zum Gipfel",
+     "von_z": 6100,
+     "bis_z": 6239,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57385"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=57385",
+    "https://planetmountain.com/en/routes/eternal-flame-nameless-tower.html",
+    "https://alpinist.com/climbing-notes/trango-towers-group/",
+    "https://alpinist.com/?p=57905",
+    "https://planetmountain.com/en/photos/3834"
+   ],
+   "offen": "Dieselbe Linie wie Eternal Flame, nur ohne den Pendelquergang und ohne Hilfe an Haken. Belegt sind Jahr, Namen und Grad (planetmountain). Wo genau die freie Umgehung liegt, sagt die Recherche nicht, Lage und Grad sind geschätzt. Eingetragen am 26.12.2026.",
+   "gesucht": [
+    "Abruf https://alpinist.com/?p=57385",
+    "Abruf https://planetmountain.com/en/routes/eternal-flame-nameless-tower.html",
+    "Suchtreffer zur Suche Nameless Tower Trango routes first ascent 1976 British route Brown Boysen Howells Anthoine Slovenian route Eternal Flame Grand Diedre Spanish route: Wikipedia: Eternal Flame 20. September 1989 Albert Güllich Sýkora Stiegler (https://wikipedia.com/wiki/Trango_Tower)",
+    "Suchtreffer zur Suche Nameless Tower Trango \"Book of Shadows\" north face first ascent: Alpinist: Eternal Flame VII 5.12c A2 (Notiz) (https://alpinist.com/?p=57905)",
+    "Suchtreffer zur Suche Nameless Tower Trango routes first ascent 1976 British route Brown Boysen Howells Anthoine Slovenian route Eternal Flame Grand Diedre Spanish route: Alpinist: alpine Begehung, Südcol, 5.11- A2, 1000 m (https://alpinist.com/climbing-notes/trango-towers-group/)",
+    "Suchtreffer zur Suche Nameless Tower Trango routes first ascent 1976 British route Brown Boysen Howells Anthoine Slovenian route Eternal Flame Grand Diedre Spanish route: planetmountain: Eternal Flame am rechten Rand der Westwand, dem Südpfeiler (https://planetmountain.com/en/photos/3834)",
+    "Nameless Tower Trango routes first ascent 1976 British route Brown Boysen Howells Anthoine Slovenian route Eternal Flame Grand Diedre Spanish route",
+    "Nameless Tower Trango \"Book of Shadows\" north face first ascent"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
    "id": "ROUTE_NAMELESS_TOWER_GRAND_DI_DRE_WEST_PILLAR",
    "name": "Grand Diedre Desplomado, Westpfeiler",
    "art": "ROUTE",

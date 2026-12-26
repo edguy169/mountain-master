@@ -637,6 +637,294 @@
    ]
   },
   {
+   "id": "MM_NEU_EL_CAPITAN_THE_NOSE_FREI",
+   "name": "The Nose, frei",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1993,
+   "erstbegeher": "Lynn Hill",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.14a, frei (Lynn Hill 1993), 31 Seillängen, rund 900 m",
+   "grad_uiaa": "X+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "lage_m_von_nose": -15,
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Fuß der Nose",
+     "lat": 37.72865,
+     "lon": -119.63716,
+     "z": 1294,
+     "genau": "geschätzt",
+     "saeule_m": -15
+    },
+    {
+     "name": "Sickle Ledge",
+     "lat": 37.72912,
+     "lon": -119.63692,
+     "z": 1420,
+     "genau": "geschätzt",
+     "saeule_m": -35
+    },
+    {
+     "name": "Risse neben dem Pendel",
+     "lat": 37.729145,
+     "lon": -119.636788,
+     "z": 1430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Stovelegs",
+     "lat": 37.72923,
+     "lon": -119.636767,
+     "z": 1448,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stovelegs",
+     "lat": 37.72952,
+     "lon": -119.63666,
+     "z": 1530,
+     "genau": "geschätzt",
+     "saeule_m": -10
+    },
+    {
+     "name": "Dolt Tower",
+     "lat": 37.72981,
+     "lon": -119.63674,
+     "z": 1620,
+     "genau": "geschätzt",
+     "saeule_m": 0
+    },
+    {
+     "name": "El Cap Tower",
+     "lat": 37.73013,
+     "lon": -119.63681,
+     "z": 1745,
+     "genau": "geschätzt",
+     "saeule_m": 5
+    },
+    {
+     "name": "Jardine Traverse",
+     "lat": 37.730234,
+     "lon": -119.636988,
+     "z": 1779,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eagle Ledge",
+     "lat": 37.730432,
+     "lon": -119.637196,
+     "z": 1790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Camp IV",
+     "lat": 37.730552,
+     "lon": -119.637363,
+     "z": 1895,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Great Roof",
+     "lat": 37.730516,
+     "lon": -119.637291,
+     "z": 1945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Camp V",
+     "lat": 37.73013,
+     "lon": -119.63666,
+     "z": 2005,
+     "genau": "geschätzt",
+     "saeule_m": 0
+    },
+    {
+     "name": "Camp VI",
+     "lat": 37.7302,
+     "lon": -119.6368,
+     "z": 2065,
+     "genau": "geschätzt",
+     "saeule_m": 5
+    },
+    {
+     "name": "Changing Corners",
+     "lat": 37.73022,
+     "lon": -119.6368,
+     "z": 2095,
+     "genau": "geschätzt",
+     "saeule_m": 5
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 37.73027,
+     "lon": -119.63662,
+     "z": 2136,
+     "genau": "geschätzt",
+     "saeule_m": 0
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten und Risse zur Sickle Ledge",
+     "von_z": 1294,
+     "bis_z": 1420,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105924807/the-nose",
+     "haken": 1
+    },
+    {
+     "name": "Risse neben dem Pendel zu den Stovelegs",
+     "von_z": 1420,
+     "bis_z": 1448,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105924807/the-nose",
+     "haken": 1
+    },
+    {
+     "name": "Stovelegs zum Dolt Tower",
+     "von_z": 1448,
+     "bis_z": 1620,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105924807/the-nose",
+     "haken": 1
+    },
+    {
+     "name": "Risse und Kamine zum El Cap Tower",
+     "von_z": 1620,
+     "bis_z": 1745,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105924807/the-nose",
+     "haken": 1
+    },
+    {
+     "name": "Texas Flake und Jardine Traverse zur Eagle Ledge",
+     "von_z": 1745,
+     "bis_z": 1797,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105924807/the-nose",
+     "haken": 1
+    },
+    {
+     "name": "Graue Bänder zu Camp IV",
+     "von_z": 1797,
+     "bis_z": 1895,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105924807/the-nose",
+     "haken": 1
+    },
+    {
+     "name": "Great Roof und Pancake Flake",
+     "von_z": 1895,
+     "bis_z": 2005,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105924807/the-nose",
+     "haken": 1
+    },
+    {
+     "name": "Glowering Spot zu Camp VI",
+     "von_z": 2005,
+     "bis_z": 2065,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105924807/the-nose",
+     "haken": 1
+    },
+    {
+     "name": "Changing Corners und Bohrhakenleiter zum Ausstieg",
+     "von_z": 2065,
+     "bis_z": 2136,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 5,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105924807/the-nose",
+     "haken": 2
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105924807/the-nose",
+    "https://climbing-history.org/crag/8023/el-capitan",
+    "https://en.wikipedia.org/wiki/El_Capitan"
+   ],
+   "offen": "Dieselbe Linie wie The Nose, nur ohne die beiden Pendel. Belegt sind Jahr, Name und Grad. Statt des ersten Pendels geht es über Risse daneben zu den Stovelegs, statt des King Swing über die Jardine Traverse zur Eagle Ledge. Lage und Grade der beiden Umgehungen sind geschätzt, die Jardine Traverse liegt dort, wo sie auch bei der Route Ephemeron eingetragen ist. Die schwersten Stellen sind das Great Roof und die Changing Corners. Eingetragen am 26.12.2026.",
+   "jahr_genau": "belegt",
+   "vor_1963": false
+  },
+  {
    "id": "ROUTE_EL_CAPITAN_SALATH_WALL",
    "name": "Salathé Wall",
    "art": "ROUTE",

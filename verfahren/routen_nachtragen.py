@@ -682,6 +682,7 @@ def lauf(nr,probe=False,projekt=None,basis=None,nur=None):
         k=kennzahlen(roh.get(i,r))
         if wahl is not None:
             if i in wahl and i in ist and ist[i]['felder']:linie.append(i)
+            elif i in wahl and i not in ist and nur and nur.lower() in (i+r['name']).lower():neu.append(i)      # neue Route auf einer Karte ohne recherche_stand.json
             continue
         if i not in ist:
             if stand.get(i)!=k:neu.append(i)      # was beim letzten Mal keinen Platz fand, wird erst wieder versucht, wenn sich die Recherche ändert

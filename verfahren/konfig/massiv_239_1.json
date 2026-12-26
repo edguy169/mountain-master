@@ -88,7 +88,9 @@
   }
  ],
  "waende": [],
- "leichteste_frei": {},
+ "leichteste_frei": {
+  "Kyzyl Asker, Westwand": 3
+ },
  "gipfel_heben": true,
  "hinweise_hoehen": [
   "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
@@ -783,7 +785,9 @@
   }
  },
  "wegpunkte_grund": "Fünf berühmte Routen von Hand nach NASA-Höhen, Satellitenbild und Berichten gesetzt, alle anderen Linien legt das Programm",
- "leichteste_frei_grund": {},
+ "leichteste_frei_grund": {
+  "Kyzyl Asker, Westwand": "Nachtrag von Routen: Der leichteste Weg liegt ganz auf Feldern echter Routen (Nordwestwand, kasachische Erstbesteigung 1985, Nordgrat zum Nordgipfel (Gladwin und Stewart), Abstieg von 1985 über die Nordseite), seine schwerste Stelle ist 3."
+ },
  "leichteste_frei_netz": {},
  "offen_punkte": [
   "Höhen zu 86 Prozent aus der NASA-Messung mit 8 m, in den steilsten Wänden (Kyzyl Asker Südost und Nordwest, Pik Sabor, Dankova Nordwest) fehlt sie, dort gilt Copernicus mit 30 m und die Wände sind zu weich.",

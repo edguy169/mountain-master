@@ -76,3 +76,92 @@ Beide Prüfungen stehen bei allen 338 Karten mit Prüfdatei auf ja. Stichprobe n
 2. Feste Seile liest das Spiel mit EICHEN-D.
 3. Alle 361 Abschnitte, siehe `verfahren/AUFTRAG_KARTEN_EICHEN.md`, Folgeauftrag.
 4. Lhotse so lassen.
+
+# Folgeauftrag: Linien aus zu steilen Wänden geholt
+
+Stand 26.12.2026. Alle 361 Stellen sind durchgesehen, alle übrigen stehen mit Grund in `KARTEN_STEIL_LISTE.md`.
+
+| | Stellen | Verlegt | Bleibt |
+|---|---|---|---|
+| Normalwege | 24 | 11 | 13 |
+| Alle übrigen | 337 | 129 | 208 |
+
+Verlegt heißt, die Stelle ist jetzt höchstens 15 Grad steiler als in der Recherche. Bewegt haben sich nur geschätzte Punkte, höchstens 300 m weit. Beide Prüfungen sagen bei jeder geänderten Karte ja, die schwersten Stellen sind gleich geblieben. Keine verlegte Linie kreuzt eine andere neu oder liegt neu auf ihr. Nachgezählt an allen 142 verlegten Routen.
+
+## Die 24 auf Normalwegen
+
+Neigung in Grad, jeweils die Mitte des Abschnitts.
+
+| Berg | Route | Stelle | Recherche | Vorher | Jetzt | |
+|---|---|---|---|---|---|---|
+| Aiguille Noire de Peuterey | Ostgrat, gewöhnlicher Weg (vom Rifugio Borelli) | Südwand und Ostgrat bis zu der Stelle, wo der Grat bei rund | 45 Grad | 73 Grad | 58 Grad | Verlegt |
+| Aiguille du Dru | Grand Dru, Normalweg (Südostseite) | Untere Südostflanke, Schutt und Platten | 40 Grad | 65 Grad | 54 Grad | Verlegt |
+| Grandes Jorasses, Pointe Whymper | Normalroute Südwand über die Whymper-Rippe | Rocher du Reposoir, die Schneide mit guten Griffen bis zu | 40 Grad | 72 Grad | 33 Grad | Verlegt |
+| Dent Blanche | Südgrat (Wandfluhgrat), Normalroute | Schneegrat mit Wächten auf der Ostseite, dann leichte | 30 Grad | 55 Grad | 42 Grad | Verlegt |
+| Mount Index | Leichtester Weg (East Route) | Rücken zum höchsten Punkt | 40 Grad | 70 Grad | 48 Grad | Verlegt |
+| Alpspitze | Nordwandsteig und Ostgrat | Flache gesicherte Stelle zum ersten Stollen | 25 Grad | 73 Grad | 35 Grad | Verlegt |
+| Höfats | Ostgipfel über den Älpelesattel | Letzter Grat zum Gipfelkreuz | 40 Grad | 68 Grad | 50 Grad | Verlegt |
+| Crozzon di Brenta | Normalweg über die Cima Tosa (Erstbegehung) | Schrofen, Bänder und flache Firnkuppe zur Cima Tosa | 30 Grad | 56 Grad | 30 Grad | Verlegt |
+| Thunderbolt Peak | Southwest Chute Number 1 | Lose Rinne mit zwei kurzen Kletterstellen (Klemmblock | 40 Grad | 66 Grad | 48 Grad | Verlegt |
+| Kirchlispitzen | Leichtester Weg über die Nordseite | Felsstufen zum höchsten Punkt | 45 Grad | 74 Grad | 42 Grad | Verlegt |
+| Kangchenjunga | Südwestwand vom Yalung-Gletscher, Normalweg (1955) | Plateau und Tal unter dem oberen Eisbruch | 20 Grad | 46 Grad | 33 Grad | Verlegt |
+| Aiguille Noire de Peuterey | Ostgrat, gewöhnlicher Weg (vom Rifugio Borelli) | Oberer Ostgrat zum Gipfel | 50 Grad | 76 Grad | 75 Grad | Bleibt. Auf dem sanfteren Gelände läuft schon eine andere Route |
+| Aiguille du Dru | Grand Dru, Normalweg (Südostseite) | Gipfelaufbau | 50 Grad | 75 Grad | 75 Grad | Bleibt. Kein anderer Weg, der alle Bedingungen erfüllt |
+| Aiguille du Dru | Petit Dru, Normalweg (Südseite) | Untere Südwand | 45 Grad | 70 Grad | 70 Grad | Bleibt. Auf dem sanfteren Gelände läuft schon eine andere Route |
+| Östliches Breithorn | Leichtester Weg: Grat von der Roccia Nera über den Gendarm | Zurück zum Sattel und weiter zum Gendarm | 35 Grad | 73 Grad | 73 Grad | Bleibt. Ein Nachbarabschnitt hätte keinen Platz mehr |
+| Sass Maor | Normalweg über die Scharte zwischen Sass Maor und Cima | Spuren und kurze Kletterstellen, I und II, kleiner Überhang | 40 Grad | 69 Grad | 69 Grad | Bleibt. Daneben nichts Flacheres, am sanftesten 57 Grad |
+| Torre Trieste | Leichtester Weg, Normalweg über die Forcella Cozzi und den | Schutt und leichte Felsstufen hinauf zum Busazzagrat und | 45 Grad | 74 Grad | 74 Grad | Bleibt. Kein anderer Weg, der alle Bedingungen erfüllt |
+| Shakawr | Erstbesteigung 1964 durch die Südwestflanke | Weg zum Gletscher | 20 Grad | 45 Grad | 45 Grad | Bleibt. Auf dem sanfteren Gelände läuft schon eine andere Route |
+| Paldor | Südostgrat (Cleare und Howell 1974) | Paldor-Ostgletscher | 20 Grad | 45 Grad | 45 Grad | Bleibt. Daneben nichts Flacheres, am sanftesten 42 Grad |
+| Barre des Écrins | Normalweg über Nordhang und Westgrat | Luftiger Grat auf der Schneide oder knapp nördlich über den | 40 Grad | 70 Grad | 70 Grad | Bleibt. Auf dem sanfteren Gelände läuft schon eine andere Route |
+| Thunderbolt Peak | Southwest Chute Number 1 | Geröll zum Rinnenfuß | 30 Grad | 55 Grad | 52 Grad | Bleibt. Daneben nichts Flacheres, am sanftesten 52 Grad |
+| Kirchlispitzen | Leichtester Weg über die Nordseite | Schutt und Schrofen | 33 Grad | 78 Grad | 78 Grad | Bleibt. Nur mit großem Umweg |
+| Mount Aspiring | North West Ridge | Flacher Grat zur Eiskappe | 35 Grad | 68 Grad | 66 Grad | Bleibt. Auf dem sanfteren Gelände läuft schon eine andere Route |
+| Ushba | Nordgipfel, Nordgrat vom Uschba Plateau | Gipfelkamm mit Wechten | 35 Grad | 64 Grad | 64 Grad | Bleibt. Daneben nichts Flacheres, am sanftesten 59 Grad |
+
+## Warum so viele bleiben
+
+| Grund | Stellen |
+|---|---|
+| Daneben nichts Flacheres | 83 |
+| Auf dem sanfteren Gelände läuft schon eine andere Route | 74 |
+| Kein anderer Weg, der alle Bedingungen erfüllt | 37 |
+| Ein Nachbarabschnitt hätte keinen Platz mehr | 10 |
+| Sanfter ist es nur neben dem Grat, nicht auf ihm | 8 |
+| Der Abschnitt daneben würde dadurch falsch steil | 7 |
+| Nur mit großem Umweg | 1 |
+| Sanfter ist es nur neben der Rinne | 1 |
+
+## Neue Karten
+
+Am Ende jedes Baus meldet das Programm jetzt jede Linie, die mindestens 25 Grad steiler läuft als in der Recherche, und nennt den Befehl zum Umlegen. Die neuen Lagen stehen in `verfahren/karten_eichen_wege.json` und gelten auch bei einem Neubau. An einem ganzen Neubau ist das noch nicht erprobt, nur an fertigen Karten.
+
+# Nachtrag: The Nose, frei
+
+- **The Nose, frei (Lynn Hill 1993)** ist eine eigene Route auf der Karte Yosemite, ohne Pendel. 38 ihrer 39 Felder teilt sie mit The Nose. Zu den Stovelegs geht es über ein eigenes Feld neben dem Pendel (Fels 7), statt über Boot Flake und King Swing über die Jardine Traverse zur Eagle Ledge (Fels 8). Great Roof und Changing Corners bleiben Fels 8. Mehr trennt die Skala dort nicht, die kleineren Griffe machen sie schwerer.
+- **Eternal Flame, frei (Thomas und Alexander Huber 2009)** am Nameless Tower ist die einzige andere Route, bei der die Recherche eine freie Begehung nennt. Auch sie ist jetzt eine eigene Route, 49 von 50 Feldern gemeinsam.
+- An allen vorhandenen Routen hat sich dadurch nichts geändert.
+
+## Andere Routen mit Pendel, ohne freie Begehung in der Recherche
+
+| Karte | Routen |
+|---|---|
+| Yosemite | North America Wall, Mirage, Never Never Land, Cosmos, South Seas, Neptune, Grape Race, Quo Vadis |
+| Mont Blanc | Charmoz Nordwestgrat, Walker-Sporn, Jorasses Ostwand (Gervasutti), Pèlerins Rébuffat und Terray |
+| Fitz Roy | Rise of the Machines, Southern Cross, Piola-Anker, Línea Hermanos Gallego, El Arca de los Vientos |
+| K2 | Nameless Tower Ostwand |
+| Panmah Muztagh | Ogre Westgrat 1977, Ogre Südpfeiler 2001 (nur der Pfeiler ist frei geklettert, das Pendel liegt darüber) |
+| Riglos | Directa a la Visera (freier Grad 7b genannt, aber nicht wer und wann) |
+| Übrige | Mount Hunter Moonflower, Bugaboo Midnight Route, Prodigal Sun, Mount Moran Südpfeiler, Kunyang Chhish Südgrat, Jumar Iscariota, South Early Winters Spire, North Twin, Freie Korea Bessubkin, Siniestro Total, Thalay Sagar Moveable Feast |
+
+## Offene Fragen mit Vorschlag
+
+1. **Zwei Routen auf demselben Grat.** Auf einem schmalen Grat gibt es nur eine Schneide, und die gehört in der Karte oft schon einer anderen Route. Deshalb bleiben auch Mount Aspiring und Barre des Écrins steil, denn eine Linie darf nicht neu auf einer anderen liegen. **Vorschlag:** Auf Graten erlauben, wenn beide Routen dort ohnehin gemeinsam gehen. Bei höchstens drei neuen gemeinsamen Feldern löst das Mount Aspiring und vier weitere Routen, erprobt ist es schon.
+2. **Directa a la Visera.** Der freie Grad steht in der Recherche, die freie Begehung nicht. **Vorschlag:** So lassen, bis Jahr und Name bekannt sind.
+
+## Später nachsehen
+
+- Lage und Grad der Umgehung zu den Stovelegs und der Umgehung an der Eternal Flame. Die Jardine Traverse liegt dort, wo sie auch bei der Route Ephemeron eingetragen ist. Alle drei sind in der Konfig als geschätzt gekennzeichnet.
+- Unter den Normalwegen ist der am Kangchendzönga am weitesten verlegt, 280 m auf dem Plateau.
+
+Werkzeuge: `verfahren/linien_steil.py` sucht sanfteres Gelände, `verfahren/pendel_frei.py` trägt eine freie Route neben ihrem Vorbild ein.

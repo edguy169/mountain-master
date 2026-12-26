@@ -46,6 +46,9 @@ Probe an einem Ausschnitt, ohne die Karte anzufassen: `ausschnitt.py KARTE p1 S�
 Nennt ein Abschnitt der Recherche eine kurze Stelle („eine Stelle V“, „zwei Seillängen Grad V“, „kurzer Überhang“, „Eis bis 60 Grad“), sind nur so viele Felder so schwer, der Rest ist leichter (`stelle.py`). Von Hand im Abschnitt: `stelle_m` (Länge der Stelle, 0 heißt der ganze Abschnitt), `stelle_zahl`, `sonst_fels`, `sonst_eis`, `neigung`, `stein_hoechstens` (Prozent je Stunde), `fixseile`.
 Steine bleiben auf flachem Gletscher liegen, außer direkt am Fuß einer Felswand. Eine fertige Karte berichtigt `python3 ../karten_eichen.py richte ORDNER`, auch nach `routen_nachtragen.py`.
 
+## Linie zu steil (seit 26.12.2026)
+Am Ende des Baus steht „ZU STEIL“, wo eine Linie mindestens 25 Grad steiler läuft als in der Recherche. Meist hat ein geschätzter Punkt sie in eine Wand gezogen. Dann `python3 ../linien_steil.py suche ORDNER --merken` und `python3 ../karten_eichen.py richte ORDNER`. Belegte Punkte bleiben. Die neue Lage steht in `verfahren/karten_eichen_wege.json` und gilt auch beim nächsten Neubau. Bleibt eine Stelle, mit Grund in den Bericht.
+
 ## Lagen setzen
 
 **Zuerst immer `lagen.py KARTE rechnen` (seit 24.12.2026, 23:40 Uhr).** Das Programm legt alle Routen selbst. Von Hand (`setzen`) nur, was `lagepruefung.py` als FALSCH meldet, dazu höchstens fünf berühmte Routen (Bekanntheit A). Alles andere bleibt als geschätzt stehen. Die Erfahrung aus der Probe weiter unten, dass alles von Hand gelegt wurde, gilt nicht mehr.
