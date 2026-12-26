@@ -2,7 +2,7 @@
 Klickt jede Seite durch, prüft Überlauf, Überlappung und Fehler und macht die Bildschirmfotos in spiel/fotos/.
 Vorbereiten: dotnet build spiel/kern.tests -c Release, dazu pip install playwright und ein Chrome.
 Aufruf: python3 spiel/probe_oberflaeche.py [--nur TEIL,TEIL] [--fotos ORDNER]     (--nur filtert nach Namen der Abschnitte)"""
-import traceback,sys,os,json,asyncio,shutil,tempfile,time,http.server,threading,functools
+import traceback,sys,os,json,asyncio,shutil,tempfile,time,subprocess,functools
 from playwright.async_api import async_playwright
 SPIEL=os.path.dirname(os.path.abspath(__file__));REPO=os.path.dirname(SPIEL)
 arg=lambda n,s=None:sys.argv[sys.argv.index(n)+1] if n in sys.argv else s
@@ -99,14 +99,9 @@ probe_ablauf.RUHE=RUHE
 from probe_ablauf import ABLAUF    # was geklickt wird, je Abschnitt eine Funktion
 
 async def main():
-    tmp=tempfile.mkdtemp();H=functools.partial(http.server.SimpleHTTPRequestHandler,directory=REPO);H.log_message=None
-    class S(http.server.SimpleHTTPRequestHandler):
-        def __init__(s,*a,**k):super().__init__(*a,directory=REPO,**k)
-        def log_message(s,*a):pass
-        def translate_path(s,p):      # im Fenster ist das ein eigener Name, siehe Hauptfenster.cs
-            if not p.startswith('/karten/'):return super().translate_path(p)
-            x=super().translate_path(p[7:]);return KARTEN+x[len(REPO.rstrip('/')):]
-    sv=http.server.ThreadingHTTPServer(('127.0.0.1',0),S);sv.handle_error=lambda *a:None;threading.Thread(target=sv.serve_forever,daemon=True).start()
+    tmp=tempfile.mkdtemp()
+    # derselbe Dateiserver wie im Fenster (spiel/kern/Daten/Dateiserver.cs), damit die Probe die Dateien auf dem gleichen Weg bekommt wie der Spieler
+    sv=subprocess.Popen(['dotnet',DLL,'dateien','--repo',REPO],stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True);ADRESSE=sv.stdout.readline().strip()
     async with async_playwright() as p:
         b=await p.chromium.launch(executable_path=CHROME,args=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--no-sandbox','--enable-webgl'])
         fremd=[]
@@ -117,7 +112,7 @@ async def main():
             g.on('request',lambda r:fremd.append(r.url) if not r.url.startswith(('http://127.0.0.1','data:','blob:')) else None)
             await g.expose_function('__anKern',lambda n:kern.an(n))
             await g.add_init_script('window.__h=[];window.__vomKern=n=>window.__h.forEach(f=>f({data:n}));window.chrome=window.chrome||{};window.chrome.webview={postMessage:n=>window.__anKern(JSON.stringify(n)),addEventListener:(t,f)=>window.__h.push(f)};')
-            kern.seiten=[g];await g.goto(f'http://127.0.0.1:{sv.server_port}/spiel/oberflaeche/index.html'+(f'?bildpunkte={punkte}' if punkte else ''));s=Seite(g,kern);s.fehler=fehler;await s.steht('start');return s
+            kern.seiten=[g];await g.goto(ADRESSE+'spiel/oberflaeche/index.html'+(f'?bildpunkte={punkte}' if punkte else ''));s=Seite(g,kern);s.fehler=fehler;await s.steht('start');return s
         for name,f in ABLAUF:
             if (not any(n in name for n in NUR) if NUR else name.startswith(('touren_','abenteuer_'))):continue      # die ganzen Touren laufen nur für sich, sonst wäre die Probe zu lang
             print('\n== '+name,flush=True);ordner=os.path.join(tmp,name);kern=Kern();await kern.start(ordner);a=time.time()

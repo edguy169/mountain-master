@@ -51,8 +51,8 @@ function vorschau(ziel, route) {
   A.an(true);
 }
 
-/** Karten liegen in massive/ oder im Kartenprojekt daneben. Im Fenster hat das einen eigenen Namen, die Probe reicht es unter /karten/ durch. */
-const NEBENAN = location.protocol === 'https:' ? location.protocol + '//karten.' + location.hostname + '/' : '/karten/';
+/** Karten liegen in massive/ oder im Kartenprojekt daneben. Das Fenster und die Probe reichen es unter karten/ durch. */
+const NEBENAN = location.pathname.replace(/spiel\/oberflaeche\/.*$/, 'karten/');
 
 async function lade(neu, ziel, route, nebenan) {
   A.an(false);

@@ -15,6 +15,7 @@ try
         case "proben": return Proben();
         case "alles": { int a = Tests(null); int b = Proben(); return a | b; }
         case "bruecke-stdio": return BrueckeStdio();
+        case "dateien": { string w = Ort.Wurzel(Option("--repo")); using var ds = new Dateiserver(w, Karten.Nebenan(w)); ds.Fehlt += was => Console.Error.WriteLine("fehlt " + was); Console.WriteLine(ds.Adresse); Console.In.ReadToEnd(); return 0; }   // derselbe Dateiserver wie im Fenster, für die Proben der Oberfläche
         case "titel": foreach (string z in File.ReadLines(args[1])) Console.WriteLine(MountainMaster.Kern.Seiten.Spiel.Titel.Englisch(z)); return 0;   // so heißen die Routen auf Englisch
         case "berge": MountainMaster.Tests.Eichen.Bergmessung.Setze = Option("--setze") ?? ""; MountainMaster.Tests.Eichen.Bergmessung.Lauf(Option("--nur") ?? "", int.Parse(Option("--zahl") ?? "1000"), int.Parse(Option("--expeditionen") ?? "20"), args.Contains("--genau"), Console.Out, int.Parse(Option("--ab") ?? "0")); return 0;   // viele Touren je Berg mit einer Ursache je Tour, EICHEN-B
         case "bergzeit": MountainMaster.Tests.Eichen.Bergmessung.Setze = Option("--setze") ?? ""; MountainMaster.Tests.Eichen.Bergmessung.Zeiten(Option("--nur")!, Console.Out); return 0;   // Stelle für Stelle

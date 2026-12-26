@@ -621,7 +621,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Was auf der Startseite steht | `kann_laden` (wahrheit, ja, wenn es einen Spielstand gibt), `daten_ok` (wahrheit, nein, wenn beim Start eine Datei des Spiels fehlte oder kaputt war), `meldungen` (liste, fertige Texte zu Problemen beim Start oder beim Laden, sonst leer) |
+| `werte` | Was auf der Startseite steht | `kann_laden` (wahrheit, ja, wenn es einen Spielstand gibt), `karriere` (wahrheit, ja, wenn New career im Menü steht. Bis der World Mode fertig ist, nur mit MM_KARRIERE=1 (vom Auftraggeber am 26.12.2026)), `daten_ok` (wahrheit, nein, wenn beim Start eine Datei des Spiels fehlte oder kaputt war), `meldungen` (liste, fertige Texte zu Problemen beim Start oder beim Laden, sonst leer) |
 
 Die Seite schickt als Auswahl
 
@@ -716,4 +716,3 @@ Der Kern liefert
 | Art | Was es ist | Angaben |
 |---|---|---|
 | `fehler` | Eine Nachricht der Oberfläche war falsch und wurde nicht ausgeführt | `grund` (text, was nicht stimmt), `seite` (text, Seite der Nachricht, kann leer sein), `art` (text, Art der Nachricht, kann leer sein) |
-

@@ -1,6 +1,7 @@
 """Die Kindheit in der echten Oberfläche (WM-KIND): spielt die festen Touren so, wie der Mentor es zeigt, und macht von jedem Schritt ein Bild.
 Aufruf: python3 spiel/probe_oberflaeche.py --nur kindheit --fotos ORDNER, dazu in der Umgebung KIND_REGION (0 bis 6), KIND_BIS (Alter), KIND_AB (vorher überspringen), KIND_SPRACHE (en, de) und KIND_GROESSE (1920x1080)"""
-import os
+import os,sys
+if any("kindheit" in a for a in sys.argv):os.environ["MM_KARRIERE"]="1"      # New career steht erst im Menü, wenn der World Mode fertig ist
 
 RING="""()=>{const b=window.__bild,A=Berg3D.ansicht,F=A.S.F,c=document.querySelector('#ansicht canvas.gl,.bergfeld canvas.gl')||document.querySelector('canvas.gl');if(!b||!b.ringe.length)return null;
 const r=c.getBoundingClientRect(),weg=new Set(b.marken.filter(m=>m.nr<0).map(m=>m.feld)),l=[];for(const f of b.ringe){if(weg.has(f))continue;const v=A.kam.position.clone().set(F.x[f],F.z[f],F.y[f]).project(A.kam);l.push([r.left+(v.x*.5+.5)*r.width,r.top+(-v.y*.5+.5)*r.height,F.z[f]])}

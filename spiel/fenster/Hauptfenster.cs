@@ -12,7 +12,6 @@ namespace MountainMaster.Fenster;
 /// </summary>
 public sealed class Hauptfenster : Form
 {
-    private const string Host = "mountainmaster.local";
 
     private readonly Spielkern _kern;
     private readonly Protokoll _log;
@@ -22,6 +21,7 @@ public sealed class Hauptfenster : Form
     private readonly WebView2 _web = new() { Dock = DockStyle.Fill, DefaultBackgroundColor = Color.FromArgb(0x1D, 0x23, 0x27) };
     private readonly Stopwatch _seitenUhr = new();
     private bool _geschlossen, _anzeigeAusgefallen;
+    private Dateiserver? _dateien;
 
     public Hauptfenster(Spielkern kern, Protokoll log, string wurzel, string datenOrdner)
     {
@@ -42,7 +42,7 @@ public sealed class Hauptfenster : Form
             if (!_geschlossen && !_kern.FensterSchliesst(sofort)) { e.Cancel = true; return; }
             _geschlossen = true;
         };
-        FormClosed += (_, _) => Beende();
+        FormClosed += (_, _) => { Beende(); _dateien?.Dispose(); };
         _kern.BeendenGewuenscht += () => { if (IsHandleCreated && !IsDisposed && !_geschlossen) BeginInvoke(Close); };
         _kern.AnzeigeGeaendert += StelleAnzeigeEin;
     }
@@ -72,7 +72,8 @@ public sealed class Hauptfenster : Form
             foreach (var m in bericht.Meldungen) _log.Zeile($"{(m.Schwere == Schwere.Fehler ? "FEHLER" : "Hinweis")} {m.Datei}, {_kern.Texte.Hole(m.Text)}");
             if (!bericht.Ok) _log.Zeile("ROT  Beim Laden der Daten ist etwas schiefgegangen, die Seite zeigt es an");
 
-            var env = await CoreWebView2Environment.CreateAsync(null, Path.Combine(_datenOrdner, "WebView2"));
+            var env = await CoreWebView2Environment.CreateAsync(null, Path.Combine(_datenOrdner, "WebView2"),
+                new CoreWebView2EnvironmentOptions("--ignore-gpu-blocklist --enable-unsafe-swiftshader"));      // ohne passende Grafikkarte zeichnet sonst der Browser gar kein 3D, so rechnet er es selbst
             await _web.EnsureCoreWebView2Async(env);
             var cw = _web.CoreWebView2;
             _log.Zeile($"WebView2 {cw.Environment.BrowserVersionString}");
@@ -84,9 +85,10 @@ public sealed class Hauptfenster : Form
             cw.Settings.IsZoomControlEnabled = false;
             cw.Settings.IsStatusBarEnabled = false;
             cw.Settings.AreDefaultContextMenusEnabled = false;
-            cw.SetVirtualHostNameToFolderMapping(Host, _wurzel, CoreWebView2HostResourceAccessKind.Allow);
-            // Karten, die nicht in massive/ liegen, kommen aus dem Kartenprojekt daneben (S6.4)
-            if (Karten.Nebenan(_wurzel) is { } karten) cw.SetVirtualHostNameToFolderMapping("karten." + Host, karten, CoreWebView2HostResourceAccessKind.Allow);
+            // Eigener Dateiserver nur für diesen Rechner statt der Ordnerfreigabe von WebView2. Unter Windows blieb damit die Karte leer (26.12.2026)
+            _dateien = new Dateiserver(_wurzel, Karten.Nebenan(_wurzel));
+            _dateien.Fehlt += was => { if (IsHandleCreated && !IsDisposed) BeginInvoke(() => _log.Zeile($"ROT  Datei fehlt, {was}")); };
+            await HoereFehlerDerSeite(cw);
             cw.WebMessageReceived += BeiNachrichtVonSeite;
             cw.NavigationCompleted += (_, e) =>
             {
@@ -95,7 +97,7 @@ public sealed class Hauptfenster : Form
             };
             _kern.Bruecke.AnOberflaeche += AnSeite;
             _seitenUhr.Restart();
-            cw.Navigate($"https://{Host}/spiel/oberflaeche/index.html");
+            cw.Navigate(_dateien.Adresse + "spiel/oberflaeche/index.html");
             _log.Zeit("Start bis Seite angefordert", uhr.Elapsed.TotalSeconds, Grenzen.GegendSekunden + Grenzen.SzeneSekunden);
         }
         catch (WebView2RuntimeNotFoundException)
@@ -110,6 +112,23 @@ public sealed class Hauptfenster : Form
             MessageBox.Show(_kern.Texte.Hole("fenster.start_fehlgeschlagen", ("grund", e.Message)), _kern.Texte.Hole("allgemein.titel"), MessageBoxButtons.OK, MessageBoxIcon.Error);
             Close();
         }
+    }
+
+    /// <summary>Was in der Seite schiefgeht, steht sonst nirgends: Fehler im Programm der Seite, Warnungen des Browsers und welche Grafikkarte er benutzt.</summary>
+    private async Task HoereFehlerDerSeite(CoreWebView2 cw)
+    {
+        void Hoere(string was, Func<JsonNode, string?> text) => cw.GetDevToolsProtocolEventReceiver(was).DevToolsProtocolEventReceived += (_, e) =>
+        {
+            try { if (text(JsonNode.Parse(e.ParameterObjectAsJson)!) is { } t) _log.Zeile($"ROT  In der Seite, {(t.Length > 900 ? t[..900] : t)}"); } catch (Exception x) { _log.Zeile($"Meldung der Seite nicht lesbar, {x.Message}"); }
+        };
+        Hoere("Runtime.exceptionThrown", n => n["exceptionDetails"] is { } d ? $"{d["text"]} {d["exception"]?["description"]}" : null);
+        Hoere("Runtime.consoleAPICalled", n => (string?)n["type"] is "error" or "warning" ? string.Join(" ", n["args"]!.AsArray().Select(a => (a!["description"] ?? a["value"])?.ToString())) : null);
+        Hoere("Log.entryAdded", n => (string?)n["entry"]?["level"] is "error" or "warning" ? $"{n["entry"]!["text"]} {n["entry"]!["url"]}" : null);
+        try { await cw.CallDevToolsProtocolMethodAsync("Runtime.enable", "{}"); await cw.CallDevToolsProtocolMethodAsync("Log.enable", "{}"); } catch (Exception x) { _log.Zeile($"Fehler der Seite werden nicht mitgeschrieben, {x.Message}"); }
+        cw.NavigationCompleted += async (_, _) =>
+        {
+            try { _log.Zeile("Grafik " + await cw.ExecuteScriptAsync("(()=>{try{const g=document.createElement('canvas').getContext('webgl2');if(!g)return 'kein WebGL2';const e=g.getExtension('WEBGL_debug_renderer_info');const t=e?g.getParameter(e.UNMASKED_RENDERER_WEBGL):g.getParameter(g.RENDERER);g.getExtension('WEBGL_lose_context')?.loseContext();return t}catch(x){return 'Fehler '+x}})()")); } catch (Exception x) { _log.Zeile($"Grafik nicht lesbar, {x.Message}"); }
+        };
     }
 
     // Seite an Kern: nur Auswahlen. Die Zeit bis zur Antwort des Kerns zählt als Klick (P324, 0,2 s).
