@@ -263,9 +263,9 @@ public sealed partial class Koerperregeln
     }
 
     /// <summary>Was so viele Stunden Pause bringen. Die erste Stunde 8, die zweite und dritte je 4, danach je 2.</summary>
-    public double PauseBringt(Koerper k, double stunden, in Umgebung u, bool flasche)
+    public double PauseBringt(Koerper k, double stunden, in Umgebung u, bool flasche, double? schonGerastet = null)
     {
-        double von = k.RastStunden, bis = von + stunden, s = 0;
+        double von = schonGerastet ?? k.RastStunden, bis = von + stunden, s = 0;
         for (int i = 0; von < bis - 1e-12; i++)
         {
             double ende = i < _pause.Length - 1 ? i + 1 : double.PositiveInfinity;

@@ -124,7 +124,7 @@ public sealed partial class Bergtour
                 bool knapp = l.Rationen - vorher / 24 < 1;
                 return new Moeglichkeit(was)
                 {
-                    Stunden = ziel, Schritt = vorher > 0 ? vorher : schritt, EssenFehlt = !g.Abwaerts && l.Rationen < ziel / 24, Naechte = noch.Naechte + (biwak ? 1 : 0), Nachtstunden = noch.ImSchlaf + (biwak ? vorher : 0), Chance = c, Summe = x[s].Summe[p], Fehlversuche = vorher < 1 && t == g.Technik && anders is null ? fehl : 0, Wetter = wetter ?? x[s].Wetter, Rueckweg = Math.Min(9, r), Nacht = dunkel2 ?? x[s].ImDunkeln,
+                    Stunden = ziel, Schritt = vorher > 0 ? vorher : schritt, EssenFehlt = !g.Abwaerts && l.Rationen < ziel / 24, Naechte = noch.Naechte + (biwak ? 1 : 0), Nachtstunden = (noch.Naechte > 0 ? noch.Dazu : 0) + (biwak ? vorher : 0), Chance = c, Summe = x[s].Summe[p], Fehlversuche = vorher < 1 && t == g.Technik && anders is null ? fehl : 0, Wetter = wetter ?? x[s].Wetter, Rueckweg = Math.Min(9, r), Nacht = dunkel2 ?? x[s].ImDunkeln,
                     HoeheDanach = was is Was.Warten or Was.Biwak ? Oben(i, vorher) : 0, VorratKnapp = knapp, WegWeit = knapp && Tage(ziel + (g.Abwaerts ? 0 : g.PlanAb!.Stunden)) > 1, Stilbruch = stilbruch,
                 };
             }, weg.Stellen[bis - 1].FeldBis);

@@ -57,7 +57,7 @@ public sealed record Moeglichkeit(Was Art)
 {
     /// <summary>Zeit bis zum Ziel.</summary>
     public double Stunden { get; init; }
-    /// <summary>So viele Nächte stecken in den <see cref="Stunden"/>, und so lange dauern sie zusammen. Die Seiten nennen sie einzeln (Z1).</summary>
+    /// <summary>So viele Nächte stecken in den <see cref="Stunden"/>, und so lange dauern sie zusammen, mit den Rasten dazwischen. Die Seiten nennen daneben nur die Stunden, die sie klettern (Z1).</summary>
     public int Naechte { get; init; }
     public double Nachtstunden { get; init; }
     /// <summary>So lange dauert der Schritt selbst, den sie jetzt täten, etwa bis zum nächsten Platz, bis zum Morgen oder das Hinüberpendeln. Umkehren zählt ganz bis unten.</summary>

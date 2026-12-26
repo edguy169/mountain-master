@@ -131,7 +131,7 @@ async def durchklicken(neu,ok,ordner):
 async def tempo_vorher(neu,ok,ordner):
     s=await neu(1600,900);await s.g.add_init_script(VORAB);await s.g.reload();await s.steht('start');F='.fuss .haupt';Z='.fuss .knoepfe:last-child .gross:first-of-type'
     for runde in range(3):
-        for c,n in(('.start .haupt','ziel'),(F,'team'),('[data-merk="profil0"]','profil'),('.profil .fuss button','heimat'),(F,'aussehen'),(F,'talent'),(F,'charakter'),(F,'team'),(F,'packliste'),('.menueknopf','menue'),('.menue .gross:nth-child(4)','einstellungen'),('.fuss button','packliste'),(Z,'team'),(Z,'ziel'),(Z,'start')):
+        for c,n in(('[data-merk=neue_tour]','ziel'),(F,'team'),('[data-merk="profil0"]','profil'),('.profil .fuss button','heimat'),(F,'aussehen'),(F,'talent'),(F,'charakter'),(F,'team'),(F,'packliste'),('.menueknopf','menue'),('.menue .gross:nth-child(4)','einstellungen'),('.fuss button','packliste'),(Z,'team'),(Z,'ziel'),(Z,'start')):
             await s.miss(c,n)
             if runde==0:await s.koepfe()
 
@@ -224,7 +224,7 @@ async def tempo_tour(neu,ok,ordner):
     s=await neu(1600,900);await s.g.add_init_script(VORAB);await s.g.reload();await s.steht('start');await s.g.evaluate(OHNE_MALEN)      # hier gibt es keine Grafikkarte, gemessen wird alles außer dem Malen von Berg und Köpfen
     M=lambda m:f'[data-merk="{m}"]'
     for runde in range(3):
-        for c,n in(('.start .haupt','ziel'),(F,'team'),(F,'packliste')):
+        for c,n in(('[data-merk=neue_tour]','ziel'),(F,'team'),(F,'packliste')):
             await s.miss(c,n)
             if runde==0:await s.koepfe()
         await s.klick(css=F,nach='expedition');await s.miss(M('navplanung'),'planung');await s.miss(M('zurueck'),'expedition');await s.klick(merk='jetzt0_0',nach='berg')

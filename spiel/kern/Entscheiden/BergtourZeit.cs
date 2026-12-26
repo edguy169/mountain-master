@@ -5,8 +5,7 @@ namespace MountainMaster.Kern.Entscheiden;
 
 /// <summary>Wie lange sie bis zum Ziel wirklich noch brauchen, mit Rasten und Nächten (EICHEN-D, Punkt 8). Es wird nichts gewürfelt und nichts verändert.</summary>
 /// <param name="Dazu">Stunden, die zum Klettern dazukommen.</param>
-/// <param name="ImSchlaf">Davon in den Nächten.</param>
-internal readonly record struct Rastbedarf(double Dazu, double ImSchlaf, int Naechte);
+internal readonly record struct Rastbedarf(double Dazu, int Naechte);
 
 public sealed partial class Bergtour
 {
@@ -24,12 +23,12 @@ public sealed partial class Bergtour
     {
         int n = leute.Count, ende = weg.Stellen.Count; if (ab >= ende || stunden <= 0) return default; var e = (double[])energie.Clone(); var mal = new double[n]; for (int i = 0; i < n; i++) mal[i] = braucht[i] / Math.Max(.01, plan.Energie(leute[i].Nummer, ab, ende)); double hMal = stunden / Math.Max(.01, plan.StundenAb[ab]);
         var rast = nach >= 3 || Verlauf.Rasten.Count == 0 ? null : Verlauf.Rasten.LastOrDefault(r => leute.Any(l => r.Leute.Contains(l.Nummer))); var los = g.Jetzt.AddHours(nach); var t = los; var wach = nach >= 3 ? t : rast is null ? g.Beginn : rast.Bis.ToDateTime(TimeOnly.MinValue).AddHours(rast.BisUhr);
-        var w = E.R.ImFels; bool imFels = !g.Abwaerts && !g.NurHin && !Verlauf.Expedition && !(plan.Stunden < w.WachBis) && !(plan.Stunden <= w.EinZugBis && leute.All(l => l.Koerper.Koennen(Faehigkeit.Ausdauer) >= w.OhneSchlafAb)); double klettern = 0, schlaf = 0; int naechte = 0;
+        var w = E.R.ImFels; bool imFels = !g.Abwaerts && !g.NurHin && !Verlauf.Expedition && !(plan.Stunden < w.WachBis) && !(plan.Stunden <= w.EinZugBis && leute.All(l => l.Koerper.Koennen(Faehigkeit.Ausdauer) >= w.OhneSchlafAb)); double klettern = 0; int naechte = 0;
         void Nacht(int s, int zahl = 1)
         {
             var bringt = NachtAn(g, leute, weg, s); for (; zahl > 0; zahl--)
             {
-                var hell = V.Hell(t.Hour >= 12 ? t.AddDays(1) : t).Von; if (hell <= t) hell = V.Hell(t.AddDays(1)).Von; double h = Math.Max(1, (hell - t).TotalHours); for (int i = 0; i < n; i++) e[i] = Math.Min(leute[i].Koerper.Obergrenze, e[i] + bringt[i] * Math.Min(1, h / 8)); (t, wach) = (hell, hell); schlaf += h; naechte++;
+                var hell = V.Hell(t.Hour >= 12 ? t.AddDays(1) : t).Von; if (hell <= t) hell = V.Hell(t.AddDays(1)).Von; double h = Math.Max(1, (hell - t).TotalHours); for (int i = 0; i < n; i++) e[i] = Math.Min(leute[i].Koerper.Obergrenze, e[i] + bringt[i] * Math.Min(1, h / 8)); (t, wach) = (hell, hell); naechte++;
             }
         }
         for (int s = ab; s < ende; s++)
@@ -42,11 +41,12 @@ public sealed partial class Bergtour
             {
                 bool fehlt = false; for (int i = 0; i < n; i++) if (Kostet(i, s) is var k && e[i] - k < KraftBleibt && e[i] < leute[i].Koerper.Obergrenze - 5) fehlt = true; if (!fehlt) break;
                 if ((gerastet >= RastBis || Dunkel(t)) && NachtAn(g, leute, weg, s).Min() > 0) { Nacht(s); gerastet = 0; continue; }
-                var u = Um(weg.Stellen[s].FeldVon, g.Gut); for (int i = 0; i < n; i++) e[i] = Math.Min(leute[i].Koerper.Obergrenze, e[i] + _k.PauseBringt(leute[i].Koerper, gerastet + 1, u, leute[i].Koerper.Flasche) - (gerastet == 0 ? 0 : _k.PauseBringt(leute[i].Koerper, gerastet, u, leute[i].Koerper.Flasche))); t = t.AddHours(1); gerastet++;
+// Nur wer hier schon rastet, hat die beste erste Stunde hinter sich. An jeder späteren Stelle beginnt eine neue Rast
+                var u = Um(weg.Stellen[s].FeldVon, g.Gut); for (int i = 0; i < n; i++) { var l = leute[i].Koerper; e[i] = Math.Min(l.Obergrenze, e[i] + _k.PauseBringt(l, 1, u, l.Flasche, (s == ab && nach < 3 ? l.RastStunden + nach : 0) + gerastet)); } t = t.AddHours(1); gerastet++;
             }
             for (int i = 0; i < n; i++) e[i] = Math.Max(0, e[i] - Kostet(i, s)); klettern += h; t = t.AddHours(h);
         }
-        return new(Math.Max(0, (t - los).TotalHours - klettern), schlaf, naechte);
+        return new(Math.Max(0, (t - los).TotalHours - klettern), naechte);
         double Kostet(int i, int s) => plan.Energie(leute[i].Nummer, s, s + 1) * mal[i]; bool Dunkel(DateTime z) { var (von, bis) = V.Hell(z); return z < von || z >= bis; }
     }
 
