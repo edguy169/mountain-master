@@ -214,15 +214,15 @@
     },
     {
      "name": "Lager 4B 1950 unter der Sichel",
-     "lat": 28.60444,
-     "lon": 83.81806,
+     "lat": 28.605866,
+     "lon": 83.819431,
      "z": 7160,
      "genau": "geschätzt"
     },
     {
      "name": "Lager 5 1950 auf der Felsrippe",
-     "lat": 28.60056,
-     "lon": 83.81778,
+     "lat": 28.604105,
+     "lon": 83.820128,
      "z": 7400,
      "genau": "geschätzt"
     },
@@ -265,7 +265,8 @@
      "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Annapurna%20I%201950.pdf"
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Annapurna%20I%201950.pdf",
+     "eis_ab_40": true
     },
     {
      "name": "Weiter zu Lager 4 am 28. Mai, Lager 4B am 30. Mai unter der Sichel",
@@ -281,7 +282,8 @@
      "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN150101/1950"
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/ANN150101/1950",
+     "eis_ab_40": true
     },
     {
      "name": "Sichel (la faucille), gebogene Eisklippe, steiler Aufstieg über die Stufe zur Felsrippe, Neigung geschätzt",
@@ -341,7 +343,7 @@
     "https://www.expeditions-unlimited.com/en/blog/himalayas/annapurna-8091-m-between-myth-and-reality",
     "https://himalayan-database.climbing-history.org/peak/ANN1"
    ],
-   "offen": "Die Lager widersprechen sich zwischen den Quellen. Die Himalayan Database nennt Basislager am 18. Mai auf 5000 m, Lager 1 auf 5100 m, Lager 2 auf 5900 m, Lager 3 auf 6600 m, Lager 4 am 28. Mai auf 6900 m, Lager 4B am 30. Mai auf 7160 m und Lager 5 am 2. Juni auf 7500 m. Himalaya-info.org (deutsche Fassung nach Herzog) nennt Basislager auf 4300 m, Lager 2 auf 5700 m, Lager 3 auf 6500 m, Lager 4 auf 6850 m am Rand der Sichel und Lager 5 auf 7300 m, Explorersweb nennt Basislager auf 4500 m und Lager 5 auf 7400 m, das AAJ nennt Lager 5 auf 24.300 Fuß (rund 7400 m). Hier gelten 4500, 5100, 5900, 6600, 6900, 7160 und 7400 m, die Lage ist geschätzt. Neigungen und Grade der Nordwand sind in den gelesenen Quellen nicht genannt, die Werte sind geschätzt (daher Stufe C). Die Himalayan Database führt die ersten Versuche als Nordwestsporn bis 6000 m, danach wurde die Nordwand gewählt. Die Quellen widersprechen sich bei der Gipfelzeit (gegen 14 Uhr nach dem AAJ, am Nachmittag nach Herzog). Die Britische Armee stieg 1970 gleichzeitig mit der Südwandexpedition über dieselbe Route (Wikipedia, Maurice Herzog), die Winterbesteigung 1987 durch Kukuczka und Hajzer führt die Datenbank ebenfalls als Nordwand, französische Route.",
+   "offen": "Die Lager widersprechen sich zwischen den Quellen. Die Himalayan Database nennt Basislager am 18. Mai auf 5000 m, Lager 1 auf 5100 m, Lager 2 auf 5900 m, Lager 3 auf 6600 m, Lager 4 am 28. Mai auf 6900 m, Lager 4B am 30. Mai auf 7160 m und Lager 5 am 2. Juni auf 7500 m. Himalaya-info.org (deutsche Fassung nach Herzog) nennt Basislager auf 4300 m, Lager 2 auf 5700 m, Lager 3 auf 6500 m, Lager 4 auf 6850 m am Rand der Sichel und Lager 5 auf 7300 m, Explorersweb nennt Basislager auf 4500 m und Lager 5 auf 7400 m, das AAJ nennt Lager 5 auf 24.300 Fuß (rund 7400 m). Hier gelten 4500, 5100, 5900, 6600, 6900, 7160 und 7400 m, die Lage ist geschätzt. Neigungen und Grade der Nordwand sind in den gelesenen Quellen nicht genannt, die Werte sind geschätzt (daher Stufe C). Die Himalayan Database führt die ersten Versuche als Nordwestsporn bis 6000 m, danach wurde die Nordwand gewählt. Die Quellen widersprechen sich bei der Gipfelzeit (gegen 14 Uhr nach dem AAJ, am Nachmittag nach Herzog). Die Britische Armee stieg 1970 gleichzeitig mit der Südwandexpedition über dieselbe Route (Wikipedia, Maurice Herzog), die Winterbesteigung 1987 durch Kukuczka und Hajzer führt die Datenbank ebenfalls als Nordwand, französische Route. Nachtrag 26.12.2026 (KARTEN-E): Die geschätzte Lage von Lager 4B 1950 unter der Sichel und Lager 5 1950 auf der Felsrippe ist an den sanften Hang daneben verschoben, vorher lief die Linie durch eine Wand.",
    "gesucht": [
     "himalayan-database climbing-history Annapurna I expedition 1950 French Herzog Lachenal Camp V summit camps route notes",
     "Annapurna 1950 Herzog Lachenal Nordwand Lager Sichel Höhe",

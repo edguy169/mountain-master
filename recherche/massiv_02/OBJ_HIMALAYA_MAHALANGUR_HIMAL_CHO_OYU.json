@@ -221,8 +221,8 @@
     },
     {
      "name": "Felsband unter dem Gipfelaufbau",
-     "lat": 28.09583,
-     "lon": 86.64972,
+     "lat": 28.09834,
+     "lon": 86.647993,
      "z": 7500,
      "genau": "geschätzt"
     },
@@ -329,7 +329,10 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1955_files/AJ60%201955%20239-247%20Tichy%20Cho%20Oyu.pdf"
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1955_files/AJ60%201955%20239-247%20Tichy%20Cho%20Oyu.pdf",
+     "stelle_m": 15,
+     "sonst_fels": 2,
+     "sonst_eis": 0
     },
     {
      "name": "Hochplateau durch die Todeszone zum Gipfel, ohne Sauerstoff",
@@ -355,7 +358,7 @@
     "https://en.wikipedia.org/wiki/Cho_Oyu",
     "https://explorersweb.com/cho-oyus-climbing-routes-from-tibet/"
    ],
-   "offen": "Jahr und Gipfeltag sind in Wikipedia, Himalayan Database, Alpine Journal 1955 (Tichy) und Explorersweb gleich. Höhen der Lager stehen in der Himalayan Database (Basislager 5485, Lager 1 5800, Lager 2 6200, Lager 3 6585, Lager 4 6980); das Alpine Journal nennt Fuß (Lager 1 rund 19000 Fuß, Lager 2 20200 Fuß aus einem verstümmelten Scan, Eisbruch rund 21500 Fuß, Sturmlager rund 23000 Fuß) und stimmt damit grob überein. Die Himalayan Database nennt als Gipfelhöhe 8188 m, das Alpine Journal 8153 m, die Hochgrenze 26750 Fuß. Rang 2, weil sieben Sherpas trugen, Pasang Dawa Lama war Sirdar, Fixseile blieben nur am Eisbruch hängen (Himalayan Database 0 m). Sauerstoff nicht benutzt. Der Felsgürtel liegt nach dem Alpine Journal knapp über dem obersten Lager; die Höhe 7500 m und der Grad sind geschätzt (Alan Arnette nennt ein Gelbes Band auf rund 7500 m, andere Führer ein kurzes Felsband über dem obersten Lager). Die Lage der Punkte ist aus dem Höhengitter an die Höhe angepasst und geschätzt. Spätere Schilderungen derselben Linie von Norden (Chinesisches ABC statt Nangpa La) stehen unter MM_NEU_CHO_OYU_LEICHTESTER_WEG. Tichy überschritt dabei ohne Erlaubnis die Grenze nach Tibet.",
+   "offen": "Jahr und Gipfeltag sind in Wikipedia, Himalayan Database, Alpine Journal 1955 (Tichy) und Explorersweb gleich. Höhen der Lager stehen in der Himalayan Database (Basislager 5485, Lager 1 5800, Lager 2 6200, Lager 3 6585, Lager 4 6980); das Alpine Journal nennt Fuß (Lager 1 rund 19000 Fuß, Lager 2 20200 Fuß aus einem verstümmelten Scan, Eisbruch rund 21500 Fuß, Sturmlager rund 23000 Fuß) und stimmt damit grob überein. Die Himalayan Database nennt als Gipfelhöhe 8188 m, das Alpine Journal 8153 m, die Hochgrenze 26750 Fuß. Rang 2, weil sieben Sherpas trugen, Pasang Dawa Lama war Sirdar, Fixseile blieben nur am Eisbruch hängen (Himalayan Database 0 m). Sauerstoff nicht benutzt. Der Felsgürtel liegt nach dem Alpine Journal knapp über dem obersten Lager; die Höhe 7500 m und der Grad sind geschätzt (Alan Arnette nennt ein Gelbes Band auf rund 7500 m, andere Führer ein kurzes Felsband über dem obersten Lager). Die Lage der Punkte ist aus dem Höhengitter an die Höhe angepasst und geschätzt. Spätere Schilderungen derselben Linie von Norden (Chinesisches ABC statt Nangpa La) stehen unter MM_NEU_CHO_OYU_LEICHTESTER_WEG. Tichy überschritt dabei ohne Erlaubnis die Grenze nach Tibet. Nachtrag 26.12.2026 (KARTEN-E): Die geschätzte Lage von Felsband unter dem Gipfelaufbau ist an den sanften Hang daneben verschoben, vorher lief die Linie durch eine Wand.",
    "gesucht": [
     "Cho Oyu 1954 first ascent Tichy Jöchler Pasang Dawa Lama route Nangpa La northwest ridge",
     "Cho Oyu normal route Tibet Camp 1 6400 Camp 2 7000 Camp 3 7500 yellow band ABC 5700 itinerary",
@@ -427,8 +430,8 @@
     },
     {
      "name": "Felsband über dem obersten Lager",
-     "lat": 28.09472,
-     "lon": 86.65139,
+     "lat": 28.097694,
+     "lon": 86.64861,
      "z": 7600,
      "genau": "geschätzt"
     },
@@ -535,7 +538,10 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alanarnette.com/climbs/chooyufaq.php"
+     "quelle": "https://www.alanarnette.com/climbs/chooyufaq.php",
+     "stelle_m": 15,
+     "sonst_fels": 2,
+     "sonst_eis": 0
     },
     {
      "name": "Offene Rinne und Gipfelplateau, zuletzt flach",
@@ -563,7 +569,7 @@
     "https://www.mountainguides.com/cho-oyu-itin.shtml",
     "https://www.alpinejournal.org.uk/Contents/Contents_1955_files/AJ60%201955%20239-247%20Tichy%20Cho%20Oyu.pdf"
    ],
-   "offen": "Linie ab 6400 m wie die Tichy-Route (Eintrag ROUTE_CHO_OYU_NORTHWEST_RIDGE_NORMAL_ROUTE). Camps nach Adventure Consultants 2026 (Lager 1 6400, Lager 1,5 6700, Lager 2 7000, Lager 3 7400), Mountain Guides 2023 (Lager 1,5 auf 6615 m), Project Himalaya (Basislager 4910, ABC 5720), Alan Arnette (Eiswand 150 Fuß, Gelbes Band auf 24.600 Fuß = rund 7500 m), Expeditions Unlimited nennt abweichend 7200 und 7550 für die oberen Lager; die Höhen der Lager schwanken je Veranstalter um bis 150 m. Die Eiswand liegt nach den Führern zwischen Lager 1 und Lager 2; die genaue Höhe 6600 m ist geschätzt. Rang bis 1962 bleibt leer, weil die Linie von Norden vor 1963 nicht begangen wurde (Tibet war gesperrt); die obere Hälfte war 1954 von Nepal aus begangen. Lage der Punkte aus dem Höhengitter angepasst und geschätzt.",
+   "offen": "Linie ab 6400 m wie die Tichy-Route (Eintrag ROUTE_CHO_OYU_NORTHWEST_RIDGE_NORMAL_ROUTE). Camps nach Adventure Consultants 2026 (Lager 1 6400, Lager 1,5 6700, Lager 2 7000, Lager 3 7400), Mountain Guides 2023 (Lager 1,5 auf 6615 m), Project Himalaya (Basislager 4910, ABC 5720), Alan Arnette (Eiswand 150 Fuß, Gelbes Band auf 24.600 Fuß = rund 7500 m), Expeditions Unlimited nennt abweichend 7200 und 7550 für die oberen Lager; die Höhen der Lager schwanken je Veranstalter um bis 150 m. Die Eiswand liegt nach den Führern zwischen Lager 1 und Lager 2; die genaue Höhe 6600 m ist geschätzt. Rang bis 1962 bleibt leer, weil die Linie von Norden vor 1963 nicht begangen wurde (Tibet war gesperrt); die obere Hälfte war 1954 von Nepal aus begangen. Lage der Punkte aus dem Höhengitter angepasst und geschätzt. Nachtrag 26.12.2026 (KARTEN-E): Die geschätzte Lage von Felsband über dem obersten Lager ist an den sanften Hang daneben verschoben, vorher lief die Linie durch eine Wand.",
    "gesucht": [
     "Cho Oyu normal route Tibet Camp 1 6400 Camp 2 7000 Camp 3 7500 yellow band ABC 5700 itinerary",
     "Abruf https://adventureconsultants.com/files/Trip-Notes-Himalaya/Cho-Oyu-2026-Trip-Notes.pdf",
