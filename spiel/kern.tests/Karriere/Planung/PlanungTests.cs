@@ -111,4 +111,15 @@ public static class PlanungTests
     {
         var k = Weltprobe.Neu(300); int mitgesucht = 0, exped = 0; k.Verteiler.Hoere<FahrtGeplant>("pruefung", m => { if (m.Fahrt.Art != Fahrtart.Expedition || m.Fahrt.Von != "planung") return; exped++; foreach (int w in m.Fahrt.Leute) if (w != m.Fahrt.Leiter && !k.Beziehungen.Kennt(m.Fahrt.Leiter, w)) mitgesucht++; }); Weltprobe.Laufe(k, T(1964, 7, 1)); Console.WriteLine($"  {exped} Expeditionen, {mitgesucht} Leute dabei, die den Leiter vorher nicht kannten"); Ist.Wahr(exped > 0 && mitgesucht > 0, "auch Fremde finden zusammen");
     }
+
+    [Pruefung]
+    public static void Mit_offenen_Fragen_geht_es_nach_dem_Laden_genau_gleich_weiter()
+    {
+        // Anderthalb Jahre mit Spieler, der immer nimmt, was seine Figur vorschlägt. Einmal am Stück, einmal alle zwei Monate gespeichert und geladen, solange Fragen offen sind
+        var gefragt = new SortedDictionary<string, int>(StringComparer.Ordinal); int touren = 0; string Lauf(bool laden)
+        {
+            var k = MitSpieler(80); for (var bis = T(1963, 2, 1); bis < T(1964, 7, 1); bis = bis.AddMonths(1)) { while (k.Heute < bis) k.Weiter(1); if (laden && bis.Month % 2 == 0) k = Weltprobe.NeuGeladen(k, MitFragen); foreach (var f in k.Fragen.Offen.ToArray()) { if (laden) gefragt[f.Art] = gefragt.GetValueOrDefault(f.Art) + 1; Satz(k, f.Text); foreach (var a in f.Antworten) Satz(k, a); k.Fragen.Beantworte(f.Nr, f.Vorschlag); } } touren = k.Ruhm.TourenVon(k.Spieler).Count; return Weltprobe.Stand(k);
+        }
+        string mit = Lauf(true); Console.WriteLine("  " + string.Join(", ", gefragt.Select(g => g.Key + " " + g.Value)) + $", {touren} Touren"); Ist.Wahr(gefragt.Keys.Count(x => x.StartsWith("planung/", StringComparison.Ordinal)) >= 2 && touren >= 2, "der Spieler wird gefragt und fährt"); Ist.Gleich(mit, Lauf(false), "mit und ohne Laden");
+    }
 }
