@@ -4,7 +4,7 @@ Stand 26.12.2026. Auftrag `spiel/AUFTRAG_WM_THEMEN.md`, Thema 7. Konzept v452.
 
 ## Kurz gesagt
 
-Alle fünf Pakete sind gebaut, die Anfragen 32 und 41 sind erledigt. Jede Tour in der Welt hat jetzt einen Wert und steht für immer in der Chronik. Wer etwas als Erster schafft, wird in der Szene angesehen, und wer es gut verkauft, wird draußen berühmt. Jeden Monat gibt es eine Zeitung und dazu persönliche Post. Andere werden ruhiger, hören auf oder kommen selten zurück. Nach dem Tod oder dem Aufhören geht es in derselben Welt weiter, auch mit dem eigenen Kind.
+Alle fünf Pakete sind gebaut, die Anfragen 32 und 41 sind erledigt, ebenso 55 und 61, die Planung und Beziehungen währenddessen gestellt haben. Jede Tour in der Welt hat jetzt einen Wert und steht für immer in der Chronik. Wer etwas als Erster schafft, wird in der Szene angesehen, und wer es gut verkauft, wird draußen berühmt. Jeden Monat gibt es eine Zeitung und dazu persönliche Post. Andere werden ruhiger, hören auf oder kommen selten zurück. Nach dem Tod oder dem Aufhören geht es in derselben Welt weiter, auch mit dem eigenen Kind.
 
 **Die Seiten dafür fehlen noch.** Alles unten ist im Spiel da und rechnet mit, aber Zeitung, Post, Hall of Fame, Rückblick und Vermarktung kann der Spieler erst öffnen, wenn das Thema Seiten sie baut (Anfragen 44 bis 48). Fragen, Termine und der Rückblick am Monatsende kommen schon jetzt über die vorhandenen Wege.
 
@@ -27,7 +27,7 @@ Alle fünf Pakete sind gebaut, die Anfragen 32 und 41 sind erledigt. Jede Tour i
 | Regel | Ergebnis | Wo der Spieler es merkt | Stand |
 |---|---|---|---|
 | P32 Chronik | Jede Tour mit Tag, Leuten, Stil und Ausgang, dazu jeder Rekord | Am Berg, an der Route und beim Menschen | gebaut, Seite Anfrage 44 |
-| P33 Wert einer Leistung | Kommt aus der genauen Rechnung am Berg. Für ferne Touren wird mit denselben Regeln geschätzt | Liste der größten Leistungen, Meldungen, wer ihn mitnimmt | gebaut, Annahme 1 |
+| P33 Wert einer Leistung | Kommt aus der genauen Rechnung am Berg. Für ferne Touren wird mit denselben Regeln geschätzt | Liste der größten Leistungen, Meldungen, und danach wählen andere aus, wen sie mitnehmen | gebaut, Annahme 1 |
 | P34 Szene und Öffentlichkeit | Zwei getrennte Zahlen, dazu eine Beschreibung vom Amateur bis zur Legende | Profil | gebaut, Seite Anfrage 44, Annahme 2 |
 | P86 Ansehen sinkt | Wie beide Tabellen im Konzept | Angebote von Vereinen, Förderern und Firmen werden weniger | gebaut |
 | P88 Ruhm sinkt | Dieselben Regeln | Vorträge und Bücher bringen weniger | gebaut |
@@ -56,21 +56,22 @@ Alle fünf Pakete sind gebaut, die Anfragen 32 und 41 sind erledigt. Jede Tour i
 | P194 Zeitung | Einmal im Monat, je weiter weg, desto höher die Hürde. Eigene Ziele und Bekannte immer. Ferne Gebirge bis 1989 einen Monat später. Unterwegs liest er sie nach der Rückkehr | Zeitung | gebaut, Seite Anfrage 45, Annahme 6 |
 | P194 Post | Verletzte und tote Partner, Glückwünsche, Freunde, Familie, Gerüchte, Verlag. Wie schnell, hängt von der Freundschaft ab | Post | gebaut, Seite Anfrage 45, Annahme 7 |
 | P194, P52 Ein Toter auf der eigenen Tour | Einmal eine Frage: Beerdigung, die nächste Tour für ihn oder allein sein | Frage | gebaut, Annahme 8 |
+| P196 Hochzeit, Kinder, Streit | Steht nach denselben Hürden in der Zeitung, im Nachruf stehen Partner und Kinder | Zeitung, Brief von engen Freunden | gebaut, Seite Anfrage 45 |
 | P327 Neuerungen | Neue Ausrüstung, Länder, Sperren und Medizin immer | Zeitung | gebaut |
 
 ### Paket 4, Karriereende
 
 | Regel | Ergebnis | Wo der Spieler es merkt | Stand |
 |---|---|---|---|
-| P22 Tod und Aufhören | Rückblick, danach ein neuer Kletterer in derselben Welt. Der alte lebt weiter, wenn er nur aufgehört hat | Rückblick und Weiterspielen | gebaut, Seite Anfrage 46 |
+| P22 Tod und Aufhören | Rückblick mit Touren, Rekorden, Partnern, Rivalen und Mentoren, danach ein neuer Kletterer in derselben Welt. Der alte lebt weiter, wenn er nur aufgehört hat | Rückblick und Weiterspielen | gebaut, Seite Anfrage 46 |
 | P199 Mit dem eigenen Kind weiter | Ab 18, ohne neue Kindheit | Auswahl nach dem Rückblick | gebaut, Seite Anfrage 46 |
-| P280 Ein anderer war schneller | Ruhm sagt, was an einem Berg noch offen ist. Was aus dem Traum wird, gehört zur Planung | Gerüchte und Meldungen über sein Ziel | mein Teil gebaut, Anfrage 49 |
+| P280 Ein anderer war schneller | Ruhm sagt, was an einem Berg noch offen ist. Was aus dem Traum wird, gehört zur Planung | Gerüchte und Meldungen über sein Ziel | gebaut, den Rest hat Planung (Anfrage 49) |
 | P289 Wann jemand ruhiger wird | Trifft die Tabelle nach Alter | Partner sagen Großes ab, Meldung in der Zeitung | gebaut |
-| P290 Ziele in Halbrente | Aus der Zieleliste nach Charakter, wie in der Vorlage | Alte Bekannte tun etwas anderes | gebaut, benutzt von Planung, Anfrage 49 |
+| P290 Ziele in Halbrente | Aus der Zieleliste nach Charakter, wie in der Vorlage | Alte Bekannte tun etwas anderes | gebaut, Planung benutzt es |
 | P291 Rente | Erst bringt er Angefangenes zu Ende. Danach steht bei ihm, dass er nicht mehr klettert | Zeitung, Profil | gebaut, Annahme 9 |
 | P292 Ehrungen | Hall of Fame und Preis im Januar, mit Ruhm, Verfassung und Gehör | Zeitung, Post, bessere Partner | gebaut |
 | P295 Stand am Anfang | Kommt von Leute | Profil | gebaut |
-| P296 Comeback | Nur mit Feuer, Anlass und Körper | Zeitung | gebaut, die Einladung als Anlass wartet auf Anfrage 52 |
+| P296 Comeback | Nur mit Feuer, Anlass und Körper | Zeitung | gebaut, die Einladung als Anlass kommt von Planung (Anfrage 58) |
 
 ### Paket 5, Vermarktung
 

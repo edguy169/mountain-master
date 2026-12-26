@@ -20,7 +20,13 @@ public sealed partial class Ruhmthema
         Auf<FahrtVorbei>(m => { foreach (int w in m.Fahrt.Leute) if (_name.Finde(w) is { GehtBald: true } && K.Bestand.Lebt(w) && K.Fahrten.Von(w).Count == 0) Wechsle(w, Karrierestand.Rente); });
         // Drei Anlässe für ein Comeback (P296): eine Einladung vom engen Freund, der alte Traumberg wird frei, ein Rivale greift den Rekord an
         Auf<Eingeladen>(m => { if (Stand(m.Wer) == Karrierestand.Halbrente && K.Beziehungen.Sympathie(m.Wer, m.VonWem) >= _eng && K.Fahrten.Finde(m.FahrtNr) is { Art: Fahrtart.Expedition } f) KommtZurueck(m.Wer, f.Ziel); });
-        Auf<RekordGeschafft>(m => { if (m.Eintrag.Ziel.Length == 0) return; foreach (int w in (_chronikAm.GetValueOrDefault(m.Eintrag.Ziel) ?? Keine).Select(i => _chronik[i]).Concat(Geschichte(m.Eintrag.Ziel)).SelectMany(e => e.Wer).Distinct().ToArray()) if (_halbrente.Contains(w) && !m.Eintrag.Wer.Contains(w) && m.Eintrag.Wer.Any(r => Rivale(w, r))) KommtZurueck(w, m.Eintrag.Ziel); });
+        Auf<RekordGeschafft>(m =>
+        {
+            // Greift er wirklich einen alten Rekord an? Eine schnellere Zeit nur den, der dort die Bestzeit hatte. Eine neue Route oder ein höchster Punkt nimmt niemandem etwas weg, alles andere übertrifft, was an dem Berg vorher war
+            var e = m.Eintrag; if (e.Ziel.Length == 0 || e.Art is Chronikart.NeueRoute or Chronikart.HoechsterPunkt) return; bool zeit = e.Art == Chronikart.Schnellste;
+            var alte = (_chronikAm.GetValueOrDefault(e.Ziel) ?? Keine).Select(i => _chronik[i]).Concat(Geschichte(e.Ziel)).Where(x => !zeit || x.Art == Chronikart.Schnellste && x.Route == e.Route).SelectMany(x => x.Wer).Distinct().ToArray();
+            foreach (int w in alte) if (_halbrente.Contains(w) && !e.Wer.Contains(w) && e.Wer.Any(r => Rivale(w, r))) KommtZurueck(w, e.Ziel);
+        });
     }
 
     // ---- Fragen ------------------------------------------------------------------------------------------------------------------------------------------------
