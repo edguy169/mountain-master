@@ -46,6 +46,9 @@ public sealed record Sammelstand(string Id, int Geschafft, int Alle, IReadOnlyLi
 /// <summary>Wie bekannt er ist (P191).</summary>
 public enum Bekanntheit : byte { Unbekannt, ImOrt, ImLand, Weltweit, Legende }
 
+/// <summary>Wo jemand in der Szene steht (P34). Das ist nur eine Beschreibung vom Ansehen und hat keine eigenen Punkte.</summary>
+public enum Szenestufe : byte { Unbekannt, Amateur, Angesehen, Star, Weltspitze, Legende }
+
 /// <summary>Was ihm das Klettern noch wert ist (P289). Danach richtet sich, welche Ziele er sich aussucht.</summary>
 public enum Einstellung : byte
 {
@@ -170,6 +173,8 @@ public interface IRuhm
 
     // Karriereende (P22, P199, P289 bis P296)
     Einstellung Einstellung(int wer) => Stand(wer) switch { Karrierestand.Rente => Karriere.Einstellung.Rente, Karrierestand.Halbrente => Karriere.Einstellung.Halbrente, _ => Karriere.Einstellung.VollDabei };
+    /// <summary>Vom Amateur bis zur Weltspitze.</summary>
+    Szenestufe InDerSzene(int wer) => Szenestufe.Unbekannt;
     /// <summary>Die Punkte, nach denen er sich entscheidet, ob er noch will (P289). 0 und mehr heißt voll dabei.</summary>
     int Lust(int wer) => 0;
     /// <summary>Was er in Halbrente als Nächstes vorhat (P290), Nummer in daten/ziele.json. Nichts, wenn er nicht in Halbrente ist.</summary>

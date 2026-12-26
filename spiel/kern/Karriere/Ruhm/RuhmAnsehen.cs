@@ -13,6 +13,7 @@ public sealed partial class Ruhmthema
     public double Ansehen(int wer) => _name.Finde(wer) is { } n ? Heute(n.Ansehen, n.Lebenswerk, n.Jahr, JahrFuer(wer)) : 0;
     public double Ruhm(int wer) => _name.Finde(wer) is { } n ? Heute(n.Ruhm, n.Ruhmeswerk, n.Jahr, JahrFuer(wer)) : 0;
     public double Lebenswerk(int wer) => _name.Finde(wer)?.Lebenswerk ?? 0;
+    public Szenestufe InDerSzene(int wer) => R.InDerSzene(Ansehen(wer));
     public Bekanntheit Bekannt(int wer) => R.Bekannt(Ruhm(wer));
 
     public IReadOnlyList<Leistungseintrag> Leistungen(int wer) => _name.Finde(wer) is not { } n ? Array.Empty<Leistungseintrag>()

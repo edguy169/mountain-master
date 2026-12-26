@@ -111,5 +111,6 @@ public sealed partial class Ruhmregeln
     /// <summary>Was eine gewöhnliche Tour aus der Zeit vor dem Spiel wert war (P212).</summary>
     public double Ueblich(int stufe, double wurf) { double berg = _uebliche[^1].Berg; foreach (var (b, wie) in _uebliche) { if ((wurf -= wie) < 0) { berg = b; break; } } return berg * Wert.StufeMal(stufe); }
 
+    public Szenestufe InDerSzene(double ansehen) => (Szenestufe)D.GetProperty("szene_stufen").GetProperty("ab").EnumerateArray().Count(x => ansehen >= x.GetInt32());
     public Bekanntheit Bekannt(double ruhm) => (Bekanntheit)Bekanntheiten.Count(x => ruhm >= x);
 }

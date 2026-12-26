@@ -68,6 +68,8 @@ public static class NewsTests
         // Jede Kennung im Code hat einen Text
         string quellen = Path.Combine(kern.Wurzel, "spiel", "kern", "Karriere", "Ruhm"); if (!Directory.Exists(quellen)) return; foreach (string datei in Directory.GetFiles(quellen, "*.cs")) foreach (System.Text.RegularExpressions.Match m in System.Text.RegularExpressions.Regex.Matches(File.ReadAllText(datei), "Ruhmtexte\\.Von\\(\"([a-z_0-9]+)\"[,)]")) Ist.Wahr(en.ContainsKey("karriere_ruhm." + m.Groups[1].Value), m.Groups[1].Value);
         foreach (var a in Enum.GetValues<Chronikart>().Where(a => a is not Chronikart.Sammelziel)) Ist.Wahr(en.ContainsKey("karriere_ruhm.news_" + a.ToString().ToLowerInvariant()), a.ToString()); foreach (var l in Ruhmregeln.Von(new Karriereregeln(kern.Daten!), kern.Wertregeln).Listen) Ist.Wahr(en.ContainsKey("karriere_ruhm.news_liste_" + l.Id) && en.ContainsKey("karriere_ruhm.liste_" + l.Id), l.Id);
+        foreach (var t in new[] { typeof(Szenestufe), typeof(Bekanntheit), typeof(Einstellung), typeof(Karrierestand), typeof(Chronikart), typeof(Leistungsart), typeof(Tourausgang), typeof(Ehrenart), typeof(Vermarktung) }) foreach (Enum e in Enum.GetValues(t)) Ist.Wahr(en.ContainsKey(Ruhmtexte.Name(e).Schluessel), t.Name + " " + e);
+        foreach (string f in new[] { "buch", "film" }) for (int i = 1; i <= 6; i++) Ist.Wahr(en.ContainsKey($"karriere_ruhm.{f}_titel_{i}"), f + i);
         foreach (var n in Ruhmregeln.Neuerungen(kern.Daten!).SelectMany(g => g)) { Ist.Wahr(en.ContainsKey("karriere_ruhm." + n.Text), n.Text); if (n.Land.Length > 0) Ist.Wahr(en.ContainsKey(Ruhmtexte.Land(n.Land)[1..]), n.Land); }
     }
 }
