@@ -41,7 +41,7 @@ Bericht: `spiel/BERICHT_RED_C.md`.
 
 **Reihenfolge, die einzuhalten ist:**
 
-1. **Erst nur das Konzept lesen, noch kein Code.** `konzept/Konzept_v452.txt` von vorn bis hinten durchgehen, dazu die Entscheidungen vom 24.12.2026 in `spiel/AUFTRAG_S3.md`. Jede einzelne Regel, jede Tabelle und jede Ausnahme, die im Prototyp gilt, kommt in eine nummerierte Liste mit P-Nummer, Zeile im Konzept und dem Wert, der herauskommen muss. Auch halbe Sätze wie „außer bei“ oder „nur wenn“ zählen als eigene Regel. Was zum Prototyp gehört, steht unter P323 und im Coding-Plan.
+1. **Erst nur das Konzept lesen, noch kein Code.** `konzept/Konzept_v453.txt` von vorn bis hinten durchgehen, dazu die Entscheidungen vom 24.12.2026 in `spiel/AUFTRAG_S3.md`. Jede einzelne Regel, jede Tabelle und jede Ausnahme, die im Prototyp gilt, kommt in eine nummerierte Liste mit P-Nummer, Zeile im Konzept und dem Wert, der herauskommen muss. Auch halbe Sätze wie „außer bei“ oder „nur wenn“ zählen als eigene Regel. Was zum Prototyp gehört, steht unter P323 und im Coding-Plan.
 2. **Liste hochladen,** bevor die erste Datei im Code geöffnet wird. Übersprungene Kapitel stehen mit Grund dabei.
 3. **Dann Regel für Regel im Code suchen.** Nicht nur, ob es das gibt, sondern ob es stimmt: Lage aus dem Konzept nachstellen, rechnen lassen, mit dem Wert aus der Liste vergleichen. Bei Tabellen jede Zeile, dazu die Werte zwischen den Zeilen und an den Rändern.
 4. **Wirkt es auch?** Eine Regel, die nur in `daten/` steht oder nie aufgerufen wird, zählt als fehlend.

@@ -1,6 +1,6 @@
 # Auftrag World Mode, die Themen
 
-Stand 26.12.2026. Zeit, Leute und Geld sind fertig und geprüft. **Freigegeben sind jetzt Beziehungen, Ruhm und Planung**, sie laufen nebeneinander. Danach prüft RED 4, erst dann kommen Expeditionen und Seiten. Plan `konzept/Codingplan_World_Mode_v14.md`, Konzept `konzept/Konzept_v452.txt`.
+Stand 26.12.2026. Zeit, Leute und Geld sind fertig und geprüft. **Freigegeben sind jetzt Beziehungen, Ruhm und Planung**, sie laufen nebeneinander. Danach prüft RED 4, erst dann kommen Expeditionen und Seiten. Plan `konzept/Codingplan_World_Mode_v14.md`, Konzept `konzept/Konzept_v453.txt`.
 
 ## Für alle Themen
 

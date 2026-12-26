@@ -2,7 +2,7 @@
 
 Die Zahlen nach Runde 2 stehen weiter unten bei „Runde 2“.
 
-Geprüfter Stand `b8935ad`. Vom Konzept v448 aus gelesen, von vorn bis hinten. Die Zeile meint `konzept/Konzept_v452.txt`, S3 meint die Entscheidungen vom 24.12.2026 in `spiel/AUFTRAG_S3.md`. Zahlenreihen stehen in der Reihenfolge der Tabelle im Konzept.
+Geprüfter Stand `b8935ad`. Vom Konzept v448 aus gelesen, von vorn bis hinten. Die Zeile meint `konzept/Konzept_v453.txt`, S3 meint die Entscheidungen vom 24.12.2026 in `spiel/AUFTRAG_S3.md`. Zahlenreihen stehen in der Reihenfolge der Tabelle im Konzept.
 
 | Ergebnis | Zahl am Ende von Runde 1 |
 |---|---|
