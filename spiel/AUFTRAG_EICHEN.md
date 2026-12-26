@@ -92,11 +92,13 @@ Dieselben Grenzen und Regeln wie oben, dieselben Messwerkzeuge. Es geht nur noch
 Am Ende eine Tabelle mit allen Bergen, vorher, nach Runde 1 und jetzt. Danach die Probe der Welt ohne Spieler von 1963 bis 1973 noch einmal. Nah und fern müssen weiter gleich ausgehen.
 
 
-# Dritte Runde, EICHEN-D (wartet auf die berichtigten Karten und FIX-9)
+# Dritte Runde, EICHEN-D (freigegeben am 26.12.2026, abends)
 
 EICHEN-C ist geprüft. Alle fünf Fragen gelten wie vorgeschlagen. Regeln und Grenzen wie in der zweiten Runde.
 
-**Vorgezogen (26.12.2026): Punkt 8 und 9 macht S4e schon jetzt, gleich nach FIX-9.** Dafür dürfen die Zahlen am Berg geändert werden, die diese Schätzung betreffen. Der Rest wartet weiter.
+**Punkt 8 und 9 sind fertig und angenommen.** Die Karten sind berichtigt (KARTEN-E angenommen), deshalb startet jetzt der Rest. Reihenfolge: 11, 1 bis 7, 10, 12.
+
+Die Fragen aus dem Nachtrag zu FIX-9 gelten wie vorgeschlagen, bei der Umkehrzeit mit der Einschränkung aus Punkt 11.
 
 1. **Berichtigte Karten neu messen,** ohne etwas zu drehen: Nanga Parbat, Kangchendzönga, Lhotse, Cho Oyu, Annapurna, K2, Mont Blanc, Rainier.
    Stand mit den neuen Karten (Betreuer, je 60 Expeditionen): Nanga Parbat 0 % oben, Lhotse 5 %, K2 14 % und 3,2 Tote, Cho Oyu 27 % und 3,3 Tote von 100 Mitgliedern, Annapurna 37 % und 1,0, alle im Eis. Die Haken in alten Routen (Anfrage 53) kommen hier mit dazu.
@@ -113,3 +115,5 @@ EICHEN-C ist geprüft. Alle fünf Fragen gelten wie vorgeschlagen. Regeln und Gr
    - Reicht das Essen nicht für die geschätzte Zeit, warnt die eigene Figur an der Möglichkeit.
 9. **Zeit an den Möglichkeiten.** Laut Konzept steht an jeder Möglichkeit, wie lange sie selbst dauert. Heute steht dort die Zeit bis ganz oben. An den Knopf kommt die Dauer dieses Schritts (Hinüberpendeln rund 20 Minuten). Die Zeit bis oben mit Nächten steht einmal über den Möglichkeiten, nicht an jeder. Englisch und Deutsch, danach die Bildschirmfotos neu.
 10. Danach alle Berge neu, dann die Welt 1963 bis 1973 und die Gegenprobe.
+11. **Umkehrzeit in Wänden, in denen man schläft.** Zwei Stunden unter dem Rand kehren an The Nose manche um zehn Uhr morgens um. Sie gilt dort nicht mehr, wenn die Gruppe Schlafzeug und Essen für die Nacht dabeihat und das Wetter hält. Fehlt eines davon, gilt sie wie bisher. Ziel The Nose weiter 50 bis 65 % oben, höchstens 0,15 Tote.
+12. **Die vier Vergleiche mit den alten Rechenvorlagen** (Entscheiden, Körper, Lagerplan, Leiten) an die geeichten Regeln anpassen, ganz zum Schluss.

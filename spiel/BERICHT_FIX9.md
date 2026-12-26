@@ -133,3 +133,7 @@ Der eine Gesamtlauf dauerte 42 Minuten. Was dabei rot war und von mir kam, ist b
 **Noch rot, nicht von hier**
 - `KindheitSeitenTests.Alle_sieben_Regionen` und `NachtraegeTests.Eine_Gegend_vom_Blatt`, beide schon vorher.
 - Vier Vergleiche mit den alten Rechenvorlagen (Entscheiden, Körper, Lagerplan, Leiten). Sie waren schon nach EICHEN-C rot, weil die Vorlagen die geeichten Regeln nicht kennen. Vorschlag: Vorlagen anpassen, sobald EICHEN-D fertig ist.
+
+## Abnahme des Nachtrags (Betreuer, 26.12.2026)
+
+Angenommen. Nachgeprüft wurden neun Gruppen von Prüfungen (55 Prüfungen), alle grün, dazu das Bild vom Pendel. Fragen 1 und 2 wie vorgeschlagen. Frage 3 gilt nur, wenn die Gruppe Schlafzeug und Essen für die Nacht dabeihat und das Wetter hält.

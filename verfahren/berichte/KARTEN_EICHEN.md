@@ -167,3 +167,7 @@ Am Ende jedes Baus meldet das Programm jetzt jede Linie, die mindestens 25 Grad 
 Werkzeuge: `verfahren/linien_steil.py` sucht sanfteres Gelände, `verfahren/pendel_frei.py` trägt eine freie Route neben ihrem Vorbild ein.
 
 Prüfungen im Spiel: Die Zahl der Routen in Yosemite steht in zwei Prüfungen jetzt auf 125. Die Prüfungen zu Karten und Pendeln sind grün. „Jede Route in Yosemite bekommt ein passendes Team“ ist inhaltlich richtig, braucht auf diesem Rechner aber 5 bis 6 Sekunden statt der erlaubten 5, mit der alten Karte genauso.
+
+## Abnahme Folgeauftrag und Nachtrag (Betreuer, 26.12.2026)
+
+Angenommen. Alle 338 Karten haben eine bestandene Prüfung, The Nose frei (1993) steht ohne Pendel in der Karte, Yosemite und Eiger sind im Spielprojekt gleich. Beide Fragen wie vorgeschlagen.
