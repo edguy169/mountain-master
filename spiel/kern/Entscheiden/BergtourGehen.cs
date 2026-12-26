@@ -71,12 +71,19 @@ public sealed partial class Bergtour
         foreach (var s in g.Seile) if (!s.Drueber && s.Leute.All(l => !l.Lebt)) s.Drueber = true;
         if (halt || g.Seile.Any(s => !s.Drueber)) return;
         // Beim Gehen verfehlt man den Weg nur bei Nacht, Nebel oder Sturm (beim Klettern steckt das schon in der Stelle). Bis sie es merken, laufen sie umsonst. ANNAHME: Danach stehen sie wieder vor derselben Stelle
-        if (!st.Klettern && (g.Verirrt || V.Lage(st.FeldVon, beginn).SchlechteSicht && _w.Random() < _u.VerfehltChance(leute.Select(l => l.Geher).ToArray(), V.Lage(st.FeldVon, beginn), g.Technik == Technik.Schnell ? Gangart.Schnell : Gangart.Normal)))
+        if (!st.Klettern && (g.Verirrt || V.Lage(st.FeldVon, beginn).SchlechteSicht && _w.Random() < _u.VerfehltChance(leute.Select(l => l.Geher).ToArray(), V.Lage(st.FeldVon, beginn), g.Technik == Technik.Schnell ? Gangart.Schnell : Gangart.Normal) * (AufDemWeg(g, st, beginn) ? _u.AufDemWegMal : 1)))
         { g.Verirrt = true; foreach (var s in g.Seile) { s.Drueber = false; s.Lauf = new Stellenlauf(); } return; }
         if (Rettung?.Vorbei is not null) Findet(g, st);
         if (st.Pendel is { Zurueck: false }) Hinuebergependelt(g);
         g.Stelle++; g.OhneFortschritt = 0; g.Warten = 0; foreach (var s in g.Seile) { s.Drueber = false; s.Lauf = new Stellenlauf { UeberBoden = st.Klettern && s.Lauf.UeberBoden < 1000 ? s.Lauf.UeberBoden + Math.Abs(st.Hoehenmeter) : 1000 }; s.Fehlversuche = 0; }
         if (st.Ort >= 0 && g.Stelle < g.Weg.Stellen.Count) { Melde(g, "berg.platz_erreicht", null, new object[] { st.Ort, Uhr(g) }); UeberGipfel(g, st.Ort); g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; }
+    }
+
+    /// <summary>Geht es hier auf einem markierten Weg oder in einer Spur? Dort verläuft man sich viel seltener (X5, EICHEN-C).</summary>
+    private bool AufDemWeg(Berggruppe g, Stelle st, DateTime wann)
+    {
+        var (tag, uhr) = Vorausschau.Zeit(wann); if (!g.Neuland && st.Wert <= 1 && st.Glieder.All(x => _g.Gletscher[x.Feld] == 0)) return true;
+        return st.Glieder.All(x => _welt.Spuren.Stand(x.Feld, tag, uhr) != Spurstand.Keine);
     }
 
     /// <summary>ANNAHME: Klemmt das Seil beim Abseilen, kostet es eine halbe Stunde, es freizubekommen (P125 nennt nur, dass man noch einmal hinaufklettert oder es abschneidet).</summary>
@@ -252,7 +259,7 @@ public sealed partial class Bergtour
                 double ab = _amAusgangspunkt ? 0 : Math.Min(l.Rationen, V.L.Verbrauch(1, 1, isst, teilt)); if (_amAusgangspunkt) g.HalbeRationen = false; else if (l.Rationen <= 0) isst = 0; l.Rationen -= ab; int vorher = Verletzt(l.Koerper);
                 // ANNAHME: Solange er Gas und Essen hat, hat er auch Wasser
                 if (l.Koerper.Flasche) Atemgeraet(g, l); int schon = Meldungen.Count;
-                _k.Tagesende(l.Koerper, new Tageslage(g.TagFertig, hoehe, Rationen: isst, Wasser: isst > 0 || _g.Z[g.Feld] < 2500, Bergtag: true), _w, Meldungen);
+                _k.Tagesende(l.Koerper, new Tageslage(g.TagFertig, hoehe, Rationen: isst, Wasser: isst > 0 || _g.Z[g.Feld] < Math.Max(2500, _g.Schneegrenze)          /* unter der Schneegrenze gibt es Bäche und Tümpel, darüber muss man schmelzen (EICHEN-C) */, Bergtag: true), _w, Meldungen);
                 // Eine alte Verletzung bricht wieder auf (P121). Bei offenen Wunden ist es die Entzündung, die steht schon in der Meldung
                 for (int i = schon; i < Meldungen.Count; i++) if (Meldungen[i] is { Was: Koerperereignis.Schlimmer, Zustand: { } z } && z != Zustandsart.OffeneWunde && Koerperregeln.IstVerletzung(z)) { Melde(g, "berg.alte_verletzung", new[] { l.Nummer }); break; }
                 Gemuet.Tag(l.Koerper, l.Gemuet, l.Wesen, allein, sturm && g.OhneFortschritt > 0); Pruefe(g, l, vorher, null);

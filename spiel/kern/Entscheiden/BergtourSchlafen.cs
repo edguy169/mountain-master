@@ -1,0 +1,61 @@
+using MountainMaster.Kern.Welt;
+
+namespace MountainMaster.Kern.Entscheiden;
+
+/// <summary>
+/// Wer höher als rund 4.000 m will und das nicht an einem Tag schafft, schläft unterwegs auf Hütten und Zeltplätzen, immer etwas höher, und geht bei Kopfweh nicht weiter (EICHEN-C). Die Plätze legen sie beim Losgehen fest.
+/// Der Spieler entscheidet das selbst, für ihn ändert sich nichts.
+/// </summary>
+public sealed partial class Bergtour
+{
+    // ANNAHMEN: So hoch, dass man sich anpassen muss. So lange Tage bis zum Gipfel und zurück gehen ohne Nacht davor, so lange geht man an einem Tag zum nächsten Platz, so viele Ruhetage und Nächte gönnt man sich höchstens
+    private const double HochAb = 4000, OhneNachtBis = 12, GipfeltagBis = 15, TagBis = 9; private const int RuhetageBis = 2, NaechteBis = 9, HinunterBis = 2;
+
+    /// <summary>Legt fest, vor welchen Stellen sie schlafen. Leer heißt, sie gehen wie bisher.</summary>
+    private void PlaneNaechte(Berggruppe g)
+    {
+        foreach (int i in g.Nachtplan.Keys.Where(i => i >= g.Stelle).ToArray()) g.Nachtplan.Remove(i); if (g.Abwaerts || g.NurHin || g.NurHinunter || Verlauf.Expedition || g.SeiltAb || g.Leute.Any(l => l.Spieler)) return; var st = g.Auf.Stellen; double ziel = _g.Z[st[^1].FeldBis]; if (ziel < HochAb) return;
+        var auf = g.PlanAuf!.StundenAb; var ab = g.PlanAb!; if (auf[0] + ab.Stunden <= OhneNachtBis) return; var leute = g.Lebende.ToArray(); var gut = V.GuteZeit(g.Beginn, ziel).Date.AddHours(17);
+        // Plätze, an denen sie gut schlafen, und wie weit es vom Gipfel zurück dorthin ist
+        var plaetze = new List<int>(); for (int i = 1; i < st.Count; i++) if (V.SichererPlatz(leute, st[i].FeldVon, g.Zelt, gut)) plaetze.Add(i); if (plaetze.Count == 0) return;
+        double Zurueck(int i) { double z = _g.Z[st[i].FeldVon]; for (int k = 0; k < g.Ab.Stellen.Count; k++) if (_g.Z[g.Ab.Stellen[k].FeldVon] <= z + 30) return ab.Stunden - ab.StundenAb[k]; return ab.Stunden; }
+        var stand = leute.Select(l => (A: l.Koerper.Anpassung, K: l.Koerper.Hoehenkrankheit)).ToArray(); (double A, double K)[] Nacht(double z) => leute.Select((l, i) => _k.NachNacht(l.Koerper, stand[i].A, stand[i].K, z)).ToArray();
+        int start = g.Stelle, hier = start, ruhe = 0, nacht = 0; bool erste = true;
+        while (nacht < NaechteBis && (hier == 0 && start == 0 || auf[hier] + Zurueck(hier) > GipfeltagBis))
+        {
+            int wahl = -1, notfalls = -1; foreach (int i in plaetze) if (i > hier && _g.Z[st[i].FeldVon] > (hier == 0 ? 0 : _g.Z[st[hier].FeldVon] + 100) && auf[hier] - auf[i] <= TagBis) { if (notfalls < 0) notfalls = i; if (Nacht(_g.Z[st[i].FeldVon]).Max(x => x.K) < _k.KopfwehAb) wahl = i; }
+            if (wahl < 0 && !erste && ruhe < RuhetageBis && Nacht(_g.Z[st[hier].FeldVon]).Max(x => x.K) <= stand.Max(x => x.K)) { ruhe++; nacht++; stand = Nacht(_g.Z[st[hier].FeldVon]); g.Nachtplan[hier]++; continue; }
+            if (wahl < 0) wahl = notfalls; if (wahl < 0) break; stand = Nacht(_g.Z[st[wahl].FeldVon]); hier = wahl; erste = false; g.Nachtplan[wahl] = 1; nacht++;
+        }
+        // Auf mehreren Tagen Hütte und Zelt hat jeder genug zu essen dabei oder kauft es dort
+        if (start == 0 && g.Nachtplan.Count > 0) foreach (var l in leute) l.Rationen = Math.Max(l.Rationen, nacht + 2 + HinunterBis);
+    }
+
+    /// <summary>Mit Kopfweh gehen sie zum letzten Schlafplatz hinunter, schlafen dort und versuchen es danach noch einmal. ANNAHME: höchstens zweimal, der Weg ist derselbe, den sie gerade kamen.</summary>
+    private bool SteigtAbZumSchlafen(Berggruppe g, List<Mitglied> leute)
+    {
+        var st = g.Auf.Stellen; double z = _g.Z[g.Feld]; int unten = -1; for (int i = g.Stelle - 1; i > 0; i--) if (_g.Z[st[i].FeldVon] <= z - 300 && V.SichererPlatz(leute, st[i].FeldVon, g.Zelt, g.Jetzt.Date.AddHours(17))) { unten = i; break; } if (unten < 0) return false;
+        double z2 = _g.Z[st[unten].FeldVon], h = Math.Max(.5, (g.PlanAuf!.StundenAb[unten] - g.PlanAuf.StundenAb[g.Stelle]) * .6); var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); var luft = Um(st[unten].FeldVon, g.Jetzt);
+        foreach (var l in leute.Where(l => l.Lebt)) _k.Bewege(l.Koerper, new Bewegung.Stueck { Kletterer = l.Nummer, Tag = tag, Uhr = uhr, Stunden = h, FeldVon = g.Feld, FeldBis = st[unten].FeldVon, HoeheVon = z, HoeheBis = z2, Art = Bewegung.Stueckart.Gehen, FertigeSpur = true, LastAnteil = .3 }, luft, _w, Meldungen);
+        g.Stelle = unten; g.Seile.Clear(); g.GefragtAn = -1; Vor(g, h); Melde(g, "berg.lager_erreicht", null, new object[] { OrtAn(g.Feld), Uhr(g) }); PlaneNaechte(g); g.Nachtplan[unten] = 1; return true;
+    }
+
+    /// <summary>Hier wollten sie schlafen. Dann bleiben sie bis zum Aufbruch am nächsten Morgen, vor dem Gipfel auch nur bis in die Nacht.</summary>
+    /// <returns>Wahr, wenn sie geblieben oder umgekehrt sind.</returns>
+    private bool SchlaeftHoch(Berggruppe g, List<Mitglied> leute)
+    {
+        if (g.Nachtplan.Count == 0 || g.Abwaerts || g.Verirrt || !g.Nachtplan.TryGetValue(g.Stelle, out int naechte)) return false; double Krank() => leute.Where(l => l.Lebt).Max(l => l.Koerper.Hoehenkrankheit);
+        if (naechte <= 0)
+        {
+            // Ausgeschlafen. Wem der Kopf noch weh tut, der geht nicht höher: wird es hier in einer Nacht besser, warten sie die ab, sonst geht es gleich hinunter
+            if (Krank() < _k.KopfwehAb) { g.Nachtplan.Remove(g.Stelle); return false; }
+            double hierBesser = leute.Where(l => l.Lebt).Max(l => _k.NachNacht(l.Koerper, l.Koerper.Anpassung, l.Koerper.Hoehenkrankheit, _g.Z[g.Feld]).Krank); double essen = leute.Min(l => l.Rationen);
+            if (naechte < 0 || hierBesser >= _k.KopfwehAb) { if (essen < 3 || Krank() >= _k.UebelAb || ++g.Hinuntergegangen > HinunterBis || !SteigtAbZumSchlafen(g, leute)) { g.Nachtplan.Clear(); KehreUm(g); } return true; }
+            g.Nachtplan[g.Stelle] = -1;
+        }
+        else g.Nachtplan[g.Stelle] = naechte - 1;
+        bool letzte = g.Nachtplan.Keys.All(i => i <= g.Stelle) && g.Nachtplan[g.Stelle] <= 0; double hinauf = g.PlanAuf!.StundenAb[g.Stelle]; double los = letzte ? Math.Clamp(12 - 1.2 * hinauf, 0, 6) : 6;
+        var bis = g.Jetzt.Date.AddHours(los); while ((bis - g.Jetzt).TotalHours < 5) bis = bis.AddDays(1);
+        Melde(g, "berg.biwak", null, new object[] { OrtAn(g.Feld) }); Ruhe(g, (bis - g.Jetzt).TotalHours, true); g.NeuEntscheiden = false; g.GefragtAn = -1; if (g.Lebende.Any()) SetzeUmkehrzeit(g); return true;
+    }
+}

@@ -28,7 +28,7 @@ public sealed partial class Unterwegs
         Rechnung = rechnung; Gefahren = gefahren; Sicherung = new Sicherung(rechnung); Treffer = new Treffer(gefahren.R); _r = rechnung.R; _v = rechnung.V; _g = rechnung.G; _welt = _v.Welt; _g.Pendeln = _r.Pendeln;
         Fixseile = new Fixseile(_welt, _r); Seilschaften = new Seilschaften(_r);
         var e = entscheiden.GetProperty("verirren");
-        _verfehlt = Bewegungsregeln.Z(e, "je_stelle_bei_orientierung_5"); _verfehltWeniger = Bewegungsregeln.Z(e, "je_punkt_weniger_mal"); _verfehltMehr = Bewegungsregeln.Z(e, "je_punkt_mehr_mal"); _verfehltNacht = Bewegungsregeln.Z(e, "nachts_mal"); _verfehltSchnell = Bewegungsregeln.Z(e, "schnell_mal");
+        _verfehlt = Bewegungsregeln.Z(e, "je_stelle_bei_orientierung_5"); _verfehltWeniger = Bewegungsregeln.Z(e, "je_punkt_weniger_mal"); _verfehltMehr = Bewegungsregeln.Z(e, "je_punkt_mehr_mal"); _verfehltNacht = Bewegungsregeln.Z(e, "nachts_mal"); AufDemWegMal = Bewegungsregeln.Z(e, "auf_dem_weg_mal"); _verfehltSchnell = Bewegungsregeln.Z(e, "schnell_mal");
     }
 
     /// <summary>Baut alles für eine Welt zusammen.</summary>
@@ -44,6 +44,9 @@ public sealed partial class Unterwegs
         var ohne = new Stellenrechnung(r, new Verhaeltnisse(welt, r));
         return new Stellenrechnung(r, ohne.V) { Stecken = new Steckend(welt.Gelaende, new Steckregeln(daten["haken"], daten["wie_viel_los"]), r, welt.Ausruestung, ohne.Risse, welt.Jahr.Jahr) };
     }
+
+    /// <summary>So viel seltener verläuft man sich auf einem markierten Weg oder in einer Spur (X5).</summary>
+    public double AufDemWegMal { get; }
 
     // ---- Planen -----------------------------------------------------------------------------------------------------------------------------
 

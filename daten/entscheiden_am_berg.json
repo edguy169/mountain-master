@@ -262,6 +262,8 @@
   "je_punkt_weniger_mal": 1.33, "je_punkt_mehr_mal": 0.75,
   "nachts_mal": 1.42,
   "schnell_mal": 1.22,
+  "_auf_dem_weg": "EICHEN-C, X5: Auf markierten Wegen und auf einer Spur nur ein Fünftel so oft. ANNAHME: Markiert ist der bekannte Weg, wo man nur geht (Wert 0 oder 1) und kein Gletscher ist",
+  "auf_dem_weg_mal": 0.2,
   "nur_bei": ["Nacht", "Nebel", "Sturm"]
  },
  "stueck": "bis zum nächsten Platz auf der Linie (Lager, Hütte, Biwakplatz, Sattel, Gipfel), zuhause das gefährlichste Stück der Route",

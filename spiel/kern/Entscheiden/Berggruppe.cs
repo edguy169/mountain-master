@@ -55,6 +55,10 @@ public sealed class Berggruppe
     /// <summary>Der Weg, auf dem sie gerade sind, und die Stelle, vor der sie stehen.</summary>
     public Weg Weg { get; internal set; } = null!;
     public int Stelle { get; internal set; }
+    /// <summary>Vor welchen Stellen sie auf dem Weg hinauf schlafen wollen und wie viele Nächte noch. 0 heißt, sie sind gerade aufgewacht, -1, sie haben wegen Kopfweh schon eine Nacht gewartet.</summary>
+    internal SortedDictionary<int, int> Nachtplan { get; } = new();
+    /// <summary>Wie oft sie wegen Kopfweh schon ein Stück hinuntergegangen sind, um tiefer zu schlafen.</summary>
+    internal int Hinuntergegangen { get; set; }
     public bool Abwaerts { get; internal set; }
     /// <summary>Sind sie auf dem Hinweg umgekehrt?</summary>
     public bool Umgekehrt { get; internal set; }

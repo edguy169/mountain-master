@@ -69,6 +69,18 @@ public sealed partial class Koerperregeln
         return Math.Max(-_gesundJeTag, _krankJe1000 * (luecke * k.HoehenGlueck - Vertraegt(k)) / 1000);
     }
 
+    /// <summary>Ab hier hat er Kopfweh.</summary>
+    public double KopfwehAb => _krankAb[0];
+    /// <summary>Ab hier ist ihm übel und schwindlig, dann muss er hinunter.</summary>
+    public double UebelAb => _krankAb[1];
+    // ANNAHME: Vorsichtshalber plant er für einen, der die Höhe etwas schlechter verträgt als üblich
+    private const double PlanGlueck = 1.2;
+    /// <summary>Eine Nacht weiter gerechnet, ohne etwas zu verändern: so gut wäre er dann angepasst und so krank. Sein Glück mit der Höhe kennt er vorher nicht, deshalb rechnet er vorsichtig (EICHEN-C).</summary>
+    public (double Anpassung, double Krank) NachNacht(Koerper k, double anpassung, double krank, double schlaf)
+    {
+        double gl = k.HoehenGlueck; k.HoehenGlueck = PlanGlueck; try { double a = AnpassungNach(k, anpassung, schlaf, schlaf); return (a, Math.Clamp(krank + KrankAenderung(k, schlaf, a, false), 0, 100)); } finally { k.HoehenGlueck = gl; }
+    }
+
     /// <summary>Wie höhenkrank er wäre, wenn er so viele Nächte in dieser Höhe bleibt, ohne etwas zu verändern. Damit rechnet er, bevor er oben auf besseres Wetter wartet (P170).</summary>
     public Stufe KrankNach(Koerper k, double schlaf, int naechte, bool flasche)
     {
