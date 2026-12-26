@@ -97,7 +97,7 @@ Aus anderen Paketen kam dazu, was ohne sie nicht ging: P84 (Fristen, gebrochenes
 | 8 | Wie gefährlich schätzt man eine Tour von zuhause aus ein? | Eigene Zahlen auf der Skala vom Berg, abgestimmt auf die Beispiele aus der Vorlage zur Einladung |
 | 9 | Wann zieht jemand um? | Wenn dort doppelt so viele lohnende Ziele liegen und das Geld ein halbes Jahr reicht |
 | 10 | Frei, ohne Seil und auf Zeit gibt es bei fernen Touren nicht | Es zählt, wenn die Tour passt und er deutlich besser ist als die Route, Anfrage 67 |
-| 11 | **Eine Prüfung ist rot, weil sie zu lange dauert.** Die Welt mit 1.000 Leuten läuft jetzt über 50 Jahre 23 Minuten, erlaubt sind 20. Alles, was sie misst, passt: Das Tempo bleibt, und der Spielstand wächst nur mit Leuten und Chronik (von 2,8 auf 22,7 MB) | **Noch nicht geändert**, weil die Prüfung allen Themen gehört. Vorschlag: sie mit 700 Leuten laufen lassen, die Grenzen im selben Verhältnis |
+| 11 | **Eine Prüfung ist rot, weil sie zu lange dauert.** Die Welt mit 1.000 Leuten läuft jetzt über 50 Jahre 23 Minuten, erlaubt sind 20. Alles, was sie misst, passt: Das Tempo bleibt, und der Spielstand wächst nur mit Leuten und Chronik (von 2,8 auf 22,7 MB) | **Noch nicht geändert**, weil die Prüfung allen Themen gehört. Vorschlag: zuerst die ferne Rechnung schneller machen, sie braucht rund 60 % der Zeit, die Planung ein Viertel (Anfrage 71). Reicht das nicht, die Prüfung mit 700 Leuten laufen lassen, die Grenzen im selben Verhältnis |
 
 ## Was noch fehlt
 
