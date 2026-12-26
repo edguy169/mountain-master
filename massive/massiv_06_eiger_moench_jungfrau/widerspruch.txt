@@ -1,16 +1,16 @@
 Widersprüche im Massiv 6, 753495 Felder geprüft, 37 Regeln
 Felder mit mindestens einem Fehler: 0
-HINWEIS    420  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
+HINWEIS    421  Alle Nachbarn mindestens 4 Punkte leichter oder schwerer
              Feld 1469 (x 29263, y 11978) 1315 bis 1334 m, 54 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 146413 (x 17147, y 36568) 2510 bis 2543 m, 41 Grad, Leichter Fels, Boden Wiese, Fels 4, Eis 0, Griffe 5, Haken 0, Lager 0
-             Feld 317669 (x 2885, y 4495) 630 bis 637 m, 48 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
-             Feld 504359 (x 13035, y 16710) 1891 bis 1896 m, 46 Grad, Felsgrat, Boden Wiese, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 148334 (x 15995, y 37400) 2280 bis 2299 m, 51 Grad, Leichter Fels, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 317679 (x 2895, y 4500) 629 bis 637 m, 49 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
+             Feld 508481 (x 15755, y 18505) 2170 bis 2179 m, 56 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 750060 (x 24366, y 44339) 1934 bis 1966 m, 51 Grad, Leichter Fels, Boden Fels, Fels 2, Eis 0, Griffe 2, Haken 0, Lager 1
-HINWEIS    567  Kombination, die es im ganzen Massiv höchstens zweimal gibt
+HINWEIS    575  Kombination, die es im ganzen Massiv höchstens zweimal gibt
              Feld 9043 (x 33756, y 14378) 1207 bis 1232 m, 60 Grad, Felsgrat, Boden Fels, Fels 4, Eis 0, Griffe 4, Haken 0, Lager 0
              Feld 54937 (x 35365, y 23139) 3621 bis 3665 m, 22 Grad, Felsgrat, Boden Firn, Fels 3, Eis 3, Griffe 2, Haken 0, Lager 1
-             Feld 352422 (x 29350, y 30387) 4009 bis 4092 m, 42 Grad, Firnhang, Boden Firn, Fels 2, Eis 3, Griffe 2, Haken 0, Lager 0
-             Feld 621085 (x 30220, y 17616) 3074 bis 3110 m, 75 Grad, Platte, Boden Fels, Fels 7, Eis 0, Griffe 3, Haken 4, Lager 0
+             Feld 351685 (x 29338, y 30215) 4001 bis 4051 m, 26 Grad, Firnhang, Boden Firn, Fels 2, Eis 3, Griffe 2, Haken 0, Lager 1
+             Feld 621075 (x 30092, y 17661) 3070 bis 3118 m, 68 Grad, Steiles und dünnes Eis, Boden Fels, Fels 3, Eis 4, Griffe 1, Haken 0, Lager 0
              Feld 753494 (x 30220, y 17838) 3598 bis 3626 m, 78 Grad, Fels mit Schnee und Eis, Boden Fels, Fels 5, Eis 6, Griffe 2, Haken 0, Lager 0
 HINWEIS        Route Westnordwestgrat über das Sattelhorn von der Hollandiahütte geht zwischendurch 318 m bergab
 HINWEIS        Route Südgrat geht zwischendurch 182 m bergab
@@ -24,7 +24,7 @@ HINWEIS        Route Nordwand, Lauper-Route (Nordwandrippe) geht zwischendurch 1
 HINWEIS        Route Ostflanke vom Ewigschneefeld (Normalweg, von der Mönchsjochhütte) geht zwischendurch 228 m bergab
 HINWEIS        Route Nordostwand vom Ewigschneefeld (von der Mönchsjochhütte) geht zwischendurch 182 m bergab
 HINWEIS        Route Südostgrat vom Sattel am Rosenhorn (von der Dossenhütte) geht zwischendurch 152 m bergab
-HINWEIS        Route Nordwand (Lage nur nach dem Raster, von der Dossenhütte) geht zwischendurch 152 m bergab
+HINWEIS        Route Nordwand (von der Dossenhütte) geht zwischendurch 152 m bergab
 HINWEIS        Route Normalweg von Rosenlaui über die Dossenhütte geht zwischendurch 152 m bergab
 HINWEIS        Route Rosenhorn und Mittelhorn über das Mitteljoch (von der Dossenhütte) geht zwischendurch 152 m bergab
 HINWEIS        Route Von der Dossenhütte über Wellhornsattel und Wettersattel geht zwischendurch 152 m bergab
@@ -38,11 +38,11 @@ HINWEIS        Route Kuckucksnest (Nordwestpfeiler) geht zwischendurch 267 m ber
 HINWEIS        Route Nesthäkchen (Eisrinne in der Nordwestwand) geht zwischendurch 267 m bergab
 HINWEIS        Route Südostgrat von der Oberaarjochhütte (Gemschlicke) geht zwischendurch 254 m bergab
 HINWEIS        Route Südliche Ostwandrippe vom Oberen Studerjoch geht zwischendurch 235 m bergab
-HINWEIS        Route Nördliche Ostwandrippe (Lage nur nach dem Raster) geht zwischendurch 875 m bergab
-HINWEIS        Route Nordostgrat (Lage nur nach dem Raster, von der Oberaarjochhütte) geht zwischendurch 189 m bergab
-HINWEIS        Route Nordwand und Nordostgrat (Lage nur nach dem Raster, von der Oberaarjochhütte) geht zwischendurch 344 m bergab
+HINWEIS        Route Nördliche Ostwandrippe geht zwischendurch 875 m bergab
+HINWEIS        Route Nordostgrat (von der Oberaarjochhütte) geht zwischendurch 189 m bergab
+HINWEIS        Route Nordwand und Nordostgrat (von der Oberaarjochhütte) geht zwischendurch 344 m bergab
 HINWEIS        Route Südwestsporn und Südwestgrat von der Oberaletschhütte (Normalweg SAC) geht zwischendurch 211 m bergab
 HINWEIS        Route Südsüdostgrat von der Oberaletschhütte (Überschreitung mit Abstieg über den Südwestgrat) geht zwischendurch 211 m bergab
-HINWEIS        Route Nordwandsporn (Lage nur nach dem Raster, von der Finsteraarhornhütte) geht zwischendurch 478 m bergab
-HINWEIS        Route Südostgrat über das Kleine Wannenhorn (Lage nur nach dem Raster, von der Finsteraarhornhütte) geht zwischendurch 160 m bergab
+HINWEIS        Route Nordwandsporn (von der Finsteraarhornhütte) geht zwischendurch 478 m bergab
+HINWEIS        Route Südostgrat über das Kleine Wannenhorn (von der Finsteraarhornhütte) geht zwischendurch 160 m bergab
 WIDERSPRUCHSFREI: ja
