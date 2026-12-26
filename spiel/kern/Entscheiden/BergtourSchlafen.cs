@@ -63,21 +63,22 @@ public sealed partial class Bergtour
         Melde(g, "berg.biwak", null, new object[] { OrtAn(g.Feld) }); Ruhe(g, (bis - g.Jetzt).TotalHours, true); g.NeuEntscheiden = false; g.GefragtAn = -1; if (g.Lebende.Any()) SetzeUmkehrzeit(g); return true;
     }
 
-    // ANNAHMEN: So lange sind sie auf den Beinen, bevor sie abends an Schlafen denken, und so kurz vor dem Ziel klettern sie noch im Dunkeln fertig. Ab diesem Können in Ausdauer geht eine lange Route auch in einem Zug
-    private const double WachBis = 8, FertigIn = 2, OhneSchlafAb = 8, EinZugBis = 24;
     /// <summary>
     /// Durch die Nacht klettert man nicht, wenn man hier schlafen kann, auf einem Absatz oder im Portaledge. Weiter geht es, wenn es hell wird (EICHEN-C). Nach dem ersten Tag sehen sie auch, ob der Plan aufgeht: Haben sie nicht einmal die Hälfte von dem geschafft, was sie wollten, kehren viele um.
     /// </summary>
     private bool SchlaeftImFels(Berggruppe g, List<Mitglied> leute)
     {
         if (g.Abwaerts || g.NurHin || g.Verirrt || Verlauf.Expedition || g.Stelle >= g.Weg.Stellen.Count || leute.Any(l => l.Spieler)) return false; var st = g.Weg.Stellen[g.Stelle]; if (!st.Klettern || !V.Lage(g.Feld, g.Jetzt).Dunkel) return false;
-        var rast = Verlauf.Rasten.LastOrDefault(r => leute.Any(l => r.Leute.Contains(l.Nummer))); var wach = rast is null ? g.Beginn : rast.Bis.ToDateTime(TimeOnly.MinValue).AddHours(rast.BisUhr); if ((g.Jetzt - wach).TotalHours < WachBis || g.PlanAuf!.StundenAb[g.Stelle] < FertigIn || g.PlanAuf.Stunden < WachBis) return false;      // Touren, die an einem Tag gehen, kehren zur Umkehrzeit um
+        var rast = Verlauf.Rasten.LastOrDefault(r => leute.Any(l => r.Leute.Contains(l.Nummer))); var wach = rast is null ? g.Beginn : rast.Bis.ToDateTime(TimeOnly.MinValue).AddHours(rast.BisUhr); if ((g.Jetzt - wach).TotalHours < E.R.ImFels.WachBis || g.PlanAuf!.StundenAb[g.Stelle] < E.R.ImFels.FertigIn || g.PlanAuf.Stunden < E.R.ImFels.WachBis) return false;      // Touren, die an einem Tag gehen, kehren zur Umkehrzeit um
        
-        if (g.PlanAuf.Stunden <= EinZugBis && leute.All(l => l.Koerper.Koennen(Faehigkeit.Ausdauer) >= OhneSchlafAb)) return false; if (!V.KannSchlafen(leute, g.Feld, g.Zelt, g.Jetzt)) return false;
+        if (g.PlanAuf.Stunden <= E.R.ImFels.EinZugBis && leute.All(l => l.Koerper.Koennen(Faehigkeit.Ausdauer) >= E.R.ImFels.OhneSchlafAb)) return false; if (!V.KannSchlafen(leute, g.Feld, g.Zelt, g.Jetzt)) return false;
         if (rast is null && !g.Neuland)
         {
-            double geschafft = g.PlanAuf.StundenAb[0] - g.PlanAuf.StundenAb[g.Stelle], wollten = Math.Min(g.PlanAuf.Stunden, (g.Jetzt - g.Beginn).TotalHours); var fuehrt = Planer(g);
-            if (geschafft < wollten / 2 && fuehrt.Ziel < Zielgewicht.Traum && !fuehrt.Wesen.Hat(Wesen.Stur | Wesen.Ehrgeizig)) { KehreUm(g); return true; }
+            // Was sie wollten, haben sie zu Hause geschätzt, mit dem Irrtum aus P68. Wer große Wände nicht kennt, hat die Zeit für die Säcke nicht mitgerechnet
+            var w = E.R.ImFels; var fuehrt = Planer(g); bool kennt = !g.Nachziehen || leute.Max(l => l.Koerper.Koennen(Faehigkeit.Fels)) >= w.KenntAb;
+            double geschafft = g.PlanAuf.StundenAb[0] - g.PlanAuf.StundenAb[g.Stelle], wollten = Math.Min(g.PlanAuf.Stunden, (g.Jetzt - g.Beginn).TotalHours) * (kennt ? 1 : w.NachziehenMal); if (Rettung is not null) wollten = Rettung.Regeln.Schaetzt(wollten, leute.Max(l => l.Koerper.Koennen(Faehigkeit.Ueberleben)), _w.Uniform(-1, 1));
+            double chance = Math.Clamp((w.Genug - geschafft / Math.Max(.1, wollten)) / (w.Genug - w.WenigerAls), 0, 1);
+            if (_w.Random() < chance && fuehrt.Ziel < Zielgewicht.Traum && !fuehrt.Wesen.Hat(Wesen.Stur)) { KehreUm(g); return true; }
         }
         var (hell, _) = V.Hell(g.Jetzt.Hour >= 12 ? g.Jetzt.AddDays(1) : g.Jetzt); if (hell <= g.Jetzt) return false;
         Melde(g, _g.Steil[g.Feld] >= 60 && _g.Lager[g.Feld] < 1 ? "berg.biwak_im_seil" : "berg.biwak", null, _g.Steil[g.Feld] >= 60 && _g.Lager[g.Feld] < 1 ? null : new object[] { OrtAn(g.Feld) }); Ruhe(g, Math.Max(1, (hell - g.Jetzt).TotalHours), true); g.GefragtAn = -1; if (g.Lebende.Any()) SetzeUmkehrzeit(g); return true;

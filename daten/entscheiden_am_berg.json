@@ -26,7 +26,8 @@
   "freund": 0,
   "eng": 0
  },
- "_oben_hingenommen": "EICHEN-C, ANNAHME: So viel Sturzgefahr je Stelle nehmen sie über 8.000 m hin, um schneller zu sein (von 7.000 m an steigend)", "oben_hingenommen": 0.001, "grundgefahr": 8,
+ "_oben_hingenommen": "EICHEN-C, ANNAHME: So viel Sturzgefahr je Stelle nehmen sie über 8.000 m hin, um schneller zu sein (von 7.000 m an steigend)", "oben_hingenommen": 0.001,
+ "_unten_hingenommen": "EICHEN-C, ANNAHME: Unter 7.000 m gehen sie an einer Stelle nur so weit ohne Sicherung, wie die Sturzgefahr darunter bleibt. Eine Tour hat viele Stellen, deshalb ist es weniger als das kleinste Risiko, das man spürt", "unten_hingenommen": 0.0001, "grundgefahr": 8,
  "chance_stufen": [
   [0.05, 70],
   [0.01, 45],
@@ -257,6 +258,12 @@
   "beim Helfen": "gelten diese Abzüge nicht"
  },
  "verfassung_unter_geht_nicht_weiter_hoch": 10,
+ "nacht_im_fels": {
+  "_": "EICHEN-C, ANNAHMEN: So viele Stunden sind sie auf den Beinen, bevor sie an Schlafen denken. Fehlen nur noch so viele Stunden bis oben, klettern sie im Dunkeln fertig. Ab diesem Können in Ausdauer geht eine Route bis so viele Stunden in einem Zug",
+  "wach_bis": 8, "fertig_in": 2, "ohne_schlaf_ab": 8, "ein_zug_bis": 24,
+  "_umkehren": "Nach dem ersten Tag vergleichen sie, was sie geschafft haben, mit dem, was sie wollten. Haben sie weniger als weniger_als davon, kehrt keiner mehr weiter hinauf, bis genug kehren immer weniger um. Wer noch nicht so gut ist, rechnet das Nachziehen der Säcke nicht mit (P140, die Hälfte der Zeit obendrauf)",
+  "weniger_als": 0.5, "genug": 0.75, "kennt_nachziehen_ab": 7, "nachziehen_mal": 1.5
+ },
  "verirren": {
   "je_stelle_bei_orientierung_5": 0.05,
   "je_punkt_weniger_mal": 1.33, "je_punkt_mehr_mal": 0.75,

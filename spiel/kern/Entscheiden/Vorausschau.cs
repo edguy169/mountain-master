@@ -56,7 +56,7 @@ public sealed class Vorausschau
     /// So viel Sturzgefahr nehmen sie an einer Stelle hin, um schneller zu sein. Unten nur das, was keiner spürt. Ganz oben ist Zeit die größere Gefahr, dort klettert man leichte Stellen frei hinunter, statt jede Seillänge abzuseilen oder zu sichern.
     /// ANNAHME: Von 7.000 bis 8.000 m steigt es gleichmäßig (EICHEN-C, Zahl in entscheiden_am_berg.json).
     /// </summary>
-    internal static double SpuertAb(Entscheidungsregeln r, double hoehe) => r.KleinsteChance + (r.ObenHingenommen - r.KleinsteChance) * Math.Clamp((hoehe - 7000) / 1000, 0, 1);
+    internal static double SpuertAb(Entscheidungsregeln r, double hoehe) => r.UntenHingenommen + (r.ObenHingenommen - r.UntenHingenommen) * Math.Clamp((hoehe - 7000) / 1000, 0, 1);
 
     internal static (DateOnly, double) Zeit(DateTime t) => (DateOnly.FromDateTime(t), t.TimeOfDay.TotalHours);
     public Wetterlage Lage(int feld, DateTime t) { var (d, h) = Zeit(t); return U.Rechnung.V.Um(feld, d, h); }
@@ -215,9 +215,9 @@ public sealed class Vorausschau
                 // Den Zweiten zu ziehen kostet 20 Minuten (P45). ANNAHME: Sie tun es, wenn sie dadurch im Mittel schneller oben sind
                 if (wie is { Seil: Seilart.Gesichert } && !abwaerts && n > 1 && b!.AmEnde < 1 - 1e-9 && U.FrageNurKlettern(leute, st, wie with { Ziehen = true }, tag, uhr, lauf) is { Hindernis: Hindernis.Keins } g && g.Stunden * b.AmEnde < b.Stunden * g.AmEnde) (wie, b) = (wie with { Ziehen = true }, g);
             }
-            if (abwaerts && (st.ZumAbseilen || wie is null) && !(wie is not null && sturz < spuertAb) && Ausstattung.Beste(leute, Teil.Seil) is not null && leute.All(l => l.Koerper.KannAbseilen))
+            if (abwaerts && (st.ZumAbseilen || wie is null) && !(wie is not null && sturz < spuertAb && lauf is not { Versuche: > 0 }) && Ausstattung.Beste(leute, Teil.Seil) is not null && leute.All(l => l.Koerper.KannAbseilen))
             {
-                // Abseilen, wo man nicht leicht hinunterklettert
+                // Abseilen, wo man nicht leicht hinunterklettert oder es schon einmal nicht ging
                 var (t, _, fehler, _) = U.FrageAbseilen(leute, st, tag, uhr); double f = fehler.Max();
                 if (wie is null || f < spuertAb || f < sturz)
                 {

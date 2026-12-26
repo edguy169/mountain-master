@@ -65,6 +65,10 @@ public static class Bergmessung
         typeof(Spielkern).GetMethod("Frisch", (System.Reflection.BindingFlags)(-1))!.Invoke(k, null); var tour = Vergleich.BeginneFern(k, leute, r, tag, b.Gewicht, w); var a = new Tour { Leute = leute.Length, Koennen = stufen }; var alle = tour.Gruppen[0].Leute.ToArray(); var g = k.Gelaende!;
         int gemeldet = 0; void Melde() { if (spur is null) return; for (; gemeldet < tour.Ereignisse.Count; gemeldet++) { var e = tour.Ereignisse[gemeldet]; spur.WriteLine($"  * {e.Tag:dd.MM.} {e.Uhr,5:0.0} {g.Z[e.Feld],5:0} m {e.Kennung} {string.Join(" ", e.Werte)}"); } }
         spur?.WriteLine($"{b.Name} Nr {nr}, Können {string.Join("/", stufen)}, los {tag:dd.MM.yyyy}, Plan hinauf {auf.Stellen.Sum(s => s.Minuten) / 60:0.0} h, hinunter {ab.Stellen.Sum(s => s.Minuten) / 60:0.0} h, Rationen {alle[0].Rationen}");
+        if (spur is not null && Environment.GetEnvironmentVariable("STELLEN") is not null) foreach (bool runter in new[] { false, true })
+        {
+            var wann = tag.ToDateTime(new TimeOnly(6, 0)); var weg = runter ? ab : auf; for (int s0 = 0; s0 < weg.Stellen.Count; s0++) { var st = weg.Stellen[s0]; var bl = tour.V.Stelle(alle, st, Technik.Ueblich, wann, runter); var f0 = st.Glieder.MaxBy(q => Math.Max(g.Fels[q.Feld], g.Eis[q.Feld]))!.Feld; spur.WriteLine($"   {(runter ? "ab" : "auf")} {s0} {g.Z[st.FeldVon]:0}-{g.Z[st.FeldBis]:0} m {st.LaengeM:0} m Wert {st.Wert} Fels {g.Fels[f0]} Eis {g.Eis[f0]} steil {g.Steil[f0]} {g.Bausteine[g.Baustein[f0]]}: " + (bl is null ? "geht nicht" : $"{(bl.Abseilen ? "abseilen" : bl.Wie.AmFixseil ? "Fixseil" : bl.Wie.Seil.ToString())} {bl.Stunden:0.0} h Sturz {bl.Sturz * 100:0.000} schlimm {bl.Schlimm.Max() * 100:0.000} tot {bl.Droht.Tot * 100:0.000} Stein {bl.Droht.Stein * 100:0.000} Summe {bl.Summe[0]:0.0}")); if (bl is not null) wann = wann.AddHours(bl.Stunden); }
+        }
         (string, string)? um = null; tour.Nachgesehen = be => { if (spur is not null) { Melde(); var q = be.Gruppe; spur.WriteLine($"{q.Jetzt:dd.MM. HH:mm} {g.Z[q.Feld],5:0} m {(q.Abwaerts ? "ab" : "auf")} {q.Stelle}/{q.Weg.Stellen.Count} {be.Lage} => {be.Moeglich[0][be.Beschluss.Plan].Art} | {string.Join(" | ", be.Leute.Select((x, i) => $"Grenze {be.Grenzen[i]:0} En {x.Energie:0} {string.Join(", ", be.Moeglich[i].Select(m => $"{m.Art} {tour.E.Gefahr(x, m, be.Leute):0} ({m.Chance * 100:0.0}% {m.Stunden:0.0}h W{m.Wetter} S{m.Summe:0.0} R{m.Rueckweg:0.0}{(m.Nacht ? " Nacht" : "")}{(m.VorratKnapp ? " knapp" : "")})"))}").Take(1))}"); } if (um is null && !be.Gruppe.Abwaerts && be.Moeglich[0][be.Beschluss.Plan].Art == Was.Umkehren) um = Grund(tour, be); }; var tot = new HashSet<int>();
         while (true)
         {
@@ -73,7 +77,7 @@ public static class Bergmessung
             if (!weiter) break;
         }
         a.LeuteOben = tour.Gruppen.Where(q => q.WarOben).Sum(q => q.Leute.Count); a.Oben = a.LeuteOben > 0; a.Ganz = (tour.Gruppen.Max(q => q.Jetzt) - tour.Gruppen[0].Beginn).TotalHours; a.Los = a.Ganz > .01; a.Schwer = tour.Verlauf.Vorfaelle.Count(v => v.Art is Vorfallart.Schwer or Vorfallart.SehrSchwer); if (tour.Gruppen.Min(q => q.ObenUm) is { } ob) a.Auf = (ob - tour.Gruppen[0].Beginn).TotalHours;
-        if (!a.Oben) (a.Ursache, a.Genau) = !a.Los ? ("nicht los", um?.Item1 + ": " + um?.Item2) : um ?? (a.Tote.Count > 0 ? a.Tote[0].Woran : "Unfall", tour.Gruppen.Max(q => q.Stand).ToString()); Vergleich.BeendeFern(k, leute); return a;
+        if (!a.Oben) (a.Ursache, a.Genau) = !a.Los ? ("nicht los", um?.Item1 + ": " + um?.Item2) : um ?? (a.Tote.Count > 0 ? a.Tote[0].Woran : a.Schwer > 0 ? "Unfall" : g.Z[r.Felder[^1]] < 4000 ? "Zeit" : "Höhe", tour.Gruppen.Max(q => q.Stand).ToString()); Vergleich.BeendeFern(k, leute); return a;
     }
 
     /// <summary>Was ihnen an der besten Möglichkeit, die noch zum Ziel geführt hätte, am meisten Sorgen macht.</summary>

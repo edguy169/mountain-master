@@ -98,7 +98,8 @@ public sealed partial class Bergtour
         for (int i = 0; i < n; i++) b.Grenzen[i] = E.Grenze(b.Personen[i], new Zielumstand(leute[i].Ziel, g.Neuland, g.Geschafft > .5 && !g.Abwaerts, BringtRekord || rivale, zuschauer, leute[i].Familie, leute[i].NachScheitern));
         b.Seile.AddRange(g.Seile.Count > 0 && g.Seile.Any(s => s.Leute.Any(l => l.Lebt)) ? g.Seile.Select(s => s.Leute.Where(l => l.Lebt).ToArray()).Where(s => s.Length > 0) : Teile(g, leute, NaechsteKletterei(g)).Select(s => s.ToArray()));
         var weg = g.Weg; var plan = g.Plan; int ab = g.Stelle; var energie = leute.Select(l => l.Koerper.Energie).ToArray();
-        var (_, dunkel) = V.Hell(jetzt); bool nacht = V.Lage(g.Feld, jetzt).Dunkel; int fehl = 0; foreach (var s in g.Seile) fehl = Math.Max(fehl, s.Fehlversuche);
+        // Wird es gerade hell, ist die Nacht vorbei. Sonst blieben sie morgens noch einen ganzen Tag liegen (EICHEN-C)
+        var (tagAb, dunkel) = V.Hell(jetzt); bool nacht = V.Lage(g.Feld, jetzt).Dunkel && !(jetzt >= tagAb && jetzt < dunkel); int fehl = 0; foreach (var s in g.Seile) fehl = Math.Max(fehl, s.Fehlversuche);
 
         // Der Kränkste zählt, auch wenn er schon ein Ödem hat. Bleiben sie dort, wo es bis morgen besser wird, macht es nichts
         int krankster = 0; bool krankHier = false; if (!_amAusgangspunkt) for (int i = 0; i < n; i++) { int s = Koerperregeln.HatOedem(leute[i].Koerper) ? 3 : b.Personen[i].Hoehenkrank; if (s == 0) continue; krankster = Math.Max(krankster, s); krankHier |= s == 3 || Oben(i, 24) >= s; }

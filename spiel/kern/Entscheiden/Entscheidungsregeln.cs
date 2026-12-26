@@ -71,6 +71,10 @@ public sealed class Entscheidungsregeln
     /// <summary>Ab dieser Chance ist ein Risiko überhaupt zu spüren.</summary>
     /// <summary>Über 8.000 m nehmen sie an einer Stelle so viel Sturzgefahr hin, um schneller zu sein.</summary>
     public double ObenHingenommen { get; }
+    /// <summary>Weiter unten nehmen sie je Stelle nur so viel hin (EICHEN-C).</summary>
+    public double UntenHingenommen { get; }
+    /// <summary>Wann sie an einer Wand schlafen und nach dem ersten Tag umkehren (EICHEN-C).</summary>
+    public (double WachBis, double FertigIn, double OhneSchlafAb, double EinZugBis, double WenigerAls, double Genug, double KenntAb, double NachziehenMal) ImFels { get; }
     public double KleinsteChance => _chance[^1].Ab;
     public double VermisstNachStunden { get; }
 
@@ -105,7 +109,8 @@ public sealed class Entscheidungsregeln
         static (double, double)[] T(JsonElement e) => e.EnumerateArray().Select(x => (x[0].GetDouble(), x[1].GetDouble())).ToArray();
         static double[] Namen(JsonElement e, params string[] n) => n.Select(x => e.GetProperty(x).GetDouble()).ToArray();
         static Dictionary<Wesen, double> Zuege(JsonElement e) => e.EnumerateObject().Where(p => p.Value.ValueKind == JsonValueKind.Number && Wesenszuege.NachName(p.Name) != 0).ToDictionary(p => Wesenszuege.NachName(p.Name), p => p.Value.GetDouble());
-        ObenHingenommen = Z(d, "oben_hingenommen"); Grundgefahr = Z(d, "grundgefahr"); JePunktZuSchwer = Z(d, "je_punkt_zu_schwer"); JeFehlversuch = Z(d, "je_fehlversuch"); ZuSchwerAb = Z(d, "zu_schwer_ab"); Nacht = Z(d, "nacht"); VorratKnapp = Z(d, "vorrat_knapp"); WegWeit = Z(d, "weg_weit");
+        var nf = d.GetProperty("nacht_im_fels"); ImFels = (Z(nf, "wach_bis"), Z(nf, "fertig_in"), Z(nf, "ohne_schlaf_ab"), Z(nf, "ein_zug_bis"), Z(nf, "weniger_als"), Z(nf, "genug"), Z(nf, "kennt_nachziehen_ab"), Z(nf, "nachziehen_mal"));
+        ObenHingenommen = Z(d, "oben_hingenommen"); UntenHingenommen = Z(d, "unten_hingenommen"); Grundgefahr = Z(d, "grundgefahr"); JePunktZuSchwer = Z(d, "je_punkt_zu_schwer"); JeFehlversuch = Z(d, "je_fehlversuch"); ZuSchwerAb = Z(d, "zu_schwer_ab"); Nacht = Z(d, "nacht"); VorratKnapp = Z(d, "vorrat_knapp"); WegWeit = Z(d, "weg_weit");
         _ziel = Namen(d.GetProperty("ziel"), "training", "normal", "gross", "traum");
         string[] nah = { "fremder", "bekannter", "team", "freund", "eng" };
         _rettung = Namen(d.GetProperty("rettung"), nah); _rettungAbzugNaehe = Namen(d.GetProperty("rettung_abzug_naehe"), nah); _rettungGering = Namen(d.GetProperty("rettung_geringe_aussicht"), nah);
