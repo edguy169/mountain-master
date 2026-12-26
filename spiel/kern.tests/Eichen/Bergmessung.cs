@@ -41,6 +41,17 @@ public static class Bergmessung
                 switch (t[0]) { case "Fels": g.Fels[f] = Math.Min(g.Fels[f], (byte)w); break; case "Eis": g.Eis[f] = Math.Min(g.Eis[f], (byte)w); break; case "Eis+": g.Eis[f] = Math.Max(g.Eis[f], (byte)w); break; case "Serac+": g.Serac[f] = Math.Max(g.Serac[f], (float)w); break; case "Stein": g.Stein[f] = Math.Min(g.Stein[f], (float)w); break; case "Serac": g.Serac[f] = Math.Min(g.Serac[f], (float)w); break; case "Steil": g.Steil[f] = Math.Min(g.Steil[f], (byte)w); break; }
         }
     }
+    /// <summary>Für die Liste der Kartenfehler: welche Felder der Route in dieser Höhe mehr haben als das. FELDER="Stein:3400-3800:0.1".</summary>
+    internal static void FelderZeigen(MountainMaster.Kern.Welt.Gelaende g, string route, TextWriter aus)
+    {
+        if (Environment.GetEnvironmentVariable("FELDER") is not { Length: > 0 } was) return;
+        foreach (string x in was.Split(';'))
+        {
+            var t = x.Split(':'); var h = t[1].Split('-').Select(int.Parse).ToArray(); double ab = double.Parse(t[2], System.Globalization.CultureInfo.InvariantCulture); double W(int f) => t[0] switch { "Fels" => g.Fels[f], "Eis" => g.Eis[f], "Steil" => g.Steil[f], "Serac" => g.Serac[f], _ => g.Stein[f] };
+            var da = g.Route(route)!.Felder.Distinct().Where(f => g.Z[f] >= h[0] && g.Z[f] <= h[1]).ToArray(); var zu = da.Where(f => W(f) > ab).ToArray(); if (zu.Length == 0) { aus.WriteLine($"FELDER {x}: keins von {da.Length}"); continue; }
+            aus.WriteLine($"FELDER {x}: {zu.Length} von {da.Length}, {zu.Min(f => g.Z[f]):0} bis {zu.Max(f => g.Z[f]):0} m, Wert {zu.Min(W):0.##} bis {zu.Max(W):0.##}: {string.Join(" ", zu.OrderByDescending(W).Take(6).Select(f => $"{f}"))}");
+        }
+    }
     public static Kletterer[] Leute(Spielkern haupt, Schwerpunkt wer, int[] stufen, int nr, Zufall w, int jahr)
     {
         var l = new Kletterer[stufen.Length]; lock (haupt) { var kartei = new Kartei(); for (int i = 0; i < l.Length; i++) l[i] = NeuerKletterer.AusVorlage(haupt.Anlage, kartei, w, new Vorlage(wer, (Vorlagenstufe)Math.Clamp(stufen[i], 4, 8)), jahr, wieAndere: true).Fertig(kartei, w); }
@@ -65,6 +76,7 @@ public static class Bergmessung
         typeof(Spielkern).GetMethod("Frisch", (System.Reflection.BindingFlags)(-1))!.Invoke(k, null); var tour = Vergleich.BeginneFern(k, leute, r, tag, b.Gewicht, w); var a = new Tour { Leute = leute.Length, Koennen = stufen }; var alle = tour.Gruppen[0].Leute.ToArray(); var g = k.Gelaende!;
         int gemeldet = 0; void Melde() { if (spur is null) return; for (; gemeldet < tour.Ereignisse.Count; gemeldet++) { var e = tour.Ereignisse[gemeldet]; spur.WriteLine($"  * {e.Tag:dd.MM.} {e.Uhr,5:0.0} {g.Z[e.Feld],5:0} m {e.Kennung} {string.Join(" ", e.Werte)}"); } }
         spur?.WriteLine($"{b.Name} Nr {nr}, Können {string.Join("/", stufen)}, los {tag:dd.MM.yyyy}, Plan hinauf {auf.Stellen.Sum(s => s.Minuten) / 60:0.0} h, hinunter {ab.Stellen.Sum(s => s.Minuten) / 60:0.0} h, Rationen {alle[0].Rationen}");
+        if (spur is not null) FelderZeigen(g, route, spur);
         if (spur is not null && Environment.GetEnvironmentVariable("STELLEN") is not null) foreach (bool runter in new[] { false, true })
         {
             var wann = tag.ToDateTime(new TimeOnly(6, 0)); var weg = runter ? ab : auf; for (int s0 = 0; s0 < weg.Stellen.Count; s0++) { var st = weg.Stellen[s0]; var bl = tour.V.Stelle(alle, st, Technik.Ueblich, wann, runter); var f0 = st.Glieder.MaxBy(q => Math.Max(g.Fels[q.Feld], g.Eis[q.Feld]))!.Feld; spur.WriteLine($"   {(runter ? "ab" : "auf")} {s0} {g.Z[st.FeldVon]:0}-{g.Z[st.FeldBis]:0} m {st.LaengeM:0} m Wert {st.Wert} Fels {g.Fels[f0]} Eis {g.Eis[f0]} steil {g.Steil[f0]} {g.Bausteine[g.Baustein[f0]]}: " + (bl is null ? "geht nicht" : $"{(bl.Abseilen ? "abseilen" : bl.Wie.AmFixseil ? "Fixseil" : bl.Wie.Seil.ToString())} {bl.Stunden:0.0} h Sturz {bl.Sturz * 100:0.000} schlimm {bl.Schlimm.Max() * 100:0.000} tot {bl.Droht.Tot * 100:0.000} Stein {bl.Droht.Stein * 100:0.000} Summe {bl.Summe[0]:0.0}")); if (bl is not null) wann = wann.AddHours(bl.Stunden); }
@@ -133,6 +145,7 @@ public static class Bergmessung
             if (e.Angriff is { Zurueck: false }) return "Angriff"; var fit = e.Da.Where(q => !q.Hochtraeger && !q.BleibtUnten && q.M.Koerper.Hoehenkrankheit < 46 && Koerperregeln.Schlimmste(q.M.Koerper) < Stufe.Mittel).ToArray();
             if (e.Berg.Wetter(e.Heute) != Phase.Gut || e.Berg.ObenSturm(e.Heute)) return "Wetter"; if (Zu() > 0) return "Verhältnisse"; if (fit.Length < 2) return "Krank"; if (e.NaechstesLager <= e.Fest) return "Aufbau"; if (!e.Voll) return "Vorräte"; return fit.Count(q => !(bool)runde.Invoke(e, new object[] { q })!) < 2 ? "Anpassen" : "Leerlauf";
         }
+        if (spur is not null) FelderZeigen(k.Gelaende!, route, spur);
         if (spur is not null && Environment.GetEnvironmentVariable("SCHNEE") is not null)
         {
             var ka0 = (Expeditionskarte)e.Berg; var v0 = (Vorausschau)typeof(Expeditionskarte).GetFields((System.Reflection.BindingFlags)(-1)).First(f => f.FieldType == typeof(Vorausschau)).GetValue(ka0)!; var gl = k.Gelaende!; var felder = gl.Route(route)!.Felder.Where(f => gl.LawinenHang[f] != 0).Distinct().ToArray(); var je = new double[4]; double cm = 0;

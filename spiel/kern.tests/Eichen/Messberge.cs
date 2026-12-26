@@ -93,6 +93,9 @@ public static class Messberge
         Q("fitzroy", "massiv_10_fitz_roy_cerro_torre", "MM_NEU_FITZ_ROY_LEICHTESTER_WEG", 7, 2005, (12, 1), Schwerpunkt.EisMixed),
         Q("fuji", "massiv_54_fuji", "MM_NEU_MOUNT_FUJI_LEICHTESTER_WEG", 2, 2000, (7, 8), Schwerpunkt.Allrounder),
         Q("wadirum", "massiv_128_wadi_rum", "MM_NEU_JEBEL_RUM_LEICHTESTER_WEG", 3, 1995, (10, 11), Schwerpunkt.Allrounder),
+        // Neue Gegenprobe für EICHEN-C, daran wird nie etwas eingestellt
+        E("gasherbrum2", "massiv_03_broad_peak", "MM_NEU_GASHERBRUM_II_LEICHTESTER_WEG", (6, 6, 7), 1990, 6, 8, 0, 60),
+        E("piklenin", "massiv_215_trans_alay_range", "MM_NEU_LENIN_PEAK_LEICHTESTER_WEG", (5, 5, 6), 1990, 7, 8, 0, 35),
         E("vinson", "massiv_169_sentinel_range", "MM_NEU_VINSON_LEICHTESTER_WEG", (5, 4, 6), 2000, 12, 6, 0, 20),
         E("logan", "massiv_166_saint_elias_mountains_mount_logan", "MM_NEU_LOGAN_LEICHTESTER_WEG", (5, 5, 6), 1995, 5, 6, 0, 26),
         E("aconcagua", "massiv_98_principal_cordillera_aconcagua", "MM_NEU_ACONCAGUA_LEICHTESTER_WEG", (5, 6, 7), 1995, 1, 6, 0, 40),
