@@ -4,6 +4,8 @@ namespace MountainMaster.Kern.Karriere.Ruhm;
 public static class Ruhmtexte
 {
     public static TextRef Von(string name, params (string, object)[] werte) => TextRef.Von("karriere_ruhm." + name, werte);
+    /// <summary>Der Name einer Stufe oder Art, zum Beispiel <c>Szenestufe.Star</c> oder <c>Chronikart.NeueRoute</c>.</summary>
+    public static TextRef Name(Enum art) => Von(art.GetType().Name.ToLowerInvariant() + "_" + art.ToString().ToLowerInvariant());
     public static string Schluessel(string schluessel) => "@" + schluessel;
     /// <summary>Ein Land mit seinem deutschen Namen aus daten/genehmigungen.json.</summary>
     public static string Land(string deutsch) => Schluessel("karriere_ruhm.land_" + deutsch.ToLowerInvariant().Replace("ö", "oe").Replace("ä", "ae").Replace("ü", "ue"));

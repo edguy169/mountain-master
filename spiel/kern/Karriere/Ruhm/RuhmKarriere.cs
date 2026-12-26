@@ -54,6 +54,8 @@ public sealed partial class Ruhmthema
     {
         var n = _name[wer]; if (n.Stand == neu) return; var alt = n.Stand; (n.Stand, n.GehtBald) = (neu, false); if (neu == Karrierestand.Aktiv) (n.Ruhiger, n.Gescheitert) = (false, 0);
         if (neu == Karrierestand.Halbrente) { n.Traumberg = K.Planung.Lebenstraum(wer) is { Berg.Length: > 0 } t ? _id[t.Berg] : 0; _halbrente.Add(wer); } else _halbrente.Remove(wer);
+        // Wer ganz aufhört, klettert nicht mehr. Das steht dann auch bei seinen Eigenschaften (P213)
+        if (neu == Karrierestand.Rente && K.Kern.Eigenschaften.Finde("NO_CLIMBING") is { } nie && !K.Bestand[wer].Kletterer.Hat(nie)) { K.Bestand[wer].Kletterer.Eigenschaften.Add(nie.Nr); _zuege.Remove(wer); }
         Melde(new KarriereGeaendert(wer, alt, neu));
         Melden(neu == Karrierestand.Aktiv ? Newsart.Comeback : Newsart.Aufgehoert, Ruhmtexte.Von(neu switch { Karrierestand.Aktiv => "news_comeback", Karrierestand.Halbrente => "news_halbrente", _ => "news_rente" }, ("wer", NameVon(wer)), ("alter", K.Bestand.Alter(wer))), "", new[] { wer }, AnsehenOderEhrung(wer), true);
         if (wer != K.Spieler) K.Planung.PlaneNeu(wer);

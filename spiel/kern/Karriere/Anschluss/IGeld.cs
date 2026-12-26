@@ -128,6 +128,12 @@ public enum Medienvertragsart : byte
 /// <param name="Vorschuss">Das zahlt er jetzt.</param>
 public sealed record Medienangebot(Medium Was, Medienvertragsart Art, int Erwartet, int Vorschuss);
 
+/// <summary>Ein offener Vertrag mit Verlag, Zeitung oder Sender (P142).</summary>
+/// <param name="FahrtNr">Von dieser Fahrt soll es handeln, geplant oder schon vorbei.</param>
+/// <param name="Frist">Bis dahin muss es fertig sein, sonst zahlt er alles zurück.</param>
+/// <param name="Aufschub">Um das eine Jahr mehr hat er schon gebeten.</param>
+public sealed record Medienvertragsangabe(int Nr, int FahrtNr, Medium Was, Medienvertragsart Art, int Vorschuss, int Erwartet, DateOnly Frist, bool Aufschub);
+
 /// <summary>Was man aus einer Tour machen kann (P294).</summary>
 public enum Vermarktung : byte { Interviews, Vortraege, Buch, Film }
 
@@ -226,6 +232,12 @@ public interface IGeld
     Stiftungsnein WasSagtDieStiftung(string kennung, int fahrtNr) => Stiftungsnein.PasstNicht;
     /// <summary>Was ein Verlag, eine Zeitung oder ein Sender ihm vor dieser Fahrt bieten würde (P142). Nichts, wenn es sich für sie nicht lohnt.</summary>
     Medienangebot? Bietet(int wer, int fahrtNr, Medium was) => null;
+    /// <summary>Was ein Verlag oder Sender ihm nach der Tour für die Geschichte bietet. Der Vorschuss gehört dann ganz ihm (P142).</summary>
+    /// <param name="geschichte">Punkte der Geschichte (P143), die kennt Thema 7.</param>
+    /// <param name="malWert">Ein Teil vom vollen Wert, etwa ein halb beim zweiten Buch über dieselbe Tour, beim Film so weit, wie gefilmt wurde.</param>
+    Medienangebot? BietetDanach(int wer, double geschichte, Medium was, double malWert = 1) => null;
+    /// <summary>Alle offenen Verträge mit Verlag, Zeitung und Sender.</summary>
+    IReadOnlyList<Medienvertragsangabe> Medienvertraege(int wer) => Array.Empty<Medienvertragsangabe>();
     /// <summary>Unterschreibt er bei jemandem, der dafür etwas will (P253)?</summary>
     bool Unterschreibt(int wer, Geberart art) => true;
     /// <summary>Wie die Rechte an der Geschichte auf dieser Fahrt verteilt sind (P294). Ohne Festlegung so, wie es der Leiter normalerweise nimmt.</summary>
@@ -242,6 +254,10 @@ public interface IGeld
     Stiftungsnein StelleAntrag(int fahrtNr, string kennung) => Stiftungsnein.PasstNicht;
     /// <summary>Verkauft die Geschichte vor der Tour. Damit gehören alle Rechte dem Leiter. Gibt die Nummer des Medienvertrags, 0 wenn es nicht ging.</summary>
     int VerkaufeVorab(int wer, int fahrtNr, Medium was) => 0;
+    /// <summary>Verkauft die Geschichte nach der Tour, wie in <see cref="BietetDanach"/>. Gibt die Nummer des Medienvertrags, 0 wenn niemand sie will.</summary>
+    int VerkaufeDanach(int wer, int fahrtNr, double geschichte, Medium was, double malWert = 1) => 0;
+    /// <summary>Er hat die Lesungen aus dem Vertrag nicht gehalten. Der nächste Vertrag ist eine Stufe schlechter (P254).</summary>
+    void LesungenAusgelassen(int wer) { }
     /// <summary>Er bittet den Verlag um ein Jahr mehr Zeit. Geht nur einmal je Vertrag (P142).</summary>
     bool BitteUmAufschub(int vertragNr) => false;
     /// <summary>Buch oder Film sind fertig und erschienen. Bezahlt den Rest, rechnet Erfolg oder Flop und bestimmt, was der nächste Vertrag wert ist (P142). Ruft Thema 7.</summary>

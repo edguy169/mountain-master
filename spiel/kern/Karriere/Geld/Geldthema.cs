@@ -13,13 +13,14 @@ public sealed partial class Geldthema : Thema, IGeld
     public override int Version => 1;
 
     private static readonly ConditionalWeakTable<Karriereregeln, Geldregeln> Fertige = new();
+    internal static Geldregeln Regeln(Karriereregeln r, Anlage anlage) => Fertige.GetValue(r, x => new Geldregeln(x, anlage));
     /// <summary>Die Zahlen, einmal gelesen und für alle Welten desselben Kerns gleich.</summary>
     public Geldregeln R { get; private set; } = null!;
     private Angaben<Geldstand> _geld = null!;
 
     protected override void Verbinde()
     {
-        R = Fertige.GetValue(K.Regeln, r => new Geldregeln(r, K.Kern.Anlage));
+        R = Regeln(K.Regeln, K.Kern.Anlage);
         _geld = NeueAngaben("stand", (Geldstand g) => g.Schreibe(), Geldstand.Lies);
         Auf<Geburtstag>(m => { if (_geld.Finde(m.Wer) is not null) Jahresfrage(m.Wer); });
         Auf<MonatVorbei>(m => { if (K.SpielerLebt) SpielerMonat(m.Jahr, m.Monat); });

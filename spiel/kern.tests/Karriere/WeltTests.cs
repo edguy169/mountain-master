@@ -103,6 +103,7 @@ public static class WeltTests
         _ = (k.Zeit.Monatswerte(everest), k.Zeit.Anmarsch(everest, heute.Year, true), k.Zeit.Weiterreise(everest, everest, heute), k.Zeit.Sicherheit(everest, spaeter), k.Zeit.Freigepaeck(Reiseart.Bahn, 32), k.Zeit.InDerNaehe());
         foreach (var f in k.Fahrten.Alle) _ = (k.Expeditionen.DarfLos(f.Nr), k.Zeit.Entfuehrt(f.Nr));
         _ = (k.Geld.AlleGeber(heute.Year), k.Geld.Geberkasse("verein_01"));
+        _ = (k.Ruhm.TourenAm(everest), k.Ruhm.Begehungen(everest, ""), k.Ruhm.ToteAm(everest), k.Ruhm.NochOffen(everest), k.Ruhm.HallOfFame, k.Ruhm.Rueckblick(k.Bestand.Lebende[0].Nummer), k.Ruhm.Nachfolger, k.Ruhm.Zeitung, k.Ruhm.NewsUeber(everest), k.Ruhm.Post, k.Ruhm.Routenname(everest, ""));
         foreach (var f in k.Fahrten.Alle) _ = (k.Geld.WasSagtDieStiftung("stiftung_06", f.Nr), k.Geld.Bietet(f.Leiter, f.Nr, Medium.Buch), k.Geld.Rechte(f.Nr), k.Geld.DarfVermarkten(f.Leute[^1], f.Nr, Vermarktung.Buch), k.Geld.VerhandeltRechte(f.Nr, f.Leute[^1], false, false));
         var leute = k.Bestand.Lebende;
         for (int i = 0; i < leute.Count; i++)
@@ -117,6 +118,8 @@ public static class WeltTests
             _ = (k.Beziehungen.Stand(w), k.Beziehungen.PartnerNummer(w), k.Beziehungen.Partnerarbeit(w), k.Beziehungen.KontoBei(w), k.Beziehungen.BleibtZuhause(w), k.Beziehungen.KinderVon(w), k.Beziehungen.Babypause(w), k.Beziehungen.ZiehtMit(w, k.Leute.Wohnorte[i % k.Leute.Wohnorte.Count]), k.Beziehungen.GeldGrenze(w, true));
             _ = (k.Beziehungen.HaeltFuerMoeglich(w, x, Wagnis.OhneFlasche, 8800), k.Beziehungen.WuerdeMentor(w, x), k.Beziehungen.WuerdeTricksen(w, Trick.PlanVerheimlichen, x, true), k.Beziehungen.Partner, k.Beziehungen.Tagebuch, k.Beziehungen.OffenFuer);
             _ = (k.Planung.Bedeutung(w), k.Planung.Lebenstraum(w), k.Planung.Ziele(w), k.Planung.KaemeMit(w, x, everest, heute, spaeter));
+            _ = (k.Planung.Zielstaende(w), k.Planung.Traumvorschlaege(w), k.Planung.WieWichtig(w, everest), k.Planung.Jahresplan(w), k.Planung.Auskunft(w, everest, "", spaeter), k.Planung.Routen(w, everest), k.Planung.Merkliste(w), k.Planung.WillUmziehen(w), k.Planung.Zurueckgelegt(w), k.Planung.WasDenktEr(w, Kopfblock.OhneFlasche, 8800));
+            if (i % 20 == 0) _ = (k.Planung.Vorschlaege(w), k.Planung.WerKaemeMit(w, everest, "", heute, spaeter), k.Planung.Wochenendziele(w), k.Planung.VerlangtAlsPro(w, everest, "", heute, spaeter), k.Planung.NochEinVersuch(w, everest, "", 30, 8, 10));
             _ = (k.Expeditionen.Verein(w), k.Expeditionen.Organisiert(w), k.Expeditionen.Eingelagert(w, everest));
             _ = (k.Geld.Beruf(w), k.Geld.Arbeitet(w, heute), k.Geld.Lohn(w), k.Geld.Konto(w), k.Geld.Ueberschuss(w), k.Geld.Urlaub(w, heute, spaeter), k.Geld.Hat(w, "seil"), k.Geld.FehlendeAusruestung(w, everest, Fahrtart.Expedition));
             _ = (k.Geld.Urlaubsrest(w, heute.Year), k.Geld.DarfBeruf(w, "MOUNTAIN_GUIDE"), k.Geld.Rat(w), k.Geld.Fuehrt(w, heute), k.Geld.Klettergeld(w), k.Geld.Buchungen(w), k.Geld.Haushalt(w), k.Geld.Kreditrahmen(w), k.Geld.TrautSichKredit(w, true),
@@ -124,7 +127,8 @@ public static class WeltTests
             _ = (k.Geld.Ausruestung(w), k.Geld.Markt(w), k.Geld.Bestellbar(w, true), k.Geld.Braucht(w, everest, "", Fahrtart.Expedition), k.Geld.FuerDenBerg(w), k.Geld.GibtBild(everest, "nord"), k.Geld.HatBild(w, everest, "nord"), k.Geld.HatBuch(w, everest),
                 k.Geld.FragtNachBild(w, x, everest, "nord"), k.Geld.Kosten(w, everest, Fahrtart.Expedition, 4, spaeter, 60), k.Geld.KannBezahlen(w, everest, Fahrtart.Expedition, 4, spaeter, 60));
             _ = (k.Geld.Vertraege(w), k.Geld.VereinNimmt("verein_01", w, true), k.Geld.Passt(w, Foerderziel.Hoehe), k.Geld.Trifft(everest, "", Fahrtart.Expedition, new[] { w, x }), k.Geld.Unterschreibt(w, Geberart.Firma), k.Geld.VeroeffentlichtTrotzdem(w, x, true, true));
-            _ = (k.Ruhm.Ansehen(w), k.Ruhm.Ruhm(w), k.Ruhm.Lebenswerk(w), k.Ruhm.Stand(w), k.Ruhm.ChronikVon(w));
+            _ = (k.Ruhm.Ansehen(w), k.Ruhm.Ruhm(w), k.Ruhm.Lebenswerk(w), k.Ruhm.Stand(w), k.Ruhm.ChronikVon(w), k.Ruhm.Bekannt(w), k.Ruhm.Gehoer(w), k.Ruhm.Leistungen(w), k.Ruhm.Sammlungen(w), k.Ruhm.TourenVon(w), k.Ruhm.NachIhmBenannt(w));
+            _ = (k.Ruhm.Einstellung(w), k.Ruhm.Lust(w), k.Ruhm.ZielInHalbrente(w), k.Ruhm.Ehrung(w), k.Ruhm.NameImMonat(w), k.Ruhm.Vermarktungswege(w), k.Ruhm.Vermarktungsarbeiten(w), k.Ruhm.Buecher(w), k.Ruhm.Lesungen(w), k.Ruhm.AbendeFrei(w), k.Geld.Medienvertraege(w), k.Geld.BietetDanach(w, 300, Medium.Buch));
         }
     }
 

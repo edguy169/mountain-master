@@ -50,7 +50,7 @@ public static class KarriereendeTests
     {
         var p = Ruhmprobe.Neu(); var k = p.K; var l = p.Leute(2); int a = l[0]; SetzeZuege(p, a, "Vorsichtig", "Ängstlich", "Gelassen", "Leicht entmutigt", "Ohne Ehrgeiz"); p.Wichtig[a] = Bedeutung.Hobby; k.Bestand[a].Kletterer.Geburtstag = new DateOnly(1903, 3, 1); Console.WriteLine($"  Punkte mit 59: {p.R.Lust(a)}");
         var f = k.Fahrten.Plane(new Fahrtplan("planung", Fahrtart.Tour, Ruhmprobe.Eiger, "", a, l, new DateOnly(1963, 4, 1), 5)).Fahrt!; p.Mag[(a, l[1])] = 50; var tot = p.Leute(1)[0]; p.Mag[(a, tot)] = 90; k.Leute.Stirbt(tot, Todesart.AmBerg, Ruhmprobe.Eiger, Todesursache.Sturz);
-        Ist.Wahr(p.R.Stand(a) != Karrierestand.Rente, "erst bringt er die geplante Fahrt zu Ende"); while (k.Fahrten.Finde(f.Nr) is not null) k.Weiter(); Ist.Gleich(Karrierestand.Rente, p.R.Stand(a), "dann ist Schluss"); Ist.Wahr(!k.Leute.KannKlettern(a), "wer in Rente ist, klettert nicht mehr");
+        Ist.Wahr(p.R.Stand(a) != Karrierestand.Rente, "erst bringt er die geplante Fahrt zu Ende"); while (k.Fahrten.Finde(f.Nr) is not null) k.Weiter(); Ist.Gleich(Karrierestand.Rente, p.R.Stand(a), "dann ist Schluss"); Ist.Wahr(!k.Leute.KannKlettern(a), "wer in Rente ist, klettert nicht mehr"); Ist.Wahr(k.Bestand[a].Kletterer.Hat(k.Kern.Eigenschaften.Finde("NO_CLIMBING")!), "und das steht bei seinen Eigenschaften");
     }
 
     [Pruefung]

@@ -1,0 +1,61 @@
+using System.Globalization;
+using MountainMaster.Kern;
+using MountainMaster.Kern.Karriere;
+
+namespace MountainMaster.Tests.Karriere.Planung;
+
+/// <summary>Zum Ansehen, keine Prüfung: wohin die Leute fahren, wie oft und warum eine Fahrt platzt (Auftrag WM-PLANUNG, Probe am Ende).</summary>
+public static class Planungsprobe
+{
+    private sealed class Zeitraum
+    {
+        public readonly int[] Leute = new int[3], Touren = new int[3], Weit = new int[3], Hoch = new int[3]; public int Geplant, Los, Oben, Umkehr, Verschoben, Weiter; public readonly Dictionary<string, int> Platzt = new(), Raus = new(), Gegend = new(), Nein = new(), Berg = new(), Hoch6 = new(), Leiter = new();
+    }
+    private static readonly string[] Klasse = { "Hobbykletterer", "guter Kletterer", "einer der 30 Besten" };
+
+    /// <summary>Eine Welt ohne Spieler. Wer am Jahresanfang zu den dreißig Besten im Fels oder Eis gehört, zählt als einer der Besten, wer Klettern nur als Hobby sieht, als Hobbykletterer.</summary>
+    public static int Welt(int bis, int leute, long saat, TextWriter aus)
+    {
+        var k = Weltprobe.Neu(leute, saat); var je = new SortedDictionary<int, Zeitraum>(); Zeitraum Z() { int d = (k.Heute.Year - 1963) / 10; if (!je.TryGetValue(d, out var z)) je[d] = z = new(); return z; } void P(Dictionary<string, int> d, string w) => d[w] = d.GetValueOrDefault(w) + 1; var klasse = new Dictionary<int, int>(); var je6000 = new HashSet<int>(); var oben6000 = new HashSet<int>(); var kletterer = new HashSet<int>(); int traum = 0, erfuellt = 0, aufgegeben = 0;
+        k.Verteiler.Hoere<FahrtGeplant>("probe", _ => Z().Geplant++); k.Verteiler.Hoere<FahrtBeginnt>("probe", m => { var z = Z(); z.Los++; P(z.Gegend, Gegend(k, m.Fahrt.Ziel)); P(z.Berg, m.Fahrt.Ziel); P(z.Leiter, m.Fahrt.Von + " " + (k.Planung.Jahresplan(m.Fahrt.Leiter).FirstOrDefault(v => v.FahrtNr == m.Fahrt.Nr)?.Art.ToString() ?? "ohne Plan")); if (k.Regeln.Berge[m.Fahrt.Ziel].Hoehe >= 6000) P(z.Hoch6, k.Regeln.Berge[m.Fahrt.Ziel].Name); foreach (int w in m.Fahrt.Leute) if (klasse.TryGetValue(w, out int c)) { z.Touren[c]++; if (k.Regeln.Berge[m.Fahrt.Ziel].Hoehe >= 6000) z.Hoch[c]++; if (Gegend(k, m.Fahrt.Ziel) != "Alpen") z.Weit[c]++; } if (k.Regeln.Berge[m.Fahrt.Ziel].Hoehe >= 6000) je6000.UnionWith(m.Fahrt.Leute); });
+        k.Verteiler.Hoere<VomBergZurueck>("probe", m => { if (m.Ergebnis.Oben.Count > 0) Z().Oben++; else Z().Umkehr++; if (k.Regeln.Berge[m.Fahrt.Ziel].Hoehe >= 6000) oben6000.UnionWith(m.Ergebnis.Oben); }); k.Verteiler.Hoere<FahrtGeplatzt>("probe", m => P(Z().Platzt, m.Grund.ToString())); k.Verteiler.Hoere<NichtDabei>("probe", m => P(Z().Raus, m.Grund.ToString())); k.Verteiler.Hoere<GeldFehlt>("probe", _ => P(Z().Raus, "GeldFehlt")); k.Verteiler.Hoere<Abgesagt>("probe", m => P(Z().Nein, m.Grund.ToString())); k.Verteiler.Hoere<FahrtVerschoben>("probe", _ => Z().Verschoben++); k.Verteiler.Hoere<ZiehtWeiter>("probe", _ => Z().Weiter++);
+        k.Verteiler.Hoere<TraumErfuellt>("probe", _ => erfuellt++); k.Verteiler.Hoere<TraumGeaendert>("probe", m => { if (m.Alt is null) traum++; else aufgegeben++; });
+        k.Messung.An = true; double s = 0; for (int jahr = 1963; jahr <= bis; jahr++)
+        {
+            klasse.Clear(); var l = k.Bestand.Lebende.Select(p => p.Nummer).Where(n => k.Leute.Rolle(n) == Leuterolle.Kletterer && k.Leute.KannKlettern(n) && k.Bestand.Alter(n) >= 16 && k.Ruhm.Stand(n) != Karrierestand.Rente).ToArray(); var beste = l.OrderByDescending(n => Math.Max(k.Leute.Koennen(n, Faehigkeit.Fels), k.Leute.Koennen(n, Faehigkeit.Eis))).ThenBy(n => n).Take(30).ToHashSet(); foreach (int n in l) { klasse[n] = beste.Contains(n) ? 2 : k.Planung.Bedeutung(n) == Bedeutung.Hobby ? 0 : 1; Z().Leute[klasse[n]]++; kletterer.Add(n); } s += Weltprobe.Laufe(k, new DateOnly(jahr + 1, 1, 1));
+        }
+        string F(double x) => x.ToString("0.0", CultureInfo.InvariantCulture); string L(Dictionary<string, int> d, int n = 9) => string.Join(", ", d.OrderByDescending(x => x.Value).Take(n).Select(x => x.Key + " " + x.Value)); aus.WriteLine(Weltprobe.Zeiten(k)); aus.WriteLine($"{leute} Leute, 1963 bis {bis}, {s:0} Sekunden");
+        foreach (var (d, z) in je)
+        {
+            aus.WriteLine($"ab {1963 + d * 10}: geplant {z.Geplant}, los {z.Los}, oben {z.Oben}, umgekehrt {z.Umkehr}, verschoben {z.Verschoben}, weitergezogen {z.Weiter}"); for (int c = 0; c < 3; c++) if (z.Leute[c] > 0) aus.WriteLine($"   {Klasse[c]} ({z.Leute[c]} Jahre): Touren im Jahr {F((double)z.Touren[c] / z.Leute[c])}, nicht in die Alpen {F((double)z.Weit[c] / z.Leute[c])}, über 6.000 m {((double)z.Hoch[c] / z.Leute[c]).ToString("0.00", CultureInfo.InvariantCulture)}");
+            aus.WriteLine($"   wohin: {L(z.Gegend)}"); aus.WriteLine($"   Berge: {L(z.Berg.ToDictionary(x => k.Regeln.Berge[x.Key].Name + "/" + x.Key[^4..], x => x.Value), 12)}, {z.Berg.Count} verschiedene"); aus.WriteLine($"   ab 6.000 m: {z.Hoch6.Values.Sum()} Fahrten ({L(z.Hoch6, 14)})"); aus.WriteLine($"   warum: {L(z.Leiter)}"); aus.WriteLine($"   geplatzt: {z.Platzt.Values.Sum()} ({L(z.Platzt)})"); aus.WriteLine($"   einzelne fielen aus: {L(z.Raus)}"); aus.WriteLine($"   Nein gesagt: {L(z.Nein)}");
+        }
+        aus.WriteLine($"Von {kletterer.Count} Kletterern waren {je6000.Count} je an einem Berg über 6.000 m, {oben6000.Count} oben. Träume neu {traum}, geändert {aufgegeben}, erfüllt {erfuellt}"); aus.WriteLine("Laufende Träume: " + string.Join(", ", k.Bestand.Lebende.Select(p => k.Planung.Lebenstraum(p.Nummer)).Where(v => v is not null).GroupBy(v => v!.Nr).OrderByDescending(g => g.Count()).Take(12).Select(g => k.Kern.Texte.HoleIn(false, "karriere_planung.ziel_" + g.Key) + " " + g.Count()))); return 0;
+    }
+    /// <summary>Sucht den ersten Tag, an dem eine geladene Welt anders weitergeht, und zeigt, wo.</summary>
+    public static int Gleich(int leute, DateOnly ab, DateOnly bis, TextWriter aus)
+    {
+        var a = Weltprobe.Neu(leute); Weltprobe.Laufe(a, ab); var b = Weltprobe.NachDemLaden(a); while (a.Heute < bis)
+        {
+            Weltprobe.Laufe(a, a.Heute.AddDays(1)); Weltprobe.Laufe(b, b.Heute.AddDays(1)); var (x, y) = (Weltprobe.Stand(a), Weltprobe.Stand(b)); if (x == y) continue; aus.WriteLine("anders am " + a.Heute); Zeige("", a.Speichern(), b.Speichern(), aus, 0); return 1;
+        }
+        aus.WriteLine("gleich bis " + bis); return 0;
+    }
+    private static int Zeige(string wo, System.Text.Json.Nodes.JsonNode? a, System.Text.Json.Nodes.JsonNode? b, TextWriter aus, int mal)
+    {
+        string x = a?.ToJsonString() ?? "null", y = b?.ToJsonString() ?? "null"; if (x == y || mal > 25) return mal; if (x.Length + y.Length < 400) { aus.WriteLine($"{wo}: {x} | {y}"); return mal + 1; }
+        if (a is System.Text.Json.Nodes.JsonObject o && b is System.Text.Json.Nodes.JsonObject p) { foreach (var k in o.Select(e => e.Key).Union(p.Select(e => e.Key)).ToArray()) mal = Zeige(wo + "." + k, o[k], p[k], aus, mal); return mal; }
+        if (a is System.Text.Json.Nodes.JsonArray l && b is System.Text.Json.Nodes.JsonArray m) { if (l.Count != m.Count) aus.WriteLine($"{wo}: {l.Count} | {m.Count}"); for (int i = 0; i < Math.Min(l.Count, m.Count); i++) mal = Zeige(wo + "[" + i + "]", l[i], m[i], aus, mal); return mal; } aus.WriteLine($"{wo}: {x[..Math.Min(300, x.Length)]} | {y[..Math.Min(300, y.Length)]}"); return mal + 1;
+    }
+    private static string Gegend(Karrierewelt k, string ziel) { var b = k.Regeln.Berge[ziel]; return ziel.StartsWith("OBJ_ALPS", StringComparison.Ordinal) ? "Alpen" : ziel.Split('_') is { Length: > 1 } t ? t[1] : b.Laender[0]; }
+
+    public static int Blaetter(TextWriter aus)
+    {
+        var k = Weltprobe.Neu(200); var uhr = System.Diagnostics.Stopwatch.StartNew(); int n = 0, r = 0, lin = 0, wand = 0; var je = new List<(double, string)>();
+        foreach (var b in k.Regeln.Berge.Alle.Where(b => k.Fern.HatBlatt(b.Id))) { double t = uhr.Elapsed.TotalMilliseconds; var l = k.Fern.Routen(b.Id); n++; r += l.Count(x => x.Bekannt); lin += l.Count(x => !x.Bekannt); wand += l.Count(x => x.InDerWand); je.Add((uhr.Elapsed.TotalMilliseconds - t, b.Name)); }
+        aus.WriteLine($"{n} Ziele mit Blatt, {r} bekannt, {lin} offen, {wand} in der Wand, {uhr.Elapsed.TotalMilliseconds:0} ms"); foreach (var x in je.OrderByDescending(x => x.Item1).Take(5)) aus.WriteLine($"{x.Item1:0} ms {x.Item2}");
+        uhr.Restart(); foreach (var b in k.Regeln.Berge.Alle.Where(b => k.Fern.HatBlatt(b.Id))) _ = k.Fern.Routen(b.Id); aus.WriteLine($"noch einmal {uhr.Elapsed.TotalMilliseconds:0} ms");
+        foreach (var z in new[] { "OBJ_ALPS_BERNESE_ALPS_EIGER", "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST" }) foreach (var x in k.Fern.Routen(z).Take(60)) aus.WriteLine(x.ToString());
+        return 0;
+    }
+}

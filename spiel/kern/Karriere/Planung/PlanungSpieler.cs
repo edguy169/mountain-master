@@ -1,0 +1,104 @@
+using MountainMaster.Kern.Entscheiden;
+
+namespace MountainMaster.Kern.Karriere.Planung;
+
+// Was der Spieler davon merkt: seine Figur schlägt vor und sagt ihre Meinung, entscheiden tut er. Alles kommt als normale Frage auf die Seite Home (P216, P217, P226, P280, P298)
+public sealed partial class Planungsthema
+{
+    private void VerbindeSpieler()
+    {
+        Faellig("planung/spieler", _ => { if (_kopf.GetValueOrDefault(K.Spieler) is not null && K.SpielerLebt) { FrageNachTraum(K.Spieler); SchlagVor(K.Spieler); } }); Faellig("planung/vorschlag", _ => SchlagVor(K.Spieler));
+        K.Fragen.BeiAntwort("planung/traum", (f, wahl) => { var nr = f.Angabe.Split('\n'); if (wahl < nr.Length) { var x = nr[wahl].Split(':', 2); SetzeTraum(K.Spieler, new Vorsatz(int.Parse(x[0], System.Globalization.CultureInfo.InvariantCulture), x[1])); } });
+        K.Fragen.BeiAntwort("planung/noch", (_, wahl) => { if (wahl == 1 && _kopf.TryGetValue(K.Spieler, out var k)) { GibtAuf(K.Spieler, k); FrageNachTraum(K.Spieler); } });
+        K.Fragen.BeiAntwort("planung/schneller", (f, wahl) => { if (!_kopf.TryGetValue(K.Spieler, out var k) || k.Traum is not { } t) return; if (wahl == 2) { NimmTraum(K.Spieler, k, null); Melde(new TraumGeaendert(K.Spieler, t.Vorsatz, null)); FrageNachTraum(K.Spieler); } else { Streiche(_alsErster, t.Berg, K.Spieler); t.EigeneArt = wahl == 1 ? 1 : 3; } });
+        K.Fragen.BeiAntwort("planung/tour", (f, wahl) => { var l = f.Angabe.Split('\n'); if (wahl < l.Length && _kopf.ContainsKey(K.Spieler)) Plane(K.Spieler, Lies(l[wahl])); else Merke(K.Heute.AddDays(60), "planung/vorschlag", K.Spieler); });
+        K.Fragen.BeiAntwort("planung/weiter", (f, wahl) => { if (wahl != 0 || K.Fahrten.Finde((int)f.Zahl) is not { Stand: Fahrtstand.Rueckreise } alt) return; var v = Lies(f.Angabe); if (BesteWahl(K.Spieler, v.Ziel, v.Route) is { } x) Weiter(alt, x, v.Ab, v.Tage); });
+        K.Fragen.BeiAntwort("planung/zweiter", (f, wahl) => { if (!_kopf.TryGetValue(f.Von, out var k) || k.Plaene.FirstOrDefault(p => p.Nr == f.Zahl) is not { Fahrt: 0 } p) return; if (wahl != 0 || !K.SpielerLebt || Datum(p.Ab) <= K.Heute || K.Fahrten.Plane(new Fahrtplan(Kennung, Art(R.Berg(p.Ziel)), p.Ziel, p.Route, f.Von, new[] { f.Von, K.Spieler }, Datum(p.Ab), p.Tage)).Fahrt is not { } neu) { k.Plaene.Remove(p); Melde(new Abgesagt(K.Spieler, f.Von, p.Ziel, Neingrund.AnderePlaene)); return; } p.Fahrt = neu.Nr; Notiere(neu, p.Nr, p.Art); Melde(new Zugesagt(K.Spieler, f.Von, p.Ziel)); });
+        // Ein fester Partner im Wochenplan (P85): Er kommt jede Woche mit in den Klettergarten, solange er kann und mag
+        K.Kalender.Biete("seilpartner", t => { if (!int.TryParse(t.Angabe, out int x) || !K.Bestand.Lebt(x) || !K.Leute.KannKlettern(x) || K.Fahrten.Laufende(x) is not null || K.Beziehungen.Sympathie(x, t.Wer) < 40) return; K.Leute.Klettergarten(t.Wer, Faehigkeit.Fels, t.Anteil); K.Beziehungen.LerntKennen(t.Wer, x, Kennenlernort.Klettergarten); });
+    }
+
+    private string T(TextRef t) => K.Kern.Texte.Hole(t);
+    private TextRef Zielname(Vorsatz v) => v.Berg.Length > 0 && R.Ziel(v.Nr).Suche.Berge.Length != 1 ? TextRef.Von("karriere_planung.ziel_mit_berg", ("ziel", T(Planungstexte.Ziel(v.Nr))), ("berg", K.Regeln.Berge[v.Berg].Name)) : Planungstexte.Ziel(v.Nr);
+    private string Routenname(string ziel, string route) => Route(ziel, route) is { Route.Name.Length: > 0 } r ? K.Regeln.Berge[ziel].Name + ", " + r.Route.Name : K.Regeln.Berge[ziel].Name;
+
+    // ---- Der Traum --------------------------------------------------------------------------------------------------------------------------------
+
+    private void FrageNachTraum(int wer)
+    {
+        var l = Traumvorschlaege(wer); if (l.Count == 0 || !K.SpielerLebt) return; K.Fragen.Stelle("planung/traum", TextRef.Von("karriere_planung.frage_traum"), l.Select(Zielname).Append(TextRef.Von("karriere_planung.ohne_traum")).ToArray(), 0, l.Count, K.Heute.AddDays(30), 0, 0, string.Join('\n', l.Select(v => v.Nr.ToString(System.Globalization.CultureInfo.InvariantCulture) + ":" + v.Berg)));
+    }
+
+    public void SetzeTraum(int wer, Vorsatz? traum)
+    {
+        if (!_kopf.TryGetValue(wer, out var k) || !K.Bestand.Lebt(wer) || traum is not null && !R.GibtZiel(traum.Nr)) return; var alt = k.Traum; var neu = traum is null ? null : Fasse(wer, k, R.Ziel(traum.Nr), traum.Berg.Length > 0 ? traum.Berg : FesterBerg(wer, R.Ziel(traum.Nr), 0));
+        // Wechseln heißt aufgeben, außer der neue Traum ist größer (P216)
+        if (alt is not null && (neu is null || neu.Schritte <= SchritteZu(wer, k, alt))) Enttaeuscht(wer, R.VerfassungAufgeben); NimmTraum(wer, k, neu); Melde(new TraumGeaendert(wer, alt?.Vorsatz, neu?.Vorsatz));
+    }
+
+    private void FrageObNoch(int wer, Vorsatzstand t)
+    {
+        if (K.Fragen.Offen.Any(f => f.Art == "planung/noch")) return; bool weiter = K.Leute.Verfassung(wer) >= 40; K.Fragen.Stelle("planung/noch", TextRef.Von("karriere_planung.frage_noch", ("ziel", T(Zielname(t.Vorsatz)))), new[] { TextRef.Von("karriere_planung.noch_ja"), TextRef.Von("karriere_planung.noch_nein") }, weiter ? 0 : 1, 0, K.Heute.AddDays(14));
+    }
+    private void FrageSchneller(int wer, Vorsatzstand t, Traumweg weg) => K.Fragen.Stelle("planung/schneller", TextRef.Von("karriere_planung.frage_schneller", ("berg", K.Regeln.Berge[t.Berg].Name)), new[] { TextRef.Von("karriere_planung.schneller_trotzdem"), TextRef.Von("karriere_planung.schneller_eigen"), TextRef.Von("karriere_planung.schneller_lassen") }, weg is Traumweg.BleibtEigeneArt or Traumweg.GrossesProjektEigeneArt ? 1 : weg == Traumweg.LaesstEs ? 2 : 0, 0, K.Heute.AddDays(14));
+
+    // ---- Was er als Nächstes tun könnte ----------------------------------------------------------------------------------------------------------------
+
+    // In Kennungen von Bergen kommen auch Leerzeichen und Striche vor, deshalb trennen Tabulator und Zeilenende
+    private static string Schreibe(Tourvorschlag t) => string.Join('\t', (int)t.Art, t.Ziel, t.Route, Tag(t.Ab), t.Tage, t.Kosten, string.Join(',', t.Mit));
+    private static Tourvorschlag Lies(string s) { var a = s.Split('\t'); int I(int i) => int.Parse(a[i], System.Globalization.CultureInfo.InvariantCulture); return new((Vorhabenart)I(0), a[1], a[2], Datum(I(3)), I(4), I(5), a[6].Length == 0 ? Array.Empty<int>() : a[6].Split(',').Select(x => int.Parse(x, System.Globalization.CultureInfo.InvariantCulture)).ToArray()); }
+
+    /// <summary>Der Reihe nach wie bei allen anderen (P217): zuerst der Traum, dann ein großes Projekt, dann eine Tour im nächsten halben Jahr. Mit Leuten, die Ja sagen würden. Rechnet nur, plant nichts.</summary>
+    public IReadOnlyList<Tourvorschlag> Vorschlaege(int wer, int hoechstens = 3)
+    {
+        if (!_kopf.TryGetValue(wer, out var k) || !K.Leute.KannKlettern(wer) || K.Bestand.Alter(wer) < 15) return Array.Empty<Tourvorschlag>(); var w = Wesen(wer); var kraft = Kraefte(wer); var aus = new List<Tourvorschlag>();
+        void Dazu(IEnumerable<Routenwahl> l, Vorhabenart art, int hoch, int bis) { int mal = 0; foreach (var x in l) { if (hoch <= 0 || ++mal > 6 || aus.Count >= hoechstens) return; if (aus.Any(a => a.Ziel == x.Berg.Id)) continue; int tage = Bergtage(x.Berg.Id, x.Route); var g = art == Vorhabenart.Traum ? Zielgewicht.Traum : art == Vorhabenart.Projekt ? Zielgewicht.Gross : Zielgewicht.Normal; if (Termin(wer, k, x, g, Soll(x.Berg), tage, x.Berg.Expedition ? 185 : 30, bis, out _) is not { } t) continue; var reise = K.Zeit.Reise(wer, x.Berg.Id, t.Ab); var mit = WerKaemeMit(wer, x.Berg.Id, x.Route, t.Ab, t.Ab.AddDays(tage + reise.TageHin + reise.TageZurueck)).Where(m => m.Ja && GutGenug(m.Wer, x.Berg, x.Blick)).Take(Soll(x.Berg) - 1).Select(m => m.Wer).ToArray(); if (mit.Length == 0 && !R.Hat(w, "mag allein")) continue; aus.Add(new(art, x.Berg.Id, x.Route, t.Ab, tage, t.Braucht, mit)); hoch--; } }
+        if (k.Traum is { } t && R.Ziel(t.Nr) is { Suche.AmBerg: true } z && TrautSichDran(wer, k, t, z, w)) Dazu(Traumrouten(wer, k, t, z, w), Vorhabenart.Traum, 1, R.VorausJahre * 365); Dazu(Projekte(wer, k, w), Vorhabenart.Projekt, 1, R.VorausJahre * 365); Dazu(Tourziele(wer, k, w, kraft).Take(12).ToArray(), Vorhabenart.Tour, hoechstens, R.NeuNachdenken); return aus;
+    }
+
+    private void SchlagVor(int wer)
+    {
+        if (!SelbstDran(wer) || !K.SpielerLebt || K.Fragen.Offen.Any(f => f.Art == "planung/tour")) return; var l = Vorschlaege(wer); if (l.Count == 0) { Merke(K.Heute.AddDays(30), "planung/vorschlag", wer); return; } var t = l.Select(v => TextRef.Von(v.Mit.Count > 0 ? "karriere_planung.vorschlag_mit" : "karriere_planung.vorschlag", ("tour", Routenname(v.Ziel, v.Route)), ("monat", T(Planungstexte.Monat(v.Ab.Month))), ("tage", v.Tage), ("kosten", v.Kosten), ("wer", string.Join(", ", v.Mit.Take(3).Select(m => K.Bestand[m].Name)))));
+        K.Fragen.Stelle("planung/tour", TextRef.Von(l[0].Art switch { Vorhabenart.Traum => "karriere_planung.frage_tour_traum", Vorhabenart.Projekt => "karriere_planung.frage_tour_gross", _ => "karriere_planung.frage_tour" }), t.Append(TextRef.Von("karriere_planung.selbst_planen")).ToArray(), 0, l.Count, K.Heute.AddDays(14), 0, 0, string.Join('\n', l.Select(Schreibe)));
+    }
+
+    private Routenwahl? BesteWahl(int wer, string ziel, string route) { if (_kopf.GetValueOrDefault(wer) is not { } k || R.Finde(ziel) is not { } b || Route(ziel, route) is not { } r) return null; var kraft = Kraefte(wer); var (n, g) = WieGross(k, Wer(wer), b, r, false, false); return new Routenwahl(b, r, Luft(kraft, b, r.Route), 0, 1, 0, n, g, false, false); }
+
+    public Fahrt? Plane(int wer, Tourvorschlag t)
+    {
+        if (!_kopf.TryGetValue(wer, out var k) || !K.Bestand.Lebt(wer) || t.Ab < K.Heute || R.Finde(t.Ziel) is not { } b) return null; var r = K.Zeit.Reise(wer, t.Ziel, t.Ab); var bis = t.Ab.AddDays(r.TageHin + t.Tage + r.TageZurueck);
+        // Beim Fragen hört man die Antwort. Wer Nein sagt, fährt nicht mit
+        var team = new List<int> { wer }; foreach (int x in t.Mit.Distinct()) { if (x == wer || !K.Bestand.Lebt(x)) continue; var m = WasSagtEr(x, wer, t.Ziel, t.Route, t.Ab, bis, Art(b), t.Mit.Count + 1, true); if (m.Ja) team.Add(x); Melde(m.Ja ? new Zugesagt(x, wer, t.Ziel) : new Abgesagt(x, wer, t.Ziel, m.Nein)); }
+        var e = K.Fahrten.Plane(new Fahrtplan(Kennung, Art(b), t.Ziel, t.Route, wer, team, t.Ab, Math.Max(1, t.Tage))); if (e.Fahrt is not { } f) return null; Notiere(f, 0, t.Art); Beitraege(f); return f;
+    }
+
+    public Tourauskunft? Auskunft(int wer, string ziel, string route, DateOnly ab, int leute = 2)
+    {
+        if (!_kopf.TryGetValue(wer, out var k) || !K.Bestand.Lebt(wer) || R.Finde(ziel) is not { } b) return null; var w = Wesen(wer); var kraft = Kraefte(wer); if (route.Length == 0) route = Routen(wer, ziel).FirstOrDefault() ?? LeichtesteRoute(ziel)?.Route.Id ?? ""; var r = Route(ziel, route); bool winter = Winter(b, ab.AddDays(5)); double luft = r is null ? 0 : Luft(kraft, b, r.Route), offen = r is null ? 0 : Unbekannt(wer, w, b, r.Route); var (n, g) = WieGross(k, Wer(wer), b, r, winter, leute == 1); var gewicht = Gewicht(wer, ziel, route);
+        var sicher = K.Zeit.Sicherheit(ziel, ab); double gefahr = R.Gefahr(luft, b.Hoehe, kraft.Hoehe, r is { Route.Bekannt: false }, r?.Route.Gefahr ?? 0, winter, leute == 1, sicher == Unsicherheit.Krieg), grenze = Grenze(wer, w, gewicht, r is { Route.Bekannt: false }); int tage = b.Abenteuer ? 40 : Bergtage(ziel, route); var reise = K.Zeit.Reise(wer, ziel, ab); var bis = ab.AddDays(reise.TageHin + tage + reise.TageZurueck); var art = Art(b); var m = Geld(wer, ziel, art, leute, ab, tage, gewicht == Zielgewicht.Traum); var fehlt = Fehlt.Nichts;
+        if (luft < 0) fehlt |= Fehlt.Koennen; if (!m.Ja) fehlt |= Fehlt.Geld; if (!K.Fahrten.Frei(wer, ab, bis) || !DarfFehlen(wer, ab, bis.AddDays(-1), gewicht)) fehlt |= Fehlt.Zeit; if (b.Expedition && leute < 3 || leute < 1) fehlt |= Fehlt.Leute; if (!Darf(wer, b, ab) || K.Expeditionen.Genehmigung(ziel, ab, leute) is { Stand: Genehmigungsstand.Noetig } ge && ab.AddMonths(-ge.VorlaufMonate) < K.Heute) fehlt |= Fehlt.Genehmigung; double fuehrung = K.Leute.Koennen(wer, Faehigkeit.Fuehrung), noetig = R.NoetigeFuehrung(b.Expedition, false, w); if (fuehrung < noetig) fehlt |= Fehlt.Fuehrung;
+        if (offen > R.Grau(w)) fehlt |= Fehlt.Wissen; if (!K.Leute.KannKlettern(wer) && K.Leute.KrankBis(wer) >= ab) fehlt |= Fehlt.Gesundheit; if (sicher >= Unsicherheit.Unsicher) fehlt |= Fehlt.Sicherheit; if (!b.Abenteuer && !K.Zeit.GuteMonate(ziel).Contains(ab.AddDays(tage / 2).Month)) fehlt |= Fehlt.Jahreszeit; if (b.Hoehe >= 8000 && winter && WasDenktEr(wer, Kopfblock.AchttausenderImWinter, b.Hoehe) == Ansicht.GehtNicht) fehlt |= Fehlt.Glaube;
+        // Selbst planen oder mitgehen (P241): Mitgehen kostet nur, was er extra verursacht, und die Reise
+        double spart = Math.Max(0, K.Geld.Ueberschuss(wer)) * 12 * R.SparenMal; int traut = R.TrautSich(w), selbstkosten = K.Geld.Kosten(wer, ziel, art, leute, ab, tage).Selbstkosten + reise.Kosten + K.Geld.FehlendeAusruestung(wer, ziel, art); double da = Math.Max(0, K.Geld.Konto(wer) - Zurueckgelegt(wer)); double selbst = R.Jahre(m.Braucht, da, spart, n, traut), mit = R.Jahre(selbstkosten, da, spart, n, traut);
+        return new Tourauskunft(ziel, route, n, g, luft, offen, gefahr, grenze, tage, m.Braucht, m.Da, fehlt, b.Expedition ? R.Weg(fuehrung < noetig ? null : selbst, mit, w, k.Merkliste.Any(x => x.Route == route), fuehrung < noetig + 1) : Zielweg.Selbst, fuehrung < noetig ? 99 : selbst, mit);
+    }
+
+    // ---- Unterwegs und Einladungen ----------------------------------------------------------------------------------------------------------------------
+
+    private void FrageWeiter(Fahrt f, Routenwahl x, DateOnly ab, int tage, int kosten) => K.Fragen.Stelle("planung/weiter", TextRef.Von("karriere_planung.frage_weiter", ("tour", Routenname(x.Berg.Id, x.Route)), ("tage", tage), ("kosten", kosten)), new[] { TextRef.Von("karriere_planung.weiter_ja"), TextRef.Von("karriere_planung.weiter_nein") }, 0, 1, Datum(Math.Max(HeuteNr, Math.Min(Tag(ab) - 1, HeuteNr + 3))), 0, f.Nr, Schreibe(new Tourvorschlag(Vorhabenart.Tour, x.Berg.Id, x.Route, ab, tage, kosten, Array.Empty<int>())));
+    private void MeldeKonkurrenz(Fahrt eigene, Fahrt andere) => K.Halte(Anhaltegrund.Einladung, andere.Leiter, TextRef.Von("karriere_planung.konkurrenz", ("wer", K.Bestand[andere.Leiter].Name), ("berg", K.Regeln.Berge[eigene.Ziel].Name)));
+    private void MeldeSchnellere(Fahrt eigene, Fahrt erste) => K.Halte(Anhaltegrund.Einladung, erste.Leiter, TextRef.Von("karriere_planung.schon_oben", ("wer", K.Bestand[erste.Leiter].Name), ("berg", K.Regeln.Berge[eigene.Ziel].Name)));
+
+    private void FrageSpieler(int wer, int fragt, string ziel, string route, DateOnly von, DateOnly bis, Fahrtart art, int leute, string antwort, long zahl, Mitkommer m)
+    {
+        var f = K.Fahrten.Finde((int)zahl); int frist = Math.Clamp(Tag(von) - HeuteNr - 1, 0, 14), kosten = Braucht(wer, ziel, art, leute, von, Math.Max(1, Tag(bis) - Tag(von) - 2 * K.Zeit.Reise(wer, ziel, von).TageHin)); string mit = f is null ? "" : string.Join(", ", f.Leute.Where(x => x != fragt).Take(4).Select(x => K.Bestand[x].Name));
+        var text = TextRef.Von(mit.Length > 0 ? "karriere_planung.frage_mitkommen_team" : "karriere_planung.frage_mitkommen", ("wer", K.Bestand[fragt].Name), ("ziel", Routenname(ziel, route)), ("monat", T(Planungstexte.Monat(von.Month))), ("tage", Tag(bis) - Tag(von)), ("kosten", kosten), ("mit", mit)); var nein = m.Ja ? TextRef.Von("karriere_planung.antwort_nein") : TextRef.Von("karriere_planung.antwort_nein_weil", ("grund", T(Planungstexte.Nein(m.Nein))));
+        K.Fragen.Stelle("planung/mitkommen", text, new[] { TextRef.Von("karriere_planung.antwort_ja"), nein }, m.Ja ? 0 : 1, 1, K.Heute.AddDays(frist), fragt, zahl, ziel + "|" + antwort, Anhaltegrund.Einladung);
+    }
+    /// <summary>Einem Bekannten fehlt nur noch ein zweiter Mann, und das wäre der Spieler.</summary>
+    private void FrageObZweiter(int wer, Planstand p, DateOnly ab, DateOnly bis)
+    {
+        var m = WasSagtEr(K.Spieler, wer, p.Ziel, p.Route, ab, bis, Fahrtart.Tour, 2, true); if (m.Nein is Neingrund.Verletzt or Neingrund.AnderePlaene or Neingrund.DarfNicht || Tag(ab) - HeuteNr < 2) { _kopf[wer].Plaene.Remove(p); return; }
+        var nein = m.Ja ? TextRef.Von("karriere_planung.antwort_nein") : TextRef.Von("karriere_planung.antwort_nein_weil", ("grund", T(Planungstexte.Nein(m.Nein)))); K.Fragen.Stelle("planung/zweiter", TextRef.Von("karriere_planung.frage_mitkommen", ("wer", K.Bestand[wer].Name), ("ziel", Routenname(p.Ziel, p.Route)), ("monat", T(Planungstexte.Monat(ab.Month))), ("tage", Tag(bis) - Tag(ab)), ("kosten", Braucht(K.Spieler, p.Ziel, Fahrtart.Tour, 2, ab, p.Tage)), ("mit", "")), new[] { TextRef.Von("karriere_planung.antwort_ja"), nein }, m.Ja ? 0 : 1, 1, Datum(Math.Min(HeuteNr + 14, Tag(ab) - 1)), wer, p.Nr, "", Anhaltegrund.Einladung);
+    }
+}

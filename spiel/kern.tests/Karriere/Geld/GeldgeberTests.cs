@@ -8,7 +8,7 @@ namespace MountainMaster.Tests.Karriere.Geld;
 /// <summary>WM5.4: Förderer, Firmen, Stiftungen, Vereine, Verlage und wem die Geschichte gehört. Die Zahlen sind die aus stiftung_probe, rechte_probe und angebote_probe.</summary>
 public static class GeldgeberTests
 {
-    private static Fahrt Fahrt(Geldprobe p, DateOnly ab, params int[] leute) => p.K.Fahrten.Plane(new Fahrtplan("geld", Fahrtart.Expedition, Everest, "", leute[0], leute, ab, 30)).Fahrt ?? throw new InvalidOperationException("Es fährt niemand");
+    private static Fahrt Fahrt(Geldprobe p, DateOnly ab, params int[] leute) => p.K.Fahrten.Plane(new Fahrtplan("geld", Fahrtart.Expedition, Everest, "ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL", leute[0], leute, ab, 30)).Fahrt ?? throw new InvalidOperationException("Es fährt niemand");
 
     [Pruefung]
     public static void Stiftungen_und_Geschichten_rechnen_wie_in_den_Vorlagen()
@@ -178,8 +178,10 @@ public static class GeldgeberTests
         int vb = p.G.Konto(b), va = p.G.Konto(a);
         p.G.GegenDieRechte(b, f.Nr, 500);
         Ist.Wahr(p.G.Konto(b) == vb - 500 && p.G.Konto(a) == va + 500, "das Geld geht an den Leiter");
-        p.Bis(1965, 6, 1);
-        Ist.Wahr(da is { Wer: var w, Einnahmen: > 0 } && w == a, "das Buch ist erschienen");
+        Ist.Wahr(p.G.Medienvertraege(a).Single() is { Was: Medium.Buch } v && v.Nr == nr && v.FahrtNr == f.Nr, "der Vertrag ist offen");
+        p.G.MedienFertig(nr, 12000);        // ob und wann er schreibt, sagt Thema 7
+        p.K.Weiter(1);
+        Ist.Wahr(p.G.Medienvertraege(a).Count == 0 && da is { Wer: var w, Einnahmen: > 0 } && w == a, "das Buch ist erschienen");
     }
 
     [Pruefung]
