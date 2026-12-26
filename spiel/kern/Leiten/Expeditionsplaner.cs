@@ -77,6 +77,8 @@ public sealed class Expeditionsplaner
             int gross = l.Count == 0 ? 0 : Lager.GrossesLager(l, berg.Plaetze); plaene.Add((z, l, gross, l.Count == 0 ? 1 : Tage(l, gross, 2).Mitte));
         }
         if (plaene.Count == 0) return null;
+        // Ein Plan, mit dem das letzte Lager nie steht, ist keiner, auch wenn er die wenigsten Lager hat (EICHEN-D, am Lhotse waren es 263 Tage)
+        if (plaene.Any(p => p.Tage < Aufbauplaner.Nie)) plaene.RemoveAll(p => p.Tage >= Aufbauplaner.Nie);
         var wahl = plaene[plaene.Count == 1 ? 0 : Lager.WaehlePlan(plaene.Select(p => (p.L.Count, p.Tage)).ToArray(), r)];
         double basis = berg.Plaetze[0].Hoehe; var hoehen = wahl.L.Select(x => berg.Plaetze[x.Platz].Hoehe).ToArray(); double vorsicht = Hoehenvorsicht(r);
         // Zuerst das Anpassen: Wer es nie so weit bringt, kommt für den Gipfel nicht in Frage

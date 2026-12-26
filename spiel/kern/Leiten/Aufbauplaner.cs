@@ -30,6 +30,8 @@ public sealed class Aufbauplaner
     public int ObenHintereinander { get; } public int ObenDazwischen { get; }
     public double GutUnten { get; } public double GutOben { get; }
 
+    /// <summary>So viele Tage heißt, es klappt nie.</summary>
+    public const int Nie = 200;
     public Aufbauplaner(JsonElement expedition)
     {
         var a = expedition.GetProperty("aufbauen"); double Z(string n) => a.GetProperty(n).GetDouble(); static double[] L(JsonElement x) => x.EnumerateArray().Select(y => y.GetDouble()).ToArray();
@@ -63,7 +65,7 @@ public sealed class Aufbauplaner
         double an = Math.Max(_abMindestens, Math.Min(h[0], _abHoechstens)), jeTag = 1 - Math.Pow(1 - _luecke, 1.0 / 7); int? voll = null; bool ruhte = false;
         var frei = new List<int>(); var offen = new List<int>(); var rest = new double[k]; var c = new double[k];
         static double Summe(double[] l, int ab) { double s = 0; for (int i = ab; i < l.Length; i++) s += l[i]; return s; }
-        while (tag < 200)
+        while (tag < Nie)
         {
             int s0 = k; for (int i = 0; i < k; i++) if (off[i] < br[i]) { s0 = i; break; }
             tag++; double u = r.Random(); bool tief = u < x.GutUnten, hoch = u < x.GutOben;
@@ -96,7 +98,7 @@ public sealed class Aufbauplaner
                 if (alles) { int fertig = tag; tag += team >= _grossAb ? 0 : _vorGipfel; tag += k - a + 1; while (r.Random() > x.GutOben * .7) tag++; return new(voll, fertig, tag); }
             }
         }
-        return new(voll, null, 200);
+        return new(voll, null, Nie);
     }
 
     /// <summary>So lange dauert es in der Mitte vieler Durchläufe, dazu die 10 und 90 von 100. Immer dieselben Würfel, damit zwei Pläne fair verglichen werden.</summary>
