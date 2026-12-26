@@ -198,7 +198,8 @@ public sealed partial class Bergtour
         }
     }
 
-    private void Angerufen(Berggruppe wer, Berggruppe g, Notlage n) { n.Gemeldet = g.Jetzt; (g.GesehenFeld, g.GesehenUm) = (g.Feld, g.Jetzt); Melde(wer, "berg.ruft_an", new[] { wer.Lebende.First(l => l.Koerper.EntscheidetMit).Nummer }); n.Entschieden = false; HoerenDavon(g, ReferenceEquals(wer, g) ? null : wer); }
+    /// <summary>Der Anruf gilt, auch wenn dem Boten danach selbst etwas passiert ist, bevor die Gruppe oben so weit war.</summary>
+    private void Angerufen(Berggruppe wer, Berggruppe g, Notlage n) { n.Gemeldet = g.Jetzt; (g.GesehenFeld, g.GesehenUm) = (g.Feld, g.Jetzt); Melde(wer, "berg.ruft_an", new[] { (wer.Lebende.FirstOrDefault(l => l.Koerper.EntscheidetMit) ?? wer.Lebende.FirstOrDefault() ?? wer.Leute[0]).Nummer }); n.Entschieden = false; HoerenDavon(g, ReferenceEquals(wer, g) ? null : wer); }
 
     /// <summary>Wer aus derselben Tour ein Funkgerät hat oder unten ist, erfährt, dass oben etwas passiert ist (P54, P178).</summary>
     private void HoerenDavon(Berggruppe g, Berggruppe? bote) { foreach (var x in Gruppen) if (!ReferenceEquals(x, g) && !ReferenceEquals(x, bote) && x.Lebende.Any() && (x.Funk && x.Stand == Gruppenstand.Unterwegs || x.Stand is Gruppenstand.Unten or Gruppenstand.AmZiel)) Melde(x, "berg.unfall_gehoert"); }

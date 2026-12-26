@@ -16,7 +16,7 @@ public sealed partial class Bergtour
         public required Berggruppe G; public required List<Mitglied> Leute; public required Lagenart Lage;
         public readonly List<Wahl> Wahlen = new(); public readonly List<Moeglichkeit[]> Je = new();       // je Wahl, je Person
         public required Person[] Personen; public required double[] Grenzen; public Dictionary<Technik, Stueckblick[]> Blicke = new(); public List<Mitglied[]> Seile = new();
-        public int?[]? Vorab; public Mitglied? Haengt; public int Klar = -1; public double[]? Braucht; public double BisZiel; public bool OhneBiwak, OhnePause;
+        public int?[]? Vorab; public Mitglied? Haengt; public int Klar = -1; public double[]? Braucht; public double BisZiel, ZielGleich; public bool OhneBiwak, OhnePause;
         public IReadOnlyList<IReadOnlyList<Moeglichkeit>> JePerson() { var r = new IReadOnlyList<Moeglichkeit>[Leute.Count]; for (int i = 0; i < r.Length; i++) r[i] = Je.Select(x => x[i]).ToArray(); return r; }
     }
 
@@ -110,7 +110,9 @@ public sealed partial class Bergtour
             var weg = wahl.Neu?.Weg ?? g.Weg; int ab = wahl.Neu?.Stelle ?? g.Stelle; var plan = anders ?? g.Plan;
             var en = kraft ?? energie; int bis = x[0].Bis; foreach (var s in x) bis = Math.Min(bis, s.Bis); double stunden = x.Max(s => s.Stunden), rest = plan.StundenAb[bis];
             var braucht = new double[n]; for (int i = 0; i < n; i++) { var (s, p) = Wo(i); braucht[i] = x[s].Energie[p] + plan.Energie(leute[i].Nummer, bis, weg.Stellen.Count); }
-            b.Braucht ??= braucht; if (b.BisZiel <= 0) b.BisZiel = stunden + rest; var noch = BisZumZiel(g, leute, en, braucht, stunden + rest, weg, ab, plan, vorher); double spaeter = noch.Dazu, ziel = vorher + stunden + rest + spaeter; bool biwak = was == Was.Biwak; double schritt = weg.Stellen[ab].Pendel is { Zurueck: false } ? Math.Min(stunden, plan.StundenAb[ab] - plan.StundenAb[ab + 1]) : stunden; var weit = bis >= weg.Stellen.Count;
+            b.Braucht ??= braucht; if (b.BisZiel <= 0) b.BisZiel = stunden + rest; var noch = BisZumZiel(g, leute, en, braucht, stunden + rest, weg, ab, plan, vorher); double spaeter = noch.Dazu, ziel = vorher + stunden + rest + spaeter;
+            // Wer erst wartet und dadurch nicht früher am Ziel ist, etwa weil sie ohnehin vor der Nacht nicht fertig werden, hat nur Zeit verloren
+            if (vorher <= 0) b.ZielGleich = b.ZielGleich > 0 ? Math.Min(b.ZielGleich, ziel) : ziel; else if (b.ZielGleich > 0 && ziel > b.ZielGleich - KeinGewinn) ziel = Math.Max(ziel, b.ZielGleich + vorher); bool biwak = was == Was.Biwak; double schritt = weg.Stellen[ab].Pendel is { Zurueck: false } ? Math.Min(stunden, plan.StundenAb[ab] - plan.StundenAb[ab + 1]) : stunden; var weit = bis >= weg.Stellen.Count;
             Dazu(wahl, i =>
             {
                 var (s, p) = Wo(i); var l = leute[i]; double kosten = x[s].Energie[p] + (weit && g.Abwaerts ? 0 : weit ? BisSicherOben(g, leute, l) : BisSicher(g, leute, l, weg, bis, anders));

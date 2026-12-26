@@ -32,7 +32,7 @@ public static class MehrereTeamsTests
         (int Warten, int Vor, int Zugleich) Lauf(int stufeVorn, int stufeHinten, Zielart will, double spaeter)
         {
             int warten = 0, vor = 0, zugleich = 0;
-            for (int i = 0; i < 4; i++)
+            for (int i = 0; i < 12; i++)
             {
                 k.Wuerfel.Seed($"engstelle|{i}"); k.BaueWelt(1966, 9 + i); var tag = GuterTag(k, Juli.AddDays(i)); var x = k.BeginneMitAnderen(tag, false); k.LegeTeamAn(Leute(k, 3, stufeVorn, Neutral), Mittellegi, tag, will: will, beginn: Um(tag, 3)); k.LegeTeamAn(Leute(k, 2, stufeHinten, Neutral), Mittellegi, tag, will: will, beginn: Um(tag, 3 + spaeter));
                 // Wer wann an welcher Kletterstelle war, aus den Uhren vor und nach jedem Schritt

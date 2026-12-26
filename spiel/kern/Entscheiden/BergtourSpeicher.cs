@@ -33,7 +33,7 @@ public sealed partial class Bergtour
     {
         var teile = markt ?? _welt!.Ausruestung;
         int nr = o["nr"]!.GetValue<int>(); var a = new Ausstattung(); foreach (var x in o["ausruestung"]!.AsArray()) a[x![0]!.GetValue<string>()] = new Geraet(teile.Modell(x[1]!.GetValue<string>()), (Geraetezustand)x[2]!.GetValue<int>()) { Gekauft = x[3]?.GetValue<int>(), BenutztAm = x[4]!.GetValue<int>(), Halb = x.AsArray().Count > 5 && x[5]!.GetValue<int>() != 0 }; if (o["verloren"] is JsonArray ve) foreach (var x in ve) a.MerkeVerloren(x!.GetValue<string>());
-        var g = geher(nr, a); g.LastKg = o["last"]!.GetValue<double>(); g.KenntWeg = o["kennt_weg"] is not null; g.Eingeuebt = o["eingeuebt"]?.GetValue<double>() ?? 0; if (o["geuebt"] is JsonObject ue) foreach (var (route, x) in ue) g.Geuebt[route] = new Einuebung(x![0]!.GetValue<double>(), x[1]!.GetValue<bool>(), x[2]!.GetValue<bool>()); g.Zuletzt = o["seil"] is { } s ? (Seilart)s.GetValue<int>() : null;
+        var g = geher(nr, a); g.LastKg = o["last"]!.GetValue<double>(); g.KenntWeg = o["kennt_weg"] is not null; g.Eingeuebt = o["eingeuebt"]?.GetValue<double>() ?? 0; g.Geuebt.Clear(); if (o["geuebt"] is JsonObject ue) foreach (var (route, x) in ue) g.Geuebt[route] = new Einuebung(x![0]!.GetValue<double>(), x[1]!.GetValue<bool>(), x[2]!.GetValue<bool>()); g.Zuletzt = o["seil"] is { } s ? (Seilart)s.GetValue<int>() : null;
         var m = new Mitglied(g, Wesenszuege.Von(g.Wer, alle))
         {
             Blick = Welt.Blick.Von(g.Wer, alle), Karte = o["weiss_alles"] is null ? _welt?.Karte(nr) : null, Gemuet = o["gemuet"] is JsonObject ge ? Entscheiden.Gemuet.Laden(ge) : new Gemuet(), Ziel = (Zielgewicht)o["ziel"]!.GetValue<int>(), Rationen = o["essen"]!.GetValue<double>(),

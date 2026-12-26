@@ -10,7 +10,7 @@ internal readonly record struct Rastbedarf(double Dazu, int Naechte);
 public sealed partial class Bergtour
 {
     // ANNAHMEN: So viel Kraft wollen sie am Ende einer Stelle noch haben. So lange rasten sie am Stück, danach schlafen sie gleich. Mehr Nächte rechnet keiner aus
-    private const double KraftBleibt = 10; private const int RastBis = 3, NaechteZaehltBis = 30;
+    private const double KraftBleibt = 10; private const double KeinGewinn = .1; private const int RastBis = 3, NaechteZaehltBis = 30;
 
     /// <summary>
     /// Geht den Rest des Wegs in Gedanken durch, Stelle für Stelle. Reicht die Kraft für die nächste nicht, rasten sie erst. Wird es dunkel, schlafen sie dort, wo sie dann sind, nach denselben Regeln wie in <see cref="SchlaeftImFels"/>.

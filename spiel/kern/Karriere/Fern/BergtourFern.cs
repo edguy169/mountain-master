@@ -32,8 +32,8 @@ public sealed partial class Bergtour
         if (bleiben && BisZumZiel(b.G, b.Leute, energie, b.Braucht!, b.BisZiel, b.G.Weg, b.G.Stelle, b.G.Plan).Dazu is > 0 and var ohne)
         {
             var g = b.G; var kraft = new double[n]; var braucht = Array.ConvertAll(b.Braucht!, x => x * Ausgeruht); double Danach(double nach, Func<int, double> dazu) { for (int i = 0; i < n; i++) kraft[i] = Math.Min(b.Leute[i].Koerper.Obergrenze, energie[i] + dazu(i)); return BisZumZiel(g, b.Leute, kraft, braucht, b.BisZiel, g.Weg, g.Stelle, g.Plan, nach).Dazu; }
-            var hell = V.Hell(g.Jetzt.Hour >= 12 ? g.Jetzt.AddDays(1) : g.Jetzt).Von; if (hell <= g.Jetzt) hell = V.Hell(g.Jetzt.AddDays(1)).Von; double h = Math.Max(1, (hell - g.Jetzt).TotalHours); if (h + Danach(h, i => NachtBringt(g, b.Leute, i) * Math.Min(1, h / 8)) > ohne) b.OhneBiwak = true;
-            var u = Um(g.Feld, g.Jetzt); if (1 + Danach(1, i => _k.PauseBringt(b.Leute[i].Koerper, 1, u, b.Leute[i].Koerper.Flasche)) > ohne) b.OhnePause = true; if (!b.OhneBiwak || !b.OhnePause) return false;
+            var hell = V.Hell(g.Jetzt.Hour >= 12 ? g.Jetzt.AddDays(1) : g.Jetzt).Von; if (hell <= g.Jetzt) hell = V.Hell(g.Jetzt.AddDays(1)).Von; double h = Math.Max(1, (hell - g.Jetzt).TotalHours); if (h + Danach(h, i => NachtBringt(g, b.Leute, i) * Math.Min(1, h / 8)) > ohne - KeinGewinn) b.OhneBiwak = true;
+            var u = Um(g.Feld, g.Jetzt); if (1 + Danach(1, i => _k.PauseBringt(b.Leute[i].Koerper, 1, u, b.Leute[i].Koerper.Flasche)) > ohne - KeinGewinn) b.OhnePause = true; if (!b.OhneBiwak || !b.OhnePause) return false;
         }
         b.Klar = wahl; return true;
     }

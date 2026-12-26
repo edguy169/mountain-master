@@ -246,7 +246,7 @@ public static class SzenenTests
     public static void Gleich_schwere_Stellen_fragen_nur_einmal()
     {
         int gefragt = 0, stellen = 0, roh = 0;
-        for (int i = 0; i < 4; i++)
+        for (int i = 0; i < 12; i++)
         {
             using var k = Szenentouren.Kern(Szenentouren.Alle[0], 300 + i, Spielweise.Selbst); var f = k.Szenen!; (int Wert, bool Ab, double Gefahr, Was Was)? z = null; var g = k.Bergtour!.Gruppen[0]; stellen += g.Auf.Stellen.Count(s => s.Klettern);
             while (f.Weiter() is { } s)
@@ -257,8 +257,8 @@ public static class SzenenTests
             }
         }
         // Zum Vergleich: So oft würde die Tour ohne die Regeln für Szenen fragen
-        for (int i = 0; i < 4; i++) { using var k = Szenentouren.Kern(Szenentouren.Alle[0], 300 + i, Spielweise.Selbst, szenen: false); var t = k.Bergtour!; while (!t.Fertig) if (t.Frage is { } q) { roh++; t.Antworte(q.Rat.Nr); } else t.Schritt(); }
-        Console.WriteLine($"       The Nose: {stellen / 4} Kletterstellen, {gefragt / 4.0:0.0} Fragen je Tour, ohne die Regeln wären es {roh / 4.0:0.0}"); Ist.Wahr(gefragt < roh * .75, "deutlich weniger Fragen");
+        for (int i = 0; i < 12; i++) { using var k = Szenentouren.Kern(Szenentouren.Alle[0], 300 + i, Spielweise.Selbst, szenen: false); var t = k.Bergtour!; while (!t.Fertig) if (t.Frage is { } q) { roh++; t.Antworte(q.Rat.Nr); } else t.Schritt(); }
+        Console.WriteLine($"       The Nose: {stellen / 12} Kletterstellen, {gefragt / 12.0:0.0} Fragen je Tour, ohne die Regeln wären es {roh / 12.0:0.0}"); Ist.Wahr(gefragt < roh * .75, "deutlich weniger Fragen");
     }
 
     [Pruefung("test")]
