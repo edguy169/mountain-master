@@ -103,4 +103,10 @@ EICHEN-C ist geprüft. Alle fünf Fragen gelten wie vorgeschlagen. Regeln und Gr
 5. **Elbrus.** Gipfelhang Eis 2 statt 3. Dann neu messen.
 6. **Eiger-Nordwand, Können 7 und 8.** 59 und 86 % statt 40 und 70, Westflanke 0,43 statt höchstens 0,3 Tote.
 7. **Ganze Teams,** die in der Welt ohne Spieler umkommen (Vinson, Kyzyl Asker, Mount Hunter, Nuptse): je eines verfolgen und die Ursache nennen.
-8. Danach alle Berge neu, dann die Welt 1963 bis 1973 und die Gegenprobe.
+8. **Nächte bis oben stimmen nicht (vom Auftraggeber gefunden, 26.12.2026, The Nose, Pendel).** Am Pendel auf 1.460 m stand „33 Stunden, 10 Nächte bis oben“, bei Essen für 6 Tage.
+   - `BergtourEntscheiden.Naechte` teilt nur die fehlende Kraft durch das, was eine Nacht dem Schwächsten bringt. Beispiel `bergspur --nur nose` Nr 0: Auf 1.547 m schätzt er 87,7 Stunden, davon rund 7 Nächte. Zwei Nächte später sind sie schon auf 2.067 m.
+   - Ziel: Die geschätzten Nächte liegen im Mittel höchstens eine Nacht neben dem, was das Team dann wirklich braucht, gemessen an The Nose, Eiger-Nordwand und Mittellegigrat.
+   - Die Schätzung geht auch in die Entscheidungen ein. Danach The Nose, Eiger und die Alpen neu messen.
+   - Reicht das Essen nicht für die geschätzte Zeit, warnt die eigene Figur an der Möglichkeit.
+9. **Zeit an den Möglichkeiten.** Laut Konzept steht an jeder Möglichkeit, wie lange sie selbst dauert. Heute steht dort die Zeit bis ganz oben. An den Knopf kommt die Dauer dieses Schritts (Hinüberpendeln rund 20 Minuten). Die Zeit bis oben mit Nächten steht einmal über den Möglichkeiten, nicht an jeder. Englisch und Deutsch, danach die Bildschirmfotos neu.
+10. Danach alle Berge neu, dann die Welt 1963 bis 1973 und die Gegenprobe.
