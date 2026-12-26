@@ -37,7 +37,7 @@ public sealed class Andrang
     /// <summary>So viele Gruppen sind an diesem Tag im Schnitt unterwegs.</summary>
     public double Erwartet(DateOnly tag, double startUhr = 6)
     {
-        if (Ziele.Count == 0 || !_r.Saison(_welt.Zone, tag.Month)) return 0; double hoch = Ziele.Average(z => (double)_g.Z[z.Route.Felder[^1]]);
+        if (Ziele.Count == 0 || !_r.Saison(_welt.Zone, tag.Month, _welt.InDerKarriere)) return 0; double hoch = Ziele.Average(z => (double)_g.Z[z.Route.Felder[^1]]);
         return Schoen * _r.Wetter(_welt.Wetter.Tag(_welt.Zone, hoch, tag), startUhr);
     }
 

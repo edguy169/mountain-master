@@ -21,7 +21,7 @@ internal sealed class Fernlauf
 
     private IReadOnlyList<(int Wer, int Zu, double Vertrauen, double Sympathie)> _jetzt;
     /// <summary>Der Berg ist frisch, nur was sie voneinander halten, nehmen sie vom vorigen Versuch mit.</summary>
-    private void Anfang() { _k.Frisch(); foreach (var (wer, zu, v, s) in _jetzt) _k.Beziehungen.Setze(wer, zu, v, s); }
+    private void Anfang() { _k.Frisch(); _k.GeuebtVon = w => _x.Geuebt.TryGetValue(w, out double tage) ? new[] { (_x.Route, new Einuebung(tage, true)) } : Array.Empty<(string, Einuebung)>(); foreach (var l in _leute) if (_x.Koerper.ContainsKey(l.Nummer)) { _k.Kartei.Leihe(l); _k.SetzeKoerper(l.Nummer, _x.Koerper[l.Nummer]); } foreach (var (wer, zu, v, s) in _jetzt) _k.Beziehungen.Setze(wer, zu, v, s); }
     private void Merke(int wer, IEnumerable<Lernstoff> l) { if (!_gelernt.TryGetValue(wer, out var a)) _gelernt[wer] = a = new(); a.AddRange(l); }
     private void Schluss(Fernausgang a)
     {
@@ -32,7 +32,7 @@ internal sealed class Fernlauf
     private void Koerperlich(Fernausgang a, Mitglied l, DateOnly tag)
     {
         // Was von selbst in ein, zwei Tagen vergeht, erfährt niemand
-        foreach (var x in l.Koerper.Leiden) { int tage = (int)Math.Ceiling(x.Heiltage * x.Rest); if (tage >= 3) a.Ereignisse.Add(new(tag, l.Nummer, Fernart.Verletzt, (int)x.Art * 10 + (int)x.Stufe, tage)); }
+        foreach (var x in l.Koerper.Leiden) { if (_x.WarSchon(l.Nummer, x)) continue; int tage = (int)Math.Ceiling(x.Heiltage * x.Rest); if (tage >= 3) a.Ereignisse.Add(new(tag, l.Nummer, Fernart.Verletzt, (int)x.Art * 10 + (int)x.Stufe, tage)); }
     }
 
     // ---- Touren --------------------------------------------------------------------------------------------------------------------------------------
@@ -57,7 +57,7 @@ internal sealed class Fernlauf
         {
             if (Losgehen(tag, tage) is not { } los) { a.Ende = Hoechstens(_x.Bis > a.Ende ? _x.Bis : a.Ende); Anfang(); break; } if (_x.Schluss <= los) { a.Ende = Hoechstens(DateOnly.MaxValue); Anfang(); break; }
             if (bis is { } b0 && los.ToDateTime(TimeOnly.MinValue) >= b0) { Anfang(); return null; }
-            Anfang(); Ferngegend.RaeumeAuf(_k, los); a.Versuche++; var t = _k.BeginneFern(_leute, route, los, Zielgewicht.Normal, _w, false, kennt); int naechte = (int)t.Gruppen[0].Leute[0].Rationen - 1;
+            Anfang(); Ferngegend.RaeumeAuf(_k, los); a.Versuche++; var t = _k.BeginneFern(_leute, route, los, _x.Gewicht?.Min() ?? Zielgewicht.Normal, _w, false, kennt, _x.Koerper, _x.Gewicht); int naechte = (int)t.Gruppen[0].Leute[0].Rationen - 1;
             if (bis is { } b) { while (t.Gruppen.Any(g => g.Stand == Gruppenstand.Unterwegs && g.Jetzt < b) && t.Schritt()) { } if (!t.Fertig) { Offen = t; return null; } } else LaufeBis(t, _x.Schluss);
             bool heil = Werte(a, t, naechte, route.Felder[0], route.Felder[^1]); Gerettet(a); foreach (var s in t.Verlauf.Stuecke) a.Hoechster = Math.Max(a.Hoechster, s.HoechsterPunkt); _jetzt = _zueinander.Select(z => (z.Wer, z.Zu, _k.Beziehungen.Vertrauen(z.Wer, z.Zu), _k.Beziehungen.Sympathie(z.Wer, z.Zu))).ToArray(); if (a.Geschafft || !t.Fertig || !heil || a.Versuche >= _r.Versuche) break; tag = a.Ende.AddDays(1 + _r.Ruhetage);
         }
@@ -81,7 +81,7 @@ internal sealed class Fernlauf
     {
         var v = t.Verlauf; var leute = t.Gruppen.SelectMany(g => g.Leute).DistinctBy(l => l.Nummer).ToArray(); a.Ende = v.Ende?.Tag ?? Hoechstens(DateOnly.FromDateTime(t.Gruppen.Max(q => q.Jetzt))); bool heil = true; var g = _k.Gelaende!;
         foreach (var x in v.Vorfaelle) if (x.Art == Vorfallart.Tot && a.Ereignisse.All(e => e.Wer != x.Kletterer || e.Art == Fernart.Verletzt)) a.Ereignisse.Add(new(x.Tag, x.Kletterer, v.Vorfaelle.Any(y => y.Kletterer == x.Kletterer && y.Art == Vorfallart.Vermisst) ? Fernart.Verschollen : Fernart.Tot, (int)x.Ursache));
-        foreach (var l in leute) if (!l.Lebt) { heil = false; if (a.Ereignisse.All(e => e.Wer != l.Nummer || e.Art == Fernart.Verletzt)) a.Ereignisse.Add(new(a.Ende, l.Nummer, Fernart.Verschollen, (int)l.Koerper.Ursache)); } else { Koerperlich(a, l, a.Ende); if (l.Koerper.Leiden.Any(x => x.Stufe >= Stufe.Leicht)) heil = false; }
+        foreach (var l in leute) if (!l.Lebt) { heil = false; if (a.Ereignisse.All(e => e.Wer != l.Nummer || e.Art == Fernart.Verletzt)) a.Ereignisse.Add(new(a.Ende, l.Nummer, Fernart.Verschollen, (int)l.Koerper.Ursache)); } else { Koerperlich(a, l, a.Ende); if (l.Koerper.Leiden.Any(x => x.Stufe >= Stufe.Leicht && !_x.WarSchon(l.Nummer, x))) heil = false; }
         if (v.Vorfaelle.Where(x => x.Art == Vorfallart.Gerettet).Select(x => x.Kletterer).Concat(v.Geholfen).Distinct().Order().ToArray() is { Length: > 0 } entschuldigt) a.Rettung.Add((0, entschuldigt));
         var bis = v.Stuecke.Where(s => s.Geschafft && !s.Abwaerts && s.Felder.Length > 0 && s.Felder[^1] == ziel).ToArray();
         if (bis.Length > 0) { a.Geschafft = true; a.Durch = bis.SelectMany(s => s.Leute).Distinct().Order().ToArray(); a.Gipfeltag = bis.Min(s => s.Tag); a.Stunden = v.Stuecke.Where(s => !s.Abwaerts && s.Leute.Contains(a.Durch[0])).Sum(s => s.Stunden); }
@@ -99,7 +99,7 @@ internal sealed class Fernlauf
     public Fernausgang? Expedition(double gehtage)
     {
         Anfang(); _k.SetzeWuerfel(_w); var g = _k.Gelaende!; var route = g.Route(_x.Route)!; var linie = Linien.Linie.Aus(route); double basis = g.Z[linie.Start], gipfel = g.Z[linie.Ziel]; var welt = _k.Welt!; int jahr = welt.Jahr.Jahr; var l = new List<Mitglied>();
-        foreach (var k in _leute) { _k.Kartei.Leihe(k); _k.Koerperregeln.BeginneTour(_k.Koerper(k.Nummer), _w, _x.Ab, basis); var m = _k.Mitglied(k.Nummer, Ausstattung.Neueste(welt.Jahr, Teile), 6); m.Ziel = Zielgewicht.Gross; m.Geher.KenntWeg = _kennt(k.Nummer) || welt.Jahr.Kennt(route.Nr); l.Add(m); }
+        foreach (var k in _leute) { _k.Kartei.Leihe(k); _k.Koerperregeln.BeginneTour(_k.Koerper(k.Nummer), _w, _x.Ab, basis); var m = _k.Mitglied(k.Nummer, Ausstattung.Neueste(welt.Jahr, Teile), 6); m.Ziel = _x.Gewicht?[Array.IndexOf(_x.Leute, k.Nummer)] == Zielgewicht.Traum ? Zielgewicht.Traum : Zielgewicht.Gross; m.Geher.KenntWeg = _kennt(k.Nummer) || welt.Jahr.Kennt(route.Nr); l.Add(m); }
         List<Mitglied> ht;
         // Zu manchen Ländern, etwa Bhutan, steht noch nicht in den Daten, woher Hochträger kommen. Dann gehen sie ohne. ANNAHME
         try { ht = _k.StelleHochtraeger(_x.Ziel, Spielkern.Hochtraegerwunsch((int)Math.Round(_leute.Count * _r.HochtraegerJe)), basis, _x.Ab); } catch (ArgumentException) { ht = new(); } var nr = ht.Select(h => h.Nummer).ToHashSet(); var alle = l.Concat(ht).ToArray(); bool flaschen = _r.MitFlaschen(gipfel, jahr, _leute);

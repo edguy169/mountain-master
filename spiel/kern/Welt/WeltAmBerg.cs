@@ -41,6 +41,10 @@ public sealed class WeltAmBerg
     /// <summary>Nur für das Werkzeug, das Etappenblätter schreibt (WM-E): Fehlt einer neuen Karte noch die Gegend in daten/wetter.json, nimmt es irgendeine, denn auf dem Blatt steht kein Wetter. Im Spiel bleibt das leer, dort ist eine fehlende Gegend ein Fehler.</summary>
     internal static string? Notzone { get; set; }
 
+    /// <summary>Gehört dieser Berg zur Welt einer Karriere? Auf der Karte des Spielers sagt es ihre Geschichte, ein Kern für ferne Touren bekommt es gesagt.</summary>
+    public bool InDerKarriere { get => _inDerKarriere || Gelaende.Geschichte is not null; internal set => _inDerKarriere = value; }
+    private bool _inDerKarriere;
+
     public WeltAmBerg(Datenbestand daten, Gelaende gelaende, int jahr, long saat)
     {
         Gelaende = gelaende;

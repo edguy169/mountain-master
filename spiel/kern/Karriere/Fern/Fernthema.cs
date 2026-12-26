@@ -1,3 +1,4 @@
+using MountainMaster.Kern.Karriere.Zeit;
 using System.Text.Json.Nodes;
 using MountainMaster.Kern.Entscheiden;
 using MountainMaster.Kern.Karriere.Platzhalter;
@@ -63,9 +64,12 @@ public sealed partial class Fernthema : FernPlatzhalter
         if (!HatBlatt(f.Ziel) || Waehle(f) is not { } route) { if (schluss is null) base.Rechne(f); return; }
         string karte = _regal.KarteVon(f.Ziel)!; double gehtage = K.Zeit.Reise(f.Leiter, f.Ziel, K.Heute).Gehtage; int hin = (int)Math.Ceiling(gehtage), zurueck = (int)Math.Ceiling(gehtage * R.RueckmarschMal); var ab = K.Heute.AddDays(hin); var bis = f.BergBis.AddDays(-zurueck);
         var b = Blatt(karte); var r = b.Route(route)!; bool gross = f.Art == Fahrtart.Expedition && f.Leute.Count >= R.ExpeditionLeute && b.Hoehe(r.Felder[^1]) >= R.ExpeditionAb && !b.EndetInDerWand(r.Felder[^1]);
-        bool wartet = _fahrten.Values.Any(y => y.Aus is null && y.Rechnet is null); _fahrten[f.Nr] = new Fernfahrt { Nr = f.Nr, Karte = karte, Route = route, Ziel = f.Ziel, Leiter = f.Leiter, Leute = f.Leute.ToArray(), Ab = ab, Bis = bis < ab ? ab : bis, Rueckweg = zurueck, Expedition = gross, Schluss = schluss };
+        bool wartet = _fahrten.Values.Any(y => y.Aus is null && y.Rechnet is null); _fahrten[f.Nr] = new Fernfahrt { Nr = f.Nr, Karte = karte, Route = route, Ziel = f.Ziel, Leiter = f.Leiter, Leute = f.Leute.ToArray(), Ab = ab, Bis = bis < ab ? ab : bis, Rueckweg = zurueck, Expedition = gross, Schluss = schluss, Koerper = Koerper(f.Leute), Geuebt = new(f.Leute.Select(w => (w, E: K.Leute.Eingeuebt(w, route))).Where(x => x.E.Geklettert).ToDictionary(x => x.w, x => x.E.Tage)), Gewicht = Zielwert.Fuer(K, f.Leute, f.Ziel, route) is var gw && gw.Max() > Zielgewicht.Normal ? gw : null };
         if (!wartet) Merke(K.Heute, "fern/rechnen");
     }
+
+    /// <summary>Wie es ihnen heute geht, nur wer nicht ganz gesund, jung und in Form ist.</summary>
+    private SortedDictionary<int, JsonObject> Koerper(IEnumerable<int> leute) { var l = new SortedDictionary<int, JsonObject>(); foreach (int w in leute) if (K.Bestand.Lebt(w) && K.Leute.KoerperAmBerg(w) is { } k && k.Speichern() is { Count: > 0 } o) l[w] = o; return l; }
 
     private void RechneNeue()
     {

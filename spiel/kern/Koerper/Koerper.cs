@@ -176,6 +176,7 @@ public sealed partial class Koerper
             o["leiden"] = l;
         }
         if (_dauer.Count > 0) { var l = new JsonArray(); foreach (var d in _dauer) l.Add((JsonNode)new JsonArray(d.Art.ToString(), (int)d.Stufe)); o["dauer"] = l; }
+        if (FormFehlt is { } form) o["form"] = new JsonArray(form.Select(x => (JsonNode?)Math.Round(x, 4)).ToArray());
         return o;
     }
 
@@ -183,6 +184,7 @@ public sealed partial class Koerper
     {
         var k = new Koerper(wer, regeln);
         foreach (var (name, _, _, setze) in k.Zahlen()) if (o[name] is JsonNode n) setze(n.GetValue<double>());
+        if (o["form"] is JsonArray fo) k.FormFehlt = fo.Select(x => x!.GetValue<double>()).ToArray();
         if (o["flaschen"] is JsonArray f) foreach (var t in f) k.Sauerstoff.Lade(t!.GetValue<double>());
         if (o["leiden"] is JsonArray l)
             foreach (var x in l)

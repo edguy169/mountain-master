@@ -89,7 +89,7 @@ namespace MountainMaster.Kern
                 // Es sind zu wenige: Aus dem Lager darunter kommen welche herauf, und Hilfe wird gerufen
                 Setze(l, Tagwerk.Ruhen, l.Wo, 0); foreach (var o in hier) Setze(o, Tagwerk.Ruhen, o.Wo, 0); int fehlt = (t?.Helfer ?? 0) - hier.Count; if (t is not null && fehlt > 0 && x.Berg.Wetter(x.Heute) != Phase.Sturm && aussicht != HilfeAussicht.Keine)
                 { var unten = x.Da.Where(o => o.Wo == l.Wo - 1 && !vergeben.Contains(o.Nummer) && !imWeg.Contains(o.Nummer) && Lagerhelfer.Taugt(o) && !o.M.Spieler).Where(Traut).OrderByDescending(o => o.M.Koerper.Energie).Take(fehlt).ToArray(); if (unten.Length >= 2) { gruppe++; foreach (var o in unten) Setze(o, Tagwerk.ZumLager, l.Wo, gruppe); } }
-                if (!_lagernot.ContainsKey(l.Nummer) && d.Hubschrauber) { double melden = Leiterregeln.Krise.MeldungTage(x.Funk, x.Gehtage) + (d.Stufe == Rettungsstufe.Selten ? Wuerfel.Uniform(Notfallregeln.SeltenTage.Von, Notfallregeln.SeltenTage.Bis) : 0); _lagernot[l.Nummer] = x.Heute.AddDays((int)Math.Ceiling(melden)); x.Ereignisse.Add(Bergereignis.Neu("berg.hilfe_gerufen", x.Heute, 9, x.Lager[l.Wo].Feld, new[] { x.Leiter })); }
+                if (!_lagernot.ContainsKey(l.Nummer) && d.Hubschrauber) { double melden = Leiterregeln.Krise.MeldungTage(x.Funk || Notfallregeln.Telefon(d), Notfallregeln.Telefon(d) ? 0 : x.Gehtage) + (d.Stufe == Rettungsstufe.Selten ? Wuerfel.Uniform(Notfallregeln.SeltenTage.Von, Notfallregeln.SeltenTage.Bis) : 0); _lagernot[l.Nummer] = x.Heute.AddDays((int)Math.Ceiling(melden)); x.Ereignisse.Add(Bergereignis.Neu("berg.hilfe_gerufen", x.Heute, 9, x.Lager[l.Wo].Feld, new[] { x.Leiter })); }
             }
         }
 

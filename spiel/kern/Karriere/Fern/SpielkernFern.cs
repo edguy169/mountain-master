@@ -53,9 +53,9 @@ public sealed partial class Spielkern
     /// <summary>
     /// Eine Tour, wie sie jedes andere Team macht (S4.6): gepackt nach der Packliste, hinunter auf dem leichtesten Weg. Auf der Karte und auf dem Blatt beginnt sie genau gleich, deshalb lässt sich beides vergleichen.
     /// </summary>
-    internal Bergtour BeginneFern(IReadOnlyList<Kletterer> leute, Route r, DateOnly tag, Zielgewicht ziel, Zufall wurf, bool frei = false, bool kennt = true)
+    internal Bergtour BeginneFern(IReadOnlyList<Kletterer> leute, Route r, DateOnly tag, Zielgewicht ziel, Zufall wurf, bool frei = false, bool kennt = true, IReadOnlyDictionary<int, System.Text.Json.Nodes.JsonObject>? koerper = null, IReadOnlyList<Zielgewicht>? gewicht = null)
     {
-        Wuerfel = wurf; foreach (var k in leute) Kartei.Leihe(k); var nr = leute.Select(k => k.Nummer).ToArray(); foreach (int i in nr) { _koerper.Remove(i); Welt!.Vergiss(i); } var (auf, ab) = Wege(r); var g = Gruppe(nr, auf, ab, tag, ziel, frei, kennt);
+        Wuerfel = wurf; foreach (var k in leute) Kartei.Leihe(k); var nr = leute.Select(k => k.Nummer).ToArray(); foreach (int i in nr) { SetzeKoerper(i, koerper?.GetValueOrDefault(i)); Welt!.Vergiss(i); } var (auf, ab) = Wege(r); var g = Gruppe(nr, auf, ab, tag, ziel, frei, kennt); if (gewicht is not null) for (int i = 0; i < nr.Length; i++) g.Leute[i].Ziel = gewicht[i];
         int gipfel = Gelaende!.OrteAmFeld(auf.Stellen[^1].FeldBis).FirstOrDefault(o => Gelaende.Orte[o].Art == "gipfel", -1);
         var t = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, new Tourverlauf { Gegend = Gelaende.Ordner, Beginn = tag, BeginnUhr = g.Beginn.TimeOfDay.TotalHours, Ausgangspunkt = auf.Stellen[0].FeldVon, FreiGeplant = frei, Zielgipfel = gipfel < 0 ? null : gipfel, Ziellinie = r.Id }, Wuerfel)
         { InDerWand = InDerWand, Eintragen = TrageLinieEin, Nutzt = NutzeAb, NutztFern = Blatt is null ? null : Abnutzung, NutztNachts = NutzeNachts, Rettung = Teamdienst(), SteinVon = SteinVon, Umweg = Umweg, AndereWegeHinunter = AndereWegeHinunter };
@@ -64,7 +64,7 @@ public sealed partial class Spielkern
     /// <summary>Gruppen, die an einem schönen Tag außer ihnen auf dieser Route sind. ANNAHME: Außerhalb der Saison ein Zehntel, und je schwerer die Route, desto weniger, wie bei den Hobbygruppen.</summary>
     private double AndereAmTag(Route r, DateOnly tag)
     {
-        double schwer = Teamregeln.Schwere(Math.Max(r.WertFels, r.WertEis)); return schwer <= 0 ? 0 : Teamregeln.Los(r.Ziel, tag.Year).Gruppen * schwer * (Teamregeln.Saison(Welt!.Zone, tag.Month) ? 1 : .1);
+        double schwer = Teamregeln.Schwere(Math.Max(r.WertFels, r.WertEis)); return schwer <= 0 ? 0 : Teamregeln.Los(r.Ziel, tag.Year).Gruppen * schwer * (Teamregeln.Saison(Welt!.Zone, tag.Month, Welt.InDerKarriere) ? 1 : .1);
     }
     /// <summary>Die Tour ist vorbei, ihre Leute sind hier nicht mehr zu Gast.</summary>
     internal void BeendeFern(IReadOnlyList<Kletterer> leute) { foreach (var k in leute) { Kartei.Zurueck(k.Nummer); _koerper.Remove(k.Nummer); Welt?.Vergiss(k.Nummer); } Fernblick?.Vergiss(); Fernblick?.Raeume(); }

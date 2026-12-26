@@ -6,7 +6,8 @@ public enum Bedeutung : byte { Hobby, SehrWichtig, Lebensinhalt }
 /// <summary>Ein Lebenstraum oder Ziel aus daten/ziele.json.</summary>
 /// <param name="Nr">Nummer in daten/ziele.json.</param>
 /// <param name="Berg">Kennung des Bergs, leer wenn es um keinen bestimmten geht.</param>
-public sealed record Vorsatz(int Nr, string Berg);
+/// <param name="Route">Kennung der Route, wenn es um eine bestimmte geht, etwa die Eiger-Nordwand (FIX-9). Dann ist nur sie am Berg ein großes Projekt oder der Lebenstraum. Leer heißt jede Route auf diesen Berg.</param>
+public sealed record Vorsatz(int Nr, string Berg, string Route = "");
 
 /// <summary>Warum jemand nicht mitkommt (P149, P235, P247).</summary>
 public enum Neingrund : byte { Keiner, KeineZeit, KeinGeld, ZuSchwer, ZuLeicht, MagIhnNicht, Familie, Verletzt, AnderePlaene, KeineLust, ZuGefaehrlich, Kriegsgebiet, MachtErNie, KeineRechte, DarfNicht, NimmtKeineFrau }

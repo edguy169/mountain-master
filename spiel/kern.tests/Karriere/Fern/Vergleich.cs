@@ -84,7 +84,7 @@ public static class Vergleich
     }
 
     private static T Ruf<T>(object o, string name, params object?[] a) => (T)typeof(Spielkern).GetMethod(name, (System.Reflection.BindingFlags)(-1))!.Invoke(o, a)!;
-    public static Bergtour BeginneFern(Spielkern k, IReadOnlyList<Kletterer> leute, Route r, DateOnly tag, Zielgewicht ziel, Zufall w) => Ruf<Bergtour>(k, "BeginneFern", leute, r, tag, ziel, w, false, true);
+    public static Bergtour BeginneFern(Spielkern k, IReadOnlyList<Kletterer> leute, Route r, DateOnly tag, Zielgewicht ziel, Zufall w) => Ruf<Bergtour>(k, "BeginneFern", leute, r, tag, ziel, w, false, true, null, null);
     public static void BeendeFern(Spielkern k, IReadOnlyList<Kletterer> leute) => typeof(Spielkern).GetMethod("BeendeFern", (System.Reflection.BindingFlags)(-1))!.Invoke(k, new object[] { leute });
 
     /// <summary>Leute, die zu dieser Route passen, aus der Nummer gewürfelt.</summary>

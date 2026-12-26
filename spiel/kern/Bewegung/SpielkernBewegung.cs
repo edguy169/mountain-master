@@ -26,7 +26,14 @@ public sealed partial class Spielkern
     public Geher Geher(int nummer, Ausstattung ausstattung, double lastKg = 0)
     {
         var k = Kartei[nummer];
-        return new Geher(k, Koerper(nummer), ausstattung) { LastKg = lastKg }.NachCharakter(Blick.Von(k, Eigenschaften).Zuege, Unterwegs.Regeln);
+        var g = new Geher(k, Koerper(nummer), ausstattung) { LastKg = lastKg }.NachCharakter(Blick.Von(k, Eigenschaften).Zuege, Unterwegs.Regeln); foreach (var (route, wie) in GeuebtVon?.Invoke(nummer) ?? GeuebtInDerWelt(nummer)) g.Geuebt[route] = wie; return g;
+    }
+    /// <summary>Was jemand auf welcher Route schon eingeübt hat, bei einer fernen Tour. Auf der Karte des Spielers sagt es die Welt selbst.</summary>
+    internal Func<int, IEnumerable<(string Route, Einuebung Wie)>>? GeuebtVon { get; set; }
+    /// <summary>Wer in der Karriere eine Route schon geklettert ist, geht sie leichter (P71). Ohne Karriere niemand.</summary>
+    private IEnumerable<(string, Einuebung)> GeuebtInDerWelt(int wer)
+    {
+        if (Karrierewelt is not { } k || Blatt is not null || Gelaende is null || !k.Bestand.Lebt(wer)) yield break; foreach (var r in Gelaende.Routen) if (k.Leute.Eingeuebt(wer, r.Id) is { Geklettert: true } e) yield return (r.Id, e);
     }
 
     // Fixseile, losgetretene Wechten und die Haken der echten Touren gehören zum Berg. Alles andere ergibt sich aus Welt und Wetter.

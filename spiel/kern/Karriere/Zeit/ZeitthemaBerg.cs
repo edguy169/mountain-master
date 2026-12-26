@@ -17,6 +17,8 @@ public sealed partial class Zeitthema
     {
         public required int Nr; public required bool VonFern; public string Route = ""; public DateOnly Ab, Bis; public int Rueckweg, Versuche, TeamNr;
         public Bergtour? Tour; public Fernausgang? Aus;
+        /// <summary>Wie es ihnen ging, als sie losgingen, damit eine alte Verletzung nicht als neue zählt.</summary>
+        public SortedDictionary<int, JsonObject> Koerper = new();
     }
     private readonly SortedDictionary<int, Nah> _nahe = new();
     private readonly SortedDictionary<string, List<int>> _amBerg = new(StringComparer.Ordinal);
@@ -127,14 +129,15 @@ public sealed partial class Zeitthema
         var leute = f.Leute.Where(K.Bestand.Lebt).ToArray(); if (leute.Length == 0) { Fertig(n, new Fernausgang { Ende = K.Heute }); return; }
         if (w.Vorhersage.Fuer(w.Zone, K.Heute, letzte ? 1 : Math.Min(tage, FernR.TageVoraus), Wetterquelle.NurHimmel, leute.Max(l => K.Bestand[l].Kletterer[Faehigkeit.Risiko])).Any(p => p != Phase.Gut)) return;
         foreach (int a in leute) foreach (int b in leute) if (a != b) k.Beziehungen.Setze(a, b, K.Beziehungen.Vertrauen(a, b), K.Beziehungen.Sympathie(a, b));
-        KennenDieGegend(leute); var team = k.LegeTeamAn(leute, n.Route, K.Heute, Wichtig(f.Leiter, f.Ziel), WollenSie(f), false, Math.Max(1, n.Bis.DayNumber - K.Heute.DayNumber)); (n.Tour, n.TeamNr) = (team.Tour, team.Nr);
+        KennenDieGegend(leute); k.KoerperAusDerWelt(leute); n.Koerper = new(leute.Select(w => (w, O: k.Koerper(w).Speichern())).Where(x => x.O.Count > 0).ToDictionary(x => x.w, x => x.O)); var gewicht = Zielwert.Fuer(K, leute, f.Ziel, n.Route);
+        var team = k.LegeTeamAn(leute, n.Route, K.Heute, gewicht.Min(), WollenSie(f), false, Math.Max(1, n.Bis.DayNumber - K.Heute.DayNumber)); foreach (var m in team.Leute) m.Ziel = gewicht[Array.IndexOf(leute, m.Nummer)]; (n.Tour, n.TeamNr) = (team.Tour, team.Nr);
     }
 
     /// <summary>Was auf der Karte geschah, in derselben Form wie bei einer fernen Tour.</summary>
     private Fernausgang Ausgang(Nah n, Fahrt f, Bergtour t)
     {
         var leute = f.Leute.ToArray(); var r = K.Kern.Gelaende!.Route(n.Route)!; var paare = new List<(int, int, double, double)>(); foreach (int a in leute) foreach (int b in leute) if (a != b && K.Bestand.Lebt(a) && K.Bestand.Lebt(b)) paare.Add((a, b, K.Beziehungen.Vertrauen(a, b), K.Beziehungen.Sympathie(a, b)));
-        var x = new Fernfahrt { Nr = f.Nr, Karte = _hier, Route = n.Route, Ziel = f.Ziel, Leiter = f.Leiter, Leute = leute, Ab = n.Ab, Bis = n.Bis, Rueckweg = n.Rueckweg, Expedition = false };
+        var x = new Fernfahrt { Nr = f.Nr, Karte = _hier, Route = n.Route, Ziel = f.Ziel, Leiter = f.Leiter, Leute = leute, Ab = n.Ab, Bis = n.Bis, Rueckweg = n.Rueckweg, Expedition = false, Koerper = n.Koerper };
         return new Fernlauf(x, leute.Select(w => K.Bestand[w].Kletterer).ToArray(), FernR, K.Saat, paare, _ => false).Auf(K.Kern).VonDerKarte(t, r.Felder[0], r.Felder[^1]);
     }
 
@@ -220,7 +223,7 @@ public sealed partial class Zeitthema
     // ---- Zwei Teams am selben Berg (P116, P285) ----------------------------------------------------------------------------------------
 
     private Zielart WollenSie(Fahrt f) => K.Ruhm.SchonGeschafft(f.Ziel) ? Zielart.Hinauf : Zielart.AlsErster;
-    private Zielgewicht Wichtig(int wer, string ziel) => K.Planung.Lebenstraum(wer)?.Berg == ziel ? Zielgewicht.Traum : K.Planung.Ziele(wer).Any(z => z.Berg == ziel) ? Zielgewicht.Gross : Zielgewicht.Normal;
+    private Zielgewicht Wichtig(int wer, Fahrt f) => Zielwert.Von(K, wer, f.Ziel, f.Route);
 
     /// <summary>Sind schon andere da, die dasselbe als Erste wollen? Dann entscheidet jeder Leiter mit denselben Punkten wie am Berg, ob er teilt.</summary>
     private void SindAndereDa(Fahrt f)
@@ -228,7 +231,7 @@ public sealed partial class Zeitthema
         var andere = WerIstAm(f.Ziel); if (andere.Count < 2 || WollenSie(f) != Zielart.AlsErster) return; var r = K.Kern.Teamregeln.Konkurrenz;
         foreach (var g in andere) if (g != f && (!_trifft.ContainsKey(g.Nr) || _trifftAm.ContainsKey(g.Nr)) && K.Bestand.Lebt(f.Leiter) && K.Bestand.Lebt(g.Leiter))
         {
-            bool land = K.Bestand[f.Leiter].Kletterer.Land == K.Bestand[g.Leiter].Kletterer.Land; double P(Fahrt x, Fahrt y) => r.Punkte(Wesenszuege.Von(K.Bestand[x.Leiter].Kletterer, K.Kern.Eigenschaften), Wichtig(x.Leiter, x.Ziel), K.Beziehungen.Sympathie(x.Leiter, y.Leiter), AlleinZuSchwer(x) ? Konkurrenz.Lage.AlleinZuSchwer : Konkurrenz.Lage.Keine);
+            bool land = K.Bestand[f.Leiter].Kletterer.Land == K.Bestand[g.Leiter].Kletterer.Land; double P(Fahrt x, Fahrt y) => r.Punkte(Wesenszuege.Von(K.Bestand[x.Leiter].Kletterer, K.Kern.Eigenschaften), Wichtig(x.Leiter, x), K.Beziehungen.Sympathie(x.Leiter, y.Leiter), AlleinZuSchwer(x) ? Konkurrenz.Lage.AlleinZuSchwer : Konkurrenz.Lage.Keine);
             Melde(new KonkurrenzAmBerg(g, f, r.TunSichZusammen(Zielart.AlsErster, Zielart.AlsErster, P(g, f), P(f, g), land) == Konkurrenz.Zusammen.Geteilt));
         }
     }
@@ -261,7 +264,7 @@ public sealed partial class Zeitthema
         if (_nahe.Count > 0) teil["nahe"] = new JsonArray(_nahe.Values.Select(n =>
         {
             // Ein Team, das nicht mehr in der Gemeinschaft steht, ist nur dort schon fertig. Seine Tour muss dann hier stehen
-            var o = new JsonObject { ["nr"] = n.Nr, ["fern"] = n.VonFern, ["route"] = n.Route, ["zahlen"] = Bergzustand.Zahlen(new[] { n.Ab.DayNumber, n.Bis.DayNumber, n.Rueckweg, n.Versuche, n.TeamNr }) }; if (n.Aus is { } a) o["aus"] = a.Speichern();
+            var o = new JsonObject { ["nr"] = n.Nr, ["fern"] = n.VonFern, ["route"] = n.Route, ["zahlen"] = Bergzustand.Zahlen(new[] { n.Ab.DayNumber, n.Bis.DayNumber, n.Rueckweg, n.Versuche, n.TeamNr }) }; if (n.Aus is { } a) o["aus"] = a.Speichern(); if (n.Koerper.Count > 0) o["koerper"] = new JsonObject(n.Koerper.Select(k => KeyValuePair.Create(k.Key.ToString(System.Globalization.CultureInfo.InvariantCulture), (JsonNode?)k.Value.DeepClone())));
             if (n.Tour is { } t && K.Kern.Gemeinschaft?.Teams.Any(x => ReferenceEquals(x.Tour, t)) != true) o["tour"] = t.Speichern(); else if (n.Tour is not null) o["team"] = true; return (JsonNode?)o;
         }).ToArray());
         if (_neu.Count > 0) teil["neu"] = new JsonArray(_neu.Select(x => (JsonNode?)x).ToArray());
@@ -273,7 +276,7 @@ public sealed partial class Zeitthema
         _hier = teil["hier"]?.GetValue<string>() ?? ""; _tick = teil["tick"]?.GetValue<long>() ?? 0; _neu.Clear(); foreach (var x in teil["neu"]?.AsArray() ?? new JsonArray()) _neu.Add(x!.GetValue<string>()); _nahe.Clear();
         foreach (var x in teil["nahe"]?.AsArray() ?? new JsonArray())
         {
-            var o = x!.AsObject(); var z = o["zahlen"]!.AsArray().Select(i => i!.GetValue<int>()).ToArray(); var n = new Nah { Nr = o["nr"]!.GetValue<int>(), VonFern = o["fern"]!.GetValue<bool>(), Route = o["route"]!.GetValue<string>(), Ab = DateOnly.FromDayNumber(z[0]), Bis = DateOnly.FromDayNumber(z[1]), Rueckweg = z[2], Versuche = z[3], TeamNr = z[4], Aus = o["aus"] is JsonObject a ? Fernausgang.Laden(a) : null };
+            var o = x!.AsObject(); var z = o["zahlen"]!.AsArray().Select(i => i!.GetValue<int>()).ToArray(); var n = new Nah { Nr = o["nr"]!.GetValue<int>(), VonFern = o["fern"]!.GetValue<bool>(), Route = o["route"]!.GetValue<string>(), Ab = DateOnly.FromDayNumber(z[0]), Bis = DateOnly.FromDayNumber(z[1]), Rueckweg = z[2], Versuche = z[3], TeamNr = z[4], Aus = o["aus"] is JsonObject a ? Fernausgang.Laden(a) : null, Koerper = Fernfahrt.KoerperAus(o["koerper"]) };
             if (o["tour"] is JsonObject t) n.Tour = K.Kern.LadeNahe(t); else if (o["team"] is not null) n.Tour = K.Kern.Gemeinschaft?.Teams.FirstOrDefault(y => y.Nr == n.TeamNr)?.Tour ?? throw new FormatException("team " + n.TeamNr); _nahe[n.Nr] = n;
         }
     }

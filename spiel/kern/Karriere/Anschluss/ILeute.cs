@@ -72,6 +72,8 @@ public interface ILeute
     /// <see cref="VomBerg"/> zurück. Er lässt sich mit Koerper.Speichern und Koerper.Laden in einen anderen Kern tragen.
     /// </summary>
     Koerper KoerperFuerTour(int wer) => throw new NotSupportedException();
+    /// <summary>Dasselbe für jeden, der gerade losgeht, aber null, wenn er ganz gesund, unter 33 und in Form ist. Dann beginnt er wie ein frischer Körper (FIX-9).</summary>
+    Koerper? KoerperAmBerg(int wer) => null;
     /// <summary>Seelische Verfassung von 0 bis 100 (P54).</summary>
     double Verfassung(int wer) => 100;
     /// <summary>Wie sehr er um jemanden trauert, 0 bis 80 (P54).</summary>

@@ -1,4 +1,5 @@
 using System.Text.Json.Nodes;
+using MountainMaster.Kern.Entscheiden;
 
 namespace MountainMaster.Kern.Karriere.Fern;
 
@@ -53,6 +54,14 @@ internal sealed class Fernfahrt
     public required DateOnly Ab { get; init; } public required DateOnly Bis { get; init; }
     public required int Rueckweg { get; init; } public required bool Expedition { get; init; }
     public Fernausgang? Aus; public Task<Fernausgang>? Rechnet { get; set; }
+    /// <summary>Wie es ihnen ging, als sie ankamen: Verletzungen, bleibende Schäden, Alter, Form und Verfassung. Wer fehlt, ist gesund und in Form. Jeder Versuch beginnt damit (FIX-9).</summary>
+    public SortedDictionary<int, JsonObject> Koerper { get; init; } = new();
+    /// <summary>Wer die Route schon geklettert ist, und wie viele Tage er sie geübt hat.</summary>
+    public SortedDictionary<int, double> Geuebt { get; init; } = new();
+    /// <summary>Wie wichtig sie jedem ist, null, wenn es allen eine normale Tour ist.</summary>
+    public Zielgewicht[]? Gewicht { get; init; }
+    /// <summary>Hatte er diese Verletzung schon, und ist sie nicht schlimmer geworden?</summary>
+    public bool WarSchon(int wer, Leiden l) => Koerper.TryGetValue(wer, out var o) && o["leiden"] is JsonArray a && a.Any(x => x![0]!.GetValue<string>() == l.Art.ToString() && x[1]!.GetValue<int>() >= (int)l.Stufe);
     /// <summary>An diesem Morgen ist für sie Schluss, egal wie weit sie sind: entführt, überfallen oder heimgeschickt (FIX-9). null, wenn nichts dazwischenkommt.</summary>
     public DateOnly? Schluss { get; init; }
     /// <summary>So viele Ereignisse kennt die Welt schon.</summary>
@@ -64,11 +73,14 @@ internal sealed class Fernfahrt
     public JsonObject Speichern()
     {
         if (Aus is null && Rechnet is not null) Aus = Rechnet.GetAwaiter().GetResult();
-        return new JsonObject { ["nr"] = Nr, ["karte"] = Karte, ["route"] = Route, ["ziel"] = Ziel, ["leute"] = Bergzustand.Zahlen(Leute.Prepend(Leiter)), ["zahlen"] = Bergzustand.Zahlen(new[] { Ab.DayNumber, Bis.DayNumber, Rueckweg, Expedition ? 1 : 0, Bekannt, AufKarte ? 1 : 0 }.Concat(Schluss is { } sch ? new[] { sch.DayNumber } : Array.Empty<int>())), ["aus"] = Aus?.Speichern() };
+        var o = new JsonObject { ["nr"] = Nr, ["karte"] = Karte, ["route"] = Route, ["ziel"] = Ziel, ["leute"] = Bergzustand.Zahlen(Leute.Prepend(Leiter)), ["zahlen"] = Bergzustand.Zahlen(new[] { Ab.DayNumber, Bis.DayNumber, Rueckweg, Expedition ? 1 : 0, Bekannt, AufKarte ? 1 : 0 }.Concat(Schluss is { } sch ? new[] { sch.DayNumber } : Array.Empty<int>())), ["aus"] = Aus?.Speichern() };
+        if (Koerper.Count > 0) o["koerper"] = new JsonObject(Koerper.Select(k => KeyValuePair.Create(k.Key.ToString(System.Globalization.CultureInfo.InvariantCulture), (JsonNode?)k.Value.DeepClone()))); if (Geuebt.Count > 0) o["geuebt"] = new JsonArray(Geuebt.Select(g => (JsonNode?)new JsonArray(g.Key, g.Value)).ToArray()); if (Gewicht is { } gw) o["gewicht"] = Bergzustand.Zahlen(gw.Select(g => (int)g)); return o;
     }
+    internal static SortedDictionary<int, JsonObject> KoerperAus(JsonNode? o) { var l = new SortedDictionary<int, JsonObject>(); foreach (var (nr, k) in o?.AsObject() ?? new()) l[int.Parse(nr, System.Globalization.CultureInfo.InvariantCulture)] = k!.DeepClone().AsObject(); return l; }
     public static Fernfahrt Laden(JsonObject o)
     {
         var l = o["leute"]!.AsArray().Select(x => x!.GetValue<int>()).ToArray(); var z = o["zahlen"]!.AsArray().Select(x => x!.GetValue<int>()).ToArray();
-        return new Fernfahrt { Nr = o["nr"]!.GetValue<int>(), Karte = o["karte"]!.GetValue<string>(), Route = o["route"]!.GetValue<string>(), Ziel = o["ziel"]!.GetValue<string>(), Leiter = l[0], Leute = l[1..], Ab = DateOnly.FromDayNumber(z[0]), Bis = DateOnly.FromDayNumber(z[1]), Rueckweg = z[2], Expedition = z[3] != 0, Bekannt = z[4], AufKarte = z[5] != 0, Schluss = z.Length > 6 ? DateOnly.FromDayNumber(z[6]) : null, Aus = o["aus"] is JsonObject a ? Fernausgang.Laden(a) : null };
+        return new Fernfahrt { Nr = o["nr"]!.GetValue<int>(), Karte = o["karte"]!.GetValue<string>(), Route = o["route"]!.GetValue<string>(), Ziel = o["ziel"]!.GetValue<string>(), Leiter = l[0], Leute = l[1..], Ab = DateOnly.FromDayNumber(z[0]), Bis = DateOnly.FromDayNumber(z[1]), Rueckweg = z[2], Expedition = z[3] != 0, Bekannt = z[4], AufKarte = z[5] != 0, Schluss = z.Length > 6 ? DateOnly.FromDayNumber(z[6]) : null, Aus = o["aus"] is JsonObject a ? Fernausgang.Laden(a) : null,
+            Koerper = KoerperAus(o["koerper"]), Geuebt = new(o["geuebt"]?.AsArray().ToDictionary(g => g![0]!.GetValue<int>(), g => g![1]!.GetValue<double>()) ?? new()), Gewicht = o["gewicht"]?.AsArray().Select(g => (Zielgewicht)g!.GetValue<int>()).ToArray() };
     }
 }

@@ -49,7 +49,7 @@ public sealed partial class Gemeinschaft
         if (leute.Count == 0) return false; Berggruppe? ich = null; DateTime Da(Berggruppe g) => _wo.TryGetValue(g, out var b) ? b.Bis : g.Beginn; int schon = 0; var dort = new List<(DateTime Da, int Nr, int Leute)>();
         foreach (var t in Teams) if (t.Tour is { } tour) foreach (var g in tour.Gruppen) { if (g.Stand != Gruppenstand.Unterwegs || g.Leute.Count == 0) continue; if (g.Leute.Contains(leute[0])) ich = g; else if (Ort(g, wann) == feld && g.Beginn <= wann) dort.Add((Da(g), t.Nr, g.Lebende.Count())); }
         if (dort.Count == 0) return false; var meine = ich is null ? wann : Da(ich); int nr = _teamVon.TryGetValue(leute[0].Nummer, out var m) ? m.Nr : 0; foreach (var d in dort) if ((d.Da, d.Nr).CompareTo((meine, nr)) < 0) schon += d.Leute;
-        string name = ""; foreach (int o in _g.OrteAmFeld(feld)) if (_g.Orte[o].Art == "huette") name = _g.Orte[o].Name; bool schachtel = name.Contains("biwak", StringComparison.OrdinalIgnoreCase) || name.Contains("bivacco", StringComparison.OrdinalIgnoreCase) || name.Contains("bivouac", StringComparison.OrdinalIgnoreCase);
+        bool schachtel = false; foreach (int o in _g.OrteAmFeld(feld)) if (_g.Orte[o].Art == "huette") schachtel = _g.Orte[o].Schachtel;
         return schon + leute.Count > V.L.Huettenplaetze(null, schachtel, Winter?.Invoke(DateOnly.FromDateTime(wann)) == true);
     }
 
