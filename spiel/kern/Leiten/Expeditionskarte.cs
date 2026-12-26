@@ -92,9 +92,9 @@ public sealed class Expeditionskarte : IExpeditionsberg
     /// <summary>Wann einer mit gewöhnlicher Reserve losgeht, aus den Gehstunden und denen, die gefroren sein sollten. Ohne geht es um 9 Uhr.</summary>
     public Func<double, double, double>? Aufbruch { get; init; }
     /// <summary>
-    /// Gehstunden bis hinter die letzte Stelle, die gefroren sein sollte (P176). ANNAHME: Das gilt für eine Etappe, auf der Eisschlag und Lawinen zusammen 0,15 % ausmachen (vor EICHEN-B 0,3 %, seither gehen weniger Lawinen ab, und der Khumbu-Eisbruch soll weiter dazugehören). Dahinter liegt, was weniger als ein Zehntel davon beiträgt.
+    /// Gehstunden bis hinter die letzte Stelle, die gefroren sein sollte (P176). ANNAHME: Das gilt für eine Etappe, auf der Eisschlag, Lawinen und Steine hinauf zusammen 0,02 % ausmachen (vor EICHEN-B 0,3 %, vor EICHEN-C 0,15 %, seither ist weniger Eis und Schnee unterwegs, und der Khumbu-Eisbruch soll weiter dazugehören). Dahinter liegt, was weniger als ein Zehntel davon beiträgt.
     /// </summary>
-    private static double GefrorenBis(List<(double Bis, double Droht)> stellen) { double ganz = stellen.Sum(s => s.Droht); if (ganz < .0015) return 0; double bis = 0; foreach (var s in stellen) if (s.Droht >= .1 * ganz) bis = s.Bis; return bis > 0 ? bis : stellen[^1].Bis; }
+    private static double GefrorenBis(List<(double Bis, double Droht)> stellen) { double ganz = stellen.Sum(s => s.Droht); if (ganz < .0002) return 0; double bis = 0; foreach (var s in stellen) if (s.Droht >= .1 * ganz) bis = s.Bis; return bis > 0 ? bis : stellen[^1].Bis; }
     /// <param name="seil">Hängen an den Kletterstellen Fixseile? Dann zählt die Zeit am Seil.</param>
     private double Zeit(IReadOnlyList<Mitglied> wer, Stelle st, DateTime wann, bool ab, bool seil, out Bedrohung? droht)
     {

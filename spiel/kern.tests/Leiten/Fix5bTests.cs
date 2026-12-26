@@ -135,7 +135,7 @@ public static class Fix5bTests
     [Pruefung]
     public static void Lasten_werden_abgelegt()
     {
-        int abgelegt = 0, tage = 0; for (int nr = 1; nr <= 6; nr++) { var e = ExpeditionTests.Neu(nr, 12, 20); while (e.Stand == Expeditionsstand.Laeuft && e.TagNr < 50) { foreach (var x in e.Da) if (x.M.Koerper.Energie > 50 && e.TagNr % 3 == 0) x.M.Koerper.Setze_("Energie", 45.0); e.Tag(); tage++; } abgelegt += Wie(e, "depot"); }
+        int abgelegt = 0, tage = 0; for (int nr = 1; nr <= 18; nr++) { var e = ExpeditionTests.Neu(nr, 12, 20); while (e.Stand == Expeditionsstand.Laeuft && e.TagNr < 50) { foreach (var x in e.Da) if (x.M.Koerper.Energie > 50 && e.TagNr % 3 == 0) x.M.Koerper.Setze_("Energie", 45.0); e.Tag(); tage++; } abgelegt += Wie(e, "depot"); }
         Console.WriteLine($"       in {tage} Tagen mit müden Leuten {abgelegt} mal ein Depot am Weg"); Ist.Wahr(abgelegt > 0, "es kommt vor"); var l = LeiterregelnFuer(); var p = new Person(Enumerable.Repeat(5.0, 10).ToArray()) { Energie = 29 }; Ist.Wahr(l.Depot(p, 1, 1, 9), "unter 30 Energie"); p.Energie = 60; Ist.Wahr(l.Depot(p, 6, 4.5, 5) && !l.Depot(p, 4, 3, 5), "oder wenn es nur ohne Last vor der Dunkelheit reicht");
     }
 

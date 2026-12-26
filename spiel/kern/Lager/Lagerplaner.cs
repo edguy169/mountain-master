@@ -171,7 +171,7 @@ public sealed class Lagerplaner
     /// <param name="gross">Stelle des großen Lagers, siehe <see cref="GrossesLager"/>.</param>
     /// <param name="gipfelgruppe">Leute in einer Gipfelgruppe (P237).</param>
     /// <param name="gipfelleute">Alle, die zum Gipfel sollen, über alle Gruppen. Danach richten sich die Flaschen.</param>
-    public Lagerbedarf[] Bedarf(int lager, int gross, int team, int gipfelgruppe, int gipfelleute, bool flaschen, double reserve, double flascheKg)
+    public Lagerbedarf[] Bedarf(int lager, int gross, int team, int gipfelgruppe, int gipfelleute, bool flaschen, double reserve, double flascheKg, bool zusammen = false)
     {
         double mal = 1 + reserve;
         int helfer = team >= _letztes.AbTeam ? _letztes.Leute : 0;
@@ -184,6 +184,7 @@ public sealed class Lagerplaner
             else if (i == lager - 1) { leute = gipfelgruppe + helfer; tage = _letztes.Tage; kg = _letztes.Kg; fl = gipfelleute * _letztes.JeMann + (helfer > 0 ? _letztes.Helfer : 0); }
             else if (i < gross) { leute = Math.Min(team, _unter.Leute); tage = _unter.Tage; kg = 0; fl = 0; }
             else { leute = Math.Min(_darueber.Bis, Math.Max(_darueber.Von, (int)(team * _darueber.Anteil))); tage = _darueber.Tage; kg = _darueber.Kg; fl = _darueber.Flaschen; }
+            if (zusammen) leute = Math.Max(leute, team);          // ein kleines Team schläft überall gemeinsam
             if (!flaschen) fl = 0;
             double rationen = leute * tage * mal, material = (leute * Regeln.SchlafplatzKg + kg) * mal, flasche = fl * mal;
             double gewicht = rationen * Regeln.RationKg + material + flasche * flascheKg;

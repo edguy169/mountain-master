@@ -62,6 +62,8 @@ public sealed class Expeditionsplaner
     public Expeditionsplan? Plane(Person leiter, IReadOnlyList<Expeditionsmitglied> leute, Bergprofil berg, int jahr, bool flaschen, double flascheKg = 6, double zufall = 0, Reserve? reserve = null, Lagerzahl? zahl = null, int mehrRunden = 0, bool nurDieExpedition = false)
     {
         var r = reserve ?? Charakter(leiter); double anteil = Lager.ReserveAnteil(r, leiter.Wesen.Hat(Wesen.Stur)); int team = leute.Count; double kraft = leute.Average(l => (double)l.Wer[Faehigkeit.Kraft]), pech = Pech(leiter[Faehigkeit.Fuehrung]);
+        // Ein kleines Team ohne Hochträger und ohne Flaschen zieht zusammen hinauf, wie im Alpinstil, solange oben keine Kletterstelle alle warten lässt (EICHEN-C, ANNAHME: bis sechs Leute)
+        bool zusammen = !flaschen && team <= KleinBis && leute.All(l => !l.Hochtraeger) && berg.Oben != Gipfelgelaende.SteilOderUnbekannt;
         var plaene = new List<(Lagerzahl Zahl, List<Geplant> L, int Gross, double Tage)>();
         foreach (var z in zahl is { } fest ? new[] { fest } : Enum.GetValues<Lagerzahl>())
         {
@@ -81,14 +83,15 @@ public sealed class Expeditionsplaner
         }
         var kletterer = leute.Where(l => !l.Hochtraeger).ToArray(); int fit = kletterer.Count(l => Gipfel.KommtInFrage(l.Anwaerter));
         bool eng = wahl.L.Count > 0 && wahl.L[^1].Eng; int gruppe = Math.Max(2, Gipfel.WieViele(fit, team, berg.Oben, eng, tageMit: wahl.L.Count == 0 ? null : n => Tage(wahl.L, wahl.Gross, n).Mitte));
-        var (gruppen, einteilung) = Einteilen(leiter, leute, berg, gruppe, zuHoch, nurDieExpedition);
+        if (zusammen) gruppe = Math.Max(gruppe, fit);
+        var (gruppen, einteilung) = Einteilen(leiter, leute, berg, gruppe, zuHoch, nurDieExpedition, zusammen);
         var aufbau = wahl.L.Count == 0 ? (1, 1, 1) : Tage(wahl.L, wahl.Gross, gruppe); var bedarf = wahl.L.Count == 0 ? Array.Empty<Lagerbedarf>() : Bedarf(wahl.L, wahl.Gross, gruppe);
         double angepasst = einteilung.Where(e => e.Gipfelgruppe >= 0).Select(e => runden[e.Wer].Tage).DefaultIfEmpty(0).Max(), runter = Math.Ceiling(wahl.L.Count / 3.0);
         // Gebaut und angepasst wird nebeneinander, zum Gipfel geht es erst, wenn beides fertig ist
         double tage = (Math.Max(aufbau.Item1, angepasst + (wahl.L.Count == 0 ? 1 : Hoehe.Unterwegs(basis, hoehen, wahl.L.Count - 1).Count + 2)) + runter) * (1 + anteil) * Lager.Irrtum(leiter[Faehigkeit.Fuehrung], zufall);
         return new(wahl.Zahl, wahl.L, basis, hoehen, wahl.Gross, bedarf, r, flaschen, gruppe, gruppen, aufbau, angepasst, tage, einteilung, runden, zuHoch);
 
-        Lagerbedarf[] Bedarf(List<Geplant> l, int gross, int gruppe) => Lager.Bedarf(l.Count, gross, team, gruppe, Math.Min(gruppe * 2, Math.Max(2, leute.Count(x => !x.Hochtraeger))), flaschen, anteil, flascheKg);
+        Lagerbedarf[] Bedarf(List<Geplant> l, int gross, int gruppe) => Lager.Bedarf(l.Count, gross, team, gruppe, Math.Min(gruppe * 2, Math.Max(2, leute.Count(x => !x.Hochtraeger))), flaschen, anteil, flascheKg, zusammen);
         (double Mitte, double Von, double Bis) Tage(List<Geplant> l, int gross, int gruppe)
         {
             var h = l.Select(x => berg.Plaetze[x.Platz].Hoehe).Prepend(berg.Plaetze[0].Hoehe).ToArray(); var st = new double[l.Count]; for (int i = 0; i < st.Length; i++) st[i] = berg.OhneLast(i == 0 ? 0 : l[i - 1].Platz, l[i].Platz);
@@ -96,23 +99,24 @@ public sealed class Expeditionsplaner
         }
     }
 
+    private const int KleinBis = 6;
     /// <summary>So oft geht an einem Tag etwas schief, je nach Führung (Vorlage planer2.py): 25 % bei 2, 10 % bei 6, 2 % bei 10.</summary>
     public static double Pech(double fuehrung) { double[] x = { 2, 4, 6, 8, 10 }, y = { .25, .18, .10, .05, .02 }; if (fuehrung <= 2) return y[0]; for (int i = 1; i < 5; i++) if (fuehrung <= x[i]) return y[i - 1] + (y[i] - y[i - 1]) * (fuehrung - x[i - 1]) / 2; return y[^1]; }
 
     /// <summary>
     /// Gibt jedem eine feste Aufgabe (P98, Schritt 3). Bis drei Leute machen alles nacheinander, bis sieben geht eine Seilschaft vor und der Rest trägt, ab acht gibt es alle Aufgaben und mindestens zwei Gipfelgruppen.
     /// </summary>
-    public (int Gruppen, IReadOnlyList<Eingeteilt> Leute) Einteilen(Person leiter, IReadOnlyList<Expeditionsmitglied> leute, Bergprofil berg, int gruppe, IReadOnlyCollection<int>? zuHoch = null, bool nurDieExpedition = false)
+    public (int Gruppen, IReadOnlyList<Eingeteilt> Leute) Einteilen(Person leiter, IReadOnlyList<Expeditionsmitglied> leute, Bergprofil berg, int gruppe, IReadOnlyCollection<int>? zuHoch = null, bool nurDieExpedition = false, bool zusammen = false)
     {
         var kl = leute.Where(l => !l.Hochtraeger).ToArray(); var anw = kl.Select(l => l.Anwaerter).ToArray(); int leitet = Array.FindIndex(kl, l => l.Leiter); var f = berg.Eis ? Faehigkeit.Eis : Faehigkeit.Fels;
         var reihe = Gipfel.Reihenfolge(leiter, anw, leitet, berg.Eis, nurDieExpedition).OrderBy(i => zuHoch?.Contains(kl[i].Nummer) == true && !anw[i].Versprochen).ToList(); var gipfel = new Dictionary<int, int>(); int gruppen = 0;
-        int hoechstens = leute.Count <= 3 ? 1 : 2;       // wer danach noch kann, geht, wenn es so weit ist
+        zusammen |= leute.Count <= 3; int hoechstens = zusammen ? 1 : 2;       // wer danach noch kann, geht, wenn es so weit ist
         while (reihe.Count >= 2 && gruppen < hoechstens)
         {
             int n = Math.Min(gruppe, reihe.Count); if (reihe.Count - n == 1 && n == 2) n = 3; var t = Gipfel.Team(reihe, anw, n); if (t.Count == 0) break;
             foreach (int i in t) { gipfel[kl[i].Nummer] = gruppen; reihe.Remove(i); } gruppen++;
         }
-        int Gg(Expeditionsmitglied m) => gipfel.TryGetValue(m.Nummer, out int g) ? g : -1; if (leute.Count <= 3) return (gruppen, leute.Select(l => new Eingeteilt(l.Nummer, Bergaufgabe.Alles, 0, Gg(l), l.Leiter)).ToArray());
+        int Gg(Expeditionsmitglied m) => gipfel.TryGetValue(m.Nummer, out int g) ? g : -1; if (zusammen) return (gruppen, leute.Select(l => new Eingeteilt(l.Nummer, Bergaufgabe.Alles, 0, Gg(l), l.Leiter)).ToArray());
         var rolle = new Dictionary<int, (Bergaufgabe R, int G)>(); foreach (var l in kl) if (Gg(l) >= 0) rolle[l.Nummer] = (Bergaufgabe.Gipfel, Gg(l));
         // Der Weg: vier Starke, die nicht als Erste zum Gipfel sollen. In kleinen Teams reicht eine Seilschaft, und wenn sonst keiner da ist, macht es die zweite Gipfelgruppe oder auch die erste
         int vorne = leute.Count >= 8 ? 4 : 2; bool Kann(Expeditionsmitglied m) => -m.ZuSchwer >= FixseilUeberStelle;

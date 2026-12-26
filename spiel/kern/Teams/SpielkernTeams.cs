@@ -225,7 +225,7 @@ public sealed partial class Spielkern
             _hobby = o["hobby"]!.GetValue<bool>(); var x = NeueGemeinschaft(wuerfel);
             x.Laden(o, t => t is null ? Bergtour! : Mit(Entscheiden.Bergtour.Laden(t, Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, wuerfel, (nr, a) => Geher(nr, a), Eigenschaften)), (e, route) =>
             {
-                var linie = Linien.Linie.Aus(Gelaende!.Route(route)!); var karte = Karte(linie.Weg(Gelaende, Unterwegs.Regeln, false, Welt!.Jahr.Steht), e["stellen"]!.AsArray().Select(n => n!.GetValue<int>()).ToArray());
+                var linie = Linien.Linie.Aus(Gelaende!.Route(route)!); var karte = Karte(linie.Weg(Gelaende, Unterwegs.Regeln, false, Welt!.Jahr.Steht), e["stellen"]!.AsArray().Select(n => n!.GetValue<int>()).ToArray(), koennen: e["koennen"] is System.Text.Json.Nodes.JsonArray kn ? (kn[0]!.GetValue<int>(), kn[1]!.GetValue<int>(), kn[2]!.GetValue<int>()) : default);
                 return (Leiten.Expedition.Laden(e, Expeditionsplaner, Koerperregeln, Gemuetsregeln, Basislagerregeln, karte, wuerfel, m => Entscheiden.Bergtour.LadeMitglied(m, (nr, a) => Geher(nr, a), Eigenschaften, Welt)), karte, linie);
             }); foreach (var t in x.Teams) { Beziehungen.Verbinde(t.Leute.ToArray()); if (t.Expedition is { } e) MitNachbarn(MitUmstaenden(e)); } Gemeinschaft = x;
         }

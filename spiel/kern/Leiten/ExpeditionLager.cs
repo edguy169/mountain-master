@@ -248,7 +248,7 @@ public sealed partial class Expedition
     public Lagebild Lage(int fuer)
     {
         var x = Von(fuer); var auf = Vorschlag().ToDictionary(a => a.Wer); DateOnly T(int n) => Beginn.AddDays(n);
-        return new(Heute, Lager.Select((l, i) => { var g = i == x.Wo ? (Tag: TagNr, l.Rationen, Leute: Da.Count(o => o.Wo == i), Stand: l.Steht) : l.Gemeldet; return new Lagerblick(i, l.Hoehe, g.Stand, i == 0 || l.Steht ? 1 : Math.Clamp(l.Weg / Math.Max(1e-9, P.Aufbau.Wegtage(Berg.Etappe(i - 1, Heute, false).Stunden)), 0, 1), g.Rationen, g.Rationen / Math.Max(1, g.Leute), g.Leute, T(g.Tag)); }).ToArray(),
+        return new(Heute, Lager.Select((l, i) => { var g = i == x.Wo ? (Tag: TagNr, l.Rationen, Leute: Da.Count(o => o.Wo == i), Stand: l.Steht) : l.Gemeldet; return new Lagerblick(i, l.Hoehe, g.Stand, i == 0 || l.Steht ? 1 : Math.Clamp(l.Weg / Math.Max(1e-9, P.Aufbau.Wegtage(Berg.Etappe(i - 1, Heute, false))), 0, 1), g.Rationen, g.Rationen / Math.Max(1, g.Leute), g.Leute, T(g.Tag)); }).ToArray(),
             Berg.Vorhersage(Heute, 5, x.M.Koerper.Koennen(Faehigkeit.Risiko)), Leute.Where(o => !o.Heim).Select(o => { bool da = o.Wo == x.Wo; return new Leuteblick(o.Nummer, da ? o.Wo : o.GemeldetWo, da ? Heute : T(o.GemeldetAm), auf.TryGetValue(o.Nummer, out var a) ? a : null, o.Bekannt || o == x ? o.M.Koerper.Hoehenkrankheit : 0, Koerperregeln.Schlimmste(o.M.Koerper), o.M.Lebt); }).ToArray(), TageUebrig, Lager[0].Medizin);
     }
 

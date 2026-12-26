@@ -22,7 +22,7 @@ public readonly record struct Aufbauergebnis(int? GrossVoll, int? AllesVoll, int
 /// </summary>
 public sealed class Aufbauplaner
 {
-    private readonly double _wegTage, _unterVier, _oben, _nichtUeber, _grundKg, _jeKraft, _pechKg, _luecke, _abHoechstens = 4600, _abMindestens = 2500, _anpassungBis = 7000;
+    private readonly double _wegTage, _wegSeil, _unterVier, _oben, _nichtUeber, _grundKg, _jeKraft, _pechKg, _luecke, _abHoechstens = 4600, _abMindestens = 2500, _anpassungBis = 7000;
     private readonly int _vorne, _pauseNach, _pauseOben, _vorGipfel, _grossAb, _gemeinsamAb, _laeufe; private readonly double[] _bisM, _mal; private readonly (int Ab, int Nach10, int Steil)[] _ruhe;
     /// <summary>Über dieser Höhe wird nur bei gutem Wetter getragen.</summary>
     public double ObenAb => _oben; public double NichtUeber => _nichtUeber; public int Vorne => _vorne; public int PauseNach => _pauseNach; public int PauseOben => _pauseOben;
@@ -33,7 +33,7 @@ public sealed class Aufbauplaner
     public Aufbauplaner(JsonElement expedition)
     {
         var a = expedition.GetProperty("aufbauen"); double Z(string n) => a.GetProperty(n).GetDouble(); static double[] L(JsonElement x) => x.EnumerateArray().Select(y => y.GetDouble()).ToArray();
-        _wegTage = Z("weg_tage_je_stunde"); FixseilSturz = Z("fixseil_sturz_mal"); Rutscht = Z("ausrutschen_mal"); { var g = a.GetProperty("gipfeltag"); var d = L(g.GetProperty("dauert_mal")); Gipfeltag = (d[0], d[1], g.GetProperty("dazwischen_chance").GetDouble(), g.GetProperty("dazwischen_mal").GetDouble(), g.GetProperty("rast_hoechstens_stunden").GetDouble(), g.GetProperty("naechte_hoechstens").GetInt32(), g.GetProperty("tagesform").GetDouble()); } _unterVier = Z("unter_vier_mal"); _vorne = (int)Z("vorne_leute"); _oben = Z("oben_ab_m"); _pauseNach = (int)Z("pause_unten_nach_lasten"); _pauseOben = (int)Z("pause_oben_tage"); ObenHintereinander = (int)Z("oben_hintereinander"); ObenDazwischen = (int)Z("oben_dazwischen_tage"); _nichtUeber = Z("nicht_ueber_anpassung_m"); _vorGipfel = (int)Z("ruhetage_vor_gipfel"); _grossAb = (int)Z("gross_ab_leuten"); _gemeinsamAb = (int)Z("gemeinsam_ab_leuten");
+        _wegTage = Z("weg_tage_je_stunde"); _wegSeil = Z("weg_tage_je_stunde_mit_seil"); FixseilSturz = Z("fixseil_sturz_mal"); Rutscht = Z("ausrutschen_mal"); { var g = a.GetProperty("gipfeltag"); var d = L(g.GetProperty("dauert_mal")); Gipfeltag = (d[0], d[1], g.GetProperty("dazwischen_chance").GetDouble(), g.GetProperty("dazwischen_mal").GetDouble(), g.GetProperty("rast_hoechstens_stunden").GetDouble(), g.GetProperty("naechte_hoechstens").GetInt32(), g.GetProperty("tagesform").GetDouble()); } _unterVier = Z("unter_vier_mal"); _vorne = (int)Z("vorne_leute"); _oben = Z("oben_ab_m"); _pauseNach = (int)Z("pause_unten_nach_lasten"); _pauseOben = (int)Z("pause_oben_tage"); ObenHintereinander = (int)Z("oben_hintereinander"); ObenDazwischen = (int)Z("oben_dazwischen_tage"); _nichtUeber = Z("nicht_ueber_anpassung_m"); _vorGipfel = (int)Z("ruhetage_vor_gipfel"); _grossAb = (int)Z("gross_ab_leuten"); _gemeinsamAb = (int)Z("gemeinsam_ab_leuten");
         _laeufe = (int)Z("laeufe"); _luecke = Z("angepasst_je_woche"); GutUnten = Z("gut_unten"); GutOben = Z("gut_oben"); _ruhe = a.GetProperty("gemeinsam").EnumerateArray().Select(x => (x.GetProperty("ab").GetInt32(), x.GetProperty("nach_10_tagen").GetInt32(), x.GetProperty("vor_dem_steilen").GetInt32())).ToArray();
         a = a.GetProperty("traegt_kg"); _grundKg = Z("grund"); _jeKraft = Z("je_kraft"); _pechKg = Z("pech"); _bisM = L(a.GetProperty("bis_m")); _mal = L(a.GetProperty("mal"));
     }
@@ -48,6 +48,10 @@ public sealed class Aufbauplaner
     /// <summary>Wie lange der Gipfeltag wirklich dauert, und wie lange einer am Hang rastet, bevor er sitzen bleibt.</summary>
     public (double Von, double Bis, double Dazwischen, double DazwischenMal, double Rast, int Naechte, double Tagesform) Gipfeltag { get; }
     public double Wegtage(double stunden) => Math.Max(1, stunden * _wegTage);
+    /// <summary>Wo geklettert wird, kommen Seile hinein, und das dauert. Über Gletscher und leichten Firn wird nur gespurt und markiert (EICHEN-C, ANNAHME: Seit EICHEN-B galt überall der kleine Wert, davor überall der große).</summary>
+    public double Wegtage(Etappenblick b) => NurSpuren(b) ? 1 : Math.Max(1, b.Stunden * (b.Schwerste >= 3 ? _wegSeil : _wegTage));
+    /// <summary>Über Gletscher und leichten Firn ohne Kletterstellen ist der Weg am selben Tag gespurt und markiert (EICHEN-C, ANNAHME).</summary>
+    public static bool NurSpuren(Etappenblick b) => b.Hin is not null && b.Schwerste < 3;
     /// <summary>So viel kommt mit einem Gang oben an.</summary>
     public double Traegt(double kraft, double hoehe) { double m = _mal[^1]; for (int i = 0; i < _bisM.Length; i++) if (hoehe < _bisM[i]) { m = _mal[i]; break; } return (_grundKg + _jeKraft * kraft) * m * _pechKg; }
 
