@@ -38,7 +38,7 @@ Dazu kommen kleine Klettertage daheim, die das Thema Leute zählt. Rund zwei Dri
 
 859 Lebensträume gingen in Erfüllung.
 
-**Tempo.** Eine ruhige Woche und eine Woche im Hochsommer dauern 1963 zusammen 1,6 Sekunden und 2013 zusammen 1,4 Sekunden, das Ziel sind 2. Davon braucht die Planung rund ein Viertel, den größten Teil braucht die Rechnung der fernen Touren.
+**Tempo.** Eine ruhige Woche und eine Woche im Hochsommer dauern 1963 zusammen rund 1,5 Sekunden und 2013 zusammen 1,1 Sekunden, das Ziel sind 2. Läuft auf dem Rechner nebenher etwas anderes, werden es 1963 auch einmal 2,0 bis 2,5. Für die Probe habe ich das Nachrechnen alter Fixseile auf 20 Tage gekürzt, nur auf meinem Rechner, weil es sonst zu lange dauerte. Die Zeiten hier sind ohne diese Kürzung gemessen. Davon braucht die Planung rund ein Viertel, den größten Teil braucht die Rechnung der fernen Touren.
 
 ## Jeder Punkt aus dem Auftrag
 
@@ -97,13 +97,20 @@ Aus anderen Paketen kam dazu, was ohne sie nicht ging: P84 (Fristen, gebrochenes
 | 8 | Wie gefährlich schätzt man eine Tour von zuhause aus ein? | Eigene Zahlen auf der Skala vom Berg, abgestimmt auf die Beispiele aus der Vorlage zur Einladung |
 | 9 | Wann zieht jemand um? | Wenn dort doppelt so viele lohnende Ziele liegen und das Geld ein halbes Jahr reicht |
 | 10 | Frei, ohne Seil und auf Zeit gibt es bei fernen Touren nicht | Es zählt, wenn die Tour passt und er deutlich besser ist als die Route, Anfrage 67 |
+| 11 | **Eine Prüfung ist rot, weil sie zu lange dauert.** Die Welt mit 1.000 Leuten läuft jetzt über 50 Jahre 23 Minuten, erlaubt sind 20. Alles, was sie misst, passt: Das Tempo bleibt, und der Spielstand wächst nur mit Leuten und Chronik (von 2,8 auf 22,7 MB) | **Noch nicht geändert**, weil die Prüfung allen Themen gehört. Vorschlag: sie mit 700 Leuten laufen lassen, die Grenzen im selben Verhältnis |
 
 ## Was noch fehlt
 
 - **Seiten (Thema 8):** der Schalter, damit der Spieler gefragt wird, die Seite Planung, der Partner im Wochenplan. Anfrage 64.
 - **Abenteuer ohne Klettern:** Andere träumen davon, fahren aber nie hin, weil es dafür keine ferne Rechnung gibt. Anfrage 67.
-@@REST@@
+- **Expeditionen (Thema 5):** echte Kosten, gesperrte Berge, Genehmigungen, Pros und eigene Teams. Anfrage 66.
+- **Dort bleiben ohne neues Ziel (P226).** Anfrage 65.
 
 ## Prüfungen
 
-@@TESTS@@
+23 eigene, alle grün: zehn gegen die Vorlagen in `verfahren/spiel`, zwölf in einer ganzen Welt, dazu Speichern und Laden mit offenen Fragen über anderthalb Jahre. Kein Gesamtlauf, nur was betroffen ist (Welt, Gerüst, Geld, Reisen, Seiten, Texte, Daten, Spielstände).
+
+Zwei sind rot:
+
+- Die 50 Jahre mit 1.000 Leuten, wegen der Dauer, siehe Frage 11.
+- `Tour_und_Karriere_liegen_nebeneinander…`: Eine einzelne Tour sieht nach dem Laden etwas anders aus als vorher. Das kommt aus dem Kern am Berg und steht als Anfrage 70 bei S4e.
