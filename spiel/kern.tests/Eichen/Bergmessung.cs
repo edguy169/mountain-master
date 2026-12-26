@@ -133,6 +133,12 @@ public static class Bergmessung
             if (e.Angriff is { Zurueck: false }) return "Angriff"; var fit = e.Da.Where(q => !q.Hochtraeger && !q.BleibtUnten && q.M.Koerper.Hoehenkrankheit < 46 && Koerperregeln.Schlimmste(q.M.Koerper) < Stufe.Mittel).ToArray();
             if (e.Berg.Wetter(e.Heute) != Phase.Gut || e.Berg.ObenSturm(e.Heute)) return "Wetter"; if (Zu() > 0) return "Verhältnisse"; if (fit.Length < 2) return "Krank"; if (e.NaechstesLager <= e.Fest) return "Aufbau"; if (!e.Voll) return "Vorräte"; return fit.Count(q => !(bool)runde.Invoke(e, new object[] { q })!) < 2 ? "Anpassen" : "Leerlauf";
         }
+        if (spur is not null && Environment.GetEnvironmentVariable("SCHNEE") is not null)
+        {
+            var ka0 = (Expeditionskarte)e.Berg; var v0 = (Vorausschau)typeof(Expeditionskarte).GetFields((System.Reflection.BindingFlags)(-1)).First(f => f.FieldType == typeof(Vorausschau)).GetValue(ka0)!; var gl = k.Gelaende!; var felder = gl.Route(route)!.Felder.Where(f => gl.LawinenHang[f] != 0).Distinct().ToArray(); var je = new double[4]; double cm = 0;
+            for (int d = 0; d < 360; d++) { var t0 = beginn.AddDays(d % 60).AddYears(d / 60); var sch = v0.U.Rechnung.V.Schnee(t0, 5); foreach (int f in felder) je[(int)sch.Lawinenstufe(f)] += 1.0 / felder.Length / 3.6; for (int u = 4; u < 24; u += 8) cm += k.Welt!.Wetter.Um(k.Welt!.Zone, 6500, t0, u).SchneeCm; }
+            spur.WriteLine($"   SCHNEE {b.Name}: {cm / 12:0} cm im Monat, ruhig {je[0]:0.0} mäßig {je[1]:0.0} groß {je[2]:0.0} sehr groß {je[3]:0.0} % der Tage, {felder.Length} Felder");
+        }
         if (spur is not null && Environment.GetEnvironmentVariable("TMPX") is { } tx)
         {
             var ka = (Expeditionskarte)e.Berg; var wer = (IReadOnlyList<Mitglied>)typeof(Expeditionskarte).GetField("_wer", (System.Reflection.BindingFlags)(-1))!.GetValue(ka)!; var vv = (Vorausschau)typeof(Expeditionskarte).GetField("_v", (System.Reflection.BindingFlags)(-1))!.GetValue(ka)!; var dt = beginn.AddDays(int.Parse(tx)).ToDateTime(new TimeOnly(9, 0));
