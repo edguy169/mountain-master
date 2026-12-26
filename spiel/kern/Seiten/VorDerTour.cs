@@ -178,9 +178,11 @@ public sealed class PacklisteSeite : WerteSeite
 {
     public PacklisteSeite(Spielkern kern) : base(kern, Seitennamen.Packliste, "Eine Spalte je Person und eine für das, was am Ausgangspunkt bleibt. Unterwegs öffnen die Rucksäcke dieselbe Seite (P325)",
         new Angabe("auf_tour", Typ.Wahrheit, "ja, wenn man sie unterwegs öffnet"),
-        new Angabe("spalten", Typ.Liste, "je name, gewicht (fertiger Text), zu_viel (ja oder nein), gesicht (fehlt bei der letzten Spalte) und teile mit name und gewicht"))
+        new Angabe("spalten", Typ.Liste, "je name, gewicht (fertiger Text), zu_viel (ja oder nein), gesicht (fehlt bei der letzten Spalte) und teile mit name und gewicht"),
+        new Angabe("tragtiere", Typ.Liste, "leer, wenn es auf dem Weg ins Basislager keine Tragtiere gibt, sonst ein Eintrag: art (Bild), name und traeger (fertige Texte), mehr und weniger (ja, wenn der Knopf geht) und in der Karriere kosten"))
     {
         MitMenue();
+        Auswahl("tragtiere_aendern", "Ein Tragtier mehr oder weniger (Antwort werte)", d => { W.TragtiereAendern(Zahl(d, "richtung")); return null; }, SeitenHilfe.ZeileAendern[1]);
         Auswahl("verschieben", "Ein Teil in eine andere Spalte gezogen (Antwort werte)", d => { W.Verschieben(Zahl(d, "von"), Zahl(d, "teil"), Zahl(d, "nach")); return null; },
             new Angabe("von", Typ.Zahl, "Nummer der Spalte"), new Angabe("teil", Typ.Zahl, "Nummer des Teils darin"), new Angabe("nach", Typ.Zahl, "Nummer der neuen Spalte"));
         Auswahl("neu_packen", "Pack again, die Figur packt noch einmal selbst (Antwort werte)", _ => { W.NeuPacken(); return null; });

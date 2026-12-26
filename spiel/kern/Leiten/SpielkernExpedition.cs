@@ -68,20 +68,21 @@ public sealed partial class Spielkern
     /// <summary>Sie gehen los. Danach <see cref="MarschTag"/>, bis sie da sind.</summary>
     /// <param name="traeger">Aus <see cref="Leiten.Marschregeln.Traeger"/>, was sie nicht selbst tragen.</param>
     /// <param name="ruhetage">Vom Spieler gewählt, null nach dem Charakter des Leiters.</param>
-    public Marsch BeginneAnmarsch(Marschweg weg, IReadOnlyList<Mitglied> leute, int leiter, DateOnly beginn, int traeger, double rationen, int? ruhetage = null)
+    /// <param name="tiere">Gemietete Tragtiere aus <see cref="Leiten.Marschregeln.Kolonne"/>, ihre Führer stecken schon in den Trägern (P349).</param>
+    public Marsch BeginneAnmarsch(Marschweg weg, IReadOnlyList<Mitglied> leute, int leiter, DateOnly beginn, int traeger, double rationen, int? ruhetage = null, int tiere = 0)
     {
         foreach (var l in leute) { Koerperregeln.BeginneTour(l.Koerper, Wuerfel, beginn, weg.StartHoehe); Altere(l.Geher, beginn); }
-        return Marsch = Neu(weg, leute, leiter, beginn, Marschregeln.Gehtage(weg, leute.Count, leute.Min(l => l.Koerper.Koennen(Faehigkeit.Ausdauer)), traeger), traeger, rationen, false, 0, ruhetage);
+        return Marsch = Neu(weg, leute, leiter, beginn, Marschregeln.Gehtage(weg, leute.Count, leute.Min(l => l.Koerper.Koennen(Faehigkeit.Ausdauer)), traeger), traeger, rationen, false, 0, ruhetage, tiere);
     }
     /// <summary>Die Expedition ist zu Ende, es geht heim: zwei Tage packen oder auf die Träger warten, dann ein Fünftel schneller als auf dem Hinweg, mit Verletzten langsamer (P184). Hochträger bleiben hier. Wer noch nachkommt, den treffen sie unterwegs, und er geht mit.</summary>
     public Marsch BeginneRueckmarsch(Marschweg weg, double tageBisBestellt = 0)
     {
-        var x = Expedition ?? throw new InvalidOperationException("Es läuft keine Expedition"); if (x.Stand == Expeditionsstand.Laeuft || x.Da.Any(l => l.Wo > 0)) throw new InvalidOperationException("Es sind noch nicht alle unten"); var (_, _, traeger, warten, gehen) = x.Heimweg(tageBisBestellt, x.Funk); var leute = x.Leute.Where(l => (l.Da || l.M.Lebt && !l.Heim && l.Vermisst is null && l.KommtAm is not null) && !l.Hochtraeger).Select(l => l.M).ToArray(); if (leute.Length == 0) throw new InvalidOperationException("Niemand geht heim");
-        int leiter = leute.Any(l => l.Nummer == x.Leiter) ? x.Leiter : leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Fuehrung))!.Nummer; double essen = x.Lager[0].Rationen; var heute = x.Heute; /* ANNAHME: Liegen bleibt, was sie auf dem Heimweg selbst nicht essen */ BeendeExpedition(Math.Max(0, essen - leute.Length * (gehen + warten + 1))); return Marsch = Neu(weg, leute, leiter, heute, gehen, traeger, essen, true, warten, 0);
+        var x = Expedition ?? throw new InvalidOperationException("Es läuft keine Expedition"); if (x.Stand == Expeditionsstand.Laeuft || x.Da.Any(l => l.Wo > 0)) throw new InvalidOperationException("Es sind noch nicht alle unten"); var (_, _, traeger, warten, gehen, tiere, reiten) = x.Heimweg(tageBisBestellt, x.Funk, Marschregeln, weg.Tier); var leute = x.Leute.Where(l => (l.Da || l.M.Lebt && !l.Heim && l.Vermisst is null && l.KommtAm is not null) && !l.Hochtraeger).Select(l => l.M).ToArray(); if (leute.Length == 0) throw new InvalidOperationException("Niemand geht heim");
+        int leiter = leute.Any(l => l.Nummer == x.Leiter) ? x.Leiter : leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Fuehrung))!.Nummer; double essen = x.Lager[0].Rationen; var heute = x.Heute; /* ANNAHME: Liegen bleibt, was sie auf dem Heimweg selbst nicht essen */ BeendeExpedition(Math.Max(0, essen - leute.Length * (gehen + warten + 1))); return Marsch = Neu(weg, leute, leiter, heute, gehen, traeger, essen, true, warten, 0, tiere, reiten);
     }
-    private Marsch Neu(Marschweg weg, IReadOnlyList<Mitglied> leute, int leiter, DateOnly beginn, double gehtage, int traeger, double rationen, bool heim, int warten, int? ruhetage)
+    private Marsch Neu(Marschweg weg, IReadOnlyList<Mitglied> leute, int leiter, DateOnly beginn, double gehtage, int traeger, double rationen, bool heim, int warten, int? ruhetage, int tiere = 0, int reiten = 0)
     {
-        var chef = leute.First(l => l.Nummer == leiter); return new Marsch(Marschregeln, Leiterregeln, Koerperregeln, Gemuetsregeln, Unterwegs.Regeln, new Marschwetter(Welt!, Marschregeln), weg, leute, leiter, beginn, gehtage, traeger, rationen, Wuerfel, heim, warten, ruhetage, Basislagerregeln.MutMachen(chef.Koerper.Koennen(Faehigkeit.Fuehrung)), Beziehungen);
+        var chef = leute.First(l => l.Nummer == leiter); return new Marsch(Marschregeln, Leiterregeln, Koerperregeln, Gemuetsregeln, Unterwegs.Regeln, new Marschwetter(Welt!, Marschregeln), weg, leute, leiter, beginn, gehtage, traeger, rationen, Wuerfel, heim, warten, ruhetage, Basislagerregeln.MutMachen(chef.Koerper.Koennen(Faehigkeit.Fuehrung)), Beziehungen, tiere, reiten);
     }
     /// <summary>Ein Tag unterwegs, danach wird gespeichert. Steht eine Frage offen, kommt erst <see cref="BeantworteMarschfrage"/>.</summary>
     public void MarschTag(Marschtag? wahl = null) { (Marsch ?? throw new InvalidOperationException("Niemand ist unterwegs")).Tag(wahl); NachEntscheidung(); }

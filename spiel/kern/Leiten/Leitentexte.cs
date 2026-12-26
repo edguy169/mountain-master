@@ -70,7 +70,7 @@ public static class Leitentexte
     };
     private static readonly string[] Marschereignisse =
     {
-        "expedition.marsch_streik", "expedition.marsch_weg_kaputt", "expedition.marsch_sturm_am_pass", "expedition.marsch_krank", "expedition.marsch_kopfweh", "expedition.marsch_last_weg", "expedition.marsch_bleibt_zurueck", "expedition.marsch_wieder_da", "expedition.marsch_zum_arzt", "expedition.marsch_verunglueckt", "expedition.marsch_gestorben", "expedition.marsch_essen_aus", "expedition.marsch_angekommen",
+        "expedition.marsch_streik", "expedition.marsch_weg_kaputt", "expedition.marsch_sturm_am_pass", "expedition.marsch_krank", "expedition.marsch_kopfweh", "expedition.marsch_last_weg", "expedition.marsch_bleibt_zurueck", "expedition.marsch_wieder_da", "expedition.marsch_zum_arzt", "expedition.marsch_verunglueckt", "expedition.marsch_gestorben", "expedition.marsch_essen_aus", "expedition.marsch_angekommen", "expedition.marsch_auf_tier",
     };
     private static readonly string[] Marschwahlen =
     {

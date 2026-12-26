@@ -229,6 +229,15 @@
       d.auf_tour ? B.kopf(t('seite.packliste_rucksaecke'), null, 0, s('packliste', 'menue')) : tourkopf('packliste', 2),
       h('main', '.haupt-ganz.packen', null, [
         h('div', '.spalten', { id: 'spalten' }, d.spalten.map(spalte)),
+        (d.tragtiere || []).map(function (x) { return h('section', '.kasten.tragtiere', { id: 'tragtiere' }, [
+          B.zeichen(x.art, 46, 1.5),
+          h('h2', '', null, t('seite.tier_titel')),
+          B.pfeil(-1, x.name, function (r) { Bruecke.senden('packliste', 'tragtiere_aendern', { richtung: r }); }, 'tier', !x.weniger),
+          h('span', '.zahl', null, x.name),
+          B.pfeil(1, x.name, function (r) { Bruecke.senden('packliste', 'tragtiere_aendern', { richtung: r }); }, 'tier', !x.mehr),
+          h('span', '', null, x.traeger),
+          x.kosten ? h('span', '.kosten', null, x.kosten) : null
+        ]); }),
         B.fuss(d.auf_tour ? null : B.gross(t('seite.packliste_neu_packen'), s('packliste', 'neu_packen')),
           d.auf_tour ? B.gross(t('allgemein.zurueck'), s('packliste', 'zurueck'), 'haupt') : [B.gross(t('allgemein.zurueck'), s('packliste', 'zurueck')), B.gross(t('seite.packliste_los'), s('packliste', 'los'), 'haupt')])
       ])

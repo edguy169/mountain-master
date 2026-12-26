@@ -10,7 +10,7 @@ namespace MountainMaster.Kern.Leiten;
 public enum Marschtag : byte { Gehen, Ruhen, ZweiEtappen }
 
 /// <summary>Was unterwegs passieren kann (P171).</summary>
-public enum Marschereignis : byte { Streik, WegKaputt, SturmAmPass, Krank, Kopfweh, LastWeg, BleibtZurueck, WiederDa, ZumArzt, Verunglueckt, Gestorben, EssenAus, Angekommen }
+public enum Marschereignis : byte { Streik, WegKaputt, SturmAmPass, Krank, Kopfweh, LastWeg, BleibtZurueck, WiederDa, ZumArzt, Verunglueckt, Gestorben, EssenAus, Angekommen, AufTier }
 
 /// <summary>Was man dann tun kann.</summary>
 public enum Marschwahl : byte { MehrZahlen, Verhandeln, Warten, Umweg, Hinueber, Weitergehen, OhneLast, AllePause, Zurueckbleiben, ZumArzt }
@@ -66,7 +66,15 @@ public sealed class Marsch
     /// <summary>Gehtage im Plan, danach richtet sich, wie hoch sie gerade sind.</summary>
     public double Geplant { get; }
     public double Fort { get; private set; }
+    /// <summary>Alle Träger, auch die, die ein Tier führen.</summary>
     public int Traeger { get; private set; }
+    /// <summary>Tragtiere, die gerade mitgehen (P349), und welche es hier oben sind.</summary>
+    public int Tiere { get; private set; }
+    public Tragtier Tier => Tiere > 0 ? R.Auf(Weg.Tier, Hoehe(Fort)) : Tragtier.Keins;
+    /// <summary>So viele Verletzte sitzen auf einem Tier statt seiner Last.</summary>
+    public int Reiten { get; private set; }
+    /// <summary>Was Träger und Tiere bis heute gekostet haben, in M, mit den Tagen zu doppeltem Lohn.</summary>
+    public double Lohn => (TagNr + DoppelterLohn) * (Traeger * R.TraegerAmTag + Tiere * R.TierAmTag(Weg.Tier));
     public double Rationen { get; private set; }
     /// <summary>Was unterwegs verloren ging, in kg.</summary>
     public double Verloren { get; private set; }
@@ -83,9 +91,9 @@ public sealed class Marsch
 
     /// <param name="gehtage">Aus <see cref="Marschregeln.Gehtage"/>, beim Rückmarsch aus <see cref="Leiterregeln.Rueckmarsch"/>.</param>
     /// <param name="ruhetage">So viele Pausen für die Höhe plant der Leiter, null nach seinem Charakter.</param>
-    public Marsch(Marschregeln regeln, Leiterregeln leiten, Koerperregeln koerper, Gemuetsregeln gemuet, Bewegungsregeln bewegung, IMarschwetter wetter, Marschweg weg, IEnumerable<Mitglied> leute, int leiter, DateOnly beginn, double gehtage, int traeger, double rationen, Zufall wurf, bool heimwaerts = false, int wartetage = 0, int? ruhetage = null, double mutMachen = 1, Beziehungen? beziehungen = null)
+    public Marsch(Marschregeln regeln, Leiterregeln leiten, Koerperregeln koerper, Gemuetsregeln gemuet, Bewegungsregeln bewegung, IMarschwetter wetter, Marschweg weg, IEnumerable<Mitglied> leute, int leiter, DateOnly beginn, double gehtage, int traeger, double rationen, Zufall wurf, bool heimwaerts = false, int wartetage = 0, int? ruhetage = null, double mutMachen = 1, Beziehungen? beziehungen = null, int tiere = 0, int reiten = 0)
     {
-        R = regeln; L = leiten; K = koerper; G = gemuet; _bw = bewegung; _wetter = wetter; Weg = weg; Leiter = leiter; Beginn = Heute = beginn; Gehtage = Geplant = gehtage; Traeger = traeger; Rationen = rationen; _w = wurf; Heimwaerts = heimwaerts; Wartetage = wartetage; _mut = mutMachen; _bez = beziehungen; Leute.AddRange(leute.Select(l => new Marschierer(l))); beziehungen?.Verbinde(Leute.Select(l => l.M).ToArray());
+        if (tiere > 0 && weg.Tier == Tragtier.Keins) throw new ArgumentException("Hier gibt es keine Tragtiere", nameof(tiere)); (Tiere, Reiten) = (Math.Min(tiere, traeger), Math.Min(tiere, reiten)); R = regeln; L = leiten; K = koerper; G = gemuet; _bw = bewegung; _wetter = wetter; Weg = weg; Leiter = leiter; Beginn = Heute = beginn; Gehtage = Geplant = gehtage; Traeger = traeger; Rationen = rationen; _w = wurf; Heimwaerts = heimwaerts; Wartetage = wartetage; _mut = mutMachen; _bez = beziehungen; Leute.AddRange(leute.Select(l => new Marschierer(l))); beziehungen?.Verbinde(Leute.Select(l => l.M).ToArray());
         if (!heimwaerts) SetzeRuhetage(ruhetage ?? regeln.Ruhetage(weg, Expeditionsplaner.Charakter(Jetzt(Chef))));
         if (Gehtage <= 0 && Wartetage <= 0) Angekommen = true;
     }
@@ -141,7 +149,7 @@ public sealed class Marsch
         double rest = Gehtage - Fort - (_heute == Marschtag.ZweiEtappen ? 2 : 1); bool sturm = _wetter.Wetter(Heute) == Phase.Sturm;
         if (_heute != Marschtag.Ruhen)
         {
-            if (_w.Random() < R.Streik(Traeger, Weg.Unruhig, rest)) Offen(Marschereignis.Streik); if (_w.Random() < R.WegKaputt(_wetter.Regenzeit(Heute))) Offen(Marschereignis.WegKaputt);
+            if (_w.Random() < R.Streik(Traeger, Weg.Unruhig, rest)) Offen(Marschereignis.Streik); if (_w.Random() < R.WegKaputt(_wetter.Regenzeit(Heute))) { if (Tiere > 0) Tu((Marschereignis.WegKaputt, 0), Marschwahl.Umweg, false); else Offen(Marschereignis.WegKaputt); }
             if (_w.Random() < R.LastWeg(Traeger)) { Verloren += R.LastWegKg; Melde(Marschereignis.LastWeg); } if (sturm && Hoehe(Fort + 1) > R.PassUeber) Offen(Marschereignis.SturmAmPass);
         }
         foreach (var x in Gruppe.ToArray()) Sieh(x); Weiter();
@@ -166,9 +174,10 @@ public sealed class Marsch
         var chef = Jetzt(Chef); bool wagt = chef.Wesen.Hat(Wesen.Waghalsig), eilt = Verspaetung >= R.SpaetAb || !EssenReicht;
         return x.Was switch { Marschereignis.Streik => eilt ? Marschwahl.MehrZahlen : Marschwahl.Verhandeln, Marschereignis.WegKaputt => wagt && eilt ? Marschwahl.Hinueber : Marschwahl.Umweg, Marschereignis.SturmAmPass => wagt ? Marschwahl.Weitergehen : Marschwahl.Warten, Marschereignis.ZumArzt => Marschwahl.ZumArzt, _ => x.Wer == Chef.Nummer ? Marschwahl.AllePause : Marschwahl.Zurueckbleiben };
     }
-    private void Tu((Marschereignis Was, int Wer) q, Marschwahl w)
+    /// <param name="gefragt">Nein, wenn es nichts zu entscheiden gab: Tiere kommen nie über eine kaputte Stelle, sie nehmen immer den Umweg (P349).</param>
+    private void Tu((Marschereignis Was, int Wer) q, Marschwahl w, bool gefragt = true)
     {
-        _offen.Dequeue(); var x = q.Wer == 0 ? null : Von(q.Wer);
+        if (gefragt) _offen.Dequeue(); var x = q.Wer == 0 ? null : Von(q.Wer);
         switch (w)
         {
             case Marschwahl.MehrZahlen: DoppelterLohn++; break;
@@ -190,7 +199,7 @@ public sealed class Marsch
     /// <summary>Er bleibt zurück und kommt nach, oder er wird zum nächsten Arzt gebracht. Allein bleibt er nie (P171). ANNAHME: Gibt es Träger, geht einer von ihnen mit, sonst einer aus der Gruppe.</summary>
     private void Lass(Marschierer x, bool arzt)
     {
-        var mit = Traeger > 0 ? null : Gruppe.Where(o => o != x && o != Chef).MaxBy(o => o.M.Naehe(x.Nummer)); if (Traeger > 0) Traeger--; else if (mit is null) { _pause = true; return; }          // ohne Begleiter warten alle
+        var mit = Traeger > 0 ? null : Gruppe.Where(o => o != x && o != Chef).MaxBy(o => o.M.Naehe(x.Nummer)); if (Traeger > 0) { Traeger--; if (arzt && Tiere > 0) { Tiere--; Melde(Marschereignis.AufTier, x.Nummer); } } else if (mit is null) { _pause = true; return; }          // ohne Begleiter warten alle
         x.Begleiter = mit?.Nummer ?? 0; x.Fort = Fort; if (mit is not null) { mit.Fort = Fort; (mit.Begleitet, mit.GehtNach, mit.Hinab) = (!arzt, arzt, arzt); _bez?.Trage(new Beziehungsfolge(Heute, mit.Nummer, x.Nummer, Folgeart.Geholfen)); }
         x.Aufgegeben = arzt; x.Zurueck = !arzt; Melde(arzt ? Marschereignis.ZumArzt : Marschereignis.BleibtZurueck, x.Nummer);
     }
@@ -245,14 +254,14 @@ public sealed class Marsch
 
     public JsonObject Speichern(Func<Mitglied, JsonObject> mitglied) => new()
     {
-        ["weg"] = JsonSerializer.SerializeToNode(Weg), ["heim"] = Heimwaerts, ["leiter"] = Leiter, ["tage"] = new JsonArray(Beginn.DayNumber, Heute.DayNumber), ["zahlen"] = new JsonArray(Gehtage, Geplant, Fort, Rationen, Verloren), ["ganze"] = new JsonArray(Traeger, DoppelterLohn, Wartetage, _genommen, (int)_heute), ["ja"] = new JsonArray(_gestern2, _pause, Angekommen),
+        ["weg"] = JsonSerializer.SerializeToNode(Weg), ["heim"] = Heimwaerts, ["leiter"] = Leiter, ["tage"] = new JsonArray(Beginn.DayNumber, Heute.DayNumber), ["zahlen"] = new JsonArray(Gehtage, Geplant, Fort, Rationen, Verloren), ["ganze"] = new JsonArray(Traeger, DoppelterLohn, Wartetage, _genommen, (int)_heute, Tiere, Reiten), ["ja"] = new JsonArray(_gestern2, _pause, Angekommen),
         ["ruhe"] = new JsonArray(Ruhetage.Select(r => (JsonNode?)r).ToArray()), ["offen"] = new JsonArray(_offen.Select(q => (JsonNode?)new JsonArray((int)q.Was, q.Wer)).ToArray()), ["geredet"] = new JsonArray(_geredet.Select(q => (JsonNode?)new JsonArray(q.Key, q.Value)).ToArray()),
         ["leute"] = new JsonArray(Leute.Select(x => (JsonNode?)new JsonObject { ["m"] = mitglied(x.M), ["fort"] = x.Fort, ["mit"] = x.Begleiter, ["ja"] = new JsonArray(x.Zurueck, x.Begleitet, x.Aufgegeben, x.OhneLast, x.Gefragt, x.GehtNach, x.Hinab) }).ToArray()),
     };
     public static Marsch Laden(JsonObject o, Marschregeln regeln, Leiterregeln leiten, Koerperregeln koerper, Gemuetsregeln gemuet, Bewegungsregeln bewegung, IMarschwetter wetter, Zufall wurf, Func<JsonObject, Mitglied> mitglied, double mutMachen = 1, Beziehungen? beziehungen = null)
     {
         static T L<T>(JsonNode? n) => n.Deserialize<T>()!; var z = L<double[]>(o["zahlen"]); var i = L<int[]>(o["ganze"]); var j = L<bool[]>(o["ja"]); var t = L<int[]>(o["tage"]); var l = o["leute"]!.AsArray().Select(x => (O: x!.AsObject(), M: mitglied(x["m"]!.AsObject()))).ToArray();
-        var m = new Marsch(regeln, leiten, koerper, gemuet, bewegung, wetter, L<Marschweg>(o["weg"]), l.Select(x => x.M), L<int>(o["leiter"]), DateOnly.FromDayNumber(t[0]), z[1], i[0], z[3], wurf, L<bool>(o["heim"]), i[2], 0, mutMachen, beziehungen) { Gehtage = z[0], Fort = z[2], Verloren = z[4], DoppelterLohn = i[1], Heute = DateOnly.FromDayNumber(t[1]), Angekommen = j[2], _genommen = i[3], _heute = (Marschtag)i[4], _gestern2 = j[0], _pause = j[1] };
+        var m = new Marsch(regeln, leiten, koerper, gemuet, bewegung, wetter, L<Marschweg>(o["weg"]), l.Select(x => x.M), L<int>(o["leiter"]), DateOnly.FromDayNumber(t[0]), z[1], i[0], z[3], wurf, L<bool>(o["heim"]), i[2], 0, mutMachen, beziehungen, i.Length > 5 ? i[5] : 0, i.Length > 6 ? i[6] : 0) { Gehtage = z[0], Fort = z[2], Verloren = z[4], DoppelterLohn = i[1], Heute = DateOnly.FromDayNumber(t[1]), Angekommen = j[2], _genommen = i[3], _heute = (Marschtag)i[4], _gestern2 = j[0], _pause = j[1] };
         m.Ruhetage.Clear(); m.Ruhetage.AddRange(L<double[]>(o["ruhe"])); foreach (var q in o["offen"]!.AsArray()) { var a = L<int[]>(q); m._offen.Enqueue(((Marschereignis)a[0], a[1])); } foreach (var q in o["geredet"]!.AsArray()) { var a = L<int[]>(q); m._geredet[a[0]] = a[1]; }
         for (int n = 0; n < l.Length; n++) { var x = m.Leute[n]; var b = L<bool[]>(l[n].O["ja"]); (x.Fort, x.Begleiter, x.Zurueck, x.Begleitet, x.Aufgegeben, x.OhneLast, x.Gefragt, x.GehtNach, x.Hinab) = (L<double>(l[n].O["fort"]), L<int>(l[n].O["mit"]), b[0], b[1], b[2], b[3], b[4], b[5], b[6]); } return m;
     }

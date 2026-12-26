@@ -6,7 +6,8 @@ namespace MountainMaster.Kern.Leiten;
 /// <summary>Ein Weg vom letzten Ort mit Straße oder Flugplatz zum Basislager in einem bestimmten Jahr (P74, P171).</summary>
 /// <param name="Gehtage">Reine Gehtage mit Trägern, ohne Pausen.</param>
 /// <param name="Unruhig">Im Karakorum streiken Träger doppelt so oft.</param>
-public sealed record Marschweg(string Basislager, string Start, double StartHoehe, double Hoehe, double Gehtage, bool Unruhig = false);
+/// <param name="Tier">Welche Tragtiere man dort mieten kann (P349).</param>
+public sealed record Marschweg(string Basislager, string Start, double StartHoehe, double Hoehe, double Gehtage, bool Unruhig = false, Tragtier Tier = Tragtier.Keins);
 
 /// <summary>Was der Weg vom Wetter braucht.</summary>
 public interface IMarschwetter
@@ -17,7 +18,7 @@ public interface IMarschwetter
 }
 
 /// <summary>Zahlen und Wege für Anmarsch und Rückmarsch (P74, P171, P184), aus daten/expedition.json und daten/anmarsch.json. Ohne eigenen Stand.</summary>
-public sealed class Marschregeln
+public sealed partial class Marschregeln
 {
     private readonly JsonElement _wege; private readonly double _jeM, _ueberM, _flugM, _kleinMal, _regenMal, _regenAb, _krankWoche, _grobSturm, _grobSturmAb; private readonly Dictionary<Reserve, double> _pauseMal; private readonly int _kleinLeute, _kleinAusdauer, _grobLeute;
     public double TraegerKg { get; } public int StreikAb { get; } public double Verhandeln { get; } public int WegWert { get; } public double LastWegKg { get; } public double ZweiEtappenUnter { get; } public double SpaetAb { get; } public double GehenStunden { get; } public double Last { get; } public double PassUeber { get; } public double LangeKrankAb { get; } public int[] UmwegTage { get; }
@@ -25,7 +26,7 @@ public sealed class Marschregeln
 
     public Marschregeln(JsonElement expedition, JsonElement anmarsch)
     {
-        static double Z(JsonElement o, string n) => o.GetProperty(n).GetDouble(); _wege = anmarsch.GetProperty("basislager"); var a = expedition.GetProperty("anmarsch");
+        static double Z(JsonElement o, string n) => o.GetProperty(n).GetDouble(); _wege = anmarsch.GetProperty("basislager"); var a = expedition.GetProperty("anmarsch"); LiesTiere(a, out _yakAb, out double amTag, out double jeKopf); (TraegerAmTag, KgJeKopf) = (amTag, jeKopf);
         _jeM = Z(a, "pause_je_m"); _ueberM = Z(a, "pause_ueber_m"); _pauseMal = a.GetProperty("pause_mal").EnumerateObject().ToDictionary(p => Enum.Parse<Reserve>(p.Name), p => p.Value.GetDouble()); _flugM = Z(a, "flugplatz_m"); _kleinLeute = (int)Z(a, "klein_leute"); _kleinAusdauer = (int)Z(a, "klein_ausdauer"); _kleinMal = Z(a, "klein_mal"); TraegerKg = Z(a, "traeger_kg");
         var s = a.GetProperty("streik"); StreikAb = (int)Z(s, "ab_traegern"); _streik = Z(s, "je_tag"); _streikKarakorum = Z(s, "karakorum"); _letzteTage = Z(s, "letzte_tage"); _letzteMal = Z(s, "letzte_mal"); Verhandeln = Z(s, "verhandeln_je_fuehrung");
         s = a.GetProperty("weg_kaputt"); _wegWeg = Z(s, "je_tag"); _wegWegRegen = Z(s, "regenzeit"); UmwegTage = s.GetProperty("umweg_tage").EnumerateArray().Select(x => x.GetInt32()).ToArray(); WegWert = (int)Z(s, "wert"); s = a.GetProperty("last_weg"); _lastWeg = Z(s, "je_tag"); LastWegKg = Z(s, "kg");
@@ -45,7 +46,7 @@ public sealed class Marschregeln
         {
             if (b.GetProperty("basislager").GetString() != basislager) continue; JsonElement? s = null, f = null; foreach (var x in b.GetProperty("start").EnumerateArray()) if (x.GetProperty("ab").GetInt32() <= jahr) s = x; if (flug) foreach (var x in b.GetProperty("flug").EnumerateArray()) if (x.GetProperty("ab").GetInt32() <= jahr) f = x;
             if (s is null && f is null) return null; double h = b.GetProperty("hoehe_m").GetDouble();
-            return f is { } fl ? new(basislager, fl.GetProperty("ziel").GetString()!, Math.Min(_flugM, h), h, fl.GetProperty("gehtage").GetDouble(), unruhig) : new(basislager, s!.Value.GetProperty("ort").GetString()!, s.Value.GetProperty("hoehe_m").GetDouble(), h, s.Value.GetProperty("gehtage").GetDouble(), unruhig);
+            return f is { } fl ? new(basislager, fl.GetProperty("ziel").GetString()!, Math.Min(_flugM, h), h, fl.GetProperty("gehtage").GetDouble(), unruhig, Tier(b)) : new(basislager, s!.Value.GetProperty("ort").GetString()!, s.Value.GetProperty("hoehe_m").GetDouble(), h, s.Value.GetProperty("gehtage").GetDouble(), unruhig, Tier(b));
         }
         return null;
     }

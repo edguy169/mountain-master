@@ -60,7 +60,19 @@ public sealed partial class Spielkern
     public Abenteuer.Abenteuer BeginneAbenteuer(string ziel, DateOnly los, IReadOnlyList<Mitglied> leute, int? leiter = null, IReadOnlyList<int>? nachschub = null, int? kamele = null, double? rationen = null, bool funk = true, long? saat = null, bool schlitten = true, Wasserwahl wasser = Wasserwahl.Fragen)
     {
         var karte = Abenteuerkarte(ziel); _abenteuerSaat = saat ?? Wuerfel.RandInt(1, int.MaxValue); var stand = Abenteuerbuch.Von(ziel); var t = new Abenteuer.Abenteuer(karte, Abenteuerumfeld, new(new Wetter(Daten!["wetter"], _abenteuerSaat), Wetterzone(ziel)), AbenteuerRettung(karte, los.Year), los, stand.Begangen == 0, Wuerfel, Beziehungen) { Bezahlt = Einsaetze.Add, Schlitten = schlitten, Wasserwahl = wasser };
-        t.Beginne(leute, leiter ?? leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Fuehrung))!.Nummer, nachschub ?? Kern.Abenteuer.Abenteuer.Bestellbar(karte, los.Year).Select(o => o.Nr).ToArray(), kamele, rationen, funk); Abenteuer = t; return t;
+        t.Beginne(leute, leiter ?? leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Fuehrung))!.Nummer, nachschub ?? Kern.Abenteuer.Abenteuer.Bestellbar(karte, los.Year).Select(o => o.Nr).ToArray(), kamele, rationen, funk); Abenteuer = t; KaufeKamele(t); return t;
+    }
+    /// <summary>In der Karriere kaufen sie ihre Kamele vorher (P349). ANNAHME: Alle teilen sich den Preis und am Ende das Geld zurück. Bei einem einzelnen Abenteuer kostet nichts.</summary>
+    private void KaufeKamele(Abenteuer.Abenteuer t)
+    {
+        if (Karrierewelt is not { } k) return; int n = t.Gruppen.Sum(g => g.Kamele); var wer = t.Gruppen.SelectMany(g => g.Leute).Select(l => l.Nummer).Where(k.Bestand.Lebt).ToArray(); if (n == 0 || wer.Length == 0) return;
+        foreach (int w in wer) k.Geld.Muss(w, (int)Math.Ceiling(n * Abenteuerregeln.KamelKauf / wer.Length), Karriere.Zahlgrund.Sonstiges);
+    }
+    /// <summary>Für jedes Kamel, das noch lebt, bekommen sie die Hälfte zurück. ANNAHME: Wer geholt wird, lässt seine Kamele zurück.</summary>
+    private void VerkaufeKamele(Abenteuer.Abenteuer t)
+    {
+        if (Karrierewelt is not { } k) return; int n = t.Gruppen.Where(g => g.Stand is Abenteuerstand.AmZiel or Abenteuerstand.Aufgegeben).Sum(g => g.Kamele); var wer = t.Gruppen.SelectMany(g => g.Lebende).Select(l => l.Nummer).Distinct().Where(k.Bestand.Lebt).ToArray(); if (n == 0 || wer.Length == 0) return;
+        foreach (int w in wer) k.Geld.Bekomme(w, (int)(n * Abenteuerregeln.KamelKauf * Abenteuerregeln.KamelZurueck / wer.Length), Karriere.Einnahme.Verkauf);
     }
     /// <summary>Wer von außen kommt (P151). An den Polen kommt selten jemand, sobald es dort Flüge gibt (S8.1, Frage 18).</summary>
     public Rettungsdienst AbenteuerRettung(Abenteuerkarte karte, int jahr) { var d = Notfallregeln.Dienst(Notfallregeln.Region(karte.Nr), jahr); return d.Stufe == Rettungsstufe.Niemand && Abenteuerregeln.Gefahr.RettungAb(karte.Ziel) is { } ab && jahr >= ab ? d with { Stufe = Rettungsstufe.Selten } : d; }
@@ -88,7 +100,7 @@ public sealed partial class Spielkern
     /// <summary>Das Abenteuer ist vorbei: Es kommt ins Buch, und jeder, der am Ziel ist, bekommt seinen Wert.</summary>
     public IReadOnlyList<Personenwert> BeendeAbenteuer()
     {
-        var t = Abenteuer ?? throw new InvalidOperationException("Es läuft kein Abenteuer"); if (!t.Fertig) throw new InvalidOperationException("Es sind noch Leute unterwegs"); var wert = Abenteuerwert.Alle(t, Abenteuerbuch, Wertregeln); Abenteuerwert.Trage(t, Abenteuerbuch, Wertregeln); Abenteuer = null; NachEntscheidung(); return wert;
+        var t = Abenteuer ?? throw new InvalidOperationException("Es läuft kein Abenteuer"); if (!t.Fertig) throw new InvalidOperationException("Es sind noch Leute unterwegs"); var wert = Abenteuerwert.Alle(t, Abenteuerbuch, Wertregeln); Abenteuerwert.Trage(t, Abenteuerbuch, Wertregeln); VerkaufeKamele(t); Abenteuer = null; NachEntscheidung(); return wert;
     }
 
     private void SpeichereAbenteuer(JsonObject stand)

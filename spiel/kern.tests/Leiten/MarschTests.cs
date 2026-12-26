@@ -11,7 +11,7 @@ namespace MountainMaster.Tests.Leiten;
 /// <summary>Anmarsch und Rückmarsch Tag für Tag (P74, P78, P171, P184).</summary>
 public static class MarschTests
 {
-    private static Spielkern Am(long saat = 1) { var k = KletterHilfe.Neu(saat); if (!k.Betrete(Ort.Eiger).Ok) throw new InvalidOperationException("Gegend"); k.BaueWelt(1963, saat); return k; }
+    internal static Spielkern Am(long saat = 1) { var k = KletterHilfe.Neu(saat); if (!k.Betrete(Ort.Eiger).Ok) throw new InvalidOperationException("Gegend"); k.BaueWelt(1963, saat); return k; }
     public static List<Mitglied> Leute(Spielkern k, int zahl, int spieler = -1, int koennen = 6)
     {
         var l = new List<Mitglied>(); for (int i = 0; i < zahl; i++) { var kl = k.NeuerKletterer(new Vorlage(Schwerpunkt.Hoehe, Vorlagenstufe.SehrGut), 1963).Fertig(k.Kartei, k.Wuerfel); for (int f = 0; f < 10; f++) kl[(Faehigkeit)f] = koennen; var m = k.Mitglied(kl.Nummer, Ausstattung.Neueste(k.Welt!.Jahr, Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Helm, Teil.Felssicherung, "biwaksack", "schlafsack"), 6); l.Add(new Mitglied(m.Geher, m.Wesen) { Blick = m.Blick, Karte = m.Karte, Ziel = Zielgewicht.Gross, Spieler = i == spieler, Vertraut = m.Vertraut, Mag = m.Mag }); }
@@ -59,10 +59,11 @@ public static class MarschTests
         }
         Console.WriteLine($"       gefragt: {string.Join(", ", gefragt.Select(x => $"{x.Key} {x.Value}"))}"); Ist.Wahr(gefragt.Count >= 3, "verschiedene Fragen"); Ist.Gleich(3, gleich, "dreimal gespeichert");
 
-        static void Gleich_weiter(Spielkern k, int i)
-        {
-            string text = JsonSerializer.Serialize(k.Speicherstand()); Spielkern Neu() { var b = KletterHilfe.Neu(1); b.Uebernehme(JsonSerializer.Deserialize<Spielstand>(text)!); return b; } using var a = Neu(); using var b = Neu(); Ist.Gleich(text, JsonSerializer.Serialize(a.Speicherstand()), "geladen und wieder gespeichert ist dasselbe");
-            string Weiter(Spielkern q) { int n = 0; while (!q.Marsch!.Angekommen && n++ < 200) { if (q.Marsch.Frage is { } f) q.BeantworteMarschfrage(f.Wahlen[0]); else q.MarschTag(); } return JsonSerializer.Serialize(q.Speicherstand()); } Ist.Gleich(Weiter(a), Weiter(b), "beide gehen gleich weiter");
-        }
+    }
+
+    internal static void Gleich_weiter(Spielkern k, int i)
+    {
+        string text = JsonSerializer.Serialize(k.Speicherstand()); Spielkern Neu() { var b = KletterHilfe.Neu(1); b.Uebernehme(JsonSerializer.Deserialize<Spielstand>(text)!); return b; } using var a = Neu(); using var b = Neu(); Ist.Gleich(text, JsonSerializer.Serialize(a.Speicherstand()), "geladen und wieder gespeichert ist dasselbe");
+        string Weiter(Spielkern q) { int n = 0; while (!q.Marsch!.Angekommen && n++ < 200) { if (q.Marsch.Frage is { } f) q.BeantworteMarschfrage(f.Wahlen[0]); else q.MarschTag(); } return JsonSerializer.Serialize(q.Speicherstand()); } Ist.Gleich(Weiter(a), Weiter(b), "beide gehen gleich weiter");
     }
 }

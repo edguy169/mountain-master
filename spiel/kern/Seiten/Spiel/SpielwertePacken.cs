@@ -1,5 +1,6 @@
 using System.Text.Json.Nodes;
 using MountainMaster.Kern.Bewegung;
+using MountainMaster.Kern.Karriere.Zeit;
 using MountainMaster.Kern.Leiten;
 using MountainMaster.Kern.Linien;
 using Teil = MountainMaster.Kern.Bewegung.Teil;
@@ -14,7 +15,7 @@ public sealed partial class Spielwerte
     /// <summary>Die Linie, die man vorhat.</summary>
     private Planlinie Planlinie => _z.Linien.Gewaehlt ?? new Planlinie { Route = _z.Route, Gegend = _z.Gebiet, Ziel = _z.Berg };
 
-    public void NeuPacken() { if (_t.Laeuft) return; Sicher(); _z.Packliste = null; Packe(); }
+    public void NeuPacken() { if (_t.Laeuft) return; Sicher(); _z.Packliste = null; _z.Tragtiere = null; Packe(); }
     /// <summary>Hat sich an Route, Zeit oder Team etwas geändert, wird neu gepackt. Sonst bleibt, was der Spieler verschoben hat.</summary>
     private void Packe()
     {
@@ -46,7 +47,7 @@ public sealed partial class Spielwerte
     {
         Sicher(); if (!_t.Laeuft) Packe(); var leute = _t.Laeuft ? Seilschaft.Select(m => m.Nummer).ToList() : _z.Teams[0].Leute; var packs = _t.Laeuft ? Rucksaecke() : _z.Packliste ?? leute.Select(_ => new List<Packstueck>()).Append(new()).ToList();
         bool karte = _t.Laeuft || Betritt(); double hoch = karte && _kern.Gelaende is { } g && _kern.Ansicht.LinieAus(Planlinie) is var l ? l.Felder.Max(f => (double)g.Z[f]) : Berg.Hoehe; var kann = karte ? Kann(leute.Select(K).ToArray(), hoch) : leute.Select(_ => double.MaxValue).ToArray(); bool gezogen = packs.Any(p => p.Any(x => x.Teil == Teil.Nachzug));
-        return new JsonObject
+        var aus = new JsonObject
         {
             ["auf_tour"] = _t.Laeuft,
             ["spalten"] = Liste(packs.Select((teile, i) =>
@@ -55,7 +56,25 @@ public sealed partial class Spielwerte
                 if (person) o["gesicht"] = Gesicht(leute[i]); return o;
             })),
         };
+        aus["tragtiere"] = Kolonnenseite() is { } tiere ? new JsonArray(tiere) : new JsonArray(); return aus;
     }
+
+    // ---- Tragtiere auf dem Anmarsch (P349) -----------------------------------------------------------------------------------------------
+
+    /// <summary>Der Weg ins Basislager und wer dort hinträgt. null, wenn sie kein Basislager haben, es dort keine Tiere gibt oder sie schon oben sind.</summary>
+    private (Kern.Karriere.Anmarschauskunft Weg, Kolonne Kolonne)? AufDemAnmarsch()
+    {
+        if (_t.Laeuft || !MitLagern || _kern.Karriereregeln is not { } r || !r.Berge.Alle.Any(b => b.Id == _z.Berg)) return null; var m = _kern.Marschregeln; var weg = Zielregeln.Von(r).Anmarsch(_z.Berg, _z.Jahr, false, m).Weg;
+        return weg.Tier == Tragtier.Keins || weg.Gehtage <= 0 ? null : (weg, m.Kolonne(m.KgJeKopf * _z.Teams[0].Leute.Count, weg.Tier, _z.Tragtiere));
+    }
+    private JsonObject? Kolonnenseite()
+    {
+        if (AufDemAnmarsch() is not var (weg, k)) return null; var m = _kern.Marschregeln; var art = m.Auf(weg.Tier, weg.Hoehe); string Name(Tragtier a, int n) => T("seite.tier_" + Marschregeln.Kennung(a) + (n == 1 ? "_eins" : ""), ("zahl", Fmt.Zahl(n)));
+        var o = new JsonObject { ["art"] = Marschregeln.Kennung(art), ["name"] = Name(art, k.Tiere), ["traeger"] = T(k.Traeger == 1 ? "seite.tier_traeger_eins" : "seite.tier_traeger", ("zahl", Fmt.Zahl(k.Traeger))), ["mehr"] = m.Kolonne(m.KgJeKopf * _z.Teams[0].Leute.Count, weg.Tier, k.Tiere + 1).Tiere > k.Tiere, ["weniger"] = k.Tiere > 0 };
+        if (_kern.Karrierewelt is not null) o["kosten"] = T("seite.tier_kosten", ("betrag", Fmt.Zahl(k.AmTag * (weg.Gehtage + weg.Ruhetage))));      // bei einer einzelnen Tour kostet nichts
+        return o;
+    }
+    public void TragtiereAendern(int richtung) { if (AufDemAnmarsch() is var (_, k)) _z.Tragtiere = Math.Max(0, k.Tiere + Math.Sign(richtung)); }
 
     public void Verschieben(int von, int teil, int nach)
     {

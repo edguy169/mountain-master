@@ -257,11 +257,11 @@ public sealed partial class Expedition
     private void Baue(List<Expeditionsteilnehmer> t, int lager) { if (lager is > 0 && lager <= Letztes) { Lager[lager].Steht = false; Melde("berg.abbau", 12, lager, werte: new[] { Ort(lager) }, dazu: Nr(t)); } }
 
     /// <summary>Was sie herunterholen, was oben bleibt und wie es heimgeht. Erst, wenn die Expedition zu Ende ist.</summary>
-    public (IReadOnlyList<(int Lager, double Kg)> Holt, IReadOnlyList<(int Lager, double Kg)> Bleibt, int Traeger, int Wartetage, int Gehtage) Heimweg(double tageBisBestellt = 0, bool funk = false)
+    public (IReadOnlyList<(int Lager, double Kg)> Holt, IReadOnlyList<(int Lager, double Kg)> Bleibt, int Traeger, int Wartetage, int Gehtage, int Tiere, int Getragen) Heimweg(double tageBisBestellt = 0, bool funk = false, Marschregeln? marsch = null, Tragtier tier = Tragtier.Keins)
     {
         var chef = Jetzt(Chef.M.Lebt ? Chef : Leute.First(l => l.M.Lebt)); var oben = Enumerable.Range(1, Letztes).Reverse().Where(i => Lager[i].Steht).Select(i => { var b = Berg.Etappe(i - 1, Heute, false); return new Leiterregeln.Abbaulager(i, Lager[i].MaterialKg + Lager[i].Flaschen * FlascheKg, E.Gefahr(chef, Sicht(b, chef, 2)), 1); }).ToArray();
         var (holt, bleibt) = L.Abbauen(chef, oben, Math.Max(0, TageUebrig), Da.Select(Jetzt).ToArray()); foreach (var (i, _) in holt) Melde("berg.abbau", 12, i, werte: new[] { Ort(i) });
-        int getragen = Da.Count(x => x.M.Koerper.Gehen.Kann == Kann.GehtNicht), geht = Da.Count(x => x.M.Koerper.Gehen.Kann == Kann.NurGestuetzt); var (tr, warten, gehen) = L.Rueckmarsch(Gehtage, Lager[0].MaterialKg + holt.Sum(h => h.Kg), getragen, geht, tageBisBestellt, funk); return (holt, bleibt, tr, warten, gehen);
+        int getragen = Da.Count(x => x.M.Koerper.Gehen.Kann == Kann.GehtNicht), geht = Da.Count(x => x.M.Koerper.Gehen.Kann == Kann.NurGestuetzt); var (tr, tiere, warten, gehen) = L.Rueckmarsch(Gehtage, Lager[0].MaterialKg + holt.Sum(h => h.Kg), getragen, geht, tageBisBestellt, funk, marsch, tier); return (holt, bleibt, tr, warten, gehen, tiere, Math.Min(tiere, getragen));
     }
 
     // ---- Der Spieler als Mitglied (P68, P119) -----------------------------------------------------------------------------------------------------------------------------

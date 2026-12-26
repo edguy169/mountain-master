@@ -23,7 +23,7 @@ public sealed record Abenteuerangabe(string Ziel, string Kurz, Abenteuerart Art,
 /// <summary>Zahlen und Regeln der Abenteuer aus daten/abenteuer.json (P344). Ohne eigenen Stand. Alles, was es am Berg schon gibt, steht nicht hier, sondern kommt aus <see cref="Abenteuerumfeld"/>.</summary>
 public sealed class Abenteuerregeln
 {
-    public double GehenStunden { get; } public int PauseAlle { get; } public double SchlittenMal { get; } public double WasserKg { get; } public double KamelKg { get; } public int DorfAlle { get; } public double SkiSpalten { get; }
+    public double GehenStunden { get; } public int PauseAlle { get; } public double SchlittenMal { get; } public double WasserKg { get; } public double KamelKg { get; } public double KamelKauf { get; } public double KamelZurueck { get; } public int DorfAlle { get; } public double SkiSpalten { get; }
     /// <summary>ANNAHME: So viele Tage mit schlechter Sicht zählen beim Verirren wie eine Stelle am Berg.</summary>
     public double VerfehltJeTag { get; }
     /// <summary>ANNAHME: Unter diese Energie geht niemand freiwillig, darunter ist man völlig erschöpft.</summary>
@@ -46,7 +46,7 @@ public sealed class Abenteuerregeln
     public Abenteuerregeln(JsonElement d, JsonElement entscheiden)
     {
         static double Z(JsonElement e, string n) => e.GetProperty(n).GetDouble(); static int G(JsonElement e, string n, int sonst) => e.TryGetProperty(n, out var v) ? v.GetInt32() : sonst;
-        var t = d.GetProperty("tag"); GehenStunden = Z(t, "gehen_stunden"); PauseAlle = (int)Z(t, "pause_alle_tage"); SchlittenMal = Z(d, "schlitten_mal"); var w = d.GetProperty("wasser"); WasserKg = Z(w, "kg_je_tag"); double brunnen = Z(w, "brunnen_km"); KamelKg = Z(d, "kamel_kg"); DorfAlle = (int)Z(d, "dorf_alle_tage"); SkiSpalten = Z(d, "ski_spalten_mal");
+        var t = d.GetProperty("tag"); GehenStunden = Z(t, "gehen_stunden"); PauseAlle = (int)Z(t, "pause_alle_tage"); SchlittenMal = Z(d, "schlitten_mal"); var w = d.GetProperty("wasser"); WasserKg = Z(w, "kg_je_tag"); double brunnen = Z(w, "brunnen_km"); KamelKg = Z(d, "kamel_kg"); KamelKauf = Z(d, "kamel_kauf"); KamelZurueck = Z(d, "kamel_zurueck"); DorfAlle = (int)Z(d, "dorf_alle_tage"); SkiSpalten = Z(d, "ski_spalten_mal");
         var a = d.GetProperty("annahmen"); VerfehltJeTag = Z(a, "verfehlt_je_tag"); EnergieMindestens = Z(a, "energie_mindestens"); LosUm = Z(a, "los_um"); ReserveTage = Z(a, "reserve_tage"); HeissLosUm = Z(a, "heiss_los_um"); HeissAb = Z(a, "heiss_ab_grad"); MedizinJePerson = (int)Z(a, "medizin_je_person"); KlimaJahre = (int)Z(a, "klima_jahre");
         foreach (var b in d.GetProperty("boden").EnumerateObject()) if (b.Value.ValueKind == JsonValueKind.Object) _boden[b.Name] = new(Enum.Parse<Untergrund>(b.Value.GetProperty("boden").GetString()!), b.Value.TryGetProperty("schnee", out var s) ? Enum.Parse<Schneestufe>(s.GetString()!) : Schneestufe.Keiner, b.Value.TryGetProperty("eis", out var e) && e.GetBoolean());
         foreach (var g in d.GetProperty("gefahren").EnumerateObject()) if (g.Name != "_") _gefahren[g.Name] = g.Value.ValueKind == JsonValueKind.Null ? null : g.Value.GetString();

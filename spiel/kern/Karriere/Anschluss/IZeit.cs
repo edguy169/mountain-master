@@ -25,7 +25,8 @@ public sealed record Frachtauskunft(double JeKg, int TageVon, int TageBis);
 /// <param name="Ruhetage">Pausen für die Höhe, wie ein gewöhnlicher Leiter sie plant (P171).</param>
 /// <param name="Flug">Preis des ganzen Flugs dorthin, 0 zu Fuß. In eine Maschine passen vier Leute.</param>
 /// <param name="Hubschrauber">Der Flug endet erst im Basislager.</param>
-public sealed record Anmarschauskunft(string Basislager, string Start, double StartHoehe, double Hoehe, double Gehtage, int Ruhetage, int Flug = 0, bool Hubschrauber = false);
+/// <param name="Tier">Welche Tragtiere man dort mieten kann (P349), nie, wenn der Weg über einen Gletscher führt.</param>
+public sealed record Anmarschauskunft(string Basislager, string Start, double StartHoehe, double Hoehe, double Gehtage, int Ruhetage, int Flug = 0, bool Hubschrauber = false, Leiten.Tragtier Tier = Leiten.Tragtier.Keins);
 
 /// <summary>Wie sicher eine Gegend gerade ist (P76).</summary>
 public enum Unsicherheit : byte { Sicher, Schutzgeld, Unsicher, Krieg }

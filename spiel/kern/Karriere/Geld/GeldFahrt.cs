@@ -65,7 +65,9 @@ public sealed partial class Geldthema
         double fracht = d.GetProperty("uebergepaeck_kg").GetDouble() / 4 * K.Zeit.Fracht(leiter, ziel, abreise, false).JeKg;
         l.Add(new(Zahlgrund.Ausruestung, (int)Math.Round(material * leute + P("funkstation") + d.GetProperty("handgeraete").GetInt32() * P("handgeraet"))));
         // Mit Krieg in der Gegend kosten Träger das Doppelte (P76)
-        l.Add(new(Zahlgrund.Traeger, (int)Math.Round(d.GetProperty("traeger_je_kopf").GetDouble() * leute * (K.Zeit.Sicherheit(ziel, abreise) == Unsicherheit.Krieg ? 2 : 1))));
+        // Wo es Tragtiere gibt, mietet jeder Leiter welche, mit Yaks spart man ein Drittel (P349)
+        double mitTieren = K.Kern.Marschregeln.KostenMal(K.Zeit.Anmarsch(ziel, jahr).Tier);
+        l.Add(new(Zahlgrund.Traeger, (int)Math.Round(d.GetProperty("traeger_je_kopf").GetDouble() * mitTieren * leute * (K.Zeit.Sicherheit(ziel, abreise) == Unsicherheit.Krieg ? 2 : 1))));
         l.Add(new(Zahlgrund.Reise, (int)Math.Round(fracht * leute)));
         return new Fahrtkosten(l, (int)Math.Round(essen + material + fracht));
     }

@@ -336,10 +336,14 @@ public sealed class Leiterregeln
     }
 
     /// <summary>Träger, Tage bis es losgeht und Gehtage für den Rückmarsch (P184).</summary>
-    public (int Traeger, int Wartetage, int Gehtage) Rueckmarsch(double gehtage, double restKg, int getragen = 0, int geht = 0, double tageBisBestellt = 0, bool funk = false)
+    public (int Traeger, int Wartetage, int Gehtage) Rueckmarsch(double gehtage, double restKg, int getragen = 0, int geht = 0, double tageBisBestellt = 0, bool funk = false) { var r = Rueckmarsch(gehtage, restKg, getragen, geht, tageBisBestellt, funk, null, Tragtier.Keins); return (r.Traeger, r.Wartetage, r.Gehtage); }
+    /// <summary>Dasselbe mit Tragtieren (P349): Ein Tier trägt einen Verletzten statt seiner Last, dafür braucht es keine sechs Träger.</summary>
+    /// <param name="tiere">Null, wenn es dort keine gibt.</param>
+    public (int Traeger, int Tiere, int Wartetage, int Gehtage) Rueckmarsch(double gehtage, double restKg, int getragen, int geht, double tageBisBestellt, bool funk, Marschregeln? tiere, Tragtier art)
     {
-        int tr = (int)(Math.Ceiling(restKg / _rmKg) + _rmTraeger * getragen); double bote = (funk ? 0 : gehtage / 2) + gehtage * _rmLeer, warten = tr > 0 ? Math.Max(_rmPacken, Math.Min(tageBisBestellt, bote)) : _rmPacken;
-        return (tr, (int)Math.Ceiling(warten), (int)Math.Ceiling(gehtage * (_rmTempo * (getragen > 0 ? _rmGetragen : geht > 0 ? _rmGeht : 1))));
+        int tr, tie = 0; if (tiere is null || art == Tragtier.Keins) tr = (int)(Math.Ceiling(restKg / _rmKg) + _rmTraeger * getragen); else { var k = tiere.Kolonne(Math.Max(0, restKg - getragen * tiere.TraegerKg), art); (tr, tie) = (k.Traeger + getragen, k.Tiere + getragen); }
+        double bote = (funk ? 0 : gehtage / 2) + gehtage * _rmLeer, warten = tr > 0 ? Math.Max(_rmPacken, Math.Min(tageBisBestellt, bote)) : _rmPacken;
+        return (tr, tie, (int)Math.Ceiling(warten), (int)Math.Ceiling(gehtage * (_rmTempo * (getragen > 0 ? _rmGetragen : geht > 0 ? _rmGeht : 1))));
     }
 
     // ---- Gruppen ohne Chef (P182) ----------------------------------------------------------------------------------------------------------------------

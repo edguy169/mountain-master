@@ -48,6 +48,8 @@ public sealed class Zustand
     public bool Frei { get; set; }
     /// <summary>Wie viele Hochträger mitgehen, 0 wo es keine gibt oder der Stil keine hat.</summary>
     public int Hochtraeger { get; set; }
+    /// <summary>Vom Spieler gewählte Zahl der Tragtiere, null nimmt den Vorschlag des Leiters (P349).</summary>
+    public int? Tragtiere { get; set; }
     public bool Flaschen { get; set; }
     /// <summary>Das Spiel speichert von selbst, freies Laden gibt es nicht (P22).</summary>
     public bool EndgueltigerTod { get; set; } = true;

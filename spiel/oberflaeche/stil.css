@@ -166,6 +166,10 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 /* ---- Packliste ---- */
 .packen { padding-top: 28px; gap: 20px; }
 .packen .spalten { gap: 22px; }
+.tragtiere { flex: none; flex-direction: row; display: flex; align-items: center; gap: 16px; padding: 12px 18px; font-size: 20px; }
+.tragtiere h2 { font-size: 22px; font-weight: 600; margin-right: 8px; }
+.tragtiere .zahl { min-width: 130px; text-align: center; font-weight: 600; }
+.tragtiere .kosten { margin-left: auto; font-weight: 600; }
 .pack { gap: 8px; padding: 18px; }
 .pack .oben { display: flex; align-items: center; gap: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--kastenrand); }
 .pack h2 { font-size: 24px; font-weight: 600; line-height: 1.1; }

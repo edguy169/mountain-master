@@ -108,10 +108,10 @@ public sealed class Zielregeln
         if (flug is { } f && (fliegen || start is null))
         {
             string nach = f.GetProperty("ziel").GetString()!; bool hub = nach.Contains("Hubschrauber", StringComparison.Ordinal), basis = hub && nach.Contains("Basislager", StringComparison.Ordinal) || nach.Contains("Landung", StringComparison.Ordinal);
-            double t = f.GetProperty("gehtage").GetDouble(), h0 = basis ? hoehe : Math.Min(2800, hoehe); return (new(name, nach, h0, hoehe, t, regeln.Ruhetage(new Leiten.Marschweg(name, nach, basis ? 0 : h0, hoehe, t), Kern.Reserve.Normal), Reisen.Bergflug.Preis(hub, jahr), basis), ende);
+            double t = f.GetProperty("gehtage").GetDouble(), h0 = basis ? hoehe : Math.Min(2800, hoehe); return (new(name, nach, h0, hoehe, t, regeln.Ruhetage(new Leiten.Marschweg(name, nach, basis ? 0 : h0, hoehe, t), Kern.Reserve.Normal), Reisen.Bergflug.Preis(hub, jahr), basis, basis ? Leiten.Tragtier.Keins : Leiten.Marschregeln.Tier(l)), ende);
         }
         if (start is not { } s) return (new(name, name, hoehe, hoehe, 0, 0), ende); double tage = s.GetProperty("gehtage").GetDouble(), von = s.GetProperty("hoehe_m").GetDouble();
-        return (new(name, s.GetProperty("ort").GetString()!, von, hoehe, tage, regeln.Ruhetage(new Leiten.Marschweg(name, "", von, hoehe, tage), Kern.Reserve.Normal)), ende);
+        return (new(name, s.GetProperty("ort").GetString()!, von, hoehe, tage, regeln.Ruhetage(new Leiten.Marschweg(name, "", von, hoehe, tage), Kern.Reserve.Normal), Tier: Leiten.Marschregeln.Tier(l)), ende);
     }
 
     // ---- Wie lange man dort braucht (P92, Anfrage 11) ----------------------------------------------------------------------------
