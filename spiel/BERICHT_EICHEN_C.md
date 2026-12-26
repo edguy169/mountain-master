@@ -184,11 +184,14 @@ Von 1963 bis 1973 sterben 124 Leute am Berg. Vor EICHEN-B waren es 216, nach der
 
 ## Prüfungen
 
-PRUEFSTAND
+Alle Klassen, die mit Berg, Körper, Expedition, Notfall, anderen Teams und Spielstand zu tun haben, liefen einzeln. Ein Gesamtlauf am Ende brachte 837 grüne und 5 rote Prüfungen. Davon sind drei erledigt: Eine lief nur im falschen Ordner, zwei wurden angepasst (unten). Zwei bleiben rot und kommen nicht von hier:
+
+- `KindheitSeitenTests.Alle_sieben_Regionen…` gehört S6. Dort fehlt noch der Knopf zum Drehen der Karte.
+- `NachtraegeTests.Eine_Gegend_vom_Blatt…` war schon vor der ersten Runde rot.
 
 - **Die drei gelockerten Prüfungen** sind wieder so streng wie vorher. An keiner wurde etwas anderes geändert, das Verhalten stimmt jetzt.
 - **Umwege.** Die Suche selbst dauert höchstens noch wenige Tausendstel. Die gemessenen 0,3 Sekunden waren die Vorbereitung, die das Spiel einmal macht, wenn man den Berg öffnet. Die Prüfung macht das jetzt auch vorher.
-- **Angepasst:** Die Prüfung zum Rückweg an The Nose sieht sich bis zu 14 statt 6 Touren an, weil jetzt mehr Teams umkehren. Verlangt wird dasselbe.
+- **Angepasst:** Die Prüfung zum Rückweg an The Nose sieht sich bis zu 14 statt 6 Touren an, weil jetzt mehr Teams umkehren. Verlangt wird dasselbe. Die Prüfung, ob nach einer Verletzung gefragt wird, zählt jetzt auch die mit, die sich auf der Tour von selbst verletzen. Und ein gewürfeltes Team für den Mittellegigrat hat jetzt Können 5 statt 4, weil sie den Grat sichern und es mit 4 darüber dunkel würde.
 - **Behoben:** Ein Rivale, der noch im selben Lager steht, galt schon als „vor ihnen“. Beim Speichern ging das Können der Leute am Expeditionsberg verloren.
 
 ## Fragen
