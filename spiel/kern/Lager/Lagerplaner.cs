@@ -110,7 +110,7 @@ public sealed class Lagerplaner
         while (!Reicht(hier))
         {
             // So kurz unter dem Gipfel baut niemand mehr ein Lager. Bringt keins darunter etwas, wird der Gipfeltag eben länger (EICHEN-C)
-            bool ZuNah(int i) => gipfelUndZurueck(i) < (gipfeltag is { } wand ? wand / 4 : _gipfelNah);          // in einer großen Wand lohnt sich auch ein Band knapp unter dem Rand
+            bool ZuNah(int i) => gipfelUndZurueck(i) < (gipfeltag is { } wand ? wand / 12 : _gipfelNah);          // in einer großen Wand lohnt sich auch ein Band knapp unter dem Rand
             int weit = hier, gut = -1, eng = -1;          // höchster Platz überhaupt, höchster guter, höchster enger
             int gutWeit = -1, engWeit = -1;                // höchster guter und höchster enger bis neun Stunden
             int ab = hier; bool tag = anEinemTag is not null && Enumerable.Range(hier + 1, plaetze.Count - hier - 1).TakeWhile(i => stunden(ab, i) <= Math.Max(_hoechstens, normal)).Any(i => plaetze[i].Hoehe > plaetze[ab].Hoehe + MindestensHoeher && plaetze[i].Sicher && (plaetze[i].Wert >= 2 || plaetze[i].StufeMoeglich) && anEinemTag(ab, i));

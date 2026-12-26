@@ -61,6 +61,18 @@ async def karte_fehlt(neu,ok,ordner):
     s=await neu(1600,900,0);g=s.g
     async def weg(r):await r.fulfill(status=404,body='')
     await g.route('**/routen.json',weg);await zum_ziel(s,'El Capitan','Nose',1968,'June','Alpine style','No');await s.klick(css='.in3d');await g.wait_for_selector('.kartelaedt p',timeout=60000);text=await s.text('.kartelaedt p');ok('routen.json' in text,'fehlt eine Datei, steht da, welche: '+text);await g.screenshot(path=FOTOS()+'/spieltest_karte_fehlt.jpg',type='jpeg',quality=88)
+async def spieltest_de(neu,ok,ordner):
+    """Dieselben Seiten auf Deutsch in einem kleinen Fenster, dort ist am wenigsten Platz."""
+    from probe_ablauf import sprache
+    s=await neu(1280,720);g=s.g;await sprache(s,True);await zum_ziel(s,'El Capitan','Nose',1968,'Juni','Selbstständig','Ja');await g.wait_for_selector('.zielhinweis',timeout=60000);await s.pruefe('Ziel');await s.foto('spieltest_de_ziel.jpg')
+    await s.klick(css='.fuss .haupt',nach='team');await s.klick(css='.fuss .haupt',nach='packliste');await s.pruefe('Packliste')
+    await g.locator('.teil').nth(4).click();await g.locator('.pack').last.click();await g.evaluate('new Promise(f=>setTimeout(f,300))');await s.pruefe('Packliste, etwas fehlt');await s.foto('spieltest_de_packliste.jpg');await s.klick(css='.fuss button >> nth=0')
+    await s.klick(css='.fuss .haupt',nach='expedition');await s.pruefe('Wand am ersten Tag');await s.foto('spieltest_de_wand.jpg')
+    for _ in range(6):
+        if await wo(s)!='expedition':break
+        await s.klick(merk='tag')
+    if await wo(s)=='expedition':await s.pruefe('Wand später')
+    ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
 def FOTOS():
     import os;return os.path.join(os.path.dirname(os.path.abspath(__file__)),'fotos')
-SPIELTEST=[('karte_laedt',karte_laedt),('karte_fehlt',karte_fehlt),('ohne_route',ohne_route),('spieltest',spieltest),('steile_wand',wand)]
+SPIELTEST=[('deutsch_klein',spieltest_de),('karte_laedt',karte_laedt),('karte_fehlt',karte_fehlt),('ohne_route',ohne_route),('spieltest',spieltest),('steile_wand',wand)]
