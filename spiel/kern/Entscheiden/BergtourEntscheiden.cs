@@ -110,7 +110,7 @@ public sealed partial class Bergtour
             var weg = wahl.Neu?.Weg ?? g.Weg; int ab = wahl.Neu?.Stelle ?? g.Stelle; var plan = anders ?? g.Plan;
             var en = kraft ?? energie; int bis = x[0].Bis; foreach (var s in x) bis = Math.Min(bis, s.Bis); double stunden = x.Max(s => s.Stunden), rest = plan.StundenAb[bis];
             var braucht = new double[n]; for (int i = 0; i < n; i++) { var (s, p) = Wo(i); braucht[i] = x[s].Energie[p] + plan.Energie(leute[i].Nummer, bis, weg.Stellen.Count); }
-            b.Braucht ??= braucht; if (b.BisZiel <= 0) b.BisZiel = stunden + rest; var noch = BisZumZiel(g, leute, en, braucht, stunden + rest, weg, ab, plan, vorher); double spaeter = noch.Dazu, ziel = vorher + stunden + rest + spaeter; bool biwak = was == Was.Biwak; var weit = bis >= weg.Stellen.Count;
+            b.Braucht ??= braucht; if (b.BisZiel <= 0) b.BisZiel = stunden + rest; var noch = BisZumZiel(g, leute, en, braucht, stunden + rest, weg, ab, plan, vorher); double spaeter = noch.Dazu, ziel = vorher + stunden + rest + spaeter; bool biwak = was == Was.Biwak; double schritt = weg.Stellen[ab].Pendel is { Zurueck: false } ? Math.Min(stunden, plan.StundenAb[ab] - plan.StundenAb[ab + 1]) : stunden; var weit = bis >= weg.Stellen.Count;
             Dazu(wahl, i =>
             {
                 var (s, p) = Wo(i); var l = leute[i]; double kosten = x[s].Energie[p] + (weit && g.Abwaerts ? 0 : weit ? BisSicherOben(g, leute, l) : BisSicher(g, leute, l, weg, bis, anders));
@@ -124,7 +124,7 @@ public sealed partial class Bergtour
                 bool knapp = l.Rationen - vorher / 24 < 1;
                 return new Moeglichkeit(was)
                 {
-                    Stunden = ziel, Schritt = vorher > 0 ? vorher : stunden, EssenFehlt = !g.Abwaerts && l.Rationen < ziel / 24, Naechte = noch.Naechte + (biwak ? 1 : 0), Nachtstunden = noch.ImSchlaf + (biwak ? vorher : 0), Chance = c, Summe = x[s].Summe[p], Fehlversuche = vorher < 1 && t == g.Technik && anders is null ? fehl : 0, Wetter = wetter ?? x[s].Wetter, Rueckweg = Math.Min(9, r), Nacht = dunkel2 ?? x[s].ImDunkeln,
+                    Stunden = ziel, Schritt = vorher > 0 ? vorher : schritt, EssenFehlt = !g.Abwaerts && l.Rationen < ziel / 24, Naechte = noch.Naechte + (biwak ? 1 : 0), Nachtstunden = noch.ImSchlaf + (biwak ? vorher : 0), Chance = c, Summe = x[s].Summe[p], Fehlversuche = vorher < 1 && t == g.Technik && anders is null ? fehl : 0, Wetter = wetter ?? x[s].Wetter, Rueckweg = Math.Min(9, r), Nacht = dunkel2 ?? x[s].ImDunkeln,
                     HoeheDanach = was is Was.Warten or Was.Biwak ? Oben(i, vorher) : 0, VorratKnapp = knapp, WegWeit = knapp && Tage(ziel + (g.Abwaerts ? 0 : g.PlanAb!.Stunden)) > 1, Stilbruch = stilbruch,
                 };
             }, weg.Stellen[bis - 1].FeldBis);
