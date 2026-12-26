@@ -178,6 +178,12 @@ public sealed class Expeditionskarte : IExpeditionsberg
 
     // ---- Zum Planen ----------------------------------------------------------------------------------------------------------------------------------------
 
+    /// <summary>Wie das Gelände über dem letzten Platz aussieht, so wie zuletzt gerechnet. Danach richtet sich, wie viele zusammen zum Gipfel gehen (P237).</summary>
+    public Gipfelgelaende Oben { get; private set; } = Gipfelgelaende.SteilOderUnbekannt;
+
+    /// <summary>Hängen oben nach dem Plan Seile, gehen an steilen Stellen mehr zusammen als ohne.</summary>
+    public Gipfelgelaende GipfelgelaendeFuer(Expeditionsplan plan) => plan.Gipfelseile && Oben == Gipfelgelaende.SteilOderUnbekannt ? Gipfelgelaende.SteilMitFixseil : Oben;
+
     /// <summary>
     /// Der Berg für den Planer: alle Stellen, an denen ein Zelt stehen könnte, mit den Zeiten dazwischen. Ob ein Platz sicher ist, schätzt der Leiter.
     /// </summary>
@@ -204,7 +210,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
         // Von einem Platz zum anderen, Stunden hinauf und hinunter an den Fixseilen
         bool AnEinemTag(int von, int platz) { double auf = _auf[stelle[von]] - _auf[stelle[platz]], ab = 0; for (int i = stelle[von]; i < stelle[platz]; i++) ab += Zeit(_wer, Zurueck(i), wann, true, true, out _); return traegt!(auf, ab, _g.Z[Hinauf.Stellen[stelle[von]].FeldVon], _g.Z[Hinauf.Stellen[stelle[platz]].FeldVon]); }
         int hart = 0; for (int i = 1; i < n; i++) if (Hinauf.Stellen[i].Wert > Hinauf.Stellen[hart].Wert) hart = i;
-        return new Bergprofil(pl, (a, b) => (_auf[stelle[a]] - _auf[stelle[b]]) * langsam * 1.17, (a, b) => _auf[stelle[a]] - _auf[stelle[b]], a => (luft[stelle[a]] + frei[stelle[a]]) * (amGipfel is { } ag ? 400 / (150 + 50 * Math.Max(1, ag)) : langsam), schwer >= 3 || grau ? Gipfelgelaende.SteilOderUnbekannt : grat ? Gipfelgelaende.GratUndFirn : Gipfelgelaende.LeichterSchnee, _g.Fels[Hinauf.Stellen[hart].FeldVon] == 0, traegt is null ? null : AnEinemTag, gipfelKraft is null || flaschen ? null : a => gipfelKraft(luft[stelle[a]], steilAuf[stelle[a]], frei[stelle[a]], _g.Z[Hinauf.Stellen[stelle[a]].FeldVon]), flaschen ? null : angriff?.Invoke((a, b) => (luft[stelle[a]] - luft[stelle[b]], steilAuf[stelle[a]] - steilAuf[stelle[b]], _g.Z[Hinauf.Stellen[stelle[a]].FeldVon], _g.Z[Hinauf.Stellen[stelle[b]].FeldVon])));
+        return new Bergprofil(pl, (a, b) => (_auf[stelle[a]] - _auf[stelle[b]]) * langsam * 1.17, (a, b) => _auf[stelle[a]] - _auf[stelle[b]], a => (luft[stelle[a]] + frei[stelle[a]]) * (amGipfel is { } ag ? 400 / (150 + 50 * Math.Max(1, ag)) : langsam), Oben = schwer >= 3 || grau ? Gipfelgelaende.SteilOderUnbekannt : grat ? Gipfelgelaende.GratUndFirn : Gipfelgelaende.LeichterSchnee, _g.Fels[Hinauf.Stellen[hart].FeldVon] == 0, traegt is null ? null : AnEinemTag, gipfelKraft is null || flaschen ? null : a => gipfelKraft(luft[stelle[a]], steilAuf[stelle[a]], frei[stelle[a]], _g.Z[Hinauf.Stellen[stelle[a]].FeldVon]), flaschen ? null : angriff?.Invoke((a, b) => (luft[stelle[a]] - luft[stelle[b]], steilAuf[stelle[a]] - steilAuf[stelle[b]], _g.Z[Hinauf.Stellen[stelle[a]].FeldVon], _g.Z[Hinauf.Stellen[stelle[b]].FeldVon])));
     }
     /// <summary>
     /// Wo das Zelt steht, wenn hier eine neue Stelle anfängt: auf ihrem ersten Feld. Auf einer Linie, die keine Route der Karte ist, endet die Stelle davor oft gerade auf dem Band, dann steht es dort (SPIELTEST-1).

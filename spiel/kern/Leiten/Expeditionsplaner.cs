@@ -56,6 +56,8 @@ public sealed class Expeditionsplaner
     /// <summary>So vorsichtig rechnet er mit der Höhe (P173, Vorlage: mutig 1, normal 1,15, vorsichtig 1,3).</summary>
     public static double Hoehenvorsicht(Reserve r) => r switch { Reserve.Knapp => 1, Reserve.MitSpielraum => 1.3, _ => 1.15 };
 
+    /// <summary>Ab so vielen Leuten ist es eine große Expedition. Sie nimmt Sauerstoff für jedes Mitglied mit, damit nach dem ersten Gipfel jeder Gesunde noch einmal gehen kann, solange Wetter und Vorräte reichen (EICHEN-D, ANNAHME).</summary>
+    public const int FlaschenFuerAlle = 16;
     /// <summary>Rechnet die ganze Expedition einmal grob durch. null, wenn es keinen Weg mit Schlafplätzen gibt.</summary>
     /// <param name="flaschen">Gehen sie mit Sauerstoff?</param>
     /// <param name="zufall">Von -1 bis 1, wie weit sich der Leiter bei den Tagen verschätzt. 0 für den, der selbst einteilt.</param>
@@ -95,7 +97,7 @@ public sealed class Expeditionsplaner
         double tage = (Math.Max(aufbau.Item1, angepasst + (wahl.L.Count == 0 ? 1 : Hoehe.Unterwegs(basis, hoehen, wahl.L.Count - 1).Count + 2)) + runter) * (1 + anteil) * Lager.Irrtum(leiter[Faehigkeit.Fuehrung], zufall);
         return new(wahl.Zahl, wahl.L, basis, hoehen, wahl.Gross, bedarf, r, flaschen, gruppe, gruppen, aufbau, angepasst, tage, einteilung, runden, zuHoch);
 
-        Lagerbedarf[] Bedarf(List<Geplant> l, int gross, int gruppe) => Lager.Bedarf(l.Count, gross, team, gruppe, Math.Min(gruppe * 2, Math.Max(2, leute.Count(x => !x.Hochtraeger))), flaschen, anteil, flascheKg, zusammen);
+        Lagerbedarf[] Bedarf(List<Geplant> l, int gross, int gruppe) => Lager.Bedarf(l.Count, gross, team, gruppe, flaschen && team >= FlaschenFuerAlle ? leute.Count(x => !x.Hochtraeger) : Math.Min(gruppe * 2, Math.Max(2, leute.Count(x => !x.Hochtraeger))), flaschen, anteil, flascheKg, zusammen);
         (double Mitte, double Von, double Bis) Tage(List<Geplant> l, int gross, int gruppe)
         {
             var h = l.Select(x => berg.Plaetze[x.Platz].Hoehe).Prepend(berg.Plaetze[0].Hoehe).ToArray(); var st = new double[l.Count]; for (int i = 0; i < st.Length; i++) st[i] = berg.OhneLast(i == 0 ? 0 : l[i - 1].Platz, l[i].Platz);
