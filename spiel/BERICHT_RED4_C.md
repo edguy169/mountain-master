@@ -183,3 +183,7 @@ Fragen (Punkt 2):
 ## Bekannt, kein Fund
 
 * Ohne Seiten ist `FragtSpieler` immer falsch, heute erreicht den Spieler keine Frage (`WM_ANFRAGEN` 64). Für die Fragenprüfung wurde es in einer eigenen Kopie eingeschaltet.
+
+## Abnahme (Betreuer, 26.12.2026)
+
+Angenommen. Alle Funde stehen in FIX-11 (`spiel/AUFTRAG_FIX.md`), das nach der Pause des World Mode kommt.

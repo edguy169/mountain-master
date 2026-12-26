@@ -201,4 +201,9 @@ Dazu aus den Anfragen, ebenfalls FIX-11: 54 (freie Tage im Basislager), 57 (einz
 - F21 (Altersrekorde) gehört in die Chronik und wird gebaut, nicht gestrichen.
 - Dazu die Vermutung aus dem Bericht nachsehen, warum so viele Tote als verschwunden gelten (bis zu 175 von 424, das Konzept nennt rund 5 %).
 
-Die Funde aus RED4-C kommen dazu, sobald der Bericht fertig ist.
+**Funde aus RED4-C** (`spiel/BERICHT_RED4_C.md`, alle 19 Vorschläge angenommen):
+
+- F1 bis F4 zusammen mit F1 bis F3 aus RED4-K (Weiterspielen mit einer neuen Figur).
+- F5 bis F15, F17 und F18 wie vorgeschlagen. F16 ist schon behoben. Der Nebenfund am Ende des Berichts gehört dazu.
+- F19, die Prüfungen: Zu jeder Antwort auf eine Frage und zu jeder Geldbuchung in Beziehungen, Ruhm und Planung eine Prüfung, die die Wirkung nachsieht. Danach die 32 unbemerkten verdrehten Stellen noch einmal einbauen, mindestens 28 müssen auffallen.
+
