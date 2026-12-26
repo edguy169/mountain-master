@@ -25,7 +25,22 @@ public sealed partial class Spielwerte
         if (!Bereit) return Seitennamen.Karriere; _kern.RaeumeTourAb(); _kern.Kindheit = null; _kern.Kartei.Leeren(); _t = new Tourstand(); _z = new Zustand { Weltsaat = Saat(), Jahr = Weltjahr.Erstes, EndgueltigerTod = false, Kindheit = ganz ? Kindheitsart.Ganz.ToString() : Kindheitsart.Gleich18.ToString(), Teams = { new TeamStand() } };
         _neu = _kern.NeuerKletterer(_z.Jahr); (_neuNummer, _neuStufe) = (0, 0); if (_neu.Frau) { _neu.Frau = false; _neu.WuerfleAussehen(W); } _neu.Alter = 18; _z.Kindheitsregion = Regionen.Keys.First(); NimmHeimat(Regionen[_z.Kindheitsregion][0]); return Seitennamen.Heimat;
     }
-    private IReadOnlyDictionary<string, IReadOnlyList<string>> Regionen => Kindheit.Regionen(_kern);
+    private IReadOnlyDictionary<string, IReadOnlyList<string>>? _regionen;
+    /// <summary>Die Regionen und Wohnorte, deren Karten auf diesem Rechner liegen. Wer nur einen Teil der Karten hat, soll keine Kindheit anfangen, in der später ein Berg fehlt. Fehlt überall etwas, stehen alle da, und das Laden meldet die fehlende Karte.</summary>
+    private IReadOnlyDictionary<string, IReadOnlyList<string>> Regionen
+    {
+        get
+        {
+            if (_regionen is not null) return _regionen; var alle = Kindheit.Regionen(_kern); var d = _kern.Karriereregeln.Daten["kindheit"]; var da = new Dictionary<string, IReadOnlyList<string>>(StringComparer.Ordinal);
+            bool Liegt(string karte) => File.Exists(Path.Combine(Karten.Pfad(_kern.Wurzel, karte), "massiv.json")); string Karte(System.Text.Json.JsonElement x) => x.GetProperty("karte").GetString()!;
+            foreach (var (region, orte) in alle)
+            {
+                if (!d.GetProperty("touren_auf_den_karten").GetProperty(region).EnumerateObject().All(t => Liegt(Karte(t.Value))) || !d.GetProperty("neue_route").GetProperty(region).EnumerateObject().Where(x => x.Value.ValueKind == System.Text.Json.JsonValueKind.Array).SelectMany(x => x.Value.EnumerateArray()).All(x => Liegt(x[0].GetString()!))) continue;
+                var hier = orte.Where(o => !d.GetProperty("klettergaerten").TryGetProperty(o, out var kg) || Liegt(Karte(kg))).ToArray(); if (hier.Length > 0) da[region] = hier;
+            }
+            return _regionen = da.Count > 0 ? da : alle;
+        }
+    }
     private void NimmHeimat(string ort)
     {
         string liste = Neu.Namensliste; var (land, name) = Kindheit.Heimat(_kern, _z.Kindheitsregion, ort); _z.Kindheitsort = ort; Neu.SetzeHeimat(land, name); NachHeimat(liste, true);
