@@ -99,18 +99,25 @@ public sealed partial class Planungsthema
     /// <summary>Vom Großen zum Kleinen (P217): Kann er seinen Traum schon angehen? Sonst nimmt er sich vor, was ihn ihm am nächsten bringt. Höchstens ein großes Projekt auf einmal.</summary>
     private void PlaneGrosses(int wer, Denkstand k, UInt128 w)
     {
-        if (k.Plaene.Any(p => p.Art is Vorhabenart.Projekt or Vorhabenart.Traum or Vorhabenart.Erkundung) || K.Ruhm.Stand(wer) != Karrierestand.Aktiv && k.Traum is null) return; double fuehrung = K.Leute.Koennen(wer, Faehigkeit.Fuehrung); var fehlt = Fehlt.Nichts;
+        if (k.Plaene.Any(p => p.Art is Vorhabenart.Projekt or Vorhabenart.Traum or Vorhabenart.Erkundung) || K.Ruhm.Stand(wer) != Karrierestand.Aktiv && k.Traum is null) return; double fuehrung = K.Leute.Koennen(wer, Faehigkeit.Fuehrung); var fehlt = Fehlt.Nichts; Suche(wer, k, "");
         if (k.Traum is { } t && R.Ziel(t.Nr) is { Suche.AmBerg: true } z && TrautSichDran(wer, k, t, z, w))
         {
             foreach (var x in Traumrouten(wer, k, t, z, w).Take(4))
             {
-                if (x.Berg.Expedition && fuehrung < R.NoetigeFuehrung(true, false, w)) { fehlt |= Fehlt.Fuehrung; continue; } if (!Vorbereitet(wer, k, w, x, Zielgewicht.Traum)) return; if (Nimm(wer, k, x, Vorhabenart.Traum, out var f)) return; fehlt |= f;
+                if (x.Berg.Expedition && fuehrung < R.NoetigeFuehrung(true, false, w)) { fehlt |= Fehlt.Fuehrung; Suche(wer, k, x.Berg.Id); continue; } if (!Vorbereitet(wer, k, w, x, Zielgewicht.Traum)) return; if (Nimm(wer, k, x, Vorhabenart.Traum, out var f)) return; fehlt |= f;
             }
             // Das Können passt, das Geld oder die Zeit nicht: Wem es wichtig genug ist, der sucht sich einen anderen Beruf (P228)
             if ((fehlt & (Fehlt.Geld | Fehlt.Zeit)) != 0 && HeuteNr - k.GefragtAm > 365) { k.GefragtAm = HeuteNr; K.Geld.BerufVerbautTour(wer, (fehlt & Fehlt.Geld) == 0); }
         }
-        if (K.Ruhm.Stand(wer) != Karrierestand.Aktiv) return; int mal = 0; foreach (var x in Projekte(wer, k, w)) { if (x.Berg.Expedition && fuehrung < R.NoetigeFuehrung(true, false, w)) continue; if (Nimm(wer, k, x, Vorhabenart.Projekt, out _) || ++mal >= 6) return; }
+        if (K.Ruhm.Stand(wer) != Karrierestand.Aktiv) return; int mal = 0; foreach (var x in Projekte(wer, k, w)) { if (x.Berg.Expedition && fuehrung < R.NoetigeFuehrung(true, false, w)) { if (k.Sucht.Length == 0) Suche(wer, k, x.Berg.Id); continue; } if (Nimm(wer, k, x, Vorhabenart.Projekt, out _) || ++mal >= 6) return; }
     }
+
+    /// <summary>Wer etwas Großes will und es nicht leiten kann, schreibt die an, die dorthin fahren (P235, P241). Dafür muss er sie nicht kennen.</summary>
+    private void Suche(int wer, Denkstand k, string ziel) { if (k.Sucht == ziel) return; if (k.Sucht.Length > 0) Streiche(_sucht, k.Sucht, wer); k.Sucht = ziel; if (ziel.Length > 0) Trage(_sucht, ziel, wer); }
+    /// <summary>Wohin seine Freunde gern wollen. Dort ist es zu zweit schöner (P219).</summary>
+    private HashSet<string> WillFreund(int wer) { var l = new HashSet<string>(StringComparer.Ordinal); foreach (int f in K.Beziehungen.Bekannte(wer)) if (_kopf.TryGetValue(f, out var k) && K.Beziehungen.Sympathie(wer, f) >= R.FreundAb) { if (k.Traum is { Berg.Length: > 0 } t) l.Add(t.Berg); foreach (var z in k.Kleine) if (z.Berg.Length > 0) l.Add(z.Berg); foreach (var m in k.Merkliste) l.Add(m.Ziel); } return l; }
+    /// <summary>Was ihm für seinen Traum noch fehlt, übt er zuerst (P217).</summary>
+    private Func<Fernroute, bool> Uebt(Denkstand k, Kraft kraft) { var z = k.Traum is { } t ? R.Ziel(t.Nr) : null; return z is { Koennen: "Eis" } && kraft.Eis < z.Stufe ? r => r.Eis >= kraft.Eis - 1 && r.Eis > 0 : z is { Koennen: "Fels" } && kraft.Fels < z.Stufe ? r => r.Fels >= kraft.Fels - 1 && r.Fels > 0 : _ => false; }
 
     /// <summary>Normal, wenn noch höchstens zwei Schritte fehlen. Bei den Abenteuern dürfen ihm in Ausdauer, Überleben, Orientierung und Nerven höchstens zwei Punkte fehlen.</summary>
     private bool TrautSichDran(int wer, Denkstand k, Vorsatzstand t, Zielangabe z, UInt128 w)
@@ -138,7 +145,7 @@ public sealed partial class Planungsthema
     /// </summary>
     private IEnumerable<Routenwahl> Projekte(int wer, Denkstand k, UInt128 w)
     {
-        var kraft = Kraefte(wer); var z = k.Traum is { } t ? R.Ziel(t.Nr) : null; int traut = R.TrautSich(w), luecke = z is null || z.FesteSchritte > 0 || z.Stufe == 0 ? 0 : SchritteZu(wer, k, z) - traut; var l = new List<Routenwahl>(); bool kader = ImKader(wer);
+        var kraft = Kraefte(wer); var z = k.Traum is { } t ? R.Ziel(t.Nr) : null; int traut = R.TrautSich(w), luecke = z is null || z.FesteSchritte > 0 || z.Stufe == 0 ? 0 : SchritteZu(wer, k, z) - traut; var l = new List<Routenwahl>(); bool kader = ImKader(wer); var freunde = WillFreund(wer);
         foreach (var b in MitBlatt)
         {
             if (b.Wert < 10 && !b.Expedition && K.Ruhm.SchonGeschafft(b.Id) || kader && !Darf(wer, b, K.Heute)) continue;
@@ -146,7 +153,7 @@ public sealed partial class Planungsthema
             {
                 var (n, g) = WieGross(k, Wer(wer), b, r, false, false); if (g != Zielgroesse.Gross) continue; if (Bewerte(wer, k, w, kraft, b, r, Zielgewicht.Gross, false, false, R.ProjektLuftAb) is not { } x) continue; double teil = 1;
                 if (luecke > 0) { var danach = new Denkstand { Stufe = Math.Max(k.Stufe, r.Stufe), Hoch = Math.Max(k.Hoch, (int)b.Hoehe), Kennt = k.Kennt | (b.Expedition ? Erstmal.Himalaya : 0) | (b.Patagonien ? Erstmal.Patagonien : 0) | (r.Bigwall ? Erstmal.Bigwall : 0) }; int zu = SchritteZu(wer, k, z!) - SchritteZu(wer, danach, z!); if (zu <= 0) continue; teil = Math.Min(1, zu / (double)luecke); }
-                if (k.Kleine.Any(v => v.Berg == b.Id || v.Berg.Length == 0 && R.Ziel(v.Nr).Suche is { AmBerg: true, Berge.Length: > 0 } s && s.Berge.Contains(b.Id))) teil *= R.MalVorliebe; l.Add(x with { Gefallen = x.Gefallen * teil });
+                if (k.Kleine.Any(v => v.Berg == b.Id || v.Berg.Length == 0 && R.Ziel(v.Nr).Suche is { AmBerg: true, Berge.Length: > 0 } s && s.Berge.Contains(b.Id))) teil *= R.MalVorliebe; if (freunde.Contains(b.Id)) teil *= R.MalFreund; l.Add(x with { Gefallen = x.Gefallen * teil });
             }
         }
         // Was in seiner Reichweite liegt, sieht er zuerst, sonst fragt er bei jedem Berg der Welt nach dem Preis. Bei Gleichstand gilt der nähere
@@ -188,11 +195,11 @@ public sealed partial class Planungsthema
 
     private IEnumerable<Routenwahl> Tourziele(int wer, Denkstand k, UInt128 w, in Kraft kraft)
     {
-        var l = new List<(Routenwahl X, double Wert)>(); foreach (var b in MitBlatt)
+        var l = new List<(Routenwahl X, double Wert)>(); var freunde = WillFreund(wer); var uebt = Uebt(k, kraft); foreach (var b in MitBlatt)
         {
             if (b.Expedition) continue; double km = Weit(wer, b); bool nah = km < 190; if (km > 2500 && b.Wert < 50 || !KenntBerg(wer, b, nah)) continue; Routenwahl? best = null; foreach (var r in Machbar(k, b.Id)) if (Bewerte(wer, k, w, kraft, b, r, Zielgewicht.Normal, false, false, 0) is { Schritte: <= 2 } x && (best is null || x.Gefallen > best.Gefallen)) best = x; if (best is null) continue;
             // ANNAHME: Je weiter weg, desto seltener für eine normale Tour. Bei 500 km zählt ein Berg halb so viel wie vor der Haustür
-            double m = best.Gefallen / (1 + km / 500); if (k.Kleine.Any(v => v.Berg == b.Id || v.Berg.Length == 0 && R.Ziel(v.Nr).Suche is { AmBerg: true } s && PasstFest(s, b) && (s.Gegend is not ("Heimat" or "Land" or "Fremd") || PasstBerg(wer, s, b)))) m *= R.MalVorliebe; l.Add((best, m));
+            double m = best.Gefallen / (1 + km / 500); if (freunde.Contains(b.Id)) m *= R.MalFreund; if (uebt(best.Blick.Route)) m *= R.MalVorliebe; if (k.Kleine.Any(v => v.Berg == b.Id || v.Berg.Length == 0 && R.Ziel(v.Nr).Suche is { AmBerg: true } s && PasstFest(s, b) && (s.Gegend is not ("Heimat" or "Land" or "Fremd") || PasstBerg(wer, s, b)))) m *= R.MalVorliebe; l.Add((best, m));
         }
         return l.OrderByDescending(x => x.Wert).ThenBy(x => x.X.Berg.Nr).Select(x => x.X);
     }

@@ -18,7 +18,7 @@ public sealed partial class Planungsthema : Thema, IPlanung
     private Zielregeln? _zeitregeln; private Zielregeln Z => _zeitregeln ??= Zielregeln.Von(K.Regeln);
     private readonly SortedDictionary<int, Denkstand> _kopf = new(); private long _planNr = 1;
     /// <summary>Wer an diesem Berg als Erster oben sein will, und wer diese Linie auf der Merkliste hat. Damit muss niemand alle durchgehen.</summary>
-    private readonly Dictionary<string, SortedSet<int>> _alsErster = new(StringComparer.Ordinal), _gemerkt = new(StringComparer.Ordinal);
+    private readonly Dictionary<string, SortedSet<int>> _alsErster = new(StringComparer.Ordinal), _gemerkt = new(StringComparer.Ordinal), _sucht = new(StringComparer.Ordinal);
 
     private Kletterer Wer(int wer) => K.Bestand[wer].Kletterer;
     private UInt128 Wesen(int wer) => Planungsregeln.Wesen(Wer(wer));
@@ -37,7 +37,7 @@ public sealed partial class Planungsthema : Thema, IPlanung
 
     private void Vergiss(int wer)
     {
-        if (!_kopf.Remove(wer, out var k)) return; if (_landsleute.TryGetValue(Wer(wer).Land, out var land)) land.Remove(wer); foreach (var l in _alsErster.Values) l.Remove(wer); foreach (var l in _gemerkt.Values) l.Remove(wer); foreach (var p in k.Plaene) K.Vormerkliste.Streiche(p.Vormerkung); K.Vormerkliste.Streiche(k.Naechste);
+        if (!_kopf.Remove(wer, out var k)) return; if (_landsleute.TryGetValue(Wer(wer).Land, out var land)) land.Remove(wer); foreach (var l in _alsErster.Values) l.Remove(wer); foreach (var l in _gemerkt.Values) l.Remove(wer); Suche(wer, k, ""); foreach (var p in k.Plaene) K.Vormerkliste.Streiche(p.Vormerkung); K.Vormerkliste.Streiche(k.Naechste);
     }
 
     protected override void NeueWelt() { _ohneBis = OhneFlasche1963(); _alpinBis = R.HoechsterAlpin1963; }
@@ -69,8 +69,8 @@ public sealed partial class Planungsthema : Thema, IPlanung
 
     protected override void Lies(JsonObject teil)
     {
-        _kopf.Clear(); _fahrten.Clear(); _alsErster.Clear(); _gemerkt.Clear(); _landsleute.Clear(); var namen = teil["namen"]!.AsArray().Select(n => n!.GetValue<string>()).ToArray(); _planNr = teil["plan"]!.GetValue<long>();
-        foreach (var x in teil["leute"]!.AsArray()) { int wer = x![0]!.GetValue<int>(); var k = _kopf[wer] = Denkstand.Lies(x[1]!.AsArray(), namen); Landsmann(wer); TrageAlsErster(wer, k); foreach (var m in k.Merkliste) Trage(_gemerkt, m.Route, wer); }
+        _kopf.Clear(); _fahrten.Clear(); _alsErster.Clear(); _gemerkt.Clear(); _landsleute.Clear(); _sucht.Clear(); var namen = teil["namen"]!.AsArray().Select(n => n!.GetValue<string>()).ToArray(); _planNr = teil["plan"]!.GetValue<long>();
+        foreach (var x in teil["leute"]!.AsArray()) { int wer = x![0]!.GetValue<int>(); var k = _kopf[wer] = Denkstand.Lies(x[1]!.AsArray(), namen); Landsmann(wer); if (k.Sucht.Length > 0) Trage(_sucht, k.Sucht, wer); TrageAlsErster(wer, k); foreach (var m in k.Merkliste) Trage(_gemerkt, m.Route, wer); }
         foreach (var x in teil["fahrten"]!.AsArray()) _fahrten[x![0]!.GetValue<int>()] = new Fahrtnotiz(x[1]!.GetValue<long>(), (Vorhabenart)x[2]!.GetValue<int>(), x[3]!.GetValue<int>()); var g = teil["glaube"]!; (_ohneBis, _alpinBis, _winterGeschafft) = (g[0]!.GetValue<double>(), g[1]!.GetValue<double>(), g[2]!.GetValue<bool>());
     }
     private static void Trage(Dictionary<string, SortedSet<int>> l, string was, int wer) { if (!l.TryGetValue(was, out var s)) l[was] = s = new(); s.Add(wer); }

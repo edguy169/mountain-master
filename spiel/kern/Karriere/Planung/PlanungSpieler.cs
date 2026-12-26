@@ -89,9 +89,11 @@ public sealed partial class Planungsthema
     private void MeldeKonkurrenz(Fahrt eigene, Fahrt andere) => K.Halte(Anhaltegrund.Einladung, andere.Leiter, TextRef.Von("karriere_planung.konkurrenz", ("wer", K.Bestand[andere.Leiter].Name), ("berg", K.Regeln.Berge[eigene.Ziel].Name)));
     private void MeldeSchnellere(Fahrt eigene, Fahrt erste) => K.Halte(Anhaltegrund.Einladung, erste.Leiter, TextRef.Von("karriere_planung.schon_oben", ("wer", K.Bestand[erste.Leiter].Name), ("berg", K.Regeln.Berge[eigene.Ziel].Name)));
 
+    /// <summary>So lange darf er überlegen (P84): fürs Wochenende einen Tag, für eine Tour drei, für eine Expedition zwei Wochen. Seit es Mails gibt, geht alles schneller.</summary>
+    private int Antwortfrist(Fahrtart art, DateOnly von, DateOnly bis) => Math.Clamp(Tag(von) - HeuteNr - 1, 0, R.Antwort(Tag(bis) - Tag(von) <= 3 ? Vorhabenart.Wochenende : Vorhabenart.Tour, art == Fahrtart.Expedition, K.Heute.Year));
     private void FrageSpieler(int wer, int fragt, string ziel, string route, DateOnly von, DateOnly bis, Fahrtart art, int leute, string antwort, long zahl, Mitkommer m)
     {
-        var f = K.Fahrten.Finde((int)zahl); int frist = Math.Clamp(Tag(von) - HeuteNr - 1, 0, 14), kosten = Braucht(wer, ziel, art, leute, von, Math.Max(1, Tag(bis) - Tag(von) - 2 * K.Zeit.Reise(wer, ziel, von).TageHin)); string mit = f is null ? "" : string.Join(", ", f.Leute.Where(x => x != fragt).Take(4).Select(x => K.Bestand[x].Name));
+        var f = K.Fahrten.Finde((int)zahl); int frist = Antwortfrist(art, von, bis), kosten = Braucht(wer, ziel, art, leute, von, Math.Max(1, Tag(bis) - Tag(von) - 2 * K.Zeit.Reise(wer, ziel, von).TageHin)); string mit = f is null ? "" : string.Join(", ", f.Leute.Where(x => x != fragt).Take(4).Select(x => K.Bestand[x].Name));
         var text = TextRef.Von(mit.Length > 0 ? "karriere_planung.frage_mitkommen_team" : "karriere_planung.frage_mitkommen", ("wer", K.Bestand[fragt].Name), ("ziel", Routenname(ziel, route)), ("monat", T(Planungstexte.Monat(von.Month))), ("tage", Tag(bis) - Tag(von)), ("kosten", kosten), ("mit", mit)); var nein = m.Ja ? TextRef.Von("karriere_planung.antwort_nein") : TextRef.Von("karriere_planung.antwort_nein_weil", ("grund", T(Planungstexte.Nein(m.Nein))));
         K.Fragen.Stelle("planung/mitkommen", text, new[] { TextRef.Von("karriere_planung.antwort_ja"), nein }, m.Ja ? 0 : 1, 1, K.Heute.AddDays(frist), fragt, zahl, ziel + "|" + antwort, Anhaltegrund.Einladung);
     }
@@ -99,6 +101,6 @@ public sealed partial class Planungsthema
     private void FrageObZweiter(int wer, Planstand p, DateOnly ab, DateOnly bis)
     {
         var m = WasSagtEr(K.Spieler, wer, p.Ziel, p.Route, ab, bis, Fahrtart.Tour, 2, true); if (m.Nein is Neingrund.Verletzt or Neingrund.AnderePlaene or Neingrund.DarfNicht || Tag(ab) - HeuteNr < 2) { _kopf[wer].Plaene.Remove(p); return; }
-        var nein = m.Ja ? TextRef.Von("karriere_planung.antwort_nein") : TextRef.Von("karriere_planung.antwort_nein_weil", ("grund", T(Planungstexte.Nein(m.Nein)))); K.Fragen.Stelle("planung/zweiter", TextRef.Von("karriere_planung.frage_mitkommen", ("wer", K.Bestand[wer].Name), ("ziel", Routenname(p.Ziel, p.Route)), ("monat", T(Planungstexte.Monat(ab.Month))), ("tage", Tag(bis) - Tag(ab)), ("kosten", Braucht(K.Spieler, p.Ziel, Fahrtart.Tour, 2, ab, p.Tage)), ("mit", "")), new[] { TextRef.Von("karriere_planung.antwort_ja"), nein }, m.Ja ? 0 : 1, 1, Datum(Math.Min(HeuteNr + 14, Tag(ab) - 1)), wer, p.Nr, "", Anhaltegrund.Einladung);
+        var nein = m.Ja ? TextRef.Von("karriere_planung.antwort_nein") : TextRef.Von("karriere_planung.antwort_nein_weil", ("grund", T(Planungstexte.Nein(m.Nein)))); K.Fragen.Stelle("planung/zweiter", TextRef.Von("karriere_planung.frage_mitkommen", ("wer", K.Bestand[wer].Name), ("ziel", Routenname(p.Ziel, p.Route)), ("monat", T(Planungstexte.Monat(ab.Month))), ("tage", Tag(bis) - Tag(ab)), ("kosten", Braucht(K.Spieler, p.Ziel, Fahrtart.Tour, 2, ab, p.Tage)), ("mit", "")), new[] { TextRef.Von("karriere_planung.antwort_ja"), nein }, m.Ja ? 0 : 1, 1, K.Heute.AddDays(Antwortfrist(Fahrtart.Tour, ab, bis)), wer, p.Nr, "", Anhaltegrund.Einladung);
     }
 }

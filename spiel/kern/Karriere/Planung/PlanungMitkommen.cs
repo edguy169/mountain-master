@@ -44,10 +44,12 @@ public sealed partial class Planungsthema
     // ---- Die Leute zusammenbekommen (P84, P149, P243, P274) --------------------------------------------------------------------------------------------
 
     /// <summary>Wen er fragt: zuerst seinen festen Partner, dann die, die er am liebsten mag, dann Freunde von Freunden, wenn er denen vertraut. Mit genug Ansehen hören auch Fremde aus dem eigenen Land zu.</summary>
-    private IEnumerable<int> Fragbare(int wer)
+    private IEnumerable<int> Fragbare(int wer, string ziel = "")
     {
         var schon = new HashSet<int> { wer }; var l = K.Beziehungen.Bekannte(wer).OrderByDescending(x => (K.Kern.Seilpartner.Fest(wer, x) || K.Leute.PartnerAmAnfang(wer) == x ? 1000 : 0) + K.Beziehungen.Sympathie(wer, x)).ThenBy(x => x).ToArray(); foreach (int x in l) if (schon.Add(x)) yield return x;
         foreach (int x in l.Take(5)) if (K.Beziehungen.Vertrauen(x, wer) >= 50) foreach (int y in K.Beziehungen.Bekannte(x).OrderByDescending(y => K.Beziehungen.Sympathie(x, y)).ThenBy(y => y).Take(5)) if (schon.Add(y) && ErreichbarTrotzMauer(wer, y)) yield return y;
+        // Wer eine Genehmigung hat, bekommt Post von Leuten, die dorthin wollen und es nicht selbst leiten können (P235)
+        if (_sucht.TryGetValue(ziel, out var s)) foreach (int y in s.ToArray()) if (schon.Add(y) && ErreichbarTrotzMauer(wer, y)) yield return y;
         double gehoer = K.Ruhm.Gehoer(wer); if (gehoer < 300) yield break; string land = Wer(wer).Land; if (_landsleute.GetValueOrDefault(land) is not { Count: > 0 } zufall) yield break; for (int i = 0; i < 4; i++) { int y = zufall[(int)Wuerfel.RandRange(zufall.Count)]; if (K.Bestand.Lebt(y) && schon.Add(y) && K.Ruhm.Ansehen(y) < (gehoer >= 1000 ? double.MaxValue : 1000)) yield return y; }
     }
     /// <summary>Kletterer aus der Sowjetunion und China erreicht bis 1989 niemand von außen (P83).</summary>
@@ -65,7 +67,7 @@ public sealed partial class Planungsthema
     private bool Trommle(int wer, Denkstand k, Planstand p)
     {
         var b = R.Berg(p.Ziel); var art = Art(b); var r = Route(p.Ziel, p.Route); var ab = Datum(p.Ab); int soll = Soll(b); var reise = K.Zeit.Reise(wer, p.Ziel, ab); var bis = ab.AddDays(reise.TageHin + p.Tage + reise.TageZurueck); bool allein = WillAllein(wer, k, p); var team = new List<int> { wer }; int gefragt = 0; bool spieler = false, nurFrauen = NurFrauen(wer, k, p);
-        if (!allein) foreach (int x in Fragbare(wer))
+        if (!allein) foreach (int x in Fragbare(wer, p.Ziel))
         {
             if (team.Count >= soll || gefragt >= R.GefragtHoechstens) break; if (nurFrauen && !Wer(x).Frau || !GutGenug(x, b, r) || !K.Fahrten.Frei(x, ab, bis)) continue; if (K.Leute.NimmtFrauMit(wer, x, b.Expedition, team.Any(t => R.Hat(Wesen(t), "feminist"))) == Frauenantwort.Nein) { K.Leute.FrauAbgelehnt(wer, x, team); continue; } gefragt++;
             if (SelbstDran(x)) { spieler = true; continue; } var m = WasSagtEr(x, wer, p.Ziel, p.Route, ab, bis, art, soll, false); if (!m.Ja) { Melde(new Abgesagt(x, wer, p.Ziel, m.Nein)); continue; }
@@ -90,7 +92,7 @@ public sealed partial class Planungsthema
     /// <summary>Statt ihm kommt ein anderer mit, wenn sich einer findet, der es sich leisten kann. Sonst fahren sie ohne ihn, wenn es dann noch reicht.</summary>
     private void Ersetze(Fahrt f, int wer)
     {
-        var b = R.Berg(f.Ziel); var r = Route(f.Ziel, f.Route); int tage = Tag(f.BergBis) - Tag(f.BergAb) + 1, gefragt = 0; foreach (int x in Fragbare(f.Leiter)) { if (++gefragt > R.GefragtHoechstens) break; if (f.Leute.Contains(x) || SelbstDran(x) || !GutGenug(x, b, r) || !K.Fahrten.Frei(x, f.Abreise, f.Rueckkehr) || !WasSagtEr(x, f.Leiter, f.Ziel, f.Route, f.Abreise, f.Rueckkehr, f.Art, f.Leute.Count, false).Ja || !Rechnet(x, f, tage) || !K.Fahrten.Dazu(f, x)) continue; Teilnehmer(f); break; }
+        var b = R.Berg(f.Ziel); var r = Route(f.Ziel, f.Route); int tage = Tag(f.BergBis) - Tag(f.BergAb) + 1, gefragt = 0; foreach (int x in Fragbare(f.Leiter, f.Ziel)) { if (++gefragt > R.GefragtHoechstens) break; if (f.Leute.Contains(x) || SelbstDran(x) || !GutGenug(x, b, r) || !K.Fahrten.Frei(x, f.Abreise, f.Rueckkehr) || !WasSagtEr(x, f.Leiter, f.Ziel, f.Route, f.Abreise, f.Rueckkehr, f.Art, f.Leute.Count, false).Ja || !Rechnet(x, f, tage) || !K.Fahrten.Dazu(f, x)) continue; Teilnehmer(f); break; }
         // Bleiben ohne Ersatz zu wenige übrig, rückt lieber die ganze Fahrt ein Jahr nach hinten, dann kann er wieder dabei sein
         if (f.Leute.Count - 1 < (b.Expedition ? 3 : 2) && Verschiebe(f)) return; K.Fahrten.Heraus(f, wer, Ausfallgrund.Abgesagt);
     }

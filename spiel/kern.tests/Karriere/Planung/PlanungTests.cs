@@ -89,4 +89,26 @@ public static class PlanungTests
     {
         var k = Weltprobe.Neu(60); int a = Dazu(k, Berufe.Arzt, 60000, koennen: 8, land: "SWISS", ort: "Bern"); var f = k.Fahrten.Plane(new Fahrtplan("pruefung", Fahrtart.Expedition, Everest, "", a, new[] { a }, T(1964, 4, 1), 60)).Fahrt!; Ist.Wahr(f.Route.Length > 0, "der Leiter sucht sich eine Route aus"); string schweiz = ((Geldthema)k.Geld).R.Geber.Single(g => g.Art == "stiftung" && g.Land == "Schweiz").Id; Ist.Wahr(k.Geld.WasSagtDieStiftung(schweiz, f.Nr) != Stiftungsnein.PlanNichtFertig, "der Plan ist fertig"); k.Fahrten.SetzeZiel(f, Everest, ""); Ist.Gleich(Stiftungsnein.PlanNichtFertig, k.Geld.WasSagtDieStiftung(schweiz, f.Nr), "ohne Route bekommt niemand etwas");
     }
+
+    private sealed class AlleRuhiger : RuhmPlatzhalter, IRuhm { Einstellung IRuhm.Einstellung(int wer) => Einstellung.Ruhiger; }
+
+    [Pruefung]
+    public static void Wer_ruhiger_wird_sucht_keinen_neuen_Traum()       // P289, Anfrage 49
+    {
+        var k = Weltprobe.Neu(60, 1, Themenwahl.Echt.Statt("ruhm", () => new AlleRuhiger())); int neu = 0; k.Verteiler.Hoere<TraumGeaendert>("pruefung", m => { if (m.Neu is not null) neu++; }); foreach (var p in k.Bestand.Lebende.ToArray()) k.Planung.SetzeTraum(p.Nummer, null); neu = 0; Weltprobe.Laufe(k, T(1963, 8, 1)); Ist.Gleich(0, neu, "neue Träume"); Ist.Wahr(k.Bestand.Lebende.Sum(p => k.Planung.Jahresplan(p.Nummer).Count) > 0, "geklettert wird trotzdem");
+    }
+
+    [Pruefung]
+    public static void Fuer_den_Lebenstraum_bricht_einer_sein_Wort()       // P227, P84
+    {
+        var k = Weltprobe.Neu(40); int er = Dazu(k, Berufe.Reich, 200000, new[] { "mag große Höhe", "mag Himalaya", "waghalsig" }, 9), klein = Dazu(k, Berufe.Reich, 90000, koennen: 8), gross = Dazu(k, Berufe.Reich, 900000, koennen: 9); foreach (int x in new[] { klein, gross }) k.Beziehungen.LerntKennen(er, x, Kennenlernort.Klettergarten); k.Planung.SetzeTraum(er, new Vorsatz(1, Everest));
+        string zug = k.Regeln.Berge.Alle.First(b => b.Id.Contains(Zugspitze)).Id; var tour = k.Fahrten.Plane(new Fahrtplan("pruefung", Fahrtart.Tour, zug, "", klein, new[] { klein, er }, T(1963, 4, 20), 5)).Fahrt!; WortGebrochen? wort = null; bool ja = false; k.Verteiler.Hoere<WortGebrochen>("pruefung", m => wort = m); k.Verteiler.Hoere<Zugesagt>("pruefung", m => ja |= m.Wer == er && m.Fragt == gross);
+        var z = k.Planung.BesseresAngebot(er, tour, Everest, "", 5000); k.Planung.Frage(er, gross, Everest, T(1963, 3, 10), T(1963, 6, 10), "planung/dazu", 0); Weltprobe.Laufe(k, k.Heute.AddDays(1)); Ist.Gleich(Angebotsantwort.Wechselt, z, "das Neue ist größer"); Ist.Wahr(ja && wort is { Gegen: var g, Mal: .5 } && g == klein, $"er sagt zu und bricht sein Wort, mehr als drei Monate vorher nur halb ({ja}, {wort})"); Ist.Wahr(!tour.Leute.Contains(er), "bei der kleinen Tour ist er nicht mehr dabei");
+    }
+
+    [Pruefung]
+    public static void Wer_nicht_leiten_kann_sucht_jemanden_der_dorthin_faehrt()       // P235, P241
+    {
+        var k = Weltprobe.Neu(300); int mitgesucht = 0, exped = 0; k.Verteiler.Hoere<FahrtGeplant>("pruefung", m => { if (m.Fahrt.Art != Fahrtart.Expedition || m.Fahrt.Von != "planung") return; exped++; foreach (int w in m.Fahrt.Leute) if (w != m.Fahrt.Leiter && !k.Beziehungen.Kennt(m.Fahrt.Leiter, w)) mitgesucht++; }); Weltprobe.Laufe(k, T(1964, 7, 1)); Console.WriteLine($"  {exped} Expeditionen, {mitgesucht} Leute dabei, die den Leiter vorher nicht kannten"); Ist.Wahr(exped > 0 && mitgesucht > 0, "auch Fremde finden zusammen");
+    }
 }

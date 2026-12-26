@@ -36,7 +36,7 @@ public sealed record Zielsuche(string[] Berge, bool Alle, string Gegend, string 
 /// <summary>Ein Ziel aus daten/ziele.json (P216).</summary>
 /// <param name="Traum">0 nur als kleineres Ziel, 1 auch als Lebenstraum, 2 nur für Organisatoren.</param>
 /// <param name="FesteSchritte">Bei Zielen ohne Berg, sonst 0.</param>
-public sealed record Zielangabe(int Nr, string Gruppe, int Traum, UInt128 Mag, UInt128 Charakter, int MagZahl, string Gegend, int Stufe, int Hoehe, Erstmal ErsteMale, bool Niemand, bool Unmoeglich, int FesteSchritte, Zielsuche Suche);
+public sealed record Zielangabe(int Nr, string Gruppe, int Traum, UInt128 Mag, UInt128 Charakter, int MagZahl, string Gegend, int Stufe, int Hoehe, Erstmal ErsteMale, bool Niemand, bool Unmoeglich, int FesteSchritte, Zielsuche Suche, string Koennen = "");
 
 /// <summary>Alles, was beim Planen feststeht. Einmal aus den Dateien gelesen und für alle Welten gleich.</summary>
 public sealed partial class Planungsregeln
@@ -124,7 +124,7 @@ public sealed partial class Planungsregeln
         if (da) foreach (var m in c.GetProperty("erstes_mal").EnumerateArray()) erste |= m.GetString() switch { "himalaya" => Erstmal.Himalaya, "patagonien" => Erstmal.Patagonien, "kontinent" => Erstmal.Kontinent, "bigwall" => Erstmal.Bigwall, "winter" => Erstmal.Winter, "allein" => Erstmal.Allein, "ohne O2" => Erstmal.OhneFlasche, "ohne Seil" => Erstmal.OhneSeil, "tempo" => Erstmal.Tempo, var y => throw new InvalidDataException("ziele.json: " + y) };
         var mag = Woerter(x.GetProperty("mag"), "mag "); string traum = x.GetProperty("traum").GetString()!; int nr = x.GetProperty("nr").GetInt32();
         return new Zielangabe(nr, x.GetProperty("gruppe").GetString()!, traum == "Ja" ? 1 : traum.StartsWith("Ja", StringComparison.Ordinal) ? 2 : 0, mag, Woerter(x.GetProperty("charakter")), Zahl(mag), x.TryGetProperty("gegend", out var gg) && gg.ValueKind == JsonValueKind.String ? gg.GetString()! : "",
-            da ? I(c, "stufe") : 0, da ? I(c, "hoehe") : 0, erste, da && c.GetProperty("noch_niemand").GetBoolean(), da && c.GetProperty("gilt_als_unmoeglich").GetBoolean(), fest, suche);
+            da ? I(c, "stufe") : 0, da ? I(c, "hoehe") : 0, erste, da && c.GetProperty("noch_niemand").GetBoolean(), da && c.GetProperty("gilt_als_unmoeglich").GetBoolean(), fest, suche, da && c.GetProperty("koennen").ValueKind == JsonValueKind.String ? c.GetProperty("koennen").GetString()! : "");
     }
 
     /// <summary>Schritte über das hinaus, was er schon geschafft hat (P216, Vorlage ziele_probe).</summary>
