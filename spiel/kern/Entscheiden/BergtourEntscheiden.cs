@@ -242,7 +242,16 @@ public sealed partial class Bergtour
         if (Regie?.Entscheidet(g, lage, b.Wahlen.Select(w => w.Was).ToArray()) is int wie) { if (wie < 0) RegieHinueber(g); else Fuehre(g, b, wie); return; }
         if (b.Haengt is { } fest) { Hilfe(g, fest, Kern.Notfall.Notart.Haengt); return; }
         // Führt nichts mehr weiter, ohne dass sie fast sicher abstürzen, bleiben sie sitzen und rufen Hilfe (EICHEN-B). Der Spieler entscheidet das selbst
-        if (Rettung is not null && !FragtSpieler(leute) && b.Je.Count > 0 && b.Je.All(w => w.Any(m => m.Chance >= E.R.SitztFestAb))) { BeginneNot(g, leute[0], Kern.Notfall.Notart.SitzenFest); return; }
+        if (Rettung is not null && !FragtSpieler(leute) && b.Je.Count > 0 && b.Je.All(w => w.Any(m => m.Chance >= E.R.SitztFestAb)))
+        {
+            // Kommt aber niemand zu ihnen (keiner weiß es, oder keine Rettung kann hinauf) und geht der Vorrat aus, dann steigen sie trotzdem ab, so gefährlich es auch ist.
+            // Sonst säßen sie, bis sie verdursten (EICHEN-D). ANNAHME: ab weniger als einem Tagesvorrat. Vorher warten sie, auf viel begangenen Bergen findet sie meist die nächste Gruppe
+            int best = -1;
+            if (g.Abwaerts && leute.Min(l => l.Rationen) < 1 && (KeineRettung(g.Feld) || g.Not is { Probiert: true, Gemeldet: null }))
+                for (int i = 0; i < b.Wahlen.Count; i++) if (b.Wahlen[i].Was is Was.Abstieg or Was.Schnell or Was.Umkehren && (best < 0 || b.Je[i].Max(m => m.Chance) < b.Je[best].Max(m => m.Chance))) best = i;
+            if (best >= 0) Fuehre(g, b, best); else BeginneNot(g, leute[0], Kern.Notfall.Notart.SitzenFest);
+            return;
+        }
         if (lage == Lagenart.Umkehrzeit) Abgesprochen(b);
         // Der Spieler wählt selbst, wenn er dabei ist und gefragt werden will. Im Sturm und bei Panik gilt für ihn dasselbe wie für alle
         int sp = leute.FindIndex(l => l.Spieler);

@@ -54,7 +54,7 @@ public sealed partial class Bergtour
         if (n.Art == Notart.SitzenFest && g.Jetzt >= n.Wieder)
         {
             // ANNAHME: Wer festsitzt, versucht es jeden Morgen noch einmal
-            n.Wieder = Morgen(g); if (n.Entschieden && n.Gemeldet is null) { n.Probiert = true; n.Stelle = g.Stelle; g.OhneFortschritt = 36; g.NeuEntscheiden = true; foreach (var s in g.Seile) s.Fehlversuche = 0; return false; }
+            n.Wieder = Morgen(g); if (n.Entschieden && (n.Gemeldet is null || KeineRettung(g.Feld) && leute.Min(l => l.Rationen) < 1)) { n.Probiert = true; n.Stelle = g.Stelle; g.OhneFortschritt = 36; g.NeuEntscheiden = true; foreach (var s in g.Seile) s.Fehlversuche = 0; return false; }
             n.Entschieden = true;
         }
         else if (n.Art != Notart.SitzenFest && (!n.Entschieden || g.Jetzt >= n.Wieder)) { if (n.Entschieden && opfer.Koerper.EntscheidetMit && g.Lebende.Count() > 1) Melde(g, "berg.haelt_durch", new[] { opfer.Nummer }); if (!EntscheideNot(g, n, opfer)) return true; if (n.Unterwegs || g.Not is null) return true; }
