@@ -1,6 +1,6 @@
 # Auftrag S4: Entscheiden und Leiten, dazu S5.2 Texte
 
-Stand 24.12.2026. Grundlage sind der Coding-Plan (`konzept/Codingplan_Prototyp_v9.md`) und das Konzept (`konzept/Konzept_v453.txt`, per Suche nach der P-Nummer). Bei Widerspruch gilt `konzept/`, außer bei den Entscheidungen vom 24.12.2026 in `spiel/AUFTRAG_S3.md` (Haken, Nässe, Schneehöhle), die kommen erst mit der nächsten Version hinein.
+Stand 24.12.2026. Grundlage sind der Coding-Plan (`konzept/Codingplan_Prototyp_v9.md`) und das Konzept (`konzept/Konzept_v454.txt`, per Suche nach der P-Nummer). Bei Widerspruch gilt `konzept/`, außer bei den Entscheidungen vom 24.12.2026 in `spiel/AUFTRAG_S3.md` (Haken, Nässe, Schneehöhle), die kommen erst mit der nächsten Version hinein.
 
 Drei Chats laufen gleichzeitig. Welcher Teil dran ist, steht im Prompt.
 
