@@ -78,7 +78,7 @@ public interface IBeziehungen
     bool HatPartner(int wer);
     /// <summary>Kinder, die noch zuhause leben.</summary>
     int Kinder(int wer);
-    /// <summary>Was die Familie dazu sagt, wenn er in dieser Zeit weg ist (P255). Eine reine Frage, gestritten wird erst, wenn er wirklich fährt.</summary>
+    /// <summary>Was die Familie dazu sagt, wenn er in dieser Zeit weg ist (P255). Eine reine Frage, gestritten wird erst, wenn er wirklich fährt. Ohne Ziel geht es nur ums Wegsein.</summary>
     Familienantwort WasSagtDieFamilie(int wer, string ziel, DateOnly von, DateOnly bis);
     /// <summary>Die Nummer seines Mentors oder nichts (P273).</summary>
     int? Mentor(int wer);

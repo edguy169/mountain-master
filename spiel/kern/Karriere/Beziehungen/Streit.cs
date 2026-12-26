@@ -11,6 +11,7 @@ public sealed partial class Beziehungsthema
         Faellig("beziehungen/entschuldigung", v => WillSichEntschuldigen(v.Wer, (int)v.Zahl, v.Angabe));
         K.Fragen.BeiAntwort("beziehungen/entschuldigen", (f, wahl) => { if (wahl == 0 && !Entschuldige(K.Spieler, f.Von)) Schreibe(f.Von, TextRef.Von("karriere_beziehungen.nimmt_nicht_an", ("wer", Name(f.Von)))); });
         K.Fragen.BeiAntwort("beziehungen/annehmen", (f, wahl) => { if (wahl == 0) Versoehnen(f.Von, K.Spieler); });
+        Auf<WortGebrochen>(m => HaeltWort(m.Wer, m.Gegen, false, m.FahrtNr, m.Mal));       // erst zugesagt, dann etwas Größeres vorgezogen (P84, P227)
         Auf<GegenRechteVeroeffentlicht>(m => HaeltWort(m.Wer, m.Leiter, false, m.FahrtNr));
         Auf<WarSchonJemandOben>(m =>
         {

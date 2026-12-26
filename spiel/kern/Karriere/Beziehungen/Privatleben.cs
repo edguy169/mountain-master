@@ -534,7 +534,7 @@ public sealed partial class Beziehungsthema
     {
         if (_leben.Finde(wer) is not { } l || l.Allein || !IstSpieler(wer) && !l.HatPartner) return Familienantwort.KeinPartner;
         double s = l.Partner != 0 ? Sympathie(l.Partner, wer) : 80, weg = (WegTage(wer, l) + bis.DayNumber - von.DayNumber) / 30.44, vorher = WegTage(wer, l) / 30.44, darf = D.Wegbleiben(l.Partner != 0 ? Zuege(l.Partner) : 0, s, KleinesKind(l));
-        double minus = Beziehungsdaten.ZuLangeWeg(weg - darf) - Beziehungsdaten.ZuLangeWeg(vorher - darf) + D.ZuGefaehrlich(Klingt(ziel, "", von, bis, 2) - RuhigBis(l));
+        double minus = Beziehungsdaten.ZuLangeWeg(weg - darf) - Beziehungsdaten.ZuLangeWeg(vorher - darf) + (ziel.Length == 0 ? 0 : D.ZuGefaehrlich(Klingt(ziel, "", von, bis, 2) - RuhigBis(l)));
         // ANNAHME: Bis 10 Punkte ist er nicht begeistert, darüber kracht es
         return minus <= 0 ? Familienantwort.Einverstanden : minus <= 10 ? Familienantwort.Ungern : Familienantwort.Streit;
     }
