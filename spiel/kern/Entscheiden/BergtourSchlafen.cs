@@ -94,4 +94,17 @@ public sealed partial class Bergtour
         var (hell, _) = V.Hell(g.Jetzt.Hour >= 12 ? g.Jetzt.AddDays(1) : g.Jetzt); if (hell <= g.Jetzt) return false;
         Melde(g, _g.Steil[g.Feld] >= 60 && _g.Lager[g.Feld] < 1 ? "berg.biwak_im_seil" : "berg.biwak", null, _g.Steil[g.Feld] >= 60 && _g.Lager[g.Feld] < 1 ? null : new object[] { OrtAn(g.Feld) }); Ruhe(g, Math.Max(1, (hell - g.Jetzt).TotalHours), true); g.GefragtAn = -1; if (g.Lebende.Any()) SetzeUmkehrzeit(g); return true;
     }
+
+    /// <summary>
+    /// In einer Wand, in der man schläft, gilt keine Umkehrzeit, solange alle Schlafzeug und Essen für die Nacht dabeihaben und das Wetter hält (EICHEN-D). Fehlt eines davon, gilt sie wie sonst.
+    /// ANNAHME: Schlafzeug ist Schlafsack oder Biwaksack, Essen mindestens ein Tagesvorrat. Das Wetter hält, wenn es jetzt nicht schneit, stürmt oder gewittert und die Vorhersage für morgen gut ist.
+    /// </summary>
+    private bool DarfDraussenBleiben(Berggruppe g, List<Mitglied> leute)
+    {
+        var w = E.R.ImFels; if (Verlauf.Expedition || g.NurHin || g.Stelle >= g.Weg.Stellen.Count || !g.Weg.Stellen[g.Stelle].Klettern || g.PlanAuf is not { } auf || auf.Stunden < w.WachBis) return false;
+        if (leute.Any(l => l.Rationen < 1 || !l.Geher.Ausstattung.Hat("schlafsack") && !l.Geher.Ausstattung.Hat("biwaksack"))) return false;
+        if (Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)) is Bergwetter.Schnee or Bergwetter.WindSchnee or Bergwetter.Sturm or Bergwetter.Gewitter) return false;
+        var morgen = _welt.Vorhersage.Fuer(_welt.Zone, DateOnly.FromDateTime(g.Jetzt), 2, Wetterquelle.NurHimmel, leute.Max(l => l.Koerper.Koennen(Faehigkeit.Risiko)));
+        return morgen.Length > 1 && morgen[1] == Phase.Gut;
+    }
 }

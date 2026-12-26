@@ -174,7 +174,7 @@ public sealed partial class Bergtour
         bool anders = wetter != g.LetztesWetter, schlechter = koerper > g.LetzterKoerper; if (anders) MeldeWetter(g, wetter);
         g.LetztesWetter = wetter; g.LetzterKoerper = koerper;
         if (g.NeuEntscheiden) return g.Anlass;
-        if (!g.Abwaerts && !g.UmkehrGefragt && g.Umkehrzeit is { } u && g.Jetzt >= u) { g.UmkehrGefragt = true; Melde(g, "berg.umkehrzeit", new[] { (g.Fuehrer ?? leute[0]).Nummer }, new object[] { Uhr(g) }); return Lagenart.Umkehrzeit; }
+        if (!g.Abwaerts && !g.UmkehrGefragt && g.Umkehrzeit is { } u && g.Jetzt >= u && !DarfDraussenBleiben(g, leute)) { g.UmkehrGefragt = true; Melde(g, "berg.umkehrzeit", new[] { (g.Fuehrer ?? leute[0]).Nummer }, new object[] { Uhr(g) }); return Lagenart.Umkehrzeit; }
         if (schlechter) return Lagenart.Koerper;
         if (anders) return Lagenart.Wetter;
         // Es wird dunkel, bevor sie über die nächste Stelle sind
