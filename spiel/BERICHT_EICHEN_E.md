@@ -97,3 +97,18 @@ Wer schlecht einschätzt, stirbt öfter und kommt nicht öfter hinauf. Am Lhotse
 **Nicht geändert, Eiger 1974.** Dein Konzept rechnet dort selbst 8:10 und erlaubt 20 % Abweichung. Ob in den echten 10 Stunden Pausen stecken, ist laut Konzept unklar.
 
 **Frage 3.** Soll der Eiger 1974 trotzdem langsamer werden, etwa durch Pausen bei langen Zügen? Mein Vorschlag: nein. Jede Pausenregel würde auch die Everest-Zeit verlängern, die jetzt passt, und dafür bräuchte es wieder eine erfundene Zahl.
+
+## 7. Kartenfehler
+
+Nur Stellen, an denen die Gegenprobe etwas ändert. An den Karten ist nichts geändert.
+
+| Berg | Felder | Was | heute → mit Gegenprobe (Leute oben, Tote je 100) | Allein ins Ziel? |
+|---|---|---|---|---|
+| Nanga Parbat | 1532 bis 2052 (Liste in Punkt 2) | Route läuft über den Felsgrat statt durch die Gipfelrinne | 0 % → 7 bis 18 % oben (Stand Punkt 2) | nur im günstigsten Fall |
+| Kangchendzönga | 2348, 2334, 2321 (8.444 bis 8.477 m) | Fels 3 bis 5, der Riss lässt sich auf Schnee umgehen | 27 %, 3,0 → 40 %, 2,7 | nein, dann kommen zu viele hinauf (Ziel höchstens 35 %) |
+| Lhotse | 5079 (8.361 m), dazu 4671, 4726, 4727 (7.930 bis 7.987 m) | Fels 5 im Kamin, flache Stücke mit Eis 3 | 16 %, 0,4 → 23 %, 1,0 | nein, Tote bleiben unter 1,5. Jeder Teil allein ändert wenig |
+| Eiger, Westflanke | 1705 (2.535 m) | Platte Wert 3 | Tote 0,47 → 0,38 | nein (echt 0,2), kleine Wirkung |
+| Rainier | 2076, 2050, 1977, 1949, 1935, 1934, 1941, 1995, 1930, 1929, 1942, 1916, 2105, 1924, 1923 (3.400 bis 3.697 m) | Steinschlag | Tote 0,25 → 0,11 | nein (echt 0,03). Steinschlag gibt es dort wirklich, offen ist nur die Stärke |
+| Gasherbrum II | 14776 bis 13131, höchster Punkt 14540 (6.424 m), tiefster 14346 (5.830 m) | Buckel: die Route steigt auf 6.424 m und wieder 600 m hinunter | mit der Gegenprobe nicht prüfbar, weil es die Form der Route ist | offen |
+
+Nicht in der Liste, weil sie nichts Sicheres ändern: Kangchendzönga 23089 und 23090 und die flachen Stücke um 8.230 m, der Eisbruch am Gasherbrum II (Unterschied im Bereich des Zufalls).
