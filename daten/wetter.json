@@ -215,7 +215,7 @@
    }
   },
   "ANNAPURNA_HIMAL": {
-   "name": "Annapurna Himal", "schnee_mal": 2, "_schnee_mal": "ANNAHME (EICHEN-D): Die Südseite fängt viel mehr ab, als das grobe Raster zeigt.",
+   "name": "Annapurna Himal", "schnee_mal": [10.5, 10.5, 10.5, 2, 2, 2.6, 2.6, 2.6, 2.6, 2, 10.5, 10.5], "_schnee_mal": "ANNAHME (EICHEN-G): Gemessen ist nur die Jahresmenge an der Annapurna, rund 3.500 mm, davon gut 1.000 mm Winterschnee bis Ende März (Putkonen 2004, spiel/WETTERWERTE_v2.md). Die Verteilung auf die Monate ist geschätzt: Weil die Winterdecke Ende März ihr Höchstmaß hat, kommt danach bis zum Monsun und im Oktober wenig dazu. Manaslu und Dhaulagiri liegen auf denselben Rasterfeldern, sind aber nicht geändert.",
    "grosswetterlage": "HIMALAYA_CENTRAL_W",
    "breite": 28.5,
    "fenster_tage": [5.0, 4.4, 4.4, 4.3, 3.6, 2.5, 2.0, 2.1, 2.7, 4.4, 6.2, 5.7],

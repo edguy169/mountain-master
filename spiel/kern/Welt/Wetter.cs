@@ -24,8 +24,8 @@ public readonly record struct Wetterphase(double Von, double Bis, Phase Art, dou
 /// <summary>Eine Wetterzone aus daten/wetter.json.</summary>
 public sealed record Wetterzone(string Id, string Lage, double Breite, double[] FensterTage, double[] Niederschlag, double[] Sturm, double[] Wind)
 {
-    /// <summary>So viel mehr schneit es hier, als das grobe Messraster zeigt, weil die Berge den Monsun abfangen (EICHEN-D, Annapurna).</summary>
-    public double SchneeMal { get; init; } = 1;
+    /// <summary>So viel mehr schneit es hier je Monat, als das grobe Messraster zeigt (EICHEN-D und EICHEN-G, Annapurna nach Putkonen 2004).</summary>
+    public double[] SchneeMal { get; init; } = Enumerable.Repeat(1.0, 12).ToArray();
     /// <summary>Gemessene Monatswerte am Boden, null wo die übliche Rechnung passt (FIX-W).</summary>
     public Bodenwerte? Boden { get; init; }
     /// <summary>Im Monsun, je Monat: wie oft es auch in guten Phasen nachmittags oder abends leicht schneit und wie viel weniger dafür sonst auf einmal fällt, damit die Menge im Monat bleibt (W2). null, wo es keinen gibt.</summary>
@@ -104,7 +104,7 @@ public sealed class Wetter
             double[] Monate(string name) => p.Value.GetProperty(name).EnumerateArray().Select(e => e.GetDouble()).ToArray();
             var z = new Wetterzone(p.Name, p.Value.GetProperty("grosswetterlage").GetString()!, p.Value.GetProperty("breite").GetDouble(), Monate("fenster_tage"), Monate("niederschlag"), Monate("sturm"), Monate("wind"))
             {
-                SchneeMal = p.Value.TryGetProperty("schnee_mal", out var sm) ? sm.GetDouble() : 1,
+                SchneeMal = !p.Value.TryGetProperty("schnee_mal", out var sm) ? Enumerable.Repeat(1.0, 12).ToArray() : sm.ValueKind == JsonValueKind.Array ? sm.EnumerateArray().Select(e => e.GetDouble()).ToArray() : Enumerable.Repeat(sm.GetDouble(), 12).ToArray(),
                 Boden = p.Value.TryGetProperty("boden", out var bo) ? new Bodenwerte(bo.GetProperty("hoehen").EnumerateArray().Select(e => e.GetDouble()).ToArray(), bo.GetProperty("grad").EnumerateArray().Select(g => g.EnumerateArray().Select(e => e.GetDouble()).ToArray()).ToArray(), bo.GetProperty("tag_nacht_mal").GetDouble()) : null,
                 Monsun = p.Value.TryGetProperty("monsun", out var mo) ? (mo.GetProperty("chance").EnumerateArray().Select(e => e.GetDouble()).ToArray(), mo.GetProperty("menge_mal").EnumerateArray().Select(e => e.GetDouble()).ToArray()) : null
             };
@@ -260,7 +260,7 @@ public sealed class Wetter
         if (nass)
         {
             var (ca, cb) = ph.Art == Phase.Sturm || blitz ? _cmSturm : _cmNormal;
-            a = r.Uniform(ca, cb) * (.3 + .8 * z.Niederschlag[m]) * (z.Monsun?.MengeMal[m] ?? 1) * z.SchneeMal;
+            a = r.Uniform(ca, cb) * (.3 + .8 * z.Niederschlag[m]) * (z.Monsun?.MengeMal[m] ?? 1) * z.SchneeMal[m];
         }
         else if (leicht) { a = _monsunLeicht; nass = true; }
         bool nebel = !gut && !nass && r.Random() < _nebel;
