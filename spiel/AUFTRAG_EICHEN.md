@@ -186,3 +186,7 @@ Nicht Teil davon: die Welt ohne Spieler (329 Tote), sie kommt mit dem World Mode
 a) **Eiger-Nordwand 1965, neue Ziele oben** (ersetzen 15, 40, 70): Können 4 fast 0 %, 5: 5 bis 15 %, 6: 30 bis 40 %, 7: 55 bis 65 %, 8: 80 bis 90 %, 9 und 10: rund 95 %.
 b) **Woran Starke scheitern und sterben.** Messung am 27.12.: Können 8 stirbt zu 53 %, Können 10 zu 100 % durch Absturz. Nachsehen, warum so Starke noch stürzen. Stürze ohne äußeren Anlass sollen bei ihnen die seltene Ausnahme sein. Umdrehen wegen Steinschlag und Wettersturz muss es auch für sie geben.
 c) **Crux gegen ganze Route.** An einer großen Wand mit Haken zwei Fälle mit demselben Team messen: nur eine Länge über dem Können, und die halbe Wand über dem Können. Beim ersten kommt man mit Haken oft durch, beim zweiten fast nie.
+
+**Ergänzung zu Punkt 8 b (Auftraggeber, 27.12.2026).**
+- **Stürze.** Ein Starker auf einer Route unter seinem Können stürzt sehr selten, nur mit großem Pech, ohne Seil oder wenn das Seil reißt.
+- **Steinschlag.** Ganz verhindern kann man ihn nie. Ein 10er merkt ihn aber im Normalfall und dreht um. Getroffen wird er fast nur, wenn er es aus Ehrgeiz oder Sturheit darauf ankommen lässt. Zuständig ist im Konzept die Risikoeinschätzung (heute je Punkt rund ein Achtel seltener getroffen). Oben darf sie stärker wirken. Die neue Zahl als Annahme in den Bericht, sie kommt danach ins Konzept.
