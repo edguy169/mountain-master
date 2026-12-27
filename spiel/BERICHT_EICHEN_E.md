@@ -35,3 +35,19 @@ Stand: in Arbeit.
 | alles ab 7.400 m leicht | 18 % |
 
 Der Kartenfehler allein bringt den Berg also gerade an den unteren Rand. Der Rest ist Wetter und Zeit (rund drei Viertel der Misserfolge).
+
+## 3. Broad Peak und Gasherbrum II zu tödlich, Umkehren am Gipfeltag
+
+**Ursache.** Am Gipfeltag entschied die Gruppe gemeinsam, und Mutige gingen weiter, auch wenn die Kraft knapp war. Das Konzept sagt: Sture rechnen mit der halben Reserve, andere drehen um, sobald klar ist, dass es nicht reicht.
+
+**Gebaut.** Vor dem Losgehen und auf halbem Weg schätzt jetzt jeder für sich (mit seinem Irrtum): restlicher Aufstieg, Abstieg, dazu auf den Abstieg seine Reserve (10, 30 oder 50 %, Sture die Hälfte). Reicht es nicht, dreht er um, die anderen gehen weiter. Die eigene Figur entscheidet selbst.
+
+| Berg, je 100: Leute oben / Tote | vorher | jetzt |
+|---|---|---|
+| Broad Peak | 35 / 5,6 | 23 / 2,1 |
+| Gasherbrum II | 23 / 4,8 | 14 / 3,0 |
+| K2 | 43 / 2,8 | 40 / 2,2 |
+| Manaslu | 36 / 1,8 | 15 / 0,8 |
+| Dhaulagiri | 41 / 3,9 | 32 / 1,7 |
+
+**Frage 1.** Wohin gehört die Reserve? Gebaut ist mein Vorschlag: nur auf den Abstieg, so wie bei der Umkehrzeit. Auf den ganzen Rest gerechnet kämen am Broad Peak nur 10 und am Gasherbrum II nur 5 von 100 nach oben.
