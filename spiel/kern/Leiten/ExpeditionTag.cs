@@ -270,7 +270,7 @@ public sealed partial class Expedition
             if (halb == 1 && (geschlafen ? Berg.ObenSturm(Heute.AddDays(1), 6) : Berg.ObenSturm(Heute, los + hinauf / 2))) { Um(geschlafen ? 4 : los + hinauf / 2, Umkehrgrund.Wetter); return; }          // das Wetter schlägt um
             pers = t.Where(x => x.M.Lebt).Select(Jetzt).ToArray(); if (pers.Length == 0) { Schluss(false, Umkehrgrund.Unfall); return; } double rest = halb == 0 ? hinauf : hinauf / 2;
             // Jeder schätzt selbst, ob es noch reicht: Auf den Rückweg kommt seine Reserve, bei Sturen die halbe. Wer sieht, dass es nicht reicht, dreht um, die anderen gehen weiter (Konzept, Höhe: „Reicht es noch für den Rückweg?“, EICHEN-E)
-            var knapp = pers.Where(p => !Von(p.Nummer).M.Spieler && Von(p.Nummer).M.Koerper.Energie < (Kosten(Von(p.Nummer), rest, hinunter, b) + L.Reserve(p) * Kosten(Von(p.Nummer), 0, hinunter, b)) * irrt[p.Nummer]).Select(p => Von(p.Nummer)).ToArray();
+            var knapp = pers.Where(p => !Von(p.Nummer).M.Spieler && Von(p.Nummer).M.Koerper.Energie < (Kosten(Von(p.Nummer), rest, hinunter, b) + EigeneReserve(p) * Kosten(Von(p.Nummer), 0, hinunter, b)) * irrt[p.Nummer]).Select(p => Von(p.Nummer)).ToArray();
             if (knapp.Length > 0 && knapp.Length < pers.Length)
             {
                 foreach (var x in knapp) { if (halb == 0) LegtFlaschenAb(x); else { Melde("berg.umkehr", los + hinauf / 2, Letztes, werte: new[] { Ort(Letztes + 1) }, dazu: new[] { x.Nummer }); VomGipfel(x, b, hinunter * .6, los + hinauf / 2, t, b.Her is null ? .2 : .5); LegtFlaschenAb(x); } t.Remove(x); }
@@ -300,6 +300,8 @@ public sealed partial class Expedition
         foreach (var x in t.ToArray()) VomGipfel(x, b, hinunter * (dunkel ? 1.5 : 1) * (sturm ? 1.5 : 1), oben, t, b.Her is null ? dunkel ? .8 : .4 : dunkel ? 1.5 : 1);
         Schluss(true);
     }
+    /// <summary>Was er für sich selbst an Reserve will: die Werte aus dem Konzept (Mutige 10, normale 30, vorsichtige 50 %, Sture die Hälfte). Der Leiter plant mit den höheren aus EICHEN-B (EICHEN-F).</summary>
+    private double EigeneReserve(Person p) => P.Lager.ReserveAnteil(p.Wesen.Hat(Wesen.Waghalsig) ? MountainMaster.Kern.Reserve.Knapp : p.Wesen.Hat(Wesen.Vorsichtig) ? MountainMaster.Kern.Reserve.MitSpielraum : MountainMaster.Kern.Reserve.Normal, p.Wesen.Hat(Wesen.Stur));
     /// <summary>So oft ging eine Gruppe schnell, zum Messen. Zu sehen ist davon nichts.</summary>
     public int SchnelleZuege { get; private set; }
     /// <summary>

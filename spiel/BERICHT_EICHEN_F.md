@@ -120,3 +120,26 @@ Die einzelne Länge passt: meistens kommt man durch. Dass es sogar etwas mehr si
 | wartet unterwegs auf die andere (gleich starke) | 28 mal | 0 mal |
 
 In der eigenen Gruppe gehen alle Seilschaften wie bisher gemeinsam, im Tempo der langsamsten. Davonziehen kann man dort nur, indem man beim Umkehren der anderen allein weitergeht.
+
+## 7. Manaslu (und Dhaulagiri)
+
+**Ursache.** Zwei Änderungen aus EICHEN-E trafen vor allem die mittleren Teams (Können 7: vorher 67 von 100 Teams oben, danach 19).
+
+1. **Gipfelseile.** Die neue Vorsicht („was sie nicht fertig bekommen, fangen sie nicht an“) rechnete alle Arbeitstage hintereinander ohne Nachtschlaf. Am Manaslu auf 7.150 m erholen sie sich aber zwischen den Tagen. So fingen sie gar nicht an.
+2. **Eigene Reserve am Gipfeltag.** Jeder rechnete mit der Planungsreserve 20, 50 und 70 % (seit EICHEN-B). Im Konzept steht für den Charakter 10, 30 und 50 %.
+
+**Behoben** (`ExpeditionZelt.LegtGipfelseile`, `ExpeditionTag.EigeneReserve`): Die Nächte dazwischen zählen jetzt mit, je höher das Lager, desto weniger. Für die eigene Umkehr gelten die Konzeptwerte. Der Leiter plant weiter mit den höheren.
+
+| je 120 Expeditionen: Leute oben / Tote je 100 | vorher | jetzt | Vorbild |
+|---|---|---|---|
+| Manaslu | 16 % / 0,7 | **21 % / 0,9** | 24 % / 2,9 |
+| Dhaulagiri | 32 % / 2,3 | 34 % / 2,2 | 24 % / 2,7 |
+| Broad Peak | 21 % / 0,5 | 25 % / 1,4 | |
+| Gasherbrum II | 11 % / 3,1 | 12 % / 3,3 | |
+| Lhotse | 14 % / 0,7 | 15 % / 0,7 | |
+
+**Offen: die Toten am Manaslu.** Die Gipfelzahl ist nah am Ziel, die Toten nicht. Der Grund ist, dass Erschöpfte jetzt umdrehen. Schon vor EICHEN-E waren es nur 2,0 statt 2,9. Ich habe nichts daran gedreht.
+
+**Dhaulagiri** hat weiter zu viele oben. Schon Können 7 kommt dort fast immer hinauf (92 von 100 Teams, Können 6 nur 7). Das war vor EICHEN-E auch so hoch.
+
+**Frage.** Sollen die Toten am Manaslu höher? Mein Vorschlag: nein, solange niemand eine falsche Regel findet. Höher ginge nur über mehr Lawinen, und das träfe alle Berge.
