@@ -60,7 +60,7 @@ public sealed partial class Expedition
     /// <summary>Es gibt keine Aussicht mehr. Für die anderen ist er tot, auch wenn er noch lebt (P191).</summary>
     private void SuchtNichtMehr(IReadOnlyList<Expeditionsteilnehmer> weg) { foreach (var x in weg) { x.Vermisst = x.Vermisst! with { Aufgegeben = true }; _stumm.Add(x.Nummer); if (!x.M.Lebt) x.TotBekannt = true; Bekannt(x, 9); } }
 
-    /// <summary>Die Nacht dort draußen, ohne Zelt, Essen und Wasser. Wer für tot gehalten wird und wieder gehen kann, kommt von selbst herunter (P192).</summary>
+    /// <summary>Die Nacht dort draußen, ohne Zelt. Was er an Essen und Gas bei sich hat, braucht er zuerst auf, damit schmilzt er Schnee (Konzept, Durst. EICHEN-D). Wer für tot gehalten wird und wieder gehen kann, kommt von selbst herunter (P192).</summary>
     private void NachtDraussen() { foreach (var x in Leute.Where(x => x.Vermisst is not null && x.M.Lebt && !x.Heim && !_aufTour.Contains(x.Nummer)).ToArray()) { EineNacht(x, Heute); if (x.M.Lebt && x.Vermisst!.Aufgegeben && Geht(x)) IstZurueck(x); } }
     /// <summary>Er steht plötzlich wieder im Basislager. Sobald die Nachricht da ist, ist die Trauer vorbei.</summary>
     private void IstZurueck(Expeditionsteilnehmer x) { x.Vermisst = null; x.Wo = 0; ZurueckVomTod.Add(x.Nummer); _tote.RemoveAll(t => t.Wer == x.Nummer); Melde("berg.lager_erreicht", 20, 0, werte: new[] { Ort(0), 20.0 }, dazu: new[] { x.Nummer }); if (Leute.All(o => o.M.Lebt)) foreach (var o in Da) o.M.Gemuet.Trauer = 0; }
@@ -75,7 +75,7 @@ public sealed partial class Expedition
     internal int? SchlepptSich(Expeditionsteilnehmer x, int hoechstens) { for (int t = 0; t < hoechstens && x.M.Lebt; t++) { if (Geht(x)) { x.Vermisst = null; x.Wo = 0; ZurueckVomTod.Add(x.Nummer); return t; } EineNacht(x, Heute.AddDays(t)); } return null; }
     private void EineNacht(Expeditionsteilnehmer x, DateOnly tag)
     {
-        var k = x.M.Koerper; double h = HoeheVon(x.Vermisst!.Von + 1); K.Schlafe(k, 9, new Rastplatz(Platzart.OhneSchutz, x.M.Geher.Ausstattung.Hat("biwaksack")), Berg.Luft(h, tag, 2), _w, Meldungen); K.Tagesende(k, new Tageslage(tag, h, Aufenthalt.Berg, Rationen: 0, Wasser: false, Bergtag: true), _w, Meldungen); if (!x.M.Lebt && !x.Vermisst.Aufgegeben) _stumm.Add(x.Nummer);
+        var k = x.M.Koerper; double h = HoeheVon(x.Vermisst!.Von + 1); K.Schlafe(k, 9, new Rastplatz(Platzart.OhneSchutz, x.M.Geher.Ausstattung.Hat("biwaksack")), Berg.Luft(h, tag, 2), _w, Meldungen); double isst = Math.Min(1, x.M.Rationen); x.M.Rationen -= isst; K.Tagesende(k, new Tageslage(tag, h, Aufenthalt.Berg, Rationen: isst, Wasser: isst > 0, Bergtag: true), _w, Meldungen); if (!x.M.Lebt && !x.Vermisst.Aufgegeben) _stumm.Add(x.Nummer);
     }
     /// <summary>Für tot gehalten und doch zurückgekommen (P191, P192).</summary>
     public List<int> ZurueckVomTod { get; } = new();
