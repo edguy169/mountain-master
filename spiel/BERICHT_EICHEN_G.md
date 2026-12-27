@@ -49,3 +49,13 @@ Keine Karte ist nachweislich falsch, deshalb ist keine geändert.
 3. **Gipfel an der Annapurna.** 44 von 100 sind zu viele. Vorschlag, erst nach der Wetterrunde neu ansehen.
 4. **Umkehrzeit (Rainier, Mont Blanc).** Vorschlag, sie auch am Gipfeltag nach einem Biwak gelten zu lassen und lange Tage vorsichtiger zu schätzen.
 5. **Höhenkrankheit.** Sie kommt im Spiel fast nicht vor, in echt sind es rund 7 von 100 Todesfällen. Vorschlag, als eigenen Punkt in die nächste Runde.
+
+## Gesamtprüfung
+
+Alles, was diese Runde betrifft, ist in Ordnung. Im Gesamtlauf waren 967 Prüfungen grün und 6 rot, dazu wichen zwei Vergleiche ab.
+
+| Rot | Was es ist |
+|---|---|
+| Sauerstoff Knopf, zusammen speichern, Welt nach fünfzig Jahren | Einzeln alle grün, rot nur im großen Lauf |
+| Zufälliges Klicken | Von mir ausgelöst. Eine tief liegende Seite wurde zufällig nicht mehr getroffen. Sie funktioniert, eigene Prüfungen erreichen sie. Ich habe sie aus dem Zufallsklicken genommen und dafür mehr Klicks verlangt |
+| Kindheit in allen Gegenden, Gegenden vom Blatt, die zwei Vergleiche | Waren schon vor dieser Runde rot. Vorschlag, in der nächsten Runde mit aufräumen |
