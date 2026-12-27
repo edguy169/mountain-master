@@ -190,3 +190,16 @@ c) **Crux gegen ganze Route.** An einer großen Wand mit Haken zwei Fälle mit d
 **Ergänzung zu Punkt 8 b (Auftraggeber, 27.12.2026).**
 - **Stürze.** Ein Starker auf einer Route unter seinem Können stürzt sehr selten, nur mit großem Pech, ohne Seil oder wenn das Seil reißt.
 - **Steinschlag.** Ganz verhindern kann man ihn nie. Ein 10er merkt ihn aber im Normalfall und dreht um. Getroffen wird er fast nur, wenn er es aus Ehrgeiz oder Sturheit darauf ankommen lässt. Zuständig ist im Konzept die Risikoeinschätzung (heute je Punkt rund ein Achtel seltener getroffen). Oben darf sie stärker wirken. Die neue Zahl als Annahme in den Bericht, sie kommt danach ins Konzept.
+
+## Fünfte Runde (EICHEN-F), Entscheidungen des Auftraggebers vom 27.12.2026
+
+1. **Nanga Parbat.** Der Grat (Felder 1532 bis 2052) wird als durchgehendes Klettern gerechnet, 6,5 h für 154 Höhenmeter. Prüfen, ob die eingezeichnete Linie dem echten Weg entspricht (vermutlich geht man eher über Schnee). Ist das Gelände echt, bleibt die Karte. Nur eine falsche Linie wird berichtigt. Auch nach dem System sehen, denn selbst mit leichtem Grat kamen nur 10 von 100 hinauf.
+2. **Große Unglücke.** Eislawinen und Lawinen treffen auch in der Expedition manchmal mehrere auf einmal (Konzept, Everest 2014). Jetzt bauen, nicht erst im World Mode.
+3. **Eiger 1974.** Spiel 6,9 h, Formel im Konzept 8:10, echt 10. Nichts künstlich bremsen. Ursache suchen. Ist es die Rechnung, an anderen Bergen nachsehen und richtigstellen. Ist es die Karte, berichten.
+4. **Können 5 und 6 an der Eiger Nordwand.** Ziel 5 bis 15 % und 30 bis 40 %, heute 2 % und 15 %. Die Wand soll für 6 gut machbar sein, wenn auch nicht leicht. Herausfinden, warum die Mittleren so langsam sind, und beheben. 7 und höher bleiben im Ziel.
+5. **Eine einzelne Länge über dem Können.** Meistens soll man durchkommen, heute 21 %. Beheben. Die halbe Wand über dem Können bleibt fast aussichtslos.
+6. **Seilschaften.** Teamspieler und Treue bleiben beim Schwächeren, andere dürfen davonziehen. Prüfen, ob das greift, sonst bauen.
+7. **Manaslu.** 15 % oben und 0,8 Tote je 100, Ziel 24 % und 2,9. Ursache seit EICHEN-E beheben. Dhaulagiri mit ansehen.
+8. **Everest.** Zu wenige Tote (rund 0,5 statt 1,5 bis 3 je 100 Mitglieder).
+
+Erledigt, nichts ändern: Das Kraftpolster gilt nur für den Abstieg, erschöpft ankommen ist in Ordnung. An Wänden mit guten Rissen ist Klettern mit Haken nicht zu schwer, das ist richtig so.
