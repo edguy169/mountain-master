@@ -79,7 +79,7 @@ public sealed partial class Expedition
         // Unten liegt, was hinauf soll, und dazu Essen für alle bis zum Ende
         Lager.Add(new Expeditionslager { Feld = basisfeld, Hoehe = plan.Basis, Steht = true, Weg = 1, MaterialKg = plan.Bedarf.Sum(b => b.MaterialKg) * 1.5, Flaschen = 0, Rationen = Leute.Count * tage * (1 + Reserve), Medizin = (int)Math.Ceiling(Leute.Count * basis.MedizinJeKopf) }); Funk = Leute.Count >= basis.FunkAbLeuten;
         for (int i = 0; i < plan.Lager.Count; i++) Lager.Add(new Expeditionslager { Feld = feld(plan.Lager[i]), Hoehe = plan.Hoehen[i] });
-        _wegflaschen = plan.Bedarf.Sum(b => b.Flaschen) - ohneWeg.Bedarf.Sum(b => b.Flaschen); Berg.SeileNurBis(Fest);
+        _wegflaschen = plan.Bedarf.Sum(b => b.Flaschen) - ohneWeg.Bedarf.Sum(b => b.Flaschen); Berg.SeileNurBis(SeilBis);
     }
     private readonly double? _wegflaschen;
     /// <summary>ANNAHME: Wo der Weg hoch oben vorbereitet wird, liegen dafür zusätzliche Flaschen, je Mann und Tag eine zum Arbeiten und eine halbe für die Nacht.</summary>
@@ -107,7 +107,7 @@ public sealed partial class Expedition
         // Wo unterwegs ein neuer Abschnitt dazwischenliegt, ist der Weg zu den Lagern darüber noch nicht vorbereitet
         bool fehlt = false; foreach (var l in Lager.Skip(1)) { if (fehlt && l.Steht) { l.Steht = false; l.Weg = 0; } fehlt |= !l.Steht; }
         foreach (var x in Leute) { int wo = 0; for (int i = Math.Min(x.Wo, alt.Length - 1); i > 0 && wo == 0; i--) wo = Math.Max(0, Lager.FindIndex(l => ReferenceEquals(l, alt[i]) && l.Steht)); x.Wo = wo; x.GemeldetWo = Math.Min(x.GemeldetWo, Letztes); if (x.Vermisst is { } v && v.Von > wo) x.Vermisst = v with { Von = wo }; x.RundeZiel = -1; x.RundeNaechte = 0; }
-        (Neuland, Rekord) = (neu.Neuland, neu.Rekord); Plan = plan; Berg.SeileNurBis(Fest); _gipfelweg = 0; Berg.SeileZumGipfel(false); Angriff = null; LagerFrage = null; _zerstoert.Clear(); _ungefaehrlich = 0; foreach (var l in Leute) if (plan.Von(l.Nummer) is { } e) (l.Rolle, l.Trupp) = (e.Rolle, e.Gruppe); Melde("berg.plan_geaendert", 9, 0, new[] { Leiter });
+        (Neuland, Rekord) = (neu.Neuland, neu.Rekord); Plan = plan; Berg.SeileNurBis(SeilBis); _gipfelweg = 0; Berg.SeileZumGipfel(false); Angriff = null; LagerFrage = null; _zerstoert.Clear(); _ungefaehrlich = 0; foreach (var l in Leute) if (plan.Von(l.Nummer) is { } e) (l.Rolle, l.Trupp) = (e.Rolle, e.Gruppe); Melde("berg.plan_geaendert", 9, 0, new[] { Leiter });
     }
     private Expedition(Expeditionsplaner planer, Koerperregeln koerper, Gemuetsregeln gemuet, Basislagerregeln basis, IExpeditionsberg berg, Expeditionsplan plan, DateOnly beginn, int frist, double reserve, Zufall wurf) { P = planer; K = koerper; G = gemuet; Basislager = basis; Berg = berg; Plan = plan; Beginn = beginn; Frist = frist; Reserve = reserve; _w = wurf; }
 

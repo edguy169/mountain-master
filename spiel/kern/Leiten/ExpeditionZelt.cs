@@ -10,6 +10,8 @@ public sealed partial class Expedition
     /// ANNAHME: Die Grenze ist die Höhe, über der niemand mehr zum Anpassen schläft. Stürzt schon ein Ausgeruhter auf dem Stück darüber ohne Seile hin und zurück in einem von 400 Fällen, bereiten sie auch das noch mit Seilen vor. Das erste Lager steht immer.
     /// </summary>
     public int Fest => FestIn(Plan);
+    /// <summary>Bis hierher hängen Fixseile. Eine richtige Expedition sichert den Weg bis ins oberste Lager, auch wo ohne Flaschen nichts vorausgetragen wird. Nur die kleine Gruppe im Alpinstil hört beim letzten festen auf (EICHEN-D, ANNAHME).</summary>
+    private int SeilBis => !Plan.Flaschen && Leute.Count <= Expeditionsplaner.KleinBis && !Leute.Any(x => x.Hochtraeger) ? Fest : Letztes;
     private int FestIn(Expeditionsplan p) { int n = p.Hoehen.Length; if (p.Flaschen || n == 0) return n; int f = 1; for (int i = 1; i <= n; i++) if (p.Hoehen[i - 1] <= P.Hoehe.Hoechstens) f = i; if (f < n) { var b = Berg.Etappe(f, Beginn, false); if ((b.Hin?.Droht[0] ?? 0) + (b.Her?.Droht[0] ?? 0) >= SturzAb) f++; } return f; }
     private const double SturzAb = .0025;
 
