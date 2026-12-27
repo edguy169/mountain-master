@@ -1,6 +1,6 @@
 # Bericht EICHEN-F (Berge eichen, fünfte Runde)
 
-Stand: in Arbeit.
+Stand: fertig, alle acht Punkte bearbeitet.
 
 ## 1. Nanga Parbat
 
@@ -138,22 +138,44 @@ In der eigenen Gruppe gehen alle Seilschaften wie bisher gemeinsam, im Tempo der
 | Gasherbrum II | 11 % / 3,1 | 12 % / 3,3 | |
 | Lhotse | 14 % / 0,7 | 15 % / 0,7 | |
 
-**Offen: die Toten am Manaslu.** Die Gipfelzahl ist nah am Ziel, die Toten nicht. Der Grund ist, dass Erschöpfte jetzt umdrehen. Schon vor EICHEN-E waren es nur 2,0 statt 2,9. Ich habe nichts daran gedreht.
+**Offen: die Toten am Manaslu.** Die Gipfelzahl ist nah am Ziel, die Toten nicht. Ein Grund ist, dass Erschöpfte jetzt umdrehen. Schon vor EICHEN-E waren es nur 2,0 statt 2,9. Mit den reißenden Seilen aus Punkt 8 stieg die Zahl auf 1,3 bis 1,7.
 
 **Dhaulagiri** hat weiter zu viele oben. Schon Können 7 kommt dort fast immer hinauf (92 von 100 Teams, Können 6 nur 7). Das war vor EICHEN-E auch so hoch.
 
-**Frage.** Sollen die Toten am Manaslu höher? Mein Vorschlag: nein, solange niemand eine falsche Regel findet. Höher ginge nur über mehr Lawinen, und das träfe alle Berge.
+**Frage.** Sollen die Toten am Manaslu noch höher? Mein Vorschlag: nein, solange niemand eine fehlende oder falsche Regel findet.
 
 ## 8. Everest
 
 **Gefunden: Eine Konzeptregel fehlte auf Expeditionen.** Angeschlagene feste Seile können unter Last reißen (P99). Am Berg war das eingebaut, auf der Expedition nicht. Jetzt gilt dort dieselbe Regel: 1 zu 5.000 je angeschlagenem Stück, meist fängt der nächste Anker (`Expeditionskarte.Etappe`). Keine neue Zahl. Annahme: Ganz kaputte Seile merkt man beim ersten Zug und ersetzt sie.
 
-| je 300 Expeditionen | vorher | jetzt | Ziel |
+| Tote je 100 | Beginn der Runde | jetzt, 300 Expeditionen | jetzt, Schlussmessung 120 | Ziel |
+|---|---|---|---|---|
+| Everest, Mitglieder | 0,5 | **0,95** | 1,45 | 1,5 bis 3 |
+| davon im Eis | | 43 % | 56 % | höchstens 50 % |
+| Manaslu, alle | 0,8 | 1,3 | 1,7 | 2,9 |
+
+**Das Ziel am Everest ist nicht sicher erreicht.** Die genauere Messung liegt deutlich darunter. Abstürze sind mit 11 % weiter selten. Ich habe keine Zahl aus dem Konzept verändert.
+
+**Frage.** Darf ich eine Zahl ändern, um die fehlenden Toten zu bekommen? Mein Vorschlag: nein, erst nachsehen, wie am echten Everest gestorben wurde, und dann gezielt die Regel ergänzen, die dafür fehlt.
+
+## Schlussmessung aller Berge
+
+4000 Touren, Achttausender je 120 Expeditionen. Verglichen mit dem Stand vor dieser Runde.
+
+| Berg: Leute oben / Tote je 100 | vorher | jetzt | Ziel |
 |---|---|---|---|
-| Everest, Tote je 100 Mitglieder | 0,5 (Beginn der Runde) | **0,95** | 1,5 bis 3 |
-| davon im Eis | | 43 % | höchstens 50 % |
-| Manaslu, Tote je 100 | 0,7 | 1,3 (gemessen mit 120: 1,7) | 2,9 |
+| Eiger-Nordwand, Können 6 | 16 % / 5,8 | 35 % / 6,4 | 35 % |
+| Eiger-Nordwand, Können 7 | 60 % / 3,2 | 64 % / 3,3 | 60 % |
+| Eiger-Nordwand, Können 8 | 91 % / 1,5 | 86 % / 1,4 | 85 % |
+| Nanga Parbat | 0 % / 2,3 | 24 % / 1,8 | 10 bis 35 % |
+| Manaslu | 15 % / 0,9 | 20 % / 1,7 | 24 % / 2,9 |
+| Everest | 18 % / 0,3 | 19 % / 1,1 | |
+| Mittellegigrat | 93 % / 0,3 | 85 % / 0,35 | |
 
-**Das Ziel am Everest ist nicht erreicht.** Die Ursachen passen nur beim Eis. Abstürze sind mit 11 % selten, weil fast überall feste Seile hängen. Am Gipfeltag sterben wenige, weil nur jeder Fünfte hinaufkommt. Das meiste, was noch da ist, hängt an Zahlen aus dem Konzept. Ich habe keine davon verändert.
+**Gegenprobe in Ordnung:** Gasherbrum II 3,3 Tote (Grenze 4), Pik Lenin 0,3, Mount Kenya, Grand Teton, Großglockner, Piz Bernina und Huascarán unter 0,25.
 
-**Frage.** Darf ich eine Zahl ändern, um die fehlenden Toten zu bekommen? Mein Vorschlag: nein, erst nachsehen, wie viele am echten Everest beim Sturz vom festen Seil, an der Höhe und in Lawinen starben, und dann gezielt die Regel ergänzen, die dafür fehlt. Bis dahin bleibt es bei rund 1 je 100.
+**Nebenwirkungen, die du kennen solltest** (nicht weiter verfolgt):
+
+- **Annapurna** hat weniger Tote: 1,2 statt 2,8. Vermutlich brechen Expeditionen nach den neuen großen Unglücken früher ab. Zu viele kommen weiter hinauf (44 % statt 24).
+- **K2** ist tödlicher: 3,6 statt 1,6.
+- **Meije** 3,1 statt 2,2, **Matterhorn-Nordwand** 0,6 statt 0,25, **Cho Oyu** 1,7 statt 1,1 (Vorbild 0,5).
