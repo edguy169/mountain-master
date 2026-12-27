@@ -200,7 +200,7 @@ public sealed class Gefahrenlage
     /// Wievielmal so oft Lawine, Eis, Stein und Sturz jemanden treffen, der so gut einschätzt: Was er erkennt, dem weicht er aus (P104). Gemessen an dem, für den die Karten gelten.
     /// Wer im Trupp am besten sieht, sagt es den anderen
     /// </summary>
-    public double Augen(double risiko) => (1 - (1 - R.ErkanntMal) * _welt.Regeln.Erkennt(risiko)) / (1 - (1 - R.ErkanntMal) * _welt.Regeln.Erkennt(R.VergleichRisiko));
+    public double Augen(double risiko) => (1 - (1 - R.ErkanntMal) * _welt.Regeln.Erkennt(risiko)) / (1 - (1 - R.ErkanntMal) * _welt.Regeln.Erkennt(R.VergleichRisiko)) * Math.Pow(R.ObenJePunktMal, Math.Max(0, risiko - R.ObenAb));
     /// <summary>Mehr als das droht hier je Stunde bei keinem Schnee und keinem Wetter.</summary>
     public double Hoechstens(int f, Einschlag was) { Span<double> g = stackalloc double[6]; Hoechstens(f, g); return g[(int)was]; }
     private bool KoennteTreffen(ReadOnlySpan<double> grenze, long wurfNr, long stunde, IReadOnlyList<int> kletterer)

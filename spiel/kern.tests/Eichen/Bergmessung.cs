@@ -38,7 +38,7 @@ public static class Bergmessung
         {
             var t = x.Split(':'); var h = t[1].Split('-').Select(int.Parse).ToArray(); double w = double.Parse(t[2], System.Globalization.CultureInfo.InvariantCulture);
             foreach (int f in g.Route(route)!.Felder) if (g.Z[f] >= h[0] && g.Z[f] <= h[1])
-                switch (t[0]) { case "Fels": g.Fels[f] = Math.Min(g.Fels[f], (byte)w); break; case "Eis": g.Eis[f] = Math.Min(g.Eis[f], (byte)w); break; case "Eis+": g.Eis[f] = Math.Max(g.Eis[f], (byte)w); break; case "Serac+": g.Serac[f] = Math.Max(g.Serac[f], (float)w); break; case "Stein": g.Stein[f] = Math.Min(g.Stein[f], (float)w); break; case "Serac": g.Serac[f] = Math.Min(g.Serac[f], (float)w); break; case "Steil": g.Steil[f] = Math.Min(g.Steil[f], (byte)w); break; }
+                switch (t[0]) { case "Fels": g.Fels[f] = Math.Min(g.Fels[f], (byte)w); break; case "Eis": g.Eis[f] = Math.Min(g.Eis[f], (byte)w); break; case "Eis+": g.Eis[f] = Math.Max(g.Eis[f], (byte)w); break; case "Fels+": g.Fels[f] = Math.Max(g.Fels[f], (byte)w); break; case "Serac+": g.Serac[f] = Math.Max(g.Serac[f], (float)w); break; case "Stein": g.Stein[f] = Math.Min(g.Stein[f], (float)w); break; case "Serac": g.Serac[f] = Math.Min(g.Serac[f], (float)w); break; case "Steil": g.Steil[f] = Math.Min(g.Steil[f], (byte)w); break; }
         }
     }
     /// <summary>Für die Liste der Kartenfehler: welche Felder der Route in dieser Höhe mehr haben als das. FELDER="Stein:3400-3800:0.1".</summary>
@@ -86,7 +86,7 @@ public static class Bergmessung
             Messberg Mit(params int[] k) => b with { Teams = new[] { new Mischteam(1, exp && k.Length == 2 && k[0] == k[1] ? new[] { k[0] } : k) } };
             if (welche != "art")
             {
-                foreach (int k in name is "nordwand7" or "westflanke" or "nose" ? new[] { 4, 5, 6, 8, 10 } : new[] { 4, 6, 8, 10 }) varianten.Add(($"Koennen {k}", Mit(k, k)));
+                foreach (int k in name is "nordwand7" ? new[] { 4, 5, 6, 7, 8, 9, 10 } : name is "westflanke" or "nose" ? new[] { 4, 5, 6, 8, 10 } : new[] { 4, 6, 8, 10 }) varianten.Add(($"Koennen {k}", Mit(k, k)));
                 if (name is "nanga" or "k2") varianten.Add(("Zwei 9+10 allein", Mit(9, 10) with { Expedition = new[] { (2, 0) } }));
             }
             if (welche != "koennen")

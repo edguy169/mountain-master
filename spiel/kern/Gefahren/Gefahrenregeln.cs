@@ -66,6 +66,8 @@ public sealed class Gefahrenregeln
     /// <summary>Erkannte Gefahr trifft nur so oft, und für welche Risikoeinschätzung die Werte der Karten gelten.</summary>
     public double ErkanntMal { get; }
     public double VergleichRisiko { get; }
+    public double ObenAb { get; }
+    public double ObenJePunktMal { get; }
     public Gefahrenregeln(JsonElement d)
     {
         static double Z(JsonElement e, string n) => e.GetProperty(n).GetDouble();
@@ -79,7 +81,7 @@ public sealed class Gefahrenregeln
         s = d.GetProperty("stein"); SteinKarte = Z(s, "karte_mal"); SteinGefroren = Z(s, "gefroren_mal"); SteinNachmittag = Z(s, "nachmittag_mal"); (NachmittagVon, NachmittagBis) = (L(s, "nachmittag")[0], L(s, "nachmittag")[1]); SteinTot = Z(s, "tot"); SteinLeichtFaellt = Z(s, "ohne_seil_leicht_faellt");
         var o = s.GetProperty("von_oben"); ObenMal = Z(o, "mal"); ObenM = Z(o, "hoechstens_m"); ObenSeitlichM = Z(o, "seitlich_m"); ObenSeitlichJeM = Z(o, "seitlich_je_m");
         UeberlebtSchwer = Z(d, "ueberlebt_schwer");
-        s = d.GetProperty("erkennen"); ErkanntMal = Z(s, "getroffen_mal"); VergleichRisiko = Z(s, "vergleich_risiko");
+        s = d.GetProperty("erkennen"); ErkanntMal = Z(s, "getroffen_mal"); VergleichRisiko = Z(s, "vergleich_risiko"); ObenAb = Z(s, "oben_ab"); ObenJePunktMal = Z(s, "oben_je_punkt_mal");
         s = d.GetProperty("spalten"); _spalte = L(s, "je_100_m"); _vermieden = L(s, "hoechstens_vermieden"); SpalteGefroren = Z(s, "gefroren_mal"); SpalteWeich = Z(s, "weich_mal"); SpalteSpur = Z(s, "in_der_spur_mal"); SchlechteSicht = Z(s, "schlechte_sicht_erkennt_mal");
         _seilHaelt = new[] { Z(s.GetProperty("seil_haelt"), "2"), Z(s.GetProperty("seil_haelt"), "3"), Z(s.GetProperty("seil_haelt"), "4") }; SeilTiefe = Z(s, "seil_tiefe_m"); PartnerMit = Z(s, "reisst_partner_mit");
         Tiefen = s.GetProperty("tiefe").EnumerateArray().Select(x => (x[0].GetDouble(), x[1].GetDouble())).ToArray();

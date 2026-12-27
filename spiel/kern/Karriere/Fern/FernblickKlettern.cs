@@ -86,16 +86,16 @@ public sealed partial class Fernblick
     /// <summary>Einer in der Reihe: wie oft es klappt, wie oft er fällt und was dann passiert.</summary>
     private struct Steiger { public double Klappt, Sturz, Griff; public Folge Aus; public bool Mit; }
 
-    private double Griff(Form m, Feldlage[] l, Gangart gang)
+    private double Griff(Form m, Feldlage[] l, Gangart gang, double summe)
     {
-        double b = 0; for (int i = 0; i < m.N; i++) if (_g.Fels[m.Feld[i]] >= 3) b += _r.GriffBricht(l[i].Fest, m.Laenge[i]); return b * (1 - _r.GriffHaelt(gang));
+        double b = 0; for (int i = 0; i < m.N; i++) if (_g.Fels[m.Feld[i]] >= 3) b += _r.GriffBricht(l[i].Fest, m.Laenge[i]) * _r.HaeltNicht(gang, summe, l[i].Fest); return b;
     }
     private double Umstellen(Kopf[] k, Seilart art) { foreach (var x in k) if (x.G.Zuletzt is Seilart z && z != art) return _r.UmstellenStunden; return 0; }
 
     private void Frei(Klettern e, Seilart art, Kopf[] k, Form m, Feldlage[] l, DateOnly tag, double uhr, ReadOnlySpan<double> summe, ReadOnlySpan<int> feld, ReadOnlySpan<double> last, bool abwaerts, Gangart gang, Stellenlauf? lauf, double v, bool schon, bool spur, bool nach, bool ziehen, Geraet? sg, Geraet? fs, Geraet? eg)
     {
         int n = k.Length; if (art != Seilart.OhneSeil && sg is null || art == Seilart.Gesichert && !Sicherbar(m, n, fs, eg)) return;
-        e.Geht = true; e.Art = art; double griff = Griff(m, l, gang), um = Umstellen(k, art); Eine(e, schon ? -1 : 0, k, summe, feld, last);
+        e.Geht = true; e.Art = art; double Griff_(double s_) => Griff(m, l, gang, s_); double um = Umstellen(k, art); Eine(e, schon ? -1 : 0, k, summe, feld, last);
         if (v > 0) { var b = Leer(); b.Geht = true; Eine(b, -1, k, summe, feld, last); e.Mische(b, v, n); }
 
         void Eine(Klettern z, double dazu, Kopf[] k, ReadOnlySpan<double> summe, ReadOnlySpan<int> feld, ReadOnlySpan<double> last)
@@ -105,12 +105,12 @@ public sealed partial class Fernblick
                 for (int i = 0; i < n; i++)
                 {
                     int f = m.Feld[feld[i]]; double s = summe[i] + dazu; s -= _r.NervenAbzug(k[i].Nerven, s); double kl = _r.Klappt(s, gang), st = _r.Sturz(s, gang);
-                    p[i] = new Steiger { Klappt = kl, Sturz = st + (1 - kl - st) * _r.AbsturzOhneSeil(Math.Max(_g.Fels[f], _g.Eis[f])), Griff = griff, Aus = OhneSeil(k[i], m, l[feld[i]], lauf?.UeberBoden ?? 1000) }; t = Math.Max(t, Kletterzeit(k[i], m, l, feld[i], s, art, abwaerts, gang, spur, last[i]));
+                    p[i] = new Steiger { Klappt = kl, Sturz = st + (1 - kl - st) * _r.AbsturzOhneSeil(Math.Max(_g.Fels[f], _g.Eis[f])), Griff = Griff_(s), Aus = OhneSeil(k[i], m, l[feld[i]], lauf?.UeberBoden ?? 1000) }; t = Math.Max(t, Kletterzeit(k[i], m, l, feld[i], s, art, abwaerts, gang, spur, last[i]));
                 }
             else if (art == Seilart.Gleichzeitig)
             {
                 int schwach = 0; for (int i = 0; i < n; i++) { if (summe[i] < summe[schwach]) schwach = i; t = Math.Max(t, Kletterzeit(k[i], m, l, feld[i], summe[i] + dazu, art, abwaerts, gang, spur, last[i])); }
-                for (int i = 0; i < n; i++) p[i] = i != schwach ? new Steiger { Klappt = 1, Mit = true } : new Steiger { Klappt = _r.Klappt(summe[i] + dazu, gang), Sturz = _r.Sturz(summe[i] + dazu, gang), Griff = griff, Mit = true, Aus = Gleichzeitig(k[i], k[i == 0 ? 1 : 0], m, l, feld[i], sg!, fs, eg) };
+                for (int i = 0; i < n; i++) p[i] = i != schwach ? new Steiger { Klappt = 1, Mit = true } : new Steiger { Klappt = _r.Klappt(summe[i] + dazu, gang), Sturz = _r.Sturz(summe[i] + dazu, gang), Griff = Griff_(summe[i] + dazu), Mit = true, Aus = Gleichzeitig(k[i], k[i == 0 ? 1 : 0], m, l, feld[i], sg!, fs, eg) };
             }
             else
             {
@@ -118,9 +118,9 @@ public sealed partial class Fernblick
                 double partner = 0; for (int i = 0; i < n; i++) if (i != vorn) partner = Math.Max(partner, k[i].Koennen[(int)Faehigkeit.Kraft]); var fall = Faellt(zw, sg!, partner);
                 for (int i = 0; i < n; i++)
                 {
-                    double s = summe[i] + dazu; if (i == vorn) { p[i] = new Steiger { Klappt = _r.Klappt(s, gang), Sturz = _r.Sturz(s, gang), Griff = griff, Mit = true, Aus = fall }; t = Math.Max(t, Kletterzeit(k[i], m, l, feld[i], s, art, abwaerts, gang, spur, last[i])); continue; }
+                    double s = summe[i] + dazu; if (i == vorn) { p[i] = new Steiger { Klappt = _r.Klappt(s, gang), Sturz = _r.Sturz(s, gang), Griff = Griff_(s), Mit = true, Aus = fall }; t = Math.Max(t, Kletterzeit(k[i], m, l, feld[i], s, art, abwaerts, gang, spur, last[i])); continue; }
                     bool klemmen = k[i].Steigklemmen && !quer && !abwaerts; if (!quer) s += ziehen ? 2 : 1;
-                    p[i] = klemmen ? new Steiger { Klappt = 1, Griff = Rutscht(k[i], m), Aus = Faellt(new Zwischensicherung(0, 0, 1, 0), sg!, 0) } : new Steiger { Klappt = _r.Klappt(s, gang), Sturz = _r.Sturz(s, gang), Griff = quer ? griff : 0, Aus = quer ? fall : default, Mit = quer };
+                    p[i] = klemmen ? new Steiger { Klappt = 1, Griff = Rutscht(k[i], m), Aus = Faellt(new Zwischensicherung(0, 0, 1, 0), sg!, 0) } : new Steiger { Klappt = _r.Klappt(s, gang), Sturz = _r.Sturz(s, gang), Griff = quer ? Griff_(s) : 0, Aus = quer ? fall : default, Mit = quer };
                     if (!klemmen) t = Math.Max(t, Kletterzeit(k[i], m, l, feld[i], s, art, abwaerts, gang, spur, last[i]));
                 }
                 t = Math.Max(Kletterzeit(k[vorn], m, l, feld[vorn], sv, Seilart.Gleichzeitig, abwaerts, gang, spur, last[vorn]), t + zw.StundenDazu * m.St.LaengeM / _r.Sichern.SeillaengeM);

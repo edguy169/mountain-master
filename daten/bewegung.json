@@ -79,7 +79,9 @@
  "griff_bricht": {
   "_": "P71, je 100 m Fels, nach Festigkeit fest, normal, brüchig, sehr brüchig. Danach, wie oft man sich noch hält",
   "je_100_m": [0.0002, 0.001, 0.005, 0.02],
-  "haelt_sich": {"normal": 0.9, "schnell": 0.75, "vorsichtig": 0.98}
+  "haelt_sich": {"normal": 0.9, "schnell": 0.75, "vorsichtig": 0.98},
+  "_ueber_der_stelle": "EICHEN-E Punkt 8, ANNAHME: Wer mehr als ab_punkten über der Stelle steht, hat die andere Hand und die Füße fest. Je Punkt mehr hält er sich noch halb so oft nicht. In brüchigem Fels schützt Können nur zum Teil (Konzept), dort höchstens bis auf bruechig_mindestens",
+  "ueber_der_stelle": {"ab_punkten": 1, "je_punkt_mal": 0.5, "bruechig_mindestens": 0.05}
  },
  "mischung_koennen": {
   "_": "Welches Können zählt. Bei Fels mit Eis zählt die schwächere Seite zwei Drittel",

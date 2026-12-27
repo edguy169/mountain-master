@@ -280,7 +280,7 @@ public sealed class Vorausschau
             var st = weg.Stellen[i]; var wann = jetzt.AddHours(stunden);
             var s = Stelle(seil, st, technik, wann, abwaerts, i == von ? lauf : null, nachziehen, neuland); if (s is null) return null;
             // Käme die Dunkelheit mitten in dieser Stelle und kann man davor schlafen, ist hier der Biwakplatz für heute
-            if (i > von && warHell && wann.AddHours(s.Stunden) > dunkel && SichererPlatz(seil, st.FeldVon, zelt, wann)) break;
+            if (i > von && warHell && wann.AddHours(s.Stunden) > dunkel && SichererPlatz(seil, st.FeldVon, zelt, wann)) { if (s.Wie.MitHaken) haken++; break; }
             stunden += s.Stunden; sturz *= 1 - s.Sturz; draussen *= 1 - s.Draussen; if (s.Wie.MitHaken) { haken++; gleich |= i == von; }
             for (int k = 0; k < n; k++) { heil[k] *= 1 - s.Schlimm[k]; energie[k] += s.Energie[k]; if (s.Summe[k] is double x && !(summe[k] <= x)) summe[k] = x; }
             if (st.Ort >= 0) { i++; break; }

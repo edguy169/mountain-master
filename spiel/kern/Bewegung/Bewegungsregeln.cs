@@ -71,6 +71,7 @@ public sealed class Bewegungsregeln
     public double SchwerBis { get; }
     private readonly Tabelle _nerven;
     private readonly double[] _griff, _griffHaelt;
+    private readonly double _ueberAb, _ueberMal, _bruechigMindestens;
 
     // ---- Punkte
     public (double Fels, double Kraft) KoennenFels { get; }
@@ -133,6 +134,7 @@ public sealed class Bewegungsregeln
         _absturz = Enumerable.Range(0, 11).Select(w => Z(c.GetProperty("ohne_seil_absturz"), Math.Clamp(w, 3, 9).ToString(System.Globalization.CultureInfo.InvariantCulture))).ToArray();
         NurVerletztBis = Z(c, "ohne_seil_nur_verletzt_bis_m"); SchwerBis = Z(c, "ohne_seil_schwer_bis_m"); _nerven = new Tabelle(d.GetProperty("nerven_ohne_seil"));
         _griff = L(d.GetProperty("griff_bricht"), "je_100_m"); _griffHaelt = JeGangart(d.GetProperty("griff_bricht").GetProperty("haelt_sich"));
+        { var u = d.GetProperty("griff_bricht").GetProperty("ueber_der_stelle"); _ueberAb = Z(u, "ab_punkten"); _ueberMal = Z(u, "je_punkt_mal"); _bruechigMindestens = Z(u, "bruechig_mindestens"); }
 
         var m = d.GetProperty("mischung_koennen");
         KoennenFels = (L(m, "fels")[0], L(m, "fels")[1]); KoennenFelsKraft = (L(m, "fels_kraft")[0], L(m, "fels_kraft")[1]); KoennenEis = (L(m, "eis")[0], L(m, "eis")[1]); SchwaechereSeite = Z(m, "schwaechere_seite");
@@ -230,6 +232,8 @@ public sealed class Bewegungsregeln
 
     public double GriffBricht(int fest, double meter) => 1 - Math.Pow(1 - _griff[Math.Clamp(fest, 0, 3)], meter / 100);
     public double GriffHaelt(Gangart g) => _griffHaelt[(int)g];
+    /// <summary>Wie oft er sich nicht halten kann, wenn ein Griff bricht: nach der Gangart, und wer weit über der Stelle steht, viel seltener (EICHEN-E).</summary>
+    public double HaeltNicht(Gangart g, double summe, int fest) => (1 - _griffHaelt[(int)g]) * Math.Max(fest >= 2 ? _bruechigMindestens : 0, Math.Pow(_ueberMal, Math.Max(0, summe - _ueberAb)));
 
     public bool BrauchtKraft(string baustein) => _kraftFormen.Contains(baustein);
     public bool DuennesEis(string baustein) => _duennFormen.Contains(baustein);

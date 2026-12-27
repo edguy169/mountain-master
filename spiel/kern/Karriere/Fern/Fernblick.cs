@@ -195,7 +195,7 @@ public sealed partial class Fernblick
         for (; i < stellen.Count && i - von < hoechstens; i++)
         {
             var st = stellen[i]; var wann = jetzt.AddHours(stunden); var s = Eine(seil, k0, h, st, technik, wann, abwaerts, i == von ? lauf : null, nachziehen, neuland); if (s is null) return null;
-            if (i > von && warHell && wann.AddHours(s.Stunden) > dunkel) { bool sicher = _vor.SichererPlatz(seil, st.FeldVon, zelt, wann); if (sicher) break; k0 = Seil(seil, technik, abwaerts, nachziehen, neuland).Koepfe; }
+            if (i > von && warHell && wann.AddHours(s.Stunden) > dunkel) { bool sicher = _vor.SichererPlatz(seil, st.FeldVon, zelt, wann); if (sicher) { if (s.Wie.MitHaken) haken++; break; } k0 = Seil(seil, technik, abwaerts, nachziehen, neuland).Koepfe; }
             stunden += s.Stunden; sturz *= 1 - s.Sturz; draussen *= 1 - s.Draussen; if (s.Wie.MitHaken) { haken++; gleich |= i == von; }
             for (int k = 0; k < n; k++) { heil[k] *= 1 - s.Schlimm[k]; energie[k] += s.Energie[k]; if (s.Summe[k] is double x && !(summe[k] <= x)) summe[k] = x; }
             if (st.Ort >= 0) { i++; break; }
