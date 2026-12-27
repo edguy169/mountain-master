@@ -137,7 +137,7 @@ public sealed partial class Unterwegs
         if (wie.MitHaken)
         {
             var fs = Ausstattung.Beste(leute, Teil.Felssicherung); var leiter = Ausstattung.Beste(leute, Teil.Trittleitern)!;
-            stunden = Rechnung.HakenStunden(leute[vorn], st, stand[vorn], fs, leiter, wie.NeueLinie, wie.NeuBohren) * (nach ? 1 : _r.LastZeit(last.Max()));
+            stunden = Rechnung.HakenStunden(leute[vorn], st, stand[vorn], fs, leiter, wie.NeueLinie, wie.NeuBohren, Rechnung.Summe(leute[vorn], st, tag, uhr).Summe) * (nach ? 1 : _r.LastZeit(last.Max()));
             // Nur wo nichts steckt, lässt man selbst etwas zurück. Bohrhaken bleiben alle, von den anderen ein Teil
             foreach (var g in st.Glieder)
             {

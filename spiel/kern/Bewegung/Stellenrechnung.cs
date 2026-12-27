@@ -248,15 +248,29 @@ public sealed class Stellenrechnung
         return min / 60 * st.LaengeM / 100 * R.SummeZeit(s.Summe) * R.HoeheMal(G.Z[f], wer.Koerper.Flasche, true) * R.LastZeit(lastAnteil) * (abwaerts ? R.AbkletternZeit : 1) * wer.Koerper.Klettern.Zeit;
     }
 
+    /// <summary>
+    /// Wer mit Haken geht, nagelt nur, was er frei nicht schafft, den Rest klettert er normal (P126, EICHEN-F). Stunden je 100 m frei, unendlich wo das Feld dafür zu schwer ist.
+    /// Frei heißt: leichter als die schwerste Stelle im Stück, und es klappt öfter als jedes zweite Mal. ANNAHME: Es dauert wie gesichert im Fels dieses Jahres.
+    /// </summary>
+    /// <param name="frei">Seine Summe an der schwersten Stelle, wenn er sie frei ginge.</param>
+    public double FreiStatt(int feld, Stelle st, double frei)
+    {
+        if (double.IsNegativeInfinity(frei) || G.Eis[feld] >= R.EisgeraeteAb) return double.PositiveInfinity;
+        int schwerste = 0; foreach (var x in st.Glieder) schwerste = Math.Max(schwerste, G.Fels[x.Feld]);
+        int hier = Math.Max(3, (int)G.Fels[feld]);
+        if (hier >= schwerste || R.Klappt(frei + R.Schwere(schwerste) - R.Schwere(hier)) <= R.Haken.ErlaubtBis) return double.PositiveInfinity;
+        return R.KletterMinuten(Seilart.Gesichert, hier) * R.JahrMal(Jahr) / 60;
+    }
+
     /// <summary>Stunden mit Haken, gesichert, samt Setzen. Neues Material ist schneller (P139).</summary>
-    public double HakenStunden(Geher wer, Stelle st, Punktstand s, Geraet? sicherung, Geraet leitern, bool neueLinie = false, bool neuBohren = false)
+    public double HakenStunden(Geher wer, Stelle st, Punktstand s, Geraet? sicherung, Geraet leitern, bool neueLinie = false, bool neuBohren = false, double frei = double.NegativeInfinity)
     {
         double je = 0; int f = s.Feld;
         foreach (var g in st.Glieder)
         {
             // Jeder Meter zählt für sich: Wo einer steckt, hängt man ihn ein, sonst schlägt man selbst
             double steckt = Steckt(g.Feld, sicherung is not null, neuBohren).Anteil;
-            je += g.LaengeM / st.LaengeM * (steckt * R.Haken.Stunden(0, 1) + (1 - steckt) * R.Haken.Stunden(Risse(g.Feld), sicherung?.Werte.HakenDauer ?? 1));
+            je += g.LaengeM / st.LaengeM * Math.Min(FreiStatt(g.Feld, st, frei), steckt * R.Haken.Stunden(0, 1) + (1 - steckt) * R.Haken.Stunden(Risse(g.Feld), sicherung?.Werte.HakenDauer ?? 1));
         }
         return je * st.LaengeM / 100 * R.SummeZeit(s.Summe) * (leitern.Angeschlagen ? R.LeiternAltZeit : 1) * (neueLinie ? R.Haken.NeueLinie : 1) * R.HoeheMal(G.Z[f], wer.Koerper.Flasche, true) * wer.Koerper.Klettern.Zeit;
     }

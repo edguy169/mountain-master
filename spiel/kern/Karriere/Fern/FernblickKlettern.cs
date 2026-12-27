@@ -160,7 +160,7 @@ public sealed partial class Fernblick
     {
         int n = k.Length; if (sg is null || !Sicherbar(m, n, fs, eg)) return; e.Geht = true; e.Art = Seilart.Gesichert; Span<double> s0 = stackalloc double[n]; Span<int> feld = stackalloc int[n]; double schwerste = 0; for (int i = 0; i < n; i++) { (s0[i], feld[i]) = SummeHaken(k[i], m, l, fs is not null, dunkel); schwerste = Math.Max(schwerste, last[i]); }
         double um = Umstellen(k, Seilart.Gesichert), rest = lauf is null ? 1 : 1 - lauf.Fortschritt; var leiter = Beste(k, Teil.Trittleitern)!; int vorn = 0; for (int i = 1; i < n; i++) if (s0[i] > s0[vorn]) vorn = i;
-        var steckt = Steckt(m, fs is not null); double je = 0; for (int i = 0; i < m.N; i++) je += m.Laenge[i] / m.St.LaengeM * (steckt[i].Anteil * _r.Haken.Stunden(0, 1) + (1 - steckt[i].Anteil) * _r.Haken.Stunden(_s.Risse(m.Feld[i]), fs?.Werte.HakenDauer ?? 1));
+        var steckt = Steckt(m, fs is not null); double frei = Summe(k[vorn], m, l, false, false, 0, m.St.Linie, dunkel).Item1; double je = 0; for (int i = 0; i < m.N; i++) je += m.Laenge[i] / m.St.LaengeM * Math.Min(_s.FreiStatt(m.Feld[i], m.St, frei), steckt[i].Anteil * _r.Haken.Stunden(0, 1) + (1 - steckt[i].Anteil) * _r.Haken.Stunden(_s.Risse(m.Feld[i]), fs?.Werte.HakenDauer ?? 1));
         Eine(e, schon ? -1 : 0, s0, feld); if (v > 0) { var b = Leer(); b.Geht = true; Eine(b, -1, s0, feld); e.Mische(b, v, n); }
 
         void Eine(Klettern z, double dazu, ReadOnlySpan<double> s0, ReadOnlySpan<int> feld)

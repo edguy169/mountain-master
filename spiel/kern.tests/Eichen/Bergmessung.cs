@@ -340,7 +340,7 @@ public static class Bergmessung
     }
     public static void Zeiten(string name, TextWriter aus)
     {
-        using var haupt = Haupt(); var b = Messberge.Alle(name).First(); var k = Vergleich.FuerBlatt(haupt, Blattregal.Von(haupt).Hole(b.Karte), b.Jahr, 9000); var g = k.Gelaende!; var w = new Zufall($"berge|{b.Name}|0"); var tag = new DateOnly(b.Jahr, b.Monate.Von, 15); var V = k.Vorausschau;
+        using var haupt = Haupt(); var b = Messberge.Alle(name).First(); var k = Vergleich.FuerBlatt(haupt, Blattregal.Von(haupt).Hole(b.Karte), b.Jahr, 9000); var g = k.Gelaende!; Probekarte(g, b.Route); var w = new Zufall($"berge|{b.Name}|0"); var tag = new DateOnly(b.Jahr, b.Monate.Von, 15); var V = k.Vorausschau;
         foreach (var team in b.Teams)
         {
             var t = Vergleich.BeginneFern(k, Leute(haupt, b.Wer, team.Koennen, 0, w, b.Jahr), g.Route(b.Route)!, tag, Zielgewicht.Normal, w); var gr = t.Gruppen[0]; var leute = gr.Leute.Take(3).ToArray(); if (b.Expedition is not null) foreach (var l in leute) typeof(Koerper).GetProperty("Anpassung")!.GetSetMethod(true)!.Invoke(l.Koerper, new object[] { 6900.0 }); aus.WriteLine($"== {b.Name} {string.Join("/", team.Koennen)}, Last {string.Join("/", leute.Select(l => $"{l.Geher.LastKg:0}"))} kg");
