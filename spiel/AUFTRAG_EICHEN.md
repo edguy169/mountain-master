@@ -246,7 +246,7 @@ Am Ende des Eichens laufen alle Routen (9.079 in 320 Massiven) oder mindestens v
 3. Lange Wände (Cassin): Nächte weiter richtigstellen (1,5 gegen 2,6).
 4. Die schon länger roten Prüfungen und die nur im Gesamtlauf roten aufräumen.
 
-Noch nicht anfassen: Festseil am Everest, Umkehrzeit, Höhenkrankheit, Wetter (Fragen 1 bis 5 liegen beim Auftraggeber).
+Noch nicht anfassen: Wetter. Alles andere siehe "Entschieden am 28.12.2026".
 
 ### Entschieden am 28.12.2026 (gehört zur siebten Runde)
 
@@ -254,4 +254,4 @@ Noch nicht anfassen: Festseil am Everest, Umkehrzeit, Höhenkrankheit, Wetter (F
 - Umkehrzeit: jeder bekommt eine, auch am Gipfeltag nach einem Biwak. Lange Tage vorsichtiger schätzen.
 - Höhenkrankheit: in dieser Runde mit aufnehmen.
 - Schnee Manaslu und Dhaulagiri: erst mit dem neuen Wetter.
-- Festseil am Everest: noch offen.
+- Festseil am Everest: deine Aufgabe. Ursache der fehlenden Toten selbst klären (Festseil, Erschöpfung am Gipfeltag, anderes), ausprobieren, an allen Bergen nachmessen, den passenden Wert setzen und im Bericht nennen.
