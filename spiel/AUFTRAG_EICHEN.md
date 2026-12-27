@@ -178,3 +178,11 @@ Grundlage ist `spiel/BERICHT_EICHEN_D.md` samt der Prüfung des Betreuers ganz u
 
 Nicht Teil davon: die Welt ohne Spieler (329 Tote), sie kommt mit dem World Mode.
 
+
+## Vierte Runde, Punkt 8 (27.12.2026, vom Auftraggeber bestätigt): Ziele passend zur Skala
+
+**Regel.** Die Skala ist nicht linear. Wer über der Route steht, scheitert und stirbt nicht am Können, sondern an allem anderen (Steinschlag, Lawine, Eisschlag, Wettersturz, Zeit). Auch ein 10er dreht um, wenn ihm die Steine um die Ohren fliegen. Wer auf seinem Level klettert, schafft nicht alles. Wer darunter liegt, ist froh, heil herauszukommen. Es zählt, ob nur die schwerste Stelle zu schwer ist oder die halbe Route.
+
+a) **Eiger-Nordwand 1965, neue Ziele oben** (ersetzen 15, 40, 70): Können 4 fast 0 %, 5: 5 bis 15 %, 6: 30 bis 40 %, 7: 55 bis 65 %, 8: 80 bis 90 %, 9 und 10: rund 95 %.
+b) **Woran Starke scheitern und sterben.** Messung am 27.12.: Können 8 stirbt zu 53 %, Können 10 zu 100 % durch Absturz. Nachsehen, warum so Starke noch stürzen. Stürze ohne äußeren Anlass sollen bei ihnen die seltene Ausnahme sein. Umdrehen wegen Steinschlag und Wettersturz muss es auch für sie geben.
+c) **Crux gegen ganze Route.** An einer großen Wand mit Haken zwei Fälle mit demselben Team messen: nur eine Länge über dem Können, und die halbe Wand über dem Können. Beim ersten kommt man mit Haken oft durch, beim zweiten fast nie.
