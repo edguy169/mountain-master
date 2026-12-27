@@ -238,3 +238,12 @@ Wetter aus feinem Raster (spiel/WETTERWERTE_v4.md): je Berggebiet zwölf Monatsw
 ## Vorgemerkt am 27.12.2026: alle Routen am Ende
 
 Am Ende des Eichens laufen alle Routen (9.079 in 320 Massiven) oder mindestens viele Stichproben automatisch durch. Gemeldet wird: stärkere Teams seltener oben als schwächere (immer ein Fehler), niemand oben, auffällig viele Tote. Ursache im System suchen, nicht an der einzelnen Route drehen.
+
+## Siebte Runde (EICHEN-H), ohne die offenen Fragen aus BERICHT_EICHEN_G
+
+1. K2 üblicher Weg und El Capitan Salathé: stärkere Teams seltener oben. Ursache im System suchen und beheben.
+2. Matterhorn Nordwand gegen Eiger Nordwand (Können 6: 90 gegen 33 oben). Klären, ob Karte oder System. Karte nur ändern, wenn sie nachweislich falsch ist.
+3. Lange Wände (Cassin): Nächte weiter richtigstellen (1,5 gegen 2,6).
+4. Die schon länger roten Prüfungen und die nur im Gesamtlauf roten aufräumen.
+
+Noch nicht anfassen: Festseil am Everest, Umkehrzeit, Höhenkrankheit, Wetter (Fragen 1 bis 5 liegen beim Auftraggeber).
