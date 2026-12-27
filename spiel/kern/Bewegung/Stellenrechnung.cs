@@ -190,6 +190,13 @@ public sealed class Stellenrechnung
     /// <summary>Ohne den Schalter Frei greift jeder zu Haken, sobald es frei nur noch zu 50 % oder seltener klappt (P126).</summary>
     public bool HakenErlaubt(Punktstand frei, Gangart g = Gangart.Normal) => R.Klappt(frei.Summe, g) <= R.Haken.ErlaubtBis;
 
+    /// <summary>
+    /// Nehmen sie Trittleitern mit? Ja, wenn auf dem Weg hinauf eine Stelle mit Fels liegt, die auch der Beste frei nur zu 50 % oder weniger schafft (Konzept, Packliste).
+    /// Gerechnet wird wie später am Berg, mittags am Tag des Aufbruchs. EICHEN-F: Vorher zählte nur der Felswert, und am Eiger fehlten die Leitern für das Eis in der Rampe.
+    /// </summary>
+    public bool BrauchtHaken(IReadOnlyList<Geher> leute, Weg auf, DateOnly tag) =>
+        auf.Stellen.Any(st => st.Klettern && st.Glieder.Any(g => G.Fels[g.Feld] >= 3) && HakenErlaubt(leute.Select(w => Summe(w, st, tag, 12)).MaxBy(x => x.Summe)));
+
     // ---- Zeit -------------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Last geteilt durch das, was er an dieser Stelle tragen kann. Es zählt das Gelände, in dem er am wenigsten trägt.</summary>

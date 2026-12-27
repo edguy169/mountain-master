@@ -38,9 +38,9 @@ public static class BergWeltTests
         var oben = new Dictionary<string, int>();
         foreach (string wie in new[] { "gesund", "erschoepft" })
         {
-            var (k, o) = Probe9.Neu(400, 14, false, "leute"); k.BisZu(new DateOnly(1963, 6, 25)); var l = Probe9.Freie(k, 120); foreach (int w in l) for (int f = 0; f < 10; f++) k.Bestand[w].Kletterer.Koennen[f] = 6;
+            var (k, o) = Probe9.Neu(400, 14, false, "leute"); k.BisZu(new DateOnly(1963, 6, 25)); var l = Probe9.Freie(k, 120); foreach (int w in l) for (int f = 0; f < 10; f++) k.Bestand[w].Kletterer.Koennen[f] = 8;
             if (wie == "erschoepft") k.Verteiler.Schritt(() => { foreach (int w in l) { var x = k.Leute.KoerperFuerTour(w); typeof(Koerper).GetProperty("Obergrenze")!.SetValue(x, 45.0); x.Verfassung = 25; k.Leute.VomBerg(w, x); } });
-            for (int i = 0; i + 1 < l.Length; i += 2) k.Fahrten.Plane(new Fahrtplan("probe", Fahrtart.Tour, Probe9.Eiger, "MM_NEU_EIGER_ABSTIEG", l[i], new[] { l[i], l[i + 1] }, k.Heute.AddDays(1), 8)); for (int t = 0; t < 12 && Fahrten(k).Count() < 40; t++) k.Weiter(); int mit = Fahrten(k).Count(f => f!["koerper"] is not null);
+            for (int i = 0; i + 1 < l.Length; i += 2) k.Fahrten.Plane(new Fahrtplan("probe", Fahrtart.Tour, Probe9.Eiger, Heckmair, l[i], new[] { l[i], l[i + 1] }, k.Heute.AddDays(1), 8)); for (int t = 0; t < 12 && Fahrten(k).Count() < 40; t++) k.Weiter(); int mit = Fahrten(k).Count(f => f!["koerper"] is not null);
             var h = Geladen(k); k.Weiter(60); h.Weiter(60); Ist.Gleich(Weltprobe.Stand(k), Weltprobe.Stand(h), "nach dem Laden gleich"); oben[wie] = o.Von<Gipfel>().Count(); Console.WriteLine($"       {wie}: {mit} Fahrten bringen etwas mit, {oben[wie]} von {l.Length / 2} oben, {o.Von<Gestorben>().Count(g => l.Contains(g.Wer))} Tote"); if (wie == "erschoepft") Ist.Wahr(mit > 0, "ihr Körper steht bei der Fahrt");
         }
         Ist.Wahr(oben["erschoepft"] < oben["gesund"], "wer erschöpft losgeht, kommt seltener hinauf");

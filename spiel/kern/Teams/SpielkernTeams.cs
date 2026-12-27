@@ -104,19 +104,31 @@ public sealed partial class Spielkern
     /// <summary>Was sie mitnehmen, kommt aus der Packliste der Route (P140). Gemeinsame Sachen trägt der Reihe nach jeder eine, das Gewicht wird nach Kraft verteilt.</summary>
     private Berggruppe Gruppe(IReadOnlyList<int> leute, Weg auf, Weg ab, DateOnly tag, Zielgewicht ziel, bool frei, bool kenntWeg, DateTime? beginn = null)
     {
-        int n = leute.Count; var kl = leute.Select(i => Kartei[i]).ToArray(); var rechnung = Unterwegs.Rechnung; var liste = Lagerplaner.Packliste; var p = liste.Baue(Kern.Packliste.Felder(auf, rechnung, tag), Kern.Packliste.Felder(ab, rechnung, tag), kl.Select(k => ((double)k[Faehigkeit.Fels], (double)k[Faehigkeit.Eis])).ToArray(), tag.Year, n == 1 ? Stil.Allein : Stil.Alpinstil, frei);
+        int n = leute.Count; var kl = leute.Select(i => Kartei[i]).ToArray(); var rechnung = Unterwegs.Rechnung; var liste = Lagerplaner.Packliste;
+        Packergebnis Liste(bool leitern) => liste.Baue(Kern.Packliste.Felder(auf, rechnung, tag), Kern.Packliste.Felder(ab, rechnung, tag), kl.Select(k => ((double)k[Faehigkeit.Fels], (double)k[Faehigkeit.Eis])).ToArray(), tag.Year, n == 1 ? Stil.Allein : Stil.Alpinstil, frei, leitern: leitern);
+        Ausstattung Traegt(Packergebnis p, int i) { var a = new Ausstattung(); foreach (var z in p.Zeilen) if (z.Modell is not null && i < z.Menge) a[z.Teil] = new Geraet(z.Modell) { Gekauft = tag.Year }; return a; }
+        var p = Liste(false); BeginneTour(leute, auf.Stellen[0].FeldVon, tag);
+        if (!frei && LeiternNoetig(leute, p, auf, tag)) p = Liste(true);
         double hoch = auf.Stellen.Max(s => Gelaende!.Z[s.FeldBis]), essen = Lagerregeln.RationKg; int tageEssen = Math.Max(p.Naechte + 1, Essenstage(kl, auf, ab)); var kann = kl.Select(k => Unterwegs.Regeln.KannTragen(k[Faehigkeit.Kraft], hoch, Bewegungsregeln.Lastgelaende.Steil)).ToArray(); var last = liste.Verteile(p, tageEssen * n * essen, essen, kann, out _);
         // Hängen schon Seile am Weg, nehmen sie Steigklemmen mit, sonst nützen ihnen die Seile nichts
         var klemmen = !frei && auf.Stellen.Any(st => st.Klettern && Unterwegs.Fixseile.Liegt(st)) ? Welt!.Jahr.Neuestes(Teil.Steigklemmen) : null;
-        BeginneTour(leute, auf.Stellen[0].FeldVon, tag); var m = new Mitglied[n];
+        var m = new Mitglied[n];
         for (int i = 0; i < n; i++)
         {
-            var a = new Ausstattung(); foreach (var z in p.Zeilen) if (z.Modell is not null && i < z.Menge) a[z.Teil] = new Geraet(z.Modell) { Gekauft = tag.Year };
+            var a = Traegt(p, i);
             if (klemmen is not null && !a.Hat(Teil.Steigklemmen)) a[Teil.Steigklemmen] = new Geraet(klemmen) { Gekauft = tag.Year };
             m[i] = Mitglied(leute[i], a, last[i]); m[i].Ziel = ziel; m[i].Rationen = tageEssen; if (kenntWeg) m[i].Geher.KenntWeg = true;
         }
         var g = new Berggruppe { Auf = auf, Ab = ab, Beginn = beginn ?? tag.ToDateTime(TimeOnly.MinValue).AddHours(Aufbruch(m, auf)), Frei = frei, Nachziehen = p[Teil.Nachzug] is not null }; g.Leute.AddRange(m); return g;
     }
+    /// <summary>Die Liste rechnet nur mit den Werten der Karte. Schafft mit allem, was am Berg dazukommt, auch der Beste eine Stelle frei nur noch jedes zweite Mal, gehören Trittleitern dazu (EICHEN-F).</summary>
+    internal bool LeiternNoetig(IReadOnlyList<int> leute, Packergebnis p, Weg auf, DateOnly tag)
+    {
+        if (p[Teil.Trittleitern] is not null) return false;
+        Ausstattung Traegt(int i) { var a = new Ausstattung(); foreach (var z in p.Zeilen) if (z.Modell is not null && i < z.Menge) a[z.Teil] = new Geraet(z.Modell) { Gekauft = tag.Year }; return a; }
+        return Unterwegs.Rechnung.BrauchtHaken(leute.Select((k, i) => Mitglied(k, Traegt(i)).Geher).ToArray(), auf, tag);
+    }
+
     /// <summary>Für so viele Tage nehmen sie zu essen mit: hinauf und hinunter im Tempo des Langsamsten, geteilt durch einen Bergtag (EICHEN-B). Vorher galt der Weg hinauf eines Könners, und schwache Leute hatten am zweiten Tag nichts mehr zu essen und zu trinken.</summary>
     private int Essenstage(Kletterer[] leute, Weg auf, Weg ab) { double h = (auf.Stellen.Sum(s => s.Minuten) + ab.Stellen.Sum(s => s.Minuten)) / 60, langsam = leute.Max(k => 400 / (150 + 50 * Math.Max(1.0, k[Faehigkeit.Ausdauer]))); return (int)Math.Ceiling(h * langsam / Lagerplaner.Packliste.Bergtag - .1); }
     /// <summary>Wann sie losgehen, rechnet der, der am besten plant, wie bei jeder Gruppe (P177). Geht es sich an einem Tag nicht aus, gehen sie um sieben.</summary>

@@ -151,7 +151,7 @@ public sealed partial class Gemeinschaft
     /// <summary>Fest wird es erst, wenn man zusammen am Seil geht (P170). Kommen lose verbundene Gruppen an eine Kletterstelle, an der das für einen besser ist, überlegen beide Führer noch einmal.</summary>
     private void AnsSeil(Verbund v)
     {
-        var (a, b) = (v.A, v.B); if (v.Geklaert || v.TeamA.Art == Teamart.Hobby || v.TeamB.Art == Teamart.Hobby || a.Stelle != b.Stelle || a.Stelle == v.GeprueftAn || a.Stelle >= a.Weg.Stellen.Count || b.Stelle >= b.Weg.Stellen.Count || !a.Naechste.Klettern || a.Naechste.FeldVon != b.Naechste.FeldVon) return;
+        var (a, b) = (v.A, v.B); if (v.Geklaert || v.TeamA.Art == Teamart.Hobby || v.TeamB.Art == Teamart.Hobby || a.Stelle != b.Stelle || a.Stelle == v.GeprueftAn || a.Stelle >= a.Weg.Stellen.Count || b.Stelle >= b.Weg.Stellen.Count || !a.Lebende.Any() || !b.Lebende.Any() || !a.Naechste.Klettern || a.Naechste.FeldVon != b.Naechste.FeldVon) return;
         v.GeprueftAn = a.Stelle; var a1 = v.TeamA.Sprecher(a); var b1 = v.TeamB.Sprecher(b); if (Lohnt(v.TeamA, a, a1, v.TeamB, b, b1) is not { } s1 || Lohnt(v.TeamB, b, b1, v.TeamA, a, a1) is not { } s2 || !s1.Seil && !s2.Seil) return;
         var (ja, jb) = E.Zusammen(a1.Jetzt(a.Jetzt), b1.Jetzt(b.Jetzt), s1.A, s2.A); if (FragtIhn(a) ? !jb : !ja || !jb) return; v.Geklaert = true;
         if (FragtIhn(a)) { v.TeamA.Tour!.Melde(a, "berg.zusammen_frage", new[] { b1.Nummer }); _fragen.Add(new(Teamfragenart.Zusammen, a, v.TeamB, b, true)); } else Verbinde(v.TeamA, a, v.TeamB, b, true);

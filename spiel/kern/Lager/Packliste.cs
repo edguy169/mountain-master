@@ -55,15 +55,27 @@ public sealed class Packliste
 
     /// <summary>So viele Stunden ist man am Tag unterwegs.</summary>
     public double Bergtag => _tag;
+    /// <summary>
+    /// Trittleitern und Haken kommen mit, wenn der Beste das Feld frei nur zu 50 % oder weniger schafft (Konzept, Packliste). Das ist ein Punkt darunter oder mehr.
+    /// Bei Fels mit Eis zählt die schwächere Seite zwei Drittel, und alte Eisgeräte ziehen ab (EICHEN-F, vorher zählte nur der Fels). Reines Eis hat keine Risse für Haken.
+    /// </summary>
+    public bool BrauchtHaken(Packfeld f, IReadOnlyList<(double Fels, double Eis)> koennen, int jahr)
+    {
+        if (f.Fels <= 0) return false;
+        double abzug = f.Eis >= _eisgeraete && Neuestes(Teil.Eisgeraete, jahr) is { } g && g.Werte.TryGetProperty("abzug", out var a) ? a.GetProperty(Math.Min(f.Eis, 7).ToString(CultureInfo.InvariantCulture)).GetDouble() : 0;
+        return koennen.Max(k => { double sf = k.Fels - f.Fels; if (f.Eis <= 0) return sf; double se = k.Eis - f.Eis + abzug; return (2 * Math.Min(sf, se) + Math.Max(sf, se)) / 3; }) <= -1 + 1e-9;
+    }
+
     /// <summary>Was eine Einheit Material in diesem Jahr kostet.</summary>
     public double MaterialPreis(int jahr) => Jahreswerte.InStufen(_material.Jahre, _material.Werte, jahr);
 
     /// <param name="koennen">Fels und Eis je Person.</param>
     /// <param name="frei">Der Schalter Frei: Es wird nicht mit Haken geklettert.</param>
+    /// <param name="leitern">Am Weg nachgerechnet: Sie brauchen Trittleitern (<see cref="Stellenrechnung.BrauchtHaken"/>).</param>
     /// <param name="hakenStecken">Haken und Abseilstände stecken schon.</param>
     /// <param name="lagerAusMaterial">Expedition mit Lagern, dann schlafen alle dort.</param>
     /// <param name="hochtraeger">So viele Hochträger kommen mit. Jeder bekommt seine Ausrüstung, und auch sie gehen zu zweit am Seil.</param>
-    public Packergebnis Baue(IReadOnlyList<Packfeld> auf, IReadOnlyList<Packfeld> ab, IReadOnlyList<(double Fels, double Eis)> koennen, int jahr, Stil stil = Stil.Alpinstil, bool frei = false, bool hakenStecken = false, bool lagerAusMaterial = false, int hochtraeger = 0, int naechteMindestens = 0)
+    public Packergebnis Baue(IReadOnlyList<Packfeld> auf, IReadOnlyList<Packfeld> ab, IReadOnlyList<(double Fels, double Eis)> koennen, int jahr, Stil stil = Stil.Alpinstil, bool frei = false, bool hakenStecken = false, bool lagerAusMaterial = false, int hochtraeger = 0, int naechteMindestens = 0, bool leitern = false)
     {
         int n = koennen.Count;
         bool ohneSeil = stil == Stil.AlleinOhneSeil;
@@ -71,8 +83,7 @@ public sealed class Packliste
         var weg = auf.Concat(ab).ToArray();
         bool SichernFels(Packfeld f) => f.Fels > 0 && schwach - f.Fels < 3;
         bool SichernEis(Packfeld f) => f.Eis > 0 && schwachEis - f.Eis < 3;
-        // Frei nur zu 50 % oder weniger heißt mindestens einen Punkt zu schwer
-        bool MitHaken(Packfeld f) => !frei && !ohneSeil && f.Fels > 0 && bester - f.Fels <= -1;
+        bool MitHaken(Packfeld f) => !frei && !ohneSeil && BrauchtHaken(f, koennen, jahr);
         bool sichernFels = auf.Any(SichernFels), sichernEis = weg.Any(SichernEis);
         int haken = auf.Count(MitHaken);
 
@@ -109,7 +120,7 @@ public sealed class Packliste
         if (weg.Any(f => f.Eis > 0 || (f.Schnee && f.Steil >= _pickelGrad) || f.Spalten > 0)) Nimm(Teil.Pickel, n, "lager.grund_pickel");
         if (auf.Any(f => f.Eis >= _eisgeraete)) Nimm(Teil.Eisgeraete, n, "lager.grund_eisgeraete");
         if (sichernFels && !ohneSeil) Nimm(Teil.Felssicherung, vorsteiger, "lager.grund_felssicherung");
-        if (haken > 0) Nimm(Teil.Trittleitern, vorsteiger, "lager.grund_trittleitern");
+        if (haken > 0 || leitern && !frei && !ohneSeil) Nimm(Teil.Trittleitern, vorsteiger, "lager.grund_trittleitern");
         if (fix > 0 || haken > 0) Nimm(Teil.Steigklemmen, n, fix > 0 ? "lager.grund_steigklemmen_fixseil" : "lager.grund_steigklemmen");
         if (naechte > 0 && !lagerAusMaterial)
         {

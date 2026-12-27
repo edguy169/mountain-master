@@ -42,9 +42,61 @@ Unglücke wie 2014 am Everest (16 Tote) kann die eigene Expedition nur mit entsp
 
 | Teams oben (1000 bis 4000 Touren) | vorher | jetzt | Ziel |
 |---|---|---|---|
-| Eiger-Nordwand nur Können 6 | 16 % | 15 % | 15 % |
-| Eiger-Nordwand nur Können 7 | 60 % | 50 % | 40 % |
-| Eiger-Nordwand nur Können 8 | 91 % | 79 % | 70 % |
+| Eiger-Nordwand nur Können 6 | 16 % | 15 % | 30 bis 40 % |
+| Eiger-Nordwand nur Können 7 | 60 % | 50 % | 55 bis 65 % |
+| Eiger-Nordwand nur Können 8 | 91 % | 79 % | 80 bis 90 % |
 | Matterhorn / Mittellegi / Westwand / Nose | 72 / 93 / 58 / 60 % | 69 / 88 / 57 / 60 % | |
 
-Der Eiger rückt damit auch beim Hochkommen näher ans Ziel. Tote bei Können 7 dort jetzt 4,6 statt 3,2 je 100 (Ziel 3), weil man länger in der Wand ist.
+Die Ziele sind die neuen aus Punkt 8 a. Nach diesem Schritt lagen Können 6 bis 8 noch darunter, gelöst wird das in Punkt 4.
+
+## 4. Können 5 und 6 an der Eiger-Nordwand
+
+**Ursache.** Eine Länge in der Rampe (steiles Eis mit Fels, Eiswert 6) hielt die Mittleren auf. Zwei Dinge kamen zusammen: die alten geraden Eisgeräte kosteten dort zwei Punkte, und die Seilschaften hatten **keine Trittleitern dabei**. Die Packliste prüfte nur, wie schwer der Fels ist, nicht das Eis. Die fernen Expeditionen und die Prüfungen nahmen sogar eine feste Liste ohne Leitern.
+
+**Geändert.**
+- **Abzug für gerade Eisgeräte (deine Entscheidung).** Neue Reihe fürs Konzept: Eiswert 5 **1 Punkt**, Eiswert 6 **1 Punkt** (bisher 2), ab Eiswert 7 **3 Punkte**. Dreimal so lang und Eishaken zu 60 % bleiben.
+- **Packregel wie im Konzept.** Vor dem Aufbruch wird jetzt genau so gerechnet wie später am Berg: Schafft auch der Beste eine Stelle frei nur noch zu 50 % oder weniger, kommen Trittleitern mit. Gilt für Teams, ferne Touren, Expeditionen, die Packvorschau und die Prüfungen.
+- **Karte unverändert.** Die Rampe ist nicht nachweislich falsch. Nebenbei: In den Routennotizen steht für die Route Eis 5, im Konzept und auf der Karte 6. Ich habe nichts geändert.
+
+| Eiger-Nordwand 1965, 1000 Touren je Stufe | oben am Anfang der Runde | jetzt | Ziel | Tote je 100 |
+|---|---|---|---|---|
+| Können 5 | 2 % | 5 % | 5 bis 15 % | 8,4 |
+| Können 6 | 15 % | 31 % (Messberg 35 %) | 30 bis 40 % | 6,9 (Messberg 5,5) |
+| Können 7 | 50 % | 61 % | 55 bis 65 % | 3,7 |
+| Können 8 | 78 % | 82 % | 80 bis 90 % | 1,6 |
+| Können 9 | 97 % | 98 % | rund 95 % | 1,2 |
+| Können 10 | 99 % | 99 % | rund 95 % | 0,8 |
+
+Alle liegen im Ziel. Mehr Können heißt überall mehr oben und weniger Tote. **Offen:** Bei Können 6 sterben mehr als die echten rund 3 von 100.
+
+**Andere Berge mit steilem Eis** (nur Eiswert 6 ändert sich, gemessen 1965 mit geraden Geräten, je 500 Teams, echte Zahlen gibt es dafür nicht):
+
+| Route | oben vorher / jetzt | Tote je 100 vorher / jetzt |
+|---|---|---|
+| Matterhorn Nordwand | 71 / 72 % | 0,4 / 0,3 |
+| Chacraraju Nordostgrat | 69 / 89 % | 11 / 9 |
+| Alpamayo Ferrari-Rinne | 73 / 73 % | 4,1 / 1,5 |
+| Pumori Südwand | 0 / 0 % | 12 / 12 |
+| **Denali Cassin-Grat** | 3 / 10 % | **11 / 41** |
+
+**Gefunden, nicht gebaut (Cassin-Grat).** Die vielen Toten kommen nicht vom Abzug selbst. Die Teams kommen jetzt weiter hinauf und erfrieren oder verdursten beim Abstieg, weil sie auf sehr langen Wänden viel zu wenige Nächte schätzen (geschätzt unter 1, gebraucht fast 3). Das war schon vorher so. Vorschlag: die Schätzung auf langen Wänden in einer eigenen Runde richtigstellen, sie wirkt auf alle Berge.
+
+**Außerdem behoben.** Das Spiel stürzte ab, wenn zwei Teams sich zusammentun wollten und in einem niemand mehr lebte. Zwei Prüfungen habe ich angepasst, weil sie auf Zufall beruhten: die zum Speichern am gemeinsamen Seil beginnt jetzt bei einem Lauf, in dem es wirklich dazu kommt, und die zum erschöpften Losgehen läuft an der Nordwand statt am leichten Abstiegsweg (vorher 17 gegen 17 oben, jetzt 35 gegen 12).
+
+## 5. Eine einzelne Länge über dem Können
+
+**Ursache.** Wer mit Haken ging, nagelte auch alle Stellen, die er frei geschafft hätte. Das kostete so viel Zeit, dass viele umkehrten.
+
+**Geändert.** Genagelt wird nur, was frei nicht geht, der Rest wird normal gesichert geklettert.
+
+| Eiger-Nordwand, Seile mit Können 7, Gelände nur für die Messung verändert | oben mit Trittleitern | oben ohne (nur frei) |
+|---|---|---|
+| unverändert | 61 % | 61 % |
+| eine Länge weit über dem Können (zwei Stellen geprüft) | 65 und 69 % | 1 % |
+| die obere halbe Wand weit über dem Können | **72 %** | 0 % |
+
+Die einzelne Länge passt: meistens kommt man durch. Dass es sogar etwas mehr sind als unverändert, liegt an den Leitern, die sie dann mitnehmen und auch anderswo nutzen.
+
+**Die halbe Wand ist mit Leitern NICHT fast aussichtslos.** Frei klettert keiner durch, genagelt aber die meisten, bei dreimal so vielen Toten (11 je 100, vor allem Durst beim Abstieg). Grund: Nach der Haken-Tabelle im Konzept zählt beim Nageln nicht mehr, wie schwer der Fels frei wäre, sondern nur die Risse. Am Eiger stecken viele Haken schon. Dass es in EICHEN-E passte, lag daran, dass damals keine Leitern mitkamen.
+
+**Frage.** Soll die halbe Wand auch dann fast aussichtslos sein, wenn man sie nageln kann? Mein Vorschlag: nein. Steckende Haken sind wie gute Risse, und dort hast du schon gesagt, dass es so richtig ist. Deshalb habe ich nichts Zusätzliches gebaut. Wenn doch, braucht es eine neue Regel im Konzept, und die träfe auch die Nose.

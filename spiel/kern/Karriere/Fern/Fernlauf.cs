@@ -95,6 +95,13 @@ internal sealed class Fernlauf
 
     // ---- Expeditionen --------------------------------------------------------------------------------------------------------------------------------
 
+    /// <summary>Die feste Liste der Expedition hat keine Trittleitern. Sie kommen dazu, wenn auf dem Weg eine Stelle liegt, die auch der Beste frei nur noch jedes zweite Mal schafft (EICHEN-F).</summary>
+    private void Leitern(IReadOnlyList<Mitglied> l, Weg auf, DateOnly tag)
+    {
+        if (!_k.Unterwegs.Rechnung.BrauchtHaken(l.Select(m => m.Geher).ToArray(), auf, tag) || _k.Welt!.Jahr.Neuestes(Teil.Trittleitern) is not { } g) return;
+        foreach (var m in l) m.Geher.Ausstattung[Teil.Trittleitern] = new Geraet(g) { Gekauft = tag.Year };
+    }
+
     /// <summary>Lager und Dauer plant der Leiter am Anfang, danach läuft sie Tag für Tag von Lager zu Lager (P345). null, wenn es auf dieser Route keine Schlafplätze gibt, dann gehen sie als einfaches Team.</summary>
     public Fernausgang? Expedition(double gehtage)
     {
@@ -102,7 +109,7 @@ internal sealed class Fernlauf
         foreach (var k in _leute) { _k.Kartei.Leihe(k); _k.Koerperregeln.BeginneTour(_k.Koerper(k.Nummer), _w, _x.Ab, basis); var m = _k.Mitglied(k.Nummer, Ausstattung.Neueste(welt.Jahr, Teile), 6); m.Ziel = _x.Gewicht?[Array.IndexOf(_x.Leute, k.Nummer)] == Zielgewicht.Traum ? Zielgewicht.Traum : Zielgewicht.Gross; m.Geher.KenntWeg = _kennt(k.Nummer) || welt.Jahr.Kennt(route.Nr); l.Add(m); }
         List<Mitglied> ht;
         // Zu manchen Ländern, etwa Bhutan, steht noch nicht in den Daten, woher Hochträger kommen. Dann gehen sie ohne. ANNAHME
-        try { ht = _k.StelleHochtraeger(_x.Ziel, Spielkern.Hochtraegerwunsch((int)Math.Round(_leute.Count * _r.HochtraegerJe)), basis, _x.Ab); } catch (ArgumentException) { ht = new(); } var nr = ht.Select(h => h.Nummer).ToHashSet(); var alle = l.Concat(ht).ToArray(); bool flaschen = _r.MitFlaschen(gipfel, jahr, _leute);
+        try { ht = _k.StelleHochtraeger(_x.Ziel, Spielkern.Hochtraegerwunsch((int)Math.Round(_leute.Count * _r.HochtraegerJe)), basis, _x.Ab); } catch (ArgumentException) { ht = new(); } var nr = ht.Select(h => h.Nummer).ToHashSet(); Leitern(l, _k.Wege(route).Auf, _x.Ab); var alle = l.Concat(ht).ToArray(); bool flaschen = _r.MitFlaschen(gipfel, jahr, _leute);
         if (_k.PlaneExpedition(_x.Leiter, alle, nr, linie, _x.Ab, flaschen) is not { } plan)
         {
             // So hoch geht niemand als einfaches Team los, ohne Lager und ohne sich an die Höhe zu gewöhnen. Sie sehen sich den Berg an und reisen wieder ab (EICHEN-B)
