@@ -234,3 +234,7 @@ Gewollt vom Auftraggeber: Nicht nur auf Standardrouten eichen. Das System muss f
 ## Vorgemerkt für die Runde nach EICHEN-G, noch nicht freigegeben
 
 Wetter aus feinem Raster (spiel/WETTERWERTE_v4.md): je Berggebiet zwölf Monatswerte, ins Spiel kommt nur diese Tabelle. Dazu eine Höhenkorrektur (CHELSA ist hoch oben zu nass, siehe Khumbu). Vorher und nachher an allen Messbergen messen.
+
+## Vorgemerkt am 27.12.2026: alle Routen am Ende
+
+Am Ende des Eichens laufen alle Routen (9.079 in 320 Massiven) oder mindestens viele Stichproben automatisch durch. Gemeldet wird: stärkere Teams seltener oben als schwächere (immer ein Fehler), niemand oben, auffällig viele Tote. Ursache im System suchen, nicht an der einzelnen Route drehen.
