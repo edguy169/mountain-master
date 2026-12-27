@@ -247,3 +247,11 @@ Am Ende des Eichens laufen alle Routen (9.079 in 320 Massiven) oder mindestens v
 4. Die schon länger roten Prüfungen und die nur im Gesamtlauf roten aufräumen.
 
 Noch nicht anfassen: Festseil am Everest, Umkehrzeit, Höhenkrankheit, Wetter (Fragen 1 bis 5 liegen beim Auftraggeber).
+
+### Entschieden am 28.12.2026 (gehört zur siebten Runde)
+
+- Annapurna Gipfel: nicht auf das Wetter warten, nachsehen, warum echte Teams eher umdrehen.
+- Umkehrzeit: jeder bekommt eine, auch am Gipfeltag nach einem Biwak. Lange Tage vorsichtiger schätzen.
+- Höhenkrankheit: in dieser Runde mit aufnehmen.
+- Schnee Manaslu und Dhaulagiri: erst mit dem neuen Wetter.
+- Festseil am Everest: noch offen.
