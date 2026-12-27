@@ -15,3 +15,16 @@ Stand: in Arbeit.
 | Tote je 100 | 2,3 | 1,8 |
 
 **System.** Mit der richtigen Linie liegt der Berg im Ziel. Am System habe ich für den Nanga nichts geändert. Was noch scheitert, ist zu rund drei Vierteln Wetter und Zeit.
+
+## 2. Große Lawinenunglücke
+
+**Gebaut.** Bisher würfelte in der Expedition jeder für sich, darum traf eine Lawine nie mehrere. Jetzt kommt für alle, die am selben Tag auf derselben Etappe sind, oft derselbe Abgang (Lawine und Eisabbruch, auch am Gipfeltag). Wie oft es den Einzelnen trifft, ist gleich geblieben, die Toten verteilen sich nur anders: weniger Einzelfälle, ab und zu ein großes Unglück. Wie die Mannschaft darauf antwortet, regelt schon die Tabelle aus dem Konzept (jeder weitere Tote, zweites Unglück).
+
+**Annahme:** In 7 von 10 Fällen ist es derselbe Abgang. Wen es erwischt, mit dem erwischt es jeden Begleiter auf der Etappe in etwa der Hälfte der Fälle.
+
+| 600 Expeditionen mit je 8 Leuten | ein Getroffener | mehrere auf einmal | größtes |
+|---|---|---|---|
+| Annapurna | 32 Abgänge | 13 Abgänge | 6 |
+| Manaslu | 22 Abgänge | 7 Abgänge | 6 |
+
+Unglücke wie 2014 am Everest (16 Tote) kann die eigene Expedition nur mit entsprechend vielen Trägern erleben, denn damals waren viele Mannschaften gleichzeitig im Eisbruch. Die anderen Mannschaften am Berg trifft es hier noch nicht.
