@@ -219,6 +219,8 @@ Zu b, zwei bekannte Verdächtige, beide prüfen:
 
 f. **Wetter.** Liste anlegen, welche Gegenden beim Schnee nicht zur Wirklichkeit passen und welche echten Werte dafür gebraucht werden. Nur die Liste, nichts eintragen. Die echten Werte holt der Auftraggeber oder gibt das Nachschlagen frei.
 
+Nachtrag zu f. Für die Gegend Annapurna liegen echte Werte vor (spiel/WETTERWERTE_v2.md). Den Schnee dieser Gegend danach eintragen, die Verteilung auf die Monate als Annahme kennzeichnen. Prüfen, ob dieselben Rasterfelder auch Manaslu und Dhaulagiri treffen, und deren Werte vorher und nachher nennen. Nur diese Gegend ändern.
+
 ### Danach: mehrere Routen je Berg
 
 Gewollt vom Auftraggeber: Nicht nur auf Standardrouten eichen. Das System muss für alles stimmen, an Achttausendern wie an leichten Alpenbergen.
