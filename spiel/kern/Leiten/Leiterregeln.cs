@@ -173,6 +173,10 @@ public sealed class Leiterregeln
     }
     internal static Person Erster(IReadOnlyList<Person> g, Func<Person, double> wert) { Person b = g[0]; double x = wert(b); for (int i = 1; i < g.Count; i++) if (wert(g[i]) is var y && y > x) (b, x) = (g[i], y); return b; }
 
+    /// <summary>Bis dahin will man spätestens oben sein, und so früh geht man höchstens los.</summary>
+    public double Ankunft => _ankunft;
+    public double Frueheste => _frueheste;
+
     /// <summary>Uhrzeit zum Losgehen, unter 0 heißt am Abend davor. null heißt, es geht sich an einem Tag nicht aus.</summary>
     /// <param name="gefrorenStunden">Gehstunden bis hinter die letzte Stelle, die gefroren sein muss.</param>
     public double? Aufbruch(Person p, double stunden, double gefrorenStunden = 0, double? ankunft = null)
