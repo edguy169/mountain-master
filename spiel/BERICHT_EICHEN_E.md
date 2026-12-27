@@ -1,6 +1,6 @@
 # Bericht EICHEN-E (Berge eichen, vierte Runde)
 
-Stand: in Arbeit.
+Stand: fertig.
 
 ## 1. Steiles Eis in großer Höhe
 
@@ -112,3 +112,66 @@ Nur Stellen, an denen die Gegenprobe etwas ändert. An den Karten ist nichts ge�
 | Gasherbrum II | 14776 bis 13131, höchster Punkt 14540 (6.424 m), tiefster 14346 (5.830 m) | Buckel: die Route steigt auf 6.424 m und wieder 600 m hinunter | mit der Gegenprobe nicht prüfbar, weil es die Form der Route ist | offen |
 
 Nicht in der Liste, weil sie nichts Sicheres ändern: Kangchendzönga 23089 und 23090 und die flachen Stücke um 8.230 m, der Eisbruch am Gasherbrum II (Unterschied im Bereich des Zufalls).
+
+## 8. Ziele passend zur Skala
+
+### a) Eiger Nordwand 1965
+
+Zweierseile, alle mit demselben Können, 2.000 Touren je Stufe.
+
+| Können | Ziel oben | oben vorher | oben jetzt | Tote je 100 vorher | Tote je 100 jetzt |
+|---|---|---|---|---|---|
+| 4 | fast 0 % | 0 % | 0 % | 13,8 | 13,9 |
+| 5 | 5 bis 15 % | 3 % | 2 % | 8,1 | 8,4 |
+| 6 | 30 bis 40 % | 16 % | 15 % | 7,0 | 6,7 |
+| 7 | 55 bis 65 % | 60 % | 59 % | 3,9 | 3,2 |
+| 8 | 80 bis 90 % | 89 % | 91 % | 2,7 | 1,4 |
+| 9 | rund 95 % | 95 % | 98 % | 2,8 | 0,8 |
+| 10 | rund 95 % | 95 % | 99 % | 2,6 | 0,4 |
+
+Ab Können 7 passt es, oben eher knapp darüber. **Können 5 und 6 liegen klar unter dem Ziel** (Frage 4).
+
+### b) Warum die Starken starben
+
+Sie machten keine eigenen Fehler mehr. Sie stürzten fast nur, weil ein Griff ausbrach, meist schnell gehend im brüchigen Fels, und hielten sich dabei nicht öfter als jeder andere.
+
+Gebaut, beides ANNAHME und fürs Konzept:
+
+- **Griff bricht.** Wer mehr als 1 Punkt über der Stelle steht, hält sich je weiterem Punkt halb so oft nicht. In brüchigem Fels sinkt das höchstens auf ein Zwanzigstel. Vorsichtig, normal und schnell zählen wie bisher.
+- **Steinschlag und Lawine.** Ab Risikoeinschätzung 8 wird man je Punkt noch einmal deutlich seltener getroffen: mit 9 mal 0,6, mit 10 mal 0,36. Zusammen mit dem, was schon da war, wird ein 10er rund viermal seltener getroffen als ein 7er, ein 9er rund halb so oft. Gilt an allen Bergen.
+
+Ein 10er stirbt jetzt 0,4 von 100 Mal, davon rund 0,25 durch Sturz. Umdrehen wegen Steinschlag und Wetter gibt es für die Starken weiter.
+
+### c) Eine schwere Länge gegen eine halbe schwere Wand
+
+**Fehler gefunden und behoben.** Wäre die Länge mit Haken erst nach Einbruch der Dunkelheit fertig geworden, fiel „mit Haken“ als Wahl ganz weg. Die Teams drehten um, statt bis davor zu steigen, zu übernachten und sie am Morgen zu nehmen.
+
+Eiger Nordwand, Seile mit Können 7, Gelände nur für die Messung verändert (1.000 Touren):
+
+| Fall | oben |
+|---|---|
+| Keine Länge über dem Können | 79 % |
+| Eine Länge klar über dem Können | 21 % |
+| Die obere halbe Wand klar über dem Können | rund 7 % (nur 11 % gehen los) |
+
+Nose am El Capitan, Können 6: eine Länge 89 %, halbe Wand 78 %. Dort gibt es gute Risse, und mit Haken kommt man laut Konzept fast immer durch, es dauert nur. Der Vergleich ist dort außerdem schief, weil die Teams bei leichter Wand zu wenig Zeit einplanen (68 % ganz ohne schwere Länge, fast alle drehen wegen der Zeit um).
+
+Am Eiger stimmt also „halbe Wand fast nie“. „Eine Länge kommt man oft durch“ stimmt noch nicht: Die meisten drehen dort um, weil ihnen beim langsamen Haken die Steine zu gefährlich sind.
+
+### Nebenwirkungen auf andere Berge
+
+Fast alle unverändert. Weniger Tote bei Starken: Eiger mit Können 8 (3,1 → 1,6), Matterhorn Nordwand (0,47 → 0,25), K2 (1,9 → 1,6). Gasherbrum II (2,7 → 3,1) und Watzmann Ostwand (4,5 → 5,1) schwanken im Bereich des Zufalls.
+
+**Frage 4.** Können 5 und 6 brauchen an der Eiger Nordwand mehr als drei Tage, kommen ausgelaugt oben an und drehen wegen Sturzgefahr, Zeit oder Kraft um. Ich habe keine einzelne Stellschraube gefunden, die 6 auf 30 % hebt, ohne 7 über 65 % zu schieben (mehr Mut bei großen Zielen: 6 auf 33 %, aber 7 auf rund 75 %). Mein Vorschlag: vorerst so lassen und als Nächstes getrennt ansehen, warum die Mittleren so viel langsamer sind. Nichts dafür gebaut.
+
+**Frage 5.** Soll auch an Wänden mit guten Rissen eine halbe Wand über dem Können fast nie gehen? Mein Vorschlag: nein. Dort wird in Wirklichkeit viel mit Haken gestiegen. Nichts dafür gebaut.
+
+## Gesamtlauf und rote Prüfungen
+
+Ein Gesamtlauf am Ende. Die meisten roten Prüfungen darin waren allein nachgefahren grün, auch beim Stand vor EICHEN-E gehören zwei schon dazu (Kindheit, „Eine Gegend vom Blatt“ in den Nachträgen). Diese zwei sind nicht angefasst. Drei hingen an EICHEN-E und sind jetzt grün:
+
+- **Dauer im Mittel.** Wer die Gefahr falsch einschätzt, stürzt seit Punkt 5 öfter, die vorher angezeigte Dauer weiß davon nichts. Das ist so gewollt. Die Prüfung misst jetzt mit Leuten, die richtig urteilen (Risiko 7).
+- **Zusammen am Seil.** Die stärkere Seilschaft traut sich seit Punkt 8 an brüchigem Fels mehr und geht schneller (6,5 statt 7,4 Stunden, die schwächere unverändert 9). Schnellere warten nach der bestehenden Regel nicht auf Langsamere. Die Prüfung nimmt jetzt zwei gleich starke Seilschaften.
+- **Speichern und Laden.** Ein echter, alter Fehler, den der neue Verlauf sichtbar gemacht hat: Ein gemerkter Wert für die Nacht galt nach dem Laden als frisch, obwohl er zu einem früheren Weg gehörte. Behoben. Außerdem hat die Prüfung jetzt eine eigene kleine Szene, damit weiterhin mitten am gemeinsamen Seil gespeichert wird.
+
+**Frage 6.** Weil Starke an brüchigem Fels jetzt schneller sind, tun sie sich seltener mit Schwächeren zusammen. Mein Vorschlag: so lassen, es folgt aus der bestehenden Regel. Nichts dafür gebaut.

@@ -131,7 +131,9 @@ public static class FixTests
         var welt = BewegungHilfe.Welt(Ort.Eiger, 1966, 1); var rechne = new Stellenrechnung(Regeln, new Verhaeltnisse(welt, Regeln)); var u = new Unterwegs(new Gefahrenlage(rechne, Probetouren.OhneGefahren), rechne, JahrTests.Daten["entscheiden_am_berg"]);
         var g = u.Rechnung.G; var j = u.Welt.Jahr; var wurf = new Zufall("dauer"); int f = Feld(g, i => g.Fels[i] == 6 && g.Eis[i] == 0 && g.Haken[i] == 2 && g.Fest[i] == 1 && g.Grat[i] == 0); var st = An(g, f);
         var (tag, uhr) = Zeit(u.Rechnung.V, f, Heil, 1966, 9, 10, new[] { 11.0 });
-        foreach (var (wie, wer) in new[] { (new Vorgehen(), Zwei(4, j)), (new Vorgehen { Seil = Seilart.OhneSeil }, Zwei(4, j)), (new Vorgehen { Seil = Seilart.OhneSeil }, new[] { Mensch(5, j) }), (new Vorgehen { Seil = Seilart.Gleichzeitig }, Zwei(5, j)) })
+        // Risiko 7: gefragt wird ohne das Urteil, gewürfelt stürzt, wer die Gefahr falsch einschätzt, öfter (EICHEN-E). Gemessen wird deshalb mit richtigem Urteil
+        Geher M(int koennen) => Mensch(koennen, j, (Faehigkeit.Risiko, 7)); Geher[] Paar(int koennen) => new[] { M(koennen), M(koennen) };
+        foreach (var (wie, wer) in new[] { (new Vorgehen(), Paar(4)), (new Vorgehen { Seil = Seilart.OhneSeil }, Paar(4)), (new Vorgehen { Seil = Seilart.OhneSeil }, new[] { M(5) }), (new Vorgehen { Seil = Seilart.Gleichzeitig }, Paar(5)) })
         {
             foreach (var l in wer) l.Zuletzt = wie.Seil; var a = u.Frage(wer, st, wie, tag, uhr); double summe = 0; const int n = 20000;
             for (int i = 0; i < n; i++)

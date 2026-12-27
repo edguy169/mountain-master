@@ -19,9 +19,10 @@ public static class TeamsMiteinanderTests
     public static void Zusammen_am_Seil_und_beide_waren_oben()
     {
         using var k = TeamHilfe.Kern(); int fest = 0, lose = 0, oben = 0, getrennt = 0, zusammen = 0;
-        for (int i = 0; i < 10; i++)
+        // Seit EICHEN-E geht die stärkere Seilschaft an brüchigem Fels schneller und wartet dann nicht mehr auf die schwächere. Zusammen gehen nur noch gleich Schnelle
+        for (int i = 0; i < 60; i++)
         {
-            k.Wuerfel.Seed($"zusammen|{i}"); k.BaueWelt(1966, 9 + i); var tag = GuterTag(k, Juli.AddDays(i)); var x = k.BeginneMitAnderen(tag, false); var a = Leute(k, 2, 6, Neutral); var b = Leute(k, 2, 7, Neutral); var ta = k.LegeTeamAn(a, Mittellegi, tag, beginn: Um(tag, 3)); var tb = k.LegeTeamAn(b, Mittellegi, tag, beginn: Um(tag, 3.05)); MoegenSich(k, a, b, 85);
+            k.Wuerfel.Seed($"zusammen|{i}"); k.BaueWelt(1966, 9 + i); var tag = GuterTag(k, Juli.AddDays(i)); var x = k.BeginneMitAnderen(tag, false); var a = Leute(k, 2, 6, Neutral); var b = Leute(k, 2, 6, Neutral); var ta = k.LegeTeamAn(a, Mittellegi, tag, beginn: Um(tag, 3)); var tb = k.LegeTeamAn(b, Mittellegi, tag, beginn: Um(tag, 3.05)); MoegenSich(k, a, b, 85);
             bool f = false, l = false; int hoechstens = 0; x.NachSchritt = (_, _) => { foreach (var v in x.Zusammen.Where(v => !v.Hilft)) { f |= v.Fest; l |= !v.Fest; if (v.Fest) { hoechstens = Math.Max(hoechstens, v.A.Leute.Count); Ist.Wahr(v.B.Leute.Count == 0 && v.B.Stand == Gruppenstand.BeiAnderen, "wer mitgeht, steht nur an einer Stelle"); } } };
             Bis(k, Um(tag, 24 * 6)); if (f) { fest++; Ist.Gleich(4, hoechstens, "alle vier an einem Seil"); } if (l) lose++; if (f || l) zusammen++; if (x.Zusammen.Count == 0 && (f || l)) getrennt++;
             Ist.Folge(a.Order().ToArray(), ta.Leute.Select(m => m.Nummer).Order().ToArray(), "danach ist jeder wieder bei seinem Team"); Ist.Folge(b.Order().ToArray(), tb.Leute.Select(m => m.Nummer).Order().ToArray(), "danach ist jeder wieder bei seinem Team");
@@ -29,7 +30,7 @@ public static class TeamsMiteinanderTests
             foreach (var (t, meine) in new[] { (ta, a), (tb, b) }) foreach (int nr in meine) { bool da = new[] { ta, tb }.Any(u => u.Tour!.Verlauf.Gipfel.Any(z => z.Leute.Contains(nr))); if (f && da) { oben++; Ist.Wahr(t.Tour!.Verlauf.Gipfel.Any(z => z.Leute.Contains(nr)), "der Gipfel steht auch bei seinem Team"); } }
             k.BeendeMitAnderen();
         }
-        Console.WriteLine($"       zehnmal: fest zusammen {fest}, lose {lose}, wieder getrennt {getrennt}, Gipfel in beiden Verläufen {oben}"); Ist.Wahr(fest > 0 && oben > 0, "Schwächere gehen mit Stärkeren, die sie mögen"); Ist.Gleich(zusammen, getrennt, "unten sind alle wieder für sich");
+        Console.WriteLine($"       sechzigmal: fest zusammen {fest}, lose {lose}, wieder getrennt {getrennt}, Gipfel in beiden Verläufen {oben}"); Ist.Wahr(fest > 0 && oben > 0, "wer gleich schnell ist und sich mag, geht am selben Seil weiter"); Ist.Gleich(zusammen, getrennt, "unten sind alle wieder für sich");
     }
 
     [Pruefung]
@@ -105,7 +106,9 @@ public static class TeamsMiteinanderTests
         // Die laufende Nummer für neue Linien zählt auch weiter, wenn eine offene Frage nach dem Laden noch einmal gerechnet wird. Sie ändert nichts am Spiel
         static string Ohne(string stand) => System.Text.RegularExpressions.Regex.Replace(stand, "(\"linien\":\\{[^{}]*?\"nummer\":)\\d+", "${1}0");
         static string Bild(Spielkern k) => Ohne(JsonSerializer.Serialize(k.Speicherstand())); int kb = 0; var hatte = new HashSet<string>();
-        Spielkern Baue(int i) { var k = TeamHilfe.Kern(1990, 9 + i); k.Wuerfel.Seed($"speichern|{i}"); var tag = GuterTag(k, new DateOnly(1990, 7, 1)); if (i > 0) Spieler(k, Mittellegi, tag, 3, 7, i == 1 ? Spielweise.BeiGefahr : Spielweise.Ueberspringen, Neutral); k.BeginneMitAnderen(tag); for (int j = 0; j < 10; j++) { var l = Leute(k, 2, 5 + j % 4, Neutral); k.LegeTeamAn(l, j % 3 == 0 ? Nordwand : Mittellegi, tag, beginn: Um(tag, 3 + j * .05)); if (j > 0) MoegenSich(k, l, l.Select(n => n - 2), 85); if (i == 1) MoegenSich(k, l, k.Bergtour!.Gruppen[0].Leute.Select(m => m.Nummer), 85); } return k; }
+        // Zwei gleich Schnelle allein am Grat: seit EICHEN-E geht in der großen Runde kaum noch jemand am selben Seil
+        static Spielkern AmSelbenSeil(int i) { var k = TeamHilfe.Kern(); k.Wuerfel.Seed($"zusammen|{i}"); k.BaueWelt(1966, 9 + i); var tag = GuterTag(k, Juli.AddDays(i)); k.BeginneMitAnderen(tag, false); var p = Leute(k, 2, 6, Neutral); var q = Leute(k, 2, 6, Neutral); k.LegeTeamAn(p, Mittellegi, tag, beginn: Um(tag, 3)); k.LegeTeamAn(q, Mittellegi, tag, beginn: Um(tag, 3.05)); MoegenSich(k, p, q, 85); return k; }
+        Spielkern Baue(int i) { if (i >= 3) return AmSelbenSeil(i - 3); var k = TeamHilfe.Kern(1990, 9 + i); k.Wuerfel.Seed($"speichern|{i}"); var tag = GuterTag(k, new DateOnly(1990, 7, 1)); if (i > 0) Spieler(k, Mittellegi, tag, 3, 7, i == 1 ? Spielweise.BeiGefahr : Spielweise.Ueberspringen, Neutral); k.BeginneMitAnderen(tag); for (int j = 0; j < 10; j++) { var l = Leute(k, 2, 5 + j % 4, Neutral); k.LegeTeamAn(l, j % 3 == 0 ? Nordwand : Mittellegi, tag, beginn: Um(tag, 3 + j * .05)); if (j > 0) MoegenSich(k, l, l.Select(n => n - 2), 85); if (i == 1) MoegenSich(k, l, k.Bergtour!.Gruppen[0].Leute.Select(m => m.Nummer), 85); } return k; }
         void Weiter(Spielkern k, int schritte, DateTime ende) { while (schritte-- > 0) { if (k.Gemeinschaft!.Frage is not null) k.Gemeinschaft.Antworte(true); else if (k.Bergtour?.Frage is { } f) k.Bergtour.Antworte(f.Rat.Nr); else if (k.Bergtour?.Notfrage is { } n) k.Bergtour.AntworteNotfall(n.Rat); else if (!k.SchrittAmBerg(ende) && !(k.Gemeinschaft.Frage is not null || k.Bergtour?.Frage is not null || k.Bergtour?.Notfrage is not null)) return; } }
         for (int i = 0; i < 3 || i < 14 && !hatte.Contains("am Seil"); i++)
         {
