@@ -153,6 +153,8 @@ public readonly record struct Etappenblick(double Stunden, double StundenHinunte
     public double Ab(double tempo) => Schnell ? StundenHinunter : StundenHinunter * Dehnt(tempo, KlettertAb);
     /// <summary>Ein langer Zug mit leichtem Gepäck in schneller Gangart (Punkt 21). Die Zeiten gelten schon für genau diese Leute.</summary>
     public bool Schnell { get; init; }
+    /// <summary>Wie oft auf dieser Etappe ein angeschlagenes Fixseil unter einem reißt und das schwer ausgeht, je Durchgang, und wie viele davon sterben (P99, EICHEN-F).</summary>
+    public double Riss { get; init; } public double RissTot { get; init; }
     private static double Dehnt(double tempo, double klettert) => tempo * (1 - Math.Clamp(klettert, 0, 1)) + Math.Max(1, tempo) * Math.Clamp(klettert, 0, 1);
     /// <summary>Anteil der Zeit an Kletterstellen, hinauf und hinunter.</summary>
     public double Klettert { get; init; }

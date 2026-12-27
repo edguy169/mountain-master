@@ -143,3 +143,17 @@ In der eigenen Gruppe gehen alle Seilschaften wie bisher gemeinsam, im Tempo der
 **Dhaulagiri** hat weiter zu viele oben. Schon Können 7 kommt dort fast immer hinauf (92 von 100 Teams, Können 6 nur 7). Das war vor EICHEN-E auch so hoch.
 
 **Frage.** Sollen die Toten am Manaslu höher? Mein Vorschlag: nein, solange niemand eine falsche Regel findet. Höher ginge nur über mehr Lawinen, und das träfe alle Berge.
+
+## 8. Everest
+
+**Gefunden: Eine Konzeptregel fehlte auf Expeditionen.** Angeschlagene feste Seile können unter Last reißen (P99). Am Berg war das eingebaut, auf der Expedition nicht. Jetzt gilt dort dieselbe Regel: 1 zu 5.000 je angeschlagenem Stück, meist fängt der nächste Anker (`Expeditionskarte.Etappe`). Keine neue Zahl. Annahme: Ganz kaputte Seile merkt man beim ersten Zug und ersetzt sie.
+
+| je 300 Expeditionen | vorher | jetzt | Ziel |
+|---|---|---|---|
+| Everest, Tote je 100 Mitglieder | 0,5 (Beginn der Runde) | **0,95** | 1,5 bis 3 |
+| davon im Eis | | 43 % | höchstens 50 % |
+| Manaslu, Tote je 100 | 0,7 | 1,3 (gemessen mit 120: 1,7) | 2,9 |
+
+**Das Ziel am Everest ist nicht erreicht.** Die Ursachen passen nur beim Eis. Abstürze sind mit 11 % selten, weil fast überall feste Seile hängen. Am Gipfeltag sterben wenige, weil nur jeder Fünfte hinaufkommt. Das meiste, was noch da ist, hängt an Zahlen aus dem Konzept. Ich habe keine davon verändert.
+
+**Frage.** Darf ich eine Zahl ändern, um die fehlenden Toten zu bekommen? Mein Vorschlag: nein, erst nachsehen, wie viele am echten Everest beim Sturz vom festen Seil, an der Höhe und in Lawinen starben, und dann gezielt die Regel ergänzen, die dafür fehlt. Bis dahin bleibt es bei rund 1 je 100.

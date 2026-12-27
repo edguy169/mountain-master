@@ -148,6 +148,8 @@ public sealed partial class Expedition
             // Spalte (4) und Blitz (5) hängen nicht daran, die Spalte hat ihr eigenes Erkennen
             for (int i = 0; i < 6; i++) { double c = Math.Min(.9, w.Droht[i] * mal * (i < 4 ? augen : 1) * (i == 0 ? w.Sturz(fehlt) : 1)); teile[i] += c; hier += c; } summe += hier; tot += hier * w.Tot;
         }
+        // Am festen Seil hängt jeder mit seinem Gewicht: Ist ein Stück angeschlagen, kann es reißen (P99, fehlte auf der Expedition, EICHEN-F)
+        if (b.Riss > 0) { double c = b.Riss * mal * (weg == Richtung.HinUndHer ? 2 : 1); teile[0] += c; summe += c; tot += c * b.RissTot; }
         double heil = 1; foreach (double c in teile) heil *= 1 - Math.Min(1, c);
         return (1 - heil, summe <= 0 ? .5 : tot / summe, teile);
     }
