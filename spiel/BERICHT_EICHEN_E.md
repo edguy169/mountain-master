@@ -51,3 +51,13 @@ Der Kartenfehler allein bringt den Berg also gerade an den unteren Rand. Der Res
 | Dhaulagiri | 41 / 3,9 | 32 / 1,7 |
 
 **Frage 1.** Wohin gehört die Reserve? Gebaut ist mein Vorschlag: nur auf den Abstieg, so wie bei der Umkehrzeit. Auf den ganzen Rest gerechnet kämen am Broad Peak nur 10 und am Gasherbrum II nur 5 von 100 nach oben.
+
+## 4. Everest zu wenige Tote, Annapurna zu viele oben
+
+**Abbrechen nach Toten geprüft, das ist nicht die Ursache.** Am Annapurna 39 Unglücke in 200 Expeditionen, im Schnitt 1,4 Tote. Der Leiter hörte 2 Mal auf. Das folgt der Tabelle im Konzept (1963 ein Toter, weiter in 99 %, 1970 sechs Tote, weiter in 88 %). Wer öfter abbrechen lassen will, muss diese Tabelle ändern.
+
+**Everest.** Von 100 Mitgliedern sterben rund 0,5 statt 1,5 bis 3. Im Spiel trifft es sie vor allem im Eisbruch (rund 0,04 % je Durchgang) und beim Abstieg durch Kälte. Ich habe nichts gebaut: Ein höherer Wert wäre eine erfundene Zahl. Seit Punkt 3 sind es noch etwas weniger, weil Erschöpfte umdrehen.
+
+**Frage 2.** Sollen Eislawinen und Lawinen mehrere auf einmal treffen wie 2014 im Konzept (16 Tote)? Mein Vorschlag: erst mit dem Lebenswerk der Welt entscheiden, denn im Schnitt ändert das die Zahl der Toten nicht, es macht nur aus vielen einzelnen wenige große Unglücke. Nicht gebaut.
+
+**Annapurna** bleibt über dem Ziel (rund 43 von 100 oben). Die Toten liegen im Ziel. Offen ist weiter Frage 1 aus dem letzten Bericht (Schneedaten).
