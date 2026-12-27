@@ -213,6 +213,12 @@ c. **Everest.** Tote unter dem Ziel. Nachsehen, wie dort wirklich gestorben wurd
 d. **Manaslu und Dhaulagiri.** Manaslu 1,9 statt 2,9 Tote, Dhaulagiri zu viele oben. Nur ändern, wenn eine Regel fehlt oder falsch ist.
 e. Gletscherspalte und halbe Wand mit Haken bleiben vorerst wie gebaut. Beides ist noch eine offene Frage an den Auftraggeber.
 
+Zu b, zwei bekannte Verdächtige, beide prüfen:
+1. Zu wenig Schnee im Wetter (Berichte EICHEN_C und EICHEN_D). Keine Zahlen erfinden.
+2. Erkennt ein Team den gefährlichen Hang, und wartet es dann oder dreht um? Die Abbruchtabelle im Konzept bleibt unverändert.
+
+f. **Wetter.** Liste anlegen, welche Gegenden beim Schnee nicht zur Wirklichkeit passen und welche echten Werte dafür gebraucht werden. Nur die Liste, nichts eintragen. Die echten Werte holt der Auftraggeber oder gibt das Nachschlagen frei.
+
 ### Danach: mehrere Routen je Berg
 
 Gewollt vom Auftraggeber: Nicht nur auf Standardrouten eichen. Das System muss für alles stimmen, an Achttausendern wie an leichten Alpenbergen.
