@@ -52,6 +52,11 @@ public sealed partial class Expedition
     {
         if (b.Hin is null || b.Schwerste < 3 || b.Steil < .2 || _gipfelweg >= GipfelseilTage(b) || !Gipfelwetter) return false; double tempo = t.Max(Tempo), teil = Math.Min(1, 6 / (b.Auf(tempo) * 1.17 + b.Ab(tempo))), uhr = Math.Max(6, los);
         if (t.Any(x => x.M.Koerper.Energie - teil * (Kraft(x, Letztes, Letztes + 1, b.Auf(tempo) * 1.17, .5, b, x.M.Koerper.Flasche) + Kraft(x, Letztes + 1, Letztes, b.Ab(tempo), 0, b, x.M.Koerper.Flasche)) < Basislager.BleibtUebrig)) return false;
+        // Schaffen es alle auch so, gehen sie gleich (EICHEN-E). Und was sie nicht fertig bekommen, fangen sie nicht an: Halbe Seile helfen niemandem, und die Tage dafür fehlen ihnen beim Gipfel.
+        // Am Lhotse fingen sie vorher fast immer an und wurden nur 3 von 171 Mal fertig
+        if (t.All(x => x.M.Koerper.Energie >= 1.2 * (Kraft(x, Letztes, Letztes + 1, b.Auf(tempo), .3, b, x.M.Koerper.Flasche) + Kraft(x, Letztes + 1, Letztes, b.Ab(tempo), .1, b, x.M.Koerper.Flasche)))) return false;
+        double tage = Math.Ceiling((GipfelseilTage(b) - _gipfelweg) / (t.Count >= P.Aufbau.Vorne ? 1 : .6) - .05);
+        if (t.Any(x => x.M.Koerper.Energie - tage * teil * (Kraft(x, Letztes, Letztes + 1, b.Auf(tempo) * 1.17, .5, b, x.M.Koerper.Flasche) + Kraft(x, Letztes + 1, Letztes, b.Ab(tempo), 0, b, x.M.Koerper.Flasche)) < Basislager.BleibtUebrig)) return false;
         foreach (var x in t.ToArray()) { Geht(x, Letztes, Letztes + 1, b.Auf(tempo) * 1.17 * teil, uhr, .5, b); if (x.M.Lebt) Geht(x, Letztes + 1, Letztes, b.Ab(tempo) * teil, uhr + 4, 0, b); Trifft(x, b, uhr + 3, t, teil); }
         _gipfelweg += t.Count >= P.Aufbau.Vorne ? 1 : .6; if (_gipfelweg >= GipfelseilTage(b)) { Berg.SeileZumGipfel(true); Melde("berg.auftrag_erledigt", 15, Letztes, new[] { t[0].Nummer }); } return true;
     }
