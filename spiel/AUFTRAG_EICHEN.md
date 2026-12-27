@@ -229,3 +229,8 @@ Gewollt vom Auftraggeber: Nicht nur auf Standardrouten eichen. Das System muss f
 2. Je Route Teams unter, auf und über ihrem Niveau. Ziele nach der Könnensskala, nicht nach Gefühl. Wo es echte Zahlen gibt, gelten sie.
 3. Ein Teil der Routen dient zum Einstellen, der Rest nur zur Gegenprobe. Es wird nie an einer einzelnen Route gedreht, nur am System.
 4. Ergebnis als Liste: welche Route aus der Reihe fällt und ob es am System oder an der Karte liegt. Karten werden nur geändert, wenn sie nachweislich falsch sind.
+
+
+## Vorgemerkt für die Runde nach EICHEN-G, noch nicht freigegeben
+
+Wetter aus feinem Raster (spiel/WETTERWERTE_v3.md): je Berggebiet zwölf Monatswerte, ins Spiel kommt nur diese Tabelle. Khumbu gesondert behandeln (CHELSA dort viel zu nass). Vorher und nachher an allen Messbergen messen.
