@@ -203,3 +203,12 @@ c) **Crux gegen ganze Route.** An einer großen Wand mit Haken zwei Fälle mit d
 8. **Everest.** Zu wenige Tote (rund 0,5 statt 1,5 bis 3 je 100 Mitglieder).
 
 Erledigt, nichts ändern: Das Kraftpolster gilt nur für den Abstieg, erschöpft ankommen ist in Ordnung. An Wänden mit guten Rissen ist Klettern mit Haken nicht zu schwer, das ist richtig so.
+
+## Sechste Runde (EICHEN-G), vorgemerkt am 27.12.2026, noch nicht freigegeben
+
+Gewollt vom Auftraggeber: Nicht nur auf Standardrouten eichen. Das System muss für alles stimmen, an Achttausendern wie an leichten Alpenbergen.
+
+1. Jeder geeichte Berg wird auf mehreren Routen gemessen, wo die Karte sie hat: die übliche, eine mittlere und eine schwere (zum Beispiel K2 Abruzzi und Polenlinie).
+2. Je Route Teams unter, auf und über ihrem Niveau. Ziele nach der Könnensskala, nicht nach Gefühl. Wo es echte Zahlen gibt, gelten sie.
+3. Ein Teil der Routen dient zum Einstellen, der Rest nur zur Gegenprobe. Es wird nie an einer einzelnen Route gedreht, nur am System.
+4. Ergebnis als Liste: welche Route aus der Reihe fällt und ob es am System oder an der Karte liegt. Karten werden nur geändert, wenn sie nachweislich falsch sind.
