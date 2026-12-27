@@ -158,16 +158,19 @@ public sealed partial class Expedition
     /// ANNAHME: In 7 von 10 Fällen ist es für einen derselbe Abgang wie für die anderen, sonst sein eigener, denn ein Abbruch trifft nur eine Bahn und nicht alle sind zur selben Stunde darunter. Wen es erwischt, mit dem erwischt es jeden Begleiter in etwa der Hälfte der Fälle.
     /// </summary>
     private const double GemeinsamerAbgang = .7;
-    private readonly Dictionary<(int Tag, int Etappe), double> _abgaenge = new();
+    private readonly Dictionary<(int Tag, int Etappe, int Mal), double> _abgaenge = new();
+    /// <summary>Zum wievielten Mal er heute über diese Etappe geht. Wer beim ersten Mal durchkam, ist beim zweiten nicht sicher, also hat jeder Gang seinen eigenen Abgang (EICHEN-G).</summary>
+    private readonly Dictionary<(int Tag, int Etappe, int Wer), int> _gaenge = new();
     /// <summary>Was ihn erwischt, null, wenn er durchkommt.</summary>
-    private Unfallursache? Erwischt(double chance, double[] teile, int etappe)
+    private Unfallursache? Erwischt(int wer, double chance, double[] teile, int etappe)
     {
         double eis = Math.Min(1, teile[(int)Unfallursache.Eisschlag]), lawine = Math.Min(1, teile[(int)Unfallursache.Lawine]), masse = Math.Min(chance, 1 - (1 - eis) * (1 - lawine));
+        int mal = _gaenge.GetValueOrDefault((TagNr, etappe, wer)); _gaenge[(TagNr, etappe, wer)] = mal + 1;
         if (masse > 0)
         {
             double u;
             if (_w.Random() >= GemeinsamerAbgang) u = _w.Random();
-            else if (!_abgaenge.TryGetValue((TagNr, etappe), out u)) _abgaenge[(TagNr, etappe)] = u = _w.Random();
+            else if (!_abgaenge.TryGetValue((TagNr, etappe, mal), out u)) _abgaenge[(TagNr, etappe, mal)] = u = _w.Random();
             if (u < masse) return _w.Random() * (eis + lawine) < eis ? Unfallursache.Eisschlag : Unfallursache.Lawine;
         }
         if (masse >= 1 || _w.Random() >= (chance - masse) / (1 - masse)) return null;
@@ -180,7 +183,7 @@ public sealed partial class Expedition
     {
         // Unterwegs erfroren oder an einer Krankheit gestorben
         if (!x.M.Lebt) { Stirbt(x, Todesgrund.Krankheit, uhr, dabei); return true; }
-        if (Droht(x, b, uhr, mal, weg, Berg.Augen(dabei.Where(o => o.M.Lebt).Select(o => o.M.Koerper.Koennen(Faehigkeit.Risiko)).Append(x.M.Koerper.Koennen(Faehigkeit.Risiko)).Max())) is not { } gefahr || Erwischt(gefahr.Chance, gefahr.Teile, etappe) is not { } woran) return false; bool tot = _w.Random() < gefahr.Tot; K.Verunglueckt(x.M.Koerper, new Unfall(woran, tot ? Unfallfolge.Tot : Unfallfolge.Schwer, woran == Unfallursache.Sturz ? 20 : 0, false), _w, Meldungen, true);
+        if (Droht(x, b, uhr, mal, weg, Berg.Augen(dabei.Where(o => o.M.Lebt).Select(o => o.M.Koerper.Koennen(Faehigkeit.Risiko)).Append(x.M.Koerper.Koennen(Faehigkeit.Risiko)).Max())) is not { } gefahr || Erwischt(x.Nummer, gefahr.Chance, gefahr.Teile, etappe) is not { } woran) return false; bool tot = _w.Random() < gefahr.Tot; K.Verunglueckt(x.M.Koerper, new Unfall(woran, tot ? Unfallfolge.Tot : Unfallfolge.Schwer, woran == Unfallursache.Sturz ? 20 : 0, false), _w, Meldungen, true);
         if (!x.M.Lebt) { Stirbt(x, woran == Unfallursache.Sturz ? Todesgrund.Fehler : Todesgrund.Route, uhr, dabei); return true; }
         var art = x.M.Koerper.Leiden.Where(l => Koerperregeln.IstVerletzung(l.Art)).MaxBy(l => l.Stufe); Melde("berg.verletzt_schwer", uhr, x.Wo, new[] { x.Nummer }, new object[] { Koerpertexte.Schluessel(art?.Art ?? Zustandsart.Prellung) });
         foreach (var o in dabei) if (o != x && o.M.Lebt) G.Erlebt(o.M.Koerper, o.M.Gemuet, o.M.Wesen, Erlebnis.AndererSchwerVerletzt, Uhr(uhr), _w, naehe: o.M.Naehe(x.Nummer), sicher: true); SchwererTag(Tourlage.VerletztOderTot, dabei);
