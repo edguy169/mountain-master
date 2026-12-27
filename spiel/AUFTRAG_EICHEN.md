@@ -233,4 +233,4 @@ Gewollt vom Auftraggeber: Nicht nur auf Standardrouten eichen. Das System muss f
 
 ## Vorgemerkt für die Runde nach EICHEN-G, noch nicht freigegeben
 
-Wetter aus feinem Raster (spiel/WETTERWERTE_v3.md): je Berggebiet zwölf Monatswerte, ins Spiel kommt nur diese Tabelle. Khumbu gesondert behandeln (CHELSA dort viel zu nass). Vorher und nachher an allen Messbergen messen.
+Wetter aus feinem Raster (spiel/WETTERWERTE_v4.md): je Berggebiet zwölf Monatswerte, ins Spiel kommt nur diese Tabelle. Dazu eine Höhenkorrektur (CHELSA ist hoch oben zu nass, siehe Khumbu). Vorher und nachher an allen Messbergen messen.

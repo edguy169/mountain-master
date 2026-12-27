@@ -28,4 +28,16 @@ Quelle https://os.zhdk.cloud.switch.ch/chelsav2/GLOBAL/climatologies/1981-2010/p
 | Abramov (Pamir, 1968 bis 1998) | 750 | 873 |
 | Pyramid (Everest) | 446 | 2.026 |
 
-Urteil: an Annapurna und Pamir brauchbar, am Everest viel zu nass (Messung dort nach eigener Angabe höchstens rund 20 % zu niedrig).
+## Nachprüfung Khumbu-Tal (ersetzt das erste Urteil)
+| Station | Höhe | gemessen mm im Jahr | CHELSA |
+|---|---|---|---|
+| Chaurikharka | 2.619 m | rund 2.000 (abgeleitet: Namche ist etwa halb so viel) | 1.612 |
+| Namche | 3.450 bis 3.570 m | 992 | 1.294 |
+| Pheriche | 4.260 m | 463 | 1.733 |
+| Pyramid | 5.035 m | 446 bis 587 | 2.026 |
+
+Quellen https://www.cell.com/one-earth/fulltext/S2590-3322(20)30541-8 und https://essd.copernicus.org/articles/17/4293/2025/
+
+Urteil: CHELSA trifft die unteren Lagen ordentlich. In Wirklichkeit nimmt der Niederschlag oberhalb von rund 2.500 m wieder stark ab, CHELSA zeigt das am Khumbu nicht und ist hoch oben 3,5 bis 4,5 mal zu nass. Auch die Gipfelwerte anderer hoher Berge sind deshalb eher Obergrenzen. Die gute Übereinstimmung an der Annapurna stützt sich auf wenige Stationen und ein Jahr.
+
+Vorschlag: CHELSA für die Unterschiede zwischen Gegenden und Monaten, dazu eine Höhenkorrektur, geeicht an Khumbu und den Messbergen.
