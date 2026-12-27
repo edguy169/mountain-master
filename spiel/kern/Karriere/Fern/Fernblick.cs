@@ -269,10 +269,11 @@ public sealed partial class Fernblick
                 if (e.Geht && e.Stunden * beste.AmEnde < beste.Stunden * e.AmEnde) (wahl, beste) = (wahl with { Ziehen = true }, e);
             }
         }
-        if (abwaerts && (st.ZumAbseilen || wahl is null) && !(wahl is not null && sturz < spuertAb && lauf is not { Versuche: > 0 }) && sg is not null && k.All(x => x.KannAbseilen))
+        bool gescheitert = lauf is { Versuche: > 0 };
+        if (abwaerts && (st.ZumAbseilen || wahl is null || gescheitert) && !(wahl is not null && sturz < spuertAb && !gescheitert) && sg is not null && k.All(x => x.KannAbseilen))
         {
             var (t, fehler) = Abseilen(k, m, l, dunkel, sg); double f = 0; foreach (double x in fehler) f = Math.Max(f, x);
-            if (wahl is null || f < spuertAb || f < sturz) { wahl = Wie(Seilart.Gesichert, true, Gangart.Normal, false); return Fertig(seil, k, m, l, wahl, true, tag, uhr, t, 0, 0, null, 0, lastEcht, fehler, default); }
+            if (wahl is null || gescheitert || f < spuertAb || f < sturz) { wahl = Wie(Seilart.Gesichert, true, Gangart.Normal, false); return Fertig(seil, k, m, l, wahl, true, tag, uhr, t, 0, 0, null, 0, lastEcht, fehler, default); }
         }
         if (wahl is null) return null;
         // Die anderen gehen am Seil von oben und haben einen Punkt mehr, mit Steigklemmen müssen sie gar nicht klettern

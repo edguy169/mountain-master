@@ -215,11 +215,12 @@ public sealed class Vorausschau
                 // Den Zweiten zu ziehen kostet 20 Minuten (P45). ANNAHME: Sie tun es, wenn sie dadurch im Mittel schneller oben sind
                 if (wie is { Seil: Seilart.Gesichert } && !abwaerts && n > 1 && b!.AmEnde < 1 - 1e-9 && U.FrageNurKlettern(leute, st, wie with { Ziehen = true }, tag, uhr, lauf) is { Hindernis: Hindernis.Keins } g && g.Stunden * b.AmEnde < b.Stunden * g.AmEnde) (wie, b) = (wie with { Ziehen = true }, g);
             }
-            if (abwaerts && (st.ZumAbseilen || wie is null) && !(wie is not null && sturz < spuertAb && lauf is not { Versuche: > 0 }) && Ausstattung.Beste(leute, Teil.Seil) is not null && leute.All(l => l.Koerper.KannAbseilen))
+            bool gescheitert = lauf is { Versuche: > 0 };
+            if (abwaerts && (st.ZumAbseilen || wie is null || gescheitert) && !(wie is not null && sturz < spuertAb && !gescheitert) && Ausstattung.Beste(leute, Teil.Seil) is not null && leute.All(l => l.Koerper.KannAbseilen))
             {
                 // Abseilen, wo man nicht leicht hinunterklettert oder es schon einmal nicht ging
                 var (t, _, fehler, _) = U.FrageAbseilen(leute, st, tag, uhr); double f = fehler.Max();
-                if (wie is null || f < spuertAb || f < sturz)
+                if (wie is null || gescheitert || f < spuertAb || f < sturz)
                 {
                     wie = new Vorgehen { Abwaerts = true }; seilen = true; var d = U.Droht(leute, st, wie, tag, uhr, t, karten);
                     b = new Aussicht(Hindernis.Keins, t, 1, 1, 0, d.Select((x, i) => x with { Sturz = 1 - (1 - x.Sturz) * (1 - fehler[i]), Tot = 1 - (1 - x.Tot) * (1 - fehler[i]) }).ToArray());

@@ -28,7 +28,7 @@ public sealed partial class Bergtour
         {
             var bringt = NachtAn(g, leute, weg, s); for (; zahl > 0; zahl--)
             {
-                var hell = V.Hell(t.Hour >= 12 ? t.AddDays(1) : t).Von; if (hell <= t) hell = V.Hell(t.AddDays(1)).Von; double h = Math.Max(1, (hell - t).TotalHours); for (int i = 0; i < n; i++) e[i] = Math.Min(leute[i].Koerper.Obergrenze, e[i] + bringt[i] * Math.Min(1, h / 8)); (t, wach) = (hell, hell); naechte++;
+                var hell = Wachtag(t.Hour >= 12 ? t.AddDays(1) : t).Von; if (hell <= t) hell = Wachtag(t.AddDays(1)).Von; double h = Math.Max(1, (hell - t).TotalHours); for (int i = 0; i < n; i++) e[i] = Math.Min(leute[i].Koerper.Obergrenze, e[i] + bringt[i] * Math.Min(1, h / 8)); (t, wach) = (hell, hell); naechte++;
             }
         }
         for (int s = ab; s < ende; s++)
@@ -47,8 +47,11 @@ public sealed partial class Bergtour
             for (int i = 0; i < n; i++) e[i] = Math.Max(0, e[i] - Kostet(i, s)); klettern += h; t = t.AddHours(h);
         }
         return new(Math.Max(0, (t - los).TotalHours - klettern), naechte);
-        double Kostet(int i, int s) => plan.Energie(leute[i].Nummer, s, s + 1) * mal[i]; bool Dunkel(DateTime z) { var (von, bis) = V.Hell(z); return z < von || z >= bis; }
+        double Kostet(int i, int s) => plan.Energie(leute[i].Nummer, s, s + 1) * mal[i]; bool Dunkel(DateTime z) { var (von, bis) = Wachtag(z); return z < von || z >= bis; }
     }
+
+    /// <summary>Wann sie beim Schätzen wach sind. Wo es nachts nicht dunkel wird, etwa in Alaska im Juni, rechnen sie trotzdem mit einer Nacht (EICHEN-G). ANNAHME: wach von 5 bis 22 Uhr.</summary>
+    private (DateTime Von, DateTime Bis) Wachtag(DateTime tag) { var (von, bis) = V.Hell(tag); return (bis - von).TotalHours >= 23.5 ? (tag.Date.AddHours(5), tag.Date.AddHours(22)) : (von, bis); }
 
     /// <summary>Was eine Nacht vor dieser Stelle jedem bringt. Gemerkt nur für diese eine Beratung.</summary>
     private double[] NachtAn(Berggruppe g, IReadOnlyList<Mitglied> leute, Weg weg, int stelle)

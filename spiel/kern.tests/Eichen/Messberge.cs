@@ -112,8 +112,13 @@ public static class Messberge
         E("broadpeak", "massiv_03_broad_peak", "MM_NEU_BROAD_PEAK_LEICHTESTER_WEG", (6, 7, 8), 1985, 5, 8, 0, 75),
         E("nanga", "massiv_13_nanga_parbat", "MM_NEU_NANGA_PARBAT_LEICHTESTER_WEG", (6, 7, 8), 1985, 5, 8, 0, 75),
     };
+    /// <summary>Weitere Routen an denselben und anderen Bergen (EICHEN-G).</summary>
+    public static readonly Messberg[] Routen =
+    {
+        Q("cassin", "massiv_14_denali", "ROUTE_DENALI_CASSIN_RIDGE", 6, 1965, (6, 7), Schwerpunkt.EisMixed),
+    };
     private static Messberg Q(string name, string karte, string route, int schwer, int jahr, (int, int) monate, Schwerpunkt wer) => new(name, karte, route, jahr, monate, wer, new[] { T(.4, schwer + 1, schwer + 1), T(.3, schwer + 1, schwer), T(.3, schwer + 2, schwer) }, null, null, "", "Geschätzt nach der Schwere der Route");
     private static Messberg E(string name, string karte, string route, (int A, int B, int C) k, int jahr, int monat, int leute, int traeger, int tage) => new(name, karte, route, jahr, (monat, monat), Schwerpunkt.Hoehe, new[] { T(.4, k.A), T(.4, k.B), T(.2, k.C) }, null, null, "", "Mittlere Expedition, geschätzt") { Expedition = new[] { (leute, traeger) }, Tage = tage };
 
-    public static IEnumerable<Messberg> Alle(string nur) => nur switch { "" or "einstellen" => Einstellen, "gegenprobe" => Gegenprobe, "quer" => Quer, _ => Einstellen.Concat(Gegenprobe).Concat(Quer).Where(b => nur.Split(',').Any(n => b.Name.StartsWith(n, StringComparison.Ordinal))) };
+    public static IEnumerable<Messberg> Alle(string nur) => nur switch { "" or "einstellen" => Einstellen, "gegenprobe" => Gegenprobe, "quer" => Quer, "routen" => Routen, _ => Einstellen.Concat(Gegenprobe).Concat(Quer).Concat(Routen).Where(b => nur.Split(',').Any(n => b.Name.StartsWith(n, StringComparison.Ordinal))) };
 }

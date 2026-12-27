@@ -174,7 +174,7 @@ public sealed partial class Bergtour
         bool anders = wetter != g.LetztesWetter, schlechter = koerper > g.LetzterKoerper; if (anders) MeldeWetter(g, wetter);
         g.LetztesWetter = wetter; g.LetzterKoerper = koerper;
         if (g.NeuEntscheiden) return g.Anlass;
-        if (!g.Abwaerts && !g.UmkehrGefragt && g.Umkehrzeit is { } u && g.Jetzt >= u && !DarfDraussenBleiben(g, leute)) { g.UmkehrGefragt = true; Melde(g, "berg.umkehrzeit", new[] { (g.Fuehrer ?? leute[0]).Nummer }, new object[] { Uhr(g) }); return Lagenart.Umkehrzeit; }
+        if (!g.Abwaerts && !g.UmkehrGefragt && g.Umkehrzeit is { } u && g.Jetzt >= u && !DarfDraussenBleiben(g, leute) && !ObenDrueberKuerzer(g)) { g.UmkehrGefragt = true; Melde(g, "berg.umkehrzeit", new[] { (g.Fuehrer ?? leute[0]).Nummer }, new object[] { Uhr(g) }); return Lagenart.Umkehrzeit; }
         if (schlechter) return Lagenart.Koerper;
         if (anders) return Lagenart.Wetter;
         // Es wird dunkel, bevor sie über die nächste Stelle sind
@@ -240,6 +240,14 @@ public sealed partial class Bergtour
         g.Umkehrzeit = null; g.UmkehrGefragt = false; if (g.Abwaerts) return;
         var (_, dunkel) = V.Hell(g.Jetzt); double hin = g.PlanAuf!.StundenAb[g.Stelle], ab = g.PlanAb!.Stunden; if (g.Jetzt.AddHours(hin + ab) > dunkel) return;
         var p = Planer(g).Jetzt(g.Jetzt); var t = g.Jetzt.Date.AddHours(Leiten.Umkehrzeit(p, (dunkel - g.Jetzt.Date).TotalHours, ab)); if (t > g.Jetzt.AddHours(hin / 2)) g.Umkehrzeit = t;
+    }
+    /// <summary>
+    /// Umgekehrt wird zur ausgemachten Zeit, um vor der Dunkelheit zurück zu sein (P177). Dauert der Weg zurück länger als oben drüber und den üblichen Abstieg hinunter, etwa kurz unter dem Ausstieg einer großen Wand, hilft das nicht, und die Zeit gilt nicht (EICHEN-G). ANNAHME
+    /// </summary>
+    private bool ObenDrueberKuerzer(Berggruppe g)
+    {
+        if (g.PlanZurueck is not { } z || g.PlanAuf is not { } auf || g.PlanAb is not { } ab) return false; int an = g.Auf.Stellen.Count - g.Stelle;
+        return an >= 0 && an < z.StundenAb.Length && z.StundenAb[an] > auf.StundenAb[g.Stelle] + ab.Stunden;
     }
     private static Mitglied Planer(Berggruppe g) { if (g.Fuehrer is { Lebt: true } f) return f; Mitglied? b = null; foreach (var l in g.Lebende) if (b is null || l.Wer[Faehigkeit.Fuehrung] > b.Wer[Faehigkeit.Fuehrung]) b = l; return b ?? g.Leute[0]; }
 
