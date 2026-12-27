@@ -112,11 +112,30 @@ public static class Messberge
         E("broadpeak", "massiv_03_broad_peak", "MM_NEU_BROAD_PEAK_LEICHTESTER_WEG", (6, 7, 8), 1985, 5, 8, 0, 75),
         E("nanga", "massiv_13_nanga_parbat", "MM_NEU_NANGA_PARBAT_LEICHTESTER_WEG", (6, 7, 8), 1985, 5, 8, 0, 75),
     };
-    /// <summary>Weitere Routen an denselben und anderen Bergen (EICHEN-G).</summary>
-    public static readonly Messberg[] Routen =
+    /// <summary>Weitere Routen an denselben Bergen (EICHEN-G). Je Berg die übliche und schwerere Routen, je Route Teams zwei Punkte unter, auf und zwei über ihrem Niveau.
+    /// Das Niveau ist das der geeichten Teams an der üblichen Route, plus so viele Punkte, wie die Route schwerer ist (höchster Wert in Fels oder Eis aus der Karte).
+    /// Eingestellt wird an den üblichen Routen, die anderen sind nur Gegenprobe.</summary>
+    private static readonly (string Basis, string Kurz, string Route, int Niveau)[] RoutenPlan =
     {
-        Q("cassin", "massiv_14_denali", "ROUTE_DENALI_CASSIN_RIDGE", 6, 1965, (6, 7), Schwerpunkt.EisMixed),
+        ("everest", "ueblich", "", 7), ("everest", "westgrat", "ROUTE_MOUNT_EVEREST_WEST_RIDGE_HORNBEIN_COULOIR", 7), ("everest", "suedwest", "ROUTE_MOUNT_EVEREST_SOUTHWEST_FACE", 8),
+        ("k2", "ueblich", "", 7), ("k2", "nordost", "ROUTE_K2_NORTHEAST_RIDGE", 6), ("k2", "polen", "ROUTE_K2_POLISH_LINE_SOUTH_FACE", 7),
+        ("annapurna", "ueblich", "", 7), ("annapurna", "sued", "ROUTE_ANNAPURNA_I_SOUTH_FACE_BRITISH_ROUTE", 8),
+        ("manaslu", "ueblich", "", 7), ("manaslu", "nordwest", "ROUTE_MANASLU_NORTHWEST_FACE_WEST_ROUTE", 9),
+        ("dhaulagiri", "ueblich", "", 7), ("dhaulagiri", "ost", "ROUTE_DHAULAGIRI_I_EAST_FACE", 8),
+        ("chooyu", "ueblich", "", 6), ("chooyu", "suedost", "ROUTE_CHO_OYU_SOUTHEAST_RIDGE", 8),
+        ("denali", "ueblich", "", 5), ("denali", "westrippe", "ROUTE_DENALI_WEST_RIB", 7), ("denali", "cassin", "ROUTE_DENALI_CASSIN_RIDGE", 8),
+        ("matterhorn", "ueblich", "", 5), ("matterhorn", "zmutt", "ROUTE_MATTERHORN_ZMUTT_RIDGE", 6), ("matterhorn", "nordwand", "ROUTE_MATTERHORN_NORTH_FACE_SCHMID_ROUTE", 8),
+        ("westflanke", "ueblich", "", 5), ("mittellegi", "ueblich", "", 6), ("nordwand6", "ueblich", "", 8),
+        ("nose", "ueblich", "", 5), ("nose", "salathe", "ROUTE_EL_CAPITAN_SALATH_WALL", 5), ("nose", "halfdome", "ROUTE_HALF_DOME_REGULAR_NORTHWEST_FACE", 5),
+        ("montblanc", "ueblich", "", 4), ("montblanc", "brenva", "ROUTE_MONT_BLANC_BRENVA_SPUR", 6), ("montblanc", "major", "ROUTE_MONT_BLANC_ROUTE_MAJOR", 6),
+        ("rainier", "ueblich", "", 4), ("rainier", "liberty", "ROUTE_MOUNT_RAINIER_LIBERTY_RIDGE", 7),
+        ("mountcook", "ueblich", "", 5), ("mountcook", "caroline", "ROUTE_AORAKI_MOUNT_COOK_CAROLINE_FACE_CLIT_ROUTE", 6),
     };
+    public static readonly Messberg[] Routen = new[] { Q("cassin", "massiv_14_denali", "ROUTE_DENALI_CASSIN_RIDGE", 6, 1965, (6, 7), Schwerpunkt.EisMixed) }.Concat(RoutenPlan.SelectMany(p =>
+    {
+        var b = Einstellen.Concat(Gegenprobe).Concat(Quer).First(x => x.Name == p.Basis);
+        return new[] { ("u", -2), ("a", 0), ("o", 2) }.Select(s => { int k = Math.Clamp(p.Niveau + s.Item2, 1, 10); return b with { Name = $"r_{p.Basis}_{p.Kurz}_{s.Item1}", Route = p.Route.Length > 0 ? p.Route : b.Route, Teams = new[] { b.Expedition is null ? T(1, k, k) : T(1, k) }, Oben = null, Tote = null }; });
+    })).ToArray();
     private static Messberg Q(string name, string karte, string route, int schwer, int jahr, (int, int) monate, Schwerpunkt wer) => new(name, karte, route, jahr, monate, wer, new[] { T(.4, schwer + 1, schwer + 1), T(.3, schwer + 1, schwer), T(.3, schwer + 2, schwer) }, null, null, "", "Geschätzt nach der Schwere der Route");
     private static Messberg E(string name, string karte, string route, (int A, int B, int C) k, int jahr, int monat, int leute, int traeger, int tage) => new(name, karte, route, jahr, (monat, monat), Schwerpunkt.Hoehe, new[] { T(.4, k.A), T(.4, k.B), T(.2, k.C) }, null, null, "", "Mittlere Expedition, geschätzt") { Expedition = new[] { (leute, traeger) }, Tage = tage };
 
