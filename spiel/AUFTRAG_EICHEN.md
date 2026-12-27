@@ -211,7 +211,7 @@ a. **Lange Wände.** Die Teams schätzen viel zu wenige Nächte (Denali Cassin: 
 b. **Annapurna.** 43 % oben (Ziel 24) und nur 1,2 Tote je 100 (echt 4, vor der Runde 2,8). Ursache suchen.
 c. **Everest.** Tote unter dem Ziel. Nachsehen, wie dort wirklich gestorben wurde, und die fehlende Regel ergänzen. Keine Zahl aus dem Konzept ändern, ohne sie als Frage zu nennen.
 d. **Manaslu und Dhaulagiri.** Manaslu 1,9 statt 2,9 Tote, Dhaulagiri zu viele oben. Nur ändern, wenn eine Regel fehlt oder falsch ist.
-e. Entschieden: Die neuen Werte für die Gletscherspalte gelten. Eine halbe Wand, die man mit Haken gut nageln kann, darf gehen.
+e. Gletscherspalte und halbe Wand mit Haken bleiben vorerst wie gebaut. Beides ist noch eine offene Frage an den Auftraggeber.
 
 ### Danach: mehrere Routen je Berg
 
