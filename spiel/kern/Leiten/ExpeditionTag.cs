@@ -137,15 +137,16 @@ public sealed partial class Expedition
     /// <summary>
     /// Was ihm auf diesem Weg droht. Steine, Eis und Lawinen treffen jeden gleich, der gleich lange darunter ist. Stürzen kann jeder verschieden oft: Es zählt, was ihm gegenüber einem ausgeruhten Kletterer fehlt, also Müdigkeit, Höhe, Kälte und Dunkelheit, und wo keine Seile hängen, auch sein Können (EICHEN-C).
     /// </summary>
-    private (double Chance, double Tot, Func<double, Unfallursache> Zieh)? Droht(Expeditionsteilnehmer x, Etappenblick b, double uhr, double mal, Richtung weg)
+    private (double Chance, double Tot, Func<double, Unfallursache> Zieh)? Droht(Expeditionsteilnehmer x, Etappenblick b, double uhr, double mal, Richtung weg, double augen)
     {
         if (b.Hin is not { } hin || b.Her is not { } her) return (b.Chance * mal, b.Tot, b.Zieh);
         var teile = new double[6]; double tot = 0, summe = 0; var k = x.M.Koerper; double kalt = k.Wie(Zustandsart.Unterkuehlung) switch { Stufe.Keine => 0, Stufe.Leicht => .5, _ => 1.5 }, dunkel = uhr % 24 is < 5 or > 19 ? .5 : 0; if (x.Heute == Tagwerk.Gipfelgang && Berg.ObenSturm(Heute, uhr)) dunkel += SturmPunkte;
         foreach (var (w, an) in new[] { (hin, weg != Richtung.Hinunter), (her, weg != Richtung.Hinauf) }) if (an)
         {
             double fehlt = k.Stellenabzug(HoeheVon(x.Wo)) - w.Abzug + kalt + dunkel, hier = 0; fehlt = b.Seile ? fehlt / 2 : fehlt + w.Koennen - k.Koennen(b.Eis ? Faehigkeit.Eis : Faehigkeit.Fels);
-            if (w.Rutscht is { } rutscht) { double c = Math.Min(.5, mal * rutscht(k.Stellenabzug(HoeheVon(x.Wo)) - w.HangAbzug + kalt + dunkel + w.Koennen - k.Koennen(Faehigkeit.Eis))); teile[0] += c; hier += c; tot += c * RutschTot - c * w.Tot; }
-            for (int i = 0; i < 6; i++) { double c = Math.Min(.9, w.Droht[i] * mal * (i == 0 ? w.Sturz(fehlt) : 1)); teile[i] += c; hier += c; } summe += hier; tot += hier * w.Tot;
+            if (w.Rutscht is { } rutscht) { double c = Math.Min(.5, mal * augen * rutscht(k.Stellenabzug(HoeheVon(x.Wo)) - w.HangAbzug + kalt + dunkel + w.Koennen - k.Koennen(Faehigkeit.Eis))); teile[0] += c; hier += c; tot += c * RutschTot - c * w.Tot; }
+            // Spalte (4) und Blitz (5) hängen nicht daran, die Spalte hat ihr eigenes Erkennen
+            for (int i = 0; i < 6; i++) { double c = Math.Min(.9, w.Droht[i] * mal * (i < 4 ? augen : 1) * (i == 0 ? w.Sturz(fehlt) : 1)); teile[i] += c; hier += c; } summe += hier; tot += hier * w.Tot;
         }
         double heil = 1; foreach (double c in teile) heil *= 1 - Math.Min(1, c);
         return (1 - heil, summe <= 0 ? .5 : tot / summe, wurf => { double y = wurf * teile.Sum(); for (int i = 0; i < 6; i++) if ((y -= teile[i]) < 0) return (Unfallursache)i; return b.Ursache; });
@@ -155,7 +156,7 @@ public sealed partial class Expedition
     {
         // Unterwegs erfroren oder an einer Krankheit gestorben
         if (!x.M.Lebt) { Stirbt(x, Todesgrund.Krankheit, uhr, dabei); return true; }
-        if (Droht(x, b, uhr, mal, weg) is not { } gefahr || _w.Random() >= gefahr.Chance) return false; bool tot = _w.Random() < gefahr.Tot; var woran = gefahr.Zieh(_w.Random()); K.Verunglueckt(x.M.Koerper, new Unfall(woran, tot ? Unfallfolge.Tot : Unfallfolge.Schwer, woran == Unfallursache.Sturz ? 20 : 0, false), _w, Meldungen, true);
+        if (Droht(x, b, uhr, mal, weg, Berg.Augen(dabei.Where(o => o.M.Lebt).Select(o => o.M.Koerper.Koennen(Faehigkeit.Risiko)).Append(x.M.Koerper.Koennen(Faehigkeit.Risiko)).Max())) is not { } gefahr || _w.Random() >= gefahr.Chance) return false; bool tot = _w.Random() < gefahr.Tot; var woran = gefahr.Zieh(_w.Random()); K.Verunglueckt(x.M.Koerper, new Unfall(woran, tot ? Unfallfolge.Tot : Unfallfolge.Schwer, woran == Unfallursache.Sturz ? 20 : 0, false), _w, Meldungen, true);
         if (!x.M.Lebt) { Stirbt(x, woran == Unfallursache.Sturz ? Todesgrund.Fehler : Todesgrund.Route, uhr, dabei); return true; }
         var art = x.M.Koerper.Leiden.Where(l => Koerperregeln.IstVerletzung(l.Art)).MaxBy(l => l.Stufe); Melde("berg.verletzt_schwer", uhr, x.Wo, new[] { x.Nummer }, new object[] { Koerpertexte.Schluessel(art?.Art ?? Zustandsart.Prellung) });
         foreach (var o in dabei) if (o != x && o.M.Lebt) G.Erlebt(o.M.Koerper, o.M.Gemuet, o.M.Wesen, Erlebnis.AndererSchwerVerletzt, Uhr(uhr), _w, naehe: o.M.Naehe(x.Nummer), sicher: true); SchwererTag(Tourlage.VerletztOderTot, dabei);

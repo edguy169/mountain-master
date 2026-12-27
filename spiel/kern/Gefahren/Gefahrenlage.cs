@@ -158,9 +158,10 @@ public sealed class Gefahrenlage
     /// Wer nach einem Treffer genau dann weitermacht, wird deshalb nicht vom selben Stein noch einmal getroffen.
     /// </summary>
     /// <param name="kletterer">Nummern aller, die dort sind.</param>
-    public void Einschlaege(int f, DateOnly tag, double uhr, double stunden, IReadOnlyList<int> kletterer, List<(double Nach, Einschlag Was, int Wen)> ziel)
+    public void Einschlaege(int f, DateOnly tag, double uhr, double stunden, IReadOnlyList<int> kletterer, List<(double Nach, Einschlag Was, int Wen)> ziel, double augen = 1)
     {
         double bis = uhr + stunden, beginn = Kletternde.Zeit(tag, uhr); Span<double> grenze = stackalloc double[6]; if (!Hoechstens(f, grenze)) { ziel.Sort(Reihenfolge); return; }
+        for (int i = 0; i <= (int)Einschlag.Stein; i++) grenze[i] *= augen;
         long wurfNr = (long)_g.WurfNr(f) * 8; int ersterTag = Wetter.TagNr(tag);
         for (double voll = Math.Floor(uhr); voll < bis; voll++)
         {
@@ -171,7 +172,7 @@ public sealed class Gefahrenlage
             var (d, h) = Verhaeltnisse.Zeit(tag, voll);
             for (var was = Einschlag.Lawine; was <= Einschlag.Blitz; was++)
             {
-                double p = e.Von(was);
+                double p = e.Von(was) * (was <= Einschlag.Stein ? augen : 1);
                 if (p <= 0) continue;
                 long stelle = (((long)_g.WurfNr(f) * 8 + (int)was) << 20) + Wetter.TagNr(d) * 24L + (int)h;
                 if (was != Einschlag.Stein) { if (_wurf[stelle] < p) Dann(_wann[stelle], false, -1); continue; }
@@ -195,6 +196,11 @@ public sealed class Gefahrenlage
         (g[0], g[1], g[2], g[3], g[4], g[5]) = (lawine / 24, _g.Serac[f] * R.SeracKarte / 24, Math.Min(1, _g.Stein[f] * R.SteinKarte * Math.Max(1, Math.Max(R.SteinGefroren, R.SteinNachmittag)) * R.ObenMal), (double)_g.WechteMittel[f] / 24, (double)_g.WechteGross[f] / 24, _g.Grat[f] != 0 || _gipfel[f] ? _s.R.BlitzJeStunde : 0);
         double alles = 0; for (int i = 0; i < 6; i++) alles += g[i] *= 1 + 1e-9; return alles > 0;
     }
+    /// <summary>
+    /// Wievielmal so oft Lawine, Eis, Stein und Sturz jemanden treffen, der so gut einschätzt: Was er erkennt, dem weicht er aus (P104). Gemessen an dem, für den die Karten gelten.
+    /// Wer im Trupp am besten sieht, sagt es den anderen
+    /// </summary>
+    public double Augen(double risiko) => (1 - (1 - R.ErkanntMal) * _welt.Regeln.Erkennt(risiko)) / (1 - (1 - R.ErkanntMal) * _welt.Regeln.Erkennt(R.VergleichRisiko));
     /// <summary>Mehr als das droht hier je Stunde bei keinem Schnee und keinem Wetter.</summary>
     public double Hoechstens(int f, Einschlag was) { Span<double> g = stackalloc double[6]; Hoechstens(f, g); return g[(int)was]; }
     private bool KoennteTreffen(ReadOnlySpan<double> grenze, long wurfNr, long stunde, IReadOnlyList<int> kletterer)

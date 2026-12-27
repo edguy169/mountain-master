@@ -61,3 +61,22 @@ Der Kartenfehler allein bringt den Berg also gerade an den unteren Rand. Der Res
 **Frage 2.** Sollen Eislawinen und Lawinen mehrere auf einmal treffen wie 2014 im Konzept (16 Tote)? Mein Vorschlag: erst mit dem Lebenswerk der Welt entscheiden, denn im Schnitt ändert das die Zahl der Toten nicht, es macht nur aus vielen einzelnen wenige große Unglücke. Nicht gebaut.
 
 **Annapurna** bleibt über dem Ziel (rund 43 von 100 oben). Die Toten liegen im Ziel. Offen ist weiter Frage 1 aus dem letzten Bericht (Schneedaten).
+
+## 5. Die Einschätzung der Gefahr wirkt
+
+Wer am Seil am besten einschätzt, sieht die Gefahr und sagt es den anderen. Lawine, Eisschlag, Steinschlag und Absturzstellen treffen ihn dann seltener. Wie oft man eine Gefahr sieht, steht im Konzept (P104).
+
+**Neue Zahlen (Annahme, in `daten/gefahren.json`, „erkennen“):**
+
+- Eine erkannte Gefahr trifft nur noch ein Viertel so oft. Vorbild ist die Probe im Konzept am Everest Süd (0,8 gegen 0,2 %).
+- Die Werte der Karten gelten für jemanden mit Einschätzung 7. So bleibt die Eichung im Schnitt gleich.
+
+Gemessen mit Können 7, Tote je 100 Leute, 300 Expeditionen:
+
+| Berg | Einschätzung 4 | Einschätzung 9 | oben bei 4 / 9 |
+|---|---|---|---|
+| Annapurna | 2,3 | 1,5 | 45 / 49 |
+| K2 | 3,2 | 2,4 | 52 / 64 |
+| Lhotse | 0,9 | 0,8 | 7 / 7 |
+
+Wer schlecht einschätzt, stirbt öfter und kommt nicht öfter hinauf. Am Lhotse ist der Unterschied klein, dort sterben viele an Kälte, und die hängt nicht daran. Die Spalten hatten ihr eigenes Erkennen schon vorher.

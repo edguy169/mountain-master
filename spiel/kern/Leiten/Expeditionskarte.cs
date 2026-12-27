@@ -106,6 +106,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
         }
         finally { for (int i = 0; i < leute.Count; i++) leute[i].Koerper.Flasche = vorher[i]; }
     }
+    public double Augen(double risiko) => _v.U.Gefahren.Augen(risiko);
     public Etappenblick? Schnell(int von, IReadOnlyList<Mitglied> leute, DateOnly tag, double los, bool flasche) => Schnellzug(von, leute, tag, los, flasche)?.Blick;
 
     /// <summary>

@@ -191,6 +191,8 @@ public interface IExpeditionsberg
     Etappenblick Etappe(int von, DateOnly tag, bool flasche);
     /// <summary>Von diesem Lager zum Gipfel und zurück in einem schnellen Zug, mit genau diesen Leuten (Punkt 21). null, wenn es so nicht geht.</summary>
     Etappenblick? Schnell(int von, IReadOnlyList<Mitglied> leute, DateOnly tag, double los, bool flasche) => null;
+    /// <summary>Wievielmal so oft Sturz, Stein, Eis und Lawine treffen, wenn der Beste am Seil so gut einschätzt (EICHEN-E).</summary>
+    double Augen(double risiko) => 1;
     /// <summary>Stürmt es am Gipfel, obwohl der Himmel klar ist? Dann bleibt die Gipfelgruppe im Zelt.</summary>
     bool ObenSturm(DateOnly tag) => false;
     /// <summary>Stürmt es zu dieser Stunde am Gipfel? Das Wetter kann umschlagen, während sie unterwegs sind.</summary>
