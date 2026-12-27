@@ -204,7 +204,16 @@ c) **Crux gegen ganze Route.** An einer großen Wand mit Haken zwei Fälle mit d
 
 Erledigt, nichts ändern: Das Kraftpolster gilt nur für den Abstieg, erschöpft ankommen ist in Ordnung. An Wänden mit guten Rissen ist Klettern mit Haken nicht zu schwer, das ist richtig so.
 
-## Sechste Runde (EICHEN-G), vorgemerkt am 27.12.2026, noch nicht freigegeben
+## Sechste Runde (EICHEN-G), vorgemerkt am 27.12.2026
+
+### Zuerst: Reste aus der fünften Runde
+a. **Lange Wände.** Die Teams schätzen viel zu wenige Nächte (Denali Cassin: unter 1 statt fast 3, 41 Tote je 100). Schätzung richtigstellen.
+b. **Annapurna.** 43 % oben (Ziel 24) und nur 1,2 Tote je 100 (echt 4, vor der Runde 2,8). Ursache suchen.
+c. **Everest.** Tote unter dem Ziel. Nachsehen, wie dort wirklich gestorben wurde, und die fehlende Regel ergänzen. Keine Zahl aus dem Konzept ändern, ohne sie als Frage zu nennen.
+d. **Manaslu und Dhaulagiri.** Manaslu 1,9 statt 2,9 Tote, Dhaulagiri zu viele oben. Nur ändern, wenn eine Regel fehlt oder falsch ist.
+e. Entschieden: Die neuen Werte für die Gletscherspalte gelten. Eine halbe Wand, die man mit Haken gut nageln kann, darf gehen.
+
+### Danach: mehrere Routen je Berg
 
 Gewollt vom Auftraggeber: Nicht nur auf Standardrouten eichen. Das System muss für alles stimmen, an Achttausendern wie an leichten Alpenbergen.
 
