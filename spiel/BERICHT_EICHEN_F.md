@@ -176,6 +176,17 @@ In der eigenen Gruppe gehen alle Seilschaften wie bisher gemeinsam, im Tempo der
 
 **Nebenwirkungen, die du kennen solltest** (nicht weiter verfolgt):
 
-- **Annapurna** hat weniger Tote: 1,2 statt 2,8. Vermutlich brechen Expeditionen nach den neuen großen Unglücken früher ab. Zu viele kommen weiter hinauf (44 % statt 24).
+- **Annapurna** hat weniger Tote: 1,2 statt 2,8. Woran das liegt, habe ich nicht nachgeprüft. Zu viele kommen weiter hinauf (44 % statt 24).
 - **K2** ist tödlicher: 3,6 statt 1,6.
 - **Meije** 3,1 statt 2,2, **Matterhorn-Nordwand** 0,6 statt 0,25, **Cho Oyu** 1,7 statt 1,1 (Vorbild 0,5).
+
+## Komplette Prüfung am Ende
+
+Zwei Stellen waren durch diese Runde rot, beide sind behoben.
+
+- **Gipfeltext ohne Gipfel.** Seit das Sichern länger dauert, kehrte in einem Kinder-Durchgang die Gruppe auf der großen Tour mit 17 um. Das Spiel zeigte trotzdem den Gipfeltext. Das war ein alter Fehler, der erst jetzt auffiel. Er ist behoben.
+- **Aus der Gletscherspalte klettern** geht mit den geraden Eisgeräten jetzt leichter. Können 7 kommt aus 8 m Tiefe in 80 statt 71 von 100 Fällen heraus, aus 15 m in 68 statt 56.
+
+**Frage.** Sollen diese neuen Werte für die Spalte gelten? Mein Vorschlag: ja, sie folgen aus deiner Entscheidung zu den Eisgeräten. So ist es eingebaut und als Annahme gekennzeichnet. Wenn nein, braucht die Spalte eine eigene Regel.
+
+Zwei Prüfungen waren schon vor dieser Runde rot und sind es noch: die Kindheit durch alle sieben Gegenden (Kalifornien, Säcke nachziehen) und eine zu den Gegenden vom Blatt. Der Sauerstoff-Knopf war nur im Gesamtlauf rot, weil dieser aus einer Kopie läuft, einzeln ist er grün.

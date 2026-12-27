@@ -73,8 +73,9 @@ public static class GefahrenTests
     public static void Aus_der_Spalte_kommen()
     {
         // Allein und ohne Seil, 1963, alle Fähigkeiten gleich: erst einen Ausgang suchen, dann bis zu viermal klettern
+        // ANNAHME EICHEN-F: Gerade Eisgeräte kosten bei Eiswert 6 nur noch 1 Punkt. Damit kommen 5 und 7 öfter aus der Spalte. Bis dahin Konzept 5: 48 / 40 / 20, 7: 71 / 56 / 29. Frage im Bericht
         var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1963); var b = new Spaltenbergung(R, Regeln); var t = new Treffer(R); var w = new Zufall("heraus"); const int n = 30000; var zeilen = new List<string>(); var weit = new List<string>();
-        foreach (var (k, soll) in new[] { (3, new[] { .31, .20, .07 }), (5, new[] { .48, .40, .20 }), (7, new[] { .71, .56, .29 }), (9, new[] { .86, .75, .44 }) })
+        foreach (var (k, soll) in new[] { (3, new[] { .31, .20, .07 }), (5, new[] { .54, .43, .20 }), (7, new[] { .80, .68, .31 }), (9, new[] { .86, .75, .44 }) })
         {
             var er = Mensch(k, u.Welt.Jahr); var ist = new double[3];
             for (int m = 0; m < 3; m++)
