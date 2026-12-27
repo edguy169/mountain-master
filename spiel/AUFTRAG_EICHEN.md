@@ -164,3 +164,17 @@ c) **In der Eichung anwendbar.** Messberge mit schnellen Teams, mindestens Evere
 
 Später, nicht jetzt: Wahl „Speed“ im Spiel, sichtbare Uhr, Anzeige der Bestzeit.
 
+# Vierte Runde (EICHEN-E, vorbereitet 27.12.2026)
+
+Grundlage ist `spiel/BERICHT_EICHEN_D.md` samt der Prüfung des Betreuers ganz unten. Vor jedem „liegt an der Karte“ steht eine Gegenprobe mit `KARTE`, die zeigt, dass der Kartenfehler allein den Berg ins Ziel bringt. Reihenfolge:
+
+1. **Gewöhnliches steiles Eis in großer Höhe** (Lhotse, Kangchendzönga, Broad Peak, Gasherbrum II). Warum geht an festen Seilen so vielen die Kraft aus? Am System beheben.
+2. **Nanga Parbat.** Die sperrenden Stellen zwischen 7.400 und 7.855 m finden, mit Feldnummern. Sagen, ob Karte oder System.
+3. **Broad Peak und Gasherbrum II zu tödlich.** Dazu der Gipfeltag, an dem sie trotz knapper Kraft weitergehen (Konzept: wer nicht stur ist, dreht um).
+4. **Everest zu wenige Tote**, Annapurna zu viele oben (Frage 1 des Berichts: echte Wetterdaten fehlen und werden nicht erfunden, also prüfen, was sonst wirkt, vor allem das Abbrechen nach Lawinentoten).
+5. **Die Einschätzung der Gefahr wirkt**, auch beim Erkennen von Eisschlag und Absturzstellen. Neue Zahlen als Annahme im Bericht.
+6. **Schnell gehen** an die Richtzeiten bringen.
+7. Kartenfehler als eine Liste mit Feldnummern, nur die, die nach Gegenprobe wirklich etwas ändern, dazu Gasherbrum II Buckel.
+
+Nicht Teil davon: die Welt ohne Spieler (329 Tote), sie kommt mit dem World Mode.
+

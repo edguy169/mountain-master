@@ -267,3 +267,15 @@ Gegenproben, gemessen und nicht gedreht. Gasherbrum II (4,7 Tote je 100) und Mou
 | Huascarán | 71 % | 74 % | 0,28 | 0,14 | Wetter 50 %, Vorräte 50 % | Absturz 100 % |
 | Muztagh Ata | 49 % | 47 % | 0,73 | 0,42 | Wetter 63 %, Verhältnisse 37 % | Absturz 75 %, Spalte 25 % |
 | Ama Dablam | 66 % | 67 % | 0,08 | 0,00 | Verhältnisse 71 %, Wetter 29 % | niemand |
+
+## Prüfung durch den Betreuer (27.12.2026)
+
+Angenommen als gebaut. Neun Berge mit je 100 Expeditionen nachgemessen, die Zahlen stimmen. Betroffene Prüfungen (Leiten, Expedition, Eichen, Marsch, Schnell, Allein, Zeit) alle grün. Das Eichen ist nicht fertig.
+
+Zwei Begründungen halten nicht:
+
+- **Lhotse liegt nicht nur an der Karte.** Probe mit behobenen Kartenfehlern (`KARTE="Fels:8200-8600:3;Eis:7930-7990:2"`): Mitglieder oben nur 12 statt 8 %. Mit leichterem gewöhnlichem Eis oben (`Fels:8200-8600:3;Eis:7700-8600:2`): 64 %.
+- **Nanga Parbat sperrt nicht an den genannten Feldern 1779 und 1835.** `Fels:7855-8042:2` ändert nichts (0 %). `Fels:7400-7855:2` bringt 3 %, `Fels:7000-8200:2` 9 %.
+
+Außerdem: Schnell gehen ist für Starke zu schnell (Everest ab Südsattel 5,5 statt 8 Stunden, Eiger 1974 6,9 statt 10).
+
