@@ -23,6 +23,7 @@ public sealed partial class Koerperregeln
     private readonly double[][] _spuren;
     private readonly double _klettern, _gesichert, _hakenMal, _abseilen, _gehenObenAb, _gehenObenMal, _zusatzSitzen, _vorsichtigEnergie, _vorsichtigZeit, _fehlversuch, _zieht, _gezogen, _erschoepftUnter;
     private readonly Tabelle _ausdauer, _hoeheOhne, _hoeheMit, _mehrverbrauch, _zusatz, _last, _schnell, _schnellZeit;
+    private readonly double _schnellVoll, _schnellObenAb, _schnellObenAnteil;
     private readonly double[] _mixWeg, _mixSchnee, _mixFels;
     // Erholung
     private readonly double[] _pause, _platz;
@@ -62,7 +63,7 @@ public sealed partial class Koerperregeln
         _gehenObenAb = Z(e.GetProperty("gehen_oben"), "ab_m"); _gehenObenMal = Z(e.GetProperty("gehen_oben"), "mal");
         _ausdauer = new Tabelle(e.GetProperty("ausdauer_klettern_je_stunde")); _hoeheOhne = new Tabelle(e.GetProperty("hoehe_ohne_flasche")); _hoeheMit = new Tabelle(e.GetProperty("hoehe_mit_flasche"));
         _mehrverbrauch = new Tabelle(e.GetProperty("mehrverbrauch_nach_koennen")); _zusatz = new Tabelle(e.GetProperty("zusatz_je_stunde")); _last = new Tabelle(e.GetProperty("last"));
-        _schnell = new Tabelle(e.GetProperty("schnell_mal")); _schnellZeit = new Tabelle(e.GetProperty("schnell_anteil_der_zeit"));
+        _schnell = new Tabelle(e.GetProperty("schnell_mal")); _schnellZeit = new Tabelle(e.GetProperty("schnell_anteil_der_zeit")); { var sh = e.GetProperty("schnell_hoehe"); _schnellVoll = Z(sh, "voll_bis_m"); _schnellObenAb = Z(sh, "oben_ab_m"); _schnellObenAnteil = Z(sh, "oben_anteil"); }
         _zusatzSitzen = Z(e, "zusatz_im_sitzen_mal"); _vorsichtigEnergie = Z(e.GetProperty("vorsichtig"), "energie"); _vorsichtigZeit = Z(e.GetProperty("vorsichtig"), "zeit");
         _fehlversuch = Z(e, "fehlversuch"); _zieht = Z(e, "ziehen"); _gezogen = Z(e, "wird_gezogen"); _erschoepftUnter = Z(e, "voellig_erschoepft_unter");
         var mix = d.GetProperty("tempo_mischung");
@@ -180,8 +181,11 @@ public sealed partial class Koerperregeln
         if (gehen && !s.AmFixseil && hoehe > _gehenObenAb) je *= _gehenObenMal;
         je *= _ausdauer[k.Koennen(Faehigkeit.Ausdauer)] / _klettern * HoehenVerbrauch(k, hoehe, flasche) * _last[s.LastAnteil];
         if (s.Gangart == Bewegung.Gangart.Schnell)
-            // Dieselbe Strecke kostet mehr, dauert aber kürzer. Also erst zurück auf die normale Zeit.
-            je *= _schnell[k.Koennen(Faehigkeit.Ausdauer)] / _schnellZeit[Misch(k, !gehen ? _mixFels : s.Schnee > 0 || s.Boden is Bewegung.Untergrund.Bruchharsch or Bewegung.Untergrund.Blankeis ? _mixSchnee : _mixWeg)];
+        {
+            // Dieselbe Strecke kostet mehr, dauert aber kürzer. Also erst zurück auf die normale Zeit. In dünner Luft bleibt von beidem weniger (EICHEN-E)
+            double duenn = Bewegung.Bewegungsregeln.SchnellAnteil(hoehe, _schnellVoll, _schnellObenAb, _schnellObenAnteil), zeit = _schnellZeit[Misch(k, !gehen ? _mixFels : s.Schnee > 0 || s.Boden is Bewegung.Untergrund.Bruchharsch or Bewegung.Untergrund.Blankeis ? _mixSchnee : _mixWeg)];
+            je *= (1 + (_schnell[k.Koennen(Faehigkeit.Ausdauer)] - 1) * duenn) / (1 - (1 - zeit) * duenn);
+        }
         else if (s.Gangart == Bewegung.Gangart.Vorsichtig) je *= _vorsichtigEnergie / _vorsichtigZeit;
         return (je + zusatz) * s.Stunden + s.Fehlversuche * _fehlversuch + s.Ziehen switch { Bewegung.Ziehen.Zieht => _zieht, Bewegung.Ziehen.WirdGezogen => _gezogen, _ => 0 };
     }

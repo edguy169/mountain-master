@@ -38,6 +38,8 @@
  "gangart": {
   "_": "P71 und P96",
   "schnell_zeit": {"4": 1, "5": 0.92, "6": 0.85, "7": 0.75, "8": 0.65, "9": 0.55, "10": 0.45},
+  "_schnell_hoehe": "EICHEN-E, ANNAHME: In dünner Luft bringt schnelles Gehen immer weniger. Bis voll_bis_m zählt die Tabelle schnell_zeit ganz (Konzept: mit 10 auf 5.000 m doppelt so schnell), ab oben_ab_m nur noch zu oben_anteil, dazwischen linear. So liegt Schnellgehen ab Südsattel mit Können 9 bei rund 8 Stunden wie im Konzept",
+  "schnell_hoehe": {"voll_bis_m": 5000, "oben_ab_m": 8000, "oben_anteil": 0.4},
   "vorsichtig_zeit": 1.5,
   "vorsichtig_ab_summe": 2,
   "fehler_mal": {"normal": 1, "schnell": 1.25, "vorsichtig": 0.7}

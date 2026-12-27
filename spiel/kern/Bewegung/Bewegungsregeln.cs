@@ -21,6 +21,7 @@ public sealed class Bewegungsregeln
     // ---- Klettern
     private readonly double[][] _minuten;
     private readonly Stufen _jahr;
+    private readonly double _schnellVoll, _schnellObenAb, _schnellObenAnteil;
     private readonly Tabelle _summeZeit, _schnell;
     private readonly double[] _fehler;
     public double VorsichtigZeit { get; }
@@ -120,7 +121,7 @@ public sealed class Bewegungsregeln
         MischFels = (Z(k.GetProperty("mischung_fels"), "fels"), Z(k.GetProperty("mischung_fels"), "ausdauer")); MischEis = (Z(k.GetProperty("mischung_eis"), "eis"), Z(k.GetProperty("mischung_eis"), "ausdauer"));
 
         var a = d.GetProperty("gangart");
-        _schnell = new Tabelle(a.GetProperty("schnell_zeit")); VorsichtigZeit = Z(a, "vorsichtig_zeit"); VorsichtigAb = Z(a, "vorsichtig_ab_summe"); _fehler = JeGangart(a.GetProperty("fehler_mal"));
+        _schnell = new Tabelle(a.GetProperty("schnell_zeit")); { var h = a.GetProperty("schnell_hoehe"); _schnellVoll = Z(h, "voll_bis_m"); _schnellObenAb = Z(h, "oben_ab_m"); _schnellObenAnteil = Z(h, "oben_anteil"); } VorsichtigZeit = Z(a, "vorsichtig_zeit"); VorsichtigAb = Z(a, "vorsichtig_ab_summe"); _fehler = JeGangart(a.GetProperty("fehler_mal"));
 
         _hoeheOhne = new Tabelle(d.GetProperty("hoehe_zeit").GetProperty("ohne_flasche")); _hoeheMit = new Tabelle(d.GetProperty("hoehe_zeit").GetProperty("mit_flasche"));
         var l = d.GetProperty("last");
@@ -185,8 +186,10 @@ public sealed class Bewegungsregeln
     /// <summary>Höhe fürs Tempo (P96). Beim Klettern und bergab zählt nur die Hälfte von dem, was dazukommt.</summary>
     public double HoeheMal(double hoehe, bool flasche, bool halb) { double m = (flasche ? _hoeheMit : _hoeheOhne)[hoehe]; return halb ? 1 + (m - 1) / 2 : m; }
 
-    /// <summary>Schnell gehen: Anteil der eigenen normalen Zeit nach dem Wert in der Mischung fürs Tempo.</summary>
-    public double GangartZeit(Gangart g, double mischung) => g switch { Gangart.Schnell => _schnell[mischung], Gangart.Vorsichtig => VorsichtigZeit, _ => 1 };
+    /// <summary>Wie viel vom Zeitgewinn (und vom Mehrverbrauch) beim schnellen Gehen in dieser Höhe noch bleibt (EICHEN-E).</summary>
+    public static double SchnellAnteil(double hoehe, double voll, double obenAb, double obenAnteil) => 1 - (1 - obenAnteil) * Math.Clamp((hoehe - voll) / (obenAb - voll), 0, 1);
+    /// <summary>Schnell gehen: Anteil der eigenen normalen Zeit nach dem Wert in der Mischung fürs Tempo. In dünner Luft bringt es immer weniger, ganz oben nichts mehr (EICHEN-E).</summary>
+    public double GangartZeit(Gangart g, double mischung, double hoehe = 0) => g switch { Gangart.Schnell => 1 - (1 - _schnell[mischung]) * SchnellAnteil(hoehe, _schnellVoll, _schnellObenAb, _schnellObenAnteil), Gangart.Vorsichtig => VorsichtigZeit, _ => 1 };
     public double FehlerMal(Gangart g) => _fehler[(int)g];
 
     // ---- Last -------------------------------------------------------------------------------------------------------------------------------

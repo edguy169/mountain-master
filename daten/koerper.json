@@ -17,6 +17,8 @@
   "zusatz_im_sitzen_mal": 0.8,
   "last": {"0": 1, "0.25": 1.02, "0.5": 1.05, "0.75": 1.17, "1": 1.35, "1.3333": 2.2},
   "schnell_mal": {"4": 1.5, "10": 1.2},
+  "_schnell_hoehe": "EICHEN-E, ANNAHME, wie in bewegung.json: In dünner Luft wird man nicht schneller und gibt darum auch nicht mehr Kraft aus",
+  "schnell_hoehe": {"voll_bis_m": 5000, "oben_ab_m": 8000, "oben_anteil": 0.4},
   "schnell_anteil_der_zeit": {"4": 1, "5": 0.92, "6": 0.85, "7": 0.75, "8": 0.65, "9": 0.55, "10": 0.45},
   "vorsichtig": {"energie": 1.1, "zeit": 1.5},
   "fehlversuch": 3,

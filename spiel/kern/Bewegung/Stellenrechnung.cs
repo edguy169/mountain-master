@@ -219,7 +219,7 @@ public sealed class Stellenrechnung
             var g = st.Glieder[i]; int f = g.Feld;
             var (tief, fertig) = Tiefe(schnee.Stufe(f), spur?[i] ?? Spurstand.Keine);
             double m = R.GehMischung(au, ei, ori, AufSchnee(f, tag, tief));
-            t += R.GehStunden(m, g.LaengeM, g.Hoehenmeter) * R.BodenMal(Schwerster(f), Boden(f, tag, uhr), tief, fertig) * R.GangartZeit(gang, m) * R.HoeheMal(G.Z[f], flasche, g.Hoehenmeter < 0);
+            t += R.GehStunden(m, g.LaengeM, g.Hoehenmeter) * R.BodenMal(Schwerster(f), Boden(f, tag, uhr), tief, fertig) * R.GangartZeit(gang, m, G.Z[f]) * R.HoeheMal(G.Z[f], flasche, g.Hoehenmeter < 0);
         }
         return t * la * wer.Koerper.Gehen.Zeit;
     }
@@ -236,12 +236,12 @@ public sealed class Stellenrechnung
     {
         int f = s.Feld, fels = G.Fels[f], eis = G.Eis[f]; double an = Eisanteil(f, tag, uhr);
         double min = 0;
-        if (an < 1) min += (1 - an) * R.KletterMinuten(art, fels) * R.JahrMal(Jahr) * R.GangartZeit(gang, R.MischFels.Fels * wer.Koennen(Faehigkeit.Fels) + R.MischFels.Ausdauer * wer.Koennen(Faehigkeit.Ausdauer));
+        if (an < 1) min += (1 - an) * R.KletterMinuten(art, fels) * R.JahrMal(Jahr) * R.GangartZeit(gang, R.MischFels.Fels * wer.Koennen(Faehigkeit.Fels) + R.MischFels.Ausdauer * wer.Koennen(Faehigkeit.Ausdauer), G.Z[f]);
         if (an > 0)
         {
             // Ab Eiswert 5 bestimmen die Eisgeräte die Zeit, nicht das Jahr
             double geraet = eis >= R.EisgeraeteAb ? wer.Ausstattung[Teil.Eisgeraete]?.Werte.EisZeit ?? R.OhneEisgeraeteZeit : R.JahrMal(Jahr);
-            double m = R.KletterMinuten(art, eis) * geraet * R.GangartZeit(gang, R.MischEis.Eis * wer.Koennen(Faehigkeit.Eis) + R.MischEis.Ausdauer * wer.Koennen(Faehigkeit.Ausdauer));
+            double m = R.KletterMinuten(art, eis) * geraet * R.GangartZeit(gang, R.MischEis.Eis * wer.Koennen(Faehigkeit.Eis) + R.MischEis.Ausdauer * wer.Koennen(Faehigkeit.Ausdauer), G.Z[f]);
             if (IstFirn(f) || IstEis(f)) m *= R.SchneeMal(V.Schnee(tag, uhr).Stufe(f), spur); if (NochFirn(f, tag, uhr)) m *= R.FirnMal(eis, abwaerts); if (IstFirn(f) || IstEis(f)) m *= R.FlachMal(eis, abwaerts, st.LaengeM, st.Hoehenmeter);
             min += an * m;
         }

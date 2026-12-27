@@ -80,3 +80,20 @@ Gemessen mit Können 7, Tote je 100 Leute, 300 Expeditionen:
 | Lhotse | 0,9 | 0,8 | 7 / 7 |
 
 Wer schlecht einschätzt, stirbt öfter und kommt nicht öfter hinauf. Am Lhotse ist der Unterschied klein, dort sterben viele an Kälte, und die hängt nicht daran. Die Spalten hatten ihr eigenes Erkennen schon vorher.
+
+## 6. Schnell gehen an den Richtzeiten
+
+**Ursache am Everest:** Schnelles Gehen machte auch auf 8.400 m fast doppelt so schnell wie unten.
+
+**Geändert (Annahme, in `daten/bewegung.json` und `daten/koerper.json`, „schnell_hoehe“):** Bis 5.000 m bleibt alles wie bisher. Darüber schrumpfen Zeitgewinn und Mehrverbrauch, ab 8.000 m bleiben davon 40 %.
+
+| Strecke | vorher | jetzt | Richtwert |
+|---|---|---|---|
+| Everest ab Südsattel ohne Flasche, Können 9 | 5,5 h | 8,2 h | 8 h |
+| dasselbe, Können 10 | 4,1 h | 7,2 h | knapp 8 h (Messner und Habeler) |
+| dasselbe, Können 5 | 13,9 h, Kraft reicht nicht | 14,6 h, Kraft reicht nicht | knapp 12 h |
+| Eiger-Nordwand zu zweit 1974, Können 8 | 6,9 h | 6,9 h | 10 h, im Konzept gerechnet 8:10 |
+
+**Nicht geändert, Eiger 1974.** Dein Konzept rechnet dort selbst 8:10 und erlaubt 20 % Abweichung. Ob in den echten 10 Stunden Pausen stecken, ist laut Konzept unklar.
+
+**Frage 3.** Soll der Eiger 1974 trotzdem langsamer werden, etwa durch Pausen bei langen Zügen? Mein Vorschlag: nein. Jede Pausenregel würde auch die Everest-Zeit verlängern, die jetzt passt, und dafür bräuchte es wieder eine erfundene Zahl.

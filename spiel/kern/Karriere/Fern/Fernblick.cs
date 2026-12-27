@@ -351,7 +351,7 @@ public sealed partial class Fernblick
         for (int i = 0; i < m.N; i++)
         {
             int f = m.Feld[i]; ref var x = ref l[i]; var (tief, fertig) = Stellenrechnung.Tiefe(x.Tief, spur[i]); double mi = x.AufSchnee ? k.MischSchnee : k.MischWeg;
-            t += _r.GehStunden(mi, m.Laenge[i], m.Hoch[i]) * _r.BodenMal(Math.Max(_g.Fels[f], _g.Eis[f]), x.Boden, tief, fertig) * _r.GangartZeit(gang, mi) * _r.HoeheMal(_g.Z[f], k.Flasche, m.Hoch[i] < 0);
+            t += _r.GehStunden(mi, m.Laenge[i], m.Hoch[i]) * _r.BodenMal(Math.Max(_g.Fels[f], _g.Eis[f]), x.Boden, tief, fertig) * _r.GangartZeit(gang, mi, _g.Z[f]) * _r.HoeheMal(_g.Z[f], k.Flasche, m.Hoch[i] < 0);
         }
         return t * _r.LastZeit(last) * k.GehZeit;
     }
@@ -359,10 +359,10 @@ public sealed partial class Fernblick
     private double Kletterzeit(Kopf k, Form m, Feldlage[] l, int i, double summe, Seilart art, bool abwaerts, Gangart gang, bool spur, double last)
     {
         int f = m.Feld[i], fels = _g.Fels[f], eis = _g.Eis[f]; ref var x = ref l[i]; double an = x.An, min = 0;
-        if (an < 1) min += (1 - an) * _r.KletterMinuten(art, fels) * _r.JahrMal(_s.Jahr) * (gang == Gangart.Normal ? 1 : _r.GangartZeit(gang, _r.MischFels.Fels * k.Koennen[(int)Faehigkeit.Fels] + _r.MischFels.Ausdauer * k.Koennen[(int)Faehigkeit.Ausdauer]));
+        if (an < 1) min += (1 - an) * _r.KletterMinuten(art, fels) * _r.JahrMal(_s.Jahr) * (gang == Gangart.Normal ? 1 : _r.GangartZeit(gang, _r.MischFels.Fels * k.Koennen[(int)Faehigkeit.Fels] + _r.MischFels.Ausdauer * k.Koennen[(int)Faehigkeit.Ausdauer], _g.Z[f]));
         if (an > 0)
         {
-            double geraet = eis >= _r.EisgeraeteAb ? k.G.Ausstattung[Teil.Eisgeraete]?.Werte.EisZeit ?? _r.OhneEisgeraeteZeit : _r.JahrMal(_s.Jahr), z = _r.KletterMinuten(art, eis) * geraet * (gang == Gangart.Normal ? 1 : _r.GangartZeit(gang, _r.MischEis.Eis * k.Koennen[(int)Faehigkeit.Eis] + _r.MischEis.Ausdauer * k.Koennen[(int)Faehigkeit.Ausdauer]));
+            double geraet = eis >= _r.EisgeraeteAb ? k.G.Ausstattung[Teil.Eisgeraete]?.Werte.EisZeit ?? _r.OhneEisgeraeteZeit : _r.JahrMal(_s.Jahr), z = _r.KletterMinuten(art, eis) * geraet * (gang == Gangart.Normal ? 1 : _r.GangartZeit(gang, _r.MischEis.Eis * k.Koennen[(int)Faehigkeit.Eis] + _r.MischEis.Ausdauer * k.Koennen[(int)Faehigkeit.Ausdauer], _g.Z[f]));
             if (_firn[f] || _eis[f]) z *= _r.SchneeMal(x.Tief, spur); if (x.Firn) z *= _r.FirnMal(eis, abwaerts); if (_firn[f] || _eis[f]) z *= _r.FlachMal(eis, abwaerts, m.St.LaengeM, m.St.Hoehenmeter); min += an * z;
         }
         return min / 60 * m.St.LaengeM / 100 * _r.SummeZeit(summe) * _r.HoeheMal(_g.Z[f], k.Flasche, true) * _r.LastZeit(last) * (abwaerts ? _r.AbkletternZeit : 1) * k.KletterZeit;
