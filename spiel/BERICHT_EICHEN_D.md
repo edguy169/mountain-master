@@ -38,6 +38,14 @@ Stand 27.12.2026, mit den Punkten 1 bis 21. Gemessen mit den neuesten Karten und
 | 20 | Zeitschätzung des Leiters | berichtigt | Fertig |
 | 21 | Schnell gehen im Kern | eingebaut, nichts Sichtbares | Fertig |
 
+## Schlussprüfung
+
+Ein Gesamtlauf, 966 Prüfungen. 962 grün, 4 rot.
+
+- Zwei waren schon vor dieser Runde rot (Kindheit in den sieben Regionen, Gegend vom Blatt).
+- Eine liegt nur daran, dass der Gesamtlauf aus einem kopierten Ordner lief (Sauerstoff abgeben). Vom richtigen Ort aus ist sie grün.
+- Die vierte misst, ob die Welt nach 50 Jahren langsamer läuft. Im Gesamtlauf rot (304 auf 509 Millisekunden), einzeln wiederholt grün. Die Messung schwankt stark (beim zweiten Mal 846 Millisekunden am Anfang), deshalb ist eine leichte Verlangsamung nicht sicher ausgeschlossen.
+
 ## Berge mit Ziel
 
 Oben zählt Mitglieder. „Tote“ zählt bei Expeditionen alle samt Hochträgern, „Mitglieder“ nur diese. „Vorher“ ist der Stand vor den Nachträgen (Punkte 13 bis 21).
