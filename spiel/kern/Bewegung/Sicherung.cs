@@ -21,7 +21,17 @@ public readonly record struct Sturzausgang(double Heil, double Leicht, double Sc
 /// <param name="Haelt">Chance, dass eines einen Sturz hält.</param>
 /// <param name="StandHaelt">Hält der Punktstand, wenn alle ausreißen? Er hängt an zwei Teilen.</param>
 /// <param name="StundenDazu">So viel länger (oder unter 0 kürzer) als in der normalen Kletterzeit dauert das Sichern je Seillänge.</param>
-public readonly record struct Zwischensicherung(int Teile, double Haelt, double StandHaelt, double StundenDazu);
+public readonly record struct Zwischensicherung(int Teile, double Haelt, double StandHaelt, double StundenDazu)
+{
+    /// <summary>
+    /// So lange dauert eine gesicherte Stelle mit diesem Sichern. Was er sich mehr nimmt, kommt ganz dazu. Nimmt er sich weniger, spart er denselben Anteil von dem, was das Sichern überhaupt kostet, also vom Abstand zwischen gesichert und gleichzeitig (EICHEN-F).
+    /// Feste Minuten abzuziehen ließ das Sichern bei guten Kletterern ganz verschwinden. ANNAHME: Halb so lange sichern heißt, halb so viel Zeit dafür.
+    /// </summary>
+    /// <param name="laengen">Wie viele Seillängen die Stelle hat.</param>
+    /// <param name="normal">Stunden fürs übliche Sichern einer Seillänge.</param>
+    public double Dauert(double gesichert, double gleichzeitig, double laengen, double normal) =>
+        StundenDazu >= 0 ? Math.Max(gleichzeitig, gesichert + StundenDazu * laengen) : gleichzeitig + Math.Max(0, gesichert - gleichzeitig) * Math.Max(0, 1 + StundenDazu / normal);
+}
 
 /// <summary>Sichern, Stürze und was sie hält (S3.2, P37, P99, P124). Gerechnet werden Chancen, gewürfelt wird in <see cref="Unterwegs"/>.</summary>
 public sealed class Sicherung

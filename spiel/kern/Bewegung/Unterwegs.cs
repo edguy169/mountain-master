@@ -151,7 +151,7 @@ public sealed partial class Unterwegs
         {
             // Das übliche Sichern steckt schon in der Zeit. Schneller als gleichzeitig am Seil geht es nie (Annahme)
             double schnellstens = Rechnung.KletterStunden(leute[vorn], st, stand[vorn], Seilart.Gleichzeitig, tag, uhr, wie.Abwaerts, wie.Gangart, spur, last[vorn]);
-            stunden = Math.Max(schnellstens, stunden + z.StundenDazu * st.LaengeM / _r.Sichern.SeillaengeM);
+            stunden = z.Dauert(stunden, schnellstens, st.LaengeM / _r.Sichern.SeillaengeM, _r.Sichern.Normal / 60);
             // Auch von den Haken zum Sichern bleibt ein Teil stecken, aber nur, wo er selbst welche schlagen muss
             if (Rechnung.Stecken is { } stecken && Ausstattung.Beste(leute, Teil.Felssicherung) is { } fs)
                 foreach (var g in st.Glieder)

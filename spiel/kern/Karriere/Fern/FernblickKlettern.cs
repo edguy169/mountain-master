@@ -123,7 +123,7 @@ public sealed partial class Fernblick
                     p[i] = klemmen ? new Steiger { Klappt = 1, Griff = Rutscht(k[i], m), Aus = Faellt(new Zwischensicherung(0, 0, 1, 0), sg!, 0) } : new Steiger { Klappt = _r.Klappt(s, gang), Sturz = _r.Sturz(s, gang), Griff = quer ? Griff_(s) : 0, Aus = quer ? fall : default, Mit = quer };
                     if (!klemmen) t = Math.Max(t, Kletterzeit(k[i], m, l, feld[i], s, art, abwaerts, gang, spur, last[i]));
                 }
-                t = Math.Max(Kletterzeit(k[vorn], m, l, feld[vorn], sv, Seilart.Gleichzeitig, abwaerts, gang, spur, last[vorn]), t + zw.StundenDazu * m.St.LaengeM / _r.Sichern.SeillaengeM);
+                t = zw.Dauert(t, Kletterzeit(k[vorn], m, l, feld[vorn], sv, Seilart.Gleichzeitig, abwaerts, gang, spur, last[vorn]), m.St.LaengeM / _r.Sichern.SeillaengeM, _r.Sichern.Normal / 60);
                 if (n > 2) t *= _r.ZuDrittMal; if (nach) t *= Nachzug(k); if (ziehen && !quer) t += _r.ZiehenStunden * (n - 1);
             }
             Zusammen(z, p, vorn, abwaerts, art == Seilart.OhneSeil, t + um, 1, art == Seilart.Gesichert);

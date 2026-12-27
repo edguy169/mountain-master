@@ -28,3 +28,23 @@ Stand: in Arbeit.
 | Manaslu | 22 Abgänge | 7 Abgänge | 6 |
 
 Unglücke wie 2014 am Everest (16 Tote) kann die eigene Expedition nur mit entsprechend vielen Trägern erleben, denn damals waren viele Mannschaften gleichzeitig im Eisbruch. Die anderen Mannschaften am Berg trifft es hier noch nicht.
+
+## 3. Eiger 1974
+
+**Es war die Rechnung, nicht die Karte.** Wer mindestens zwei Punkte besser ist als die Stelle, nimmt sich weniger Zeit fürs Sichern. Das Spiel zog dafür feste Minuten ab, beim schnellen Gehen mehr, als das Sichern überhaupt kostet. Gesichert klettern dauerte dann genauso lang wie gleichzeitig am Seil, Sichern war umsonst.
+
+**Richtiggestellt:** Wer halb so lange sichert, spart die halbe Zeit, die das Sichern kostet (Abstand zwischen gesichert und gleichzeitig). Wer länger sichert (schwere Stelle), bekommt wie bisher die festen Minuten dazu. **Annahme:** der gleiche Anteil.
+
+| Eiger-Nordwand 1974 zu zweit, schnell, hinauf | vorher | jetzt | Konzept |
+|---|---|---|---|
+| Können 8 | 6,8 h | 8,2 h | Formel 8:10, echt 10 |
+| Everest ab Südsattel 1978, Können 9 | 8,2 h | 8,2 h | rund 8 h |
+
+| Teams oben (1000 bis 4000 Touren) | vorher | jetzt | Ziel |
+|---|---|---|---|
+| Eiger-Nordwand nur Können 6 | 16 % | 15 % | 15 % |
+| Eiger-Nordwand nur Können 7 | 60 % | 50 % | 40 % |
+| Eiger-Nordwand nur Können 8 | 91 % | 79 % | 70 % |
+| Matterhorn / Mittellegi / Westwand / Nose | 72 / 93 / 58 / 60 % | 69 / 88 / 57 / 60 % | |
+
+Der Eiger rückt damit auch beim Hochkommen näher ans Ziel. Tote bei Können 7 dort jetzt 4,6 statt 3,2 je 100 (Ziel 3), weil man länger in der Wand ist.
