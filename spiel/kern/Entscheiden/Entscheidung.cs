@@ -291,7 +291,8 @@ public sealed class Entscheidung
         {
             if (andere.GefahrAllein > andere.Grenze) return s.GefahrZusammen <= GrenzeRettung(p, s.Naehe, s.Ziel);
             if (konkurrenten || p.Vertrauen(o) < (p.Wesen.Hat(Wesen.Misstrauisch) ? 40 : 30)) return false;
-            if (s.TempoDerAnderen < .8 || s.IhrSchwaechster <= -2) return false;
+            // Teamspieler und Treue bleiben beim Schwächeren, ein langsameres Tempo ist für sie kein Grund zum Nein (EICHEN-F, Auftraggeber)
+            if (s.TempoDerAnderen < .8 && !p.Wesen.Hat(Wesen.Teamspieler | Wesen.Treu) || s.IhrSchwaechster <= -2) return false;
             return s.GefahrAllein - s.GefahrZusammen + (p.Vertrauen(o) - 50) / 5 - (p.Wesen.Hat(Wesen.Unabhaengig) ? 5 : 0) + (p.Wesen.Hat(Wesen.Gesellig | Wesen.Teamspieler) ? 5 : 0) >= 5;
         }
         return (Will(a, b, vonA, vonB) || vonA.GefahrAllein > vonA.Grenze, Will(b, a, vonB, vonA) || vonB.GefahrAllein > vonB.Grenze);

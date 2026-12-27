@@ -34,6 +34,25 @@ public static class TeamsMiteinanderTests
     }
 
     [Pruefung]
+    public static void Teamspieler_bleiben_beim_Schwaecheren()
+    {
+        // Die erste Seilschaft ist die mit diesem Charakter, die zweite ist gleich stark oder eine Stufe schwächer
+        (int Zusammen, int Gewartet) Messe(string wesen, int stufe)
+        {
+            using var k = TeamHilfe.Kern(); int zusammen = 0, gewartet = 0;
+            for (int i = 0; i < 20; i++)
+            {
+                k.Wuerfel.Seed($"beibleiben|{i}"); k.BaueWelt(1966, 9 + i); var tag = GuterTag(k, Juli.AddDays(i)); var x = k.BeginneMitAnderen(tag, false); var a = Leute(k, 2, 6, wesen); var b = Leute(k, 2, stufe, Neutral); k.LegeTeamAn(a, Mittellegi, tag, beginn: Um(tag, 3)); k.LegeTeamAn(b, Mittellegi, tag, beginn: Um(tag, 3.05)); MoegenSich(k, a, b, 85);
+                bool z = false; x.NachSchritt = (_, _) => z |= x.Zusammen.Any(v => !v.Hilft); Bis(k, Um(tag, 24 * 6)); if (z) zusammen++; gewartet += x.Beigeblieben; k.BeendeMitAnderen();
+            }
+            return (zusammen, gewartet);
+        }
+        var treu = Messe("TEAM_PLAYER", 5); var ich = Messe("SELFISH", 5); var lose = Messe("TEAM_PLAYER", 6); var allein = Messe("SELFISH", 6);
+        Console.WriteLine($"       mit Schwächeren zusammen: Teamspieler {treu.Zusammen}, Egoist {ich.Zusammen} von 20; unterwegs gewartet: Teamspieler {lose.Gewartet} mal, Egoist {allein.Gewartet} mal");
+        Ist.Wahr(treu.Zusammen > ich.Zusammen, "der Teamspieler bleibt beim Schwächeren, der Egoist zieht davon"); Ist.Wahr(lose.Gewartet > 0, "vorne wartet der Teamspieler"); Ist.Gleich(0, allein.Gewartet, "der Egoist wartet nicht");
+    }
+
+    [Pruefung]
     public static void Der_Spieler_wird_gefragt()
     {
         using var k = TeamHilfe.Kern(); int gefragt = 0, ja = 0;

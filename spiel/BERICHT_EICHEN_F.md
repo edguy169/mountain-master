@@ -100,3 +100,23 @@ Die einzelne Länge passt: meistens kommt man durch. Dass es sogar etwas mehr si
 **Die halbe Wand ist mit Leitern NICHT fast aussichtslos.** Frei klettert keiner durch, genagelt aber die meisten, bei dreimal so vielen Toten (11 je 100, vor allem Durst beim Abstieg). Grund: Nach der Haken-Tabelle im Konzept zählt beim Nageln nicht mehr, wie schwer der Fels frei wäre, sondern nur die Risse. Am Eiger stecken viele Haken schon. Dass es in EICHEN-E passte, lag daran, dass damals keine Leitern mitkamen.
 
 **Frage.** Soll die halbe Wand auch dann fast aussichtslos sein, wenn man sie nageln kann? Mein Vorschlag: nein. Steckende Haken sind wie gute Risse, und dort hast du schon gesagt, dass es so richtig ist. Deshalb habe ich nichts Zusätzliches gebaut. Wenn doch, braucht es eine neue Regel im Konzept, und die träfe auch die Nose.
+
+## 6. Seilschaften nach Charakter
+
+**Was schon griff.** Kehrt eine Gruppe um und einer will weiter, lassen Teamspieler und Treue die anderen nicht stehen. Die anderen dürfen allein weiter.
+
+**Was nicht griff.** Zwischen zwei Teams, die zusammen unterwegs sein könnten, spielte der Charakter beim Tempo keine Rolle. War die andere Seilschaft unter 80 % so schnell, sagte auch ein Teamspieler nein. Gingen zwei lose zusammen, zog die vordere einfach davon.
+
+**Gebaut** (`Entscheidung.Zusammen`, `Begegnung.Beiihnen`):
+
+- Teamspieler und Treue lehnen eine langsamere Seilschaft nicht mehr wegen des Tempos ab. Die übrigen Gründe für ein Nein bleiben: zu wenig Vertrauen, oder der Schwächste der anderen kommt die schwerste Stelle um 2 Punkte nicht hinauf.
+- Gehen zwei Seilschaften lose zusammen und ist die eines Teamspielers oder Treuen voraus, wartet sie, bis die andere nachkommt.
+
+**Gemessen** (je 20 Versuche am Mittellegigrat, Prüfung `Teamspieler_bleiben_beim_Schwaecheren`):
+
+| | Teamspieler | Egoist |
+|---|---|---|
+| geht mit einer schwächeren Seilschaft zusammen | 6 | 1 |
+| wartet unterwegs auf die andere (gleich starke) | 28 mal | 0 mal |
+
+In der eigenen Gruppe gehen alle Seilschaften wie bisher gemeinsam, im Tempo der langsamsten. Davonziehen kann man dort nur, indem man beim Umkehren der anderen allein weitergeht.

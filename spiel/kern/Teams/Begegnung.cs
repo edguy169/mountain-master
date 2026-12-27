@@ -143,9 +143,23 @@ public sealed partial class Gemeinschaft
             if (v.A != g && v.B != g && !(v.Fest && v.TeamA == t)) continue;
             if (v.KommtUm is not null) { if (v.TeamA.Tour!.Gruppen.Any(x => x.Leute.Any(v.Gaeste.Contains))) { v.KommtUm = null; v.TeamB.Vertreter = v.TeamB.Sprecher(v.B); Bergtour.GehtMit(v.B); } else { if (v.A.Not is null || v.A.Stand != Gruppenstand.Unterwegs) Trenne(v); continue; } }
             bool platz = !v.Hilft && ReferenceEquals(weg, g.Weg) && g.Stelle > stelle && g.Stelle <= weg.Stellen.Count && weg.Stellen[g.Stelle - 1].Ort is >= 0 and var o && _g.Orte[o].Art is "huette" or "lager", vorbei = v.A.Stand != Gruppenstand.Unterwegs || !v.Fest && v.B.Stand != Gruppenstand.Unterwegs;
-            if (!v.Fest) { if (platz || vorbei || v.A.Abwaerts != v.B.Abwaerts || v.A.Umgekehrt != v.B.Umgekehrt || Abstand(v.A.Feld, v.B.Feld) > 2 * R.RufweiteM) Trenne(v); else AnsSeil(v); continue; }
+            if (!v.Fest) { if (!platz && !vorbei) Beiihnen(v, g); if (platz || vorbei || v.A.Abwaerts != v.B.Abwaerts || v.A.Umgekehrt != v.B.Umgekehrt || Abstand(v.A.Feld, v.B.Feld) > 2 * R.RufweiteM) Trenne(v); else AnsSeil(v); continue; }
             var bei = v.TeamA.Tour!.Gruppen.Where(x => x.Leute.Any(v.Gaeste.Contains)).ToArray(); if (platz && v.A == g || bei.Length != 1 || bei[0] != v.A || vorbei) Trenne(v);
         }
+    }
+
+    /// <summary>So oft wartete eine Seilschaft voraus auf die andere, weil ihr Führer ein Teamspieler oder treu ist.</summary>
+    public int Beigeblieben { get; private set; }
+
+    /// <summary>
+    /// Teamspieler und Treue bleiben beim Schwächeren (EICHEN-F, Auftraggeber): Gehen zwei Seilschaften lose zusammen und ist ihre voraus, warten sie, bis die andere nachkommt. Alle anderen dürfen davonziehen.
+    /// </summary>
+    private void Beiihnen(Verbund v, Berggruppe g)
+    {
+        if (v.A != g && v.B != g) return; var (team, er) = v.A == g ? (v.TeamA, v.B) : (v.TeamB, v.A);
+        if (g.Stand != Gruppenstand.Unterwegs || g.Stelle <= er.Stelle || er.Jetzt <= g.Jetzt || g.Abwaerts != er.Abwaerts || g.Umgekehrt != er.Umgekehrt || !g.Lebende.Any()) return;
+        var chef = team.Sprecher(g); if (!chef.Lebt || !chef.Jetzt(g.Jetzt).Wesen.Hat(Wesen.Teamspieler | Wesen.Treu)) return;
+        Beigeblieben++; team.Tour!.Bleibt(g, (er.Jetzt - g.Jetzt).TotalHours);
     }
 
     /// <summary>Fest wird es erst, wenn man zusammen am Seil geht (P170). Kommen lose verbundene Gruppen an eine Kletterstelle, an der das für einen besser ist, überlegen beide Führer noch einmal.</summary>
