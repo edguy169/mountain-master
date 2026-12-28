@@ -275,7 +275,7 @@ public sealed partial class Fernblick
                 if (e.Geht)
                 {
                     double r = Schlimmster(e, n); bool gut = r < spuertAb, bisher = wahl is not null && sturz < spuertAb;
-                    if (wahl is null || gut && (!bisher || e.Stunden / Math.Max(.01, e.AmEnde) < beste!.Stunden / Math.Max(.01, beste.AmEnde)) || !gut && !bisher && r < sturz)
+                    if (wahl is null || (gut || !bisher) && e.Stunden / Math.Max(.01, e.AmEnde) < beste!.Stunden / Math.Max(.01, beste.AmEnde))
                         (wahl, beste, sturz) = (new Vorgehen { MitHaken = true, Nachziehen = nachziehen, NeueLinie = neuland, Gangart = Gangart.Normal }, e, r);
                 }
             }

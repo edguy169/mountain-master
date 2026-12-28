@@ -223,7 +223,7 @@ public sealed class Vorausschau
                     if (a.Hindernis == Hindernis.Keins)
                     {
                         double r = 0; foreach (var x in a.JeKletterer) r = Math.Max(r, 1 - (1 - x.Sturz) * (1 - x.Fixseil)); bool gut = r < spuertAb, bisher = wie is not null && sturz < spuertAb;
-                        if (wie is null || gut && (!bisher || a.Stunden / Math.Max(.01, a.AmEnde) < b!.Stunden / Math.Max(.01, b.AmEnde)) || !gut && !bisher && r < sturz) (wie, b, sturz) = (v, a, r);
+                        if (wie is null || (gut || !bisher) && a.Stunden / Math.Max(.01, a.AmEnde) < b!.Stunden / Math.Max(.01, b.AmEnde)) (wie, b, sturz) = (v, a, r);
                     }
                 }
             }
