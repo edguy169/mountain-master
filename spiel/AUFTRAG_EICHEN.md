@@ -284,3 +284,4 @@ Antworten des Auftraggebers auf die offenen Punkte aus BERICHT_EICHEN_H.
 4. **Planung rechnet alle Gänge** (wie Punkt 3 der achten Runde), zusammen mit dem, was nach einem Unglück passiert (Verdacht: es geht fast immer weiter).
 5. **Cassin** eigens ansehen (7 % oben, 28 Tote je 100).
 6. **Noch daneben:** Annapurna und Dhaulagiri zu leicht, Rainier zu leicht, Everest zu wenig Tote. Schlechte Einschätzung macht am Everest, K2 und Lhotse kaum einen Unterschied, am Manaslu verkehrt herum. In der Mitte sterben teils mehr als bei Können 4: Ursache prüfen. Vergleichswert Gipfel am Everest ist 22, nicht 50.
+7. **Zu Punkt 3 (Lawinenbreite):** Das betrifft nicht nur Everest und Annapurna, sondern alle Karten. Die beiden sind nur die erste Probe. Vor jeder Entscheidung alle Messberge mit den breiteren Bahnen nachmessen (auch die, die heute passen, etwa Matterhorn und Mont Blanc). Auch prüfen, ob Eisschlag und Steinschlag genauso zu schmal sind.
