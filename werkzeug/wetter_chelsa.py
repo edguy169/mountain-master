@@ -3,7 +3,8 @@ Aufruf: python3 werkzeug/wetter_chelsa.py [--schreiben]
 
 Höhenkorrektur (ANNAHME): CHELSA ist hoch oben zu nass. Faktor je Höhe in HOEHE, dazu GEMESSEN.
 Geprüft (gemessen geteilt durch CHELSA am selben Ort): Rambrong bei der Annapurna 4.435 m 0,85, Abramov im Pamir 3.837 m 0,86,
-Khumbu 4.260 bis 5.035 m 0,25 bis 0,27. Keine Kurve trifft alle, darum hat Khumbu seinen eigenen Wert.
+Khumbu 4.260 bis 5.035 m 0,25 bis 0,27. Keine Kurve trifft alle, darum gilt am Khumbu die gemessene Menge statt eines Faktors
+(EICHEN-K: die Höhentabelle ist an den genauen Messorten bestimmt und vom Lesefehler nicht betroffen, der alte Khumbu-Faktor wirkte aber auf den falschen Ort).
 Rambrong liegt südlich außerhalb der Karte. Am Berg selbst gibt CHELSA weniger an als dort.
 Die Werte ändern nur die Menge (schnee_mal je Monat), nicht wie oft es schlecht ist oder stürmt (das ist eigens gemessen).
 Je Zone gilt der Wert für die Bezugshöhe (übliche Höhe der Ziele, höchstens 4.500 m). Im Spiel wird der Schnee mit derselben Tabelle höher weniger und tiefer mehr.
@@ -15,7 +16,8 @@ text=open(R+'daten/wetter.json',encoding='utf-8-sig').read();W=json.loads(text);
 M=json.load(open(R+'daten/massivliste.json',encoding='utf-8-sig'));P=json.load(open(R+'spiel/wetter/massive_punkte.json'))
 HOEHE=[[2500,1],[4500,0.85],[5500,0.65],[6500,0.45],[8000,0.35]];
 # Wo nahe gemessen ist und die Tabelle weit daneben liegt, gilt die Messung: Khumbu liegt im Regenschatten (Pheriche .27, Pyramide .25, Namche .77 von CHELSA)
-GEMESSEN={'KHUMBU_MAHALANGUR_HIMAL':0.35};BEZUG_HOECHSTENS=4500
+GEMESSEN={'KHUMBU_MAHALANGUR_HIMAL':520}  # mm im Jahr auf Bezugshöhe: Mittel aus Pheriche 463 und Pyramid 446 bis 587 (ANNAHME für die ganze Zone)
+BEZUG_HOECHSTENS=4500
 hf=lambda h:float(np.interp(h,[a for a,b in HOEHE],[b for a,b in HOEHE]))
 massiv={}
 for k,v in P.items():massiv.setdefault(int(k.split('_')[1]),[]).extend(v)
@@ -38,7 +40,7 @@ def gerechnet(k,h,jahre=4):
     return s/jahre
 neu={}
 for k,v in mm.items():
-    bezug=min(BEZUG_HOECHSTENS,float(np.percentile(hoehen.get(k,[2000]),60)));bezug=int(round(bezug,-1));soll=np.mean(v,0)*GEMESSEN.get(k,hf(bezug));ist=gerechnet(k,bezug)
+    bezug=min(BEZUG_HOECHSTENS,float(np.percentile(hoehen.get(k,[2000]),60)));bezug=int(round(bezug,-1));roh=np.mean(v,0);soll=roh*(GEMESSEN[k]/roh.sum() if k in GEMESSEN else hf(bezug));ist=gerechnet(k,bezug)
     mal=[round(float(np.clip(soll[m]/max(ist[m],1),.03,12)),3) for m in range(12)]
     neu[k]=(mal,bezug,soll,ist)
 print(len(neu),'von',len(Z),'Zonen neu')
@@ -51,6 +53,7 @@ if '--schreiben' in sys.argv:
         if a and a[1] in Z:zone=a[1]
         if zone not in neu:continue
         l=re.sub(r'"_?schnee_mal":\s*(\[[^\]]*\]|"(?:[^"\\]|\\.)*"),?\s*',"",l)
+        l=re.sub(r'"hoehe_bezug":\s*\d+,?\s*',"",l)
         if '"niederschlag":' in l:
             mal,h=neu[zone][:2];l=re.sub(r'("niederschlag":\s*\[[^\]]*\]),',lambda x:x[1]+f', "hoehe_bezug": {h}, "schnee_mal": {json.dumps(mal)},',l,count=1)
         zeilen[i]=l
