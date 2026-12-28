@@ -268,3 +268,5 @@ Antworten des Auftraggebers auf die offenen Punkte aus BERICHT_EICHEN_H.
 6. **Stile getrennt eichen.** Mit und ohne Flaschensauerstoff sind zwei verschiedene Vorhaben, ebenso frei und mit Leitern an großen Wänden. Eigene Zielwerte, getrennte Messung, nie in eine Quote mischen. Gilt an allen Bergen, wo beides vorkommt. Welche echten Werte je Stil fehlen oder geschätzt sind, im Bericht nennen.
 7. **Lange Wände (Cassin):** zu wenige Nächte eingeplant, beheben.
 8. **Hochträger am Everest:** Ursache der zu wenigen Toten finden und beheben.
+
+9. **Nachtrag: Können heißt nicht mehr Risiko.** Wie viel Gefahr einer in Kauf nimmt, hängt nur am Charakter (waghalsig, vorsichtig usw.). Was für ihn gefährlich ist, hängt am Können. Bei gleichem Charakter darf besseres Können nie zu mehr angenommener Gefahr führen (auch nicht bei Planung, Umkehrzeit, Nächten, Wetter, Sauerstoff, Lawinenhang). Alle Entscheidungen darauf prüfen und je Messberg mit steigendem Können bei gleichem Charakter nachmessen.
