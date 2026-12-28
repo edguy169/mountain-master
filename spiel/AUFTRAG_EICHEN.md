@@ -303,3 +303,5 @@ Regel dazu (28.12.): Schwerkraft wirkt immer, es gibt also jederzeit eine Grundg
 5. **Cassin.** Zwei starke Leute sterben, weil die Planung nicht zur echten Dauer passt. Ursache finden und beheben, ohne Sonderregel für den Berg.
 6. **Eisabbruch auf allen Karten** samt Regel zu Tageszeit, Sonnenseite und Schmelze (Abschnitt "Vorgemerkt am 28.12.2026"). Zuerst an K2, Annapurna und Everest prüfen. Alle Karten erst neu rechnen, wenn diese drei stimmen, dann Breite und Abbrüche in einem Durchgang. Aufwand und nötige Schlüssel im Bericht nennen.
 7. Danach die offenen Restabweichungen (Urteilsvermögen wirkt kaum, mittleres Können stirbt teils öfter).
+
+Nachtrag zu EICHEN-K (28.12.2026, Auftraggeber): K2 bis auf Weiteres nicht eichen. Auf der Karte fehlt der Eisabbruch über dem Flaschenhals. Die Karte wird vorerst nicht neu gerechnet, das bleibt für später vorgemerkt.
