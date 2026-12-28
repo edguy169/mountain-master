@@ -1,9 +1,10 @@
 """Niederschlag je Wetterzone aus den CHELSA-Rohwerten in spiel/wetter/ (EICHEN-I). Ersetzt den bisherigen Wert aus GPCP in daten/wetter.json.
 Aufruf: python3 werkzeug/wetter_chelsa.py [--schreiben]
 
-Höhenkorrektur (ANNAHME, geprüft an Khumbu, Annapurna und Pamir): CHELSA ist über rund 2.500 m zu nass. Faktor je Höhe in HOEHE.
-Geprüft (gemessen / gerechnet in mm je Jahr): Namche 3.500 m 992/1.035, Pheriche 4.260 m 463/1.126, Pyramide 5.035 m 446/1.050,
-Rambrong (Annapurna) 4.435 m 3.497/2.500, Abramov (Pamir) 3.837 m 750/650. Keine Kurve trifft Khumbu und Annapurna zugleich, diese liegt dazwischen.
+Höhenkorrektur (ANNAHME): CHELSA ist hoch oben zu nass. Faktor je Höhe in HOEHE, dazu GEMESSEN.
+Geprüft (gemessen geteilt durch CHELSA am selben Ort): Rambrong bei der Annapurna 4.435 m 0,85, Abramov im Pamir 3.837 m 0,86,
+Khumbu 4.260 bis 5.035 m 0,25 bis 0,27. Keine Kurve trifft alle, darum hat Khumbu seinen eigenen Wert.
+Rambrong liegt südlich außerhalb der Karte. Am Berg selbst gibt CHELSA weniger an als dort.
 Die Werte ändern nur die Menge (schnee_mal je Monat), nicht wie oft es schlecht ist oder stürmt (das ist eigens gemessen).
 Je Zone gilt der Wert für die Bezugshöhe (übliche Höhe der Ziele, höchstens 4.500 m). Im Spiel wird der Schnee mit derselben Tabelle höher weniger und tiefer mehr.
 Je Massiv zählen die 9 Punkte am nächsten an jedem seiner Ziele, nicht die ganze Karte."""
@@ -12,7 +13,9 @@ import numpy as np
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')+'/'
 text=open(R+'daten/wetter.json',encoding='utf-8-sig').read();W=json.loads(text);Z=W['zonen']
 M=json.load(open(R+'daten/massivliste.json',encoding='utf-8-sig'));P=json.load(open(R+'spiel/wetter/massive_punkte.json'))
-HOEHE=[[2500,1],[3500,0.8],[4500,0.6],[5500,0.45],[6500,0.35],[8000,0.3]];BEZUG_HOECHSTENS=4500
+HOEHE=[[2500,1],[4500,0.85],[5500,0.65],[6500,0.45],[8000,0.35]];
+# Wo nahe gemessen ist und die Tabelle weit daneben liegt, gilt die Messung: Khumbu liegt im Regenschatten (Pheriche .27, Pyramide .25, Namche .77 von CHELSA)
+GEMESSEN={'KHUMBU_MAHALANGUR_HIMAL':0.35};BEZUG_HOECHSTENS=4500
 hf=lambda h:float(np.interp(h,[a for a,b in HOEHE],[b for a,b in HOEHE]))
 massiv={}
 for k,v in P.items():massiv.setdefault(int(k.split('_')[1]),[]).extend(v)
@@ -35,7 +38,7 @@ def gerechnet(k,h,jahre=4):
     return s/jahre
 neu={}
 for k,v in mm.items():
-    bezug=min(BEZUG_HOECHSTENS,float(np.percentile(hoehen.get(k,[2000]),60)));bezug=int(round(bezug,-1));soll=np.mean(v,0)*hf(bezug);ist=gerechnet(k,bezug)
+    bezug=min(BEZUG_HOECHSTENS,float(np.percentile(hoehen.get(k,[2000]),60)));bezug=int(round(bezug,-1));soll=np.mean(v,0)*GEMESSEN.get(k,hf(bezug));ist=gerechnet(k,bezug)
     mal=[round(float(np.clip(soll[m]/max(ist[m],1),.03,12)),3) for m in range(12)]
     neu[k]=(mal,bezug,soll,ist)
 print(len(neu),'von',len(Z),'Zonen neu')
