@@ -91,6 +91,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | EICHEN-G | Berge eichen, sechste Runde (S4e). Reste aus der fünften Runde, dann mehrere Routen je Berg. Auftrag `spiel/AUFTRAG_EICHEN.md`, sechste Runde | Fertig. Reste a bis f und mehrere Routen je Berg, Bericht `spiel/BERICHT_EICHEN_G.md`. Wartet auf Antworten zu den fünf Fragen im Bericht (28.12.2026) |
 | EICHEN-H | Berge eichen, siebte Runde (S4e), ohne die offenen Fragen. Auftrag `spiel/AUFTRAG_EICHEN.md`, siebte Runde | Fertig. Bericht in spiel/BERICHT_EICHEN_H.md, offene Fragen dort mit Vorschlag. |
 | EICHEN-I | Offen (28.12.): neues Wetter, Planungsfehler, Umkehrzeit, Stile getrennt | Fertig bis auf Punkte 3, 6, 8 (Fragen in spiel/BERICHT_EICHEN_I.md) |
+| EICHEN-K | Wetter, Schmelze, Charakter am Gipfeltag, Cassin-Messungen (28.12.) | Teilweise: Umkehr-Frage, Todesfall-Vorschlag und Karten offen (spiel/BERICHT_EICHEN_K.md) |
 | EICHEN-J | Breite, Sauerstoff, Engstellen, Charakter, Lawinen Annapurna (28.12.) | Teilweise: Wetter am falschen Ort gefunden, Planung und Restabweichungen offen (spiel/BERICHT_EICHEN_J.md) |
 | EICHEN-J | Berge eichen, neunte Runde (S4e). Auftrag `spiel/AUFTRAG_EICHEN.md`, neunte Runde | Offen (28.12.2026) |
 | EICHEN-K | Berge eichen, zehnte Runde (S4e). Auftrag `spiel/AUFTRAG_EICHEN.md`, zehnte Runde | Offen (28.12.2026) |
