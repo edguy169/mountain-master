@@ -316,11 +316,13 @@ public sealed class Stellenrechnung
     public double FixseilStunden(Geher wer, Stelle st, DateOnly tag, double uhr, bool abwaerts, double? last = null)
     {
         double m = R.SeilMischung(wer.Koennen(Faehigkeit.Ausdauer), wer.Koennen(Faehigkeit.Kraft)), t = 0;
+        // Wem die Stelle leicht fällt, der ist am Seil nicht langsamer als ohne: Er klettert einfach und hängt sich nur ein (EICHEN-H, wie beim Haken)
+        double leicht = st.Klettern ? Math.Min(1, R.SummeZeit(Summe(wer, st, tag, uhr, abwaerts).Summe) * R.JahrMal(Jahr)) : 1;
         foreach (var g in st.Glieder)
         {
             int f = g.Feld, w = Schwerster(f);
             double x = G.Steil[f] <= R.Fixseil.SteilAb || w < 3 ? R.GehStunden(m, g.LaengeM, Math.Abs(g.Hoehenmeter)) * R.BodenMal(2, Untergrund.Fest, Schneestufe.Keiner, false) * R.HoeheMal(G.Z[f], wer.Koerper.Flasche, false)
-                : R.KletterMinuten(Seilart.OhneSeil, w) / 60 * g.LaengeM / 100 * R.HoeheMal(G.Z[f], wer.Koerper.Flasche, true);
+                : R.KletterMinuten(Seilart.OhneSeil, w) * leicht / 60 * g.LaengeM / 100 * R.HoeheMal(G.Z[f], wer.Koerper.Flasche, true);
             t += x;
         }
         return t * (abwaerts ? R.Fixseil.HinunterMal : 1) * R.LastZeit(last ?? LastAnteil(wer, st, tag, uhr)) * wer.Koerper.Klettern.Zeit + (abwaerts ? 0 : st.Seilarbeit);
