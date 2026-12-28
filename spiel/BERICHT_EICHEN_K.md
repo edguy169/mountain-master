@@ -40,7 +40,7 @@ Die Schmelzregel hat diese Werte nur wenig verschoben. Auffällig daneben bleibe
 
 ## Charakter
 
-Vier Achttausender, bei gleichem Können.
+Alle Messberge zusammen.
 
 | Charakter | Oben von 100 | Tote von 100 | Nicht zurück je 100 Gipfel |
 |---|---|---|---|
