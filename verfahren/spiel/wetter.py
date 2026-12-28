@@ -4,6 +4,12 @@ from zufall import Zufall
 from datetime import date,timedelta
 W=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../daten/wetter.json'),encoding='utf8'));Z=W['zonen'];LAGEN={}
 for k,z in Z.items():LAGEN.setdefault(z['grosswetterlage'],[]).append(k)
+def hoehenfaktor(h):
+    T=W['niederschlag']['hoehenfaktor']
+    if h<=T[0][0]:return T[0][1]
+    for (a,x),(b,y) in zip(T,T[1:]):
+        if h<=b:return x+(y-x)*(h-a)/(b-a)
+    return T[-1][1]
 def mittel(lage,was,m):return sum(Z[k][was][m] for k in LAGEN[lage])/len(LAGEN[lage])
 def phasen(lage,saat,start,tage):
     """Liste (Beginn in Tagen, Ende, Art, Stärke 0 bis 1, Temperatur). Dieselbe Saat gibt immer dasselbe Wetter."""
@@ -42,7 +48,10 @@ def schritt(zone,hoehe,tag,s,ph,r):
     nass=art!='gut' and r.random()<(N['in_der_sturmphase'] if art=='sturm' else N['chance_je_schritt']['grund']+N['chance_je_schritt']['niederschlag']*z['niederschlag'][m])
     mo=z.get('monsun');leicht=art=='gut' and s>0 and mo is not None and mo['chance'][m]>0 and r.random()<mo['chance'][m]        # im Monsun schneit es auch in guten Phasen fast jeden Nachmittag kurz (W2)
     warm=t+6.5*(km-W['gewitter']['null_grad_grenze_mindestens_m']/1000)>0;blitz=s>0 and warm and r.random()<W['gewitter']['gut' if art=='gut' else 'schlecht']*z['niederschlag'][m];nass=nass or blitz
-    a=r.uniform(*N['cm_schnee']['sturm' if art=='sturm' or blitz else 'normal'])*(.3+.8*z['niederschlag'][m])*(mo['menge_mal'][m] if mo else 1)*(lambda f:f[m] if isinstance(f,list) else f)(z.get('schnee_mal',1)) if nass else N['monsun_leicht'] if leicht else 0;nass=nass or leicht
+    hm=hoehenfaktor(hoehe)/hoehenfaktor(z['hoehe_bezug']) if z.get('hoehe_bezug') else 1
+    a=r.uniform(*N['cm_schnee']['sturm' if art=='sturm' or blitz else 'normal'])*(.3+.8*z['niederschlag'][m])*(mo['menge_mal'][m] if mo else 1)*(lambda f:f[m] if isinstance(f,list) else f)(z.get('schnee_mal',1))*hm if nass else N['monsun_leicht']*hm*(lambda f:f[m] if isinstance(f,list) else f)(z.get('schnee_mal',1)) if leicht else 0
+    if (nass or leicht) and z.get('hoehe_bezug'):a=max(1,a)
+    nass=nass or leicht
     nebel=art!='gut' and not nass and r.random()<W['nebel_chance_bei_schlechtem_wetter_ohne_niederschlag']
     regen=round(a) if nass and t>=N['schnee_unter_grad'] else 0;von,bis=schauer(z,m,art,blitz,leicht,regen,r) if leicht or regen else (0,8)
     return dict(grad=round(t,1),wind=round(v),stufe=stufe(v),gefuehlt=round(gefuehlt(t,v),1),regen_mm=regen,schnee_cm=round(a) if nass and t<N['schnee_unter_grad'] else 0,gewitter=blitz,nebel=nebel,phase=art,von=von,bis=bis)
