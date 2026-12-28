@@ -17,15 +17,15 @@ public sealed partial class Bergtour
         foreach (int i in g.Nachtplan.Keys.Where(i => i >= g.Stelle).ToArray()) g.Nachtplan.Remove(i); if (g.Abwaerts || g.NurHin || g.NurHinunter || Verlauf.Expedition || g.SeiltAb || g.Leute.Any(l => l.Spieler)) return; var st = g.Auf.Stellen; double ziel = _g.Z[st[^1].FeldBis]; if (ziel < HochAb) return;
         var auf = g.PlanAuf!.StundenAb; var ab = g.PlanAb!; bool AnHuette(int feld) { foreach (int o in _g.OrteAmFeld(feld)) if (_g.Orte[o].Art == "huette") return true; return false; }
         // Wer an einer Hütte losgeht, hat dort schon geschlafen
-        if (auf[0] + ab.Stunden <= (AnHuette(st[0].FeldVon) ? GipfeltagBis : OhneNachtBis)) return; var leute = g.Lebende.ToArray(); var gut = V.GuteZeit(g.Beginn, ziel).Date.AddHours(17);
+        if (Vorsichtig(auf[0] + ab.Stunden) <= (AnHuette(st[0].FeldVon) ? GipfeltagBis : OhneNachtBis)) return; var leute = g.Lebende.ToArray(); var gut = V.GuteZeit(g.Beginn, ziel).Date.AddHours(17);
         // Plätze, an denen sie gut schlafen, und wie weit es vom Gipfel zurück dorthin ist
         var plaetze = new List<int>(); for (int i = 1; i < st.Count; i++) if (V.SichererPlatz(leute, st[i].FeldVon, g.Zelt, gut)) plaetze.Add(i); if (plaetze.Count == 0) return;
         double Zurueck(int i) { double z = _g.Z[st[i].FeldVon]; for (int k = 0; k < g.Ab.Stellen.Count; k++) if (_g.Z[g.Ab.Stellen[k].FeldVon] <= z + 30) return ab.Stunden - ab.StundenAb[k]; return ab.Stunden; }
         // Reicht der nächste Tag von einer Hütte aus für Gipfel und Rückweg, schlafen sie dort und nicht im Zelt weiter oben
-        bool Reicht(int i) => auf[i] + Zurueck(i) <= GipfeltagBis; bool Huette(int i) => AnHuette(st[i].FeldVon);
+        bool Reicht(int i) => Vorsichtig(auf[i] + Zurueck(i)) <= GipfeltagBis; bool Huette(int i) => AnHuette(st[i].FeldVon);
         var stand = leute.Select(l => (A: l.Koerper.Anpassung, K: l.Koerper.Hoehenkrankheit)).ToArray(); (double A, double K)[] Nacht(double z) => leute.Select((l, i) => _k.NachNacht(l.Koerper, stand[i].A, stand[i].K, z)).ToArray();
         int start = g.Stelle, hier = start, ruhe = 0, nacht = 0; bool erste = true;
-        while (nacht < NaechteBis && (hier == 0 && start == 0 || auf[hier] + Zurueck(hier) > GipfeltagBis))
+        while (nacht < NaechteBis && (hier == 0 && start == 0 || Vorsichtig(auf[hier] + Zurueck(hier)) > GipfeltagBis))
         {
             int wahl = -1, notfalls = -1; foreach (int i in plaetze) if (i > hier && _g.Z[st[i].FeldVon] > (hier == 0 ? 0 : _g.Z[st[hier].FeldVon] + 100) && auf[hier] - auf[i] <= TagBis) { if (notfalls < 0) notfalls = i; if (Nacht(_g.Z[st[i].FeldVon]).Max(x => x.K) < _k.KopfwehAb && !(wahl >= 0 && Huette(wahl) && !Huette(i) && Reicht(wahl))) wahl = i; if (wahl == i && Huette(i) && Reicht(i)) break; }
             if (wahl < 0 && !erste && ruhe < RuhetageBis && Nacht(_g.Z[st[hier].FeldVon]).Max(x => x.K) <= stand.Max(x => x.K)) { ruhe++; nacht++; stand = Nacht(_g.Z[st[hier].FeldVon]); g.Nachtplan[hier]++; continue; }

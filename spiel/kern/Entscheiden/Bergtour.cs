@@ -82,7 +82,7 @@ public sealed partial class Bergtour
         // Auf einer Expedition kommt die Medizin aus dem Lager, sonst hat jeder eine Einheit dabei
         if (!Verlauf.Expedition && g.Medizin == 0) g.Medizin = g.Leute.Count; if (!BringtRekord && Rekord is not null && g.Leute.Any(l => l.Wesen.Hat(Wesen.Wetteifernd))) BringtRekord = Rekord(this, g);
         double hoch = 0; foreach (var s in g.Auf.Stellen) hoch = Math.Max(hoch, _g.Z[s.FeldBis]);
-        var gut = V.GuteZeit(g.Beginn, hoch); Plane(g, gut); g.LetztesWetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); g.LetzterKoerper = Koerperstand(g); SetzeUmkehrzeit(g); PlaneNaechte(g);
+        var gut = V.GuteZeit(g.Beginn, hoch); Plane(g, gut); g.LetztesWetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); g.LetzterKoerper = Koerperstand(g); PlaneNaechte(g); SetzeUmkehrzeit(g);
         foreach (var l in g.Leute) if (Verlauf.Teilnehmer.All(t => t.Kletterer != l.Nummer)) Verlauf.Teilnehmer.Add(new Tourteilnehmer(l.Nummer, ReferenceEquals(l, g.Fuehrer) && g.Auftrag ? Tourrolle.Leiter : Tourrolle.Teilnehmer));
         foreach (var l in g.Leute) if (l.HatLuft && (l.Flaschenplan == Flaschenplan.AmGipfeltag && g.Gipfeltag || l.Flaschenplan == Flaschenplan.AbHoehe && _g.Z[g.Feld] >= l.FlascheAbM)) Flasche(g, l);
         if (Erzaehlt(g) && !g.NurHinunter) g.Gedacht = Gedacht?.Invoke(g);
@@ -233,13 +233,15 @@ public sealed partial class Bergtour
     // ---- Umkehrzeit (P177) ------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>
-    /// Ausgemacht wird sie, wenn sie heute noch hinauf und wieder zurück wollen: die Dunkelheit minus Abstieg mit Reserve. Wer oben oder unterwegs schlafen will, braucht keine.
+    /// Jeder bekommt eine, sobald er heute noch hinkommt, auch am Gipfeltag nach einem Biwak (EICHEN-H): die Dunkelheit minus Abstieg mit Reserve.
     /// </summary>
     private void SetzeUmkehrzeit(Berggruppe g)
     {
-        g.Umkehrzeit = null; g.UmkehrGefragt = false; if (g.Abwaerts) return;
-        var (_, dunkel) = V.Hell(g.Jetzt); double hin = g.PlanAuf!.StundenAb[g.Stelle], ab = g.PlanAb!.Stunden; if (g.Jetzt.AddHours(hin + ab) > dunkel) return;
-        var p = Planer(g).Jetzt(g.Jetzt); var t = g.Jetzt.Date.AddHours(Leiten.Umkehrzeit(p, (dunkel - g.Jetzt.Date).TotalHours, ab)); if (t > g.Jetzt.AddHours(hin / 2)) g.Umkehrzeit = t;
+        g.Umkehrzeit = null; g.UmkehrGefragt = false; if (g.Abwaerts || g.Nachtplan.Any(n => n.Key > g.Stelle && n.Value > 0)) return;          // vor einem geplanten Lager ist heute nicht Gipfeltag
+        var (_, dunkel) = V.Hell(g.Jetzt); double roh = g.PlanAuf!.StundenAb[g.Stelle], hin = Vorsichtig(roh), ab = Vorsichtig(g.PlanAb!.Stunden); if (g.Jetzt.AddHours(roh) > dunkel) return;          // heute kommen sie noch nicht hin, sie schlafen vorher
+        // Passt der ganze Abstieg nicht mehr in den Tag, schlafen sie danach, aber nicht höher als heute früh
+        if (g.Jetzt.AddHours(hin + ab) > dunkel) ab = Math.Min(ab, hin);
+        var p = Planer(g).Jetzt(g.Jetzt); var t = g.Jetzt.Date.AddHours(Leiten.Umkehrzeit(p, (dunkel - g.Jetzt.Date).TotalHours, ab)); if (t > g.Jetzt.AddHours(roh / 2)) g.Umkehrzeit = t;
     }
     /// <summary>
     /// Umgekehrt wird zur ausgemachten Zeit, um vor der Dunkelheit zurück zu sein (P177). Dauert der Weg zurück länger als oben drüber und den üblichen Abstieg hinunter, etwa kurz unter dem Ausstieg einer großen Wand, hilft das nicht, und die Zeit gilt nicht (EICHEN-G). ANNAHME
@@ -249,6 +251,9 @@ public sealed partial class Bergtour
         if (g.PlanZurueck is not { } z || g.PlanAuf is not { } auf || g.PlanAb is not { } ab) return false; int an = g.Auf.Stellen.Count - g.Stelle;
         return an >= 0 && an < z.StundenAb.Length && z.StundenAb[an] > auf.StundenAb[g.Stelle] + ab.Stunden;
     }
+    // ANNAHME (EICHEN-H): Lange Tage schätzen sie vorsichtiger. Jede Stunde über acht rechnen sie mit Rasten, Suchen und Müdigkeit um drei Zehntel länger
+    private const double LangerTag = 8, LangerTagMehr = .3;
+    private static double Vorsichtig(double stunden) => stunden + Math.Max(0, stunden - LangerTag) * LangerTagMehr;
     private static Mitglied Planer(Berggruppe g) { if (g.Fuehrer is { Lebt: true } f) return f; Mitglied? b = null; foreach (var l in g.Lebende) if (b is null || l.Wer[Faehigkeit.Fuehrung] > b.Wer[Faehigkeit.Fuehrung]) b = l; return b ?? g.Leute[0]; }
 
     // ---- Melden ------------------------------------------------------------------------------------------------------------------------------------
