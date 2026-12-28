@@ -38,7 +38,7 @@ public static class KaelteTests
             var k = Neu(wer, ("angepasst", 7000)); Regeln.BeginneTour(k, r);
             tun(k, r);
             var s = k.Wie(Zustandsart.ErfroreneZehen);
-            n[(int)s]++; if (k.Tot) n[4]++; kalt += k.Unterkuehlung;
+            n[(int)s]++; if (k.Tot && k.Ursache == Todesursache.Kaelte) n[4]++; kalt += k.Unterkuehlung;
         }
         double P(int i) => 100.0 * n[i] / anzahl;
         return (P(0), P(1), P(2), P(3), P(4), kalt / anzahl);

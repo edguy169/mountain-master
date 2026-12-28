@@ -80,7 +80,9 @@ public sealed class Berggruppe
     /// <summary>Wollen sie die Route frei klettern (P126)? Dann sind Haken zum Hochziehen nur eine Notlösung.</summary>
     /// <remarks>Wer sich einmal hochzieht, für den ist frei für den Rest der Tour vorbei, eine zweite Frage gibt es nicht (P126).</remarks>
     public bool Frei { get => _frei && !Hochgezogen; init => _frei = value; }
-    private readonly bool _frei; internal bool Hochgezogen;
+    private readonly bool _frei; private bool _hochgezogen;
+    /// <summary>Haben sie sich einmal hochgezogen oder gependelt, ist frei vorbei, und jeder darf wieder an die Haken (EICHEN-H).</summary>
+    internal bool Hochgezogen { get => _hochgezogen; set { _hochgezogen = value; if (value) foreach (var l in Leute) l.Geher.NurFrei = false; } }
     /// <summary>War hier noch nie jemand?</summary>
     public bool Neuland { get; init; }
     /// <summary>Ziehen sie ihre Säcke nach?</summary>
