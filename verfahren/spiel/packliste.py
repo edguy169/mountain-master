@@ -19,7 +19,17 @@ def packliste(auf,ab,koennen,jahr,frei=False,art='Alpinstil',haken_stecken=False
     fels=[f for f in weg if g(f,'fels')>0];eis=[f for f in weg if g(f,'eis')>0]
     sichern_f=[f for f in auf if g(f,'fels') and schw-g(f,'fels')<3]
     sichern_e=[f for f in weg if g(f,'eis') and schwe-g(f,'eis')<3]
-    aid=[] if frei or ohne_seil else [f for f in auf if g(f,'fels') and bester-g(f,'fels')<=-1]
+    def braucht_haken(f):
+        # Wie im Spiel (EICHEN-F): bei Fels mit Eis zaehlt die schwaechere Seite zwei Drittel, alte Eisgeraete ziehen ab
+        if g(f,'fels')<=0:return False
+        abzug=0;ger=modelle('Eisgeräte, ein Paar',jahr)
+        if g(f,'eis')>=5 and ger:abzug=(ger[-1]['werte'].get('abzug') or {}).get(str(min(g(f,'eis'),7)),0)
+        def vor(k):
+            sf=k['fels']-g(f,'fels')
+            if g(f,'eis')<=0:return sf
+            se=k['eis']-g(f,'eis')+abzug;return (2*min(sf,se)+max(sf,se))/3
+        return max(vor(k) for k in koennen)<=-1+1e-9
+    aid=[] if frei or ohne_seil else [f for f in auf if braucht_haken(f)]
     # Zeit, grob: frei gesichert 2 Stunden je 100 m, mit Haken nach Tabelle, beides mal Faktor des Jahres
     tempo=1.3 if jahr<1970 else 1.15 if jahr<1980 else 1.05 if jahr<1990 else 1
     fm=modelle('Felssicherung',jahr)[-1]['werte'];h=0
@@ -43,7 +53,8 @@ def packliste(auf,ab,koennen,jahr,frei=False,art='Alpinstil',haken_stecken=False
     if eis or any(g(f,'schnee') and f['steil']>=25 or g(f,'spalten') for f in weg):nimm('Eispickel',n,'Schnee, Eis oder Gletscher')
     if any(g(f,'eis')>=5 for f in auf):nimm('Eisgeräte, ein Paar',n,'Eis ab Wert 5')
     if sichern_f and not ohne_seil:nimm('Felssicherung',vorsteiger,'Fels, an dem gesichert wird')
-    if aid:nimm('Trittleitern und großer Hakenvorrat',vorsteiger,f'{len(aid)} Felder sind für den Besten frei zu schwer')
+    if not frei and not ohne_seil and (aid or any(g(f,'fels')>=3 for f in auf)):   # ohne Schalter Frei sind Leitern dabei (EICHEN-H)
+        nimm('Trittleitern und großer Hakenvorrat',vorsteiger,f'{len(aid)} Felder sind für den Besten frei zu schwer' if aid else 'Ohne den Schalter Frei sind Leitern dabei')
     if fix or aid:nimm('Steigklemmen',n,'Fixseile' if fix else 'Der Zweite steigt am Seil nach')
     if naechte and not lager_aus_material:
         hart=[f for f in auf if f['steil']>=60]
