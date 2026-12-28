@@ -289,7 +289,17 @@ public sealed partial class Expedition
             bool keiner = knapp.Length > 0 && knapp.Length >= pers.Length;
             var wege = pers.Select(p => { var x = Von(p.Nummer); double kosten = Kosten(x, rest, hinunter, b) * irrt[x.Nummer]; return (IReadOnlyList<Moeglichkeit>)new[] { Sicht(b, p, kosten <= 0 ? 9 : x.M.Koerper.Energie / kosten) with { Stunden = rest, Chance = b.Chance * (halb == 0 ? 1 : .6) }, new Moeglichkeit(Was.Umkehren) { Stunden = hinunter * halb / 2, Chance = b.Chance * .2 * halb, ZumZiel = false } }; }).ToArray();
             var be = E.Einigen(pers, wege, pers.Select(p => E.Grenze(p, Umstand(Von(p.Nummer), Letztes, halb > 0))).ToArray(), Lagenart.NeueStelle, pers.FirstOrDefault(p => p.Nummer == fuehrer.Nummer), Gruppenart.Expedition, Rolle(Teamrolle.Kletterchef) is int kc ? pers.FirstOrDefault(p => p.Nummer == kc) : null, auftrag: true, eis: b.Eis);
-            if (keiner || be.Plan != 0 || be.Haltungen.Any(h => h == Haltung.WeigertSich)) { if (halb == 0) { if (Warum(hinauf) == Umkehrgrund.Kraft && !b.Schnell) LegtGipfelseile(t, b, los); foreach (var x in t) LegtFlaschenAb(x); if (t.All(x => !x.M.Lebt)) { Schluss(false, Umkehrgrund.Unfall); return; } /* noch nicht wieder bei Kräften: eine Nacht mehr, wenn die Höhe es zulässt, sonst hinunter */ if (WartetOben(an, t.Count, Warum(hinauf) == Umkehrgrund.Kraft)) { Melde("berg.ruhetag", los, Letztes, dazu: Nr(t)); return; } Schluss(false, Warum(hinauf)); Melde("berg.umkehr", los, Letztes, werte: new[] { Ort(Letztes) }, dazu: Nr(t)); } else Um(los + hinauf / 2, Warum(rest)); return; }
+            // Will das Team umkehren, geht trotzdem allein weiter, wer zu viel will und es sich selbst zutraut. Die anderen drehen um (EICHEN-K Punkt 4, wie bei „Reicht es noch für den Rückweg?“)
+            if (!keiner && (be.Plan != 0 || be.Haltungen.Any(h => h == Haltung.WeigertSich)))
+            {
+                var weiter0 = pers.Where((p, i) => ZuViel(p) && !Von(p.Nummer).M.Spieler && E.Gefahr(p, wege[i][0]) <= E.Grenze(p, Umstand(Von(p.Nummer), Letztes, halb > 0))).Select(p => Von(p.Nummer)).ToArray();
+                if (weiter0.Length > 0 && weiter0.Length < pers.Length)
+                {
+                    foreach (var x in t.Where(x => x.M.Lebt && !weiter0.Contains(x)).ToArray()) { if (halb == 0) LegtFlaschenAb(x); else { Melde("berg.umkehr", los + hinauf / 2, Letztes, werte: new[] { Ort(Letztes + 1) }, dazu: new[] { x.Nummer }); VomGipfel(x, b, hinunter * .6, los + hinauf / 2, t, b.Her is null ? .2 : .5); LegtFlaschenAb(x); } t.Remove(x); }
+                    pers = t.Where(x => x.M.Lebt).Select(Jetzt).ToArray(); be = null!;
+                }
+            }
+            if (keiner || be is not null && (be.Plan != 0 || be.Haltungen.Any(h => h == Haltung.WeigertSich))) { if (halb == 0) { if (Warum(hinauf) == Umkehrgrund.Kraft && !b.Schnell) LegtGipfelseile(t, b, los); foreach (var x in t) LegtFlaschenAb(x); if (t.All(x => !x.M.Lebt)) { Schluss(false, Umkehrgrund.Unfall); return; } /* noch nicht wieder bei Kräften: eine Nacht mehr, wenn die Höhe es zulässt, sonst hinunter */ if (WartetOben(an, t.Count, Warum(hinauf) == Umkehrgrund.Kraft)) { Melde("berg.ruhetag", los, Letztes, dazu: Nr(t)); return; } Schluss(false, Warum(hinauf)); Melde("berg.umkehr", los, Letztes, werte: new[] { Ort(Letztes) }, dazu: Nr(t)); } else Um(los + hinauf / 2, Warum(rest)); return; }
             if (halb == 1) foreach (var x in t.Where(x => kaputt.Contains(x.Nummer))) { x.M.Koerper.Flasche = false; Melde("berg.flasche_kaputt", los + hinauf / 2, Letztes, new[] { x.Nummer }); }
             double ab = halb == 0 ? los : geschlafen ? 4 : los + hinauf / 2;
             foreach (var x in t.Where(x => x.M.Lebt).ToArray()) x.M.Koerper.Energie = Math.Clamp(x.M.Koerper.Energie - form[x.Nummer] * Kraft(x, Letztes, Letztes + 1, hinauf / 2, .3, b, x.M.Koerper.Flasche), 0, x.M.Koerper.Obergrenze);
@@ -302,7 +312,14 @@ public sealed partial class Expedition
         {
             Melde("berg.umkehrzeit", umkehr, Letztes, new[] { fuehrer.Nummer }, new object[] { umkehr }); f = Jetzt(fuehrer); bool frei = f.Nummer == Leiter || L.FreieHand(chef, f), haelt = L.HaeltAbsprache(f, f.Nummer == Leiter ? null : chef, fuehrer.M.Ziel, oben - umkehr, RivaleDa?.Invoke(this) == true, f.Nummer != Leiter && freund); if (frei && f.Nummer != Leiter) Melde("berg.freie_hand", umkehr, Letztes, new[] { fuehrer.Nummer }); if (Funk && f.Nummer != Leiter && (frei || haelt)) Melde(frei ? "berg.leiter_sagt_ja" : "berg.leiter_sagt_nein", umkehr, Letztes, new[] { Leiter });
             var weiter = Sicht(b, f, 1.1) with { Stunden = oben - umkehr, Chance = b.Chance * .4, Nacht = dunkel }; bool traut = E.Gefahr(f, weiter) <= E.Grenze(f, Umstand(fuehrer, Letztes, true));
-            if (haelt && !frei || !traut) { Um(umkehr, Umkehrgrund.ZuSpaet); return; }
+            if (haelt && !frei || !traut)
+            {
+                // Wer zu viel will, sich nicht an die Zeit hält und es sich zutraut, geht trotzdem weiter. Die anderen kehren um (EICHEN-K Punkt 4)
+                var trotz = t.Where(x => x.M.Lebt && !x.M.Spieler && x.Nummer != fuehrer.Nummer).Where(x => { var p = Jetzt(x); return ZuViel(p) && !L.HaeltAbsprache(p, chef, x.M.Ziel, oben - umkehr, RivaleDa?.Invoke(this) == true, p.Sympathie(chef) >= Leiterregeln.FreundAb) && E.Gefahr(p, Sicht(b, p, 1.1) with { Stunden = oben - umkehr, Chance = b.Chance * .4, Nacht = dunkel }) <= E.Grenze(p, Umstand(x, Letztes, true)); }).ToArray();
+                if (trotz.Length == 0) { Um(umkehr, Umkehrgrund.ZuSpaet); return; }
+                foreach (var x in t.Where(x => x.M.Lebt && !trotz.Contains(x)).ToArray()) { Melde("berg.umkehr", umkehr, Letztes, werte: new[] { Ort(Letztes + 1) }, dazu: new[] { x.Nummer }); VomGipfel(x, b, hinunter * .6, umkehr, t, b.Her is null ? .2 : .5); LegtFlaschenAb(x); t.Remove(x); }
+                Melde("berg.umkehrzeit_gebrochen", umkehr, Letztes, new[] { trotz[0].Nummer }, new object[] { umkehr }); frei = true;
+            }
             if (!frei) { Melde("berg.umkehrzeit_gebrochen", umkehr, Letztes, new[] { fuehrer.Nummer }, new object[] { umkehr }); Folge(fuehrer.Nummer, Leiter, Folgeart.AbspracheGebrochenGutGegangen); }
         }
         foreach (var x in t) { x.WarOben = true; G.Erlebt(x.M.Koerper, x.M.Gemuet, x.M.Wesen, Erlebnis.ZielGeschafft, Uhr(oben % 24), _w, (int)x.M.Ziel); } Melde("berg.gipfel", oben % 24, Letztes, werte: new[] { Ort(Letztes + 1), oben % 24 }, dazu: Nr(t)); Gipfel.Add((Heute, Nr(t))); Geschafft(t);
@@ -311,6 +328,7 @@ public sealed partial class Expedition
         Schluss(true);
     }
     /// <summary>Was er für sich selbst an Reserve will: die Werte aus dem Konzept (Mutige 10, normale 30, vorsichtige 50 %, Sture die Hälfte). Der Leiter plant mit den höheren aus EICHEN-B (EICHEN-F).</summary>
+    private static bool ZuViel(Person p) => (p.Wesen.Hat(Wesen.Waghalsig) || p.Wesen.Hat(Wesen.Stur) || p.Wesen.Hat(Wesen.Ehrgeizig)) && !p.Wesen.Hat(Wesen.NieAllein) && !p.Wesen.Hat(Wesen.Vorsichtig);
     private double EigeneReserve(Person p) => P.Lager.ReserveAnteil(p.Wesen.Hat(Wesen.Waghalsig) ? MountainMaster.Kern.Reserve.Knapp : p.Wesen.Hat(Wesen.Vorsichtig) ? MountainMaster.Kern.Reserve.MitSpielraum : MountainMaster.Kern.Reserve.Normal, p.Wesen.Hat(Wesen.Stur));
     /// <summary>So oft ging eine Gruppe schnell, zum Messen. Zu sehen ist davon nichts.</summary>
     public int SchnelleZuege { get; private set; }
