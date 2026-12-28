@@ -173,7 +173,7 @@ public sealed class Vorausschau
     /// <summary>Alles, wovon abhängt, wie gut er gerade klettert und geht, so grob, dass es sich nicht jede Stunde ändert.</summary>
     internal static int Stempel(Mitglied l)
     {
-        var k = l.Koerper; var h = new HashCode(); h.Add(l.Nummer); h.Add(k.Energie >= 70 ? 4 : k.Energie >= 45 ? 3 : k.Energie >= 25 ? 2 : k.Energie >= 10 ? 1 : 0); h.Add(k.Verfassung >= 40 ? 2 : k.Verfassung >= 10 ? 1 : 0); h.Add(l.Geher.LastKg); h.Add(l.Geher.Ausstattung.Stempel);
+        var k = l.Koerper; var h = new HashCode(); h.Add(l.Nummer); h.Add(k.Energie >= 70 ? 4 : k.Energie >= 45 ? 3 : k.Energie >= 25 ? 2 : k.Energie >= 10 ? 1 : 0); h.Add(k.Verfassung >= 40 ? 2 : k.Verfassung >= 10 ? 1 : 0); h.Add(l.Geher.LastKg); h.Add(l.Geher.Ausstattung.Stempel); h.Add(l.Geher.NurFrei);
         foreach (var x in k.Leiden) { h.Add(x.Art); h.Add(x.Stufe); }
         h.Add(k.Wie(Zustandsart.Unterkuehlung)); h.Add(k.Wie(Zustandsart.Hoehenkrankheit)); h.Add(k.TaubeHaende); h.Add(k.TaubeFuesse); h.Add(k.Flasche); h.Add(k.Tot); h.Add(k.Schmerztabletten); h.Add(k.Aufputschmittel);
         return h.ToHashCode();
@@ -194,7 +194,9 @@ public sealed class Vorausschau
         }
         else
         {
-            bool mitHaken = technik == Technik.Haken && !abwaerts && U.Rechnung.HakenMoeglich(leute, st) && U.Rechnung.HakenErlaubt(leute.Max(l => U.Rechnung.Summe(l, st, tag, uhr).Summe) is var s ? new Punktstand(s, st.FeldVon, s, s) : default);
+            // Haken als eigene Wahl heißt: an jedem Haken hochziehen (auch gegen den Schalter Frei). Sonst wählen sie selbst den schnelleren Weg
+            bool mitHaken = technik == Technik.Haken && !abwaerts && U.Rechnung.HakenMoeglich(leute, st);
+            bool auchHaken = technik != Technik.Haken && !abwaerts && U.Rechnung.DarfHaken(leute, st);
             double zeit = double.PositiveInfinity;
             void Pruefe(Vorgehen v)
             {
@@ -214,6 +216,16 @@ public sealed class Vorausschau
                 if (n > 1 && !(wie is not null && sturz < spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gesichert, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
                 // Den Zweiten zu ziehen kostet 20 Minuten (P45). ANNAHME: Sie tun es, wenn sie dadurch im Mittel schneller oben sind
                 if (wie is { Seil: Seilart.Gesichert } && !abwaerts && n > 1 && b!.AmEnde < 1 - 1e-9 && U.FrageNurKlettern(leute, st, wie with { Ziehen = true }, tag, uhr, lauf) is { Hindernis: Hindernis.Keins } g && g.Stunden * b.AmEnde < b.Stunden * g.AmEnde) (wie, b) = (wie with { Ziehen = true }, g);
+                // Ohne den Schalter Frei: Geht es mit Haken schneller oder, wo frei nichts sicher ist, sicherer, nehmen sie Haken
+                if (auchHaken)
+                {
+                    var v = new Vorgehen { MitHaken = true, Nachziehen = nachziehen, NeueLinie = neuland, Gangart = Gangart.Normal }; var a = U.FrageNurKlettern(leute, st, v, tag, uhr, lauf);
+                    if (a.Hindernis == Hindernis.Keins)
+                    {
+                        double r = 0; foreach (var x in a.JeKletterer) r = Math.Max(r, 1 - (1 - x.Sturz) * (1 - x.Fixseil)); bool gut = r < spuertAb, bisher = wie is not null && sturz < spuertAb;
+                        if (wie is null || gut && (!bisher || a.Stunden / Math.Max(.01, a.AmEnde) < b!.Stunden / Math.Max(.01, b.AmEnde)) || !gut && !bisher && r < sturz) (wie, b, sturz) = (v, a, r);
+                    }
+                }
             }
             bool gescheitert = lauf is { Versuche: > 0 };
             if (abwaerts && (st.ZumAbseilen || wie is null || gescheitert) && !(wie is not null && sturz < spuertAb && !gescheitert) && Ausstattung.Beste(leute, Teil.Seil) is not null && leute.All(l => l.Koerper.KannAbseilen))
@@ -292,13 +304,13 @@ public sealed class Vorausschau
     }
 
     /// <summary>Was die ganze Strecke kostet, je Stelle. Wird beim Losgehen einmal gerechnet.</summary>
-    public Streckenplan Strecke(IReadOnlyList<Mitglied> seil, Weg weg, DateTime wann, bool abwaerts, bool haken, bool nachziehen = false, bool neuland = false)
+    public Streckenplan Strecke(IReadOnlyList<Mitglied> seil, Weg weg, DateTime wann, bool abwaerts, bool nachziehen = false, bool neuland = false)
     {
-        if (Schnell is { } fern) return fern.Strecke(seil, weg, wann, abwaerts, haken, nachziehen, neuland);
+        if (Schnell is { } fern) return fern.Strecke(seil, weg, wann, abwaerts, nachziehen, neuland);
         int m = weg.Stellen.Count, n = seil.Count; var h = new double[m + 1]; var e = new double[m + 1][]; e[m] = new double[n];
         for (int i = m - 1; i >= 0; i--)
         {
-            var s = Stelle(seil, weg.Stellen[i], haken ? Technik.Haken : Technik.Ueblich, wann, abwaerts, null, nachziehen, neuland); e[i] = new double[n];
+            var s = Stelle(seil, weg.Stellen[i], Technik.Ueblich, wann, abwaerts, null, nachziehen, neuland); e[i] = new double[n];
             // Was gar nicht geht, zählt wie für die Einteilung der Etappen
             h[i] = h[i + 1] + (s?.Stunden ?? weg.Stellen[i].Minuten / 60); for (int k = 0; k < n; k++) e[i][k] = e[i + 1][k] + (s?.Energie[k] ?? weg.Stellen[i].Minuten / 60 * 5);
         }

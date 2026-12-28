@@ -67,7 +67,7 @@ public sealed partial class Gemeinschaft
         if (a >= 0 && b >= 0) { var l = new List<int>(); foreach (int f in felder.Skip(Math.Min(a, b)).Take(Math.Abs(a - b) + 1)) if (l.Count == 0 || l[^1] != f) l.Add(f); if (a > b) l.Reverse(); weg = l.ToArray(); }
         else if (leute.Where(l => l.Karte is not null).MaxBy(l => l.Koerper.Koennen(Faehigkeit.Orientierung)) is { } l) weg = _welt.Wegsuche.Wege(l.Karte!, l.Blick, hier, dort, wieviele: 1, tag: Welt.Wetter.TagNr(DateOnly.FromDateTime(g.Jetzt))).FirstOrDefault(x => x.Geht)?.Felder;
         if (weg is null || weg.Length < 2) return (null, 0); for (int i = 1; i < weg.Length; i++) if (!_g.SindNachbarn(weg[i - 1], weg[i])) return (null, 0);
-        var p = V.Strecke(leute.Take(2).ToArray(), Weg.Ueber(_g, weg, _u.Regeln, _welt.Jahr.Steht, "hilfe"), g.Jetzt, _g.Z[dort] < _g.Z[hier], false); return (p.Stunden, p.EnergieAb[0].Max());
+        var p = V.Strecke(leute.Take(2).ToArray(), Weg.Ueber(_g, weg, _u.Regeln, _welt.Jahr.Steht, "hilfe"), g.Jetzt, _g.Z[dort] < _g.Z[hier]); return (p.Stunden, p.EnergieAb[0].Max());
     }
 
     /// <summary>

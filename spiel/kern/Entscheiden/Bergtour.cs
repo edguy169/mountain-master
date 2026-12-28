@@ -82,7 +82,7 @@ public sealed partial class Bergtour
         // Auf einer Expedition kommt die Medizin aus dem Lager, sonst hat jeder eine Einheit dabei
         if (!Verlauf.Expedition && g.Medizin == 0) g.Medizin = g.Leute.Count; if (!BringtRekord && Rekord is not null && g.Leute.Any(l => l.Wesen.Hat(Wesen.Wetteifernd))) BringtRekord = Rekord(this, g);
         double hoch = 0; foreach (var s in g.Auf.Stellen) hoch = Math.Max(hoch, _g.Z[s.FeldBis]);
-        var gut = V.GuteZeit(g.Beginn, hoch); Plane(g, gut); g.LetztesWetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); g.LetzterKoerper = Koerperstand(g); PlaneNaechte(g); SetzeUmkehrzeit(g);
+        var gut = V.GuteZeit(g.Beginn, hoch); foreach (var l in g.Leute) l.Geher.NurFrei = g.Frei; Plane(g, gut); g.LetztesWetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); g.LetzterKoerper = Koerperstand(g); PlaneNaechte(g); SetzeUmkehrzeit(g);
         foreach (var l in g.Leute) if (Verlauf.Teilnehmer.All(t => t.Kletterer != l.Nummer)) Verlauf.Teilnehmer.Add(new Tourteilnehmer(l.Nummer, ReferenceEquals(l, g.Fuehrer) && g.Auftrag ? Tourrolle.Leiter : Tourrolle.Teilnehmer));
         foreach (var l in g.Leute) if (l.HatLuft && (l.Flaschenplan == Flaschenplan.AmGipfeltag && g.Gipfeltag || l.Flaschenplan == Flaschenplan.AbHoehe && _g.Z[g.Feld] >= l.FlascheAbM)) Flasche(g, l);
         if (Erzaehlt(g) && !g.NurHinunter) g.Gedacht = Gedacht?.Invoke(g);
@@ -95,8 +95,8 @@ public sealed partial class Bergtour
         g.Gut = gut;
     }
     private static IReadOnlyList<Mitglied> Reihe(Berggruppe g) => g.Leute.Count <= 3 ? g.Leute : g.Leute.OrderBy(l => l.Wer[Faehigkeit.Ausdauer]).ToList();
-    private Streckenplan PlanHinauf(Berggruppe g, Weg weg, DateTime gut) { bool haken = !g.Frei && Ausstattung.Beste(g.Leute.Select(l => l.Geher).ToArray(), Teil.Trittleitern) is not null; return Zusammen(Reihe(g), w => V.Strecke(w, weg, gut, false, haken, g.Nachziehen, g.Neuland)); }
-    private Streckenplan PlanHinunter(Berggruppe g, Weg weg, DateTime gut) => Zusammen(Reihe(g), w => V.Strecke(w, weg, gut, true, false));
+    private Streckenplan PlanHinauf(Berggruppe g, Weg weg, DateTime gut) => Zusammen(Reihe(g), w => V.Strecke(w, weg, gut, false, g.Nachziehen, g.Neuland));
+    private Streckenplan PlanHinunter(Berggruppe g, Weg weg, DateTime gut) => Zusammen(Reihe(g), w => V.Strecke(w, weg, gut, true));
 
     /// <summary>In großen Gruppen klettern mehrere Seile nebeneinander. Geplant wird mit Seilen zu zweit, und es zählt das langsamste.</summary>
     private static Streckenplan Zusammen(IReadOnlyList<Mitglied> leute, Func<IReadOnlyList<Mitglied>, Streckenplan> plan)

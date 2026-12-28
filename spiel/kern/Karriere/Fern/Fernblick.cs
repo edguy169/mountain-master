@@ -149,7 +149,7 @@ public sealed partial class Fernblick
     /// <summary>Wer am Seil ist, einmal gelesen, und daraus der Anfang der Kennung, unter der sich ein Stück eine Aussicht merkt.</summary>
     private (Kopf[] Koepfe, long Kennung) Seil(IReadOnlyList<Mitglied> seil, Technik technik, bool abwaerts, bool nachziehen, bool neuland)
     {
-        int n = seil.Count; var k = n < _seile.Length ? _seile[n] : new Kopf[n]; long h = 1469598103934665603L; h = Mal(h, (int)technik * 8 + (abwaerts ? 1 : 0) + (nachziehen ? 2 : 0) + (neuland ? 4 : 0)); for (int i = 0; i < n; i++) { k[i] = Lies(seil[i]); h = Mal(h, k[i].Stempel); }
+        int n = seil.Count; var k = n < _seile.Length ? _seile[n] : new Kopf[n]; long h = 1469598103934665603L; h = Mal(h, (int)technik * 8 + (abwaerts ? 1 : 0) + (nachziehen ? 2 : 0) + (neuland ? 4 : 0)); foreach (var x in seil) if (x.Geher.NurFrei) { h = Mal(h, 991); break; } for (int i = 0; i < n; i++) { k[i] = Lies(seil[i]); h = Mal(h, k[i].Stempel); }
         return (k, Mal(Mal(h, _hakenstand), _welt.Schnee.Aenderung));
     }
 
@@ -174,9 +174,9 @@ public sealed partial class Fernblick
     }
 
     /// <summary>Wie <see cref="Vorausschau.Strecke"/>. Beim Planen zählen nur Zeit und Kraft, was von außen droht, wird gar nicht erst gerechnet.</summary>
-    internal Streckenplan Strecke(IReadOnlyList<Mitglied> seil, Weg weg, DateTime wann, bool abwaerts, bool haken, bool nachziehen, bool neuland)
+    internal Streckenplan Strecke(IReadOnlyList<Mitglied> seil, Weg weg, DateTime wann, bool abwaerts, bool nachziehen, bool neuland)
     {
-        int m = weg.Stellen.Count, n = seil.Count; var h = new double[m + 1]; var e = new double[m + 1][]; e[m] = new double[n]; var t = haken ? Technik.Haken : Technik.Ueblich; var (k, kenn) = Seil(seil, t, abwaerts, nachziehen, neuland); kenn = Mal(kenn, 77); _nurZeit = true;
+        int m = weg.Stellen.Count, n = seil.Count; var h = new double[m + 1]; var e = new double[m + 1][]; e[m] = new double[n]; var t = Technik.Ueblich; var (k, kenn) = Seil(seil, t, abwaerts, nachziehen, neuland); kenn = Mal(kenn, 77); _nurZeit = true;
         try
         {
             for (int i = m - 1; i >= 0; i--)
@@ -245,7 +245,8 @@ public sealed partial class Fernblick
         double v = lauf?.Verfehlt is null ? Verfehlt(k, l[0], dunkel, gang) : 0; bool schon = lauf?.Verfehlt == true;
         Vorgehen? wahl = null; Klettern? beste = null; double sturz = 0, zeit = double.PositiveInfinity, spuertAb = Vorausschau.SpuertAb(_er, _g.Z[st.FeldVon]);
 
-        bool mitHaken = false; if (technik == Technik.Haken && !abwaerts && fs is not null | HakenOhneEigene(m) && sg is not null && Beste(k, Teil.Trittleitern) is not null && HatFels(m)) { double max = double.NegativeInfinity; for (int i = 0; i < n; i++) max = Math.Max(max, spurGut || last[i] > _r.LastSchwerAb ? ohne[i] : summe[i]); mitHaken = _r.Klappt(max) <= _r.Haken.ErlaubtBis; }
+        // Haken als eigene Wahl heißt: an jedem Haken hochziehen. Sonst wählen sie selbst den schnelleren Weg, außer der Schalter Frei ist an
+        bool geht = !abwaerts && fs is not null | HakenOhneEigene(m) && sg is not null && Beste(k, Teil.Trittleitern) is not null && HatFels(m), mitHaken = geht && technik == Technik.Haken, auchHaken = geht && technik != Technik.Haken && NiemandNurFrei(k);
         if (st.Abseilen && abwaerts && k.All(x => x.KannAbseilen) && sg is not null) { }
         else if (mitHaken)
         {
@@ -268,6 +269,16 @@ public sealed partial class Fernblick
                 var e = Leer(); Frei(e, Seilart.Gesichert, k, m, l, tag, uhr, summe, feld, last, abwaerts, gang, lauf, v, schon, spurGut, nach, true, sg, fs, eg);
                 if (e.Geht && e.Stunden * beste.AmEnde < beste.Stunden * e.AmEnde) (wahl, beste) = (wahl with { Ziehen = true }, e);
             }
+            if (auchHaken)
+            {
+                var e = Leer(); MitHaken(e, k, m, l, tag, uhr, dunkel, last, lauf, v, schon, nach, neuland, sg!, fs, eg);
+                if (e.Geht)
+                {
+                    double r = Schlimmster(e, n); bool gut = r < spuertAb, bisher = wahl is not null && sturz < spuertAb;
+                    if (wahl is null || gut && (!bisher || e.Stunden / Math.Max(.01, e.AmEnde) < beste!.Stunden / Math.Max(.01, beste.AmEnde)) || !gut && !bisher && r < sturz)
+                        (wahl, beste, sturz) = (new Vorgehen { MitHaken = true, Nachziehen = nachziehen, NeueLinie = neuland, Gangart = Gangart.Normal }, e, r);
+                }
+            }
         }
         bool gescheitert = lauf is { Versuche: > 0 };
         if (abwaerts && (st.ZumAbseilen || wahl is null || gescheitert) && !(wahl is not null && sturz < spuertAb && !gescheitert) && sg is not null && k.All(x => x.KannAbseilen))
@@ -286,6 +297,7 @@ public sealed partial class Fernblick
     private Vorgehen Wie(Seilart art, bool ab, Gangart gang, bool nach) => _wie[(int)art * 16 + (ab ? 8 : 0) + (nach ? 4 : 0) + (int)gang] ??= new Vorgehen { Seil = art, Abwaerts = ab, Gangart = gang, Nachziehen = nach };
     private static double Schlimmster(Klettern e, int n) { double r = 0; for (int i = 0; i < n; i++) r = Math.Max(r, 1 - (1 - e.Sturz[i])); return r; }
     private static Geraet? Beste(Kopf[] k, string teil) { Geraet? b = null; foreach (var x in k) if (x.G.Ausstattung[teil] is { } g && (b is null || g.Modell.KaufbarAb > b.Modell.KaufbarAb || g.Modell.KaufbarAb == b.Modell.KaufbarAb && g.Zustand < b.Zustand)) b = g; return b; }
+    private static bool NiemandNurFrei(Kopf[] k) { foreach (var x in k) if (x.G.NurFrei) return false; return true; }
     private bool HatFels(Form m) { foreach (int f in m.Feld) if (_g.Fels[f] >= 3) return true; return false; }
     /// <summary>Ohne eigene Haken geht es nur, wo überall schon einer steckt.</summary>
     private bool HakenOhneEigene(Form m) { var s = Steckt(m, false); for (int i = 0; i < m.N; i++) if (_g.Fels[m.Feld[i]] >= 3 && s[i].Anteil < 1 - 1e-9) return false; return true; }

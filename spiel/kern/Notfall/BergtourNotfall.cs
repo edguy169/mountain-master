@@ -232,6 +232,8 @@ public sealed partial class Bergtour
             if (gehen.Count < 2) continue; n.Kommen.Add((h.Da, gehen.Select(m => m.Nummer).ToArray())); Sage("notfall.helfer_brechen_auf", g, gehen[0].Nummer, n.Wer);
         }
     }
+    // Nach dem Laden hat jede Gruppe ihren eigenen Weg, darum zählen die Felder und nicht, ob es derselbe Eintrag im Speicher ist
+    private static bool SelberAufstieg(Weg a, Weg b) => ReferenceEquals(a, b) || a.Stellen.SelectMany(q => q.Glieder, (_, y) => y.Feld).SequenceEqual(b.Stellen.SelectMany(q => q.Glieder, (_, y) => y.Feld));
     private void KommenHelfer(Berggruppe g, Notlage n)
     {
         for (int i = n.Kommen.Count - 1; i >= 0; i--)
@@ -244,7 +246,7 @@ public sealed partial class Bergtour
         if (n.Art == Notart.Toter || n.Retter > 0) return; int f = g.Feld;
         foreach (var x in Gruppen.ToArray())
         {
-            if (ReferenceEquals(x, g) || x.Stand != Gruppenstand.Unterwegs || x.Not is not null || n.Boten.Contains(x.Nr) || !ReferenceEquals(x.Auf, g.Auf) || Math.Abs((x.Jetzt - g.Jetzt).TotalHours) > 2 || Meter(x.Feld, f) > Rettung!.Regeln.RufweiteM) continue;
+            if (ReferenceEquals(x, g) || x.Stand != Gruppenstand.Unterwegs || x.Not is not null || n.Boten.Contains(x.Nr) || !SelberAufstieg(x.Auf, g.Auf) || Math.Abs((x.Jetzt - g.Jetzt).TotalHours) > 2 || Meter(x.Feld, f) > Rettung!.Regeln.RufweiteM) continue;
             var mit = x.Lebende.Where(l => l.Koerper.Gehen.Kann == Kann.Selbst && l.Naehe(n.Wer) >= Entscheiden.Naehe.Team && !(l.Spieler && Spielweise != Spielweise.Ueberspringen)).ToArray(); if (mit.Length == 0 || mit.Length != x.Lebende.Count()) continue;
             foreach (var l in mit) { x.Leute.Remove(l); if (ReferenceEquals(x.Fuehrer, l)) x.Fuehrer = null; } g.Leute.AddRange(mit); x.Seile.Clear(); g.Seile.Clear(); g.LetzterKoerper = Koerperstand(g); n.Entschieden = false; Sage("notfall.helfer_da", g, mit[0].Nummer, n.Wer); x.Stand = Gruppenstand.Unten;
         }

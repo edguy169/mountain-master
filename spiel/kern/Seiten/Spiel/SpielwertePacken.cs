@@ -40,7 +40,7 @@ public sealed partial class Spielwerte
     {
         if (_bedarfFuer == Packschluessel && _bedarf is { } da) return da; var leute = _z.Teams[0].Leute.Select(K).ToArray(); var (auf, ab) = _kern.Wege(_kern.Ansicht.LinieAus(Planlinie), _z.Berg, leute[0].Nummer); var rechnung = _kern.Unterwegs.Rechnung; double hoch = auf.Stellen.Max(s => (double)_kern.Gelaende!.Z[s.FeldBis]);
         Packergebnis Liste(bool leitern) => _kern.Lagerplaner.Packliste.Baue(Kern.Packliste.Felder(auf, rechnung, Anfang), Kern.Packliste.Felder(ab, rechnung, Anfang), leute.Select(k => ((double)k[Faehigkeit.Fels], (double)k[Faehigkeit.Eis])).ToArray(), _z.Jahr, (Stil)(5 - (int)_z.Stil), _z.Frei, lagerAusMaterial: MitLagern, hochtraeger: _z.Hochtraeger, naechteMindestens: Kindernaechte, leitern: leitern);
-        var p = Liste(false); if (!_z.Frei && _kern.LeiternNoetig(leute.Select(k => k.Nummer).ToArray(), p, auf, Anfang)) p = Liste(true);
+        var p = Liste(false); if (!_z.Frei && _kern.LeiternNoetig(p, auf)) p = Liste(true);
         _bedarfFuer = Packschluessel; return (_bedarf = (p, hoch)).Value;
     }
     private (Packergebnis Liste, double Hoch)? _bedarf; private string? _bedarfFuer;

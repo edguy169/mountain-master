@@ -187,15 +187,29 @@ public sealed class Stellenrechnung
         st.Glieder.Any(g => G.Fels[g.Feld] >= 3) && Ausstattung.Beste(leute, Teil.Seil) is not null && Ausstattung.Beste(leute, Teil.Trittleitern) is not null
         && (Ausstattung.Beste(leute, Teil.Felssicherung) is not null || st.Glieder.All(g => G.Fels[g.Feld] < 3 || Steckt(g.Feld, false).Anteil >= 1 - 1e-9));
 
-    /// <summary>Ohne den Schalter Frei greift jeder zu Haken, sobald es frei nur noch zu 50 % oder seltener klappt (P126).</summary>
+    /// <summary>
+    /// Ohne den Schalter Frei nehmen sie an jeder Stelle den schnelleren Weg, frei oder mit Haken (entschieden am 28.12.2026, vorher gab es Haken erst, wenn es frei nur noch jedes zweite Mal klappte).
+    /// </summary>
+    public bool DarfHaken(IReadOnlyList<Geher> leute, Stelle st) { foreach (var x in leute) if (x.NurFrei) return false; return HakenMoeglich(leute, st); }
+
+    /// <summary>So viele Punkte über der Stelle ist sie für sie leicht (ANNAHME).</summary>
+    public const double LeichtAbPunkte = 2;
+
+    /// <summary>An leichten Stellen ist frei schneller als mit Haken: So viele Stunden je 100 m braucht man dort mit Haken mindestens, sonst 0. ANNAHME: ein Fünftel länger als frei gesichert.</summary>
+    public double HakenMindestens(Stelle st, double frei)
+    {
+        if (!(frei >= LeichtAbPunkte) || st.LaengeM <= 0) return 0; double je = 0;
+        foreach (var g in st.Glieder) je += g.LaengeM / st.LaengeM * R.KletterMinuten(Seilart.Gesichert, Math.Max(3, (int)G.Fels[g.Feld]));
+        return je * R.JahrMal(Jahr) / 60 * 1.2;
+    }
+
+    /// <summary>Lohnt sich ein Hochziehen nur, wo es frei schwer ist (Linienplanung, Gefahr, steckende Haken).</summary>
     public bool HakenErlaubt(Punktstand frei, Gangart g = Gangart.Normal) => R.Klappt(frei.Summe, g) <= R.Haken.ErlaubtBis;
 
     /// <summary>
-    /// Nehmen sie Trittleitern mit? Ja, wenn auf dem Weg hinauf eine Stelle mit Fels liegt, die auch der Beste frei nur zu 50 % oder weniger schafft (Konzept, Packliste).
-    /// Gerechnet wird wie später am Berg, mittags am Tag des Aufbruchs. EICHEN-F: Vorher zählte nur der Felswert, und am Eiger fehlten die Leitern für das Eis in der Rampe.
+    /// Nehmen sie Trittleitern mit? Ohne den Schalter Frei ja, sobald auf dem Weg hinauf Kletterfels liegt (entschieden am 28.12.2026).
     /// </summary>
-    public bool BrauchtHaken(IReadOnlyList<Geher> leute, Weg auf, DateOnly tag) =>
-        auf.Stellen.Any(st => st.Klettern && st.Glieder.Any(g => G.Fels[g.Feld] >= 3) && HakenErlaubt(leute.Select(w => Summe(w, st, tag, 12)).MaxBy(x => x.Summe)));
+    public bool BrauchtHaken(Weg auf) => auf.Stellen.Any(st => st.Klettern && st.Glieder.Any(g => G.Fels[g.Feld] >= 3));
 
     // ---- Zeit -------------------------------------------------------------------------------------------------------------------------------
 
@@ -279,6 +293,7 @@ public sealed class Stellenrechnung
             double steckt = Steckt(g.Feld, sicherung is not null, neuBohren).Anteil;
             je += g.LaengeM / st.LaengeM * Math.Min(FreiStatt(g.Feld, st, frei), steckt * R.Haken.Stunden(0, 1) + (1 - steckt) * R.Haken.Stunden(Risse(g.Feld), sicherung?.Werte.HakenDauer ?? 1));
         }
+        je = Math.Max(je, HakenMindestens(st, frei));
         return je * st.LaengeM / 100 * R.SummeZeit(s.Summe) * (leitern.Angeschlagen ? R.LeiternAltZeit : 1) * (neueLinie ? R.Haken.NeueLinie : 1) * R.HoeheMal(G.Z[f], wer.Koerper.Flasche, true) * wer.Koerper.Klettern.Zeit;
     }
 

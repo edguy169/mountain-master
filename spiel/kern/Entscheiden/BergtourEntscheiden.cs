@@ -137,7 +137,7 @@ public sealed partial class Bergtour
         bool sucht = g.WeissVerirrt; bool abseilbar = true; var ueblich = Blick(b, Technik.Ueblich, jetzt, weg, ab, g.Abwaerts); if (ueblich is not null && sucht) Weiter(Was.Suchen, Technik.Ueblich, ueblich, new Wahl(Was.Suchen, Technik.Ueblich, 1), 1); else if (ueblich is not null) Weiter(g.Abwaerts ? Was.Abstieg : Was.Weiter, Technik.Ueblich, ueblich, new Wahl(g.Abwaerts ? Was.Abstieg : Was.Weiter)); else abseilbar = false;
         if (ueblich is not null && !sucht && ueblich.Max(x => x.Draussen) >= E.R.KleinsteChance && Blick(b, Technik.Schnell, jetzt, weg, ab, g.Abwaerts) is { } sch) Weiter(Was.Schnell, Technik.Schnell, sch, new Wahl(Was.Schnell, Technik.Schnell));
         Stueckblick[]? haken = null;
-        if (!g.Abwaerts && !sucht && !OhneHaken(ueblich) && (haken = Blick(b, Technik.Haken, jetzt, weg, ab, false)) is not null && haken.Any(x => x.Hakenstellen > 0)) Weiter(Was.Haken, Technik.Haken, haken, new Wahl(Was.Haken, Technik.Haken), stilbruch: g.Frei); else haken = null;
+        if (g.Frei && !g.Abwaerts && !sucht && !OhneHaken(ueblich) && (haken = Blick(b, Technik.Haken, jetzt, weg, ab, false)) is not null && haken.Any(x => x.Hakenstellen > 0)) Weiter(Was.Haken, Technik.Haken, haken, new Wahl(Was.Haken, Technik.Haken), stilbruch: g.Frei); else haken = null;
         // 3 stehen bleiben: rasten, biwakieren oder auf besseres Wetter warten. Danach geht es so weiter, wie es dann aussieht
         double min = energie.Min(), ankunft = ueblich is null ? 0 : ueblich.Max(x => x.Stunden); var schlimm = V.Erwartet(g.Feld, jetzt, jetzt.AddHours(4), V.MerktStunden(leute)); bool schlecht = schlimm != Bergwetter.Gut && schlimm != Bergwetter.Wind;
         bool dunkelt = nacht || jetzt.AddHours(ankunft) > dunkel; double essen = leute.Min(l => l.Rationen);
@@ -148,7 +148,7 @@ public sealed partial class Bergtour
             var wann = gutDanach ? g.Gut.Date.AddHours(Math.Max(7, jetzt.AddHours(stunden).TimeOfDay.TotalHours)) : jetzt.AddHours(stunden); var warten = V.Bleiben(leute, g.Feld, jetzt, Math.Min(stunden, 24));
             // Sie rechnen damit, dass sie danach ausgeruht sind
             Stueckblick[]? beste; for (int i = 0; i < n; i++) leute[i].Koerper.Energie = kraft[i];
-            try { beste = Blick(b, Technik.Ueblich, wann, weg, ab, g.Abwaerts); if (!g.Abwaerts && !g.Frei && !OhneHaken(beste) && Blick(b, Technik.Haken, wann, weg, ab, false) is { } h2 && h2.Any(x => x.Hakenstellen > 0) && (beste is null || h2.Max(x => x.Schlimm.Max()) < beste.Max(x => x.Schlimm.Max()))) beste = h2; }
+            try { beste = Blick(b, Technik.Ueblich, wann, weg, ab, g.Abwaerts); }
             finally { for (int i = 0; i < n; i++) leute[i].Koerper.Energie = energie[i]; }
             if (beste is null)
             {

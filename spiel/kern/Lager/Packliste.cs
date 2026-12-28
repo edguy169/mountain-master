@@ -56,7 +56,7 @@ public sealed class Packliste
     /// <summary>So viele Stunden ist man am Tag unterwegs.</summary>
     public double Bergtag => _tag;
     /// <summary>
-    /// Trittleitern und Haken kommen mit, wenn der Beste das Feld frei nur zu 50 % oder weniger schafft (Konzept, Packliste). Das ist ein Punkt darunter oder mehr.
+    /// Wo die Liste damit rechnet, dass sie mit Haken gehen: Der Beste schafft das Feld frei nur zu 50 % oder weniger. Das ist ein Punkt darunter oder mehr.
     /// Bei Fels mit Eis zählt die schwächere Seite zwei Drittel, und alte Eisgeräte ziehen ab (EICHEN-F, vorher zählte nur der Fels). Reines Eis hat keine Risse für Haken.
     /// </summary>
     public bool BrauchtHaken(Packfeld f, IReadOnlyList<(double Fels, double Eis)> koennen, int jahr)
@@ -120,7 +120,7 @@ public sealed class Packliste
         if (weg.Any(f => f.Eis > 0 || (f.Schnee && f.Steil >= _pickelGrad) || f.Spalten > 0)) Nimm(Teil.Pickel, n, "lager.grund_pickel");
         if (auf.Any(f => f.Eis >= _eisgeraete)) Nimm(Teil.Eisgeraete, n, "lager.grund_eisgeraete");
         if (sichernFels && !ohneSeil) Nimm(Teil.Felssicherung, vorsteiger, "lager.grund_felssicherung");
-        if (haken > 0 || leitern && !frei && !ohneSeil) Nimm(Teil.Trittleitern, vorsteiger, "lager.grund_trittleitern");
+        if (!frei && !ohneSeil && (haken > 0 || leitern || auf.Any(f => f.Fels >= 3))) Nimm(Teil.Trittleitern, vorsteiger, "lager.grund_trittleitern");
         if (fix > 0 || haken > 0) Nimm(Teil.Steigklemmen, n, fix > 0 ? "lager.grund_steigklemmen_fixseil" : "lager.grund_steigklemmen");
         if (naechte > 0 && !lagerAusMaterial)
         {

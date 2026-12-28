@@ -172,7 +172,7 @@ public sealed partial class Fernblick
                 double s = s0[i] + dazu; if (i == vorn) { p[i] = new Steiger { Klappt = _r.Klappt(s), Sturz = _r.Sturz(s), Mit = true, Aus = fall }; continue; }
                 bool klemmen = k[i].Steigklemmen && !quer; if (!quer) s += 1; p[i] = klemmen ? new Steiger { Klappt = 1, Griff = Rutscht(k[i], m), Aus = Faellt(new Zwischensicherung(0, 0, 1, 0), sg!, 0) } : new Steiger { Klappt = _r.Klappt(s), Sturz = _r.Sturz(s), Aus = quer ? fall : default, Mit = quer };
             }
-            double t = je * m.St.LaengeM / 100 * _r.SummeZeit(sv) * (leiter.Angeschlagen ? _r.LeiternAltZeit : 1) * (neuland ? _r.Haken.NeueLinie : 1) * _r.HoeheMal(_g.Z[m.Feld[feld[vorn]]], k[vorn].Flasche, true) * k[vorn].KletterZeit * (nach ? 1 : _r.LastZeit(schwerste));
+            double t = Math.Max(je, _s.HakenMindestens(m.St, frei)) * m.St.LaengeM / 100 * _r.SummeZeit(sv) * (leiter.Angeschlagen ? _r.LeiternAltZeit : 1) * (neuland ? _r.Haken.NeueLinie : 1) * _r.HoeheMal(_g.Z[m.Feld[feld[vorn]]], k[vorn].Flasche, true) * k[vorn].KletterZeit * (nach ? 1 : _r.LastZeit(schwerste));
             if (n > 2) t *= _r.ZuDrittMal; if (nach) t *= Nachzug(k); Zusammen(z, p, vorn, false, false, t + um, rest, true);
         }
     }

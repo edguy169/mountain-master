@@ -111,6 +111,8 @@ public sealed class Geher
     public Ausstattung Ausstattung { get; }
     /// <summary>Last im Rucksack in kg, ohne was am Körper ist.</summary>
     public double LastKg { get; set; }
+    /// <summary>Der Schalter Frei ist an: Sie ziehen sich an keinem Haken hoch, auch wenn jemand Leitern dabeihat.</summary>
+    public bool NurFrei { get; set; }
     /// <summary>Wie gut er diese Route eingeübt hat, 0 bis 2,5 Punkte (P71).</summary>
     public double Eingeuebt { get; set; }
     /// <summary>Was er an einzelnen Routen eingeübt hat, nach Kennung der Route. Die Punkte gelten nur dort, mit und ohne Seil (P71).</summary>

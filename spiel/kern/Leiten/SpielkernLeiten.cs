@@ -185,7 +185,7 @@ public sealed partial class Spielkern
     private void LegtSeile(Berggruppe g, int von, int bis, double fertig, double stunden)
     {
         var neu = g.Auf.Stellen.Where(s => s.Klettern && _expeditionskarte!.Anteil(von, bis, s.FeldBis) > fertig + 1e-9).ToArray(); double minuten = neu.Sum(s => s.Minuten); if (minuten <= 0) return;
-        var zwei = g.Leute.OrderBy(l => l.Wer[Faehigkeit.Ausdauer]).Take(2).ToArray(); double weg = Vorausschau.Strecke(zwei, g.Auf, g.Beginn, false, false).Stunden + Vorausschau.Strecke(zwei, g.Ab, g.Beginn, true, false).Stunden;
+        var zwei = g.Leute.OrderBy(l => l.Wer[Faehigkeit.Ausdauer]).Take(2).ToArray(); double weg = Vorausschau.Strecke(zwei, g.Auf, g.Beginn, false).Stunden + Vorausschau.Strecke(zwei, g.Ab, g.Beginn, true).Stunden;
         foreach (var s in neu) s.Seilarbeit = Math.Max(0, stunden - weg) * s.Minuten / minuten; Vorausschau.Vergiss();
     }
     /// <summary>ANNAHME: Dauern Hinweg und Rückweg am Gipfeltag länger, planen sie im steilen Fels mit Nächten in der Wand.</summary>

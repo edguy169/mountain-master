@@ -95,10 +95,10 @@ internal sealed class Fernlauf
 
     // ---- Expeditionen --------------------------------------------------------------------------------------------------------------------------------
 
-    /// <summary>Die feste Liste der Expedition hat keine Trittleitern. Sie kommen dazu, wenn auf dem Weg eine Stelle liegt, die auch der Beste frei nur noch jedes zweite Mal schafft (EICHEN-F).</summary>
+    /// <summary>Die feste Liste der Expedition hat keine Trittleitern. Sie kommen dazu, wenn auf dem Weg Kletterfels liegt.</summary>
     private void Leitern(IReadOnlyList<Mitglied> l, Weg auf, DateOnly tag)
     {
-        if (!_k.Unterwegs.Rechnung.BrauchtHaken(l.Select(m => m.Geher).ToArray(), auf, tag) || _k.Welt!.Jahr.Neuestes(Teil.Trittleitern) is not { } g) return;
+        if (!_k.Unterwegs.Rechnung.BrauchtHaken(auf) || _k.Welt!.Jahr.Neuestes(Teil.Trittleitern) is not { } g) return;
         foreach (var m in l) m.Geher.Ausstattung[Teil.Trittleitern] = new Geraet(g) { Gekauft = tag.Year };
     }
 

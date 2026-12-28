@@ -45,7 +45,7 @@ public static class MehrereTeamsTests
             }
             return (warten, vor, zugleich);
         }
-        var gleich = Lauf(7, 7, Zielart.Hinauf, .2); var schnell = Lauf(5, 8, Zielart.Hinauf, .5); var rivalen = Lauf(5, 8, Zielart.AlsErster, .5); Console.WriteLine($"       gleich schnell {gleich}, hinten schneller {schnell}, Konkurrenten {rivalen}");
+        var gleich = Lauf(7, 7, Zielart.Hinauf, .2); var schnell = Lauf(4, 8, Zielart.Hinauf, .5); var rivalen = Lauf(4, 8, Zielart.AlsErster, .5);          // seit Haken überall erlaubt sind, ist ein Team mit 5 am Grat kaum langsamer Console.WriteLine($"       gleich schnell {gleich}, hinten schneller {schnell}, Konkurrenten {rivalen}");
         Ist.Wahr(gleich.Warten > 0, "wer dahinter ist, wartet"); Ist.Wahr(schnell.Vor > 0, "wer viel schneller ist, wird vorgelassen"); Ist.Gleich(0, rivalen.Vor, "Konkurrenten lassen einander nicht vorbei"); Ist.Wahr(rivalen.Warten > schnell.Warten, "sie warten lieber"); Ist.Wahr(gleich.Zugleich + rivalen.Zugleich == 0, "nie zwei Teams zugleich an derselben Stelle");
     }
 
