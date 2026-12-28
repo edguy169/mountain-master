@@ -20,7 +20,7 @@ public sealed partial class Bergtour
     /// <param name="braucht">Was jeden das an Kraft kostet.</param>
     /// <param name="nach">So lange bleiben sie vorher noch hier.</param>
     // ANNAHME (EICHEN-H): An Wänden, die mehr als einen Tag reines Klettern sind, rechnen sie mit der Hälfte mehr Zeit für Pausen, Stürme und Müdigkeit. Sonst schätzen sie die Nächte zu knapp (Cassin, Eiger)
-    private const double LangeWandAb = 24, LangeWandMehr = 1.5;
+    private const double LangeWandAb = 24, LangeWandMehr = 2;
     private Rastbedarf BisZumZiel(Berggruppe g, IReadOnlyList<Mitglied> leute, double[] energie, double[] braucht, double stunden, Weg weg, int ab, Streckenplan plan, double nach = 0)
     {
         int n = leute.Count, ende = weg.Stellen.Count; if (ab >= ende || stunden <= 0) return default; var e = (double[])energie.Clone(); var mal = new double[n]; for (int i = 0; i < n; i++) mal[i] = braucht[i] / Math.Max(.01, plan.Energie(leute[i].Nummer, ab, ende)); double hMal = stunden / Math.Max(.01, plan.StundenAb[ab]);
