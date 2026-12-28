@@ -107,6 +107,17 @@ public sealed class Gelaende
     private readonly int[] _gipfel;
 
     /// <summary>Beim Montblanc steht in ein paar Feldern die Zahl der Haken statt der Güte der Risse (FORMAT.md kennt nur 0 bis 4). Das zählt wie nicht bekannt, sonst stürzt jede Tour dort ab (gefunden mit WM-E).</summary>
+    /// <summary>
+    /// Nur zum Ausprobieren (EICHEN-J Punkt 3), im Spiel aus: MM_BREITE=lawine,eis,stein macht diese Bahnen an jeder Seite ein Feld breiter, etwa 45 m. Jedes Feld bekommt das Höchste aus sich und seinen Nachbarn.
+    /// </summary>
+    private void Verbreitere(string was)
+    {
+        void Breit<T>(T[] a) where T : IComparable<T> { var alt = (T[])a.Clone(); for (int f = 0; f < N; f++) foreach (int n in Nachbarn(f)) if (alt[n].CompareTo(a[f]) > 0) a[f] = alt[n]; }
+        if (was.Contains("lawine")) { foreach (var l in Lawinen) Breit(l); Breit(StufeLawine); }
+        if (was.Contains("eis")) { Breit(Serac); Breit(StufeSerac); }
+        if (was.Contains("stein")) { Breit(Stein); Breit(StufeStein); }
+    }
+
     private static byte[] Hoechstens4(byte[] h) => Array.Exists(h, x => x > 4) ? Array.ConvertAll(h, x => x > 4 ? (byte)0 : x) : h;
 
     /// <summary>Schlägt alles einmal nach. Die Nachbarpaare des Massivs werden danach freigegeben.</summary>
@@ -129,6 +140,7 @@ public sealed class Gelaende
         Bausteine = Liste("baustein"); Boeden = Liste("boden"); Gesteine = Liste("gestein");
 
         (Berg, SchrittHoehe) = BaueBerg(m.Nachbarn);
+        if (Environment.GetEnvironmentVariable("MM_BREITE") is { Length: > 0 } breite) Verbreitere(breite);
         m.PaareFreigeben();
 
         Grund = this; Feldgrund = this; SchlageRoutenNach();
