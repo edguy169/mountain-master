@@ -7,6 +7,9 @@ from scipy import ndimage as ndi
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H);sys.path.insert(0,os.path.join(H,'..','..','werkzeug'))
 from laden import konfig,arbeit
 C=25.;SEITE=280;NP=160
+# Breite der Bahnen (EICHEN-J, entschieden 28.12.2026: so breit wie in echt). Meter, die je Lawinenstufe zu jeder Seite neben den Teilchenwegen noch getroffen werden.
+# ANNAHME: Wo das Gelände die Bahn eng führt, kommt so ungefähr 25, 75, 125 und 225 m ganze Breite heraus, auf offenen Hängen mehr. Eisschlag mindestens 75 m. Steine fallen einzeln und bleiben schmal.
+BREITE=np.array([0,25,50,100],'f4');BREITE_EIS=np.array([25],'f4')
 MU=np.array([.42,.36,.31,.26],'f4');MD=np.array([250.,400,650,1000],'f4')      # Reibung und Widerstand je Lawinenstufe (referenz/rechnung/gelaende.py)
 # Eichung Schritt 4c (A18): eine Lawine bleibt liegen, wenn die Linie von ihrem Anfang flacher fällt als ALPHA (referenz/rechnung/gelaende.py),
 # eine Zelle zählt als getroffen erst ab KMIN der NP Teilchen eines Hangs (die äußersten Zufallswege sind keine Lawine), Wald löst nicht aus
@@ -26,7 +29,7 @@ SERAC_MIN=3.      # Hektar Gletscher, die über eine Kante ab 48 Grad schieben
 def serac_je_tag(ha):return (1/60.)*(np.maximum(ha,1e-6)/3.)**.873      # 3 ha alle 2 Monate, 10 ha alle 3 Wochen, 100 ha alle 2 Tage (P102)
 def kern():
     L=ctypes.CDLL(os.path.join(H,'kern.so'));P=ctypes.c_void_p
-    L.faelle.argtypes=[ctypes.c_int,ctypes.c_int,P,ctypes.c_float,ctypes.c_int,P,P,ctypes.c_int,ctypes.c_int,P,P,P,P,P,P,P,P,P,ctypes.c_int,ctypes.c_uint32,P,ctypes.c_int];return L
+    L.faelle.argtypes=[ctypes.c_int,ctypes.c_int,P,ctypes.c_float,ctypes.c_int,P,P,ctypes.c_int,ctypes.c_int,P,P,P,P,P,P,P,P,P,ctypes.c_int,ctypes.c_uint32,P,ctypes.c_int,P];return L
 def zeiger(a):return a.ctypes.data_as(ctypes.c_void_p) if a is not None else None
 def zonen(schluessel,mind):
     """Zellen mit gleichem Schlüssel sind eine Zone, ab mind Zellen. Rückgabe Startstellen, Zellen, Schlüssel je Zone"""
@@ -66,7 +69,7 @@ def rechnen(nr):
         inn=nachschub(z,s,eis,48,K.get('schneegrenze',2900)-200);m=(s>=48)&eis;zs2,zc2,_=zonen(np.where(m,ndi.label(m,np.ones((3,3)))[0] if K.get('serac_kante') else (yy//int(200/C))*100000+xx//int(200/C),-1),1);fl=np.add.reduceat(inn.ravel()[zc2],zs2[:-1]) if len(zc2) else np.zeros(0);ha=fl*C*C/1e4;ok=ha>=SERAC_MIN
         if ok.any():
             teile=[zc2[a:b] for a,b,q in zip(zs2[:-1],zs2[1:],ok) if q];zs3=np.r_[0,np.cumsum([len(t) for t in teile])].astype(np.int64);zc3=np.concatenate(teile).astype(np.int32);gew=serac_je_tag(ha[ok]).astype('f4');ns=len(teile)
-            L.faelle(h,w,zeiger(z),C,ns,zeiger(zs3),zeiger(zc3),NP,1,zeiger(np.array([.30],'f4')),zeiger(np.array([700.],'f4')),None,None,None,zeiger(gew),zeiger(S),None,None,0,11,None,1)
+            L.faelle(h,w,zeiger(z),C,ns,zeiger(zs3),zeiger(zc3),NP,1,zeiger(np.array([.30],'f4')),zeiger(np.array([700.],'f4')),None,None,None,zeiger(gew),zeiger(S),None,None,0,11,None,1,zeiger(BREITE_EIS))
             S*=25./C      # so geeicht
             kante=np.zeros(z.size,'f4');kante[zc3]=np.repeat(gew,np.diff(zs3));O['serac_kante']=kante.reshape(h,w);print('Seracs',ns,'größter Nachschub ha',round(float(ha.max())),'getroffen km²',round(float((S>0).sum())*C*C/1e6,1),flush=True)
     O['serac']=S
@@ -106,7 +109,7 @@ def rechnen(nr):
             i10,j10,i25,j25=i10[fertig],j10[fertig],i25[fertig],j25[fertig]
             if not len(i10):O[name]=np.zeros((h,w),'u1');continue
             gi,gj=(i10*Z/100).astype(np.int64),(j10*Z/100).astype(np.int64);key=np.full(z.size,-1,np.int64);key[i25*w+j25]=gi*100000+gj;zs4,zc4,_=zonen(key.reshape(h,w),1)      # je rund 100 m Grat eine Quelle
-            L.faelle(h,w,zeiger(z),C,len(zs4)-1,zeiger(zs4),zeiger(zc4),40,1,zeiger(np.array([.30],'f4')),zeiger(np.array([700.],'f4')),zeiger(cnt),None,None,None,None,None,None,0,13+st,None,1)
+            L.faelle(h,w,zeiger(z),C,len(zs4)-1,zeiger(zs4),zeiger(zc4),40,1,zeiger(np.array([.30],'f4')),zeiger(np.array([700.],'f4')),zeiger(cnt),None,None,None,None,None,None,0,13+st,None,1,None)
         O[name]=np.minimum(cnt[0],255).astype('u1')
     np.savez_compressed(A+'gefahr.npz',**O);print('gespeichert',sorted(O),flush=True)
 if __name__=='__main__':rechnen(sys.argv[1])
