@@ -84,12 +84,13 @@ public static class Bergmessung
         {
             var b = Messberge.Alle(name).First(); bool exp = b.Expedition is not null; var varianten = new List<(string Wie, Messberg B)>();
             Messberg Mit(params int[] k) => b with { Teams = new[] { new Mischteam(1, exp && k.Length == 2 && k[0] == k[1] ? new[] { k[0] } : k) } };
-            if (welche != "art")
+            if (welche == "gemischt") foreach (var (k, r) in new[] { (9, 4), (9, 9), (5, 4), (5, 9) }) varianten.Add(($"K {k} Blick {r}", Mit(k, k) with { Art = "gewoehnlich", Risiko = r }));          // Kletterkönnen und Gefahrenblick getrennt, EICHEN-I Punkt 9
+            else if (welche != "art")
             {
-                foreach (int k in name is "nordwand7" ? new[] { 4, 5, 6, 7, 8, 9, 10 } : name is "westflanke" or "nose" ? new[] { 4, 5, 6, 8, 10 } : new[] { 4, 6, 8, 10 }) varianten.Add(($"Koennen {k}", Mit(k, k)));
+                foreach (int k in name is "nordwand7" ? new[] { 4, 5, 6, 7, 8, 9, 10 } : name is "westflanke" or "nose" ? new[] { 4, 5, 6, 8, 10 } : new[] { 4, 6, 8, 10 }) varianten.Add(($"Koennen {k}", Mit(k, k) with { Art = "gewoehnlich" }));
                 if (name is "nanga" or "k2") varianten.Add(("Zwei 9+10 allein", Mit(9, 10) with { Expedition = new[] { (2, 0) } }));
             }
-            if (welche != "koennen")
+            if (welche is not ("koennen" or "gemischt"))
             {
                 var sieben = Mit(7, 7);
                 foreach (string a in new[] { "waghalsig", "gewoehnlich", "vorsichtig" }) varianten.Add((a, sieben with { Art = a }));
@@ -98,7 +99,8 @@ public static class Bergmessung
             foreach (var (wie, v) in varianten)
             {
                 var uhr = Stopwatch.StartNew(); var l = Miss(haupt, v, zahl); var los = l.Where(t => t.Los).ToArray(); int leute = los.Sum(t => t.Leute), alle = los.Sum(t => t.Leute + t.Traeger); var tote = los.SelectMany(t => t.Tote).ToArray();
-                aus.WriteLine($"TAFEL {name,-10} {wie,-16} los {100.0 * los.Length / l.Length,3:0} oben {100.0 * los.Count(t => t.Oben) / Math.Max(1, los.Length),3:0} leute {100.0 * los.Sum(t => t.LeuteOben) / Math.Max(1, leute),3:0} tote {tote.Length * 100.0 / Math.Max(1, alle),6:0.00}  | {Reihe(tote.Select(t => t.Woran), 3)} | {Reihe(los.Where(t => !t.Oben).Select(t => t.Exp ? t.Grund : t.Ursache), 3)} | {uhr.Elapsed.TotalSeconds:0} s"); aus.Flush(); GC.Collect();
+                double Je(Todesursache u) => tote.Count(t => t.Woran == u) * 100.0 / Math.Max(1, alle);
+                aus.WriteLine($"TAFEL {name,-10} {wie,-16} los {100.0 * los.Length / l.Length,3:0} oben {100.0 * los.Count(t => t.Oben) / Math.Max(1, los.Length),3:0} leute {100.0 * los.Sum(t => t.LeuteOben) / Math.Max(1, leute),3:0} tote {tote.Length * 100.0 / Math.Max(1, alle),6:0.00}  | {Reihe(tote.Select(t => t.Woran), 3)} | {Reihe(los.Where(t => !t.Oben).Select(t => t.Exp ? t.Grund : t.Ursache), 3)} | Lawine {Je(Todesursache.Lawine):0.00} Spalte {Je(Todesursache.Spalte):0.00} Kälte/Blitz {Je(Todesursache.Kaelte) + Je(Todesursache.Blitz):0.00} | {uhr.Elapsed.TotalSeconds:0} s"); aus.Flush(); GC.Collect();
             }
         }
     }
