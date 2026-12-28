@@ -111,13 +111,13 @@ public sealed class Weg
     }
 
     /// <summary>Eine Route aus der Karte, hinauf oder hinunter. Hinunter kommt man über ein Pendel nicht zurück, dort wird gerade abgeseilt.</summary>
-    public static Weg Auf(Gelaende g, Route route, Bewegungsregeln regeln, bool abwaerts = false, Func<int, bool>? steht = null)
+    public static Weg Auf(Gelaende g, Route route, Bewegungsregeln regeln, bool abwaerts = false, Func<int, bool>? steht = null, int[]? versetzt = null)
     {
         if (route.Felder.Length < 2) throw new ArgumentException("Diese Route hat keinen Verlauf: " + route.Id, nameof(route));
-        g.Pendeln ??= regeln.Pendeln; var felder = (int[])route.Felder.Clone();
+        g.Pendeln ??= regeln.Pendeln; var felder = (int[])(versetzt ?? route.Felder).Clone();
         var abseilen = Enumerable.Range(0, felder.Length).Select(i => g.AbschnittAn(route.Nr, i)?.Abseilen ?? false).ToArray();
         var pendel = JeGlied(route); for (int i = 1; i < felder.Length; i++) if (pendel?[i] is null && !g.SindNachbarn(felder[i - 1], felder[i])) (pendel ??= new Pendel?[felder.Length])[i] = g.PendelVon(felder[i - 1], felder[i]);      // eine Route, die erst im Spiel entstand
-        if (abwaerts && pendel is not null && pendel.Any(p => p is not null)) { var auf = Auf(g, route, regeln, false, steht); return auf.Zurueck(auf.Stellen.Count); }
+        if (abwaerts && pendel is not null && pendel.Any(p => p is not null)) { var auf = Auf(g, route, regeln, false, steht, versetzt); return auf.Zurueck(auf.Stellen.Count); }
         if (abwaerts) { Array.Reverse(felder); Array.Reverse(abseilen); }
         return new Weg(g, Glieder(g, felder, LaengeMal(g, route), pendel), regeln, steht, abseilen, route.Id, pendel) { Route = route };
     }

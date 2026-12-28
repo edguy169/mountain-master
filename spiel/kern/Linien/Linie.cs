@@ -74,6 +74,14 @@ public sealed class Linie
         return new Linie(route.Id, Linienart.Route, (int[])route.Felder.Clone(), null, route, -1);
     }
 
+    /// <summary>Dieselbe Linie, an einzelnen Stellen ein Feld daneben, um eine erkannte Gefahr herum (EICHEN-I Punkt 10). Anzahl und Ziel bleiben, eine Route bleibt dieselbe Route.</summary>
+    public Linie Versetzt(int[] felder)
+    {
+        if (felder.Length != _felder.Length) throw new ArgumentException("Gleich viele Felder", nameof(felder));
+        return new Linie(Id, Art, (int[])felder.Clone(), _ergaenzt, Route, Von);
+    }
+    private bool Verschoben => Route is not null && !_felder.AsSpan().SequenceEqual(Route.Felder);
+
     /// <summary>Eine neue Linie über diese Felder. Jedes muss Nachbar des vorigen sein oder sich von dort mit einem Pendel erreichen lassen (P346).</summary>
     /// <param name="ergaenzt">Je Feld, ob der Kletterer es in eine Lücke gesetzt hat. Ohne Angabe keines.</param>
     /// <param name="auchZurueck">Auch am hängenden Seil über ein Pendel zurück, für den Weg, den man auf dem Rückzug geht.</param>
@@ -121,7 +129,7 @@ public sealed class Linie
 
     /// <summary>Der Weg zum Klettern, eingeteilt in Stellen und Etappen. Bei einer Route gelten ihre eigenen Angaben zu Länge und Abseilen.</summary>
     public Weg Weg(Gelaende g, Bewegungsregeln regeln, bool abwaerts = false, Func<int, bool>? steht = null) =>
-        Route is not null ? Bewegung.Weg.Auf(g, Route, regeln, abwaerts, steht) : abwaerts && Pendelt(g) ? Bewegung.Weg.Ueber(g, _felder, regeln, steht, Id).Hinunter(Id) : Bewegung.Weg.Ueber(g, abwaerts ? Zurueck(_felder.Length - 1) : _felder, regeln, steht, Id);
+        Route is not null ? Bewegung.Weg.Auf(g, Route, regeln, abwaerts, steht, Verschoben ? _felder : null) : abwaerts && Pendelt(g) ? Bewegung.Weg.Ueber(g, _felder, regeln, steht, Id).Hinunter(Id) : Bewegung.Weg.Ueber(g, abwaerts ? Zurueck(_felder.Length - 1) : _felder, regeln, steht, Id);
 
     /// <summary>Kommt in dieser Linie ein Pendel vor?</summary>
     public bool Pendelt(Gelaende g) { if (Route is { Pendel.Length: > 0 }) return true; for (int i = 1; i < _felder.Length; i++) if (!g.SindNachbarn(_felder[i - 1], _felder[i])) return true; return false; }
@@ -131,7 +139,7 @@ public sealed class Linie
     /// <summary>Von einer Route steht nur die Kennung da.</summary>
     public JsonObject Speichern()
     {
-        if (Route is not null) return new JsonObject { ["id"] = Id };
+        if (Route is not null) return Verschoben ? new JsonObject { ["id"] = Id, ["versetzt"] = new JsonArray(_felder.Select(f => (JsonNode?)f).ToArray()) } : new JsonObject { ["id"] = Id };
         var o = new JsonObject { ["id"] = Id, ["art"] = (int)Art, ["von"] = Von, ["felder"] = new JsonArray(_felder.Select(f => (JsonNode?)f).ToArray()) };
         var e = Stuecke().Where(s => s.Merkmal != 0).SelectMany(s => new JsonNode?[] { s.Von, s.Bis }).ToArray();
         if (e.Length > 0) o["ergaenzt"] = new JsonArray(e);
@@ -141,7 +149,7 @@ public sealed class Linie
     public static Linie Laden(JsonObject o, Gelaende g)
     {
         string id = o["id"]!.GetValue<string>();
-        if (o["felder"] is not JsonArray f) return Aus(g.Route(id) ?? throw new InvalidDataException("Route " + id));
+        if (o["felder"] is not JsonArray f) { var route = Aus(g.Route(id) ?? throw new InvalidDataException("Route " + id)); return o["versetzt"] is JsonArray v ? route.Versetzt(v.Select(x => x!.GetValue<int>()).ToArray()) : route; }
         var felder = f.Select(x => x!.GetValue<int>()).ToArray();
         var ergaenzt = new bool[felder.Length];
         if (o["ergaenzt"] is JsonArray e) for (int k = 0; k + 1 < e.Count; k += 2) for (int i = e[k]!.GetValue<int>(); i <= e[k + 1]!.GetValue<int>(); i++) ergaenzt[i] = true;

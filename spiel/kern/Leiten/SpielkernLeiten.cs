@@ -39,7 +39,7 @@ public sealed partial class Spielkern
     /// <param name="zufall">Von -1 bis 1, wie weit er sich bei den Tagen verschätzt.</param>
     public Expeditionsvorhaben? PlaneExpedition(int leiter, IReadOnlyList<Mitglied> leute, IReadOnlySet<int> hochtraeger, Linie linie, DateOnly beginn, bool flaschen = false, Reserve? reserve = null, Lagerzahl? zahl = null, int mehrRunden = 0, double zufall = 0, bool nurDieExpedition = false)
     {
-        var v = Vorausschau; var g = Gelaende!; var chef = leute.First(l => l.Nummer == leiter); var wann = beginn.ToDateTime(new TimeOnly(9, 0)); int tag = Wetter.TagNr(beginn); var weg = linie.Weg(g, Unterwegs.Regeln, false, Welt!.Jahr.Steht); var karte = Karte(weg, linie: linie, koennen: Koennen(leute.Where(l => !hochtraeger.Contains(l.Nummer))));
+        var v = Vorausschau; var g = Gelaende!; var chef = leute.First(l => l.Nummer == leiter); var wann = beginn.ToDateTime(new TimeOnly(9, 0)); int tag = Wetter.TagNr(beginn); linie = UmGefahrHerum(linie, chef, tag); var weg = linie.Weg(g, Unterwegs.Regeln, false, Welt!.Jahr.Steht); var karte = Karte(weg, linie: linie, koennen: Koennen(leute.Where(l => !hochtraeger.Contains(l.Nummer))));
         // Hält der Leiter es ohne Flasche für unmöglich, denkt er nicht einmal darüber nach und plant mit (P195)
         if (!flaschen && !chef.Spieler && !chef.Wesen.Hat(Wesen.Visionaer) && Glaube.GiltAlsUnmoeglich(Unmoegliches.OhneFlasche, beginn.Year, g.Z[linie.Ziel], Hoechstes(b => b.OhneFlasche > 0))) flaschen = true;
         // Wo ein Lager sicher ist und was oben unbekannt ist, sagt ihm seine eigene Karte
@@ -144,6 +144,30 @@ public sealed partial class Spielkern
             var (neu, rekord) = WasNeuWaere(v.Linie, x.Plan.Flaschen, x.Heute.AddDays((int)v.Plan.Tage)); return new Routenplan(v.Plan, v.Karte, l => { (_expeditionskarte, _expeditionslinie) = (v.Karte, v.Linie); return FeldVon(v.Karte, l); }, w.Meinung.Unbekannt > 0 ? 3 : 0, gefahr, neu, rekord);
         }
         return null;
+    }
+
+    /// <summary>
+    /// Sieht der Leiter auf der Linie eine Gefahr, die sich ein Feld daneben umgehen lässt, geht sein Team dort (EICHEN-I Punkt 10). Nur auf ein Feld, das nicht steiler, nicht schwerer und nicht spaltiger ist.
+    /// Er urteilt mit seiner eigenen Karte oder, ohne eine, nach dem, was er der Stelle ansieht. ANNAHME: Mit Karte lohnt es ab einer Stufe weniger, ohne ab einem Drittel weniger Gefahr
+    /// </summary>
+    private Linie UmGefahrHerum(Linie linie, Mitglied chef, int tag)
+    {
+        var g = Gelaende!; var felder = linie.Felder.ToArray(); var drauf = felder.ToHashSet(); bool anders = false;
+        var bild = chef.Karte is { } k ? Linienplaner.Bild.Lies(k, Linien.Plankopf.Von(chef.Wer, Eigenschaften), tag) : null;
+        double Gefahr(int f) => bild is not null ? bild.Gefahr[f] : Vorausschau.U.Gefahren.Platzgefahr(f, chef.Wer.Nummer, chef.Wer[Faehigkeit.Risiko]);
+        for (int i = 1; i < felder.Length - 1; i++)
+        {
+            int alt = felder[i], davor = felder[i - 1], danach = felder[i + 1]; if (!g.SindNachbarn(davor, alt) || !g.SindNachbarn(alt, danach)) continue;
+            double am = Gefahr(alt); if (am <= 0) continue; double grenze = bild is not null ? am - 1 : am * 2 / 3; int beste = -1;
+            foreach (int n in g.Nachbarn(alt))
+            {
+                if (drauf.Contains(n) || !g.SindNachbarn(davor, n) || !g.SindNachbarn(n, danach) || bild is not null && bild.Grau[n]) continue;
+                if (Math.Abs(g.Z[n] - g.Z[alt]) > 60 || g.Lager[n] < g.Lager[alt] || g.Steil[n] > g.Steil[alt] || g.Fels[n] > g.Fels[alt] || g.Eis[n] > g.Eis[alt] || g.Spalten[n] > g.Spalten[alt]) continue;
+                double x = Gefahr(n); if (x <= grenze) { grenze = x; beste = n; }
+            }
+            if (beste >= 0) { drauf.Remove(alt); drauf.Add(beste); felder[i] = beste; anders = true; }
+        }
+        return anders ? linie.Versetzt(felder) : linie;
     }
 
     /// <summary>Der Spieler nimmt eine andere Linie zum selben Berg, während schon etwas steht (P171). Lager, die auch darauf liegen, bleiben. Falsch, wenn dort keine Lager gehen.</summary>
