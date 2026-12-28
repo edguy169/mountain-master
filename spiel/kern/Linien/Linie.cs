@@ -80,7 +80,7 @@ public sealed class Linie
         if (felder.Length != _felder.Length) throw new ArgumentException("Gleich viele Felder", nameof(felder));
         return new Linie(Id, Art, (int[])felder.Clone(), _ergaenzt, Route, Von);
     }
-    private bool Verschoben => Route is not null && !_felder.AsSpan().SequenceEqual(Route.Felder);
+    internal bool Verschoben => Route is not null && !_felder.AsSpan().SequenceEqual(Route.Felder);
 
     /// <summary>Eine neue Linie über diese Felder. Jedes muss Nachbar des vorigen sein oder sich von dort mit einem Pendel erreichen lassen (P346).</summary>
     /// <param name="ergaenzt">Je Feld, ob der Kletterer es in eine Lücke gesetzt hat. Ohne Angabe keines.</param>

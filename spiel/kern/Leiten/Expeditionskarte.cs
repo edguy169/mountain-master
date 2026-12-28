@@ -33,6 +33,9 @@ public sealed class Expeditionskarte : IExpeditionsberg
     {
         double ganz = 0, bisher = 0; for (int i = Lager[von]; i < Lager[bis]; i++) ganz += Hinauf.Stellen[i].Minuten; var f = new List<int>();
         for (int i = Lager[von]; i < Lager[bis] && (f.Count < 2 || bisher < teil * ganz - 1e-9); i++) { bisher += Hinauf.Stellen[i].Minuten; foreach (var x in Hinauf.Stellen[i].Glieder) if (f.Count == 0 || f[^1] != x.Feld) f.Add(x.Feld); }
+        // Steht das Zelt neben der Linie, beginnt und endet der Weg beim Zelt (EICHEN-I Punkt 10)
+        if (f.Count > 0 && von > 0 && von < Lager.Length - 1 && _zelte.TryGetValue(Lager[von], out int unten) && unten != f[0] && _g.SindNachbarn(unten, f[0])) f.Insert(0, unten);
+        if (f.Count > 0 && teil >= 1 && bis < Lager.Length - 1 && _zelte.TryGetValue(Lager[bis], out int oben) && oben != f[^1] && _g.SindNachbarn(f[^1], oben)) f.Add(oben);
         return f.ToArray();
     }
 
@@ -257,15 +260,30 @@ public sealed class Expeditionskarte : IExpeditionsberg
     /// Wo das Zelt steht, wenn hier eine neue Stelle anfängt: auf ihrem ersten Feld. Auf einer Linie, die keine Route der Karte ist, endet die Stelle davor oft gerade auf dem Band, dann steht es dort (SPIELTEST-1).
     /// </summary>
     /// <summary>Wie gefährlich dem Leiter ein Feld vorkommt, größer ist schlimmer. Null heißt, er schaut sich nur die Linie an (EICHEN-I Punkt 10).</summary>
-    public Func<int, double>? Platzgefahr { get; set; }
-    /// <summary>Das Zelt kommt auf das Feld der Linie oder daneben, je nachdem, wo er die wenigste Gefahr sieht. Wer schlecht einschätzt, stellt es auch mal in die Schussbahn.</summary>
-    internal int Zeltfeld(int stelle)
+    /// <summary>Die Felder der Linie, wenn sie von der Route der Karte abweicht, sonst null.</summary>
+    public int[]? Umgangen { get; set; }
+    public Func<int, double>? Platzgefahr
     {
-        int f = Linienfeld(stelle); if (stelle == 0 || Platzgefahr is not { } gefahr) return f;
-        int beste = f; double am = gefahr(f);
-        foreach (int n in _g.Nachbarn(f)) if (_g.Lager[n] >= _g.Lager[f] && Math.Abs(_g.Z[n] - _g.Z[f]) <= 60 && gefahr(n) is var x && x < am) { am = x; beste = n; }
-        return beste;
+        set
+        {
+            _zelte.Clear(); if (value is null) return;
+            for (int s = 1; s < Hinauf.Stellen.Count; s++)
+            {
+                int f = Linienfeld(s), beste = f; double am = value(f);
+                foreach (int n in _g.Nachbarn(f)) if (_g.Lager[n] >= _g.Lager[f] && Math.Abs(_g.Z[n] - _g.Z[f]) <= 60 && value(n) is var x && x < am) { am = x; beste = n; }
+                if (beste != f) _zelte[s] = beste;
+            }
+        }
     }
+    private readonly Dictionary<int, int> _zelte = new();
+    /// <summary>Die Zelte neben der Linie, je Stelle und Feld. Gehört in den Spielstand, denn nach dem Laden weiß niemand mehr, was der Leiter damals sah.</summary>
+    public int[] Zeltfelder
+    {
+        get => _zelte.OrderBy(p => p.Key).SelectMany(p => new[] { p.Key, p.Value }).ToArray();
+        set { _zelte.Clear(); for (int i = 0; i + 1 < value.Length; i += 2) _zelte[value[i]] = value[i + 1]; }
+    }
+    /// <summary>Das Zelt kommt auf das Feld der Linie oder daneben, je nachdem, wo er die wenigste Gefahr sieht. Wer schlecht einschätzt, stellt es auch mal in die Schussbahn.</summary>
+    internal int Zeltfeld(int stelle) => _zelte.TryGetValue(stelle, out int f) ? f : Linienfeld(stelle);
     private int Linienfeld(int stelle) { int f = Hinauf.Stellen[stelle].FeldVon; if (stelle == 0 || Hinauf.Route is not null || _g.Lager[f] >= 2) return f; var davor = Hinauf.Stellen[stelle - 1]; return davor.Ort >= 0 && _g.Lager[davor.FeldBis] >= 2 ? davor.FeldBis : f; }
     /// <summary>Zu jedem Platz aus <see cref="Profil"/> die Stelle auf der Linie.</summary>
     public int[] Stellen { get; private set; } = Array.Empty<int>();

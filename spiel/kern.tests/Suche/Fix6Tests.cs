@@ -74,7 +74,7 @@ public static class Fix6Tests
         {
             using var k = Jungfrau(s, 12, out var x, tage: 60); if (x.Letztes < 2) continue; n++; for (int i = 0; i < 6 && Laeuft(x); i++) k.RechneTag(); if (!Laeuft(x)) continue; var ka = (Expeditionskarte)x.Berg; int weg = 1, vorher = x.Letztes, gipfel = ka.Lager[^1], oben = x.Lager[^1].Feld;
             x.Waehle(weg, new Ausweg(Kern.Leiten.Auswegart.WenigerLager, 0, 0)); Ist.Gleich(vorher - 1, x.Letztes, "ein Lager weniger"); Ist.Gleich(x.Lager.Count + 1, ka.Lager.Length, "die Karte hat dieselben Lager"); Ist.Gleich(gipfel, ka.Lager[^1], "ganz oben ist der Gipfel");
-            var f = ka.Felder(x.Letztes, x.Letztes + 1); Ist.Gleich(ka.Hinauf.Stellen[^1].FeldBis, f[^1], "der Gipfelgang endet auf dem Gipfel"); Ist.Gleich(oben, f[0], "und beginnt im letzten Lager"); for (int i = 1; i <= x.Letztes; i++) Ist.Gleich(x.Lager[i].Feld, ka.Hinauf.Stellen[ka.Lager[i]].FeldVon, "jedes Lager liegt am Ende seiner Etappe");
+            var f = ka.Felder(x.Letztes, x.Letztes + 1); Ist.Gleich(ka.Hinauf.Stellen[^1].FeldBis, f[^1], "der Gipfelgang endet auf dem Gipfel"); Ist.Gleich(oben, f[0], "und beginnt im letzten Lager"); for (int i = 1; i <= x.Letztes; i++) Ist.Wahr(x.Lager[i].Feld == ka.Hinauf.Stellen[ka.Lager[i]].FeldVon || k.Gelaende!.SindNachbarn(x.Lager[i].Feld, ka.Hinauf.Stellen[ka.Lager[i]].FeldVon), "jedes Lager liegt am Ende seiner Etappe oder ein Feld daneben");
             using var b = Geladen(k); Ist.Gleich(Stand(k), Stand(b), "auch nach dem Laden"); int tage = 0; while (Laeuft(x) && tage++ < 120) k.RechneTag(); Ist.Wahr(!Laeuft(x), "und geht zu Ende");
         }
         Ist.Wahr(n > 0, "mit zwei Lagern gibt es das");

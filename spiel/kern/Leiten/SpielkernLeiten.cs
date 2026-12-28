@@ -79,7 +79,7 @@ public sealed partial class Spielkern
         }
         // Wer schnell gehen kann und will, plant sein oberstes Lager ein Stück tiefer und geht den letzten Tag in einem Zug (Punkt 21). Vorsichtige tun das nie
         if (!flaschen && hochtraeger.Count == 0 && leute.Count <= Expeditionsplaner.KleinBis && plan.Lager.Count >= 2 && leute.All(l => !l.Spieler) && !chef.Wesen.Hat(Wesen.Vorsichtig)) plan = MitSchnellemZug(plan) ?? plan;
-        karte.Setze(plan.Lager.Select(l => karte.Stellen[l.Platz]).ToArray()); return new(plan, karte, linie);
+        karte.Setze(plan.Lager.Select(l => karte.Stellen[l.Platz]).ToArray()); karte.Umgangen = linie.Verschoben ? linie.Felder.ToArray() : null; return new(plan, karte, linie);
         Expeditionsplan? MitSchnellemZug(Expeditionsplan voll)
         {
             var am = DateOnly.FromDateTime(gut); karte.Setze(voll.Lager.Select(l => karte.Stellen[l.Platz]).ToArray()); var ueblich = karte.Etappe(voll.Lager.Count, am, false); double deckel = g.Z[karte.Feld(voll.Lager.Count - 1)];
@@ -259,7 +259,7 @@ public sealed partial class Spielkern
 
     private void SpeichereExpedition(JsonObject stand)
     {
-        if (Lernbuch is { } lb) stand["expeditionslernen"] = lb.Speichern(); if (Expedition is not { } x) return; var o = x.Speichern(Entscheiden.Bergtour.Speichern); o["linie"] = _expeditionslinie!.Speichern(); o["stellen"] = new JsonArray(_expeditionskarte!.Lager[1..^1].Select(n => (JsonNode?)n).ToArray()); o["koennen"] = new JsonArray(_expeditionskarte.Koennen.Fels, _expeditionskarte.Koennen.Eis, _expeditionskarte.Koennen.Hoehe);
+        if (Lernbuch is { } lb) stand["expeditionslernen"] = lb.Speichern(); if (Expedition is not { } x) return; var o = x.Speichern(Entscheiden.Bergtour.Speichern); o["linie"] = _expeditionslinie!.Speichern(); if (_expeditionskarte!.Zeltfelder is { Length: > 0 } zl) o["zelte"] = new JsonArray(zl.Select(n => (JsonNode?)n).ToArray()); o["stellen"] = new JsonArray(_expeditionskarte!.Lager[1..^1].Select(n => (JsonNode?)n).ToArray()); o["koennen"] = new JsonArray(_expeditionskarte.Koennen.Fels, _expeditionskarte.Koennen.Eis, _expeditionskarte.Koennen.Hoehe);
         if (_etappenauftrag is { } a) o["etappe"] = new JsonArray(a.Wer, (int)a.Was, a.Von, a.Nach, a.Gruppe, a.Leicht ? 1 : 0, _etappenweg); stand[ExpeditionImStand] = o;
     }
     /// <summary>Nach der Tour laden, denn die laufende Etappe des Spielers steht dort.</summary>
@@ -268,7 +268,7 @@ public sealed partial class Spielkern
         VergissExpedition(); Lernbuch = stand["expeditionslernen"] is JsonObject lb ? Karriere.Fern.Expeditionslernen.Laden(lb, new(Karriereregeln.Daten["fern"])) : null; if (stand[ExpeditionImStand] is not JsonObject o) return;
         try
         {
-            _expeditionslinie = Linie.Laden(o["linie"]!.AsObject(), Gelaende!); _expeditionskarte = Karte(_expeditionslinie.Weg(Gelaende!, Unterwegs.Regeln, false, Welt!.Jahr.Steht), o["stellen"]!.AsArray().Select(n => n!.GetValue<int>()).ToArray(), _expeditionslinie, o["koennen"] is JsonArray kn ? (kn[0]!.GetValue<int>(), kn[1]!.GetValue<int>(), kn[2]!.GetValue<int>()) : default);
+            _expeditionslinie = Linie.Laden(o["linie"]!.AsObject(), Gelaende!); _expeditionskarte = Karte(_expeditionslinie.Weg(Gelaende!, Unterwegs.Regeln, false, Welt!.Jahr.Steht), o["stellen"]!.AsArray().Select(n => n!.GetValue<int>()).ToArray(), _expeditionslinie, o["koennen"] is JsonArray kn ? (kn[0]!.GetValue<int>(), kn[1]!.GetValue<int>(), kn[2]!.GetValue<int>()) : default); if (o["zelte"] is JsonArray zl) _expeditionskarte.Zeltfelder = zl.Select(n => n!.GetValue<int>()).ToArray();
             // Wer gerade auf einer Etappe ist, den gibt es nur einmal: Er kommt aus der Tour
             var unterwegs = Bergtour?.Gruppen.SelectMany(g => g.Leute).GroupBy(m => m.Nummer).ToDictionary(m => m.Key, m => m.First()) ?? new();
             Expedition = Verbinde(Leiten.Expedition.Laden(o, Expeditionsplaner, Koerperregeln, Gemuetsregeln, Basislagerregeln, _expeditionskarte, wuerfel, m => unterwegs.TryGetValue(m["nr"]!.GetValue<int>(), out var da) ? da : Entscheiden.Bergtour.LadeMitglied(m, (nr, a) => Geher(nr, a), Eigenschaften, Welt), Beziehungen, Abnutzung, Welt!.Jahr.FunkspruchKommtDurch));
