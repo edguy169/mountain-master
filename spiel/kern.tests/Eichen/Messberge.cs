@@ -39,7 +39,7 @@ public static class Messberge
         new("nordwand8", "massiv_06_eiger_moench_jungfrau", "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE", 1965, (7, 8), Schwerpunkt.EisMixed, new[] { T(1, 8, 8) }, 85, 3, "Steine", "Nur Können 8") { Gewicht = Zielgewicht.Gross },
         new("nose", "massiv_09_yosemite", "ROUTE_EL_CAPITAN_THE_NOSE", 2015, (5, 10), Schwerpunkt.FelsBigWall, new[] { T(.25, 4, 4), T(.35, 5, 5), T(.25, 6, 5), T(.1, 6, 6), T(.05, 8, 8) }, 55, .1, "selten, Absturz", "Heute versuchen es viele, denen die Übung fehlt, dazu ein paar sehr gute"),
         new("montblanc", "massiv_05_mont_blanc", "MM_NEU_MONT_BLANC_LEICHTESTER_WEG", 2015, (6, 9), Schwerpunkt.Allrounder, new[] { T(.4, 7, 3, 3), T(.25, 5, 4), T(.2, 4, 4, 3), T(.15, 3, 3) }, 50, .04, "Steine und Absturz im Couloir", "Viele mit Führer und zwei Gästen, viele Anfänger"),
-        new("everest", "massiv_01_everest", "ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL", 1970, (3, 3), Schwerpunkt.Hoehe, new[] { T(.5, 8), T(.5, 7) }, 50, 2.2, "Absturz und Lawine", "Ausgesuchte Leute, je Team im Schnitt 7 oder 8") { Expedition = new[] { (12, 20), (19, 37) }, Ziel = "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST", Tage = 75 },
+        new("everest", "massiv_01_everest", "ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL", 1970, (3, 3), Schwerpunkt.Hoehe, new[] { T(.5, 8), T(.5, 7) }, 22, 2.2, "Absturz und Lawine", "Ausgesuchte Leute, je Team im Schnitt 7 oder 8") { Expedition = new[] { (12, 20), (19, 37) }, Ziel = "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST", Tage = 75 },
     };
 
     /// <summary>Daran wird nie gedreht.</summary>
