@@ -12,7 +12,7 @@ public sealed partial class Fernblick
     private sealed class Hoehenlage
     {
         public Wetterlage W; public double Eislage; public bool Bruechig; public double[] Schnee = null!; public readonly bool[] Weich = new bool[9], Bald = new bool[9]; public readonly Lawinenstufe[] Stufe = new Lawinenstufe[9];
-        public double Grenze, Stein, Blitz;
+        public double Grenze, Blitz;
     }
     private readonly Dictionary<(int Stufe, int Stunde, bool ImTal), Hoehenlage> _hoehen = new();
     private readonly short[] _stufe; private readonly byte[] _richtung; private readonly bool[] _steil, _firn, _eis; private readonly byte[] _grund; private readonly (short Stufe, byte Richtung)[] _hang; private readonly bool[] _fuerSchnee;
@@ -37,7 +37,7 @@ public sealed partial class Fernblick
         var e = _r.Eisanteil; double summe = 0; bool trocken = true; for (int s = tagNr * 3 - 1; s >= (tagNr - e.Tage) * 3; s--) { var w = _v.Schritt(stufe, s); summe += w.Grad; if (s >= (tagNr - e.TrockenTage) * 3 && (w.RegenMm > 0 || w.SchneeCm > 0)) trocken = false; } h.Eislage = e.Lage(summe / (e.Tage * 3), trocken);
         var (td, th) = Verhaeltnisse.Zeit(tag, stunde + _r.Punkte.BruchharschStunden); int tn = Wetter.TagNr(td);
         for (int d = 0; d < 9; d++) { h.Weich[d] = _welt.Schnee.Weich(stufe, d, tagNr, stunde); h.Bald[d] = !h.Weich[d] && _welt.Schnee.Weich(stufe, d, tn, th); h.Stufe[d] = _welt.Schnee.LawinenstufeBei(h.Schnee[3 * d + 2]); }
-        h.Stein = _gr.SteinKarte * (h.W.Gefroren ? _gr.SteinGefroren : stunde >= _gr.NachmittagVon && stunde < _gr.NachmittagBis ? _gr.SteinNachmittag : 1); h.Blitz = h.W.Gewitter ? _r.BlitzJeStunde : 0; return _hoehen[k] = h;
+        h.Blitz = h.W.Gewitter ? _r.BlitzJeStunde : 0; return _hoehen[k] = h;
     }
 
     private Feldlage[] Lage(Form m, DateOnly tag, double uhr)
@@ -71,7 +71,7 @@ public sealed partial class Fernblick
         if (_g.WechteMittel[f] > 0 || _g.WechteGross[f] > 0) { var (a, b) = _gef.Wechten.BrichtJeTag(f, tag, stunde); mittel = a * _g.WechteMittel[f] / 24; gross = b * _g.WechteGross[f] / 24; }
         if (_g.Wechte[f] > 0 && _gef.Wechten.Haengt(f, tag) is > 0 and var haengt) wechte = _gr.Wechte(haengt, _gef.Wechten.Zustand(f, tag, stunde), false);
         double spalte = (_droht[f] & Spalten) == 0 ? 0 : _gr.Spalte(_gef.Spalten(f), 0) * (o.Weich[_richtung[f]] ? _gr.SpalteWeich : o.W.Gefroren ? _gr.SpalteGefroren : 1);
-        return new Gefahrenwerte(law / 24, _g.Serac[f] * _gr.SeracKarte / 24, _g.Stein[f] <= 0 ? 0 : Math.Min(1, _g.Stein[f] * o.Stein), mittel, gross, (_droht[f] & Blitz) != 0 ? o.Blitz : 0, loest, spalte, wechte);
+        return new Gefahrenwerte(law / 24 * _gef.SchneeSchmelze(f, o.W, tag, stunde), _g.Serac[f] * _gr.SeracKarte / 24 * _gef.EisSchmelze(f, o.W, tag, stunde), _g.Stein[f] <= 0 ? 0 : Math.Min(1, _g.Stein[f] * _gr.SteinKarte * _gef.SteinSchmelze(f, o.W, tag, stunde)), mittel, gross, (_droht[f] & Blitz) != 0 ? o.Blitz : 0, loest, spalte, wechte);
     }
 
     /// <summary>Irgendein Feld auf dieser Höhenstufe, damit das Wetter des Hangs gelesen werden kann. Liegt keines im Blatt, zählt das Feld selbst.</summary>

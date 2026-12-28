@@ -153,12 +153,16 @@ public static class Fix4Tests
     [Pruefung("gegend")]
     public static void N26_Steinschlag_ist_nur_am_Nachmittag_doppelt()
     {
-        // Gefroren kommt nur ein Fünftel herunter, am Nachmittag doppelt so viel. Nachmittag ist hier 12 bis 18 Uhr (Annahme)
+        // Die Grundgefahr bleibt. Gefroren kommt ein Fünftel, nachts ohne Frost die Grundmenge, mit Nachmittag und Sonne bis doppelt (EICHEN-K Punkt 6)
         var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966); var g = u.Rechnung.G; var v = u.Rechnung.V; int f = Feld(g, i => g.Stein[i] is > .05f and < 5 && g.Z[i] is > 2000 and < 3000);
         double Je(DateOnly t, double uhr) => u.Gefahren.Echt(f, t, uhr).Stein / u.Gefahren.R.SteinKarte / g.Stein[f]; int warm = 0, kalt = 0;
         for (var t = new DateOnly(1966, 1, 1); t.Year == 1966; t = t.AddDays(3))
-            foreach (var (uhr, mal) in new[] { (3.0, 1.0), (9, 1), (11.9, 1), (12, 2), (15, 2), (17.9, 2), (18, 1), (20, 1), (23, 1) })
-                if (v.Um(f, t, uhr).Grad < 0) { kalt++; Nahe(.2, Je(t, uhr), 1e-6, $"gefroren um {uhr}"); } else { warm++; Nahe(mal, Je(t, uhr), 1e-6, $"nicht gefroren um {uhr}"); }
+            foreach (var uhr in new[] { 3.0, 9, 11.9, 12, 15, 17.9, 18, 23 })
+            {
+                double je = Je(t, uhr); bool nacht = uhr is 3 or 23, mittag = uhr is >= 12 and < 18;
+                if (Math.Abs(je - .2) < 1e-6) { kalt++; continue; }
+                warm++; Ist.Wahr(je >= (mittag ? 1.5 : 1) - 1e-6 && je <= 2 + 1e-6, $"um {uhr}: {je}"); if (nacht) Nahe(1, je, 1e-6, "nachts ohne Frost die Grundmenge"); Ist.Wahr(nacht == false || v.Um(f, t, uhr).Grad > 0, "nachts taut es nur bei Plusgraden");
+            }
         Ist.Wahr(warm > 100 && kalt > 100, "beides kommt vor");
     }
 

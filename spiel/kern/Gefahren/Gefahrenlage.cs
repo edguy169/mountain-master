@@ -57,7 +57,7 @@ public sealed class Gefahrenlage
         var (mittel, gross) = _g.WechteMittel[f] > 0 || _g.WechteGross[f] > 0 ? Wechten.BrichtJeTag(f, tag, uhr) : default;
         int haengt = _g.Wechte[f] > 0 ? Wechten.Haengt(f, tag) : 0;
         return new Gefahrenwerte(
-            LawinenJeTag(f, tag, uhr) / 24, _g.Serac[f] * R.SeracKarte / 24, Math.Min(1, Stein(f, w, uhr) * (vonOben && _g.Stein[f] > 0 && Kletternde.Ueber(f, tag, uhr, wer, beginn) ? R.ObenMal : 1)), mittel * _g.WechteMittel[f] / 24, gross * _g.WechteGross[f] / 24,
+            LawinenJeTag(f, tag, uhr) / 24 * SchneeSchmelze(f, w, tag, uhr), _g.Serac[f] * R.SeracKarte / 24 * EisSchmelze(f, w, tag, uhr), Math.Min(1, Stein(f, w, tag, uhr) * (vonOben && _g.Stein[f] > 0 && Kletternde.Ueber(f, tag, uhr, wer, beginn) ? R.ObenMal : 1)), mittel * _g.WechteMittel[f] / 24, gross * _g.WechteGross[f] / 24,
             w.Gewitter && (_g.Grat[f] != 0 || _gipfel[f]) ? _s.R.BlitzJeStunde : 0,
             LoestAus(f, tag, uhr, 100, false), SpalteJe100(f, w, tag, uhr, 0, false), haengt == 0 ? 0 : R.Wechte(haengt, Wechten.Zustand(f, tag, uhr), false));
     }
@@ -127,7 +127,42 @@ public sealed class Gefahrenlage
         return Schnee(f, neu, tag) ? R.LoestAus(_welt.Schnee.LawinenstufeBei(neu), _g.Steil[f], meter, schnell) : 0;
     }
 
-    private double Stein(int f, Wetterlage w, double uhr) => _g.Stein[f] <= 0 ? 0 : _g.Stein[f] * R.SteinKarte * (w.Gefroren ? R.SteinGefroren : uhr >= R.NachmittagVon && uhr < R.NachmittagBis ? R.SteinNachmittag : 1);
+    private double Stein(int f, Wetterlage w, DateOnly tag, double uhr) => _g.Stein[f] <= 0 ? 0 : _g.Stein[f] * R.SteinKarte * SteinSchmelze(f, w, tag, uhr);
+
+    // ---- Schmelze (EICHEN-K Punkt 6) -------------------------------------------------------------------------------------------------------
+    // Schwerkraft wirkt immer, darum bleibt stets eine Grundgefahr. Je mehr schmilzt, desto eher bricht oder rutscht etwas
+
+    /// <summary>
+    /// Wie warm die Oberfläche ist: die Luft, dazu die Sonne je nach Himmelsrichtung und Neigung des Felds. Bei Nebel oder Niederschlag kommt wenig Sonne durch. ANNAHME.
+    /// </summary>
+    internal double Oberflaeche(int f, Wetterlage w, DateOnly tag, double uhr)
+    {
+        // Je voller Stunde gleich, damit es egal ist, wie man den Tag aufteilt
+        var s = Sonnenstand(tag, Math.Floor(uhr) + .5 - R.SonneNachlauf); if (s.Hoch <= 0) return w.Grad;
+        double el = s.Hoch * Math.PI / 180, ein = Math.Sin(el);
+        if (_g.Richtung[f] != 255) { double n = _g.Steil[f] * Math.PI / 180; ein = ein * Math.Cos(n) + Math.Cos(el) * Math.Sin(n) * Math.Cos((s.Von - _g.Richtung[f] * 2.0) * Math.PI / 180); }
+        return w.Grad + R.SonneGrad * Math.Max(0, ein) * (w.Nebel || w.Niederschlag ? R.BewoelktMal : 1);
+    }
+    /// <summary>Von 0 (nichts taut) bis 1 (es läuft).</summary>
+    private double Schmelzanteil(int f, Wetterlage w, DateOnly tag, double uhr) => Math.Clamp(Oberflaeche(f, w, tag, uhr) / R.SchmelzeVoll, 0, 1);
+    /// <remarks>Die Regel vom Nachmittag bleibt und bringt die Hälfte, die Sonne auf der Wand den Rest.</remarks>
+    internal double SteinSchmelze(int f, Wetterlage w, DateOnly tag, double uhr)
+    {
+        double o = Oberflaeche(f, w, tag, uhr); if (o <= 0) return R.SteinGefroren;
+        return 1 + (R.SteinNachmittag - 1) * Math.Min(1, (uhr >= R.NachmittagVon && uhr < R.NachmittagBis ? R.NachmittagAnteil : 0) + (o - w.Grad) / R.SonneGrad);
+    }
+    /// <summary>Große Abbrüche kommen zu jeder Zeit, nur die kleinen Brocken hängen an der Wärme.</summary>
+    internal double EisSchmelze(int f, Wetterlage w, DateOnly tag, double uhr) => _g.Serac[f] <= 0 ? 1 : R.EisFest + R.EisDazu * Schmelzanteil(f, w, tag, uhr);
+    internal double SchneeSchmelze(int f, Wetterlage w, DateOnly tag, double uhr) => _g.LawinenRichtung[f] == 0 ? 1 : R.SchneeFest + R.SchneeDazu * Schmelzanteil(f, w, tag, uhr);
+
+    private sealed record Sonne(int Tag, double Uhr, double Hoch, double Von);
+    private Sonne? _sonne;
+    private Sonne Sonnenstand(DateOnly tag, double uhr)
+    {
+        var s = _sonne; if (s is not null && s.Tag == tag.DayNumber && s.Uhr == uhr) return s;
+        double breite = _welt.Wetter.Breite(_welt.Zone);
+        return _sonne = new(tag.DayNumber, uhr, Tageslicht.Sonne(breite, tag, uhr), Tageslicht.Richtung(breite, tag, uhr));
+    }
 
     /// <summary>Spalten im Feld, 0 keine bis 3 sehr viele. Die Randkluft zählt wie wenige.</summary>
     public int Spalten(int f) => Math.Max((int)_g.Spalten[f], _g.Randkluft[f] != 0 ? 1 : 0);
@@ -196,7 +231,7 @@ public sealed class Gefahrenlage
     private bool Hoechstens(int f, Span<double> g)
     {
         double lawine = 0; if (_g.LawinenRichtung[f] != 0) for (int l = 0; l < _g.Lawinen.Length; l++) lawine += (double)_g.Lawinen[l][f] * R.VonSelbst((Lawinenstufe)l);      // die Summe aller Stufen, mehr als jede einzelne
-        (g[0], g[1], g[2], g[3], g[4], g[5]) = (lawine / 24, _g.Serac[f] * R.SeracKarte / 24, Math.Min(1, _g.Stein[f] * R.SteinKarte * Math.Max(1, Math.Max(R.SteinGefroren, R.SteinNachmittag)) * R.ObenMal), (double)_g.WechteMittel[f] / 24, (double)_g.WechteGross[f] / 24, _g.Grat[f] != 0 || _gipfel[f] ? _s.R.BlitzJeStunde : 0);
+        (g[0], g[1], g[2], g[3], g[4], g[5]) = (lawine / 24 * (R.SchneeFest + R.SchneeDazu), _g.Serac[f] * R.SeracKarte / 24 * (R.EisFest + R.EisDazu), Math.Min(1, _g.Stein[f] * R.SteinKarte * Math.Max(1, Math.Max(R.SteinGefroren, R.SteinNachmittag)) * R.ObenMal), (double)_g.WechteMittel[f] / 24, (double)_g.WechteGross[f] / 24, _g.Grat[f] != 0 || _gipfel[f] ? _s.R.BlitzJeStunde : 0);
         double alles = 0; for (int i = 0; i < 6; i++) alles += g[i] *= 1 + 1e-9; return alles > 0;
     }
     /// <summary>

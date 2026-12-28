@@ -152,7 +152,7 @@ public static class FixTests
         var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966, 3); var g = u.Rechnung.G; int f = Feld(g, i => g.Stein[i] > 0 && Math.Max(g.Fels[i], g.Eis[i]) <= 2 && g.Lawinen[0][i] == 0 && g.LawinenHang[i] == 0 && g.Spalten[i] == 0); var leute = Zwei(5, u.Welt.Jahr); var tag = new DateOnly(1966, 7, 20); var st = An(g, f, 60000, 0);
         var a = u.Frage(leute, st, new Vorgehen(), tag, 11); double nichts = 1; var s = u.Treffer.Stein();
         for (double t = 11; t < 11 + a.Stunden - 1e-9;) { double e = Math.Min(11 + a.Stunden, Math.Floor(t + 1e-9) + 1); nichts *= 1 - u.Gefahren.Echt(f, tag, t).Stein * (e - t) * (s.Tot + s.Schwer); t = e; }
-        Ist.Wahr(a.Stunden > 12, "es dauert über die Nacht"); Nahe(1 - nichts, a.JeKletterer[0].Stein, 1e-9, "jede Stunde zählt für sich"); Ist.Wahr(Math.Abs(a.JeKletterer[0].Stein / (u.Gefahren.Echt(f, tag, 11).Stein * a.Stunden * (s.Tot + s.Schwer)) - 1) > .1, "das ist nicht die erste Stunde mal alle");
+        Ist.Wahr(a.Stunden > 12, "es dauert über die Nacht"); Nahe(1 - nichts, a.JeKletterer[0].Stein, 1e-9, "jede Stunde zählt für sich"); Ist.Wahr(Math.Abs(a.JeKletterer[0].Stein / (u.Gefahren.Echt(f, tag, 3).Stein * a.Stunden * (s.Tot + s.Schwer)) - 1) > .1, "das ist nicht eine Nachtstunde mal alle");
     }
 
     [Pruefung("gegend")]

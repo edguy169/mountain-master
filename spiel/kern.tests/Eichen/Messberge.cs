@@ -131,7 +131,10 @@ public static class Messberge
         ("rainier", "ueblich", "", 4), ("rainier", "liberty", "ROUTE_MOUNT_RAINIER_LIBERTY_RIDGE", 7),
         ("mountcook", "ueblich", "", 5), ("mountcook", "caroline", "ROUTE_AORAKI_MOUNT_COOK_CAROLINE_FACE_CLIT_ROUTE", 6),
     };
-    public static readonly Messberg[] Routen = new[] { Q("cassin", "massiv_14_denali", "ROUTE_DENALI_CASSIN_RIDGE", 6, 1965, (6, 7), Schwerpunkt.EisMixed) }.Concat(RoutenPlan.SelectMany(p =>
+    public static readonly Messberg[] Routen = new[] { Q("cassin", "massiv_14_denali", "ROUTE_DENALI_CASSIN_RIDGE", 6, 1965, (6, 7), Schwerpunkt.EisMixed),
+        // EICHEN-K, Nachtrag: dieselbe Route als Expedition (1961 ging eine große Mannschaft) und zu zweit Ende der 70er. Nur Messung, keine eigene Regel
+        Q("cassin_exp", "massiv_14_denali", "ROUTE_DENALI_CASSIN_RIDGE", 6, 1965, (6, 7), Schwerpunkt.EisMixed) with { Teams = new[] { T(.4, 7), T(.3, 7), T(.3, 8) }, Expedition = new[] { (6, 0) }, Tage = 40 },
+        Q("cassin_1978", "massiv_14_denali", "ROUTE_DENALI_CASSIN_RIDGE", 6, 1978, (6, 7), Schwerpunkt.EisMixed) }.Concat(RoutenPlan.SelectMany(p =>
     {
         var b = Einstellen.Concat(Gegenprobe).Concat(Quer).First(x => x.Name == p.Basis);
         return new[] { ("u", -2), ("a", 0), ("o", 2) }.Select(s => { int k = Math.Clamp(p.Niveau + s.Item2, 1, 10); return b with { Name = $"r_{p.Basis}_{p.Kurz}_{s.Item1}", Route = p.Route.Length > 0 ? p.Route : b.Route, Teams = new[] { b.Expedition is null ? T(1, k, k) : T(1, k) }, Oben = null, Tote = null }; });

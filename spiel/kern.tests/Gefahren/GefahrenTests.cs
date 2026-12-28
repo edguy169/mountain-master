@@ -134,9 +134,9 @@ public static class GefahrenTests
             }
         soll = erwartet; Console.WriteLine($"       in 120 Tagen an {felder.Length} Feldern: {serac} Eisschläge (erwartet {soll:0.0}), {stein} Steintreffer (erwartet {steine:0.0}), in einer anderen Welt anders an {anders} Tagen");
         Ist.Wahr(Math.Abs(serac - soll) < 4 * Math.Sqrt(soll + 1) + 1, "Eisschläge so oft wie die Chance sagt"); Ist.Wahr(Math.Abs(stein - steine) < 4 * Math.Sqrt(steine + 1) + 1, "Steine so oft wie die Chance sagt"); Ist.Wahr(anders > 0, "eine andere Welt würfelt anders");
-        // Gefroren ein Fünftel, am Nachmittag doppelt
-        int s = felder[0]; var (warm, um) = Zeit(u.Rechnung.V, s, w => !w.Gefroren, 1966, 7, 9, new[] { 9.0 }); var (kalt, uk) = Zeit(u.Rechnung.V, s, w => w.Gefroren, 1966, 1, 4, new[] { 9.0 }); double normal = u.Gefahren.Echt(s, warm, um).Stein;
-        Nahe(normal / 5, u.Gefahren.Echt(s, kalt, uk).Stein, 1e-6, "gefroren ein Fünftel"); var (nach, un) = Zeit(u.Rechnung.V, s, w => !w.Gefroren, 1966, 7, 9, new[] { 14.0 }); Nahe(Math.Min(1, normal * 2), u.Gefahren.Echt(s, nach, un).Stein, 1e-6, "am Nachmittag doppelt");
+        // Die Grundgefahr bleibt immer. Gefroren ein Fünftel, je wärmer und sonniger, desto mehr, höchstens doppelt (EICHEN-K Punkt 6)
+        int s = felder[0]; var (warm, um) = Zeit(u.Rechnung.V, s, w => !w.Gefroren, 1966, 7, 9, new[] { 2.0 }); var (kalt, uk) = Zeit(u.Rechnung.V, s, w => w.Gefroren, 1966, 1, 4, new[] { 2.0 }); double grund = g.Stein[s] * u.Gefahren.R.SteinKarte, nachts = u.Gefahren.Echt(s, warm, um).Stein;
+        Nahe(grund / 5, u.Gefahren.Echt(s, kalt, uk).Stein, 1e-6, "gefroren ein Fünftel"); double mittags = u.Gefahren.Echt(s, warm, 14).Stein; Ist.Wahr(nachts >= grund - 1e-9 && mittags >= nachts - 1e-9 && mittags <= 2 * grund + 1e-9, $"in der Sonne mehr: Grund {grund}, nachts {nachts}, am Nachmittag {mittags}");
         // Blitze nur bei Gewitter auf dem Grat
         int grat = Feld(g, i => g.Grat[i] != 0 && g.Z[i] > 3500), flanke = Feld(g, i => g.Grat[i] == 0 && g.Z[i] is > 3300 and < 3500 && !g.Gipfel.Any(o => g.Orte[o].Feld == i)); var (blitz, ub) = Zeit(u.Rechnung.V, grat, w => w.Gewitter, 1966, 6, 9, Enumerable.Range(0, 24).Select(q => (double)q).ToArray());
         Ist.Wahr(u.Gefahren.Echt(grat, blitz, ub).Blitz > 0 && u.Gefahren.Echt(flanke, blitz, ub).Blitz == 0 && u.Gefahren.Echt(grat, kalt, uk).Blitz == 0, "Blitz nur bei Gewitter auf Grat und Gipfel");

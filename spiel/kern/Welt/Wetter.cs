@@ -374,6 +374,7 @@ public sealed class Wetter
         return h;
     }
 
+    public double Breite(string zone) => _zonen[zone].Breite;
     public bool Dunkel(string zone, DateOnly tag, double stunde) => Tageslicht.Sonne(_zonen[zone].Breite, tag, stunde) < -_dunkelGrad;
 
     /// <summary>Kann man jetzt weit sehen? Bei Nacht, Nebel, Niederschlag und Sturm nicht (P104).</summary>
