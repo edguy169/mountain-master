@@ -9,7 +9,7 @@ namespace MountainMaster.Kern.Entscheiden;
 public sealed partial class Bergtour
 {
     // ANNAHMEN: So hoch, dass man sich anpassen muss. So lange Tage bis zum Gipfel und zurück gehen ohne Nacht davor, so lange geht man an einem Tag zum nächsten Platz, so viele Ruhetage und Nächte gönnt man sich höchstens
-    private const double HochAb = 4000, OhneNachtBis = 12, GipfeltagBis = 15, TagBis = 9; private const int RuhetageBis = 2, NaechteBis = 9, HinunterBis = 2;
+    private const double HochAb = 4000, OhneNachtBis = 12, GipfeltagBis = 15, TagBis = 9; private const double NachtKg = 6; private const int RuhetageBis = 2, NaechteBis = 9, HinunterBis = 2;
 
     /// <summary>Legt fest, vor welchen Stellen sie schlafen. Leer heißt, sie gehen wie bisher.</summary>
     private void PlaneNaechte(Berggruppe g)
@@ -32,7 +32,7 @@ public sealed partial class Bergtour
             if (wahl < 0) wahl = notfalls; if (wahl < 0) break; stand = Nacht(_g.Z[st[wahl].FeldVon]); hier = wahl; erste = false; g.Nachtplan[wahl] = 1; nacht++;
         }
         // Auf mehreren Tagen Hütte und Zelt hat jeder genug zu essen dabei oder kauft es dort
-        if (start == 0 && g.Nachtplan.Count > 0) foreach (var l in leute) l.Rationen = Math.Max(l.Rationen, nacht + 2 + HinunterBis);
+        if (start == 0 && g.Nachtplan.Count > 0) foreach (var l in leute) { l.Rationen = Math.Max(l.Rationen, nacht + 2 + HinunterBis); /* Schlafsack, Biwakzeug und Kocher wiegen, außer sie schlafen nur in Hütten (EICHEN-I Punkt 5, ANNAHME) */ l.Geher.LastKg += NachtKg; }
     }
 
     /// <summary>Mit Kopfweh gehen sie zum letzten Schlafplatz hinunter, schlafen dort und versuchen es danach noch einmal. ANNAHME: höchstens zweimal, der Weg ist derselbe, den sie gerade kamen.</summary>
