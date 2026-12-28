@@ -314,3 +314,5 @@ Nachtrag zu EICHEN-K (28.12.2026, Auftraggeber): K2 bis auf Weiteres nicht eiche
 4. **Charakter.** Ehrgeizige und Sture kommen noch nicht öfter um als Gewöhnliche. Nach Punkt 1 neu messen.
 5. **Restabweichungen:** Mittellegi, Rainier, Mount Cook, Cho Oyu, Einschätzungsvermögen wirkt wenig, mittleres Können stirbt teils öfter.
 6. **K2** weiter auslassen, Karten nicht neu rechnen.
+
+Nachtrag zu EICHEN-L (28.12.2026, Auftraggeber): Teams müssen richtig ausgerüstet sein, sonst ist das Eichen schief. Befund beim Betreuer: Keine Expedition hat im Spiel Funk (`Expedition.Funk` wird nirgends gesetzt) und die Expeditionskarte sieht nur den Himmel (`SpielkernLeiten.cs`, keine Wetterquelle übergeben). Das gilt auch für den Spieler. Nach Konzept P176 und P80 einbauen: Große Expeditionen nehmen Funk (Station Basislager, dann großes Lager, Handgeräte, soweit Geld und Träger reichen) und Wetterbericht, Vorsichtige mehr, leichte Zweierteams oft keinen Funk. Die Messteams bekommen dasselbe. Außerdem im Bericht auflisten, welche Ausrüstung die Messteams haben und welche fehlt. Die Auswahl für den Spieler in der Oberfläche nur vormerken.
