@@ -7,7 +7,7 @@ namespace MountainMaster.Kern;
 public sealed partial class Koerperregeln
 {
     private Tabelle _luecke = null!, _grenze = null!, _vertraegt = null!, _oedemChance = null!;
-    private double _nurOben, _untenM, _untenAnteil, _glueckVon, _glueckBis, _glueckMeist, _glueckVoll, _glueckNull, _krankJe1000, _gesundJeTag, _oedemTod, _oedemTiefer, _restM, _restChance, _restLuecke, _restEnergie, _flascheAb;
+    private double _nurOben, _untenM, _untenAnteil, _glueckVon, _glueckBis, _glueckMeist, _glueckVoll, _glueckNull, _krankJe1000, _gesundJeTag, _oedemTod, _oedemTiefer, _restM, _restChance, _restLuecke, _restEnergie, _flascheAb, _zoneM, _zoneChance, _zoneSofort;
     private int _restDinge;
     private double[] _krankAb = null!;
     private double[][] _krankKostet = null!;
@@ -28,6 +28,7 @@ public sealed partial class Koerperregeln
         _krankJe1000 = Z("krank_je_1000_m"); _gesundJeTag = Z("gesund_hoechstens_je_tag"); _krankAb = Jahreswerte.Zahlen(d.GetProperty("krank_ab"));
         _krankKostet = d.GetProperty("krank_kostet").EnumerateArray().Select(Punkte).ToArray();
         _oedemTod = Z("oedem_tod_je_tag"); _oedemTiefer = Z("oedem_gerettet_tiefer_m"); _flascheAb = Z("flasche_halbiert_luecke_ueber_m");
+        var zone = d.GetProperty("todeszone"); _zoneM = zone.GetProperty("ueber_m").GetDouble(); _zoneChance = zone.GetProperty("je_tag").GetDouble(); _zoneSofort = zone.GetProperty("zu_schnell").GetDouble();
         var r = d.GetProperty("kleiner_rest");
         _restM = r.GetProperty("ueber_m").GetDouble(); _restDinge = r.GetProperty("mindestens").GetInt32(); _restChance = r.GetProperty("je_tag").GetDouble(); _restLuecke = r.GetProperty("luecke_m").GetDouble(); _restEnergie = r.GetProperty("energie_unter").GetDouble();
     }
@@ -127,6 +128,7 @@ public sealed partial class Koerperregeln
                 + (Hat(k, Zustandsart.Hoehenhusten) || Hat(k, Zustandsart.Lungenentzuendung) ? 1 : 0) + (t.Wasser ? 0 : 1);
             if (dinge >= _restDinge) p = 1 - (1 - p) * (1 - _restChance);
         }
+        if (t.Schlafhoehe > _zoneM) p = 1 - (1 - p) * (1 - _zoneChance);          // in der Todeszone auch ohne dass etwas schiefläuft (EICHEN-H)
         return p;
     }
 
@@ -151,6 +153,8 @@ public sealed partial class Koerperregeln
         k.OedemHoehe = Math.Max(1, t.Schlafhoehe);
         Setze(k, art, Stufe.Schwer, _heiltage[2]);
         m?.Add(new(k.Wer.Nummer, Koerperereignis.Oedem, art, Stufe.Schwer));
+        // In der Todeszone geht es manchmal so schnell, dass niemand ihn mehr hinunterbringt (EICHEN-H, ANNAHME)
+        if (t.Schlafhoehe > _zoneM && r.Random() < _zoneSofort) Stirbt(k, Todesursache.Oedem, m);
     }
 
     /// <summary>Wer 1.000 m tiefer ist, ist gerettet. Was es gekostet hat, heilt dann wie anderes auch.</summary>

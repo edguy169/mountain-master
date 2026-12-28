@@ -99,6 +99,8 @@
   "krank_ab": [24, 46, 72],
   "krank_kostet": [{"Hoehe": 0.5, "Ausdauer": 0.5}, {"Hoehe": 1.5, "Ausdauer": 1, "Nerven": 0.5}, {"Hoehe": 2.5, "Ausdauer": 2, "Nerven": 1}],
   "oedem_je_tag": {"72": 0.15, "100": 0.3},
+  "_todeszone": "EICHEN-H, ANNAHME (nicht im Konzept, dort gilt der kleine Rest mit 0,2 % überall): So hoch ist der kleine Rest größer, und bei manchen geht es so schnell, dass der Abstieg zu spät kommt. Sonst stirbt im Spiel fast niemand an der Höhenkrankheit, in Wirklichkeit sind es etwa 7 von 100 Toten",
+  "todeszone": {"ueber_m": 7000, "je_tag": 0.0007, "zu_schnell": 0.4},
   "oedem_tod_je_tag": 0.5,
   "oedem_gerettet_tiefer_m": 1000,
   "kleiner_rest": {"ueber_m": 4500, "mindestens": 2, "je_tag": 0.002, "luecke_m": 1500, "energie_unter": 20},

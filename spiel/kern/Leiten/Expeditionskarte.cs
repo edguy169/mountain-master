@@ -87,7 +87,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
             double hang = Hang(st, frei); if (hang > 0) { hangSumme += hang * m; hangMeter += hang; } var teile = new[] { sturz, d.Stein, d.Serac, d.Lawine, d.Spalte, d.Blitz }; double hier = 1; for (int k = 0; k < 6; k++) { oft[k] += teile[k]; bilanz.Ursache[k] += teile[k]; hier *= 1 - teile[k]; }
             hier = 1 - hier; bilanz.Heil *= 1 - hier; bilanz.Summe += hier; schlimm += hier; double t = hier * gross; toedlich += t; bilanz.Tot += t; double gw = Math.Max(1e-7, sturz); su += gw * m; abzug += gw * w1.Koerper.Stellenabzug(_g.Z[st.FeldVon]); gew += gw;
         }
-        double mitte = gew <= 0 ? 2 : su / gew, mal = RutschtMal * rutschtMal; return new(oft, schlimm <= 0 ? .5 : Math.Clamp(toedlich / schlimm, 0, 1), mitte, gew <= 0 ? 0 : abzug / gew, koennen) { Sturz = fehlt => r.Sturz(Math.Min(mitte, 2) - fehlt) / r.Sturz(Math.Min(mitte, 2)), Rutscht = hangMeter <= 0 || mal <= 0 ? null : fehlt => mal * r.Sturz(hangSumme / hangMeter - fehlt) * hangMeter / 100, HangAbzug = w0.Stellenabzug(_g.Z[Hinauf.Stellen[erste].FeldVon]) };
+        double mitte = gew <= 0 ? 2 : su / gew, mal = RutschtMal * rutschtMal, vorsprung = RutschtVorsprung; return new(oft, schlimm <= 0 ? .5 : Math.Clamp(toedlich / schlimm, 0, 1), mitte, gew <= 0 ? 0 : abzug / gew, koennen) { Sturz = fehlt => r.Sturz(Math.Min(mitte, 2) - fehlt) / r.Sturz(Math.Min(mitte, 2)), Rutscht = hangMeter <= 0 || mal <= 0 ? null : fehlt => mal * r.Sturz(Math.Min(hangSumme / hangMeter, vorsprung) - fehlt) * hangMeter / 100, HangAbzug = w0.Stellenabzug(_g.Z[Hinauf.Stellen[erste].FeldVon]) };
     }
 
     /// <summary>Der lange Zug von einem Lager zum Gipfel und zurück, schnell und mit den echten Leuten (EICHEN-D, Punkt 21). null, wenn sie so nicht durchkommen.</summary>
@@ -123,6 +123,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
     public double RutschtMal { get; init; }
     /// <summary>So viel vom eigenen Sturz bleibt am Fixseil.</summary>
     public double FixseilSturz { get; init; }
+    public double RutschtVorsprung { get; init; } = 99;
     /// <summary>So gut klettern die, deren Zeiten hier gelten.</summary>
     public (int Fels, int Eis, int Hoehe) Koennen { get; init; }
     private Stelle Zurueck(int i) => Hinunter.Stellen[Hinunter.Stellen.Count - 1 - i];
