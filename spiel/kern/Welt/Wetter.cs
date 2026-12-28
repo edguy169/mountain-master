@@ -26,6 +26,8 @@ public sealed record Wetterzone(string Id, string Lage, double Breite, double[] 
 {
     /// <summary>So viel mehr schneit es hier je Monat, als das grobe Messraster zeigt (EICHEN-D und EICHEN-G, Annapurna nach Putkonen 2004).</summary>
     public double[] SchneeMal { get; init; } = Enumerable.Repeat(1.0, 12).ToArray();
+    /// <summary>Für diese Höhe gilt der Niederschlag der Zone, 0 wenn er nicht von der Höhe abhängt (EICHEN-I, werkzeug/wetter_chelsa.py).</summary>
+    public double HoeheBezug { get; init; }
     /// <summary>Gemessene Monatswerte am Boden, null wo die übliche Rechnung passt (FIX-W).</summary>
     public Bodenwerte? Boden { get; init; }
     /// <summary>Im Monsun, je Monat: wie oft es auch in guten Phasen nachmittags oder abends leicht schneit und wie viel weniger dafür sonst auf einmal fällt, damit die Menge im Monat bleibt (W2). null, wo es keinen gibt.</summary>
@@ -60,6 +62,14 @@ public sealed class Wetter
     private readonly double[] _windAb;
     private readonly double _nassSturm, _nassGrund, _nassMal, _schneeUnter;
     private readonly (double Von, double Bis) _cmNormal, _cmSturm;
+    /// <summary>Über rund 2.500 m nimmt der Niederschlag wieder ab (daten/wetter.json, niederschlag, hoehenfaktor).</summary>
+    private readonly (double Hoehe, double Mal)[] _hoehenfaktor;
+    private double Hoehenfaktor(double h)
+    {
+        var t = _hoehenfaktor; if (h <= t[0].Hoehe) return t[0].Mal;
+        for (int i = 1; i < t.Length; i++) if (h <= t[i].Hoehe) return t[i - 1].Mal + (t[i].Mal - t[i - 1].Mal) * (h - t[i - 1].Hoehe) / (t[i].Hoehe - t[i - 1].Hoehe);
+        return t[^1].Mal;
+    }
     private readonly double _monsunLeicht, _schauerAnteil, _tropenBis; private readonly int _schauerVon, _schauerBis; private readonly bool[] _sommer = new bool[12];
     private readonly double _nullGrad, _blitzGut, _blitzSchlecht, _nebel, _dunkelGrad;
 
@@ -87,7 +97,7 @@ public sealed class Wetter
         _windZufall = w.GetProperty("zufall_je_schritt").GetDouble();
         _windAb = daten.GetProperty("windstufen_kmh").EnumerateObject().Select(p => p.Value.GetDouble()).ToArray();
         var n = daten.GetProperty("niederschlag");
-        _nassSturm = n.GetProperty("in_der_sturmphase").GetDouble(); _schneeUnter = n.GetProperty("schnee_unter_grad").GetDouble();
+        _nassSturm = n.GetProperty("in_der_sturmphase").GetDouble(); _hoehenfaktor = n.GetProperty("hoehenfaktor").EnumerateArray().Select(e => (e[0].GetDouble(), e[1].GetDouble())).ToArray(); _schneeUnter = n.GetProperty("schnee_unter_grad").GetDouble();
         _nassGrund = n.GetProperty("chance_je_schritt").GetProperty("grund").GetDouble(); _nassMal = n.GetProperty("chance_je_schritt").GetProperty("niederschlag").GetDouble();
         _cmNormal = Paar(n.GetProperty("cm_schnee").GetProperty("normal")); _cmSturm = Paar(n.GetProperty("cm_schnee").GetProperty("sturm"));
         _monsunLeicht = n.GetProperty("monsun_leicht").GetDouble(); var sch = n.GetProperty("schauer"); _schauerAnteil = sch.GetProperty("anteil").GetDouble(); _tropenBis = sch.GetProperty("tropen_bis_grad").GetDouble(); (_schauerVon, _schauerBis) = (sch.GetProperty("stunden")[0].GetInt32(), sch.GetProperty("stunden")[1].GetInt32()); foreach (var e in sch.GetProperty("sommer_monate").EnumerateArray()) _sommer[e.GetInt32() - 1] = true;
@@ -106,6 +116,7 @@ public sealed class Wetter
             {
                 SchneeMal = !p.Value.TryGetProperty("schnee_mal", out var sm) ? Enumerable.Repeat(1.0, 12).ToArray() : sm.ValueKind == JsonValueKind.Array ? sm.EnumerateArray().Select(e => e.GetDouble()).ToArray() : Enumerable.Repeat(sm.GetDouble(), 12).ToArray(),
                 Boden = p.Value.TryGetProperty("boden", out var bo) ? new Bodenwerte(bo.GetProperty("hoehen").EnumerateArray().Select(e => e.GetDouble()).ToArray(), bo.GetProperty("grad").EnumerateArray().Select(g => g.EnumerateArray().Select(e => e.GetDouble()).ToArray()).ToArray(), bo.GetProperty("tag_nacht_mal").GetDouble()) : null,
+                HoeheBezug = p.Value.TryGetProperty("hoehe_bezug", out var hb) ? hb.GetDouble() : 0,
                 Monsun = p.Value.TryGetProperty("monsun", out var mo) ? (mo.GetProperty("chance").EnumerateArray().Select(e => e.GetDouble()).ToArray(), mo.GetProperty("menge_mal").EnumerateArray().Select(e => e.GetDouble()).ToArray()) : null
             };
             _zonen.Add(z.Id, z);
@@ -256,13 +267,14 @@ public sealed class Wetter
         bool warm = t + 6.5 * (km - _nullGrad / 1000) > 0;
         bool blitz = schritt > 0 && warm && r.Random() < (gut ? _blitzGut : _blitzSchlecht) * z.Niederschlag[m];
         nass |= blitz;
-        double a = 0;
+        double a = 0, hm = z.HoeheBezug > 0 ? Hoehenfaktor(hoehe) / Hoehenfaktor(z.HoeheBezug) : 1;
         if (nass)
         {
             var (ca, cb) = ph.Art == Phase.Sturm || blitz ? _cmSturm : _cmNormal;
-            a = r.Uniform(ca, cb) * (.3 + .8 * z.Niederschlag[m]) * (z.Monsun?.MengeMal[m] ?? 1) * z.SchneeMal[m];
+            a = r.Uniform(ca, cb) * (.3 + .8 * z.Niederschlag[m]) * (z.Monsun?.MengeMal[m] ?? 1) * z.SchneeMal[m] * hm;
         }
-        else if (leicht) { a = _monsunLeicht; nass = true; }
+        else if (leicht) { a = _monsunLeicht * z.SchneeMal[m] * hm; nass = true; }
+        if (nass && z.HoeheBezug > 0) a = Math.Max(1, a);                                                              // auch wo es wenig schneit, bleibt ein nasser Tag ein nasser Tag (EICHEN-I)
         bool nebel = !gut && !nass && r.Random() < _nebel;
         int menge = (int)Math.Round(a, MidpointRounding.ToEven);
         int regen = nass && t >= _schneeUnter ? menge : 0; var (von, bis) = leicht || regen > 0 ? Schauer(z, m, ph.Art, blitz || leicht, ref r) : (0, 8);

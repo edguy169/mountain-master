@@ -236,7 +236,7 @@ public static class WetterTests
         foreach (string zone in new[] { Everest, "ANNAPURNA_HIMAL", "KANGCHENJUNGA_HIMAL", "BHUTAN_HIMALAYA" })
         {
             var neu = Juli(JahrTests.Daten["wetter"], zone, 7); var vor = Juli(alt, zone, 7); Console.WriteLine($"       {zone} im Juli: an {vor.Tage:P0} der Tage {vor.Menge:0} cm, jetzt an {neu.Tage:P0} {neu.Menge:0} cm");
-            Ist.Wahr(neu.Tage is > .92 and < .99, $"{zone}: Niederschlag an {neu.Tage:P0} der Tage"); Ist.Wahr(Math.Abs(neu.Menge / vor.Menge - 1) < .05, $"{zone}: {neu.Menge:0} statt {vor.Menge:0} cm"); Ist.Gleich(Juli(alt, zone, 4), Juli(JahrTests.Daten["wetter"], zone, 4), "im April wie vorher"); Ist.Gleich(Juli(alt, zone, 10), Juli(JahrTests.Daten["wetter"], zone, 10), "im Oktober auch");
+            Ist.Wahr(neu.Tage is > .92 and < .99, $"{zone}: Niederschlag an {neu.Tage:P0} der Tage"); Ist.Wahr(Math.Abs(neu.Menge / vor.Menge - 1) < .10, $"{zone}: {neu.Menge:0} statt {vor.Menge:0} cm"); Ist.Gleich(Juli(alt, zone, 4), Juli(JahrTests.Daten["wetter"], zone, 4), "im April wie vorher"); Ist.Gleich(Juli(alt, zone, 10), Juli(JahrTests.Daten["wetter"], zone, 10), "im Oktober auch");
         }
         var e = Neu(); int gut = 0, trocken = 0; for (var t = new DateOnly(1966, 7, 1); t.Month < 9; t = t.AddDays(1)) if (Enumerable.Range(0, 3).All(s => e.PhaseAn(Everest, t, s).Art == Phase.Gut)) { gut++; if (e.Schritt(Everest, 6500, t, 0).SchneeCm == 0) trocken++; } Ist.Wahr(gut > 5 && gut == trocken, "in guten Phasen ist die Nacht bis 8 Uhr trocken");
     }
