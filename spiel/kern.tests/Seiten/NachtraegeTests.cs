@@ -65,7 +65,7 @@ public static class NachtraegeTests
     {
         using var s = new Spieler(); s.Sende("start", "neue_tour"); s.Sende("ziel", "gegend"); var alle = s.Werte("gegend")["gegenden"]!.AsArray(); string T(JsonNode? n, string k) => n![k]!.GetValue<string>();
         var regionen = s.Werte("gegend")["regionen"]!.AsArray().Select(r => T(r, "id")).ToHashSet(); foreach (var g in alle) Ist.Wahr(regionen.Contains(T(g, "region")) && g!["berge"]!.AsArray().Count > 0, T(g, "id") + " hat eine Region und Berge");
-        int spaeter = 0; for (int i = 0; i < 28; i++) s.Sende("ziel", "zeile_aendern", D(("zeile", "jahr"), ("richtung", -1)));      // früh im Jahrhundert fehlt manches noch
+        int spaeter = 0; int vorher; do { vorher = s.Kern.Werte.Berg3D?.Jahr ?? int.MaxValue; s.Sende("ziel", "zeile_aendern", D(("zeile", "jahr"), ("richtung", -1))); } while (s.Kern.Werte.Berg3D!.Jahr < vorher); s.Sende("ziel", "zeile_aendern", D(("zeile", "jahr"), ("richtung", 1)));      // bis zum ersten Jahr der Gegend, da fehlt anderswo noch manches
         foreach (var g in s.Werte("gegend")["gegenden"]!.AsArray())
         {
             string jahr = s.Kern.Werte.Berg3D!.Jahr.ToString(), berg = T(g!["berge"]!.AsArray()[^1], "id"); var heute = s.Werte("gegend")["gegenden"]!.AsArray().Single(x => T(x, "id") == T(g, "id")); s.Sende("gegend", "nehmen", D(("gegend", T(g, "id")), ("berg", berg)));

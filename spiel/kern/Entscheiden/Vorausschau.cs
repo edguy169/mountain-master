@@ -217,13 +217,14 @@ public sealed class Vorausschau
                 // Den Zweiten zu ziehen kostet 20 Minuten (P45). ANNAHME: Sie tun es, wenn sie dadurch im Mittel schneller oben sind
                 if (wie is { Seil: Seilart.Gesichert } && !abwaerts && n > 1 && b!.AmEnde < 1 - 1e-9 && U.FrageNurKlettern(leute, st, wie with { Ziehen = true }, tag, uhr, lauf) is { Hindernis: Hindernis.Keins } g && g.Stunden * b.AmEnde < b.Stunden * g.AmEnde) (wie, b) = (wie with { Ziehen = true }, g);
                 // Ohne den Schalter Frei: Geht es mit Haken schneller oder, wo frei nichts sicher ist, sicherer, nehmen sie Haken
+                // ANNAHME: Ist frei unsicher und mit Haken sicher, nehmen sie Haken auch dann, wenn es bis viermal so lang dauert
                 if (auchHaken)
                 {
                     var v = new Vorgehen { MitHaken = true, Nachziehen = nachziehen, NeueLinie = neuland, Gangart = Gangart.Normal }; var a = U.FrageNurKlettern(leute, st, v, tag, uhr, lauf);
                     if (a.Hindernis == Hindernis.Keins)
                     {
                         double r = 0; foreach (var x in a.JeKletterer) r = Math.Max(r, 1 - (1 - x.Sturz) * (1 - x.Fixseil)); bool gut = r < spuertAb, bisher = wie is not null && sturz < spuertAb;
-                        if (wie is null || (gut || !bisher) && a.Stunden / Math.Max(.01, a.AmEnde) < b!.Stunden / Math.Max(.01, b.AmEnde)) (wie, b, sturz) = (v, a, r);
+                        if (wie is null || gut && !bisher && (a.Stunden <= 4 * b!.Stunden) || (gut || !bisher) && a.Stunden / Math.Max(.01, a.AmEnde) < b!.Stunden / Math.Max(.01, b.AmEnde)) (wie, b, sturz) = (v, a, r);
                     }
                 }
             }
