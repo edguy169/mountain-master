@@ -32,7 +32,7 @@ public sealed partial class Bergtour
             if (wahl < 0) wahl = notfalls; if (wahl < 0) break; stand = Nacht(_g.Z[st[wahl].FeldVon]); hier = wahl; erste = false; g.Nachtplan[wahl] = 1; nacht++;
         }
         // Auf mehreren Tagen Hütte und Zelt hat jeder genug zu essen dabei oder kauft es dort
-        if (start == 0 && g.Nachtplan.Count > 0) foreach (var l in leute) { l.Rationen = Math.Max(l.Rationen, nacht + 2 + HinunterBis); /* Schlafsack, Biwakzeug und Kocher wiegen, außer sie schlafen nur in Hütten (EICHEN-I Punkt 5, ANNAHME) */ l.Geher.LastKg += NachtKg; }
+        if (start == 0 && g.Nachtplan.Count > 0) foreach (var l in leute) { l.Rationen = Math.Max(l.Rationen, nacht + 2 + HinunterBis); /* Wer an einer Hütte losgeht, hätte für einen Tag leichtes Gepäck. Plant er eine Nacht am Berg ein, schleppt er Schlafsack, Biwakzeug und Kocher zusätzlich. Ohne Hütte am Anfang gehören die ohnehin dazu (EICHEN-I Punkt 5, ANNAHME) */ if (AnHuette(st[0].FeldVon)) l.Geher.LastKg += NachtKg; }
     }
 
     /// <summary>Mit Kopfweh gehen sie zum letzten Schlafplatz hinunter, schlafen dort und versuchen es danach noch einmal. ANNAHME: höchstens zweimal, der Weg ist derselbe, den sie gerade kamen.</summary>
