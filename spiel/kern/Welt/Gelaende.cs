@@ -113,7 +113,7 @@ public sealed class Gelaende
     private void Verbreitere(string was)
     {
         void Breit<T>(T[] a) where T : IComparable<T> { var alt = (T[])a.Clone(); for (int f = 0; f < N; f++) foreach (int n in Nachbarn(f)) if (alt[n].CompareTo(a[f]) > 0) a[f] = alt[n]; }
-        if (was.Contains("lawine")) { foreach (var l in Lawinen) Breit(l); Breit(StufeLawine); }
+        if (was.Contains("lawine")) { foreach (var l in Lawinen) Breit(l); Breit(StufeLawine); var r = (byte[])LawinenRichtung.Clone(); for (int f = 0; f < N; f++) foreach (int n in Nachbarn(f)) LawinenRichtung[f] |= r[n]; }          // die Richtung gehört zur Bahn, sonst zählt das neue Feld nicht
         if (was.Contains("eis")) { Breit(Serac); Breit(StufeSerac); }
         if (was.Contains("stein")) { Breit(Stein); Breit(StufeStein); }
     }
