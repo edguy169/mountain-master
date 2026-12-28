@@ -255,3 +255,16 @@ Noch nicht anfassen: Wetter. Alles andere siehe "Entschieden am 28.12.2026".
 - Höhenkrankheit: in dieser Runde mit aufnehmen.
 - Schnee Manaslu und Dhaulagiri: erst mit dem neuen Wetter.
 - Festseil am Everest: deine Aufgabe. Ursache der fehlenden Toten selbst klären (Festseil, Erschöpfung am Gipfeltag, anderes), ausprobieren, an allen Bergen nachmessen, den passenden Wert setzen und im Bericht nennen.
+
+## Achte Runde (EICHEN-I), entschieden am 28.12.2026
+
+Antworten des Auftraggebers auf die offenen Punkte aus BERICHT_EICHEN_H.
+
+1. **Neues Wetter zuerst.** Rohwerte in `spiel/wetter/` (LIESMICH dort), Prüfwerte in `spiel/WETTERWERTE_v4.md`. Höhenkorrektur selbst festlegen und an Khumbu, Annapurna und Pamir prüfen (über rund 2500 m nimmt der Niederschlag wieder ab). Ins Spiel kommt nur eine kleine Tabelle. Danach alle Messberge nachmessen, auch Manaslu, Dhaulagiri, Cho Oyu, Annapurna.
+2. **Erschöpfungssturz und Höhenkrankheit bleiben**, solange sie gut geeicht sind. Im Bericht zeigen, woran die Werte geprüft wurden.
+3. **Planung rechnet den echten Weg**, so oft, wie man ihn geht (Lawinenhang beim Lastentragen jedes Mal). Zu riskante Planung darf nicht bloß mehr Erfolg bringen, sie muss sich in weniger Erfolg und mehr Toten zeigen, vor allem an der Annapurna. Herausfinden, warum sich das nicht von selbst regelt. Werden Manaslu oder Everest mit richtiger Rechnung zu vorsichtig, steckt ein anderer Fehler dahinter: den suchen, nicht die Zählung verbiegen.
+4. **Keine Sonderregel für Wanderberge.** Die Umkehrzeit ergibt sich aus dem, was wirklich droht (Dunkelheit, Kälte, Gelände, Kräfte). Auf einem harmlosen Gehweg kommt dann von selbst eine späte heraus.
+5. **Matterhorn: Vorsicht darf kein Gewinn sein.** Eine eingeplante Nacht kostet in echt etwas (Gewicht, Tempo, Kälte, Nacht am Berg). Prüfen, warum das Spiel diese Kosten nicht gegenrechnet. Wäre Biwakplanung in echt so vorteilhaft, würden es alle so machen.
+6. **Stile getrennt eichen.** Mit und ohne Flaschensauerstoff sind zwei verschiedene Vorhaben, ebenso frei und mit Leitern an großen Wänden. Eigene Zielwerte, getrennte Messung, nie in eine Quote mischen. Gilt an allen Bergen, wo beides vorkommt. Welche echten Werte je Stil fehlen oder geschätzt sind, im Bericht nennen.
+7. **Lange Wände (Cassin):** zu wenige Nächte eingeplant, beheben.
+8. **Hochträger am Everest:** Ursache der zu wenigen Toten finden und beheben.
