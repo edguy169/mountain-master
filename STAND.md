@@ -95,6 +95,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | EICHEN-J | Breite, Sauerstoff, Engstellen, Charakter, Lawinen Annapurna (28.12.) | Teilweise: Wetter am falschen Ort gefunden, Planung und Restabweichungen offen (spiel/BERICHT_EICHEN_J.md) |
 | EICHEN-J | Berge eichen, neunte Runde (S4e). Auftrag `spiel/AUFTRAG_EICHEN.md`, neunte Runde | Offen (28.12.2026) |
 | EICHEN-K | Berge eichen, zehnte Runde (S4e). Auftrag `spiel/AUFTRAG_EICHEN.md`, zehnte Runde | Offen (28.12.2026) |
+| EICHEN-L | Berge eichen, elfte Runde (S4e). Auftrag `spiel/AUFTRAG_EICHEN.md`, elfte Runde | Offen (28.12.2026) |
 | KARTEN-E | Karten nach dem Eichen berichtigen (Chat G1). Auftrag `verfahren/AUFTRAG_KARTEN_EICHEN.md` | Alles fertig, geprüft und angenommen (26.12.2026), Fragen wie vorgeschlagen. Folgeauftrag: 361 Stellen durchgesehen, 140 verlegt, 221 bleiben mit Grund. Nachtrag: The Nose, frei (1993) und Eternal Flame, frei (2009) sind eigene Routen. Zwei Fragen im Bericht `verfahren/berichte/KARTEN_EICHEN.md`. Gemeinsame Felder auf Graten (Mount Aspiring und vier weitere Routen) kommen mit dem Verkleinern der Karten |
 | WM-LEUTE | World Mode, Thema Leute. Auftrag `spiel/AUFTRAG_WM_THEMEN.md` | Fertig, geprüft und angenommen (25.12.2026), Bericht `spiel/BERICHT_WM_LEUTE.md` |
 | WM-ZEIT | World Mode, Thema Zeit. Auftrag `spiel/AUFTRAG_WM_THEMEN.md` | Fertig, geprüft und angenommen (25.12.2026), Bericht `spiel/BERICHT_WM_ZEIT.md`. Zwei Reste am Berg macht FIX-9 nach dem Eichen |

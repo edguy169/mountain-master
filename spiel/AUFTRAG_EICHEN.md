@@ -305,3 +305,12 @@ Regel dazu (28.12.): Schwerkraft wirkt immer, es gibt also jederzeit eine Grundg
 7. Danach die offenen Restabweichungen (Urteilsvermögen wirkt kaum, mittleres Können stirbt teils öfter).
 
 Nachtrag zu EICHEN-K (28.12.2026, Auftraggeber): K2 bis auf Weiteres nicht eichen. Auf der Karte fehlt der Eisabbruch über dem Flaschenhals. Die Karte wird vorerst nicht neu gerechnet, das bleibt für später vorgemerkt.
+
+## Elfte Runde (EICHEN-L), entschieden am 28.12.2026
+
+1. **Umkehren.** Vorschlag aus EICHEN-K angenommen, aber nicht als einmalige Prüfung: Die Leute bewerten ihre Lage laufend (eigenes Tempo gegen Plan, Vorrat, Uhrzeit, Zustand). Waghalsige und Sture drehen später um, das Einschätzungsvermögen bestimmt, wie gut die Schätzung ist. Kein pauschal strengerer Sicherheitsabstand. An allen Messbergen prüfen.
+2. **Nach einem Todesfall** zählt die Stelle nur dann gefährlicher, wenn die Ursache am Ort liegt und bekannt ist (Sérac, Lawine, Steinschlag, Spalte). Nicht bei Höhenkrankheit oder gerissenem Seil. Gefährlicher zählt die Bahn, in der es herunterkam. Keine feste Abbruchquote.
+3. **Cassin zu zweit** stirbt 1978 häufiger als 1965 (62 gegen 34 je 100). Ursache finden.
+4. **Charakter.** Ehrgeizige und Sture kommen noch nicht öfter um als Gewöhnliche. Nach Punkt 1 neu messen.
+5. **Restabweichungen:** Mittellegi, Rainier, Mount Cook, Cho Oyu, Einschätzungsvermögen wirkt wenig, mittleres Können stirbt teils öfter.
+6. **K2** weiter auslassen, Karten nicht neu rechnen.
