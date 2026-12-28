@@ -6,6 +6,8 @@ namespace MountainMaster.Kern.Gefahren;
 
 /// <summary>Was von oben kommen oder einschlagen kann. Die Reihenfolge legt auch die festen Würfe fest.</summary>
 public enum Einschlag : byte { Lawine, Serac, Stein, WechteMittel, WechteGross, Blitz }
+/// <summary>Die Gefahren, bei denen gutes Einschätzen auch mitten darin etwas hilft, in dieser Reihenfolge in den Daten und auf der Expedition.</summary>
+public enum Gefahrensorte : byte { Sturz, Stein, Eis, Lawine }
 
 /// <summary>Die Gefahren an einem Feld zu einer Stunde. Alles, was von selbst kommt, ist die Chance je Stunde, dass es einen dort trifft.</summary>
 /// <param name="LawineLoesen">Chance, selbst eine auszulösen, wenn man 100 m in diesem Hang geht.</param>
@@ -158,10 +160,11 @@ public sealed class Gefahrenlage
     /// Wer nach einem Treffer genau dann weitermacht, wird deshalb nicht vom selben Stein noch einmal getroffen.
     /// </summary>
     /// <param name="kletterer">Nummern aller, die dort sind.</param>
-    public void Einschlaege(int f, DateOnly tag, double uhr, double stunden, IReadOnlyList<int> kletterer, List<(double Nach, Einschlag Was, int Wen)> ziel, double augen = 1)
+    public void Einschlaege(int f, DateOnly tag, double uhr, double stunden, IReadOnlyList<int> kletterer, List<(double Nach, Einschlag Was, int Wen)> ziel, double blick = -1)
     {
         double bis = uhr + stunden, beginn = Kletternde.Zeit(tag, uhr); Span<double> grenze = stackalloc double[6]; if (!Hoechstens(f, grenze)) { ziel.Sort(Reihenfolge); return; }
-        for (int i = 0; i <= (int)Einschlag.Stein; i++) grenze[i] *= augen;
+        Span<double> mal = stackalloc double[3] { 1, 1, 1 }; if (blick >= 0) { mal[(int)Einschlag.Lawine] = Augen(Gefahrensorte.Lawine, blick); mal[(int)Einschlag.Serac] = Augen(Gefahrensorte.Eis, blick); mal[(int)Einschlag.Stein] = Augen(Gefahrensorte.Stein, blick); }
+        for (int i = 0; i <= (int)Einschlag.Stein; i++) grenze[i] *= mal[i];
         long wurfNr = (long)_g.WurfNr(f) * 8; int ersterTag = Wetter.TagNr(tag);
         for (double voll = Math.Floor(uhr); voll < bis; voll++)
         {
@@ -172,7 +175,7 @@ public sealed class Gefahrenlage
             var (d, h) = Verhaeltnisse.Zeit(tag, voll);
             for (var was = Einschlag.Lawine; was <= Einschlag.Blitz; was++)
             {
-                double p = e.Von(was) * (was <= Einschlag.Stein ? augen : 1);
+                double p = e.Von(was) * (was <= Einschlag.Stein ? mal[(int)was] : 1);
                 if (p <= 0) continue;
                 long stelle = (((long)_g.WurfNr(f) * 8 + (int)was) << 20) + Wetter.TagNr(d) * 24L + (int)h;
                 if (was != Einschlag.Stein) { if (_wurf[stelle] < p) Dann(_wann[stelle], false, -1); continue; }
@@ -202,7 +205,19 @@ public sealed class Gefahrenlage
     /// </summary>
     /// <summary>Spalten erkennt man wie auf Gletschern unterwegs (P104), gemessen an Risikoeinschätzung 5.</summary>
     public double SpalteBlick(double risiko) => R.Spalte(2, _welt.Regeln.Erkennt(risiko)) / R.Spalte(2, _welt.Regeln.Erkennt(5));
-    public double Augen(double risiko) => (1 - (1 - R.ErkanntMal) * _welt.Regeln.Erkennt(risiko)) / (1 - (1 - R.ErkanntMal) * _welt.Regeln.Erkennt(R.VergleichRisiko)) * Math.Pow(R.ObenJePunktMal, Math.Max(0, risiko - R.ObenAb));
+    public double Augen(Gefahrensorte was, double risiko)
+    {
+        double m = 1 - R.ErkanntMal[(int)was], a = (1 - m * _welt.Regeln.Erkennt(risiko)) / (1 - m * _welt.Regeln.Erkennt(R.VergleichRisiko));
+        return was == Gefahrensorte.Stein ? a * Math.Pow(R.ObenJePunktMal, Math.Max(0, risiko - R.ObenAb)) : a;          // ein 10er merkt den Steinschlag im Normalfall (EICHEN-E)
+    }
+    /// <summary>Was ohne eigene Karte vor Ort an diesem Feld auffällt: was dort herunterkommen kann, so weit er es erkennt (EICHEN-I Punkt 10). ANNAHME</summary>
+    public double Platzgefahr(int f, int wer, double risiko)
+    {
+        Span<double> g = stackalloc double[6]; if (!Hoechstens(f, g)) return 0;
+        double erkennt = _welt.Regeln.Erkennt(risiko), summe = 0; for (int i = 0; i <= (int)Einschlag.Stein; i++) if (g[i] > 0 && new FesterWurf($"{_welt.Wetter.Saat}|platz|{wer}")[(long)f * 8 + i] < erkennt) summe += g[i]; return summe;
+    }
+    /// <summary>Wie viel von der Gefahr er beim Entscheiden vor sich sieht, 1 bei dem, für den die Karten gelten. Wer schlecht einschätzt, hält es für harmloser (EICHEN-I Punkt 10). ANNAHME</summary>
+    public double Sieht(double risiko) => Math.Clamp(_welt.Regeln.Erkennt(risiko) / _welt.Regeln.Erkennt(R.VergleichRisiko), .3, 1.3);
     /// <summary>Mehr als das droht hier je Stunde bei keinem Schnee und keinem Wetter.</summary>
     public double Hoechstens(int f, Einschlag was) { Span<double> g = stackalloc double[6]; Hoechstens(f, g); return g[(int)was]; }
     private bool KoennteTreffen(ReadOnlySpan<double> grenze, long wurfNr, long stunde, IReadOnlyList<int> kletterer)

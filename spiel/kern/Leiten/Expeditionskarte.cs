@@ -1,3 +1,4 @@
+using MountainMaster.Kern.Gefahren;
 using MountainMaster.Kern.Bewegung;
 using MountainMaster.Kern.Entscheiden;
 using MountainMaster.Kern.Welt;
@@ -109,7 +110,8 @@ public sealed class Expeditionskarte : IExpeditionsberg
         }
         finally { for (int i = 0; i < leute.Count; i++) leute[i].Koerper.Flasche = vorher[i]; }
     }
-    public double Augen(double risiko) => _v.U.Gefahren.Augen(risiko);
+    public double Augen(Gefahrensorte was, double risiko) => _v.U.Gefahren.Augen(was, risiko);
+    public double Sieht(double risiko) => _v.U.Gefahren.Sieht(risiko);
     public double SpalteBlick(double risiko) => _v.U.Gefahren.SpalteBlick(risiko);
     public double MerktStunden(double risiko) => _welt.Vorhersage.MerktUmschwungStunden(risiko);
     public Etappenblick? Schnell(int von, IReadOnlyList<Mitglied> leute, DateOnly tag, double los, bool flasche) => Schnellzug(von, leute, tag, los, flasche)?.Blick;
@@ -254,7 +256,17 @@ public sealed class Expeditionskarte : IExpeditionsberg
     /// <summary>
     /// Wo das Zelt steht, wenn hier eine neue Stelle anfängt: auf ihrem ersten Feld. Auf einer Linie, die keine Route der Karte ist, endet die Stelle davor oft gerade auf dem Band, dann steht es dort (SPIELTEST-1).
     /// </summary>
-    internal int Zeltfeld(int stelle) { int f = Hinauf.Stellen[stelle].FeldVon; if (stelle == 0 || Hinauf.Route is not null || _g.Lager[f] >= 2) return f; var davor = Hinauf.Stellen[stelle - 1]; return davor.Ort >= 0 && _g.Lager[davor.FeldBis] >= 2 ? davor.FeldBis : f; }
+    /// <summary>Wie gefährlich dem Leiter ein Feld vorkommt, größer ist schlimmer. Null heißt, er schaut sich nur die Linie an (EICHEN-I Punkt 10).</summary>
+    public Func<int, double>? Platzgefahr { get; set; }
+    /// <summary>Das Zelt kommt auf das Feld der Linie oder daneben, je nachdem, wo er die wenigste Gefahr sieht. Wer schlecht einschätzt, stellt es auch mal in die Schussbahn.</summary>
+    internal int Zeltfeld(int stelle)
+    {
+        int f = Linienfeld(stelle); if (stelle == 0 || Platzgefahr is not { } gefahr) return f;
+        int beste = f; double am = gefahr(f);
+        foreach (int n in _g.Nachbarn(f)) if (_g.Lager[n] >= _g.Lager[f] && Math.Abs(_g.Z[n] - _g.Z[f]) <= 60 && gefahr(n) is var x && x < am) { am = x; beste = n; }
+        return beste;
+    }
+    private int Linienfeld(int stelle) { int f = Hinauf.Stellen[stelle].FeldVon; if (stelle == 0 || Hinauf.Route is not null || _g.Lager[f] >= 2) return f; var davor = Hinauf.Stellen[stelle - 1]; return davor.Ort >= 0 && _g.Lager[davor.FeldBis] >= 2 ? davor.FeldBis : f; }
     /// <summary>Zu jedem Platz aus <see cref="Profil"/> die Stelle auf der Linie.</summary>
     public int[] Stellen { get; private set; } = Array.Empty<int>();
 }

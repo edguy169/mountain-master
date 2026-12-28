@@ -1,3 +1,4 @@
+using MountainMaster.Kern.Gefahren;
 using System.Text.Json.Nodes;
 using MountainMaster.Kern.Entscheiden;
 using MountainMaster.Kern.Welt;
@@ -194,7 +195,9 @@ public interface IExpeditionsberg
     /// <summary>Von diesem Lager zum Gipfel und zurück in einem schnellen Zug, mit genau diesen Leuten (Punkt 21). null, wenn es so nicht geht.</summary>
     Etappenblick? Schnell(int von, IReadOnlyList<Mitglied> leute, DateOnly tag, double los, bool flasche) => null;
     /// <summary>Wievielmal so oft Sturz, Stein, Eis und Lawine treffen, wenn der Beste am Seil so gut einschätzt (EICHEN-E).</summary>
-    double Augen(double risiko) => 1;
+    double Augen(Gefahrensorte was, double risiko) => 1;
+    /// <summary>Wie viel von der Gefahr er beim Entscheiden vor sich sieht (EICHEN-I Punkt 10).</summary>
+    double Sieht(double risiko) => 1;
     /// <summary>Wievielmal so oft es in eine Spalte geht, wenn der Beste am Seil so gut einschätzt. Die Etappen rechnen mit Risikoeinschätzung 5 (EICHEN-I).</summary>
     double SpalteBlick(double risiko) => 1;
     /// <summary>So viele Stunden vorher merkt, wer so einschätzt, dass das Wetter umschlägt. Üblich sind 2 (EICHEN-I).</summary>

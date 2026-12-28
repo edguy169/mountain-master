@@ -1,3 +1,4 @@
+using MountainMaster.Kern.Gefahren;
 using MountainMaster.Kern.Bewegung;
 using MountainMaster.Kern.Entscheiden;
 using MountainMaster.Kern.Welt;
@@ -16,7 +17,7 @@ public sealed partial class Expedition
     /// <param name="seile">Hängen dort schon Fixseile? Dann zählt nicht, ob er die Stelle selbst klettern könnte.</param>
     private Moeglichkeit Sicht(Etappenblick b, Person p, double energie, bool seile = false) => new(Was.Weiter)
     {
-        Stunden = b.Stunden + b.StundenHinunter, Chance = b.Chance, Summe = b.Schwerste >= 3 && !seile ? p[b.Eis ? Faehigkeit.Eis : Faehigkeit.Fels] - b.Schwerste : null, Wetter = Berg.Wetter(Heute) switch { Phase.Gut => Bergwetter.Gut, Phase.Schlecht => Bergwetter.Schnee, _ => Bergwetter.Sturm }, Rueckweg = energie,
+        Stunden = b.Stunden + b.StundenHinunter, Chance = b.Chance * Berg.Sieht(p[Faehigkeit.Risiko]), Summe = b.Schwerste >= 3 && !seile ? p[b.Eis ? Faehigkeit.Eis : Faehigkeit.Fels] - b.Schwerste : null, Wetter = Berg.Wetter(Heute) switch { Phase.Gut => Bergwetter.Gut, Phase.Schlecht => Bergwetter.Schnee, _ => Bergwetter.Sturm }, Rueckweg = energie,
     };
 
     /// <summary>Eine Gruppe tut, was heute dran ist.</summary>
@@ -144,9 +145,9 @@ public sealed partial class Expedition
         foreach (var (w, an) in new[] { (hin, weg != Richtung.Hinunter), (her, weg != Richtung.Hinauf) }) if (an)
         {
             double fehlt = k.Stellenabzug(HoeheVon(x.Wo)) - w.Abzug + kalt + dunkel, hier = 0; fehlt = b.Seile ? fehlt / 2 : fehlt + w.Koennen - k.Koennen(b.Eis ? Faehigkeit.Eis : Faehigkeit.Fels);
-            if (w.Rutscht is { } rutscht) { double c = Math.Min(.5, mal * Berg.Augen(blick) * rutscht(k.Stellenabzug(HoeheVon(x.Wo)) - w.HangAbzug + kalt + dunkel + w.Koennen - k.Koennen(Faehigkeit.Eis))); teile[0] += c; hier += c; tot += c * RutschTot - c * w.Tot; }
+            if (w.Rutscht is { } rutscht) { double c = Math.Min(.5, mal * Berg.Augen(Gefahrensorte.Sturz, blick) * rutscht(k.Stellenabzug(HoeheVon(x.Wo)) - w.HangAbzug + kalt + dunkel + w.Koennen - k.Koennen(Faehigkeit.Eis))); teile[0] += c; hier += c; tot += c * RutschTot - c * w.Tot; }
             // Spalte (4) und Blitz (5) hängen nicht daran, die Spalte hat ihr eigenes Erkennen
-            for (int i = 0; i < 6; i++) { double c = Math.Min(.9, w.Droht[i] * mal * (i < 4 ? Berg.Augen(blick) : i == 4 ? Berg.SpalteBlick(blick) : 1) * (i == 0 ? w.Sturz(fehlt) : 1)); teile[i] += c; hier += c; } summe += hier; tot += hier * w.Tot;
+            for (int i = 0; i < 6; i++) { double c = Math.Min(.9, w.Droht[i] * mal * (i < 4 ? Berg.Augen((Gefahrensorte)i, blick) : i == 4 ? Berg.SpalteBlick(blick) : 1) * (i == 0 ? w.Sturz(fehlt) : 1)); teile[i] += c; hier += c; } summe += hier; tot += hier * w.Tot;
         }
         // Am festen Seil hängt jeder mit seinem Gewicht: Ist ein Stück angeschlagen, kann es reißen (P99, fehlte auf der Expedition, EICHEN-F)
         if (b.Riss > 0) { double c = b.Riss * mal * (weg == Richtung.HinUndHer ? 2 : 1); teile[0] += c; summe += c; tot += c * b.RissTot; }

@@ -15,7 +15,7 @@ public sealed partial class Unterwegs
         public readonly bool[] Tot = leute.Select(l => l.Tot).ToArray(), Liegt = new bool[leute.Count];
         public readonly string?[] Verloren = new string?[leute.Count];
         /// <summary>Wie gut der beste hier Gefahren sieht, als Faktor auf das, was droht.</summary>
-        public double Augen = 1;
+        public double Blick;
         /// <summary>Chance, dass einer rechtzeitig aufwacht, null wenn alle wach sind.</summary>
         public Func<Geher, double>? Schlaeft;
         public double? Halt;            // Stunden nach Beginn, zu denen es nicht weiterging
@@ -94,26 +94,26 @@ public sealed partial class Unterwegs
     /// <param name="vorn">Wer vorn geht, -1 wenn niemand sich bewegt.</param>
     private void Durchlauf(Lauf a, Stelle st, Vorgehen wie, double stunden, int vorn, Spurstand[]? spur)
     {
-        a.Augen = AugenVon(a);
+        a.Blick = BlickVon(a);
         double ab = 0; bool ohneSeil = AmSeil(a.Leute, wie) < 2, frei = st.Klettern && !wie.AmFixseil && Art(a.Leute, wie) == Seilart.OhneSeil;
         for (int k = 0; k < st.Glieder.Length && a.Halt is null; k++)
         {
             var g = st.Glieder[k]; int f = g.Feld; double h = st.LaengeM > 0 ? stunden * g.LaengeM / st.LaengeM : stunden / st.Glieder.Length, m = g.LaengeM / 100;
             a.Puffer.Clear();
-            Gefahren.Einschlaege(f, a.Tag, a.Uhr + ab, h, a.Nummern, a.Puffer, a.Augen);
+            Gefahren.Einschlaege(f, a.Tag, a.Uhr + ab, h, a.Nummern, a.Puffer, a.Blick);
             foreach (var (nach, was, wen) in a.Puffer) { Einschlag(a, f, was, wen, ab + nach, wie, frei, st, was == G_.Stein ? Gefahren.SteinVon(f, a.Tag, a.Uhr + ab, nach, wen, a.Nummern) : null); if (a.Halt is not null) return; }
             if (vorn >= 0) Tritt(a, st, wie, f, k, m, ab + h * a.Wurf.Random(), vorn, spur?[k] == Spurstand.Gut, ohneSeil);
             ab += h;
         }
     }
 
-    private double AugenVon(Lauf a) => Gefahren.Augen(a.Leute.Where((_, i) => !a.Tot[i]).Select(l => l.Koennen(Faehigkeit.Risiko)).DefaultIfEmpty(0).Max());
+    private static double BlickVon(Lauf a) => a.Leute.Where((_, i) => !a.Tot[i]).Select(l => l.Koennen(Faehigkeit.Risiko)).DefaultIfEmpty(0).Max();
 
     /// <summary>Was man selbst auslöst: eine Lawine, eine Spalte, die Wechte unter einem.</summary>
     private void Tritt(Lauf a, Stelle st, Vorgehen wie, int f, int glied, double m, double nach, int vorn, bool spur, bool ohneSeil)
     {
         double uhr = a.Uhr + nach;
-        double loest = Gefahren.LoestAus(f, a.Tag, uhr, m * 100, wie.Gangart == Gangart.Schnell) * a.Augen;
+        double loest = Gefahren.LoestAus(f, a.Tag, uhr, m * 100, wie.Gangart == Gangart.Schnell) * Gefahren.Augen(Gefahrensorte.Lawine, a.Blick);
         if (loest > 0)
         {
             // Zusammen ist es eine Querung, einzeln hat jeder seine eigene, und es trifft nur ihn
@@ -236,7 +236,7 @@ public sealed partial class Unterwegs
         lauf.Versuche++; var freigelegt = wie.AmFixseil ? Fixseile.An(st, tag).Where(x => Fixseile.Begraben(x, tag, uhr)).ToArray() : Array.Empty<Fixseilstueck>();
         if (!wie.AmFixseil) foreach (var l in leute) l.Zuletzt = Art(leute, wie);
         var reihe = Reihe(leute, plan, wie, lauf);
-        double augen = Gefahren.Augen(leute.Where(l => !l.Tot).Select(l => l.Koennen(Faehigkeit.Risiko)).DefaultIfEmpty(0).Max());      // Absturzstellen: Wer sie erkennt, sichert und passt auf
+        double augen = Gefahren.Augen(Gefahrensorte.Sturz, leute.Where(l => !l.Tot).Select(l => l.Koennen(Faehigkeit.Risiko)).DefaultIfEmpty(0).Max());      // Absturzstellen: Wer sie erkennt, sichert und passt auf
         int? wer = null; bool stuerzt = false;
         bool einzeln = !wie.AmFixseil && Art(leute, wie) == Seilart.OhneSeil;
         var scheitert = new List<(int I, bool Sturz)>();
