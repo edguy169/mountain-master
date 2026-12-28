@@ -76,6 +76,8 @@ public sealed class Expeditionskarte : IExpeditionsberg
         if (!frei) for (int i = Lager[von]; i < Lager[von + 1]; i++) if (Hinauf.Stellen[i] is { Klettern: true } st && _v.U.Fixseile.Liegt(st)) foreach (var g in st.Glieder) foreach (var q in _v.U.Fixseile.An(st, tag).Where(q => q.Feld == g.Feld && q.Zustand == Geraetezustand.Angeschlagen)) { var aus = _v.U.Fixseile.Riss(wer[0].Geher, g.Feld, _v.U.Sicherung, _v.U.Rechnung, tag, 9); riss += q.Reisst(_v.U.Rechnung.R.Fixseil) * aus.Schlimm; rissTot += q.Reisst(_v.U.Rechnung.R.Fixseil) * aus.TotGesamt; }
         return _heute[(von, flasche)] = new(Math.Max(.1, auf), Math.Max(.05, ab), 1 - heil, summe <= 0 ? .5 : Math.Clamp(tot / summe, 0, 1), wert, _g.Fels[f] == 0, (Unfallursache)u, auf <= 0 ? 0 : steil / auf, gefroren, ursache) { Hin = hinauf, Her = hinab, Klettert = auf <= 0 ? 0 : klettert / auf, KlettertAb = ab <= 0 ? 0 : klettertAb / ab, Seile = !frei, Haken = haken, Pendel = pendel, Riss = riss, RissTot = riss <= 0 ? 0 : rissTot / riss };
     }
+    /// <summary>Nur zum Messen (EICHEN-J Punkt 9): je Stelle Feld, Richtung und was dort droht. Ändert nichts.</summary>
+    public Action<int, bool, double[]>? Sammle { get; set; }
     private sealed class Bilanz(double[] ursache) { public readonly double[] Ursache = ursache; public double Heil = 1, Summe, Tot; }
     /// <summary>Was auf dem Weg in eine Richtung droht, Stelle für Stelle aus den Aussichten zusammengezählt.</summary>
     /// <param name="droht">Je Stelle ab <paramref name="erste"/>, immer von unten nach oben gezählt.</param>
@@ -88,10 +90,12 @@ public sealed class Expeditionskarte : IExpeditionsberg
         {
             if (droht[i] is not { } d) continue; var st = Hinauf.Stellen[erste + i];
             double sturz = frei || !st.Klettern ? d.Sturz : d.Sturz * FixseilSturz, m = _v.U.Rechnung.Summe(w1, ab ? Zurueck(erste + i) : st, dd, hh, ab, true).Summe, gross = d.Schlimm <= 0 ? 0 : Math.Min(1, d.Tot / d.Schlimm);
-            double hang = Hang(st, frei); if (hang > 0) { hangSumme += hang * m; hangMeter += hang; } var teile = new[] { sturz, d.Stein, d.Serac, d.Lawine, d.Spalte, d.Blitz }; double hier = 1; for (int k = 0; k < 6; k++) { oft[k] += teile[k]; bilanz.Ursache[k] += teile[k]; hier *= 1 - teile[k]; }
+            double hang = Hang(st, frei); if (hang > 0) { hangSumme += hang * m; hangMeter += hang; } var teile = new[] { sturz, d.Stein, d.Serac, d.Lawine, d.Spalte, d.Blitz }; Sammle?.Invoke(st.FeldVon, ab, teile); double hier = 1; for (int k = 0; k < 6; k++) { oft[k] += teile[k]; bilanz.Ursache[k] += teile[k]; hier *= 1 - teile[k]; }
             hier = 1 - hier; bilanz.Heil *= 1 - hier; bilanz.Summe += hier; schlimm += hier; double t = hier * gross; toedlich += t; bilanz.Tot += t; double gw = Math.Max(1e-7, sturz); su += gw * m; abzug += gw * w1.Koerper.Stellenabzug(_g.Z[st.FeldVon]); gew += gw;
         }
-        double mitte = gew <= 0 ? 2 : su / gew, mal = RutschtMal * rutschtMal, vorsprung = RutschtVorsprung; return new(oft, schlimm <= 0 ? .5 : Math.Clamp(toedlich / schlimm, 0, 1), mitte, gew <= 0 ? 0 : abzug / gew, koennen) { Sturz = fehlt => r.Sturz(Math.Min(mitte, 2) - fehlt) / r.Sturz(Math.Min(mitte, 2)), Rutscht = hangMeter <= 0 || mal <= 0 ? null : fehlt => mal * r.Sturz(Math.Min(hangSumme / hangMeter, vorsprung) - fehlt) * hangMeter / 100, HangAbzug = w0.Stellenabzug(_g.Z[Hinauf.Stellen[erste].FeldVon]) };
+        double mitte = gew <= 0 ? 2 : su / gew, mal = RutschtMal * rutschtMal, vorsprung = RutschtVorsprung;
+        if (Sammle is not null && hangMeter > 0 && mal > 0) { double c = mal * r.Sturz(Math.Min(hangSumme / hangMeter, vorsprung)); for (int i = 0; i < droht.Count; i++) if (droht[i] is not null && Hang(Hinauf.Stellen[erste + i], frei) is > 0 and var h) Sammle(Hinauf.Stellen[erste + i].FeldVon, ab, new[] { c * h / hangMeter, 0, 0, 0, 0, 0 }); }
+        return new(oft, schlimm <= 0 ? .5 : Math.Clamp(toedlich / schlimm, 0, 1), mitte, gew <= 0 ? 0 : abzug / gew, koennen) { Sturz = fehlt => r.Sturz(Math.Min(mitte, 2) - fehlt) / r.Sturz(Math.Min(mitte, 2)), Rutscht = hangMeter <= 0 || mal <= 0 ? null : fehlt => mal * r.Sturz(Math.Min(hangSumme / hangMeter, vorsprung) - fehlt) * hangMeter / 100, HangAbzug = w0.Stellenabzug(_g.Z[Hinauf.Stellen[erste].FeldVon]) };
     }
 
     /// <summary>Der lange Zug von einem Lager zum Gipfel und zurück, schnell und mit den echten Leuten (EICHEN-D, Punkt 21). null, wenn sie so nicht durchkommen.</summary>
