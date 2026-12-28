@@ -99,8 +99,8 @@ public static class Bergmessung
             foreach (var (wie, v) in varianten)
             {
                 var uhr = Stopwatch.StartNew(); var l = Miss(haupt, v, zahl); var los = l.Where(t => t.Los).ToArray(); int leute = los.Sum(t => t.Leute), alle = los.Sum(t => t.Leute + t.Traeger); var tote = los.SelectMany(t => t.Tote).ToArray();
-                double Je(Todesursache u) => tote.Count(t => t.Woran == u) * 100.0 / Math.Max(1, alle);
-                aus.WriteLine($"TAFEL {name,-10} {wie,-16} los {100.0 * los.Length / l.Length,3:0} oben {100.0 * los.Count(t => t.Oben) / Math.Max(1, los.Length),3:0} leute {100.0 * los.Sum(t => t.LeuteOben) / Math.Max(1, leute),3:0} tote {tote.Length * 100.0 / Math.Max(1, alle),6:0.00}  | {Reihe(tote.Select(t => t.Woran), 3)} | {Reihe(los.Where(t => !t.Oben).Select(t => t.Exp ? t.Grund : t.Ursache), 3)} | Lawine {Je(Todesursache.Lawine):0.00} Spalte {Je(Todesursache.Spalte):0.00} Kälte/Blitz {Je(Todesursache.Kaelte) + Je(Todesursache.Blitz):0.00} | {uhr.Elapsed.TotalSeconds:0} s"); aus.Flush(); GC.Collect();
+                double Je(string u) => tote.Count(t => t.Woran == u) * 100.0 / Math.Max(1, alle);
+                aus.WriteLine($"TAFEL {name,-10} {wie,-16} los {100.0 * los.Length / l.Length,3:0} oben {100.0 * los.Count(t => t.Oben) / Math.Max(1, los.Length),3:0} leute {100.0 * los.Sum(t => t.LeuteOben) / Math.Max(1, leute),3:0} tote {tote.Length * 100.0 / Math.Max(1, alle),6:0.00}  | {Reihe(tote.Select(t => t.Woran), 3)} | {Reihe(los.Where(t => !t.Oben).Select(t => t.Exp ? t.Grund : t.Ursache), 3)} | Lawine {Je("Lawine"):0.00} Spalte {Je("Spalte"):0.00} Kälte/Blitz {Je("Kälte") + Je("Blitz"):0.00} | {uhr.Elapsed.TotalSeconds:0} s"); aus.Flush(); GC.Collect();
             }
         }
     }
