@@ -147,3 +147,14 @@ Bericht: `spiel/BERICHT_RED4_C.md`.
 5. Bei jeder Regel, die der Spieler merken soll: Sagt der Bericht des Themas wahr, wo er sie merkt?
 
 Liste in `spiel/RED_K_LISTE_WM.md` ergänzen, Bericht: `spiel/BERICHT_RED4_K.md`.
+
+## Einschaltprüfung RED-E (28.12.2026)
+
+Anlass: Expeditionen haben im Spiel nie Funk und nie Wetterbericht. RED-K führt die Funkregeln als "Stimmt" (zum Beispiel K740, nur gelesen).
+
+Frage: Welche Regeln sind programmiert, wirken aber im laufenden Spiel nie?
+
+1. Viele Spiele durchlaufen lassen (Touren, Expeditionen, Abenteuer, Karriere) und messen, welcher Code nie läuft.
+2. Alle Schalter und Werte suchen, die gelesen, aber nirgends gesetzt werden.
+3. Jede Wahl, die das Konzept dem Spieler gibt: Gibt es sie, und ändert sie etwas?
+4. Bericht `spiel/BERICHT_RED_E.md`: je Fund, was der Spieler nicht bekommt, Schwere, Aufwand. Nichts reparieren.
