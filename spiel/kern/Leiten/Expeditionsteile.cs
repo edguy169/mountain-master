@@ -195,6 +195,10 @@ public interface IExpeditionsberg
     Etappenblick? Schnell(int von, IReadOnlyList<Mitglied> leute, DateOnly tag, double los, bool flasche) => null;
     /// <summary>Wievielmal so oft Sturz, Stein, Eis und Lawine treffen, wenn der Beste am Seil so gut einschätzt (EICHEN-E).</summary>
     double Augen(double risiko) => 1;
+    /// <summary>Wievielmal so oft es in eine Spalte geht, wenn der Beste am Seil so gut einschätzt. Die Etappen rechnen mit Risikoeinschätzung 5 (EICHEN-I).</summary>
+    double SpalteBlick(double risiko) => 1;
+    /// <summary>So viele Stunden vorher merkt, wer so einschätzt, dass das Wetter umschlägt. Üblich sind 2 (EICHEN-I).</summary>
+    double MerktStunden(double risiko) => 2;
     /// <summary>Stürmt es am Gipfel, obwohl der Himmel klar ist? Dann bleibt die Gipfelgruppe im Zelt.</summary>
     bool ObenSturm(DateOnly tag) => false;
     /// <summary>Stürmt es zu dieser Stunde am Gipfel? Das Wetter kann umschlagen, während sie unterwegs sind.</summary>

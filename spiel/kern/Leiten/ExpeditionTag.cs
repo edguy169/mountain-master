@@ -137,16 +137,16 @@ public sealed partial class Expedition
     /// <summary>
     /// Was ihm auf diesem Weg droht. Steine, Eis und Lawinen treffen jeden gleich, der gleich lange darunter ist. Stürzen kann jeder verschieden oft: Es zählt, was ihm gegenüber einem ausgeruhten Kletterer fehlt, also Müdigkeit, Höhe, Kälte und Dunkelheit, und wo keine Seile hängen, auch sein Können (EICHEN-C).
     /// </summary>
-    private (double Chance, double Tot, double[] Teile)? Droht(Expeditionsteilnehmer x, Etappenblick b, double uhr, double mal, Richtung weg, double augen)
+    private (double Chance, double Tot, double[] Teile)? Droht(Expeditionsteilnehmer x, Etappenblick b, double uhr, double mal, Richtung weg, double blick)
     {
         if (b.Hin is not { } hin || b.Her is not { } her) { var an = new double[6]; double ganz = b.Anteile?.Sum() ?? 0; if (ganz > 0) for (int i = 0; i < 6; i++) an[i] = b.Chance * mal * b.Anteile![i] / ganz; else an[(int)b.Ursache] = b.Chance * mal; return (b.Chance * mal, b.Tot, an); }
-        var teile = new double[6]; double tot = 0, summe = 0; var k = x.M.Koerper; double kalt = k.Wie(Zustandsart.Unterkuehlung) switch { Stufe.Keine => 0, Stufe.Leicht => .5, _ => 1.5 }, dunkel = uhr % 24 is < 5 or > 19 ? .5 : 0; if (x.Heute == Tagwerk.Gipfelgang && Berg.ObenSturm(Heute, uhr)) dunkel += SturmPunkte;
+        var teile = new double[6]; double tot = 0, summe = 0; var k = x.M.Koerper; double kalt = k.Wie(Zustandsart.Unterkuehlung) switch { Stufe.Keine => 0, Stufe.Leicht => .5, _ => 1.5 }, dunkel = uhr % 24 is < 5 or > 19 ? .5 : 0; if (x.Heute == Tagwerk.Gipfelgang && Berg.ObenSturm(Heute, uhr)) dunkel += SturmPunkte * 2 / Berg.MerktStunden(blick);          // wer den Umschwung früh merkt, ist weiter unten, wenn er kommt
         foreach (var (w, an) in new[] { (hin, weg != Richtung.Hinunter), (her, weg != Richtung.Hinauf) }) if (an)
         {
             double fehlt = k.Stellenabzug(HoeheVon(x.Wo)) - w.Abzug + kalt + dunkel, hier = 0; fehlt = b.Seile ? fehlt / 2 : fehlt + w.Koennen - k.Koennen(b.Eis ? Faehigkeit.Eis : Faehigkeit.Fels);
-            if (w.Rutscht is { } rutscht) { double c = Math.Min(.5, mal * augen * rutscht(k.Stellenabzug(HoeheVon(x.Wo)) - w.HangAbzug + kalt + dunkel + w.Koennen - k.Koennen(Faehigkeit.Eis))); teile[0] += c; hier += c; tot += c * RutschTot - c * w.Tot; }
+            if (w.Rutscht is { } rutscht) { double c = Math.Min(.5, mal * Berg.Augen(blick) * rutscht(k.Stellenabzug(HoeheVon(x.Wo)) - w.HangAbzug + kalt + dunkel + w.Koennen - k.Koennen(Faehigkeit.Eis))); teile[0] += c; hier += c; tot += c * RutschTot - c * w.Tot; }
             // Spalte (4) und Blitz (5) hängen nicht daran, die Spalte hat ihr eigenes Erkennen
-            for (int i = 0; i < 6; i++) { double c = Math.Min(.9, w.Droht[i] * mal * (i < 4 ? augen : 1) * (i == 0 ? w.Sturz(fehlt) : 1)); teile[i] += c; hier += c; } summe += hier; tot += hier * w.Tot;
+            for (int i = 0; i < 6; i++) { double c = Math.Min(.9, w.Droht[i] * mal * (i < 4 ? Berg.Augen(blick) : i == 4 ? Berg.SpalteBlick(blick) : 1) * (i == 0 ? w.Sturz(fehlt) : 1)); teile[i] += c; hier += c; } summe += hier; tot += hier * w.Tot;
         }
         // Am festen Seil hängt jeder mit seinem Gewicht: Ist ein Stück angeschlagen, kann es reißen (P99, fehlte auf der Expedition, EICHEN-F)
         if (b.Riss > 0) { double c = b.Riss * mal * (weg == Richtung.HinUndHer ? 2 : 1); teile[0] += c; summe += c; tot += c * b.RissTot; }
@@ -178,12 +178,15 @@ public sealed partial class Expedition
         for (int i = 0; i < 6; i++) if ((Unfallursache)i is not (Unfallursache.Eisschlag or Unfallursache.Lawine) && (y -= teile[i]) < 0) return (Unfallursache)i;
         return Unfallursache.Sturz;
     }
+    /// <summary>Die beste Risikoeinschätzung unter denen, die leben. Er sagt an, wo es gefährlich ist (EICHEN-E).</summary>
+    private static double Blick(IEnumerable<Expeditionsteilnehmer> wer) => wer.Where(o => o.M.Lebt).Select(o => o.M.Koerper.Koennen(Faehigkeit.Risiko)).DefaultIfEmpty(5).Max();
+
     /// <summary>Erwischt es ihn auf dieser Etappe?</summary>
     private bool Trifft(Expeditionsteilnehmer x, Etappenblick b, int etappe, double uhr, IReadOnlyList<Expeditionsteilnehmer> dabei, double mal = 1, Richtung weg = Richtung.HinUndHer)
     {
         // Unterwegs erfroren oder an einer Krankheit gestorben
         if (!x.M.Lebt) { Stirbt(x, Todesgrund.Krankheit, uhr, dabei); return true; }
-        if (Droht(x, b, uhr, mal, weg, Berg.Augen(dabei.Where(o => o.M.Lebt).Select(o => o.M.Koerper.Koennen(Faehigkeit.Risiko)).Append(x.M.Koerper.Koennen(Faehigkeit.Risiko)).Max())) is not { } gefahr || Erwischt(x.Nummer, gefahr.Chance, gefahr.Teile, etappe) is not { } woran) return false; bool tot = _w.Random() < gefahr.Tot; K.Verunglueckt(x.M.Koerper, new Unfall(woran, tot ? Unfallfolge.Tot : Unfallfolge.Schwer, woran == Unfallursache.Sturz ? 20 : 0, false), _w, Meldungen, true);
+        if (Droht(x, b, uhr, mal, weg, Blick(dabei.Where(o => o.M.Lebt).Append(x))) is not { } gefahr || Erwischt(x.Nummer, gefahr.Chance, gefahr.Teile, etappe) is not { } woran) return false; bool tot = _w.Random() < gefahr.Tot; K.Verunglueckt(x.M.Koerper, new Unfall(woran, tot ? Unfallfolge.Tot : Unfallfolge.Schwer, woran == Unfallursache.Sturz ? 20 : 0, false), _w, Meldungen, true);
         if (!x.M.Lebt) { Stirbt(x, woran == Unfallursache.Sturz ? Todesgrund.Fehler : Todesgrund.Route, uhr, dabei); return true; }
         var art = x.M.Koerper.Leiden.Where(l => Koerperregeln.IstVerletzung(l.Art)).MaxBy(l => l.Stufe); Melde("berg.verletzt_schwer", uhr, x.Wo, new[] { x.Nummer }, new object[] { Koerpertexte.Schluessel(art?.Art ?? Zustandsart.Prellung) });
         foreach (var o in dabei) if (o != x && o.M.Lebt) G.Erlebt(o.M.Koerper, o.M.Gemuet, o.M.Wesen, Erlebnis.AndererSchwerVerletzt, Uhr(uhr), _w, naehe: o.M.Naehe(x.Nummer), sicher: true); SchwererTag(Tourlage.VerletztOderTot, dabei);
@@ -253,7 +256,7 @@ public sealed partial class Expedition
         double los = L.Aufbruch(f, hinauf, b.Gefroren * t.Max(Tempo), Math.Min(L.Ankunft, umkehr)) ?? (umkehr < L.Ankunft ? L.Frueheste : 0), oben = los + hinauf * Dauert(); bool freund = f.Sympathie(chef) >= Leiterregeln.FreundAb;          // sein Wort gab er, als sie die Zeit ausmachten Melde("berg.umkehrzeit_ausgemacht", Math.Max(0, los), Letztes, werte: new object[] { umkehr }, dazu: Nr(t));
         void Schluss(bool geschafft, Umkehrgrund grund = Umkehrgrund.Keiner) { foreach (var x in t) LegtFlaschenAb(x); an.Zurueck = true; an.Geschafft = geschafft; an.Grund = grund; }
         Umkehrgrund Warum(double rest) => t.Any(x => !x.M.Lebt || Koerperregeln.Schlimmste(x.M.Koerper) >= Stufe.Mittel) ? Umkehrgrund.Unfall : t.Any(x => x.M.Koerper.Energie < 1.2 * Kosten(x, rest, hinunter, b)) ? Umkehrgrund.Kraft : Umkehrgrund.Verhaeltnisse;
-        void Um(double uhr, Umkehrgrund grund) { hinunter *= Berg.ObenSturm(Heute, uhr) ? 1.5 : 1; Melde("berg.umkehr", uhr, Letztes, werte: new[] { Ort(Letztes + 1) }, dazu: Nr(t)); foreach (var x in t.Where(x => x.M.Lebt).ToArray()) VomGipfel(x, b, hinunter * .6, uhr, t, b.Her is null ? .2 : .5); Schluss(false, grund); }
+        void Um(double uhr, Umkehrgrund grund) { hinunter *= Berg.ObenSturm(Heute, uhr) ? 1 + 1 / Berg.MerktStunden(Blick(t)) : 1; Melde("berg.umkehr", uhr, Letztes, werte: new[] { Ort(Letztes + 1) }, dazu: Nr(t)); foreach (var x in t.Where(x => x.M.Lebt).ToArray()) VomGipfel(x, b, hinunter * .6, uhr, t, b.Her is null ? .2 : .5); Schluss(false, grund); }
         foreach (var x in t) NutzeAb(x, b, t, true); SchwererTag(Tourlage.WeiterOderUmkehren, t);
         // Mal hat man einen guten Tag, mal einen schlechten. Und an der Flasche geht manchmal das Gerät kaputt, wie unterwegs auch (P98)
         var form = t.ToDictionary(x => x.Nummer, _ => _w.Gauss(0, P.Aufbau.Gipfeltag.Tagesform)); var kaputt = new HashSet<int>(); if (luft) foreach (var x in t) if (_w.Random() < E.R.GeraetKaputt(Heute.Year) && _w.Random() >= E.R.GeraetFlicken * x.M.Koerper.Koennen(Faehigkeit.Ueberleben)) kaputt.Add(x.Nummer);
