@@ -37,13 +37,15 @@ internal sealed class Fernlauf
 
     // ---- Touren --------------------------------------------------------------------------------------------------------------------------------------
 
+    private Wetterquelle Radio(double stunden) => _k.Welt!.Vorhersage.Ausruestung(_leute.Count, _leute.Any(l => Wesenszuege.Von(l, _k.Eigenschaften).Hat(Wesen.Vorsichtig)), stunden);
+
     /// <summary>Wann das Wetter passt und sie losgehen, null wenn nicht mehr (P98, ANNAHME in daten/fern.json).</summary>
-    private DateOnly? Losgehen(DateOnly tag, int tage)
+    private DateOnly? Losgehen(DateOnly tag, int tage, double stunden)
     {
         var welt = _k.Welt!; double risiko = _leute.Max(l => l[Faehigkeit.Risiko]);
         for (; tag <= _x.Bis; tag = tag.AddDays(1))
         {
-            bool letzte = tag.AddDays(tage) > _x.Bis; var v = welt.Vorhersage.Fuer(welt.Zone, tag, letzte ? 1 : Math.Min(tage, _r.TageVoraus), Wetterquelle.NurHimmel, risiko); bool gut = true; foreach (var p in v) if (p != Phase.Gut) gut = false; if (gut) return tag;
+            bool letzte = tag.AddDays(tage) > _x.Bis; var v = welt.Vorhersage.Fuer(welt.Zone, tag, letzte ? 1 : Math.Min(tage, Math.Max(1, welt.Vorhersage.Reichweite(welt.Zone, tag.Year, Radio(stunden), risiko))), Radio(stunden), risiko); bool gut = true; foreach (var p in v) if (p != Phase.Gut) gut = false; if (gut) return tag;
         }
         return null;
     }
@@ -55,7 +57,7 @@ internal sealed class Fernlauf
         var a = new Fernausgang { Ende = _x.Ab }; var tag = _x.Ab; bool kennt = _leute.Any(l => _kennt(l.Nummer)) || _k.Welt!.Jahr.Kennt(route.Nr);
         while (true)
         {
-            if (Losgehen(tag, tage) is not { } los) { a.Ende = Hoechstens(_x.Bis > a.Ende ? _x.Bis : a.Ende); Anfang(); break; } if (_x.Schluss <= los) { a.Ende = Hoechstens(DateOnly.MaxValue); Anfang(); break; }
+            if (Losgehen(tag, tage, stunden / 60) is not { } los) { a.Ende = Hoechstens(_x.Bis > a.Ende ? _x.Bis : a.Ende); Anfang(); break; } if (_x.Schluss <= los) { a.Ende = Hoechstens(DateOnly.MaxValue); Anfang(); break; }
             if (bis is { } b0 && los.ToDateTime(TimeOnly.MinValue) >= b0) { Anfang(); return null; }
             Anfang(); Ferngegend.RaeumeAuf(_k, los); a.Versuche++; var t = _k.BeginneFern(_leute, route, los, _x.Gewicht?.Min() ?? Zielgewicht.Normal, _w, false, kennt, _x.Koerper, _x.Gewicht); int naechte = (int)t.Gruppen[0].Leute[0].Rationen - 1;
             if (bis is { } b) { while (t.Gruppen.Any(g => g.Stand == Gruppenstand.Unterwegs && g.Jetzt < b) && t.Schritt()) { } if (!t.Fertig) { Offen = t; return null; } } else LaufeBis(t, _x.Schluss);

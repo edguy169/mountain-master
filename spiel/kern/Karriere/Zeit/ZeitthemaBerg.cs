@@ -127,7 +127,8 @@ public sealed partial class Zeitthema
         if (K.Heute > n.Bis) { Fertig(n, new Fernausgang { Ende = K.Heute }); return; } if (K.Heute < n.Ab || k.Gemeinschaft is null) return;
         var r = k.Gelaende!.Route(n.Route)!; var (auf, ab) = k.Wege(r); double stunden = auf.Stellen.Sum(s => s.Minuten) / 60 + ab.Stellen.Sum(s => s.Minuten) / 60; int tage = Math.Max(1, (int)Math.Ceiling(stunden / FernR.StundenJeTag)); var w = k.Welt!; bool letzte = K.Heute.AddDays(tage) > n.Bis;
         var leute = f.Leute.Where(K.Bestand.Lebt).ToArray(); if (leute.Length == 0) { Fertig(n, new Fernausgang { Ende = K.Heute }); return; }
-        if (w.Vorhersage.Fuer(w.Zone, K.Heute, letzte ? 1 : Math.Min(tage, FernR.TageVoraus), Wetterquelle.NurHimmel, leute.Max(l => K.Bestand[l].Kletterer[Faehigkeit.Risiko])).Any(p => p != Phase.Gut)) return;
+        var quelle = w.Vorhersage.Ausruestung(leute.Count(), leute.Any(l => Wesenszuege.Von(K.Bestand[l].Kletterer, K.Kern.Eigenschaften).Hat(Wesen.Vorsichtig)), stunden); double risiko = leute.Max(l => K.Bestand[l].Kletterer[Faehigkeit.Risiko]);
+        if (w.Vorhersage.Fuer(w.Zone, K.Heute, letzte ? 1 : Math.Min(tage, Math.Max(1, w.Vorhersage.Reichweite(w.Zone, K.Heute.Year, quelle, risiko))), quelle, risiko).Any(p => p != Phase.Gut)) return;
         foreach (int a in leute) foreach (int b in leute) if (a != b) k.Beziehungen.Setze(a, b, K.Beziehungen.Vertrauen(a, b), K.Beziehungen.Sympathie(a, b));
         KennenDieGegend(leute); k.KoerperAusDerWelt(leute); n.Koerper = new(leute.Select(w => (w, O: k.Koerper(w).Speichern())).Where(x => x.O.Count > 0).ToDictionary(x => x.w, x => x.O)); var gewicht = Zielwert.Fuer(K, leute, f.Ziel, n.Route);
         var team = k.LegeTeamAn(leute, n.Route, K.Heute, gewicht.Min(), WollenSie(f), false, Math.Max(1, n.Bis.DayNumber - K.Heute.DayNumber)); foreach (var m in team.Leute) m.Ziel = gewicht[Array.IndexOf(leute, m.Nummer)]; (n.Tour, n.TeamNr) = (team.Tour, team.Nr);

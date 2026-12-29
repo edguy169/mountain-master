@@ -11,7 +11,7 @@ namespace MountainMaster.Kern.Leiten;
 /// </summary>
 public sealed class Expeditionskarte : IExpeditionsberg
 {
-    private readonly Vorausschau _v; private readonly IReadOnlyList<Mitglied> _wer, _mitLuft; private readonly Gelaende _g; private readonly WeltAmBerg _welt; private readonly Wetterquelle _quelle; private readonly string _zone;
+    private readonly Vorausschau _v; private readonly IReadOnlyList<Mitglied> _wer, _mitLuft; private readonly Gelaende _g; private readonly WeltAmBerg _welt; private Wetterquelle _quelle; private readonly string _zone;
     private readonly Dictionary<(int, bool), Etappenblick> _heute = new(); private DateOnly _tag; private double[]? _auf;
     public Weg Hinauf { get; } public Weg Hinunter { get; }
     /// <summary>Je Lager die Nummer der Stelle, die dort beginnt. Vorne das Basislager mit 0, hinten der Gipfel.</summary>
@@ -23,6 +23,8 @@ public sealed class Expeditionskarte : IExpeditionsberg
     {
         _v = v; Hinauf = hinauf; Hinunter = hinauf.Zurueck(); _wer = wer; _mitLuft = mitLuft; _g = v.U.Rechnung.G; _welt = v.U.Welt; _zone = _welt.Zone; _quelle = quelle; Lager = Array.Empty<int>(); Setze(lager ?? Array.Empty<int>());
     }
+    /// <summary>Woher sie oben wissen, wie das Wetter wird. Das hängt an der Ausrüstung der Expedition.</summary>
+    public Wetterquelle Quelle { get => _quelle; set { _quelle = value; _heute.Clear(); _aussicht.Clear(); } }
     /// <summary>Welche Stellen Lager sind, vom untersten zum obersten.</summary>
     public void Setze(IReadOnlyList<int> lager) { Lager = lager.Prepend(0).Append(Hinauf.Stellen.Count).ToArray(); _heute.Clear(); }
     public void OhneLager(int lager) => Setze(Lager[1..^1].Where((_, i) => i != lager - 1).ToArray());
@@ -50,6 +52,18 @@ public sealed class Expeditionskarte : IExpeditionsberg
     private int _seileBis = int.MaxValue;
     private bool _seileOben; public void SeileZumGipfel(bool liegen) { if (_seileOben != liegen) { _seileOben = liegen; _heute.Clear(); } }
     public void SeileNurBis(int lager) { if (_seileBis != lager) { _seileBis = lager; _heute.Clear(); } }
+    /// <summary>Die Bahn, in der etwas herunterkam oder sich auftat: die Stelle in der Etappe, an der diese Gefahr liegt, und alle Stellen davor und danach, an denen sie auch liegt (EICHEN-L). Leer, wenn die Ursache nicht am Ort liegt.</summary>
+    public IReadOnlyList<int> Bahn(int von, DateOnly tag, Unfallursache art, double wurf)
+    {
+        if (art is not (Unfallursache.Steinschlag or Unfallursache.Eisschlag or Unfallursache.Lawine or Unfallursache.Spalte)) return Array.Empty<int>();
+        von = Math.Clamp(von, 0, Lager.Length - 2); var wann = tag.ToDateTime(new TimeOnly(9, 0)); var da = new Dictionary<int, double>();
+        double Liegt(int i) { if (da.TryGetValue(i, out double v)) return v; Zeit(_wer, Hinauf.Stellen[i], wann, false, true, out var d); return da[i] = d is not { } b ? 0 : art switch { Unfallursache.Steinschlag => b.Stein, Unfallursache.Eisschlag => b.Serac, Unfallursache.Lawine => b.Lawine, _ => b.Spalte }; }
+        double summe = 0; for (int i = Lager[von]; i < Lager[von + 1]; i++) summe += Liegt(i); if (summe <= 0) return Array.Empty<int>();
+        int hier = Lager[von]; double x = wurf * summe; while (hier < Lager[von + 1] - 1 && (x -= Liegt(hier)) >= 0) hier++;
+        // ANNAHME: Zur selben Bahn zählt, was mindestens ein Viertel so sehr davon bedroht ist wie die Stelle des Unglücks
+        double ab = Liegt(hier) * .25; int a = hier, e = hier; while (a > 0 && Liegt(a - 1) > ab) a--; while (e < Hinauf.Stellen.Count - 1 && Liegt(e + 1) > ab) e++;
+        return Enumerable.Range(a, e - a + 1).ToArray();
+    }
     public Etappenblick Etappe(int von, DateOnly tag, bool flasche)
     {
         if (tag != _tag) { _heute.Clear(); _tag = tag; } von = Math.Min(von, Lager.Length - 2); if (_heute.TryGetValue((von, flasche), out var b)) return b; bool gipfel = von == Lager.Length - 2, frei = gipfel ? !_seileOben : von >= _seileBis;
@@ -74,7 +88,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
         // Angeschlagene Stücke auf dem Weg: Reißt eines, gilt die Regel wie am Berg (P99), meist fängt der nächste Anker. ANNAHME: Ganz kaputte merkt man beim ersten Zug und ersetzt sie
         double riss = 0, rissTot = 0;
         if (!frei) for (int i = Lager[von]; i < Lager[von + 1]; i++) if (Hinauf.Stellen[i] is { Klettern: true } st && _v.U.Fixseile.Liegt(st)) foreach (var g in st.Glieder) foreach (var q in _v.U.Fixseile.An(st, tag).Where(q => q.Feld == g.Feld && q.Zustand == Geraetezustand.Angeschlagen)) { var aus = _v.U.Fixseile.Riss(wer[0].Geher, g.Feld, _v.U.Sicherung, _v.U.Rechnung, tag, 9); riss += q.Reisst(_v.U.Rechnung.R.Fixseil) * aus.Schlimm; rissTot += q.Reisst(_v.U.Rechnung.R.Fixseil) * aus.TotGesamt; }
-        return _heute[(von, flasche)] = new(Math.Max(.1, auf), Math.Max(.05, ab), 1 - heil, summe <= 0 ? .5 : Math.Clamp(tot / summe, 0, 1), wert, _g.Fels[f] == 0, (Unfallursache)u, auf <= 0 ? 0 : steil / auf, gefroren, ursache) { Hin = hinauf, Her = hinab, Klettert = auf <= 0 ? 0 : klettert / auf, KlettertAb = ab <= 0 ? 0 : klettertAb / ab, Seile = !frei, Haken = haken, Pendel = pendel, Riss = riss, RissTot = riss <= 0 ? 0 : rissTot / riss };
+        return _heute[(von, flasche)] = new(Math.Max(.1, auf), Math.Max(.05, ab), 1 - heil, summe <= 0 ? .5 : Math.Clamp(tot / summe, 0, 1), wert, _g.Fels[f] == 0, (Unfallursache)u, auf <= 0 ? 0 : steil / auf, gefroren, ursache) { Hin = hinauf, Her = hinab, Klettert = auf <= 0 ? 0 : klettert / auf, KlettertAb = ab <= 0 ? 0 : klettertAb / ab, Seile = !frei, AbStelle = Lager[von], BisStelle = Lager[von + 1], Haken = haken, Pendel = pendel, Riss = riss, RissTot = riss <= 0 ? 0 : rissTot / riss };
     }
     /// <summary>Nur zum Messen (EICHEN-J Punkt 9): je Stelle Feld, Richtung und was dort droht. Ändert nichts.</summary>
     public Action<int, bool, double[]>? Sammle { get; set; }

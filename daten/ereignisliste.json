@@ -9078,6 +9078,54 @@
    "leute": [],
    "werte": [],
    "person": []
+  },
+  {
+   "nr": 464,
+   "regel": [
+    "P177"
+   ],
+   "wo": "Am Berg",
+   "wann": "Sie sind viel langsamer als geplant, der Vorrat reicht so nicht mehr (EICHEN-L)",
+   "auswahl": [
+    "umkehren",
+    "mitgehen"
+   ],
+   "beispiel": "Das geht nicht auf, sagt er",
+   "kennung": "berg.zu_langsam",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 465,
+   "regel": [
+    "P177"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Wetterbericht meldet schlechtes Wetter, bevor sie wieder unten wären (EICHEN-L)",
+   "auswahl": [
+    "umkehren",
+    "mitgehen"
+   ],
+   "beispiel": "Da kommt was, sagt er",
+   "kennung": "berg.wetter_angesagt",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
   }
  ]
 }

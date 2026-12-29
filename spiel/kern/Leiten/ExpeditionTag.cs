@@ -13,11 +13,21 @@ public sealed partial class Expedition
     private object Ort(int lager) => -1 - (lager <= Letztes ? Lager[lager].Feld : Lager[^1].Feld);
     private void Melde(string was, double uhr, int lager, int[]? wer = null, object[]? werte = null, int[]? dazu = null) => Ereignisse.Add(Bergereignis.Neu(was, Heute, uhr, lager <= Letztes ? Lager[lager].Feld : Lager[^1].Feld, wer, werte, dazu));
 
+    // ANNAHME: Wo einer von ihnen umgekommen ist, kommt ihnen die Stelle doppelt so gefährlich vor. Was wirklich droht, ändert das nicht (EICHEN-L)
+    private const double NachTodGefaehrlicher = 2;
+    private readonly HashSet<int> _bahnen = new();
+    private double Gemerkt(Etappenblick b) => _bahnen.Any(s => s >= b.AbStelle && s < b.BisStelle) ? NachTodGefaehrlicher : 1;
+    /// <summary>Lag die Ursache am Ort, merken sie sich die ganze Bahn. Höhenkrankheit, Kälte oder ein gerissenes Seil sagen über die Stelle nichts.</summary>
+    private void MerkeBahn(Expeditionsteilnehmer x)
+    {
+        Bewegung.Unfallursache? art = x.M.Koerper.Ursache switch { Todesursache.Steinschlag => Bewegung.Unfallursache.Steinschlag, Todesursache.Eisschlag => Bewegung.Unfallursache.Eisschlag, Todesursache.Lawine => Bewegung.Unfallursache.Lawine, Todesursache.Spalte => Bewegung.Unfallursache.Spalte, _ => null };
+        if (art is { } a && Berg is Expeditionskarte k) _bahnen.UnionWith(k.Bahn(x.Unfallort ?? x.Wo, Heute, a, _w.Random()));
+    }
     /// <summary>Wie eine Etappe heute einem vorkommt, der sie gehen soll.</summary>
     /// <param name="seile">Hängen dort schon Fixseile? Dann zählt nicht, ob er die Stelle selbst klettern könnte.</param>
     private Moeglichkeit Sicht(Etappenblick b, Person p, double energie, bool seile = false) => new(Was.Weiter)
     {
-        Stunden = b.Stunden + b.StundenHinunter, Chance = b.Chance * Berg.Sieht(p[Faehigkeit.Risiko]), Summe = b.Schwerste >= 3 && !seile ? p[b.Eis ? Faehigkeit.Eis : Faehigkeit.Fels] - b.Schwerste : null, Wetter = Berg.Wetter(Heute) switch { Phase.Gut => Bergwetter.Gut, Phase.Schlecht => Bergwetter.Schnee, _ => Bergwetter.Sturm }, Rueckweg = energie,
+        Stunden = b.Stunden + b.StundenHinunter, Chance = Math.Min(1, b.Chance * Berg.Sieht(p[Faehigkeit.Risiko]) * Gemerkt(b)), Summe = b.Schwerste >= 3 && !seile ? p[b.Eis ? Faehigkeit.Eis : Faehigkeit.Fels] - b.Schwerste : null, Wetter = Berg.Wetter(Heute) switch { Phase.Gut => Bergwetter.Gut, Phase.Schlecht => Bergwetter.Schnee, _ => Bergwetter.Sturm }, Rueckweg = energie,
     };
 
     /// <summary>Eine Gruppe tut, was heute dran ist.</summary>
@@ -188,7 +198,7 @@ public sealed partial class Expedition
     {
         // Unterwegs erfroren oder an einer Krankheit gestorben
         if (!x.M.Lebt) { Stirbt(x, Todesgrund.Krankheit, uhr, dabei); return true; }
-        if (Droht(x, b, uhr, mal, weg, Blick(dabei.Where(o => o.M.Lebt).Append(x)), traegt) is not { } gefahr || Erwischt(x.Nummer, gefahr.Chance, gefahr.Teile, etappe) is not { } woran) return false; bool tot = _w.Random() < gefahr.Tot; K.Verunglueckt(x.M.Koerper, new Unfall(woran, tot ? Unfallfolge.Tot : Unfallfolge.Schwer, woran == Unfallursache.Sturz ? 20 : 0, false), _w, Meldungen, true);
+        if (Droht(x, b, uhr, mal, weg, Blick(dabei.Where(o => o.M.Lebt).Append(x)), traegt) is not { } gefahr || Erwischt(x.Nummer, gefahr.Chance, gefahr.Teile, etappe) is not { } woran) return false; x.Unfallort = etappe; bool tot = _w.Random() < gefahr.Tot; K.Verunglueckt(x.M.Koerper, new Unfall(woran, tot ? Unfallfolge.Tot : Unfallfolge.Schwer, woran == Unfallursache.Sturz ? 20 : 0, false), _w, Meldungen, true);
         if (!x.M.Lebt) { Stirbt(x, woran == Unfallursache.Sturz ? Todesgrund.Fehler : Todesgrund.Route, uhr, dabei); return true; }
         var art = x.M.Koerper.Leiden.Where(l => Koerperregeln.IstVerletzung(l.Art)).MaxBy(l => l.Stufe); Melde("berg.verletzt_schwer", uhr, x.Wo, new[] { x.Nummer }, new object[] { Koerpertexte.Schluessel(art?.Art ?? Zustandsart.Prellung) });
         foreach (var o in dabei) if (o != x && o.M.Lebt) G.Erlebt(o.M.Koerper, o.M.Gemuet, o.M.Wesen, Erlebnis.AndererSchwerVerletzt, Uhr(uhr), _w, naehe: o.M.Naehe(x.Nummer), sicher: true); SchwererTag(Tourlage.VerletztOderTot, dabei);
@@ -204,12 +214,13 @@ public sealed partial class Expedition
     {
         foreach (var x in Leute.Where(x => mit.Contains(x.Nummer) && !x.M.Lebt && !x.TotBekannt && x.Vermisst is null).ToArray())
         {
-            x.TotBekannt = true; var u = x.M.Koerper.Ursache; _tote.Add((x.Nummer, u == Todesursache.Sturz ? Todesgrund.Fehler : u is Todesursache.Steinschlag or Todesursache.Eisschlag or Todesursache.Lawine ? Todesgrund.Route : Todesgrund.Krankheit));
+            x.TotBekannt = true; MerkeBahn(x); var u = x.M.Koerper.Ursache; _tote.Add((x.Nummer, u == Todesursache.Sturz ? Todesgrund.Fehler : u is Todesursache.Steinschlag or Todesursache.Eisschlag or Todesursache.Lawine ? Todesgrund.Route : Todesgrund.Krankheit));
             foreach (var o in Da) if (!mit.Contains(o.Nummer)) G.Erlebt(o.M.Koerper, o.M.Gemuet, o.M.Wesen, Erlebnis.TodGehoert, Uhr(20), _w, naehe: o.M.Naehe(x.Nummer), sicher: true);
         }
     }
     private void Tot(Expeditionsteilnehmer x, Todesgrund grund, double uhr, IReadOnlyList<Expeditionsteilnehmer> dabei)
     {
+        MerkeBahn(x);
         x.TotBekannt = true;
         Melde("berg.tot", uhr, x.Wo, new[] { x.Nummer }, new object[] { Koerpertexte.Schluessel(x.M.Koerper.Ursache) }); _tote.Add((x.Nummer, grund)); if (grund == Todesgrund.Krankheit) RatWarRichtig(x);
         foreach (var o in Da) if (o != x) G.Erlebt(o.M.Koerper, o.M.Gemuet, o.M.Wesen, dabei.Contains(o) ? Erlebnis.TodDaneben : Erlebnis.TodGehoert, Uhr(uhr), _w, naehe: o.M.Naehe(x.Nummer), sicher: true); SchwererTag(Tourlage.VerletztOderTot, Da);

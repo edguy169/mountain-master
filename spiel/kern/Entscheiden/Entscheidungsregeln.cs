@@ -36,6 +36,8 @@ public sealed class Lastregeln
     public Lastregeln(JsonElement d) { ErschoepftUnter = d.GetProperty("erschoepft_unter").GetDouble(); Teil = d.GetProperty("teil").GetDouble(); MagUeber = d.GetProperty("mag_ueber").GetDouble(); ZurueckAb = d.GetProperty("zurueck_ab").GetDouble(); }
 }
 
+public sealed record Tempowerte(double Punkte, double SpielTagestour, double SpielLang, double Hoechstens, double GueteGrund, double GueteJePunkt, double AbMal, double DuldungWaghalsigStur, double DuldungEhrgeizig, double KrankMal, double MuedeAb, double BergtagStunden);
+
 /// <summary>Alle Zahlen zum Entscheiden am Berg aus daten/entscheiden_am_berg.json, einmal gelesen (P170).</summary>
 public sealed class Entscheidungsregeln
 {
@@ -66,6 +68,9 @@ public sealed class Entscheidungsregeln
     /// <summary>Ist alles, was sie noch tun können, so gefährlich, bleiben sie sitzen und rufen Hilfe.</summary>
     public double SitztFestAb { get; }
     public double KeineRettung { get; }
+    /// <summary>Die laufende Bewertung am Berg: eigenes Tempo gegen Plan, Vorrat und Zustand (EICHEN-L). Alle Werte sind Annahmen.</summary>
+    public Tempowerte Tempo { get; }
+    public double ReichtNicht => Tempo.Punkte;
     /// <summary>Darunter reicht es für den Rückweg sicher nicht.</summary>
     public double RueckwegSicherNicht { get; }
     /// <summary>Ab dieser Chance ist ein Risiko überhaupt zu spüren.</summary>
@@ -124,6 +129,7 @@ public sealed class Entscheidungsregeln
         var s = d.GetProperty("stimme"); StimmeKoennen = Z(s, "koennen"); StimmeFuehrung = Z(s, "fuehrung"); StimmeWissen = Z(s, "wissen"); StimmeVertrauen = Z(s, "vertrauen"); StimmeFuehrerExpedition = Z(s, "fuehrer_expedition"); StimmeFuehrerFreunde = Z(s, "fuehrer_freunde"); StimmeRolle = Z(s, "rolle");
         var m = d.GetProperty("mitgehen"); VertrauenJe = Z(m, "vertrauen_je"); FuehrungJe = Z(m, "fuehrung_je"); Auftrag = Z(m, "auftrag"); Murrt = Z(m, "murrt"); Widerspricht = Z(m, "widerspricht"); Weigert = Z(m, "weigert"); _mitgehen = Zuege(m);
         VerfassungNurRunter = Z(d, "verfassung_unter_geht_nicht_weiter_hoch"); DableibenAnteil = Z(d, "dableiben_anteil_der_grenze"); UmwegHoechstensMal = Z(d, "umweg_hoechstens_mal"); SitztFestAb = Z(d, "sitzt_fest_ab"); RueckwegUnbekanntMal = Z(d, "rueckweg_unbekannt_mal"); KeineRettung = Z(d.GetProperty("keine_rettung_zuschlag"), "punkte"); VermisstNachStunden = Z(d, "vermisst_nach_stunden");
+        var tp = d.GetProperty("tempo"); Tempo = new(Z(tp, "punkte"), Z(tp, "spiel_tagestour"), Z(tp, "spiel_lang"), Z(tp, "hoechstens"), Z(tp, "guete_grund"), Z(tp, "guete_je_punkt"), Z(tp, "ab_mal"), Z(tp, "duldung_waghalsig_stur"), Z(tp, "duldung_ehrgeizig"), Z(tp, "krank_mal"), Z(tp, "muede_ab"), Z(tp, "bergtag_stunden"));
         var g = d.GetProperty("grenze_dazu"); _bescheidenVorAnderen = Z(g, "bescheiden vor anderen (P297)"); _unsicherGescheitert = Z(g, "unsicher nach einer gescheiterten Tour (P297)");
         var k = d.GetProperty("koennen_je_lage"); string[] lagen = { "stelle", "stelle", "gefahr", "wetter", "koerper", "ausruestung", "verirrt", "not", "planen", "rueckzug", "rueckzug", "rueckzug" };
         _koennen = lagen.Select(n =>

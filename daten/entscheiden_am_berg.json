@@ -277,6 +277,7 @@
  "keine_rettung_zuschlag": {"punkte": 10, "nur": ["vorsichtig", "ängstlich", "verantwortungsbewusst"], "quelle": "P151, P170"},
  "gefahr_auf_dem_stueck": ["Sturz", "Stein", "Lawine", "Serac", "Spalte", "Wechte", "altes Fixseil"],
  "rueckweg_unbekannt_mal": 1.6,
+ "tempo": {"punkte": 30, "spiel_tagestour": 1.5, "spiel_lang": 12, "hoechstens": 3, "guete_grund": 0.2, "guete_je_punkt": 0.08, "ab_mal": 1.15, "duldung_waghalsig_stur": 1.5, "duldung_ehrgeizig": 1.25, "krank_mal": 0.15, "muede_ab": 45, "bergtag_stunden": 10, "quelle": "EICHEN-L, ANNAHME: alle Werte geschätzt"},
  "umweg_hoechstens_mal": 3,
  "_sitzt_fest_ab": "ANNAHME (EICHEN-B): Trifft es bei allem, was sie noch tun können, jemanden mit dieser Chance, bleiben sie sitzen und rufen Hilfe",
  "sitzt_fest_ab": 0.25

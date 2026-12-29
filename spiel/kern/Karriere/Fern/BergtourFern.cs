@@ -22,7 +22,7 @@ public sealed partial class Bergtour
     /// </summary>
     private bool IstKlar(Lagebild b, double[] energie, bool schlecht, bool bleiben)
     {
-        if (Fern is null || schlecht || b.Wahlen.Count == 0 || b.Lage == Lagenart.Umkehrzeit || b.Wahlen[0].Was is not (Was.Weiter or Was.Abstieg or Was.Suchen)) return false; int n = b.Leute.Count, wahl = -1;
+        if (Fern is null || schlecht || b.Wahlen.Count == 0 || b.Je.Any(x => x.Any(m => m.ReichtNicht)) || b.Lage == Lagenart.Umkehrzeit || b.Wahlen[0].Was is not (Was.Weiter or Was.Abstieg or Was.Suchen)) return false; int n = b.Leute.Count, wahl = -1;
         foreach (var l in b.Leute) if (l.Spieler || !l.Koerper.EntscheidetMit || l.HatLuft && !l.Koerper.Flasche) return false;
         for (int i = 0; i < n; i++)
         {
@@ -41,7 +41,7 @@ public sealed partial class Bergtour
     /// <summary>Wollen alle dasselbe und nicht nur als Notlösung, ändert auch die Möglichkeit umzukehren daran nichts mehr.</summary>
     private bool SindEinig(Lagebild b)
     {
-        if (Fern is null || b.Wahlen.Count == 0 || b.G.Abwaerts || b.Lage == Lagenart.Umkehrzeit) return false; int wahl = -1;
+        if (Fern is null || b.Wahlen.Count == 0 || b.G.Abwaerts || b.Je.Any(x => x.Any(m => m.ReichtNicht)) || b.Lage == Lagenart.Umkehrzeit) return false; int wahl = -1;
         foreach (var l in b.Leute) if (l.Spieler || !l.Koerper.EntscheidetMit) return false;
         for (int i = 0; i < b.Leute.Count; i++)
         {

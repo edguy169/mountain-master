@@ -25,6 +25,9 @@
    [0.41, 0.43, 0.47, 0.49, 0.51, 0.53, 0.54]
   ],
   "eigener_dienst_besser": [0.08, 0.07, 0.06, 0.05],
+  "_radio": "EICHEN-L, ANNAHME: Ein Radio nehmen alle außer leichten Zweierteams ohne Vorsichtige, auf einer Tour erst, wenn sie länger als radio_ab_stunden dauert (Konzept P176). Ein Bericht zählt so weit voraus, wie er mindestens mit ab_trefferchance stimmt",
+  "radio_ab_stunden": 24,
+  "ab_trefferchance": 0.45,
   "nur_himmel": [0.55, 0.40, 0.32, 0.28],
   "je_punkt_risikoeinschaetzung": [0.02, 0.01, 0.01, 0.01],
   "abgelegen_weniger": 0.06,

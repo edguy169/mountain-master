@@ -12,8 +12,8 @@
   "annahme": "Orientierung zählt für die Stunden zu Fuß auf Wegen, die er nicht kennt, Risikoeinschätzung für alle Stunden auf Stücken ab Wert 3, Nerven für alle Stunden am Seil und ab Wert 4. Eine Expedition gilt ab acht Leuten als groß"
  },
  "warten": {
-  "tage_voraus": 3, "versuche": 3, "ruhetage": 2, "stunden_je_tag": 9,
-  "annahme": "Ein Team geht los, wenn für die Tage seiner Tour, höchstens drei, kein schlechtes Wetter angesagt ist. Am letzten Tag, an dem es sich ausgeht, reicht ein Tag ohne schlechtes Wetter. Kommen alle heil und ohne Gipfel zurück, ruhen sie zwei Tage und versuchen es noch einmal, höchstens dreimal, solange Tage übrig sind"
+  "versuche": 3, "ruhetage": 2, "stunden_je_tag": 9,
+  "annahme": "Ein Team geht los, wenn für die Tage seiner Tour kein schlechtes Wetter angesagt ist, so weit sein Wetterbericht reicht (EICHEN-L, Werte in werte_nach_jahr.json, vorher höchstens drei Tage). Am letzten Tag, an dem es sich ausgeht, reicht ein Tag ohne schlechtes Wetter. Kommen alle heil und ohne Gipfel zurück, ruhen sie zwei Tage und versuchen es noch einmal, höchstens dreimal, solange Tage übrig sind"
  },
  "rueckmarsch_mal": 0.8,
  "expedition": {

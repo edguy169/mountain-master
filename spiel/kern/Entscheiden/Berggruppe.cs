@@ -105,6 +105,8 @@ public sealed class Berggruppe
     internal DateOnly TagFertig;                 // dieser Tag ist abgerechnet
     internal int Warten;                         // so oft hintereinander gewartet
     internal bool UmkehrGefragt;
+    /// <summary>Wievielmal so lang wie das reine Klettern sie beim Losgehen bis oben gerechnet haben, mit Rasten und Nächten. 0 heißt, es gibt keinen Plan.</summary>
+    internal double PlanMal; internal bool ZuLangsam, WetterGewarnt;
     internal int Zusammengebrochen;              // so oft hintereinander ging gar nichts mehr
     internal int OhneFortschritt;                // Entscheidungen, seit es das letzte Mal weiterging
     /// <summary>Wer Hilfe braucht, wenn die Gruppe nicht mehr weiterkommt.</summary>

@@ -78,6 +78,8 @@ public sealed record Moeglichkeit(Was Art)
     public double Rueckweg { get; init; } = 9;
     public bool Nacht { get; init; }
     public bool VorratKnapp { get; init; }
+    /// <summary>So langsam, wie sie wirklich sind, reicht der Vorrat nach seiner Schätzung nicht mehr, um weiter hinauf zu gehen (EICHEN-L).</summary>
+    public bool ReichtNicht { get; init; }
     public bool WegWeit { get; init; }
     public bool ZumZiel { get; init; } = true;
     public bool Allein { get; init; }

@@ -2924,7 +2924,17 @@
   "3": "You fix the hour for turning back. {uhr}. It is a promise you are making to somebody who will be very tired.",
   "4": "{uhr} is the latest. You write it on the back of your hand, in case you should want to forget it."
  },
- "berg.winterraum": {
+ "berg.zu_langsam": {
+  "1": "You are much slower than you thought. The food you have will not take you up and back.",
+  "2": "Down below the plan looked fine. By now it has little to do with what you can really manage.",
+  "3": "You count the food, then the hours still to go. It does not add up."
+ },
+ "berg.wetter_angesagt": {
+  "1": "The report has bad weather coming before you could be down again.",
+  "2": "The voice on the radio promises nothing good for the next days, and you still have a long way to go.",
+  "3": "Bad weather is on the way. It will get here before you are done."
+ },
+"berg.winterraum": {
   "1": "The hut is shut for the winter. One small room is open, and it is colder in there than outside.",
   "2": "The winter room. A stove, some blankets as stiff as boards, and a mouse, to judge by the signs.",
   "3": "Everything is boarded up, all but one door. Behind it there are a few bunks and a lot of dark."

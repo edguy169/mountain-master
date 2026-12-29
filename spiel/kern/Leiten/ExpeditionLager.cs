@@ -232,6 +232,16 @@ public sealed partial class Expedition
 
     /// <summary>Haben sie Funk? Ohne weiß man unten nur, was einer erzählt, der herunterkommt.</summary>
     public bool Funk { get; set; }
+    /// <summary>Haben sie den Wetterbericht im Radio? Sonst sehen sie nur den Himmel.</summary>
+    public bool Wetterbericht { get => _bericht; set { _bericht = value; if (Berg is Expeditionskarte k) k.Quelle = value ? Welt.Wetterquelle.Radio : Welt.Wetterquelle.NurHimmel; } }
+    private bool _bericht;
+    /// <summary>
+    /// Womit sie losziehen (P176, EICHEN-L), solange niemand etwas anderes gewählt hat. ANNAHME: Funk nehmen Expeditionen ab der Zahl in expedition.json oder mit einem vorsichtigen Leiter, den Wetterbericht alle außer leichten Zweierteams ohne Vorsicht.
+    /// </summary>
+    internal Expedition Geruestet()
+    {
+        bool vorsichtig = Chef.M.Wesen.Hat(Wesen.Vorsichtig); int n = Leute.Count(x => !x.Hochtraeger); Funk = n >= Basislager.FunkAbLeuten || vorsichtig; Wetterbericht = Welt.Vorhersage.Ausruestung(n, vorsichtig) == Welt.Wetterquelle.Radio; return this;
+    }
     /// <summary>So oft kommt ein Funkspruch durch, je nach Jahr.</summary>
     public double FunkKommtDurch { get; init; } = .62;
 

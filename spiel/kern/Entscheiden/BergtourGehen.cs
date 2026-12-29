@@ -214,7 +214,7 @@ public sealed partial class Bergtour
     /// <summary>Sie bleiben, wo sie sind. In der Nacht wird geschlafen, höchstens acht Stunden, davor und am Tag gerastet.</summary>
     private void Ruhe(Berggruppe g, double stunden, bool lager, bool basis = false)
     {
-        _amAusgangspunkt = basis; bool imWinter = false; var gewaermt = new HashSet<int>(); if (lager && g.Medizin > 0) Hoehenmedizin(g); bool krank = g.Lebende.Any(l => l.Koerper.Hoehenkrankheit >= _k.KopfwehAb);
+        _amAusgangspunkt = basis; bool imWinter = false; int kalt = Auskuehlung(g); var gewaermt = new HashSet<int>(); if (lager && g.Medizin > 0) Hoehenmedizin(g); bool krank = g.Lebende.Any(l => l.Koerper.Hoehenkrankheit >= _k.KopfwehAb);
         while (stunden > .01)
         {
             var leute = g.Lebende.ToList(); if (leute.Count == 0) return; int feld = g.Feld;
@@ -240,10 +240,13 @@ public sealed partial class Bergtour
             Vor(g, h); foreach (var d in danach) d(); stunden -= h;
             // Wer beim Warten Kopfweh bekommt, sagt es am Morgen, dann reden sie neu (EICHEN-C)
             if (lager && !basis && stunden > 6 && !krank && !g.Nachtplan.ContainsKey(g.Stelle) && g.Lebende.Any(l => l.Koerper.Hoehenkrankheit >= _k.KopfwehAb)) { g.NeuEntscheiden = true; g.Anlass = Lagenart.Koerper; break; }
+            // Ebenso, wer beim Warten auskühlt (EICHEN-L)
+            if (lager && !basis && stunden > 6 && Auskuehlung(g) > kalt) { g.NeuEntscheiden = true; g.Anlass = Lagenart.Koerper; break; }
             if (danach.Count > 0 && g.NeuEntscheiden) break;                      // es ist etwas passiert, sie reden neu
         }
         g.Gebaut = false; g.NachtFuer = -1;
     }
+    private static int Auskuehlung(Berggruppe g) => g.Lebende.Sum(l => (int)l.Koerper.Wie(Zustandsart.Unterkuehlung));
     private Umgebung Um(int feld, DateTime wann, bool nass = false) { var (d, h) = Vorausschau.Zeit(wann); return _welt.Luft(feld, d, h, nass: nass); }
 
     /// <summary>Die Uhr geht weiter. Um sechs Uhr früh ist der Tag davor zu Ende: Hunger, Heilung, Anpassung, Verfassung.</summary>

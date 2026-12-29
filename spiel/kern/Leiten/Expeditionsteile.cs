@@ -45,6 +45,8 @@ public sealed class Expeditionsteilnehmer
     public Mitglied M { get; }
     public bool Hochtraeger { get; init; }
     public bool Versprochen { get; init; }
+    /// <summary>Auf welcher Etappe es ihn zuletzt erwischt hat.</summary>
+    public int? Unfallort { get; set; }
     public Bergaufgabe Rolle { get; internal set; }
     public int Trupp { get; internal set; }
     /// <summary>0 ist das Basislager, danach die Lager von unten nach oben.</summary>
@@ -154,6 +156,8 @@ public readonly record struct Etappenblick(double Stunden, double StundenHinunte
     public double Ab(double tempo) => Schnell ? StundenHinunter : StundenHinunter * Dehnt(tempo, KlettertAb);
     /// <summary>Ein langer Zug mit leichtem Gepäck in schneller Gangart (Punkt 21). Die Zeiten gelten schon für genau diese Leute.</summary>
     public bool Schnell { get; init; }
+    /// <summary>Welche Stellen des Wegs die Etappe abdeckt, die erste und die hinter der letzten.</summary>
+    public int AbStelle { get; init; } public int BisStelle { get; init; }
     /// <summary>Wie oft auf dieser Etappe ein angeschlagenes Fixseil unter einem reißt und das schwer ausgeht, je Durchgang, und wie viele davon sterben (P99, EICHEN-F).</summary>
     public double Riss { get; init; } public double RissTot { get; init; }
     private static double Dehnt(double tempo, double klettert) => tempo * (1 - Math.Clamp(klettert, 0, 1)) + Math.Max(1, tempo) * Math.Clamp(klettert, 0, 1);

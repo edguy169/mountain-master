@@ -246,6 +246,8 @@ public static class Bergereignisse
         new("berg.umkehr", Ereignisgruppe.Entscheidung, true, Keine, new[] { "ort" }, "Die Gruppe kehrt um"),
         new("berg.umkehrzeit", Ereignisgruppe.Entscheidung, false, new[] { "wer" }, new[] { "uhr" }, "Die ausgemachte Uhrzeit ist erreicht (P177)"),
         new("berg.umkehrzeit_gebrochen", Ereignisgruppe.Entscheidung, false, new[] { "wer" }, new[] { "uhr" }, "Er geht trotzdem weiter"),
+        new("berg.zu_langsam", Ereignisgruppe.Entscheidung, false, new[] { "wer" }, Keine, "Sie sind viel langsamer als geplant, der Vorrat reicht so nicht mehr (EICHEN-L)"),
+        new("berg.wetter_angesagt", Ereignisgruppe.Entscheidung, false, new[] { "wer" }, Keine, "Der Wetterbericht meldet schlechtes Wetter, bevor sie wieder unten wären (EICHEN-L)"),
         new("berg.umgestellt_auf_haken", Ereignisgruppe.Entscheidung, false, new[] { "wer" }, Keine, "Es geht nicht mehr frei, er zieht sich hoch (P126)"),
         new("berg.teilt_sich", Ereignisgruppe.Entscheidung, false, new[] { "wer", "wen" }, Keine, "Die Gruppe teilt sich, wer geht hinauf, wen geht hinunter"),
         new("berg.allein_weiter", Ereignisgruppe.Entscheidung, false, new[] { "wer" }, Keine, "Er geht allein weiter"),

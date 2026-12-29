@@ -17,7 +17,7 @@ public sealed class Vorhersage
     private readonly int[] _jahre, _bisTag;
     private readonly double[][] _radio;
     private readonly double[] _dienst, _himmel, _jePunkt, _merktBei, _merktStunden, _kostenRadio, _kostenDienst;
-    private readonly double _abgelegen, _antarktis, _hoechstens;
+    private readonly double _abgelegen, _antarktis, _hoechstens, _radioAb, _abTreffer;
     private readonly HashSet<string> _abgelegeneLagen, _antarktischeLagen;
 
     public Vorhersage(Wetter wetter, JsonElement werteNachJahr)
@@ -30,6 +30,7 @@ public sealed class Vorhersage
         _dienst = Jahreswerte.Zahlen(v.GetProperty("eigener_dienst_besser"));
         _himmel = Jahreswerte.Zahlen(v.GetProperty("nur_himmel"));
         _jePunkt = Jahreswerte.Zahlen(v.GetProperty("je_punkt_risikoeinschaetzung"));
+        _radioAb = v.GetProperty("radio_ab_stunden").GetDouble(); _abTreffer = v.GetProperty("ab_trefferchance").GetDouble();
         _abgelegen = v.GetProperty("abgelegen_weniger").GetDouble();
         _antarktis = v.GetProperty("antarktis_weniger").GetDouble();
         _hoechstens = v.GetProperty("hoechstens").GetDouble();
@@ -54,6 +55,21 @@ public sealed class Vorhersage
         else if (_antarktischeLagen.Contains(lage)) c -= _antarktis;
         return Math.Min(_hoechstens, c);
     }
+
+    /// <summary>So viele Tage voraus taugt der Bericht noch etwas: bis dahin stimmt er mindestens so oft (EICHEN-L).</summary>
+    public int Reichweite(string zone, int jahr, Wetterquelle quelle, double risikoeinschaetzung)
+    {
+        int d = 0; while (d < Tage && Trefferchance(zone, jahr, d + 1, quelle, risikoeinschaetzung) >= _abTreffer) d++; return d;
+    }
+
+    /// <summary>Wer den Wetterbericht mitnimmt: alle außer leichten Zweierteams ohne Vorsichtige (Konzept P176, EICHEN-L, ANNAHME).</summary>
+    public static Wetterquelle Ausruestung(int leute, bool vorsichtig) => leute > 2 || vorsichtig ? Wetterquelle.Radio : Wetterquelle.NurHimmel;
+
+    /// <summary>Auf einer Tour lohnt das Radio erst, wenn sie länger als einen Tag dauert.</summary>
+    public Wetterquelle Ausruestung(int leute, bool vorsichtig, double stundenUnterwegs) => stundenUnterwegs > _radioAb ? Ausruestung(leute, vorsichtig) : Wetterquelle.NurHimmel;
+
+    /// <summary>So viele Stunden muss eine Tour noch dauern, damit sich die Frage nach den nächsten Tagen stellt.</summary>
+    public double LangeTour => _radioAb;
 
     /// <summary>Die Phase eines Tages ist die, die um 8 Uhr morgens läuft (Annahme, ein Tag kann mehrere Phasen haben).</summary>
     public Phase Tagesphase(string zone, DateOnly tag) => _wetter.PhaseAn(zone, tag, 1).Art;
