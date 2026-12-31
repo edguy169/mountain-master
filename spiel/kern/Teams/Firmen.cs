@@ -32,6 +32,11 @@ public sealed class Firmenregeln
         foreach (var w in Wege) if (w.Route == route && tag.Year >= w.Jahr && (sueden ? _sueden : _norden).GetValueOrDefault(w.Saison.Replace("ü", "ue").ToLowerInvariant())?.Contains(tag.Month) == true) return w;
         return null;
     }
+    /// <summary>Der letzte Tag der Saison, in der man gerade ist. Dann ziehen die Firmen ab.</summary>
+    public DateOnly Saisonende(Normalweg w, DateOnly tag, bool sueden = false)
+    {
+        var monate = (sueden ? _sueden : _norden).GetValueOrDefault(w.Saison.Replace("ü", "ue").ToLowerInvariant()) ?? Array.Empty<int>(); var m = new DateOnly(tag.Year, tag.Month, 1); while (monate.Contains(m.AddMonths(1).Month) && m.AddMonths(1) < new DateOnly(tag.Year, tag.Month, 1).AddMonths(12)) m = m.AddMonths(1); return m.AddMonths(1).AddDays(-1);
+    }
     /// <summary>ANNAHME: Zwischen den Jahren der Tabelle wird gerundet, was dazwischenliegt.</summary>
     public Groesse Everest(int jahr, string seite)
     {

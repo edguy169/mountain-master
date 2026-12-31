@@ -129,10 +129,10 @@ public sealed partial class Spielwerte : ISeitenwerte
         if (danach && bleiben.Contains(ich))
         {
             foreach (var k in _kern.Kartei.Alle.Where(k => !bleiben.Contains(k.Nummer)).ToArray()) _kern.Kartei.Entferne(k);
-            bleiben.Remove(ich); bleiben.Insert(0, ich); _z = new Zustand { Bewaehrt = true, Art = alt.Art, Abenteuer = alt.Abenteuer, Gebiet = alt.Gebiet, Berg = alt.Berg, Route = alt.Route, Jahr = alt.Jahr, Monat = alt.Monat, Stil = alt.Stil, Frei = alt.Frei, Hochtraeger = alt.Hochtraeger, Flaschen = alt.Flaschen, EndgueltigerTod = alt.EndgueltigerTod, Weltsaat = Saat(), Linien = new Linienvorrat { Gemerkt = alt.Linien.Gemerkt }, Teams = { new TeamStand { Leute = bleiben } }, Woher = alt.Woher.Where(x => bleiben.Contains(x.Key)).ToDictionary(x => x.Key, x => x.Value) };
+            bleiben.Remove(ich); bleiben.Insert(0, ich); _z = new Zustand { Bewaehrt = true, Art = alt.Art, Abenteuer = alt.Abenteuer, Gebiet = alt.Gebiet, Berg = alt.Berg, Route = alt.Route, Jahr = alt.Jahr, Monat = alt.Monat, Stil = alt.Stil, Frei = alt.Frei, AufZeit = alt.AufZeit, Hochtraeger = alt.Hochtraeger, Flaschen = alt.Flaschen, EndgueltigerTod = alt.EndgueltigerTod, Weltsaat = Saat(), Bestzeiten = alt.Bestzeiten, Linien = new Linienvorrat { Gemerkt = alt.Linien.Gemerkt }, Teams = { new TeamStand { Leute = bleiben } }, Woher = alt.Woher.Where(x => bleiben.Contains(x.Key)).ToDictionary(x => x.Key, x => x.Value) };
             return;
         }
-        _kern.Kartei.Leeren(); _z = new Zustand { Weltsaat = Saat(), Jahr = 1975, Monat = 6, EndgueltigerTod = danach ? alt.EndgueltigerTod : true, Linien = new Linienvorrat { Gemerkt = alt.Linien.Gemerkt }, Teams = { new TeamStand() } };
+        _kern.Kartei.Leeren(); _z = new Zustand { Weltsaat = Saat(), Jahr = 1975, Monat = 6, EndgueltigerTod = danach ? alt.EndgueltigerTod : true, Bestzeiten = alt.Bestzeiten, Linien = new Linienvorrat { Gemerkt = alt.Linien.Gemerkt }, Teams = { new TeamStand() } };
         var g = _ziele!.Gebiete[0]; _z.Gebiet = g.Karte; NimmBerg(g.Berge[0]);
         for (int i = 0; i < 2; i++) Dazu(_z.Teams[0], gewuerfelt: true);
     }

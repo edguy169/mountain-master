@@ -215,7 +215,7 @@ public sealed partial class Spielkern
         foreach (var w in Teamregeln.Firmen.Wege)
         {
             if (w.Route is null || w.Seite is null || Teamregeln.Firmen.Hergerichtet(w.Route, tag) is null || x.Firmen.Any(f => f.Route == w.Route && f.Beginn.Year == tag.Year) || Firmenkarte(w.Route) is not { } k) continue;
-            var g = Teamregeln.Firmen.Everest(tag.Year, w.Seite); x.KommenFirmen(w.Route, g, k, k.Lager[..^1].Select((_, i) => (double)Gelaende!.Z[k.Feld(i)]).ToArray(), tag, new DateOnly(tag.Year, 5, 31));
+            var g = Teamregeln.Firmen.Everest(tag.Year, w.Seite); x.KommenFirmen(w.Route, g, k, k.Lager[..^1].Select((_, i) => (double)Gelaende!.Z[k.Feld(i)]).ToArray(), tag, Teamregeln.Firmen.Saisonende(w, tag));
         }
     }
 

@@ -11,7 +11,7 @@ namespace MountainMaster.Kern.Seiten.Spiel;
 public sealed partial class Spielwerte
 {
     private const string Essen = "essen";
-    private string Packschluessel => string.Join('|', _z.Gebiet, _z.Berg, Gewaehlte is { Eigene: true } l ? string.Join(',', l.Felder) : Gewaehlte.Route, _z.Jahr, _z.Monat, _z.Stil, _z.Frei, _z.Hochtraeger, string.Join(',', _z.Teams[0].Leute));
+    private string Packschluessel => string.Join('|', _z.Gebiet, _z.Berg, Gewaehlte is { Eigene: true } l ? string.Join(',', l.Felder) : Gewaehlte.Route, _z.Jahr, _z.Monat, _z.Stil, _z.Frei, _z.Hochtraeger, string.Join(',', _z.Teams[0].Leute)) + (AufZeit ? "|zeit" : "");
     /// <summary>Die Linie, die man vorhat.</summary>
     private Planlinie Gewaehlte => _t.Packt && _t.NeueLinie is { } neu ? neu : _z.Linien.Gewaehlt ?? new Planlinie { Route = _z.Route, Gegend = _z.Gebiet, Ziel = _z.Berg };
     /// <summary>Die Linie, die man vorhat. Wer frei klettern will, geht an Pendeln außen herum, wenn es geht.</summary>
@@ -40,7 +40,7 @@ public sealed partial class Spielwerte
     {
         if (_bedarfFuer == Packschluessel && _bedarf is { } da) return da; var leute = _z.Teams[0].Leute.Select(K).ToArray(); var (auf, ab) = _kern.Wege(_kern.Ansicht.LinieAus(Planlinie), _z.Berg, leute[0].Nummer); var rechnung = _kern.Unterwegs.Rechnung; double hoch = auf.Stellen.Max(s => (double)_kern.Gelaende!.Z[s.FeldBis]);
         Packergebnis Liste(bool leitern) => _kern.Lagerplaner.Packliste.Baue(Kern.Packliste.Felder(auf, rechnung, Anfang), Kern.Packliste.Felder(ab, rechnung, Anfang), leute.Select(k => ((double)k[Faehigkeit.Fels], (double)k[Faehigkeit.Eis])).ToArray(), _z.Jahr, (Stil)(5 - (int)_z.Stil), _z.Frei, lagerAusMaterial: MitLagern, hochtraeger: _z.Hochtraeger, naechteMindestens: Kindernaechte, leitern: leitern);
-        var p = Liste(false); if (!_z.Frei && _kern.LeiternNoetig(p, auf)) p = Liste(true);
+        var p = Liste(false); _leicht = false; if (AufZeit && Leicht(p, auf, ab) is { } leicht) (p, _leicht) = (leicht, true); else if (!_z.Frei && _kern.LeiternNoetig(p, auf)) p = Liste(true);
         _bedarfFuer = Packschluessel; return (_bedarf = (p, hoch)).Value;
     }
     private (Packergebnis Liste, double Hoch)? _bedarf; private string? _bedarfFuer;
@@ -65,7 +65,7 @@ public sealed partial class Spielwerte
                 if (person) o["gesicht"] = Gesicht(leute[i]); return o;
             })),
         };
-        aus["gepackt"] = AufTour || !karte ? "" : T(leute.Count == 1 ? "seite.pack_gepackt_allein" : "seite.pack_gepackt", ("name", K(leute[0]).Vorname), ("route", Linienname(Planlinie))); aus["fehlt"] = AufTour || !karte ? new JsonArray() : Fehlendes(); aus["lager"] = AufTour || !karte ? new JsonArray() : Lagerbedarf();
+        bool leicht = AufZeit && !AufTour && karte && Bedarf() is { Liste: not null } && _leicht; aus["gepackt"] = AufTour || !karte ? "" : T(leute.Count == 1 ? leicht ? "seite.pack_leicht_allein" : "seite.pack_gepackt_allein" : leicht ? "seite.pack_leicht" : "seite.pack_gepackt", ("name", K(leute[0]).Vorname), ("route", Linienname(Planlinie))); aus["fehlt"] = AufTour || !karte ? new JsonArray() : Fehlendes(); aus["lager"] = AufTour || !karte ? new JsonArray() : Lagerbedarf();
         aus["tragtiere"] = Kolonnenseite() is { } tiere ? new JsonArray(tiere) : new JsonArray(); return aus;
     }
 

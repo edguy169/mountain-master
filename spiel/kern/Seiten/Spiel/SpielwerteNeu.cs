@@ -66,7 +66,7 @@ public sealed partial class Spielwerte
     public JsonObject Heimat()
     {
         if (_z.Kindheit.Length > 0) return Kinderheimat();
-        var n = Neu; var orte = _kern.Anlage.Namen.Orte(n.Land).ToArray(); var z = new List<JsonNode?> { Zeile("land", "seite.heimat_land", Landname(n.Land, n.Heimat), Laender.Select(l => T(Bezeichnungen.Laender[l])), Stelle(Laender, n.Land)), Zeile("ort", "seite.heimat_ort", Ortsname(n.Heimat), orte.Select(Ortsname), Stelle(orte, n.Heimat)), Zeile("alter", "seite.heimat_alter", n.Alter.ToString(), n.AlterWahl.Select(a => a.ToString()), Stelle(n.AlterWahl, n.Alter)) };
+        var n = Neu; var orte = _kern.Anlage.Namen.Orte(n.Land).ToArray(); var z = new List<JsonNode?> { Zeile("land", "seite.heimat_land", Landname(n.Land, n.Heimat), Laender.Select(l => l == n.Land ? Landname(l, n.Heimat) : Landname(l, _kern.Anlage.Namen.Orte(l).First())), Stelle(Laender, n.Land)), Zeile("ort", "seite.heimat_ort", Ortsname(n.Heimat), orte.Select(Ortsname), Stelle(orte, n.Heimat)), Zeile("alter", "seite.heimat_alter", n.Alter.ToString(), n.AlterWahl.Select(a => a.ToString()), Stelle(n.AlterWahl, n.Alter)) };
         if (n.SherpaMoeglich) z.Add(Zeile("sherpa", "seite.heimat_sherpa", JaNein(n.SherpaGewaehlt))); return NeuWerte(NeuerSchritt.Heimat, z, true);
     }
     public void HeimatAendern(string zeile, int richtung)

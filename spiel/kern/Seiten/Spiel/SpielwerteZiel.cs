@@ -109,6 +109,7 @@ public sealed partial class Spielwerte
         l.Add(Zeile("", "seite.ziel_stil_was", Weisensatz));
         if (Weise(_z.Stil) == Expeditionsart.Alpinstil) l.Add(Zeile("solo", "seite.ziel_wer", T(Allein ? "seite.ziel_wer_solo" : "seite.ziel_wer_team")));
         if (Allein) l.Add(Zeile("freisolo", "seite.ziel_freisolo", JaNein(_z.Stil == Expeditionsart.AlleinOhneSeil)));
+        if (KannAufZeit && !OhneRoute) { l.Add(Zeile("zeit", "seite.zeit_zeile", JaNein(_z.AufZeit))); if (_z.AufZeit) l.Add(Zeile("", "seite.zeit_bestzeile", Bestwort, 0)); }
         if (MitTraegern) { l.Add(Zeile("traeger", "seite.ziel_traeger", _z.Hochtraeger.ToString())); }
         if (MitFlaschen) { l.Add(Zeile("flaschen", "seite.ziel_flaschen", JaNein(_z.Flaschen))); if (_z.Flaschen) l.Add(Zeile("", "seite.ziel_stil_was", T("seite.ziel_flaschen_satz"))); }
         if (!MitLagern) { l.Add(Zeile("funk", "seite.plan_funk", JaNein(_z.Funk))); l.Add(Zeile("radio", "seite.plan_bericht", JaNein(_z.Radio))); }
@@ -164,6 +165,7 @@ public sealed partial class Spielwerte
             case "freisolo": if (Allein) SetzeStil(_z.Stil == Expeditionsart.Allein ? Expeditionsart.AlleinOhneSeil : Expeditionsart.Allein); break;
             case "traeger": if (MitTraegern) { var (von, bis) = Traeger(_z.Stil); _z.Hochtraeger = von + Kreis(_z.Hochtraeger - von, richtung, bis - von + 1); } break;
             case "flaschen": if (MitFlaschen) _z.Flaschen = !_z.Flaschen; break;
+            case "zeit": if (KannAufZeit) _z.AufZeit = !_z.AufZeit; break;
             case "funk": _z.Funk = !_z.Funk; break;
             case "radio": _z.Radio = !_z.Radio; break;
             case "abstieg": var ids = Routen(Berg).Select(r => r.Id).Prepend("").ToList(); _z.Abstieg = ids[Kreis(Math.Max(0, ids.IndexOf(_z.Abstieg)), richtung, ids.Count)]; break;

@@ -86,3 +86,7 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 31.12.2026 | S4c, LAWINEN | Beben, Eisabbruch | Welche Felder unter demselben Abbruch liegen | Alles Bedrohte in einem Quadrat von 250 m |
 | 31.12.2026 | S4c, LAWINEN | Beben, Pause der Expedition | Wie lange nach einem Beben keiner aufsteigt | Mittel 1 Tag, stark 3 Tage |
 | 31.12.2026 | S4c, LAWINEN | Beben, wer unterwegs ist | Wen es in der Expedition auf dem Weg und wen es im Lager trifft | Von 7 bis 15 Uhr sind die unterwegs, die an dem Tag etwas am Weg zu tun haben |
+| 31.12.2026 | S4e, SPIELTEST-2 B | Worum es dir geht | Gipfel, Route, Beides und Egal | Gipfel, Route und Beides wirken gleich (wie ein großes Ziel), nur Egal wie ein normales. Ein Unterschied zwischen Gipfel und Route bräuchte eine eigene Regel |
+| 31.12.2026 | S6, SPIELTEST-2 C | Firmen am Cho Oyu | Wie viele Teams und Kunden ab 1995 im Herbst kommen | Wie am Everest von Norden im selben Jahr (`firmen_am_berg.json`), eigene Zahlen für den Cho Oyu gibt es nicht |
+| 31.12.2026 | S6, SPIELTEST-2 C | Alter bei einer einzelnen Tour | Wie alt die eigene Figur höchstens sein darf | 40, wie bei allen anderen, die man dort mitnimmt (P334). Die Punkte kommen aus der Tabelle für Ältere im Konzept (30 bis 80, ab 27 auch 100) |
+| 31.12.2026 | S6, SPIELTEST-2 C | Umweg um eine Gefahrenzone | Ab wann er nicht mehr sinnvoll ist | Mehr als dreimal so lang wie das alte Stück, dieselbe Grenze wie bei den anderen Umwegen (`linien.json`) |

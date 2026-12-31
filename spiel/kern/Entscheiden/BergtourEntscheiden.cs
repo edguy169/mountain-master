@@ -375,8 +375,14 @@ public sealed partial class Bergtour
                 Melde(g, "berg.teilt_sich", new[] { ps[weiter[0]].Nummer, ps[zurueck[0]].Nummer }); if (weiter.Count == 1) Melde(g, "berg.allein_weiter", new[] { ps[weiter[0]].Nummer }); Melde(g, "berg.treffpunkt");
                 var runter = Spalte(g, zurueck.Select(k => b.Leute[mit[k]]).Concat(b.Leute.Where((_, i) => !mit.Contains(i))).ToArray());
                 if (g.Abwaerts) { runter.NeuEntscheiden = true; runter.Anlass = Lagenart.Abstieg; } else KehreUm(runter); if (plan < b.Wahlen.Count && b.Wahlen[plan].Was != Was.Umkehren) Fuehre(g, b, plan); else if (b.Wahlen.FindIndex(x => x.Was is Was.Weiter or Was.Haken) is var hin and >= 0) Fuehre(g, b, hin); else RedetNeu(g, Lagenart.NeueStelle); break;          // gab es zusammen kein Weiter, sieht er allein neu nach
-            default: Fuehre(g, b, plan); break;
+            default: Fuehre(g, b, spieler is null ? Eilig(b, plan, ps, ms, gr) : plan); break;
         }
+    }
+    /// <summary>Gegen die Uhr: Wollten sie von sich aus normal weiter oder rasten, gehen sie stattdessen schnell weiter, solange es keinem zu gefährlich ist. Was der Spieler selbst wählt, gilt.</summary>
+    private int Eilig(Lagebild b, int plan, Person[] ps, IReadOnlyList<Moeglichkeit>[] ms, double[] grenzen)
+    {
+        if (!b.G.AufZeit || b.G.Abwaerts || plan < 0 || plan >= b.Wahlen.Count || b.Wahlen[plan].Was is not (Was.Weiter or Was.Pause)) return plan;
+        foreach (var was in new[] { Was.Schnell, Was.Weiter }) { int i = b.Wahlen.FindIndex(w => w.Was == was); if (i >= 0 && i < ms[0].Count && Enumerable.Range(0, ps.Length).All(k => E.Gefahr(ps[k], ms[k][i], ps) <= grenzen[k])) return i; } return plan;
     }
     /// <summary>Jeder einzelne Unfall mit dem, was in den Ereignissen nicht steht, etwa ob das Seil gehalten hat (für die Szenen, S5.1).</summary>
     public Action<Berggruppe, Mitglied, Unfall>? Verunglueckt { get; set; }

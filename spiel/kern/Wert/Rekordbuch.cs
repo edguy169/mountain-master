@@ -69,10 +69,12 @@ public sealed class Rekordbuch
     /// <summary>So viele Seilschaften waren bis Ende des Vorjahres auf einer Route.</summary>
     private double Seilschaften(Route r) { double n = 0; if (r.Jahr is int j) for (int y = j; y < Jahr; y++) n += _s.Seilschaften(r, y); return n; }
 
+    /// <summary>Bei einer Tour auf Zeit die beste bekannte Zeit einer Route (SPIELTEST-2, Punkt 18). In der Karriere kommt sie aus der Welt.</summary>
+    public Func<string, double?>? Zeiten { get; set; }
+
     public Bisher AnRoute(string id)
     {
-        if (_route.TryGetValue(id, out var b)) return b;
-        return _route[id] = _g.Route(id) is { } r ? Aus(r) : new Bisher();
+        if (!_route.TryGetValue(id, out var b)) _route[id] = b = _g.Route(id) is { } r ? Aus(r) : new Bisher(); return b.BesteZeit is null && Zeiten?.Invoke(id) is { } h ? b with { BesteZeit = h } : b;
     }
 
     private Bisher Aus(Route r)
