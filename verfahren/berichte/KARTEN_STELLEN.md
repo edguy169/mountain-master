@@ -1476,4 +1476,4 @@ Bei „zusammengelegt“ ist der Eintrag jetzt ein Verweis auf den neuen Namen. 
 - **Alter Spielstand:** Eine Everest-Expedition, am 30. Tag mit der alten Karte gespeichert, lädt mit der neuen und läuft bis zum Ende weiter.
 - Kartenprüfung auf den 47 Karten mit geänderten Orten: alle in Ordnung.
 - Grün: Daten, Szenen, Linienplaner, Fern, Jahr, Lager, Pendeln, Karte, Gelände, Malen, Tourwertung, Fix 5. Kein Gesamtlauf.
-- **Rot, aber nicht von hier:** `Am_Berg_nur_die_eigene_Linie_und_der_Weg_des_Punkts` („vor dem Beginn der Welt“). Sie ist auch ohne meine Änderungen rot, das muss ein Programmierchat ansehen.
+- `Am_Berg_nur_die_eigene_Linie_und_der_Weg_des_Punkts` war zwischendurch rot, auch ohne meine Änderungen. Mit dem neuesten Stand der anderen Chats ist sie grün.
