@@ -1,4 +1,4 @@
-# Bericht RED5, Prüfer 3 (Übergänge), Zwischenstand 3
+# Bericht RED5, Prüfer 3 (Übergänge), Zwischenstand 4
 
 Stand des Spiels: 6e7076e. Geprüft: Touren, Expeditionen, Abenteuer. Karriere und Kindheit nicht.
 Alle Läufe mit eigenen Skripten in `spiel/red5/c/`. Bauen und starten:
@@ -108,6 +108,25 @@ Ein Finden am Berg ließ sich nicht herbeiführen (Versuche mit `wieder`).
 **Vorschlag.** Nummern nie neu vergeben und beim Neubeginn alles leeren, was an Nummern hängt. Ob Tote einer alten Tour am Berg bleiben sollen, braucht eine Entscheidung
 (Vorschlag: nein, jede Tour ist eine neue Welt).
 
+### F8  Art 3, Schwere B: Verlaufen? Wer allein weitergeht, kennt den Weg wieder
+
+**Was der Spieler erlebt.** Im Abenteuer hat sich die Gruppe verlaufen. Das Spiel fragt, was er tut, und bietet „Allein" an.
+Er trennt sich und ist sofort nicht mehr verlaufen. Die anderen bleiben es.
+
+**Nachstellen.** `abent --ab 1 --zahl 1600` (Spieler wählt „Allein", sobald er verlaufen ist). 48 solche Trennungen, z. B. Ténéré Saat 54 Tag 6,
+Sahara West Ost Saat 72 Tag 160. In 12 davon waren die anderen am Abend noch verlaufen, der Spieler nicht.
+Erzwungen geteilt (1300 mal): die neue Gruppe ist nie verlaufen, auch wenn die alte es war.
+
+**Erwartet.** Wer sich verlaufen hat, ist auch allein verlaufen. **Bekommen.** Die Trennung heilt das Verlaufen.
+
+**Ursache.** `kern/Abenteuer/AbenteuerEntscheiden.cs`, `Trenne`: `Verirrt` und `Verirrtage` gehen nicht mit.
+
+**Wo noch.** `Trenne` lässt auch `HalbeRationen` (wird am nächsten Abend neu gesetzt) und `KameleOhne` weg: die Kamele der neuen Gruppe
+fangen mit dem Durst von vorn an (erzwungen nachgestellt, Wirkung im Spiel nicht). `Trenne` läuft bei „Allein", beim Teilen der Gruppe
+und wenn Verletzte zurückgelassen werden. Gleiches Muster wie F1.
+
+**Vorschlag.** Die neue Gruppe übernimmt alle Angaben zum Zustand der alten.
+
 ### F4  Art 28, Schwere C: In Abenteuern verschiebt sich nach dem Laden die Woche für das Zusammenwachsen
 
 **Was der Spieler erlebt.** Kaum etwas; wann zwei Leute durch gemeinsames Gehen vertrauter werden, kann um einen Tag anders fallen.
@@ -150,7 +169,8 @@ Ein Finden am Berg ließ sich nicht herbeiführen (Versuche mit `wieder`).
 | Route gewechselt | Seile, Lager, Last, Wissen | noch offen |
 | Abbruch | Leute, Lagerbestand | noch offen |
 | Heimreise, nächste Tour | Körper, Ausrüstung, Geld, Beziehungen | noch offen |
-| Abenteuer: Gruppe geteilt, Anführer stirbt | Essen, Wasser, Tiere, Funk, Medizin | noch offen |
+| Abenteuer: Gruppe geteilt | Essen, Wasser, Tiere, Funk, Medizin, Zelte, Zustand | 277 Trennungen im Spiel, 1300 erzwungene: Summen stimmen, niemand doppelt; **F8** |
+| Abenteuer: Anführer stirbt | Führung | 1600 Abenteuer, 204 Tote: nie ein toter oder fehlender Anführer, kein Vorrat unter null |
 
 ## Je Art
 
