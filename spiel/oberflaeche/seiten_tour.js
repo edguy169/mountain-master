@@ -131,7 +131,7 @@
               g.traeger ? h('div', '.leise', null, g.traeger) : null,
               !g.morgen ? null : h('div', '.morgen', null, [
                 h('span', '', null, [h('span', '.leise', null, t('seite.expedition_morgen')), h('strong', '', null, g.morgen)]),
-                B.klein(t('seite.expedition_aendern'), s(e, 'aendern', { gruppe: g.nr }), 'gruppe' + g.nr)
+                g.aendern === false ? null : B.klein(t('seite.expedition_aendern'), s(e, 'aendern', { gruppe: g.nr }), 'gruppe' + g.nr)
               ])
             ]);
           })),

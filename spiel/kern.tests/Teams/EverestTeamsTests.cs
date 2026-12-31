@@ -36,6 +36,25 @@ public static class EverestTeamsTests
         }
     }
 
+    /// <summary>Auf der Karte sind sie als Menge zu sehen, jeder zu jeder Stunde an genau einem Platz, an engen Stellen mit Stau (SPIELTEST-2, Punkt 19).</summary>
+    [Pruefung]
+    public static void Leute_von_Firmen_sind_als_Menge_zu_sehen()
+    {
+        foreach (var (karte, jahr, monat) in new[] { (Ort.Everest, 1996, 4), (Ort.Everest, 2015, 4), ("massiv_02_rolwaling_cho_oyu", 2000, 9) })
+        {
+            using var k = KletterHilfe.Neu(3); if (Ort.Karte(karte) is not { } p) throw new PruefungFaelltAus(karte + " ist hier nicht da"); Ist.Wahr(k.Betrete(p).Ok, "lädt"); k.BaueWelt(jahr, 3); var x = k.BeginneMitAnderen(new DateOnly(jahr, monat, 1), false); int unterwegs = 0, stau = 0, lager = 0, meiste = 0; var oben = new HashSet<int>();
+            for (int i = 0; i < 60; i++)
+            {
+                k.NeuerTagAmBerg(x.Heute.AddDays(1)); int da = x.Firmen.Where(f => f.Stand != Firmenstand.Fertig).Sum(f => f.Leute);
+                foreach (double h in new[] { 0.5, 5, 8, 10, 12, 16, 22 })
+                {
+                    var o = x.Firmenorte(x.Heute.ToDateTime(TimeOnly.MinValue).AddHours(h)); Ist.Gleich(da, o.Sum(q => q.Leute), $"am {x.Heute:dd.MM.} um {h} sind alle irgendwo"); Ist.Wahr(o.All(q => q.Felder.Length > 0 && (q.Unterwegs || q.Felder.Length == 1 && !q.Stau)), "im Lager stehen sie an einem Platz"); unterwegs += o.Count(q => q.Unterwegs); lager += o.Count(q => !q.Unterwegs); stau += o.Count(q => q.Stau); meiste = Math.Max(meiste, o.Where(q => q.Stau).Select(q => q.Leute).DefaultIfEmpty(0).Max()); foreach (var q in o) foreach (int f in q.Felder) oben.Add(f);
+                }
+            }
+            Console.WriteLine($"       {karte} {jahr}: {x.Firmen.Count} Firmen, {x.Firmen.Count(f => f.Gipfel is not null)} oben, {unterwegs} mal unterwegs, davon {stau} mal Stau mit bis zu {meiste} Leuten, {lager} mal im Lager"); Ist.Wahr(x.Firmen.Count > 0 && unterwegs > 20 && stau > 0 && lager > 20, "sie sind da, unterwegs und stehen an"); Ist.Wahr(x.Firmen.Any(f => f.Gipfel is not null), "und jemand kommt hinauf");
+        }
+    }
+
     [Pruefung]
     public static void Eine_Expedition_laesst_andere_an_ihre_Seile_und_Zelte_oder_nicht()
     {

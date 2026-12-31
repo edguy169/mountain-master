@@ -39,6 +39,8 @@ public sealed class Entwurfstand
 /// <summary>Alles, was man vor der Tour gewählt hat. Steht so im Spielstand.</summary>
 public sealed class Zustand
 {
+    /// <summary>Es geht gegen die Uhr (SPIELTEST-2, Punkt 18). Dazu die besten eigenen Zeiten, sie bleiben über die Touren hinweg.</summary>
+    public bool AufZeit { get; set; } public Dictionary<string, Eigenzeit> Bestzeiten { get; set; } = new();
     /// <summary>klettern oder abenteuer (S8.2).</summary>
     public string Art { get; set; } = "klettern";
     public Abenteuerauswahl? Abenteuer { get; set; }
@@ -69,6 +71,8 @@ public sealed class Zustand
     public int Vorlage { get; set; } = 2;
     /// <summary>Woher jemand kommt, 0 selbst erstellt, sonst seine Stufe, negativ wenn sie gewürfelt ist.</summary>
     public Dictionary<int, int> Woher { get; set; } = new();
+    /// <summary>Wer die Expedition leitet, als Nummer der Person. 0 oder jemand, der nicht mehr im Team ist, heißt man selbst (SPIELTEST-2, Punkt 5).</summary>
+    public int Leitet { get; set; }
     public Entwurfstand? Neu { get; set; }
     public int Profil { get; set; }
     /// <summary>Die Leute haben schon eine Tour hinter sich und bleiben, auch wenn sie einmal gewürfelt waren.</summary>
@@ -116,6 +120,8 @@ public sealed class Tourstand
     public bool OhneRoute { get; set; }
     /// <summary>Unten wird gerade für diese neue Linie gepackt. Sie gilt erst, wenn das fertig ist.</summary>
     public bool Packt { get; set; }
+    /// <summary>Auf Zeit: So lange glaubt die Figur hinauf zu brauchen.</summary>
+    public double ZeitErwartet { get; set; }
     public Planlinie? NeueLinie { get; set; }
     /// <summary>So viele Tage vergingen vor der Erkundung unten und mit ihr, für den Bericht.</summary>
     public int TageGewartet { get; set; }
@@ -168,4 +174,6 @@ public sealed class Tourbericht
     public bool Erste { get; set; }
     /// <summary>Die Namen, die gerade zur Wahl stehen, und wie oft gewürfelt wurde.</summary>
     public List<string> Vorschlaege { get; set; } = new(); public int Wurf { get; set; }
+    /// <summary>Auf Zeit: Stunden vom Losgehen bis oben, und die beste, die man vorher kannte. 0 heißt keine.</summary>
+    public double Zeit { get; set; } public double BesteVorher { get; set; }
 }

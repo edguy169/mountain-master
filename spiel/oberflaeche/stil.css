@@ -279,6 +279,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .ablauf.jetzt { color: var(--weiss); font-weight: 600; } .ablauf.jetzt strong { font-weight: 600; } .ablauf.jetzt i { background: var(--sand); border-color: var(--sand); }
 .streifen .hand { flex: 1 1 0; min-width: 0; max-height: 162px; overflow-y: auto; }
 .ding + .hand { padding-left: 28px; }
+.mitglied .unten .leitet { align-self: center; }
 .streifen .ding { min-width: 0; } .streifen .ding .knoepfe { flex-wrap: wrap; row-gap: 8px; }
 .expedition .mitte { flex: 1; min-height: 0; display: flex; gap: 18px; }
 .bergkarte { width: 760px; flex: none; }
@@ -433,6 +434,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .berg3d .ort { position: absolute; white-space: nowrap; padding: 2px 9px; border-radius: 3px; background: rgba(24, 29, 33, 0.82); font-size: 15px; font-weight: 500; line-height: 1.4; }
 .berg3d .ort.g { transform: translate(-50%, -100%) translateY(-8px); }
 .berg3d .ort.l { transform: translate(15px, -50%); }
+.berg3d .zeituhr { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); display: flex; align-items: baseline; gap: 16px; padding: 6px 18px; border-radius: 4px; background: rgba(24, 29, 33, 0.88); border: 1px solid var(--rand); font-size: 16px; white-space: nowrap; } .berg3d .zeituhr[hidden] { display: none; } .berg3d .zeituhr strong { font-size: 26px; font-variant-numeric: tabular-nums; } .berg3d .zeituhr .art-ok { color: #9CC58A; } .berg3d .zeituhr .art-achtung { color: var(--achtung); }
 .berg3d .legende { position: static; flex: none; }
 .berg3d .legende > span { flex: none; }
 .seilmuster { width: 26px; height: 3px; border-radius: 2px; background: #F4D133; align-self: center; }

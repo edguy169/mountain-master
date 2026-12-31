@@ -45,19 +45,14 @@ public sealed partial class Gemeinschaft
         for (int i = 0; i < g.Teams; i++) Firmen.Add(new Firmenteam { Nr = Firmen.Count + 1, Route = route, Groesse = g, Hoehen = hoehen, Beginn = tag, Bis = bis });
     }
 
-    /// <summary>Wo die Firma heute geht, ist an den Kletterstellen Stau. ANNAHME: Sie gehen um sieben los, zum Gipfel um Mitternacht.</summary>
+    /// <summary>Wo die Firma heute geht, ist an den Kletterstellen Stau. Wann sie wo ist, steht in <see cref="Gang"/>.</summary>
     private void Belegt(Firmenteam f, Expeditionskarte k, DateOnly tag)
     {
-        foreach (var (von, hinauf) in f.Heute)
+        var felder = new List<int>(); foreach (var x in Gang(f, k, tag))
         {
-            var uhr = tag.ToDateTime(TimeOnly.MinValue).AddHours(von >= f.Hoehen.Length - 1 ? hinauf ? 0 : 12 : 7); var b = k.Etappe(von, tag, false); double ganz = 0; for (int i = k.Lager[von]; i < k.Lager[von + 1]; i++) ganz += k.Hinauf.Stellen[i].Minuten; double mal = (hinauf ? b.Stunden : b.StundenHinunter) / Math.Max(1, ganz); var felder = new List<int>();
-            for (int n = 0, zahl = k.Lager[von + 1] - k.Lager[von]; n < zahl; n++)
-            {
-                var st = k.Hinauf.Stellen[hinauf ? k.Lager[von] + n : k.Lager[von + 1] - 1 - n]; double h = st.Minuten * mal, dauert = st.Klettern ? Firmenteam.Besetzt(h, _u.Fixseile.Bedarf(st.LaengeM), f.Leute) : h; var fe = st.Glieder.Select(x => x.Feld).ToArray(); felder.AddRange(fe);
-                if (st.Klettern) { var z = new Belegung(null, uhr, uhr.AddHours(dauert), fe, true, !hinauf, h / Math.Max(20, st.LaengeM) * 100); Belege(z); _firmen.Add(z); } uhr = uhr.AddHours(h);
-            }
-            Spur(felder, tag);
+            var fe = x.Stelle.Glieder.Select(g => g.Feld).ToArray(); felder.AddRange(fe); if (x.Stelle.Klettern) { var z = new Belegung(null, x.Von, x.Bis, fe, true, !x.Hinauf, x.Stunden / Math.Max(20, x.Stelle.LaengeM) * 100); Belege(z); _firmen.Add(z); }
         }
+        Spur(felder, tag);
         foreach (var z in _firmen.Where(z => z.Bis < tag.ToDateTime(TimeOnly.MinValue)).ToArray()) { Raeume(z); _firmen.Remove(z); }
     }
     private readonly List<Belegung> _firmen = new();

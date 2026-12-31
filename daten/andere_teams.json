@@ -41,8 +41,9 @@
  "firmen": {
   "normalwege": {
    "Everest Süd": {"ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST", "route": "ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL", "seite": "sued"},
-   "Everest Nord": {"ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST", "route": "ROUTE_MOUNT_EVEREST_NORTHEAST_RIDGE_NORTH_COL", "seite": "nord"}
+   "Everest Nord": {"ziel": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST", "route": "ROUTE_MOUNT_EVEREST_NORTHEAST_RIDGE_NORTH_COL", "seite": "nord"},
+   "Cho Oyu von Tibet": {"ziel": "OBJ_HIMALAYA_MAHALANGUR_HIMAL_CHO_OYU", "route": "ROUTE_CHO_OYU_NORTHWEST_RIDGE_NORMAL_ROUTE", "seite": "nord"}
   },
-  "_normalwege": "Woran man die Route in der Karte erkennt. Der Prototyp hat nur den Everest"
+  "_normalwege": "Woran man die Route in der Karte erkennt. Am Cho Oyu gelten die Größen vom Everest von Norden, eigene gibt es noch nicht (SPIELTEST-2 C)"
  }
 }

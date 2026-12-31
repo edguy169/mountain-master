@@ -4,8 +4,14 @@ import { baueBerg, FARBEN } from '../../ansicht/berg.js';
 
 const B = window.Bau, h = B.h, t = B.t, KANAL = 'berg3d';
 const gl = h('canvas', '.gl'), ebene = h('canvas', '.ebene'), wandbild = h('canvas'), wand = h('div', '.wand', null, wandbild), schild = h('div', '.schilder', { 'data-frei': '' });
-const oben = h('div', '.steuer'), karte = h('div', '.feldkarte'), laden = h('div', '.kartelaedt'), unten = h('div', '.legende');
-const kasten = h('div', '.berg3d', null, [h('div', '.bild', null, [gl, wand, ebene, schild, oben, karte, laden]), unten]);
+const oben = h('div', '.steuer'), karte = h('div', '.feldkarte'), laden = h('div', '.kartelaedt'), unten = h('div', '.legende'), uhr = h('div', '.zeituhr', { role: 'timer' });
+const kasten = h('div', '.berg3d', null, [h('div', '.bild', null, [gl, wand, ebene, schild, oben, karte, uhr, laden]), unten]);
+uhr.hidden = true;
+/** Bei einer Tour auf Zeit läuft die Uhr sichtbar mit (Codingplan S7.4). Gerechnet hat sie der Kern. */
+function zeituhr(u) {
+  uhr.hidden = !u || !u.zeit; if (uhr.hidden) return; uhr.textContent = '';
+  uhr.append(h('strong', u.steht ? '.steht' : '', null, u.zeit), h('span', '', null, t('seite.alle_3d_beste') + ' ' + u.best)); if (u.stand) uhr.append(h('span', u.art ? '.art-' + u.art : '', null, u.stand));
+}
 karte.hidden = laden.hidden = true;
 wand.style.display = 'none';
 
@@ -125,6 +131,7 @@ function zeichne() {
   A.ende(malen ? d.ende : -1);
   A.zonen(d.zonen);
   A.zustand(malen ? alle ? 1 : d.genau ? 3 : 4 : d.zeigt.length ? 2 : 0);
+  zeituhr(d.uhr);
   A.hell(!tour);
   A.sonne(L.hoch, L.richtung, L.dunkel);
   A.sicht(L.halb, L.weg, L.lampe);

@@ -102,6 +102,8 @@ public sealed class Berggruppe
 
     /// <summary>So gehen sie gerade.</summary>
     public Technik Technik { get; internal set; }
+    /// <summary>Es geht gegen die Uhr (Codingplan S7.4): Hinauf gehen sie von sich aus schnell und rasten nur, wenn es sein muss.</summary>
+    public bool AufZeit { get; internal set; }
     public List<Seilschaft> Seile { get; } = new();
     public Gruppenstand Stand { get; internal set; }
 

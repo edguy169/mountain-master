@@ -301,6 +301,13 @@ public sealed partial class Bergansicht
             if (e >= 0 && e <= bis) aus.Add(new JsonObject { ["name"] = a.Name, ["feld"] = a.Feld, ["blass"] = false });
             else if (a.Zuletzt >= 0) aus.Add(new JsonObject { ["name"] = T("seite.feld_zuletzt", ("name", a.Name), ("uhr", Fmt.Uhr(a.ZuletztUhr))), ["feld"] = a.Zuletzt, ["blass"] = true });
         }
+        // Leute von Firmen haben keine Namen, sie sind als Menge zu sehen (SPIELTEST-2, Punkt 19)
+        if (_kern.Gemeinschaft is { Firmen.Count: > 0 } x)
+            foreach (var o in x.Firmenorte(q.Tag.ToDateTime(TimeOnly.MinValue).AddHours(ort.Stunde)))
+            {
+                var auge = Welt.Sicht.AugenAuf(hier); var da = o.Felder.Where(f => f == hier || Welt.Sicht.Entfernung(auge, f) is >= 0 and var e && e <= bis).ToArray(); if (da.Length == 0) continue;
+                aus.Add(new JsonObject { ["name"] = T(o.Stau ? "seite.feld_firmen_stau" : "seite.feld_firmen", ("zahl", o.Leute)), ["feld"] = da[da.Length / 2], ["blass"] = false, ["menge"] = Zahlen(da), ["zahl"] = Math.Max(1, o.Leute * da.Length / o.Felder.Length) });
+            }
         return aus;
     }
 
@@ -366,12 +373,13 @@ public sealed partial class Bergansicht
         // Was die eigene Expedition am Berg hat, ist auf jeder Seite zu sehen: Seile, wo geklettert wird, und wer in welchem Lager ist
         if (_kern.Werte.TourLaeuft)
         {
+            if (ort is null && _kern.Werte.Tourort is { Vorbei: false } da) leute = Leute(q, da, Aus(da.Linie).Felder[Math.Clamp(da.Glied, 0, Aus(da.Linie).Anzahl - 1)]);
             var f = _kern.Werte.Seilfelder; for (int i = 1; i < f.Count; i++) if (Klettert(f[i]) || Klettert(f[i - 1])) linien.Add(Strich("seil", new[] { f[i - 1], f[i] }));
             foreach (var p in _kern.Werte.Lagerplaetze.Where(p => p.Leute.Length > 0)) leute.Add(new JsonObject { ["name"] = p.Leute, ["feld"] = p.Feld, ["blass"] = false, ["links"] = true });
         }
         return new JsonObject
         {
-            ["genau"] = seite != Seitennamen.Linie || Genau(q), ["zonen"] = seite == Seitennamen.Linie && !Genau(q) ? ZonenImBild(q) : new JsonArray(), ["punkte"] = seite == Seitennamen.Linie ? Wegpunkte(q) : new JsonArray(),
+            ["uhr"] = _kern.Werte.Zeituhr, ["genau"] = seite != Seitennamen.Linie || Genau(q), ["zonen"] = seite == Seitennamen.Linie && !Genau(q) ? ZonenImBild(q) : new JsonArray(), ["punkte"] = seite == Seitennamen.Linie ? Wegpunkte(q) : new JsonArray(),
             ["seite"] = seite, ["modus"] = seite == Seitennamen.Linie ? "linie" : ort is not null ? "tour" : "route",
             ["zeigt"] = Zahlen(zeigt), ["linien"] = linien, ["ringe"] = ringe, ["marken"] = marken, ["leute"] = leute, ["frage"] = frage, ["ich"] = ich,
             ["lager"] = Lagerzeichen(q, ort), ["ende"] = seite == Seitennamen.Linie ? Entwurf(q)?.Ziel ?? _start : -1,

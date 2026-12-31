@@ -1,0 +1,37 @@
+# Verläufe der Wandrouten in Yosemite. Aufbau der Zeilen in linien_verlauf.py
+## massiv_09_yosemite
+ROUTE_HALF_DOME_REGULAR_NORTHWEST_FACE | geschätzt | Einstieg links im gegliederten Wandteil, Robbins Traverse nach rechts mit Hinüberpendeln, Kamine, auf dem großen Band nach rechts, Riss zur Big Sandy Ledge, Zig-Zags nach links oben, Thank God Ledge rund 25 m nach links, enger Kamin und Platten (Beschreibung im Auftrag). | fuß:-60 2250:-60 2330:-58 2343/2384:-52 2350/2368:-18="Robbins Traverse" 2384:4 2400:8 2482:10 2490:32 2540:30="Big Sandy Ledge" 2580:22="Zig-Zags" 2612/2604:18 2616/2608:17 2617/2608:4 2622/2608:-7="Thank God Ledge" 2636:-9 2652:-7 2684:0 pendel 2369>2368
+MM_NEU_EL_CAPITAN_HOCKEY_NIGHT | geschätzt | Erste Länge der Wall of Early Morning Light, nach links bis zum Ende des Blackhawk, dort rund 18 m nach rechts zurück, dann über die Mescalito in die alte Dawn Wall. | 1390@ROUTE_EL_CAPITAN_WALL_OF_EARLY_MORNING_LIGHT 1450:-6 1700:-10="The Blackhawk" 1704:8 1760:4 1850:-6 1960@ROUTE_EL_CAPITAN_WALL_OF_EARLY_MORNING_LIGHT
+MM_NEU_EL_CAPITAN_GULF_STREAM | geschätzt | Eigene Linie am Ostrand der Nordamerikakarte, mündet in die Atlantic Ocean Wall und verlässt sie weiter oben wieder. | 1700:0 1790@MM_NEU_EL_CAPITAN_ATLANTIC_OCEAN_WALL 1895@MM_NEU_EL_CAPITAN_ATLANTIC_OCEAN_WALL 1980:0
+# Gerade geprüft, oder Querung ohne bekannte Seite (unklar, steht nur im Bericht)
+ROUTE_SENTINEL_ROCK_CHOUINARDHERBERT | unklar | Dach und Afro-Cuban Flakes sind genannt, die Seite, zu der man ausweicht, nicht.
+ROUTE_EL_CAPITAN_DIHEDRAL_WALL | gerade | Verschneidungen übereinander, die Linie lehnt schon rund 35 m nach links.
+ROUTE_MIDDLE_CATHEDRAL_ROCK_DIRECT_NORTH_BUTTRESS | gerade | In Abschnitten, Wegpunkten und Recherche ist kein Quergang und kein Ausweichen genannt.
+ROUTE_HALF_DOME_DIRECT_NORTHWEST_FACE | gerade | Direkte Linie rechts der Regular, keine Quergänge genannt.
+ROUTE_EL_CAPITAN_EAST_BUTTRESS | gerade | In Abschnitten, Wegpunkten und Recherche ist kein Quergang und kein Ausweichen genannt.
+ROUTE_MIDDLE_CATHEDRAL_ROCK_EAST_BUTTRESS | unklar | Umgehung der Hakenleiter möglich, Seite nicht belegt.
+ROUTE_HALF_DOME_GROWING_UP | gerade | In Abschnitten, Wegpunkten und Recherche ist kein Quergang und kein Ausweichen genannt.
+ROUTE_HALF_DOME_KARMA | gerade | In Abschnitten, Wegpunkten und Recherche ist kein Quergang und kein Ausweichen genannt.
+ROUTE_LOST_ARROW_SPIRE_LOST_ARROW_CHIMNEY | gerade | Folgt einem durchgehenden Kamin.
+ROUTE_MIDDLE_CATHEDRAL_ROCK_NORTH_FACE | gerade | In Abschnitten, Wegpunkten und Recherche ist kein Quergang und kein Ausweichen genannt.
+ROUTE_EL_CAPITAN_PACIFIC_OCEAN_WALL | gerade | In Abschnitten, Wegpunkten und Recherche ist kein Quergang und kein Ausweichen genannt.
+ROUTE_MIDDLE_CATHEDRAL_ROCK_PARADISE_LOST | gerade | In Abschnitten, Wegpunkten und Recherche ist kein Quergang und kein Ausweichen genannt.
+ROUTE_MOUNT_WATKINS_SOUTH_FACE | gerade | In Abschnitten, Wegpunkten und Recherche ist kein Quergang und kein Ausweichen genannt.
+ROUTE_WASHINGTON_COLUMN_SOUTH_FACE | gerade | In Abschnitten, Wegpunkten und Recherche ist kein Quergang und kein Ausweichen genannt.
+ROUTE_HALF_DOME_SOUTHERN_BELLE | gerade | In Abschnitten, Wegpunkten und Recherche ist kein Quergang und kein Ausweichen genannt.
+ROUTE_MIDDLE_CATHEDRAL_ROCK_STONERS_HIGHWAY | gerade | In Abschnitten, Wegpunkten und Recherche ist kein Quergang und kein Ausweichen genannt.
+ROUTE_EL_CAPITAN_TANGERINE_TRIP | unklar | Quergänge zwischen 1650 und 1850 m sind belegt, die Seite nicht.
+ROUTE_WASHINGTON_COLUMN_PROW | gerade | Folgt der Kante des Pfeilers, keine Quergänge genannt.
+ROUTE_EL_CAPITAN_ZODIAC | unklar | Dach am Nipple und Mark of Zorro genannt, seitliche Maße nicht.
+MM_NEU_EL_CAPITAN_BAD_TO_THE_BONE | gerade | Die gemeinsamen Seillängen liegen schon auf denselben Feldern.
+ROUTE_MOUNT_WATKINS_BOB_LOCKE_MEMORIAL_BUTTRESS | gerade | In Abschnitten, Wegpunkten und Recherche ist kein Quergang und kein Ausweichen genannt.
+MM_NEU_EL_CAPITAN_DARK_STAR | gerade | In Abschnitten, Wegpunkten und Recherche ist kein Quergang und kein Ausweichen genannt.
+ROUTE_EL_CAPITAN_EXCALIBUR | gerade | In Abschnitten, Wegpunkten und Recherche ist kein Quergang und kein Ausweichen genannt.
+MM_NEU_EL_CAPITAN_HIGHWAY_TO_HELL | gerade | Die gemeinsamen Seillängen liegen schon auf denselben Feldern.
+ROUTE_LEANING_TOWER_JESUS_BUILT_MY_HOT_ROD | gerade | In Abschnitten, Wegpunkten und Recherche ist kein Quergang und kein Ausweichen genannt.
+ROUTE_LOST_ARROW_SPIRE_LOST_ARROW_DIRECT | gerade | Direkte Linie, keine Quergänge genannt.
+ROUTE_MOUNT_WATKINS_NORTHWEST_FACE | gerade | In Abschnitten, Wegpunkten und Recherche ist kein Quergang und kein Ausweichen genannt.
+ROUTE_EL_CAPITAN_RETICENT_WALL | gerade | In Abschnitten, Wegpunkten und Recherche ist kein Quergang und kein Ausweichen genannt.
+MM_NEU_EL_CAPITAN_SECRET_PASSAGE | gerade | Der Übergang von Eagle's Way zur Bad to the Bone (rechts) steckt schon in der Linie, die Routen liegen dort dicht beieinander.
+ROUTE_EL_CAPITAN_WEST_FACE | gerade | In Abschnitten, Wegpunkten und Recherche ist kein Quergang und kein Ausweichen genannt.
+ROUTE_SENTINEL_ROCK_WEST_FACE | gerade | In Abschnitten, Wegpunkten und Recherche ist kein Quergang und kein Ausweichen genannt.

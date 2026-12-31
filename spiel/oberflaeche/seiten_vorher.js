@@ -83,6 +83,8 @@
         paare(p.werte),
         h('div', '.unten', null, [
           B.klein(t('seite.team_profil'), s('team', 'profil', { nr: p.nr }), 'profil' + p.nr),
+          p.kann_leiten ? B.klein(t('seite.team_soll_leiten'), s('team', 'leiter', { nr: p.nr }), 'leiter' + p.nr) : null,
+          p.leitet ? h('strong', '.leitet', null, t('seite.team_leitet')) : null,
           p.ich ? null : B.klein(t('seite.team_weg'), s('team', 'weg', { nr: p.nr }), 'weg' + p.nr)
         ])
       ]);

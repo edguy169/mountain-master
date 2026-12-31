@@ -29,7 +29,7 @@ public static class SpielstandSeitenTests
     private static JsonObject Pfeil(string zeile, int richtung = 1) => new() { ["zeile"] = zeile, ["richtung"] = richtung };
     private static string Zeile(Spieler s, string id) => s.Werte("ziel")["zeilen"]!.AsArray().Single(z => z!["id"]!.GetValue<string>() == id)!["wert"]!.GetValue<string>();
     private static bool Endgueltig(Spieler s) => Zeile(s, "tod").StartsWith("Final", StringComparison.Ordinal);
-    private static void WaehleTod(Spieler s, bool endgueltig) { if (Endgueltig(s) != endgueltig) s.Sende("ziel", "zeile_aendern", Pfeil("tod")); }
+    internal static void WaehleTod(Spieler s, bool endgueltig) { if (Endgueltig(s) != endgueltig) s.Sende("ziel", "zeile_aendern", Pfeil("tod")); }
     /// <summary>Der Ordner lässt sich ab jetzt nicht mehr beschreiben, dort liegt eine Datei mit seinem Namen.</summary>
     private static void Sperre(string ordner) { if (Directory.Exists(ordner)) Directory.Delete(ordner, true); File.WriteAllText(ordner, "x"); }
     private static JsonObject Nr(int nr) => new() { ["nr"] = nr };

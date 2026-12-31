@@ -85,7 +85,7 @@ public interface ISeitenwerte
 
     JsonObject Expedition();
     string JetztErledigen(int nr, int knopf);
-    void LagerplatzTu(int feld);
+    void LagerplatzTu(int feld); void LeiterWaehlen(int nr);
     string Vorspulen(string wie);
     bool MorgenOeffnen(int gruppe);
     JsonObject Morgen();
@@ -155,6 +155,8 @@ public interface ISeitenwerte
     /// <summary>Die Seite nach dem letzten Schritt beim neuen Kletterer.</summary>
     string NachNeu();
     /// <summary>Was nach dem Bericht kommt: die nächste Tour oder die Geschichte der Kindheit.</summary>
+    /// <summary>Bei einer Tour auf Zeit die laufende Uhr: zeit, best, stand, art und steht. Sonst leer.</summary>
+    JsonObject Zeituhr { get; }
     /// <summary>Wer spielt und wo, für den Namen der Datei.</summary>
     (string Name, string Ort) Standtitel { get; }
     string NachBericht();
