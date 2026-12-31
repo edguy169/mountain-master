@@ -197,6 +197,21 @@ Klarer Menschenverstand, Art 13. Schwere B.
 
 **Vorschlag.** Kommen sie so früh an, dass Gipfel und Rückweg noch vor der Dunkelheit passen, das geplante Lager auslassen.
 
+### E12 (Art 10 und 12, Schwere B): In der Sahara stehen fast auf jeder Durchquerung Flüsse im Weg
+
+**Was der Spieler erlebt.** Mitten in der Sahara, im Oktober, ohne dass es geregnet haben muss: "Ein Fluss liegt quer im Weg", braunes schnelles Wasser, Waten bis zum Gürtel, danach ein kleiner Fisch im Stiefel. Meist an mehreren Tagen hintereinander. In der Gobi noch viel öfter (im Mittel an 9,5 Tagen je Reise).
+
+**Nachgestellt.** `dotnet <Tests.dll> abenteuer --nur sahara_nord_sued --koennen 8 --zahl 1 --saat N --text` für N = 1 bis 60, dann `python3 spiel/red5/e/wueste.py <Ordner>`. 48 von 60 Reisen mit Fluss, im Mittel 2,3 Tage je Reise. Gobi (`--nur gobi`, N = 1 bis 20): 20 von 20, im Mittel 9,5 Tage.
+
+**Erwartet.** Eine Sturzflut gibt es nach starkem Regen, sonst ist das Bett trocken.
+**Bekommen.** Der Fluss ist immer da, mit derselben Häufigkeit wie ein dauernd fließender.
+
+**Ursache.** Die Karte nennt die Gefahr an den Schluchten von Arak "Sturzflut", führt sie aber als `fluesse` Stufe 2 (mountain-master-maps, abenteuer_sahara_nord_sued/route.json). `AbenteuerGefahren.cs` würfelt Gewässer nur nach Kilometern, ohne Blick auf Regen oder Jahreszeit.
+
+**Wo noch.** Gobi "Am Altai entlang" (720 km, Stufe 2). Weitere Ziele mit `fluesse` in Trockengebieten nicht gefunden (Ténéré, Taklamakan, Thar ohne).
+
+**Vorschlag.** Eigene Art "Sturzflut", die nur an und kurz nach Regentagen auftritt. Für die Gobi die Häufigkeit senken oder an die Schmelze binden.
+
 ## Verdacht (nicht über die Oberfläche nachgestellt)
 
 **V1. Am späten Nachmittag rät das Spiel weiter nach oben, Gipfel um 22 Uhr.** `dotnet $L tour --karte massiv_07_matterhorn --route ROUTE_MATTERHORN_H_RNLI_RIDGE --jahr 2005 --monat 7 --tag 3 --stufe 5 --saat 1 --leute 2` (auch Saat 3 und 4): um 17 Uhr auf 3.970 m, um 22 Uhr oben, nachts hinunter. Jede Möglichkeit heißt "Damit fühle ich mich wohl". Keine Warnung zur Uhrzeit. Verdacht, weil mein Programm die Tour ohne die Planung des Spielers startet (Start 7 Uhr). In `Entscheiden/Bergtour.cs` gibt es keine Umkehrzeit, wenn der Gipfel schon beim Start der Rechnung nicht mehr vor dem Dunkel zu schaffen ist. Bitte einmal an der Oberfläche prüfen.
