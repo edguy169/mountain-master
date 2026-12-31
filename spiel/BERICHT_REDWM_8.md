@@ -187,6 +187,7 @@ Gebaut wird in einer Kopie, am Spiel ändert sich nichts. Die Welt ist die Prüf
 - **Nachstellen:** `python3 spiel/redwm/g/liste4_daten.py`: die drei Werte aus `beziehungen_karriere.json` liest niemand. Unter den Anlässen in `daten/beziehungen.json` fehlen sie auch.
 - **Ursache:** offen (vielleicht liefert der Berg diese Anlässe noch nicht).
 - **Wo noch:** Die offene Liste, Zeile 73, nennt nur andere Anlässe.
+- **Dazu (gleiche Art):** Fünf weitere Zeilen derselben Konzepttabelle gibt es im Programm gar nicht: am Wetter gescheitert (0 und +0,5), beim Weitergehen oder Umkehren recht behalten (+5 und +0,5), Leiter hat ein Unglück verhindert (+8 und +4), Leiter redet in die Aufgabe rein (−5 und −8), als Hochträger entdeckt (+8 und +6). Die Arten der Ereignisse (`Folgeart`, `Berganlassart`) kennen sie nicht.
 
 ### F27 · Art 26 · Schwere C · Die 12-Leute-Grenze der Trekkingberge gilt nie
 - **Der Spieler erlebt:** Er kann mit 16 Leuten auf einen Trekkingberg in Nepal, obwohl höchstens 12 erlaubt sind.
@@ -208,6 +209,13 @@ Gebaut wird in einer Kopie, am Spiel ändert sich nichts. Die Welt ist die Prüf
 - **Erwartet (Konzept, Kriegsgebiete):** Partner und Familie raten ab.
 - **Ursache:** Die Gefahrenstufe (`Privatleben.Klingt`) kennt Höhe, Dauer, Wand, Tote, Winter und Alleingang, keinen Krieg.
 - **Wo noch:** alle Kriegsgegenden. Auch der Ärger zu Hause nach der Tour rechnet mit derselben Stufe.
+
+### F30 · Art 26 · Schwere B · Verschollene können nie gefunden werden
+- **Der Spieler erlebt:** Wer in der Welt verschwindet, bleibt für immer verschwunden. Niemand stolpert je über ihn, die Chronik wird nie berichtigt.
+- **Nachstellen:** `red ziel --faelle fund`: Welt mit 1.000 Leuten, 1963 bis 1977. 383 Tote am Berg und 20 Verschollene, im Merkbuch der Liegengebliebenen stehen 0.
+- **Erwartet (Konzept, Verschollene):** Wer auf derselben Route vorbeikommt, findet ihn manchmal, das gilt für alle. Dann erfährt man die Ursache, und eine Erstbesteigung wird berichtigt. Das gilt auch für die vor 1963 Verschwundenen.
+- **Ursache:** Die ferne Welt trägt ihre Toten nicht ins Merkbuch ein (`Fernthema`), und die Regel für vorbeikommende Gruppen (`Verschollene.FernVorbei`) wird nirgends aufgerufen. Die Karriere liest auch nirgends, ob jemand gefunden wurde.
+- **Wo noch:** alle Toten aus fernen Touren, auch die nicht verschollenen. Die Verschollenen von vor 1963 stehen beim Start auch nicht im Merkbuch. Findet der Spieler selbst einen auf einer eigenen Tour, ändert das in Chronik und Nachrichten nichts (nur im Programm gesehen).
 
 ## Verdacht (nicht nachgestellt)
 

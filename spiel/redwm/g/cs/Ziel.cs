@@ -270,6 +270,38 @@ public static partial class Red
                         Console.WriteLine($"    Noshaq {jahr}: {k.Zeit.Sicherheit(b.Id, von)}, Familie sagt {k.Beziehungen.WasSagtDieFamilie(k.Spieler, b.Id, von, von.AddDays(30))}");
                     }
                 }
+                else if (fall == "lehre")
+                {
+                    for (int j = 0; j < 8; j++)
+                    {
+                        var l = k.Bestand.Lebende.Where(p => k.Geld.Beruf(p.Nummer) == MountainMaster.Kern.Karriere.Geld.Berufe.Lehre).ToArray();
+                        foreach (var g in l.GroupBy(p => k.Geld.Lohn(p.Nummer))) Console.WriteLine($"    {k.Heute:yyyy}: Lehrlinge mit Lohn {g.Key} M: {g.Count()}");
+                        for (int t = 0; t < 36 && k.SpielerLebt; t++) { Ohne(k); k.Weiter(10); }
+                    }
+                }
+                else if (fall == "start")
+                {
+                    var namen = k.Regeln.Daten["expeditionen_zum_start"].GetProperty("expeditionen").EnumerateArray().ToArray();
+                    foreach (long saat in new long[] { 1, 2, 3 })
+                    {
+                        var w = Weltprobe.Neu(1000, saat);
+                        var l = w.Fahrten.Alle.Where(f => w.Leute.Startexpedition(f.Nr) is not null).ToDictionary(f => w.Leute.Startexpedition(f.Nr)!.Nummer);
+                        Console.WriteLine($"    Saat {saat}: {l.Count} von {namen.Length} Startexpeditionen");
+                        for (int i = 0; i < namen.Length; i++)
+                        {
+                            var e = namen[i]; int soll = e.GetProperty("kletterer").GetInt32();
+                            Console.WriteLine($"      {e.GetProperty("ziele")[0].GetString()} ({e.GetProperty("team").GetString()}): soll {soll}, " + (l.TryGetValue(i, out var f) ? $"hat {f.Leute.Count}" : "fehlt"));
+                        }
+                    }
+                }
+                else if (fall == "fund")
+                {
+                    var w = Weltprobe.Neu(1000, 1); int ver = 0, berg = 0; var orte = new List<string>();
+                    w.Verteiler.Hoere<Gestorben>("pruefung", m => { if (m.Art == Todesart.Verschollen) { ver++; if (orte.Count < 8) orte.Add($"{w.Bestand[m.Wer].Name} {w.Regeln.Berge[m.Ziel]?.Name} {w.Heute:MM.yyyy}"); } else if (m.Art == Todesart.AmBerg) berg++; });
+                    Weltprobe.Laufe(w, new DateOnly(1978, 1, 1));
+                    Console.WriteLine($"    1963 bis 1977: am Berg tot {berg}, davon nicht eingerechnet: verschollen {ver}; im Merkbuch der Liegenden: {w.Kern.Verschollene.Alle.Count}");
+                    foreach (var o in orte) Console.WriteLine("      " + o);
+                }
                 else if (fall == "herz")
                 {
                     int du = k.Spieler; Ohne(k);
