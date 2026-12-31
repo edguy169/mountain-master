@@ -17,6 +17,10 @@ switch (args[0])
     case "tour": TourGleich.Lauf(int.Parse(args[1]), args.Length > 2 ? args[2] : "", args.Length > 3 ? (Spielweise)int.Parse(args[3]) : Spielweise.Ueberspringen); break;
     case "spur": TourGleich.Spur(args[1], int.Parse(args[2]), int.Parse(args[3]), int.Parse(args[4])); break;
     case "brille": TourGleich.Brille(int.Parse(args[1])); break;
+    case "exp": ExpGleich.Lauf(int.Parse(args[1]), int.Parse(args[2]), int.Parse(args[3])); break;
+    case "expspur": { var f = new (int Kl, int Tr, int Ko, bool Fl)[] { (12, 20, 8, true), (8, 4, 6, true), (4, 0, 8, false), (8, 0, 7, true) }[int.Parse(args[1])]; var sp = new StringWriter(); var r = ExpGleich.Eine(null, int.Parse(args[2]), f.Kl, f.Tr, f.Ko, f.Fl, int.Parse(args[3]), sp); Console.Write(sp); Console.WriteLine($"Ende: oben {r.ObenZahl}, Tote {r.Tote}, Stand {r.Stand}, {r.Spur.Split('|')[0]}"); break; }
+    case "expdiff": { var f = new (int Kl, int Tr, int Ko, bool Fl)[] { (12, 20, 8, true), (8, 4, 6, true), (4, 0, 8, false), (8, 0, 7, true) }[int.Parse(args[1])]; foreach (int nr in args[3].Split(',').Select(int.Parse)) { var a = ExpGleich.Eine(null, nr, f.Kl, f.Tr, f.Ko, f.Fl, -1); var b = ExpGleich.Eine(null, nr, f.Kl, f.Tr, f.Ko, f.Fl, int.Parse(args[2])); var x = a.Spur.Split(' '); var y = b.Spur.Split(' '); int d = 0; while (d < Math.Min(x.Length, y.Length) && x[d] == y[d]) d++; if (a.Spur != b.Spur) Console.WriteLine($"nr {nr}: erster Unterschied {(d < x.Length ? x[d] : "-")} gegen {(d < y.Length ? y[d] : "-")} | oben {a.ObenZahl}/{b.ObenZahl} tot {a.Tote}/{b.Tote}"); } break; }
+    case "expdoppelt": ExpGleich.Doppelt(int.Parse(args[1])); break;
     default: return Weitere.Lauf(args);
 }
 return 0;

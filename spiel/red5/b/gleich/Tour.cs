@@ -16,6 +16,7 @@ public static class TourGleich
 
     public static Mitglied AlsSpieler(Mitglied m, bool sp) => new(m.Geher, m.Wesen) { Karte = m.Karte, Blick = m.Blick, Gemuet = m.Gemuet, Spieler = sp, Ziel = m.Ziel, Rationen = m.Rationen, Familie = m.Familie, Vertraut = m.Vertraut, Mag = m.Mag, Steht = m.Steht, Flaschenplan = m.Flaschenplan, FlascheAbM = m.FlascheAbM };
 
+    public static Action<Mitglied, Berggruppe, Gelaende> Vorher, Nachher;
     public static bool BrillenWeg; public static long[] Blind = new long[2], Gewarnt = new long[2];
     public static Ende Eine(Umkehrtouren.Fall f, int nr, int stufe, int anzahl, bool spieler, Spielweise weise, TextWriter spur = null)
     {
@@ -30,7 +31,7 @@ public static class TourGleich
         var tour = new Bergtour(v, Umkehrtouren.E.Value, Umkehrtouren.G.Value, Umkehrtouren.L.Value, new Tourverlauf { Gegend = t.Gegend, Beginn = tag, BeginnUhr = t.Start, Ausgangspunkt = ziel.Felder[0], Ziellinie = t.Auf }, new Zufall($"tour|{t.Name}|{nr}|{stufe}"));
         tour.Spielweise = weise;
         var gr = new Berggruppe { Auf = Weg.Auf(g, ziel, r, false, steht), Ab = Weg.Auf(g, g.Route(t.Ab)!, r, true, steht), Beginn = tag.ToDateTime(TimeOnly.MinValue).AddHours(t.Start), Nachziehen = t.Wand };
-        gr.Leute.AddRange(leute); tour.Beginne(gr);
+        gr.Leute.AddRange(leute); Vorher?.Invoke(leute[0], gr, g); tour.Beginne(gr);
         int n = 0, fragen = 0, not = 0, gemeldet = 0; var erg = new List<string>();
         while (true)
         {
@@ -40,6 +41,7 @@ public static class TourGleich
             else if (!tour.Schritt()) { if (tour.Frage is null && tour.Notfrage is null) break; }
             for (; gemeldet < tour.Ereignisse.Count; gemeldet++) { var e = tour.Ereignisse[gemeldet]; erg.Add(e.Kennung); spur?.WriteLine($"{e.Tag:dd.MM.} {e.Uhr,5:0.0} {g.Z[e.Feld],5:0} m {e.Kennung,-26} {string.Join(",", e.Beteiligte)}"); }
         }
+        Nachher?.Invoke(leute[0], gr, g);
         if (BrillenWeg) { int i = spieler ? 0 : 1; int nrm = leute[0].Nummer; lock (Blind) { if (leute[0].Koerper.Leiden.Any(x => x.Art.ToString() == "Schneeblindheit") || tour.Meldungen.Any(x => x.ToString().Contains("Schneeblind") && x.ToString().Contains($"= {nrm},"))) Blind[i]++; if (tour.Ereignisse.Any(e => e.Kennung == "berg.sonne_auf_schnee")) Gewarnt[i]++; } }
         return new Ende(tour.Gruppen.Any(x => x.WarOben), leute.Count(l => !l.Lebt), (tour.Gruppen.Max(x => x.Jetzt) - gr.Beginn).TotalHours, string.Join("/", tour.Gruppen.Select(x => x.Stand.ToString()).Order()),
             string.Join(",", leute.Where(l => !l.Lebt).Select(l => l.Koerper.Ursache)), erg.Count(x => x.StartsWith("berg.biwak")), fragen, not, string.Join(" ", erg));

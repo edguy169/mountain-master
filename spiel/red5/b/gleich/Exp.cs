@@ -1,0 +1,73 @@
+// Punkt 5, Expedition: dieselben Leute, dieselbe Saat. Keine Spielerfigur, Spieler als Mitglied, Spieler als Leiter.
+// Aufbau wie kern.tests/Leiten/EverestKarte.Beginne, nur mit wählbarem Platz der Spielerfigur.
+using MountainMaster.Kern;
+using MountainMaster.Kern.Bewegung;
+using MountainMaster.Kern.Entscheiden;
+using MountainMaster.Kern.Leiten;
+using MountainMaster.Kern.Welt;
+using MountainMaster.Tests;
+using MountainMaster.Tests.Leiten;
+using Linie = MountainMaster.Kern.Linien.Linie;
+
+public static class ExpGleich
+{
+    static readonly string[] Teile = { Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, Teil.Steigklemmen, "biwaksack", "schlafsack" };
+    public sealed record Ende(bool Oben, int ObenZahl, int Tote, int Tage, string Stand, int Leute, int Schnell, int Lagerfragen, string Spur, int ZweiterTot);
+
+    public static Ende Eine(Spielkern unbenutzt, int nr, int kletterer, int traeger, int koennen, bool flaschen, int platz, TextWriter aus = null)
+    {
+        using var k = EverestKarte.Kern(); int jahr = int.TryParse(Environment.GetEnvironmentVariable("JAHR"), out var j) ? j : 1963, tage = 75; var beginn = new DateOnly(jahr, 3, 25); k.Kartei.Leeren(); k.VergissKoerper(); k.Wuerfel.Seed(1000003L * nr + 17); k.BaueWelt(jahr, nr + 1); var w = new Zufall($"everest|{nr}"); var linie = Linie.Aus(k.Gelaende!.Route(EverestKarte.Sued)!); double basis = k.Gelaende.Z[linie.Start]; var leute = new List<Mitglied>();
+        for (int i = 0; i < kletterer; i++)
+        {
+            var kl = k.NeuerKletterer(new Vorlage(Schwerpunkt.Hoehe, Vorlagenstufe.SehrGut), jahr).Fertig(k.Kartei, k.Wuerfel); for (int f = 0; f < 10; f++) kl[(Faehigkeit)f] = (int)Math.Clamp(koennen + w.RandInt(-1, 1), 1, 10); if (i == 0) kl[Faehigkeit.Fuehrung] = Math.Max(6, koennen);
+            k.Koerperregeln.BeginneTour(k.Koerper(kl.Nummer), k.Wuerfel, beginn, basis); var m = k.Mitglied(kl.Nummer, Ausstattung.Neueste(k.Welt!.Jahr, Teile), 6); leute.Add(new Mitglied(m.Geher, m.Wesen) { Blick = m.Blick, Karte = m.Karte, Ziel = Zielgewicht.Gross, Vertraut = m.Vertraut, Mag = m.Mag, Spieler = i == platz }); leute[^1].Karte!.Lerne(linie.Felder, 3);
+        }
+        var ht = k.StelleHochtraeger(EverestKarte.Ziel, Spielkern.Hochtraegerwunsch(traeger), basis, beginn, "Nepal"); leute.AddRange(ht); var htn = ht.Select(h => h.Nummer).ToHashSet();
+        var v = k.PlaneExpedition(leute[0].Nummer, leute, htn, linie, beginn, flaschen);
+        if (v is null) return null;
+        var e = k.BeginneExpedition(v, leute, htn, leute[0].Nummer, beginn, tage, 18);
+        var spur = new System.Text.StringBuilder($"Plan {string.Join(",", v.Plan.Hoehen.Select(h => $"{h:0}"))} {v.Plan.Kg:0}kg|"); int fragen = 0, n = 0;
+        while (e.Stand == Expeditionsstand.Laeuft && ++n < 400)
+        {
+            if (e.LagerFrage is { } f) { fragen++; e.Waehle(f.Lager, f.Wege[0]); continue; }
+            if (e.AlleinFrage) { e.GehtAllein(false); continue; }
+            k.RechneTag();
+            spur.Append($"{e.TagNr}:{string.Join("", e.Leute.Select(x => x.M.Lebt ? x.Wo.ToString() : "x"))}/{e.Gipfel.Count} ");
+            aus?.WriteLine($"Tag {e.TagNr,2} {e.Berg.Wetter(e.Heute),-8} {string.Join("", e.Leute.Select(x => x.M.Lebt ? x.Wo.ToString() : "x"))} Gipfel {e.Gipfel.Count}");
+        }
+        return new Ende(e.Oben.Count > 0, e.Oben.Count, e.Leute.Count(x => !x.M.Lebt), e.TagNr, e.Stand.ToString(), e.Leute.Count, e.SchnelleZuege, fragen, spur.ToString(), e.Leute.Count(x => x.Nummer == leute[1].Nummer && !x.M.Lebt));
+    }
+
+    public static void Lauf(int zahl, int welche, int ab)
+    {
+        using var k = EverestKarte.Kern();
+        var faelle = new (int Kl, int Tr, int Ko, bool Fl)[] { (12, 20, 8, true), (8, 4, 6, true), (4, 0, 8, false), (8, 0, 7, true) };
+        var (kl, tr, ko, fl) = faelle[welche];
+        var erg = new Dictionary<int, Ende[]> { [-1] = new Ende[zahl], [1] = new Ende[zahl], [0] = new Ende[zahl] }; var fehler = new List<string>();
+        for (int i = 0; i < zahl; i++)
+        {
+            foreach (int platz in new[] { -1, 1, 0 }) try { erg[platz][i] = Eine(k, ab + i, kl, tr, ko, fl, platz); } catch (Exception x) { fehler.Add($"nr {i} platz {platz}: {x.GetType().Name} {x.Message}"); }
+            if (i % 10 == 9 || i == zahl - 1)
+            {
+                var p = Enumerable.Range(0, i + 1).Where(j => erg[-1][j] is not null && erg[1][j] is not null && erg[0][j] is not null).ToArray();
+                Console.WriteLine($"== Everest {kl}+{tr} Können {ko} Flaschen {fl} ab {ab}: {p.Length} Läufe, {fehler.Count} Fehler");
+                foreach (var (platz, name) in new[] { (-1, "kein Spieler     "), (1, "Spieler Mitglied "), (0, "Spieler Leiter   ") })
+                {
+                    var l = p.Select(j => erg[platz][j]).ToArray(); if (l.Length == 0) continue;
+                    Console.WriteLine($"   {name}: Gipfel {l.Count(x => x.Oben),3}, Leute oben {l.Sum(x => x.ObenZahl),4}, Tote {l.Sum(x => x.Tote),4}, Tage {l.Average(x => x.Tage):0.0}, schnelle Züge {l.Sum(x => x.Schnell)}, Lagerfragen {l.Sum(x => x.Lagerfragen)}, Figur 2 tot {l.Sum(x => x.ZweiterTot)}; wie ohne Spieler {p.Count(j => erg[platz][j].Spur == erg[-1][j].Spur)}");
+                }
+                Console.Out.Flush();
+            }
+        }
+        foreach (var z in fehler.Take(5)) Console.WriteLine("   " + z);
+    }
+
+    public static void Doppelt(int welche)
+    {
+        using var k = EverestKarte.Kern(); var faelle = new (int Kl, int Tr, int Ko, bool Fl)[] { (12, 20, 8, true), (8, 4, 6, true), (4, 0, 8, false), (8, 0, 7, true) }; var (kl, tr, ko, fl) = faelle[welche];
+        var uhr = System.Diagnostics.Stopwatch.StartNew();
+        var a = Eine(k, 1, kl, tr, ko, fl, -1); var b = Eine(k, 2, kl, tr, ko, fl, -1); var c = Eine(k, 1, kl, tr, ko, fl, -1);
+        var x = a.Spur.Split(' '); var y = c.Spur.Split(' '); int d = 0; while (d < Math.Min(x.Length, y.Length) && x[d] == y[d]) d++; if (d < x.Length) Console.WriteLine($"erster Unterschied: {x[d]} gegen {(d < y.Length ? y[d] : "-")}");
+        Console.WriteLine($"gleiche Saat zweimal gleich: {a.Spur == c.Spur}, {uhr.Elapsed.TotalSeconds / 3:0.0} s je Lauf, Tage {a.Tage} oben {a.ObenZahl}");
+    }
+}
