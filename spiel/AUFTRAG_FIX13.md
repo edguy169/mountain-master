@@ -83,3 +83,13 @@ SPIELTEST-2 Teil B ist geprüft und ganz angenommen. Die drei Fragen wie vorgesc
 - **9 liegt in `Teams/Gemeinschaft.cs`:** Es zählen nur die, die früher da waren.
 
 Die Seite „Wo und wann“ bekommt jetzt S6.
+
+## Teil E, was dazukommt (Chat G1)
+
+KARTEN-S 6 ist geprüft und angenommen.
+
+- **22 und 76, Wanderwege, zuerst.** Auf einem Abschnitt, der als Weg eingetragen ist, geht man, man klettert nicht. Ursache suchen: Liegt die Linie neben dem echten Weg, wird sie dorthin verlegt. Ist das Gelände der Karte zu grob für den Weg (Stufen, Serpentinen, Drahtseile), bekommen die Felder auf dem Weg den Wert des Abschnitts, für alle, die den Weg gehen, und nur auf dem Weg. Keine Ausnahme für einzelne Berge. Versicherte Steige (Höllental, Klettersteige) behalten ihre Schwierigkeit. Alle 217 Routen durchgehen, dazu eine Prüfung über alle Karten.
+- **53, Sturzflut** als eigene Art auf den Abenteuerkarten, sie führt nur an Regentagen und kurz danach Wasser. Alle 21 Abenteuer durchsehen. Die Regel im Kern gleich mit.
+- **106:** Alte Spielstände müssen ihre Berge weiter finden.
+- **110:** Mit KARTEN-S 5 entschieden, nur klar jüngere Hütten bekommen ein Baujahr. Einmal prüfen, ob in der Recherche noch welche stehen, die nach 1963 gebaut und nicht eingetragen sind, sonst abhaken.
+- **111:** Cotopaxi berichtigen und die Verdachtsfälle gegen die eigene Recherche halten.
