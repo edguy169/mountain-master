@@ -63,3 +63,12 @@ Grundlage `verfahren/VERLAUF_RECHERCHE.md`, geprüft vom Betreuer. Werkzeug ist 
 4. **Offen (66) und die 197 ohne Angabe:** Der Vermerk heißt ab jetzt „Verlauf unbekannt“ statt „gerade geprüft“, damit niemand glaubt, das sei nachgesehen. Sie bleiben, wie sie sind.
 5. `DIRETTISSIMA.md` neu. Eine Route mit „Verlauf unbekannt“ darf keine Wand als vergeben sperren: Liste dieser Fälle in den Bericht, dazu ein Vorschlag, wie die Karte es dem Spiel sagt.
 6. Kartenprüfungen, Etappenblätter der geänderten Karten, Bilder für Yosemite, Matterhorn und Fitz Roy.
+
+# KARTEN-S 5, Direttissima und Baujahre (31.12.2026, freigegeben, Chat G1)
+
+KARTEN-S 4 ist geprüft und angenommen. Frage 1: ja, beides macht G1. Frage 2: nein, die übrigen zählen weiter.
+
+1. **Unbekannter Verlauf sperrt keine Wand.** Angabe `"verlauf": "unbekannt"` an die 208 Routen, die Abfrage in `spiel/kern/Linien/Direttissima.cs` (`SchonGemacht`) gleich mit. Klettern kann man sie wie bisher.
+2. **Grate zählen nicht als Direttissima** (Merkliste 52, Konzept P193: „durch eine Wand“). Läuft die Route vor allem auf Gratfeldern, ist sie keine. Eine Regel in `Direttissima.Miss`, für bekannte und neue Routen gleich. Prüfen an Stüdlgrat, Ulvetanna Südgrat, Mittellegigrat (nein) und Hasse-Brandler, Japaner-Direttissima (ja).
+3. **Baujahre jüngerer Hütten** (Merkliste 51). Nur klar jüngere: Der Name nennt ein späteres Jahr, oder die Lagerliste sagt „nicht 1963“. Das Jahr aus Lagerliste oder Name, sonst 1964 als „nach 1963“ mit Vermerk im Bericht. Alte Hütten bleiben, wie sie sind.
+4. `DIRETTISSIMA.md` neu, betroffene Prüfungen.
