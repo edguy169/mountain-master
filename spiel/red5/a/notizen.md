@@ -84,3 +84,20 @@ Erster Anlauf mit "Not final" nach Neustart ohne Spielstand (so gewollt), neu ge
 - "1 week" spult auf der Expedition 10 Tage (3.6. -> 13.6., 18.6. -> 28.6.), Code SpielwerteExpedition.cs:131 (woche ? 10). (Art 20)
 - "Someone has died." am 20.7. ohne Namen; Hermann Egli steht erst im Bericht. Text "The mountain is out, in the finest weather" bei Gewitter (berg.pause_nach_tod Nr. 3). (Art 21, 7, 29)
 - "Call it off" -> "No way to go on" (drittes Mal). Spiel 12 fertig.
+
+## Spiel 13 (Saat 113), Mitglied 1. Ziel: will nur mitfahren, einmal Nein sagen und heim (Manaslu, drei starke Leute dazu)
+- In "Single climb" bin ich immer Leiter, keine Mitglied-Rolle wählbar. Nein = "Stay here today", ohne Rückmeldung. Heim = "Cancel this trip" -> alle heim, Bericht "No way to go on". Speichern/Laden gleich. Spiel fertig.
+
+## Spiel 14 (Saat 114), Mitglied 2. Ziel: will am Matterhorn nur mitgehen, einmal Nein sagen und heim (zwei starke Partner)
+- WICHTIG: "Turn back" (weniger als eine Stunde bis unten) -> nächstes Bild 7 Stunden später, 3.907 m hoch. Wieder "Turn back" -> 4.313 m, 7 pm. Dann nur noch "Go on", Gipfel 4 Uhr früh. Nachgestellt mit s14b (gleich). Ursache Entscheidung.cs Aufloesen: will der Spieler umkehren und die anderen weigern sich, nimmt das Spiel "ZusammenDasUngefaehrlichste" aus Sicht des Weigernden. Keine Rückfrage.
+- Auf dem Gipfel wieder zweimal "Stay here". "You leave Matterhorn." während man noch oben ist.
+- Abstieg unten angekommen, Bericht "You were on top and came back down". Spiel fertig.
+
+## Spiel 15 (Saat 115), Mitglied 3. Ziel: will am Tryfan nur mitgehen, einmal Nein sagen und heim
+- "Turn back" um 7 Uhr -> nächstes Bild auf dem Gipfel (482 m). "Domenico shakes a head at every word you say. You are glad to be going down." Wieder übergangen.
+- umkehr.py 7000 90: zu mehreren 24 von 59 "Turn back" endeten höher (bis +1.000 m); allein 0 von 67.
+- Nach "Turn back"/Gipfel Abstieg, unten Bericht. Spiel 15 fertig (Speichern/Laden gleich).
+
+## Spiel 16 (Saat 116), Vorsichtiger 1. Ziel: wartet am Eiger auf gutes Wetter und kehrt bei Zweifel um
+- Ansehen, Beobachten, 5 Tage warten, Set out: "The rescuers have found you alive." im ersten Bild. retter.py: 7 von 13 bei 5 Tagen (mit Ansehen), 0 bei 0 und 2 Tagen. Ursache: Gruppe.beginn bleibt 1.6. (Spielstand), SpielwerteTour.cs:52 / BergtourSuche.cs Verabredet rechnet ab Beginn.
+- "The weather is good for the climb." obwohl Sturm am 3. Tag angesagt und 4 Nächte.

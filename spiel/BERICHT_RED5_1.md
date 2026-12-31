@@ -1,19 +1,19 @@
 # Bericht RED5, Prüfer 1 (der Spieler)
 
-Stand: Zwischenbericht nach 12 von 24 Spielen. Geprüfter Stand: Zweig red5, 6e7076e.
+Stand: Zwischenbericht nach 16 von 24 Spielen. Geprüfter Stand: Zweig red5, 6e7076e.
 
 ## Eine Seite in einfachen Worten
 
 Die wichtigsten Punkte bisher:
 
-1. Wer unterwegs die Route kürzt oder eine eigene Linie malt, steigt beim "Abstieg" erst wieder nach oben, oft bis auf den Gipfel.
-2. Am El Capitan klettert die Figur schwere Stellen ohne Seil, obwohl niemand Free Solo gewählt hat.
-3. Ich klicke "Go on" und das Spiel kehrt um oder trennt die Seilschaft, ohne mich zu fragen.
-4. Wer auf der Expedition vorspult, erfährt nicht, dass seine Leute auf dem Gipfel standen.
-5. Tote auf der Expedition werden teils nie beim Namen genannt. Man liest sie erst im Schlussbericht.
-6. Am Nanga Parbat steht das oberste Lager genau auf dem Gipfel.
-7. Die Essensanzeige der Expedition springt zwischen 72 und 937 Tagen und passt nicht zu den halben Rationen.
-8. Am Knopf stehen ein paar Stunden, danach sind manchmal ein oder zwei Tage vergangen. "1 week" sind zehn Tage.
+1. "Umkehren" wird übergangen. Wer nicht allein ist und umkehren will, wird oft trotzdem weiter nach oben geführt, in Tests in 24 von 59 Fällen, teils 1.000 Höhenmeter.
+2. Wer vor dem Losgehen ein paar Tage auf gutes Wetter wartet, wird beim ersten Schritt von Rettern "gesucht" und "lebend gefunden".
+3. Wer unterwegs die Route kürzt oder eine eigene Linie malt, steigt beim "Abstieg" erst wieder nach oben, oft bis auf den Gipfel.
+4. Am El Capitan klettert die Figur schwere Stellen ohne Seil, obwohl niemand Free Solo gewählt hat.
+5. Ich klicke "Go on" und das Spiel kehrt um oder trennt die Seilschaft, ohne mich zu fragen.
+6. Wer auf der Expedition vorspult, erfährt nicht, dass seine Leute auf dem Gipfel standen. Tote werden teils nie beim Namen genannt.
+7. Am Nanga Parbat steht das oberste Lager genau auf dem Gipfel.
+8. Essensanzeige und Dauerangaben an den Knöpfen stimmen oft nicht. "1 week" sind zehn Tage.
 
 ## Funde
 
@@ -116,7 +116,7 @@ Gipfel um 7 Uhr früh, erster Satz "The light turns yellow, then red, then thin.
 Packseite 24 kg mit 21 Abseilhaken (3,1 kg), am Berg "Backpacks" 20,9 kg ohne sie. Saat 106. Ursache: SpielwertePacken.cs, Rucksaecke zeigt nur Ausrüstungsstücke und Essen. Ob die Haken zum Abseilen noch zählen, ist offen.
 
 ### 22 (C, Art 21 und 29) "Take this way" ohne Änderung
-Danach "You go around it. It costs time", und die Route heißt "Your line" statt "The Nose". Saat 105.
+Danach "You go around it. It costs time", und die Route heißt "Your line" statt "The Nose". Saat 105. Ebenso nach "Go around it" am Eiger: Bericht "Up your own line" (Saat 116).
 
 ### 23 (C, Art 29) Einschätzung beim Routenwechsel passt nicht
 "I can climb this. It looks quiet to me." (schwerste Stelle 8 bis 9), während jede Wahl am Berg "That is too dangerous for me." sagt. Saat 105, zweiter Versuch.
@@ -171,7 +171,7 @@ Die Frage (Rebuild, one camp less, ...) nennt weder Lager noch Höhe noch Grund.
 Saat 112: 3. Juni auf 13. Juni, 18. auf 28. Juni. Ursache: SpielwerteExpedition.cs Zeile 131 (woche = 10). Ohne Expedition sind es 7.
 
 ### 34 (C, Art 29) Selbst abgesagt heißt "No way to go on"
-"Call it off" oder "Cancel this trip", im Bericht steht "How it ended: No way to go on". Saat 110, 111, 112.
+"Call it off" oder "Cancel this trip", im Bericht steht "How it ended: No way to go on". Saat 110, 111, 112, 113.
 
 ### 35 (C, Art 29) "Kein Platz für Lager" stimmt nicht
 Allein mit Trägern am Nanga Parbat: "There is no place for camps on this route." Mit zwei Leuten bekommt dieselbe Route 8 Lager. nanga.py, 3 von 3 Routen.
@@ -186,6 +186,7 @@ Packseite 8 Lager, Karte 5, "0 of 3 camps" (Saat 110). 8 Lager und "0 of 6" (Saa
 - "It is 6 am, and your day is over." (berg.lager_erreicht Nr. 6, ohne Bedingung zur Tageszeit), Saat 111.
 - "The mountain is out, in the finest weather" bei Gewitter (berg.pause_nach_tod Nr. 3), Saat 112.
 - "Lower down you'll recover faster", während ich im Basislager bin. Saat 111.
+- "You leave Matterhorn." während man noch oben steht und "Climb down" wählt. Saat 114.
 - "Stay here" auf einem Gipfel: alle Wahlen "No way.", dazu "A summit is not always a place to stand" auf 450 m. Saat 109.
 
 ### 39 (C, Art 21) Meldungen ohne Bezug
@@ -193,6 +194,25 @@ Packseite 8 Lager, Karte 5, "0 of 3 camps" (Saat 110). 8 Lager und "0 of 6" (Saa
 
 ### 40 (C, Art 20) "Another team" legt ein zweites Team an
 Steht neben "Random team" und liest sich wie "neu würfeln". Danach ist "Next" grau, bis man "Remove this team" findet. Saat 112.
+
+### 41 (A, Art 6) "Turn back" wird übergangen
+- Erlebt: Am Matterhorn "Turn back, less than an hour to get down" gewählt. Nächstes Bild 7 Stunden später auf 3.907 m. Noch einmal "Turn back": 4.313 m. Danach nur noch "Go on" bis zum Gipfel.
+- Nachstellen: Saat 114, Matterhorn Hörnligrat, zwei starke Partner ("Among the best at home" durch zweimal den Pfeil und hinzufügen), "Set out", "Go on", "Turn back", "Turn back". Zweimal gleich. Ebenso Saat 115 (Tryfan, "Turn back" endet auf dem Gipfel) und Saat 116 (Eiger).
+- Gemessen: `python3 spiel/red5/a/umkehr.py 7000 90 0`: zu mehreren 24 von 59 "Turn back" endeten höher. Allein (`... 7000 90 1`): 0 von 67.
+- Erwartet: Ich kehre um, oder ich werde gefragt: nachgeben, darauf bestehen oder allein gehen.
+- Ursache: spiel/kern/Entscheiden/Entscheidung.cs, Aufloesen (etwa Zeile 236 bis 258). Will der Spieler umkehren und weigern sich die anderen, nehmen alle zusammen das "Ungefährlichste" aus Sicht dessen, der sich weigert, meist also weiter.
+- Wo noch: jede Tour zu zweit oder mehr, hinauf. Im Abstieg derselbe Zweig.
+- Vorschlag: Die Wahl des Spielers gilt für ihn selbst immer. Weigern sich andere, fragen.
+
+### 42 (A, Art 29 und 16) Retter beim ersten Schritt
+- Erlebt: 5 Tage auf Wetter gewartet, "Set out". Erstes Bild: "The rescuers are searching for you. The rescuers have found you alive."
+- Nachstellen: Saat 116, Eiger West Flank: zweimal ansehen bzw. beobachten, dreimal "Wait a day", "Set out". `python3 spiel/red5/a/retter.py`: Eiger mit Ansehen und 5 Tagen 7 von 13, ohne Ansehen 2 von 6, bei 0 bis 4 Tagen 0. Snowdonia 0 von 6.
+- Ursache: Die Gruppe behält als Beginn den geplanten Tag (Spielstand: beginn 1.6., jetzt 6.6.), SpielkernTour.cs Zeile 52. BergtourSuche.cs, Verabredet rechnet die Rückkehr ab diesem Beginn.
+- Wo noch: jede Tour, die man nach Wartetagen beginnt, wo es eine Rettung ohne Funk gibt.
+- Vorschlag: Beginn auf den Tag des Losgehens setzen.
+
+### 43 (C, Art 8 und 29) "The weather is good for the climb" trotz Sturm
+4 Nächte geplant, für den dritten Tag ist Sturm angesagt, der Text sagt trotzdem "good for the climb". Saat 116.
 
 ### Verdacht
 - Alle gewürfelten Leute einer Klasse haben dieselben Werte (6 Würfe).
@@ -205,13 +225,13 @@ Steht neben "Random team" und liest sich wie "neu würfeln". Danach ist "Next" g
 
 | Art | Was | Stand |
 |---|---|---|
-| 6 Entscheidung ohne den Spieler | Funde 1, 2, 3, 5, 15, 17, 26 | weiter offen |
+| 6 Entscheidung ohne den Spieler | Funde 1, 2, 3, 5, 15, 17, 26, 41 | 126 "Turn back" automatisch geklickt |
 | 7 Keine Rückmeldung | Funde 16, 18, 27, 28, 30, 37 | Zahl der Klicks folgt am Ende |
-| 8 Folgen vorher unsichtbar | Funde 7, 8, 15, 21, 24, 31, 32 | 559 Klicks mit Dauerangabe verglichen |
+| 8 Folgen vorher unsichtbar | Funde 7, 8, 15, 21, 24, 31, 32, 43 | 559 Klicks mit Dauerangabe verglichen |
 | 12 Läuft, ist aber Unsinn | Funde 3, 4, 7, 10, 29 | 29 Expeditionen auf Lagerhöhen geprüft |
-| 16 Prüfung nach der Zusage | noch nicht fertig geprüft | weiter offen |
+| 16 Prüfung nach der Zusage | Fund 42 | weiter offen |
 | 20 Beschriftung falsch herum | Funde 1, 9, 33, 40 | Einstellungen folgen |
 | 21 Meldung ohne Zusammenhang | Funde 12, 13, 22, 28, 32, 39 | weiter offen |
-| 29 Text passt nicht zur Lage | Funde 2, 6, 11, 14, 16, 19, 20, 23, 25, 30, 31, 34, 35, 36, 38 | 3.000 Sätze folgen |
+| 29 Text passt nicht zur Lage | Funde 2, 6, 11, 14, 16, 19, 20, 23, 25, 30, 31, 34, 35, 36, 38, 42, 43 | 3.000 Sätze folgen |
 
-Speichern und Laden: nach Neustart gleicher Bildschirm in 9 Fällen (Saat 101 bis 105, 107 bis 111). Auf der Expedition lässt sich die Route nicht selbst wechseln, nur in einer Krise. Darum dort nicht geprüft.
+Speichern und Laden: nach Neustart gleicher Bildschirm in 12 Fällen (Saat 101 bis 105, 107 bis 111, 113, 115, 116). Auf der Expedition lässt sich die Route nicht selbst wechseln, nur in einer Krise. Darum dort nicht geprüft. Im Spielteil "Single climb" ist man immer Leiter, eine reine Mitglied-Rolle gibt es nicht. Die drei Mitglied-Spiele habe ich als Mitgehen mit starken Partnern gespielt.
