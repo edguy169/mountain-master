@@ -316,3 +316,18 @@ Nachtrag zu EICHEN-K (28.12.2026, Auftraggeber): K2 bis auf Weiteres nicht eiche
 6. **K2** weiter auslassen, Karten nicht neu rechnen.
 
 Nachtrag zu EICHEN-L (28.12.2026, Auftraggeber): Teams müssen richtig ausgerüstet sein, sonst ist das Eichen schief. Befund beim Betreuer: Keine Expedition hat im Spiel Funk (`Expedition.Funk` wird nirgends gesetzt) und die Expeditionskarte sieht nur den Himmel (`SpielkernLeiten.cs`, keine Wetterquelle übergeben). Das gilt auch für den Spieler. Nach Konzept P176 und P80 einbauen: Große Expeditionen nehmen Funk (Station Basislager, dann großes Lager, Handgeräte, soweit Geld und Träger reichen) und Wetterbericht, Vorsichtige mehr, leichte Zweierteams oft keinen Funk. Die Messteams bekommen dasselbe. Außerdem im Bericht auflisten, welche Ausrüstung die Messteams haben und welche fehlt. Die Auswahl für den Spieler in der Oberfläche nur vormerken.
+
+# Reihenfolge ab der nächsten Runde (Auftraggeber, 31.12.2026)
+
+Gilt für den Expedition Mode und danach noch einmal für den World Mode. Eine Stufe beginnt, wenn die davor steht.
+
+| Stufe | Was | Wie gemessen |
+|---|---|---|
+| 1 Umwelt | Wetter, Schnee, Lawinen, Eis, Steine, Wände, dazu alles Offene aus `ZAHLEN_OFFEN.md` | Ohne Leute, wo es geht (wie oft kommt an dieser Stelle etwas herunter), sonst mit immer demselben Vergleichskletterer (feste Werte, kein Charakterzug) |
+| 2 Fähigkeiten | Alle zehn (Fels, Eis, Ausdauer, Kraft, Höhe, Überleben, Orientierung, Risikoeinschätzung, Nerven, Führung), jede von 1 bis 10 | Nur dieser eine Wert ändert sich. Je Fähigkeit eigene Prüfstrecken, auf denen sie zählen muss (Nerven bei Sturm, nach einem Sturz und ohne Seil, Überleben beim Festsitzen, Orientierung bei Nebel). Verglichen wird mit dem, was die Stufe im Konzept können soll. Die Skala ist nicht gleichmäßig, Elite macht Elite-Zahlen |
+| 3 Eigenschaften | Alle Charakterzüge | Gleiches Können, einmal mit und einmal ohne den Zug, dazu das Gegenteil. Jeder Zug braucht mindestens eine Lage, in der man ihn merkt, ohne 1.000 Läufe zu zählen. Zwei Züge, die immer gleich ausgehen, sind ein Fund |
+| 4 Gegenprobe | Alle Messberge und Ursachen noch einmal | Stufe 2 und 3 verschieben die Berge. Stimmt etwas nicht mehr, wird die Ursache gesucht und nicht an der Umwelt gedreht, bis es passt |
+
+Für den World Mode kommt je Stufe dazu: 1 Preise, Löhne, wie viele Touren und Leute, 2 wie schnell man lernt und verlernt, 3 was der Charakter zuhause ändert (Beziehungen, Geld, Ziele, aufhören), 4 die ganze Welt über 50 Jahre.
+
+**Bekannt:** Waghalsige, Sture und Ehrgeizige unterscheiden sich kaum (EICHEN-L: oben 55, 54, 54 von 100, Tote 1,35, 1,15, 1,38 von 100). Einschätzungsvermögen wirkt zu wenig (EICHEN-K, Punkt 7). Nerven und Überleben hat das Konzept an den Vergleichsrouten noch nicht geprüft.

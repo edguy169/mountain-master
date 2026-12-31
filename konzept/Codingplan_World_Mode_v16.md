@@ -69,7 +69,7 @@ Der World Mode ist die Karriere rund um die Touren aus dem Prototyp. Man fängt 
 | WM7.4 | Deutsche Texte | Alles übersetzen, wenn die englischen Texte feststehen | P330 | keine | WM7.3 |
 | WM8.1 | RED 5 | Zwei Prüfungen, Fehler im Code und Konzept gegen Code. Danach beheben | alle | keine | WM0 bis WM7 |
 | WM8.2 | Probekarrieren | Viele Karrieren und viele Welten bis 2020 laufen lassen, ohne und mit Spieler | P117 | Arbeitspunkte A5, A6, A7, A16, A27, A30, A33, A34, A43, A44, A45, A46, A51 | WM8.1 |
-| WM8.3 | Eichen | Alle Startwerte an echten Zahlen einstellen | A48 | Eichliste in spiel/EICHEN.md | WM8.2 |
+| WM8.3 | Eichen | Alle Startwerte an echten Zahlen einstellen, in vier Stufen (Umwelt, Fähigkeiten, Eigenschaften, Gegenprobe), siehe Ende von `spiel/AUFTRAG_EICHEN.md` | A48 | Eichliste in spiel/EICHEN.md | WM8.2 |
 | WM8.4 | Fertig zum Veröffentlichen | Installer mit allen Karten, Namen prüfen, Updates ohne kaputte Spielstände | P313, P324, A8 (mehr Kletterer aus Nepal und Pakistan), A9, A41 (Sperrjahre), A42 (Urlaub je Land) | keine | WM8.3 |
 
 ## Ablauf
