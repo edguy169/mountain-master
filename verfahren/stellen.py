@@ -86,6 +86,24 @@ def suche(S,s,ziel):
             if w.search(a['name']) and k and min(a['von'],a['bis'])-150<=s['z']<=max(a['von'],a['bis'])+150:return r,int(k[int(np.argmin(np.abs(F['z'][k]-s['z'])))]),[int(x) for x in k],'Abschnitt'
     r=RT[0];K=np.array(r['felder'],dtype=np.int64);i=int(np.argmin(np.abs(F['z'][K]-s['z'])))
     return (r,int(K[i]),None,'Höhe') if abs(F['z'][K[i]]-s['z'])<=60 else None
+def suche_name(S,s,ziel):
+    """Weg A: Die Stelle steht unter ihrem Namen in den Daten, nur an einer anderen Route des Bergs oder bis 250 m höher oder tiefer als in der Liste (so weit sucht auch stellen_lesen.py)"""
+    F=S.F;w=re.compile(s['such'],re.I);RT=[r for r in S.routen if r['ziel']==ziel and r['felder']];nah=lambda z:abs(z-s['z'])<=250;c=[]
+    passt=lambda r:s['route']=='*' or bool(re.search(s['route'],r['name'],re.I) or re.search(s['route'],r['id'],re.I))
+    for r in RT:
+        K=np.array(r['felder'],dtype=np.int64);P=np.stack([F['x'][K],F['y'][K],F['z'][K]*3.],1)
+        for p in r['wegpunkte']:
+            if w.search(p['name']) and nah(p['z']):
+                e=np.linalg.norm((P-np.array([p['x'],p['y'],p['z']*3.]))*[1,1,1/3],axis=1)
+                if e.min()<=150:c.append((not passt(r),0,abs(p['z']-s['z']),(r,int(K[e.argmin()]),None,'Wegpunkt')))
+        for a in r['abschnitte']:
+            k=r['felder'][a['felder_von']:a['felder_bis']+1]
+            if k and w.search(a['name']) and min(a['von'],a['bis'])-250<=s['z']<=max(a['von'],a['bis'])+250:c.append((not passt(r),1,0,(r,int(k[int(np.argmin(np.abs(F['z'][k]-s['z'])))]),[int(x) for x in k],'Abschnitt')))
+    if c:return min(c,key=lambda q:q[:3])[3]
+    for x in S.orte:
+        if x['art']!='gipfel' and w.search(x['name']) and nah(x['z']) and RT and 0<=x['feld']<S.n:
+            r=next((r for r in RT if passt(r)),None)
+            if r and min(np.hypot(F['x'][q]-x['x'],F['y'][q]-x['y']) for q in r['felder'])<1500:return r,int(x['feld']),None,'Ort'
 def schneide(S,r,f,s):
     """schmales Band als eigenes Feld an der Oberkante des Felds f, dort wo die Route ins nächste Feld geht. Rückgabe die neue Nummer oder None"""
     F=S.F;k=r['felder'];i=k.index(f)
@@ -132,7 +150,7 @@ def setze(S,s,r,f,felder,melde):
 LAGER=re.compile(r'\blagerplatz|\bbiwakpl[aä]tz|letzter flacher platz|letztes lager|erstes hohes lager|einziges lager|^lager\b|notunterkunft|biwakschachtel',re.I)
 def ist_lager(s):
     """Die Liste sagt, dass man an dieser Stelle lagern kann"""
-    return s['art']=='Lagerplatz' or any(LAGER.search(s[k]) for k in('was','folge')) and not re.search(r'kaum biwak|platz von lager',s['folge'],re.I)
+    return s['art']=='Lagerplatz' or bool(re.search(r'^lager\b|biwak\b|biwakschachtel',s['name'],re.I)) or any(LAGER.search(s[k]) for k in('was','folge')) and not re.search(r'kaum biwak|platz von lager',s['folge'],re.I)
 def guete(name):return 1 if re.search(r'biwak|bivouac|schneehöhle|eishöhle',name,re.I) else 2      # wie in recherche.py: ein bekanntes Lager ohne Angabe ist ein enger Platz, ein Biwak ein Notbiwak
 def lager_richten(S,J,melde):
     """Güte der Lagerplätze (0 Sitzbiwak, 1 Notbiwak, 2 enger, 3 guter Platz). In einem Teil der Recherche stand dort die Nummer des Lagers oder die Zahl der Betten (KARTEN-S 2). Rückgabe Zahl der berichtigten Orte"""
@@ -155,12 +173,12 @@ def lager_richten(S,J,melde):
     m=F['lager']>3
     if m.any():melde.append('Lagerplatz mit unmöglichem Wert auf %d weiteren Feldern, jetzt enger Platz'%int(m.sum()));F['lager'][m]=2
     return n
-def lager_fehlt(F,orte,stellen=None):
+def lager_fehlt(F,orte):
     """Prüfung: ein Lagerplatz, an dem man nach den Werten nicht lagern kann, oder ein unmöglicher Wert. Rückgabe Namen"""
-    soll={s['name'] for s in (stellen if stellen is not None else SL.lesen()) if ist_lager(s)};aus=['Feld %d: Lagerwert %d'%(f,F['lager'][f]) for f in np.flatnonzero(F['lager']>3)[:5]]
+    aus=['Feld %d: Lagerwert %d'%(f,F['lager'][f]) for f in np.flatnonzero(F['lager']>3)[:5]]
     for x in orte:
         if not 0<=x['feld']<len(F['lager']) or F['lager'][x['feld']]>0:continue
-        if x.get('stelle') and x['name'].split(' (')[0] in {n.split(' (')[0] for n in soll} or x['art']=='lager' and not (x.get('lager')==0 and not re.search(r'asislager',x['name'],re.I)):aus.append(x['name'])      # Güte 0 aus der Recherche ist ein Sitzbiwak
+        if x.get('stelle') and ist_lager(dict(art=x['stelle'],name=x['name'],was=x.get('was') or '',folge=x.get('folge') or '')) or x['art']=='lager' and not (x.get('lager')==0 and not re.search(r'asislager',x['name'],re.I)):aus.append(x['name'])      # Güte 0 aus der Recherche ist ein Sitzbiwak
     return aus
 def lauf(o,projekt=KP,probe=False,nur=False):
     import routen_nachtragen as RN
@@ -170,7 +188,7 @@ def lauf(o,projekt=KP,probe=False,nur=False):
     J=J or {'K':{}};S=RN.Karte(None,d,J);F=S.F;melde=[];n0=S.n
     schon={x['name']:x['feld'] for x in S.orte if x.get('stelle') and x.get('quelle')=='verfahren/stellen' and x.get('eigen')}
     S.orte[:]=[x for x in S.orte if not (x.get('stelle') and x.get('quelle')=='verfahren/stellen')]      # noch einmal gelaufen: alte Markierungen weg
-    for x in S.orte:[x.pop(k,None) for k in ('stelle','was','folge','route','felder','breite_m','laenge_m','engpass','eigen')]
+    for x in S.orte:[x.pop(k,None) for k in ('stelle','was','folge','route','felder','breite_m','laenge_m','engpass','eigen','stelle_name')]
     S.fest=set(np.frombuffer(open(S.O+S.K['stueck']['rand_felder'],'rb').read(),[('feld','<u4'),('a','<u2'),('b','<u2'),('c','<u4')])['feld'].tolist())|{x['feld'] for x in S.orte} if S.K.get('stueck') else {x['feld'] for x in S.orte}
     if 'band' in F:del F['band']
     vorher={k:v.copy() for k,v in F.items()};lg=lager_richten(S,J,melde)
@@ -178,13 +196,25 @@ def lauf(o,projekt=KP,probe=False,nur=False):
         import risse;[melde.append('Riss der Konfig: Feld %d, Haken %d statt %d'%(f,e['risse'],a)) for e,f,a in risse.setzen(F,S.kfg['risse'],S.lokal) if a!=e['risse']]
     b,z=baender(S);F['band']=b;Z=SL.karten();da=[];fehlt=[];offen=[];wert=[]
     namen={k:D['name'] for k,D in Z.items()};ziele={r['ziel'] for r in S.routen}
+    FELS={'Riss','Kamin','Verschneidung','Dach','Platte','Quergang','Fels','Band'};L_=[]
     for s in SL.lesen():
         t=SL.berg(s,namen)
-        if t is None or t not in ziele:continue
-        q=suche(S,s,t)
+        if t is not None and t in ziele:
+            q=suche(S,s,t)
+            if nur and (q is None or q[3]=='Höhe'):n_=suche_name(S,s,t);q=n_+(1,) if n_ else q      # +1: über den Namen gefunden, das Feld muss dazu passen
+            L_.append((s,t,q))
+    if nur:L_.sort(key=lambda q:q[2] is not None and q[2][3]=='Höhe')      # erst, was in den Daten beim Namen steht
+    voll={x['feld']:x['name'] for x in S.orte if x['art']!='gipfel'}
+    for s,t,q in L_:
         if q is None:fehlt.append(s['name']);offen.append((s['name'],s['z'],'keine passende Route oder Höhe auf der Karte'));continue
         if nur and q[3]=='Höhe' and (not s['sicher'] or s['route']=='*'):offen.append((s['name'],s['z'],'Höhe nur geschätzt' if not s['sicher'] else 'keine bestimmte Route'));continue      # unsichere Lagen stehen im Bericht, nicht im Spiel
         mk=next((x for x in S.orte if x['art']=='markant' and not x.get('stelle') and x['name']!=s['name'] and x['name'].startswith(s['name']+' (') and abs(x['z']-s['z'])<120),None)      # derselbe Ort mit langem Namen aus der Recherche
+        if nur and len(q)>4 and s['art'] in FELS-{'Band'} and (F['art'][q[1]]!=2 or F['fels'][q[1]]==0):offen.append((s['name'],s['z'],'das Feld bei diesem Namen passt nicht zur Stelle'));continue
+        q=q[:4]
+        if nur and q[3]=='Höhe':
+            f_=q[1];n_=voll.get(f_)
+            if n_ and not n_.startswith(s['name']):offen.append((s['name'],s['z'],'an dieser Höhe liegt schon '+n_[:50]));continue
+            if s['art'] in FELS and (F['fels'][f_]==0 or F['art'][f_]!=2 and s['art']!='Band') or s['art'] in('Eisfeld','Eisabbruch') and F['eis'][f_]==0 and F['gletscher'][f_]==0:offen.append((s['name'],s['z'],'das Feld an dieser Höhe passt nicht zur Stelle'));continue
         if mk and not nur:mk['name']=s['name']
         r,f,felder,wie=q;e=s['setze'];alt=mk if nur and mk else next((x for x in S.orte if x['name']==s['name'] and abs(x['z']-s['z'])<120 and x['art']!='gipfel'),None)
         if e.get('eisabbruch') or s['art']=='Eisabbruch':
@@ -209,6 +239,7 @@ def lauf(o,projekt=KP,probe=False,nur=False):
         if s['art']=='Eisabbruch' and wie!='Eisabbruch der Konfig':      # die Eiskante selbst: das steilste Eis nahe dem Ort, sonst bleibt das Feld der Route
             c=alt['feld'] if alt else f;m=np.flatnonzero((np.hypot(F['x']-F['x'][c],F['y']-F['y'][c])<250)&(np.abs(F['z']-s['z'])<130)&((F['gletscher']>0)|(F['boden']==5)|(F['boden']==4))&(F['steil']>=48)&(F['eis']>0)&(F['fels']==0))
             if len(m):f=int(m[np.argmax(F['steil'][m].astype(float)-np.hypot(F['x'][m]-F['x'][c],F['y'][m]-F['y'][c])/20)])
+        if nur and wie=='Ort' and not alt:alt=next((x for x in S.orte if x['feld']==f and re.search(s['such'],x['name'],re.I) and not x.get('stelle')),None)
         if nur and alt:f=alt['feld']
         elif alt and alt['feld']!=f and (s['art']=='Eisabbruch' or abs(F['z'][alt['feld']]-s['z'])>40):
             a_=alt['feld']
@@ -222,10 +253,13 @@ def lauf(o,projekt=KP,probe=False,nur=False):
         else:setze(S,s,r,f,felder,melde)
         if ist_lager(s) and F['lager'][f]==0:g_=guete(s['name']+' '+s['was']+' '+s['folge']) if not re.search('hütte',s['name']+s['was'],re.I) else 3;F['lager'][f]=g_;F['h_lager'][f]=1;melde.append('%s: Lagerplatz %d statt 0'%(s['name'],g_))
         if s['art']=='Band' or 'band' in e:F['band'][f]=max(F['band'][f],2 if (F['art'][f]<=1) else 1)
-        x=alt if alt else dict(art='markant',name=s['name'],x=round(float(F['x'][f]),1),y=round(float(F['y'][f]),1),z=s['z'],feld=int(f),hoehe_echt=s['z'],hoehe_modell=round(float(F['z'][f])),baujahr=None,lager=None,unterkunft=None,quelle='verfahren/stellen',herkunft='belegt' if s['sicher'] and wie in('Wegpunkt','Abschnitt') else 'geschätzt')
+        x=alt if alt else dict(art='markant',name=s['name'],x=round(float(F['x'][f]),1),y=round(float(F['y'][f]),1),z=s['z'],feld=int(f),hoehe_echt=s['z'],hoehe_modell=round(float(F['z'][f])),baujahr=None,lager=None,unterkunft=None,quelle='verfahren/stellen',herkunft='belegt' if s['sicher'] and wie in('Wegpunkt','Abschnitt','Ort') else 'geschätzt')
+        if alt and nur and alt.get('stelle'):x=dict(art='markant',name=s['name'],x=x['x'],y=x['y'],z=x['z'],feld=int(f),hoehe_echt=x.get('hoehe_echt'),hoehe_modell=x.get('hoehe_modell'),baujahr=None,lager=None,unterkunft=None,quelle='verfahren/stellen',herkunft='geschätzt');S.orte.append(x)      # ein Ort trägt nur eine Stelle
         x.update(stelle=s['art'],was=s['was'],folge=s['folge'],route=r['id'],**{k:e[k] for k in ('breite_m','laenge_m','engpass','eigen') if k in e})
+        if x['name']!=s['name']:x['stelle_name']=s['name']      # der Ort hieß in der Recherche schon anders und behält seinen Namen
+        voll.setdefault(int(f),s['name'])
         if felder and len(felder)>1:x['felder']=felder
-        if not alt:S.orte.append(x)
+        if not alt and not any(y is x for y in S.orte):S.orte.append(x)
         da.append((s['name'],s['z'],f,wie,{k:int(F[k][f]) for k in ('z','steil','art','baustein','fels','eis','haken','griffe','lager','band','gefahr_law','gefahr_stein','gefahr_serac')}))
     if len(S.F['band'])<S.n:F['band']=np.append(F['band'],np.zeros(S.n-len(F['band']),'u1'))
     if not any(c['name']=='band' for c in S.D.fj['spalten']):S.D.fj['spalten'].append(dict(name='band',typ='u1',von=0,einheit='',herkunft='berechnet'))
@@ -245,7 +279,10 @@ def lauf(o,projekt=KP,probe=False,nur=False):
     Fe=[x for x in ([] if nur else S.pruefe([],set())) if not re.match(r'Form von Feld (%s)$'%'|'.join(str(x['feld']) for x in S.orte),x)] if S.geteilt or melde else []
     if Fe:print('  NEIN',Fe[:8]);return 1
     if not probe:
-        g=S.schreibe(None);t=json.dumps(S.orte,ensure_ascii=False)
+        ix=[os.path.join(os.path.abspath(projekt),'index.json'),d+'massiv.json'];bl=[open(q,'rb').read() for q in ix];g=S.schreibe(None)
+        if nur:
+            for q,b_ in zip(ix,bl):open(q,'wb').write(b_)
+        t=json.dumps(S.orte,ensure_ascii=False)
         if open(d+'orte.json',encoding='utf8').read().strip()!=t:open(d+'orte.json','w',encoding='utf8').write(t);g.append('orte.json')
         print('  geschrieben',len(g),'Dateien')
     print('  JA');return 0
