@@ -1,6 +1,6 @@
 # Auftrag World Mode, die Themen
 
-Stand 31.12.2026. Zeit, Leute, Geld, Beziehungen, Ruhm und Planung sind fertig und geprüft. **Freigegeben ist jetzt Thema 5, Expeditionen** (ganz unten). Danach kommen die Seiten. Plan `konzept/Codingplan_World_Mode_v15.md`, Konzept `konzept/Konzept_v455.txt`.
+Stand 31.12.2026. Zeit, Leute, Geld, Beziehungen, Ruhm und Planung sind fertig und geprüft. **Freigegeben ist jetzt Thema 5, Expeditionen** (ganz unten). Danach kommen die Seiten. Plan `konzept/Codingplan_World_Mode_v16.md`, Konzept `konzept/Konzept_v455.txt`.
 
 ## Für alle Themen
 

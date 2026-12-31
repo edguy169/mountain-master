@@ -61,7 +61,7 @@ Der World Mode ist die Karriere rund um die Touren aus dem Prototyp. Man fängt 
 | WM7.2 | Welt und Archiv | Welt, Berg mit Geschichte, alle Kletterer, eigene Geschichte | P304 | Entwürfe in oberflaeche/ | WM6.2 |
 | WM7.5 | Kindheit als Tutorial | Alle festen Touren von 7 bis 17 wirklich auf der Karte klettern und dabei jede Bedienung selbst lernen, eigene Touren von 15 bis 17, Seiten und Bilder. Auftrag `spiel/AUFTRAG_KINDHEIT.md`, eigener Chat, läuft schon vor den übrigen Seiten | P35, P186, P188 | jugend | WM1.5, S6 |
 | WM7.6 | Führungen selbst spielen | Als Bergführer mit seinen Kunden wirklich auf die Karte gehen oder die Führung überspringen, einstellbar für alle und für jede einzelne. Der Kern rechnet sie schon (Anfrage 42) | P36, P90 | keine | WM7.1, WM5.1 |
-| WM7.3 | Ereignisse zuhause | Liste der Ereignisse durchgehen und Texte auf Englisch schreiben | P40, P230, P258 | keine | WM3 bis WM6 |
+| WM7.3 | Ereignisse zuhause | Liste der Ereignisse durchgehen, fehlende bauen, mit schlichten Arbeitstexten. Die fertigen Texte macht der Textchat | P40, P230, P258 | keine | WM3 bis WM6 |
 | WM7.4 | Deutsche Texte | Alles übersetzen, wenn die englischen Texte feststehen | P330 | keine | WM7.3 |
 | WM8.1 | RED 5 | Zwei Prüfungen, Fehler im Code und Konzept gegen Code. Danach beheben | alle | keine | WM0 bis WM7 |
 | WM8.2 | Probekarrieren | Viele Karrieren und viele Welten bis 2020 laufen lassen, ohne und mit Spieler | P117 | Arbeitspunkte A5, A6, A7, A16, A27, A30, A33, A34, A43, A44, A45, A46, A51 | WM8.1 |
@@ -86,10 +86,14 @@ Entschieden am 24.12.2026. Statt sechs Wellen gibt es acht Themen mit je einem C
 | EICHEN-D | 1 Chat | Berge eichen, letzte Runde | nach den Karten und FIX-9 |
 | Zweite Themen | 3 Chats | Beziehungen, Ruhm, Planung (`spiel/AUFTRAG_WM_THEMEN.md`) | freigegeben am 26.12.2026 |
 | RED 4 | 2 Prüfungen | Beziehungen, Ruhm und Planung, Fehler im Code und Konzept gegen Code. Danach beheben (vom Auftraggeber am 25.12.2026 entschieden) | wenn die drei Themen angenommen sind |
-| Letzte Themen | 2 Chats | Expeditionen, Seiten | nach RED 4 |
+| FIX-11 | WM-ZEIT | Funde aus RED 4 | fertig und angenommen am 31.12.2026 |
+| **7 Letzte Themen** | mehrere Chats | Expeditionen (WM4), Seiten (WM7.1, WM7.2, WM7.6) und Ereignisse zuhause (WM7.3) mit schlichten Arbeitstexten | Expeditionen freigegeben am 31.12.2026. Seiten, sobald S4e und S6 fertig sind |
 | Prüfer | 1 Chat | setzt laufend zusammen, testet das Ganze, schreibt auf, was rot ist und wem es gehört | mit den Themen |
 | Abnahme | Betreuer | prüft, legt Fragen vor | danach |
-| Schluss | | WM7.3, WM8.1 bis WM8.4, WM7.4 | nacheinander |
+| Texte | der Chat, der die Texte am Berg überarbeitet | Alle Texte des World Mode, Englisch und Deutsch (WM7.4 und der Textteil von WM7.3), nach `spiel/TEXTREGELN.md` | nach den Texten am Berg |
+| **8 Schluss** | | In dieser Reihenfolge: RED für das Ganze und beheben (WM8.1), Welt eichen (WM8.3), Probekarrieren (WM8.2), zuletzt fertig zum Veröffentlichen mit Installer und Updates (WM8.4) | erst, wenn der Expedition Mode fertig geeicht ist. Er ist die Voraussetzung für die Welt |
+
+Geändert am 31.12.2026 (Auftraggeber): Seiten und Ereignisse zuhause gehören zu Schritt 7, die Texte in beiden Sprachen macht der Textchat, Schritt 8 wartet auf das Eichen des Expedition Mode.
 
 | Thema | Ordner in spiel/kern/Karriere/ | Pakete in dieser Reihenfolge |
 | --- | --- | --- |
