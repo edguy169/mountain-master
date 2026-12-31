@@ -93,6 +93,7 @@ def spiele(saat, aus):
     finally:
         g.ende()
 
-with open(sys.argv[1], 'a') as aus:
-    for saat in range(int(sys.argv[2]), int(sys.argv[2]) + int(sys.argv[3])):
-        spiele(saat, aus); aus.flush()
+if __name__ == '__main__':
+    with open(sys.argv[1], 'a') as aus:
+        for saat in range(int(sys.argv[2]), int(sys.argv[2]) + int(sys.argv[3])):
+            spiele(saat, aus); aus.flush()

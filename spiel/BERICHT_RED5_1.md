@@ -1,17 +1,19 @@
 # Bericht RED5, Prüfer 1 (der Spieler)
 
-Stand: Zwischenbericht nach 8 von 24 Spielen. Geprüfter Stand: Zweig red5, 6e7076e.
+Stand: Zwischenbericht nach 12 von 24 Spielen. Geprüfter Stand: Zweig red5, 6e7076e.
 
 ## Eine Seite in einfachen Worten
 
 Die wichtigsten Punkte bisher:
 
-1. Wer unterwegs die Route kürzt, steigt beim "Abstieg" erst wieder nach oben, oft bis fast auf den Gipfel.
+1. Wer unterwegs die Route kürzt oder eine eigene Linie malt, steigt beim "Abstieg" erst wieder nach oben, oft bis auf den Gipfel.
 2. Am El Capitan klettert die Figur schwere Stellen ohne Seil, obwohl niemand Free Solo gewählt hat.
 3. Ich klicke "Go on" und das Spiel kehrt um oder trennt die Seilschaft, ohne mich zu fragen.
-4. Am Knopf stehen ein paar Stunden, danach sind manchmal ein oder zwei Tage vergangen.
-5. Vom El Capitan geht es über dieselbe schwere Wand zurück, obwohl es leichte Wege nach unten gibt.
-6. Ein Wanderweg auf die Zugspitze verlangt Klettern bis Stufe 7 und gilt als zu schwer.
+4. Wer auf der Expedition vorspult, erfährt nicht, dass seine Leute auf dem Gipfel standen.
+5. Tote auf der Expedition werden teils nie beim Namen genannt. Man liest sie erst im Schlussbericht.
+6. Am Nanga Parbat steht das oberste Lager genau auf dem Gipfel.
+7. Die Essensanzeige der Expedition springt zwischen 72 und 937 Tagen und passt nicht zu den halben Rationen.
+8. Am Knopf stehen ein paar Stunden, danach sind manchmal ein oder zwei Tage vergangen. "1 week" sind zehn Tage.
 
 ## Funde
 
@@ -21,7 +23,7 @@ Die wichtigsten Punkte bisher:
 - Erwartet: Ich gehe von hier nach unten.
 - Bekommen: Erst hinauf, dann hinunter. Bericht "Top of the route a spot at 790 m", 18 Tage bei 2 Tagen Essen.
 - Ursache: spiel/kern/Seiten/Spiel/SpielkernTour.cs, Hinueber (Zeile 27 bis 36). Für eine Linie ohne festen Namen wird nur die höchste erreichbare Stelle des leichten Wegs genommen (Abbruch nach dem ersten Treffer von oben), nicht die nächste.
-- Wo noch: LenkeUm und der Start mit selbst gemalter Linie nutzen dieselbe Stelle. Eigene Linien prüfe ich noch beim Entdecker.
+- Wo noch: LenkeUm und der Start mit selbst gemalter Linie nutzen dieselbe Stelle. Bestätigt mit eigener Linie: Saat 109, Tryfan, 41 m gemalt, Abstieg von 449 m über den Gipfel auf 917 m.
 - Vorschlag: Unter allen erreichbaren Stellen den kürzesten Weg nach unten nehmen, auch den eigenen Weg zurück.
 
 ### 2 (A, Art 6 und 29) Free Solo ohne Wahl
@@ -132,6 +134,66 @@ Der laufende Stand ist ohne Rückfrage weg. Saat 106.
 ### 26 (C, Art 6) Profil ansehen macht älter
 "Profile", "Edit", ohne Änderung bis "Done": Alter 30 wird 31 (Saat 312), 29 wird 30 (Saat 105). Bei Saat 311 nicht.
 
+### 27 (B, Art 7) Vorspulen verschluckt den Gipfelerfolg
+- Erlebt: "Until something happens" springt von 9. auf 13. Mai. Dass Harold und Susumu am 11. oben waren, erfahre ich nie. Die Meldung kommt am 12. Mai.
+- Nachstellen: Saat 111, Annapurna, Mai 1975, With porters, Random team. Zweimal derselbe Spielstand: mit "Until something happens" kein Gipfelsatz im ganzen Protokoll, mit "1 day" am 12. Mai "Harold and Susumu were on the top at 1 pm".
+- Ursache: spiel/kern/Leiten/ExpeditionLager.cs, Weiter (etwa Zeile 270 bis 282). Ein Gipfel ist kein Grund anzuhalten, und gezeigt wird nur der letzte Tag.
+- Wo noch: alle Meldungen eines übersprungenen Tages, soweit sie kein Haltegrund sind. "1 week" läuft durch dieselbe Schleife (nicht einzeln nachgestellt).
+- Vorschlag: Beim Gipfel anhalten oder die Meldungen aller übersprungenen Tage zeigen.
+
+### 28 (B, Art 21 und 7) Tote ohne Namen
+- Erlebt: "Someone has died." ohne Namen. Wer es war, steht erst im Schlussbericht.
+- Nachstellen: Saat 112, Nanga Parbat, am 20. Juli (Hermann Egli). Saat 111: beim letzten Klick "Keep going down" sterben Berichten nach drei Leute (Jae-hyun, Toru, Tenzing), vorher nie gemeldet.
+- Erwartet: Name und Ursache, sobald das Basislager davon weiß.
+- Ursache: offen.
+
+### 29 (B, Art 12) Hochlager auf dem Gipfel
+- Erlebt: Lagerliste "Camp 8 8,117 m", darüber "Nanga Parbat 8,117 m".
+- Nachstellen: `python3 spiel/red5/a/nanga.py`. Beide Nanga-Routen mit Lagern (Rakhiot, Diamir). Auch Saat 112.
+- Wo noch: nicht bei Everest, K2, Manaslu, Dhaulagiri (je ein bis zwei Routen) und nicht in 29 gewürfelten Expeditionen an 23 Bergen (gipfellager.py).
+- Ursache: offen.
+
+### 30 (B, Art 29 und 7) Gipfelgruppe besteht nur aus mir und steht still
+- Erlebt: "Nobody else is coming along any more. Do you go on alone?", obwohl alle neun ausgeruht sind und weiterarbeiten. Danach 12 Tage lang "The summit team is on its way", während ich im Basislager raste und "Nothing to do for you today" lese.
+- Nachstellen: Saat 110, Everest South Col, Siege, Mai 1975, Random team, am 16. Mai.
+- Ursache: spiel/kern/Leiten/ExpeditionMorgen.cs Zeile 182: ist gerade nur der Leiter gipfelbereit, gilt das als "niemand sonst kommt mit". Warum er dann nicht losgeht, ist offen.
+
+### 31 (B, Art 29 und 8) Essensanzeige führt in die Irre
+- Erlebt: "Supplies, Food 911 days" in einer Expedition von 88 Tagen, gleichzeitig "From now on there are half rations" und Hochlager mit 0 oder 1 Tag. Der Wert springt: 106, 475, 937, 467, 911, 415 Tage (Saat 111), 99, 617, 228, 72 (Saat 110), 117, 262, 431, 115 (Saat 112).
+- Ursache: ExpeditionLager.cs Zeile 14: Tage = Vorrat geteilt durch die Leute, die gerade dort sind (bei niemandem: für einen).
+- Wo noch: jede Expedition, auch jedes einzelne Lager in der Liste.
+- Vorschlag: Tage für die ganze Mannschaft rechnen.
+
+### 32 (C, Art 8 und 21) "A camp is gone" ohne Angabe
+Die Frage (Rebuild, one camp less, ...) nennt weder Lager noch Höhe noch Grund. Saat 111: zwei Lager sind zerstört (4.714 und 5.965 m), gemeldet wird nur "Camp 1 is gone", das zweite fehlt stillschweigend. Saat 112 dieselbe Frage zweimal.
+
+### 33 (C, Art 20) "1 week" sind zehn Tage
+Saat 112: 3. Juni auf 13. Juni, 18. auf 28. Juni. Ursache: SpielwerteExpedition.cs Zeile 131 (woche = 10). Ohne Expedition sind es 7.
+
+### 34 (C, Art 29) Selbst abgesagt heißt "No way to go on"
+"Call it off" oder "Cancel this trip", im Bericht steht "How it ended: No way to go on". Saat 110, 111, 112.
+
+### 35 (C, Art 29) "Kein Platz für Lager" stimmt nicht
+Allein mit Trägern am Nanga Parbat: "There is no place for camps on this route." Mit zwei Leuten bekommt dieselbe Route 8 Lager. nanga.py, 3 von 3 Routen.
+
+### 36 (C, Art 29) Zahl der Lager widerspricht sich
+Packseite 8 Lager, Karte 5, "0 of 3 camps" (Saat 110). 8 Lager und "0 of 6" (Saat 111), "0 of 4" (Saat 112).
+
+### 37 (C, Art 7) Sturmfrage ohne Rückmeldung
+"Go out and secure the tents" gewählt: nichts passiert sichtbar, am selben Datum kommt dieselbe Frage wieder, das Ergebnis liest man erst einen Tag später. Saat 111. Darüber steht "nobody can go out".
+
+### 38 (C, Art 29) Sätze passen nicht zu Uhrzeit, Wetter, Ort
+- "It is 6 am, and your day is over." (berg.lager_erreicht Nr. 6, ohne Bedingung zur Tageszeit), Saat 111.
+- "The mountain is out, in the finest weather" bei Gewitter (berg.pause_nach_tod Nr. 3), Saat 112.
+- "Lower down you'll recover faster", während ich im Basislager bin. Saat 111.
+- "Stay here" auf einem Gipfel: alle Wahlen "No way.", dazu "A summit is not always a place to stand" auf 450 m. Saat 109.
+
+### 39 (C, Art 21) Meldungen ohne Bezug
+"Shigeru refuses." ohne was. "Someone is sick." ohne Namen. "A group is back in base camp." ohne welche. "They have picked you." ohne wozu. Träger mit gleichen Namen nicht zu unterscheiden. Saat 110, 111.
+
+### 40 (C, Art 20) "Another team" legt ein zweites Team an
+Steht neben "Random team" und liest sich wie "neu würfeln". Danach ist "Next" grau, bis man "Remove this team" findet. Saat 112.
+
 ### Verdacht
 - Alle gewürfelten Leute einer Klasse haben dieselben Werte (6 Würfe).
 - "New: First free ascent of the route", obwohl "Free climbing: No".
@@ -144,12 +206,12 @@ Der laufende Stand ist ohne Rückfrage weg. Saat 106.
 | Art | Was | Stand |
 |---|---|---|
 | 6 Entscheidung ohne den Spieler | Funde 1, 2, 3, 5, 15, 17, 26 | weiter offen |
-| 7 Keine Rückmeldung | Funde 16, 18 | Zahl der Klicks folgt am Ende |
-| 8 Folgen vorher unsichtbar | Funde 7, 8, 15, 21, 24 | 559 Klicks mit Dauerangabe verglichen |
-| 12 Läuft, ist aber Unsinn | Funde 3, 4, 7, 10 | weiter offen |
+| 7 Keine Rückmeldung | Funde 16, 18, 27, 28, 30, 37 | Zahl der Klicks folgt am Ende |
+| 8 Folgen vorher unsichtbar | Funde 7, 8, 15, 21, 24, 31, 32 | 559 Klicks mit Dauerangabe verglichen |
+| 12 Läuft, ist aber Unsinn | Funde 3, 4, 7, 10, 29 | 29 Expeditionen auf Lagerhöhen geprüft |
 | 16 Prüfung nach der Zusage | noch nicht fertig geprüft | weiter offen |
-| 20 Beschriftung falsch herum | Funde 1, 9 | Einstellungen folgen |
-| 21 Meldung ohne Zusammenhang | Funde 12, 13, 22 | weiter offen |
-| 29 Text passt nicht zur Lage | Funde 2, 6, 11, 14, 16, 19, 20, 23, 25 | 3.000 Sätze folgen |
+| 20 Beschriftung falsch herum | Funde 1, 9, 33, 40 | Einstellungen folgen |
+| 21 Meldung ohne Zusammenhang | Funde 12, 13, 22, 28, 32, 39 | weiter offen |
+| 29 Text passt nicht zur Lage | Funde 2, 6, 11, 14, 16, 19, 20, 23, 25, 30, 31, 34, 35, 36, 38 | 3.000 Sätze folgen |
 
-Speichern und Laden: nach Neustart gleicher Bildschirm in 7 Fällen (Saat 101 bis 105, 107, 108).
+Speichern und Laden: nach Neustart gleicher Bildschirm in 9 Fällen (Saat 101 bis 105, 107 bis 111). Auf der Expedition lässt sich die Route nicht selbst wechseln, nur in einer Krise. Darum dort nicht geprüft.

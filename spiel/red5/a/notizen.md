@@ -49,3 +49,38 @@ routenfelder.py und wege.py hatten felder.mmf falsch gelesen (ohne Byte-Ebenen).
 - Verirrt bei 405 m, Essen "Nothing left", Satz "Half portions. The soup is the same..." (Art 29).
 - "Bivouac until morning about 18/19 hours" um 8/9 Uhr früh (= Fund 10).
 - Kill/Neu laden gleich.
+
+## Spiel 9 (Saat 109), Entdecker 3. Ziel: nur die ersten 41 m einer eigenen Linie und heim
+- Fund 1 bestätigt für eigene Linien: von 449 m führt der Abstieg über den Gipfel (917 m), 4 Stunden. Bild lauf/s09b.
+- Oben alle drei Wahlen "No way.", auch "Stay here". Text "You are on top... A summit is not always a place to stand" bei 450 m (Art 29).
+- Kill/Neu laden gleich.
+
+## Spiel 10 (Saat 110), Leiter 1. Ziel: zehn Leute mit Trägern auf den Everest bringen (Siege, Mai)
+- Packseite: 8 Lager. Karte: 5 Lager. Planung: "Camps 5". Fortschritt: "0 of 3 camps". (Art 29)
+- Träger mit gleichem Namen (Binod, Mingma Tenzing, Mingma je zweimal). (Art 21)
+- "Someone is sick." ohne Namen und ohne Knopf, über Tage. (Art 21)
+- "Food" springt: 99, 617, 484, 228, 323, 139, 129, 77, 72, 65 Tage. "Camp 1 Food for 265 days" bei Vorrat 65. (Art 29)
+- 16.5.: "Nobody else is coming along any more. Do you go on alone?" Alle ausgeruht, keiner BleibtUnten/Heim im Spielstand. Nach "I go on alone" arbeiten alle weiter. Ursache ExpeditionMorgen.cs Zeile 182 (kl.Count==1, nur der Leiter gilt gerade als gipfelbereit). (Art 29, 16)
+- 17.5. bis 29.5.: "The summit team is on its way" + "Nothing to do for you today". Gipfelgruppe laut Spielstand nur [1] = ich, ich raste im Basislager. 12 Tage nichts. (Art 29, 7)
+- "Call them back", "Cancel this trip", "Yes, we go home" -> Bericht "How it ended: No way to go on". (Art 29, 20)
+- Kill/Neu laden gleich.
+
+## Spiel 11 (Saat 111), Leiter 2. Ziel: will mit Trägern die Annapurna geordnet besteigen (April, With porters, Random team)
+Erster Anlauf mit "Not final" nach Neustart ohne Spielstand (so gewollt), neu gespielt (s11b bis s11f), Ablauf gleich.
+- Essen "911 Tage" (Vorräte Basislager), während "Ab jetzt halbe Rationen" kommt und Hochlager 0 bis 1 Tag haben. Basislager-Tage = Vorrat / Leute, die gerade dort sind (ExpeditionLager.cs:14), darum 72 bis 937 Tage Sprünge.
+- "You are at Camp 1. It is 6 am, and your day is over." (berg.lager_erreicht Nr. 6 ohne Tageszeit-Bedingung)
+- Sturmfrage "Go out and secure the tents" + "nobody can go out". Nach der Antwort keine Rückmeldung, dieselbe Frage kommt am selben Datum wieder, Ergebnistext erst einen Tag später (s11c, s11d).
+- "Shigeru refuses. Politely, but it is a no." ohne zu sagen was.
+- "A camp is gone." Frage (s11e) nennt kein Lager. Zwei Lager zerstört (4714 und 5965 m), gemeldet nur "Camp 1 is gone", Lager 3 fehlt still. Spielstand s11_lagerfrage.
+- "Lower down you'll recover faster" während ich im Basislager bin.
+- WICHTIG (s11f): Harold und Susumu auf dem Gipfel, Meldung 12.5. Mit "Until something happens" wird der Tag übersprungen, keine Meldung (kern.jsonl s11e: 0 Gipfelsätze). Tag für Tag kommt "Harold and Susumu were on the top at 1 pm". Haltegrund für Gipfel fehlt (ExpeditionLager.cs:268-282, ExpeditionMorgen).
+- s11f Ende: "A camp is gone" Frage kommt mehrmals. "Call it off" -> Bericht "How it ended: No way to go on" (wie Spiel 10). Ein Klick "Keep going down" springt bis zum Bericht; Jae-hyun, Toru, Tenzing Gyaltsen (icefall) stehen nur dort, nie vorher gemeldet (kern.jsonl). Spiel 11 fertig.
+
+## Spiel 12 (Saat 112), Leiter 3. Ziel: will mit großem Team auf den Nanga Parbat und alle heil zurückbringen
+- Teamseite: "Another team" neben "Random team" legt ein ZWEITES Team an (nicht "anderes Team würfeln"). "Team 2 has nobody yet", Next grau. (Art 20)
+- Oberstes Lager = Gipfel: "Camp 8 8,117 m" und "Nanga Parbat 8,117 m". nanga.py: beide Nanga-Routen mit Lagern so, Everest/K2/Manaslu/Dhaulagiri nicht. gipfellager.py (29 Expeditionen, 23 Berge): kein weiterer. (Art 12)
+- Nur ich am Nanga Parbat: "There is no place for camps on this route. Go as one rope team instead?", mit zwei Leuten dieselbe Route 8 Lager. (Art 29)
+- "0 of 4 camps" bei 8 Lagern.
+- "1 week" spult auf der Expedition 10 Tage (3.6. -> 13.6., 18.6. -> 28.6.), Code SpielwerteExpedition.cs:131 (woche ? 10). (Art 20)
+- "Someone has died." am 20.7. ohne Namen; Hermann Egli steht erst im Bericht. Text "The mountain is out, in the finest weather" bei Gewitter (berg.pause_nach_tod Nr. 3). (Art 21, 7, 29)
+- "Call it off" -> "No way to go on" (drittes Mal). Spiel 12 fertig.
