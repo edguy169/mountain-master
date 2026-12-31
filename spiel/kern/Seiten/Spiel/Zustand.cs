@@ -100,6 +100,9 @@ public sealed class Tourstand
     public Abenteuerstandseite? Abenteuer { get; set; }
     /// <summary>Gerade läuft nur eine Erkundung, die eigentliche Tour kommt danach.</summary>
     public bool Erkundet { get; set; }
+    /// <summary>So viele Tage haben sie diese Route am Seil eingeübt (P71).</summary>
+    public int Geuebt { get; set; }
+    public string GeuebtRoute { get; set; } = "";
     /// <summary>Sie sehen sich den Berg erst an und haben noch keine Route.</summary>
     public bool OhneRoute { get; set; }
     /// <summary>Unten wird gerade für diese neue Linie gepackt. Sie gilt erst, wenn das fertig ist.</summary>

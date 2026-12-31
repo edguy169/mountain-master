@@ -64,14 +64,20 @@ public sealed partial class Spielwerte
 
     // ---- Warten, beobachten, erkunden, bevor es losgeht -------------------------------------------------------------------------------------------------------
 
-    private const int Los = 0, Warten = 1, Glas = 2, Zuschauen = 3, Erkunden = 4;
+    private const int Los = 0, Warten = 1, Glas = 2, Zuschauen = 3, Erkunden = 4, Einueben = 5;
     private MountainMaster.Kern.Linien.Aussichtsplatz? Aussichtspunkt => Gruppe is { } g && g.Leute.First(l => l.Nummer == _t.Ich) is { Lebt: true } ich && g.Lebende.Count() > 1 ? _kern.Aussicht(ich, _kern.Ansicht.LinieAus(Planlinie), g.Feld, Tourtag).FirstOrDefault() : null;
     /// <summary>Was man am Ausgangspunkt tun kann. Was nichts bringt, steht nicht da.</summary>
     private List<int> Unten()
     {
-        var l = new List<int> { Los, Warten }; if (Gruppe is not { } g || _kern.Bergtour is not { } t) return l; if (t.KannSpaehen(g) == Spaehgrund.Geht && g.Leute.First(x => x.Nummer == _t.Ich).Karte is { } k && _kern.Ansicht.LinieAus(Planlinie).Unbekannte(k) >= 0) l.Add(Glas); if (t.KannSpaehen(g, Spaehart.Zuschauen) == Spaehgrund.Geht) l.Add(Zuschauen); if (Aussichtspunkt is not null) l.Add(Erkunden); return l;
+        var l = new List<int> { Los, Warten }; if (Gruppe is not { } g || _kern.Bergtour is not { } t) return l; if (Wandziel && GeuebtHier < 30) l.Add(Einueben); if (t.KannSpaehen(g) == Spaehgrund.Geht && g.Leute.First(x => x.Nummer == _t.Ich).Karte is { } k && _kern.Ansicht.LinieAus(Planlinie).Unbekannte(k) >= 0) l.Add(Glas); if (t.KannSpaehen(g, Spaehart.Zuschauen) == Spaehgrund.Geht) l.Add(Zuschauen); if (Aussichtspunkt is not null) l.Add(Erkunden); return l;
     }
-    private static readonly string[] Untentexte = { "seite.spiel_los", "seite.spiel_warten", "seite.spiel_fernglas", "seite.spiel_zuschauen", "seite.spiel_erkunden" };
+    private static readonly string[] Untentexte = { "seite.spiel_los", "seite.spiel_warten", "seite.spiel_fernglas", "seite.spiel_zuschauen", "seite.spiel_erkunden", "seite.spiel_einueben" };
+    private string Uebungsroute => Planlinie.Route ?? string.Join(',', Planlinie.Felder);
+    private int GeuebtHier => _t.GeuebtRoute == Uebungsroute ? _t.Geuebt : 0;
+    private void UebeEin()
+    {
+        if (GeuebtHier == 0 || Gruppe is not { } g) return; double punkte = _kern.Unterwegs.Regeln.Punkte.Geuebt(new Bewegung.Einuebung(GeuebtHier, true)); foreach (var l in g.Leute) l.Geher.Eingeuebt = Math.Max(l.Geher.Eingeuebt, punkte);
+    }
     private string TuUnten(int was)
     {
         if (Gruppe is not { } g || _kern.Bergtour is not { } t) return Seitennamen.Expedition; var tag = Tourtag;
@@ -81,6 +87,8 @@ public sealed partial class Spielwerte
             case Warten: t.WarteUnten(g, 1); break;
             case Glas: case Zuschauen: var (_, klar) = t.Spaehe(g, was == Glas ? Spaehart.Fernglas : Spaehart.Zuschauen); _t.Tagebuch.Add(new(tag, 12, T(klar > 0 ? was == Glas ? "seite.spiel_tag_fernglas" : "seite.spiel_tag_zugeschaut" : "seite.spiel_tag_nichts_gesehen"))); break;
             case Erkunden: return Erkunde();
+            // ANNAHME: Das Seil hängt dafür von oben, ein Tag am Seil zählt als ein Tag geübt
+            case Einueben: _t.Geuebt = GeuebtHier + 1; _t.GeuebtRoute = Uebungsroute; t.WarteUnten(g, 1); UebeEin(); break;
         }
         BisHeute(Tourtag); return g.Lebende.Any(l => l.Nummer == _t.Ich) ? Seitennamen.Expedition : Beende();
     }
