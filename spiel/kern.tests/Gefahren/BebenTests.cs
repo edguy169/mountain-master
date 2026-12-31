@@ -143,13 +143,20 @@ public static class BebenTests
     [Pruefung]
     public static void Auf_der_Expedition()
     {
-        int schluss = 0, zahl = 0, gefragt = 0, weg = 0; for (int i = 0; i < 10; i++)
+        int schluss = 0, zahl = 0, gefragt = 0, weg = 0, ruhen = 0; var feld = typeof(Bebenregeln).GetField("_stark", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)!;
+        for (int i = 0; i < 14; i++)
         {
-            bool spieler = i % 5 == 4; using var k = TeamHilfe.Kern(1966, 20 + i); var tag = new DateOnly(1966, 7, 4); var leute = TeamHilfe.Leute(k, 5, 6).Select((n, j) => { var m = k.Mitglied(n, Ausstattung.Neueste(k.Welt!.Jahr, BewegungHilfe.Alles)); return j == 0 && spieler ? new Mitglied(m.Geher, m.Wesen) { Karte = m.Karte, Blick = m.Blick, Spieler = true, Ziel = Zielgewicht.Gross } : m; }).ToArray(); var ht = new HashSet<int>();
+            // Bei den letzten geht alles ab, was abgehen kann, damit auch Lager getroffen werden
+            bool alles = i >= 10, spieler = i % 5 == 4; using var k = TeamHilfe.Kern(1966, 20 + i); var regeln = k.Welt!.Beben; var echt = (Bebenregeln.Werte)feld.GetValue(regeln)!; if (alles) feld.SetValue(regeln, echt with { Hang = new[] { 1.0, 1, 1, 1 }, Eis = 1 }); try { var tag = new DateOnly(1966, 7, 4); var leute = TeamHilfe.Leute(k, 5, 6).Select((n, j) => { var m = k.Mitglied(n, Ausstattung.Neueste(k.Welt!.Jahr, BewegungHilfe.Alles)); return j == 0 && spieler ? new Mitglied(m.Geher, m.Wesen) { Karte = m.Karte, Blick = m.Blick, Spieler = true, Ziel = Zielgewicht.Gross } : m; }).ToArray(); var ht = new HashSet<int>();
             Setze(k.Welt!, TeamHilfe.Um(tag.AddDays(4), i % 2 == 0 ? 23 : 10)); if (k.PlaneExpedition(leute[0].Nummer, leute, ht, Kern.Linien.Linie.Aus(k.Gelaende!.Route("ROUTE_EIGER_WEST_FLANK")!), tag) is not { } v) continue; var x = k.BeginneExpedition(v, leute, ht, leute[0].Nummer, tag, 30, 2); while (x.Stand == Expeditionsstand.Laeuft && x.Heute <= tag.AddDays(4)) { if (x.LagerFrage is not null || x.AlleinFrage) break; k.RechneTag(); }
-            if (x.Heute <= tag.AddDays(4)) continue; Ist.Wahr(x.Ereignisse.Any(e => e.Kennung == "berg.beben_stark"), "die Expedition spürt es"); if (x.Ereignisse.Any(e => e.Kennung == "berg.lager_weg")) weg++;
+            if (x.Heute <= tag.AddDays(4)) continue; Ist.Wahr(x.Ereignisse.Any(e => e.Kennung == "berg.beben_stark"), "die Expedition spürt es"); foreach (var e in x.Ereignisse.Where(e => e.Kennung == "berg.lager_weg")) weg++;
+            foreach (var l in x.Lager.Skip(1).Where(l => l.Feld >= 0 && k.Unterwegs.Trifft(k.Welt!.Bebenstaende.Single(), l.Feld) is not null)) Ist.Wahr(!l.Steht && l.MaterialKg == 0 && l.Rationen == 0, "wo etwas darüberkam, steht kein Lager mehr");
+            // Bis zum Abend des Bebentags kann keiner fragen, ab dem Morgen danach bleiben sie drei Tage unten
+            if (!x.ZiehtAb && x.Stand == Expeditionsstand.Laeuft) { ruhen++; Ist.Wahr(x.PauseBis >= 4 + 1 + regeln.Von(Bebenstaerke.Stark).PauseTage, $"danach ist Pause, bis Tag {x.PauseBis}"); }
+            if (alles) continue;
             if (spieler) { if (x.Leiter == leute[0].Nummer) { gefragt++; Ist.Wahr(x.Bebenfrage is { Staerke: Bebenstaerke.Stark }, "der Spieler wird gefragt"); x.NachBeben(Bebenantwort.Absteigen); Ist.Wahr(x.Bebenfrage is null && (x.ZiehtAb || x.Stand != Expeditionsstand.Laeuft), "er lässt absteigen"); } } else { zahl++; if (x.ZiehtAb || x.Stand != Expeditionsstand.Laeuft) schluss++; }
+            } finally { feld.SetValue(regeln, echt); }
         }
-        Console.WriteLine($"       {zahl} Expeditionen, {schluss} brechen ab, {gefragt} mal wurde der Spieler gefragt, {weg} mal war ein Lager weg"); Ist.Wahr(zahl >= 5 && schluss * 2 >= zahl, "die meisten brechen ab"); Ist.Wahr(gefragt >= 1, "der Spieler als Leiter entscheidet selbst");
+        Console.WriteLine($"       {zahl} Expeditionen, {schluss} brechen ab, {gefragt} mal wurde der Spieler gefragt, {weg} mal war ein Lager weg, {ruhen} mal ging es nach einer Pause weiter"); Ist.Wahr(weg >= 1 && ruhen >= 1, "Lager weg und Pause kamen vor"); Ist.Wahr(zahl >= 5 && schluss * 2 >= zahl, "die meisten brechen ab"); Ist.Wahr(gefragt >= 1, "der Spieler als Leiter entscheidet selbst");
     }
 }

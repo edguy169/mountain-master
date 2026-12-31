@@ -14,7 +14,7 @@ public readonly record struct KleineLawine(double Uhr, uint Hang, IReadOnlyList<
 public sealed class KleineLawinen
 {
     private readonly record struct Linie(uint Hang, int[] Felder);
-    private sealed class Flanke { public required int Stufe, Richtung, Nr; public readonly List<Linie> Linien = new(); }
+    private sealed class Flanke { public required int Stufe, Richtung, Nr; public readonly List<Linie> Linien = new(); public readonly int[] Tage = Enumerable.Repeat(int.MinValue, 8).ToArray(); public readonly double[] JeStunde = new double[8 * 24]; }
 
     private readonly Gelaende _g;
     private readonly Gefahrenregeln _r;
@@ -72,10 +72,24 @@ public sealed class KleineLawinen
         lock (_schloss)
         {
             if (!_karte.Value.AmFeld.TryGetValue(feld, out var l)) return 0; int nr = Wetter.TagNr(tag); double summe = 0;
-            foreach (var (f, zahl) in l) { double p = Chance(f.Stufe, f.Richtung, nr, Math.Min(2, (int)(uhr / 8))) / 24; if (Sonne(f, nr) is var (von, bis) && uhr >= von && uhr < bis) p += _r.Klein.Viel / (bis - von); summe += zahl * p; }
+            foreach (var (f, zahl) in l) summe += zahl * JeStunde(f, nr, uhr); return summe;
+        }
+    }
+    /// <summary>Dasselbe zur vollen Stunde, je Flanke für die letzten Tage gemerkt. Ferne Touren fragen das für jedes Feld.</summary>
+    internal double JeStunde(int feld, int tagNr, int stunde)
+    {
+        lock (_schloss)
+        {
+            if (!_karte.Value.AmFeld.TryGetValue(feld, out var l)) return 0; double summe = 0; int platz = tagNr & 7;
+            foreach (var (f, zahl) in l)
+            {
+                if (f.Tage[platz] != tagNr) { f.Tage[platz] = tagNr; Array.Fill(f.JeStunde, -1, platz * 24, 24); }
+                ref double p = ref f.JeStunde[platz * 24 + stunde]; if (p < 0) p = JeStunde(f, tagNr, stunde); summe += zahl * p;
+            }
             return summe;
         }
     }
+    private double JeStunde(Flanke f, int tagNr, double uhr) { double p = Chance(f.Stufe, f.Richtung, tagNr, Math.Min(2, (int)(uhr / 8))) / 24; return Sonne(f, tagNr) is var (von, bis) && uhr >= von && uhr < bis ? p + _r.Klein.Viel / (bis - von) : p; }
     /// <summary>Läuft hier überhaupt je eine herunter?</summary>
     public bool Kommt(int feld) { lock (_schloss) return _karte.Value.AmFeld.ContainsKey(feld); }
 

@@ -71,7 +71,7 @@ public sealed partial class Fernblick
         if (_g.WechteMittel[f] > 0 || _g.WechteGross[f] > 0) { var (a, b) = _gef.Wechten.BrichtJeTag(f, tag, stunde); mittel = a * _g.WechteMittel[f] / 24; gross = b * _g.WechteGross[f] / 24; }
         if (_g.Wechte[f] > 0 && _gef.Wechten.Haengt(f, tag) is > 0 and var haengt) wechte = _gr.Wechte(haengt, _gef.Wechten.Zustand(f, tag, stunde), false);
         double spalte = (_droht[f] & Spalten) == 0 ? 0 : _gr.Spalte(_gef.Spalten(f), 0) * (o.Weich[_richtung[f]] ? _gr.SpalteWeich : o.W.Gefroren ? _gr.SpalteGefroren : 1);
-        return new Gefahrenwerte(law / 24 * _gef.SchneeSchmelze(f, o.W, tag, stunde), _g.Serac[f] * _gr.SeracKarte / 24 * _gef.EisSchmelze(f, o.W, tag, stunde), _g.Stein[f] <= 0 ? 0 : Math.Min(1, _g.Stein[f] * _gr.SteinKarte * _gef.SteinSchmelze(f, o.W, tag, stunde)), mittel, gross, (_droht[f] & Blitz) != 0 ? o.Blitz : 0, loest, spalte, wechte) { Klein = _g.Steil[f] >= _gr.Klein.ReisstAbGrad ? _gef.Kleine.JeStunde(f, tag, stunde) : 0, StufeOben = oben, StufeHier = hierStufe };
+        return new Gefahrenwerte(law / 24 * _gef.SchneeSchmelze(f, o.W, tag, stunde), _g.Serac[f] * _gr.SeracKarte / 24 * _gef.EisSchmelze(f, o.W, tag, stunde), _g.Stein[f] <= 0 ? 0 : Math.Min(1, _g.Stein[f] * _gr.SteinKarte * _gef.SteinSchmelze(f, o.W, tag, stunde)), mittel, gross, (_droht[f] & Blitz) != 0 ? o.Blitz : 0, loest, spalte, wechte) { Klein = _g.Steil[f] >= _gr.Klein.ReisstAbGrad ? _gef.Kleine.JeStunde(f, tagNr, stunde) : 0, StufeOben = oben, StufeHier = hierStufe };
     }
 
     /// <summary>Irgendein Feld auf dieser Höhenstufe, damit das Wetter des Hangs gelesen werden kann. Liegt keines im Blatt, zählt das Feld selbst.</summary>
