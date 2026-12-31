@@ -93,3 +93,19 @@ Abnahme: Was im Bericht als gebaut steht, ist in Ordnung. Der Auftrag ist aber n
 35 Nachzug und Hängematte: nur nachsehen, ob beides in der Wand wirklich benutzt wird. Wenn nicht, in den Bericht.
 
 **Fertig heißt:** Keine Tabelle „noch offen“ mehr. Bericht `spiel/BERICHT_SPIELTEST2_B.md` ergänzen, je Punkt, wo der Spieler es sieht, und ein Bild.
+
+## Teil D, Alter und Anzeige der Lawinen (Chat S6, 31.12.2026)
+
+Teil C ist geprüft und angenommen, die Fragen 1, 3, 4 und 5 wie vorgeschlagen. Frage 2 ist anders entschieden:
+
+1. **Alter bis 80.** Entscheidung des Auftraggebers: 40 als Grenze ist falsch, es gibt genug erfolgreiche Alpinisten darüber. Bei einer einzelnen Tour und Expedition im Prototyp geht das Alter der eigenen Figur, der selbst erstellten Leute und der Leute aus Vorlagen bis 80. Dort enden auch die Tabellen in `daten/koerper.json` (`alter`, `alter_hoechstens`).
+   - Die Mindestalter bleiben. Punkte über 40 wie in der Spalte „ab 27“. Keine neuen Zahlen.
+   - Der Körper lässt nach den vorhandenen Tabellen nach (Erholung, Höchstwerte für Kraft, Ausdauer, steile Wand, Frontzacken). Prüfen, dass das auf der Tour wirklich zählt, mit derselben Figur mit 30, 60 und 80.
+   - Senkt das Alter einen Höchstwert, sieht der Spieler das beim Anlegen am Wert selbst.
+   - Gewürfelte Teams und die Zufallswahl der eigenen Figur bleiben bei höchstens 40, damit nicht plötzlich lauter Alte dastehen. Wählen kann man alles.
+   - Karriere bleibt bei 18 bis 23. Hochträger bleiben, wie sie sind. Das Gesicht passt zum Alter (gibt es schon), mit 45, 60 und 80 ansehen.
+2. **Anzeige der Lawinen und Beben (L7).** `spiel/AUFTRAG_LAWINEN.md`, Abschnitt L7, mit L5 Punkt 8. Übernimmt S6 statt S4e. Was der Kern liefert, steht in `spiel/BERICHT_LAWINEN.md` und `spiel/BRUECKE.md`.
+
+S4e arbeitet noch an Teil B, Punkt 11 und 12. Die Seite „Wo und wann“ gehört ab jetzt S4e.
+
+**Fertig heißt:** Beide Punkte über die echten Knöpfe durchgespielt, je ein Bild, Bericht `spiel/BERICHT_SPIELTEST2_D.md`.
