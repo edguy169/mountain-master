@@ -45,6 +45,7 @@ public sealed class ZielSeite : WerteSeite
         MitMenue();
         Auswahl("in_3d", "See it in 3D (Antwort zeige)", _ => W.IstAbenteuer ? null : kern.Ansicht.Beginne(kern.Werte.GeplanteRoute));
         Auswahl("zeile_aendern", "Ein Pfeil an einer Zeile (Antwort werte)", d => { W.ZielAendern(Text(d, "zeile"), Zahl(d, "richtung")); return null; }, SeitenHilfe.ZeileAendern);
+        Auswahl("zeile_waehlen", "Ein Eintrag aus der aufgeklappten Liste (Antwort werte)", d => { if (Zahl(d, "nr") is >= 0 and var nr) W.ZielAendern(Text(d, "zeile"), SeitenHilfe.Stelle + nr); return null; }, SeitenHilfe.ZeileWaehlen);
         Auswahl("gegend", "Klick auf den Namen der Gegend, öffnet die Liste aller Gegenden (Antwort zeige)", _ => Seitennamen.Gegend);
         Auswahl("wuerfeln", "Random climb (Antwort werte)", _ => { W.ZielWuerfeln(); return null; });
         Auswahl("zurueck", "Back (Antwort zeige)", _ => W.KinderSeite(Seitennamen.Ziel, false) ?? Seitennamen.Start);
@@ -54,7 +55,7 @@ public sealed class ZielSeite : WerteSeite
     protected override JsonObject Werte() { var o = W.Ziel(); o["hinweis"] ??= ""; return o; }
 
     /// <summary>Will man eine Route mit Pendeln frei klettern, sieht der Kern in der Karte nach, ob es außen herum geht, und schickt die Seite dann noch einmal. Der Klick selbst wartet nicht darauf.</summary>
-    public override void BeiAuswahl(string art, JsonObject daten, Bruecke bruecke) { base.BeiAuswahl(art, daten, bruecke); if (art is "zeile_aendern" or "start_fragen" or "wuerfeln" && Kern.Ablauf.Seite == Name && W.PruefeFrei()) bruecke.Senden(Name, "werte", Werte()); }
+    public override void BeiAuswahl(string art, JsonObject daten, Bruecke bruecke) { base.BeiAuswahl(art, daten, bruecke); if (art is "zeile_aendern" or "zeile_waehlen" or "start_fragen" or "wuerfeln" && Kern.Ablauf.Seite == Name && W.PruefeFrei()) bruecke.Senden(Name, "werte", Werte()); }
 }
 
 public sealed class GegendSeite : WerteSeite
@@ -93,6 +94,7 @@ public sealed class TeamSeite : WerteSeite
         Auswahl("team_weg", "Das gezeigte weitere Team wieder löschen (Antwort werte)", _ => { W.TeamWeg(); return null; });
         Auswahl("team_wuerfeln", "Random team (Antwort werte)", _ => { W.TeamWuerfeln(); return null; });
         Auswahl("zeile_aendern", "Ein Pfeil beim Ziel eines weiteren Teams (Antwort werte)", d => { W.TeamZielAendern(Text(d, "zeile"), Zahl(d, "richtung")); return null; }, SeitenHilfe.ZeileAendern);
+        Auswahl("zeile_waehlen", "Ein Eintrag aus der aufgeklappten Liste (Antwort werte)", d => { if (Zahl(d, "nr") is >= 0 and var nr) W.TeamZielAendern(Text(d, "zeile"), SeitenHilfe.Stelle + nr); return null; }, SeitenHilfe.ZeileWaehlen);
         Auswahl("vorlage_aendern", "Ein Pfeil bei der Vorlage (Antwort werte)", d => { W.VorlageAendern(Zahl(d, "richtung")); return null; }, SeitenHilfe.ZeileAendern[1]);
         Auswahl("aus_vorlage", "Die gewählte Vorlage kommt ins Team (Antwort werte)", _ => { W.AusVorlage(); return null; });
         Auswahl("gewuerfelt", "Random, jemand Gewürfeltes kommt ins Team (Antwort werte)", _ => { W.GewuerfeltDazu(); return null; });
@@ -128,31 +130,37 @@ public abstract class NeuSeite : WerteSeite
         Auswahl("weiter", weiter == Seitennamen.Team ? "Done (Antwort zeige)" : "Next (Antwort zeige)", _ => { if (!Werte()["kann_weiter"]!.GetValue<bool>()) return null; if (weiter == Seitennamen.Team) return W.NachNeu(); return weiter; });
     }
 
-    protected void MitZeilen(Action<ISeitenwerte, string, int> aendern) =>
+    protected void MitZeilen(Action<ISeitenwerte, string, int> aendern)
+    {
         Auswahl("zeile_aendern", "Ein Pfeil an einer Zeile (Antwort werte)", d => { aendern(W, Text(d, "zeile"), Zahl(d, "richtung")); return null; }, SeitenHilfe.ZeileAendern);
+        Auswahl("zeile_waehlen", "Ein Eintrag aus der aufgeklappten Liste (Antwort werte)", d => { if (Zahl(d, "nr") is >= 0 and var nr) aendern(W, Text(d, "zeile"), SeitenHilfe.Stelle + nr); return null; }, SeitenHilfe.ZeileWaehlen);
+    }
 }
 
 public sealed class HeimatSeite : NeuSeite
 {
-    public HeimatSeite(Spielkern kern) : base(kern, Seitennamen.Heimat, "New climber, Schritt 1, Heimat und Alter", Seitennamen.Team, Seitennamen.Aussehen, w => w.HeimatWuerfeln(),
-        new Angabe("zeilen", Typ.Liste, SeitenHilfe.ZeilenText)) => MitZeilen((w, z, r) => w.HeimatAendern(z, r));
-    protected override JsonObject Werte() => W.Heimat();
-}
-
-public sealed class AussehenSeite : NeuSeite
-{
-    public AussehenSeite(Spielkern kern) : base(kern, Seitennamen.Aussehen, "New climber, Schritt 2, Name und Aussehen (P311)", Seitennamen.Heimat, Seitennamen.Talent, w => w.AussehenWuerfeln(),
+    public HeimatSeite(Spielkern kern) : base(kern, Seitennamen.Heimat, "New climber, Schritt 1, Name, Geschlecht, Heimat und Alter (P311)", Seitennamen.Team, Seitennamen.Aussehen, w => w.HeimatWuerfeln(),
         new Angabe("zeilen", Typ.Liste, SeitenHilfe.ZeilenText),
         new Angabe("frau", Typ.Wahrheit, "ja für eine Frau"),
         new Angabe("fest", Typ.Wahrheit, "ja, wenn man hier nicht zwischen Mann und Frau wählt, in der Kindheit ist es immer ein Junge (P199)"),
         new Angabe("vorname", Typ.Text, "Vorname"),
         new Angabe("nachname", Typ.Text, "Nachname"))
     {
-        MitZeilen((w, z, r) => w.AussehenAendern(z, r));
+        MitZeilen((w, z, r) => w.HeimatAendern(z, r));
         Auswahl("geschlecht", "Mann oder Frau (Antwort werte)", d => { W.GeschlechtWaehlen(d["frau"]!.GetValue<bool>()); return null; }, new Angabe("frau", Typ.Wahrheit, "ja für eine Frau"));
         Auswahl("name_schreiben", "Ein Name wurde geschrieben (Antwort werte)", d => { W.NameSchreiben(Text(d, "vorname"), Text(d, "nachname")); return null; },
             new Angabe("vorname", Typ.Text, "Vorname"), new Angabe("nachname", Typ.Text, "Nachname"));
         Auswahl("name_wuerfeln", "Der Würfel neben dem Namen (Antwort werte)", _ => { W.NameWuerfeln(); return null; });
+    }
+    protected override JsonObject Werte() => W.Heimat();
+}
+
+public sealed class AussehenSeite : NeuSeite
+{
+    public AussehenSeite(Spielkern kern) : base(kern, Seitennamen.Aussehen, "New climber, Schritt 2, Aussehen (P311)", Seitennamen.Heimat, Seitennamen.Talent, w => w.AussehenWuerfeln(),
+        new Angabe("zeilen", Typ.Liste, SeitenHilfe.ZeilenText))
+    {
+        MitZeilen((w, z, r) => w.AussehenAendern(z, r));
     }
     protected override JsonObject Werte() => W.Aussehen();
 }

@@ -48,10 +48,26 @@ public sealed partial class Spielwerte
     private void Rechne(IReadOnlyList<Tagesauftrag> auftraege)
     {
         // Beim Abstieg ist nur noch wichtig, wenn jemandem etwas passiert (FIX-6)
-        var x = Ex!; _t.Gruende = x.TagMitGruenden(() => _kern.RechneTagMitNotfall(auftraege)).Where(g => g is not (Haltegrund.Auftrag or Haltegrund.Ende or Haltegrund.Frage) && !(x.ZiehtAb && g is (Haltegrund.GutesWetter or Haltegrund.GruppeZurueck or Haltegrund.EssenKnapp or Haltegrund.ZeitReichtNicht))).Distinct().ToList();
+        var x = Ex!; var vorher = x.Lager.Select(l => (l.Weg, l.Steht, l.MaterialKg, l.Rationen, l.Flaschen)).ToArray(); _t.SeileVorher = !_t.OhneRoute && Seilfelder is { Count: > 0 } oben ? oben[^1] : -1; _t.Gruende = x.TagMitGruenden(() => _kern.RechneTagMitNotfall(auftraege)).Where(g => g is not (Haltegrund.Auftrag or Haltegrund.Ende or Haltegrund.Frage) && !(x.ZiehtAb && g is (Haltegrund.GutesWetter or Haltegrund.GruppeZurueck or Haltegrund.EssenKnapp or Haltegrund.ZeitReichtNicht))).Distinct().ToList();
         _t.Gemeldet = _kern.Lagerszenen?.Tagebuch.Count ?? 0; _kern.Lagerszenen?.Tag();
-        _t.VonHand.RemoveAll(h => !h.Ruhig || x.Leute.FirstOrDefault(l => l.Nummer == h.Wer) is not { Da: true } l || l.Wo != h.Von); BisHeute(x.Heute);
+        _t.VonHand.RemoveAll(h => !h.Ruhig || x.Leute.FirstOrDefault(l => l.Nummer == h.Wer) is not { Da: true } l || l.Wo != h.Von); if (ReferenceEquals(Ex, x)) SchreibeAbend(vorher); BisHeute(x.Heute);
     }
+    /// <summary>Am Abend: was heute dazukam, was jetzt fertig ist und was noch fehlt (SPIELTEST-2, Punkt 14).</summary>
+    private void SchreibeAbend(IReadOnlyList<(double Weg, bool Steht, double MaterialKg, double Rationen, double Flaschen)> vorher)
+    {
+        var x = Ex!; var z = _t.Abend; z.Clear(); if (ZiehtAb) return;
+        for (int i = 1; i < x.Lager.Count && i < vorher.Count; i++)
+        {
+            var l = x.Lager[i]; var v = vorher[i]; if (l.Steht && !v.Steht) z.Add(T("seite.abend_steht", ("lager", Lagername(i)))); else if (l.Weg > v.Weg + 1e-9 && !l.Steht) z.Add(T("seite.abend_seile", ("lager", Lagername(i))));
+            double kg = l.MaterialKg - v.MaterialKg, essen = l.Rationen - v.Rationen, luft = l.Flaschen - v.Flaschen;
+            var teile = new[] { kg >= 1 ? T("seite.feld_kilo", ("kg", Fmt.Zahl(Math.Round(kg)))) : "", essen >= 1 ? T("seite.abend_essen", ("zahl", Fmt.Zahl(Math.Floor(essen)))) : "", luft >= 1 ? T("seite.abend_flaschen", ("zahl", Fmt.Zahl(Math.Floor(luft)))) : "" }.Where(s => s.Length > 0).ToArray();
+            if (teile.Length > 0) z.Add(T("seite.abend_gebracht", ("lager", Lagername(i)), ("was", string.Join(", ", teile))));
+        }
+        if (z.Count == 0) z.Add(T("seite.abend_nichts"));
+        int fehlt = Enumerable.Range(1, x.Fest).Count(i => !x.Lager[i].Steht); z.Add(fehlt == 0 ? T("seite.abend_alle_lager") : T("seite.abend_fehlt", ("lager", Lagername(Enumerable.Range(1, x.Fest).First(i => !x.Lager[i].Steht))), ("zahl", Fmt.Zahl(fehlt))));
+        if (MeinAuftrag is { } a) z.Add(T("seite.abend_morgen", ("was", Aufgabentext(a.Was, a.Nach))));
+    }
+
     /// <summary>Auch für die anderen Teams vergeht die Zeit.</summary>
     private void BisHeute(DateOnly tag) => _kern.UntenBis(tag, !_spult);
     private bool _spult;
@@ -165,7 +181,7 @@ public sealed partial class Spielwerte
         if (x is not null) { int nr = 0; foreach (var g in Gruppen()) { int n = nr++; if (_t.Unterwegs && g.Leute.Any(l => Gruppe?.Leute.Any(m => m.Nummer == l.Nummer) == true)) continue; int ht = g.Leute.Count(l => l.Hochtraeger); gruppen.Add(new JsonObject { ["nr"] = n, ["ort"] = Lagername(g.Wo), ["leute"] = Liste(g.Leute.Where(l => !l.Hochtraeger).Select(l => Mensch(l.M.Wer, l.M.Koerper))), ["traeger"] = ht == 0 ? "" : T(ht == 1 ? "seite.spiel_ein_traeger" : "seite.spiel_traeger", ("zahl", ht)), ["morgen"] = _t.Unterwegs ? "" : Aufgabentext(g.Was, g.Nach) }); } }
         return new JsonObject
         {
-            ["kann_vorspulen"] = Freigabe(Seitennamen.Expedition, "vorspulen") && !_t.Unterwegs, ["abstieg"] = ZiehtAb && !_t.Unterwegs, ["heute"] = _t.Unterwegs ? "" : Lagermeldung, ["jetzt"] = Liste(Jetzt().Select((d, i) => new JsonObject { ["nr"] = i, ["titel"] = d.Titel, ["grund"] = d.Grund, ["knoepfe"] = Texteliste(d.Knoepfe.Select(k => k.Text)) })), ["berg"] = Bergzeichnung(), ["gruppen"] = gruppen, ["andere"] = Andereteams(),
+            ["kann_vorspulen"] = Freigabe(Seitennamen.Expedition, "vorspulen") && !_t.Unterwegs, ["abstieg"] = ZiehtAb && !_t.Unterwegs, ["heute"] = _t.Unterwegs ? "" : Lagermeldung, ["abend"] = Texteliste(_t.Unterwegs || x is null ? Array.Empty<string>() : _t.Abend), ["jetzt"] = Liste(Jetzt().Select((d, i) => new JsonObject { ["nr"] = i, ["titel"] = d.Titel, ["grund"] = d.Grund, ["knoepfe"] = Texteliste(d.Knoepfe.Select(k => k.Text)) })), ["berg"] = Bergzeichnung(), ["gruppen"] = gruppen, ["andere"] = Andereteams(),
             ["wetterquelle"] = T(Lehre is null ? "seite.spiel_vom_himmel" : "karriere_kindheit.radio"), ["wetter"] = Lehre is null ? Liste(Aussichten(6).Skip(1).Select((p, i) => Tagesblick(Tourtag.AddDays(i + 1), p))) : Lehrwetter(),
             ["vorraete"] = Liste(Vorratsteile().Take(1).SelectMany(v => v.Zeilen).Take(4).Select(z => Paar(z.Name, z.Wert, z.Art))), ["ablauf"] = Ablaufzeilen(), ["plan"] = Termine(), ["leiste"] = Leiste(Seitennamen.Expedition),
         };

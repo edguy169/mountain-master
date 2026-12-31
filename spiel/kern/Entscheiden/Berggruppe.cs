@@ -74,6 +74,15 @@ public sealed class Berggruppe
     public bool NurHin { get; init; }
     /// <summary>Eine Etappe hinunter: Sie beginnt oben, und <see cref="Ab"/> ist der ganze Weg.</summary>
     public bool NurHinunter { get; init; }
+    /// <summary>So viele Stunden Arbeit passen am Ziel der Etappe noch in den Tag, 0 wenn keine (SPIELTEST-2, Punkt 34).</summary>
+    public double MehrStunden { get; set; }
+    /// <summary>Sie haben oben weitergearbeitet.</summary>
+    /// <summary>Am Ziel der Etappe steht schon ein Lager, dort kann man über Nacht bleiben.</summary>
+    public bool KannBleiben { get; set; }
+    public bool BleibtOben { get; internal set; }
+    public bool Mehrarbeit { get; internal set; }
+    /// <summary>Eine Etappe mit Arbeit, nach der es zurückgeht. Ihr Ziel ist kein Gipfel.</summary>
+    public bool Werktag => Art == Gruppenart.Expedition && !Gipfeltag && !NurHin && !NurHinunter;
     /// <summary>Haben sie ein Zelt dabei?</summary>
     public bool Zelt { get => ZeltDabei; init => ZeltDabei = value; }
     internal bool ZeltDabei;

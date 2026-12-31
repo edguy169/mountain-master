@@ -60,7 +60,7 @@ public sealed partial class Spielwerte
     {
         var b = Berg; string[] mit = Kind!.Freund != 0 ? new[] { MitFreund, GanzAllein, OhneSeil } : new[] { GanzAllein, OhneSeil }; var zeilen = new List<JsonNode?>
         {
-            Zeile("gebiet", "seite.ziel_gebiet", Gebietsname(Gebiet), Gebiete.Count), Zeile("berg", "seite.ziel_berg", Bergname(b), Berge(Gebiet).Count), Zeile("route", "seite.ziel_route", Zielname, Routen(b).Count), Zeile("monat", "seite.ziel_monat", Fmt.Monat(_z.Monat)),
+            Zeile("gebiet", "seite.ziel_gebiet", Gebietsname(Gebiet), Gebiete.Count), Bergzeile(b, Berge(Gebiet)), Routenzeile(false), Monatszeile(),
             Zeile("mit", "karriere_kindheit.eigene_mit", _z.Mit == MitFreund ? K(Kind.Freund).Vorname : T("karriere_kindheit.eigene_" + _z.Mit), mit.Length),
         };
         if (_z.Mit != OhneSeil) zeilen.Add(Zeile("frei", "seite.ziel_frei", JaNein(_z.Frei))); zeilen.Add(Zeile("", "karriere_kindheit.eigene_weg", T(Ferien ? "karriere_kindheit.eigene_ferien" : Zeittage == 1 ? "karriere_kindheit.eigene_ein_tag" : "karriere_kindheit.eigene_zwei_tage", ("km", Fmt.Zahl(Math.Round(WegKm / 10) * 10))), 0));

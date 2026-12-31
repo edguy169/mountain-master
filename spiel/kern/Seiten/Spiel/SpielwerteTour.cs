@@ -66,7 +66,7 @@ public sealed partial class Spielwerte
     private string Beende()
     {
         if (!_t.Expedition && !_t.Unterwegs && !_t.Erkundet) _kern.BeginneSzenen(_t.Ich);                    // noch vor dem Losgehen zu Ende, der Bericht braucht trotzdem seine Zeilen
-        if (_t.Expedition) _kern.SchliesseExpedition(); var (linie, bis, ab) = Geklettert(); _t.Bericht = new Tourbericht { Tag = Tourtag, Linie = linie, Glied = bis, Ab = ab }; _t.Ergebnis = Rechne(); _t.Laeuft = false; _t.Unterwegs = false; _t.Frage = ""; _kern.BeendeMitAnderen(); return Seitennamen.Bericht;
+        if (_t.Expedition) _kern.SchliesseExpedition(); var (linie, bis, ab) = Geklettert(); _t.Bericht = new Tourbericht { Tag = Tourtag, Linie = linie, Glied = bis, Ab = ab }; NachEigenerLinie(_t.Bericht); _t.Ergebnis = Rechne(); _t.Laeuft = false; _t.Unterwegs = false; _t.Frage = ""; _kern.BeendeMitAnderen(); return Seitennamen.Bericht;
     }
 
     public string TourSeite => _t.Abenteuer is not null ? Seitennamen.Abenteuer : _t.Unterwegs ? Seitennamen.AmBerg : Seitennamen.Expedition;
@@ -124,7 +124,8 @@ public sealed partial class Spielwerte
     private string Heuteauftrag(Entscheiden.Berggruppe g)
     {
         if (!_t.Expedition || Ex is not { } x || _kern.Etappenauftrag is not { } a) return ""; string was = Gross(Aufgabentext(a.Was, a.Nach));
-        if (g.Abwaerts) return T("seite.berg_auftrag_zurueck", ("was", was), ("lager", a.Von == 0 ? T("seite.spiel_basislager") : T("seite.spiel_lager", ("nr", a.Von))));
+        if (g.Abwaerts && a.Nach < a.Von) return was; if (g.Abwaerts) return T("seite.berg_auftrag_zurueck", ("was", was), ("lager", Lagername(a.Von))) + (g.ObenUm is null ? "" : " " + T(a.Was == Tagwerk.LastenTragen ? "seite.berg_warum_last" : "seite.berg_warum_seile"));
+        double last = a.Was is Tagwerk.LastenTragen or Tagwerk.ZumLager ? x.LastJe(a, g.Leute.Select(l => x.Von(l.Nummer)).ToList()) : 0; if (last >= 1) was = was + ". " + T("seite.berg_traegst", ("kg", Fmt.Zahl(Math.Round(last))));
         double rest = g.Auf.Stellen.Skip(Math.Max(0, g.Stelle)).Sum(s => s.LaengeM); return rest < 1 ? was : T("seite.berg_auftrag_weit", ("was", was), ("meter", Fmt.Meter(Math.Round(rest / 10) * 10)));
     }
 
@@ -202,7 +203,7 @@ public sealed partial class Spielwerte
     public JsonObject Bericht()
     {
         if (_t.Abenteuer?.Bericht is not null) return Abenteuerberichtseite();
-        var zeilen = _t.Expedition ? Expeditionsbericht() : (_kern.Szenen?.Bericht() ?? Array.Empty<Berichtszeile>()).Where(z => Lehre is not { Plan.Frei: false } || z.Art is not ("stil" or "geklettert" or "stufe" or "neu" or "ansehen" or "ruhm")).Select(z => Paar(_kern.Texte.Hole(z.Name), Zahlen(z), Berichtart(z))); return new JsonObject { ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year - JahreFrueher), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject(), ["geschichte"] = Kind is not null, ["zeilen"] = Liste(zeilen) };
+        var zeilen = _t.Expedition ? Expeditionsbericht() : (_kern.Szenen?.Bericht() ?? Array.Empty<Berichtszeile>()).Where(z => Lehre is not { Plan.Frei: false } || z.Art is not ("stil" or "geklettert" or "stufe" or "neu" or "ansehen" or "ruhm")).Select(z => Paar(_kern.Texte.Hole(z.Name), z.Name.Schluessel == "szene.bericht_linie" && _t.Bericht?.Linie is { Name.Length: > 0 } eigen && WirklichEigen(eigen) ? eigen.Name : Zahlen(z), Berichtart(z))); return new JsonObject { ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_t.Beginn.Month, _t.Beginn.Year - JahreFrueher), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject(), ["geschichte"] = Kind is not null, ["taufe"] = Taufe(), ["zeilen"] = Liste(zeilen) };
     }
     /// <summary>Große Zahlen bekommen die Trennzeichen der Sprache.</summary>
     private string Zahlen(Berichtszeile z) => z.Art is "ansehen" or "ruhm" && double.TryParse(z.Wert.Werte.GetValueOrDefault("zahl"), System.Globalization.CultureInfo.InvariantCulture, out double x) ? Fmt.Zahl(x) : _kern.Texte.Hole(z.Wert);

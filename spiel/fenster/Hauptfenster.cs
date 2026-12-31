@@ -45,6 +45,17 @@ public sealed class Hauptfenster : Form
         FormClosed += (_, _) => { Beende(); _dateien?.Dispose(); };
         _kern.BeendenGewuenscht += () => { if (IsHandleCreated && !IsDisposed && !_geschlossen) BeginInvoke(Close); };
         _kern.AnzeigeGeaendert += StelleAnzeigeEin;
+        _kern.OrdnerGewuenscht += ZeigeOrdner;
+    }
+
+    /// <summary>Macht den Ordner mit den Spielständen im Explorer auf.</summary>
+    private void ZeigeOrdner(string ordner)
+    {
+        if (IsHandleCreated && !IsDisposed) BeginInvoke(() =>
+        {
+            try { using var _ = Process.Start(new ProcessStartInfo(ordner) { UseShellExecute = true }); }
+            catch (Exception e) when (e is System.ComponentModel.Win32Exception or InvalidOperationException) { _log.Zeile($"Ordner ging nicht auf, {e.Message}"); }
+        });
     }
 
     /// <summary>Vollbild oder Fenster, wie in den Einstellungen gewählt (P325).</summary>

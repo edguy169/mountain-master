@@ -61,6 +61,7 @@
     function feld(breite, hoehe, teile, k) { var e = svg('svg', { viewBox: '0 0 ' + breite + ' ' + hoehe, 'aria-hidden': 'true', class: k }); teile.forEach(function (x) { e.appendChild(x); }); return e; }
     var teile = [svg('path', { d: pfad(w.umriss), class: 'wandkante' })], hier = w.hier.hoehe ? w.hier : null;
     if (w.seile.length > 1) teile.push(svg('path', { d: pfad(w.seile), class: 'wandseil' }));
+    if (w.seile_neu && w.seile_neu.length > 1) teile.push(svg('path', { d: pfad(w.seile_neu), class: 'wandseilneu' }));
     if (w.offen.length > 1) teile.push(svg('path', { d: pfad(w.offen), class: 'berglinie-offen' }));
     if (w.fertig.length > 1) teile.push(svg('path', { d: pfad(w.fertig), class: 'berglinie' }));
     w.plaetze.forEach(function (p) {
@@ -75,7 +76,7 @@
         bild, feld(716, 372, teile, 'linien'),
         w.plaetze.map(function (p) { return h('div', '.wandschild.' + p.art, { stil: { right: '468px', top: p.schild + 'px' } }, [koepfe(p.leute), h('span', '', null, [h('strong', '', null, p.name), ' ' + p.hoehe, p.stand ? h('span', '.vorrat', null, p.stand) : null])]); }),
         hier ? h('div', '.lagerschild.hier', { stil: { left: (hier.x + 16) + 'px', top: Math.min(hier.y - 10, 332) + 'px' } }, [koepfe(hier.leute), h('span', '', null, h('strong', '', null, hier.hoehe))]) : null,
-        w.seile.length > 1 ? h('div', '.wandzeichen', null, [feld(34, 10, [svg('path', { d: 'M4,5H30', class: 'wandseil' }), svg('path', { d: 'M4,5H30', class: 'berglinie' })], 'probe'), t('seite.expedition_seile')]) : null
+        w.seile.length > 1 ? h('div', '.wandzeichen', null, [feld(34, 10, [svg('path', { d: 'M4,5H30', class: 'wandseil' }), svg('path', { d: 'M4,5H30', class: 'berglinie' })], 'probe'), w.seil_ende && w.seil_ende.text ? w.seil_ende.text : t('seite.expedition_seile')]) : null
       ])
     ])));
   }
@@ -116,7 +117,9 @@
       h('button', '.spulen', { bei: vor('woche'), merk: 'woche' }, t('seite.expedition_woche')),
       h('button', '.spulen.haupt', { bei: vor('ereignis'), merk: 'ereignis' }, [t('seite.expedition_ereignis'), B.zeichen('vor', 18, 1.7)])
     ], h('main', '.expedition', null, [
-      h('section', '.papier.jetzt', null, h('div', '.streifen', null, [h('h2', '', null, t('seite.expedition_jetzt')), jetzt, d.heute ? h('p', '.hand', null, d.heute) : null])),
+      h('section', '.papier.jetzt', null, h('div', '.streifen', null, [h('h2', '', null, t('seite.expedition_jetzt')), jetzt, h('div', '.seitlich', null, [
+        d.abend && d.abend.length ? h('div', '.abend', null, [h('h3', '', null, t('seite.expedition_abend'))].concat(d.abend.map(function (z) { return h('p', '', null, z); }))) : null,
+        d.heute ? h('p', '.hand', null, d.heute) : null])])),
       h('div', '.mitte', null, [
         bergzeichnung(d.berg),
         h('section', '.kasten.team', null, [
@@ -284,6 +287,10 @@
           h('div', d.zeilen.length > 8 ? '.kasten.ergebnis.eng' : '.kasten.ergebnis', { id: 'ergebnis' }, d.zeilen.map(function (z, i) {
             return h('div', '.ergebniszeile', null, [h('span', '.name', null, i && d.zeilen[i - 1].name === z.name ? '' : z.name), z.art ? h('span', '.wert', null, stand({ art: z.art, text: z.wert })) : h('span', '.wert', null, z.wert)]);
           })),
+          d.taufe && d.taufe.frage ? h('div', '.kasten.taufe', null, [h('h2', '', null, d.taufe.frage),
+            h('div', '.taufnamen', null, [d.taufe.vorschlaege.map(function (n, i) { return h('button', '.klein', { bei: s('bericht', 'name_schreiben', { name: n }), an: n === d.taufe.name, merk: 'taufe' + i }, n); }), h('button', '.wuerfelknopf', { bei: s('bericht', 'name_wuerfeln'), beschriftung: t('seite.alle_wuerfel'), merk: 'taufwuerfel' }, B.zeichen('wuerfel', 26))]),
+            B.namensfeld(t('seite.bericht_name'), d.taufe.name, 'taufname', function (n) { Bruecke.senden('bericht', 'name_schreiben', { name: n }); }),
+            d.taufe.hinweis ? h('p', '.grund', null, d.taufe.hinweis) : null]) : null,
           B.fuss(B.gross(t('seite.bericht_nachlesen'), s('bericht', 'nachlesen')), B.gross(t(d.geschichte ? 'seite.alle_weiter' : d.abenteuer ? 'seite.bericht_neues_abenteuer' : 'seite.bericht_neue_tour'), s('bericht', 'neue_tour'), 'haupt'))
         ])
       ])

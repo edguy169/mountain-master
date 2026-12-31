@@ -29,8 +29,9 @@ public sealed partial class Spielkern
     {
         SpielstandProblem = null;
         if (!SichereVorDemWechsel()) return false;
+        string neu = SpielstandDatei.NeueKennung(_einstellungenOrdner); if (neu == Standkennung) neu = (int.Parse(neu, CultureInfo.InvariantCulture) + 1).ToString(CultureInfo.InvariantCulture);      // der alte hat noch keine Datei
         Uebernehme(Spielstand.Von(new Zufall(NeueStartzahl())));
-        Gewechselt(Guid.NewGuid().ToString("N"));
+        Gewechselt(neu);
         return true;
     }
 
@@ -53,20 +54,29 @@ public sealed partial class Spielkern
     public bool SpeichereStand()
     {
         if (Standpfad is null) return false;
-        if (Standpfad == SpielstandPfad) return Speichere(mitKoepfen: false);
+        if (Standkennung == SpielstandDatei.Erste) return Speichere(mitKoepfen: false);
         SpielstandProblem = null;
-        try { SpielstandDatei.Speichern(Standpfad, Speicherstand()); }
+        try { var s = Speicherstand(); SpielstandDatei.Speichern(_einstellungenOrdner!, Standkennung, Standtitel(s), s); }
         catch (Exception e) when (e is IOException or UnauthorizedAccessException) { SpielstandProblem = TextRef.Von("spielstand.nicht_geschrieben", ("grund", e.Message)); return false; }
         _ungespeichert = _gemeldet = false;
         return true;
     }
+
+    /// <summary>Name, Berg und Tag, so heißt die Datei im Ordner (SPIELTEST-2, Punkt 37).</summary>
+    private string Standtitel(Spielstand s)
+    {
+        string name = s.Angaben?.Name ?? "", ort = ""; if (Karrierewelt is null) { var (n, o) = Werte.Standtitel; if (name.Length == 0) name = n; ort = o; } return string.Join(", ", new[] { name, ort, s.Angaben?.Tag ?? "" }.Where(x => x.Length > 0));
+    }
+    /// <summary>Der Spieler will den Ordner mit seinen Spielständen sehen. Aufmachen kann ihn nur das Fenster.</summary>
+    public event Action<string>? OrdnerGewuenscht;
+    public void ZeigeOrdner() { if (_einstellungenOrdner is null) return; Directory.CreateDirectory(_einstellungenOrdner); OrdnerGewuenscht?.Invoke(_einstellungenOrdner); }
 
     /// <summary>Kopiert einen gespeicherten Spielstand. Gibt die Kennung der Kopie, oder nichts, wenn es nicht geht. Mit endgültigem Tod geht es nie, sonst gäbe es das freie Laden doch wieder (P22).</summary>
     public string? KopiereStand(string kennung)
     {
         SpielstandProblem = null;
         if (_einstellungenOrdner is null || Spielstaende.FirstOrDefault(k => k.Kennung == kennung) is not { Lesbar: true } kopf || Endgueltig(kopf)) return null;
-        string neu = Guid.NewGuid().ToString("N");
+        string neu = SpielstandDatei.NeueKennung(_einstellungenOrdner);
         try { SpielstandDatei.Kopiere(_einstellungenOrdner, kennung, neu); return neu; }
         catch (Exception e) when (e is IOException or UnauthorizedAccessException) { SpielstandProblem = TextRef.Von("spielstand.nicht_geschrieben", ("grund", e.Message)); return null; }
     }

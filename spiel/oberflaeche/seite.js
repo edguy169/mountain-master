@@ -43,6 +43,7 @@
   }
 
   function zeige(seite, ueber) {
+    B.zuklappen();
     if (ueber) darueber = seite;
     else {
       if (window.Berg3D) window.Berg3D.verlassen();

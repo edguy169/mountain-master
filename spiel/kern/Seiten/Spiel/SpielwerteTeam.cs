@@ -17,7 +17,7 @@ public sealed partial class Spielwerte
         {
             ["teams"] = _z.Teams.Count < 2 ? new JsonArray() : Texteliste(_z.Teams.Select((_, i) => i == 0 ? T("seite.spiel_eigenes_team") : T("seite.spiel_team_nr", ("nr", i + 1)))),
             ["gezeigt"] = _z.GezeigtesTeam,
-            ["ziel"] = Eigenes ? new JsonArray() : Liste(new[] { Zeile("berg", "seite.ziel_berg", Bergname(Zielberg(t)), Berge(Gebiet).Count), Zeile("route", "seite.ziel_route", Routenname(t.Route) ?? "", Routen(Zielberg(t)).Count) }),
+            ["ziel"] = Eigenes ? new JsonArray() : Liste(new[] { Bergzeile(Zielberg(t), Berge(Gebiet)), Zeile("route", "seite.ziel_route", Routenname(t.Route) ?? "", Routen(Zielberg(t)).Select(r => Routenname(r.Id) ?? r.Name), Routen(Zielberg(t)).ToList().FindIndex(r => r.Id == t.Route)) }),
             ["leute"] = Liste(t.Leute.Select((n, i) =>
             {
                 var k = K(n); bool ich = Eigenes && i == 0; int woher = _z.Woher.GetValueOrDefault(n);

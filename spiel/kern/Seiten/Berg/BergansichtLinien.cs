@@ -50,11 +50,15 @@ public sealed partial class Bergansicht
     /// <summary>Die Linie zu dem, was geplant ist, in der betretenen Gegend.</summary>
     internal Linie LinieAus(Planlinie p) => Aus(p);
 
+    // ---- Arbeitsname (SPIELTEST-2, Punkt 16) ----
+    private string Arbeitsname(Bergfrage q) => Vorrat.Entwurf is { Eigene: true, Umgeht: "" } e && Gehoert(q, e) ? e.Name : "";
+    public void Benenne(Bergfrage q, string name) { if (Vorrat.Entwurf is { Eigene: true, Umgeht: "" } e && Gehoert(q, e)) e.Name = Kern.Seiten.Spiel.Spielwerte.SaubererName(name); }
+
     private Planlinie Plan(Bergfrage q, Linie l)
     {
         double hoch = 0;
         for (int i = 1; i < l.Anzahl; i++) hoch += Math.Max(0, G.Z[l.Felder[i]] - G.Z[l.Felder[i - 1]]);
-        var p = new Planlinie { Route = l.Route?.Id ?? "", Name = l.Route is null ? "" : l.Route.Name, Felder = l.Route is null ? l.Felder.ToArray() : Array.Empty<int>(), Ergaenzt = l.Route is null ? Enumerable.Range(0, l.Anzahl).Where(l.Ergaenzt).ToArray() : Array.Empty<int>(), Gegend = q.Gegend, Ziel = q.Ziel, Hoehenmeter = hoch };
+        var p = new Planlinie { Route = l.Route?.Id ?? "", Name = l.Route is null ? Arbeitsname(q) : l.Route.Name, Felder = l.Route is null ? l.Felder.ToArray() : Array.Empty<int>(), Ergaenzt = l.Route is null ? Enumerable.Range(0, l.Anzahl).Where(l.Ergaenzt).ToArray() : Array.Empty<int>(), Gegend = q.Gegend, Ziel = q.Ziel, Hoehenmeter = hoch };
         if (l.Route is null) p.GleichWie = Gleiche(q, l)?.Id ?? "";
         return p;
     }
@@ -131,6 +135,7 @@ public sealed partial class Bergansicht
     private string Linienname(Bergfrage q, Planlinie p)
     {
         if (p.GleichWie.Length > 0 && G.Route(p.GleichWie) is { } r) return Routenname(r.Id, r.Name);
+        if (p.Eigene && p.Umgeht.Length == 0 && p.Name.Length > 0) return p.Name;
         int n = Aus(p).Unbekannte(Karte(q));
         return T(n > 0 ? "seite.feld_linie_unbekannt" : "seite.feld_linie", ("hoehe", Fmt.Meter(p.Hoehenmeter)));
     }
@@ -240,7 +245,7 @@ public sealed partial class Bergansicht
     public void MacheWeiter(Bergfrage q, int nr)
     {
         BeginneNeu(q, true);
-        if (nr >= 0 && nr < Vorrat.Gemerkt.Count && Gehoert(q, Vorrat.Gemerkt[nr])) Setze(q, Aus(Vorrat.Gemerkt[nr]));
+        if (nr >= 0 && nr < Vorrat.Gemerkt.Count && Gehoert(q, Vorrat.Gemerkt[nr])) { var p = Vorrat.Gemerkt[nr]; Setze(q, Aus(p)); if (p.Eigene) Benenne(q, p.Name); }
     }
 
     /// <summary>Ein Strich mit gedrückter Maustaste oder ein einzelnes Feld. Beginnt er an der angefangenen Linie, geht es von dort weiter.</summary>
@@ -407,7 +412,7 @@ public sealed partial class Bergansicht
     {
         if (Vorrat.Entwurf is not { } e || !Gehoert(q, e)) return;
         string s = string.Join(',', e.Felder);
-        if (!Vorrat.Gemerkt.Any(p => p.Gegend == e.Gegend && p.Route == e.Route && string.Join(',', p.Felder) == s)) Vorrat.Gemerkt.Add(e);
+        if (Vorrat.Gemerkt.FirstOrDefault(p => p.Gegend == e.Gegend && p.Route == e.Route && string.Join(',', p.Felder) == s) is not { } schon) Vorrat.Gemerkt.Add(e); else if (e.Eigene && e.Name.Length > 0) schon.Name = e.Name;
     }
 
     /// <summary>Diese Linie wird geplant, vor der Tour als Route und am Berg als neuer Weg. Sie darf in der Wand enden, wenn man von dort abseilen kann (P340).</summary>
@@ -483,7 +488,7 @@ public sealed partial class Bergansicht
             };
         return new JsonObject
         {
-            ["felder"] = l is null ? "" : T(l.Anzahl == 1 ? "seite.linie_ein_feld" : "seite.linie_felder", ("zahl", l.Anzahl)),
+            ["name"] = Arbeitsname(q), ["felder"] = l is null ? "" : T(l.Anzahl == 1 ? "seite.linie_ein_feld" : "seite.linie_felder", ("zahl", l.Anzahl)),
             ["zeilen"] = zeilen, ["wert"] = wert, ["meinung"] = meinung, ["feld"] = _feld >= 0 && Genau(q) ? Feld(q, _feld) : new JsonObject(), ["stelle"] = stelle,
             ["vorschlaege"] = new JsonArray(_vorschlaege.Select((v, i) => (JsonNode?)new JsonObject { ["nr"] = i, ["an"] = i == _gewaehlt, ["text"] = Schwerste(q, v.Linie), ["art"] = TrautArt[(int)v.Meinung.Zutrauen] == "ok" ? "" : "achtung" }).ToArray()),
             ["kann_zurueck"] = l is not null && l.Anzahl > Math.Max(1, _fest) || _start >= 0, ["kann_fertig"] = l is not null && !bis && (Abbruch is null || Weitergezeichnet(q) && !UeberAbbruch(q)), ["oben"] = oben, ["grund"] = grund,

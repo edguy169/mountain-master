@@ -178,6 +178,24 @@ public sealed partial class Expedition
     public static bool TraegtAnEinemTag(Basislagerregeln r, double ausdauer, double stunden, double hinunter) => 400 / (150 + 50 * Math.Max(1, ausdauer)) * (stunden * (1 + .34 * .8) + hinunter) <= r.TagStunden + 1;
     /// <summary>Am Weg wird sechs Stunden am Tag gearbeitet, darauf beruhen die Tage im Plan (P98). Welcher Teil der ganzen Etappe hin und zurück ist das?</summary>
     private double Wegtag(Expeditionsteilnehmer t, int bis) { var b = Berg.Etappe(bis - 1, Heute, false); return Math.Min(1, 6 / (b.Auf(Tempo(t)) * 1.17 + b.Ab(Tempo(t)))); }
+    /// <summary>Oben weitergearbeitet: nur für die eigene Gruppe, wenn der Spieler sie selbst geführt hat (SPIELTEST-2, Punkt 34).</summary>
+    public bool Uebernachtet;
+    public bool Mehrgemacht { get; set; }
+    /// <summary>Ein Arbeitstag am Weg hat sechs Stunden (P98).</summary>
+    private const double Arbeitsstunden = 6;
+    /// <summary>
+    /// So viele Stunden Arbeit passen nach diesem Auftrag noch in den Tag, 0 wenn keine. Am Weg ist es, was vom Arbeitstag übrig bleibt, wenn die Seile bis zum Lager hängen. Beim Tragen geht es um eine zweite Last, wenn hin und zurück höchstens ein halber Arbeitstag sind.
+    /// </summary>
+    public double Restarbeit(Tagesauftrag a, IReadOnlyList<Expeditionsteilnehmer> t)
+    {
+        if (t.Count == 0 || a.Nach <= a.Von) return 0; int bis = a.Nach;
+        if (a.Was == Tagwerk.WegVorbereiten && bis < Letztes && !Lager[bis + 1].Steht) { double zuviel = Lager[bis].Weg + WegHeute(t, bis).Tage - P.Aufbau.Wegtage(Berg.Etappe(bis - 1, Heute, false)); return zuviel > .05 ? zuviel * Arbeitsstunden : 0; }
+        if (a.Was == Tagwerk.LastenTragen) { var b = Berg.Etappe(bis - 1, Heute, false); double h = b.Stunden + b.StundenHinunter; return h <= Arbeitsstunden / 2 && Kg(Fehlt(bis)) > .5 ? h : 0; }
+        return 0;
+    }
+    /// <summary>Was jeder auf diesem Weg trägt, in kg.</summary>
+    public double LastJe(Tagesauftrag a, IReadOnlyList<Expeditionsteilnehmer> t) => t.Count == 0 || a.Nach <= a.Von ? 0 : Nimm(a.Von, a.Nach, t.ToList()) / t.Count;
+
     /// <summary>Wie viel von einem Arbeitstag am Weg er heute noch schafft, 0 bis 1.</summary>
     public double Wegteil(Expeditionsteilnehmer t, int bis)
     {

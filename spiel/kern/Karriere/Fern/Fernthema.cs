@@ -151,19 +151,20 @@ public sealed partial class Fernthema : FernPlatzhalter
     private void Eroeffne(Fernfahrt x, Fernausgang a, DateOnly tag)
     {
         var g = Gegend(x.Karte); if (g.Zustand.Begangen.ContainsKey(x.Route) || g.Blatt(_regal).Route(x.Route) is not { } r || r.Vor1963 is true || r.Jahr < Startregeln.ErstesJahr || VonFrueher(r)) return;
-        if (a.Durch.All(w => a.Ereignisse.Any(e => e.Wer == w && e.Art != Fernart.Verletzt))) return; TrageEin(g, x.Route, x.Ziel, NameFuer(g, x.Ziel, a.Durch, x.Leiter), tag, a.Durch);
+        if (a.Durch.All(w => a.Ereignisse.Any(e => e.Wer == w && e.Art != Fernart.Verletzt))) return; TrageEin(g, x.Route, x.Ziel, NameFuer(g, x.Ziel, x.Route, Routen(x.Ziel).FirstOrDefault(y => y.Id == x.Route), a.Durch, x.Leiter, a.Ereignisse.Where(e => e.Art == Fernart.Tot).Select(e => e.Wer)), tag, a.Durch);
     }
     private void TrageEin(Ferngegend g, string route, string ziel, string name, DateOnly tag, int[] leute)
     {
         // Das offene Blatt weiß noch nichts von dieser Route. Bliebe es liegen, ginge die Welt nach dem Laden anders weiter (RED3-C, A1)
         g.Schliesse(); g.Liste.Remove(ziel); g.Zustand.Begangen[route] = new Erstbegehung(route, ziel, name, tag, leute, string.Join(", ", leute.Take(4).Select(w => K.Bestand.Finde(w)?.Name ?? ""))); Melde(new RouteEroeffnet(ziel, route, name, leute, tag));
     }
-    /// <summary>Sie heißt nach dem Leiter, gibt es das am Berg schon, nach zweien, danach mit einer Nummer. ANNAHME, der Spieler gibt seinen Routen selbst einen Namen.</summary>
-    private string NameFuer(Ferngegend g, string ziel, int[] leute, int leiter)
+    /// <summary>Wie sie heißt, sagt dasselbe Namenssystem wie beim Spieler (<see cref="Linien.Routennamen"/>). Ist jeder Name am Berg schon weg, bekommt er eine Nummer.</summary>
+    private string NameFuer(Ferngegend g, string ziel, string route, Fernroute? r, int[] leute, int leiter, IEnumerable<int> tote)
     {
-        var t = K.Kern.Texte; string Nach(int w) => K.Bestand[w].Kletterer.Nachname is { Length: > 0 } n ? n : K.Bestand[w].Kletterer.Vorname; int erster = leute.Contains(leiter) ? leiter : leute[0]; var da = g.Zustand.Begangen.Values.Where(b => b.Ziel == ziel).Select(b => b.Name).Concat(g.Blatt(_regal).Routen.Where(r => r.Ziel == ziel).Select(r => r.Name)).ToHashSet(StringComparer.Ordinal);
-        string name = t.HoleIn(true, "karriere_fern.route_nach_einem", ("name", Nach(erster))); if (!da.Contains(name)) return name; foreach (int w in leute) if (w != erster && Nach(w) != Nach(erster) && t.HoleIn(true, "karriere_fern.route_nach_zweien", ("eins", Nach(erster)), ("zwei", Nach(w))) is var zwei && !da.Contains(zwei)) return zwei;
-        for (int i = 2; ; i++) if (t.HoleIn(true, "karriere_fern.route_nummer", ("name", name), ("nummer", i)) is var n && !da.Contains(n)) return n;
+        string Nach(int w) => K.Bestand[w].Kletterer.Nachname is { Length: > 0 } n ? n : K.Bestand[w].Kletterer.Vorname; int erster = leute.Contains(leiter) ? leiter : leute[0]; var ich = K.Bestand[erster].Kletterer; var da = g.Zustand.Begangen.Values.Where(b => b.Ziel == ziel).Select(b => b.Name).Concat(g.Blatt(_regal).Routen.Where(x => x.Ziel == ziel).Select(x => x.Name)).ToHashSet(StringComparer.OrdinalIgnoreCase);
+        var x = new Linien.Namenslage(ich.Land, K.Heute.Year, SeiteVon(ziel, route), r is { InDerWand: true } ? "wand" : "route", ich.Schwerpunkt == Schwerpunkt.FelsBigWall && r is { InDerWand: true }, Nach(erster), leute.Where(w => w != erster).Select(Nach).ToArray(), tote.Where(w => w != erster).Select(Nach).ToArray(), "", Eigenschaften: ich.Eigenschaften.Select(e => K.Kern.Eigenschaften[e].Code).ToHashSet());
+        if (Linien.Routennamen.Vorschlaege(x, (long)(Fest("routenname/" + route, erster, K.Heute) * 1e9), 1, da.Contains) is { Count: > 0 } l) return l[0];
+        string name = Nach(erster); for (int i = 2; ; i++) if (K.Kern.Texte.HoleIn(true, "karriere_fern.route_nummer", ("name", name), ("nummer", i)) is var n && !da.Contains(n)) return n;
     }
 
     /// <summary>Steht im Plan keine Route, die es hier gibt, nehmen sie eine bekannte, die gut zu ihnen passt. ANNAHME, das richtige Aussuchen macht das Thema Planung (P219, P220).</summary>

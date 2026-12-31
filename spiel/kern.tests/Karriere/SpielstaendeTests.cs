@@ -47,7 +47,7 @@ public static class SpielstaendeTests
         try
         {
             using (var s = new SeitenTests.Spieler(ordner, 7)) { SpielstandSeitenTests.GeheLos(s, 2); Ist.Wahr(s.Kern.Speichere(), "gespeichert"); }
-            string pfad = Path.Combine(ordner, "spielstand.json"); var o = JsonNode.Parse(File.ReadAllText(pfad))!.AsObject(); Ist.Folge(new[] { "version", "art", "angaben", "wuerfel", "stand" }, o.Select(x => x.Key).ToArray(), "Art und Angaben stehen vorn");
+            string pfad = SpielstandDatei.Pfad(ordner, SpielstandDatei.Erste); var o = JsonNode.Parse(File.ReadAllText(pfad))!.AsObject(); Ist.Folge(new[] { "version", "art", "angaben", "wuerfel", "stand" }, o.Select(x => x.Key).ToArray(), "Art und Angaben stehen vorn");
             o.Remove("art"); o.Remove("angaben"); File.WriteAllText(pfad, o.ToJsonString());      // so sah er vorher aus
             using var n = new SeitenTests.Spieler(ordner, 8); var kern = n.Kern; Ist.Wahr(kern.Spielstaende.Single() is { Kennung: SpielstandDatei.Erste, Art: Spielart.Tour, Lesbar: true, Angaben: null }, "ein alter gilt als Tour");
             Ist.Wahr(kern.LadeStand(SpielstandDatei.Erste) && kern.Werte.TourLaeuft && kern.Art == Spielart.Tour, "und lädt weiter");
@@ -74,5 +74,27 @@ public static class SpielstaendeTests
             Ist.Wahr(kern.LadeStand(kopie!), "die Kopie"); Ist.Gleich(alt, Weltprobe.Stand(kern.Karrierewelt!), "steht noch beim alten Tag"); Ist.Wahr(kern.LadeStand(hart), "von dort zurück in die Tour mit endgültigem Tod geht, denn es ist ihr letzter Stand"); Ist.Wahr(kern.SpeichertVonSelbst, "sie speichert weiter von selbst");
         }
         finally { Ort.Aufraeumen(ordner); }
+    }
+
+    /// <summary>Im Ordner steht, wer wo unterwegs ist. Alte Dateien laden weiter und heißen nach dem nächsten Speichern lesbar (SPIELTEST-2, Punkt 37).</summary>
+    [Pruefung]
+    public static void Die_Dateien_heissen_lesbar()
+    {
+        string ordner = Path.Combine(Path.GetTempPath(), "mm_namen_" + Guid.NewGuid().ToString("N"));
+        try
+        {
+            string[] Da(string wo) => Directory.GetFiles(wo, "*.json").Select(f => Path.GetFileName(f)!).Where(f => f.EndsWith(").json") || f.StartsWith("spielstand")).Order().ToArray(); string neben = Path.Combine(ordner, "spielstaende"), stand;
+            using (var s = new SeitenTests.Spieler(ordner, 7))
+            {
+                var kern = s.Kern; SpielstandSeitenTests.GeheLos(s, 2); Ist.Wahr(kern.Speichere(), "speichern"); var eins = Da(ordner).Single(); string wer = kern.Werte.Standtitel.Name; Console.WriteLine("       " + eins); Ist.Wahr(wer.Length > 0 && eins.StartsWith(wer + ", ") && eins.EndsWith(" (1).json"), "Name vorn, Nummer hinten");
+                // So sah es vorher aus
+                stand = File.ReadAllText(kern.SpielstandPfad!); File.Move(kern.SpielstandPfad!, Path.Combine(ordner, "spielstand.json")); Ist.Wahr(kern.SpielstandPfad!.EndsWith("spielstand.json"), "die alte Datei gilt weiter"); Ist.Wahr(kern.Lade(), "und lädt"); Ist.Wahr(kern.Speichere(), "gespeichert"); Ist.Gleich(eins, Da(ordner).Single(), "danach heißt sie lesbar und die alte ist weg");
+                Karriere(kern, 3); Ist.Wahr(kern.SpeichereStand(), "eine Karriere"); var zwei = Da(neben).Single(); Console.WriteLine("       " + zwei); Ist.Wahr(zwei.EndsWith(" (2).json"), "die nächste Nummer"); Ist.Gleich("2", kern.Standkennung, "unter derselben Kennung");
+                string? auf = null; kern.OrdnerGewuenscht += o => auf = o; s.Sende("menue", "ordner"); Ist.Gleich(ordner, auf, "der Knopf im Menü öffnet den Ordner");
+            }
+            // Eine Kopie aus dem Explorer behält ihren Namen und steht als eigener Stand in der Liste
+            File.Copy(Directory.GetFiles(neben).Single(), Path.Combine(neben, "Meine Kopie.json")); using var n = new SeitenTests.Spieler(ordner, 8); Ist.Gleich("2|Meine Kopie|spielstand", string.Join('|', n.Kern.Spielstaende.Select(k => k.Kennung).Order(StringComparer.Ordinal)), "alle drei"); Ist.Wahr(n.Kern.LadeStand("Meine Kopie") && n.Kern.SpeichereStand(), "sie lädt und speichert"); Ist.Wahr(File.Exists(Path.Combine(neben, "Meine Kopie.json")), "unter ihrem Namen");
+        }
+        finally { if (Directory.Exists(ordner)) Directory.Delete(ordner, true); }
     }
 }

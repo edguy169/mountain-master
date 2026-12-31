@@ -20,7 +20,7 @@ public sealed partial class Bergansicht
     private (string Stand, Zone[] Zonen) _zonen = ("", Array.Empty<Zone>());
     private int _zone = -1; private Seitenweg[] _seitenwege = Array.Empty<Seitenweg>();
     /// <summary>Links oder rechts um eine Zone herum: die ganze neue Linie und was er dazu sagt.</summary>
-    private sealed record Seitenweg(bool Links, Linie Linie, string Text);
+    private sealed record Seitenweg(bool Links, Linie? Linie, string Text);
 
     private bool SteileWand(int netz)
     {
@@ -81,7 +81,7 @@ public sealed partial class Bergansicht
         _zone = nr; _stelle = -1; _umwege = Array.Empty<Umweg>(); _zonenfeld = feld; _seitenwege = SucheSeitenwege(q, zonen[nr], feld);
     }
     private int _zonenfeld = -1;
-    public void NimmSeitenweg(Bergfrage q, int nr) { if (nr >= 0 && nr < _seitenwege.Length) { var l = _seitenwege[nr].Linie; _zone = -1; _seitenwege = Array.Empty<Seitenweg>(); Setze(q, l); } }
+    public void NimmSeitenweg(Bergfrage q, int nr) { if (nr >= 0 && nr < _seitenwege.Length && _seitenwege[nr].Linie is { } l) { _zone = -1; _seitenwege = Array.Empty<Seitenweg>(); Setze(q, l); } }
     /// <summary>Doch mitten hinein: Der Klick zählt als nächster Wegpunkt.</summary>
     public void MittenDurch(Bergfrage q) { int f = _zonenfeld; _zone = -1; _seitenwege = Array.Empty<Seitenweg>(); if (f >= 0) Strich(q, new[] { f }); }
 
@@ -103,14 +103,16 @@ public sealed partial class Bergansicht
         {
             // Y wächst nach Süden: Links vom Weg liegt (ry, -rx)
             double sx = links ? -ry : ry, sy = links ? rx : -rx; bool Gesperrt(int f) { double x = G.X[f] - ox, y = G.Y[f] - oy, hin = x * sx + y * sy, quer = Math.Abs(x * rx + y * ry); return hin > 0 && quer < 1.2 * Math.Max(15, Math.Sqrt(G.Flaeche[f])); }
-            bild.OhneAufschlag(); if (bild.Suche(new[] { a }, new[] { b }, new Bergbild.Suchart { ZuSchwerMal = Planer.Regeln.ZuSchwerMal, Darf = f => f == a || f == b || !drin.Contains(f) && !schon.Contains(f) && !Gesperrt(f) }) is not { Length: > 1 } w) continue;
+            bild.OhneAufschlag(); if (bild.Suche(new[] { a }, new[] { b }, new Bergbild.Suchart { ZuSchwerMal = Planer.Regeln.ZuSchwerMal, Darf = f => f == a || f == b || !drin.Contains(f) && !schon.Contains(f) && !Gesperrt(f) }) is not { Length: > 1 } w) { aus.Add(new(links, null, T(links ? "seite.linie_zone_nicht_links" : "seite.linie_zone_nicht_rechts"))); continue; }
             // Trifft der Umweg die alte Linie erst weiter oben wieder, geht es dort weiter
             bool hindurch = erstes > 0 && letztes < l.Count - 1; int weiter = letztes + 1; if (hindurch) { for (int i = l.Count - 1; i > weiter; i--) if (Array.IndexOf(w, l[i]) >= 0) { weiter = i; break; } w = w[..(Array.IndexOf(w, l[weiter]) + 1)]; }
+            // Dieselbe Grenze wie bei den Umwegen um eine Stelle (daten/linien.json, umweg): höchstens dreimal so lang wie das alte Stück samt dem Fenster davor und dahinter
+            double alt = hindurch ? Weit(l.Skip(vor).Take(weiter + 1 - vor).ToArray()) : Weit(new[] { a, b }), fenster = 2 * Planer.Regeln.FensterM.Max(); if (Weit(w) + fenster > Planer.Regeln.UmwegMal * (alt + fenster)) { aus.Add(new(links, null, T(links ? "seite.linie_zone_nicht_links" : "seite.linie_zone_nicht_rechts"))); continue; }
             var felder = l.Take(vor).Concat(w).ToList(); var er = Enumerable.Range(0, vor).Select(i => Entwurf(q)?.Ergaenzt(i) ?? false).Concat(w.Select((_, i) => i > 0)).ToList(); if (hindurch) for (int i = weiter + 1; i < l.Count; i++) { felder.Add(l[i]); er.Add(Entwurf(q)!.Ergaenzt(i)); }
             er[vor] = vor < l.Count && (Entwurf(q)?.Ergaenzt(vor) ?? false); er[^1] = false; var neu = Linie.Neu(G, _kern.Linienbuch.NeueId(), Linienart.Gezeichnet, felder, er, q.Wer, auchZurueck: true); double mehr = Weit(w) - (hindurch ? bisher : 0);
             aus.Add(new(links, neu, T(links ? "seite.linie_zone_links" : "seite.linie_zone_rechts", ("weit", Fmt.Meter(Math.Round(Math.Max(0, mehr) / 10) * 10)), ("schwer", Schwerste(q, Linie.Neu(G, "", Linienart.Gesucht, w, null, q.Wer))))));
         }
-        return aus.ToArray();
+        return aus.All(w => w.Linie is null) ? Array.Empty<Seitenweg>() : aus.ToArray();
     }
 
     /// <summary>Wo der Spieler selbst geklickt hat. Dazwischen hat die Figur den Weg gesucht.</summary>
@@ -120,6 +122,6 @@ public sealed partial class Bergansicht
     private JsonObject Zonenkasten(Bergfrage q)
     {
         if (_zone < 0 || Zonen(q) is var zonen && _zone >= zonen.Length) return new JsonObject(); var z = zonen[_zone];
-        return new JsonObject { ["titel"] = T(Zonennamen[z.Art]), ["satz"] = T(Zonensaetze[z.Art]), ["wege"] = new JsonArray(_seitenwege.Select((w, i) => (JsonNode?)new JsonObject { ["nr"] = i, ["text"] = w.Text }).ToArray()), ["durch"] = T(Entwurf(q) is null && _start < 0 ? "seite.linie_zone_anfang" : "seite.linie_zone_durch") };
+        return new JsonObject { ["titel"] = T(Zonennamen[z.Art]), ["satz"] = T(Zonensaetze[z.Art]), ["wege"] = new JsonArray(_seitenwege.Select((w, i) => (JsonNode?)new JsonObject { ["nr"] = w.Linie is null ? -1 : i, ["text"] = w.Text }).ToArray()), ["durch"] = T(Entwurf(q) is null && _start < 0 ? "seite.linie_zone_anfang" : "seite.linie_zone_durch") };
     }
 }

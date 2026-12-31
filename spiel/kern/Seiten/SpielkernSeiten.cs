@@ -47,7 +47,7 @@ public sealed partial class Spielkern
     // ---- Speichern, Laden, Beenden (Menü, P325) ---------------------------------------------------------------------------
 
     /// <summary>Die Datei des Spielstands, neben den Einstellungen. Ohne Ordner (Tests) gibt es keine.</summary>
-    public string? SpielstandPfad => _einstellungenOrdner is null ? null : Path.Combine(_einstellungenOrdner, "spielstand.json");
+    public string? SpielstandPfad => _einstellungenOrdner is null ? null : SpielstandDatei.Pfad(_einstellungenOrdner, SpielstandDatei.Erste);
     public bool KannSpeichern => SpielstandPfad is not null;
     public bool KannLaden { get; private set; }
     /// <summary>Warum Speichern oder Laden zuletzt nicht ging, sonst nichts.</summary>
@@ -91,7 +91,7 @@ public sealed partial class Spielkern
     {
         SpielstandProblem = null;
         if (SpielstandPfad is null) return false;
-        try { SpielstandDatei.Speichern(SpielstandPfad, Speicherstand()); }
+        try { var s = Speicherstand(); SpielstandDatei.Speichern(_einstellungenOrdner!, SpielstandDatei.Erste, Standtitel(s), s); }
         catch (Exception e) when (e is IOException or UnauthorizedAccessException)
         {
             SpielstandProblem = TextRef.Von("spielstand.nicht_geschrieben", ("grund", e.Message));

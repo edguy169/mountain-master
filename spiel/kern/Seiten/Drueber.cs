@@ -23,6 +23,7 @@ public sealed class MenueSeite : WerteSeite
             return frage;
         });
         Auswahl("laden", "Load (Antwort zeige mit der Seite des Spielstands, oder werte mit einer Meldung)", _ => kern.Lade() ? kern.Ablauf.Seite : null);
+        Auswahl("ordner", "Den Ordner mit den Spielständen aufmachen (keine Antwort)", _ => { kern.ZeigeOrdner(); return Nichts; });
         Auswahl("einstellungen", "Settings (Antwort zeige)", _ => Seitennamen.Einstellungen);
         Auswahl("beenden", "Quit (keine Antwort, oder zeige mit einer Frage)", _ => kern.Beende() ? Nichts : Seitennamen.Rueckfrage);
         Auswahl("schliessen", "Das Kreuz (Antwort zeige mit der Seite darunter)", _ => kern.Ablauf.Seite);

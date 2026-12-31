@@ -35,7 +35,7 @@ public static class GelaendeTests
     public static void Yosemite_betreten() => Betreten(Ort.Yosemite, 70895, 125, 114, 506);
 
     [Pruefung("gegend")]
-    public static void Eiger_betreten() => Betreten(Ort.Eiger, 753495, 212, 391, 0);
+    public static void Eiger_betreten() => Betreten(Ort.Eiger, 753495, 212, 406, 0);
 
     private static void Betreten(string ordner, int felder, int routen, int orte, int netze)
     {

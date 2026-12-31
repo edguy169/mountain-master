@@ -58,7 +58,7 @@ public sealed partial class Fernthema
 
     public override void NeueRoute(string id, string ziel, string name, IReadOnlyList<int> felder, IReadOnlyList<int> leute, DateOnly tag)
     {
-        var k = K.Kern; if (Hier is not { } karte) throw new InvalidOperationException("Dafür muss die Karte geladen sein"); var g = Gegend(karte); if (g.Zustand.Begangen.ContainsKey(id)) return; var wer = leute.Order().ToArray(); if (name.Length == 0) name = NameFuer(g, ziel, wer, K.Fahrten.Laufende(wer[0])?.Leiter ?? wer[0]);
+        var k = K.Kern; if (Hier is not { } karte) throw new InvalidOperationException("Dafür muss die Karte geladen sein"); var g = Gegend(karte); if (g.Zustand.Begangen.ContainsKey(id)) return; var wer = leute.Order().ToArray(); if (name.Length == 0) name = NameFuer(g, ziel, id, null, wer, K.Fahrten.Laufende(wer[0])?.Leiter ?? wer[0], Array.Empty<int>());
         if (HatKarte(karte, k) && g.Blatt(_regal).Route(id) is null)
         {
             var daten = K.Regeln.Daten; Blattbauer.Grob = k.Unterwegs.Regeln.Etappen; var s = Blattbauer.FuerRoute(k.Massiv!, k.Gelaende!, k.Lagerregeln, new Linienregeln(daten["linien"]), g.Grundblatt(_regal), id, ziel, name, tag.Year, string.Join(", ", wer.Take(4).Select(w => K.Bestand.Finde(w)?.Name ?? "")), felder); g.Sichere(); g.Zustand.Stuecke.Add(Blattdatei.Schreibe(s)); g.Neu();

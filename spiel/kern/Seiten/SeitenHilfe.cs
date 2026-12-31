@@ -31,13 +31,18 @@ internal static class SeitenHilfe
     public const string ReliefText = "Reliefkarte eines Abenteuers, leer beim Klettern: bild (Kennung für die Seite relief), breite und hoehe der Fläche, linie, gegangen (Punkte), orte (je x, y, name, seite (rechts, links, oben, unten, leer ohne Namen) und art), hier und tagesziel (x und y oder leer), massstab (breite und text), nah und kann_nah";
 
     /// <summary>Eine Zeile mit zwei Pfeilen. Gleich auf allen Seiten, auf denen man etwas durchklickt.</summary>
-    public const string ZeilenText = "Zeilen mit zwei Pfeilen, je Zeile id, name (fertiger Text), wert (fertiger Text) und frei (nein, wenn es nur einen Wert gibt)";
+    public const string ZeilenText = "Zeilen mit zwei Pfeilen, je Zeile id, name (fertiger Text), wert (fertiger Text) und frei (nein, wenn es nur einen Wert gibt). Bei vielen Werten dazu liste (alle, fertige Texte) und stelle (welcher gilt, minus 1 wenn keiner)";
+
+    /// <summary>Ab hier ist eine Richtung keine Richtung, sondern die Stelle in der aufgeklappten Liste.</summary>
+    public const int Stelle = 1000;
 
     public static Angabe[] ZeileAendern { get; } =
     {
         new("zeile", Typ.Text, "id der Zeile"),
         new("richtung", Typ.Zahl, "minus 1 für den Pfeil links, 1 für den Pfeil rechts"),
     };
+
+    public static Angabe[] ZeileWaehlen { get; } = { new("zeile", Typ.Text, "id der Zeile"), new("nr", Typ.Zahl, "Stelle in der Liste, ab 0") };
 
     public static void SendeTexte(Spielkern kern, Bruecke bruecke, string seite) =>
         bruecke.Senden(seite, "texte", new JsonObject

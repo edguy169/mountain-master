@@ -79,8 +79,46 @@
     });
   }
 
+  /** Für die Suche: klein und ohne Striche und Punkte über den Buchstaben. */
+  function glatt(text) { return text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ß/g, 'ss').toLowerCase(); }
+
+  /** Ein Feld für einen Namen. Er geht an den Kern, sobald man kurz nicht tippt oder das Feld verlässt. */
+  function namensfeld(name, wert, merk, senden) {
+    var e = h('input', '', { type: 'text', value: wert, maxlength: 60, spellcheck: 'false', placeholder: name, 'aria-label': name, merk: merk }), warte = 0, zuletzt = wert;
+    function schicke() { clearTimeout(warte); if (e.value !== zuletzt) { zuletzt = e.value; senden(e.value); } }
+    e.addEventListener('change', schicke); e.addEventListener('input', function () { clearTimeout(warte); warte = setTimeout(schicke, 400); }); e.addEventListener('keydown', function (x) { x.stopPropagation(); if (x.key === 'Enter') e.blur(); });
+    return e;
+  }
+
+  // ---- Die Liste zu einer Zeile: klappt unter dem Wert auf, Buchstaben suchen darin, ein Klick wählt ----
+  var klappe = null;
+  function zuklappen() { if (klappe) { klappe.remove(); klappe = null; } }
+  function aufklappen(knopf, z, waehle) {
+    if (klappe && klappe.fuer === z.id) { zuklappen(); return; }
+    zuklappen();
+    var buehne = document.getElementById('buehne'), b = buehne.getBoundingClientRect(), k = knopf.getBoundingClientRect(), mal = b.width / 1600, unten = (k.bottom - b.top) / mal, oben = (k.top - b.top) / mal, nachOben = 900 - unten < 300 && oben > 900 - unten;
+    var suche = z.liste.length > 12 ? h('input', '', { type: 'text', maxlength: 40, spellcheck: 'false', placeholder: t('seite.alle_suchen'), 'aria-label': t('seite.alle_suchen'), merk: 'klappsuche' }) : null, liste = h('div', '.eintraege');
+    var platz = Math.min(430, (nachOben ? oben : 900 - unten) - 16), stil = { left: (k.left - b.left) / mal + 'px', width: k.width / mal + 'px', maxHeight: platz + 'px' }; if (nachOben) stil.bottom = 900 - oben + 4 + 'px'; else stil.top = unten + 4 + 'px';
+    klappe = h('div', '.klappliste', { stil: stil, role: 'listbox', 'aria-label': z.name }, [suche, liste]); klappe.fuer = z.id;
+    var eintraege = z.liste.map(function (text, i) { return h('button', i === z.stelle ? '.eintrag.gewaehlt' : '.eintrag', { bei: function () { zuklappen(); if (i !== z.stelle) waehle(z.id, i); }, merk: 'eintrag' + i, role: 'option' }, text); });
+    function male() { var wort = suche ? glatt(suche.value.trim()) : ''; liste.textContent = ''; eintraege.forEach(function (e) { if (glatt(e.textContent).split(/[^a-z0-9]+/).some(function (w) { return w.indexOf(wort) === 0; }) || glatt(e.textContent).indexOf(wort) === 0) liste.appendChild(e); }); }
+    if (suche) suche.addEventListener('input', male);
+    klappe.addEventListener('keydown', function (x) {
+      var da = Array.prototype.slice.call(liste.children), i = da.indexOf(document.activeElement);
+      if (x.key === 'Escape') { x.stopPropagation(); zuklappen(); knopf.focus(); }
+      else if (x.key === 'Enter' && x.target === suche && da[0]) { x.preventDefault(); da[0].click(); }
+      else if (x.key === 'ArrowDown' && da.length) { x.preventDefault(); da[Math.min(i + 1, da.length - 1)].focus(); }
+      else if (x.key === 'ArrowUp' && da.length) { x.preventDefault(); (i > 0 ? da[i - 1] : suche || da[0]).focus(); }
+    });
+    male(); buehne.appendChild(klappe);
+    var jetzt = eintraege[z.stelle]; if (jetzt) liste.scrollTop = jetzt.offsetTop - liste.clientHeight / 2;
+    (suche || jetzt || eintraege[0]).focus({ preventScroll: true });
+  }
+  window.addEventListener('pointerdown', function (e) { if (klappe && !klappe.contains(e.target) && !(e.target.closest && e.target.closest('[data-merk="' + klappe.fuer + '_liste"]'))) zuklappen(); }, true);
+
   /** Zeile mit Name, Pfeil, Wert, Pfeil. senden bekommt id und Richtung. Mit oeffne ist der Wert selbst ein Knopf. */
-  function zeile(z, senden, oeffne) {
+  function zeile(z, senden, oeffne, waehle) {
+    if (!oeffne && waehle && z.liste) oeffne = function (e) { aufklappen(e.currentTarget, z, waehle); };
     return h('div', '.zeile', null, [
       h('span', '.name', null, z.name),
       pfeil(-1, z.name, function (r) { senden(z.id, r); }, z.id, !z.frei),
@@ -135,7 +173,7 @@
   }
 
   window.Bau = {
-    h: h, t: t, zeichen: zeichen, gross: gross, klein: klein, pfeil: pfeil, halten: halten, zeile: zeile, kopf: kopf, fuss: fuss, papier: papier, gesicht: gesicht, bergbild: bergbild, umriss: umriss, svg: svg, pfad: pfad,
+    h: h, t: t, glatt: glatt, namensfeld: namensfeld, zuklappen: zuklappen, zeichen: zeichen, gross: gross, klein: klein, pfeil: pfeil, halten: halten, zeile: zeile, kopf: kopf, fuss: fuss, papier: papier, gesicht: gesicht, bergbild: bergbild, umriss: umriss, svg: svg, pfad: pfad,
     setzeTexte: function (neu) { texte = neu || {}; },
     blaettert: function () { return blaettert; },
     seiten: {},

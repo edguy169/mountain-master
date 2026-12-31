@@ -27,6 +27,7 @@ public sealed class ExpeditionSeite : TourSeite
         new Angabe("kann_vorspulen", Typ.Wahrheit, "nein, solange die eigene Seilschaft am Berg ist"),
         new Angabe("abstieg", Typ.Wahrheit, "ja, wenn die Expedition abgebrochen ist und nur noch heruntersteigt, dann gibt es statt der drei Knöpfe oben nur Weiter"),
         new Angabe("heute", Typ.Text, "was die eigene Figur zuletzt im Lager mitbekommen hat, sonst leer"),
+        new Angabe("abend", Typ.Liste, "was der letzte Tag am Berg gebracht hat, je ein Satz, leer ohne"),
         new Angabe("jetzt", Typ.Liste, "höchstens drei Dinge, je nr, titel, grund (warum das dran ist oder warum nichts, sonst leer) und knoepfe (Texte)"),
         new Angabe("berg", Typ.Objekt, "Umriss der Linie auf einer Fläche von 716 mal 372: titel, begangen und offen (Punkte des Wegs), lager (je name, hoehe, x, y, schild (Höhe des Schilds), steht, vorrat, leute), hier (die eigene Seilschaft am Berg, sonst leer), gipfel, karte. In einer großen Wand statt dessen titel, karte und wand: umriss, toene (Relief, je Kästchen eine Ziffer) und spalten, fertig, offen, seile (Punkte), plaetze (je art unten, lager, geplant, band oder ziel, name, hoehe, x, y, schild, stand, leute) und hier"),
         new Angabe("gruppen", Typ.Liste, "Seilschaften, je nr, ort, leute (name, text, art, gesicht), traeger (fertiger Text, wie viele Hochträger dabei sind) und morgen (was sie heute tun, leer, solange sie am Berg ist)"),
@@ -156,10 +157,13 @@ public sealed class BerichtSeite : WerteSeite
         new Angabe("abenteuer", Typ.Wahrheit, "ja nach einem Abenteuer ohne Klettern"),
         new Angabe("relief", Typ.Objekt, SeitenHilfe.ReliefText),
         new Angabe("geschichte", Typ.Wahrheit, "ja in der Kindheit, dann geht es danach in der Geschichte weiter"),
-        new Angabe("zeilen", Typ.Liste, "Ausgang, Dauer, Gipfel, Verletzungen, Erfrierungen und was neu ist, je name, wert und art"))
+        new Angabe("zeilen", Typ.Liste, "Ausgang, Dauer, Gipfel, Verletzungen, Erfrierungen und was neu ist, je name, wert und art"),
+        new Angabe("taufe", Typ.Objekt, "wer als Erster auf einer neuen Route war, gibt ihr einen Namen: frage, name, hinweis und vorschlaege (Texte), sonst leer"))
     {
         MitMenue();
         Auswahl("nachlesen", "Read again (Antwort zeige)", _ => { W.BlattWaehlen("tagebuch"); return Seitennamen.Blatt; });
+        Auswahl("name_schreiben", "Der neuen Route einen Namen geben (Antwort werte)", d => { W.TaufeRoute(Text(d, "name")); return null; }, new Angabe("name", Typ.Text, "der Name"));
+        Auswahl("name_wuerfeln", "Drei andere Vorschläge (Antwort werte)", _ => { W.WuerfleRoutennamen(); return null; });
         Auswahl("neue_tour", "New climb (Antwort zeige)", _ => W.NachBericht());
     }
     protected override JsonObject Werte() => W.Bericht();

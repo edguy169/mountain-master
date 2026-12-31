@@ -400,6 +400,8 @@ public static class Bergereignisse
         new("berg.falsch_abgestiegen", Ereignisgruppe.Gipfel, false, new[] { "wer" }, Keine, "Der Abstieg ist nicht der, den sie wollten"),
         new("berg.zurueck", Ereignisgruppe.Gipfel, true, Keine, new[] { "ort" }, "Alle sind wieder am Ausgangspunkt"),
         new("berg.tour_zu_ende", Ereignisgruppe.Gipfel, false, Keine, Keine, "Die Tour ist vorbei"),
+        new("berg.arbeit_getan", Ereignisgruppe.Gipfel, false, Keine, Keine, "Am Ziel einer Etappe ist die Arbeit dorthin getan (SPIELTEST-2, Punkt 14)"),
+        new("berg.tag_zu_ende", Ereignisgruppe.Gipfel, false, Keine, Keine, "Nach der Arbeit sind sie wieder im Lager"),
         new("berg.gipfel_worte", Ereignisgruppe.Gipfel, true, new[] { "wer" }, Keine, "Jemand sagt oben etwas"),
         new("berg.andere_waren_hier", Ereignisgruppe.Gipfel, false, Keine, Keine, "Oben findet man Zeichen, dass schon andere hier waren"),
         new("berg.abstieg_lang", Ereignisgruppe.Gipfel, true, Keine, Keine, "Der Abstieg zieht sich"),

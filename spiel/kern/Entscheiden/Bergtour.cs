@@ -227,7 +227,7 @@ public sealed partial class Bergtour
         }
         g.ObenUm = g.Jetzt; int ort = -1; foreach (int o in _g.OrteAmFeld(feld)) if (_g.Orte[o].Art == "gipfel") ort = o;
         if (ort >= 0) Verlauf.Gipfel.Add(new Gipfelgang(ort, feld, tag, uhr, leute.Select(l => l.Nummer).ToArray(), g.Fuehrer?.Nummer));
-        bool wand = g.SeiltAb; Melde(g, wand ? "berg.route_zu_ende" : "berg.gipfel", null, new object[] { OrtAn(feld), Uhr(g) });
+        bool wand = g.SeiltAb; if (g.Werktag) Melde(g, "berg.arbeit_getan"); else Melde(g, wand ? "berg.route_zu_ende" : "berg.gipfel", null, new object[] { OrtAn(feld), Uhr(g) });
         foreach (var l in leute) Gemuet.Erlebt(l.Koerper, l.Gemuet, l.Wesen, Erlebnis.ZielGeschafft, g.Jetzt, _w, (int)l.Ziel);
         // Bleiben kostet nur Zeit, sie gehen gleich hinunter (P170)
         g.Abwaerts = true; g.Weg = g.Ab; g.Stelle = 0; g.Seile.Clear(); g.Technik = Technik.Ueblich; g.NeuEntscheiden = true; g.Anlass = Lagenart.Gipfel; g.GefragtAn = -1;

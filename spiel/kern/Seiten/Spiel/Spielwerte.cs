@@ -39,13 +39,23 @@ public sealed partial class Spielwerte : ISeitenwerte
     private bool Englisch => _kern.Texte.Sprache == Texte.Grundsprache;
     /// <summary>Mitten im Satz schreibt man auf Englisch klein, auf Deutsch bleibt es, wie es ist.</summary>
     private string ImSatz(string text) => Englisch ? text.ToLowerInvariant() : text;
-    private static int Kreis(int wert, int richtung, int zahl) => zahl == 0 ? 0 : ((wert + Math.Sign(richtung)) % zahl + zahl) % zahl;
-    private static T Naechstes<T>(IReadOnlyList<T> alle, T jetzt, int richtung) { if (alle.Count == 0) return jetzt; int i = 0; for (; i < alle.Count; i++) if (EqualityComparer<T>.Default.Equals(alle[i], jetzt)) break; return i == alle.Count ? alle[0] : alle[Kreis(i, richtung, alle.Count)]; }
+    /// <summary>Ein Schritt weiter oder zurück. Kommt die Wahl aus der aufgeklappten Liste, steht statt der Richtung die Stelle darin.</summary>
+    private static int Kreis(int wert, int richtung, int zahl) => zahl == 0 ? 0 : richtung >= SeitenHilfe.Stelle ? Math.Min(richtung - SeitenHilfe.Stelle, zahl - 1) : ((wert + Math.Sign(richtung)) % zahl + zahl) % zahl;
+    private static T Naechstes<T>(IReadOnlyList<T> alle, T jetzt, int richtung) { if (alle.Count == 0) return jetzt; int i = 0; for (; i < alle.Count; i++) if (EqualityComparer<T>.Default.Equals(alle[i], jetzt)) break; return i == alle.Count && richtung < SeitenHilfe.Stelle ? alle[0] : alle[Kreis(i, richtung, alle.Count)]; }
     private int Wurf(int zahl) => (int)W.RandInt(0, zahl - 1);
     private static JsonArray Liste(IEnumerable<JsonNode?> x) => new(x.ToArray());
     private static JsonArray Texteliste(IEnumerable<string> x) => new(x.Select(t => (JsonNode?)JsonValue.Create(t)).ToArray());
 
     private JsonObject Zeile(string id, string name, string wert, int moeglich = 2) => new() { ["id"] = id, ["name"] = T(name), ["wert"] = wert, ["frei"] = moeglich > 1 };
+    /// <summary>Eine Zeile mit vielen Möglichkeiten: neben den Pfeilen klappt die ganze Liste auf, in derselben Reihenfolge.</summary>
+    private JsonObject Zeile(string id, string name, string wert, IEnumerable<string> alle, int stelle)
+    {
+        var l = alle.ToArray(); var z = Zeile(id, name, wert, l.Length); if (l.Length > 2) { z["liste"] = Texteliste(l); z["stelle"] = stelle; } return z;
+    }
+    private static int Stelle<T>(IReadOnlyList<T> alle, T jetzt) { for (int i = 0; i < alle.Count; i++) if (EqualityComparer<T>.Default.Equals(alle[i], jetzt)) return i; return -1; }
+    private JsonObject Monatszeile() => Zeile("monat", "seite.ziel_monat", Fmt.Monat(_z.Monat), Enumerable.Range(1, 12).Select(Fmt.Monat), _z.Monat - 1);
+    private JsonObject Jahreszeile(int ab) => Zeile("jahr", "seite.ziel_jahr", _z.Jahr.ToString(), Enumerable.Range(ab, Weltjahr.Letztes - ab + 1).Select(j => j.ToString()), _z.Jahr - ab);
+    private JsonObject Bergzeile(Reiseberg b, IReadOnlyList<Reiseberg> alle) => Zeile("berg", "seite.ziel_berg", Bergname(b), alle.Select(Bergname), Stelle(alle, b));
     private static JsonObject Paar(string name, string wert, string art = "") => new() { ["name"] = name, ["wert"] = wert, ["art"] = art };
 
     // ---- Leute ------------------------------------------------------------------------------------------------------------
@@ -119,10 +129,10 @@ public sealed partial class Spielwerte : ISeitenwerte
         if (danach && bleiben.Contains(ich))
         {
             foreach (var k in _kern.Kartei.Alle.Where(k => !bleiben.Contains(k.Nummer)).ToArray()) _kern.Kartei.Entferne(k);
-            bleiben.Remove(ich); bleiben.Insert(0, ich); _z = new Zustand { Bewaehrt = true, Art = alt.Art, Abenteuer = alt.Abenteuer, Gebiet = alt.Gebiet, Berg = alt.Berg, Route = alt.Route, Jahr = alt.Jahr, Monat = alt.Monat, Stil = alt.Stil, Frei = alt.Frei, Hochtraeger = alt.Hochtraeger, Flaschen = alt.Flaschen, EndgueltigerTod = alt.EndgueltigerTod, Weltsaat = Saat(), Teams = { new TeamStand { Leute = bleiben } }, Woher = alt.Woher.Where(x => bleiben.Contains(x.Key)).ToDictionary(x => x.Key, x => x.Value) };
+            bleiben.Remove(ich); bleiben.Insert(0, ich); _z = new Zustand { Bewaehrt = true, Art = alt.Art, Abenteuer = alt.Abenteuer, Gebiet = alt.Gebiet, Berg = alt.Berg, Route = alt.Route, Jahr = alt.Jahr, Monat = alt.Monat, Stil = alt.Stil, Frei = alt.Frei, Hochtraeger = alt.Hochtraeger, Flaschen = alt.Flaschen, EndgueltigerTod = alt.EndgueltigerTod, Weltsaat = Saat(), Linien = new Linienvorrat { Gemerkt = alt.Linien.Gemerkt }, Teams = { new TeamStand { Leute = bleiben } }, Woher = alt.Woher.Where(x => bleiben.Contains(x.Key)).ToDictionary(x => x.Key, x => x.Value) };
             return;
         }
-        _kern.Kartei.Leeren(); _z = new Zustand { Weltsaat = Saat(), Jahr = 1975, Monat = 6, EndgueltigerTod = danach ? alt.EndgueltigerTod : true, Teams = { new TeamStand() } };
+        _kern.Kartei.Leeren(); _z = new Zustand { Weltsaat = Saat(), Jahr = 1975, Monat = 6, EndgueltigerTod = danach ? alt.EndgueltigerTod : true, Linien = new Linienvorrat { Gemerkt = alt.Linien.Gemerkt }, Teams = { new TeamStand() } };
         var g = _ziele!.Gebiete[0]; _z.Gebiet = g.Karte; NimmBerg(g.Berge[0]);
         for (int i = 0; i < 2; i++) Dazu(_z.Teams[0], gewuerfelt: true);
     }

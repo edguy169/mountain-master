@@ -154,7 +154,11 @@ public interface ISeitenwerte
     /// <summary>Die Seite nach dem letzten Schritt beim neuen Kletterer.</summary>
     string NachNeu();
     /// <summary>Was nach dem Bericht kommt: die nächste Tour oder die Geschichte der Kindheit.</summary>
+    /// <summary>Wer spielt und wo, für den Namen der Datei.</summary>
+    (string Name, string Ort) Standtitel { get; }
     string NachBericht();
+    /// <summary>Der neuen Route einen Namen geben, und drei andere Vorschläge.</summary>
+    void TaufeRoute(string name); void WuerfleRoutennamen();
 
     // ---- Für die 3D-Ansicht (S6.3)
     /// <summary>Ort, Zeit und Figur für die 3D-Ansicht, null wenn es von diesem Berg noch keine Karte gibt.</summary>
