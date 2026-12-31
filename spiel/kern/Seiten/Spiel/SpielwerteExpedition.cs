@@ -22,7 +22,7 @@ public sealed partial class Spielwerte
         if (alt is not null) { var ht = alt.Da.Where(l => l.Hochtraeger).Select(l => l.M).ToArray(); leute.AddRange(ht); traeger = ht.Select(h => h.Nummer).ToHashSet(); } else if (_z.Hochtraeger > 0) { string land = _kern.Hochtraegerregeln.LandAm(_z.Berg); if (land == Nepal && g.Y[linie.Start] > g.Y[linie.Ziel]) land = China; var ht = _kern.StelleHochtraeger(_z.Berg, Spielkern.Hochtraegerwunsch(_z.Hochtraeger), g.Z[linie.Start], tag, land); leute.AddRange(ht); traeger = ht.Select(h => h.Nummer).ToHashSet(); }
         if (_kern.PlaneExpedition(_t.Ich, leute, traeger, linie, tag, _z.Flaschen) is not { } plan) { if (alt is null) _kern.EntlasseHochtraeger(); return false; }
         // So lange bleiben sie höchstens: der Plan des Leiters und die Hälfte dazu (Annahme, eine Genehmigung mit Datum gibt es im Prototyp nicht)
-        _kern.BeginneExpedition(plan, leute, traeger, _t.Ich, tag, Math.Clamp((int)Math.Ceiling(plan.Plan.Tage * 1.5), 14, 90)); _ = Ex!.Rollen; Ex!.Frei = _z.Frei; Mich.M.Ziel = Wichtigkeit; _kern.BeginneLagerszenen(_t.Ich); return true;      // die Rollen stehen von tag an fest, nicht erst beim Ansehen
+        _kern.BeginneExpedition(plan, leute, traeger, _t.Ich, tag, Math.Clamp((int)Math.Ceiling(plan.Plan.Tage * 1.5), 14, 90)); _ = Ex!.Rollen; Ex!.Frei = _z.Frei; Mich.M.Ziel = Wichtigkeit; Ex!.Gewichte = Gewichte; _kern.BeginneLagerszenen(_t.Ich); return true;      // die Rollen stehen von tag an fest, nicht erst beim Ansehen
     }
 
     // ---- Was der Tag bringt ------------------------------------------------------------------------------------------------------------------------

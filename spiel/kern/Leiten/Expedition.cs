@@ -183,6 +183,8 @@ public sealed partial class Expedition
     public bool Uebernachtet;
     /// <summary>So viele Runden zum Anpassen will der Leiter, null heißt so viele, wie jeder braucht.</summary>
     public int? Rundenwunsch { get; set; }
+    /// <summary>Wie wichtig dem Spieler der Gipfel und wie wichtig ihm die Route ist (P183), null bei allen anderen.</summary>
+    public (Zielgewicht Gipfel, Zielgewicht Route)? Gewichte { get; set; }
     public bool Mehrgemacht { get; set; }
     /// <summary>Ein Arbeitstag am Weg hat sechs Stunden (P98).</summary>
     private const double Arbeitsstunden = 6;
