@@ -15,8 +15,8 @@ public sealed partial class Geldthema
         Faellig("geld/post", v =>
         {
             _geld[v.Wer].Bilder.Add(v.Angabe);
-            var t = v.Angabe.Split('|');
-            Melde(new PostVomBerg(v.Wer, t[0], t[1], (int)v.Zahl));
+            int i = v.Angabe.LastIndexOf('|');      // neue Berge haben selbst Striche im Namen
+            Melde(new PostVomBerg(v.Wer, v.Angabe[..i], v.Angabe[(i + 1)..], (int)v.Zahl));
         });
         // Bei einem Raub sind Geld und Ausrüstung weg (P76). Das Geld nimmt Thema 1. Was danach vom Berg zurückkommt, gehört ihm nicht mehr
         Auf<Zwischenfall>(m => { if (m.Art == Zwischenfallart.Raub) foreach (int w in m.Fahrt.Leute) if (_geld.Finde(w) is { } g) { g.Sachen.Clear(); g.ZurueckVon = m.Fahrt.Nr; } });
