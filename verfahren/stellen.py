@@ -61,7 +61,7 @@ def baender(S):
         if not r['felder']:continue
         K=np.array(r['felder'],dtype=np.int64);P=np.stack([F['x'][K],F['y'][K],F['z'][K]*3.],1)
         for p in r['wegpunkte']:
-            if not ist_band(p['name']):continue
+            if not ist_band(p['name'] or ''):continue
             f=int(K[np.argmin(np.linalg.norm(P-np.array([p['x'],p['y'],p['z']*3.]),axis=1))])
             if fels[f] and abs(F['z'][f]-p['z'])<60 and F['steil'][f]>=40 and b[f]==0:b[f]=1;n+=1
     z['aus Wegpunkten der Routen']=n;n=0
@@ -79,11 +79,11 @@ def suche(S,s,ziel):
     for r in RT if s['setze'].get('suche')!='abschnitt' else []:
         K=np.array(r['felder'],dtype=np.int64);P=np.stack([F['x'][K],F['y'][K],F['z'][K]*3.],1)
         for p in sorted(r['wegpunkte'],key=lambda p:abs(p['z']-s['z'])):
-            if w.search(p['name']) and abs(p['z']-s['z'])<=80:return r,int(K[np.argmin(np.linalg.norm(P-np.array([p['x'],p['y'],p['z']*3.]),axis=1))]),None,'Wegpunkt'
+            if w.search(p['name'] or '') and abs(p['z']-s['z'])<=80:return r,int(K[np.argmin(np.linalg.norm(P-np.array([p['x'],p['y'],p['z']*3.]),axis=1))]),None,'Wegpunkt'
     for r in RT:
         for a in r['abschnitte']:
             k=r['felder'][a['felder_von']:a['felder_bis']+1]
-            if w.search(a['name']) and k and min(a['von'],a['bis'])-150<=s['z']<=max(a['von'],a['bis'])+150:return r,int(k[int(np.argmin(np.abs(F['z'][k]-s['z'])))]),[int(x) for x in k],'Abschnitt'
+            if w.search(a['name'] or '') and k and min(a['von'],a['bis'])-150<=s['z']<=max(a['von'],a['bis'])+150:return r,int(k[int(np.argmin(np.abs(F['z'][k]-s['z'])))]),[int(x) for x in k],'Abschnitt'
     r=RT[0];K=np.array(r['felder'],dtype=np.int64);i=int(np.argmin(np.abs(F['z'][K]-s['z'])))
     return (r,int(K[i]),None,'Höhe') if abs(F['z'][K[i]]-s['z'])<=60 else None
 def suche_name(S,s,ziel):
@@ -93,15 +93,15 @@ def suche_name(S,s,ziel):
     for r in RT:
         K=np.array(r['felder'],dtype=np.int64);P=np.stack([F['x'][K],F['y'][K],F['z'][K]*3.],1)
         for p in r['wegpunkte']:
-            if w.search(p['name']) and nah(p['z']):
+            if w.search(p['name'] or '') and nah(p['z']):
                 e=np.linalg.norm((P-np.array([p['x'],p['y'],p['z']*3.]))*[1,1,1/3],axis=1)
                 if e.min()<=150:c.append((not passt(r),0,abs(p['z']-s['z']),(r,int(K[e.argmin()]),None,'Wegpunkt')))
         for a in r['abschnitte']:
             k=r['felder'][a['felder_von']:a['felder_bis']+1]
-            if k and w.search(a['name']) and min(a['von'],a['bis'])-250<=s['z']<=max(a['von'],a['bis'])+250:c.append((not passt(r),1,0,(r,int(k[int(np.argmin(np.abs(F['z'][k]-s['z'])))]),[int(x) for x in k],'Abschnitt')))
+            if k and w.search(a['name'] or '') and min(a['von'],a['bis'])-250<=s['z']<=max(a['von'],a['bis'])+250:c.append((not passt(r),1,0,(r,int(k[int(np.argmin(np.abs(F['z'][k]-s['z'])))]),[int(x) for x in k],'Abschnitt')))
     if c:return min(c,key=lambda q:q[:3])[3]
     for x in S.orte:
-        if x['art']!='gipfel' and w.search(x['name']) and nah(x['z']) and RT and 0<=x['feld']<S.n:
+        if x['art']!='gipfel' and w.search(x['name'] or '') and nah(x['z']) and RT and 0<=x['feld']<S.n:
             r=next((r for r in RT if passt(r)),None)
             if r and min(np.hypot(F['x'][q]-x['x'],F['y'][q]-x['y']) for q in r['felder'])<1500:return r,int(x['feld']),None,'Ort'
 def schneide(S,r,f,s):
