@@ -66,7 +66,8 @@ public sealed partial class Bergtour
 
     // ---- Der Wetterbericht (EICHEN-L) ------------------------------------------------------------------------------------------------------
 
-    private Wetterquelle Quelle(Berggruppe g) => _welt.Vorhersage.Ausruestung(g.Leute.Count, g.Leute.Any(l => l.Wesen.Hat(Wesen.Vorsichtig)), ((g.PlanAuf?.Stunden ?? 0) + (g.PlanAb?.Stunden ?? 0)) * Math.Max(1, g.PlanMal));
+    private Wetterquelle Quelle(Berggruppe g) => g.Radio && Eigene(g) == Wetterquelle.NurHimmel ? Wetterquelle.Radio : Eigene(g);
+    private Wetterquelle Eigene(Berggruppe g) => _welt.Vorhersage.Ausruestung(g.Leute.Count, g.Leute.Any(l => l.Wesen.Hat(Wesen.Vorsichtig)), ((g.PlanAuf?.Stunden ?? 0) + (g.PlanAb?.Stunden ?? 0)) * Math.Max(1, g.PlanMal));
 
     /// <summary>Reicht der Vorrat nicht mehr, wenn sie die angesagten schlechten Tage aussitzen müssen? Gefragt wird nur, wenn noch mehr als ein Tag vor ihnen liegt und der Weg zurück kürzer ist.</summary>
     private bool WetterKommt(Berggruppe g, Mitglied m)

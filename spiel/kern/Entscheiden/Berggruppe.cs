@@ -139,6 +139,8 @@ public sealed class Berggruppe
     // ---- Notfall (S4.4), geführt wird das in kern/Notfall ----
     /// <summary>Haben sie ein Handgerät dabei (P13)? Hören kann sie nur, wer auch eines oder eine Station hat.</summary>
     public bool Funk { get; set; }
+    /// <summary>Sie haben ein Radio für den Wetterbericht dabei, weil der Spieler es so wollte (P176).</summary>
+    public bool Radio { get; set; }
     /// <summary>Einheiten Medizin, die sie dabeihaben (P326).</summary>
     public int Medizin { get; set; }
     /// <summary>Der Notfall, in dem sie gerade stecken, null wenn alles gut ist.</summary>
