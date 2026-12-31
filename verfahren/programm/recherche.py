@@ -107,6 +107,13 @@ def werte(K,R):
                 if x['route']==r['id']:
                     r['wert_fels']=x['fels']
                     for a in r['abschnitte']:a['fels']=x['fels'];a.update(x.get('setze',{}))
+            tb=False
+            for x in K.get('abschnitte_berichtigt',[]):      # Werte, die an der fertigen Karte nach dem Konzept berichtigt wurden (House-Kamin, Flaschenhals): Berg, Name und Höhe des Abschnitts
+                if x['ziel']!=D['ziel']:continue
+                for a in r['abschnitte']:
+                    if x['name'] in a['name'] and (a['von_z'],a['bis_z'])==(x['von_z'],x['bis_z']):a.update({k:x[k] for k in ('fels','eis','griffe','haken','baustein') if k in x});tb=True
+            if tb:
+                for k,w in (('fels','wert_fels'),('eis','wert_eis')):r[w]=max([int(a.get(k) or 0) for a in r['abschnitte'] if not a.get('abseilen')]+[int(r.get(w) or 0)])
             t=False
             if nur_name:      # {Name der Route: {Name des Abschnitts: {fels, eis, ...}}}
                 C=ab.get(r['name'],{})

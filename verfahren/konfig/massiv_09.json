@@ -275,13 +275,72 @@
    "grund": "Frei ging The Nose erst 1993 (Lynn Hill). Jahr und Umgehungen sind belegt, die genaue Lage nicht. Die Jardine Traverse liegt auf denselben Feldern wie bei Ephemeron."
   }
  ],
+ "hoehen_aus_karte": true,
+ "hoehen_aus_karte_grund": "Gitter, Grenze und Höhen wie bei der ersten Karte (USGS), damit beim Neubau nichts verrutscht",
+ "spaeter_nachtragen": [
+  "MM_NEU_EL_CAPITAN_THE_NOSE_FREI",
+  "MM_NEU_EL_CAPITAN_TRIPLE_DIRECT",
+  "MM_NEU_EL_CAPITAN_MR_MIDWEST",
+  "MM_NEU_EL_CAPITAN_MIRAGE",
+  "MM_NEU_EL_CAPITAN_SQUEEZE_PLAY",
+  "MM_NEU_EL_CAPITAN_NEVER_NEVER_LAND",
+  "MM_NEU_EL_CAPITAN_WINGS_OF_STEEL",
+  "MM_NEU_EL_CAPITAN_HORSE_CHUTE",
+  "MM_NEU_EL_CAPITAN_COSMOS",
+  "MM_NEU_EL_CAPITAN_SON_OF_HEART",
+  "MM_NEU_EL_CAPITAN_SUNKIST",
+  "MM_NEU_EL_CAPITAN_FLIGHT_OF_THE_ALBATROSS",
+  "MM_NEU_EL_CAPITAN_NEW_DAWN",
+  "MM_NEU_EL_CAPITAN_SOUTH_SEAS",
+  "MM_NEU_EL_CAPITAN_EL_NINO",
+  "MM_NEU_EL_CAPITAN_ATLANTIC_OCEAN_WALL",
+  "MM_NEU_EL_CAPITAN_AURORA",
+  "MM_NEU_EL_CAPITAN_SHORTEST_STRAW",
+  "MM_NEU_EL_CAPITAN_GENESIS",
+  "MM_NEU_EL_CAPITAN_NEPTUNE",
+  "MM_NEU_EL_CAPITAN_ADRIFT",
+  "MM_NEU_EL_CAPITAN_HEAVY_METAL",
+  "MM_NEU_EL_CAPITAN_ATLANTIS",
+  "MM_NEU_EL_CAPITAN_ALLIED_FORCES",
+  "MM_NEU_EL_CAPITAN_BAD_SEED",
+  "MM_NEU_EL_CAPITAN_WYOMING_SHEEP_RANCH",
+  "MM_NEU_EL_CAPITAN_GULF_STREAM",
+  "MM_NEU_EL_CAPITAN_STICKY_RICE",
+  "MM_NEU_EL_CAPITAN_GRAPE_RACE",
+  "MM_NEU_EL_CAPITAN_EL_CORAZON",
+  "MM_NEU_EL_CAPITAN_CONTINENTAL_DRIFT",
+  "MM_NEU_EL_CAPITAN_LOST_IN_AMERICA",
+  "MM_NEU_EL_CAPITAN_THE_PROPHET",
+  "MM_NEU_EL_CAPITAN_HOCKEY_NIGHT",
+  "MM_NEU_EL_CAPITAN_SPACE",
+  "MM_NEU_EL_CAPITAN_DIRECT_LINE",
+  "MM_NEU_EL_CAPITAN_THE_SHAFT",
+  "MM_NEU_EL_CAPITAN_PREMUIR",
+  "MM_NEU_EL_CAPITAN_SECRET_PASSAGE",
+  "MM_NEU_EL_CAPITAN_LOST_IN_TRANSLATION",
+  "MM_NEU_EL_CAPITAN_READY_TO_GO",
+  "MM_NEU_EL_CAPITAN_MEDITERRANEO",
+  "MM_NEU_EL_CAPITAN_EPHEMERON",
+  "MM_NEU_EL_CAPITAN_IRON_HAWK",
+  "MM_NEU_EL_CAPITAN_TEMPEST",
+  "MM_NEU_EL_CAPITAN_EVERY_MAN_FOR_HIMSELF",
+  "MM_NEU_EL_CAPITAN_DARK_STAR",
+  "MM_NEU_EL_CAPITAN_NEW_JERSEY_TURNPIKE",
+  "MM_NEU_EL_CAPITAN_BAD_TO_THE_BONE",
+  "MM_NEU_EL_CAPITAN_QUO_VADIS",
+  "MM_NEU_EL_CAPITAN_DISORDERLY_CONDUCT",
+  "MM_NEU_EL_CAPITAN_HIGHWAY_TO_HELL",
+  "MM_NEU_EL_CAPITAN_EAGLES_WAY",
+  "MM_NEU_EL_CAPITAN_REACH_FOR_THE_SKY"
+ ],
+ "spaeter_nachtragen_grund": "Beim Bau teilt jede Route die Felder der Wand von Hand. Mit allen Routen am El Capitan bleiben nur Splitter. Diese kommen nach dem Bau mit routen_nachtragen.py dazu, wie am 24.12.2026",
  "leichteste_frei": {
-  "e03a077": 7
+  "e01a179": 7
  },
  "leichteste_frei_grund": {
-  "e03a077": "Die Route „Roulette“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 7. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+  "e01a179": "Die Route „Roulette“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 7. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
  },
  "leichteste_frei_netz": {
-  "e03a077": 7
+  "e01a179": 7
  }
 }

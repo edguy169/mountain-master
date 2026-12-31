@@ -29,6 +29,10 @@ def grenze(K,A):
     b=cv2.imread(p+g,0)>127;G=json.load(open(A+'grob.json'));x0,y1,rg=G['ziel'][2],G['ziel'][5],G['ziel'][0];h,w=G['form'];r=K['res'];xa,yb=M['ursprung'][0]-r/2,M['ursprung'][1]+r/2
     i=np.floor((yb-(y1-(np.arange(h)+.5)*rg))/r).astype(int);j=np.floor((x0+(np.arange(w)+.5)*rg-xa)/r).astype(int);oi=(i>=0)&(i<b.shape[0]);oj=(j>=0)&(j<b.shape[1]);st=np.zeros((h,w),bool);st[np.ix_(oi,oj)]=b[np.ix_(i[oi],j[oj])]
     R=json.load(open(p+'rand.json',encoding='utf8'));np.save(A+'stueck.npy',st);json.dump(dict(stueck=K['stueck'],km2=R['flaeche_km2'],regel=R['regel'],linie=R['linie']),open(A+'grenze.json','w'));print('Grenze aus der fertigen Karte übernommen',R['flaeche_km2'],'km²',flush=True);return True
+def rechteck_grenze(K,A):
+    """Karte ohne Grenze im Tal: das ganze Rechteck ist das Stück (stueck.npy, grenze.json)"""
+    p=ordner(K);R=json.load(open(p+'rand.json',encoding='utf8'));G=json.load(open(A+'grob.json'));xa,yb,(ny,nx)=gitter(K);x0,y1,rg=G['ziel'][2],G['ziel'][5],G['ziel'][0];h,w=G['form'];X=x0+(np.arange(w)+.5)*rg;Y=y1-(np.arange(h)+.5)*rg;st=np.zeros((h,w),bool)
+    st[np.ix_((Y<yb)&(Y>yb-ny*K['res']),(X>xa)&(X<xa+nx*K['res']))]=True;np.save(A+'stueck.npy',st);json.dump(dict(stueck=K['stueck'],km2=R['flaeche_km2'],regel=R['regel'],linie=R['linie']),open(A+'grenze.json','w'))
 def gebiet(K,form):
     """1 eigenes Stück, sonst 0, genau wie in der fertigen Karte. None, wenn sie ein volles Rechteck ist"""
     import cv2

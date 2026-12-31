@@ -56,9 +56,9 @@ Leaning Tower|West Face|Ahwahnee Ledge|1620|g|Band|Breites Band in der überhän
 Mount Watkins|South Face|Sheraton Watkins|2150|g|Band|Band in der oberen Wand|Lagerplatz, 1964 Kampf mit dem Durst|Sheraton|setze={"lager":2}
 K2|Abruzzi|House-Kamin|6600|s|Kamin|30 m hoher Kamin in rotem Fels|Felsstufe zwischen Lager 1 und 2, heute voller Seile|House-Kamin|setze={"fels":5}
 K2|Abruzzi|Black Pyramid|7200|s|Grat|Pyramide aus dunklem, gemischtem Fels|Schwierigster Teil des Sporns, rund 350 m|Black Pyramid
-K2|Abruzzi|Schulter|7750|s|Lagerplatz|Flacher Schneerücken|Letztes Lager, bei Sturm eine Falle (1986, 1995)|Schulter|setze={"lager":3,"lawine":2}
-K2|Abruzzi|Flaschenhals|8250|s|Rinne|Enge, rund 45 bis 50 Grad steile Rinne|Engpass, an dem alle warten, direkt unter dem Eisbalkon (2008)|Flaschenhals|setze={"eis":4,"engpass":true,"serac_min":2}
-K2|Abruzzi|Quergang unter dem Eisbalkon|8340|s|Quergang|Querung nach links auf dünnem Schnee über Fels|Ausgesetzt, reißen hier die Seile, ist der Rückweg zu|Quergang(s)? unter|setze={"eis":3,"fels":2,"serac_min":2}
+K2|Abruzzi|Schulter|7850|s|Lagerplatz|Flacher Schneerücken|Letztes Lager, bei Sturm eine Falle (1986, 1995)|Schulter|setze={"lager":3,"flach":250}
+K2|Abruzzi|Flaschenhals|8250|s|Rinne|Enge, rund 45 bis 50 Grad steile Rinne|Engpass, an dem alle warten, direkt unter dem Eisbalkon (2008)|Flaschenhals, |Flaschenhals unter|setze={"eis":4,"engpass":true,"serac_min":2,"suche":"abschnitt"}
+K2|Abruzzi|Quergang unter dem Eisbalkon|8340|s|Quergang|Querung nach links auf dünnem Schnee über Fels|Ausgesetzt, reißen hier die Seile, ist der Rückweg zu|Quergang(s)? unter|setze={"eis":3,"fels":2,"serac_min":2,"suche":"abschnitt"}
 K2|Abruzzi|Eisbalkon|8410|g|Eisabbruch|Senkrechte Eiswand, die über der Rinne hängt|Bricht unregelmäßig ab und trifft Rinne und Quergang|Eisbalkon|setze={"eisabbruch":true}
 K2|Magic Line|Negrotto-Sattel|6300|s|Scharte|Sattel am Fuß des Pfeilers|Lagerplatz, Beginn der Schwierigkeiten|Negrotto
 K2|North|Hängender Gletscher an der Nordseite|7900|g|Eisabbruch|Eisfeld im oberen Teil des Nordpfeilers|Lawinengefahr unter dem Gipfel|hängenden Gletscher

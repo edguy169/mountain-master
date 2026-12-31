@@ -222,8 +222,11 @@
  "waende": [],
  "markant": [],
  "leichteste_frei": {
-  "Südwand 3": 3,
-  "e03a252": 3
+  "Annapurna I, Nordwestwand": 3,
+  "Südwand 167": 5,
+  "e03a252": 3,
+  "e04a252": 4,
+  "e06a112": 4
  },
  "grob_rand": [
   0.12,
@@ -1808,12 +1811,18 @@
   }
  ],
  "leichteste_frei_grund": {
-  "Südwand 3": "Die Route „Südwand und Südspur (Australier 1983)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "e03a252": "Die Route „Südwestgrat (Cool, Parnell, Varco 2003)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+  "Annapurna I, Nordwestwand": "Die Routen „Nordwestgrat (Polen 1996)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 3. (aus den echten Routen, stueck.py wandwerte)",
+  "Südwand 167": "Die Route „Südwand und Südspur (Australier 1983)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e03a252": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 3, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)",
+  "e04a252": "Die Route „Südwestgrat (Cool, Parnell, Varco 2003)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e06a112": "Die Route „Südwand“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
  },
  "leichteste_frei_netz": {
   "e01a024": 3,
-  "e03a252": 3
+  "e02a024": 5,
+  "e03a252": 3,
+  "e04a252": 4,
+  "e06a112": 4
  },
  "offen_text": [
   "**Seti-Schlucht.** Dort messen NASA und Copernicus nichts, die Höhen kommen aus ASTER GDEM 3 (NASA) mit 30 m.",

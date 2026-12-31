@@ -6,9 +6,9 @@ Geschrieben von `verfahren/stellen_lesen.py liste` aus `verfahren/stellen/berueh
 
 | Stand | Stellen |
 |---|---|
-| fertig | 0 |
-| nur Name | 302 |
-| fehlt | 54 |
+| fertig | 20 |
+| nur Name | 284 |
+| fehlt | 52 |
 | Berg fehlt | 5 |
 | zusammen | 361 |
 
@@ -69,20 +69,20 @@ Geschrieben von `verfahren/stellen_lesen.py liste` aus `verfahren/stellen/berueh
 | Sentinel Rock | Steck-Salathé | The Narrows | 1960* | Kamin. Enger Kamin, unten frei über dem Abgrund | Berühmteste Länge, größere Leute bleiben stecken | nur Name |
 | Leaning Tower | West Face | Ahwahnee Ledge | 1620* | Band. Breites Band in der überhängenden Wand | Lagerplatz | nur Name |
 | Mount Watkins | South Face | Sheraton Watkins | 2150* | Band. Band in der oberen Wand | Lagerplatz, 1964 Kampf mit dem Durst | fehlt |
-| K2 | Abruzzi-Sporn | House-Kamin | 6600 | Kamin. 30 m hoher Kamin in rotem Fels | Felsstufe zwischen Lager 1 und 2, heute voller Seile | nur Name |
-| K2 | Abruzzi-Sporn | Black Pyramid | 7200 | Grat. Pyramide aus dunklem, gemischtem Fels | Schwierigster Teil des Sporns, rund 350 m | nur Name |
-| K2 | Abruzzi-Sporn | Schulter | 7750 | Lagerplatz. Flacher Schneerücken | Letztes Lager, bei Sturm eine Falle (1986, 1995) | nur Name |
-| K2 | Abruzzi-Sporn | Flaschenhals | 8250 | Rinne. Enge, rund 45 bis 50 Grad steile Rinne | Engpass, an dem alle warten, direkt unter dem Eisbalkon (2008) | nur Name |
-| K2 | Abruzzi-Sporn | Quergang unter dem Eisbalkon | 8340 | Quergang. Querung nach links auf dünnem Schnee über Fels | Ausgesetzt, reißen hier die Seile, ist der Rückweg zu | nur Name |
-| K2 | Abruzzi-Sporn | Eisbalkon | 8410* | Eisabbruch. Senkrechte Eiswand, die über der Rinne hängt | Bricht unregelmäßig ab und trifft Rinne und Quergang | nur Name |
-| K2 | Magic Line | Negrotto-Sattel | 6300 | Scharte. Sattel am Fuß des Pfeilers | Lagerplatz, Beginn der Schwierigkeiten | nur Name |
-| K2 | Nordgrat | Hängender Gletscher an der Nordseite | 7900* | Eisabbruch. Eisfeld im oberen Teil des Nordpfeilers | Lawinengefahr unter dem Gipfel | nur Name |
-| Annapurna I | Nordflanke, Franzosen 1950 | Sichel | 7160 | Eisabbruch. Gebogene Eisklippe quer durch die Nordflanke | Darunter laufen Lawinen und Eis über die Route, man will schnell durch | nur Name |
-| Annapurna I | Nordflanke, Franzosen 1950 | Gipfelcouloir | 7950* | Rinne. Rinne durch das letzte Felsband | Einziger Durchlass zum Gipfelgrat | fehlt |
-| Annapurna I | Südwand, Briten 1970 | Eisgrat der Südwand | 5900* | Grat. Sehr schmaler, verwickelter Grat aus Eis | Kostete 1970 mehrere Wochen | nur Name |
-| Annapurna I | Südwand, Briten 1970 | Felsband der Südwand | 7100* | Fels. 300 m hohes Felsband | Schlüssel der Wand | nur Name |
-| Annapurna I | Südwand, Briten 1970 | Flat Iron | 7250* | Grat. Felsrippe in Form eines Bügeleisens | Weg durch das Felsband | fehlt |
-| Annapurna I | Ostgrat, Schweizer 1984 | Roc Noir | 7485 | Lagerplatz. Dunkler Felskopf am Beginn des langen Ostgrats | Ab hier 7 km Grat in großer Höhe, kaum Rückzug | nur Name |
+| K2 | Abruzzi-Sporn | House-Kamin | 6600 | Kamin. 30 m hoher Kamin in rotem Fels | Felsstufe zwischen Lager 1 und 2, heute voller Seile | fertig |
+| K2 | Abruzzi-Sporn | Black Pyramid | 7200 | Grat. Pyramide aus dunklem, gemischtem Fels | Schwierigster Teil des Sporns, rund 350 m | fertig |
+| K2 | Abruzzi-Sporn | Schulter | 7850 | Lagerplatz. Flacher Schneerücken | Letztes Lager, bei Sturm eine Falle (1986, 1995) | fertig |
+| K2 | Abruzzi-Sporn | Flaschenhals | 8250 | Rinne. Enge, rund 45 bis 50 Grad steile Rinne | Engpass, an dem alle warten, direkt unter dem Eisbalkon (2008) | fertig |
+| K2 | Abruzzi-Sporn | Quergang unter dem Eisbalkon | 8340 | Quergang. Querung nach links auf dünnem Schnee über Fels | Ausgesetzt, reißen hier die Seile, ist der Rückweg zu | fertig |
+| K2 | Abruzzi-Sporn | Eisbalkon | 8410* | Eisabbruch. Senkrechte Eiswand, die über der Rinne hängt | Bricht unregelmäßig ab und trifft Rinne und Quergang | fertig |
+| K2 | Magic Line | Negrotto-Sattel | 6300 | Scharte. Sattel am Fuß des Pfeilers | Lagerplatz, Beginn der Schwierigkeiten | fertig |
+| K2 | Nordgrat | Hängender Gletscher an der Nordseite | 7900* | Eisabbruch. Eisfeld im oberen Teil des Nordpfeilers | Lawinengefahr unter dem Gipfel | fertig |
+| Annapurna I | Nordflanke, Franzosen 1950 | Sichel | 7160 | Eisabbruch. Gebogene Eisklippe quer durch die Nordflanke | Darunter laufen Lawinen und Eis über die Route, man will schnell durch | fertig |
+| Annapurna I | Nordflanke, Franzosen 1950 | Gipfelcouloir | 7950* | Rinne. Rinne durch das letzte Felsband | Einziger Durchlass zum Gipfelgrat | fertig |
+| Annapurna I | Südwand, Briten 1970 | Eisgrat der Südwand | 5900* | Grat. Sehr schmaler, verwickelter Grat aus Eis | Kostete 1970 mehrere Wochen | fertig |
+| Annapurna I | Südwand, Briten 1970 | Felsband der Südwand | 7100* | Fels. 300 m hohes Felsband | Schlüssel der Wand | fertig |
+| Annapurna I | Südwand, Briten 1970 | Flat Iron | 7250* | Grat. Felsrippe in Form eines Bügeleisens | Weg durch das Felsband | fertig |
+| Annapurna I | Ostgrat, Schweizer 1984 | Roc Noir | 7485 | Lagerplatz. Dunkler Felskopf am Beginn des langen Ostgrats | Ab hier 7 km Grat in großer Höhe, kaum Rückzug | fertig |
 | Mount Everest | Südostgrat | Khumbu-Eisbruch | 5700 | Eisabbruch. Zerborstener, wandernder Gletscher mit Türmen und Spalten | Gefährlichster Teil im unteren Berg, nur früh am Morgen und mit Leitern (Unglück 2014) | nur Name |
 | Mount Everest | Südostgrat | Westkar | 6200 | Hang. Weites, flaches Gletschertal zwischen drei Wänden | Mittags brennend heiß, von beiden Seiten Lawinen | fehlt |
 | Mount Everest | Südostgrat | Lhotse-Flanke | 7000 | Hang. 40 bis 50 Grad steile, oft blanke Eiswand | Nur mit Fixseilen, hier rutschen Leute ohne Seil ab | nur Name |
@@ -136,8 +136,8 @@ Geschrieben von `verfahren/stellen_lesen.py liste` aus `verfahren/stellen/berueh
 | Ama Dablam | Südwestseite | Pilzgrat | 6200 | Grat. Schmaler Grat aus Schneepilzen | Ausgesetzt, leicht zu zerstören | nur Name |
 | Ama Dablam | Südwestseite | Dablam | 6400 | Eisabbruch. Hängender Gletscher, der dem Berg den Namen gibt | Bricht ab und trifft den alten Platz von Lager 3 (2006) | nur Name |
 | Pumori | Südseite | Südostflanke | 6500* | Eisabbruch. Hängende Gletscher über der Flanke | Lawinen aus Eis | nur Name |
-| Machapuchare | Nordseite | Nick | 6310 | Scharte. Scharte im Nordgrat | Wechsel auf die andere Seite | nur Name |
-| Annapurna III | Südostgrat oder Südostwand | Südostpfeiler | 6500 | Fels. Riesiger Pfeiler aus schlechtem Fels | Erst 2021 bezwungen | nur Name |
+| Machapuchare | Nordseite | Nick | 6310 | Scharte. Scharte im Nordgrat | Wechsel auf die andere Seite | fertig |
+| Annapurna III | Südostgrat oder Südostwand | Südostpfeiler | 6500 | Fels. Riesiger Pfeiler aus schlechtem Fels | Erst 2021 bezwungen | fertig |
 | Jannu | Südseite | Tête de Butoir | 6400* | Grat. Felskopf im Grat | Zugang zur Gipfelwand | nur Name |
 | Jannu | Nordseite | Kopfwand der Nordwand | 7300 | Fels. 700 m senkrechter Fels über 7000 m | Eine der schwersten Wände der Welt (2004) | nur Name |
 | Nanda Devi | Südseite | Longstaff-Sattel | 5910* | Scharte. Sattel am Rand der inneren Mauer | Blick in das Heiligtum | nur Name |
@@ -146,10 +146,10 @@ Geschrieben von `verfahren/stellen_lesen.py liste` aus `verfahren/stellen/berueh
 | Shivling | Ostgrat | Ostgrat | 6000* | Grat. Langer Grat mit Türmen | 13 Tage Kletterei 1981 | nur Name |
 | Meru Peak | Shark's Fin | Shark's Fin | 6100 | Fels. Überhängende Granitklinge | Kletterei an losen Schuppen, am besten mit Portaledge | fehlt |
 | Baintha Brakk | Südwestseite | Gipfelturm des Ogers | 7200 | Fels. Senkrechter Turm mit Pendel | Scott brach sich 1977 beim Abseilen beide Beine | nur Name |
-| Nameless Tower | Slowenische Route | Schneeband am Turm | 5500* | Band. Schneebedecktes Band am Fuß des Turms | Lagerplatz vor der Wand | nur Name |
-| Nameless Tower | Eternal Flame | Schulter am Südgrat | 5400* | Lagerplatz. Schneeige Schulter | Letzter flacher Platz vor der glatten Wand | nur Name |
-| Great Trango Tower | Norwegerroute | Norwegischer Pfeiler | 5600* | Fels. 1500 m glatter Granit | Eine der höchsten senkrechten Wände der Welt, 1984 kamen zwei nicht zurück | nur Name |
-| Shipton Spire | Ship of Fools | Fantasy Island | 4880* | Band. Grasiges Band in der Wand | Lagerplatz | nur Name |
+| Nameless Tower | Slowenische Route | Schneeband am Turm | 5500* | Band. Schneebedecktes Band am Fuß des Turms | Lagerplatz vor der Wand | fertig |
+| Nameless Tower | Eternal Flame | Schulter am Südgrat | 5400* | Lagerplatz. Schneeige Schulter | Letzter flacher Platz vor der glatten Wand | fertig |
+| Great Trango Tower | Norwegerroute | Norwegischer Pfeiler | 5600* | Fels. 1500 m glatter Granit | Eine der höchsten senkrechten Wände der Welt, 1984 kamen zwei nicht zurück | fertig |
+| Shipton Spire | Ship of Fools | Fantasy Island | 4880* | Band. Grasiges Band in der Wand | Lagerplatz | fertig |
 | Rakaposhi | Südwestseite | Monk's Head | 6250 | Grat. Steiler Eisaufschwung im Grat | Schlüsselstelle des Südwestsporns | fehlt |
 | Khan Tengri | Westseite | Westsattel | 5900 | Lagerplatz. Sattel mit Schneehöhlen | Letztes Lager vor dem Marmorgrat | nur Name |
 | Khan Tengri | Westseite | Flaschenhals am Semjonowski-Gletscher | 4900 | Eisabbruch. Enge Gletschergasse unter Eisabbrüchen | Eislawinen (2004) | nur Name |

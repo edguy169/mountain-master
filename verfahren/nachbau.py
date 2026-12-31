@@ -1,0 +1,43 @@
+"""Nach dem Neubau einer schon fertigen Karte (KARTEN-S, 31.12.2026): was an der alten Karte von Hand berichtigt war, soll an der neuen auch stimmen.
+    python3 verfahren/nachbau.py ALTER_ORDNER NEUER_ORDNER [--schreibe]
+1. Vergleicht die Routen: fehlende, andere Werte, verlorene Pendel.
+2. Umleitungen in karten_eichen_wege.json bekommen die Feldnummern der neuen Karte (nächstes Feld der Route zur alten Stelle), danach karten_eichen.py richte laufen lassen.
+3. Hat ein letzter Abschnitt kein Feld bekommen (kurze Gipfelstufe) und ging damit der Wert der Route verloren, gehört das letzte Feld der Route zu ihm und trägt seinen Wert."""
+import sys,os,json,numpy as np
+H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H)
+import packung as PK
+def lauf(alt,neu,schreibe=False):
+    import routen_nachtragen as RN
+    neu=os.path.abspath(neu)+'/';o=os.path.basename(neu.rstrip('/'));A=PK.felder(alt);RA={r['id']:r for r in json.load(open(os.path.join(alt,'routen.json'),encoding='utf8'))};S=RN.Karte(None,neu,{'K':{}});F=S.F;RB={r['id']:r for r in S.routen};tun=[]
+    print(o,'Routen alt',len(RA),'neu',len(RB),'fehlen',sorted(set(RA)-set(RB)),'dazu',sorted(set(RB)-set(RA)))
+    for i,r in RB.items():
+        a=RA.get(i)
+        if a and (a['wert_fels'],a['wert_eis'])!=(r['wert_fels'],r['wert_eis']):print('  Wert anders',i,(a['wert_fels'],a['wert_eis']),'jetzt',(r['wert_fels'],r['wert_eis']))
+        if a and bool(a.get('pendel'))!=bool(r.get('pendel')):print('  Pendel',i,'alt',bool(a.get('pendel')),'neu',bool(r.get('pendel')))
+        if not r['felder'] or not r['abschnitte']:continue
+        z=r['abschnitte'][-1];v=r['abschnitte'][-2] if len(r['abschnitte'])>1 else None;f=r['felder'][-1]
+        if z['felder_bis']<z['felder_von'] and v and v['felder_bis']==len(r['felder'])-1 and v['felder_bis']>v['felder_von'] and F['art'][f]==2 and ((z.get('fels') or 0)>(r['wert_fels'] or 0) or (z.get('eis') or 0)>(r['wert_eis'] or 0)):
+            z['felder_von']=z['felder_bis']=len(r['felder'])-1;v['felder_bis']-=1
+            for k in('fels','eis'):F[k][f]=max(F[k][f],z.get(k) or 0);r['wert_'+k]=max(r['wert_'+k] or 0,z.get(k) or 0)
+            if F['fels'][f] and not F['griffe'][f]:F['griffe'][f]=3
+            if F['fels'][f] and F['eis'][f]:F['baustein'][f]=19;F['anteil_eis'][f]=40
+            for q in S.routen:      # andere Routen über denselben Gipfel
+                if q is not r and f in q['felder']:
+                    for k in('fels','eis'):q['wert_'+k]=max(q['wert_'+k] or 0,int(F[k][f]))
+            tun.append(i);print('  Gipfelstufe',i,'Feld',f,'jetzt Fels',F['fels'][f],'Eis',F['eis'][f])
+    wf=os.path.join(H,'karten_eichen_wege.json');U=json.load(open(wf,encoding='utf8'));um=0;um_=[]
+    for u in U.get(o,[]):
+        r=RB.get(u['route'])
+        if u.get('felder') or not r or (u['von'] in r['felder'] and u['bis'] in r['felder']):continue
+        K=np.array(r['felder']);P=np.stack([F[k][K] for k in 'xyz'],1);n=[int(K[np.linalg.norm(P-[A[k][u[q]] for k in 'xyz'],axis=1).argmin()]) for q in('von','bis')];print('  Umleitung',u['route'],(u['von'],u['bis']),'jetzt',n);um_.append(((u['von'],u['bis']),tuple(n)));um+=1
+    if tun:
+        Fe=S.pruefe([],set());print('  geprüft',Fe[:5] or 'JA')
+        if Fe:return 1
+    if schreibe:
+        if tun:S.schreibe(None)
+        if um:      # nur die Nummern tauschen, die Schreibweise der Datei bleibt
+            t=open(wf,encoding='utf8').read()
+            for a_,b_ in um_:t=t.replace('"von": %d, "bis": %d'%a_,'"von": %d, "bis": %d'%b_)
+            open(wf,'w',encoding='utf8').write(t)
+    return 0
+if __name__=='__main__':a=[x for x in sys.argv[1:] if not x.startswith('--')];sys.exit(lauf(a[0],a[1],'--schreibe' in sys.argv))

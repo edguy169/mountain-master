@@ -76,7 +76,7 @@ def suche(S,s,ziel):
     """(Route, Feld, alle Felder der Stelle, wie gefunden) auf der Karte. Zuerst der Name eines Wegpunkts, dann eines Abschnitts, sonst die Höhe auf der Route"""
     F=S.F;w=re.compile(s['such'],re.I);RT=[r for r in S.routen if r['ziel']==ziel and r['felder'] and (s['route']=='*' or re.search(s['route'],r['name'],re.I) or re.search(s['route'],r['id'],re.I))];RT.sort(key=lambda r:(r.get('wichtig') or 'C',r.get('art')=='ATTEMPT',len(r['name'])))
     if not RT:return None
-    for r in RT:
+    for r in RT if s['setze'].get('suche')!='abschnitt' else []:
         K=np.array(r['felder'],dtype=np.int64);P=np.stack([F['x'][K],F['y'][K],F['z'][K]*3.],1)
         for p in sorted(r['wegpunkte'],key=lambda p:abs(p['z']-s['z'])):
             if w.search(p['name']) and abs(p['z']-s['z'])<=80:return r,int(K[np.argmin(np.linalg.norm(P-np.array([p['x'],p['y'],p['z']*3.]),axis=1))]),None,'Wegpunkt'
@@ -121,7 +121,7 @@ def setze(S,s,r,f,felder,melde):
             if s['art']=='Dach':F['steil'][f]=max(F['steil'][f],95);F['steil_schwer'][f]=max(F['steil_schwer'][f],95)
     for k in ('fels','eis','haken'):
         if k in q and F['art'][f]==2 and F[k][f]<q[k]:
-            grenze=max([int(x.get('wert_'+k) or 0) for x in S.routen if x['felder'] and f in S._fs(x)] or [10]) if k!='haken' else 9
+            grenze=min([int(x.get('wert_'+k) or 0) for x in S.routen if x['felder'] and f in S._fs(x)] or [10]) if k!='haken' else 9
             if q[k]<=grenze:melde.append('%s: %s %d statt %d'%(s['name'],k,q[k],F[k][f]));F[k][f]=q[k]
             if k=='fels' and F['griffe'][f]==0:F['griffe'][f]=3
     if q.get('lager') and F['lager'][f]<q['lager']:melde.append('%s: Lagerplatz %d statt %d'%(s['name'],q['lager'],F['lager'][f]));F['lager'][f]=q['lager'];F['h_lager'][f]=1
@@ -150,18 +150,29 @@ def lauf(o,projekt=KP,probe=False):
         if t is None or t not in ziele:continue
         q=suche(S,s,t)
         if q is None:fehlt.append(s['name']);continue
+        mk=next((x for x in S.orte if x['art']=='markant' and not x.get('stelle') and x['name']!=s['name'] and x['name'].startswith(s['name']+' (') and abs(x['z']-s['z'])<120),None)      # derselbe Ort mit langem Namen aus der Recherche
+        if mk:mk['name']=s['name']
         r,f,felder,wie=q;e=s['setze'];alt=next((x for x in S.orte if x['name']==s['name'] and abs(x['z']-s['z'])<120 and x['art']!='gipfel'),None)
         if e.get('eisabbruch') or s['art']=='Eisabbruch':
             kb=[x for x in S.kfg.get('eisbrueche',[]) if x['name'].startswith(s['name'])]
             if kb:      # die Kante selbst liegt neben der Route: das Feld mitten auf der Linie der Konfig
                 P=np.array([S.lokal(la,lo) for la,lo in kb[0]['linie']]);p=P.mean(0);m=np.flatnonzero(np.hypot(F['x']-p[0],F['y']-p[1])<120);m=m[(F['baustein'][m]==6)] if (F['baustein'][m]==6).any() else m;f=int(m[np.argmin(np.hypot(F['x'][m]-p[0],F['y'][m]-p[1]))]);felder=[int(x) for x in m];wie='Eisabbruch der Konfig'
+        if felder and ('eis' in e or 'fels' in e):      # im Abschnitt lieber ein Feld, an dem der Wert schon stimmt
+            m=[x for x in felder if all(F[k][x]>=e[k] for k in ('eis','fels') if k in e) and abs(F['z'][x]-s['z'])<120];f=min(m,key=lambda x:abs(F['z'][x]-s['z'])) if m else f
+        if e.get('flach'):      # Rücken oder Sattel: das flachste Feld im Umkreis, die Route läuft oft am Rand vorbei
+            m=np.flatnonzero((np.hypot(F['x']-F['x'][f],F['y']-F['y'][f])<e['flach'])&(np.abs(F['z']-s['z'])<100)&(F['wand']==0)&(F['art']!=3))
+            if len(m):f=int(m[np.argmin(F['steil'][m]+np.abs(F['z'][m]-s['z'])/20)])
         if e.get('eigen'):
             g=schon.get(s['name'])      # beim zweiten Lauf gibt es das eigene Feld schon
             if g is None:
                 w_=[x for x in r['felder'] if F['wand'][x]>0 and x not in S.fest];f=min(w_,key=lambda x:abs(F['zmax'][x]-s['z'])) if w_ else f      # die Oberkante eines Felds, die der Höhe am nächsten liegt
                 g=schneide(S,r,f,s)
             if g is not None:f=g;melde.append('%s: eigenes Feld %d'%(s['name'],g));wie='eigenes Feld'
-        if alt and wie!='eigenes Feld':f=alt['feld']
+        if s['art']=='Eisabbruch' and wie!='Eisabbruch der Konfig':      # die Eiskante selbst: das steilste Eis nahe dem Ort, sonst bleibt das Feld der Route
+            c=alt['feld'] if alt else f;m=np.flatnonzero((np.hypot(F['x']-F['x'][c],F['y']-F['y'][c])<250)&(np.abs(F['z']-s['z'])<130)&((F['gletscher']>0)|(F['boden']==5)|(F['boden']==4))&(F['steil']>=48)&(F['eis']>0)&(F['fels']==0))
+            if len(m):f=int(m[np.argmax(F['steil'][m].astype(float)-np.hypot(F['x'][m]-F['x'][c],F['y'][m]-F['y'][c])/20)])
+        if alt and alt['feld']!=f and (s['art']=='Eisabbruch' or abs(F['z'][alt['feld']]-s['z'])>40 or alt['feld'] not in r['felder']):alt.update(feld=int(f),x=round(float(F['x'][f]),1),y=round(float(F['y'][f]),1),hoehe_modell=round(float(F['z'][f])))      # der Ort lag neben der Route
+        elif alt and wie!='eigenes Feld':f=alt['feld']
         setze(S,s,r,f,felder,melde)
         if s['art']=='Band' or 'band' in e:F['band'][f]=max(F['band'][f],2 if (F['art'][f]<=1) else 1)
         x=alt if alt else dict(art='markant',name=s['name'],x=round(float(F['x'][f]),1),y=round(float(F['y'][f]),1),z=s['z'],feld=int(f),hoehe_echt=s['z'],hoehe_modell=round(float(F['z'][f])),baujahr=None,lager=None,unterkunft=None,quelle='verfahren/stellen',herkunft='belegt' if s['sicher'] and wie in('Wegpunkt','Abschnitt') else 'geschätzt')

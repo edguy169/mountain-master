@@ -138,10 +138,13 @@ def laden_karte(nr,was=('z','eis','bild','osm')):
     from pyproj import Transformer
     K=konfig(nr);A=arbeit(nr);res=K['res'];T=Transformer.from_crs(4326,K['epsg'],always_xy=True);kasten=K.get('ausschnitt') if probe() else None;regel='Probe'
     if not kasten and rechteck(K):q=K['grenzen'];m=440/111200;c=math.cos(math.radians(q[0]));kasten=[q[0]-m,q[1]-m/c,q[2]+m,q[3]+m/c];regel='Rechteck um den Berg'
+    ganz=bool(kasten) and not probe() and aus_karte.gitter(K) is not None      # volles Rechteck aus der fertigen Karte: ihr Gitter, kein Streifen außen
     if os.path.exists(A+'gitter.json'):
         G=json.load(open(A+'gitter.json'));ziel=from_origin(G['ziel'][2],G['ziel'][5],res,res);form=tuple(G['form'])
     else:
         if kasten:xa,ya,xb,yb=ausschnitt_vorbereiten(K,A,d,kasten,regel);ziel=from_origin(xa,yb,res,res);form=(int((yb-ya)//res),int((xb-xa)//res))
+        if ganz:
+            xa,yb,form=aus_karte.gitter(K);ziel=from_origin(xa,yb,res,res);aus_karte.rechteck_grenze(K,A)
         else:
             if not os.path.exists(A+'grob.npy'):grob_laden(d,K,A,stueck_daten(K['stueck'])['grenzen'])
             if not os.path.exists(A+'grenze.json') and not aus_karte.grenze(K,A):grenze.stueck(nr)
@@ -161,7 +164,8 @@ def laden_karte(nr,was=('z','eis','bild','osm')):
         q=np.load(f,mmap_mode='r').shape;t=max(1,round(G['form'][0]/q[0]))      # das Bild darf ein ganzes Vielfaches gröber sein
         if any(abs(G['form'][i]/t-q[i])>1 for i in(0,1)):os.remove(f);print('Altes Raster in anderer Größe gelöscht',f,flush=True)
     if not os.path.exists(A+'dom.npy'):
-        if kasten:m=int(400/res);dom=np.full(form,2,'u1');dom[m:-m,m:-m]=1
+        if ganz:dom=np.ones(form,'u1')
+        elif kasten:m=int(400/res);dom=np.full(form,2,'u1');dom[m:-m,m:-m]=1
         else:
             L=json.load(open(A+'grenze.json'))['linie'];xy=[T.transform(lo,la) for la,lo,_ in L];dom=aus_karte.gebiet(K,form)
             if dom is None:dom=rasterize([dict(type='Polygon',coordinates=[xy+[xy[0]]])],out_shape=form,transform=ziel,dtype='uint8')
@@ -169,7 +173,7 @@ def laden_karte(nr,was=('z','eis','bild','osm')):
             k=6;kl=dom[::k,::k]>0;s=np.kron((ndi.distance_transform_edt(~kl)*res*k<=2000)&~kl,np.ones((k,k),bool))[:form[0],:form[1]];dom[:s.shape[0],:s.shape[1]][s&(dom[:s.shape[0],:s.shape[1]]==0)]=2
         np.save(A+'dom.npy',dom);print('Stück km²',round(float((dom==1).sum())*res*res/1e6,1),'mit Streifen',round(float((dom>0).sum())*res*res/1e6,1),flush=True)
     if os.path.exists(A+'dom.npy') and dom is None:dom=np.load(A+'dom.npy')
-    if 'z' in was and not os.path.exists(A+'z.npy') and not kasten:
+    if 'z' in was and not os.path.exists(A+'z.npy') and (ganz or not kasten):
         z=aus_karte.hoehen(K,A,G)
         if z is not None and any('profil' in t_ for t_ in K.get('tuerme') or []):import tuerme;tuerme.formen(nr,z)      # nur für turm.npz (Umriss und Eis der Türme), ihre Form steckt schon in den Höhen
         if z is not None:np.save(A+'z.npy.teil.npy',z.astype('f4'));os.replace(A+'z.npy.teil.npy',A+'z.npy');print('Höhen',z.shape,round(float(z.min())),round(float(z.max())),flush=True)

@@ -202,15 +202,18 @@
  "waende": [],
  "markant": [],
  "leichteste_frei": {
-  "Nameless Tower, Südwand": 7,
-  "Great Trango Tower, Nordwestwand": 5,
-  "e04a320": 5,
-  "K2, Südwestwand 2": 3,
-  "K2, Südwestwand 5": 3,
+  "e01a214": 4,
+  "e01a382": 4,
+  "e04a053": 7,
+  "e04a067": 5,
+  "e05a044": 3,
+  "e05a061": 3,
   "e05a107": 4,
   "e05a167": 4,
   "e05a193": 4,
-  "e05a253": 3
+  "e05a253": 3,
+  "Nameless Tower, Südwand": 7,
+  "Great Trango Tower, Nordwestwand": 5
  },
  "grob_rand": [
   0.12,
@@ -1637,26 +1640,32 @@
   }
  ],
  "leichteste_frei_grund": {
-  "Nameless Tower, Südwand": "Die Route „Britische Route über die Südwestwand zum Gipfel“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 7. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "Great Trango Tower, Nordwestwand": "Die Route „Nordwand (Nordnordwestflanke), Selters und Woolums 1984, übliche Route“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "e04a320": "Die Route „Nordwestwand, Parallelniy Mir 2011“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "K2, Südwestwand 2": "Die Route „Nordwestgrat und Nordgrat, Béghin und Profit 1991“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "K2, Südwestwand 5": "Die Route „Magic Line (Südsüdwestpfeiler) über den Negrotto-Sattel, Polen und Slowaken 1986“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "e05a107": "Die Routen „Magic Line (Südsüdwestpfeiler) über den Negrotto-Sattel, Polen und Slowaken 1986“, „Südwand (Polnische Linie, mittlere Rippe), Kukuczka und Piotrowski 1986“, „Südwestgrat mit Querung der Westwand zum Südsüdwestgrat, Japaner 1981“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
-  "e05a167": "Die Route „Nordwestgrat und Nordgrat, Béghin und Profit 1991“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "e05a193": "Die Route „Südwestgrat mit Querung der Westwand zum Südsüdwestgrat, Japaner 1981“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "e05a253": "Die Route „Südwestgrat bis 7650 m, dann Querung der Westwand zum Nordnordwestgrat und Nordgrat, Japaner 1997“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+  "e01a214": "Die Route „Česen-Route (Südsüdostsporn), erste vollständige Besteigung durch Basken 1994“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a382": "Die Route „Nordwestgrat und Nordgrat, Béghin und Profit 1991“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e04a053": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 7, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)",
+  "e04a067": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 5, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)",
+  "e05a044": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 3, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)",
+  "e05a061": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 3, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)",
+  "e05a107": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 4, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)",
+  "e05a167": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 4, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)",
+  "e05a193": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 4, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)",
+  "e05a253": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 3, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)",
+  "Nameless Tower, Südwand": "Die Route „Spanische Route (Gallego-Route), Südwand“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 7. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Great Trango Tower, Nordwestwand": "Die Route „Nordwand (Nordnordwestflanke), Selters und Woolums 1984, übliche Route“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
  },
  "leichteste_frei_netz": {
+  "e01a214": 4,
+  "e01a382": 4,
   "e04a053": 7,
   "e04a067": 5,
-  "e04a320": 5,
   "e05a044": 3,
   "e05a061": 3,
   "e05a107": 4,
   "e05a167": 4,
   "e05a193": 4,
-  "e05a253": 3
+  "e05a253": 3,
+  "e06a036": 7,
+  "e06a046": 5
  },
  "offen_text": [
   "**Mitre Peak** stand in der Liste beim Stück 2.1, liegt aber im Gelände dieses Stücks. Er ist hier gebaut, `daten/karten.json` ist geändert.",
@@ -1718,5 +1727,31 @@
    "grund": "Frei ging Eternal Flame erst 2009 (Thomas und Alexander Huber). Jahr belegt, Lage der Umgehung nicht genannt, genommen ist das nächste freie Feld auf der Höhe des Pendels."
   }
  ],
- "eisbrueche": [{"name": "Eisbalkon über dem Flaschenhals", "linie": [[35.88038, 76.51407], [35.88074, 76.51479], [35.88091, 76.51552], [35.8809, 76.51635]], "breite_m": 50, "ha": 10, "geschaetzt": true, "grund": "Belegt ist der Eisbalkon über Flaschenhals und Quergang (Unglück vom 1. und 2. August 2008). Er fehlt im Gletscherarchiv. Die Lage folgt der 60 bis 75 Grad steilen Kante im Gelände auf 8300 bis 8450 m, 10 Hektar Firnfeld dahinter sind geschätzt (ein Abbruch etwa alle 3 Wochen, P102)."}]
+ "eisbrueche": [
+  {
+   "name": "Eisbalkon über dem Flaschenhals",
+   "linie": [
+    [
+     35.88038,
+     76.51407
+    ],
+    [
+     35.88074,
+     76.51479
+    ],
+    [
+     35.88091,
+     76.51552
+    ],
+    [
+     35.8809,
+     76.51635
+    ]
+   ],
+   "breite_m": 50,
+   "ha": 10,
+   "geschaetzt": true,
+   "grund": "Belegt ist der Eisbalkon über Flaschenhals und Quergang (Unglück vom 1. und 2. August 2008). Er fehlt im Gletscherarchiv. Die Lage folgt der 60 bis 75 Grad steilen Kante im Gelände auf 8300 bis 8450 m, 10 Hektar Firnfeld dahinter sind geschätzt (ein Abbruch etwa alle 3 Wochen, P102)."
+  }
+ ]
 }

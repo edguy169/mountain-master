@@ -1566,6 +1566,7 @@ class Massiv:
                 lab[maske]=w['n'];w['n']+=1;return w['n']-1
             rang={'A':0,'B':1,'C':2};pfade=[]
             for r in sorted(D['routen'],key=lambda r:rang.get(r.get('wichtig','C'),2)):
+                if r['id'] in s.K.get('spaeter_nachtragen',[]):continue      # kommt nach dem Bau mit routen_nachtragen.py dazu
                 if r.get('verlauf')=='gelaende':continue      # laeuft neben der Wand ueber das Gelaende: routen_felder()
                 px=[pixel(p) for p in r['wegpunkte']];weg=[]
                 for (v0,u0),(v1,u1) in zip(px,px[1:]):
@@ -1702,6 +1703,7 @@ class Massiv:
             if not any(o['name']==gp['name'] for o in s.orte):s.orte.append(dict(art='gipfel',name=gp['name'],x=jj*res,y=ii*res,z=gp['z'],feld=int(s.feld_bei(ii,jj)),hoehe_echt=gp['z'],hoehe_modell=round(float(sub.max())),baujahr=None,lager=None,quelle='Massivliste',herkunft=her))
     def recherche_alle(s):
         if not hasattr(s,'_rech'):s._rech=recherche(s.K)
+        if not hasattr(s,'_spaeter'):s._spaeter=[D.update(routen=[r for r in D['routen'] if r['id'] not in s.K.get('spaeter_nachtragen',[])]) for D in s._rech]
         return s._rech
     def feld_bei(s,i,j):
         if not s.maske[i,j]:return s.lab[i,j]

@@ -39,7 +39,7 @@ def einheiten(nr):
     from pyproj import Transformer
     from recherche import recherche
     K=konfig(nr);A=arbeit(nr);prom=float(K.get('einheit_prom',K.get('einheit_scharte_m',250)));klein=float(K.get('einheit_klein_km2',30));gross=float(K.get('einheit_gross_km2',K.get('einheit_gross',K.get('einheit_km2',110))))
-    if K.get('waende') and rechteck(K):prom=1e9      # Wände von Hand (Yosemite) stünden sonst samt ihren Routen in jeder Einheit noch einmal. Eine kleine Karte bleibt ein Stück
+    if K.get('waende') and rechteck(K):prom=klein=gross=1e9;K['einheit_haupt']=False;K['einheit_teilen_km2']=1e9      # Wände von Hand (Yosemite) stünden sonst samt ihren Routen in jeder Einheit noch einmal. Eine kleine Karte bleibt ein Stück
     G=json.load(open(A+'grob.json'));z=np.nan_to_num(np.load(A+'grob.npy'));st=np.load(A+'stueck.npy');x0,y1,rg=G['ziel'][2],G['ziel'][5],G['ziel'][0];zs=ndi.gaussian_filter(z,2);k=3
     zk=ndi.maximum_filter(zs,k)[k//2::k,k//2::k];M=np.zeros(z.shape,np.int32);n=0
     for (r,c),hz,p in grenze.selbstaendig(zk,prom):

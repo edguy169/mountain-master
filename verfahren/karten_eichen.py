@@ -246,6 +246,7 @@ def umleiten(S,o,melde):
         if u.get('felder'):      # Folgeauftrag: das neue Stück steht schon fest (linien_steil.py)
             if u['von'] in k and k[k.index(u['von']):k.index(u['von'])+len(u['alt'])]==u['alt']:aus.append(verlegen(S,r,u,melde))
             continue
+        if u['von'] not in k or u['bis'] not in k:melde.append('Umleitung von %s: die Karte ist neu gebaut, andere Feldnummern'%r['name']);continue
         i,j=k.index(u['von']),k.index(u['bis'])
         if not (F['wand'][k[i:j+1]]>0).any():continue      # schon umgeleitet
         D={k[i]:0.};V={};q=[(0.,k[i])]
