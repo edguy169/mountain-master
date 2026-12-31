@@ -12,5 +12,8 @@ switch (arg.Count > 0 ? arg[0] : "")
     case "wechsel": Red5.Wechsel.Lauf(ab, zahl); break;
     case "kombi": Red5.Kombi.Lauf(ab, zahl); break;
     case "stil": Red5.StilProbe.Lauf(ab, zahl); break;
+    case "erbe": Red5.Erbe.Lauf(ab, zahl); break;
+    case "wieder": Red5.Wieder.Lauf(ab, zahl, arg.Contains("--allein")); break;
+    case "entfernt": Red5.Entfernt.Lauf(ab, zahl, arg.Contains("--tod")); break;
     default: Console.WriteLine("Befehle: summen"); break;
 }

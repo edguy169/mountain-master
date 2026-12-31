@@ -1,4 +1,4 @@
-# Bericht RED5, Prüfer 3 (Übergänge), Zwischenstand 2
+# Bericht RED5, Prüfer 3 (Übergänge), Zwischenstand 3
 
 Stand des Spiels: 6e7076e. Geprüft: Touren, Expeditionen, Abenteuer. Karriere und Kindheit nicht.
 Alle Läufe mit eigenen Skripten in `spiel/red5/c/`. Bauen und starten:
@@ -87,6 +87,27 @@ In der Karriere nimmt `SpielwerteEigene.cs` das „frei" wieder zurück, hier ni
 
 **Vorschlag.** Gruppe, „frei", Flaschen und Träger erst beim Weitergehen an den Stil anpassen; die Wahl des Spielers bleibt gespeichert.
 
+### F7  Art 14, Schwere B: Nach dem eigenen Tod erben die neuen Figuren Bekanntschaften und Leiche der alten
+
+**Was der Spieler erlebt.** Seine Figur stirbt, er beginnt eine neue Tour. Die frisch gewürfelten Leute gelten schon als Seilpartner
+und haben Vertrauen und Sympathie zueinander. Am Berg ist außerdem ein Toter vermerkt, dessen Nummer jetzt jemand Lebendes trägt, auch die eigene Figur.
+
+**Nachstellen.** `erbe --ab 1 --zahl 20` (Matterhorn, eigene Figur stirbt, „neue Tour", Gruppe würfeln). 13 neue Gruppen:
+13 mit geerbten Seilpartnern, 9 mit geerbten Beziehungen, 13 mit einer Nummer, die als Toter am Berg liegt. Noch vor dem ersten Schritt.
+
+**Erwartet.** Neue Leute kennen sich nicht und sind nicht tot. **Bekommen.** Sie übernehmen die Vorgeschichte.
+
+**Ursache.** `kern/Seiten/Spiel/Spielwerte.cs`, `NeueTour`: `Kartei.Leeren()` fängt wieder bei Nummer 1 an, aber Tote am Berg,
+Seilpartner, Beziehungen und offene Rettungen bleiben stehen.
+
+**Wo noch.** `SpielkernFern.cs` leert beim Wechsel genau diese Listen mit (Körper, Beziehungen, Linienbuch, Lagerbuch, Vermisste, Einsätze), `NeueTour` nicht.
+
+**Dazu Verdacht.** Findet eine spätere Gruppe einen Toten aus einer früheren Tour, stünde in der Meldung „?" oder der Name eines Neuen.
+Ein Finden am Berg ließ sich nicht herbeiführen (Versuche mit `wieder`).
+
+**Vorschlag.** Nummern nie neu vergeben und beim Neubeginn alles leeren, was an Nummern hängt. Ob Tote einer alten Tour am Berg bleiben sollen, braucht eine Entscheidung
+(Vorschlag: nein, jede Tour ist eine neue Welt).
+
 ### F4  Art 28, Schwere C: In Abenteuern verschiebt sich nach dem Laden die Woche für das Zusammenwachsen
 
 **Was der Spieler erlebt.** Kaum etwas; wann zwei Leute durch gemeinsames Gehen vertrauter werden, kann um einen Tag anders fallen.
@@ -121,6 +142,8 @@ In der Karriere nimmt `SpielwerteEigene.cs` das „frei" wieder zurück, hier ni
 | Gruppe geteilt | Leute, Ort, Führer, Seil, Zelt, Medizin, Funk, Etappenziel | **F1** |
 | Last nicht angekommen, Depot | Essen, Flaschen, Material | **F2** |
 | Speichern und Laden | alles, auch offene Meldungen | **F3, F4** |
+| Nächste Tour nach eigenem Tod | Nummern, Seilpartner, Beziehungen, Tote am Berg | **F7** |
+| Teilnehmer weggeschickt, Gruppe aufgelöst | Kartei, Gruppe | 719 Weggeschickte: nach Start, Ende, neuer Tour und 5 Jahren nirgends mehr in Gruppen oder Namen |
 | Stil gewechselt vor dem Start | Gruppe, „frei", Flaschen, Träger | **F5** |
 | Leiter oder Führer stirbt (Expedition) | Rolle, Rat, Gipfeleintrag | 120 Expeditionen, 360 Tote, 70 mal der Leiter: kein toter Leiter im Amt, kein Toter in zwei Gruppen, am fremden Seil oder als Führer am Gipfel |
 | Lager nicht mehr da | Leute, Essen, Flaschen, Material | 40 Expeditionen: niemand wohnt in einem Lager, das nicht steht |
@@ -135,7 +158,7 @@ In der Karriere nimmt `SpielwerteEigene.cs` das „frei" wieder zurück, hier ni
 |---|---|---|
 | 3 | F1, F2, F5 | 379 Etappen abwärts, 10 erzwungene Trennungen, 120 Expeditionen mit 360 Toten, 20 Stilproben |
 | 4 | nichts abgestürzt (Fund F5 beim Aufbau der Spiele) | 154 ganze Touren über die Klicks, `kombi --ab 0 --zahl 150` plus 4 gezielte; jedes mögliche Paar kam vor |
-| 14 | 1 Verdacht (Depot) | noch offen |
+| 14 | F7, 2 Verdachte (Depot, Fund einer alten Leiche) | 719 Weggeschickte (`entfernt`), 41 erzwungene Tode in Touren (`entfernt --tod`), 360 Tote in Expeditionen (`wechsel`), neue Tour nach eigenem Tod 13 mal (`erbe`) |
 | 15 | F2, F6 | 160 Expeditionen, Essen, Flaschen, Medizin: nie mehr geworden; Kennungen in massivliste und allen Karten gezählt |
 | 28 | F3, F4 | 30 Kletter-Touren und 120 Abenteuer je mit und ohne Laden |
 
