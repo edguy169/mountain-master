@@ -40,3 +40,21 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 31.12.2026 | WM-EXPEDITIONEN | Welche acht Berge China 1980 öffnet | Everest, Shishapangma, Muztagh Ata, Kongur Tagh, Kongur Tiube, Minya Konka, Siguniang, Bogda | So lassen |
 | 31.12.2026 | WM-EXPEDITIONEN | Jahreszeit der Genehmigung | Es zählt der Tag 35 Tage nach der Abreise | So lassen |
 | 31.12.2026 | WM-EXPEDITIONEN | Einladung in gesperrte Länder | Bekommt ein Leiter ab Ansehen 1.000 | Wie bei Fremden im Ausland |
+| 31.12.2026 | WM-EREIGNISSE | Kleine Reise, die der Partner vorschlägt | Will er wieder los, fragt der Partner nach 30 Tagen noch einmal. Auf nächstes Jahr vertrösten geht einmal | So lassen |
+| 31.12.2026 | WM-EREIGNISSE | Nein zum Antrag | Kostet so viel wie das erste Jahr Hinhalten, nach einem Jahr wird wieder gefragt | So lassen |
+| 31.12.2026 | WM-EREIGNISSE | Ehrliche Antworten zuhause | Zählen für das Vertrauen wie ein gehaltenes Wort | So lassen |
+| 31.12.2026 | WM-EREIGNISSE | Großes Hochzeitsfest | 20 M je Gast, so viel wie ein Tag Urlaub. Mit jedem Gast kommt man sich so nah wie nach einem Gespräch | So lassen |
+| 31.12.2026 | WM-EREIGNISSE | Polizei am Zeltplatz | Nur bis 1973, nur Unverheiratete, einmal beim ersten gemeinsamen Urlaub. Ein zweites Zelt kostet 20 M | So lassen |
+| 31.12.2026 | WM-EREIGNISSE | Auftritte für die Firma | Die Firma ruft im April und im September an, jedes Mal wegen der Hälfte der Tage | So lassen |
+| 31.12.2026 | WM-EREIGNISSE | Buch wird knapp | Der Verlag meldet sich ein halbes Jahr vor der Frist | So lassen |
+| 31.12.2026 | WM-EREIGNISSE | Lesungen stehen aus | Der Verlag meldet sich einen Monat vor Schluss | So lassen |
+| 31.12.2026 | WM-EREIGNISSE | Fragen zu Geld | Dieselbe Frage kommt höchstens jedes halbe Jahr, die nach der Arbeit einmal im Jahr | So lassen |
+| 31.12.2026 | WM-EREIGNISSE | Streit zwischen zwei Freunden | Zu einem halten zählt für ihn wie ein gehaltenes Wort, für den anderen wie ein verlorener Platz | So lassen |
+| 31.12.2026 | WM-EREIGNISSE | Sich über einen Freund lustig machen, der kürzertritt | Kommt an wie ein weggenommener Platz | So lassen |
+| 31.12.2026 | WM-EREIGNISSE | Alte Bekannte wiedertreffen | Jeden einmal, höchstens alle 30 Tage jemanden | So lassen |
+| 31.12.2026 | WM-EREIGNISSE | Beerdigung | Findet innerhalb von 14 Tagen statt | So lassen |
+| 31.12.2026 | WM-EREIGNISSE | Lawine, vor der niemand gewarnt hat | Keiner nimmt es ihm übel. Er sich selbst so sehr, wie wenn er gegen seine Art handelt | So lassen |
+| 31.12.2026 | WM-EREIGNISSE | Eine Lawine schwerer darstellen, als sie war | Wirkt halb so stark wie ein offenes Gespräch | So lassen |
+| 31.12.2026 | WM-EREIGNISSE | Beben, Haus zerstört | Nach einem starken Beben verlieren zwei von drei Trägern, die dort wohnen, ihr Haus | Mit S4c abstimmen |
+| 31.12.2026 | WM-EREIGNISSE | Nach dem Beben helfen | Selbst helfen dauert 14 Tage, Geld schicken kostet 600 M, so viel wie 30 Urlaubstage | So lassen |
+| 31.12.2026 | WM-EREIGNISSE | Nach dem Beben, was der Träger davon hält | Geld zählt wie ein gehaltenes Wort, helfen wie Hilfe am Berg, nichts tun wie etwas Verschwiegenes | So lassen |
