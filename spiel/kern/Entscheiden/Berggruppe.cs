@@ -167,6 +167,8 @@ public sealed class Berggruppe
     public int Medizin { get; set; }
     /// <summary>Der Notfall, in dem sie gerade stecken, null wenn alles gut ist.</summary>
     public Kern.Notfall.Notlage? Not { get; internal set; }
+    /// <summary>Sie sind auf dem Weg zu jemandem in Not oder überlegen es gerade (RETTUNG Punkt 4).</summary>
+    public Hilfsgang? Hilfsgang { get; internal set; }
     /// <summary>Einem von ihnen ist gerade etwas passiert, und noch hat keiner etwas getan (RETTUNG Punkt 5).</summary>
     public Unglueck? Unglueck { get; internal set; }
     /// <summary>Sind sie überfällig, steht hier, wer sie sucht und wie weit das ist.</summary>

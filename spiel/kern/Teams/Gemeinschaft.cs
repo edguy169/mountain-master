@@ -28,7 +28,9 @@ public sealed partial class Gemeinschaft
         if (f.Gruppe.Stand != Gruppenstand.Unterwegs || f.Ihre.Stand != Gruppenstand.Unterwegs) return; var t = Spieler!;
         if (f.Art == Teamfragenart.Zusammen) { if (ja) Verbinde(t, f.Gruppe, f.Andere, f.Ihre, f.Seil); else if (!SindZusammen(f.Gruppe, f.Ihre)) { t.Tour!.Melde(f.Gruppe, "berg.getrennt_weiter"); f.Andere.Tour!.Melde(f.Ihre, "berg.getrennt_weiter"); } return; }
         if (f.Ihre.Not is null) return; if (!ja) { f.Andere.Tour!.Melde(f.Ihre, "berg.hilfe_verweigert", new[] { t.Sprecher(f.Gruppe).Nummer }); return; }
-        f.Andere.Tour!.RuftAndere(f.Ihre, Kraeftig(t, f.Gruppe).ToArray(), f.Da, true); Aufbruch(f.Andere, f.Ihre, _ => f.Kraft);
+        // Ab jetzt hängt alles an der Tour des Spielers: Trupp, Ausrüstung, der Weg dorthin und was er dort tut (RETTUNG Punkt 4)
+        var h = t.Tour!.Verlauf; var gaeste = f.Ihre.Leute.ToList(); var v = new Verbund { TeamA = t, A = t.Tour.Uebernimm(f.Ihre), TeamB = f.Andere, B = f.Ihre, Fest = true, Hilft = true, Gaeste = gaeste }; (v.Stuecke, v.Gipfel, v.Vorfaelle, v.Rasten) = (h.Stuecke.Count, h.Gipfel.Count, h.Vorfaelle.Count, h.Rasten.Count);
+        f.Andere.Vertreter = f.Andere.Sprecher(v.A); if (_wo.Remove(f.Ihre, out var platz)) Raeume(platz); Bergtour.GehtMit(f.Ihre); Zusammen.Add(v); Geholfen++; t.Tour.BieteHilfeAn(f.Gruppe, v.A, true); V.Vergiss();
     }
     /// <summary>Der Spieler überspringt, und eine Frage steht noch offen: Sein Kletterer wägt ab wie jeder andere Leiter.</summary>
     public void AntworteSelbst()

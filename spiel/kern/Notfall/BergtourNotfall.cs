@@ -49,6 +49,7 @@ public sealed partial class Bergtour
         if (g.ToteBesprochen < g.Leute.Count(l => !l.Lebt)) { g.ToteBesprochen = g.Leute.Count(l => !l.Lebt); BringenSieDenToten(g, leute); }
         Vermissen(g); if (g.Not is null) Begleite(g, leute); if (g.Not is not { } n) return false;
         if (n.Art == Notart.Toter) { if (g.Stelle >= g.Weg.Stellen.Count) { g.Geborgen.Add(n.Wer); g.Not = null; return false; } BringeWeiter(g, n); return true; }
+        if (g.Hilfsgang is { Von: >= 0 } && g.Stelle >= g.Weg.Stellen.Count) { KommtAn(g); return true; }
         var opfer = g.Leute.FirstOrDefault(l => l.Nummer == n.Wer); if (opfer is null || !opfer.Lebt) { NotVorbei(g, n, opfer); return false; }
         if (g.Stelle >= g.Weg.Stellen.Count) { NotVorbei(g, n, opfer); return false; }
         KommenHelfer(g, n); if (Erholt(g, n, opfer)) { Melde(g, "berg.besser", new[] { opfer.Nummer }); NotVorbei(g, n, opfer); return false; }
@@ -58,7 +59,7 @@ public sealed partial class Bergtour
         Benachrichtige(g, n); if (n.Gemeldet is not null && !n.Einsatz) Schicke(g, n);
         if (HubschrauberHolt(g, n, opfer)) return true; TruppKommt(g, n);
         if (n.Art == Notart.InDerSpalte && ZiehenIhnHeraus(g, n, opfer)) return true;
-        if (!n.Versorgt) { n.Versorgt = true; if (n.Art is not (Notart.SitzenFest or Notart.InDerSpalte) && Versorge(g, opfer)) return true; }
+        if (!n.Versorgt && FrageVersorgen(g, n, opfer)) return true; if (!n.Versorgt) { n.Versorgt = true; if (n.Versorgt1 == false) { n.Versorgt1 = null; return NotfallSchritt(g, leute); } if (n.Art is not (Notart.SitzenFest or Notart.InDerSpalte) && Versorge(g, opfer)) return true; }
         if (n.Unterwegs) { BringeWeiter(g, n); return true; }
         if (HaeltSich(g, n)) return true; if (n.Probiert) return false;
         if (OpferSchritt(g, n, opfer)) return true; if (n.Probiert) return false;
@@ -205,6 +206,7 @@ public sealed partial class Bergtour
             for (int i = 0; i < Leiten.Funkversuche; i++) if (_w.Random() < _welt.Jahr.FunkspruchKommtDurch) { n.Gemeldet = g.Jetzt; break; }
             if (n.Gemeldet is null) Melde(g, "berg.funk_stumm"); else { var wer = Helfer(g, n).FirstOrDefault() ?? g.Lebende.First(l => l.Koerper.EntscheidetMit); Melde(g, "berg.hilfe_gerufen", new[] { wer.Nummer }); Gesehen(g); n.Entschieden = false; HoerenDavon(g, null); return; }
         }
+        if (n.Boten.Count == 0 && n.Angerufen is { } schon && g.Jetzt >= schon) { n.Gemeldet = g.Jetzt; Gesehen(g); n.Entschieden = false; return; }
         foreach (int nr in n.Boten)
         {
             var b = Gruppen[nr]; if (n.Angerufen is { } um && g.Jetzt >= um) { Angerufen(b, g, n); return; }
@@ -272,7 +274,10 @@ public sealed partial class Bergtour
         if (n.Art == Notart.Toter || n.Retter > 0) return; int f = g.Feld;
         foreach (var x in Gruppen.ToArray())
         {
-            if (ReferenceEquals(x, g) || x.Stand != Gruppenstand.Unterwegs || x.Not is not null || n.Boten.Contains(x.Nr) || !SelberAufstieg(x.Auf, g.Auf) || Math.Abs((x.Jetzt - g.Jetzt).TotalHours) > 2 || Meter(x.Feld, f) > (GibtZeichen(g) ? Rettung!.Regeln.RufweiteM : Rettung!.Regeln.NahM)) continue;
+            if (ReferenceEquals(x, g) || x.Stand != Gruppenstand.Unterwegs || x.Not is not null || x.Hilfsgang is not null || n.Boten.Contains(x.Nr)) continue;
+            // Der Spieler entscheidet selbst, ob er hingeht
+            if (FragtHier(x)) { if (n.SpielerWeiss || Math.Abs((x.Jetzt - g.Jetzt).TotalHours) > 2 || !BekommtMit(x, g)) continue; n.SpielerWeiss = true; Melde(x, "berg.hoert_not", new[] { n.Wer }); BieteHilfeAn(x, g, false); continue; }
+            if ( !SelberAufstieg(x.Auf, g.Auf) || Math.Abs((x.Jetzt - g.Jetzt).TotalHours) > 2 || Meter(x.Feld, f) > (GibtZeichen(g) ? Rettung!.Regeln.RufweiteM : Rettung!.Regeln.NahM)) continue;
             var mit = x.Lebende.Where(l => l.Koerper.Gehen.Kann == Kann.Selbst && l.Naehe(n.Wer) >= Entscheiden.Naehe.Team && !(l.Spieler && Spielweise != Spielweise.Ueberspringen)).ToArray(); if (mit.Length == 0 || mit.Length != x.Lebende.Count()) continue;
             foreach (var l in mit) { x.Leute.Remove(l); if (ReferenceEquals(x.Fuehrer, l)) x.Fuehrer = null; } g.Leute.AddRange(mit); x.Seile.Clear(); g.Seile.Clear(); g.LetzterKoerper = Koerperstand(g); n.Entschieden = false; Sage("notfall.helfer_da", g, mit[0].Nummer, n.Wer); x.Stand = Gruppenstand.Unten;
         }
@@ -282,8 +287,23 @@ public sealed partial class Bergtour
     {
         foreach (int nr in wer) if (Gruppen.FirstOrDefault(x => !ReferenceEquals(x, g) && x.Stand is Gruppenstand.Unten or Gruppenstand.AmZiel && x.Lebende.Any(l => l.Nummer == nr)) is { } x)
         {
-            var l = x.Leute.First(y => y.Nummer == nr); x.Leute.Remove(l); if (ReferenceEquals(x.Fuehrer, l)) x.Fuehrer = null; g.Leute.Add(l); g.Seile.Clear(); g.LetzterKoerper = Koerperstand(g); g.Not!.Entschieden = false; if (g.Not.Art is Notart.SitzenFest or Notart.Haengt) g.Not.Wieder = g.Jetzt; Sage("notfall.helfer_da", g, nr, g.Not.Wer);
+            var l = x.Leute.First(y => y.Nummer == nr); x.Leute.Remove(l); if (ReferenceEquals(x.Fuehrer, l)) x.Fuehrer = null; g.Leute.Add(l); if (x.Leute.Count == 0) { g.Medizin += x.Medizin; g.Funk |= x.Funk; g.ZeltDabei |= x.ZeltDabei; x.Medizin = 0; } g.Seile.Clear(); g.LetzterKoerper = Koerperstand(g); g.Not!.Entschieden = false; if (l.Spieler) g.Not.Versorgt = false; if (g.Not.Art is Notart.SitzenFest or Notart.Haengt) g.Not.Wieder = g.Jetzt; if (nr == wer[0]) Sage("notfall.helfer_da", g, nr, g.Not.Wer);
         }
+    }
+    /// <summary>ANNAHME: Beim Hinunterbringen wird der Spieler alle vier Stunden neu gefragt.</summary>
+    private const double NeuFragenStunden = 4;
+    /// <summary>Bekommt eine andere Gruppe derselben Tour mit, dass hier jemand Hilfe braucht (RETTUNG Punkt 1)?</summary>
+    private bool BekommtMit(Berggruppe x, Berggruppe g)
+    {
+        var r = Rettung!.Regeln; double weit = Meter(x.Feld, g.Feld); if (weit <= r.NahM) return true; bool zeichen = GibtZeichen(g); if (zeichen && weit <= r.RufweiteM || Funkt(x) && Funkt(g) && zeichen) return true; bool fernglas = x.Lebende.Any(l => l.Koerper.EntscheidetMit && l.Geher.Ausstattung.Hat("fernglas"));
+        return (fernglas && weit <= _welt.Regeln.SichtHoechstensM || zeichen && weit <= r.ZeichenM) && V.Lage(x.Feld, x.Jetzt) is { SchlechteSicht: false, Dunkel: false } && _welt.Sicht.Entfernung(_welt.Sicht.AugenAuf(x.Feld), g.Feld) >= 0;
+    }
+    /// <summary>Der Spieler ist bei ihm und entscheidet, ob sie ihn zuerst versorgen. Gefragt wird nur, wenn es etwas zu versorgen gibt.</summary>
+    private bool FrageVersorgen(Berggruppe g, Notlage n, Mitglied opfer)
+    {
+        if (n.Versorgt1 is not null || n.Art is Notart.SitzenFest or Notart.InDerSpalte or Notart.Toter || !FragtHier(g) || Helfer(g, n).FirstOrDefault(l => l.Spieler) is not { } ich) return false; var k = opfer.Koerper; bool wunde = Verletzt(k) >= 1, krank = Koerperregeln.HatOedem(k) || k.Hoehenkrankheit >= 46; if (!wunde && !(krank && g.Medizin > 0)) return false;
+        V.Vergiss(); var p = ich.Jetzt(g.Jetzt); double gefahr = E.Gefahr(p, Dabei(g, V.Bleiben(new[] { ich }, g.Feld, g.Jetzt, 1)[0])), grenze = E.GrenzeRettung(p, ich.Naehe(opfer.Nummer), ich.Ziel); var m = new List<Notwahl> { new(Nothandlung.Versorgen, gefahr, grenze, wunde ? .75 : .1, 0), new(Nothandlung.OhneVersorgen, 0, grenze, 0, 0) };
+        _notOffen = (g, m); Notfrage = new Notfallfrage(g, ich, opfer, Entscheidung.Aussicht(Haelt(g, n, opfer, g.Lebende) * 24, 24), m, 0) { Schritt = Einsatzschritt.Versorgen }; return true;
     }
     private double Meter(int a, int b) { double x = (double)_g.X[a] - _g.X[b], y = (double)_g.Y[a] - _g.Y[b], z = (double)_g.Z[a] - _g.Z[b]; return Math.Sqrt(x * x + y * y + z * z); }
 
@@ -411,6 +431,8 @@ public sealed partial class Bergtour
         for (int i = 0; i < helfer.Count; i++) if (helfer[i].Lebt && dauer - gebraucht[i] > .02) Arbeitet(helfer[i], dauer - gebraucht[i]);
         foreach (var m in opfer) if (m.Lebt) { var e = _u.Warte(new[] { m.Geher }, g.Feld, tag, uhr, dauer, _w); int vorher = Verletzt(m.Koerper); foreach (var x in e.Stuecke[0].Unfaelle) _k.Verunglueckt(m.Koerper, x, _w, Meldungen, m.Geher.Ausstattung.Hat(Teil.Helm)); if (m.Lebt) _k.Raste(m.Koerper, dauer, new Rastplatz(Platzart.OhneSchutz, m.Geher.Ausstattung.Hat("biwaksack")), Um(g.Feld, g.Jetzt), _w, Meldungen); Unfaelle(g, m, e.Stuecke[0].Unfaelle, vorher, danach); }
         Vor(g, dauer); foreach (var d in danach) d(); foreach (var l in g.Lebende.ToArray()) if (l.Karte is { } ka) ka.Geklettert(st.Glieder.Select(y => y.Feld)); g.Seile.Clear(); g.Stelle++; g.OhneFortschritt = 0;
+        // An jedem Platz und alle vier Stunden kann der Spieler neu entscheiden, ob es so weitergeht
+        if (n.TraegtSeit == default) n.TraegtSeit = g.Jetzt; if (n.Unterwegs && !n.Selbst && n.Art != Notart.Toter && g.Stelle < g.Weg.Stellen.Count && FragtHier(g) && Helfer(g, n).Any(l => l.Spieler) && (g.Jetzt - n.TraegtSeit).TotalHours >= NeuFragenStunden) { n.TraegtSeit = default; n.Unterwegs = false; n.Entschieden = false; n.Wieder = g.Jetzt; }
 
         void Arbeitet(Mitglied l, double h)
         {
@@ -497,7 +519,7 @@ public sealed partial class Bergtour
     /// <summary>Der Spieler hat gewählt, eine Nummer aus <see cref="Notfallfrage.Moeglich"/>.</summary>
     public void AntworteNotfall(int nr)
     {
-        if (Notfrage is null || _notOffen is not var (g, m)) throw new InvalidOperationException("Es ist nichts zu entscheiden"); if (nr < 0 || nr >= m.Count) throw new ArgumentOutOfRangeException(nameof(nr)); var wahl = m[nr].Was; var frage = Notfrage; Notfrage = null; _notOffen = null; if (g.Unglueck is { } ug) { ug.Wahl = wahl; return; }
+        if (Notfrage is null || _notOffen is not var (g, m)) throw new InvalidOperationException("Es ist nichts zu entscheiden"); if (nr < 0 || nr >= m.Count) throw new ArgumentOutOfRangeException(nameof(nr)); var wahl = m[nr].Was; var frage = Notfrage; Notfrage = null; _notOffen = null; if (g.Unglueck is { } ug) { ug.Wahl = wahl; return; } if (g.Hilfsgang is { Schritt: <= Einsatzschritt.Ausruestung } hg) { hg.Wahl = wahl; return; } if (wahl is Nothandlung.Versorgen or Nothandlung.OhneVersorgen) { g.Not!.Versorgt1 = wahl == Nothandlung.Versorgen; return; }
         if (wahl == Nothandlung.SauerstoffGeben) { GibtLuft(frage.Wer, frage.Opfer); if (!frage.Opfer.Koerper.Flasche) Flasche(g, frage.Opfer); g.Not!.Entschieden = false; } else g.Not!.Wahl = wahl;
     }
 
@@ -505,11 +527,11 @@ public sealed partial class Bergtour
 
     private static void SpeichereNot(JsonObject o, Berggruppe g)
     {
-        if (g.Not is { } n) o["not"] = n.Speichern(); if (g.Unglueck is { } ug) o["unglueck"] = ug.Speichern(); if (g.LosUm is { } lo) o["los"] = lo; if (g.Bescheid is { } be) o["bescheid"] = be; if (g.Suche is { } s) o["suche"] = s.Speichern(); if (g.Medizin != 0) o["medizin"] = g.Medizin; o["gesehen"] = new JsonArray(g.GesehenFeld, g.GesehenUm, g.ToteBesprochen, g.GesehenVerletzt, g.GesehenOedem); if (g.Geborgen.Count > 0) o["geborgen"] = Feld(g.Geborgen);
+        if (g.Not is { } n) o["not"] = n.Speichern(); if (g.Hilfsgang is { } hg) o["hilfsgang"] = hg.Speichern(); if (g.Unglueck is { } ug) o["unglueck"] = ug.Speichern(); if (g.LosUm is { } lo) o["los"] = lo; if (g.Bescheid is { } be) o["bescheid"] = be; if (g.Suche is { } s) o["suche"] = s.Speichern(); if (g.Medizin != 0) o["medizin"] = g.Medizin; o["gesehen"] = new JsonArray(g.GesehenFeld, g.GesehenUm, g.ToteBesprochen, g.GesehenVerletzt, g.GesehenOedem); if (g.Geborgen.Count > 0) o["geborgen"] = Feld(g.Geborgen);
     }
     private static void LadeNot(JsonObject o, Berggruppe g)
     {
-        if (o["not"] is JsonObject n) g.Not = Notlage.Laden(n); if (o["unglueck"] is JsonObject ug) g.Unglueck = Unglueck.Laden(ug); g.LosUm = o["los"]?.GetValue<DateTime>(); g.Bescheid = o["bescheid"]?.GetValue<bool>(); if (o["suche"] is JsonObject s) g.Suche = Kern.Notfall.Suche.Laden(s); g.Medizin = o["medizin"]?.GetValue<int>() ?? 0; if (o["geborgen"] is JsonArray ge) g.Geborgen.AddRange(Nummern(ge));
+        if (o["not"] is JsonObject n) g.Not = Notlage.Laden(n); if (o["hilfsgang"] is JsonArray hg) g.Hilfsgang = Hilfsgang.Laden(hg); if (o["unglueck"] is JsonObject ug) g.Unglueck = Unglueck.Laden(ug); g.LosUm = o["los"]?.GetValue<DateTime>(); g.Bescheid = o["bescheid"]?.GetValue<bool>(); if (o["suche"] is JsonObject s) g.Suche = Kern.Notfall.Suche.Laden(s); g.Medizin = o["medizin"]?.GetValue<int>() ?? 0; if (o["geborgen"] is JsonArray ge) g.Geborgen.AddRange(Nummern(ge));
         if (o["gesehen"] is JsonArray { Count: > 4 } zu) (g.GesehenVerletzt, g.GesehenOedem) = (zu[3]!.GetValue<int>(), zu[4]!.GetValue<bool>()); if (o["gesehen"] is JsonArray z) (g.GesehenFeld, g.GesehenUm, g.ToteBesprochen) = (z[0]!.GetValue<int>(), z[1]!.GetValue<DateTime>(), z[2]!.GetValue<int>()); else g.GesehenUm = g.Beginn;
     }
 }
