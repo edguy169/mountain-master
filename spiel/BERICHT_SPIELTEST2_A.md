@@ -51,10 +51,10 @@ Die Sätze danach (schwerste Stellen, Umwege, Vorschläge) bleiben.
 - Neu sind vier Prüfungen in `kern.tests/Seiten/MalenTests.cs`, alle grün.
 - `berg3d_klicken` war vorher an drei Stellen rot und ist jetzt ganz grün. Grün sind auch `durchklicken`, `spielstand`, `halten`, `ohne_route`, `steile_wand`, `spieltest`, `deutsch_klein` und die Bilder in beiden Sprachen.
 - Die Probe der Kindheit lief zehn Minuten ohne Fehler bis zu den Touren mit 17 und wurde dann angehalten. Die Prüfungen im Kern dazu sind ganz grün.
-- Rot bleibt „Eine gesperrte Liste der Gegenden wird gemeldet“, das war schon vorher so.
+- Von den betroffenen Prüfungen bleibt nur eine rot, „Eine gesperrte Liste der Gegenden wird gemeldet“, das war schon vorher so.
 - Kein Gesamtlauf, geprüft sind die betroffenen Teile. An Gipfelzahlen und Toten ändert dieser Teil nichts, er rechnet nur für die Linien, die der Spieler selbst malt.
 
 ## Aufgefallen, nicht mein Teil
 
-- Im Bild der Wand auf der Seite Expedition steht beim Gipfel noch die Höhe des letzten Felds. Das ist in `BRUECKE.md` an S4e gemeldet.
+- Zwei Prüfungen sind seit dem Zwischenstand der World Mode Expeditionen rot, weil Texte und eine Datei noch nicht angeschlossen sind (`TexteTests.Jeder_Schluessel…`, `BrueckeTests.Start_fragen…`).
 - Einige Namen am Everest sind im Englischen noch halb deutsch, etwa „Basislager in the Khumbu“. Gehört zum Auftrag Texte.
