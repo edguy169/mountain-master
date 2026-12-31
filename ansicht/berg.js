@@ -29,8 +29,8 @@ float tief=0.;
 #endif
 }`;
 const FS=`precision highp float;precision highp sampler2D;
-uniform sampler2D tId,tNormal,tBild,uFeld,uZust,uMaske,uSchatten;uniform vec2 uIdGr,uGr,uMaskeGr;uniform vec4 uBildT;uniform vec3 uSonne,uKamera,uMaus,uPal[11],uGef[4];
-uniform vec3 uIch,uSicht;uniform float uNacht,uKlar,uWarm,uHover,uZustand,uFarbe,uSchnee,uFeldB,uRes,uHatMaske,uFeldN;uniform vec3 uFels;uniform int uPick;uniform float uFein;in vec2 vUv;in vec3 vWelt;in vec3 vN;in vec3 vNah;in float vSaum;layout(location=0) out vec4 farbe;
+uniform sampler2D tId,tNormal,tBild,uFeld,uZust,uLage,uMaske,uSchatten;uniform vec2 uIdGr,uGr,uMaskeGr;uniform vec4 uBildT;uniform vec3 uSonne,uKamera,uMaus,uPal[11],uGef[4];
+uniform vec3 uIch,uSicht;uniform float uNacht,uKlar,uWarm,uHover,uZustand,uFarbe,uSchnee,uFeldB,uRes,uHatMaske,uFeldN;uniform vec3 uFels;uniform int uPick;uniform float uFein,uMu,uPx;in vec2 vUv;in vec3 vWelt;in vec3 vN;in vec3 vNah;in float vSaum;layout(location=0) out vec4 farbe;
 float fid(ivec2 p){p=clamp(p,ivec2(0),ivec2(uIdGr)-1);vec4 c=texelFetch(tId,p,0);return floor(c.r*255.+.5)+floor(c.g*255.+.5)*256.+floor(c.b*255.+.5)*65536.;}
 float h1(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h1(i),h1(i+vec2(1,0)),f.x),mix(h1(i+vec2(0,1)),h1(i+vec2(1,1)),f.x),f.y);}
@@ -42,6 +42,8 @@ vec3 fels(vec3 w,float dist){float q=w.x*.83+w.z*.56;float gross=fbm(vec2(q*.006
  float nah=1.-smoothstep(150.,900.,dist);float riss=1.-smoothstep(0.,.035,abs(vn(vec2(q*.3,w.y*.012))-.5));c=mix(c,c*.62,riss*.55*nah);c*=1.+nah*(fbm(vec2(q*1.7,w.y*1.3))-.5)*.22;return c;}
 // zuerst ein Blick auf die verkleinerte Maske: ist weit und breit keine Wand, spart das zwoelf Zugriffe
 float anWand(vec2 xz){if(textureLod(uMaske,(xz/uRes+.5)/uMaskeGr,3.).r<=0.)return 0.;float s=0.;for(int k=0;k<12;k++){float a=float(k)*2.618,r=(k<4?8.:(k<8?16.:26.));s+=step(.5,textureLod(uMaske,((xz+r*vec2(cos(a),sin(a)))/uRes+.5)/uMaskeGr,0.).r);}return smoothstep(0.,.55,s/12.);}
+// Muster auf den Feldern: 1 in einem Streifen der halben Breite w um d=0, weich um a (so breit ist ein Bildpunkt)
+float band(float d,float w,float a){return 1.-smoothstep(w-a,w+a,d);}
 void main(){
  vec2 p=vUv*uIdGr-.5;ivec2 i0=ivec2(floor(p));vec2 f=fract(p);
  float a=fid(i0),b=fid(i0+ivec2(1,0)),c=fid(i0+ivec2(0,1)),d=fid(i0+ivec2(1,1));
@@ -84,18 +86,22 @@ void main(){
  float zeig=uZustand<.5?0.:(uZustand<1.5?1.:step(1.5,zs.r));float gemalt=step(.5,zs.r)*step(zs.r,1.5);
  float deck=zeig*.62;if(gemalt>.5)deck=.8;if(leer)deck=0.;
  vec3 uc=fc;
- if(uFarbe<.5&&zeig>.5){vec2 q=gl_FragCoord.xy;
-  if(law>.5){float P=20.-law*4.5;uc=mix(uc,uc*.35,step(abs(fract((q.x+q.y)/P)-.5),.1));}
-  if(stn>.5){float P=15.-stn*2.5;uc=mix(uc,uc*.45,step(length(fract(q/P)-.5),.13));}
-  if(ser>.5){float P=20.-ser*4.5;float y=q.y+abs(fract(q.x/9.)-.5)*9.;uc=mix(uc,vec3(.95),step(abs(fract(y/P)-.5),.09));}
-  // Spalten: kurze gezackte Risse in der Richtung, in der sie laufen. Die Richtung der Welt wird auf den Bildschirm gebracht und auf 16tel gerundet, damit die Striche ueber Felder durchlaufen
-  if(spa>.5){float an=sdir*.3927;float u=dot(vWelt.xz,vec2(cos(an),sin(an)));vec2 g=vec2(dFdx(u),dFdy(u));float sa=floor(atan(g.x,-g.y)/.3927+.5)*.3927;vec2 r=vec2(q.x*cos(sa)+q.y*sin(sa),q.y*cos(sa)-q.x*sin(sa));
-   float P=27.-spa*5.5;float row=floor(r.y/P);float lx=r.x+row*13.;float zz=(abs(fract(lx/9.)-.5)-.25)*7.;uc=mix(uc,vec3(.05,.13,.45),step(abs((fract(r.y/P)-.5)*P-zz),1.25)*step(fract(lx/30.),.6));}
+ if(uFarbe<.5&&zeig>.02){
+  // Die Muster liegen auf dem Berg selbst (SPIELTEST-2, Punkt 33): quer zum Hang und den Hang hinauf, nach der Richtung und Steilheit des Felds. So wandern sie beim Drehen nicht mit.
+  // uMu ist der Massstab in Metern, er springt nur beim Naeherkommen und bleibt sonst gleich. pf sagt, wie viele Einheiten ein Bildpunkt breit ist: weit weg verschwimmt das Muster zu einer Toenung
+  vec4 lg=texelFetch(uLage,fp,0)*255.;float az=lg.r*.7853982,nk=lg.g*.7853982;vec2 r0=vec2(sin(az),-cos(az));
+  vec2 q=vec2(dot(vWelt.xz,vec2(-r0.y,r0.x)),dot(vWelt.xz,-r0)*cos(nk)+vWelt.y*sin(nk))/uMu;float pf=length(vNah)*uPx/uMu,mf=1.-smoothstep(2.5,5.,pf);
+  if(law>.5){float P=20.-law*4.5;uc=mix(uc,uc*.35,mix(.2,band(abs(fract((q.x+q.y)/P)-.5),.1,.7*pf/P),mf));}
+  if(stn>.5){float P=15.-stn*2.5;uc=mix(uc,uc*.45,mix(.06,band(length(fract(q/P)-.5),.13,.7*pf/P),mf));}
+  if(ser>.5){float P=20.-ser*4.5;float y=q.y+abs(fract(q.x/9.)-.5)*9.;uc=mix(uc,vec3(.95),mix(.18,band(abs(fract(y/P)-.5),.09,.7*pf/P),mf));}
+  // Spalten: kurze gezackte Risse in der Richtung, in der sie laufen
+  if(spa>.5){float an=sdir*.3927;vec2 r=vec2(dot(vWelt.xz,vec2(-sin(an),cos(an))),dot(vWelt.xz,vec2(cos(an),sin(an))))/uMu;
+   float P=27.-spa*5.5;float row=floor(r.y/P);float lx=r.x+row*13.;float zz=(abs(fract(lx/9.)-.5)-.25)*7.;uc=mix(uc,vec3(.05,.13,.45),mix(.07,band(abs((fract(r.y/P)-.5)*P-zz),1.25,.7*pf)*step(fract(lx/30.),.6),mf));}
   // Randkluft: durchgehende Linie quer zum Hang (alle 20 Hoehenmeter eine)
   if(rk>.5){float hy=vWelt.y/20.;uc=mix(uc,vec3(.62,.1,.6),1.-smoothstep(1.,1.8,abs(fract(hy)-.5)/max(fwidth(hy),1e-5)));}
   // Wechten: Reihen kleiner Boegen
-  if(wec>.5){float P=21.-wec*4.;vec2 c=vec2(q.x/13.+floor(q.y/P)*.5,q.y/P);vec2 e=vec2(fract(c.x)-.5,fract(c.y)*P/13.-.15);uc=mix(uc,vec3(.35,.8,.98),step(abs(length(e)-.38),.085)*step(.15,e.y+.15)*step(0.,e.y));}}
- col=mix(col,uc*(.55+.45*dot(col,vec3(.33))/max(dot(alb,vec3(.33)),.05)),deck);
+  if(wec>.5){float P=21.-wec*4.;vec2 c=vec2(q.x/13.+floor(q.y/P)*.5,q.y/P);vec2 e=vec2(fract(c.x)-.5,fract(c.y)*P/13.-.15);uc=mix(uc,vec3(.35,.8,.98),mix(.12,band(abs(length(e)-.38),.085,.7*pf/13.)*step(0.,e.y),mf));}}
+ col=mix(col,uc*(.72+.28*dot(col,vec3(.33))/max(dot(alb,vec3(.33)),.05)),deck);
  float mr=1.-clamp(length(vWelt-uMaus)/520.,0.,1.);float kant=uZustand<.5?mr*mr*.85:(zeig*.75*clamp(1.7-dist/6000.,.25,1.)+ (1.-zeig)*mr*mr*.6);
  col=mix(col,vec3(.05,.06,.08),rand*kant);
  if(abs(id-uHover)<.5)col=mix(col,vec3(1.,.97,.8),.28+.2*rand);
@@ -156,7 +162,7 @@ const cv=opt.leinwand,wc=opt.wandbild,ec=opt.ebene,R=new THREE.WebGLRenderer({ca
 const pixel=()=>FOTO&&!opt.pixel?1:Math.min((opt.pixel||(()=>devicePixelRatio))(),mobil?1.5:2),mobil=Math.min(innerWidth,innerHeight)<600;
 const szene=new THREE.Scene(),kam=new THREE.PerspectiveCamera(38,1,8,160000),strg=new OrbitControls(kam,cv);
 strg.enableDamping=true;strg.dampingFactor=.09;strg.maxPolarAngle=Math.PI*.497;strg.zoomSpeed=1.1;strg.screenSpacePanning=false;strg.addEventListener('change',neu);
-const U={uFeld:{value:null},uZust:{value:null},uMaske:{value:null},uSchatten:{value:null},uFeldB:{value:1024},uGr:{value:new THREE.Vector2(1,1)},uMaskeGr:{value:new THREE.Vector2(1,1)},uRes:{value:4},
+const U={uFeld:{value:null},uZust:{value:null},uLage:{value:null},uMu:{value:1},uPx:{value:.001},uMaske:{value:null},uSchatten:{value:null},uFeldB:{value:1024},uGr:{value:new THREE.Vector2(1,1)},uMaskeGr:{value:new THREE.Vector2(1,1)},uRes:{value:4},
  uSonne:{value:new THREE.Vector3(.3,.8,.5)},uKamera:{value:new THREE.Vector3()},uMaus:{value:new THREE.Vector3(1e9,0,0)},uHover:{value:-1},uZustand:{value:0},uFarbe:{value:0},uSchnee:{value:0},uNacht:{value:0},uKlar:{value:1},uWarm:{value:0},uIch:{value:new THREE.Vector3(1e9,0,0)},uSicht:{value:new THREE.Vector3(0,0,0)},uPick:{value:0},
  uFels:{value:new THREE.Vector3(.78,.74,.68)},uPal:{value:PAL.map(c=>new THREE.Vector3(...c))},uGef:{value:GEF.map(c=>new THREE.Vector3(...c))},uHatMaske:{value:0},uFeldN:{value:1},uFein:{value:0}};
 function mat(wand,un){return new THREE.ShaderMaterial({glslVersion:THREE.GLSL3,vertexShader:(wand?'#define WAND\n':'')+VS,fragmentShader:(wand?'#define WAND\n':'')+FS,uniforms:Object.assign({},U,un),side:THREE.DoubleSide,polygonOffset:!wand,polygonOffsetFactor:wand?0:4,polygonOffsetUnits:wand?0:8})}      // Gelaende liegt beim Zeichnen knapp hinter den Wandnetzen
@@ -172,7 +178,7 @@ async function ladeMassiv(e){
  if(nb)nachbarliste(nb);
  U.uGr.value.set(K.groesse[0],K.groesse[1]);if(K.felsfarbe)U.uFels.value.set(...K.felsfarbe);U.uRes.value=K.raster.res;U.uMaskeGr.value.set(K.raster.nx,K.raster.ny);
  const hh=Math.ceil(S.n/1024);S.feldDat=new Uint8Array(1024*hh*4);S.zustDat=new Uint8Array(1024*hh*4);
- U.uFeld.value=new THREE.DataTexture(S.feldDat,1024,hh,THREE.RGBAFormat);U.uZust.value=new THREE.DataTexture(S.zustDat,1024,hh,THREE.RGBAFormat);feldTex();zustTex();
+ U.uFeld.value=new THREE.DataTexture(S.feldDat,1024,hh,THREE.RGBAFormat);U.uZust.value=new THREE.DataTexture(S.zustDat,1024,hh,THREE.RGBAFormat);feldTex();zustTex();lageTex(hh);
  U.uFeldN.value=S.n;if(K.maske){const t=await new THREE.TextureLoader().loadAsync(O+(K.maske_ansicht||K.maske));t.flipY=false;t.magFilter=THREE.LinearFilter;t.minFilter=THREE.LinearMipmapLinearFilter;t.generateMipmaps=true;t.needsUpdate=true;U.uMaske.value=t;U.uHatMaske.value=1}else U.uHatMaske.value=0;
  // grobe Hoehen fuer Schatten, Kamera und feste Kacheln
  const py=K.pyramide,st=py.stufen[Math.min(1,py.stufen.length-1)];S.gn=[st.nx,st.ny];S.gres=st.res;S.gh=new Float32Array(st.nx*st.ny);
@@ -284,6 +290,8 @@ function feldTex(){const F=S.F,d=S.feldDat,W=S.W,rk=F.randkluft,sr=F.spalten_ric
   if(W){const a=W[o+1],b=W[o+2];d[o]=W[o];d[o+2]=a>>4|b<<4;d[o+3]=b>>6|(b>>2&12)|(a&15)<<4}
   else{d[o]=wert(i);d[o+2]=F.gefahr_law[i]|F.gefahr_stein[i]<<2|F.gefahr_serac[i]<<4|Math.min(F.spalten[i],3)<<6;d[o+3]=F.lager[i]|F.wechte[i]<<2|240}}
  U.uFeld.value.needsUpdate=true;S.wandAlt=S.wandNeu=true;neu()}
+// Wohin ein Feld schaut und wie steil es ist, beides auf 45 Grad gerundet, damit die Muster ueber Nachbarfelder durchlaufen
+function lageTex(hh){const F=S.F,d=new Uint8Array(1024*hh*4);for(let i=0;i<S.n;i++){d[4*i]=F.richtung[i]===255?0:Math.round(F.richtung[i]/22.5)%8;d[4*i+1]=Math.min(2,Math.round(F.steil[i]/45))}if(U.uLage.value)U.uLage.value.dispose();U.uLage.value=new THREE.DataTexture(d,1024,hh,THREE.RGBAFormat);U.uLage.value.needsUpdate=true}
 /** Was der Kletterer weiss, je Feld 4 Byte: Mitte der Schaetzung (0 nie gesehen) | Wissen Schwierigkeit, Wissen Gefahr, Lawinen, Steinschlag | Eisschlag, Spalten, Wechte, Lager | von und Breite der Spanne */
 function werte(w){S.W=w;feldTex()}
 let schneeDa=null;
@@ -375,7 +383,9 @@ function blickAuf(l,ms,rand=1.3){const F=S.F;if(!l.length||!F)return;const lo=[1
 // ---------- Zeichnen und Antippen ----------
 const prt=new THREE.WebGLRenderTarget(1,1),pb=new Uint8Array(4);
 function groesse(){const pr=pixel();if(pr!==S.pr||R.getPixelRatio()!==pr){S.pr=pr;R.setPixelRatio(pr);if(S.vorn&&WV.a)S.wandGross=true}const w=cv.clientWidth,h=cv.clientHeight;if(cv.width!==Math.floor(w*R.getPixelRatio())||cv.height!==Math.floor(h*R.getPixelRatio())){R.setSize(w,h,false);kam.aspect=w/h;kam.updateProjectionMatrix();neu()}}
-function zeichne(){if(!cv.clientWidth)return;groesse();strg.update();const c=kam.position,b=hoehe(c.x,c.z)+25;if(c.y<b)c.y=b;U.uKamera.value.copy(c);lod();R.setRenderTarget(null);if(!S.vorn)R.render(szene,kam);ebene();orte()}
+// Massstab der Muster: rund ein Punkt des Bildschirms am Drehpunkt. Er springt erst, wenn es deutlich nicht mehr passt, und bleibt beim Drehen gleich
+function massstab(){const t=2*Math.tan(kam.fov*Math.PI/360),m=1.5*kam.position.distanceTo(strg.target)*t/cv.clientHeight,v=m/U.uMu.value;U.uPx.value=t/cv.height;if(v>1.8||v<.55)U.uMu.value=2**Math.round(Math.log2(m))}
+function zeichne(){if(!cv.clientWidth)return;groesse();strg.update();const c=kam.position,b=hoehe(c.x,c.z)+25;if(c.y<b)c.y=b;U.uKamera.value.copy(c);massstab();lod();R.setRenderTarget(null);if(!S.vorn)R.render(szene,kam);ebene();orte()}
 function tippe(px,py){const w=cv.clientWidth,h=cv.clientHeight,pr=R.getPixelRatio();himmel.visible=false;kam.setViewOffset(w*pr,h*pr,px*pr,py*pr,1,1);R.setRenderTarget(prt);R.setClearColor(0xffffff,1);
  const lies=m=>{U.uPick.value=m;R.clear();R.render(szene,kam);R.readRenderTargetPixels(prt,0,0,1,1,pb);return pb[0]+pb[1]*256+pb[2]*65536};const id=lies(1),d=lies(2)/128;
  U.uPick.value=0;kam.clearViewOffset();R.setRenderTarget(null);himmel.visible=true;if(id>=S.n)return null;
