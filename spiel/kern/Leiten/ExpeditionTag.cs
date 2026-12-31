@@ -210,8 +210,9 @@ public sealed partial class Expedition
     private void OhneMeldung() { foreach (var x in Leute) if (!x.M.Lebt && !x.TotBekannt && x.Vermisst is null) if (_stumm.Contains(x.Nummer)) x.Vermisst = new(Math.Clamp(x.Wo, 0, Letztes), TagNr); else Tot(x, Todesgrund.Krankheit, 20, Array.Empty<Expeditionsteilnehmer>()); }
     /// <summary>Feld für Feld gerechnet: Wer dabei gestorben ist, dessen Tod kennt das Team jetzt. Der Schreck derer, die dabei waren, ist dort schon gerechnet.</summary>
     /// <param name="mit">Alle, die auf dieser Etappe waren.</param>
-    internal void StarbAufDerEtappe(IReadOnlySet<int> mit)
+    internal void StarbAufDerEtappe(IReadOnlySet<int> mit, IReadOnlyList<Tourvorfall>? vorfaelle = null)
     {
+        foreach (var v in (vorfaelle ?? Array.Empty<Tourvorfall>()).Where(v => v.Art == Vorfallart.Tot)) if (Leute.FirstOrDefault(l => l.Nummer == v.Kletterer) is { } tot) tot.Tod = v;
         foreach (var x in Leute.Where(x => mit.Contains(x.Nummer) && !x.M.Lebt && !x.TotBekannt && x.Vermisst is null).ToArray())
         {
             x.TotBekannt = true; MerkeBahn(x); var u = x.M.Koerper.Ursache; _tote.Add((x.Nummer, u == Todesursache.Sturz ? Todesgrund.Fehler : u is Todesursache.Steinschlag or Todesursache.Eisschlag or Todesursache.Lawine ? Todesgrund.Route : Todesgrund.Krankheit));
@@ -221,7 +222,7 @@ public sealed partial class Expedition
     private void Tot(Expeditionsteilnehmer x, Todesgrund grund, double uhr, IReadOnlyList<Expeditionsteilnehmer> dabei)
     {
         MerkeBahn(x);
-        x.TotBekannt = true;
+        x.TotBekannt = true; x.Tod ??= new(x.Nummer, Vorfallart.Tot, -1, Heute, uhr, x.M.Koerper.Ursache);
         Melde("berg.tot", uhr, x.Wo, new[] { x.Nummer }, new object[] { Koerpertexte.Schluessel(x.M.Koerper.Ursache) }); _tote.Add((x.Nummer, grund)); if (grund == Todesgrund.Krankheit) RatWarRichtig(x);
         foreach (var o in Da) if (o != x) G.Erlebt(o.M.Koerper, o.M.Gemuet, o.M.Wesen, dabei.Contains(o) ? Erlebnis.TodDaneben : Erlebnis.TodGehoert, Uhr(uhr), _w, naehe: o.M.Naehe(x.Nummer), sicher: true); SchwererTag(Tourlage.VerletztOderTot, Da);
     }

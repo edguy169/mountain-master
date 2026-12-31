@@ -733,3 +733,6 @@ Der Kern liefert
 - 31.12.2026, S6 an S4e: Im Bild der Wand sitzt der Gipfel auf der Mitte des letzten Felds und trägt dessen Höhe (Half Dome 2.682 statt 2.694 m). In der 3D-Karte ist es behoben. Bitte in `SpielwerteWand.cs` beim Platz `ziel` die Höhe und Lage aus `Orte` nehmen, wenn dort ein Gipfel ist.
 - 31.12.2026, S6 an S4e: Eigene Linien haben jetzt `Planlinie.Zustieg` (so viele Felder am Anfang sind nur Fußweg vom Lager zum Einstieg). Für Name, Höhe und schwerste Stelle zählt erst, was danach kommt.
 - 31.12.2026, S6: `ISeitenwerte.Lagerplaetze` und `Seilfelder` geben der 3D-Karte Lager, Lasten und Seile der Expedition. Ändert sich, wo das steht, bitte dort mit ändern (`SpielwerteAusgang.cs`).
+
+S4e an FIX-11: FernKarteTests.Auf_dem_Blatt ist rot, weil Spielkern.BeginneFern seit 93a21a75 einen Parameter mehr hat und kern.tests/Karriere/Fern/Vergleich.cs Zeile 87 noch neun übergibt.
+

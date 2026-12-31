@@ -69,6 +69,24 @@ public sealed class Formate
     /// <summary>Mon</summary>
     public string Wochentag(DateOnly t) => T(TageKurz[(int)Echt(t).DayOfWeek]);
 
+    private static readonly string[] Sturzgruende = { "", "szene.sturz_zu_schwer", "szene.sturz_griff", "szene.sturz_gerutscht", "szene.sturz_getroffen", "szene.sturz_wechte", "szene.sturz_fixseil", "szene.sturz_abseilen", "szene.sturz_pendel", "szene.sturz_steigklemme", "szene.sturz_mitgerissen" };
+    private static readonly string[] Sturzhalte = { "", "", "szene.halt_ohne_seil", "szene.halt_haken", "szene.halt_seil_riss", "szene.halt_nichts_dazwischen", "szene.halt_anker", "szene.halt_abseilstand" };
+    /// <summary>Woran einer gestorben ist. Beim Absturz steht dabei, wann, wie hoch und wo (SPIELTEST-2, Punkt 36). Womit es anfing und was versagt hat, liefert die Rechnung.</summary>
+    public string Todeshergang(Leiten.Tourvorfall x)
+    {
+        string was = T(Koerpertexte.Schluessel(x.Ursache)); if (x.Ursache != Todesursache.Sturz) return was;
+        string satz;
+        if (_kern.Gelaende is not { } g || x.Feld < 0 || x.Feld >= g.N) satz = T("szene.tod_absturz_zeit", ("was", was), ("tag", TagMonat(x.Tag)), ("uhr", Uhr((int)Math.Round(x.Uhr) % 24)));
+        else
+        {
+            var nah = g.OrteInDerNaehe(g.X[x.Feld], g.Y[x.Feld], 300).Where(i => g.Orte[i].Feld >= 0 && g.Orte[i].StehtIm(x.Tag.Year) && g.Orte[i].Name.Length > 0).OrderBy(i => Math.Pow(g.Orte[i].X - g.X[x.Feld], 2) + Math.Pow(g.Orte[i].Y - g.Y[x.Feld], 2)).Select(i => (int?)i).FirstOrDefault();
+            satz = T(nah is null ? "szene.tod_absturz" : "szene.tod_absturz_bei", ("was", was), ("tag", TagMonat(x.Tag)), ("uhr", Uhr((int)Math.Round(x.Uhr) % 24)), ("hoehe", Meter(g.Z[x.Feld])), ("ort", nah is { } n ? _kern.Bergnamen.Ort(g.Ordner, g.Orte[n].Name, _kern.Texte.Sprache == Texte.Grundsprache) : ""));
+        }
+        // Womit es anfing und warum ihn nichts hielt (FIX-12)
+        foreach (var k in new[] { Sturzgruende[(int)x.Grund], Sturzhalte[(int)x.Halt] }) if (k.Length > 0) satz += ". " + T(k);
+        return x.TiefeM >= 1 ? satz + ". " + T("szene.sturz_tiefe", ("tiefe", Meter(x.TiefeM))) : satz;
+    }
+
     /// <summary>Volle Stunde, 4 pm oder 16 Uhr. Auf Englisch zählt man bis zwölf.</summary>
     public string Uhr(int stunde)
     {
