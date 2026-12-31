@@ -62,6 +62,8 @@ public enum Sturzgrund : byte
     Mitgerissen,
     /// <summary>Eine kleine Lawine riss ihn mit (LAWINEN L4).</summary>
     KleineLawine,
+    /// <summary>Ein Beben warf ihn ab (LAWINEN L6).</summary>
+    Beben,
 }
 
 /// <summary>Was ihn hielt oder warum ihn nichts hielt (FIX-12).</summary>

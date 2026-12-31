@@ -3009,5 +3009,20 @@
   "1": "Somewhere close by, snow slides down a slope. You hear it, but you cannot see it.",
   "2": "It hisses nearby, like sand on a tin roof. A small avalanche, somewhere out of sight.",
   "3": "You hear snow running down a gully, not far away. Then it is quiet again."
+ },
+ "berg.beben": {
+  "1": "The ground shakes for a few seconds. Snow and small stones trickle down, and then everything is still again.",
+  "2": "A jolt goes through the mountain. You hold on to something and listen.",
+  "3": "The rock trembles under your hands, only briefly. You do not move until it is over."
+ },
+ "berg.beben_stark": {
+  "1": "The whole mountain shakes. For half a minute you can hardly stay on your feet, and there is a roar from every side.",
+  "2": "The ground heaves so hard that you fall to your knees. It goes on and on.",
+  "3": "First a deep rumble, then everything sways. Snow dust rises from the walls all around."
+ },
+ "berg.beben_ringsum": {
+  "1": "Avalanches come down on the slopes around you, one after the other.",
+  "2": "From near and far you hear avalanches that the earthquake has set off.",
+  "3": "White clouds are running down the slopes across the valley."
  }
 }

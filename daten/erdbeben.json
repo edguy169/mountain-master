@@ -4,6 +4,15 @@
   "zahl": 3,
   "tage": 17
  },
+ "am_berg": {
+  "_": "LAWINEN L6, Startwerte. In der Minute des Bebens bekommt jeder Hang, jeder Eisabbruch und jede brüchige Wand einmal eine eigene Chance. Hang je Stufe ruhig, mäßig, groß, sehr groß. Die Lawinen laufen um so viele Stufen weiter aus. Ob ein Team danach abbricht, steht in expeditionen.json unter beben",
+  "mittel": {"hang": [0.0002, 0.002, 0.015, 0.04], "eis": 0.015, "stein_tage": 1, "sturz": 0.005, "stufen_weiter": 0, "pause_tage": 1},
+  "stark": {"hang": [0.002, 0.02, 0.15, 0.4], "eis": 0.1, "stein_tage": 10, "sturz": 0.03, "stufen_weiter": 1, "pause_tage": 3},
+  "sturz_ab_grad": 50,
+  "auslauf_ueber_sehr_gross_grad": 20,
+  "eisabbruch_m": 250,
+  "_annahme": "auslauf_ueber_sehr_gross_grad: die Reihe 31, 29, 26, 23 weitergeführt. eisabbruch_m: Die Karte sagt nicht, welcher Eisabbruch wohin fällt, deshalb zählt alles bedrohte Gelände im selben Quadrat als eine Bahn. pause_tage: so lange bleibt danach alles unten"
+ },
  "gruppen": {
   "hoch": {
    "stark_alle_jahre": 60,

@@ -11,7 +11,7 @@ public static class Entscheidungstexte
     private static readonly string[] Lagen =
     {
         "entscheiden.lage_neue_stelle", "entscheiden.lage_gescheitert", "entscheiden.lage_gefahr_voraus", "entscheiden.lage_wetter", "entscheiden.lage_koerper", "entscheiden.lage_ausruestung", "entscheiden.lage_verirrt", "entscheiden.lage_not", "entscheiden.lage_planen",
-        "entscheiden.lage_gipfel", "entscheiden.lage_umkehrzeit", "entscheiden.lage_abstieg",
+        "entscheiden.lage_gipfel", "entscheiden.lage_umkehrzeit", "entscheiden.lage_abstieg", "entscheiden.lage_beben",
     };
     private static readonly string[] Haltungen =
     {

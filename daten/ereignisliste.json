@@ -13181,6 +13181,65 @@
    "leute": [],
    "werte": [],
    "person": []
+  },
+  {
+   "nr": 529,
+   "regel": [
+    "P101",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein mittleres Erdbeben, alle am Berg spüren es",
+   "auswahl": [
+    "weiter",
+    "warten",
+    "absteigen"
+   ],
+   "beispiel": "Ein Ruck geht durch den Berg, und dann horchen alle",
+   "kennung": "berg.beben",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 530,
+   "regel": [
+    "P101",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein starkes Erdbeben, alle am Berg spüren es",
+   "auswahl": [
+    "weiter",
+    "warten",
+    "absteigen"
+   ],
+   "beispiel": "Der ganze Berg bebt, eine halbe Minute lang",
+   "kennung": "berg.beben_stark",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 531,
+   "regel": [
+    "P101",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Das Erdbeben löst ringsum Lawinen aus",
+   "auswahl": [],
+   "beispiel": "Ringsum donnern Lawinen ins Tal",
+   "kennung": "berg.beben_ringsum",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
   }
  ]
 }

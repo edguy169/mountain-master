@@ -245,6 +245,17 @@ public interface IExpeditionsberg
     /// <summary>Er steht an diesem Platz und schaut einen Tag mit dem Fernglas. Falsch bei schlechter Sicht.</summary>
     bool SchauVon(Mitglied wer, int feld, DateOnly tag) => false;
     double Hoehe(int feld) => 0;
+    // Ein Beben (LAWINEN L6). Auf fernen Touren macht das die Welt, dort bebt es hier nie
+    IReadOnlyList<Beben> Beben(DateOnly tag) => Array.Empty<Beben>();
+    /// <summary>So viele Lawinen hat es am ganzen Berg ausgelöst.</summary>
+    int LawinenImBeben(Beben b) => 0;
+    /// <summary>Was den Leuten auf diesem Feld dabei passiert, je Person.</summary>
+    IReadOnlyList<Bewegung.Unfall>[] ImBeben(Beben b, int feld, bool imLager, IReadOnlyList<Mitglied> leute, Zufall w) => leute.Select(_ => (IReadOnlyList<Bewegung.Unfall>)Array.Empty<Bewegung.Unfall>()).ToArray();
+    bool LagerWegImBeben(Beben b, int feld) => false;
+    /// <summary>Das Feld, auf dem man nach diesem Anteil der Etappe ist, -1, wenn der Berg das nicht weiß.</summary>
+    int FeldAufEtappe(int etappe, double anteil) => -1;
+    int PauseNachBeben(Beben b) => 0;
+    bool BrichtNachBebenAb(Beben b, Wesen leiter, int nummer) => false;
     /// <summary>Wie die Zelte auf diesem Lagerplatz heute dastehen, null, wenn dort keine stehen.</summary>
     Zeltstand? Zelte(int feld, DateOnly tag) => null;
     /// <summary>Eine Nacht für die Zelte dort (P118). Gibt den Stand davor und danach.</summary>

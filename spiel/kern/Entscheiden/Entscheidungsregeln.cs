@@ -9,7 +9,7 @@ public enum Zielgewicht : byte { Training, Normal, Gross, Traum }
 public enum Bergwetter : byte { Gut, Wind, Schnee, WindSchnee, Sturm, Nebel, Gewitter, WindNebel }
 
 /// <summary>Die Lage, um die es geht. Danach richtet sich, welches Können bei einer Stimme zählt.</summary>
-public enum Lagenart : byte { NeueStelle, Gescheitert, GefahrVoraus, Wetter, Koerper, Ausruestung, Verirrt, Not, Planen, Gipfel, Umkehrzeit, Abstieg }
+public enum Lagenart : byte { NeueStelle, Gescheitert, GefahrVoraus, Wetter, Koerper, Ausruestung, Verirrt, Not, Planen, Gipfel, Umkehrzeit, Abstieg, Beben }
 
 /// <summary>Wie nah man jemandem steht (P170, Helfen).</summary>
 public enum Naehe : byte { Fremder, Bekannter, Team, Freund, Eng }
@@ -131,7 +131,7 @@ public sealed class Entscheidungsregeln
         VerfassungNurRunter = Z(d, "verfassung_unter_geht_nicht_weiter_hoch"); DableibenAnteil = Z(d, "dableiben_anteil_der_grenze"); UmwegHoechstensMal = Z(d, "umweg_hoechstens_mal"); SitztFestAb = Z(d, "sitzt_fest_ab"); RueckwegUnbekanntMal = Z(d, "rueckweg_unbekannt_mal"); KeineRettung = Z(d.GetProperty("keine_rettung_zuschlag"), "punkte"); VermisstNachStunden = Z(d, "vermisst_nach_stunden");
         var tp = d.GetProperty("tempo"); Tempo = new(Z(tp, "punkte"), Z(tp, "spiel_tagestour"), Z(tp, "spiel_lang"), Z(tp, "hoechstens"), Z(tp, "guete_grund"), Z(tp, "guete_je_punkt"), Z(tp, "ab_mal"), Z(tp, "duldung_waghalsig_stur"), Z(tp, "duldung_ehrgeizig"), Z(tp, "krank_mal"), Z(tp, "muede_ab"), Z(tp, "bergtag_stunden"));
         var g = d.GetProperty("grenze_dazu"); _bescheidenVorAnderen = Z(g, "bescheiden vor anderen (P297)"); _unsicherGescheitert = Z(g, "unsicher nach einer gescheiterten Tour (P297)");
-        var k = d.GetProperty("koennen_je_lage"); string[] lagen = { "stelle", "stelle", "gefahr", "wetter", "koerper", "ausruestung", "verirrt", "not", "planen", "rueckzug", "rueckzug", "rueckzug" };
+        var k = d.GetProperty("koennen_je_lage"); string[] lagen = { "stelle", "stelle", "gefahr", "wetter", "koerper", "ausruestung", "verirrt", "not", "planen", "rueckzug", "rueckzug", "rueckzug", "gefahr" };
         _koennen = lagen.Select(n =>
         {
             var an = new double[Begriffe.AnzahlFaehigkeiten]; double fe = 0;

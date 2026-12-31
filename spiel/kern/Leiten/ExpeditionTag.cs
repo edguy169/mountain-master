@@ -230,6 +230,7 @@ public sealed partial class Expedition
     /// <param name="mit">Alle, die auf dieser Etappe waren.</param>
     internal void StarbAufDerEtappe(IReadOnlySet<int> mit, IReadOnlyList<Tourvorfall>? vorfaelle = null)
     {
+        _feldFuerFeld = mit;
         foreach (var v in (vorfaelle ?? Array.Empty<Tourvorfall>()).Where(v => v.Art == Vorfallart.Tot)) if (Leute.FirstOrDefault(l => l.Nummer == v.Kletterer) is { } tot) tot.Tod = v;
         foreach (var x in Leute.Where(x => mit.Contains(x.Nummer) && !x.M.Lebt && !x.TotBekannt && x.Vermisst is null).ToArray())
         {
