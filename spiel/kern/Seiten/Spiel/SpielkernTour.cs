@@ -67,11 +67,15 @@ public sealed partial class Spielkern
         var m = Mitglied(r.Wer, r.Ausstattung, r.Kg); if (spieler) m = new Mitglied(m.Geher, m.Wesen) { Karte = m.Karte, Blick = m.Blick, Gemuet = m.Gemuet, Spieler = true, Vertraut = m.Vertraut, Mag = m.Mag, Steht = m.Steht }; m.Ziel = Karrierewelt is { SpielerAmBerg: { } f } kw && f.Leute.Contains(r.Wer) && Karriere.Zeit.Zielwert.Von(kw, r.Wer, f.Ziel, f.Route) == Zielgewicht.Traum ? Zielgewicht.Traum : Zielgewicht.Gross; m.Rationen = r.Rationen; return m;
     }
 
+    private const int Flaschen_je_Kopf = 2;
+
     /// <summary>Die eigene Seilschaft am Ausgangspunkt, fertig zum Losgehen. Wann sie aufbricht, rechnet wie bei allen der, der am besten plant (P177).</summary>
-    internal Berggruppe StelleGruppe(IReadOnlyList<Rucksack> leute, int ich, Weg auf, Weg ab, DateOnly tag, bool frei, bool neuland, bool neu, double? uhr = null)
+    internal Berggruppe StelleGruppe(IReadOnlyList<Rucksack> leute, int ich, Weg auf, Weg ab, DateOnly tag, bool frei, bool neuland, bool neu, double? uhr = null, bool flaschen = false)
     {
         // Nach einer Erkundung sind sie schon da, dann bleibt jeder, wie es ihm geht
-        if (neu) BeginneTour(leute.Select(l => l.Wer), auf.Stellen[0].FeldVon, tag); var m = leute.Select(l => MitgliedMit(l, l.Wer == ich)).ToArray();
+        if (neu) BeginneTour(leute.Select(l => l.Wer), auf.Stellen[0].FeldVon, tag); // Ohne Lager trägt jeder seine Flaschen selbst und setzt sie am Gipfeltag auf (P29, P176). ANNAHME: zwei je Kopf, wie die Gipfelleute einer Expedition
+        double kg = flaschen ? Flaschen_je_Kopf * Welt!.Jahr.SauerstoffflascheKg : 0; var m = leute.Select(l => MitgliedMit(l with { Kg = l.Kg + kg }, l.Wer == ich)).ToArray();
+        if (flaschen) foreach (var x in m) { while (x.Koerper.Sauerstoff.Teile.Count > 0) x.Koerper.Sauerstoff.Ablegen(0); for (int i = 0; i < Flaschen_je_Kopf; i++) x.Koerper.Sauerstoff.Lade(); x.Flaschenplan = Flaschenplan.AmGipfeltag; }
         var g = new Berggruppe { Auf = auf, Ab = ab, Beginn = tag.ToDateTime(TimeOnly.MinValue).AddHours(uhr ?? Aufbruch(m, auf, tag)), Frei = frei, Neuland = neuland, Nachziehen = m.Any(x => x.Geher.Ausstattung.Hat(Teil.Nachzug)) }; g.Leute.AddRange(m); return g;
     }
 

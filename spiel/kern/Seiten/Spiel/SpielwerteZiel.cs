@@ -48,14 +48,14 @@ public sealed partial class Spielwerte
     private bool Allein => _z.Stil is Expeditionsart.Allein or Expeditionsart.AlleinOhneSeil;
     private bool MitLagern => _z.Stil is Expeditionsart.Selbststaendig or Expeditionsart.Unterstuetzt or Expeditionsart.Belagerung;
     private bool MitTraegern => _z.Stil is Expeditionsart.Unterstuetzt or Expeditionsart.Belagerung;
-    private bool MitFlaschen => MitLagern && Berg.Hoehe > _kern.Basislagerregeln.FlascheAb;
+    private bool MitFlaschen => Berg.Hoehe > _kern.Basislagerregeln.FlascheAb;
     private static (int Von, int Bis) Traeger(Expeditionsart a) => a == Expeditionsart.Unterstuetzt ? (1, 12) : a == Expeditionsart.Belagerung ? (13, 40) : (0, 0);
 
     private void SetzeStil(Expeditionsart a)
     {
         _z.Stil = a; var (von, bis) = Traeger(a); _z.Hochtraeger = bis == 0 ? 0 : Math.Clamp(_z.Hochtraeger, a == Expeditionsart.Unterstuetzt && _z.Hochtraeger == 0 ? 4 : a == Expeditionsart.Belagerung && _z.Hochtraeger < 13 ? 20 : von, bis);
         if (a == Expeditionsart.AlleinOhneSeil) _z.Frei = true;                      // ohne Seil heißt immer frei (P126)
-        if (!MitLagern) _z.Flaschen = false; if (!Allein || _z.Teams.Count == 0) return; var ich = _z.Teams[0]; foreach (int n in ich.Leute.Skip(1).ToArray()) Weg(ich, n);          // allein heißt nur man selbst
+        if (!Allein || _z.Teams.Count == 0) return; var ich = _z.Teams[0]; foreach (int n in ich.Leute.Skip(1).ToArray()) Weg(ich, n);          // allein heißt nur man selbst
     }
 
     // ---- Wählen -------------------------------------------------------------------------------------------------------------------
