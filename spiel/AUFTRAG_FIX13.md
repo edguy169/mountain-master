@@ -67,3 +67,19 @@ Die Seite „Wo und wann“ und die Seiten der Expedition gehören S4e, bis er a
 ## Teil B, Nachträge aus SPIELTEST-2 D (Chat S4e)
 
 Der Zeitplan einer Expedition rechnet noch mit der Ausdauer ohne Alter. Und trifft auf einer Expedition eine Lawine Leute, die der Spieler nicht begleitet, fehlt im Bericht der Satz dazu, weil der Kern sich nicht merkt, wer vorn ging.
+
+## Teil B, was dazukommt (Chat S4e)
+
+SPIELTEST-2 Teil B ist geprüft und ganz angenommen. Die drei Fragen wie vorgeschlagen, sie kommen hier mit dazu:
+
+- **Gewürfelte Partner** trauen sich die gewählte Route zu (P334: nach der Route gewürfelt, P182: absagen dürfen sie trotzdem). Danach sagen am El Capitan nicht mehr 8 von 8 ab.
+- **Warum verdursten Ruhende in hohen Lagern?** Ursache finden und beheben, das ist ein Fehler und keine Zahl. Danach das Festsitzen neu messen. Ist der Everest damit nicht deutlich schlechter als ohne, einschalten.
+- **Umplanen am Berg** dauert 0,2 bis 0,4 Sekunden je Klick, beschleunigen.
+
+**Reihenfolge:** zuerst was verschwindet oder falsch zählt (8, 41, 45, 57, 5, 9), dann die Rechte des Spielers in der Expedition (12, 36, 37, 29), dann Verdursten und Festsitzen, dann der Rest.
+
+- **Merkliste 53:** Ein aufgebautes Lager heißt „Lager 2, unter dem House-Kamin“. Die Nummer vergibt jede Expedition selbst, von unten nach oben. Den Namen des Platzes liefert G1 mit KARTEN-S 6 (Name und Wendung, Deutsch und Englisch). Bis dahin die Nummer allein bauen und den Namen vorbereiten.
+- **Warten:** Wolken allein sind kein Grund. Ab wann es zu windig ist, gilt der Wind auf Zielhöhe, der Grund steht dabei.
+- **9 liegt in `Teams/Gemeinschaft.cs`:** Es zählen nur die, die früher da waren.
+
+Die Seite „Wo und wann“ bekommt jetzt S6.
