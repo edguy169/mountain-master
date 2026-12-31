@@ -76,3 +76,13 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 31.12.2026 | S4e, SPIELTEST-2 B | Wann sich der Weg nach unten lohnt | Sturmvorschau, nach der einer von oben absteigt | Sturm in der Vorhersage für übermorgen |
 | 31.12.2026 | S4e, SPIELTEST-2 B | Worum es dir geht | Gipfel, Route, Beides und Egal | Gipfel, Route und Beides wirken gleich (wie ein großes Ziel), nur Egal wie ein normales. Ein Unterschied zwischen Gipfel und Route bräuchte eine eigene Regel |
 | 31.12.2026 | S4e, SPIELTEST-2 B | Weiterarbeiten am selben Tag | Wie lang ein Arbeitstag ist, wann eine zweite Last noch geht | 6 Stunden wie bei den Wegtagen (P98). Zweite Last, wenn Hin und zurück höchstens 3 Stunden sind |
+| 31.12.2026 | S4c, LAWINEN | Sonniger Tag | Ab wann die Sonne den Schnee setzt und kleine Lawinen löst | Von 8 bis 16 Uhr kein Niederschlag, kein Nebel, nicht grau, wärmer als minus 10 Grad. Sonnenhang ist, was vor 16 Uhr weich wird |
+| 31.12.2026 | S4c, LAWINEN | Warten auf den Schnee | Wie lange ein Team wartet, bis sich der Schnee setzt | Höchstens drei Tage und nur, wenn sich die Gefahr dadurch halbiert |
+| 31.12.2026 | S4c, LAWINEN | Begleiter in der Lawine | Trifft es einen, wie oft trifft es im Hintergrund auch jeden anderen | Gemessen statt geschätzt: ruhig 64, mäßig 52, groß 34, sehr groß 61 von 100 (vorgeschlagen waren 30, 50, 80). Bei groß weniger, weil sie dort schon einzeln gehen |
+| 31.12.2026 | S4c, LAWINEN | Halten in der Lawine | Wie oft einer am Seil den Nächsten hält | Wie beim gleichzeitigen Gehen auf weichem Firn, 40 bis 60 von 100 je nach Können im Eis |
+| 31.12.2026 | S4c, LAWINEN | Abstand beim Klettern | Ob man auch beim Klettern mit Abstand geht | Nein, nur beim Gehen. Am Stand stehen alle beisammen |
+| 31.12.2026 | S4c, LAWINEN | Kleine Lawine von 2 % verletzt | Wen das betrifft | Nur Ungesicherte ab 45 Grad, alle anderen erschrecken bloß |
+| 31.12.2026 | S4c, LAWINEN | Beben, sehr große Lawine | Wie weit sie im Beben noch eine Stufe weiter läuft | Bis 20 Grad, das setzt die Reihe 31, 29, 26, 23 fort |
+| 31.12.2026 | S4c, LAWINEN | Beben, Eisabbruch | Welche Felder unter demselben Abbruch liegen | Alles Bedrohte in einem Quadrat von 250 m |
+| 31.12.2026 | S4c, LAWINEN | Beben, Pause der Expedition | Wie lange nach einem Beben keiner aufsteigt | Mittel 1 Tag, stark 3 Tage |
+| 31.12.2026 | S4c, LAWINEN | Beben, wer unterwegs ist | Wen es in der Expedition auf dem Weg und wen es im Lager trifft | Von 7 bis 15 Uhr sind die unterwegs, die an dem Tag etwas am Weg zu tun haben |
