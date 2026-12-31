@@ -156,6 +156,7 @@ public static class WeltTests
                 foreach (int w in f.Leute.Except(Fix11.Innen.Feld<IEnumerable<int>>(f, "Geblieben")))       // wer nach der Tour dort blieb, ist für die nächste frei (P226)
                 {
                     if (f.Stand == Fahrtstand.Geplant) Ist.Wahr(k.Bestand.Lebt(w), $"ein Toter steht auf einer geplanten Fahrt am {k.Heute}");
+                    if (f.Geblieben.Contains(w)) continue;          // Er blieb nach dem Berg dort, die Heimreise machen nur die anderen (P226)
                     if (!je.TryGetValue(w, out var l)) je[w] = l = new();
                     l.Add(f);
                 }

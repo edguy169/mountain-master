@@ -222,6 +222,7 @@ public static class TexteTests
     private static IEnumerable<string> EigeneSkripte() =>
         Quellen(Path.Combine(Spiel, "oberflaeche"), ".js").Where(f => Path.GetFileName(Path.GetDirectoryName(f)) is not ("fremd" or "gesicht"));
 
+    private static readonly Lazy<HashSet<string>> Expeditionstexte = new(() => System.Text.Json.Nodes.JsonNode.Parse(File.ReadAllText(Path.Combine(Spiel, "texte", "karriere_expeditionen.en.json")))!.AsObject().Select(x => x.Key).ToHashSet());
     private static HashSet<string> Verwendete()
     {
         var s = new HashSet<string>();
@@ -235,6 +236,12 @@ public static class TexteTests
         foreach (string f in Quellen(Path.Combine(Spiel, "oberflaeche"), ".html"))
             foreach (Match m in Regex.Matches(File.ReadAllText(f), @"data-t(?:-alt|-label)?=""([^""]+)"""))
                 s.Add(m.Groups[1].Value);
+        // Die Expeditionen nennen ihre Texte nur mit dem hinteren Teil, Text("...") setzt den vorderen davor
+        foreach (string f in Quellen(Path.Combine(Spiel, "kern", "Karriere", "Expeditionen"), ".cs"))
+        {
+            string c = OhneKommentare(File.ReadAllText(f)); foreach (Match m in Regex.Matches(c, @"\bText\(""([a-z][a-z_0-9]*)""")) s.Add("karriere_expeditionen." + m.Groups[1].Value);
+            foreach (Match m in Regex.Matches(c, @"""([a-z][a-z_0-9]*)""")) if (Expeditionstexte.Value.Contains("karriere_expeditionen." + m.Groups[1].Value)) s.Add("karriere_expeditionen." + m.Groups[1].Value);
+        }
         s.RemoveWhere(k => k.EndsWith(".mmf", StringComparison.Ordinal) || k.EndsWith(".mmn", StringComparison.Ordinal));        // Dateinamen der gepackten Karten
         return s;
     }
