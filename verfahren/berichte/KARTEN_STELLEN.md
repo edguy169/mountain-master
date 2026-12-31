@@ -820,5 +820,5 @@ An 27 Wänden zählt heute mindestens eine Route mit unbekanntem Verlauf. An 17 
 
 - Alle neun geänderten Karten: Kartenprüfung und Widerspruchsprüfung ohne Fehler, `lagepruefung` Zeile für Zeile wie vorher.
 - Etappenblätter der neun Karten neu.
-- Grün: Daten, Gelände, Linienplaner, Pendeln, Lager, Ereignisse, Fix, Etappen.
+- Grün: Daten, Gelände, Linienplaner, Pendeln, Lager, Ereignisse, Fix, Etappen, Fern. Die Prüfung, ob alle Etappenblätter in unter einer Sekunde gelesen sind, lag einmal bei 1,05 Sekunden und danach dreimal darunter, die Blätter sind nicht größer geworden. Kein Gesamtlauf.
 - Bilder vorher (rot) und nachher (grün) für Yosemite, Matterhorn und Fitz Roy in `verfahren/berichte/bilder_linien/`, Dateien mit `s4` am Anfang. Bei El Flaco con Domingo liegt das geänderte Stück im Vorbau unter der Wand, es ist nicht auf dem Bild.
