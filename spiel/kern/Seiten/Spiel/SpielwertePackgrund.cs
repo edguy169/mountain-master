@@ -15,13 +15,23 @@ public sealed partial class Spielwerte
     private JsonArray Fehlendes()
     {
         var (p, _) = Bedarf(); var packs = _z.Packliste!; var l = new List<JsonNode?>(); JsonObject Z(string name, string grund) => new() { ["name"] = name, ["grund"] = grund };
-        foreach (var z in p.Zeilen.Where(z => !z.FuerHochtraeger && !z.Reserve && (z.Modell is not null || !MitLagern)))
+        foreach (var z in p.Zeilen.Where(z => !z.FuerHochtraeger && !z.Reserve && (z.Modell is not null || !MitLagern || z.Teil == Kern.Packliste.Abseilhaken)))
         {
             double da = packs.SkipLast(1).Sum(s => s.Where(x => x.Teil == z.Teil).Sum(x => x.Modell.Length > 0 ? 1 : x.Menge)); if (da >= z.Menge) continue;
-            string name = Teilname(new Packstueck { Teil = z.Teil, Modell = z.Modell?.Id ?? "", Menge = z.Menge - da }); l.Add(Z(z.Modell is not null && z.Menge - da > 1 ? T("seite.pack_mal", ("zahl", Fmt.Zahl(z.Menge - da)), ("name", name)) : name, Wofuer(z.Teil)));
+            string name = Teilname(new Packstueck { Teil = z.Teil, Modell = z.Modell?.Id ?? "", Menge = z.Menge - da }); bool heim = z.Teil == Kern.Packliste.Abseilhaken || z.Teil == Teil.Seil && (z.Grund == "lager.grund_seil_abseilen" || p.Zeilen.Any(y => y.Teil == Kern.Packliste.Abseilhaken));
+            l.Add(Z(z.Modell is not null && z.Menge - da > 1 ? T("seite.pack_mal", ("zahl", Fmt.Zahl(z.Menge - da)), ("name", name)) : name, heim ? T("seite.warnung_rueckweg") : Wofuer(z.Teil)));
         }
         if (!MitLagern) { double soll = (p.Naechte + 1) * _z.Teams[0].Leute.Count, da = packs.SkipLast(1).Sum(s => s.Where(x => x.Teil == Essen).Sum(x => x.Menge)); if (da < soll - .01) l.Add(Z(Teilname(new Packstueck { Teil = Essen, Menge = soll - da }), Wofuer(Essen))); }
         return Liste(l);
+    }
+
+    /// <summary>Muss man auf dem Rückweg abseilen und fehlt dafür das Seil oder die Haken in den Rucksäcken (SPIELTEST-2, Punkt 32)? Dann warnt die Figur, bevor es losgeht.</summary>
+    private bool RueckwegFehlt()
+    {
+        if (_t.OhneRoute || _z.Packliste is not { } packs || !Betritt()) return false; var (p, _) = Bedarf(); if (!p.Zeilen.Any(z => z.Teil == Kern.Packliste.Abseilhaken || z.Grund == "lager.grund_seil_abseilen")) return false;
+        if (AufTour) return Seilschaft.Any() && !Seilschaft.Any(m => Rucksaecke().SelectMany(x => x).Any(x => x.Teil == Teil.Seil));
+        double Da(string teil) => packs.SkipLast(1).Sum(s => s.Where(x => x.Teil == teil).Sum(x => x.Modell.Length > 0 ? 1 : x.Menge));
+        return Da(Teil.Seil) < 1 || p.Zeilen.Where(z => z.Teil == Kern.Packliste.Abseilhaken).Any(z => Da(z.Teil) < z.Menge);
     }
 
     /// <summary>Was für jedes Lager im Basislager bereitliegt, nach dem Plan des Leiters. Leer ohne Lager.</summary>

@@ -26,7 +26,7 @@ public sealed partial class Spielwerte
         foreach (var z in p.Zeilen.Where(z => !z.FuerHochtraeger))
         {
             double je = z.Kg / z.Menge; bool eigen = z.Modell is not null && liste.Markt.Teil(z.Teil).FuerJeden && z.Menge == n && z.Teil != Teil.Seil;
-            if (z.Modell is null) { var x = new Packstueck { Teil = z.Teil, Menge = z.Menge, Kg = z.Kg }; if (MitLagern) bleibt.Add(x); else gemeinsam.Add(x); continue; }              // Fixseil und Haken zum Abseilen
+            if (z.Modell is null) { var x = new Packstueck { Teil = z.Teil, Menge = z.Menge, Kg = z.Kg }; if (MitLagern && z.Teil != Kern.Packliste.Abseilhaken) bleibt.Add(x); else gemeinsam.Add(x); continue; }              // Fixseil und Haken zum Abseilen. Die Haken braucht man für den Rückweg, sie bleiben nie unten (Punkt 32)
             for (int i = 0; i < z.Menge; i++) { var x = new Packstueck { Teil = z.Teil, Modell = z.Modell.Id, Kg = je }; if (eigen) packs[i].Add(x); else gemeinsam.Add(x); }
         }
         // Essen für alle Nächte und einen Tag mehr. Mit Lagern essen sie, was dort liegt
