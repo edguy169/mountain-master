@@ -28,12 +28,15 @@ public sealed partial class Spielkern
     /// <summary>Von welchem Land aus der Berg angegangen wird, wenn er auf einer Grenze steht, etwa China am Everest. Ohne Angabe gilt das erste der Karte.</summary>
     public string? LandDerSeite { get; set; }
 
+    /// <summary>Wer zuhause auf jemanden wartet und ihn irgendwann vermisst, auch wenn er nichts gesagt hat, null heißt niemand. Setzt die Welt, eine einzelne Tour hat kein Zuhause.</summary>
+    public Func<int, Zuhause?>? WerWartetZuhause { get; set; }
+
     /// <summary>Wer hier und in diesem Jahr von außen kommt.</summary>
     public Rettungsdienst Rettungsdienst => Notfallregeln.Dienst(Notfallregeln.Region(Notfallregeln.Kartennummer(Gelaende!.Ordner), LandDerSeite), Welt!.Jahr.Jahr);
 
     private Notfalldienst Notdienst()
     {
-        var n = new Notfalldienst(Notfallregeln, Rettungsdienst) { Bezahlt = Einsaetze.Add, Merkt = Berganlaesse.Add, Lawine = Berglawinen.Add, Bleibt = t => Verschollene.Dazu(t), Vorbei = KommtVorbei, GehtageBisTelefon = Expedition?.Gehtage ?? 0, Denkt = (wer, zu, vertrauen, sympathie) => Beziehungen.Aendere(wer, zu, vertrauen, sympathie) };
+        var n = new Notfalldienst(Notfallregeln, Rettungsdienst) { Bezahlt = Einsaetze.Add, WerWartet = WerWartetZuhause, Merkt = Berganlaesse.Add, Lawine = Berglawinen.Add, Bleibt = t => Verschollene.Dazu(t), Vorbei = KommtVorbei, GehtageBisTelefon = Expedition?.Gehtage ?? 0, Denkt = (wer, zu, vertrauen, sympathie) => Beziehungen.Aendere(wer, zu, vertrauen, sympathie) };
         n.Andere.AddRange(AndereTeams); if (Expedition is not null) n.Andere.Add(new Lagerhelfer(() => Expedition, () => _expeditionskarte)); return n;
     }
 

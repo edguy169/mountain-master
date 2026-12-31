@@ -141,7 +141,7 @@ public sealed partial class Gemeinschaft
         foreach (var v in Zusammen.ToArray())
         {
             if (v.A != g && v.B != g && !(v.Fest && v.TeamA == t)) continue;
-            if (v.KommtUm is not null) { if (v.TeamA.Tour!.Gruppen.Any(x => x.Leute.Any(v.Gaeste.Contains))) { v.KommtUm = null; v.TeamB.Vertreter = v.TeamB.Sprecher(v.B); Bergtour.GehtMit(v.B); } else { if (v.A.Not is null || v.A.Stand != Gruppenstand.Unterwegs) Trenne(v); continue; } }
+            if (v.KommtUm is not null) { if (v.TeamA.Tour!.Gruppen.Any(x => x.Leute.Any(v.Gaeste.Contains))) { v.KommtUm = null; v.TeamB.Vertreter = v.TeamB.Sprecher(v.B); Bergtour.GehtMit(v.B); } else { if (v.A.Not is not { } not || v.A.Stand != Gruppenstand.Unterwegs || !not.Kommen.Any(k => v.Gaeste.Any(l => k.Wer.Contains(l.Nummer)))) Trenne(v); continue; } }
             bool platz = !v.Hilft && ReferenceEquals(weg, g.Weg) && g.Stelle > stelle && g.Stelle <= weg.Stellen.Count && weg.Stellen[g.Stelle - 1].Ort is >= 0 and var o && _g.Orte[o].Art is "huette" or "lager", vorbei = v.A.Stand != Gruppenstand.Unterwegs || !v.Fest && v.B.Stand != Gruppenstand.Unterwegs;
             if (!v.Fest) { if (!platz && !vorbei) Beiihnen(v, g); if (platz || vorbei || v.A.Abwaerts != v.B.Abwaerts || v.A.Umgekehrt != v.B.Umgekehrt || Abstand(v.A.Feld, v.B.Feld) > 2 * R.RufweiteM) Trenne(v); else AnsSeil(v); continue; }
             var bei = v.TeamA.Tour!.Gruppen.Where(x => x.Leute.Any(v.Gaeste.Contains)).ToArray(); if (platz && v.A == g || bei.Length != 1 || bei[0] != v.A || vorbei) Trenne(v);

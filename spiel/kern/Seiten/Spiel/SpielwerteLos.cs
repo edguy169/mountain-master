@@ -74,10 +74,13 @@ public sealed partial class Spielwerte
     private IEnumerable<string> Routenantworten() => Routen(Berg).Select(r =>
     {
         var w = _kern.Gelaende!.Route(r.Id); double hm = w is { Felder.Length: > 1 } ? Math.Max(0, Berg.Hoehe - _kern.Gelaende.Z[w.Felder[0]]) : 0;
-        return T(r.LeichtesterWeg ? "seite.los_route_leicht" : "seite.los_route", ("route", Routenname(r.Id)!), ("meter", Fmt.Meter(Math.Round(hm / 50) * 50)));
+        int tage = Tage(r); string satz = T(r.LeichtesterWeg ? "seite.los_route_leicht" : "seite.los_route", ("route", Routenname(r.Id)!), ("meter", Fmt.Meter(Math.Round(hm / 50) * 50)));
+        return tage == _z.Anweg ? satz : satz + ", " + T(tage == 0 ? "seite.los_weg_hier" : tage == 1 ? "seite.los_weg_tag" : "seite.los_weg_tage", ("tage", tage));
     }).Append(T("seite.route_erst_ansehen"));
+    /// <summary>So viele Tage geht man vom Ausgangspunkt zum Einstieg. Die andere Seite des Bergs ist weiter weg.</summary>
+    private int Tage(Route r) => _kern.Gelaende!.Route(r.Id) is { Felder.Length: > 1 } w && Meter(_z.Ausgang, w.Felder[0]) >= 4000 ? Umzugstage(_z.Ausgang, w.Felder[0]) : 0;
     private string RouteNehmen(int nr)
     {
-        if (nr >= 0) NaechsteRoute(SeitenHilfe.Stelle + nr); foreach (var t in _z.Teams.Skip(1)) PasseZielAn(t); _z.GepacktFuer = Packschluessel; return Seitennamen.Packliste;
+        if (nr >= 0) NaechsteRoute(SeitenHilfe.Stelle + nr); if (!_z.ErstAnsehen && Zielroute is { } ziel) _z.Anweg = Tage(ziel); foreach (var t in _z.Teams.Skip(1)) PasseZielAn(t); _z.GepacktFuer = Packschluessel; return Seitennamen.Packliste;
     }
 }

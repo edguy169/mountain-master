@@ -133,7 +133,7 @@ public sealed partial class Spielkern
     internal Tagesauftrag? Etappenauftrag => _etappenauftrag;
     private void VergissExpedition() { Expedition = null; _expeditionskarte = null; _expeditionslinie = null; _etappe = null; _etappenauftrag = null; }
 
-    private Expedition Verbinde(Expedition x) { x.Hakenregeln = Unterwegs.Regeln.Haken; x.AndereRoute = SucheAndereRoute; x.Genau = NimmEtappe; x.Umplanen = Umplanen; x.KleineresZiel = SucheKleineresZiel; return MitUmstaenden(x); }
+    private Expedition Verbinde(Expedition x) { x.Hakenregeln = Unterwegs.Regeln.Haken; x.AndereRoute = SucheAndereRoute; x.Genau = NimmEtappe; x.Abtransport = (von, mit) => von + 1 < _expeditionskarte!.Lager.Length ? BisInsLagerDarunter(von + 1, mit) : null; x.Umplanen = Umplanen; x.KleineresZiel = SucheKleineresZiel; return MitUmstaenden(x); }
 
     /// <summary>Eine andere Linie zum selben Gipfel, gesucht auf der Karte des Leiters (P171, P225). Er nimmt nur, was ihm bekannt genug ist, und keine, die fast dieselbe ist.</summary>
     private Routenplan? SucheAndereRoute(Expedition x)
@@ -197,7 +197,7 @@ public sealed partial class Spielkern
     public Bergtour? BeginneEtappe(IReadOnlyList<Tagesauftrag>? auftraege = null, Func<Weg, Weg, Weg>? abstieg = null)
     {
         var x = Expedition ?? throw new InvalidOperationException("Es läuft keine Expedition"); auftraege ??= x.Vorschlag(); _etappe = null; _etappenauftrag = null;
-        if (x.Da.FirstOrDefault(l => l.M.Spieler) is not { } ich || auftraege.FirstOrDefault(a => a.Wer == ich.Nummer) is not { Wer: > 0 } a || a.Nach == a.Von) return null; bool zurueck = a.Was is Tagwerk.LastenTragen or Tagwerk.WegVorbereiten or Tagwerk.SeilePruefen or Tagwerk.Gipfelgang; int von = Math.Min(a.Von, a.Nach), bis = Math.Max(a.Von, a.Nach);
+        if (x.Da.FirstOrDefault(l => l.M.Spieler) is not { } ich || auftraege.FirstOrDefault(a => a.Wer == ich.Nummer) is not { Wer: > 0 } a || a.Nach == a.Von) return null; bool zurueck = a.Was is Tagwerk.LastenTragen or Tagwerk.WegVorbereiten or Tagwerk.SeilePruefen or Tagwerk.Suchen or Tagwerk.Gipfelgang; int von = Math.Min(a.Von, a.Nach), bis = Math.Max(a.Von, a.Nach);
         var mit = auftraege.Where(b => b.Was == a.Was && b.Von == a.Von && b.Nach == a.Nach && b.Gruppe == a.Gruppe).Select(b => x.Von(b.Wer)).Where(l => l.Da).ToArray(); bool arbeit = a.Was == Tagwerk.WegVorbereiten; double wegtage = arbeit ? x.P.Aufbau.Wegtage(x.Berg.Etappe(von, x.Heute, false)) : 1; var heute = arbeit ? x.WegHeute(mit, bis) : default;
         var f = _expeditionskarte!.Felder(von, bis, arbeit ? (x.Lager[bis].Weg + heute.Tage) / wegtage : 1); if (f.Length < 2) return null; if (arbeit) _expeditionskarte.HaengeSeile(f, bis, x.Heute); _etappenweg = arbeit ? heute.Tage : 0; var regeln = Unterwegs.Regeln;
         var auf = Weg.Ueber(Gelaende!, f, regeln, Welt!.Jahr.Steht, "expedition"); var ab = auf.HatPendel ? auf.Hinunter("expedition", Unterwegs.Fixseile.Liegt) : Weg.Ueber(Gelaende!, f.Reverse().ToArray(), regeln, Welt.Jahr.Steht, "expedition"); if (a.Was == Tagwerk.Gipfelgang && abstieg is not null) ab = abstieg(auf, ab); var stueck = x.Berg.Etappe(Math.Min(von, x.Letztes), x.Heute, false); bool wand = stueck.Steil >= .5 && !stueck.Eis, tage = a.Was == Tagwerk.Gipfelgang && wand && stueck.Stunden + stueck.StundenHinunter > LangerGipfeltag;
@@ -255,10 +255,24 @@ public sealed partial class Spielkern
     {
         var x = Expedition ?? throw new InvalidOperationException("Es läuft keine Expedition"); if (_etappe is { Fertig: false }) throw new InvalidOperationException("Die Etappe des Spielers ist noch nicht zu Ende"); var ende = _etappe is { } t ? DateOnly.FromDateTime(t.Gruppen.Max(g => g.Jetzt).AddHours(-4)) : x.Heute;
         var mit = _etappe?.Gruppen.SelectMany(g => g.Leute).Select(m => m.Nummer).ToHashSet() ?? new(); var totgeglaubt = Totgeglaubte(_etappe); void Gilt() { foreach (var (nr, tag) in totgeglaubt) if (tag <= x.Heute) x.HaeltFuerTot(nr); }
+        if (_etappe is { } such && such.Vermisste.Count > 0) { var da = such.GefundenVonUns.ToHashSet(); mit.RemoveWhere(nr => such.Vermisste.Contains(nr) && !da.Contains(nr)); x.NachDerSuche(da, such.Gruppen.Where(g => g.Stand == Gruppenstand.Gerettet).SelectMany(g => g.Leute).Select(m => m.Nummer).ToArray()); }
         x.StarbAufDerEtappe(mit, _etappe?.Verlauf.Vorfaelle); x.Tag(auftraege); if (_etappe is { } fertig) x.Lager[0].Medizin += fertig.Gruppen.Sum(g => g.Medizin); _etappe = null; _etappenauftrag = null; if (Bergtour is { Fertig: true }) BeendeTour(); while (x.Heute <= ende && x.Stand == Expeditionsstand.Laeuft) { Gilt(); x.Tag(x.Vorschlag().Select(q => mit.Contains(q.Wer) ? q with { Was = Tagwerk.Ruhen, Nach = q.Von, Gruppe = 0 } : q).ToArray()); }          // wer mit ihm unterwegs war, kommt erst an
         double reste = Math.Max(0, x.Lager[0].Rationen - x.Da.Count() * x.Gehtage); foreach (int nr in totgeglaubt.Keys) if (x.Von(nr).M.Lebt && !x.TrifftSieNoch(nr, ende)) GehtAusDemLeerenLager(x, nr, ende, ref reste);
         if (!_speichertDanach) NachEntscheidung();
     }
+    /// <summary>
+    /// Der Spieler geht selbst suchen (RETTUNG Punkt 4): mit den Besten, die sich trauen, auf dem Weg, auf dem die Vermissten sein müssen. Wo genau sie liegen, weiß vorher niemand. Danach geht es weiter wie nach jeder Etappe.
+    /// </summary>
+    public Bergtour? BeginneSuche()
+    {
+        var x = Expedition ?? throw new InvalidOperationException("Es läuft keine Expedition"); if (x.Suchfrage is not { } s || !s.Antworten.Contains(Suchantwort.SelbstGehen)) return null; var ich = x.Da.First(l => l.M.Spieler); var fehlen = s.Wer.Select(x.Von).ToArray(); int von = s.Von;
+        var mit = x.Da.Where(o => o != ich && Math.Abs(o.Wo - von) <= 1 && Notfall.Lagerhelfer.Taugt(o)).OrderBy(o => Math.Abs(o.Wo - ich.Wo)).ThenByDescending(o => o.M.Koerper.Koennen(Faehigkeit.Orientierung) + o.M.Koerper.Koennen(Faehigkeit.Ueberleben)).Take(3).Prepend(ich).ToArray(); x.AntworteSuche(Suchantwort.SelbstGehen);
+        int start = Math.Max(von, ich.Wo); var auftraege = mit.Select(l => new Tagesauftrag(l.Nummer, start > von ? Tagwerk.Hinunter : Tagwerk.Suchen, start, start > von ? von : von + 1, 1)).ToArray(); foreach (var o in mit) o.Wo = start;
+        // Von unten geht es bis ins obere Lager und zurück, von oben ins untere. ANNAHME: Wer im anderen Lager war, stößt am Morgen dazu
+        if (BeginneEtappe(auftraege) is not { } t) return null; var weg = t.Gruppen[0]; foreach (var o in mit) weg.Leute.First(l => l.Nummer == o.Nummer).Rationen = Math.Max(1.5, o.M.Rationen);
+        double anteil = new Zufall($"vermisst|{fehlen[0].Nummer}|{fehlen[0].Vermisst!.Seit}").Uniform(.15, .85); t.VerstecktDort(weg, fehlen.Select(l => l.M).ToArray(), start > von ? 1 - anteil : anteil, s.Gefunden); return t;
+    }
+
     private IReadOnlyList<int>? NimmEtappe(Expedition x, IReadOnlyList<Expeditionsteilnehmer> leute, Tagesauftrag a)
     {
         if (_etappe is not { } t || _etappenauftrag is not { } mein || a.Von != mein.Von || a.Nach != mein.Nach || leute.All(l => t.Gruppen.All(g => g.Leute.All(m => m.Nummer != l.Nummer)))) return null;

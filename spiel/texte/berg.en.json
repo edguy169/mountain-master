@@ -3077,5 +3077,42 @@
   "7": {"person": "er", "text": "{wer} climbs down to {wen}."},
   "8": {"person": "er", "text": "{wer} comes down the rope to {wen}."},
   "9": {"person": "er", "text": "After a while {wer} is with {wen}."}
+ },
+ "berg.einsatz_beginnt": {
+  "1": {"person": "du", "text": "You leave your own climb and set out towards {wen}."},
+  "2": {"person": "du", "text": "You sort the rope and the medicine and start across to {wen}."},
+  "3": {"person": "du", "text": "Your own plan can wait. You set out for {wen}."},
+  "4": {"person": "dich", "text": "{wer} drops everything and sets out towards you."},
+  "5": {"person": "dich", "text": "{wer} has started across to you."},
+  "6": {"person": "dich", "text": "{wer} is on the way to you."},
+  "7": {"person": "er", "text": "{wer} leaves the climb and sets out towards {wen}."},
+  "8": {"person": "er", "text": "{wer} takes a rope and starts across to {wen}."},
+  "9": {"person": "er", "text": "{wer} is on the way to {wen}."}
+ },
+ "berg.einsatz_vorbei": {
+  "1": "There is nothing left for you to do there. It is over, one way or the other.",
+  "2": "You are not needed there any more. You turn back to where you came from.",
+  "3": "By the time you know more, it has been settled without you."
+ },
+ "berg.einsatz_abgebrochen": {
+  "1": {"person": "du", "text": "You stop here. You can't do more for {wen}."},
+  "2": {"person": "du", "text": "You turn round. There is nothing more you can do for {wen}."},
+  "3": {"person": "du", "text": "You say that you are going back, and you go."},
+  "4": {"person": "dich", "text": "{wer} gives up and turns round."},
+  "5": {"person": "dich", "text": "{wer} isn't coming any further."},
+  "6": {"person": "dich", "text": "{wer} says there is nothing more to be done, and leaves."},
+  "7": {"person": "er", "text": "{wer} stops helping {wen} and turns round."},
+  "8": {"person": "er", "text": "{wer} isn't going any further for {wen}."},
+  "9": {"person": "er", "text": "{wer} gives up on {wen}."}
+ },
+ "berg.kein_weg_hin": {
+  "1": "You look for a way across and find none you could climb.",
+  "2": "You can hear them, but there is no way over from here.",
+  "3": "Between you and them the wall is blank. You can't get there."
+ },
+ "berg.hoert_not": {
+  "1": {"person": "er", "text": "You hear {wen} calling for help."},
+  "2": {"person": "er", "text": "{wen} is in trouble. You can hear the shouting from here."},
+  "3": {"person": "er", "text": "Someone from your own party needs help. It is {wen}."}
  }
 }

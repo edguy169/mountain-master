@@ -161,12 +161,14 @@ public sealed class BerichtSeite : WerteSeite
         new Angabe("relief", Typ.Objekt, SeitenHilfe.ReliefText),
         new Angabe("geschichte", Typ.Wahrheit, "ja in der Kindheit, dann geht es danach in der Geschichte weiter"),
         new Angabe("zeilen", Typ.Liste, "Ausgang, Dauer, Gipfel, Verletzungen, Erfrierungen und was neu ist, je name, wert und art"),
-        new Angabe("taufe", Typ.Objekt, "wer als Erster auf einer neuen Route war, gibt ihr einen Namen: frage, name, hinweis und vorschlaege (Texte), sonst leer"))
+        new Angabe("taufe", Typ.Objekt, "wer als Erster auf einer neuen Route war, gibt ihr einen Namen: frage, name, hinweis und vorschlaege (Texte), sonst leer"),
+        new Angabe("danach", Typ.Objekt, "was nach dem Tod des Spielers geschah: geht, offen und zeilen, je name (der Tag) und wert"))
     {
         MitMenue();
         Auswahl("nachlesen", "Read again (Antwort zeige)", _ => { W.BlattWaehlen("tagebuch"); return Seitennamen.Blatt; });
         Auswahl("name_schreiben", "Der neuen Route einen Namen geben (Antwort werte)", d => { W.TaufeRoute(Text(d, "name")); return null; }, new Angabe("name", Typ.Text, "der Name"));
         Auswahl("name_wuerfeln", "Drei andere Vorschläge (Antwort werte)", _ => { W.WuerfleRoutennamen(); return null; });
+        Auswahl("danach", "What happened after, auf und zu (Antwort werte)", _ => { W.ZeigeDanach(); return null; });
         Auswahl("neue_tour", "New climb (Antwort zeige)", _ => W.NachBericht());
     }
     protected override JsonObject Werte() => W.Bericht();

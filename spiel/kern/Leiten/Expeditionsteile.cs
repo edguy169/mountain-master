@@ -6,7 +6,7 @@ using MountainMaster.Kern.Welt;
 namespace MountainMaster.Kern.Leiten;
 
 /// <summary>Was einer an einem Tag tut (P67, P98, P119). Ab KleineTour ist es etwas, das man sich im Basislager selbst aussucht.</summary>
-public enum Tagwerk : byte { Frei, Ruhen, WegVorbereiten, LastenTragen, Runde, ZumLager, Gipfelgang, Hinunter, KrankeVersorgen, Flicken, Fernglas, SeilePruefen, Trainieren, Abbauen, AufEigeneFaust, KleineTour, Reden, MutMachen, StreitKlaeren, Besuchen, Schreiben, Zuschauen, Erkunden }
+public enum Tagwerk : byte { Frei, Ruhen, WegVorbereiten, LastenTragen, Runde, ZumLager, Gipfelgang, Hinunter, KrankeVersorgen, Flicken, Fernglas, SeilePruefen, Trainieren, Abbauen, AufEigeneFaust, KleineTour, Reden, MutMachen, StreitKlaeren, Besuchen, Schreiben, Zuschauen, Erkunden, Suchen }
 
 /// <summary>Der Auftrag eines Einzelnen für heute.</summary>
 /// <param name="Von">Lager, von dem es losgeht, 0 ist das Basislager.</param>
