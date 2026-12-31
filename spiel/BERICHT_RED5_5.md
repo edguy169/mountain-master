@@ -71,6 +71,57 @@ Art 27, auch Art 10. Schwere A.
 
 **Vorschlag.** Den Gipfel auch dann eintragen, wenn die Route ihn als Ziel hat und unmittelbar daneben endet. Den Wert über die Kennung des Ziels suchen statt über die Höhe, oder die Höhen in der Liste nachtragen.
 
+### E6. Waghalsigkeit läuft falsch herum
+Art 30. Schwere B.
+
+**Was der Spieler erlebt.** Waghalsige Leute sind an der Eiger Nordwand nicht gefährdeter, sondern sicherer als gewöhnliche. Am El Capitan kommen sie seltener hinauf als Vorsichtige.
+
+**Nachstellen.** `dotnet $L art --berg nordwand7 --zahl 6000` und `dotnet $T tafel --nur nose --zahl 4000` (`T=spiel/kern.tests/bin/Release/net10.0/MountainMaster.Tests.dll`).
+
+**Erwartet** (Protokoll): mehr Waghalsigkeit, mehr Gipfel und mehr Tote.
+
+**Bekommen.**
+
+| Eiger Nordwand, 6.000 Teams | Los | Leute oben | Tote je 100 | Tote beim Rückweg nach unten |
+|---|---|---|---|---|
+| waghalsig | 5.993 | 10.174 von 11.986 | 3,19 | 52 |
+| gewöhnlich | 5.526 | 7.098 von 11.052 | 3,85 | 130 |
+| vorsichtig | 1.994 | 1.658 von 3.988 | 3,39 | 47 |
+
+El Capitan, Nose (4.000 Teams je Art): waghalsig 91 % oben, 0,21 Tote je 100. Gewöhnlich 94 %, 0,19. Vorsichtig 95 %, 0,14. Matterhorn: Richtung stimmt (0,23 gegen 0,20).
+
+**Ursache.** Gemessen: Die Gewöhnlichen sterben vor allem beim Zurückgehen (130 gegen 52) und durch Steine (261 gegen 213). Weitergehen ist damit sicherer als Umkehren. Welche Regel das macht: offen.
+
+**Wo noch.** Eiger Nordwand und Nose. Denali: kein klarer Unterschied (0,54 gegen 0,49).
+
+**Vorschlag.** Den Rückzug aus der Wand prüfen (Steine, Abseilen, Uhrzeit) und was die Waghalsigen beim Sturz mehr riskieren sollen.
+
+### E7. Am Denali sterben die Besseren häufiger
+Art 30. Schwere B.
+
+**Was der Spieler erlebt.** Ein starkes Team startet den Gipfelgang aus einem viel tieferen Lager und stürzt dabei öfter tödlich als ein mittleres.
+
+**Nachstellen.** `dotnet $L koennen --berg denali --stufen 6,7,8,10 --zahl 2400`. Eine Tour Tag für Tag: `SPURK=10 dotnet $T bergspur --nur denali --nr 1 --anzahl 1`.
+
+**Erwartet** (Protokoll): mehr Können bringt nicht mehr Tote.
+
+**Bekommen** (je 12.000 Leute).
+
+| Können | Tote | davon Absturz | Absturz beim Gipfelgang ab |
+|---|---|---|---|
+| 6 | 39 | 25 | Lager 3 (13), Lager 2 (11) |
+| 7 | 59 | 41 | Lager 2 (28), Lager 3 (13) |
+| 8 | 54 | 43 | Lager 2 (32), Lager 1 (11) |
+| 10 | 68 | 62 | Lager 1 (62) |
+
+Bei Können 10 dauert die ganze Tour im Schnitt 5 statt 26 Tage. Im Beispiel: Tag 3 Gipfelgang von 4.329 m, ohne Eingewöhnung im Plan ("Anpassen 0"), niemand wird höhenkrank.
+
+**Ursache.** Die Besseren trauen sich den langen Gipfelgang von weiter unten zu. Dass dabei das Sturzrisiko mitwächst, wird offenbar nicht gegengerechnet (`kern/Leiten`, genaue Stelle offen).
+
+**Wo noch.** Am Everest nicht gesehen (Können 8: 0,59, Können 10: 0,49 je 100).
+
+**Vorschlag.** Bei der Wahl des Gipfellagers die Sturzgefahr des längeren Tages mitrechnen.
+
 ## Art 27 Eingangsdaten: was versucht wurde
 | Gegenstand | Geprüft | Ergebnis |
 |---|---|---|

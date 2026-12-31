@@ -19,6 +19,76 @@ void Wertung(Spielkern k, Bergtour t)
 
 switch (args.Length > 0 ? args[0] : "")
 {
+    case "koennen":   // Stufe 6, 8, 10 am selben Berg: woran und wo sie sterben
+    {
+        var haupt = (Spielkern)typeof(MountainMaster.Tests.Eichen.Bergmessung).GetMethod("Haupt", (System.Reflection.BindingFlags)(-1))!.Invoke(null, null)!;
+        var b0 = MountainMaster.Tests.Eichen.Messberge.Alle(Opt("berg", "denali")).First();
+        foreach (int st in Opt("stufen", "6,10").Split(',').Select(int.Parse))
+        {
+            var b = b0 with { Art = "gewoehnlich", Teams = new[] { new MountainMaster.Tests.Eichen.Mischteam(1, st, st) } };
+            var l = MountainMaster.Tests.Eichen.Bergmessung.Miss(haupt, b, Zahl("zahl", 1600)); var los = l.Where(t => t.Los).ToArray(); var tote = los.SelectMany(t => t.Tote).ToArray(); int leute = los.Sum(t => t.Leute + t.Traeger);
+            Console.WriteLine($"{b.Name} Stufe {st}: Leute {leute}, Tote {tote.Length} ({100.0 * tote.Length / leute:0.00} je 100), Absturz {tote.Count(t => t.Woran == "Absturz")}, hinunter {tote.Count(t => t.Hinunter)}, Teamgroesse {los.Average(t => t.Leute):0.0}, Tour Tage {los.Average(t => t.Ganz) / 24:0.0}");
+            foreach (var g in tote.Where(t => t.Woran == "Absturz").GroupBy(t => t.Wo).OrderByDescending(g => g.Count()).Take(6)) Console.WriteLine($"     {g.Count()} x {g.Key}");
+        }
+        break;
+    }
+    case "gefahr":   // wie gefaehrlich eine Linie fuer gute Leute ist, je Probemonat; stdin: "karte route"
+    {
+        string z; while ((z = Console.ReadLine()) != null)
+        {
+            var t = z.Split(' '); using var k = W.Neu(t[0], Zahl("jahr", 1995), 1); var r = k.Gelaende!.Route(t[1])!; var teile = new List<string>();
+            foreach (int monat in new[] { 4, 5, 7, 10 })
+            {
+                var regeln = new MountainMaster.Kern.Wert.Wertregeln(k.Daten!); var alt = regeln.Gefahrprobe;
+                typeof(MountainMaster.Kern.Wert.Wertregeln).GetField("Gefahrprobe")!.SetValue(regeln, (alt.Koennen, monat, alt.MonatSued, alt.Uhr, alt.StundenAmTag));
+                double p = new MountainMaster.Kern.Wert.Tourgefahr(k.Unterwegs, regeln, k.Koerperregeln).JeBegehung(r.Felder);
+                teile.Add($"Monat {monat}: {100 * p:0.0}% Stufen {regeln.GefahrStufen(p)}");
+            }
+            Console.WriteLine($"{r.Id}: " + string.Join(" | ", teile));
+        }
+        break;
+    }
+    case "richt":   // eine Sache aendern: --berg --zahl [--jahr] [--koennen 7] [--setze pfad=wert] und Umgebung KARTE; --name fuer die Zeile
+    {
+        MountainMaster.Tests.Eichen.Bergmessung.Setze = Opt("setze", "");
+        var haupt = (Spielkern)typeof(MountainMaster.Tests.Eichen.Bergmessung).GetMethod("Haupt", (System.Reflection.BindingFlags)(-1))!.Invoke(null, null)!;
+        foreach (string berg in Opt("berg").Split(','))
+        {
+            var b = MountainMaster.Tests.Eichen.Messberge.Alle(berg).First(); if (Opt("jahr") is { } j) b = b with { Jahr = int.Parse(j) };
+            var l = MountainMaster.Tests.Eichen.Bergmessung.Miss(haupt, b, Zahl("zahl", 400)); var los = l.Where(t => t.Los).ToArray(); var tote = los.SelectMany(t => t.Tote).ToArray(); int leute = Math.Max(1, los.Sum(t => t.Leute + t.Traeger));
+            double Med(IEnumerable<double> x) { var a = x.Order().ToArray(); return a.Length == 0 ? 0 : a[a.Length / 2]; }
+            Console.WriteLine($"{berg} {Opt("name", "normal"),-14} los {100.0 * los.Length / l.Length:0}% oben {100.0 * los.Sum(t => t.LeuteOben) / Math.Max(1, los.Sum(t => t.Leute)):0.0}% der Leute, Tote {100.0 * tote.Length / leute:0.00} je 100 ({tote.Length}; " + string.Join(" ", tote.GroupBy(t => t.Woran).OrderByDescending(g => g.Count()).Select(g => g.Key + " " + g.Count())) + $"), Stunden hinauf {Med(los.Where(t => t.Oben).Select(t => t.Auf)):0.0}");
+        }
+        break;
+    }
+    case "art":   // waghalsig, gewoehnlich, vorsichtig im Vergleich: woran, wann und wie lange
+    {
+        var haupt = (Spielkern)typeof(MountainMaster.Tests.Eichen.Bergmessung).GetMethod("Haupt", (System.Reflection.BindingFlags)(-1))!.Invoke(null, null)!;
+        var b0 = MountainMaster.Tests.Eichen.Messberge.Alle(Opt("berg", "nordwand7")).First();
+        foreach (string art in new[] { "waghalsig", "gewoehnlich", "vorsichtig" })
+        {
+            var b = b0 with { Art = art }; var l = MountainMaster.Tests.Eichen.Bergmessung.Miss(haupt, b, Zahl("zahl", 4000)); var los = l.Where(t => t.Los).ToArray(); var tote = los.SelectMany(t => t.Tote).ToArray(); int leute = los.Sum(t => t.Leute);
+            double Med(IEnumerable<double> x) { var a = x.Order().ToArray(); return a.Length == 0 ? 0 : a[a.Length / 2]; }
+            Console.WriteLine($"{b.Name} {art,-12} Teams {l.Length}, los {los.Length}, Leute oben {los.Sum(t => t.LeuteOben)} von {leute}, Tote {tote.Length} ({100.0 * tote.Length / leute:0.00} je 100), Steine {tote.Count(t => t.Woran == "Steinschlag")}, Absturz {tote.Count(t => t.Woran == "Absturz")}, hinunter {tote.Count(t => t.Hinunter)}, Stunden hinauf {Med(los.Where(t => t.Oben).Select(t => t.Auf)):0.0}, ganze Tour {Med(los.Select(t => t.Ganz)):0.0} (Mittel {los.Average(t => t.Ganz):0.0})");
+        }
+        break;
+    }
+    case "essen":   // was die Packliste dem Spieler an Essen gibt, gegen die wirkliche Dauer; stdin: "karte route jahr stufe"
+    {
+        string z; while ((z = Console.ReadLine()) != null)
+        {
+            var t = z.Split(' '); int jahr = int.Parse(t[2]), stufe = int.Parse(t[3]); using var k = W.Neu(t[0], jahr, 1); var r = k.Gelaende!.Route(t[1])!;
+            var w = new Zufall("red5e|essen"); var leute = W.Leute(k, Schwerpunkt.Allrounder, stufe, 2, jahr, w, 1); var tag = W.Schoen(k, r, new DateOnly(jahr, 6, 5));
+            var (auf, ab) = W.Ruf<ValueTuple<MountainMaster.Kern.Bewegung.Weg, MountainMaster.Kern.Bewegung.Weg>>(k, "Wege", r);
+            var rech = k.Unterwegs.Rechnung;
+            var p = k.Lagerplaner.Packliste.Baue(MountainMaster.Kern.Packliste.Felder(auf, rech, tag), MountainMaster.Kern.Packliste.Felder(ab, rech, tag), leute.Select(x => ((double)x[Faehigkeit.Fels], (double)x[Faehigkeit.Eis])).ToArray(), jahr);
+            int ki = W.Ruf<int>(k, "Essenstage", leute, auf, ab);
+            var tour = W.Beginne(k, leute, r, tag, w); foreach (var m in tour.Gruppen[0].Leute) m.Rationen = p.Naechte + 1;
+            var beginn = tour.Gruppen[0].Beginn; tour.Laufe(); var gr = tour.Gruppen[0];
+            Console.WriteLine($"{t[1]} {jahr} Stufe {stufe}: Packliste schaetzt {p.Stunden:0} h, {p.Naechte} Naechte, Essen {p.Naechte + 1} Tage | Teamrechnung Essen {ki} Tage | wirklich {(gr.Jetzt - beginn).TotalDays:0.0} Tage, oben {(gr.ObenUm is null ? "nein" : "ja")}, tot {tour.Gruppen.SelectMany(x => x.Leute).Count(m => m.Koerper.Tot)}, Ende {tour.Verlauf.Ende is not null}");
+        }
+        break;
+    }
     case "wert":   // was ein Gipfel fuers Ansehen zaehlt; stdin: "karte|Name"
     {
         string z; while ((z = Console.ReadLine()) != null)
@@ -40,7 +110,7 @@ switch (args.Length > 0 ? args[0] : "")
         var w = new Zufall("red5e|" + saat);
         var wer = Enum.Parse<Schwerpunkt>(Opt("wer", "Allrounder")); var leute = W.Leute(k, wer, Zahl("stufe", 6), Zahl("leute", 2), jahr, w, (int)saat);
         Console.WriteLine($"Route im Jahr {jahr} waehlbar: {(k.Welt.Jahr.Kennt(r.Nr) && MountainMaster.Kern.Seiten.Spiel.Reiseziele.Waehlbar(r) ? "ja" : "NEIN")} (Erstbegehung {r.Jahr})");
-        var tag = W.Schoen(k, r, new DateOnly(jahr, Zahl("monat", 7), 5));
+        var tag = W.Schoen(k, r, new DateOnly(jahr, Zahl("monat", 7), Zahl("tag", 5)));
         var t = W.Beginne(k, leute, r, tag, w, spieler: true); k.BeginneSzenen(); k.Texte.WaehleSprache(Opt("sprache", "de"));
         var g = k.Gelaende!; var gr = t.Gruppen[0];
         Console.WriteLine($"{r.Name} | Start {g.Z[gr.Auf.Stellen[0].FeldVon]:0} m, Ende der Route {g.Z[gr.Auf.Stellen[^1].FeldBis]:0} m | Abstieg {(gr.Ab.Route?.Id ?? "abseilen/anderer")} endet {g.Z[gr.Ab.Stellen[^1].FeldBis]:0} m");

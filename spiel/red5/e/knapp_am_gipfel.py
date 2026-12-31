@@ -20,6 +20,6 @@ for e in L(f'{K}/index.json'):
         nah = [a for a in nah if a[0] <= 60 and a[1] <= 25]
         if nah:
             a = min(nah, key=lambda a: a[0]); aus.append((o, r['id'], a[2]['name'], a[0], a[1], r.get('jahr')))
-json.dump(aus, open('knapp_funde.json', 'w'), ensure_ascii=False)
+json.dump(aus, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "knapp_funde.json"), 'w'), ensure_ascii=False)
 print('Routen', alle, 'enden neben dem Gipfel (bis 60 m weit, 25 m Hoehe):', len(aus), 'Karten', len({a[0] for a in aus}), 'Gipfel', len({(a[0], a[2]) for a in aus}))
 for (o, g), n in collections.Counter((a[0], a[2]) for a in aus).most_common(15): print(o, g, n)
