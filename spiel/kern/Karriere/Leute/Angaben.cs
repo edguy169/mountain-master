@@ -20,18 +20,20 @@ internal sealed class Person
     public int Gerechnet;
     /// <summary>Tage auf Fahrten, die von den Bergtagen im Alltag noch abgehen.</summary>
     public int Unterwegs;
+    /// <summary>Tage und Abende, die er für Bücher und Vorträge gebraucht hat, die schon fertig sind, und wie viel davon im Alltag schon abgezogen ist (Anfrage 51).</summary>
+    public double Geschrieben, Abgezogen;
 
     public JsonNode Schreibe()
     {
         var a = new JsonArray(Gerechnet, Unterwegs, Partner);
-        if (Rolle != 0 || Stelle.Length > 0 || Beruf.Length > 0 || Stand != 0 || Eltern != 0 || WohntSeit != 0 || Abgelehnt != 0 || Eltern2 != 0) { a.Add((int)Rolle); a.Add(Stelle); a.Add(Beruf); a.Add((int)Stand); a.Add(Eltern); a.Add(WohntSeit); a.Add(Abgelehnt); if (Eltern2 != 0) a.Add(Eltern2); }
+        if (Rolle != 0 || Stelle.Length > 0 || Beruf.Length > 0 || Stand != 0 || Eltern != 0 || WohntSeit != 0 || Abgelehnt != 0 || Eltern2 != 0 || Geschrieben != 0 || Abgezogen != 0) { a.Add((int)Rolle); a.Add(Stelle); a.Add(Beruf); a.Add((int)Stand); a.Add(Eltern); a.Add(WohntSeit); a.Add(Abgelehnt); if (Eltern2 != 0 || Geschrieben != 0 || Abgezogen != 0) a.Add(Eltern2); if (Geschrieben != 0 || Abgezogen != 0) { a.Add((JsonNode)Geschrieben); a.Add((JsonNode)Abgezogen); } }
         return a;
     }
     public static Person Lies(JsonNode n)
     {
         var a = n.AsArray(); int Z(int i) => a[i]!.GetValue<int>();
         var p = new Person { Gerechnet = Z(0), Unterwegs = Z(1), Partner = Z(2) };
-        if (a.Count > 3) { p.Rolle = (Leuterolle)Z(3); p.Stelle = a[4]!.GetValue<string>(); p.Beruf = a[5]!.GetValue<string>(); p.Stand = (Karrierestand)Z(6); p.Eltern = Z(7); p.WohntSeit = Z(8); p.Abgelehnt = Z(9); if (a.Count > 10) p.Eltern2 = Z(10); }
+        if (a.Count > 3) { p.Rolle = (Leuterolle)Z(3); p.Stelle = a[4]!.GetValue<string>(); p.Beruf = a[5]!.GetValue<string>(); p.Stand = (Karrierestand)Z(6); p.Eltern = Z(7); p.WohntSeit = Z(8); p.Abgelehnt = Z(9); if (a.Count > 10) p.Eltern2 = Z(10); if (a.Count > 12) (p.Geschrieben, p.Abgezogen) = (a[11]!.GetValue<double>(), a[12]!.GetValue<double>()); }
         return p;
     }
 }

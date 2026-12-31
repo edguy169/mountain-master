@@ -89,6 +89,6 @@ public static class PlanungsregelTests
     public static void Wer_nach_neuen_Linien_sucht_wie_in_der_Vorlage()       // route_waehlen_probe, P219, P222
     {
         Ist.Wahr(R.Neugierig(W("mag neue routen", "visionär")) == Kern.Welt.Neugier.Sucher && R.Neugierig(W("mag neue routen", "stur")) == Kern.Welt.Neugier.MagNeueRouten && R.Neugierig(W("abenteuerlustig")) == Kern.Welt.Neugier.Andere, "drei Arten"); Ist.Wahr(R.Ideen(Kern.Welt.Neugier.Sucher) == 3 && R.Ideen(Kern.Welt.Neugier.Andere) == 1 && R.MerklisteHoechstens == 10, "drei Ideen, höchstens zehn auf der Liste");
-        Ist.Wahr(R.Grau(W("vorsichtig")) < R.Grau(0) && R.Grau(0) < R.Grau(W("abenteuerlustig")), "wie viel unbekannt sein darf"); Ist.Wahr(R.Passt(1) > R.Passt(-1) && R.Passt(1) > R.Passt(5), "am liebsten ungefähr so schwer wie das eigene Können");
+        Ist.Wahr(R.Grau(W("vorsichtig")) < R.Grau(0) && R.Grau(0) < R.Grau(W("abenteuerlustig")), "wie viel unbekannt sein darf"); Ist.Wahr(R.Passt(-1) > R.Passt(1) && R.Passt(0) > R.Passt(3) && R.Passt(-1) > R.Passt(-4), "am liebsten etwas schwerer als das eigene Können (P55, RED4-K F6)");
     }
 }

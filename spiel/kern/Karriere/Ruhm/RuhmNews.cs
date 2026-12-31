@@ -56,11 +56,13 @@ public sealed partial class Ruhmthema
         if (e is not null)
         {
             string route = Routenname(e.Ziel, e.Route); string art = "karriere_ruhm.news_" + e.Art.ToString().ToLowerInvariant();
-            Melden(Newsart.Rekord, Ruhmtexte.Von(e.Art == Chronikart.NeueRoute && route.Length == 0 ? art + "_ohne_namen" : art, ("ziel", Bergname(e.Ziel)), ("route", route), ("wer", Namen(e.Art is Chronikart.ErsteFrau or Chronikart.ErsterAusDemLand ? e.Wer : t.Oben)), ("land", e.Art == Chronikart.ErsterAusDemLand ? Ruhmtexte.Schluessel("kletterer.land_" + Land(e.Wer[0]).ToLowerInvariant()) : "")), e.Ziel, leute, t.Wert, false);
+            Melden(Newsart.Rekord, Ruhmtexte.Von(e.Art == Chronikart.NeueRoute && route.Length == 0 ? art + "_ohne_namen" : art, ("ziel", Bergname(e.Ziel)), ("route", route), ("wer", Namen(e.Art is Chronikart.ErsteFrau or Chronikart.ErsterAusDemLand or Chronikart.Juengster or Chronikart.Aeltester ? e.Wer : t.Oben)), ("alter", e.Art is Chronikart.Juengster or Chronikart.Aeltester ? AlterAm(e.Wer[0], e.Tag) * 100 / 36525 : 0), ("land", e.Art == Chronikart.ErsterAusDemLand ? Ruhmtexte.Schluessel("kletterer.land_" + Land(e.Wer[0]).ToLowerInvariant()) : "")), e.Ziel, leute, t.Wert, false);
         }
         else if (t.Oben.Count > 0) { bool gross = t.Expedition && (W.AngabeZu(t.Ziel)?.Hoehe ?? 0) >= 7000; Melden(gross ? Newsart.Expedition : Newsart.Tour, Ruhmtexte.Von(gross ? "karriere_ruhm.news_expedition" : "karriere_ruhm.news_tour", ("ziel", ziel), ("wer", Namen(t.Oben))), t.Ziel, leute, t.Wert, false, gross); }
         else if (neu.FirstOrDefault(x => x.Art == Chronikart.HoechsterPunkt) is not null) Melden(Newsart.Rekord, Ruhmtexte.Von("karriere_ruhm.news_hoechsterpunkt", ("ziel", ziel), ("hoehe", (int)t.Hoechster), ("wer", Namen(leute))), t.Ziel, leute, Math.Max(t.Wert, (W.AngabeZu(t.Ziel)?.Szene ?? 0)), false);
         if (t.Drama && t.Tote.Count == 0) Melden(Newsart.Unglueck, Ruhmtexte.Von("karriere_ruhm.news_knapp", ("ziel", ziel), ("wer", Namen(leute))), t.Ziel, leute, leute.Max(AnsehenOderEhrung), true);
+        // Eine Rettung ist auch dann eine Meldung, wenn alle heil davonkamen (P194)
+        else if (t.Tote.Count == 0 && t.Gerettet.Count > 0) Melden(Newsart.Unglueck, Ruhmtexte.Von("karriere_ruhm.news_rettung", ("ziel", ziel), ("wer", Namen(t.Gerettet))), t.Ziel, t.Gerettet.Concat(t.Retter).ToArray(), t.Gerettet.Concat(t.Retter).Max(AnsehenOderEhrung), true);
         foreach (var s in neu.Where(x => x.Art == Chronikart.Sammelziel)) ListeInDieNews(s);
     }
     /// <summary>Alle hielten ihn für tot, und er kam zurück (P191). Erst steht sein Nachruf in der Zeitung, einen Monat später die Berichtigung.</summary>
@@ -70,7 +72,7 @@ public sealed partial class Ruhmthema
         Melden(Newsart.Berichtigung, Ruhmtexte.Von("karriere_ruhm.news_berichtigung", ("wer", NameVon(wer)), ("ziel", Bergname(ziel))), ziel, new[] { wer }, Math.Max(AnsehenOderEhrung(wer), _huerdePerson[0]), true, spaeter: 1);
     }
     private void ListeInDieNews(Chronikeintrag s) => Melden(Newsart.Rekord, Ruhmtexte.Von("karriere_ruhm.news_liste_" + s.Route, ("wer", Namen(s.Wer))), "", s.Wer.ToArray(), _name.Finde(s.Wer[0])?.Taten.FirstOrDefault(t => _id[t.Was] == "liste|" + s.Route)?.Wert ?? 0, false);
-    private static int Rangfolge(Chronikart a) => a switch { Chronikart.Erstbesteigung => 0, Chronikart.ErsteOhneFlasche => 1, Chronikart.ErsterAllein => 2, Chronikart.ErsteFrau => 3, Chronikart.ErsteImWinter => 4, Chronikart.Direttissima => 5, Chronikart.Ueberschreitung => 6, Chronikart.NeueRoute => 7, Chronikart.ErsterAlpinstil => 8, Chronikart.ErsterAusDemLand => 9, Chronikart.ErsteFrei => 10, _ => 11 };
+    private static int Rangfolge(Chronikart a) => a switch { Chronikart.Erstbesteigung => 0, Chronikart.ErsteOhneFlasche => 1, Chronikart.ErsterAllein => 2, Chronikart.ErsteFrau => 3, Chronikart.ErsteImWinter => 4, Chronikart.Direttissima => 5, Chronikart.Ueberschreitung => 6, Chronikart.NeueRoute => 7, Chronikart.ErsterAlpinstil => 8, Chronikart.ErsterAusDemLand => 9, Chronikart.ErsteFrei => 10, Chronikart.Juengster or Chronikart.Aeltester => 12, _ => 11 };
 
     // ---- Die Seite eines Monats --------------------------------------------------------------------------------------------------------------------------
 

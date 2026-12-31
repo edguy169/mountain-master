@@ -27,6 +27,8 @@ internal sealed class Fernausgang
     /// <summary>Was die Rettung gekostet hat und für wen sie kam (P151).</summary>
     public List<(int Kosten, int[] Fuer)> Rettung { get; } = new();
     public JsonObject? Haken, Seile; public JsonArray? Lager;
+    /// <summary>Wie geklettert wurde, nichts ohne Gipfel, und was zwischen ihnen geschah (Anfragen 57 und 67).</summary>
+    public Tourstil? Stil; public List<Notfall.Berganlass> Anlaesse { get; } = new();
 
     private static JsonArray Z(IEnumerable<int> x) => Bergzustand.Zahlen(x);
     private static int[] Z(JsonNode? a) => a!.AsArray().Select(x => x!.GetValue<int>()).ToArray();
@@ -35,12 +37,15 @@ internal sealed class Fernausgang
         var o = new JsonObject { ["ende"] = Ende.DayNumber, ["werte"] = new JsonArray(Gipfeltag?.DayNumber ?? 0, Flaschen ? 1 : 0, Versuche, Geschafft ? 1 : 0, Hochtraegertote), ["zeit"] = new JsonArray(Stunden, Hoechster), ["oben"] = Z(Oben), ["durch"] = Z(Durch) };
         if (Ereignisse.Count > 0) o["was"] = new JsonArray(Ereignisse.Select(e => (JsonNode?)Z(new[] { e.Tag.DayNumber, e.Wer, (int)e.Art, e.Zahl, e.Tage })).ToArray()); if (SahAlles.Length > 0) o["sah"] = Z(SahAlles); if (Rettung.Count > 0) o["rettung"] = new JsonArray(Rettung.Select(x => (JsonNode?)new JsonArray(x.Kosten, Z(x.Fuer))).ToArray());
         if (Gelernt.Count > 0) o["gelernt"] = new JsonArray(Gelernt.Select(g => (JsonNode?)new JsonArray(g.Wer, new JsonArray(g.Was.Select(l => (JsonNode?)new JsonArray((int)l.Faehigkeit, l.Punkte, l.Schwere, l.Hoechstens)).ToArray()))).ToArray());
-        if (Folgen.Count > 0) o["folgen"] = new JsonArray(Folgen.Select(f => (JsonNode?)new JsonArray(f.Wer, f.Zu, f.Vertrauen, f.Sympathie)).ToArray()); if (Haken is not null) o["haken"] = Haken.DeepClone(); if (Seile is not null) o["seile"] = Seile.DeepClone(); if (Lager is not null) o["lager"] = Lager.DeepClone(); return o;
+        if (Folgen.Count > 0) o["folgen"] = new JsonArray(Folgen.Select(f => (JsonNode?)new JsonArray(f.Wer, f.Zu, f.Vertrauen, f.Sympathie)).ToArray()); if (Haken is not null) o["haken"] = Haken.DeepClone(); if (Seile is not null) o["seile"] = Seile.DeepClone(); if (Lager is not null) o["lager"] = Lager.DeepClone(); if (Stil is { } st) o["stil"] = new JsonArray(st.Frei ? 1 : 0, st.OhneSeil ? 1 : 0, st.Bohrhaken, st.Verbindung, st.AndereSeite ? 1 : 0, st.Gerade ? 1 : 0, new JsonArray(st.Weitere.Select(s => (JsonNode?)s).ToArray()));
+        if (Anlaesse.Count > 0) o["anlaesse"] = Z(Anlaesse.SelectMany(x => new[] { x.Wem, x.Von, (int)x.Art })); return o;
     }
     public static Fernausgang Laden(JsonObject o)
     {
         var w = Z(o["werte"]); var a = new Fernausgang { Ende = DateOnly.FromDayNumber(o["ende"]!.GetValue<int>()), Gipfeltag = w[0] == 0 ? null : DateOnly.FromDayNumber(w[0]), Flaschen = w[1] != 0, Versuche = w[2], Geschafft = w[3] != 0, Hochtraegertote = w[4], Stunden = o["zeit"]![0]!.GetValue<double>(), Hoechster = o["zeit"]![1]!.GetValue<double>(), Oben = Z(o["oben"]), Durch = Z(o["durch"]), Haken = o["haken"]?.DeepClone().AsObject(), Seile = o["seile"]?.DeepClone().AsObject(), Lager = o["lager"]?.DeepClone().AsArray() };
         foreach (var e in o["was"]?.AsArray() ?? new JsonArray()) { var z = Z(e); a.Ereignisse.Add(new(DateOnly.FromDayNumber(z[0]), z[1], (Fernart)z[2], z[3], z[4])); } if (o["sah"] is { } s) a.SahAlles = Z(s); foreach (var x in o["rettung"]?.AsArray() ?? new JsonArray()) a.Rettung.Add((x![0]!.GetValue<int>(), Z(x[1])));
+        if (o["stil"] is JsonArray st) a.Stil = new Tourstil(st[0]!.GetValue<int>() == 1, st[1]!.GetValue<int>() == 1, st[2]!.GetValue<double>(), st[6]!.AsArray().Select(x => x!.GetValue<string>()).ToArray(), st[3]!.GetValue<int>(), st[4]!.GetValue<int>() == 1, st[5]!.GetValue<int>() == 1);
+        if (o["anlaesse"] is { } an) foreach (var x in Z(an).Chunk(3)) a.Anlaesse.Add(new(x[0], x[1], (Notfall.Berganlassart)x[2]));
         foreach (var g in o["gelernt"]?.AsArray() ?? new JsonArray()) a.Gelernt.Add((g![0]!.GetValue<int>(), g[1]!.AsArray().Select(l => new Lernstoff((Faehigkeit)l![0]!.GetValue<int>(), l[1]!.GetValue<double>(), l[2]!.GetValue<double>(), l[3]!.GetValue<int>())).ToArray()));
         foreach (var f in o["folgen"]?.AsArray() ?? new JsonArray()) a.Folgen.Add((f![0]!.GetValue<int>(), f[1]!.GetValue<int>(), f[2]!.GetValue<double>(), f[3]!.GetValue<double>())); return a;
     }
@@ -64,6 +69,8 @@ internal sealed class Fernfahrt
     public bool WarSchon(int wer, Leiden l) => Koerper.TryGetValue(wer, out var o) && o["leiden"] is JsonArray a && a.Any(x => x![0]!.GetValue<string>() == l.Art.ToString() && x[1]!.GetValue<int>() >= (int)l.Stufe);
     /// <summary>An diesem Morgen ist für sie Schluss, egal wie weit sie sind: entführt, überfallen oder heimgeschickt (FIX-9). null, wenn nichts dazwischenkommt.</summary>
     public DateOnly? Schluss { get; init; }
+    /// <summary>Wie sie klettern wollen (Anfrage 67).</summary>
+    public Kletterstil Stil { get; init; }
     /// <summary>So viele Ereignisse kennt die Welt schon.</summary>
     public int Bekannt;
     /// <summary>Der Spieler ist dort, das Team klettert gerade auf der Karte.</summary>

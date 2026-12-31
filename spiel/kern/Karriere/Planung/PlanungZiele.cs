@@ -10,10 +10,11 @@ public sealed partial class Planungsthema
 
     private void VerbindeZiele()
     {
+        Auf<FerneTourVorbei>(m => _stil[m.Fahrt.Nr] = m.Stil); Auf<RekordGeschafft>(m => Bestzeit(m.Eintrag)); Auf<FahrtVorbei>(m => _stil.Remove(m.Fahrt.Nr));
         Auf<VomBergZurueck>(m => { foreach (int w in m.Fahrt.Leute) if (K.Bestand.Lebt(w)) WarAmBerg(w, m.Fahrt, m.Ergebnis); });
         Auf<RouteEroeffnet>(m => { _routen.Remove(m.Ziel); _bekannte.Remove(m.Ziel); VergissOrte(m.Ziel); if (_gemerkt.Remove(m.Route, out var l)) foreach (int w in l) if (_kopf.TryGetValue(w, out var k)) k.Merkliste.RemoveAll(x => x.Route == m.Route); });
         Auf<Gipfel>(m => { if (_alsErster.TryGetValue(m.Fahrt.Ziel, out var l)) foreach (int w in l.ToArray()) if (!m.Oben.Contains(w)) AndererWarSchneller(w, m.Fahrt.Ziel); });
-        Auf<BerufGewechselt>(m => Sonst(m.Wer, "beruf:" + m.Neu)); Auf<BuchErschienen>(m => Sonst(m.Wer, "buch")); Auf<MedienErschienen>(m => { if (m.Was == Medium.Buch && m.Mal >= 2) Sonst(m.Wer, "buch"); }); Auf<Umgezogen>(m => Sonst(m.Wer, "umzug")); Auf<Geehrt>(m => Sonst(m.Wer, "ehrung:" + m.Ehrung)); Auf<Genesen>(m => Sonst(m.Wer, "genesen"));
+        Auf<BerufGewechselt>(m => Sonst(m.Wer, "beruf:" + m.Neu)); Auf<BuchErschienen>(m => Sonst(m.Wer, "buch")); Auf<MedienErschienen>(m => { if (m.Was == Medium.Buch && m.Mal >= 2) Sonst(m.Wer, "buch"); }); Auf<Umgezogen>(m => Sonst(m.Wer, "umzug")); Auf<Geehrt>(m => Sonst(m.Wer, "ehrung:" + m.Ehrung)); Auf<Genesen>(m => Sonst(m.Wer, "genesen")); Auf<RettungAmBerg>(m => { foreach (int w in m.Retter) if (K.Bestand.Lebt(w)) Sonst(w, "rettung"); });
         // Was sich einmal im Jahr je Person ändert, kommt am eigenen Geburtstag (P343)
         Auf<Geburtstag>(m => { if (!K.Bestand.Lebt(m.Wer) || !_kopf.ContainsKey(m.Wer)) return; Sonst(m.Wer, "alter:" + m.Alter); Jahresblick(m.Wer); });
         Auf<KindGeboren>(m => FragtSich(m.Elternteil)); Auf<SchadenGeblieben>(m => FragtSich(m.Wer));
@@ -62,35 +63,43 @@ public sealed partial class Planungsthema
     private void WarAmBerg(int wer, Fahrt f, Bergergebnis e)
     {
         if (!_kopf.TryGetValue(wer, out var k)) return; var b = R.Berg(f.Ziel); bool oben = e.Oben.Contains(wer); string route = e.Route.Length > 0 ? e.Route : f.Route; var blick = Route(f.Ziel, route); var w = Wesen(wer); bool winter = Winter(b, e.Gipfeltag ?? K.Heute);
+        bool projekt = oben && !b.Abenteuer && (_fahrten.GetValueOrDefault(f.Nr)?.Art is Vorhabenart.Projekt or Vorhabenart.Traum && f.Leiter == wer || WieGross(k, b, blick, winter, f.Leute.Count == 1, null, Arten(wer, k)).Item2 >= Zielgroesse.Gross);
         Kennenlernen(k, Wer(wer), b, oben); if (oben)
         {
             k.Hoch = Math.Max(k.Hoch, (int)b.Hoehe); if (blick is not null) k.Stufe = Math.Max(k.Stufe, blick.Stufe + (winter ? 1 : 0)); if (winter) k.Kennt |= Erstmal.Winter; if (f.Leute.Count == 1) k.Kennt |= Erstmal.Allein; if (b.Hoehe >= 7500 && !e.Flaschen) k.Kennt |= Erstmal.OhneFlasche; if (blick is { Bigwall: true }) k.Kennt |= Erstmal.Bigwall;
         }
-        var t = new Tat(b, route, blick, oben, e.NeueRoute, f.Leute, f.Leiter == wer, winter, !e.Flaschen, e.Oben.Count, Tag(e.Gipfeltag ?? K.Heute), f.Nr);
+        var t = new Tat(b, route, blick, oben, e.NeueRoute, f.Leute, f.Leiter == wer, winter, !e.Flaschen, e.Oben.Count, Tag(e.Gipfeltag ?? K.Heute), f.Nr, e.Wertung?.Beste is { } w1 ? w1.Gipfel.All(g => g.Frei) : _stil.GetValueOrDefault(f.Nr)?.Frei, e.Wertung?.Beste is { } w2 ? w2.Rang == 6 : _stil.GetValueOrDefault(f.Nr) is { OhneSeil: true }); if (oben) _letzte[wer] = t; else _letzte.Remove(wer);
         if (k.Traum is { } traum) { if (Zaehlt(wer, R.Ziel(traum.Nr).Suche, traum, t) is { } was) Geschafft(wer, k, traum, was, t.Tag, true); else if (!oben && WillDorthin(traum, f, k)) Gescheitert(wer, k, traum, w); }
         foreach (var z in k.Kleine.ToArray()) if (Zaehlt(wer, R.Ziel(z.Nr).Suche, z, t) is { } was) Geschafft(wer, k, z, was, t.Tag, false);
-        if (!oben && !b.Abenteuer && blick is not null && (SelbstDran(wer) || PasstZuIhm(wer, k, b, blick) > 0)) Merkliste(wer, k, f.Ziel, route, true); if (oben) k.Merkliste.RemoveAll(m => m.Route == route && Streiche(_gemerkt, route, wer));
+        if (projekt) Sonst(wer, "projekt"); if (!oben && !b.Abenteuer && blick is not null && (SelbstDran(wer) || PasstZuIhm(wer, k, b, blick) > 0)) Merkliste(wer, k, f.Ziel, route, true); if (oben) k.Merkliste.RemoveAll(m => m.Route == route && Streiche(_gemerkt, route, wer));
     }
     private static bool Streiche(Dictionary<string, SortedSet<int>> l, string was, int wer) { if (l.TryGetValue(was, out var s) && s.Remove(wer) && s.Count == 0) l.Remove(was); return true; }
     private bool WillDorthin(Vorsatzstand t, Fahrt f, Denkstand k) => t.Berg == f.Ziel || k.Plaene.Any(p => p.Fahrt == f.Nr && p.Art == Vorhabenart.Traum) || _fahrten.TryGetValue(f.Nr, out var n) && n.Art == Vorhabenart.Traum && Kandidaten(R.Ziel(t.Nr)).Any(b => b.Id == f.Ziel);
 
-    private readonly record struct Tat(Bergblick Berg, string Route, Routenblick? Blick, bool Oben, bool Neu, IReadOnlyList<int> Leute, bool Leiter, bool Winter, bool OhneFlasche, int ObenZahl, int Tag, int Nr);
+    private readonly record struct Tat(Bergblick Berg, string Route, Routenblick? Blick, bool Oben, bool Neu, IReadOnlyList<int> Leute, bool Leiter, bool Winter, bool OhneFlasche, int ObenZahl, int Tag, int Nr, bool? Frei, bool OhneSeil, bool Schnellste = false);
+    /// <summary>Wie eine ferne Tour geklettert wurde, und die letzte Tour von jedem. Beides kommt im selben Schritt wie ihr Ende und wird deshalb nie gespeichert.</summary>
+    private readonly Dictionary<int, Tourstil?> _stil = new(); private readonly Dictionary<int, Tat> _letzte = new();
+    /// <summary>Eine neue Bestzeit steht erst in der Chronik, wenn die Tour gewertet ist (Anfrage 67).</summary>
+    private void Bestzeit(Chronikeintrag e)
+    {
+        if (e.Art != Chronikart.Schnellste) return; foreach (int wer in e.Wer) { if (!_letzte.TryGetValue(wer, out var t) || t.Berg.Id != e.Ziel || !_kopf.TryGetValue(wer, out var k)) continue; t = t with { Schnellste = true }; bool Tempo(Vorsatzstand v) => (R.Ziel(v.Nr).Suche.Wie & Zielart.Tempo) != 0; if (k.Traum is { } z && Tempo(z) && Zaehlt(wer, R.Ziel(z.Nr).Suche, z, t) is { } was) Geschafft(wer, k, z, was, t.Tag, true); foreach (var v in k.Kleine.Where(Tempo).ToArray()) if (Zaehlt(wer, R.Ziel(v.Nr).Suche, v, t) is { } auch) Geschafft(wer, k, v, auch, t.Tag, false); }
+    }
 
     /// <summary>
     /// Bringt ihn diese Tour dem Ziel näher? Gibt, was er damit abhaken kann.
-    /// ANNAHME: Ferne Touren wissen nicht, ob jemand frei, ohne Seil oder auf Zeit geklettert ist. Frei zählt es, wenn er mindestens einen Punkt besser ist als die schwerste Stelle, ohne Seil allein mit zwei Punkten, und als schnellste Zeit mit drei.
+    /// Wie geklettert wurde, sagt die Tour. ANNAHME: Eine ferne Expedition weiß nicht, ob es frei war, dort zählt es, wenn er mindestens einen Punkt besser ist als die schwerste Stelle.
     /// </summary>
     private string? Zaehlt(int wer, Zielsuche s, Vorsatzstand v, Tat t)
     {
         if (!s.AmBerg || !(t.Oben || s.Dabei || (s.Wie & Zielart.Leiter) != 0 && t.Leiter && t.ObenZahl > 0) || v.Berg.Length > 0 && v.Berg != t.Berg.Id || !PasstBerg(wer, s, t.Berg)) return null; var w = s.Wie; var b = t.Blick; double luft = b is null ? 0 : Luft(wer, b.Route);
         if (v.EigeneArt == 1 && !t.Neu || v.EigeneArt == 2 && !t.Winter) return null; bool Ist(Zielart a) => (w & a) != 0;
         if (Ist(Zielart.Neu) && !t.Neu || Ist(Zielart.Erste) && v.EigeneArt == 0 && !IstErste(t.Berg.Id, wer) || Ist(Zielart.Winter | Zielart.ErsteImWinter) && !t.Winter || Ist(Zielart.Allein) && t.Leute.Count > 1 || Ist(Zielart.AlleinOderWinter) && !t.Winter && t.Leute.Count > 1 || Ist(Zielart.OhneFlasche) && !t.OhneFlasche || Ist(Zielart.Klein) && t.Leute.Count > 4) return null;
-        if (Ist(Zielart.Frei) && luft < 1 || Ist(Zielart.OhneSeil) && (luft < 2 || t.Leute.Count > 1) || Ist(Zielart.Tempo) && luft < 3 || Ist(Zielart.Leiter) && !t.Leiter || Ist(Zielart.AlleOben) && t.ObenZahl < t.Leute.Count || Ist(Zielart.Heil) && t.Leute.Any(l => !K.Bestand.Lebt(l))) return null;
+        if (Ist(Zielart.Frei) && !(t.Frei ?? luft >= 1) || Ist(Zielart.OhneSeil) && !t.OhneSeil || Ist(Zielart.Tempo) && !t.Schnellste || Ist(Zielart.Leiter) && !t.Leiter || Ist(Zielart.AlleOben) && t.ObenZahl < t.Leute.Count || Ist(Zielart.Heil) && t.Leute.Any(l => !K.Bestand.Lebt(l))) return null;
         if (Ist(Zielart.MitFreund) && !t.Leute.Any(l => l != wer && K.Bestand.Lebt(l) && K.Beziehungen.Sympathie(wer, l) >= R.EngeFreunde) || Ist(Zielart.MitGrossem) && !t.Leute.Any(l => l != wer && K.Bestand.Lebt(l) && K.Ruhm.Ansehen(l) >= 3000) || Ist(Zielart.MitFrau) && !t.Leute.Any(l => l != wer && Wer(l).Frau) || Ist(Zielart.Frauenteam) && t.Leute.Any(l => !Wer(l).Frau)) return null;
         if (Ist(Zielart.MitKind) && !t.Leute.Any(l => l != wer && K.Leute.Eltern(l).Contains(wer)) || Ist(Zielart.MitPartner) && !t.Leute.Any(l => l != wer && K.Leute.PartnerAmAnfang(wer) == l) || Ist(Zielart.AnderesLand) && t.Leute.All(l => Wer(l).Land == Wer(wer).Land)) return null;
         if (Ist(Zielart.ErsteFrau) && (!Wer(wer).Frau || K.Ruhm.ChronikAm(t.Berg.Id).Any(e => e.Art == Chronikart.ErsteFrau && !e.Wer.Contains(wer))) || Ist(Zielart.ErsterAusDemLand) && K.Ruhm.ChronikAm(t.Berg.Id).Any(e => e.Wer.Any(l => l != wer && K.Bestand.Finde(l) is { } m && m.Kletterer.Land == Wer(wer).Land) && e.Tag < Datum(t.Tag))) return null;
         if (b is null ? s.StufeAb > 0 || s.FelsAb > 0 || s.HmAb > 0 || s.Wand.Length > 0 : b.Stufe < s.StufeAb || b.Stufe > s.StufeBis || b.Route.Fels < s.FelsAb || b.Route.Hoehenmeter < s.HmAb || s.Wand.Length > 0 && !s.Wand.Any(x => t.Route.Contains(x, StringComparison.Ordinal)) || s.AndererWeg && b.Leichtester || s.Bekannt && t.Neu) return null;
-        if (s.Besonders == "schwerer" && b is not null && b.Stufe < (_kopf[wer].Stufe)) return null; if (s.Besonders is "gescheitert" or "weggeschnappt" or "zurueck" && !_kopf[wer].Merkliste.Any(m => m.Ziel == t.Berg.Id && m.Gescheitert > 0)) return null;
+        if (s.Nur == "rivale" && !(v.Route.Length > 0 ? v.Route == t.Route : Gescheiterte(wer).Any(g => g.Route == t.Route))) return null; if (s.Besonders == "schwerer" && b is not null && b.Stufe < (_kopf[wer].Stufe)) return null; if (s.Besonders is "gescheitert" or "weggeschnappt" or "zurueck" && !_kopf[wer].Merkliste.Any(m => m.Ziel == t.Berg.Id && m.Gescheitert > 0)) return null;
         return s.Zaehlt switch { "touren" => "f" + t.Nr, "routen" => t.Route, "kontinente" => t.Berg.Kontinent, "jahre" => "j" + Datum(t.Tag).Year, "monate" => "m" + Datum(t.Tag).ToString("yyyyMM", System.Globalization.CultureInfo.InvariantCulture), "laender" => t.Leute.Select(l => Wer(l).Land).FirstOrDefault(l => l != Wer(wer).Land && !v.Geschafft.Any(g => g.Was == l)) ?? "", _ => t.Neu && Ist(Zielart.Neu) ? t.Route : t.Berg.Id };
     }
     private bool IstErste(string ziel, int wer) => K.Ruhm.ChronikAm(ziel).FirstOrDefault(e => e.Art == Chronikart.Erstbesteigung) is { } e ? e.Wer.Contains(wer) : !K.Ruhm.SchonGeschafft(ziel);
@@ -115,7 +124,8 @@ public sealed partial class Planungsthema
         {
             string s = R.Ziel(v.Nr).Suche.Sonst; bool da = s switch
             {
-                "ansehen:elternteil" => (K.Leute.Elternteil(wer) is > 0 and var e ? e : K.Beziehungen.Mentor(wer) ?? 0) is > 0 and var x && K.Bestand.Lebt(x) && K.Ruhm.Lebenswerk(wer) > K.Ruhm.Lebenswerk(x), "ansehen:land" => K.Ruhm.Ansehen(wer) >= 1000 && Rang(wer, true), "ansehen:welt" => K.Ruhm.Ansehen(wer) >= 3000 && Rang(wer, false),
+                "ansehen:elternteil" => (K.Leute.Elternteil(wer) is > 0 and var e ? e : K.Beziehungen.Mentor(wer) ?? 0) is > 0 and var x && K.Bestand.Lebt(x) && K.Ruhm.Lebenswerk(wer) > K.Ruhm.Lebenswerk(x), "ansehen:rivale" => Rivalen(wer).ToArray() is { Length: > 0 } gegner && gegner.All(r => K.Ruhm.Ansehen(wer) > K.Ruhm.Ansehen(r)), "ansehen:schueler" => K.Beziehungen.Schuetzlinge(wer).Any(s => K.Ruhm.Ansehen(s) >= 1000),
+                "ansehen:land" => K.Ruhm.Ansehen(wer) >= 1000 && Rang(wer, true), "ansehen:welt" => K.Ruhm.Ansehen(wer) >= 3000 && Rang(wer, false),
                 _ => s.StartsWith("ruhm:", StringComparison.Ordinal) && K.Ruhm.Ruhm(wer) >= double.Parse(s[5..], System.Globalization.CultureInfo.InvariantCulture) || s.StartsWith("beruf:PROFESSIONAL_CLIMBER", StringComparison.Ordinal) && K.Geld.Beruf(wer) == "PROFESSIONAL_CLIMBER",
             };
             if (!da) { if (s.StartsWith("beruf:PROF", StringComparison.Ordinal)) v.Geschafft.Clear(); continue; } if (s.StartsWith("beruf:PROF", StringComparison.Ordinal)) v.Zahl = 3; Geschafft(wer, k, v, "j" + K.Heute.Year, HeuteNr, v == k.Traum);
@@ -164,7 +174,10 @@ public sealed partial class Planungsthema
         if (z.Unmoeglich && !(s.Acht || s.Berge.Length > 0 ? Moeglich(wer, z) : R.Hat(w, "visionär"))) return false; if (!Nur(wer, s)) return false; if ((s.Wie & (Zielart.Winter | Zielart.ErsteImWinter)) != 0 && R.Hat(w, "nie winter") || (s.Wie & Zielart.Allein) != 0 && R.Hat(w, "nie allein") || (s.Wie & Zielart.OhneSeil) != 0 && R.Hat(w, "nie frei allein") || (z.ErsteMale & Erstmal.Bigwall) != 0 && R.Hat(w, "nie bigwall")) return false;
         if (s.Wie == Zielart.Egal && s.Berge.Length > 0 && s.Zahl == 1 && !s.Alle && s.Berge.All(k.Oben.Contains) && s.Wand.Length == 0) return false; return !s.AmBerg || Erreichbar(wer, z).Any();
     }
-    private bool Nur(int wer, Zielsuche s) => s.Nur switch { "" => true, "frau" => Wer(wer).Frau, "elternteil" => K.Leute.Elternteil(wer) > 0 || K.Beziehungen.Mentor(wer) is not null, "partner" => K.Beziehungen.HatPartner(wer), "kind" => K.Beziehungen.Kinder(wer) > 0, "toter" => K.Leute.Trauer(wer) > 0, "halbrente" => K.Ruhm.Stand(wer) == Karrierestand.Halbrente, "schueler" => false, "rivale" => false, _ => false };
+    private bool Nur(int wer, Zielsuche s) => s.Nur switch { "" => true, "frau" => Wer(wer).Frau, "elternteil" => K.Leute.Elternteil(wer) > 0 || K.Beziehungen.Mentor(wer) is not null, "partner" => K.Beziehungen.HatPartner(wer), "kind" => K.Beziehungen.Kinder(wer) > 0, "toter" => K.Leute.Trauer(wer) > 0, "halbrente" => K.Ruhm.Stand(wer) == Karrierestand.Halbrente, "schueler" => K.Beziehungen.Schuetzlinge(wer).Count > 0, "rivale" => s.AmBerg ? Gescheiterte(wer).Any() : Rivalen(wer).Any(r => K.Ruhm.Ansehen(r) > K.Ruhm.Ansehen(wer)), _ => false };
+    private IEnumerable<int> Rivalen(int wer) => K.Beziehungen.Rivalen(wer).Where(K.Bestand.Lebt);
+    /// <summary>Die Routen, an denen seine Rivalen gescheitert sind.</summary>
+    private IEnumerable<(string Ziel, string Route)> Gescheiterte(int wer) => Rivalen(wer).Where(_kopf.ContainsKey).SelectMany(r => _kopf[r].Merkliste).Where(m => m.Gescheitert > 0 && m.Route.Length > 0).Select(m => (m.Ziel, m.Route));
 
     /// <summary>Die Berge zu diesem Ziel, auf die er darf und die noch frei sind, wenn er der Erste sein will.</summary>
     private IEnumerable<Bergblick> Erreichbar(int wer, Zielangabe z, DateOnly? tag = null)
@@ -182,14 +195,14 @@ public sealed partial class Planungsthema
     private int SchritteZu(int wer, Denkstand k, Vorsatzstand v) => SchritteZu(wer, k, R.Ziel(v.Nr));
 
     /// <summary>Die fünf passendsten mit ihren Schritten. Findet sich nichts, das drei Schritte weg ist, die größten seiner großen Projekte.</summary>
-    private List<(Zielangabe Ziel, double Gewicht, int Schritte)> Traeume(int wer, Denkstand k, UInt128 w, int ausser = 0, int groesserAls = -1)
+    private List<(Zielangabe Ziel, double Gewicht, int Schritte)> Traeume(int wer, Denkstand k, UInt128 w, int ausser = 0, int groesserAls = -1, bool alle = false)
     {
         var l = new List<(Zielangabe Ziel, double Gewicht, int Schritte)>(); var klein = new List<(Zielangabe Ziel, double Gewicht, int Schritte)>();
         foreach (var z in R.Ziele)
         {
             if (z.Nr == ausser || z.Traum == 0 || (z.Mag & w) == 0) continue; int n = SchritteZu(wer, k, z); if (n <= groesserAls || n == 0) continue; double g = R.Gewicht(z, w); if (Fremd(wer, z, w)) g *= R.FremdeGegend; bool traum = R.AlsTraum(n, w); if (!traum && n >= R.TraumVon || !TraeumtDavon(wer, z, w, k)) continue; (traum ? l : klein).Add((z, g, n));
         }
-        if (l.Count == 0 && klein.Count > 0) { int max = klein.Max(x => x.Schritte); l = klein.Where(x => x.Schritte == max).ToList(); } return l.OrderByDescending(x => x.Gewicht).ThenBy(x => x.Ziel.Nr).Take(R.Beste).ToList();
+        if (l.Count == 0 && klein.Count > 0) { int max = klein.Max(x => x.Schritte); l = klein.Where(x => x.Schritte == max).ToList(); } return l.OrderByDescending(x => x.Gewicht).ThenBy(x => x.Ziel.Nr).Take(alle ? int.MaxValue : R.Beste).ToList();
     }
     /// <summary>Ein Ziel in einer fremden Gegend zählt halb, außer er mag sie.</summary>
     private bool Fremd(int wer, Zielangabe z, UInt128 w) => z.Gegend switch { "Himalaya" => !R.Hat(w, "mag himalaya") && Heimatkontinent(Wer(wer)) != "Asien", "Alpen" => !R.Hat(w, "mag alpen") && Heimatkontinent(Wer(wer)) != "Europa", "USA" => !R.Hat(w, "mag westküste der usa") && Heimatkontinent(Wer(wer)) != "Nordamerika", _ => false };
@@ -230,8 +243,14 @@ public sealed partial class Planungsthema
         var stand = K.Ruhm.Einstellung(wer); if (stand == Einstellung.Rente) return false; var alt = k.Traum?.Vorsatz;
         // In Halbrente nimmt er sich vor, was dann zu ihm passt (P290). Wer ruhiger geworden ist, sucht sich keinen neuen großen Traum mehr (P289)
         if (stand == Einstellung.Halbrente && K.Ruhm.ZielInHalbrente(wer, k.Halb) is { } nr && R.GibtZiel(nr)) { NimmTraum(wer, k, Fasse(wer, k, R.Ziel(nr), FesterBerg(wer, R.Ziel(nr), Wuerfel.Random()))); k.Aufgegeben = false; Melde(new TraumGeaendert(wer, alt, k.Traum!.Vorsatz)); return true; } if (stand == Einstellung.Ruhiger) { k.Aufgegeben = true; return false; }
-        var l = Traeume(wer, k, Wesen(wer), ausser == 0 ? k.Zuletzt : ausser); if (l.Count == 0) { k.Aufgegeben = true; return false; } double wurf = Wuerfel.Random() * l.Sum(x => x.Gewicht); var wahl = l[^1]; foreach (var x in l) if ((wurf -= x.Gewicht) < 0) { wahl = x; break; }
-        NimmTraum(wer, k, Fasse(wer, k, wahl.Ziel, FesterBerg(wer, wahl.Ziel, Wuerfel.Random()))); k.Aufgegeben = false; if (K.Heute != Karriereangaben.Beginn) Melde(new TraumGeaendert(wer, alt, k.Traum!.Vorsatz)); return true;
+        var w = Wesen(wer); bool eltern = K.Beziehungen.Kinder(wer) > 0; var passend = Traeume(wer, k, w, ausser == 0 ? k.Zuletzt : ausser, alle: eltern); if (passend.Count == 0) { k.Aufgegeben = true; return false; } Vorsatzstand? neu = null;
+        while (neu is null && passend.Count > 0)
+        {
+            var l = passend.Take(R.Beste).ToList(); double wurf = Wuerfel.Random() * l.Sum(x => x.Gewicht); var wahl = l[^1]; foreach (var x in l) if ((wurf -= x.Gewicht) < 0) { wahl = x; break; }
+            // Mit Kindern kommt nur infrage, was ihm die Gefahr noch wert ist (P269)
+            neu = Fasse(wer, k, wahl.Ziel, FesterBerg(wer, wahl.Ziel, Wuerfel.Random())); if (eltern && TraumGefahr(wer, k, neu) > Grenze(wer, w, Zielgewicht.Traum)) { neu = null; passend.Remove(wahl); }
+        }
+        if (neu is null) { k.Aufgegeben = true; K.Ruhm.FindetKeinenTraum(wer); return false; } NimmTraum(wer, k, neu); k.Aufgegeben = false; if (K.Heute != Karriereangaben.Beginn) Melde(new TraumGeaendert(wer, alt, k.Traum!.Vorsatz)); return true;
     }
 
     /// <summary>Kleinere Ziele neben dem Traum (P216). ANNAHME: zwei auf einmal, ausgesucht wie der Traum.</summary>
@@ -241,8 +260,14 @@ public sealed partial class Planungsthema
         while (k.Kleine.Count < 2)
         {
             var l = R.Ziele.Where(z => z.Traum == 0 && (z.Mag & w) != 0 && k.Kleine.All(x => x.Nr != z.Nr) && Nur(wer, z.Suche)).Select(z => (Ziel: z, Gewicht: R.Gewicht(z, w))).OrderByDescending(x => x.Gewicht).ThenBy(x => x.Ziel.Nr).Where(x => !x.Ziel.Suche.AmBerg || Fuer(x.Ziel).Any()).Take(R.Beste + 3).ToList(); if (l.Count == 0) return;
-            double wurf = Wuerfel.Random() * l.Sum(x => x.Gewicht); var wahl = l[^1].Ziel; foreach (var x in l) if ((wurf -= x.Gewicht) < 0) { wahl = x.Ziel; break; } var v = Fasse(wer, k, wahl, wahl.Suche.Hoechster ? FesterBerg(wer, wahl, 0, Fuer(wahl)) : ""); k.Kleine.Add(v); if (K.Heute != Karriereangaben.Beginn) Melde(new ZielGesetzt(wer, v.Vorsatz));
+            double wurf = Wuerfel.Random() * l.Sum(x => x.Gewicht); var wahl = l[^1].Ziel; foreach (var x in l) if ((wurf -= x.Gewicht) < 0) { wahl = x.Ziel; break; } var v = Fasse(wer, k, wahl, wahl.Suche.Hoechster ? FesterBerg(wer, wahl, 0, Fuer(wahl)) : ""); if (wahl.Suche is { Nur: "rivale", AmBerg: true }) (v.Berg, v.Route) = Gescheiterte(wer).First(); k.Kleine.Add(v); if (K.Heute != Karriereangaben.Beginn) Melde(new ZielGesetzt(wer, v.Vorsatz));
         }
+    }
+
+    /// <summary>Was er drei Jahre lang nicht angegangen ist, hat er nicht mehr vor, so weit plant er (P217). Dann ist Platz für ein anderes kleines Ziel.</summary>
+    private void ErneuereKleine(int wer, Denkstand k, UInt128 w)
+    {
+        if (K.Ruhm.Stand(wer) != Karrierestand.Aktiv) return; int alt = HeuteNr - R.VorausJahre * 365; if (k.Kleine.RemoveAll(v => Math.Max(v.Seit, v.Geschafft.Select(g => g.Tag).DefaultIfEmpty(0).Max()) < alt && !k.Plaene.Any(p => v.Berg.Length > 0 && p.Ziel == v.Berg)) > 0 || k.Kleine.Count < 2) KleineZiele(wer, k, w);
     }
 
     // ---- Scheitern, aufgeben, ein anderer war schneller (P216, P248, P280) ---------------------------------------------------------------------

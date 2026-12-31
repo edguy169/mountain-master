@@ -34,8 +34,8 @@ internal sealed class Name
     public SortedSet<int> Voll { get; } = new();
 
     // Karriereende und Ehrungen (P289 bis P292)
-    public Karrierestand Stand; public bool Ruhiger, GehtBald; public int ToteFreunde, Gescheitert, Traumberg, Ehrung, EhrungJahr, Stufe;
-    private int[] Karriere { get => new[] { (int)Stand, Ruhiger ? 1 : 0, GehtBald ? 1 : 0, ToteFreunde, Gescheitert, Traumberg, Ehrung, EhrungJahr, Stufe }; set => (Stand, Ruhiger, GehtBald, ToteFreunde, Gescheitert, Traumberg, Ehrung, EhrungJahr, Stufe) = ((Karrierestand)value[0], value[1] != 0, value[2] != 0, value[3], value[4], value[5], value[6], value[7], value[8]); }
+    public Karrierestand Stand; public bool Ruhiger, GehtBald, WillHalb; public int ToteFreunde, Gescheitert, Traumberg, Ehrung, EhrungJahr, Stufe;
+    private int[] Karriere { get => new[] { (int)Stand, Ruhiger ? 1 : 0, GehtBald ? 1 : 0, ToteFreunde, Gescheitert, Traumberg, Ehrung, EhrungJahr, Stufe, WillHalb ? 1 : 0 }; set => (WillHalb, Stand, Ruhiger, GehtBald, ToteFreunde, Gescheitert, Traumberg, Ehrung, EhrungJahr, Stufe) = (value.Length > 9 && value[9] != 0, (Karrierestand)value[0], value[1] != 0, value[2] != 0, value[3], value[4], value[5], value[6], value[7], value[8]); }
 
     public JsonNode Schreibe()
     {

@@ -68,6 +68,12 @@ public interface INotfallhelfer
 /// <summary>Ein Einsatz der Rettung. Bezahlt wird er hinterher, auch wenn er vergeblich war (P151).</summary>
 public sealed record Rettungseinsatz(DateOnly Tag, string Region, Rettungsstufe Stufe, int Fluege, double KostenM, IReadOnlyList<int> Fuer, bool Gerettet, int RetterVerletzt);
 
+/// <summary>Was zwischen zwei Leuten am Berg geschah und in der Welt mehr heißt als eine Zahl (Anfrage 57).</summary>
+public enum Berganlassart : byte { Gerettet, Zurueckgelassen, PlatzFair, PlatzUnfair, AbspracheGebrochen }
+/// <param name="Wem">Der Gerettete, der Zurückgelassene, wer keinen Platz bekam oder wem etwas versprochen war.</param>
+/// <param name="Von">Der Retter, wer ging, wer den Platz bekam oder sein Wort brach.</param>
+public readonly record struct Berganlass(int Wem, int Von, Berganlassart Art);
+
 /// <summary>
 /// Alles, was eine Tour für Notfälle braucht. Hängt sie an <see cref="Bergtour.Rettung"/>, endet keine Tour mehr damit, dass jemand Hilfe braucht.
 /// </summary>
@@ -82,6 +88,8 @@ public sealed class Notfalldienst
     public Action<ToterAmBerg>? Bleibt { get; init; }
     /// <summary>Was einer danach vom anderen hält: wer, von wem, Vertrauen, Sympathie (P130).</summary>
     public Action<int, int, double, double>? Denkt { get; init; }
+    /// <summary>Er hat den anderen gerettet oder zurückgelassen. Die Zahlen dazu sind da schon eingetragen.</summary>
+    public Action<Berganlass>? Merkt { get; init; }
     /// <summary>Wen eine Gruppe auf diesen Feldern findet.</summary>
     public Func<Berggruppe, IReadOnlyList<int>, IReadOnlyList<ToterAmBerg>>? Vorbei { get; init; }
     /// <summary>Weiß jemand, dass sie unterwegs sind, und ruft, wenn sie nicht zurückkommen? ANNAHME: Ja, überall wo es eine Rettung gibt.</summary>

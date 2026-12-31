@@ -25,7 +25,7 @@ public sealed partial class Ruhmthema
         V = Marktregeln.Von(K.Regeln, K.Kern.Anlage);
         Auf<VertragGeschlossen>(m => { if (m.FahrtNr > 0 && m.Geber is Geberart.Verlag or Geberart.Sender && K.Fahrten.Finde(m.FahrtNr) is not null) _vorab[m.FahrtNr] = m.Wer; });
         Auf<FahrtGeplatzt>(m => _vorab.Remove(m.Fahrt.Nr));
-        Auf<FahrtVorbei>(m => { SchriebUnterwegs(m.Fahrt); if (_stoff.ContainsKey(m.Fahrt.Nr)) foreach (int w in m.Fahrt.Leute) if (K.Bestand.Lebt(w)) Merke(K.Heute.AddDays(1), "ruhm/markt", w, m.Fahrt.Nr); if (_vorab.Remove(m.Fahrt.Nr, out int wer) && !K.Bestand.Lebt(wer) && _stoff.ContainsKey(m.Fahrt.Nr)) Vererbe(wer, m.Fahrt.Nr); });
+        Auf<ImBasislager>(SchriebImLager); Auf<FahrtVorbei>(m => { SchriebUnterwegs(m.Fahrt); if (_stoff.ContainsKey(m.Fahrt.Nr)) foreach (int w in m.Fahrt.Leute) if (K.Bestand.Lebt(w)) Merke(K.Heute.AddDays(1), "ruhm/markt", w, m.Fahrt.Nr); if (_vorab.Remove(m.Fahrt.Nr, out int wer) && !K.Bestand.Lebt(wer) && _stoff.ContainsKey(m.Fahrt.Nr)) Vererbe(wer, m.Fahrt.Nr); });
         Faellig("ruhm/markt", v => UeberlegtSich(v.Wer, (int)v.Zahl, v.Angabe.Length > 0));
         Faellig("ruhm/arbeit", v => { if (_arbeit.TryGetValue(v.Zahl, out var a)) Kommtdran(a); });
         Faellig("ruhm/lesungen", v => LesungenVorbei((int)v.Zahl, v.Angabe == "film"));
@@ -128,7 +128,7 @@ public sealed partial class Ruhmthema
 
     private void Fertig(Arbeit a)
     {
-        _arbeit.Remove(a.Nr); int wer = a.Wer; double wert = Erzaehlwert(wer, a.Fahrt);
+        _arbeit.Remove(a.Nr); if (a.Wer != K.Spieler) Melde(new VermarktungFertig(a.Wer, a.Was, Insgesamt(a))); int wer = a.Wer; double wert = Erzaehlwert(wer, a.Fahrt);
         switch (a.Was)
         {
             case Vermarktung.Interviews:
@@ -203,7 +203,8 @@ public sealed partial class Ruhmthema
         }
         return aus;
     }
-    public IReadOnlyList<Vermarktungsarbeit> Vermarktungsarbeiten(int wer) => _arbeit.Values.Where(a => a.Wer == wer).Select(a => new Vermarktungsarbeit(a.Nr, a.Fahrt, _touren[_stoff[a.Fahrt]].Ziel, a.Was, a.Seit, a.Bis == DateOnly.MaxValue ? null : a.Bis, Anteil(a), a.Vertrag, Resttage(a))).ToArray();
+    public IReadOnlyList<Vermarktungsarbeit> Vermarktungsarbeiten(int wer) => _arbeit.Values.Where(a => a.Wer == wer).Select(a => new Vermarktungsarbeit(a.Nr, a.Fahrt, _touren[_stoff[a.Fahrt]].Ziel, a.Was, a.Seit, a.Bis == DateOnly.MaxValue ? null : a.Bis, Anteil(a), a.Vertrag, Resttage(a)) { Tage = Insgesamt(a) }).ToArray();
+    private double Insgesamt(Arbeit a) => a.Was == Vermarktung.Film ? 0 : a.Was == Vermarktung.Vortraege && a.Bis != DateOnly.MaxValue ? a.Tage : Braucht(a);
     private double Braucht(Arbeit a) => a.Was switch { Vermarktung.Interviews => V.InterviewTage, Vermarktung.Vortraege => V.ReiseAb, _ => V.Schreibtage };
     private double Resttage(Arbeit a) => a.Bis == DateOnly.MaxValue ? Math.Max(0, Braucht(a) - a.Tage) : Math.Max(0, a.Bis.DayNumber - K.Heute.DayNumber);
     private double Anteil(Arbeit a) => Math.Clamp(a.Bis == DateOnly.MaxValue ? a.Tage / Braucht(a) : (K.Heute.DayNumber - a.Seit.DayNumber) / (double)Math.Max(1, a.Bis.DayNumber - a.Seit.DayNumber), 0, 1);
@@ -286,11 +287,13 @@ public sealed partial class Ruhmthema
         K.Geld.LesungenAusgelassen(l.Wer); if (l.Wer == K.Spieler) Schicke(Postart.Verlag, Postweg.Brief, 0, l.Wer, _touren[_stoff[fahrt]].Ziel, Ruhmtexte.Von("karriere_ruhm.post_lesungen", ("ziel", Bergname(_touren[_stoff[fahrt]].Ziel))), 3);
     }
 
-    /// <summary>Im Basislager und auf dem Schiff zählt ein freier Tag wie ein halber Schreibtag (P254). ANNAHME: Wie viele Tage frei waren, sagt die Tour noch nicht, deshalb ein fester Teil.</summary>
+    /// <summary>Im Basislager und auf dem Schiff zählt ein freier Tag wie ein halber Schreibtag (P254). Hat er die Expedition selbst gespielt, stehen seine Schreibtage genau fest (Anfrage 54). ANNAHME für alle anderen: ein fester Teil der Tage am Berg.</summary>
+    private readonly SortedSet<int> _imLager = new();
+    private void SchriebImLager(ImBasislager m) { _imLager.Add(m.Fahrt.Nr); if (m.Geschrieben > 0 && _arbeit.Values.FirstOrDefault(a => a.Wer == m.Wer && a.Was == Vermarktung.Buch) is { } a) Schreibt(a, m.Geschrieben); }
     private void SchriebUnterwegs(Fahrt f)
     {
-        if (!K.SpielerLebt || !f.Leute.Contains(K.Spieler) || f.Art != Fahrtart.Expedition || _arbeit.Values.FirstOrDefault(a => a.Wer == K.Spieler && a.Was == Vermarktung.Buch) is not { } a) return;
-        int hin = f.BergAb.DayNumber - f.Abreise.DayNumber, zurueck = f.Rueckkehr.DayNumber - f.BergBis.DayNumber - 1; double frei = (f.BergBis.DayNumber - f.BergAb.DayNumber + 1) * V.FreiAmBerg + (hin >= V.SchiffAb ? hin : 0) + (zurueck >= V.SchiffAb ? zurueck : 0); Schreibt(a, frei * V.Unterwegs);
+        bool selbst = _imLager.Remove(f.Nr); if (!K.SpielerLebt || !f.Leute.Contains(K.Spieler) || f.Art != Fahrtart.Expedition || _arbeit.Values.FirstOrDefault(a => a.Wer == K.Spieler && a.Was == Vermarktung.Buch) is not { } a) return;
+        int hin = f.BergAb.DayNumber - f.Abreise.DayNumber, zurueck = f.Rueckkehr.DayNumber - f.BergBis.DayNumber - 1; double frei = (selbst ? 0 : (f.BergBis.DayNumber - f.BergAb.DayNumber + 1) * V.FreiAmBerg) + (hin >= V.SchiffAb ? hin : 0) + (zurueck >= V.SchiffAb ? zurueck : 0); Schreibt(a, frei * V.Unterwegs);
     }
 
     /// <summary>Werbung mit seinem Gesicht, einmal im Jahr ab Ruhm 300 (P143).</summary>
@@ -304,7 +307,7 @@ public sealed partial class Ruhmthema
 
     private void SchreibeVermarktung(JsonObject teil)
     {
-        teil["arbeit"] = new JsonArray(_arbeit.Values.Select(a => (JsonNode?)new JsonArray(a.Nr, a.Wer, a.Fahrt, a.Vertrag, a.Trotzdem, (int)a.Was, a.Tage, a.Seit.DayNumber, a.Bis.DayNumber, a.Verdient)).ToArray()); teil["arbeitnr"] = _naechsteArbeit;
+        teil["arbeit"] = new JsonArray(_arbeit.Values.Select(a => (JsonNode?)new JsonArray(a.Nr, a.Wer, a.Fahrt, a.Vertrag, a.Trotzdem, (int)a.Was, a.Tage, a.Seit.DayNumber, a.Bis.DayNumber, a.Verdient)).ToArray()); teil["arbeitnr"] = _naechsteArbeit; if (_imLager.Count > 0) teil["imlager"] = Zahlen(_imLager);
         teil["buecher"] = new JsonArray(_buecher.Select(b => (JsonNode?)new JsonArray(b.Wer, b.FahrtNr, b.Tag.DayNumber, b.Film ? 1 : 0, b.Ankommen, b.Einnahmen)).ToArray()); teil["lesungen"] = new JsonArray(_lesungen.Select(l => (JsonNode?)new JsonArray(l.Wer, l.Fahrt, l.Soll, l.Gemacht, l.Bis.DayNumber, l.Film ? 1 : 0, l.Termin)).ToArray());
         teil["stoff"] = Zahlen(_stoff.SelectMany(s => new[] { s.Key, s.Value })); teil["vorab"] = Zahlen(_vorab.SelectMany(s => new[] { s.Key, s.Value })); teil["abende"] = Zahlen(_abende.Where(a => a.Value.Jahr == K.Heute.Year).SelectMany(a => new[] { a.Key, a.Value.Jahr, a.Value.Zahl, a.Value.Monat, a.Value.ImMonat }));
     }
@@ -312,7 +315,7 @@ public sealed partial class Ruhmthema
     {
         if (teil["arbeit"] is not JsonArray l) return; static int I(JsonNode? n) => n!.GetValue<int>(); static DateOnly T(JsonNode? n) => DateOnly.FromDayNumber(I(n));
         int[] s = Zahlen(teil["stoff"]), v = Zahlen(teil["vorab"]), e = Zahlen(teil["abende"]); for (int i = 0; i < s.Length; i += 2) _stoff[s[i]] = s[i + 1]; for (int i = 0; i < v.Length; i += 2) _vorab[v[i]] = v[i + 1]; for (int i = 0; i < e.Length; i += 5) _abende[e[i]] = (e[i + 1], e[i + 2], e[i + 3], e[i + 4]);
-        foreach (var a in l) { long nr = a![0]!.GetValue<long>(); _arbeit[nr] = new Arbeit { Nr = nr, Wer = I(a[1]), Fahrt = I(a[2]), Vertrag = I(a[3]), Trotzdem = I(a[4]), Was = (Vermarktung)I(a[5]), Tage = a[6]!.GetValue<double>(), Seit = T(a[7]), Bis = T(a[8]), Verdient = I(a[9]) }; } _naechsteArbeit = teil["arbeitnr"]!.GetValue<long>();
+        foreach (var a in l) { long nr = a![0]!.GetValue<long>(); _arbeit[nr] = new Arbeit { Nr = nr, Wer = I(a[1]), Fahrt = I(a[2]), Vertrag = I(a[3]), Trotzdem = I(a[4]), Was = (Vermarktung)I(a[5]), Tage = a[6]!.GetValue<double>(), Seit = T(a[7]), Bis = T(a[8]), Verdient = I(a[9]) }; } _naechsteArbeit = teil["arbeitnr"]!.GetValue<long>(); foreach (int f in Zahlen(teil["imlager"])) _imLager.Add(f);
         foreach (var b in teil["buecher"]!.AsArray()) { int wer = I(b![0]), fahrt = I(b[1]); bool film = I(b[3]) != 0; string ziel = _touren[_stoff[fahrt]].Ziel; _buecher.Add(new(wer, fahrt, ziel, T(b[2]), film, Titel(fahrt, wer, ziel, film), b[4]!.GetValue<double>(), I(b[5]))); }
         foreach (var x in teil["lesungen"]!.AsArray()) _lesungen.Add(new Lesereise { Wer = I(x![0]), Fahrt = I(x[1]), Soll = I(x[2]), Gemacht = x[3]!.GetValue<double>(), Bis = T(x[4]), Film = I(x[5]) != 0, Termin = x[6]!.GetValue<long>() });
     }

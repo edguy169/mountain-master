@@ -115,6 +115,7 @@ public sealed partial class Leuteregeln
     public double Daheim(Faehigkeit f, int monat) => f == Faehigkeit.Eis && Array.IndexOf(_eisMonate, monat) < 0 ? 0 : _daheim[(int)f];
     public double DaheimImWinter(Faehigkeit f) => _daheim[(int)f];
 
+    public double TrainingstageImJahr(Bedeutung b) => _trainingImJahr[(int)b];
     public double TrainingImJahr(Bedeutung b, Faehigkeit f) => _trainingImJahr[(int)b] * _teile[(int)f] * PunkteJeTrainingstag;
     public double BergtageImJahr(Bedeutung b) => _bergtageImJahr[(int)b];
     public double PunkteJeBergtag(Faehigkeit f) => _jeBergtag[(int)f];

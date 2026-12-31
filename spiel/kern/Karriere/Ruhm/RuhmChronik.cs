@@ -33,7 +33,7 @@ public sealed partial class Ruhmthema
         var b = AmBerg(t.Ziel); var an = t.Route.Length > 0 ? AufRoute(t.Ziel, t.Route) : null; var alle = t.Oben.Concat(t.Dabei).ToArray(); var ab = W.AngabeZu(t.Ziel); bool gipfel = t.Hoechster >= Math.Round(ab?.Hoehe ?? 0);
         if (t.Ausgang == Tourausgang.Oben)
         {
-            if (gipfel) b.Dazu(t.Frei, t.Winter, t.Flaschen, t.Art, 0, t.Oben.Count); an?.Dazu(t.Frei, t.Winter, t.Flaschen, t.Art, t.Stunden, t.Oben.Count);
+            if (gipfel) MerkeAlter(t); if (gipfel) b.Dazu(t.Frei, t.Winter, t.Flaschen, t.Art, 0, t.Oben.Count); an?.Dazu(t.Frei, t.Winter, t.Flaschen, t.Art, t.Stunden, t.Oben.Count);
             if (t.Oben.Any(w => K.Bestand[w].Kletterer.Frau)) { if (gipfel) _frauOben.Add(t.Ziel); _frauOben.Add(t.Ziel + "|" + t.Route); }
             return;
         }
@@ -44,7 +44,7 @@ public sealed partial class Ruhmthema
 
     /// <summary>Trägt die Tour und alles ein, was dabei zum ersten Mal war.</summary>
     private void TrageEin(Fahrt f, string route, DateOnly tag, int[] oben, int[] geheim, int[] tote, int rang, bool winter, bool flaschen, bool frei, bool drama, double hoechster, double stunden, Leistung? l, bool gipfel, RouteEroeffnet? eroeffnet,
-        IReadOnlyList<(int Wer, Leistung? Beste, double Ansehen, double Basis, bool Hoch, double Ohne)> wer)
+        IReadOnlyList<(int Wer, Leistung? Beste, double Ansehen, double Basis, bool Hoch, double Ohne)> wer, Tourstil? tourstil, RettungAmBerg? hilfe)
     {
         var neu = new List<Chronikeintrag>(); void Eintrag(Chronikart a, string ziel, string weg, IReadOnlyList<int> leute) { if (neu.All(x => x.Art != a || x.Ziel != ziel)) neu.Add(new Chronikeintrag(tag, a, ziel, weg, leute)); }
         if (eroeffnet is not null && oben.Length > 0) _routennamen[f.Ziel + "|" + route] = eroeffnet.Name;
@@ -77,13 +77,33 @@ public sealed partial class Ruhmthema
         if (oben.Length == 0 && wer.Any(x => x.Hoch && x.Ansehen > 0)) Eintrag(Chronikart.HoechsterPunkt, f.Ziel, route, f.Leute.Order().ToArray());
 
         var ausgang = oben.Length > 0 ? Tourausgang.Oben : geheim.Length > 0 || f.Leute.All(w => tote.Contains(w)) ? Tourausgang.Verschwunden : Tourausgang.Umgekehrt; double hoch = gipfel ? W.AngabeZu(f.Ziel)!.Hoehe : hoechster;
-        var tour = new Toureintrag(tag, f.Ziel, route, f.Leiter, oben, f.Leute.Where(w => !oben.Contains(w)).ToArray(), tote, ausgang, rang, f.Art == Fahrtart.Expedition, winter, flaschen, frei, drama, Math.Round(hoch), Rund(stunden), Rund(l?.Wert(W) ?? 0)); MerkeTour(tour);
+        var tour = new Toureintrag(tag, f.Ziel, route, f.Leiter, oben, f.Leute.Where(w => !oben.Contains(w)).ToArray(), tote, ausgang, rang, f.Art == Fahrtart.Expedition, winter, flaschen, frei, drama, Math.Round(hoch), Rund(stunden), Rund(l?.Wert(W) ?? 0))
+        {
+            Gipfelteam = oben.Concat(wer.Where(x => x.Hoch && geheim.Length == 0).Select(x => x.Wer)).Distinct().Order().ToArray(), Hochtraeger = f.Leute.Where(w => K.Bestand[w].Art == Personenart.Hochtraeger).ToArray(), Bohrhaken = tourstil?.Bohrhaken ?? VomSpieler(f),
+            Ueberschreitung = l?.UeberschreitungStufe is not null, Weitere = l?.UeberschreitungStufe is null ? Array.Empty<string>() : Kette(l).Where(z => z != f.Ziel).ToArray(), Gerettet = hilfe?.Gerettet ?? Array.Empty<int>(), Retter = hilfe?.Retter ?? Array.Empty<int>(),
+        };
+        if (gipfel) Altersrekorde(f.Ziel, route, tag, oben, Eintrag); if (l is not null) MerkeUeberschreitung(f.Ziel, route, l); MerkeTour(tour);
         // Bei einer Überschreitung zählt auch jeder weitere Gipfel
         if (l is { Gipfel.Count: > 1 }) foreach (var g in l.Gipfel.Where(g => g.Ort >= 0 && g.Berg.Id.Length > 0 && g.Berg.Id != f.Ziel)) MerkeNebenbei(g.Berg.Id, frei, winter, flaschen, rang, oben.Length);
         foreach (var x in neu) Rekord(x);
         MerkeStoff(f, _touren.Count - 1); neu.AddRange(_listenNeu); _listenNeu.Clear(); TourInDieNews(f, tour, neu, geheim); TourInDiePost(f, tour, neu); FuerEinenToten(tour); ZaehleRettungen(f); NachDerTour(f, oben, drama);
         if (geheim.Length > 0 || tote.Length > 0) Verschwinden(f, route, tag, geheim, tote);
     }
+
+    /// <summary>Bohrhaken auf der Tour, die der Spieler gerade gemacht hat.</summary>
+    private double VomSpieler(Fahrt f) => K.Spieler != 0 && f.Leute.Contains(K.Spieler) && K.Seiten.SpieltAmBerg && K.Kern.Bergtour?.Verlauf is { } v ? Math.Round(v.Stuecke.Sum(s => s.Bohrhaken + s.BohrhakenAmStand), 1) : 0;
+
+    /// <summary>Der Jüngste und der Älteste auf jedem berühmten Berg, in Tagen (P32). Folgt aus den Touren und steht deshalb nicht im Spielstand.</summary>
+    private readonly Dictionary<string, (int Jung, int Alt)> _alter = new(StringComparer.Ordinal);
+    private int AlterAm(int wer, DateOnly tag) => tag.DayNumber - K.Bestand[wer].Kletterer.Geburtstag.DayNumber;
+    /// <summary>Altersrekorde bringen keinen Zuschlag (P32). ANNAHME: Es gibt sie auf Bergen, auf denen auch die erste Frau zählt, und der Erste seit 1963 gibt das Alter vor, denn wie alt die Leute davor waren, weiß die Chronik nicht.</summary>
+    private void Altersrekorde(string ziel, string route, DateOnly tag, int[] oben, Action<Chronikart, string, string, IReadOnlyList<int>> eintrag)
+    {
+        if (!MitAlter(ziel) || oben.Length == 0 || !_alter.TryGetValue(ziel, out var bisher)) return; int jung = oben.Min(w => AlterAm(w, tag)), alt = oben.Max(w => AlterAm(w, tag));
+        if (jung < bisher.Jung) eintrag(Chronikart.Juengster, ziel, route, oben.Where(w => AlterAm(w, tag) == jung).ToArray()); if (alt > bisher.Alt) eintrag(Chronikart.Aeltester, ziel, route, oben.Where(w => AlterAm(w, tag) == alt).ToArray());
+    }
+    private bool MitAlter(string ziel) => W.AngabeZu(ziel) is { Ruhm: >= 100, Erschlossen: false };
+    private void MerkeAlter(Toureintrag t) { if (t.Oben.Count == 0 || !MitAlter(t.Ziel)) return; int jung = t.Oben.Min(w => AlterAm(w, t.Tag)), alt = t.Oben.Max(w => AlterAm(w, t.Tag)); _alter[t.Ziel] = _alter.TryGetValue(t.Ziel, out var x) ? (Math.Min(jung, x.Jung), Math.Max(alt, x.Alt)) : (jung, alt); }
 
     /// <summary>Weitere Gipfel einer Überschreitung. Sie stehen im Spielstand für sich, denn die Tour nennt nur ihr Ziel.</summary>
     private readonly List<(string Ziel, bool Frei, bool Winter, bool Flaschen, int Rang, int Leute)> _nebenbei = new();
@@ -125,6 +145,10 @@ public sealed partial class Ruhmthema
     {
         teil["touren"] = new JsonArray(_touren.Select(t => (JsonNode?)new JsonArray(new JsonNode?[] { t.Tag.DayNumber, _id.Finde(t.Ziel), _id.Finde(t.Route), t.Leiter, (int)t.Ausgang * 10 + t.Art, (t.Expedition ? 1 : 0) | (t.Winter ? 2 : 0) | (t.Flaschen ? 4 : 0) | (t.Frei ? 8 : 0) | (t.Drama ? 16 : 0), (int)t.Hoechster, t.Stunden, t.Wert }
             .Concat(new JsonNode?[] { t.Oben.Count, t.Dabei.Count }).Concat(t.Oben.Concat(t.Dabei).Concat(t.Tote).Select(w => (JsonNode?)w)).ToArray())).ToArray());
+        // Was nur bei wenigen dabeisteht, bekommt eine eigene Liste
+        teil["mehr"] = new JsonArray(_touren.Select((t, i) => (T: t, I: i)).Where(x => x.T.Gipfelteam.Count > 0 && !x.T.Gipfelteam.SequenceEqual(x.T.Oben) || x.T.Hochtraeger.Count + x.T.Gerettet.Count + x.T.Retter.Count > 0 || x.T.Bohrhaken > 0 || x.T.Ueberschreitung)
+            .Select(x => (JsonNode?)new JsonArray(x.I, Zahlen(x.T.Gipfelteam), Zahlen(x.T.Hochtraeger), x.T.Bohrhaken, x.T.Ueberschreitung ? 1 : 0, Zahlen(x.T.Weitere.Select(z => _id[z])), Zahlen(x.T.Gerettet), Zahlen(x.T.Retter))).ToArray());
+        var ueber = new JsonObject(); foreach (var (kv, n) in _verbindung) ueber[kv] = n; teil["ueber"] = ueber; teil["gerade"] = new JsonArray(_gerade.Select(g => (JsonNode?)g).ToArray());
         teil["chronik"] = new JsonArray(_chronik.Select(e => (JsonNode?)new JsonArray(e.Tag.DayNumber, (int)e.Art, _id[e.Ziel], _id[e.Route], Zahlen(e.Wer), e.Name)).ToArray());
         teil["neu"] = new JsonArray(_neu.Values.Select(m => (JsonNode?)new JsonArray(m.Ziel, m.Route, m.Name, Zahlen(m.Leute), m.Am.DayNumber, _neuAm[m.Route].DayNumber)).ToArray());
         teil["drama"] = Zahlen(_drama); teil["preise"] = new JsonArray(_preisWeg.Select(p => (JsonNode?)p).ToArray());
@@ -135,10 +159,13 @@ public sealed partial class Ruhmthema
 
     private void LiesChronik(JsonObject teil)
     {
+        foreach (var (k, v) in teil["ueber"]?.AsObject() ?? new JsonObject()) _verbindung[k] = v!.GetValue<int>(); foreach (var g in teil["gerade"]?.AsArray() ?? new JsonArray()) _gerade.Add(g!.GetValue<string>());
+        var mehr = (teil["mehr"]?.AsArray() ?? new JsonArray()).ToDictionary(m => m![0]!.GetValue<int>(), m => m!.AsArray());
         foreach (var n in teil["touren"]!.AsArray())
         {
             var a = n!.AsArray(); int I(int i) => a[i]!.GetValue<int>(); string S(int i) => _id[I(i)]; int art = I(4), was = I(5), oben = I(9), dabei = I(10); var wer = a.Skip(11).Select(x => x!.GetValue<int>()).ToArray();
             var t = new Toureintrag(DateOnly.FromDayNumber(I(0)), S(1), S(2), I(3), wer[..oben], wer[oben..(oben + dabei)], wer[(oben + dabei)..], (Tourausgang)(art / 10), art % 10, (was & 1) != 0, (was & 2) != 0, (was & 4) != 0, (was & 8) != 0, (was & 16) != 0, I(6), a[7]!.GetValue<double>(), a[8]!.GetValue<double>());
+            t = mehr.TryGetValue(_touren.Count, out var m) ? t with { Gipfelteam = Zahlen(m[1]), Hochtraeger = Zahlen(m[2]), Bohrhaken = m[3]!.GetValue<double>(), Ueberschreitung = m[4]!.GetValue<int>() == 1, Weitere = Zahlen(m[5]).Select(z => _id[z]).ToArray(), Gerettet = Zahlen(m[6]), Retter = Zahlen(m[7]) } : t with { Gipfelteam = t.Oben };
             // Dieselbe Reihenfolge wie im Spiel, danach steht an jedem Berg wieder dasselbe
             MerkeTour(t);
         }

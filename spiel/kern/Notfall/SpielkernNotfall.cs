@@ -19,6 +19,8 @@ public sealed partial class Spielkern
     public Verschollene Verschollene { get; private set; } = new();
     /// <summary>Einsätze der Rettung, die noch niemand bezahlt hat. Wer abrechnet, leert die Liste (P151).</summary>
     public List<Rettungseinsatz> Einsaetze { get; } = new();
+    /// <summary>Wer wen gerettet oder zurückgelassen hat. Wer es in die Welt einträgt, leert die Liste.</summary>
+    public List<Berganlass> Berganlaesse { get; } = new();
     /// <summary>Andere Teams am Berg, die helfen können. Füllt S4d, bis dahin leer.</summary>
     public List<INotfallhelfer> AndereTeams { get; } = new();
     /// <summary>Von welchem Land aus der Berg angegangen wird, wenn er auf einer Grenze steht, etwa China am Everest. Ohne Angabe gilt das erste der Karte.</summary>
@@ -29,7 +31,7 @@ public sealed partial class Spielkern
 
     private Notfalldienst Notdienst()
     {
-        var n = new Notfalldienst(Notfallregeln, Rettungsdienst) { Bezahlt = Einsaetze.Add, Bleibt = t => Verschollene.Dazu(t), Vorbei = KommtVorbei, GehtageBisTelefon = Expedition?.Gehtage ?? 0, Denkt = (wer, zu, vertrauen, sympathie) => Beziehungen.Aendere(wer, zu, vertrauen, sympathie) };
+        var n = new Notfalldienst(Notfallregeln, Rettungsdienst) { Bezahlt = Einsaetze.Add, Merkt = Berganlaesse.Add, Bleibt = t => Verschollene.Dazu(t), Vorbei = KommtVorbei, GehtageBisTelefon = Expedition?.Gehtage ?? 0, Denkt = (wer, zu, vertrauen, sympathie) => Beziehungen.Aendere(wer, zu, vertrauen, sympathie) };
         n.Andere.AddRange(AndereTeams); if (Expedition is not null) n.Andere.Add(new Lagerhelfer(() => Expedition, () => _expeditionskarte)); return n;
     }
 
@@ -65,15 +67,17 @@ public sealed partial class Spielkern
     private void SpeichereNotfall(JsonObject stand)
     {
         var o = new JsonObject { ["tote"] = Verschollene.Speichern(), ["einsaetze"] = new JsonArray(Einsaetze.Select(e => (JsonNode?)new JsonArray(e.Tag.DayNumber, e.Region, (int)e.Stufe, e.Fluege, e.KostenM, e.Gerettet, e.RetterVerletzt, new JsonArray(e.Fuer.Select(x => (JsonNode?)x).ToArray()))).ToArray()), ["lager"] = SpeichereLagernot() };
+        if (Berganlaesse.Count > 0) o["anlaesse"] = new JsonArray(Berganlaesse.SelectMany(a => new JsonNode?[] { a.Wem, a.Von, (int)a.Art }).ToArray());
         if (LandDerSeite is not null) o["seite"] = LandDerSeite; stand[NotfallImStand] = o;
     }
     /// <summary>Ältere Spielstände haben noch keinen Notfall.</summary>
     private void LadeNotfall(JsonObject stand)
     {
-        Verschollene = new(); Einsaetze.Clear(); LandDerSeite = null; _lagernot.Clear(); _getragen.Clear(); if (stand[NotfallImStand] is JsonObject o)
+        Verschollene = new(); Einsaetze.Clear(); Berganlaesse.Clear(); LandDerSeite = null; _lagernot.Clear(); _getragen.Clear(); if (stand[NotfallImStand] is JsonObject o)
             try
             {
                 Verschollene = Verschollene.Laden(o["tote"] as JsonArray); LandDerSeite = o["seite"]?.GetValue<string>(); LadeLagernot(o["lager"] as JsonArray);
+                foreach (var a in (o["anlaesse"]?.AsArray() ?? new JsonArray()).Chunk(3)) Berganlaesse.Add(new(a[0]!.GetValue<int>(), a[1]!.GetValue<int>(), (Berganlassart)a[2]!.GetValue<int>()));
                 foreach (var x in o["einsaetze"]!.AsArray()) Einsaetze.Add(new(DateOnly.FromDayNumber(x![0]!.GetValue<int>()), x[1]!.GetValue<string>(), (Rettungsstufe)x[2]!.GetValue<int>(), x[3]!.GetValue<int>(), x[4]!.GetValue<double>(), x[7]!.AsArray().Select(y => y!.GetValue<int>()).ToArray(), x[5]!.GetValue<bool>(), x[6]!.GetValue<int>()));
             }
             catch (Exception e) when (e is NullReferenceException or InvalidOperationException or FormatException or ArgumentException or IndexOutOfRangeException) { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }

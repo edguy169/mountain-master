@@ -21,11 +21,29 @@ public sealed partial class Beziehungsthema
     {
         Auf<AmBergGelernt>(m => { Frisch(); _gelernt[m.Wer] = m.Was; });
         Auf<VomBergZurueck>(m => { Frisch(); Zurueck(m.Fahrt, m.Ergebnis); });
-        Auf<FahrtVorbei>(m => _folgen.RemoveAll(x => x.Fahrt == m.Fahrt.Nr));       // was danach noch auf der Heimreise geschah
+        Auf<AnlaesseAmBerg>(m => VomBerg(m.Fahrt, m.Alle)); Auf<FahrtVorbei>(m => _folgen.RemoveAll(x => x.Fahrt == m.Fahrt.Nr));       // was danach noch auf der Heimreise geschah
         Auf<Geburtstag>(m => { if (!IstSpieler(m.Wer) && Lebt(m.Wer)) { ImKlettergarten(m.Wer, GartentageImJahr(m.Wer)); JahrPrivat(m.Wer); } });
         Faellig("beziehungen/tag", _ => { MerkeSpielertag(); TagDesSpielers(); });
         Auf<WeltSteht>(_ => { if (K.SpielerLebt) MerkeSpielertag(); foreach (var p in K.Bestand.Lebende) if (K.Geld.Haushalt(p.Nummer).Wohnung == Wohnung.Camping) _camper.Add(p.Nummer); });
         Auf<WohnungGewechselt>(m => { if (m.Neu == Wohnung.Camping) _camper.Add(m.Wer); else _camper.Remove(m.Wer); });
+    }
+
+    /// <summary>Wer heute vom Berg meldet, dass ihn jemand zurückgelassen hat. Kommt im selben Schritt wie die Heimkehr und wird deshalb nie gespeichert.</summary>
+    private readonly HashSet<(int Fahrt, int Von)> _liessZurueck = new();
+    /// <summary>Einzelne Anlässe, die mehr heißen als eine Zahl (Anfrage 57). Um den Platz im Gipfelteam gebracht zu werden ist eine unfaire Niederlage (P130), und ein gebrochenes Wort bleibt am Ruf hängen.</summary>
+    private void VomBerg(Fahrt f, IReadOnlyList<Notfall.Berganlass> alle)
+    {
+        foreach (var a in alle.Distinct())
+        {
+            if (a.Wem <= 0 || a.Von <= 0 || !Lebt(a.Wem) || !Lebt(a.Von)) continue;
+            switch (a.Art)
+            {
+                case Notfall.Berganlassart.PlatzUnfair: Verliert(a.Wem, a.Von, Verlorenart.Unfair, IstWichtig(a.Wem, f.Ziel), true); break;
+                case Notfall.Berganlassart.PlatzFair: Verliert(a.Wem, a.Von, Verlorenart.Fair, IstWichtig(a.Wem, f.Ziel), true); break;
+                case Notfall.Berganlassart.AbspracheGebrochen: RufVon(a.Von).Bruch = Tag; break;
+                case Notfall.Berganlassart.Zurueckgelassen: _liessZurueck.Add((f.Nr, a.Von)); break;
+            }
+        }
     }
 
     private void Zurueck(Fahrt f, Bergergebnis e)
@@ -76,10 +94,11 @@ public sealed partial class Beziehungsthema
             bool Sehen(Func<(int Fahrt, int Wer, int Zu, double V, double S), bool> so) => andere.Count(so) >= Math.Max(1, D.Ruf.Anteil * (da.Length - 1));
             var r = RufVon(w); bool schlecht = false;
             // ANNAHME: Der Berg meldet je Paar nur die Summe. Beim Leiter ist ein großer Verlust an Vertrauen schlechte Führung, bei allen anderen Eigennutz
-            if (Sehen(x => x.V <= D.Rufanlass.ZurueckV && x.S <= D.Rufanlass.ZurueckS && w != f.Leiter)) { r.Zurueckgelassen++; schlecht = true; }
+            if (_liessZurueck.Remove((f.Nr, w)) || Sehen(x => x.V <= D.Rufanlass.ZurueckV && x.S <= D.Rufanlass.ZurueckS && w != f.Leiter)) { r.Zurueckgelassen++; schlecht = true; }
             else if (w == f.Leiter && Sehen(x => x.V <= D.Rufanlass.Ruecksicht * D.Berg.DabeiMal)) { r.Ruecksichtslos.Add(Tag); schlecht = true; }
             else if (Sehen(x => x.V <= D.Rufanlass.Egoistisch * D.Berg.DabeiMal && x.S <= D.Rufanlass.Egoistisch * D.Berg.DabeiMal)) { r.Egoistisch.Add(Tag); schlecht = true; }
-            if (w == f.Leiter) r.Geleitet = schlecht ? 0 : r.Geleitet + 1;
+            // Zu zweit führt man niemanden. Für den Ruf zählt es erst ab zwei anderen (FIX-11), schlechte Führung aber immer
+            if (w == f.Leiter) r.Geleitet = schlecht ? 0 : r.Geleitet + (f.Leute.Count >= 3 ? 1 : 0);
             if (!schlecht) r.GuteTouren++;
             Vergesse(r);
         }
@@ -161,7 +180,7 @@ public sealed partial class Beziehungsthema
         var w = D.Passen(Zuege(a), Zuege(b), Wer(a).Schwerpunkt == Wer(b).Schwerpunkt);
         foreach (var (x, y) in new[] { (a, b), (b, a) })
         {
-            var k = Trage(x, y); double s = Heute(x, k), neu = Math.Round(D.NachAbenden(w, s, abende), 2);
+            var k = Trage(x, y); double s = Heute(x, k), neu = Math.Round(D.NachAbenden(w, s, abende), 2); if (neu > s && (Wesen(x) & Entscheiden.Wesen.Verschlossen) != 0) neu = Math.Round(D.NachAbenden(w, s, abende / D.VerschlossenMal), 2);
             if (neu != s) (k.Sympathie, k.Am, k.Vertrauen) = (neu, Tag, D.Berg.Gedeckelt(k.Vertrauen, neu));
         }
         Pruefe(a, b);

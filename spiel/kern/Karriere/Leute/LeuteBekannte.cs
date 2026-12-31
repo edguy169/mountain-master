@@ -3,6 +3,7 @@ namespace MountainMaster.Kern.Karriere.Leute;
 /// <summary>Wen jemand schon kennt, wenn er in die Welt kommt (P204): einen festen Partner, eine kleine Truppe und Bekannte. Vertrauen und Sympathie gehören Thema 3 und gehen über dessen Anschluss.</summary>
 public sealed partial class Leutethema
 {
+    public double Charakterpunkte(int a, int b) => R.Paarpunkte(Wer(a), Wer(b), 1, -2);
     /// <summary>Alle Themen sind so weit, jetzt darf man sie bitten.</summary>
     private void WeltFertig()
     {

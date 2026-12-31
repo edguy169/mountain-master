@@ -11,12 +11,20 @@ public enum Ausfallgrund : byte { Gestorben, Verletzt, NochUnterwegs, Abgesagt }
 /// <summary>Wo jemand gerade steckt. Am Berg heißt vom ersten Tag des Anmarschs bis zum Ende des Rückmarschs (P78).</summary>
 public enum Lebenslage : byte { Zuhause, Reise, Berg }
 
+/// <summary>So wollen sie klettern, wenn es nicht wie üblich sein soll (Anfrage 67): frei heißt ohne sich an Haken hochzuziehen, ohne Seil geht nur allein.</summary>
+public enum Kletterstil : byte { Ueblich, Frei, OhneSeil }
+
 /// <summary>Was man für eine neue Fahrt wissen muss. Die Reisetage rechnet das Gerüst mit <see cref="IZeit.Reise"/> dazu.</summary>
 /// <param name="Von">Kennung des Themas, das sie plant.</param>
 /// <param name="Ziel">Kennung des Bergs wie in daten/massivliste.json.</param>
 /// <param name="Route">Kennung der Route, leer wenn sie noch offen ist.</param>
 /// <param name="Bergtage">So viele Tage ist man voraussichtlich am Berg, mit Anmarsch und Rückmarsch.</param>
-public sealed record Fahrtplan(string Von, Fahrtart Art, string Ziel, string Route, int Leiter, IReadOnlyList<int> Leute, DateOnly Abreise, int Bergtage);
+public sealed record Fahrtplan(string Von, Fahrtart Art, string Ziel, string Route, int Leiter, IReadOnlyList<int> Leute, DateOnly Abreise, int Bergtage)
+{
+    /// <summary>Der Leiter fährt danach nicht heim, er bleibt erst einmal dort (P226).</summary>
+    public bool OhneHeimreise { get; init; }
+    public Kletterstil Stil { get; init; }
+}
 
 /// <summary>Was am Berg herausgekommen ist.</summary>
 /// <param name="Oben">Wer auf dem Gipfel war.</param>
@@ -48,6 +56,11 @@ public sealed class Fahrt
     /// <summary>An diesem Morgen sind sie wieder zuhause.</summary>
     public DateOnly Rueckkehr { get; internal set; }
     public Fahrtstand Stand { get; internal set; }
+    /// <summary>Der Leiter bleibt nach der Tour dort (P226).</summary>
+    public bool OhneHeimreise { get; internal set; }
+    public Kletterstil Stil { get; internal set; }
+    /// <summary>Wer am Berg ausgestiegen und dort geblieben ist. Er steht noch bei den Leuten, ist aber nicht mehr mit ihnen unterwegs.</summary>
+    internal List<int> Geblieben { get; } = new();
     /// <summary>Tage der Heimreise.</summary>
     internal int TageZurueck { get; set; }
     internal long Vormerkung { get; set; }
@@ -102,7 +115,7 @@ public sealed class Fahrten
         var (ab, bis, zurueck, tage) = Zeiten(p.Leiter, p.Ziel, p.Abreise, p.Bergtage, schonDort);
         var nein = p.Leute.Where(w => !_k.Bestand.Lebt(w) || !Frei(w, p.Abreise, zurueck)).ToArray();
         if (nein.Length > 0) return new Planergebnis(null, nein);
-        var f = new Fahrt { Nr = _naechste++, Von = p.Von, Art = p.Art, Ziel = p.Ziel, Route = p.Route, Leiter = p.Leiter, LeuteListe = p.Leute.ToList(), Abreise = p.Abreise, BergAb = ab, BergBis = bis, Rueckkehr = zurueck, TageZurueck = tage };
+        var f = new Fahrt { Nr = _naechste++, Von = p.Von, Art = p.Art, Ziel = p.Ziel, Route = p.Route, Leiter = p.Leiter, LeuteListe = p.Leute.ToList(), Abreise = p.Abreise, BergAb = ab, BergBis = bis, Rueckkehr = zurueck, TageZurueck = tage, OhneHeimreise = p.OhneHeimreise, Stil = p.Stil };
         Trage(f);
         f.Vormerkung = _k.Vormerkliste.Merke(f.Abreise, WeiterArt, 0, f.Nr);
         _k.Verteiler.Melde(new FahrtGeplant(f));
@@ -245,6 +258,13 @@ public sealed class Fahrten
         Danach(f, f.Rueckkehr);
     }
 
+    /// <summary>Die anderen fahren heim, er bleibt dort und kann von da aus gleich wieder etwas planen (P226, Anfrage 65).</summary>
+    public void BleibtDort(Fahrt f, int wer)
+    {
+        if (f.Stand != Fahrtstand.Rueckreise) throw new InvalidOperationException("Dort bleiben kann man erst nach der Tour"); if (!f.Leute.Contains(wer) || f.Geblieben.Contains(wer) || !_k.Bestand.Lebt(wer)) return;
+        f.Geblieben.Add(wer); NimmBei(wer, f); _k.Verteiler.Melde(new BleibtDort(f, wer));
+    }
+
     internal void IstGestorben(int wer)
     {
         foreach (var f in Von(wer).ToArray()) if (f.Stand == Fahrtstand.Geplant) Heraus(f, wer, Ausfallgrund.Gestorben);
@@ -252,7 +272,7 @@ public sealed class Fahrten
 
     // ---- Wer auf welcher Fahrt ist -----------------------------------------------------------------------------------------
 
-    private void Trage(Fahrt f) { _alle.Add(f.Nr, f); foreach (int w in f.Leute) TrageBei(w, f); }
+    private void Trage(Fahrt f) { _alle.Add(f.Nr, f); foreach (int w in f.Leute) if (!f.Geblieben.Contains(w)) TrageBei(w, f); }
     private void Weg(Fahrt f) { _alle.Remove(f.Nr); foreach (int w in f.Leute) NimmBei(w, f); }
     private void TrageBei(int w, Fahrt f) { if (!_je.TryGetValue(w, out var l)) _je[w] = l = new(); l.Add(f); Ordne(w); }
     private void NimmBei(int w, Fahrt f) { if (_je.TryGetValue(w, out var l) && l.Remove(f) && l.Count == 0) _je.Remove(w); }
@@ -264,7 +284,7 @@ public sealed class Fahrten
     {
         ["naechste"] = _naechste,
         ["liste"] = new JsonArray(_alle.Values.Select(f => (JsonNode?)new JsonArray(f.Nr, f.Von, (int)f.Art, f.Ziel, f.Route, f.Leiter, new JsonArray(f.Leute.Select(l => (JsonNode?)l).ToArray()),
-            f.Abreise.DayNumber, f.BergAb.DayNumber, f.BergBis.DayNumber, f.Rueckkehr.DayNumber, f.TageZurueck, (int)f.Stand, f.Vormerkung)).ToArray()),
+            f.Abreise.DayNumber, f.BergAb.DayNumber, f.BergBis.DayNumber, f.Rueckkehr.DayNumber, f.TageZurueck, (int)f.Stand, f.Vormerkung, (f.OhneHeimreise ? 1 : 0) + 2 * (int)f.Stil, new JsonArray(f.Geblieben.Select(w => (JsonNode?)w).ToArray()))).ToArray()),
     };
 
     internal void Laden(JsonObject o)
@@ -281,6 +301,7 @@ public sealed class Fahrten
                 Stand = (Fahrtstand)a[12]!.GetValue<int>(), Vormerkung = a[13]!.GetValue<long>(),
             };
             foreach (int w in f.Leute) if (_k.Bestand.Finde(w) is null) throw new FormatException("Fahrt " + f.Nr);
+            if (a.Count > 14) { f.OhneHeimreise = a[14]!.GetValue<int>() % 2 == 1; f.Stil = (Kletterstil)(a[14]!.GetValue<int>() / 2); f.Geblieben.AddRange(a[15]!.AsArray().Select(w => w!.GetValue<int>())); }
             Trage(f);
         }
     }

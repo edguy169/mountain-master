@@ -82,4 +82,18 @@ public sealed record RouteEroeffnet(string Ziel, string Route, string Name, IRea
 /// <param name="Hoechster">Höchster Punkt in Metern.</param>
 /// <param name="Stunden">Stunden hinauf, 0 ohne Gipfel und bei Expeditionen.</param>
 /// <param name="HochtraegerTot">Tote Hochträger, die sonst nicht zur Welt gehören.</param>
-public sealed record FerneTourVorbei(Fahrt Fahrt, double Hoechster, double Stunden, int Versuche, bool Expedition, int HochtraegerTot) : Meldung;
+public sealed record FerneTourVorbei(Fahrt Fahrt, double Hoechster, double Stunden, int Versuche, bool Expedition, int HochtraegerTot, Tourstil? Stil = null) : Meldung;
+
+/// <summary>Wie eine ferne Tour geklettert wurde (Anfrage 67, P32, P193, P316). Gilt für die, die oben waren.</summary>
+/// <param name="Frei">Niemand hat sich an einem Haken hochgezogen.</param>
+/// <param name="OhneSeil">Allein und ohne Seil.</param>
+/// <param name="Bohrhaken">So viele haben sie gesetzt.</param>
+/// <param name="Weitere">Andere Gipfel im selben Zug, Kennungen der Berge in der Reihenfolge, in der sie dort waren.</param>
+/// <param name="Verbindung">Schwerste Stelle zwischen den Gipfeln.</param>
+/// <param name="AndereSeite">Der Abstieg ging über eine andere Seite.</param>
+/// <param name="Gerade">Die Linie geht gerade durch die Wand und hat wenig Bohrhaken, also eine Direttissima, wenn es dort noch keine gibt.</param>
+public sealed record Tourstil(bool Frei, bool OhneSeil, double Bohrhaken, IReadOnlyList<string> Weitere, int Verbindung, bool AndereSeite, bool Gerade);
+/// <summary>Am Berg wurde jemand gerettet (P32, P194). Kommt, bevor die Tour in der Chronik steht.</summary>
+/// <param name="Gerettet">Wer Hilfe brauchte und heil herunterkam.</param>
+/// <param name="Retter">Wer ihn holte, bei ihm blieb oder Hilfe holte. Leer, wenn nur die Bergrettung kam.</param>
+public sealed record RettungAmBerg(Fahrt Fahrt, IReadOnlyList<int> Gerettet, IReadOnlyList<int> Retter) : Meldung;

@@ -231,6 +231,13 @@ public sealed partial class Geldthema
         Merke(K.Heute.AddMonths(R.D.GetProperty("fehltage").GetProperty("neue_stelle_nach_monaten").GetInt32()), "geld/stelle", wer, 0, alt);
     }
 
+    public bool FamilieLebtVomKlettern(int wer) { var g = _geld[wer]; return Beruf(wer) == Berufe.Profi && HatFamilie(wer) && Partnerlohn(wer) < Kosten(wer, g, Lebensart.Sparsam); }
+    public void SuchtStelle(int wer)
+    {
+        var g = _geld[wer]; if (IstSpieler(wer) || g.Wartet.Length > 0) return; g.Wartet = SucheArbeit(wer, g);
+        Merke(K.Heute.AddMonths(R.D.GetProperty("fehltage").GetProperty("neue_stelle_nach_monaten").GetInt32()), "geld/stelle", wer, 0, g.Wartet);
+    }
+
     /// <summary>Der Staat zahlt nicht mehr, ab jetzt zählt der eigene Beruf (P160).</summary>
     private void StaatIstVorbei(int wer, Geldstand g)
     {

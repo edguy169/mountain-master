@@ -15,6 +15,7 @@ public sealed class Fernregeln
 {
     private readonly JsonElement _l; private readonly double _fels, _eis, _ausdauer, _kraft, _orientierung, _risiko, _nerven; private readonly (double Ab, double Schwere)[] _tag, _last; private readonly (double Ab, double Punkte, double Schwere, int Bis)[] _hoehe; private readonly (double Ab, double Punkte, double Schwere)[] _nacht;
     private readonly (double Punkte, double Schwere, int Bis) _ohneFlasche; private readonly (double P, double S) _biwak, _notlage, _gerettet, _klein, _gross, _durchNot; private readonly int _grossAb; private readonly double _flascheAb, _flascheMal, _flascheWeniger, _gescheitert;
+    private Linien.Linienregeln? _linien; internal Linien.Linienregeln Linien(Datenbestand d) => _linien ??= new Linien.Linienregeln(d["linien"]);
     public int Versuche { get; } public int Ruhetage { get; } public double StundenJeTag { get; } public double RueckmarschMal { get; } public int TourenImKopf { get; } public int SeileTage { get; }
     private readonly (double Ab, double Hoehe)[] _flascheErst;
     /// <summary>Nehmen sie Flaschen mit? Seit 1978 geht es an den meisten Achttausendern auch ohne, aber nur für Leute, die die Höhe dafür haben (EICHEN-C).</summary>

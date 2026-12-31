@@ -88,6 +88,16 @@ public interface IZeit
     // ---- Bitten ----
     /// <summary>Diese Leute wurden auf der Fahrt gerettet oder haben anderen in Not geholfen. Sie sind bei der Arbeit entschuldigt, und was der Einsatz kostet, teilen sich die Geretteten (P79, P151).</summary>
     void Gerettet(Fahrt f, IReadOnlyList<int> leute, int kosten) { }
+    /// <summary>Was auf dieser Fahrt zwischen den Leuten geschah: gerettet, zurückgelassen, um den Platz im Gipfelteam gebracht (Anfrage 57). 0 steht für jemanden, der nicht zur Fahrt gehört.</summary>
+    void Anlaesse(Fahrt f, IReadOnlyList<Notfall.Berganlass> anlaesse) { }
+    /// <summary>Der Berg, bei dem er gerade wohnt, weil er nach einer Tour nicht heimgefahren ist (P226), sonst leer. Alle Wege rechnen von dort.</summary>
+    string WohntBei(int wer) => "";
+    /// <summary>Was ihn die Fahrt nach Hause kostet, nur hin, und wie lange sie dauert. Reicht sein Geld nicht, trampt er, wo das geht.</summary>
+    (int Tage, int Kosten) Heimweg(int wer) => (0, 0);
+    /// <summary>Er bleibt nach der Tour dort.</summary>
+    void BleibeBei(int wer, string ziel) { }
+    /// <summary>Er macht sich auf den Heimweg. Bis er da ist, zählt noch der alte Ort. Bezahlt ist die Fahrt da schon.</summary>
+    void FahrHeim(int wer) { }
     /// <summary>
     /// Der Spieler betritt den Berg seiner laufenden Fahrt: Lädt die Karte, baut ihre Welt mit der Saat der Karriere und holt dazu, was andere dort zurückgelassen haben und wer gerade unterwegs ist (P115, P116).
     /// Noch einmal gerufen stellt es nur die Teams wieder dazu, etwa nachdem die Seite mit <see cref="Spielkern.BeginneMitAnderen"/> neu angefangen hat. Gibt nein, wenn die Karte auf diesem Rechner fehlt. Dann läuft die Fahrt wie bei allen anderen fern (P329).
@@ -107,6 +117,12 @@ public interface IZeit
 }
 
 // Was Thema 1 meldet
+/// <summary>Wer nach einer Tour dort geblieben ist, ist wieder zuhause (P226).</summary>
+public sealed record WiederDaheim(int Wer) : Meldung;
+/// <summary>Was zwischen den Leuten dieser Fahrt am Berg geschah (Anfrage 57). Kommt vor <see cref="VomBergZurueck"/>. Vertrauen und Sympathie sind da schon eingetragen.</summary>
+public sealed record AnlaesseAmBerg(Fahrt Fahrt, IReadOnlyList<Notfall.Berganlass> Alle) : Meldung;
+/// <summary>Was der Spieler auf der Expedition in seiner freien Zeit im Basislager gemacht hat, in ganzen Tagen wie zuhause (P119, P254, Anfrage 54). Kommt vor <see cref="VomBergZurueck"/>.</summary>
+public sealed record ImBasislager(Fahrt Fahrt, int Wer, double Geschrieben, double Trainiert) : Meldung;
 /// <summary>Jemand war auf einem Gipfel. Kommt nach dem Rückmarsch, der Tag am Gipfel steht im Ergebnis.</summary>
 public sealed record Gipfel(Fahrt Fahrt, Bergergebnis Ergebnis) : Meldung { public IReadOnlyList<int> Oben => Ergebnis.Oben; }
 /// <summary>Eine andere Karte ist geladen (P312).</summary>

@@ -195,6 +195,11 @@ public sealed partial class Leutethema
     /// <summary>Zuhause erholt sich der Kopf jeden Tag ein Stück, aber nie über das hinaus, was die Trauer zulässt.</summary>
     public double Verfassung(int wer) => _krank.Finde(wer) is not { } g ? 100 : Math.Min(100 - Trauer(wer), Kopf(wer, g));
 
+    public void UrlaubZuZweit(int wer)
+    {
+        if (_krank.Finde(wer) is not { Trauer: > 0 } g || !Hat(Wer(wer), "SOCIABLE")) return; (g.Trauer, g.TrauerAm) = (Math.Max(0, Math.Round(Trauer(wer) - (R.TrauerGesellig - R.TrauerMonat), 3)), Tag); Raeume(wer);
+    }
+
     /// <summary>Ehrgeizigen und Abenteuerlustigen hilft die nächste Tour, Geselligen eine mit Freunden.</summary>
     private void TrauerNachTour(int wer)
     {

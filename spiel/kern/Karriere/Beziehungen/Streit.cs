@@ -96,7 +96,7 @@ public sealed partial class Beziehungsthema
     /// </summary>
     private void VerlorenerRekord(Chronikeintrag e)
     {
-        var sieger = e.Wer.Where(Lebt).ToArray();
+        if (e.Art is Chronikart.Juengster or Chronikart.Aeltester) return; var sieger = e.Wer.Where(Lebt).ToArray();
         foreach (int s in sieger)
         {
             if (_kennt.Finde(s) is not { } b) continue;
@@ -111,13 +111,15 @@ public sealed partial class Beziehungsthema
     /// <summary>Dieselbe Geschichte kann doppelt ankommen, vom Berg und aus der Chronik. Sie zählt nur einmal.</summary>
     private void Verloren(int wer, int gegen, string ziel) { if (_verlor.Finde(wer) is not { } da || !da.Liste.Any(x => x.Gegen == gegen && x.Am > Tag - 60)) VerliertGegen(wer, gegen, WieGewonnen(wer, gegen, ziel), IstWichtig(wer, ziel)); }
 
-    public void VerliertGegen(int wer, int gegen, Verlorenart wie, bool wichtig = true)
+    public void VerliertGegen(int wer, int gegen, Verlorenart wie, bool wichtig = true) => Verliert(wer, gegen, wie, wichtig, false);
+    /// <param name="gezaehlt">Was er danach vom anderen hält, hat der Berg schon eingetragen.</param>
+    private void Verliert(int wer, int gegen, Verlorenart wie, bool wichtig, bool gezaehlt)
     {
         if (wer == gegen || !Lebt(wer) || !Lebt(gegen)) return;
         bool vorher = IstRivale(wer, gegen);
         Verlust(wer, gegen, (wie == Verlorenart.Fair ? D.Rivale.Fair : wie == Verlorenart.Umstritten ? D.Rivale.Umstritten : D.Rivale.Unfair) * (wichtig ? 1 : D.Rivale.Weniger));
         // Wer unfair gewonnen hat, den mag man danach auch weniger (P51)
-        if (wie == Verlorenart.Unfair) { var (v, s, _) = D.Berg.Werte(Folgeart.EgoistischGehandelt); Aendere(wer, gegen, v, s); }
+        if (wie == Verlorenart.Unfair && !gezaehlt) { var (v, s, _) = D.Berg.Werte(Folgeart.EgoistischGehandelt); Aendere(wer, gegen, v, s); }
         if (vorher || !IstRivale(wer, gegen)) return;
         if (IstSpieler(wer) || IstSpieler(gegen)) Schreibe(IstSpieler(wer) ? gegen : wer, TextRef.Von(IstSpieler(wer) ? "karriere_beziehungen.dein_rivale" : "karriere_beziehungen.sieht_dich_als_rivalen", ("wer", Name(IstSpieler(wer) ? gegen : wer))));
         Melde(new RivaleGeworden(wer, gegen));

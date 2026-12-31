@@ -127,7 +127,7 @@ public sealed partial class Ruhmthema
     // ---- Eine ferne Tour (P345) --------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Was von einer Tour bekannt ist, bevor sie gewertet wird.</summary>
-    private sealed record Tourangaben(string Ziel, string Route, bool Gipfel, bool Neu, DateOnly Tag, bool Winter, bool Flaschen, int Rang, bool Frei, double Stunden);
+    private sealed record Tourangaben(string Ziel, string Route, bool Gipfel, bool Neu, DateOnly Tag, bool Winter, bool Flaschen, int Rang, bool Frei, double Stunden, Tourstil? Stil = null);
 
     /// <summary>
     /// Rechnet eine Tour, die der Kern am Berg nicht genau gewertet hat, mit den Angaben der Route. ANNAHME: die Gefahr nach Höhe und alten Toten, mit Haken zählt eine Stelle höchstens als 6 (daten/ruhm.json, fern).
@@ -142,9 +142,41 @@ public sealed partial class Ruhmthema
         var rechnung = new Stufenrechnung(stelle, W.HoeheStufen(berg.Hoehe, t.Flaschen), gefahr, 0, t.Winter ? W.WinterStufen(berg.Hoehe) : 0, erster && Math.Max(b.Begangen == 0 ? b.Versuche : 0, AufRoute(t.Ziel, t.Route).Versuche) >= W.GescheitertAb ? W.Gescheitert : 0, 0);
         if (R.Abenteuerstufe(t.Ziel) is int fest) rechnung = new Stufenrechnung(fest, 0, 0, 0, 0, 0, 0);       // ein Abenteuer hat eine feste Stufe (P344)
         double hoch = fern?.Hoehenmeter ?? 0; var rekorde = Rekorde(berg, t.Ziel, t.Route, t.Gipfel, t.Neu && !abenteuer, t.Frei, stelle, t.Winter && !abenteuer, t.Flaschen, abenteuer ? 0 : t.Rang, t.Stunden, wer);
+        if (t.Neu && t.Gipfel && !abenteuer && t.Stil is { Gerade: true } && !_gerade.Contains(Wand(t.Ziel, t.Route))) rekorde.Add(new(Rekordart.Direttissima, Rekordstufe.Erster, W.Direttissima));
         var gipfel = new Gipfelleistung(berg, t.Gipfel ? 0 : OhneGipfel, t.Route, t.Neu, t.Frei, rechnung, rekorde) { Hoehenmeter = hoch, InDerWand = !t.Gipfel, Laenge = t.Gipfel && b.Begangen == 0 || hoch <= 0 ? 1 : W.Laenge(hoch) };
-        var l = new Leistung(new[] { gipfel }, t.Rang, abenteuer ? 1 : W.RangMal(t.Rang, berg.Hoehe), 1, null, Array.Empty<Preis>(), t.Stunden);
+        var alle = new List<Gipfelleistung> { gipfel }; double ueber = 1; Rekordstufe? stufe = null;
+        if (t.Gipfel && !abenteuer && t.Stil is { } stil)
+        {
+            // Die anderen Gipfel im selben Zug zählen mit, und alles zusammen bekommt den Zuschlag (P316)
+            string vorher = ""; var wieOft = new List<int>();
+            foreach (string id in stil.Weitere.Reverse().Prepend(t.Ziel))
+            {
+                if (vorher.Length > 0) wieOft.Add(Verbunden(vorher, id, stil.Verbindung)); vorher = id; if (id == t.Ziel || W.AngabeZu(id) is not { } x) continue;
+                var r = Rekorde(x, id, "", true, false, t.Frei, stil.Verbindung, t.Winter, t.Flaschen, t.Rang, 0, wer); r.RemoveAll(y => y.Art is Rekordart.Route or Rekordart.WinterRoute or Rekordart.RangRoute);
+                alle.Add(new Gipfelleistung(x, 0, "", false, t.Frei, new Stufenrechnung(stil.Verbindung, W.HoeheStufen(x.Hoehe, t.Flaschen), 0, 0, t.Winter ? W.WinterStufen(x.Hoehe) : 0, 0, 0), r) { Laenge = 1 });
+            }
+            if (wieOft.Count > 0) (stufe, ueber) = Ueberschreitung(wieOft); else if (stil.AndereSeite && berg.Hoehe >= W.UeberEinBergAb) (stufe, ueber) = Ueberschreitung(new[] { Verbunden(t.Ziel, "", 0) });
+        }
+        var l = new Leistung(alle, t.Rang, abenteuer ? 1 : W.RangMal(t.Rang, alle.Max(x => x.Berg.Hoehe)), ueber, stufe, Array.Empty<Preis>(), t.Stunden);
         return abenteuer ? l : l with { Preise = Preise(l, t.Winter, t.Flaschen) };
+    }
+
+    // ---- Überschreitungen und gerade Linien (P193, P316) -----------------------------------------------------------------------------------------------
+
+    /// <summary>Wie oft in dieser Welt schon jemand in einem Zug von einem Gipfel zum anderen kam, bei einem einzelnen Berg ab 7.000 m steht der zweite leer. Und die Wände, durch die es schon eine Direttissima gibt.</summary>
+    private readonly SortedDictionary<string, int> _verbindung = new(StringComparer.Ordinal); private readonly SortedSet<string> _gerade = new(StringComparer.Ordinal);
+    private static string Kante(string a, string b) => b.Length == 0 ? a + "|" : string.CompareOrdinal(a, b) <= 0 ? a + "|" + b : b + "|" + a;
+    /// <summary>In erschlossenen Gebirgen gilt eine Verbindung bis Wert 6 als gemacht, wie im Rekordbuch am Berg.</summary>
+    private int Verbunden(string a, string b, int schwerste) => _verbindung.TryGetValue(Kante(a, b), out int n) ? n : b.Length > 0 && W.AngabeZu(a) is { Erschlossen: true } && W.AngabeZu(b) is { Erschlossen: true } && schwerste <= W.VerbindungBis ? 2 : 0;
+    /// <summary>Neu ist sie, wenn mindestens die Hälfte der Verbindungen noch niemand in einem Zug gemacht hat.</summary>
+    private (Rekordstufe, double) Ueberschreitung(IReadOnlyList<int> wieOft) { double ab = W.UeberNeuAb * wieOft.Count; return wieOft.Count(n => n == 0) >= ab ? (Rekordstufe.Erster, W.UeberErster) : wieOft.Count(n => n <= 1) >= ab ? (Rekordstufe.Wiederholung, W.UeberWieder) : (Rekordstufe.Danach, W.UeberDanach); }
+    /// <summary>ANNAHME: Eine Wand ist eine Seite des Bergs. So nennen sie die Karte und die fernen Touren gleich.</summary>
+    private string Wand(string ziel, string route) => ziel + "|" + K.Fern.SeiteVon(ziel, route);
+    private IReadOnlyList<string> Kette(Leistung l) => l.Gipfel.Where(g => g.Ort >= 0 && g.Berg.Id.Length > 0).Select(g => g.Berg.Id).ToArray();
+    private void MerkeUeberschreitung(string ziel, string route, Leistung l)
+    {
+        if (l.Gipfel.Any(g => g.Rekorde.Any(r => r.Art == Rekordart.Direttissima))) _gerade.Add(Wand(ziel, route)); if (l.UeberschreitungStufe is null) return; var k = Kette(l); if (k.Count == 1) { string e = Kante(k[0], ""); _verbindung[e] = Verbunden(k[0], "", 0) + 1; }
+        for (int i = 1; i < k.Count; i++) _verbindung[Kante(k[i - 1], k[i])] = Verbunden(k[i - 1], k[i], l.Gipfel[i].Rechnung.Stelle) + 1;
     }
 
     /// <summary>Was die Tour ohne Rekorde und Preise wert wäre, so zählt sie bei den Sammelzielen.</summary>
@@ -168,7 +200,9 @@ public sealed partial class Ruhmthema
             if (i > 0) rekorde.RemoveAll(x => x.Art is Rekordart.Route or Rekordart.WinterRoute or Rekordart.RangRoute);
             return g with { Rekorde = rekorde.Where(x => x.Art != Rekordart.Zeit || g.Rekorde.All(y => y.Art != Rekordart.Zeit)).Concat(g.Rekorde.Where(x => !AusDerChronik.Contains(x.Art))).ToArray(), Laenge = g.Ort >= 0 && AmBerg(g.Berg.Id).Begangen == 0 ? 1 : g.Laenge };
         }).ToArray();
-        var neu = l with { Gipfel = gipfel }; return neu with { Preise = Preise(neu, winter, flaschen) };
+        if (gipfel.Length > 0 && gipfel[0].Berg.Id.Length > 0 && _gerade.Contains(Wand(gipfel[0].Berg.Id, gipfel[0].Weg))) gipfel[0] = gipfel[0] with { Rekorde = gipfel[0].Rekorde.Where(r => r.Art != Rekordart.Direttissima).ToArray() };
+        var neu = l with { Gipfel = gipfel }; if (l.UeberschreitungStufe is not null && Kette(neu) is { Count: > 0 } kette) { var (stufe, ueber) = Ueberschreitung(kette.Count == 1 ? new[] { Verbunden(kette[0], "", 0) } : Enumerable.Range(1, kette.Count - 1).Select(i => Verbunden(kette[i - 1], kette[i], l.Gipfel[i].Rechnung.Stelle)).ToArray()); neu = neu with { UeberschreitungStufe = stufe, Ueberschreitung = ueber }; }
+        return neu with { Preise = Preise(neu, winter, flaschen) };
     }
 
     // ---- Höher als alle davor (P190) --------------------------------------------------------------------------------------------------------------------

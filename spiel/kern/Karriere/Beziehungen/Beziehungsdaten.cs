@@ -35,7 +35,7 @@ internal sealed partial class Beziehungsdaten
         LiesGlaube(r.Daten["glaube"]);
         LiesMentor(r.Daten["mentor"]);
         LiesTricks(r.Daten["erzaehlen"]);
-        LiesAbende(r.Daten["leute_kennenlernen"], r.Daten["beziehungen_karriere"]);
+        VerschlossenMal = r.Daten["eigenschaften_wirkung"].GetProperty("verschlossen").GetProperty("abende_bis_sympathie_mal").GetDouble(); LiesAbende(r.Daten["leute_kennenlernen"], r.Daten["beziehungen_karriere"]);
     }
 
     // ---- Hilfen beim Lesen ------------------------------------------------------------------------------------------------------------
@@ -139,6 +139,8 @@ internal sealed partial class Beziehungsdaten
     private readonly double[] _grenze = new double[4];
     public (double Chance, int Koennen) Klettergarten { get; private set; }
     public (double NahMal, int Zeltplatz, int[] Garten) Abende { get; private set; }
+    /// <summary>So viele Abende mehr brauchen Verschlossene, bis sie jemanden mögen (P297).</summary>
+    public double VerschlossenMal { get; private set; }
 
     private void LiesAbende(JsonElement d, JsonElement eigene)
     {

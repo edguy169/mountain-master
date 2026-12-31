@@ -20,7 +20,9 @@ public sealed partial class Leutethema
                 if (_person.Finde(w) is { } p && K.Bestand.Lebt(w)) { p.Gerechnet = Tag; p.Unterwegs = Math.Min(200, p.Unterwegs + Math.Max(1, m.Fahrt.BergBis.DayNumber - m.Fahrt.BergAb.DayNumber + 1)); }
         });
         Auf<VomBergZurueck>(m => { if (m.Ergebnis.Route.Length > 0) foreach (int w in m.Ergebnis.Oben) if (K.Bestand.Lebt(w)) Uebt(w, m.Ergebnis.Route, 0); });
-        Auf<BerufGewechselt>(m => { if (m.Alt == Bergfuehrer || m.Neu == Bergfuehrer) StelleForm(m.Wer); });
+        Auf<VermarktungFertig>(m => { if (_person.Finde(m.Wer) is { } p) p.Geschrieben = Math.Round(p.Geschrieben + m.Tage, 2); }); Auf<BerufGewechselt>(m => { if (m.Alt == Bergfuehrer || m.Neu == Bergfuehrer) StelleForm(m.Wer); });
+        // Was er im Basislager trainiert hat, sind schon halbe Tage (P119). ANNAHME: Ausdauer, wie zuhause ohne Angabe
+        Auf<ImBasislager>(m => { if (m.Trainiert > 0 && K.Bestand.Lebt(m.Wer)) Trainiert(m.Wer, Faehigkeit.Ausdauer, m.Trainiert); });
         K.Kalender.Biete("training", t => Trainiert(t.Wer, Array.IndexOf(Begriffe.FaehigkeitCodes.ToArray(), t.Angabe) is >= 0 and var f ? (Faehigkeit)f : Faehigkeit.Ausdauer, t.Anteil));
         K.Kalender.Biete("erholung", _ => { });       // was der Tag bringt, rechnet LebteTag
     }
@@ -103,6 +105,8 @@ public sealed partial class Leutethema
         var k = Wer(wer);
         var b = K.Planung.Bedeutung(wer);
         if (K.Ruhm.Stand(wer) == Karrierestand.Halbrente) b = Bedeutung.Hobby;      // ANNAHME: Wer in Halbrente ist, klettert noch so viel wie ein Hobbykletterer
+        // Wer schreibt oder Vorträge hält, trainiert in der Zeit nicht (P254, Anfrage 51)
+        double schrieb = Math.Round(p.Geschrieben + K.Ruhm.Vermarktungsarbeiten(wer).Sum(a => a.Tage * a.Fertig), 2), davon = Math.Max(0, schrieb - p.Abgezogen); p.Abgezogen = schrieb; double trainiert = R.TrainingstageImJahr(b) * tage / 365.25, uebt = trainiert <= 0 ? 1 : Math.Max(0, 1 - davon / trainiert);
         double jahre = tage / 365.25, berg = R.BergtageImJahr(b) * jahre;
         // Tage auf gerechneten Fahrten zählen schon dort
         int ab = (int)Math.Min(p.Unterwegs, Math.Ceiling(berg)); p.Unterwegs -= ab; berg = Math.Max(0, berg - ab);
@@ -115,7 +119,7 @@ public sealed partial class Leutethema
             // Ein ganzes Jahr in zwei Hälften, sonst zählt die Schwere, die am Anfang gepasst hat, zu lange
             for (int h = 0; h < 2; h++)
             {
-                if (f <= Faehigkeit.Kraft) Dazu(wer, f, R.TrainingImJahr(b, f) * jahre / 2, null, R.DaheimImWinter(f));
+                if (f <= Faehigkeit.Kraft) Dazu(wer, f, R.TrainingImJahr(b, f) * jahre * uebt / 2, null, R.DaheimImWinter(f));
                 if (R.PunkteJeBergtag(f) > 0) Dazu(wer, f, berg / 2 * R.PunkteJeBergtag(f), R.Suchtschwere(b, f, k[f] + _lern[wer].Rest[i]));
             }
         }

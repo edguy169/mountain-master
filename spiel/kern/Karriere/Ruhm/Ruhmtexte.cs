@@ -8,7 +8,7 @@ public static class Ruhmtexte
     public static TextRef Name(Enum art) => Von(art switch
     {
         Szenestufe => "karriere_ruhm.szenestufe_", Bekanntheit => "karriere_ruhm.bekanntheit_", Einstellung => "karriere_ruhm.einstellung_", Karrierestand => "karriere_ruhm.karrierestand_", Chronikart => "karriere_ruhm.chronikart_", Leistungsart => "karriere_ruhm.leistungsart_",
-        Tourausgang => "karriere_ruhm.tourausgang_", Ehrenart => "karriere_ruhm.ehrenart_", Vermarktung => "karriere_ruhm.vermarktung_", _ => throw new ArgumentException("Dafür gibt es keinen Namen: " + art.GetType().Name),
+        Tourausgang => "karriere_ruhm.tourausgang_", Chronikrolle => "karriere_ruhm.chronikrolle_", Ehrenart => "karriere_ruhm.ehrenart_", Vermarktung => "karriere_ruhm.vermarktung_", _ => throw new ArgumentException("Dafür gibt es keinen Namen: " + art.GetType().Name),
     } + art.ToString().ToLowerInvariant());
     /// <summary>Der Name eines Sammelziels, Kennung wie in <see cref="Sammelstand"/>.</summary>
     public static TextRef Liste(string id) => Von("karriere_ruhm.liste_" + id);

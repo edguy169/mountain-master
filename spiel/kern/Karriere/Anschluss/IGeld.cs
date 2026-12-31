@@ -314,6 +314,10 @@ public interface IGeld
     void Kuendige(int wer) { }
     /// <summary>Sein Beruf verbaut ihm eine geplante Tour (P228), weil ihm die Zeit oder das Geld fehlt. Andere wechseln dann, wenn es ihnen das Klettern wert ist. Gibt ja, wenn er gewechselt hat.</summary>
     bool BerufVerbautTour(int wer, bool fehltZeit) => false;
+    /// <summary>Hängt die Familie daran, dass er vom Klettern lebt (P270)? Nein, wenn er einen anderen Beruf hat, allein lebt oder der Partner genug verdient.</summary>
+    bool FamilieLebtVomKlettern(int wer) => false;
+    /// <summary>Er will ruhiger leben und sucht eine Stelle, am liebsten als Bergführer. Nach einem Monat hat er sie, dann kommt <see cref="BerufGewechselt"/> (P79, P270).</summary>
+    void SuchtStelle(int wer) { }
     /// <summary>Er kommt zu spät von dieser Fahrt, weil er gerettet wurde oder jemandem in Not geholfen hat. Dann fehlt nur der Lohn (P79). Muss vor <see cref="FahrtVorbei"/> kommen.</summary>
     void Entschuldige(int wer, int fahrtNr) { }
     /// <summary>Er muss bezahlen, auch wenn er es nicht hat. Was fehlt, bleibt als Schuld stehen (P79).</summary>

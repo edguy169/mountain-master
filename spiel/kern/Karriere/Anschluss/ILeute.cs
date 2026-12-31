@@ -91,6 +91,10 @@ public interface ILeute
     Bewegung.Einuebung Eingeuebt(int wer, string route) => default;
     /// <summary>In welchem Land er wohnt. Das Land am Kletterer selbst ist seine Herkunft und ändert sich nie.</summary>
     string Wohnland(int wer) => "";
+    /// <summary>Wie gut zwei Charaktere zusammenpassen (P94, P204): 1 je passendem Paar von Eigenschaften, -2 je Gegensatz.</summary>
+    double Charakterpunkte(int a, int b) => 0;
+    /// <summary>Er war zu zweit im Urlaub. Geselligen hilft das gegen die Trauer wie eine Tour mit einem Freund (P54, P265).</summary>
+    void UrlaubZuZweit(int wer) { }
     /// <summary>Seit wann er an seinem Ort wohnt. Nach zwölf Monaten kennt er die Hausberge dort wie alle anderen (P205).</summary>
     DateOnly WohntDortSeit(int wer) => DateOnly.MinValue;
     /// <summary>Was ein Umzug kosten würde und ob er geht (P205).</summary>

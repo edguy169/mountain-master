@@ -16,14 +16,14 @@ public sealed partial class Ruhmthema
         Auf<TraumGeaendert>(m => { if (_name.Finde(m.Wer) is { } n) n.Gescheitert = 0; if (m.Neu is null) FragtSich(m.Wer); });
         Auf<SchadenGeblieben>(m => FragtSich(m.Wer)); Auf<KindGeboren>(m => { if (K.Bestand.Lebt(m.Elternteil)) FragtSich(m.Elternteil); if (m.Elternteil == K.Spieler) _kinder.Add(new(m.Nummer, m.Tag.DayNumber, 0)); });
         Auf<Geburtstag>(m => { if (m.Alter >= 40 && m.Alter % 5 == 0) FragtSich(m.Wer); else if (m.Alter >= 60) KoerperReichtNicht(m.Wer); });
-        Auf<Gestorben>(TrifftDieFreunde);
+        Auf<Gestorben>(TrifftDieFreunde); Auf<BerufGewechselt>(m => NachDemBeruf(m.Wer)); Auf<Geburtstag>(m => NachDemBeruf(m.Wer));
         Auf<FahrtVorbei>(m => { foreach (int w in m.Fahrt.Leute) if (_name.Finde(w) is { GehtBald: true } && K.Bestand.Lebt(w) && K.Fahrten.Von(w).Count == 0) Wechsle(w, Karrierestand.Rente); });
         // Drei Anlässe für ein Comeback (P296): eine Einladung vom engen Freund, der alte Traumberg wird frei, ein Rivale greift den Rekord an
         Auf<Eingeladen>(m => { if (Stand(m.Wer) == Karrierestand.Halbrente && K.Beziehungen.Sympathie(m.Wer, m.VonWem) >= _eng && K.Fahrten.Finde(m.FahrtNr) is { Art: Fahrtart.Expedition } f) KommtZurueck(m.Wer, f.Ziel); });
         Auf<RekordGeschafft>(m =>
         {
             // Greift er wirklich einen alten Rekord an? Eine schnellere Zeit nur den, der dort die Bestzeit hatte. Eine neue Route oder ein höchster Punkt nimmt niemandem etwas weg, alles andere übertrifft, was an dem Berg vorher war
-            var e = m.Eintrag; if (e.Ziel.Length == 0 || e.Art is Chronikart.NeueRoute or Chronikart.HoechsterPunkt) return; bool zeit = e.Art == Chronikart.Schnellste;
+            var e = m.Eintrag; if (e.Ziel.Length == 0 || e.Art is Chronikart.NeueRoute or Chronikart.HoechsterPunkt or Chronikart.Juengster or Chronikart.Aeltester) return; bool zeit = e.Art == Chronikart.Schnellste;
             var alte = (_chronikAm.GetValueOrDefault(e.Ziel) ?? Keine).Select(i => _chronik[i]).Concat(Geschichte(e.Ziel)).Where(x => !zeit || x.Art == Chronikart.Schnellste && x.Route == e.Route).SelectMany(x => x.Wer).Distinct().ToArray();
             foreach (int w in alte) if (_halbrente.Contains(w) && !e.Wer.Contains(w) && e.Wer.Any(r => Rivale(w, r))) KommtZurueck(w, e.Ziel);
         });
@@ -47,8 +47,18 @@ public sealed partial class Ruhmthema
         if (wer == K.Spieler || !K.Bestand.Lebt(wer) || _name.Finde(wer) is not { } n || n.Stand == Karrierestand.Rente) return; var neu = Lustregeln.Ergebnis(Lust(wer));
         // Von allein geht es immer nur weiter nach unten
         if (neu <= Einstellung(wer)) return; if (neu == Karriere.Einstellung.Ruhiger) { n.Ruhiger = true; K.Planung.PlaneNeu(wer); return; }
-        if (neu == Karriere.Einstellung.Rente && !K.Leute.HoertNichtAuf(wer)) GehtInRente(wer); else if (n.Stand == Karrierestand.Aktiv) Wechsle(wer, Karrierestand.Halbrente);
+        if (neu == Karriere.Einstellung.Rente && !K.Leute.HoertNichtAuf(wer)) GehtInRente(wer); else if (n.Stand == Karrierestand.Aktiv) WillHalbrente(wer);
     }
+
+    /// <summary>Lebt die Familie davon, dass er klettert, sucht er zuerst eine Stelle. Bis er sie hat, wird er nur ruhiger (P270).</summary>
+    private void WillHalbrente(int wer)
+    {
+        var n = _name[wer]; if (n.Stand != Karrierestand.Aktiv) return; if (!K.Geld.FamilieLebtVomKlettern(wer)) { Wechsle(wer, Karrierestand.Halbrente); return; }
+        bool schon = n.WillHalb; (n.Ruhiger, n.WillHalb) = (true, true); K.Geld.SuchtStelle(wer); if (!schon) K.Planung.PlaneNeu(wer);
+    }
+    public void FindetKeinenTraum(int wer) { if (wer != K.Spieler && K.Bestand.Lebt(wer) && _name.Finde(wer) is not null) WillHalbrente(wer); }
+    /// <summary>Kommt das Geld jetzt von woanders, macht er ernst.</summary>
+    private void NachDemBeruf(int wer) { if (wer != K.Spieler && K.Bestand.Lebt(wer) && _name.Finde(wer) is { WillHalb: true, Stand: Karrierestand.Aktiv } && !K.Geld.FamilieLebtVomKlettern(wer)) Wechsle(wer, Karrierestand.Halbrente); }
 
     /// <summary>Was er angefangen hat, bringt er vorher noch zu Ende (P291).</summary>
     private void GehtInRente(int wer) { if (K.Fahrten.Von(wer).Count > 0) _name[wer].GehtBald = true; else Wechsle(wer, Karrierestand.Rente); }
@@ -58,7 +68,7 @@ public sealed partial class Ruhmthema
 
     private void Wechsle(int wer, Karrierestand neu)
     {
-        var n = _name[wer]; if (n.Stand == neu) return; var alt = n.Stand; (n.Stand, n.GehtBald) = (neu, false); if (neu == Karrierestand.Aktiv) (n.Ruhiger, n.Gescheitert) = (false, 0);
+        var n = _name[wer]; if (n.Stand == neu) return; var alt = n.Stand; (n.Stand, n.GehtBald, n.WillHalb) = (neu, false, false); if (neu == Karrierestand.Aktiv) (n.Ruhiger, n.Gescheitert) = (false, 0);
         if (neu == Karrierestand.Halbrente) { n.Traumberg = K.Planung.Lebenstraum(wer) is { Berg.Length: > 0 } t ? _id[t.Berg] : 0; _halbrente.Add(wer); } else _halbrente.Remove(wer);
         // Wer ganz aufhört, klettert nicht mehr. Das steht dann auch bei seinen Eigenschaften (P213)
         if (neu == Karrierestand.Rente && K.Kern.Eigenschaften.Finde("NO_CLIMBING") is { } nie && !K.Bestand[wer].Kletterer.Hat(nie)) { K.Bestand[wer].Kletterer.Eigenschaften.Add(nie.Nr); _zuege.Remove(wer); }

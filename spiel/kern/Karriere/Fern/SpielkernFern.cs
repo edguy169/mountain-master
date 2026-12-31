@@ -46,19 +46,19 @@ public sealed partial class Spielkern
     /// </summary>
     internal void Frisch()
     {
-        foreach (var k in Kartei.Alle) Welt!.Vergiss(k.Nummer); Kartei.LeereGaeste(1_000_000); _koerper.Clear(); _beziehungen = null; _linienbuch = null; _lagerbuch = null; Verschollene = new(); Einsaetze.Clear(); LandDerSeite = null; _lagernot.Clear(); _getragen.Clear(); VergissExpedition();
+        foreach (var k in Kartei.Alle) Welt!.Vergiss(k.Nummer); Kartei.LeereGaeste(1_000_000); _koerper.Clear(); _beziehungen = null; _linienbuch = null; _lagerbuch = null; Verschollene = new(); Einsaetze.Clear(); Berganlaesse.Clear(); LandDerSeite = null; _lagernot.Clear(); _getragen.Clear(); VergissExpedition();
         var leer = new System.Text.Json.Nodes.JsonArray(); Unterwegs.Gefahren.Wechten.Laden(leer); Unterwegs.Gefahren.Kletternde.Laden(leer); Welt!.Schnee.VergissAbgegangene(); Unterwegs.Rechnung.Stecken!.VergissEigene();
     }
 
     /// <summary>
     /// Eine Tour, wie sie jedes andere Team macht (S4.6): gepackt nach der Packliste, hinunter auf dem leichtesten Weg. Auf der Karte und auf dem Blatt beginnt sie genau gleich, deshalb lässt sich beides vergleichen.
     /// </summary>
-    internal Bergtour BeginneFern(IReadOnlyList<Kletterer> leute, Route r, DateOnly tag, Zielgewicht ziel, Zufall wurf, bool frei = false, bool kennt = true, IReadOnlyDictionary<int, System.Text.Json.Nodes.JsonObject>? koerper = null, IReadOnlyList<Zielgewicht>? gewicht = null)
+    internal Bergtour BeginneFern(IReadOnlyList<Kletterer> leute, Route r, DateOnly tag, Zielgewicht ziel, Zufall wurf, bool frei = false, bool kennt = true, IReadOnlyDictionary<int, System.Text.Json.Nodes.JsonObject>? koerper = null, IReadOnlyList<Zielgewicht>? gewicht = null, bool ohneSeil = false)
     {
-        Wuerfel = wurf; foreach (var k in leute) Kartei.Leihe(k); var nr = leute.Select(k => k.Nummer).ToArray(); foreach (int i in nr) { SetzeKoerper(i, koerper?.GetValueOrDefault(i)); Welt!.Vergiss(i); } var (auf, ab) = Wege(r); var g = Gruppe(nr, auf, ab, tag, ziel, frei, kennt); if (gewicht is not null) for (int i = 0; i < nr.Length; i++) g.Leute[i].Ziel = gewicht[i];
+        Wuerfel = wurf; foreach (var k in leute) Kartei.Leihe(k); var nr = leute.Select(k => k.Nummer).ToArray(); foreach (int i in nr) { SetzeKoerper(i, koerper?.GetValueOrDefault(i)); Welt!.Vergiss(i); } var (auf, ab) = Wege(r); var g = Gruppe(nr, auf, ab, tag, ziel, frei, kennt); if (gewicht is not null) for (int i = 0; i < nr.Length; i++) g.Leute[i].Ziel = gewicht[i]; if (ohneSeil) foreach (var l in g.Leute) l.Geher.Ausstattung[Teil.Seil] = null;
         int gipfel = Gelaende!.OrteAmFeld(auf.Stellen[^1].FeldBis).FirstOrDefault(o => Gelaende.Orte[o].Art == "gipfel", -1);
         var t = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, new Tourverlauf { Gegend = Gelaende.Ordner, Beginn = tag, BeginnUhr = g.Beginn.TimeOfDay.TotalHours, Ausgangspunkt = auf.Stellen[0].FeldVon, FreiGeplant = frei, Zielgipfel = gipfel < 0 ? null : gipfel, Ziellinie = r.Id }, Wuerfel)
-        { InDerWand = InDerWand, Eintragen = TrageLinieEin, Nutzt = NutzeAb, NutztFern = Blatt is null ? null : Abnutzung, NutztNachts = NutzeNachts, Rettung = Teamdienst(), SteinVon = SteinVon, Umweg = Umweg, AndereWegeHinunter = AndereWegeHinunter };
+        { InDerWand = InDerWand, Eintragen = TrageLinieEin, Nutzt = NutzeAb, NutztFern = Blatt is null ? null : Abnutzung, NutztNachts = NutzeNachts, Rettung = Ferndienst(), SteinVon = SteinVon, Umweg = Umweg, AndereWegeHinunter = AndereWegeHinunter };
         double andere = AndereAmTag(r, tag); if (andere > 0) t.AndereJeTag = _ => andere; t.Beginne(g); return t;
     }
     /// <summary>Gruppen, die an einem schönen Tag außer ihnen auf dieser Route sind. ANNAHME: Außerhalb der Saison ein Zehntel, und je schwerer die Route, desto weniger, wie bei den Hobbygruppen.</summary>
@@ -66,6 +66,8 @@ public sealed partial class Spielkern
     {
         double schwer = Teamregeln.Schwere(Math.Max(r.WertFels, r.WertEis)); return schwer <= 0 ? 0 : Teamregeln.Los(r.Ziel, tag.Year).Gruppen * schwer * (Teamregeln.Saison(Welt!.Zone, tag.Month, Welt.InDerKarriere) ? 1 : .1);
     }
+    /// <summary>Wie bei fremden Teams, nur dass ferne Leute zur Welt gehören: Sie zahlen ihre Rettung selbst (P151), und wer gerettet oder zurückgelassen wurde, vergisst es nicht (P130, Anfrage 57).</summary>
+    private Notfall.Notfalldienst Ferndienst() => new(Notfallregeln, Rettungsdienst) { Bezahlt = Einsaetze.Add, Merkt = Berganlaesse.Add, Denkt = (wer, zu, vertrauen, sympathie) => Beziehungen.Aendere(wer, zu, vertrauen, sympathie), Bleibt = t => Verschollene.Dazu(t), Vorbei = KommtVorbei };
     /// <summary>Die Tour ist vorbei, ihre Leute sind hier nicht mehr zu Gast.</summary>
     internal void BeendeFern(IReadOnlyList<Kletterer> leute) { foreach (var k in leute) { Kartei.Zurueck(k.Nummer); _koerper.Remove(k.Nummer); Welt?.Vergiss(k.Nummer); } Fernblick?.Vergiss(); Fernblick?.Raeume(); }
 }
@@ -95,6 +97,6 @@ public sealed partial class Spielkern
     internal Bergtour NimmFern(System.Text.Json.Nodes.JsonObject tour, IReadOnlyList<int> leute, Spielkern blatt, Zufall wurf)
     {
         foreach (int nr in leute) _koerper[nr] = MountainMaster.Kern.Koerper.Laden(blatt.Koerper(nr).Speichern(), Kartei[nr], Koerperregeln);
-        var t = Entscheiden.Bergtour.Laden(tour, Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, wurf, (nr, a) => Geher(nr, a), Eigenschaften); (t.InDerWand, t.Eintragen, t.Nutzt, t.NutztNachts, t.Rettung, t.SteinVon) = (InDerWand, TrageLinieEin, NutzeAb, NutzeNachts, Teamdienst(), SteinVon); return t;
+        var t = Entscheiden.Bergtour.Laden(tour, Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, wurf, (nr, a) => Geher(nr, a), Eigenschaften); (t.InDerWand, t.Eintragen, t.Nutzt, t.NutztNachts, t.Rettung, t.SteinVon) = (InDerWand, TrageLinieEin, NutzeAb, NutzeNachts, Ferndienst(), SteinVon); return t;
     }
 }

@@ -5,7 +5,7 @@ namespace MountainMaster.Kern.Karriere.Planung;
 // Mitkommen und absagen (WM3.4: P84, P149, P233, P235, P247, P298)
 public sealed partial class Planungsthema
 {
-    private void VerbindeMitkommen() => K.Fragen.BeiAntwort("planung/mitkommen", (f, wahl) => { int i = f.Angabe.LastIndexOf('|'); Antworte(K.Spieler, f.Von, f.Angabe[..i], f.Angabe[(i + 1)..], f.Zahl, new Zusage(wahl == 0, wahl == 0 ? Neingrund.Keiner : Neingrund.AnderePlaene)); });
+    private void VerbindeMitkommen() => K.Fragen.BeiAntwort("planung/mitkommen", (f, wahl) => { int i = f.Angabe.LastIndexOf('|'); if (wahl == 0 && K.Fahrten.Finde((int)f.Zahl) is { Stand: Fahrtstand.Geplant } neu && !neu.Leute.Contains(K.Spieler)) MachtFrei(neu.Abreise, neu.Rueckkehr); Antworte(K.Spieler, f.Von, f.Angabe[..i], f.Angabe[(i + 1)..], f.Zahl, new Zusage(wahl == 0, wahl == 0 ? Neingrund.Keiner : Neingrund.AnderePlaene)); });
 
     // ---- Wann einer Ja sagt (P298) ---------------------------------------------------------------------------------------------------------------
 
@@ -33,12 +33,21 @@ public sealed partial class Planungsthema
     {
         var f = K.Fahrten.Finde((int)zahl); string route = f is not null && f.Ziel == ziel ? f.Route : ""; var art = f?.Art ?? K.Regeln.Fahrtart(ziel); int leute = Math.Max(2, f?.Leute.Count ?? 2); var m = WasSagtEr(wer, fragt, ziel, route, von, bis, art, leute, true);
         // Er hat schon etwas vor. Ist das Neue wirklich größer, überlegt er es sich noch einmal (P227)
-        if (m.Nein == Neingrund.AnderePlaene && !SelbstDran(wer) && K.Fahrten.Laufende(wer) is null && K.Fahrten.Von(wer).Where(x => x.Abreise < bis && von < x.Rueckkehr).ToArray() is { Length: 1 } alt && WasSagtEr(wer, fragt, ziel, route, von, bis, art, leute, false) is { Ja: true } ja)
-        {
-            var a = BesseresAngebot(wer, alt[0], ziel, route, Braucht(wer, ziel, art, leute, von, Math.Max(1, Tag(bis) - Tag(von)))); if (a == Angebotsantwort.Wechselt) { SpringtAb(wer, alt[0]); m = ja; } else if (a == Angebotsantwort.BleibtWortGegeben) K.Beziehungen.HaeltWort(wer, alt[0].Leiter, true, alt[0].Nr);
-        }
-        if (!SelbstDran(wer) || m.Nein is Neingrund.Verletzt or Neingrund.AnderePlaene or Neingrund.DarfNicht) { Antworte(wer, fragt, ziel, antwort, zahl, new Zusage(m.Ja, m.Nein)); return; } FrageSpieler(wer, fragt, ziel, route, von, bis, art, leute, antwort, zahl, m);
+        if (m.Nein == Neingrund.AnderePlaene) m = TrotzPlan(wer, fragt, ziel, route, von, bis, art, leute);
+        if (!SelbstDran(wer) || m.Nein is Neingrund.Verletzt or Neingrund.DarfNicht || m.Nein == Neingrund.AnderePlaene && ImWeg(wer, von, bis) is null) { Antworte(wer, fragt, ziel, antwort, zahl, new Zusage(m.Ja, m.Nein)); return; } FrageSpieler(wer, fragt, ziel, route, von, bis, art, leute, antwort, zahl, m);
     }
+
+    /// <summary>Was er dafür absagen müsste. Nichts, wenn er da schon unterwegs ist, denn von dort springt keiner ab.</summary>
+    private Fahrt[]? ImWeg(int wer, DateOnly von, DateOnly bis) { var l = K.Fahrten.Von(wer).Where(x => x.Abreise < bis && von < x.Rueckkehr).ToArray(); return l.All(x => x.Stand == Fahrtstand.Geplant) ? l : null; }
+    /// <summary>Er hat schon etwas vor. Andere sagen das Alte ab, wenn das Neue wirklich größer ist (P227). Der Spieler sagt nichts ab, seine Figur sagt nur, was sie täte.</summary>
+    private Mitkommer TrotzPlan(int wer, int fragt, string ziel, string route, DateOnly von, DateOnly bis, Fahrtart art, int leute, List<(int Wer, Fahrt Alt)>? spaeter = null)
+    {
+        var nein = new Mitkommer(wer, false, Neingrund.AnderePlaene, Jagrund.Keiner); if (ImWeg(wer, von, bis) is not { Length: 1 } alt || WasSagtEr(wer, fragt, ziel, route, von, bis, art, leute, false) is not { Ja: true } ja) return nein;
+        var a = BesseresAngebot(wer, alt[0], ziel, route, Braucht(wer, ziel, art, leute, von, Math.Max(1, Tag(bis) - Tag(von)))); if (SelbstDran(wer)) return a == Angebotsantwort.Wechselt ? ja : nein;
+        if (a == Angebotsantwort.Wechselt) { if (spaeter is null) SpringtAb(wer, alt[0]); else spaeter.Add((wer, alt[0])); return ja; } if (a == Angebotsantwort.BleibtWortGegeben) K.Beziehungen.HaeltWort(wer, alt[0].Leiter, true, alt[0].Nr); return nein;
+    }
+    /// <summary>Der Spieler hat zugesagt, obwohl er da schon etwas vorhatte. Das Alte sagt er damit ab.</summary>
+    private void MachtFrei(DateOnly von, DateOnly bis) { foreach (var f in ImWeg(K.Spieler, von, bis) ?? Array.Empty<Fahrt>()) if (f.Stand == Fahrtstand.Geplant) SpringtAb(K.Spieler, f); }
 
     private void Antworte(int wer, int fragt, string ziel, string antwort, long zahl, Zusage z) { K.Vormerkliste.Merke(K.Heute, antwort, wer, zahl, z.Ja ? "ja" : "nein"); Melde(z.Ja ? new Zugesagt(wer, fragt, ziel) : new Abgesagt(wer, fragt, ziel, z.Grund)); }
 
@@ -50,11 +59,19 @@ public sealed partial class Planungsthema
     /// <summary>Wen er fragt: zuerst den Menschen, mit dem er zusammen ist, dann seinen festen Seilpartner, dann die, die er am liebsten mag, dann Freunde von Freunden, wenn er denen vertraut. Mit genug Ansehen hören auch Fremde aus dem eigenen Land zu.</summary>
     private IEnumerable<int> Fragbare(int wer, string ziel = "")
     {
-        var schon = new HashSet<int> { wer }; var l = K.Beziehungen.Bekannte(wer).OrderByDescending(x => (K.Beziehungen.PartnerNummer(wer) == x ? 2000 : 0) + (K.Kern.Seilpartner.Fest(wer, x) || K.Leute.PartnerAmAnfang(wer) == x ? 1000 : 0) + K.Beziehungen.Sympathie(wer, x)).ThenBy(x => x).ToArray(); foreach (int x in l) if (schon.Add(x)) yield return x;
-        foreach (int x in l.Take(5)) if (K.Beziehungen.Vertrauen(x, wer) >= 50) foreach (int y in K.Beziehungen.Bekannte(x).OrderByDescending(y => K.Beziehungen.Sympathie(x, y)).ThenBy(y => y).Take(5)) if (schon.Add(y) && ErreichbarTrotzMauer(wer, y)) yield return y;
+        var schon = new HashSet<int> { wer }; var l = K.Beziehungen.Bekannte(wer).OrderByDescending(x => (K.Beziehungen.PartnerNummer(wer) == x ? 2000 : 0) + (K.Kern.Seilpartner.Fest(wer, x) || K.Leute.PartnerAmAnfang(wer) == x ? 1000 : 0) + 0).ThenByDescending(x => K.Leute.Charakterpunkte(wer, x)).ThenByDescending(x => K.Beziehungen.Sympathie(wer, x)).ThenBy(x => x).ToArray(); foreach (int x in l) if (schon.Add(x)) yield return x;
+        foreach (int x in l.OrderByDescending(x => K.Beziehungen.Sympathie(wer, x)).ThenBy(x => x).Take(5)) if (K.Beziehungen.Vertrauen(x, wer) >= 50) foreach (int y in K.Beziehungen.Bekannte(x).OrderByDescending(y => K.Beziehungen.Sympathie(x, y)).ThenBy(y => y).Take(5).OrderByDescending(y => K.Leute.Charakterpunkte(wer, y))) if (schon.Add(y) && ErreichbarTrotzMauer(wer, y)) yield return y;
         // Wer eine Genehmigung hat, bekommt Post von Leuten, die dorthin wollen und es nicht selbst leiten können (P235)
         if (_sucht.TryGetValue(ziel, out var s)) foreach (int y in s.ToArray()) if (schon.Add(y) && ErreichbarTrotzMauer(wer, y)) yield return y;
-        double gehoer = K.Ruhm.Gehoer(wer); if (gehoer < 300) yield break; string land = Wer(wer).Land; if (_landsleute.GetValueOrDefault(land) is not { Count: > 0 } zufall) yield break; for (int i = 0; i < 4; i++) { int y = zufall[(int)Wuerfel.RandRange(zufall.Count)]; if (K.Bestand.Lebt(y) && schon.Add(y) && K.Ruhm.Ansehen(y) < (gehoer >= 1000 ? double.MaxValue : 1000)) yield return y; }
+        double gehoer = K.Ruhm.Gehoer(wer); if (gehoer < 300) yield break; string land = Wer(wer).Land; if (_landsleute.GetValueOrDefault(land) is { Count: > 0 } zufall) for (int i = 0; i < 4; i++) { int y = zufall[(int)Wuerfel.RandRange(zufall.Count)]; if (K.Bestand.Lebt(y) && schon.Add(y) && HoertZu(y, gehoer, true)) yield return y; }
+        // Ab Ansehen 1.000 auch im Ausland alle unter 3.000, ab 3.000 jeder (P84)
+        if (gehoer < 1000) yield break; for (int i = 0; i < 4; i++) { int y = Irgendwer(); if (y > 0 && schon.Add(y) && ErreichbarTrotzMauer(wer, y) && HoertZu(y, gehoer, Wer(y).Land == land)) yield return y; }
+    }
+    private bool HoertZu(int fremder, double gehoer, bool land) { if (gehoer >= 3000) return true; double a = K.Ruhm.Ansehen(fremder); return gehoer >= 1000 && (land || a < 3000) || gehoer >= 300 && land && a < 1000; }
+    /// <summary>Irgendjemand auf der Welt, 0 wenn es keinen gibt.</summary>
+    private int Irgendwer()
+    {
+        int n = 0; foreach (var l in _landsleute.Values) n += l.Count; if (n == 0) return 0; int i = (int)Wuerfel.RandRange(n); foreach (var land in _landsleute.OrderBy(x => x.Key, StringComparer.Ordinal)) { if (i < land.Value.Count) return land.Value[i] is var y && K.Bestand.Lebt(y) ? y : 0; i -= land.Value.Count; } return 0;
     }
     /// <summary>Kletterer aus der Sowjetunion und China erreicht bis 1989 niemand von außen (P83).</summary>
     private bool ErreichbarTrotzMauer(int a, int b) => Wer(a).Land == Wer(b).Land || !Startregeln.Staatskader(Wer(b).Land, K.Heute.Year) && !Startregeln.Staatskader(Wer(a).Land, K.Heute.Year);
@@ -72,24 +89,38 @@ public sealed partial class Planungsthema
     /// </summary>
     private bool Trommle(int wer, Denkstand k, Planstand p)
     {
-        var b = R.Berg(p.Ziel); var art = Art(b); var r = Route(p.Ziel, p.Route); var ab = Datum(p.Ab); int soll = Soll(b); var reise = K.Zeit.Reise(wer, p.Ziel, ab); var bis = ab.AddDays(reise.TageHin + p.Tage + reise.TageZurueck); bool allein = WillAllein(wer, k, p); var team = new List<int> { wer }; int gefragt = 0; bool spieler = false, nurFrauen = NurFrauen(wer, k, p); var alte = new List<int>();
+        var b = R.Berg(p.Ziel); var art = Art(b); var r = Route(p.Ziel, p.Route); var ab = Datum(p.Ab); int soll = Soll(b); var reise = K.Zeit.Reise(wer, p.Ziel, ab); var bis = ab.AddDays(reise.TageHin + p.Tage + reise.TageZurueck); bool allein = WillAllein(wer, k, p); var team = new List<int> { wer }; int gefragt = 0; bool spieler = false, nurFrauen = NurFrauen(wer, k, p); var alte = new List<int>(); var wechsel = new List<(int Wer, Fahrt Alt)>();
         if (!allein) foreach (int x in Fragbare(wer, p.Ziel))
         {
-            if (team.Count >= soll || gefragt >= R.GefragtHoechstens) break; if (nurFrauen && !Wer(x).Frau || !GutGenug(wer, x, b, r) || !K.Fahrten.Frei(x, ab, bis)) continue; if (K.Leute.NimmtFrauMit(wer, x, b.Expedition, team.Any(t => R.Hat(Wesen(t), "feminist"))) == Frauenantwort.Nein) { K.Leute.FrauAbgelehnt(wer, x, team); continue; } gefragt++; if (b.Expedition && K.Ruhm.Stand(x) == Karrierestand.Halbrente) alte.Add(x);
-            if (SelbstDran(x)) { spieler = true; continue; } var m = WasSagtEr(x, wer, p.Ziel, p.Route, ab, bis, art, soll, false); if (!m.Ja) { Melde(new Abgesagt(x, wer, p.Ziel, m.Nein)); continue; }
+            if (team.Count >= soll || gefragt >= R.GefragtHoechstens) break; if (nurFrauen && !Wer(x).Frau || !GutGenug(wer, x, b, r)) continue; bool frei = K.Fahrten.Frei(x, ab, bis);
+            // Wer schon etwas vorhat, wird nur für etwas Großes gefragt (P227). Die eigene Figur entscheidet das selbst
+            if (!frei && (p.Gewicht < Zielgewicht.Gross && !SelbstDran(x) || ImWeg(x, ab, bis) is null)) continue; if (K.Leute.NimmtFrauMit(wer, x, b.Expedition, team.Any(t => R.Hat(Wesen(t), "feminist"))) == Frauenantwort.Nein) { K.Leute.FrauAbgelehnt(wer, x, team); continue; } gefragt++; if (b.Expedition && K.Ruhm.Stand(x) == Karrierestand.Halbrente) alte.Add(x);
+            if (SelbstDran(x)) { spieler = true; continue; } var m = frei ? WasSagtEr(x, wer, p.Ziel, p.Route, ab, bis, art, soll, false) : TrotzPlan(x, wer, p.Ziel, p.Route, ab, bis, art, soll, wechsel); if (!m.Ja) { Melde(new Abgesagt(x, wer, p.Ziel, m.Nein)); continue; }
             team.Add(x); Melde(new Zugesagt(x, wer, p.Ziel));
         }
         if (team.Count < Mindestens(b, p) && !allein) { if (spieler && team.Count == 1 && !b.Expedition) { FrageObZweiter(wer, p, ab, bis); return true; } return false; }
-        if (team.Count > 1 && !b.Expedition && r is not null && team.Max(t => Luft(Geschaetzt(wer, t), r.Route)) < 0) return false; if (K.Fahrten.Plane(new Fahrtplan(Kennung, art, p.Ziel, p.Route, wer, team, ab, p.Tage)) is not { Fahrt: { } f }) return false;
+        if (team.Count > 1 && !b.Expedition && r is not null && team.Max(t => Luft(Geschaetzt(wer, t), r.Route)) < R.ProjektLuftAb) return false;
+        // Abgesprungen wird erst, wenn das Team steht
+        foreach (var (x, alt) in wechsel) if (alt.Stand == Fahrtstand.Geplant) SpringtAb(x, alt); if (K.Fahrten.Plane(new Fahrtplan(Kennung, art, p.Ziel, p.Route, wer, team, ab, p.Tage) { Stil = StilFuer(wer, k, p, team.Count) }) is not { Fahrt: { } f }) return false;
         p.Fahrt = f.Nr; Notiere(f, p.Nr, p.Art, p.Verschoben); Beitraege(f); foreach (int x in alte) Melde(new Eingeladen(x, wer, f.Nr)); if (spieler && K.SpielerLebt && f.Leute.Count < (b.Expedition ? soll : 4) && Tag(ab) > HeuteNr + 1) Frage(K.Spieler, wer, p.Ziel, ab, f.Rueckkehr, "planung/dazu", f.Nr); return true;
     }
     /// <summary>Eine Expedition nur mit Frauen (P274): weil sie davon träumt oder weil ein Leiter sie abgelehnt hat.</summary>
     private bool NurFrauen(int wer, Denkstand k, Planstand p) => p.Art == Vorhabenart.Traum && k.Traum is { } t && (R.Ziel(t.Nr).Suche.Wie & Zielart.Frauenteam) != 0 || R.Berg(p.Ziel).Expedition && K.Leute.WillFrauenexpedition(wer);
     private int Mindestens(Bergblick b, Planstand p) => b.Expedition ? b.Hoehe >= 7000 ? 4 : 3 : 2;
+    /// <summary>Welche seiner Ziele diese Tour erfüllen könnte, wenn sie so geklettert wird, wie das Ziel es verlangt.</summary>
+    private IEnumerable<Zielsuche> ZieleDort(int wer, Denkstand k, Planstand p)
+    {
+        if (Route(p.Ziel, p.Route) is not { } r) yield break; var b = R.Berg(p.Ziel); foreach (var v in k.Kleine.Prepend(p.Art == Vorhabenart.Traum ? k.Traum : null).OfType<Vorsatzstand>()) { var s = R.Ziel(v.Nr).Suche; if (s.AmBerg && (v.Berg.Length == 0 || v.Berg == p.Ziel) && PasstBerg(wer, s, b) && r.Stufe >= s.StufeAb && r.Stufe <= s.StufeBis && r.Route.Fels >= s.FelsAb && r.Route.Hoehenmeter >= s.HmAb && (s.Wand.Length == 0 || s.Wand.Any(x => p.Route.Contains(x, StringComparison.Ordinal)))) yield return s; }
+    }
+    /// <summary>Wer sich etwas frei oder ohne Seil vorgenommen hat, klettert es auch so (Anfrage 67). Frei geht nur, wer die schwerste Stelle ohne Haken schaffen kann.</summary>
+    private Kletterstil StilFuer(int wer, Denkstand k, Planstand p, int leute)
+    {
+        if (R.Berg(p.Ziel).Expedition || Route(p.Ziel, p.Route) is not { } r) return Kletterstil.Ueblich; var wie = Zielart.Egal; foreach (var s in ZieleDort(wer, k, p)) wie |= s.Wie; double luft = Luft(Kraefte(wer), r.Route); return leute == 1 && (wie & Zielart.OhneSeil) != 0 && luft >= 2 ? Kletterstil.OhneSeil : (wie & (Zielart.Frei | Zielart.OhneSeil)) != 0 && luft >= 0 ? Kletterstil.Frei : Kletterstil.Ueblich;
+    }
     /// <summary>Allein geht nur, wer es mag und wem es nicht zu gefährlich ist, oder wenn sein Ziel genau das verlangt.</summary>
     private bool WillAllein(int wer, Denkstand k, Planstand p)
     {
-        var w = Wesen(wer); if (R.Hat(w, "nie allein") || R.Berg(p.Ziel).Expedition && p.Art != Vorhabenart.Traum) return false; bool ziel = p.Art == Vorhabenart.Traum && k.Traum is { } t && (R.Ziel(t.Nr).Suche.Wie & (Zielart.Allein | Zielart.OhneSeil)) != 0; if (!ziel && !R.Hat(w, "mag allein")) return false; if (Route(p.Ziel, p.Route) is not { } r) return false; var kraft = Kraefte(wer); double luft = Luft(kraft, R.Berg(p.Ziel), r.Route); return (ziel || luft >= 2) && R.Gefahr(luft, R.Berg(p.Ziel).Hoehe, kraft.Hoehe, !r.Route.Bekannt, r.Route.Gefahr, false, true, false) <= Grenze(wer, w, p.Gewicht);
+        var w = Wesen(wer); if (R.Hat(w, "nie allein") || R.Berg(p.Ziel).Expedition && p.Art != Vorhabenart.Traum) return false; bool ziel = p.Art == Vorhabenart.Traum && k.Traum is { } t && (R.Ziel(t.Nr).Suche.Wie & (Zielart.Allein | Zielart.OhneSeil)) != 0 || ZieleDort(wer, k, p).Any(s => (s.Wie & (Zielart.Allein | Zielart.OhneSeil)) != 0 && (s.Wie & Zielart.Winter) == 0); if (!ziel && !R.Hat(w, "mag allein")) return false; if (Route(p.Ziel, p.Route) is not { } r) return false; var kraft = Kraefte(wer); double luft = Luft(kraft, R.Berg(p.Ziel), r.Route); return (ziel || luft >= 2) && R.Gefahr(luft, R.Berg(p.Ziel).Hoehe, kraft.Hoehe, !r.Route.Bekannt, r.Route.Gefahr, false, true, false) <= Grenze(wer, w, p.Gewicht);
     }
 
     /// <summary>Wer was zahlt (P149): Freunde teilen. Ein Mentor nimmt seinen Schützling umsonst mit. Rechte an der Geschichte werden vorher ausgemacht (P294).</summary>

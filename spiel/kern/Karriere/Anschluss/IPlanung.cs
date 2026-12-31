@@ -127,7 +127,10 @@ public interface IPlanung
     /// <summary>Eine Linie kommt auf die Merkliste oder wird gestrichen, höchstens zehn (P219).</summary>
     void MerkeLinie(int wer, string ziel, string route, bool streichen = false) { }
     /// <summary>Plant eine Tour so wie vorgeschlagen und fragt die Leute. Der Spieler darf alles planen, auch wovon seine Figur abrät. Gibt die Fahrt oder nichts, wenn schon er selbst nicht kann.</summary>
-    Fahrt? Plane(int wer, Tourvorschlag t) => null;
+    /// <param name="ohneHeimreise">Danach bleibt er erst einmal dort (P226).</param>
+    Fahrt? Plane(int wer, Tourvorschlag t, bool ohneHeimreise = false) => null;
+    /// <summary>Bitte: Wer nach einer Tour dort geblieben ist, fährt jetzt heim.</summary>
+    void FahrHeim(int wer) { }
     /// <summary>
     /// Fragt ihn wirklich. Die Antwort kommt über <paramref name="antwort"/>, bei anderen sofort, beim Spieler erst, wenn er entschieden hat. Sagt er zu, muss der Fragende ihn
     /// noch selbst auf die Fahrt setzen.

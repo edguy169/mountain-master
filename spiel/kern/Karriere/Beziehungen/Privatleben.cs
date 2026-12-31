@@ -517,7 +517,7 @@ public sealed partial class Beziehungsthema
         int tage = Z.UrlaubTage; (Z.UrlaubBis, Z.UrlaubTage) = (0, 0); if (!HabPartner || tage == 0) return;
         // Jeder Tag zählt wie ein freier Tag auf der Stufe Gut, egal wie man zuhause lebt
         var h = K.Geld.Haushalt(K.Spieler); K.Leute.Erholt(K.Spieler, tage * Math.Max(0, D.FreiGut / Math.Max(1.0, h.VerfassungFrei) - 1));
-        GemeinsameZeit(tage);
+        GemeinsameZeit(tage); foreach (int w in new[] { K.Spieler, Er }) if (w > 0) K.Leute.UrlaubZuZweit(w);
         if (Z.ReiseBis > 0 && tage >= D.Urlaub.Versprochen) { Z.ReiseBis = 0; HaeltWort(K.Spieler, Er, true); }
         Schreibe(Er, TextRef.Von("karriere_beziehungen.schoener_urlaub", ("wer", Name(Er))));
     }

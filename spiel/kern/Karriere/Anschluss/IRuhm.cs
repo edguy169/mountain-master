@@ -4,7 +4,7 @@ namespace MountainMaster.Kern.Karriere;
 public enum Karrierestand : byte { Aktiv, Halbrente, Rente }
 
 /// <summary>Was in der Chronik steht (P211).</summary>
-public enum Chronikart : byte { Erstbesteigung, NeueRoute, ErsteImWinter, ErsterAllein, ErsteOhneFlasche, ErsteFrau, ErsterAusDemLand, Schnellste, Ueberschreitung, Direttissima, ErsteFrei, ErsterAlpinstil, Sammelziel, HoechsterPunkt }
+public enum Chronikart : byte { Erstbesteigung, NeueRoute, ErsteImWinter, ErsterAllein, ErsteOhneFlasche, ErsteFrau, ErsterAusDemLand, Schnellste, Ueberschreitung, Direttissima, ErsteFrei, ErsterAlpinstil, Sammelziel, HoechsterPunkt, Juengster, Aeltester }
 
 /// <param name="Wer">Alle Beteiligten nach Nummer. Leer bei allem vor 1963 von Leuten, die nicht im Bestand stehen, dann steht der Name in <paramref name="Name"/>.</param>
 public sealed record Chronikeintrag(DateOnly Tag, Chronikart Art, string Ziel, string Route, IReadOnlyList<int> Wer, string Name = "")
@@ -27,7 +27,29 @@ public enum Tourausgang : byte { Oben, Umgekehrt, Verschwunden }
 /// <param name="Hoechster">Höchster Punkt in Metern, 0 wenn man ihn nicht weiß.</param>
 /// <param name="Stunden">Stunden hinauf, 0 wenn man es nicht weiß.</param>
 /// <param name="Wert">Was sie für das Ansehen wert war, vor dem Aufteilen im Team.</param>
-public sealed record Toureintrag(DateOnly Tag, string Ziel, string Route, int Leiter, IReadOnlyList<int> Oben, IReadOnlyList<int> Dabei, IReadOnlyList<int> Tote, Tourausgang Ausgang, int Art, bool Expedition, bool Winter, bool Flaschen, bool Frei, bool Drama, double Hoechster, double Stunden, double Wert);
+public sealed record Toureintrag(DateOnly Tag, string Ziel, string Route, int Leiter, IReadOnlyList<int> Oben, IReadOnlyList<int> Dabei, IReadOnlyList<int> Tote, Tourausgang Ausgang, int Art, bool Expedition, bool Winter, bool Flaschen, bool Frei, bool Drama, double Hoechster, double Stunden, double Wert)
+{
+    /// <summary>Wer mit zum höchsten Punkt ging, auch wenn es nicht bis oben reichte.</summary>
+    public IReadOnlyList<int> Gipfelteam { get; init; } = Array.Empty<int>();
+    /// <summary>Wer von ihnen als Hochträger dabei war.</summary>
+    public IReadOnlyList<int> Hochtraeger { get; init; } = Array.Empty<int>();
+    /// <summary>So viele Bohrhaken haben sie gesetzt, bei fernen Expeditionen weiß man es nicht, dann 0.</summary>
+    public double Bohrhaken { get; init; }
+    /// <summary>War es eine Überschreitung (P316)? Die anderen Gipfel stehen in <see cref="Weitere"/>, bei einem einzelnen Berg ist die Liste leer.</summary>
+    public bool Ueberschreitung { get; init; }
+    public IReadOnlyList<string> Weitere { get; init; } = Array.Empty<string>();
+    /// <summary>Wer gerettet werden musste, und wer ihm half.</summary>
+    public IReadOnlyList<int> Gerettet { get; init; } = Array.Empty<int>();
+    public IReadOnlyList<int> Retter { get; init; } = Array.Empty<int>();
+    /// <summary>Welche Rollen jemand auf dieser Tour hatte (P32).</summary>
+    public IReadOnlyList<Chronikrolle> Rollen(int wer)
+    {
+        var l = new List<Chronikrolle>(); if (!Oben.Contains(wer) && !Dabei.Contains(wer)) { if (Retter.Contains(wer)) l.Add(Chronikrolle.Retter); return l; }
+        if (Leiter == wer) l.Add(Chronikrolle.Leiter); if (Gipfelteam.Contains(wer)) l.Add(Chronikrolle.Gipfelteam); if (Hochtraeger.Contains(wer)) l.Add(Chronikrolle.Hochtraeger); if (Retter.Contains(wer)) l.Add(Chronikrolle.Retter); if (l.Count == 0) l.Add(Chronikrolle.Team); return l;
+    }
+}
+/// <summary>Als was jemand in der Chronik steht (P32).</summary>
+public enum Chronikrolle : byte { Leiter, Gipfelteam, Hochtraeger, Team, Retter }
 
 /// <summary>Eine Leistung, von der sein Ansehen kommt (P86).</summary>
 /// <param name="Ansehen">Sein Anteil am Wert der Tour.</param>
@@ -102,7 +124,11 @@ public sealed record Vermarktungsweg(int FahrtNr, string Ziel, string Route, Dat
 /// <param name="Fertig">Von 0 bis 1.</param>
 /// <param name="VertragNr">Der Vertrag bei Verlag, Zeitung oder Sender, 0 ohne.</param>
 /// <param name="Resttage">So viele Tage fehlen noch.</param>
-public sealed record Vermarktungsarbeit(long Nr, int FahrtNr, string Ziel, Vermarktung Was, DateOnly Seit, DateOnly? Bis, double Fertig, int VertragNr, double Resttage);
+public sealed record Vermarktungsarbeit(long Nr, int FahrtNr, string Ziel, Vermarktung Was, DateOnly Seit, DateOnly? Bis, double Fertig, int VertragNr, double Resttage)
+{
+    /// <summary>So viele Tage oder Abende steckt er insgesamt hinein, beim Film keine.</summary>
+    public double Tage { get; init; }
+}
 /// <summary>Ein Buch oder ein Film über eine Tour in dieser Welt.</summary>
 /// <param name="Ankommen">0,7 schlecht, 1 normal, 1,5 sehr gut, 3 ein Bestseller (P143).</param>
 public sealed record Buchangabe(int Wer, int FahrtNr, string Ziel, DateOnly Tag, bool Film, TextRef Titel, double Ankommen, int Einnahmen);
@@ -194,6 +220,8 @@ public interface IRuhm
     IReadOnlyList<Nachfolger> Nachfolger => Array.Empty<Nachfolger>();
     /// <summary>Bitte: Der Spieler hört auf. Danach geht es mit <c>Weiterspielen</c> weiter. Gibt nein, wenn er noch unterwegs ist.</summary>
     bool HoereAuf() => false;
+    /// <summary>Mit Kindern findet er keinen Traum mehr, der ihm nicht zu gefährlich ist. Dann geht er in Halbrente (P269).</summary>
+    void FindetKeinenTraum(int wer) { }
 
     // News und Post (P194)
     /// <summary>Alle Ausgaben der Zeitung, die der Spieler schon bekommen hat, die neueste zuletzt.</summary>
@@ -230,6 +258,8 @@ public sealed record BekannterGeworden(int Wer, Bekanntheit Stufe) : Meldung;
 /// <summary>Der Spieler hat aufgehört oder ist tot, der Rückblick auf seine Karriere liegt bereit (P22).</summary>
 public sealed record KarriereVorbei(int Wer) : Meldung;
 public sealed record KarriereGeaendert(int Wer, Karrierestand Alt, Karrierestand Neu) : Meldung;
+/// <summary>Eine Arbeit ist fertig, so viele Tage oder Abende hat sie gekostet.</summary>
+public sealed record VermarktungFertig(int Wer, Vermarktung Was, double Tage) : Meldung;
 /// <param name="Kennung">buch oder film, dahinter die Nummer der Fahrt.</param>
 public sealed record BuchErschienen(int Wer, string Kennung) : Meldung;
 /// <summary>Jemand, der verschwunden war, ist gefunden worden (P308).</summary>

@@ -106,6 +106,14 @@ public static class BeziehungenTests
     }
 
     [Pruefung]
+    public static void Zu_zweit_leitet_man_niemanden()       // FIX-11 Punkt 1
+    {
+        var (k, _) = Beziehungsprobe.Welt(); var l = k.Fremde(10); var b = k.Beziehungen; foreach (int w in l) k.Mit(w); int paare = 0;
+        for (int p = 0; p < 10; p += 2) if (Enumerable.Range(0, 5).Count(_ => k.Tour(new[] { l[p], l[p + 1] }).Leute.Count == 2) is > 0 and var zuZweit) { paare++; Ist.Gleich(Partnerruf.Keiner, b.Ruf(l[p]), $"{zuZweit} von fünf Touren zu zweit"); while (b.Ruf(l[p]) != Partnerruf.GuterLeiter && zuZweit-- > 0) for (int i = 0; i < 1;) if (k.Tour(new[] { l[p], l[p + 1], l[(p + 2) % 10] }).Leute.Count > 2) i++; Ist.Gleich(Partnerruf.GuterLeiter, b.Ruf(l[p]), "fünf Touren mit zwei anderen"); }
+        Ist.Wahr(paare > 0, "ein Paar war zu zweit unterwegs");
+    }
+
+    [Pruefung]
     public static void Entschuldigen_geht_ab_Vertrauen_vierzig()
     {
         var (k, _) = Beziehungsprobe.Welt(); var l = k.Fremde(4); var b = k.Beziehungen; foreach (int w in l) k.Mit(w);

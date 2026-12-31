@@ -78,7 +78,7 @@ public sealed partial class Planungsthema
     private Routenwahl? BesteRoute(int wer, string berg, Zielgewicht gewicht, Zielangabe? ziel = null, int eigeneArt = 0, bool auchUnbekannt = false)
     {
         if (_kopf.GetValueOrDefault(wer) is not { } k) return null; var w = Wesen(wer); var kraft = Kraefte(wer); var b = R.Berg(berg); var s = ziel?.Suche; Routenwahl? best = null; bool neu = eigeneArt == 1 || s is not null && (s.Wie & Zielart.Neu) != 0, winter = eigeneArt == 2 || s is not null && (s.Wie & (Zielart.Winter | Zielart.ErsteImWinter)) != 0, allein = s is not null && (s.Wie & (Zielart.Allein | Zielart.OhneSeil)) != 0;
-        var sinn = Sieht(wer, k, w, kraft); double ab = gewicht >= Zielgewicht.Gross ? R.ProjektLuftAb - (gewicht == Zielgewicht.Traum ? 1 : 0) : 0;
+        var sinn = Sieht(wer, k, w, kraft); double ab = R.ProjektLuftAb;      // Ein Punkt über dem eigenen Können geht, die Gefahr begrenzt den Rest (P217)
         foreach (var r in neu ? Routen(berg) : Machbar(k, berg))
         {
             if (neu && r.Route.Bekannt) continue; if (s is not null && (r.Stufe < s.StufeAb || r.Stufe > s.StufeBis || r.Route.Fels < s.FelsAb || r.Route.Hoehenmeter < s.HmAb || s.AndererWeg && r.Leichtester || s.Wand.Length > 0 && !s.Wand.Any(x => r.Route.Id.Contains(x, StringComparison.Ordinal)))) continue;
@@ -169,7 +169,17 @@ public sealed partial class Planungsthema
     /// </summary>
     private void ZiehtWeiter(Fahrt f, Bergergebnis e)
     {
-        int wer = f.Leiter; if (!K.Bestand.Lebt(wer) || !_kopf.TryGetValue(wer, out var k) || f.Art is Fahrtart.Klettergarten or Fahrtart.Abenteuer || K.Zeit.IstHausberg(wer, f.Ziel)) { return; } bool anders = k.Dort == f.Ziel; k.Dort = ""; if (NaechstesDort(wer, k, f, anders || e.Oben.Count == 0) is not { } x) return; if (SelbstDran(wer)) { FrageWeiter(f, x.Wahl, x.Ab, x.Tage, x.Kosten); return; } if (Weiter(f, x.Wahl, x.Ab, x.Tage) is null) return;
+        int wer = f.Leiter; if (f.Art is Fahrtart.Klettergarten or Fahrtart.Abenteuer) return; if (f.Leute.Contains(K.Spieler) && SelbstDran(K.Spieler) && K.SpielerLebt && f.Leiter != K.Spieler) { var vor = K.Fahrten.Von(wer).Select(x => x.Nr).ToHashSet(); LeiterZiehtWeiter(f, e); FragtMitgeher(f, e, K.Fahrten.Von(wer).FirstOrDefault(x => !vor.Contains(x.Nr))); } else LeiterZiehtWeiter(f, e);
+    }
+    /// <summary>Am Ende jeder Tour wird auch gefragt, wer nur mitgegangen ist (P226): Zieht der Leiter weiter, kann er mit, sonst überlegt er für sich selbst.</summary>
+    private void FragtMitgeher(Fahrt f, Bergergebnis e, Fahrt? weiter)
+    {
+        int ich = K.Spieler; if (weiter is { Stand: Fahrtstand.Geplant } neu && !neu.Leute.Contains(ich)) { FrageObMitWeiter(f, neu); return; }
+        if (_kopf.TryGetValue(ich, out var k) && !K.Zeit.IstHausberg(ich, f.Ziel)) FrageWeiter(f, NaechstesDort(ich, k, f, e.Oben.Count == 0));
+    }
+    private void LeiterZiehtWeiter(Fahrt f, Bergergebnis e)
+    {
+        int wer = f.Leiter; if (!K.Bestand.Lebt(wer) || !_kopf.TryGetValue(wer, out var k) || K.Zeit.IstHausberg(wer, f.Ziel)) { return; } bool anders = k.Dort == f.Ziel; k.Dort = ""; var naechstes = NaechstesDort(wer, k, f, anders || e.Oben.Count == 0); if (SelbstDran(wer)) { FrageWeiter(f, naechstes); return; } if (naechstes is not { } x) return; if (Weiter(f, x.Wahl, x.Ab, x.Tage) is null) return;
     }
 
     private (Routenwahl Wahl, DateOnly Ab, int Tage, int Kosten)? NaechstesDort(int wer, Denkstand k, Fahrt f, bool gescheitert)
@@ -180,19 +190,24 @@ public sealed partial class Planungsthema
         foreach (var b in MitBlatt)
         {
             if (b.Info.Gebiet != hier.Info.Gebiet || b.Expedition && f.Leute.Count < 2 || !Darf(wer, b, ab) || !K.Zeit.GuteMonate(b.Id).Contains(ab.Month) || K.Zeit.Sicherheit(b.Id, ab) == Unsicherheit.Krieg && !Mutig(w)) continue; bool eigenes = k.Traum?.Berg == b.Id || k.Kleine.Any(z => z.Berg == b.Id) || k.Merkliste.Any(m => m.Ziel == b.Id);
-            if (!eigenes && v < 60 || b.Id == f.Ziel && !gescheitert) continue; foreach (var r in Machbar(k, b.Id)) if ((nochmal || !(b.Id == f.Ziel && r.Route.Id == f.Route)) && Bewerte(sinn, b, r, eigenes ? Zielgewicht.Gross : gewicht, false, false, 0) is { } x) { x = x with { Gefallen = x.Gefallen * (eigenes ? 4 : 1) }; if (best is null || x.Gefallen > best.Gefallen) best = x; }
+            if (!eigenes && v < 60 || b.Id == f.Ziel && !gescheitert) continue; foreach (var r in Machbar(k, b.Id)) if ((nochmal || !(b.Id == f.Ziel && r.Route.Id == f.Route)) && Bewerte(sinn, b, r, eigenes ? Zielgewicht.Gross : gewicht, false, false, R.ProjektLuftAb) is { } x) { x = x with { Gefallen = x.Gefallen * (eigenes ? 4 : 1) }; if (best is null || x.Gefallen > best.Gefallen) best = x; }
         }
         if (best is null || best.Gefallen < 1) return null; int tage = Bergtage(best.Berg.Id, best.Route); var reise = K.Zeit.Reise(wer, best.Berg.Id, ab); var bis = ab.AddDays(tage + reise.TageZurueck + reise.TageHin); if (!Kalenderfrei(wer, k, ab, bis, 0) || !DarfFehlen(wer, ab, bis, best.Groesse >= Zielgroesse.Gross ? Zielgewicht.Gross : Zielgewicht.Normal)) return null;
         double monate = (Tag(ab) - HeuteNr + tage) / 30.4; int kosten = Math.Max(0, (int)(K.Geld.Kosten(wer, best.Berg.Id, Art(best.Berg), f.Leute.Count, ab, tage).Summe / (double)Math.Max(1, f.Leute.Count) + R.UnterwegsImMonat(best.Berg.Info.Laender[0], ab.Year) * monate)); return K.Geld.Konto(wer) - Zurueckgelegt(wer) < kosten * 1.3 + reise.Kosten / 2.0 ? null : (best, ab, tage, kosten);
     }
 
     /// <summary>Bucht das nächste Ziel gleich von hier aus. Wer nicht mehr will oder kann, fährt heim.</summary>
-    private Fahrt? Weiter(Fahrt f, Routenwahl x, DateOnly ab, int tage)
+    /// <param name="wer">Wer es vorschlägt, sonst der Leiter.</param>
+    private Fahrt? Weiter(Fahrt f, Routenwahl x, DateOnly ab, int tage, int wer = 0)
     {
-        int wer = f.Leiter; string ziel = x.Berg.Id; var reise = K.Zeit.Reise(wer, ziel, ab); var team = f.Leute.Where(l => l == wer || K.Bestand.Lebt(l) && !SelbstDran(l) && K.Fahrten.Frei(l, ab, ab.AddDays(tage + 2 * reise.TageHin + 2)) && !R.HeimMitVerfassung(K.Leute.Verfassung(l)) && WasSagtEr(l, wer, ziel, x.Route, ab, ab.AddDays(tage + reise.TageZurueck), Art(x.Berg), f.Leute.Count, false).Ja).ToList();
-        if (team.Count < 2 && !x.Allein) return null; var weiter = K.Zeit.Weiterreise(f.Ziel, ziel, K.Heute); int preis = weiter.Count > 0 ? weiter.Min(a => a.Preis) : 0; if (K.Fahrten.Plane(new Fahrtplan(Kennung, Art(x.Berg), ziel, x.Route, wer, team, ab, tage), schonDort: true).Fahrt is not { } neu) return null; Notiere(neu, 0, x.Groesse >= Zielgroesse.Gross ? Vorhabenart.Projekt : Vorhabenart.Tour);
+        if (wer == 0) wer = f.Leiter; string ziel = x.Berg.Id; var reise = K.Zeit.Reise(wer, ziel, ab); var team = f.Leute.Where(l => l == wer || K.Bestand.Lebt(l) && !SelbstDran(l) && K.Fahrten.Frei(l, ab, ab.AddDays(tage + 2 * reise.TageHin + 2)) && !R.HeimMitVerfassung(K.Leute.Verfassung(l)) && WasSagtEr(l, wer, ziel, x.Route, ab, ab.AddDays(tage + reise.TageZurueck), Art(x.Berg), f.Leute.Count, false).Ja).ToList();
+        if (team.Count < 2 && !x.Allein) return null; if (K.Fahrten.Plane(new Fahrtplan(Kennung, Art(x.Berg), ziel, x.Route, wer, team, ab, tage), schonDort: true).Fahrt is not { } neu) return null; Notiere(neu, 0, x.Groesse >= Zielgroesse.Gross ? Vorhabenart.Projekt : Vorhabenart.Tour);
         // Jeder hat die Rückfahrt schon bezahlt und zahlt beim nächsten Aufbruch wieder hin und zurück. Beides fällt weg, dafür kommt die kurze Strecke dazu
-        foreach (int l in team) { int gespart = (K.Zeit.Reise(l, f.Ziel, f.Abreise).Kosten + K.Zeit.Reise(l, ziel, ab).Kosten) / 2 - preis; if (gespart > 0) K.Geld.Bekomme(l, gespart, Einnahme.Zurueck); K.Geld.Zahle(l, (int)(R.UnterwegsImMonat(x.Berg.Info.Laender[0], ab.Year) * (Tag(ab) - HeuteNr) / 30.4), Zahlgrund.Wohnen); } Melde(new ZiehtWeiter(f, neu)); return neu;
+        foreach (int l in team) SpartDieHeimreise(l, f, ziel, ab); Melde(new ZiehtWeiter(f, neu)); return neu;
+    }
+    private void SpartDieHeimreise(int wer, Fahrt von, string ziel, DateOnly ab)
+    {
+        var weiter = K.Zeit.Weiterreise(von.Ziel, ziel, K.Heute); int preis = weiter.Count > 0 ? weiter.Min(a => a.Preis) : 0, gespart = (K.Zeit.Reise(wer, von.Ziel, von.Abreise).Kosten + K.Zeit.Reise(wer, ziel, ab).Kosten) / 2 - preis; if (gespart > 0) K.Geld.Bekomme(wer, gespart, Einnahme.Zurueck); K.Geld.Zahle(wer, (int)(R.UnterwegsImMonat(R.Berg(ziel).Info.Laender[0], ab.Year) * (Tag(ab) - HeuteNr) / 30.4), Zahlgrund.Wohnen);
     }
 
     // ---- Besseres Angebot (P227) ------------------------------------------------------------------------------------------------------------------

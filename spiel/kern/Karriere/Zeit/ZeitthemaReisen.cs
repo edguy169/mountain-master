@@ -9,7 +9,9 @@ public sealed partial class Zeitthema
 
     private void VerbindeReisen()
     {
-        Auf<FahrtBeginnt>(m => ReiseBeginnt(m.Fahrt));
+        Auf<FahrtBeginnt>(m => ReiseBeginnt(m.Fahrt)); Auf<Gestorben>(m => _bleibt.Remove(m.Wer)); Auf<Umgezogen>(m => _bleibt.Remove(m.Wer));
+        // Hat er inzwischen etwas Neues vor, fährt er erst danach heim
+        Faellig("zeit/heim", v => { if (K.Fahrten.Laufende(v.Wer) is null && _bleibt.Remove(v.Wer)) Melde(new WiederDaheim(v.Wer)); });
         // Zurück heißt es für den Rückblick am Monatsende, sobald der Berg hinter ihm liegt (P77)
         Auf<VomBergZurueck>(m =>
         {
@@ -20,7 +22,20 @@ public sealed partial class Zeitthema
         Auf<RouteEroeffnet>(m => _hoehenmeter.Remove(m.Ziel));
     }
 
-    private Reisepunkt Zuhause(int wer)
+    /// <summary>Wer nach einer Tour dort geblieben ist, und bei welchem Berg (P226).</summary>
+    private readonly SortedDictionary<int, string> _bleibt = new();
+    public string WohntBei(int wer) => _bleibt.GetValueOrDefault(wer, "");
+    public void BleibeBei(int wer, string ziel) { _ = K.Regeln.Berge[ziel]; _bleibt[wer] = ziel; }
+    public (int Tage, int Kosten) Heimweg(int wer)
+    {
+        if (!_bleibt.TryGetValue(wer, out var ziel)) return (0, 0); var l = Angebote(Z.Anmarsch(ziel, K.Heute.Year, false, K.Kern.Marschregeln).Start, Wohnort(wer), K.Heute); int konto = K.Geld.Konto(wer);
+        // Wer kein Geld mehr hat, trampt heim. Geht das nicht, kostet es ihn trotzdem etwas
+        var womit = l.Where(a => a.Art != Reiseart.Trampen && a.Preis <= konto).MinBy(a => a.Preis) ?? l.FirstOrDefault(a => a.Art == Reiseart.Trampen) ?? l.MinBy(a => a.Preis)!; return (Math.Max(1, (int)Math.Ceiling(womit.Tage - .5)), womit.Preis);
+    }
+    public void FahrHeim(int wer) { if (_bleibt.ContainsKey(wer)) Merke(K.Heute.AddDays(Heimweg(wer).Tage), "zeit/heim", wer); }
+
+    private Reisepunkt Zuhause(int wer) => _bleibt.TryGetValue(wer, out var ziel) ? Z.Anmarsch(ziel, K.Heute.Year, false, K.Kern.Marschregeln).Start : Wohnort(wer);
+    private Reisepunkt Wohnort(int wer)
     {
         var k = K.Bestand[wer].Kletterer; if (Z.Reisen.Heimat(k.Heimat) is { } p) return p;
         // Ein Ort, den die Liste nicht kennt: die Gegend des ersten Bergs in seinem Land. ANNAHME
@@ -77,7 +92,7 @@ public sealed partial class Zeitthema
     /// <summary>Jeder zahlt seine eigene Fahrt, wenn es losgeht, hin und zurück. Reicht das Geld nicht, legen es die anderen aus und niemand bucht etwas. ANNAHME, denn wer es sich nicht leisten kann, plant so etwas gar nicht erst.</summary>
     private void ReiseBeginnt(Fahrt f)
     {
-        var da = f.Leute.Where(K.Bestand.Lebt).ToArray(); var preis = da.ToDictionary(w => w, w => (Womit: Plan(w, f.Ziel, f.Abreise).Womit, M: Reise(w, f.Ziel, f.Abreise).Kosten)); var sitzt = new HashSet<int>();
+        var da = f.Leute.Where(K.Bestand.Lebt).ToArray(); var preis = da.ToDictionary(w => w, w => (Womit: Plan(w, f.Ziel, f.Abreise).Womit, M: Reise(w, f.Ziel, f.Abreise).Kosten)); if (f.OhneHeimreise && preis.TryGetValue(f.Leiter, out var nurHin)) preis[f.Leiter] = (nurHin.Womit, nurHin.M - nurHin.Womit.Preis); var sitzt = new HashSet<int>();      // zurück zahlt er erst, wenn er fährt (P226)
         // Wer ein Auto hat, nimmt mit, wer in der Nähe wohnt, und alle im Auto teilen sich das Benzin (P73). ANNAHME: Das machen sie, wenn es für jeden darin billiger ist als seine eigene Fahrt und sie rechtzeitig ankommen
         foreach (int fahrer in da)
         {

@@ -110,7 +110,7 @@ public sealed partial class Bergtour
     /// <summary>Er ist in Sicherheit. Wer ihn hinunterbrachte, bei ihm blieb oder die Hilfe holte, hat ihn gerettet (P130).</summary>
     private void Dankt(Berggruppe g, Notlage n, IReadOnlyList<Mitglied> gerettet)
     {
-        if (!n.Geholfen && n.Boten.Count == 0) return; var d = Rettung!.Regeln.HatGerettet; var halfen = g.Lebende.Concat(n.Boten.SelectMany(b => Gruppen[b].Lebende)).Where(l => !gerettet.Contains(l)).Distinct().ToArray(); foreach (var m in gerettet) foreach (var l in halfen) Rettung.Denkt?.Invoke(m.Nummer, l.Nummer, d.Vertrauen, d.Sympathie);
+        if (!n.Geholfen && n.Boten.Count == 0) return; var d = Rettung!.Regeln.HatGerettet; var halfen = g.Lebende.Concat(n.Boten.SelectMany(b => Gruppen[b].Lebende)).Where(l => !gerettet.Contains(l)).Distinct().ToArray(); foreach (var m in gerettet) foreach (var l in halfen) { Rettung.Denkt?.Invoke(m.Nummer, l.Nummer, d.Vertrauen, d.Sympathie); Rettung.Merkt?.Invoke(new(m.Nummer, l.Nummer, Berganlassart.Gerettet)); }
     }
     private void Geholt(Berggruppe g, Mitglied m) { var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); Verlauf.Vorfaelle.Add(new Tourvorfall(m.Nummer, Vorfallart.Gerettet, g.Feld, tag, uhr)); Gemuet.InSicherheit(m.Koerper, m.Gemuet, g.Jetzt); Gemuet.Erlebt(m.Koerper, m.Gemuet, m.Wesen, Erlebnis.Gerettet, g.Jetzt, _w, sicher: true); }
 
@@ -198,8 +198,8 @@ public sealed partial class Bergtour
         }
     }
 
-    /// <summary>Der Anruf gilt, auch wenn dem Boten danach selbst etwas passiert ist, bevor die Gruppe oben so weit war.</summary>
-    private void Angerufen(Berggruppe wer, Berggruppe g, Notlage n) { n.Gemeldet = g.Jetzt; (g.GesehenFeld, g.GesehenUm) = (g.Feld, g.Jetzt); Melde(wer, "berg.ruft_an", new[] { (wer.Lebende.FirstOrDefault(l => l.Koerper.EntscheidetMit) ?? wer.Lebende.FirstOrDefault() ?? wer.Leute[0]).Nummer }); n.Entschieden = false; HoerenDavon(g, ReferenceEquals(wer, g) ? null : wer); }
+    /// <summary>Der Anruf gilt, auch wenn dem Boten danach selbst etwas passiert ist oder er inzwischen bei einer anderen Gruppe ist, bevor die Gruppe oben so weit war.</summary>
+    private void Angerufen(Berggruppe wer, Berggruppe g, Notlage n) { n.Gemeldet = g.Jetzt; (g.GesehenFeld, g.GesehenUm) = (g.Feld, g.Jetzt); var bote = wer.Lebende.FirstOrDefault(l => l.Koerper.EntscheidetMit) ?? wer.Lebende.FirstOrDefault() ?? wer.Leute.FirstOrDefault(); if (bote is not null) Melde(wer, "berg.ruft_an", new[] { bote.Nummer }); n.Entschieden = false; HoerenDavon(g, ReferenceEquals(wer, g) ? null : wer); }
 
     /// <summary>Wer aus derselben Tour ein Funkgerät hat oder unten ist, erfährt, dass oben etwas passiert ist (P54, P178).</summary>
     private void HoerenDavon(Berggruppe g, Berggruppe? bote) { foreach (var x in Gruppen) if (!ReferenceEquals(x, g) && !ReferenceEquals(x, bote) && x.Lebende.Any() && (x.Funk && x.Stand == Gruppenstand.Unterwegs || x.Stand is Gruppenstand.Unten or Gruppenstand.AmZiel)) Melde(x, "berg.unfall_gehoert"); }
@@ -444,7 +444,7 @@ public sealed partial class Bergtour
             var t = Spalte(g, wer); t.Suche = null; n.Boten.Add(t.Nr); if (!t.Abwaerts) KehreUm(t); else { t.NeuEntscheiden = true; t.Anlass = Lagenart.Abstieg; } g.Seile.Clear();
             if (was == Nothandlung.HilfeHolen) { n.Geholfen = true; Sage("notfall.holt_hilfe", g, wer[0].Nummer, opfer.Nummer); return; }
             // Wer Aussicht sieht und trotzdem nichts tut, hat ihn zurückgelassen (P170). Mit Funk ist Hilfe schon gerufen, das zählt als geholfen
-            bool zurueckgelassen = aussicht != HilfeAussicht.Keine && n.Gemeldet is null && !funk && n.Boten.Count <= 1 && !kannRufen; foreach (var l in wer) if (zurueckgelassen) { Melde(t, "berg.zurueckgelassen", new[] { l.Nummer, opfer.Nummer }); var z = r.Regeln.HatZurueckgelassen; r.Denkt?.Invoke(opfer.Nummer, l.Nummer, z.Vertrauen, z.Sympathie); Erlebe(t, l, Erlebnis.Zurueckgelassen, 0, opfer); } if (!zurueckgelassen) Sage("notfall.geht_weg", g, wer[0].Nummer, opfer.Nummer);
+            bool zurueckgelassen = aussicht != HilfeAussicht.Keine && n.Gemeldet is null && !funk && n.Boten.Count <= 1 && !kannRufen; foreach (var l in wer) if (zurueckgelassen) { Melde(t, "berg.zurueckgelassen", new[] { l.Nummer, opfer.Nummer }); var z = r.Regeln.HatZurueckgelassen; r.Denkt?.Invoke(opfer.Nummer, l.Nummer, z.Vertrauen, z.Sympathie); r.Merkt?.Invoke(new(opfer.Nummer, l.Nummer, Berganlassart.Zurueckgelassen)); Erlebe(t, l, Erlebnis.Zurueckgelassen, 0, opfer); } if (!zurueckgelassen) Sage("notfall.geht_weg", g, wer[0].Nummer, opfer.Nummer);
         }
     }
     private (Berggruppe G, List<Notwahl> M)? _notOffen;
