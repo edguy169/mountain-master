@@ -6,7 +6,7 @@ Stand 31.12.2026. Gilt für den Berg. Geschrieben wird nach `spiel/TEXTREGELN.md
 |---|---|---|
 | A | Ereignisse, die heute immer gleich klingen | 185 |
 | B | Ereignisse, die schon aufgeteilt sind, aber noch zu grob | 30 |
-| C | Lagen, für die es gar kein Ereignis gibt | 34 |
+| C | Lagen, für die es gar kein Ereignis gibt | 36 |
 | D | Texte, die nie kommen | 3 |
 | E | Alles übrige am Berg, nur neu formulieren | 113 |
 
@@ -306,7 +306,7 @@ Stand 31.12.2026. Gilt für den Berg. Geschrieben wird nach `spiel/TEXTREGELN.md
 
 ## C. Fehlt ganz
 
-Die Kennungen sind Vorschläge. „braucht Regel“ heißt, dass es im Spiel noch nicht passieren kann. Das entscheidet zuerst der Auftraggeber.
+Die Kennungen sind Vorschläge. Wo „Regel bauen“ steht, kann es im Spiel noch nicht passieren.
 
 ### Rettung in Schritten (Merkliste 40)
 
@@ -322,6 +322,8 @@ Die Kennungen sind Vorschläge. „braucht Regel“ heißt, dass es im Spiel noc
 | Zu gefährlich, Nacht, Wetter, eigener Unfall | `rettung_abgebrochen` | Punkt 40 |
 | Man ist selbst das Opfer und hört, wartet, gibt Zeichen | `selbst_opfer_warten` | Punkt 40 |
 | Einem Helfer passiert etwas (steht heute nur als kurze Meldung in en.json) | `retter_verunglueckt` | vorhanden, ausbauen |
+| Ohne Seil festgesessen: weder hinauf noch hinunter, wie gut man steht | `ohne_seil_fest` | Punkt 42 |
+| Man ruft, und jemand antwortet oder niemand | `hat_mich_wer_gehoert` | Punkt 42 |
 
 ### Kleine Fehler (Merkliste 38)
 
@@ -350,11 +352,11 @@ Die Kennungen sind Vorschläge. „braucht Regel“ heißt, dass es im Spiel noc
 | Lage | Kennung | Grundlage |
 |---|---|---|
 | Man erreicht ein Band und richtet sich ein, Platz für wie viele | `bivy_band` | mit den Bändern |
-| Der Nachziehsack hängt fest | `sack_haengt` | braucht Regel |
+| Der Nachziehsack hängt fest, kostet Zeit | `sack_haengt` | entschieden 31.12.2026, Regel bauen |
 | Der Stand ist schlecht, man baut ihn um | `stand_schlecht` | prüfen |
 | Man geht bewusst ohne Seil los, die Route ist eingeübt oder nicht | `free_solo_los` | Merkliste 20 und 28 |
 | Mitten in der Wand ohne Seil, ruhig oder unsicher | `free_solo_mitte` | Merkliste 20 |
-| Jemand lässt einem Free Solisten ein Seil herunter | `seil_wird_gebracht` | braucht Regel |
+| Jemand kommt mit einem Seil zu einem, der ohne Seil festsitzt | `seil_wird_gebracht` | Teil der Rettung, Regel steht im Konzept (P71) |
 
 ### Zeit und Wetter
 
