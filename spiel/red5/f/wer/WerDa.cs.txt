@@ -1,0 +1,72 @@
+#nullable disable
+using System;
+using System.IO;
+using System.Linq;
+using System.Collections;
+using System.Collections.Generic;
+using System.Reflection;
+namespace MountainMaster.Kern;
+
+// Nur in der Messkopie: zählt, ob an einer Stelle Tote, Entfernte oder gar nichts dabei war. Gibt alles unverändert weiter.
+public static class WerDa
+{
+    private const int N = 3000;
+    public static readonly long[] Aufrufe = new long[N], Leer = new long[N], MitTot = new long[N], MitFort = new long[N];
+    static WerDa()
+    {
+        string aus = Environment.GetEnvironmentVariable("WER_AUS"); if (aus is null) return;
+        AppDomain.CurrentDomain.ProcessExit += (_, _) => Schreibe(aus);
+        _uhr = new System.Threading.Timer(_ => Schreibe(aus), null, 45000, 45000);
+    }
+    private static System.Threading.Timer _uhr;
+    private static void Schreibe(string aus)
+    {
+        lock (Aufrufe) using (var w = new StreamWriter(aus))
+            for (int i = 0; i < N; i++) if (Aufrufe[i] > 0) w.WriteLine(string.Join('\t', i, Aufrufe[i], Leer[i], MitTot[i], MitFort[i]));
+    }
+    private static readonly Dictionary<(Type, string), PropertyInfo> _p = new();
+    private static object Wert(object o, string n)
+    {
+        PropertyInfo p;
+        lock (_p) if (!_p.TryGetValue((o.GetType(), n), out p)) _p[(o.GetType(), n)] = p = o.GetType().GetProperty(n, BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
+        try { return p?.GetValue(o); } catch { return null; }
+    }
+    private static bool Tot(object o) => o is not null && o is not ValueType && (Wert(o, "Tot") is true || Wert(o, "Lebt") is false || Wert(o, "Koerper") is { } k && Wert(k, "Tot") is true || Wert(o, "M") is { } m && Wert(m, "Lebt") is false);
+    private static bool Fort(object o) => o is not null && o is not ValueType && (Wert(o, "Heim") is true || Wert(o, "Vermisst") is not null || Wert(o, "Weg") is true || Wert(o, "Steht") is false || Wert(o, "Aktiv") is false);
+    private static (bool, bool) Eins(object o) => (Tot(o), Fort(o));
+    private static readonly bool[] _wegT = new bool[N], _wegF = new bool[N];
+    private static void Spur(int id, bool tot, bool fort)
+    {
+        string aus = Environment.GetEnvironmentVariable("WER_AUS"); if (aus is null) return;
+        if (tot && !_wegT[id]) { _wegT[id] = true; Schreib("tot"); }
+        if (fort && !_wegF[id]) { _wegF[id] = true; Schreib("fort"); }
+        void Schreib(string was)
+        {
+            var w = string.Join(" < ", new System.Diagnostics.StackTrace(true).GetFrames().Where(f => f.GetFileName()?.Contains("/kern/") == true && !f.GetFileName().EndsWith("WerDa.cs")).Take(7).Select(f => $"{f.GetMethod().Name}:{Path.GetFileName(f.GetFileName())}:{f.GetFileLineNumber()}"));
+            File.AppendAllText(aus + ".weg", $"{id}\t{was}\t{w}\n");
+        }
+    }
+    public static T M<T>(int id, T quelle)
+    {
+        if (quelle is IEnumerable e)
+        {
+            bool tot = false, fort = false; int n = 0;
+            foreach (var o in e) { n++; var (t, f) = Eins(o); tot |= t; fort |= f; }
+            lock (Aufrufe) { Aufrufe[id]++; if (n == 0) Leer[id]++; if (tot) MitTot[id]++; if (fort) MitFort[id]++; if (tot || fort) Spur(id, tot, fort); }
+        }
+        return quelle;
+    }
+    public static IEnumerable<T> E<T>(int id, IEnumerable<T> quelle) => quelle is null ? null : Lauf(id, quelle);
+    private static IEnumerable<T> Lauf<T>(int id, IEnumerable<T> quelle)
+    {
+        bool tot = false, fort = false; int n = 0; lock (Aufrufe) Aufrufe[id]++;
+        foreach (var o in quelle)
+        {
+            n++; var (t, f) = Eins(o);
+            if (t && !tot) { tot = true; lock (Aufrufe) { MitTot[id]++; Spur(id, true, false); } }
+            if (f && !fort) { fort = true; lock (Aufrufe) { MitFort[id]++; Spur(id, false, true); } }
+            yield return o;
+        }
+        if (n == 0) lock (Aufrufe) Leer[id]++;
+    }
+}

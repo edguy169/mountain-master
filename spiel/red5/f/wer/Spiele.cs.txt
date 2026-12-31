@@ -1,0 +1,55 @@
+using MountainMaster.Kern;
+namespace Red5F;
+/// <summary>Nur in der Messkopie: viele Spiele, auf Wunsch mit "Schicksal" (ab und zu stirbt einer, nie die eigene Figur).</summary>
+public static class Spiele
+{
+    static int tote;
+    static void Schicksal(Spielkern k, Random r)
+    {
+        if (r.Next(Wild ? 2 : Hart ? 4 : 12) != 0) return;
+        if (Hart) Fort(k, r);
+        var wer = new List<Koerper>();
+        if (k.Bergtour is { } t) foreach (var g in t.Gruppen) wer.AddRange(g.Leute.Where(l => (!l.Spieler || Hart && r.Next(Wild ? 6 : 20) == 0) && !l.Koerper.Tot).Select(l => l.Koerper));
+        if (k.Expedition is { } x) wer.AddRange(x.Leute.Where(l => !l.M.Spieler && l.M.Lebt).Select(l => l.M.Koerper));
+        if (k.Abenteuer is { } a) foreach (var g in a.Gruppen) wer.AddRange(g.Leute.Where(l => !l.Spieler && !l.Koerper.Tot).Select(l => l.Koerper));
+        if (wer.Count == 0) return;
+        k.Koerperregeln.Verunglueckt(wer[r.Next(wer.Count)], new MountainMaster.Kern.Bewegung.Unfall(MountainMaster.Kern.Bewegung.Unfallursache.Sturz, MountainMaster.Kern.Bewegung.Unfallfolge.Tot, 100, false), new Zufall(r.Next()));
+        tote++;
+    }
+    public static bool Hart, Wild;
+    /// <summary>Zustände, die das Spiel selbst so setzt: heimgegangen, vermisst, Lager zerstört.</summary>
+    static void Fort(Spielkern k, Random r)
+    {
+        if (k.Expedition is not { } x) return;
+        var I = System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Instance;
+        void Setze(object o, string n, object w) => o.GetType().GetProperty(n, I)!.SetValue(o, w);
+        var andere = x.Leute.Where(l => !l.M.Spieler && l.Da).ToList();
+        int was = r.Next(6);
+        if (was == 0 && andere.Count > 0) Setze(andere[r.Next(andere.Count)], "Heim", true);
+        else if (was == 1 && andere.Count > 0) { var l = andere[r.Next(andere.Count)]; Setze(l, "Vermisst", new MountainMaster.Kern.Leiten.Vermisst(Math.Max(0, l.Wo - 1), 1)); }
+        else if (was == 2 && x.Lager.Count > 1) { var l = x.Lager[1 + r.Next(x.Lager.Count - 1)]; if (l.Steht) { Setze(l, "Steht", false); Setze(l, "Rationen", 0.0); Setze(l, "Flaschen", 0.0); Setze(l, "MaterialKg", 0.0); } }
+    }
+    public static void Lauf(string art, int ab, int sekunden, bool schicksal)
+    {
+        int nr = ab, spiele = 0, fehler = 0; var uhr = System.Diagnostics.Stopwatch.StartNew(); var gesehen = new HashSet<string>();
+        for (; uhr.Elapsed.TotalSeconds < sekunden; nr++)
+        {
+            var r = new Random(nr * 31 + 5); string zuletzt = ""; Action<Spielkern, string> halt = (k, wo) => { zuletzt = wo; if (schicksal) Schicksal(k, r); };
+            try
+            {
+                if (art == "knopf") Laeufe.Knoepfe(nr, nr % 4 == 3 ? null : nr % 4, halt);
+                else if (art == "abenteuer") Laeufe.Abenteuer(nr, null, halt);
+                else if (art == "expedition") Laeufe.Expedition(nr, halt);
+                else Laeufe.Szenen(nr, halt);
+                spiele++;
+            }
+            catch (Exception e)
+            {
+                fehler++; var i = e; while (i.InnerException is not null) i = i.InnerException;
+                var wo = string.Join(" < ", new System.Diagnostics.StackTrace(i, true).GetFrames().Where(f => f.GetFileName()?.Contains("/kern/") == true).Take(3).Select(f => $"{Path.GetFileName(f.GetFileName())}:{f.GetFileLineNumber()}"));
+                if (gesehen.Add(i.GetType().Name + wo)) Console.WriteLine($"ABBRUCH {art} {nr} nach '{zuletzt}': {i.GetType().Name} {Graph.Kurz(i.Message, 140)} [{wo}]");
+            }
+        }
+        Console.WriteLine($"FERTIG {art} ab {ab} schicksal={schicksal}: {spiele} Spiele ohne Abbruch, {fehler} mit, {tote} Tote erzwungen");
+    }
+}

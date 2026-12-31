@@ -1,0 +1,223 @@
+909	fort	get_Letztes:Expedition.cs:120 < get_SeilBis:ExpeditionZelt.cs:14 < .ctor:Expedition.cs:82 < BeginneExpedition:SpielkernLeiten.cs:125
+917	fort	set_Gipfelhoehe:Expedition.cs:130 < BeginneExpedition:SpielkernLeiten.cs:125
+1311	fort	SchwersteIstEis:ExpeditionRollen.cs:23 < Besetze:ExpeditionRollen.cs:20 < get_Rollen:ExpeditionRollen.cs:15 < MitRollen:ExpeditionRollen.cs:17 < BeginneExpedition:SpielkernLeiten.cs:125
+918	fort	get_NaechstesLager:Expedition.cs:133 < Unten:ExpeditionSpaehen.cs:31 < Vorschlag:Expedition.cs:231
+915	fort	HoeheVon:Expedition.cs:128 < Angepasst:Expedition.cs:210 < <Vorschlag>b__32:Expedition.cs:257 < Vorschlag:Expedition.cs:257
+971	fort	<Vorschlag>b__19:Expedition.cs:263 < Vorschlag:Expedition.cs:263
+988	fort	Vorschlag:Expedition.cs:283
+1346	fort	Melde:ExpeditionTag.cs:14 < SagtAn:ExpeditionNot.cs:151 < Tag:Expedition.cs:371 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1029	fort	Tag:Expedition.cs:373 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1069	fort	NimmtSchmerztablette:ExpeditionLager.cs:84 < Geht:ExpeditionTag.cs:132 < Gang:ExpeditionTag.cs:112 < Mach:ExpeditionTag.cs:45 < Tag:Expedition.cs:377 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58
+1422	fort	Geht:ExpeditionTag.cs:132 < Gang:ExpeditionTag.cs:112 < Mach:ExpeditionTag.cs:45 < Tag:Expedition.cs:377 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1423	fort	Geht:ExpeditionTag.cs:132 < Gang:ExpeditionTag.cs:112 < Mach:ExpeditionTag.cs:45 < Tag:Expedition.cs:377 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1367	fort	Mach:ExpeditionTag.cs:45 < Tag:Expedition.cs:377 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1528	fort	Abend:ExpeditionTag.cs:415 < Tag:Expedition.cs:378 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1531	fort	Abend:ExpeditionTag.cs:417 < Tag:Expedition.cs:378 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1565	fort	SchlaeftMitFlasche:ExpeditionWeg.cs:90 < Abend:ExpeditionTag.cs:419 < Tag:Expedition.cs:378 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1652	fort	Zerstoert:Expeditionskarte.cs:204 < Abend:ExpeditionTag.cs:430 < Tag:Expedition.cs:378 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1653	fort	Zerstoert:Expeditionskarte.cs:204 < Abend:ExpeditionTag.cs:430 < Tag:Expedition.cs:378 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1283	fort	Zelte:ExpeditionNot.cs:92 < Tag:Expedition.cs:378 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1286	fort	Zelte:ExpeditionNot.cs:95 < Tag:Expedition.cs:378 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1094	fort	<Melden>g__Lagerstand|0:ExpeditionLager.cs:241 < Melden:ExpeditionLager.cs:241 < Tag:Expedition.cs:378 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1065	fort	Visite:ExpeditionLager.cs:77 < Beraten:ExpeditionMorgen.cs:58 < Morgen:ExpeditionMorgen.cs:47 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1179	fort	ZuGefaehrlich:ExpeditionMorgen.cs:159 < Beraten:ExpeditionMorgen.cs:63 < Morgen:ExpeditionMorgen.cs:47 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1834	fort	RechneTag:SpielkernLeiten.cs:247 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1002	fort	<Vorschlag>b__60:Expedition.cs:302 < Vorschlag:Expedition.cs:302
+1370	fort	Mach:ExpeditionTag.cs:46 < Tag:Expedition.cs:377 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1372	fort	Mach:ExpeditionTag.cs:46 < Tag:Expedition.cs:377 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1344	fort	Ort:ExpeditionTag.cs:13 < Mach:ExpeditionTag.cs:46 < Tag:Expedition.cs:377 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1654	fort	Zerstoert:Expeditionskarte.cs:206 < Abend:ExpeditionTag.cs:430 < Tag:Expedition.cs:378 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+920	fort	Fehlt:Expedition.cs:138 < GemeinsameRuhe:Expedition.cs:346 < Vorschlag:Expedition.cs:248
+921	fort	Fehlt:Expedition.cs:138 < GemeinsameRuhe:Expedition.cs:346 < Vorschlag:Expedition.cs:248
+922	fort	Fehlt:Expedition.cs:138 < GemeinsameRuhe:Expedition.cs:346 < Vorschlag:Expedition.cs:248
+923	fort	Uebrig_:Expedition.cs:143 < Fehlt:Expedition.cs:140 < GemeinsameRuhe:Expedition.cs:346 < Vorschlag:Expedition.cs:248
+913	fort	Schlafplaetze:Expedition.cs:126 < Vorschlag:Expedition.cs:256
+914	fort	Schlafplaetze:Expedition.cs:126 < Vorschlag:Expedition.cs:256
+966	fort	Vorschlag:Expedition.cs:259
+970	fort	<Vorschlag>g__Traegbar|18:Expedition.cs:262 < <Vorschlag>b__20:Expedition.cs:263 < Vorschlag:Expedition.cs:263
+990	fort	<Vorschlag>b__53:Expedition.cs:285 < Vorschlag:Expedition.cs:285
+993	fort	<Vorschlag>b__6:Expedition.cs:293 < Vorschlag:Expedition.cs:293
+1030	fort	Tag:Expedition.cs:373 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1408	fort	Nimm:ExpeditionTag.cs:81 < Mach:ExpeditionTag.cs:50 < Tag:Expedition.cs:377 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1409	fort	Bringe:ExpeditionTag.cs:86 < Mach:ExpeditionTag.cs:50 < Tag:Expedition.cs:377 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1410	fort	Bringe:ExpeditionTag.cs:86 < Mach:ExpeditionTag.cs:50 < Tag:Expedition.cs:377 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1391	fort	Proviant:ExpeditionTag.cs:66 < Mach:ExpeditionTag.cs:53 < Tag:Expedition.cs:377 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1010	fort	LebtOben:Expedition.cs:337 < <Abend>b__514_7:ExpeditionTag.cs:433 < Abend:ExpeditionTag.cs:433 < Tag:Expedition.cs:378 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1005	fort	HaeltVorne:Expedition.cs:315 < Vorschlag:Expedition.cs:244
+1004	fort	<Vorschlag>g__Hin|13:Expedition.cs:310 < Vorschlag:Expedition.cs:259
+936	fort	Ausruhen:Expedition.cs:200 < Vorschlag:Expedition.cs:244
+937	fort	Ausruhen:Expedition.cs:200 < Vorschlag:Expedition.cs:244
+942	fort	KnappHier:Expedition.cs:207 < Vorschlag:Expedition.cs:244
+1816	fort	BeginneEtappe:SpielkernLeiten.cs:198
+1818	fort	BeginneEtappe:SpielkernLeiten.cs:198
+1821	fort	BeginneEtappe:SpielkernLeiten.cs:200
+1823	fort	BeginneEtappe:SpielkernLeiten.cs:200
+1060	tot	SchwererTagUnterwegs:ExpeditionLager.cs:44 < SchwererTag:SpielkernExpedition.cs:119 < Beschliesse:BergtourEntscheiden.cs:318 < Antworte:BergtourEntscheiden.cs:277
+911	tot	get_Da:Expedition.cs:124 < BringeAusDenLagern:Expeditionsnot.cs:76 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1428	tot	StarbAufDerEtappe:ExpeditionTag.cs:204 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1013	tot	GemeinsameRuhe:Expedition.cs:345 < Tag:Expedition.cs:369 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+910	tot	Von:Expedition.cs:121 < <Tag>b__184_3:Expedition.cs:377 < Tag:Expedition.cs:377 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1121	tot	get_Allein:ExpeditionMorgen.cs:24 < get_Mindestens:ExpeditionMorgen.cs:29 < Mach:ExpeditionTag.cs:44 < Tag:Expedition.cs:377 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1547	tot	Abend:ExpeditionTag.cs:431 < Tag:Expedition.cs:378 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1280	tot	NachtDraussen:ExpeditionNot.cs:64 < Tag:Expedition.cs:378 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1427	tot	OhneMeldung:ExpeditionTag.cs:199 < Tag:Expedition.cs:378 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1102	tot	Melden:ExpeditionLager.cs:244 < Tag:Expedition.cs:378 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1136	tot	Beraten:ExpeditionMorgen.cs:50 < Morgen:ExpeditionMorgen.cs:47 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1262	tot	SucheVermisste:ExpeditionNot.cs:42 < Beraten:ExpeditionMorgen.cs:51 < Morgen:ExpeditionMorgen.cs:47 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1308	tot	GibtEsRolle:ExpeditionRollen.cs:19 < Besetze:ExpeditionRollen.cs:20 < RueckeNach:ExpeditionRollen.cs:34 < NeuerLeiter:ExpeditionRollen.cs:38 < Beraten:ExpeditionMorgen.cs:54 < Morgen:ExpeditionMorgen.cs:47 < Tag:Expedition.cs:380
+1832	fort	RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+2072	tot	RechneTagMitNotfall:Expeditionsnot.cs:61 < RechneTag:SpielkernLeiten.cs:239
+945	tot	Vorschlag:Expedition.cs:228
+1025	tot	Tag:Expedition.cs:369 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1550	tot	<Abend>b__514_1:ExpeditionTag.cs:434 < Vergeht:Beziehungen.cs:98 < Abend:ExpeditionTag.cs:434 < Tag:Expedition.cs:378 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1033	tot	Tag:Expedition.cs:379 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1001	tot	Vorschlag:Expedition.cs:302
+1341	tot	RechneNach:ExpeditionSpaehen.cs:120 < Beraten:ExpeditionMorgen.cs:62 < Morgen:ExpeditionMorgen.cs:47 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1174	fort	RestTage:ExpeditionMorgen.cs:132 < RechneNach:ExpeditionSpaehen.cs:121 < Beraten:ExpeditionMorgen.cs:62 < Morgen:ExpeditionMorgen.cs:47 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58
+1175	fort	RestTage:ExpeditionMorgen.cs:132 < RechneNach:ExpeditionSpaehen.cs:121 < Beraten:ExpeditionMorgen.cs:62 < Morgen:ExpeditionMorgen.cs:47 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58
+1085	fort	ImLager:ExpeditionLager.cs:201 < Tag:Expedition.cs:375 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1128	tot	Abschluss:ExpeditionMorgen.cs:36 < Schluss:ExpeditionMorgen.cs:19 < NachUnglueck:ExpeditionMorgen.cs:119 < Beraten:ExpeditionMorgen.cs:58 < Morgen:ExpeditionMorgen.cs:47 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246
+1552	tot	MerkeAusgang:ExpeditionUmstand.cs:30 < Abschluss:ExpeditionMorgen.cs:36 < Schluss:ExpeditionMorgen.cs:19 < NachUnglueck:ExpeditionMorgen.cs:119 < Beraten:ExpeditionMorgen.cs:58 < Morgen:ExpeditionMorgen.cs:47 < Tag:Expedition.cs:380
+1781	tot	WerNochDraussenIst:SpielkernHeimweg.cs:24 < BeendeExpedition:SpielkernLeiten.cs:131 < BeendeExpedition:SpielkernLeiten.cs:129
+1752	tot	Entlasse:SpielkernExpedition.cs:52 < BeendeExpedition:SpielkernLeiten.cs:131 < BeendeExpedition:SpielkernLeiten.cs:129
+932	fort	WegHeute:Expedition.cs:185 < BeginneEtappe:SpielkernLeiten.cs:189
+1812	fort	BeginneEtappe:SpielkernLeiten.cs:190
+1824	fort	BeginneEtappe:SpielkernLeiten.cs:201
+391	tot	get_Lebende:Berggruppe.cs:167 < Mach:Bergtour.cs:139 < Schritt:Bergtour.cs:123
+1900	tot	NotfallSchritt:BergtourNotfall.cs:42 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123
+1901	tot	NotfallSchritt:BergtourNotfall.cs:42 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123
+2049	tot	BringenSieDenToten:BergtourSuche.cs:122 < NotfallSchritt:BergtourNotfall.cs:42 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123
+1979	tot	Hinunter:BergtourNotfall.cs:342 < BringenSieDenToten:BergtourSuche.cs:123 < NotfallSchritt:BergtourNotfall.cs:42 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123
+1977	tot	Bringe:BergtourNotfall.cs:333 < Hinunter:BergtourNotfall.cs:346 < BringenSieDenToten:BergtourSuche.cs:123 < NotfallSchritt:BergtourNotfall.cs:42 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123
+1978	tot	Bringe:BergtourNotfall.cs:333 < Hinunter:BergtourNotfall.cs:346 < BringenSieDenToten:BergtourSuche.cs:123 < NotfallSchritt:BergtourNotfall.cs:42 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123
+434	tot	Koerperstand:Bergtour.cs:196 < Anlass:Bergtour.cs:173 < Mach:Bergtour.cs:166 < Schritt:Bergtour.cs:123
+483	tot	<Sammle>b__176_1:BergtourEntscheiden.cs:93 < Sammle:BergtourEntscheiden.cs:93 < Entscheide:BergtourEntscheiden.cs:241 < Mach:Bergtour.cs:166 < Schritt:Bergtour.cs:123
+485	tot	<Sammle>b__176_2:BergtourEntscheiden.cs:93 < Sammle:BergtourEntscheiden.cs:93 < Entscheide:BergtourEntscheiden.cs:241 < Mach:Bergtour.cs:166 < Schritt:Bergtour.cs:123
+632	tot	<Gehe>b__252_0:BergtourGehen.cs:39 < Gehe:BergtourGehen.cs:39 < Fuehre:BergtourEntscheiden.cs:445 < Beschliesse:BergtourEntscheiden.cs:338 < Antworte:BergtourEntscheiden.cs:277
+635	tot	<Gehe>b__1:BergtourGehen.cs:39 < Gehe:BergtourGehen.cs:39 < Fuehre:BergtourEntscheiden.cs:445 < Beschliesse:BergtourEntscheiden.cs:338 < Antworte:BergtourEntscheiden.cs:277
+589	tot	Erzaehlt:BergtourEreignisse.cs:17 < SpurWeg:BergtourEreignisse.cs:100 < Gehe:BergtourGehen.cs:44 < Fuehre:BergtourEntscheiden.cs:445 < Beschliesse:BergtourEntscheiden.cs:338 < Antworte:BergtourEntscheiden.cs:277
+640	tot	Gehe:BergtourGehen.cs:48 < Fuehre:BergtourEntscheiden.cs:445 < Beschliesse:BergtourEntscheiden.cs:338 < Antworte:BergtourEntscheiden.cs:277
+436	tot	Erstes:Bergtour.cs:200 < Anlass:Bergtour.cs:182 < Mach:Bergtour.cs:166 < Schritt:Bergtour.cs:123
+437	tot	Erstes:Bergtour.cs:200 < Anlass:Bergtour.cs:182 < Mach:Bergtour.cs:166 < Schritt:Bergtour.cs:123
+449	tot	Melde:Bergtour.cs:263 < Gehe:BergtourGehen.cs:42 < Mach:Bergtour.cs:167 < Schritt:Bergtour.cs:123
+691	tot	GibtLastZurueck:BergtourHelfen.cs:71 < Schritt:Bergtour.cs:124
+2056	tot	KlaereTote:BergtourSuche.cs:144 < Schritt:Bergtour.cs:124
+2057	tot	KlaereTote:BergtourSuche.cs:144 < Schritt:Bergtour.cs:124
+2061	tot	KlaereTote:BergtourSuche.cs:145 < Schritt:Bergtour.cs:124
+1838	tot	<NimmEtappe>b__5:SpielkernLeiten.cs:252 < <NimmEtappe>b__0:SpielkernLeiten.cs:252 < NimmEtappe:SpielkernLeiten.cs:252 < Mach:ExpeditionTag.cs:26 < Tag:Expedition.cs:377 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58
+1840	tot	NimmEtappe:SpielkernLeiten.cs:253 < Mach:ExpeditionTag.cs:26 < Tag:Expedition.cs:377 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1826	fort	Seilstueck:SpielkernLeiten.cs:224 < NimmEtappe:SpielkernLeiten.cs:254 < Mach:ExpeditionTag.cs:26 < Tag:Expedition.cs:377 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+926	fort	get_ReichtFuer:Expedition.cs:153 < get_GenugFuerEine:Expedition.cs:154 < get_Bereit:Expedition.cs:155 < GehtEsLos:ExpeditionMorgen.cs:170 < Beraten:ExpeditionMorgen.cs:65 < Morgen:ExpeditionMorgen.cs:47 < Tag:Expedition.cs:380
+1066	fort	Visite:ExpeditionLager.cs:77 < Beraten:ExpeditionMorgen.cs:58 < Morgen:ExpeditionMorgen.cs:47 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1226	tot	BrichAb:ExpeditionMorgen.cs:233
+1392	fort	Proviant:ExpeditionTag.cs:67 < Mach:ExpeditionTag.cs:53 < Tag:Expedition.cs:377 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1397	fort	Proviant:ExpeditionTag.cs:67 < Mach:ExpeditionTag.cs:53 < Tag:Expedition.cs:377 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1398	fort	Proviant:ExpeditionTag.cs:67 < Mach:ExpeditionTag.cs:53 < Tag:Expedition.cs:377 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+911	fort	get_Da:Expedition.cs:124 < Beraten:ExpeditionMorgen.cs:56 < Morgen:ExpeditionMorgen.cs:47 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+910	fort	get_Chef:Expedition.cs:122 < Beraten:ExpeditionMorgen.cs:57 < Morgen:ExpeditionMorgen.cs:47 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+2072	fort	RechneTagMitNotfall:Expeditionsnot.cs:61 < RechneTag:SpielkernLeiten.cs:239
+2073	fort	RechneTagMitNotfall:Expeditionsnot.cs:61 < RechneTag:SpielkernLeiten.cs:239
+945	fort	Vorschlag:Expedition.cs:228
+1013	fort	GemeinsameRuhe:Expedition.cs:345 < Vorschlag:Expedition.cs:248
+1121	fort	get_Allein:ExpeditionMorgen.cs:24 < get_Mindestens:ExpeditionMorgen.cs:29 < Vorschlag:Expedition.cs:256
+1001	fort	Vorschlag:Expedition.cs:302
+1060	fort	SchwererTagUnterwegs:ExpeditionLager.cs:44 < SchwererTag:SpielkernExpedition.cs:119 < Beschliesse:BergtourEntscheiden.cs:318 < Antworte:BergtourEntscheiden.cs:277
+1428	fort	StarbAufDerEtappe:ExpeditionTag.cs:204 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1547	fort	Abend:ExpeditionTag.cs:431 < Tag:Expedition.cs:378 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1280	fort	NachtDraussen:ExpeditionNot.cs:64 < Tag:Expedition.cs:378 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1427	fort	OhneMeldung:ExpeditionTag.cs:199 < Tag:Expedition.cs:378 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1102	fort	Melden:ExpeditionLager.cs:244 < Tag:Expedition.cs:378 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1136	fort	Beraten:ExpeditionMorgen.cs:50 < Morgen:ExpeditionMorgen.cs:47 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1262	fort	SucheVermisste:ExpeditionNot.cs:42 < Beraten:ExpeditionMorgen.cs:51 < Morgen:ExpeditionMorgen.cs:47 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1033	fort	Tag:Expedition.cs:379 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1341	fort	RechneNach:ExpeditionSpaehen.cs:120 < Beraten:ExpeditionMorgen.cs:62 < Morgen:ExpeditionMorgen.cs:47 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1226	fort	BrichAb:ExpeditionMorgen.cs:233
+1128	fort	Abschluss:ExpeditionMorgen.cs:36 < Schluss:ExpeditionMorgen.cs:19 < BrichAb:ExpeditionMorgen.cs:233
+1552	fort	MerkeAusgang:ExpeditionUmstand.cs:30 < Abschluss:ExpeditionMorgen.cs:36 < Schluss:ExpeditionMorgen.cs:19 < BrichAb:ExpeditionMorgen.cs:233
+1781	fort	WerNochDraussenIst:SpielkernHeimweg.cs:24 < BeendeExpedition:SpielkernLeiten.cs:131 < BeendeExpedition:SpielkernLeiten.cs:129
+1752	fort	Entlasse:SpielkernExpedition.cs:52 < BeendeExpedition:SpielkernLeiten.cs:131 < BeendeExpedition:SpielkernLeiten.cs:129
+1304	fort	Warnt:ExpeditionNot.cs:141 < ImLager:ExpeditionLager.cs:201 < Tag:Expedition.cs:375 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1007	fort	RuhtOben:Expedition.cs:321 < Vorschlag:Expedition.cs:244
+788	tot	Umweg:SpielkernEntscheiden.cs:63 < SucheUmweg:BergtourFern.cs:64 < Sammle:BergtourEntscheiden.cs:179 < Entscheide:BergtourEntscheiden.cs:241 < Mach:Bergtour.cs:166 < Schritt:Bergtour.cs:123
+231	tot	Beste:Geher.cs:101 < Umweg:SpielkernEntscheiden.cs:63 < SucheUmweg:BergtourFern.cs:64 < Sammle:BergtourEntscheiden.cs:179 < Entscheide:BergtourEntscheiden.cs:241 < Mach:Bergtour.cs:166 < Schritt:Bergtour.cs:123
+1308	fort	GibtEsRolle:ExpeditionRollen.cs:19 < Besetze:ExpeditionRollen.cs:20 < RueckeNach:ExpeditionRollen.cs:34 < Beraten:ExpeditionMorgen.cs:57 < Morgen:ExpeditionMorgen.cs:47 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246
+1142	tot	Beraten:ExpeditionMorgen.cs:61 < Morgen:ExpeditionMorgen.cs:47 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1142	fort	Beraten:ExpeditionMorgen.cs:61 < Morgen:ExpeditionMorgen.cs:47 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+537	tot	Beschliesse:BergtourEntscheiden.cs:295 < Antworte:BergtourEntscheiden.cs:277
+538	tot	<Beschliesse>b__0:BergtourEntscheiden.cs:297 < Beschliesse:BergtourEntscheiden.cs:297 < Antworte:BergtourEntscheiden.cs:277
+469	tot	JePerson:BergtourEntscheiden.cs:20 < Beschliesse:BergtourEntscheiden.cs:298 < Antworte:BergtourEntscheiden.cs:277
+540	tot	Beschliesse:BergtourEntscheiden.cs:298 < Antworte:BergtourEntscheiden.cs:277
+541	tot	Beschliesse:BergtourEntscheiden.cs:299 < Antworte:BergtourEntscheiden.cs:277
+543	tot	Beschliesse:BergtourEntscheiden.cs:300 < Antworte:BergtourEntscheiden.cs:277
+562	tot	Beschliesse:BergtourEntscheiden.cs:328 < Antworte:BergtourEntscheiden.cs:277
+1123	tot	FragtAllein:ExpeditionMorgen.cs:27 < Beraten:ExpeditionMorgen.cs:60 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1123	fort	FragtAllein:ExpeditionMorgen.cs:27 < Beraten:ExpeditionMorgen.cs:60 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1550	fort	Vergeht:Beziehungen.cs:98 < Abend:ExpeditionTag.cs:434 < Tag:Expedition.cs:378 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1133	tot	Keiner:ExpeditionMorgen.cs:45 < Beraten:ExpeditionMorgen.cs:52 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1133	fort	Keiner:ExpeditionMorgen.cs:45 < Beraten:ExpeditionMorgen.cs:52 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1135	tot	Keiner:ExpeditionMorgen.cs:45 < Beraten:ExpeditionMorgen.cs:52 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1135	fort	Keiner:ExpeditionMorgen.cs:45 < Beraten:ExpeditionMorgen.cs:52 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+400	tot	Reihe:Bergtour.cs:97 < PlanHinauf:Bergtour.cs:98 < Plane:Bergtour.cs:94 < Fuehre:BergtourEntscheiden.cs:432 < Beschliesse:BergtourEntscheiden.cs:338 < Antworte:BergtourEntscheiden.cs:277
+401	tot	Reihe:Bergtour.cs:97 < PlanHinauf:Bergtour.cs:98 < Plane:Bergtour.cs:94 < Fuehre:BergtourEntscheiden.cs:432 < Beschliesse:BergtourEntscheiden.cs:338 < Antworte:BergtourEntscheiden.cs:277
+402	tot	Zusammen:Bergtour.cs:104 < PlanHinauf:Bergtour.cs:98 < Plane:Bergtour.cs:94 < Fuehre:BergtourEntscheiden.cs:432 < Beschliesse:BergtourEntscheiden.cs:338 < Antworte:BergtourEntscheiden.cs:277
+403	tot	Zusammen:Bergtour.cs:106 < PlanHinauf:Bergtour.cs:98 < Plane:Bergtour.cs:94 < Fuehre:BergtourEntscheiden.cs:432 < Beschliesse:BergtourEntscheiden.cs:338 < Antworte:BergtourEntscheiden.cs:277
+404	tot	Zusammen:Bergtour.cs:106 < PlanHinauf:Bergtour.cs:98 < Plane:Bergtour.cs:94 < Fuehre:BergtourEntscheiden.cs:432 < Beschliesse:BergtourEntscheiden.cs:338 < Antworte:BergtourEntscheiden.cs:277
+405	tot	Zusammen:Bergtour.cs:106 < PlanHinauf:Bergtour.cs:98 < Plane:Bergtour.cs:94 < Fuehre:BergtourEntscheiden.cs:432 < Beschliesse:BergtourEntscheiden.cs:338 < Antworte:BergtourEntscheiden.cs:277
+830	tot	Strecke:Vorausschau.cs:311 < Zusammen:Bergtour.cs:104 < PlanHinauf:Bergtour.cs:98 < Plane:Bergtour.cs:94 < Fuehre:BergtourEntscheiden.cs:432 < Beschliesse:BergtourEntscheiden.cs:338 < Antworte:BergtourEntscheiden.cs:277
+809	tot	Stelle:Vorausschau.cs:158 < Strecke:Vorausschau.cs:310 < Zusammen:Bergtour.cs:104 < PlanHinauf:Bergtour.cs:98 < Plane:Bergtour.cs:94 < Fuehre:BergtourEntscheiden.cs:432 < Beschliesse:BergtourEntscheiden.cs:338
+810	tot	Rechne:Vorausschau.cs:184 < Stelle:Vorausschau.cs:163 < Strecke:Vorausschau.cs:310 < Zusammen:Bergtour.cs:104 < PlanHinauf:Bergtour.cs:98 < Plane:Bergtour.cs:94 < Fuehre:BergtourEntscheiden.cs:432
+812	tot	Rechne:Vorausschau.cs:184 < Stelle:Vorausschau.cs:163 < Strecke:Vorausschau.cs:310 < Zusammen:Bergtour.cs:104 < PlanHinauf:Bergtour.cs:98 < Plane:Bergtour.cs:94 < Fuehre:BergtourEntscheiden.cs:432
+813	tot	Rechne:Vorausschau.cs:185 < Stelle:Vorausschau.cs:163 < Strecke:Vorausschau.cs:310 < Zusammen:Bergtour.cs:104 < PlanHinauf:Bergtour.cs:98 < Plane:Bergtour.cs:94 < Fuehre:BergtourEntscheiden.cs:432
+814	tot	Rechne:Vorausschau.cs:185 < Stelle:Vorausschau.cs:163 < Strecke:Vorausschau.cs:310 < Zusammen:Bergtour.cs:104 < PlanHinauf:Bergtour.cs:98 < Plane:Bergtour.cs:94 < Fuehre:BergtourEntscheiden.cs:432
+240	tot	DarfHaken:Stellenrechnung.cs:193 < Rechne:Vorausschau.cs:199 < Stelle:Vorausschau.cs:163 < Strecke:Vorausschau.cs:310 < Zusammen:Bergtour.cs:104 < PlanHinauf:Bergtour.cs:98 < Plane:Bergtour.cs:94
+816	tot	Rechne:Vorausschau.cs:210 < Stelle:Vorausschau.cs:163 < Strecke:Vorausschau.cs:310 < Zusammen:Bergtour.cs:104 < PlanHinauf:Bergtour.cs:98 < Plane:Bergtour.cs:94 < Fuehre:BergtourEntscheiden.cs:432
+288	tot	<Rechne>g__Pruefe|2:Vorausschau.cs:203 < Rechne:Vorausschau.cs:214 < Stelle:Vorausschau.cs:163 < Strecke:Vorausschau.cs:310 < Zusammen:Bergtour.cs:104 < PlanHinauf:Bergtour.cs:98 < Plane:Bergtour.cs:94
+241	tot	<Rechne>g__Pruefe|2:Vorausschau.cs:203 < Rechne:Vorausschau.cs:214 < Stelle:Vorausschau.cs:163 < Strecke:Vorausschau.cs:310 < Zusammen:Bergtour.cs:104 < PlanHinauf:Bergtour.cs:98 < Plane:Bergtour.cs:94
+242	tot	<Rechne>g__Pruefe|2:Vorausschau.cs:203 < Rechne:Vorausschau.cs:214 < Stelle:Vorausschau.cs:163 < Strecke:Vorausschau.cs:310 < Zusammen:Bergtour.cs:104 < PlanHinauf:Bergtour.cs:98 < Plane:Bergtour.cs:94
+289	tot	FrageAuf:Unterwegs.cs:241 < <Rechne>g__Pruefe|2:Vorausschau.cs:203 < Rechne:Vorausschau.cs:214 < Stelle:Vorausschau.cs:163 < Strecke:Vorausschau.cs:310 < Zusammen:Bergtour.cs:104 < PlanHinauf:Bergtour.cs:98
+290	tot	FrageAuf:Unterwegs.cs:242 < <Rechne>g__Pruefe|2:Vorausschau.cs:203 < Rechne:Vorausschau.cs:214 < Stelle:Vorausschau.cs:163 < Strecke:Vorausschau.cs:310 < Zusammen:Bergtour.cs:104 < PlanHinauf:Bergtour.cs:98
+291	tot	FrageAuf:Unterwegs.cs:242 < <Rechne>g__Pruefe|2:Vorausschau.cs:203 < Rechne:Vorausschau.cs:214 < Stelle:Vorausschau.cs:163 < Strecke:Vorausschau.cs:310 < Zusammen:Bergtour.cs:104 < PlanHinauf:Bergtour.cs:98
+292	tot	FrageAuf:Unterwegs.cs:242 < <Rechne>g__Pruefe|2:Vorausschau.cs:203 < Rechne:Vorausschau.cs:214 < Stelle:Vorausschau.cs:163 < Strecke:Vorausschau.cs:310 < Zusammen:Bergtour.cs:104 < PlanHinauf:Bergtour.cs:98
+243	tot	Plane:Unterwegs.cs:64 < FrageAuf:Unterwegs.cs:251 < <Rechne>g__Pruefe|2:Vorausschau.cs:203 < Rechne:Vorausschau.cs:214 < Stelle:Vorausschau.cs:163 < Strecke:Vorausschau.cs:310 < Zusammen:Bergtour.cs:104
+244	tot	Plane:Unterwegs.cs:64 < FrageAuf:Unterwegs.cs:251 < <Rechne>g__Pruefe|2:Vorausschau.cs:203 < Rechne:Vorausschau.cs:214 < Stelle:Vorausschau.cs:163 < Strecke:Vorausschau.cs:310 < Zusammen:Bergtour.cs:104
+332	tot	GehenMoeglich:UnterwegsWurf.cs:81 < FrageAuf:Unterwegs.cs:245 < Rechne:Vorausschau.cs:188 < Stelle:Vorausschau.cs:163 < Strecke:Vorausschau.cs:310 < Zusammen:Bergtour.cs:104 < PlanHinauf:Bergtour.cs:98
+333	tot	GehenMoeglich:UnterwegsWurf.cs:81 < FrageAuf:Unterwegs.cs:245 < Rechne:Vorausschau.cs:188 < Stelle:Vorausschau.cs:163 < Strecke:Vorausschau.cs:310 < Zusammen:Bergtour.cs:104 < PlanHinauf:Bergtour.cs:98
+831	tot	Strecke:Vorausschau.cs:318 < Zusammen:Bergtour.cs:104 < PlanHinauf:Bergtour.cs:98 < Plane:Bergtour.cs:94 < Fuehre:BergtourEntscheiden.cs:432 < Beschliesse:BergtourEntscheiden.cs:338 < Antworte:BergtourEntscheiden.cs:277
+817	tot	Rechne:Vorausschau.cs:232 < Stelle:Vorausschau.cs:163 < <PlanHinunter>b__0:Bergtour.cs:99 < Zusammen:Bergtour.cs:104 < PlanHinunter:Bergtour.cs:99 < Plane:Bergtour.cs:94 < Fuehre:BergtourEntscheiden.cs:432
+1909	tot	Helfer:BergtourNotfall.cs:87 < BringeWeiter:BergtourNotfall.cs:357 < NotfallSchritt:BergtourNotfall.cs:44 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123
+1908	tot	Opfer:BergtourNotfall.cs:85 < BringeWeiter:BergtourNotfall.cs:357 < NotfallSchritt:BergtourNotfall.cs:44 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123
+1983	tot	BringeWeiter:BergtourNotfall.cs:358 < NotfallSchritt:BergtourNotfall.cs:44 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123
+1985	tot	BringeWeiter:BergtourNotfall.cs:358 < NotfallSchritt:BergtourNotfall.cs:44 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123
+1994	tot	BringeWeiter:BergtourNotfall.cs:367 < NotfallSchritt:BergtourNotfall.cs:44 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123
+944	fort	RundeWartet:Expedition.cs:219 < <Vorschlag>g__TraegtUnten|23:Expedition.cs:264 < Vorschlag:Expedition.cs:265
+1025	fort	Tag:Expedition.cs:369 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1239	tot	NachVersuch:ExpeditionMorgen.cs:255 < Beraten:ExpeditionMorgen.cs:64 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1239	fort	NachVersuch:ExpeditionMorgen.cs:255 < Beraten:ExpeditionMorgen.cs:64 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1211	tot	<SchickeZumGipfel>b__0:ExpeditionMorgen.cs:212 < SchickeZumGipfel:ExpeditionMorgen.cs:212
+1211	fort	<SchickeZumGipfel>b__0:ExpeditionMorgen.cs:212 < SchickeZumGipfel:ExpeditionMorgen.cs:212
+1009	fort	Vorschlag:Expedition.cs:244
+982	fort	Vorschlag:Expedition.cs:273
+1442	fort	Hinunter:ExpeditionTag.cs:225 < Mach:ExpeditionTag.cs:54 < Tag:Expedition.cs:369 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1443	fort	Hinunter:ExpeditionTag.cs:225 < Mach:ExpeditionTag.cs:54 < Tag:Expedition.cs:369 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1342	fort	GibAuf:ExpeditionSpaehen.cs:128 < RechneNach:ExpeditionSpaehen.cs:122 < Beraten:ExpeditionMorgen.cs:62 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1384	fort	Mach:ExpeditionTag.cs:56 < Tag:Expedition.cs:369 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+919	fort	get_NaechstesLager:Expedition.cs:133 < Beraten:ExpeditionMorgen.cs:60 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+916	fort	Kraft:ExpeditionTag.cs:369 < Kosten:ExpeditionTag.cs:365 < <GehtEsLos>b__13:ExpeditionMorgen.cs:174 < GehtEsLos:ExpeditionMorgen.cs:174 < Beraten:ExpeditionMorgen.cs:65 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246
+938	fort	WoEssenIst:Expedition.cs:203 < Vorschlag:Expedition.cs:244
+939	fort	WoEssenIst:Expedition.cs:203 < Vorschlag:Expedition.cs:244
+1021	fort	GipfelAuftraege:Expedition.cs:360 < Vorschlag:Expedition.cs:246
+1574	fort	Zeltlast:ExpeditionZelt.cs:32 < MitDemZelt:ExpeditionZelt.cs:37 < Mach:ExpeditionTag.cs:53 < Tag:Expedition.cs:369 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1580	fort	Trage:ExpeditionZelt.cs:42 < MitDemZelt:ExpeditionZelt.cs:37 < Mach:ExpeditionTag.cs:53 < Tag:Expedition.cs:369 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1581	fort	Trage:ExpeditionZelt.cs:42 < MitDemZelt:ExpeditionZelt.cs:37 < Mach:ExpeditionTag.cs:53 < Tag:Expedition.cs:369 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1591	fort	ZeltMitHinunter:ExpeditionZelt.cs:69 < Hinunter:ExpeditionTag.cs:228 < Mach:ExpeditionTag.cs:54 < Tag:Expedition.cs:369 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1119	fort	get_Uebrig:ExpeditionMorgen.cs:11 < NachVersuch:ExpeditionMorgen.cs:255 < Beraten:ExpeditionMorgen.cs:64 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+2075	tot	RechneTagMitNotfall:Expeditionsnot.cs:62 < RechneTag:SpielkernLeiten.cs:239
+2075	fort	RechneTagMitNotfall:Expeditionsnot.cs:62 < RechneTag:SpielkernLeiten.cs:239
+1309	tot	Besetze:ExpeditionRollen.cs:20 < RueckeNach:ExpeditionRollen.cs:34 < Beraten:ExpeditionMorgen.cs:57 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1309	fort	Besetze:ExpeditionRollen.cs:20 < RueckeNach:ExpeditionRollen.cs:34 < Beraten:ExpeditionMorgen.cs:57 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1241	tot	NachVersuch:ExpeditionMorgen.cs:256 < Beraten:ExpeditionMorgen.cs:64 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+1241	fort	NachVersuch:ExpeditionMorgen.cs:256 < Beraten:ExpeditionMorgen.cs:64 < Tag:Expedition.cs:380 < RechneTag:SpielkernLeiten.cs:246 < RechneTagMitNotfall:Expeditionsnot.cs:58 < RechneTag:SpielkernLeiten.cs:239
+2074	tot	RechneTagMitNotfall:Expeditionsnot.cs:62 < RechneTag:SpielkernLeiten.cs:239
+2074	fort	RechneTagMitNotfall:Expeditionsnot.cs:62 < RechneTag:SpielkernLeiten.cs:239
+2071	tot	RechneTagMitNotfall:Expeditionsnot.cs:59 < RechneTag:SpielkernLeiten.cs:239
+2071	fort	RechneTagMitNotfall:Expeditionsnot.cs:59 < RechneTag:SpielkernLeiten.cs:239
