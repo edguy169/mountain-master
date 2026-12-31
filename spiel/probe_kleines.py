@@ -126,7 +126,7 @@ async def hobby(neu,ok,ordner):
         await zur_tour(s,ort,route,1995,'July','Alpine style',1);da=[]
         async def merke(w,i):
             if w!='berg' or da and len(da)>3:return
-            if i<3 and await g.locator('[data-merk=spiel0]').count():await s.klick(merk='spiel0')
+            if i%25<2 and await g.locator('[data-merk=spiel0]').count():await s.klick(merk='spiel0')
             await s.berg();l=await g.evaluate(MENGE)
             if l and (not da or len(l)>len(da[-1])):
                 da.append(l);await s.berg();await s.malen(True);await s.berg();await s.foto(f'spieltest2_hobby_{"matterhorn" if route else "mont_blanc"}.jpg');await s.malen(False)
