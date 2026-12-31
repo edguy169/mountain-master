@@ -23,3 +23,4 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 31.12.2026 | FIX-11 | Training im Basislager | Zählt als Ausdauer, weil man auf dem Gletscher nicht wählen kann, was man übt | So lassen |
 | 31.12.2026 | FIX-11 | Dieselbe Wand | Eine Direttissima gibt es je Seite eines Bergs nur einmal | So lassen |
 | 31.12.2026 | FIX-11 | Weltstars fragen Fremde im Ausland | Wer weltweit bekannt ist, fragt auch vier Fremde aus aller Welt | Vier, so viele wie im eigenen Land |
+| 31.12.2026 | Auftraggeber | **Wie lange man ohne Seil stehen bleiben kann** (Merkliste 42) | Gibt es noch nicht | Hängt an Platz, Kraft und Nerven. Vorschlag mit Zahlen vor der nächsten Eichrunde. Dazu, nach wie vielen Tagen einen Partner, Freunde oder Zeltplatz ohne Bescheid vermissen |
