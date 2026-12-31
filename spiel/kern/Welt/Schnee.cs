@@ -275,6 +275,15 @@ public sealed class Schnee
         int t = tag; while (t < 0) t += 365; return _wetter.Hell(_zone, Wetter.Weltbeginn.AddDays(t)) is var (_, dunkel) && stunde < dunkel ? ErsterSonnentagMal : 1;
     }
 
+    /// <summary>Von wann bis wann die Sonne an diesem Tag einen Hang dieser Höhe und Richtung weich macht, null wenn sie nicht scheint oder er im Schatten liegt.</summary>
+    internal (double Von, double Bis)? SonneAuf(int hoehenstufe, int richtung, int tag)
+    {
+        if (!Sonnenhang(richtung)) return null; lock (_schloss) if (!Sonnig(Hole(hoehenstufe), tag)) return null;
+        int t = tag; while (t < 0) t += 365; return _wetter.Hell(_zone, Wetter.Weltbeginn.AddDays(t)) is var (_, dunkel) && dunkel > _weichAb[richtung] ? (_weichAb[richtung], dunkel) : null;
+    }
+    /// <summary>Neuschnee in den 24 Stunden bis zum Ende dieses Schritts von acht Stunden.</summary>
+    internal double Neu24(int hoehenstufe, int tag, int schritt) { lock (_schloss) { var st = Hole(hoehenstufe); int n = tag * 3 + schritt; return An(st, n).SchneeCm + An(st, n - 1).SchneeCm + An(st, n - 2).SchneeCm; } }
+
     /// <summary>Rechnet den Schnee einer Höhenstufe vom Beginn des Tages bis zu dieser Stunde weiter.</summary>
     /// <param name="leer">Ein abgegangener Hang mit eigener Rechnung: Richtung, Stunde des Abgangs an diesem Tag (vorher 0) und seine drei Werte.</param>
     private void Weiter(Hoehe st, double[] x, int tag, double bis, (int Richtung, double Ab, double[] Werte)? leer = null)

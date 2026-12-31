@@ -157,7 +157,7 @@ public sealed class Berggruppe
 
     // ---- Fürs Erzählen (S4.4b) ----
     /// <summary>Siehe <see cref="Bergtour.Gedacht"/>.</summary>
-    internal int[]? Gedacht; internal int GedachtAn = -1, SackgasseAn = -1; internal bool KeinZurueck, SpurWeg;
+    internal int[]? Gedacht; internal int GedachtAn = -1, SackgasseAn = -1; internal bool KeinZurueck, SpurWeg; internal int KleineTag, KleineZahl;          // so viele kleine Lawinen haben sie an diesem Tag schon bemerkt (LAWINEN L4)
     /// <summary>Wieder am Ausgangspunkt, dann steht hier dessen Feld, sonst -1.</summary>
     internal int Daheim = -1;
     /// <summary>Hier steht ihre Schneehöhle, und hier hat es mit einer nicht geklappt, sonst -1.</summary>

@@ -320,6 +320,7 @@ public sealed partial class Unterwegs
         double blick = Blickt(leute), augenL = Gefahren.Augen(Gefahrensorte.Lawine, blick), augenE = Gefahren.Augen(Gefahrensorte.Eis, blick), augenS = Gefahren.Augen(Gefahrensorte.Stein, blick);
         var r = new Bedrohung[leute.Count]; var g = Gefahren.R; double ab = uhr, beginn = Kletternde.Zeit(tag, uhr); var nummern = leute.Select(l => l.Wer.Nummer).ToArray(); int glied = -1, amSeil = AmSeil(leute, wie), helfer = leute.Count - 1;
         bool aus = !wie.AmFixseil && st.Klettern && Art(leute, wie) == Seilart.OhneSeil;      // aus der Wand geworfen
+        bool lose = aus || !st.Klettern && amSeil < 2;
         var stein = Treffer.Stein(); double wirft = aus ? stein.Schwer + stein.Leicht * g.SteinLeichtFaellt : 0;
         var (sTot, sSchwer) = Treffer.Spalte(amSeil); var (mTot, mSchwer) = Treffer.SpaltePartner(amSeil);
         foreach (var x in st.Glieder)
@@ -352,10 +353,11 @@ public sealed partial class Unterwegs
                             wechte = i == vorn ? p * (amSeil < 2 ? 1 : mit + (1 - mit) * (1 - g.WechtePartner)) : p * mit;
                         }
                     }
+                    double klein = lose && _g.Steil[f] >= g.Klein.ReisstAbGrad ? e.Klein * dt * g.Klein.ReisstMit : 0;       // wer ungesichert im Steilen steht, den reißt auch eine kleine Lawine mit
                     double um = wm.Tot * e.WechteMittel * dt + wg.Tot * e.WechteGross * dt;
-                    r[i] = r[i].Dann(new Bedrohung(0, e.Stein * dt * Math.Max(stein.Tot + stein.Schwer, stein.Tot + wirft), Math.Min(1, law * Math.Min(1, lawTot + (1 - lawTot) * lawSchwer)), e.Serac * dt * (se.Tot + se.Schwer), spalte,
+                    r[i] = r[i].Dann(new Bedrohung(0, e.Stein * dt * Math.Max(stein.Tot + stein.Schwer, stein.Tot + wirft), Math.Min(1, law * Math.Min(1, lawTot + (1 - lawTot) * lawSchwer) + klein), e.Serac * dt * (se.Tot + se.Schwer), spalte,
                         Math.Min(1, wechte + (wm.Tot + wm.Schwer) * e.WechteMittel * dt + (wg.Tot + wg.Schwer) * e.WechteGross * dt), 0, e.Blitz * dt * (_r.BlitzTot + (1 - _r.BlitzTot) / 2),
-                        Math.Min(1, e.Stein * dt * (stein.Tot + wirft) + law * lawTot + e.Serac * dt * se.Tot + spalteTot + wechte + um + e.Blitz * dt * _r.BlitzTot)));
+                        Math.Min(1, e.Stein * dt * (stein.Tot + wirft) + law * lawTot + klein + e.Serac * dt * se.Tot + spalteTot + wechte + um + e.Blitz * dt * _r.BlitzTot)));
                 }
                 t = ende;
                 if (t >= bis - 1e-9) break;

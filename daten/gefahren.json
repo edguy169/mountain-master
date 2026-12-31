@@ -24,6 +24,11 @@
   "suchgeraet_angeschlagen_faellt_aus": 0.1,
   "allein_heraus": [1, 1, 0.1, 0]
  },
+ "klein": {
+  "_": "LAWINEN L4, Startwerte: kleine Lawinen, die nur von selbst kommen, den Hang nicht leeren und keine Stufe haben. Je Hang und Tag, viel gilt ab so viel Neuschnee in 24 Stunden oder wenn die Sonne den Hang weich macht",
+  "je_hang_und_tag": 0.0002, "viel": 0.002, "viel_ab_neuschnee_cm": 5, "ab_grad": 35, "schnee_ab_cm": 1, "auslauf_grad": 35,
+  "reisst_ab_grad": 45, "reisst_mit": 0.1, "leicht": 0.02, "hoert_bis_m": 1500, "meldungen_am_tag": 2
+ },
 "schmelze": {"_": "EICHEN-K Punkt 6, ANNAHME, Stärke geschätzt: Grundgefahr bleibt immer, Sonne (nach Himmelsrichtung), Wärme und Bewölkung legen drauf", "sonne_grad": 12, "sonne_nachlauf_stunden": 2, "nachmittag_anteil": 0.5, "voll_ab_grad": 18, "bewoelkt_mal": 0.25, "eis_fest": 0.9, "eis_dazu": 0.6, "schnee_fest": 0.8, "schnee_dazu": 0.6},
  "serac": {"_karte_mal": "EICHEN-C, ANNAHME: Wie oft es einen trifft, wenn in der Bahn etwas herunterkommt. Eine Bahn ist breiter als das, was wirklich niedergeht. Geeicht am Khumbu-Eisbruch: rund 0,05 % je Hin und Her in echt, 0,18 % mit der Karte allein, und an allen Achttausendern war Eis die häufigste Todesursache", "karte_mal": 0.4, "_": "P102", "voll": 0.55, "voll_tot": 0.98, "rand_tot": [[0, 0.2], [30, 0.5], [40, 0.85]]},
  "stein": {"_": "P103. In der Karte stehen Treffer je Stunde in Prozent, Tagesmittel und ungefroren", "karte_mal": 0.005, "gefroren_mal": 0.2, "nachmittag_mal": 2, "nachmittag": [12, 18], "_nachmittag": "ANNAHME: von 12 bis 18 Uhr", "tot": 0.4, "ohne_seil_leicht_faellt": 0.5,

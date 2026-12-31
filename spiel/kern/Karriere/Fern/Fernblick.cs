@@ -30,7 +30,7 @@ public sealed partial class Fernblick
         _kraft = _g.Bausteine.Select(_r.BrauchtKraft).ToArray(); _duenn = _g.Bausteine.Select(_r.DuennesEis).ToArray();
         _droht = new byte[_g.N]; var gipfel = _g.Gipfel.Select(o => _g.Orte[o].Feld).ToHashSet();
         for (int f = 0; f < _g.N; f++)
-            _droht[f] = (byte)((_g.LawinenRichtung[f] != 0 || _g.Serac[f] > 0 || _g.Stein[f] > 0 || _g.WechteMittel[f] > 0 || _g.WechteGross[f] > 0 ? VonOben : 0) | (_g.LawinenHang[f] != 0 ? Loest : 0) | (_gef.Spalten(f) > 0 ? Spalten : 0) | (_g.Wechte[f] > 0 ? Wechte : 0) | (_g.Grat[f] != 0 || gipfel.Contains(f) ? Blitz : 0));
+            _droht[f] = (byte)((_g.LawinenRichtung[f] != 0 || _g.Serac[f] > 0 || _g.Stein[f] > 0 || _g.WechteMittel[f] > 0 || _g.WechteGross[f] > 0 || _g.Steil[f] >= _gr.Klein.ReisstAbGrad && _gef.Kleine.Kommt(f) ? VonOben : 0) | (_g.LawinenHang[f] != 0 ? Loest : 0) | (_gef.Spalten(f) > 0 ? Spalten : 0) | (_g.Wechte[f] > 0 ? Wechte : 0) | (_g.Grat[f] != 0 || gipfel.Contains(f) ? Blitz : 0));
         var t = _u.Treffer; for (int i = 0; i < 256; i++) (_serac[i], _wechteMittel[i], _wechteGross[i]) = (t.Serac(i), t.WechteVonOben(i, false), t.WechteVonOben(i, true));
         _stein = t.Stein(); _lawTot = t.LawineTot(false, 0, null); _lawTotWand = t.LawineTot(true, 0, null); _lawSchwer = _gr.Mitgerissen.Schwer / (1 - _gr.Mitgerissen.Tot);
         for (int i = 1; i < 8; i++) (_spalte[i], _spaltePartner[i]) = (t.Spalte(i), t.SpaltePartner(i));

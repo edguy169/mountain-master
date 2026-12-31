@@ -101,12 +101,14 @@ public sealed partial class Unterwegs
             var g = st.Glieder[k]; int f = g.Feld; double h = st.LaengeM > 0 ? stunden * g.LaengeM / st.LaengeM : stunden / st.Glieder.Length, m = g.LaengeM / 100;
             a.Puffer.Clear();
             Gefahren.Einschlaege(f, a.Tag, a.Uhr + ab, h, a.Nummern, a.Puffer, a.Blick);
+            Gefahren.Kleine.Einschlaege(f, a.Tag, a.Uhr + ab, h, _klein); if (_klein.Count > 0) { foreach (double t in _klein) a.Puffer.Add((t, G_.Klein, -1)); a.Puffer.Sort((x, y) => x.Item1.CompareTo(y.Item1)); }
             foreach (var (nach, was, wen) in a.Puffer) { Einschlag(a, f, was, wen, ab + nach, wie, frei, st, was == G_.Stein ? Gefahren.SteinVon(f, a.Tag, a.Uhr + ab, nach, wen, a.Nummern) : null); if (a.Halt is not null) return; }
             if (vorn >= 0) Tritt(a, st, wie, f, k, m, ab + h * a.Wurf.Random(), vorn, spur?[k] == Spurstand.Gut, ohneSeil);
             ab += h;
         }
     }
 
+    private readonly List<double> _klein = new();
     private static double BlickVon(Lauf a) { double r = 0; for (int i = 0; i < a.Leute.Count; i++) if (!a.Tot[i]) r = Math.Max(r, a.Leute[i].Koennen(Faehigkeit.Risiko)); return r; }
 
     /// <summary>Was man selbst auslöst: eine Lawine, eine Spalte, die Wechte unter einem.</summary>
@@ -158,6 +160,17 @@ public sealed partial class Unterwegs
         var da = Enumerable.Range(0, a.Leute.Count).Where(i => !a.Tot[i] && (wen < 0 || a.Nummern[i] == wen)).ToArray();
         if (da.Length == 0) return;
         if (was == G_.Lawine) { Lawine(a, st, f, wie.Einzeln && st is not null ? new[] { da[(int)(a.Wurf.Random() * da.Length)] } : da, nach, false); return; }
+        if (was == G_.Klein)
+        {
+            // Eine kleine Lawine reißt nur mit, wer im Steilen ungesichert ist, und begräbt keinen. Alle anderen erschrecken und haben Schnee im Nacken (LAWINEN L4)
+            var k = Gefahren.R.Klein; bool lose = _g.Steil[f] >= k.ReisstAbGrad && (ohneSeilInDerWand || st is { Klettern: false } && AmSeil(a.Leute, wie) < 2);
+            foreach (int i in da)
+            {
+                if (lose && a.Wurf.Random() < k.ReisstMit) { bool ab = Faellt(a, i, Sicherung.FaelltOhneSeil(a.Leute[i], st!, f, 1000, a.Tag, a.Uhr + nach), 100, nach); a.Unfaelle[i][^1] = a.Unfaelle[i][^1] with { Grund = Sturzgrund.KleineLawine, Halt = ab ? Sturzhalt.OhneSeil : Sturzhalt.Gehalten }; }
+                else a.Neu(i, new Unfall(Unfallursache.Lawine, lose && a.Wurf.Random() < k.Leicht ? Unfallfolge.Leicht : Unfallfolge.Heil, 0, false, nach, Klein: true));
+            }
+            if (da.Any(i => a.Liegt[i] || a.Tot[i])) a.Stopp(nach, f); return;
+        }
         foreach (int i in da)
         {
             Unfallfolge folge; int? stufe = null; var ursache = Unfallursache.Eisschlag;

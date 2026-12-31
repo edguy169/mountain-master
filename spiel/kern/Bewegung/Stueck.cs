@@ -60,6 +60,8 @@ public enum Sturzgrund : byte
     Getroffen, Wechte, Fixseil, Abseilen, Pendel, Steigklemme,
     /// <summary>Ein anderer am selben Seil riss ihn mit.</summary>
     Mitgerissen,
+    /// <summary>Eine kleine Lawine riss ihn mit (LAWINEN L4).</summary>
+    KleineLawine,
 }
 
 /// <summary>Was ihn hielt oder warum ihn nichts hielt (FIX-12).</summary>
@@ -87,8 +89,9 @@ public enum Sturzhalt : byte
 /// <param name="InDerSpalte">Er liegt in einer Spalte und muss erst heraus (P113).</param>
 /// <param name="Lage">Wie er nach einer Lawine liegt (P72), sonst null.</param>
 /// <param name="Retter">Wer ihn aus der Lawine gegraben hat, null wenn niemand graben musste oder konnte.</param>
+/// <param name="Klein">Es war nur eine kleine Lawine: Sie erschreckt, begräbt aber keinen.</param>
 /// <param name="Von">Wer den Stein losgetreten hat, null wenn er von selbst kam.</param>
-public sealed record Unfall(Unfallursache Ursache, Unfallfolge Folge, double HoeheM, bool Gehalten, double Stunde = 0, int? Stufe = null, bool InDerSpalte = false, Hergang Hergang = Hergang.Normal, Gefahren.Verschuettung? Lage = null, int? Retter = null, int? Von = null, Sturzgrund Grund = Sturzgrund.Keiner, Sturzhalt Halt = Sturzhalt.Keiner);
+public sealed record Unfall(Unfallursache Ursache, Unfallfolge Folge, double HoeheM, bool Gehalten, double Stunde = 0, int? Stufe = null, bool InDerSpalte = false, Hergang Hergang = Hergang.Normal, Gefahren.Verschuettung? Lage = null, int? Retter = null, int? Von = null, Sturzgrund Grund = Sturzgrund.Keiner, Sturzhalt Halt = Sturzhalt.Keiner, bool Klein = false);
 
 /// <summary>
 /// Das Ergebnis einer Bewegung für einen Kletterer (Auftrag S3). S3a füllt es, S3b macht daraus Energie, Kälte und Verletzung.
