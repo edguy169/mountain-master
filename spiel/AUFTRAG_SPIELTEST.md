@@ -48,3 +48,5 @@ Reihenfolge innerhalb eines Teils wie in der Tabelle.
 **Nachtrag zu Teil B (31.12.2026, S4e),** Funde aus `spiel/BERICHT_RED_E.md`: E9 gehört zu Punkt 7 (Lager und Reserve selbst bestimmen). Danach E8 (beim Planen wählen, worum es geht: Gipfel, Route, beides, egal, P183), E3 (Auftrag des Leiters ablehnen hat Folgen, P68), E6 (als Mitglied heimgehen), E7 (Spieler entscheidet selbst, ob er eine Krankheit verschweigt, P175), E11 (Gruppe ohne Chef plant gemeinsam, P179, P182) und `Expedition.Notruf` (Vorspulen hält bei einem Notruf an).
 
 E10 (Anmarsch und Rückmarsch) wird bei der einzelnen Tour nicht angeschlossen, sie beginnt am Ausgangspunkt (P323). In der Karriere gehört es zum Thema Expeditionen.
+
+**Ergänzt am 31.12.2026:** Punkte 20 bis 37 der Merkliste (zweites Spielen des Auftraggebers) gehören dazu, der Teil steht dort in der letzten Spalte. „Regeln“ macht FIX-12 mit, „Texte“ wird ein eigener Auftrag nach `spiel/TEXTREGELN.md`. Jeden Fehler zuerst nachspielen.

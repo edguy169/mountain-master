@@ -10,3 +10,5 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 31.12.2026 | EICHEN-K, L | Schmelze, Funk ab 8 Leuten, Bahn nach Todesfall doppelt gefährlich | Schon eingebaut, aber geschätzt | Dem Auftraggeber vorlegen |
 | 31.12.2026 | Prüfliste | Von Kletterern ausgelöste Lawinen | Unklar, ob es oft genug passiert | Erst messen, dann vorschlagen |
 | 31.12.2026 | Merkliste | Bänder und berühmte Stellen | Breite, Schwierigkeit und Gefahr je Stelle | Zuerst die Liste aller Stellen |
+| 31.12.2026 | Auftraggeber beim Spielen | Free Solo mit Fels 10 | Eine Route mit Stellen 7 bis 10 und eine neue mit 8 bis 9 am El Capitan gehen ohne ein einziges Ereignis | Mit den echten Free Solos vergleichen: Fast alle waren vorher lange eingeübt, ohne Kenntnis der Route muss es viel gefährlicher sein |
+| 31.12.2026 | Auftraggeber beim Spielen | Neue Route in der Wand, Meter am Tag | Um 11 Uhr sind die Seile fertig, obwohl gehakt und gebohrt wird | Mit Harding 1957 bis 1958 und Robbins 1961 vergleichen |
