@@ -122,3 +122,5 @@ Vom Auftraggeber: Dass drei von vier Leuten auf Berge über 6.000 m fahren, lieg
 6. **Probe** über 50 Jahre ohne Spieler wie im Bericht, vorher und nachher: wer je über 6.000 m war, nach Talent getrennt, Touren im Jahr, Zahl der verschiedenen Berge, neue Routen an El Capitan und an Bergen über 6.000 m nach Talent, dazu wer große Wände ab 6.000 m plant. Nichts daran drehen.
 
 Ergebnis in `spiel/BERICHT_WM_PLANUNG.md`, eigener Abschnitt.
+
+**Für Thema 5, Expeditionen (31.12.2026, aus RED-E):** Anmarsch und Rückmarsch (`BeginneAnmarsch`, `BeginneRueckmarsch`, `MarschTag`, `Marsch.cs`) sind gebaut, aber nirgends angeschlossen. In der Karriere anschließen.

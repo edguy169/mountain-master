@@ -209,3 +209,17 @@ Dazu aus den Anfragen, ebenfalls FIX-11: 54 (freie Tage im Basislager), 57 (einz
 - F5 bis F15, F17 und F18 wie vorgeschlagen. F16 ist schon behoben. Der Nebenfund (Absturz beim Anrufen) ist auch schon behoben (Anfrage 72).
 - F19, die Prüfungen: Zu jeder Antwort auf eine Frage und zu jeder Geldbuchung in Beziehungen, Ruhm und Planung eine Prüfung, die die Wirkung nachsieht. Danach die 32 unbemerkten verdrehten Stellen noch einmal einbauen, mindestens 28 müssen auffallen.
 
+
+# FIX-12, Regeln am Berg einschalten (31.12.2026, freigegeben, Chat S4c)
+
+Funde aus `spiel/BERICHT_RED_E.md`. Alles ist gebaut, aber niemand ruft es auf. Anschließen, nicht neu bauen.
+
+1. E1 Festsitzen ganz oben im Zelt (P61). Vorher und nachher Gipfel und Tote an Everest, Annapurna und Eiger-Nordwand messen. Verschieben sie sich deutlich, die Zahlen in den Bericht und nach `spiel/ZAHLEN_OFFEN.md`, nicht an anderen Werten drehen.
+2. E2 zurückgestellter Schreck oder Schock kommt später wirklich.
+3. E4 im Vorbeigehen lernen (P221).
+4. E5 einem anderen Last abnehmen, mit Knopf auf der Tour.
+5. Die unsicheren Stellen klären und anschließen, wo das Konzept es verlangt: `Fixseile.Beschaedige` und `BessereAus`, `Leiterregeln.ZweitesZiel`, `Linienplaner.DurchDieWand`, `Umplanen.Aenderungen`, `Lagerbuch.LegeAb` und `BaueAb`, `Sauerstoff.LeereWeg`, die Schalter `BohrhakenAmStand` und `MitHochtraegern`. Was überflüssig ist, begründen. `DarfAuch` wartet auf die Karriere.
+6. Der Testspieler (`ganze`) lernt die Seiten Route und Linie, damit lange Expeditionen zu Ende laufen. Danach die zwei Nebenfunde (Name der Route und Leute nach dem Laden) nachstellen und beheben.
+7. In `spiel/RED_K_LISTE.md` K164, K335 und K873 berichtigen, wenn sie im ganzen Spiel laufen.
+
+`kern/Leiten` und die Seiten der Expedition gehören S4e, `Linienplaner` und die 3D-Ansicht S6. Muss dort etwas hinein, eine Zeile ans Ende von `spiel/BRUECKE.md`. Nachweis je Punkt: Er läuft in einem ganzen Spiel über die Knöpfe. Bericht `spiel/BERICHT_FIX12.md`.

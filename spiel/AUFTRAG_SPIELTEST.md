@@ -44,3 +44,7 @@ Reihenfolge innerhalb eines Teils wie in der Tabelle.
 **Nicht in diesem Auftrag:** Bilder aller Berge (9), berühmte Stellen und Bänder. Sie hängen am Neurechnen der Karten.
 
 **Prüfen.** Jeder Punkt wird über die echten Knöpfe durchgespielt, an El Capitan, Eiger-Nordwand und Everest, nicht nur im Code gelesen. Regeln, die keine Seite je einschaltet, gelten als nicht gebaut. Berichte `spiel/BERICHT_SPIELTEST2_A.md`, `_B.md`, `_C.md`.
+
+**Nachtrag zu Teil B (31.12.2026, S4e),** Funde aus `spiel/BERICHT_RED_E.md`: E9 gehört zu Punkt 7 (Lager und Reserve selbst bestimmen). Danach E8 (beim Planen wählen, worum es geht: Gipfel, Route, beides, egal, P183), E3 (Auftrag des Leiters ablehnen hat Folgen, P68), E6 (als Mitglied heimgehen), E7 (Spieler entscheidet selbst, ob er eine Krankheit verschweigt, P175), E11 (Gruppe ohne Chef plant gemeinsam, P179, P182) und `Expedition.Notruf` (Vorspulen hält bei einem Notruf an).
+
+E10 (Anmarsch und Rückmarsch) wird bei der einzelnen Tour nicht angeschlossen, sie beginnt am Ausgangspunkt (P323). In der Karriere gehört es zum Thema Expeditionen.
