@@ -1156,6 +1156,7 @@
    "antworten": [
     "halb_so_wild",
     "sagt_nichts",
+    "sagt_wahrheit_gross",
     "sagt_wahrheit_gefaehrlich",
     "sagt_wahrheit_wahnsinn"
    ],
@@ -2220,8 +2221,8 @@
     "karriere_beziehungen.ihr_bleibt"
    ],
    "antworten": [
-    "hier_bleiben",
     "allein_ziehen",
+    "hier_bleiben",
     "sich_trennen"
    ],
    "werte": [
@@ -2381,6 +2382,7 @@
     "naehe",
     "nah",
     "ort",
+    "partner",
     "von",
     "wer"
    ],
@@ -3749,8 +3751,8 @@
     "karriere_ruhm.news_gegen_rechte"
    ],
    "antworten": [
-    "geld_verlangen",
-    "geld_lassen"
+    "geld_lassen",
+    "geld_verlangen"
    ],
    "werte": [
     "betrag",
@@ -3826,9 +3828,9 @@
     "karriere_ruhm.nimmt_dich_mit"
    ],
    "antworten": [
-    "zureden",
     "abraten",
-    "mitkommen_wollen"
+    "mitkommen_wollen",
+    "zureden"
    ],
    "werte": [
     "alter",
@@ -3995,12 +3997,7 @@
     "beruf_construction",
     "beruf_factory_industrial",
     "beruf_general_worker",
-    "beruf_part_time_11",
-    "beruf_forestry",
-    "beruf_tradesperson",
-    "beruf_office_admin",
-    "beruf_ski_work",
-    "beruf_teacher"
+    "beruf_part_time_11"
    ],
    "werte": [],
    "bedingungen": {}
@@ -4230,6 +4227,7 @@
    "antworten": [
     "ausweichen",
     "halb_so_wild",
+    "sagt_wahrheit_gross",
     "sagt_wahrheit_gefaehrlich"
    ],
    "werte": [
@@ -10687,38 +10685,6 @@
    "person": []
   },
   {
-   "nr": 526,
-   "regel": [
-    "P98"
-   ],
-   "wo": "Am Berg",
-   "wann": "Die Arbeit des Tages ist oben erledigt, es geht wieder hinunter",
-   "auswahl": [],
-   "beispiel": "Die Last liegt oben. Für heute war es das",
-   "kennung": "berg.arbeit_getan",
-   "gruppe": "Gipfel und Abstieg",
-   "haeufig": false,
-   "leute": [],
-   "werte": [],
-   "person": []
-  },
-  {
-   "nr": 527,
-   "regel": [
-    "P98"
-   ],
-   "wo": "Am Berg",
-   "wann": "Nach einem Arbeitstag wieder im Lager",
-   "auswahl": [],
-   "beispiel": "Wieder im Lager. Morgen geht es weiter",
-   "kennung": "berg.tag_zu_ende",
-   "gruppe": "Gipfel und Abstieg",
-   "haeufig": false,
-   "leute": [],
-   "werte": [],
-   "person": []
-  },
-  {
    "nr": 456,
    "regel": [
     "P340"
@@ -11452,7 +11418,7 @@
   {
    "nr": 468,
    "regel": [
-    "P188"
+    "P271"
    ],
    "wo": "Zuhause",
    "wann": "Das Konto ist leer",
@@ -11537,7 +11503,7 @@
   {
    "nr": 472,
    "regel": [
-    "P301"
+    "P268"
    ],
    "wo": "Zuhause",
    "wann": "Man ist umgezogen",
@@ -12254,7 +12220,7 @@
    "beispiel": "",
    "kennung": "zuhause.reise_verschoben",
    "weg": [
-    "halt"
+    "tagebuch"
    ],
    "texte": [
     "karriere_planung.verschoben"
@@ -12262,6 +12228,7 @@
    "antworten": [],
    "werte": [
     "jahr",
+    "naehe",
     "ziel"
    ],
    "bedingungen": {}
@@ -12293,7 +12260,7 @@
   {
    "nr": 498,
    "regel": [
-    "P222"
+    "P211"
    ],
    "wo": "Nach der Tour",
    "wann": "Eine neue Route braucht einen Namen",
@@ -12838,7 +12805,7 @@
   {
    "nr": 518,
    "regel": [
-    "P20"
+    "P95"
    ],
    "wo": "Zuhause",
    "wann": "Man ist in etwas besser geworden",
@@ -13119,68 +13086,6 @@
      "fremd"
     ]
    }
-  },
-  {
-   "nr": 526,
-   "regel": [
-    "P101"
-   ],
-   "wo": "Am Berg",
-   "wann": "Eine kleine Lawine geht über ihn hinweg und begräbt ihn nicht (P101)",
-   "auswahl": [
-    "weiter",
-    "umkehren"
-   ],
-   "beispiel": "Schnee läuft über dich, und dann ist es wieder still",
-   "kennung": "berg.kleine_lawine_trifft",
-   "gruppe": "Gefahr",
-   "haeufig": false,
-   "leute": [
-    "wer"
-   ],
-   "werte": [],
-   "person": [
-    "du",
-    "er"
-   ]
-  },
-  {
-   "nr": 527,
-   "regel": [
-    "P101"
-   ],
-   "wo": "Am Berg",
-   "wann": "In Sichtweite rutscht eine kleine Lawine den Hang hinunter (P101)",
-   "auswahl": [
-    "weiter",
-    "warten"
-   ],
-   "beispiel": "Drüben rutscht eine kleine Lawine ab",
-   "kennung": "berg.kleine_lawine_gesehen",
-   "gruppe": "Gefahr",
-   "haeufig": false,
-   "leute": [],
-   "werte": [],
-   "person": []
-  },
-  {
-   "nr": 528,
-   "regel": [
-    "P101"
-   ],
-   "wo": "Am Berg",
-   "wann": "Ganz in der Nähe rutscht eine kleine Lawine ab, zu hören und nicht zu sehen (P101)",
-   "auswahl": [
-    "weiter",
-    "warten"
-   ],
-   "beispiel": "Es rauscht ganz in der Nähe, zu sehen ist nichts",
-   "kennung": "berg.kleine_lawine_gehoert",
-   "gruppe": "Gefahr",
-   "haeufig": false,
-   "leute": [],
-   "werte": [],
-   "person": []
   }
  ]
 }

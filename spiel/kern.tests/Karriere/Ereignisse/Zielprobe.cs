@@ -27,6 +27,7 @@ public static class Zielprobe
         public void Kann(byte wie, params int[] wer) { foreach (int w in wer) for (int i = 0; i < 10; i++) K.Bestand[w].Kletterer.Koennen[i] = wie; }
         public void Ohne() { foreach (var q in K.Fragen.Offen.ToArray()) if (K.Fragen.Finde(q.Nr) is not null) K.Fragen.Beantworte(q.Nr, q.OhneAntwort); }
         public void Beruehmt(int wer, double wie) { var n = Innen.Rufe(K.Ruhm, "Aktuell", wer)!; foreach (string f in new[] { "Ruhm", "Ruhmeswerk", "Ansehen", "Lebenswerk" }) Innen.Setze(n, f, wie); }
+        public int Frei(params int[] leute) { foreach (int w in leute) foreach (var alt in K.Fahrten.Von(w).ToArray()) if (alt.Leute.Contains(w)) K.Fahrten.Heraus(alt, w, Ausfallgrund.Abgesagt); return leute[0]; }
         /// <summary>Eine echte Fahrt, die am Berg gerade läuft.</summary>
         public Fahrt AmBerg(string ziel, Fahrtart art, int leiter, params int[] leute)
         {
@@ -79,6 +80,10 @@ public static class Zielprobe
         ("beben_haus", new[] { "karriere_beziehungen.frage_beben_haus" }, 30, l => { l.AmBerg(Nanga, Fahrtart.Expedition, l.Mann, l.Mann, l.Einer(false)); for (int i = 0; i < 80; i++) { l.Ohne(); l.K.Weiter(1); } l.K.Bestand.Wechsle(l.Mann, Personenart.Hochtraeger); BekannteTests.Befreunde(l.K, l.Ich, l.Mann, 60, 60); l.K.Geld.Bekomme(l.Ich, 30000, Einnahme.Sonstiges); for (int i = 0; i < 6 && l.K.Offen("beziehungen/beben_haus") is null; i++) { l.K.Weiter(1); Beben(l, Nanga, true); } }),
         ("trennung_brief", new[] { "karriere_beziehungen.frage_trennung_brief" }, 60, l => { l.Zusammen(6, true); l.K.Geld.Bekomme(l.Ich, 60000, Einnahme.Sonstiges); l.AmBerg(Nanga, Fahrtart.Expedition, l.Ich, l.Ich, l.Mann); Innen.Setze(Z(l), "Gewarnt", true); l.K.Setze(l.Frau, l.Ich, 70, 3); Innen.Tue(l.K, l.K.Beziehungen, "PruefeTrennung", true); }),
         ("alpinstil", new[] { "karriere_ruhm.news_ersteralpinstil|karriere_ruhm.news_alpinstil" }, 70, l => { l.Beruehmt(l.Mann, 5000); var f = l.AmBerg(Nanga, Fahrtart.Expedition, l.Mann, l.Mann, l.Einer(false)); Innen.Tue(l.K, l.K.Ruhm, "TourInDieNews", f, new Toureintrag(l.K.Heute, Nanga, "", l.Mann, f.Leute.ToArray(), Array.Empty<int>(), Array.Empty<int>(), Tourausgang.Oben, 4, false, false, false, false, false, 8000, 0, 3000), Array.Empty<Chronikeintrag>(), Array.Empty<int>()); }),
+        ("kinderwunsch", new[] { "karriere_beziehungen.frage_kinderwunsch" }, 500, l => { l.Zusammen(9, true); Innen.Setze(Z(l), "PartnerWill", true); Innen.Setze(Z(l), "Kinderwunsch", false); Innen.Setze(Z(l), "Angesprochen", false); }),
+        ("schuetzling_geld", new[] { "karriere_beziehungen.frage_mentor_zahlt" }, 10, l => { Schueler(l); l.K.Verteiler.Melde(new GeldFehlt(l.Mann, ZuhauseTests.Plane(l.K, l.Mann, new[] { l.Mann, l.Frei(l.Einer(false)) }, ab: 90), 800)); }),
+        ("schuetzling_vorschlagen", new[] { "karriere_beziehungen.frage_vorschlagen" }, 10, l => { Schueler(l); l.Kann(10, l.Mann); int dritter = l.Frei(l.Einer(false)); l.K.Geld.Bekomme(dritter, 60000, Einnahme.Sonstiges); var f = ZuhauseTests.Plane(l.K, l.Ich, new[] { l.Ich, dritter }, ab: 150); l.Ohne(); Innen.Tue(l.K, l.K.Beziehungen, "PlatzFrei", f); }),
+        ("geteilt", new[] { "karriere_ruhm.news_geteilt" }, 70, l => { foreach (int w in new[] { l.Mann, l.Frau }) l.Beruehmt(w, 9000); int d = l.Einer(false); var f = l.AmBerg(Nanga, Fahrtart.Expedition, l.Mann, l.Mann, d); var g = l.AmBerg(Nanga, Fahrtart.Expedition, l.Frau, l.Frau, l.Einer(false, d)); l.K.Verteiler.Melde(new KonkurrenzAmBerg(f, g, true)); Innen.Tue(l.K, l.K.Ruhm, "TourInDieNews", f, new Toureintrag(l.K.Heute, Nanga, "", l.Mann, f.Leute.ToArray(), Array.Empty<int>(), Array.Empty<int>(), Tourausgang.Oben, 2, true, false, false, false, false, 8000, 0, 9000), new[] { new Chronikeintrag(l.K.Heute, Chronikart.Erstbesteigung, Nanga, "", f.Leute.ToArray()) }, Array.Empty<int>()); }),
     };
     /// <summary>Er war schon in Schnee und Eis unterwegs, und bei einer Firma wird ein Platz frei. 1963 gibt es auf der ganzen Welt nur neun (P157).</summary>
     private static void Schnee(Lage l) { var g = Stand(l, l.Ich); var f = g.GetType().GetField("Gemacht")!; f.SetValue(g, Enum.ToObject(f.FieldType, -1 & 0xFF)); foreach (object v in Innen.Feld<System.Collections.IDictionary>(l.K.Geld, "_vertraege").Values.Cast<object>().Where(v => Innen.Feld<string>(v, "Geber") == "firma_04" && Innen.Feld<int>(v, "Wer") != l.Ich).Take(1).ToArray()) Innen.Tue(l.K, l.K.Geld, "Beende", v, "aufgehoert"); }
@@ -87,6 +92,7 @@ public static class Zielprobe
     {
         Schnee(l); l.K.Mit(l.Ich, "SOCIABLE"); for (int i = 0; i < 380; i++) { l.Beruehmt(l.Ich, 9000); l.K.Weiter(1); if (l.K.Fragen.Offen.FirstOrDefault(q => q.Text.Schluessel == "karriere_geld.angebot_firma") is { } a) { l.K.Fragen.Beantworte(a.Nr, 0); return; } l.Ohne(); } { var frei = Innen.Feld<System.Collections.IDictionary>(l.K.Geld, "_vertraege").Values.Cast<object>().Where(v => Innen.Feld<string>(v, "Geber").StartsWith("firma")).Select(v => $"{Innen.Feld<string>(v, "Geber")} an {Innen.Feld<int>(v, "Wer")} bis {Innen.Feld<DateOnly?>(v, "Bis")} Ansehen {l.K.Ruhm.Ansehen(Innen.Feld<int>(v, "Wer")):0}"); throw new InvalidOperationException("keine Firma, ich " + l.Ich + ", Ansehen " + l.K.Ruhm.Ansehen(l.Ich) + "; " + string.Join("; ", frei)); }
     }
+    private static void Schueler(Lage l) { l.Kann(9, l.Ich); l.Kann(5, l.Mann); BekannteTests.Befreunde(l.K, l.Ich, l.Mann, 85, 85); l.K.Geld.Bekomme(l.Ich, 60000, Einnahme.Sonstiges); Innen.Tue(l.K, l.K.Beziehungen, "Nimm", l.Ich, l.Mann, false); l.Frei(l.Ich, l.Mann); l.Ohne(); }
     private static object Z(Lage l) => Innen.Feld<object>(l.K.Beziehungen, "Z");
     private static object Stand(Lage l, int wer) { var a = Innen.Feld<object>(l.K.Geld, "_geld"); return a.GetType().GetMethod("Finde")!.Invoke(a, new object[] { wer })!; }
     private static void Beben(Lage l, string berg, bool stark) { var typ = typeof(Kern.Karriere.Beziehungen.Beziehungsthema).Assembly.GetTypes().First(t => t.Name == "Bebentag"); Innen.Tue(l.K, l.K.Beziehungen, "BebenIst", Activator.CreateInstance(typ, l.K.Zeit.Wetterlage(berg), l.K.Heute, stark)); }
@@ -94,6 +100,13 @@ public static class Zielprobe
     {
         int dritter = l.Einer(false), opfer = l.Frau; l.K.Allein(opfer, dritter); int witwer = l.Einer(false, dritter); l.K.Paar(witwer, opfer);
         var f = l.AmBerg(Beziehungsprobe.Eiger, Fahrtart.Tour, vorn, l.Ich, l.Mann, dritter, opfer); l.K.Verteiler.Melde(new LawineAmBerg(f, l.K.Heute, 3, vorn, vorn, new[] { opfer }, new[] { vorn }, gewarnt ? new[] { dritter } : Array.Empty<int>(), "zusammen")); if (tot) l.K.Leute.Stirbt(opfer, Todesart.AmBerg, f.Ziel, Todesursache.Lawine); else l.K.Leute.Verletze(opfer, l.K.Heute.AddDays(40), 3);
+    }
+
+    /// <summary>Eine ganze Kindheit, mit 15 jedes Mal ein anderer Weg.</summary>
+    private static void Kindheit(Mitschrift m, int wahl)
+    {
+        var kern = KletterHilfe.Neu(7); var x = kern.NeuerKletterer(); var f = x.Fertig(kern.Kartei, kern.Wuerfel); string region = Kern.Karriere.Leute.Kindheit.Regionen(kern).Keys.First(); var k = kern.BeginneKindheit(new Kern.Karriere.Leute.Kindheitsangaben(region, Kern.Karriere.Leute.Kindheit.Regionen(kern)[region][0], "Max", "Muster", x.Aussehen, Talentstufe.Gut, Schwerpunkt.Allrounder, f.Eigenschaften.Select(e => kern.Eigenschaften[e].Code).ToArray(), 1));
+        while (k.Jetzt is { } s) { int w = s.Vorschlag; if (s.Text.FirstOrDefault(t => t.Schluessel == "karriere_leute.szene_beruf") is { } t0) { w = Math.Min(wahl, s.Antworten.Count - 1); var e = m.Nimm("weg", t0); foreach (var a in s.Antworten) e.Antworten.TryAdd(a.Schluessel, 0); e.Antworten[s.Antworten[w].Schluessel]++; } k.Antworte(w); }
     }
 
     public static void Lauf(string welche, string nach, TextWriter aus, string proben)
@@ -117,6 +130,7 @@ public static class Zielprobe
             if (fehlt.Count == 0) gut++; else aus.WriteLine($"{name}: es fehlt {string.Join(", ", fehlt)}{sagt}"); aus.Flush();
             if (nach.Length > 0) File.WriteAllText(nach, m.Als().ToJsonString(new JsonSerializerOptions { WriteIndented = true, Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping }));
         }
+        if (welche == "alle" || welche.Contains("mit_fuenfzehn")) { for (int w = 0; w < 3; w++) Kindheit(m, w); if (m.Alles.TryGetValue("karriere_leute.szene_beruf", out var e) && e.Antworten.Values.Count(x => x > 0) == 3) gut++; else aus.WriteLine("mit_fuenfzehn: es fehlt eine Antwort"); if (nach.Length > 0) File.WriteAllText(nach, m.Als().ToJsonString(new JsonSerializerOptions { WriteIndented = true, Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping })); }
         aus.WriteLine(gut + " Lagen gekommen");
     }
 }
