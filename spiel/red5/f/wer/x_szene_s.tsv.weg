@@ -1,0 +1,106 @@
+391	tot	get_Lebende:Berggruppe.cs:167
+537	tot	Beschliesse:BergtourEntscheiden.cs:295 < Antworte:BergtourEntscheiden.cs:277 < Antworte:Szenenfolge.cs:113 < Waehle:Szenenfolge.cs:87
+538	tot	<Beschliesse>b__0:BergtourEntscheiden.cs:297 < Beschliesse:BergtourEntscheiden.cs:297 < Antworte:BergtourEntscheiden.cs:277 < Antworte:Szenenfolge.cs:113 < Waehle:Szenenfolge.cs:87
+469	tot	JePerson:BergtourEntscheiden.cs:20 < Beschliesse:BergtourEntscheiden.cs:298 < Antworte:BergtourEntscheiden.cs:277 < Antworte:Szenenfolge.cs:113 < Waehle:Szenenfolge.cs:87
+540	tot	<Beschliesse>b__4:BergtourEntscheiden.cs:298 < Beschliesse:BergtourEntscheiden.cs:298 < Antworte:BergtourEntscheiden.cs:277 < Antworte:Szenenfolge.cs:113 < Waehle:Szenenfolge.cs:87
+541	tot	Beschliesse:BergtourEntscheiden.cs:299 < Antworte:BergtourEntscheiden.cs:277 < Antworte:Szenenfolge.cs:113 < Waehle:Szenenfolge.cs:87
+543	tot	Beschliesse:BergtourEntscheiden.cs:300 < Antworte:BergtourEntscheiden.cs:277 < Antworte:Szenenfolge.cs:113 < Waehle:Szenenfolge.cs:87
+1777	tot	RolleBei:SpielkernExpedition.cs:138 < Beschliesse:BergtourEntscheiden.cs:302 < Antworte:BergtourEntscheiden.cs:277 < Antworte:Szenenfolge.cs:113 < Waehle:Szenenfolge.cs:87
+2368	tot	Dabei:Beobachter.cs:29 < <.ctor>b__11_1:Beobachter.cs:26 < Beschliesse:BergtourEntscheiden.cs:319 < Antworte:BergtourEntscheiden.cs:277 < Antworte:Szenenfolge.cs:113 < Waehle:Szenenfolge.cs:87
+562	tot	Beschliesse:BergtourEntscheiden.cs:328 < Antworte:BergtourEntscheiden.cs:277 < Antworte:Szenenfolge.cs:113 < Waehle:Szenenfolge.cs:87
+449	tot	Melde:Bergtour.cs:263 < Gehe:BergtourGehen.cs:42 < Fuehre:BergtourEntscheiden.cs:445 < Beschliesse:BergtourEntscheiden.cs:338 < Antworte:BergtourEntscheiden.cs:277 < Antworte:Szenenfolge.cs:113 < Waehle:Szenenfolge.cs:87
+589	tot	Erzaehlt:BergtourEreignisse.cs:17 < SpurWeg:BergtourEreignisse.cs:100 < Gehe:BergtourGehen.cs:44 < Fuehre:BergtourEntscheiden.cs:445 < Beschliesse:BergtourEntscheiden.cs:338 < Antworte:BergtourEntscheiden.cs:277 < Antworte:Szenenfolge.cs:113
+2370	tot	Nimm:Beobachter.cs:48 < Schau:Beobachter.cs:91 < Hole:Szenenfolge.cs:128 < Antworte:Szenenfolge.cs:113 < Waehle:Szenenfolge.cs:87
+2378	tot	Schau:Beobachter.cs:91 < Hole:Szenenfolge.cs:128 < Antworte:Szenenfolge.cs:113 < Waehle:Szenenfolge.cs:87
+2395	tot	Schau:Beobachter.cs:173 < Hole:Szenenfolge.cs:128 < Antworte:Szenenfolge.cs:113 < Waehle:Szenenfolge.cs:87
+2399	tot	Schau:Beobachter.cs:184 < Hole:Szenenfolge.cs:128 < Antworte:Szenenfolge.cs:113 < Waehle:Szenenfolge.cs:87
+2452	tot	Lebt:Szenenfolge.cs:93 < Vorbei:Szenenfolge.cs:93 < Weiter:Szenenfolge.cs:57
+1900	tot	NotfallSchritt:BergtourNotfall.cs:42 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+1901	tot	NotfallSchritt:BergtourNotfall.cs:42 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+1902	tot	NotfallSchritt:BergtourNotfall.cs:45 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:58
+1909	tot	Helfer:BergtourNotfall.cs:87 < Erholt:BergtourNotfall.cs:94 < NotfallSchritt:BergtourNotfall.cs:47 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+2379	tot	<Schau>g__Neu|1:Beobachter.cs:94 < Schau:Beobachter.cs:169 < Hole:Szenenfolge.cs:128 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+1772	tot	SchwererTag:SpielkernExpedition.cs:121 < <Pruefe>b__5:BergtourGehen.cs:173 < <Pruefe>g__Dann|0:BergtourGehen.cs:162 < Vor:BergtourGehen.cs:267 < Ruhe:BergtourGehen.cs:240 < NotfallSchritt:BergtourNotfall.cs:61 < Mach:Bergtour.cs:145
+2026	tot	Suchrunde:BergtourSuche.cs:68 < Runde:BergtourSuche.cs:61 < Vermissen:BergtourSuche.cs:35 < NotfallSchritt:BergtourNotfall.cs:43 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123 < Tritt:Szenenfolge.cs:102
+2027	tot	Suchrunde:BergtourSuche.cs:68 < Runde:BergtourSuche.cs:61 < Vermissen:BergtourSuche.cs:35 < NotfallSchritt:BergtourNotfall.cs:43 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123 < Tritt:Szenenfolge.cs:102
+2036	tot	Suchrunde:BergtourSuche.cs:79 < Runde:BergtourSuche.cs:61 < Vermissen:BergtourSuche.cs:35 < NotfallSchritt:BergtourNotfall.cs:43 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123 < Tritt:Szenenfolge.cs:102
+1948	tot	Schicke:BergtourNotfall.cs:220 < NotfallSchritt:BergtourNotfall.cs:49 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+2457	tot	<Merke>b__0:Szenenfolge.cs:153 < Merke:Szenenfolge.cs:153 < Hole:Szenenfolge.cs:129 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+1908	tot	Opfer:BergtourNotfall.cs:85 < HubschrauberHolt:BergtourNotfall.cs:262 < NotfallSchritt:BergtourNotfall.cs:50 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+691	tot	GibtLastZurueck:BergtourHelfen.cs:71 < Schritt:Bergtour.cs:124 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+2056	tot	KlaereTote:BergtourSuche.cs:144 < Schritt:Bergtour.cs:124 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+2057	tot	KlaereTote:BergtourSuche.cs:144 < Schritt:Bergtour.cs:124 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+2061	tot	KlaereTote:BergtourSuche.cs:145 < Schritt:Bergtour.cs:124 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+658	tot	Trage:BergtourGehen.cs:117 < Gehe:BergtourGehen.cs:56 < Mach:Bergtour.cs:167 < Schritt:Bergtour.cs:123 < Rechne:Gemeinschaft.cs:138 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54
+648	tot	Gehe:BergtourGehen.cs:71 < Mach:Bergtour.cs:167 < Schritt:Bergtour.cs:123 < Rechne:Gemeinschaft.cs:138 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54 < Tritt:Szenenfolge.cs:102
+2551	tot	Rechne:Gemeinschaft.cs:142 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+2552	tot	Rechne:Gemeinschaft.cs:142 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+448	tot	Planer:Bergtour.cs:257 < Verabredet:BergtourSuche.cs:16 < VermisstAb:BergtourSuche.cs:23 < KlaereTote:BergtourSuche.cs:151 < Schritt:Bergtour.cs:124 < Rechne:Gemeinschaft.cs:138 < Schritt:Gemeinschaft.cs:95
+2062	tot	KlaereTote:BergtourSuche.cs:152 < Schritt:Bergtour.cs:124 < Rechne:Gemeinschaft.cs:138 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+2039	tot	Suchrunde:BergtourSuche.cs:85 < Runde:BergtourSuche.cs:61 < KlaereTote:BergtourSuche.cs:152 < Schritt:Bergtour.cs:124 < Rechne:Gemeinschaft.cs:138 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54
+2634	tot	RaeumeAuf:Tage.cs:18 < NeuerTagAmBerg:SpielkernTeams.cs:68 < SchrittAmBerg:SpielkernTeams.cs:55 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+2621	tot	Fort:SpielkernTeams.cs:158 < RaeumeAuf:Tage.cs:18 < NeuerTagAmBerg:SpielkernTeams.cs:68 < SchrittAmBerg:SpielkernTeams.cs:55 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+632	tot	Fuehre:BergtourEntscheiden.cs:437 < Beschliesse:BergtourEntscheiden.cs:338 < Antworte:BergtourEntscheiden.cs:277 < Antworte:Szenenfolge.cs:113 < Waehle:Szenenfolge.cs:87
+640	tot	Gehe:BergtourGehen.cs:48 < Fuehre:BergtourEntscheiden.cs:437 < Beschliesse:BergtourEntscheiden.cs:338 < Antworte:BergtourEntscheiden.cs:277 < Antworte:Szenenfolge.cs:113 < Waehle:Szenenfolge.cs:87
+2396	tot	Schau:Beobachter.cs:182 < Hole:Szenenfolge.cs:128 < Antworte:Szenenfolge.cs:113 < Waehle:Szenenfolge.cs:87
+2404	tot	Schau:Beobachter.cs:196 < Hole:Szenenfolge.cs:128 < Antworte:Szenenfolge.cs:113 < Waehle:Szenenfolge.cs:87
+2554	tot	UeberIhnen:Gemeinschaft.cs:152 < Rechne:Gemeinschaft.cs:138 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+434	tot	Koerperstand:Bergtour.cs:196 < Anlass:Bergtour.cs:173 < Mach:Bergtour.cs:166 < Schritt:Bergtour.cs:123 < Rechne:Gemeinschaft.cs:138 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54
+483	tot	<Sammle>b__176_1:BergtourEntscheiden.cs:93 < Sammle:BergtourEntscheiden.cs:93 < Entscheide:BergtourEntscheiden.cs:241 < Mach:Bergtour.cs:166 < Schritt:Bergtour.cs:123 < Rechne:Gemeinschaft.cs:138 < Schritt:Gemeinschaft.cs:95
+485	tot	<Sammle>b__176_2:BergtourEntscheiden.cs:93 < Sammle:BergtourEntscheiden.cs:93 < Entscheide:BergtourEntscheiden.cs:241 < Mach:Bergtour.cs:166 < Schritt:Bergtour.cs:123 < Rechne:Gemeinschaft.cs:138 < Schritt:Gemeinschaft.cs:95
+436	tot	Erstes:Bergtour.cs:200 < Anlass:Bergtour.cs:182 < Mach:Bergtour.cs:166 < Schritt:Bergtour.cs:123 < Rechne:Gemeinschaft.cs:138 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54
+437	tot	Erstes:Bergtour.cs:200 < Anlass:Bergtour.cs:182 < Mach:Bergtour.cs:166 < Schritt:Bergtour.cs:123 < Rechne:Gemeinschaft.cs:138 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54
+2674	tot	Sprecher:Team.cs:56 < RivaleAmBerg:SpielkernEntscheiden.cs:96 < Sammle:BergtourEntscheiden.cs:91 < Entscheide:BergtourEntscheiden.cs:241 < Mach:Bergtour.cs:166 < Schritt:Bergtour.cs:123 < Rechne:Gemeinschaft.cs:138
+659	tot	Unfaelle:BergtourGehen.cs:148 < Ruhe:BergtourGehen.cs:236 < Mach:Bergtour.cs:149 < Schritt:Bergtour.cs:123 < Rechne:Gemeinschaft.cs:138 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54
+676	tot	Ruhe:BergtourGehen.cs:230 < Mach:Bergtour.cs:149 < Schritt:Bergtour.cs:123 < Rechne:Gemeinschaft.cs:138 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54 < Tritt:Szenenfolge.cs:102
+608	tot	WaermenFuesse:BergtourEreignisse.cs:145 < Ruhe:BergtourGehen.cs:238 < Mach:Bergtour.cs:149 < Schritt:Bergtour.cs:123 < Rechne:Gemeinschaft.cs:138 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54
+678	tot	Ruhe:BergtourGehen.cs:239 < Mach:Bergtour.cs:149 < Schritt:Bergtour.cs:123 < Rechne:Gemeinschaft.cs:138 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54 < Tritt:Szenenfolge.cs:102
+2694	tot	HuetteVoll:Teilen.cs:50 < Nachtlager:Vorausschau.cs:100 < <Sammle>b__36:BergtourEntscheiden.cs:163 < <Sammle>g__NachNacht|18:BergtourEntscheiden.cs:163 < Sammle:BergtourEntscheiden.cs:172 < Entscheide:BergtourEntscheiden.cs:241 < Mach:Bergtour.cs:166
+2382	tot	Schau:Beobachter.cs:116 < Hole:Szenenfolge.cs:128 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+2049	tot	BringenSieDenToten:BergtourSuche.cs:122 < NotfallSchritt:BergtourNotfall.cs:42 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+1979	tot	Hinunter:BergtourNotfall.cs:342 < BringenSieDenToten:BergtourSuche.cs:123 < NotfallSchritt:BergtourNotfall.cs:42 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+1977	tot	Bringe:BergtourNotfall.cs:333 < Hinunter:BergtourNotfall.cs:346 < BringenSieDenToten:BergtourSuche.cs:123 < NotfallSchritt:BergtourNotfall.cs:42 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123 < Tritt:Szenenfolge.cs:102
+1978	tot	Bringe:BergtourNotfall.cs:333 < Hinunter:BergtourNotfall.cs:346 < BringenSieDenToten:BergtourSuche.cs:123 < NotfallSchritt:BergtourNotfall.cs:42 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123 < Tritt:Szenenfolge.cs:102
+1778	tot	RolleBei:SpielkernExpedition.cs:139 < Antworte:BergtourEntscheiden.cs:277 < Antworte:Szenenfolge.cs:113 < Weiter:Szenenfolge.cs:68
+1983	tot	BringeWeiter:BergtourNotfall.cs:358 < NotfallSchritt:BergtourNotfall.cs:44 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123 < Rechne:Gemeinschaft.cs:138 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54
+1985	tot	BringeWeiter:BergtourNotfall.cs:358 < NotfallSchritt:BergtourNotfall.cs:44 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123 < Rechne:Gemeinschaft.cs:138 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54
+1994	tot	BringeWeiter:BergtourNotfall.cs:367 < NotfallSchritt:BergtourNotfall.cs:44 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123 < Rechne:Gemeinschaft.cs:138 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54
+677	tot	Ruhe:BergtourGehen.cs:232 < Mach:Bergtour.cs:149 < Schritt:Bergtour.cs:123 < Rechne:Gemeinschaft.cs:138 < RechneEtappe:Gemeinschaft.cs:163 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54
+2557	tot	RechneEtappe:Gemeinschaft.cs:164 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+2570	tot	WerKoennteHelfen:Helfen.cs:39 < PruefeNot:Helfen.cs:78 < Rechne:Gemeinschaft.cs:143 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+2571	tot	WerKoennteHelfen:Helfen.cs:39 < PruefeNot:Helfen.cs:78 < Rechne:Gemeinschaft.cs:143 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+2555	tot	RechneEtappe:Gemeinschaft.cs:162 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+2556	tot	RechneEtappe:Gemeinschaft.cs:162 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+706	tot	Aus:BergtourSchlafen.cs:74 < Mach:Bergtour.cs:164 < Schritt:Bergtour.cs:123 < Rechne:Gemeinschaft.cs:138 < RechneEtappe:Gemeinschaft.cs:163 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54
+575	tot	Spalte:BergtourEntscheiden.cs:393 < <EntscheideNot>g__Geh|9:BergtourNotfall.cs:444 < <EntscheideNot>g__Boten|8:BergtourNotfall.cs:440 < EntscheideNot:BergtourNotfall.cs:428 < NotfallSchritt:BergtourNotfall.cs:60 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123
+2519	tot	<PruefeVerbund>b__0:Begegnung.cs:144 < PruefeVerbund:Begegnung.cs:144 < Rechne:Gemeinschaft.cs:144 < Schritt:Gemeinschaft.cs:95 < SchrittAmBerg:SpielkernTeams.cs:54 < Tritt:Szenenfolge.cs:102 < Weiter:Szenenfolge.cs:57
+594	tot	Erzaehle:BergtourEreignisse.cs:49 < Gehe:BergtourGehen.cs:58 < Fuehre:BergtourEntscheiden.cs:437 < Beschliesse:BergtourEntscheiden.cs:338 < Waehle:Szenenfolge.cs:87
+1957	tot	<KommenHelfer>b__5:BergtourNotfall.cs:241 < <KommenHelfer>b__1:BergtourNotfall.cs:241 < KommenHelfer:BergtourNotfall.cs:241 < NotfallSchritt:BergtourNotfall.cs:47 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123 < Laufe:Bergtour.cs:115
+1976	tot	TruppKommt:BergtourNotfall.cs:319 < NotfallSchritt:BergtourNotfall.cs:50 < Mach:Bergtour.cs:145 < Schritt:Bergtour.cs:123 < Laufe:Bergtour.cs:115 < Schluss:Szenenfolge.cs:118 < Weiter:Szenenfolge.cs:66
+2032	tot	<Suchrunde>g__Nah|9:BergtourSuche.cs:75 < Suchtrupp:Krisenregeln.cs:122 < Suchrunde:BergtourSuche.cs:76 < Runde:BergtourSuche.cs:61 < KlaereTote:BergtourSuche.cs:152 < Schritt:Bergtour.cs:124 < Laufe:Bergtour.cs:115
+2040	tot	Runde:BergtourSuche.cs:61 < KlaereTote:BergtourSuche.cs:152 < Schritt:Bergtour.cs:124 < Laufe:Bergtour.cs:115 < Schluss:Szenenfolge.cs:118 < Weiter:Szenenfolge.cs:66
+400	tot	Reihe:Bergtour.cs:97 < PlanHinunter:Bergtour.cs:99 < Rueckzug:BergtourEntscheiden.cs:406 < Hinab:BergtourNotfall.cs:327 < Hinunter:BergtourNotfall.cs:343 < BringenSieDenToten:BergtourSuche.cs:123 < NotfallSchritt:BergtourNotfall.cs:42
+401	tot	Reihe:Bergtour.cs:97 < PlanHinunter:Bergtour.cs:99 < Rueckzug:BergtourEntscheiden.cs:406 < Hinab:BergtourNotfall.cs:327 < Hinunter:BergtourNotfall.cs:343 < BringenSieDenToten:BergtourSuche.cs:123 < NotfallSchritt:BergtourNotfall.cs:42
+402	tot	Zusammen:Bergtour.cs:104 < Rueckzug:BergtourEntscheiden.cs:406 < Hinab:BergtourNotfall.cs:327 < Hinunter:BergtourNotfall.cs:343 < BringenSieDenToten:BergtourSuche.cs:123 < NotfallSchritt:BergtourNotfall.cs:42 < Mach:Bergtour.cs:145
+403	tot	Zusammen:Bergtour.cs:106 < Rueckzug:BergtourEntscheiden.cs:406 < Hinab:BergtourNotfall.cs:327 < Hinunter:BergtourNotfall.cs:343 < BringenSieDenToten:BergtourSuche.cs:123 < NotfallSchritt:BergtourNotfall.cs:42 < Mach:Bergtour.cs:145
+404	tot	Zusammen:Bergtour.cs:106 < Rueckzug:BergtourEntscheiden.cs:406 < Hinab:BergtourNotfall.cs:327 < Hinunter:BergtourNotfall.cs:343 < BringenSieDenToten:BergtourSuche.cs:123 < NotfallSchritt:BergtourNotfall.cs:42 < Mach:Bergtour.cs:145
+405	tot	Zusammen:Bergtour.cs:106 < Rueckzug:BergtourEntscheiden.cs:406 < Hinab:BergtourNotfall.cs:327 < Hinunter:BergtourNotfall.cs:343 < BringenSieDenToten:BergtourSuche.cs:123 < NotfallSchritt:BergtourNotfall.cs:42 < Mach:Bergtour.cs:145
+830	tot	<PlanHinunter>b__0:Bergtour.cs:99 < Zusammen:Bergtour.cs:104 < Rueckzug:BergtourEntscheiden.cs:406 < Hinab:BergtourNotfall.cs:327 < Hinunter:BergtourNotfall.cs:343 < BringenSieDenToten:BergtourSuche.cs:123 < NotfallSchritt:BergtourNotfall.cs:42
+809	tot	Stelle:Vorausschau.cs:158 < <PlanHinunter>b__0:Bergtour.cs:99 < Zusammen:Bergtour.cs:104 < Rueckzug:BergtourEntscheiden.cs:406 < Hinab:BergtourNotfall.cs:327 < Hinunter:BergtourNotfall.cs:343 < BringenSieDenToten:BergtourSuche.cs:123
+810	tot	Rechne:Vorausschau.cs:184 < Stelle:Vorausschau.cs:163 < <PlanHinunter>b__0:Bergtour.cs:99 < Zusammen:Bergtour.cs:104 < Rueckzug:BergtourEntscheiden.cs:406 < Hinab:BergtourNotfall.cs:327 < Hinunter:BergtourNotfall.cs:343
+812	tot	Rechne:Vorausschau.cs:184 < Stelle:Vorausschau.cs:163 < <PlanHinunter>b__0:Bergtour.cs:99 < Zusammen:Bergtour.cs:104 < Rueckzug:BergtourEntscheiden.cs:406 < Hinab:BergtourNotfall.cs:327 < Hinunter:BergtourNotfall.cs:343
+813	tot	Rechne:Vorausschau.cs:185 < Stelle:Vorausschau.cs:163 < <PlanHinunter>b__0:Bergtour.cs:99 < Zusammen:Bergtour.cs:104 < Rueckzug:BergtourEntscheiden.cs:406 < Hinab:BergtourNotfall.cs:327 < Hinunter:BergtourNotfall.cs:343
+814	tot	Rechne:Vorausschau.cs:185 < Stelle:Vorausschau.cs:163 < <PlanHinunter>b__0:Bergtour.cs:99 < Zusammen:Bergtour.cs:104 < Rueckzug:BergtourEntscheiden.cs:406 < Hinab:BergtourNotfall.cs:327 < Hinunter:BergtourNotfall.cs:343
+815	tot	Rechne:Vorausschau.cs:208 < Stelle:Vorausschau.cs:163 < <PlanHinunter>b__0:Bergtour.cs:99 < Zusammen:Bergtour.cs:104 < Rueckzug:BergtourEntscheiden.cs:406 < Hinab:BergtourNotfall.cs:327 < Hinunter:BergtourNotfall.cs:343
+288	tot	<Rechne>g__Pruefe|2:Vorausschau.cs:203 < Rechne:Vorausschau.cs:214 < Stelle:Vorausschau.cs:163 < <PlanHinunter>b__0:Bergtour.cs:99 < Zusammen:Bergtour.cs:104 < Rueckzug:BergtourEntscheiden.cs:406 < Hinab:BergtourNotfall.cs:327
+241	tot	<Rechne>g__Pruefe|2:Vorausschau.cs:203 < Rechne:Vorausschau.cs:214 < Stelle:Vorausschau.cs:163 < <PlanHinunter>b__0:Bergtour.cs:99 < Zusammen:Bergtour.cs:104 < Rueckzug:BergtourEntscheiden.cs:406 < Hinab:BergtourNotfall.cs:327
+242	tot	<Rechne>g__Pruefe|2:Vorausschau.cs:203 < Rechne:Vorausschau.cs:214 < Stelle:Vorausschau.cs:163 < <PlanHinunter>b__0:Bergtour.cs:99 < Zusammen:Bergtour.cs:104 < Rueckzug:BergtourEntscheiden.cs:406 < Hinab:BergtourNotfall.cs:327
+289	tot	FrageAuf:Unterwegs.cs:241 < <Rechne>g__Pruefe|2:Vorausschau.cs:203 < Rechne:Vorausschau.cs:214 < Stelle:Vorausschau.cs:163 < <PlanHinunter>b__0:Bergtour.cs:99 < Zusammen:Bergtour.cs:104 < Rueckzug:BergtourEntscheiden.cs:406
+290	tot	FrageAuf:Unterwegs.cs:242 < <Rechne>g__Pruefe|2:Vorausschau.cs:203 < Rechne:Vorausschau.cs:214 < Stelle:Vorausschau.cs:163 < <PlanHinunter>b__0:Bergtour.cs:99 < Zusammen:Bergtour.cs:104 < Rueckzug:BergtourEntscheiden.cs:406
+291	tot	FrageAuf:Unterwegs.cs:242 < <Rechne>g__Pruefe|2:Vorausschau.cs:203 < Rechne:Vorausschau.cs:214 < Stelle:Vorausschau.cs:163 < <PlanHinunter>b__0:Bergtour.cs:99 < Zusammen:Bergtour.cs:104 < Rueckzug:BergtourEntscheiden.cs:406
+292	tot	FrageAuf:Unterwegs.cs:242 < <Rechne>g__Pruefe|2:Vorausschau.cs:203 < Rechne:Vorausschau.cs:214 < Stelle:Vorausschau.cs:163 < <PlanHinunter>b__0:Bergtour.cs:99 < Zusammen:Bergtour.cs:104 < Rueckzug:BergtourEntscheiden.cs:406
+243	tot	Plane:Unterwegs.cs:64 < FrageAuf:Unterwegs.cs:251 < <Rechne>g__Pruefe|2:Vorausschau.cs:203 < Rechne:Vorausschau.cs:214 < Stelle:Vorausschau.cs:163 < <PlanHinunter>b__0:Bergtour.cs:99 < Zusammen:Bergtour.cs:104
+244	tot	Plane:Unterwegs.cs:64 < FrageAuf:Unterwegs.cs:251 < <Rechne>g__Pruefe|2:Vorausschau.cs:203 < Rechne:Vorausschau.cs:214 < Stelle:Vorausschau.cs:163 < <PlanHinunter>b__0:Bergtour.cs:99 < Zusammen:Bergtour.cs:104
+231	tot	Beste:Geher.cs:101 < Rechne:Vorausschau.cs:232 < Stelle:Vorausschau.cs:163 < <PlanHinunter>b__0:Bergtour.cs:99 < Zusammen:Bergtour.cs:104 < Rueckzug:BergtourEntscheiden.cs:406 < Hinab:BergtourNotfall.cs:327
+817	tot	Rechne:Vorausschau.cs:232 < Stelle:Vorausschau.cs:163 < <PlanHinunter>b__0:Bergtour.cs:99 < Zusammen:Bergtour.cs:104 < Rueckzug:BergtourEntscheiden.cs:406 < Hinab:BergtourNotfall.cs:327 < Hinunter:BergtourNotfall.cs:343
+831	tot	<PlanHinunter>b__0:Bergtour.cs:99 < Zusammen:Bergtour.cs:104 < Rueckzug:BergtourEntscheiden.cs:406 < Hinab:BergtourNotfall.cs:327 < Hinunter:BergtourNotfall.cs:343 < BringenSieDenToten:BergtourSuche.cs:123 < NotfallSchritt:BergtourNotfall.cs:42

@@ -1,10 +1,10 @@
 # Bericht RED5, Prüfer 7 (Zustand)
 
-Stand: Zwischenbericht nach Liste 3 (Speichern, Mengen, Grenzwerte). Liste 4 folgt.
+Stand: fertig, alle vier Listen (Speichern, Mengen, Grenzwerte, wer noch da ist).
 
 ## Für den Auftraggeber (in einfachen Worten)
 
-Geprüft wurden bisher drei Fragen: Geht beim Speichern und Laden etwas verloren? Verschwinden oder entstehen beim Spielen Essen, Material, Leute und andere Dinge von selbst? Greifen die Regeln an der richtigen Stelle?
+Geprüft wurden vier Fragen: Geht beim Speichern und Laden etwas verloren? Verschwinden oder entstehen beim Spielen Essen, Material, Leute und andere Dinge von selbst? Greifen die Regeln an der richtigen Stelle? Kommt das Spiel mit Toten, Heimgegangenen und zerstörten Lagern zurecht?
 
 Das meiste bleibt erhalten. Kaputte oder veränderte Spielstände haben das laufende Spiel in keinem Versuch beschädigt. Diese Dinge stimmen aber nicht:
 
@@ -37,6 +37,20 @@ Essen, Medizin, Funk, Flaschen und Leute bleiben beim Aufbrechen, Ankommen und T
 14. Fixseile werden nie wegen Sturm, Lawine, Neuschnee oder weil sie vom Vorjahr sind geprüft, nur einmal in der Woche (B).
 15. Stürzt einer schwer, erschrickt der Kamerad sofort. Laut Konzept soll er erst helfen und danach den Schreck bekommen (B).
 16. Bei der Suche nach Vermissten zählt nicht, ob sie verletzt sind oder ein Ödem haben. Dadurch wird zu lange auf sie gehofft (B).
+
+**Tote, Heimgegangene, zerstörte Lager**
+
+In rund 3200 Spielen, die meisten davon mit absichtlich herbeigeführten Todesfällen, ist das Spiel selbst kein einziges Mal abgestürzt. Zehn Läufe brachen in meinem Prüfgerät ab, nicht im Spiel. Beim Nachlesen sind dafür zwei weitere Dinge aufgefallen, die gebaut sind und nie benutzt werden:
+
+17. Eine Gruppe ohne Chef soll ihre Tour gemeinsam planen. Das ist gebaut, wird aber nie gestartet (B).
+18. Die Familien toter Hochträger sollen Geld bekommen, laut Konzept Pflicht. Der Betrag wird nirgends abgebucht (B). Vielleicht gehört das zum Karriereteil, dann ist es dort noch offen.
+
+**Zwei Fragen an dich**
+
+- Soll der Fußmarsch zum Basislager schon im Spiel sein (Punkt 13)? Mein Vorschlag: anschließen. Fehlt er mit Absicht, reicht eine Notiz.
+- Sollen Tote und Heimgegangene noch zur Größe einer Expedition zählen? Davon hängt ab, ob alle gemeinsam ruhen, bis wohin feste Seile hängen und ob es Posten gibt. Mein Vorschlag: nur die zählen, die noch da sind.
+
+**Was die vierte Liste nicht beweist:** Von 2720 Stellen sind nur 739 als richtig bestätigt und 85 gehören zu nie benutzten Teilen. Die übrigen 1896 wurden in den Läufen nie mit Toten oder Weggefallenen erreicht oder sind nur ein Verdacht. Fremde Gruppen am Berg habe ich kaum gezielt prüfen können.
 
 **Was die dritte Liste nicht beweist:** Von 4777 Vergleichen haben 1636 ein klares Ergebnis. Die übrigen kamen in den Läufen nicht genau auf der Grenze oder gar nicht vor. Sie sind nicht als richtig bestätigt.
 
@@ -253,3 +267,83 @@ Nicht messbar gewesen: 4 Vergleiche ließen sich nicht mitzählen. Höhenkrankhe
 - **Hitzschlag kommt praktisch nicht vor:** 219263 Tagesenden, nie 8 Stunden starke Hitze (`Koerper/Kaelte.cs:167`). Ob die Läufe zu selten in große Hitze führen, ist offen.
 - **Zelte flachlegen kostet keine Zeit:** Die Expedition legt Zelte selbst flach, verrechnet aber weder die 30 Minuten je Zelt noch das Aufstellen (Konzept Zeile 18863). Nur gelesen.
 
+
+## Liste 4: Wer noch da ist
+
+Erzeugt aus dem Programm (`spiel/red5/f/wer`): jede Stelle im Kern ohne Karriere und Kindheit, die Leute, Teams, Lager oder Sachen durchgeht, zählt oder einen davon herausgreift. In einer Kopie zählt jede Stelle mit, wie oft sie lief und ob dabei Leere, Tote oder Entfernte dabei waren. Am Spiel im Projekt ist nichts geändert.
+
+**Geprüft 824 von 2720** (stimmt 739, Fund 85, Verdacht 1896).
+
+| Ergebnis | Stellen |
+|---|---|
+| stimmt: mit Toten oder Entfernten gelaufen und gelesen | 414 |
+| stimmt: die Liste davor lässt Tote schon weg, im Lauf bestätigt | 325 |
+| Fund F13 (Anmarsch und Rückmarsch nie gestartet) | 48 |
+| Fund F17 (gemeinsames Planen nie gestartet) | 36 |
+| Fund F18 (Zahlung an die Familien) | 1 |
+| Verdacht V1 bis V4 (siehe unten) | 19 |
+| Verdacht: gelaufen, aber nie mit Toten, Entfernten oder Leeren | 1245 |
+| Verdacht: nur leer gefüttert | 215 |
+| Verdacht: in keinem Lauf erreicht | 393 |
+| Verdacht: nicht messbar | 24 |
+
+Jede Zeile mit Ergebnis und Grund: `spiel/red5/f/wer/ergebnis.tsv`. "stimmt" heißt: kein Absturz und beim Lesen nichts Falsches. Es wurde nicht für jede Stelle das Ergebnis einzeln nachgerechnet. Alle 414 gelesen, dazu 70 nie erreichte Stellen, die bei einer leeren Liste abstürzen könnten (ohne Fund).
+
+Läufe (Befehl `spiele <art> <ab> <sekunden> [schicksal|hart|wild]`, Arten knopf, expedition, abenteuer, szene):
+
+| Lauf | Spiele | Abbrüche |
+|---|---|---|
+| ohne Eingriff | 834 | 1 |
+| Todesfälle erzwungen | 1006 | 3 |
+| dazu Heimgegangene, Vermisste, zerstörte Lager | 659 | 3 |
+| sehr viele Tote, auch die eigene Figur | 741 | 3 |
+
+Alle Abbrüche liegen in den Knopfspielen. Entweder ein Fehler im Prüfgerät ohne Stelle im Kern, oder die Seite bot nach einem erzwungenen Tod kein "los" mehr an (künstliche Lage).
+
+## Funde aus Liste 4
+
+### F17 · B · Art 26: Gruppe ohne Chef plant nie gemeinsam
+- **Erlebt:** Freunde ohne Chef stimmen sich beim Planen nicht ab, niemand hat Einwände, niemand sagt wegen des Plans ab.
+- **Schritte:** `grep -rnw Gruppenplan spiel/kern spiel/kern.tests`: benutzt nur in `GruppeUndKarteTests.cs`. In allen Läufen oben lief keine der 36 Stellen.
+- **Erwartet:** Konzept Zeile 3354 bis 3372 (P182): Wer plant, und jeder sagt, was ihm nicht passt.
+- **Ursache:** `Leiten/SpielkernLeiten.cs:27` stellt den Plan bereit, keine Seite ruft ihn auf.
+- **Wo noch:** F13 und F18. Gesucht mit `ohne_aufrufer.py` in allen öffentlichen Angeboten des Spielkerns: 22 von 174 ohne Aufrufer. Die übrigen betreffen die Karriere, das Speichern oder sind nicht beurteilt.
+- **Vorschlag:** Anschließen oder als offen notieren.
+
+### F18 · B · Art 26: Familien toter Hochträger bekommen nichts
+- **Erlebt:** Ein Hochträger stirbt, die Zahlung an die Familie fällt nicht an.
+- **Schritte:** Suche nach `FuerDieFamili` in kern und kern.tests: Berechnet wird der Betrag, aufgerufen nur von `BasislagerTests.cs:101` und `HochtraegerTests.cs:48`.
+- **Erwartet:** Konzept Zeile 4990: Die Zahlung ist Pflicht und nicht abwählbar.
+- **Ursache:** `FuerDieFamilien` (`Leiten/SpielkernExpedition.cs:48`) hat keinen Aufrufer, auch nicht in der Karriere.
+- **Wo noch:** siehe F17.
+- **Vorschlag:** Beim Ende der Expedition abbuchen. Falls das der Karriereteil übernehmen soll, dort als offen notieren.
+
+## Verdacht aus Liste 4
+- **V1, ein Toter wird genannt:** `Szenen/Beobachter.cs:163` nimmt für "verstiegen" den Ersten am Seil, der Filter auf Lebende ist mit `|| true` ausgeschaltet. Nicht nachgestellt, nur möglich, wenn der Erste gerade gestorben ist. Vorschlag: `|| true` entfernen.
+- **V2, Teamgröße mit Toten und Heimgegangenen:** `Leiten/Expedition.cs:228, 345, 369, 379`, `ExpeditionZelt.cs:14`, `ExpeditionRollen.cs:19`, `ExpeditionGrund.cs:76` zählen alle, die je dabei waren. Ohne lebende Hochträger gibt es weiter den Posten "Verbindung zu den Hochträgern". In den Läufen erreicht, Wirkung nicht einzeln nachgestellt. Frage oben.
+- **V3, Sachen der Toten:** Bei der Suche zählt ein Biwaksack nur, wenn auch jeder Tote einen hat, und das Essen des Toten zählt für die Lebenden mit (`Notfall/BergtourSuche.cs:68`). Trittleitern eines Toten zählen beim Umweg (`Entscheiden/SpielkernEntscheiden.cs:63`). Ob die Sachen bei der Gruppe bleiben sollen, ist offen.
+- **V4, Toter als Anführer:** `Leiten/SpielkernExpedition.cs:138` wählt ohne Anführer den mit der besten Führung auch unter Toten. Nur mit erzwungenen Toden erreicht, Wirkung sehr klein.
+
+## Übersicht je Fehlerart
+
+| Art | Funde | Versucht |
+|---|---|---|
+| 3 Übergang nur halb | F10, F11 (auch F4, F7) | Liste 2, 262 von 341 |
+| 4 Seltene Kombination | keiner | rund 2400 Spiele mit erzwungenen Todesfällen |
+| 9 Anzeige passt nicht | nur als Zusatz (F8, F9) | Liste 1, Vergleich nach dem Laden |
+| 10 Falscher Ersatzwert | nur als Zusatz (F11, F14) | Liste 3 |
+| 11 Falscher Zeitraum | nur als Zusatz (F1) | Liste 3, 1636 von 4777 |
+| 14 Abgeschaltetes kommt zurück | keiner | Liste 4, 824 von 2720 |
+| 15 Der letzte Eintrag gewinnt | nur als Zusatz (F1) | Listen 1 und 2 |
+| 18 Harte Sperre | keiner | Liste 3 |
+| 26 Gebaut, nie angeschlossen | F3, F12 bis F18 | Listen 3 und 4, Suche nach Aufrufern |
+| 28 Nach dem Laden anders | F1, F2, F4 bis F9 | Liste 1, 1692 von 1974 |
+| 30 Falsche Richtung | nur als Zusatz (F3) | Liste 3 |
+| 32 Zwei Regeln widersprechen sich | nur als Zusatz (F15) | Liste 3 |
+
+Nach den übrigen Arten wurde nicht gezielt gesucht.
+
+## Nicht prüfbar oder nicht geschafft
+- Anmarsch und Planen ohne Chef lassen sich nicht spielen (F13, F17).
+- Fremde Teams und das gemeinsame Leben (`kern/Teams`) wurden in den Läufen nur teilweise erreicht.
+- Die offenen Zeilen aller vier Listen stehen in den jeweiligen Ergebnisdateien als Verdacht.
