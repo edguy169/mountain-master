@@ -15,7 +15,8 @@ Vorbild ist das Tourenbuch eines Bergsteigers von 1963, abends im Zelt geschrieb
 3. **Folge dazu,** wenn es eine gibt und der Spieler sie kennen muss: Zeit verloren, verletzt, Seil weg, Rückweg zu.
 4. **Eine Beobachtung dazu,** nur wenn sie etwas zeigt, das zur Lage gehört und bei der nächsten Entscheidung hilft oder die Stelle unverwechselbar macht.
 5. **Aufhören.** Der letzte Satz ist das letzte, was geschah oder zu sehen war.
-6. **Laut lesen** und fragen, ob ein Kletterer das so zu einem anderen sagen würde.
+6. **Vor der Entscheidung aufhören** (Auftraggeber, 31.12.2026). Ein Text erzählt, was geschieht, nie, was der Spieler daraufhin tut, wenn er das selbst entscheiden kann. Was nach seiner Wahl geschieht, ist ein eigener Text. Falsch: „Die Lawine reißt sie mit. Du läufst hinunter und gräbst sie aus.“ Richtig: „Die Lawine reißt sie mit. Unten schaut ein Arm aus dem Schnee.“ Dann kommt die Frage. Gilt auch für kleine Dinge wie umkehren, ausweichen, Last abnehmen, Seil hängen lassen. Was die anderen von sich aus tun, darf dastehen.
+7. **Laut lesen** und fragen, ob ein Kletterer das so zu einem anderen sagen würde.
 
 ## 3. Was in den Text gehört
 
