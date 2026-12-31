@@ -59,12 +59,16 @@ public sealed partial class Expeditionsthema
         }
         return null;
     }
-    /// <summary>Der nächste Termin, an dem der Platz frei ist und das Land noch Genehmigungen gibt, in den nächsten drei Jahren.</summary>
+    /// <summary>Hält dieser Leiter an diesem Berg schon einen Platz? Einen zweiten bekommt er nicht.</summary>
+    private bool HatSchon(Fahrt f, Erlaubnisregel r) => r.Platz != Platzart.Frei && _antrag.Values.Any(a => a.Fahrt != f.Nr && a.Ziel == f.Ziel && a.Land == r.Land && K.Fahrten.Finde(a.Fahrt)?.Leiter == f.Leiter);
+    /// <summary>Wird ein Antrag für diese Abreise sicher abgelehnt? Zu spät, zu früh, gesperrt, zu viele Leute, nicht eingeladen, oder er hält dort schon einen Platz.</summary>
+    private bool KeineChance(Fahrt f, Erlaubnisregel r, DateOnly ab) => r.Stand == Genehmigungsstand.Gesperrt || ab.AddMonths(-r.VorlaufMonate) < K.Heute || ab > K.Heute.AddYears(R.AntragJahre) || f.Leute.Count > r.Hoechstens || f.Leute.Any(w => Gesperrt(w, r.Land, ab)) || r.Einladung && !Eingeladen(f.Leiter, r.Land, ab) || HatSchon(f, r);
+    /// <summary>Der nächste Termin, für den er jetzt einen Antrag stellen kann, an dem der Platz frei ist und das Land noch Genehmigungen gibt, in den nächsten drei Jahren.</summary>
     private DateOnly? NaechsterFreier(Fahrt f, int abMonat)
     {
         var gut = K.Zeit.GuteMonate(f.Ziel); int lang = f.Rueckkehr.DayNumber - f.Abreise.DayNumber; for (int m = abMonat; m <= 12 * R.AntragJahre; m++)
         {
-            var ab = f.Abreise.AddMonths(m); if (!gut.Contains(ab.AddDays(30).Month)) continue; var r = Regel(f.Leiter, f.Ziel, ab, f.Leute.Count); if (r.Stand == Genehmigungsstand.Gesperrt || ab.AddMonths(-r.VorlaufMonate) < K.Heute || WerHatPlatz(f.Ziel, r, ab, ab.AddDays(lang), f.Nr) is not null || f.Leute.Any(w => !K.Fahrten.Frei(w, ab, ab.AddDays(lang), f))) continue; return ab;
+            var ab = f.Abreise.AddMonths(m); if (ab > K.Heute.AddYears(R.AntragJahre)) break; if (!gut.Contains(ab.AddDays(30).Month)) continue; var r = Regel(f.Leiter, f.Ziel, ab, f.Leute.Count); if (r.Stand != Genehmigungsstand.Unnoetig && KeineChance(f, r, ab) || WerHatPlatz(f.Ziel, r, ab, ab.AddDays(lang), f.Nr) is not null || f.Leute.Any(w => !K.Fahrten.Frei(w, ab, ab.AddDays(lang), f))) continue; return ab;
         }
         return null;
     }
@@ -81,7 +85,7 @@ public sealed partial class Expeditionsthema
     {
         var r = Regel(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count, Von(f.Nr)?.HochtraegerZahl ?? 0); if (r.Stand == Genehmigungsstand.Unnoetig) return; bool start = K.Leute.Startexpedition(f.Nr) is not null;
         // Zu spät, zu früh, gesperrt, zu viele Leute, nicht eingeladen, oder er hält dort schon einen Platz: Dann gibt es keine
-        if (!start && (r.Stand == Genehmigungsstand.Gesperrt || f.Abreise.AddMonths(-r.VorlaufMonate) < K.Heute || f.Abreise > K.Heute.AddYears(R.AntragJahre) || f.Leute.Count > r.Hoechstens || f.Leute.Any(w => Gesperrt(w, r.Land, f.Abreise)) || r.Einladung && !Eingeladen(f.Leiter, r.Land, f.Abreise) || r.Platz != Platzart.Frei && _antrag.Values.Any(a => a.Ziel == f.Ziel && a.Land == r.Land && K.Fahrten.Finde(a.Fahrt)?.Leiter == f.Leiter))) { Abgelehnt(f); return; }
+        if (!start && KeineChance(f, r, f.Abreise)) { Abgelehnt(f); return; }
         _antrag[f.Nr] = new Antrag { Fahrt = f.Nr, Land = r.Land, Ziel = f.Ziel, Preis = (int)Math.Round(r.Preis * Gebuehrteil(Verantwortlich(f), f.Ziel, f.Abreise)), Platz = r.Platz, Gestellt = K.Heute.DayNumber, Von = f.Abreise.DayNumber, Bis = f.Rueckkehr.DayNumber, Saison = R.Saison(f.Abreise) }; if (_exp.TryGetValue(f.Nr, out var x)) x.Marken["antrag"] = 1;
         // Entschieden wird am Ende des Monats, über alle Anträge aus diesem Monat
         var ende = new DateOnly(K.Heute.Year, K.Heute.Month, 1).AddMonths(1); if (_entscheidAm != ende.DayNumber) { _entscheidAm = ende.DayNumber; Merke(ende, "expeditionen/entscheid"); }
@@ -106,7 +110,7 @@ public sealed partial class Expeditionsthema
     /// <summary>Er sieht Land, Preis und wann die Antwort kommt. Ist es zu spät oder zu, steht das dabei, und er hat die Wahl aus P288 und P281.</summary>
     private void FrageAntrag(Fahrt f)
     {
-        var r = Regel(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count, Von(f.Nr)?.HochtraegerZahl ?? 0); if (r.Stand == Genehmigungsstand.Gesperrt || f.Abreise.AddMonths(-r.VorlaufMonate) < K.Heute || Gesperrt(f.Leiter, r.Land, f.Abreise) || r.Einladung && !Eingeladen(f.Leiter, r.Land, f.Abreise) || WerHatPlatz(f.Ziel, r, f.Abreise, f.Rueckkehr, f.Nr) is not null || f.Leute.Count > r.Hoechstens) { FrageLeer(f); return; }
+        var r = Regel(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count, Von(f.Nr)?.HochtraegerZahl ?? 0); if (KeineChance(f, r, f.Abreise) || WerHatPlatz(f.Ziel, r, f.Abreise, f.Rueckkehr, f.Nr) is not null) { FrageLeer(f); return; }
         K.Fragen.Stelle("expeditionen/antrag", Text("frage_antrag", ("ziel", Berg(f.Ziel)), ("land", Landwort(r.Land)), ("m", r.Preis), ("monate", r.VorlaufMonate)), new[] { Text("beantragen"), Ohne(f), Text("fehlt_absagen") }, 0, 0, Spaetestens(f, r), 0, f.Nr, "antrag heimlich ab");
     }
     private DateOnly Spaetestens(Fahrt f, Erlaubnisregel r) { var bis = f.Abreise.AddMonths(-r.VorlaufMonate); var bald = K.Heute.AddDays(14); return bis < bald ? bis < K.Heute ? K.Heute : bis : bald; }
@@ -114,7 +118,7 @@ public sealed partial class Expeditionsthema
     private void FrageLeer(Fahrt f)
     {
         var r = Regel(f.Leiter, f.Ziel, f.Abreise, f.Leute.Count); var l = new List<(string A, TextRef T)>(); if (NaechsterFreier(f, 1) is { } frei) l.Add(("frei:" + frei.DayNumber.ToString(CultureInfo.InvariantCulture), Text("naechster_termin", ("monat", Monat(frei)), ("jahr", frei.Year)))); var hat = WerHatPlatz(f.Ziel, r, f.Abreise, f.Rueckkehr, f.Nr); if (hat is not null && Geplant(hat.Fahrt) is { } g) l.Add(("team", Text("fragt_leiter", ("wer", Name(g.Leiter))))); l.Add(("heimlich", Ohne(f))); l.Add(("ab", Text("fehlt_absagen")));
-        string warum = hat is not null ? "leer_vergeben" : Gesperrt(f.Leiter, r.Land, f.Abreise) ? "leer_strafe" : r.Stand == Genehmigungsstand.Gesperrt ? "leer_zu" : r.Einladung ? "leer_einladung" : f.Leute.Count > r.Hoechstens ? "leer_leute" : "leer_spaet"; int ab = l.Count - 1; K.Fragen.Stelle("expeditionen/leer", Text(warum, ("ziel", Berg(f.Ziel)), ("land", Landwort(r.Land)), ("monate", r.VorlaufMonate), ("zahl", r.Hoechstens)), l.Select(y => y.T).ToArray(), l[0].A.StartsWith("frei", StringComparison.Ordinal) ? 0 : ab, ab, K.Heute.AddDays(14), 0, f.Nr, string.Join(' ', l.Select(y => y.A)));
+        string warum = HatSchon(f, r) ? "leer_schon" : hat is not null ? "leer_vergeben" : Gesperrt(f.Leiter, r.Land, f.Abreise) ? "leer_strafe" : r.Stand == Genehmigungsstand.Gesperrt ? "leer_zu" : r.Einladung ? "leer_einladung" : f.Leute.Count > r.Hoechstens ? "leer_leute" : "leer_spaet"; int ab = l.Count - 1; K.Fragen.Stelle("expeditionen/leer", Text(warum, ("ziel", Berg(f.Ziel)), ("land", Landwort(r.Land)), ("monate", r.VorlaufMonate), ("zahl", r.Hoechstens)), l.Select(y => y.T).ToArray(), l[0].A.StartsWith("frei", StringComparison.Ordinal) ? 0 : ab, ab, K.Heute.AddDays(14), 0, f.Nr, string.Join(' ', l.Select(y => y.A)));
     }
     private void NachAntrag(Fahrt f, string was)
     {

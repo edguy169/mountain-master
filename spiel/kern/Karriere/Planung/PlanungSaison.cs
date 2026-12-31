@@ -309,10 +309,12 @@ public sealed partial class Planungsthema
     }
 
     public bool VerschiebeUmEinJahr(int fahrtNr) => K.Fahrten.Finde(fahrtNr) is { Stand: Fahrtstand.Geplant } f && Verschiebe(f);
+    public bool GehtEinJahrSpaeter(int fahrtNr) => K.Fahrten.Finde(fahrtNr) is { Stand: Fahrtstand.Geplant } f && Verschiebbar(f, _fahrten.GetValueOrDefault(f.Nr)) && f.Leute.All(w => K.Fahrten.Frei(w, f.Abreise.AddYears(1), f.Rueckkehr.AddYears(1), f));
+    private static bool Verschiebbar(Fahrt f, Fahrtnotiz? n) => (n?.Verschoben ?? 0) == 0 && (f.Art == Fahrtart.Expedition || n?.Art is Vorhabenart.Projekt or Vorhabenart.Traum or Vorhabenart.Erkundung);
     /// <summary>Ein Jahr später, wenn dann alle können. Geht nur einmal (P247).</summary>
     private bool Verschiebe(Fahrt f)
     {
-        var n = _fahrten.GetValueOrDefault(f.Nr) ?? new Fahrtnotiz(0, Vorhabenart.Tour, 0); if (n.Verschoben > 0 || f.Art != Fahrtart.Expedition && n.Art is not (Vorhabenart.Projekt or Vorhabenart.Traum or Vorhabenart.Erkundung)) return false; var alt = f.Abreise; if (K.Fahrten.Verschiebe(f, alt.AddYears(1)).Count > 0) return false; Notiere(f, n.Plan, n.Art, 1); foreach (int w in f.Leute) if (_kopf.TryGetValue(w, out var k)) foreach (var p in k.Plaene) if (p.Fahrt == f.Nr) p.Ab = Tag(f.Abreise); Melde(new FahrtVerschoben(f, alt)); return true;
+        var n = _fahrten.GetValueOrDefault(f.Nr) ?? new Fahrtnotiz(0, Vorhabenart.Tour, 0); if (!Verschiebbar(f, n)) return false; var alt = f.Abreise; if (K.Fahrten.Verschiebe(f, alt.AddYears(1)).Count > 0) return false; Notiere(f, n.Plan, n.Art, 1); foreach (int w in f.Leute) if (_kopf.TryGetValue(w, out var k)) foreach (var p in k.Plaene) if (p.Fahrt == f.Nr) p.Ab = Tag(f.Abreise); Melde(new FahrtVerschoben(f, alt)); return true;
     }
 
     private void NaechstesJahr(Fahrt f, Fahrtnotiz n)

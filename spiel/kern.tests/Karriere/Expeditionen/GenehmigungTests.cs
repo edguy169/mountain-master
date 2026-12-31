@@ -82,4 +82,21 @@ public static class GenehmigungTests
             Ist.Gleich(ansehen, k.Ruhm.Ansehen(ich), "noch weiß es niemand"); var q = Offen(k, "erzaehlen"); if (erzaehlt) Console.WriteLine("  " + Satz(k, q)); Antworte(k, q, erzaehlt ? "erzaehlen" : "schweigen"); Ist.Gleich(erzaehlt, k.Ruhm.Ansehen(ich) > ansehen, erzaehlt ? "jetzt zählt es" : "er schweigt"); Ist.Gleich(erzaehlt, k.Ruhm.SchonGeschafft(Pumori) && k.Ruhm.Ansehen(ich) > ansehen, "in der Chronik");
         }
     }
+
+    [Pruefung]
+    public static void Einen_neuen_Termin_gibt_es_nur_wenn_der_Antrag_dann_geht()
+    {
+        // Er hat für diesen Berg schon eine Genehmigung. Früher bekam er immer spätere Termine gezeigt, und jeder wurde wieder abgelehnt (Anfrage 92)
+        var (k, ich, _, fr) = Lage(200000); var erste = Plane(k, ich, new[] { ich, fr[0] }, Pumori, Expeditionsart.Alpinstil, 15); Raeume(k); k.Verteiler.Schritt(() => k.Expeditionen.Beantrage(erste.Nr)); Antworte(k, Offen(k, "antrag"), "beantragen"); Tage(k, 32); Raeume(k); Ist.Wahr(k.Expeditionen.DarfLos(erste.Nr), "die erste ist genehmigt");
+        var zweite = Plane(k, ich, new[] { ich, fr[1] }, Pumori, Expeditionsart.Alpinstil, 20); Raeume(k); k.Verteiler.Schritt(() => k.Expeditionen.Beantrage(zweite.Nr)); var q = Offen(k, "leer"); Console.WriteLine("  " + Satz(k, q)); Ist.Gleich("karriere_expeditionen.leer_schon", q.Text.Schluessel, "der Grund steht da"); Ist.Wahr(q.Antworten.All(a => a.Schluessel != "karriere_expeditionen.naechster_termin"), "ein anderer Termin hilft nicht");
+        // Wer immer den nächsten Termin nimmt, ist nach wenigen Fragen fertig und bleibt in den drei Jahren, für die man Anträge stellen kann
+        (k, ich, _, fr) = Lage(200000); var f = Plane(k, ich, new[] { ich, fr[0], fr[1] }, Pumori, Expeditionsart.Selbststaendig, 9); Raeume(k); k.Verteiler.Schritt(() => k.Expeditionen.Beantrage(f.Nr)); int n = 0; while (k.Offen("expeditionen/leer") is { } l && n++ < 9) { int i = l.Antworten.ToList().FindIndex(a => a.Schluessel == "karriere_expeditionen.naechster_termin"); if (i < 0) break; k.Fragen.Beantworte(l.Nr, i); if (k.Offen("expeditionen/antrag") is { } a) k.Fragen.Beantworte(a.Nr, 0); } Ist.Wahr(n <= 2 && f.Abreise <= k.Heute.AddYears(3), $"nach {n} Fragen, Abreise {f.Abreise}"); Tage(k, 32); Ist.Wahr(k.Expeditionen.DarfLos(f.Nr), "und die Genehmigung kommt");
+    }
+
+    [Pruefung]
+    public static void Ohne_Gebuehr_keine_Frage_nach_der_Strafe_und_kein_Jahr_spaeter_wenn_jemand_nicht_kann()
+    {
+        var (k, ich, _, fr) = Lage(200000); Innen.Tue(k, k.Expeditionen, "Bestraft", new[] { ich }, ich, "Nepal", 0, Pumori, "erwischt"); Ist.Wahr(k.Offen("expeditionen/strafe") is null, "0 M fragt niemand"); Ist.Gleich(Genehmigungsstand.Gesperrt, k.Expeditionen.Genehmigung(ich, ChoOyu, k.Heute.AddMonths(15), 4).Stand, "gesperrt ist er trotzdem");
+        var f = Plane(k, ich, new[] { ich, fr[0], fr[1] }, Pumori, Expeditionsart.Selbststaendig, 14); Ist.Wahr(k.Planung.GehtEinJahrSpaeter(f.Nr), "alle können"); Plane(k, fr[0], new[] { fr[0], fr[2] }, ChoOyu, Expeditionsart.Alpinstil, 26); Ist.Wahr(!k.Planung.GehtEinJahrSpaeter(f.Nr), "einer hat dann etwas anderes vor");
+    }
 }

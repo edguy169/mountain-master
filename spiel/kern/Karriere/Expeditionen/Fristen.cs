@@ -52,7 +52,7 @@ public sealed partial class Expeditionsthema
     /// <summary>Es sind zu wenige Leute zusammengekommen. Der Spieler entscheidet: kleiner, ein Jahr später, absagen oder trotzdem so (P243, P247).</summary>
     private void FrageFehlt(Fahrt f, Expedition x, DateOnly bis)
     {
-        if (!SelbstDran(K.Spieler)) return; var l = new List<(string A, TextRef T)>(); if (KleinerePlanung(f, x) is { } k) l.Add(("kleiner", Text("fehlt_kleiner", ("art", T(Text("artname_" + (int)k.Art)))))); l.Add(("jahr", Text("fehlt_jahr"))); l.Add(("so", Text("fehlt_trotzdem"))); l.Add(("ab", Text("fehlt_absagen"))); int so = l.FindIndex(y => y.A == "so");
+        if (!SelbstDran(K.Spieler)) return; var l = new List<(string A, TextRef T)>(); if (KleinerePlanung(f, x) is { } k) l.Add(("kleiner", Text("fehlt_kleiner", ("art", T(Text("artname_" + (int)k.Art)))))); if (K.Planung.GehtEinJahrSpaeter(f.Nr)) l.Add(("jahr", Text("fehlt_jahr"))); l.Add(("so", Text("fehlt_trotzdem"))); l.Add(("ab", Text("fehlt_absagen"))); int so = l.FindIndex(y => y.A == "so");
         K.Fragen.Stelle("expeditionen/fehlt", Text("frage_fehlt", ("ziel", Berg(f.Ziel)), ("da", f.Leute.Count), ("braucht", x.Plan.Gebraucht), ("tag", bis.Day), ("monat", Monat(bis))), l.Select(y => y.T).ToArray(), 0, so, bis, 0, f.Nr, string.Join(' ', l.Select(y => y.A)));
     }
 

@@ -182,8 +182,10 @@ Der eine Gesamtlauf ist nicht ganz durchgelaufen, der Rechner hatte zu wenig Spe
 | `PlanungFundeTests.Gespart…`, `PlanungTests.Wer_nicht_leiten…`, `TricksFundeTests.Auch_die_anderen…` | hingen am Zufall | angepasst, sie prüfen dasselbe |
 | Die Welt brach in der Antarktis ab (Anfrage 90) | Zwischen zwei nahen Bergen gab es dort keinen Weg | behoben |
 | `PlanungTests.Mit_offenen_Fragen…`, nach dem Laden anders | Bohrhaken am Berg fehlten im Spielstand | von S4c behoben |
-| `FamilieFundeTests` (3), `WeiterspielenTests.Mit_dem_Kind…` | Anfrage 91, WM-LEUTE | nicht von mir geprüft |
-| `SeitenTests.Tausende_zufaellige_Klicks…`, `TeamTests.Die_genannten_Routen`, `GelaendeTests.Eiger_betreten` | andere Themen | nicht angefasst |
+| Absturz bei der Frage nach dem nächsten Termin (Anfrage 92) | Er hatte für den Berg schon eine Genehmigung, jeder neue Termin wurde wieder abgelehnt | behoben, eigene Prüfung |
+| `FamilieFundeTests` (3), `WeiterspielenTests.Mit_dem_Kind…` | Anfrage 91 | von WM-LEUTE behoben, nachgeprüft |
+| `GelaendeTests.Eiger_betreten` | neue Karte | inzwischen grün |
+| `SeitenTests.Tausende_zufaellige_Klicks…`, `TeamTests.Die_genannten_Routen` | andere Themen | nicht angefasst, Stand jetzt nicht nachgeprüft |
 
 Zwei Wochen mit 1.000 Leuten dauern 1,0 Sekunden. Nach 50 Jahren sind es mit 400 Leuten am Anfang 0,7 Sekunden.
 

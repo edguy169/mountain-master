@@ -147,6 +147,8 @@ public interface IPlanung
     void MachtFrei(DateOnly von, DateOnly bis) { }
     /// <summary>Ein großes Vorhaben rückt ein Jahr nach hinten, einmal (P247). Gibt nein, wenn das nicht geht.</summary>
     bool VerschiebeUmEinJahr(int fahrtNr) => false;
+    /// <summary>Ginge das, und können dann alle? Ändert nichts.</summary>
+    bool GehtEinJahrSpaeter(int fahrtNr) => true;
     /// <summary>Etwas hat seine Pläne umgeworfen, er denkt in den nächsten Tagen neu nach (P343).</summary>
     void PlaneNeu(int wer);
     /// <summary>Er gibt seinen Lebenstraum auf und sucht sich nach einer Weile etwas anderes, etwa weil ihm ein guter Freund abgeraten hat.</summary>
