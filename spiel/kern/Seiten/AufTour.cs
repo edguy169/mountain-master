@@ -118,6 +118,7 @@ public sealed class BergSeite : TourSeite
         new Angabe("spielweise", Typ.Zahl, "0 alles spielen, 1 nur bei Gefahr fragen"),
         new Angabe("notfall", Typ.Wahrheit, "roter Streifen über der Szene"),
         new Angabe("titel", Typ.Text, "Überschrift der Szene"),
+        new Angabe("auftrag", Typ.Text, "was heute dran ist, für welches Lager und wie weit sie sind, leer ohne Auftrag"),
         new Angabe("text", Typ.Text, "höchstens vier Sätze"),
         new Angabe("zitate", Typ.Liste, "was die anderen sagen, je text und gesicht"),
         new Angabe("wahl", Typ.Liste, "Möglichkeiten, je nr, name, zeit (wie lange dieser Schritt dauert, oder der Grund, warum es nicht geht), meinung (was der eigene Kletterer davon hält), art (achtung, wenn er abrät) und geht"),

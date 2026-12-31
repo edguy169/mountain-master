@@ -129,6 +129,8 @@ public sealed partial class Spielkern
     public void BeendeExpedition() => BeendeExpedition(Expedition?.Lager[0].Rationen ?? 0);
     /// <param name="reste">So viele Rationen bleiben im Lager liegen.</param>
     private void BeendeExpedition(double reste) { if (Expedition is { } alt) { WerNochDraussenIst(alt, reste); Entlasse(alt); } VergissExpedition(); }
+    /// <summary>Der Auftrag, mit dem die eigene Figur gerade am Berg ist.</summary>
+    internal Tagesauftrag? Etappenauftrag => _etappenauftrag;
     private void VergissExpedition() { Expedition = null; _expeditionskarte = null; _expeditionslinie = null; _etappe = null; _etappenauftrag = null; }
 
     private Expedition Verbinde(Expedition x) { x.Hakenregeln = Unterwegs.Regeln.Haken; x.AndereRoute = SucheAndereRoute; x.Genau = NimmEtappe; x.Umplanen = Umplanen; x.KleineresZiel = SucheKleineresZiel; return MitUmstaenden(x); }

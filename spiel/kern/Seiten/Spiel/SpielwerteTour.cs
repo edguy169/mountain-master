@@ -108,11 +108,11 @@ public sealed partial class Spielwerte
     public JsonObject AmBerg()
     {
         if (Lektion is { } lektion && Gruppe is not null) return Lehrszene(lektion);
-        var f = _kern.Szenen; if (f is null || Szene is not { } s || Gruppe is not { } g) return new JsonObject { ["karte"] = true, ["umplanen"] = false, ["spielweise"] = 0, ["notfall"] = false, ["titel"] = "", ["text"] = "", ["zitate"] = new JsonArray(), ["wahl"] = new JsonArray(), ["leute"] = new JsonArray(), ["bis_ziel"] = "", ["essen"] = "", ["heute"] = new JsonArray(), ["leiste"] = Leiste(Seitennamen.AmBerg) };
+        var f = _kern.Szenen; if (f is null || Szene is not { } s || Gruppe is not { } g) return new JsonObject { ["karte"] = true, ["umplanen"] = false, ["spielweise"] = 0, ["notfall"] = false, ["auftrag"] = "", ["titel"] = "", ["text"] = "", ["zitate"] = new JsonArray(), ["wahl"] = new JsonArray(), ["leute"] = new JsonArray(), ["bis_ziel"] = "", ["essen"] = "", ["heute"] = new JsonArray(), ["leiste"] = Leiste(Seitennamen.AmBerg) };
         bool offen = s.Gewaehlt is null && s.Wahlen.Any(w => w.Geht); double essen = g.Lebende.Select(l => l.Rationen).DefaultIfEmpty(0).Average();
         return new JsonObject
         {
-            ["karte"] = true, ["umplanen"] = KannUmplanen, ["spielweise"] = f.Spielweise == Spielweise.BeiGefahr ? 1 : 0, ["notfall"] = s.Notfall, ["titel"] = Gross(f.Erzaehler.Ortsname(s.Ort)), ["text"] = string.Join(' ', s.Ergebnis.Concat(s.Jetzt).Concat(s.Gesagt.Where(x => !x.Gesprochen)).Select(f.Text)),
+            ["karte"] = true, ["umplanen"] = KannUmplanen, ["spielweise"] = f.Spielweise == Spielweise.BeiGefahr ? 1 : 0, ["notfall"] = s.Notfall, ["auftrag"] = Heuteauftrag(g), ["titel"] = Gross(f.Erzaehler.Ortsname(s.Ort)), ["text"] = string.Join(' ', s.Ergebnis.Concat(s.Jetzt).Concat(s.Gesagt.Where(x => !x.Gesprochen)).Select(f.Text)),
             ["zitate"] = Liste(s.Gesagt.Where(x => x.Gesprochen && x.Wer is not null).Select(x => new JsonObject { ["text"] = T("seite.spiel_zitat", ("text", f.Text(x))), ["gesicht"] = Gesicht(x.Wer!.Value) })),
             ["wahl"] = offen ? Liste(s.Wahlen.Select((w, i) => new JsonObject { ["nr"] = i, ["name"] = T(w.Was), ["zeit"] = w.Geht ? w.Dauer is { } d ? _kern.Texte.Hole(d) : "" : w.Grund is { } gr ? T(gr) : "", ["meinung"] = Meinung(w), ["art"] = w.Meinung is null or "entscheiden.meinung_wohl" && !w.EssenFehlt ? "" : "achtung", ["geht"] = w.Geht }))
                 : Liste(new[] { new JsonObject { ["nr"] = 0, ["name"] = T("szene.weiter"), ["zeit"] = "", ["meinung"] = "", ["art"] = "", ["geht"] = true } }),
@@ -120,6 +120,14 @@ public sealed partial class Spielwerte
             ["heute"] = Liste(f.Heute().Select(h => new JsonObject { ["uhr"] = h.Uhr, ["text"] = h.Satz })), ["leiste"] = Leiste(Seitennamen.AmBerg),
         };
     }
+    /// <summary>Was heute dran ist, für welches Lager und wie weit es noch ist (SPIELTEST-2, Punkt 14).</summary>
+    private string Heuteauftrag(Entscheiden.Berggruppe g)
+    {
+        if (!_t.Expedition || Ex is not { } x || _kern.Etappenauftrag is not { } a) return ""; string was = Gross(Aufgabentext(a.Was, a.Nach));
+        if (g.Abwaerts) return T("seite.berg_auftrag_zurueck", ("was", was), ("lager", a.Von == 0 ? T("seite.spiel_basislager") : T("seite.spiel_lager", ("nr", a.Von))));
+        double rest = g.Auf.Stellen.Skip(Math.Max(0, g.Stelle)).Sum(s => s.LaengeM); return rest < 1 ? was : T("seite.berg_auftrag_weit", ("was", was), ("meter", Fmt.Meter(Math.Round(rest / 10) * 10)));
+    }
+
     /// <summary>Was die eigene Figur davon hält. Reicht das Essen nicht bis oben, sagt sie das dazu.</summary>
     private string Meinung(Szenenwahl w) => !w.EssenFehlt ? w.Meinung is { } m ? T(m) : "" : w.Meinung is null or "entscheiden.meinung_wohl" ? T("szene.essen_reicht_nicht") : T(w.Meinung) + " " + T("szene.essen_reicht_nicht");
     private static string Gross(string s) => s.Length == 0 ? s : char.ToUpper(s[0], System.Globalization.CultureInfo.InvariantCulture) + s[1..];
