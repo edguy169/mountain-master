@@ -169,7 +169,7 @@ public sealed partial class Planungsthema
     /// </summary>
     private void ZiehtWeiter(Fahrt f, Bergergebnis e)
     {
-        int wer = f.Leiter; if (f.Art is Fahrtart.Klettergarten or Fahrtart.Abenteuer) return; if (f.Leute.Contains(K.Spieler) && SelbstDran(K.Spieler) && K.SpielerLebt && f.Leiter != K.Spieler) { var vor = K.Fahrten.Von(wer).Select(x => x.Nr).ToHashSet(); LeiterZiehtWeiter(f, e); FragtMitgeher(f, e, K.Fahrten.Von(wer).FirstOrDefault(x => !vor.Contains(x.Nr))); } else LeiterZiehtWeiter(f, e);
+        int wer = f.Leiter; if (f.Art is Fahrtart.Klettergarten or Fahrtart.Abenteuer) return; if (f.Leute.Contains(K.Spieler) && SelbstDran(K.Spieler) && K.SpielerLebt && f.Leiter != K.Spieler) { var vor = K.Fahrten.Von(wer).Select(x => x.Nr).ToHashSet(); LeiterZiehtWeiter(f, e); FragtMitgeher(f, e, K.Fahrten.Von(wer).FirstOrDefault(x => !vor.Contains(x.Nr))); } else LeiterZiehtWeiter(f, e); WerBleibtDort(f);
     }
     /// <summary>Am Ende jeder Tour wird auch gefragt, wer nur mitgegangen ist (P226): Zieht der Leiter weiter, kann er mit, sonst überlegt er für sich selbst.</summary>
     private void FragtMitgeher(Fahrt f, Bergergebnis e, Fahrt? weiter)
@@ -180,6 +180,21 @@ public sealed partial class Planungsthema
     private void LeiterZiehtWeiter(Fahrt f, Bergergebnis e)
     {
         int wer = f.Leiter; if (!K.Bestand.Lebt(wer) || !_kopf.TryGetValue(wer, out var k) || K.Zeit.IstHausberg(wer, f.Ziel)) { return; } bool anders = k.Dort == f.Ziel; k.Dort = ""; var naechstes = NaechstesDort(wer, k, f, anders || e.Oben.Count == 0); if (SelbstDran(wer)) { FrageWeiter(f, naechstes); return; } if (naechstes is not { } x) return; if (Weiter(f, x.Wahl, x.Ab, x.Tage) is null) return;
+    }
+    /// <summary>
+    /// Wer nicht gleich weiterzieht, überlegt wie der Spieler, ob er noch dort bleibt (P226). Heim fährt, wer arbeiten muss, zur Familie will, kein Geld mehr hat oder fertig ist.
+    /// ANNAHME (angenommen in FIX-11, Frage 4): Es bleiben nur Leute ohne Familie und ohne feste Stelle, und nur in einem fremden Land.
+    /// </summary>
+    private void WerBleibtDort(Fahrt f) { foreach (int w in f.Leute) if (w != K.Spieler && !f.Geblieben.Contains(w) && _kopf.TryGetValue(w, out var k) && BleibtGern(w, k, f.Ziel)) Bleibe(f, w); }
+    private bool BleibtGern(int wer, Denkstand k, string ziel)
+    {
+        if (!K.Bestand.Lebt(wer) || R.HeimMitVerfassung(K.Leute.Verfassung(wer)) || !K.Leute.KannKlettern(wer) || K.Ruhm.Stand(wer) != Karrierestand.Aktiv || ImKader(wer) || K.Beziehungen.HatPartner(wer) || K.Beziehungen.Kinder(wer) > 0 || !Karriere.Geld.Berufe.OhneDienst(K.Geld.Beruf(wer)) || Bedeutung(wer) == Karriere.Bedeutung.Hobby) return false;
+        var hier = R.Berg(ziel).Info; if (hier.Laender.Contains(Landname(wer))) return false;
+        // Ohne ein Ziel in der Gegend gibt es dort nichts zu tun, und das Geld muss für einen Monat und die Heimreise reichen
+        double leben = R.UnterwegsImMonat(hier.Laender[0], K.Heute.Year); if (K.Geld.Konto(wer) - Zurueckgelegt(wer) < leben + K.Zeit.Reise(wer, ziel, K.Heute).Kosten / 2.0) return false;
+        // Hat er zuhause bald etwas vor, lohnt es sich nicht
+        if (K.Fahrten.Von(wer).Where(x => x.Stand == Fahrtstand.Geplant).OrderBy(x => x.Abreise).FirstOrDefault() is { } bald) return K.Regeln.Berge[bald.Ziel].Gebiet == hier.Gebiet;
+        return MitBlatt.Any(b => b.Info.Gebiet == hier.Gebiet && b.Id != ziel && Darf(wer, b, K.Heute) && K.Zeit.GuteMonate(b.Id).Contains(K.Heute.AddMonths(1).Month) && (k.Traum?.Berg == b.Id || k.Kleine.Any(z => z.Berg == b.Id) || k.Merkliste.Any(m => m.Ziel == b.Id) || Machbar(k, b.Id).Any()));
     }
 
     private (Routenwahl Wahl, DateOnly Ab, int Tage, int Kosten)? NaechstesDort(int wer, Denkstand k, Fahrt f, bool gescheitert)

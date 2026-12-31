@@ -28,7 +28,6 @@ public sealed partial class Beziehungsthema
     private bool PartnerFragt => K.Fragen.Offen.Any(f => f.Von == Er && f.Art.StartsWith("beziehungen/", StringComparison.Ordinal) && f.Art != "beziehungen/gefahr" && f.Art != "beziehungen/mitkommen");
     private (string, object) Wer2 => ("wer", Name(Er));
     private bool WuerdeVerheimlichen(int gegen) => D.Trickst(Zuege(K.Spieler), Trick.PlanVerheimlichen, Sympathie(K.Spieler, gegen), false, false, false);
-    private int Sinnvoll(bool a) => a ? 0 : 1;
 
     private void VerbindeZuhause()
     {
@@ -72,12 +71,12 @@ public sealed partial class Beziehungsthema
     private static string Datum(int tag) => DateOnly.FromDayNumber(tag).ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture);
 
     /// <summary>Nach mehr als vier Wochen wieder zuhause. Wie der Empfang ausfällt, hängt daran, wie es zwischen ihnen steht.</summary>
-    private void KommtHeim(Fahrt f, int tage)
+    private void KommtHeim(string ziel, int tage)
     {
-        if (!HabPartner || IstDabei(f, Er) || tage / 7.0 <= D.Mitkommen.Wochen) return;
+        if (!HabPartner || tage / 7.0 <= D.Mitkommen.Wochen) return;
         double punkt = D.Punkt(Zuege(Er), Ich.Heirat > 0 ? DateOnly.FromDayNumber(Ich.Heirat).Year : null, KinderDaheim(Ich) > 0);
         string wie = ErMag >= 80 ? "freut" : ErMag >= punkt + D.WiederGut ? "gut" : "kuehl";
-        Schreibe(Er, TextRef.Von("karriere_beziehungen.heimkommen_" + wie, Wer2, ("tage", tage), ("ziel", K.Regeln.Berge[f.Ziel].Name), ("kinder", KinderDaheim(Ich))));
+        Schreibe(Er, TextRef.Von("karriere_beziehungen.heimkommen_" + wie, Wer2, ("tage", tage), ("ziel", ziel), ("kinder", KinderDaheim(Ich))));
     }
 
     // ---- Angst um ihn (P257) ----------------------------------------------------------------------------------------------------------------------------------------------------
@@ -285,7 +284,7 @@ public sealed partial class Beziehungsthema
     private void ReiseStehtAn()
     {
         var antworten = Z.Verschoben ? new[] { "reise_fahren", "reise_brechen" } : new[] { "reise_fahren", "reise_verschieben", "reise_brechen" };
-        FrageMit("reise_steht_an", TextRef.Von("karriere_beziehungen.frage_reise_steht_an", Wer2, ("bis", Datum(Z.ReiseBis)), ("tage", D.Urlaub.Versprochen)), antworten, "reise_fahren", "reise_fahren", 7, Er);
+        FrageMit("reise_steht_an", TextRef.Von("karriere_beziehungen.frage_reise_steht_an", Wer2, ("bis", Datum(Z.ReiseBis)), ("tage", D.Urlaub.Versprochen)), antworten, "reise_fahren", "reise_brechen", 7, Er);
     }
     private void VersprocheneReise(string wahl)
     {

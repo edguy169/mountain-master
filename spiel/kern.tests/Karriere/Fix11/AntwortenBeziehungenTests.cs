@@ -42,7 +42,7 @@ public static class AntwortenBeziehungenTests
     {
         foreach (int wahl in new[] { 0, 1 })
         {
-            var (k, ich, sie, _) = Zweisam(); k.Sag("beziehungen/antrag", wahl, sie); Ist.Gleich(wahl == 0 ? Familienstand.Verheiratet : Familienstand.Zusammen, k.Beziehungen.Stand(ich), $"Antrag, Antwort {wahl}"); Ist.Gleich(k.Beziehungen.Stand(ich), k.Beziehungen.Stand(sie), "bei ihr genauso");
+            var (k, ich, sie, _) = Zweisam(); k.Sag("beziehungen/antrag", wahl, sie, 0, "heiraten_ja,heiraten_nein,heiraten_spaeter|"); Ist.Gleich(wahl == 0 ? Familienstand.Verheiratet : Familienstand.Zusammen, k.Beziehungen.Stand(ich), $"Antrag, Antwort {wahl}"); Ist.Gleich(k.Beziehungen.Stand(ich), k.Beziehungen.Stand(sie), "bei ihr genauso");
             k.Sag("beziehungen/kinderwunsch", wahl, sie); Ist.Gleich(wahl == 0, Innen.Feld<bool>(Z(k), "Kinderwunsch"), $"Kinderwunsch, Antwort {wahl}");
         }
         foreach (int wahl in new[] { 0, 1 })
@@ -81,7 +81,7 @@ public static class AntwortenBeziehungenTests
         {
             (k, ich, sie, _) = Zweisam("ADVENTUROUS"); f = Plane(k, ich, new[] { ich }, ab: 200); k.Fragen.Beantworte(k.Offen("beziehungen/mitkommen")!.Nr, 1); Ist.Gleich(f.Rueckkehr.AddMonths(12).DayNumber, Zahl(k, "ReiseBis"), "ein Jahr nach der Tour"); k.Fahrten.SageAb(f, Platzgrund.Abgesagt); double v = k.Beziehungen.Vertrauen(sie, ich);
             if (macht) { k.Mit(sie); bool geht = false; for (int i = 5; i < 200 && !geht; i += 7) geht = k.Beziehungen.FahrtZusammenWeg(k.Heute.AddDays(i), 14, false); Ist.Wahr(geht, "sie fahren zusammen weg"); while (Zahl(k, "UrlaubBis") > 0) k.Bis("nie", 1); Ist.Gleich(0, Zahl(k, "ReiseBis"), "eingelöst"); Ist.Wahr(k.Beziehungen.Vertrauen(sie, ich) > v, "Wort gehalten"); }
-            else { int bis = Zahl(k, "ReiseBis"); k.Setze(sie, ich, 90, 95); k.Verteiler.Schritt(() => { }); while (k.Heute.DayNumber <= bis) { k.Setze(sie, ich, 90, 95); k.Bis("nie", 30); } Ist.Wahr(Steht(k, "reise_vergessen"), "sie hat es nicht vergessen"); Ist.Wahr(k.Beziehungen.Vertrauen(sie, ich) < 90, "Wort gebrochen"); }
+            else { int bis = Zahl(k, "ReiseBis"); k.Setze(sie, ich, 90, 95); k.Verteiler.Schritt(() => { }); while (k.Heute.DayNumber <= bis && !Steht(k, "reise_vergessen")) { k.Setze(sie, ich, 90, 95); k.Bis("nie", 30); } Ist.Wahr(Steht(k, "reise_vergessen"), "sie hat es nicht vergessen"); Ist.Wahr(k.Beziehungen.Vertrauen(sie, ich) < 90, "Wort gebrochen"); }
         }
         (k, ich, sie, _) = Zweisam("ADVENTUROUS"); Plane(k, ich, new[] { ich }); mag = Mag(k, sie, ich); k.Fragen.Beantworte(k.Offen("beziehungen/mitkommen")!.Nr, 2); Ist.Wahr(Mag(k, sie, ich) < mag, "ein Nein ärgert sie");
         // Mit Kindern fragt sie nicht, denn niemand kann auf sie aufpassen

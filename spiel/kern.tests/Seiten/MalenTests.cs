@@ -70,4 +70,14 @@ public static class MalenTests
         }
         Ist.Wahr(mitSeiten > 0, "um mindestens eine Zone geht es links und rechts herum");
     }
+
+    /// <summary>Jeder Klick bleibt ein Punkt der Linie, und Undo nimmt genau den letzten zurück.</summary>
+    [Pruefung]
+    public static void Jeder_Klick_zaehlt_und_Undo_nimmt_einen_zurueck()
+    {
+        using var b = new BergansichtTests.Betrachter(); b.Sende("ziel", "in_3d"); b.Oeffne("route"); b.Sende("route", "zeichnen"); b.Oeffne("linie"); var g = b.Kern.Gelaende!; var r = g.Route("ROUTE_EL_CAPITAN_SALATH_WALL")!.Felder; var stand = new List<int[]>(); int[] klicks = { r[0], r[6], r[13], r[21], r[30] };
+        foreach (int f in klicks) { Klick(b, f); stand.Add(Linie(b)); } Ist.Wahr(klicks.All(f => stand[^1].Contains(f)), "die Linie geht durch jeden Klick"); b.Sende("linie", "zu_ende"); Ist.Wahr(Linie(b).Length > stand[^1].Length, "bis oben fertig");
+        for (int i = klicks.Length - 1; i >= 1; i--) { b.Sende("linie", "schritt_zurueck"); Ist.Folge(stand[i], Linie(b), $"Undo {klicks.Length - i}"); }
+        b.Sende("linie", "schritt_zurueck"); Ist.Gleich(0, Linie(b).Length, "nur der erste Punkt ist noch da"); Klick(b, r[6]); Ist.Folge(stand[1], Linie(b), "von dort geht es weiter");
+    }
 }

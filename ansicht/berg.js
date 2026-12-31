@@ -174,7 +174,7 @@ function feldfarbe(i){const d=S.feldDat,o=4*i,f=S.farbe,g=d[o+1],h=d[o+2],a=d[o+
 const cv=opt.leinwand,wc=opt.wandbild,ec=opt.ebene,R=new THREE.WebGLRenderer({canvas:cv,antialias:!FOTO&&!opt.grob,preserveDrawingBuffer:FOTO,powerPreference:'high-performance'});
 const pixel=()=>FOTO&&!opt.pixel?1:Math.min((opt.pixel||(()=>devicePixelRatio))(),mobil?1.5:2),mobil=Math.min(innerWidth,innerHeight)<600;
 const szene=new THREE.Scene(),kam=new THREE.PerspectiveCamera(38,1,8,160000);
-cv.addEventListener('wheel',rad,{passive:false});cv.addEventListener('pointerdown',greife);      // vor OrbitControls angemeldet, damit das Mausrad hier ankommt
+cv.addEventListener('wheel',rad,{passive:false});cv.addEventListener('pointerdown',e=>{griff=[e.button,e.offsetX,e.offsetY,e.ctrlKey||e.metaKey||e.shiftKey];zoomRest=0});cv.addEventListener('pointermove',e=>{if(griff&&e.buttons&&Math.hypot(e.offsetX-griff[1],e.offsetY-griff[2])>3){const g=griff;griff=null;greife(...g)}});      // vor OrbitControls angemeldet, damit das Mausrad hier ankommt
 const strg=new OrbitControls(kam,cv);
 strg.enableDamping=true;strg.dampingFactor=.09;strg.maxPolarAngle=Math.PI*.78;strg.zoomSpeed=1.1;strg.screenSpacePanning=false;strg.addEventListener('change',neu);
 const U={uFeld:{value:null},uZust:{value:null},uLage:{value:null},uMu:{value:1},uHell:{value:0},uSaum:{value:0},uMausR:{value:0},uEnde:{value:new THREE.Vector4(0,0,0,0)},uPx:{value:.001},uMaske:{value:null},uSchatten:{value:null},uFeldB:{value:1024},uGr:{value:new THREE.Vector2(1,1)},uMaskeGr:{value:new THREE.Vector2(1,1)},uRes:{value:4},
@@ -446,13 +446,13 @@ function halte(){if(!S.K||!S.gh)return;const c=kam.position,z=strg.target,[W,H]=
  if(c.y<hoch){if(hoch-c.y<=.3*d||!steht.gut||flugz)c.y=hoch;else{c.copy(steht.p);z.copy(steht.z)}}
  steht.p.copy(c);steht.z.copy(z);steht.gut=true;kam.lookAt(z)}
 // ---------- Mausrad und Greifen ----------
-let zoomRest=0,anker=null,ankerWo=null;
+var zoomRest=0,anker=null,ankerWo=null,griff=null;
 /** Das Mausrad geht auf die Stelle unter der Maus zu, nicht auf die Bildmitte (Punkt 12) */
 function rad(e){e.preventDefault();e.stopImmediatePropagation();if(!S.K)return;strg.dispatchEvent({type:'start'});if(!anker||Math.hypot(e.offsetX-ankerWo[0],e.offsetY-ankerWo[1])>8||Math.abs(zoomRest)<1e-3){const t=tippe(e.offsetX,e.offsetY);anker=t?t.punkt:strg.target.clone();ankerWo=[e.offsetX,e.offsetY]}zoomRest=klemm(zoomRest+(e.deltaMode===1?e.deltaY*30:e.deltaY)*.0014,-1.6,1.6);neu()}
 function zoome(){if(Math.abs(zoomRest)<1e-3){zoomRest=0;return}const q=zoomRest*.28;zoomRest-=q;const c=kam.position,z=strg.target,d=z.clone().sub(c),l=d.length();d.divideScalar(l);let f=Math.exp(q);const nah=c.distanceTo(anker),m=weitest();if(f<1)f=Math.max(f,Math.min(1,70/nah));else f=1+(f-1)*klemm((m-l)/(.3*m),0,1);
  c.sub(anker).multiplyScalar(f).add(anker);const tiefe=Math.max(60,anker.clone().sub(c).dot(d));z.copy(c).addScaledVector(d,tiefe);neu()}
-/** Drehen geht um die Stelle in der Bildmitte, Schieben nimmt die Stelle unter der Maus mit. An einer steilen Wand geht es dabei auch hinauf und hinunter */
-function greife(e){if(!S.K||S.still&&!S.F)return;const links=e.button===0&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey,c=kam.position,d=strg.target.clone().sub(c).normalize(),t=links?tippe(cv.clientWidth/2,cv.clientHeight/2):tippe(e.offsetX,e.offsetY);zoomRest=0;
+/** Erst wenn die Maus sich wirklich bewegt, ein Klick laesst die Kamera stehen. Drehen geht um die Stelle in der Bildmitte, Schieben nimmt die Stelle unter der Maus mit. An einer steilen Wand geht es dabei auch hinauf und hinunter */
+function greife(taste,mx,my,mit){if(!S.K||!S.F)return;const links=taste===0&&!mit,c=kam.position,d=strg.target.clone().sub(c).normalize(),t=links?tippe(cv.clientWidth/2,cv.clientHeight/2):tippe(mx,my);
  if(!links)strg.screenSpacePanning=t?S.F.steil[t.id]>=55||Math.abs(d.y)<.3:Math.abs(d.y)<.3;if(!t)return;const tiefe=t.punkt.sub(c).dot(d);if(tiefe>40)strg.target.copy(c).addScaledVector(d,tiefe)}
 // ---------- Zeichnen und Antippen ----------
 const prt=new THREE.WebGLRenderTarget(1,1),pb=new Uint8Array(4);

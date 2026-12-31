@@ -66,7 +66,7 @@ public sealed class Linienplaner
             if (felder.Count > 0 && !_g.SindNachbarn(felder[^1], f) && !_g.PendelInRoute(felder[^1], f))
             {
                 if (!gelesen) { _bild.Lies(karte, wer, tag); gelesen = true; }
-                var l = Fuelle(felder[^1], f);
+                var l = Fuelle(felder[^1], f, davor is null ? null : platz);
                 for (int i = 1; i < l.Length - 1; i++) Dazu(l[i], true);
             }
             Dazu(f, false);
@@ -75,11 +75,13 @@ public sealed class Linienplaner
     }
 
     /// <summary>Sein Weg über eine Lücke, zuerst in der Nähe, zur Not überall.</summary>
-    private int[] Fuelle(int a, int b)
+    /// <param name="schon">Was schon zur Linie gehört. Führt ein Weg daran vorbei, nimmt er den, sonst ginge es ein Stück zurück und der letzte Punkt fiele weg.</param>
+    private int[] Fuelle(int a, int b, Dictionary<int, int>? schon = null)
     {
         double Weit(int p, int q) { double x = _g.X[p] - _g.X[q], y = _g.Y[p] - _g.Y[q], z = _g.Z[p] - _g.Z[q]; return Math.Sqrt(x * x + y * y + z * z); }
         double erlaubt = Weit(a, b) * Regeln.KorridorMal + Regeln.KorridorPlusM;
         _bild.OhneAufschlag();
+        if (schon is not null && !schon.ContainsKey(b) && _bild.Suche(new[] { a }, new[] { b }, new Bergbild.Suchart { Pendeln = true, ZuSchwerMal = Regeln.ZuSchwerMal, Darf = f => (f == a || !schon.ContainsKey(f)) && Weit(a, f) + Weit(f, b) <= erlaubt }) is { } weiter) return weiter;
         return _bild.Suche(new[] { a }, new[] { b }, new Bergbild.Suchart { Pendeln = true, ZuSchwerMal = Regeln.ZuSchwerMal, Darf = f => Weit(a, f) + Weit(f, b) <= erlaubt })
             ?? _bild.Suche(new[] { a }, new[] { b }, new Bergbild.Suchart { Pendeln = true, ZuSchwerMal = Regeln.ZuSchwerMal })
             ?? throw new InvalidOperationException($"Von Feld {a} zu Feld {b} führt kein Weg");       // alle Felder hängen zusammen (P109)

@@ -28,7 +28,7 @@ public sealed partial class Spielwerte
         get
         {
             if (_kern.Gelaende is not { } g || g.Ordner != _z.Gebiet) return T("seite.spiel_ausgangspunkt"); int f = _t.Laeuft && Ex is { } x ? x.Lager[0].Feld : _kern.Ansicht.LinieAus(Planlinie).Start;
-            var o = g.OrteInDerNaehe(g.X[f], g.Y[f], 400).Select(i => g.Orte[i]).Where(o => o.Art is "lager" or "huette" && o.Feld >= 0 && o.StehtIm(_z.Jahr) && Math.Abs(g.Z[o.Feld] - g.Z[f]) < 100).OrderBy(o => Math.Pow(o.X - g.X[f], 2) + Math.Pow(o.Y - g.Y[f], 2)).FirstOrDefault(); return MitLagern ? T("seite.spiel_basislager") : o is null ? T("seite.spiel_ausgangspunkt") : _kern.Bergnamen.Ort(_z.Gebiet, o.Name, Englisch);
+            var o = g.OrteInDerNaehe(g.X[f], g.Y[f], 400).Select(i => g.Orte[i]).Where(o => o.Art is "lager" or "huette" && o.Feld >= 0 && g.Wand[o.Feld] == 0 && o.StehtIm(_z.Jahr) && Math.Abs(g.Z[o.Feld] - g.Z[f]) < 100).OrderBy(o => Math.Pow(o.X - g.X[f], 2) + Math.Pow(o.Y - g.Y[f], 2)).FirstOrDefault(); return MitLagern ? T("seite.spiel_basislager") : o is null ? T("seite.spiel_ausgangspunkt") : _kern.Bergnamen.Ort(_z.Gebiet, o.Name, Englisch);
         }
     }
 
@@ -49,7 +49,7 @@ public sealed partial class Spielwerte
     private void StelleTour(DateOnly tag, bool neu)
     {
         var linie = _kern.Ansicht.LinieAus(Planlinie); var (auf, ab) = _kern.Wege(linie, _z.Berg, _t.Ich); var g = _kern.Gelaende!; int gipfel = g.OrteAmFeld(linie.Ziel).FirstOrDefault(o => g.Orte[o].Art == "gipfel", -1);
-        var gr = _kern.StelleGruppe(Gepackt(), _t.Ich, auf, ab, tag, _z.Frei, linie.Route is null && Gewaehlte.Umgeht.Length == 0, neu); var tour = _kern.NeueTour(new Tourverlauf { Gegend = _z.Gebiet, Beginn = tag, BeginnUhr = gr.Beginn.TimeOfDay.TotalHours, Ausgangspunkt = linie.Start, Geplant = _z.Stil, FreiGeplant = _z.Frei, Zielgipfel = gipfel < 0 ? null : gipfel, Ziellinie = linie.Route?.Id ?? (Gewaehlte.Umgeht is { Length: > 0 } um ? um : Gewaehlte.GleichWie is { Length: > 0 } wie ? wie : null), Vorher = (_t.TageGewartet, _t.TageErkundet) });
+        var gr = _kern.StelleGruppe(Gepackt(), _t.Ich, auf, ab, tag, _z.Frei, linie.Route is null && Gewaehlte.Umgeht.Length == 0, neu, flaschen: _z.Flaschen && g.Z[linie.Ziel] > _kern.Basislagerregeln.FlascheAb); var tour = _kern.NeueTour(new Tourverlauf { Gegend = _z.Gebiet, Beginn = tag, BeginnUhr = gr.Beginn.TimeOfDay.TotalHours, Ausgangspunkt = linie.Start, Geplant = _z.Stil, FreiGeplant = _z.Frei, Zielgipfel = gipfel < 0 ? null : gipfel, Ziellinie = linie.Route?.Id ?? (Gewaehlte.Umgeht is { Length: > 0 } um ? um : Gewaehlte.GleichWie is { Length: > 0 } wie ? wie : null), Vorher = (_t.TageGewartet, _t.TageErkundet) });
         tour.Beginne(gr); tour.Spielweise = _kern.Voreinstellung(gr.Leute.First(l => l.Nummer == _t.Ich), auf, ab, gr.Beginn);
     }
 

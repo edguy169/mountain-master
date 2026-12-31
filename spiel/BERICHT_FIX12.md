@@ -10,15 +10,15 @@ Stand 31.12.2026, Chat S4c. Alle elf Punkte sind eingebaut. Neue Zahlen sind kei
 | 2 Schreck später | In Gefahr wartet der Schreck und kommt am nächsten sicheren Platz | 178 mal |
 | 3 Im Vorbeigehen lernen | An jedem Platz sieht jeder Schwierigkeiten und Gefahren in der Umgebung. Nach dem Klettern ist auch bekannt, was direkt neben der Route liegt | 5.200 mal |
 | 4 Last abnehmen | Knopf auf der Seite am Berg („Take half of Anna's load“). Er zeigt sich, wenn einer erschöpft ist und die eigene Figur die Stärkste ist | 1 mal gedrückt, 6 mal zu sehen |
-| 5 Unsichere Stellen | Tabelle unten | siehe dort |
-| 6 Testspieler | Kennt die Seiten Route und Linie und den Knopf zum Umplanen. Beide Nebenfunde geprüft | 780 mal Route, 440 mal Linie |
+| 5 Unsichere Stellen | Tabelle unten | Bohrhaken am Bett 1 mal, das Zählen der Bohrhaken als Prüfung |
+| 6 Testspieler | Kennt die Seiten Route und Linie und den Knopf zum Umplanen. Beide Nebenfunde behoben | 780 mal Route, 440 mal Linie |
 | 7 Liste | K164, K335 und K873 berichtigt, dazu fünf weitere (K103, K168, K499, K1001, K1053) | |
 | 8 Wand ohne Seil | Es zählt nur das Stück in der Wand mit einer Stelle ab Grad 8. Der Fall aus dem Spielen ist nachgestellt: vorher 25.000 Punkte, jetzt keine. Freerider zählt weiter | Beide Routen über die Knöpfe bis zum Bericht gespielt, bleibt als Prüfung |
 | 9 Warnung | Rechnet jetzt wie die Stelle selbst | jede Frage am Berg |
 | 10 Kleine Fehler | Eingebaut, ausgeschaltet. Drei Vorschläge unten | Prüfung, weil aus |
 | 11 Ursache | Jeder Sturz weiß, womit er anfing und warum ihn nichts hielt. Der Tod allein am Seil ist geklärt | jeder Absturz |
 
-Gezählt in 650 ganzen Spielen über die Knöpfe. Im letzten Lauf (250 Spiele, 186 mal neu geladen) kein Fehler.
+Gezählt in 650 ganzen Spielen über die Knöpfe. Danach liefen noch 200 Spiele mit zehnmal so häufigem Laden, ohne Fehler.
 
 ## Warum er allein am Seil zu Tode stürzte
 
@@ -27,7 +27,7 @@ Wer allein war, kletterte immer ohne Seil, auch mit Seil und Haken im Rucksack. 
 | 60 mal allein mit Seil am Freerider 1963, Fels 7, ohne je umzukehren | Tot | Schwer verletzt |
 |---|---|---|
 | Vorher | 60 | 0 |
-| Jetzt | 15 | 18 |
+| Jetzt | 16 | 18 |
 
 ## Warum die Figur mit Fels 10 Angst hatte (Punkt 9)
 
@@ -86,30 +86,30 @@ Tote ohne Seil am Freerider, ausgeruht und bei gutem Wetter, je nachdem wie gut 
 | Fels und Nerven | Wert | Nie gesehen | Flash | Einmal | 1 Monat | 3 Monate | 1 Jahr | 3 Jahre |
 |---|---|---|---|---|---|---|---|---|
 | 8 und 5 | Konzept | 94 | 83 | 65 | 28 | 9 | 2 | 0,9 |
-| | heute | 100 | 100 | 98 | 73 | 31 | 9,5 | 2,6 |
-| | A | 100 | 100 | 98 | 73 | 32 | 10 | 3,0 |
-| | B | 100 | 100 | 98 | 74 | 33 | 11 | 3,8 |
-| | C | 100 | 100 | 99 | 76 | 37 | 15 | 6,4 |
+| | heute | 100 | 100 | 98 | 73 | 31 | 9,5 | 2,4 |
+| | A | 100 | 100 | 98 | 73 | 32 | 10 | 2,8 |
+| | B | 100 | 100 | 98 | 74 | 33 | 11 | 3,6 |
+| | C | 100 | 100 | 98 | 76 | 37 | 15 | 6,4 |
 | 8 und 8 | Konzept | 55 | 39 | 27 | 11 | 4 | 1,4 | 0,7 |
-| | heute | 95 | 84 | 69 | 36 | 15 | 5,3 | 2,0 |
-| | A | 95 | 85 | 69 | 36 | 15 | 5,8 | 2,3 |
-| | B | 95 | 85 | 70 | 37 | 17 | 6,7 | 3,0 |
+| | heute | 95 | 84 | 69 | 36 | 15 | 5,3 | 1,8 |
+| | A | 95 | 85 | 69 | 36 | 15 | 5,8 | 2,2 |
+| | B | 95 | 85 | 70 | 37 | 17 | 6,8 | 2,9 |
 | | C | 95 | 86 | 72 | 41 | 21 | 10 | 5,4 |
 | 9 und 9 | Konzept | 9 | 6 | 4 | 1,1 | 0,5 | Pech | Pech |
 | | heute | 28 | 18 | 12 | 4,4 | 1,7 | 0,0 | 0,0 |
-| | A | 28 | 19 | 12 | 4,8 | 2,0 | 0,2 | 0,2 |
-| | B | 29 | 20 | 13 | 5,7 | 2,6 | 0,7 | 0,5 |
-| | C | 34 | 25 | 17 | 8,7 | 4,8 | 2,3 | 1,7 |
+| | A | 28 | 19 | 12 | 4,9 | 2,0 | 0,2 | 0,2 |
+| | B | 30 | 20 | 13 | 5,8 | 2,7 | 0,7 | 0,5 |
+| | C | 34 | 25 | 18 | 8,9 | 4,9 | 2,3 | 1,7 |
 | 9 und 10 | Konzept | 7 | 4 | 3 | 1 | 0,5 | Pech | Pech |
 | | heute | 22 | 14 | 9,4 | 3,8 | 1,6 | 0,0 | 0,0 |
 | | A | 22 | 15 | 10 | 4,2 | 1,9 | 0,2 | 0,2 |
-| | B | 24 | 16 | 11 | 5,0 | 2,5 | 0,7 | 0,5 |
-| | C | 28 | 20 | 15 | 7,9 | 4,6 | 2,3 | 1,7 |
+| | B | 24 | 16 | 11 | 5,1 | 2,5 | 0,7 | 0,5 |
+| | C | 28 | 21 | 15 | 8,1 | 4,7 | 2,3 | 1,7 |
 | 10 und 10 | Konzept | 1 | 0,7 | 0,5 | Pech | Pech | Pech | Pech |
 | | heute | 3,7 | 2,4 | 1,5 | 0,0 | 0,0 | 0,0 | 0,0 |
-| | A | 4,1 | 2,7 | 1,8 | 0,2 | 0,2 | 0,1 | 0,1 |
-| | B | 5,0 | 3,4 | 2,4 | 0,7 | 0,5 | 0,3 | 0,3 |
-| | C | 7,8 | 5,9 | 4,5 | 2,2 | 1,6 | 1,1 | 0,8 |
+| | A | 4,2 | 2,8 | 1,8 | 0,2 | 0,2 | 0,1 | 0,1 |
+| | B | 5,0 | 3,5 | 2,5 | 0,7 | 0,5 | 0,4 | 0,3 |
+| | C | 8,0 | 6,1 | 4,7 | 2,3 | 1,6 | 1,2 | 0,9 |
 
 Alle Zahlen in Prozent. B macht aus einer eingeübten Route wieder etwas mit einem kleinen Rest an Gefahr, ohne die Tabelle zu verschieben.
 

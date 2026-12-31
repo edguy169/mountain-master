@@ -83,6 +83,7 @@ const NEBENAN = location.pathname.replace(/spiel\/oberflaeche\/.*$/, 'karten/');
 
 async function lade(neu, ziel, route, nebenan) {
   A.an(false);
+  A.wandZu();
   erste = true;
   ordner = neu; geladen = false; wissen = schnee = bild = null; stand = ''; blickNr = null; vorn = false; teil = 0; umriss = null; kaputt = ''; ziel0 = ziel; route0 = route; melde();
   const n = ++nummer; clearTimeout(spaet); spaet = setTimeout(function nochmal() { if (n === nummer) { melde(); spaet = setTimeout(nochmal, 3000); } }, 20100);
@@ -154,7 +155,8 @@ async function zeigeWand(ja) {
   karte.hidden = true;
   steuere();
   if (!vorn) { A.wandZu(); return; }
-  const n = await A.wandFuer(bild.blick.wandfelder, bild.blick.wand);
+  const wo = nummer, n = await A.wandFuer(bild.blick.wandfelder, bild.blick.wand);
+  if (wo !== nummer || !bild) return;      // inzwischen ist eine andere Gegend dran
   if (vorn && n >= 0) await A.wandAuf(n, bild.modus === 'linie');
 }
 function faerbe(f) { farbe = f; A.farbe(f); steuere(); }
@@ -206,7 +208,8 @@ window.Berg3D = {
       seite = name;
       document.body.removeAttribute('data-berg');
       if (bild && bild.seite !== name) { bild = null; karte.hidden = true; }
-      if (name !== 'linie' && name !== 'route') { farbe = 0; vorn = false; A.wandZu(); }
+      if (name !== 'linie' && name !== 'route') farbe = 0;
+      if (name !== 'linie') { vorn = false; A.wandZu(); }
       oben.textContent = '';
       melde();
       queueMicrotask(() => { Bruecke.senden(KANAL, 'offen', { seite: name, ordner, stand }); });
