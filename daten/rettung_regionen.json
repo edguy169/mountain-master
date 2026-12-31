@@ -1,0 +1,300 @@
+{
+ "stand": "v178, P151",
+ "jahre": [
+  1963,
+  1970,
+  1980,
+  1990,
+  2000,
+  2010,
+  2020
+ ],
+ "stufen": {
+  "niemand": "nur eigenes Team und andere Teams am Berg",
+  "zu_fuss": "Freiwillige am selben Tag, nur bis zum Fuß der Route",
+  "selten": "Hubschrauber nach 1 bis 3 Tagen, muss landen",
+  "schnell": "Hubschrauber am selben Tag, holt auch am Seil ab",
+  "bergrettung": "Trupp mit 6 Leuten nach 1 bis 3 Stunden, steigt hoch. Hubschrauber in derselben Zeit, 1963 nur mit Landung, ab 1970 auch am Seil"
+ },
+ "belegt": [
+  "Alpen",
+  "Nepal ab 2010",
+  "Tibet",
+  "Patagonien",
+  "Pyrenäen ab 1980"
+ ],
+ "regionen": {
+  "Alpen": [
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung"
+  ],
+  "Tatra": [
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung"
+  ],
+  "Großbritannien": [
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung"
+  ],
+  "Japan": [
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung"
+  ],
+  "Yosemite": [
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung"
+  ],
+  "Mount Rainier": [
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung"
+  ],
+  "Pyrenäen": [
+   "zu_fuss",
+   "zu_fuss",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung"
+  ],
+  "Norwegen": [
+   "zu_fuss",
+   "zu_fuss",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung"
+  ],
+  "Rocky Mountains": [
+   "zu_fuss",
+   "zu_fuss",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung"
+  ],
+  "Neuseeland": [
+   "zu_fuss",
+   "zu_fuss",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung",
+   "bergrettung"
+  ],
+  "Alaska": [
+   "selten",
+   "selten",
+   "selten",
+   "schnell",
+   "schnell",
+   "schnell",
+   "schnell"
+  ],
+  "Nepal": [
+   "niemand",
+   "selten",
+   "selten",
+   "selten",
+   "selten",
+   "schnell",
+   "schnell"
+  ],
+  "Pakistan": [
+   "niemand",
+   "niemand",
+   "selten",
+   "selten",
+   "selten",
+   "selten",
+   "selten"
+  ],
+  "Indien": [
+   "niemand",
+   "niemand",
+   "selten",
+   "selten",
+   "selten",
+   "selten",
+   "selten"
+  ],
+  "Kaukasus": [
+   "niemand",
+   "niemand",
+   "selten",
+   "selten",
+   "selten",
+   "selten",
+   "selten"
+  ],
+  "Pamir": [
+   "niemand",
+   "niemand",
+   "selten",
+   "selten",
+   "selten",
+   "selten",
+   "selten"
+  ],
+  "Tien Shan": [
+   "niemand",
+   "niemand",
+   "selten",
+   "selten",
+   "selten",
+   "selten",
+   "selten"
+  ],
+  "Anden": [
+   "niemand",
+   "niemand",
+   "niemand",
+   "zu_fuss",
+   "selten",
+   "selten",
+   "selten"
+  ],
+  "Patagonien": [
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand",
+   "zu_fuss",
+   "zu_fuss",
+   "zu_fuss"
+  ],
+  "Kilimandscharo": [
+   "zu_fuss",
+   "zu_fuss",
+   "zu_fuss",
+   "zu_fuss",
+   "zu_fuss",
+   "selten",
+   "selten"
+  ],
+  "Mount Kenya": [
+   "zu_fuss",
+   "zu_fuss",
+   "zu_fuss",
+   "zu_fuss",
+   "zu_fuss",
+   "selten",
+   "selten"
+  ],
+  "Tibet": [
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand"
+  ],
+  "Afghanistan": [
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand"
+  ],
+  "Sahara": [
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand"
+  ],
+  "Neuguinea": [
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand"
+  ],
+  "Arktis": [
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand"
+  ],
+  "Antarktis": [
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand",
+   "niemand"
+  ]
+ },
+ "versicherung": {
+  "grundpreis_m_je_person_und_monat": 10,
+  "grenze_risiko": 5,
+  "hoehe": {
+   "bis_5000": 1,
+   "bis_7000": 1.5,
+   "darueber": 3
+  },
+  "schwerste_stelle": {
+   "bis_5": 1,
+   "6": 1.5,
+   "7": 2,
+   "ab_8": 2.5
+  },
+  "allein": 2,
+  "winter": 1.5,
+  "ort_nach_abgelegenheit_nur_preis": {
+   "1_bis_3": 1,
+   "4_bis_6": 2,
+   "7_bis_8": 3,
+   "9_bis_10": 5
+  },
+  "nie": [
+   "allein ohne Seil",
+   "Kriegsgebiet",
+   "Stufe niemand",
+   "dritte Rettung in fünf Jahren"
+  ]
+ }
+}

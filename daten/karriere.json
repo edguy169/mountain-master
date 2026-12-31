@@ -1,0 +1,168 @@
+{
+ "quelle": "P77 (freie Tage, Abende, Tag teilen, Anhalten), P79 (Lohn), Ländernamen wie in lohn_und_leben.json",
+ "hinweis": "Grundlage für das Gerüst des World Mode. Kennungen der Berufe wie in kuerzel.json, CAMERA und CONSTRUCTION fehlten dort. Profi und ohne Arbeit haben jeden Tag frei (ANNAHME), Bergführer wie an Tagen, an denen sie führen. Vom Thema Geld dazugelegt: Teilzeit, Lehre, Staatskader und Reiche (P79, P160, P300)",
+ "laender": {
+  "GERMAN": "Deutschland",
+  "AUSTRIAN": "Österreich",
+  "SWISS": "Schweiz",
+  "BRITISH": "Großbritannien",
+  "SPANISH": "Spanien",
+  "FRENCH": "Frankreich",
+  "ITALIAN": "Italien",
+  "NORWEGIAN": "Norwegen",
+  "SWEDISH": "Schweden",
+  "SLOVAK": "Slowakei",
+  "SLOVENIAN": "Slowenien",
+  "POLISH": "Polen",
+  "CZECH": "Tschechien",
+  "RUSSIAN": "Russland",
+  "KAZAKH": "Kasachstan",
+  "GEORGIAN": "Georgien",
+  "KYRGYZ": "Kirgistan",
+  "CHINESE": "China",
+  "NEPALESE": "Nepal",
+  "PAKISTANI": "Pakistan",
+  "INDIAN": "Indien",
+  "JAPANESE": "Japan",
+  "AUSTRALIAN": "Australien",
+  "NEW_ZEALANDER": "Neuseeland",
+  "AMERICAN": "USA",
+  "CANADIAN": "Kanada",
+  "ARGENTINIAN": "Argentinien",
+  "CHILEAN": "Chile",
+  "PERUVIAN": "Peru",
+  "BOLIVIAN": "Bolivien",
+  "ECUADORIAN": "Ecuador",
+  "COLOMBIAN": "Kolumbien",
+  "KENYAN": "Kenia",
+  "SOUTH_AFRICAN": "Südafrika",
+  "SOUTH_KOREAN": "Südkorea"
+ },
+ "berufe": {
+  "UNEMPLOYED": {
+   "freie_tage": 7,
+   "abend": 1,
+   "lohn_im_monat": 0
+  },
+  "STUDENT": {
+   "freie_tage": 2,
+   "abend": 0.3333,
+   "lohn_im_monat": 0
+  },
+  "PROFESSIONAL_CLIMBER": {
+   "freie_tage": 7,
+   "abend": 1,
+   "lohn_im_monat": 0
+  },
+  "GENERAL_WORKER": {
+   "freie_tage": 2,
+   "abend": 0.3333,
+   "lohn_im_monat": 600
+  },
+  "FACTORY_INDUSTRIAL": {
+   "freie_tage": 2,
+   "abend": 0.3333,
+   "lohn_im_monat": 600
+  },
+  "OFFICE_ADMIN": {
+   "freie_tage": 2,
+   "abend": 0.3333,
+   "lohn_im_monat": 700
+  },
+  "TRADESPERSON": {
+   "freie_tage": 2,
+   "abend": 0.3333,
+   "lohn_im_monat": 700
+  },
+  "TEACHER": {
+   "freie_tage": 2,
+   "abend": 0.5,
+   "lohn_im_monat": 900
+  },
+  "ENGINEER": {
+   "freie_tage": 2,
+   "abend": 0.3333,
+   "lohn_im_monat": 1200
+  },
+  "CAMERA": {
+   "freie_tage": 2,
+   "abend": 0.3333,
+   "lohn_im_monat": 1000
+  },
+  "DOCTOR": {
+   "freie_tage": 2,
+   "abend": 0.125,
+   "lohn_im_monat": 2000
+  },
+  "LAWYER": {
+   "freie_tage": 2,
+   "abend": 0.125,
+   "lohn_im_monat": 2250
+  },
+  "CONSTRUCTION": {
+   "freie_tage": 2,
+   "abend": 0.125,
+   "lohn_im_monat": 950
+  },
+  "SKI_WORK": {
+   "freie_tage": 1,
+   "abend": 0.125,
+   "lohn_im_monat": 1500
+  },
+  "FORESTRY": {
+   "freie_tage": 1,
+   "abend": 0.125,
+   "lohn_im_monat": 1320
+  },
+  "MOUNTAIN_GUIDE": {
+   "freie_tage": 1,
+   "abend": 0.125,
+   "lohn_im_monat": 0
+  },
+  "PART_TIME_5": {
+   "freie_tage": 2,
+   "abend": 0.3333,
+   "lohn_im_monat": 150
+  },
+  "PART_TIME_11": {
+   "freie_tage": 2,
+   "abend": 0.3333,
+   "lohn_im_monat": 300
+  },
+  "PART_TIME_16": {
+   "freie_tage": 2,
+   "abend": 0.3333,
+   "lohn_im_monat": 450
+  },
+  "APPRENTICE": {
+   "freie_tage": 2,
+   "abend": 0.3333,
+   "lohn_im_monat": 200
+  },
+  "STATE_CLIMBER": {
+   "freie_tage": 7,
+   "abend": 1,
+   "lohn_im_monat": 0
+  },
+  "WEALTHY": {
+   "freie_tage": 7,
+   "abend": 1,
+   "lohn_im_monat": 0
+  }
+ },
+ "geteilter_tag": 0.5,
+ "wochenplan_am_anfang": {
+  "abend": {
+   "was": "training",
+   "angabe": "endurance"
+  },
+  "samstag": {
+   "was": "klettergarten",
+   "angabe": ""
+  },
+  "sonntag": {
+   "was": "erholung",
+   "angabe": ""
+  }
+ }
+}

@@ -1,0 +1,3367 @@
+{
+ "quelle": "Stand Ende 1962. Grundlage: Routenliste aus dem alten Stand, bekannte Lebensläufe, Stichproben nachgelesen",
+ "rollen": {
+  "Voll (Freunde)": 1,
+  "Leiter und oben": 1,
+  "Chef im Gipfelteam": 0.8,
+  "Teilnehmer oben": 0.4,
+  "Leiter, nicht oben": 0.25,
+  "Im Team, nicht oben": 0.1
+ },
+ "leistungen": [
+  {
+   "berg": "Tre Cime di Lavaredo",
+   "ziel_id": "OBJ_ALPS_DOLOMITES_TRE_CIME_DI_LAVAREDO",
+   "route_id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_PICCOLISSIMA_CASSIN_ROUTE",
+   "route": "Cima Piccolissima – Cassin Route",
+   "jahr": 1934,
+   "rekord": "Neue Route",
+   "wer": {
+    "Renato Caselli": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Torre Trieste",
+   "ziel_id": "OBJ_ALPS_DOLOMITES_TORRE_TRIESTE",
+   "route_id": "ROUTE_TORRE_TRIESTE_CASSINRATTI_SOUTHEAST_EDGE",
+   "route": "Cassin–Ratti Southeast Edge",
+   "jahr": 1935,
+   "rekord": "Neue Route",
+   "wer": {
+    "Renato Caselli": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Tre Cime di Lavaredo",
+   "ziel_id": "OBJ_ALPS_DOLOMITES_TRE_CIME_DI_LAVAREDO",
+   "route_id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_NORTH_FACE_CASSIN_RATTI",
+   "route": "Cima Ovest North Face – Cassin-Ratti",
+   "jahr": 1935,
+   "rekord": "Neue Route",
+   "wer": {
+    "Renato Caselli": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Piz Badile",
+   "ziel_id": "OBJ_ALPS_BREGAGLIA_RANGE_PIZ_BADILE",
+   "route_id": "ROUTE_PIZ_BADILE_NORTHEAST_FACE_CASSIN_ROUTE",
+   "route": "Northeast Face – Cassin Route",
+   "jahr": 1937,
+   "rekord": "Neue Route",
+   "wer": {
+    "Renato Caselli": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Grandes Jorasses",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES",
+   "route_id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_WALKER_SPUR_CASSIN",
+   "route": "North Face – Walker Spur (Cassin)",
+   "jahr": 1938,
+   "rekord": "Neue Route",
+   "wer": {
+    "Renato Caselli": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Aiguille de Leschaux",
+   "ziel_id": null,
+   "route_id": null,
+   "route": null,
+   "jahr": 1939,
+   "rekord": "Neue Route",
+   "wer": {
+    "Renato Caselli": "Voll (Freunde)"
+   },
+   "notiz": "Nordostwand, Berg fehlt im Spiel",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Eiger",
+   "ziel_id": "OBJ_ALPS_BERNESE_ALPS_EIGER",
+   "route_id": "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE",
+   "route": "North Face – Heckmair Route (1938 Route)",
+   "jahr": 1938,
+   "rekord": "Neue Route",
+   "wer": {
+    "Heinrich Hager": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Denali",
+   "ziel_id": "OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI",
+   "route_id": "ROUTE_DENALI_CASSIN_RIDGE",
+   "route": "Cassin Ridge",
+   "jahr": 1961,
+   "rekord": "Neue Route",
+   "wer": {
+    "Renato Caselli": "Leiter und oben"
+   },
+   "notiz": "Alle sechs oben",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Gasherbrum IV",
+   "ziel_id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_IV",
+   "route_id": "ROUTE_GASHERBRUM_IV_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "route": "Northeast Ridge / First-Ascent Route",
+   "jahr": 1958,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Renato Caselli": "Leiter, nicht oben",
+    "Vittorio Bernaschi": "Chef im Gipfelteam",
+    "Carlo Moreschi": "Teilnehmer oben",
+    "Antonio Gobetti": "Im Team, nicht oben"
+   },
+   "notiz": "Ohne Sauerstoff",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "K2",
+   "ziel_id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_K2",
+   "route_id": "ROUTE_K2_ABRUZZI_SPUR",
+   "route": "Abruzzi Spur",
+   "jahr": 1954,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Vittorio Bernaschi": "Im Team, nicht oben",
+    "Livio Lacetti": "Teilnehmer oben"
+   },
+   "notiz": "Biwak auf 8.100 m. Mit Sauerstoff, zu zweit",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Grand Capucin",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_CAPUCIN",
+   "route_id": "ROUTE_GRAND_CAPUCIN_BONATTI_GHIGO_ROUTE",
+   "route": "Bonatti-Ghigo Route",
+   "jahr": 1951,
+   "rekord": "Neue Route",
+   "wer": {
+    "Vittorio Bernaschi": "Voll (Freunde)"
+   },
+   "notiz": "Ostwand",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Tre Cime di Lavaredo",
+   "ziel_id": "OBJ_ALPS_DOLOMITES_TRE_CIME_DI_LAVAREDO",
+   "route_id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_NORTH_FACE_CASSIN_RATTI",
+   "route": "Cima Ovest North Face – Cassin-Ratti",
+   "jahr": 1953,
+   "rekord": "Erste im Winter",
+   "wer": {
+    "Vittorio Bernaschi": "Voll (Freunde)",
+    "Carlo Moreschi": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Tre Cime di Lavaredo",
+   "ziel_id": "OBJ_ALPS_DOLOMITES_TRE_CIME_DI_LAVAREDO",
+   "route_id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_NORTH_FACE_COMICI_DIMAI",
+   "route": "Cima Grande North Face – Comici-Dimai",
+   "jahr": 1953,
+   "rekord": "Wiederholung",
+   "wer": {
+    "Vittorio Bernaschi": "Voll (Freunde)",
+    "Carlo Moreschi": "Voll (Freunde)"
+   },
+   "notiz": "Zweite Begehung im Winter, Erste war 1938",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Aiguille du Dru",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_DRU",
+   "route_id": "ROUTE_AIGUILLE_DU_DRU_SOUTHWEST_PILLAR_BONATTI_ROUTE",
+   "route": "Southwest Pillar – Bonatti Route",
+   "jahr": 1955,
+   "rekord": "Neue Route",
+   "wer": {
+    "Vittorio Bernaschi": "Voll (Freunde)"
+   },
+   "notiz": "Allein, sechs Tage. Weltgrenze allein (P127)",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Grand Pilier d'Angle",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_PILIER_D_ANGLE",
+   "route_id": "ROUTE_GRAND_PILIER_D_ANGLE_NORTHEAST_FACE_BONATTI_GOBBI",
+   "route": "Northeast Face – Bonatti–Gobbi",
+   "jahr": 1957,
+   "rekord": "Neue Route",
+   "wer": {
+    "Vittorio Bernaschi": "Voll (Freunde)",
+    "Antonio Gobetti": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Grand Pilier d'Angle",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_PILIER_D_ANGLE",
+   "route_id": "ROUTE_GRAND_PILIER_D_ANGLE_NORTH_FACE_BONATTIZAPPELLI",
+   "route": "North Face – Bonatti–Zappelli",
+   "jahr": 1962,
+   "rekord": "Neue Route",
+   "wer": {
+    "Vittorio Bernaschi": "Voll (Freunde)"
+   },
+   "notiz": "Nordwand",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Mont Blanc",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC",
+   "route_id": "ROUTE_MONT_BLANC_ROUTE_MAJOR",
+   "route": "Route Major",
+   "jahr": 1959,
+   "rekord": "Erste allein",
+   "wer": {
+    "Vittorio Bernaschi": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Unsicher"
+  },
+  {
+   "berg": "Mont Blanc",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC",
+   "route_id": "ROUTE_MONT_BLANC_RED_PILLAR_OF_BROUILLARD_BONATTIOGGIONI",
+   "route": "Red Pillar of Brouillard – Bonatti–Oggioni",
+   "jahr": 1959,
+   "rekord": "Neue Route",
+   "wer": {
+    "Vittorio Bernaschi": "Voll (Freunde)"
+   },
+   "notiz": "Roter Brouillardpfeiler",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Petites Jorasses",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_PETITES_JORASSES",
+   "route_id": "ROUTE_PETITES_JORASSES_EAST_FACE_BONATTI_MAZEAUD",
+   "route": "East Face – Bonatti–Mazeaud",
+   "jahr": 1962,
+   "rekord": "Neue Route",
+   "wer": {
+    "Vittorio Bernaschi": "Voll (Freunde)",
+    "Pierre Mazelin": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Grandes Jorasses",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES",
+   "route_id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_WALKER_SPUR_CASSIN",
+   "route": "North Face – Walker Spur (Cassin)",
+   "jahr": 1949,
+   "rekord": "Wiederholung",
+   "wer": {
+    "Vittorio Bernaschi": "Voll (Freunde)"
+   },
+   "notiz": "Vierte Begehung etwa",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Monte Sarmiento",
+   "ziel_id": "OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_SARMIENTO",
+   "route_id": "ROUTE_MONTE_SARMIENTO_ORIGINAL_NORTH_FACE_ROUTE",
+   "route": "Original South Ridge Route (1956) [legacy ID reconciled]",
+   "jahr": 1956,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Carlo Moreschi": "Chef im Gipfelteam"
+   },
+   "notiz": "Rolle prüfen",
+   "stand": "Unsicher"
+  },
+  {
+   "berg": "Broad Peak",
+   "ziel_id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_BROAD_PEAK",
+   "route_id": "ROUTE_BROAD_PEAK_ORIGINAL_1957_WEST_SIDE_ROUTE",
+   "route": "Original 1957 West-side Route",
+   "jahr": 1957,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Matthias Schober": "Leiter und oben",
+    "Konrad Dürnberger": "Teilnehmer oben"
+   },
+   "notiz": "Ohne Sauerstoff und ohne Hochträger",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Skil Brum",
+   "ziel_id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_SKIL_BRUM",
+   "route_id": "ROUTE_SKIL_BRUM_SOUTHWEST_FIRST_ASCENT_ROUTE",
+   "route": "Southwest / First-Ascent Route",
+   "jahr": 1957,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Matthias Schober": "Voll (Freunde)"
+   },
+   "notiz": "Zu zweit im Alpinstil",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Chogolisa I",
+   "ziel_id": null,
+   "route_id": null,
+   "route": null,
+   "jahr": 1957,
+   "rekord": "Höchster Punkt",
+   "wer": {
+    "Konrad Dürnberger": "Voll (Freunde)"
+   },
+   "notiz": "Umkehr auf rund 7.300 m im Sturm",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Dhaulagiri I",
+   "ziel_id": "OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_I",
+   "route_id": "ROUTE_DHAULAGIRI_I_NORTHEAST_RIDGE_NORMAL_ROUTE",
+   "route": "Northeast Ridge Normal Route",
+   "jahr": 1960,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Konrad Dürnberger": "Teilnehmer oben",
+    "Michel Vaudrin": "Teilnehmer oben",
+    "Ernst Fässler": "Chef im Gipfelteam",
+    "Alwin Schelker": "Teilnehmer oben",
+    "Hugo Wenger": "Teilnehmer oben",
+    "Markus Eisenring": "Leiter, nicht oben"
+   },
+   "notiz": "Ohne Sauerstoff. Vaudrin und Wenger im zweiten Gipfelteam",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Königspitze",
+   "ziel_id": "OBJ_ALPS_ORTLER_ALPS_KONIGSPITZE",
+   "route_id": "ROUTE_KONIGSPITZE_NORTH_FACE_DIRECT_DIEMBERGER_ROUTE",
+   "route": "North Face Direct – Diemberger Route",
+   "jahr": 1956,
+   "rekord": "Neue Route",
+   "wer": {
+    "Konrad Dürnberger": "Voll (Freunde)"
+   },
+   "notiz": "Nordwand direkt über die Gipfelwechte",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Eiger",
+   "ziel_id": "OBJ_ALPS_BERNESE_ALPS_EIGER",
+   "route_id": "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE",
+   "route": "North Face – Heckmair Route (1938 Route)",
+   "jahr": 1958,
+   "rekord": "Wiederholung",
+   "wer": {
+    "Konrad Dürnberger": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Grandes Jorasses",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES",
+   "route_id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_WALKER_SPUR_CASSIN",
+   "route": "North Face – Walker Spur (Cassin)",
+   "jahr": 1958,
+   "rekord": "Wiederholung",
+   "wer": {
+    "Konrad Dürnberger": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Matterhorn",
+   "ziel_id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MATTERHORN",
+   "route_id": "ROUTE_MATTERHORN_NORTH_FACE_SCHMID_ROUTE",
+   "route": "North Face – Schmid Route",
+   "jahr": 1956,
+   "rekord": "Wiederholung",
+   "wer": {
+    "Konrad Dürnberger": "Voll (Freunde)"
+   },
+   "notiz": "Jahr prüfen",
+   "stand": "Unsicher"
+  },
+  {
+   "berg": "Nanga Parbat",
+   "ziel_id": "OBJ_HIMALAYA_OUTSIDE_NEPAL_WESTERN_HIMALAYA_NANGA_PARBAT",
+   "route_id": "ROUTE_NANGA_PARBAT_RAKHIOT_FLANK_1953_FIRST_ASCENT_ROUTE",
+   "route": "Rakhiot Flank / 1953 First-Ascent Route",
+   "jahr": 1953,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Karl Hellerkamm": "Leiter, nicht oben"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Nanga Parbat",
+   "ziel_id": "OBJ_HIMALAYA_OUTSIDE_NEPAL_WESTERN_HIMALAYA_NANGA_PARBAT",
+   "route_id": "ROUTE_NANGA_PARBAT_DIAMIR_FACE_KINSHOFER_ROUTE",
+   "route": "Diamir Face – Kinshofer Route",
+   "jahr": 1962,
+   "rekord": "Neue Route",
+   "wer": {
+    "Karl Hellerkamm": "Leiter, nicht oben",
+    "Anton Kirchmair": "Chef im Gipfelteam",
+    "Andreas Mairhofer": "Teilnehmer oben"
+   },
+   "notiz": "Auch erste Wiederholung des Gipfels",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Eiger",
+   "ziel_id": "OBJ_ALPS_BERNESE_ALPS_EIGER",
+   "route_id": "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE",
+   "route": "North Face – Heckmair Route (1938 Route)",
+   "jahr": 1961,
+   "rekord": "Erste im Winter",
+   "wer": {
+    "Toni Hieber": "Voll (Freunde)",
+    "Anton Kirchmair": "Voll (Freunde)",
+    "Andreas Mairhofer": "Voll (Freunde)",
+    "Walter Almreiter": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Tre Cime di Lavaredo",
+   "ziel_id": "OBJ_ALPS_DOLOMITES_TRE_CIME_DI_LAVAREDO",
+   "route_id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_HASSE_BRANDLER",
+   "route": "Cima Grande – Direttissima Hasse-Brandler",
+   "jahr": 1958,
+   "rekord": "Direttissima",
+   "wer": {
+    "Dietrich Hauser": "Voll (Freunde)",
+    "Lothar Brandner": "Voll (Freunde)",
+    "Jürgen Lehner": "Voll (Freunde)"
+   },
+   "notiz": "Große Zinne",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Aiguille du Dru",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_DRU",
+   "route_id": "ROUTE_AIGUILLE_DU_DRU_WEST_FACE_MAGNONE_ROUTE",
+   "route": "West Face – Magnone Route",
+   "jahr": 1957,
+   "rekord": "Erste im Winter",
+   "wer": {
+    "Rémi Desforges": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Olan",
+   "ziel_id": null,
+   "route_id": null,
+   "route": null,
+   "jahr": 1956,
+   "rekord": "Neue Route",
+   "wer": {
+    "Rémi Desforges": "Voll (Freunde)"
+   },
+   "notiz": "Nordwestwand direkt, Berg fehlt im Spiel",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Grandes Jorasses",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES",
+   "route_id": "ROUTE_GRANDES_JORASSES_POINTE_MARGUERITE_NORTH_FACE_COUZYDESMAISON",
+   "route": "Pointe Marguerite North Face – Couzy–Desmaison",
+   "jahr": 1958,
+   "rekord": "Neue Route",
+   "wer": {
+    "Rémi Desforges": "Voll (Freunde)"
+   },
+   "notiz": "Pointe Marguerite",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Tre Cime di Lavaredo",
+   "ziel_id": "OBJ_ALPS_DOLOMITES_TRE_CIME_DI_LAVAREDO",
+   "route_id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_COUZY_ROUTE",
+   "route": "Cima Ovest – Couzy Route",
+   "jahr": 1959,
+   "rekord": "Neue Route",
+   "wer": {
+    "Rémi Desforges": "Voll (Freunde)",
+    "Pierre Mazelin": "Voll (Freunde)"
+   },
+   "notiz": "Westliche Zinne Nordwand, Couzy",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Mont Blanc",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC",
+   "route_id": "ROUTE_MONT_BLANC_CENTRAL_PILLAR_OF_FR_NEY",
+   "route": "Central Pillar of Frêney",
+   "jahr": 1961,
+   "rekord": "Neue Route",
+   "wer": {
+    "Donald Whittam": "Voll (Freunde)",
+    "Christopher Bonner": "Voll (Freunde)",
+    "Ian Clowes": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Mont Blanc",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC",
+   "route_id": "ROUTE_MONT_BLANC_CENTRAL_PILLAR_OF_FR_NEY",
+   "route": "Central Pillar of Frêney",
+   "jahr": 1961,
+   "rekord": "Erste Wiederholung",
+   "wer": {
+    "Rémi Desforges": "Voll (Freunde)",
+    "Ignazio Pivetti": "Voll (Freunde)"
+   },
+   "notiz": "Am selben Tag hinter den Ersten",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Jannu",
+   "ziel_id": "OBJ_HIMALAYA_KANCHENJUNGA_HIMAL_JANNU",
+   "route_id": "ROUTE_JANNU_FRENCH_FIRST_ASCENT_ROUTE_SOUTH_RIDGE",
+   "route": "French First-Ascent Route / South Ridge",
+   "jahr": 1962,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Lucien Terral": "Leiter und oben",
+    "Rémi Desforges": "Teilnehmer oben",
+    "Robert Paradis": "Teilnehmer oben"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Annapurna I",
+   "ziel_id": "OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_I",
+   "route_id": "ROUTE_ANNAPURNA_I_NORTH_NORTHWEST_FACE_1950_FRENCH_ROUTE",
+   "route": "North / Northwest Face – 1950 French Route",
+   "jahr": 1950,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Lucien Terral": "Im Team, nicht oben",
+    "Étienne Roubier": "Im Team, nicht oben",
+    "Maurice Hertaud": "Leiter und oben"
+   },
+   "notiz": "Ohne Sauerstoff, schwere Erfrierungen",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Makalu",
+   "ziel_id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MAKALU",
+   "route_id": "ROUTE_MAKALU_NORTHWEST_RIDGE_MAKALU_LA_NORMAL_ROUTE",
+   "route": "North Face via Makalu La / Northeast Ridge – French Normal Route",
+   "jahr": 1955,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Lucien Terral": "Chef im Gipfelteam",
+    "Guido Magnani": "Teilnehmer oben",
+    "Jean Franquet": "Leiter und oben"
+   },
+   "notiz": "Alle vom Team oben",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Kangchungtse",
+   "ziel_id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_KANGCHUNGTSE",
+   "route_id": "ROUTE_KANGCHUNGTSE_NORTHWEST_RIDGE_MAKALU_LA_ROUTE",
+   "route": "Northwest Ridge / Makalu La Route",
+   "jahr": 1954,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Lucien Terral": "Chef im Gipfelteam"
+   },
+   "notiz": "Im alten Plan Makalu II",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Chomo Lonzo",
+   "ziel_id": null,
+   "route_id": null,
+   "route": null,
+   "jahr": 1954,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Lucien Terral": "Chef im Gipfelteam"
+   },
+   "notiz": "Berg fehlt im Spiel",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Fitz Roy",
+   "ziel_id": "OBJ_PATAGONIA_CHALTEN_MASSIF_FITZ_ROY",
+   "route_id": "ROUTE_FITZ_ROY_FRANCESA_FRENCH_ROUTE",
+   "route": "Francesa / French Route",
+   "jahr": 1952,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Lucien Terral": "Chef im Gipfelteam",
+    "Guido Magnani": "Teilnehmer oben"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Huantsán",
+   "ziel_id": null,
+   "route_id": null,
+   "route": null,
+   "jahr": 1952,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Lucien Terral": "Chef im Gipfelteam"
+   },
+   "notiz": "Berg fehlt im Spiel",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Taulliraju",
+   "ziel_id": "OBJ_ANDES_CORDILLERA_BLANCA_TAULLIRAJU",
+   "route_id": "ROUTE_TAULLIRAJU_NORTH_RIDGE_FIRST_ASCENT_ROUTE",
+   "route": "Terray Route – North Face to Northeast Ridge (First-Ascent Route)",
+   "jahr": 1956,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Lucien Terral": "Leiter und oben"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Chacraraju",
+   "ziel_id": "OBJ_ANDES_CORDILLERA_BLANCA_CHACRARAJU",
+   "route_id": "ROUTE_CHACRARAJU_WEST_PEAK_NORTHEAST_FACE_FIRST_ASCENT_ROUTE",
+   "route": "West Peak – Northeast Face / First-Ascent Route",
+   "jahr": 1956,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Lucien Terral": "Leiter und oben"
+   },
+   "notiz": "Westgipfel",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Chacraraju",
+   "ziel_id": "OBJ_ANDES_CORDILLERA_BLANCA_CHACRARAJU",
+   "route_id": "ROUTE_CHACRARAJU_EAST_PEAK_NORTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "route": "East Peak – Northeast Ridge / First-Ascent Route",
+   "jahr": 1962,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Lucien Terral": "Leiter und oben",
+    "Guido Magnani": "Teilnehmer oben"
+   },
+   "notiz": "Ostgipfel",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Eiger",
+   "ziel_id": "OBJ_ALPS_BERNESE_ALPS_EIGER",
+   "route_id": "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE",
+   "route": "North Face – Heckmair Route (1938 Route)",
+   "jahr": 1947,
+   "rekord": "Erste Wiederholung",
+   "wer": {
+    "Lucien Terral": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Grandes Jorasses",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES",
+   "route_id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_WALKER_SPUR_CASSIN",
+   "route": "North Face – Walker Spur (Cassin)",
+   "jahr": 1946,
+   "rekord": "Wiederholung",
+   "wer": {
+    "Lucien Terral": "Voll (Freunde)"
+   },
+   "notiz": "Vierte Begehung",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Piz Badile",
+   "ziel_id": "OBJ_ALPS_BREGAGLIA_RANGE_PIZ_BADILE",
+   "route_id": "ROUTE_PIZ_BADILE_NORTHEAST_FACE_CASSIN_ROUTE",
+   "route": "Northeast Face – Cassin Route",
+   "jahr": 1949,
+   "rekord": "Wiederholung",
+   "wer": {
+    "Lucien Terral": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Grandes Jorasses",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES",
+   "route_id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_WALKER_SPUR_CASSIN",
+   "route": "North Face – Walker Spur (Cassin)",
+   "jahr": 1945,
+   "rekord": "Erste Wiederholung",
+   "wer": {
+    "Étienne Roubier": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Aiguille du Dru",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_DRU",
+   "route_id": "ROUTE_AIGUILLE_DU_DRU_NORTH_FACE_ALLAIN_LEININGER",
+   "route": "North Face – Allain–Leininger",
+   "jahr": 1946,
+   "rekord": "Wiederholung",
+   "wer": {
+    "Étienne Roubier": "Voll (Freunde)"
+   },
+   "notiz": "Jahr prüfen",
+   "stand": "Unsicher"
+  },
+  {
+   "berg": "Piz Badile",
+   "ziel_id": "OBJ_ALPS_BREGAGLIA_RANGE_PIZ_BADILE",
+   "route_id": "ROUTE_PIZ_BADILE_NORTHEAST_FACE_CASSIN_ROUTE",
+   "route": "Northeast Face – Cassin Route",
+   "jahr": 1948,
+   "rekord": "Wiederholung",
+   "wer": {
+    "Étienne Roubier": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Matterhorn",
+   "ziel_id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MATTERHORN",
+   "route_id": "ROUTE_MATTERHORN_NORTH_FACE_SCHMID_ROUTE",
+   "route": "North Face – Schmid Route",
+   "jahr": 1949,
+   "rekord": "Wiederholung",
+   "wer": {
+    "Étienne Roubier": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Tre Cime di Lavaredo",
+   "ziel_id": "OBJ_ALPS_DOLOMITES_TRE_CIME_DI_LAVAREDO",
+   "route_id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_NORTH_FACE_COMICI_DIMAI",
+   "route": "Cima Grande North Face – Comici-Dimai",
+   "jahr": 1949,
+   "rekord": "Wiederholung",
+   "wer": {
+    "Étienne Roubier": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Eiger",
+   "ziel_id": "OBJ_ALPS_BERNESE_ALPS_EIGER",
+   "route_id": "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE",
+   "route": "North Face – Heckmair Route (1938 Route)",
+   "jahr": 1952,
+   "rekord": "Wiederholung",
+   "wer": {
+    "Étienne Roubier": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Sechs große Nordwände der Alpen",
+   "ziel_id": null,
+   "route_id": null,
+   "route": null,
+   "jahr": 1952,
+   "rekord": "Sammelziel",
+   "wer": {
+    "Étienne Roubier": "Voll (Freunde)"
+   },
+   "notiz": "Als Erster alle sechs, damit auch die drei großen",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Aiguille du Midi",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_MIDI",
+   "route_id": "ROUTE_AIGUILLE_DU_MIDI_SOUTH_FACE_REBUFFATBAQUET",
+   "route": "South Face – Rébuffat–Baquet",
+   "jahr": 1956,
+   "rekord": "Neue Route",
+   "wer": {
+    "Étienne Roubier": "Voll (Freunde)"
+   },
+   "notiz": "Südwand",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Aconcagua",
+   "ziel_id": "OBJ_ANDES_PRINCIPAL_CORDILLERA_ACONCAGUA",
+   "route_id": "ROUTE_ACONCAGUA_SOUTH_FACE_FRENCH_ROUTE",
+   "route": "South Face – French Route",
+   "jahr": 1954,
+   "rekord": "Neue Route",
+   "wer": {
+    "Robert Paradis": "Teilnehmer oben",
+    "Luc Berardier": "Teilnehmer oben"
+   },
+   "notiz": "Schwere Erfrierungen",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Muztagh Tower",
+   "ziel_id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_MUZTAGH_TOWER",
+   "route_id": "ROUTE_MUZTAGH_TOWER_UPPER_SOUTHEAST_RIDGE_FRENCH_ROUTE",
+   "route": "Upper Southeast Ridge / French Route",
+   "jahr": 1956,
+   "rekord": "Neue Route",
+   "wer": {
+    "Robert Paradis": "Teilnehmer oben",
+    "Guido Magnani": "Leiter und oben",
+    "André Constantin": "Teilnehmer oben"
+   },
+   "notiz": "Auch erste Wiederholung des Gipfels",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Mont Blanc",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC",
+   "route_id": "ROUTE_MONT_BLANC_CENTRAL_PILLAR_OF_FR_NEY",
+   "route": "Central Pillar of Frêney",
+   "jahr": 1961,
+   "rekord": "Höchster Punkt",
+   "wer": {
+    "Vittorio Bernaschi": "Voll (Freunde)",
+    "Pierre Mazelin": "Voll (Freunde)"
+   },
+   "notiz": "Vier Tote beim Rückzug im Sturm",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Monte Civetta",
+   "ziel_id": "OBJ_ALPS_DOLOMITES_MONTE_CIVETTA",
+   "route_id": "ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_SOLLEDER_LETTENBAUER",
+   "route": "Northwest Face – Solleder-Lettenbauer",
+   "jahr": 1952,
+   "rekord": "Erste allein",
+   "wer": {
+    "Carlo Mestrani": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Marmolada",
+   "ziel_id": "OBJ_ALPS_DOLOMITES_MARMOLADA",
+   "route_id": "ROUTE_MARMOLADA_SOUTHWEST_FACE_SOLDA_ROUTE",
+   "route": "Southwest Face – Soldà Route",
+   "jahr": 1953,
+   "rekord": "Erste allein",
+   "wer": {
+    "Carlo Mestrani": "Voll (Freunde)"
+   },
+   "notiz": "Soldà an der Südwestwand",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Crozzon di Brenta",
+   "ziel_id": "OBJ_ALPS_BRENTA_DOLOMITES_CROZZON_DI_BRENTA",
+   "route_id": "ROUTE_CROZZON_DI_BRENTA_VIA_DELLE_GUIDE",
+   "route": "Via delle Guide",
+   "jahr": 1953,
+   "rekord": "Erste allein",
+   "wer": {
+    "Carlo Mestrani": "Voll (Freunde)"
+   },
+   "notiz": "1956 auch allein im Abstieg. Ob es die erste Alleinbegehung war, prüfen",
+   "stand": "Unsicher"
+  },
+  {
+   "berg": "Matterhorn",
+   "ziel_id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MATTERHORN",
+   "route_id": "ROUTE_MATTERHORN_LION_RIDGE",
+   "route": "Lion Ridge",
+   "jahr": 1954,
+   "rekord": "Erste im Winter",
+   "wer": {
+    "Carlo Mestrani": "Voll (Freunde)"
+   },
+   "notiz": "Allein. Jahr und ob wirklich die Erste prüfen",
+   "stand": "Unsicher"
+  },
+  {
+   "berg": "Cerro Torre",
+   "ziel_id": null,
+   "route_id": null,
+   "route": null,
+   "jahr": 1959,
+   "rekord": "Höchster Punkt",
+   "wer": {
+    "Carlo Mestrani": "Voll (Freunde)"
+   },
+   "notiz": "Behauptete Besteigung, nie bewiesen. Im Spiel ist der Gipfel offen",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Eiger",
+   "ziel_id": "OBJ_ALPS_BERNESE_ALPS_EIGER",
+   "route_id": "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE",
+   "route": "North Face – Heckmair Route (1938 Route)",
+   "jahr": 1962,
+   "rekord": "Wiederholung",
+   "wer": {
+    "Armando Astori": "Voll (Freunde)",
+    "Andrea Melani": "Voll (Freunde)"
+   },
+   "notiz": "Erste Italiener",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Punta Civetta",
+   "ziel_id": null,
+   "route_id": null,
+   "route": null,
+   "jahr": 1954,
+   "rekord": "Neue Route",
+   "wer": {
+    "Armando Astori": "Voll (Freunde)"
+   },
+   "notiz": "Berg fehlt im Spiel",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Aiguille du Peigne",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_PEIGNE",
+   "route_id": "ROUTE_AIGUILLE_DU_PEIGNE_VAUCHER_ROUTE",
+   "route": "Vaucher Route",
+   "jahr": 1957,
+   "rekord": "Neue Route",
+   "wer": {
+    "Michel Vaudrin": "Voll (Freunde)"
+   },
+   "notiz": "Jahr prüfen",
+   "stand": "Unsicher"
+  },
+  {
+   "berg": "Donguz-Orun",
+   "ziel_id": null,
+   "route_id": null,
+   "route": null,
+   "jahr": 1957,
+   "rekord": "Neue Route",
+   "wer": {
+    "Mikheil Kheradze": "Voll (Freunde)"
+   },
+   "notiz": "Nordwestwand, Berg fehlt im Spiel",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Tjutju-Baschi",
+   "ziel_id": null,
+   "route_id": null,
+   "route": null,
+   "jahr": 1956,
+   "rekord": "Neue Route",
+   "wer": {
+    "Mikheil Kheradze": "Voll (Freunde)"
+   },
+   "notiz": "Nordwand, Berg fehlt im Spiel",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Eiger",
+   "ziel_id": "OBJ_ALPS_BERNESE_ALPS_EIGER",
+   "route_id": "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE",
+   "route": "North Face – Heckmair Route (1938 Route)",
+   "jahr": 1961,
+   "rekord": "Wiederholung",
+   "wer": {
+    "Radek Kovář": "Voll (Freunde)",
+    "Zdeno Zubrik": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Eiger",
+   "ziel_id": "OBJ_ALPS_BERNESE_ALPS_EIGER",
+   "route_id": "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE",
+   "route": "North Face – Heckmair Route (1938 Route)",
+   "jahr": 1962,
+   "rekord": "Wiederholung",
+   "wer": {
+    "John Harlan": "Voll (Freunde)"
+   },
+   "notiz": "Erster Amerikaner",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Mount Hunter",
+   "ziel_id": "OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_HUNTER",
+   "route_id": "ROUTE_MOUNT_HUNTER_WEST_RIDGE",
+   "route": "West Ridge",
+   "jahr": 1954,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Heinrich Hager": "Voll (Freunde)",
+    "Frederick Beckett": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Mount Deborah",
+   "ziel_id": "OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_DEBORAH",
+   "route_id": "ROUTE_MOUNT_DEBORAH_WEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "route": "West Ridge (First-Ascent Route)",
+   "jahr": 1954,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Heinrich Hager": "Voll (Freunde)",
+    "Frederick Beckett": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Puncak Jaya",
+   "ziel_id": "OBJ_EAST_ASIA_OCEANIA_NEW_GUINEA_HIGHLANDS_PUNCAK_JAYA",
+   "route_id": "ROUTE_PUNCAK_JAYA_HARRER_NORMAL_ROUTE",
+   "route": "Harrer / Normal Route",
+   "jahr": 1962,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Heinrich Hager": "Leiter und oben"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Half Dome",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_HALF_DOME",
+   "route_id": "ROUTE_HALF_DOME_REGULAR_NORTHWEST_FACE",
+   "route": "Regular Northwest Face",
+   "jahr": 1957,
+   "rekord": "Neue Route",
+   "wer": {
+    "Roy Robson": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "El Capitan",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_EL_CAPITAN",
+   "route_id": "ROUTE_EL_CAPITAN_THE_NOSE",
+   "route": "The Nose",
+   "jahr": 1958,
+   "rekord": "Neue Route",
+   "wer": {
+    "Warren Hardwick": "Voll (Freunde)"
+   },
+   "notiz": "47 Tage über 18 Monate",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "El Capitan",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_EL_CAPITAN",
+   "route_id": "ROUTE_EL_CAPITAN_THE_NOSE",
+   "route": "The Nose",
+   "jahr": 1960,
+   "rekord": "Erste Wiederholung",
+   "wer": {
+    "Roy Robson": "Voll (Freunde)",
+    "Charles Prentice": "Voll (Freunde)",
+    "Thomas Forster": "Voll (Freunde)",
+    "Joseph Fitch": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "El Capitan",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_EL_CAPITAN",
+   "route_id": "ROUTE_EL_CAPITAN_SALATH_WALL",
+   "route": "Salathé Wall",
+   "jahr": 1961,
+   "rekord": "Neue Route",
+   "wer": {
+    "Roy Robson": "Voll (Freunde)",
+    "Charles Prentice": "Voll (Freunde)",
+    "Thomas Forster": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "El Capitan",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_EL_CAPITAN",
+   "route_id": "ROUTE_EL_CAPITAN_DIHEDRAL_WALL",
+   "route": "Dihedral Wall",
+   "jahr": 1962,
+   "rekord": "Neue Route",
+   "wer": {
+    "Edward Colton": "Voll (Freunde)",
+    "James Bramwell": "Voll (Freunde)",
+    "Glenn Denham": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Leaning Tower",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_LEANING_TOWER",
+   "route_id": "ROUTE_LEANING_TOWER_WEST_FACE",
+   "route": "West Face",
+   "jahr": 1961,
+   "rekord": "Neue Route",
+   "wer": {
+    "Warren Hardwick": "Voll (Freunde)",
+    "Glenn Denham": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Washington Column",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_WASHINGTON_COLUMN",
+   "route_id": "ROUTE_WASHINGTON_COLUMN_ASTROMAN",
+   "route": "Astroman",
+   "jahr": 1959,
+   "rekord": "Neue Route",
+   "wer": {
+    "Warren Hardwick": "Voll (Freunde)",
+    "Charles Prentice": "Voll (Freunde)",
+    "Glenn Denham": "Voll (Freunde)"
+   },
+   "notiz": "Ostwand, frei erst 1975",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Keeler Needle",
+   "ziel_id": null,
+   "route_id": null,
+   "route": null,
+   "jahr": 1960,
+   "rekord": "Neue Route",
+   "wer": {
+    "Warren Hardwick": "Voll (Freunde)"
+   },
+   "notiz": "Berg fehlt im Spiel",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Sentinel Rock",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_SENTINEL_ROCK",
+   "route_id": "ROUTE_SENTINEL_ROCK_WEST_FACE",
+   "route": "West Face",
+   "jahr": 1960,
+   "rekord": "Neue Route",
+   "wer": {
+    "Thomas Forster": "Voll (Freunde)",
+    "Yves Chardon": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Sentinel Rock",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_SENTINEL_ROCK",
+   "route_id": "ROUTE_SENTINEL_ROCK_CHOUINARDHERBERT",
+   "route": "Chouinard–Herbert",
+   "jahr": 1962,
+   "rekord": "Neue Route",
+   "wer": {
+    "Yves Chardon": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Aiguille du Dru",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_DRU",
+   "route_id": "ROUTE_AIGUILLE_DU_DRU_AMERICAN_DIRECT",
+   "route": "American Direct",
+   "jahr": 1962,
+   "rekord": "Neue Route",
+   "wer": {
+    "Roy Robson": "Voll (Freunde)",
+    "Gary Hensley": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Grandes Jorasses",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES",
+   "route_id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_WALKER_SPUR_CASSIN",
+   "route": "North Face – Walker Spur (Cassin)",
+   "jahr": 1962,
+   "rekord": "Wiederholung",
+   "wer": {
+    "Gary Hensley": "Voll (Freunde)",
+    "Christopher Bonner": "Voll (Freunde)",
+    "Ian Clowes": "Voll (Freunde)"
+   },
+   "notiz": "Zwei getrennte Seilschaften",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Howser Spire",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_HOWSER_SPIRE",
+   "route_id": "ROUTE_HOWSER_SPIRE_SOUTH_HOWSER_BECKEY_CHOUINARD_ROUTE",
+   "route": "South Howser – Beckey-Chouinard Route",
+   "jahr": 1961,
+   "rekord": "Neue Route",
+   "wer": {
+    "Yves Chardon": "Voll (Freunde)",
+    "Frederick Beckett": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Mount Edith Cavell",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_EDITH_CAVELL",
+   "route_id": "ROUTE_MOUNT_EDITH_CAVELL_NORTH_FACE",
+   "route": "North Face",
+   "jahr": 1961,
+   "rekord": "Neue Route",
+   "wer": {
+    "Yves Chardon": "Voll (Freunde)",
+    "Frederick Beckett": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Castleton Tower",
+   "ziel_id": "OBJ_NORTH_AMERICA_COLORADO_PLATEAU_CASTLE_VALLEY_CASTLETON_TOWER",
+   "route_id": "ROUTE_CASTLETON_TOWER_KORINGALLS_FIRST_ASCENT_ROUTE",
+   "route": "Kor–Ingalls / First-Ascent Route",
+   "jahr": 1961,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Layton Kerr": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "The Titan",
+   "ziel_id": "OBJ_NORTH_AMERICA_COLORADO_PLATEAU_FISHER_TOWERS_THE_TITAN",
+   "route_id": "ROUTE_THE_TITAN_FINGER_OF_FATE_FIRST_ASCENT_ROUTE",
+   "route": "Finger of Fate / First-Ascent Route",
+   "jahr": 1962,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Layton Kerr": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Longs Peak",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_LONGS_PEAK",
+   "route_id": "ROUTE_LONGS_PEAK_THE_DIAMOND_YELLOW_WALL",
+   "route": "The Diamond – Yellow Wall",
+   "jahr": 1962,
+   "rekord": "Neue Route",
+   "wer": {
+    "Layton Kerr": "Voll (Freunde)"
+   },
+   "notiz": "Zweite Route am Diamond",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Painted Wall",
+   "ziel_id": "OBJ_NORTH_AMERICA_BLACK_CANYON_PAINTED_WALL",
+   "route_id": "ROUTE_PAINTED_WALL_NORTHERN_ARETE",
+   "route": "Northern Arête",
+   "jahr": 1962,
+   "rekord": "Neue Route",
+   "wer": {
+    "Layton Kerr": "Voll (Freunde)"
+   },
+   "notiz": "Prüfen",
+   "stand": "Unsicher"
+  },
+  {
+   "berg": "Longs Peak",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_LONGS_PEAK",
+   "route_id": "ROUTE_LONGS_PEAK_D1_DIAMOND_FIRST_ASCENT_ROUTE",
+   "route": "D1 – Diamond First-Ascent Route",
+   "jahr": 1960,
+   "rekord": "Neue Route",
+   "wer": {
+    "Robert Kamper": "Voll (Freunde)",
+    "David Rerick": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "The Thimble",
+   "ziel_id": null,
+   "route_id": null,
+   "route": null,
+   "jahr": 1961,
+   "rekord": "Neue Route",
+   "wer": {
+    "John Gale": "Voll (Freunde)"
+   },
+   "notiz": "Boulder ohne Seil",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Stawamus Chief",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_COAST_MOUNTAINS_STAWAMUS_CHIEF",
+   "route_id": "ROUTE_STAWAMUS_CHIEF_GRAND_WALL",
+   "route": "Grand Wall",
+   "jahr": 1961,
+   "rekord": "Neue Route",
+   "wer": {
+    "Edward Colton": "Voll (Freunde)",
+    "James Bramwell": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Bugaboo Spire",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_BUGABOO_SPIRE",
+   "route_id": "ROUTE_BUGABOO_SPIRE_COOPER_GRAN_ROUTE",
+   "route": "Cooper-Gran Route",
+   "jahr": 1960,
+   "rekord": "Neue Route",
+   "wer": {
+    "Edward Colton": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Forbidden Peak",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_FORBIDDEN_PEAK",
+   "route_id": "ROUTE_FORBIDDEN_PEAK_WEST_RIDGE",
+   "route": "West Ridge",
+   "jahr": 1940,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Frederick Beckett": "Voll (Freunde)"
+   },
+   "notiz": "Alte Daten sagen 1946",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Forbidden Peak",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_FORBIDDEN_PEAK",
+   "route_id": "ROUTE_FORBIDDEN_PEAK_NORTH_RIDGE",
+   "route": "North Ridge",
+   "jahr": 1952,
+   "rekord": "Neue Route",
+   "wer": {
+    "Frederick Beckett": "Voll (Freunde)"
+   },
+   "notiz": "Alte Daten sagen 1946, prüfen",
+   "stand": "Unsicher"
+  },
+  {
+   "berg": "Mount Waddington",
+   "ziel_id": "OBJ_ALASKA_YUKON_COAST_MOUNTAINS_MOUNT_WADDINGTON",
+   "route_id": "ROUTE_MOUNT_WADDINGTON_SOUTH_FACE_SOUTHEAST_CHIMNEY_NORMAL_ROUTE",
+   "route": "South Face / Wiessner–House Route",
+   "jahr": 1942,
+   "rekord": "Erste Wiederholung",
+   "wer": {
+    "Frederick Beckett": "Voll (Freunde)"
+   },
+   "notiz": "Mit 19 Jahren",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Devils Thumb",
+   "ziel_id": null,
+   "route_id": null,
+   "route": null,
+   "jahr": 1946,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Frederick Beckett": "Voll (Freunde)"
+   },
+   "notiz": "Berg fehlt im Spiel",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Liberty Bell Mountain",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_LIBERTY_BELL_MOUNTAIN",
+   "route_id": "ROUTE_LIBERTY_BELL_MOUNTAIN_SOUTHWEST_GULLY_FIRST_ASCENT_ROUTE",
+   "route": "Southwest Gully / First-Ascent Route",
+   "jahr": 1946,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Frederick Beckett": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Mount Baker",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_BAKER",
+   "route_id": "ROUTE_MOUNT_BAKER_NORTH_RIDGE",
+   "route": "North Ridge",
+   "jahr": 1948,
+   "rekord": "Neue Route",
+   "wer": {
+    "Frederick Beckett": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Mount Index",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_INDEX",
+   "route_id": "ROUTE_MOUNT_INDEX_NORTH_PEAK_EAST_FACE",
+   "route": "North Peak East Face",
+   "jahr": 1951,
+   "rekord": "Neue Route",
+   "wer": {
+    "Frederick Beckett": "Voll (Freunde)",
+    "Peter Schaefer": "Voll (Freunde)"
+   },
+   "notiz": "Prüfen",
+   "stand": "Unsicher"
+  },
+  {
+   "berg": "Mount Rainier",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_RAINIER",
+   "route_id": "ROUTE_MOUNT_RAINIER_MOWICH_FACE",
+   "route": "Mowich Face",
+   "jahr": 1957,
+   "rekord": "Neue Route",
+   "wer": {
+    "Frederick Beckett": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Snowpatch Spire",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_SNOWPATCH_SPIRE",
+   "route_id": "ROUTE_SNOWPATCH_SPIRE_BECKEY_MATHER_ROUTE",
+   "route": "Beckey-Mather Route",
+   "jahr": 1959,
+   "rekord": "Neue Route",
+   "wer": {
+    "Frederick Beckett": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Kangchenjunga",
+   "ziel_id": "OBJ_HIMALAYA_KANGCHENJUNGA_HIMAL_KANGCHENJUNGA",
+   "route_id": "ROUTE_KANGCHENJUNGA_SOUTHWEST_FACE_YALUNG_NORMAL_ROUTE",
+   "route": "Southwest Face / Yalung Normal Route",
+   "jahr": 1955,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "George Browning": "Chef im Gipfelteam"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Muztagh Tower",
+   "ziel_id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_MUZTAGH_TOWER",
+   "route_id": "ROUTE_MUZTAGH_TOWER_WEST_FACE_BRITISH_FIRST_ASCENT_ROUTE",
+   "route": "West Face / British First-Ascent Route",
+   "jahr": 1956,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "George Browning": "Chef im Gipfelteam",
+    "Tom Patterson": "Teilnehmer oben"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Aiguille de Blaitière",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_BLAITIERE",
+   "route_id": "ROUTE_AIGUILLE_DE_BLAITI_RE_WEST_FACE_BROWN_WHILLANS",
+   "route": "West Face – Brown–Whillans",
+   "jahr": 1954,
+   "rekord": "Neue Route",
+   "wer": {
+    "George Browning": "Voll (Freunde)",
+    "Donald Whittam": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Aiguille du Dru",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_DRU",
+   "route_id": "ROUTE_AIGUILLE_DU_DRU_WEST_FACE_MAGNONE_ROUTE",
+   "route": "West Face – Magnone Route",
+   "jahr": 1954,
+   "rekord": "Wiederholung",
+   "wer": {
+    "George Browning": "Voll (Freunde)",
+    "Donald Whittam": "Voll (Freunde)"
+   },
+   "notiz": "Dritte Begehung",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Snowdon",
+   "ziel_id": "OBJ_EUROPE_SNOWDONIA_SNOWDON",
+   "route_id": "ROUTE_SNOWDON_CLOGWYN_DU_R_ARDDU_LLITRIG",
+   "route": "Clogwyn Du'r Arddu – Llitrig",
+   "jahr": 1952,
+   "rekord": "Neue Route",
+   "wer": {
+    "George Browning": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Snowdon",
+   "ziel_id": "OBJ_EUROPE_SNOWDONIA_SNOWDON",
+   "route_id": "ROUTE_SNOWDON_CLOGWYN_DU_R_ARDDU_SHRIKE",
+   "route": "Clogwyn Du'r Arddu – Shrike",
+   "jahr": 1958,
+   "rekord": "Neue Route",
+   "wer": {
+    "George Browning": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Ismoil Somoni Peak",
+   "ziel_id": "OBJ_PAMIR_ACADEMY_OF_SCIENCES_RANGE_ISMOIL_SOMONI_PEAK",
+   "route_id": "ROUTE_ISMOIL_SOMONI_PEAK_BUREVESTNIK_ROUTE",
+   "route": "Burevestnik Route",
+   "jahr": 1962,
+   "rekord": "Wiederholung",
+   "wer": {
+    "George Browning": "Teilnehmer oben",
+    "Anatoli Owsjannikow": "Chef im Gipfelteam"
+   },
+   "notiz": "Damals Pik Kommunismus. Genaue Route prüfen",
+   "stand": "Unsicher"
+  },
+  {
+   "berg": "Masherbrum",
+   "ziel_id": null,
+   "route_id": null,
+   "route": null,
+   "jahr": 1957,
+   "rekord": "Höchster Punkt",
+   "wer": {
+    "Donald Whittam": "Chef im Gipfelteam"
+   },
+   "notiz": "Umkehr knapp unter dem Gipfel",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Aguja Poincenot",
+   "ziel_id": "OBJ_PATAGONIA_CHALTEN_MASSIF_AGUJA_POINCENOT",
+   "route_id": "ROUTE_AGUJA_POINCENOT_WHILLANS_COCHRANE",
+   "route": "Whillans-Cochrane",
+   "jahr": 1962,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Donald Whittam": "Chef im Gipfelteam"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Annapurna II",
+   "ziel_id": "OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_II",
+   "route_id": "ROUTE_ANNAPURNA_II_WEST_RIDGE_VIA_ANNAPURNA_IV_FIRST_ASCENT_ROUTE",
+   "route": "West Ridge via Annapurna IV (First-Ascent Route)",
+   "jahr": 1960,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Christopher Bonner": "Chef im Gipfelteam"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Nuptse",
+   "ziel_id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_NUPTSE",
+   "route_id": "ROUTE_NUPTSE_SOUTH_FACE_CENTRAL_RIDGE_FIRST_ASCENT_ROUTE",
+   "route": "South Face / Central Ridge (First-Ascent Route)",
+   "jahr": 1961,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Christopher Bonner": "Teilnehmer oben",
+    "Dennis Dawson": "Chef im Gipfelteam"
+   },
+   "notiz": "Im zweiten Gipfelteam",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Aiguille du Dru",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_DRU",
+   "route_id": "ROUTE_AIGUILLE_DU_DRU_SOUTHWEST_PILLAR_BONATTI_ROUTE",
+   "route": "Southwest Pillar – Bonatti Route",
+   "jahr": 1958,
+   "rekord": "Wiederholung",
+   "wer": {
+    "Christopher Bonner": "Voll (Freunde)"
+   },
+   "notiz": "Erster Brite",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Eiger",
+   "ziel_id": "OBJ_ALPS_BERNESE_ALPS_EIGER",
+   "route_id": "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE",
+   "route": "North Face – Heckmair Route (1938 Route)",
+   "jahr": 1962,
+   "rekord": "Wiederholung",
+   "wer": {
+    "Christopher Bonner": "Voll (Freunde)",
+    "Ian Clowes": "Voll (Freunde)"
+   },
+   "notiz": "Erste Briten",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Tre Cime di Lavaredo",
+   "ziel_id": "OBJ_ALPS_DOLOMITES_TRE_CIME_DI_LAVAREDO",
+   "route_id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_VIA_DEGLI_SVIZZERI",
+   "route": "Cima Ovest – Via degli Svizzeri",
+   "jahr": 1961,
+   "rekord": "Wiederholung",
+   "wer": {
+    "Dougal Heston": "Voll (Freunde)"
+   },
+   "notiz": "Erste Briten",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Tre Cime di Lavaredo",
+   "ziel_id": null,
+   "route_id": null,
+   "route": null,
+   "jahr": 1961,
+   "rekord": "Sammelziel",
+   "wer": {
+    "Claude Barret": "Voll (Freunde)"
+   },
+   "notiz": "Alle fünf Nordwände der Zinnen allein an einem Tag, 7 Stunden",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Monte Civetta",
+   "ziel_id": "OBJ_ALPS_DOLOMITES_MONTE_CIVETTA",
+   "route_id": "ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_ANDRICH_FA",
+   "route": "Northwest Face – Andrich-Faè",
+   "jahr": 1961,
+   "rekord": "Erste allein",
+   "wer": {
+    "Claude Barret": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Monte Civetta",
+   "ziel_id": "OBJ_ALPS_DOLOMITES_MONTE_CIVETTA",
+   "route_id": "ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_PHILIPP_FLAMM",
+   "route": "Northwest Face – Philipp-Flamm",
+   "jahr": 1961,
+   "rekord": "Erste Wiederholung",
+   "wer": {
+    "Claude Barret": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Monte Civetta",
+   "ziel_id": "OBJ_ALPS_DOLOMITES_MONTE_CIVETTA",
+   "route_id": "ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_COMICI_BENEDETTI",
+   "route": "Northwest Face – Comici-Benedetti",
+   "jahr": 1962,
+   "rekord": "Erste allein",
+   "wer": {
+    "Claude Barret": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Gasherbrum I",
+   "ziel_id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_I",
+   "route_id": "ROUTE_GASHERBRUM_I_SOUTHEAST_RIDGE_AMERICAN_ROUTE",
+   "route": "Southeast Ridge / American Route",
+   "jahr": 1958,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Peter Schaefer": "Chef im Gipfelteam",
+    "Nicholas Clifford": "Leiter, nicht oben",
+    "Gilbert Rowe": "Im Team, nicht oben"
+   },
+   "notiz": "Mit Sauerstoff",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Denali",
+   "ziel_id": "OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI",
+   "route_id": "ROUTE_DENALI_WEST_BUTTRESS",
+   "route": "West Buttress",
+   "jahr": 1951,
+   "rekord": "Neue Route",
+   "wer": {
+    "Barry Benton": "Teilnehmer oben"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Denali",
+   "ziel_id": "OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI",
+   "route_id": "ROUTE_DENALI_WEST_BUTTRESS",
+   "route": "West Buttress",
+   "jahr": 1960,
+   "rekord": "Wiederholung",
+   "wer": {
+    "James Whitmore": "Voll (Freunde)",
+    "Peter Schaefer": "Voll (Freunde)"
+   },
+   "notiz": "Absturz beim Abstieg, alle gerettet",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Masherbrum",
+   "ziel_id": "OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_MASHERBRUM",
+   "route_id": "ROUTE_MASHERBRUM_SOUTHEAST_FACE_FIRST_ASCENT_ROUTE",
+   "route": "Southeast Face / First-Ascent Route",
+   "jahr": 1960,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "William Unseld": "Chef im Gipfelteam",
+    "Thomas Hornby": "Im Team, nicht oben",
+    "Nicholas Clifford": "Leiter und oben"
+   },
+   "notiz": "Im zweiten Gipfelteam",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Ama Dablam",
+   "ziel_id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_AMA_DABLAM",
+   "route_id": "ROUTE_AMA_DABLAM_SOUTHWEST_RIDGE_NORMAL_ROUTE",
+   "route": "Southwest Ridge Normal Route",
+   "jahr": 1961,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Barry Benton": "Teilnehmer oben",
+    "Martin Warden": "Chef im Gipfelteam",
+    "Murray Gilroy": "Teilnehmer oben"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Lhotse",
+   "ziel_id": null,
+   "route_id": null,
+   "route": null,
+   "jahr": 1955,
+   "rekord": "Höchster Punkt",
+   "wer": {
+    "Norman Dyer": "Leiter, nicht oben"
+   },
+   "notiz": "Rund 8.100 m",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Dhaulagiri I",
+   "ziel_id": "OBJ_HIMALAYA_DHAULAGIRI_HIMAL_DHAULAGIRI_I",
+   "route_id": "ROUTE_DHAULAGIRI_I_NORTHEAST_RIDGE_NORMAL_ROUTE",
+   "route": "Northeast Ridge Normal Route",
+   "jahr": 1960,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Norman Dyer": "Im Team, nicht oben"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Mount Everest",
+   "ziel_id": null,
+   "route_id": null,
+   "route": null,
+   "jahr": 1962,
+   "rekord": "Wiederholung",
+   "wer": {
+    "William Sayer": "Leiter, nicht oben"
+   },
+   "notiz": "Nordseite ohne Erlaubnis bis rund 7.700 m, kein Rekord",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Mount Everest",
+   "ziel_id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST",
+   "route_id": "ROUTE_MOUNT_EVEREST_NORTHEAST_RIDGE_NORTH_COL",
+   "route": "Northeast Ridge / North Col",
+   "jahr": 1960,
+   "rekord": "Neue Route",
+   "wer": {
+    "Wang Fusheng": "Chef im Gipfelteam",
+    "Xu Zhen": "Im Team, nicht oben",
+    "Dondrup Dorje": "Teilnehmer oben",
+    "Shi Changlin": "Leiter, nicht oben"
+   },
+   "notiz": "Auch Erster aus China",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Muztagh Ata",
+   "ziel_id": "OBJ_PAMIR_KONGUR_SHAN_MUZTAGH_ATA",
+   "route_id": "ROUTE_MUZTAGH_ATA_WEST_NORMAL_ROUTE",
+   "route": "West / Normal Route",
+   "jahr": 1956,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Xu Zhen": "Teilnehmer oben",
+    "Shi Changlin": "Teilnehmer oben",
+    "Kirill Kusnezow": "Teilnehmer oben"
+   },
+   "notiz": "Alte Daten sagen 1954",
+   "stand": "Unsicher"
+  },
+  {
+   "berg": "Cho Oyu",
+   "ziel_id": "OBJ_HIMALAYA_MAHALANGUR_HIMAL_CHO_OYU",
+   "route_id": "ROUTE_CHO_OYU_NORTHWEST_RIDGE_NORMAL_ROUTE",
+   "route": "Northwest Ridge Normal Route",
+   "jahr": 1958,
+   "rekord": "Erste Wiederholung",
+   "wer": {
+    "Sonam Tenzin": "Chef im Gipfelteam"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Annapurna III",
+   "ziel_id": "OBJ_HIMALAYA_ANNAPURNA_HIMAL_ANNAPURNA_III",
+   "route_id": "ROUTE_ANNAPURNA_III_NORTHEAST_EAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "route": "Northeast Face (First-Ascent Route)",
+   "jahr": 1961,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Mohan S. Khanna": "Leiter und oben",
+    "Sonam Tenzin": "Teilnehmer oben"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Mount Everest",
+   "ziel_id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST",
+   "route_id": "ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL",
+   "route": "Southeast Ridge / South Col",
+   "jahr": 1960,
+   "rekord": "Wiederholung",
+   "wer": {
+    "Sonam Tenzin": "Im Team, nicht oben",
+    "Tashi Gyalbu": "Im Team, nicht oben",
+    "Narain Kapoor": "Im Team, nicht oben"
+   },
+   "notiz": "Umkehr auf rund 8.600 m, kein Rekord",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Mount Everest",
+   "ziel_id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST",
+   "route_id": "ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL",
+   "route": "Southeast Ridge / South Col",
+   "jahr": 1962,
+   "rekord": "Wiederholung",
+   "wer": {
+    "Mohan S. Khanna": "Im Team, nicht oben",
+    "Sonam Tenzin": "Im Team, nicht oben",
+    "John D'Souza": "Leiter, nicht oben",
+    "Gurdev Singh": "Im Team, nicht oben"
+   },
+   "notiz": "Umkehr auf rund 8.700 m, kein Rekord",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Trisul I",
+   "ziel_id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_TRISUL_I",
+   "route_id": "ROUTE_TRISUL_I_SOUTH_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "route": "South / Southeast Ridge (First-Ascent Route)",
+   "jahr": 1951,
+   "rekord": "Wiederholung",
+   "wer": {
+    "Gurdev Singh": "Leiter und oben"
+   },
+   "notiz": "Erste indische Expedition auf einen hohen Berg",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Trisul II",
+   "ziel_id": null,
+   "route_id": null,
+   "route": null,
+   "jahr": 1960,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Aleš Kranjc": "Voll (Freunde)"
+   },
+   "notiz": "Berg fehlt im Spiel",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Trisul III",
+   "ziel_id": null,
+   "route_id": null,
+   "route": null,
+   "jahr": 1960,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Aleš Kranjc": "Voll (Freunde)"
+   },
+   "notiz": "Berg fehlt im Spiel",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Hohe Tatra",
+   "ziel_id": null,
+   "route_id": null,
+   "route": null,
+   "jahr": 1959,
+   "rekord": "Sammelziel",
+   "wer": {
+    "Andrzej Zaworski": "Leiter und oben"
+   },
+   "notiz": "Erste Überschreitung der ganzen Tatra im Winter",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Grandes Jorasses",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES",
+   "route_id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_CROZ_SPUR",
+   "route": "North Face – Croz Spur",
+   "jahr": 1935,
+   "rekord": "Erste Wiederholung",
+   "wer": {
+    "Louise Borel": "Voll (Freunde)"
+   },
+   "notiz": "Auch erste Frau in der Nordwand",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Aiguille du Dru",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_DRU",
+   "route_id": "ROUTE_AIGUILLE_DU_DRU_NORTH_FACE_ALLAIN_LEININGER",
+   "route": "North Face – Allain–Leininger",
+   "jahr": 1936,
+   "rekord": "Erste Wiederholung",
+   "wer": {
+    "Louise Borel": "Voll (Freunde)"
+   },
+   "notiz": "Auch erste Frau in der Nordwand. Quellen sagen 1935 oder 1936",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Grandes Jorasses",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES",
+   "route_id": "ROUTE_GRANDES_JORASSES_NORTH_FACE_WALKER_SPUR_CASSIN",
+   "route": "North Face – Walker Spur (Cassin)",
+   "jahr": 1952,
+   "rekord": "Wiederholung",
+   "wer": {
+    "Louise Borel": "Voll (Freunde)"
+   },
+   "notiz": "Erste Frau am Walkerpfeiler",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Middle Cathedral Rock",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MIDDLE_CATHEDRAL_ROCK",
+   "route_id": "ROUTE_MIDDLE_CATHEDRAL_ROCK_EAST_BUTTRESS",
+   "route": "East Buttress",
+   "jahr": 1955,
+   "rekord": "Neue Route",
+   "wer": {
+    "Warren Hardwick": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Middle Cathedral Rock",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MIDDLE_CATHEDRAL_ROCK",
+   "route_id": "ROUTE_MIDDLE_CATHEDRAL_ROCK_NORTH_FACE",
+   "route": "North Face",
+   "jahr": 1959,
+   "rekord": "Neue Route",
+   "wer": {
+    "Charles Prentice": "Voll (Freunde)",
+    "Robert Kamper": "Voll (Freunde)",
+    "Steve Rowland": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Middle Cathedral Rock",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MIDDLE_CATHEDRAL_ROCK",
+   "route_id": "ROUTE_MIDDLE_CATHEDRAL_ROCK_DIRECT_NORTH_BUTTRESS",
+   "route": "Direct North Buttress",
+   "jahr": 1962,
+   "rekord": "Neue Route",
+   "wer": {
+    "Yves Chardon": "Voll (Freunde)",
+    "Steve Rowland": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Mount Conness",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_CONNESS",
+   "route_id": "ROUTE_MOUNT_CONNESS_HARDING_ROUTE_SOUTHWEST_FACE",
+   "route": "Harding Route / Southwest Face",
+   "jahr": 1959,
+   "rekord": "Neue Route",
+   "wer": {
+    "Warren Hardwick": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Mount Sir Donald",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SELKIRK_MOUNTAINS_MOUNT_SIR_DONALD",
+   "route_id": "ROUTE_MOUNT_SIR_DONALD_NORTH_FACE_BECKEY_CHOUINARD",
+   "route": "North Face – Beckey-Chouinard",
+   "jahr": 1961,
+   "rekord": "Neue Route",
+   "wer": {
+    "Frederick Beckett": "Voll (Freunde)",
+    "Yves Chardon": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Early Winters Spires",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_EARLY_WINTERS_SPIRES",
+   "route_id": "ROUTE_EARLY_WINTERS_SPIRES_SOUTH_SPIRE_SOUTH_ARETE",
+   "route": "South Spire South Arête",
+   "jahr": 1942,
+   "rekord": "Neue Route",
+   "wer": {
+    "Frederick Beckett": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Kirchlispitzen",
+   "ziel_id": "OBJ_ALPS_RATIKON_KIRCHLISPITZEN",
+   "route_id": "ROUTE_KIRCHLISPITZEN_SOUTH_FACE_NIEDERMANNHIEBELER",
+   "route": "South Face – Niedermann–Hiebeler",
+   "jahr": 1957,
+   "rekord": "Neue Route",
+   "wer": {
+    "Toni Hieber": "Voll (Freunde)",
+    "Max Niederer": "Voll (Freunde)"
+   },
+   "notiz": "Name der Route nennt ihn, Jahr prüfen",
+   "stand": "Unsicher"
+  },
+  {
+   "berg": "Crozzon di Brenta",
+   "ziel_id": "OBJ_ALPS_BRENTA_DOLOMITES_CROZZON_DI_BRENTA",
+   "route_id": "ROUTE_CROZZON_DI_BRENTA_ASTEVERSCHNEIDUNG_NNE_DIHEDRAL",
+   "route": "Asteverschneidung / NNE Dihedral",
+   "jahr": 1959,
+   "rekord": "Neue Route",
+   "wer": {
+    "Armando Astori": "Voll (Freunde)",
+    "Milo Nalesso": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Ben Nevis",
+   "ziel_id": "OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BEN_NEVIS",
+   "route_id": "ROUTE_BEN_NEVIS_POINT_FIVE_GULLY",
+   "route": "Point Five Gully",
+   "jahr": 1959,
+   "rekord": "Neue Route",
+   "wer": {
+    "Ian Clowes": "Voll (Freunde)"
+   },
+   "notiz": "Erste Begehung nach mehreren Tagen Belagerung",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Tahquitz Rock",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SAN_JACINTO_MOUNTAINS_TAHQUITZ_ROCK",
+   "route_id": "ROUTE_TAHQUITZ_ROCK_WHODUNIT",
+   "route": "Whodunit",
+   "jahr": 1957,
+   "rekord": "Neue Route",
+   "wer": {
+    "Joseph Fitch": "Voll (Freunde)",
+    "Roy Robson": "Voll (Freunde)"
+   },
+   "notiz": "Prüfen",
+   "stand": "Unsicher"
+  },
+  {
+   "berg": "El Capitan",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_EL_CAPITAN",
+   "route_id": "ROUTE_EL_CAPITAN_EAST_BUTTRESS",
+   "route": "East Buttress",
+   "jahr": 1953,
+   "rekord": "Neue Route",
+   "wer": {
+    "Alvin Steele": "Voll (Freunde)",
+    "William Unseld": "Voll (Freunde)"
+   },
+   "notiz": "Erste Route an einer der Wände des El Capitan",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Sentinel Rock",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_SENTINEL_ROCK",
+   "route_id": "ROUTE_SENTINEL_ROCK_STECKSALATH",
+   "route": "Steck–Salathé",
+   "jahr": 1950,
+   "rekord": "Neue Route",
+   "wer": {
+    "Alvin Steele": "Voll (Freunde)"
+   },
+   "notiz": "Fünf Tage",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Devils Tower",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_DEVILS_TOWER",
+   "route_id": "ROUTE_DEVILS_TOWER_MCCARTHY_WEST_FACE",
+   "route": "McCarthy West Face",
+   "jahr": 1955,
+   "rekord": "Neue Route",
+   "wer": {
+    "James McCallum": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Unsicher"
+  },
+  {
+   "berg": "Snowpatch Spire",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_SNOWPATCH_SPIRE",
+   "route_id": "ROUTE_SNOWPATCH_SPIRE_KRAUS_MCCARTHY",
+   "route": "Kraus-McCarthy",
+   "jahr": 1956,
+   "rekord": "Neue Route",
+   "wer": {
+    "James McCallum": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Denali",
+   "ziel_id": "OBJ_ALASKA_YUKON_ALASKA_RANGE_DENALI",
+   "route_id": "ROUTE_DENALI_WEST_RIB",
+   "route": "West Rib",
+   "jahr": 1959,
+   "rekord": "Neue Route",
+   "wer": {
+    "Barrett Corwin": "Voll (Freunde)",
+    "Jacob Breitner": "Voll (Freunde)",
+    "William Buckner": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Lotus Flower Tower",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_MACKENZIE_MOUNTAINS_LOTUS_FLOWER_TOWER",
+   "route_id": "ROUTE_LOTUS_FLOWER_TOWER_ORIGINAL_RIDGE_FIRST_ASCENT_ROUTE",
+   "route": "Original Ridge / First-Ascent Route",
+   "jahr": 1960,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "William Buckner": "Voll (Freunde)"
+   },
+   "notiz": "Über die leichtere Rückseite",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Mount Logan",
+   "ziel_id": "OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_LOGAN",
+   "route_id": "ROUTE_MOUNT_LOGAN_EAST_RIDGE",
+   "route": "East Ridge",
+   "jahr": 1957,
+   "rekord": "Neue Route",
+   "wer": {
+    "Gilbert Rowe": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Grand Teton",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_GRAND_TETON",
+   "route_id": "ROUTE_GRAND_TETON_POWNALL_GILKEY",
+   "route": "Pownall-Gilkey",
+   "jahr": 1948,
+   "rekord": "Neue Route",
+   "wer": {
+    "Richard Parnell": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Mount Robson",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_ROBSON",
+   "route_id": "ROUTE_MOUNT_ROBSON_EMPEROR_RIDGE",
+   "route": "Emperor Ridge",
+   "jahr": 1961,
+   "rekord": "Neue Route",
+   "wer": {
+    "Ronald Perrin": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Mount Louis",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_LOUIS",
+   "route_id": "ROUTE_MOUNT_LOUIS_GMOSER_ROUTE",
+   "route": "Gmoser Route",
+   "jahr": 1961,
+   "rekord": "Neue Route",
+   "wer": {
+    "Hans Grasser": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Torre Trieste",
+   "ziel_id": "OBJ_ALPS_DOLOMITES_TORRE_TRIESTE",
+   "route_id": "ROUTE_TORRE_TRIESTE_PIUSSIREDAELLI_DIRETTISSIMA",
+   "route": "Piussi–Redaelli Direttissima",
+   "jahr": 1959,
+   "rekord": "Neue Route",
+   "wer": {
+    "Ignazio Pivetti": "Voll (Freunde)",
+    "Giorgio Redolfi": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Piccolo Mangart di Coritenza",
+   "ziel_id": null,
+   "route_id": null,
+   "route": null,
+   "jahr": 1962,
+   "rekord": "Neue Route",
+   "wer": {
+    "Ignazio Pivetti": "Voll (Freunde)"
+   },
+   "notiz": "Nordpfeiler, Berg fehlt im Spiel",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Cima Scotoni",
+   "ziel_id": "OBJ_ALPS_DOLOMITES_CIMA_SCOTONI",
+   "route_id": "ROUTE_CIMA_SCOTONI_LACEDELLI_ROUTE",
+   "route": "Lacedelli Route",
+   "jahr": 1952,
+   "rekord": "Neue Route",
+   "wer": {
+    "Livio Lacetti": "Voll (Freunde)",
+    "Renzo Lorandi": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Grand Capucin",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_CAPUCIN",
+   "route_id": "ROUTE_GRAND_CAPUCIN_BONATTI_GHIGO_ROUTE",
+   "route": "Bonatti-Ghigo Route",
+   "jahr": 1951,
+   "rekord": "Erste Wiederholung",
+   "wer": {
+    "Livio Lacetti": "Voll (Freunde)"
+   },
+   "notiz": "Ostwand",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Tre Cime di Lavaredo",
+   "ziel_id": "OBJ_ALPS_DOLOMITES_TRE_CIME_DI_LAVAREDO",
+   "route_id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_SPIGOLO_DEGLI_SCOIATTOLI",
+   "route": "Cima Ovest – Spigolo degli Scoiattoli",
+   "jahr": 1959,
+   "rekord": "Neue Route",
+   "wer": {
+    "Renzo Lorandi": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Campanile Basso",
+   "ziel_id": "OBJ_ALPS_BRENTA_DOLOMITES_CAMPANILE_BASSO",
+   "route_id": "ROUTE_CAMPANILE_BASSO_STENICO_NAVASA_SOUTH_WALL",
+   "route": "Stenico-Navasa – South Wall",
+   "jahr": 1962,
+   "rekord": "Neue Route",
+   "wer": {
+    "Milo Nalesso": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Unsicher"
+  },
+  {
+   "berg": "Kanjut Sar",
+   "ziel_id": "OBJ_KARAKORAM_HISPAR_MUZTAGH_KANJUT_SAR",
+   "route_id": "ROUTE_KANJUT_SAR_HISTORIC_FIRST_ASCENT_ROUTE",
+   "route": "Historic First-Ascent Route",
+   "jahr": 1959,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Camillo Pellerin": "Chef im Gipfelteam"
+   },
+   "notiz": "Letztes Stück allein",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Paine Grande",
+   "ziel_id": "OBJ_PATAGONIA_TORRES_DEL_PAINE_PAINE_GRANDE",
+   "route_id": "ROUTE_PAINE_GRANDE_RUTA_ITALIANA",
+   "route": "West-side First-Ascent Route / Ruta Italiana (1957)",
+   "jahr": 1957,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Camillo Pellerin": "Teilnehmer oben",
+    "Antonio Gobetti": "Teilnehmer oben"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Tre Cime di Lavaredo",
+   "ziel_id": "OBJ_ALPS_DOLOMITES_TRE_CIME_DI_LAVAREDO",
+   "route_id": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_VIA_DEGLI_SVIZZERI",
+   "route": "Cima Ovest – Via degli Svizzeri",
+   "jahr": 1959,
+   "rekord": "Neue Route",
+   "wer": {
+    "Alwin Schelker": "Voll (Freunde)",
+    "Hugo Wenger": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Wendenstöcke",
+   "ziel_id": "OBJ_ALPS_URI_ALPS_WENDENSTOCKE",
+   "route_id": "ROUTE_WENDENSTOCKE_TALLISTOCK_SOUTH_WALL_NIEDERMANNOHNGEMACH",
+   "route": "Tällistock South Wall – Niedermann–Ohngemach",
+   "jahr": 1959,
+   "rekord": "Neue Route",
+   "wer": {
+    "Max Niederer": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Lhotse",
+   "ziel_id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_LHOTSE",
+   "route_id": "ROUTE_LHOTSE_WEST_FACE_REISS_COULOIR_NORMAL_ROUTE",
+   "route": "West Face / Reiss Couloir Normal Route",
+   "jahr": 1956,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Fritz Lüscher": "Chef im Gipfelteam"
+   },
+   "notiz": "Mit Sauerstoff, zu zweit",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Rakaposhi",
+   "ziel_id": "OBJ_KARAKORAM_RAKAPOSHI_HARAMOSH_MOUNTAINS_RAKAPOSHI",
+   "route_id": "ROUTE_RAKAPOSHI_SOUTHWEST_SPUR_FIRST_ASCENT_ROUTE",
+   "route": "Southwest Spur / First-Ascent Route",
+   "jahr": 1958,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Mike Barnes": "Leiter und oben",
+    "Tom Patterson": "Teilnehmer oben"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Ben Nevis",
+   "ziel_id": "OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BEN_NEVIS",
+   "route_id": "ROUTE_BEN_NEVIS_ZERO_GULLY",
+   "route": "Zero Gully",
+   "jahr": 1957,
+   "rekord": "Neue Route",
+   "wer": {
+    "Tom Patterson": "Voll (Freunde)",
+    "Hamish MacInroy": "Voll (Freunde)"
+   },
+   "notiz": "Eisroute im Winter",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Ben Nevis",
+   "ziel_id": "OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BEN_NEVIS",
+   "route_id": "ROUTE_BEN_NEVIS_ORION_DIRECT",
+   "route": "Orion Direct",
+   "jahr": 1960,
+   "rekord": "Neue Route",
+   "wer": {
+    "James Marchbank": "Voll (Freunde)"
+   },
+   "notiz": "Eisroute im Winter",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Snowdon",
+   "ziel_id": "OBJ_EUROPE_SNOWDONIA_SNOWDON",
+   "route_id": "ROUTE_SNOWDON_CLOGWYN_DU_R_ARDDU_GREAT_WALL",
+   "route": "Clogwyn Du'r Arddu – Great Wall",
+   "jahr": 1962,
+   "rekord": "Neue Route",
+   "wer": {
+    "Pete Creswell": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Aiguille du Dru",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_DRU",
+   "route_id": "ROUTE_AIGUILLE_DU_DRU_WEST_FACE_MAGNONE_ROUTE",
+   "route": "West Face – Magnone Route",
+   "jahr": 1952,
+   "rekord": "Neue Route",
+   "wer": {
+    "Guido Magnani": "Voll (Freunde)",
+    "Luc Berardier": "Voll (Freunde)"
+   },
+   "notiz": "In zwei Anläufen",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Crozzon di Brenta",
+   "ziel_id": "OBJ_ALPS_BRENTA_DOLOMITES_CROZZON_DI_BRENTA",
+   "route_id": "ROUTE_CROZZON_DI_BRENTA_WEST_WALL_LIVANOS",
+   "route": "West Wall – Livanos",
+   "jahr": 1961,
+   "rekord": "Neue Route",
+   "wer": {
+    "Georges Livadas": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Unsicher"
+  },
+  {
+   "berg": "Cima Su Alto",
+   "ziel_id": null,
+   "route_id": null,
+   "route": null,
+   "jahr": 1951,
+   "rekord": "Neue Route",
+   "wer": {
+    "Georges Livadas": "Voll (Freunde)"
+   },
+   "notiz": "Nordwestwand in der Civetta, Berg fehlt im Spiel",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Monte Civetta",
+   "ziel_id": "OBJ_ALPS_DOLOMITES_MONTE_CIVETTA",
+   "route_id": "ROUTE_MONTE_CIVETTA_NORTHWEST_FACE_PHILIPP_FLAMM",
+   "route": "Northwest Face – Philipp-Flamm",
+   "jahr": 1957,
+   "rekord": "Neue Route",
+   "wer": {
+    "Werner Philippi": "Voll (Freunde)"
+   },
+   "notiz": "Punta Tissi",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Gasherbrum II",
+   "ziel_id": "OBJ_KARAKORAM_BALTORO_MUZTAGH_GASHERBRUM_II",
+   "route_id": "ROUTE_GASHERBRUM_II_SOUTHWEST_RIDGE_AUSTRIAN_NORMAL_ROUTE",
+   "route": "Southwest Ridge / Austrian Normal Route",
+   "jahr": 1956,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Friedrich Morawitz": "Leiter und oben",
+    "Josef Lercher": "Teilnehmer oben"
+   },
+   "notiz": "Ohne Sauerstoff",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Alpamayo",
+   "ziel_id": "OBJ_ANDES_CORDILLERA_BLANCA_ALPAMAYO",
+   "route_id": "ROUTE_ALPAMAYO_1957_FIRST_ASCENT_ROUTE",
+   "route": "1957 First-Ascent Route",
+   "jahr": 1957,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Günter Häusler": "Leiter und oben"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Pumori",
+   "ziel_id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_PUMORI",
+   "route_id": "ROUTE_PUMORI_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "route": "Southeast Ridge / First-Ascent Route",
+   "jahr": 1962,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Gerhard Lenz": "Leiter und oben"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Picu Urriellu",
+   "ziel_id": "OBJ_EUROPE_OUTSIDE_ALPS_PICOS_DE_EUROPA_PICU_URRIELLU",
+   "route_id": "ROUTE_PICU_URRIELLU_RABAD_NAVARRO",
+   "route": "Rabadá–Navarro",
+   "jahr": 1962,
+   "rekord": "Neue Route",
+   "wer": {
+    "Alberto Rabasa": "Voll (Freunde)",
+    "Ernesto Navales": "Voll (Freunde)"
+   },
+   "notiz": "Westwand",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Mallos de Riglos",
+   "ziel_id": "OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_MALLOS_DE_RIGLOS",
+   "route_id": "ROUTE_MALLOS_DE_RIGLOS_ESPOLON_DEL_FIRE",
+   "route": "Espolón del Firé",
+   "jahr": 1961,
+   "rekord": "Neue Route",
+   "wer": {
+    "Alberto Rabasa": "Voll (Freunde)",
+    "Ernesto Navales": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Mallos de Riglos",
+   "ziel_id": "OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_MALLOS_DE_RIGLOS",
+   "route_id": "ROUTE_MALLOS_DE_RIGLOS_EL_PURO_FIRST_ASCENT_ROUTE",
+   "route": "El Puro – First-Ascent Route",
+   "jahr": 1953,
+   "rekord": "Neue Route",
+   "wer": {
+    "Alberto Rabasa": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Unsicher"
+  },
+  {
+   "berg": "Mallos de Riglos",
+   "ziel_id": "OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_MALLOS_DE_RIGLOS",
+   "route_id": "ROUTE_MALLOS_DE_RIGLOS_SERONMILLAN",
+   "route": "Serón–Millán",
+   "jahr": 1957,
+   "rekord": "Neue Route",
+   "wer": {
+    "Alberto Rabasa": "Voll (Freunde)"
+   },
+   "notiz": "Mitwirkung prüfen",
+   "stand": "Unsicher"
+  },
+  {
+   "berg": "Aoraki / Mount Cook",
+   "ziel_id": "OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_AORAKI_MOUNT_COOK",
+   "route_id": "ROUTE_AORAKI_MOUNT_COOK_EAST_FACE",
+   "route": "East Face",
+   "jahr": 1961,
+   "rekord": "Neue Route",
+   "wer": {
+    "Donald Cowan": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Aoraki / Mount Cook",
+   "ziel_id": "OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_AORAKI_MOUNT_COOK",
+   "route_id": "ROUTE_AORAKI_MOUNT_COOK_HILLARY_RIDGE",
+   "route": "Hillary Ridge",
+   "jahr": 1948,
+   "rekord": "Neue Route",
+   "wer": {
+    "Edward Hilliard": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Ushba",
+   "ziel_id": "OBJ_CAUCASUS_GREATER_CAUCASUS_USHBA",
+   "route_id": "ROUTE_USHBA_SOUTH_PEAK_MONOGAROV_ROUTE",
+   "route": "South Peak – Monogarov Route (South Pillar / Southwest Face)",
+   "jahr": 1960,
+   "rekord": "Neue Route",
+   "wer": {
+    "Wladimir Monachow": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Unsicher"
+  },
+  {
+   "berg": "Kongur Tiube",
+   "ziel_id": "OBJ_PAMIR_KONGUR_SHAN_KONGUR_TIUBE",
+   "route_id": "ROUTE_KONGUR_TIUBE_1956_SOVIET_CHINESE_FIRST_ASCENT_ROUTE",
+   "route": "1956 Soviet-Chinese First-Ascent Route",
+   "jahr": 1956,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Kirill Kusnezow": "Leiter und oben"
+   },
+   "notiz": "",
+   "stand": "Unsicher"
+  },
+  {
+   "berg": "Jengish Chokusu",
+   "ziel_id": "OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_JENGISH_CHOKUSU",
+   "route_id": "ROUTE_JENGISH_CHOKUSU_ZVEZDOCHKA_GLACIER_NORTH_RIDGE_ROUTE",
+   "route": "Zvezdochka Glacier / North Ridge Route",
+   "jahr": 1956,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Witali Balakow": "Leiter und oben"
+   },
+   "notiz": "Pik Pobeda",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Mount Everest",
+   "ziel_id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST",
+   "route_id": "ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL",
+   "route": "Southeast Ridge / South Col",
+   "jahr": 1953,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Edward Hilliard": "Chef im Gipfelteam",
+    "Tsering Norbu": "Chef im Gipfelteam",
+    "Martin Warden": "Im Team, nicht oben"
+   },
+   "notiz": "Mit Sauerstoff. Beide zählen gleich viel",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Mount Everest",
+   "ziel_id": "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST",
+   "route_id": "ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL",
+   "route": "Southeast Ridge / South Col",
+   "jahr": 1952,
+   "rekord": "Höchster Punkt",
+   "wer": {
+    "Tsering Norbu": "Chef im Gipfelteam"
+   },
+   "notiz": "Bis rund 8.600 m",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Nelion",
+   "ziel_id": "OBJ_EAST_AFRICA_MOUNT_KENYA_MASSIF_NELION",
+   "route_id": "ROUTE_NELION_NORMAL_ROUTE_SOUTHEAST_RIDGE",
+   "route": "Normal Route / Southeast Ridge",
+   "jahr": 1929,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Eric Shelton": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Batian",
+   "ziel_id": "OBJ_EAST_AFRICA_MOUNT_KENYA_MASSIF_BATIAN",
+   "route_id": "ROUTE_BATIAN_WEST_RIDGE",
+   "route": "West Ridge",
+   "jahr": 1930,
+   "rekord": "Neue Route",
+   "wer": {
+    "Eric Shelton": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Kamet",
+   "ziel_id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_KAMET",
+   "route_id": "ROUTE_KAMET_EAST_KAMET_GLACIER_MEADE_S_COL_NORTHEAST_EDGE_NORMAL_FIRST_ASCENT_ROUTE",
+   "route": "East Kamet Glacier – Meade's Col – Northeast Edge (Normal/First-Ascent Route)",
+   "jahr": 1931,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Eric Shelton": "Teilnehmer oben"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Höchster Gipfel der Darwin-Kette",
+   "ziel_id": null,
+   "route_id": null,
+   "route": null,
+   "jahr": 1962,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Eric Shelton": "Leiter und oben"
+   },
+   "notiz": "Feuerland, heute Monte Shipton. Berg fehlt im Spiel",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Tirich Mir",
+   "ziel_id": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_TIRICH_MIR",
+   "route_id": "ROUTE_TIRICH_MIR_SOUTH_RIDGE_FIRST_ASCENT_ROUTE",
+   "route": "South Ridge / First-Ascent Route",
+   "jahr": 1950,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Arne Nesset": "Leiter und oben"
+   },
+   "notiz": "",
+   "stand": "Nachgelesen"
+  },
+  {
+   "berg": "Stetind",
+   "ziel_id": "OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_STETIND",
+   "route_id": "ROUTE_STETIND_SYDPILLAREN_SOUTH_PILLAR",
+   "route": "Sydpillaren / South Pillar",
+   "jahr": 1936,
+   "rekord": "Neue Route",
+   "wer": {
+    "Arne Nesset": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Aiguille du Dru",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_DRU",
+   "route_id": "ROUTE_AIGUILLE_DU_DRU_SOUTH_FACE_CONTAMINE_ROUTE",
+   "route": "South Face – Contamine Route",
+   "jahr": 1952,
+   "rekord": "Neue Route",
+   "wer": {
+    "André Constantin": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Petites Jorasses",
+   "ziel_id": "OBJ_ALPS_MONT_BLANC_MASSIF_PETITES_JORASSES",
+   "route_id": "ROUTE_PETITES_JORASSES_NORTHWEST_FACE_CONTAMINE",
+   "route": "Northwest Face – Contamine",
+   "jahr": 1955,
+   "rekord": "Neue Route",
+   "wer": {
+    "André Constantin": "Voll (Freunde)"
+   },
+   "notiz": "Alte Daten sagen 1935",
+   "stand": "Unsicher"
+  },
+  {
+   "berg": "Grand Teton",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_GRAND_TETON",
+   "route_id": "ROUTE_GRAND_TETON_PETZOLDT_RIDGE",
+   "route": "Petzoldt Ridge",
+   "jahr": 1941,
+   "rekord": "Neue Route",
+   "wer": {
+    "Paul Petersen": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "K2",
+   "ziel_id": null,
+   "route_id": null,
+   "route": null,
+   "jahr": 1938,
+   "rekord": "Höchster Punkt",
+   "wer": {
+    "Paul Petersen": "Im Team, nicht oben"
+   },
+   "notiz": "Abruzzigrat, er kam mit einem anderen auf rund 7.900 m",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Grand Teton",
+   "ziel_id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_GRAND_TETON",
+   "route_id": "ROUTE_GRAND_TETON_UPPER_EXUM_RIDGE",
+   "route": "Upper Exum Ridge",
+   "jahr": 1931,
+   "rekord": "Neue Route",
+   "wer": {
+    "Glenn Exley": "Voll (Freunde)"
+   },
+   "notiz": "Allein",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Barre des Écrins",
+   "ziel_id": "OBJ_ALPS_ECRINS_MASSIF_BARRE_DES_ECRINS",
+   "route_id": "ROUTE_BARRE_DES_ECRINS_SOUTH_PILLAR_FRANCO_1944",
+   "route": "South Pillar – Franco Route",
+   "jahr": 1944,
+   "rekord": "Neue Route",
+   "wer": {
+    "Jean Franquet": "Voll (Freunde)"
+   },
+   "notiz": "",
+   "stand": "Aus bekannten Lebensläufen"
+  },
+  {
+   "berg": "Manaslu",
+   "ziel_id": "OBJ_HIMALAYA_MANASLU_HIMAL_MANASLU",
+   "route_id": "ROUTE_MANASLU_NORTHEAST_FACE_JAPANESE_NORMAL_ROUTE",
+   "route": "Northeast Face / Japanese Normal Route",
+   "jahr": 1956,
+   "rekord": "Erstbesteigung",
+   "wer": {
+    "Toshiro Imamura": "Chef im Gipfelteam"
+   },
+   "notiz": "Mit Sauerstoff",
+   "stand": "Aus bekannten Lebensläufen"
+  }
+ ],
+ "andere_rekorde": [
+  {
+   "berg": "Mount Everest",
+   "jahr": 1953,
+   "rekord": "Erstbesteigung",
+   "wer": "Britische Expedition, mit Sauerstoff"
+  },
+  {
+   "berg": "Mount Everest",
+   "jahr": 1956,
+   "rekord": "Erste Wiederholung",
+   "wer": "Schweizer Expedition"
+  },
+  {
+   "berg": "Mount Everest",
+   "jahr": 1924,
+   "rekord": "Höchster Punkt",
+   "wer": "Ohne Sauerstoff bis 8.573 m, Britische Expedition"
+  },
+  {
+   "berg": "Annapurna I",
+   "jahr": 1950,
+   "rekord": "Erstbesteigung",
+   "wer": "Französische Expedition, ohne Sauerstoff, erster Achttausender überhaupt"
+  },
+  {
+   "berg": "K2",
+   "jahr": 1954,
+   "rekord": "Erstbesteigung",
+   "wer": "Italienische Expedition, mit Sauerstoff"
+  },
+  {
+   "berg": "K2",
+   "jahr": 1939,
+   "rekord": "Höchster Punkt",
+   "wer": "Bis rund 8.370 m ohne Sauerstoff, Amerikanische Expedition"
+  },
+  {
+   "berg": "Nanga Parbat",
+   "jahr": 1953,
+   "rekord": "Erstbesteigung",
+   "wer": "Deutsch-Österreichische Expedition, ohne Sauerstoff, letzte Strecke allein"
+  },
+  {
+   "berg": "Cho Oyu",
+   "jahr": 1954,
+   "rekord": "Erstbesteigung",
+   "wer": "Österreichische Expedition, ohne Sauerstoff"
+  },
+  {
+   "berg": "Lhotse",
+   "jahr": 1956,
+   "rekord": "Erstbesteigung",
+   "wer": "Schweizer Expedition, mit Sauerstoff"
+  },
+  {
+   "berg": "Manaslu",
+   "jahr": 1956,
+   "rekord": "Erstbesteigung",
+   "wer": "Japanische Expedition, mit Sauerstoff"
+  },
+  {
+   "berg": "Gasherbrum II",
+   "jahr": 1956,
+   "rekord": "Erstbesteigung",
+   "wer": "Österreichische Expedition, ohne Sauerstoff"
+  },
+  {
+   "berg": "Matterhorn, Nordwand",
+   "jahr": 1962,
+   "rekord": "Erste im Winter",
+   "wer": "Zwei Schweizer"
+  },
+  {
+   "berg": "Große Zinne, Nordwand",
+   "jahr": 1938,
+   "rekord": "Erste im Winter",
+   "wer": "Zwei Österreicher"
+  },
+  {
+   "berg": "Große Zinne, Nordwand",
+   "jahr": 1937,
+   "rekord": "Erste allein",
+   "wer": "Ein Italiener"
+  },
+  {
+   "berg": "Matterhorn, Nordwand",
+   "jahr": 1959,
+   "rekord": "Erste allein",
+   "wer": "Ein Österreicher"
+  },
+  {
+   "berg": "Piz Badile, Nordostwand",
+   "jahr": 1952,
+   "rekord": "Erste allein",
+   "wer": "Ein Österreicher"
+  },
+  {
+   "berg": "Alle 4.000er der Alpen",
+   "jahr": 1911,
+   "rekord": "Sammelziel",
+   "wer": "Ein Österreicher"
+  }
+ ],
+ "beim_start_offen": [
+  "Shishapangma, der letzte unbestiegene Achttausender",
+  "Jeder Achttausender im Winter",
+  "Everest, K2, Kangchendzönga, Lhotse, Makalu, Manaslu und Gasherbrum I ohne Sauerstoff",
+  "Ein Achttausender ganz allein oder im Alpinstil",
+  "Eiger-Nordwand allein",
+  "Grandes Jorasses Nordwand im Winter (in echt Januar 1963)",
+  "Grandes Jorasses Nordwand allein",
+  "Civetta Nordwestwand im Winter (in echt März 1963)",
+  "Piz Badile Nordostwand im Winter",
+  "Petit Dru Nordwand im Winter",
+  "Alle drei und alle sechs großen Nordwände im Winter",
+  "Direttissima an Eiger und Matterhorn",
+  "Erste Frau in den Nordwänden von Eiger und Matterhorn",
+  "Everest über den Westgrat (in echt Mai 1963)",
+  "Torre Central und Torre Sur del Paine (in echt Januar und Februar 1963)",
+  "Cerro Torre"
+ ],
+ "korrekturen": [
+  {
+   "berg": "Mount Everest",
+   "route": "Westgrat / Hornbein Couloir",
+   "fehler": "Galt als begangen, war aber erst im Mai 1963",
+   "richtig": "Beim Start offen"
+  },
+  {
+   "berg": "Torre Central del Paine",
+   "route": "Bonington-Whillans",
+   "fehler": "Erst am 16. Januar 1963",
+   "richtig": "Beim Start offen"
+  },
+  {
+   "berg": "Torre Sur del Paine",
+   "route": "Aste",
+   "fehler": "Erst am 9. Februar 1963",
+   "richtig": "Beim Start offen"
+  },
+  {
+   "berg": "Mount Foraker",
+   "route": "Southeast Ridge",
+   "fehler": "Erst im Sommer 1963",
+   "richtig": "Beim Start offen"
+  },
+  {
+   "berg": "Aiguille du Fou",
+   "route": "South Face, American Direct",
+   "fehler": "Erst im Juli 1963",
+   "richtig": "Beim Start offen"
+  },
+  {
+   "berg": "Baltoro Kangri",
+   "route": "Conway Saddle",
+   "fehler": "Erst im Sommer 1963",
+   "richtig": "Beim Start offen, Monat prüfen"
+  },
+  {
+   "berg": "Saipal",
+   "route": "South Ridge",
+   "fehler": "Erst im Herbst 1963",
+   "richtig": "Beim Start offen, Monat prüfen"
+  },
+  {
+   "berg": "Urgent",
+   "route": "Eiselin 1963",
+   "fehler": "Erst 1963",
+   "richtig": "Beim Start offen, Monat prüfen"
+  },
+  {
+   "berg": "Engels Peak",
+   "route": "Southeast Rib 1963",
+   "fehler": "Erst 1963",
+   "richtig": "Beim Start offen, Monat prüfen"
+  },
+  {
+   "berg": "Tre Cime di Lavaredo",
+   "route": "Hasse-Brandler",
+   "fehler": "Stand an der Westlichen Zinne",
+   "richtig": "Gehört an die Große Zinne"
+  },
+  {
+   "berg": "Aguja Poincenot",
+   "route": "Berg",
+   "fehler": "Steht zweimal in der Liste, auch als Cerro Poincenot",
+   "richtig": "Noch offen, einen davon streichen"
+  },
+  {
+   "berg": "Great White Throne, Cerro Bonete Chico, Angels Landing",
+   "route": "Berg",
+   "fehler": "Gelten als unbestiegen, das ist zweifelhaft",
+   "richtig": "Noch offen, prüfen"
+  },
+  {
+   "berg": "Machapuchare",
+   "route": "1957",
+   "fehler": "Galt als bestiegen, Umkehr war kurz unter dem Gipfel",
+   "richtig": "Beim Start unbestiegen"
+  },
+  {
+   "berg": "Dhaulagiri III",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1973",
+   "richtig": "Beim Start unbestiegen"
+  },
+  {
+   "berg": "Dhaulagiri V",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1975",
+   "richtig": "Beim Start unbestiegen"
+  },
+  {
+   "berg": "Dhaulagiri VI",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1970",
+   "richtig": "Beim Start unbestiegen"
+  },
+  {
+   "berg": "Gurja Himal",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1969",
+   "richtig": "Beim Start unbestiegen"
+  },
+  {
+   "berg": "Gangapurna",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1965",
+   "richtig": "Beim Start unbestiegen"
+  },
+  {
+   "berg": "Hiunchuli",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1971",
+   "richtig": "Beim Start unbestiegen, Jahr prüfen"
+  },
+  {
+   "berg": "Taboche",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1974",
+   "richtig": "Beim Start unbestiegen, Jahr prüfen"
+  },
+  {
+   "berg": "Lamjung Himal",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1974",
+   "richtig": "Beim Start unbestiegen, Jahr prüfen"
+  },
+  {
+   "berg": "Lapche Kang I",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1987",
+   "richtig": "Beim Start unbestiegen, Jahr prüfen"
+  },
+  {
+   "berg": "Salasungo",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1979",
+   "richtig": "Beim Start unbestiegen, Jahr prüfen"
+  },
+  {
+   "berg": "Pabil",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1978",
+   "richtig": "Beim Start unbestiegen, Jahr prüfen"
+  },
+  {
+   "berg": "Ganesh II",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1979",
+   "richtig": "Beim Start unbestiegen, Jahr prüfen"
+  },
+  {
+   "berg": "Dorje Lakpa",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1981",
+   "richtig": "Beim Start unbestiegen, Jahr prüfen"
+  },
+  {
+   "berg": "Sickle Moon Peak",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1975",
+   "richtig": "Beim Start unbestiegen, Jahr prüfen"
+  },
+  {
+   "berg": "Kula Kangri",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1986",
+   "richtig": "Beim Start unbestiegen, Jahr prüfen"
+  },
+  {
+   "berg": "Baudha",
+   "route": "Berg",
+   "fehler": "Galt als bestiegen, war aber erst 1970",
+   "richtig": "Beim Start unbestiegen, Jahr prüfen"
+  },
+  {
+   "berg": "Chacraraju",
+   "route": "West- und Ostgipfel",
+   "fehler": "Fehlte",
+   "richtig": "Nachgetragen, Abschnitte kommen mit dem Massiv"
+  },
+  {
+   "berg": "Alpamayo",
+   "route": "Erstbesteigung 1957",
+   "fehler": "Fehlte",
+   "richtig": "Nachgetragen, Abschnitte kommen mit dem Massiv"
+  },
+  {
+   "berg": "Königspitze",
+   "route": "Nordwand direkt",
+   "fehler": "Fehlte",
+   "richtig": "Nachgetragen, Abschnitte kommen mit dem Massiv"
+  },
+  {
+   "berg": "Grandes Jorasses",
+   "route": "Pointe Marguerite",
+   "fehler": "Fehlte",
+   "richtig": "Nachgetragen, Abschnitte kommen mit dem Massiv"
+  },
+  {
+   "berg": "Aiguille du Midi",
+   "route": "Südwand",
+   "fehler": "Fehlte",
+   "richtig": "Nachgetragen, Abschnitte kommen mit dem Massiv"
+  },
+  {
+   "berg": "Longs Peak",
+   "route": "Yellow Wall",
+   "fehler": "Fehlte",
+   "richtig": "Nachgetragen, Abschnitte kommen mit dem Massiv"
+  },
+  {
+   "berg": "Marmolada",
+   "route": "Soldà",
+   "fehler": "Fehlte",
+   "richtig": "Nachgetragen, Abschnitte kommen mit dem Massiv"
+  },
+  {
+   "berg": "Mont Blanc",
+   "route": "Roter Brouillardpfeiler",
+   "fehler": "Fehlte",
+   "richtig": "Nachgetragen, Abschnitte kommen mit dem Massiv"
+  },
+  {
+   "berg": "Grand Pilier d'Angle",
+   "route": "Nordwand",
+   "fehler": "Fehlte",
+   "richtig": "Nachgetragen, Abschnitte kommen mit dem Massiv"
+  },
+  {
+   "berg": "Tre Cime di Lavaredo",
+   "route": "Couzy an der Westlichen Zinne",
+   "fehler": "Fehlte",
+   "richtig": "Nachgetragen, Abschnitte kommen mit dem Massiv"
+  },
+  {
+   "berg": "Petites Jorasses",
+   "route": "East Face – Bonatti–Mazeaud",
+   "fehler": "Falsches Jahr 1935",
+   "richtig": "Richtig ist 1962"
+  },
+  {
+   "berg": "Aiguille du Peigne",
+   "route": "Vaucher Route",
+   "fehler": "Falsches Jahr 1963",
+   "richtig": "Richtig ist 1957, prüfen"
+  },
+  {
+   "berg": "Longs Peak",
+   "route": "D1 – Diamond First-Ascent Route",
+   "fehler": "Falsches Jahr 1963",
+   "richtig": "Richtig ist 1960"
+  },
+  {
+   "berg": "Forbidden Peak",
+   "route": "West Ridge",
+   "fehler": "Falsches Jahr 1946",
+   "richtig": "Richtig ist 1940"
+  },
+  {
+   "berg": "Forbidden Peak",
+   "route": "North Ridge",
+   "fehler": "Falsches Jahr 1946",
+   "richtig": "Richtig ist 1952, prüfen"
+  },
+  {
+   "berg": "Annapurna II",
+   "route": "West Ridge via Annapurna IV (First-Ascent Route)",
+   "fehler": "Falsches Jahr 1963",
+   "richtig": "Richtig ist 1960"
+  },
+  {
+   "berg": "Nuptse",
+   "route": "South Face / Central Ridge (First-Ascent Route)",
+   "fehler": "Falsches Jahr 1963",
+   "richtig": "Richtig ist 1961"
+  },
+  {
+   "berg": "Muztagh Ata",
+   "route": "West / Normal Route",
+   "fehler": "Falsches Jahr 1954",
+   "richtig": "Richtig ist 1956, prüfen"
+  },
+  {
+   "berg": "Annapurna III",
+   "route": "Northeast Face (First-Ascent Route)",
+   "fehler": "Falsches Jahr 1963",
+   "richtig": "Richtig ist 1961"
+  },
+  {
+   "berg": "Middle Cathedral Rock",
+   "route": "East Buttress",
+   "fehler": "Falsches Jahr 1954",
+   "richtig": "Richtig ist 1955"
+  },
+  {
+   "berg": "Middle Cathedral Rock",
+   "route": "Direct North Buttress",
+   "fehler": "Falsches Jahr 1961",
+   "richtig": "Richtig ist 1962"
+  },
+  {
+   "berg": "Mount Conness",
+   "route": "Harding Route / Southwest Face",
+   "fehler": "Falsches Jahr 1961",
+   "richtig": "Richtig ist 1959"
+  },
+  {
+   "berg": "Ben Nevis",
+   "route": "Point Five Gully",
+   "fehler": "Falsches Jahr 1963",
+   "richtig": "Richtig ist 1959"
+  },
+  {
+   "berg": "Rakaposhi",
+   "route": "Southwest Spur / First-Ascent Route",
+   "fehler": "Falsches Jahr 1963",
+   "richtig": "Richtig ist 1958"
+  },
+  {
+   "berg": "Ben Nevis",
+   "route": "Zero Gully",
+   "fehler": "Falsches Jahr 1963",
+   "richtig": "Richtig ist 1957"
+  },
+  {
+   "berg": "Jengish Chokusu",
+   "route": "Zvezdochka Glacier / North Ridge Route",
+   "fehler": "Falsches Jahr 1962",
+   "richtig": "Richtig ist 1956"
+  },
+  {
+   "berg": "Kamet",
+   "route": "East Kamet Glacier – Meade's Col – Northeast Edge (Normal/First-Ascent Route)",
+   "fehler": "Falsches Jahr 1963",
+   "richtig": "Richtig ist 1931"
+  },
+  {
+   "berg": "Petites Jorasses",
+   "route": "Northwest Face – Contamine",
+   "fehler": "Falsches Jahr 1935",
+   "richtig": "Richtig ist 1955, prüfen"
+  }
+ ]
+}

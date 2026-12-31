@@ -1,0 +1,21 @@
+.nasa.hdr
+*.hdr
+mm_daten/
+*.tif
+rgi62.zip
+__pycache__/
+*.pkl
+node_modules/
+__pycache__/
+verfahren/kern.so
+.artifact/
+# Programmierung S0
+spiel/*/bin/
+spiel/*/obj/
+spiel/windows_lauf.txt
+.vs/
+spiel/fotos/pruefung/
+verfahren/landschaft/*/kern.so
+massive/probe_*/
+verfahren/konfig/massiv_90[0-9][0-9].json
+verfahren/programm/kern.so

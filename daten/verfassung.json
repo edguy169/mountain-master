@@ -1,0 +1,44 @@
+{
+ "stand": "P54 und P129, für S4.1 aus dem Konzept v448 übernommen",
+ "_": "Was die Verfassung sinken und steigen lässt, dazu Schreck, Schock, Panik und Trauer. Alle Zahlen sind Startwerte. Was wenig Verfassung kostet (zögern, schlechter klettern, nur noch runter), steht in koerper.json",
+ "verlust": {
+  "tod_daneben": 30, "tod_gehoert": 15, "rettung_gescheitert": 15, "zurueckgelassen": 10, "fast_gestorben": 10, "anderer_schwer_verletzt": 3.5,
+  "selbst_verletzt": [0.5, 3, 7, 14], "beinahe_abgestuerzt": 8, "gefaehrliche_stelle": 1, "ziel_nicht_geschafft": [0, 1.5, 5, 10], "allein_je_tag": 2, "festsitzen_je_tag": 2
+ },
+ "_ziel": "Reihenfolge Training, normale Tour, großes Projekt, Lebenstraum. ANNAHME: Beim Training 0, das Konzept nennt es nicht",
+ "festsitzen_ab_tag": 3,
+ "gewinn": {"ziel_geschafft": [0, 1.5, 5, 10], "sicher_zurueck": 2.5, "gerettet": 5, "ruhetag_basislager": 1.7, "volles_lager_je_tag": 0.5},
+ "volles_lager_ab_leuten": 5,
+ "charakter": {
+  "allein": {"unabhaengig": -1.25, "verschlossen": -0.75, "gesellig": 0.75, "kleinster": -0.5},
+  "festsitzen": {"geduldig": -1, "ungeduldig": 1, "kleinster": 0},
+  "gefaehrliche_stelle": {"furchtlos": -1.25, "abenteuerlustig": -0.75, "aengstlich": 1, "kleinster": -0.5},
+  "beinahe": {"furchtlos": -1, "ruhig": -0.5, "aengstlich": 0.5, "panik": 0.5, "kleinster": 0},
+  "ziel": {"ohne_ehrgeiz": -1, "widerstandsfaehig": -0.5, "stur": -0.5, "ehrgeizig": 0.75, "leicht_entmutigt": 0.75, "kleinster": 0},
+  "andere": {"abgebrueht": -0.75, "gefuehlskalt": -0.5, "mitfuehlend": 0.5, "kleinster": 0.25},
+  "volles_lager": {"gesellig": 1, "verschlossen": -1, "unabhaengig": -1, "kleinster": -0.5}
+ },
+ "_widerstandsfaehig": "Widerstandsfähig oder stur zieht zusammen 0,5 ab, nicht jedes für sich",
+ "treu_beim_festen_partner": 0.25,
+ "andere_kleinster_eng": 0.6,
+ "charakter_hoechstens": 2,
+ "naehe": {"fremder": 0.75, "bekannter": 1, "team": 1, "freund": 1.2, "eng": 1.45},
+ "_naehe": "ANNAHME: Wer nur aus dem Team ist, zählt wie ein Bekannter",
+ "nerven": [[1, 1.6], [2, 1.5], [4, 1.2], [5, 1], [6, 0.84], [8, 0.52], [10, 0.2]],
+ "energie": [[80, 1], [60, 1.05], [40, 1.15], [25, 1.3], [10, 1.5], [0, 1.75]],
+ "leiter": {"ab_fuehrung": 5, "je_punkt": 0.1, "hoechstens": 0.45},
+ "trauer": {"hoechstens": 80, "im_monat": 10, "verschlossen_in_ruhe": 15, "gesellig_mit_freund": 20, "ehrgeizig_oder_abenteuerlustig": 5, "nach_tour": 10, "nach_grossem_projekt": 25},
+ "reaktion": {
+  "_": "Normal, mitfühlend, abgebrüht oder gefühlskalt. 0 nichts, 1 Schreck, 2 Schock",
+  "selbst": [1, 1, 1], "fremder_stirbt": [1, 2, 0], "nahe_fast_oder_schwer": [1, 2, 0], "nahe_stirbt": [2, 2, 1], "gehoert": [1, 2, 0]
+ },
+ "schreck_stunden": 0.25,
+ "schock_sitzt_stunden": 1,
+ "schock_bis_uhr": 6,
+ "_schock_bis_uhr": "ANNAHME: Der nächste Morgen beginnt um 6 Uhr",
+ "panik": {
+  "_": "Verfassung danach, Chance, Stärke. Die erste Zeile gilt nach einem Schreck, die zweite nach einem Schock. Wer zu Panik neigt, zählt eine Zeile tiefer",
+  "zeilen": [[40, 0, 1], [40, 0.05, 1], [20, 0.15, 1], [10, 0.3, 2], [0, 0.5, 3]],
+  "stunden": [1, 2, 3], "beruhigt_mal": 0.5, "guter_fuehrer_mal": 0.25, "guter_fuehrer_ab": 7
+ }
+}

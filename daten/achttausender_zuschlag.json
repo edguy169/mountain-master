@@ -1,0 +1,9 @@
+{
+ "stand": "v426, P318, Startwerte",
+ "gilt": "Nur an den 14 Hauptgipfeln ab 8.000 m, für jeden Berg einzeln. Nicht an Nebengipfeln und nicht unter 8.000 m",
+ "stufen": [{"bisher_oben_unter": 50, "mal": 2}, {"bisher_oben_unter": 200, "mal": 1.5}],
+ "wer_zaehlt": "Verschiedene Menschen, die vor dieser Tour oben waren",
+ "oben_bis_ende_1962": {"Mount Everest": 9, "Dhaulagiri I": 8, "Makalu": 9, "Cho Oyu": 4, "Nanga Parbat": 4, "Kangchenjunga": 4, "Manaslu": 4, "Broad Peak": 4, "Gasherbrum II": 3, "Annapurna I": 2, "K2": 2, "Lhotse": 2, "Gasherbrum I": 2, "Shishapangma": 0},
+ "hinweis": "Zahlen aus der bekannten Geschichte, beim Bauen mit der Berghistorie abgleichen. Am Everest sind die drei Chinesen von 1960 mitgezählt",
+ "nebengipfel_ab_8000": {"bergwert": 25, "ansehen": 70}
+}

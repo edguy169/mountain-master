@@ -1,0 +1,8 @@
+{
+ "_hinweis": "Neuerungen in der Welt kommen immer in die News, egal wie weit weg (P327, P194).",
+ "quellen": [
+  {"was": "neues Modell der Ausrüstung", "datei": "ausruestung.json", "feld": "kaufbar_ab", "monat": 1},
+  {"was": "Land öffnet oder schließt seine Berge", "datei": "genehmigungen.json", "wann": "sobald es gilt"},
+  {"was": "neue Medizin", "datei": "versorgen_am_berg.json", "feld": "news"}
+ ]
+}

@@ -1,0 +1,283 @@
+{
+ "_hinweis": "Entscheiden am Berg (P170). Alle Zahlen sind Startwerte. Gerechnet wird in verfahren/spiel/entscheiden.py.",
+ "ziel": {
+  "training": 25,
+  "normal": 40,
+  "gross": 55,
+  "traum": 70
+ },
+ "rettung": {
+  "fremder": 50,
+  "bekannter": 60,
+  "team": 85,
+  "freund": 90,
+  "eng": 100
+ },
+ "rettung_abzug_ziel": {
+  "training": 0,
+  "normal": 0,
+  "gross": 5,
+  "traum": 10
+ },
+ "rettung_abzug_naehe": {
+  "fremder": 1,
+  "bekannter": 1,
+  "team": 0,
+  "freund": 0,
+  "eng": 0
+ },
+ "_oben_hingenommen": "EICHEN-C, ANNAHME: So viel Sturzgefahr je Stelle nehmen sie über 8.000 m hin, um schneller zu sein (von 7.000 m an steigend)", "oben_hingenommen": 0.001,
+ "_unten_hingenommen": "EICHEN-C, ANNAHME: Unter 7.000 m gehen sie an einer Stelle nur so weit ohne Sicherung, wie die Sturzgefahr darunter bleibt. Eine Tour hat viele Stellen, deshalb ist es weniger als das kleinste Risiko, das man spürt", "unten_hingenommen": 0.0001, "grundgefahr": 8,
+ "chance_stufen": [
+  [0.05, 70],
+  [0.01, 45],
+  [0.003, 25],
+  [0.0005, 10]
+ ],
+ "je_punkt_zu_schwer": 5.5,
+ "je_fehlversuch": 12,
+ "zu_schwer_ab": 3,
+ "wetter": {
+  "gut": 0,
+  "wind": 7,
+  "schnee": 9,
+  "wind_schnee": 16,
+  "sturm": 20,
+  "nebel": 9,
+  "gewitter": 20
+ },
+ "verletzung": [0, 4, 12, 24, 24],
+ "kaelte": [0, 8, 20, 36],
+ "hoehe": [0, 8, 16, 25],
+ "_hoehe_oben": "ANNAHME (EICHEN-B): Wer höhenkrank ist, geht nicht höher, ab 46 hinunter und ab 72 sofort, auch nachts (Tabelle im Basislager und P175). So viel kommt dazu, wenn der Kränkste der Gruppe damit oben bleibt oder weiter hinauf geht",
+ "hoehe_oben": [0, 6, 20, 45],
+ "andere": [0, 3, 6, 11],
+ "vorrat_knapp": 6,
+ "weg_weit": 5,
+ "rueckweg": [
+  [1.5, 0],
+  [1.25, 10],
+  [1.0, 25],
+  [0.9, 40]
+ ],
+ "nacht": 15,
+ "faktor_energie": [
+  [70, 0],
+  [45, 0.04],
+  [25, 0.07],
+  [10, 0.16],
+  [-1, 0.26]
+ ],
+ "faktor_verfassung": [
+  [65, 0],
+  [40, 0.02],
+  [20, 0.05],
+  [-1, 0.11]
+ ],
+ "faktor_verletzung": [0, 0.04, 0.1, 0.3, 0.3],
+ "abstand": {
+  "normal": 10,
+  "entschlossen": 5,
+  "unentschlossen": 15
+ },
+ "deckel": 95,
+ "grenze": {
+  "waghalsig": 1.4,
+  "vorsichtig": 0.77,
+  "ehrgeizig": 1.28,
+  "ohne_ehrgeiz": 0.78,
+  "abenteuerlustig": 1.3,
+  "stur": 1.25,
+  "wetteifernd": 1.2,
+  "stolz": 1.1
+ },
+ "helfen": {
+  "aufopfernd": 1.35,
+  "teamspieler": 1.2,
+  "mitfuehlend": 1.2,
+  "egoistisch": 0.65,
+  "gefuehlskalt": 0.65
+ },
+ "helfen_spanne": [0.5, 1.5],
+ "stimme": {
+  "koennen": 42,
+  "fuehrung": 22,
+  "wissen": 13,
+  "vertrauen": 10,
+  "fuehrer_expedition": 20,
+  "fuehrer_freunde": 7,
+  "rolle": 6
+ },
+ "umstimmen": {
+  "stur": 10,
+  "selbstsicher": 5,
+  "kontrollierend": 5,
+  "starr": 5,
+  "unsicher": -10,
+  "gelassen": -5
+ },
+ "umstimmen_je_weitere": 5,
+ "umstimmen_hoechstens": 10,
+ "stimme_energie": [
+  [50, 1],
+  [30, 0.82],
+  [15, 0.62],
+  [-1, 0.35]
+ ],
+ "koennen_je_lage": {
+  "stelle": {
+   "fels_oder_eis": 0.6,
+   "risiko": 0.4
+  },
+  "gefahr": {
+   "risiko": 0.7,
+   "ueberleben": 0.3
+  },
+  "wetter": {
+   "risiko": 0.5,
+   "ueberleben": 0.5
+  },
+  "koerper": {
+   "ueberleben": 0.5,
+   "hoehe": 0.3,
+   "risiko": 0.2
+  },
+  "ausruestung": {
+   "ueberleben": 0.7,
+   "risiko": 0.3
+  },
+  "verirrt": {
+   "orientierung": 0.7,
+   "risiko": 0.3
+  },
+  "not": {
+   "ueberleben": 0.5,
+   "risiko": 0.3,
+   "nerven": 0.2
+  },
+  "planen": {
+   "orientierung": 0.4,
+   "risiko": 0.4,
+   "ueberleben": 0.2
+  },
+  "rueckzug": {
+   "risiko": 0.5,
+   "ueberleben": 0.3,
+   "ausdauer": 0.2
+  }
+ },
+ "mitgehen": {
+  "vertrauen_je": 5,
+  "fuehrung_je": 2,
+  "auftrag": 5,
+  "verantwortungsbewusst": 5,
+  "verantwortungslos": -5,
+  "unabhaengig": -5,
+  "unsicher": 5,
+  "selbstsicher": -5,
+  "geborener_anfuehrer": 5,
+  "murrt": 0,
+  "widerspricht": -10,
+  "weigert": -20
+ },
+ "suche_verirrt": {
+  "grund": 0.18,
+  "orientierung": 0.065,
+  "bekannt": 0.035,
+  "stunde": 0.025,
+  "wetter": {
+   "gut": 0,
+   "wind": 0.08,
+   "schnee": 0.2,
+   "wind_schnee": 0.2,
+   "sturm": 0.3,
+   "nebel": 0.2,
+   "gewitter": 0.3
+  },
+  "nacht": 0.12
+ },
+ "vermisst_nach_stunden": 3,
+ "sauerstoffgeraet_kaputt_je_tag": {
+  "bis_1979": 0.02,
+  "danach": 0.01
+ },
+ "sauerstoffgeraet_flicken_je_punkt_ueberleben": 0.1,
+ "tabletten": {
+  "_": "Nachtrag S4.4c. Schmerztabletten ab mittel verletzt, eine am Tag, Aufputschmittel nur Waghalsige. ANNAHME: wenig Energie heißt unter 25 wie bei erschöpft, nah heißt höchstens so viele Meter unter dem Ziel",
+  "schmerz_ab_stufe": 2,
+  "aufputsch_unter_energie": 25,
+  "ziel_nah_m": 150
+ },
+ "last_abnehmen": {
+  "_": "Nachtrag S4.4c. ANNAHME: erschöpft heißt unter 25, mögen heißt Sympathie über dem Grundwert 50, zurück bekommt er seine Last ab 45",
+  "erschoepft_unter": 25,
+  "teil": 0.5,
+  "mag_ueber": 50,
+  "zurueck_ab": 45
+ },
+ "seilschaft": {
+  "fels_und_steiles_eis": [2, 3],
+  "grat_und_firn": [2, 4],
+  "gletscher": [3, 6],
+  "dreier_im_fels_dauer": 1.3
+ },
+ "suche_vermisst": {
+  "grund": 0.08,
+  "orientierung": 0.045,
+  "ueberleben": 0.025,
+  "ort_bekannt": 0.12,
+  "stunde": 0.055,
+  "stunden_max": 4, "chance_min": 0.015, "chance_max": 0.94,
+  "wetter": {
+   "gut": 0,
+   "wind": 0.05,
+   "schnee": 0.1,
+   "wind_schnee": 0.1,
+   "sturm": 0.2,
+   "nebel": 0.1,
+   "gewitter": 0.2
+  }
+ },
+ "rettung_geringe_aussicht": {
+  "fremder": 15,
+  "bekannter": 15,
+  "team": 10,
+  "freund": 10,
+  "eng": 0
+ },
+ "helfen_nahe_menschen": {
+  "egoistisch": 0.8,
+  "gefuehlskalt": 0.8
+ },
+ "dableiben_anteil_der_grenze": 0.5,
+ "grenze_dazu": {
+  "bescheiden vor anderen (P297)": 0.9,
+  "unsicher nach einer gescheiterten Tour (P297)": 0.9,
+  "Familie (P269)": [0.95, 0.7],
+  "Halbrente (P213)": "jede Bergtour wie training",
+  "beim Helfen": "gelten diese Abzüge nicht"
+ },
+ "verfassung_unter_geht_nicht_weiter_hoch": 10,
+ "nacht_im_fels": {
+  "_": "EICHEN-C, ANNAHMEN: So viele Stunden sind sie auf den Beinen, bevor sie an Schlafen denken. Fehlen nur noch so viele Stunden bis oben, klettern sie im Dunkeln fertig. Ab diesem Können in Ausdauer geht eine Route bis so viele Stunden in einem Zug",
+  "wach_bis": 8, "fertig_in": 2, "ohne_schlaf_ab": 8, "ein_zug_bis": 24,
+  "_umkehren": "Nach dem ersten Tag vergleichen sie, was sie geschafft haben, mit dem, was sie wollten. Haben sie weniger als weniger_als davon, kehrt keiner mehr weiter hinauf, bis genug kehren immer weniger um. Wer noch nicht so gut ist, rechnet das Nachziehen der Säcke nicht mit (P140, die Hälfte der Zeit obendrauf)",
+  "weniger_als": 0.5, "genug": 0.75, "kennt_nachziehen_ab": 7, "nachziehen_mal": 1.5
+ },
+ "verirren": {
+  "je_stelle_bei_orientierung_5": 0.05,
+  "je_punkt_weniger_mal": 1.33, "je_punkt_mehr_mal": 0.75,
+  "nachts_mal": 1.42,
+  "schnell_mal": 1.22,
+  "_auf_dem_weg": "EICHEN-C, X5: Auf markierten Wegen und auf einer Spur nur ein Fünftel so oft. ANNAHME: Markiert ist der bekannte Weg, wo man nur geht (Wert 0 oder 1) und kein Gletscher ist",
+  "auf_dem_weg_mal": 0.2,
+  "nur_bei": ["Nacht", "Nebel", "Sturm"]
+ },
+ "stueck": "bis zum nächsten Platz auf der Linie (Lager, Hütte, Biwakplatz, Sattel, Gipfel), zuhause das gefährlichste Stück der Route",
+ "keine_rettung_zuschlag": {"punkte": 10, "nur": ["vorsichtig", "ängstlich", "verantwortungsbewusst"], "quelle": "P151, P170"},
+ "gefahr_auf_dem_stueck": ["Sturz", "Stein", "Lawine", "Serac", "Spalte", "Wechte", "altes Fixseil"],
+ "rueckweg_unbekannt_mal": 1.6,
+ "umweg_hoechstens_mal": 3,
+ "_sitzt_fest_ab": "ANNAHME (EICHEN-B): Trifft es bei allem, was sie noch tun können, jemanden mit dieser Chance, bleiben sie sitzen und rufen Hilfe",
+ "sitzt_fest_ab": 0.25
+}

@@ -1,0 +1,185 @@
+using System.Text.Json.Nodes;
+using MountainMaster.Kern.Leiten;
+using MountainMaster.Kern.Linien;
+using MountainMaster.Kern.Welt;
+
+namespace MountainMaster.Kern.Seiten.Spiel;
+
+// Wo und wann (P323), dazu alles, was die 3D-Ansicht vor der Tour wissen muss
+public sealed partial class Spielwerte
+{
+    private Reisegebiet Gebiet => _ziele!.Gebiete.FirstOrDefault(g => g.Karte == _z.Gebiet) ?? throw new FormatException("gebiet");
+    private Reiseberg Berg => Gebiet.Berge.FirstOrDefault(b => b.Id == _z.Berg) ?? throw new FormatException("berg");
+    private IReadOnlyList<Route> Routen(Reiseberg b) => Kinderwahl is { } wahl ? Reiseziele.Bekannte(b, _z.Jahr).Where(r => wahl.Contains(r.Id)).ToArray() : Eigen ? Umkreis.ContainsKey(b.Id) ? Reiseziele.Bekannte(b, _z.Jahr).Where(GabEs).ToArray() : Array.Empty<Route>() : Reiseziele.Bekannte(b, _z.Jahr);
+    /// <summary>Die gewählte Route der Karte, null wenn man eine eigene Linie geht.</summary>
+    private Route? Zielroute => _z.Linien.Gewaehlt is { Eigene: true } ? null : Berg.Routen.FirstOrDefault(r => r.Id == (_z.Linien.Gewaehlt?.Route ?? _z.Route));
+    public Linienvorrat Linien => _z.Linien;
+
+    private string Gebietsname(Reisegebiet g) => _kern.Texte.Gibt(g.Name) ? T(g.Name) : g.Kartenname;
+    private string Bergname(Reiseberg b) => _z.Kinderberg.Length > 0 && b.Id == _z.Berg ? _kern.Bergnamen.Ort(_z.Gebiet, _z.Kinderberg, Englisch) : _kern.Bergnamen.Ort(_z.Gebiet, b.Name, Englisch);
+    public string? Routenname(string id) => _kern.Gelaende?.Route(id) is { NurHier: true } hier ? hier.Name : _ziele?.Gebiete.OrderBy(g => g.Karte == _z.Gebiet ? 0 : 1).SelectMany(g => g.Berge.SelectMany(b => b.Routen).Select(r => (g.Karte, r))).FirstOrDefault(x => x.r.Id == id) is { r: { } r } x ? OhneArtikel(_kern.Bergnamen.Route(x.Karte, r, Englisch)) : null;
+    /// <summary>Im Satz heißt es „the South Col Route“, als Titel nur „South Col Route“.</summary>
+    private static string OhneArtikel(string n) => n.StartsWith("the ", StringComparison.Ordinal) ? char.ToUpperInvariant(n[4]) + n[5..] : n;
+    private string Linienname(Planlinie p) => p.Umgeht.Length > 0 ? _z.Frei && (_t.Laeuft || _t.Bericht is not null) ? T("seite.route_frei_name", ("route", Routenname(p.Umgeht) ?? p.Name)) : Routenname(p.Umgeht) ?? p.Name : p.Eigene ? T("seite.feld_linie", ("hoehe", Fmt.Meter(p.Hoehenmeter))) : Routenname(p.Route) ?? p.Name;
+    private string Zielname => OhneRoute ? T("seite.route_erst_ansehen") : _z.Linien.Gewaehlt is { } l ? Linienname(l) : Zielroute is { } r ? Routenname(r.Id)! : "";
+    /// <summary>Welche Wand oder Linie geplant ist, für den Titel über Bild und Bericht.</summary>
+    private string Titel => OhneRoute ? Bergname(Berg) : T("seite.spiel_berg_route", ("berg", Bergname(Berg)), ("route", Zielname));
+
+    // ---- Stil (sechs Arten, P29, P126) ----------------------------------------------------------------------------------------
+
+    private static readonly (Expeditionsart Art, string Name)[] Stile =
+    {
+        (Expeditionsart.Alpinstil, "seite.spiel_stil_alpin"), (Expeditionsart.Allein, "seite.spiel_stil_allein"), (Expeditionsart.AlleinOhneSeil, "seite.spiel_stil_ohne_seil"), (Expeditionsart.Selbststaendig, "seite.spiel_stil_selbst"),
+        (Expeditionsart.Unterstuetzt, "seite.spiel_stil_unterstuetzt"), (Expeditionsart.Belagerung, "seite.spiel_stil_belagerung"),
+    };
+    /// <summary>Mit Hochträgern geht es nur, wo es welche gibt (P165).</summary>
+    private bool GibtHochtraeger(string berg) => Weltjahr.Hochtraegerregion(berg, _kern.Hochtraegerregeln.LandAm(berg)) is not null;
+    private Expeditionsart[] MoeglicheStile => Stile.Select(s => s.Art).Where(a => a is not (Expeditionsart.Unterstuetzt or Expeditionsart.Belagerung) || GibtHochtraeger(_z.Berg)).ToArray();
+    private bool Allein => _z.Stil is Expeditionsart.Allein or Expeditionsart.AlleinOhneSeil;
+    private bool MitLagern => _z.Stil is Expeditionsart.Selbststaendig or Expeditionsart.Unterstuetzt or Expeditionsart.Belagerung;
+    private bool MitTraegern => _z.Stil is Expeditionsart.Unterstuetzt or Expeditionsart.Belagerung;
+    private static (int Von, int Bis) Traeger(Expeditionsart a) => a == Expeditionsart.Unterstuetzt ? (1, 12) : a == Expeditionsart.Belagerung ? (13, 40) : (0, 0);
+
+    private void SetzeStil(Expeditionsart a)
+    {
+        _z.Stil = a; var (von, bis) = Traeger(a); _z.Hochtraeger = bis == 0 ? 0 : Math.Clamp(_z.Hochtraeger, a == Expeditionsart.Unterstuetzt && _z.Hochtraeger == 0 ? 4 : a == Expeditionsart.Belagerung && _z.Hochtraeger < 13 ? 20 : von, bis);
+        if (a == Expeditionsart.AlleinOhneSeil) _z.Frei = true;                      // ohne Seil heißt immer frei (P126)
+        if (!MitTraegern) _z.Flaschen = false; if (!Allein || _z.Teams.Count == 0) return; var ich = _z.Teams[0]; foreach (int n in ich.Leute.Skip(1).ToArray()) Weg(ich, n);          // allein heißt nur man selbst
+    }
+
+    // ---- Wählen -------------------------------------------------------------------------------------------------------------------
+
+    private void NimmBerg(Reiseberg b)
+    {
+        _z.Berg = b.Id; _z.ErstAnsehen = false; _z.Linien.Gewaehlt = null; _z.Route = (Routen(b).FirstOrDefault(r => r.Wichtig == "A") ?? Routen(b)[0]).Id; if (!MoeglicheStile.Contains(_z.Stil)) SetzeStil(Expeditionsart.Alpinstil);
+    }
+    /// <summary>Gegenden, in denen man in diesem Jahr eine Route kennt.</summary>
+    private IReadOnlyList<Reisegebiet> Gebiete => _ziele!.Gebiete.Where(g => g.Ab <= _z.Jahr && (Kinderwahl is null && !Eigen || Berge(g).Count > 0)).ToArray();
+    private void NimmGebiet(Reisegebiet g, int? jahr = null, string? berg = null)
+    {
+        if (jahr is { } j) { _z.Gebiet = g.Karte; _z.Berg = ""; _z.Linien.Gewaehlt = null; SetzeJahr(j); } _z.Gebiet = g.Karte; var berge = Berge(g); NimmBerg(berge.FirstOrDefault(b => b.Id == berg) ?? berge[0]);
+        foreach (var t in _z.Teams.Skip(1)) (t.Berg, t.Route) = (_z.Berg, _z.Route);
+    }
+    /// <summary>Berge, auf die man in diesem Jahr eine Route kennt.</summary>
+    private IReadOnlyList<Reiseberg> Berge(Reisegebiet g) => g.Berge.Where(b => Routen(b).Count > 0).ToArray();
+
+    private void SetzeJahr(int jahr)
+    {
+        if (jahr == _z.Jahr) return; VerschiebeAlter(jahr);
+        if (!Berge(Gebiet).Any(b => b.Id == _z.Berg)) { NimmBerg(Berge(Gebiet)[0]); }
+        var r = Routen(Berg); if (_z.Linien.Gewaehlt is { Eigene: false }) _z.Linien.Gewaehlt = null; if (r.All(x => x.Id != _z.Route)) _z.Route = (r.FirstOrDefault(x => x.Wichtig == "A") ?? r[0]).Id;      // die Route bleibt, wenn es sie in diesem Jahr schon gibt
+        foreach (var t in _z.Teams.Skip(1)) PasseZielAn(t);
+    }
+    /// <summary>Alle bleiben so alt, wie sie gewählt sind. Frisuren gibt es je Jahrzehnt andere (P325).</summary>
+    private void VerschiebeAlter(int jahr)
+    {
+        int um = jahr - _z.Jahr; if (um == 0) return; _z.Jahr = jahr;
+        foreach (var k in _z.Teams.SelectMany(t => t.Leute).Select(K)) { k.Geburtstag = k.Geburtstag.AddYears(um); k.Entstanden = jahr; if (k.Wahl is { } w && _kern.Anlage.Frisuren(k.Frau, jahr) is var f && !f.Contains(w.Frisur)) k.Wahl = w with { Frisur = f[0] }; }
+    }
+    private void PasseZielAn(TeamStand t) { var b = Berge(Gebiet).FirstOrDefault(x => x.Id == t.Berg) ?? Berg; if (t.Berg != b.Id) (t.Berg, t.Route) = (b.Id, ""); if (Routen(b) is var r && r.All(x => x.Id != t.Route)) t.Route = r[0].Id; }
+
+    public JsonObject Ziel()
+    {
+        Sicher(); VergissFreieLinie(); if (Kinderplanung) return Kinderziel(); if (Eigen) return Eigenziel(); if (IstAbenteuer) return Abenteuerauswahlseite(); var g = Gebiet; var b = Berg; var berge = Berge(g); int routen = Routen(b).Count; var l = new List<JsonNode?>
+        {
+            Zeile("art", "seite.ziel_art", T("seite.ziel_art_klettern"), Abenteuerziele.Length + 1), Zeile("gebiet", "seite.ziel_gebiet", Gebietsname(g), Gebiete.Count), Zeile("berg", "seite.ziel_berg", Bergname(b), berge.Count), Zeile("jahr", "seite.ziel_jahr", _z.Jahr.ToString()), Zeile("monat", "seite.ziel_monat", Fmt.Monat(_z.Monat)),
+            Zeile("route", "seite.ziel_route", Zielname, routen + (_z.Linien.Gewaehlt is null ? 0 : 1) + 1), Zeile("stil", "seite.ziel_stil", T(Stile.First(s => s.Art == _z.Stil).Name)),
+        };
+        if (MitTraegern) { l.Add(Zeile("traeger", "seite.ziel_traeger", _z.Hochtraeger.ToString())); l.Add(Zeile("flaschen", "seite.ziel_flaschen", JaNein(_z.Flaschen))); }
+        if (_z.Stil != Expeditionsart.AlleinOhneSeil) l.Add(Zeile("frei", "seite.ziel_frei", JaNein(_z.Frei)));
+        l.Add(Zeile("tod", "seite.ziel_tod", T(_z.EndgueltigerTod ? "seite.spiel_tod_endgueltig" : "seite.spiel_tod_frei")));
+        return new JsonObject { ["zeilen"] = Liste(l), ["titel"] = Titel, ["zeit"] = Fmt.MonatJahr(_z.Monat, _z.Jahr), ["bild"] = Bilder.GetValueOrDefault(b.Id, ""), ["profil"] = Profil(Zielroute ?? Routen(b)[0]), ["karte"] = true, ["abenteuer"] = false, ["relief"] = new JsonObject(), ["hinweis"] = OhneRoute || _z.Linien.Gewaehlt is not null || Zielroute is not { } zr ? "" : Freihinweis(zr.Id) };
+    }
+    /// <summary>Alle Gegenden und Berge auf einem Blatt, nach Teilen der Welt. Wo man in diesem Jahr noch keine Route kennt, steht das Jahr dabei, ab dem es eine gibt.</summary>
+    public JsonObject Gegend()
+    {
+        Sicher(); if (IstAbenteuer) return Abenteuerblatt(); string Region(string r) => r.Length > 0 ? r : _ziele!.Regionen[^1];      // eine neue Karte, die noch in keinem Teil der Welt steht, ist trotzdem zu finden
+        return new JsonObject
+        {
+            ["titel"] = T("seite.gegend_titel"), ["suche"] = T("seite.gegend_suche"), ["gewaehlt"] = _z.Gebiet, ["region"] = Region(Gebiet.Region), ["regionen"] = Liste(_ziele!.Regionen.Where(r => _ziele.Gebiete.Any(g => Region(g.Region) == r)).Select(r => (JsonNode?)new JsonObject { ["id"] = r, ["name"] = T("gegenden.region_" + r) })),
+            ["gegenden"] = Liste(_ziele.Gebiete.Select(g => (g, Name: Gebietsname(g))).Select(x => (JsonNode?)new JsonObject
+            {
+                ["id"] = x.g.Karte, ["name"] = x.Name, ["region"] = Region(x.g.Region), ["ab"] = x.g.Ab <= _z.Jahr ? "" : T("seite.gegend_ab", ("jahr", x.g.Ab.ToString())),
+                ["berge"] = Liste(x.g.Berge.Where(b => Reiseziele.Bekannte(b, Math.Max(_z.Jahr, x.g.Ab)).Count > 0).Select(b => (JsonNode?)new JsonObject { ["id"] = b.Id, ["name"] = _kern.Bergnamen.Ort(x.g.Karte, b.Name, Englisch) })),
+            })),
+        };
+    }
+    /// <summary>Eine Gegend vom Blatt. Kennt man dort in diesem Jahr noch nichts, springt das Jahr dahin, wo es losgeht.</summary>
+    public void GegendNehmen(string karte, string berg)
+    {
+        Sicher(); if (IstAbenteuer) { if (!_t.Laeuft && Abenteuerziele.FirstOrDefault(x => x.Ziel == karte) is { } ab) NimmAbenteuer(ab); return; } if (_t.Laeuft || _ziele!.Gebiete.FirstOrDefault(g => g.Karte == karte) is not { } g) return; NimmGebiet(g, g.Ab > _z.Jahr ? g.Ab : null, berg);
+    }
+    private string JaNein(bool ja) => T(ja ? "seite.spiel_ja" : "seite.spiel_nein");
+
+    /// <summary>Fotos gibt es nicht von jedem Berg. Sonst steht der Umriss der Route da.</summary>
+    private static readonly Dictionary<string, string> Bilder = new(StringComparer.Ordinal)
+    {
+        ["OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_EL_CAPITAN"] = "elcap.jpg", ["OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_HALF_DOME"] = "half_dome.jpg", ["OBJ_ALPS_BERNESE_ALPS_EIGER"] = "eiger.jpg",
+        ["OBJ_ALPS_BERNESE_ALPS_MONCH"] = "moench.jpg", ["OBJ_ALPS_BERNESE_ALPS_JUNGFRAU"] = "jungfrau.jpg", ["OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST"] = "everest.jpg",
+    };
+    private static JsonArray Profil(Route r) => Liste(Reiseziele.Profil(r).Select(p => (JsonNode?)new JsonArray(Math.Round(p.X, 4), Math.Round(p.Y, 4))));
+
+    public void ZielAendern(string zeile, int richtung)
+    {
+        Sicher(); if (_t.Laeuft || EigenAendern(zeile, richtung)) return; if (zeile == "art") { WechsleArt(); return; } if (IstAbenteuer) { AbenteuerAendern(zeile, richtung); return; }
+        switch (zeile)
+        {
+            case "gebiet": NimmGebiet(Naechstes(Gebiete, Gebiet, richtung)); break;
+            case "berg": NimmBerg(Naechstes(Berge(Gebiet), Berg, richtung)); break;
+            case "jahr": SetzeJahr(Gebiet.Ab + Kreis(_z.Jahr - Gebiet.Ab, richtung, Weltjahr.Letztes - Gebiet.Ab + 1)); break;
+            case "monat": _z.Monat = 1 + Kreis(_z.Monat - 1, richtung, 12); break;
+            case "route": NaechsteRoute(richtung); break;
+            case "stil": SetzeStil(Naechstes(MoeglicheStile, _z.Stil, richtung)); break;
+            case "traeger": if (MitTraegern) { var (von, bis) = Traeger(_z.Stil); _z.Hochtraeger = von + Kreis(_z.Hochtraeger - von, richtung, bis - von + 1); } break;
+            case "flaschen": if (MitTraegern) _z.Flaschen = !_z.Flaschen; break;
+            case "frei": if (_z.Stil != Expeditionsart.AlleinOhneSeil) _z.Frei = !_z.Frei; break;
+            case "tod": _z.EndgueltigerTod = !_z.EndgueltigerTod; break;
+        }
+    }
+
+    /// <summary>Hinter der letzten Route kommt „erst ansehen“, danach wieder die erste.</summary>
+    private void NaechsteRoute(int richtung)
+    {
+        var r = Routen(Berg); if (_z.ErstAnsehen) { _z.ErstAnsehen = false; _z.Linien.Gewaehlt = null; _z.Route = r[richtung > 0 ? 0 : r.Count - 1].Id; return; } if (_z.Linien.Gewaehlt is not null) { _z.Linien.Gewaehlt = null; return; }
+        int i = r.ToList().FindIndex(x => x.Id == Zielroute!.Id); if (richtung > 0 ? i == r.Count - 1 : i == 0) _z.ErstAnsehen = true; else _z.Route = r[i + Math.Sign(richtung)].Id;
+    }
+
+    public void ZielWuerfeln()
+    {
+        Sicher(); if (_t.Laeuft) return; if (IstAbenteuer) { AbenteuerWuerfeln(); return; } int jahr = (int)W.RandInt(Weltjahr.Erstes, Weltjahr.Letztes); NimmGebiet(W.Choice(_ziele!.Gebiete.Where(g => g.Ab <= jahr).ToList()), jahr); _z.Monat = (int)W.RandInt(1, 12); NimmBerg(W.Choice(Berge(Gebiet).ToList())); _z.Route = W.Choice(Routen(Berg).ToList()).Id;
+    }
+
+    // ---- Für die 3D-Ansicht -------------------------------------------------------------------------------------------------------
+
+    /// <summary>Geht es an Haken? Vor dem Packen gilt, was gewählt ist, danach, was wirklich im Rucksack steckt. Was am Ausgangspunkt bleibt, zählt nicht mit.</summary>
+    private bool MitHaken => !_z.Frei && (_z.Packliste is not { } p || _z.GepacktFuer != Packschluessel || p.SkipLast(1).Any(s => s.Any(t => t.Teil == Bewegung.Teil.Trittleitern)));
+    private Plankopf Plankopf(Kletterer k) => MountainMaster.Kern.Linien.Plankopf.Von(k, _kern.Eigenschaften, MitHaken);
+
+    public Bergfrage? Berg3D
+    {
+        get
+        {
+            if (!Bereit || IstAbenteuer || _z.Teams.Count == 0 || _z.Teams[0].Leute.Count == 0) return null; int ich = _t.Laeuft || _t.Bericht is not null ? _t.Ich : _z.Teams[0].Leute[0];
+            if (_kern.Kartei.Finde(ich) is not { } k) return null; return new Bergfrage(_z.Gebiet, _z.Berg, Bergname(Berg), _z.Jahr, Heute, ich, Plankopf(k), k.Vorname, _z.Weltsaat, _z.Stil, _z.Frei);
+        }
+    }
+    /// <summary>Betritt die Gegend und baut die Welt, wenn das noch nicht geschehen ist. Nur hier und beim Laden werden dafür Dateien gelesen.</summary>
+    private bool Betritt() => Berg3D is { } q && _kern.Ansicht.Oeffne(q);
+    /// <summary>Die Gegend und was das Würfeln eines Teams über die Route wissen will, damit der Klick danach sofort antwortet.</summary>
+    public void Vorbereiten()
+    {
+        Sicher(); if (!Betritt() || _t.Laeuft) return; Packe(); if (Zielroute is not { } r || _kern.Gelaende!.Route(r.Id) is not { Felder.Length: > 1 }) return; Teamwahl.Stufen(_kern.Anspruch(r.Id, _z.Frei), 2, null, v => _kern.Passt(r.Id, v, _z.Jahr, _z.Frei));
+    }
+
+    /// <summary>Welche Route der Karte gerade geplant ist, leer bei einer eigenen Linie.</summary>
+    public string GeplanteRoute => OhneRoute ? "" : _t.Laeuft || _t.Bericht is not null ? Tourlinie?.Route ?? "" : Zielroute?.Id ?? "";
+
+    public void RouteNehmen(Planlinie linie)
+    {
+        if (_t.Laeuft) { if (KannWechseln) PackeFuer(linie); else PlaneUm(linie); return; } _z.ErstAnsehen = false; NimmLinie(linie);
+    }
+    private void NimmLinie(Planlinie linie)
+    {
+        bool bekannt = !linie.Eigene && Routen(Berg).Any(r => r.Id == linie.Route); if (bekannt) _z.Route = linie.Route; _z.Linien.Gewaehlt = bekannt ? null : linie;
+    }
+}

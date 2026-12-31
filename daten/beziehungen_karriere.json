@@ -1,0 +1,27 @@
+{
+ "stand": "WM-BEZIEHUNGEN, 26.12.2026. Zahlen aus P49, P51, P73, P87, P119 und P130, die in beziehungen.json und leute_kennenlernen.json noch fehlten. Alles mit ANNAHME steht nicht im Konzept",
+ "stufen": {
+  "_": "P130. Schnitt aus beiden Richtungen, erlebt sind Touren zusammen und gute Anlässe",
+  "Freund": {"erlebt": 3, "projekte": 1, "gute": 0, "jahre": 0, "vertrauen": 57, "sympathie": 58, "endet_vertrauen": 42, "endet_sympathie": 38, "zum_start": {"touren": 1, "gute": 2}},
+  "EngerFreund": {"erlebt": 8, "projekte": 2, "gute": 3, "jahre": 0, "vertrauen": 67, "sympathie": 68, "endet_vertrauen": 50, "endet_sympathie": 45, "zum_start": {"touren": 3, "gute": 5}},
+  "BesterFreund": {"erlebt": 16, "projekte": 3, "gute": 7, "jahre": 2, "vertrauen": 77, "sympathie": 78, "endet_vertrauen": 58, "endet_sympathie": 55, "zum_start": {"touren": 3, "gute": 13}}
+ },
+ "teamkollege": {"projekte": 3, "jahre": 2},
+ "seilpartner": {"touren": 3, "projekte": 2, "team_hoechstens": 4, "_": "ANNAHME: Auf kleinen Touren bis vier Leute waren alle am selben Seil, auf Expeditionen zählt es nicht"},
+ "gute_anlaesse": {"je_punkte_sympathie": 5, "_": "ANNAHME: Vom Berg kommt je Paar nur die Summe einer Tour. Je fünf Punkte Sympathie dazu zählen als ein guter Anlass, denn so viel bringt gute Zusammenarbeit"},
+ "rivale": {"ab_punkten": 3, "fair": 0.9, "umstritten": 1.3, "unfair": 1.7, "weniger_wichtig_mal": 0.7, "vergisst_nach_jahren": 10, "hoechstens_je_person": 12, "_": "ANNAHME: Zehn Jahre nach der letzten Niederlage ist es vergessen, so lange wie beim Ruf"},
+ "freunde_des_betroffenen": {"schlecht_ab": 5, "gut_ab": 20, "_": "ANNAHME: Weitererzählt wird, was mindestens so schwer wiegt wie leichtsinniges Handeln, und im Guten nur eine Rettung"},
+ "ruf": {
+  "_": "P130, in dieser Reihenfolge gilt der schlechteste",
+  "LaesstLeuteZurueck": {"vertrauen": 25, "mal": 1}, "Ruecksichtslos": {"vertrauen": 35, "mal": 2}, "Egoistisch": {"vertrauen": 40, "mal": 3},
+  "GuterLeiter": {"vertrauen": 60, "touren": 5}, "Zuverlaessig": {"vertrauen": 60, "touren": 10, "jahre_ohne_bruch": 5},
+  "vergessen_nach_jahren": 10, "szene_kennt_ab_ansehen": 300, "mindestens_anteil": 0.5,
+  "anlass": {"zurueckgelassen_vertrauen": -20, "zurueckgelassen_sympathie": -24, "ruecksichtslos_vertrauen": -8, "egoistisch_vertrauen": -5, "_": "ANNAHME: Der Berg meldet nur Summen, deshalb sagt der Verlust an Vertrauen, was es war. Beim Leiter zählt der große Verlust als schlecht geführt"}
+ },
+ "entschuldigung": {"vertrauen_ab": 40, "wieder_nach_tagen": 7, "nach_streit_ab": -10, "erste_nach_tagen": 7, "_": "P119. ANNAHME: Wer nach einer Tour im Streit heimkommt, meldet sich nach einer Woche einmal"},
+ "wort_gehalten": [7, 3], "gerettet": [28, 27], "zurueckgelassen": [-20, -24], "aufgabe_verpatzt": [-5, -3], "gescheitert_durch_ihn": [-2, -2], "alle_in_gefahr": [-10, -6],
+ "familie": {"_": "P203", "geschwister": 75},
+ "bekannte_hoechstens": {"andere": 30, "spieler": 400, "_": "ANNAHME: Bei den anderen fallen die flüchtigsten Bekannten heraus, sonst wächst der Spielstand ohne Ende. Freunde und wer zusammen auf Tour war, bleiben"},
+ "abende": {"nah_mal": 2, "zeltplatz_je_tour": 2, "klettergarten_tage_im_jahr": {"Hobby": 15, "SehrWichtig": 40, "Lebensinhalt": 60}, "_": "nah_mal aus P73. ANNAHME: Wer auf dem Zeltplatz wohnt, sieht jede Gruppe in der Nähe zwei Abende. Klettergartentage der anderen nach ihren Bergtagen (P55)"},
+ "zerstritten_unter": 30
+}

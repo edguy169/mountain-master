@@ -1,0 +1,189 @@
+using System.Text.Json.Nodes;
+
+namespace MountainMaster.Kern.Seiten;
+
+/// <summary>
+/// Woher die Seiten ihre Werte haben. Die Seiten kennen nur diese Liste, dahinter steht der Kern (<see cref="Spiel.Spielwerte"/>).
+/// Jede Funktion ohne Rückgabe ist eine Auswahl des Spielers.
+/// </summary>
+public interface ISeitenwerte
+{
+    /// <summary>Einmal beim Start, wenn die Daten gelesen sind. Danach wird nichts mehr nachgeladen.</summary>
+    void Bereite();
+    /// <summary>Nein, wenn beim Start Dateien fehlten. Dann lässt sich keine Tour anfangen.</summary>
+    bool Bereit { get; }
+    /// <summary>Betritt die gewählte Gegend, wenn man noch nicht dort ist. Alles, was mit dem Gelände rechnet, geht danach sofort.</summary>
+    void Vorbereiten();
+
+    /// <summary>Alles, was im Spielstand stehen muss, und zurück.</summary>
+    JsonObject Stand();
+    void Uebernehme(JsonObject stand);
+    /// <summary>Eine neue Tour beginnt, die alte Auswahl ist weg.</summary>
+    void NeueTour();
+    /// <summary>Ja vom Losgehen bis zum Bericht. Dann speichert das Spiel beim Beenden.</summary>
+    bool TourLaeuft { get; }
+    /// <summary>Vor der Tour gewählt (P22). Ja heißt, das Spiel speichert von selbst, und freies Laden gibt es nicht. Nein heißt, man speichert und lädt, wann man will.</summary>
+    bool EndgueltigerTod { get; }
+
+    // Wo und wann
+    JsonObject Ziel();
+    void ZielAendern(string zeile, int richtung);
+    void ZielWuerfeln();
+    JsonObject Gegend();
+    void GegendNehmen(string karte, string berg);
+
+    // Team
+    JsonObject Team();
+    void TeamZeigen(int team);
+    void TeamDazu();
+    void TeamWeg();
+    void TeamWuerfeln();
+    void TeamZielAendern(string zeile, int richtung);
+    void VorlageAendern(int richtung);
+    void AusVorlage();
+    void GewuerfeltDazu();
+    void PersonWeg(int nr);
+
+    // Neuer Kletterer
+    void NeuBeginnen();
+    void NeuBearbeiten();
+    void NeuFertig();
+    JsonObject Heimat();
+    void HeimatAendern(string zeile, int richtung);
+    void HeimatWuerfeln();
+    JsonObject Aussehen();
+    void AussehenAendern(string zeile, int richtung);
+    void AussehenWuerfeln();
+    void GeschlechtWaehlen(bool frau);
+    void NameSchreiben(string vorname, string nachname);
+    void NameWuerfeln();
+    JsonObject Talent();
+    void TalentAendern(string zeile, int richtung);
+    void TalentWuerfeln();
+    void FaehigkeitAendern(string id, int richtung);
+    JsonObject Charakter();
+    void EigenschaftUmschalten(string id);
+    void CharakterWuerfeln();
+
+    // Packliste
+    JsonObject Packliste();
+    void Verschieben(int von, int teil, int nach);
+    void NeuPacken();
+    /// <summary>Ein Tragtier mehr oder weniger auf dem Anmarsch (P349).</summary>
+    void TragtiereAendern(int richtung);
+
+    // Profil
+    JsonObject Profil();
+    /// <summary>Welche Person das Profil zeigt.</summary>
+    void ProfilWaehlen(int nr);
+
+    // ---- Auf Tour (S6.2). Wer eine Seite zurückgibt, sagt damit, was danach zu sehen ist
+    string TourStarten();
+    /// <summary>Expedition oder Am Berg, je nachdem, wo die eigene Gruppe gerade ist.</summary>
+    string TourSeite { get; }
+    void EigenesProfil();
+
+    JsonObject Expedition();
+    string JetztErledigen(int nr, int knopf);
+    string Vorspulen(string wie);
+    bool MorgenOeffnen(int gruppe);
+    JsonObject Morgen();
+    void MorgenPerson(string id);
+    void MorgenAufgabe(string id);
+    void MorgenRuhig();
+    void MorgenFertig();
+
+    JsonObject Planung();
+    string PlanAendern(string id);
+    string AbsagenFragen();
+    JsonObject Rollen();
+    void RolleAendern(string id, int richtung);
+    void RollenVorschlagen();
+
+    JsonObject Frage();
+    string Antworte(int nr);
+
+    JsonObject AmBerg();
+    string Waehle(int nr);
+    string SpielweiseWaehlen(int nr);
+
+    void BlattWaehlen(string was);
+    JsonObject Blatt();
+
+    JsonObject Bericht();
+
+    // ---- Abenteuer ohne Klettern (S8.2)
+    /// <summary>Ja, wenn statt einer Klettertour ein Abenteuer gewählt ist.</summary>
+    bool IstAbenteuer { get; }
+    JsonObject Proviant();
+    void ProviantAendern(string zeile, int richtung);
+    void NachschubUmschalten(int ort);
+    void ProviantNeu();
+    JsonObject Abenteuerseite();
+    string AbenteuerWeiter(string wie);
+    string AbenteuerTun(string was);
+    string AbenteuerWahl(int nr);
+    void AbenteuerZeile(string id, int richtung);
+    void AbenteuerKarte(bool nah);
+    /// <summary>Eine Reliefkarte als Bild, leer wenn es die Kennung nicht gibt.</summary>
+    (string Bild, string Rand) Reliefdaten(string schluessel);
+
+    // ---- Kindheit und Jugend (WM-KIND)
+    /// <summary>Ja, solange man die Kindheit spielt oder den Jungen dafür baut.</summary>
+    bool InKindheit { get; }
+    string KindheitBeginnen(bool ganz);
+    JsonObject Kindheitsseite();
+    string KindheitAntwort(int nr);
+    /// <summary>Nein für einen Knopf, der auf einer festen Tour noch nicht dran war. Ohne Kindheit immer ja.</summary>
+    bool Freigabe(string seite, string art);
+    /// <summary>Ein Pfeil im Wochenplan der Kindheit.</summary>
+    void PlanAendern(string zeile, int richtung);
+    void PlanOeffnen();
+    /// <summary>Von 15 bis 17 plant man eine Tour selbst.</summary>
+    string EigeneTour();
+    /// <summary>Sucht man mit 14 selbst aus, stehen nur leichte Ziele zur Wahl. Sonst immer ja.</summary>
+    bool DarfWaehlen(string karte, string route);
+    /// <summary>Welche Seite nach dem Laden kommt, wenn in der Kindheit gerade keine Tour läuft.</summary>
+    string KinderNachLaden(string gespeichert);
+    /// <summary>Wohin Back und Next auf den Seiten vor der Tour führen, null wie sonst.</summary>
+    string? KinderSeite(string von, bool weiter);
+    /// <summary>Was der Mentor auf dieser Seite zeigt, null ohne feste Tour.</summary>
+    JsonObject? Lehrblatt(string seite);
+    void KarteGedreht();
+    string LehreUeberspringen();
+    /// <summary>Die Seite nach dem letzten Schritt beim neuen Kletterer.</summary>
+    string NachNeu();
+    /// <summary>Was nach dem Bericht kommt: die nächste Tour oder die Geschichte der Kindheit.</summary>
+    string NachBericht();
+
+    // ---- Für die 3D-Ansicht (S6.3)
+    /// <summary>Ort, Zeit und Figur für die 3D-Ansicht, null wenn es von diesem Berg noch keine Karte gibt.</summary>
+    Bergfrage? Berg3D { get; }
+    /// <summary>Wo man am Berg gerade ist, null vor der Tour.</summary>
+    Tourort? Tourort { get; }
+    Linienvorrat Linien { get; }
+    /// <summary>Welche Route der Karte gerade geplant ist, leer bei einer eigenen Linie.</summary>
+    string GeplanteRoute { get; }
+    /// <summary>Diese Route oder Linie wird geplant, am Berg ist es der neue Weg.</summary>
+    void RouteNehmen(Planlinie linie);
+    /// <summary>Ja, solange man am Berg den Weg noch ändern kann.</summary>
+    bool KannUmplanen { get; }
+    /// <summary>Was „frei“ auf dieser Route mit Pendeln heißt, sonst leer (P346).</summary>
+    string Freihinweis(string route);
+    bool GehtFrei(string route);
+    bool PruefeFrei();
+    /// <summary>Unten am Ausgangspunkt kann man die Route noch wechseln (P323).</summary>
+    bool KannWechseln { get; }
+    /// <summary>Es ist noch keine Route gewählt, man sieht sich den Berg erst an.</summary>
+    bool OhneRoute { get; }
+    /// <summary>Unten wird gerade für eine neue Route gepackt.</summary>
+    bool Packt { get; }
+    string NachRoute { get; }
+    string PackenAbbrechen();
+    string FertigGepackt();
+    /// <summary>Wie eine Route in der gewählten Sprache heißt, null wenn nur die Karte einen Namen hat.</summary>
+    string? Routenname(string id);
+    /// <summary>Datum, Ort, Wetter und Menü links für Seiten, die es auch auf Tour gibt. Leer, solange keine Tour läuft.</summary>
+    JsonObject Leiste(string seite);
+    JsonObject EigenerKopf();
+}

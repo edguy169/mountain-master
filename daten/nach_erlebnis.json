@@ -1,0 +1,21 @@
+{
+ "stand": "v346, P248",
+ "regel": "Nach schlimmen Erlebnissen nur Verfassung und Trauer (P54), die Grenze aus P170 bleibt gleich",
+ "traum_neu_pruefen": {
+  "immer": [
+   "ängstlich",
+   "vorsichtig",
+   "leicht entmutigt"
+  ],
+  "toter im team": [
+   "mitfühlend"
+  ],
+  "dann": "P213"
+ },
+ "ziel_am_selben_berg": [
+  "stur",
+  "abenteuerlustig",
+  "widerstandsfähig"
+ ],
+ "offen": "nichts, Alter und mehrere Unglücke stehen bei P289"
+}

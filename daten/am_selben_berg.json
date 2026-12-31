@@ -1,0 +1,42 @@
+{
+ "quelle": "P285 und P286",
+ "grundwert": 5,
+ "sympathie_je_2_ueber_50": 1,
+ "erster_sein_ist_ihm": {
+  "nicht wichtig": 0,
+  "normal": -5,
+  "gross": -12,
+  "traum": -20
+ },
+ "lage": {
+  "allein zu gefährlich oder zu schwer": 20,
+  "rivale": -15,
+  "der andere braucht bis oben höchstens 80 % seiner Zeit": 15,
+  "er selbst braucht höchstens 80 % der Zeit des anderen": -10
+ },
+ "eigenschaften": {
+  "gesellig": 5,
+  "teamspieler": 10,
+  "bescheiden": 5,
+  "wetteifernd": -10,
+  "ehrgeizig": -5,
+  "stolz": -5,
+  "unabhängig": -5,
+  "egoistisch": -15,
+  "misstrauisch": -5
+ },
+ "ja_ab": 0,
+ "konkurrent": {
+  "einfach hinauf": "nein, normal nach P170",
+  "als Erster oder neue Route": "ja, teilen geht, dann Punkte",
+  "allein oder schneller als alle": "zusammen nie, außer in Not",
+  "als Erster seines Landes": "nur Landsleute"
+ },
+ "ziel_geht_nicht_mehr": {
+  "quelle": "P286",
+  "reihenfolge": ["dasselbe Ziel anders (P183)", "ein anderes seiner eigenen Ziele in der Nähe, mit Tagen, Geld und Genehmigung oder heimlich (P281)", "das Ziel eines Freundes, wenn er mitdarf", "ein kleiner Gipfel zum Spaß, ab Verfassung 60", "heimfahren"],
+  "sofort_heim_unter_verfassung": 40,
+  "mehrere": "Wer dasselbe will, geht zusammen. Wer übrig bleibt, geht nur allein, wenn er es nach P170 darf, sonst nimmt er den nächsten Punkt"
+ },
+ "engstelle": "Zuerst geht, wer zuerst da ist. Unter 80 % des Tempos der hinteren Gruppe lässt man vorbei, Konkurrenten nie"
+}

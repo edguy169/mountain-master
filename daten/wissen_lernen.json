@@ -1,0 +1,116 @@
+{
+ "_hinweis": "Was jemand über eine Wand weiß, ohne dass er eigens hinschaut, und die schnelle Rechnung für alle weit weg (P221, P222). Startwerte. Programm verfahren/spiel/wissen_lernen.py",
+ "nebenbei_schwierigkeit": {
+  "sucher": 0.6667,
+  "mag_neue_routen": 0.3333,
+  "andere": 0.0,
+  "_": "Anteil der sichtbaren Felder, ein Wurf je Feld und Tour"
+ },
+ "nebenbei_gefahr": {
+  "nah_bis_300_m": 1.0,
+  "ohne_fernglas": 0.3333,
+  "mit_fernglas": 0.6667,
+  "_": "für alle gleich, mal Risikoeinschätzung, ein Wurf je Stelle und Abschnitt (P104). Nebenbei zählt nah und ohne Fernglas, mit Fernglas nur, wer bewusst hinschaut"
+ },
+ "risikoeinschaetzung": {
+  "0": 0.0,
+  "1": 0.2,
+  "2": 0.35,
+  "3": 0.5,
+  "5": 0.6667,
+  "8": 0.89,
+  "9": 0.95,
+  "10": 1.0
+ },
+ "sicht_hoechstens_m": 5000,
+ "stufe_nebenbei": {
+  "ohne_fernglas": 1,
+  "sucher_mit_fernglas": 2,
+  "direkt_neben_der_route": 3,
+  "bild": 1,
+  "bewusst_mit_fernglas": 2
+ },
+ "spanne_schwierigkeit": {
+  "1": 1.5,
+  "2": 0.5,
+  "3": 0.0
+ },
+ "spanne_gefahr": {
+  "1": 2,
+  "2": 1,
+  "3": 0
+ },
+ "orientierung_spanne_mal": {
+  "1": 1.2,
+  "5": 1.0,
+  "10": 0.75
+ },
+ "zuschauen_tage": {
+  "0": 2,
+  "2": 1,
+  "14": 0,
+  "_": "ab so vielen Tagen liegt er bei der Häufigkeit höchstens so viele Stufen daneben"
+ },
+ "bild": {
+  "preis_m": 10,
+  "post_tage": 7,
+  "abende": 1,
+  "stufe": 1,
+  "kaufen": "ein Bild zeigt eine ganze Bergseite, so wie man sie vom besten Platz sieht. Von wie vielen Bergseiten es eins gibt, steht in P80, gut sichtbare zuerst",
+  "freund": "umsonst, zeigt alles, was man von seiner Route sieht",
+  "_": "Preis und Postweg geschätzt. Wer weit weg ist, kauft beim Planen ein Bild je Bergseite, über die die Linie führt",
+  "gefahr_erkennen": 0.6667
+ },
+ "grau_hoechstens": {
+  "vorsichtig": 0.05,
+  "normal": 0.15,
+  "abenteuerlustig": 0.3
+ },
+ "freunde_fragen": {
+  "sucher": "jedes Jahr für die drei Linien, die ihm am besten gefallen",
+  "alle": "nur für das große Projekt oder den Lebenstraum"
+ },
+ "nach_bildern_fragen": {
+  "sympathie_ab": 50,
+  "enge_freunde_ab": 68,
+  "nur_enge_freunde": [
+   "wetteifernd",
+   "egoistisch"
+  ],
+  "_": "wer dort selbst etwas vorhat, sagt immer nein. Wer gefragt wird, weiß danach, dass der andere dort etwas vorhat"
+ },
+ "risiko_spanne_mal": {
+  "3": 1.25,
+  "5": 1.0,
+  "8": 0.75,
+  "10": 0.5,
+  "_": "macht spanne_gefahr enger oder weiter, gilt nur dafür, wie oft etwas kommt"
+ },
+ "griffe": {
+  "_": "P224. Ab Wert 6 hängt fast alles an Griffen und Rissen. sichtbar: Form im Feld und höchstens dieser Hakenwert (1 gute Risse, 2 dünne Risse). Sichtbares schätzt man wie in spanne_schwierigkeit, den Rest nur nach Steilheit und Form",
+  "ab_wert": 6,
+  "formen": [
+   "Riss",
+   "Kamin",
+   "Verschneidung",
+   "Dach und Überhang"
+  ],
+  "sichtbar_bis_haken": {
+   "bild": 1,
+   "fernglas": 2,
+   "daneben": 4
+  },
+  "nach_steilheit": {
+   "30": 1,
+   "45": 2,
+   "60": 3,
+   "75": 5,
+   "88": 7,
+   "90": 8
+  },
+  "ohne_sichtbaren_riss": {
+   "Platte": 2,
+   "sonst": 1
+  }
+ }
+}

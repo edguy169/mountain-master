@@ -1,0 +1,181 @@
+{
+ "stand": "v196, P141 und P152",
+ "jahre": [
+  1963,
+  1970,
+  1980,
+  1990,
+  2000,
+  2010,
+  2020
+ ],
+ "stufen": {
+  "aktuell": "neu alles, was in diesem Jahr kaufbar ist, gebraucht alle Teile",
+  "zehn_jahre_alt": "neu die Modelle von vor zehn Jahren zum Preis von damals, gebraucht alle Teile",
+  "gebraucht": "nur gebraucht und nur Seil, Steigeisen, Eispickel, Steigklemmen, Schlafsack, Biwaksack",
+  "nichts": "nichts"
+ },
+ "sauerstoff": [
+  "aktuell",
+  "zehn_jahre_alt"
+ ],
+ "medizin": [
+  "aktuell",
+  "zehn_jahre_alt",
+  "gebraucht"
+ ],
+ "bestellen": "immer möglich, im nächsten Markt mit der Stufe aktuell, normaler Preis plus Fracht. Für den Staatskader bestellt der Staat nach denselben Regeln",
+ "regionen": {
+  "Westeuropa": [
+   "aktuell",
+   "aktuell",
+   "aktuell",
+   "aktuell",
+   "aktuell",
+   "aktuell",
+   "aktuell"
+  ],
+  "Nordamerika": [
+   "aktuell",
+   "aktuell",
+   "aktuell",
+   "aktuell",
+   "aktuell",
+   "aktuell",
+   "aktuell"
+  ],
+  "Japan": [
+   "aktuell",
+   "aktuell",
+   "aktuell",
+   "aktuell",
+   "aktuell",
+   "aktuell",
+   "aktuell"
+  ],
+  "Ozeanien": [
+   "aktuell",
+   "aktuell",
+   "aktuell",
+   "aktuell",
+   "aktuell",
+   "aktuell",
+   "aktuell"
+  ],
+  "Osteuropa": [
+   "aktuell",
+   "zehn_jahre_alt",
+   "zehn_jahre_alt",
+   "aktuell",
+   "aktuell",
+   "aktuell",
+   "aktuell"
+  ],
+  "Sowjetunion": [
+   "nichts",
+   "nichts",
+   "nichts",
+   "zehn_jahre_alt",
+   "aktuell",
+   "aktuell",
+   "aktuell"
+  ],
+  "China mit Tibet": [
+   "nichts",
+   "nichts",
+   "nichts",
+   "zehn_jahre_alt",
+   "aktuell",
+   "aktuell",
+   "aktuell"
+  ],
+  "Südamerika": [
+   "gebraucht",
+   "zehn_jahre_alt",
+   "zehn_jahre_alt",
+   "aktuell",
+   "aktuell",
+   "aktuell",
+   "aktuell"
+  ],
+  "Indien": [
+   "gebraucht",
+   "zehn_jahre_alt",
+   "zehn_jahre_alt",
+   "aktuell",
+   "aktuell",
+   "aktuell",
+   "aktuell"
+  ],
+  "Nepal": [
+   "nichts",
+   "gebraucht",
+   "zehn_jahre_alt",
+   "aktuell",
+   "aktuell",
+   "aktuell",
+   "aktuell"
+  ],
+  "Pakistan": [
+   "gebraucht",
+   "gebraucht",
+   "zehn_jahre_alt",
+   "zehn_jahre_alt",
+   "zehn_jahre_alt",
+   "aktuell",
+   "aktuell"
+  ],
+  "Afghanistan": [
+   "nichts",
+   "gebraucht",
+   "gebraucht",
+   "gebraucht",
+   "gebraucht",
+   "gebraucht",
+   "gebraucht"
+  ],
+  "Afrika": [
+   "gebraucht",
+   "zehn_jahre_alt",
+   "zehn_jahre_alt",
+   "zehn_jahre_alt",
+   "aktuell",
+   "aktuell",
+   "aktuell"
+  ],
+  "Arktis": [
+   "nichts",
+   "nichts",
+   "nichts",
+   "nichts",
+   "nichts",
+   "nichts",
+   "nichts"
+  ],
+  "Antarktis": [
+   "nichts",
+   "nichts",
+   "nichts",
+   "nichts",
+   "nichts",
+   "nichts",
+   "nichts"
+  ],
+  "Südkorea": [
+   "gebraucht",
+   "zehn_jahre_alt",
+   "zehn_jahre_alt",
+   "aktuell",
+   "aktuell",
+   "aktuell",
+   "aktuell"
+  ]
+ },
+ "gebraucht": {
+  "modell": "von vor zehn Jahren, vor 1973 das von 1963",
+  "zustand": "angeschlagen",
+  "preis_anteil": 0.5,
+  "flicken": false,
+  "verkaufen": false
+ }
+}

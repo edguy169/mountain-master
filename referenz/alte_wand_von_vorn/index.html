@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bergprobe Eiger und El Capitan</title>
+<meta name="claude:search" content="Interaktive Probe für ein Bergsteigerspiel. Auf einer Reliefkarte von Eiger, Mönch und Jungfrau klickt man Start und Ziel und bekommt einen Weg durch Geländefelder mit Gefahren. An der Wand von El Capitan zeichnet man nach Foto, Fernglas oder vollem Wissen eine Linie und klettert sie.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17181a);--ink:light-dark(#1b1d20,#f0efec);--mut:light-dark(#585d63,#a9adb2);--fl:light-dark(#ecebe7,#26282b);--ak:light-dark(#c93a1e,#ff7a5c);--li:light-dark(#cfccc4,#3d4044)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1120px;margin:auto;padding:20px 16px 48px}
+h1,h2{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:600;line-height:1.05;margin:0 0 8px}h1{font-size:clamp(32px,6vw,46px)}h2{font-size:32px;margin-top:44px}
+p{margin:0 0 12px;max-width:68ch}.mut{color:var(--mut)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+button,select{font:500 16px Barlow,system-ui,sans-serif;min-height:44px;padding:8px 14px;border:1px solid var(--li);border-radius:6px;background:var(--fl);color:var(--ink);cursor:pointer;max-width:100%}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}button.ak{background:var(--ak);color:light-dark(#fff,#1b1d20);border-color:transparent}
+:focus-visible{outline:3px solid var(--ak);outline-offset:2px}
+canvas{display:block;width:100%;height:auto;border-radius:6px;cursor:crosshair;touch-action:manipulation}
+.out{background:var(--fl);padding:14px 16px;border-radius:6px;margin-top:12px;min-height:76px}.out b{font-weight:600}
+.scroll{overflow-x:auto}.scroll canvas{min-width:760px}
+</style></head><body><main>
+<h1>Ein Berg aus Feldern</h1>
+<p>Eiger, Mönch und Jungfrau aus echten Höhendaten. Tippe zwei Punkte an, dann sucht das Spiel einen Weg dazwischen. Oder wähle eine echte Route.</p>
+<div class="bar"><select id="route" aria-label="Echte Route"><option value="">Echte Route wählen</option></select><select id="lage" aria-label="Was die Karte zeigt"></select><button id="grat" aria-pressed="false">Auf dem Grat bleiben</button><button id="leer">Leeren</button></div>
+<canvas id="karte" width="900" height="1000" aria-label="Karte der Berner Alpen"></canvas>
+<div class="out" id="aus1" aria-live="polite">Karte wird geladen.</div>
+<h2>El Capitan von vorn</h2>
+<p>Die Steilheit stammt aus Messdaten. Die Risse und Griffe sind für diese Probe erfunden, denn die kennt kein Satellit. Zeichne unten anfangend eine Linie nach oben und klettere sie dann.</p>
+<div class="bar" id="wissen"></div>
+<div class="scroll"><canvas id="wand" width="1116" height="440" aria-label="Wand von El Capitan"></canvas></div>
+<div class="bar"><button id="plan">Kletterer planen lassen</button><button id="los" class="ak">Linie klettern</button><button id="weg2">Leeren</button><button id="neu">Andere Risse</button></div>
+<div class="out" id="aus2" aria-live="polite"></div>
+<p class="mut" style="margin-top:28px">Höhendaten von swisstopo und USGS, Gletscher aus dem Randolph Glacier Inventory 6.2 (CC BY 4.0). Gefahren sind aus Gelände und Fallwegen berechnet und nicht geprüft. Nicht zur Tourenplanung geeignet.</p>
+</main>
+<script src="daten.js"></script>
+<script>{
+const $=i=>document.getElementById(i),N=D.x.length,nb=Array.from({length:N},()=>[]);
+for(const [a,b] of D.e){const d=Math.hypot((D.x[a]-D.x[b])*10,(D.y[a]-D.y[b])*10,D.z[a]-D.z[b]);nb[a].push([b,d]);nb[b].push([a,d])}
+const GN=['Steinschlag','Eisschlag','Lawinen','Spalten'],WO=['keine','wenig','deutlich','viel'];
+const LA=['Nur Gelände','Steilheit',...GN];$('lage').innerHTML=LA.map((x,i)=>`<option value="${i}">${i?'Zeigt ':''}${x}</option>`).join('');
+$('route').insertAdjacentHTML('beforeend',D.R.map((r,i)=>`<option value="${i}">${r.n}</option>`).join(''));
+const SN={Eigergletscher:'Station Eigergletscher',Mittellegihuette:'Mittellegihütte',Moenchsjochhuette:'Mönchsjochhütte',Guggihuette:'Guggihütte',Jungfraujoch:'Jungfraujoch',Rottalsattel:'Rottalsattel',Eiger:'Eiger',Moench:'Mönch',Jungfrau:'Jungfrau',NEigerjoch:'Nördl. Eigerjoch',SEigerjoch:'Südl. Eigerjoch',Nollen:'Nollen',Rottalhuette:'Rottalhütte',Silberhorn:'Silberhorn'};
+const kc=$('karte'),k=kc.getContext('2d');let hs,idd,ov,P=[],W=[],rt=-1,gr=false;
+const lade=s=>new Promise(r=>{const i=new Image;i.onload=()=>r(i);i.src=s});
+function suche(a,b,g){const c=i=>g?Math.exp(-Math.max(-60,Math.min(90,D.tp[i]))/18):Math.exp(D.le[i]/8),d=new Float64Array(N).fill(1e18),p=new Int32Array(N).fill(-1),H=[[0,a]];d[a]=0;
+ while(H.length){const t=H[0],l=H.pop();if(H.length){H[0]=l;for(let i=0;;){let q=2*i+1;if(q>=H.length)break;if(q+1<H.length&&H[q+1][0]<H[q][0])q++;if(H[q][0]>=H[i][0])break;[H[i],H[q]]=[H[q],H[i]];i=q}}
+ const [v,u]=t;if(v>d[u])continue;if(u==b)break;for(const [n,w] of nb[u]){const e=v+w*(c(u)+c(n))/2;if(e<d[n]){d[n]=e;p[n]=u;H.push([e,n]);let i=H.length-1;while(i){const o=(i-1)>>1;if(H[o][0]<=H[i][0])break;[H[i],H[o]]=[H[o],H[i]];i=o}}}}
+ const r=[];for(let u=b;u>=0;u=p[u])r.push(u);return r.reverse()}
+function schicht(){const L=+$('lage').value;if(!L){ov=null;return}const im=k.createImageData(900,1000),o=im.data,F=[[255,214,120,90],[245,140,50,130],[200,30,30,165]];
+ for(let i=0;i<9e5;i++){const f=idd[i];let c;if(L==1){const s=D.st[f];c=s<30?null:s<42?F[0]:s<55?F[1]:F[2]}else{const g=D.gz[f][L-2];c=g?F[g-1]:null}if(c){o[4*i]=c[0];o[4*i+1]=c[1];o[4*i+2]=c[2];o[4*i+3]=c[3]}}
+ const q=document.createElement('canvas');q.width=900;q.height=1000;q.getContext('2d').putImageData(im,0,0);ov=q}
+function mal(){k.drawImage(hs,0,0);if(ov)k.drawImage(ov,0,0);
+ if(W.length>1){for(const [w,c] of [[10,'#fff'],[5,'#c93a1e']]){k.beginPath();W.forEach((f,i)=>k[i?'lineTo':'moveTo'](D.x[f],D.y[f]));k.lineWidth=w;k.strokeStyle=c;k.lineJoin='round';k.stroke()}}
+ k.font='600 21px Barlow,sans-serif';k.lineWidth=5;k.strokeStyle='#fff';k.fillStyle='#1b1d20';for(const n in SN){const o=D.O[n];if(!o)continue;const x=o[1]/10,y=o[2]/10,g=/^(Eiger|Moench|Jungfrau)$/.test(n);k.beginPath();if(g){k.moveTo(x,y-11);k.lineTo(x+10,y+7);k.lineTo(x-10,y+7);k.closePath()}else k.arc(x,y,5,0,7);k.stroke();k.fill();if(g||/huette|gletscher|Jungfraujoch/.test(n)){const r=x>700;k.textAlign=r?'right':'left';k.strokeText(SN[n],x+(r?-13:13),y+7);k.fillText(SN[n],x+(r?-13:13),y+7)}}
+ for(const f of P){k.beginPath();k.arc(D.x[f],D.y[f],10,0,7);k.fillStyle='#c93a1e';k.lineWidth=4;k.stroke();k.fill();k.fillStyle='#1b1d20'}}
+const de=(v,n=0)=>v.toLocaleString('de-DE',{maximumFractionDigits:n});
+function info(t){if(W.length<2){$('aus1').textContent=t||'Tippe einen Startpunkt an.';return}let km=0,up=0;for(let i=1;i<W.length;i++){km+=Math.hypot(D.x[W[i]]-D.x[W[i-1]],D.y[W[i]]-D.y[W[i-1]])/100;up+=Math.max(0,D.z[W[i]]-D.z[W[i-1]])}
+ const mx=GN.map((g,j)=>g+' '+WO[Math.max(...W.map(f=>D.gz[f][j]))]),ar=[...new Set(W.map(f=>D.typen[D.typ[f]]))];
+ $('aus1').innerHTML=`<b>${t}</b><br>${W.length} Felder, ${de(km,1)} km, ${de(up)} Höhenmeter aufwärts, steilstes Feld im Schnitt ${Math.max(...W.map(f=>D.st[f]))}°.<br>Gelände ${ar.join(', ')}.<br>Schlimmste Stelle je Gefahr, ${mx.join(', ')}.`}
+kc.onclick=e=>{if(!idd)return;const b=kc.getBoundingClientRect(),x=Math.min(899,(e.clientX-b.left)/b.width*900|0),y=Math.min(999,(e.clientY-b.top)/b.height*1000|0),f=idd[y*900+x];$('route').value='';rt=-1;if(P.length!=1){P=[f];W=[];info('Start auf '+de(D.z[f])+' m, '+D.typen[D.typ[f]]+', '+D.st[f]+'° steil. Jetzt das Ziel antippen.')}else{P.push(f);W=suche(P[0],P[1],gr);info('Dein Weg')}mal()};
+$('lage').onchange=()=>{schicht();mal()};
+$('grat').onclick=()=>{gr=!gr;$('grat').setAttribute('aria-pressed',gr);if(rt<0&&P.length==2){W=suche(P[0],P[1],gr);info('Dein Weg');mal()}};
+$('leer').onclick=()=>{P=[];W=[];$('route').value='';info();mal()};
+function zeig(i){rt=i;const r=D.R[i];P=[r.f[0],r.f[r.f.length-1]];W=r.f;info(r.n+', eingetragen mit '+r.p.length+' Punkten'+(r.g?' und der Vorgabe Grat':''));mal()}
+$('route').onchange=e=>{if(e.target.value!=='')zeig(+e.target.value)};
+Promise.all([lade(HS),lade(ID)]).then(([a,b])=>{hs=a;const q=document.createElement('canvas');q.width=900;q.height=1000;const t=q.getContext('2d',{willReadFrequently:true});t.drawImage(b,0,0);const d=t.getImageData(0,0,900,1000).data;idd=new Uint16Array(9e5);for(let i=0;i<9e5;i++)idd[i]=d[4*i+1]*256+d[4*i];const u=D.R.length-1;$('route').value=u;zeig(u)});
+/* Wand */
+const S=D.wand,R=10,C=31,wc=$('wand'),w=wc.getContext('2d'),CW=36,CH=44,ok=S.map(r=>r.map(v=>v>0));
+for(let j=0;j<C;j++){let a=-1,b=-1;for(let i=0;i<R;i++)if(S[i][j]>=45){if(a<0)a=i;b=i}for(let i=0;i<R;i++)if(a<0||i<a||i>b)ok[i][j]=false}
+let seed=7,G,Kw=0,L=[],auf=null;const rnd=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const GW=['','Henkel','gute Griffe','Leisten','Fingerspitzen','spiegelglatt'],KW=[['Zuhause mit Foto',1.2],['Unten mit Fernglas',.55],['Alles wissen',0]];let Z;
+function bau(){const r=rnd(seed);G=S.map(x=>x.map(()=>r()<.35?4:5));for(let n=0;n<9;n++){let j=r()*C|0;for(let i=0;i<R;i++){if(ok[i][j])G[i][j]=[2,2,3,3,4][r()*5|0];j=Math.max(0,Math.min(C-1,j+[-1,0,0,0,1][r()*5|0]))}}
+ [[0,17],[1,17],[2,17],[3,17],[4,17],[5,17],[6,17],[7,17]].forEach(([i,j],n)=>{if(ok[i][j])G[i][j]=[2,2,3,2,3,5,3,2][n]});const n=()=>(r()+r()+r()+r()-2)*1.7;Z=S.map(x=>x.map(()=>n()))}
+const sw=(s,g)=>Math.max(1,Math.min(11,(s-30)/60*4.5+(g-1)*1.35)),glaub=(i,j)=>Math.max(1,Math.min(5,G[i][j]+Z[i][j]*KW[Kw][1])),echt=(i,j)=>sw(S[i][j],G[i][j]),mein=(i,j)=>auf&&auf.has(i*C+j)?echt(i,j):sw(S[i][j],glaub(i,j));
+const FB=v=>v<5?'#7fb37a':v<6.5?'#e3c04f':v<8?'#e58a3c':v<9.5?'#c93a1e':'#5b1a14';
+function malw(){const cs=getComputedStyle(document.body);w.clearRect(0,0,1116,440);w.font='500 14px Barlow,sans-serif';w.textAlign='center';w.textBaseline='middle';
+ for(let i=0;i<R;i++)for(let j=0;j<C;j++)if(ok[i][j]){const v=mein(i,j),x=j*CW,y=(R-1-i)*CH;w.fillStyle=FB(v);w.fillRect(x+1,y+1,CW-2,CH-2);w.fillStyle=v<8&&v>=5?'#1b1d20':v<5?'#12240f':'#fff';w.fillText(S[i][j]+'°',x+CW/2,y+15);w.fillText(Math.round(auf&&auf.has(i*C+j)?G[i][j]:glaub(i,j)),x+CW/2,y+31)}
+ if(L.length){for(const [b,c] of [[9,'#fff'],[4,'#1b1d20']]){w.beginPath();L.forEach(([i,j],n)=>w[n?'lineTo':'moveTo'](j*CW+CW/2,(R-1-i)*CH+CH/2));if(L.length==1)w.arc(L[0][1]*CW+CW/2,(R-1-L[0][0])*CH+CH/2,4,0,7);w.lineWidth=b;w.strokeStyle=c;w.lineJoin='round';w.stroke()}}}
+const sag=t=>$('aus2').innerHTML=t,START='Obere Zahl Steilheit, untere Zahl Griffe von 1 (Henkel) bis 5 (spiegelglatt). Grün ist leicht, dunkelrot geht nur mit Haken und Leitern. Tippe unten ein Feld an.';
+const unten=j=>{for(let i=0;i<R;i++)if(ok[i][j])return i;return -1},oben=(i,j)=>i==R-1||!ok[i+1][j];
+wc.onclick=e=>{const b=wc.getBoundingClientRect(),j=(e.clientX-b.left)/b.width*C|0,i=R-1-((e.clientY-b.top)/b.height*R|0);if(!ok[i]||!ok[i][j])return;auf=null;if(!L.length||(oben(...L[L.length-1])&&i==unten(j)))L=[];
+ if(!L.length){if(i!=unten(j)){sag('Fang am Fuß der Wand an.');return}L=[[i,j]]}else{const q=L[L.length-1];if(i<q[0]||i-q[0]>1||Math.abs(j-q[1])>1||(i==q[0]&&j==q[1])){sag('Nur ins Nachbarfeld, seitlich oder nach oben.');return}L.push([i,j])}
+ const a=L.map(x=>mein(...x));sag(`${L.length} Felder geplant. Schwerste Stelle nach deinem Wissen ${de(Math.max(...a),1)}.${oben(i,j)?' Oben angekommen, jetzt kannst du klettern.':''}`);malw()};
+function plan(){auf=null;const d={},p={},Q=[],c=(i,j)=>Math.exp(mein(i,j)/1.2);for(let j=10;j<28;j++){const i=unten(j);if(i>=0&&i<4)Q.push([c(i,j),i,j,null])}let z=null;while(Q.length){Q.sort((a,b)=>a[0]-b[0]);const [v,i,j,q]=Q.shift(),n=i*C+j;if(n in d)continue;d[n]=v;p[n]=q;if(oben(i,j)&&i>=6){z=n;break}for(const [a,b] of [[1,0],[1,1],[1,-1],[0,1],[0,-1]]){const x=i+a,y=j+b;if(x<R&&y>=0&&y<C&&ok[x][y]&&!((x*C+y) in d))Q.push([v+c(x,y),x,y,n])}}L=[];while(z!==null){L.unshift([z/C|0,z%C]);z=p[z]}sag(`Vorschlag nach dem Wissensstand „${KW[Kw][0]}“. Schwerste erwartete Stelle ${de(Math.max(...L.map(x=>mein(...x))),1)}.`);malw()}
+function kletter(){if(L.length<2||!oben(...L[L.length-1])){sag('Erst eine Linie bis ganz nach oben zeichnen.');return}const er=L.map(([i,j])=>sw(S[i][j],glaub(i,j))),wa=L.map(x=>echt(...x));auf=new Set(L.map(([i,j])=>i*C+j));let h=-1;for(let n=0;n<L.length;n++)if(wa[n]>8.5){h=n;break}const ub=wa.filter((v,n)=>v>er[n]+1.5).length,m=Math.max(...wa);
+ sag(`<b>${h<0?'Durchgestiegen.':'In Feld '+(h+1)+' von '+L.length+' ist Schluss für einen Kletterer mit Fels 8.'}</b><br>Erwartet war höchstens ${de(Math.max(...er),1)}, in echt ist die schwerste Stelle ${de(m,1)}.<br>${ub?ub+(ub==1?' Stelle war':' Stellen waren')+' deutlich schwerer als gedacht.':'Keine böse Überraschung.'}`);malw()}
+$('wissen').innerHTML=KW.map((x,i)=>`<button data-i="${i}" aria-pressed="${!i}">${x[0]}</button>`).join('');
+$('wissen').onclick=e=>{const b=e.target.closest('button');if(!b)return;Kw=+b.dataset.i;auf=null;for(const x of $('wissen').children)x.setAttribute('aria-pressed',x==b);sag(START);malw()};
+$('plan').onclick=plan;$('los').onclick=kletter;$('weg2').onclick=()=>{L=[];auf=null;sag(START);malw()};$('neu').onclick=()=>{seed++;L=[];auf=null;bau();sag(START);malw()};
+bau();plan();document.fonts&&document.fonts.ready.then(()=>{malw();if(hs)mal()});}
+</script></body></html>

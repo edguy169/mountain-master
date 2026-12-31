@@ -1,0 +1,526 @@
+{"geschlecht_spieler":"Junge (P199), ohne Kindheit frei, auch im Staatskader",
+ "regel": "P188",
+ "startwerte": true,
+ "fassungen": {
+  "alpin": [
+   "Bayern",
+   "Österreich",
+   "Schweiz",
+   "Norditalien",
+   "Französische Alpen",
+   "Rockies"
+  ],
+  "big_wall": [
+   "Kalifornien"
+  ]
+ },
+ "lernen_bis_14_mal": 0.5,
+ "von_selbst": {
+  "tage_7_bis_10": 8,
+  "tage_11_bis_12": 12
+ },
+ "wochenplan_ab": 13,
+ "schule_tage_im_monat": 11,
+ "geld": false,
+ "mentor_touren_im_jahr": {
+  "9_bis_12": 2,
+  "13_bis_14": 6
+ },
+ "mentor_1": {
+  "ab_alter": 9,
+  "woher": "Bekannter vom Opa",
+  "beste_faehigkeit": 5,
+  "alter_beim_ersten_treffen": [
+   35,
+   45
+  ],
+  "trifft_man_mit": 7,
+  "stirbt_nicht_bis": 18
+ },
+ "freund": {
+  "ab_alter": 6,
+  "schwerpunkt": "wie Spieler",
+  "talent": "gleich oder eine Stufe darunter, je 50 %",
+  "wird_npc": true,
+  "beziehung": "bester Freund",
+  "vertrauen": 85,
+  "sympathie": 85,
+  "charakter": "fest ab dem ersten Treffen mit 6, passend zum Charakter des Spielers gewürfelt, kein Paar aus der Streittabelle P94, mindestens eine zusammenschweißende Eigenschaft",
+  "ziele": "als Kind wie Spieler, ab 18 eigene Entscheidungen (P145)",
+  "hoert_auf": "klettert weiter und bleibt im Spiel, solange der Spieler klettert",
+  "kann_sterben_ab": 15,
+  "beziehungsregeln": "normal (P94, P130)",
+  "zusagen": "normal, je nach Charakter, Erfahrung, Zeit",
+  "ab_18": "normaler NPC mit Beruf, Training, Zielen; Beziehung und gemeinsame Erfahrung bleiben",
+  "uebt_mindestens": "normal",
+  "punkte_mit_18": "21 bis 31 je nach Talent, mehr wenn man mehr zusammen macht",
+  "beruf_geld_ausruestung_mit_18": "wie neuer NPC mit 18",
+  "woher": "Schule",
+  "mit_mentor_ab": 11,
+  "mentor_nimmt_mit_weil": [
+   "Spieler überredet ihn",
+   "Mentor sieht ihn klettern"
+  ],
+  "klappt_immer": true
+ },
+ "mentor_2": {
+  "alter": 16,
+  "einladung_ab": 18,
+  "zweite_chance_mit": 17,
+  "fels_oder_eis_mindestens": 5,
+  "anlass": "sein Partner ist krank",
+  "pruefung": {
+   "schwerste_stelle_ueber_koennen": 1,
+   "durchgefallen": [
+    "er muss wegen einem umkehren",
+    "er muss einen herausholen"
+   ],
+   "tod_moeglich": false
+  },
+  "wer": {
+   "Bayern": [
+    "Dietrich Hauser",
+    "Anton Kirchmair"
+   ],
+   "Österreich": [
+    "Lothar Brandner",
+    "Konrad Dürnberger"
+   ],
+   "Schweiz": [
+    "Michel Vaudrin",
+    "Michel Darvet"
+   ],
+   "Norditalien": [
+    "Carlo Mestrani",
+    "Vittorio Bernaschi"
+   ],
+   "Französische Alpen": [
+    "Robert Paradis",
+    "Lucien Terral"
+   ],
+   "Rockies": [
+    "Layton Kerr",
+    "Thomas Hornby"
+   ],
+   "Kalifornien": [
+    "Roy Robson",
+    "Roy Robson"
+   ]
+  },
+  "wer_spalten": [
+   "Fels und Allrounder",
+   "Eis und Höhe"
+  ],
+  "treffpunkt_ausnahme": {
+   "Vittorio Bernaschi": "Courmayeur"
+  },
+  "bonus": {
+   "einzelne_leistung_ab_wert": 100,
+   "sympathie": 9,
+   "extra_satz": true,
+   "ersetzt_koennen": false
+  },
+  "freund": "wird einzeln mit denselben Regeln geprüft, kann auch sein Schüler werden"
+ },
+ "beispiele": {
+  "wenig": {
+   "training_tage_im_monat": 3,
+   "touren_tage_im_jahr": 6,
+   "schwere": 4
+  },
+  "normal": {
+   "training_tage_im_monat": 7,
+   "touren_tage_im_jahr": 20,
+   "schwere": 5
+  },
+  "alles": {
+   "training_tage_im_monat": 12,
+   "touren_tage_im_jahr": 50,
+   "schwere": 7
+  }
+ },
+ "frueh_gut": {
+  "bis_alter": 17,
+  "voll_bis_wert": {
+   "niedrig": 4,
+   "normal": 5,
+   "gut": 5,
+   "elite": 6,
+   "aussergewoehnlich": 7
+  },
+  "darueber_mal": 0.1
+ },
+ "eigene_touren": {
+  "ab_alter": 15,
+  "umkreis_km": 250,
+  "zwei_klettertage_bis_km": 125,
+  "schulfrei_monate": [
+   7,
+   8
+  ],
+  "kosten": 0,
+  "allein_erlaubt": true,
+  "erst_nach": "feste Tour mit 15"
+ },
+ "feste_touren": [
+  {
+   "alter": 7,
+   "mit": [
+    "opa"
+   ],
+   "ort": "ziele",
+   "gelernt": [
+    "Kräfte einteilen",
+    "Pause",
+    "Essen und Trinken"
+   ],
+   "dabei": "mentor_1 wird unterwegs getroffen"
+  },
+  {
+   "alter": 9,
+   "mit": [
+    "mentor_1",
+    "opa"
+   ],
+   "ort": "nächster Klettergarten",
+   "gelernt": [
+    "Anseilen",
+    "Sichern",
+    "Abseilen",
+    "Sturz ins Seil"
+   ]
+  },
+  {
+   "alter": 11,
+   "mit": [
+    "opa",
+    "mentor_1",
+    "freund"
+   ],
+   "ort": "ziele",
+   "gelernt": [
+    "früh los",
+    "Wetter lesen",
+    "Umkehren"
+   ]
+  },
+  {
+   "alter": 12,
+   "mit": [
+    "mentor_1"
+   ],
+   "ort": "ziele",
+   "hoechstens_schwierigkeit": 4,
+   "gelernt": [
+    "Standplatz",
+    "Steinschlag",
+    "Rückzug durch Abseilen",
+    "Frei oder mit Haken"
+   ]
+  },
+  {
+   "alter": 13,
+   "mit": [
+    "mentor_1"
+   ],
+   "ort": "ziele",
+   "hoechstens_schwierigkeit": 3,
+   "gelernt": [
+    "Steigeisen und Pickel",
+    "Seilschaft am Gletscher",
+    "Spaltenbergung",
+    "Lawinenhang erkennen"
+   ]
+  },
+  {
+   "alter": 14,
+   "mit": [
+    "mentor_1",
+    "freund"
+   ],
+   "ort": "Spieler plant",
+   "tage": 2,
+   "gelernt": [
+    "Route und Packliste",
+    "Vorstieg",
+    "Nacht draußen",
+    "Weg im Nebel",
+    "Verletzten versorgen",
+    "Route unterwegs ändern"
+   ],
+   "big_wall_dazu": [
+    "Nacht in der Wand",
+    "Säcke nachziehen"
+   ]
+  },
+  {
+   "alter": 15,
+   "mit": [
+    "mentor_1",
+    "freund"
+   ],
+   "ort": "ziele",
+   "gelernt": [
+    "langsam hoch",
+    "tief schlafen",
+    "trinken",
+    "bei Verschlechterung absteigen"
+   ],
+   "wann": "Frühling, vor der ersten eigenen Tour",
+   "krankheit_fest": "Kopfweh, nicht mehr"
+  },
+  {
+   "alter": 16,
+   "mit": [
+    "mentor_1",
+    "freund"
+   ],
+   "gelernt": [],
+   "dabei": "mentor_2 wird getroffen",
+   "ort": "ziele"
+  },
+  {
+   "alter": 17,
+   "mit": [
+    "mentor_2"
+   ],
+   "nur_mit": "mentor_2",
+   "ort": "ziele",
+   "gelernt": [
+    "mehrere Tage planen",
+    "Gewöhnen planen"
+   ],
+   "freund_nur_wenn": "Prüfung mit 16 auch geschafft"
+  }
+ ],
+ "einladungen_ab": 18,
+ "ziele": {
+  "Bayern": {
+   "7": "Schneibstein",
+   "11": "Watzmann bis Hocheck",
+   "12": "Fleischbank, Herrweg",
+   "13": "Blaueis am Hochkalter",
+   "15": "Großglockner, Nacht auf der Adlersruhe",
+   "16": "Oberreintal im Wetterstein",
+   "17": "Piz Palü, dann Piz Bernina Biancograt"
+  },
+  "Österreich": {
+   "7": "Stripsenkopf",
+   "11": "Ellmauer Halt, Gamsängersteig",
+   "12": "Totenkirchl, Führerweg",
+   "13": "Großvenediger",
+   "15": "Großglockner, Nacht auf der Adlersruhe",
+   "16": "Stripsenjochhaus",
+   "17": "Piz Palü, dann Piz Bernina Biancograt"
+  },
+  "Schweiz": {
+   "7": "Männlichen",
+   "11": "Schilthorn",
+   "12": "Kreuzberge im Alpstein",
+   "13": "Aletschgletscher",
+   "15": "Mönch, Bahn aufs Jungfraujoch",
+   "16": "Kleine Scheidegg",
+   "17": "Mönch, dann Eiger Mittellegigrat"
+  },
+  "Norditalien": {
+   "7": "Seceda",
+   "11": "Sass Rigais",
+   "12": "Große Zinne, Normalweg",
+   "13": "Marmolada, Nordseite",
+   "15": "Gran Paradiso",
+   "16": "Drei-Zinnen-Hütte",
+   "17": "Monte Cevedale, dann Ortler Hintergrat"
+  },
+  "Französische Alpen": {
+   "7": "Aiguillette des Posettes",
+   "11": "Mont Rogneux",
+   "12": "Aiguille de l'M",
+   "13": "Aiguille du Tour",
+   "15": "Mont Blanc du Tacul, Seilbahn Aiguille du Midi",
+   "16": "Montenvers",
+   "17": "Aiguille du Tour, dann Mont Blanc Brenvasporn"
+  },
+  "Rockies": {
+   "7": "Estes Cone",
+   "11": "Hallett Peak",
+   "12": "Dritter Flatiron, Ostwand",
+   "13": "Andrews Glacier, Taylor Peak",
+   "15": "Longs Peak, Keyhole Route",
+   "16": "Unter der Ostwand des Longs Peak",
+   "17": "Grand Teton, Nordgrat"
+  },
+  "Kalifornien": {
+   "7": "Lembert Dome",
+   "11": "Half Dome, Drahtseile",
+   "12": "Tahquitz, The Trough",
+   "13": "Riss am Tahquitz mit Haken; Palisade Glacier",
+   "15": "Mount Whitney",
+   "16": "Camp 4 im Yosemite",
+   "17": "Half Dome, Nordwestwand",
+   "14": "Middle Cathedral Rock, Kat Walk"
+  }
+ },
+ "tage_mit_17": {
+  "Bayern": 5,
+  "Österreich": 5,
+  "Schweiz": 4,
+  "Norditalien": 4,
+  "Französische Alpen": 5,
+  "Rockies": 4,
+  "Kalifornien": 3
+ },
+ "mentor_bremst": {
+  "verboten_bis_alter": 18,
+  "verboten": [
+   "Sturm",
+   "Gewitter",
+   "Dauerregen",
+   "starker Schneefall",
+   "Lawinenhang bis 2 Tage nach einem Sturm"
+  ],
+  "schwere_touren": "nie verboten, höchstens abraten",
+  "abraten": "P170, normale Tour 40 mal Charakter, mit dem Können des Spielers, ab weniger als 10 Punkte Abstand",
+  "ab_18": "nur abraten",
+  "nennt_grund": true,
+  "gilt_nur_fuer": "den Plan, nicht unterwegs",
+  "ohne_seil": {
+   "vor_18": "Ansehen sofort wie sonst, nur Eltern und Mentor erfahren es nicht",
+   "ab_18": "Mentor weiß es"
+  }
+ },
+ "erste_neue_route": {
+  "alter": 18,
+  "wann": "Planung im Frühling, Tour im Sommer",
+  "ablehnen_erlaubt": true,
+  "freund_kann_mit": true,
+  "zaehlt_als": "normale Erstbegehung",
+  "regeln": "normal",
+  "name": "Mentor",
+  "mit_mentor_2": {
+   "schwierigkeit": "Können des Spielers",
+   "einzelne_stellen_darueber": 1,
+   "die_steigt": "mentor_2"
+  },
+  "mit_mentor_1": {
+   "hoechstens_schwierigkeit": 4,
+   "berg": "kaum bekannt, in der Gegend"
+  },
+  "idee_und_fuehrung": "Mentor",
+  "spieler": "einer der Erstbegeher"
+ },
+ "eigenschaften_spieler": {
+  "wann": "beim Erstellen, gilt ab dem ersten Tag",
+  "charakter": [
+   3,
+   6
+  ],
+  "koerper": [
+   0,
+   2
+  ],
+  "gegensaetze": "schließen sich aus",
+  "nicht_waehlbar": [
+   "Können (außer Start ohne Kindheit)",
+   "Ansehen",
+   "Beziehungen",
+   "bleibende Schäden"
+  ]
+ },
+ "touren_auf_den_karten": {
+  "regel": "WM-KIND: wo die festen Touren auf unseren Karten liegen. Ohne route sucht das Spiel den leichtesten Weg",
+  "Bayern": {
+   "7": {"karte": "massiv_19_berchtesgadener_alpen", "ziel": "Schneibstein", "hoehenmeter": 500},
+   "11": {"karte": "massiv_19_berchtesgadener_alpen", "route": "ROUTE_WATZMANN_HOCHECK_NORMAL_APPROACH"},
+   "12": {"karte": "massiv_18_kaisergebirge", "route": "ROUTE_FLEISCHBANK_NORTH_RIDGE_NORMAL_ROUTE"},
+   "13": {"karte": "massiv_19_berchtesgadener_alpen", "ziel": "Hochkalter", "start": "Blaueishütte", "ueber": "Blaueisscharte", "gletscher": true},
+   "15": {"karte": "massiv_24_grossglockner_zillertal", "route": "ROUTE_GROSSGLOCKNER_NORMAL_ROUTE_VIA_ADLERSRUHE"},
+   "16": {"karte": "massiv_16_wetterstein_und_karwendel"},
+   "17": {"karte": "massiv_29_bernina_bergell", "route": "ROUTE_PIZ_PALUE_SWISS_NORMAL_ROUTE_EAST_RIDGE"},
+   "17b": {"karte": "massiv_29_bernina_bergell", "route": "ROUTE_PIZ_BERNINA_BIANCOGRAT"}
+  },
+  "Österreich": {
+   "7": {"karte": "massiv_18_kaisergebirge", "ziel": "Stripsenkopf", "hoehenmeter": 400},
+   "11": {"karte": "massiv_18_kaisergebirge", "ziel": "Ellmauer Halt", "hoehenmeter": 750},
+   "12": {"karte": "massiv_18_kaisergebirge", "route": "ROUTE_TOTENKIRCHL_FUEHRERWEG_NORMAL_ROUTE"},
+   "13": {"karte": "massiv_24_grossglockner_zillertal", "route": "ROUTE_GROSSVENEDIGER_EAST_ASCENT_VIA_SCHLATENKEES_NEUE_PRAGER_HUETTE"},
+   "15": {"karte": "massiv_24_grossglockner_zillertal", "route": "ROUTE_GROSSGLOCKNER_NORMAL_ROUTE_VIA_ADLERSRUHE"},
+   "16": {"karte": "massiv_18_kaisergebirge"},
+   "17": {"karte": "massiv_29_bernina_bergell", "route": "ROUTE_PIZ_PALUE_SWISS_NORMAL_ROUTE_EAST_RIDGE"},
+   "17b": {"karte": "massiv_29_bernina_bergell", "route": "ROUTE_PIZ_BERNINA_BIANCOGRAT"}
+  },
+  "Schweiz": {
+   "7": {"karte": "massiv_06_eiger_moench_jungfrau", "ziel": "Männlichen", "start": "Kleine Scheidegg (Pass und Bahnhof)"},
+   "11": {"karte": "massiv_06_eiger_moench_jungfrau", "ziel": "Schilthorn (2968 m)", "hoehenmeter": 850, "berg": "Schilthorn"},
+   "12": {"karte": "massiv_32_alpstein", "route": "MM_NEU_KREUZBERGE_III_SUEDRIPPLI"},
+   "13": {"karte": "massiv_06_eiger_moench_jungfrau", "ziel": "Kranzberg", "start": "Konkordiahütte (SAC)", "gletscher": true},
+   "15": {"karte": "massiv_06_eiger_moench_jungfrau", "route": "ROUTE_MOENCH_EAST_RIDGE_SOUTH_ARM_NORMAL_ROUTE"},
+   "16": {"karte": "massiv_06_eiger_moench_jungfrau"},
+   "17": {"karte": "massiv_06_eiger_moench_jungfrau", "route": "ROUTE_MOENCH_EAST_RIDGE_SOUTH_ARM_NORMAL_ROUTE"},
+   "17b": {"karte": "massiv_06_eiger_moench_jungfrau", "route": "ROUTE_EIGER_MITTELLEGI_RIDGE_EIGER_TRAVERSE"}
+  },
+  "Norditalien": {
+   "7": {"karte": "massiv_08_dolomiten_marmolada", "ziel": "Secëda - Monte Seceda", "hoehenmeter": 450, "berg": "Seceda"},
+   "11": {"karte": "massiv_08_dolomiten_marmolada", "route": "ROUTE_SASS_RIGAIS_WEST_SOUTH_VIA_FERRATA_NORMAL_ROUTE"},
+   "12": {"karte": "massiv_08_tre_cime", "route": "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_GRANDE_NORMAL_ROUTE"},
+   "13": {"karte": "massiv_08_dolomiten_marmolada", "route": "ROUTE_MARMOLADA_NORTH_GLACIER_NORMAL_ROUTE"},
+   "15": {"karte": "massiv_35_gran_paradiso", "route": "ROUTE_GRAN_PARADISO_NORMAL_VITTORIO_EMANUELE_II"},
+   "16": {"karte": "massiv_08_tre_cime"},
+   "17": {"karte": "massiv_27_ortler_adamello_brenta", "route": "ROUTE_MONTE_CEVEDALE_NORMAL_ROUTE_FROM_RIFUGIO_CASATI"},
+   "17b": {"karte": "massiv_27_ortler_adamello_brenta", "route": "ROUTE_ORTLER_HINTERGRAT"}
+  },
+  "Französische Alpen": {
+   "7": {"karte": "massiv_05_mont_blanc", "ziel": "Aiguillette des Posettes", "hoehenmeter": 450},
+   "11": {"karte": "massiv_05_mont_blanc", "ziel": "Mont Rogneux", "hoehenmeter": 900},
+   "12": {"karte": "massiv_05_mont_blanc", "ziel": "Aiguille de l'M", "hoehenmeter": 550},
+   "13": {"karte": "massiv_05_mont_blanc", "route": "MM_NEU_AIGUILLE_DU_TOUR_NORMALWEG_COL_SUPERIEUR_DU_TOUR"},
+   "15": {"karte": "massiv_05_mont_blanc", "route": "ROUTE_MONT_BLANC_DU_TACUL_NORMAL_ROUTE_FROM_COL_DU_MIDI"},
+   "16": {"karte": "massiv_05_mont_blanc"},
+   "17": {"karte": "massiv_05_mont_blanc", "route": "MM_NEU_AIGUILLE_DU_TOUR_NORMALWEG_COL_SUPERIEUR_DU_TOUR"},
+   "17b": {"karte": "massiv_05_mont_blanc", "route": "ROUTE_MONT_BLANC_BRENVA_SPUR"}
+  },
+  "Rockies": {
+   "7": {"karte": "massiv_76_front_range", "ziel": "Estes Cone", "hoehenmeter": 400},
+   "11": {"karte": "massiv_76_front_range", "ziel": "Hallett Peak", "hoehenmeter": 900},
+   "12": {"karte": "massiv_148_eldorado_flatirons", "route": "MM_NEU_FLATIRONS_STANDARD_EAST_FACE"},
+   "13": {"karte": "massiv_76_front_range", "ziel": "Taylor Peak", "start": "Andrews Creek", "gletscher": true},
+   "15": {"karte": "massiv_76_front_range", "route": "ROUTE_LONGS_PEAK_KEYHOLE_ROUTE"},
+   "16": {"karte": "massiv_76_front_range"},
+   "17": {"karte": "massiv_77_teton_range", "route": "ROUTE_GRAND_TETON_NORTH_RIDGE"}
+  },
+  "Kalifornien": {
+   "7": {"karte": "massiv_39_tuolumne", "ziel": "Lembert Dome", "hoehenmeter": 250},
+   "11": {"karte": "massiv_09_yosemite", "route": "MM_NEU_HALF_DOME_CABLE_ROUTE"},
+   "12": {"karte": "massiv_132_tahquitz", "route": "ROUTE_TAHQUITZ_ROCK_THE_TROUGH"},
+   "13": {"karte": "massiv_38_temple_crag", "ziel": "Mount Sill", "start": "Sam Mack Meadow", "gletscher": true},
+   "14": {"karte": "massiv_09_yosemite", "route": "MM_NEU_MIDDLE_CATHEDRAL_KAT_WALK"},
+   "15": {"karte": "massiv_38_mount_whitney", "route": "ROUTE_MOUNT_WHITNEY_MOUNT_WHITNEY_TRAIL"},
+   "16": {"karte": "massiv_09_yosemite"},
+   "17": {"karte": "massiv_09_yosemite", "route": "ROUTE_HALF_DOME_REGULAR_NORTHWEST_FACE"}
+  }
+ },
+ "klettergaerten": {
+  "Berchtesgaden": {"karte": "massiv_18_kaisergebirge", "ziel": "Stripsenjochhaus", "klettergarten": true, "berg": "Stripsenjoch", "im_text": [ "the rocks at the Stripsenjoch", "die Felsen am Stripsenjoch" ]},
+  "Kufstein": {"karte": "massiv_18_kaisergebirge", "ziel": "Stripsenjochhaus", "klettergarten": true, "berg": "Stripsenjoch", "im_text": [ "the rocks at the Stripsenjoch", "die Felsen am Stripsenjoch" ]},
+  "Garmisch": {"karte": "massiv_16_wetterstein_und_karwendel", "ziel": "Oberreintalhütte", "klettergarten": true, "im_text": [ "the Oberreintal", "das Oberreintal" ]},
+  "Nürnberg": {"karte": "massiv_48_fraenkische_schweiz", "ziel": "Röthelfels", "klettergarten": true, "im_text": [ "the Röthelfels", "der Röthelfels" ]},
+  "Wien": {"karte": "massiv_158_peilstein", "ziel": "Peilsteinhaus", "klettergarten": true, "berg": "Peilstein", "im_text": [ "the Peilstein", "der Peilstein" ]},
+  "Grindelwald": {"karte": "massiv_06_eiger_moench_jungfrau", "ziel": "Simelistock", "klettergarten": true, "berg": "Engelhörner", "im_text": [ "the Engelhörner", "die Engelhörner" ]},
+  "Zermatt": {"karte": "massiv_07_matterhorn", "ziel": "Riffelhorn", "klettergarten": true, "im_text": [ "the Riffelhorn", "das Riffelhorn" ]},
+  "Zürich": {"karte": "massiv_32_alpstein", "ziel": "Kreuzberge", "klettergarten": true, "im_text": [ "the Kreuzberge", "die Kreuzberge" ]},
+  "Bozen": {"karte": "massiv_08_dolomiten_marmolada", "ziel": "Pitla Cir - Kleine Cirspitze - Cir V", "klettergarten": true, "berg": "Cirspitzen", "im_text": [ "the Cirspitzen", "die Cirspitzen" ]},
+  "Cortina": {"karte": "massiv_08_tre_cime", "ziel": "Rifugio Cinque Torri", "klettergarten": true, "berg": "Cinque Torri", "im_text": [ "the Cinque Torri", "die Cinque Torri" ]},
+  "Lecco": {"karte": "massiv_37_grigna_und_resegone", "ziel": "Rifugio Rosalba", "klettergarten": true, "berg": "Grignetta", "im_text": [ "the Grignetta", "die Grignetta" ]},
+  "Turin": {"karte": "massiv_35_gran_paradiso", "ziel": "Rifugio Vittorio Emanuele II", "klettergarten": true, "berg": "Gran Paradiso", "im_text": [ "the rocks below Gran Paradiso", "die Felsen unter dem Gran Paradiso" ]},
+  "Chamonix": {"karte": "massiv_05_mont_blanc", "ziel": "Montenvers (Bergbahnstation)", "klettergarten": true, "berg": "Montenvers", "im_text": [ "the rocks at Montenvers", "die Felsen am Montenvers" ]},
+  "Grenoble": {"karte": "massiv_34_vercors_und_chartreuse_dent_de_crolles", "ziel": "Dent de Crolles", "klettergarten": true, "im_text": [ "the Dent de Crolles", "die Dent de Crolles" ]},
+  "Denver": {"karte": "massiv_148_eldorado_flatirons", "ziel": "Wind Tower", "klettergarten": true, "berg": "Eldorado Canyon", "im_text": [ "Eldorado Canyon", "der Eldorado Canyon" ]},
+  "Los Angeles": {"karte": "massiv_132_tahquitz", "ziel": "Suicide Rock", "klettergarten": true, "im_text": [ "Suicide Rock", "der Suicide Rock" ]},
+  "San Francisco": {"karte": "massiv_09_yosemite", "ziel": "Camp 4 (Zeltplatz der Kletterer)", "klettergarten": true, "berg": "Camp 4", "im_text": [ "the rocks at Camp 4", "die Felsen am Camp 4" ]},
+  "Bishop": {"karte": "massiv_38_temple_crag", "ziel": "Third Lake", "klettergarten": true, "berg": "Temple Crag", "im_text": [ "the rocks below Temple Crag", "die Felsen unter dem Temple Crag" ]},
+  "München": {"karte": "massiv_18_kaisergebirge", "ziel": "Stripsenjochhaus", "klettergarten": true, "berg": "Stripsenjoch", "im_text": [ "the rocks at the Stripsenjoch", "die Felsen am Stripsenjoch" ]},
+  "Salzburg": {"karte": "massiv_18_kaisergebirge", "ziel": "Stripsenjochhaus", "klettergarten": true, "berg": "Stripsenjoch", "im_text": [ "the rocks at the Stripsenjoch", "die Felsen am Stripsenjoch" ]},
+  "Innsbruck": {"karte": "massiv_16_wetterstein_und_karwendel", "ziel": "Oberreintalhütte", "klettergarten": true, "im_text": [ "the Oberreintal", "das Oberreintal" ]}
+ },
+ "neue_route": {"Bayern": {"schwer": [["massiv_16_wetterstein_und_karwendel", "MM_NEU_SCHUSSELKARSPITZE_LEICHTESTER_WEG"], ["massiv_16_wetterstein_und_karwendel", "MM_NEU_GRUBENKARSPITZE_ALTE_NORDOSTWAND"]], "leicht": [["massiv_19_berchtesgadener_alpen", "MM_NEU_WATZMANN_WIEDERROUTE"], ["massiv_19_berchtesgadener_alpen", "ROUTE_HOCHKALTER_WEST_FLANK_VIA_KALTERGRABEN_FIRST_ASCENT_ROUTE"]]}, "Österreich": {"schwer": [["massiv_18_kaisergebirge", "MM_NEU_TOTENKIRCHL_PIAZ"], ["massiv_18_kaisergebirge", "MM_NEU_KLEINE_HALT_HERZOGKANTE"]], "leicht": [["massiv_18_kaisergebirge", "MM_NEU_PREDIGTSTUHL_DUELFER_WESTWANDL"], ["massiv_18_kaisergebirge", "MM_NEU_TOTENKIRCHL_LEUCHS_OSTWAND"], ["massiv_18_kaisergebirge", "MM_NEU_KLEINE_HALT_ALTE_NORDWESTWAND"], ["massiv_18_kaisergebirge", "ROUTE_KLEINE_HALT_ENZENSPERGER_ROUTE"]]}, "Schweiz": {"schwer": [["massiv_06_eiger_moench_jungfrau", "MM_NEU_WETTERHORN_NORDOSTWAND_1945"], ["massiv_06_eiger_moench_jungfrau", "ROUTE_WETTERHORN_SOUTH_FACE"]], "leicht": [["massiv_32_alpstein", "MM_NEU_ALTMANN_ALTE_SUEDWAND"], ["massiv_32_alpstein", "MM_NEU_HUNDSTEIN_SUEDOSTKANTE"]]}, "Norditalien": {"schwer": [["massiv_08_dolomiten_marmolada", "ROUTE_LANGKOFEL_NORTHEAST_FACE_PICHL_ROUTE"], ["massiv_08_dolomiten_marmolada", "ROUTE_ROSENGARTENSPITZE_EAST_FACE_DIMAI_ROUTE"], ["massiv_08_dolomiten_marmolada", "ROUTE_MARMOLADA_SOUTH_FACE_TOMASSON_ROUTE"]], "leicht": [["massiv_08_dolomiten_marmolada", "MM_NEU_CIMON_DELLA_PALA_SUEDWAND_1893"]]}, "Französische Alpen": {"schwer": [["massiv_05_mont_blanc", "ROUTE_AIGUILLE_DU_DRU_GRAND_DRU_NORMAL_ROUTE"]], "leicht": [["massiv_05_mont_blanc", "ROUTE_AIGUILLE_DU_TOUR_AR_TE_DE_LA_TABLE"], ["massiv_05_mont_blanc", "ROUTE_AIGUILLE_DU_MOINE_NORMAL_ROUTE"], ["massiv_05_mont_blanc", "MM_NEU_MONT_V_LAN_WESTGRAT_MURITH_1779"]]}, "Rockies": {"schwer": [["massiv_76_front_range", "ROUTE_LONGS_PEAK_NORTH_FACE_CABLES_ROUTE"]], "leicht": [["massiv_76_front_range", "MM_NEU_LONGS_KEPLINGER_COULOIR"]]}, "Kalifornien": {"schwer": [["massiv_09_yosemite", "MM_NEU_EL_CAPITAN_EAST_LEDGES"]], "leicht": [["massiv_09_yosemite", "MM_NEU_MIDDLE_CATHEDRAL_KAT_WALK"]]}},
+ "auswahl_mit_14": {"Bayern": {"massiv_19_berchtesgadener_alpen": ["ROUTE_HOCHKALTER_SCHONER_FLECK_ROTPALFEN_KLEINKALTER_NORMAL_ROUTE", "ROUTE_HOCHKALTER_WEST_FLANK_VIA_KALTERGRABEN_FIRST_ASCENT_ROUTE", "ROUTE_WATZMANN_WATZMANN_TRAVERSE"], "massiv_16_wetterstein_und_karwendel": ["ROUTE_ALPSPITZE_OSTGRAT_NORMAL_ALPINE_ROUTE", "MM_NEU_BIRKKARSPITZE_BRENDELSTEIG"]}, "Österreich": {"massiv_18_kaisergebirge": ["ROUTE_KLEINE_HALT_ENZENSPERGER_ROUTE", "ROUTE_KLEINE_HALT_KAISERSCHUETZENSTEIG_NORMAL_ROUTE"], "massiv_16_wetterstein_und_karwendel": ["MM_NEU_BIRKKARSPITZE_BRENDELSTEIG", "MM_NEU_LAMSENSPITZE_LEICHTESTER_WEG", "MM_NEU_GRUBENKARSPITZE_NORDPFEILER"]}, "Schweiz": {"massiv_32_alpstein": ["MM_NEU_SAENTIS_LISENGRAT", "MM_NEU_SAENTIS_NASENLOECHER", "MM_NEU_SAENTIS_CHAMMHALDE", "MM_NEU_HUNDSTEIN_LEICHTESTER_WEG"]}, "Norditalien": {"massiv_08_dolomiten_marmolada": ["ROUTE_ROSENGARTENSPITZE_NORMAL_ROUTE", "ROUTE_KESSELKOGEL_EAST_FACE_VIA_FERRATA_ANTERMOIA_PASS", "ROUTE_PIZ_BO_NORMAL_ROUTE_FROM_PORDOI_BO_H_TTE"], "massiv_08_tre_cime": ["ROUTE_TOFANA_DI_ROZES_NORTHEAST_FLANK_NORMAL_ROUTE", "MM_NEU_CIMA_SCOTONI_LEICHTESTER_WEG"]}, "Französische Alpen": {"massiv_05_mont_blanc": ["ROUTE_TOUR_RONDE_NORMAL_ROUTE_VIA_COL_FRESHFIELD", "MM_NEU_MONT_V_LAN_WESTGRAT_MURITH_1779", "ROUTE_MONT_DOLENT_SOUTH_NORMAL_ROUTE", "ROUTE_AIGUILLE_DU_TOUR_AR_TE_DE_LA_TABLE", "ROUTE_AIGUILLE_D_ARGENTI_RE_GLACIER_DU_MILIEU_WSW_FLANK_NORMAL_ROUTE"]}, "Rockies": {"massiv_76_front_range": ["ROUTE_LONGS_PEAK_LOFT_ROUTE", "MM_NEU_LONGS_KEPLINGER_COULOIR"]}, "Kalifornien": {"massiv_09_yosemite": ["MM_NEU_MIDDLE_CATHEDRAL_KAT_WALK"]}}
+}

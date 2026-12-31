@@ -1,0 +1,142 @@
+{
+ "stand": "v340, P241 bis P243, Startwerte",
+ "grenze_jahre": 3,
+ "fuehrung_noetig": {
+  "tour ohne Expedition": 0,
+  "kleine Expedition": 4,
+  "Belagerung": 7
+ },
+ "traut_sich": {
+  "selbstsicher": -1,
+  "geborener anführer": -1,
+  "unsicher": 1
+ },
+ "je_fehlender_schritt_jahre": 1,
+ "ansehen_je_jahr": "Schnitt der letzten drei Jahre",
+ "beides_geht": {
+  "selbst": [
+   "geborener anführer",
+   "unabhängig",
+   "kontrollierend",
+   "hat dort eine eigene neue Route im Kopf"
+  ],
+  "mit": [
+   "teamspieler",
+   "gesellig",
+   "unsicher",
+   "Führung reicht nur knapp oder gar nicht"
+  ],
+  "gleichstand": "was schneller geht"
+ },
+ "alpinstil_block": {
+  "denkbar_bis_hoeher_als_hoechster": 350,
+  "hoechster_1963": {
+   "berg": "Skil Brum",
+   "hoehe": 7410,
+   "jahr": 1957
+  }
+ },
+ "team": {
+  "_": "P243. So viele, wie man braucht: kleinstes Team im gewählten Stil, dessen Plan höchstens ein Zehntel länger dauert als mit der besten Größe",
+  "laenger_hoechstens": 1.1,
+  "grenzen": {
+   "allein": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "alpinstil": [
+    2,
+    4,
+    0,
+    2
+   ],
+   "selbstständig": [
+    1,
+    6,
+    0,
+    0
+   ],
+   "unterstützt": [
+    2,
+    8,
+    1,
+    12
+   ],
+   "belagerung": [
+    8,
+    20,
+    13,
+    40
+   ]
+  },
+  "reserve_ab_stil": [
+   "belagerung"
+  ],
+  "extra_nur": [
+   "wer mehr zahlt, als er kostet (Gast, eigenes Team)",
+   "ein Freund ab Sympathie 68, bei Geselligen und Treuen zwei",
+   "wen ein Geldgeber verlangt"
+  ],
+  "stil_ohne_vorliebe": "der Stil, mit dem der Berg oder ein gleich hoher zuletzt geschafft wurde",
+  "nicht_voll": [
+   "einen Pro bezahlen",
+   "einen Stil kleiner",
+   "mit weniger Leuten länger, wenn Saison und Urlaub reichen",
+   "ein Jahr verschieben"
+  ],
+  "alpinstil_und_alpen_braucht": 2,
+  "reserve_anteil": {
+   "waghalsig": 0.25,
+   "sonst": 0.5,
+   "vorsichtig": 0.75
+  },
+  "belagerung_fuellt_auf_bis": {
+   "kletterer": 20,
+   "wer": "zahlt mindestens seine Selbstkosten und ist gut genug"
+  },
+  "echt": {
+   "Everest 1953": [
+    10,
+    28
+   ],
+   "K2 1954": [
+    11,
+    10
+   ],
+   "Everest 1963": [
+    19,
+    37
+   ],
+   "Everest 1978": [
+    11,
+    20
+   ]
+  },
+  "posten_im_basislager": {
+   "gilt_fuer": [
+    "belagerung"
+   ],
+   "zusaetzlich_zu_den_kletterern": true,
+   "posten": {
+    "funk": "Leiter, wenn er nicht klettert, sonst die beste Führung unter denen, die unten bleiben",
+    "beobachter": "beste Risikoeinschätzung",
+    "arzt": "P120"
+   },
+   "besetzt_solange": "eine Gruppe über dem Basislager ist",
+   "ersatz": "ein Kletterer, der gerade ausruht",
+   "kosten_je_kopf": "Selbstkosten (P149)",
+   "kleinere_stile": "wer gerade unten ausruht, sonst keiner"
+  },
+  "echt_mit_basislager": {
+   "K2 1954": "11 Kletterer, Arzt, Kameramann, 4 Forscher und der Leiter am Funk im Basislager, zusammen 18"
+  },
+  "logik": {
+   "alpinstil": "so leicht wie möglich, zwei bis vier, keine Reserve. Zuerst die Freunde, die gut genug sind und wollen, ohne solche ein Partner. In steilem Fels und Eis lieber zwei oder vier (zwei Seilschaften), drei dauern 1,3-mal so lang. Wo Spalten und tiefer Schnee überwiegen, lieber drei oder vier",
+   "selbstständig": "zuerst die Leute, sie machen alles selbst",
+   "unterstützt": "wie selbstständig, zuerst die Leute (auch ohne Chef, P182), dann so viele Hochträger wie noch fehlen, mehr Freunde bis zur Grenze willkommen",
+   "belagerung": "zuerst der Plan, dann die Leute dafür, mit Reserve und Posten im Basislager"
+  }
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "quelle": "P274, Startwerte",
+ "leiter_nimmt_frau_mit": {
+  "plus_3": [
+   "feminist"
+  ],
+  "plus": [
+   "visionär",
+   "anpassungsfähig",
+   "vertrauensvoll",
+   "mitfühlend",
+   "unabhängig"
+  ],
+  "minus": [
+   "starr",
+   "stur",
+   "misstrauisch",
+   "egoistisch",
+   "kontrollierend"
+  ],
+  "kennt_sie_gut_ab_sympathie_68": 1,
+  "feminist_im_team_redet_ihm_zu": 1,
+  "braucht_grosse_expedition": {
+   "1963": 2,
+   "1975": 1,
+   "1985": 0,
+   "2000": null
+  },
+  "kleine_tour": -1,
+  "leiterin": "immer",
+  "staatskader": "nur das Können zählt",
+  "fehlt_ein_punkt": "bietet das Basislager an",
+  "verein": "der Organisator entscheidet nach derselben Regel"
+ },
+ "feminist": {
+  "leiter_bleibt_beim_nein_sympathie": -5,
+  "abgelehnte_sympathie": -5
+ },
+ "frauenexpedition": {
+  "leiterin_fuehrung_ab": 4,
+  "anlass": [
+   "es ist ihr Traum oder Ziel (P216)",
+   "in den letzten drei Jahren abgelehnt und feminist, ehrgeizig, entschlossen oder geborener anführer"
+  ],
+  "team": "nur Kletterinnen, auch aus anderen Ländern",
+  "mindestens": 3,
+  "hochtraeger": "auch Männer",
+  "geld": [
+   "Stiftung (P252)",
+   "Team",
+   "Buch, Film, Zeitung (P142)",
+   "Verein nach derselben Latte",
+   "ab 1980 Förderer für Frauen (P155)"
+  ],
+  "nicht_genug_leute": "ein Jahr später noch einmal"
+ }
+}

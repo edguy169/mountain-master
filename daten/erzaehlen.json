@@ -1,0 +1,191 @@
+{
+ "stand": "v335, P238 bis P240, Startwerte",
+ "wer_erzaehlt_was": {
+  "sympathie_ab": 50,
+  "enge_freunde_ab": 68,
+  "nur_enge_freunde": [
+   "egoistisch",
+   "wetteifernd"
+  ],
+  "darunter": "nur tödliche Gefahren",
+  "hat_dort_selbst_etwas_erstes_vor": "nur tödliche Gefahren, alles andere nur im Tausch",
+  "warnt_nicht": "gefühlskalt und hat dort selbst etwas vor",
+  "tausch": [
+   "er darf mit (P234, P235)",
+   "Wissen über ein eigenes Ziel von ihm"
+  ]
+ },
+ "spanne": {
+  "erzaehlt": "eine Stufe schlechter als beim Erzähler",
+  "neu": "was zu beiden passt",
+  "engste_vom_hoerensagen": 1,
+  "passt_nichts_zusammen": {
+   "glaubt_ihm_ab_vertrauen": 50,
+   "sonst": "bleibt bei der eigenen"
+  }
+ },
+ "luegen": {
+  "punkte_schwerer": 2,
+  "erkannt_ab_abweichung": 2,
+  "nur_wenn_er_selbst_dort_war": true,
+  "wer": "siehe trickst"
+ },
+ "vorwurf_wirkt_nur": "wenn er auch dann schlimm ist, wenn man ihn glaubt",
+ "zum_ueberleben": "Flaschen, Essen und Zelt anderer zu benutzen ist nie ein Vorwurf",
+ "auspacken": {
+  "sofort": [
+   "treu",
+   "verantwortungsbewusst",
+   "mitfühlend"
+  ],
+  "spaeter_sympathie_unter": 30,
+  "spaeter_ab_alter": 60,
+  "geprueft": "jedes Jahr am 1. Januar"
+ },
+ "folge": {
+  "gelogen": "egoistisch gehandelt",
+  "am_berg": "Wort gebrochen",
+  "am_berg_jemand_fast_tot": "Schlecht geführt, jemand fast tot"
+ },
+ "trickst": {
+  "_": "P240, gebaut wie Hält er sich daran? (P177). Er macht es, wenn Versuchung größer ist als Anstand plus Schwere",
+  "anstand": {
+   "immer": 36,
+   "sympathie_je_5_ueber_50": 1,
+   "treu": 10,
+   "verantwortungsbewusst": 10,
+   "mitfühlend": 10,
+   "teamspieler": 10,
+   "diszipliniert": 5,
+   "bescheiden": 5,
+   "egoistisch": -8,
+   "gefühlskalt": -10,
+   "verantwortungslos": -10
+  },
+  "versuchung": {
+   "gross": 12,
+   "traum": 20,
+   "rivale_will_dasselbe": 6,
+   "wetteifernd": 8,
+   "ehrgeizig": 6,
+   "stolz": 4,
+   "war_oben_oder_drama": 10,
+   "lebt_davon": 10
+  },
+  "schwere": {
+   "plan verheimlichen": -20,
+   "falsches erzählen": 0,
+   "gegen die absprache": 4,
+   "opfer beschuldigen": 14,
+   "trotzdem veröffentlichen": 4
+  },
+  "versuchung_nur_veroeffentlichen": {
+   "stur": 5,
+   "streitlustig": 5,
+   "unabhängig": 5,
+   "_": "P297"
+  }
+ },
+ "spieler": {
+  "gegen_die_eigene_art_kostet_verfassung": 10,
+  "plan_nur_geheim_bis": "Genehmigung erteilt",
+  "beschuldigen_nur": "Leute, die auf der Tour dabei waren, und nur zu etwas, das dort passiert ist"
+ },
+ "rechte": {
+  "quelle": "P53 und P294",
+  "schlagzeile": "bekommt immer jeder",
+  "stufen": {
+   "alles dem Leiter": {
+    "andere": []
+   },
+   "erst der Leiter": {
+    "andere_sofort": [
+     "interviews"
+    ],
+    "andere_nach_jahren": {
+     "1": [
+      "vorträge",
+      "buch",
+      "film"
+     ]
+    }
+   },
+   "jeder alles": {
+    "andere_sofort": [
+     "interviews",
+     "vorträge",
+     "buch",
+     "film"
+    ]
+   }
+  },
+  "festgelegt": "beim Planen zusammen mit dem Geld, vor den Einladungen",
+  "normal": {
+   "geschichte vorab verkauft": "alles dem Leiter",
+   "verein, staat, großer leiter": "erst der Leiter",
+   "freunde": "jeder alles"
+  },
+  "strenger": [
+   "egoistisch",
+   "kontrollierend",
+   "misstrauisch"
+  ],
+  "lockerer": [
+   "teamspieler",
+   "bescheiden"
+  ],
+  "wichtig_fuer": [
+   "stolz",
+   "ehrgeizig",
+   "lebt davon"
+  ],
+  "gegenangebot": 1,
+  "leiter_bleibt_hart": "sagt ab, außer beim Lebenstraum",
+  "gibt_nach": "wenn er ihn für die schwerste Stelle braucht oder ab Sympathie 68, außer die Geschichte ist schon verkauft",
+  "bruch": {
+   "ruhm": "behält er",
+   "geld": "geht an den Leiter",
+   "beziehung": "Wort gebrochen"
+  }
+ },
+ "vermarktung_der_anderen": {
+  "quelle": "P293",
+  "plus": [
+   "stolz",
+   "gesellig",
+   "ehrgeizig"
+  ],
+  "minus": [
+   "verschlossen",
+   "bescheiden"
+  ],
+  "lebt_davon_oder_will_es": "alles, was man ihm anbietet",
+  "mehr_plus": [
+   "interviews",
+   "vorträge",
+   "buch"
+  ],
+  "gleich": [
+   "interviews"
+  ],
+  "mehr_minus": "nur die Schlagzeile, außer er braucht das Geld",
+  "zeit": "nur wenn die Tage frei sind"
+ },
+ "ehrung": {
+  "quelle": "P292",
+  "hall_of_fame": {
+   "ab_lebenswerk": 2000,
+   "verfassung": 10,
+   "hoert_zu_wie_ansehen": 3000
+  },
+  "preis": {
+   "ab_lebenswerk": 1000,
+   "verfassung": 5,
+   "hoert_zu_wie_ansehen": 1000
+  },
+  "ruhm": "Lebenswerk geteilt durch 10 mal Vermarktung, einmal, beim zweiten nur der Unterschied",
+  "tueren": "fürs ganze Leben",
+  "ansehen": 0,
+  "wann": "Januar-Ausgabe der Fachzeitung"
+ }
+}

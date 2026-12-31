@@ -1,0 +1,156 @@
+{
+ "stand": "v353, P249 bis P254, Startwerte",
+ "wer_fragt": {
+  "foerderer": "er selbst meldet sich, wenn ein Platz frei ist",
+  "firma": "sie meldet sich",
+  "verein": "plant selbst, der Organisator fragt Leute",
+  "staat": "schickt seinen Kader",
+  "stiftung": "man stellt einen Antrag bis 31.1. oder 30.9.",
+  "medien": {
+   "vor der Tour": "man bietet an, ab Ruhm 2000 fragen sie selbst",
+   "nach der Tour": "Interviews und Werbung melden sich, Buch und Vorträge macht man selbst"
+  },
+  "bank": "man fragt"
+ },
+ "reihenfolge": [
+  "Erspartes und Beitrag von Förderer oder Firma",
+  "Stiftung",
+  "im Team teilen bis zu den Selbstkosten",
+  "Buch, Film oder Exklusivrechte",
+  "Gast, höchstens zwei",
+  "den Rest teilen",
+  "Kredit (P220)",
+  "kleiner, verschieben oder absagen (P247)"
+ ],
+ "verein_vorgabe": {
+  "wann": "im Januar, wenn kein Projekt läuft",
+  "prestige": "Bergwert mal Rekord (P127)",
+  "rekord": {
+   "unbestiegen": 5,
+   "neue Linie": 3,
+   "erste Wiederholung": 2,
+   "schon oft gemacht": 1
+  },
+  "bezahlbar_in_jahren": 3,
+  "gewaehlt_unter_den_besten": 5,
+  "gleich_viel_wert": "Vorgabe bleibt offen, der Organisator sucht sich den Berg aus",
+  "organisator_bestimmt": [
+   "Route",
+   "Stil",
+   "Leute",
+   "Termin"
+  ],
+  "organisator_haelt_es_fuer_unmoeglich": "Verein nimmt das nächste Ziel"
+ },
+ "stiftungen": {
+  "laender": {
+   "USA": "Neues",
+   "Österreich": "Neues",
+   "Großbritannien": "Neues",
+   "Japan": "Höhe",
+   "Schweiz": "Höhe",
+   "Deutschland": "Talente",
+   "Frankreich": "Talente",
+   "Italien": "Große Wände"
+  },
+  "budget_im_jahr": 50000,
+  "termine": [
+   "01-31",
+   "09-30"
+  ],
+  "anteil": [
+   0.1,
+   0.3
+  ],
+  "hoechstens": 5000,
+  "je_tour": 1,
+  "jemand_im_team_aus_dem_land": true,
+  "nein": {
+   "fokus passt nicht": true,
+   "plan nicht fertig": [
+    "Berg",
+    "Route",
+    "Termin",
+    "Team",
+    "Kosten"
+   ],
+   "verein_oder_staat_bezahlt_schon": true,
+   "abgesagt_ohne_grund_in_jahren": 2,
+   "zu_weit_ab_schritten": 6
+  },
+  "talente": {
+   "unter_jahren": 25,
+   "anteil_im_team": 0.5
+  },
+  "egal": [
+   "Ansehen",
+   "früher gescheitert"
+  ],
+  "woher_sie_es_weiss": "Nur Öffentliches: Chronik des Teams, Höhe des Bergs und die Stufe der bekannten Wege dort. Bei neuer Linie zählt der leichteste bekannte Weg und ein Schritt für das, was noch niemand geschafft hat"
+ },
+ "angebote": {
+  "_": "P253",
+  "helfen_nur": [
+   "förderer",
+   "stiftung"
+  ],
+  "wollen_etwas": [
+   "firma",
+   "verlag",
+   "film",
+   "zeitung",
+   "werbung"
+  ],
+  "firma_will_tage_im_jahr": {
+   "szene": 10,
+   "extern": 20
+  },
+  "mag_das_nicht": [
+   "unabhängig",
+   "verschlossen",
+   "ohne ehrgeiz"
+  ],
+  "eins_davon": "nur, wenn das Geld für sein großes Ziel sonst nicht reicht",
+  "ab_zwei": "nie",
+  "mehrere_gleicher_art": "das mit mehr Geld im Jahr, bei gleich viel das längere"
+ },
+ "buch": {
+  "_": "P254",
+  "schreibtage": 80,
+  "seiten": 300,
+  "abend_zaehlt": "wie beim Training (P55), Lehrer 1/2, einfache Arbeit und Ingenieur 1/3, Arzt, Anwalt, Bau und Saison 1/8",
+  "frist_jahre": 3,
+  "lesungen": {
+   "in_monaten": 6,
+   "nach_vorschuss_bis": [
+    [
+     2500,
+     1
+    ],
+    [
+     5000,
+     2
+    ],
+    [
+     10000,
+     3
+    ],
+    [
+     20000,
+     4
+    ]
+   ],
+   "darueber": 5,
+   "tage_je_lesung": 1,
+   "bezahlt_ab_ruhm": 300,
+   "honorar": "wie ein Vortrag, ein Sechzigstel vom Wert der Tour",
+   "darunter": "nur die Reise"
+  },
+  "nicht_gemacht": "nächster Vertrag eine Stufe schlechter, Verletzung entschuldigt",
+  "film": "dieselben Auftritte, Vorführungen statt Lesungen, kein Schreiben",
+  "unterwegs": {
+   "basislager und schiff, freier Tag": 0.5
+  },
+  "freier_tag_aufteilen": "auf zwei Sachen, beide zählen halb (P77)"
+ }
+}

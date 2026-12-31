@@ -1,0 +1,324 @@
+{
+ "stand": "v196, P160, Startwerte",
+ "jahre": [
+  1963,
+  1970,
+  1980,
+  1990,
+  2000,
+  2010
+ ],
+ "stufen": {
+  "reich": {
+   "lohn": 1.2,
+   "leben": 1.2
+  },
+  "normal": {
+   "lohn": 1,
+   "leben": 1
+  },
+  "mittel": {
+   "lohn": 0.75,
+   "leben": 0.85
+  },
+  "niedrig": {
+   "lohn": 0.5,
+   "leben": 0.65
+  },
+  "arm": {
+   "lohn": 0.35,
+   "leben": 0.5
+  },
+  "staat": {
+   "gehalt_m_im_monat": 900,
+   "leben": 1
+  }
+ },
+ "laender": {
+  "USA": [
+   "reich",
+   "reich",
+   "reich",
+   "reich",
+   "reich",
+   "reich"
+  ],
+  "Schweiz": [
+   "reich",
+   "reich",
+   "reich",
+   "reich",
+   "reich",
+   "reich"
+  ],
+  "Norwegen": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "reich",
+   "reich"
+  ],
+  "Deutschland": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "Österreich": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "Frankreich": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "Großbritannien": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "Schweden": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "Kanada": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "Australien": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "Neuseeland": [
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "Italien": [
+   "mittel",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "Japan": [
+   "mittel",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "Spanien": [
+   "niedrig",
+   "mittel",
+   "mittel",
+   "mittel",
+   "normal",
+   "normal"
+  ],
+  "Slowenien": [
+   "mittel",
+   "mittel",
+   "mittel",
+   "mittel",
+   "mittel",
+   "mittel"
+  ],
+  "Argentinien": [
+   "mittel",
+   "mittel",
+   "mittel",
+   "niedrig",
+   "mittel",
+   "mittel"
+  ],
+  "Chile": [
+   "mittel",
+   "mittel",
+   "mittel",
+   "niedrig",
+   "mittel",
+   "mittel"
+  ],
+  "Südkorea": [
+   "arm",
+   "niedrig",
+   "niedrig",
+   "mittel",
+   "mittel",
+   "normal"
+  ],
+  "Tschechien": [
+   "staat",
+   "staat",
+   "staat",
+   "mittel",
+   "mittel",
+   "mittel"
+  ],
+  "Slowakei": [
+   "staat",
+   "staat",
+   "staat",
+   "mittel",
+   "mittel",
+   "mittel"
+  ],
+  "Polen": [
+   "staat",
+   "staat",
+   "staat",
+   "niedrig",
+   "niedrig",
+   "mittel"
+  ],
+  "Russland": [
+   "staat",
+   "staat",
+   "staat",
+   "niedrig",
+   "niedrig",
+   "mittel"
+  ],
+  "Kasachstan": [
+   "staat",
+   "staat",
+   "staat",
+   "niedrig",
+   "niedrig",
+   "mittel"
+  ],
+  "Georgien": [
+   "staat",
+   "staat",
+   "staat",
+   "niedrig",
+   "arm",
+   "niedrig"
+  ],
+  "Kirgistan": [
+   "staat",
+   "staat",
+   "staat",
+   "niedrig",
+   "arm",
+   "niedrig"
+  ],
+  "Peru": [
+   "niedrig",
+   "niedrig",
+   "niedrig",
+   "niedrig",
+   "niedrig",
+   "niedrig"
+  ],
+  "Kolumbien": [
+   "niedrig",
+   "niedrig",
+   "niedrig",
+   "niedrig",
+   "niedrig",
+   "niedrig"
+  ],
+  "Ecuador": [
+   "niedrig",
+   "niedrig",
+   "niedrig",
+   "niedrig",
+   "niedrig",
+   "niedrig"
+  ],
+  "Südafrika": [
+   "niedrig",
+   "niedrig",
+   "niedrig",
+   "niedrig",
+   "niedrig",
+   "niedrig"
+  ],
+  "Indien": [
+   "arm",
+   "arm",
+   "arm",
+   "arm",
+   "arm",
+   "arm"
+  ],
+  "Pakistan": [
+   "arm",
+   "arm",
+   "arm",
+   "arm",
+   "arm",
+   "arm"
+  ],
+  "Nepal": [
+   "arm",
+   "arm",
+   "arm",
+   "arm",
+   "arm",
+   "arm"
+  ],
+  "Kenia": [
+   "arm",
+   "arm",
+   "arm",
+   "arm",
+   "arm",
+   "arm"
+  ],
+  "Bolivien": [
+   "arm",
+   "arm",
+   "arm",
+   "arm",
+   "arm",
+   "arm"
+  ],
+  "China": [
+   "staat",
+   "staat",
+   "staat",
+   "staat",
+   "staat",
+   "staat"
+  ],
+  "DDR": [
+   "mittel",
+   "mittel",
+   "mittel"
+  ]
+ }
+}

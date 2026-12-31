@@ -1,0 +1,422 @@
+{
+ "stand": "v370, P255 bis P266, Startwerte",
+ "wegsein": {
+  "monate_im_jahr": 3,
+  "gezaehlt": "die letzten zwölf Monate, nur Zeiten ohne den Partner",
+  "mal": {
+   "unabhängig": 2,
+   "verschlossen": 1.5,
+   "geduldig": 1.25,
+   "treu": 1.25,
+   "gesellig": 0.6,
+   "ängstlich": 0.6,
+   "ungeduldig": 0.8
+  },
+  "mal_sympathie_ab_80": 1.25,
+  "mal_kind_unter_6": 0.5,
+  "darueber_je_monat": "der erste Monat 5, der zweite 10, der dritte 15 und so weiter",
+  "zuhause_je_monat": 1,
+  "zuhause_bis": 80,
+  "ende_unter": "siehe trennung"
+ },
+ "mitkommen": {
+  "frage_ab_wochen_weg": 4,
+  "ja": 6,
+  "nein": -5,
+  "zu_schwer_fuer_ihn": "er fragt gar nicht nach dem Gipfel, sondern nach einem Posten",
+  "versprochen": "Wort gehalten oder gebrochen (P130)",
+  "wer": {
+   "abenteuerlustig": "fast immer",
+   "klettert selbst": "wenn ihn das Ziel reizt",
+   "gesellig": "Basislager",
+   "ängstlich": "nie"
+  },
+  "posten": {
+   "arzt": "Ärztin oder Arzt, wie Überleben 9 (P120)",
+   "funk": "beste Führung",
+   "beobachter": "beste Risikoeinschätzung",
+   "kamera": "Kamerafrau oder Kameramann (P144)"
+  },
+  "kein_aerger_wenn": [
+   "Genehmigung ist voll",
+   "der Leiter sagt Nein",
+   "sie schafft den Anmarsch nicht",
+   "niemand kann auf die Kinder aufpassen"
+  ],
+  "wen_mitbringen": {
+   "leiter oder freunde ohne chef": "jeden, der den Anmarsch schafft",
+   "teilnehmer": [
+    "klettert gut genug für das Team",
+    "Arzt oder Kameramann und der Posten ist frei",
+    "zahlender Gast"
+   ]
+  },
+  "npc": {
+   "chance_je_expedition_mit_basislager": 0.02,
+   "nur": "Partner des Leiters, kein Kind unter 6",
+   "wird": "richtige Figur nach P198, bleibt in der Welt"
+  }
+ },
+ "gefahr": {
+  "stufen": [
+   "normal",
+   "groß",
+   "gefährlich",
+   "wahnsinn"
+  ],
+  "gross_wenn": [
+   "ab 6000 m",
+   "länger als vier Wochen weg",
+   "große Wand, mehrere Tage"
+  ],
+  "gefaehrlich_wenn": [
+   "ab 8000 m",
+   "Berg oder Wand mit mindestens 10 Toten in der Chronik",
+   "groß und im Winter",
+   "groß und allein"
+  ],
+  "wahnsinn_wenn": [
+   "gefährlich und im Winter",
+   "gefährlich und allein",
+   "ohne Seil in einer Wand ab 300 m"
+  ],
+  "ruhig_bis": 2,
+  "plus": [
+   "abenteuerlustig",
+   "waghalsig",
+   "furchtlos"
+  ],
+  "minus": [
+   "ängstlich",
+   "vorsichtig"
+  ],
+  "minus_kind_unter_6": 1,
+  "darueber_sympathie": [
+   5,
+   15,
+   30
+  ],
+  "herunterspielen": {
+   "stufen_weniger": 1,
+   "geht_nicht": [
+    "Bergwert 100",
+    "Vertrauen unter 50",
+    "Partner klettert"
+   ]
+  },
+  "fliegt_auf": [
+   "schwer verletzt",
+   "Toter im Team",
+   "steht in den News"
+  ],
+  "dann": "Wort gebrochen (P130) und der Ärger für die echte Stufe",
+  "vertrauen": {
+   "quelle": "P307, Startwerte",
+   "kennengelernt": "ruhig mindestens bis zu der Stufe, für die man bekannt ist, höchstens bis zur Grenze nach Charakter",
+   "je_touren": 3,
+   "dann_mehr": 1,
+   "zaehlt_wenn": [
+    "Stufe lag über seiner Grenze",
+    "Wahrheit gesagt oder er wusste es schon",
+    "gesund heimgekommen",
+    "niemand im Team gestorben"
+   ],
+   "zurueck_auf_charakter_wenn": [
+    "Lüge fliegt auf",
+    "schwer verletzt",
+    "Toter im Team"
+   ],
+   "kind_unter_6": "zieht danach noch eine Stufe ab",
+   "gilt_nicht_fuer": "wie lange man weg ist (P255)",
+   "hoechstens": {
+    "normal": 3,
+    "je passende Eigenschaft": "eine mehr, höchstens 4",
+    "ängstlich, vorsichtig": "je eine weniger"
+   },
+   "bekannt_als": {
+    "touren_mindestens": 3,
+    "in_jahren": 2,
+    "oder": "eine Tour ab Schwere 7, die kennt jeder (P305)"
+   }
+  },
+  "dieselbe_stufe_hoechstens_einmal_in_monaten": 12,
+  "ohne_seil": {
+   "gilt_ab_fels": 4,
+   "gross_ab_m": 300,
+   "darunter": "eine Stufe mehr als dieselbe Tour mit Seil, höchstens 4"
+  },
+  "ruhm_ganzes_land": 300
+ },
+ "geld": {
+  "gilt_ab": "Zusammenziehen, mit oder ohne Trauschein (P201)",
+  "stufen": [
+   "höchstens das halbe Ersparte in zwölf Monaten",
+   "das ganze Ersparte",
+   "das Geld nehmen, das fürs Haus gedacht war (P264)",
+   "Kredit ohne Haus",
+   "Kredit auf Wohnung oder Haus"
+  ],
+  "ruhig_bis": 2,
+  "plus": [
+   "aufopfernd",
+   "vertrauensvoll",
+   "optimistisch",
+   "abenteuerlustig",
+   "waghalsig"
+  ],
+  "minus": [
+   "egoistisch",
+   "vorsichtig",
+   "ängstlich",
+   "misstrauisch",
+   "pessimistisch",
+   "verantwortungsbewusst"
+  ],
+  "plus_lage": [
+   "Sympathie ab 80",
+   "Lebenstraum"
+  ],
+  "minus_lage": [
+   "Kinder zuhause"
+  ],
+  "darueber_sympathie": [
+   5,
+   15,
+   30
+  ],
+  "heimlich": {
+   "geht": [
+    1,
+    2,
+    4
+   ],
+   "faellt_auf": "am nächsten Monatsende",
+   "dann": "Wort gebrochen (P130) und der Ärger"
+  },
+  "haus": "gehört es beiden, müssen beide unterschreiben. Liegt es über seiner Stufe, sagt er Nein"
+ },
+ "zusammenziehen": {
+  "mindestens": {
+   "monate_zusammen": 6
+  },
+  "eigener_kopf_plus": [
+   "unabhängig",
+   "abenteuerlustig",
+   "feminist",
+   "furchtlos",
+   "waghalsig",
+   "selbstsicher",
+   "undiszipliniert"
+  ],
+  "eigener_kopf_minus": [
+   "starr",
+   "vorsichtig",
+   "ängstlich",
+   "unsicher",
+   "verantwortungsbewusst",
+   "diszipliniert"
+  ],
+  "plus_sympathie_ab_80": 1,
+  "latte": {
+   "1963": 2,
+   "1970": 1,
+   "1980": 0,
+   "1990": -1,
+   "2000": -2
+  },
+  "spaeter_um_jahre": {
+   "10": [
+    "Italien",
+    "Spanien",
+    "Polen",
+    "Südamerika",
+    "Japan",
+    "Südkorea",
+    "Indien",
+    "Nepal",
+    "Pakistan"
+   ]
+  },
+  "verheiratet": "immer",
+  "nein": "keine Folge, nach einem Jahr noch einmal fragen"
+ },
+ "heirat": {
+  "will_selbst_nach_jahren": {
+   "1960": 2,
+   "1980": 3,
+   "2000": 5,
+   "2020": 6
+  },
+  "sagt_ja_ab_anteil": 0.5,
+  "sympathie_ab": 75,
+  "mal": {
+   "ungeduldig": 0.5,
+   "waghalsig": 0.5,
+   "vorsichtig": 1.5,
+   "misstrauisch": 1.5,
+   "unabhängig": 2
+  },
+  "fragt_plus": [
+   "entschlossen",
+   "selbstsicher",
+   "unabhängig",
+   "feminist",
+   "ungeduldig",
+   "streitlustig"
+  ],
+  "fragt_minus": [
+   "unsicher",
+   "verschlossen",
+   "ängstlich",
+   "konfliktscheu",
+   "unentschlossen",
+   "starr"
+  ],
+  "latte_frau": {
+   "1963": 2,
+   "1990": 1,
+   "2020": 0
+  },
+  "latte_mann": -2,
+  "sonst": "macht Andeutungen",
+  "braucht_keine_hochzeit": "eigener Kopf 2 oder mehr, ab 2000 schon 1",
+  "hinhalten_je_jahr": [
+   5,
+   10,
+   15
+  ],
+  "hinhalten_mal": {
+   "geduldig": 0.5,
+   "ungeduldig": 2
+  }
+ },
+ "grundregel": {
+  "quelle": "P262",
+  "gespielt_wird_nur_was_aendert": [
+   "wie lange man weg sein kann",
+   "wie viel Geld für die Tour bleibt",
+   "wer mitkommt",
+   "ob der Partner zu einem hält"
+  ]
+ },
+ "kinder": {
+  "quelle": "P263",
+  "haken": "Wir wollen ein Kind",
+  "partner_ja_ab_sympathie": 75,
+  "braucht": "zusammenwohnen",
+  "chance": "heirat_und_kinder.json",
+  "partner_spricht_es_an_jahre_nach_hochzeit": 2,
+  "hinhalten_sympathie": 0,
+  "danach_zuhause": "Mutter",
+  "umstellen_nach_pause": [
+   "Mutter arbeitet wieder",
+   "Vater bleibt zuhause"
+  ],
+  "wer_zuhause_bleibt": "kein Lohn"
+ },
+ "lebensstandard": "lebensstandard.json",
+ "trennung": {
+  "quelle": "P265",
+  "punkt": 45,
+  "frueher_je_5": [
+   "unabhängig",
+   "ungeduldig",
+   "stolz",
+   "egoistisch",
+   "selbstsicher",
+   "streitlustig"
+  ],
+  "spaeter_je_5": [
+   "geduldig",
+   "aufopfernd",
+   "verantwortungsbewusst",
+   "konfliktscheu",
+   "unsicher",
+   "ängstlich"
+  ],
+  "spaeter_10": [
+   "treu"
+  ],
+  "ehe_tiefer": {
+   "1963": 15,
+   "1980": 10,
+   "2000": 5
+  },
+  "dazwischen": "gleichmäßig",
+  "kinder_unter_18_tiefer": 5,
+  "anlass": [
+   "zu lange weg (P255)",
+   "zu gefährlich (P257)",
+   "zu viel Geld (P259)",
+   "hingehalten (P261)",
+   "zu wenig Leben (P264)",
+   "Lüge fliegt auf (P130)"
+  ],
+  "chance_je_punkt_bei_anlass": 0.05,
+  "hoechstens": 0.9,
+  "ohne_anlass_ab_mehr_als": 10,
+  "ohne_anlass_je_punkt_im_monat": 0.01,
+  "erstes_mal": "immer nur eine Aussprache",
+  "gewarnt_bis_ueber_punkt": 10,
+  "entschuldigung": "einmal je Aussprache (P119)"
+ },
+ "umziehen": {
+  "quelle": "P266",
+  "plus": [
+   "abenteuerlustig",
+   "unabhängig",
+   "anpassungsfähig",
+   "furchtlos",
+   "aufopfernd"
+  ],
+  "minus": [
+   "starr",
+   "gesellig",
+   "ängstlich",
+   "vorsichtig",
+   "egoistisch"
+  ],
+  "plus_lage": [
+   "Sympathie ab 80"
+  ],
+  "minus_lage": [
+   "Kind zwischen 6 und 18",
+   "häuslich und wohnt im Eigenen"
+  ],
+  "braucht": {
+   "bis 50 km": null,
+   "selbes Land": -1,
+   "Ausland, gleiche Sprache": 0,
+   "Ausland, andere Sprache": 1
+  },
+  "lebt_mit_im_zelt": "kommt immer und überall mit",
+  "nein": [
+   "bleiben, nach einem Jahr wieder fragen",
+   "allein ziehen, zählt als Wegsein (P255)",
+   "Trennung (P202)"
+  ],
+  "job_im_zelt": "Teilzeit oder Saisonarbeit, am neuen Ort neu suchen (P137, P205)"
+ },
+ "zusammen_weg": {
+  "quelle": "P306, Startwerte",
+  "sympathie": {
+   "2": 1,
+   "7": 3,
+   "14": 5
+  },
+  "dazwischen": "der kleinere Wert",
+  "hoechstens_in_12_monaten": 6,
+  "bis": 80,
+  "kosten_je_person_und_tag_m": 20,
+  "kinder_anteil": 0.5,
+  "dazu": "die Fahrt (P73)",
+  "zaehlt_auch": "der Partner kommt auf eine normale Tour mit, die er sich zutraut",
+  "urlaubstage": "wie bei jeder Tour",
+  "wegsein_zaehlt": false,
+  "versprochene_reise_mindestens_tage": 7,
+  "im_wochenplan": false,
+  "erholt_wie": "gut, freier Tag (lebensstandard.json), egal wie man zuhause lebt",
+  "training": "keines",
+  "trauer": "zählt für Gesellige wie auf Tour mit einem Freund (P54)"
+ }
+}

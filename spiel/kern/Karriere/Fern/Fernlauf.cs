@@ -1,0 +1,134 @@
+using System.Text.Json.Nodes;
+using MountainMaster.Kern.Bewegung;
+using MountainMaster.Kern.Entscheiden;
+using MountainMaster.Kern.Leiten;
+using MountainMaster.Kern.Welt;
+
+namespace MountainMaster.Kern.Karriere.Fern;
+
+/// <summary>
+/// Rechnet eine ferne Fahrt vom Fuß des Bergs bis alle wieder dort sind, mit denselben Regeln wie beim Spieler, nur auf dem Blatt. Alles, was sie braucht, bekommt sie am Anfang, deshalb dürfen mehrere nebeneinander laufen.
+/// </summary>
+internal sealed class Fernlauf
+{
+    private Spielkern _k = null!; private readonly Fernfahrt _x; private readonly IReadOnlyList<Kletterer> _leute; private readonly Fernregeln _r; private readonly Zufall _w;
+    private readonly IReadOnlyList<(int Wer, int Zu, double Vertrauen, double Sympathie)> _zueinander; private readonly Func<int, bool> _kennt; private readonly Dictionary<int, List<Lernstoff>> _gelernt = new();
+    private static readonly string[] Teile = { Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, Teil.Steigklemmen, "biwaksack", "schlafsack" };
+
+    public Fernlauf(Fernfahrt x, IReadOnlyList<Kletterer> leute, Fernregeln r, long saat, IReadOnlyList<(int, int, double, double)> zueinander, Func<int, bool> kennt) => (_x, _leute, _r, _w, _zueinander, _jetzt, _kennt) = (x, leute, r, new Zufall($"{saat}/fern/{x.Nr}"), zueinander, zueinander, kennt);
+    /// <summary>Auf diesem Kern wird gerechnet.</summary>
+    public Fernlauf Auf(Spielkern k) { _k = k; return this; }
+
+    private IReadOnlyList<(int Wer, int Zu, double Vertrauen, double Sympathie)> _jetzt;
+    /// <summary>Der Berg ist frisch, nur was sie voneinander halten, nehmen sie vom vorigen Versuch mit.</summary>
+    private void Anfang() { _k.Frisch(); _k.GeuebtVon = w => _x.Geuebt.TryGetValue(w, out double tage) ? new[] { (_x.Route, new Einuebung(tage, true)) } : Array.Empty<(string, Einuebung)>(); foreach (var l in _leute) if (_x.Koerper.ContainsKey(l.Nummer)) { _k.Kartei.Leihe(l); _k.SetzeKoerper(l.Nummer, _x.Koerper[l.Nummer]); } foreach (var (wer, zu, v, s) in _jetzt) _k.Beziehungen.Setze(wer, zu, v, s); }
+    private void Merke(int wer, IEnumerable<Lernstoff> l) { if (!_gelernt.TryGetValue(wer, out var a)) _gelernt[wer] = a = new(); a.AddRange(l); }
+    private void Schluss(Fernausgang a)
+    {
+        foreach (var (wer, l) in _gelernt.OrderBy(p => p.Key)) a.Gelernt.Add((wer, l.GroupBy(x => (x.Faehigkeit, x.Schwere, x.Hoechstens)).OrderBy(g => g.Key).Select(g => new Lernstoff(g.Key.Faehigkeit, Math.Round(g.Sum(x => x.Punkte), 2), g.Key.Schwere, g.Key.Hoechstens)).ToArray()));
+        foreach (var (wer, zu, v, s) in _zueinander) { double dv = _k.Beziehungen.Vertrauen(wer, zu) - v, ds = _k.Beziehungen.Sympathie(wer, zu) - s; if (Math.Abs(dv) >= .05 || Math.Abs(ds) >= .05) a.Folgen.Add((wer, zu, Math.Round(dv, 2), Math.Round(ds, 2))); }
+        a.Ereignisse.Sort((p, q) => p.Tag != q.Tag ? p.Tag.CompareTo(q.Tag) : p.Wer.CompareTo(q.Wer));
+    }
+    private void Koerperlich(Fernausgang a, Mitglied l, DateOnly tag)
+    {
+        // Was von selbst in ein, zwei Tagen vergeht, erfährt niemand
+        foreach (var x in l.Koerper.Leiden) { if (_x.WarSchon(l.Nummer, x)) continue; int tage = (int)Math.Ceiling(x.Heiltage * x.Rest); if (tage >= 3) a.Ereignisse.Add(new(tag, l.Nummer, Fernart.Verletzt, (int)x.Art * 10 + (int)x.Stufe, tage)); }
+    }
+
+    // ---- Touren --------------------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Wann das Wetter passt und sie losgehen, null wenn nicht mehr (P98, ANNAHME in daten/fern.json).</summary>
+    private DateOnly? Losgehen(DateOnly tag, int tage)
+    {
+        var welt = _k.Welt!; double risiko = _leute.Max(l => l[Faehigkeit.Risiko]);
+        for (; tag <= _x.Bis; tag = tag.AddDays(1))
+        {
+            bool letzte = tag.AddDays(tage) > _x.Bis; var v = welt.Vorhersage.Fuer(welt.Zone, tag, letzte ? 1 : Math.Min(tage, _r.TageVoraus), Wetterquelle.NurHimmel, risiko); bool gut = true; foreach (var p in v) if (p != Phase.Gut) gut = false; if (gut) return tag;
+        }
+        return null;
+    }
+
+    /// <param name="bis">Hört auf, sobald die Uhr der Tour bis hierher gelaufen ist. Dann gibt es kein Ergebnis, sondern die laufende Tour in <see cref="Offen"/>.</param>
+    public Fernausgang? Tour(DateTime? bis = null)
+    {
+        var route = _k.Gelaende!.Route(_x.Route)!; var (auf, ab) = _k.Wege(route); double stunden = 0; foreach (var s in auf.Stellen) stunden += s.Minuten; foreach (var s in ab.Stellen) stunden += s.Minuten; int tage = Math.Max(1, (int)Math.Ceiling(stunden / 60 / _r.StundenJeTag));
+        var a = new Fernausgang { Ende = _x.Ab }; var tag = _x.Ab; bool kennt = _leute.Any(l => _kennt(l.Nummer)) || _k.Welt!.Jahr.Kennt(route.Nr);
+        while (true)
+        {
+            if (Losgehen(tag, tage) is not { } los) { a.Ende = Hoechstens(_x.Bis > a.Ende ? _x.Bis : a.Ende); Anfang(); break; } if (_x.Schluss <= los) { a.Ende = Hoechstens(DateOnly.MaxValue); Anfang(); break; }
+            if (bis is { } b0 && los.ToDateTime(TimeOnly.MinValue) >= b0) { Anfang(); return null; }
+            Anfang(); Ferngegend.RaeumeAuf(_k, los); a.Versuche++; var t = _k.BeginneFern(_leute, route, los, _x.Gewicht?.Min() ?? Zielgewicht.Normal, _w, false, kennt, _x.Koerper, _x.Gewicht); int naechte = (int)t.Gruppen[0].Leute[0].Rationen - 1;
+            if (bis is { } b) { while (t.Gruppen.Any(g => g.Stand == Gruppenstand.Unterwegs && g.Jetzt < b) && t.Schritt()) { } if (!t.Fertig) { Offen = t; return null; } } else LaufeBis(t, _x.Schluss);
+            bool heil = Werte(a, t, naechte, route.Felder[0], route.Felder[^1]); Gerettet(a); foreach (var s in t.Verlauf.Stuecke) a.Hoechster = Math.Max(a.Hoechster, s.HoechsterPunkt); _jetzt = _zueinander.Select(z => (z.Wer, z.Zu, _k.Beziehungen.Vertrauen(z.Wer, z.Zu), _k.Beziehungen.Sympathie(z.Wer, z.Zu))).ToArray(); if (a.Geschafft || !t.Fertig || !heil || a.Versuche >= _r.Versuche) break; tag = a.Ende.AddDays(1 + _r.Ruhetage);
+        }
+        Schluss(a); _k.BeendeFern(_leute); return a;
+    }
+    /// <summary>Eine Tour, die auf der Karte zu Ende ging, weil der Spieler dabei war.</summary>
+    public Fernausgang VonDerKarte(Bergtour t, int start, int ziel) { var a = new Fernausgang { Versuche = 1 }; Werte(a, t, 0, start, ziel); foreach (var s in t.Verlauf.Stuecke) a.Hoechster = Math.Max(a.Hoechster, s.HoechsterPunkt); Schluss(a); return a; }
+    /// <summary>Lässt sie klettern, bis sie fertig sind oder jemand sie wegholt.</summary>
+    internal static void LaufeBis(Bergtour t, DateOnly? schluss) { if (schluss is not { } tag) { t.Laufe(); return; } var b = tag.ToDateTime(TimeOnly.MinValue); while (t.Gruppen.Any(g => g.Stand is Gruppenstand.Unterwegs or Gruppenstand.BeiAnderen && g.Jetzt < b) && t.Schritt()) { } }
+    private DateOnly Hoechstens(DateOnly tag) => _x.Schluss is { } s && s < tag ? s > _x.Ab ? s : _x.Ab : tag;
+    public Zufall Wurf => _w;
+    /// <summary>Die Tour, die noch läuft, wenn nur bis zu einem Tag gerechnet wurde.</summary>
+    public Bergtour? Offen { get; private set; }
+
+    private void Gerettet(Fernausgang a) { foreach (var e in _k.Einsaetze) a.Rettung.Add(((int)Math.Round(e.KostenM), e.Fuer.Where(n => n < 1_000_000).Order().ToArray())); _k.Einsaetze.Clear(); }
+
+    private bool InDerWand(int feld) => _k.EndetInDerWand(feld);
+
+    /// <summary>Trägt ein, was auf dieser Tour geschah. Gibt ja, wenn alle heil sind.</summary>
+    private bool Werte(Fernausgang a, Bergtour t, int naechte, int start, int ziel)
+    {
+        var v = t.Verlauf; var leute = t.Gruppen.SelectMany(g => g.Leute).DistinctBy(l => l.Nummer).ToArray(); a.Ende = v.Ende?.Tag ?? Hoechstens(DateOnly.FromDateTime(t.Gruppen.Max(q => q.Jetzt))); bool heil = true; var g = _k.Gelaende!;
+        foreach (var x in v.Vorfaelle) if (x.Art == Vorfallart.Tot && a.Ereignisse.All(e => e.Wer != x.Kletterer || e.Art == Fernart.Verletzt)) a.Ereignisse.Add(new(x.Tag, x.Kletterer, v.Vorfaelle.Any(y => y.Kletterer == x.Kletterer && y.Art == Vorfallart.Vermisst) ? Fernart.Verschollen : Fernart.Tot, (int)x.Ursache));
+        foreach (var l in leute) if (!l.Lebt) { heil = false; if (a.Ereignisse.All(e => e.Wer != l.Nummer || e.Art == Fernart.Verletzt)) a.Ereignisse.Add(new(a.Ende, l.Nummer, Fernart.Verschollen, (int)l.Koerper.Ursache)); } else { Koerperlich(a, l, a.Ende); if (l.Koerper.Leiden.Any(x => x.Stufe >= Stufe.Leicht && !_x.WarSchon(l.Nummer, x))) heil = false; }
+        if (v.Vorfaelle.Where(x => x.Art == Vorfallart.Gerettet).Select(x => x.Kletterer).Concat(v.Geholfen).Distinct().Order().ToArray() is { Length: > 0 } entschuldigt) a.Rettung.Add((0, entschuldigt));
+        var bis = v.Stuecke.Where(s => s.Geschafft && !s.Abwaerts && s.Felder.Length > 0 && s.Felder[^1] == ziel).ToArray();
+        if (bis.Length > 0) { a.Geschafft = true; a.Durch = bis.SelectMany(s => s.Leute).Distinct().Order().ToArray(); a.Gipfeltag = bis.Min(s => s.Tag); a.Stunden = v.Stuecke.Where(s => !s.Abwaerts && s.Leute.Contains(a.Durch[0])).Sum(s => s.Stunden); }
+        // Manche Route hört in der Karte ein paar Meter neben dem Gipfel auf. Wer sie ganz geklettert ist, war oben, nur nicht bei einer, die in der Wand endet. ANNAHME
+        a.Oben = v.Gipfel.SelectMany(x => x.Leute).Concat(a.Geschafft && !InDerWand(ziel) ? a.Durch : Array.Empty<int>()).Where(n => n < 1_000_000).Distinct().Order().ToArray(); if (a.Oben.Length > 0) a.Gipfeltag ??= v.Gipfel.Min(x => x.Tag); a.Flaschen |= v.Stuecke.Any(s => s.MitFlasche.Length > 0);
+        // Klar genug, um die Wände ringsum zu sehen: der Tag, an dem er am höchsten war, wenn er wenigstens die halbe Route geklettert ist
+        double unten = g.Z[start], oben = g.Z[ziel]; var welt = _k.Welt!; var sah = new List<int>(a.SahAlles);
+        foreach (var l in leute) if (l.Lebt && v.Stuecke.Where(s => Array.IndexOf(s.Leute, l.Nummer) >= 0).MaxBy(s => s.HoechsterPunkt) is { } s && s.HoechsterPunkt >= (unten + oben) / 2 && welt.Vorhersage.Tagesphase(welt.Zone, s.Tag) == Phase.Gut) sah.Add(l.Nummer); a.SahAlles = sah.ToArray();
+        foreach (var (wer, was) in _r.Gelernt(v, g, leute, _x.Leiter, _kennt, naechte)) Merke(wer, was); return heil;
+    }
+
+    // ---- Expeditionen --------------------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Die feste Liste der Expedition hat keine Trittleitern. Sie kommen dazu, wenn auf dem Weg Kletterfels liegt.</summary>
+    private void Leitern(IReadOnlyList<Mitglied> l, Weg auf, DateOnly tag)
+    {
+        if (!_k.Unterwegs.Rechnung.BrauchtHaken(auf) || _k.Welt!.Jahr.Neuestes(Teil.Trittleitern) is not { } g) return;
+        foreach (var m in l) m.Geher.Ausstattung[Teil.Trittleitern] = new Geraet(g) { Gekauft = tag.Year };
+    }
+
+    /// <summary>Lager und Dauer plant der Leiter am Anfang, danach läuft sie Tag für Tag von Lager zu Lager (P345). null, wenn es auf dieser Route keine Schlafplätze gibt, dann gehen sie als einfaches Team.</summary>
+    public Fernausgang? Expedition(double gehtage)
+    {
+        Anfang(); _k.SetzeWuerfel(_w); var g = _k.Gelaende!; var route = g.Route(_x.Route)!; var linie = Linien.Linie.Aus(route); double basis = g.Z[linie.Start], gipfel = g.Z[linie.Ziel]; var welt = _k.Welt!; int jahr = welt.Jahr.Jahr; var l = new List<Mitglied>();
+        foreach (var k in _leute) { _k.Kartei.Leihe(k); _k.Koerperregeln.BeginneTour(_k.Koerper(k.Nummer), _w, _x.Ab, basis); var m = _k.Mitglied(k.Nummer, Ausstattung.Neueste(welt.Jahr, Teile), 6); m.Ziel = _x.Gewicht?[Array.IndexOf(_x.Leute, k.Nummer)] == Zielgewicht.Traum ? Zielgewicht.Traum : Zielgewicht.Gross; m.Geher.KenntWeg = _kennt(k.Nummer) || welt.Jahr.Kennt(route.Nr); l.Add(m); }
+        List<Mitglied> ht;
+        // Zu manchen Ländern, etwa Bhutan, steht noch nicht in den Daten, woher Hochträger kommen. Dann gehen sie ohne. ANNAHME
+        try { ht = _k.StelleHochtraeger(_x.Ziel, Spielkern.Hochtraegerwunsch((int)Math.Round(_leute.Count * _r.HochtraegerJe)), basis, _x.Ab); } catch (ArgumentException) { ht = new(); } var nr = ht.Select(h => h.Nummer).ToHashSet(); Leitern(l, _k.Wege(route).Auf, _x.Ab); var alle = l.Concat(ht).ToArray(); bool flaschen = _r.MitFlaschen(gipfel, jahr, _leute);
+        if (_k.PlaneExpedition(_x.Leiter, alle, nr, linie, _x.Ab, flaschen) is not { } plan)
+        {
+            // So hoch geht niemand als einfaches Team los, ohne Lager und ohne sich an die Höhe zu gewöhnen. Sie sehen sich den Berg an und reisen wieder ab (EICHEN-B)
+            _k.Frisch(); if (gipfel < _r.OhnePlanBis) return null; Anfang(); var nichts = new Fernausgang { Ende = _x.Bis > _x.Ab ? _x.Bis : _x.Ab }; Schluss(nichts); return nichts;
+        }
+        var hakenVorher = _k.Unterwegs.Rechnung.Stecken!.Speichern(); int seilVorher = _k.Unterwegs.Fixseile.Naechste; var e = _k.BeginneExpedition(plan, alle, nr, _x.Leiter, _x.Ab, Math.Max(10, _x.Bis.DayNumber - _x.Ab.DayNumber + 1), gehtage);
+        var a = new Fernausgang { Ende = _x.Ab, Versuche = 1, Flaschen = plan.Plan.Flaschen }; var lernt = new Expeditionslernen(_r, l.Select(m => m.Nummer), route.WertEis > route.WertFels, gipfel, plan.Plan.Flaschen); var lebte = new HashSet<int>();
+        while (e.Stand == Expeditionsstand.Laeuft && !(_x.Schluss <= e.Heute))
+        {
+            lebte.Clear(); foreach (var t in e.Leute) if (t.M.Lebt) lebte.Add(t.Nummer); var tag = e.Heute; lernt.Morgens(e); _k.RechneTag(); lernt.Abends(e);
+            foreach (var t in e.Leute) if (!t.M.Lebt && lebte.Contains(t.Nummer)) { if (t.Hochtraeger) a.Hochtraegertote++; else a.Ereignisse.Add(new(tag, t.Nummer, t.Vermisst is null ? Fernart.Tot : Fernart.Verschollen, (int)t.M.Koerper.Ursache)); }
+            a.Versuche = Math.Max(a.Versuche, e.Versuche);
+        }
+        Gerettet(a);
+        a.Ende = e.Heute; a.Oben = e.Leute.Where(t => t.WarOben && !t.Hochtraeger).Select(t => t.Nummer).Order().ToArray(); a.Durch = a.Oben; a.Geschafft = e.Leute.Any(t => t.WarOben); if (e.Gipfel.Count > 0) a.Gipfeltag = e.Gipfel.Min(x => x.Tag); a.Hoechster = a.Geschafft ? gipfel : e.Lager.Max(x => x.Hoehe);
+        if (a.Durch.Length == 0) a.Geschafft = false; if (!a.Geschafft) a.Gipfeltag = null;
+        foreach (var t in e.Leute) if (!t.Hochtraeger && t.M.Lebt) { Koerperlich(a, t.M, a.Ende); } foreach (var (wer, was) in lernt.Fertig()) if (e.Leute.Any(t => t.Nummer == wer && t.M.Lebt)) Merke(wer, was); a.SahAlles = e.Leute.Where(t => !t.Hochtraeger && t.M.Lebt && t.WarOben).Select(t => t.Nummer).ToArray();
+        // Was sie am Berg lassen, kommt erst dazu, wenn sie fertig sind, denn sie rechnen neben den anderen her
+        var b = _k.Blatt!; int Um(int f) => b.AufKarte[f]; a.Haken = Bergzustand.HakenDazu(hakenVorher, _k.Unterwegs.Rechnung.Stecken.Speichern()); a.Seile = Bergzustand.SeileUm(Bergzustand.SeileAb(_k.Unterwegs.Fixseile.Speichern(), seilVorher), Um);
+        a.Lager = Bergzustand.LagerUm(_k.Lagerbuch.Speichern()["liste"], Um, _x.Nr, int.MinValue); Schluss(a); _k.BeendeExpedition(); _k.Frisch(); return a;
+    }
+}

@@ -1,0 +1,198 @@
+{
+ "quelle": "P304, Startwerte. Seiten und Stil der Oberfläche, Bilder in oberflaeche/",
+ "sprache": "Englisch (P40), alle Texte in einer eigenen Datei, damit später eine deutsche Fassung möglich ist",
+ "einstellungen": {"sprache": ["English", "Deutsch"], "einheiten": ["Meter und Celsius", "Fuß und Fahrenheit"], "anzeige": ["Vollbild", "Fenster"], "quelle": "P330"},
+ "einheiten": {"standard": ["Meter", "Celsius"], "umschaltbar": ["Fuß", "Fahrenheit"], "quelle": "P324"},
+ "wartezeiten_s": {"klick": 0.2, "naechste_szene": 1, "neuer_kopf": 0.5, "gegend_laden": 5, "spielstand_laden": 10, "quelle": "P324"},
+ "skalieren": "ganze Seite im Verhältnis 16 zu 9, Rand Schiefer, kleinste Schrift gilt bei 1600 Breite (P325)",
+ "groesse_px": [
+  1600,
+  900
+ ],
+ "seiten": [
+  "Home",
+  "World",
+  "Climbers",
+  "Planning"
+ ],
+ "nur_auf_tour": [
+  "Expedition",
+  "On the mountain"
+ ],
+ "was_jetzt": {
+  "hoechstens": 3,
+  "reihenfolge": [
+   "Notfall",
+   "Frist läuft zuerst ab",
+   "fehlt für den nächsten Termin",
+   "Form oder Ausrüstung lässt nach"
+  ]
+ },
+ "farben": {
+  "grund": "#1D2327",
+  "kasten": "#2C343A",
+  "rand": "#47535B",
+  "papier": "#E0D7C3",
+  "schrift": "#F3F1EA",
+  "gewaehlt": "#35505F",
+  "gut": "#A3C093",
+  "achtung": "#E8AE5C",
+  "gefahr": "#A33E32"
+ },
+ "schriften": {
+  "ueberschrift": "Barlow Condensed",
+  "text": "Barlow",
+  "handschrift": "Kalam",
+  "zeitung": "Old Standard TT"
+ },
+ "unterzeile": "nur, wenn man sie zum Entscheiden braucht oder etwas fehlt",
+ "kosten": "immer alle, die wirklich anfallen",
+ "kleinste_schrift_px": 14,
+ "zustand": "immer Zeichen und Wort, nie nur Farbe, nie Prozent",
+ "tour_planen": {
+  "eine_seite_fuer_alle_touren": true,
+  "immer": [
+   "Where",
+   "When",
+   "Who",
+   "Travel",
+   "Nights",
+   "Warm-up",
+   "Gear",
+   "Leave"
+  ],
+  "nur_wenn_gebraucht": [
+   "Style",
+   "Permit",
+   "Porters",
+   "Money"
+  ],
+  "frist": "neben dem Knopf, nur wo es eine gibt (P92)",
+  "kosten": "bei mehreren Leuten mit gemeinsamer Kasse erst alle, dann eigener Anteil, entgangener Lohn und voraussichtlich Gespartes"
+ },
+ "keine_sackgasse": "wer etwas fragt oder was fehlt, hat den Knopf direkt daneben",
+ "frage_fenster": {
+  "antworten_hoechstens": 3,
+  "gedanke": "nur wenn die eigene Figur etwas weiß, das bei der Antwort hilft",
+  "nicht_geantwortet": "zählt wie nichts sagen"
+ },
+ "nur_was_wirkt": "Was im Spiel nichts ändert, steht gar nicht da (P262)",
+ "nachschlagen": {
+  "berg_und_route": "auf der Seite des Bergs unter History: Erstbesteigung mit Route, alle Ersten (neue Route, Winter, allein, Rekorde) aus der Chronik, dazu was noch niemand geschafft hat",
+  "bei_jeder_route": "wer sie wann als Erster gemacht hat",
+  "kletterer": {
+   "liste": "All climbers",
+   "spalten": [
+    "Name",
+    "Born",
+    "Country",
+    "Known for",
+    "Now",
+    "Legacy"
+   ],
+   "sortieren": "Klick auf die Spalte, am Anfang nach Legacy",
+   "filter": [
+    "Everyone",
+    "Climbing",
+    "Retired",
+    "Dead",
+    "Hall of Fame",
+    "People I know",
+    "Land"
+   ],
+   "eigene_zeile": "steht immer unten dabei",
+   "legacy": "Lebenswerk (P86), auf Hunderter gerundet, unter 1000 auf Zehner"
+  },
+  "news": "ältere Ausgaben in der Zeitung auf World",
+  "buecher_und_filme": "Home, Arbeit und Geld",
+  "geschichte_im_profil": {
+   "bei": "jedem Kletterer mit Profil und bei einem selbst, Reiter History neben Profile",
+   "touren": "alle aus der Chronik, mit Partnern und Ausgang, auch Umkehr, Rettung und Tod",
+   "leben": [
+    "Lehre, Studium und neuer Beruf",
+    "Mentor und Schützling",
+    "Paar, Heirat, Kinder, Trennung",
+    "schwere Verletzung und Krankheit",
+    "Preis und Hall of Fame",
+    "Halbrente und Rente",
+    "Tod"
+   ],
+   "filter": [
+    "Everything",
+    "Climbs",
+    "Life"
+   ],
+   "nachlesen": "nur bei Touren, bei denen man selbst dabei war",
+   "bei_anderen_sieht_man": {
+    "Touren": "was man nach P305 kennt, bei engen Freunden ab Sympathie 68 alle",
+    "Leben": "bei Bekannten, oder wenn es in den News stand",
+    "tot": "Hall of Fame und alle, die im Spiel ein Profil hatten, behalten die ganze Seite mit den Werten aus ihrer besten Zeit, dazu Todesart, Ort und Jahr. Alle anderen Toten sind nur ein Name"
+   }
+  }
+ },
+ "expedition": {
+  "im_menue": "auf jeder Tour mit mehr als einem Tag, an der Stelle von Home; ohne Basislager Hütte oder Zeltplatz statt der Lager (P325)",
+  "bereiche": [
+   "What now? höchstens drei",
+   "Berg mit Route, Lagern, Vorräten je Lager und wer wo ist",
+   "Team nach Seilschaften, mit Ort, Zustand und gemeinsamer Aufgabe für morgen",
+   "Wetter 5 Tage, so gut wie die Quelle",
+   "Vorräte",
+   "Plan"
+  ],
+  "lager": {
+   "steht": "rotes Zelt",
+   "geplant": "gestrichelt"
+  },
+  "weg": {
+   "begangen": "durchgezogen",
+   "noch_nicht": "gestrichelt"
+  },
+  "aufgabe_aendern": [
+   "Wer geht zusammen?",
+   "On the mountain, auch einzeln (allein losschicken geht, die Figur warnt nur, P309)",
+   "At base camp, auch einzeln",
+   "Do this on every quiet day"
+  ],
+  "nur_mitglied": "statt Change steht bei einem selbst Ask, bei den anderen nichts, denn der Leiter entscheidet",
+  "ohne_funk": "Ort und Zustand sind der letzte bekannte Stand mit Datum",
+  "anmarsch": "dieselbe Seite, statt der Lager die Etappen"
+ },
+ "neben_einem_knopf": "nur eine Zahl, eine Frist oder eine Warnung, nie eine Erklärung, was der Knopf bringt",
+ "am_berg": {
+  "menue": "The climb, ganz oben an der Stelle von Home",
+  "links": "Berg in 3D (daten/ansicht_am_berg.json), darunter Legende und Change the route",
+  "szene": {
+   "saetze_hoechstens": 4,
+   "moeglichkeit_zeigt": [
+    "Dauer",
+    "Warnung, wenn die Figur die Gefahr kennt"
+   ],
+   "geht_nicht": "grau mit Grund",
+   "partner": "ein Satz mit Bild, nur wenn er etwas will",
+   "notfall": "roter Streifen Emergency"
+  },
+  "seilschaft": [
+   "Zustand in einem Wort",
+   "Essen in Tagen",
+   "Rucksäcke per Klick"
+  ],
+  "heute": {
+   "zeilen": 3,
+   "klick": "ganze Tour"
+  },
+  "oben": [
+   "Datum",
+   "Uhrzeit",
+   "Ort",
+   "Höhe",
+   "Wetter"
+  ],
+  "spielweise": {
+   "Play it all": "Selbst spielen",
+   "Only danger": "Frag mich, wenn es gefährlich wird",
+   "Skip to the end": "Ganz überspringen"
+  }
+ },
+ "neuer_kletterer": "siehe daten/gesichter.json unter spieler. Links Bild, rechts Zeilen mit Pfeilen, Bild oberflaeche/new_climber.png"
+}

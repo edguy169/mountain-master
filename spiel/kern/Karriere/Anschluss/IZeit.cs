@@ -1,0 +1,124 @@
+namespace MountainMaster.Kern.Karriere;
+
+/// <summary>Eine Reise vom Wohnort zum ersten Tag des Anmarschs und wieder zurück (P73, P131).</summary>
+/// <param name="TageHin">0, wenn man noch am selben Tag am Berg ist.</param>
+/// <param name="Kosten">M für eine Person, hin und zurück, ohne Leben am Berg.</param>
+/// <param name="Gehtage">Gehtage vom Ende der Straße bis zum Basislager, in eine Richtung (P74). Sie zählen schon als Tage am Berg.</param>
+public sealed record Reiseweg(int TageHin, int TageZurueck, int Kosten, double Gehtage);
+
+/// <summary>Womit man reist (P73).</summary>
+public enum Reiseart : byte { Trampen, Motorrad, Auto, Bahn, Bus, Ueberlandbus, Schiff, Flugzeug }
+public enum Fahrzeug : byte { Keins, Motorrad, KleinesAuto, GrossesAuto }
+
+/// <summary>Eine Art, einmal von einem Ort zum anderen zu kommen (P73).</summary>
+/// <param name="Preis">M für eine Person, einfache Strecke.</param>
+/// <param name="Tage">In halben Reisetagen.</param>
+/// <param name="Hafen">Bei einer Schiffsreise, wo man an Bord geht, sonst leer.</param>
+public sealed record Reiseangebot(Reiseart Art, int Preis, double Tage, string Von, string Nach, string Hafen = "", string Zielhafen = "");
+
+/// <summary>Was ein Kilo Fracht kostet und wie viele Tage sie unterwegs ist. Luftfracht kommt mit der Gruppe an.</summary>
+public sealed record Frachtauskunft(double JeKg, int TageVon, int TageBis);
+
+/// <summary>Der Weg vom Ende der Straße oder vom Flugplatz zum Basislager in diesem Jahr (P74).</summary>
+/// <param name="Basislager">Leer, wenn der Berg in höchstens einem Tag von der Straße erreichbar ist.</param>
+/// <param name="Gehtage">Reine Gehtage mit Trägern, in eine Richtung.</param>
+/// <param name="Ruhetage">Pausen für die Höhe, wie ein gewöhnlicher Leiter sie plant (P171).</param>
+/// <param name="Flug">Preis des ganzen Flugs dorthin, 0 zu Fuß. In eine Maschine passen vier Leute.</param>
+/// <param name="Hubschrauber">Der Flug endet erst im Basislager.</param>
+/// <param name="Tier">Welche Tragtiere man dort mieten kann (P349), nie, wenn der Weg über einen Gletscher führt.</param>
+public sealed record Anmarschauskunft(string Basislager, string Start, double StartHoehe, double Hoehe, double Gehtage, int Ruhetage, int Flug = 0, bool Hubschrauber = false, Leiten.Tragtier Tier = Leiten.Tragtier.Keins);
+
+/// <summary>Wie sicher eine Gegend gerade ist (P76).</summary>
+public enum Unsicherheit : byte { Sicher, Schutzgeld, Unsicher, Krieg }
+/// <summary>Was in einer unsicheren Gegend passieren kann (P76).</summary>
+public enum Zwischenfallart : byte { Raub, Festgehalten, Entfuehrt, Ueberfall }
+
+/// <summary>Ein Team, das gerade im Gebiet des Spielers ist (P116, P312).</summary>
+/// <param name="AufDerKarte">Es klettert im selben Stück und wird mit derselben Uhr gerechnet wie er. Nein in einem Nachbarstück oder solange es noch unten wartet.</param>
+/// <param name="Hilfsweg">So viele Stunden braucht es über den Übergang bis in sein Stück, 0 im selben Stück.</param>
+public sealed record TeamInDerNaehe(Fahrt Fahrt, bool AufDerKarte, double Hilfsweg);
+
+/// <summary>
+/// Anschluss von Thema 1, Zeit (WM0.2 bis WM0.4). Es weiß, wie man wohin kommt und wann es dort gut ist, und rechnet, was am Berg geschieht, wenn der Spieler nicht dabei ist.
+/// </summary>
+public interface IZeit
+{
+    // ---- Fragen ----
+    /// <summary>Der Weg dieser Person zu einem Ziel, mit den Preisen des Tages (P73, P74).</summary>
+    Reiseweg Reise(int wer, string ziel, DateOnly tag);
+    /// <summary>Die Monate mit gutem Wetter an diesem Ziel, von 1 bis 12 (P244).</summary>
+    IReadOnlyList<int> GuteMonate(string ziel);
+    /// <summary>So viele Tage braucht ein Team dort voraussichtlich, mit Anmarsch, Eingewöhnen, Reserve und Rückmarsch.</summary>
+    int Bergtage(string ziel, Fahrtart art);
+    /// <summary>Alle, die gerade an diesem Ziel sind.</summary>
+    IReadOnlyList<Fahrt> WerIstAm(string ziel);
+
+    /// <summary>Alle Arten, wie diese Person von zuhause dorthin kommt, das Billigste zuerst (P73). Gezählt wird bis zum ersten Tag des Anmarschs.</summary>
+    /// <param name="leute">So viele fahren im selben Auto.</param>
+    IReadOnlyList<Reiseangebot> Reisearten(int wer, string ziel, DateOnly tag, Fahrzeug fahrzeug = Fahrzeug.Keins, int leute = 1);
+    /// <summary>Was eine Person für die einfache Fahrt von einem Wohnort zum anderen zahlt, mit dem Zug und über See mit dem Flugzeug (P205). 0, wenn man es nicht weiß.</summary>
+    int Fahrpreis(string von, string nach, DateOnly tag) => 0;
+    /// <summary>Von einem Berg gleich zum nächsten, ohne heimzufahren (P226).</summary>
+    IReadOnlyList<Reiseangebot> Weiterreise(string von, string nach, DateOnly tag);
+    /// <summary>Was Fracht dorthin kostet und wann sie da ist (P73, P139).</summary>
+    Frachtauskunft Fracht(int wer, string ziel, DateOnly tag, bool perSchiff);
+    /// <summary>So viele kg darf jeder ohne Aufpreis mitnehmen (P132). Bei Trampen, Bahn und Bus ist es, was er tragen kann.</summary>
+    double Freigepaeck(Reiseart art, double kannTragen, Fahrzeug fahrzeug = Fahrzeug.Keins, int leute = 1);
+    /// <summary>Der Anmarsch in diesem Jahr (P74).</summary>
+    /// <param name="fliegen">Bis zum Flugplatz oder Basislager fliegen, wenn es das dort schon gibt.</param>
+    Anmarschauskunft Anmarsch(string ziel, int jahr, bool fliegen = false);
+    /// <summary>Liegt dieses Ziel höchstens 250 km Fahrweg vom Wohnort (P73)?</summary>
+    bool IstHausberg(int wer, string ziel);
+    /// <summary>Alle Ziele in der Nähe des Wohnorts, die nächsten zuerst.</summary>
+    IReadOnlyList<string> Hausberge(int wer);
+    /// <summary>Wohnen die beiden höchstens 250 km auseinander? Dann lernen sie sich doppelt so leicht kennen.</summary>
+    bool WohnenNah(int a, int b);
+    /// <summary>Wie gut jeder Monat dort ist, Januar zuerst, der beste hat 100 (P244).</summary>
+    IReadOnlyList<int> Monatswerte(string ziel);
+    /// <summary>Wie sicher es dort an diesem Tag ist (P76). Träger kosten in einer unsicheren Gegend mit Krieg das Doppelte, und Hilfe kommt keine.</summary>
+    Unsicherheit Sicherheit(string ziel, DateOnly tag);
+    /// <summary>Ist die Fahrt gerade in der Hand von Entführern (P131)?</summary>
+    bool Entfuehrt(int fahrtNr);
+    /// <summary>Alle Teams im Gebiet, in dem der Spieler gerade am Berg ist, auch die in den Nachbarstücken (P116, P312).</summary>
+    IReadOnlyList<TeamInDerNaehe> InDerNaehe();
+
+    /// <summary>Bergführer, die heute mit Kunden im selben Gebiet unterwegs sind wie der Spieler, auch in den Nachbarstücken (P90, Anfrage 37).</summary>
+    IReadOnlyList<(int Wer, Fuehrung Tour)> FuehrerInDerNaehe() => Array.Empty<(int, Fuehrung)>();
+
+    // ---- Bitten ----
+    /// <summary>Diese Leute wurden auf der Fahrt gerettet oder haben anderen in Not geholfen. Sie sind bei der Arbeit entschuldigt, und was der Einsatz kostet, teilen sich die Geretteten (P79, P151).</summary>
+    void Gerettet(Fahrt f, IReadOnlyList<int> leute, int kosten) { }
+    /// <summary>
+    /// Der Spieler betritt den Berg seiner laufenden Fahrt: Lädt die Karte, baut ihre Welt mit der Saat der Karriere und holt dazu, was andere dort zurückgelassen haben und wer gerade unterwegs ist (P115, P116).
+    /// Noch einmal gerufen stellt es nur die Teams wieder dazu, etwa nachdem die Seite mit <see cref="Spielkern.BeginneMitAnderen"/> neu angefangen hat. Gibt nein, wenn die Karte auf diesem Rechner fehlt. Dann läuft die Fahrt wie bei allen anderen fern (P329).
+    /// </summary>
+    bool BetrittBerg();
+    /// <summary>Der Spieler ist fertig: Alle auf der Karte klettern zu Ende, und was dort hängt, steht und an Spur liegt, bleibt in der Welt.</summary>
+    void VerlaesstBerg();
+
+    // ---- Bitten, nur vom Gerüst ----
+    /// <summary>
+    /// Diese Fahrt ist ab heute am Berg, rechne sie. Wie genau, entscheidet Thema 1 (fern nur je Etappe ein Wurf, P117). Wenn sie fertig ist, kommt <see cref="BeendeBerg"/>,
+    /// heute oder an einem späteren Tag.
+    /// </summary>
+    void RechneBerg(Fahrt f);
+    /// <summary>Der Rückmarsch ist vorbei. Meldet die Gipfel und gibt die Fahrt mit <see cref="Fahrten.VomBerg"/> ans Gerüst zurück. Für andere ruft es Thema 1 selbst, für den Spieler der Kern.</summary>
+    void BeendeBerg(Fahrt f, Bergergebnis ergebnis);
+}
+
+// Was Thema 1 meldet
+/// <summary>Jemand war auf einem Gipfel. Kommt nach dem Rückmarsch, der Tag am Gipfel steht im Ergebnis.</summary>
+public sealed record Gipfel(Fahrt Fahrt, Bergergebnis Ergebnis) : Meldung { public IReadOnlyList<int> Oben => Ergebnis.Oben; }
+/// <summary>Eine andere Karte ist geladen (P312).</summary>
+public sealed record KarteGewechselt(string Ordner) : Meldung;
+/// <summary>Auf der Reise ist etwas dazwischengekommen, sie kommen einen halben Tag später an (P158). Nur für den Satz in der Reiseszene.</summary>
+public sealed record Verspaetung(Fahrt Fahrt) : Meldung;
+/// <summary>In einer unsicheren Gegend ist ihnen etwas passiert (P76).</summary>
+/// <param name="Tote">Wer dabei gestorben ist.</param>
+public sealed record Zwischenfall(Fahrt Fahrt, Zwischenfallart Art, IReadOnlyList<int> Tote) : Meldung;
+/// <summary>Die Entführten sind frei und reisen heim (P131). Leer, wenn niemand überlebt hat.</summary>
+public sealed record Freigekommen(Fahrt Fahrt, IReadOnlyList<int> Wer) : Meldung;
+/// <summary>Zwei Teams wollen dasselbe als Erste (P285). Bei zusammen teilen sie es sich.</summary>
+public sealed record KonkurrenzAmBerg(Fahrt A, Fahrt B, bool Zusammen) : Meldung;
+/// <summary>Ein Team ist vorher oben gewesen, das andere wollte als Erstes hinauf (P116, P286).</summary>
+public sealed record WarSchonJemandOben(Fahrt Fahrt, Fahrt Erste) : Meldung;

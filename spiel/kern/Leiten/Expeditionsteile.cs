@@ -1,0 +1,246 @@
+using MountainMaster.Kern.Gefahren;
+using System.Text.Json.Nodes;
+using MountainMaster.Kern.Entscheiden;
+using MountainMaster.Kern.Welt;
+
+namespace MountainMaster.Kern.Leiten;
+
+/// <summary>Was einer an einem Tag tut (P67, P98, P119). Ab KleineTour ist es etwas, das man sich im Basislager selbst aussucht.</summary>
+public enum Tagwerk : byte { Frei, Ruhen, WegVorbereiten, LastenTragen, Runde, ZumLager, Gipfelgang, Hinunter, KrankeVersorgen, Flicken, Fernglas, SeilePruefen, Trainieren, Abbauen, AufEigeneFaust, KleineTour, Reden, MutMachen, StreitKlaeren, Besuchen, Schreiben, Zuschauen, Erkunden }
+
+/// <summary>Der Auftrag eines Einzelnen für heute.</summary>
+/// <param name="Von">Lager, von dem es losgeht, 0 ist das Basislager.</param>
+/// <param name="Nach">Lager, zu dem es geht. Nach dem letzten Lager kommt der Gipfel.</param>
+/// <param name="Gruppe">Wer dieselbe Zahl hat, geht zusammen. 0 heißt allein im Lager.</param>
+/// <param name="Mit">Mit wem er redet, wem er Mut macht oder mit wem er sich verträgt.</param>
+/// <param name="Frei">Er hat heute keinen Auftrag und sucht sich das selbst aus.</param>
+/// <param name="Leicht">Mit wenig Last, etwa wer oben am Weg arbeiten soll. Sonst nimmt jeder etwas mit hinauf.</param>
+public readonly record struct Tagesauftrag(int Wer, Tagwerk Was, int Von, int Nach, int Gruppe = 0, bool Leicht = false, int Mit = 0, bool Frei = false);
+
+/// <summary>Was zwischen zwei Leuten hängen bleibt. Die Werte dafür stehen in der Tabelle der Beziehungen (P130), eingetragen werden sie sofort in <see cref="Beziehungen"/>.</summary>
+public enum Folgeart : byte
+{
+    EgoistischGehandelt, WocheMitgearbeitet, Geredet, StreitGeklaert, UnfaireAuswahl, AbspracheGebrochen, AbspracheGebrochenGutGegangen, Verschwiegen, AufEigeneFaust,
+    /// <summary>Es ging gerade noch gut.</summary>
+    SchlechtGefuehrt,
+    PlatzBekommen, Geholfen, AufgabeZugetraut, AufgabeErledigt, EtappenzielGeschafft, ZielGeschafft, GrossesGeschafft, Zusammengewachsen, SchwererStreit, SchlechtGefuehrtLeicht, SchlechtGefuehrtSchwer, SchlechtGefuehrtFastTot, SchlechtGefuehrtTot,
+    /// <summary>An mindestens drei Tagen einer Woche im selben Trupp.</summary>
+    GutZusammengearbeitet,
+    /// <summary>Jemand im Team ist gestorben, und der Abgebrühte macht einfach weiter. Das nehmen ihm die Mitfühlenden übel (P297).</summary>
+    MachtEinfachWeiter,
+}
+/// <param name="Wer">Wer es getan oder erlebt hat. Wer von beiden danach anders denkt, steht je Anlass in den Regeln.</param>
+/// <param name="Mal">Weniger als 1, wenn einer nur dabei war.</param>
+public readonly record struct Beziehungsfolge(DateOnly Tag, int Wer, int Zu, Folgeart Art, double Mal = 1);
+
+/// <summary>Eine Erkundungstour zum besten Aussichtsplatz (P171): zu zweit, höchstens drei Tage, einen davon schauen sie mit dem Fernglas.</summary>
+/// <param name="Stunden">Einfacher Weg dorthin.</param>
+/// <param name="Tag">Tage, die sie schon unterwegs sind.</param>
+/// <param name="Dort">Schlafen sie dort? Dann zählt die Höhe des Platzes zum Anpassen.</param>
+public sealed record Erkundung(int Feld, double Hoehe, double Stunden, int Tag = 0, bool Geschaut = false, bool Dort = false);
+
+/// <summary>Einer in der Expedition.</summary>
+public sealed class Expeditionsteilnehmer
+{
+    public Mitglied M { get; }
+    public bool Hochtraeger { get; init; }
+    public bool Versprochen { get; init; }
+    public Bergaufgabe Rolle { get; internal set; }
+    public int Trupp { get; internal set; }
+    /// <summary>0 ist das Basislager, danach die Lager von unten nach oben.</summary>
+    public int Wo { get; internal set; }
+    /// <summary>So viele Tage Pause hat er noch.</summary>
+    public int Pause { get; internal set; }
+    /// <summary>So viele Stunden war er heute schon auf den Beinen. Der Rest des Tages ist Ruhe.</summary>
+    public double Unterwegs { get; internal set; }
+    /// <summary>Ein enger Freund ist gestorben. Vor diesem Tag geht er nicht wieder hinauf (P178).</summary>
+    public int TrauertBis { get; internal set; }
+    public int Lasten { get; internal set; }
+    /// <summary>So viele Lasten hat er hoch oben getragen, seit er zuletzt unten ausgeruht hat.</summary>
+    public int ObenHintereinander { get; internal set; }
+    /// <summary>Runden zum Anpassen, die er schon hinter sich hat.</summary>
+    public int Runden { get; internal set; }
+    public Tagwerk Heute { get; internal set; }
+    public bool WarOben { get; internal set; }
+    /// <summary>Nach Hause gegangen oder im Basislager fertig mit dieser Expedition.</summary>
+    public bool Heim { get; internal set; }
+    /// <summary>Er macht oben nicht mehr mit, bleibt aber da.</summary>
+    public bool BleibtUnten { get; internal set; }
+    /// <summary>Weiß der Leiter, dass er höhenkrank ist?</summary>
+    public bool Bekannt { get; internal set; }
+    public double KrankGestern { get; internal set; }
+    public bool Enttaeuscht { get; internal set; }
+    /// <summary>Tage in Folge, an denen es oben nichts zu essen und kein Gas gab.</summary>
+    public int OhneEssen { get; internal set; }
+    /// <summary>Er ist von Beruf Arzt und behandelt wie mit Überleben 9 (P120).</summary>
+    public bool ArztVonBeruf { get; init; }
+    /// <summary>Was er an ruhigen Tagen tut, das Erste, was heute geht (P119). Leer heißt ausruhen.</summary>
+    public List<Tagwerk> Dauerliste { get; } = new();
+    /// <summary>Halbe Tage, die er hier trainiert und geschrieben hat. Was sie bringen, rechnet das Leben zuhause.</summary>
+    public double Trainingstage { get; internal set; }
+    public double Schreibtage { get; internal set; }
+    /// <summary>Wo er zuletzt gemeldet war und wann, so weit es im Basislager bekannt ist.</summary>
+    public int GemeldetWo { get; internal set; }
+    public int GemeldetAm { get; internal set; }
+    /// <summary>Er ist auf dem Anmarsch zurückgeblieben und kommt erst an diesem Tag, sonst null.</summary>
+    public DateOnly? KommtAm { get; internal set; }
+    /// <summary>Der Arzt wollte ihn hinunterschicken, der Leiter hat es nicht getan.</summary>
+    public bool RatUebergangen { get; internal set; }
+    /// <summary>Ihm fehlt etwas, ohne das er nicht auf den Gletscher kann, und niemand hat es übrig.</summary>
+    public bool OhneAusruestung { get; internal set; }
+    /// <summary>Er kam nicht an, und niemand weiß, wo er ist. Sonst null.</summary>
+    public Vermisst? Vermisst { get; internal set; }
+    /// <summary>Er ist gestorben, und das Team weiß es.</summary>
+    internal bool TotBekannt;
+    /// <summary>Er ist gerade auf einer Erkundungstour, sonst null.</summary>
+    public Erkundung? Erkundet { get; internal set; }
+    internal int ZuletztGedrueckt = -99, Gepflegt;
+    internal int ZuletztGeredet = -99, RundeZiel = -1, RundeNaechte, Mitgearbeitet; internal bool Schwieg;
+    public int Nummer => M.Nummer; public bool Da => M.Lebt && !Heim && KommtAm is null && Vermisst is null;
+    public Expeditionsteilnehmer(Mitglied m) { M = m; }
+
+    internal JsonObject Speichern(Func<Mitglied, JsonObject> mitglied) => new()
+    {
+        ["m"] = mitglied(M), ["ht"] = Hochtraeger, ["versprochen"] = Versprochen, ["zahlen"] = new JsonArray((int)Rolle, Trupp, Wo, Pause, Lasten, Runden, (int)Heute, ZuletztGeredet, RundeZiel, RundeNaechte, Mitgearbeitet, OhneEssen, ObenHintereinander), ["krank"] = KrankGestern, ["trauert"] = TrauertBis, ["ja"] = new JsonArray(WarOben, Heim, BleibtUnten, Bekannt, Enttaeuscht, Schwieg, ArztVonBeruf, RatUebergangen, OhneAusruestung, TotBekannt),
+        ["liste"] = new JsonArray(Dauerliste.Select(d => (JsonNode?)(int)d).ToArray()), ["lager"] = new JsonArray(Trainingstage, Schreibtage), ["gemeldet"] = new JsonArray(GemeldetWo, GemeldetAm, ZuletztGedrueckt, Gepflegt), ["kommt"] = KommtAm?.DayNumber, ["erkundet"] = Erkundet is { } e ? new JsonArray(e.Feld, e.Hoehe, e.Stunden, e.Tag, e.Geschaut ? 1 : 0, e.Dort ? 1 : 0) : null,
+    };
+    internal static Expeditionsteilnehmer Laden(JsonObject o, Func<JsonObject, Mitglied> mitglied)
+    {
+        var z = o["zahlen"]!.AsArray().Select(x => x!.GetValue<int>()).ToArray(); var j = o["ja"]!.AsArray().Select(x => x!.GetValue<bool>()).ToArray();
+        var x = new Expeditionsteilnehmer(mitglied(o["m"]!.AsObject())) { ArztVonBeruf = j.Length > 6 && j[6], RatUebergangen = j.Length > 7 && j[7], OhneAusruestung = j.Length > 8 && j[8], TotBekannt = j.Length > 9 && j[9], Hochtraeger = o["ht"]!.GetValue<bool>(), Versprochen = o["versprochen"]!.GetValue<bool>(), Rolle = (Bergaufgabe)z[0], Trupp = z[1], Wo = z[2], Pause = z[3], Lasten = z[4], Runden = z[5], Heute = (Tagwerk)z[6], ZuletztGeredet = z[7], RundeZiel = z[8], RundeNaechte = z[9], Mitgearbeitet = z[10], OhneEssen = z[11], ObenHintereinander = z.Length > 12 ? z[12] : 0, KrankGestern = o["krank"]!.GetValue<double>(), WarOben = j[0], Heim = j[1], BleibtUnten = j[2], Bekannt = j[3], Enttaeuscht = j[4], Schwieg = j[5], TrauertBis = o["trauert"]?.GetValue<int>() ?? 0 };
+        if (o["liste"] is JsonArray li) x.Dauerliste.AddRange(li.Select(d => (Tagwerk)d!.GetValue<int>())); if (o["lager"] is JsonArray la) (x.Trainingstage, x.Schreibtage) = (la[0]!.GetValue<double>(), la[1]!.GetValue<double>());
+        if (o["gemeldet"] is JsonArray ge) (x.GemeldetWo, x.GemeldetAm, x.ZuletztGedrueckt, x.Gepflegt) = (ge[0]!.GetValue<int>(), ge[1]!.GetValue<int>(), ge[2]!.GetValue<int>(), ge[3]!.GetValue<int>()); if (o["kommt"] is { } ka) x.KommtAm = DateOnly.FromDayNumber(ka.GetValue<int>()); if (o["erkundet"] is JsonArray er) x.Erkundet = new(er[0]!.GetValue<int>(), er[1]!.GetValue<double>(), er[2]!.GetValue<double>(), er[3]!.GetValue<int>(), er[4]!.GetValue<int>() == 1, er[5]!.GetValue<int>() == 1); return x;
+    }
+}
+
+/// <summary>Ein Lager der Expedition und was darin liegt.</summary>
+public sealed class Expeditionslager
+{
+    public required int Feld { get; init; }
+    public required double Hoehe { get; init; }
+    /// <summary>Tage Arbeit am Weg hierher, die schon getan sind.</summary>
+    public double Weg { get; internal set; }
+    public bool Steht { get; internal set; }
+    /// <summary>Zelte, Seile und Material in kg. Das Basislager hat, was gekauft wurde.</summary>
+    public double MaterialKg { get; internal set; }
+    public double Rationen { get; internal set; }
+    public double Flaschen { get; internal set; }
+    /// <summary>Lasten, die unterwegs hierher liegen geblieben sind.</summary>
+    public double DepotKg { get; internal set; }
+    /// <summary>Tage, seit jemand die Seile auf dem Weg hierher geprüft hat.</summary>
+    public int SeileSeit { get; internal set; }
+    /// <summary>Einheiten Medizin (P326).</summary>
+    public int Medizin { get; internal set; }
+    /// <summary>Was unten zuletzt über dieses Lager bekannt war: an welchem Tag, wie viele Rationen, wie viele Leute, ob es stand.</summary>
+    public (int Tag, double Rationen, int Leute, bool Stand) Gemeldet { get; internal set; }
+
+    internal JsonObject Speichern() => new() { ["feld"] = Feld, ["hoehe"] = Hoehe, ["steht"] = Steht, ["was"] = new JsonArray(Weg, MaterialKg, Rationen, Flaschen, DepotKg), ["seile"] = SeileSeit, ["medizin"] = Medizin, ["gemeldet"] = new JsonArray(Gemeldet.Tag, Gemeldet.Rationen, Gemeldet.Leute, Gemeldet.Stand ? 1 : 0) };
+    internal static Expeditionslager Laden(JsonObject o) { var w = o["was"]!.AsArray().Select(x => x!.GetValue<double>()).ToArray(); return new() { Feld = o["feld"]!.GetValue<int>(), Hoehe = o["hoehe"]!.GetValue<double>(), Steht = o["steht"]!.GetValue<bool>(), Weg = w[0], MaterialKg = w[1], Rationen = w[2], Flaschen = w[3], DepotKg = w[4], SeileSeit = o["seile"]!.GetValue<int>(), Medizin = o["medizin"]?.GetValue<int>() ?? 0, Gemeldet = o["gemeldet"] is JsonArray g ? (g[0]!.GetValue<int>(), g[1]!.GetValue<double>(), g[2]!.GetValue<int>(), g[3]!.GetValue<int>() == 1) : default }; }
+}
+
+/// <summary>Wie eine Etappe an einem Tag aussieht, so wie es die Leute erwarten.</summary>
+/// <param name="Stunden">Hinauf ohne Last für einen gewöhnlichen Kletterer.</param>
+/// <param name="Chance">Dass es einen auf dem Hin- und Rückweg schwer erwischt.</param>
+/// <param name="Tot">Wie viele davon es nicht überleben, 0 bis 1.</param>
+/// <param name="Schwerste">Der schwerste Wert.</param>
+/// <param name="Steil">Anteil der Zeit, in dem man am Fixseil klettert statt zu gehen.</param>
+/// <param name="Gefroren">So viele der Stunden hinauf sind es bis hinter die letzte Stelle, die gefroren sein sollte, also Eisbruch und Lawinenhänge (P176). 0, wenn es keine gibt.</param>
+public readonly record struct Etappenblick(double Stunden, double StundenHinunter, double Chance, double Tot, double Schwerste, bool Eis, Bewegung.Unfallursache Ursache, double Steil = 0, double Gefroren = 0, double[]? Anteile = null)
+{
+    /// <summary>Was einem gewöhnlichen, ausgeruhten Kletterer allein hinauf und allein hinunter droht, null, wenn der Berg es nicht trennt.</summary>
+    public Wegblick? Hin { get; init; } public Wegblick? Her { get; init; }
+    /// <summary>Stunden hinauf für einen mit diesem Tempo. Gute Ausdauer macht nur das Gehen schneller, wie lange er klettert, hängt an seinem Können (EICHEN-D, Punkt 20).</summary>
+    public double Auf(double tempo) => Schnell ? Stunden : Stunden * Dehnt(tempo, Klettert);
+    public double Ab(double tempo) => Schnell ? StundenHinunter : StundenHinunter * Dehnt(tempo, KlettertAb);
+    /// <summary>Ein langer Zug mit leichtem Gepäck in schneller Gangart (Punkt 21). Die Zeiten gelten schon für genau diese Leute.</summary>
+    public bool Schnell { get; init; }
+    /// <summary>Wie oft auf dieser Etappe ein angeschlagenes Fixseil unter einem reißt und das schwer ausgeht, je Durchgang, und wie viele davon sterben (P99, EICHEN-F).</summary>
+    public double Riss { get; init; } public double RissTot { get; init; }
+    private static double Dehnt(double tempo, double klettert) => tempo * (1 - Math.Clamp(klettert, 0, 1)) + Math.Max(1, tempo) * Math.Clamp(klettert, 0, 1);
+    /// <summary>Anteil der Zeit an Kletterstellen, hinauf und hinunter.</summary>
+    public double Klettert { get; init; }
+    public double KlettertAb { get; init; }
+    /// <summary>Der schwerste Wert, wenn man an den Felsstellen Haken nimmt, 0 ohne Angabe.</summary>
+    public double Haken { get; init; }
+    /// <summary>Das schwerste Pendel, 0 ohne. Das übt man so oft, bis es klappt.</summary>
+    public double Pendel { get; init; }
+    /// <summary>Hängen hier Seile an den steilen Stellen? Dann zählt das eigene Können beim Klettern nicht.</summary>
+    public bool Seile { get; init; }
+    /// <summary>Woran es liegt, wenn es einen trifft: gewürfelt nach den Anteilen von Sturz, Stein, Eis, Lawine, Spalte und Blitz, nicht immer das häufigste (EICHEN-B).</summary>
+    public Bewegung.Unfallursache Zieh(double wurf) { if (Anteile is null) return Ursache; double x = wurf * Anteile.Sum(); for (int k = 0; k < Anteile.Length; k++) if ((x -= Anteile[k]) < 0) return (Bewegung.Unfallursache)k; return Ursache; }
+}
+
+/// <summary>Eine Richtung einer Etappe.</summary>
+/// <param name="Droht">Wie oft es einen trifft, nach Sturz, Stein, Eis, Lawine, Spalte und Blitz.</param>
+/// <param name="Tot">Wie oft es dann tödlich ausgeht.</param>
+/// <param name="Summe">Wie viel besser der gewöhnliche Kletterer dort im Schnitt ist, wo man stürzen kann.</param>
+/// <param name="Abzug">Was ihm Höhe und Müdigkeit dabei schon nehmen.</param>
+/// <param name="Koennen">Sein Können im Fels oder Eis.</param>
+public sealed record Wegblick(double[] Droht, double Tot, double Summe, double Abzug, double Koennen)
+{
+    /// <summary>Wievielmal so oft einer stürzt, dem so viele Punkte fehlen.</summary>
+    public required Func<double, double> Sturz { get; init; }
+    /// <summary>Wie oft einer beim Gehen am steilen Firnhang ausrutscht und nicht mehr bremsen kann, dem gegenüber dem gewöhnlichen Kletterer so viele Punkte fehlen. null, wo es keinen gibt.</summary>
+    public Func<double, double>? Rutscht { get; init; }
+    public double HangAbzug { get; init; }
+}
+
+/// <summary>Was die Expedition vom Berg und vom Wetter braucht.</summary>
+public interface IExpeditionsberg
+{
+    Phase Wetter(DateOnly tag);
+    IReadOnlyList<Phase> Vorhersage(DateOnly heute, int tage, double risikoeinschaetzung);
+    /// <param name="von">Lager, in dem es losgeht, 0 ist das Basislager. Vom letzten geht es zum Gipfel.</param>
+    Etappenblick Etappe(int von, DateOnly tag, bool flasche);
+    /// <summary>Von diesem Lager zum Gipfel und zurück in einem schnellen Zug, mit genau diesen Leuten (Punkt 21). null, wenn es so nicht geht.</summary>
+    Etappenblick? Schnell(int von, IReadOnlyList<Mitglied> leute, DateOnly tag, double los, bool flasche) => null;
+    /// <summary>Wievielmal so oft Sturz, Stein, Eis und Lawine treffen, wenn der Beste am Seil so gut einschätzt (EICHEN-E).</summary>
+    double Augen(Gefahrensorte was, double risiko) => 1;
+    /// <summary>Wie viel von der Gefahr er beim Entscheiden vor sich sieht (EICHEN-I Punkt 10).</summary>
+    double Sieht(double risiko) => 1;
+    /// <summary>Wievielmal so oft es in eine Spalte geht, wenn der Beste am Seil so gut einschätzt. Die Etappen rechnen mit Risikoeinschätzung 5 (EICHEN-I).</summary>
+    double SpalteBlick(double risiko) => 1;
+    /// <summary>So viele Stunden vorher merkt, wer so einschätzt, dass das Wetter umschlägt. Üblich sind 2 (EICHEN-I).</summary>
+    double MerktStunden(double risiko) => 2;
+    /// <summary>Stürmt es am Gipfel, obwohl der Himmel klar ist? Dann bleibt die Gipfelgruppe im Zelt.</summary>
+    bool ObenSturm(DateOnly tag) => false;
+    /// <summary>Stürmt es zu dieser Stunde am Gipfel? Das Wetter kann umschlagen, während sie unterwegs sind.</summary>
+    bool ObenSturm(DateOnly tag, double stunde) => false;
+    /// <summary>Das Wetter dort oben an diesem Tag.</summary>
+    Umgebung Luft(double hoehe, DateOnly tag, double stunde);
+    /// <summary>Hat eine Lawine, Eis oder eine Wechte das Lager auf diesem Feld weggerissen? Danach ist der Platz wieder frei.</summary>
+    bool Verschuettet(int feld, DateOnly tag) => false;
+    /// <summary>Dieses Lager gibt es nicht mehr. Aus den beiden Etappen davor und dahinter wird eine.</summary>
+    void OhneLager(int lager) { }
+    /// <summary>Über diesem Lager hängen keine Seile, dort nimmt die Gipfelgruppe ihr Zelt mit.</summary>
+    void SeileNurBis(int lager) { }
+    /// <summary>Auch über dem letzten Lager hängen jetzt Seile an den steilen Stellen.</summary>
+    void SeileZumGipfel(bool liegen) { }
+    /// <summary>Lager, die in dieser Nacht zerstört wurden, ab 1.</summary>
+    IEnumerable<int> Zerstoert(DateOnly tag, IReadOnlyList<Expeditionslager> lager, Zufall w);
+    /// <summary>Was einem geschieht, der in dem Lager schlief, das gerade weggerissen wurde. null, wenn nur die Zelte im Sturm brachen.</summary>
+    (Bewegung.Unfallursache Woran, Bewegung.Unfallfolge Folge)? ImLager(int lager, int leute, Zufall w) => null;
+    /// <summary>Der Weg zu diesem Lager ist fertig, an den steilen Stellen hängen jetzt Seile, oder sie sind gerade ausgebessert worden.</summary>
+    void Vorbereitet(int lager, DateOnly tag) { }
+    /// <summary>Einer schaut einen Tag lang mit dem Fernglas hinauf und trägt es in seine Karte ein (P104, P110). Gibt, wie viele Felder er gesehen hat, 0 bei schlechter Sicht oder ohne Karte.</summary>
+    int Fernglas(Mitglied wer, int lager, DateOnly tag) => 0;
+    /// <summary>Einer schaut vom Lager aus einen Tag lang zu, wie oft etwas abgeht (P221). Gibt, wie viele Tage er das von dort schon getan hat.</summary>
+    int Zuschauen(Mitglied wer, int lager, DateOnly tag) => 0;
+    int Zugeschaut(Mitglied wer, int lager) => 0;
+    /// <summary>Welcher Anteil der Strecke von einem Lager zum nächsten ihm unbekannt ist und wie viel er hinnimmt, beides 0 bis 1 (P168).</summary>
+    (double Grau, double Hoechstens) Unbekannt(Mitglied wer, int bis) => (0, 1);
+    /// <summary>Die besten Plätze, um sich das Unbekannte an der Linie anzusehen, höchstens drei Tage hin und zurück. Leer, wenn es nichts bringt.</summary>
+    IReadOnlyList<Linien.Aussichtsplatz> Aussicht(Mitglied wer, DateOnly tag) => Array.Empty<Linien.Aussichtsplatz>();
+    /// <summary>Er steht an diesem Platz und schaut einen Tag mit dem Fernglas. Falsch bei schlechter Sicht.</summary>
+    bool SchauVon(Mitglied wer, int feld, DateOnly tag) => false;
+    double Hoehe(int feld) => 0;
+    /// <summary>Wie die Zelte auf diesem Lagerplatz heute dastehen, null, wenn dort keine stehen.</summary>
+    Zeltstand? Zelte(int feld, DateOnly tag) => null;
+    /// <summary>Eine Nacht für die Zelte dort (P118). Gibt den Stand davor und danach.</summary>
+    /// <param name="flach">Der Letzte hat sie flachgelegt.</param>
+    /// <param name="gesichert">Es geht jemand hinaus und spannt nach.</param>
+    (Zeltstand? Vorher, Zeltstand? Danach) Nacht(int feld, DateOnly tag, IReadOnlyCollection<Koerper> bewohner, bool flach, bool gesichert = true) => (null, null);
+    bool FlickeZelt(int feld, double ueberleben) => false;
+    /// <summary>Wie die Fixseile zu diesem Lager aussehen: Sind welche beschädigt, sind welche weg oder begraben (P99)?</summary>
+    (bool Beschaedigt, bool Weg) Seile(int lager, DateOnly tag) => (false, false);
+}

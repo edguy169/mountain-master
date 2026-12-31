@@ -1,0 +1,338 @@
+{
+ "hinweis": "Überall gilt das deutsche Wort in kleinen Buchstaben. Die Programme schreiben es ohne Umlaute und Leerzeichen, die Figuren haben noch die Kürzel aus dem alten Stand",
+ "eigenschaften": {
+  "kälteresistent": {
+   "programm": "kaelteresistent",
+   "kuerzel": "COLD_RESISTANT"
+  },
+  "kälteempfindlich": {
+   "programm": "kaelteempfindlich",
+   "kuerzel": "COLD_SENSITIVE"
+  },
+  "hitzeresistent": {
+   "programm": "hitzeresistent",
+   "kuerzel": "HEAT_TOLERANT"
+  },
+  "hitzeempfindlich": {
+   "programm": "hitzeempfindlich",
+   "kuerzel": "HEAT_SENSITIVE"
+  },
+  "tiefe reserven": {
+   "programm": "tiefe_reserven",
+   "kuerzel": "DEEP_RESERVES"
+  },
+  "flache reserven": {
+   "programm": "flache_reserven",
+   "kuerzel": "SHALLOW_RESERVES"
+  },
+  "schnelle erholung": {
+   "programm": "schnelle_erholung",
+   "kuerzel": "FAST_RECOVERY"
+  },
+  "langsame erholung": {
+   "programm": "langsame_erholung",
+   "kuerzel": "SLOW_RECOVERY"
+  },
+  "robust": {
+   "programm": "robust",
+   "kuerzel": "INJURY_RESISTANT"
+  },
+  "verletzungsanfällig": {
+   "programm": "verletzungsanfaellig",
+   "kuerzel": "FRAGILE"
+  },
+  "starker magen": {
+   "programm": "starker_magen",
+   "kuerzel": "STRONG_STOMACH"
+  },
+  "schwacher magen": {
+   "programm": "schwacher_magen",
+   "kuerzel": "WEAK_STOMACH"
+  },
+  "appetit in der höhe": {
+   "programm": "appetit_in_der_hoehe",
+   "kuerzel": "ALTITUDE_APPETITE"
+  },
+  "kein appetit in der höhe": {
+   "programm": "kein_appetit_in_der_hoehe",
+   "kuerzel": "LOW_APPETITE_AT_ALTITUDE"
+  },
+  "leichter schlaf": {
+   "programm": "leichter_schlaf",
+   "kuerzel": "LIGHT_SLEEPER"
+  },
+  "tiefer schlaf": {
+   "programm": "tiefer_schlaf",
+   "kuerzel": "HEAVY_SLEEPER"
+  },
+  "waghalsig": {
+   "programm": "waghalsig",
+   "kuerzel": "RECKLESS"
+  },
+  "vorsichtig": {
+   "programm": "vorsichtig",
+   "kuerzel": "CAUTIOUS"
+  },
+  "furchtlos": {
+   "programm": "furchtlos",
+   "kuerzel": "FEARLESS"
+  },
+  "ängstlich": {
+   "programm": "aengstlich",
+   "kuerzel": "NERVOUS"
+  },
+  "stur": {
+   "programm": "stur",
+   "kuerzel": "STUBBORN"
+  },
+  "geduldig": {
+   "programm": "geduldig",
+   "kuerzel": "PATIENT"
+  },
+  "ungeduldig": {
+   "programm": "ungeduldig",
+   "kuerzel": "IMPATIENT"
+  },
+  "wetteifernd": {
+   "programm": "wetteifernd",
+   "kuerzel": "COMPETITIVE"
+  },
+  "unabhängig": {
+   "programm": "unabhaengig",
+   "kuerzel": "INDEPENDENT"
+  },
+  "teamspieler": {
+   "programm": "teamspieler",
+   "kuerzel": "TEAM_PLAYER"
+  },
+  "egoistisch": {
+   "programm": "egoistisch",
+   "kuerzel": "SELFISH"
+  },
+  "abgebrüht": {
+   "programm": "abgebrueht",
+   "kuerzel": "COLD_BLOODED"
+  },
+  "geborener anführer": {
+   "programm": "geborener_anfuehrer",
+   "kuerzel": "NATURAL_LEADER"
+  },
+  "konfliktscheu": {
+   "programm": "konfliktscheu",
+   "kuerzel": "CONFLICT_AVERSE"
+  },
+  "streitlustig": {
+   "programm": "streitlustig",
+   "kuerzel": "CONFRONTATIONAL"
+  },
+  "treu": {
+   "programm": "treu",
+   "kuerzel": "LOYAL"
+  },
+  "ruhig unter druck": {
+   "programm": "ruhig_unter_druck",
+   "kuerzel": "CALM_UNDER_PRESSURE"
+  },
+  "neigt zu panik": {
+   "programm": "neigt_zu_panik",
+   "kuerzel": "PANIC_PRONE"
+  },
+  "optimistisch": {
+   "programm": "optimistisch",
+   "kuerzel": "OPTIMISTIC"
+  },
+  "pessimistisch": {
+   "programm": "pessimistisch",
+   "kuerzel": "PESSIMISTIC"
+  },
+  "selbstsicher": {
+   "programm": "selbstsicher",
+   "kuerzel": "CONFIDENT"
+  },
+  "unsicher": {
+   "programm": "unsicher",
+   "kuerzel": "INSECURE"
+  },
+  "diszipliniert": {
+   "programm": "diszipliniert",
+   "kuerzel": "DISCIPLINED"
+  },
+  "undiszipliniert": {
+   "programm": "undiszipliniert",
+   "kuerzel": "UNDISCIPLINED"
+  },
+  "anpassungsfähig": {
+   "programm": "anpassungsfaehig",
+   "kuerzel": "ADAPTABLE"
+  },
+  "starr": {
+   "programm": "starr",
+   "kuerzel": "RIGID"
+  },
+  "mitfühlend": {
+   "programm": "mitfuehlend",
+   "kuerzel": "EMPATHETIC"
+  },
+  "gefühlskalt": {
+   "programm": "gefuehlskalt",
+   "kuerzel": "CALLOUS"
+  },
+  "verantwortungsbewusst": {
+   "programm": "verantwortungsbewusst",
+   "kuerzel": "RESPONSIBLE"
+  },
+  "verantwortungslos": {
+   "programm": "verantwortungslos",
+   "kuerzel": "IRRESPONSIBLE"
+  },
+  "ehrgeizig": {
+   "programm": "ehrgeizig",
+   "kuerzel": "AMBITIOUS"
+  },
+  "ohne ehrgeiz": {
+   "programm": "ohne_ehrgeiz",
+   "kuerzel": "UNAMBITIOUS"
+  },
+  "stolz": {
+   "programm": "stolz",
+   "kuerzel": "PROUD"
+  },
+  "bescheiden": {
+   "programm": "bescheiden",
+   "kuerzel": "HUMBLE"
+  },
+  "entschlossen": {
+   "programm": "entschlossen",
+   "kuerzel": "DECISIVE"
+  },
+  "unentschlossen": {
+   "programm": "unentschlossen",
+   "kuerzel": "INDECISIVE"
+  },
+  "kontrollierend": {
+   "programm": "kontrollierend",
+   "kuerzel": "CONTROLLING"
+  },
+  "gelassen": {
+   "programm": "gelassen",
+   "kuerzel": "EASYGOING"
+  },
+  "gesellig": {
+   "programm": "gesellig",
+   "kuerzel": "SOCIABLE"
+  },
+  "verschlossen": {
+   "programm": "verschlossen",
+   "kuerzel": "RESERVED"
+  },
+  "vertrauensvoll": {
+   "programm": "vertrauensvoll",
+   "kuerzel": "TRUSTING"
+  },
+  "misstrauisch": {
+   "programm": "misstrauisch",
+   "kuerzel": "SUSPICIOUS"
+  },
+  "aufopfernd": {
+   "programm": "aufopfernd",
+   "kuerzel": "SELF_SACRIFICING"
+  },
+  "widerstandsfähig": {
+   "programm": "widerstandsfaehig",
+   "kuerzel": "RESILIENT"
+  },
+  "leicht entmutigt": {
+   "programm": "leicht_entmutigt",
+   "kuerzel": "DEMORALIZED_EASILY"
+  },
+  "abenteuerlustig": {
+   "programm": "abenteuerlustig",
+   "kuerzel": "ADVENTUROUS"
+  },
+  "visionär": {
+   "programm": "visionaer",
+   "kuerzel": "VISIONARY"
+  },
+  "feminist": {
+   "programm": "feminist",
+   "kuerzel": "FEMINIST"
+  },
+  "felskletterer": {
+   "programm": "felskletterer",
+   "kuerzel": "ROCK_CLIMBER"
+  },
+  "nur fels": {
+   "programm": "nur_fels",
+   "kuerzel": "ROCK_PURIST"
+  }
+ },
+ "mag": {
+  "neue Routen": "NEW_ROUTES",
+  "Erstbesteigungen": "FIRST_ASCENTS",
+  "Alpinstil": "ALPINE_STYLE",
+  "Belagerung": "SIEGE_STYLE",
+  "Winter": "WINTER",
+  "Bigwall": "BIG_WALL",
+  "große Höhe": "HIGH_ALTITUDE",
+  "angesehene Ziele": "HIGH_PRESTIGE",
+  "berühmte Ziele": "HIGH_FAME",
+  "allein": "SOLO",
+  "frei allein": "FREE_SOLO",
+  "Tempo": "SPEED",
+  "Alpen": "ALPS",
+  "Himalaya": "HIMALAYA",
+  "Patagonien": "PATAGONIA",
+  "Westküste der USA": "WEST_COAST_USA"
+ },
+ "macht_nie": {
+  "Winter": "NO_WINTER",
+  "Bigwall": "NO_BIG_WALL",
+  "allein": "NO_SOLO",
+  "frei allein": "NO_FREE_SOLO",
+  "klettert nicht": "NO_CLIMBING"
+ },
+ "talent": {
+  "niedrig": "LOW",
+  "normal": "NORMAL",
+  "gut": "GOOD",
+  "Elite": "ELITE",
+  "außergewöhnlich": "EXCEPTIONAL"
+ },
+ "schwerpunkt": {
+  "Allrounder": "ALPINE_ALL_ROUNDER",
+  "Fels und Big Wall": "ROCK_BIG_WALL",
+  "Eis und Mixed": "ICE_MIXED",
+  "Höhe": "HIGH_ALTITUDE",
+  "Ausdauer und Tempo": "ENDURANCE_SPEED",
+  "Überleben und Entdecken": "SURVIVAL_EXPLORER",
+  "Expeditionsleitung": "EXPEDITION_LEADER"
+ },
+ "faehigkeiten": {
+  "fels": "rock_climbing",
+  "eis": "ice_climbing",
+  "ausdauer": "endurance",
+  "kraft": "strength",
+  "hoehe": "altitude",
+  "ueberleben": "survival",
+  "orientierung": "navigation",
+  "risiko": "risk_assessment",
+  "nerven": "mental",
+  "fuehrung": "leadership"
+ },
+ "berufe": {
+  "Hilfsarbeit": "GENERAL_WORKER",
+  "Fabrik": "FACTORY_INDUSTRIAL",
+  "Büro": "OFFICE_ADMIN",
+  "Handwerk": "TRADESPERSON",
+  "Lehrer": "TEACHER",
+  "Ingenieur": "ENGINEER",
+  "Arzt": "DOCTOR",
+  "Anwalt": "LAWYER",
+  "Bergführer": "MOUNTAIN_GUIDE",
+  "Skigebiet": "SKI_WORK",
+  "Waldarbeit": "FORESTRY",
+  "Profi": "PROFESSIONAL_CLIMBER",
+  "Student": "STUDENT",
+  "Keine": "UNEMPLOYED"
+ }
+}

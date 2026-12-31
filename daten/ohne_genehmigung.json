@@ -1,0 +1,89 @@
+{
+ "quelle": "P281 bis P284",
+ "wer_macht_es": {
+  "_": "gebaut wie P240. Er macht es, wenn Versuchung größer ist als Vorsicht plus Schwere. Kein Würfel",
+  "vorsicht": {
+   "immer": 22,
+   "verantwortungsbewusst": 10,
+   "vorsichtig": 10,
+   "ängstlich": 10,
+   "diszipliniert": 5,
+   "konfliktscheu": 5,
+   "verantwortungslos": -10
+  },
+  "versuchung": {
+   "gross": 12,
+   "traum": 20,
+   "erlaubt_geht_es_in_3_jahren_nicht": 6,
+   "ein_anderer_will_dasselbe": 6,
+   "unabhängig": 8,
+   "waghalsig": 8,
+   "abenteuerlustig": 6,
+   "streitlustig": 4,
+   "ehrgeizig": 4
+  },
+  "schwere": {
+   "klein und abgelegen": -4,
+   "bekannter berg": 6,
+   "gesperrte grenze": 14
+  }
+ },
+ "erwischt_am_berg": {
+  "klein und abgelegen": 0.03,
+  "bekannter berg": 0.2,
+  "gesperrte grenze": 0.25,
+  "je_weitere_expedition_am_berg": 0.1,
+  "traeger_oder_hochtraeger_dabei": 0.15,
+  "hoechstens": 0.7
+ },
+ "danach": {
+  "quelle": "P283",
+  "erzaehlt": {
+   "ansehen_und_ruhm": "voll",
+   "amt_greift_durch": {
+    "klein und abgelegen": 0.25,
+    "bekannter berg": 0.75,
+    "gesperrte grenze": 0.25
+   }
+  },
+  "schweigt": {
+   "ansehen_und_ruhm": "nichts, bis es herauskommt",
+   "kommt_heraus": "nur wenn Mitwisser reden (P239), dann wie erzählt"
+  },
+  "wer_erzaehlt": {
+   "sofort": [
+    "stolz",
+    "ehrgeizig",
+    "wetteifernd",
+    "Profi"
+   ],
+   "schweigt": [
+    "verschlossen",
+    "bescheiden",
+    "konfliktscheu"
+   ],
+   "sonst": "erzählt es, wenn er in den nächsten 3 Jahren nichts in diesem Land plant, sonst erst danach",
+   "trifft_beides_zu": "das, was öfter zutrifft, bei Gleichstand wie sonst"
+  }
+ },
+ "strafe": {
+  "quelle": "P284",
+  "geldstrafe": {
+   "bis_1977": "so viel wie die Gebühr",
+   "ab_1978": "doppelte Gebühr"
+  },
+  "sperre_jahre": 5,
+  "noch_einmal": 10,
+  "gilt_fuer": "alle, die mitgemacht haben",
+  "nicht_bezahlt": "Sperre bleibt, bis er zahlt",
+  "am_berg_erwischt": "Tour sofort vorbei",
+  "gesperrte_grenze": "in Tibet 2 Monate Haft, danach ausgewiesen, die Sperre gilt im Nachbarland, aus dem er kam",
+  "bilanz_des_leiters": -2
+ },
+ "anlass": [
+  "Land oder Berg gesperrt",
+  "in 3 Jahren kein Platz oder kein Geld für die Gebühr",
+  "schon dort, will den Nachbarberg als zweites Ziel oder zum Anpassen"
+ ],
+ "nie": "im Auftrag von Verein oder Staat"
+}

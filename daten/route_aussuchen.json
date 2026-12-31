@@ -1,0 +1,37 @@
+{
+ "stand": "v316, P219 und P220, Startwerte",
+ "ideen": {
+  "_hinweis": "Eine Linie kommt auf die Merkliste, sobald er genug über sie weiß (P222). So viele holt ein anderer Kletterer beim Planen hervor. Was der Spieler nebenbei lernt, steht in wissen_lernen.json",
+  "je_planung": {
+   "sucher": 3,
+   "mag_neue_routen": 1,
+   "andere": 1
+  },
+  "merkliste_hoechstens": 10,
+  "schaut_fotos_durch": [
+   "sucher"
+  ],
+  "erkundungstour": [
+   "sucher"
+  ],
+  "andere_nur_fuer": [
+   "großes Projekt",
+   "Prestige",
+   "Herausforderung"
+  ]
+ },
+ "gefallen": {
+  "vorliebe": 2,
+  "eigenschaft": 1.4,
+  "erstes": 1.4,
+  "freund": 1.4,
+  "eigene_idee_und_mag_neues": 2
+ },
+ "kredit": {
+  "anteil_grosses_projekt": 0.55,
+  "anteil_lebenstraum": 0.7,
+  "waghalsig": 1.4,
+  "vorsichtig": 0.77,
+  "hoechstens": 1
+ }
+}

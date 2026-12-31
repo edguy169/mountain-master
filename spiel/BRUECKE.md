@@ -1,0 +1,719 @@
+# Brücke zwischen Kern und Oberfläche
+
+Stand S6. Gilt nach P325. Die Liste je Seite wird mit jeder Seite länger. Wer eine Seite oder Nachricht ändert, ändert den Abschnitt "Die Listen" im selben Zug (`dotnet run --project spiel/kern.tests -- bruecke-liste` schreibt ihn, ein Test vergleicht ihn mit dem Code).
+
+## Regeln
+
+- Kern (C#) und Oberfläche (HTML, JavaScript) reden nur über Nachrichten in JSON. Es gibt keinen anderen Weg.
+- Eine Nachricht hat genau drei Teile, nichts sonst.
+
+```json
+{"seite": "ziel", "art": "zeile_aendern", "daten": {"zeile": "jahr", "richtung": 1}}
+```
+
+  - `seite` ist die Seite der Oberfläche, zu der die Nachricht gehört.
+  - `art` sagt, was die Nachricht bedeutet.
+  - `daten` ist ein JSON-Objekt mit den Angaben der Art. Es dürfen genau die Angaben darin stehen, die in der Liste stehen, keine fehlt, keine ist übrig, jede hat die angegebene Art (text, zahl, wahrheit, liste, objekt).
+- Es gibt zwei Richtungen.
+  - **Kern an Oberfläche**: fertige Werte zum Anzeigen. Die Oberfläche rechnet nichts selbst.
+  - **Oberfläche an Kern**: nur die Auswahl, also was angeklickt oder eingegeben wurde. Nie ein Ergebnis, nie eine Regel.
+- Der Kern prüft jede Nachricht der Oberfläche gegen die Liste der Seite. Was nicht stimmt (kein JSON, fremdes Feld, unbekannte Seite oder Art, falsche oder fehlende Angabe, mehr als 1 MB), wird **nicht ausgeführt**. Die Antwort ist eine Nachricht der Seite `bruecke` mit der Art `fehler` und einem Satz als Grund.
+- Der Kern darf selbst nur senden, was in seiner Liste steht. Sonst ist es ein Fehler im Kern und die Prüfung wird rot.
+- Antworten gehören zur Seite der Auswahl. Eine Auswahl kann keine, eine oder mehrere Nachrichten des Kerns auslösen. Mit der Auswahl `start_fragen` fragt eine Seite, was der Kern gerade weiß. Fast alle Seiten (S6) antworten gleich: `texte` und `werte`, nach jeder weiteren Auswahl kommen die `werte` neu oder mit `zeige` die nächste Seite. Seiten mit `ueber` liegen über der Seite darunter (Menü, Profil).
+- Zahlen, Texte und Listen sind gewöhnliches JSON. Kommazahlen werden mit Punkt geschrieben.
+- **Kein Text im Code (P330).** Jeder Text, den der Spieler sieht, steht in `spiel/texte/en.json` (Grundsprache, muss vollständig sein) und `spiel/texte/de.json` (darf leer sein oder Lücken haben, dann gilt der englische Text). Ein Schlüssel hat zwei Teile mit einem Punkt. Für die Seiten aus S6 heißt er `seite.NAME_text` (NAME ist die Seite), `seite.alle_text` gilt für alle diese Seiten, `allgemein.` für alles, `seite.bsp_` und `seite.fmt_` braucht nur der Kern für fertige Werte. Die Oberfläche hat nur Schlüssel (`data-t`, `data-t-alt`, `data-t-label` im HTML), der Kern schickt die Texte der Seite in der gewählten Sprache mit der Nachricht `texte`. Lücken wie `{nr}` füllt die Oberfläche aus den Daten der Nachricht. Meldungen, die der Kern selbst zusammensetzt (Laden, Spielstand), sind Schlüssel mit Werten und werden erst bei der Anzeige zu Text. Ein Test (`TexteTests`) prüft, dass jeder Schlüssel im Code einen englischen Text hat, jeder Text gebraucht wird und in HTML, JavaScript und Kern kein Satz steht. Entwicklertexte (Fehler für Programmierer, die Beschreibungen in diesem Dokument, Prüfprotokolle) sind kein Spieltext und dürfen im Code stehen.
+- Welche Sprache gilt, entscheidet der Kern (Einstellungen, `einstellungen.json` im Ordner des Spielers). Die Oberfläche schickt nur `zeile_aendern` mit der Zeile und der Richtung. Dasselbe gilt für Einheiten und Anzeige, Zahlen mit Einheit kommen immer als fertiger Text vom Kern.
+
+## So läuft es im Fenster
+
+- Windows (WebView2). Die Oberfläche schickt mit `window.chrome.webview.postMessage(objekt)`, der Kern antwortet mit `PostWebMessageAsJson`. In `spiel/oberflaeche/bruecke.js` steht das an einer Stelle, die Seiten benutzen nur `Bruecke.senden(seite, art, daten)` und `Bruecke.auf(seite, art, funktion)`.
+- Ohne Fenster (Entwicklung unter Linux, Probe der Oberfläche) läuft derselbe Kern mit `dotnet run --project spiel/kern.tests -- bruecke-stdio`. Jede Zeile auf stdin ist eine Nachricht an den Kern, jede Zeile auf stdout eine Nachricht an die Oberfläche.
+
+## Die 3D-Ansicht (S6.3)
+
+Die Ansicht ist ein einziges Programm, `ansicht/berg.js`. Die eigenständige Seite für den Kartenbau (`ansicht/app.js`) und das Spiel (`spiel/oberflaeche/berg3d.js`) benutzen beide genau dieses. Im Spiel spricht sie über die Seite `berg3d`, egal auf welcher Seite sie gerade steht.
+
+- **Dateien.** Das Fenster gibt der Oberfläche den Hauptordner frei. Die Ansicht holt sich Gelände, Felder und Wandnetze selbst aus `massive/`, der Kern liest seine Zahlen für sich. Beide lesen nur beim Betreten einer Gegend und dann gleichzeitig, deshalb kommt `gegend` sofort.
+- **Wissen.** Was in den Feldern steckt, zeigt die Ansicht im Spiel nie aus der Karte, sondern nur aus `wissen`. Je Feld sind das 4 Byte.
+
+| Byte | Bits | Inhalt |
+|---|---|---|
+| 0 | alle | Mitte der Schätzung, 1 bis 10, 0 nie gesehen |
+| 1 | 0 und 1 | Wissen über die Schwierigkeit, 0 nie gesehen, 1 unsicher, 2 ziemlich sicher, 3 bekannt (P110) |
+| 1 | 2 und 3 | Wissen über die Gefahr, ebenso |
+| 1 | 4 und 5 | Lawinen, 0 nichts gesehen, 1 selten, 2 ab und zu, 3 oft |
+| 1 | 6 und 7 | Steinschlag, ebenso |
+| 2 | 0 und 1 | Eisschlag, ebenso |
+| 2 | 2 und 3 | Spalten |
+| 2 | 4 und 5 | Wechten |
+| 2 | 6 und 7 | Schlafplatz, 0 nur sitzen bis 3 gut |
+| 3 | 0 bis 3 | untere Zahl der Spanne |
+| 3 | 4 bis 7 | Breite der Spanne |
+
+- **Für S5.1.** Woher Ort, Zeit, Figur, andere Leute und Verirren kommen, steht in `ISeitenwerte` (`Berg3D`, `Tourort`, `Linien`, `RouteNehmen`, `Leiste`). Heute liefert das `Beispiel/BeispielBerg.cs`. Lager, Fixseile, Spuren, Schnee und Wissen liest `Bergansicht` schon aus der echten Welt.
+
+## Eine neue Seite anlegen
+
+1. In `spiel/kern/Seiten/` eine Klasse von `WerteSeite` schreiben (Angaben, Auswahlen, `Werte()`) und in `Seitenliste` eintragen. Woher die Werte kommen, steht in `ISeitenwerte`. In S6 sind das feste Beispielwerte in `spiel/kern/Seiten/Beispiel/`, nur diese Stelle wird später durch echte Werte ersetzt.
+2. In `spiel/oberflaeche/seiten_vorher.js` oder `seiten_tour.js` eine Funktion mit dem Namen der Seite schreiben. Sie bekommt die Werte und gibt Elemente zurück, Bausteine stehen in `bausteine.js`.
+3. In `spiel/probe_ablauf.py` durchklicken und fotografieren.
+4. Den Abschnitt "Die Listen" neu erzeugen und hier einfügen.
+
+### Seite `abenteuer`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Unterwegs auf einem Abenteuer, links die Karte, rechts was passiert | `leiste` (objekt, datum, uhr (leer im Lager), ort, wetter, zeichen (klar, wolken, schnee), zustand (text und art), seiten (Menü links, je id, name und an), name und gesicht der eigenen Figur), `relief` (objekt, Reliefkarte eines Abenteuers, leer beim Klettern: bild (Kennung für die Seite relief), breite und hoehe der Fläche, linie, gegangen (Punkte), orte (je x, y, name, seite (rechts, links, oben, unten, leer ohne Namen) und art), hier und tagesziel (x und y oder leer), massstab (breite und text), nah und kann_nah), `titel` (text, wo sie sind), `notfall` (wahrheit, roter Streifen über der Szene, wenn einer nicht mehr gehen kann), `text` (liste, Sätze zu dem, was passiert ist), `zitate` (liste, was jemand sagt, je text und gesicht), `frage` (text, worum es geht, leer wenn nichts zu entscheiden ist), `wahl` (liste, Antworten auf die Frage, je nr, name, zeit, meinung und art (achtung, wenn die Figur abrät)), `sonst` (liste, was man ohne Frage tun kann, je id und name), `kann_weiter` (wahrheit, nein, solange eine Frage offen oder alles vorbei ist), `ende` (wahrheit, ja, wenn nur noch der Bericht kommt), `leute` (liste, die Gruppe, je name, text, art und gesicht), `vorraete` (liste, je name, wert und art), `wetter` (liste, die nächsten Tage, je tag, zeichen, wort und achtung), `zeilen` (liste, Zeilen mit zwei Pfeilen, je Zeile id, name (fertiger Text), wert (fertiger Text) und frei (nein, wenn es nur einen Wert gibt)) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `seite` | Ein Punkt im Menü links (Antwort zeige) | `id` (text, id der Seite) |
+| `ich` | Das eigene Bild unten links (Antwort zeige mit dem Profil) | keine |
+| `weiter` | Ein Tag, bis etwas passiert, oder am Ende zum Bericht (Antwort zeige) | `wie` (text, tag oder ereignis) |
+| `wahl` | Eine Antwort (Antwort zeige) | `nr` (zahl, Nummer) |
+| `sonst` | Pause, umkehren, allein weiter oder Hilfe rufen (Antwort zeige, vorher oft mit einer Frage) | `id` (text, id) |
+| `zeile_aendern` | Ein Pfeil an einer Zeile (Antwort werte) | `zeile` (text, id der Zeile), `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
+| `karte` | Ganze Strecke oder nur die Umgebung (Antwort werte) | `nah` (wahrheit, ja für die Umgebung) |
+| `ganze_tour` | Whole trip (Antwort zeige) | keine |
+
+### Seite `aussehen`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | New climber, Schritt 2, Name und Aussehen (P311) | `name` (text, Vor- und Nachname), `wer` (text, Alter und Ort), `gesicht` (objekt, Kopf für den Zeichner, mit schluessel, angaben, ton und farbe), `kann_weiter` (wahrheit, nein, solange auf dieser Seite etwas nicht passt), `grund` (text, warum es nicht weitergeht, sonst leer), `zeilen` (liste, Zeilen mit zwei Pfeilen, je Zeile id, name (fertiger Text), wert (fertiger Text) und frei (nein, wenn es nur einen Wert gibt)), `frau` (wahrheit, ja für eine Frau), `fest` (wahrheit, ja, wenn man hier nicht zwischen Mann und Frau wählt, in der Kindheit ist es immer ein Junge (P199)), `vorname` (text, Vorname), `nachname` (text, Nachname) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `wuerfeln` | Der Knopf mit dem Würfel (Antwort werte) | keine |
+| `zurueck` | Back (Antwort zeige) | keine |
+| `weiter` | Next (Antwort zeige) | keine |
+| `zeile_aendern` | Ein Pfeil an einer Zeile (Antwort werte) | `zeile` (text, id der Zeile), `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
+| `geschlecht` | Mann oder Frau (Antwort werte) | `frau` (wahrheit, ja für eine Frau) |
+| `name_schreiben` | Ein Name wurde geschrieben (Antwort werte) | `vorname` (text, Vorname), `nachname` (text, Nachname) |
+| `name_wuerfeln` | Der Würfel neben dem Namen (Antwort werte) | keine |
+
+### Seite `berg`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Am Berg, links der Berg in 3D, rechts die Szene (P303) | `leiste` (objekt, datum, uhr (leer im Lager), ort, wetter, zeichen (klar, wolken, schnee), zustand (text und art), seiten (Menü links, je id, name und an), name und gesicht der eigenen Figur), `karte` (wahrheit, ja, wenn es den Berg in 3D gibt), `umplanen` (wahrheit, ja, solange man den Weg noch ändern kann), `spielweise` (zahl, 0 alles spielen, 1 nur bei Gefahr fragen), `notfall` (wahrheit, roter Streifen über der Szene), `titel` (text, Überschrift der Szene), `text` (text, höchstens vier Sätze), `zitate` (liste, was die anderen sagen, je text und gesicht), `wahl` (liste, Möglichkeiten, je nr, name, zeit (wie lange dieser Schritt dauert, oder der Grund, warum es nicht geht), meinung (was der eigene Kletterer davon hält), art (achtung, wenn er abrät) und geht), `leute` (liste, die Seilschaft, je name, text, art und gesicht), `bis_ziel` (text, wie lange es bis oben oder unten noch dauert, steht einmal über den Möglichkeiten, leer ohne Auswahl), `essen` (text, wie lange das Essen reicht), `heute` (liste, die letzten drei Dinge, je uhr und text) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `seite` | Ein Punkt im Menü links (Antwort zeige) | `id` (text, id der Seite) |
+| `ich` | Das eigene Bild unten links (Antwort zeige mit dem Profil) | keine |
+| `wahl` | Eine Möglichkeit (Antwort zeige) | `nr` (zahl, Nummer) |
+| `spielweise` | Play it all, Only danger oder Skip to the end (Antwort zeige) | `nr` (zahl, Nummer) |
+| `rucksaecke` | Backpacks (Antwort zeige mit der Packliste) | keine |
+| `umplanen` | Change the route (Antwort zeige) | keine |
+| `ganze_tour` | Whole trip (Antwort zeige) | keine |
+
+### Seite `berg3d`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `gegend` | Diese Karte zeigen. Kommt sofort, damit die Oberfläche schon lädt, während der Kern die Gegend betritt | `ordner` (text, Ordner der Karte), `nebenan` (wahrheit, ja, wenn sie im Kartenprojekt liegt und nicht in massive/), `ziel` (text, Kennung des Bergs, damit man ihn schon sieht, bevor der Kern fertig ist), `route` (text, Kennung der geplanten Route, kann leer sein) |
+| `wissen` | Was die Figur über jedes Feld weiß oder glaubt (P110), nie die Wahrheit | `stand` (text, Kennung, die Oberfläche schickt sie bei offen wieder mit), `daten` (text, je Feld 4 Byte, gzip und Base64, Aufbau in spiel/BRUECKE.md) |
+| `schnee` | Wo Neuschnee liegt | `daten` (text, je Feld 1 Byte (0 keiner, 255 ganz weiß), gzip und Base64, leer ohne Schnee) |
+| `bild` | Alles, was über dem Berg liegt | `seite` (text, Name der Seite, auf der die Ansicht steht), `modus` (text, route (ansehen), linie (zeichnen, alle Felder farbig) oder tour (nur die eigene Linie)), `zeigt` (liste, Felder mit Farbe und Muster), `linien` (liste, je art (weg, route, luecke, umweg, seil, spur), felder und route (Kennung in der Karte, sonst leer)), `ringe` (liste, Felder, die man als Nächstes antippen kann), `marken` (liste, schwerste und gefährlichste Stellen, je nr, feld, art (schwer oder gefahr) und an), `leute` (liste, andere, je name, feld und blass (nur gehört, nicht gesehen)), `frage` (zahl, Feld mit Fragezeichen, wenn man merkt, dass man verirrt ist, sonst minus 1), `ich` (objekt, die eigene Linie und wo man ist, mit schluessel, route, felder, glied, irr (Irrwege) und sekunden (so lange wandert der Punkt), leer vor der Tour), `schilder` (liste, je name, art (gipfel, huette, lager, depot), feld, x, y, z und wichtig, dazu ziel (ja) beim Berg, auf den man will), `licht` (objekt, hoch und richtung der Sonne in Grad, dunkel (so viele Grad unter dem Horizont ist Nacht), halb und weg (schlechte Sicht in Metern, 0 heißt klar) und lampe in Metern), `blick` (objekt, wohin die Kamera schaut, mit nr (neu heißt hinfliegen), felder, wand (Kennung der Wand von vorn, sonst leer) und wandfelder (was darin in der Mitte steht)) |
+| `feld` | Antwort auf feld, die Werte eines Felds, wie die Figur sie kennt | `feld` (zahl, Nummer, minus 1 wenn es hier nichts zu zeigen gibt), `quelle` (text, wie sicher sie sich ist), `zeilen` (liste, je name, wert und art) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `offen` | Die Ansicht ist zu sehen (Antwort gegend, wissen, schnee und bild) | `seite` (text, Name der Seite, auf der die Ansicht steht), `ordner` (text, Karte, die sie schon hat, sonst leer), `stand` (text, Wissen, das sie schon hat, sonst leer) |
+| `feld` | Ein Klick auf ein Feld (Antwort feld, beim Zeichnen kommt es zur Linie dazu) | `seite` (text, Name der Seite, auf der die Ansicht steht), `feld` (zahl, Nummer des Felds) |
+| `strich` | Eine Linie mit gedrückter Maustaste (Antwort bild) | `seite` (text, Name der Seite, auf der die Ansicht steht), `felder` (liste, Felder in der Reihenfolge, in der die Maus darüber ging) |
+| `marke` | Eine markierte Stelle angeklickt (Antwort bild) | `seite` (text, Name der Seite, auf der die Ansicht steht), `nr` (zahl, Nummer der Stelle) |
+| `da` | Die Gegend ist fertig gezeichnet (keine Antwort) | `ms` (zahl, wie lange es vom Öffnen an gedauert hat, fürs Protokoll) |
+
+### Seite `bericht`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Der Bericht am Ende der Tour (P325) | `titel` (text, Berg und Route), `zeit` (text, Monat und Jahr), `karte` (wahrheit, ja, wenn die fertige Linie in 3D zu sehen ist), `abenteuer` (wahrheit, ja nach einem Abenteuer ohne Klettern), `relief` (objekt, Reliefkarte eines Abenteuers, leer beim Klettern: bild (Kennung für die Seite relief), breite und hoehe der Fläche, linie, gegangen (Punkte), orte (je x, y, name, seite (rechts, links, oben, unten, leer ohne Namen) und art), hier und tagesziel (x und y oder leer), massstab (breite und text), nah und kann_nah), `geschichte` (wahrheit, ja in der Kindheit, dann geht es danach in der Geschichte weiter), `zeilen` (liste, Ausgang, Dauer, Gipfel, Verletzungen, Erfrierungen und was neu ist, je name, wert und art) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `nachlesen` | Read again (Antwort zeige) | keine |
+| `neue_tour` | New climb (Antwort zeige) | keine |
+
+### Seite `blatt`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Ein Blatt zum Nachlesen, die ganze Tour oder alle Vorräte | `titel` (text, Überschrift), `art` (text, tagebuch oder vorraete), `teile` (liste, je titel und zeilen mit links und rechts) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `schliessen` | Das Kreuz (Antwort zeige mit der Seite darunter) | keine |
+
+### Seite `charakter`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | New climber, Schritt 4, Charakter und Körper | `name` (text, Vor- und Nachname), `wer` (text, Alter und Ort), `gesicht` (objekt, Kopf für den Zeichner, mit schluessel, angaben, ton und farbe), `kann_weiter` (wahrheit, nein, solange auf dieser Seite etwas nicht passt), `grund` (text, warum es nicht weitergeht, sonst leer), `gruppen` (liste, Charakter, Körper und Vorlieben, je name, stand (fertiger Text, wie viele gewählt sind) und eigenschaften mit id, name, an und frei (nein, wenn ein Gegensatz gewählt oder die Grenze erreicht ist)) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `wuerfeln` | Der Knopf mit dem Würfel (Antwort werte) | keine |
+| `zurueck` | Back (Antwort zeige) | keine |
+| `weiter` | Done (Antwort zeige) | keine |
+| `eigenschaft` | Eine Eigenschaft an- oder abwählen (Antwort werte) | `id` (text, id der Eigenschaft) |
+
+### Seite `einstellungen`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Was gerade eingestellt ist | `zeilen` (liste, Zeilen mit zwei Pfeilen, je Zeile id, name (fertiger Text), wert (fertiger Text) und frei (nein, wenn es nur einen Wert gibt)) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `zeile_aendern` | Ein Pfeil an einer Zeile, sprache, einheiten oder anzeige (Antwort texte und werte) | `zeile` (text, id der Zeile), `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
+| `zurueck` | Back (Antwort zeige mit der Seite davor) | keine |
+
+### Seite `expedition`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Das Lager und die ganze Expedition auf einen Blick | `leiste` (objekt, datum, uhr (leer im Lager), ort, wetter, zeichen (klar, wolken, schnee), zustand (text und art), seiten (Menü links, je id, name und an), name und gesicht der eigenen Figur), `kann_vorspulen` (wahrheit, nein, solange die eigene Seilschaft am Berg ist), `abstieg` (wahrheit, ja, wenn die Expedition abgebrochen ist und nur noch heruntersteigt, dann gibt es statt der drei Knöpfe oben nur Weiter), `heute` (text, was die eigene Figur zuletzt im Lager mitbekommen hat, sonst leer), `jetzt` (liste, höchstens drei Dinge, je nr, titel, grund (warum das dran ist oder warum nichts, sonst leer) und knoepfe (Texte)), `berg` (objekt, Umriss der Linie auf einer Fläche von 716 mal 372: titel, begangen und offen (Punkte des Wegs), lager (je name, hoehe, x, y, schild (Höhe des Schilds), steht, vorrat, leute), hier (die eigene Seilschaft am Berg, sonst leer), gipfel, karte. In einer großen Wand statt dessen titel, karte und wand: umriss, toene (Relief, je Kästchen eine Ziffer) und spalten, fertig, offen, seile (Punkte), plaetze (je art unten, lager, geplant, band oder ziel, name, hoehe, x, y, schild, stand, leute) und hier), `gruppen` (liste, Seilschaften, je nr, ort, leute (name, text, art, gesicht), traeger (fertiger Text, wie viele Hochträger dabei sind) und morgen (was sie heute tun, leer, solange sie am Berg ist)), `andere` (liste, die selbst angelegten weiteren Teams, je name und wert), `wetterquelle` (text, woher die Vorhersage kommt), `wetter` (liste, fünf Tage, je tag, zeichen, wort und achtung), `vorraete` (liste, je name, wert und art), `ablauf` (liste, der ganze Ablauf mit Lagern, je name, wert und stand (fertig, jetzt oder leer), sonst leer), `plan` (liste, die nächsten Termine, je name und wert) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `seite` | Ein Punkt im Menü links (Antwort zeige) | `id` (text, id der Seite) |
+| `ich` | Das eigene Bild unten links (Antwort zeige mit dem Profil) | keine |
+| `jetzt` | Ein Knopf unter Was jetzt (Antwort zeige) | `nr` (zahl, nr des Dings), `knopf` (zahl, Nummer des Knopfs) |
+| `vorspulen` | Zeit vergehen lassen (Antwort zeige) | `wie` (text, tag, woche oder ereignis) |
+| `aendern` | Change bei einer Seilschaft (Antwort zeige) | `gruppe` (zahl, nr der Seilschaft) |
+| `vorraete` | Alle Vorräte (Antwort zeige) | keine |
+| `in_3d` | See it in 3D (Antwort zeige) | keine |
+| `plan` | Change beim Plan (Antwort zeige) | keine |
+
+### Seite `frage`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Jemand fragt, oder man wählt etwas im Plan. Ein Blatt mit höchstens drei Antworten | `name` (text, wer fragt, leer wenn niemand), `gesicht` (objekt, sein Kopf, sonst leer), `titel` (text, die Frage), `gedanke` (text, was die eigene Figur dazu weiß, sonst leer), `antworten` (liste, Texte der Antworten) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `antwort` | Eine Antwort (Antwort zeige) | `nr` (zahl, Nummer der Antwort) |
+| `schliessen` | Nicht geantwortet, zählt wie nichts sagen (Antwort zeige) | keine |
+
+### Seite `gegend`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Alle Gegenden zur Auswahl, ein Blatt über Ort und Zeit. Das Suchfeld filtert nur die Anzeige | `titel` (text, Überschrift), `suche` (text, Hinweis im Suchfeld), `gewaehlt` (text, id der Gegend, die gerade gewählt ist), `region` (text, Teil der Welt, der zuerst offen ist), `regionen` (liste, Teile der Welt, je id und name), `gegenden` (liste, je Gegend id, name, region, ab (leer, sonst fertiger Text, ab wann man dort eine Route kennt, bei Abenteuern dazu die Länge) und berge (id und name)) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `nehmen` | Eine Gegend oder ein Berg darin (Antwort zeige) | `gegend` (text, id der Gegend), `berg` (text, id des Bergs, leer für den ersten der Gegend) |
+| `schliessen` | Das Kreuz (Antwort zeige) | keine |
+
+### Seite `gesicht`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `bild` | Antwort auf holen | `schluessel` (text, Kennung des Kopfs), `bild` (text, das fertige Bild (data:image/jpeg), leer wenn es noch nicht gezeichnet ist) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `holen` | Gibt es diesen Kopf schon? (Antwort bild) | `schluessel` (text, Kennung des Kopfs) |
+| `gezeichnet` | Der Zeichner hat einen Kopf fertig, der Kern merkt ihn sich (keine Antwort) | `schluessel` (text, Kennung des Kopfs), `bild` (text, das fertige Bild (data:image/jpeg)), `ms` (zahl, wie lange das Zeichnen gedauert hat, fürs Protokoll) |
+
+### Seite `heimat`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | New climber, Schritt 1, Heimat und Alter | `name` (text, Vor- und Nachname), `wer` (text, Alter und Ort), `gesicht` (objekt, Kopf für den Zeichner, mit schluessel, angaben, ton und farbe), `kann_weiter` (wahrheit, nein, solange auf dieser Seite etwas nicht passt), `grund` (text, warum es nicht weitergeht, sonst leer), `zeilen` (liste, Zeilen mit zwei Pfeilen, je Zeile id, name (fertiger Text), wert (fertiger Text) und frei (nein, wenn es nur einen Wert gibt)) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `wuerfeln` | Der Knopf mit dem Würfel (Antwort werte) | keine |
+| `zurueck` | Back (Antwort zeige) | keine |
+| `weiter` | Next (Antwort zeige) | keine |
+| `zeile_aendern` | Ein Pfeil an einer Zeile (Antwort werte) | `zeile` (text, id der Zeile), `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
+
+### Seite `karriere`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | New career, wie man anfängt | `bereit` (wahrheit, nein, wenn beim Start Dateien fehlten) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `kindheit` | Mit vier Jahren anfangen (Antwort zeige) | keine |
+| `achtzehn` | Gleich mit 18 anfangen (Antwort zeige) | keine |
+| `zurueck` | Back (Antwort zeige) | keine |
+
+### Seite `kindheit`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Eine Szene der Kindheit | `art` (text, szene, rueckblick, tot oder leer), `titel` (text, wie alt man ist), `zeit` (text, Monat und Jahr), `bild` (text, Name des gezeichneten Bilds), `text` (liste, Absätze), `antworten` (liste, Texte der Knöpfe), `tour` (wahrheit, ja, wenn hier eine feste Tour losgeht. Die zweite Antwort überspringt sie), `zeilen` (liste, beim Rückblick je name, wert und art), `plan` (liste, der Wochenplan, Zeilen mit zwei Pfeilen, je Zeile id, name (fertiger Text), wert (fertiger Text) und frei (nein, wenn es nur einen Wert gibt), sonst leer), `zum_plan` (text, Knopf, der den Wochenplan aufschlägt, leer wenn es noch keinen gibt), `eigene` (text, Knopf für eine selbst geplante Tour, leer wenn es gerade keine gibt), `geht` (wahrheit, nein, solange im Wochenplan noch nichts steht) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `zeile_aendern` | Ein Pfeil im Wochenplan (Antwort werte) | `zeile` (text, id der Zeile), `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
+| `plan` | Den Wochenplan aufschlagen (Antwort werte) | keine |
+| `eigene` | Eine Tour selbst planen (Antwort zeige) | keine |
+| `antwort` | Ein Knopf (Antwort zeige) | `nr` (zahl, Nummer des Knopfs) |
+
+### Seite `lehre`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `zeigt` | Was man hier zum ersten Mal macht. Ohne Kindheit kommt diese Nachricht nie | `aktiv` (wahrheit, nein, wenn die feste Tour vorbei ist), `zeigt` (text, was aufleuchtet, der Name eines Knopfs oder Kastens, sonst leer), `wartet` (wahrheit, ja, solange man die Karte erst drehen muss), `text` (text, was jemand dazu sagt, leer am Berg, dort steht es in der Szene), `name` (text, wer es sagt), `gesicht` (objekt, sein Kopf), `fehlt` (liste, was auf dieser Tour noch nicht dran ist und deshalb nicht zu sehen ist), `ueberspringen` (text, Knopf, mit dem man die Tour überspringt), `tabelle` (liste, ein Vergleich nebeneinander, Zeilen aus drei Texten, die erste ist die Überschrift, sonst leer) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `gedreht` | Die Karte wurde gedreht (Antwort zeige) | keine |
+| `ueberspringen` | Diese Tour überspringen (Antwort zeige) | keine |
+
+### Seite `linie`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Eine eigene Linie ziehen oder den Weg am Berg ändern (P333) | `leiste` (objekt, wie auf den Seiten der Tour, leer vor der Tour), `laedt` (wahrheit, ja, solange der Kern die Gegend noch nicht betreten hat. Dann sind alle Listen leer), `kaputt` (wahrheit, ja, wenn sich die Karte nicht laden ließ), `titel` (text, Name des Bergs), `name` (text, Vorname der eigenen Figur), `gesicht` (objekt, ihr Kopf), `felder` (text, wie viele Felder die Linie hat, leer ohne Linie), `zeilen` (liste, zur Linie, je name, wert (kann leer sein) und art), `wert` (liste, was die Tour ungefähr wert ist, ebenso), `meinung` (text, was die Figur dazu sagt), `feld` (objekt, das zuletzt berührte Feld mit quelle und zeilen, sonst leer), `stelle` (objekt, die angeklickte Stelle mit titel und umwege (je nr und text), sonst leer), `vorschlaege` (liste, je nr, text (schwerste Stelle), art und an), `kann_zurueck` (wahrheit, ja, wenn es etwas zurückzunehmen gibt), `kann_fertig` (wahrheit, ja, wenn die Figur die Linie zu Ende suchen kann), `oben` (wahrheit, ja, wenn die Linie oben ankommt), `grund` (text, warum man noch nicht planen kann, sonst leer), `fertig` (text, Beschriftung des Knopfs zum Fertigmachen), `umplanen` (wahrheit, ja, wenn man am Berg ist und den Weg ändert) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `seite` | Ein Punkt im Menü links (Antwort zeige) | `id` (text, id der Seite) |
+| `ich` | Das eigene Bild unten links (Antwort zeige mit dem Profil) | keine |
+| `schritt_zurueck` | Undo (Antwort werte) | keine |
+| `loeschen` | Clear (Antwort werte) | keine |
+| `zu_ende` | Die Figur macht die Linie fertig (Antwort werte) | keine |
+| `vorschlag` | Eine vorgeschlagene Linie nehmen (Antwort werte) | `nr` (zahl, Nummer) |
+| `umweg` | Einen Umweg nehmen (Antwort werte) | `nr` (zahl, Nummer) |
+| `merken` | Save for later (Antwort zeige) | keine |
+| `planen` | Diese Linie planen (Antwort zeige) | keine |
+| `zurueck` | Der Pfeil neben dem Titel (Antwort zeige) | keine |
+
+### Seite `menue`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Das Menü | `von_selbst` (wahrheit, ja, wenn das Spiel auf dieser Tour von selbst speichert, dann geht beides nicht von Hand (P22)), `kann_speichern` (wahrheit, nein, wenn das Spiel nicht speichern kann), `kann_laden` (wahrheit, ja, wenn es einen Spielstand gibt), `gespeichert` (wahrheit, ja, direkt nach dem Speichern), `meldung` (text, fertiger Text, wenn Speichern oder Laden nicht ging, sonst leer) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `speichern` | Save (Antwort werte, oder zeige mit einer Frage) | keine |
+| `laden` | Load (Antwort zeige mit der Seite des Spielstands, oder werte mit einer Meldung) | keine |
+| `einstellungen` | Settings (Antwort zeige) | keine |
+| `beenden` | Quit (keine Antwort, oder zeige mit einer Frage) | keine |
+| `schliessen` | Das Kreuz (Antwort zeige mit der Seite darunter) | keine |
+
+### Seite `morgen`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Wer macht heute was (P309) | `leute` (liste, alle am selben Ort, je id, name, zustand (leer wenn alles gut ist), an (geht mit) und gesicht), `am_berg` (liste, Aufgaben am Berg, je id, name, an, warnung und zeit), `im_lager` (liste, Aufgaben im Lager, ebenso), `lager` (text, Überschrift der zweiten Spalte), `ruhig` (wahrheit, gilt gleich für alle ruhigen Tage) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `person` | Geht mit oder nicht (Antwort werte) | `id` (text, id) |
+| `aufgabe` | Eine Aufgabe (Antwort werte) | `id` (text, id) |
+| `ruhig` | Der Haken für alle ruhigen Tage (Antwort werte) | keine |
+| `fertig` | OK (Antwort zeige) | keine |
+| `schliessen` | Cancel (Antwort zeige) | keine |
+
+### Seite `packliste`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Eine Spalte je Person und eine für das, was am Ausgangspunkt bleibt. Unterwegs öffnen die Rucksäcke dieselbe Seite (P325) | `auf_tour` (wahrheit, ja, wenn man sie unterwegs öffnet), `spalten` (liste, je name, gewicht (fertiger Text), zu_viel (ja oder nein), gesicht (fehlt bei der letzten Spalte) und teile mit name, gewicht und wofuer (ein Satz, wofür es auf dieser Route gut ist)), `gepackt` (text, wer für welche Route gepackt hat, unterwegs leer), `fehlt` (liste, was nötig ist und in keinem Rucksack steckt, je name und grund), `lager` (liste, was für jedes Lager bereitliegt, je name und was (fertiger Text), sonst leer), `tragtiere` (liste, leer, wenn es auf dem Weg ins Basislager keine Tragtiere gibt, sonst ein Eintrag: art (Bild), name und traeger (fertige Texte), mehr und weniger (ja, wenn der Knopf geht) und in der Karriere kosten) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `tragtiere_aendern` | Ein Tragtier mehr oder weniger (Antwort werte) | `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
+| `verschieben` | Ein Teil in eine andere Spalte gezogen (Antwort werte) | `von` (zahl, Nummer der Spalte), `teil` (zahl, Nummer des Teils darin), `nach` (zahl, Nummer der neuen Spalte) |
+| `neu_packen` | Pack again, die Figur packt noch einmal selbst (Antwort werte) | keine |
+| `zurueck` | Back (Antwort zeige) | keine |
+| `los` | Start climb (Antwort zeige) | keine |
+
+### Seite `planung`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Der Plan der laufenden Tour, zum Umplanen | `leiste` (objekt, datum, uhr (leer im Lager), ort, wetter, zeichen (klar, wolken, schnee), zustand (text und art), seiten (Menü links, je id, name und an), name und gesicht der eigenen Figur), `titel` (text, Name des Bergs), `zurueck` (text, Name der Seite, zu der der Pfeil führt), `zeilen` (liste, je id, name, wert, gesichter und aendern (ja, wenn es etwas zu wählen gibt)), `termine` (liste, je name und wert), `kann_absagen` (wahrheit, nein, solange die eigene Seilschaft am Berg ist) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `seite` | Ein Punkt im Menü links (Antwort zeige) | `id` (text, id der Seite) |
+| `ich` | Das eigene Bild unten links (Antwort zeige mit dem Profil) | keine |
+| `aendern` | Change an einer Zeile (Antwort zeige) | `id` (text, id der Zeile) |
+| `absagen` | Cancel this trip (Antwort zeige mit einer Frage) | keine |
+| `zurueck` | Der Pfeil neben dem Titel (Antwort zeige) | keine |
+
+### Seite `profil`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Eine Person ansehen | `name` (text, Vor- und Nachname), `wer` (text, Alter und Ort), `angaben` (liste, Talent und Schwerpunkt, je name und wert), `gesicht` (objekt, Kopf für den Zeichner), `werte` (liste, die zehn Fähigkeiten, je name und wert), `gruppen` (liste, Charakter und Körper, je name und eigenschaften (fertige Texte)), `kann_aendern` (wahrheit, ja, solange die Tour nicht begonnen hat) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `aendern` | Edit, dieselben vier Schritte wie bei New climber (Antwort zeige) | keine |
+| `schliessen` | Das Kreuz (Antwort zeige mit der Seite darunter) | keine |
+
+### Seite `proviant`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Was auf ein Abenteuer mitkommt und wohin man Nachschub bestellt | `titel` (text, Name des Abenteuers), `zeit` (text, Länge und erster Tag), `zeilen` (liste, Zeilen mit zwei Pfeilen, je Zeile id, name (fertiger Text), wert (fertiger Text) und frei (nein, wenn es nur einen Wert gibt)), `nachschub` (liste, Orte, wohin man in diesem Jahr etwas bestellen kann, je nr, name und an), `angaben` (liste, was daraus folgt, je name, wert und art), `relief` (objekt, Reliefkarte eines Abenteuers, leer beim Klettern: bild (Kennung für die Seite relief), breite und hoehe der Fläche, linie, gegangen (Punkte), orte (je x, y, name, seite (rechts, links, oben, unten, leer ohne Namen) und art), hier und tagesziel (x und y oder leer), massstab (breite und text), nah und kann_nah) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `zeile_aendern` | Ein Pfeil an einer Zeile (Antwort werte) | `zeile` (text, id der Zeile), `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
+| `nachschub` | Hierhin bestellen oder nicht (Antwort werte) | `nr` (zahl, nr des Orts) |
+| `neu_packen` | Pack again, die Figur packt selbst (Antwort werte) | keine |
+| `zurueck` | Back (Antwort zeige) | keine |
+| `los` | Losgehen (Antwort zeige) | keine |
+
+### Seite `relief`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `bild` | Antwort auf holen | `schluessel` (text, Kennung der Karte), `bild` (text, das Bild (data:image/png), leer wenn es die Kennung nicht gibt), `rand` (text, wie deckend es ist, als Maske darüber (data:image/png), leer wenn überall ganz) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `holen` | Das Bild zu einer Karte (Antwort bild) | `schluessel` (text, Kennung der Karte) |
+
+### Seite `rollen`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Wer im Team wofür da ist (P171), ab vier Leuten | `zeilen` (liste, Zeilen mit zwei Pfeilen, je Zeile id, name (fertiger Text), wert (fertiger Text) und frei (nein, wenn es nur einen Wert gibt), dazu gesicht), `kann_aendern` (wahrheit, ja, wenn die eigene Figur leitet und gerade nicht am Berg ist) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `zeile_aendern` | Ein Pfeil an einer Rolle (Antwort werte) | `zeile` (text, id der Zeile), `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
+| `vorschlagen` | Jede Rolle dem Besten geben (Antwort werte) | keine |
+| `schliessen` | Fertig oder das Kreuz (Antwort zeige) | keine |
+
+### Seite `route`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Der Berg in 3D mit den bekannten Routen und dem Knopf für eine neue | `leiste` (objekt, wie auf den Seiten der Tour, leer vor der Tour), `laedt` (wahrheit, ja, solange der Kern die Gegend noch nicht betreten hat. Dann sind alle Listen leer), `kaputt` (wahrheit, ja, wenn sich die Karte nicht laden ließ), `titel` (text, Name des Bergs), `name` (text, Vorname der eigenen Figur), `gesicht` (objekt, ihr Kopf), `routen` (liste, je id, name, jahr, kann (schaffst du, schwer für dich, noch zu schwer), art und an), `angaben` (liste, zur gewählten Route, je name, wert und art), `planen` (text, Beschriftung des Knopfs, leer wenn man hier nichts wählen kann), `gemerkt` (liste, eigene Linien für später, je nr und name) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `seite` | Ein Punkt im Menü links (Antwort zeige) | `id` (text, id der Seite) |
+| `ich` | Das eigene Bild unten links (Antwort zeige mit dem Profil) | keine |
+| `waehlen` | Eine Route in der Liste, noch einmal hebt es auf (Antwort werte) | `id` (text, id der Route) |
+| `planen` | Die gewählte Route planen (Antwort zeige) | keine |
+| `zeichnen` | Draw a line (Antwort zeige) | keine |
+| `vorschlagen` | Die Figur schlägt Linien vor (Antwort zeige) | keine |
+| `weiter` | An einer gemerkten Linie weitermachen (Antwort zeige) | `nr` (zahl, Nummer der Linie) |
+| `zurueck` | Der Pfeil neben dem Titel (Antwort zeige) | keine |
+
+### Seite `rueckfrage`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Das Spiel fragt selbst, beim Beenden, wenn das Speichern nicht geht oder wenn eine andere gespeicherte Tour verloren ginge | `titel` (text, die Frage), `text` (text, was man dazu wissen muss, sonst leer), `antworten` (liste, Texte der Antworten) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `antwort` | Eine Antwort (Antwort zeige, beim Beenden keine) | `nr` (zahl, Nummer der Antwort) |
+| `schliessen` | Das Kreuz, zählt wie Zurück (Antwort zeige) | keine |
+
+### Seite `start`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Was auf der Startseite steht | `kann_laden` (wahrheit, ja, wenn es einen Spielstand gibt), `karriere` (wahrheit, ja, wenn New career im Menü steht. Bis der World Mode fertig ist, nur mit MM_KARRIERE=1 (vom Auftraggeber am 26.12.2026)), `daten_ok` (wahrheit, nein, wenn beim Start eine Datei des Spiels fehlte oder kaputt war), `meldungen` (liste, fertige Texte zu Problemen beim Start oder beim Laden, sonst leer) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `neue_tour` | Single climb (Antwort zeige) | keine |
+| `karriere` | New career (Antwort zeige) | keine |
+| `laden` | Load (Antwort zeige mit der Seite des Spielstands, oder werte mit einer Meldung) | keine |
+| `einstellungen` | Settings (Antwort zeige) | keine |
+| `beenden` | Quit, das Fenster schließt sich (keine Antwort) | keine |
+
+### Seite `talent`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | New climber, Schritt 3, Talent und Können (P186) | `name` (text, Vor- und Nachname), `wer` (text, Alter und Ort), `gesicht` (objekt, Kopf für den Zeichner, mit schluessel, angaben, ton und farbe), `kann_weiter` (wahrheit, nein, solange auf dieser Seite etwas nicht passt), `grund` (text, warum es nicht weitergeht, sonst leer), `zeilen` (liste, Zeilen mit zwei Pfeilen, je Zeile id, name (fertiger Text), wert (fertiger Text) und frei (nein, wenn es nur einen Wert gibt)), `faehigkeiten` (liste, die zehn Fähigkeiten, je id, name, wert, mehr und weniger (ja, wenn der Knopf geht)), `uebrig` (text, fertiger Text, wie viele Punkte noch frei sind) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `wuerfeln` | Der Knopf mit dem Würfel (Antwort werte) | keine |
+| `zurueck` | Back (Antwort zeige) | keine |
+| `weiter` | Next (Antwort zeige) | keine |
+| `zeile_aendern` | Ein Pfeil an einer Zeile (Antwort werte) | `zeile` (text, id der Zeile), `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
+| `faehigkeit_aendern` | Plus oder Minus an einer Fähigkeit (Antwort werte) | `id` (text, id der Fähigkeit), `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
+
+### Seite `team`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Wer mitgeht, dazu weitere Teams (P328) | `teams` (liste, Namen aller Teams, das eigene zuerst, leer solange es nur das eigene gibt), `gezeigt` (zahl, Nummer des gezeigten Teams, 0 ist das eigene), `ziel` (liste, Nur bei weiteren Teams, wohin sie gehen. Zeilen mit zwei Pfeilen, je Zeile id, name (fertiger Text), wert (fertiger Text) und frei (nein, wenn es nur einen Wert gibt)), `leute` (liste, je Person nr, name, wer (Alter und Ort), woher (selbst erstellt, Vorlage oder gewürfelt), ich (ja oder nein), werte (Liste aus name und wert) und gesicht), `abenteuer` (wahrheit, ja vor einem Abenteuer, dann gibt es keine weiteren Teams), `vorlage` (text, Name der gewählten Vorlage), `kann_weiter` (wahrheit, nein, solange einem Team Leute fehlen), `grund` (text, warum es nicht weitergeht, sonst leer) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `team_zeigen` | Ein anderes Team ansehen (Antwort werte) | `team` (zahl, Nummer des Teams) |
+| `team_dazu` | Another team (Antwort werte) | keine |
+| `team_weg` | Das gezeigte weitere Team wieder löschen (Antwort werte) | keine |
+| `team_wuerfeln` | Random team (Antwort werte) | keine |
+| `zeile_aendern` | Ein Pfeil beim Ziel eines weiteren Teams (Antwort werte) | `zeile` (text, id der Zeile), `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
+| `vorlage_aendern` | Ein Pfeil bei der Vorlage (Antwort werte) | `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
+| `aus_vorlage` | Die gewählte Vorlage kommt ins Team (Antwort werte) | keine |
+| `gewuerfelt` | Random, jemand Gewürfeltes kommt ins Team (Antwort werte) | keine |
+| `neu` | Create new (Antwort zeige) | keine |
+| `weg` | Remove (Antwort werte) | `nr` (zahl, Nummer der Person) |
+| `profil` | Profile (Antwort zeige) | `nr` (zahl, Nummer der Person) |
+| `zurueck` | Back (Antwort zeige) | keine |
+| `weiter` | Next (Antwort zeige) | keine |
+
+### Seite `ziel`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
+| `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
+| `werte` | Single climb, Ort und Zeit | `zeilen` (liste, Zeilen mit zwei Pfeilen, je Zeile id, name (fertiger Text), wert (fertiger Text) und frei (nein, wenn es nur einen Wert gibt)), `titel` (text, Berg und Route), `zeit` (text, Monat und Jahr), `bild` (text, Datei des Fotos in bild/, leer wenn es keins gibt), `profil` (liste, Umriss der Route von der Seite für Berge ohne Foto, Punkte mit x und y von 0 bis 1), `karte` (wahrheit, ja, wenn es den Berg in 3D gibt), `abenteuer` (wahrheit, ja, wenn ein Abenteuer ohne Klettern gewählt ist), `relief` (objekt, Reliefkarte eines Abenteuers, leer beim Klettern: bild (Kennung für die Seite relief), breite und hoehe der Fläche, linie, gegangen (Punkte), orte (je x, y, name, seite (rechts, links, oben, unten, leer ohne Namen) und art), hier und tagesziel (x und y oder leer), massstab (breite und text), nah und kann_nah), `hinweis` (text, was frei klettern auf einer Route mit Pendeln heißt, sonst leer) |
+
+Die Seite schickt als Auswahl
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `start_fragen` | Die Seite ist zu sehen und fragt nach Texten und Werten (Antwort texte und werte) | keine |
+| `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
+| `in_3d` | See it in 3D (Antwort zeige) | keine |
+| `zeile_aendern` | Ein Pfeil an einer Zeile (Antwort werte) | `zeile` (text, id der Zeile), `richtung` (zahl, minus 1 für den Pfeil links, 1 für den Pfeil rechts) |
+| `gegend` | Klick auf den Namen der Gegend, öffnet die Liste aller Gegenden (Antwort zeige) | keine |
+| `wuerfeln` | Random climb (Antwort werte) | keine |
+| `zurueck` | Back (Antwort zeige) | keine |
+| `weiter` | Next (Antwort zeige) | keine |
+
+### Seite `bruecke`
+
+Der Kern liefert
+
+| Art | Was es ist | Angaben |
+|---|---|---|
+| `fehler` | Eine Nachricht der Oberfläche war falsch und wurde nicht ausgeführt | `grund` (text, was nicht stimmt), `seite` (text, Seite der Nachricht, kann leer sein), `art` (text, Art der Nachricht, kann leer sein) |
+

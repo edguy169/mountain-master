@@ -1,0 +1,158 @@
+using System.Diagnostics;
+using System.Text.Json;
+using System.Text.Json.Nodes;
+
+namespace MountainMaster.Kern;
+
+/// <summary>Was beim Laden passiert ist.</summary>
+public sealed record LadeErgebnis(Spielstand Spielstand, int GeladeneVersion, string? Sicherung, IReadOnlyList<int> Schritte, double Sekunden);
+
+/// <summary>Eine Zeile in der Liste der Spielstände.</summary>
+/// <param name="Kennung">Der Name der Datei ohne Endung, damit lädt man ihn.</param>
+/// <param name="Angaben">Nichts bei älteren Ständen.</param>
+/// <param name="Lesbar">Nein, wenn die Datei kaputt oder von einer neueren Version ist. Sie steht trotzdem da, damit niemand sie für verloren hält.</param>
+public sealed record Standkopf(string Kennung, Spielart Art, Standangaben? Angaben, DateTime Gespeichert, bool Lesbar);
+
+/// <summary>Der Spielstand ist nicht zu lesen. Der Text für den Spieler kommt aus den Sprachdateien (Schlüssel spielstand.*), die Datei bleibt unangetastet.</summary>
+public sealed class SpielstandException : Exception
+{
+    public TextRef Text { get; }
+    public string Schluessel => Text.Schluessel;
+
+    public SpielstandException(string schluessel, params (string Name, object Wert)[] werte) : this(null, schluessel, werte) { }
+
+    public SpielstandException(Exception? ursache, string schluessel, params (string Name, object Wert)[] werte)
+        : base(TextRef.Von(schluessel, werte).ToString(), ursache) => Text = TextRef.Von(schluessel, werte);
+}
+
+/// <summary>Speichern und Laden. Vor dem Laden eines älteren Stands kommt eine Sicherung, dann geht es Schritt für Schritt auf die neue Version (P313).</summary>
+public static class SpielstandDatei
+{
+    /// <summary>
+    /// Schritte von Version v auf v+1, jeder bekommt den ganzen Spielstand als JSON und gibt ihn in der neuen Form zurück.
+    /// Für Version 1 gibt es nichts zu tun. Kommt Version 2, kommt hier der Schritt 1 nach 2 dazu.
+    /// </summary>
+    public static readonly Dictionary<int, Func<JsonObject, JsonObject>> Schritte = new();
+
+    private static readonly JsonSerializerOptions Optionen = new() { WriteIndented = false };
+
+    public static void Speichern(string pfad, Spielstand s)
+    {
+        s.Version = Spielstand.AktuelleVersion;
+        Schreibe(pfad, s);
+    }
+
+    private static void Schreibe(string pfad, Spielstand s)
+    {
+        string json = JsonSerializer.Serialize(s, Optionen);
+        string? ordner = Path.GetDirectoryName(Path.GetFullPath(pfad));
+        if (!string.IsNullOrEmpty(ordner)) Directory.CreateDirectory(ordner);
+        string tmp = pfad + ".neu";
+        Dateizugriff.ZaehleSchreiben();
+        using (var f = new FileStream(tmp, FileMode.Create, FileAccess.Write, FileShare.None))
+        {
+            f.Write(System.Text.Encoding.UTF8.GetBytes(json));
+            f.Flush(true);
+        }
+        File.Move(tmp, pfad, overwrite: true);   // erst wenn alles geschrieben ist, ersetzt es den alten Stand
+    }
+
+    public static LadeErgebnis Laden(string pfad, IReadOnlyDictionary<int, Func<JsonObject, JsonObject>>? schritte = null, int? aktuelleVersion = null, bool nurLesen = false)
+    {
+        var uhr = Stopwatch.StartNew();
+        schritte ??= Schritte;
+        int ziel = aktuelleVersion ?? Spielstand.AktuelleVersion;
+        if (!File.Exists(pfad)) throw new SpielstandException("spielstand.fehlt", ("datei", Path.GetFileName(pfad)));
+        byte[] roh;
+        try { roh = Dateizugriff.LiesAlles(pfad); }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException) { throw new SpielstandException(e, "spielstand.nicht_lesbar", ("grund", e.Message)); }
+
+        JsonObject wurzel;
+        try
+        {
+            wurzel = JsonNode.Parse(roh) as JsonObject ?? throw new SpielstandException("spielstand.kaputt_form");
+            _ = wurzel.Count;       // erst hier merkt .NET, dass ein Eintrag doppelt dasteht
+        }
+        catch (ArgumentException e) { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }
+        catch (JsonException e) { var (k, w) = Texte.KaputtArt("spielstand.kaputt", "spielstand.kaputt_stelle", e); throw new SpielstandException(e, k, w); }
+
+        int version = wurzel["version"] is JsonValue v && v.TryGetValue<int>(out int vi) ? vi : -1;
+        if (version < 0) throw new SpielstandException("spielstand.ohne_version");
+        if (version > ziel) throw new SpielstandException("spielstand.zu_neu", ("version", version), ("ziel", ziel));
+
+        string? sicherung = null;
+        var getan = new List<int>();
+        if (version < ziel)
+        {
+            if (nurLesen) throw new SpielstandException("spielstand.zu_neu", ("version", version), ("ziel", ziel));   // zum bloßen Nachsehen wird nichts umgebaut
+            sicherung = SicherungAnlegen(pfad, version);
+            for (int ab = version; ab < ziel; ab++)
+            {
+                if (!schritte.TryGetValue(ab, out var schritt))
+                    throw new SpielstandException("spielstand.schritt_fehlt", ("version", version), ("ziel", ziel), ("ab", ab), ("bis", ab + 1), ("sicherung", Path.GetFileName(sicherung)));
+                try { wurzel = schritt(wurzel); }
+                catch (Exception e) when (e is not OutOfMemoryException) { throw new SpielstandException(e, "spielstand.schritt_fehlgeschlagen", ("ab", ab), ("bis", ab + 1), ("grund", e.Message), ("sicherung", Path.GetFileName(sicherung))); }
+                wurzel["version"] = ab + 1;
+                getan.Add(ab + 1);
+            }
+        }
+
+        Spielstand s;
+        try { s = wurzel.Deserialize<Spielstand>(Optionen) ?? throw new SpielstandException("spielstand.leer"); }
+        catch (Exception e) when (e is JsonException or ArgumentException or InvalidOperationException or NotSupportedException) { throw new SpielstandException(e, "spielstand.format", ("grund", e.Message)); }
+        s.Version = ziel;
+        if (s.Stand is null) throw new SpielstandException("spielstand.leer");
+        if (s.Wuerfel is null || s.Wuerfel.Z is null || s.Wuerfel.Z.Length != 624) throw new SpielstandException("spielstand.ohne_wuerfel");
+        if (sicherung is not null) Schreibe(pfad, s);   // der alte Stand ist gesichert, jetzt liegt der neue an seiner Stelle
+        uhr.Stop();
+        return new LadeErgebnis(s, version, sicherung, getan, uhr.Elapsed.TotalSeconds);
+    }
+
+    // ---- Mehrere nebeneinander -------------------------------------------------------------------------------------------
+
+    /// <summary>Die Datei des Prototyps, als es nur einen Spielstand gab. Sie bleibt, wo sie ist, und zählt als einer von vielen.</summary>
+    public const string Erste = "spielstand";
+    private const string Endung = ".json", Unterordner = "spielstaende";
+
+    /// <summary>Wo der Spielstand mit dieser Kennung liegt.</summary>
+    public static string Pfad(string ordner, string kennung) => kennung == Erste ? Path.Combine(ordner, Erste + Endung) : Path.Combine(ordner, Unterordner, kennung + Endung);
+
+    /// <summary>Alle Spielstände in diesem Ordner, der zuletzt gespeicherte zuerst. Gelesen wird je Datei nur der Anfang, Sicherungen stehen nicht dabei.</summary>
+    public static IReadOnlyList<Standkopf> Liste(string ordner)
+    {
+        var alle = new List<Standkopf>(); if (File.Exists(Pfad(ordner, Erste))) alle.Add(Kopf(Pfad(ordner, Erste))); string neben = Path.Combine(ordner, Unterordner);
+        if (Directory.Exists(neben)) alle.AddRange(Directory.GetFiles(neben).Where(f => f.EndsWith(Endung, StringComparison.Ordinal)).Select(Kopf));
+        return alle.OrderByDescending(k => k.Gespeichert).ThenBy(k => k.Kennung, StringComparer.Ordinal).ToArray();
+    }
+
+    private static Standkopf Kopf(string pfad)
+    {
+        string kennung = Path.GetFileNameWithoutExtension(pfad); var wann = File.GetLastWriteTime(pfad);
+        try
+        {
+            var anfang = new byte[4096]; int n; using (var f = new FileStream(pfad, FileMode.Open, FileAccess.Read, FileShare.ReadWrite)) n = f.ReadAtLeast(anfang, anfang.Length, throwOnEndOfStream: false);
+            var r = new Utf8JsonReader(anfang.AsSpan(0, n), isFinalBlock: false, default); int version = -1; string? art = null; Standangaben? angaben = null; bool ganz = false;
+            // Version, Art und Angaben stehen vor allem anderen, danach kommt der Würfel
+            if (r.Read() && r.TokenType == JsonTokenType.StartObject)
+                while (r.Read() && r.TokenType == JsonTokenType.PropertyName)
+                {
+                    string was = r.GetString()!; if (was is not ("version" or "art" or "angaben")) { ganz = true; break; } if (!r.Read()) break;
+                    if (was == "version") version = r.GetInt32(); else if (was == "art") art = r.GetString(); else angaben = JsonSerializer.Deserialize<Standangaben>(ref r, Optionen);
+                }
+            return new(kennung, Spielstand.ArtAus(art), angaben, wann, ganz && version is >= 0 and <= Spielstand.AktuelleVersion);
+        }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException or JsonException or InvalidOperationException or FormatException or SpielstandException) { return new(kennung, Spielart.Tour, null, wann, false); }
+    }
+
+    /// <summary>Eine Kopie unter einer anderen Kennung. Eine vorhandene wird nie überschrieben.</summary>
+    public static void Kopiere(string ordner, string von, string nach) { string ziel = Pfad(ordner, nach); Directory.CreateDirectory(Path.GetDirectoryName(ziel)!); File.Copy(Pfad(ordner, von), ziel, overwrite: false); }
+
+    private static string SicherungAnlegen(string pfad, int version)
+    {
+        string basis = $"{pfad}.sicherung-v{version}-{DateTime.Now:yyyyMMdd-HHmmss}";
+        string ziel = basis;
+        for (int i = 2; File.Exists(ziel); i++) ziel = $"{basis}-{i}";
+        File.Copy(pfad, ziel);
+        return ziel;
+    }
+}

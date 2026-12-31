@@ -1,0 +1,39 @@
+{
+ "stand": "v444, P80. Nur die Zeilen, die eine Tour am Berg braucht. Der Rest der Tabelle kommt mit der Karriere dazu",
+ "jahre": [1963, 1970, 1980, 1990, 2000, 2010, 2020],
+ "gleitend": {
+  "_": "ändert sich dazwischen gleichmäßig, jedes Jahr am 1. Januar",
+  "bilder_alpen_usa": [0.80, 0.85, 0.90, 0.95, 0.98, 1.00, 1.00],
+  "bilder_himalaya": [0.40, 0.50, 0.65, 0.75, 0.85, 0.95, 1.00],
+  "bilder_sonst": [0.20, 0.30, 0.45, 0.60, 0.75, 0.90, 0.98]
+ },
+ "in_stufen": {
+  "_": "springt am 1. Januar des genannten Jahres und bleibt dann gleich",
+  "funkstation_kg": [3, 2.5, 2.2, 2, 1.7, 1.5, 1.4],
+  "handgeraet_kg": [1.5, 0.9, 0.9, 0.8, 0.6, 0.4, 0.4],
+  "funkspruch_kommt_durch": [0.62, 0.64, 0.66, 0.69, 0.71, 0.74, 0.76],
+  "hubschrauber_rettet_bis_m": [4200, 4800, 5500, 6000, 6200, 7000, 7000]
+ },
+ "sauerstoffflasche_voll_kg": {"1963": 6, "1982": 3.8},
+ "vorhersage": {
+  "_": "Wie oft die Vorhersage für einen einzelnen Tag stimmt. Gilt für Risikoeinschätzung 5. Die vier Reihen gelten für 1 bis 3, 4 bis 7, 8 bis 10 und 11 bis 14 Tage voraus. Werte zwischen den Jahren gleitend (Annahme in S1)",
+  "bis_tag": [3, 7, 10, 14],
+  "radio": [
+   [0.71, 0.75, 0.81, 0.86, 0.90, 0.93, 0.94],
+   [0.60, 0.63, 0.68, 0.72, 0.76, 0.78, 0.80],
+   [0.49, 0.52, 0.56, 0.59, 0.62, 0.64, 0.65],
+   [0.41, 0.43, 0.47, 0.49, 0.51, 0.53, 0.54]
+  ],
+  "eigener_dienst_besser": [0.08, 0.07, 0.06, 0.05],
+  "nur_himmel": [0.55, 0.40, 0.32, 0.28],
+  "je_punkt_risikoeinschaetzung": [0.02, 0.01, 0.01, 0.01],
+  "abgelegen_weniger": 0.06,
+  "abgelegen_grosswetterlagen": ["HIMALAYA_CENTRAL_E", "HIMALAYA_CENTRAL_W", "HIMALAYA_EAST", "HIMALAYA_WEST", "TIBET_HIMALAYA", "KARAKORAM_CENTRAL", "KARAKORAM_EAST", "KARAKORAM_WEST", "PAMIR_EAST", "PAMIR_WEST", "TIEN_SHAN_CENTRAL", "TIEN_SHAN_WEST", "PATAGONIA", "ALASKA_INTERIOR", "NORTH_PACIFIC_MARITIME"],
+  "antarktis_weniger": 0.08,
+  "antarktis_grosswetterlagen": ["ANTARCTIC_COAST", "ANTARCTIC_INTERIOR", "ANTARCTIC_PENINSULA"],
+  "hoechstens": 0.94,
+  "kosten_radio_m_am_tag": [1.40, 1.40, 1.30, 1.20, 1.10, 1.10, 1.10],
+  "kosten_eigener_dienst_m_am_tag": [7.10, 6.80, 6.10, 5.40, 4.60, 4.30, 3.90],
+  "umschwung_merkt_stunden_vorher": {"3": 1, "5": 2, "8": 4}
+ }
+}

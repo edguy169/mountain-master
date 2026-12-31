@@ -1,0 +1,492 @@
+{
+ "stand": "S8.1, Konzept v450, Abenteuer ohne Klettern (P46, P331, P339, P344). Alles Startwerte. Tempo, Last, Energie, Höhe, Kälte, Hitze, Durst, Krankheiten, Spalten, Verirren und Entscheiden stehen in den Dateien, aus denen auch der Berg rechnet, und nicht noch einmal hier. Dass Packeis 2-mal und Dschungel 4-mal so lang dauert, steht bei boden_mal in bewegung.json, ihre 9 und 6 Energie je Stunde bei boden_je_stunde in koerper.json",
+ "tag": {
+  "gehen_stunden": 8,
+  "pause_alle_tage": 7
+ },
+ "boden": {
+  "_": "P344 und P339: Inlandeis wie fester Firn, Gletscher und Schnee wie knöcheltiefer Schnee, Sastrugi wie Bruchharsch, Sand und Dünen wie Sand, fester Wüstenboden wie Geröll. ANNAHME: Fels zählt überall wie Geröll, nur im Grand Canyon sind es fertige Wege",
+  "Inlandeis": {
+   "boden": "Fest",
+   "eis": true
+  },
+  "Gletscher": {
+   "boden": "Fest",
+   "schnee": "Knoecheltief",
+   "eis": true
+  },
+  "Schnee": {
+   "boden": "Fest",
+   "schnee": "Knoecheltief",
+   "eis": true
+  },
+  "Sastrugi": {
+   "boden": "Bruchharsch",
+   "eis": true
+  },
+  "Packeis": {
+   "boden": "Packeis",
+   "eis": true
+  },
+  "Sand": {
+   "boden": "Sand"
+  },
+  "Dünen": {
+   "boden": "Sand"
+  },
+  "Geröll": {
+   "boden": "Schutt"
+  },
+  "Fels": {
+   "boden": "Schutt"
+  },
+  "Weg": {
+   "boden": "Fest"
+  },
+  "Dschungel": {
+   "boden": "Dschungel"
+  }
+ },
+ "schlitten_mal": 3,
+ "wasser": {
+  "kg_je_tag": 5,
+  "brunnen_km": 100
+ },
+ "kamel_kg": 150, "kamel_kauf": 1000, "kamel_zurueck": 0.5,
+ "dorf_alle_tage": 7,
+ "ski_spalten_mal": 0.3333333333333333,
+ "_ski_spalten_mal": "P112, auf Ski ein Drittel. ANNAHME: Wo der Boden Eis oder Schnee ist, gehen alle auf Ski",
+ "gefahren": {
+  "_": "Welche Regel für eine Gefahr aus route.json gilt. Wo gefahr_regeln steht, hat das Konzept keine Zahlen, sie sind Startwerte (Auftrag S8.1b). null hieße, dort passiert nichts",
+  "spalten": "spalten je Punkt der Karte, P112 und P113",
+  "wind": "wetter",
+  "sandsturm": "wetter",
+  "keine_sicht": "wetter und verirren",
+  "verirren": "wetter und verirren",
+  "kaelte": "wetter und koerper",
+  "naesse": "wetter und koerper",
+  "hoehe": "koerper",
+  "hitze": "wetter und koerper",
+  "wassermangel": "wasser und brunnen",
+  "erschoepfung": "koerper",
+  "sastrugi": "boden",
+  "schnee": "boden",
+  "weicher_boden": "boden",
+  "presseis": "boden Packeis",
+  "bewuchs": "boden Dschungel",
+  "krankheit": "koerper, Durchfall wie beim Anmarsch",
+  "fluesse": "gefahr_regeln.wasser",
+  "wildwasser": "gefahr_regeln.wasser",
+  "offenes_wasser": "gefahr_regeln.wasser",
+  "drift": "gefahr_regeln.drift",
+  "eisbruch": "gefahr_regeln.treffer, Folgen P102",
+  "lawinen": "gefahr_regeln.treffer, Folgen P101 und P72",
+  "steinschlag": "gefahr_regeln.treffer, Folgen P103",
+  "steil": "gefahr_regeln.treffer",
+  "eis_am_weg": "gefahr_regeln.treffer",
+  "tiere": "gefahr_regeln.begegnung",
+  "menschen": "gefahr_regeln.begegnung"
+ },
+ "gefahr_regeln": {
+  "_": "S8.1b. Alles Startwerte, je Stufe der Karte 1 leicht, 2 mittel, 3 schwer. folge ist tot, schwer, leicht, der Rest kommt heil davon",
+  "vermieden": 0.8,
+  "_vermieden": "So viel verhindert jemand höchstens, der mit Risikoeinschätzung 10 alles erkennt (Tabelle risikoeinschaetzung). Bei Wasser, Tieren und Menschen zählt Überleben, beim Suchen einer guten Stelle Orientierung",
+  "gute_stelle": 0.5,
+  "_gute_stelle": "So oft findet der Beste mit Orientierung 10 eine Furt, eine Brücke oder eine feste Stelle, dann kostet das Wasser nur eine Stunde",
+  "wasser": {
+   "_": "Wie oft es auf 100 km im Weg ist, wie lange der Umweg dauert, wie oft es einen von denen erwischt, die hindurchgehen",
+   "fluesse": {"je_100_km": [0.5, 1.5, 3], "umweg_stunden": 8, "erwischt": [0.001, 0.004, 0.015], "nass": true, "folge": [0.1, 0.1, 0.4]},
+   "wildwasser": {"je_100_km": [5, 15, 30], "umweg_stunden": 8, "erwischt": [0.003, 0.01, 0.03], "nass": true, "folge": [0.15, 0.15, 0.4]},
+   "offenes_wasser": {"je_100_km": [1, 3, 6], "umweg_stunden": 4, "erwischt": [0.001, 0.004, 0.015], "nass": false, "folge": [0.1, 0.05, 0.15]},
+   "regen_mal": 2,
+   "hindurch_stunden": 1
+  },
+  "treffer": {
+   "_": "Wie oft es auf 10 km jemanden erwischt. Ohne Treffer kommt etwas herunter oder es rutscht jemand, das ist beinahe_mal so oft und nur eine Szene",
+   "eisbruch": {"je_10_km": [0.0003, 0.001, 0.004]},
+   "lawinen": {"je_10_km": [0.0005, 0.002, 0.006], "neuschnee_mal": 3, "neuschnee_tage": 3, "neuschnee_cm": 10, "jeden": 0.5},
+   "steinschlag": {"je_10_km": [0.0002, 0.0008, 0.003]},
+   "steil": {"je_10_km": [0.0005, 0.002, 0.006], "folge": [0.08, 0.22, 0.5]},
+   "eis_am_weg": {"je_10_km": [0.002, 0.006, 0.02], "bis_grad": 2, "folge": [0.02, 0.13, 0.55]},
+   "beinahe_mal": 10
+  },
+  "drift": {"_": "Kilometer in einer Nacht, von und bis. Unter 0 treibt das Eis sie zurück", "km_je_nacht": [[-1.5, 0.5], [-4, 2], [-7, 4]]},
+  "begegnung": {
+   "_": "Wie oft auf 100 km, wie oft daraus Ernst wird und was dann passiert",
+   "tiere": {"je_100_km": [0.3, 1, 3], "ernst": 0.02, "folge": [0.08, 0.27, 0.65]},
+   "menschen": {"je_100_km": [0.2, 0.6, 2], "ernst": 0.08, "nehmen": 0.3333333333333333, "verletzt": 0.1, "folge": [0.05, 0.25, 0.7]},
+   "wer": {"Bären": "baeren", "Eisbären": "eisbaeren", "Schlangen": "schlangen", "Insekten": "insekten", "Kaimane": "kaimane", "Maultiere": "maultiere", "Robben": "robben", "bewaffnete Gruppen": "bewaffnete", "Überfälle": "raeuber", "Krieg und Unruhen": "soldaten", "Militär an der Grenze": "soldaten"},
+   "harmlos": ["insekten", "maultiere"],
+   "_harmlos": "Aus diesen Begegnungen wird nie Ernst"
+  },
+  "schlitten_helfer": 2,
+  "_schlitten_helfer": "So viele ziehen auf Schnee und Eis einen Verletzten auf dem Schlitten, doppelt so lang wie sonst (Frage 2)",
+  "kamel_ohne_wasser_tage": 10,
+  "kamel_stirbt_je_tag": 0.3333333333333333,
+  "_kamel": "Ab so vielen Tagen ohne Brunnen stirbt jedes Kamel mit dieser Chance je Tag (Frage 4, rund 10 Tage)",
+  "hirten_tage": [4, 12],
+  "_hirten_tage": "Wer zweimal vergeblich vom selben Brunnen losgegangen ist, wartet so lange, bis Hirten zum Tränken kommen und ihn mitnehmen",
+  "rettung_ab": {"ADV_ANTARCTICA_SOUTH_POLE_SKI_TO_THE_SOUTH_POLE": 1985, "ADV_ANTARCTICA_CONTINENTAL_TRAVERSE_ANTARCTICA_TRANSCONTINENTAL_CROSSING": 1985, "ADV_ARCTIC_NORTH_POLE_SKI_TO_THE_NORTH_POLE": 1971, "ADV_ARCTIC_GREENLAND_ICE_SHEET_GREENLAND_EAST_WEST_CROSSING": 2010, "ADV_ARCTIC_GREENLAND_ICE_SHEET_GREENLAND_LONGITUDINAL_CROSSING": 2010},
+  "_rettung_ab": "Ab diesem Jahr gibt es Flüge, dann kommt selten jemand (Frage 18). Antarktis nach route.json am Südpol, Nordpol nach den Charterflügen von Weldy Phipps ab Resolute (uphere.ca/node/1922). Grönland ab 2010 (Frage 25, Auftrag S8.2)"
+ },
+ "_bergwoerter": "Sätze vom Berg, in denen so ein Wort steht, kommen auf einem Abenteuer nicht vor (P39)",
+ "bergwoerter": ["mountains?", "still up there", "alone up there", "on up", "up, \\S+ down", "going down", "start down", "(get|got|take|takes|brought|brings) (\\S+ )?down", "you go down(?! under)", "we[rn]\\} goes down(?! without)", "summits?", "walls?", "rocks?", "rockface", "climb\\w*", "faces?", "ridges?", "ledges?", "pitch\\w*", "belay\\w*", "abseil\\w*", "routes?", "couloirs?", "gull(y|ies)", "anchors?", "holds", "tops?", "peaks?", "slopes?", "valleys?", "base camp", "descen\\w*", "ascen\\w*", "down (there|below)", "way down", "going up", "gipfel", "huts?", "handholds?", "footholds?", "corniches?", "camp \\w+ is gone", "rope lengths?", "inside the cloud"],
+ "annahmen": {
+  "_": "Nicht im Konzept, steht als Frage mit Vorschlag im Bericht S8",
+  "verfehlt_je_tag": 1,
+  "_verfehlt_je_tag": "Ein Tag mit schlechter Sicht zählt beim Verirren wie eine Stelle am Berg",
+  "energie_mindestens": 30,
+  "_energie_mindestens": "Sie gehen am Tag nur so lange, dass keiner unter diese Energie kommt, wenn abends das Zelt steht. Unter 25 ist man erschöpft",
+  "reserve_tage": 2,
+  "_reserve_tage": "So viele Tage Essen und Wasser haben sie mindestens mehr dabei, als der Weg bis zum nächsten Nachschub oder Brunnen dauert",
+  "heiss_los_um": 3,
+  "los_um": 8,
+  "heiss_ab_grad": 35,
+  "_heiss": "Ist es am Tag heißer, gehen sie um 3 Uhr los statt um 8 (Nachtmarsch hilft, P65)",
+  "medizin_je_person": 2,
+  "klima_jahre": 10
+ },
+ "gestrichen": [
+  "ADV_SOUTH_AMERICA_AMAZON_BASIN_AMAZON_SOURCE_TO_SEA_EXPEDITION"
+ ],
+ "abenteuer": {
+  "_": "berg und stufe aus P344. art entscheidet über Wasser und Kamele (wueste) . doerfer: woche heißt bewohnt, etwa jede Woche ein Dorf, orte heißt nur in den genannten Orten der Route (ANNAHME, welche Gegend bewohnt ist). begangen_1963, allein_1963, winter_1963 und beste_tage_1963 nach stand_1963 und rekorde in route.json, 50 heißt schon oft gemacht. los ist der übliche erste Tag nach jahreszeit in route.json",
+  "liste": [
+   {
+    "ziel": "ADV_ANTARCTICA_SOUTH_POLE_SKI_TO_THE_SOUTH_POLE",
+    "kurz": "suedpol",
+    "art": "pole",
+    "berg": 100,
+    "stufe": 8,
+    "los": "11-05",
+    "begangen_1963": 2,
+    "vergleich": {
+     "tage": [
+      45,
+      69
+     ],
+     "jahr": 1990,
+     "woher": "Auftrag S8.1"
+    }
+   },
+   {
+    "ziel": "ADV_ARCTIC_NORTH_POLE_SKI_TO_THE_NORTH_POLE",
+    "kurz": "nordpol",
+    "art": "pole",
+    "berg": 100,
+    "stufe": 9,
+    "los": "03-01",
+    "begangen_1963": 0,
+    "vergleich": {
+     "tage": [
+      52,
+      58
+     ],
+     "jahr": 1990,
+     "woher": "Auftrag S8.1, Ousland und Kagge 1990, Ousland allein 1994"
+    }
+   },
+   {
+    "ziel": "ADV_ANTARCTICA_CONTINENTAL_TRAVERSE_ANTARCTICA_TRANSCONTINENTAL_CROSSING",
+    "kurz": "antarktis_quer",
+    "art": "pole",
+    "berg": 100,
+    "stufe": 9,
+    "los": "11-01",
+    "begangen_1963": 0,
+    "vergleich": {
+     "jahr": 1990
+    }
+   },
+   {
+    "ziel": "ADV_ARCTIC_GREENLAND_ICE_SHEET_GREENLAND_EAST_WEST_CROSSING",
+    "kurz": "groenland_quer",
+    "art": "pole",
+    "berg": 50,
+    "stufe": 7,
+    "los": "08-15",
+    "begangen_1963": 7,
+    "winter_1963": 1,
+    "beste_tage_1963": 29,
+    "ende_km": 480,
+    "vergleich": {
+     "tage": [
+      25,
+      49
+     ],
+     "jahr": 1963,
+     "woher": "Auftrag S8.1"
+    }
+   },
+   {
+    "ziel": "ADV_ARCTIC_GREENLAND_ICE_SHEET_GREENLAND_LONGITUDINAL_CROSSING",
+    "kurz": "groenland_laengs",
+    "art": "pole",
+    "berg": 50,
+    "stufe": 8,
+    "los": "04-15",
+    "begangen_1963": 0,
+    "vergleich": {
+     "tage": [
+      58,
+      93
+     ],
+     "jahr": 1988,
+     "woher": "route.json, beide mit Hunden (Steger 1988, Uemura 1978)"
+    }
+   },
+   {
+    "ziel": "ADV_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_SOUTHERN_PATAGONIAN_ICEFIELD_CROSSING",
+    "kurz": "patagonien_sued",
+    "art": "gletscher",
+    "berg": 25,
+    "stufe": 7,
+    "los": "12-15",
+    "begangen_1963": 1,
+    "vergleich": {
+     "jahr": 1963
+    }
+   },
+   {
+    "ziel": "ADV_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_FULL_NORTH_SOUTH_PATAGONIAN_ICEFIELD_TRAVERSE",
+    "kurz": "patagonien_sued_laengs",
+    "art": "gletscher",
+    "berg": 25,
+    "stufe": 9,
+    "los": "11-01",
+    "begangen_1963": 0,
+    "vergleich": {
+     "tage": [
+      53,
+      98
+     ],
+     "jahr": 1998,
+     "woher": "Auftrag S8.1"
+    }
+   },
+   {
+    "ziel": "ADV_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_NORTHERN_PATAGONIAN_ICEFIELD_CROSSING",
+    "kurz": "patagonien_nord",
+    "art": "gletscher",
+    "berg": 25,
+    "stufe": 7,
+    "los": "11-15",
+    "begangen_1963": 0,
+    "vergleich": {
+     "tage": [
+      14,
+      14
+     ],
+     "jahr": 1993,
+     "woher": "route.json, Dellatorre, Giovanoli und Nottaris 1993, schnellster"
+    }
+   },
+   {
+    "ziel": "ADV_EUROPE_EUROPEAN_GLACIERS_JOSTEDALSBREEN_TRAVERSE",
+    "kurz": "jostedalsbreen",
+    "art": "gletscher",
+    "berg": 10,
+    "stufe": 5,
+    "los": "04-15",
+    "begangen_1963": 50,
+    "vergleich": {
+     "jahr": 1963
+    }
+   },
+   {
+    "ziel": "ADV_NORTH_AMERICA_ALASKA_YUKON_ALASKA_YUKON_WILDERNESS_TRAVERSE",
+    "kurz": "alaska_yukon",
+    "art": "gletscher",
+    "berg": 25,
+    "stufe": 7,
+    "los": "05-10",
+    "begangen_1963": 1,
+    "vergleich": {
+     "jahr": 1965
+    }
+   },
+   {
+    "ziel": "ADV_GLOBAL_HISTORIC_EXPEDITION_RECREATION_SHACKLETON_ENDURANCE_ESCAPE_RECREATION",
+    "kurz": "suedgeorgien",
+    "art": "gletscher",
+    "berg": 50,
+    "stufe": 7,
+    "los": "10-15",
+    "begangen_1963": 1,
+    "beste_tage_1963": 1.5,
+    "vergleich": {
+     "tage": [
+      1.5,
+      1.5
+     ],
+     "jahr": 1963,
+     "woher": "route.json, Shackleton 1916 in 36 Stunden ohne Lager"
+    }
+   },
+   {
+    "ziel": "ADV_OCEANIA_NEW_ZEALAND_SOUTH_ISLAND_ALPINE_TRAVERSE",
+    "kurz": "neuseeland",
+    "art": "gletscher",
+    "berg": 25,
+    "stufe": 8,
+    "los": "12-01",
+    "begangen_1963": 0,
+    "doerfer": "woche",
+    "vergleich": {
+     "tage": [
+      79,
+      100
+     ],
+     "jahr": 1971,
+     "woher": "route.json, Dingle und Tremain 1971 im Winter, Bradshaw 2011 auf Ski"
+    }
+   },
+   {
+    "ziel": "ADV_AFRICA_SAHARA_SAHARA_WEST_EAST_CROSSING",
+    "kurz": "sahara_west_ost",
+    "art": "wueste",
+    "berg": 50,
+    "stufe": 9,
+    "los": "08-15",
+    "begangen_1963": 0,
+    "doerfer": "orte",
+    "orte": [
+     "Chinguetti",
+     "Oualata",
+     "Timbuktu",
+     "Agadez",
+     "Nguigmi am Tschadsee",
+     "Abéché",
+     "Nil bei Dongola"
+    ],
+    "vergleich": {
+     "tage": [
+      270,
+      275
+     ],
+     "jahr": 1986,
+     "woher": "route.json, Asher und Peru in neun Monaten"
+    }
+   },
+   {
+    "ziel": "ADV_AFRICA_SAHARA_SAHARA_DESERT_TRAVERSE",
+    "kurz": "sahara_nord_sued",
+    "art": "wueste",
+    "berg": 25,
+    "stufe": 8,
+    "los": "10-15",
+    "begangen_1963": 50,
+    "doerfer": "orte",
+    "orte": [
+     "El Goléa",
+     "In Salah",
+     "Tamanrasset",
+     "In Guezzam"
+    ],
+    "vergleich": {
+     "jahr": 1963
+    }
+   },
+   {
+    "ziel": "ADV_AFRICA_TENERE_TENERE_CROSSING",
+    "kurz": "tenere",
+    "art": "wueste",
+    "berg": 25,
+    "stufe": 7,
+    "los": "11-01",
+    "begangen_1963": 50,
+    "doerfer": "orte",
+    "orte": [
+     "Fachi"
+    ],
+    "brunnen_km": 200,
+    "vergleich": {
+     "tage": [
+      10,
+      11
+     ],
+     "jahr": 1963,
+     "woher": "route.json, die Azalai braucht hin und zurück rund drei Wochen"
+    }
+   },
+   {
+    "ziel": "ADV_ASIA_GOBI_GOBI_LONGITUDINAL_CROSSING",
+    "kurz": "gobi",
+    "art": "wueste",
+    "berg": 25,
+    "stufe": 8,
+    "los": "05-01",
+    "begangen_1963": 0,
+    "doerfer": "woche",
+    "vergleich": {
+     "jahr": 2004
+    }
+   },
+   {
+    "ziel": "ADV_ASIA_TAKLAMAKAN_TAKLAMAKAN_DESERT_CROSSING",
+    "kurz": "taklamakan",
+    "art": "wueste",
+    "berg": 25,
+    "stufe": 9,
+    "los": "09-24",
+    "begangen_1963": 0,
+    "brunnen_km": 200,
+    "vergleich": {
+     "tage": [
+      59,
+      59
+     ],
+     "jahr": 1993,
+     "woher": "Auftrag S8.1"
+    }
+   },
+   {
+    "ziel": "ADV_ASIA_THAR_DESERT_THAR_DESERT_CROSSING",
+    "kurz": "thar",
+    "art": "wueste",
+    "berg": 10,
+    "stufe": 6,
+    "los": "11-15",
+    "begangen_1963": 50,
+    "doerfer": "woche",
+    "vergleich": {
+     "jahr": 1963
+    }
+   },
+   {
+    "ziel": "ADV_SOUTH_AMERICA_AMAZON_BASIN_AMAZON_JUNGLE_TRAVERSE",
+    "kurz": "amazonas_fuss",
+    "art": "dschungel",
+    "berg": 100,
+    "stufe": 10,
+    "los": "04-02",
+    "begangen_1963": 0,
+    "doerfer": "woche",
+    "vergleich": {
+     "tage": [
+      860,
+      860
+     ],
+     "jahr": 2008,
+     "woher": "Auftrag S8.1"
+    }
+   },
+   {
+    "ziel": "ADV_NORTH_AMERICA_GRAND_CANYON_GRAND_CANYON_RIM_TO_RIM_TO_RIM",
+    "kurz": "grand_canyon",
+    "art": "schlucht",
+    "berg": 25,
+    "stufe": 5,
+    "los": "10-01",
+    "begangen_1963": 50,
+    "boden": {
+     "Fels": "Weg",
+     "Geröll": "Weg"
+    },
+    "vergleich": {
+     "jahr": 1963
+    }
+   }
+  ]
+ }
+}

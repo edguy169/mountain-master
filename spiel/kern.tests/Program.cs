@@ -1,0 +1,111 @@
+using System.Text;
+using MountainMaster.Kern;
+using MountainMaster.Tests;
+
+Console.OutputEncoding = Encoding.UTF8;
+
+string befehl = args.Length > 0 && !args[0].StartsWith("--") ? args[0] : "tests";
+string? Option(string name) { int i = Array.IndexOf(args, name); return i >= 0 && i + 1 < args.Length ? args[i + 1] : null; }
+
+try
+{
+    switch (befehl)
+    {
+        case "tests": return Tests(Option("--filter"));
+        case "proben": return Proben();
+        case "alles": { int a = Tests(null); int b = Proben(); return a | b; }
+        case "bruecke-stdio": return BrueckeStdio();
+        case "dateien": { string w = Ort.Wurzel(Option("--repo")); using var ds = new Dateiserver(w, Karten.Nebenan(w)); ds.Fehlt += was => Console.Error.WriteLine("fehlt " + was); Console.WriteLine(ds.Adresse); Console.In.ReadToEnd(); return 0; }   // derselbe Dateiserver wie im Fenster, für die Proben der Oberfläche
+        case "titel": foreach (string z in File.ReadLines(args[1])) Console.WriteLine(MountainMaster.Kern.Seiten.Spiel.Titel.Englisch(z)); return 0;   // so heißen die Routen auf Englisch
+        case "tafel": MountainMaster.Tests.Eichen.Bergmessung.Setze = Option("--setze") ?? ""; MountainMaster.Tests.Eichen.Bergmessung.Tafel(Option("--nur") ?? "", int.Parse(Option("--zahl") ?? "100"), Option("--welche") ?? "", Console.Out); return 0;   // nach Können und Charakter, EICHEN-D
+        case "berge": MountainMaster.Tests.Eichen.Bergmessung.Setze = Option("--setze") ?? ""; MountainMaster.Tests.Eichen.Bergmessung.Lauf(Option("--nur") ?? "", int.Parse(Option("--zahl") ?? "1000"), int.Parse(Option("--expeditionen") ?? "20"), args.Contains("--genau"), Console.Out, int.Parse(Option("--ab") ?? "0")); return 0;   // viele Touren je Berg mit einer Ursache je Tour, EICHEN-B
+        case "schnell": MountainMaster.Tests.Eichen.Bergmessung.Schnellmessung(Option("--nur")!, double.Parse(Option("--hoehe") ?? "0"), int.Parse(Option("--jahr") ?? "0"), int.Parse(Option("--leute") ?? "2"), Console.Out); return 0;   // Punkt 21
+        case "schaetzung": foreach (var berg in Option("--nur")!.Split(',')) MountainMaster.Tests.Eichen.Bergmessung.Schaetzung(berg, Console.Out); return 0;   // Punkt 20
+        case "bergzeit": MountainMaster.Tests.Eichen.Bergmessung.Setze = Option("--setze") ?? ""; MountainMaster.Tests.Eichen.Bergmessung.Zeiten(Option("--nur")!, Console.Out); return 0;   // Stelle für Stelle
+        case "bergplan": MountainMaster.Tests.Eichen.Bergmessung.Setze = Option("--setze") ?? ""; MountainMaster.Tests.Eichen.Bergmessung.Plan(Option("--nur")!, Console.Out); return 0;   // Lagerplätze, wie der Leiter sie sieht
+        case "bergspur": MountainMaster.Tests.Eichen.Bergmessung.Setze = Option("--setze") ?? ""; MountainMaster.Tests.Eichen.Bergmessung.Spur(Option("--nur")!, int.Parse(Option("--nr") ?? "0"), Option("--suche") ?? "", int.Parse(Option("--anzahl") ?? "1"), Console.Out); return 0;   // einzelne Touren Schritt für Schritt
+        case "bergliste": MountainMaster.Tests.Eichen.Bergliste.Zeige(Option("--karte") ?? "", Option("--route") ?? "", Console.Out); return 0;   // was es zu messen gibt, EICHEN-B
+        case "ganze-karten": return MountainMaster.Tests.GanzeTour.AlleKarten(int.Parse(Option("--ab") ?? "0"), int.Parse(Option("--zahl") ?? "1000"), Option("--nur"), Console.Out) == 0 ? 0 : 1;   // auf jeder Karte eine Tour
+        case "ganze": MountainMaster.Tests.GanzeTour.Halt = Option("--halt"); return MountainMaster.Tests.GanzeTour.Lauf(int.Parse(Option("--ab") ?? "0"), int.Parse(Option("--zahl") ?? "10"), Option("--gebiet") is string ge ? int.Parse(ge) : null, Console.Out, Option("--nach")) == 0 ? 0 : 1;   // ganze Touren über die Brücke, S6.4
+        case "protokoll-absturz": return ProtokollTests.StuerzeAb(Option("--pfad")!);   // Hilfe für ProtokollTests, stürzt mit Absicht ab
+        case "tour": foreach (var t in MountainMaster.Tests.Bewegung.Probetouren.Alle) if (t.Name.Contains(args[1])) { var e = MountainMaster.Tests.Bewegung.Probetouren.Lauf(t, int.Parse(Option("--nr") ?? "0"), !args.Contains("--ruhig"), null, true, Console.Out); Console.WriteLine($"{e.Ende} {e.Gesamt:0.0} h"); } return 0;
+        case "blick": foreach (var t in MountainMaster.Tests.Bewegung.Probetouren.Alle) if (args.Length > 1 && t.Name.Contains(args[1])) MountainMaster.Tests.Bewegung.Probetouren.Blick(t, Console.Out); return 0;
+        case "touren": MountainMaster.Tests.Bewegung.Probetouren.Tabelle(int.Parse(Option("--zahl") ?? "1000"), !args.Contains("--ruhig"), Console.Out, Option("--stufe") is string st ? (Vorlagenstufe)int.Parse(st) : null, Option("--nur") ?? "", !args.Contains("--leer")); return 0;   // Vergleich aus dem Auftrag S3
+        case "umkehr": MountainMaster.Tests.Entscheiden.Umkehrtouren.ErstAnders = !args.Contains("--ohne-erst"); MountainMaster.Tests.Entscheiden.Umkehrtouren.OhneRettung = args.Contains("--ohne-rettung"); if (Option("--nr") is string un) { foreach (var f in MountainMaster.Tests.Entscheiden.Umkehrtouren.Alle) if (f.Tour.Name.Contains(Option("--nur") ?? "")) { var e = MountainMaster.Tests.Entscheiden.Umkehrtouren.Lauf(f, int.Parse(un), int.Parse(Option("--stufe") ?? f.Passend.ToString()), Console.Out); Console.WriteLine($"{e.Stand} {e.Stunden:0.0} h"); } } else MountainMaster.Tests.Entscheiden.Umkehrtouren.Tabelle(int.Parse(Option("--zahl") ?? "1000"), Console.Out, Option("--nur") ?? "", Option("--stufe") is string us ? int.Parse(us) : null); return 0;   // mit Umkehren, Auftrag S4.1
+        case "everest": if (args.Contains("--kraft")) { MountainMaster.Tests.Leiten.EverestProfil.Kraft(Console.Out, int.Parse(Option("--nr") ?? "0"), int.Parse(Option("--tag") ?? "35")); return 0; } if (args.Contains("--unten")) { MountainMaster.Tests.Leiten.EverestProfil.Unten(Console.Out, int.Parse(Option("--nr") ?? "0")); return 0; } if (args.Contains("--warum")) { MountainMaster.Tests.Leiten.EverestProfil.Warum(Console.Out); return 0; } if (args.Contains("--plaetze")) { MountainMaster.Tests.Leiten.EverestProfil.Plaetze(Console.Out); return 0; } if (args.Contains("--profil")) { MountainMaster.Tests.Leiten.EverestProfil.Zeige(Console.Out); return 0; } MountainMaster.Tests.Leiten.EverestKarte.Tabelle(int.Parse(Option("--zahl") ?? "10"), Console.Out, int.Parse(Option("--leute") ?? "0"), int.Parse(Option("--koennen") ?? "0"), args.Contains("--lang"), int.Parse(Option("--ab") ?? "0"), args.Contains("--nachrechnen")); return 0;   // Expeditionen auf der echten Karte, S4e
+        case "stufen": MountainMaster.Tests.Entscheiden.Umkehrtouren.Stufen(Console.Out, Option("--nur") ?? ""); return 0;   // P334, Auftrag S4.1
+        case "linien": MountainMaster.Tests.Linien.Linienversuch.Zeige(args[1], Console.Out); return 0;   // zum Ansehen, S4.3
+        case "enden": MountainMaster.Tests.Linien.Linienversuch.Enden(args[1], Console.Out); return 0;   // zum Ansehen, S4.5b
+        case "kurze": MountainMaster.Tests.Linien.Linienversuch.Kurze(args[1], args[2], int.Parse(args[3]), Console.Out); return 0;   // zum Ansehen, S4.5b
+        case "wert": MountainMaster.Tests.Wert.TourwertungTests.Tabelle(args[1], int.Parse(args[2]), Console.Out); return 0;   // zum Ansehen, S4.5
+        case "szenen": MountainMaster.Tests.Szenen.Szenentouren.Zeige(Option("--nur") ?? "", long.Parse(Option("--saat") ?? "1"), (MountainMaster.Kern.Entscheiden.Spielweise)int.Parse(Option("--weise") ?? "0"), Console.Out, Option("--stufe") is string sst ? int.Parse(sst) : null, int.Parse(Option("--leute") ?? "2"), Option("--sprache") ?? "en", Option("--bricht") is string sbr ? int.Parse(sbr) : null, args.Contains("--andere")); return 0;   // zum Ansehen, S5.1
+        case "abenteuer": if (args.Contains("--klima")) return MountainMaster.Tests.Abenteuer.Abenteuerlauf.Klima(Console.Out); if (args.Contains("--saetze")) return MountainMaster.Tests.Abenteuer.Abenteuerlauf.Saetze(Console.Out, int.Parse(Option("--zahl") ?? "20")); return MountainMaster.Tests.Abenteuer.Abenteuerlauf.Befehl(Console.Out, Option("--nur") ?? "", int.Parse(Option("--zahl") ?? "200"), int.Parse(Option("--koennen") ?? "0"), Option("--saat") is string abs ? int.Parse(abs) : null, args.Contains("--text"), args.Contains("--genau"));   // S8.1
+        case "ganze-abenteuer": return MountainMaster.Tests.GanzeTour.Abenteuer(int.Parse(Option("--ab") ?? "0"), int.Parse(Option("--zahl") ?? "20"), Option("--nur"), Console.Out) == 0 ? 0 : 1;   // ganze Abenteuer über die Brücke, S8.2
+        case "relief": return MountainMaster.Tests.Abenteuer.Reliefprobe.Lauf(args[1], Console.Out);   // Reliefkarten der Abenteuer, S8.2
+        case "etappen": return MountainMaster.Tests.Karriere.Fern.Blattschreiber.Lauf(args.Length > 1 && !args[1].StartsWith("--") ? args[1] : "alle", Option("--nach"), args.Contains("--ohne-linien"), Console.Out, args.Contains("--neue"), args.Contains("--blicke"));   // Etappenblätter schreiben, WM-E
+        case "blatt": MountainMaster.Tests.Karriere.Fern.Blattschreiber.Zeige(args[1], Console.Out); return 0;
+        case "fern": if (args.Contains("--wetter")) { MountainMaster.Tests.Karriere.Fern.Fernwelt.Wettertage(Console.Out); return 0; }
+            if (args.Contains("--aufschlagen")) { MountainMaster.Tests.Karriere.Fern.Fernwelt.Aufschlagen(Console.Out); return 0; }
+            if (args.Contains("--welt")) { MountainMaster.Tests.Karriere.Fern.Fernwelt.Zeige(int.Parse(Option("--leute") ?? "1000"), int.Parse(Option("--zahl") ?? "300"), int.Parse(Option("--wochen") ?? "3"), args.Contains("--linien"), Console.Out, double.Parse(Option("--bis") ?? "9000")); return 0; }
+            if (args.Contains("--expedition")) { MountainMaster.Tests.Karriere.Fern.Vergleich.Expeditionen(int.Parse(Option("--zahl") ?? "3"), int.Parse(Option("--leute") ?? "8"), int.Parse(Option("--traeger") ?? "8"), Console.Out); return 0; } if (Option("--paare") is { } gegend) { MountainMaster.Tests.Karriere.Fern.Vergleich.ZeigePaare(gegend, int.Parse(Option("--zahl") ?? "100"), double.Parse(Option("--bis") ?? "6500"), Console.Out); return 0; } if (args.Contains("--woche")) { MountainMaster.Tests.Karriere.Fern.Vergleich.Woche(Option("--nach") ?? Path.Combine(Ort.Wurzel(), "daten", "etappen"), int.Parse(Option("--zahl") ?? "300"), Console.Out, int.Parse(Option("--runden") ?? "3")); return 0; } if (args.Contains("--takt")) { MountainMaster.Tests.Karriere.Fern.Vergleich.Takt(Option("--nur") ?? "", Console.Out); return 0; } if (args.Contains("--blicke")) { MountainMaster.Tests.Karriere.Fern.Vergleich.Blicke(Option("--nur") ?? "", int.Parse(Option("--zahl") ?? "10"), Console.Out, double.Parse(Option("--grenze") ?? "1e-6", System.Globalization.CultureInfo.InvariantCulture)); return 0; } MountainMaster.Tests.Karriere.Fern.Vergleich.Zeige(Option("--nur") ?? "", int.Parse(Option("--zahl") ?? "100"), Console.Out); return 0;   // nah und fern vergleichen, WM-E
+        case "leute": MountainMaster.Tests.Karriere.Leute.Leuteprobe.Lauf(int.Parse(Option("--jahre") ?? "50"), int.Parse(Option("--leute") ?? "843"), long.Parse(Option("--saat") ?? "1"), Console.Out); return 0;   // fünfzig Jahre ohne Spieler, WM-LEUTE
+        case "beziehungen": MountainMaster.Tests.Karriere.Beziehungen.Laengsprobe.Lauf(int.Parse(Option("--jahre") ?? "50"), int.Parse(Option("--leute") ?? "843"), long.Parse(Option("--saat") ?? "1"), Console.Out); return 0;   // fünfzig Jahre ohne Spieler, WM-BEZIEHUNGEN
+        case "spieltest": MountainMaster.Tests.Spieltest.Stufe = Option("--stufe"); return MountainMaster.Tests.Spieltest.Lauf(args[1], int.Parse(Option("--ab") ?? "0"), int.Parse(Option("--zahl") ?? "1"), Console.Out) == 0 ? 0 : 1;   // die Tour des Auftraggebers, SPIELTEST-1
+        case "ganze-kindheit": return MountainMaster.Tests.GanzeKindheit.Lauf(int.Parse(Option("--ab") ?? "0"), int.Parse(Option("--zahl") ?? "7"), Option("--region"), !args.Contains("--wild"), int.Parse(Option("--laden") ?? "0"), args.Contains("--zeigen"), Option("--bis") ?? "", Console.Out, Option("--nur") ?? "", int.Parse(Option("--wahl") ?? "-1"), args.Contains("--stark"), int.Parse(Option("--eigene") ?? "0")) == 0 ? 0 : 1;   // die Kindheit über die Brücke, WM-KIND
+        case "kinderkoepfe": Console.WriteLine(MountainMaster.Tests.Karriere.Leute.Kinderprobe.Koepfe(4, 7, 9, 11, 13, 15, 17, 18, 30).ToJsonString()); return 0;   // dasselbe Gesicht in jedem Alter, P313
+        case "kinderwege": MountainMaster.Tests.Karriere.Leute.Kinderprobe.Zeige(args[1], Console.Out); return 0;   // feste Touren der Kindheit, WM-KIND
+        case "zeit": return args.Contains("--tempo") ? MountainMaster.Tests.Karriere.Zeit.Zeitprobe.Tempo((Option("--jahre") ?? "1963,2013").Split(',').Select(int.Parse).ToArray(), int.Parse(Option("--leute") ?? "1000"), int.Parse(Option("--dazu") ?? "300"), Console.Out) : MountainMaster.Tests.Karriere.Zeit.Zeitprobe.Welt(int.Parse(Option("--von") ?? "1963"), int.Parse(Option("--bis") ?? "1973"), int.Parse(Option("--leute") ?? "1000"), long.Parse(Option("--saat") ?? "1"), Console.Out);   // Welt ohne Spieler und Tempo, WM-ZEIT
+        case "planung": if (Option("--gleich") is string gl) return MountainMaster.Tests.Karriere.Planung.Planungsprobe.Gleich(int.Parse(Option("--leute") ?? "160"), DateOnly.Parse(gl), DateOnly.Parse(Option("--ende") ?? "1965-01-01"), Console.Out); return args.Contains("--blaetter") ? MountainMaster.Tests.Karriere.Planung.Planungsprobe.Blaetter(Console.Out) : MountainMaster.Tests.Karriere.Planung.Planungsprobe.Welt(int.Parse(Option("--bis") ?? "2012"), int.Parse(Option("--leute") ?? "1000"), long.Parse(Option("--saat") ?? "1"), Console.Out);   // wohin die Leute fahren und was platzt, WM-PLANUNG
+        case "zufall": return MountainMaster.Tests.Suchlauf.Zufallslauf.Lauf(args.Length > 1 && !args[1].StartsWith("--") ? args[1] : "expedition", int.Parse(Option("--nr") ?? Option("--ab") ?? "0"), Option("--nr") is null ? int.Parse(Option("--zahl") ?? "200") : 1, Console.Out, args.Contains("--spur"));   // sucht Abstürze, FIX-6
+        case "blindprobe": MountainMaster.Tests.Linien.Blindprobe.Lauf(Console.Out, Option("--schreib")); return 0;   // P136, Auftrag S4
+        case "bruecke-liste": Console.Write(new Spielkern(Ort.Wurzel(Option("--repo")), 1).Bruecke.Beschreibung()); return 0;
+        default:
+            Console.WriteLine("Befehle: tests [--filter TEXT] | proben [--filter TEXT] [--python PFAD] | alles | touren [--zahl N] [--ruhig] [--stufe 4 bis 8] | bruecke-stdio | bruecke-liste   (dazu --repo PFAD)");
+            return 2;
+    }
+}
+catch (Exception e)
+{
+    Console.WriteLine("FEHLER: " + e.Message); if (args.Contains("--spur")) Console.WriteLine(e);
+    return 2;
+}
+
+int Tests(string? filter)
+{
+    Ort.Wurzel(Option("--repo"));
+    if (Option("--repo") is string r) Directory.SetCurrentDirectory(r);
+    Console.WriteLine($"Prüfungen des Kerns ({Environment.OSVersion.Platform}, .NET {Environment.Version})");
+    var (gruen, rot, tempo) = PruefungLauf.Alle(filter is null ? null : n => n.Contains(filter, StringComparison.OrdinalIgnoreCase));
+    Console.WriteLine();
+    Console.WriteLine($"{gruen} in Ordnung, {rot} ROT");
+    return rot == 0 ? 0 : 1;
+}
+
+int Proben()
+{
+    string wurzel = Ort.Wurzel(Option("--repo"));
+    var tempo = new Tempo();
+    Console.WriteLine("Probenvergleich Python gegen C#");
+    var erg = Probenvergleich.Alle(wurzel, Option("--python"), Console.Out, tempo, Option("--filter"));
+    Console.WriteLine();
+    Console.WriteLine("Zeiten");
+    foreach (var m in tempo.Messungen) Console.WriteLine("  " + m);
+    bool alleGruen = erg.All(e => e.Gruen);
+    Console.WriteLine(alleGruen ? "Alle Proben gleich und schnell genug." : "ROT: mindestens eine Probe ist verschieden oder zu langsam.");
+    return alleGruen ? 0 : 1;
+}
+
+// Hilfe für den Test der Oberfläche unter Linux: liest je Zeile eine Nachricht von stdin und schreibt jede Antwort als eine Zeile nach stdout.
+int BrueckeStdio()
+{
+    using var kern = new Spielkern(Ort.Wurzel(Option("--repo")), long.Parse(Option("--saat") ?? "1"), null, Option("--einstellungen"));
+    kern.Starte(Option("--gegend") ?? Ort.Yosemite);
+    kern.Bruecke.AnOberflaeche += t => Console.Out.WriteLine(t);
+    string? zeile;
+    while ((zeile = Console.In.ReadLine()) is not null)
+    {
+        kern.Bruecke.VonOberflaeche(zeile);
+        Console.Out.Flush();
+    }
+    return 0;
+}

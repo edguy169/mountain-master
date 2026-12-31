@@ -1,0 +1,2715 @@
+{
+ "format": 1,
+ "nr": 9,
+ "name": "Yosemite-Tal",
+ "ordner": "massiv_09_yosemite",
+ "art": "Massiv",
+ "version": 1,
+ "epsg": 32611,
+ "ursprung": [
+  264402.0,
+  4184798.0
+ ],
+ "groesse": [
+  17192.0,
+  9368.0
+ ],
+ "zmin": 1173.0794677734375,
+ "zmax": 3026.3671875,
+ "halbkugel": "N",
+ "hauptwind_grad": 250,
+ "baumgrenze": 2900,
+ "schneegrenze": 9999,
+ "raster": {
+  "res": 4.0,
+  "nx": 4299,
+  "ny": 2343
+ },
+ "pyramide": {
+  "kachel": 512,
+  "format": "MMK2",
+  "z0": 1160.0,
+  "zschritt": 0.1,
+  "stufen": [
+   {
+    "stufe": 0,
+    "res": 32.0,
+    "nx": 538,
+    "ny": 293
+   },
+   {
+    "stufe": 1,
+    "res": 16.0,
+    "nx": 1075,
+    "ny": 586
+   },
+   {
+    "stufe": 2,
+    "res": 8.0,
+    "nx": 2150,
+    "ny": 1172
+   },
+   {
+    "stufe": 3,
+    "res": 4.0,
+    "nx": 4299,
+    "ny": 2343
+   }
+  ],
+  "vorhanden": {
+   "0": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   "2": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ]
+   ],
+   "3": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     1
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     7,
+     1
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     3,
+     2
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     8,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     5,
+     4
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     8,
+     4
+    ]
+   ]
+  },
+  "gelaende_stufen": {
+   "anteil": {
+    "fein": 0.499,
+    "mittel": 0.281,
+    "grob": 0.221
+   },
+   "je_stufe": [
+    {
+     "stufe": 0,
+     "kacheln": 2,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 1,
+     "kacheln": 6,
+     "ohne_eigene_hoehe": 0.0
+    },
+    {
+     "stufe": 2,
+     "kacheln": 15,
+     "ohne_eigene_hoehe": 0.223
+    },
+    {
+     "stufe": 3,
+     "kacheln": 45,
+     "ohne_eigene_hoehe": 0.54
+    }
+   ]
+  }
+ },
+ "bild": {
+  "res": 10.0,
+  "bis_stufe": 2,
+  "quelle": "Sentinel-2 L2A",
+  "datum": ""
+ },
+ "maske": "gelaende/maske.png",
+ "felsfarbe": [
+  0.735,
+  0.693,
+  0.635
+ ],
+ "wandnetze": [
+  "elcap",
+  "a001",
+  "a002",
+  "a003",
+  "a004",
+  "a005",
+  "a006",
+  "a007",
+  "a008",
+  "a009",
+  "a010",
+  "a011",
+  "a012",
+  "a013",
+  "a014",
+  "a015",
+  "a016",
+  "a017",
+  "a018",
+  "a019",
+  "a020",
+  "a021",
+  "a022",
+  "a023",
+  "a024",
+  "a025",
+  "a026",
+  "a027",
+  "a028",
+  "a029",
+  "a030",
+  "a031",
+  "a032",
+  "a033",
+  "a034",
+  "a035",
+  "a036",
+  "a037",
+  "a038",
+  "a039",
+  "a040",
+  "a041",
+  "a042",
+  "a043",
+  "a044",
+  "a045",
+  "a046",
+  "a047",
+  "a048",
+  "a049",
+  "a050",
+  "a051",
+  "a052",
+  "a053",
+  "a054",
+  "a055",
+  "a056",
+  "a057",
+  "a058",
+  "a059",
+  "a060",
+  "a061",
+  "a062",
+  "a063",
+  "a064",
+  "a065",
+  "a066",
+  "a067",
+  "a068",
+  "a069",
+  "a070",
+  "a071",
+  "a072",
+  "a073",
+  "a074",
+  "a075",
+  "a076",
+  "a077",
+  "a078",
+  "a079",
+  "a080",
+  "a081",
+  "a082",
+  "a083",
+  "a084",
+  "a085",
+  "a086",
+  "a087",
+  "a088",
+  "a089",
+  "a090",
+  "a091",
+  "a092",
+  "a093",
+  "a094",
+  "a095",
+  "a096",
+  "a097",
+  "a098",
+  "a099",
+  "a100",
+  "a101",
+  "a102",
+  "a103",
+  "a104",
+  "a105",
+  "a106",
+  "a107",
+  "a108",
+  "a109",
+  "a110",
+  "a111",
+  "a112",
+  "a113",
+  "a114",
+  "a115",
+  "a116",
+  "a117",
+  "a118",
+  "a119",
+  "a120",
+  "a121",
+  "a122",
+  "a123",
+  "a124",
+  "a125",
+  "a126",
+  "a127",
+  "a128",
+  "a129",
+  "a130",
+  "a131",
+  "a132",
+  "a133",
+  "a134",
+  "a135",
+  "a136",
+  "a137",
+  "a138",
+  "a139",
+  "a140",
+  "a141",
+  "a142",
+  "a143",
+  "a144",
+  "a145",
+  "a146",
+  "a147",
+  "a148",
+  "a149",
+  "a150",
+  "a151",
+  "a152",
+  "a153",
+  "a154",
+  "a155",
+  "a156",
+  "a157",
+  "a158",
+  "a159",
+  "a160",
+  "a161",
+  "a162",
+  "a163",
+  "a164",
+  "a165",
+  "a166",
+  "a167",
+  "a168",
+  "a169",
+  "a170",
+  "a171",
+  "a172",
+  "a173",
+  "a174",
+  "a175",
+  "a176",
+  "a177",
+  "a178",
+  "a179",
+  "a180",
+  "a181",
+  "a182",
+  "a183",
+  "a184",
+  "a185",
+  "a186",
+  "a187",
+  "a188",
+  "a189",
+  "a190",
+  "a191",
+  "a192",
+  "a193",
+  "a194",
+  "a195",
+  "a196",
+  "a197",
+  "a198",
+  "a199",
+  "a200",
+  "a201",
+  "a202",
+  "a203",
+  "a204",
+  "a205",
+  "a206",
+  "a207",
+  "a208",
+  "a209",
+  "a210",
+  "a211",
+  "a212",
+  "a213",
+  "a214",
+  "a215",
+  "a216",
+  "a217",
+  "a218",
+  "a219",
+  "a220",
+  "a221",
+  "a222",
+  "a223",
+  "a224",
+  "a225",
+  "a226",
+  "a227",
+  "a228",
+  "a229",
+  "a230",
+  "a231",
+  "a232",
+  "a233",
+  "a234",
+  "a235",
+  "a236",
+  "a237",
+  "a238",
+  "a239",
+  "a240",
+  "a241",
+  "a242",
+  "a243",
+  "a244",
+  "a245",
+  "a246",
+  "a247",
+  "a248",
+  "a249",
+  "a250",
+  "a251",
+  "a252",
+  "a253",
+  "a254",
+  "a255",
+  "a256",
+  "a257",
+  "a258",
+  "a259",
+  "a260",
+  "a261",
+  "a262",
+  "a263",
+  "a264",
+  "a265",
+  "a266",
+  "a267",
+  "a268",
+  "a269",
+  "a270",
+  "a271",
+  "a272",
+  "a273",
+  "a274",
+  "a275",
+  "a276",
+  "a277",
+  "a278",
+  "a279",
+  "a280",
+  "a281",
+  "a282",
+  "a283",
+  "a284",
+  "a285",
+  "a286",
+  "a287",
+  "a288",
+  "a289",
+  "a290",
+  "a291",
+  "a292",
+  "a293",
+  "a294",
+  "a295",
+  "a296",
+  "a297",
+  "a298",
+  "a299",
+  "a300",
+  "a301",
+  "a302",
+  "a303",
+  "a304",
+  "a305",
+  "a306",
+  "a307",
+  "a308",
+  "a309",
+  "a310",
+  "a311",
+  "a312",
+  "a313",
+  "a314",
+  "a315",
+  "a316",
+  "a317",
+  "a318",
+  "a319",
+  "a320",
+  "a321",
+  "a322",
+  "a323",
+  "a324",
+  "a325",
+  "a326",
+  "a327",
+  "a328",
+  "a329",
+  "a330",
+  "a331",
+  "a332",
+  "a333",
+  "a334",
+  "a335",
+  "a336",
+  "a337",
+  "a338",
+  "a339",
+  "a340",
+  "a341",
+  "a342",
+  "a343",
+  "a344",
+  "a345",
+  "a346",
+  "a347",
+  "a348",
+  "a349",
+  "a350",
+  "a351",
+  "a352",
+  "a353",
+  "a354",
+  "a355",
+  "a356",
+  "a357",
+  "a358",
+  "a359",
+  "a360",
+  "a361",
+  "a362",
+  "a363",
+  "a364",
+  "a365",
+  "a366",
+  "a367",
+  "a368",
+  "a369",
+  "a370",
+  "a371",
+  "a372",
+  "a373",
+  "a374",
+  "a375",
+  "a376",
+  "a377",
+  "a378",
+  "a379",
+  "a380",
+  "a381",
+  "a382",
+  "a383",
+  "a384",
+  "a385",
+  "a386",
+  "a387",
+  "a388",
+  "a389",
+  "a390",
+  "a391",
+  "a392",
+  "a393",
+  "a394",
+  "a395",
+  "a396",
+  "a397",
+  "a398",
+  "a399",
+  "a400",
+  "a401",
+  "a402",
+  "a403",
+  "a404",
+  "a405",
+  "a406",
+  "a407",
+  "a408",
+  "a409",
+  "a410",
+  "a411",
+  "a412",
+  "a413",
+  "a414",
+  "a415",
+  "a416",
+  "a417",
+  "a418",
+  "a419",
+  "a420",
+  "a421",
+  "a422",
+  "a423",
+  "a424",
+  "a425",
+  "a426",
+  "a427",
+  "a428",
+  "a429",
+  "a430",
+  "a431",
+  "a432",
+  "a433",
+  "a434",
+  "a435",
+  "a436",
+  "a437",
+  "a438",
+  "a439",
+  "a440",
+  "a441",
+  "a442",
+  "a443",
+  "a444",
+  "a445",
+  "a446",
+  "a447",
+  "a448",
+  "a449",
+  "a450",
+  "a451",
+  "a452",
+  "a453",
+  "a454",
+  "a455",
+  "a456",
+  "a457",
+  "a458",
+  "a459",
+  "a460",
+  "a461",
+  "a462",
+  "a463",
+  "a464",
+  "a465",
+  "a466",
+  "a467",
+  "a468",
+  "a469",
+  "a470",
+  "a471",
+  "a472",
+  "a473",
+  "a474",
+  "a475",
+  "a476",
+  "a477",
+  "a478",
+  "a479",
+  "a480",
+  "a481",
+  "a482",
+  "a483",
+  "a484",
+  "a485",
+  "a486",
+  "a487",
+  "a488",
+  "a489",
+  "a490",
+  "a491",
+  "a492",
+  "a493",
+  "a494",
+  "a495",
+  "a496",
+  "a497",
+  "a498",
+  "a499",
+  "a500",
+  "a501",
+  "a502",
+  "a503",
+  "a504",
+  "a505",
+  "a506",
+  "a507",
+  "a508",
+  "a509"
+ ],
+ "wandnetze_datei": "waende/netze.mmw",
+ "ansichten_datei": "waende/ansichten.mmw",
+ "waende": [
+  {
+   "name": "El Capitan, Südwestwand",
+   "wand": "elcap",
+   "mitte": [
+    3032.3,
+    5500.9,
+    1806.2
+   ],
+   "blick_grad": 45,
+   "breite": 800,
+   "hoehe": 948,
+   "s": [
+    -800,
+    0
+   ]
+  },
+  {
+   "name": "El Capitan, Südostwand",
+   "wand": "elcap",
+   "mitte": [
+    3555.4,
+    5611.3,
+    1724.6
+   ],
+   "blick_grad": 340,
+   "breite": 1050,
+   "hoehe": 892,
+   "s": [
+    0,
+    1050
+   ]
+  },
+  {
+   "name": "Sentinel Rock, Südostwand",
+   "wand": "a001",
+   "mitte": [
+    5574.9,
+    4524.1,
+    1603.2
+   ],
+   "blick_grad": 0,
+   "breite": 2036,
+   "hoehe": 808,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 0
+  },
+  {
+   "name": "Half Dome, Nordwestwand",
+   "wand": "a002",
+   "mitte": [
+    11678.8,
+    4427.6,
+    2051.2
+   ],
+   "blick_grad": 0,
+   "breite": 1988,
+   "hoehe": 1356,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 1
+  },
+  {
+   "name": "Nordwestwand",
+   "wand": "a003",
+   "mitte": [
+    10499.2,
+    6990.6,
+    1725.5
+   ],
+   "blick_grad": 0,
+   "breite": 1756,
+   "hoehe": 632,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 2
+  },
+  {
+   "name": "Mount Watkins, Südostwand",
+   "wand": "a004",
+   "mitte": [
+    13625.6,
+    1444.5,
+    2136.8
+   ],
+   "blick_grad": 0,
+   "breite": 1424,
+   "hoehe": 716,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 3
+  },
+  {
+   "name": "Middle Cathedral Rock, Nordwand",
+   "wand": "a005",
+   "mitte": [
+    3091.9,
+    7028.4,
+    1577.0
+   ],
+   "blick_grad": 0,
+   "breite": 968,
+   "hoehe": 712,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 4
+  },
+  {
+   "name": "Half Dome, Südostwand",
+   "wand": "a006",
+   "mitte": [
+    12374.0,
+    4527.5,
+    2354.9
+   ],
+   "blick_grad": 0,
+   "breite": 1416,
+   "hoehe": 552,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 5
+  },
+  {
+   "name": "El Capitan, Westwand",
+   "wand": "a007",
+   "mitte": [
+    2902.3,
+    4902.2,
+    1954.4
+   ],
+   "blick_grad": 0,
+   "breite": 864,
+   "hoehe": 752,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 6
+  },
+  {
+   "name": "Sentinel Rock, Nordostwand",
+   "wand": "a008",
+   "mitte": [
+    8121.9,
+    5244.0,
+    1772.1
+   ],
+   "blick_grad": 0,
+   "breite": 592,
+   "hoehe": 592,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 7
+  },
+  {
+   "name": "Lost Arrow Spire, Südwand",
+   "wand": "a009",
+   "mitte": [
+    6950.9,
+    2852.1,
+    1841.0
+   ],
+   "blick_grad": 0,
+   "breite": 956,
+   "hoehe": 552,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 8
+  },
+  {
+   "name": "Sentinel Rock, Nordwestwand",
+   "wand": "a010",
+   "mitte": [
+    5999.1,
+    6425.1,
+    1488.4
+   ],
+   "blick_grad": 0,
+   "breite": 1012,
+   "hoehe": 480,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 9
+  },
+  {
+   "name": "Lost Arrow Spire, Südostwand",
+   "wand": "a011",
+   "mitte": [
+    7699.2,
+    2595.1,
+    1874.8
+   ],
+   "blick_grad": 0,
+   "breite": 812,
+   "hoehe": 464,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 10
+  },
+  {
+   "name": "Washington Column, Ostwand",
+   "wand": "a012",
+   "mitte": [
+    9559.1,
+    6123.3,
+    1556.6
+   ],
+   "blick_grad": 0,
+   "breite": 756,
+   "hoehe": 512,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 11
+  },
+  {
+   "name": "Sentinel Rock, Nordwand",
+   "wand": "a013",
+   "mitte": [
+    8844.6,
+    5617.5,
+    1808.9
+   ],
+   "blick_grad": 0,
+   "breite": 1184,
+   "hoehe": 776,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 12
+  },
+  {
+   "name": "Washington Column, Südwand",
+   "wand": "a014",
+   "mitte": [
+    9710.1,
+    3867.4,
+    1520.9
+   ],
+   "blick_grad": 0,
+   "breite": 1048,
+   "hoehe": 520,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 13
+  },
+  {
+   "name": "Lost Arrow Spire, Ostwand",
+   "wand": "a015",
+   "mitte": [
+    6325.6,
+    2913.8,
+    2026.6
+   ],
+   "blick_grad": 0,
+   "breite": 1056,
+   "hoehe": 496,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 14
+  },
+  {
+   "name": "El Capitan, Südostwand 2",
+   "wand": "a016",
+   "mitte": [
+    4268.8,
+    5571.6,
+    1590.6
+   ],
+   "blick_grad": 0,
+   "breite": 408,
+   "hoehe": 496,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 15
+  },
+  {
+   "name": "Nordwestwand 2",
+   "wand": "a017",
+   "mitte": [
+    14552.9,
+    2647.0,
+    2273.3
+   ],
+   "blick_grad": 0,
+   "breite": 796,
+   "hoehe": 468,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 16
+  },
+  {
+   "name": "Half Dome, Nordwestwand 2",
+   "wand": "a018",
+   "mitte": [
+    12616.8,
+    3410.6,
+    1912.6
+   ],
+   "blick_grad": 0,
+   "breite": 1096,
+   "hoehe": 524,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 17
+  },
+  {
+   "name": "Sentinel Rock, Nordwestwand 2",
+   "wand": "a019",
+   "mitte": [
+    6939.0,
+    5809.6,
+    1753.7
+   ],
+   "blick_grad": 0,
+   "breite": 656,
+   "hoehe": 744,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 18
+  },
+  {
+   "name": "Middle Cathedral Rock, Ostwand",
+   "wand": "a020",
+   "mitte": [
+    3283.5,
+    7473.3,
+    1815.2
+   ],
+   "blick_grad": 0,
+   "breite": 380,
+   "hoehe": 316,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 19
+  },
+  {
+   "name": "Sentinel Rock, Nordwand 2",
+   "wand": "a021",
+   "mitte": [
+    5924.9,
+    7163.0,
+    1923.6
+   ],
+   "blick_grad": 0,
+   "breite": 684,
+   "hoehe": 716,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 20
+  },
+  {
+   "name": "Lost Arrow Spire, Westwand",
+   "wand": "a022",
+   "mitte": [
+    8200.3,
+    2439.4,
+    1806.4
+   ],
+   "blick_grad": 0,
+   "breite": 1136,
+   "hoehe": 516,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 21
+  },
+  {
+   "name": "Half Dome, Nordwestwand 3",
+   "wand": "a023",
+   "mitte": [
+    12059.5,
+    3443.2,
+    1699.8
+   ],
+   "blick_grad": 0,
+   "breite": 692,
+   "hoehe": 456,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 22
+  },
+  {
+   "name": "Middle Cathedral Rock, Nordwand 2",
+   "wand": "a024",
+   "mitte": [
+    3780.1,
+    7593.8,
+    1693.9
+   ],
+   "blick_grad": 0,
+   "breite": 328,
+   "hoehe": 364,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 23
+  },
+  {
+   "name": "Washington Column, Südostwand",
+   "wand": "a025",
+   "mitte": [
+    10643.8,
+    3352.5,
+    1648.7
+   ],
+   "blick_grad": 0,
+   "breite": 956,
+   "hoehe": 608,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 24
+  },
+  {
+   "name": "El Capitan, Südwand",
+   "wand": "a026",
+   "mitte": [
+    2547.5,
+    5018.7,
+    1881.2
+   ],
+   "blick_grad": 0,
+   "breite": 640,
+   "hoehe": 628,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 25
+  },
+  {
+   "name": "Lost Arrow Spire, Südwestwand",
+   "wand": "a027",
+   "mitte": [
+    8317.7,
+    3243.1,
+    1612.4
+   ],
+   "blick_grad": 0,
+   "breite": 400,
+   "hoehe": 552,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 26
+  },
+  {
+   "name": "Leaning Tower, Nordwand",
+   "wand": "a028",
+   "mitte": [
+    947.0,
+    7977.6,
+    1658.2
+   ],
+   "blick_grad": 0,
+   "breite": 568,
+   "hoehe": 500,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 27
+  },
+  {
+   "name": "Sentinel Rock, Nordwestwand 3",
+   "wand": "a029",
+   "mitte": [
+    7253.7,
+    4961.2,
+    1395.8
+   ],
+   "blick_grad": 0,
+   "breite": 844,
+   "hoehe": 448,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 28
+  },
+  {
+   "name": "Sentinel Rock, Nordostwand 2",
+   "wand": "a030",
+   "mitte": [
+    8423.3,
+    5103.8,
+    1411.1
+   ],
+   "blick_grad": 0,
+   "breite": 728,
+   "hoehe": 372,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 29
+  },
+  {
+   "name": "Half Dome, Südwand",
+   "wand": "a032",
+   "mitte": [
+    12189.5,
+    5751.2,
+    1882.5
+   ],
+   "blick_grad": 0,
+   "breite": 684,
+   "hoehe": 304,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 30
+  },
+  {
+   "name": "Washington Column, Südwestwand",
+   "wand": "a033",
+   "mitte": [
+    8873.1,
+    3583.5,
+    1542.0
+   ],
+   "blick_grad": 0,
+   "breite": 756,
+   "hoehe": 476,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 31
+  },
+  {
+   "name": "Middle Cathedral Rock, Nordwand 3",
+   "wand": "a034",
+   "mitte": [
+    4573.7,
+    7680.9,
+    1700.3
+   ],
+   "blick_grad": 0,
+   "breite": 464,
+   "hoehe": 424,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 32
+  },
+  {
+   "name": "Washington Column, Südostwand 2",
+   "wand": "a035",
+   "mitte": [
+    10962.4,
+    2416.3,
+    2030.3
+   ],
+   "blick_grad": 0,
+   "breite": 668,
+   "hoehe": 512,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 33
+  },
+  {
+   "name": "Nordwestwand 3",
+   "wand": "a036",
+   "mitte": [
+    15187.6,
+    2300.4,
+    2415.5
+   ],
+   "blick_grad": 0,
+   "breite": 960,
+   "hoehe": 292,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 34
+  },
+  {
+   "name": "Sentinel Rock, Südostwand 2",
+   "wand": "a037",
+   "mitte": [
+    5356.7,
+    4667.9,
+    1885.2
+   ],
+   "blick_grad": 0,
+   "breite": 748,
+   "hoehe": 360,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 35
+  },
+  {
+   "name": "Half Dome, Nordwestwand 4",
+   "wand": "a038",
+   "mitte": [
+    13199.7,
+    2865.6,
+    1699.4
+   ],
+   "blick_grad": 0,
+   "breite": 628,
+   "hoehe": 368,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 36
+  },
+  {
+   "name": "Leaning Tower, Nordwestwand",
+   "wand": "a039",
+   "mitte": [
+    1536.9,
+    8469.2,
+    2044.8
+   ],
+   "blick_grad": 0,
+   "breite": 596,
+   "hoehe": 340,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 37
+  },
+  {
+   "name": "Sentinel Rock, Südwestwand",
+   "wand": "a040",
+   "mitte": [
+    6821.5,
+    6019.6,
+    1827.4
+   ],
+   "blick_grad": 0,
+   "breite": 292,
+   "hoehe": 604,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 38
+  },
+  {
+   "name": "Sentinel Rock, Nordwestwand 4",
+   "wand": "a041",
+   "mitte": [
+    6697.5,
+    6271.3,
+    1703.0
+   ],
+   "blick_grad": 0,
+   "breite": 360,
+   "hoehe": 364,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 39
+  },
+  {
+   "name": "Südostwand",
+   "wand": "a042",
+   "mitte": [
+    16192.6,
+    5121.1,
+    2156.2
+   ],
+   "blick_grad": 0,
+   "breite": 812,
+   "hoehe": 256,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 40
+  },
+  {
+   "name": "Half Dome, Südwestwand",
+   "wand": "a043",
+   "mitte": [
+    12276.0,
+    6175.2,
+    1872.0
+   ],
+   "blick_grad": 0,
+   "breite": 484,
+   "hoehe": 432,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 41
+  },
+  {
+   "name": "Washington Column, Nordwestwand",
+   "wand": "a044",
+   "mitte": [
+    10606.8,
+    5895.4,
+    1629.6
+   ],
+   "blick_grad": 0,
+   "breite": 460,
+   "hoehe": 460,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 42
+  },
+  {
+   "name": "Half Dome, Südwand 2",
+   "wand": "a045",
+   "mitte": [
+    12797.5,
+    2057.5,
+    1784.0
+   ],
+   "blick_grad": 0,
+   "breite": 564,
+   "hoehe": 364,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 43
+  },
+  {
+   "name": "El Capitan, Südwand 2",
+   "wand": "a046",
+   "mitte": [
+    2255.0,
+    4980.7,
+    1944.3
+   ],
+   "blick_grad": 0,
+   "breite": 212,
+   "hoehe": 520,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 44
+  },
+  {
+   "name": "Middle Cathedral Rock, Nordwand 4",
+   "wand": "a047",
+   "mitte": [
+    2530.7,
+    6849.3,
+    1450.8
+   ],
+   "blick_grad": 0,
+   "breite": 464,
+   "hoehe": 460,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 45
+  },
+  {
+   "name": "Nordwestwand 4",
+   "wand": "a048",
+   "mitte": [
+    5118.2,
+    8256.2,
+    2090.0
+   ],
+   "blick_grad": 0,
+   "breite": 352,
+   "hoehe": 372,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 46
+  },
+  {
+   "name": "Leaning Tower, Nordwand 2",
+   "wand": "a049",
+   "mitte": [
+    1645.7,
+    8136.6,
+    1768.2
+   ],
+   "blick_grad": 0,
+   "breite": 460,
+   "hoehe": 396,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 47
+  },
+  {
+   "name": "Sentinel Rock, Westwand 2",
+   "wand": "a051",
+   "mitte": [
+    7019.7,
+    6157.8,
+    2035.1
+   ],
+   "blick_grad": 0,
+   "breite": 368,
+   "hoehe": 316,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 48
+  },
+  {
+   "name": "Washington Column, Südwand 2",
+   "wand": "a052",
+   "mitte": [
+    10875.8,
+    6024.6,
+    1594.9
+   ],
+   "blick_grad": 0,
+   "breite": 460,
+   "hoehe": 360,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 49
+  },
+  {
+   "name": "Leaning Tower, Südwand",
+   "wand": "a053",
+   "mitte": [
+    816.2,
+    6146.9,
+    1634.3
+   ],
+   "blick_grad": 0,
+   "breite": 524,
+   "hoehe": 216,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 50
+  },
+  {
+   "name": "Lost Arrow Spire, Südostwand 2",
+   "wand": "a054",
+   "mitte": [
+    6716.7,
+    3522.2,
+    1382.5
+   ],
+   "blick_grad": 0,
+   "breite": 400,
+   "hoehe": 280,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 51
+  },
+  {
+   "name": "El Capitan, Südwand 3",
+   "wand": "a055",
+   "mitte": [
+    1300.8,
+    5925.4,
+    1737.2
+   ],
+   "blick_grad": 0,
+   "breite": 420,
+   "hoehe": 364,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 52
+  },
+  {
+   "name": "Nordwestwand 5",
+   "wand": "a056",
+   "mitte": [
+    16651.3,
+    6431.5,
+    2285.8
+   ],
+   "blick_grad": 0,
+   "breite": 456,
+   "hoehe": 376,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 53
+  },
+  {
+   "name": "El Capitan, Südwand 4",
+   "wand": "a057",
+   "mitte": [
+    2046.4,
+    5207.6,
+    1808.5
+   ],
+   "blick_grad": 0,
+   "breite": 356,
+   "hoehe": 356,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 54
+  },
+  {
+   "name": "Lost Arrow Spire, Ostwand 2",
+   "wand": "a059",
+   "mitte": [
+    6568.1,
+    3324.0,
+    1663.4
+   ],
+   "blick_grad": 0,
+   "breite": 364,
+   "hoehe": 260,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 55
+  },
+  {
+   "name": "Sentinel Rock, Nordwestwand 5",
+   "wand": "a060",
+   "mitte": [
+    7191.7,
+    5339.8,
+    1612.7
+   ],
+   "blick_grad": 0,
+   "breite": 460,
+   "hoehe": 300,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 56
+  },
+  {
+   "name": "Washington Column, Südwand 3",
+   "wand": "a061",
+   "mitte": [
+    10497.0,
+    6128.1,
+    1512.3
+   ],
+   "blick_grad": 0,
+   "breite": 404,
+   "hoehe": 368,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 57
+  },
+  {
+   "name": "El Capitan, Südwand 5",
+   "wand": "a063",
+   "mitte": [
+    2906.7,
+    4645.2,
+    2146.4
+   ],
+   "blick_grad": 0,
+   "breite": 420,
+   "hoehe": 296,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 58
+  },
+  {
+   "name": "Lost Arrow Spire, Südwestwand 2",
+   "wand": "a064",
+   "mitte": [
+    7414.7,
+    2736.5,
+    1936.3
+   ],
+   "blick_grad": 0,
+   "breite": 424,
+   "hoehe": 516,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 59
+  },
+  {
+   "name": "Mount Watkins, Südwestwand",
+   "wand": "a065",
+   "mitte": [
+    12406.0,
+    1719.2,
+    1780.5
+   ],
+   "blick_grad": 0,
+   "breite": 560,
+   "hoehe": 372,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 60
+  },
+  {
+   "name": "Half Dome, Nordwestwand 6",
+   "wand": "a067",
+   "mitte": [
+    11250.8,
+    6350.3,
+    1541.8
+   ],
+   "blick_grad": 0,
+   "breite": 472,
+   "hoehe": 224,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 61
+  },
+  {
+   "name": "Mount Watkins, Ostwand",
+   "wand": "a069",
+   "mitte": [
+    14807.6,
+    149.3,
+    2367.6
+   ],
+   "blick_grad": 0,
+   "breite": 376,
+   "hoehe": 248,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 62
+  },
+  {
+   "name": "Südwestwand",
+   "wand": "a070",
+   "mitte": [
+    15135.8,
+    5306.4,
+    2039.1
+   ],
+   "blick_grad": 0,
+   "breite": 532,
+   "hoehe": 204,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 63
+  },
+  {
+   "name": "Leaning Tower, Nordwestwand 2",
+   "wand": "a072",
+   "mitte": [
+    1877.8,
+    7933.0,
+    1638.1
+   ],
+   "blick_grad": 0,
+   "breite": 340,
+   "hoehe": 360,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 64
+  },
+  {
+   "name": "Middle Cathedral Rock, Ostwand 2",
+   "wand": "a073",
+   "mitte": [
+    2676.2,
+    6991.9,
+    1529.0
+   ],
+   "blick_grad": 0,
+   "breite": 272,
+   "hoehe": 356,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 65
+  },
+  {
+   "name": "Middle Cathedral Rock, Ostwand 3",
+   "wand": "a074",
+   "mitte": [
+    4661.7,
+    7904.1,
+    1925.1
+   ],
+   "blick_grad": 0,
+   "breite": 300,
+   "hoehe": 292,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 66
+  },
+  {
+   "name": "Half Dome, Südostwand 2",
+   "wand": "a075",
+   "mitte": [
+    12263.7,
+    1816.8,
+    1786.2
+   ],
+   "blick_grad": 0,
+   "breite": 492,
+   "hoehe": 280,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 67
+  },
+  {
+   "name": "Washington Column, Nordwestwand 2",
+   "wand": "a076",
+   "mitte": [
+    10552.7,
+    4748.1,
+    1377.3
+   ],
+   "blick_grad": 0,
+   "breite": 412,
+   "hoehe": 256,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 68
+  },
+  {
+   "name": "Leaning Tower, Nordwestwand 3",
+   "wand": "a078",
+   "mitte": [
+    2085.4,
+    7778.0,
+    1627.9
+   ],
+   "blick_grad": 0,
+   "breite": 296,
+   "hoehe": 384,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 69
+  },
+  {
+   "name": "Half Dome, Nordwand",
+   "wand": "a079",
+   "mitte": [
+    13037.6,
+    3507.7,
+    2214.3
+   ],
+   "blick_grad": 0,
+   "breite": 420,
+   "hoehe": 232,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 70
+  },
+  {
+   "name": "Südwestwand 2",
+   "wand": "a081",
+   "mitte": [
+    17039.8,
+    4850.0,
+    2192.4
+   ],
+   "blick_grad": 0,
+   "breite": 364,
+   "hoehe": 256,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 71
+  },
+  {
+   "name": "El Capitan, Südwestwand 2",
+   "wand": "a082",
+   "mitte": [
+    5053.2,
+    5234.7,
+    1486.9
+   ],
+   "blick_grad": 0,
+   "breite": 332,
+   "hoehe": 288,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 72
+  },
+  {
+   "name": "Leaning Tower, Nordwestwand 4",
+   "wand": "a084",
+   "mitte": [
+    485.9,
+    8114.1,
+    1796.8
+   ],
+   "blick_grad": 0,
+   "breite": 216,
+   "hoehe": 424,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 73
+  },
+  {
+   "name": "Sentinel Rock, Westwand 3",
+   "wand": "a085",
+   "mitte": [
+    5622.5,
+    7185.5,
+    1728.3
+   ],
+   "blick_grad": 0,
+   "breite": 240,
+   "hoehe": 324,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 74
+  },
+  {
+   "name": "Washington Column, Südostwand 3",
+   "wand": "a087",
+   "mitte": [
+    11035.4,
+    2840.3,
+    1583.3
+   ],
+   "blick_grad": 0,
+   "breite": 376,
+   "hoehe": 196,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 75
+  },
+  {
+   "name": "Half Dome, Nordwestwand 7",
+   "wand": "a089",
+   "mitte": [
+    13613.0,
+    2449.1,
+    1677.0
+   ],
+   "blick_grad": 0,
+   "breite": 512,
+   "hoehe": 256,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 76
+  },
+  {
+   "name": "Half Dome, Südostwand 3",
+   "wand": "a090",
+   "mitte": [
+    12467.7,
+    6168.1,
+    2010.8
+   ],
+   "blick_grad": 0,
+   "breite": 276,
+   "hoehe": 216,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 77
+  },
+  {
+   "name": "Half Dome, Westwand",
+   "wand": "a091",
+   "mitte": [
+    11451.7,
+    4269.9,
+    1672.5
+   ],
+   "blick_grad": 0,
+   "breite": 316,
+   "hoehe": 304,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 78
+  },
+  {
+   "name": "Mount Watkins, Südwestwand 2",
+   "wand": "a099",
+   "mitte": [
+    13199.2,
+    1747.9,
+    2012.9
+   ],
+   "blick_grad": 0,
+   "breite": 240,
+   "hoehe": 308,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 79
+  },
+  {
+   "name": "Leaning Tower, Nordwestwand 5",
+   "wand": "a101",
+   "mitte": [
+    383.9,
+    8295.4,
+    1903.3
+   ],
+   "blick_grad": 0,
+   "breite": 232,
+   "hoehe": 292,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 80
+  },
+  {
+   "name": "Half Dome, Nordwand 2",
+   "wand": "a109",
+   "mitte": [
+    13436.0,
+    3208.1,
+    2155.6
+   ],
+   "blick_grad": 0,
+   "breite": 320,
+   "hoehe": 296,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 81
+  },
+  {
+   "name": "Leaning Tower, Nordwestwand 6",
+   "wand": "a110",
+   "mitte": [
+    190.2,
+    8455.4,
+    1936.6
+   ],
+   "blick_grad": 0,
+   "breite": 260,
+   "hoehe": 256,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 82
+  },
+  {
+   "name": "Middle Cathedral Rock, Westwand 2",
+   "wand": "a114",
+   "mitte": [
+    2328.0,
+    7004.7,
+    1385.2
+   ],
+   "blick_grad": 0,
+   "breite": 232,
+   "hoehe": 308,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 83
+  },
+  {
+   "name": "Washington Column, Westwand 2",
+   "wand": "a123",
+   "mitte": [
+    10602.6,
+    5332.2,
+    1545.3
+   ],
+   "blick_grad": 0,
+   "breite": 428,
+   "hoehe": 176,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 84
+  },
+  {
+   "name": "Sentinel Rock, Nordwand 5",
+   "wand": "a126",
+   "mitte": [
+    5954.6,
+    7586.7,
+    2134.6
+   ],
+   "blick_grad": 0,
+   "breite": 212,
+   "hoehe": 336,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 85
+  },
+  {
+   "name": "Leaning Tower, Nordostwand",
+   "wand": "a128",
+   "mitte": [
+    1242.3,
+    8107.8,
+    1735.9
+   ],
+   "blick_grad": 0,
+   "breite": 208,
+   "hoehe": 332,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 86
+  },
+  {
+   "name": "El Capitan, Ostwand 3",
+   "wand": "a131",
+   "mitte": [
+    2171.6,
+    5080.0,
+    1819.8
+   ],
+   "blick_grad": 0,
+   "breite": 168,
+   "hoehe": 396,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 87
+  },
+  {
+   "name": "Leaning Tower, Nordostwand 2",
+   "wand": "a138",
+   "mitte": [
+    595.7,
+    8165.3,
+    1834.5
+   ],
+   "blick_grad": 0,
+   "breite": 200,
+   "hoehe": 372,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 88
+  },
+  {
+   "name": "Middle Cathedral Rock, Nordwestwand",
+   "wand": "a159",
+   "mitte": [
+    2219.2,
+    7435.8,
+    1533.4
+   ],
+   "blick_grad": 0,
+   "breite": 272,
+   "hoehe": 436,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 89
+  },
+  {
+   "name": "Leaning Tower, Westwand",
+   "wand": "a167",
+   "mitte": [
+    739.2,
+    8115.7,
+    1833.9
+   ],
+   "blick_grad": 0,
+   "breite": 172,
+   "hoehe": 336,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 90
+  },
+  {
+   "name": "Leaning Tower, Westwand 2",
+   "wand": "a168",
+   "mitte": [
+    2226.1,
+    7665.1,
+    1653.7
+   ],
+   "blick_grad": 0,
+   "breite": 164,
+   "hoehe": 344,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 91
+  },
+  {
+   "name": "El Capitan, Westwand 2",
+   "wand": "a324",
+   "mitte": [
+    2946.0,
+    5085.0,
+    2024.5
+   ],
+   "blick_grad": 0,
+   "breite": 324,
+   "hoehe": 516,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 92
+  },
+  {
+   "name": "Middle Cathedral Rock, Ostwand 6",
+   "wand": "a325",
+   "mitte": [
+    3425.6,
+    7189.9,
+    1597.9
+   ],
+   "blick_grad": 0,
+   "breite": 392,
+   "hoehe": 444,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 93
+  },
+  {
+   "name": "El Capitan, Südostwand 11",
+   "wand": "a326",
+   "mitte": [
+    4422.4,
+    5268.0,
+    1687.9
+   ],
+   "blick_grad": 0,
+   "breite": 424,
+   "hoehe": 296,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 94
+  },
+  {
+   "name": "Nordostwand 2",
+   "wand": "a327",
+   "mitte": [
+    9835.5,
+    6614.1,
+    1485.4
+   ],
+   "blick_grad": 0,
+   "breite": 424,
+   "hoehe": 340,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 95
+  },
+  {
+   "name": "El Capitan, Südostwand 12",
+   "wand": "a328",
+   "mitte": [
+    4475.3,
+    4821.4,
+    1918.1
+   ],
+   "blick_grad": 0,
+   "breite": 484,
+   "hoehe": 304,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 96
+  },
+  {
+   "name": "Lost Arrow Spire, Südwand 11",
+   "wand": "a329",
+   "mitte": [
+    5979.6,
+    3820.1,
+    1627.1
+   ],
+   "blick_grad": 0,
+   "breite": 364,
+   "hoehe": 284,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 97
+  },
+  {
+   "name": "Lost Arrow Spire, Südwand 12",
+   "wand": "a330",
+   "mitte": [
+    7468.5,
+    3152.7,
+    1478.6
+   ],
+   "blick_grad": 0,
+   "breite": 348,
+   "hoehe": 236,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 98
+  },
+  {
+   "name": "Washington Column, Nordwestwand 3",
+   "wand": "a331",
+   "mitte": [
+    10653.1,
+    4850.3,
+    1600.5
+   ],
+   "blick_grad": 0,
+   "breite": 296,
+   "hoehe": 340,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 99
+  },
+  {
+   "name": "El Capitan, Südwand 12",
+   "wand": "a332",
+   "mitte": [
+    1834.3,
+    5065.4,
+    2105.2
+   ],
+   "blick_grad": 0,
+   "breite": 356,
+   "hoehe": 308,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 100
+  },
+  {
+   "name": "Middle Cathedral Rock, Nordwand 17",
+   "wand": "a362",
+   "mitte": [
+    3272.9,
+    7342.8,
+    1828.4
+   ],
+   "blick_grad": 0,
+   "breite": 240,
+   "hoehe": 412,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 101
+  },
+  {
+   "name": "Half Dome, Nordwestwand 16",
+   "wand": "a399",
+   "mitte": [
+    12013.2,
+    4418.2,
+    2313.0
+   ],
+   "blick_grad": 0,
+   "breite": 156,
+   "hoehe": 496,
+   "s": [
+    -1000000000.0,
+    1000000000.0
+   ],
+   "bild": 102
+  }
+ ],
+ "felder": 70619,
+ "felder_gelaende": 48449,
+ "routen": 125,
+ "quellen": [
+  {
+   "was": "Höhen",
+   "name": "USGS 3DEP (Lidar, über den Bilddienst auf 4 m)"
+  },
+  {
+   "was": "Bild",
+   "name": "Sentinel-2 L2A (Copernicus)"
+  },
+  {
+   "was": "Wege und Wasser",
+   "name": "OpenStreetMap"
+  }
+ ],
+ "hinweise": [
+  "Höhen: U.S. Geological Survey, 3D Elevation Program",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende"
+ ],
+ "stueck": {
+  "nr": "5.1",
+  "gebiet": null,
+  "rand": "rand.json",
+  "rand_felder": "rand.bin",
+  "flaeche_km2": 161.2,
+  "flaeche_im_gebauten_km2": 161.2,
+  "einheiten": 1,
+  "nebengipfel": 17
+ },
+ "felder_beim_bau": 70569
+}

@@ -1,0 +1,247 @@
+{
+ "stand": "v373, P267 bis P271, Startwerte, P320, P321",
+ "bedeutung": {
+  "quelle": "P267",
+  "plus": [
+   "ehrgeizig",
+   "entschlossen",
+   "abenteuerlustig",
+   "unabhängig",
+   "wetteifernd",
+   "visionär",
+   "undiszipliniert"
+  ],
+  "minus": [
+   "ohne ehrgeiz",
+   "verantwortungsbewusst",
+   "vorsichtig",
+   "gesellig",
+   "leicht entmutigt",
+   "unentschlossen",
+   "ängstlich"
+  ],
+  "lebensinhalt_ab": 2,
+  "sehr_wichtig_ab": 0,
+  "sonst": "hobby",
+  "berufe": {
+   "quelle": "P159 je Gruppe",
+   "je_100": {
+    "1963": {
+     "hobby": {
+      "Büro": 31,
+      "Handwerk": 17,
+      "Hilfsarbeit": 13,
+      "Lehrer": 15,
+      "Bergführer": 0,
+      "Ingenieur": 12,
+      "Saisonarbeit": 0,
+      "Teilzeit": 0,
+      "Arzt": 7,
+      "Anwalt": 4,
+      "Kameramann": 0,
+      "Reich": 1
+     },
+     "sehr_wichtig": {
+      "Büro": 16,
+      "Handwerk": 16,
+      "Hilfsarbeit": 16,
+      "Lehrer": 13,
+      "Bergführer": 12,
+      "Ingenieur": 9,
+      "Saisonarbeit": 5,
+      "Teilzeit": 4,
+      "Arzt": 3,
+      "Anwalt": 1,
+      "Kameramann": 4,
+      "Reich": 1
+     },
+     "lebensinhalt": {
+      "Büro": 0,
+      "Handwerk": 6,
+      "Hilfsarbeit": 16,
+      "Lehrer": 6,
+      "Bergführer": 27,
+      "Ingenieur": 0,
+      "Saisonarbeit": 24,
+      "Teilzeit": 15,
+      "Arzt": 0,
+      "Anwalt": 0,
+      "Kameramann": 5,
+      "Reich": 1
+     }
+    },
+    "2020": {
+     "hobby": {
+      "Büro": 28,
+      "Handwerk": 14,
+      "Hilfsarbeit": 8,
+      "Lehrer": 13,
+      "Bergführer": 0,
+      "Ingenieur": 19,
+      "Saisonarbeit": 0,
+      "Teilzeit": 0,
+      "Arzt": 10,
+      "Anwalt": 7,
+      "Kameramann": 0,
+      "Reich": 1
+     },
+     "sehr_wichtig": {
+      "Büro": 15,
+      "Handwerk": 14,
+      "Hilfsarbeit": 8,
+      "Lehrer": 10,
+      "Bergführer": 18,
+      "Ingenieur": 12,
+      "Saisonarbeit": 5,
+      "Teilzeit": 8,
+      "Arzt": 3,
+      "Anwalt": 2,
+      "Kameramann": 4,
+      "Reich": 1
+     },
+     "lebensinhalt": {
+      "Büro": 0,
+      "Handwerk": 6,
+      "Hilfsarbeit": 9,
+      "Lehrer": 6,
+      "Bergführer": 30,
+      "Ingenieur": 0,
+      "Saisonarbeit": 20,
+      "Teilzeit": 22,
+      "Arzt": 0,
+      "Anwalt": 0,
+      "Kameramann": 6,
+      "Reich": 1
+     }
+    }
+   },
+   "dazwischen": "gleichmäßig",
+   "studiert": [
+    "Lehrer",
+    "Ingenieur",
+    "Arzt",
+    "Anwalt"
+   ],
+   "studiert_mal": {
+    "ehrgeizig": 2.5,
+    "diszipliniert": 2.5,
+    "ohne ehrgeiz": 0.4,
+    "undiszipliniert": 0.4
+   },
+   "vorgefertigte": "behalten ihren Beruf"
+  },
+  "wechselt_beruf_fuer_den_traum": {
+   "lebensinhalt": "sobald der Beruf eine geplante Tour verbaut oder er vom Klettern leben kann (P321)",
+   "sehr_wichtig": "nur wenn es sonst nicht geht (P228)",
+   "hobby": "nie, nur Bergführer nach P320"
+  },
+  "bergfuehrer_werden": {
+   "quelle": "P320, Startwerte, einmal im Jahr mit P268",
+   "darf": "ab 21 und gut genug (P89)",
+   "lebensinhalt": "sobald er darf, Führungstage zählen als Klettertage, außer er lebt schon als Profi",
+   "sehr_wichtig_und_hobby": "wenn der Bergführerlohn im Jahr (höchster seiner Stufe, P89) mindestens so hoch ist wie der jetzige",
+   "mit_familie": "nicht allein (P264)",
+   "eichen": "Anteil 2020 soll ungefähr zur Berufstabelle von P267 passen"
+  },
+  "wird_profi": "jeder, der davon leben kann (P142, P159), kein Verbot für Hobbykletterer",
+  "talent": {
+   "elite": 1,
+   "aussergewoehnlich": 2
+  },
+  "nie_hobby": [
+   "elite",
+   "aussergewoehnlich"
+  ],
+  "bergtage_im_jahr": {
+   "hobby": 15,
+   "sehr_wichtig": 40,
+   "lebensinhalt": 100,
+   "quelle": "P55"
+  }
+ },
+ "wo_und_wovon": {
+  "quelle": "P268",
+  "wann": "einmal im Jahr",
+  "lebensinhalt": "die meisten Klettertage, solange das Leben bezahlt ist und er spart, was seine Touren der nächsten 3 Jahre kosten (P217, P321)",
+  "sehr_wichtig": "behält Beruf und Wohnung, zieht näher an die Berge, wenn es dort dieselbe Arbeit gibt",
+  "hobby": "zieht wegen der Berge nicht um",
+  "ort": "wo die meisten Ziele von seiner Liste im Umkreis von 250 km liegen (P216) und es Arbeit gibt (P158)",
+  "frueh_wieder_umziehen_jahre": 3,
+  "aus_dem_zelt_wenn_geld_reicht_und": [
+   "ehrgeizig",
+   "wetteifernd",
+   "stolz",
+   "diszipliniert"
+  ],
+  "aus_dem_zelt_immer": [
+   "Kind",
+   "Partner will nicht (P264)"
+  ],
+  "ins_zelt_ab_punkte": 3,
+  "ins_zelt": "nur echte Aussteiger, ab 3 Punkten bei P267 (P321), alle anderen in eine kleine Wohnung"
+ },
+ "familie_und_risiko": {
+  "quelle": "P269",
+  "plus": [
+   "verantwortungsbewusst",
+   "treu",
+   "mitfühlend",
+   "aufopfernd",
+   "vorsichtig",
+   "ängstlich"
+  ],
+  "minus": [
+   "egoistisch",
+   "waghalsig",
+   "gefühlskalt",
+   "verantwortungslos",
+   "ehrgeizig",
+   "furchtlos"
+  ],
+  "hobby": 1,
+  "lebensinhalt": -1,
+  "weniger_gefahr_mit_kindern": {
+   "0": 0.1,
+   "1": 0.2,
+   "2": 0.3
+  },
+  "unter_0": 0,
+  "nur_partner": 0.5,
+  "wirkt_auf": "Grenze aus entscheiden_am_berg.json (P170)",
+  "geburt": "löst die Frage nach dem Traum aus (P213)"
+ },
+ "profi_muss_verdienen": {
+  "quelle": "P270",
+  "reicht_nicht_monate": 12,
+  "dann_familie_mal": 0.5,
+  "halbrente_erst": "wenn andere Arbeit oder Erspartes die Familie ernährt",
+  "kosten": "Familie, Wohnung und Raten (P202, P264)"
+ },
+ "profi_werden": {
+  "quelle": "P271",
+  "muss_reichen_fuer": {
+   "lebensinhalt": "sparsames Leben",
+   "sehr_wichtig": "normales Leben mit Familie",
+   "hobby": "so viel wie sein Lohn"
+  },
+  "jahre_hintereinander": {
+   "lebensinhalt": 1,
+   "sehr_wichtig": 2,
+   "hobby": 2
+  },
+  "ein_jahr_mehr": [
+   "vorsichtig",
+   "ängstlich",
+   "verantwortungsbewusst"
+  ],
+  "ein_jahr_weniger": [
+   "waghalsig",
+   "selbstsicher",
+   "ungeduldig"
+  ],
+  "mindestens_jahre": 1,
+  "zaehlt": "privates Geld aus Büchern, Vorträgen, Presse, Film, Werbung und Fixum (P142), Expeditionsgeld nie",
+  "vorschuss": "nur in dem Jahr, in dem das Buch fertig ist",
+  "zurueck_in_den_job_wenn_geld_reicht_unter_monaten": 6
+ }
+}

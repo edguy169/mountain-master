@@ -1,0 +1,796 @@
+{
+ "quelle": "P295, Startwerte. Die 22 aus der Hall of Fame, die 1963 noch leben und nicht mehr groß klettern (P211)",
+ "leute": [
+  {
+   "name": "Herbert Tischler",
+   "geboren": 1912,
+   "land": "Österreich",
+   "heimat": "Wien",
+   "beruf": "Profi oder Staat",
+   "talent": "Gut",
+   "schwerpunkt": "Überleben und Entdecken",
+   "werte": {
+    "Fels": 4,
+    "Eis": 4,
+    "Ausdauer": 5,
+    "Kraft": 4,
+    "Höhe": 6,
+    "Überleben": 7,
+    "Orientierung": 7,
+    "Einschätzung": 6,
+    "Nerven": 6,
+    "Führung": 6
+   },
+   "charakter": [
+    "Abenteuerlustig",
+    "Bescheiden",
+    "Optimistisch",
+    "Anpassungsfähig"
+   ],
+   "koerper": [
+    "Tiefe Reserven"
+   ],
+   "mag": [
+    "Mag Alpinstil",
+    "Mag Erstbesteigungen",
+    "Mag Himalaya"
+   ],
+   "vorgeschichte": "Erfrierungen an den Händen 1954",
+   "stand": "Halbrente"
+  },
+  {
+   "name": "Sepp Jöchner",
+   "geboren": 1923,
+   "land": "Österreich",
+   "heimat": "Tirol",
+   "beruf": "Handwerk",
+   "talent": "Elite",
+   "schwerpunkt": "Allrounder",
+   "werte": {
+    "Fels": 6,
+    "Eis": 6,
+    "Ausdauer": 6,
+    "Kraft": 6,
+    "Höhe": 6,
+    "Überleben": 6,
+    "Orientierung": 5,
+    "Einschätzung": 6,
+    "Nerven": 7,
+    "Führung": 4
+   },
+   "charakter": [
+    "Teamspieler",
+    "Entschlossen",
+    "Gesellig",
+    "Abenteuerlustig"
+   ],
+   "koerper": [],
+   "mag": [
+    "Mag Alpinstil",
+    "Mag große Höhe",
+    "Mag Alpen"
+   ],
+   "vorgeschichte": null,
+   "stand": "Halbrente"
+  },
+  {
+   "name": "Pasang Norbu Lama",
+   "geboren": 1912,
+   "land": "Indien",
+   "heimat": "Darjeeling",
+   "beruf": "Bergführer",
+   "talent": "Elite",
+   "schwerpunkt": "Höhe",
+   "werte": {
+    "Fels": 5,
+    "Eis": 6,
+    "Ausdauer": 7,
+    "Kraft": 6,
+    "Höhe": 8,
+    "Überleben": 7,
+    "Orientierung": 6,
+    "Einschätzung": 6,
+    "Nerven": 7,
+    "Führung": 6
+   },
+   "charakter": [
+    "Stolz",
+    "Ehrgeizig",
+    "Widerstandsfähig",
+    "Furchtlos"
+   ],
+   "koerper": [
+    "Tiefe Reserven",
+    "Kälteresistent"
+   ],
+   "mag": [
+    "Mag große Höhe",
+    "Mag Erstbesteigungen",
+    "Mag Alpinstil",
+    "Mag Himalaya"
+   ],
+   "vorgeschichte": null,
+   "stand": "Halbrente"
+  },
+  {
+   "name": "Attilio Compagni",
+   "geboren": 1914,
+   "land": "Italien",
+   "heimat": "Aostatal",
+   "beruf": "Bergführer",
+   "talent": "Elite",
+   "schwerpunkt": "Höhe",
+   "werte": {
+    "Fels": 6,
+    "Eis": 6,
+    "Ausdauer": 6,
+    "Kraft": 6,
+    "Höhe": 7,
+    "Überleben": 6,
+    "Orientierung": 6,
+    "Einschätzung": 6,
+    "Nerven": 7,
+    "Führung": 6
+   },
+   "charakter": [
+    "Ehrgeizig",
+    "Stolz",
+    "Stur",
+    "Selbstsicher"
+   ],
+   "koerper": [],
+   "mag": [
+    "Mag große Höhe",
+    "Mag Belagerung",
+    "Mag berühmte Ziele",
+    "Mag Alpen"
+   ],
+   "vorgeschichte": "Erfrierungen an der Hand 1954",
+   "stand": "Halbrente"
+  },
+  {
+   "name": "George Bandon",
+   "geboren": 1929,
+   "land": "Großbritannien",
+   "heimat": "London",
+   "beruf": "Büro",
+   "talent": "Gut",
+   "schwerpunkt": "Höhe",
+   "werte": {
+    "Fels": 5,
+    "Eis": 5,
+    "Ausdauer": 6,
+    "Kraft": 5,
+    "Höhe": 7,
+    "Überleben": 6,
+    "Orientierung": 6,
+    "Einschätzung": 6,
+    "Nerven": 6,
+    "Führung": 6
+   },
+   "charakter": [
+    "Optimistisch",
+    "Gesellig",
+    "Teamspieler",
+    "Bescheiden"
+   ],
+   "koerper": [],
+   "mag": [
+    "Mag große Höhe",
+    "Mag Erstbesteigungen",
+    "Mag Himalaya"
+   ],
+   "vorgeschichte": null,
+   "stand": "Halbrente"
+  },
+  {
+   "name": "Ernst Reissner",
+   "geboren": 1920,
+   "land": "Schweiz",
+   "heimat": "Berner Oberland",
+   "beruf": "Handwerk",
+   "talent": "Gut",
+   "schwerpunkt": "Höhe",
+   "werte": {
+    "Fels": 5,
+    "Eis": 6,
+    "Ausdauer": 6,
+    "Kraft": 6,
+    "Höhe": 7,
+    "Überleben": 6,
+    "Orientierung": 6,
+    "Einschätzung": 7,
+    "Nerven": 7,
+    "Führung": 5
+   },
+   "charakter": [
+    "Widerstandsfähig",
+    "Diszipliniert",
+    "Bescheiden",
+    "Ruhig unter Druck"
+   ],
+   "koerper": [],
+   "mag": [
+    "Mag große Höhe",
+    "Mag Belagerung",
+    "Mag Alpen"
+   ],
+   "vorgeschichte": null,
+   "stand": "Halbrente"
+  },
+  {
+   "name": "Andrew Kaufner",
+   "geboren": 1920,
+   "land": "USA",
+   "heimat": "Washington",
+   "beruf": "Büro",
+   "talent": "Gut",
+   "schwerpunkt": "Höhe",
+   "werte": {
+    "Fels": 4,
+    "Eis": 5,
+    "Ausdauer": 6,
+    "Kraft": 5,
+    "Höhe": 7,
+    "Überleben": 6,
+    "Orientierung": 6,
+    "Einschätzung": 6,
+    "Nerven": 7,
+    "Führung": 5
+   },
+   "charakter": [
+    "Unabhängig",
+    "Stur",
+    "Widerstandsfähig",
+    "Optimistisch"
+   ],
+   "koerper": [],
+   "mag": [
+    "Mag große Höhe",
+    "Mag Erstbesteigungen"
+   ],
+   "vorgeschichte": null,
+   "stand": "Halbrente"
+  },
+  {
+   "name": "Fritz Winterstätter",
+   "geboren": 1927,
+   "land": "Österreich",
+   "heimat": "Salzburg",
+   "beruf": "Handwerk",
+   "talent": "Elite",
+   "schwerpunkt": "Höhe",
+   "werte": {
+    "Fels": 6,
+    "Eis": 7,
+    "Ausdauer": 8,
+    "Kraft": 7,
+    "Höhe": 7,
+    "Überleben": 7,
+    "Orientierung": 6,
+    "Einschätzung": 6,
+    "Nerven": 7,
+    "Führung": 5
+   },
+   "charakter": [
+    "Diszipliniert",
+    "Stur",
+    "Widerstandsfähig",
+    "Verschlossen"
+   ],
+   "koerper": [
+    "Tiefe Reserven"
+   ],
+   "mag": [
+    "Mag Alpinstil",
+    "Mag große Höhe",
+    "Mag Alpen"
+   ],
+   "vorgeschichte": null,
+   "stand": "Halbrente"
+  },
+  {
+   "name": "Andreas Heckmoser",
+   "geboren": 1906,
+   "land": "Deutschland",
+   "heimat": "Oberstdorf",
+   "beruf": "Bergführer",
+   "talent": "Elite",
+   "schwerpunkt": "Allrounder",
+   "werte": {
+    "Fels": 6,
+    "Eis": 6,
+    "Ausdauer": 6,
+    "Kraft": 5,
+    "Höhe": 4,
+    "Überleben": 7,
+    "Orientierung": 8,
+    "Einschätzung": 8,
+    "Nerven": 8,
+    "Führung": 7
+   },
+   "charakter": [
+    "Gesellig",
+    "Abenteuerlustig",
+    "Ruhig unter Druck",
+    "Selbstsicher"
+   ],
+   "koerper": [
+    "Tiefe Reserven"
+   ],
+   "mag": [
+    "Mag neue Routen",
+    "Mag angesehene Ziele",
+    "Mag Alpen"
+   ],
+   "vorgeschichte": null,
+   "stand": "Halbrente"
+  },
+  {
+   "name": "Franz Schmidinger",
+   "geboren": 1905,
+   "land": "Deutschland",
+   "heimat": "München",
+   "beruf": "Handwerk",
+   "talent": "Elite",
+   "schwerpunkt": "Eis und Mixed",
+   "werte": {
+    "Fels": 4,
+    "Eis": 4,
+    "Ausdauer": 4,
+    "Kraft": 4,
+    "Höhe": 3,
+    "Überleben": 5,
+    "Orientierung": 6,
+    "Einschätzung": 6,
+    "Nerven": 6,
+    "Führung": 4
+   },
+   "charakter": [
+    "Optimistisch",
+    "Gesellig",
+    "Gelassen"
+   ],
+   "koerper": [],
+   "mag": [
+    "Mag neue Routen",
+    "Mag berühmte Ziele",
+    "Mag Alpen"
+   ],
+   "vorgeschichte": null,
+   "stand": "Halbrente"
+  },
+  {
+   "name": "Rudolf Petri",
+   "geboren": 1913,
+   "land": "Deutschland",
+   "heimat": "München",
+   "beruf": "Handwerk",
+   "talent": "Elite",
+   "schwerpunkt": "Fels und Big Wall",
+   "werte": {
+    "Fels": 5,
+    "Eis": 5,
+    "Ausdauer": 5,
+    "Kraft": 5,
+    "Höhe": 3,
+    "Überleben": 6,
+    "Orientierung": 6,
+    "Einschätzung": 7,
+    "Nerven": 7,
+    "Führung": 5
+   },
+   "charakter": [
+    "Diszipliniert",
+    "Entschlossen",
+    "Verschlossen"
+   ],
+   "koerper": [],
+   "mag": [
+    "Mag neue Routen",
+    "Mag angesehene Ziele",
+    "Mag Alpen"
+   ],
+   "vorgeschichte": null,
+   "stand": "Halbrente"
+  },
+  {
+   "name": "Pierre Allard",
+   "geboren": 1904,
+   "land": "Frankreich",
+   "heimat": "Paris",
+   "beruf": "Handwerk",
+   "talent": "Elite",
+   "schwerpunkt": "Fels und Big Wall",
+   "werte": {
+    "Fels": 6,
+    "Eis": 5,
+    "Ausdauer": 4,
+    "Kraft": 4,
+    "Höhe": 3,
+    "Überleben": 6,
+    "Orientierung": 6,
+    "Einschätzung": 7,
+    "Nerven": 6,
+    "Führung": 5
+   },
+   "charakter": [
+    "Visionär",
+    "Unabhängig",
+    "Felskletterer",
+    "Geduldig"
+   ],
+   "koerper": [],
+   "mag": [
+    "Mag neue Routen",
+    "Mag Alpinstil",
+    "Mag Alpen"
+   ],
+   "vorgeschichte": null,
+   "stand": "Halbrente"
+  },
+  {
+   "name": "Armand Charlier",
+   "geboren": 1900,
+   "land": "Frankreich",
+   "heimat": "Chamonix",
+   "beruf": "Bergführer",
+   "talent": "Elite",
+   "schwerpunkt": "Eis und Mixed",
+   "werte": {
+    "Fels": 5,
+    "Eis": 8,
+    "Ausdauer": 6,
+    "Kraft": 5,
+    "Höhe": 4,
+    "Überleben": 7,
+    "Orientierung": 8,
+    "Einschätzung": 8,
+    "Nerven": 7,
+    "Führung": 8
+   },
+   "charakter": [
+    "Stolz",
+    "Diszipliniert",
+    "Stur",
+    "Ruhig unter Druck"
+   ],
+   "koerper": [
+    "Tiefe Reserven"
+   ],
+   "mag": [
+    "Mag Tempo",
+    "Mag neue Routen",
+    "Mag Alpen"
+   ],
+   "vorgeschichte": null,
+   "stand": "Halbrente"
+  },
+  {
+   "name": "Mathias Rebhahn",
+   "geboren": 1911,
+   "land": "Österreich",
+   "heimat": "Innsbruck",
+   "beruf": "Lehrer",
+   "talent": "Elite",
+   "schwerpunkt": "Fels und Big Wall",
+   "werte": {
+    "Fels": 6,
+    "Eis": 5,
+    "Ausdauer": 6,
+    "Kraft": 5,
+    "Höhe": 5,
+    "Überleben": 7,
+    "Orientierung": 7,
+    "Einschätzung": 7,
+    "Nerven": 7,
+    "Führung": 6
+   },
+   "charakter": [
+    "Ehrgeizig",
+    "Abenteuerlustig",
+    "Visionär",
+    "Felskletterer"
+   ],
+   "koerper": [],
+   "mag": [
+    "Mag neue Routen",
+    "Mag Bigwall",
+    "Mag Alpen"
+   ],
+   "vorgeschichte": null,
+   "stand": "Halbrente"
+  },
+  {
+   "name": "Bruno Detomas",
+   "geboren": 1910,
+   "land": "Italien",
+   "heimat": "Brenta",
+   "beruf": "Bergführer",
+   "talent": "Elite",
+   "schwerpunkt": "Fels und Big Wall",
+   "werte": {
+    "Fels": 7,
+    "Eis": 5,
+    "Ausdauer": 5,
+    "Kraft": 5,
+    "Höhe": 3,
+    "Überleben": 7,
+    "Orientierung": 8,
+    "Einschätzung": 9,
+    "Nerven": 7,
+    "Führung": 8
+   },
+   "charakter": [
+    "Ruhig unter Druck",
+    "Geduldig",
+    "Verantwortungsbewusst",
+    "Felskletterer"
+   ],
+   "koerper": [],
+   "mag": [
+    "Mag neue Routen",
+    "Mag angesehene Ziele",
+    "Mag Alpen"
+   ],
+   "vorgeschichte": null,
+   "stand": "Halbrente"
+  },
+  {
+   "name": "Yutaka Makino",
+   "geboren": 1894,
+   "land": "Japan",
+   "heimat": "Tokio",
+   "beruf": "Büro",
+   "talent": "Gut",
+   "schwerpunkt": "Expeditionsleitung",
+   "werte": {
+    "Fels": 2,
+    "Eis": 3,
+    "Ausdauer": 3,
+    "Kraft": 2,
+    "Höhe": 3,
+    "Überleben": 5,
+    "Orientierung": 6,
+    "Einschätzung": 7,
+    "Nerven": 7,
+    "Führung": 9
+   },
+   "charakter": [
+    "Geborener Anführer",
+    "Diszipliniert",
+    "Verantwortungsbewusst",
+    "Geduldig"
+   ],
+   "koerper": [],
+   "mag": [
+    "Mag Erstbesteigungen",
+    "Mag Belagerung",
+    "Mag Himalaya"
+   ],
+   "vorgeschichte": null,
+   "stand": "Rente"
+  },
+  {
+   "name": "Erwin Schnitzler",
+   "geboren": 1906,
+   "land": "Österreich",
+   "heimat": "Tirol",
+   "beruf": "Ingenieur",
+   "talent": "Elite",
+   "schwerpunkt": "Überleben und Entdecken",
+   "werte": {
+    "Fels": 4,
+    "Eis": 5,
+    "Ausdauer": 6,
+    "Kraft": 4,
+    "Höhe": 6,
+    "Überleben": 7,
+    "Orientierung": 9,
+    "Einschätzung": 7,
+    "Nerven": 6,
+    "Führung": 6
+   },
+   "charakter": [
+    "Abenteuerlustig",
+    "Diszipliniert",
+    "Unabhängig",
+    "Anpassungsfähig"
+   ],
+   "koerper": [
+    "Tiefe Reserven"
+   ],
+   "mag": [
+    "Mag Erstbesteigungen",
+    "Mag große Höhe",
+    "Mag Himalaya"
+   ],
+   "vorgeschichte": "Alte Erfrierungen an den Zehen",
+   "stand": "Halbrente"
+  },
+  {
+   "name": "Harold Tilford",
+   "geboren": 1898,
+   "land": "Großbritannien",
+   "heimat": "Wales",
+   "beruf": "Ohne Arbeit",
+   "talent": "Elite",
+   "schwerpunkt": "Überleben und Entdecken",
+   "werte": {
+    "Fels": 3,
+    "Eis": 4,
+    "Ausdauer": 6,
+    "Kraft": 4,
+    "Höhe": 4,
+    "Überleben": 9,
+    "Orientierung": 9,
+    "Einschätzung": 7,
+    "Nerven": 8,
+    "Führung": 7
+   },
+   "charakter": [
+    "Abenteuerlustig",
+    "Verschlossen",
+    "Bescheiden",
+    "Unabhängig",
+    "Widerstandsfähig"
+   ],
+   "koerper": [
+    "Tiefe Reserven",
+    "Kälteresistent"
+   ],
+   "mag": [
+    "Mag Alpinstil",
+    "Mag Erstbesteigungen",
+    "Mag Patagonien"
+   ],
+   "vorgeschichte": null,
+   "stand": "Halbrente"
+  },
+  {
+   "name": "Neville Odlum",
+   "geboren": 1890,
+   "land": "Großbritannien",
+   "heimat": "Cambridge",
+   "beruf": "Lehrer",
+   "talent": "Gut",
+   "schwerpunkt": "Höhe",
+   "werte": {
+    "Fels": 2,
+    "Eis": 2,
+    "Ausdauer": 4,
+    "Kraft": 2,
+    "Höhe": 5,
+    "Überleben": 6,
+    "Orientierung": 7,
+    "Einschätzung": 7,
+    "Nerven": 7,
+    "Führung": 6
+   },
+   "charakter": [
+    "Gelassen",
+    "Geduldig",
+    "Treu",
+    "Optimistisch"
+   ],
+   "koerper": [
+    "Tiefe Reserven"
+   ],
+   "mag": [
+    "Mag große Höhe",
+    "Mag Erstbesteigungen",
+    "Mag Himalaya"
+   ],
+   "vorgeschichte": null,
+   "stand": "Rente"
+  },
+  {
+   "name": "Bradley Washbrook",
+   "geboren": 1910,
+   "land": "USA",
+   "heimat": "Boston",
+   "beruf": "Büro",
+   "talent": "Elite",
+   "schwerpunkt": "Expeditionsleitung",
+   "werte": {
+    "Fels": 3,
+    "Eis": 5,
+    "Ausdauer": 5,
+    "Kraft": 4,
+    "Höhe": 5,
+    "Überleben": 8,
+    "Orientierung": 9,
+    "Einschätzung": 8,
+    "Nerven": 7,
+    "Führung": 8
+   },
+   "charakter": [
+    "Visionär",
+    "Geborener Anführer",
+    "Diszipliniert",
+    "Optimistisch"
+   ],
+   "koerper": [
+    "Kälteresistent"
+   ],
+   "mag": [
+    "Mag Erstbesteigungen",
+    "Mag neue Routen"
+   ],
+   "vorgeschichte": null,
+   "stand": "Halbrente"
+  },
+  {
+   "name": "Fritz Wiesinger",
+   "geboren": 1900,
+   "land": "USA",
+   "heimat": "Vermont",
+   "beruf": "Ingenieur",
+   "talent": "Außergewöhnlich",
+   "schwerpunkt": "Fels und Big Wall",
+   "werte": {
+    "Fels": 7,
+    "Eis": 4,
+    "Ausdauer": 5,
+    "Kraft": 5,
+    "Höhe": 4,
+    "Überleben": 6,
+    "Orientierung": 6,
+    "Einschätzung": 7,
+    "Nerven": 8,
+    "Führung": 6
+   },
+   "charakter": [
+    "Stur",
+    "Visionär",
+    "Ehrgeizig",
+    "Selbstsicher",
+    "Felskletterer"
+   ],
+   "koerper": [],
+   "mag": [
+    "Mag neue Routen",
+    "Mag Alpinstil"
+   ],
+   "vorgeschichte": null,
+   "stand": "Halbrente"
+  },
+  {
+   "name": "John Salvard",
+   "geboren": 1899,
+   "land": "USA",
+   "heimat": "Kalifornien",
+   "beruf": "Handwerk",
+   "talent": "Elite",
+   "schwerpunkt": "Fels und Big Wall",
+   "werte": {
+    "Fels": 5,
+    "Eis": 1,
+    "Ausdauer": 4,
+    "Kraft": 4,
+    "Höhe": 2,
+    "Überleben": 6,
+    "Orientierung": 5,
+    "Einschätzung": 6,
+    "Nerven": 7,
+    "Führung": 3
+   },
+   "charakter": [
+    "Stur",
+    "Unabhängig",
+    "Geduldig",
+    "Widerstandsfähig"
+   ],
+   "koerper": [
+    "Hitzeresistent"
+   ],
+   "mag": [
+    "Mag Bigwall",
+    "Mag neue Routen",
+    "Mag Westküste der USA"
+   ],
+   "vorgeschichte": null,
+   "stand": "Halbrente"
+  }
+ ]
+}
