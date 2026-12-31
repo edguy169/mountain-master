@@ -1,6 +1,6 @@
 # Auftrag World Mode, die Themen
 
-Stand 26.12.2026. Zeit, Leute und Geld sind fertig und geprüft. **Freigegeben sind jetzt Beziehungen, Ruhm und Planung**, sie laufen nebeneinander. Danach prüft RED 4, erst dann kommen Expeditionen und Seiten. Plan `konzept/Codingplan_World_Mode_v15.md`, Konzept `konzept/Konzept_v455.txt`.
+Stand 31.12.2026. Zeit, Leute, Geld, Beziehungen, Ruhm und Planung sind fertig und geprüft. **Freigegeben ist jetzt Thema 5, Expeditionen** (ganz unten). Danach kommen die Seiten. Plan `konzept/Codingplan_World_Mode_v15.md`, Konzept `konzept/Konzept_v455.txt`.
 
 ## Für alle Themen
 
@@ -124,3 +124,23 @@ Vom Auftraggeber: Dass drei von vier Leuten auf Berge über 6.000 m fahren, lieg
 Ergebnis in `spiel/BERICHT_WM_PLANUNG.md`, eigener Abschnitt.
 
 **Für Thema 5, Expeditionen (31.12.2026, aus RED-E):** Anmarsch und Rückmarsch (`BeginneAnmarsch`, `BeginneRueckmarsch`, `MarschTag`, `Marsch.cs`) sind gebaut, aber nirgends angeschlossen. In der Karriere anschließen.
+
+## Thema 5, Expeditionen (WM4.1, WM4.2, WM4.3, WM4.4), freigegeben am 31.12.2026, Chat WM-ZEIT
+
+Ordner `Expeditionen/`, Bericht `spiel/BERICHT_WM_EXPEDITIONEN.md`. Anfragen 13, 22, 34, 40, 59, 66. Es gilt alles unter „Für alle Themen“, dazu die Regel „Der Spieler ist dabei“ am Ende von `REGELN.md`.
+
+**Tabu sind neben den Regeln am Berg jetzt auch** `kern/Seiten` und `spiel/oberflaeche` (S4e und S6 arbeiten dort). Was dort nötig ist, wird eine Zeile in `spiel/WM_ANFRAGEN.md`.
+
+**Neue Zahlen:** Fehlt ein Wert, den nächstliegenden vorhandenen nehmen und in `spiel/ZAHLEN_OFFEN.md` eintragen (wo, was damit im Spiel passiert, Vorschlag). Nichts eichen.
+
+0. **Reste aus FIX-11 (Fragen 3 und 4 im Bericht, angenommen).** Wer nach der Tour dort bleibt, fehlt zuhause wie auf einer langen Fahrt (P226, Partner). Auch andere bleiben oder ziehen weiter, wenn sie Zeit und Geld haben, nach derselben Regel wie der Spieler, zuerst die ohne Familie und Stelle.
+1. **Einladungen und eigene Expeditionen (WM4.1**, P84, P92, P133, P232, P234, P241, P242, P243, P245, P248**).** Einladung mit Rechten und Pflichten, Team zusammenstellen, Größe, Stil, Hochträger, Flaschen und Lager mit echten Kosten (Anfragen 13, 40, 66), vorbereiten, einlagern, Liste mit Fristen. Verhandeln mit Angebot und Gegenangebot, versprochene Aufgabe und Höhe (F12 aus RED4-K). Freie Plätze und Mentoren, Posten im Basislager für den Partner, fester Platz im Gipfelteam (Anfrage 59). Anmarsch und Rückmarsch anschließen (`BeginneAnmarsch`, `BeginneRueckmarsch`, `MarschTag`, `Marsch.cs`, alles gebaut, nirgends gerufen). Daten `einladung`, `einlagern`, `organisieren`, `organisatoren_und_gaeste`. Vorlagen `einladung`, `organisieren`, `einlagern`, `expedition` (jeweils `_probe`).
+2. **Genehmigungen (WM4.2**, P12, P75, P185, P281 bis P284**).** Länder, Sperrjahre, Warteliste, Umbuchen zur halben Gebühr (P247, Anfrage 66), ohne Genehmigung gehen und die Folgen. Krieg in der Gegend (P76, Anfragen 22 und 40). Daten `genehmigungen`, `ohne_genehmigung`. Vorlagen `genehmigung_probe`, `ohne_genehmigung_probe`.
+3. **Vereine, Staaten und Firmen (WM4.3**, P83, P127, P147, P149, P156, P161, P166, P187, P250, P251, P275 bis P279, P287**).** Alpenvereine und Kader, große Leiter, Organisatoren, Nachwuchsexpeditionen, zahlende Gäste, Firmen am Everest, Ostblock und China. Die 20 Expeditionen vom 1. Januar 1963 (Anfrage 34). Große fremde Expeditionen kommen auf die Karte des Spielers, wenn er am selben Berg ist (Anfrage 22). Daten `vereine_und_leiter`, `firmen_am_berg`. Vorlagen `verein_probe`, `vereine_probe`.
+4. **Hochträger werden Bergsteiger (WM4.4**, P18, P163, P165**).** Daten `hochtraeger`.
+
+**Ganze Spiele:** Für jede Frage, die der Spieler bekommt, läuft mindestens eine Karriere ohne Seiten vom Anfang (eingeladen werden, selbst einladen, verhandeln, beantragen, abgelehnt werden) bis zur Heimkehr durch. Kein Platzhalter bleibt übrig, die Liste der gestrichenen steht im Bericht.
+
+**Gegenprobe:** Am Ende 30 eigene Stellen verdrehen, mindestens 26 müssen auffallen.
+
+**Probe am Ende:** 50 Jahre ohne Spieler. Je Jahrzehnt, wie viele Expeditionen auf Berge ab 6.000 m gehen, wie groß sie sind, Stil, Hochträger, Flaschen, Kosten je Kopf, wer bezahlt, wie viele am Geld oder an der Genehmigung scheitern, Gipfel und Tote. Nichts daran drehen.
