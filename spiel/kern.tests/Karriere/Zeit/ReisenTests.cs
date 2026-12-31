@@ -106,4 +106,13 @@ public static class ReisenTests
             Console.WriteLine($"  {k.Regeln.Berge[z].Name}: {k.Zeit.Bergtage(z, k.Regeln.Berge[z].Hoehe >= 6500 ? Fahrtart.Expedition : Fahrtart.Tour)} Tage am Berg, Reserve für drei Tage am Stück {Regeln.Reserve(z, 3)}, für einen {Regeln.Reserve(z, 1)}");
         Ist.Wahr(k.Zeit.Bergtage(Eiger, Fahrtart.Tour) is >= 6 and <= 20, "Eiger"); Ist.Wahr(k.Zeit.Bergtage(Everest, Fahrtart.Expedition) is >= 90 and <= 130, "Everest mit 22 Tagen Anmarsch"); Ist.Gleich(1, k.Zeit.Bergtage(Eiger, Fahrtart.Klettergarten), "Klettergarten");
     }
+
+    [Pruefung]
+    public static void Von_jedem_Berg_fuehrt_ein_Weg_zu_jedem_anderen()
+    {
+        // Wer nach einer Tour in der Antarktis bleibt, will vielleicht zum Nachbarberg. Dort gibt es weder Straße noch Hafen (Anfrage 90)
+        var k = Weltprobe.Neu(50, 1, Themenwahl.Nur("zeit")); var abgelegen = k.Regeln.Berge.Alle.Where(b => b.Breite < -60 || b.Breite > 72).GroupBy(b => k.Zeit.Anmarsch(b.Id, 1985).Start + (int)b.Breite + "/" + (int)b.Laenge).Select(g => g.First().Id).ToArray(); Ist.Wahr(k.Regeln.Berge.Alle.Any(b => b.Breite < -60 && b.Name.Contains("Vinson", StringComparison.Ordinal)), "Vinson ist dabei"); int wege = 0, kurz = 0;
+        foreach (int jahr in new[] { 1963, 2010 }) foreach (string a in abgelegen) foreach (string b in abgelegen.Append(Eiger)) foreach (var (von, nach) in new[] { (a, b), (b, a) }) { var l = k.Zeit.Weiterreise(von, nach, new DateOnly(jahr, 6, 1)); Ist.Wahr(l.Count > 0, $"{jahr} von {von} nach {nach}"); wege++; if (l.Count == 1 && l[0].Art == Reiseart.Flugzeug) kurz++; }
+        Console.WriteLine($"  {abgelegen.Length} abgelegene Berge, {wege} Wege, {kurz} davon nur mit dem Flugzeug");
+    }
 }

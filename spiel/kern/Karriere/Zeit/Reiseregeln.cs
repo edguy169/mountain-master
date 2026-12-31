@@ -122,6 +122,8 @@ public sealed class Reiseregeln
         if (Schiff(a, b, tag) is { } schiff) l.Add(schiff);
         // Wer schon dort wohnt, muss nicht reisen, auch nicht in der Antarktis, wo es weder Straße noch Hafen gibt
         if (l.Count == 0 && luft < 1) l.Add(new(Reiseart.Trampen, 0, 0, a.Name, b.Name));
+        // Kurze Strecken fährt man sonst. Wo keine Straße ist, wie zwischen zwei Bergen in der Antarktis, fliegt man auch sie
+        if (l.Count == 0 && Flug(a, b, luft, jahr, true) is { } kurz) l.Add(kurz);
         return l.OrderBy(x => x.Preis).ThenBy(x => x.Tage).ToArray();
     }
 
@@ -134,9 +136,9 @@ public sealed class Reiseregeln
         return km <= _gemischt ? (Reiseart.Bahn, _bahn, Tempo("BusArm", jahr)) : null;
     }
 
-    private Reiseangebot? Flug(Reisepunkt a, Reisepunkt b, double luft, int jahr)
+    private Reiseangebot? Flug(Reisepunkt a, Reisepunkt b, double luft, int jahr, bool auchKurz = false)
     {
-        if (luft < _flug.GetProperty("mindestens_km").GetDouble()) return null; double ab = _flug.GetProperty("ab_km").GetDouble();
+        if (!auchKurz && luft < _flug.GetProperty("mindestens_km").GetDouble()) return null; double ab = _flug.GetProperty("ab_km").GetDouble();
         double preis = _flug.GetProperty("fest").GetDouble() + Math.Min(luft, ab) / 100 * _flug.GetProperty("je_100_km").GetDouble() + Math.Max(0, luft - ab) / 100 * _flug.GetProperty("danach_je_100_km").GetDouble();
         preis *= Jahreswerte.Gleitend(_jahre, _flugMal, jahr) * (Viel(a) && Viel(b) ? 1 : Jahreswerte.InStufen(_selten.Jahre, _selten.Werte, jahr));
         int tage = 1; foreach (var x in _flug.GetProperty("tage_1963").EnumerateArray()) if (luft <= x[0].GetDouble()) { tage = x[1].GetInt32(); break; }
