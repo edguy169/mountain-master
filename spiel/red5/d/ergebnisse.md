@@ -99,3 +99,69 @@ Schwere A: 16 von 16 bestätigt.
 | P8-F28 | bestätigt (Code) | Koerper/Koerperregeln.cs 211: ohne Schalter |
 | P8-F31 | bestätigt (Code) | so festgelegt, Entscheidung für den Auftraggeber |
 | P8-F32 | bestätigt (Code) | Seiten/Spiel/Reiseziele.cs 57 wirft den Ladebericht weg |
+
+## Prüfer 1, Schwere C
+
+| Alt | Urteil | Beleg |
+|---|---|---|
+| 9 | bestätigt (Code) | BergtourEntscheiden.cs 212: zwei Wahlen Bleiben mit verschiedener Dauer |
+| 10 | bestätigt (Code) | BergtourEntscheiden.cs 164: Biwak bis zum nächsten Morgen auch früh am Tag |
+| 11, 20 | bestätigt (Text) | Tageszeit "nacht" gilt auch nach Mitternacht (Erzaehler.cs 154) |
+| 14, 48 | nicht nachgestellt | |
+| 18 | bestätigt (Code) | BergSeiten.cs 90 ohne Meldung, Spielwerte.cs 122 neue Tour ohne die Linien |
+| 21 | bestätigt (Code) | SpielwertePacken.cs 111 zeigt nur Stücke und Essen |
+| 22 | bestätigt (Code) | BergansichtLinien.cs 355 macht aus dem Umweg eine eigene Linie |
+| 24 | bestätigt (Code) | seiten_vorher.js 260, Drueber.cs 25 ohne Rückfrage |
+| 25 | bestätigt (Text) | seite.frei_aussen "a {wert}", "about {zahl}" mit 0 |
+| 26 | bestätigt (Code) | NeuerKletterer.cs 362 würfelt den Geburtstag bei jedem Fertig neu |
+| 32 | bestätigt (Text) | expedition.halt_lager_weg nennt kein Lager |
+| 33 | bestätigt (Code) | SpielwerteExpedition.cs 129: Woche = 10 Tage |
+| 34 | bestätigt | wie P8-F12 |
+| 35 | bestätigt | red5/a/nanga.py mit mitglieder=0: 3 von 3 Routen "no place for camps" |
+| 37 | bestätigt | exped.py 2 Kangch, porters: Sturmfrage an drei Tagen in Folge |
+| 38 | bestätigt (Text, Bedingung) | lager_erreicht 6, pause_nach_tod 3 ohne Bedingung; ExpeditionGrund.cs 53 "Lower down" auch im Basislager |
+| 39 | bestätigt (Text) | halt_jemand_krank, halt_gruppe_zurueck ohne Namen |
+| 40 | bestätigt (Code) | seiten_vorher.js 112 |
+| 43 | bestätigt (Code) | SpielwerteGrund.cs 30 prüft nur heute und morgen |
+| 49 | bestätigt (Code) | Berghöhe und Kartenhöhe gemischt, SpielwertePacken.cs 58 |
+| 55, 56 | bestätigt (Text, Bedingung) | durchnaesst 3, dorf 12, vorrat_knapp 3 ohne Bedingung |
+| 57 | bestätigt | vielspiel 2000 ff., seilsatz.py: 8 Spiele ohne Seil mit Seilsätzen |
+| 58 | bestätigt | red5/a/ueber.py 2017: danach geht Turn back denselben Weg hinunter |
+| 6, 7, 8, 12, 13, 19, 23, 36, 50 | nicht nachgestellt | |
+
+## Prüfer 2 bis 5, Schwere C
+
+| Alt | Urteil | Beleg |
+|---|---|---|
+| P2-F7 | bestätigt (Code) | LandDerSeite wird nur beim Laden gesetzt (SpielkernNotfall.cs 76) |
+| P2-F9 | bestätigt | 210 Zeilen ANNAHME außerhalb Karriere |
+| P3-F4 | bestätigt (Code) | Zusammenhalt.cs 45 speichert die Woche nur mit Einträgen |
+| P3-F6 | bestätigt | 21 doppelte Kennungen in daten/massivliste.json |
+| P3-F11 | bestätigt | wie P8-F12 |
+| P4-F7 | bestätigt | Gleich expdauer 8: 25 von 59 Ansagen mehr als doppelt so lang |
+| P4-F9 | bestätigt | Gleich tourreihe 12: 8 Meldungen mit früherer Uhrzeit, 7 Touren |
+| P5-E2 | bestätigt | Lauf klima: Cho Oyu 2,7 statt 1,0 cm Schnee |
+| P5-E3 | bestätigt | Lauf steht: Thugla 2015 und Envers stehen 1963 |
+| P5-E4 | Cotopaxi bestätigt (1880 in den Daten, richtig 1872), Rest Verdacht | |
+| P5-E9 | bestätigt (Code) | zwei verschiedene Rechnungen fürs Essen |
+| P5-E10 | bestätigt | Lauf tour Cassin: 4.880 m angezeigt, Bericht 4.842 m |
+| P5-E15 | bestätigt | Lauf tour Palü: "You are at Berghaus Diavolezza" im dritten Schritt |
+| P5-E16 | bestätigt (Text) | die drei Sätze haben keine Zeitbedingung |
+
+## Prüfer 8, Schwere C
+
+| Alt | Urteil | Beleg |
+|---|---|---|
+| F5 | bestätigt (Code) | red5/g/namen_englisch.tsv, Erzaehler.cs 44 |
+| F6 | bestätigt (Text) | keine Einzahl bei grund_gipfeltag, teil_fixseil, ablauf_von_lagern, rationen |
+| F8 | bestätigt (Code) | Szenenfolge.cs 215 streicht Sätze zum Weg am Tourende |
+| F9 | bestätigt | "berg.depot" wird nirgends gemeldet |
+| F10 | bestätigt | liste2_ohne_abruf.py: Liste der Schlüssel ohne Abruf |
+| F11 | bestätigt (Code) | Tragtiere liest nur die Packseite |
+| F13, F14, F16, F17 | bestätigt (Text) | Sätze ohne Bedingung zu Leutezahl, Schlitten, Vorabend |
+| F15 | bestätigt (Text) | wetter_besser 8 "You wake up" für morgens, auch wenn man wach klettert |
+| F22 | bestätigt | massen expedition 0 30: 42 von 58 Tagen mit "ausgebessert" ohne altes oder fehlendes Seil |
+| F27, F29 | bestätigt (Code) | |
+| F36 | bestätigt (Code) | Drueber.cs 95 beachtet Speichere() nicht |
+| F24 | nicht nachgestellt | |
+| F33, F34, F35 | nicht nachgestellt | hätte kaputte Kopien gebraucht |
