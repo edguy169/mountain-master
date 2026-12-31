@@ -67,11 +67,22 @@ public sealed partial class Spielkern
         k.Verteiler.Schritt(() => k.Zeit.BeendeBerg(fahrt, ergebnis));
     }
 
+    /// <summary>Beim Weiterspielen mit einer neuen Figur dieselbe Wahl der Themen wie vorher, sonst alle echten.</summary>
+    private Themenwahl? _naechsteWahl;
+    internal Karrierewelt SpielerWechselt(int neu)
+    {
+        var k = Karrierewelt!; int alt = k.Spieler; var s = Speicherstand();
+        // Erst als Text, denn im Speicher stehen manche Zahlen noch in einer anderen Größe als in der Datei
+        var stand = JsonNode.Parse(s.Stand.ToJsonString())!.AsObject(); var welt = stand[KarriereImStand]!.AsObject(); welt["spieler"] = neu; welt["fragen"]!["offen"] = new JsonArray(); welt["rueckblick"] = new JsonArray(); welt.Remove("halte");
+        _naechsteWahl = k.Wahl; s.Stand = stand; try { Uebernehme(s); } finally { _naechsteWahl = null; }
+        Karrierewelt!.SpielerWechselt(alt); return Karrierewelt;
+    }
+
     private void SpeichereKarriere(JsonObject stand) { if (Karrierewelt is { } k) stand[KarriereImStand] = k.Speichern(); }
 
     private void LadeKarriere(JsonObject stand)
     {
-        Karrierewelt = stand[KarriereImStand] is JsonObject o ? Karrierewelt.Laden(this, o) : null;
+        Karrierewelt = stand[KarriereImStand] is JsonObject o ? Karrierewelt.Laden(this, o, _naechsteWahl) : null;
         if (Karrierewelt is null) { Kartei.Bleibt = null; return; }
         HalteLeute();
         Seiten.Karriere.Karriereseiten.MeldeAn(this);

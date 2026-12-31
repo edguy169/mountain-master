@@ -58,6 +58,9 @@ public sealed class Karrierewelt
     /// <summary>Die Fahrt, auf der die eigene Figur gerade am Berg ist. Auch noch, wenn sie dort gestorben ist, bis die Tour zu Ende ist.</summary>
     public Fahrt? SpielerAmBerg => Spieler != 0 && Fahrten.Laufende(Spieler) is { Stand: Fahrtstand.AmBerg } f ? f : null;
 
+    /// <summary>Welche Themen echt sind. Spielt jemand anderes weiter, bleibt es dabei.</summary>
+    internal Themenwahl Wahl { get; }
+
     private readonly List<Halt> _halte = new();
     private bool _laeuft;
 
@@ -65,7 +68,7 @@ public sealed class Karrierewelt
     {
         (Kern, Regeln, Saat, Spieler, Heute) = (kern, regeln, saat, spieler, heute);
         Verteiler = new(this); Vormerkliste = new(this); Bestand = new(this); Fahrten = new(this); Fragen = new(this); Rueckblick = new(this); Kalender = new(this);
-        var t = wahl.Baue();
+        Wahl = wahl; var t = wahl.Baue();
         Leute = t.Hole<ILeute>(); Beziehungen = t.Hole<IBeziehungen>(); Geld = t.Hole<IGeld>(); Ruhm = t.Hole<IRuhm>(); Planung = t.Hole<IPlanung>(); Expeditionen = t.Hole<IExpeditionen>(); Zeit = t.Hole<IZeit>(); Fern = t.Hole<IFern>(); Seiten = t.Hole<ISeiten>();
         Themen = t.Alle;
 
@@ -108,6 +111,13 @@ public sealed class Karrierewelt
         if (!_laeuft) return;       // beim Bauen der Welt kommt jeder gleich noch dran
         foreach (var x in Themen) x.NimmAuf(p);
         Verteiler.Melde(new PersonDazu(p.Nummer));
+    }
+
+    /// <summary>Jemand anderes spielt weiter. Er kommt erst jetzt in die Welt, damit ihn alle Themen von Anfang an als Spieler sehen und ihm niemand ein Leben auswürfelt (P198).</summary>
+    internal void SpielerWechselt(int alt)
+    {
+        Kalender.NeuerSpieler();
+        Verteiler.Schritt(() => { bool da = Bestand.Finde(Spieler) is not null; if (!da) Bestand.Nimm(Kern.Kartei[Spieler]); foreach (var x in Themen) x.Uebernimmt(alt, da); });
     }
 
     // ---- Die Zeit vergeht (P77) -----------------------------------------------------------------------------------------------

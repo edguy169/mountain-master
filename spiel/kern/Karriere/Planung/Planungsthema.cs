@@ -47,6 +47,14 @@ public sealed partial class Planungsthema : Thema, IPlanung
         TraumAmAnfang(p, k, w); KleineZiele(p.Nummer, k, w); DenktNach(p.Nummer, 1 + (int)Wuerfel.RandRange(R.NeuNachdenken));
     }
 
+    /// <summary>Der neue Spieler sucht sich seinen Traum selbst und bekommt gleich die ersten Vorschläge, genau wie am Anfang des Spiels. Der alte denkt wieder selbst.</summary>
+    protected override void SpielerWechselt(int alt, bool kannteWelt)
+    {
+        if (K.Bestand.Lebt(alt) && _kopf.ContainsKey(alt)) PlaneNeu(alt); int ich = K.Spieler; foreach (string s in new[] { "planung/spieler", "planung/vorschlag" }) K.Vormerkliste.StreicheAlle(s, alt); if (!kannteWelt || !SelbstDran(ich) || _kopf.GetValueOrDefault(ich) is not { } k) return;
+        NimmTraum(ich, k, null); k.Kleine.Clear(); Suche(ich, k, ""); foreach (var p in k.Plaene.Where(p => p.Fahrt == 0).ToArray()) { K.Vormerkliste.Streiche(p.Vormerkung); k.Plaene.Remove(p); }
+        K.Vormerkliste.Streiche(k.Naechste); k.Naechste = 0; Merke(K.Heute.AddDays(1), "planung/spieler", ich);
+    }
+
     private void DenktNach(int wer, int tage) { if (_kopf.GetValueOrDefault(wer) is not { } k) return; K.Vormerkliste.Streiche(k.Naechste); k.Naechste = Merke(K.Heute.AddDays(tage), "planung/planen", wer); }
     public void PlaneNeu(int wer) { if (K.Bestand.Lebt(wer) && !SelbstDran(wer)) DenktNach(wer, 1 + (int)Wuerfel.RandRange(7)); }
 

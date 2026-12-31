@@ -84,6 +84,10 @@ public sealed partial class Leutethema : Thema, ILeute
     public Karrierestand StandAmAnfang(int wer) => _person.Finde(wer)?.Stand ?? Karrierestand.Aktiv;
     public int PartnerAmAnfang(int wer) => _person.Finde(wer)?.Partner ?? 0;
     public int Elternteil(int wer) => _person.Finde(wer)?.Eltern ?? 0;
+    public void IstKindVon(int wer, int elternteil) { if (_person.Finde(wer) is { } p) p.Eltern = elternteil; }
+    public void VergissKinder(int wer) { K.Vormerkliste.StreicheAlle("leute/kind", wer); _kinder.RemoveAll(k => k.Eltern == wer); }
+    /// <summary>Die Freunde und Mentoren aus der Kindheit gehörten zum alten Spieler.</summary>
+    protected override void SpielerWechselt(int alt, bool kannteWelt) => (_freund, _mentor, _mentor2) = (0, 0, 0);
 
     /// <summary>Klettert er überhaupt noch selbst? Gesund muss er dafür nicht sein.</summary>
     private bool Klettert(int wer) => K.Bestand.Finde(wer) is { Lebt: true, Art: Personenart.Kletterer or Personenart.Hochtraeger } && Rolle(wer) is Leuterolle.Kletterer or Leuterolle.Organisator && K.Ruhm.Stand(wer) != Karrierestand.Rente;

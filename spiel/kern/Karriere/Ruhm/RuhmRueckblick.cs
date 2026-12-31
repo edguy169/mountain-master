@@ -62,32 +62,34 @@ public static class Weiterspielen
     public static bool Geht(Spielkern kern) => kern.Karrierewelt is { Spieler: not 0 } k && (!k.SpielerLebt || k.Ruhm.Stand(k.Spieler) == Karrierestand.Rente);
 
     /// <summary>Mit einem neu erstellten Kletterer, er muss schon in der Kartei stehen. Der alte lebt in der Welt weiter, wenn er nur aufgehört hat.</summary>
-    public static Karrierewelt MitNeuem(Spielkern kern, Kletterer neu) { var k = Welt(kern); if (k.Bestand.Finde(neu.Nummer) is null) k.Bestand.Nimm(neu); return Uebergib(kern, neu.Nummer); }
+    public static Karrierewelt MitNeuem(Spielkern kern, Kletterer neu) { Welt(kern); return Uebergib(kern, neu.Nummer); }
 
     /// <summary>Mit dem Sohn oder der Tochter. Klettert das Kind noch nicht, fängt es jetzt an, die Kindheit spielt man nicht noch einmal.</summary>
     public static Karrierewelt MitKind(Spielkern kern, int nummer)
     {
-        var k = Welt(kern); var kind = k.Ruhm.Nachfolger.FirstOrDefault(n => n.Nummer == nummer) ?? throw new ArgumentException("Dieses Kind gibt es nicht oder es ist noch zu jung", nameof(nummer)); int wer = kind.Wer;
+        var k = Welt(kern); var kind = k.Ruhm.Nachfolger.FirstOrDefault(n => n.Nummer == nummer) ?? throw new ArgumentException("Dieses Kind gibt es nicht oder es ist noch zu jung", nameof(nummer)); int wer = kind.Wer, alt = k.Spieler; var freunde = Array.Empty<int>();
         if (wer == 0)
         {
-            int alt = k.Spieler; var e = k.Bestand[alt].Kletterer; var geboren = ((Ruhmthema)k.Ruhm).Geboren(nummer)!.Value; var a = kern.Anlage; var r = kern.Wuerfel;
+            var e = k.Bestand[alt].Kletterer; var geboren = ((Ruhmthema)k.Ruhm).Geboren(nummer)!.Value; var a = kern.Anlage; var r = kern.Wuerfel;
             var n = NeuerKletterer.Gewuerfelt(a, kern.Kartei, r, Math.Clamp(k.Heute.Year, Welt_Jahr0, Welt_Jahr1), true); n.Frau = kind.Tochter; if (a.Namen.GibtOrt(e.Land, e.Heimat)) n.SetzeHeimat(e.Land, e.Heimat); n.Alter = n.AlterWahl.OrderBy(x => Math.Abs(x - kind.Alter)).First();
             // Talent wird normal gewürfelt, der Schwerpunkt ist in drei von vier Fällen wie beim Elternteil (P197)
-            string region = Startregeln.TalentRegion(e.Land, e.Namensliste); var talent = r.Choices(Enum.GetValues<Talentstufe>(), new double[] { 40, 30, 20, 9, 1 })[0]; n.Talent = talent; if (n.Pruefe().Count > 0) n.Talent = Talentstufe.Gut;      // im Staatskader nimmt man nur Talentierte, das Kind klettert auch ohne ihn
+            string region = Startregeln.TalentRegion(e.Land, e.Namensliste); var talent = r.Choices(Enum.GetValues<Talentstufe>(), new double[] { 40, 30, 20, 9, 1 })[0]; n.Talent = talent;
+            if (!n.PunkteWahl.Contains(n.Punkte)) n.Punkte = n.PunkteWahl.OrderBy(x => Math.Abs(x - n.Punkte)).First();      // gewürfelt waren sie für ein anderes Alter
+            if (n.Pruefe().Count > 0) n.Talent = Talentstufe.Gut;      // im Staatskader nimmt man nur Talentierte, das Kind klettert auch ohne ihn
             n.Schwerpunkt = r.Random() < k.Regeln.Daten["familie_npc"].GetProperty("kind_klettert").GetProperty("schwerpunkt_wie_eltern").GetDouble() ? e.Schwerpunkt : a.Eigenschaften.WuerfleSchwerpunkt(r, region);
             n.WuerfleName(r); if (e.Nachname.Length > 0) n.Nachname = e.Nachname; n.WuerfleAussehen(r); n.VerteilePunkte(r); n.WuerfleCharakter(r); var neu = n.Fertig(kern.Kartei, r);
-            (neu.Talent, neu.Geburtstag, neu.Land, neu.Heimat, neu.Namensliste) = (talent, geboren, e.Land, e.Heimat, e.Namensliste); wer = neu.Nummer; k.Bestand.Nimm(neu);
-            foreach (int f in Freunde(k, alt)) k.Beziehungen.LerntKennen(wer, f, Kennenlernort.VonFrueher);
+            (neu.Talent, neu.Geburtstag, neu.Land, neu.Heimat, neu.Namensliste) = (talent, geboren, e.Land, e.Heimat, e.Namensliste); wer = neu.Nummer; freunde = Freunde(k, alt);
         }
         // Den Elternteil kennt es natürlich, er kann ihm als Mentor helfen
-        if (k.SpielerLebt) k.Beziehungen.LerntKennen(wer, k.Spieler, Kennenlernort.VonFrueher); return Uebergib(kern, wer);
+        bool neuDa = kind.Wer == 0; k = Uebergib(kern, wer); if (neuDa) { k.Leute.IstKindVon(wer, alt); k.Beziehungen.SindVerwandt(wer, alt); }
+        foreach (int f in freunde) k.Beziehungen.LerntKennen(wer, f, Kennenlernort.VonFrueher); if (k.Bestand.Lebt(alt)) k.Beziehungen.LerntKennen(wer, alt, Kennenlernort.VonFrueher); return k;
     }
     private const int Welt_Jahr0 = Startregeln.ErstesJahr, Welt_Jahr1 = Kern.Welt.Weltjahr.Letztes;
-    private static IEnumerable<int> Freunde(Karrierewelt k, int alt) => (k.Bestand.Lebt(alt) ? k.Beziehungen.Bekannte(alt).Where(w => k.Beziehungen.Sympathie(alt, w) >= 58) : k.Ruhm.TourenVon(alt).SelectMany(t => t.Oben.Concat(t.Dabei)).Where(w => w != alt && k.Bestand.Lebt(w)).Distinct()).Take(12).ToArray();
+    private static int[] Freunde(Karrierewelt k, int alt) => (k.Bestand.Lebt(alt) ? k.Beziehungen.Bekannte(alt).Where(w => k.Beziehungen.Sympathie(alt, w) >= 58) : k.Ruhm.TourenVon(alt).SelectMany(t => t.Oben.Concat(t.Dabei)).Where(w => w != alt && k.Bestand.Lebt(w)).Distinct()).Take(12).ToArray();
 
     private static Karrierewelt Welt(Spielkern kern) => Geht(kern) ? kern.Karrierewelt! : throw new InvalidOperationException("Der Spieler klettert noch");
     private static Karrierewelt Uebergib(Spielkern kern, int neu)
     {
-        if (kern.Karrierewelt is { SpielerLebt: true, Ruhm: Ruhmthema r }) r.GibtAb(); var s = kern.Speicherstand(); var welt = s.Stand["karriere"]!.AsObject(); welt["spieler"] = neu; welt["fragen"]!["offen"] = new JsonArray(); welt["rueckblick"] = new JsonArray(); welt.Remove("halte"); kern.Uebernehme(s); return kern.Karrierewelt!;
+        if (kern.Karrierewelt is { SpielerLebt: true, Ruhm: Ruhmthema r }) r.GibtAb(); return kern.SpielerWechselt(neu);
     }
 }

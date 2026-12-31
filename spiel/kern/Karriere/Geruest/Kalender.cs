@@ -102,6 +102,13 @@ public sealed class Kalender
         }
     }
 
+    /// <summary>Wochenplan, einzelne Tage und Termine gehörten dem alten Spieler. Woran das Spiel anhält, ist eine Einstellung und bleibt.</summary>
+    internal void NeuerSpieler()
+    {
+        _k.Regeln.Wochenplan.ToArray().CopyTo(_woche, 0); _tage.Clear();
+        foreach (long nr in _termine.Keys.ToArray()) Streiche(nr);
+    }
+
     internal void Aufraeumen() { while (_tage.Count > 0 && _tage.First().Key is var t && t < _k.Heute) _tage.Remove(t); }
 
     // ---- Termine --------------------------------------------------------------------------------------------------------------

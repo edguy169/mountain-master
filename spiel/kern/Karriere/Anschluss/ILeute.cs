@@ -65,6 +65,10 @@ public interface ILeute
     bool HoertNichtAuf(int wer) => false;
     /// <summary>Der Elternteil, der auch klettert, 0 wenn es keinen gibt (P197).</summary>
     int Elternteil(int wer) => 0;
+    /// <summary>Er ist das Kind von diesem. Für ein Kind, das erst jetzt anfängt zu klettern (P199).</summary>
+    void IstKindVon(int wer, int elternteil) { }
+    /// <summary>Seine Kinder gab es nie (P198). Nur für jemanden, der ab jetzt der Spieler ist.</summary>
+    void VergissKinder(int wer) { }
     /// <summary>War diese Fahrt schon vor dem Start geplant (P230)?</summary>
     Startexpedition? Startexpedition(int fahrtNr) => null;
     /// <summary>
