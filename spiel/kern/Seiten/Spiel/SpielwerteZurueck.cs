@@ -78,6 +78,8 @@ public sealed partial class Spielwerte
     private bool AndereSeite(Bewegung.Weg ab, int heim) => Umzugstage(ab.Stellen[^1].FeldBis, heim) > 0;
     /// <summary>Kommen sie von dort auch zu Fuß nicht mehr zurück?</summary>
     private bool Abgeschnitten(Bewegung.Weg ab, int heim) => AndereSeite(ab, heim) && Bewegung.Fussweg.Suche(_kern.Gelaende!, ab.Stellen[^1].FeldBis, heim) is null;
+    /// <summary>Kommt man auf der anderen Seite im Tal an? Dann ist die Tour dort zu Ende (FIX-13, Fund 54).</summary>
+    private bool EndetImTal(Bewegung.Weg ab, int heim) => ab.Stellen[^1].FeldBis is var unten && unten != heim && AndereSeite(ab, heim) && Bewegung.Abstiegssuche.Talorte(_kern.Gelaende!).Contains(unten);
     /// <summary>Die anderen Wege hinunter, solange sie oben stehen. In der Expedition führt der eigene Weg über die Lager, zur Wahl steht dann nur eine andere Seite.</summary>
     private List<(string Name, Bewegung.Weg Ab, bool Drueben)> Abstiege()
     {
@@ -89,7 +91,7 @@ public sealed partial class Spielwerte
         var eigen = g.Auf.Hinunter(); if (!_t.Expedition && schon.All(s => !s.SequenceEqual(Wegfelder(eigen)))) { schon.Add(Wegfelder(eigen).ToList()); aus.Add((T("seite.abstieg_eigen"), eigen, false)); }
         foreach (var r in Reiseziele.Bekannte(Berg, _z.Jahr).Where(r => _kern.Gelaende!.Route(r.Id) is { LeichtesterWeg: true }))
         {
-            var w = _kern.GewaehlterAbstieg(g.Auf, g.Ab, r.Id); if (ReferenceEquals(w, g.Ab)) continue; bool drueben = Abgeschnitten(w, heim); var felder = Wegfelder(w).ToList();
+            var w = _kern.GewaehlterAbstieg(g.Auf, g.Ab, r.Id); if (ReferenceEquals(w, g.Ab)) continue; bool drueben = Abgeschnitten(w, heim) || !_t.Expedition && EndetImTal(w, heim); var felder = Wegfelder(w).ToList();
             if (_t.Expedition && !AndereSeite(w, heim) || schon.Any(s => s.SequenceEqual(felder))) continue; schon.Add(felder); aus.Add((Routenname(r.Id)!, w, drueben));
         }
         return aus.OrderBy(a => a.Item3).ThenBy(a => a.Item2.LaengeM).ToList();

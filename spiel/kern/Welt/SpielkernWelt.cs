@@ -12,10 +12,10 @@ public sealed partial class Spielkern
     /// <summary>
     /// Baut die Welt für eine Tour in der betretenen Gegend (<see cref="Betrete(string)"/>). Ohne Saat wird das Wetter dieser Welt ausgewürfelt.
     /// </summary>
-    public WeltAmBerg BaueWelt(int jahr, long? saat = null)
+    public WeltAmBerg BaueWelt(int jahr, long? saat = null, string? ziel = null)
     {
         if (Daten is null || Gelaende is null) throw new InvalidOperationException("Erst eine Gegend betreten");
-        return Welt = new WeltAmBerg(Daten, Gelaende, jahr, saat ?? Wuerfel.RandInt(1, int.MaxValue));
+        return Welt = new WeltAmBerg(Daten, Gelaende, jahr, saat ?? Wuerfel.RandInt(1, int.MaxValue), ziel);
     }
 
     private void SpeichereWelt(JsonObject stand)

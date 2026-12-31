@@ -198,6 +198,12 @@ public sealed record Wegblick(double[] Droht, double Tot, double Summe, double A
 public interface IExpeditionsberg
 {
     Phase Wetter(DateOnly tag);
+    /// <summary>Diesen Weg ist er jetzt gegangen, von einem Lager zum nächsten. Seine Karte kennt danach die Stellen, die Felder daneben und was man von oben sieht (FIX-13, Fund 35).</summary>
+    void Gegangen(Mitglied wer, int von, int bis, DateOnly tag) { }
+    /// <summary>Fällt ihm auf dieser Etappe etwas hinunter? Gibt das Teil (FIX-13, Fund 47).</summary>
+    string? Verliert(Mitglied wer, Etappenblick b, DateOnly tag, Zufall wurf) => null;
+    /// <summary>Endet die Route weit unter dem Gipfel? Dann haben sie oben die Route geschafft, nicht den Berg (FIX-13).</summary>
+    bool OhneGipfel => false;
     IReadOnlyList<Phase> Vorhersage(DateOnly heute, int tage, double risikoeinschaetzung);
     /// <param name="von">Lager, in dem es losgeht, 0 ist das Basislager. Vom letzten geht es zum Gipfel.</param>
     Etappenblick Etappe(int von, DateOnly tag, bool flasche);

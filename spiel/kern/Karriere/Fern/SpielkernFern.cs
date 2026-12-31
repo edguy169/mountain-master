@@ -12,7 +12,7 @@ public sealed partial class Spielkern
     /// <summary>Das Blatt, auf dem dieser Kern rechnet, null beim Kern des Spiels.</summary>
     internal Etappenblatt? Blatt { get; private init; }
 
-    private Spielkern(Spielkern haupt, Etappenblatt blatt, int jahr, long saat)
+    private Spielkern(Spielkern haupt, Etappenblatt blatt, int jahr, long saat, string? ziel = null)
     {
         Wurzel = haupt.Wurzel; _texteOrdner = haupt._texteOrdner; Wuerfel = haupt.Wuerfel; Formate = haupt.Formate; Texte = haupt.Texte; Einstellungen = haupt.Einstellungen; Blatt = blatt;
         Daten = haupt.Daten ?? throw new InvalidOperationException("Der Kern ist noch nicht gestartet"); Gelaende = blatt.Gelaende;
@@ -21,13 +21,13 @@ public sealed partial class Spielkern
         (_entscheidung, _gemuetsregeln, _leiterregeln, _entscheidungAus) = (haupt.Entscheidung, haupt.Gemuetsregeln, haupt.Leiterregeln, Daten); (_notfallregeln, _notfallAus) = (haupt.Notfallregeln, Daten);
         haupt.LadeLeitregeln(); (_umplanen, _erzaehlregeln, _basislager, _expeditionsplaner, _glaube, _leitenAus) = (haupt._umplanen, haupt._erzaehlregeln, haupt._basislager, haupt._expeditionsplaner, haupt._glaube, Daten); (_teamregeln, _teamregelnAus) = (haupt.Teamregeln, Daten);
         (_anlage, _anlageAus) = (haupt.Anlage, Daten);
-        BaueWelt(jahr, saat); Fernblick = new Fernblick(Vorausschau, Entscheidung.R); Vorausschau.Schnell = Fernblick;
+        BaueWelt(jahr, saat, ziel); Fernblick = new Fernblick(Vorausschau, Entscheidung.R); Vorausschau.Schnell = Fernblick;
     }
     /// <summary>Die schnelle Vorausschau, nur in einem Kern für ein Blatt.</summary>
     public Fernblick? Fernblick { get; }
 
     /// <summary>Der Rechenkern für ein Blatt in diesem Jahr. Die Saat ist die der Welt, also hat er dasselbe Wetter wie der Spieler, wenn er dorthin fährt.</summary>
-    internal Spielkern FuerBlatt(Etappenblatt blatt, int jahr, long saat) => new(this, blatt, jahr, saat);
+    internal Spielkern FuerBlatt(Etappenblatt blatt, int jahr, long saat, string? ziel = null) => new(this, blatt, jahr, saat, ziel);
     internal bool EndetInDerWand(int feld) => InDerWand(feld);
     internal void SetzeWuerfel(Zufall w) => Wuerfel = w;
 
@@ -39,7 +39,7 @@ public sealed partial class Spielkern
         if (_wege.Count > 40) _wege.Clear(); return _wege.TryGetValue(r.Id, out var w) ? w : _wege[r.Id] = Einteilen(r);
     }
     /// <summary>Endet sie in der Wand, seilen sie auf ihr ab (P340), sonst geht es auf dem leichtesten Weg hinunter.</summary>
-    private (Weg Auf, Weg Ab) Einteilen(Route r) { var auf = Weg.Auf(Gelaende!, r, Unterwegs.Regeln, false, Welt!.Jahr.Steht); return (auf, r.Abschnitte.Length == 0 && r.Stufe.Length == 0 && InDerWand(r.Felder[^1]) ? auf.Abgeseilt() : Abstieg(r)); }
+    private (Weg Auf, Weg Ab) Einteilen(Route r) { var auf = BisOben(Weg.Auf(Gelaende!, r, Unterwegs.Regeln, false, Welt!.Jahr.Steht)); return (auf, r.Abschnitte.Length == 0 && r.Stufe.Length == 0 && InDerWand(r.Felder[^1]) ? auf.Abgeseilt() : Abstieg(r, auf)); }
 
     /// <summary>
     /// Vor jeder fernen Tour: Nichts aus der vorigen darf nachwirken, sonst käme nach dem Laden etwas anderes heraus. Was am Berg wirklich bleibt, sind Haken, Fixseile und Spur (P345), die stehen im Zustand der Karte.
@@ -55,10 +55,10 @@ public sealed partial class Spielkern
     /// </summary>
     internal Bergtour BeginneFern(IReadOnlyList<Kletterer> leute, Route r, DateOnly tag, Zielgewicht ziel, Zufall wurf, bool frei = false, bool kennt = true, IReadOnlyDictionary<int, System.Text.Json.Nodes.JsonObject>? koerper = null, IReadOnlyList<Zielgewicht>? gewicht = null, bool ohneSeil = false)
     {
-        Wuerfel = wurf; foreach (var k in leute) Kartei.Leihe(k); var nr = leute.Select(k => k.Nummer).ToArray(); foreach (int i in nr) { SetzeKoerper(i, koerper?.GetValueOrDefault(i)); Welt!.Vergiss(i); } var (auf, ab) = Wege(r); var g = Gruppe(nr, auf, ab, tag, ziel, frei, kennt); if (gewicht is not null) for (int i = 0; i < nr.Length; i++) g.Leute[i].Ziel = gewicht[i]; if (ohneSeil) foreach (var l in g.Leute) l.Geher.Ausstattung[Teil.Seil] = null;
-        int gipfel = Gelaende!.OrteAmFeld(auf.Stellen[^1].FeldBis).FirstOrDefault(o => Gelaende.Orte[o].Art == "gipfel", -1);
-        var t = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, new Tourverlauf { Gegend = Gelaende.Ordner, Beginn = tag, BeginnUhr = g.Beginn.TimeOfDay.TotalHours, Ausgangspunkt = auf.Stellen[0].FeldVon, FreiGeplant = frei, Zielgipfel = gipfel < 0 ? null : gipfel, Ziellinie = r.Id }, Wuerfel)
-        { InDerWand = InDerWand, Eintragen = TrageLinieEin, Nutzt = NutzeAb, NutztFern = Blatt is null ? null : Abnutzung, NutztNachts = NutzeNachts, Rettung = Ferndienst(), SteinVon = SteinVon, Umweg = Umweg, AndereWegeHinunter = AndereWegeHinunter };
+        Wuerfel = wurf; foreach (var k in leute) Kartei.Leihe(k); var nr = leute.Select(k => k.Nummer).ToArray(); foreach (int i in nr) { SetzeKoerper(i, koerper?.GetValueOrDefault(i)); Welt!.Vergiss(i); } var (auf, ab) = Wege(r); var g = Gruppe(nr, auf, ab, tag, ziel, frei, kennt, ohneSeil: ohneSeil); if (gewicht is not null) for (int i = 0; i < nr.Length; i++) g.Leute[i].Ziel = gewicht[i]; if (ohneSeil) foreach (var l in g.Leute) l.Geher.Ausstattung[Teil.Seil] = null;
+        int gipfel = GipfelVon(auf);
+        var t = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, new Tourverlauf { Gegend = Gelaende!.Ordner, Beginn = tag, BeginnUhr = g.Beginn.TimeOfDay.TotalHours, Ausgangspunkt = auf.Stellen[0].FeldVon, FreiGeplant = frei, Zielgipfel = gipfel < 0 ? null : gipfel, Ziellinie = r.Id }, Wuerfel)
+        { InDerWand = InDerWand, Eintragen = TrageLinieEin, Nutzt = NutzeAb, NutztFern = Blatt is null ? null : Abnutzung, NutztNachts = NutzeNachts, Rettung = Ferndienst(), SteinVon = SteinVon, Umweg = Umweg, AndereWegeHinunter = AndereWegeHinunter, ImTal = ImTal };
         double andere = AndereAmTag(r, tag); if (andere > 0) t.AndereJeTag = _ => andere; t.Beginne(g); return t;
     }
     /// <summary>Gruppen, die an einem schönen Tag außer ihnen auf dieser Route sind. ANNAHME: Außerhalb der Saison ein Zehntel, und je schwerer die Route, desto weniger, wie bei den Hobbygruppen.</summary>
@@ -87,7 +87,12 @@ public sealed partial class Spielkern
             if (x!["not"] is not null || x["suche"] is not null) return null; if (x["gesehen"] is System.Text.Json.Nodes.JsonArray z) z[0] = Um(z[0]!.GetValue<int>());
             foreach (string w in new[] { "auf", "ab" })
             {
-                if (x[w] is System.Text.Json.Nodes.JsonObject l) { Reihe(l, "felder"); continue; } if (x[w] is not { } id || id.GetValue<string>() is var route && g.Route(route) is not null || Gelaende!.Route(id.GetValue<string>()) is not { } r) continue;
+                if (x[w] is System.Text.Json.Nodes.JsonObject l)
+                {
+                    Reihe(l, "felder"); Reihe(l, "dazu"); if (l["route"] is not { } rid || g.Route(rid.GetValue<string>()) is not null || Gelaende!.Route(rid.GetValue<string>()) is not { } rl) continue;
+                    var unten = Array.ConvertAll(rl.Felder, Um); var mehr = l["dazu"]!.AsArray().Select(f => f!.GetValue<int>()).ToArray(); var alle = w == "ab" ? mehr.Concat(unten.Reverse().Skip(1)) : unten.Concat(mehr.Skip(1));
+                    x[w] = new System.Text.Json.Nodes.JsonObject { ["linie"] = rl.Id, ["felder"] = new System.Text.Json.Nodes.JsonArray(alle.Select(f => (System.Text.Json.Nodes.JsonNode?)f).ToArray()) }; continue;
+                } if (x[w] is not { } id || id.GetValue<string>() is var route && g.Route(route) is not null || Gelaende!.Route(id.GetValue<string>()) is not { } r) continue;
                 var felder = Array.ConvertAll(r.Felder, Um); if (w == "ab") Array.Reverse(felder); x[w] = new System.Text.Json.Nodes.JsonObject { ["linie"] = r.Id, ["felder"] = new System.Text.Json.Nodes.JsonArray(felder.Select(f => (System.Text.Json.Nodes.JsonNode?)f).ToArray()) };
             }
         }

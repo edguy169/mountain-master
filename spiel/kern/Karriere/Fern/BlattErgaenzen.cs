@@ -9,13 +9,13 @@ public sealed partial class Etappenblatt
     private Etappenblatt Mit(int n, int hang, int[] aufKarte, IReadOnlyDictionary<string, Array> spalten, byte[] schutz, int[] enden, NachbarPaar[] paare, Route[] routen, Bergort[] orte) => new()
     {
         Ordner = Ordner, Name = Name, Stueck = Stueck, Nr = Nr, Kartenversion = Kartenversion, KartenN = KartenN, Kartenstand = Kartenstand, Suedhalbkugel = Suedhalbkugel, HauptwindGrad = HauptwindGrad, Baumgrenze = Baumgrenze, Schneegrenze = Schneegrenze,
-        N = n, Hangfelder = hang, AufKarte = aufKarte, Spalten = spalten, Schutz = schutz, WandEnden = enden, Verzeichnis = Verzeichnis, Nachbarn = paare, Routen = routen, Orte = orte, Linien = Linien, Blickquelle = () => Einblicke,
+        N = n, Hangfelder = hang, AufKarte = aufKarte, Spalten = spalten, Schutz = schutz, WandEnden = enden, Verzeichnis = Verzeichnis, Nachbarn = paare, Routen = routen, Orte = orte, Linien = Linien, Obenauf = Obenauf, Blickquelle = () => Einblicke,
     };
 
     public Etappenblatt MitStand(string stand) => new()
     {
         Ordner = Ordner, Name = Name, Stueck = Stueck, Nr = Nr, Kartenversion = Kartenversion, KartenN = KartenN, Kartenstand = stand, Suedhalbkugel = Suedhalbkugel, HauptwindGrad = HauptwindGrad, Baumgrenze = Baumgrenze, Schneegrenze = Schneegrenze,
-        N = N, Hangfelder = Hangfelder, AufKarte = AufKarte, Spalten = Spalten, Schutz = Schutz, WandEnden = WandEnden, Verzeichnis = Verzeichnis, Nachbarn = Nachbarn, Routen = Routen, Orte = Orte, Linien = Linien, Blickquelle = () => Einblicke,
+        N = N, Hangfelder = Hangfelder, AufKarte = AufKarte, Spalten = Spalten, Schutz = Schutz, WandEnden = WandEnden, Verzeichnis = Verzeichnis, Nachbarn = Nachbarn, Routen = Routen, Orte = Orte, Linien = Linien, Obenauf = Obenauf, Blickquelle = () => Einblicke,
     };
 
     /// <summary>
@@ -48,12 +48,18 @@ public sealed partial class Etappenblatt
         var paare = Nachbarn.Select(p => (Von: this, P: p)).Concat(dazu.Nachbarn.Select(p => (Von: dazu, P: p))).Select(x => { int p = nr[x.Von.AufKarte[x.P.A]], q = nr[x.Von.AufKarte[x.P.B]]; return new NachbarPaar { A = (uint)Math.Min(p, q), B = (uint)Math.Max(p, q), L = x.P.L, Dz = p < q ? x.P.Dz : (short)-x.P.Dz }; }).DistinctBy(p => (p.A, p.B)).OrderBy(p => p.A).ThenBy(p => p.B).ToArray();
         var routen = Routen.Select(r => r.ImBlatt(Um(this, r.Felder))).ToList(); foreach (var r in dazu.Routen) if (routen.All(x => x.Id != r.Id)) routen.Add(NeueRoute(routen.Count, r.Id, r.Ziel, r.Name, r.Jahr, r.Erstbegeher, Um(dazu, r.Felder), r.WertFels, r.WertEis, r.LaengeM, r.Hoehenmeter));
         var orte = Orte.Select(o => o with { Feld = nr[AufKarte[o.Feld]] }).ToArray(); var linien = Linien.Select(l => l with { Felder = Um(this, l.Felder) }).ToArray(); var enden = WandEnden.Select(f => nr[AufKarte[f]]).Concat(dazu.WandEnden.Select(f => nr[dazu.AufKarte[f]])).Distinct().OrderBy(f => f).ToArray();
+        Dictionary<string, Bewegung.Gipfelstueck?> Zusammen()
+        {
+            var o = Obenauf.ToDictionary(p => p.Key, p => p.Value is { } s ? s with { Felder = Um(this, s.Felder) } : null, StringComparer.Ordinal);
+            foreach (var (id, s) in dazu.Obenauf) { if (o.ContainsKey(id)) continue; if (s is null) { o[id] = null; continue; } int f = nr[dazu.AufKarte[dazu.Orte[s.Ort].Feld]], ort = Array.FindIndex(orte, x => x.Feld == f && x.Art == "gipfel"); if (ort >= 0) o[id] = new(ort, Um(dazu, s.Felder)); }
+            return o;
+        }
         // Die Einblicke zählen erst die Routen, dann die Linien. Kommt eine Route dazu, rücken die Linien weiter
         int mehr = routen.Count - Routen.Length; var vorher = this; int alt = Routen.Length; Einblick[] Blicke() => mehr == 0 ? vorher.Einblicke : Array.ConvertAll(vorher.Einblicke, e => e.Route < alt ? e : e with { Route = e.Route + mehr });
         return new Etappenblatt
         {
             Ordner = Ordner, Name = Name, Stueck = Stueck, Nr = Nr, Kartenversion = Kartenversion, KartenN = KartenN, Kartenstand = Kartenstand, Suedhalbkugel = Suedhalbkugel, HauptwindGrad = HauptwindGrad, Baumgrenze = Baumgrenze, Schneegrenze = Schneegrenze, N = ganz, Hangfelder = haenge.Length,
-            AufKarte = karte.Concat(Enumerable.Repeat(-1, haenge.Length)).ToArray(), Spalten = spalten, Schutz = Array.ConvertAll(aus, q => q.Neu ? dazu.Schutz[q.Feld] : Schutz[q.Feld]), WandEnden = enden, Verzeichnis = Verzeichnis, Nachbarn = paare, Routen = routen.ToArray(), Orte = orte, Linien = linien, Blickquelle = Blicke,
+            AufKarte = karte.Concat(Enumerable.Repeat(-1, haenge.Length)).ToArray(), Spalten = spalten, Schutz = Array.ConvertAll(aus, q => q.Neu ? dazu.Schutz[q.Feld] : Schutz[q.Feld]), WandEnden = enden, Verzeichnis = Verzeichnis, Nachbarn = paare, Routen = routen.ToArray(), Orte = orte, Linien = linien, Obenauf = Zusammen(), Blickquelle = Blicke,
         };
     }
 }

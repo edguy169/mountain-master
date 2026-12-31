@@ -335,9 +335,9 @@
   "3": "Old iron. It has been waiting in this crack for a very long time, and it shows."
  },
  "berg.kein_zurueck": {
-  "1": "You look back at what you have just crossed. Nobody is going back over that.",
-  "2": "From here the way down leads over the top. It is good to know such things, and unpleasant.",
-  "3": "The door has closed behind you. It did not even make a noise."
+  "1": "You look back at what you have just crossed. You would not like to go back over that.",
+  "2": "Going back would be worse than going on. It is good to know such things, and unpleasant.",
+  "3": "Behind you the door is only open a crack now. It did not even make a noise."
  },
  "berg.umweg": {
   "1": "You go around it. It costs time, and time is cheaper than some other things.",
@@ -2724,6 +2724,12 @@
   "4": "It is {uhr}, and the route is done. Somebody pats the rock, as you would pat a horse.",
   "5": "The last hold, the last anchor, the end of the line. Now you only have to get down again."
  },
+ "berg.route_fertig": {
+  "1": "The route is done. The summit is somewhere above, a long way off, and nobody asked for it today.",
+  "2": "The climbing stops here. What is left up there is walking, and it leads to another day.",
+  "3": "It is {uhr}, and the last pitch is behind you. You came for the route, and you have it.",
+  "4": "No summit, but the whole route. You sit down where the ground lets you and get your breath back."
+ },
  "berg.gipfel": {
   "1": "{ort}. There is no higher. So you stop.",
   "2": "You are on the top. You had imagined it bigger, and you had imagined not being this tired.",
@@ -2821,6 +2827,11 @@
   "8": "It is over, and you are at {ort}. Tomorrow everything will hurt, and you are looking forward to it.",
   "9": {"leute": "gruppe", "text": "You shake hands at {ort}, rather formally, as if you had just sold each other a horse."},
   "10": {"zeit": ["nacht"], "leute": "gruppe", "text": "You come stumbling in to {ort} in the dark. Somebody has left a light on."}
+ },
+ "berg.unten_im_tal": {
+  "1": "You are down, in a different valley from the one you started in. There is a road, and somebody gives you a lift home.",
+  "2": "A track, a fence, a road. You started on the other side of all this. The ride back is long, and you sleep through most of it.",
+  "3": "The path spits you out by the road. Your things are round the other side, and for once a car does the walking."
  },
  "berg.rueckweg": {
   "1": "This is the bottom, but it is the wrong bottom. Your things are at {ort}, so you walk round.",

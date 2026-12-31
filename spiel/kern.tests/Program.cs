@@ -37,6 +37,11 @@ try
         case "kleine": MountainMaster.Tests.Gefahren.KleineLawinenTests.Zaehle(Option("--karte") ?? "massiv_03_broad_peak", Option("--route") ?? "BROAD_PEAK_LEICHTESTER", int.Parse(Option("--jahr") ?? "1985"), int.Parse(Option("--von") ?? "6"), int.Parse(Option("--bis") ?? "8"), Console.Out); return 0;   // LAWINEN L4
         case "begleiter": MountainMaster.Tests.Gefahren.LawinenflaecheTests.Begleiter(int.Parse(Option("--zahl") ?? "2000"), Console.Out); return 0;   // LAWINEN L5
         case "lawinenlage": MountainMaster.Tests.Eichen.Lawinenlage.Lauf(Option("--nur") ?? "everest,k2,broadpeak,annapurna,nordwand7,montblanc", int.Parse(Option("--welten") ?? "10"), Console.Out); return 0;   // LAWINEN
+        case "abstieg": MountainMaster.Tests.Bewegung.Abstiegszeiger.Zeige(args[1], args[2], Console.Out); return 0;
+        case "enden-alle": MountainMaster.Tests.Bewegung.Abstiegszeiger.Enden(Console.Out); return 0;
+        case "neue-linien": MountainMaster.Tests.Bewegung.Linienprobe.Lauf(int.Parse(Option("--berge") ?? "30"), int.Parse(Option("--je") ?? "11"), Console.Out); return 0;
+        case "ohne-ort": MountainMaster.Tests.Bewegung.Abstiegszeiger.OhneOrt(Console.Out); return 0;
+        case "abstiege": MountainMaster.Tests.Bewegung.Abstiegsprobe.Lauf(Option("--nur") ?? "", int.Parse(Option("--jahr") ?? "2020"), Console.Out); return 0;   // der Weg hinunter für jede Route, FIX-13
         case "stufen": MountainMaster.Tests.Entscheiden.Umkehrtouren.Stufen(Console.Out, Option("--nur") ?? ""); return 0;   // P334, Auftrag S4.1
         case "linien": MountainMaster.Tests.Linien.Linienversuch.Zeige(args[1], Console.Out); return 0;   // zum Ansehen, S4.3
         case "enden": MountainMaster.Tests.Linien.Linienversuch.Enden(args[1], Console.Out); return 0;   // zum Ansehen, S4.5b
@@ -49,7 +54,7 @@ try
         case "abenteuer": if (args.Contains("--klima")) return MountainMaster.Tests.Abenteuer.Abenteuerlauf.Klima(Console.Out); if (args.Contains("--saetze")) return MountainMaster.Tests.Abenteuer.Abenteuerlauf.Saetze(Console.Out, int.Parse(Option("--zahl") ?? "20")); return MountainMaster.Tests.Abenteuer.Abenteuerlauf.Befehl(Console.Out, Option("--nur") ?? "", int.Parse(Option("--zahl") ?? "200"), int.Parse(Option("--koennen") ?? "0"), Option("--saat") is string abs ? int.Parse(abs) : null, args.Contains("--text"), args.Contains("--genau"));   // S8.1
         case "ganze-abenteuer": return MountainMaster.Tests.GanzeTour.Abenteuer(int.Parse(Option("--ab") ?? "0"), int.Parse(Option("--zahl") ?? "20"), Option("--nur"), Console.Out) == 0 ? 0 : 1;   // ganze Abenteuer über die Brücke, S8.2
         case "relief": return MountainMaster.Tests.Abenteuer.Reliefprobe.Lauf(args[1], Console.Out);   // Reliefkarten der Abenteuer, S8.2
-        case "etappen": return MountainMaster.Tests.Karriere.Fern.Blattschreiber.Lauf(args.Length > 1 && !args[1].StartsWith("--") ? args[1] : "alle", Option("--nach"), args.Contains("--ohne-linien"), Console.Out, args.Contains("--neue"), args.Contains("--blicke"));   // Etappenblätter schreiben, WM-E
+        case "etappen": return MountainMaster.Tests.Karriere.Fern.Blattschreiber.Lauf(args.Length > 1 && !args[1].StartsWith("--") ? args[1] : "alle", Option("--nach"), args.Contains("--ohne-linien"), Console.Out, args.Contains("--neue"), args.Contains("--blicke"), args.Contains("--wege"));   // Etappenblätter schreiben, WM-E
         case "blatt": MountainMaster.Tests.Karriere.Fern.Blattschreiber.Zeige(args[1], Console.Out); return 0;
         case "fern": if (args.Contains("--wetter")) { MountainMaster.Tests.Karriere.Fern.Fernwelt.Wettertage(Console.Out); return 0; }
             if (args.Contains("--aufschlagen")) { MountainMaster.Tests.Karriere.Fern.Fernwelt.Aufschlagen(Console.Out); return 0; }

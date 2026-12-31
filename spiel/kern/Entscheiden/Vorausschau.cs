@@ -216,10 +216,10 @@ public sealed class Vorausschau
             else if (mitHaken) Pruefe(new Vorgehen { MitHaken = true, Nachziehen = nachziehen, NeueLinie = neuland, Gangart = Gangart.Normal });
             else
             {
-                if (technik != Technik.Gesichert || n < 2) Pruefe(new Vorgehen { Seil = Seilart.OhneSeil, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
+                bool amSeil = n == 1 && BleibtAmSeil(leute[0], st); if ((technik != Technik.Gesichert || n < 2) && !amSeil) Pruefe(new Vorgehen { Seil = Seilart.OhneSeil, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
                 if (n > 1 && technik != Technik.Gesichert && !(wie is not null && sturz < spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gleichzeitig, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
                 // Auch wer allein ist, sichert sich selbst, wenn er Seil und Haken dabeihat (P140). Vorher ging er alles ohne Seil, was nicht mit Haken ging (FIX-12)
-                if ((n > 1 || !leute[0].NurOhneSeil) && !(wie is not null && sturz < spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gesichert, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
+                if ((n > 1 || !leute[0].NurOhneSeil) && !(wie is not null && sturz < spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gesichert, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen }); if (amSeil && wie is null && !auchHaken) Pruefe(new Vorgehen { Seil = Seilart.OhneSeil, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
                 // Den Zweiten zu ziehen kostet 20 Minuten (P45). ANNAHME: Sie tun es, wenn sie dadurch im Mittel schneller oben sind
                 if (wie is { Seil: Seilart.Gesichert } && !abwaerts && n > 1 && b!.AmEnde < 1 - 1e-9 && U.FrageNurKlettern(leute, st, wie with { Ziehen = true }, tag, uhr, lauf) is { Hindernis: Hindernis.Keins } g && g.Stunden * b.AmEnde < b.Stunden * g.AmEnde) (wie, b) = (wie with { Ziehen = true }, g);
                 // Ohne den Schalter Frei: Geht es mit Haken schneller oder, wo frei nichts sicher ist, sicherer, nehmen sie Haken
@@ -261,6 +261,13 @@ public sealed class Vorausschau
         }
         return new Stellenblick(wie, seilen, b.Stunden, b.Fehlversuche, schlimm, sturz, draussen, energie, summe) { Droht = b.JeKletterer.MaxBy(x => x.Schlimm) };
     }
+
+    /// <summary>
+    /// Wer allein mit einem Seil unterwegs ist und nicht ohne Seil klettern will, sichert sich in steilem, schwerem Gelände immer selbst, auch wenn er sich sicher fühlt (FIX-13, Fund 4). Ohne Seil geht er dort nur, wo es anders gar nicht geht.
+    /// ANNAHME: Schwer ist es ab Wert 5, steil, wo auch abgeseilt würde.
+    /// </summary>
+    internal static bool BleibtAmSeil(Geher wer, Stelle st) => !wer.NurOhneSeil && st.Klettern && st.Wert >= AmSeilAb && st.ZumAbseilen && wer.Ausstattung.Hat(Teil.Seil);
+    private const int AmSeilAb = 5;
 
     /// <summary>Was ihnen droht, wenn sie so lange hierbleiben.</summary>
     public double[] Bleiben(IReadOnlyList<Mitglied> leute, int feld, DateTime wann, double stunden)

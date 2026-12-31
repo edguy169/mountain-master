@@ -76,7 +76,8 @@ public sealed partial class Bergtour
         if (Rettung?.Vorbei is not null) Findet(g, st);
         if (st.Pendel is { Zurueck: false }) Hinuebergependelt(g);
         g.Stelle++; g.OhneFortschritt = 0; g.Warten = 0; foreach (var s in g.Seile) { s.Drueber = false; s.Lauf = new Stellenlauf { UeberBoden = st.Klettern && s.Lauf.UeberBoden < 1000 ? s.Lauf.UeberBoden + Math.Abs(st.Hoehenmeter) : 1000 }; s.Fehlversuche = 0; }
-        if (st.Ort >= 0 && g.Stelle < g.Weg.Stellen.Count) { Melde(g, "berg.platz_erreicht", null, new object[] { st.Ort, Uhr(g) }); UeberGipfel(g, st.Ort); ImVorbeigehen(g); g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; }
+        // Der Platz, an dem sie gerade losgingen, zählt nicht als erreicht (FIX-13, Fund 113)
+        if (st.Ort >= 0 && g.Stelle < g.Weg.Stellen.Count && (g.Abwaerts || _g.Orte[st.Ort].Feld != Verlauf.Ausgangspunkt)) { Melde(g, "berg.platz_erreicht", null, new object[] { st.Ort, Uhr(g) }); UeberGipfel(g, st.Ort); ImVorbeigehen(g); g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; }
     }
 
     /// <summary>Nach jedem Abschnitt der Tour, also an jedem Platz, bekommen sie nebenbei mit, was man von dort sieht (P221). Auf fernen Touren gibt es keine Aussicht, das Blatt kennt nur die Route.</summary>
@@ -313,8 +314,8 @@ public sealed partial class Bergtour
             foreach (var l in g.Lebende.ToArray())
             {
                 // Reicht es nicht bis einen Tag nach dem geplanten Ende, gibt es halbe Rationen (P170)
-                double isst = _amAusgangspunkt ? 1 : V.L.RationJeTag(l.Rationen, 1, (g.Plan.StundenAb[Math.Min(g.Stelle, g.Plan.StundenAb.Length - 1)] + (g.Abwaerts ? 0 : g.PlanAb!.Stunden)) / 10, teilt); if (isst is > 0 and < 1 && !g.HalbeRationen) { g.HalbeRationen = true; Melde(g, "berg.halbe_rationen"); }
-                double ab = _amAusgangspunkt ? 0 : Math.Min(l.Rationen, V.L.Verbrauch(1, 1, isst, teilt)); if (_amAusgangspunkt) g.HalbeRationen = false; else if (l.Rationen <= 0) isst = 0; l.Rationen -= ab; int vorher = Verletzt(l.Koerper);
+                double isst = _amAusgangspunkt ? 1 : V.L.RationJeTag(l.Rationen, 1, (g.Plan.StundenAb[Math.Min(g.Stelle, g.Plan.StundenAb.Length - 1)] + (g.Abwaerts ? 0 : g.PlanAb!.Stunden)) / 10, teilt); double reicht = isst > 0 && !_amAusgangspunkt ? Math.Min(1, l.Rationen / V.L.Verbrauch(1, 1, isst, teilt)) : 1; if (isst is > 0 and < 1 && reicht >= 1 && !g.HalbeRationen) { g.HalbeRationen = true; Melde(g, "berg.halbe_rationen"); }
+                double ab = _amAusgangspunkt ? 0 : Math.Min(l.Rationen, V.L.Verbrauch(1, 1, isst, teilt)); if (_amAusgangspunkt) g.HalbeRationen = false; else if (l.Rationen <= 0) isst = 0; else isst *= reicht; l.Rationen -= ab; int vorher = Verletzt(l.Koerper);
                 // ANNAHME: Solange er Gas und Essen hat, hat er auch Wasser
                 if (l.Koerper.Flasche) Atemgeraet(g, l); int schon = Meldungen.Count;
                 _k.Tagesende(l.Koerper, new Tageslage(g.TagFertig, hoehe, Rationen: isst, Wasser: isst > 0 || _g.Z[g.Feld] < Math.Max(2500, _g.Schneegrenze)          /* unter der Schneegrenze gibt es Bäche und Tümpel, darüber muss man schmelzen (EICHEN-C) */, Bergtag: true), _w, Meldungen);

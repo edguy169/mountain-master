@@ -10709,6 +10709,26 @@
    "person": []
   },
   {
+   "nr": 546,
+   "regel": [
+    "P340",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Route ist weit unter dem Gipfel zu Ende, von dort gehen sie zu Fuß hinunter",
+   "auswahl": [],
+   "beispiel": "Die Route ist geklettert. Bis zum Gipfel wäre es noch weit, dorthin wolltet ihr nicht",
+   "kennung": "berg.route_fertig",
+   "gruppe": "Gipfel und Abstieg",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort",
+    "uhr"
+   ],
+   "person": []
+  },
+  {
    "nr": 432,
    "regel": [
     "P39",
@@ -10893,6 +10913,22 @@
    "werte": [
     "ort"
    ],
+   "person": []
+  },
+  {
+   "nr": 547,
+   "regel": [
+    "P323"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Abstieg endet in einem anderen Tal, an Straße oder Bahn, die Heimfahrt ist ein Satz",
+   "auswahl": [],
+   "beispiel": "Drüben seid ihr losgegangen, hier kommt ihr an. Irgendwer nimmt euch mit",
+   "kennung": "berg.unten_im_tal",
+   "gruppe": "Gipfel und Abstieg",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
    "person": []
   },
   {

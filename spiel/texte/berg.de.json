@@ -9,6 +9,17 @@
   "2": "Wieder unten im Lager. Für heute ist Schluss.",
   "3": "Das Lager ist erreicht, der Arbeitstag ist vorbei."
  },
+ "berg.route_fertig": {
+  "1": "Die Route ist geschafft. Der Gipfel liegt irgendwo weiter oben, und dorthin wollte heute keiner.",
+  "2": "Hier hört das Klettern auf. Bis zum Gipfel wäre es noch weit, das ist ein anderer Tag.",
+  "3": "Es ist {uhr}, und die letzte Seillänge liegt hinter dir. Du bist für die Route gekommen, und du hast sie.",
+  "4": "Kein Gipfel, aber die ganze Route. Du setzt dich hin, wo der Boden es zulässt, und ruhst dich aus."
+ },
+ "berg.unten_im_tal": {
+  "1": "Du bist unten, aber in einem anderen Tal als dem, in dem du losgegangen bist. Hier ist eine Straße, und irgendwer nimmt dich mit.",
+  "2": "Ein Weg, ein Zaun, eine Straße. Losgegangen bist du auf der anderen Seite. Die Rückfahrt ist lang, und du verschläfst das meiste.",
+  "3": "Der Weg endet an der Straße. Deine Sachen sind drüben, und dieses eine Mal muss keiner mehr laufen."
+ },
  "berg.pendel": {
   "1": "Über euch ist der Fels blank. Drüben, ein Stück tiefer, ist ein Riss. Bleibt nur das Seil und ein Anlauf quer über die Wand.",
   "2": "Keine Griffe, keine Risse, nichts. Aber dort drüben, weiter unten, geht es weiter. Mit dem Seil könnte man hinüberschwingen.",

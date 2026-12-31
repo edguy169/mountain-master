@@ -39,7 +39,7 @@ public sealed partial class Bergansicht
     /// <summary>Ja, wenn für diese Frage alles geladen ist und eine Antwort sofort geht.</summary>
     public bool Offen(Bergfrage q) => _welt is not null && ReferenceEquals(_welt, _kern.Welt) && Passt(q) && _figur == Figur(q);
 
-    private bool Passt(Bergfrage q) => _kern.Welt is { } w && w.Gelaende.Ordner == q.Gegend && w.Jahr.Jahr == q.Jahr;
+    private bool Passt(Bergfrage q) => _kern.Welt is { } w && w.Gelaende.Ordner == q.Gegend && w.Jahr.Jahr == q.Jahr && w.Zone == WeltAmBerg.ZoneFuer(w.Wetter, w.Gelaende, q.Ziel);
     private static string Figur(Bergfrage q) => $"{q.Wer}|{q.Kopf}|{q.Ziel}";
 
     /// <summary>Betritt die Gegend, wenn man noch nicht dort ist. Nur hier werden dafür Dateien gelesen.</summary>
@@ -54,7 +54,7 @@ public sealed partial class Bergansicht
             // Die alte Karte und die Zwischenstände des Ladens belegen sonst noch lange gut ein halbes Gigabyte. Aufgeräumt wird, wenn die Seite längst steht
             _ = Task.Delay(4000).ContinueWith(_ => GC.Collect(2, GCCollectionMode.Forced, blocking: false));
         }
-        if (!Passt(q)) _kern.BaueWelt(q.Jahr, q.Saat);
+        if (!Passt(q)) _kern.BaueWelt(q.Jahr, q.Saat, q.Ziel);
         if (!ReferenceEquals(_welt, _kern.Welt)) { _welt = _kern.Welt; _bilder.Clear(); VergissLinie(); Planer.Bild.Bereite(); }
         _figur = Figur(q);
         ZeigeBilder(q);

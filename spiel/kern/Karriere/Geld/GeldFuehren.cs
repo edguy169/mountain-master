@@ -57,7 +57,7 @@ public sealed partial class Geldthema
             {
                 if (Math.Abs(b.Breite - hier.Breite) > 3 || Geldregeln.Km(hier, (b.Breite, b.Laenge)) > km) continue;
                 int leicht = 99;
-                foreach (var w in K.Fern.Routen(b.Id)) if (w.Bekannt && w.Jahr < Startregeln.ErstesJahr && !w.InDerWand) leicht = Math.Min(leicht, Math.Max(w.Fels, w.Eis));
+                foreach (var w in K.Fern.Routen(b.Id)) if (w.Bekannt && w.Jahr < Startregeln.ErstesJahr && !w.InDerWand && !w.OhneGipfel) leicht = Math.Min(leicht, Math.Max(w.Fels, w.Eis));
                 if (leicht <= 6) l[Math.Max(1, leicht)].Add(b);
             }
         return _fuehrziele[ort] = l;

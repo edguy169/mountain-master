@@ -50,7 +50,7 @@ public sealed class Person
 }
 
 /// <summary>Was man tun kann. Nur, wofür Gelände, Ausrüstung, Leute und Zeit da sind.</summary>
-public enum Was : byte { Weiter, Schnell, Seil, Haken, Umweg, Warten, Biwak, Pause, Umkehren, Allein, Abstieg, Abseilen, Flasche, Suchen, Flicken, NachObenHeraus, Bleiben, Weiterarbeiten, HierSchlafen, Rufen }
+public enum Was : byte { Weiter, Schnell, Seil, Haken, Umweg, Warten, Biwak, Pause, Umkehren, Allein, Abstieg, Abseilen, Flasche, Suchen, Flicken, NachObenHeraus, Bleiben, Weiterarbeiten, HierSchlafen, Rufen, MitDenAnderen, Trennen }
 
 /// <summary>Was wäre, wenn: eine Möglichkeit, so wie sie sich einer vorstellt (P170). Die Werte füllt <see cref="Vorausschau"/> aus Gelände, Wetter und dem, was er weiß.</summary>
 public sealed record Moeglichkeit(Was Art)
@@ -83,6 +83,8 @@ public sealed record Moeglichkeit(Was Art)
     public bool WegWeit { get; init; }
     public bool ZumZiel { get; init; } = true;
     public bool Allein { get; init; }
+    /// <summary>Sind sie sich uneinig, steht hier, was diese Seite wirklich tun will (FIX-13, Fund 1).</summary>
+    public Was? Eigentlich { get; init; }
     /// <summary>Haken oder Flasche, obwohl er das nicht wollte (P126). Erst wenn alles andere über der Grenze liegt.</summary>
     public bool Stilbruch { get; init; }
     /// <summary>Dorthin kann keine Rettung kommen (P151).</summary>

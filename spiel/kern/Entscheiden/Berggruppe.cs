@@ -127,6 +127,7 @@ public sealed class Berggruppe
     public int[] Gewarnt { get; internal set; } = Array.Empty<int>();
     /// <summary>Wievielmal so lang wie das reine Klettern sie beim Losgehen bis oben gerechnet haben, mit Rasten und Nächten. 0 heißt, es gibt keinen Plan.</summary>
     internal double PlanMal; internal bool ZuLangsam, WetterGewarnt;
+    internal bool KollapsGefragt;               // ist er schon gefragt worden, bevor sie acht Stunden liegen bleiben (FIX-13, Fund 23)
     internal int Zusammengebrochen;              // so oft hintereinander ging gar nichts mehr
     internal int OhneFortschritt;                // Entscheidungen, seit es das letzte Mal weiterging
     /// <summary>Wer Hilfe braucht, wenn die Gruppe nicht mehr weiterkommt.</summary>
@@ -151,6 +152,8 @@ public sealed class Berggruppe
     public bool Gipfeltag { get; init; }
     /// <summary>Sie sind nicht mehr auf der Linie. Ob sie es schon gemerkt haben, steht daneben (P170, Den Weg wiederfinden).</summary>
     internal bool Verirrt, VerirrtGemerkt, HalbeRationen;
+    /// <summary>Sind die Nächte geplant? Entscheidet der Spieler selbst, erst wenn er sie seiner Figur überlässt (FIX-13, Fund 10). Über die Gründe aus <see cref="Bergtour"/>.Aus wird er einmal gefragt (Fund 38).</summary>
+    internal bool NaechteGeplant, AusGefragt;
     /// <summary>Beim Speichern war eine Frage offen. Nach dem Laden kommt genau sie wieder, ohne dass vorher noch einmal gewürfelt wird.</summary>
     internal bool FrageOffen, NotfrageOffen;
     /// <summary>Wissen sie, dass sie sich verirrt haben?</summary>

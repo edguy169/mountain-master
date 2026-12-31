@@ -93,7 +93,8 @@ public sealed class Beobachter
         {
             var (d, h) = wann is { } z ? Vorausschau.Zeit(z) : (tag, uhr); var p = wen is { } b ? new[] { wer!.Value, b } : wer is { } a ? new[] { a } : null; aus.Add(new(Bergereignis.Neu(kennung, d, h, wo ?? feld, p, werte, bemerkt: g.Leute.Select(l => l.Nummer).ToArray()), zustand, unterkunft));
         }
-        var tour = _t.Ereignisse.Where(e => e.Bemerkt is null || e.Bemerkt.Contains(_spieler)).ToArray(); _t.Ereignisse.Clear(); var meldungen = _t.Meldungen.Where(m => leute.ContainsKey(m.Kletterer)).ToArray(); _t.Meldungen.Clear();
+        var tour = _t.Ereignisse.Where(e => e.Bemerkt is null || e.Bemerkt.Contains(_spieler)).OrderBy(e => e.Tag).ThenBy(e => e.Uhr).ToArray();      // nach einer Teilung rechnet erst die eine, dann die andere Gruppe (FIX-13, Fund 108)
+        _t.Ereignisse.Clear(); var meldungen = _t.Meldungen.Where(m => leute.ContainsKey(m.Kletterer)).ToArray(); _t.Meldungen.Clear();
         var unfaelle = _unfaelle.ToArray(); _unfaelle.Clear(); var beraten = _beratungen.ToArray(); _beratungen.Clear(); Beraten.AddRange(beraten);
 
         // 1 Was die Tour selbst meldet, genauer gesagt, wo es geht
@@ -114,12 +115,13 @@ public sealed class Beobachter
                 case "berg.platz_erreicht" when Markant(e.Werte[0]) is var (allein, eigen) && (allein || eigen): if (!allein) aus.Add(new(e)); Statt("berg.markante_stelle", null, new[] { e.Werte[0] }); break;
                 case "berg.zurueck" when _t.Verlauf.Stuecke.Count == 0: break;               // sie sind gar nicht erst losgegangen
                 case "berg.zurueck" when g.Leute.Any(l => !l.Lebt) || _t.Verlauf.Teilnehmer.Count > g.Leute.Count && _t.Gruppen.Any(x => x != g && x.Stand is Gruppenstand.BrauchtHilfe or Gruppenstand.AlleTot or Gruppenstand.SitztFest): Statt("berg.zurueck_ohne", null, new[] { e.Werte[0] }); break;
+                case "berg.zurueck" when !g.Werktag && (g.Daheim >= 0 ? g.Daheim : g.Weg.Stellen[^1].FeldBis) != _t.Verlauf.Ausgangspunkt: Statt("berg.unten_im_tal"); Statt("berg.tour_zu_ende"); break;      // drüben im Tal, die Heimfahrt ist ein Satz
                 case "berg.zurueck": aus.Add(new(e)); Statt(g.Werktag ? "berg.tag_zu_ende" : "berg.tour_zu_ende"); break;
                 case "berg.wetter_besser" when vor.Wetter == Bergwetter.Sturm: Statt("berg.sturm_vorbei"); break;
                 case "berg.wetter_besser" when vor.Wetter == Bergwetter.Nebel: Statt("berg.sicht_frei"); break;
                 case "berg.biwak_im_seil": aus.Add(new(e, null, Bett(g))); break;
                 case "berg.gipfel": aus.Add(new(e)); Oben(g, Statt); break;
-                case "berg.route_zu_ende": aus.Add(new(e)); if (g.Lebende.FirstOrDefault(l => l.Nummer != _spieler) is { } spricht) Statt("berg.gipfel_worte", spricht.Nummer); break;
+                case "berg.route_zu_ende" or "berg.route_fertig": aus.Add(new(e)); if (g.Lebende.FirstOrDefault(l => l.Nummer != _spieler) is { } spricht) Statt("berg.gipfel_worte", spricht.Nummer); break;
                 default: aus.Add(new(e)); break;
             }
         }
@@ -225,7 +227,7 @@ public sealed class Beobachter
 
     private static string? Will(Was w, bool abwaerts) => abwaerts && w is Was.Weiter or Was.Schnell or Was.Allein ? null : w switch { Was.Weiter or Was.Schnell or Was.Allein => "berg.will_weiter", Was.Umkehren => "berg.will_umkehren", Was.Warten => "berg.will_warten", Was.Biwak => "berg.will_biwakieren", Was.Umweg => "berg.will_umweg", Was.Haken => "berg.will_haken", _ => null };
     /// <summary>Als Ereignis, was jemand will, null wenn es nichts zu sagen gibt.</summary>
-    internal static string? Wunsch(Moeglichkeit m, bool abwaerts) => Will(m.Art, abwaerts);
+    internal static string? Wunsch(Moeglichkeit m, bool abwaerts) => Will(m.Eigentlich ?? m.Art, abwaerts);
 
     private void Beratung(Beratung b, Neuheit neu)
     {

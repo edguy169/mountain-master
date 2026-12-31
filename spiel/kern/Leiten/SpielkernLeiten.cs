@@ -78,7 +78,7 @@ public sealed partial class Spielkern
             if (kurz <= SeileSparen * lang || kurz <= lang && mit.Chance <= SeileSicherer * ohne.Chance) plan = plan with { Gipfelseile = true };
         }
         // Wer schnell gehen kann und will, plant sein oberstes Lager ein Stück tiefer und geht den letzten Tag in einem Zug (Punkt 21). Vorsichtige tun das nie
-        if (lagerFelder is null && !flaschen && hochtraeger.Count == 0 && leute.Count <= Expeditionsplaner.KleinBis && plan.Lager.Count >= 2 && leute.All(l => !l.Spieler) && !chef.Wesen.Hat(Wesen.Vorsichtig)) plan = MitSchnellemZug(plan) ?? plan;
+        if (lagerFelder is null && !flaschen && hochtraeger.Count == 0 && leute.Count <= Expeditionsplaner.KleinBis && plan.Lager.Count >= 2 && !chef.Wesen.Hat(Wesen.Vorsichtig)) plan = MitSchnellemZug(plan) ?? plan;
         karte.Setze(plan.Lager.Select(l => karte.Stellen[l.Platz]).ToArray()); karte.Umgangen = linie.Verschoben ? linie.Felder.ToArray() : null; return new(plan, karte, linie);
         Expeditionsplan? MitSchnellemZug(Expeditionsplan voll)
         {
@@ -105,9 +105,9 @@ public sealed partial class Spielkern
     /// <summary>Zwei gewöhnliche Leute mit Ausdauer 5, die an der schwersten Stelle nicht scheitern und an die Höhe gewöhnt sind, denn die Runden dafür plant der Leiter eigens (P173). Ihre Zeiten sind die der Etappen.</summary>
     private Expeditionskarte Karte(Weg weg, IReadOnlyList<int>? lager = null, Linie? linie = null, (int Fels, int Eis, int Hoehe) koennen = default)
     {
-        int schwer = Math.Clamp(weg.Stellen.Max(s => s.Wert), 5, 10), fels = Math.Max(schwer, koennen.Fels), eis = Math.Max(schwer, koennen.Eis); var teile = new[] { Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, Teil.Steigklemmen, Teil.Trittleitern };
+        weg = BisOben(weg); int schwer = Math.Clamp(weg.Stellen.Max(s => s.Wert), 5, 10), fels = Math.Max(schwer, koennen.Fels), eis = Math.Max(schwer, koennen.Eis); var teile = new[] { Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, Teil.Steigklemmen, Teil.Trittleitern };
         Mitglied[] Zwei(int ab, bool luft) => Enumerable.Range(ab, 2).Select(i => { var kl = new Kletterer { Nummer = -100 - i, Geburtstag = new DateOnly(Welt!.Jahr.Jahr - 28, 1, 1), Koennen = Enumerable.Range(0, 10).Select(f => (Faehigkeit)f == Faehigkeit.Fels ? (byte)fels : (Faehigkeit)f == Faehigkeit.Eis ? (byte)eis : (Faehigkeit)f == Faehigkeit.Hoehe ? (byte)Math.Max(5, koennen.Hoehe) : (byte)5).ToArray() }; var ko = new Koerper(kl, Koerperregeln) { Anpassung = Koerperregeln.AngepasstBis }; if (luft) { ko.Sauerstoff.Lade(); ko.Flasche = true; } return new Mitglied(new Geher(kl, ko, Ausstattung.Neueste(Welt!.Jahr, teile)) { KenntWeg = true }, Wesen.Keines); }).ToArray();
-        return new Expeditionskarte(Vorausschau, weg, Zwei(0, false), Zwei(2, true), lager) { Koennen = (fels, eis, koennen.Hoehe), RutschtMal = Expeditionsplaner.Aufbau.Rutscht, RutschtVorsprung = Expeditionsplaner.Aufbau.RutschtVorsprung, FixseilSturz = Expeditionsplaner.Aufbau.FixseilSturz, Aufbruch = (h, gefroren) => Math.Max(0, Leiterregeln.Aufbruch(_gewoehnlich, h, gefroren) ?? 0), Buch = () => Lagerbuch, Aussichten = linie is null ? null : (m, tag) => Aussicht(m, linie, linie.Start, tag) };
+        return new Expeditionskarte(Vorausschau, weg, Zwei(0, false), Zwei(2, true), lager) { OhneGipfel = GipfelVon(weg) < 0, Koennen = (fels, eis, koennen.Hoehe), RutschtMal = Expeditionsplaner.Aufbau.Rutscht, RutschtVorsprung = Expeditionsplaner.Aufbau.RutschtVorsprung, FixseilSturz = Expeditionsplaner.Aufbau.FixseilSturz, Aufbruch = (h, gefroren) => Math.Max(0, Leiterregeln.Aufbruch(_gewoehnlich, h, gefroren) ?? 0), Buch = () => Lagerbuch, Aussichten = linie is null ? null : (m, tag) => Aussicht(m, linie, linie.Start, tag) };
     }
 
     // ---- Die laufende Expedition ---------------------------------------------------------------------------------------------------------------------

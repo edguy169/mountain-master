@@ -136,7 +136,7 @@ public sealed partial class Spielwerte
     /// <summary>Alle stehen unten, fertig zum Losgehen. Hinunter geht es auf demselben Weg oder am Seil.</summary>
     private void StelleLehrtour(double uhr)
     {
-        var l = Lehre!; var linie = _kern.Ansicht.LinieAus(Planlinie); var auf = linie.Weg(_kern.Gelaende!, _kern.Unterwegs.Regeln, false, _kern.Welt!.Jahr.Steht); var ab = l.Plan.Abseilen ? auf.Abgeseilt() : auf.Hinunter(); var g = _kern.Gelaende!; int gipfel = g.OrteAmFeld(linie.Ziel).FirstOrDefault(o => g.Orte[o].Art == "gipfel", -1);
+        var l = Lehre!; var linie = _kern.Ansicht.LinieAus(Planlinie); var auf = linie.Weg(_kern.Gelaende!, _kern.Unterwegs.Regeln, false, _kern.Welt!.Jahr.Steht); var ab = l.Plan.Abseilen ? auf.Abgeseilt() : auf.Hinunter(); var g = _kern.Gelaende!; int gipfel = _kern.GipfelVon(auf);
         var gr = _kern.StelleGruppe(Gepackt(), _t.Ich, auf, ab, _t.Beginn, false, false, true, uhr); var tour = _kern.NeueTour(new Tourverlauf { Gegend = _z.Gebiet, Beginn = _t.Beginn, BeginnUhr = uhr, Ausgangspunkt = linie.Start, Geplant = _z.Stil, FreiGeplant = false, Zielgipfel = gipfel < 0 ? null : gipfel, Ziellinie = linie.Route?.Id });
         l.Haenge(); tour.Beginne(gr); if (l.Plan.Selbst) tour.Spielweise = Entscheiden.Spielweise.Selbst; l.Haenge();
     }
