@@ -37,7 +37,7 @@ public sealed partial class Spielkern
     /// <param name="linie">Vom Basislager bis zum Gipfel.</param>
     /// <param name="hochtraeger">Nummern derer, die als Hochträger mitgehen.</param>
     /// <param name="zufall">Von -1 bis 1, wie weit er sich bei den Tagen verschätzt.</param>
-    public Expeditionsvorhaben? PlaneExpedition(int leiter, IReadOnlyList<Mitglied> leute, IReadOnlySet<int> hochtraeger, Linie linie, DateOnly beginn, bool flaschen = false, Reserve? reserve = null, Lagerzahl? zahl = null, int mehrRunden = 0, double zufall = 0, bool nurDieExpedition = false)
+    public Expeditionsvorhaben? PlaneExpedition(int leiter, IReadOnlyList<Mitglied> leute, IReadOnlySet<int> hochtraeger, Linie linie, DateOnly beginn, bool flaschen = false, Reserve? reserve = null, Lagerzahl? zahl = null, int mehrRunden = 0, double zufall = 0, bool nurDieExpedition = false, IReadOnlyList<int>? lagerFelder = null)
     {
         var v = Vorausschau; var g = Gelaende!; var chef = leute.First(l => l.Nummer == leiter); var wann = beginn.ToDateTime(new TimeOnly(9, 0)); int tag = Wetter.TagNr(beginn); linie = UmGefahrHerum(linie, chef, tag); var weg = linie.Weg(g, Unterwegs.Regeln, false, Welt!.Jahr.Steht); var karte = Karte(weg, linie: linie, koennen: Koennen(leute.Where(l => !hochtraeger.Contains(l.Nummer))));
         // Hält der Leiter es ohne Flasche für unmöglich, denkt er nicht einmal darüber nach und plant mit (P195)
@@ -78,7 +78,7 @@ public sealed partial class Spielkern
             if (kurz <= SeileSparen * lang || kurz <= lang && mit.Chance <= SeileSicherer * ohne.Chance) plan = plan with { Gipfelseile = true };
         }
         // Wer schnell gehen kann und will, plant sein oberstes Lager ein Stück tiefer und geht den letzten Tag in einem Zug (Punkt 21). Vorsichtige tun das nie
-        if (!flaschen && hochtraeger.Count == 0 && leute.Count <= Expeditionsplaner.KleinBis && plan.Lager.Count >= 2 && leute.All(l => !l.Spieler) && !chef.Wesen.Hat(Wesen.Vorsichtig)) plan = MitSchnellemZug(plan) ?? plan;
+        if (lagerFelder is null && !flaschen && hochtraeger.Count == 0 && leute.Count <= Expeditionsplaner.KleinBis && plan.Lager.Count >= 2 && leute.All(l => !l.Spieler) && !chef.Wesen.Hat(Wesen.Vorsichtig)) plan = MitSchnellemZug(plan) ?? plan;
         karte.Setze(plan.Lager.Select(l => karte.Stellen[l.Platz]).ToArray()); karte.Umgangen = linie.Verschoben ? linie.Felder.ToArray() : null; return new(plan, karte, linie);
         Expeditionsplan? MitSchnellemZug(Expeditionsplan voll)
         {
@@ -96,7 +96,7 @@ public sealed partial class Spielkern
                 for (int i = 0; i < war.Length; i++) (leute[i].Koerper.Anpassung, leute[i].Koerper.Energie) = war[i]; return ja;
             }
         }
-        Expeditionsplan? Suche(double? gipfeltag) { double ruhigVorher = ruhig; Expeditionsplan? plan = null, nie = null; foreach (bool kraft in new[] { true, false }) { foreach (double notfalls in Lagerplaner.NotfallsGefahr.Prepend(ruhig)) { ruhig = notfalls; foreach (bool seile in gipfeltag is null ? new[] { false, true } : new[] { false }) { foreach (double langsam in leute.Select(l => (double)l.Wer[Faehigkeit.Ausdauer]).Distinct().Order()) if ((plan = Expeditionsplaner.Plane(chef.Jetzt(wann), team, karte.Profil(langsam, beginn, flaschen, sicher, grau, leute.Where(l => !hochtraeger.Contains(l.Nummer)).Min(l => (double)l.Wer[Faehigkeit.Ausdauer]), Traegt, kraft ? Gipfelkraft : null, kraft ? Angriff : null, seile) with { GipfeltagHoechstens = gipfeltag }, beginn.Year, flaschen, zufall: zufall, reserve: reserve, zahl: zahl, mehrRunden: mehrRunden, nurDieExpedition: nurDieExpedition)) is not null) break; if (plan is not null && plan.Aufbau.Mitte >= Aufbauplaner.Nie) { nie ??= plan with { Gipfelseile = seile }; plan = null; } if (plan is not null) { plan = plan with { Gipfelseile = seile }; break; } } if (plan is not null) break; } if (plan is not null) break; } if (plan is null) ruhig = ruhigVorher; return plan ?? nie; }
+        Expeditionsplan? Suche(double? gipfeltag) { double ruhigVorher = ruhig; Expeditionsplan? plan = null, nie = null; foreach (bool kraft in new[] { true, false }) { foreach (double notfalls in Lagerplaner.NotfallsGefahr.Prepend(ruhig)) { ruhig = notfalls; foreach (bool seile in gipfeltag is null ? new[] { false, true } : new[] { false }) { foreach (double langsam in leute.Select(l => (double)l.Wer[Faehigkeit.Ausdauer]).Distinct().Order()) if ((plan = Expeditionsplaner.Plane(chef.Jetzt(wann), team, karte.Profil(langsam, beginn, flaschen, sicher, grau, leute.Where(l => !hochtraeger.Contains(l.Nummer)).Min(l => (double)l.Wer[Faehigkeit.Ausdauer]), Traegt, kraft ? Gipfelkraft : null, kraft ? Angriff : null, seile) with { GipfeltagHoechstens = gipfeltag }, beginn.Year, flaschen, zufall: zufall, reserve: reserve, zahl: zahl, mehrRunden: mehrRunden, nurDieExpedition: nurDieExpedition, felderFest: lagerFelder)) is not null) break; if (plan is not null && plan.Aufbau.Mitte >= Aufbauplaner.Nie) { nie ??= plan with { Gipfelseile = seile }; plan = null; } if (plan is not null) { plan = plan with { Gipfelseile = seile }; break; } } if (plan is not null) break; } if (plan is not null) break; } if (plan is null) ruhig = ruhigVorher; return plan ?? nie; }
     }
 
     private static readonly Person _gewoehnlich = new(Enumerable.Repeat(5.0, 10).ToArray());
@@ -178,6 +178,16 @@ public sealed partial class Spielkern
         var leute = x.Da.Select(l => l.M).ToArray(); var ht = x.Da.Where(l => l.Hochtraeger).Select(l => l.Nummer).ToHashSet(); if (PlaneExpedition(x.Leiter, leute, ht, linie, x.Heute, x.Plan.Flaschen, x.Plan.Reserve) is not { } v) return false; var (neu, rekord) = WasNeuWaere(v.Linie, x.Plan.Flaschen, x.Heute.AddDays((int)v.Plan.Tage));
         x.Umstellen(new Routenplan(v.Plan, v.Karte, l => { (_expeditionskarte, _expeditionslinie) = (v.Karte, v.Linie); return FeldVon(v.Karte, l); }, 0, 0, neu, rekord)); return true;
     }
+
+    /// <summary>Der Spieler setzt die Lager selbst (SPIELTEST-2, Punkt 7). Was schon steht, bleibt. Falsch, wenn es so keinen Plan gibt.</summary>
+    public bool BaueLager(Expedition x, IReadOnlyList<int> felder)
+    {
+        if (_expeditionslinie is not { } linie) return false; var leute = x.Da.Select(l => l.M).ToArray(); var ht = x.Da.Where(l => l.Hochtraeger).Select(l => l.Nummer).ToHashSet();
+        if (PlaneExpedition(x.Leiter, leute, ht, linie, x.Heute, x.Plan.Flaschen, x.Plan.Reserve, lagerFelder: felder) is not { } v) return false;
+        x.Umstellen(new Routenplan(v.Plan, v.Karte, l => { (_expeditionskarte, _expeditionslinie) = (v.Karte, v.Linie); return FeldVon(v.Karte, l); }, 0, 0, x.Neuland, x.Rekord)); x.Nachfuellen(); return true;
+    }
+    /// <summary>Wo auf der Linie der Expedition ein Zelt stehen kann, vom Berg aus gesehen der Reihe nach.</summary>
+    public IReadOnlyList<int> Zeltplaetze => _expeditionskarte?.Zeltplaetze() ?? (IReadOnlyList<int>)Array.Empty<int>();
 
     // ---- Wer mit dem Spieler geht, wird Feld für Feld gerechnet (P117, P222) ------------------------------------------------------------------------------------
 

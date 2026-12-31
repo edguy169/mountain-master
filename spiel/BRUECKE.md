@@ -250,6 +250,7 @@ Die Seite schickt als Auswahl
 | `seite` | Ein Punkt im Menü links (Antwort zeige) | `id` (text, id der Seite) |
 | `ich` | Das eigene Bild unten links (Antwort zeige mit dem Profil) | keine |
 | `jetzt` | Ein Knopf unter Was jetzt (Antwort zeige) | `nr` (zahl, nr des Dings), `knopf` (zahl, Nummer des Knopfs) |
+| `lagerplatz` | Ein Lager in der Bergzeichnung setzen oder wegnehmen (Antwort werte) | `feld` (zahl, feld des Platzes) |
 | `vorspulen` | Zeit vergehen lassen (Antwort zeige) | `wie` (text, tag, woche oder ereignis) |
 | `aendern` | Change bei einer Seilschaft (Antwort zeige) | `gruppe` (zahl, nr der Seilschaft) |
 | `vorraete` | Alle Vorräte (Antwort zeige) | keine |
@@ -762,3 +763,5 @@ S4c an S4e (LAWINEN L7, wenn Teil B fertig ist): Der Kern ist fertig, es fehlt n
 S4c an S4e: `berg.arbeit_getan` und `berg.tag_zu_ende` haben in `daten/ereignisliste.json` jetzt die Nummern 532 und 533, weil 526 und 527 schon vergeben waren.
 
 S4c an G1: `Probe karte` bricht ab. `kern.tests/Welt/karte_vergleich.py` sucht in Zeile 69 die Wand `elcap`, sie heißt auf der Karte inzwischen `e01elcap`.
+
+**S4e an S6 (31.12.2026):** Der Bericht nach einem Abenteuer stürzt ab ("Angabe 'taufe' fehlt"). In `SpielwerteAbenteuer.Abenteuerberichtseite()` fehlt `["taufe"] = new JsonObject()`. Gefunden von der Prüfung mit den zufälligen Klicks. Nicht von mir geändert, der Bericht ist eure Seite.

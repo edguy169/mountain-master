@@ -104,6 +104,7 @@ public sealed partial class Expedition
     /// <summary>
     /// Ab heute gilt ein anderer Plan, etwa eine andere Linie oder andere Lager. Was auf der neuen Linie schon steht, bleibt stehen. Wer in einem Lager sitzt, das nicht mehr gebraucht wird, geht ins nächste darunter, das bleibt, oder ganz hinunter.
     /// </summary>
+    public void Nachfuellen() { if (Heute == Beginn) Lager[0].MaterialKg = Math.Max(Lager[0].MaterialKg, Plan.Bedarf.Sum(b => b.MaterialKg) * 1.5); }
     public void Umstellen(Routenplan neu)
     {
         Berg = neu.Berg; var plan = MitNotflaschen(MitWegflaschen(MitZelten(neu.Plan))); var alt = Lager.ToArray(); Lager.Clear(); Lager.Add(alt[0]);
@@ -180,6 +181,8 @@ public sealed partial class Expedition
     private double Wegtag(Expeditionsteilnehmer t, int bis) { var b = Berg.Etappe(bis - 1, Heute, false); return Math.Min(1, 6 / (b.Auf(Tempo(t)) * 1.17 + b.Ab(Tempo(t)))); }
     /// <summary>Oben weitergearbeitet: nur für die eigene Gruppe, wenn der Spieler sie selbst geführt hat (SPIELTEST-2, Punkt 34).</summary>
     public bool Uebernachtet;
+    /// <summary>So viele Runden zum Anpassen will der Leiter, null heißt so viele, wie jeder braucht.</summary>
+    public int? Rundenwunsch { get; set; }
     public bool Mehrgemacht { get; set; }
     /// <summary>Ein Arbeitstag am Weg hat sechs Stunden (P98).</summary>
     private const double Arbeitsstunden = 6;
@@ -233,7 +236,9 @@ public sealed partial class Expedition
     /// <summary>Müsste er sich noch weiter anpassen, um beim Gipfelgang gesund zu bleiben?</summary>
     private bool BrauchtRunde(Expeditionsteilnehmer t)
     {
-        if (t.BleibtUnten || t.Runden >= 7 || Letztes == 0) return false; if (HoeheVon(Letztes) - t.M.Koerper.Anpassung >= P.Aufbau.NichtUeber && P.Hoehe.Ziele(Plan.Basis, Plan.Hoehen).Count > t.Runden) return true;       // so kann er oben nicht einmal arbeiten
+        if (t.BleibtUnten || t.Runden >= 7 || Letztes == 0) return false; if (HoeheVon(Letztes) - t.M.Koerper.Anpassung >= P.Aufbau.NichtUeber && P.Hoehe.Ziele(Plan.Basis, Plan.Hoehen).Count > t.Runden) return true;
+        // Der Leiter kann die Zahl der Runden selbst bestimmen, nur was sein muss, bleibt (SPIELTEST-2, Punkt 7)
+        if (Rundenwunsch is { } wunsch) return t.Runden < wunsch && P.Hoehe.Ziele(Plan.Basis, Plan.Hoehen).Count > 0;       // so kann er oben nicht einmal arbeiten
         return !t.Hochtraeger && !t.WarOben && P.Hoehe.BeimGipfel(t.M.Koerper, Plan.Basis, Plan.Hoehen) >= 46;
     }
 

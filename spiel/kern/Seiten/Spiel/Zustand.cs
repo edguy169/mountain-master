@@ -106,6 +106,8 @@ public sealed class Tourstand
     public bool Erkundet { get; set; }
     /// <summary>Was der letzte Tag am Berg gebracht hat, in ganzen Sätzen, und bis wohin die Seile vorher hingen (SPIELTEST-2, Punkt 14).</summary>
     public List<string> Abend { get; set; } = new();
+    /// <summary>Der Spieler setzt gerade die Lager in der Bergzeichnung.</summary>
+    public bool Lagerwahl { get; set; }
     public int SeileVorher { get; set; } = -1;
     /// <summary>So viele Tage haben sie diese Route am Seil eingeübt (P71).</summary>
     public int Geuebt { get; set; }

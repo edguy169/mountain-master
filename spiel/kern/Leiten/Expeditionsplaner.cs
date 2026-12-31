@@ -65,13 +65,20 @@ public sealed class Expeditionsplaner
     /// <param name="zahl">Wenige, normal oder viele Lager, null lässt den Leiter wählen.</param>
     /// <param name="mehrRunden">Der Spieler will so viele Runden mehr oder weniger, als vorgeschlagen.</param>
     /// <param name="nurDieExpedition">Er plant nur oder leitet für Verein oder Staat, dann nimmt er die Besten (P236).</param>
-    public Expeditionsplan? Plane(Person leiter, IReadOnlyList<Expeditionsmitglied> leute, Bergprofil berg, int jahr, bool flaschen, double flascheKg = 6, double zufall = 0, Reserve? reserve = null, Lagerzahl? zahl = null, int mehrRunden = 0, bool nurDieExpedition = false)
+    public Expeditionsplan? Plane(Person leiter, IReadOnlyList<Expeditionsmitglied> leute, Bergprofil berg, int jahr, bool flaschen, double flascheKg = 6, double zufall = 0, Reserve? reserve = null, Lagerzahl? zahl = null, int mehrRunden = 0, bool nurDieExpedition = false, IReadOnlyList<int>? felderFest = null)
     {
         var r = reserve ?? Charakter(leiter); double anteil = Lager.ReserveAnteil(r, leiter.Wesen.Hat(Wesen.Stur)); int team = leute.Count; double kraft = leute.Average(l => (double)l.Wer[Faehigkeit.Kraft]), pech = Pech(leiter[Faehigkeit.Fuehrung]);
         // Ein kleines Team ohne Hochträger und ohne Flaschen zieht zusammen hinauf, wie im Alpinstil, solange oben keine Kletterstelle alle warten lässt (EICHEN-C, ANNAHME: bis sechs Leute)
         bool zusammen = !flaschen && team <= KleinBis && leute.All(l => !l.Hochtraeger) && berg.Oben != Gipfelgelaende.SteilOderUnbekannt;
         var plaene = new List<(Lagerzahl Zahl, List<Geplant> L, int Gross, double Tage)>();
-        foreach (var z in zahl is { } fest ? new[] { fest } : Enum.GetValues<Lagerzahl>())
+        // Der Spieler hat die Lager selbst gesetzt (SPIELTEST-2, Punkt 7). Dann rechnet der Planer nur noch, was das kostet
+        if (felderFest is not null)
+        {
+            var plaetze = Enumerable.Range(1, Math.Max(0, berg.Plaetze.Count - 1)).Where(i => felderFest.Contains(berg.Plaetze[i].Feld)).DistinctBy(i => berg.Plaetze[i].Feld).ToArray(); if (plaetze.Length == 0) return null;
+            var eigene = plaetze.Select((p, i) => new Geplant(p, berg.MitLast(i == 0 ? 0 : plaetze[i - 1], p), !berg.Plaetze[p].Sicher && berg.Plaetze[p].StufeMoeglich)).ToList(); int gross = Lager.GrossesLager(eigene, berg.Plaetze);
+            plaene.Add((zahl ?? Lagerzahl.Normal, eigene, gross, Tage(eigene, gross, 2).Mitte));
+        }
+        else foreach (var z in zahl is { } fest ? new[] { fest } : Enum.GetValues<Lagerzahl>())
         {
             var l = Lager.WaehleLager(berg.Plaetze, berg.MitLast, berg.GipfelUndZurueck, z, berg.AnEinemTag, berg.GipfelKraft, berg.Angriff, berg.GipfeltagHoechstens); if (l is null || plaene.Any(p => p.L.Count == l.Count)) continue;
             int gross = l.Count == 0 ? 0 : Lager.GrossesLager(l, berg.Plaetze); plaene.Add((z, l, gross, l.Count == 0 ? 1 : Tage(l, gross, 2).Mitte));

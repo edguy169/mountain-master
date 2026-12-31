@@ -80,19 +80,36 @@ public sealed partial class Spielwerte
 
     // ---- Warten, beobachten, erkunden, bevor es losgeht -------------------------------------------------------------------------------------------------------
 
-    private const int Los = 0, Warten = 1, Glas = 2, Zuschauen = 3, Erkunden = 4, Einueben = 5;
+    private const int Los = 0, Warten = 1, Glas = 2, Zuschauen = 3, Erkunden = 4, Einueben = 5, Anpassen = 6;
     private MountainMaster.Kern.Linien.Aussichtsplatz? Aussichtspunkt => Gruppe is { } g && g.Leute.First(l => l.Nummer == _t.Ich) is { Lebt: true } ich && g.Lebende.Count() > 1 ? _kern.Aussicht(ich, _kern.Ansicht.LinieAus(Planlinie), g.Feld, Tourtag).FirstOrDefault() : null;
     /// <summary>Was man am Ausgangspunkt tun kann. Was nichts bringt, steht nicht da.</summary>
     private List<int> Unten()
     {
-        var l = new List<int> { Los, Warten }; if (Gruppe is not { } g || _kern.Bergtour is not { } t) return l; if (Wandziel && GeuebtHier < 30) l.Add(Einueben); if (t.KannSpaehen(g) == Spaehgrund.Geht && g.Leute.First(x => x.Nummer == _t.Ich).Karte is { } k && _kern.Ansicht.LinieAus(Planlinie).Unbekannte(k) >= 0) l.Add(Glas); if (t.KannSpaehen(g, Spaehart.Zuschauen) == Spaehgrund.Geht) l.Add(Zuschauen); if (Aussichtspunkt is not null) l.Add(Erkunden); return l;
+        var l = new List<int> { Los, Warten }; if (Gruppe is not { } g || _kern.Bergtour is not { } t) return l; if (Anpassungsrunde() is not null) l.Add(Anpassen); if (Wandziel && GeuebtHier < 30) l.Add(Einueben); if (t.KannSpaehen(g) == Spaehgrund.Geht && g.Leute.First(x => x.Nummer == _t.Ich).Karte is { } k && _kern.Ansicht.LinieAus(Planlinie).Unbekannte(k) >= 0) l.Add(Glas); if (t.KannSpaehen(g, Spaehart.Zuschauen) == Spaehgrund.Geht) l.Add(Zuschauen); if (Aussichtspunkt is not null) l.Add(Erkunden); return l;
     }
-    private static readonly string[] Untentexte = { "seite.spiel_los", "seite.spiel_warten", "seite.spiel_fernglas", "seite.spiel_zuschauen", "seite.spiel_erkunden", "seite.spiel_einueben" };
+    private static readonly string[] Untentexte = { "seite.spiel_los", "seite.spiel_warten", "seite.spiel_fernglas", "seite.spiel_zuschauen", "seite.spiel_erkunden", "seite.spiel_einueben", "seite.spiel_anpassen" };
     private string Uebungsroute => Planlinie.Route ?? string.Join(',', Planlinie.Felder);
     private int GeuebtHier => _t.GeuebtRoute == Uebungsroute ? _t.Geuebt : 0;
     private void UebeEin()
     {
         if (GeuebtHier == 0 || Gruppe is not { } g) return; double punkte = _kern.Unterwegs.Regeln.Punkte.Geuebt(new Bewegung.Einuebung(GeuebtHier, true)); foreach (var l in g.Leute) l.Geher.Eingeuebt = Math.Max(l.Geher.Eingeuebt, punkte);
+    }
+    /// <summary>
+    /// Ohne Lager und Expedition passt man sich an, indem man eine Weile höher schläft (SPIELTEST-2, Punkt 7). Wie hoch, wie lang und ob es überhaupt nötig ist, rechnet derselbe Planer wie für die Expeditionen. Null, wenn es nichts bringt.
+    /// </summary>
+    private (double Hoehe, int Naechte, int Unten)? Anpassungsrunde()
+    {
+        if (Ex is not null || _t.OhneRoute || Gruppe is not { } g || _kern.Gelaende is not { } karte || g.Lebende.FirstOrDefault(l => l.Nummer == _t.Ich) is not { } ich) return null;
+        var planer = _kern.Expeditionsplaner.Hoehe; double basis = karte.Z[g.Feld], oben = karte.Z[_kern.Ansicht.LinieAus(Planlinie).Felder[^1]]; if (oben - ich.Koerper.Anpassung < _kern.Expeditionsplaner.Aufbau.NichtUeber) return null;
+        var stufen = new List<double>(); for (double h = Math.Max(basis, ich.Koerper.Anpassung) + planer.JeRunde; h < oben; h += planer.JeRunde) stufen.Add(h); stufen.Add(oben);
+        var plan = planer.Plane(ich.Wer, basis, stufen, angepasst: ich.Koerper.Anpassung); if (plan.Runden.Count == 0) return null; var r = plan.Runden[0];
+        double hoehe = Math.Min(stufen[r.Lager], planer.Hoechstens); return hoehe <= ich.Koerper.Anpassung ? null : (hoehe, r.Naechte, r.UntenTage);
+    }
+    private void PasseAn()
+    {
+        if (Anpassungsrunde() is not { } r || Gruppe is not { } g || _kern.Bergtour is not { } t) return; var tag = Tourtag; t.WarteUnten(g, r.Naechte + r.Unten);
+        foreach (var l in g.Lebende) for (int i = 0; i < r.Naechte; i++) _kern.Koerperregeln.TagNurHoehe(l.Koerper, r.Hoehe, r.Hoehe, false);
+        _t.Tagebuch.Add(new(tag, 12, T("seite.spiel_tag_angepasst", ("hoehe", Fmt.Meter(Math.Round(r.Hoehe / 10) * 10)))));
     }
     private string TuUnten(int was)
     {
@@ -101,6 +118,7 @@ public sealed partial class Spielwerte
         {
             case Los: return GehLos();
             case Warten: t.WarteUnten(g, 1); break;
+            case Anpassen: PasseAn(); break;
             case Glas: case Zuschauen: var (_, klar) = t.Spaehe(g, was == Glas ? Spaehart.Fernglas : Spaehart.Zuschauen); _t.Tagebuch.Add(new(tag, 12, T(klar > 0 ? was == Glas ? "seite.spiel_tag_fernglas" : "seite.spiel_tag_zugeschaut" : "seite.spiel_tag_nichts_gesehen"))); break;
             case Erkunden: return Erkunde();
             // ANNAHME: Das Seil hängt dafür von oben, ein Tag am Seil zählt als ein Tag geübt
@@ -122,15 +140,38 @@ public sealed partial class Spielwerte
 
     // ---- Expedition -------------------------------------------------------------------------------------------------------------------------------------------
 
+    /// <summary>Lager setzt, wer leitet, vor dem ersten Tag oder später im Basislager (SPIELTEST-2, Punkt 7).</summary>
+    private bool LagerAenderbar => Ex is { } x && !_t.Unterwegs && !_t.OhneRoute && x.Letztes > 0 && x.Chef.M.Spieler && x.Leiter == _t.Ich && x.Von(_t.Ich).Wo == 0 && x.Angriff is null && x.Fragt is null && !x.ZiehtAb;
+    public void LagerplatzTu(int feld)
+    {
+        if (!_t.Lagerwahl || !LagerAenderbar) return; var x = Ex!; var lager = x.Lager.Skip(1).ToList(); var da = lager.FirstOrDefault(l => l.Feld == feld);
+        if (da is not null ? da.Steht || lager.Count == 1 : !_kern.Zeltplaetze.Contains(feld)) return;
+        _kern.BaueLager(x, da is not null ? lager.Where(l => l != da).Select(l => l.Feld).ToArray() : lager.Select(l => l.Feld).Append(feld).ToArray());
+    }
+    /// <summary>Die Plätze, die beim Lagersetzen noch frei sind. Sie halten Abstand, damit die Schilder lesbar bleiben.</summary>
+    private IEnumerable<int> FreiePlaetze(float[] z)
+    {
+        if (!_t.Lagerwahl || !LagerAenderbar) return Array.Empty<int>(); var x = Ex!; var frei = _kern.Zeltplaetze; var belegt = x.Lager.Select(l => (double)z[l.Feld]).ToList(); var aus = new List<int>();
+        double spanne = frei.Count == 0 ? 0 : (frei.Max(f => z[f]) - (double)z[x.Lager[0].Feld]) / 12;
+        foreach (int f in frei) if (belegt.All(h => Math.Abs(h - z[f]) >= Math.Max(15, spanne))) { aus.Add(f); belegt.Add(z[f]); }
+        int hoechstens = Math.Max(3, 8 - x.Letztes); if (aus.Count > hoechstens) aus = Enumerable.Range(0, hoechstens).Select(i => aus[i * (aus.Count - 1) / (hoechstens - 1)]).Distinct().ToList();
+        return aus;
+    }
     private sealed record Ding(string Titel, params (string Text, Func<string> Tu)[] Knoepfe) { public string Grund { get; init; } = ""; }
     /// <summary>Höchstens drei Dinge, das Wichtigste zuerst (P325).</summary>
     private List<Ding> Jetzt()
     {
         var l = new List<Ding>(); if (_t.Unterwegs) { l.Add(new(Szene is { } s && _kern.Szenen is { } f ? Gross(f.Erzaehler.Ortsname(s.Ort)) : "", (T("seite.alle_nav_berg"), () => Seitennamen.AmBerg))); return l; }
+        if (_t.Lagerwahl && LagerAenderbar)
+        {
+            var e = Ex!; int seile = Math.Min(e.Fest, e.Letztes); bool geht = e.Plan.Aufbau.Mitte < Aufbauplaner.Nie;
+            l.Add(new(T("seite.lager_waehlen"), (T("seite.lager_fertig"), () => { _t.Lagerwahl = false; return Seitennamen.Expedition; }))
+            { Grund = T(geht ? "seite.lager_waehlen_grund" : "seite.lager_geht_nicht", ("lager", e.Letztes), ("kg", Fmt.Zahl(Math.Round(e.Plan.Kg))), ("tage", Tage((int)Math.Ceiling(e.Plan.Tage))), ("seile", seile <= 0 ? T("seite.plan_fixseile_keine") : Lagername(seile))) }); return l;
+        }
         if (Lehrdinge() is { } lehre) return lehre; if (Eigendinge() is { } eigene) return eigene;
         if (RueckwegFehlt()) l.Add(new(T("seite.warnung_rueckweg"), (T("seite.warnung_rueckweg_packen"), () => Seitennamen.Packliste)));
         if (_t.OhneRoute) { if (Gruppe is not null) l.Add(ErstAnsehen()); return l; }
-        if (Ex is not { } x) { if (Gruppe is { } g) l.Add(new(T("seite.spiel_bereit", ("uhr", Fmt.Uhr(g.Jetzt.Hour))), Unten().Select(u => (T(Untentexte[u]), (Func<string>)(() => TuUnten(u)))).Concat(KannWechseln ? new (string, Func<string>)[] { (T("seite.grund_andere_route"), RouteSuchen) } : Array.Empty<(string, Func<string>)>()).ToArray()) { Grund = Startgrund(g) }); return l; }
+        if (Ex is not { } x) { if (Gruppe is { } g) l.Add(new(T("seite.spiel_bereit", ("uhr", Fmt.Uhr(g.Jetzt.Hour))), Unten().Select(u => (u == Anpassen && Anpassungsrunde() is { } r ? T(Untentexte[u], ("hoehe", Fmt.Meter(Math.Round(r.Hoehe / 10) * 10)), ("tage", Tage(r.Naechte + r.Unten))) : T(Untentexte[u]), (Func<string>)(() => TuUnten(u)))).Concat(KannWechseln ? new (string, Func<string>)[] { (T("seite.grund_andere_route"), RouteSuchen) } : Array.Empty<(string, Func<string>)>()).ToArray()) { Grund = Startgrund(g) }); return l; }
         if (x.Fragt is { } stand)
         {
             var wahl = new List<(string, Func<string>)>();
@@ -199,11 +240,12 @@ public sealed partial class Spielwerte
         int Glied(int feld) { int n = -1; double best = double.MaxValue; for (int i = 0; i < f.Count; i++) { double d = f[i] == feld ? -1 : Math.Pow(g.X[f[i]] - g.X[feld], 2) + Math.Pow(g.Y[f[i]] - g.Y[feld], 2) + Math.Pow(g.Z[f[i]] - g.Z[feld], 2); if (d < best) (best, n) = (d, i); } return n; }
         int schritt = Math.Max(1, f.Count / 70); var punkte = Enumerable.Range(0, f.Count).Where(i => i % schritt == 0 || i == f.Count - 1).ToList(); var x = Ex; int hier = _t.Unterwegs && Gruppe is { } gr ? Glied(gr.Feld) : -1, weit = Math.Max(hier, x is null ? 0 : Glied(x.Lager[Math.Min(x.NaechstesLager - 1, x.Letztes)].Feld));
         var lage = x?.Lage(_t.Ich); var lager = new List<JsonNode?>();
-        void Lager(string name, int glied, bool steht, string vorrat, IEnumerable<int> leute) { var (px, py) = P(glied); lager.Add(new JsonObject { ["name"] = name, ["hoehe"] = Fmt.Meter(g.Z[f[glied]]), ["x"] = px, ["y"] = py, ["schild"] = py - 12, ["steht"] = steht, ["vorrat"] = vorrat, ["leute"] = Liste(leute.Take(3).Select(n => (JsonNode?)Gesicht(n))) }); }
-        if (x is null) Lager(Startort, 0, true, "", _t.Unterwegs ? Array.Empty<int>() : _t.Leute); else for (int i = 0; i < x.Lager.Count; i++) { var b = lage!.Lager[i]; bool da = i == 0 || b.Steht; Lager(Lagername(i), Glied(x.Lager[i].Feld), da, da && i > 0 ? T("seite.spiel_essen_fuer", ("tage", Tage((int)b.EssenTage))) : "", x.Da.Where(l => l.Wo == i && !l.Hochtraeger && !(_t.Unterwegs && Gruppe?.Leute.Any(m => m.Nummer == l.Nummer) == true)).Select(l => l.Nummer)); }
+        void Lager(string name, int glied, bool steht, string vorrat, IEnumerable<int> leute, int feld = -1) { var (px, py) = P(glied); lager.Add(new JsonObject { ["feld"] = _t.Lagerwahl ? feld : -1, ["name"] = name, ["hoehe"] = Fmt.Meter(g.Z[f[glied]]), ["x"] = px, ["y"] = py, ["schild"] = py - 12, ["steht"] = steht, ["vorrat"] = vorrat, ["leute"] = Liste(leute.Take(3).Select(n => (JsonNode?)Gesicht(n))) }); }
+        if (x is null) Lager(Startort, 0, true, "", _t.Unterwegs ? Array.Empty<int>() : _t.Leute); else for (int i = 0; i < x.Lager.Count; i++) { var b = lage!.Lager[i]; bool da = i == 0 || b.Steht; Lager(Lagername(i), Glied(x.Lager[i].Feld), da, da && i > 0 ? T("seite.spiel_essen_fuer", ("tage", Tage((int)b.EssenTage))) : "", x.Da.Where(l => l.Wo == i && !l.Hochtraeger && !(_t.Unterwegs && Gruppe?.Leute.Any(m => m.Nummer == l.Nummer) == true)).Select(l => l.Nummer), i > 0 ? x.Lager[i].Feld : -1); }
+        foreach (int frei in FreiePlaetze(g.Z)) { Lager(T("seite.lager_platz"), Glied(frei), false, "", Array.Empty<int>(), frei); lager[^1]!["frei"] = true; }
         var (gx, gy) = P(f.Count - 1); int gipfel = g.OrteAmFeld(f[^1]).FirstOrDefault(o => g.Orte[o].Art == "gipfel", -1);
         // Die Schilder stehen links über ihrem Punkt und rücken auseinander, bis sich keins mehr überdeckt. Ganz oben ist die Überschrift
-        int Hoch = 72, Abstand = lager.Count > 6 ? 26 : 30; var ys = lager.Select(l => l!["schild"]!.GetValue<int>()).Append(gy - 34).ToArray(); for (int i = 1; i < ys.Length; i++) ys[i] = Math.Min(ys[i], ys[i - 1] - Abstand); int mindestens = Hoch; for (int i = ys.Length - 1; i > 0 && ys[i] < mindestens; i--) { ys[i] = mindestens; mindestens += Abstand; } for (int i = 0; i < lager.Count; i++) lager[i]!["schild"] = ys[i];
+        lager = lager.OrderByDescending(l => l!["y"]!.GetValue<int>()).ToList(); int Hoch = 72, Abstand = lager.Count > 11 ? Math.Max(22, 260 / lager.Count) : lager.Count > 6 ? 26 : 30; var ys = lager.Select(l => l!["schild"]!.GetValue<int>()).Append(gy - 34).ToArray(); for (int i = 1; i < ys.Length; i++) ys[i] = Math.Min(ys[i], ys[i - 1] - (i == 1 && _t.Lagerwahl ? Abstand + 6 : Abstand)); int mindestens = Hoch; for (int i = ys.Length - 1; i > 0 && ys[i] < mindestens; i--) { ys[i] = mindestens; mindestens += Abstand; } for (int i = 0; i < lager.Count; i++) lager[i]!["schild"] = ys[i];
         // Und so weit links, dass keins die Linie verdeckt, die neben ihm hochgeht
         int Rand(int px, int y) => Math.Min(px - 16, punkte.Select(P).Where(p => p.Y > y - 24 && p.Y < y + 12).Select(p => p.X - 9).DefaultIfEmpty(px).Min()); for (int i = 0; i < lager.Count; i++) lager[i]!["rand"] = Rand(lager[i]!["x"]!.GetValue<int>(), ys[i]);
         return new JsonObject
@@ -304,15 +346,17 @@ public sealed partial class Spielwerte
     {
         JsonObject Z(string id, string name, string wert, bool aendern, IEnumerable<int>? leute = null) => new() { ["id"] = id, ["name"] = T(name), ["wert"] = wert, ["gesichter"] = leute is null ? new JsonArray() : Liste(leute.Take(8).Select(n => (JsonNode?)Gesicht(n))), ["aendern"] = aendern };
         var z = new List<JsonNode?> { Z("route", "seite.ziel_route", _z.Linien.Gewaehlt is { } l ? Linienname(l) : Zielname, KannUmplanen || KannWechseln), Z("stil", "seite.ziel_stil", Stilzeile, false), Z("wer", "seite.spiel_plan_wer", string.Join(", ", _t.Leute.Select(n => K(n).Vorname)), false, _t.Leute), Z("ausruestung", "seite.spiel_plan_ausruestung", T("seite.packliste_rucksaecke"), true) };
-        if (Ex is { } x) { z.Add(Z("lager", "seite.spiel_plan_lager", x.Letztes == 0 ? "0" : x.Letztes + ": " + string.Join(", ", Enumerable.Range(1, x.Letztes).Select(i => Fmt.Meter(Math.Round(x.Lager[i].Hoehe / 10) * 10))), false));
-            var runden = x.Anpassungshoehen.ToList(); z.Add(Z("anpassung", "seite.plan_anpassung", runden.Count == 0 ? T("seite.plan_anpassung_keine") : string.Join(", ", runden.Select(h => Fmt.Meter(Math.Round(h / 10) * 10))), false));
+        if (Ex is { } x) { z.Add(Z("lager", "seite.spiel_plan_lager", x.Letztes == 0 ? "0" : x.Letztes + ": " + string.Join(", ", Enumerable.Range(1, x.Letztes).Select(i => Fmt.Meter(Math.Round(x.Lager[i].Hoehe / 10) * 10))), LagerAenderbar));
+            var runden = x.Anpassungshoehen.ToList(); string hoehen = runden.Count == 0 ? T("seite.plan_anpassung_keine") : string.Join(", ", runden.Select(h => Fmt.Meter(Math.Round(h / 10) * 10)));
+            if (x.Rundenwunsch is { } rw) hoehen = rw == 0 || runden.Count == 0 ? T("seite.plan_anpassung_nur_noetig") : T("seite.plan_anpassung_runden", ("zahl", rw), ("hoehen", string.Join(", ", Enumerable.Range(0, rw).Select(i => Fmt.Meter(Math.Round(runden[Math.Min(i, runden.Count - 1)] / 10) * 10)))));
+            z.Add(Z("anpassung", "seite.plan_anpassung", hoehen, x.Letztes > 0 && x.Leiter == _t.Ich && x.Chef.M.Spieler));
             int seile = Math.Min(x.Fest, x.Letztes); z.Add(Z("fixseile", "seite.plan_fixseile", seile <= 0 ? T("seite.plan_fixseile_keine") : T("seite.plan_fixseile_bis", ("lager", seile), ("hoehe", Fmt.Meter(Math.Round(x.Lager[seile].Hoehe / 10) * 10))), false));
             z.Add(Z("reserve", "seite.plan_reserve", T(Reservenamen[(int)Reservestufe(x)]), VorDemStart));
             z.Add(Z("funk", "seite.plan_funk", JaNein(x.Funk), VorDemStart)); z.Add(Z("bericht", "seite.plan_bericht", JaNein(x.Wetterbericht), VorDemStart)); if (x.Rollen.Count > 0) z.Add(Z("rollen", "seite.spiel_plan_rollen", "", KannRollen, x.Rollen.Values.Distinct())); } return new JsonObject { ["titel"] = Bergname(Berg), ["zurueck"] = T(_t.Unterwegs ? "seite.alle_nav_berg" : "seite.alle_nav_expedition"), ["zeilen"] = Liste(z), ["termine"] = Termine(), ["kann_absagen"] = !_t.Unterwegs && !ZiehtAb, ["leiste"] = Leiste(Seitennamen.Planung) };
     }
     public string PlanAendern(string id)
     {
-        if (!_t.Laeuft) return _kern.Ablauf.Seite; if (Ex is { } ex && VorDemStart && id is "reserve" or "funk" or "bericht") { if (id == "funk") ex.Funk = !ex.Funk; else if (id == "bericht") ex.Wetterbericht = !ex.Wetterbericht; else ex.SetzeReserve((Kern.Reserve)(((int)Reservestufe(ex) + 1) % 3)); return Seitennamen.Planung; } if (id == "ausruestung") return Seitennamen.Packliste; if (id == "rollen" && KannRollen) return Seitennamen.Rollen; if (id == "route" && KannWechseln) return RouteSuchen(); if (id != "route" || !KannUmplanen) return Seitennamen.Planung; _kern.Ansicht.Dann(_kern.Ansicht.BeginneUmplanen); return Seitennamen.Linie;
+        if (!_t.Laeuft) return _kern.Ablauf.Seite; if (id == "anpassung" && Ex is { Letztes: > 0 } ax && ax.Leiter == _t.Ich && ax.Chef.M.Spieler) { ax.Rundenwunsch = ax.Rundenwunsch is not { } n ? 0 : n >= 4 ? null : n + 1; return Seitennamen.Planung; } if (id == "lager" && LagerAenderbar) { _t.Lagerwahl = true; return Seitennamen.Expedition; } if (Ex is { } ex && VorDemStart && id is "reserve" or "funk" or "bericht") { if (id == "funk") ex.Funk = !ex.Funk; else if (id == "bericht") ex.Wetterbericht = !ex.Wetterbericht; else ex.SetzeReserve((Kern.Reserve)(((int)Reservestufe(ex) + 1) % 3)); return Seitennamen.Planung; } if (id == "ausruestung") return Seitennamen.Packliste; if (id == "rollen" && KannRollen) return Seitennamen.Rollen; if (id == "route" && KannWechseln) return RouteSuchen(); if (id != "route" || !KannUmplanen) return Seitennamen.Planung; _kern.Ansicht.Dann(_kern.Ansicht.BeginneUmplanen); return Seitennamen.Linie;
     }
     public string AbsagenFragen() { if (!_t.Laeuft || _t.Unterwegs) return TourSeite; return Frage(Ex is null ? Absagen : Abbrechen); }
 
