@@ -396,6 +396,11 @@ Gemessen in zehn verschiedenen Leben über 30 Jahre mit 200 Leuten. Der Testspie
 - **Jede Antwort:** Kommt eine Frage zum ersten Mal, wird die Welt mit der offenen Frage gespeichert und je Antwort neu geladen. Haben zwei Antworten nach drei Wochen genau dieselbe Wirkung, ist das ein Fehler.
 - **Speichern und Laden:** Dieselbe offene Frage, einmal und zweimal gespeichert und geladen, muss acht Tage später genau dasselbe Spiel ergeben.
 - **Gezielt:** Was in zehn Leben nicht vorkam, wurde in einer laufenden Karriere herbeigeführt (`ereignisse --gezielt alle`), mit denselben Prüfungen. Zu jeder der 98 gebauten Fragen und Meldungen aus der Liste gibt es damit einen Fall aus einem laufenden Spiel, und jede Antwort wurde gegeben.
+- **Gesamtlauf** am Ende, einmal über alles. Er brach nach etwa der Hälfte ab, der Rest lief danach einzeln. Acht Prüfungen waren rot:
+  - Nach dem Holen des neuesten Stands wieder grün: die Liste der Nachrichten (`BrueckeTests`), der Name einer neuen Route (`FernTests`) und die Pendel am El Capitan (`PendelTests`).
+  - Nur über der Zeitgrenze von 5 Sekunden: `MengenTests` (8,0), `SicherungTests` (5,1) und `TeamTests` (5,0).
+  - `WeltTests.Nach_fuenfzig_Jahren` war im ersten Lauf zu langsam und bei der Wiederholung grün (zwei Wochen am Anfang 0,8 Sekunden, nach fünfzig Jahren 1,0). Die Messung schwankt, die meiste Zeit brauchen die fernen Touren und die Planung.
+  - **Noch rot:** `AlteSeileTests.Nie_droht_mehr_als_die_Grenze` bricht ab (`Gefahrenlage.Hoechstens`). Das liegt bei den Regeln am Berg, die ich nicht anfasse. Gemeldet in den Anfragen.
 - Eigene Prüfungen: `ZuhauseTests` (14), `BekannteTests` (10), `GeldRuhmTests` (10), `LawineBebenTests` (11).
 
 ## 5. Fehler, die dabei auffielen und behoben sind
