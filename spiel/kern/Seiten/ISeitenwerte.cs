@@ -179,6 +179,8 @@ public interface ISeitenwerte
     /// <summary>Unten wird gerade für eine neue Route gepackt.</summary>
     bool Packt { get; }
     string NachRoute { get; }
+    /// <summary>Die Seite mit den bekannten Routen öffnen.</summary>
+    string RouteSuchen();
     string PackenAbbrechen();
     string FertigGepackt();
     /// <summary>Wie eine Route in der gewählten Sprache heißt, null wenn nur die Karte einen Namen hat.</summary>

@@ -16,7 +16,7 @@ public sealed partial class Spielwerte
     public bool OhneRoute => _t.Laeuft ? _t.OhneRoute : _z.ErstAnsehen;
 
     /// <summary>Die Seite mit den bekannten Routen, von dort kann man auch eine Linie malen oder sich eine vorschlagen lassen.</summary>
-    private string RouteSuchen() => _kern.Ansicht.Beginne(OhneRoute ? "" : GeplanteRoute) ?? Seitennamen.Planung;
+    public string RouteSuchen() => _kern.Ansicht.Beginne(OhneRoute ? "" : GeplanteRoute) ?? Seitennamen.Planung;
     /// <summary>Die neue Linie steht fest. Bevor sie gilt, wird dafür gepackt.</summary>
     private void PackeFuer(Planlinie linie) { _t.NeueLinie = linie; _t.Packt = true; Packe(); }
     public string NachRoute => _t.Packt ? Seitennamen.Packliste : TourSeite;

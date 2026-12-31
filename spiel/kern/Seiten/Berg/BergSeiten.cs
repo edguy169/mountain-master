@@ -79,11 +79,13 @@ public sealed class LinieSeite : BergplanSeite
         new Angabe("oben", Typ.Wahrheit, "ja, wenn die Linie oben ankommt"),
         new Angabe("grund", Typ.Text, "warum man noch nicht planen kann, sonst leer"),
         new Angabe("fertig", Typ.Text, "Beschriftung des Knopfs zum Fertigmachen"),
-        new Angabe("umplanen", Typ.Wahrheit, "ja, wenn man am Berg ist und den Weg ändert"))
+        new Angabe("umplanen", Typ.Wahrheit, "ja, wenn man am Berg ist und den Weg ändert"),
+        new Angabe("bekannte", Typ.Liste, "beim Umplanen die bekannten Routen, die hier vorbeikommen, je id und name"))
     {
         var nr = new Angabe("nr", Typ.Zahl, "Nummer");
         Auswahl("schritt_zurueck", "Undo (Antwort werte)", Tu((q, _) => A.Zurueck(q)));
         Auswahl("loeschen", "Clear (Antwort werte)", Tu((q, _) => A.Loesche(q)));
+        Auswahl("bekannte", "Am Berg auf eine bekannte Route wechseln, die hier vorbeikommt (Antwort werte)", Tu((q, d) => A.NimmBekannte(q, Text(d, "id"))), new Angabe("id", Typ.Text, "id der Route"));
         Auswahl("zu_ende", "Die Figur macht die Linie fertig (Antwort werte)", Tu((q, _) => A.MacheFertig(q)));
         Auswahl("vorschlag", "Eine vorgeschlagene Linie nehmen (Antwort werte)", Tu((q, d) => A.NimmVorschlag(q, Zahl(d, "nr"))), nr);
         Auswahl("umweg", "Einen Umweg nehmen (Antwort werte)", Tu((q, d) => A.NimmUmweg(q, Zahl(d, "nr"))), nr);
@@ -95,7 +97,7 @@ public sealed class LinieSeite : BergplanSeite
     protected override JsonObject Leer() => new()
     {
         ["felder"] = "", ["zeilen"] = new JsonArray(), ["wert"] = new JsonArray(), ["meinung"] = "", ["feld"] = new JsonObject(), ["stelle"] = new JsonObject(), ["vorschlaege"] = new JsonArray(),
-        ["kann_zurueck"] = false, ["kann_fertig"] = false, ["oben"] = false, ["grund"] = "", ["fertig"] = "", ["umplanen"] = false,
+        ["kann_zurueck"] = false, ["kann_fertig"] = false, ["oben"] = false, ["grund"] = "", ["fertig"] = "", ["umplanen"] = false, ["bekannte"] = new JsonArray(),
     };
 }
 

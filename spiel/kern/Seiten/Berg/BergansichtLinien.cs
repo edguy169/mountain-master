@@ -194,6 +194,24 @@ public sealed partial class Bergansicht
         _vorschlaege = Array.Empty<Vorschlag>();
     }
 
+    /// <summary>Beim Umplanen: die bekannten Routen, die an der Stelle vorbeikommen, an der man steht, mit dem Platz dieser Stelle in ihnen.</summary>
+    private List<(Route Route, int Platz)> Vorbei(Bergfrage q)
+    {
+        var aus = new List<(Route, int)>();
+        if (_fest <= 0 || Entwurf(q) is not { } e || e.Anzahl < _fest) return aus;
+        int hier = e.Felder[_fest - 1];
+        foreach (var r in Routen(q)) { int i = Array.IndexOf(r.Felder, hier); if (i >= 0 && i < r.Felder.Length - 1) aus.Add((r, i)); }
+        return aus;
+    }
+    /// <summary>Ab hier auf einer bekannten Route weiter. Was schon gegangen ist, bleibt.</summary>
+    public void NimmBekannte(Bergfrage q, string id)
+    {
+        var x = Vorbei(q).FirstOrDefault(v => v.Route.Id == id); if (x.Route is null || Entwurf(q) is not { } e) return;
+        int n = _fest; var felder = e.Felder.Take(n).Concat(x.Route.Felder.Skip(x.Platz + 1)).ToArray();
+        Setze(q, Linie.Neu(G, _kern.Linienbuch.NeueId(), Linienart.Gezeichnet, felder, Enumerable.Range(0, felder.Length).Select(i => i < n && e.Ergaenzt(i)).ToArray(), e.Von));
+        _vorschlaege = Array.Empty<Vorschlag>(); _gewaehlt = -1;
+    }
+
     /// <summary>Eine neue Linie, ohne Umplanen.</summary>
     public void BeginneNeu(Bergfrage q, bool behalten = false)
     {
@@ -434,6 +452,7 @@ public sealed partial class Bergansicht
             ["vorschlaege"] = new JsonArray(_vorschlaege.Select((v, i) => (JsonNode?)new JsonObject { ["nr"] = i, ["an"] = i == _gewaehlt, ["text"] = Schwerste(q, v.Linie), ["art"] = TrautArt[(int)v.Meinung.Zutrauen] == "ok" ? "" : "achtung" }).ToArray()),
             ["kann_zurueck"] = l is not null && l.Anzahl > Math.Max(1, _fest) || _start >= 0, ["kann_fertig"] = l is not null && !bis && (Abbruch is null || Weitergezeichnet(q) && !UeberAbbruch(q)), ["oben"] = oben, ["grund"] = grund,
             ["fertig"] = T("seite.linie_fertig", ("name", Abbruch is not null && _kern.Kartei.Finde(_kern.Kindheit!.Mentor) is { } m1 ? m1.Vorname : q.Name)), ["umplanen"] = _fest > 0,
+            ["bekannte"] = new JsonArray(Vorbei(q).Select(x => (JsonNode?)new JsonObject { ["id"] = x.Route.Id, ["name"] = Routenname(x.Route.Id, x.Route.Name) }).ToArray()),
         };
     }
 

@@ -217,7 +217,7 @@ public sealed class Linienplaner
         return Mach(ganz, von);
     }
 
-    private double AbseilStunden(double meter) => meter / _bewegung.Sichern.SeillaengeM * _bewegung.Abseilen.StundenZuZweit;
+    internal double AbseilStunden(double meter) => meter / _bewegung.Sichern.SeillaengeM * _bewegung.Abseilen.StundenZuZweit;
     private bool SeiltAb(int f) => Wandende.KannAbseilen(_g, f, _bild.Riss(f), _bild.Wer.Bohrzeug, Wandende.StehtStand(_g, f, r => _welt.Jahr.Kennt(r.Nr)), Regeln);
 
     /// <summary>Neu, eine Verlängerung oder eine bekannte Route, die auch dort zu Ende ist.</summary>

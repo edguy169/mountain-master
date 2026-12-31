@@ -130,7 +130,7 @@ public sealed class BergSeite : TourSeite
         Entscheidung("wahl", "Eine Möglichkeit (Antwort zeige)", d => W.Waehle(Zahl(d, "nr")), nr);
         Entscheidung("spielweise", "Play it all, Only danger oder Skip to the end (Antwort zeige)", d => W.SpielweiseWaehlen(Zahl(d, "nr")), nr);
         Auswahl("rucksaecke", "Backpacks (Antwort zeige mit der Packliste)", _ => Seitennamen.Packliste);
-        Auswahl("umplanen", "Change the route (Antwort zeige)", _ => { if (!W.KannUmplanen) return null; Kern.Ansicht.Dann(Kern.Ansicht.BeginneUmplanen); return Seitennamen.Linie; });
+        Auswahl("umplanen", "Change the route (Antwort zeige)", _ => { if (W.KannWechseln) return W.RouteSuchen(); if (!W.KannUmplanen) return null; Kern.Ansicht.Dann(Kern.Ansicht.BeginneUmplanen); return Seitennamen.Linie; });
         Auswahl("ganze_tour", "Whole trip (Antwort zeige)", _ => { W.BlattWaehlen("tagebuch"); return Seitennamen.Blatt; });
     }
     protected override JsonObject Werte() => W.AmBerg();

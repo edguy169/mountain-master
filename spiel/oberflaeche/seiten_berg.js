@@ -51,6 +51,9 @@
     var l = 'linie', aufTour = !!d.leiste.seiten, vorschlaege = d.vorschlaege.length > 0;
     var stelle = !!d.stelle.titel, satz = !stelle ? d.meinung : d.stelle.umwege.length ? '' : t('seite.linie_kein_umweg');
     return rahmen(l, d, aufTour ? t('seite.alle_nav_berg') : d.titel, t(d.umplanen ? 'seite.alle_umplanen' : 'seite.linie_titel'), t('seite.linie_hilfe'), [
+      d.bekannte.length ? h('section', '.kasten.werte', null, [kastenkopf(t('seite.route_bekannt')), h('div', '.liste', { id: 'bekannte' }, d.bekannte.map(function (x) {
+        return h('button', '.route', { bei: s(l, 'bekannte', { id: x.id }), merk: 'bekannte' + x.id }, [h('strong', '', null, x.name)]);
+      }))]) : null,
       d.feld.zeilen && d.feld.feld >= 0 && !vorschlaege ? h('section', '.kasten.werte', null, [kastenkopf(t('seite.alle_3d_feld'), d.feld.quelle), d.feld.zeilen.map(paar)]) : null,
       vorschlaege ? h('section', '.kasten.werte', null, [kastenkopf(t('seite.linie_vorschlaege')), h('div', '.liste', { id: 'vorschlaege' }, d.vorschlaege.map(function (v) {
         return h('button', '.route', { bei: s(l, 'vorschlag', { nr: v.nr }), an: v.an, merk: 'vorschlag' + v.nr }, [h('strong', '', null, t('seite.linie_vorschlag_nr', { nr: v.nr + 1 })), h('span', '.kann.art-' + (v.art || 'ohne'), null, v.text)]);
