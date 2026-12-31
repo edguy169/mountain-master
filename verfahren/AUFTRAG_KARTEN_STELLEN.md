@@ -72,3 +72,18 @@ KARTEN-S 4 ist geprüft und angenommen. Frage 1: ja, beides macht G1. Frage 2: n
 2. **Grate zählen nicht als Direttissima** (Merkliste 52, Konzept P193: „durch eine Wand“). Läuft die Route vor allem auf Gratfeldern, ist sie keine. Eine Regel in `Direttissima.Miss`, für bekannte und neue Routen gleich. Prüfen an Stüdlgrat, Ulvetanna Südgrat, Mittellegigrat (nein) und Hasse-Brandler, Japaner-Direttissima (ja).
 3. **Baujahre jüngerer Hütten** (Merkliste 51). Nur klar jüngere: Der Name nennt ein späteres Jahr, oder die Lagerliste sagt „nicht 1963“. Das Jahr aus Lagerliste oder Name, sonst 1964 als „nach 1963“ mit Vermerk im Bericht. Alte Hütten bleiben, wie sie sind.
 4. `DIRETTISSIMA.md` neu, betroffene Prüfungen.
+
+# KARTEN-S 6, doppelte Orte (31.12.2026, freigegeben, Chat G1)
+
+KARTEN-S 5 ist geprüft und angenommen, die Norwegian Route bleibt wie vorgeschlagen keine Wand.
+
+**Warum:** Die neuen Texte nennen Ort und Höhe aus der Karte. Steht ein Ort zweimal mit verschiedener Höhe da, widersprechen sie sich. Gezählt vom Betreuer in `orte.json` auf allen 320 Karten: 46 Namen auf 25 Karten mehrfach mit über 30 m Unterschied, 81 weitere fast gleich hoch. Am Eiger zum Beispiel Rampe (3400 und 3620 m), Schwieriger Riss (2720 und 2900 m), Todesbiwak (3340 und 3500 m), Ausstiegsrisse (3750 und 3880 m), am Everest das Gelbe Band.
+
+1. **Liste** aller mehrfachen Namen je Karte, auch wenn sie nur leicht verschieden geschrieben sind (Rampe und Ramp, mit und ohne Artikel). Je Eintrag: dasselbe, zwei verschiedene Orte mit gleichem Namen, oder ein Fehler.
+2. **Dasselbe:** ein Eintrag bleibt, am richtigen Feld auf der Linie der Route. Welche Höhe stimmt, sagen Recherche, `BERUEHMTE_STELLEN.md` und die Wegpunkte in `routen.json`. Widersprechen die sich, gilt, was im Gelände passt. Wegpunkte und Abschnitte angleichen.
+3. **Verschiedene Orte mit gleichem Namen** (Lager 4 zweier Routen, zwei Gipfel): beide bleiben, der Name wird eindeutig, etwa mit der Route.
+4. **Fehler,** etwa ein Gipfel weit unter seiner Höhe (Breithorn 3175 m, Wetterhorn 3233 m, Gletscherhorn 3220 m): nachsehen, was es ist, und berichtigen.
+5. **Fast gleich hohe:** nur zusammenlegen, wenn es derselbe Ort ist. Hängt ein Lager am einen und die berühmte Stelle am anderen, müssen beide Eigenschaften am bleibenden Eintrag stehen.
+6. **Eine Prüfung,** die alle Karten durchgeht und einen Namen mit zwei Höhen auf einer Karte meldet, damit es bei neuen Karten nicht wiederkommt. Der Bau der Karte soll es gleich richtig machen.
+
+Kein Neubau, wo es ohne geht. Nummern der Orte dürfen sich für gespeicherte Spiele und Etappenblätter nicht verschieben, sonst Etappenblätter nachziehen und alte Spielstände prüfen. Lagerplätze dürfen nicht verloren gehen: vorher und nachher zählen.
