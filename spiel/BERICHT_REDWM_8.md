@@ -164,6 +164,30 @@ Gebaut wird in einer Kopie, am Spiel ändert sich nichts. Die Welt ist die Prüf
 - **Ursache:** LeuteGesundheit.cs, `HerzOderSchlaganfall`: Auf `HerzOderSchlag` hört niemand. Einen Text dazu gibt es nicht.
 - **Wo noch:** Schlaganfall (derselbe Weg). Zu Hause gibt es im Kern überhaupt keinen Satz, dass der Spieler krank oder verletzt ist.
 
+### F23 · Art 27, 26 · Schwere B · Am Kilimandscharo zahlt man nie, und ein Führer ist nie nötig
+- **Der Spieler erlebt:** 1995 kostet der Kilimandscharo keinen Eintritt. Das Konzept (Zeile 5288) verlangt 100 M und ab 1991 einen Bergführer.
+- **Nachstellen:** `red ziel --faelle genehm`: Kilimandscharo 1995 „nicht nötig, 0 M“, zum Vergleich Aconcagua 1995 „100 M“.
+- **Ursache:** `daten/genehmigungen.json` schreibt „Kilimandscharo“, die Bergliste „Kilimanjaro“ (Genehmigungsregeln.cs vergleicht den Namen). Die Führerpflicht liest gar keine Stelle.
+- **Wo noch:** F24. `python3 spiel/redwm/g/liste4_berge.py` findet 19 Namen ohne Berg. 17 davon sind kleine Nepalgipfel, die nicht in der Bergliste stehen (ob sie beim Bauen dazukommen, habe ich nicht geprüft). Gesperrte Berge: 23 von 23 gefunden.
+
+### F24 · Art 27, 10 · Schwere B · Am Yala Peak wird eine Expeditionsgenehmigung verlangt
+- **Der Spieler erlebt:** 2005 braucht er für den kleinen Yala Peak zwei Monate Vorlauf und zahlt 500 M.
+- **Nachstellen:** `red ziel --faelle genehm`: Yala Peak 2005 „nötig, 2 Monate, 500 M“, zum Vergleich Imja Tse „100 M, kein Antrag“.
+- **Ursache:** Die Regel nennt „Yala“, die Bergliste „Yala Peak“.
+- **Wo noch:** siehe F23.
+
+### F25 · Art 26 · Schwere B · Eine Genehmigung läuft nie ab
+- **Der Spieler erlebt:** Er plant 200 Tage am K2, obwohl die Erlaubnis laut Konzept 12 Wochen gilt.
+- **Nachstellen:** `red ziel --faelle dauer`: am Berg 03.05.2005 bis 18.11.2005, angenommen.
+- **Ursache:** `gueltig_wochen` steht in `daten/genehmigungen.json`, keine Stelle liest es.
+- **Wo noch:** alle Länder mit Wochenangabe (6, 8 und 12 Wochen).
+
+### F26 · Art 26 · Schwere C · Drei Folgen für die Stimmung gibt es nicht
+- **Der Spieler erlebt:** „Aufgabe verpatzt“, „durch ihn gescheitert“ und „alle in Gefahr gebracht“ ändern das Verhältnis nie (Konzept um Zeile 11030).
+- **Nachstellen:** `python3 spiel/redwm/g/liste4_daten.py`: die drei Werte aus `beziehungen_karriere.json` liest niemand. Unter den Anlässen in `daten/beziehungen.json` fehlen sie auch.
+- **Ursache:** offen (vielleicht liefert der Berg diese Anlässe noch nicht).
+- **Wo noch:** Die offene Liste, Zeile 73, nennt nur andere Anlässe.
+
 ## Verdacht (nicht nachgestellt)
 
 - **V1 · Art 9:** `neue_sperre` sagt „die Gebühr kommt zurück“. Im Programm wird bei einer neuen Sperre nirgends etwas zurückgebucht (Genehmigungen.cs, `NeueSperren`). Einen Spielweg dorthin habe ich nicht gefunden. Ist der Spieler nur im Team, kommt danach noch „Antrag abgelehnt“.

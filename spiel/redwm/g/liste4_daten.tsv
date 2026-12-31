@@ -1,0 +1,135 @@
+absagen.umbuchen.spaeter_jahre	geprüft, wirkt anders im Programm	1
+absagen.umbuchen.hoechstens_je_genehmigung	geprüft, wirkt anders im Programm	1
+altern.unter_40	offen	0
+am_selben_berg.sympathie_je_2_ueber_50	offen	1
+anmarsch.basislager.start.luftlinie_km	Berg, nicht geprüft	137
+ausruestung.regeln.auslauf_rabatt	geprüft, wirkt anders im Programm	0.3
+ausruestung.regeln.auslauf_jahre	geprüft, wirkt anders im Programm	5
+ausruestung.regeln.verschlechtern_je_einsatztag.metall	Berg, nicht geprüft	0.0025
+ausruestung.regeln.seil_schlechter_je_gehaltenem_sturz	Berg, nicht geprüft	0.1
+ausruestung.teile.modelle.werte.ersatz_je_stueck	Berg, nicht geprüft	4
+bedeutung_des_kletterns.wo_und_wovon.ins_zelt_ab_punkte	offen	3
+bedeutung_des_kletterns.familie_und_risiko.unter_0	offen	0
+bekannte_zum_start.bekannte_je_jahr_seit_18	offen	1
+bergwerte.abweichungen_startansehen.startansehen	Berg, nicht geprüft	50
+beziehungen_karriere.aufgabe_verpatzt	F26	[-5, -3]
+beziehungen_karriere.gescheitert_durch_ihn	F26	[-2, -2]
+beziehungen_karriere.alle_in_gefahr	F26	[-10, -6]
+beziehungen_karriere.familie.geschwister	offen	75
+eigenschaften_wirkung.nur fels.ziele_mit_schnee_oder_eis_mal	geprüft, wirkt anders im Programm	0.25
+eigenschaften_wirkung.treu.bricht_sein_wort_freund_ab_sympathie	geprüft, wirkt anders im Programm	58
+eigenschaften_wirkung.streitlustig.schwerer_streit_mal	geprüft, wirkt anders im Programm	1.5
+eigenschaften_wirkung.unsicher.nach_gescheiterter_tour_gefahr_mal	geprüft, wirkt anders im Programm	0.9
+eigenschaften_wirkung.abgebrüht.toter_im_team_sympathie_bei_mitfuehlenden	geprüft, wirkt anders im Programm	-5
+eigenschaften_wirkung.bescheiden.andere_sehen_zu_gefahr_mal	geprüft, wirkt anders im Programm	0.9
+entscheiden_am_berg.seilschaft.dreier_im_fels_dauer	Berg, nicht geprüft	1.3
+erzaehlen.trickst.versuchung.war_oben_oder_drama	offen	10
+erzaehlen.trickst.versuchung.lebt_davon	offen	10
+erzaehlen.ehrung.hall_of_fame.hoert_zu_wie_ansehen	offen	3000
+erzaehlen.ehrung.preis.hoert_zu_wie_ansehen	offen	1000
+expedition.gipfelgruppe.steil_ab_wert	Berg, nicht geprüft	3
+expedition.aufbauen.daempfer	Berg, nicht geprüft	0.0909090909
+expedition.basislager.ausruhen_verfassung	Berg, nicht geprüft	1.7
+expedition.basislager.trainieren_bis_m	Berg, nicht geprüft	5000
+familie_npc.partner_klettert_wenn_enger_freund_frei	offen	0.2
+familie_npc.kind_klettert.lebenswerk_der_eltern_zaehlt_bis_alter	offen	25
+familie_npc.lohn_partner.ohne_kinder	offen	1
+familie_npc.lohn_partner.kind_im_ersten_jahr	offen	0
+fern.expedition.leistung_kg	Berg, nicht geprüft	6
+figuren_alt.figuren.skill_budget_weighted_cost	Berg, nicht geprüft	100
+figuren_neu.figuren.skill_budget_weighted_cost	Berg, nicht geprüft	65
+firmen_am_berg.leiter.echte_je_team_hoechstens	offen	1
+firmen_am_berg.gebuehr_seile	offen	0
+frauen.leiter_nimmt_frau_mit.kennt_sie_gut_ab_sympathie_68	geprüft, wirkt anders im Programm	1
+frauen.leiter_nimmt_frau_mit.feminist_im_team_redet_ihm_zu	geprüft, wirkt anders im Programm	1
+geld.familie.partner_lohn	geprüft, wirkt anders im Programm	600
+geld.rettung.einsatz	geprüft, wirkt anders im Programm	10000
+geld.rettung.flug_jahre	geprüft, wirkt anders im Programm	[1963, 1970, 1980, 1990, 2000, 2010, 202
+geld.fahrt.gast_hoechstens	geprüft, wirkt anders im Programm	10000
+geld.fahrt.gaeste_hoechstens	geprüft, wirkt anders im Programm	2
+geld.geschichte.werbung_ab_ruhm	offen	300
+geld.geschichte.vortraege_im_jahr	offen	40
+geld.staat.gehalt	geprüft, wirkt anders im Programm	900
+geld.annahmen_werte.braucht_geld_unter	offen	2000
+geld_auftreiben.stiftungen.je_tour	offen	1
+geld_auftreiben.buch.lesungen.tage_je_lesung	offen	1
+genehmigungen.laender.gueltig_wochen	F25	12
+genehmigungen.einzelne_berge.fuehrer_pflicht_ab	F23	1991
+genehmigungen.zwei_wollen_denselben_platz.plaetze_je_leiter_und_berg	offen	1
+hall_of_fame_tote.leute.tod.vermisst_seit	Berg, nicht geprüft	1895
+heirat_und_kinder.ab_44	offen	0
+heirat_und_kinder.trennung.konto_und_schulden	geprüft, wirkt anders im Programm	0.5
+heirat_und_kinder.trennung.unterhalt_je_kind	geprüft, wirkt anders im Programm	140
+karten.ausnahmen.ohne_uebergang	Berg, nicht geprüft	[43, 173, 221]
+karten.gebiete.welle	Berg, nicht geprüft	1
+karten.gebiete.stuecke.welle	Berg, nicht geprüft	1
+kennenlernen.person_von_ausserhalb.faehigkeiten_start	offen	1
+kennenlernen.person_von_ausserhalb.sportlich_ausdauer_kraft	offen	[2, 3]
+kinder_klettern.keine_unfaelle_bis	offen	15
+kindheit.schule_tage_im_monat	offen	11
+kindheit.mentor_1.stirbt_nicht_bis	offen	18
+kindheit.freund.kann_sterben_ab	offen	15
+kindheit.freund.mit_mentor_ab	offen	11
+kindheit.mentor_2.einladung_ab	offen	18
+kindheit.mentor_2.zweite_chance_mit	offen	17
+kindheit.eigene_touren.zwei_klettertage_bis_km	offen	125
+kindheit.eigene_touren.schulfrei_monate	offen	[7, 8]
+kindheit.feste_touren.hoechstens_schwierigkeit	offen	4
+kindheit.einladungen_ab	offen	18
+kindheit.mentor_bremst.verboten_bis_alter	offen	18
+kindheit.erste_neue_route.mit_mentor_2.einzelne_stellen_darueber	offen	1
+kindheit.erste_neue_route.mit_mentor_1.hoechstens_schwierigkeit	offen	4
+koerper.hoehe.beginn_m	Berg, nicht geprüft	2500
+koerper.verfassung.nur_noch_runter_unter	Berg, nicht geprüft	10
+koerper.sauerstoff.gehen_je_stunde	Berg, nicht geprüft	3
+koerper.sauerstoff.schlaf_je_stunde	Berg, nicht geprüft	1
+koerper.sauerstoff.flicken_je_punkt_ueberleben	Berg, nicht geprüft	0.1
+lebensstandard.frei_monate	geprüft, wirkt anders im Programm	6
+lebensstandard.sympathie_je_halbjahr	geprüft, wirkt anders im Programm	5
+lebensstandard.kaufwunsch.ab_anzahlung	geprüft, wirkt anders im Programm	0.2
+lebensstandard.food_und_lifestyle_unterwegs.essen_m_je_person_und_tag	geprüft, wirkt anders im Programm	2
+lebensstandard.food_und_lifestyle_unterwegs.abzug_je_volle_woche_am_stueck	geprüft, wirkt anders im Programm	0.25
+lebensstandard.food_und_lifestyle_unterwegs.abzug_hoechstens_je_monat	geprüft, wirkt anders im Programm	1
+lebenstraum_1963.leute.zur_wahl	nur Angabe	[74, 25, 36]
+leute.start.gewuerfelt_im_konzept	nur Angabe	620
+leute_kennenlernen.freund_mitbringen.nein_kostet	offen	0
+massivliste.welle	Berg, nicht geprüft	1
+massivliste.mitte	Berg, nicht geprüft	[27.92, 86.925]
+massivliste.ziele.schartenhoehe	Berg, nicht geprüft	864
+mitkommen.gegenangebote_je_seite	offen	1
+mitkommen.gipfelteam.fit.stelle_zu_schwer_hoechstens	offen	2
+mitkommen.versprechen_brechen.ohne_grund_mal	offen	1
+mitkommen.gipfelgruppe.steil_normal	offen	2
+mitkommen.gipfelgruppe.laenger_als_mit_zweien_hoechstens	offen	1.1
+mitkommen.gipfelgruppe.helfer_ab_8_leuten	offen	2
+organisieren.team.alpinstil_und_alpen_braucht	offen	2
+partner.wegsein.zuhause_je_monat	geprüft, wirkt anders im Programm	1
+partner.gefahr.herunterspielen.stufen_weniger	offen	1
+partner.zusammenziehen.plus_sympathie_ab_80	offen	1
+partner.kinder.hinhalten_sympathie	offen	0
+personen_geschichte.leute.tod.vermisst_seit	nur Angabe	1895
+planung.saison.grosse_projekte_hoechstens	offen	1
+planung.mitkommen.wort_gebrochen_halb_ab_tagen	geprüft, wirkt anders im Programm	92
+privatleben_karriere.zusammen_weg_bis_ziel_tage	offen	1
+privatleben_karriere.erkundigt_sich_bei_neuigkeit	offen	1000
+reisen.fahrzeuge.verkauf_mal	offen	0.5
+reisen.unsicher.traeger_mal	offen	2
+route_aussuchen.kredit.anteil_grosses_projekt	offen	0.55
+route_aussuchen.kredit.anteil_lebenstraum	offen	0.7
+ruhm.vermarktung.schlagzeile	offen	0.1
+umplanen.beruf.blick_voraus_jahre	offen	3
+umplanen.beruf.alter_bergfuehrer	geprüft, wirkt anders im Programm	21
+umplanen.beruf.lehre.lohn_in_der_lehre	offen	200
+vereine_und_leiter.verein_tauscht_aus.nur_wenn_es_einen_besseren_gibt_ab	offen	-4
+verschollen.vergleich.himalaya_tote	nur Angabe	1187
+verschollen.vergleich.davon_verschwunden	nur Angabe	54
+verschollen.vergleich.everest_1921_bis_2006_ueber_dem_basislager.tote_teilnehmer	nur Angabe	192
+verschollen.vergleich.everest_1921_bis_2006_ueber_dem_basislager.davon_verschwunden	nur Angabe	27
+versorgen_am_berg.versorgt_haelt_laenger_durch.spalten_besser	Berg, nicht geprüft	1
+wetter.windstufen_kmh.windstill	Berg, nicht geprüft	0
+wetter.gewitter.nur_zwischen	Berg, nicht geprüft	[8, 24]
+wissen_lernen.stufe_nebenbei.sucher_mit_fernglas	Berg, nicht geprüft	2
+wissen_lernen.stufe_nebenbei.direkt_neben_der_route	Berg, nicht geprüft	3
+wissen_lernen.stufe_nebenbei.bewusst_mit_fernglas	Berg, nicht geprüft	2
+wissen_lernen.bild.post_tage	Berg, nicht geprüft	7
+ziele.wahl.vorliebe_mindestens	offen	1

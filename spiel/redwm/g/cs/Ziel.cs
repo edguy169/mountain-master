@@ -202,6 +202,32 @@ public static partial class Red
                         RedMarke.Zeig = null;
                     }
                 }
+                else if (fall == "kili")
+                {
+                    int du = k.Spieler; Ohne(k);
+                    var ziel = Environment.GetEnvironmentVariable("RED_KILI")!;
+                    Fahrt? t = null; var tag = new DateOnly(1995, 2, 1);
+                    k.Verteiler.Schritt(() => { var e = k.Fahrten.Plane(new Fahrtplan("pruefung", Fahrtart.Tour, ziel, "", du, new[] { du }, tag, 8)); t = e.Fahrt; Console.WriteLine($"    Antwort: {e}"); }); Ohne(k);
+                    if (t is not null) Console.WriteLine($"    {t.Abreise:dd.MM.yyyy} {t.Ziel}: angenommen, Leute {t.Leute.Count}, Kosten " + string.Join(", ", k.Geld.Kosten(du, ziel, Fahrtart.Tour, 1, tag, 8).Posten.Select(x => x.Was + " " + x.Betrag)));
+                }
+                else if (fall == "genehm")
+                {
+                    int du = k.Spieler; Ohne(k);
+                    foreach (var (ziel, jahr) in new[] { ("OBJ_EAST_AFRICA_KILIMANJARO_MASSIF_KILIMANJARO", 1995), ("OBJ_ANDES_PRINCIPAL_CORDILLERA_ACONCAGUA", 1995), ("OBJ_HIMALAYA_LANGTANG_HIMAL_YALA_PEAK", 2005), ("OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_IMJA_TSE", 2005) })
+                        Console.WriteLine($"    {ziel} {jahr}: {k.Expeditionen.Genehmigung(du, ziel, new DateOnly(jahr, 4, 1), 1)}");
+                }
+                else if (fall == "dauer")
+                {
+                    int du = k.Spieler; Ohne(k);
+                    k.Verteiler.Schritt(() => { var e = k.Fahrten.Plane(new Fahrtplan("pruefung", Fahrtart.Expedition, "OBJ_KARAKORAM_BALTORO_MUZTAGH_K2", "", du, new[] { du }, new DateOnly(2005, 5, 1), 200)); Console.WriteLine(e.Fahrt is { } t ? $"    angenommen: ab {t.Abreise:dd.MM.yyyy}, am Berg {t.BergAb:dd.MM.yyyy} bis {t.BergBis:dd.MM.yyyy}, {t.BergBis.DayNumber - t.BergAb.DayNumber + 1} Tage" : "    abgelehnt"); }); Ohne(k);
+                    Console.WriteLine($"    {k.Expeditionen.Genehmigung(du, "OBJ_KARAKORAM_BALTORO_MUZTAGH_K2", new DateOnly(2005, 5, 1), 1)}");
+                }
+                else if (fall == "staat")
+                {
+                    var kader = k.Bestand.Lebende.Where(p => k.Geld.Beruf(p.Nummer) == MountainMaster.Kern.Karriere.Geld.Berufe.Staat).ToArray();
+                    Console.WriteLine($"    Staatskader: {kader.Length}");
+                    foreach (var g in kader.GroupBy(p => k.Geld.Lohn(p.Nummer)).Take(12)) Console.WriteLine($"      Lohn {g.Key} M ({g.Count()} Leute, z. B. Nr {g.First().Nummer})");
+                }
                 else if (fall == "herz")
                 {
                     int du = k.Spieler; Ohne(k);
