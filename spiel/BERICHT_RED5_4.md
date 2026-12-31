@@ -1,6 +1,6 @@
 # RED5, Prüfer 4 (Gleichheit), Arten 1, 2, 9 und 17
 
-Stand: Zwischenbericht 6, alle Punkte 5 bis 8 bearbeitet. Geprüfter Stand: Zweig red5, Commit 6e7076e. Am Spiel wurde nichts geändert, Prüfskripte liegen in spiel/red5/b/.
+Stand: Schlussbericht, alle Punkte 5 bis 8 bearbeitet. Geprüfter Stand: Zweig red5, Commit 6e7076e. Am Spiel wurde nichts geändert, Prüfskripte liegen in spiel/red5/b/.
 
 ## Kurz für den Auftraggeber
 
@@ -13,6 +13,8 @@ Stand: Zwischenbericht 6, alle Punkte 5 bis 8 bearbeitet. Geprüfter Stand: Zwei
 7. Die Schneebrille und die Handschuhe kann man nur auf einer Bergtour verlieren. In Expeditionen und Abenteuern wird deshalb nie jemand schneeblind.
 8. In der Expedition steht oft "Das dauert noch ungefähr 1 Tag" oder 2 oder 3. In 25 von 59 Fällen dauerte es mehr als doppelt so lang, einmal 21 statt 3 Tage. Die Zeiten bis zum Gipfel am Berg und im Abenteuer passen dagegen meistens.
 9. Wenn sich eine Gruppe teilt, stehen manche Meldungen mit einer früheren Uhrzeit hinter späteren.
+
+10. Ist die ausgemachte Zeit zum Umkehren da, rät das Spiel deiner Figur zum Weitergehen, obwohl sie beim Überspringen umkehren würde. Am Eiger über die Westflanke führt das in 200 Touren zu 7 statt 2 Toten.
 
 Die Reihenfolge der Leute in der Liste ändert am Gesamtergebnis nichts.
 
@@ -196,6 +198,28 @@ Am stärksten an Antarktis quer, 4 Leute: 20 Tote ohne, 0 mit.
 
 **Vorschlag.** Verlieren und Sonne auf Schnee an einer gemeinsamen Stelle rechnen, die alle drei Bereiche je Tag aufrufen.
 
+### F10 (Art 1 und 9, Schwere B) Zur ausgemachten Umkehrzeit rät das Spiel der eigenen Figur zum Weitergehen
+
+**Was der Spieler erlebt.** Er entscheidet selbst. Die Frage „Es ist die ausgemachte Zeit zum Umkehren“ kommt, als Rat der eigenen Figur steht Weitergehen da. Dieselbe Figur wäre beim ganzen Überspringen an dieser Stelle umgekehrt. Wer dem Rat folgt, kommt öfter oben an und stirbt öfter.
+
+**Nachstellen.** `spiel/red5/b/stellen_bauen.sh <Ordner>`, dann `dotnet <Ordner>/bin/Gleich.dll weisen 200` und dasselbe mit `UMKEHR=1` (beantwortet nur die Umkehrzeit mit Umkehren, sonst immer den Rat). Einzelfall: `weisespur Westflanke 11`.
+
+**Messung,** je 200 Touren zu zweit, dieselbe Figur und Saat, die Figur ist der Spieler.
+
+| Eiger Westflanke 1966 | oben | Tote | anderer Ausgang als beim Überspringen |
+|---|---|---|---|
+| ganz überspringen | 115 | 2 | |
+| selbst, immer der Rat | 152 | 7 | 37 |
+| selbst, Rat, aber zur Umkehrzeit umkehren | 117 | 2 | 2 |
+
+**Erwartet.** Konzept, „Genaue Werte zu P177“: Ist die Umkehrzeit erreicht, rechnet zuerst der Gruppenführer, er hält sich an Absprachen, solange ihn mehr bindet als zieht. Abschnitt Überspringen: „Es gelten dieselben Regeln“. Der Rat der eigenen Figur muss diese Rechnung also mitzählen. Die Wahl bleibt beim Spieler.
+
+**Ursache, gemessen.** spiel/kern/Entscheiden/BergtourEntscheiden.cs, `Abgesprochen` (Zeile 280 und folgende): Wer selbst entscheidet, wird mit `l.Spieler && Spielweise != Spielweise.Ueberspringen` ganz übersprungen. Der Rat (`w[sp]`, Zeile 266 und folgende) wird ohne die Absprache gerechnet.
+
+**Wo noch.** „Bei Gefahr fragen“ läuft durch dieselbe Zeile (gelesen). Der Knopf zum Überspringen bis zum Ende wählt den angezeigten Rat (Szenen/Szenenfolge.cs, `BisZumEnde`, gelesen, nicht nachgestellt). An der Nose bleiben auch mit der Gegenprobe Unterschiede (1963: 139 oben statt 117), Ursache offen. Weil die eigene Figur übersprungen wird, gibt es für sie auch keine Meldung, dass die Absprache gebrochen wurde (gelesen).
+
+**Vorschlag.** Die Absprache auch für die eigene Figur rechnen und als Rat zeigen, die Antwort dem Spieler lassen.
+
 ### F7 (Art 9, Schwere C) "Das dauert noch ungefähr N Tage" zählt Arbeitstage, liest sich aber als Kalendertage
 
 **Was der Spieler erlebt.** Die Ansage zum Weg nennt 1 bis 3 Tage, oft wird es viel länger.
@@ -297,7 +321,11 @@ Die Unterschiede beim Leiter kommen aus den Fragen, die die Probe immer gleich b
 
 | Art | Stand |
 |---|---|
-| 1 Sonderweg | Bergtour gemessen (F1, F2), Expedition gemessen (F3, F4), Abenteuer gemessen (F5, 1.200 Paare), alle Stellen eingeteilt |
+| 1 Sonderweg | Bergtour gemessen (F1, F2), Expedition gemessen (F3, F4), Abenteuer gemessen (F5, 1.200 Paare), Spielweisen verglichen (F10, je 200 an 4 Touren), alle Stellen eingeteilt |
 | 2 Nur an einer Stelle repariert | 10 beschriebene Korrekturen, Schwestern gelesen, F6 als Regel an nur einem Ort |
-| 9 Anzeige passt nicht zur Rechnung | F7, Zeiten am Berg (2.565) und im Abenteuer (66) passen im Mittel |
+| 9 Anzeige passt nicht zur Rechnung | F7, F10, Zeiten am Berg (2.565) und im Abenteuer (66) passen im Mittel |
 | 17 Falsche Reihenfolge | F8, F9. Reihenfolge der Leute: 1.800 Bergtouren, 800 Abenteuer, 144 Expeditionen. Reihenfolge der Teams: 1 bis 4 Teams, je 10 Tage |
+
+## Nicht geprüft
+
+Reihenfolge der Meldungen in Expedition und Abenteuer. Engstellen in Expeditionen mit mehreren Teams. Der schnelle Gipfelplan mit und ohne Spieler (F3, „Wo noch“). Die unter F1 genannten weiteren Stellen (ExpeditionTag.cs:318, SpielkernSpaehen.cs:37). Woher die restlichen Unterschiede der Spielweisen an der Nose kommen (F10). Frühere Fehler sind nicht an jeder Schwesterstelle selbst ausgelöst.

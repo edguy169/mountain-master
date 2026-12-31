@@ -37,7 +37,7 @@ public static class TourGleich
         while (true)
         {
             if (++n > 40000) throw new Exception("hoert nicht auf");
-            if (tour.Frage is { } q) { fragen++; spur?.WriteLine($"  FRAGE {q.Lage} rat {q.Rat.Nr}"); tour.Antworte(q.Rat.Nr); }
+            if (tour.Frage is { } q) { fragen++; spur?.WriteLine($"  FRAGE {q.Lage} rat {q.Rat.Nr}"); int um = -1; if (Environment.GetEnvironmentVariable("UMKEHR") == "1" && q.Lage == Lagenart.Umkehrzeit) for (int k = 0; k < q.Moeglich.Count; k++) if (q.Moeglich[k].Art == Was.Umkehren) um = k; tour.Antworte(um >= 0 ? um : q.Rat.Nr); }
             else if (tour.Notfrage is { } nf) { not++; spur?.WriteLine($"  NOTFRAGE rat {nf.Rat}"); tour.AntworteNotfall(nf.Rat); }
             else if (!tour.Schritt()) { if (tour.Frage is null && tour.Notfrage is null) break; }
             for (; gemeldet < tour.Ereignisse.Count; gemeldet++) { var e = tour.Ereignisse[gemeldet]; erg.Add(e.Kennung); spur?.WriteLine($"{e.Tag:dd.MM.} {e.Uhr,5:0.0} {g.Z[e.Feld],5:0} m {e.Kennung,-26} {string.Join(",", e.Beteiligte)}"); }
