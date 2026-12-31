@@ -1,0 +1,251 @@
+Stelle	Art des Aufbaus	lief im Spiel	Ergebnis	Grund
+Seiten/Berg/Bergansicht.cs:43:Zahl ohne Format#1	Zahl ohne Format	gelaufen	entfällt	innerer Schlüssel oder Bildmaß, keine angezeigte Zahl
+Seiten/Berg/Bergansicht.cs:84:Zahl ohne Format#1	Zahl ohne Format	gelaufen	entfällt	innerer Schlüssel oder Bildmaß, keine angezeigte Zahl
+Seiten/Berg/Bergansicht.cs:107:Zahl ohne Format#1	Zahl ohne Format	gelaufen	entfällt	innerer Schlüssel oder Bildmaß, keine angezeigte Zahl
+Seiten/Berg/Bergansicht.cs:176:Fmt.Zahl#1	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/Bergansicht.cs:176:Text mit von#1	Text mit von	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/Bergansicht.cs:184:Text mit grad#1	Text mit grad	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/Bergansicht.cs:187:Text mit grad#1	Text mit grad	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/Bergansicht.cs:207:Spanne#1	Spanne	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/Bergansicht.cs:211:Text mit zahl#1	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/Bergansicht.cs:211:Fmt.Zahl#1	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/Bergansicht.cs:246:Text mit hoehe#1	Text mit hoehe	gelaufen	Fund F5	Höhe in Ortsnamen folgt der Einheit nicht
+Seiten/Berg/Bergansicht.cs:246:Fmt.Meter#1	Fmt.Meter	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/Bergansicht.cs:251:Text mit nr#1	Text mit nr	nie gelaufen	Verdacht	V2 Lagerschild trägt eine laufende Nummer der ganzen Gegend, im Spiel nicht erreicht
+Seiten/Berg/Bergansicht.cs:290:Text mit name#1	Text mit name	nie gelaufen	Verdacht	V1 „zuletzt gesehen“ wird nie gefüllt (nur gelesen)
+Seiten/Berg/Bergansicht.cs:290:Fmt.Uhr#1	Fmt.Uhr	nie gelaufen	Verdacht	V1 „zuletzt gesehen“ wird nie gefüllt (nur gelesen)
+Seiten/Berg/Bergansicht.cs:338:Zahl ohne Format#1	Zahl ohne Format	gelaufen	entfällt	innerer Schlüssel oder Bildmaß, keine angezeigte Zahl
+Seiten/Berg/BergansichtLinien.cs:96:Zahl ohne Format#1	Zahl ohne Format	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/BergansichtLinien.cs:99:Zahl ohne Format#1	Zahl ohne Format	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/BergansichtLinien.cs:100:Fmt.Meter#1	Fmt.Meter	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/BergansichtLinien.cs:102:Fmt.Zahl#1	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/BergansichtLinien.cs:119:Text mit hoehe#1	Text mit hoehe	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/BergansichtLinien.cs:119:Fmt.Meter#1	Fmt.Meter	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/BergansichtLinien.cs:131:Spanne#1	Spanne	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/BergansichtLinien.cs:132:Text mit frei#1	Text mit frei	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/BergansichtLinien.cs:132:Spanne#1	Spanne	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/BergansichtLinien.cs:132:Fmt.Zahl#1	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/BergansichtLinien.cs:156:Fmt.Zahl#1	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/BergansichtLinien.cs:158:Text mit zahl#1	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/BergansichtLinien.cs:158:Fmt.Zahl#1	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/BergansichtLinien.cs:192:Zahl ohne Format#1	Zahl ohne Format	gelaufen	entfällt	innerer Schlüssel oder Bildmaß, keine angezeigte Zahl
+Seiten/Berg/BergansichtLinien.cs:411:Fmt.Meter#1	Fmt.Meter	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/BergansichtLinien.cs:414:Fmt.Zahl#1	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/BergansichtLinien.cs:415:Text mit zahl#1	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/BergansichtLinien.cs:432:Text mit zahl#1	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/BergansichtLinien.cs:436:Text mit name#1	Text mit name	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Berg/BergansichtLinien.cs:449:Fmt.Zahl#1	Fmt.Zahl	nie gelaufen	entfällt	toter Code, kein Aufruf im Programm, keine Anzeige
+Seiten/Spiel/Kopfangaben.cs:117:Zahl ohne Format#1	Zahl ohne Format	gelaufen	entfällt	innerer Schlüssel oder Bildmaß, keine angezeigte Zahl
+Seiten/Spiel/Kopfangaben.cs:118:Zahl ohne Format#1	Zahl ohne Format	gelaufen	entfällt	innerer Schlüssel oder Bildmaß, keine angezeigte Zahl
+Seiten/Spiel/Kopfangaben.cs:118:Zahl ohne Format#2	Zahl ohne Format	gelaufen	entfällt	innerer Schlüssel oder Bildmaß, keine angezeigte Zahl
+Seiten/Spiel/Kopfangaben.cs:121:Zahl ohne Format#1	Zahl ohne Format	gelaufen	entfällt	innerer Schlüssel oder Bildmaß, keine angezeigte Zahl
+Seiten/Spiel/Kopfangaben.cs:121:Zahl ohne Format#2	Zahl ohne Format	gelaufen	entfällt	innerer Schlüssel oder Bildmaß, keine angezeigte Zahl
+Seiten/Spiel/Spielwerte.cs:75:Zahl ohne Format#1	Zahl ohne Format	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:106:Zahl ohne Format#1	Zahl ohne Format	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:106:Fmt.Monat#1	Fmt.Monat	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:109:Text mit laenge#1	Text mit laenge	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:109:Fmt.Strecke#1	Fmt.Strecke	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:109:Fmt.MonatJahr#1	Fmt.MonatJahr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:125:Zahl ohne Format#1	Zahl ohne Format	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:125:Zahl ohne Format#2	Zahl ohne Format	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:126:Zahl ohne Format#1	Zahl ohne Format	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:126:Fmt.Strecke#1	Fmt.Strecke	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:126:Text mit laenge#1	Text mit laenge	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:126:Fmt.Strecke#2	Fmt.Strecke	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:126:Zahl ohne Format#2	Zahl ohne Format	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:147:Tage#1	Tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:147:Zahl ohne Format#1	Zahl ohne Format	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:148:Text mit betrag#1	Text mit betrag	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:148:Fmt.Zahl#1	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:151:Fmt.Strecke#1	Fmt.Strecke	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:151:Text mit tage#1	Text mit tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:151:Tage#1	Tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:152:Fmt.Gewicht#1	Fmt.Gewicht	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:152:Zahl ohne Format#1	Zahl ohne Format	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:152:Text mit gewicht#1	Text mit gewicht	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:152:Fmt.Gewicht#2	Fmt.Gewicht	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:152:Fmt.Gewicht#3	Fmt.Gewicht	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:155:Text mit laenge#1	Text mit laenge	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:155:Fmt.Strecke#1	Fmt.Strecke	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:155:Fmt.TagMonatJahr#1	Fmt.TagMonatJahr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:235:Text mit tage#1	Text mit tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:235:Tage#1	Tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:245:Tage#1	Tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:245:Tage#2	Tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:245:Zahl ohne Format#1	Zahl ohne Format	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:245:Zahl ohne Format#2	Zahl ohne Format	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:246:Text mit strecke#1	Text mit strecke	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:246:Fmt.Strecke#1	Fmt.Strecke	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:246:Fmt.Gewicht#1	Fmt.Gewicht	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:251:Zahl ohne Format#1	Zahl ohne Format	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:262:Fmt.Tag#1	Fmt.Tag	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:262:Text mit tag#1	Text mit tag	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:262:Zahl ohne Format#1	Zahl ohne Format	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:262:Fmt.Zahl#1	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:262:Fmt.Km#1	Fmt.Km	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:262:Fmt.Strecke#1	Fmt.Strecke	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:295:Fmt.Km#1	Fmt.Km	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:299:Fmt.Km#1	Fmt.Km	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:299:Fmt.Strecke#1	Fmt.Strecke	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:299:Fmt.Km#2	Fmt.Km	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:328:Text mit km#1	Text mit km	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:328:Fmt.Zahl#1	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:328:Fmt.Km#1	Fmt.Km	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:328:Fmt.Strecke#1	Fmt.Strecke	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:328:Tage#1	Tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:330:Fmt.Zahl#1	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:330:Fmt.Zahl#2	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:331:Fmt.MonatJahr#1	Fmt.MonatJahr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:333:Fmt.Tag#1	Fmt.Tag	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteAbenteuer.cs:333:Fmt.Uhr#1	Fmt.Uhr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:63:Text mit name#1	Text mit name	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:108:Text mit uhr#1	Text mit uhr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:108:Fmt.Uhr#1	Fmt.Uhr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:133:Text mit nr#1	Text mit nr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:145:Text mit zahl#1	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:154:Fmt.Wochentag#1	Fmt.Wochentag	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:166:Fmt.Meter#1	Fmt.Meter	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:167:Text mit tage#1	Text mit tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:167:Tage#1	Tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:176:Fmt.Meter#1	Fmt.Meter	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:177:Fmt.Meter#1	Fmt.Meter	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:186:Text mit nr#1	Text mit nr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:193:Tage#1	Tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:196:Tage#1	Tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:196:Text mit zahl#1	Text mit zahl	gelaufen	Fund F6	„1 daily rations“
+Seiten/Spiel/SpielwerteExpedition.cs:196:Fmt.Zahl#1	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:196:Fmt.Zahl#2	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:196:Fmt.Zahl#3	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:196:Fmt.TagMonat#1	Fmt.TagMonat	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:202:Text mit nr#1	Text mit nr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:202:Fmt.TagMonat#1	Fmt.TagMonat	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:203:Fmt.TagMonat#1	Fmt.TagMonat	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:203:Zahl ohne Format#1	Zahl ohne Format	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:210:Zahl ohne Format#1	Zahl ohne Format	gelaufen	entfällt	innerer Schlüssel oder Bildmaß, keine angezeigte Zahl
+Seiten/Spiel/SpielwerteExpedition.cs:237:Zahl ohne Format#1	Zahl ohne Format	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:266:Zahl ohne Format#1	Zahl ohne Format	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:309:Zahl ohne Format#1	Zahl ohne Format	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:322:Tage#1	Tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:323:Text mit tag#1	Text mit tag	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:323:Fmt.TagMonat#1	Fmt.TagMonat	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteExpedition.cs:323:Fmt.Meter#1	Fmt.Meter	gelaufen	Fund F2	Höchster Punkt ist das höchste Lager
+Seiten/Spiel/SpielwerteExpedition.cs:325:Tage#1	Tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteFrei.cs:13:Zahl ohne Format#1	Zahl ohne Format	gelaufen	entfällt	innerer Schlüssel oder Bildmaß, keine angezeigte Zahl
+Seiten/Spiel/SpielwerteFrei.cs:25:Text mit zahl#1	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteFrei.cs:25:Text mit zahl#2	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteGrund.cs:9:Zahl ohne Format#1	Zahl ohne Format	gelaufen	entfällt	innerer Schlüssel oder Bildmaß, keine angezeigte Zahl
+Seiten/Spiel/SpielwerteGrund.cs:10:Zahl ohne Format#1	Zahl ohne Format	gelaufen	entfällt	innerer Schlüssel oder Bildmaß, keine angezeigte Zahl
+Seiten/Spiel/SpielwerteGrund.cs:19:Text mit kg#1	Text mit kg	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteGrund.cs:19:Fmt.Zahl#1	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteGrund.cs:19:Tage#1	Tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteGrund.cs:19:Text mit zahl#1	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteGrund.cs:20:Text mit tage#1	Text mit tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteGrund.cs:20:Tage#1	Tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteGrund.cs:21:Text mit braucht#1	Text mit braucht	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteGrund.cs:21:Fmt.Zahl#1	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteGrund.cs:21:Fmt.Zahl#2	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteGrund.cs:22:Text mit braucht#1	Text mit braucht	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteGrund.cs:22:Fmt.Zahl#1	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteGrund.cs:22:Fmt.Zahl#2	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteGrund.cs:23:Text mit stunden#1	Text mit stunden	gelaufen	Fund F6	„1 hours“
+Seiten/Spiel/SpielwerteGrund.cs:23:Fmt.Zahl#1	Fmt.Zahl	gelaufen	Fund F6	„1 hours“
+Seiten/Spiel/SpielwerteGrund.cs:26:Text mit tag#1	Text mit tag	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteGrund.cs:26:Fmt.TagMonat#1	Fmt.TagMonat	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteGrund.cs:26:Text mit tag#2	Text mit tag	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteGrund.cs:26:Fmt.TagMonat#2	Fmt.TagMonat	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteGrund.cs:54:Text mit nr#1	Text mit nr	gelaufen	Fund F6	„0 of 1 camps“
+Seiten/Spiel/SpielwerteGrund.cs:54:Text mit zahl#1	Text mit zahl	gelaufen	Fund F6	„0 of 1 camps“
+Seiten/Spiel/SpielwerteNeu.cs:53:Text mit alter#1	Text mit alter	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteNeu.cs:69:Zahl ohne Format#1	Zahl ohne Format	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteNeu.cs:98:Text mit nr#1	Text mit nr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteNeu.cs:135:Zahl ohne Format#1	Zahl ohne Format	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteNeu.cs:138:Text mit zahl#1	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteNeu.cs:166:Text mit zahl#1	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteNeu.cs:166:Text mit zahl#2	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwertePacken.cs:51:Text mit zahl#1	Text mit zahl	gelaufen	Fund F6	„1 rolls“
+Seiten/Spiel/SpielwertePacken.cs:51:Fmt.Zahl#1	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwertePacken.cs:51:Text mit zahl#2	Text mit zahl	gelaufen	Fund F6	„1 rolls“
+Seiten/Spiel/SpielwertePacken.cs:51:Fmt.Zahl#2	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwertePacken.cs:64:Fmt.Gewicht#1	Fmt.Gewicht	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwertePacken.cs:64:Fmt.Gewicht#2	Fmt.Gewicht	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwertePacken.cs:68:Text mit name#1	Text mit name	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwertePacken.cs:82:Fmt.Zahl#1	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwertePacken.cs:83:Text mit zahl#1	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwertePacken.cs:83:Fmt.Zahl#1	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwertePacken.cs:84:Text mit betrag#1	Text mit betrag	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwertePacken.cs:84:Fmt.Zahl#1	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwertePackgrund.cs:21:Text mit zahl#1	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwertePackgrund.cs:21:Fmt.Zahl#1	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwertePackgrund.cs:33:Text mit kg#1	Text mit kg	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwertePackgrund.cs:33:Fmt.Zahl#1	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwertePackgrund.cs:33:Text mit tage#1	Text mit tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwertePackgrund.cs:33:Tage#1	Tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwertePackgrund.cs:33:Text mit zahl#1	Text mit zahl	gelaufen	Fund F6	Flaschen ohne Einzahl (im Spiel nicht gesehen)
+Seiten/Spiel/SpielwertePackgrund.cs:33:Fmt.Zahl#2	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwertePackgrund.cs:34:Text mit nr#1	Text mit nr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteTeam.cs:18:Text mit nr#1	Text mit nr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteTeam.cs:26:Text mit alter#1	Text mit alter	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteTeam.cs:31:Text mit nr#1	Text mit nr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteTeam.cs:91:Text mit alter#1	Text mit alter	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteTour.cs:84:Text mit grad#1	Text mit grad	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteTour.cs:84:Fmt.Temperatur#1	Fmt.Temperatur	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteTour.cs:93:Fmt.Tag#1	Fmt.Tag	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteTour.cs:93:Text mit uhr#1	Text mit uhr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteTour.cs:93:Fmt.Uhr#1	Fmt.Uhr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteTour.cs:93:Text mit hoehe#1	Text mit hoehe	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteTour.cs:93:Fmt.Meter#1	Fmt.Meter	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteTour.cs:119:Tage#1	Tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteTour.cs:126:Text mit zahl#1	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteTour.cs:168:Text mit nr#1	Text mit nr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteTour.cs:168:Text mit zahl#1	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteTour.cs:185:Fmt.Tag#1	Fmt.Tag	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteTour.cs:185:Fmt.Uhr#1	Fmt.Uhr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteTour.cs:194:Fmt.MonatJahr#1	Fmt.MonatJahr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteTour.cs:197:Fmt.Zahl#1	Fmt.Zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteWand.cs:68:Fmt.Meter#1	Fmt.Meter	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteWand.cs:73:Text mit tage#1	Text mit tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteWand.cs:73:Tage#1	Tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteWand.cs:80:Zahl ohne Format#1	Zahl ohne Format	gelaufen	entfällt	innerer Schlüssel oder Bildmaß, keine angezeigte Zahl
+Seiten/Spiel/SpielwerteWand.cs:81:Fmt.Meter#1	Fmt.Meter	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteZiel.cs:23:Text mit hoehe#1	Text mit hoehe	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteZiel.cs:23:Fmt.Meter#1	Fmt.Meter	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteZiel.cs:85:Zahl ohne Format#1	Zahl ohne Format	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteZiel.cs:85:Fmt.Monat#1	Fmt.Monat	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteZiel.cs:88:Zahl ohne Format#1	Zahl ohne Format	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteZiel.cs:91:Fmt.MonatJahr#1	Fmt.MonatJahr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteZiel.cs:102:Text mit jahr#1	Text mit jahr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Seiten/Spiel/SpielwerteZiel.cs:102:Zahl ohne Format#1	Zahl ohne Format	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Erzaehler.cs:175:Uhr#1	Uhr	gelaufen	Fund F3	{uhr} bekommt an zwei Stellen die jetzige statt der abgesprochenen Zeit
+Szenen/Erzaehler.cs:191:Text mit zahl#1	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Erzaehler.cs:192:Text mit hoehe#1	Text mit hoehe	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Erzaehler.cs:192:_fmt.Meter#1	_fmt.Meter	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Szenenfolge.cs:256:Dauer#1	Dauer	nie gelaufen	Verdacht	V3 Knöpfe im Notfall nicht erreicht, Dauer läuft über dieselbe Funktion wie die geprüften Knöpfe
+Szenen/Szenenfolge.cs:287:Text mit zahl#1	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Szenenfolge.cs:287:Text mit zahl#2	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Szenenfolge.cs:288:Text mit zahl#1	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Szenenfolge.cs:289:Text mit zahl#1	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Szenenfolge.cs:296:Dauer#1	Dauer	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Szenenfolge.cs:302:Text mit zahl#1	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Szenenfolge.cs:302:Text mit zahl#2	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Szenenfolge.cs:312:Dauer#1	Dauer	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Szenenfolge.cs:312:Schrittdauer#1	Schrittdauer	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Tourende.cs:13:Text mit uhr#1	Text mit uhr	nie gelaufen	entfällt	nur von Prüfungen aufgerufen, keine Anzeige im Spiel
+Szenen/Tourende.cs:13:Erzaehler.Uhr#1	Erzaehler.Uhr	nie gelaufen	entfällt	nur von Prüfungen aufgerufen, keine Anzeige im Spiel
+Szenen/Tourende.cs:23:Erzaehler.Uhr#1	Erzaehler.Uhr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Tourende.cs:31:Erzaehler.Uhr#1	Erzaehler.Uhr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Tourende.cs:45:Text mit zahl#1	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Tourende.cs:45:Text mit zahl#2	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Tourende.cs:46:Text mit tage#1	Text mit tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Tourende.cs:47:Text mit tage#1	Text mit tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Tourende.cs:47:Text mit tage#2	Text mit tage	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Tourende.cs:48:f.TagMonat#1	f.TagMonat	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Tourende.cs:48:Erzaehler.Uhr#1	Erzaehler.Uhr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Tourende.cs:48:f.TagMonat#2	f.TagMonat	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Tourende.cs:48:Erzaehler.Uhr#2	Erzaehler.Uhr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Tourende.cs:48:f.Meter#1	f.Meter	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Szenen/Tourende.cs:53:Erzaehler.Uhr#1	Erzaehler.Uhr	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Teams/Tage.cs:36:f.Tag#1	f.Tag	nie gelaufen	entfällt	keine angezeigte Zahl (Fehltreffer des Suchskripts)
+Wert/Tourbericht.cs:25:Text mit zahl#1	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Wert/Tourbericht.cs:31:Text mit zahl#1	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Wert/Tourbericht.cs:36:Text mit zahl#1	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
+Wert/Tourbericht.cs:37:Text mit zahl#1	Text mit zahl	gelaufen	stimmt	gelaufen, Zahl passt zur Beschriftung, Umrechnung im Vergleich
