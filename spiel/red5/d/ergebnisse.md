@@ -165,3 +165,16 @@ Schwere A: 16 von 16 bestätigt.
 | F36 | bestätigt (Code) | Drueber.cs 95 beachtet Speichere() nicht |
 | F24 | nicht nachgestellt | |
 | F33, F34, F35 | nicht nachgestellt | hätte kaputte Kopien gebraucht |
+
+## Art 31: Prüfungen, die wenig prüfen (nur gelesen, red5/d/art31.py)
+
+672 Prüfungen (ohne Karriere und Kindheit). Jede hat eine Behauptung, selbst oder über eine Hilfe.
+
+1. Ausgedachter Berg statt echter Karte: Leiten/ExpeditionTests.cs (Testberg), Leiten/SpaehenTests.cs (Unbekannterberg).
+2. Gefahren abgeschaltet: Bewegung/SicherungTests.cs, Bewegung/FixTests.cs 131, 357, 454 (Probetouren.OhneGefahren).
+3. Helfer am Berg durch Platzhalter ersetzt: Notfall/EreignisTests.cs, Notfall/NotfalltourTests.cs (Station, Team, Niemand).
+4. Ohne Karte still übersprungen, weder grün noch rot: PruefungFaelltAus an 13 Stellen.
+5. Sehr weite Grenzen: EreignisTests.cs 43 (1.000 bis 9.000 m), 47 (0,4 bis 30 Stunden), GefahrenTests.cs 113 (neue Wechte nach 1 bis 399 Tagen), LinienplanerTests.cs 173 (30 bis 90 Stunden), SpaehenTests.cs 62 (3 bis 14 Tage).
+6. Elf Prüfungen mit nur einer Behauptung der Art "mehr als nichts" (Ausgabe des Skripts).
+7. Eine vorhandene Prüfung ist rot: Fixseile_altern_und_reissen (P8-F21).
+Die 40 verdrehten Stellen aus dem Protokoll sind laut Auftrag nicht gemacht.
