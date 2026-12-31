@@ -44,7 +44,8 @@ class Karte:
         s.lauf('glatt',['../routen_glatt.py',s.K['ordner'],MASSIVE],900+25*s.mio(),False)      # Zacken in den Routen glätten. Gelingt es nicht, bleibt die Karte, wie sie ist
         s.lauf('linien_gefahr',['../linien_gefahr.py',s.K['ordner'],'--projekt',MASSIVE],900+25*s.mio(),False)      # auf einem Sporn läuft die Linie auf der Rippe, nicht in der Rinne daneben (KARTEN-S 2)
         s.lauf('linien_verlauf',['../linien_verlauf.py',s.K['ordner'],'--projekt',MASSIVE],900+25*s.mio(),False)      # von Hand festgelegte Verläufe aus verfahren/verlauf (KARTEN-S 3)
-        s.lauf('stellen',['../stellen.py','richte',s.K['ordner'],'--projekt',MASSIVE],900+25*s.mio(),False);return True      # Bänder und berühmte Stellen (KARTEN-S). Gelingt es nicht, bleibt die Karte ohne sie gültig
+        s.lauf('stellen',['../stellen.py','richte',s.K['ordner'],'--projekt',MASSIVE],900+25*s.mio(),False)      # Bänder und berühmte Stellen (KARTEN-S). Gelingt es nicht, bleibt die Karte ohne sie gültig
+        s.lauf('angaben',['../karten_angaben.py',s.K['ordner'],'--projekt',MASSIVE],900,False);return True      # unbekannter Verlauf, Baujahre jüngerer Hütten (KARTEN-S 5)
     def pruefen(s):
         r={}
         for w in ('pruefen','widerspruch','selbst'):

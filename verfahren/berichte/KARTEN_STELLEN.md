@@ -822,3 +822,56 @@ An 27 Wänden zählt heute mindestens eine Route mit unbekanntem Verlauf. An 17 
 - Etappenblätter der neun Karten neu.
 - Grün: Daten, Gelände, Linienplaner, Pendeln, Lager, Ereignisse, Fix, Etappen, Fern. Die Prüfung, ob alle Etappenblätter in unter einer Sekunde gelesen sind, lag einmal bei 1,05 Sekunden und danach dreimal darunter, die Blätter sind nicht größer geworden. Kein Gesamtlauf.
 - Bilder vorher (rot) und nachher (grün) für Yosemite, Matterhorn und Fitz Roy in `verfahren/berichte/bilder_linien/`, Dateien mit `s4` am Anfang. Bei El Flaco con Domingo liegt das geänderte Stück im Vorbau unter der Wand, es ist nicht auf dem Bild.
+
+# KARTEN-S 5 (31.12.2026, Chat G1)
+
+Alle vier Punkte sind eingebaut. Kein Neubau, Felder, Feldnummern und Gefahren sind gleich geblieben.
+
+### 1. Unbekannter Verlauf
+
+Alle 208 Routen tragen in der Karte jetzt die Angabe `"verlauf": "unbekannt"`. Bei der Frage, ob eine Wand schon eine Direttissima hat, überspringt das Spiel sie. Klettern kann man sie wie bisher. Karten ohne die Angabe und alte Spielstände laden weiter. Die Angabe kommt aus `verfahren/verlauf/`. Ist ein Verlauf nachgeschlagen und dort eingetragen, nimmt `karten_angaben.py` sie wieder weg. Das passiert auch nach jedem neuen Bau einer Karte.
+
+### 2. Grate
+
+Eine Route zählt nicht mehr, wenn mehr als die Hälfte ihrer Kletterfelder auf dem Grat oder gleich daneben liegt. Die Regel gilt für bekannte und neue Routen gleich.
+
+**Warum „oder gleich daneben“.** Als Gratfeld ist auf der Karte nur die Schneide selbst markiert. Selbst am Stüdlgrat sind das nur 14 % der Kletterfelder, am Südgrat der Ulvetanna 26 %. Mit den Gratfeldern allein wäre keine einzige Route herausgefallen. Mit den Feldern daneben sind es 59 % und 61 %.
+
+| Route | Direttissima | Grund |
+|---|---|---|
+| Stüdlgrat | nein | 59 % am Grat |
+| Ulvetanna, Südgrat | nein | 61 % am Grat |
+| Mittellegigrat | nein | weicht zu weit ab. Am Grat liegen nach der Messung nur 32 %, allein an der neuen Regel hängt er also nicht |
+| Hasse-Brandler | ja | |
+| Japaner-Direttissima | ja | |
+
+Sechs gerade Routen fallen dadurch heraus. Außer den beiden Graten oben sind das der Direkte Südwestgrat am Wetterhorn, zwei Einträge am Nordgrat des Ganesh II und die Norwegian Route in der Nordwand der Ulvetanna. **Die letzte heißt Nordwand, läuft auf der Karte aber zu 56 % dicht an der Kante.** Ich habe keine Ausnahme gemacht.
+
+### 3. Baujahre
+
+| Hütte | Karte | Baujahr | Woher |
+|---|---|---|---|
+| R.C. Hind Hut | Mount Assiniboine | 1971 | Lagerliste, „nicht 1963“ |
+| Rifugio Tissi | Civetta | 1963 | Lagerliste, im Lauf des Jahres 1963 eröffnet, nicht sicher vor März |
+| Everest 84 am Eissee | Rila | 1984 | Jahr im Namen |
+| Thugla, Unterkunft der Amerikaner 2015 | Everest | 2015 | Jahr im Namen |
+
+Das Jahr 1964 als „nach 1963“ war nirgends nötig. Rifugio Monzino und Mönchsjochhütte hatten ihr Baujahr schon. Alle anderen Hütten bleiben, wie sie sind.
+
+**Refuge de l'Envers des Aiguilles bleibt ohne Baujahr.** Die Lagerliste widerspricht sich. Ein Eintrag sagt „nach 1963“ ohne Jahr, der andere nennt die Einweihung am 9. Juli 1957. Das genaue Datum wiegt mehr, also steht sie wie bisher.
+
+Einige Lagerplätze im Himalaya tragen auch ein Jahr im Namen, aber kein Baujahr, zum Beispiel „Basislager der Japaner 1995“. Das sind Zeltplätze und keine Hütten, ich habe sie nicht geändert.
+
+### 4. Die neue Liste
+
+In `verfahren/DIRETTISSIMA.md` stehen jetzt 131 Routen an 88 Wänden, vorher 166 an 110. 29 gerade Routen zählen wegen unbekanntem Verlauf nicht, sechs wegen des Grats. Beide Gruppen haben dort eine eigene Tabelle. Auf sechs Karten mit dem Spiel selbst verglichen, dieselben Routen.
+
+### Fragen an dich
+
+1. Soll die Norwegian Route an der Ulvetanna als Wand zählen? Mein Vorschlag ist nein, solange die Karte sie an der Kante zeigt. Dann eher irgendwann ihren Verlauf nachschlagen.
+
+### Prüfungen
+
+- Zwei neue Prüfungen: Grate und unbekannte Verläufe, und die Hind Hut, die 1970 noch nicht steht und 1971 schon.
+- Grün: Linienplaner, Daten, Jahr, Fern, Ruhm, Wert, Lager, Pendeln, Etappen. Kein Gesamtlauf.
+- Etappenblätter der vier Karten mit neuen Baujahren sind neu, bei den übrigen ändert sich darin nichts.

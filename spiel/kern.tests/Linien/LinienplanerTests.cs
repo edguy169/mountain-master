@@ -199,6 +199,41 @@ public static class LinienplanerTests
         Ist.Wahr(!Direttissima.SchonGemacht(l.Welt, M("Heckmair").Wand, l.Gipfel, r), "Anfang 1966 gab es in der Nordwand noch keine"); Ist.Wahr(Direttissima.SchonGemacht(BewegungHilfe.Welt(Ort.Eiger, 1970, 1), M("Heckmair").Wand, l.Gipfel, r), "1970 schon");
     }
 
+    /// <summary>KARTEN-S 5: Ein Grat ist keine Wand (Merkliste 52), und eine Route, deren Verlauf niemand kennt, sperrt keine.</summary>
+    [Pruefung]
+    public static void Grate_und_Routen_mit_unbekanntem_Verlauf_sind_keine_Direttissima()
+    {
+        static (Spielkern K, WeltAmBerg W, Func<string, string, Geradheit> M, Linienregeln R)? Auf(string karte)
+        {
+            if (Ort.Karte(karte) is null) return null;
+            var k = new Spielkern(Ort.Wurzel(), 1); k.Starte(karte); var w = k.BaueWelt(2020, 1); var g = w.Gelaende; var r = k.Linienplaner.Regeln;
+            return (k, w, (id, gipfel) => Direttissima.Miss(g, g.Routen.First(x => x.Id == id).Felder, g.Orte.First(o => o.Art == "gipfel" && o.Name == gipfel).Feld, r), r);
+        }
+        int da = 0;
+        void Gilt(string karte, string gipfel, string id, bool soll) { if (Auf(karte) is not { } a) return; da++; using var _ = a.K as IDisposable; Ist.Gleich(soll, a.M(id, gipfel).Gerade, id); }
+        Gilt(Ort.Eiger, "Eiger", "ROUTE_EIGER_NORTH_FACE_JAPANESE_DIRETTISSIMA", true);
+        Gilt(Ort.Eiger, "Eiger", "ROUTE_EIGER_MITTELLEGI_RIDGE_EIGER_TRAVERSE", false);
+        Gilt("massiv_24_grossglockner_zillertal", "Großglockner", "ROUTE_GROSSGLOCKNER_ST_DLGRAT", false);
+        Gilt("massiv_199_fenriskjeften", "Ulvetanna", "MM_NEU_ULVETANNA_SUEDGRAT", false);
+        Gilt("massiv_08_tre_cime", "Tre Cime di Lavaredo", "ROUTE_TRE_CIME_DI_LAVAREDO_CIMA_OVEST_HASSE_BRANDLER", true);
+        Ist.Wahr(da >= 2, "am Eiger geht es immer");
+
+        var y = Auf(Ort.Yosemite)!.Value; var yg = y.W.Gelaende; int sentinel = yg.Orte.First(o => o.Art == "gipfel" && o.Name == "Sentinel Rock").Feld;
+        var west = yg.Routen.First(x => x.Id == "ROUTE_SENTINEL_ROCK_WEST_FACE"); var westwand = y.M(west.Id, "Sentinel Rock"); var steck = y.M("ROUTE_SENTINEL_ROCK_STECKSALATH", "Sentinel Rock");
+        Ist.Wahr(west.VerlaufUnbekannt && westwand.Gerade && y.W.Jahr.Kennt(west.Nr), "die Westwand ist gerade eingezeichnet und bekannt, ihren Verlauf kennt niemand");
+        Ist.Wahr(!Direttissima.SchonGemacht(y.W, westwand.Wand, sentinel, y.R), "sie sperrt ihre Wand nicht");
+        Ist.Wahr(steck.Gerade && Direttissima.SchonGemacht(y.W, steck.Wand, sentinel, y.R), "die Nordwand ist mit Steck-Salathé vergeben");
+    }
+
+    /// <summary>KARTEN-S 5: Klar jüngere Hütten stehen erst ab ihrem Baujahr (Merkliste 51), alte ohne Baujahr immer.</summary>
+    [Pruefung]
+    public static void Juengere_Huetten_stehen_erst_ab_ihrem_Baujahr()
+    {
+        const string karte = "massiv_78_kanadische_rockies_mount_assiniboine"; if (Ort.Karte(karte) is null) throw new PruefungFaelltAus("die Karte ist hier nicht da");
+        var k = new Spielkern(Ort.Wurzel(), 1); k.Starte(karte); var hind = k.BaueWelt(1970, 1).Gelaende.Orte.First(o => o.Name == "R.C. Hind Hut");
+        Ist.Wahr(!hind.StehtIm(1963) && !k.BaueWelt(1970, 1).Jahr.Steht(hind.Nr) && k.BaueWelt(1971, 1).Jahr.Steht(hind.Nr), "die Hütte von 1971");
+    }
+
     /// <summary>FIX-8: Vorschläge suchen nicht mehr jedes Mal den halben Berg ab. Es müssen Feld für Feld dieselben Wege herauskommen wie mit der einfachen Suche, durch Wände und zu Gipfeln, bei viel und wenig Grau, auch wenn schon Linien weg sind.</summary>
     [Pruefung]
     public static void Die_schnelle_Suche_findet_genau_dieselben_Wege()

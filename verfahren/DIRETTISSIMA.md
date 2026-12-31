@@ -1,8 +1,8 @@
 # Welche Routen das Spiel als Direttissima zählt
 
-Geschrieben von `verfahren/direttissima_liste.py`, gemessen wie in `spiel/kern/Linien/Direttissima.cs`: Wand ab 300 m, die Route endet am Gipfel, und sie weicht nirgends mehr als 10 % der Wandhöhe von der Senkrechten unter dem Gipfel ab. 166 Routen an 110 Wänden auf 48 Karten.
+Geschrieben von `verfahren/direttissima_liste.py`, gemessen wie in `spiel/kern/Linien/Direttissima.cs`: Wand ab 300 m, die Route endet am Gipfel, und sie weicht nirgends mehr als 10 % der Wandhöhe von der Senkrechten unter dem Gipfel ab. 131 Routen an 88 Wänden auf 40 Karten.
 
-**Verlauf unbekannt** heißt, die Linie auf der Karte ist nur ein Platzhalter (`verfahren/verlauf/`). Eine solche Route darf keine Wand als vergeben sperren, heute tut sie es noch. Das betrifft 27 Wände.
+Nicht dabei sind Routen, die vor allem am Grat laufen, und Routen, deren Verlauf niemand kennt. Beide stehen darunter.
 
 ## Je Wand, die älteste zuerst
 
@@ -26,18 +26,13 @@ Geschrieben von `verfahren/direttissima_liste.py`, gemessen wie in `spiel/kern/L
 | 05_mont_blanc | Les Droites | Cornuau-Davaille, Nordwand (1955, 79 m), Maria Callas Memorium, Nordwand (1994, 66 m), Les Talibans, Nordwand (2008, 50 m) |
 | 06_eiger_moench_jungfrau | Eiger | Nordwand, John-Harlin-Direttissima (1966, 166 m), Nordwand, Japaner-Direttissima (1969, 111 m), Ideal-Direttissima (1983, 117 m), Métanoïa (1991, 96 m) |
 | 06_eiger_moench_jungfrau | Mönch | Nordwand, Renshaw-Wilkinson (Winter) (1976, 79 m) |
-| 06_eiger_moench_jungfrau | Wetterhorn | Direkter Südwestgrat (1945, 88 m) |
 | 06_eiger_moench_jungfrau | Wetterhorn | Nordwand (Weg von Finzi, Grosse Scheidegg zum Scheidegg-Wetterhorn und Nordgrat) (1929, 130 m), Nordwand, Kato-Route (japanische Mannschaft) (1971, 132 m) |
 | 07_matterhorn | L'Évêque | Südostwand, linker Pfeiler (Route Neuenschwander) (1983, 26 m) |
 | 07_matterhorn | Matterhorn | Nordwand, Bonatti-Direkte (1965, 105 m) |
 | 07_matterhorn | Besso | Nordwestcouloir (1865, 44 m) |
 | 07_matterhorn | Bishorn | Nordostwand (1906, 61 m) |
-| 08_dolomiten_marmolada | Marmolada | Alte Südwand, Weg Bettega-Tomasson (Via classica) zur Punta Penia (1901, 71 m), Via Ombrello, Südwand der Punta Penia (1982, 29 m, Verlauf unbekannt) |
-| 08_dolomiten_marmolada | Punta Rocca | Harlekin, Südwand der Punta Rocca (1977, 20 m, Verlauf unbekannt) |
-| 08_dolomiten_marmolada | Sass Rigais | Nordwestwand (Glanvell und von Saar) (1935, 59 m, Verlauf unbekannt) |
-| 08_dolomiten_marmolada | Cimon della Pala | Südwestwand (Leuchs-Route) (1905, 32 m, Verlauf unbekannt) |
-| 08_dolomiten_marmolada | Cimon della Pala | Via degli Allievi (Nordwand, Mischroute) (2019, 37 m, Verlauf unbekannt) |
-| 08_dolomiten_marmolada | Sass Maor | Ostwand, Solleder-Kummer-Route (1926, 42 m), Masada (Ostwand) (2001, 54 m, Verlauf unbekannt) |
+| 08_dolomiten_marmolada | Marmolada | Alte Südwand, Weg Bettega-Tomasson (Via classica) zur Punta Penia (1901, 71 m) |
+| 08_dolomiten_marmolada | Sass Maor | Ostwand, Solleder-Kummer-Route (1926, 42 m) |
 | 08_dolomiten_marmolada | Grohmannspitze | Dibona-Route (Süd- bis Südwestwand) (1911, 36 m) |
 | 08_dolomiten_marmolada | Langkofel | Nordostwand, Pichl-Route (1918, 36 m) |
 | 08_tre_cime | Cima Ovest - Westliche Zinne | Schweizer Führe (Italo Svizzera) durch die Nordwand der Cima Ovest (1959, 27 m), Alpenliebe an der Nordwand der Cima Ovest (1996, 41 m), Pan Aroma durch das große Dach der Cima Ovest (2007, 39 m), Project Fear durch das große Dach der Cima Ovest (2014, 44 m) |
@@ -45,70 +40,54 @@ Geschrieben von `verfahren/direttissima_liste.py`, gemessen wie in `spiel/kern/L
 | 08_tre_cime | Tre Cime di Lavaredo | Au Milieu de Nulle Part (2005, 39 m) |
 | 09_yosemite | Lost Arrow Spire | Lost Arrow Chimney (1947, 28 m) |
 | 09_yosemite | Sentinel Rock | Steck-Salathé (1950, 33 m) |
-| 09_yosemite | Sentinel Rock | West Face (1960, 40 m, Verlauf unbekannt) |
 | 09_yosemite | Washington Column | The Prow (1969, 20 m) |
 | 10_fitz_roy_cerro_torre | Aguja Desmochada | El Facón (Südwand) (2004, 142 m), CoDa (Südwand) (2011, 142 m), Brass Parrot (El Cóndor, Golden Eagle und Sound and the Fury) (2011, 142 m) |
-| 10_fitz_roy_cerro_torre | Aguja de la Silla | Carril Rápido (Südwand rechts) (2013, 34 m, Verlauf unbekannt) |
-| 10_fitz_roy_cerro_torre | Aguja de l'S | Josh Aike (Südostwand links) (1994, 39 m), La Femme de ma Vie (Ostwand, Mitte) (1995, 34 m, Verlauf unbekannt), Haizea (Ostwand, rechts der Femme de ma Vie) (2019, 25 m) |
+| 10_fitz_roy_cerro_torre | Aguja de l'S | Josh Aike (Südostwand links) (1994, 39 m), Haizea (Ostwand, rechts der Femme de ma Vie) (2019, 25 m) |
 | 10_fitz_roy_cerro_torre | Fitz Roy | Californiana (Südwestpfeiler, Fun-Hog-Route) (1968, 56 m), Boris Simoncic (Südwand) (1985, 44 m), The Colorado Route (Südwand) (2016, 56 m) |
 | 10_fitz_roy_cerro_torre | Fitz Roy | Pilar Este (Ostpfeiler) (1976, 84 m), El Corazón (Ostwand) (1992, 66 m), Royal Flush (Ostwand links von El Corazón) (1995, 100 m), Línea de Eleganza (Ostwand) (2004, 73 m), Un Mar de Sueños (Südostwand) (2012, 35 m) |
-| 10_fitz_roy_cerro_torre | Cerro Piergiorgio | Greenpeace (Nordwestwand, rechts) (1985, 35 m, Verlauf unbekannt), Vía del Hermano (Nordwestwand) (2008, 37 m), Gringos Locos (Nordwestwand) (2025, 65 m) |
+| 10_fitz_roy_cerro_torre | Cerro Piergiorgio | Vía del Hermano (Nordwestwand) (2008, 37 m), Gringos Locos (Nordwestwand) (2025, 65 m) |
 | 112_kishtwar | Kishtwar Shivling | Nordwand über den Sporn (Erstbesteigung) (1983, 216 m) |
 | 11_annapurna | Gangapurna | Südwand direkt, Korean Way (Koreaner 2016) (2016, 94 m) |
 | 130_damaraland_spitzkoppe | Great Spitzkoppe | Nothing in Moderation (2001, 37 m) |
 | 14_denali | Mount Hunter | North Face (Lowe und Kennedy, 1977) (1977, 172 m) |
 | 14_denali | Mount Dickey | Blood from the Stone (Ostwand, 2002) (2002, 114 m), Aim for the Bushes (Ostwand, 2023) (2023, 106 m) |
-| 15_torres_del_paine | Torre Central del Paine | South African Route (Sudafricana, Nordostverschneidung) (1974, 72 m), Magico Est (Ostwand) (1986, 61 m, Verlauf unbekannt) |
-| 15_torres_del_paine | Torre Central del Paine | La Ballena de los Vientos (Südostwand) (1991, 28 m, Verlauf unbekannt), Insumisioa (Ostwand) (1994, 33 m) |
-| 15_torres_del_paine | Torre Central del Paine | Rosso di Sera (Westwand) (1986, 47 m, Verlauf unbekannt), Ragni di Lecco (Südwand) (1986, 60 m), Via delle Mamme (Westwand) (1992, 48 m) |
+| 15_torres_del_paine | Torre Central del Paine | South African Route (Sudafricana, Nordostverschneidung) (1974, 72 m) |
+| 15_torres_del_paine | Torre Central del Paine | Insumisioa (Ostwand) (1994, 33 m) |
+| 15_torres_del_paine | Torre Central del Paine | Ragni di Lecco (Südwand) (1986, 60 m), Via delle Mamme (Westwand) (1992, 48 m) |
 | 15_torres_del_paine | Torre Central del Paine | Antxon Eta Gaiska (Nordwestwand) (1998, 61 m) |
 | 15_torres_del_paine | Torre Norte del Paine | Plate Tectonics (Ostwand) (2013, 22 m) |
-| 15_torres_del_paine | Torre Sur del Paine | Aste (Nordwand und Nordgrat) (1963, 62 m, Verlauf unbekannt) |
-| 15_torres_del_paine | Torre Sur del Paine | In the Eye of the Hurricane (Ostwand) (1992, 70 m), Hoth (Südostpfeiler) (2000, 55 m), Self Right to Suicide (Ostwand) (2004, 43 m), Wall of Paine (Südostwand) (2013, 25 m, Verlauf unbekannt) |
-| 163_cordillera_huayhuash | Siula Grande | Westwand, Simpson-Yates (1985, 66 m, Verlauf unbekannt) |
+| 15_torres_del_paine | Torre Sur del Paine | In the Eye of the Hurricane (Ostwand) (1992, 70 m), Hoth (Südostpfeiler) (2000, 55 m), Self Right to Suicide (Ostwand) (2004, 43 m) |
 | 163_cordillera_huayhuash | Yerupajá | Westwand Direttissima (Eberhard/Götz) (1977, 58 m) |
-| 164_bugaboos | Howser Spire | The Shooting Gallery (1981, 72 m, Verlauf unbekannt), Spicy Red Beans and Rice (1981, 52 m, Verlauf unbekannt) |
 | 164_bugaboos | Snowpatch Spire | Bugaboo Corner (1971, 42 m), Tom Egan Memorial Route (2022 eingestürzt) (1978, 28 m), Sunshine Crack (1980, 37 m), Welcome to the Machine (2015, 43 m) |
-| 165_pamir_alai | Rocky Ak-Su | Nordwand Troschtschinenko (1982, 49 m), Couloir Moschnikow (Moshnikov's Split) (1984, 129 m), Rechter Pfeiler Kostenko (1988, 41 m, Verlauf unbekannt), Rechter Teil der Nordwand Perschin (1988, 133 m), Begradigter Perschin (Klenow) (1996, 125 m), Kalte Verschneidung (Antonow) (1997, 109 m), Rechter Pfeiler Mogila (2006, 113 m), Transerfing (frei, Brüder Nefedow) (2011, 83 m) |
+| 165_pamir_alai | Rocky Ak-Su | Nordwand Troschtschinenko (1982, 49 m), Couloir Moschnikow (Moshnikov's Split) (1984, 129 m), Rechter Teil der Nordwand Perschin (1988, 133 m), Begradigter Perschin (Klenow) (1996, 125 m), Kalte Verschneidung (Antonow) (1997, 109 m), Rechter Pfeiler Mogila (2006, 113 m), Transerfing (frei, Brüder Nefedow) (2011, 83 m) |
 | 165_pamir_alai | Pik Slesova | Perestroika Crack (1991, 39 m), Südwestwand (5B) (1997, 32 m) |
-| 16_wetterstein_und_karwendel | Grubenkarspitze | Die Hölle ist im Paradies (2007, 47 m, Verlauf unbekannt) |
-| 16_wetterstein_und_karwendel | Laliderer Spitze | Nordwand Auckenthaler und Schmidhuber (1932, 45 m), Magic Line (2012, 45 m, Verlauf unbekannt) |
+| 16_wetterstein_und_karwendel | Laliderer Spitze | Nordwand Auckenthaler und Schmidhuber (1932, 45 m) |
 | 16_wetterstein_und_karwendel | Schüsselkarspitze | Folies Bergères oder Arktischer Sommer (1985, 30 m) |
 | 16_wetterstein_und_karwendel | Hochwanner | Direkte Nordwand (1923, 53 m) |
 | 16_wetterstein_und_karwendel | Oberreintalturm | Nordkante und Schmid-Barth-Kamin (1908, 37 m) |
-| 170_baffin_island_auyuittuq | Mount Asgard | Nordturm, Porter Route in der Nordwestwand (1975, 50 m, Verlauf unbekannt) |
 | 170_baffin_island_auyuittuq | Punkt 2.009 | Südturm, Sensory Overload (2012, 85 m) |
 | 170_baffin_island_auyuittuq | Mount Thor | Direkte Westwand (1985, 115 m) |
 | 178_mackenzie_mountains | Lotus Flower Tower | Südostwand (McCarthy, Frost, Bill) (1968, 36 m) |
-| 180_central_hindu_kush_koh_e_bandaka | Koh-e Bandaka | Nordwestwand (Japaner 1969) (1969, 156 m, Verlauf unbekannt) |
 | 18_kaisergebirge | Predigtstuhl | Nordostpfeiler (1990, 46 m) |
 | 18_kaisergebirge | Predigtstuhl | Phantom (2010, 18 m), Gral (2025, 26 m) |
 | 18_kaisergebirge | Totenkirchl | Dülfer-Kamin (Nordost) (1911, 27 m) |
-| 192_ganesh_und_sringi | Ganesh II | Nordgrat und Nordwand (Erstbesteigung 1981) (1981, 239 m), Abstieg über die Nordseite (1981, 215 m) |
 | 193_western_kokshaal_too | Kyzyl Asker | Südostpfeiler mit neuem Einstieg, frei (China Jam, 2013) (2013, 52 m), The Spear (Kopje), Mitte der Ostsüdostwand (2016) (2016, 77 m) |
-| 194_baffin_island_walker_citadel | Polar Sun Spire | Nordwand rechts und Ostpfeiler, Norwegerroute (2000, 131 m, Verlauf unbekannt) |
 | 196_suedgroenland_tasermiut | Punkt 1.772 | Südostpfeiler Nordgipfel, Qujanaq (2016, 29 m) |
 | 197_academy_of_sciences_range | Ismoil Somoni Peak | Mitte der Südwestwand (Nepomnjaschtschi 1977) (1977, 159 m) |
 | 199_fenriskjeften | Fenriskjeften | Fenris, Westwand (2004, 44 m) |
-| 199_fenriskjeften | Ulvetanna | Nordwand, Norwegian Route (2006, 71 m) |
-| 199_fenriskjeften | Ulvetanna | Südgrat (erste vollständige Begehung) (2014, 50 m) |
 | 199_fenriskjeften | Holstind | Holstind Nordwand, Pilier de Choudens-Renard (2008, 55 m) |
 | 199_fenriskjeften | Holtanna | Westwand, Eiszeit (Ice Age) (2008, 42 m) |
 | 199_fenriskjeften | Holtanna | Nordostwand (Spanier) (2001, 56 m) |
-| 204_black_canyon_of_the_gunnison | Painted Wall | Forrest-Walker (1972, 19 m, Verlauf unbekannt), Stratosfear (1982, 50 m, Verlauf unbekannt) |
 | 20_allgaeuer_und_lechtaler_alpen | Hochvogel | Nordostwand (1976, 24 m) |
-| 24_grossglockner_zillertal | Großglockner | Stüdlgrat (Südwestgrat) (1864, 55 m) |
 | 26_gesaeuse_und_hochschwab_planspitze | Planspitze | Nordpfeiler (Deyepfeiler) (1918, 44 m) |
 | 27_ortler_adamello_brenta | Campanile Basso | Graffer-Miotto, Südwestpfeiler der Schulter (1934, 36 m) |
 | 29_bernina_bergell | Piz Cengalo | Nordwand (Via Borghese) (1897, 94 m) |
 | 31_urner_alpen_wendenstoecke | Titlis | Südostpfeiler (1960, 61 m) |
 | 31_urner_alpen_wendenstoecke | Reissend Nollen | Reissend Nollen Southeast Pillar – Gross–Keusen (1976, 48 m) |
-| 32_alpstein | Kreuzberg II | II. Kreuzberg Südwand (1938, 12 m, Verlauf unbekannt) |
 | 33_ecrins | Mont Pelvoux | Nordwand, mittlerer Eishang (Pente Centrale) (1970, 90 m) |
 | 33_ecrins | Barre des Écrins | Diagonale mit direktem Ausstieg (Frendo und Héraud) (1941, 111 m) |
 | 33_ecrins | La Meije | Nordwand, Voie Historique (1947, 62 m), Direkte Nordwand (1962, 39 m) |
 | 38_mount_whitney | Mount Whitney | Inyo Face (2016, 28 m) |
-| 43_wildspitze_stubai | Pflerscher Tribulaun | Nordwestwand (Rainer und Eberharter) (1945, 41 m, Verlauf unbekannt) |
 | 56_neuseelaendische_alpen_aoraki_mount_cook | Mount Sefton | East Face, Direct (Couloir zwischen den Gipfeln) (1987, 29 m) |
 | 68_hohe_tatra | Lomnický štít | Motyka-Weg durch die Ostwand (1932, 54 m) |
 | 75_north_cascades_early_winters_spires | Early Winters Spires | Early Winter Couloir (1978, 66 m) |
@@ -116,14 +95,61 @@ Geschrieben von `verfahren/direttissima_liste.py`, gemessen wie in `spiel/kern/L
 | 78_banff_und_bow_valley | Mount Louis | Gargoyle (2010, 22 m) |
 | 84_romsdal_alps | Trollryggen | Trollryggen (Ostpfeiler) von Fiva (1958, 92 m) |
 | 88_cordillera_blanca_huascaran_sur | Chacraraju | Südwand, Rinne rechts von Bouchard (Astier) (1979, 95 m), Südwand, Shumaq Warmi (2010, 71 m) |
-| 88_cordillera_blanca_ranrapalca | Ranrapalca | Ya Pe' Cholo in der Nordwestwand (2023, 59 m, Verlauf unbekannt) |
 | 99_central_tien_shan | Khan Tengri | Mitte der Nordwand (Myslowski) (1974, 148 m), Linker Pfeiler der Nordwandmitte (Gorbenko) (1987, 123 m) |
+
+## Gerade, aber am Grat
+
+Mehr als die Hälfte der Kletterfelder liegt auf dem Grat oder gleich daneben. Das zählt nicht als Direttissima.
+
+| Karte | Berg | Route | Jahr | am Grat |
+|---|---|---|---|---|
+| 06_eiger_moench_jungfrau | Wetterhorn | Direkter Südwestgrat | 1945 | 56 % |
+| 192_ganesh_und_sringi | Ganesh II | Nordgrat und Nordwand (Erstbesteigung 1981) | 1981 | 56 % |
+| 192_ganesh_und_sringi | Ganesh II | Abstieg über die Nordseite | 1981 | 56 % |
+| 199_fenriskjeften | Ulvetanna | Nordwand, Norwegian Route | 2006 | 56 % |
+| 199_fenriskjeften | Ulvetanna | Südgrat (erste vollständige Begehung) | 2014 | 61 % |
+| 24_grossglockner_zillertal | Großglockner | Stüdlgrat (Südwestgrat) | 1864 | 59 % |
+
+## Gerade, aber Verlauf unbekannt
+
+Die Linie der Karte ist nur ein Platzhalter (`"verlauf":"unbekannt"` in der Karte). Solche Routen sperren keine Wand, klettern kann man sie.
+
+| Karte | Berg | Route | Jahr |
+|---|---|---|---|
+| 08_dolomiten_marmolada | Punta Rocca | Harlekin, Südwand der Punta Rocca | 1977 |
+| 08_dolomiten_marmolada | Marmolada | Via Ombrello, Südwand der Punta Penia | 1982 |
+| 08_dolomiten_marmolada | Sass Rigais | Nordwestwand (Glanvell und von Saar) | 1935 |
+| 08_dolomiten_marmolada | Cimon della Pala | Südwestwand (Leuchs-Route) | 1905 |
+| 08_dolomiten_marmolada | Cimon della Pala | Via degli Allievi (Nordwand, Mischroute) | 2019 |
+| 08_dolomiten_marmolada | Sass Maor | Masada (Ostwand) | 2001 |
+| 09_yosemite | Sentinel Rock | West Face | 1960 |
+| 10_fitz_roy_cerro_torre | Aguja de la Silla | Carril Rápido (Südwand rechts) | 2013 |
+| 10_fitz_roy_cerro_torre | Aguja de l'S | La Femme de ma Vie (Ostwand, Mitte) | 1995 |
+| 10_fitz_roy_cerro_torre | Cerro Piergiorgio | Greenpeace (Nordwestwand, rechts) | 1985 |
+| 15_torres_del_paine | Torre Central del Paine | Magico Est (Ostwand) | 1986 |
+| 15_torres_del_paine | Torre Central del Paine | La Ballena de los Vientos (Südostwand) | 1991 |
+| 15_torres_del_paine | Torre Central del Paine | Rosso di Sera (Westwand) | 1986 |
+| 15_torres_del_paine | Torre Sur del Paine | Aste (Nordwand und Nordgrat) | 1963 |
+| 15_torres_del_paine | Torre Sur del Paine | Wall of Paine (Südostwand) | 2013 |
+| 163_cordillera_huayhuash | Siula Grande | Westwand, Simpson-Yates | 1985 |
+| 164_bugaboos | Howser Spire | The Shooting Gallery | 1981 |
+| 164_bugaboos | Howser Spire | Spicy Red Beans and Rice | 1981 |
+| 165_pamir_alai | Rocky Ak-Su | Rechter Pfeiler Kostenko | 1988 |
+| 16_wetterstein_und_karwendel | Grubenkarspitze | Die Hölle ist im Paradies | 2007 |
+| 16_wetterstein_und_karwendel | Laliderer Spitze | Magic Line | 2012 |
+| 170_baffin_island_auyuittuq | Mount Asgard | Nordturm, Porter Route in der Nordwestwand | 1975 |
+| 180_central_hindu_kush_koh_e_bandaka | Koh-e Bandaka | Nordwestwand (Japaner 1969) | 1969 |
+| 194_baffin_island_walker_citadel | Polar Sun Spire | Nordwand rechts und Ostpfeiler, Norwegerroute | 2000 |
+| 204_black_canyon_of_the_gunnison | Painted Wall | Forrest-Walker | 1972 |
+| 204_black_canyon_of_the_gunnison | Painted Wall | Stratosfear | 1982 |
+| 32_alpstein | Kreuzberg II | II. Kreuzberg Südwand | 1938 |
+| 43_wildspitze_stubai | Pflerscher Tribulaun | Nordwestwand (Rainer und Eberharter) | 1945 |
+| 88_cordillera_blanca_ranrapalca | Ranrapalca | Ya Pe' Cholo in der Nordwestwand | 2023 |
 
 ## Routen mit „Direttissima“ oder „Direct“ im Namen
 
 | Karte | Route | Jahr | Wandhöhe | Abweichung | zählt |
 |---|---|---|---|---|---|
-| 06_eiger_moench_jungfrau | Direkter Südwestgrat | 1945 | 1207 m | 88 m (7 %) | ja |
 | 06_eiger_moench_jungfrau | Ideal-Direttissima | 1983 | 1709 m | 117 m (7 %) | ja |
 | 06_eiger_moench_jungfrau | Nordwand, Japaner-Direttissima | 1969 | 1709 m | 111 m (7 %) | ja |
 | 06_eiger_moench_jungfrau | Nordwand, John-Harlin-Direttissima | 1966 | 1701 m | 166 m (10 %) | ja |
@@ -169,6 +195,7 @@ Geschrieben von `verfahren/direttissima_liste.py`, gemessen wie in `spiel/kern/L
 | 06_eiger_moench_jungfrau | Direkte Nordwand | 1980 | 766 m | 597 m (78 %) | nein, zu weit daneben |
 | 06_eiger_moench_jungfrau | Direkte Nordwand in der Gipfelfallinie (Welzenbach und Schulze, von der Schmadrihütte) | 1932 | 1329 m | 659 m (50 %) | nein, zu weit daneben |
 | 06_eiger_moench_jungfrau | Direkte Ostwand über dem Grauen Turm | 1868 | 1039 m | 440 m (42 %) | nein, zu weit daneben |
+| 06_eiger_moench_jungfrau | Direkter Südwestgrat | 1945 | 1207 m | 88 m (7 %) | nein, läuft am Grat |
 | 06_eiger_moench_jungfrau | Direkter Westgrat | 1980 | 535 m | 204 m (38 %) | nein, endet nicht am Gipfel |
 | 06_eiger_moench_jungfrau | Nordostwand direkt (Haltiner-Reiss-Schatz-Route, Kilchbalm) | 1951 | 1530 m | 366 m (24 %) | nein, zu weit daneben |
 | 06_eiger_moench_jungfrau | Nordostwand direkt vom Schwarzwaldgletscher (Etter und Reiss) | 1945 | 667 m | 130 m (19 %) | nein, zu weit daneben |

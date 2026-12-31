@@ -33,7 +33,23 @@ public static class Direttissima
             double dx = g.X[felder[i]] - g.X[gipfel], dy = g.Y[felder[i]] - g.Y[gipfel];
             weit = Math.Max(weit, Math.Abs(dx * -sy + dy * sx) / lang);                                                    // quer zur Blickrichtung
         }
-        return new(netz, hoch, weit, netz >= 0 && hoch >= r.DirektWandAbM && Oben(g, felder, gipfel, r) && weit <= r.DirektAbweichung * hoch);
+        return new(netz, hoch, weit, netz >= 0 && hoch >= r.DirektWandAbM && Oben(g, felder, gipfel, r) && weit <= r.DirektAbweichung * hoch && !AmGrat(g, felder, ab));
+    }
+
+    /// <summary>
+    /// Eine Direttissima geht durch eine Wand (P193). Läuft die Linie vor allem am Grat, ist sie keine (Merkliste 52): mehr als die Hälfte ihrer Kletterfelder
+    /// liegt auf dem Grat oder gleich daneben. Die Gratfelder der Karte sind nur die Schneide selbst, eine Route läuft fast immer dicht daran entlang.
+    /// </summary>
+    private static bool AmGrat(Gelaende g, IReadOnlyList<int> felder, int ab)
+    {
+        int alle = 0, grat = 0;
+        for (int i = ab; i < felder.Count; i++)
+        {
+            int f = felder[i]; if (g.Art[f] != Gelaende.Klettern) continue;
+            alle++; bool am = g.Grat[f] > 0; foreach (int n in g.Nachbarn(f)) { if (am) break; am = g.Grat[n] > 0; }
+            if (am) grat++;
+        }
+        return grat * 2 > alle;
     }
 
     private static bool Oben(Gelaende g, IReadOnlyList<int> felder, int gipfel, Linienregeln r)
@@ -43,7 +59,7 @@ public static class Direttissima
         return dx * dx + dy * dy <= r.GipfelNahM * r.GipfelNahM && g.Z[gipfel] - g.Z[e] <= r.GipfelNahTiefer;
     }
 
-    /// <summary>Hat diese Wand in dem Jahr schon jemand gerade durchstiegen? Es zählt, was die Karte an bekannten Routen hat.</summary>
+    /// <summary>Hat diese Wand in dem Jahr schon jemand gerade durchstiegen? Es zählt, was die Karte an bekannten Routen hat, außer den Routen, deren Verlauf niemand kennt.</summary>
     public static bool SchonGemacht(WeltAmBerg welt, int wand, int gipfel, Linienregeln r) =>
-        welt.Gelaende.Routen.Any(x => x.Felder.Length > 1 && !x.Versuch && welt.Jahr.Kennt(x.Nr) && Miss(welt.Gelaende, x.Felder, gipfel, r) is { Gerade: true } m && m.Wand == wand);
+        welt.Gelaende.Routen.Any(x => x.Felder.Length > 1 && !x.Versuch && !x.VerlaufUnbekannt && welt.Jahr.Kennt(x.Nr) && Miss(welt.Gelaende, x.Felder, gipfel, r) is { Gerade: true } m && m.Wand == wand);
 }

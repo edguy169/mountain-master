@@ -47,6 +47,8 @@ public sealed class Route
     public required Abschnitt[] Abschnitte { get; init; }
     /// <summary>Die Pendel, von unten nach oben. Karten ohne diese Angabe haben keine.</summary>
     public Routenpendel[] Pendel { get; internal set; } = Array.Empty<Routenpendel>();
+    /// <summary>Wie sie in echt verläuft, weiß niemand, die Linie der Karte ist nur ein Platzhalter. Klettern kann man sie, als Direttissima zählt sie nicht (KARTEN-S 5). Karten ohne diese Angabe: nein.</summary>
+    public bool VerlaufUnbekannt { get; init; }
     /// <summary>Der genaue Weg, je Punkt x, y, z in Metern.</summary>
     public required (double X, double Y, double Z)[] Linie { get; init; }
 
@@ -55,7 +57,7 @@ public sealed class Route
     {
         Nr = Nr, Id = Id, Ziel = Ziel, Name = Name, Jahr = Jahr, Vor1963 = Vor1963, Erstbegeher = Erstbegeher, Versuch = Versuch, LeichtesterWeg = LeichtesterWeg, Grad = Grad, Stufe = Stufe,
         GleichWie = GleichWie, Folgt = Folgt, Wichtig = Wichtig, RangBis1962 = RangBis1962, FreiBis1962 = FreiBis1962,
-        WertFels = q.WertFels, WertEis = q.WertEis, Wand = q.Wand, LaengeM = q.LaengeM, Hoehenmeter = q.Hoehenmeter, OhneLinie = q.OhneLinie, Felder = q.Felder, Abschnitte = q.Abschnitte, Pendel = q.Pendel, Linie = q.Linie,
+        WertFels = q.WertFels, WertEis = q.WertEis, Wand = q.Wand, LaengeM = q.LaengeM, Hoehenmeter = q.Hoehenmeter, OhneLinie = q.OhneLinie, Felder = q.Felder, Abschnitte = q.Abschnitte, VerlaufUnbekannt = q.VerlaufUnbekannt, Pendel = q.Pendel, Linie = q.Linie,
     };
 
     /// <summary>Derselbe Eintrag im Etappenblatt (WM-E): mit den Feldnummern des Blatts und ohne die genaue Linie, die nur die Ansicht braucht.</summary>
