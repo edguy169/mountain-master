@@ -78,7 +78,7 @@ public static class GeldgeberTests
     [Pruefung]
     public static void Laeuft_ein_Vertrag_aus_bekommt_den_Platz_wer_am_meisten_Ansehen_hat()
     {
-        var p = Neu(spieler: true, leute: 10); p.Bis(1970, 6, 1); p.G.BeginneMit(p.Ich, "TEACHER", 5000); var leute = Enumerable.Range(0, 60).Select(_ => p.Dazu("TEACHER", alter: 28, zuege: "Mag Himalaya")).ToList(); int behalten = 0, verloren = 0;
+        var p = Neu(spieler: true, leute: 10); p.Bis(1970, 6, 1); p.G.BeginneMit(p.Ich, "TEACHER", 5000); var leute = Enumerable.Range(0, 60).Select(_ => p.Dazu("TEACHER", alter: 28, zuege: "Mag Himalaya")).ToList(); int behalten = 0, verloren = 0, anderswo = 0;
         var firma = p.G.R.Geber.Where(g => g.Art == "firma").ToDictionary(g => g.Id); Dictionary<int, Vertragsangabe[]> Alle() => leute.Append(p.Ich).ToDictionary(w => w, w => p.G.Vertraege(w).Where(v => v.Art == Geberart.Firma).ToArray());
         for (int jahr = 1971; jahr < 1982; jahr++)
         {
@@ -88,11 +88,11 @@ public static class GeldgeberTests
             foreach (int wer in leute) foreach (var alt in vorher[wer].Where(v => v.Bis is { } b && b.Year < jahr))
             {
                 double Wert(int w) => firma[alt.Geber].Groesse == "extern" ? p.Ruhm[w] : p.Ansehen[w]; if (jetzt[wer].Any(v => v.Nr == alt.Nr)) { behalten++; continue; } if (firma[alt.Geber].Groesse == "extern" && p.Ruhm[wer] < 2000) continue;       // dafür ist er nicht mehr bekannt genug
-                verloren++; var drin = leute.Where(w => jetzt[w].Any(v => v.Geber == alt.Geber && (v.Von.Year == jahr || vorher[w].Any(x => x.Nr == v.Nr && x.Bis is { } b && b.Year < jahr)))).ToArray(); Ist.Wahr(drin.Length > 0 && drin.All(w => Wert(w) >= Wert(wer)), $"{jahr} {alt.Name}: nur wer mehr zählt, nimmt ihm den Platz, {Wert(wer)} gegen {string.Join(" ", drin.Select(Wert))}");
+                verloren++; if (jetzt[wer].Any(v => v.Von.Year == jahr && v.Geber != alt.Geber)) anderswo++; var drin = leute.Where(w => jetzt[w].Any(v => v.Geber == alt.Geber && (v.Von.Year == jahr || vorher[w].Any(x => x.Nr == v.Nr && x.Bis is { } b && b.Year < jahr)))).ToArray(); Ist.Wahr(drin.Length > 0 && drin.All(w => Wert(w) >= Wert(wer)), $"{jahr} {alt.Name}: nur wer mehr zählt, nimmt ihm den Platz, {Wert(wer)} gegen {string.Join(" ", drin.Select(Wert))}");
             }
             foreach (var g in jetzt.Values.SelectMany(v => v).GroupBy(v => v.Geber)) Ist.Wahr(g.Count() <= (int)Fix11.Innen.Rufe(p.G, "Plaetze", firma[g.Key])!, g.Key + " hat nicht mehr Leute als Plätze"); p.Bis(jahr, 12, 20);
         }
-        Console.WriteLine($"  {behalten} behalten ihren Platz, {verloren} verlieren ihn"); Ist.Wahr(behalten > 5 && verloren > 5, "beides kommt vor");
+        Console.WriteLine($"  {behalten} behalten ihren Platz, {verloren} verlieren ihn, {anderswo} davon finden gleich eine andere Firma"); Ist.Wahr(behalten > 5 && verloren > 5 && anderswo > 0, "alles kommt vor");
     }
 
     /// <summary>Für den Spieler gilt dasselbe, und er erfährt, wer den Platz jetzt hat.</summary>
