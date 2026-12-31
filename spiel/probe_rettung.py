@@ -120,6 +120,31 @@ async def suche(neu,ok,ordner):
         t=await g.evaluate("document.getElementById('ueber').innerText");print('     '+t.replace('\n',' | '));await s.foto('suche_frage.jpg')
     ok('yourself' in t,'selbst gehen steht da');await s.irgendwohin(merk='antwort0');ok(await wo(s)=='berg','er geht los');await zeige(s,'los');z=await spiele(s,ok,'suche',('Everyone','Treat','Help bring','Stay with','Go on','Climb down'),4)
     ok(any('find' in x for x in z),'oben steht, dass er sie sucht');ok(await wo(s) in('expedition','frage','bericht'),'danach geht die Expedition weiter, '+await wo(s));await s.pruefe('Expedition danach');await s.foto('suche_danach.jpg');ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
+async def verschuettet(neu,ok,ordner):
+    """Eine Lawine hat einen Partner verschüttet. Erst die Lage, dann die Frage, dann das Ergebnis."""
+    s=await neu(1600,900,.5);g=s.g;await los(s,'Eiger','West',1985,'July','Alpine style',4);await s.malen(False);await bis_berg(s)
+    for _ in range(4):await waehle(s,'Go on','Climb')
+    s.kern.an('!not verschuettet');da=False
+    for i in range(30):
+        if await wo(s)!='berg':break
+        l=await g.locator(W+' .was').all_inner_texts()
+        if any('dig' in t for t in l) and not da:da=True;await zeige(s,'Frage');await s.pruefe('Verschüttet');await s.malen(True);await s.foto('verschuettet.jpg');await s.malen(False);await waehle(s,'Search and dig');print('     '+(await s.text('.szene .inhalt'))[:300].replace('\n',' '));await s.foto('verschuettet_danach.jpg');continue
+        await waehle(s,'Go on','Climb down')
+    ok(da,'er wird gefragt, bevor jemand gräbt');ok(await wo(s)=='bericht','die Tour geht zu Ende');ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
+
+async def fest(neu,ok,ordner):
+    """Allein und ohne Seil in der Wand, die nächste Stelle ist zu schwer."""
+    s=await neu(1600,900,.5);g=s.g;await zum_ziel(s,'El Capitan','Freerider',2010,'June','One push','Yes');await bis(s,'solo',lambda w:'olo' in w or 'lone' in w);await bis(s,'freisolo',lambda w:w=='Yes')
+    await s.klick(css=F,nach='team');await team(s,1);await s.klick(css=F,nach='packliste');await s.klick(css=F,nach='expedition');await s.malen(False);await bis_berg(s);s.kern.an('!not fest');gerufen=False;da=False
+    for i in range(60):
+        if await wo(s)!='berg':break
+        l=await g.locator(W+' .was').all_inner_texts()
+        if i<15:await zeige(s,i)
+        if any('call for help' in t for t in l) and not gerufen:gerufen=True;await s.pruefe('Steht fest');await s.malen(True);await s.foto('fest_1.jpg');await s.malen(False);await waehle(s,'call for help');continue
+        if any('Shout' in t for t in l) and not da:da=True;await s.pruefe('Ruft um Hilfe');await s.malen(True);await s.foto('fest_2.jpg');await s.malen(False)
+        await waehle(s,'Shout','call for help','Go on')
+    ok(gerufen,'stehen bleiben und rufen steht da');ok(da,'dann geht es als Notfall weiter');ok(await wo(s)=='bericht','die Tour geht zu Ende');await s.foto('fest_bericht.jpg');ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
+
 async def klein_de(neu,ok,ordner):
     """Dieselben Seiten auf Deutsch in einem kleinen Fenster, dort ist am wenigsten Platz: Not, eigener Tod und was danach geschah."""
     from probe_ablauf import sprache
@@ -141,4 +166,4 @@ async def klein_de(neu,ok,ordner):
         if await wo(s)!='berg':break
         await waehle(s,'Weiter')
     ok(await wo(s)=='bericht','der Bericht kommt');await s.klick(text='Was danach geschah');await g.wait_for_selector('#danach');print('     '+(await s.text('#danach')).replace('\n',' | '));await s.pruefe('de, was danach geschah');await s.foto('de_danach.jpg');ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
-RETTUNG=[('rettung_helfer',helfer),('rettung_opfer',opfer),('rettung_abbrechen_unterwegs',abbrechen('reach')),('rettung_abbrechen_dort',abbrechen('bring')),('rettung_danach_bescheid',danach(True)),('rettung_danach_ohne',danach(False)),('rettung_suche',suche),('rettung_klein',klein_de)]
+RETTUNG=[('rettung_helfer',helfer),('rettung_opfer',opfer),('rettung_abbrechen_unterwegs',abbrechen('reach')),('rettung_abbrechen_dort',abbrechen('bring')),('rettung_danach_bescheid',danach(True)),('rettung_danach_ohne',danach(False)),('rettung_suche',suche),('rettung_verschuettet',verschuettet),('rettung_fest',fest),('rettung_klein',klein_de)]
