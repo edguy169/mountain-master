@@ -124,7 +124,8 @@ public sealed partial class Spielwerte
     private string Heuteauftrag(Entscheiden.Berggruppe g)
     {
         if (!_t.Expedition || Ex is not { } x || _kern.Etappenauftrag is not { } a) return ""; string was = Gross(Aufgabentext(a.Was, a.Nach));
-        if (g.Abwaerts) return T("seite.berg_auftrag_zurueck", ("was", was), ("lager", a.Von == 0 ? T("seite.spiel_basislager") : T("seite.spiel_lager", ("nr", a.Von))));
+        if (g.Abwaerts && a.Nach < a.Von) return was; if (g.Abwaerts) return T("seite.berg_auftrag_zurueck", ("was", was), ("lager", Lagername(a.Von))) + (g.ObenUm is null ? "" : " " + T(a.Was == Tagwerk.LastenTragen ? "seite.berg_warum_last" : "seite.berg_warum_seile"));
+        double last = a.Was is Tagwerk.LastenTragen or Tagwerk.ZumLager ? x.LastJe(a, g.Leute.Select(l => x.Von(l.Nummer)).ToList()) : 0; if (last >= 1) was = was + ". " + T("seite.berg_traegst", ("kg", Fmt.Zahl(Math.Round(last))));
         double rest = g.Auf.Stellen.Skip(Math.Max(0, g.Stelle)).Sum(s => s.LaengeM); return rest < 1 ? was : T("seite.berg_auftrag_weit", ("was", was), ("meter", Fmt.Meter(Math.Round(rest / 10) * 10)));
     }
 

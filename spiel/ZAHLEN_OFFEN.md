@@ -75,3 +75,4 @@ Alles, was eine neue Zahl braucht, kommt zuletzt (Auftraggeber, 31.12.2026). Vor
 | 31.12.2026 | S4e, SPIELTEST-2 B | Üben am Seil | Wie ein Tag zählt und wie viel höchstens | Ein Knopfdruck ist ein Tag, höchstens 30. Die Punkte kommen aus der Tabelle im Konzept (P71). Das Seil hängt dafür von oben |
 | 31.12.2026 | S4e, SPIELTEST-2 B | Wann sich der Weg nach unten lohnt | Sturmvorschau, nach der einer von oben absteigt | Sturm in der Vorhersage für übermorgen |
 | 31.12.2026 | S4e, SPIELTEST-2 B | Worum es dir geht | Gipfel, Route, Beides und Egal | Gipfel, Route und Beides wirken gleich (wie ein großes Ziel), nur Egal wie ein normales. Ein Unterschied zwischen Gipfel und Route bräuchte eine eigene Regel |
+| 31.12.2026 | S4e, SPIELTEST-2 B | Weiterarbeiten am selben Tag | Wie lang ein Arbeitstag ist, wann eine zweite Last noch geht | 6 Stunden wie bei den Wegtagen (P98). Zweite Last, wenn Hin und zurück höchstens 3 Stunden sind |

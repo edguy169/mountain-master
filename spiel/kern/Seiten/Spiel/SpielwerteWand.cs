@@ -69,6 +69,8 @@ public sealed partial class Spielwerte
         else for (int i = 0; i < x.Lager.Count; i++)
             {
                 int glied = Naechstes(f, x.Lager[i].Feld, out _); belegt.Add(glied); var b = lage!.Lager[i]; bool da = i > 0 && b.Steht; string stand = i == 0 ? "" : da ? T("seite.spiel_essen_fuer", ("tage", Tage((int)b.EssenTage))) : T(x.NaechstesLager == i ? "seite.wand_als_naechstes" : "seite.wand_geplant");
+                // Was dort schon abgelegt ist, steht dabei (SPIELTEST-2, Punkt 14)
+                if (i > 0 && x.Lager[i].MaterialKg >= 1) stand = string.Join(", ", new[] { stand, T("seite.feld_kilo", ("kg", Fmt.Zahl(Math.Round(x.Lager[i].MaterialKg)))) }.Where(s => s.Length > 0));
                 Platz(i == 0 ? "unten" : da ? "lager" : "geplant", Lagername(i), glied, stand, x.Da.Where(l => l.Wo == i && !l.Hochtraeger && !(_t.Unterwegs && Gruppe?.Leute.Any(m => m.Nummer == l.Nummer) == true)).Select(l => l.Nummer));
             }
         foreach (var (glied, ort) in w.Baender) if (belegt.All(b => Math.Abs(g.Z[f[b]] - g.Z[f[glied]]) > 12)) Platz("band", _kern.Bergnamen.Ort(_z.Gebiet, g.Orte[ort].Name, Englisch), glied, "", Array.Empty<int>());
@@ -78,6 +80,9 @@ public sealed partial class Spielwerte
         if (ohneLinie) plaetze.RemoveAll(p => p["art"]!.GetValue<string>() is not ("unten" or "ziel") || p["art"]!.GetValue<string>() == "ziel" && gipfel < 0);
         Schilder(plaetze);
         var o2 = new JsonObject { ["umriss"] = Liste(umriss), ["toene"] = toene.ToString(), ["spalten"] = spalten, ["fertig"] = ohneLinie ? new JsonArray() : Liste(Enumerable.Range(0, weitest + 1).Select(N)), ["offen"] = ohneLinie ? new JsonArray() : Liste(Enumerable.Range(weitest, f.Length - weitest).Select(N)), ["seile"] = x is null || ohneLinie ? new JsonArray() : Liste(Enumerable.Range(0, fertig + 1).Where(_ => fertig > 0).Select(N)), ["plaetze"] = Liste(plaetze.Select(p => (JsonNode?)p)) };
+        // Was zuletzt dazukam, hebt sich ab, und oben am Seil steht, wie weit es reicht (SPIELTEST-2, Punkt 14)
+        int alt = x is null || ohneLinie || _t.SeileVorher < 0 ? fertig : Naechstes(f, _t.SeileVorher, out _); o2["seile_neu"] = alt < fertig ? Liste(Enumerable.Range(alt, fertig - alt + 1).Select(N)) : new JsonArray();
+        o2["seil_ende"] = x is null || ohneLinie || fertig <= 0 ? new JsonObject() : new JsonObject { ["x"] = P(f[fertig]).X, ["y"] = P(f[fertig]).Y, ["text"] = T("seite.wand_seile_bis", ("hoehe", Fmt.Meter(g.Z[f[fertig]]))) };
         o2["hier"] = hier < 0 ? new JsonObject() : new JsonObject { ["hoehe"] = Fmt.Meter(g.Z[f[hier]]), ["x"] = P(f[hier]).X, ["y"] = P(f[hier]).Y, ["leute"] = Liste(Gruppe!.Leute.Take(5).Select(l => (JsonNode?)Gesicht(l.Nummer))) }; return o2;
     }
     /// <summary>Je Kästchen eine von zehn Stufen, das Licht kommt von links oben. Steiles ist dunkler als Bänder.</summary>

@@ -217,7 +217,16 @@ public sealed partial class Bergtour
         if (!abseilbar && haken is null && b.Wahlen.All(w => w.Was is Was.Biwak or Was.Warten or Was.Pause)) b.Haengt = leute.FirstOrDefault(l => l.Koerper.Klettern.Kann != Kann.Selbst && !l.Koerper.KannAbseilen) ?? leute.FirstOrDefault(l => l.Koerper.Gehen.Kann != Kann.Selbst);
         if (b.Wahlen.Count == 0 || !abseilbar && b.Wahlen.All(w => w.Was is Was.Umkehren)) { double h = Math.Max(1, (hell - jetzt).TotalHours); Dazu(new Wahl(Was.Biwak, Technik.Ueblich, h), _ => new Moeglichkeit(Was.Biwak) { Stunden = h, Schritt = h, Rueckweg = 1 }); }
         // Am Gipfel darf der Spieler noch eine Weile bleiben, kurz oder bis zu einer Stunde. Die anderen gingen gleich hinunter, denn Bleiben kostet nur Zeit (P170)
-        if (lage == Lagenart.Gipfel && g.Abwaerts && g.Stelle == 0 && g.ObenUm is { } oben && FragtSpieler(leute) && b.Wahlen.FindIndex(w => w.Was == Was.Abstieg) is >= 0 and var gleich)
+        // Am Ende einer Etappe mit Arbeit ist oft noch Tag übrig, dann kann man weitermachen. Nur herumstehen bringt dort nichts (SPIELTEST-2, Punkte 14 und 34)
+        if (g.Werktag && lage == Lagenart.Gipfel && g.Abwaerts && g.Stelle == 0 && g.MehrStunden > 0 && !g.Mehrarbeit && schlimm == Bergwetter.Gut && FragtSpieler(leute) && b.Wahlen.FindIndex(w => w.Was == Was.Abstieg) is >= 0 and var fertig)
+        {
+            double h = g.MehrStunden; var nachher = b.Je[fertig].Select(m => m with { Art = Was.Weiterarbeiten, Stunden = m.Stunden + h, Schritt = h }).ToArray(); b.Wahlen.Add(new Wahl(Was.Weiterarbeiten, Technik.Ueblich, h)); b.Je.Add(nachher);
+        }
+        if (g.Werktag && g.KannBleiben && lage == Lagenart.Gipfel && g.Abwaerts && g.Stelle == 0 && schlimm == Bergwetter.Gut && FragtSpieler(leute) && b.Wahlen.FindIndex(w => w.Was == Was.Abstieg) is >= 0 and var runter)
+        {
+            var bleibt = b.Je[runter].Select(m => m with { Art = Was.HierSchlafen, Stunden = 0, Schritt = 0 }).ToArray(); b.Wahlen.Add(new Wahl(Was.HierSchlafen, Technik.Ueblich, 0)); b.Je.Add(bleibt);
+        }
+        if (!g.Werktag && lage == Lagenart.Gipfel && g.Abwaerts && g.Stelle == 0 && g.ObenUm is { } oben && FragtSpieler(leute) && b.Wahlen.FindIndex(w => w.Was == Was.Abstieg) is >= 0 and var gleich)
         {
             double rest = GipfelStunden - (jetzt - oben).TotalHours; foreach (double h in new[] { KurzStunden, rest }) if (h > .05 && h <= rest + .01 && b.Wahlen.All(w => w.Was != Was.Bleiben || Math.Abs(w.Stunden - h) > .05)) { var nachher = b.Je[gleich].Select(m => m with { Art = Was.Bleiben, Stunden = m.Stunden + h, Schritt = h }).ToArray(); b.Wahlen.Add(new Wahl(Was.Bleiben, Technik.Ueblich, h)); b.Je.Add(nachher); }
         }
@@ -462,6 +471,10 @@ public sealed partial class Bergtour
                 var wetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); bool nachts = V.Lage(g.Feld, g.Jetzt).Dunkel; double findet = leute.Max(l => E.R.FindetWeg(l.Koerper.Koennen(Faehigkeit.Orientierung), 8 * Wissen(g, l), 1, wetter, nachts)); Vor(g, 1);
                 if (_w.Random() < findet) { g.Verirrt = g.VerirrtGemerkt = false; Melde(g, "berg.weg_gefunden", new[] { leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Orientierung))!.Nummer }); } else { g.NeuEntscheiden = true; g.Anlass = Lagenart.Verirrt; } break;
             case Was.Flasche: foreach (var l in leute) if (!l.Koerper.Flasche && l.HatLuft) Flasche(g, l); g.Technik = Technik.Ueblich; Gehe(g, leute); break;
+            case Was.Weiterarbeiten:
+                Arbeiten(g, leute, w.Stunden, Um(g.Feld, g.Jetzt)); Vor(g, w.Stunden); g.Mehrarbeit = true; g.NeuEntscheiden = true; g.Anlass = Lagenart.Abstieg; g.GefragtAn = -1; break;
+            case Was.HierSchlafen:
+                g.BleibtOben = true; g.Stand = Gruppenstand.AmZiel; Melde(g, "berg.lager_erreicht", null, new object[] { OrtAn(g.Feld), Uhr(g) }); foreach (var l in leute) Gemuet.InSicherheit(l.Koerper, l.Gemuet, g.Jetzt); break;
             case Was.Bleiben:
                 Ruhe(g, w.Stunden, false); g.NeuEntscheiden = true; g.Anlass = g.ObenUm is { } da && (g.Jetzt - da).TotalHours < GipfelStunden - .05 ? Lagenart.Gipfel : Lagenart.Abstieg; g.GefragtAn = -1; break;
             case Was.Warten or Was.Biwak or Was.Pause:

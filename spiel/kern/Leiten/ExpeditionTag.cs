@@ -56,8 +56,8 @@ public sealed partial class Expedition
                 if (lager.Weg >= P.Aufbau.Wegtage(weg) && !lager.Steht) { lager.Steht = true; Berg.Vorbereitet(bis, Heute); double zelt = Math.Min(Lager[bis - 1].MaterialKg, P.Lager.Regeln.SchlafplatzKg * Math.Min(4, da.Count)); Lager[bis - 1].MaterialKg -= zelt; lager.MaterialKg += zelt; Melde("berg.lager_steht", An(15), bis, werte: new[] { Ort(bis) }, dazu: Nr(da)); FolgeAlle(da, Folgeart.EtappenzielGeschafft); foreach (var x in da) Folge(x.Nummer, Leiter, Folgeart.AufgabeErledigt); Melde("berg.auftrag_erledigt", An(15) + 1, bis, new[] { da[0].Nummer }); }
                 // Wo man nur geht, tragen sie dabei schon ihre Lasten mit, so wie am Denali alle
                 if (gehend && lager.Steht && a.Von == bis - 1) { double kg = Nimm(a.Von, bis, da); Bringe(bis, kg, a.Von, kg); }
-                Muede(da, bis); break;
-            case Tagwerk.LastenTragen: { double kg = Nimm(bis - 1, bis, t); var oben = Gang(t, a.Von, bis, .8, true, legtAb: true); int mit = MitLast(oben); Bringe(bis, kg * mit / t.Count, bis - 1, kg); if (oben.Count > 0) { if (mit > 0) Melde("berg.lasten_oben", An(14), bis, werte: new[] { Ort(bis) }, dazu: Nr(oben.Where(x => !_abgelegt.Contains(x.Nummer)))); foreach (var x in oben) x.Lasten++; Muede(oben, bis); } break; }
+                Muede(da, bis); Weiter(a, bis, da); Bleibe(a, bis, da); break;
+            case Tagwerk.LastenTragen: { double kg = Nimm(bis - 1, bis, t); var oben = Gang(t, a.Von, bis, .8, true, legtAb: true); int mit = MitLast(oben); Bringe(bis, kg * mit / t.Count, bis - 1, kg); if (oben.Count > 0) { if (mit > 0) Melde("berg.lasten_oben", An(14), bis, werte: new[] { Ort(bis) }, dazu: Nr(oben.Where(x => !_abgelegt.Contains(x.Nummer)))); foreach (var x in oben) x.Lasten++; Muede(oben, bis); Weiter(a, bis, oben); Bleibe(a, bis, oben); } break; }
             case Tagwerk.ZumLager: case Tagwerk.Runde:
                 if (a.Von == bis) { foreach (var x in t) if (a.Was == Tagwerk.Runde) x.RundeNaechte++; break; }
                 if (bis < a.Von) goto case Tagwerk.Hinunter; if (bis > Fest) { MitDemZelt(t, a.Von, bis); break; } { double kg = Nimm(a.Von, bis, t) / 2; if (a.Leicht) kg *= .6; else if (bis - a.Von == 1) kg *= 1.6; var oben = Gang(t, a.Von, bis, a.Leicht ? .3 : bis - a.Von == 1 ? .8 : .5, false, legtAb: !a.Leicht); Bringe(bis, kg * MitLast(oben) / t.Count, a.Von, kg); Proviant(oben, a.Von, bis); /* wer oben am Weg arbeiten soll, geht mit wenig Last hinauf */ if (oben.Count > 0) Melde("berg.lager_erreicht", An(15), bis, werte: new[] { Ort(bis), An(15) }, dazu: Nr(oben)); foreach (var x in oben) { x.Wo = bis; if (a.Was == Tagwerk.Runde) { if (x.RundeZiel <= 0) x.RundeNaechte = 0; x.RundeZiel = Math.Max(x.RundeZiel, bis); if (bis == x.RundeZiel) x.RundeNaechte++; } } break; }
@@ -67,6 +67,23 @@ public sealed partial class Expedition
             case Tagwerk.Abbauen: Baue(t, a.Nach); break;
         } } finally { if (a.Nach != a.Von) FehltEiner(los); }
     }
+    /// <summary>Wer oben geschlafen hat, ist morgen oben (SPIELTEST-2, Punkt 14).</summary>
+    private void Bleibe(Tagesauftrag a, int bis, List<Expeditionsteilnehmer> da) { if (Uebernachtet && bis == a.Nach && Lager[bis].Steht) foreach (var x in da.Where(x => x.M.Lebt && x.Wo == a.Von)) x.Wo = bis; }
+    /// <summary>Ist die Arbeit früh getan und reichen Kraft und Wetter, wird der Tag genutzt: Seile zum nächsten Lager oder eine zweite Last (SPIELTEST-2, Punkt 34).</summary>
+    private void Weiter(Tagesauftrag a, int bis, List<Expeditionsteilnehmer> da)
+    {
+        if (da.Count == 0 || Berg.Wetter(Heute) != Phase.Gut || _schon is not null && !Mehrgemacht || _schon is null && da.Any(x => !KannArbeiten(x))) return;
+        if (a.Was == Tagwerk.WegVorbereiten)
+        {
+            var weg = Berg.Etappe(bis - 1, Heute, false); double zuviel = Lager[bis].Weg - P.Aufbau.Wegtage(weg); if (zuviel <= .05 || bis >= Letztes || Lager[bis + 1].Steht) return;
+            var n = Lager[bis + 1]; Lager[bis].Weg = P.Aufbau.Wegtage(weg); n.Weg += Math.Max(0, Math.Min(zuviel, P.Aufbau.Wegtage(Berg.Etappe(bis, Heute, false)) - n.Weg - .05));
+        }
+        else
+        {
+            var b = Berg.Etappe(bis - 1, Heute, false); if (b.Stunden + b.StundenHinunter > Arbeitsstunden / 2 || Kg(Fehlt(bis)) <= .5) return; double kg = Nimm(bis - 1, bis, da); Bringe(bis, kg, bis - 1, kg); foreach (var x in da) x.Lasten++;
+        }
+    }
+
     /// <summary>
     /// Wer in ein höheres Lager zieht, hat Essen für drei Tage im eigenen Rucksack, höchstens so viel, dass es dort für alle so lange reicht. Sonst essen sie denen dort alles weg und müssen gleich wieder hinunter (EICHEN-C).
     /// ANNAHME: Die paar Kilo stecken in der normalen Last. Aus einem Lager am Berg nehmen sie nur, was dort für die anderen nicht gebraucht wird.

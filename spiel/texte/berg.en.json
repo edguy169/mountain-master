@@ -170,6 +170,16 @@
   "5": {"person": "er", "leute": "viele", "text": "Again {wer} has to give up at the same spot. Nobody says what everybody is thinking."},
   "6": {"person": "er", "text": "{wer} has now fought this place long enough to give it a name. It is not a nice one."}
  },
+ "berg.arbeit_getan": {
+  "1": "This is as far as the job went today. It is done.",
+  "2": "The work for today is done.",
+  "3": "That was all there was to do today. Time to head back."
+ },
+ "berg.tag_zu_ende": {
+  "1": "Back in camp. The day’s work is done.",
+  "2": "Down in camp again. That is all for today.",
+  "3": "The camp at last, and the working day is over."
+ },
  "berg.pendel": {
   "1": "The rock above is blank. Across and a little lower there is a crack. That leaves the rope, and a run across the wall.",
   "2": "No holds, no cracks, nothing. But over there, lower down, it goes on. You could swing across on the rope.",

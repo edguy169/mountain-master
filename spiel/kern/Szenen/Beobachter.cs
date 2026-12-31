@@ -114,7 +114,7 @@ public sealed class Beobachter
                 case "berg.platz_erreicht" when Markant(e.Werte[0]) is var (allein, eigen) && (allein || eigen): if (!allein) aus.Add(new(e)); Statt("berg.markante_stelle", null, new[] { e.Werte[0] }); break;
                 case "berg.zurueck" when _t.Verlauf.Stuecke.Count == 0: break;               // sie sind gar nicht erst losgegangen
                 case "berg.zurueck" when g.Leute.Any(l => !l.Lebt) || _t.Verlauf.Teilnehmer.Count > g.Leute.Count && _t.Gruppen.Any(x => x != g && x.Stand is Gruppenstand.BrauchtHilfe or Gruppenstand.AlleTot or Gruppenstand.SitztFest): Statt("berg.zurueck_ohne", null, new[] { e.Werte[0] }); break;
-                case "berg.zurueck": aus.Add(new(e)); Statt("berg.tour_zu_ende"); break;
+                case "berg.zurueck": aus.Add(new(e)); Statt(g.Werktag ? "berg.tag_zu_ende" : "berg.tour_zu_ende"); break;
                 case "berg.wetter_besser" when vor.Wetter == Bergwetter.Sturm: Statt("berg.sturm_vorbei"); break;
                 case "berg.wetter_besser" when vor.Wetter == Bergwetter.Nebel: Statt("berg.sicht_frei"); break;
                 case "berg.biwak_im_seil": aus.Add(new(e, null, Bett(g))); break;

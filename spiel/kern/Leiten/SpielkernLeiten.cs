@@ -200,7 +200,7 @@ public sealed partial class Spielkern
         g.Funk = x.Funk; g.Medizin = Math.Min(x.Lager[0].Medizin, mit.Length); x.Lager[0].Medizin -= g.Medizin; g.Leute.AddRange(mit.Select(l => l.M));
         // Essen nehmen sie aus dem Lager mit, für heute einen Tag, für mehrere Tage in der Wand so viel, wie die dauern, und zwei dazu
         double fuerTage = tage ? Math.Ceiling((stueck.Stunden + stueck.StundenHinunter) / 10) + 2 : 1.5; foreach (var l in mit) { double nimmt = Math.Clamp(fuerTage - l.M.Rationen, 0, x.Lager[a.Von].Rationen / mit.Length); l.M.Rationen += nimmt; x.Lager[a.Von].Rationen -= nimmt; }
-        (t.Rivale, t.Zuschauer) = (x.RivaleDa!(x), x.ZuschauerBei!(x, von)); if (arbeit) LegtSeile(g, von, bis, x.Lager[bis].Weg / wegtage, heute.Stunden); t.Beginne(g);
+        g.MehrStunden = tage ? 0 : x.Restarbeit(a, mit); g.KannBleiben = !tage && a.Nach <= x.Fest && x.Lager[a.Nach].Steht; (t.Rivale, t.Zuschauer) = (x.RivaleDa!(x), x.ZuschauerBei!(x, von)); if (arbeit) LegtSeile(g, von, bis, x.Lager[bis].Weg / wegtage, heute.Stunden); t.Beginne(g);
         // Wer nur für den Tag am Weg arbeitet oder trägt, dreht rechtzeitig um, auch wenn er nicht ganz hinkommt
         if (tage) g.Umkehrzeit = null; else if (zurueck && g.Umkehrzeit is null) { var (_, dunkel) = Vorausschau.Hell(g.Beginn); var spaet = g.Beginn.Date.AddHours(Leiterregeln.Umkehrzeit(x.Jetzt(x.Chef), (dunkel - g.Beginn.Date).TotalHours, g.PlanZurueck!.Stunden)); g.Umkehrzeit = spaet > g.Beginn.AddHours(1) ? spaet : g.Beginn.AddHours(4); }
         _etappe = t; _etappenauftrag = a; return t;
@@ -253,6 +253,7 @@ public sealed partial class Spielkern
     {
         if (_etappe is not { } t || _etappenauftrag is not { } mein || a.Von != mein.Von || a.Nach != mein.Nach || leute.All(l => t.Gruppen.All(g => g.Leute.All(m => m.Nummer != l.Nummer)))) return null;
         foreach (var g in t.Gruppen) foreach (var m in g.Leute) if (leute.FirstOrDefault(l => l.Nummer == m.Nummer) is { } ich) ich.Unterwegs = (g.Jetzt - g.Beginn).TotalHours;
+        x.Mehrgemacht = t.Gruppen.Any(g => g.Mehrarbeit); x.Uebernachtet = t.Gruppen.Any(g => g.BleibtOben);
         if (a.Was == Tagwerk.WegVorbereiten) { double teil = Seilstueck(t, x, a); x.WegGeschafft = teil * _etappenweg; return teil <= 0 ? Array.Empty<int>() : t.Gruppen.Where(g => g.WarOben || g.Umgekehrt).SelectMany(g => g.Leute).Where(m => m.Lebt).Select(m => m.Nummer).ToArray(); }
         return t.Gruppen.Where(g => g.WarOben || g.NurHinunter && g.Stand == Gruppenstand.AmZiel).SelectMany(g => g.Leute).Where(m => m.Lebt).Select(m => m.Nummer).ToArray();
     }

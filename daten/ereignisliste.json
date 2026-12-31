@@ -10687,6 +10687,38 @@
    "person": []
   },
   {
+   "nr": 526,
+   "regel": [
+    "P98"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Arbeit des Tages ist oben erledigt, es geht wieder hinunter",
+   "auswahl": [],
+   "beispiel": "Die Last liegt oben. Für heute war es das",
+   "kennung": "berg.arbeit_getan",
+   "gruppe": "Gipfel und Abstieg",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 527,
+   "regel": [
+    "P98"
+   ],
+   "wo": "Am Berg",
+   "wann": "Nach einem Arbeitstag wieder im Lager",
+   "auswahl": [],
+   "beispiel": "Wieder im Lager. Morgen geht es weiter",
+   "kennung": "berg.tag_zu_ende",
+   "gruppe": "Gipfel und Abstieg",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
    "nr": 456,
    "regel": [
     "P340"

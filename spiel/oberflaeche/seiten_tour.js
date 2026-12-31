@@ -61,6 +61,7 @@
     function feld(breite, hoehe, teile, k) { var e = svg('svg', { viewBox: '0 0 ' + breite + ' ' + hoehe, 'aria-hidden': 'true', class: k }); teile.forEach(function (x) { e.appendChild(x); }); return e; }
     var teile = [svg('path', { d: pfad(w.umriss), class: 'wandkante' })], hier = w.hier.hoehe ? w.hier : null;
     if (w.seile.length > 1) teile.push(svg('path', { d: pfad(w.seile), class: 'wandseil' }));
+    if (w.seile_neu && w.seile_neu.length > 1) teile.push(svg('path', { d: pfad(w.seile_neu), class: 'wandseilneu' }));
     if (w.offen.length > 1) teile.push(svg('path', { d: pfad(w.offen), class: 'berglinie-offen' }));
     if (w.fertig.length > 1) teile.push(svg('path', { d: pfad(w.fertig), class: 'berglinie' }));
     w.plaetze.forEach(function (p) {
@@ -75,7 +76,7 @@
         bild, feld(716, 372, teile, 'linien'),
         w.plaetze.map(function (p) { return h('div', '.wandschild.' + p.art, { stil: { right: '468px', top: p.schild + 'px' } }, [koepfe(p.leute), h('span', '', null, [h('strong', '', null, p.name), ' ' + p.hoehe, p.stand ? h('span', '.vorrat', null, p.stand) : null])]); }),
         hier ? h('div', '.lagerschild.hier', { stil: { left: (hier.x + 16) + 'px', top: Math.min(hier.y - 10, 332) + 'px' } }, [koepfe(hier.leute), h('span', '', null, h('strong', '', null, hier.hoehe))]) : null,
-        w.seile.length > 1 ? h('div', '.wandzeichen', null, [feld(34, 10, [svg('path', { d: 'M4,5H30', class: 'wandseil' }), svg('path', { d: 'M4,5H30', class: 'berglinie' })], 'probe'), t('seite.expedition_seile')]) : null
+        w.seile.length > 1 ? h('div', '.wandzeichen', null, [feld(34, 10, [svg('path', { d: 'M4,5H30', class: 'wandseil' }), svg('path', { d: 'M4,5H30', class: 'berglinie' })], 'probe'), w.seil_ende && w.seil_ende.text ? w.seil_ende.text : t('seite.expedition_seile')]) : null
       ])
     ])));
   }
@@ -116,7 +117,9 @@
       h('button', '.spulen', { bei: vor('woche'), merk: 'woche' }, t('seite.expedition_woche')),
       h('button', '.spulen.haupt', { bei: vor('ereignis'), merk: 'ereignis' }, [t('seite.expedition_ereignis'), B.zeichen('vor', 18, 1.7)])
     ], h('main', '.expedition', null, [
-      h('section', '.papier.jetzt', null, h('div', '.streifen', null, [h('h2', '', null, t('seite.expedition_jetzt')), jetzt, d.heute ? h('p', '.hand', null, d.heute) : null])),
+      h('section', '.papier.jetzt', null, h('div', '.streifen', null, [h('h2', '', null, t('seite.expedition_jetzt')), jetzt, h('div', '.seitlich', null, [
+        d.abend && d.abend.length ? h('div', '.abend', null, [h('h3', '', null, t('seite.expedition_abend'))].concat(d.abend.map(function (z) { return h('p', '', null, z); }))) : null,
+        d.heute ? h('p', '.hand', null, d.heute) : null])])),
       h('div', '.mitte', null, [
         bergzeichnung(d.berg),
         h('section', '.kasten.team', null, [

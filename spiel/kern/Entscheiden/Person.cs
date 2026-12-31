@@ -50,7 +50,7 @@ public sealed class Person
 }
 
 /// <summary>Was man tun kann. Nur, wofür Gelände, Ausrüstung, Leute und Zeit da sind.</summary>
-public enum Was : byte { Weiter, Schnell, Seil, Haken, Umweg, Warten, Biwak, Pause, Umkehren, Allein, Abstieg, Abseilen, Flasche, Suchen, Flicken, NachObenHeraus, Bleiben }
+public enum Was : byte { Weiter, Schnell, Seil, Haken, Umweg, Warten, Biwak, Pause, Umkehren, Allein, Abstieg, Abseilen, Flasche, Suchen, Flicken, NachObenHeraus, Bleiben, Weiterarbeiten, HierSchlafen }
 
 /// <summary>Was wäre, wenn: eine Möglichkeit, so wie sie sich einer vorstellt (P170). Die Werte füllt <see cref="Vorausschau"/> aus Gelände, Wetter und dem, was er weiß.</summary>
 public sealed record Moeglichkeit(Was Art)

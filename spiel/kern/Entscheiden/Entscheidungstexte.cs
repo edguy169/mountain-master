@@ -6,7 +6,7 @@ public static class Entscheidungstexte
     private static readonly string[] Dinge =
     {
         "entscheiden.was_weiter", "entscheiden.was_schnell", "entscheiden.was_seil", "entscheiden.was_haken", "entscheiden.was_umweg", "entscheiden.was_warten", "entscheiden.was_biwak", "entscheiden.was_pause", "entscheiden.was_umkehren", "entscheiden.was_allein",
-        "entscheiden.was_abstieg", "entscheiden.was_abseilen", "entscheiden.was_flasche", "entscheiden.was_suchen", "entscheiden.was_flicken", "entscheiden.was_nach_oben_heraus", "entscheiden.was_bleiben",
+        "entscheiden.was_abstieg", "entscheiden.was_abseilen", "entscheiden.was_flasche", "entscheiden.was_suchen", "entscheiden.was_flicken", "entscheiden.was_nach_oben_heraus", "entscheiden.was_bleiben", "entscheiden.was_weiterarbeiten", "entscheiden.was_hier_schlafen",
     };
     private static readonly string[] Lagen =
     {
