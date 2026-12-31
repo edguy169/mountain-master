@@ -51,4 +51,4 @@ Mit 80 dauert es ein Viertel länger. Mit 60 ist auf einer so kurzen Tour nichts
 
 Beides ist im Browser über die Knöpfe durchgespielt, die Lawinen und Beben in zwei Fenstergrößen. Beben und die Lawinen im Bericht habe ich dafür herbeigeführt, weil sie sonst zu selten kommen. Dazu gibt es neue Prüfungen im Kern: Alter in jedem Land, Tour mit 30, 60 und 80, Abstand mit Speichern und Laden, kleine Lawinen, Beben am Berg und auf der Expedition, Bericht.
 
-Einen Gesamtlauf habe ich nicht gemacht, sondern alle betroffenen Gruppen einzeln. Rot ist dort nur „Gesperrte Liste der Gegenden“, das ist schon länger bekannt. Acht Prüfungen kamen nicht damit zurecht, dass die Mitkletterer seit heute vor dem Start Einwände haben. Dort können jetzt alle im Team genug, sonst sind sie unverändert.
+Einen Gesamtlauf habe ich nicht gemacht, sondern alle betroffenen Gruppen einzeln. Rot ist dort nur „Gesperrte Liste der Gegenden“, das ist schon länger bekannt. Mehrere ältere Prüfungen kamen nicht mit zwei neuen Dingen von heute zurecht, den Einwänden der Mitkletterer vor dem Start und dem Halt am Ausgangspunkt nach der Tour. Ich habe nur ihren Ablauf angepasst, geprüft wird dasselbe.
