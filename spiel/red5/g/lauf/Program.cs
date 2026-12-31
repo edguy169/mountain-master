@@ -113,6 +113,8 @@ void Expedition()
     var z = antworten.LastOrDefault(x => (string)x["art"]! == "zeige"); seite = z is null ? "packliste" : (string)z["daten"]!["seite"]!; Frage();
     w.WriteLine($"{schritt}\t!EXPEDITION\t{kern.Expedition is not null}\t{seite}\t{Zeile("stil")}");
 }
+// G_ABBRUCH=1: Expedition beginnen, abbrechen wie der Knopf "Call it off" (SpielwerteExpedition: x.BrichAb()) und den Bericht zeigen
+if (Environment.GetEnvironmentVariable("G_ABBRUCH") == "1") { schritt = 1; Expedition(); kern.Expedition?.BrichAb(); seite = "bericht"; Frage(); return; }
 for (schritt = 1; schritt <= klicks; schritt++)
 {
     besucht[seite] = besucht.GetValueOrDefault(seite) + 1;
@@ -201,6 +203,13 @@ for (schritt = 1; schritt <= klicks; schritt++)
             var lampe = antworten.SelectMany(m => Alle(m["daten"])).Select(o => o["lampe"]?.ToString()).FirstOrDefault(v => v != null);
             w.WriteLine($"{schritt}\t!LAGER\tseite={seite}\tlampe={lampe}\tich={kern.Szenen?.Tour.Gruppen.Count}\tSchilder={string.Join(",", sch)}\tBuch={string.Join("/", buch.Select(l => l.Nr + "@" + l.Feld + ":" + l.Zelte.Count))}\tExpLager={string.Join("/", xs.Lager.Select((l, i) => i + "@" + l.Feld))}");
         }
+    }
+    // Jedes Ereignis, das wirklich passiert (G_E=1), für Liste 2
+    if (Environment.GetEnvironmentVariable("G_E") == "1")
+    {
+        if (kern.Bergtour is { } t7) foreach (var e in t7.Ereignisse) if (gemeldet.Add(e)) w.WriteLine($"{schritt}\t!E\ttour\t{e.Kennung}");
+        if (kern.Expedition is { } x7) foreach (var e in x7.Ereignisse) if (gemeldet.Add(e)) w.WriteLine($"{schritt}\t!E\texpedition\t{e.Kennung}");
+        if (kern.Abenteuer is { } a7) foreach (var e in a7.Ereignisse) if (gemeldet.Add(e)) w.WriteLine($"{schritt}\t!E\tabenteuer\t{e.Kennung}");
     }
     if (werte["relief"]?["schluessel"] is JsonValue rs && r.Next(10) == 0) Sende("relief", "holen", new JsonObject { ["schluessel"] = (string)rs! });
 }

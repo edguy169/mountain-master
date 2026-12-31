@@ -1,0 +1,378 @@
+kennung	tour gesagt/beim Spieler	expedition	abenteuer	abrufstelle	ergebnis	grund
+abenteuer.los	-	-	3000/3000	Abenteuer/Abenteuer.cs:203	stimmt	
+abenteuer.tag_eis	-	-	19411/19411	Abenteuer/AbenteuerTag.cs:112	stimmt	
+abenteuer.tag_packeis	-	-	2426/2426	Abenteuer/AbenteuerTag.cs:112	stimmt	
+abenteuer.tag_wueste	-	-	45357/45357	Abenteuer/AbenteuerTag.cs:112	stimmt	
+abenteuer.tag_dschungel	-	-	27877/27877	Abenteuer/AbenteuerTag.cs:112	stimmt	
+abenteuer.tag_land	-	-	1492/1492	Abenteuer/AbenteuerTag.cs:112	stimmt	
+abenteuer.kurzer_tag	-	-	1008/1008	Abenteuer/AbenteuerTag.cs:109	stimmt	
+abenteuer.abschnitt	-	-	12077/12077	Abenteuer/AbenteuerTag.cs:93	stimmt	
+abenteuer.ort	-	-	13713/13713	Abenteuer/AbenteuerTag.cs:161	stimmt	
+abenteuer.nachschub	-	-	1617/1617	Abenteuer/AbenteuerTag.cs:161	stimmt	
+abenteuer.dorf	-	-	11453/11453	Abenteuer/AbenteuerTag.cs:161 Abenteuer/AbenteuerTag.cs:209	stimmt	
+abenteuer.brunnen	-	-	18394/18394	Abenteuer/AbenteuerTag.cs:107 Abenteuer/AbenteuerTag.cs:157	stimmt	
+abenteuer.wasser_knapp	-	-	165/165	Abenteuer/AbenteuerEntscheiden.cs:23	stimmt	
+abenteuer.wasser_leer	-	-	149/149	Abenteuer/AbenteuerEntscheiden.cs:23	stimmt	
+abenteuer.sandsturm	-	-	708/708	Abenteuer/AbenteuerTag.cs:47	stimmt	
+abenteuer.nachts_gehen	-	-	2425/2425	Abenteuer/AbenteuerTag.cs:84	stimmt	
+abenteuer.zweimal_gehen	-	-	39/39	Abenteuer/AbenteuerTag.cs:94	stimmt	
+abenteuer.zieht_ihn	-	-	-	Abenteuer/AbenteuerNot.cs:53	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+abenteuer.aufgeben	-	-	421/421	Abenteuer/AbenteuerEntscheiden.cs:142	stimmt	
+abenteuer.aufgegeben	-	-	286/286	Abenteuer/AbenteuerTag.cs:177	stimmt	
+abenteuer.halb	-	-	2473/2473	Abenteuer/AbenteuerTag.cs:101	stimmt	
+abenteuer.letzter_tag	-	-	1600/1600	Abenteuer/AbenteuerTag.cs:90	stimmt	
+abenteuer.ziel	-	-	2087/2087	Abenteuer/AbenteuerTag.cs:177	stimmt	
+abenteuer.erste	-	-	743/743	Abenteuer/AbenteuerTag.cs:177	stimmt	
+abenteuer.fluss	-	-	5614/5614	Abenteuer/AbenteuerGefahren.cs:36	stimmt	
+abenteuer.wildwasser	-	-	8/8	Abenteuer/AbenteuerGefahren.cs:36	stimmt	
+abenteuer.rinne	-	-	1154/1154	Abenteuer/AbenteuerGefahren.cs:36	stimmt	
+abenteuer.furt	-	-	2196/2196	Abenteuer/AbenteuerGefahren.cs:30	stimmt	
+abenteuer.feste_stelle	-	-	287/287	Abenteuer/AbenteuerGefahren.cs:30	stimmt	
+abenteuer.fluss_umweg	-	-	891/891	Abenteuer/AbenteuerGefahren.cs:112	stimmt	
+abenteuer.fluss_durch	-	-	4621/4621	Abenteuer/AbenteuerGefahren.cs:115	stimmt	
+abenteuer.mitgerissen	-	-	37/37	Abenteuer/AbenteuerGefahren.cs:115	stimmt	
+abenteuer.rinne_umweg	-	-	205/205	Abenteuer/AbenteuerGefahren.cs:112	stimmt	
+abenteuer.rinne_drueber	-	-	940/940	Abenteuer/AbenteuerGefahren.cs:115	stimmt	
+abenteuer.eingebrochen	-	-	3/3	Abenteuer/AbenteuerGefahren.cs:115	stimmt	
+abenteuer.drift_zurueck	-	-	127/127	Abenteuer/AbenteuerGefahren.cs:123	stimmt	
+abenteuer.drift_vor	-	-	185/185	Abenteuer/AbenteuerGefahren.cs:123	stimmt	
+abenteuer.steil	-	-	226/226	Abenteuer/AbenteuerGefahren.cs:54	stimmt	
+abenteuer.abgerutscht	-	-	11/11	Abenteuer/AbenteuerGefahren.cs:61	stimmt	
+abenteuer.eis_am_weg	-	-	-	Abenteuer/AbenteuerGefahren.cs:54	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+abenteuer.ausgerutscht	-	-	-	Abenteuer/AbenteuerGefahren.cs:61	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+abenteuer.tier	-	-	2321/2321	Abenteuer/AbenteuerGefahren.cs:90	stimmt	
+abenteuer.tier_greift_an	-	-	19/19	Abenteuer/AbenteuerGefahren.cs:91	stimmt	
+abenteuer.menschen	-	-	1700/1700	Abenteuer/AbenteuerGefahren.cs:90	stimmt	
+abenteuer.ueberfall	-	-	106/106	Abenteuer/AbenteuerGefahren.cs:93	stimmt	
+abenteuer.angegriffen	-	-	15/15	Abenteuer/AbenteuerGefahren.cs:93	stimmt	
+abenteuer.kamel_tot	-	-	55/55	Abenteuer/AbenteuerGefahren.cs:127	stimmt	
+abenteuer.essen_zurueck	-	-	115/115	Abenteuer/AbenteuerGefahren.cs:134	stimmt	
+abenteuer.wartet_am_brunnen	-	-	8/8	Abenteuer/AbenteuerTag.cs:171	stimmt	
+abenteuer.hirten	-	-	8/8	Abenteuer/AbenteuerTag.cs:52	stimmt	
+abenteuer.holt_hilfe	-	-	-	Abenteuer/AbenteuerNot.cs:26	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+abenteuer.hilfe_aus_dorf	-	-	-	Abenteuer/AbenteuerTag.cs:56	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+abenteuer.auf_kamel	-	-	2/2	Abenteuer/AbenteuerNot.cs:53	stimmt	
+berg.aufbruch	880/880	-	-	Entscheiden/Bergtour.cs:89	stimmt	
+berg.einstieg	-	-	-	Szenen/Szenenfolge.cs:192 Szenen/Beobachter.cs:161	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.wird_steiler	100/537	-	-	Szenen/Szenenfolge.cs:192 Entscheiden/BergtourGehen.cs:42	stimmt	
+berg.wird_leichter	14/247	-	-	Szenen/Szenenfolge.cs:192 Szenen/Szenenfolge.cs:193 Szenen/Szenenfolge.cs:195 Entscheiden/BergtourGehen.cs:42	stimmt	
+berg.neue_stelle	-	-	-	Szenen/Szenenfolge.cs:192 Szenen/Szenenfolge.cs:204 Szenen/Szenenfolge.cs:268	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.stelle_geschafft	-	-	-	Szenen/Szenenfolge.cs:192 Szenen/Szenenfolge.cs:193 Szenen/Szenenfolge.cs:194 Szenen/Szenenfolge.cs:196 Szenen/Szenenfolge.cs:225 Szenen/Beobachter.cs:152	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.gescheitert	265/279	-	-	Szenen/Szenenfolge.cs:193 Szenen/Szenenfolge.cs:225 Szenen/Szenenfolge.cs:269 Szenen/Beobachter.cs:112 Entscheiden/BergtourGehen.cs:65	stimmt	
+berg.griff_bricht	18/18	-	-	Entscheiden/BergtourEreignisse.cs:46	stimmt	
+berg.haken_stecken	-	-	-	Szenen/Beobachter.cs:67	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.alte_haken	-	-	-	Szenen/Beobachter.cs:67	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.spuren	-	-	-	Szenen/Beobachter.cs:63 Szenen/Beobachter.cs:160	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.fremde_spur	-	-	-	Szenen/Beobachter.cs:65	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.schnee_weich	-	-	-	Szenen/Beobachter.cs:60	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.bruchharsch	-	-	-	Szenen/Beobachter.cs:60	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.markante_stelle	-	-	-	Szenen/Szenenfolge.cs:195 Szenen/Szenenfolge.cs:221 Szenen/Szenenfolge.cs:239 Szenen/Beobachter.cs:114 Szenen/Beobachter.cs:215	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.platz_erreicht	104/335	-	-	Szenen/Szenenfolge.cs:221 Szenen/Szenenfolge.cs:239 Szenen/Beobachter.cs:113 Szenen/Beobachter.cs:114 Entscheiden/BergtourGehen.cs:79	stimmt	
+berg.verirrt	30/30	-	966/966	Abenteuer/AbenteuerTag.cs:133 Entscheiden/Bergtour.cs:161	stimmt	
+berg.weg_gefunden	54/54	-	958/958	Abenteuer/AbenteuerTag.cs:134 Entscheiden/BergtourEntscheiden.cs:436	stimmt	
+berg.umweg	154/155	-	-	Seiten/Spiel/Anschluesse.cs:13 Entscheiden/BergtourEntscheiden.cs:432	stimmt	
+berg.gelaende_neu	-	-	-	Szenen/Szenenfolge.cs:139 Szenen/Szenenfolge.cs:192 Szenen/Szenenfolge.cs:193 Szenen/Szenenfolge.cs:194 Szenen/Szenenfolge.cs:195 Szenen/Szenenfolge.cs:225 Szenen/Beobachter.cs:162	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.leicht_voran	-	-	-	Szenen/Szenenfolge.cs:192 Szenen/Szenenfolge.cs:193 Szenen/Szenenfolge.cs:194 Szenen/Szenenfolge.cs:195 Szenen/Szenenfolge.cs:196 Szenen/Szenenfolge.cs:225 Szenen/Szenenfolge.cs:273 Szenen/Beobachter.cs:198	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.gescheitert_wieder	-	-	-	Szenen/Szenenfolge.cs:193 Szenen/Szenenfolge.cs:225 Szenen/Beobachter.cs:112	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.firn_gefangen	-	-	-	Szenen/Beobachter.cs:108	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.neue_linie	-	-	-	Szenen/Beobachter.cs:79	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.ans_seil	-	-	-	Szenen/Beobachter.cs:146	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.ohne_seil	-	-	-	Szenen/Beobachter.cs:147	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.rast	-	-	-	Szenen/Beobachter.cs:239	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.schnell	-	-	-	Szenen/Beobachter.cs:239	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.weg_nicht_gefunden	-	-	68/68	Szenen/Szenenfolge.cs:270 Szenen/Beobachter.cs:239 Abenteuer/AbenteuerTag.cs:135	stimmt	
+berg.heiterer_moment	-	-	-	Szenen/Szenenfolge.cs:195 Szenen/Szenenfolge.cs:225 Szenen/Beobachter.cs:197	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.zustieg	-	-	-	Szenen/Szenenfolge.cs:194 Szenen/Beobachter.cs:144	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.verstiegen	-	-	-	Szenen/Beobachter.cs:163	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.beide_in_der_spalte	-	-	-	Szenen/Beobachter.cs:110	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.kaum_sicherung	-	-	-	Szenen/Beobachter.cs:149	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.last_zu_schwer	-	-	-	Szenen/Beobachter.cs:77	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.spuren_wechsel	-	-	-	Szenen/Beobachter.cs:160	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.firn_hart	-	-	-	Szenen/Beobachter.cs:60	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.blankeis	-	-	-	Szenen/Beobachter.cs:60	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.fels_nass	-	-	-	Szenen/Beobachter.cs:61	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.fels_vereist	-	-	-	Szenen/Beobachter.cs:61	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.eis_weich	-	-	-	Szenen/Beobachter.cs:62	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.fels_bruechig	-	-	-	Szenen/Beobachter.cs:61	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.eis_hart	-	-	-	Szenen/Beobachter.cs:62	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.stelle_schwerer_als_gedacht	-	-	-	Entscheiden/BergtourEreignisse.cs:25	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.stelle_leichter_als_gedacht	97/97	-	-	Entscheiden/BergtourEreignisse.cs:25	stimmt	
+berg.andere_steigt_vor	57/90	-	-	Entscheiden/BergtourEreignisse.cs:52	stimmt	
+berg.ziehen	3/3	-	-	Entscheiden/BergtourEreignisse.cs:55	stimmt	
+berg.bohrhaken	-	-	-	Entscheiden/BergtourEreignisse.cs:47	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.kein_zurueck	74/74	-	-	Entscheiden/BergtourEreignisse.cs:38	stimmt	
+berg.sackgasse	-	-	-	Entscheiden/BergtourEreignisse.cs:31	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.spur_weg	-	-	-	Entscheiden/BergtourEreignisse.cs:102	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.ueberschreitung	-	-	-	Entscheiden/BergtourEreignisse.cs:109 Entscheiden/Bergtour.cs:229	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.rueckweg	0/135	-	-	Entscheiden/BergtourEreignisse.cs:185	Fund F8	wird am Tourende immer gestrichen
+berg.sturz_gehalten	-	-	-	Szenen/Szenenfolge.cs:193 Szenen/Beobachter.cs:107	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.sturz	13/13	-	-	Entscheiden/BergtourGehen.cs:140	stimmt	
+berg.absturz	7/8	-	-	Szenen/Szenenfolge.cs:194 Szenen/Beobachter.cs:100 Szenen/Beobachter.cs:109 Entscheiden/BergtourGehen.cs:140	stimmt	
+berg.absturz_seilschaft	-	-	-	Szenen/Szenenfolge.cs:194 Szenen/Beobachter.cs:109	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.altes_fixseil	-	33/33	-	Leiten/ExpeditionTag.cs:56	stimmt	
+berg.fixseil_reisst	-	-	-	Entscheiden/BergtourGehen.cs:140	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.fixseil_liegt	-	-	-	Szenen/Beobachter.cs:150	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.abseilen	-	-	-	Szenen/Szenenfolge.cs:193 Szenen/Beobachter.cs:145 Entscheiden/Bergtour.cs:228	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.seil_klemmt	81/82	-	-	Entscheiden/BergtourEreignisse.cs:80	stimmt	
+berg.teil_verloren	16/16	-	-	Entscheiden/BergtourGehen.cs:127	stimmt	
+berg.teil_kaputt	-	-	-	Szenen/Beobachter.cs:178	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.teil_geflickt	-	-	-	Entscheiden/BergtourEreignisse.cs:118 Entscheiden/BergtourEreignisse.cs:125	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.abklettern	-	-	-	Szenen/Szenenfolge.cs:204 Szenen/Beobachter.cs:148	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.teil_alt	-	-	-	Szenen/Beobachter.cs:179	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.haken_reisst	8/10	-	-	Entscheiden/BergtourGehen.cs:140	stimmt	
+berg.seil_kuerzer	27/28	-	-	Entscheiden/BergtourEreignisse.cs:84	stimmt	
+berg.flicken_misslingt	-	-	-	Entscheiden/BergtourEreignisse.cs:118 Entscheiden/BergtourEreignisse.cs:126	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.pendel	98/98	-	-	Entscheiden/BergtourGehen.cs:53	stimmt	
+berg.pendel_klappt	95/95	-	-	Szenen/Szenenfolge.cs:196 Entscheiden/BergtourEreignisse.cs:63	stimmt	
+berg.king_swing	54/54	-	-	Szenen/Szenenfolge.cs:196 Entscheiden/BergtourEreignisse.cs:63	stimmt	
+berg.pendel_daneben	12/17	-	-	Szenen/Szenenfolge.cs:196 Entscheiden/BergtourEreignisse.cs:62	stimmt	
+berg.pendel_angeschlagen	1/1	-	-	Szenen/Szenenfolge.cs:196 Entscheiden/BergtourGehen.cs:140	stimmt	
+berg.pendel_hinueber	0/78	-	-	Szenen/Szenenfolge.cs:196 Entscheiden/BergtourEreignisse.cs:63	stimmt	andere Sätze zum Pendel stehen an seiner Stelle (Szenenfolge.cs, Verdraengt)
+berg.wetter_kippt	-	-	-	Szenen/Beobachter.cs:76	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.schneefall	17/37	-	2561/2561	Abenteuer/AbenteuerTag.cs:48 Entscheiden/Bergtour.cs:272	stimmt	
+berg.regen	12/27	-	7141/7141	Abenteuer/AbenteuerTag.cs:48 Entscheiden/Bergtour.cs:272	stimmt	
+berg.wind	18/54	-	-	Entscheiden/Bergtour.cs:272	stimmt	
+berg.nebel	8/19	-	5393/5393	Abenteuer/AbenteuerTag.cs:48 Entscheiden/Bergtour.cs:272	stimmt	
+berg.sturm	4/5	-	3015/3015	Abenteuer/AbenteuerTag.cs:47 Entscheiden/Bergtour.cs:272 Leiten/ExpeditionTag.cs:308	stimmt	
+berg.gewitter	8/8	-	-	Entscheiden/Bergtour.cs:272	stimmt	
+berg.wetter_besser	25/81	-	-	Szenen/Beobachter.cs:118 Szenen/Beobachter.cs:119 Entscheiden/Bergtour.cs:272	stimmt	
+berg.wird_dunkel	-	-	-	Szenen/Szenenfolge.cs:194 Szenen/Szenenfolge.cs:272 Szenen/Beobachter.cs:164	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.wird_hell	-	-	-	Szenen/Szenenfolge.cs:193 Szenen/Beobachter.cs:164	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.ruhiger_moment	-	-	-	Szenen/Szenenfolge.cs:192 Szenen/Szenenfolge.cs:193 Szenen/Szenenfolge.cs:195 Szenen/Szenenfolge.cs:225 Szenen/Beobachter.cs:197	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.sicht_frei	-	-	-	Szenen/Beobachter.cs:119	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.sturm_vorbei	-	-	3684/3684	Szenen/Beobachter.cs:118 Abenteuer/AbenteuerTag.cs:47	stimmt	
+berg.grosse_kaelte	-	-	-	Szenen/Beobachter.cs:66	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.hitze	-	-	5964/5964	Szenen/Beobachter.cs:66 Abenteuer/AbenteuerTag.cs:84	stimmt	
+berg.sonne_auf_schnee	-	-	-	Entscheiden/BergtourHelfen.cs:86	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.dunkel_weiter	-	-	-	Szenen/Szenenfolge.cs:194 Szenen/Szenenfolge.cs:271 Szenen/Beobachter.cs:151	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.vorhersage_falsch	-	-	-	Szenen/Beobachter.cs:191	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.vorhersage_schlecht	-	-	-	Szenen/Beobachter.cs:191	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.blitz_nah	-	-	-	Entscheiden/BergtourEreignisse.cs:94	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.steinschlag_voraus	-	-	9/9	Szenen/Beobachter.cs:72 Abenteuer/AbenteuerGefahren.cs:54	stimmt	
+berg.steinschlag	-	-	8/8	Abenteuer/AbenteuerGefahren.cs:54 Teams/Gemeinschaft.cs:236 Entscheiden/BergtourGehen.cs:140 Entscheiden/BergtourGehen.cs:143	stimmt	
+berg.stein_trifft	13/13	-	1/1	Abenteuer/AbenteuerGefahren.cs:61 Teams/Gemeinschaft.cs:236 Entscheiden/BergtourGehen.cs:140	stimmt	
+berg.lawinenhang_voraus	-	-	61/61	Szenen/Beobachter.cs:73 Abenteuer/AbenteuerGefahren.cs:54	stimmt	
+berg.lawine	-	-	59/59	Abenteuer/AbenteuerGefahren.cs:54 Entscheiden/BergtourEreignisse.cs:94	stimmt	
+berg.lawine_trifft	-	-	12/12	Abenteuer/AbenteuerGefahren.cs:77 Teams/Gemeinschaft.cs:236 Entscheiden/BergtourGehen.cs:141	stimmt	
+berg.verschuettet	-	-	3/3	Abenteuer/AbenteuerGefahren.cs:78 Entscheiden/BergtourGehen.cs:147	stimmt	
+berg.ausgegraben	-	-	-	Abenteuer/AbenteuerGefahren.cs:80 Entscheiden/BergtourGehen.cs:147	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.serac_voraus	-	-	14/14	Szenen/Beobachter.cs:73 Abenteuer/AbenteuerGefahren.cs:54	stimmt	
+berg.eisschlag	-	-	15/15	Abenteuer/AbenteuerGefahren.cs:54 Teams/Gemeinschaft.cs:236 Entscheiden/BergtourGehen.cs:141 Entscheiden/BergtourGehen.cs:143	stimmt	
+berg.eis_trifft	2/2	-	1/1	Abenteuer/AbenteuerGefahren.cs:61 Teams/Gemeinschaft.cs:236 Entscheiden/BergtourGehen.cs:141	stimmt	
+berg.spalten_voraus	-	-	-	Szenen/Beobachter.cs:73	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.in_der_spalte	-	-	3/3	Szenen/Beobachter.cs:100 Szenen/Beobachter.cs:103 Szenen/Beobachter.cs:110 Szenen/Beobachter.cs:111 Abenteuer/AbenteuerNot.cs:71 Teams/Gemeinschaft.cs:236 Entscheiden/BergtourGehen.cs:141	stimmt	
+berg.aus_der_spalte	-	-	3/3	Abenteuer/AbenteuerNot.cs:97 Entscheiden/BergtourGehen.cs:207 Notfall/BergtourNotfall.cs:163	stimmt	
+berg.wechte_voraus	-	-	-	Szenen/Beobachter.cs:75	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.wechte_bricht	-	-	-	Entscheiden/BergtourGehen.cs:140	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.blitz	-	-	-	Entscheiden/BergtourGehen.cs:141	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.beinahe	0/20	-	-	Szenen/Szenenfolge.cs:193 Szenen/Szenenfolge.cs:196 Szenen/Beobachter.cs:103 Szenen/Beobachter.cs:107 Szenen/Beobachter.cs:108 Entscheiden/BergtourGehen.cs:140	stimmt	wird durch sturz_gehalten ersetzt; am Tourende bewusst weggelassen
+berg.spalte_gehalten	-	-	-	Szenen/Beobachter.cs:111 Abenteuer/AbenteuerNot.cs:71	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.spalte_fest	-	-	6/6	Abenteuer/AbenteuerNot.cs:93 Entscheiden/BergtourGehen.cs:197	stimmt	
+berg.randkluft	-	-	-	Szenen/Beobachter.cs:73	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.schneebruecke	-	-	-	Szenen/Beobachter.cs:73	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.rinne_ruhig	-	-	-	Szenen/Beobachter.cs:72	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.muede	-	-	-	Szenen/Szenenfolge.cs:194 Szenen/Szenenfolge.cs:267 Szenen/Beobachter.cs:176	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.erschoepft	-	5/5	2186/2186	Szenen/Szenenfolge.cs:194 Szenen/Szenenfolge.cs:267 Szenen/Beobachter.cs:133 Szenen/Miterlebt.cs:16 Abenteuer/AbenteuerTag.cs:251 Leiten/ExpeditionTag.cs:115	stimmt	
+berg.leer	-	-	27/27	Szenen/Szenenfolge.cs:194 Szenen/Beobachter.cs:133 Abenteuer/AbenteuerTag.cs:251	stimmt	
+berg.kalt	-	-	2149/2149	Szenen/Beobachter.cs:132 Abenteuer/AbenteuerTag.cs:251	stimmt	
+berg.erfroren	-	-	472/472	Szenen/Beobachter.cs:132 Abenteuer/AbenteuerTag.cs:251	stimmt	
+berg.unterkuehlt	-	-	1438/1438	Szenen/Beobachter.cs:132 Abenteuer/AbenteuerTag.cs:251	stimmt	
+berg.durchnaesst	-	-	14939/14939	Szenen/Beobachter.cs:133 Abenteuer/AbenteuerTag.cs:251	stimmt	
+berg.hunger	-	-	3149/3149	Szenen/Beobachter.cs:135 Abenteuer/AbenteuerTag.cs:252	stimmt	
+berg.durst	-	-	373/373	Szenen/Beobachter.cs:135 Abenteuer/AbenteuerTag.cs:252	stimmt	
+berg.kopfweh	-	253/255	-	Szenen/Beobachter.cs:132 Abenteuer/AbenteuerTag.cs:252 Leiten/ExpeditionMorgen.cs:83	stimmt	
+berg.hoehenkrank	-	10/10	-	Szenen/Beobachter.cs:132 Abenteuer/AbenteuerTag.cs:252 Leiten/ExpeditionMorgen.cs:83	stimmt	
+berg.oedem	-	-	-	Szenen/Beobachter.cs:132 Abenteuer/AbenteuerTag.cs:251	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.krank	-	-	4796/4796	Szenen/Beobachter.cs:135 Abenteuer/AbenteuerTag.cs:252	stimmt	
+berg.schneeblind	-	-	-	Szenen/Beobachter.cs:135 Abenteuer/AbenteuerTag.cs:252	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.verletzt_leicht	9/10	-	-	Entscheiden/BergtourGehen.cs:172	stimmt	
+berg.verletzt_schwer	26/28	-	-	Szenen/Lagerszenen.cs:48 Szenen/Miterlebt.cs:16 Szenen/Miterlebt.cs:68 Entscheiden/BergtourGehen.cs:172 Leiten/ExpeditionTag.cs:192	stimmt	
+berg.versorgt	15/21	174/392	35/35	Abenteuer/AbenteuerNot.cs:111 Leiten/ExpeditionLager.cs:77 Leiten/ExpeditionLager.cs:204 Notfall/BergtourNotfall.cs:138	stimmt	
+berg.besser	21/21	-	4851/4851	Szenen/Beobachter.cs:133 Abenteuer/AbenteuerNot.cs:35 Abenteuer/AbenteuerTag.cs:251 Notfall/BergtourNotfall.cs:47	stimmt	
+berg.flasche_an	-	-	-	Entscheiden/Bergtour.cs:204	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.flasche_leer	-	-	-	Szenen/Beobachter.cs:133	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.flasche_kaputt	-	-	-	Entscheiden/BergtourEreignisse.cs:124 Leiten/ExpeditionTag.cs:292	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.verschweigt	-	0/3	-	Leiten/ExpeditionMorgen.cs:79	stimmt	bei den 3 Fällen schwieg ein anderer, davon soll man nichts wissen
+berg.fliegt_auf	-	3/3	-	Leiten/ExpeditionMorgen.cs:81	stimmt	
+berg.angepasst	-	1305/1943	-	Leiten/ExpeditionTag.cs:235 Leiten/ExpeditionTag.cs:433	stimmt	
+berg.hitze_krank	-	-	50/50	Szenen/Beobachter.cs:135 Abenteuer/AbenteuerTag.cs:252	stimmt	
+berg.rippe_vom_husten	-	-	-	Szenen/Beobachter.cs:134	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.wunde_entzuendet	-	-	-	Szenen/Beobachter.cs:134	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.tiefer_besser	-	-	-	Szenen/Beobachter.cs:133	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.wird_schlimmer	-	-	91/91	Szenen/Beobachter.cs:134 Abenteuer/AbenteuerTag.cs:251	stimmt	
+berg.tabletten	5/10	5/6	-	Entscheiden/BergtourHelfen.cs:36 Leiten/ExpeditionLager.cs:90	stimmt	
+berg.tabletten_zu_viel	-	-	-	Entscheiden/BergtourHelfen.cs:36 Leiten/ExpeditionLager.cs:90	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.medizin	-	-	-	Abenteuer/AbenteuerNot.cs:111 Entscheiden/BergtourEreignisse.cs:138 Notfall/BergtourNotfall.cs:136	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.fuesse_waermen	1/5	-	-	Entscheiden/BergtourEreignisse.cs:145	stimmt	
+berg.alte_verletzung	6/9	-	-	Entscheiden/BergtourGehen.cs:266	stimmt	
+berg.schreck	26/44	-	-	Entscheiden/BergtourGehen.cs:182	stimmt	
+berg.schock	11/15	-	-	Entscheiden/BergtourGehen.cs:182	stimmt	
+berg.panik	2/2	-	-	Entscheiden/BergtourGehen.cs:184	stimmt	
+berg.panik_rennt	0/1	-	-	Entscheiden/BergtourGehen.cs:184	Verdacht	vorgekommen, nie ein Satz
+berg.panik_vorbei	-	-	-	Szenen/Beobachter.cs:176	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.beruhigt	0/2	-	-	Entscheiden/BergtourGehen.cs:187	Verdacht	vorgekommen, nie ein Satz
+berg.zoegert	-	-	-	Szenen/Beobachter.cs:177	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.will_nur_runter	-	-	-	Szenen/Beobachter.cs:177	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.trauert	-	-	-	Szenen/Beobachter.cs:183	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.mut_gemacht	-	8/9	84/84	Abenteuer/AbenteuerTag.cs:236 Leiten/ExpeditionLager.cs:211 Leiten/ExpeditionMorgen.cs:95	stimmt	
+berg.kopf_muede	-	-	-	Szenen/Beobachter.cs:177	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.allein	-	-	-	Szenen/Beobachter.cs:194	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.will_weiter	-	-	-	Szenen/Szenenfolge.cs:207 Szenen/Beobachter.cs:226	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.will_umkehren	-	-	-	Szenen/Szenenfolge.cs:193 Szenen/Szenenfolge.cs:207 Szenen/Beobachter.cs:226	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.will_warten	-	-	-	Szenen/Szenenfolge.cs:207 Szenen/Beobachter.cs:226	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.will_biwakieren	-	-	-	Szenen/Szenenfolge.cs:207 Szenen/Beobachter.cs:226	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.will_umweg	-	-	-	Szenen/Szenenfolge.cs:207 Szenen/Beobachter.cs:226	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.will_haken	-	-	-	Szenen/Szenenfolge.cs:207 Szenen/Beobachter.cs:226	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.wird_zu_heiss	68/136	-	55/55	Abenteuer/AbenteuerEntscheiden.cs:115 Entscheiden/BergtourEntscheiden.cs:313	stimmt	
+berg.uneinig	-	-	-	Szenen/Szenenfolge.cs:195 Szenen/Beobachter.cs:236	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.murrt	6/73	-	52/52	Abenteuer/AbenteuerEntscheiden.cs:115 Entscheiden/BergtourEntscheiden.cs:314	stimmt	
+berg.widerspricht	21/48	-	7/7	Abenteuer/AbenteuerEntscheiden.cs:115 Entscheiden/BergtourEntscheiden.cs:314	stimmt	
+berg.weigert_sich	42/103	-	259/259	Abenteuer/AbenteuerEntscheiden.cs:115 Entscheiden/BergtourEntscheiden.cs:314	stimmt	
+berg.fuehrer_entscheidet	-	-	-	Szenen/Beobachter.cs:237	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.fuehrer_umgestimmt	-	-	-	Abenteuer/AbenteuerEntscheiden.cs:117 Entscheiden/BergtourEntscheiden.cs:316	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.umkehr	644/645	8/8	-	Szenen/Szenenfolge.cs:193 Szenen/Miterlebt.cs:41 Szenen/Miterlebt.cs:69 Entscheiden/BergtourEntscheiden.cs:417 Leiten/ExpeditionTag.cs:260 Leiten/ExpeditionTag.cs:285 Leiten/ExpeditionTag.cs:291	stimmt	
+berg.umkehrzeit	34/35	1/1	-	Szenen/Szenenfolge.cs:193 Szenen/Miterlebt.cs:18 Entscheiden/Bergtour.cs:177 Leiten/ExpeditionTag.cs:302	stimmt	
+berg.umkehrzeit_gebrochen	1/1	-	-	Szenen/Szenenfolge.cs:193 Szenen/Miterlebt.cs:18 Entscheiden/BergtourEntscheiden.cs:289 Leiten/ExpeditionTag.cs:305	stimmt	
+berg.umgestellt_auf_haken	-	-	-	Entscheiden/BergtourEntscheiden.cs:444	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.teilt_sich	43/43	-	-	Abenteuer/AbenteuerEntscheiden.cs:123 Entscheiden/BergtourEntscheiden.cs:335	stimmt	
+berg.allein_weiter	5/5	-	168/168	Abenteuer/AbenteuerEntscheiden.cs:123 Abenteuer/AbenteuerEntscheiden.cs:153 Entscheiden/BergtourEntscheiden.cs:335	stimmt	
+berg.vertragen	-	259/311	-	Leiten/ExpeditionLager.cs:219	stimmt	
+berg.streit	20/20	598/636	64/64	Leiten/Zusammenhalt.cs:31 Leiten/ExpeditionLager.cs:42 Leiten/ExpeditionMorgen.cs:96	stimmt	
+berg.umkehrzeit_ausgemacht	-	-	-	Szenen/Miterlebt.cs:41 Leiten/ExpeditionTag.cs:257	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.einig	-	-	-	Szenen/Szenenfolge.cs:193 Szenen/Szenenfolge.cs:195 Szenen/Beobachter.cs:237	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.will_seil	4/118	-	-	Entscheiden/BergtourEreignisse.cs:50	stimmt	
+berg.lager_steht	-	179/209	-	Szenen/Miterlebt.cs:69 Leiten/ExpeditionTag.cs:46 Leiten/ExpeditionZelt.cs:38	stimmt	
+berg.lager_erreicht	-	952/960	-	Entscheiden/Bergtour.cs:209 Entscheiden/BergtourSchlafen.cs:44 Leiten/ExpeditionNot.cs:45 Leiten/ExpeditionNot.cs:66 Leiten/ExpeditionTag.cs:53 Leiten/ExpeditionMorgen.cs:50	stimmt	
+berg.biwak	140/141	3/3	-	Entscheiden/BergtourEntscheiden.cs:441 Entscheiden/BergtourSchlafen.cs:63 Entscheiden/BergtourSchlafen.cs:95 Leiten/ExpeditionTag.cs:355	stimmt	
+berg.biwak_im_seil	149/151	-	-	Szenen/Beobachter.cs:120 Entscheiden/BergtourEntscheiden.cs:441 Entscheiden/BergtourSchlafen.cs:95	stimmt	
+berg.schneehoehle	-	-	-	Szenen/Beobachter.cs:169 Entscheiden/BergtourEreignisse.cs:157	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.schneehoehle_misslingt	-	-	-	Entscheiden/BergtourEreignisse.cs:157	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.sitzen_fest	-	-	2292/2292	Szenen/Beobachter.cs:170 Abenteuer/AbenteuerTag.cs:71	stimmt	
+berg.zelt_kaputt	-	4/4	-	Abenteuer/AbenteuerTag.cs:225 Leiten/ExpeditionNot.cs:102	stimmt	
+berg.lager_weg	-	1/1	-	Szenen/Miterlebt.cs:43 Szenen/Miterlebt.cs:45 Szenen/Miterlebt.cs:68 Leiten/ExpeditionNot.cs:92 Leiten/ExpeditionNot.cs:104 Leiten/ExpeditionTag.cs:430	stimmt	
+berg.zelt_gesichert	-	55/55	-	Leiten/ExpeditionNot.cs:103	stimmt	
+berg.vorrat_knapp	-	-	939/939	Abenteuer/AbenteuerEntscheiden.cs:23 Leiten/ExpeditionTag.cs:418	stimmt	
+berg.halbe_rationen	97/97	68/72	1508/1508	Abenteuer/AbenteuerTag.cs:217 Entscheiden/BergtourGehen.cs:260 Leiten/ExpeditionTag.cs:418	stimmt	
+berg.depot	-	-	-		Fund F9	wird nirgends ausgelöst
+berg.ruhetag	-	12/12	22580/22580	Abenteuer/AbenteuerTag.cs:37 Abenteuer/AbenteuerTag.cs:71 Leiten/ExpeditionTag.cs:265 Leiten/ExpeditionTag.cs:291	stimmt	
+berg.ausruestung_geflickt	-	32/33	-	Leiten/ExpeditionLager.cs:200	stimmt	
+berg.nacht	-	-	-	Szenen/Beobachter.cs:169	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.morgen	-	-	-	Szenen/Szenenfolge.cs:193 Szenen/Beobachter.cs:169	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.vorrat_leer	-	-	270/270	Szenen/Beobachter.cs:178 Abenteuer/AbenteuerTag.cs:217	stimmt	
+berg.windmauer	-	-	-	Szenen/Beobachter.cs:169	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.winterraum	-	-	-	Entscheiden/BergtourEreignisse.cs:163	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.plan_steht	-	200/200	-	Leiten/ExpeditionNot.cs:151	stimmt	
+berg.plan_geaendert	-	38/39	-	Szenen/Miterlebt.cs:20 Leiten/Expedition.cs:110 Leiten/ExpeditionMorgen.cs:44 Leiten/ExpeditionMorgen.cs:54 Leiten/ExpeditionMorgen.cs:150	stimmt	
+berg.auftrag	-	645/2869	-	Leiten/ExpeditionNot.cs:152	stimmt	
+berg.auftrag_abgelehnt	-	1/1	-	Leiten/ExpeditionTag.cs:38 Leiten/ExpeditionLager.cs:197 Leiten/ExpeditionMorgen.cs:214 Leiten/ExpeditionMorgen.cs:282	stimmt	
+berg.gutes_wetter_kommt	-	118/118	-	Leiten/ExpeditionMorgen.cs:184	stimmt	
+berg.gipfelteam	-	250/250	-	Leiten/ExpeditionMorgen.cs:184 Leiten/ExpeditionMorgen.cs:214	stimmt	
+berg.nicht_im_gipfelteam	-	141/142	-	Leiten/ExpeditionMorgen.cs:184	stimmt	
+berg.auf_eigene_faust	-	-	-	Leiten/ExpeditionTag.cs:382	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.hochtraeger_weigern_sich	-	-	-	Leiten/ExpeditionTag.cs:35	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.freie_hand	-	0/1	-	Szenen/Miterlebt.cs:18 Leiten/ExpeditionTag.cs:302	Verdacht	1 Fall, am selben Tag Tod und Gipfel, Platz für 4 Sätze war voll
+berg.leiter_sagt_nein	-	-	-	Szenen/Miterlebt.cs:18 Leiten/ExpeditionTag.cs:302	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.funk_stumm	-	-	-	Notfall/BergtourNotfall.cs:191	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.abbruch	-	164/164	-	Szenen/Miterlebt.cs:20 Leiten/ExpeditionMorgen.cs:19	stimmt	
+berg.abbau	-	-	-	Leiten/ExpeditionMorgen.cs:261 Leiten/ExpeditionMorgen.cs:267	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.anderes_ziel	-	3/3	-	Leiten/ExpeditionSpaehen.cs:128	stimmt	
+berg.arzt_rat	-	1/1	-	Leiten/ExpeditionLager.cs:98	stimmt	
+berg.posten_frei	-	8/9	-	Leiten/ExpeditionRollen.cs:35 Leiten/ExpeditionLager.cs:242	stimmt	
+berg.warnung_funk	-	-	-	Leiten/ExpeditionNot.cs:141	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.erzaehlt_vom_berg	-	-	-	Leiten/ExpeditionLager.cs:211	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.versprechen_gebrochen	-	-	-	Leiten/ExpeditionMorgen.cs:226	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.partner_faellt_aus	-	-	-	Leiten/ExpeditionTag.cs:38	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.funk_meldung	-	718/1366	-	Leiten/ExpeditionLager.cs:243	stimmt	
+berg.funk_nichts_von_ihnen	-	4/6	-	Leiten/ExpeditionNot.cs:46 Leiten/ExpeditionLager.cs:243	stimmt	
+berg.melden_ja	-	-	-	Leiten/ExpeditionMorgen.cs:279	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.melden_nein	-	-	-	Leiten/ExpeditionMorgen.cs:279	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.hinterher	-	-	-	Leiten/ExpeditionTag.cs:382	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.leiter_sagt_ja	-	0/1	-	Szenen/Miterlebt.cs:18 Leiten/ExpeditionTag.cs:302	Verdacht	1 Fall, am selben Tag Tod und Gipfel, Platz für 4 Sätze war voll
+berg.zelt_eng	-	2/2	27/27	Leiten/Zusammenhalt.cs:31	stimmt	
+berg.zelt_freunde	-	6/6	162/162	Leiten/Zusammenhalt.cs:32	stimmt	
+berg.zelt_beschaedigt	-	32/39	306/306	Abenteuer/AbenteuerTag.cs:225 Leiten/ExpeditionNot.cs:102	stimmt	
+berg.lager_verschneit	-	6/6	-	Leiten/ExpeditionNot.cs:98	stimmt	
+berg.depot_gefunden	-	5/5	-	Leiten/ExpeditionTag.cs:86	stimmt	
+berg.depot_weg	-	-	-	Leiten/ExpeditionTag.cs:86	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.fixseile_weg	-	-	-	Leiten/ExpeditionTag.cs:56	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.zelte_flachgelegt	-	107/128	-	Leiten/ExpeditionNot.cs:100	stimmt	
+berg.entschuldigung_abgelehnt	-	45/54	-	Leiten/ExpeditionLager.cs:219	stimmt	
+berg.steine_losgetreten	0/1	-	-	Teams/SpielkernSteine.cs:25	Verdacht	vorgekommen, nie ein Satz
+berg.ausrede	-	-	-	Teams/SpielkernSteine.cs:25	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.dank	-	130/152	-	Leiten/ExpeditionLager.cs:93	stimmt	
+berg.last_abgenommen	4/7	-	-	Entscheiden/BergtourHelfen.cs:65	stimmt	
+berg.treffpunkt	6/43	-	-	Entscheiden/BergtourEntscheiden.cs:335	stimmt	
+berg.erkundung_zurueck	-	-	-	Leiten/ExpeditionSpaehen.cs:84	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.fernglas	-	113/157	-	Szenen/Lagerszenen.cs:51 Entscheiden/BergtourSpaehen.cs:44 Leiten/ExpeditionLager.cs:201	stimmt	
+berg.lasten_oben	-	273/642	-	Leiten/ExpeditionTag.cs:50	stimmt	
+berg.pause_nach_tod	-	8/10	-	Leiten/ExpeditionMorgen.cs:113	stimmt	
+berg.wer_macht_weiter	-	37/78	-	Leiten/ExpeditionMorgen.cs:121	stimmt	
+berg.heimgehen	-	67/71	-	Leiten/ExpeditionLager.cs:227 Leiten/ExpeditionMorgen.cs:56 Leiten/ExpeditionMorgen.cs:105	stimmt	
+berg.ein_hochtraeger_bleibt	-	-	-	Leiten/ExpeditionTag.cs:36	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.fixseil_ausgebessert	-	79/87	-	Leiten/ExpeditionTag.cs:56	stimmt	
+berg.auftrag_erledigt	-	134/138	-	Leiten/ExpeditionTag.cs:46 Leiten/ExpeditionZelt.cs:62	stimmt	
+berg.andere_gruppe	-	-	-	Teams/Begegnung.cs:47	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.andere_ueber_ihnen	-	-	-	Teams/Gemeinschaft.cs:153	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.zusammengeschlossen	-	-	-	Teams/Begegnung.cs:125	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.getrennt_weiter	-	-	-	Teams/Gemeinschaft.cs:29 Teams/Begegnung.cs:87 Teams/Begegnung.cs:189	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.vorbeigelassen	-	-	-	Teams/Gemeinschaft.cs:212	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.konkurrenten	-	-	-	Teams/Begegnung.cs:84	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.andere_gesehen	-	-	-	Teams/Begegnung.cs:33 Teams/Begegnung.cs:41	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.andere_kommen_herunter	-	-	-	Teams/Begegnung.cs:55	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.andere_waren_zuerst	-	-	-	Teams/Tage.cs:32 Teams/Begegnung.cs:199	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.huette_voll	-	-	-	Entscheiden/BergtourGehen.cs:234	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.lager_verlassen	-	-	-	Teams/Teilen.cs:41	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.engstelle	-	-	-	Entscheiden/BergtourAndere.cs:26	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.teilen_abgelehnt	-	-	-	Teams/Teilen.cs:72	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.teilen_erlaubt	-	-	-	Teams/Teilen.cs:72	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.ueberholt	-	-	-	Teams/Gemeinschaft.cs:212	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.warnung_rufen	-	-	-	Teams/Begegnung.cs:60	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.lawine_obenauf	-	-	-	Entscheiden/BergtourGehen.cs:146	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.graben	-	-	-	Entscheiden/BergtourGehen.cs:147	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.zusammen_frage	-	-	-	Szenen/Szenenfolge.cs:217 Teams/Begegnung.cs:86 Teams/Begegnung.cs:171	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.toter_gefunden	-	-	-	Notfall/BergtourSuche.cs:132	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.braucht_hilfe	51/51	-	11/11	Szenen/Szenenfolge.cs:216 Abenteuer/AbenteuerNot.cs:40 Abenteuer/AbenteuerNot.cs:97 Entscheiden/Bergtour.cs:202 Notfall/BergtourNotfall.cs:28 Notfall/BergtourNotfall.cs:31	stimmt	
+berg.fremder_in_not	-	-	-	Teams/Helfen.cs:44	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.wird_begleitet	-	49/49	3/3	Abenteuer/AbenteuerNot.cs:53 Leiten/ExpeditionTag.cs:219 Notfall/BergtourNotfall.cs:127	stimmt	
+berg.wird_getragen	10/10	-	-	Notfall/Expeditionsnot.cs:88 Notfall/BergtourNotfall.cs:434	stimmt	
+berg.ruft_an	-	-	-	Notfall/BergtourNotfall.cs:202	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.hilfe_gerufen	-	-	158/158	Abenteuer/AbenteuerNot.cs:20 Notfall/Expeditionsnot.cs:92 Notfall/BergtourNotfall.cs:191 Notfall/BergtourNotfall.cs:197	stimmt	
+berg.rettung_da	5/5	-	77/77	Abenteuer/AbenteuerTag.cs:59 Notfall/Expeditionsnot.cs:81 Notfall/BergtourNotfall.cs:323 Notfall/BergtourNotfall.cs:358	stimmt	
+berg.rettung_gescheitert	-	-	-	Notfall/BergtourNotfall.cs:106	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.gerettet	17/17	-	199/199	Abenteuer/AbenteuerTag.cs:59 Notfall/Expeditionsnot.cs:81 Notfall/BergtourNotfall.cs:103 Notfall/BergtourNotfall.cs:271	stimmt	
+berg.vermisst	1/1	2/2	-	Szenen/Lagerszenen.cs:48 Szenen/Miterlebt.cs:68 Leiten/ExpeditionNot.cs:46 Notfall/BergtourSuche.cs:32 Notfall/BergtourSuche.cs:151	stimmt	
+berg.suche	-	4/4	-	Leiten/ExpeditionNot.cs:51 Notfall/BergtourSuche.cs:79	stimmt	
+berg.gefunden_lebend	-	-	-	Szenen/Lagerszenen.cs:48 Szenen/Miterlebt.cs:68 Leiten/ExpeditionNot.cs:54 Notfall/BergtourSuche.cs:85	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.gefunden_tot	-	1/1	-	Szenen/Lagerszenen.cs:48 Szenen/Miterlebt.cs:68 Leiten/ExpeditionNot.cs:54 Notfall/BergtourSuche.cs:85 Notfall/BergtourSuche.cs:132	stimmt	
+berg.zurueckgelassen	-	-	-	Abenteuer/AbenteuerNot.cs:60 Notfall/BergtourNotfall.cs:447	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.bleibt_bei_ihm	5/5	-	-	Abenteuer/AbenteuerNot.cs:58 Notfall/BergtourNotfall.cs:431	stimmt	
+berg.tot	23/23	9/9	306/306	Szenen/Szenenfolge.cs:225 Szenen/Lagerszenen.cs:48 Szenen/Miterlebt.cs:16 Szenen/Miterlebt.cs:68 Abenteuer/AbenteuerNot.cs:117 Entscheiden/BergtourGehen.cs:166 Leiten/ExpeditionTag.cs:213	stimmt	
+berg.seilschaft_tot	-	-	-	Szenen/Beobachter.cs:184	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.abschied	-	-	-	Szenen/Beobachter.cs:182	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.notruf_gehoert	-	-	-	Szenen/Szenenfolge.cs:217 Teams/Helfen.cs:44	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.hilfe_angeboten	-	-	-	Teams/Helfen.cs:90	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.hilfe_verweigert	-	-	-	Teams/Gemeinschaft.cs:30 Teams/Helfen.cs:79	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.keine_hilfe	-	-	40/40	Abenteuer/AbenteuerNot.cs:19 Abenteuer/AbenteuerNot.cs:50 Notfall/BergtourNotfall.cs:219	stimmt	
+berg.hubschrauber_wartet	2/2	-	621/621	Abenteuer/AbenteuerTag.cs:58 Notfall/BergtourNotfall.cs:260	stimmt	
+berg.hubschrauber_da	6/6	-	-	Notfall/BergtourNotfall.cs:263	stimmt	
+berg.suche_nichts	-	-	-	Notfall/BergtourSuche.cs:90	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.suche_aufgegeben	-	-	-	Notfall/BergtourSuche.cs:94	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.haelt_durch	8/16	-	-	Notfall/BergtourNotfall.cs:60	stimmt	
+berg.leeres_lager	-	-	-	Notfall/BergtourSuche.cs:51	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.noch_jemand_da	-	-	-	Notfall/BergtourSuche.cs:52	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.todgeglaubter_zurueck	-	-	-	Notfall/SpielkernNotfall.cs:60 Notfall/BergtourSuche.cs:43 Notfall/BergtourSuche.cs:52	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.unfall_gehoert	-	-	-	Notfall/BergtourNotfall.cs:205	stimmt	Satz in den Klickläufen auf dem Schirm
+berg.gipfel_nah	-	-	-	Szenen/Szenenfolge.cs:192 Szenen/Szenenfolge.cs:193 Szenen/Beobachter.cs:78 Szenen/Beobachter.cs:159	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.gipfel	218/218	6/6	-	Szenen/Szenenfolge.cs:192 Szenen/Szenenfolge.cs:238 Szenen/Lagerszenen.cs:57 Szenen/Beobachter.cs:121 Szenen/Miterlebt.cs:41 Szenen/Miterlebt.cs:68 Szenen/Miterlebt.cs:76 Entscheiden/Bergtour.cs:224 Leiten/ExpeditionTag.cs:307 Leiten/ExpeditionTag.cs:383	stimmt	
+berg.route_zu_ende	-	-	-	Szenen/Szenenfolge.cs:193 Szenen/Szenenfolge.cs:238 Szenen/Beobachter.cs:122 Entscheiden/Bergtour.cs:224	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.erste_oben	-	-	-	Szenen/Beobachter.cs:222	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.vorgipfel	-	-	-	Entscheiden/BergtourEreignisse.cs:109	Verdacht	Abrufstelle da, in keinem Lauf beim Spieler vorgekommen
+berg.abstieg_beginnt	148/218	-	-	Entscheiden/Bergtour.cs:228	stimmt	
+berg.falsch_abgestiegen	8/27	-	-	Entscheiden/Bergtour.cs:161	stimmt	
+berg.zurueck	587/855	-	-	Szenen/Szenenfolge.cs:195 Szenen/Beobachter.cs:115 Szenen/Beobachter.cs:116 Szenen/Beobachter.cs:117 Entscheiden/Bergtour.cs:213	stimmt	
+berg.tour_zu_ende	-	-	-	Szenen/Beobachter.cs:117	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.gipfel_worte	-	-	-	Szenen/Beobachter.cs:122 Szenen/Beobachter.cs:223	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.andere_waren_hier	-	-	-	Szenen/Beobachter.cs:222	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.abstieg_lang	-	-	-	Szenen/Szenenfolge.cs:195 Szenen/Szenenfolge.cs:273 Szenen/Beobachter.cs:195	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.zurueck_ohne	-	-	-	Szenen/Szenenfolge.cs:195 Szenen/Beobachter.cs:116	stimmt	Satz in den Läufen gezeigt (der Erzähler bildet das Geschehnis selbst)
+berg.anderer_abstieg	1/1	-	-	Entscheiden/BergtourEntscheiden.cs:430	stimmt	

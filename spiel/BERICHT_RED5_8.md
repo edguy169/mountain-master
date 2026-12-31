@@ -2,7 +2,7 @@
 
 ## Für den Auftraggeber in einfachen Worten
 
-Stand: Zwischenbericht. Liste 1 (angezeigte Zahlen) ist fertig, die Listen 2 bis 5 folgen.
+Stand: Zwischenbericht. Liste 1 (angezeigte Zahlen) und Liste 2 (Meldungen) sind fertig, die Listen 3 bis 5 folgen.
 
 Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Zahlen, die das Spiel selbst ausrechnet. Deutsch und Englisch zeigen dieselben Werte. Gefunden habe ich:
 
@@ -12,6 +12,12 @@ Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Za
 4. Im Abenteuer bleiben in der Einstellung Fuß viele Sätze bei Kilometern.
 5. Im englischen Spiel sind viele Namen von Lagern und Hütten halb deutsch.
 6. Bei der Zahl 1 steht die Mehrzahl („1 Stunden“).
+7. In der Expedition sagt dir das Spiel nie, dass du selbst krank bist, taube Füße hast, verletzt bist oder deine Sauerstoffflasche leer ist.
+8. Brichst du eine Expedition ab, weil die Zeit nicht reicht, steht im Abschlussbericht „Es geht nicht mehr weiter“.
+9. Der Satz zum Rückweg am Ende einer Tour kann nie erscheinen.
+10. Ein Satz zum Abladen der Last (Depot) wird nirgends ausgelöst.
+11. 122 fertige Texte ruft das Programm nie ab, zum Beispiel warum eine Arbeit im Lager heute nicht geht.
+12. Beim Packen kann man Tragtiere wählen, das hat keine Wirkung.
 
 **Eine Entscheidung für dich:** In der Einstellung Fuß bleiben Gewichte in Kilogramm. Im Konzept stehen dafür nur Fuß und Fahrenheit. Mein Vorschlag: so lassen und ins Konzept schreiben „Gewichte immer in Kilogramm“.
 
@@ -63,6 +69,42 @@ Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Za
 - **Wo noch:** `seite.pack_flaschen` (im Spiel nicht mit 1 gesehen).
 - **Vorschlag:** Eine gemeinsame Stelle, die Einzahl und Mehrzahl wählt.
 
+### F7 · Art 7 und 26 · Schwere B · Expedition: eigene Körpermeldungen werden nie gesagt
+- **Erlebt:** Die eigene Figur wird krank, und der Tag erzählt nur von Lager und Aufträgen.
+- **Nachstellen:** Massenlauf (siehe unten) `massen expedition 0 1`: Zeile `K … 42 Krank … True`, die Sätze von Tag 42 sind nur `lager_erreicht` und `auftrag`.
+- **Erwartet:** Eine Meldung wie auf der Tour. **Bekommen:** nichts. In 200 Expeditionen, gezählt: Satz innerhalb von 3 Tagen bei Flasche leer 0 von 159, krank 0 von 129, taub 0 von 18, geheilt 0 von 13, zusammengebrochen 0 von 10, verletzt 0 von 9, unterkühlt 0 von 7, erfroren 0 von 4, Ödem 0 von 2, schlimmer 0 von 2, erschöpft 5 von 89. Höhenkrank 21 von 28 und Tod 7 von 7 haben eigene Geschehnisse.
+- **Ursache:** `Leiten/Expedition.cs` 59 sammelt die Meldungen, keine Stelle liest sie. Tour (`Szenen/Beobachter.cs`) und Abenteuer (`Abenteuer/AbenteuerTag.cs`) lesen ihre.
+- **Wo noch:** die Meldungen der anderen Leute ebenso. Nur manches sieht man nebenbei (schwere Verletzung beim Namen, Grundzeile „du bist nicht gesund“). Zusammen mit F1 bleibt eine Krankheit ganz unsichtbar.
+- **Vorschlag:** Dieselbe Übersetzung von Meldung zu Geschehnis wie auf der Tour verwenden.
+
+### F12 · Art 10 · Schwere B · Abbruch wegen Zeit heißt „Es geht nicht mehr weiter“
+- **Nachstellen:** `massen absage 1 20`: Der Spieler leitet, das Spiel meldet, dass die Zeit nicht reicht, dann wird wie mit dem Knopf abgebrochen. 17 von 17 gefragten Läufen enden als `KriseOhneAusweg` (3 Läufe wurden nie gefragt).
+- **Erwartet:** „abgebrochen, die Zeit hätte nicht gereicht“ (Text ist da). **Bekommen:** „es geht nicht mehr weiter“.
+- **Ursache:** Der Knopf (`SpielwerteExpedition.cs` 114 und 292) ruft `BrichAb`, und `Leiten/ExpeditionMorgen.cs` 233 kennt nur „fertig“ und „kein Ausweg“.
+- **Wo noch:** Der zweite Abbrechen-Knopf (`SpielwerteGrund.cs` 36, keiner kann weiter) passt. War jemand oben, heißt es „fertig“, das passt auch.
+- **Vorschlag:** Den Grund beim Abbrechen mitgeben.
+
+### F8 · Art 26 · Schwere C · Der Satz zum Rückweg erscheint nie
+- **Nachstellen:** `massen tour 15 16`: Szene 4 hat das Geschehnis `berg.rueckweg`, kein Satz dazu, auch nicht im Tagebuch. In den Massenläufen 0 von 135 Touren.
+- **Ursache:** `Szenen/Szenenfolge.cs`, „Am Ende zählt nur noch, wie es ausging“, streicht Sätze zum Weg am Tourende. Dieses Geschehnis gibt es aber nur am Tourende.
+- **Wo noch:** Andere gestrichene Sätze (Weg, Wetter, Gefahr, Seil) kommen sonst vor, nur dieser nie.
+- **Vorschlag:** Diesen Satz von der Streichung ausnehmen.
+
+### F9 · Art 26 · Schwere C · Depot wird nie ausgelöst
+- **Nachstellen:** `grep -rn '"berg.depot"' spiel/kern` findet nur die Anlage (`Entscheiden/Bergereignis.cs` 271). 3 Texte liegen bereit.
+- **Wo noch:** Von 377 Geschehnissen nur dieses.
+
+### F10 · Art 26 · Schwere C · 122 Texte, die nie abgerufen werden
+- **Nachstellen:** `python3 spiel/red5/g/liste2_ohne_abruf.py .` (Liste der Schlüssel). Gesucht: Aufrufe der Zuordnungen in `spiel/kern` (auch Karriere und Seiten) und der Schlüssel als Wort sonst im Programm und in der Oberfläche.
+- **Was fehlt dem Spieler:** vor allem, warum etwas nicht geht. Arbeit im Lager (14, die Auswahl verschwindet einfach), Zug am Berg (Hindernis 10, Alleingehen 6, Seil 3, Ausgang 5, Unfall 8, Spalte 5), Leiten (Absage, Einwand, Heimgehen, Gipfelstart, Versuch, Ziel, Planänderung, Erzählen, unten bleiben, Aufgabe), Haltung der Leute 7, Stand der Gruppe 8, Spielweise 3, Rettungsstufe 5.
+- **Vorschlag:** Je Gruppe entscheiden: zeigen oder streichen. Zuerst die Gründe im Lager.
+
+### F11 · Art 26 · Schwere C · Wahl der Tragtiere ohne Wirkung
+- **Nachstellen:** `lauf . en meter 3 300 expedition aus.tsv`, Packliste zeigt „7 yaks“ mit Pfeilen.
+- **Erwartet:** Im Prototyp gibt es keinen Anmarsch (Konzept Seite 360), also auch keine Wahl dafür. **Bekommen:** eine Wahl, die nur ihre eigene Anzeige ändert.
+- **Ursache:** `SpielwertePacken.cs` 72 bis 88, die gewählte Zahl liest sonst niemand.
+- **Wo noch:** Der Anmarsch selbst ist gebaut und wird nur von Prüfungen gestartet. Das passt zum Konzept.
+
 ## Verdacht (nicht nachgestellt)
 
 - **V1 (Art 26):** Der blasse Punkt „zuletzt gesehen um …“ am Berg kann nie erscheinen. Die einzige Stelle, die andere Leute anlegt (`SpielwerteTour.cs` 167), gibt nie einen Zeitpunkt mit. Nur gelesen.
@@ -80,6 +122,19 @@ Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Za
 - **Umrechnung:** je 6 Spiele in allen vier Einstellungen (Saat 1 bis 6, 1500 Klicks), `red5/g/vergleich.py`. 31.591 Werte in Metern, 9.928 Temperaturen, 10.908 Entfernungen gegen eigene Rechnung, 8.994 Gewichte unverändert. 149.808 Textpaare Deutsch gegen Englisch mit gleichen Zahlen, Abweichung nur bei Zahlen in Namen.
 - **Was „stimmt“ heißt:** die Stelle lief, die Zeile ist gelesen (die Zahl ist das, was danebensteht), die Umrechnung ist im Vergleich geprüft. Dauer im Schlussbericht der Expedition gegen den Kalender: 18 von 18 gleich.
 - **Kein Anzeigefehler, nur nebenbei:** In `Formate.Grad` fehlt bei Fahrenheit die Zahl 32. Niemand ruft die Stelle auf.
+
+- **V8 (Art 5):** Bist du selbst vorn und hast kaum Sicherung, kommt kein Satz (alle Texte reden über einen anderen). In den Massenläufen 65 mal gesucht und nichts gefunden. Kann Absicht sein.
+- **V9 (Art 5):** Ein bleibender Schaden wird weder auf der Tour noch im Abenteuer als Meldung gesagt. Nur gelesen.
+- **V10:** 83 Geschehnisse haben eine Abrufstelle, kamen aber in keinem Lauf beim Spieler vor (in `liste2_teil_a.tsv`).
+- **V11:** 27 Texte zum Anmarsch liegen für später bereit (im Prototyp kein Anmarsch).
+
+## Liste 2: Meldungen
+
+- **Teil A, Geschehnisse:** geprüft 377 von 377 (`red5/g/liste2_teil_a.tsv`): 292 stimmt, 2 Fund (F8, F9), 83 Verdacht. Je Geschehnis: wie oft beim Spieler, wie oft mit Satz, Abrufstelle.
+- **Teil B, Texte aus `en.json` und `gegenden.en.json` ohne Karriere:** geprüft 1928 von 1928 (`red5/g/liste2_teil_b.tsv`): 1779 stimmt (Abrufstelle vorhanden), 122 Fund (F10), 27 Verdacht (V11). Die Sätze vom Berg und aus den Abenteuern hängen an den Geschehnissen aus Teil A.
+- **Änderungen am Zustand:** Stand der Expedition, Haltegrund, Tagesarbeit und Grund des Tages haben je einen Text (Anzahl im Programm gleich Anzahl der Texte). Körpermeldungen: Expedition F7, sonst V9.
+- **Wichtige Geschehnisse, die stimmen:** In der Expedition wurde alles selbst Miterlebte zu Tod (9 von 9), Lagerverlust (1 von 1) und kaputtem Zelt (4 von 4) gesagt. Auf der Tour stehen Sturz, Tod und verlorene Ausrüstung im Tagebuch, auch wenn die Szene übersprungen wurde.
+- **Massenlauf:** ganze Spiele ohne Oberfläche, `red5/g/massen/`. Er braucht Mitschreibstellen, die `kopie.py` nur in eine Kopie setzt (Aufruf steht oben in der Datei). Gelaufen: rund 850 Touren, 200 Expeditionen, 3000 Abenteuer. Danach `liste2_ergebnis.py`.
 
 ## Nebenbei
 
