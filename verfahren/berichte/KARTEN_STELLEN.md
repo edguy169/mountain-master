@@ -61,12 +61,16 @@ Reine Rechenzeit, wenn die Schritte nacheinander laufen. Hier liefen meist zwei 
 
 **Schlüssel:** 28 der übrigen Karten haben NASA-Höhen. Auch sie brauchen den Schlüssel nicht mehr, weil die Höhen aus der fertigen Karte kommen. Satellitenbild, Gletscher und Landkarte lädt das Programm selbst, das geht ohne Anmeldung. Von Hand muss keine Karte Rohdaten bekommen.
 
+**Im Spiel:** Das Spiel sucht den Weg einer Lawine selbst noch einmal. Bei neu gebauten Karten sucht es jetzt ebenso breit wie die Karte (`spiel/kern/Gefahren/Lawinenhaenge.cs`), bei alten bleibt alles wie bisher. Die Datei gehört dem Chat für die Gefahren, bitte dort mitprüfen lassen.
+
 ## Fehler, die dabei aufgefallen und behoben sind
 
 - Seit EICHEN-J brach das gemeinsame Kartenprogramm bei **jeder** Karte ab, weil die neue Lawinenbreite an einer Stelle fehlte.
 - Auf 11 Karten stand bei Lagern die Nummer des Lagers statt der Güte des Platzes (bis 143, erlaubt ist 0 bis 3). Auf dem K2 ist das behoben, auf den anderen zehn behebt es Weg A mit.
 - Yosemite ließ sich mit dem gemeinsamen Programm nicht bauen. Drei Gipfel lagen in der Konfig bis 750 m daneben, und alle Routen am El Capitan auf einmal zerschnitten die Wand in Splitter.
 - Berichtigte Werte vom K2 (House-Kamin 5, Flaschenhals 4) wären beim Neubau verloren gegangen.
+- Der neuen Yosemite-Karte fehlten zuerst 26 Orte im Tal, darunter Camp 4, Hütten und Straßen. Sie sind wieder da, und das Werkzeug für den Nachbau (`verfahren/nachbau.py`) vergleicht die Orte jetzt mit der alten Karte.
+- An der Nose lag der Stand für das Pendel in die Stovelegs auf einem Feld, das 25 m zu hoch reichte. Seilschaften kehrten deshalb viel öfter um. Jetzt liegt er richtig, eine mittlere Seilschaft von 1975 kommt in 48 von 100 Touren hinauf.
 
 ## Fragen an dich
 
