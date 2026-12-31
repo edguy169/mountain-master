@@ -1,0 +1,109 @@
+#spiele	1203
+M	Abenteuer/Abenteuer.cs:Abenteuer.Beginne	1203
+M	Abenteuer/Abenteuer.cs:Abenteuer.Brauche	24494
+S	Abenteuer/Abenteuer.cs:Abenteuer.Brauche	Essen	14631	77683.53	-201.320	638.101	-201.320 abenteuer 448 Schritt 17	638.101 abenteuer 1131 Schritt 10
+M	Abenteuer/Abenteuer.cs:Abenteuer.FuelleWasser	15159
+S	Abenteuer/Abenteuer.cs:Abenteuer.FuelleWasser	Wasser	7718	325041.67	-80.000	220.000	-80.000 abenteuer 273 Schritt 12	220.000 abenteuer 812 Schritt 19
+M	Abenteuer/Abenteuer.cs:Abenteuer.Packe	23201
+S	Abenteuer/Abenteuer.cs:Abenteuer.Packe	Essen	14307	44112.11	-516.540	28.750	-516.540 abenteuer 1120 Schritt 22	28.750 abenteuer 694 Schritt 23
+M	Abenteuer/Abenteuer.cs:Abenteuer.Packvorschlag	3723
+M	Abenteuer/Abenteuer.cs:Abenteuer.TeileEssenEin	1162
+M	Abenteuer/AbenteuerEntscheiden.cs:Abenteuer.KehreUm	845
+M	Abenteuer/AbenteuerEntscheiden.cs:Abenteuer.Trenne	634
+M	Abenteuer/AbenteuerEntscheiden.cs:Abenteuer.ZumWasser	115
+M	Abenteuer/AbenteuerGefahren.cs:Abenteuer.Begegnung	132825
+S	Abenteuer/AbenteuerGefahren.cs:Abenteuer.Begegnung	Essen	34	-512.02	-69.000	0.000	-69.000 abenteuer 383 Schritt 43	
+S	Abenteuer/AbenteuerGefahren.cs:Abenteuer.Begegnung	Medizin	34	-43.00	-3.000	0.000	-3.000 abenteuer 371 Schritt 42	
+S	Abenteuer/AbenteuerGefahren.cs:Abenteuer.Begegnung	Kamele	13	-13.00	-1.000	0.000	-1.000 abenteuer 40 Schritt 59	
+S	Abenteuer/AbenteuerGefahren.cs:Abenteuer.Begegnung	Wasser	25	-410.00	-35.000	0.000	-35.000 abenteuer 153 Schritt 49	
+M	Abenteuer/AbenteuerGefahren.cs:Abenteuer.Erleichtere	77786
+S	Abenteuer/AbenteuerGefahren.cs:Abenteuer.Erleichtere	Essen	118	-1359.02	-167.533	0.000	-167.533 abenteuer 938 Schritt 13	
+M	Abenteuer/AbenteuerGefahren.cs:Abenteuer.WasPassiert	312067
+M	Abenteuer/AbenteuerNot.cs:Abenteuer.Versorge	93837
+S	Abenteuer/AbenteuerNot.cs:Abenteuer.Versorge	Medizin	12	-12.00	-1.000	0.000	-1.000 abenteuer 4 Schritt 70	
+M	Abenteuer/AbenteuerTag.cs:Abenteuer.Abend	93837
+S	Abenteuer/AbenteuerTag.cs:Abenteuer.Abend	Kamele	10	-14.00	-2.000	0.000	-2.000 abenteuer 31 Schritt 11	
+S	Abenteuer/AbenteuerTag.cs:Abenteuer.Abend	Wasser	31716	-359731.67	-20.000	0.000	-20.000 abenteuer 8 Schritt 9	
+M	Abenteuer/AbenteuerTag.cs:Abenteuer.Gehe	81353
+M	Abenteuer/AbenteuerTag.cs:Abenteuer.Iss	14312
+M	Abenteuer/AbenteuerTag.cs:Abenteuer.Teile	93837
+S	Abenteuer/AbenteuerTag.cs:Abenteuer.Teile	Essen	93599	-154529.37	-3.333	0.000	-3.333 abenteuer 8 Schritt 15	
+M	Abenteuer/AbenteuerTag.cs:Abenteuer.ZeltPruefen	93837
+M	Kletterer/Kartei.cs:Kartei.Entferne	3609
+M	Kletterer/Kartei.cs:Kartei.LeereGanz	1203
+M	Kletterer/Kartei.cs:Kartei.Trage	8392
+M	Koerper/Koerper.cs:Koerper.Zahlen	50668
+M	Koerper/Krankheiten.cs:Koerperregeln.IssUndTrink	190271
+M	Koerper/SpielkernKoerper.cs:Spielkern.Koerper	116931
+M	Koerper/SpielkernKoerper.cs:Spielkern.VergissKoerper	2406
+M	Seiten/Spiel/Spielwerte.cs:Spielwerte.NeueTour	1203
+M	Seiten/Spiel/SpielwerteAbenteuer.cs:Spielwerte.PasseLeuteAn	1203
+M	Seiten/Spiel/SpielwerteAbenteuer.cs:Spielwerte.StarteAbenteuer	1203
+S	Seiten/Spiel/SpielwerteAbenteuer.cs:Spielwerte.StarteAbenteuer	Essen	1203	74879.03	0.000	453.800		453.800 abenteuer 756 Schritt 10
+S	Seiten/Spiel/SpielwerteAbenteuer.cs:Spielwerte.StarteAbenteuer	Medizin	1203	7160.00	0.000	8.000		8.000 abenteuer 6 Schritt 6
+S	Seiten/Spiel/SpielwerteAbenteuer.cs:Spielwerte.StarteAbenteuer	Zelte	1203	1978.00	0.000	2.000		2.000 abenteuer 2 Schritt 9
+S	Seiten/Spiel/SpielwerteAbenteuer.cs:Spielwerte.StarteAbenteuer	Funk	794	794.00	0.000	1.000		1.000 abenteuer 0 Schritt 7
+S	Seiten/Spiel/SpielwerteAbenteuer.cs:Spielwerte.StarteAbenteuer	Leute_Abenteuer	1203	3580.00	0.000	4.000		4.000 abenteuer 6 Schritt 6
+S	Seiten/Spiel/SpielwerteAbenteuer.cs:Spielwerte.StarteAbenteuer	Leute_Abenteuer_verschieden	1203	3580.00	0.000	4.000		4.000 abenteuer 6 Schritt 6
+S	Seiten/Spiel/SpielwerteAbenteuer.cs:Spielwerte.StarteAbenteuer	Kamele	377	819.00	0.000	5.000		5.000 abenteuer 8 Schritt 8
+S	Seiten/Spiel/SpielwerteAbenteuer.cs:Spielwerte.StarteAbenteuer	Wasser	394	51710.00	0.000	300.000		300.000 abenteuer 8 Schritt 8
+M	Seiten/Spiel/SpielwerteTeam.cs:Spielwerte.Nimm	4783
+M	Seiten/Spiel/SpielwerteTeam.cs:Spielwerte.Weg	3609
+M	Seiten/Spiel/SpielwerteTour.cs:Spielwerte.TourStarten	1203
+Z	8	165327
+Z	9	47695
+Z	10	47695
+Z	13	353
+Z	14	1268
+Z	15	1268
+Z	16	34
+Z	17	78636
+Z	18	78636
+Z	20	281511
+Z	22	14312
+Z	23	182860
+Z	24	182860
+Z	51	50668
+Z	52	190271
+Z	55	30318
+Z	56	30318
+Z	57	1268
+Z	58	1268
+Z	59	34
+Z	61	63638
+Z	62	115
+Z	63	845
+Z	64	634
+Z	66	77901
+Z	67	3566
+Z	95	50668
+Z	163	3723
+Z	164	1203
+Z	165	1268
+Z	166	1268
+Z	167	34
+Z	168	312881
+Z	169	156433
+Z	242	1978
+Z	243	2314
+Z	244	2314
+Z	245	2314
+Z	247	104140
+Z	248	104057
+Z	266	3723
+Z	267	1203
+Z	268	692
+Z	269	692
+Z	276	3723
+Z	277	1203
+Z	278	2220
+Z	279	2220
+Z	307	2406
+Z	317	8421
+Z	328	9566
+Z	329	3609
+Z	337	3609
+Z	338	8392
+Z	339	1203
+Z	348	120511
+Z	349	2406

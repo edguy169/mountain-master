@@ -1,0 +1,5 @@
+zum Vergleich: Seite ohne Fehler	keine Meldung
+67 bruecke.js kein JSON	error: SyntaxError: Unexpected token 'k', "kein json" is not valid JSON
+69 kopfzeichner.js Kopf ohne Angaben	error: TypeError: Cannot read properties of undefined (reading 'form')
+66 berg3d.js Gelände fehlt	error: Failed to load resource: the server responded with a status of 404 (File not found) | error: Error: ../../massive/gibt_es_nicht/massiv.json 404	sichtbar: Die 3D-Karte ließ sich nicht laden.Die Datei massiv.json fehlt. Entpacke das ganze Spiel noch einmal in einen leeren Ordner.
+65 und 68 ohne Grafikkarte	error: THREE.WebGLRenderer: Error creating WebGL context. | pageerror: Error creating WebGL context. | error: THREE.WebGLRenderer: Error creating WebGL context. | error: Error: Error creating WebGL context.	sichtbar: Die 3D-Karte ließ sich nicht laden.Deine Grafikkarte oder ihr Treiber kann keine 3D-Bilder zeigen. Oft hilft ein neuer Treiber. Spielen kannst du auch ohne die 3D-Ansicht.

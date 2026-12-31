@@ -1,0 +1,415 @@
+-	unverändert	KEINE Meldung beim Start	spielt
+daten/abenteuer.json	fehlt	beim Start gemeldet: daten/abenteuer.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/abenteuer.json	kein JSON	beim Start gemeldet: daten/abenteuer.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/abenteuer.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/abgelegenheit.json	fehlt	beim Start gemeldet: daten/abgelegenheit.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/abgelegenheit.json	kein JSON	beim Start gemeldet: daten/abgelegenheit.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/abgelegenheit.json	leer	KEINE Meldung beim Start	spielt
+daten/absagen.json	fehlt	beim Start gemeldet: daten/absagen.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/absagen.json	kein JSON	beim Start gemeldet: daten/absagen.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/absagen.json	leer	KEINE Meldung beim Start	spielt
+daten/achttausender_zuschlag.json	fehlt	beim Start gemeldet: daten/achttausender_zuschlag.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/achttausender_zuschlag.json	kein JSON	beim Start gemeldet: daten/achttausender_zuschlag.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/achttausender_zuschlag.json	leer	KEINE Meldung beim Start	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.
+daten/altern.json	fehlt	beim Start gemeldet: daten/altern.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/altern.json	kein JSON	beim Start gemeldet: daten/altern.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/altern.json	leer	KEINE Meldung beim Start	spielt
+daten/am_selben_berg.json	fehlt	beim Start gemeldet: daten/am_selben_berg.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/am_selben_berg.json	kein JSON	beim Start gemeldet: daten/am_selben_berg.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/am_selben_berg.json	leer	KEINE Meldung beim Start	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.
+daten/andere_teams.json	fehlt	beim Start gemeldet: daten/andere_teams.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/andere_teams.json	kein JSON	beim Start gemeldet: daten/andere_teams.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/andere_teams.json	leer	KEINE Meldung beim Start	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.
+daten/anmarsch.json	fehlt	beim Start gemeldet: daten/anmarsch.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/anmarsch.json	kein JSON	beim Start gemeldet: daten/anmarsch.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/anmarsch.json	leer	KEINE Meldung beim Start	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.
+daten/ansicht_am_berg.json	fehlt	beim Start gemeldet: daten/ansicht_am_berg.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/ansicht_am_berg.json	kein JSON	beim Start gemeldet: daten/ansicht_am_berg.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/ansicht_am_berg.json	leer	KEINE Meldung beim Start	spielt
+daten/ausruestung.json	fehlt	beim Start gemeldet: daten/ausruestung.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/ausruestung.json	kein JSON	beim Start gemeldet: daten/ausruestung.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/ausruestung.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/bedeutung_des_kletterns.json	fehlt	beim Start gemeldet: daten/bedeutung_des_kletterns.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/bedeutung_des_kletterns.json	kein JSON	beim Start gemeldet: daten/bedeutung_des_kletterns.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/bedeutung_des_kletterns.json	leer	KEINE Meldung beim Start	spielt
+daten/bekannte_zum_start.json	fehlt	beim Start gemeldet: daten/bekannte_zum_start.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/bekannte_zum_start.json	kein JSON	beim Start gemeldet: daten/bekannte_zum_start.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/bekannte_zum_start.json	leer	KEINE Meldung beim Start	spielt
+daten/bergwerte.json	fehlt	beim Start gemeldet: daten/bergwerte.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/bergwerte.json	kein JSON	beim Start gemeldet: daten/bergwerte.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/bergwerte.json	leer	KEINE Meldung beim Start	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.
+daten/bewegung.json	fehlt	beim Start gemeldet: daten/bewegung.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/bewegung.json	kein JSON	beim Start gemeldet: daten/bewegung.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/bewegung.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/beziehungen.json	fehlt	beim Start gemeldet: daten/beziehungen.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/beziehungen.json	kein JSON	beim Start gemeldet: daten/beziehungen.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/beziehungen.json	leer	KEINE Meldung beim Start	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.
+daten/beziehungen_1963.json	fehlt	beim Start gemeldet: daten/beziehungen_1963.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/beziehungen_1963.json	kein JSON	beim Start gemeldet: daten/beziehungen_1963.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/beziehungen_1963.json	leer	KEINE Meldung beim Start	spielt
+daten/beziehungen_karriere.json	fehlt	beim Start gemeldet: daten/beziehungen_karriere.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/beziehungen_karriere.json	kein JSON	beim Start gemeldet: daten/beziehungen_karriere.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/beziehungen_karriere.json	leer	KEINE Meldung beim Start	spielt
+daten/eigenschaften_aenderungen.json	fehlt	beim Start gemeldet: daten/eigenschaften_aenderungen.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/eigenschaften_aenderungen.json	kein JSON	beim Start gemeldet: daten/eigenschaften_aenderungen.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/eigenschaften_aenderungen.json	leer	KEINE Meldung beim Start	spielt
+daten/eigenschaften_verteilung.json	fehlt	beim Start gemeldet: daten/eigenschaften_verteilung.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/eigenschaften_verteilung.json	kein JSON	beim Start gemeldet: daten/eigenschaften_verteilung.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/eigenschaften_verteilung.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/eigenschaften_wirkung.json	fehlt	beim Start gemeldet: daten/eigenschaften_wirkung.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/eigenschaften_wirkung.json	kein JSON	beim Start gemeldet: daten/eigenschaften_wirkung.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/eigenschaften_wirkung.json	leer	KEINE Meldung beim Start	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.
+daten/einladung.json	fehlt	beim Start gemeldet: daten/einladung.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/einladung.json	kein JSON	beim Start gemeldet: daten/einladung.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/einladung.json	leer	KEINE Meldung beim Start	spielt
+daten/einlagern.json	fehlt	beim Start gemeldet: daten/einlagern.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/einlagern.json	kein JSON	beim Start gemeldet: daten/einlagern.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/einlagern.json	leer	KEINE Meldung beim Start	spielt
+daten/entscheiden_am_berg.json	fehlt	beim Start gemeldet: daten/entscheiden_am_berg.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/entscheiden_am_berg.json	kein JSON	beim Start gemeldet: daten/entscheiden_am_berg.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/entscheiden_am_berg.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/ereignisliste.json	fehlt	beim Start gemeldet: daten/ereignisliste.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/ereignisliste.json	kein JSON	beim Start gemeldet: daten/ereignisliste.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/ereignisliste.json	leer	KEINE Meldung beim Start	spielt
+daten/erfolge_bis_1962.json	fehlt	beim Start gemeldet: daten/erfolge_bis_1962.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/erfolge_bis_1962.json	kein JSON	beim Start gemeldet: daten/erfolge_bis_1962.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/erfolge_bis_1962.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/erstbesteigungen.json	fehlt	beim Start gemeldet: daten/erstbesteigungen.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/erstbesteigungen.json	kein JSON	beim Start gemeldet: daten/erstbesteigungen.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/erstbesteigungen.json	leer	KEINE Meldung beim Start	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.
+daten/erzaehlen.json	fehlt	beim Start gemeldet: daten/erzaehlen.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/erzaehlen.json	kein JSON	beim Start gemeldet: daten/erzaehlen.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/erzaehlen.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/expedition.json	fehlt	beim Start gemeldet: daten/expedition.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/expedition.json	kein JSON	beim Start gemeldet: daten/expedition.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/expedition.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/expeditionen_zum_start.json	fehlt	beim Start gemeldet: daten/expeditionen_zum_start.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/expeditionen_zum_start.json	kein JSON	beim Start gemeldet: daten/expeditionen_zum_start.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/expeditionen_zum_start.json	leer	KEINE Meldung beim Start	spielt
+daten/familie_npc.json	fehlt	beim Start gemeldet: daten/familie_npc.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/familie_npc.json	kein JSON	beim Start gemeldet: daten/familie_npc.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/familie_npc.json	leer	KEINE Meldung beim Start	spielt
+daten/fern.json	fehlt	beim Start gemeldet: daten/fern.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/fern.json	kein JSON	beim Start gemeldet: daten/fern.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/fern.json	leer	KEINE Meldung beim Start	spielt
+daten/figuren_aenderungen.json	fehlt	beim Start gemeldet: daten/figuren_aenderungen.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/figuren_aenderungen.json	kein JSON	beim Start gemeldet: daten/figuren_aenderungen.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/figuren_aenderungen.json	leer	KEINE Meldung beim Start	spielt
+daten/figuren_alt.json	fehlt	beim Start gemeldet: daten/figuren_alt.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/figuren_alt.json	kein JSON	beim Start gemeldet: daten/figuren_alt.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/figuren_alt.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/figuren_neu.json	fehlt	beim Start gemeldet: daten/figuren_neu.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/figuren_neu.json	kein JSON	beim Start gemeldet: daten/figuren_neu.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/figuren_neu.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/firmen_am_berg.json	fehlt	beim Start gemeldet: daten/firmen_am_berg.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/firmen_am_berg.json	kein JSON	beim Start gemeldet: daten/firmen_am_berg.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/firmen_am_berg.json	leer	KEINE Meldung beim Start	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.
+daten/frauen.json	fehlt	beim Start gemeldet: daten/frauen.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/frauen.json	kein JSON	beim Start gemeldet: daten/frauen.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/frauen.json	leer	KEINE Meldung beim Start	spielt
+daten/gefahren.json	fehlt	beim Start gemeldet: daten/gefahren.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/gefahren.json	kein JSON	beim Start gemeldet: daten/gefahren.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/gefahren.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/geld.json	fehlt	beim Start gemeldet: daten/geld.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/geld.json	kein JSON	beim Start gemeldet: daten/geld.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/geld.json	leer	KEINE Meldung beim Start	spielt
+daten/geld_auftreiben.json	fehlt	beim Start gemeldet: daten/geld_auftreiben.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/geld_auftreiben.json	kein JSON	beim Start gemeldet: daten/geld_auftreiben.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/geld_auftreiben.json	leer	KEINE Meldung beim Start	spielt
+daten/genehmigungen.json	fehlt	beim Start gemeldet: daten/genehmigungen.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/genehmigungen.json	kein JSON	beim Start gemeldet: daten/genehmigungen.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/genehmigungen.json	leer	KEINE Meldung beim Start	spielt
+daten/gesichter.json	fehlt	beim Start gemeldet: daten/gesichter.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/gesichter.json	kein JSON	beim Start gemeldet: daten/gesichter.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/gesichter.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/gesichter_auswahl.json	fehlt	beim Start gemeldet: daten/gesichter_auswahl.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/gesichter_auswahl.json	kein JSON	beim Start gemeldet: daten/gesichter_auswahl.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/gesichter_auswahl.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/glaube.json	fehlt	beim Start gemeldet: daten/glaube.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/glaube.json	kein JSON	beim Start gemeldet: daten/glaube.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/glaube.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/haken.json	fehlt	beim Start gemeldet: daten/haken.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/haken.json	kein JSON	beim Start gemeldet: daten/haken.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/haken.json	leer	KEINE Meldung beim Start	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.
+daten/hall_of_fame_lebende.json	fehlt	beim Start gemeldet: daten/hall_of_fame_lebende.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/hall_of_fame_lebende.json	kein JSON	beim Start gemeldet: daten/hall_of_fame_lebende.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/hall_of_fame_lebende.json	leer	KEINE Meldung beim Start	spielt
+daten/hall_of_fame_tote.json	fehlt	beim Start gemeldet: daten/hall_of_fame_tote.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/hall_of_fame_tote.json	kein JSON	beim Start gemeldet: daten/hall_of_fame_tote.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/hall_of_fame_tote.json	leer	KEINE Meldung beim Start	spielt
+daten/heirat_und_kinder.json	fehlt	beim Start gemeldet: daten/heirat_und_kinder.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/heirat_und_kinder.json	kein JSON	beim Start gemeldet: daten/heirat_und_kinder.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/heirat_und_kinder.json	leer	KEINE Meldung beim Start	spielt
+daten/herkunft.json	fehlt	beim Start gemeldet: daten/herkunft.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/herkunft.json	kein JSON	beim Start gemeldet: daten/herkunft.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/herkunft.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/hochtraeger.json	fehlt	beim Start gemeldet: daten/hochtraeger.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/hochtraeger.json	kein JSON	beim Start gemeldet: daten/hochtraeger.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/hochtraeger.json	leer	KEINE Meldung beim Start	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.
+daten/jahreszeiten.json	fehlt	beim Start gemeldet: daten/jahreszeiten.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/jahreszeiten.json	kein JSON	beim Start gemeldet: daten/jahreszeiten.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/jahreszeiten.json	leer	KEINE Meldung beim Start	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.
+daten/karriere.json	fehlt	beim Start gemeldet: daten/karriere.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/karriere.json	kein JSON	beim Start gemeldet: daten/karriere.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/karriere.json	leer	KEINE Meldung beim Start	spielt
+daten/karten.json	fehlt	beim Start gemeldet: daten/karten.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/karten.json	kein JSON	beim Start gemeldet: daten/karten.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/karten.json	leer	KEINE Meldung beim Start	spielt
+daten/kennen.json	fehlt	beim Start gemeldet: daten/kennen.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/kennen.json	kein JSON	beim Start gemeldet: daten/kennen.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/kennen.json	leer	KEINE Meldung beim Start	spielt
+daten/kennenlernen.json	fehlt	beim Start gemeldet: daten/kennenlernen.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/kennenlernen.json	kein JSON	beim Start gemeldet: daten/kennenlernen.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/kennenlernen.json	leer	KEINE Meldung beim Start	spielt
+daten/kinder_klettern.json	fehlt	beim Start gemeldet: daten/kinder_klettern.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/kinder_klettern.json	kein JSON	beim Start gemeldet: daten/kinder_klettern.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/kinder_klettern.json	leer	KEINE Meldung beim Start	spielt
+daten/kindheit.json	fehlt	beim Start gemeldet: daten/kindheit.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/kindheit.json	kein JSON	beim Start gemeldet: daten/kindheit.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/kindheit.json	leer	KEINE Meldung beim Start	spielt
+daten/koerper.json	fehlt	beim Start gemeldet: daten/koerper.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/koerper.json	kein JSON	beim Start gemeldet: daten/koerper.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/koerper.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/kuerzel.json	fehlt	beim Start gemeldet: daten/kuerzel.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/kuerzel.json	kein JSON	beim Start gemeldet: daten/kuerzel.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/kuerzel.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/lager.json	fehlt	beim Start gemeldet: daten/lager.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/lager.json	kein JSON	beim Start gemeldet: daten/lager.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/lager.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/lager_und_huetten.json	fehlt	beim Start gemeldet: daten/lager_und_huetten.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/lager_und_huetten.json	kein JSON	beim Start gemeldet: daten/lager_und_huetten.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/lager_und_huetten.json	leer	KEINE Meldung beim Start	spielt
+daten/lebensstandard.json	fehlt	beim Start gemeldet: daten/lebensstandard.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/lebensstandard.json	kein JSON	beim Start gemeldet: daten/lebensstandard.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/lebensstandard.json	leer	KEINE Meldung beim Start	spielt
+daten/lebenstraum_1963.json	fehlt	beim Start gemeldet: daten/lebenstraum_1963.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/lebenstraum_1963.json	kein JSON	beim Start gemeldet: daten/lebenstraum_1963.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/lebenstraum_1963.json	leer	KEINE Meldung beim Start	spielt
+daten/leiten.json	fehlt	beim Start gemeldet: daten/leiten.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/leiten.json	kein JSON	beim Start gemeldet: daten/leiten.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/leiten.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/leute.json	fehlt	beim Start gemeldet: daten/leute.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/leute.json	kein JSON	beim Start gemeldet: daten/leute.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/leute.json	leer	KEINE Meldung beim Start	spielt
+daten/leute_kennenlernen.json	fehlt	beim Start gemeldet: daten/leute_kennenlernen.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/leute_kennenlernen.json	kein JSON	beim Start gemeldet: daten/leute_kennenlernen.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/leute_kennenlernen.json	leer	KEINE Meldung beim Start	spielt
+daten/linien.json	fehlt	beim Start gemeldet: daten/linien.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/linien.json	kein JSON	beim Start gemeldet: daten/linien.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/linien.json	leer	KEINE Meldung beim Start	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.
+daten/lohn_und_leben.json	fehlt	beim Start gemeldet: daten/lohn_und_leben.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/lohn_und_leben.json	kein JSON	beim Start gemeldet: daten/lohn_und_leben.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/lohn_und_leben.json	leer	KEINE Meldung beim Start	spielt
+daten/markt_regionen.json	fehlt	beim Start gemeldet: daten/markt_regionen.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/markt_regionen.json	kein JSON	beim Start gemeldet: daten/markt_regionen.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/markt_regionen.json	leer	KEINE Meldung beim Start	spielt
+daten/massivliste.json	fehlt	beim Start gemeldet: daten/massivliste.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/massivliste.json	kein JSON	beim Start gemeldet: daten/massivliste.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/massivliste.json	leer	KEINE Meldung beim Start	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: gebiet
+daten/mentor.json	fehlt	beim Start gemeldet: daten/mentor.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/mentor.json	kein JSON	beim Start gemeldet: daten/mentor.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/mentor.json	leer	KEINE Meldung beim Start	spielt
+daten/mitkommen.json	fehlt	beim Start gemeldet: daten/mitkommen.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/mitkommen.json	kein JSON	beim Start gemeldet: daten/mitkommen.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/mitkommen.json	leer	KEINE Meldung beim Start	spielt
+daten/nach_erlebnis.json	fehlt	beim Start gemeldet: daten/nach_erlebnis.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/nach_erlebnis.json	kein JSON	beim Start gemeldet: daten/nach_erlebnis.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/nach_erlebnis.json	leer	KEINE Meldung beim Start	spielt
+daten/namen.json	fehlt	beim Start gemeldet: daten/namen.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/namen.json	kein JSON	beim Start gemeldet: daten/namen.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/namen.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/namen_am_berg.json	fehlt	beim Start gemeldet: daten/namen_am_berg.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/namen_am_berg.json	kein JSON	beim Start gemeldet: daten/namen_am_berg.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/namen_am_berg.json	leer	KEINE Meldung beim Start	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.
+daten/neuerungen_news.json	fehlt	beim Start gemeldet: daten/neuerungen_news.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/neuerungen_news.json	kein JSON	beim Start gemeldet: daten/neuerungen_news.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/neuerungen_news.json	leer	KEINE Meldung beim Start	spielt
+daten/notfall.json	fehlt	beim Start gemeldet: daten/notfall.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/notfall.json	kein JSON	beim Start gemeldet: daten/notfall.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/notfall.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/oberflaeche.json	fehlt	beim Start gemeldet: daten/oberflaeche.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/oberflaeche.json	kein JSON	beim Start gemeldet: daten/oberflaeche.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/oberflaeche.json	leer	KEINE Meldung beim Start	spielt
+daten/ohne_genehmigung.json	fehlt	beim Start gemeldet: daten/ohne_genehmigung.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/ohne_genehmigung.json	kein JSON	beim Start gemeldet: daten/ohne_genehmigung.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/ohne_genehmigung.json	leer	KEINE Meldung beim Start	spielt
+daten/organisatoren_und_gaeste.json	fehlt	beim Start gemeldet: daten/organisatoren_und_gaeste.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/organisatoren_und_gaeste.json	kein JSON	beim Start gemeldet: daten/organisatoren_und_gaeste.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/organisatoren_und_gaeste.json	leer	KEINE Meldung beim Start	spielt
+daten/organisieren.json	fehlt	beim Start gemeldet: daten/organisieren.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/organisieren.json	kein JSON	beim Start gemeldet: daten/organisieren.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/organisieren.json	leer	KEINE Meldung beim Start	spielt
+daten/orte.json	fehlt	beim Start gemeldet: daten/orte.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/orte.json	kein JSON	beim Start gemeldet: daten/orte.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/orte.json	leer	KEINE Meldung beim Start	spielt
+daten/partner.json	fehlt	beim Start gemeldet: daten/partner.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/partner.json	kein JSON	beim Start gemeldet: daten/partner.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/partner.json	leer	KEINE Meldung beim Start	spielt
+daten/personen_geschichte.json	fehlt	beim Start gemeldet: daten/personen_geschichte.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/personen_geschichte.json	kein JSON	beim Start gemeldet: daten/personen_geschichte.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/personen_geschichte.json	leer	KEINE Meldung beim Start	spielt
+daten/planung.json	fehlt	beim Start gemeldet: daten/planung.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/planung.json	kein JSON	beim Start gemeldet: daten/planung.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/planung.json	leer	KEINE Meldung beim Start	spielt
+daten/privatleben_karriere.json	fehlt	beim Start gemeldet: daten/privatleben_karriere.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/privatleben_karriere.json	kein JSON	beim Start gemeldet: daten/privatleben_karriere.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/privatleben_karriere.json	leer	KEINE Meldung beim Start	spielt
+daten/reisen.json	fehlt	beim Start gemeldet: daten/reisen.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/reisen.json	kein JSON	beim Start gemeldet: daten/reisen.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/reisen.json	leer	KEINE Meldung beim Start	spielt
+daten/reisezeit.json	fehlt	beim Start gemeldet: daten/reisezeit.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/reisezeit.json	kein JSON	beim Start gemeldet: daten/reisezeit.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/reisezeit.json	leer	KEINE Meldung beim Start	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.
+daten/rettung_regionen.json	fehlt	beim Start gemeldet: daten/rettung_regionen.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/rettung_regionen.json	kein JSON	beim Start gemeldet: daten/rettung_regionen.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/rettung_regionen.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/route_aussuchen.json	fehlt	beim Start gemeldet: daten/route_aussuchen.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/route_aussuchen.json	kein JSON	beim Start gemeldet: daten/route_aussuchen.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/route_aussuchen.json	leer	KEINE Meldung beim Start	spielt
+daten/routen.json	fehlt	beim Start gemeldet: daten/routen.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/routen.json	kein JSON	beim Start gemeldet: daten/routen.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/routen.json	leer	KEINE Meldung beim Start	spielt
+daten/ruhiger_werden.json	fehlt	beim Start gemeldet: daten/ruhiger_werden.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/ruhiger_werden.json	kein JSON	beim Start gemeldet: daten/ruhiger_werden.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/ruhiger_werden.json	leer	KEINE Meldung beim Start	spielt
+daten/ruhm.json	fehlt	beim Start gemeldet: daten/ruhm.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/ruhm.json	kein JSON	beim Start gemeldet: daten/ruhm.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/ruhm.json	leer	KEINE Meldung beim Start	spielt
+daten/saisonarbeit.json	fehlt	beim Start gemeldet: daten/saisonarbeit.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/saisonarbeit.json	kein JSON	beim Start gemeldet: daten/saisonarbeit.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/saisonarbeit.json	leer	KEINE Meldung beim Start	spielt
+daten/schlaganfall.json	fehlt	beim Start gemeldet: daten/schlaganfall.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/schlaganfall.json	kein JSON	beim Start gemeldet: daten/schlaganfall.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/schlaganfall.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/schnee.json	fehlt	beim Start gemeldet: daten/schnee.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/schnee.json	kein JSON	beim Start gemeldet: daten/schnee.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/schnee.json	leer	KEINE Meldung beim Start	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.
+daten/startansehen_1963.json	fehlt	beim Start gemeldet: daten/startansehen_1963.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/startansehen_1963.json	kein JSON	beim Start gemeldet: daten/startansehen_1963.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/startansehen_1963.json	leer	KEINE Meldung beim Start	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.
+daten/szenen.json	fehlt	beim Start gemeldet: daten/szenen.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/szenen.json	kein JSON	beim Start gemeldet: daten/szenen.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/szenen.json	leer	KEINE Meldung beim Start	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.
+daten/tote_bis_1962.json	fehlt	beim Start gemeldet: daten/tote_bis_1962.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/tote_bis_1962.json	kein JSON	beim Start gemeldet: daten/tote_bis_1962.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/tote_bis_1962.json	leer	KEINE Meldung beim Start	spielt
+daten/tourwert.json	fehlt	beim Start gemeldet: daten/tourwert.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/tourwert.json	kein JSON	beim Start gemeldet: daten/tourwert.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/tourwert.json	leer	KEINE Meldung beim Start	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.
+daten/ueberschreitungen_1963.json	fehlt	beim Start gemeldet: daten/ueberschreitungen_1963.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/ueberschreitungen_1963.json	kein JSON	beim Start gemeldet: daten/ueberschreitungen_1963.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/ueberschreitungen_1963.json	leer	KEINE Meldung beim Start	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.
+daten/umplanen.json	fehlt	beim Start gemeldet: daten/umplanen.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/umplanen.json	kein JSON	beim Start gemeldet: daten/umplanen.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/umplanen.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/umziehen.json	fehlt	beim Start gemeldet: daten/umziehen.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/umziehen.json	kein JSON	beim Start gemeldet: daten/umziehen.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/umziehen.json	leer	KEINE Meldung beim Start	spielt
+daten/vereine_und_leiter.json	fehlt	beim Start gemeldet: daten/vereine_und_leiter.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/vereine_und_leiter.json	kein JSON	beim Start gemeldet: daten/vereine_und_leiter.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/vereine_und_leiter.json	leer	KEINE Meldung beim Start	spielt
+daten/verfassung.json	fehlt	beim Start gemeldet: daten/verfassung.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/verfassung.json	kein JSON	beim Start gemeldet: daten/verfassung.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/verfassung.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/verschollen.json	fehlt	beim Start gemeldet: daten/verschollen.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/verschollen.json	kein JSON	beim Start gemeldet: daten/verschollen.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/verschollen.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/versorgen_am_berg.json	fehlt	beim Start gemeldet: daten/versorgen_am_berg.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/versorgen_am_berg.json	kein JSON	beim Start gemeldet: daten/versorgen_am_berg.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/versorgen_am_berg.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/versuche.json	fehlt	beim Start gemeldet: daten/versuche.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/versuche.json	kein JSON	beim Start gemeldet: daten/versuche.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/versuche.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/weiterziehen.json	fehlt	beim Start gemeldet: daten/weiterziehen.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/weiterziehen.json	kein JSON	beim Start gemeldet: daten/weiterziehen.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/weiterziehen.json	leer	KEINE Meldung beim Start	spielt
+daten/wenn_es_schiefgeht.json	fehlt	beim Start gemeldet: daten/wenn_es_schiefgeht.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/wenn_es_schiefgeht.json	kein JSON	beim Start gemeldet: daten/wenn_es_schiefgeht.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/wenn_es_schiefgeht.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/werte_nach_jahr.json	fehlt	beim Start gemeldet: daten/werte_nach_jahr.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/werte_nach_jahr.json	kein JSON	beim Start gemeldet: daten/werte_nach_jahr.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/werte_nach_jahr.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/wetter.json	fehlt	beim Start gemeldet: daten/wetter.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/wetter.json	kein JSON	beim Start gemeldet: daten/wetter.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/wetter.json	leer	KEINE Meldung beim Start	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.
+daten/wie_viel_los.json	fehlt	beim Start gemeldet: daten/wie_viel_los.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/wie_viel_los.json	kein JSON	beim Start gemeldet: daten/wie_viel_los.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/wie_viel_los.json	leer	KEINE Meldung beim Start	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.
+daten/wissen_lernen.json	fehlt	beim Start gemeldet: daten/wissen_lernen.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/wissen_lernen.json	kein JSON	beim Start gemeldet: daten/wissen_lernen.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/wissen_lernen.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/wissen_und_wege.json	fehlt	beim Start gemeldet: daten/wissen_und_wege.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/wissen_und_wege.json	kein JSON	beim Start gemeldet: daten/wissen_und_wege.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/wissen_und_wege.json	leer	ABSTURZ beim Start: KeyNotFoundException The given key was not present in the dictionary.
+daten/ziele.json	fehlt	beim Start gemeldet: daten/ziele.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/ziele.json	kein JSON	beim Start gemeldet: daten/ziele.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+daten/ziele.json	leer	KEINE Meldung beim Start	spielt
+spiel/texte/abenteuer.en.json	fehlt	beim Start Hinweis: laden.fehlt	spielt
+spiel/texte/abenteuer.en.json	kein JSON	beim Start Hinweis: laden.kaputt_stelle	spielt
+spiel/texte/abenteuer.en.json	leer	KEINE Meldung beim Start	spielt
+spiel/texte/berg.de.json	fehlt	KEINE Meldung beim Start	spielt
+spiel/texte/berg.de.json	kein JSON	beim Start Hinweis: laden.kaputt_stelle	spielt
+spiel/texte/berg.de.json	leer	KEINE Meldung beim Start	spielt
+spiel/texte/berg.en.json	fehlt	beim Start gemeldet: texte/berg.en.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+spiel/texte/berg.en.json	kein JSON	beim Start gemeldet: texte/berg.en.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+spiel/texte/berg.en.json	leer	KEINE Meldung beim Start	spielt
+spiel/texte/de.json	fehlt	beim Start Hinweis: laden.fehlt	spielt
+spiel/texte/de.json	kein JSON	beim Start Hinweis: laden.kaputt_stelle	spielt
+spiel/texte/de.json	leer	KEINE Meldung beim Start	spielt
+spiel/texte/en.json	fehlt	beim Start gemeldet: texte/en.json laden.fehlt	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+spiel/texte/en.json	kein JSON	beim Start gemeldet: texte/en.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+spiel/texte/en.json	leer	beim Start gemeldet: texte/en.json laden.leer	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+spiel/texte/gegenden.de.json	fehlt	KEINE Meldung beim Start	spielt
+spiel/texte/gegenden.de.json	kein JSON	beim Start Hinweis: laden.kaputt_stelle	spielt
+spiel/texte/gegenden.de.json	leer	KEINE Meldung beim Start	spielt
+spiel/texte/gegenden.en.json	fehlt	KEINE Meldung beim Start	spielt
+spiel/texte/gegenden.en.json	kein JSON	beim Start gemeldet: texte/gegenden.en.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+spiel/texte/gegenden.en.json	leer	beim Start gemeldet: texte/gegenden.en.json laden.leer	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+spiel/texte/karriere_beziehungen.de.json	fehlt	KEINE Meldung beim Start	spielt
+spiel/texte/karriere_beziehungen.de.json	kein JSON	beim Start Hinweis: laden.kaputt_stelle	spielt
+spiel/texte/karriere_beziehungen.de.json	leer	KEINE Meldung beim Start	spielt
+spiel/texte/karriere_beziehungen.en.json	fehlt	KEINE Meldung beim Start	spielt
+spiel/texte/karriere_beziehungen.en.json	kein JSON	beim Start gemeldet: texte/karriere_beziehungen.en.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+spiel/texte/karriere_beziehungen.en.json	leer	beim Start gemeldet: texte/karriere_beziehungen.en.json laden.leer	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+spiel/texte/karriere_fern.de.json	fehlt	KEINE Meldung beim Start	spielt
+spiel/texte/karriere_fern.de.json	kein JSON	beim Start Hinweis: laden.kaputt_stelle	spielt
+spiel/texte/karriere_fern.de.json	leer	KEINE Meldung beim Start	spielt
+spiel/texte/karriere_fern.en.json	fehlt	KEINE Meldung beim Start	spielt
+spiel/texte/karriere_fern.en.json	kein JSON	beim Start gemeldet: texte/karriere_fern.en.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+spiel/texte/karriere_fern.en.json	leer	beim Start gemeldet: texte/karriere_fern.en.json laden.leer	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+spiel/texte/karriere_geld.de.json	fehlt	KEINE Meldung beim Start	spielt
+spiel/texte/karriere_geld.de.json	kein JSON	beim Start Hinweis: laden.kaputt_stelle	spielt
+spiel/texte/karriere_geld.de.json	leer	KEINE Meldung beim Start	spielt
+spiel/texte/karriere_geld.en.json	fehlt	KEINE Meldung beim Start	spielt
+spiel/texte/karriere_geld.en.json	kein JSON	beim Start gemeldet: texte/karriere_geld.en.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+spiel/texte/karriere_geld.en.json	leer	beim Start gemeldet: texte/karriere_geld.en.json laden.leer	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+spiel/texte/karriere_kindheit.de.json	fehlt	KEINE Meldung beim Start	spielt
+spiel/texte/karriere_kindheit.de.json	kein JSON	beim Start Hinweis: laden.kaputt_stelle	spielt
+spiel/texte/karriere_kindheit.de.json	leer	KEINE Meldung beim Start	spielt
+spiel/texte/karriere_kindheit.en.json	fehlt	KEINE Meldung beim Start	spielt
+spiel/texte/karriere_kindheit.en.json	kein JSON	beim Start gemeldet: texte/karriere_kindheit.en.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+spiel/texte/karriere_kindheit.en.json	leer	beim Start gemeldet: texte/karriere_kindheit.en.json laden.leer	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+spiel/texte/karriere_leute.de.json	fehlt	KEINE Meldung beim Start	spielt
+spiel/texte/karriere_leute.de.json	kein JSON	beim Start Hinweis: laden.kaputt_stelle	spielt
+spiel/texte/karriere_leute.de.json	leer	KEINE Meldung beim Start	spielt
+spiel/texte/karriere_leute.en.json	fehlt	KEINE Meldung beim Start	spielt
+spiel/texte/karriere_leute.en.json	kein JSON	beim Start gemeldet: texte/karriere_leute.en.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+spiel/texte/karriere_leute.en.json	leer	beim Start gemeldet: texte/karriere_leute.en.json laden.leer	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+spiel/texte/karriere_planung.de.json	fehlt	KEINE Meldung beim Start	spielt
+spiel/texte/karriere_planung.de.json	kein JSON	beim Start Hinweis: laden.kaputt_stelle	spielt
+spiel/texte/karriere_planung.de.json	leer	KEINE Meldung beim Start	spielt
+spiel/texte/karriere_planung.en.json	fehlt	KEINE Meldung beim Start	spielt
+spiel/texte/karriere_planung.en.json	kein JSON	beim Start gemeldet: texte/karriere_planung.en.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+spiel/texte/karriere_planung.en.json	leer	beim Start gemeldet: texte/karriere_planung.en.json laden.leer	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+spiel/texte/karriere_rueckblick.de.json	fehlt	KEINE Meldung beim Start	spielt
+spiel/texte/karriere_rueckblick.de.json	kein JSON	beim Start Hinweis: laden.kaputt_stelle	spielt
+spiel/texte/karriere_rueckblick.de.json	leer	KEINE Meldung beim Start	spielt
+spiel/texte/karriere_rueckblick.en.json	fehlt	KEINE Meldung beim Start	spielt
+spiel/texte/karriere_rueckblick.en.json	kein JSON	beim Start gemeldet: texte/karriere_rueckblick.en.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+spiel/texte/karriere_rueckblick.en.json	leer	beim Start gemeldet: texte/karriere_rueckblick.en.json laden.leer	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+spiel/texte/karriere_ruhm.de.json	fehlt	KEINE Meldung beim Start	spielt
+spiel/texte/karriere_ruhm.de.json	kein JSON	beim Start Hinweis: laden.kaputt_stelle	spielt
+spiel/texte/karriere_ruhm.de.json	leer	KEINE Meldung beim Start	spielt
+spiel/texte/karriere_ruhm.en.json	fehlt	KEINE Meldung beim Start	spielt
+spiel/texte/karriere_ruhm.en.json	kein JSON	beim Start gemeldet: texte/karriere_ruhm.en.json laden.kaputt_stelle	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.
+spiel/texte/karriere_ruhm.en.json	leer	beim Start gemeldet: texte/karriere_ruhm.en.json laden.leer	Fehler beim Spielen: Im Kern ist etwas schiefgegangen: Object reference not set to an instance of an object.

@@ -357,4 +357,192 @@ public static class Repro
         }
         Console.WriteLine($"versucht {versucht}");
     }
+    /// <summary>Eine Nacht mit Flasche im obersten Lager: Flaschen im Lager und am Körper vorher und nachher.</summary>
+    public static void Nacht(int nr)
+    {
+        var I = System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Instance; bool fertig = false;
+        Laeufe.Expedition(nr, (k, wo) =>
+        {
+            if (fertig) return; var X = k.Expedition!; fertig = true; int i = X.Lager.Count - 1; var l = X.Lager[i];
+            Laeufe.Setze(l, "Steht", true); Laeufe.Setze(l, "Flaschen", 10.0); Laeufe.Setze(l, "Rationen", 40.0);
+            var wer = X.Da.Take(2).ToArray(); foreach (var x in X.Leute) if (!wer.Contains(x) && x.Wo == i) Laeufe.Setze(x, "Wo", 0);
+            foreach (var x in wer) Laeufe.Setze(x, "Wo", i);
+            double Alle() => X.Lager.Sum(a => a.Flaschen) + X.Leute.Sum(a => a.M.Koerper.Sauerstoff.Summe) / 16;
+            var abend = X.GetType().GetMethod("Abend", I)!;
+            Console.WriteLine($"Lager {i} auf {l.Hoehe:0} m, {wer.Length} Leute");
+            for (int nacht = 1; nacht <= 6; nacht++)
+            {
+                double vor = Alle(), lv = l.Flaschen; abend.Invoke(X, new object[] { new Dictionary<int, MountainMaster.Kern.Leiten.Tagesauftrag>() });
+                Console.WriteLine($"Nacht {nacht}: alles vorher {vor:0.00}, nachher {Alle():0.00}; im Lager {lv:0.00} -> {l.Flaschen:0.00}; am Körper " + string.Join(" ", wer.Select(x => $"{x.M.Koerper.Sauerstoff.Summe / 16:0.00}{(x.M.Lebt ? "" : " tot")}")));
+                foreach (var x in wer) Laeufe.Setze(x, "Wo", i);
+            }
+        });
+    }
+    /// <summary>Eine Last, die nur halb ankommt: was aus dem liegen gebliebenen Essen und den Flaschen wird.</summary>
+    public static void Depot(int nr)
+    {
+        var I = System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Instance; bool fertig = false;
+        Laeufe.Expedition(nr, (k, wo) =>
+        {
+            if (fertig) return; var X = k.Expedition!; fertig = true; int bis = 1; var u = X.Lager[0]; var l = X.Lager[1];
+            Laeufe.Setze(l, "Steht", true); Laeufe.Setze(l, "Rationen", 0.0); Laeufe.Setze(l, "Flaschen", 0.0); Laeufe.Setze(l, "MaterialKg", 0.0); Laeufe.Setze(l, "DepotKg", 0.0);
+            var bringe = X.GetType().GetMethod("Bringe", I)!;
+            void Zeig(string was) => Console.WriteLine($"{was,-34} Lager 0: Essen {u.Rationen,7:0.0} Flaschen {u.Flaschen,5:0.0} Material {u.MaterialKg,7:0.0} | Lager 1: Essen {l.Rationen,5:0.0} Flaschen {l.Flaschen,4:0.0} Material {l.MaterialKg,6:0.0} Depot {l.DepotKg,6:0.0} kg");
+            Zeig("vorher");
+            bringe.Invoke(X, new object[] { bis, 0.0001, 0, 60.0 }); Zeig("60 kg los, fast nichts kommt an");
+            for (int v = 0; v < 20 && l.DepotKg > 0.5; v++) bringe.Invoke(X, new object[] { bis, l.DepotKg, 0, 0.001 });
+            Zeig("Depot geholt");
+        });
+    }
+    /// <summary>Spiele über die Knöpfe: bei wie vielen ist festes Seil eingepackt, und wird je eines gelegt?</summary>
+    public static void Seil(int sekunden)
+    {
+        var I = System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Instance;
+        object Wert(object o, string n) => o.GetType().GetProperty(n, I)?.GetValue(o) ?? o.GetType().GetField(n, I)?.GetValue(o);
+        var uhr = System.Diagnostics.Stopwatch.StartNew(); int spiele = 0, mitSeil = 0, mitSeilAmBerg = 0, schritte = 0, gelegt = 0; string beispiel = null;
+        for (int nr = 0; uhr.Elapsed.TotalSeconds < sekunden; nr++)
+        {
+            double eingepackt = 0; bool amBerg = false; var touren = new HashSet<MountainMaster.Kern.Entscheiden.Bergtour>();
+            try
+            {
+                Laeufe.Knoepfe(nr, nr % 4 == 3 ? null : nr % 4, (k, wo) =>
+                {
+                    if (k.Expedition is not null) return;
+                    if (k.Bergtour is { } t) { if (touren.Add(t)) { var z = Wert(k.Werte, "_z"); if (z is not null && Wert(z, "Packliste") is System.Collections.IEnumerable p) foreach (System.Collections.IEnumerable sack in p) foreach (var st in sack) if ((string)Wert(st, "Teil") == "fixseil") eingepackt = Math.Max(eingepackt, Convert.ToDouble(Wert(st, "Menge"))); } amBerg = true; }
+                });
+                spiele++;
+            }
+            catch (Exception) { }
+            foreach (var t in touren) foreach (var st in t.Verlauf.Stuecke) { schritte++; if (st.FixseilGelegt > 0) gelegt++; }
+            if (eingepackt > 0) { mitSeil++; if (amBerg) mitSeilAmBerg++; beispiel ??= $"Spiel {nr}: {eingepackt} Stück eingepackt"; }
+        }
+        Console.WriteLine($"{spiele} Spiele, {mitSeil} Touren mit festem Seil im Rucksack ({beispiel}), {schritte} Stücke Weg, davon mit gelegtem Seil: {gelegt}");
+    }
+    /// <summary>"Ein Lager weniger": was aus den Vorräten des gestrichenen Lagers wird.</summary>
+    public static void Lagerweg(int nr)
+    {
+        var I = System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Instance; bool fertig = false;
+        Laeufe.Expedition(nr, (k, wo) =>
+        {
+            if (fertig) return; var X = k.Expedition!; if (X.Lager.Count < 3) return; fertig = true; var l = X.Lager[1];
+            Laeufe.Setze(l, "Steht", true); Laeufe.Setze(l, "Rationen", 50.0); Laeufe.Setze(l, "Flaschen", 5.0); Laeufe.Setze(l, "MaterialKg", 80.0); Laeufe.Setze(l, "DepotKg", 20.0);
+            void Zeig(string was) => Console.WriteLine($"{was}: {X.Lager.Count} Lager, Essen {X.Lager.Sum(a => a.Rationen):0.0}, Flaschen {X.Lager.Sum(a => a.Flaschen):0.0}, Material {X.Lager.Sum(a => a.MaterialKg + a.DepotKg):0.0} kg");
+            Zeig("vorher ");
+            var w = X.GetType().GetMethod("Waehle", I)!; var typ = Nullable.GetUnderlyingType(w.GetParameters()[1].ParameterType) ?? w.GetParameters()[1].ParameterType;
+            var ctor = typ.GetConstructors().OrderByDescending(c => c.GetParameters().Length).First();
+            var arg = ctor.GetParameters().Select(p => p.ParameterType.IsEnum ? Enum.Parse(p.ParameterType, "WenigerLager") : p.ParameterType.IsValueType ? Activator.CreateInstance(p.ParameterType) : null).ToArray();
+            w.Invoke(X, new object[] { 1, ctor.Invoke(arg) });
+            Zeig("nachher");
+        });
+    }
+
+    public static void Sturmseil(int laeufe)
+    {
+        var I = System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Instance;
+        int sturmtage = 0, befehle = 0, zuFrueh = 0;
+        for (int nr = 0; nr < laeufe; nr++)
+        {
+            var gesehen = new HashSet<DateOnly>(); DateOnly? sturm = null; var beispiel = false;
+            try
+            {
+                Laeufe.Expedition(nr, (k, wo) =>
+                {
+                    var X = k.Expedition; if (X is null || !wo.StartsWith("expedition") || !gesehen.Add(X.Heute)) return;
+                    var plan = X.Vorschlag().ToList();
+                    if (sturm is { } s && X.Heute.DayNumber - s.DayNumber <= 2)
+                        foreach (var a in plan.Where(a => a.Was.ToString() == "SeilePruefen")) { befehle++; if (X.Lager[a.Nach].SeileSeit < 7) zuFrueh++; }
+                    if (X.Lager.Count > 2 && X.Lager[1].Steht && X.Berg.Wetter(X.Heute).ToString() == "Sturm") { sturmtage++; sturm = X.Heute; if (!beispiel && sturmtage <= 3) { beispiel = true; Console.WriteLine($"Lauf {nr}: Sturm am {X.Heute}, Tage seit letztem Prüfen {string.Join(",", X.Lager.Skip(1).Select(l => l.SeileSeit))}"); } }
+                });
+            }
+            catch (Exception e) { Console.WriteLine($"Lauf {nr}: {e.GetType().Name}"); }
+        }
+        Console.WriteLine($"{laeufe} Expeditionen: {sturmtage} Sturmtage mit Seilen am Berg, in den 2 Tagen danach {befehle} Aufträge zum Seileprüfen, davon {zuFrueh} vor Ablauf der Woche (also wegen des Sturms)");
+    }
+
+    /// <summary>"Erst helfen, dann zittern": wartet je ein Schreck, und wie oft kommt er sofort, obwohl einer aus der Gruppe schwer verletzt daliegt?</summary>
+    public static void Schreck(int laeufe)
+    {
+        int schritte = 0, neu = 0, sofort = 0, wartet = 0; string beispiel = null;
+        var vorher = new Dictionary<MountainMaster.Kern.Entscheiden.Gemuet, (DateTime?, DateTime?)>();
+        void Sieh(string lauf, string wo, IReadOnlyList<(int Nr, MountainMaster.Kern.Koerper K, MountainMaster.Kern.Entscheiden.Gemuet G)> leute)
+        {
+            foreach (var (nr, k, g) in leute)
+            {
+                if (g.Wartend != MountainMaster.Kern.Entscheiden.Reaktion.Nichts) wartet++;
+                var jetzt = (g.SchockBis, g.SteigtNichtBis); bool alt = vorher.TryGetValue(g, out var v); vorher[g] = jetzt;
+                if (!alt || jetzt == v || k.Tot || (jetzt.Item2 is null && jetzt.Item1 is null)) continue; neu++;
+                var hilfe = leute.FirstOrDefault(o => o.Nr != nr && !o.K.Tot && MountainMaster.Kern.Koerperregeln.Schlimmste(o.K) >= MountainMaster.Kern.Stufe.Schwer);
+                if (hilfe.K is not null) { sofort++; beispiel ??= $"{lauf} bei '{wo}': Nr {nr} hat den Schreck sofort, Nr {hilfe.Nr} liegt schwer verletzt in derselben Gruppe"; }
+            }
+        }
+        for (int nr = 0; nr < laeufe; nr++)
+        {
+            try
+            {
+                Laeufe.Knoepfe(nr, nr % 4 == 3 ? null : nr % 4, (k, wo) =>
+                {
+                    schritte++;
+                    if (k.Bergtour is { } t) foreach (var g in t.Gruppen) Sieh($"Spiel {nr}", wo, g.Leute.Select(l => (l.Nummer, l.Koerper, l.Gemuet)).ToList());
+                    if (k.Abenteuer is { } a) foreach (var g in a.Gruppen) Sieh($"Spiel {nr}", wo, g.Leute.Select(l => (l.Nummer, l.Koerper, l.Gemuet)).ToList());
+                });
+            }
+            catch (Exception) { }
+            foreach (var ziel in new[] { "dschungel", "wueste", "eis" })
+                try { Laeufe.Abenteuer(nr, ziel, (k, wo) => { schritte++; if (k.Abenteuer is { } a) foreach (var g in a.Gruppen) Sieh($"Abenteuer {nr} {ziel}", wo, g.Leute.Select(l => (l.Nummer, l.Koerper, l.Gemuet)).ToList()); }); }
+                catch (Exception) { }
+        }
+        Console.WriteLine($"{laeufe} Spiele und {laeufe * 3} Abenteuer, {schritte} Schritte: {neu} mal neu erschrocken, davon {sofort} mal sofort, während einer aus der Gruppe schwer verletzt dalag. Ein Schreck hat je gewartet: {wartet} mal.");
+        if (beispiel is not null) Console.WriteLine(beispiel);
+    }
+
+    /// <summary>Gezielt: in einer laufenden Tour stürzt einer schwer. Bekommt der Kamerad den Schreck sofort, obwohl der Verletzte Hilfe braucht?</summary>
+    public static void Schreck2(int spiele)
+    {
+        var I = System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Instance;
+        int versuche = 0, sofort = 0, wartend = 0, schwer = 0; var zeilen = new List<string>();
+        for (int nr = 0; nr < spiele && versuche < 40; nr++)
+        {
+            bool fertig = false;
+            try
+            {
+                Laeufe.Knoepfe(nr, nr % 4 == 3 ? null : nr % 4, (k, wo) =>
+                {
+                    if (fertig || k.Bergtour is not { } t) return;
+                    var g = t.Gruppen.FirstOrDefault(x => x.Leute.Count(l => !l.Koerper.Tot) >= 2); if (g is null) return; fertig = true;
+                    var m = g.Leute.First(l => !l.Koerper.Tot); var andere = g.Leute.Where(l => l != m && !l.Koerper.Tot).ToList();
+                    k.Koerperregeln.Verunglueckt(m.Koerper, new MountainMaster.Kern.Bewegung.Unfall(MountainMaster.Kern.Bewegung.Unfallursache.Sturz, MountainMaster.Kern.Bewegung.Unfallfolge.Schwer, 30, true), new MountainMaster.Kern.Zufall(nr));
+                    if (m.Koerper.Tot || MountainMaster.Kern.Koerperregeln.Schlimmste(m.Koerper) < MountainMaster.Kern.Stufe.Schwer) return; schwer++;
+                    var vor = andere.Select(l => (l.Gemuet.SchockBis, l.Gemuet.SteigtNichtBis)).ToList();
+                    t.GetType().GetMethod("Pruefe", I)!.Invoke(t, new object?[] { g, m, 0, null });
+                    for (int i = 0; i < andere.Count; i++)
+                    {
+                        var o = andere[i].Gemuet; versuche++;
+                        if (o.Wartend != MountainMaster.Kern.Entscheiden.Reaktion.Nichts) wartend++;
+                        else if ((o.SchockBis, o.SteigtNichtBis) != vor[i]) { sofort++; if (zeilen.Count < 3) zeilen.Add($"Spiel {nr}: Nr {m.Nummer} schwer verletzt, Kamerad Nr {andere[i].Nummer} sofort: Schock bis {o.SchockBis:dd.MM. HH:mm}, steigt nicht bis {o.SteigtNichtBis:dd.MM. HH:mm}"); }
+                    }
+                });
+            }
+            catch (Exception e) { if (zeilen.Count < 3) zeilen.Add($"Spiel {nr}: {e.GetType().Name} {e.InnerException?.Message}"); }
+        }
+        foreach (var z in zeilen) Console.WriteLine(z);
+        Console.WriteLine($"{schwer} schwere Stürze in laufenden Touren, {versuche} Kameraden: {sofort} mit Schreck oder Schock sofort, {wartend} wartend, Rest ohne Schreck");
+    }
+
+    /// <summary>Vermisstensuche: wie oft käme die Spielrechnung zu einem anderen Ergebnis, wenn man ihr Verletzung oder Ödem mitgäbe (was kein Aufruf tut)?</summary>
+    public static void Aussicht()
+    {
+        var k = Laeufe.Neu(1); var l = k.GetType().GetProperty("Leiterregeln")?.GetValue(k);
+        var krise = ((MountainMaster.Kern.Leiten.Leiterregeln)(l ?? k.GetType().GetProperty("Leiterregeln", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance)!.GetValue(k)!)).Krise;
+        int alle = 0, schwer = 0, oedem = 0, suchtUmsonst = 0;
+        foreach (var hoehe in new[] { 5500.0, 6500, 7500, 8300 })
+            foreach (var schutz in new[] { MountainMaster.Kern.Leiten.Schutz.Zelt, MountainMaster.Kern.Leiten.Schutz.Biwak })
+                for (int tage = 0; tage <= 8; tage++)
+                {
+                    alle++;
+                    var ohne = krise.Aussicht(hoehe, schutz, tage, .5); var mit = krise.Aussicht(hoehe, schutz, tage, .5, verletzt: 4); var mitO = krise.Aussicht(hoehe, schutz, tage, .5, oedem: true);
+                    if (ohne != mit) schwer++; if (ohne != mitO) oedem++;
+                    if (ohne.ToString() != "Keine" && (mit.ToString() == "Keine" || mitO.ToString() == "Keine")) suchtUmsonst++;
+                }
+        Console.WriteLine($"{alle} Lagen (4 Höhen, Zelt und Biwak, 0 bis 8 Tage vermisst): anderes Ergebnis mit sehr schwerer Verletzung {schwer}, mit Ödem {oedem}; Aussicht angesetzt, obwohl es mit der Angabe keine gäbe: {suchtUmsonst}");
+    }
 }

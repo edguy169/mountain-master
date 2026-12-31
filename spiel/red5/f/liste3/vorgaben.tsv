@@ -1,0 +1,88 @@
+stelle	methode	angabe	aufrufe	ergebnis
+Abenteuer/AbenteuerTag.cs:35	Abenteuer.BisEtwasPassiert	hoechstens	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Abenteuer/SpielkernAbenteuer.cs:46	Spielkern.AbenteuerMitglied	ziel	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Abenteuer/SpielkernAbenteuer.cs:46	Spielkern.AbenteuerMitglied	familie	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Bewegung/Seilschaften.cs:43	Seilschaften.Einteilen	jetzt	3 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Bewegung/Stellenrechnung.cs:234	Stellenrechnung.GehStunden	last	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Bewegung/Unterwegs.cs:209	Unterwegs.Frage	karte	4 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Bewegung/Unterwegs.cs:209	Unterwegs.Frage	hoechstens	4 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Bewegung/Unterwegs.cs:209	Unterwegs.Frage	vorderster	4 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Bewegung/Unterwegs.cs:216	Unterwegs.FrageGemeinsam	hoechstens	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Bewegung/Unterwegs.cs:216	Unterwegs.FrageGemeinsam	vorderster	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Bewegung/Unterwegs.cs:220	Unterwegs.FrageNurKlettern	hoechstens	3 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Bewegung/UnterwegsWurf.cs:219	Unterwegs.VonLawineErfasst	schlaeft	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Bewegung/UnterwegsWurf.cs:361	Unterwegs.SeileAb	standSteckt	2 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Daten/DatenLader.cs:10	DatenLader.LadeGegend	massivOrdner	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Entscheiden/Bergtour.cs:115	Bergtour.Laufe	hoechstens	2 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Entscheiden/Bergtour.cs:261	Bergtour.Melde	dazu	145 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Entscheiden/BergtourSpaehen.cs:36	Bergtour.Spaehe	tage	3 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Entscheiden/Entscheidung.cs:273	Entscheidung.BleibtBeiIhm	gruppe	2 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Entscheiden/Entscheidung.cs:288	Entscheidung.Zusammen	konkurrenten	2 Aufrufe	stimmt: Konkurrenten werden in Teams/Begegnung.cs eigens behandelt
+Entscheiden/Gemuet.cs:164	Gemuetsregeln.Erlebt	dringend	21 Aufrufe	Fund F15
+Entscheiden/Routenpruefung.cs:25	Routenpruefung.Schwerstes	zelt	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Entscheiden/Vorausschau.cs:288	Vorausschau.Stueck	hoechstens	13 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Kletterer/Eigenschaften.cs:121	Eigenschaften.Wuerfle	profilBigWall	5 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Koerper/Koerperregeln.cs:139	Koerperregeln.Ab	sonst	3 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Koerper/Umgebung.cs:11	Umgebung.Aus	nass	2 Aufrufe	stimmt: Nässe geht über WeltAmBerg.Luft
+Lager/Lager.cs:129	Lagerbuch.Baue	werKenntEs	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Lager/Lagerregeln.cs:88	Lagerregeln.Moeglich	bohrhaken	3 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Lager/Lagerregeln.cs:112	Lagerregeln.Baue	schonGestanden	2 Aufrufe	Verdacht: Flachlegen und Wiederaufstellen kosten keine Zeit (nur gelesen)
+Lager/Packliste.cs:78	Packliste.Baue	hakenStecken	3 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Lager/Packliste.cs:163	Packliste.Verteile	hoechstens	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Leiten/Akklimatisierungsplaner.cs:58	Akklimatisierungsplaner.Plane	angepasst	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Leiten/Aufbauplaner.cs:106	Aufbauplaner.Tage	laeufe	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Leiten/ExpeditionLager.cs:275	Expedition.Weiter	hoechstens	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Leiten/ExpeditionMorgen.cs:102	Expedition.WillHeim	begleitung	2 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Leiten/ExpeditionMorgen.cs:210	Expedition.SchickeZumGipfel	helfer	2 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Leiten/Expeditionsplaner.cs:68	Expeditionsplaner.Plane	flascheKg	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Leiten/Krisenregeln.cs:73	Krisenregeln.Waehle	halb	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Leiten/Krisenregeln.cs:73	Krisenregeln.Waehle	route	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Leiten/Krisenregeln.cs:110	Krisenregeln.Aussicht	verletzt	2 Aufrufe	Fund F16
+Leiten/Krisenregeln.cs:110	Krisenregeln.Aussicht	oedem	2 Aufrufe	Fund F16
+Leiten/Leiterregeln.cs:107	Leiterregeln.DarfTrainieren	aufgabe	2 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Leiten/Leiterregeln.cs:163	Leiterregeln.Gruppenfuehrer	streit	4 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Leiten/Leiterregeln.cs:191	Leiterregeln.Depot	kehrtUm	2 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Leiten/Leiterregeln.cs:192	Leiterregeln.SeilePruefen	sturm	1 Aufrufe	Fund F14
+Leiten/Leiterregeln.cs:192	Leiterregeln.SeilePruefen	lawine	1 Aufrufe	Fund F14
+Leiten/Leiterregeln.cs:192	Leiterregeln.SeilePruefen	neuschneeCm	1 Aufrufe	Fund F14
+Leiten/Leiterregeln.cs:192	Leiterregeln.SeilePruefen	vorjahr	1 Aufrufe	Fund F14
+Leiten/Leiterregeln.cs:200	Leiterregeln.Weigern	andere	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Leiten/Leiterregeln.cs:200	Leiterregeln.Weigern	geld	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Leiten/Leiterregeln.cs:243	Leiterregeln.WieLangeWarten	abstiegGefaehrlicher	1 Aufrufe	stimmt: Warten im Sturm ist in Leiten/Expedition.cs:358 geregelt
+Leiten/Leiterregeln.cs:298	Leiterregeln.DarfMitbenutzen	not	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Leiten/Marsch.cs:158	Marsch.Melde	tage	12 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Leiten/Marsch.cs:251	Marsch.BisEtwasPassiert	hoechstens	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Leiten/SpielkernLeiten.cs:40	Spielkern.PlaneExpedition	zahl	6 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Leiten/SpielkernLeiten.cs:40	Spielkern.PlaneExpedition	mehrRunden	6 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Leiten/SpielkernLeiten.cs:40	Spielkern.PlaneExpedition	zufall	6 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Leiten/SpielkernLeiten.cs:40	Spielkern.PlaneExpedition	nurDieExpedition	6 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Leiten/SpielkernLeiten.cs:239	Spielkern.RechneTag	auftraege	2 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Leiten/Umplanen.cs:54	Umplanen.WasJetzt	willHeim	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Linien/Bergbild.cs:12	Plankopf.Von	bohrzeug	13 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Linien/Bergbild.cs:12	Plankopf.Von	hakenZeit	13 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Linien/Linie.cs:110	Linie.Stuecke	karte	2 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Linien/Linienplaner.cs:150	Linienplaner.KurzeRouten	von	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Linien/Linienplaner.cs:150	Linienplaner.KurzeRouten	tag	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Linien/Linienplaner.cs:150	Linienplaner.KurzeRouten	nurEinTag	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Linien/Linienplaner.cs:233	Linienplaner.Ende	tag	3 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Linien/Linienplaner.cs:370	Linienplaner.Beurteile	tag	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Linien/Linienplaner.cs:373	Linienplaner.Beurteile	tag	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Linien/Linienplaner.cs:496	Linienplaner.WoErkunden	wieviele	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Linien/SpielkernLinien.cs:46	Spielkern.KurzeRoutenFuer	start	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Linien/SpielkernLinien.cs:46	Spielkern.KurzeRoutenFuer	wieviele	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Linien/Umgehung.cs:20	Umgehung.Suche	geht	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Notfall/Heimweg.cs:61	Heimwegregeln.BoteErreicht	ihrTempo	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Notfall/Heimweg.cs:68	Heimwegregeln.Gehe	m	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Notfall/Heimweg.cs:68	Heimwegregeln.Gehe	hoechstens	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Seiten/Spiel/Reiseziele.cs:73	Reiseziele.Profil	punkte	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Seiten/Spiel/SpielwerteAbenteuer.cs:139	Spielwerte.Vorschlag	wieGewaehlt	4 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Seiten/Spiel/Zustand.cs:138	HandAuftrag.Aus	ruhig	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Spielstand/SpielstandDatei.cs:60	SpielstandDatei.Laden	schritte	4 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Spielstand/SpielstandDatei.cs:60	SpielstandDatei.Laden	aktuelleVersion	4 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Szenen/Tourende.cs:21	Szenenfolge.Heute	wieviele	1 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Teams/Andrang.cs:38	Andrang.Erwartet	startUhr	2 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Teams/Firmen.cs:30	Firmenregeln.Hergerichtet	sueden	1 Aufrufe	stimmt: in den Daten ist kein Berg der Südhalbkugel
+Welt/EigeneKarte.cs:160	EigeneKarte.ErzaehltVon	anteil	4 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Welt/EigeneKarte.cs:160	EigeneKarte.ErzaehltVon	dinge	4 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Welt/EigeneKarte.cs:160	EigeneKarte.ErzaehltVon	wurf	4 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft
+Zufall.cs:318	Zufall.Choices	k	36 Aufrufe	Verdacht: nie mitgegeben, Auswirkung nicht einzeln geprüft

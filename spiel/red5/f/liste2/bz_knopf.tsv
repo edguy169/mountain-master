@@ -1,0 +1,271 @@
+#spiele	207
+M	Bewegung/Fixseile.cs:Fixseile.Entferne	128
+S	Bewegung/Fixseile.cs:Fixseile.Entferne	Fixseile	128	-128.00	-1.000	0.000	-1.000 knopf 6 Schritt 241	
+M	Bewegung/Fixseile.cs:Fixseile.Lege	893
+S	Bewegung/Fixseile.cs:Fixseile.Lege	Fixseile	893	2345.00	0.000	5.000		5.000 knopf 6 Schritt 161
+M	Bewegung/Geher.cs:Ausstattung.?	70328
+M	Bewegung/Geher.cs:Ausstattung.Verliere	2
+M	Bewegung/SpielkernBewegung.cs:Spielkern.Geher	7383
+M	Bewegung/Weg.cs:Stelle.Mit	59
+M	Bewegung/Weg.cs:Weg.Abgeseilt	6438
+M	Entscheiden/Berggruppe.cs:Berggruppe.?	118124
+M	Entscheiden/Bergtour.cs:Bergtour.Angekommen	951
+M	Entscheiden/Bergtour.cs:Bergtour.Beginne	2453
+S	Entscheiden/Bergtour.cs:Bergtour.Beginne	Essen	174	2347.00	0.000	84.000		84.000 knopf 74 Schritt 52
+S	Entscheiden/Bergtour.cs:Bergtour.Beginne	Medizin	178	515.00	0.000	7.000		7.000 knopf 74 Schritt 52
+S	Entscheiden/Bergtour.cs:Bergtour.Beginne	Leute_Tour	178	515.00	0.000	7.000		7.000 knopf 74 Schritt 52
+S	Entscheiden/Bergtour.cs:Bergtour.Beginne	Leute_Tour_verschieden	178	515.00	0.000	7.000		7.000 knopf 74 Schritt 52
+S	Entscheiden/Bergtour.cs:Bergtour.Beginne	Last_kg	178	6982.10	0.000	160.700		160.700 knopf 74 Schritt 52
+M	Entscheiden/BergtourEntscheiden.cs:Bergtour.Fuehre	6016
+M	Entscheiden/BergtourEntscheiden.cs:Bergtour.KehreUm	699
+M	Entscheiden/BergtourEntscheiden.cs:Bergtour.OhnePendelseil	21546
+M	Entscheiden/BergtourEntscheiden.cs:Bergtour.Sammle	6049
+M	Entscheiden/BergtourEntscheiden.cs:Bergtour.Spalte	37
+M	Entscheiden/BergtourEreignisse.cs:Bergtour.Hoehenmedizin	2027
+S	Entscheiden/BergtourEreignisse.cs:Bergtour.Hoehenmedizin	Medizin	1	-2.00	-2.000	0.000	-2.000 knopf 190 Schritt 317	
+M	Entscheiden/BergtourGehen.cs:Bergtour.Gehe	21569
+M	Entscheiden/BergtourGehen.cs:Bergtour.Vor	32890
+S	Entscheiden/BergtourGehen.cs:Bergtour.Vor	Essen	187	-329.26	-6.176	0.000	-6.176 knopf 74 Schritt 79	
+M	Entscheiden/BergtourHelfen.cs:Bergtour.GibtLastZurueck	24675
+M	Entscheiden/BergtourHelfen.cs:Bergtour.LastZuViel	61344
+M	Entscheiden/BergtourHelfen.cs:Bergtour.Nimmt	12
+S	Entscheiden/BergtourHelfen.cs:Bergtour.Nimmt	Medizin	7	-7.00	-1.000	0.000	-1.000 knopf 10 Schritt 450	
+M	Entscheiden/BergtourHelfen.cs:Bergtour.Uebernimmt	29
+M	Entscheiden/BergtourSchlafen.cs:Bergtour.PlaneNaechte	2455
+M	Entscheiden/BergtourSchlafen.cs:Bergtour.SteigtAbZumSchlafen	2
+M	Entscheiden/Schnellgang.cs:Schnellgang.Schaetze	13
+M	Entscheiden/SpielkernEntscheiden.cs:Spielkern.Planblick	984
+M	Kletterer/Hochtraeger.cs:Spielkern.EntlasseHochtraeger	5
+M	Kletterer/Kartei.cs:Kartei.Entferne	5821
+M	Kletterer/Kartei.cs:Kartei.LeereGanz	218
+M	Kletterer/Kartei.cs:Kartei.Trage	7584
+M	Koerper/Koerper.cs:Koerper.Zahlen	19379
+M	Koerper/Koerperregeln.cs:Koerperregeln.Atme	128
+M	Koerper/Krankheiten.cs:Koerperregeln.IssUndTrink	19833
+M	Koerper/Sauerstoff.cs:Sauerstoff.Ablegen	69
+S	Koerper/Sauerstoff.cs:Sauerstoff.Ablegen	Flaschen	20	-6.33	-0.545	0.000	-0.545 knopf 10 Schritt 337	
+M	Koerper/Sauerstoff.cs:Sauerstoff.Atme	128
+S	Koerper/Sauerstoff.cs:Sauerstoff.Atme	Flaschen	128	-62.67	-1.000	0.000	-1.000 knopf 10 Schritt 505	
+M	Koerper/Sauerstoff.cs:Sauerstoff.Lade	279
+S	Koerper/Sauerstoff.cs:Sauerstoff.Lade	Flaschen	69	69.00	0.000	1.000		1.000 knopf 10 Schritt 337
+M	Koerper/SpielkernKoerper.cs:Spielkern.Koerper	54005
+M	Koerper/SpielkernKoerper.cs:Spielkern.VergissKoerper	218
+M	Lager/Lager.cs:Lagerbuch.Baue	81
+S	Lager/Lager.cs:Lagerbuch.Baue	Zelte	81	81.00	0.000	1.000		1.000 knopf 0 Schritt 226
+M	Lager/Lager.cs:Lagerbuch.Flicke	61
+M	Lager/Lager.cs:Lagerbuch.HoleNach	16499
+M	Lager/Lager.cs:Lagerbuch.RechneVorraete	3739
+M	Lager/Lager.cs:Lagerbuch.StelleZeltAuf	79
+S	Lager/Lager.cs:Lagerbuch.StelleZeltAuf	Zelte	79	160.00	0.000	10.000		10.000 knopf 30 Schritt 325
+M	Leiten/Expedition.cs:Expedition.?	40
+M	Leiten/Expedition.cs:Expedition.Tag	1696
+M	Leiten/ExpeditionLager.cs:Expedition.NimmTablette	1
+S	Leiten/ExpeditionLager.cs:Expedition.NimmTablette	Medizin	1	-1.00	-1.000	0.000	-1.000 knopf 10 Schritt 475	
+M	Leiten/ExpeditionLager.cs:Expedition.Visite	1694
+M	Leiten/ExpeditionMorgen.cs:Expedition.Waehle	10
+S	Leiten/ExpeditionMorgen.cs:Expedition.Waehle	Essen	3	-28.22	-12.186	0.000	-12.186 knopf 94 Schritt 295	
+S	Leiten/ExpeditionMorgen.cs:Expedition.Waehle	Flaschen	3	-6.12	-6.101	0.000	-6.101 knopf 10 Schritt 370	
+S	Leiten/ExpeditionMorgen.cs:Expedition.Waehle	Material_kg	4	-79.67	-27.100	0.000	-27.100 knopf 94 Schritt 295	
+M	Leiten/ExpeditionNot.cs:Expedition.EineNacht	2
+M	Leiten/ExpeditionNot.cs:Expedition.Zelte	1696
+S	Leiten/ExpeditionNot.cs:Expedition.Zelte	Material_kg	26	-272.00	-24.000	0.000	-24.000 knopf 134 Schritt 299	
+M	Leiten/ExpeditionTag.cs:Expedition.Abend	1696
+S	Leiten/ExpeditionTag.cs:Expedition.Abend	Essen	1670	-13350.41	-27.584	0.000	-27.584 knopf 30 Schritt 324	
+S	Leiten/ExpeditionTag.cs:Expedition.Abend	Flaschen	10	-11.00	-2.000	0.000	-2.000 knopf 10 Schritt 357	
+S	Leiten/ExpeditionTag.cs:Expedition.Abend	Material_kg	1	-9.60	-9.600	0.000	-9.600 knopf 114 Schritt 183	
+M	Leiten/ExpeditionTag.cs:Expedition.Bringe	1348
+S	Leiten/ExpeditionTag.cs:Expedition.Bringe	Essen	49	-372.26	-18.468	0.000	-18.468 knopf 22 Schritt 197	
+S	Leiten/ExpeditionTag.cs:Expedition.Bringe	Flaschen	31	-2.51	-0.774	0.000	-0.774 knopf 10 Schritt 315	
+S	Leiten/ExpeditionTag.cs:Expedition.Bringe	Material_kg	49	387.31	0.000	18.468		18.468 knopf 22 Schritt 197
+M	Leiten/ExpeditionTag.cs:Expedition.Gang	1709
+S	Leiten/ExpeditionTag.cs:Expedition.Gang	Flaschen	32	-44.93	-3.410	0.000	-3.410 knopf 10 Schritt 494	
+M	Leiten/ExpeditionTag.cs:Expedition.Gipfelgang	31
+M	Leiten/ExpeditionTag.cs:Expedition.Mach	6051
+M	Leiten/ExpeditionTag.cs:Expedition.Proviant	768
+M	Leiten/ExpeditionWeg.cs:Expedition.LegtFlaschenAb	16682
+M	Leiten/ExpeditionWeg.cs:Expedition.NimmtFlasche	1066
+M	Leiten/ExpeditionZelt.cs:Expedition.Trage	8
+M	Leiten/Expeditionskarte.cs:Expeditionskarte.Schnellzug	13
+M	Leiten/SpielkernLeiten.cs:Spielkern.BeginneEtappe	141
+S	Leiten/SpielkernLeiten.cs:Spielkern.BeginneEtappe	Funk	39	39.00	0.000	1.000		1.000 knopf 6 Schritt 238
+S	Leiten/SpielkernLeiten.cs:Spielkern.BeginneEtappe	Leute_Tour	141	205.00	0.000	4.000		4.000 knopf 6 Schritt 262
+S	Leiten/SpielkernLeiten.cs:Spielkern.BeginneEtappe	Leute_Tour_verschieden	141	205.00	0.000	4.000		4.000 knopf 6 Schritt 262
+S	Leiten/SpielkernLeiten.cs:Spielkern.BeginneEtappe	Last_kg	141	1435.10	0.000	29.300		29.300 knopf 89 Schritt 18
+M	Leiten/SpielkernLeiten.cs:Spielkern.LegtSeile	15
+M	Leiten/SpielkernLeiten.cs:Spielkern.RechneTag	1664
+S	Leiten/SpielkernLeiten.cs:Spielkern.RechneTag	Funk	39	-39.00	-1.000	0.000	-1.000 knopf 6 Schritt 239	
+S	Leiten/SpielkernLeiten.cs:Spielkern.RechneTag	Leute_Tour	141	-205.00	-4.000	0.000	-4.000 knopf 6 Schritt 263	
+S	Leiten/SpielkernLeiten.cs:Spielkern.RechneTag	Leute_Tour_verschieden	141	-205.00	-4.000	0.000	-4.000 knopf 6 Schritt 263	
+S	Leiten/SpielkernLeiten.cs:Spielkern.RechneTag	Last_kg	141	-1435.10	-29.300	0.000	-29.300 knopf 89 Schritt 24	
+M	Leiten/SpielkernLeiten.cs:Spielkern.Zwei	210
+M	Notfall/BergtourNotfall.cs:Bergtour.BringeWeiter	1
+M	Notfall/BergtourNotfall.cs:Bergtour.Geh	6
+M	Notfall/BergtourNotfall.cs:Bergtour.KommenHelfer	583
+M	Notfall/BergtourNotfall.cs:Bergtour.NotVorbei	10
+M	Notfall/BergtourNotfall.cs:Bergtour.Versorge	20
+M	Notfall/Verschollene.cs:Verschollene.Dazu	33
+M	Seiten/Spiel/SpielkernTour.cs:Spielkern.MitgliedMit	917
+M	Seiten/Spiel/SpielkernTour.cs:Spielkern.StelleGruppe	178
+M	Seiten/Spiel/Spielwerte.cs:Spielwerte.NeueTour	218
+M	Seiten/Spiel/SpielwerteExpedition.cs:Spielwerte.MorgenOeffnen	705
+M	Seiten/Spiel/SpielwerteExpedition.cs:Spielwerte.MorgenPerson	148
+M	Seiten/Spiel/SpielwerteNeu.cs:Spielwerte.NeuFertig	80
+M	Seiten/Spiel/SpielwertePacken.cs:Spielwerte.Packe	1106
+M	Seiten/Spiel/SpielwertePacken.cs:Spielwerte.Verschieben	110
+M	Seiten/Spiel/SpielwertePackgrund.cs:Spielwerte.Fehlendes	317
+M	Seiten/Spiel/SpielwerteTeam.cs:Spielwerte.Nimm	1036
+M	Seiten/Spiel/SpielwerteTeam.cs:Spielwerte.Weg	199
+M	Seiten/Spiel/SpielwerteTour.cs:Spielwerte.TourStarten	223
+S	Seiten/Spiel/SpielwerteTour.cs:Spielwerte.TourStarten	Essen	40	28878.90	0.000	3804.000		3804.000 knopf 30 Schritt 303
+S	Seiten/Spiel/SpielwerteTour.cs:Spielwerte.TourStarten	Flaschen	19	369.00	0.000	84.000		84.000 knopf 170 Schritt 145
+S	Seiten/Spiel/SpielwerteTour.cs:Spielwerte.TourStarten	Material_kg	35	8918.40	0.000	664.950		664.950 knopf 170 Schritt 145
+S	Seiten/Spiel/SpielwerteTour.cs:Spielwerte.TourStarten	Medizin	40	340.00	0.000	32.000		32.000 knopf 30 Schritt 303
+S	Seiten/Spiel/SpielwerteTour.cs:Spielwerte.TourStarten	Leute_Expedition	40	340.00	0.000	32.000		32.000 knopf 30 Schritt 303
+M	Teams/Begegnung.cs:Gemeinschaft.Trenne	5
+M	Teams/Gemeinschaft.cs:Gemeinschaft.Nimm	2453
+M	Teams/Gemeinschaft.cs:Gemeinschaft.SetzeSpieler	460
+M	Teams/Helfen.cs:Gemeinschaft.Aufbruch	549
+M	Teams/SpielkernTeams.cs:Spielkern.Fort	1894
+M	Teams/SpielkernTeams.cs:Spielkern.Gruppe	2134
+M	Teams/Tage.cs:Gemeinschaft.RaeumeAuf	5523
+Z	0	9974
+Z	1	3016
+Z	4	6
+Z	5	615
+Z	6	917
+Z	7	6302
+Z	25	4353
+Z	26	2776
+Z	33	72
+Z	34	72
+Z	35	3525
+Z	36	1175
+Z	37	6826
+Z	38	1
+Z	39	16
+Z	40	16
+Z	42	615
+Z	51	19379
+Z	52	19833
+Z	53	15574
+Z	69	279
+Z	70	138
+Z	71	128
+Z	74	40
+Z	76	3525
+Z	77	1175
+Z	78	32
+Z	80	22
+Z	81	1
+Z	83	1066
+Z	84	5
+Z	95	19379
+Z	96	49
+Z	97	47
+Z	98	47
+Z	101	22
+Z	102	15574
+Z	103	16682
+Z	104	16682
+Z	107	55
+Z	108	210
+Z	115	31
+Z	116	249
+Z	117	249
+Z	118	1217
+Z	119	3525
+Z	120	1175
+Z	121	1
+Z	122	16
+Z	123	16
+Z	125	2434
+Z	126	49
+Z	133	23952
+Z	135	29
+Z	136	68264
+Z	138	7383
+Z	139	2724
+Z	140	2724
+Z	141	87
+Z	142	87
+Z	143	56
+Z	144	56
+Z	145	1539
+Z	147	55
+Z	148	55
+Z	149	966
+Z	152	995
+Z	154	343
+Z	155	678
+Z	158	212
+Z	159	253
+Z	160	70328
+Z	161	70328
+Z	162	2
+Z	171	4765
+Z	172	109
+Z	173	109
+Z	174	4
+Z	175	24
+Z	176	282
+Z	177	52
+Z	180	14386
+Z	181	7193
+Z	182	2
+Z	184	282
+Z	185	141
+Z	190	2345
+Z	191	128
+Z	194	1276
+Z	195	388
+Z	196	388
+Z	210	3519
+Z	211	195
+Z	213	131
+Z	218	37
+Z	220	699
+Z	222	193
+Z	223	8291
+Z	224	8291
+Z	225	2
+Z	228	9
+Z	232	1
+Z	233	6
+Z	235	4
+Z	236	4688
+Z	241	101
+Z	250	81
+Z	251	160
+Z	252	61
+Z	255	31
+Z	256	11905
+Z	262	4
+Z	271	37
+Z	273	141
+Z	284	97
+Z	285	97
+Z	287	141
+Z	292	178
+Z	294	2134
+Z	295	4906
+Z	297	37
+Z	311	446
+Z	312	623
+Z	313	318
+Z	314	318
+Z	315	318
+Z	326	80
+Z	328	2072
+Z	329	199
+Z	330	2453
+Z	332	141
+Z	333	1650
+Z	337	5821
+Z	338	7584
+Z	339	218
+Z	347	8
+Z	348	61170
+Z	349	218
+Z	354	5614
+Z	355	66
+Z	356	66

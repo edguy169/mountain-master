@@ -1,0 +1,146 @@
+gesperrt spiel/texte/en.json	Fehler texte/en.json laden.nicht_lesbar
+gesperrt spiel/texte/berg.en.json	Fehler texte/berg.en.json laden.nicht_lesbar; Hinweis texte/berg.de.json texte.unbekannter_schluessel
+gesperrt daten/koerper.json	Fehler daten/koerper.json laden.nicht_lesbar
+gesperrt massive/index.json	Fehler massive/index.json laden.nicht_lesbar
+massive/index.json kein JSON	Fehler massive/index.json laden.kaputt_stelle
+einstellungen kein JSON	Hinweis einstellungen.json laden.kaputt_stelle
+einstellungen falscher Wert	keine Meldung; gilt en/meter
+einstellungen gesperrt	Hinweis einstellungen.json laden.nicht_lesbar
+einstellungen nicht schreibbar	Speichere gibt False
+einstellungen nicht schreibbar, im Menü gewechselt	jetzt fuss, Meldung auf der Seite '', Protokoll keine Meldung
+Brücke kein JSON	Kein gültiges JSON: 'k' is an invalid start of a value. LineNumber: 0 | BytePositionInLine: 0.
+speichern: Ziel ist ein Ordner	False spielstand.nicht_geschrieben
+laden: Datei gesperrt	False spielstand.nicht_lesbar
+Start mit kaputtem Stand	kann_laden=true meldungen=[]
+zweiter Stand kaputt: LadeStand	False spielstand.format; Liste: aaa lesbar=True
+Stand ohne Angaben kaputt: KopiereStand	Kopie=keine kein Problem gemeldet
+Stand gesperrt: Liste	aaa lesbar=False
+Kopieren: Ordner gesperrt	Kopie=keine spielstand.nicht_geschrieben
+eigener Stand: Ziel ist ein Ordner	False spielstand.nicht_geschrieben
+Versionsschritt wirft	spielstand.schritt_fehlgeschlagen
+Teil lager = Text	spielstand.kaputt
+Teil lager = fremdes Objekt	spielstand.kaputt
+Teil lager = Liste in allem	spielstand.kaputt
+Teil linien = Text	spielstand.kaputt
+Teil linien = fremdes Objekt	spielstand.kaputt
+Teil linien = Liste in allem	spielstand.kaputt
+Teil beziehungen = Text	spielstand.kaputt
+Teil beziehungen = fremdes Objekt	spielstand.kaputt
+Teil beziehungen = Liste in allem	spielstand.kaputt
+Teil szenen = Text	spielstand.kaputt
+Teil szenen = fremdes Objekt	spielstand.kaputt
+Teil szenen = Liste in allem	spielstand.kaputt
+Teil szenen_lager = Text	spielstand.kaputt
+Teil szenen_lager = fremdes Objekt	geladen ohne Meldung
+Teil szenen_lager = Liste in allem	geladen ohne Meldung
+Teil marsch = Text	spielstand.kaputt
+Teil marsch = fremdes Objekt	spielstand.kaputt
+Teil marsch = Liste in allem	spielstand.kaputt
+Teil heimkehr = Text	spielstand.kaputt
+Teil heimkehr = fremdes Objekt	geladen ohne Meldung
+Teil heimkehr = Liste in allem	geladen ohne Meldung
+Teil teams = Text	spielstand.kaputt
+Teil teams = fremdes Objekt	spielstand.kaputt
+Teil teams = Liste in allem	spielstand.kaputt
+Teil expedition = Text	spielstand.kaputt
+Teil expedition = fremdes Objekt	spielstand.kaputt
+Teil expedition = Liste in allem	spielstand.kaputt
+Teil abenteuer = Text	spielstand.kaputt
+Teil abenteuer = fremdes Objekt	geladen ohne Meldung
+Teil abenteuer = Liste in allem	geladen ohne Meldung
+   Datei koepfe.json
+   Datei gesichter.json
+Köpfe-Datei kaputt und nicht schreibbar	Anzahl 0
+Karte felder.json fehlt	Fehler massive/massiv_09_yosemite/felder.json laden.fehlt; Fehler massive/massiv_09_yosemite/felder.bin laden.fehlt
+Karte felder.json halb	Fehler massive/massiv_09_yosemite/felder.json laden.kaputt_stelle; Fehler massive/massiv_09_yosemite/felder.bin laden.fehlt
+Karte felder.json kein JSON	Fehler massive/massiv_09_yosemite/felder.json laden.kaputt_stelle; Fehler massive/massiv_09_yosemite/felder.bin laden.fehlt
+Karte felder.json leeres Objekt	Fehler massive/massiv_09_yosemite/felder.bin laden.fehlt
+Karte felder.json Zahl statt Liste	Fehler massive/massiv_09_yosemite/felder.bin laden.fehlt
+Karte felder.mmf fehlt	Fehler massive/massiv_09_yosemite/felder.mmf laden.fehlt
+Karte felder.mmf halb	Fehler massive/massiv_09_yosemite/felder.mmf laden.gepackt_kaputt
+Karte felder.mmf kein JSON	Fehler massive/massiv_09_yosemite/felder.mmf laden.gepackt_kaputt
+Karte felder.mmf leeres Objekt	Fehler massive/massiv_09_yosemite/felder.mmf laden.gepackt_kaputt
+Karte felder.mmf Zahl statt Liste	Fehler massive/massiv_09_yosemite/felder.mmf laden.gepackt_kaputt
+Karte gelaende/0_0_0.jpg fehlt	keine Meldung
+Karte gelaende/0_0_0.jpg halb	keine Meldung
+Karte gelaende/0_0_0.jpg kein JSON	keine Meldung
+Karte gelaende/0_0_0.jpg leeres Objekt	keine Meldung
+Karte gelaende/0_0_0.jpg Zahl statt Liste	keine Meldung
+Karte massiv.json fehlt	keine Meldung
+Karte massiv.json halb	Fehler massive/massiv_09_yosemite/massiv.json laden.kaputt_stelle
+Karte massiv.json kein JSON	Fehler massive/massiv_09_yosemite/massiv.json laden.kaputt_stelle
+Karte massiv.json leeres Objekt	Fehler massive/massiv_09_yosemite/massiv.json massiv.format; Fehler massive/massiv_09_yosemite/massiv.json massiv.ohne_namen
+Karte massiv.json Zahl statt Liste	Fehler massive/massiv_09_yosemite/massiv.json massiv.format; Fehler massive/massiv_09_yosemite/massiv.json massiv.ohne_namen
+Karte nachbarn.json fehlt	Fehler massive/massiv_09_yosemite/nachbarn.json laden.fehlt; Fehler massive/massiv_09_yosemite/nachbarn.bin laden.fehlt
+Karte nachbarn.json halb	Fehler massive/massiv_09_yosemite/nachbarn.json laden.kaputt_stelle; Fehler massive/massiv_09_yosemite/nachbarn.bin laden.fehlt
+Karte nachbarn.json kein JSON	Fehler massive/massiv_09_yosemite/nachbarn.json laden.kaputt_stelle; Fehler massive/massiv_09_yosemite/nachbarn.bin laden.fehlt
+Karte nachbarn.json leeres Objekt	Fehler massive/massiv_09_yosemite/nachbarn.bin laden.fehlt
+Karte nachbarn.json Zahl statt Liste	Fehler massive/massiv_09_yosemite/nachbarn.bin laden.fehlt
+Karte nachbarn.mmn fehlt	Fehler massive/massiv_09_yosemite/nachbarn.mmn laden.fehlt
+Karte nachbarn.mmn halb	Fehler massive/massiv_09_yosemite/nachbarn.mmn laden.gepackt_kaputt
+Karte nachbarn.mmn kein JSON	Fehler massive/massiv_09_yosemite/nachbarn.mmn laden.gepackt_kaputt
+Karte nachbarn.mmn leeres Objekt	Fehler massive/massiv_09_yosemite/nachbarn.mmn laden.gepackt_kaputt
+Karte nachbarn.mmn Zahl statt Liste	Fehler massive/massiv_09_yosemite/nachbarn.mmn laden.gepackt_kaputt
+Karte orte.json fehlt	Fehler massive/massiv_09_yosemite/orte.json laden.fehlt
+Karte orte.json halb	Fehler massive/massiv_09_yosemite/orte.json laden.kaputt_stelle
+Karte orte.json kein JSON	Fehler massive/massiv_09_yosemite/orte.json laden.kaputt_stelle
+Karte orte.json leeres Objekt	Fehler massive/massiv_09_yosemite/orte.json massiv.keine_liste
+Karte orte.json Zahl statt Liste	Fehler massive/massiv_09_yosemite/orte.json massiv.keine_liste
+Karte pruefung.txt fehlt	keine Meldung
+Karte pruefung.txt halb	keine Meldung
+Karte pruefung.txt kein JSON	keine Meldung
+Karte pruefung.txt leeres Objekt	keine Meldung
+Karte pruefung.txt Zahl statt Liste	keine Meldung
+Karte rand.bin fehlt	keine Meldung
+Karte rand.bin halb	keine Meldung
+Karte rand.bin kein JSON	keine Meldung
+Karte rand.bin leeres Objekt	keine Meldung
+Karte rand.bin Zahl statt Liste	keine Meldung
+Karte rand.json fehlt	keine Meldung
+Karte rand.json halb	keine Meldung
+Karte rand.json kein JSON	keine Meldung
+Karte rand.json leeres Objekt	keine Meldung
+Karte rand.json Zahl statt Liste	keine Meldung
+Karte recherche_stand.json fehlt	keine Meldung
+Karte recherche_stand.json halb	keine Meldung
+Karte recherche_stand.json kein JSON	keine Meldung
+Karte recherche_stand.json leeres Objekt	keine Meldung
+Karte recherche_stand.json Zahl statt Liste	keine Meldung
+Karte routen.json fehlt	Fehler massive/massiv_09_yosemite/routen.json laden.fehlt
+Karte routen.json halb	Fehler massive/massiv_09_yosemite/routen.json laden.kaputt_stelle
+Karte routen.json kein JSON	Fehler massive/massiv_09_yosemite/routen.json laden.kaputt_stelle
+Karte routen.json leeres Objekt	Fehler massive/massiv_09_yosemite/routen.json massiv.keine_liste
+Karte routen.json Zahl statt Liste	Fehler massive/massiv_09_yosemite/routen.json massiv.keine_liste
+Karte waende/ansichten.mmw fehlt	keine Meldung
+Karte waende/ansichten.mmw halb	keine Meldung
+Karte waende/ansichten.mmw kein JSON	keine Meldung
+Karte waende/ansichten.mmw leeres Objekt	keine Meldung
+Karte waende/ansichten.mmw Zahl statt Liste	keine Meldung
+Karte widerspruch.txt fehlt	keine Meldung
+Karte widerspruch.txt halb	keine Meldung
+Karte widerspruch.txt kein JSON	keine Meldung
+Karte widerspruch.txt leeres Objekt	keine Meldung
+Karte widerspruch.txt Zahl statt Liste	keine Meldung
+Köpfe nicht schreibbar	Anzahl 1, Datei da: False
+Wandnetze verfälscht	Fehler massive/massiv_09_yosemite/waende/netze.mmw welt.netze_kaputt
+Wandnetze halb	Fehler massive/massiv_09_yosemite/waende/netze.mmw welt.netze_kaputt
+Höhenkacheln halb	Fehler massive/massiv_09_yosemite/gelaende/0_0_0.mmk welt.hoehen_kaputt; Fehler massive/massiv_09_yosemite/gelaende/0_1_0.mmk welt.hoehen_kaputt
+Höhenkacheln verfälscht	Fehler massive/massiv_09_yosemite/gelaende/0_0_0.mmk welt.hoehen_kaputt; Fehler massive/massiv_09_yosemite/gelaende/0_1_0.mmk welt.hoehen_kaputt
+massiv.json falsche Form	Fehler massive/massiv_09_yosemite/massiv.json laden.kaputt
+Kartendatei gesperrt	Fehler massive/massiv_09_yosemite/felder.mmf laden.nicht_lesbar
+massive/index.json kaputt, dann Zielwahl	 | start
+massive/index.json kaputt, Routenliste lesen	Gebiete 316, keine Meldung
+Berg in der Tourauswahl, routen.json heil	Routen am El Capitan in der Auswahl 81; Start: keine Meldung
+Berg in der Tourauswahl, routen.json kaputt	Routen am El Capitan in der Auswahl 0; Start: keine Meldung
+Berg in der Tourauswahl, routen.json leer	Routen am El Capitan in der Auswahl 0; Start: keine Meldung
+Berg in der Tourauswahl, routen.json fehlt	Routen am El Capitan in der Auswahl 0; Start: keine Meldung
+Namen alle vergeben, neu würfeln	6 Personen angelegt, neu würfeln gibt False, Name ' '
+Kartenprojekt zum_vergleich.txt = nichts beschaedigt	keine Meldung | Abenteuer in der Liste: 1
+Kartenprojekt index.json = { kaputt	ABSTURZ JsonReaderException 'k' is an invalid start of a property name. Expected a '"'. LineNumber: 0 | BytePositionInLine: 2. | Abenteuer.Abenteuerkarte.Liste < Spielkern.get_Abenteuerliste
+Kartenprojekt abenteuer_gobi/karte.json = { kaputt	ABSTURZ JsonReaderException 'k' is an invalid start of a property name. Expected a '"'. LineNumber: 0 | BytePositionInLine: 2. | Abenteuer.Abenteuerkarte.Liste < Seiten.Spiel.Spielwerte.LiesAbenteuerziele < Seiten.Spiel.Spielwerte.Bereite < Spielkern.Starte
+Kartenprojekt abenteuer_gobi/karte.json = {}	ABSTURZ KeyNotFoundException The given key was not present in the dictionary. | Abenteuer.Abenteuerkarte.Liste < Seiten.Spiel.Spielwerte.LiesAbenteuerziele < Seiten.Spiel.Spielwerte.Bereite < Spielkern.Starte
+Kartenprojekt abenteuer_gobi/route.json = {}	keine Meldung | Abenteuer in der Liste: 1 | Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.; Im Kern ist etwas schiefgegangen: The given key was not present in the dictionary.
+Kartenprojekt abenteuer_gobi/karte.json = OHNE_LAENGE	keine Meldung | Abenteuer in der Liste: 1
+Dateiserver: Datei fehlt	404 gemeldet: gibt_es_nicht.json
+Dateiserver: Datei gesperrt	404 gemeldet: koerper.json, IOException
+Dateiserver: Browser legt auf	läuft weiter: 200

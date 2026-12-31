@@ -1,0 +1,124 @@
+#spiele	290
+M	Bewegung/Geher.cs:Ausstattung.?	44305
+M	Bewegung/Geher.cs:Ausstattung.Verliere	2
+M	Bewegung/SpielkernBewegung.cs:Spielkern.Geher	5936
+M	Bewegung/Weg.cs:Stelle.Mit	1036
+M	Bewegung/Weg.cs:Weg.Abgeseilt	2554
+M	Entscheiden/Berggruppe.cs:Berggruppe.?	129028
+M	Entscheiden/Bergtour.cs:Bergtour.Angekommen	1722
+M	Entscheiden/Bergtour.cs:Bergtour.Beginne	1989
+S	Entscheiden/Bergtour.cs:Bergtour.Beginne	Essen	290	3032.00	0.000	30.000		30.000 szenen 64 Schritt 0
+S	Entscheiden/Bergtour.cs:Bergtour.Beginne	Medizin	290	872.00	0.000	5.000		5.000 szenen 4 Schritt 0
+S	Entscheiden/Bergtour.cs:Bergtour.Beginne	Leute_Tour	290	872.00	0.000	5.000		5.000 szenen 4 Schritt 0
+S	Entscheiden/Bergtour.cs:Bergtour.Beginne	Leute_Tour_verschieden	290	872.00	0.000	5.000		5.000 szenen 4 Schritt 0
+S	Entscheiden/Bergtour.cs:Bergtour.Beginne	Last_kg	290	7278.50	0.000	55.000		55.000 szenen 64 Schritt 0
+M	Entscheiden/BergtourAndere.cs:Bergtour.Entlasse	7
+S	Entscheiden/BergtourAndere.cs:Bergtour.Entlasse	Essen	7	-131.50	-44.000	0.000	-44.000 szenen 258 Schritt 9	
+S	Entscheiden/BergtourAndere.cs:Bergtour.Entlasse	Leute_Tour	7	-19.00	-5.000	0.000	-5.000 szenen 140 Schritt 5	
+S	Entscheiden/BergtourAndere.cs:Bergtour.Entlasse	Leute_Tour_verschieden	7	-19.00	-5.000	0.000	-5.000 szenen 140 Schritt 5	
+S	Entscheiden/BergtourAndere.cs:Bergtour.Entlasse	Last_kg	7	-391.40	-105.800	0.000	-105.800 szenen 140 Schritt 5	
+M	Entscheiden/BergtourAndere.cs:Bergtour.GehtMit	6
+M	Entscheiden/BergtourAndere.cs:Bergtour.Weiter	7
+M	Entscheiden/BergtourEntscheiden.cs:Bergtour.Fuehre	9672
+M	Entscheiden/BergtourEntscheiden.cs:Bergtour.KehreUm	1285
+M	Entscheiden/BergtourEntscheiden.cs:Bergtour.OhnePendelseil	36280
+M	Entscheiden/BergtourEntscheiden.cs:Bergtour.Sammle	9701
+M	Entscheiden/BergtourEntscheiden.cs:Bergtour.Spalte	115
+M	Entscheiden/BergtourEreignisse.cs:Bergtour.Hoehenmedizin	1627
+M	Entscheiden/BergtourGehen.cs:Bergtour.Gehe	36311
+M	Entscheiden/BergtourGehen.cs:Bergtour.Vor	42754
+S	Entscheiden/BergtourGehen.cs:Bergtour.Vor	Essen	324	-681.11	-5.156	0.000	-5.156 szenen 140 Schritt 5	
+M	Entscheiden/BergtourHelfen.cs:Bergtour.GibtLastZurueck	40803
+M	Entscheiden/BergtourHelfen.cs:Bergtour.LastZuViel	112166
+M	Entscheiden/BergtourHelfen.cs:Bergtour.Nimmt	19
+S	Entscheiden/BergtourHelfen.cs:Bergtour.Nimmt	Medizin	4	-4.00	-1.000	0.000	-1.000 szenen 33 Schritt 8	
+M	Entscheiden/BergtourHelfen.cs:Bergtour.Uebernimmt	6
+M	Entscheiden/BergtourSchlafen.cs:Bergtour.PlaneNaechte	1990
+M	Entscheiden/BergtourSchlafen.cs:Bergtour.SteigtAbZumSchlafen	1
+M	Kletterer/Kartei.cs:Kartei.Entferne	1810
+M	Kletterer/Kartei.cs:Kartei.Trage	6226
+M	Koerper/Krankheiten.cs:Koerperregeln.IssUndTrink	1811
+M	Koerper/SpielkernKoerper.cs:Spielkern.Koerper	11000
+M	Notfall/BergtourNotfall.cs:Bergtour.BringeWeiter	280
+M	Notfall/BergtourNotfall.cs:Bergtour.Geh	28
+M	Notfall/BergtourNotfall.cs:Bergtour.KommenHelfer	1291
+S	Notfall/BergtourNotfall.cs:Bergtour.KommenHelfer	Essen	6	151.00	0.000	44.000		44.000 szenen 258 Schritt 7
+S	Notfall/BergtourNotfall.cs:Bergtour.KommenHelfer	Leute_Tour	6	21.00	0.000	5.000		5.000 szenen 140 Schritt 5
+S	Notfall/BergtourNotfall.cs:Bergtour.KommenHelfer	Leute_Tour_verschieden	6	21.00	0.000	5.000		5.000 szenen 140 Schritt 5
+S	Notfall/BergtourNotfall.cs:Bergtour.KommenHelfer	Last_kg	6	428.80	0.000	105.800		105.800 szenen 140 Schritt 5
+M	Notfall/BergtourNotfall.cs:Bergtour.NotVorbei	69
+M	Notfall/BergtourNotfall.cs:Bergtour.Versorge	71
+S	Notfall/BergtourNotfall.cs:Bergtour.Versorge	Medizin	1	-1.00	-1.000	0.000	-1.000 szenen 34 Schritt 2	
+M	Notfall/Verschollene.cs:Verschollene.Dazu	28
+M	Teams/Begegnung.cs:Gemeinschaft.Trenne	11
+M	Teams/Gemeinschaft.cs:Gemeinschaft.Nimm	1769
+M	Teams/Gemeinschaft.cs:Gemeinschaft.SetzeSpieler	70
+M	Teams/Helfen.cs:Gemeinschaft.Aufbruch	298
+M	Teams/SpielkernTeams.cs:Spielkern.Fort	613
+M	Teams/SpielkernTeams.cs:Spielkern.Gruppe	1699
+M	Teams/Tage.cs:Gemeinschaft.RaeumeAuf	133
+Z	0	5416
+Z	1	2447
+Z	7	5064
+Z	25	1902
+Z	26	17
+Z	52	1811
+Z	133	43200
+Z	135	6
+Z	136	122522
+Z	138	5936
+Z	139	4725
+Z	140	4725
+Z	141	18
+Z	142	18
+Z	143	12
+Z	144	12
+Z	145	1239
+Z	160	44305
+Z	161	44305
+Z	162	2
+Z	171	3978
+Z	172	343
+Z	173	343
+Z	175	38
+Z	177	313
+Z	213	268
+Z	214	7
+Z	216	7
+Z	217	6
+Z	218	115
+Z	220	1285
+Z	221	2
+Z	222	296
+Z	223	14121
+Z	224	14121
+Z	225	1
+Z	228	42
+Z	229	7
+Z	230	2
+Z	231	2
+Z	232	256
+Z	233	28
+Z	235	13
+Z	236	8601
+Z	271	115
+Z	282	26
+Z	283	6
+Z	284	297
+Z	285	297
+Z	289	7
+Z	290	3
+Z	291	3
+Z	293	14
+Z	294	1699
+Z	295	3978
+Z	296	14
+Z	297	115
+Z	330	1769
+Z	333	613
+Z	337	1810
+Z	338	6226
+Z	348	16936
+Z	354	1810
+Z	355	56
+Z	356	56

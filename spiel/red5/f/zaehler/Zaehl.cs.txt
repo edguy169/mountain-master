@@ -1,0 +1,34 @@
+#nullable disable
+using System;
+using System.Collections.Generic;
+namespace MountainMaster.Kern;
+
+public static class Zaehl
+{
+    public static Func<double[]> Bestand;
+    public static Func<string> Wo;
+    public static object Kern;
+    public static void Leere() => _stapel.Clear();
+    public const int Sorten = 16;
+    public sealed class Methode { public long Aufrufe; public long[] Anders = new long[Sorten]; public double[] Summe = new double[Sorten], Kleinste = new double[Sorten], Groesste = new double[Sorten]; public string[] Beispiel = new string[Sorten * 2]; }
+    public static readonly Dictionary<string, Methode> Methoden = new();
+    public static readonly Dictionary<int, long> Stellen = new();
+    private static readonly Stack<(string Name, double[] Vor, double[] Kinder)> _stapel = new();
+    private static bool _zaehlt;
+    public static void Stelle(int nr) { Stellen.TryGetValue(nr, out long n); Stellen[nr] = n + 1; }
+    private static double[] Jetzt() { if (Bestand is null || _zaehlt) return null; _zaehlt = true; try { return Bestand(); } finally { _zaehlt = false; } }
+    public static void Rein(string name) { if (_zaehlt) return; _stapel.Push((name, Jetzt(), new double[Sorten])); }
+    public static void Raus(string name)
+    {
+        if (_zaehlt || _stapel.Count == 0) return; var (n, vor, kinder) = _stapel.Pop(); var nach = Jetzt(); if (vor is null || nach is null) return;
+        if (!Methoden.TryGetValue(n, out var m)) Methoden[n] = m = new(); m.Aufrufe++;
+        for (int i = 0; i < Sorten; i++)
+        {
+            double ganz = nach[i] - vor[i], selbst = ganz - kinder[i];
+            if (_stapel.Count > 0) _stapel.Peek().Kinder[i] += ganz;
+            if (Math.Abs(selbst) <= 1e-6) continue; m.Anders[i]++; m.Summe[i] += selbst;
+            if (selbst < m.Kleinste[i]) { m.Kleinste[i] = selbst; m.Beispiel[i] = $"{selbst:F3} {Wo?.Invoke()}"; }
+            if (selbst > m.Groesste[i]) { m.Groesste[i] = selbst; m.Beispiel[Sorten + i] = $"{selbst:F3} {Wo?.Invoke()}"; }
+        }
+    }
+}

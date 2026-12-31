@@ -1,10 +1,10 @@
 # Bericht RED5, Prüfer 7 (Zustand)
 
-Stand: Zwischenbericht nach Liste 1 (Speichern). Listen 2 bis 4 folgen.
+Stand: Zwischenbericht nach Liste 3 (Speichern, Mengen, Grenzwerte). Liste 4 folgt.
 
 ## Für den Auftraggeber (in einfachen Worten)
 
-Geprüft wurde bisher eine Frage: Geht beim Speichern und Laden etwas verloren?
+Geprüft wurden bisher drei Fragen: Geht beim Speichern und Laden etwas verloren? Verschwinden oder entstehen beim Spielen Essen, Material, Leute und andere Dinge von selbst? Greifen die Regeln an der richtigen Stelle?
 
 Das meiste bleibt erhalten. Kaputte oder veränderte Spielstände haben das laufende Spiel in keinem Versuch beschädigt. Diese Dinge stimmen aber nicht:
 
@@ -23,7 +23,24 @@ Das meiste bleibt erhalten. Kaputte oder veränderte Spielstände haben das lauf
 8. Im Bericht einer frei gekletterten Route fehlt nach dem Laden das Wort "frei".
 9. Am Berg heißt derselbe Ort nach dem Laden manchmal anders.
 
-**Was diese Liste nicht beweist:** Nur 165 Angaben konnten einzeln absichtlich verstellt und wiedergefunden werden. Bei den meisten anderen stützt sich "stimmt" darauf, dass in vielen gespielten und neu geladenen Ständen nichts abwich. 282 Angaben kamen in keinem Lauf vor und sind nicht geprüft.
+**Dinge und Leute beim Spielen**
+
+Essen, Medizin, Funk, Flaschen und Leute bleiben beim Aufbrechen, Ankommen und Teilen von Gruppen vollzählig. Niemand stand doppelt in einer Gruppe. Diese Dinge stimmen nicht:
+
+10. Wählt man in der Expedition "ein Lager weniger", ist alles weg, was in diesem Lager lag (B).
+11. Bleibt eine Last unterwegs liegen und wird später geholt, sind Essen und Flaschen darin zu Baumaterial geworden (B).
+12. Festes Seil wird eingepackt und getragen, kann auf einer Tour aber nie gelegt werden (B).
+13. Der Fußmarsch zum Basislager ist gebaut, wird im Spiel aber nie gestartet (B). Falls das so gewollt ist, braucht es nur eine Notiz.
+
+**Regeln, die gebaut sind, aber nicht greifen**
+
+14. Fixseile werden nie wegen Sturm, Lawine, Neuschnee oder weil sie vom Vorjahr sind geprüft, nur einmal in der Woche (B).
+15. Stürzt einer schwer, erschrickt der Kamerad sofort. Laut Konzept soll er erst helfen und danach den Schreck bekommen (B).
+16. Bei der Suche nach Vermissten zählt nicht, ob sie verletzt sind oder ein Ödem haben. Dadurch wird zu lange auf sie gehofft (B).
+
+**Was die dritte Liste nicht beweist:** Von 4777 Vergleichen haben 1636 ein klares Ergebnis. Die übrigen kamen in den Läufen nicht genau auf der Grenze oder gar nicht vor. Sie sind nicht als richtig bestätigt.
+
+**Was die erste Liste nicht beweist:** Nur 165 Angaben konnten einzeln absichtlich verstellt und wiedergefunden werden. Bei den meisten anderen stützt sich "stimmt" darauf, dass in vielen gespielten und neu geladenen Ständen nichts abwich. 282 Angaben kamen in keinem Lauf vor und sind nicht geprüft.
 
 ## Liste 1: Speichern
 
@@ -119,5 +136,120 @@ Befehle laufen so (im Hauptordner, `MM_KARTEN` gesetzt):
 - **Ursache:** offen.
 - **Wo noch:** offen.
 
+## Liste 2: Bilanz
+
+Erzeugt aus dem Programm (`spiel/red5/f/stellen`, Liste in `spiel/red5/f/zaehler/stellen.tsv`): alle Stellen, die Essen, Wasser, Flaschen, Material, Medizin, Zelte, Funk, Seile oder Leute ändern. 358 Zeilen, davon 17 in Karriere oder Kindheit (nicht im Auftrag). **Geprüft 262 von 341**, Verdacht 79.
+
+| Ergebnis | Stellen |
+|---|---|
+| stimmt | 252 |
+| Fund (F10, F11) | 10 |
+| Verdacht: in 1.967 Spielen nie erreicht | 38 |
+| Verdacht: Vorräte im Tourenlager (nie abgelegt) | 33 |
+| Verdacht: Anmarsch (F13) | 8 |
+
+Jede Zeile mit Ergebnis steht in `spiel/red5/f/liste2/stellen_ergebnis.tsv`.
+
+So wurde gemessen: In einer Messkopie (nur Zählen, Ablauf unverändert) wurde vor und nach jeder Methode mit solchen Stellen alles nachgezählt, was in Lagern, bei Gruppen und bei Leuten liegt. 207 Spiele über Knöpfe, 267 Expeditionen, 1203 Abenteuer, 290 Szenen. Die Rohzahlen liegen als `bz_*.tsv` daneben.
+
+"stimmt" heißt: Die Stelle lief, und der Bestand änderte sich dort nur so, wie es zum Vorgang passt (Start, Verbrauch, Verlust, Nachkaufen) oder gar nicht. Ob die verbrauchte Menge die richtige Höhe hat, prüft diese Liste nicht.
+
+Geld: Außerhalb der Karriere bewegt sich keines. Gesucht nach Geld, Kasse, Budget, Konto, Lohn, Preis; einzige Stelle ist der Kamelkauf (SpielkernAbenteuer.cs:69 und 75), und der zählt nur in der Karriere.
+
+## Funde aus Liste 2
+
+### F10 · B · Art 3: Gestrichenes Lager nimmt alles mit
+- **Erlebt:** Frage in der Expedition mit "ein Lager weniger" beantworten. Essen, Flaschen, Material und Depot dieses Lagers sind weg. Die Leute rücken ein Lager tiefer.
+- **Schritte:** `lagerweg 0` (auch 3 und 6): mit 50 Essen, 5 Flaschen und 100 kg im Lager fehlen danach genau diese.
+- **Erwartet:** Die Sachen kommen ins Lager darunter oder bleiben liegen und sind holbar.
+- **Ursache:** Leiten/ExpeditionMorgen.cs:151 entfernt das Lager (`Lager.RemoveAt`), ohne den Inhalt zu übergeben.
+- **Wo noch:** "andere Route" (Expedition.cs:105) lässt Lager weg, die nicht auf dem neuen Weg liegen; das ist als Zurücklassen verständlich und hier nicht gezählt.
+- **Vorschlag:** Inhalt dem Lager darunter geben.
+
+### F11 · B · Art 3 (auch 10): Liegen gebliebenes Essen wird zu Material
+- **Erlebt:** Schafft eine Trage-Gruppe nicht alles, liegt der Rest als Depot am Weg. Beim Holen ist alles Material.
+- **Schritte:** `depot 0` (auch 1 und 3): Unten fehlen rund 29 Essen, bis zu 1 Flasche und 26 kg Material, oben kommen 60 kg Material an.
+- **Erwartet:** Essen bleibt Essen, Flaschen bleiben Flaschen.
+- **Häufigkeit:** In 207 plus 267 Spielen 237 mal Essen verwandelt, zusammen rund 4000 Portionen.
+- **Ursache:** Leiten/ExpeditionTag.cs:91 legt nur das Gewicht ab (`DepotKg`), Zeile 86 bucht es als `MaterialKg` zurück.
+- **Wo noch:** nur dieses Depot; das Umtragen ganzer Lager (ExpeditionZelt.cs:43) behält die Sorten.
+- **Vorschlag:** Depot nach Sorten führen.
+
+### F12 · B · Art 26: Festes Seil kann nicht gelegt werden
+- **Erlebt:** Die Packliste verlangt Fixseil, es wiegt und kostet. Am Berg gibt es keine Wahl, es zu legen.
+- **Schritte:** `seil 200`: 83 Spiele, Spiel 8 hat 12 Stück im Rucksack; auf 1091 Stücken Weg wurde nie eines gelegt.
+- **Erwartet:** Konzept Zeile 3216: Partner dürfen Fixseile selbst legen.
+- **Ursache:** `FixseilLegen` (Bewegung/Vorgehen.cs:21) wird nirgends eingeschaltet. Gesucht in allen Kerndateien, nur Lesestellen.
+- **Wo noch:** die ganze Regel dahinter (Unterwegs.cs:114, 116, 164; UnterwegsWurf.cs:282, 421). Seile hängen nur durch die Expedition und durch andere Teams.
+- **Vorschlag:** Als Wahl an Kletterstellen anbieten, wenn Fixseil im Rucksack ist.
+
+### F13 · B · Art 26: Anmarsch wird nie gestartet
+- **Erlebt:** Die Expedition beginnt gleich im Basislager.
+- **Schritte:** Suche nach `BeginneAnmarsch`: Aufrufe nur in Prüfungen (kern.tests). In den 267 Expeditionen und in den Knopfspielen lief kein Marschtag.
+- **Erwartet:** Konzept Zeile 3023: Der Anmarsch führt ins Basislager.
+- **Ursache:** Keine Seite ruft ihn auf.
+- **Wo noch:** Rückmarsch (`BeginneRueckmarsch`), Marschfragen, Träger und Tiere.
+- **Vorschlag (Entscheidung nötig):** Wenn der Anmarsch bewusst noch fehlt, als offen notieren; sonst anschließen.
+
+## Verdacht aus Liste 2
+- **Vorräte im Tourenlager:** `Lagerbuch.LegeAb` und `BaueAb` haben keinen Aufrufer. Konzept Zeile 9285 sagt, angebrochene Flaschen könne man im Lager lassen. Ob das auf Touren gewollt ist, ist offen.
+- **Festes Seil ohne Kosten in der Expedition:** Beim Vorbereiten des Weges hängen neue Stücke, Material oder Flaschen ändern sich dabei nicht. Konzept Zeile 9538 nennt eine Einheit Material je Stück. Ob das in der Bedarfsrechnung schon steckt, ist nicht geklärt.
+- **Helfer aus dem Lager:** Wer bei einem Notfall aus einem Lager dazukommt, steht danach wieder dort und arbeitet am selben Tag auch seinen eigenen Auftrag (nur gelesen, Leiten/SpielkernLeiten.cs:246).
+
 ## Geprüft und kein Fund (Auswahl)
 Vermisste Tote der Expedition, eigene Karte (nur doppeltes Wissen wird weggelassen), Expeditionskarte, gemerkte Schlafplätze, "bis wohin der Weg bekannt ist", Rundenplan (wird nach dem Planen nie mehr gelesen).
+
+## Liste 3: Grenzwerte
+
+Erzeugt aus dem Programm (`spiel/red5/f/stellen`, Befehl `vergleiche`): 5516 Vergleiche, davon 739 Zählschleifen ohne Regel. In einer Kopie des Kerns wurde an jedem Vergleich gezählt, wie oft knapp darunter, genau darauf und darüber lag (`spiel/red5/f/grenzen`). Läufe: 47 Knopfspiele, 92 Expeditionen, 1210 Abenteuer, 186 Szenenspiele. Jede Zeile steht mit Zahlen in `spiel/red5/f/liste3/ergebnis.tsv`.
+
+**Geprüft 1636 von 4777** (stimmt 1573, Fund 63). Verdacht 3141:
+
+| Grund des Verdachts | Zeilen |
+|---|---|
+| beide Ergebnisse gesehen, aber nie genau auf der Grenze | 836 |
+| in allen Läufen immer dasselbe Ergebnis | 795 |
+| Anzeige, Texte oder Einlesen, nicht einzeln geprüft | 759 |
+| in den Läufen nie ausgeführt | 611 |
+| nicht messbar (Muster oder feste Werte), nur gelesen | 140 |
+
+"stimmt" heißt: Im Lauf lag der Wert genau auf der Grenze und auch auf beiden Seiten, und die Zeile wurde gelesen. 30 zufällige "stimmt" Zeilen wurden zusätzlich einzeln gelesen, ohne Auffälligkeit. Den Zahlenwert jeder Grenze habe ich nur stichweise gegen das Konzept gehalten, dabei keine falsche Richtung gefunden. Die 63 Fund-Zeilen gehören zu F13 (62, Anmarsch) und F14 (1, Neuschnee).
+
+Nicht messbar gewesen: 4 Vergleiche ließen sich nicht mitzählen. Höhenkrankheit, Trauer und lange Hitze kamen in den Läufen kaum vor.
+
+"Wo noch" zu F14: Alle Angaben mit Vorgabewert, die kein einziger Aufruf mitgibt (Befehl `vorgaben`, 87 von 705, Liste in `liste3/vorgaben.tsv`). Daraus stammen F15 und F16. 76 weitere sind dort als Verdacht vermerkt, ihre Auswirkung ist nicht einzeln geprüft.
+
+## Funde aus Liste 3
+
+### F14 · B · Art 26 (auch 10): Seile werden nie wegen Sturm, Lawine, Neuschnee oder Alter geprüft
+- **Erlebt:** Nach einem Sturm kümmert sich niemand um die Fixseile, erst wenn die Woche um ist.
+- **Schritte:** `Werkzeug.dll sturmseil 60`
+- **Erwartet:** Konzept Zeile 4212 und 3592: nach Sturm, Lawine oder viel Neuschnee prüfen, Seile vom Vorjahr immer vor dem ersten Benutzen.
+- **Bekommen:** 37 Sturmtage mit Seilen am Berg, in den 2 Tagen danach kein einziger Auftrag zum Seileprüfen. Der Vergleich mit dem Neuschnee wurde 10483 mal ausgeführt und traf nie zu.
+- **Ursache:** `Leiten/Expedition.cs:293` ruft `SeilePruefen` nur mit den Tagen seit der letzten Prüfung auf. Die vier anderen Angaben in `Leiten/Leiterregeln.cs:192` bleiben immer leer.
+- **Wo noch:** Sturm, Lawine, Neuschnee und Vorjahr an derselben Stelle. Weitere nie mitgegebene Angaben: F15, F16. Von Hand lässt sich "Seile prüfen" weiter befehlen.
+- **Vorschlag:** Beim Aufruf alle vier Angaben mitgeben.
+
+### F15 · B · Art 26 (auch 32): Der Schreck wartet nicht, bis geholfen ist
+- **Erlebt:** Ein Kamerad stürzt schwer, und die anderen sind im selben Augenblick vom Schreck gebremst.
+- **Schritte:** `Werkzeug.dll schreck2 80` (in laufenden Touren einen schweren Sturz auslösen).
+- **Erwartet:** Konzept Zeile 8609: Schreck und Schock warten, bis nichts Dringendes mehr zu tun ist.
+- **Bekommen:** 21 schwere Stürze, 41 Kameraden: 38 mal Schreck sofort, 0 mal wartend, 3 mal kein Schreck. Auch in 60 Knopfspielen und 180 Abenteuern (`schreck 60`) hat nie ein Schreck gewartet.
+- **Ursache:** Kein Aufruf von `Erlebt` (21 Stellen) gibt `dringend` mit, und `Nachholen` in `Entscheiden/Gemuet.cs:190` ruft niemand auf.
+- **Wo noch:** Tour (`Entscheiden/BergtourGehen.cs`), Abenteuer (`Abenteuer/AbenteuerNot.cs`), Expedition (`Leiten/ExpeditionTag.cs`, dort gilt der Ort als sicher).
+- **Vorschlag:** `dringend` setzen, solange jemand Hilfe braucht, und `Nachholen` danach aufrufen.
+
+### F16 · B · Art 26: Vermisstensuche übersieht Verletzung und Ödem
+- **Erlebt:** Auf einen schwer Verletzten wird so lange gehofft wie auf einen Gesunden.
+- **Schritte:** `Werkzeug.dll aussicht` (die Rechnung des Spiels mit und ohne die Angabe, 72 Lagen). In einer ganzen Suche nicht nachgestellt.
+- **Erwartet:** Konzept Zeile 4543: sehr schwer Verletzte zählen wie ohne alles, mit Ödem höchstens 2 Tage.
+- **Bekommen:** Mit sehr schwerer Verletzung wäre das Ergebnis in 13 Lagen anders, mit Ödem in 16. In 19 Fällen setzt das Spiel Aussicht an, wo es nach dem Konzept keine gäbe. Die Suche gibt die Angaben nie mit.
+- **Ursache:** `Leiten/ExpeditionNot.cs:47` und `Notfall/BergtourSuche.cs:69` rufen `Aussicht` ohne `verletzt` und `oedem` auf.
+- **Wo noch:** Expedition und Tour, beide Aufrufe.
+- **Vorschlag:** Den schlimmsten Zustand der Vermissten mitgeben, soweit die Suchenden ihn kennen. Ob unbekannte Verletzungen zählen sollen, ist eine Entscheidung. Vorschlag: nur was gemeldet oder gesehen wurde.
+
+## Verdacht aus Liste 3
+- **Träger weigern sich nie:** In 3300 Prüfungen sagten die Hochträger immer ja. Zudem gibt kein Aufruf einen anderen Weg mit, den der Leiter laut Konzept nehmen kann. Ob die Grenze nur selten erreicht wird, ist offen.
+- **Hitzschlag kommt praktisch nicht vor:** 219263 Tagesenden, nie 8 Stunden starke Hitze (`Koerper/Kaelte.cs:167`). Ob die Läufe zu selten in große Hitze führen, ist offen.
+- **Zelte flachlegen kostet keine Zeit:** Die Expedition legt Zelte selbst flach, verrechnet aber weder die 30 Minuten je Zelt noch das Aufstellen (Konzept Zeile 18863). Nur gelesen.
+

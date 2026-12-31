@@ -12,6 +12,14 @@ switch (args.Length > 0 ? args[0] : "")
     case "knopf": Repro.Knopf(int.Parse(args[1])); return 0;
     case "kaputt": Kaputt.Lauf(int.Parse(args[1])); return 0;
     case "tote": Repro.Tote(int.Parse(args[1])); return 0;
+    case "nacht": Repro.Nacht(int.Parse(args[1])); return 0;
+    case "depot": Repro.Depot(int.Parse(args[1])); return 0;
+    case "seil": Repro.Seil(int.Parse(args[1])); return 0;
+    case "lagerweg": Repro.Lagerweg(int.Parse(args[1])); return 0;
+    case "sturmseil": Repro.Sturmseil(int.Parse(args[1])); return 0;
+    case "schreck": Repro.Schreck(int.Parse(args[1])); return 0;
+    case "schreck2": Repro.Schreck2(int.Parse(args[1])); return 0;
+    case "aussicht": Repro.Aussicht(); return 0;
     case "rast": Repro.Rast(); return 0;
     case "gleich": Gleich.Lauf(args[1], int.Parse(args[2]), int.Parse(args[3]), int.Parse(args[4]), args.Length > 5); return 0;
     case "abfrage": Repro.Abfrage(int.Parse(args[1]), int.Parse(args[2])); return 0;
