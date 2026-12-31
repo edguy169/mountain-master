@@ -127,7 +127,7 @@ Fitz Roy|Nordpfeiler|Casarotto-Schulter|3000|g|Band|Kopf des Goretta-Pfeilers|Sc
 Cerro Torre|S.dost|Col de la Paciencia|2200|s|Scharte|Sattel am Fuß des Südostgrats|Schneehöhlen, Warten auf das Wetter|Paciencia|Geduld
 Cerro Torre|S.dost|Bohrhakenquergang|2700|s|Quergang|90 m Quergang an Maestris Haken|2012 entfernt, seither frei zu umgehen|uergang
 Cerro Torre|S.dost|Eistürme|2900|s|Eiswand|Eisgebilde im oberen Grat|Brechen im Sommer ab|Eist.rm
-Cerro Torre|S.dost|Headwall|3000|s|Fels|Senkrechte glatte Kopfwand|Hier hängt Maestris Kompressor|Headwall|Kopfwand
+Cerro Torre|COMPRESOR|Headwall|3000|s|Fels|Senkrechte glatte Kopfwand|Hier hängt Maestris Kompressor|Bohrhakenleiter der Gipfelwand|setze={"suche":"abschnitt","fels":7,"umzug":true}
 Cerro Torre|S.dost|Gipfelpilz|3110|s|Eiswand|Überhängender Raueispilz|Wechselt jedes Jahr, oft unbesteigbar|pilz
 Cerro Torre|Ragni|Colle della Speranza|2550|s|Scharte|Sattel der Hoffnung|Bis hier kamen Bonatti und Mauri 1958|Speranza|Hoffnung
 Cerro Torre|Ragni|Helm (Elmo)|2700|s|Eiswand|Raueisgebilde im Westgrat|Senkrechter Raureif ohne Halt für Schrauben|Elmo|Helm
@@ -158,7 +158,7 @@ Batian|Normal|Mackinder's Chimney|4900|s|Kamin|Kamin am Südostgrat|1899 umgange
 Batian|Normal|Rickety Crack|4950|g|Riss|Wackliger Riss|Umgehung des Kamins|Rickety
 Batian|Diamond|Diamond Couloir|4900|s|Rinne|Schmale steile Eisrinne|Schwindet mit dem Klima|Diamond
 Aoraki|Linda|Linda-Gletscher|3000|s|Eisabbruch|Gletscher unter Eiswänden und Lawinenhängen|Gefährlichster Teil des Normalwegs|Linda
-Aoraki|Linda|Summit Rocks|3500|s|Fels|Vereiste Felsen unter dem Gipfel|Kletterstelle, Stau beim Abseilen|Summit Rocks|Gipfelfels
+Aoraki|Linda|Summit Rocks|3500|s|Fels|Vereiste Felsen unter dem Gipfel|Kletterstelle, Stau beim Abseilen|Summit Rocks|Felsdreieck|setze={"suche":"abschnitt","fels":4,"umzug":true}
 Aoraki|Ball|Caroline Face|3000|s|Eisabbruch|2000 m hohe Eiswand|Eisabbrüche auf ganzer Höhe|Caroline
 Aoraki|*|Middle Peak Hotel|3700|s|Lagerplatz|Eishöhle am Mittelgipfel|1982 überlebten zwei Leute 14 Tage|Hotel
 Mount Aspiring|S.dwest|Couloir am Südwestgrat|2900|s|Rinne|Kurze steile Eisrinne|Einzige schwere Stelle|ouloir|Rinne

@@ -57,7 +57,7 @@ public sealed class WeltAmBerg
         Vorhersage = new Vorhersage(Wetter, daten["werte_nach_jahr"]);
         _daten = daten; Zone = Wetter.ZoneVon(gelaende) ?? Notzone ?? throw new InvalidDataException($"Keine Wetterzone für {gelaende.Ordner}");
         Schnee = new Schnee(gelaende, Wetter, Zone, daten["schnee"]);
-        Talwind = new Talwind(daten["lager"]); Spuren = new Spuren(Schnee);
+        Beben = daten.Einmal(() => new Bebenregeln(daten)); Talwind = new Talwind(daten["lager"]); Spuren = new Spuren(Schnee);
         Regeln = daten.Einmal(() => new Wissensregeln(daten["wissen_und_wege"], daten["wissen_lernen"]));
         Szene = new Szenewissen(gelaende, Jahr);
         Feldschaetzung = new Feldschaetzung(gelaende, Regeln);
@@ -81,8 +81,14 @@ public sealed class WeltAmBerg
     public void Vergiss(int kletterer) => _karten.Remove(kletterer);
     public int Karten => _karten.Count;
 
+    /// <summary>Die letzten Beben an diesem Berg und was sie ausgelöst haben. Nach ein paar Tagen braucht es niemand mehr.</summary>
+    public List<Bebenstand> Bebenstaende { get; } = new();
+    /// <summary>Die Regeln für ein Beben am Berg.</summary>
+    public Bebenregeln Beben { get; }
+
     public JsonObject Speichern() => new()
     {
+        ["beben"] = Bebenstaende.Count == 0 ? null : new JsonArray(Bebenstaende.Select(b => (JsonNode?)b.Speichern()).ToArray()),
         ["spuren"] = Spuren.Speichern(), ["abgegangen"] = new JsonObject(Schnee.AbgegangeneHaenge.OrderBy(p => p.Key).Select(p => KeyValuePair.Create(p.Key.ToString(System.Globalization.CultureInfo.InvariantCulture), (JsonNode?)p.Value))),
         ["gegend"] = Gelaende.Ordner, ["felder"] = Gelaende.N, ["jahr"] = Jahr.Jahr, ["saat"] = Wetter.Saat,
         ["karten"] = new JsonObject(_karten.OrderBy(p => p.Key).Select(p => KeyValuePair.Create(p.Key.ToString(System.Globalization.CultureInfo.InvariantCulture), (JsonNode?)p.Value.Speichern()))),
@@ -99,6 +105,7 @@ public sealed class WeltAmBerg
         // Spielstände von vor S1.5 haben noch keine Spuren
         if (o["spuren"] is JsonValue s) w.Spuren.Laden(s.GetValue<string>());
         if (o["abgegangen"] is JsonObject a) foreach (var (hang, m) in a) w.Schnee.SetzeAbgegangen(uint.Parse(hang, System.Globalization.CultureInfo.InvariantCulture), m!.GetValue<int>());
+        foreach (var b in o["beben"]?.AsArray() ?? new JsonArray()) w.Bebenstaende.Add(Bebenstand.Laden(b!.AsObject()));
         return w;
     }
 }

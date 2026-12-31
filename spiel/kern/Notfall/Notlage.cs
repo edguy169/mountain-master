@@ -90,6 +90,8 @@ public sealed class Notfalldienst
     public Action<int, int, double, double>? Denkt { get; init; }
     /// <summary>Er hat den anderen gerettet oder zurückgelassen. Die Zahlen dazu sind da schon eingetragen.</summary>
     public Action<Berganlass>? Merkt { get; init; }
+    /// <summary>Eine Lawine hat jemanden erfasst.</summary>
+    public Action<Leiten.Tourlawine>? Lawine { get; init; }
     /// <summary>Wen eine Gruppe auf diesen Feldern findet.</summary>
     public Func<Berggruppe, IReadOnlyList<int>, IReadOnlyList<ToterAmBerg>>? Vorbei { get; init; }
     /// <summary>Weiß jemand, dass sie unterwegs sind, und ruft, wenn sie nicht zurückkommen? ANNAHME: Ja, überall wo es eine Rettung gibt.</summary>

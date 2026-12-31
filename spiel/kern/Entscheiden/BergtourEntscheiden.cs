@@ -184,6 +184,9 @@ public sealed partial class Bergtour
             for (int t = 1; t <= WartenAufSchnee && t <= essen; t++) { var wann = Morgen(g, jetzt.Date.AddDays(t)); if (wann <= jetzt) continue; if (!Gut(wann)) break; double dann = LawineVoraus(leute, weg, ab, ueblich.Min(x => x.Bis), wann); if (dann > droht / 2) continue; droht = dann; double h = (wann - jetzt).TotalHours; Bleiben(Was.Warten, h, NachNacht(h), false, new Wahl(Was.Warten, Technik.Ueblich, h, SchneeSetztSich: true)); }
         }
 
+        // Nach einem Beben kann man auch erst einmal abwarten, bis zum nächsten Morgen (LAWINEN L6)
+        if (lage == Lagenart.Beben && b.Wahlen.All(w => w.Was is not (Was.Warten or Was.Biwak))) { double h = Math.Max(1, (hell - jetzt).TotalHours); Bleiben(Was.Warten, h, NachNacht(h), false, new Wahl(Was.Warten, Technik.Ueblich, h)); }
+
         Sackgasse(b, ueblich is not null || haken is not null);
         // 4 außen herum und Sauerstoff, beides erst, wenn sich jemand sonst mit nichts wohlfühlt
         if (!g.Abwaerts && !sucht && Umweg is not null && !KeinUmweg(g) && Enumerable.Range(0, n).Any(i => Enumerable.Range(0, b.Wahlen.Count).All(w => !b.Je[w][i].ZumZiel || E.Gefahr(b.Personen[i], b.Je[w][i], b.Personen) > b.Grenzen[i] - E.Abstand(b.Personen[i]))) && SucheUmweg(g) is { } um && Blick(b, Technik.Ueblich, jetzt, um.Weg, um.Stelle, false) is { } ux)
@@ -270,6 +273,7 @@ public sealed partial class Bergtour
     {
         if (Regie is { } re && re.HilftHinueber(g)) { RegieHinueber(g); return; }
         if (++g.OhneFortschritt > 40) { if (Rettung is null) g.Stand = Gruppenstand.SitztFest; else BeginneNot(g, leute[0], Kern.Notfall.Notart.SitzenFest); return; }
+        if (g.Beben is { } beben) { if (FragtSpieler(leute)) { if (lage != Lagenart.Not) lage = Lagenart.Beben; } else { g.Beben = null; if (!g.Abwaerts && BrichtNachBebenAb(g, beben)) { Verlauf.NachBebenHeim = true; KehreUm(g); return; } } }
         if (FragtSpieler(leute)) V.Vergiss();          // was der Spieler zu sehen bekommt, hängt nicht daran, wer vorher schon gefragt hat, sonst stünde nach dem Laden etwas anderes da
         var b = Sammle(g, leute, lage); if (b.Klar >= 0) { Fuehre(g, b, b.Klar); return; }
         if (Regie?.Entscheidet(g, lage, b.Wahlen.Select(w => w.Was).ToArray()) is int wie) { if (wie < 0) RegieHinueber(g); else Fuehre(g, b, wie); return; }
@@ -299,7 +303,7 @@ public sealed partial class Bergtour
         Beschliesse(b, null);
     }
     /// <summary>„Frag mich, wenn es gefährlich wird" fragt auch, wenn jemand verletzt ist, Hilfe braucht oder der Plan nicht mehr zu schaffen ist (Kapitel 4, Überspringen).</summary>
-    private static bool FragtTrotzdem(Lagebild b, Moeglichkeit will) => b.Lage is Lagenart.Not or Lagenart.Umkehrzeit || b.Lage == Lagenart.Koerper && b.Personen.Any(p => p.Verletzt > 0) || !b.G.Abwaerts && !will.ZumZiel;
+    private static bool FragtTrotzdem(Lagebild b, Moeglichkeit will) => b.Lage is Lagenart.Not or Lagenart.Umkehrzeit or Lagenart.Beben || b.Lage == Lagenart.Koerper && b.Personen.Any(p => p.Verletzt > 0) || !b.G.Abwaerts && !will.ZumZiel;
     private Lagebild? _offen;
 
     /// <summary>Der Spieler hat gewählt, eine Nummer aus <see cref="Spielerfrage.Moeglich"/>. Danach einigt sich die Gruppe. Führt er sie nicht, kann es anders kommen, als er will.</summary>
@@ -307,7 +311,7 @@ public sealed partial class Bergtour
     {
         if (Frage is null || _offen is not { } b) throw new InvalidOperationException("Es ist nichts zu entscheiden");
         if (nr < 0 || nr >= b.Wahlen.Count) throw new ArgumentOutOfRangeException(nameof(nr));
-        Frage = null; _offen = null; Beschliesse(b, nr); Speichert?.Invoke();
+        Frage = null; _offen = null; if (b.Lage == Lagenart.Beben) NachBeben(b, nr); else Beschliesse(b, nr); Speichert?.Invoke();
     }
 
     /// <summary>Die Umkehrzeit ist da (P177): Zuerst rechnet der Gruppenführer, ohne Führer jeder für sich. Wer sich daran hält, will jetzt umkehren.</summary>
@@ -457,7 +461,7 @@ public sealed partial class Bergtour
     /// <summary>Sie tun, was beschlossen ist.</summary>
     private void Fuehre(Berggruppe g, Lagebild b, int nr)
     {
-        var w = b.Wahlen[nr]; g.GefragtAn = g.Stelle; var leute = g.Lebende.ToList(); if (leute.Count == 0) return;
+        var w = b.Wahlen[nr]; g.GefragtAn = g.Stelle; if (g.Beben is not null && w.Was == Was.Umkehren) Verlauf.NachBebenHeim = true; g.Beben = null; var leute = g.Lebende.ToList(); if (leute.Count == 0) return;
         if (w.Was is Was.Weiter or Was.Schnell or Was.Haken or Was.Abstieg && g.Technik != w.Technik) foreach (var s in g.Seile) s.Fehlversuche = 0;
         switch (w.Was)
         {

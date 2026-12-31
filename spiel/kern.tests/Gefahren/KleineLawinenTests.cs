@@ -20,6 +20,26 @@ public static class KleineLawinenTests
         aus.WriteLine($"   Hänge {nah.Count}, nahe der Route {nah.Values.Count(x => x)}; je Tag auf der ganzen Karte {alle.Average():0.0} (höchstens {alle.Max()}), nahe der Route {flanke.Average():0.0}, Tage ohne eine {100.0 * flanke.Count(x => x == 0) / tage:0} %, Tage mit 1 bis 6 {100.0 * flanke.Count(x => x is >= 1 and <= 6) / tage:0} %, höchstens {flanke.Max()}; über die Route laufen {treffer} in {tage} Tagen; Felder je Lawine {(lang.Count == 0 ? 0 : lang.Average()):0.0}; Stunden {string.Join(" ", stunden)}; {uhr.ElapsedMilliseconds} ms");
     }
 
+    /// <summary>Vergleichsfall: eine große Westflanke mit 2.400 Hängen im Sommer. Kleine gehen dort jeden Tag ab, eine richtige höchstens alle paar Wochen.</summary>
+    [Pruefung]
+    public static void Eine_grosse_Westflanke_im_Sommer()
+    {
+        var g = Probenhilfe.Gelaende("massiv_03_broad_peak"); var weg = g.Routen.First(x => x.Id.Contains("BROAD_PEAK_LEICHTESTER") && x.Felder.Length > 1).Felder; int mitte = weg[weg.Length / 2]; var schnee = new WeltAmBerg(JahrTests.Daten, g, 1985, 1).Schnee;
+        double Weit(int f) => Math.Pow((double)g.X[mitte] - g.X[f], 2) + Math.Pow((double)g.Y[mitte] - g.Y[f], 2); var erstes = new Dictionary<uint, int>(); for (int f = 0; f < g.N; f++) if (g.LawinenHang[f] is not 0 and var h && schnee.Klasse(f).Richtung is 5 or 6 or 7) erstes.TryAdd(g.LawinenHang[f], f);
+        erstes.Remove(0); var flanke = erstes.OrderBy(x => Weit(x.Value)).Take(2400).ToDictionary(x => x.Key, x => x.Value); int tage = 0, klein = 0, eins = 0; double richtige = 0;
+        foreach (int jahr in new[] { 1965, 1985, 2010 })
+        {
+            var w = new WeltAmBerg(JahrTests.Daten, g, jahr, 1); var u = Unterwegs.Baue(JahrTests.Daten, w); var k = u.Gefahren.Kleine;
+            for (var t = new DateOnly(jahr, 6, 1); t.Month < 9; t = t.AddDays(1))
+            {
+                tage++; int n = k.Tag(t).Count(x => flanke.ContainsKey(x.Hang)); klein += n; if (n is >= 1 and <= 6) eins++;
+                if (t.Day % 5 == 1) foreach (int f in flanke.Values) { var s = w.Schnee.Lage(t, 14); if (s.Cm(f) >= 1) richtige += 5 * u.Gefahren.R.VonSelbst(s.Lawinenstufe(f)) * s.SonneMal(f); }      // jeder fünfte Tag, zur Stunde mit der meisten Sonne
+            }
+        }
+        Console.WriteLine($"       {flanke.Count} Hänge, je Tag {(double)klein / tage:0.0} kleine, an {100.0 * eins / tage:0} % der Tage eine bis sechs, eine richtige alle {tage / richtige:0} Tage");
+        Ist.Gleich(2400, flanke.Count, "Hänge"); Ist.Wahr((double)klein / tage is >= 1 and <= 6, "eine bis sechs kleine am Tag"); Ist.Wahr(tage / richtige >= 14, "eine richtige höchstens alle paar Wochen");
+    }
+
     private static Unterwegs Haeufig(string gegend, int jahr, double mal, long saat = 3)
     {
         // Mit eigenen Daten, damit keine andere Prüfung etwas davon merkt

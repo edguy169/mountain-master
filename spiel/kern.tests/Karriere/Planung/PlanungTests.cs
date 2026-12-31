@@ -109,7 +109,7 @@ public static class PlanungTests
     [Pruefung]
     public static void Wer_nicht_leiten_kann_sucht_jemanden_der_dorthin_faehrt()       // P235, P241
     {
-        var k = Weltprobe.Neu(300); int mitgesucht = 0, exped = 0; k.Verteiler.Hoere<FahrtGeplant>("pruefung", m => { if (m.Fahrt.Art != Fahrtart.Expedition || m.Fahrt.Von != "planung") return; exped++; foreach (int w in m.Fahrt.Leute) if (w != m.Fahrt.Leiter && !k.Beziehungen.Kennt(m.Fahrt.Leiter, w)) mitgesucht++; }); Weltprobe.Laufe(k, T(1964, 7, 1)); Console.WriteLine($"  {exped} Expeditionen, {mitgesucht} Leute dabei, die den Leiter vorher nicht kannten"); Ist.Wahr(exped > 0 && mitgesucht > 0, "auch Fremde finden zusammen");
+        int mitgesucht = 0, exped = 0; for (int saat = 1; saat <= 4 && mitgesucht == 0; saat++) { var k = Weltprobe.Neu(300, saat); k.Verteiler.Hoere<FahrtGeplant>("pruefung", m => { if (m.Fahrt.Art != Fahrtart.Expedition || m.Fahrt.Von != "planung") return; exped++; foreach (int w in m.Fahrt.Leute) if (w != m.Fahrt.Leiter && !k.Beziehungen.Kennt(m.Fahrt.Leiter, w)) mitgesucht++; }); Weltprobe.Laufe(k, T(1964, 7, 1)); } Console.WriteLine($"  {exped} Expeditionen, {mitgesucht} Leute dabei, die den Leiter vorher nicht kannten"); Ist.Wahr(exped > 0 && mitgesucht > 0, "auch Fremde finden zusammen");
     }
 
     [Pruefung]

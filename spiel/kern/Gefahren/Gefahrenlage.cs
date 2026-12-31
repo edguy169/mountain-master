@@ -70,7 +70,7 @@ public sealed class Gefahrenlage
     }
 
     /// <summary>Liegt an dieser Stelle Schnee, der abgehen kann?</summary>
-    private bool Schnee(int f, double neuschnee, DateOnly tag) => neuschnee >= R.SchneeAb || _g.Z[f] >= _v.Schneegrenze(tag.Month);
+    internal bool Schnee(int f, double neuschnee, DateOnly tag) => neuschnee >= R.SchneeAb || _g.Z[f] >= _v.Schneegrenze(tag.Month);
 
     /// <summary>
     /// Wie viele Lawinen je Tag von selbst über dieses Feld gehen. Die Karte sagt je Stufe, wie viele Hänge es treffen, und aus welchen Richtungen sie kommen.

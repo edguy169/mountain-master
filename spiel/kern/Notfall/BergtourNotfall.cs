@@ -215,6 +215,7 @@ public sealed partial class Bergtour
             case Rettungsstufe.Schnell: n.HubschrauberAb = ab.AddHours(U(r.Regeln.SchnellStunden)); break;
             case Rettungsstufe.Bergrettung: n.AmFussAb = n.HubschrauberAb = ab.AddHours(U(r.Regeln.BergrettungStunden)); break;
         }
+        if (n.HubschrauberAb is { } hu) n.HubschrauberAb = _u.HubschrauberFrei(hu, ab, _w);
         if (d.AmFuss) { n.Trupp = new int[r.Regeln.TruppLeute]; for (int i = 0; i < n.Trupp.Length; i++) n.Trupp[i] = _w.Choice(i == 0 ? r.Regeln.LeiterPunkte : r.Regeln.TruppPunkte); }
         if (d.Stufe == Rettungsstufe.Niemand) Melde(g, "berg.keine_hilfe"); else Sage(d.Stufe switch { Rettungsstufe.ZuFuss => "notfall.freiwillige_kommen", Rettungsstufe.Bergrettung => "notfall.bergrettung_kommt", _ => "notfall.hubschrauber_kommt" }, g);
         var opfer = g.Leute.First(l => l.Nummer == n.Wer); FrageAndere(g, n, opfer);

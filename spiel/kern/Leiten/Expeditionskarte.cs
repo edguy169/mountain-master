@@ -223,6 +223,26 @@ public sealed class Expeditionskarte : IExpeditionsberg
         bool schlecht = false, weg = false; for (int i = Lager[lager - 1]; i < Lager[lager]; i++) { var st = Hinauf.Stellen[i]; if (!st.Klettern) continue; if (!_v.U.Fixseile.Liegt(st)) { weg = true; continue; } foreach (var s in _v.U.Fixseile.An(st, tag)) { schlecht |= s.Zustand != Geraetezustand.Gut; weg |= _v.U.Fixseile.Begraben(s, tag, 9); } } return (schlecht, weg);
     }
 
+    // ---- Ein Beben (LAWINEN L6) ----------------------------------------------------------------------------------------------------------------------------
+
+    public IReadOnlyList<Beben> Beben(DateOnly tag) => _v.Schnell is not null ? Array.Empty<Beben>() : _v.U.BebenZwischen(tag.ToDateTime(TimeOnly.MinValue), tag.AddDays(1).ToDateTime(TimeOnly.MinValue)).ToArray();
+    public int LawinenImBeben(Beben b) => _v.U.Bebt(b).Haenge.Count;
+    public IReadOnlyList<Unfall>[] ImBeben(Beben b, int feld, bool imLager, IReadOnlyList<Mitglied> leute, Zufall w)
+    {
+        var st = imLager ? null : Hinauf.Stellen.FirstOrDefault(s => s.Glieder.Any(x => x.Feld == feld)); double anteil = 0; if (st is not null) { double m = 0; foreach (var x in st.Glieder) { if (x.Feld == feld) { m += x.LaengeM / 2; break; } m += x.LaengeM; } anteil = m / Math.Max(1, st.LaengeM); }
+        var wie = st is null ? null : new Vorgehen { AmFixseil = st.Klettern, Abstand = st.Klettern ? Abstand.Zusammen : _v.U.WieWeit(st, leute.Count, b.Tag, b.Uhr, null) }; bool nachts = imLager && b.Uhr is < 6 or > 21;
+        return _v.U.ImBeben(leute.Select(l => l.Geher).ToArray(), _v.U.Bebt(b), feld, w, st, wie, anteil, 0, nachts ? l => l.Koerper.WachtRechtzeitigAuf : null).Stuecke.Select(s => s.Unfaelle).ToArray();
+    }
+    public bool LagerWegImBeben(Beben b, int feld) => _v.U.Trifft(_v.U.Bebt(b), feld) is not null;
+    public int FeldAufEtappe(int etappe, double anteil)
+    {
+        double ganz = 0; for (int i = Lager[etappe]; i < Lager[etappe + 1]; i++) ganz += Hinauf.Stellen[i].Minuten; double x = anteil * ganz;
+        for (int i = Lager[etappe]; i < Lager[etappe + 1]; i++) { var st = Hinauf.Stellen[i]; if (x > st.Minuten && i < Lager[etappe + 1] - 1) { x -= st.Minuten; continue; } double m = Math.Min(1, x / Math.Max(.01, st.Minuten)) * st.LaengeM; foreach (var g in st.Glieder) if ((m -= g.LaengeM) <= 0) return g.Feld; return st.FeldBis; }
+        return Hinauf.Stellen[^1].FeldBis;
+    }
+    public int PauseNachBeben(Beben b) => _welt.Beben.Von(b.Staerke).PauseTage;
+    public bool BrichtNachBebenAb(Beben b, Wesen leiter, int nummer) => _v.U.BrichtNachBebenAb(b, leiter, nummer);
+
     /// <summary>Ein Lager geht verloren, wenn eine Lawine oder ein Serac darüber kommt, oder wenn im Sturm die Zelte brechen. ANNAHME: Dafür müsste jedes Zelt in einer Nacht zweimal schlechter werden (P123).</summary>
     public IEnumerable<int> Zerstoert(DateOnly tag, IReadOnlyList<Expeditionslager> lager, Zufall w)
     {

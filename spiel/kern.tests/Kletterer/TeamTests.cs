@@ -107,7 +107,7 @@ public static class TeamTests
         Soll("ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE", Faehigkeit.Eis, new[] { 6, 6, 6 }, "Heckmair");
         Soll("ROUTE_EIGER_NORTH_FACE_JAPANESE_DIRETTISSIMA", Faehigkeit.Fels, new[] { 7, 7, 7 }, "Japaner Direttissima");      // 1,04 % Sturz. Seit die Gefahr gleichmäßig steigt (EICHEN-B), macht der Schritt über 1 % keinen Sprung mehr, und Können 7 reicht
         Soll("ROUTE_EIGER_WEST_FLANK", Faehigkeit.Eis, new[] { 4, 4, 4 }, "Westflanke");
-        Soll("ROUTE_EIGER_MITTELLEGI_RIDGE_EIGER_TRAVERSE", Faehigkeit.Fels, new[] { 4, 4, 4 }, "Mittellegigrat");      // Fels 4 und Eis 2 (Konzept A1). Ohne die Zacken ist der Grat 1.750 statt 1.963 m lang. Seit EICHEN-D hängen am Großen Turm die festen Seile aus der Karte, damit reicht Können 4 wieder
+        Soll("ROUTE_EIGER_MITTELLEGI_RIDGE_EIGER_TRAVERSE", Faehigkeit.Fels, new[] { 5, 5, 5 }, "Mittellegigrat");      // Seit FIX-12 schätzen sie die Gefahr so, wie danach gewürfelt wird: Wer mit Können 4 auch Absturzstellen schlechter erkennt, stürzt öfter als die 1,05 %, die er vorher zu sehen bekam. Damit fühlt er sich dort nicht mehr wohl. Ohne diesen Blick käme weiter 4 heraus (LAWINEN). Davor: Fels 4 und Eis 2 (Konzept A1). Ohne die Zacken ist der Grat 1.750 statt 1.963 m lang. Seit EICHEN-D hängen am Großen Turm die festen Seile aus der Karte, damit reicht Können 4 wieder
         Ist.Wahr(anders.Count == 0, "anders als erwartet: " + string.Join(", ", anders));
     }
 }

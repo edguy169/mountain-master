@@ -1157,8 +1157,7 @@
     "halb_so_wild",
     "sagt_nichts",
     "sagt_wahrheit_gross",
-    "sagt_wahrheit_gefaehrlich",
-    "sagt_wahrheit_wahnsinn"
+    "sagt_wahrheit_gefaehrlich"
    ],
    "werte": [
     "naehe",
@@ -2850,8 +2849,8 @@
     "karriere_beziehungen.vorschlag_nein"
    ],
    "antworten": [
-    "schlaegt_nicht_vor",
-    "schlaegt_vor"
+    "schlaegt_vor",
+    "schlaegt_nicht_vor"
    ],
    "werte": [
     "leiter",
@@ -3751,8 +3750,8 @@
     "karriere_ruhm.news_gegen_rechte"
    ],
    "antworten": [
-    "geld_lassen",
-    "geld_verlangen"
+    "geld_verlangen",
+    "geld_lassen"
    ],
    "werte": [
     "betrag",
@@ -3996,8 +3995,13 @@
     "studium",
     "beruf_construction",
     "beruf_factory_industrial",
+    "beruf_forestry",
     "beruf_general_worker",
-    "beruf_part_time_11"
+    "beruf_office_admin",
+    "beruf_part_time_11",
+    "beruf_ski_work",
+    "beruf_tradesperson",
+    "beruf_teacher"
    ],
    "werte": [],
    "bedingungen": {}
@@ -13086,6 +13090,159 @@
      "fremd"
     ]
    }
+  },
+  {
+   "nr": 532,
+   "regel": [
+    "P98"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Arbeit des Tages ist oben erledigt, es geht wieder hinunter",
+   "auswahl": [],
+   "beispiel": "Die Last liegt oben. Für heute war es das",
+   "kennung": "berg.arbeit_getan",
+   "gruppe": "Gipfel und Abstieg",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 533,
+   "regel": [
+    "P98"
+   ],
+   "wo": "Am Berg",
+   "wann": "Nach einem Arbeitstag wieder im Lager",
+   "auswahl": [],
+   "beispiel": "Wieder im Lager. Morgen geht es weiter",
+   "kennung": "berg.tag_zu_ende",
+   "gruppe": "Gipfel und Abstieg",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 526,
+   "regel": [
+    "P101"
+   ],
+   "wo": "Am Berg",
+   "wann": "Eine kleine Lawine geht über ihn hinweg und begräbt ihn nicht (P101)",
+   "auswahl": [
+    "weiter",
+    "umkehren"
+   ],
+   "beispiel": "Schnee läuft über dich, und dann ist es wieder still",
+   "kennung": "berg.kleine_lawine_trifft",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 527,
+   "regel": [
+    "P101"
+   ],
+   "wo": "Am Berg",
+   "wann": "In Sichtweite rutscht eine kleine Lawine den Hang hinunter (P101)",
+   "auswahl": [
+    "weiter",
+    "warten"
+   ],
+   "beispiel": "Drüben rutscht eine kleine Lawine ab",
+   "kennung": "berg.kleine_lawine_gesehen",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 528,
+   "regel": [
+    "P101"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ganz in der Nähe rutscht eine kleine Lawine ab, zu hören und nicht zu sehen (P101)",
+   "auswahl": [
+    "weiter",
+    "warten"
+   ],
+   "beispiel": "Es rauscht ganz in der Nähe, zu sehen ist nichts",
+   "kennung": "berg.kleine_lawine_gehoert",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 529,
+   "regel": [
+    "P101",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein mittleres Erdbeben, alle am Berg spüren es",
+   "auswahl": [
+    "weiter",
+    "warten",
+    "absteigen"
+   ],
+   "beispiel": "Ein Ruck geht durch den Berg, und dann horchen alle",
+   "kennung": "berg.beben",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 530,
+   "regel": [
+    "P101",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein starkes Erdbeben, alle am Berg spüren es",
+   "auswahl": [
+    "weiter",
+    "warten",
+    "absteigen"
+   ],
+   "beispiel": "Der ganze Berg bebt, eine halbe Minute lang",
+   "kennung": "berg.beben_stark",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 531,
+   "regel": [
+    "P101",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Das Erdbeben löst ringsum Lawinen aus",
+   "auswahl": [],
+   "beispiel": "Ringsum donnern Lawinen ins Tal",
+   "kennung": "berg.beben_ringsum",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
   }
  ]
 }

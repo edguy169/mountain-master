@@ -42,7 +42,7 @@ public sealed partial class Bergtour
             if (vorherKlettern != st.Klettern) Melde(g, st.Klettern ? "berg.wird_steiler" : "berg.wird_leichter");
         }
         SpurWeg(g, st); g.Kletterten = st.Klettern; var beginn = g.Jetzt; var (tag, uhr) = Vorausschau.Zeit(beginn); double dauer = 0; bool halt = false; int feld = g.Feld; var danach = new List<Action>();
-        foreach (var seil in g.Seile)
+        _gehen.Clear(); foreach (var seil in g.Seile)
         {
             if (seil.Drueber) continue;
             var l = seil.Leute.Where(x => x.Lebt).ToArray(); if (l.Length == 0) { seil.Drueber = true; continue; }
@@ -53,7 +53,7 @@ public sealed partial class Bergtour
             if (st.Pendel is { Zurueck: false } && !wie.AmFixseil && seil.Lauf.Versuche == 0 && ReferenceEquals(seil, g.Seile[0])) Melde(g, "berg.pendel");
             var e = b.Abseilen ? _u.SeileAb(koerper, st, tag, uhr, _w) : _u.Versuche(koerper, st, wie, tag, uhr, _w, seil.Lauf, g.Stelle); if (Regie is not null) e = MitRegie(g, st, e, seil.Fehlversuche);
             if (e.Ausgang == Ausgang.NichtMoeglich) { halt = true; g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; dauer = Math.Max(dauer, .1); continue; }
-            double stunden = e.Stunden; dauer = Math.Max(dauer, stunden); MerkeLawine(g, e);
+            double stunden = e.Stunden; dauer = Math.Max(dauer, stunden); MerkeLawine(g, e); _gehen.Add((l, st, wie, stunden));
             Schreibe(g, st, l, wie, b.Abseilen, e, stunden); Trage(g, l, e.Stuecke, danach);
             if (e.Haken > 0) g.Haken += e.Haken; if (st.Klettern) Erzaehle(g, st, seil, l, b, e, ohneSeil);
             switch (e.Ausgang)
@@ -66,7 +66,7 @@ public sealed partial class Bergtour
                 default: halt = true; g.NeuEntscheiden = true; g.Anlass = Lagenart.Not; break;
             }
         }
-        Vor(g, dauer); if (!halt) NahDaneben(g, st, beginn, dauer);
+        Vor(g, dauer); _gehen.Clear(); if (!halt) NahDaneben(g, st, beginn, dauer);
         foreach (var d in danach) d();
         foreach (var s in g.Seile) if (!s.Drueber && s.Leute.All(l => !l.Lebt)) s.Drueber = true;
         if (halt || g.Seile.Any(s => !s.Drueber)) return;
@@ -109,7 +109,7 @@ public sealed partial class Bergtour
     /// <summary>Was die Lawine angerichtet hat, steht im Verlauf (LAWINEN L5 Punkt 8).</summary>
     private void MerkeLawine(Berggruppe g, Ergebnis e)
     {
-        if (e.Lawine is not { } l) return; var (tag, uhr) = Vorausschau.Zeit(g.Jetzt.AddHours(e.Stunden)); Verlauf.Lawinen.Add(new Tourlawine(tag, uhr, l, g.Gewarnt.Where(w => g.Leute.Any(x => x.Nummer == w)).ToArray()));
+        if (e.Lawine is not { } l) return; var (tag, uhr) = Vorausschau.Zeit(g.Jetzt.AddHours(e.Stunden)); var x = new Tourlawine(tag, uhr, l, l.Vorn < 0 ? Array.Empty<int>() : g.Gewarnt.Where(w => g.Leute.Any(y => y.Nummer == w)).ToArray()); Verlauf.Lawinen.Add(x); Rettung?.Lawine?.Invoke(x);
     }
 
     private void Schreibe(Berggruppe g, Stelle st, IReadOnlyList<Mitglied> l, Vorgehen wie, bool abseilen, Ergebnis e, double stunden)
@@ -302,7 +302,7 @@ public sealed partial class Bergtour
     /// <summary>Die Uhr geht weiter. Um sechs Uhr früh ist der Tag davor zu Ende: Hunger, Heilung, Anpassung, Verfassung.</summary>
     private void Vor(Berggruppe g, double stunden)
     {
-        var von = g.Jetzt; g.Jetzt = g.Jetzt.AddHours(stunden); BemerktKleine(g, von, stunden);
+        var von = g.Jetzt; g.Jetzt = g.Jetzt.AddHours(stunden); BemerktKleine(g, von, stunden); BebenIn(g, von, g.Jetzt);
         while (g.Jetzt >= g.TagFertig.AddDays(2).ToDateTime(new TimeOnly(6, 0)))
         {
             g.TagFertig = g.TagFertig.AddDays(1); double hoehe = _g.Z[g.Feld]; bool sturm = V.Lage(g.Feld, g.Jetzt).Sturm, allein = g.Lebende.Count() == 1;

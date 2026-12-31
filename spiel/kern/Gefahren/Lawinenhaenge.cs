@@ -34,6 +34,8 @@ public sealed class Lawinenhaenge
 
     /// <summary>Aus welcher der acht Richtungen er zählt, 0 Nord, 2 Ost, 4 Süd, 6 West.</summary>
     public int Richtung(uint hang) => _haenge.Value[hang].Richtung;
+    /// <summary>Alle Hänge der Karte.</summary>
+    public IReadOnlyCollection<uint> Alle => _haenge.Value.Keys;
     /// <summary>Irgendein Feld darin. Der Schnee ist im ganzen Hang derselbe.</summary>
     public int Feld(uint hang) => _haenge.Value[hang].Felder[0];
 
@@ -43,12 +45,14 @@ public sealed class Lawinenhaenge
     internal IEnumerable<int> Erreicht(uint hang) => Weite(hang).Keys;
 
     /// <summary>Je Feld, wie steil die Linie vom Anfang der Lawine dorthin fällt, höchstens. Im Hang selbst unendlich.</summary>
-    private Dictionary<int, double> Weite(uint hang)
+    private Dictionary<int, double> Weite(uint hang) => Weite(hang, _r.Auslauf(Lawinenstufe.SehrGross), _weite);
+    private readonly Dictionary<uint, Dictionary<int, double>> _nochWeiter = new();
+    private Dictionary<int, double> Weite(uint hang, double flach, Dictionary<uint, Dictionary<int, double>> gemerkt)
     {
         lock (_schloss)
         {
-            if (_weite.TryGetValue(hang, out var w)) return w;
-            w = new(); double flach = _r.Auslauf(Lawinenstufe.SehrGross); var offen = new Queue<(int Feld, int Von)>();
+            if (gemerkt.TryGetValue(hang, out var w)) return w;
+            w = new(); var offen = new Queue<(int Feld, int Von)>();
             foreach (int f in _haenge.Value[hang].Felder) { w[f] = double.PositiveInfinity; offen.Enqueue((f, f)); }
             while (offen.TryDequeue(out var x))
             {
@@ -75,10 +79,18 @@ public sealed class Lawinenhaenge
                             w[n] = neu; rand.Enqueue(n);
                         }
                 }
-            return _weite[hang] = w;
+            return gemerkt[hang] = w;
         }
     }
     private double Gefaelle(int a, int b) { double dx = (double)_g.X[a] - _g.X[b], dy = (double)_g.Y[a] - _g.Y[b], d = Math.Sqrt(dx * dx + dy * dy); return d <= 0 ? 0 : ((double)_g.Z[a] - _g.Z[b]) / d; }
+
+    /// <summary>Kommt die Lawine nach einem Beben bis hierher? Dann läuft sie um so viele Stufen weiter aus als sonst, auch dorthin, wo laut Karte nie eine ankommt (LAWINEN L6).</summary>
+    /// <param name="auslauf">So steil muss die Linie noch fallen, wenn es über die größte Stufe hinausgeht.</param>
+    public bool ErreichtImBeben(uint hang, int feld, Lawinenstufe stufe, int weiter, double auslauf)
+    {
+        if (_g.LawinenHang[feld] == hang) return true; var h = _haenge.Value[hang]; double dx = h.X - _g.X[feld], dy = h.Y - _g.Y[feld], hoch = h.Oben - _g.Z[feld]; if (hoch <= 0 || Math.Max(0, Math.Sqrt(dx * dx + dy * dy) - _r.HangM - _g.LawineBreitM) * auslauf * .8 > hoch) return false;
+        int s = (int)stufe + weiter; return s <= (int)Lawinenstufe.SehrGross ? Erfasst(hang, feld, (Lawinenstufe)s) : Erfasst(hang, feld, Lawinenstufe.SehrGross) || Weite(hang, auslauf, _nochWeiter).ContainsKey(feld);
+    }
 
     /// <summary>Alle Hänge, deren Lawinen dieses Feld erreichen können.</summary>
     public IReadOnlyList<uint> Ueber(int feld)

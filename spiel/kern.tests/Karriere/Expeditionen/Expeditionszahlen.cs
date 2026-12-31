@@ -27,11 +27,12 @@ public static class Expeditionszahlen
                 case BebenInDerGegend b: z.Beben++; if (b.Stark) z.Stark++; z.BebenTote += b.Tote.Count + b.Vermisste.Count; z.BebenTeams += k.Fahrten.Alle.Count(f => k.Zeit.Wetterlage(f.Ziel) == b.Lage && f.Stand == Fahrtstand.AmBerg); break;
             }
         });
-        double sek = 0; for (int j = 1963; j <= bis; j++) { sek += Weltprobe.Laufe(k, new DateOnly(j + 1, 1, 1)); if (j % 10 == 9 || j == bis) Console.WriteLine($"  bis {j}: {sek:0} s, {k.Bestand.Lebende.Count} leben"); }
-        foreach (var (j, z) in alle)
+        void Zeige(int j, Zeile z)
         {
             int n = Math.Max(1, z.Fahrten); Console.WriteLine($"  {j}: {z.Fahrten} Expeditionen ab 6.000 m, im Schnitt {z.Leute / (double)n:0.0} Leute. Art {string.Join(", ", z.Art.Select(x => x.Key + " " + x.Value))}. Mit Hochträgern {z.MitTraeger}, im Schnitt {z.Traeger / (double)Math.Max(1, z.MitTraeger):0.0}. Mit Flaschen {z.MitFlaschen}, im Schnitt {z.Flaschen / (double)Math.Max(1, z.MitFlaschen):0.0}. Kosten je Kopf {z.Kosten / Math.Max(1, z.Leute):0} M. Zahlt: {string.Join(", ", z.Zahlt.Select(x => x.Key + " " + x.Value))}");
             Console.WriteLine($"        gescheitert am Geld {z.Geld}, an der Genehmigung {z.Genehmigung}, anders {z.Andere}. Mit Gipfel {z.Gipfel}, Tote ab 6.000 m {z.Tote}, Hochträger aufgestiegen {z.Neue}. Beben {z.Beben}, davon stark {z.Stark}, Teams am Berg {z.BebenTeams}, Tote dadurch {z.BebenTote} von {z.AlleToten} Toten der Welt");
         }
+        // Jedes Jahrzehnt sofort ausgeben, der ganze Lauf dauert fast eine Stunde
+        double sek = 0; int gezeigt = 0; for (int j = 1963; j <= bis; j++) { sek += Weltprobe.Laufe(k, new DateOnly(j + 1, 1, 1)); if (j % 10 != 9 && j != bis) continue; Console.WriteLine($"  bis {j}: {sek:0} s, {k.Bestand.Lebende.Count} leben, {GC.GetTotalMemory(true) / 1e6:0} MB"); var (nr, z) = alle.Where(x => x.Key <= j).Last(); if (nr != gezeigt) Zeige(gezeigt = nr, z); }
     }
 }
