@@ -9,7 +9,7 @@ Geschrieben von `verfahren/gerade_linien.py`. 258 von 2329 Wandrouten ab 200 m w
 | massiv_09_yosemite | ROUTE_MIDDLE_CATHEDRAL_ROCK_DIRECT_NORTH_BUTTRESS | Direct North Buttress | A | 564 | 4 | gerade geprüft: In Abschnitten, Wegpunkten und Recherche ist kein Quergang und kein Ausweichen genannt. |
 | massiv_09_yosemite | ROUTE_HALF_DOME_DIRECT_NORTHWEST_FACE | Direct Northwest Face | A | 588 | 0 | gerade geprüft: Direkte Linie rechts der Regular, keine Quergänge genannt. |
 | massiv_09_yosemite | ROUTE_EL_CAPITAN_EAST_BUTTRESS | East Buttress | A | 372 | 0 | gerade geprüft: In Abschnitten, Wegpunkten und Recherche ist kein Quergang und kein Ausweichen genannt. |
-| massiv_09_yosemite | ROUTE_MIDDLE_CATHEDRAL_ROCK_EAST_BUTTRESS | East Buttress | A | 340 | 4 | gerade geblieben, Querung unklar: Umgehung der Hakenleiter möglich, Seite nicht belegt. |
+| massiv_09_yosemite | ROUTE_MIDDLE_CATHEDRAL_ROCK_EAST_BUTTRESS | East Buttress | A | 340 | 4 | gerade geblieben, Querung unklar: Middle Cathedral: Umgehung der Hakenleiter möglich, Seite nicht belegt. |
 | massiv_09_yosemite | ROUTE_HALF_DOME_GROWING_UP | Growing Up | A | 408 | 0 | gerade geprüft: In Abschnitten, Wegpunkten und Recherche ist kein Quergang und kein Ausweichen genannt. |
 | massiv_09_yosemite | ROUTE_HALF_DOME_KARMA | Karma | A | 408 | 0 | gerade geprüft: In Abschnitten, Wegpunkten und Recherche ist kein Quergang und kein Ausweichen genannt. |
 | massiv_09_yosemite | ROUTE_LOST_ARROW_SPIRE_LOST_ARROW_CHIMNEY | Lost Arrow Chimney | A | 300 | 0 | gerade geprüft: Folgt einem durchgehenden Kamin. |

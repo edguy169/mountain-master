@@ -569,7 +569,12 @@ Die ganze Liste für alle Karten steht in `verfahren/DIRETTISSIMA.md` (Programm 
 
 ### Prüfungen
 
-PRUEFUNGEN
+- Alle 22 geänderten Karten: Kartenprüfung und Widerspruchsprüfung ohne Fehler. `lagepruefung` auf diesen Karten ohne Netz, Ergebnis Zeile für Zeile wie vorher.
+- Vergleich vorher und nachher: Zahl der Felder, Gefahren und alle nicht genannten Routen sind gleich.
+- Etappenblätter dieser Karten und der sieben aus Punkt 0 sind neu.
+- `LagerTests` 27 von 27 grün, damit ist Punkt 9 erledigt. Auch grün: Daten, Gelände, Linienplaner, Pendeln, Ereignisse, FIX-12, K8, Teams, Karte, Ruhm. Bei den Pendeln kennt die Prüfung jetzt auch das neue am Half Dome.
+- Zwei Prüfungen sind rot und kommen nicht von den Karten: `AlteSeileTests.Nie_droht_mehr_als_die_Grenze` am Eiger (kleine Lawinen, Chat S4c) und `FernTests.Eine_moegliche_Linie_wird_zur_Route` in Wadi Rum (die Prüfung erwartet noch den alten Namen „Route“, eine neue Route heißt jetzt zum Beispiel „Via Bernaschi“, Chat S6).
+- Den Gesamtlauf habe ich nach gut 80 von rund 1.000 Prüfungen abgebrochen, er hätte weit über eine Stunde gedauert. Gelaufen sind die betroffenen Prüfungen.
 
 Bilder vorher (rot) und nachher (grün) in `verfahren/berichte/bilder_linien/`: alle wichtigen Routen in Yosemite, dazu Fitz Roy, Marmolada und Sass Maor, Civetta und Große Zinne, Mount Hooker, Laliderer, Meije und Kaiser.
 
@@ -623,7 +628,7 @@ Hier ist ein Quergang belegt oder wahrscheinlich, aber die Seite oder das Maß s
 | Karte | Route | Wichtig | seitlich | Was fehlt |
 |---|---|---|---|---|
 | 09 yosemite | Chouinard-Herbert | A | 4 m | Dach und Afro-Cuban Flakes sind genannt, die Seite, zu der man ausweicht, nicht. |
-| 09 yosemite | East Buttress | A | 4 m | Umgehung der Hakenleiter möglich, Seite nicht belegt. |
+| 09 yosemite | East Buttress | A | 4 m | Middle Cathedral: Umgehung der Hakenleiter möglich, Seite nicht belegt. |
 | 09 yosemite | Tangerine Trip | A | 4 m | Quergänge zwischen 1650 und 1850 m sind belegt, die Seite nicht. |
 | 09 yosemite | Zodiac | A | 6 m | Dach am Nipple und Mark of Zorro genannt, seitliche Maße nicht. |
 | 02 rolwaling cho oyu | Westwand (amerikanisch-nepalesische Expedition 1979), Erstbesteigung des Hauptgipfels | A | 9 m | Eisrippe quer durch die Wand belegt, Richtung nicht genannt. |
@@ -652,7 +657,7 @@ Hier ist ein Quergang belegt oder wahrscheinlich, aber die Seite oder das Maß s
 | 128 wadi rum | I.B.M. (Inshallah, Bokra, Mumkin) | C | 3 m | Unten links im breiten Kamin, das bleibt im selben Feld. |
 | 128 wadi rum | Rock Empire | C | 4 m | Querung hinter den Pfeiler (20 m) belegt, Seite nicht genannt. |
 | 14 denali | Levitation and Hail Marys (Südwand, 2004) | C | 6 m | Pendeln belegt, Seite und Höhe nicht genannt. |
-| 164 bugaboos | South Tower – Pfeiler der Ostwand (Turk-Thompson) | B | 4 m | Quergang belegt, Seite nicht genannt. |
+| 164 bugaboos | South Tower, Pfeiler der Ostwand (Turk-Thompson) | B | 4 m | Quergang belegt, Seite nicht genannt. |
 | 16 wetterstein und karwendel | Inferno und Ekstase | B | 8 m | Abfallende Querung über dem Pfeilerkopf belegt, Seite nicht genannt. |
 | 18 kaisergebirge | Via Aqua | B | 11 m | Quergang belegt, Seite nicht genannt. |
 | 24 grossglockner zillertal | Mayerlrampe | B | 4 m | Rampe belegt, Richtung nicht genannt. |
