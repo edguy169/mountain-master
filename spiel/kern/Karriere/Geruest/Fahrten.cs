@@ -60,7 +60,7 @@ public sealed class Fahrt
     public bool OhneHeimreise { get; internal set; }
     public Kletterstil Stil { get; internal set; }
     /// <summary>Wer am Berg ausgestiegen und dort geblieben ist. Er steht noch bei den Leuten, ist aber nicht mehr mit ihnen unterwegs.</summary>
-    internal List<int> Geblieben { get; } = new();
+    public List<int> Geblieben { get; } = new();
     /// <summary>Tage der Heimreise.</summary>
     internal int TageZurueck { get; set; }
     internal long Vormerkung { get; set; }
