@@ -11,7 +11,16 @@ public static partial class Befehle
     static bool Mehr(string[] a)
     {
         if (a[0] == "rettfund") { Rettfund(int.Parse(a[1]), int.Parse(a[2])); return true; }
+        if (a[0] == "geldzwei") { Geldzwei(int.Parse(a[1])); return true; }
+        if (a[0] == "weiter") { Weiterfund(int.Parse(a[1])); return true; }
+        if (a[0] == "geldstellen") { Geldstellen(int.Parse(a[1])); return true; }
+        if (a[0] == "frist") { Fristfund(int.Parse(a[1]), int.Parse(a[2])); return true; }
+        if (a[0] == "schieb") { Schiebfund(int.Parse(a[1])); return true; }
         if (a[0] == "hand2") { Hand2(int.Parse(a[1])); return true; }
+        if (a[0] == "bilanz") { Bilanz(int.Parse(a[1]), int.Parse(a[2])); return true; }
+        if (a[0] == "trenn") { Trennfund(int.Parse(a[1])); return true; }
+        if (a[0] == "urlaub") { Urlaubfund(int.Parse(a[1])); return true; }
+        if (a[0] == "topf") { Topffund(int.Parse(a[1]), a.Length > 2); return true; }
         if (a[0] == "kredit") { Kreditfund(int.Parse(a[1])); return true; }
         if (a[0] == "ausgang") { Ausgang(); return true; }
         if (a[0] == "bergstand") { Bergstand(int.Parse(a[1]), int.Parse(a[2])); return true; }
