@@ -132,7 +132,7 @@ public sealed partial class Fernthema : FernPlatzhalter
     }
 
     /// <summary>Ist an diesem Tag noch ein anderes Team aus der Welt an dem Berg? Dann bleibt niemand unbemerkt (P308).</summary>
-    private bool AndereDort(Fernfahrt x, DateOnly tag) => _fahrten.Values.Any(y => y.Nr != x.Nr && y.Ziel == x.Ziel && y.Ab <= tag && (y.Aus is not { } a || a.Ende >= tag));
+    private bool AndereDort(Fernfahrt x, DateOnly tag) => _fahrten.Values.Any(y => y.Nr != x.Nr && y.Ziel == x.Ziel && y.Ab <= tag);
 
     private void KommHeim(Fernfahrt x, Fernausgang a, Fahrt f)
     {
