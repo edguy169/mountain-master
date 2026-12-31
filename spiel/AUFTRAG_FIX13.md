@@ -48,3 +48,22 @@ Die Funde stehen in `spiel/RED5_FUNDE.md`, je mit Ursache, „Wo noch“ und Vor
 **Nachbar:** S4c baut gleichzeitig RETTUNG (`Notfall/`, Verschüttete, Spaltensturz, Festsitzen). Diese Dateien nur nach Absprache anfassen.
 
 **Bericht je Teil:** `spiel/BERICHT_FIX13_A.md` und so weiter, mit einer Tabelle: Nummer, behoben oder war schon behoben, was der Spieler jetzt sieht, wo noch gefunden, Prüfung.
+
+## Teil C, was dazukommt (Chat S6)
+
+SPIELTEST-2 Teil D ist geprüft und angenommen, beide Fragen wie vorgeschlagen.
+
+**Reihenfolge:** zuerst Laden und Speichern (17, 18, 42, 43, 44, 114 bis 118, 129), dann kaputte Dateien und Meldungen (20, 73, 74, 130 bis 132), dann Planen und Packen (24, 40, 86, 90, 95, 97, 99, 112), dann was falsch oder gar nicht dasteht (der Rest).
+
+- **24, 43 und 90 sind dieselbe Ursache:** Ansehen ändert etwas. Regel für alle Seiten: Blättern, Ansehen und Zurück ändern nie etwas, erst Bestätigen. Alle Seiten danach durchsehen.
+- **18:** Offene Fragen speichern, statt den Tag neu zu rechnen.
+- **83:** Ein Wort fürs Wetter in Kopf, Satz und Vorschau. In der Vorschau steht heute „schlecht“, sobald Wolken da sind. Wolken allein sind nicht schlecht.
+- **102:** Nur Bedingungen nachtragen, keine Sätze neu schreiben, das macht der Textchat. 119 und 120 ebenso nur, was das Programm angeht. Englische Lagernamen liefert G1 (KARTEN-S 6).
+- **123:** Je Gruppe entscheiden: anschließen, wenn der Spieler es wissen muss, sonst streichen. Liste in den Bericht.
+- **124:** Die Zeile für Tragtiere bei der einzelnen Tour weglassen.
+
+Die Seite „Wo und wann“ und die Seiten der Expedition gehören S4e, bis er abgegeben hat.
+
+## Teil B, Nachträge aus SPIELTEST-2 D (Chat S4e)
+
+Der Zeitplan einer Expedition rechnet noch mit der Ausdauer ohne Alter. Und trifft auf einer Expedition eine Lawine Leute, die der Spieler nicht begleitet, fehlt im Bericht der Satz dazu, weil der Kern sich nicht merkt, wer vorn ging.
