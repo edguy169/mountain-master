@@ -30,7 +30,7 @@ public sealed partial class Fernblick
         _kraft = _g.Bausteine.Select(_r.BrauchtKraft).ToArray(); _duenn = _g.Bausteine.Select(_r.DuennesEis).ToArray();
         _droht = new byte[_g.N]; var gipfel = _g.Gipfel.Select(o => _g.Orte[o].Feld).ToHashSet();
         for (int f = 0; f < _g.N; f++)
-            _droht[f] = (byte)((_g.LawinenRichtung[f] != 0 || _g.Serac[f] > 0 || _g.Stein[f] > 0 || _g.WechteMittel[f] > 0 || _g.WechteGross[f] > 0 ? VonOben : 0) | (_g.LawinenHang[f] != 0 ? Loest : 0) | (_gef.Spalten(f) > 0 ? Spalten : 0) | (_g.Wechte[f] > 0 ? Wechte : 0) | (_g.Grat[f] != 0 || gipfel.Contains(f) ? Blitz : 0));
+            _droht[f] = (byte)((_g.LawinenRichtung[f] != 0 || _g.Serac[f] > 0 || _g.Stein[f] > 0 || _g.WechteMittel[f] > 0 || _g.WechteGross[f] > 0 || _g.Steil[f] >= _gr.Klein.ReisstAbGrad && _gef.Kleine.Kommt(f) ? VonOben : 0) | (_g.LawinenHang[f] != 0 ? Loest : 0) | (_gef.Spalten(f) > 0 ? Spalten : 0) | (_g.Wechte[f] > 0 ? Wechte : 0) | (_g.Grat[f] != 0 || gipfel.Contains(f) ? Blitz : 0));
         var t = _u.Treffer; for (int i = 0; i < 256; i++) (_serac[i], _wechteMittel[i], _wechteGross[i]) = (t.Serac(i), t.WechteVonOben(i, false), t.WechteVonOben(i, true));
         _stein = t.Stein(); _lawTot = t.LawineTot(false, 0, null); _lawTotWand = t.LawineTot(true, 0, null); _lawSchwer = _gr.Mitgerissen.Schwer / (1 - _gr.Mitgerissen.Tot);
         for (int i = 1; i < 8; i++) (_spalte[i], _spaltePartner[i]) = (t.Spalte(i), t.SpaltePartner(i));
@@ -235,7 +235,7 @@ public sealed partial class Fernblick
         {
             Span<Spurstand> spur = m.N <= 64 ? stackalloc Spurstand[m.N] : new Spurstand[m.N]; spur.Clear(); if (spurDa) for (int i = 0; i < m.N; i++) if (l[i].Tief != Schneestufe.Keiner || (_droht[m.Feld[i]] & Spalten) != 0) spur[i] = _welt.Spuren.Stand(m.Feld[i], tag, uhr);
             double t = 0; for (int i = 0; i < n; i++) { last[i] = LastAnteil(k[i], m, l); if (last[i] > _r.LastHoechstens + 1e-9) return null; t = Math.Max(t, Gehzeit(k[i], m, l, gang, spur, last[i])); }
-            var wie = Wie(Seilart.Gesichert, abwaerts, gang, false); return Fertig(seil, k, m, l, wie, false, tag, uhr, t, 0, 1, null, 0, last, default, spur);
+            var wie = Wie(Seilart.Gesichert, abwaerts, gang, false); if (WieWeit(k, m, tag, uhr) is > Abstand.Zusammen and var ab) { wie = wie with { Abstand = ab }; t += _u.AbstandKostet(st, ab, n, t); } return Fertig(seil, k, m, l, wie, false, tag, uhr, t, 0, 1, null, 0, last, default, spur);
         }
         // ---- Klettern
         Geraet? sg = Beste(k, Teil.Seil), fs = Beste(k, Teil.Felssicherung), eg = Beste(k, Teil.Eisgeraete); bool nach = nachziehen && Beste(k, Teil.Nachzug) is not null;

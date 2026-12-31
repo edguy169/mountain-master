@@ -53,7 +53,7 @@ public sealed partial class Bergtour
             if (st.Pendel is { Zurueck: false } && !wie.AmFixseil && seil.Lauf.Versuche == 0 && ReferenceEquals(seil, g.Seile[0])) Melde(g, "berg.pendel");
             var e = b.Abseilen ? _u.SeileAb(koerper, st, tag, uhr, _w) : _u.Versuche(koerper, st, wie, tag, uhr, _w, seil.Lauf, g.Stelle); if (Regie is not null) e = MitRegie(g, st, e, seil.Fehlversuche);
             if (e.Ausgang == Ausgang.NichtMoeglich) { halt = true; g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; dauer = Math.Max(dauer, .1); continue; }
-            double stunden = e.Stunden; dauer = Math.Max(dauer, stunden);
+            double stunden = e.Stunden; dauer = Math.Max(dauer, stunden); MerkeLawine(g, e);
             Schreibe(g, st, l, wie, b.Abseilen, e, stunden); Trage(g, l, e.Stuecke, danach);
             if (e.Haken > 0) g.Haken += e.Haken; if (st.Klettern) Erzaehle(g, st, seil, l, b, e, ohneSeil);
             switch (e.Ausgang)
@@ -106,6 +106,12 @@ public sealed partial class Bergtour
         return h < b.Stunden ? Math.Max(.5, h) : null;
     }
 
+    /// <summary>Was die Lawine angerichtet hat, steht im Verlauf (LAWINEN L5 Punkt 8).</summary>
+    private void MerkeLawine(Berggruppe g, Ergebnis e)
+    {
+        if (e.Lawine is not { } l) return; var (tag, uhr) = Vorausschau.Zeit(g.Jetzt.AddHours(e.Stunden)); Verlauf.Lawinen.Add(new Tourlawine(tag, uhr, l, g.Gewarnt.Where(w => g.Leute.Any(x => x.Nummer == w)).ToArray()));
+    }
+
     private void Schreibe(Berggruppe g, Stelle st, IReadOnlyList<Mitglied> l, Vorgehen wie, bool abseilen, Ergebnis e, double stunden)
     {
         var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); bool da = e.Ausgang == Ausgang.Geschafft; double hoch = 0; foreach (var s in e.Stuecke) hoch = Math.Max(hoch, Math.Max(s.HoeheVon, s.HoeheBis));
@@ -154,16 +160,16 @@ public sealed partial class Bergtour
             string? was = u.Ursache switch
             {
                 Unfallursache.Sturz => u.Folge == Unfallfolge.Tot && !u.Gehalten ? "berg.absturz" : u.Hergang == Hergang.WechteBricht ? "berg.wechte_bricht" : u.Hergang == Hergang.FixseilReisst ? "berg.fixseil_reisst" : u.Hergang == Hergang.HakenReisst ? "berg.haken_reisst" : u.Hergang == Hergang.PendelAngeschlagen ? "berg.pendel_angeschlagen" : u.Folge == Unfallfolge.Heil ? "berg.beinahe" : "berg.sturz", Unfallursache.Steinschlag => u.Folge == Unfallfolge.Heil ? "berg.steinschlag" : "berg.stein_trifft",
-                Unfallursache.Eisschlag => u.Folge == Unfallfolge.Heil ? "berg.eisschlag" : "berg.eis_trifft", Unfallursache.Lawine => "berg.lawine_trifft", Unfallursache.Spalte => "berg.in_der_spalte", _ => "berg.blitz",
+                Unfallursache.Eisschlag => u.Folge == Unfallfolge.Heil ? "berg.eisschlag" : "berg.eis_trifft", Unfallursache.Lawine => u.Klein ? "berg.kleine_lawine_trifft" : "berg.lawine_trifft", Unfallursache.Spalte => "berg.in_der_spalte", _ => "berg.blitz",
             };
             Melde(g, was, was is "berg.steinschlag" or "berg.eisschlag" ? null : new[] { m.Nummer });
             Verunglueckt?.Invoke(g, m, u); if (u.Von is { } von) danach.Add(() => SteinVon?.Invoke(this, g, m, von));
             // Wie er nach einer Lawine liegt und wer ihn herausholt (P72)
             if (u.Lage is Verschuettung.Obenauf or Verschuettung.Teilweise && m.Lebt) Melde(g, "berg.lawine_obenauf", new[] { m.Nummer });
             else if (u.Lage is Verschuettung.Flach or Verschuettung.Tief) { Melde(g, "berg.verschuettet", new[] { m.Nummer }); if (u.Retter is { } retter) { Melde(g, "berg.graben"); if (m.Lebt) Melde(g, "berg.ausgegraben", new[] { retter, m.Nummer }); } }
-            if (u.Ursache is Unfallursache.Lawine or Unfallursache.Steinschlag or Unfallursache.Eisschlag or Unfallursache.Spalte) foreach (var l in g.Leute) if (l.Karte is { } ka) { g.KartenNeu = true; ka.Passiert(g.Naechste.Glieder.Select(x => x.Feld).ToArray(), Wetter.TagNr(DateOnly.FromDateTime(g.Jetzt)), u.Ursache switch { Unfallursache.Lawine => Abgang.Lawine, Unfallursache.Steinschlag => Abgang.Steinschlag, Unfallursache.Spalte => Abgang.Spalte, _ => Abgang.Serac }, _welt.Regeln); }
+            if (!u.Klein && u.Ursache is Unfallursache.Lawine or Unfallursache.Steinschlag or Unfallursache.Eisschlag or Unfallursache.Spalte) foreach (var l in g.Leute) if (l.Karte is { } ka) { g.KartenNeu = true; ka.Passiert(g.Naechste.Glieder.Select(x => x.Feld).ToArray(), Wetter.TagNr(DateOnly.FromDateTime(g.Jetzt)), u.Ursache switch { Unfallursache.Lawine => Abgang.Lawine, Unfallursache.Steinschlag => Abgang.Steinschlag, Unfallursache.Spalte => Abgang.Spalte, _ => Abgang.Serac }, _welt.Regeln); }
             // Beinahe-Unfall: jeder gehaltene Sturz und alles, was auf dem eigenen Feld herunterkommt und einen nicht verletzt (P170)
-            if (u.Folge == Unfallfolge.Heil && m.Lebt) danach.Add(() => Erlebe(g, m, Erlebnis.BeinaheAbgestuerzt));
+            if (u.Folge == Unfallfolge.Heil && m.Lebt) danach.Add(() => Erlebe(g, m, u.Klein ? Erlebnis.GefaehrlicheStelle : Erlebnis.BeinaheAbgestuerzt));
             if (u.InDerSpalte && m.Lebt) danach.Add(() => AusDerSpalte(g, m, u));
         }
         // Der Sturz, der am schlimmsten ausging, steht mit seiner Ursache im Verlauf (Merkliste 36)
@@ -256,7 +262,7 @@ public sealed partial class Bergtour
             double h = Math.Min(stunden, Math.Max(.05, bis)); bool schlaf = lager && h >= 3 && (nachts || stunden <= 12); if (!schlaf) h = Math.Min(h, 4); else if (h > 8.5) h -= 8;       // erst wach, dann acht Stunden Schlaf bis zum Morgen
             if (schlaf && Math.Min(stunden, Math.Max(.05, bis)) > 8.5) schlaf = false;
             if (lager && bauen > 0 && !g.Gebaut) { g.Gebaut = true; if (V.Bettbohrhaken(feld, was) is > 0 and var bohr) BohreStand(leute, feld, bohr); h = Math.Min(stunden, bauen); Arbeiten(g, leute, h, Um(feld, g.Jetzt)); Vor(g, h); stunden -= h; continue; }
-            var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); var e = _u.Warte(leute.Select(l => l.Geher).ToArray(), feld, tag, uhr, h, _w, schlaf && nachts ? l => l.Koerper.WachtRechtzeitigAuf : null); if (Regie is not null) e = MitRegie(g, g.Naechste, e, 0); var u = Um(feld, g.Jetzt, nass); var danach = new List<Action>(); bool fest = lager && !basis && FestStunden(g, stunden) > stunden - .5;
+            var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); var e = _u.Warte(leute.Select(l => l.Geher).ToArray(), feld, tag, uhr, h, _w, schlaf && nachts ? l => l.Koerper.WachtRechtzeitigAuf : null); if (Regie is not null) e = MitRegie(g, g.Naechste, e, 0); if (!_untenHerum) MerkeLawine(g, e); var u = Um(feld, g.Jetzt, nass); var danach = new List<Action>(); bool fest = lager && !basis && FestStunden(g, stunden) > stunden - .5;
             for (int i = 0; i < leute.Count; i++)
             {
                 var l = leute[i]; int vorher = Verletzt(l.Koerper); if (!_untenHerum) foreach (var x in e.Stuecke[i].Unfaelle) _k.Verunglueckt(l.Koerper, x, _w, Meldungen, l.Geher.Ausstattung.Hat(Bewegung.Teil.Helm));
@@ -296,7 +302,7 @@ public sealed partial class Bergtour
     /// <summary>Die Uhr geht weiter. Um sechs Uhr früh ist der Tag davor zu Ende: Hunger, Heilung, Anpassung, Verfassung.</summary>
     private void Vor(Berggruppe g, double stunden)
     {
-        g.Jetzt = g.Jetzt.AddHours(stunden);
+        var von = g.Jetzt; g.Jetzt = g.Jetzt.AddHours(stunden); BemerktKleine(g, von, stunden);
         while (g.Jetzt >= g.TagFertig.AddDays(2).ToDateTime(new TimeOnly(6, 0)))
         {
             g.TagFertig = g.TagFertig.AddDays(1); double hoehe = _g.Z[g.Feld]; bool sturm = V.Lage(g.Feld, g.Jetzt).Sturm, allein = g.Lebende.Count() == 1;

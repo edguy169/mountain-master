@@ -62,7 +62,7 @@ public static class Fix4Tests
         // P101: Einzeln queren dauert länger, dafür erwischt es höchstens einen, und der andere kann graben. Die Chance ist zu zweit also weniger als halb so groß
         var u = Mit(BewegungHilfe.Welt(Ort.Eiger, 1966, 1), o => { o["lawine"]!["von_selbst_je_tag"] = new JsonArray(.01, .01, .01, .01); o["lawine"]!["schnee_ab_cm"] = 0; }); var g = u.Rechnung.G;
         int f = Feld(g, i => g.LawinenRichtung[i] != 0 && g.LawinenWand[i] == 0 && g.Lawinen[0][i] > 0 && Math.Max(g.Fels[i], g.Eis[i]) <= 2); var st = An(g, f, 100, 0); var l = Leute(2, 5, u.Welt.Jahr); var tag = new DateOnly(1966, 2, 10);
-        double Je(bool einzeln) => u.Droht(l, st, new Vorgehen { Einzeln = einzeln }, tag, 10, 1)[0].Lawine; double zusammen = Je(false); Ist.Wahr(zusammen > 0, "dort gehen Lawinen ab"); Ist.Wahr(Je(true) / zusammen is > .3 and < .5, $"einzeln weniger als halb so oft ({Je(true) / zusammen:0.00})");
+        double Je(bool einzeln) => u.Droht(l, st, new Vorgehen { Abstand = einzeln ? Abstand.Einzeln : Abstand.Zusammen }, tag, 10, 1)[0].Lawine; double zusammen = Je(false); Ist.Wahr(zusammen > 0, "dort gehen Lawinen ab"); Ist.Wahr(Je(true) / zusammen is > .3 and < .5, $"einzeln weniger als halb so oft ({Je(true) / zusammen:0.00})");
     }
 
     [Pruefung("gegend")]

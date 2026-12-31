@@ -340,6 +340,9 @@ public sealed partial class Bergtour
         if (e.Umgestimmt && fuehrer is not null) for (int k = 0; k < mit.Length; k++) if (e.Wuensche[k].Nr == e.Plan) { Melde(g, "berg.fuehrer_umgestimmt", new[] { fuehrer.Nummer, ps[k].Nummer }); break; }
         // P94: Weitergehen oder umkehren. ANNAHME: Nur wenn sie sich darüber nicht einig sind
         if (!g.Abwaerts && SchwererTag is not null && Enumerable.Range(0, mit.Length).Select(k => ms[k][e.Wuensche[k].Nr].ZumZiel).Distinct().Count() > 1) SchwererTag(g, Tourlage.WeiterOderUmkehren);
+        // Wer wegen eines Hangs vor ihnen nicht weiterwollte, hat gewarnt, falls doch gegangen wird (LAWINEN L5 Punkt 8)
+        g.Gewarnt = Array.Empty<int>(); if (n > 1 && b.Wahlen.Count > e.Plan && b.Wahlen[e.Plan].Was is Was.Weiter or Was.Schnell or Was.Haken or Was.Umweg or Was.Flasche or Was.Abstieg)
+            g.Gewarnt = Enumerable.Range(0, mit.Length).Where(k => e.Wuensche[k].Nr is var w && w != e.Plan && w < b.Wahlen.Count && b.Wahlen[w].Was is Was.Umkehren or Was.Warten or Was.Biwak or Was.Pause && LawineVoraus(new[] { b.Leute[mit[k]] }, g.Weg, g.Stelle, Math.Min(g.Weg.Stellen.Count, g.Stelle + 20), g.Jetzt) >= E.R.KleinsteChance).Select(k => ps[k].Nummer).ToArray();
         LetzterBeschluss = e; Nachgesehen?.Invoke(new Beratung(g, b.Lage, ps, ms, gr, e));
 
         Entscheidung.Gruppenteil Teil(IReadOnlyList<int> wer, bool weiter)

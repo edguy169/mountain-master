@@ -13087,6 +13087,68 @@
      "fremd"
     ]
    }
+  },
+  {
+   "nr": 526,
+   "regel": [
+    "P101"
+   ],
+   "wo": "Am Berg",
+   "wann": "Eine kleine Lawine geht über ihn hinweg und begräbt ihn nicht (P101)",
+   "auswahl": [
+    "weiter",
+    "umkehren"
+   ],
+   "beispiel": "Schnee läuft über dich, und dann ist es wieder still",
+   "kennung": "berg.kleine_lawine_trifft",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 527,
+   "regel": [
+    "P101"
+   ],
+   "wo": "Am Berg",
+   "wann": "In Sichtweite rutscht eine kleine Lawine den Hang hinunter (P101)",
+   "auswahl": [
+    "weiter",
+    "warten"
+   ],
+   "beispiel": "Drüben rutscht eine kleine Lawine ab",
+   "kennung": "berg.kleine_lawine_gesehen",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 528,
+   "regel": [
+    "P101"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ganz in der Nähe rutscht eine kleine Lawine ab, zu hören und nicht zu sehen (P101)",
+   "auswahl": [
+    "weiter",
+    "warten"
+   ],
+   "beispiel": "Es rauscht ganz in der Nähe, zu sehen ist nichts",
+   "kennung": "berg.kleine_lawine_gehoert",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
   }
  ]
 }

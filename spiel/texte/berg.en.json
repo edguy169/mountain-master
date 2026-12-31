@@ -2981,5 +2981,23 @@
   "1": "The bad piece is out, a new one is in. Now one can hang on it without saying one's prayers.",
   "2": "You have replaced the worn length. The old one goes over the edge, and nobody is sorry.",
   "3": "New knots, a new anchor. The rope can be trusted again, as far as a rope can."
+ },
+ "berg.kleine_lawine_trifft": {
+  "1": {"person": "du", "text": "A small slide of snow runs over you. When it stops, there is snow down your neck and your heart is pounding."},
+  "2": {"person": "du", "text": "Snow pours down on you for a few seconds. Then it is over, and you are still standing there."},
+  "3": {"person": "du", "text": "You duck and let the snow run over you. Nothing hurts. You need a moment anyway."},
+  "4": {"person": "er", "text": "A small slide of snow runs over {wer}. {wer} is still there and shakes it off."},
+  "5": {"person": "er", "text": "For a moment you cannot see {wer} for all the snow. Then {wer} coughs and waves."},
+  "6": {"person": "er", "text": "{wer} gets a load of snow from above, wipes it off and says nothing for a while."}
+ },
+ "berg.kleine_lawine_gesehen": {
+  "1": "A small avalanche slides down a slope in sight of you.",
+  "2": "Over there a little snow comes loose and runs down a gully.",
+  "3": "You watch a small avalanche run out below the rocks. It takes only a few seconds."
+ },
+ "berg.kleine_lawine_gehoert": {
+  "1": "Somewhere close by, snow slides down a slope. You hear it, but you cannot see it.",
+  "2": "It hisses nearby, like sand on a tin roof. A small avalanche, somewhere out of sight.",
+  "3": "You hear snow running down a gully, not far away. Then it is quiet again."
  }
 }

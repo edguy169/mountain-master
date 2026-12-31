@@ -105,6 +105,8 @@ public sealed class Berggruppe
     internal DateOnly TagFertig;                 // dieser Tag ist abgerechnet
     internal int Warten;                         // so oft hintereinander gewartet
     internal bool UmkehrGefragt;
+    /// <summary>Wer vor diesem Stück wegen eines Lawinenhangs lieber gewartet hätte oder umgekehrt wäre (LAWINEN L5 Punkt 8).</summary>
+    public int[] Gewarnt { get; internal set; } = Array.Empty<int>();
     /// <summary>Wievielmal so lang wie das reine Klettern sie beim Losgehen bis oben gerechnet haben, mit Rasten und Nächten. 0 heißt, es gibt keinen Plan.</summary>
     internal double PlanMal; internal bool ZuLangsam, WetterGewarnt;
     internal int Zusammengebrochen;              // so oft hintereinander ging gar nichts mehr
@@ -157,7 +159,7 @@ public sealed class Berggruppe
 
     // ---- Fürs Erzählen (S4.4b) ----
     /// <summary>Siehe <see cref="Bergtour.Gedacht"/>.</summary>
-    internal int[]? Gedacht; internal int GedachtAn = -1, SackgasseAn = -1; internal bool KeinZurueck, SpurWeg;
+    internal int[]? Gedacht; internal int GedachtAn = -1, SackgasseAn = -1; internal bool KeinZurueck, SpurWeg; internal int KleineTag, KleineZahl;          // so viele kleine Lawinen haben sie an diesem Tag schon bemerkt (LAWINEN L4)
     /// <summary>Wieder am Ausgangspunkt, dann steht hier dessen Feld, sonst -1.</summary>
     internal int Daheim = -1;
     /// <summary>Hier steht ihre Schneehöhle, und hier hat es mit einer nicht geklappt, sonst -1.</summary>

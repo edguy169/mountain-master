@@ -5,7 +5,7 @@ using MountainMaster.Kern.Welt;
 namespace MountainMaster.Kern.Gefahren;
 
 /// <summary>Was von oben kommen oder einschlagen kann. Die Reihenfolge legt auch die festen Würfe fest.</summary>
-public enum Einschlag : byte { Lawine, Serac, Stein, WechteMittel, WechteGross, Blitz }
+public enum Einschlag : byte { Lawine, Serac, Stein, WechteMittel, WechteGross, Blitz, Klein }
 /// <summary>Die Gefahren, bei denen gutes Einschätzen auch mitten darin etwas hilft, in dieser Reihenfolge in den Daten und auf der Expedition.</summary>
 public enum Gefahrensorte : byte { Sturz, Stein, Eis, Lawine }
 
@@ -15,6 +15,11 @@ public enum Gefahrensorte : byte { Sturz, Stein, Eis, Lawine }
 /// <param name="Wechte">Chance je 100 m, dass die Wechte unter dem Vordersten bricht, wenn er sie nicht erkennt.</param>
 public readonly record struct Gefahrenwerte(double Lawine, double Serac, double Stein, double WechteMittel, double WechteGross, double Blitz, double LawineLoesen, double Spalte, double Wechte)
 {
+    /// <summary>So viele kleine Lawinen laufen je Stunde über das Feld (LAWINEN L4). Sie sind nur für den schlimm, der im Steilen ungesichert ist.</summary>
+    public double Klein { get; init; }
+    /// <summary>Die Stufe, von der von oben am meisten droht, und die des Hangs, in dem man steht (LAWINEN L5).</summary>
+    public Lawinenstufe StufeOben { get; init; }
+    public Lawinenstufe StufeHier { get; init; }
     /// <summary>Chance je Stunde, dass dort irgendetwas trifft.</summary>
     public double JeStunde => Lawine + Serac + Stein + WechteMittel + WechteGross + Blitz;
     public double Von(Einschlag e) => e switch { Einschlag.Lawine => Lawine, Einschlag.Serac => Serac, Einschlag.Stein => Stein, Einschlag.WechteMittel => WechteMittel, Einschlag.WechteGross => WechteGross, _ => Blitz };
@@ -31,6 +36,7 @@ public sealed class Gefahrenlage
     public Kletternde Kletternde { get; }
     /// <summary>Wohin die Lawine eines Hangs läuft.</summary>
     public Lawinenhaenge Haenge { get; }
+    public KleineLawinen Kleine { get; }
     private readonly Stellenrechnung _s;
     private readonly Verhaeltnisse _v;
     private readonly Gelaende _g;
@@ -40,7 +46,7 @@ public sealed class Gefahrenlage
 
     public Gefahrenlage(Stellenrechnung s, Gefahrenregeln r)
     {
-        _s = s; _v = s.V; _g = s.G; _welt = _v.Welt; R = r; Wechten = new Wechten(_v, r); Kletternde = new Kletternde(_g, r); Haenge = new Lawinenhaenge(_g, r);
+        _s = s; _v = s.V; _g = s.G; _welt = _v.Welt; R = r; Wechten = new Wechten(_v, r); Kletternde = new Kletternde(_g, r); Haenge = new Lawinenhaenge(_g, r); Kleine = new KleineLawinen(_g, r, _v);
         _wurf = new FesterWurf($"{_welt.Wetter.Saat}|gefahr"); _wann = new FesterWurf($"{_welt.Wetter.Saat}|gefahr wann"); _woher = new FesterWurf($"{_welt.Wetter.Saat}|gefahr woher");
         _gipfel = new bool[_g.N];
         foreach (int o in _g.Gipfel) if (_g.Orte[o].Feld >= 0) _gipfel[_g.Orte[o].Feld] = true;
@@ -56,10 +62,11 @@ public sealed class Gefahrenlage
         var w = _v.Um(f, tag, uhr); (tag, uhr) = Verhaeltnisse.Zeit(tag, uhr);
         var (mittel, gross) = _g.WechteMittel[f] > 0 || _g.WechteGross[f] > 0 ? Wechten.BrichtJeTag(f, tag, uhr) : default;
         int haengt = _g.Wechte[f] > 0 ? Wechten.Haengt(f, tag) : 0;
+        double lawine = LawinenJeTag(f, tag, uhr, out var oben), loesen = LoestAus(f, tag, uhr, 100, false, out var hier);
         return new Gefahrenwerte(
-            LawinenJeTag(f, tag, uhr) / 24 * SchneeSchmelze(f, w, tag, uhr), _g.Serac[f] * R.SeracKarte / 24 * EisSchmelze(f, w, tag, uhr), Math.Min(1, Stein(f, w, tag, uhr) * (vonOben && _g.Stein[f] > 0 && Kletternde.Ueber(f, tag, uhr, wer, beginn) ? R.ObenMal : 1)), mittel * _g.WechteMittel[f] / 24, gross * _g.WechteGross[f] / 24,
+            lawine / 24 * SchneeSchmelze(f, w, tag, uhr), _g.Serac[f] * R.SeracKarte / 24 * EisSchmelze(f, w, tag, uhr), Math.Min(1, Stein(f, w, tag, uhr) * (vonOben && _g.Stein[f] > 0 && Kletternde.Ueber(f, tag, uhr, wer, beginn) ? R.ObenMal : 1)), mittel * _g.WechteMittel[f] / 24, gross * _g.WechteGross[f] / 24,
             w.Gewitter && (_g.Grat[f] != 0 || _gipfel[f]) ? _s.R.BlitzJeStunde : 0,
-            LoestAus(f, tag, uhr, 100, false), SpalteJe100(f, w, tag, uhr, 0, false), haengt == 0 ? 0 : R.Wechte(haengt, Wechten.Zustand(f, tag, uhr), false));
+            loesen, SpalteJe100(f, w, tag, uhr, 0, false), haengt == 0 ? 0 : R.Wechte(haengt, Wechten.Zustand(f, tag, uhr), false)) { Klein = _g.Steil[f] >= R.Klein.ReisstAbGrad ? Kleine.JeStunde(f, tag, uhr) : 0, StufeOben = oben, StufeHier = hier };
     }
 
     /// <summary>Liegt an dieser Stelle Schnee, der abgehen kann?</summary>
@@ -69,13 +76,15 @@ public sealed class Gefahrenlage
     /// Wie viele Lawinen je Tag von selbst über dieses Feld gehen. Die Karte sagt je Stufe, wie viele Hänge es treffen, und aus welchen Richtungen sie kommen.
     /// ANNAHME: Die Hänge verteilen sich gleich auf diese Richtungen und haben den Schnee der Höhenstufe des Felds. Nur für Hänge, die schon abgegangen sind, zählt ihr eigener Schnee.
     /// </summary>
-    public double LawinenJeTag(int f, DateOnly tag, double uhr)
+    public double LawinenJeTag(int f, DateOnly tag, double uhr) => LawinenJeTag(f, tag, uhr, out _);
+    /// <param name="am">Die Stufe, von der dort am meisten droht.</param>
+    private double LawinenJeTag(int f, DateOnly tag, double uhr, out Lawinenstufe am)
     {
-        byte maske = _g.LawinenRichtung[f];
+        byte maske = _g.LawinenRichtung[f]; am = 0; double meist = 0;
         if (maske == 0) return 0;
         var schnee = _v.Schnee(tag, uhr); int stufe = _welt.Schnee.Hoehenstufe(_g.Z[f]), n = BitOperations.PopCount(maske); double p = 0;
         for (int d = 0; d < 8; d++)
-            if ((maske >> d & 1) != 0) { double neu = schnee.Neuschnee(stufe, d); if (Schnee(f, neu, tag)) { var l = _welt.Schnee.LawinenstufeBei(neu); p += (double)_g.Lawinen[(int)l][f] / n * R.VonSelbst(l) * schnee.SonneMal(stufe, d); } }
+            if ((maske >> d & 1) != 0) { double neu = schnee.Neuschnee(stufe, d); if (Schnee(f, neu, tag)) { var l = _welt.Schnee.LawinenstufeBei(neu); double c = (double)_g.Lawinen[(int)l][f] / n * R.VonSelbst(l) * schnee.SonneMal(stufe, d); p += c; if (c > meist) (meist, am) = (c, l); } }
         foreach (uint h in LeereUeber(f))
         {
             // Dieser Hang ist abgegangen und ruhig, bis neuer Schnee kommt. Sein Anteil geht ab, und dazu kommt, was er mit dem Schnee von jetzt noch hergibt
@@ -120,11 +129,12 @@ public sealed class Gefahrenlage
     }
 
     /// <summary>Chance, dass man in diesem Feld selbst eine Lawine auslöst, für so viele Meter Weg.</summary>
-    public double LoestAus(int f, DateOnly tag, double uhr, double meter, bool schnell)
+    public double LoestAus(int f, DateOnly tag, double uhr, double meter, bool schnell) => LoestAus(f, tag, uhr, meter, schnell, out _);
+    internal double LoestAus(int f, DateOnly tag, double uhr, double meter, bool schnell, out Lawinenstufe stufe)
     {
-        if (_g.LawinenHang[f] == 0) return 0;
+        stufe = 0; if (_g.LawinenHang[f] == 0) return 0;
         var schnee = _v.Schnee(tag, uhr); double neu = schnee.Neuschnee(f);
-        return Schnee(f, neu, tag) ? R.LoestAus(_welt.Schnee.LawinenstufeBei(neu), _g.Steil[f], meter, schnell) * schnee.SonneMal(f) : 0;
+        stufe = _welt.Schnee.LawinenstufeBei(neu); return Schnee(f, neu, tag) ? R.LoestAus(stufe, _g.Steil[f], meter, schnell) * schnee.SonneMal(f) : 0;
     }
 
     private double Stein(int f, Wetterlage w, DateOnly tag, double uhr) => _g.Stein[f] <= 0 ? 0 : _g.Stein[f] * R.SteinKarte * SteinSchmelze(f, w, tag, uhr);
@@ -299,7 +309,7 @@ public sealed class Gefahrenlage
         bool lawine = (u & Gefahrenart.Lawine) == 0, wechte = (e.Wechte > 0 || e.WechteMittel > 0 || e.WechteGross > 0) && SiehtWechte(wer, f, tag, w.SchlechteSicht);
         return e with
         {
-            Lawine = lawine ? e.Lawine : 0, LawineLoesen = lawine ? e.LawineLoesen : 0, Stein = (u & Gefahrenart.Steinschlag) == 0 ? e.Stein : 0, Serac = (u & Gefahrenart.Serac) == 0 ? e.Serac : 0,
+            Lawine = lawine ? e.Lawine : 0, LawineLoesen = lawine ? e.LawineLoesen : 0, Klein = lawine ? e.Klein : 0, Stein = (u & Gefahrenart.Steinschlag) == 0 ? e.Stein : 0, Serac = (u & Gefahrenart.Serac) == 0 ? e.Serac : 0,
             Spalte = karte.Gefahr(f) == Wissensstufe.Grau || Spalten(f) == 0 ? 0 : SpalteJe100(f, w, tag, uhr, wer.Koennen(Faehigkeit.Risiko), false), Wechte = wechte ? e.Wechte * R.WechteErkannt : 0,
             WechteMittel = wechte ? e.WechteMittel : 0, WechteGross = wechte ? e.WechteGross : 0,
         };
@@ -317,7 +327,7 @@ public sealed class Gefahrenlage
         bool lawine = (u & Gefahrenart.Lawine) == 0;
         return e with
         {
-            Lawine = lawine ? e.Lawine : 0, LawineLoesen = lawine ? e.LawineLoesen : 0, Stein = (u & Gefahrenart.Steinschlag) == 0 ? e.Stein : 0, Serac = (u & Gefahrenart.Serac) == 0 ? e.Serac : 0,
+            Lawine = lawine ? e.Lawine : 0, LawineLoesen = lawine ? e.LawineLoesen : 0, Klein = lawine ? e.Klein : 0, Stein = (u & Gefahrenart.Steinschlag) == 0 ? e.Stein : 0, Serac = (u & Gefahrenart.Serac) == 0 ? e.Serac : 0,
             Spalte = !spalten || Spalten(f) == 0 ? 0 : SpalteJe100(f, w, tag, uhr, risiko, false), Wechte = wechte ? e.Wechte * R.WechteErkannt : 0, WechteMittel = wechte ? e.WechteMittel : 0, WechteGross = wechte ? e.WechteGross : 0,
         };
     }

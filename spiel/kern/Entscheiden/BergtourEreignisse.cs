@@ -96,6 +96,32 @@ public sealed partial class Bergtour
         if (lawine) Melde(g, "berg.lawine"); if (blitz) Melde(g, "berg.blitz_nah");
     }
 
+    /// <summary>
+    /// Kleine Lawinen in der Nähe (LAWINEN L4): Man sieht sie von dort, wo man steht, oder hört sie bis 1.500 m weit. Gemeldet werden höchstens zwei am Tag, bemerkt aber alle, und mit jeder erkennt er eher, dass die Hänge vor ihnen gefährlich sind (P101, frische Lawinen nebenan).
+    /// </summary>
+    private void BemerktKleine(Berggruppe g, DateTime von, double stunden)
+    {
+        if (Fern is not null || stunden <= 0 || _untenHerum || _u.Gefahren.Kleine is not { } kleine) return; int f = g.Feld; double bis = _u.Gefahren.R.Klein.HoertBisM; (double, double, double)? augen = null; int[]? voraus = null;
+        for (var t = von.Date; t < g.Jetzt; t = t.AddDays(1))
+        {
+            var tag = Vorausschau.Zeit(t).Item1; int nr = Wetter.TagNr(tag), i = 0;
+            foreach (var k in kleine.Tag(tag))
+            {
+                i++; var wann = t.AddHours(k.Uhr); if (wann <= von || wann > g.Jetzt) continue; bool trifft = k.Felder.Contains(f);          // was sie selbst trifft, steht schon da
+                bool nah = trifft || k.Felder.Any(x => { double dx = (double)_g.X[x] - _g.X[f], dy = (double)_g.Y[x] - _g.Y[f], dz = (double)_g.Z[x] - _g.Z[f]; return dx * dx + dy * dy + dz * dz <= bis * bis; });
+                augen ??= _welt.Sicht.AugenAuf(f); bool sieht = _welt.Wetter.FreieSicht(_welt.Zone, _g.Z[f], tag, k.Uhr) && k.Felder.Any(x => _welt.Sicht.Entfernung(augen.Value, x) is >= 0 and var weit && weit <= _welt.Regeln.SichtHoechstensM); if (!nah && !sieht) continue;
+                if (g.KleineTag != nr) (g.KleineTag, g.KleineZahl) = (nr, 0); if (!trifft && g.KleineZahl++ < _u.Gefahren.R.Klein.Meldungen) Melde(g, sieht ? "berg.kleine_lawine_gesehen" : "berg.kleine_lawine_gehoert");
+                voraus ??= g.Weg.Stellen.Skip(g.Stelle).SelectMany(s => s.Glieder).Select(x => x.Feld).Where(x => _g.LawinenHang[x] != 0 || _g.LawinenRichtung[x] != 0).Distinct().ToArray(); if (voraus.Length == 0) continue;
+                foreach (var l in g.Lebende) if (l.Karte is { } ka && new FesterWurf($"{_welt.Wetter.Saat}|kleine bemerkt|{l.Nummer}")[nr * 256L + i] < _welt.Regeln.Erkennt(l.Koerper.Koennen(Faehigkeit.Risiko))) 
+                    {
+                        // Nur die Lawinen fallen ihm auf, alles andere bleibt, wie er es wusste
+                        foreach (int x in voraus) if (ka.Gefahr(x) == Wissensstufe.Grau) ka.Lerne(x, Kern.Welt.Wissen.Packe(0, 1, false, Gefahrenart.Alle & ~Gefahrenart.Lawine)); else if ((ka.Uebersehen(x) & Gefahrenart.Lawine) != 0) ka.Lerne(x, Kern.Welt.Wissen.Packe(0, 1, false, ka.Uebersehen(x) & ~Gefahrenart.Lawine));
+                        g.KartenNeu = true;
+                    }
+            }
+        }
+    }
+
     /// <summary>Hier sind sie schon gegangen, aber von der eigenen Spur ist nichts mehr zu sehen (P58).</summary>
     private void SpurWeg(Berggruppe g, Stelle st)
     {

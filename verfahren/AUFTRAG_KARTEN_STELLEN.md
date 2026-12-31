@@ -47,4 +47,7 @@ Bericht als Abschnitt in `verfahren/berichte/KARTEN_STELLEN.md`.
 6. **Prüfen.** Je Karte die Kartenprüfungen und `lagepruefung`, dazu Bilder der Wand vorher und nachher für jede wichtige Route in Yosemite und fünf weitere Karten. Etappenblätter der geänderten Karten neu. `gerade_linien.py` am Ende noch einmal, übrig bleiben darf nur, was als gerade geprüft vermerkt ist oder im Bericht mit Grund steht.
 7. **Unsicher** steht im Bericht, nicht im Spiel. Eine Tabelle: Route, vorher und nachher seitliche Abweichung, Grundlage, sicher oder geschätzt.
 
+8. **Direttissima.** Das Spiel misst an der Linie, ob eine Wand schon eine Direttissima hat (`kern/Linien/Direttissima.cs`), falsche Linien vergeben sie also falsch. Heute gilt an der Großen Zinne die Comici-Route von 1933 als Direttissima, Hasse-Brandler von 1958 aber nicht. In Yosemite gelten Half Dome Direct Northwest Face, zwei am Lost Arrow, Steck-Salathé und West Face am Sentinel. Nach dem Berichtigen für alle Karten auflisten, welche Route gilt, und an jeder Wand mit Namen „Direttissima“ oder „Direct“ prüfen, ob es stimmt.
+9. `LagerTests.Packliste_fuer_echte_Wege` ist seit der neuen Yosemite-Karte rot (4283 statt 4287). Danach in Ordnung bringen.
+
 Yosemite wird erst danach geeicht. Bericht als Abschnitt in `verfahren/berichte/KARTEN_STELLEN.md`.

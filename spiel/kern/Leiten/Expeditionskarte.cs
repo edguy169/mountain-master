@@ -88,7 +88,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
         // Angeschlagene Stücke auf dem Weg: Reißt eines, gilt die Regel wie am Berg (P99), meist fängt der nächste Anker. ANNAHME: Ganz kaputte merkt man beim ersten Zug und ersetzt sie
         double riss = 0, rissTot = 0;
         if (!frei) for (int i = Lager[von]; i < Lager[von + 1]; i++) if (Hinauf.Stellen[i] is { Klettern: true } st && _v.U.Fixseile.Liegt(st)) foreach (var g in st.Glieder) foreach (var q in _v.U.Fixseile.An(st, tag).Where(q => q.Feld == g.Feld && q.Zustand == Geraetezustand.Angeschlagen)) { var aus = _v.U.Fixseile.Riss(wer[0].Geher, g.Feld, _v.U.Sicherung, _v.U.Rechnung, tag, 9); riss += q.Reisst(_v.U.Rechnung.R.Fixseil) * aus.Schlimm; rissTot += q.Reisst(_v.U.Rechnung.R.Fixseil) * aus.TotGesamt; }
-        return _heute[(von, flasche)] = new(Math.Max(.1, auf), Math.Max(.05, ab), 1 - heil, summe <= 0 ? .5 : Math.Clamp(tot / summe, 0, 1), wert, _g.Fels[f] == 0, (Unfallursache)u, auf <= 0 ? 0 : steil / auf, gefroren, ursache) { Hin = hinauf, Her = hinab, Klettert = auf <= 0 ? 0 : klettert / auf, KlettertAb = ab <= 0 ? 0 : klettertAb / ab, Seile = !frei, AbStelle = Lager[von], BisStelle = Lager[von + 1], Haken = haken, Pendel = pendel, Riss = riss, RissTot = riss <= 0 ? 0 : rissTot / riss };
+        return _heute[(von, flasche)] = new(Math.Max(.1, auf), Math.Max(.05, ab), 1 - heil, summe <= 0 ? .5 : Math.Clamp(tot / summe, 0, 1), wert, _g.Fels[f] == 0, (Unfallursache)u, auf <= 0 ? 0 : steil / auf, gefroren, ursache) { Hin = hinauf, Her = hinab, Klettert = auf <= 0 ? 0 : klettert / auf, KlettertAb = ab <= 0 ? 0 : klettertAb / ab, Seile = !frei, AbStelle = Lager[von], BisStelle = Lager[von + 1], Haken = haken, Pendel = pendel, Riss = riss, RissTot = riss <= 0 ? 0 : rissTot / riss, Lawinenstufe = ursache[(int)Unfallursache.Lawine] > 0 ? SchlimmsteLawine(ab0, hin, tag) : 0 };
     }
     /// <summary>Nur zum Messen (EICHEN-J Punkt 9): je Stelle Feld, Richtung und was dort droht. Ändert nichts.</summary>
     public Action<int, bool, double[]>? Sammle { get; set; }
@@ -130,6 +130,14 @@ public sealed class Expeditionskarte : IExpeditionsberg
             return (new(Math.Max(.1, z.Hinauf), Math.Max(.05, z.Hinunter), 1 - bilanz.Heil, bilanz.Summe <= 0 ? .5 : Math.Clamp(bilanz.Tot / bilanz.Summe, 0, 1), schwer, eisig, (Unfallursache)u, z.Hinauf <= 0 ? 0 : klettert / z.Hinauf, 0, bilanz.Ursache) { Hin = hin, Her = her, Schnell = true }, z);
         }
         finally { for (int i = 0; i < leute.Count; i++) leute[i].Koerper.Flasche = vorher[i]; }
+    }
+    public double Begleiter(Lawinenstufe stufe) => _v.U.Gefahren.R.Begleiter(stufe);
+    /// <summary>Welche Stufe eine Lawine dort hat, wo auf dieser Etappe die meiste Gefahr durch sie droht.</summary>
+    private Lawinenstufe SchlimmsteLawine(int ab0, IReadOnlyList<(double Std, Bedrohung? Droht)> hin, DateOnly tag)
+    {
+        int wo = -1; for (int i = 0; i < hin.Count; i++) if (hin[i].Droht is { Lawine: > 0 } d && (wo < 0 || d.Lawine > hin[wo].Droht!.Value.Lawine)) wo = i; if (wo < 0) return 0; var r = Lawinenstufe.Ruhig; double meist = 0;
+        foreach (var x in Hinauf.Stellen[ab0 + wo].Glieder) { var e = _v.U.Gefahren.Echt(x.Feld, tag, 9); double selbst = e.LawineLoesen * x.LaengeM / 100, oben = e.Lawine * hin[wo].Std * x.LaengeM / Math.Max(1, Hinauf.Stellen[ab0 + wo].LaengeM); if (selbst > meist) (meist, r) = (selbst, e.StufeHier); if (oben > meist) (meist, r) = (oben, e.StufeOben); }
+        return r;
     }
     public double Augen(Gefahrensorte was, double risiko) => _v.U.Gefahren.Augen(was, risiko);
     public double Sieht(double risiko) => _v.U.Gefahren.Sieht(risiko);

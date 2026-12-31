@@ -40,7 +40,7 @@ public static class BergtexteTests
     [Pruefung]
     public static void Jedes_Ereignis_am_Berg_steht_in_der_Liste_und_hat_Texte()
     {
-        Ist.Wahr(K.Value.Bericht.Ok && !K.Value.Bericht.Meldungen.Any(m => m.Datei.Contains("berg.")), "berg.en.json ist ohne Meldung geladen: " + K.Value.Bericht);
+        Ist.Wahr(K.Value.Bericht.Ok && !K.Value.Bericht.Meldungen.Any(m => m.Datei.Contains("berg.")), "berg.en.json ist ohne Meldung geladen: " + K.Value.Bericht + " " + string.Join("; ", K.Value.Bericht.Meldungen.Where(m => m.Datei.Contains("berg.")).Take(5)));
         Leer(Bergereignisse.Alle.Select(a => a.Kennung).Where(k => Berg.Fassungen(k).Count == 0), "Ereignisse aus Bergereignis.cs ohne Text");
         Leer(Bergereignisse.Alle.Select(a => a.Kennung).Where(k => !L.Value.ContainsKey(k)), "Ereignisse aus Bergereignis.cs, die in daten/ereignisliste.json fehlen");
         Leer(L.Value.Keys.Where(k => Berg.Fassungen(k).Count == 0), "Ereignisse aus daten/ereignisliste.json ohne Text");
