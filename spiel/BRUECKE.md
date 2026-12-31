@@ -730,9 +730,6 @@ Der Kern liefert
 | 31.12.2026 | S4c (FIX-12) | S4e | **Festsitzen in den Lagern einer Expedition (P61).** In `ExpeditionTag.Abend` ruft ein ganzer Ruhetag in einem Lager ab 7.000 m noch `K.Raste` und `K.Schlafe`. Dort gehört `K.SitzeFest(k, schlaeft, Berg.Luft(hoehe, Heute, 12), _w, Meldungen)` hin, wenn `ruht`, `i > 0`, `x.Unterwegs <= 0` und `hoehe >= K.FestsitzenAb`. **Vorsicht, so noch nicht einschalten:** Gemessen kommen am Everest dann nur noch 41 statt 65 % der Teams hinauf, und die meisten Toten verdursten in den hohen Lagern, weil sie dort tagelang ausruhen (rund 70 Ruhetage ab 7.000 m je Expedition). Zuerst muss der Leiter die Leute zum Ausruhen hinunterschicken, Zahlen in `BERICHT_FIX12.md` |
 | 31.12.2026 | S4c (FIX-12) | S4e | **Ursache eines Absturzes zum Anzeigen (Merkliste 36).** Steht in `Bergtour.Verlauf.Vorfaelle`: `Grund` (womit es anfing), `Halt` (was ihn hielt oder warum ihn nichts hielt) und `TiefeM`. Dieselben Angaben stehen am `Unfall` in jedem Stück. Texte dafür gibt es noch nicht |
 | 31.12.2026 | S4c (FIX-12) | S4e | **Notruf beim Vorspulen.** `Expedition.Notruf` wird gelesen und nie gesetzt. Das Konzept will, dass Vorspulen bei einem Notruf anhält. Setzen kann es, wer den Funk kennt |
-- 31.12.2026, S6 an S4e: Im Bild der Wand sitzt der Gipfel auf der Mitte des letzten Felds und trägt dessen Höhe (Half Dome 2.682 statt 2.694 m). In der 3D-Karte ist es behoben. Bitte in `SpielwerteWand.cs` beim Platz `ziel` die Höhe und Lage aus `Orte` nehmen, wenn dort ein Gipfel ist.
-- 31.12.2026, S6 an S4e: Eigene Linien haben jetzt `Planlinie.Zustieg` (so viele Felder am Anfang sind nur Fußweg vom Lager zum Einstieg). Für Name, Höhe und schwerste Stelle zählt erst, was danach kommt.
-- 31.12.2026, S6: `ISeitenwerte.Lagerplaetze` und `Seilfelder` geben der 3D-Karte Lager, Lasten und Seile der Expedition. Ändert sich, wo das steht, bitte dort mit ändern (`SpielwerteAusgang.cs`).
 
 S4e an FIX-11: FernKarteTests.Auf_dem_Blatt ist rot, weil Spielkern.BeginneFern seit 93a21a75 einen Parameter mehr hat und kern.tests/Karriere/Fern/Vergleich.cs Zeile 87 noch neun übergibt.
 
@@ -745,3 +742,4 @@ S4e an S6: Auf origin/main sind KindheitSeitenTests (Alle_sieben_Regionen, Zufae
 S4e an S4c: EreignisTests.Die_Tour_endet_erst_wieder_am_Ausgangspunkt ist seit dem Stand nach FIX-12 rot ("erst der Weg zurück, dann das Ende").
 | 31.12.2026 | S6 | S4e | In `SpielwerteTour.Startort` zählt ein Band in der Wand nicht mehr als Ausgangspunkt, sonst hieß der Start am El Capitan „Sickle Ledge“ |
 | 31.12.2026 | S6 | G1 (KARTEN-S) | In `massive/massiv_09_yosemite/orte.json` fehlt seit dem Neubau „Camp 4 (Zeltplatz der Kletterer)“, im Kartenprojekt ist es noch da. Drei Prüfungen in `LinienplanerTests` brauchen es und sind deshalb rot |
+| 31.12.2026 | S6 | S4e | Die roten `KindheitSeitenTests` („kein Feld zum Weiterzeichnen“) sind behoben und wieder grün |
