@@ -35,4 +35,6 @@ Bisher spielen und messen die Prüfer. So findet man große Fehler, kleine Ände
 
 **Reihenfolge künftig:** 7 und 8 zuerst, weil ihre Skripte bei jeder späteren Prüfung wieder laufen können. Dann 1 bis 5, zuletzt 6. Was sich als feste Prüfung eignet, kommt danach zu den Prüfungen des Spiels.
 
-**Nächster Probelauf** braucht neue versteckte Fehler von anderer Art, sonst misst er nur, ob das Protokoll an die alten angepasst ist.
+**Kein weiterer Probelauf (Auftraggeber, 31.12.2026).** Als Nächstes kommen die echten Läufe. Ob ein Prüfer gut sucht, zeigt dort die Probe der eigenen Methode (Regel 3), und Prüfer 6 verdreht je Prüfer fünf Stellen in einer Kopie und sieht nach, ob dessen Skripte sie finden.
+
+**Die echten Läufe:** Prototyp, wenn S4c, S4e, S6 und RETTUNG fertig und die Funde aus dem Probelauf behoben sind, vor dem Eichen. World Mode, wenn die Seiten stehen (Schritt 8).
