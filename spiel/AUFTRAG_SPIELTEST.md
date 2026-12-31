@@ -50,3 +50,13 @@ Reihenfolge innerhalb eines Teils wie in der Tabelle.
 E10 (Anmarsch und Rückmarsch) wird bei der einzelnen Tour nicht angeschlossen, sie beginnt am Ausgangspunkt (P323). In der Karriere gehört es zum Thema Expeditionen.
 
 **Ergänzt am 31.12.2026:** Punkte 20 bis 37 der Merkliste (zweites Spielen des Auftraggebers) gehören dazu, der Teil steht dort in der letzten Spalte. „Regeln“ macht FIX-12 mit, „Texte“ wird ein eigener Auftrag nach `spiel/TEXTREGELN.md`. Jeden Fehler zuerst nachspielen.
+
+**Endgültige Reihenfolge (31.12.2026, ersetzt die Reihenfolge oben).**
+
+- **Teil A, S6:** 33, 12, 5, 6, 17, 3, 13, 26, 29, 15. Dazu Fixseile, Lager und Lasten in der 3D-Karte.
+- **Teil B, S4e:** erst die Fehler 22, 24, 31, 25, 27, 32 (Abseilgerät), dann 4, 14, 34, 36 (Anzeige), 39, 35, 7 mit E9, 18a, 18c, Funk und Wetterbericht, 28, 10, 8, danach E8, E3, E6, E7, E11 und `Expedition.Notruf`.
+- **Teil C, S6, später:** 1, 2, 11, 16, 19, 18b, 37.
+
+Punkt 28 (vorher mit Seil erkunden) und 39 (Namen und Auswahl der Stile) hängen zusammen, denn Free solo wird ein Schalter für den Versuch.
+
+**Kein Paket (Auftraggeber, 31.12.2026).** Es reicht, wenn der Code auf `main` fertig und geprüft ist. Er spielt erst nach der nächsten Eichrunde, dann baut der Betreuer das Paket.

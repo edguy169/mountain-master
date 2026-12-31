@@ -223,3 +223,11 @@ Funde aus `spiel/BERICHT_RED_E.md`. Alles ist gebaut, aber niemand ruft es auf. 
 7. In `spiel/RED_K_LISTE.md` K164, K335 und K873 berichtigen, wenn sie im ganzen Spiel laufen.
 
 `kern/Leiten` und die Seiten der Expedition gehören S4e, `Linienplaner` und die 3D-Ansicht S6. Muss dort etwas hinein, eine Zeile ans Ende von `spiel/BRUECKE.md`. Nachweis je Punkt: Er läuft in einem ganzen Spiel über die Knöpfe. Bericht `spiel/BERICHT_FIX12.md`.
+
+**Dazu aus der Merkliste (31.12.2026), Punkte 21, 30 und 38:**
+
+8. **Punkt 30, Rekord für die Wand ohne Seil.** `Tourwertung.WandHoehe` zählt nur das Stück in der Wand, und die schwerste Stelle muss darin liegen. El Capitan über die East Ledges darf nicht zählen, Freerider schon. Alle anderen Preise für Wände genauso prüfen.
+9. **Punkt 21, Angst vor Free Solo.** Die Warnung rechnet genauso wie die Stelle. Unterschiede kommen nur aus dem Einschätzungsvermögen. Nachstellen mit Fels 10, Nerven 8.
+10. **Punkt 38, kleine Fehler.** Fuß oder Hand rutscht ab, mit und ohne Seil gleich oft. Mit Seil kostet es Zeit und Kraft. Ohne Seil muss er sich halten, nach Abstand zum eigenen Können, Gangart, Erschöpfung, Nässe, und Einüben hilft. Vorbild ist die Regel für den ausbrechenden Griff (`HaeltNicht`). Hält er sich, kommt ein Schreck als Ereignis, sonst der Absturz mit genannter Ursache. Nah und fern gleich. Die Häufigkeit ist eine neue Zahl: abschaltbar einbauen, ausgeschaltet lassen, und im Bericht zwei bis drei Vorschläge mit der Tabelle Freerider aus dem Konzept (P71) vorher und nachher. Entschieden wird danach.
+11. **Ursache jedes Todes.** Bei jedem Absturz weiß das Spiel, was passiert ist (Griff, Haken, Seil, Sicherung, keine Sicherung) und gibt es weiter. Anzeigen macht S4e. Dazu klären, warum allein am Seil gestürzt und gestorben wird (Punkt 36, Einzelheiten dort).
+
