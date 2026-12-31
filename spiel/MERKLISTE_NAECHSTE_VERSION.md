@@ -1,6 +1,6 @@
 # Merkliste für die nächste Version
 
-Hier sammelt der Betreuer, was dem Auftraggeber beim Spielen auffällt. **Nur sammeln, nichts davon bauen, bis er sagt, dass die nächste Version gemacht wird.**
+Hier sammelt der Betreuer, was dem Auftraggeber beim Spielen auffällt. **Nur sammeln, nichts davon bauen, bis er sagt, dass die nächste Version gemacht wird.** Freigegeben am 31.12.2026, Auftrag SPIELTEST-2 in `spiel/AUFTRAG_SPIELTEST.md`. Neue Funde weiter hier sammeln.
 
 | Nr. | Datum | Punkt | Wo |
 |---|---|---|---|

@@ -182,7 +182,9 @@ Beide Prüfer haben abgegeben. Lesen: `spiel/WM_GERUEST.md`, `spiel/BERICHT_RED3
 **Fertig heißt:** je Fund eine Zeile im Bericht `spiel/BERICHT_FIX10.md` (nachgestellt, behoben, Prüfung), Anfragen auf erledigt, drei Welten bis 1985 neu gezählt wie in RED3-K, `WeltTests` grün und nicht langsamer. Höchstens ein Gesamtlauf ganz am Ende.
 
 
-# FIX-11, gesammelt, kommt nach RED 4 (World Mode pausiert seit 26.12.2026, nicht starten, bis der Auftraggeber es sagt)
+# FIX-11, Funde aus RED 4 und offene Anfragen (31.12.2026, freigegeben, der World Mode geht weiter)
+
+Keine neuen Zahlen (Auftraggeber, 31.12.2026): Fehlt ein Wert, mit dem nächstliegenden vorhandenen weiterbauen und in `spiel/ZAHLEN_OFFEN.md` eintragen (wo, was im Spiel damit passiert, Vorschlag). Bei F6 nur messen und die Zahlen in den Bericht, wenn die Toten der Welt steigen. Zeile 57 (Anlässe vom Berg) mit S4e abstimmen, der arbeitet an `kern/Leiten` und den Seiten der Expedition.
 
 1. Den Ruf „guter Leiter“ zählen nur Touren, auf denen mindestens zwei andere dabei waren (`spiel/BERICHT_WM_BEZIEHUNGEN.md`, Frage 14).
 2. `daten/kennenlernen.json`: Ab Ruhm 300 weiß der Partner alles schon, wie im Konzept.

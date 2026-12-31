@@ -23,3 +23,24 @@ Der Auftraggeber hat die Vorabversion unter Windows gespielt, The Nose 1968, all
 **Prüfen.** Den Spielstand des Auftraggebers nachspielen: The Nose, November 1968, einer allein, „On our own“, frei. Er muss ohne fremde Hilfe von Tag 1 bis oben oder bis zum Abbruch kommen, und auf jeder Seite muss klar sein, was als Nächstes dran ist. Dasselbe zu zweit und am Everest, dazu ein Bild je geänderter Seite nach `spiel/fotos/`.
 
 **Fertig heißt:** Bericht `spiel/BERICHT_SPIELTEST1.md`, je Punkt ein Satz, wo der Spieler es sieht, und das Bild dazu. Betroffene Prüfungen und Proben grün, `durchklicken` grün.
+
+
+# Auftrag SPIELTEST-2, nächste Version des Prototyps (31.12.2026, freigegeben)
+
+Der Auftraggeber hat die nächste Version freigegeben. Die Punkte stehen mit allen Einzelheiten in `spiel/MERKLISTE_NAECHSTE_VERSION.md`, die Nummern unten sind die dortigen. Vorher die Zeilen dort ganz lesen, dazu die genannten Stellen im Konzept.
+
+| Teil | Chat | Punkte | Eigene Dateien |
+|---|---|---|---|
+| A Malen und 3D-Ansicht | S6 | 12, 5, 6, 17, 3, 13, 15 | `ansicht/`, `Bergansicht*.cs`, `berg3d.js`, `Linienplaner` |
+| B Expedition und Ablauf | S4e | 4, 14, 7, 18a und 18c, Auswahl von Funk und Wetterbericht, 10, 8 | `kern/Leiten`, `SpielwerteExpedition`, `SpielwerteTour`, `SpielwerteWand`, Seiten Planung, Expedition, Am Berg |
+| C Kleinere Seiten | S6, nach A | 1, 2, 11, 16, 19, 18b (Tour auf Zeit, S7.4) | Neue Figur, Wo und wann, Bericht. 16 erst nach FIX-11 |
+
+Reihenfolge innerhalb eines Teils wie in der Tabelle.
+
+**Grenze zwischen A und B.** Verlegte Seile, Lager und Lasten in der 3D-Karte zeichnet A, im Bild der Wand B. Braucht einer etwas vom anderen, eine Zeile an das Ende von `spiel/BRUECKE.md`.
+
+**Keine neuen Zahlen (Auftraggeber, 31.12.2026).** Vorhandene Werte aus Konzept und `daten/` nehmen. Fehlt einer, mit dem nächstliegenden vorhandenen weiterbauen und in `spiel/ZAHLEN_OFFEN.md` eintragen (wo, was im Spiel damit passiert, Vorschlag). Entschieden wird am Schluss für alles zusammen. An Gipfelzahlen und Toten darf sich nichts verschieben.
+
+**Nicht in diesem Auftrag:** Bilder aller Berge (9), berühmte Stellen und Bänder. Sie hängen am Neurechnen der Karten.
+
+**Prüfen.** Jeder Punkt wird über die echten Knöpfe durchgespielt, an El Capitan, Eiger-Nordwand und Everest, nicht nur im Code gelesen. Regeln, die keine Seite je einschaltet, gelten als nicht gebaut. Berichte `spiel/BERICHT_SPIELTEST2_A.md`, `_B.md`, `_C.md`.
