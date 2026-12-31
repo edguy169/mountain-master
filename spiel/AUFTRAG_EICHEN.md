@@ -328,6 +328,6 @@ Gilt für den Expedition Mode und danach noch einmal für den World Mode. Eine S
 | 3 Eigenschaften | Alle Charakterzüge | Gleiches Können, einmal mit und einmal ohne den Zug, dazu das Gegenteil. Jeder Zug braucht mindestens eine Lage, in der man ihn merkt, ohne 1.000 Läufe zu zählen. Zwei Züge, die immer gleich ausgehen, sind ein Fund |
 | 4 Gegenprobe | Alle Messberge und Ursachen noch einmal | Stufe 2 und 3 verschieben die Berge. Stimmt etwas nicht mehr, wird die Ursache gesucht und nicht an der Umwelt gedreht, bis es passt |
 
-Für den World Mode kommt je Stufe dazu: 1 Preise, Löhne, wie viele Touren und Leute, 2 wie schnell man lernt und verlernt, 3 was der Charakter zuhause ändert (Beziehungen, Geld, Ziele, aufhören), 4 die ganze Welt über 50 Jahre.
+Für den World Mode heißen die Stufen (Auftraggeber, 31.12.2026): 1 Umwelt sind die Wirtschaft (Preise, Löhne, Geldgeber), Vereine, Staaten, Genehmigungen, wie viele Leute und Touren es gibt. 2 Fähigkeiten entscheiden, was man sich zutraut, wer einen mitnimmt und wer einen bezahlt, dazu wie schnell man lernt und verlernt. 3 Eigenschaften entscheiden, was man daraus macht (Ziele, Beziehungen, Geld, Wagnis, aufhören). 4 die ganze Welt über 50 Jahre.
 
 **Bekannt:** Waghalsige, Sture und Ehrgeizige unterscheiden sich kaum (EICHEN-L: oben 55, 54, 54 von 100, Tote 1,35, 1,15, 1,38 von 100). Einschätzungsvermögen wirkt zu wenig (EICHEN-K, Punkt 7). Nerven und Überleben hat das Konzept an den Vergleichsrouten noch nicht geprüft.
