@@ -151,3 +151,12 @@ Die Dateien dürfen gepackt sein. Gespeichert wird auf GitHub, einzelne Dateien 
 `referenz/` enthält die bisherigen Versuche, `muster_am_everest.py` zeigt, wie die Muster im Beispielbild gezeichnet sind. Die alte 3D-Ansicht zeigt, was schon gefallen hat, sieht aber noch grob aus und darf ganz ersetzt werden. `rechnung/` enthält die Skripte, mit denen die Zahlen zu Lawinen, Seracs, Steinschlag und Sicht geeicht wurden. Pfade darin zeigen auf eine alte Umgebung, die Formeln stimmen.
 
 - **Im Spiel steht nie „geschätzt“ (Auftraggeber, 25.12.2026).** Was geschätzt oder nicht belegt ist, steht nur in unseren Unterlagen (Recherche, `offen`, `jahr_genau`, Berichte). In Namen von Routen, Orten und Bergen, in Texten und auf den Seiten des Spiels kommt es nicht vor. Eine Route mit geschätztem Jahr erscheint wie jede andere.
+
+## Der Spieler ist dabei (Auftraggeber, 31.12.2026)
+
+Ist die eigene Figur an etwas beteiligt, darf es nicht über sie hinweg passieren. Gilt überall, am Berg, in der Expedition, bei Rettungen, im Abenteuer und in der Karriere.
+
+- Er erfährt, was passiert ist, wer es entschieden hat und warum.
+- An den wichtigen Stellen entscheidet er selbst. Führt ein anderer, darf er wenigstens etwas dazu sagen oder nicht mitmachen.
+- Er sieht das nächste Ziel und wie es gerade steht.
+- Rechnet das Spiel im Hintergrund, zeigt es die Schritte, die seine Figur mitbekäme. Ein einziger Wurf mit einem Ergebnis reicht nicht.
