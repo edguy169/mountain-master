@@ -1047,8 +1047,7 @@
    "antworten": [
     "andere_reise",
     "ins_basislager",
-    "nein_bleib",
-    "auf_den_berg"
+    "nein_bleib"
    ],
    "werte": [
     "grund",
@@ -1157,6 +1156,7 @@
     "halb_so_wild",
     "sagt_nichts",
     "sagt_wahrheit_gefaehrlich",
+    "sagt_wahrheit_wahnsinn",
     "sagt_wahrheit_gross"
    ],
    "werte": [
@@ -1530,6 +1530,7 @@
     "heiraten_spaeter"
    ],
    "werte": [
+    "jahre",
     "naehe",
     "wer"
    ],
@@ -1755,8 +1756,8 @@
     "karriere_beziehungen.frage_pause_vorbei_du"
    ],
    "antworten": [
-    "mutter_bleibt",
     "mutter_arbeitet",
+    "mutter_bleibt",
     "vater_bleibt"
    ],
    "werte": [
@@ -3988,9 +3989,9 @@
     "karriere_geld.frage_arbeit_was"
    ],
    "antworten": [
-    "studium",
-    "lehre",
     "arbeiten",
+    "lehre",
+    "studium",
     "beruf_construction",
     "beruf_factory_industrial",
     "beruf_general_worker",
@@ -11907,8 +11908,8 @@
    "antworten": [
     "entschuldigen",
     "lassen",
-    "schwamm_drueber",
-    "nicht_annehmen"
+    "nicht_annehmen",
+    "schwamm_drueber"
    ],
    "werte": [
     "naehe",
@@ -12159,8 +12160,8 @@
    "antworten": [
     "ja",
     "ja_absagen",
-    "nein_weil",
-    "nein"
+    "nein",
+    "nein_weil"
    ],
    "werte": [
     "kosten",
@@ -12827,6 +12828,260 @@
     "wert"
    ],
    "bedingungen": {}
+  },
+  {
+   "nr": 519,
+   "regel": [
+    "P94"
+   ],
+   "wo": "Nach der Tour",
+   "wann": "Jemand ging trotz Warnung vor, dann kam eine Lawine",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.lawine_schuld",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.lawine_du_gingst_vor",
+    "karriere_beziehungen.lawine_er_ging_vor",
+    "karriere_beziehungen.lawine_du_hast_gewarnt",
+    "karriere_beziehungen.lawine_angehoerig"
+   ],
+   "antworten": [],
+   "werte": [
+    "gang",
+    "naehe",
+    "tote",
+    "toter",
+    "warner",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {
+    "gang": [],
+    "tote": []
+   }
+  },
+  {
+   "nr": 520,
+   "regel": [
+    "P248"
+   ],
+   "wo": "Nach der Tour",
+   "wann": "Man hat eine Lawine losgetreten, und niemand hatte gewarnt",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.lawine_vorwuerfe",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.lawine_vorwuerfe",
+    "karriere_beziehungen.lawine_vorwuerfe_tot"
+   ],
+   "antworten": [],
+   "werte": [
+    "erfasst",
+    "gang",
+    "naehe",
+    "tote",
+    "ziel"
+   ],
+   "bedingungen": {
+    "gang": []
+   }
+  },
+  {
+   "nr": 521,
+   "regel": [
+    "P239"
+   ],
+   "wo": "Nach der Tour",
+   "wann": "Zuhause fragen sie, wer vor der Lawine vorgegangen ist",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.lawine_erzaehlen",
+   "weg": [
+    "frage"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_lawine",
+    "karriere_beziehungen.frage_lawine_tot"
+   ],
+   "antworten": [
+    "ich_ging_vor",
+    "sagt_es_nicht",
+    "anderer_ging_vor"
+   ],
+   "werte": [
+    "anderer",
+    "angehoerige",
+    "naehe",
+    "tote",
+    "warner",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 522,
+   "regel": [
+    "P194"
+   ],
+   "wo": "Zuhause",
+   "wann": "Ein Erdbeben, und jemand, den man gut kennt, ist gerade dort",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.beben_gehoert",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.beben_stark",
+    "karriere_beziehungen.beben_mittel"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {
+    "naehe": [
+     "partner",
+     "rivale",
+     "mentor",
+     "schuetzling",
+     "familie",
+     "bester",
+     "eng",
+     "freund",
+     "bekannt",
+     "fremd"
+    ]
+   }
+  },
+  {
+   "nr": 523,
+   "regel": [
+    "P194"
+   ],
+   "wo": "Zuhause",
+   "wann": "Nach dem Erdbeben kommt die Nachricht, wie es ihm geht",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.beben_nachricht",
+   "weg": [
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.beben_gut",
+    "karriere_beziehungen.beben_verletzt"
+   ],
+   "antworten": [],
+   "werte": [
+    "naehe",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {}
+  },
+  {
+   "nr": 524,
+   "regel": [
+    "P257"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein Erdbeben, während man selbst dort ist, und zuhause haben sie Angst",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.beben_melden",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_beben_melden",
+    "karriere_beziehungen.beben_keine_nachricht"
+   ],
+   "antworten": [
+    "meldet_sich",
+    "meldet_sich_nicht"
+   ],
+   "werte": [
+    "naehe",
+    "stark",
+    "weg",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {
+    "naehe": [
+     "partner",
+     "rivale",
+     "mentor",
+     "schuetzling",
+     "familie",
+     "bester",
+     "eng",
+     "freund",
+     "bekannt",
+     "fremd"
+    ],
+    "stark": [
+     "0",
+     "1"
+    ]
+   }
+  },
+  {
+   "nr": 525,
+   "regel": [
+    "P239"
+   ],
+   "wo": "Zuhause",
+   "wann": "Ein bekannter Hochträger hat beim Erdbeben sein Haus verloren",
+   "auswahl": [],
+   "beispiel": "",
+   "kennung": "zuhause.beben_haus",
+   "weg": [
+    "frage",
+    "tagebuch"
+   ],
+   "texte": [
+    "karriere_beziehungen.frage_beben_haus",
+    "karriere_beziehungen.beben_geld_da",
+    "karriere_beziehungen.beben_geholfen",
+    "karriere_beziehungen.beben_geht_nicht"
+   ],
+   "antworten": [
+    "geld_schicken",
+    "hinfahren",
+    "nichts_tun"
+   ],
+   "werte": [
+    "geld",
+    "naehe",
+    "reise",
+    "tage",
+    "wer",
+    "ziel"
+   ],
+   "bedingungen": {
+    "naehe": [
+     "partner",
+     "rivale",
+     "mentor",
+     "schuetzling",
+     "familie",
+     "bester",
+     "eng",
+     "freund",
+     "bekannt",
+     "fremd"
+    ]
+   }
   }
  ]
 }

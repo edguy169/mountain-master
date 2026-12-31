@@ -55,6 +55,8 @@ public interface IZeit
 
     /// <summary>Alle Arten, wie diese Person von zuhause dorthin kommt, das Billigste zuerst (P73). Gezählt wird bis zum ersten Tag des Anmarschs.</summary>
     /// <param name="leute">So viele fahren im selben Auto.</param>
+    /// <summary>Die Großwetterlage, zu der dieser Berg gehört. Danach richten sich auch die Erdbeben.</summary>
+    string Wetterlage(string ziel) => "";
     IReadOnlyList<Reiseangebot> Reisearten(int wer, string ziel, DateOnly tag, Fahrzeug fahrzeug = Fahrzeug.Keins, int leute = 1);
     /// <summary>Was eine Person für die einfache Fahrt von einem Wohnort zum anderen zahlt, mit dem Zug und über See mit dem Flugzeug (P205). 0, wenn man es nicht weiß.</summary>
     int Fahrpreis(string von, string nach, DateOnly tag) => 0;
@@ -121,6 +123,12 @@ public interface IZeit
 public sealed record WiederDaheim(int Wer) : Meldung;
 /// <summary>Was zwischen den Leuten dieser Fahrt am Berg geschah (Anfrage 57). Kommt vor <see cref="VomBergZurueck"/>. Vertrauen und Sympathie sind da schon eingetragen.</summary>
 public sealed record AnlaesseAmBerg(Fahrt Fahrt, IReadOnlyList<Notfall.Berganlass> Alle) : Meldung;
+/// <summary>Eine Lawine hat auf dieser Fahrt jemanden erfasst (AUFTRAG_LAWINEN, L5 Punkt 8). Muss vor <see cref="VomBergZurueck"/> kommen. PLATZHALTER: Meldet es noch niemand, nimmt Beziehungen an, dass der Leiter vorn ging.</summary>
+/// <param name="Vorn">Wer vorn ging.</param>
+/// <param name="Ausgeloest">Wer sie auslöste, 0 wenn sie von selbst oder von anderen kam.</param>
+/// <param name="Gewarnt">Wer vorher gewarnt hat.</param>
+/// <param name="Gang">Wie sie gingen: zusammen, seil, abstand oder einzeln.</param>
+public sealed record LawineAmBerg(Fahrt Fahrt, DateOnly Am, int Stufe, int Vorn, int Ausgeloest, IReadOnlyList<int> Erfasst, IReadOnlyList<int> Darueber, IReadOnlyList<int> Gewarnt, string Gang = "") : Meldung;
 /// <summary>Was der Spieler auf der Expedition in seiner freien Zeit im Basislager gemacht hat, in ganzen Tagen wie zuhause (P119, P254, Anfrage 54). Kommt vor <see cref="VomBergZurueck"/>.</summary>
 public sealed record ImBasislager(Fahrt Fahrt, int Wer, double Geschrieben, double Trainiert) : Meldung;
 /// <summary>Jemand war auf einem Gipfel. Kommt nach dem Rückmarsch, der Tag am Gipfel steht im Ergebnis.</summary>

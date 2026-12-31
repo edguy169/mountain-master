@@ -116,6 +116,7 @@ public sealed partial class Zeitthema
         foreach (var b in K.Regeln.Berge.Alle) if (Math.Abs(b.Breite - p.Breite) < 2.5 && Z.Reisen.Fahrweg(Reiseregeln.Luftlinie(p.Breite, p.Laenge, b.Breite, b.Laenge)) is var km && km <= weit && Z.Reisen.Landmasse(b.Breite, b.Laenge) == land) aus.Add((b.Id, km));
         return _nah[p.Name] = aus.OrderBy(x => x.Item2).ThenBy(x => x.Item1, StringComparer.Ordinal).ToArray();
     }
+    public string Wetterlage(string ziel) => Z.Lage(ziel);
     public override bool IstHausberg(int wer, string ziel) { var b = K.Regeln.Berge[ziel]; return Fahrweg(Zuhause(wer), new Reisepunkt(b.Name, "", b.Breite, b.Laenge)) <= Z.Reisen.HausbergeKm; }
     public override IReadOnlyList<string> Hausberge(int wer) => ImUmkreis(wer).Select(x => x.Id).ToArray();
     public override bool WohnenNah(int a, int b) => Fahrweg(Zuhause(a), Zuhause(b)) <= Z.Reisen.HausbergeKm;

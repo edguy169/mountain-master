@@ -163,7 +163,7 @@ public sealed partial class Beziehungsthema
     /// <summary>ANNAHME: Zu einem großen Fest kommen alle Freunde, je Gast so teuer wie ein Tag Urlaub, und mit jedem kommt man sich näher. Klein heißt ein Wochenende zu zweit.</summary>
     private void FragtNachFest()
     {
-        int gaeste = Freunde(K.Spieler).Count, geld = (int)Math.Round((gaeste + 2) * D.Urlaub.JeTag);
+        int gaeste = Freunde(K.Spieler).Count, geld = (int)Math.Round((gaeste + 2) * D.Urlaub.JeTag); if (gaeste == 0 || K.Geld.Konto(K.Spieler) < geld) { Feiert("klein_feiern"); return; }      // ohne Freunde oder Geld gibt es nichts zu wählen
         FrageMit("hochzeit", TextRef.Von("karriere_beziehungen.frage_hochzeit", Wer2, ("gaeste", gaeste), ("geld", geld)), new[] { "gross_feiern", "klein_feiern" }, gaeste > 0 && K.Geld.Konto(K.Spieler) > geld && (Wesen(K.Spieler) & Entscheiden.Wesen.Verschlossen) == 0 ? "gross_feiern" : "klein_feiern", "klein_feiern", 14, Er, geld);
     }
     private void Feiert(string wahl)

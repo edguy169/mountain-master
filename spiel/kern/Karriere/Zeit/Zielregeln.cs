@@ -67,6 +67,7 @@ public sealed class Zielregeln
         return _jeGebirge[b.Gebiet].Where(x => _wetter.ZoneAmBerg(x.Id) is not null).OrderBy(x => Weit(b, x)).ThenBy(x => x.Id, StringComparer.Ordinal).Select(x => _wetter.ZoneAmBerg(x.Id)).FirstOrDefault()
             ?? _berge.Alle.Where(x => _wetter.ZoneAmBerg(x.Id) is not null).OrderBy(x => Weit(b, x)).ThenBy(x => x.Id, StringComparer.Ordinal).Select(x => _wetter.ZoneAmBerg(x.Id)!).First();
     });
+    public string Lage(string ziel) => _wetter.Zone(Zone(ziel)).Lage;
     private static double Weit(Berginfo a, Berginfo b) => Reiseregeln.Luftlinie(a.Breite, a.Laenge, b.Breite, b.Laenge);
 
     /// <summary>

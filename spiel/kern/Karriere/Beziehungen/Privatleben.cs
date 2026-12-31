@@ -602,7 +602,7 @@ public sealed partial class Beziehungsthema
     {
         if (!HabPartner || K.Fahrten.Finde(nr) is not { } f) return;
         int stufe = Klingt(f.Ziel, f.Route, f.BergAb, f.Rueckkehr, f.Leute.Count), klingt = stufe;
-        if (was == Gesagt.HalbSoWild) { if (D.Weltberuehmt(f.Ziel) || Vertrauen(Er, K.Spieler) < D.Berg.Grundwert) was = Gesagt.Wahrheit; else klingt--; }
+        if (was == Gesagt.HalbSoWild) { if (D.Weltberuehmt(f.Ziel) || Vertrauen(Er, K.Spieler) < D.Berg.Grundwert) { was = Gesagt.Wahrheit; var (v, s, _) = D.Berg.Werte(Folgeart.Verschwiegen); Wirkt(Er, K.Spieler, v, s); } else klingt--; }      // glaubt er es nicht, hat man es auch noch versucht
         Z.Gesagt[nr] = (stufe, was);
         if (was != Gesagt.Nichts) Sorge(klingt);
     }

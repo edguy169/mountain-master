@@ -29,6 +29,7 @@ public sealed partial class Beziehungsthema : Thema, IBeziehungen
         _kennt = NeueAngaben("kennt", (Adressbuch b) => b.Schreibe(), Adressbuch.Lies);
         _verlor = NeueAngaben("verlor", (Niederlagen n) => n.Schreibe(), Niederlagen.Lies);
         _ruf = NeueAngaben("ruf", (Rufstand r) => r.Schreibe(), Rufstand.Lies);
+        VerbindeLawine();
         // Erst am Tag danach, denn heute fragen die anderen Themen noch nach ihm
         Auf<Gestorben>(m => { VomOrt(m.Wer, Wer(m.Wer).Heimat); _camper.Remove(m.Wer); Merke(K.Heute.AddDays(1), "beziehungen/vergessen", m.Wer, 0, "", true); });
         Auf<Umgezogen>(m => { VomOrt(m.Wer, m.Von); ZumOrt(m.Wer); });
@@ -39,7 +40,7 @@ public sealed partial class Beziehungsthema : Thema, IBeziehungen
         VerbindeStreit();
         VerbindePrivatleben();
         VerbindeMentor();
-        VerbindeTricks(); VerbindeBekannte();
+        VerbindeTricks(); VerbindeBekannte(); VerbindeBeben();
     }
 
     protected override void NeueWelt() => Paare1963();
@@ -49,10 +50,10 @@ public sealed partial class Beziehungsthema : Thema, IBeziehungen
     /// <summary>Beim Spieler steht nichts fest (P198). Was der alte mit seinem Partner erlebt hat und in seinem Tagebuch steht, geht den neuen nichts an.</summary>
     protected override void SpielerWechselt(int alt, bool kannteWelt)
     {
-        Z = new Zweisam(); _tagebuch.Clear(); _fragtWieder = 0; _wieder.Clear(); _wiederAb = 0;
+        Z = new Zweisam(); _tagebuch.Clear(); _fragtWieder = 0; _wieder.Clear(); _wiederAb = 0; _lawinen.Clear();
         // Mit einem Kletterer aus der Welt ist er wirklich zusammen, das bleibt. Ein Partner, der nur ein Name war, und alles, was noch kommen sollte, fällt weg
         if (kannteWelt) { var l = _leben[K.Spieler]; K.Vormerkliste.Streiche(l.Vormerkung); if (l.Partner == 0) { _leben[K.Spieler] = new Leben(); K.Geld.SetzeUnterhalt(K.Spieler, 0, K.Heute); K.Leute.VergissKinder(K.Spieler); } else { (l.Vormerkung, l.WirdZusammen, l.WirdHeiraten, l.WirdGetrennt, l.WirdNeu) = (0, 0, 0, 0, 0); Z.WohntSeit = l.WohntMit ? l.Seit : 0; Z.Ruhig = D.RuhigBis(Zuege(l.Partner)); MerkeLeben(K.Spieler, l); } }
-        foreach (string s in new[] { "beziehungen/tag", "beziehungen/urlaub", "beziehungen/versprochen", "beziehungen/daheim", "beziehungen/reise_bald", "beziehungen/termin", "beziehungen/pause", "beziehungen/durchhalten", "beziehungen/zeltplatz" }) K.Vormerkliste.StreicheAlle(s); MerkeSpielertag();
+        foreach (string s in new[] { "beziehungen/tag", "beziehungen/urlaub", "beziehungen/versprochen", "beziehungen/daheim", "beziehungen/reise_bald", "beziehungen/termin", "beziehungen/pause", "beziehungen/durchhalten", "beziehungen/zeltplatz", "beziehungen/beben_nachricht" }) K.Vormerkliste.StreicheAlle(s); MerkeSpielertag();
     }
 
     protected override void Schreibe(JsonObject teil)
@@ -61,7 +62,7 @@ public sealed partial class Beziehungsthema : Thema, IBeziehungen
         if (_start.Count > 0 && _startTag == Tag) teil["von_frueher"] = new JsonArray(_start.Order().SelectMany(x => new JsonNode?[] { x.A, x.B }).ToArray());
         if (_folgen.Count > 0) teil["folgen"] = new JsonArray(_folgen.SelectMany(x => new JsonNode?[] { x.Fahrt, x.Wer, x.Zu, x.V, x.S }).ToArray());
         if (_camper.Count > 0) teil["camper"] = new JsonArray(_camper.Select(x => (JsonNode?)x).ToArray());
-        SchreibeTagebuch(teil);
+        SchreibeTagebuch(teil); SchreibeLawine(teil);
         SchreibePrivat(teil); if (_wieder.Count > 0) teil["wieder"] = new JsonArray(_wieder.Prepend(_wiederAb).Select(x => (JsonNode?)x).ToArray());
     }
 
@@ -72,7 +73,7 @@ public sealed partial class Beziehungsthema : Thema, IBeziehungen
         foreach (var x in (teil["folgen"]?.AsArray() ?? new JsonArray()).Chunk(5)) _folgen.Add((x[0]!.GetValue<int>(), x[1]!.GetValue<int>(), x[2]!.GetValue<int>(), x[3]!.GetValue<double>(), x[4]!.GetValue<double>()));
         foreach (var x in teil["camper"]?.AsArray() ?? new JsonArray()) _camper.Add(x!.GetValue<int>());
         foreach (var p in K.Bestand.Lebende) ZumOrt(p.Nummer);
-        LiesTagebuch(teil);
+        LiesLawine(teil); LiesTagebuch(teil);
         LiesPrivat(teil); if (teil["wieder"] is JsonArray wi) { _wiederAb = wi[0]!.GetValue<int>(); foreach (var x in wi.Skip(1)) _wieder.Add(x!.GetValue<int>()); }
     }
 

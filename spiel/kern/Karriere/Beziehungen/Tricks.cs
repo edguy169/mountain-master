@@ -53,10 +53,10 @@ public sealed partial class Beziehungsthema
         Auf<JahrBeginnt>(_ => MitwisserReden());
         Auf<ZielGesetzt>(m => { if (m.Ziel.Berg.Length > 0) FragtDenSpieler(m.Wer, m.Ziel.Berg); });
         Auf<FahrtGeplant>(m => { if (K.SpielerLebt && m.Fahrt.Leiter == K.Spieler) WasHastDuVor(m.Fahrt); else if (!IstSpieler(m.Fahrt.Leiter)) FragenSichGegenseitig(m.Fahrt); });
-        Auf<FahrtVorbei>(m => { if (K.SpielerLebt && m.Fahrt.Leute.Contains(K.Spieler)) Bericht(m.Fahrt); FalschesFaelltAuf(m.Fahrt); });
+        Auf<FahrtVorbei>(m => { if (K.SpielerLebt && m.Fahrt.Leute.Contains(K.Spieler)) Bericht(m.Fahrt); FalschesFaelltAuf(m.Fahrt); LawineVorbei(m.Fahrt); });
         Frage("fragt_nach_berg", (f, w) => { ErzaehltDenBerg(f.Von, f.Angabe, w); });
         Frage("was_vor", (f, w) => { if (w == 0) WeissPlan(f.Von, K.Spieler, f.Angabe); else if (w == 2) { GegenDieArt(Trick.FalschesErzaehlen, f.Von, f.Angabe); Geheim(new(K.Spieler, f.Von, Trick.FalschesErzaehlen, (int)f.Zahl, Tag, false, .5, "", Array.Empty<int>(), Array.Empty<int>())); } });
-        Frage("bericht", (f, w) => { if (w == 2 && f.Von != 0) Beschuldige(K.Spieler, f.Von, (int)f.Zahl); });
+        Frage("bericht", (f, w) => { if (w == 0 && f.Von != 0 && Lebt(f.Von)) Redet(f.Von); if (w == 2 && f.Von != 0) Beschuldige(K.Spieler, f.Von, (int)f.Zahl); });
         Frage("zur_rede", (f, w) => StehtRede(f.Angabe, w));
         Frage("opfer", (f, w) => Wehrt(f.Von, w));
     }
@@ -196,8 +196,10 @@ public sealed partial class Beziehungsthema
         if (!Lebt(wer)) return;
         if (wahl == 5 && !Tauscht(wer, ziel)) return;
         if (wahl is 0 or 5) { var (v, s, _) = D.Berg.Werte(Folgeart.Geredet); Wirkt(wer, K.Spieler, v, s); Pruefe(wer, K.Spieler); return; }
+        // Vor den Gefahren warnen ist weniger als alles sagen, aber mehr als gar nichts
+        if (wahl == 1) { Wirkt(wer, K.Spieler, D.Berg.Werte(Folgeart.Geredet).Vertrauen, 0); return; }
         if (wahl < 3) return;
-        GegenDieArt(Trick.FalschesErzaehlen, wer, ziel); Geheim(new(K.Spieler, wer, Trick.FalschesErzaehlen, 0, Tag, false, 1, ziel, Array.Empty<int>(), Array.Empty<int>()));
+        GegenDieArt(Trick.FalschesErzaehlen, wer, ziel); Geheim(new(K.Spieler, wer, Trick.FalschesErzaehlen, 0, Tag, false, wahl == 4 ? 1 : .5, ziel, Array.Empty<int>(), Array.Empty<int>()));      // zu leicht dargestellt ist gefährlich, zu schwer nur ärgerlich
     }
 
     /// <summary>Er erzählt nur, wenn er dafür etwas über ein eigenes Ziel erfährt (P238). Hat der andere nichts zu bieten, wird nichts daraus.</summary>
@@ -222,7 +224,7 @@ public sealed partial class Beziehungsthema
     /// <summary>Nach einer Tour, auf der etwas passiert ist, erzählt jeder seine Fassung. Nur beschuldigen kann man, wer dabei war.</summary>
     private void Bericht(Fahrt f)
     {
-        var andere = f.Leute.Where(w => !IstSpieler(w)).ToArray(); if (andere.Length == 0 || !K.SpielerLebt) return;
+        if (LawineErzaehlen(f)) return; var andere = f.Leute.Where(w => !IstSpieler(w)).ToArray(); if (andere.Length == 0 || !K.SpielerLebt) return;
         bool tot = andere.Any(w => !Lebt(w)), verletzt = f.Leute.Any(w => Lebt(w) && K.Leute.KrankBis(w) is { } b && b.DayNumber - Tag > 28); int streit = andere.Where(Lebt).Where(w => Kennt(w, K.Spieler) && Sympathie(w, K.Spieler) < 40).OrderBy(w => Sympathie(w, K.Spieler)).FirstOrDefault();
         int wen = streit != 0 ? streit : andere.Where(Lebt).OrderBy(w => Sympathie(K.Spieler, w)).ThenBy(w => w).FirstOrDefault();
         if (!tot && !verletzt && streit == 0 || wen == 0) return;
@@ -232,7 +234,7 @@ public sealed partial class Beziehungsthema
     // ---- Dem Opfer die Schuld geben (P239) -------------------------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Nach einem Unglück gibt mancher dem Opfer die Schuld. Glauben tut es, wer ihm mehr vertraut als dem anderen (P130).</summary>
-    private void Beschuldige(int taeter, int opfer, int fahrt, IReadOnlyList<int>? dabei = null)
+    private void Beschuldige(int taeter, int opfer, int fahrt, IReadOnlyList<int>? dabei = null, bool alleWissen = false)
     {
         if (!Lebt(taeter) || K.Bestand.Finde(opfer) is null || taeter == opfer) return;
         dabei ??= K.Fahrten.Finde(fahrt)?.Leute ?? Array.Empty<int>();
@@ -246,7 +248,7 @@ public sealed partial class Beziehungsthema
         if (Lebt(opfer)) { Wirkt(opfer, taeter, v, s); if (IstSpieler(opfer)) { string ort = K.Fahrten.Finde(fahrt)?.Ziel ?? ""; FrageMit("schuld", TextRef.Von("karriere_beziehungen.frage_schuld", ("wer", Name(taeter)), ("ziel", ort.Length > 0 ? K.Regeln.Berge[ort].Name : ""), ("glauben", glaubt.Count)), new[] { "widerspricht", "schweigt", "macht_oeffentlich" }, "widerspricht", "schweigt", 14, taeter, fahrt); } }
         RufVon(opfer).Egoistisch.Add(Tag);
         // Wer dabei war, erkennt es, so gut wie er Gefahren einschätzt (P130)
-        var weiss = dabei.Where(w => w != taeter && w != opfer && Lebt(w) && Wuerfel.Random() < Erkennt(w)).ToArray();
+        var weiss = dabei.Where(w => w != taeter && w != opfer && Lebt(w) && (alleWissen || Wuerfel.Random() < Erkennt(w))).ToArray();
         MerkeTrick(taeter, opfer, Trick.OpferBeschuldigen, weiss, fahrt, glaubt.ToArray(), false);
     }
     /// <summary>Mit Risikoeinschätzung 3 die Hälfte der Fälle, mit 5 zwei Drittel, mit 8 fast neun Zehntel und ab 10 immer. Es ist dieselbe Tabelle wie beim Erkennen von Gefahren.</summary>
@@ -297,10 +299,10 @@ public sealed partial class Beziehungsthema
         Melde(new TrickAufgeflogen(g.Taeter, g.Opfer, g.Was, g.Fahrt));
         if (IstSpieler(g.Taeter) && Lebt(g.Opfer))
         {
-            Fragt("zur_rede", TextRef.Von("karriere_beziehungen.frage_zur_rede", ("wer", Name(g.Opfer))), new[] { TextRef.Von("karriere_beziehungen.antwort_gibt_zu"), TextRef.Von("karriere_beziehungen.antwort_streitet_ab"), TextRef.Von("karriere_beziehungen.antwort_schiebt_weiter") }, 0, 1, K.Heute.AddDays(14), g.Opfer, 0, g.Opfer + "|" + (int)g.Was + "|" + (g.FastTot ? 1 : 0) + "|" + g.Mal.ToString(System.Globalization.CultureInfo.InvariantCulture) + "|" + g.Fahrt + "|" + string.Join(",", g.Glaeubige) + "|" + string.Join(",", g.Mitwisser) + "|" + g.Seit);
+            Fragt("zur_rede", TextRef.Von("karriere_beziehungen.frage_zur_rede", ("wer", Name(g.Opfer))), new[] { "karriere_beziehungen.antwort_gibt_zu", "karriere_beziehungen.antwort_streitet_ab", "karriere_beziehungen.antwort_schiebt_weiter" }.Take(g.Mitwisser.Any(Lebt) ? 3 : 2).Select(a => TextRef.Von(a)).ToArray(), 0, 1, K.Heute.AddDays(14), g.Opfer, 0, g.Opfer + "|" + (int)g.Was + "|" + (g.FastTot ? 1 : 0) + "|" + g.Mal.ToString(System.Globalization.CultureInfo.InvariantCulture) + "|" + g.Fahrt + "|" + string.Join(",", g.Glaeubige) + "|" + string.Join(",", g.Mitwisser) + "|" + g.Seit);
             return;
         }
-        Folge(g, 1);
+        Folge(g, 1); LawineKommtHeraus(g);
         if (!IstSpieler(g.Opfer)) return;
         Fragt("opfer", TextRef.Von(g.Was == Trick.OpferBeschuldigen ? "karriere_beziehungen.frage_opfer_beschuldigt" : g.Was == Trick.FalschesErzaehlen ? "karriere_beziehungen.frage_opfer_belogen" : "karriere_beziehungen.frage_opfer_absprache", ("wer", Name(g.Taeter))), new[] { TextRef.Von("karriere_beziehungen.antwort_schweigt"), TextRef.Von("karriere_beziehungen.antwort_stellt_zur_rede"), TextRef.Von("karriere_beziehungen.antwort_macht_oeffentlich") }, 1, 0, K.Heute.AddDays(14), g.Taeter);
     }
@@ -326,13 +328,13 @@ public sealed partial class Beziehungsthema
     {
         var t = angabe.Split('|'); int[] L(string x) => x.Length == 0 ? Keine : x.Split(',').Select(y => int.Parse(y, System.Globalization.CultureInfo.InvariantCulture)).ToArray(); int Zahl(int i) => int.Parse(t[i], System.Globalization.CultureInfo.InvariantCulture);
         int ich = K.Spieler; var g = new Geheimnis(ich, Zahl(0), (Trick)Zahl(1), Zahl(4), t.Length > 7 ? Zahl(7) : Tag, Zahl(2) != 0, double.Parse(t[3], System.Globalization.CultureInfo.InvariantCulture), "", L(t[6]), L(t[5]));
-        if (!Lebt(g.Opfer)) { Folge(g, 1); return; }
-        if (wahl == 0) { Folge(g, 1); Entschuldige(ich, g.Opfer); return; }
+        if (!Lebt(g.Opfer)) { Folge(g, 1); LawineKommtHeraus(g); return; }
+        if (wahl == 0) { Folge(g, 1); LawineKommtHeraus(g); Entschuldige(ich, g.Opfer); return; }
         // Ab Vertrauen 50 hält er ihn für unschuldig (P130). Glaubt er es nicht, kommt das Leugnen noch dazu
         if (Vertrauen(g.Opfer, ich) >= D.Berg.UnschuldigAb) { if (wahl == 2 && g.Mitwisser.FirstOrDefault(Lebt) is var m and > 0) { var (v, s, _) = D.Berg.Werte(Folgeart.EgoistischGehandelt); Wirkt(g.Opfer, m, v, s); }
             // Wem man nicht glaubt, der sagt es kein zweites Mal. Nur wer noch schweigt, kann es später noch verraten
             var still = g.Mitwisser.Where(x => !Redet(x, ich)).ToArray(); if (still.Length > 0) Geheim(g with { Mitwisser = still }); return; }
-        Folge(g, 1); var (v3, s3, _) = D.Berg.Werte(Folgeart.EgoistischGehandelt); Wirkt(g.Opfer, ich, v3, s3); Schreibe(g.Opfer, TextRef.Von("karriere_beziehungen.glaubt_dir_nicht", ("wer", Name(g.Opfer))));
+        Folge(g, 1); LawineKommtHeraus(g); var (v3, s3, _) = D.Berg.Werte(Folgeart.EgoistischGehandelt); Wirkt(g.Opfer, ich, v3, s3); if (wahl == 2 && g.Mitwisser.FirstOrDefault(Lebt) is var bock and > 0) Wirkt(bock, ich, v3, s3); Schreibe(g.Opfer, TextRef.Von("karriere_beziehungen.glaubt_dir_nicht", ("wer", Name(g.Opfer))));
     }
 
     private void Wehrt(int taeter, int wahl)

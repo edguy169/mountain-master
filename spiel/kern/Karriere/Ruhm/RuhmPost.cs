@@ -36,6 +36,7 @@ public sealed partial class Ruhmthema
         // Ein Toter schreibt nicht mehr, dann meldet sich jemand, der beide kennt
         if (art == Postart.Gestorben || von == wer) von = Bote(wer); Schicke(art, eng ? Eilig() : Postweg.Brief, von, wer, ziel, Ruhmtexte.Von(text + (ziel.Length == 0 && text.EndsWith("verletzt", StringComparison.Ordinal) ? "_daheim" : ""), ("wer", NameVon(wer)), ("ziel", Bergname(ziel))), (int)Wuerfel.RandInt(tage[0].GetInt32(), tage[1].GetInt32()));
     }
+    public int Nachrichtentage(int wer) { bool eng = Nah(wer) >= _eng; var tage = R.D.GetProperty("post").GetProperty(eng ? "eng_tage" : Nah(wer) >= _bekannt ? "bekannt_tage" : "fern_tage"); int t = (int)Wuerfel.RandInt(tage[0].GetInt32(), tage[1].GetInt32()); return K.Heute.Year >= _emailAb ? Math.Min(t, 1) : t; }
     private int Bote(int ueber) => K.Beziehungen.Bekannte(K.Spieler).Where(w => w != ueber && K.Bestand.Lebt(w) && K.Beziehungen.Kennt(w, ueber)).OrderByDescending(Nah).ThenBy(w => w).FirstOrDefault();
     private Postweg Eilig() => K.Heute.Year <= _telegrammBis ? Postweg.Telegramm : Postweg.Anruf;
 

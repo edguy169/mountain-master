@@ -166,6 +166,8 @@ public interface IRuhm
     /// <summary>Alles zusammen, was er je geleistet hat, ohne Rückgang.</summary>
     double Lebenswerk(int wer);
     Karrierestand Stand(int wer);
+    /// <summary>So viele Tage dauert es, bis der Spieler von ihm hört: von engen Freunden mit Telegramm oder Anruf, von anderen mit einem Brief, ab 1996 noch am selben Tag (P194).</summary>
+    int Nachrichtentage(int wer) => 0;
     /// <summary>Stand hier schon jemand oben? Ohne Route zählt der Gipfel, egal wie.</summary>
     bool SchonGeschafft(string ziel, string route = "");
     /// <summary>Bitte vom Thema Expeditionen: Eine Tour, die bisher keiner kannte, ist jetzt bekannt und zählt wie jede andere (P283).</summary>

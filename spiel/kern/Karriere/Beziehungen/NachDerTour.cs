@@ -52,7 +52,7 @@ public sealed partial class Beziehungsthema
         for (int i = 0; i < da.Length; i++)
             for (int j = i + 1; j < da.Length; j++) WarenZusammen(da[i], da[j], f);
         BekannteTat(f, e, da);
-        RufNachTour(f, da);
+        RufNachTour(f, da); NachLawinen(f, da);
         // Gerechnet wird erst alles Eigene, dann hören es die Freunde
         foreach (var (_, wer, zu, v, s) in _folgen.Where(x => x.Fahrt == f.Nr).ToArray()) { ErzaehltFreunden(f, wer, zu, v, s); BereutStreit(wer, zu, s); }
         for (int i = 0; i < da.Length; i++) for (int j = i + 1; j < da.Length; j++) Pruefe(da[i], da[j]);
