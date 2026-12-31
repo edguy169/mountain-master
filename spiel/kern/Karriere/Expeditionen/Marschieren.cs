@@ -11,7 +11,7 @@ namespace MountainMaster.Kern.Karriere.Expeditionen
         private void VerbindeMarsch() => Auf<FerneTourVorbei>(m => { if (m.HochtraegerTot > 0) FuerDieFamilien(m.Fahrt, m.HochtraegerTot); });
 
         /// <summary>Der Weg zum Basislager in der Form, die der Marsch braucht. Nichts, wenn der Berg an der Straße liegt.</summary>
-        internal Marschweg? Marschweg(string ziel) { var a = K.Zeit.Anmarsch(ziel, K.Heute.Year); return a.Gehtage < 1 ? null : new Marschweg(a.Basislager, a.Start, a.StartHoehe, a.Hoehe, a.Gehtage, K.Zeit.Sicherheit(ziel, K.Heute) >= Unsicherheit.Unsicher, a.Tier); }
+        internal Marschweg? Marschweg(string ziel) { var a = K.Zeit.Anmarsch(ziel, K.Heute.Year); return a.Gehtage < 1 ? null : new Marschweg(a.Basislager, a.Start, a.StartHoehe, a.Hoehe, a.Gehtage * AnmarschMal(ziel, K.Heute), K.Zeit.Sicherheit(ziel, K.Heute) >= Unsicherheit.Unsicher, a.Tier); }
         /// <summary>So viele Leute essen auf dem Anmarsch und lassen ihr Gepäck tragen.</summary>
         internal int Koepfe(Fahrt f) => f.Leute.Count(K.Bestand.Lebt) + (_exp.TryGetValue(f.Nr, out var x) ? x.Unten.Count(u => u.Wer != f.Leiter) + x.Plan.HochtraegerZahl : 0);
 

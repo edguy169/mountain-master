@@ -45,6 +45,16 @@
   "gebiete": {"Kaukasus": [74], "Pamir": [197, 207, 215, 217], "Tien Shan": [99]},
   "im_westen_bleiben": {"quelle": "P187", "anteil": 0.05, "mutig_mal": 2, "vorsichtig_mal": 0.5, "bis": 1989, "laender": ["USA", "Deutschland", "Japan", "Österreich", "Schweiz", "Großbritannien", "Frankreich", "Italien", "Kanada", "Spanien", "Neuseeland", "Australien", "Norwegen", "Schweden"], "annahme": "Westliche Länder sind die, in denen es Vereine gibt, dazu Australien, Norwegen und Schweden"}
  },
+ "beben": {
+  "quelle": "AUFTRAG_LAWINEN, Teil 2, Startwerte. erfasst wie L5 Punkt 9 (groß und sehr groß)",
+  "mittel": {"tot": 0.002, "erfasst": 0.5}, "stark": {"tot": 0.02, "erfasst": 0.8},
+  "basislager_mal": 0.25,
+  "oben_anteil": 0.5,
+  "abbruch": {"sonst": 0.6667, "vorsichtig": 1, "waghalsig": 0.3333},
+  "vermisst": 0.05,
+  "niemand_neues_tage": 28, "anmarsch_doppelt_tage": 56, "anmarsch_mal": 2, "hubschrauber_tage": 10, "hubschrauber_mal": 0.25,
+  "annahme": "oben_anteil: Die Hälfte des Teams ist gerade über dem Basislager. abbruch: im Schnitt zwei von drei, je nach Vorsicht ein Drittel mehr oder weniger. vermisst: so oft, wie sonst jemand verschwindet"
+ },
  "vereine_annahmen": {
   "nachwuchs": {"quelle": "P156", "leute": [3, 5], "unter": 25, "hoehe": [6000, 8000]},
   "alpentour_leute": {"annahme": "Ein kleiner Verein schickt zwei bis drei Leute, ein großer bis zu 13. Eine Seilschaft hat höchstens vier", "klein": 3, "gross": 4},

@@ -11,7 +11,7 @@ public sealed partial class Fernblick
 {
     private sealed class Hoehenlage
     {
-        public Wetterlage W; public double Eislage; public bool Bruechig; public double[] Schnee = null!; public readonly bool[] Weich = new bool[9], Bald = new bool[9]; public readonly Lawinenstufe[] Stufe = new Lawinenstufe[9];
+        public Wetterlage W; public double Eislage; public bool Bruechig; public double[] Schnee = null!; public readonly bool[] Weich = new bool[9], Bald = new bool[9]; public readonly Lawinenstufe[] Stufe = new Lawinenstufe[9]; public readonly double[] Sonne = new double[9];
         public double Grenze, Blitz;
     }
     private readonly Dictionary<(int Stufe, int Stunde, bool ImTal), Hoehenlage> _hoehen = new();
@@ -36,7 +36,7 @@ public sealed partial class Fernblick
         h = new Hoehenlage { W = _v.Um(feld, tag, stunde) with { Dunkel = false }, Schnee = _welt.Schnee.Werte(stufe, tagNr, stunde), Grenze = _v.Schneegrenze(tag.Month), Bruechig = _welt.Schnee.FelsBruechiger(feld, tag) };
         var e = _r.Eisanteil; double summe = 0; bool trocken = true; for (int s = tagNr * 3 - 1; s >= (tagNr - e.Tage) * 3; s--) { var w = _v.Schritt(stufe, s); summe += w.Grad; if (s >= (tagNr - e.TrockenTage) * 3 && (w.RegenMm > 0 || w.SchneeCm > 0)) trocken = false; } h.Eislage = e.Lage(summe / (e.Tage * 3), trocken);
         var (td, th) = Verhaeltnisse.Zeit(tag, stunde + _r.Punkte.BruchharschStunden); int tn = Wetter.TagNr(td);
-        for (int d = 0; d < 9; d++) { h.Weich[d] = _welt.Schnee.Weich(stufe, d, tagNr, stunde); h.Bald[d] = !h.Weich[d] && _welt.Schnee.Weich(stufe, d, tn, th); h.Stufe[d] = _welt.Schnee.LawinenstufeBei(h.Schnee[3 * d + 2]); }
+        for (int d = 0; d < 9; d++) { h.Weich[d] = _welt.Schnee.Weich(stufe, d, tagNr, stunde); h.Bald[d] = !h.Weich[d] && _welt.Schnee.Weich(stufe, d, tn, th); h.Sonne[d] = _welt.Schnee.SonneMal(stufe, d, tagNr, stunde); h.Stufe[d] = _welt.Schnee.LawinenstufeBei(h.Schnee[3 * d + 2]); }
         h.Blitz = h.W.Gewitter ? _r.BlitzJeStunde : 0; return _hoehen[k] = h;
     }
 
@@ -66,8 +66,8 @@ public sealed partial class Fernblick
     {
         if (_welt.Schnee.AbgegangeneHaenge.Count > 0 && (_droht[f] & (VonOben | Loest)) != 0) return _gef.Echt(f, tag, stunde, Keiner, double.NegativeInfinity);
         var o = Hoehe(_stufe[f], tag, tagNr, stunde, f); double law = 0, loest = 0, mittel = 0, gross = 0, wechte = 0; byte maske = _g.LawinenRichtung[f];
-        if (maske != 0) { int n = BitOperations.PopCount(maske); for (int d = 0; d < 8; d++) if ((maske >> d & 1) != 0 && Schnee(f, o.Schnee[3 * d + 2], o)) law += (double)_g.Lawinen[(int)o.Stufe[d]][f] / n * _gr.VonSelbst(o.Stufe[d]); }
-        if (_g.LawinenHang[f] != 0) { var (hs, hr) = _hang[f]; var q = hs == _stufe[f] ? o : Hoehe(hs, tag, tagNr, stunde, AufStufe(hs, f)); if (Schnee(f, q.Schnee[3 * hr + 2], o)) loest = _gr.LoestAus(q.Stufe[hr], _g.Steil[f], 100, false); }
+        if (maske != 0) { int n = BitOperations.PopCount(maske); for (int d = 0; d < 8; d++) if ((maske >> d & 1) != 0 && Schnee(f, o.Schnee[3 * d + 2], o)) law += (double)_g.Lawinen[(int)o.Stufe[d]][f] / n * _gr.VonSelbst(o.Stufe[d]) * o.Sonne[d]; }
+        if (_g.LawinenHang[f] != 0) { var (hs, hr) = _hang[f]; var q = hs == _stufe[f] ? o : Hoehe(hs, tag, tagNr, stunde, AufStufe(hs, f)); if (Schnee(f, q.Schnee[3 * hr + 2], o)) loest = _gr.LoestAus(q.Stufe[hr], _g.Steil[f], 100, false) * q.Sonne[hr]; }
         if (_g.WechteMittel[f] > 0 || _g.WechteGross[f] > 0) { var (a, b) = _gef.Wechten.BrichtJeTag(f, tag, stunde); mittel = a * _g.WechteMittel[f] / 24; gross = b * _g.WechteGross[f] / 24; }
         if (_g.Wechte[f] > 0 && _gef.Wechten.Haengt(f, tag) is > 0 and var haengt) wechte = _gr.Wechte(haengt, _gef.Wechten.Zustand(f, tag, stunde), false);
         double spalte = (_droht[f] & Spalten) == 0 ? 0 : _gr.Spalte(_gef.Spalten(f), 0) * (o.Weich[_richtung[f]] ? _gr.SpalteWeich : o.W.Gefroren ? _gr.SpalteGefroren : 1);

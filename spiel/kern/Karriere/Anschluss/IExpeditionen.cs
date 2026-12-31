@@ -127,6 +127,16 @@ public interface IExpeditionen
     string SeiteVon(Fahrt f) => "";
     /// <summary>Nur vom Thema Zeit, wenn der Spieler vom Berg kommt und bevor die Hochträger entlassen werden: Vielleicht fällt dem Leiter einer auf (P18).</summary>
     void HochtraegerAmBerg(Fahrt f, IReadOnlyList<Kletterer> traeger) { }
+    /// <summary>Hat dort gerade die Erde stark gebebt, sodass niemand Neues hinfährt?</summary>
+    bool BebenSperre(string ziel, DateOnly tag) => false;
+    /// <summary>Wie viel länger der Anmarsch nach einem starken Beben dauert, sonst 1.</summary>
+    double AnmarschMal(string ziel, DateOnly tag) => 1;
+    /// <summary>Wie oft ein Hubschrauber dort gegenüber sonst frei ist, sonst 1. Nach einem starken Beben wird in den Tälern gerettet.</summary>
+    double HubschrauberMal(string ziel, DateOnly tag) => 1;
+    /// <summary>Nur vom Thema Zeit bei der Ankunft: der Tag, an dem dieses Team wegen eines Bebens abbricht.</summary>
+    DateOnly? Bebenschluss(Fahrt f) => null;
+    /// <summary>Nur vom Thema Zeit: Heute bricht es deswegen ab.</summary>
+    void BebenBeendet(Fahrt f) { }
     /// <summary>Setzt der Staat seine großen Touren an (P83, P187)?</summary>
     bool StaatPlant(int wer) => false;
 
@@ -167,6 +177,10 @@ public sealed record Vereinslage(string Kennung, int Organisator, string Ziel, b
 // Was Thema 5 meldet
 /// <summary>Jemand leitet jetzt diesen Verein (P147, P276, P277), statt dem anderen. 0 heißt, es war niemand da.</summary>
 public sealed record NeuerVereinsleiter(string Verein, int Wer, int Vorher, bool MussteGehen) : Meldung;
+/// <summary>Die Erde hat gebebt, wo Berge stehen (AUFTRAG_LAWINEN).</summary>
+/// <param name="Lage">Großwetterlage wie in daten/wetter.json.</param>
+/// <param name="Bergsteiger">So viele waren gerade dort am Berg.</param>
+public sealed record BebenInDerGegend(string Lage, bool Stark, int Bergsteiger, IReadOnlyList<int> Tote, IReadOnlyList<int> Vermisste) : Meldung;
 /// <summary>Er ist nach einer Reise nicht in den Ostblock heimgefahren (P187).</summary>
 public sealed record ImWestenGeblieben(int Wer, string Land) : Meldung;
 public sealed record Eingeladen(int Wer, int VonWem, int FahrtNr) : Meldung;

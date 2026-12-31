@@ -9,6 +9,8 @@ namespace MountainMaster.Kern.Bewegung;
 /// <param name="Vereist">Nasser Fels, der gefroren ist.</param>
 public readonly record struct Wetterlage(double Grad, Windstufe Wind, bool Gewitter, bool Nebel, bool Niederschlag, bool Dunkel, double Nass, bool Vereist)
 {
+    /// <summary>Grau in grau, ohne dass etwas fällt (LAWINEN L2). Die Sonne kommt kaum durch.</summary>
+    public bool Bewoelkt { get; init; }
     public bool Sturm => Wind >= Windstufe.Sturm;
     /// <summary>Sturm oder Gewitter, beides kostet beim Klettern gleich viel.</summary>
     public bool Schlimm => Sturm || Gewitter;
@@ -161,7 +163,7 @@ public sealed class Verhaeltnisse
         var a = An(stufe, Wetter.TagNr(tag) * 3 + (uhr < 8 ? 0 : uhr < 16 ? 1 : 2)); var w = a.W; double nass = a.Rest / a.Ganz; bool vereist = a.Vereist;
         if (w.Kurz && w.RegenMm > 0) { int h = (int)uhr % 8; /* auf ganze Stunden, so rechnet auch der Fernblick */ if (h < w.NassVon) (nass, vereist) = (a.DavorNass, a.DavorVereist); else nass = h < w.NassBis ? 1 : Math.Max(0, a.Rest - (h + 1 - w.NassBis) / (w.Phase == Phase.Gut ? 1 : _nass.WolkenMal)) / a.Ganz; }
         w = w.Zur(uhr);
-        return new Wetterlage(w.Grad, Welt.Wetter.Weniger(w, wind).Wind, w.Gewitter, w.Nebel, w.RegenMm > 0 || w.SchneeCm > 0, Welt.Wetter.Hell(Welt.Zone, tag) is not var (von, bis) || uhr < von || uhr >= bis, nass, vereist);
+        return new Wetterlage(w.Grad, Welt.Wetter.Weniger(w, wind).Wind, w.Gewitter, w.Nebel, w.RegenMm > 0 || w.SchneeCm > 0, Welt.Wetter.Hell(Welt.Zone, tag) is not var (von, bis) || uhr < von || uhr >= bis, nass, vereist) { Bewoelkt = w.Bewoelkt };
     }
 
     /// <summary>Der Schnee zu dieser Stunde, auf ganze Stunden genau. Dieselbe Stunde wird nur einmal gerechnet. Nur Lawinen zählen auf die Minute: Ein Hang ist leer, sobald er abgegangen ist.</summary>

@@ -1,7 +1,8 @@
 {
  "stand": "v446, P58, P101, P335. Was unter annahme steht, hat keine Zahl im Konzept und ist im Bericht zu S1.5 als Frage genannt",
  "klassen": {"hoehenstufe_m": 300, "steil_mittel_ab_grad": 30, "steil_ab_grad": 50},
- "setzen": {"halbwert_tage": 1.5, "kaelte_unter_grad": -20, "kaelte_halbwert_tage": 3},
+ "setzen": {"halbwert_tage": 1.5, "kaelte_unter_grad": -20, "kaelte_halbwert_tage": 3, "sonne_halbwert_tage": 1, "sonne_ab_grad": -10, "_sonne": "LAWINEN L3: an einem sonnigen Tag (mittags kein Niederschlag, kein Nebel, nicht grau) auf Hängen, die vor 16 Uhr weich werden, wenn es mittags wärmer ist als sonne_ab_grad"},
+ "erster_sonnentag": {"_": "LAWINEN L3: Fiel seit dem letzten sonnigen Tag so viel Schnee, gehen dieselben Hänge ab der Uhrzeit in weich.ab_uhr bis zum Dunkelwerden so viel öfter ab", "ab_cm": 10, "mal": 3, "rueckblick_tage": 14},
  "tauen_cm_am_tag": {"ueber_null": 3, "regen": 6},
  "liegen_bleibt_in_steilen_feldern": 0.25,
  "wind": {"ab_windstufe": 2, "zur_abgewandten_seite_mal": 1.6, "zur_windseite_mal": 0.6, "wandert_je_windtag": 0.5},

@@ -147,5 +147,20 @@
  "karriere_expeditionen.frage_hochtraeger": "{wer} trägt an {ziel} für euch und klettert besser als die meisten (Eis {eis}, Höhe {hoehe}, Ausdauer {ausdauer}). Nimmst du {wer} ins Team?",
  "karriere_expeditionen.hochtraeger_ja": "Ja, ins Team",
  "karriere_expeditionen.hochtraeger_nein": "Nein",
- "karriere_expeditionen.hochtraeger_dabei": "{wer} war als Hochträger dabei und gehört jetzt als Kletterer zum Team."
+ "karriere_expeditionen.hochtraeger_dabei": "{wer} war als Hochträger dabei und gehört jetzt als Kletterer zum Team.",
+ "karriere_expeditionen.frage_beben": "Bei {ziel} hat die Erde stark gebebt, und ihr wollt im {monat} los. Die Wege sind kaputt, der Anmarsch dauert doppelt so lang.",
+ "karriere_expeditionen.frage_beben_mit": "Bei {ziel} hat die Erde stark gebebt. {wer} will im {monat} trotzdem los. Der Anmarsch dauert doppelt so lang.",
+ "karriere_expeditionen.beben_fahren": "Trotzdem fahren",
+ "karriere_expeditionen.beben_verschieben": "Um ein Jahr verschieben",
+ "karriere_expeditionen.beben_anders": "Absagen und etwas anderes suchen",
+ "karriere_expeditionen.beben_mitfahren": "Mitfahren",
+ "karriere_expeditionen.beben_absagen": "Zuhause bleiben",
+ "karriere_expeditionen.frage_beben_dort": "An {ziel} hat die Erde stark gebebt, und es kann noch mehr kommen. Du leitest die Gruppe und entscheidest.",
+ "karriere_expeditionen.beben_abbrechen": "Abbrechen und heimfahren",
+ "karriere_expeditionen.beben_bleiben": "Bleiben",
+ "karriere_expeditionen.beben_ab": "{wer} bricht die Fahrt zu {ziel} wegen des Erdbebens ab.",
+ "karriere_expeditionen.beben_ab_ich": "Das Erdbeben hat euer Team an {ziel} getroffen. Die Fahrt ist zu Ende.",
+ "karriere_expeditionen.beben_jahr": "{wer} verschiebt die Fahrt zu {ziel} um ein Jahr, weil dort die Erde gebebt hat.",
+ "karriere_expeditionen.beben_aus": "{wer} sagt die Fahrt zu {ziel} ab, weil dort die Erde gebebt hat.",
+ "karriere_expeditionen.beben_halbe": "Wegen des Erdbebens musstest du an {ziel} abbrechen. Fährst du {jahr} wieder hin, kostet die Genehmigung nur die Hälfte."
 }

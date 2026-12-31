@@ -68,6 +68,12 @@
   "mal": "0,3 plus 0,8 mal Niederschlagswert",
   "schnee_unter_grad": 1, "hoehenfaktor": [[2500, 1], [4500, 0.85], [5500, 0.65], [6500, 0.45], [8000, 0.35]],
   "monsun_leicht": 1,
+  "schneefall": {
+   "_": "LAWINEN L2, Startwerte. Die Stärke der Phase bestimmt auch den Schnee, je bis zu dieser Stärke und darüber. Mit der Chance bleibt ein Schritt mit Schnee einer, die Menge der übrigen wird durch die Chance geteilt. Fällt er aus, ist es nur bewölkt. Gilt nicht für Regen, Gewitter und den leichten Schnee im Monsun",
+   "staerke_bis": [0.5, 0.85],
+   "schlecht": {"menge_mal": [0.25, 0.9, 3.75], "chance_mal": [0.35, 0.7, 1]},
+   "sturm": {"menge_mal": [0.6, 1, 2.3], "chance_mal": [0.8, 1, 1]}
+  },
   "schauer": {
    "anteil": 0.5,
    "stunden": [2, 3],

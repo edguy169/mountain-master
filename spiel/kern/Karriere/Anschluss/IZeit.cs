@@ -57,6 +57,8 @@ public interface IZeit
     /// <param name="leute">So viele fahren im selben Auto.</param>
     /// <summary>Die Großwetterlage, zu der dieser Berg gehört. Danach richten sich auch die Erdbeben.</summary>
     string Wetterlage(string ziel) => "";
+    /// <summary>Diese Fahrt bricht heute am Berg ab und geht heim. Was bis heute geschah, gilt.</summary>
+    void BrichAb(Fahrt f) { }
     IReadOnlyList<Reiseangebot> Reisearten(int wer, string ziel, DateOnly tag, Fahrzeug fahrzeug = Fahrzeug.Keins, int leute = 1);
     /// <summary>Was eine Person für die einfache Fahrt von einem Wohnort zum anderen zahlt, mit dem Zug und über See mit dem Flugzeug (P205). 0, wenn man es nicht weiß.</summary>
     int Fahrpreis(string von, string nach, DateOnly tag) => 0;

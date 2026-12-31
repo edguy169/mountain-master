@@ -37,6 +37,9 @@ public sealed class Schnee
     private readonly Windstufe _windAb;
     private readonly double[] _tiefeAb, _lawineAb, _weichAb, _windInSpur;
     private readonly double _hartNach;
+    private readonly double _halbwertSonne, _sonneAb, _ersterAb; private readonly int _ersterTage;
+    /// <summary>So viel öfter geht ein Hang am ersten sonnigen Tag nach Schneefall ab, solange die Sonne ihn weich macht (LAWINEN L3).</summary>
+    public double ErsterSonnentagMal { get; }
     private readonly bool _sued;
     private readonly int _bruchVon, _bruchBis, _block, _vorlauf;
     public double SpurAhnen { get; }
@@ -61,6 +64,7 @@ public sealed class Schnee
         _stufeM = k.GetProperty("hoehenstufe_m").GetDouble(); _mittelAb = k.GetProperty("steil_mittel_ab_grad").GetDouble(); _steilAb = k.GetProperty("steil_ab_grad").GetDouble();
         var s = daten.GetProperty("setzen");
         _halbwert = s.GetProperty("halbwert_tage").GetDouble(); _kaelte = s.GetProperty("kaelte_unter_grad").GetDouble(); _halbwertKalt = s.GetProperty("kaelte_halbwert_tage").GetDouble();
+        _halbwertSonne = s.GetProperty("sonne_halbwert_tage").GetDouble(); _sonneAb = s.GetProperty("sonne_ab_grad").GetDouble(); var es = daten.GetProperty("erster_sonnentag"); (_ersterAb, ErsterSonnentagMal, _ersterTage) = (es.GetProperty("ab_cm").GetDouble(), es.GetProperty("mal").GetDouble(), es.GetProperty("rueckblick_tage").GetInt32());
         _tauen = daten.GetProperty("tauen_cm_am_tag").GetProperty("ueber_null").GetDouble(); _regen = daten.GetProperty("tauen_cm_am_tag").GetProperty("regen").GetDouble();
         _steilBleibt = daten.GetProperty("liegen_bleibt_in_steilen_feldern").GetDouble();
         var w = daten.GetProperty("wind");
@@ -201,6 +205,7 @@ public sealed class Schnee
         public readonly Dictionary<int, Wetterschritt?[]> Wetter = new();
         public readonly Dictionary<int, List<double[]>> Tage = new();         // Block -> Schnee um Mitternacht am Beginn jedes Tages
         public readonly Dictionary<int, (int Bis, bool Gefunden)> Bruch = new();
+        public readonly Dictionary<int, bool> ErsterSonnentag = new();
     }
 
     private Hoehe Hole(int nr) => _stufen.TryGetValue(nr, out var s) ? s : _stufen[nr] = new Hoehe(nr);
@@ -245,11 +250,36 @@ public sealed class Schnee
         return l[i];
     }
 
+    // ---- Sonne (LAWINEN L3) ----------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Liegt ein Hang mit dieser Richtung am Tag in der Sonne? Es sind die, die vor 16 Uhr weich werden.</summary>
+    private bool Sonnenhang(int richtung) => _weichAb[richtung] < 16;
+    /// <summary>Scheint an diesem Tag die Sonne und ist es warm genug, dass sie auf den Schnee wirkt? Es zählt das Wetter von 8 bis 16 Uhr. In der Polarnacht nie.</summary>
+    private bool Sonnig(Hoehe st, int tag)
+    {
+        var w = An(st, tag * 3 + 1); if (w.Grad <= _sonneAb || w.Nebel || w.Bewoelkt || w.SchneeCm > 0 || w.RegenMm > 0) return false;
+        while (tag < 0) tag += 365; return _wetter.Hell(_zone, Wetter.Weltbeginn.AddDays(tag)) is not null;
+    }
+    /// <summary>Der erste sonnige Tag, nachdem genug gefallen ist. Am Tag danach hat sich der Schnee schon gesetzt.</summary>
+    private bool ErsterSonnentag(Hoehe st, int tag)
+    {
+        if (st.ErsterSonnentag.TryGetValue(tag, out bool ja)) return ja; if (st.ErsterSonnentag.Count > 400) st.ErsterSonnentag.Clear();
+        if (Sonnig(st, tag)) { double neu = An(st, tag * 3).SchneeCm; for (int d = tag - 1; d >= tag - _ersterTage && neu < _ersterAb; d--) { neu += An(st, d * 3 + 2).SchneeCm; if (Sonnig(st, d)) break; neu += An(st, d * 3).SchneeCm + An(st, d * 3 + 1).SchneeCm; } ja = neu >= _ersterAb; }
+        return st.ErsterSonnentag[tag] = ja;
+    }
+    /// <summary>Wievielmal so oft Hänge dieser Höhe und Richtung jetzt abgehen, weil die Sonne zum ersten Mal auf den neuen Schnee scheint, sonst 1.</summary>
+    public double SonneMal(int hoehenstufe, int richtung, int tag, double stunde)
+    {
+        if (!Sonnenhang(richtung) || stunde < _weichAb[richtung]) return 1;
+        lock (_schloss) if (!ErsterSonnentag(Hole(hoehenstufe), tag)) return 1;
+        int t = tag; while (t < 0) t += 365; return _wetter.Hell(_zone, Wetter.Weltbeginn.AddDays(t)) is var (_, dunkel) && stunde < dunkel ? ErsterSonnentagMal : 1;
+    }
+
     /// <summary>Rechnet den Schnee einer Höhenstufe vom Beginn des Tages bis zu dieser Stunde weiter.</summary>
     /// <param name="leer">Ein abgegangener Hang mit eigener Rechnung: Richtung, Stunde des Abgangs an diesem Tag (vorher 0) und seine drei Werte.</param>
     private void Weiter(Hoehe st, double[] x, int tag, double bis, (int Richtung, double Ab, double[] Werte)? leer = null)
     {
-        double weg = 0; bool verweht = false;
+        double weg = 0; bool verweht = false, sonnig = Sonnig(st, tag);
         for (int s = 0; s < 3 && bis > s * StundenJeSchritt; s++)
         {
             var w = An(st, tag * 3 + s);
@@ -257,8 +287,8 @@ public sealed class Schnee
             bool wind = w.Wind >= _windAb;
             // Was an diesem Tag noch abtaut: drei Zentimeter, wenn es mittags über null ist, bei Regen sechs
             double soll = w.RegenMm > 0 ? _regen : s == 1 && w.Grad > 0 ? _tauen : 0, taut = Math.Max(0, soll - weg);
-            double setzt = Math.Pow(.5, q * StundenJeSchritt / 24 / _halbwert), setztKalt = w.Grad < _kaelte ? Math.Pow(.5, q * StundenJeSchritt / 24 / _halbwertKalt) : setzt;
-            for (int d = 0; d < Richtungen; d++) { x[3 * d] *= setzt; x[3 * d + 1] *= setzt; x[3 * d + 2] *= setztKalt; }
+            double setzt = Math.Pow(.5, q * StundenJeSchritt / 24 / _halbwert), setztKalt = w.Grad < _kaelte ? Math.Pow(.5, q * StundenJeSchritt / 24 / _halbwertKalt) : -1, setztSonne = sonnig ? Math.Pow(.5, q * StundenJeSchritt / 24 / _halbwertSonne) : setzt;
+            for (int d = 0; d < Richtungen; d++) Setzt(x, 3 * d, d);
             double kommtLiegt = 0, kommtNeu = 0;
             bool treibt = wind && !verweht;
             if (treibt)
@@ -272,13 +302,14 @@ public sealed class Schnee
                 if (ab > s * StundenJeSchritt) TautUndSchneit(y, 0, r, 0, s + q - ab / StundenJeSchritt);     // in diesem Schritt ist er abgegangen, nur der Schnee danach zählt
                 else
                 {
-                    y[0] *= setzt; y[1] *= setzt; y[2] *= setztKalt;
+                    Setzt(y, 0, r);
                     if (treibt) Treibt(y, 0, r);
                     TautUndSchneit(y, 0, r, q, q);
                 }
             }
             weg += taut; verweht |= wind;
 
+            void Setzt(double[] v, int i, int d) { double mal = sonnig && Sonnenhang(d) ? setztSonne : setzt; v[i] *= mal; v[i + 1] *= mal; v[i + 2] *= setztKalt >= 0 ? setztKalt : mal; }
             void Treibt(double[] v, int i, int d)
             {
                 double bleibt = 1 - _geht[d] * q;
@@ -373,6 +404,7 @@ public sealed class Schneelage
     private readonly Schnee _s;
     private readonly Dictionary<int, double[]> _werte = new();
     private readonly Dictionary<(int, int), bool> _weich = new();
+    private readonly Dictionary<(int, int), double> _sonne = new();
     private readonly Dictionary<uint, Schneewerte?> _leer = new();
     private int _letzte = int.MinValue;
     private double[] _letzteWerte = Array.Empty<double>();
@@ -422,6 +454,11 @@ public sealed class Schneelage
 
     /// <summary>Stufe des Hangs, zu dem das Feld gehört. Wo kein Lawinenhang ist, geht nichts ab.</summary>
     public Lawinenstufe Lawinenstufe(int feld) => _s.Gelaende.LawinenHang[feld] == 0 ? Welt.Lawinenstufe.Ruhig : _s.LawinenstufeBei(Neuschnee(feld));
+
+    /// <summary>Wievielmal so oft Hänge dieser Richtung abgehen, weil zum ersten Mal die Sonne auf den neuen Schnee scheint.</summary>
+    public double SonneMal(int hoehenstufe, int richtung) { if (!_sonne.TryGetValue((hoehenstufe, richtung), out double m)) _sonne[(hoehenstufe, richtung)] = m = _s.SonneMal(hoehenstufe, richtung, _tag, Stunde); return m; }
+    /// <summary>Dasselbe für den Hang, zu dem das Feld gehört.</summary>
+    public double SonneMal(int feld) => _s.HangVon(feld, out _, out int stufe, out int richtung) ? SonneMal(stufe, richtung) : 1;
 
     public bool Weich(int feld) { var k = _s.Klasse(feld); return Weich(k.Hoehenstufe, k.Richtung); }
     public bool Weich(int hoehenstufe, int richtung)
