@@ -23,7 +23,7 @@ public sealed partial class Bergtour
         var (tag, uhr) = Vorausschau.Zeit(_sucheUm ?? g.Jetzt); bool draussen = NurDraussen.Contains(schluessel); if (draussen) Verlauf.Draussen.Add(new(schluessel, tag, uhr, g.Feld, wer)); Notmeldungen.Add(new(schluessel, tag, uhr, g.Feld, wer, draussen && !ErfaehrtEs(g)));
     }
     /// <summary>Das geschieht weit weg. Am Berg erfährt es nur, wer Funk oder ein Telefon hat.</summary>
-    private static readonly HashSet<string> NurDraussen = new(StringComparer.Ordinal) { "notfall.freiwillige_kommen", "notfall.bergrettung_kommt", "notfall.hubschrauber_kommt", "notfall.hubschrauber_nicht_bis_hier", "notfall.helfer_brechen_auf", "notfall.trupp_steigt_auf", "notfall.trupp_wartet", "notfall.trupp_kommt_nicht_hin", "notfall.trupp_verunglueckt", "notfall.rettung_sucht", "notfall.rettung_findet_lebend", "notfall.rettung_findet_tot", "notfall.fuer_tot_gehalten", "notfall.verschwunden", "notfall.toter_geholt" };
+    private static readonly HashSet<string> NurDraussen = new(StringComparer.Ordinal) { "notfall.freiwillige_kommen", "notfall.bergrettung_kommt", "notfall.hubschrauber_kommt", "notfall.hubschrauber_nicht_bis_hier", "notfall.helfer_brechen_auf", "notfall.trupp_steigt_auf", "notfall.trupp_wartet", "notfall.trupp_kommt_nicht_hin", "notfall.trupp_verunglueckt", "notfall.helfer_verunglueckt", "notfall.rettung_sucht", "notfall.rettung_findet_lebend", "notfall.rettung_findet_tot", "notfall.fuer_tot_gehalten", "notfall.verschwunden", "notfall.toter_geholt" };
     /// <summary>Kann ihnen jemand sagen, was draußen geschieht?</summary>
     private bool ErfaehrtEs(Berggruppe g) => g.Lebende.Any(l => l.Koerper.EntscheidetMit) && (Funkt(g) && HoertWer(g) || KannAnrufen(g));
 
@@ -256,7 +256,7 @@ public sealed partial class Bergtour
             var schon = Gruppen.Where(x => x.Not is not null).SelectMany(x => x.Not!.Kommen).SelectMany(k => k.Wer).ToHashSet();          // wer schon zu einem anderen unterwegs ist, kann nicht auch hierher
             var aussicht = Entscheidung.Aussicht(haelt * 24, (h.Da - g.Jetzt).TotalHours * 1.5); var gehen = new List<Mitglied>();
             foreach (var m in h.Leute) { if (schon.Contains(m.Nummer)) continue; var p = m.Jetzt(g.Jetzt); if (E.Gefahr(p, Moeglich(weg, g, p)) <= E.GrenzeRettung(p, m.Naehe(n.Wer), Zielgewicht.Normal, aussicht) && aussicht != HilfeAussicht.Keine) gehen.Add(m); }
-            if (gehen.Count < 2) continue; n.Kommen.Add((h.Da, gehen.Select(m => m.Nummer).ToArray())); Sage("notfall.helfer_brechen_auf", g, gehen[0].Nummer, n.Wer);
+            if (gehen.Count < 2) continue; n.Kommen.Add((h.Da, gehen.Select(m => m.Nummer).ToArray(), HinGefahr(weg, (h.Da - g.Jetzt).TotalHours))); Sage("notfall.helfer_brechen_auf", g, gehen[0].Nummer, n.Wer);
         }
     }
     // Nach dem Laden hat jede Gruppe ihren eigenen Weg, darum zählen die Felder und nicht, ob es derselbe Eintrag im Speicher ist
@@ -265,7 +265,8 @@ public sealed partial class Bergtour
     {
         for (int i = n.Kommen.Count - 1; i >= 0; i--)
         {
-            if (n.Kommen[i].Da > g.Jetzt) continue; AusDerTour(g, n.Kommen[i].Wer); var da = n.Kommen[i].Wer.Select(nr => Rettung!.Andere.Select(a => a.Finde(nr)).FirstOrDefault(m => m is not null)).Where(m => m is { Lebt: true } && !Gruppen.Any(x => x.Leute.Any(l => l.Nummer == m.Nummer))).Select(m => m!).ToArray(); n.Kommen.RemoveAt(i); if (da.Length == 0) continue;
+            if (n.Kommen[i].Da > g.Jetzt) continue; AusDerTour(g, n.Kommen[i].Wer); var da = n.Kommen[i].Wer.Select(nr => Rettung!.Andere.Select(a => a.Finde(nr)).FirstOrDefault(m => m is not null)).Where(m => m is { Lebt: true } && !Gruppen.Any(x => x.Leute.Any(l => l.Nummer == m.Nummer))).Select(m => m!).ToArray(); double gefahr = n.Kommen[i].Gefahr; n.Kommen.RemoveAt(i); if (da.Length == 0) continue;
+            if (gefahr > 0 && _w.Random() < gefahr) { var pech = da[_w.RandInt(0, da.Length - 1)]; _k.Verletze(pech.Koerper, Zustandsart.Beinbruch, Stufe.Schwer); Sage("notfall.helfer_verunglueckt", g, n.Wer); n.Entschieden = false; continue; }
             if (n.Art is Notart.SitzenFest or Notart.Haengt) n.Wieder = g.Jetzt;          // mit den anderen und ihrem Seil versuchen sie es gleich
             g.Leute.AddRange(da); foreach (var m in da) if (Verlauf.Teilnehmer.All(t => t.Kletterer != m.Nummer)) Verlauf.Teilnehmer.Add(new Tourteilnehmer(m.Nummer, m.Wer.Hochtraeger is null ? Tourrolle.Teilnehmer : Tourrolle.Hochtraeger));
             g.Seile.Clear(); g.LetzterKoerper = Koerperstand(g); n.Entschieden = false; Sage("notfall.helfer_da", g, da[0].Nummer, n.Wer);
@@ -366,6 +367,10 @@ public sealed partial class Bergtour
         }
         return new(h, 1 - heil, schlimm, summe, nacht && h < 14);
     }
+    /// <summary>
+    /// Auch wer aus einem anderen Lager oder Team kommt, kann auf dem Weg verunglücken, mit derselben Chance, mit der er vorher gerechnet hat (RETTUNG Punkt 4). ANNAHME: Es zählt der Teil des Wegs, den er gehen muss, und wie beim Trupp bricht sich einer das Bein, und die anderen bringen zuerst ihn zurück.
+    /// </summary>
+    private static double HinGefahr(Aufstieg weg, double stunden) => weg.Stunden <= 0 ? 0 : weg.Schlimm * Math.Clamp(stunden / weg.Stunden, 0, 1);
     private Moeglichkeit Moeglich(Aufstieg a, Berggruppe g, Person p) => new(Was.Weiter) { ZumZiel = false, Stunden = a.Stunden, Chance = a.Schlimmstes, Summe = a.Summe >= 9 ? null : a.Summe, Wetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)), Nacht = a.Nacht, Rueckweg = 2 };
 
     private void TruppKommt(Berggruppe g, Notlage n)

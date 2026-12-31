@@ -168,7 +168,7 @@ public sealed class Notlage
     /// <summary>Wer außer ihm noch in der Spalte steckt und nicht helfen kann.</summary>
     internal List<int> AuchDrin { get; } = new();
     /// <summary>Wer aus anderen Lagern oder Teams unterwegs ist, um zu helfen.</summary>
-    internal List<(DateTime Da, int[] Wer)> Kommen { get; } = new();
+    internal List<(DateTime Da, int[] Wer, double Gefahr)> Kommen { get; } = new();
     /// <summary>So lange können sie hier ohne Seil noch stehen, und seit wann sie stehen (RETTUNG Punkt 2). null heißt, sie hängen im Seil oder haben Platz.</summary>
     public DateTime? StehtBis { get; internal set; }
     internal DateTime? StandAb;
@@ -194,14 +194,14 @@ public sealed class Notlage
         return new()
         {
             ["wer"] = Wer, ["art"] = (int)Art, ["seit"] = Seit, ["ja"] = new JsonArray(Versorgt, Unterwegs, Entschieden, Einsatz, Probiert, Geholfen, TruppWartet, FlugWartet, TruppDraussen, Selbst, Schwach, SpielerWeiss), ["zeiten"] = new JsonArray(Z(Gemeldet), Z(HubschrauberAb), Z(AmFussAb), Z(TruppOben), Wieder, TruppWieder, Z(Angerufen), Z(StehtBis), Z(StandAb)), ["tat"] = Tat is { } ta ? (int)ta : null, ["wagt"] = Wagt, ["traegt"] = TraegtSeit, ["zahlen"] = new JsonArray(Retter, Fluege, RetterVerletzt, BisStelle, Stelle, Wahl is { } wa ? (int)wa : -1), ["irrtum"] = Irrtum, ["tiefe"] = TiefeM,
-            ["trupp"] = new JsonArray(Trupp.Select(x => (JsonNode?)x).ToArray()), ["drin"] = new JsonArray(AuchDrin.Select(x => (JsonNode?)x).ToArray()), ["boten"] = new JsonArray(Boten.Select(x => (JsonNode?)x).ToArray()), ["kommen"] = new JsonArray(Kommen.Select(k => (JsonNode?)new JsonObject { ["da"] = k.Da, ["wer"] = new JsonArray(k.Wer.Select(x => (JsonNode?)x).ToArray()) }).ToArray()),
+            ["trupp"] = new JsonArray(Trupp.Select(x => (JsonNode?)x).ToArray()), ["drin"] = new JsonArray(AuchDrin.Select(x => (JsonNode?)x).ToArray()), ["boten"] = new JsonArray(Boten.Select(x => (JsonNode?)x).ToArray()), ["kommen"] = new JsonArray(Kommen.Select(k => (JsonNode?)new JsonObject { ["da"] = k.Da, ["gefahr"] = k.Gefahr, ["wer"] = new JsonArray(k.Wer.Select(x => (JsonNode?)x).ToArray()) }).ToArray()),
         };
     }
     internal static Notlage Laden(JsonObject o)
     {
         var j = o["ja"]!.AsArray().Select(x => x!.GetValue<bool>()).ToArray(); var t = o["zeiten"]!.AsArray().Select(x => x?.GetValue<DateTime>()).ToArray(); var z = o["zahlen"]!.AsArray().Select(x => x!.GetValue<int>()).ToArray(); static int[] L(JsonNode? n) => n!.AsArray().Select(x => x!.GetValue<int>()).ToArray();
         var r = new Notlage { Wer = o["wer"]!.GetValue<int>(), Art = (Notart)o["art"]!.GetValue<int>(), Seit = o["seit"]!.GetValue<DateTime>(), Versorgt = j[0], Unterwegs = j[1], Entschieden = j[2], Einsatz = j[3], Probiert = j[4], Geholfen = j[5], TruppWartet = j[6], FlugWartet = j.Length > 7 && j[7], TruppDraussen = j.Length > 8 && j[8], Selbst = j.Length > 9 && j[9], Schwach = j.Length > 10 && j[10], SpielerWeiss = j.Length > 11 && j[11], StehtBis = t.Length > 7 ? t[7] : null, StandAb = t.Length > 8 ? t[8] : null, Tat = (Nothandlung?)o["tat"]?.GetValue<int>(), Wagt = o["wagt"]?.GetValue<int>(), TraegtSeit = o["traegt"]?.GetValue<DateTime>() ?? default, Gemeldet = t[0], HubschrauberAb = t[1], AmFussAb = t[2], TruppOben = t[3], Wieder = t[4]!.Value, TruppWieder = t[5]!.Value, Angerufen = t.Length > 6 ? t[6] : null, Retter = z[0], Fluege = z[1], RetterVerletzt = z[2], BisStelle = z[3], Stelle = z[4], Wahl = z[5] < 0 ? null : (Nothandlung)z[5], Irrtum = o["irrtum"]!.GetValue<double>(), TiefeM = o["tiefe"]!.GetValue<double>(), Trupp = L(o["trupp"]) };
-        r.Boten.AddRange(L(o["boten"])); r.AuchDrin.AddRange(L(o["drin"])); foreach (var k in o["kommen"]!.AsArray()) r.Kommen.Add((k!["da"]!.GetValue<DateTime>(), L(k["wer"]))); return r;
+        r.Boten.AddRange(L(o["boten"])); r.AuchDrin.AddRange(L(o["drin"])); foreach (var k in o["kommen"]!.AsArray()) r.Kommen.Add((k!["da"]!.GetValue<DateTime>(), L(k["wer"]), k["gefahr"]?.GetValue<double>() ?? 0)); return r;
     }
 }
 

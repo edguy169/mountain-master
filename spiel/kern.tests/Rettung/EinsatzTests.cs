@@ -67,4 +67,38 @@ public static class EinsatzTests
             using var a = Neu(); Ist.Gleich(text, JsonSerializer.Serialize(a.Speicherstand()), "geladen und wieder gespeichert ist dasselbe"); using var b = Neu(); string Weiter(Spielkern k) { var w = new Wand(k, k.Bergtour!, k.Bergtour!.Gruppen[0]); Ist.Wahr(w.Laufe(Will), "zu Ende"); return JsonSerializer.Serialize(k.Speicherstand()); } Ist.Gleich(Weiter(a), Weiter(b), "beide gehen gleich weiter");
         }
     }
+
+    /// <summary>Andere Teams haben auf dem Hinweg dieselbe Gefahr. Trifft es einen, kehren sie um, und jetzt braucht er Hilfe.</summary>
+    [Pruefung("test")]
+    public static void Auch_die_Helfer_koennen_verungluecken()
+    {
+        int unterwegs = 0, pech = 0, da = 0; for (int s = 0; s < 6; s++) foreach (bool immer in new[] { false, true })
+        {
+            using var k = AndereTeams.TeamHilfe.Kern(1966, 9 + s); k.Wuerfel.Seed($"helfer|{s}"); var tag = AndereTeams.TeamHilfe.GuterTag(k, new DateOnly(1966, 7, 1)); var x = k.BeginneMitAnderen(tag, false); var a = k.LegeTeamAn(AndereTeams.TeamHilfe.Leute(k, 2, 7), Westflanke, tag, beginn: tag.ToDateTime(new TimeOnly(3, 0))); var b = k.LegeTeamAn(AndereTeams.TeamHilfe.Leute(k, 4, 8), Westflanke, tag, beginn: tag.ToDateTime(new TimeOnly(3, 20)));
+            AndereTeams.TeamHilfe.Bis(k, tag.ToDateTime(new TimeOnly(8, 0))); k.Koerperregeln.Verletze(a.Leute.First().Koerper, Zustandsart.Beinbruch, Stufe.Schwer); bool war = false;
+            AndereTeams.TeamHilfe.Bis(k, tag.ToDateTime(TimeOnly.MinValue).AddDays(6), () => { if (a.Tour!.Gruppen.FirstOrDefault(g => g.Not is not null)?.Not is { } n && typeof(Notlage).GetProperty("Kommen", B)!.GetValue(n) is List<(DateTime Da, int[] Wer, double Gefahr)> l && l.Count > 0) { war = true; if (immer) for (int i = 0; i < l.Count; i++) l[i] = (l[i].Da, l[i].Wer, 1); else for (int i = 0; i < l.Count; i++) Ist.Wahr(l[i].Gefahr is >= 0 and < .5, $"so gefährlich ist der Weg nicht: {l[i].Gefahr:P1}"); } return !a.AmBerg && !b.AmBerg; });
+            bool traf = a.Tour!.Notmeldungen.Any(m => m.Schluessel == "notfall.helfer_verunglueckt"), kamen = a.Tour.Notmeldungen.Any(m => m.Schluessel == "notfall.helfer_da"); if (war && immer) unterwegs++; if (traf) pech++; if (kamen) da++; Console.WriteLine($"       {s} {(immer ? "Pech" : "normal")}: unterwegs {war}, verunglückt {traf}, angekommen {kamen}; Helfer {string.Join(" ", b.Tour!.Gruppen.Select(g => g.Leute.Count + " " + g.Stand))}");
+            Ist.Gleich(4, b.Tour.Gruppen.Sum(g => g.Leute.Count), "die Helfer sind danach wieder bei ihrem Team"); if (immer && war) Ist.Wahr(b.Leute.Any(l => !l.Lebt || Koerperregeln.Schlimmste(l.Koerper) >= Stufe.Mittel) || !traf, "einen hat es erwischt");
+        }
+        Console.WriteLine($"       {unterwegs} mal unterwegs, {pech} mal verunglückt, {da} mal angekommen"); Ist.Wahr(pech > 0 && da > 0, "beides kommt vor");
+    }
+
+    /// <summary>Hört der Spieler von einem anderen Team, dass jemand Hilfe braucht, geht er dieselben Schritte.</summary>
+    [Pruefung("test")]
+    public static void Der_Spieler_hilft_einem_anderen_Team()
+    {
+        int gefragt = 0, geholfen = 0; for (int s = 0; s < 8 && geholfen < 3; s++)
+        {
+            using var k = AndereTeams.TeamHilfe.Kern(1966, 9 + s); var tag = AndereTeams.TeamHilfe.GuterTag(k, new DateOnly(1966, 7, 1)); var ich = AndereTeams.TeamHilfe.Spieler(k, Westflanke, tag, 3, 8); ich.Spielweise = Spielweise.Selbst; var x = k.BeginneMitAnderen(tag, false); var b = k.LegeTeamAn(AndereTeams.TeamHilfe.Leute(k, 2, 7), Westflanke, tag, beginn: tag.ToDateTime(new TimeOnly(3, 0)));
+            var schritte = new HashSet<Einsatzschritt>(); bool verletzt = false; int opfer = b.Leute.First().Nummer, n = 0; while (!ich.Fertig && ++n < 9000)
+            {
+                k.SchrittAmBerg(); if (ich.Einsatz is { } e) schritte.Add(e.Schritt); if (!verletzt && ich.Gruppen[0].Jetzt.Hour >= 8) { verletzt = true; k.Koerperregeln.Verletze(b.Leute.First().Koerper, Zustandsart.Beinbruch, Stufe.SehrSchwer); }
+                if (x.Frage is { } f) { gefragt++; x.Antworte(true); } if (ich.Frage is { } q) ich.Antworte(ich.Gruppen.Any(g => g.Hilfsgang is not null) ? Math.Max(0, q.Moeglich.ToList().FindIndex(m => m.Art is Was.Weiter or Was.Abstieg)) : q.Rat.Nr);
+                if (ich.Notfrage is { } u) { int i = u.Moeglich.ToList().FindIndex(m => m.Was is Nothandlung.Hingehen or Nothandlung.AlleGehen or Nothandlung.MitAllem or Nothandlung.Versorgen or Nothandlung.Hinunterbringen); ich.AntworteNotfall(i < 0 ? u.Rat : i); }
+            }
+            if (schritte.Contains(Einsatzschritt.Hinkommen) || schritte.Contains(Einsatzschritt.Versorgen)) geholfen++; Console.WriteLine($"       {s}: {string.Join(" ", schritte)}; Spieler {string.Join(" ", ich.Gruppen.Select(g => g.Leute.Count + " " + g.Stand))}, die anderen {string.Join(" ", b.Tour!.Gruppen.Select(g => g.Leute.Count + " " + g.Stand))}"); Ist.Wahr(ich.Fertig, "geht zu Ende");
+            Ist.Gleich(1, ich.Gruppen.Concat(b.Tour.Gruppen).Count(g => g.Leute.Any(l => l.Nummer == opfer)), "das Opfer ist genau einmal da");
+        }
+        Console.WriteLine($"       {gefragt} mal gefragt, {geholfen} mal geholfen"); Ist.Wahr(geholfen > 0, "man kann anderen helfen");
+    }
 }

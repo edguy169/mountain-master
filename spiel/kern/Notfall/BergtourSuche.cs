@@ -57,7 +57,7 @@ public sealed partial class Bergtour
         if (g.Suche.Aufgegeben is { } seit && g.Stelle >= g.Weg.Stellen.Count) { g.GlaubtenSeit = seit; g.Suche = null; return; }
         if (g.Not?.Gemeldet is not null) return; for (int i = 0; i < 40 && g.Suche.Laeuft && g.Suche.Naechste.AddHours(r.Regeln.SuchrundeStunden / 2) <= g.Jetzt; i++) Runde(g, g.Suche, g.Not?.Art == Notart.InDerSpalte);
         // Wer lebend gefunden wird und allein nicht mehr weiterkommt, wird geholt (RETTUNG Punkt 7)
-        if (g.Suche.Gefunden && g.Not is null && g.Stelle < g.Weg.Stellen.Count && g.Lebende.Any() && MussGeholtWerden(g)) { var wer = g.Lebende.FirstOrDefault(l => l.Hilflos || l.Koerper.Gehen.Kann != Kann.Selbst); BeginneNot(g, wer ?? g.Lebende.First(), wer is null ? Notart.SitzenFest : Notart.Liegt); if (g.Suche.Finder.Length == 0) g.Not!.TruppDraussen = true; else g.Not!.Kommen.Add((g.Jetzt, g.Suche.Finder)); }
+        if (g.Suche.Gefunden && g.Not is null && g.Stelle < g.Weg.Stellen.Count && g.Lebende.Any() && MussGeholtWerden(g)) { var wer = g.Lebende.FirstOrDefault(l => l.Hilflos || l.Koerper.Gehen.Kann != Kann.Selbst); BeginneNot(g, wer ?? g.Lebende.First(), wer is null ? Notart.SitzenFest : Notart.Liegt); if (g.Suche.Finder.Length == 0) g.Not!.TruppDraussen = true; else g.Not!.Kommen.Add((g.Jetzt, g.Suche.Finder, 0)); }
         if (g.Suche.Gefunden && g.Not is { Gemeldet: null } n) { n.Gemeldet = g.Jetzt; n.Entschieden = false; Gesehen(g); }
     }
 

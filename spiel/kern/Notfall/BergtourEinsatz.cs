@@ -107,7 +107,7 @@ public sealed partial class Bergtour
         var h = g.Hilfsgang!; var halt = Gruppen.First(x => x.Nr == h.Von); if (h.Zurueck || g.Umgekehrt) { WiederZurueck(g, halt); return; }
         if (ZielVon(h) is not { } z) { Melde(g, "berg.einsatz_vorbei"); GehZurueck(g); return; }
         if (Meter(g.Feld, z.Feld) > 2 * Rettung!.Regeln.NahM && !(h.Sucht && h.Runden == 0)) { GehHin(halt, g, z, h, g.Lebende.ToList()); return; }          // sie sind inzwischen woanders
-        g.Stand = Gruppenstand.AmZiel; g.Dort = true; if (g.Not is not null) { g.Not = null; g.Hilflos = null; } z.Not!.Kommen.Add((g.Jetzt, g.Lebende.Select(l => l.Nummer).ToArray())); if (z.Jetzt < g.Jetzt && z.Not.StehtBis is { } bis && bis > g.Jetzt) z.Not.Entschieden = false;
+        g.Stand = Gruppenstand.AmZiel; g.Dort = true; if (g.Not is not null) { g.Not = null; g.Hilflos = null; } z.Not!.Kommen.Add((g.Jetzt, g.Lebende.Select(l => l.Nummer).ToArray(), 0)); if (z.Jetzt < g.Jetzt && z.Not.StehtBis is { } bis && bis > g.Jetzt) z.Not.Entschieden = false;
     }
     /// <summary>Sie sind wieder dort, wo sie losgingen, und die eigene Tour geht weiter.</summary>
     private void WiederZurueck(Berggruppe g, Berggruppe halt)
@@ -168,7 +168,7 @@ public sealed partial class Bergtour
         if (!z.Lebende.Any() || z.Stand != Gruppenstand.Unterwegs) { g.Hilfsgang = null; Melde(g, "berg.einsatz_vorbei"); if (!g.Abwaerts) KehreUm(g); return; }
         if (!nah) { if (g.Abwaerts == z.Abwaerts || Meter(g.Weg.Stellen[^1].FeldBis, z.Feld) < weit || !g.Abwaerts) return; }
         // Sie sind bei ihm. Ab jetzt sind sie eine Gruppe, versorgen ihn und bringen ihn hinunter
-        g.Hilfsgang = null; g.Stand = Gruppenstand.AmZiel; g.Dort = true; if (z.Not is { } n) n.Kommen.Add((g.Jetzt, g.Lebende.Select(l => l.Nummer).ToArray())); else { z.Leute.AddRange(g.Leute); g.Leute.Clear(); g.Seile.Clear(); g.Stand = Gruppenstand.Unten; }
+        g.Hilfsgang = null; g.Stand = Gruppenstand.AmZiel; g.Dort = true; if (z.Not is { } n) n.Kommen.Add((g.Jetzt, g.Lebende.Select(l => l.Nummer).ToArray(), 0)); else { z.Leute.AddRange(g.Leute); g.Leute.Clear(); g.Seile.Clear(); g.Stand = Gruppenstand.Unten; }
     }
 
     /// <summary>In diesem Notfall ist der Spieler Helfer oder Opfer, oder er ist auf dem Weg dorthin. null, wenn nichts ist.</summary>

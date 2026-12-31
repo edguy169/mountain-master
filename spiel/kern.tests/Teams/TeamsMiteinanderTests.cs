@@ -96,7 +96,8 @@ public static class TeamsMiteinanderTests
     [Pruefung]
     public static void Andere_helfen_in_der_Not()
     {
-        var ohne = Beinbruch(8, false); var mit = Beinbruch(8, true); Console.WriteLine($"       achtmal ein Beinbruch in der Westflanke: allein {ohne}, mit einem Team in der Nähe {mit}"); Ist.Gleich(0, ohne.Geholfen, "wo keiner ist, hilft keiner"); Ist.Wahr(mit.Geholfen >= 4, "wer nah genug ist, hilft meistens"); Ist.Wahr(mit.Lebt >= ohne.Lebt, "das schadet nicht"); Ist.Gleich(8, mit.Heim, "am Ende sind alle unten"); Ist.Gleich(8, ohne.Heim, "am Ende sind alle unten");
+        // Vierzigmal gemessen: Beim Warten auf die Helfer trifft einen ein Stein, sonst überleben alle. Darum darf einer mehr sterben (RETTUNG)
+        var ohne = Beinbruch(16, false); var mit = Beinbruch(16, true); Console.WriteLine($"       sechzehnmal ein Beinbruch in der Westflanke: allein {ohne}, mit einem Team in der Nähe {mit}"); Ist.Gleich(0, ohne.Geholfen, "wo keiner ist, hilft keiner"); Ist.Wahr(mit.Geholfen >= 12, "wer nah genug ist, hilft meistens"); Ist.Wahr(mit.Lebt >= ohne.Lebt - 1, "das schadet nicht"); Ist.Gleich(16, mit.Heim, "am Ende sind alle unten"); Ist.Gleich(16, ohne.Heim, "am Ende sind alle unten");
     }
 
     [Pruefung]

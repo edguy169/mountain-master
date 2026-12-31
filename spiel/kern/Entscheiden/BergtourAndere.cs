@@ -82,6 +82,6 @@ public sealed partial class Bergtour
     {
         if (g.Not is not { } n || Rettung is null || g.Leute.FirstOrDefault(l => l.Nummer == n.Wer) is not { Lebt: true } opfer || Hinauf(g, null) is not { } weg) return null; var aussicht = Entscheidung.Aussicht(Haelt(g, n, opfer, g.Lebende) * 24, Math.Max(0, (da - g.Jetzt).TotalHours) * 1.5); if (aussicht == HilfeAussicht.Keine && !spielerWill) return null;
         var gehen = leute.Where(m => { if (spielerWill && m.Spieler) return true; var p = m.Jetzt(g.Jetzt); return E.Gefahr(p, Moeglich(weg, g, p)) <= E.GrenzeRettung(p, m.Naehe(n.Wer), m.Ziel, aussicht); }).ToArray(); if (gehen.Length < 2 && !spielerWill && (gehen.Length == 0 || (da - g.Jetzt).TotalHours > .5)) return null;           // allein geht keiner weit
-        n.Kommen.Add((da, gehen.Select(m => m.Nummer).ToArray())); return (da, gehen);
+        n.Kommen.Add((da, gehen.Select(m => m.Nummer).ToArray(), HinGefahr(weg, (da - g.Jetzt).TotalHours))); return (da, gehen);
     }
 }
