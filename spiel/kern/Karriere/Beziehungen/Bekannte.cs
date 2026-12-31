@@ -12,7 +12,7 @@ public sealed partial class Beziehungsthema
     {
         BeiWahl("schuld", (f, w, _) => { if (w == "widerspricht") Wehrt(f.Von, 1); else if (w == "macht_oeffentlich") Wehrt(f.Von, 2); });
         BeiWahl("wiedergetroffen", (f, w, _) => { if (w == "zusammen_los") GehtMitIhmLos(f.Von); });
-        BeiWahl("freund_getrennt", (f, w, _) => { if (!Lebt(f.Von) || w == "nichts_tun") return; K.Leute.Erholt(f.Von, 1); if (w == "anrufen") Redet(f.Von); else if (w == "mit_ihm_los") { Redet(f.Von); GehtMitIhmLos(f.Von); } });
+        BeiWahl("freund_getrennt", (f, w, _) => { if (!Lebt(f.Von) || w == "nichts_tun") return; K.Leute.Erholt(f.Von, 1); if (w == "anrufen") { Redet(f.Von); Schreibe(f.Von, TextRef.Von("karriere_beziehungen.angerufen", ("wer", Name(f.Von)))); } else if (w == "mit_ihm_los") { Redet(f.Von); GehtMitIhmLos(f.Von); } });
         BeiWahl("paar_getrennt", (f, w, _) => { if (w != "raushalten") HaeltZu(w == "zu_ihm" ? f.Von : (int)f.Zahl, w == "zu_ihm" ? (int)f.Zahl : f.Von); });
         BeiWahl("traum_weg", (f, w, _) => RaetZumTraum(f.Von, w, (int)f.Zahl));
         BeiWahl("vorschlagen", (f, w, _) => { if (w != "schlaegt_vor") return; bool ja = LegtWortEin(K.Spieler, f.Von, (int)f.Zahl); if (Lebt(f.Von)) Schreibe(f.Von, TextRef.Von(ja ? "karriere_beziehungen.vorschlag_ja" : "karriere_beziehungen.vorschlag_nein", ("wer", Name(f.Von)))); });

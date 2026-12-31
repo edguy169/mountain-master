@@ -80,7 +80,7 @@ public sealed partial class Beziehungsthema
     /// <summary>Kommt die Wahrheit heraus, geben die Angehörigen dem die Schuld, der sie verdient.</summary>
     private void LawineKommtHeraus(Geheimnis g)
     {
-        foreach (var x in _falsch.Where(x => x.Fahrt == g.Fahrt && x.Vorn == g.Taeter && x.Anderer == g.Opfer).ToArray()) { _falsch.Remove(x); GebenSchuld(x.Glaeubige, x.Anderer, -1, null, 0); GebenSchuld(x.Glaeubige, x.Vorn, 1, null, 0); }
+        foreach (var x in _falsch.Where(x => x.Fahrt == g.Fahrt && x.Vorn == g.Taeter && x.Anderer == g.Opfer).ToArray()) { _falsch.Remove(x); GebenSchuld(x.Glaeubige, x.Vorn, 1, null, 0); }
     }
 
     // ---- Der Spieler erzählt zuhause davon ----------------------------------------------------------------------------------------------------------------------------

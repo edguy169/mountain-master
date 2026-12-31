@@ -1111,8 +1111,8 @@
     "karriere_beziehungen.reise_vergessen"
    ],
    "antworten": [
-    "reise_fahren",
     "reise_brechen",
+    "reise_fahren",
     "reise_verschieben"
    ],
    "werte": [
@@ -1267,6 +1267,7 @@
    ],
    "antworten": [],
    "werte": [
+    "kinder",
     "partner",
     "wer",
     "ziel"
@@ -1860,9 +1861,9 @@
     "karriere_beziehungen.kauf_geplatzt"
    ],
    "antworten": [
+    "erst_der_berg",
     "kaufen_ja",
-    "kaufen_warten",
-    "erst_der_berg"
+    "kaufen_warten"
    ],
    "werte": [
     "naehe",
@@ -2380,7 +2381,6 @@
     "naehe",
     "nah",
     "ort",
-    "partner",
     "von",
     "wer"
    ],
@@ -2520,7 +2520,6 @@
    "werte": [
     "geld",
     "naehe",
-    "partner",
     "war",
     "wer"
    ],
@@ -2554,10 +2553,12 @@
    "beispiel": "Sie ist weg. Hast du am Wochenende was vor?",
    "kennung": "zuhause.freund_getrennt",
    "weg": [
-    "frage"
+    "frage",
+    "tagebuch"
    ],
    "texte": [
-    "karriere_beziehungen.frage_freund_getrennt"
+    "karriere_beziehungen.frage_freund_getrennt",
+    "karriere_beziehungen.angerufen"
    ],
    "antworten": [
     "anrufen",
@@ -2655,7 +2656,6 @@
     "betrag",
     "kinder",
     "naehe",
-    "partner",
     "wer",
     "ziel"
    ],
@@ -3613,7 +3613,6 @@
    ],
    "werte": [
     "alter",
-    "naehe",
     "touren"
    ],
    "bedingungen": {}
@@ -3896,7 +3895,6 @@
    ],
    "werte": [
     "alter",
-    "naehe",
     "tage",
     "wer",
     "ziel"
@@ -3996,8 +3994,13 @@
     "studium",
     "beruf_construction",
     "beruf_factory_industrial",
+    "beruf_forestry",
     "beruf_general_worker",
-    "beruf_part_time_11"
+    "beruf_part_time_11",
+    "beruf_tradesperson",
+    "beruf_office_admin",
+    "beruf_ski_work",
+    "beruf_teacher"
    ],
    "werte": [],
    "bedingungen": {}
@@ -11565,6 +11568,7 @@
    ],
    "antworten": [],
    "werte": [
+    "naehe",
     "seite",
     "wer",
     "ziel"
@@ -12161,8 +12165,8 @@
    "antworten": [
     "ja",
     "ja_absagen",
-    "nein_weil",
-    "nein"
+    "nein",
+    "nein_weil"
    ],
    "werte": [
     "kosten",
@@ -12504,8 +12508,7 @@
    "antworten": [],
    "werte": [
     "ort",
-    "wer",
-    "ziel"
+    "wer"
    ],
    "bedingungen": {}
   },

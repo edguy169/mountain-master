@@ -61,7 +61,7 @@ public static class Ereignisprobe
         Speichere(); return; void Speichere() { if (nach.Length > 0) File.WriteAllText(nach, m.Als().ToJsonString(new JsonSerializerOptions { WriteIndented = true, Encoder = System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping })); }
     }
     /// <summary>Zehn verschiedene Leben: ein gewöhnliches, gerade 18 mit Abitur, 17 in der Lehre, ein Profi im Zelt, verheiratet und häuslich, eine Frau mit Mann, ein Star, ein Leiter mit Schützling, ein Paar von Kletterern, jemand mit 45.</summary>
-    private static Karrierewelt Anfang(int saat, int leute)
+    internal static Karrierewelt Anfang(int saat, int leute)
     {
         var kern = KletterHilfe.Neu(saat); var x = kern.NeuerKletterer().Fertig(kern.Kartei, kern.Wuerfel); void Alter(int j) => x.Geburtstag = new DateOnly(1962 - j, 3, 15); void Ort(string land, string ort) => (x.Land, x.Heimat) = (land, ort);
         switch ((saat - 1) % 10) { case 1: Alter(18); Ort("GERMAN", "München"); break; case 2: Alter(17); Ort("GERMAN", "München"); break; case 3: Alter(24); Ort("AMERICAN", "Denver"); break; case 4: Alter(27); Ort("GERMAN", "München"); x.Frau = false; break; case 5: Alter(26); Ort("AUSTRIAN", "Innsbruck"); x.Frau = true; break; case 6: Alter(30); break; case 7: Alter(33); break; case 8: Alter(25); Ort("GERMAN", "Garmisch"); break; case 9: Alter(45); break; }
@@ -81,12 +81,12 @@ public static class Ereignisprobe
     private static readonly string[] Tut = { "training", "klettergarten", "freunde", "familie", "erholung", "schreiben", "vortrag", "interviews", "treffen", "arbeit" };
     private static void Woche(Karrierewelt k, Random z) { foreach (var t in Enum.GetValues<DayOfWeek>()) { string was = Tut[z.Next(Tut.Length)]; k.Kalender.SetzeWochentag(t, new Tagesplan(new Kern.Karriere.Tat(was), was == "freunde" ? null : new Kern.Karriere.Tat("freunde"))); }; }
 
-    private static string _proben = ""; private static TextWriter _aus = Console.Out;
+    internal static string _proben = ""; internal static TextWriter _aus = Console.Out;
     /// <summary>
     /// Kommt eine Frage in allen Karrieren zum ersten Mal, wird sie ganz durchprobiert: Die Welt wird mit der offenen Frage gespeichert und je Antwort neu geladen. Jede Antwort muss am Ende etwas anderes bewirken, sofort oder spätestens nach drei Wochen.
     /// Und eine Welt, die mit der offenen Frage zweimal gespeichert und geladen wurde, geht genauso weiter wie die, die nur einmal geladen wurde.
     /// </summary>
-    private static void Pruefe(Karrierewelt k, Karrierefrage f)
+    internal static void Pruefe(Karrierewelt k, Karrierefrage f)
     {
         if (_proben.Length == 0) return; string datei = Path.Combine(_proben, f.Text.Schluessel + ".txt"); try { using var neu = new FileStream(datei, FileMode.CreateNew); } catch (IOException) { return; }
         var aus = new List<string>(); string Danach(int wahl, int tage, bool zweimal) { var w = Kopie(k); if (zweimal) w = Kopie(w); w.Fragen.Beantworte(f.Nr, wahl); Ruhig(w, tage); return Weltprobe.Stand(w); }
