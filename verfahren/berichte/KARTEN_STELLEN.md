@@ -519,3 +519,176 @@ Am Eiger liegen einige Stellen auf demselben Feld (Drittes Eisfeld und Todesbiwa
 | 98_principal_cordillera_cerro_mercedario | 0 | 2 | 0 | 0 |
 | 98_principal_cordillera_cerro_tupungato | 0 | 0 | 0 | 0 |
 | 99_central_tien_shan | 31 | 43 | 2 | 0 |
+
+# KARTEN-S 3 (31.12.2026, Chat G1)
+
+Von den 292 geraden Wandrouten sind 34 berichtigt (18 wichtige, 16 andere), 219 gerade geprüft (83 wichtige) und 39 gerade geblieben, weil die Seite eines Quergangs nirgends steht (24 wichtige). Dazu kommen Hasse-Brandler und Comici an der Großen Zinne (Punkt 8). Kein Neubau, alle Feldnummern sind gleich geblieben, die Gefahren aller Felder auch.
+
+**Warum so viele gerade bleiben.** Die geraden Linien sind fast alle Platzhalter. In der Recherche stehen dort nur Drittel („unteres Drittel, Wandmitte, oberes Drittel“) und kein Verlauf. In Yosemite steht nur bei der Regular Northwest Face ein Weg Schritt für Schritt, und zwar in deinem Auftrag. Bei den anderen 19 wichtigen gibt es im Projekt keine Seite für einen Quergang, und erfinden soll ich keine.
+
+### Punkt 0, zehn berühmte Stellen
+
+| Stelle | Befund |
+|---|---|
+| Erste Stufe (Everest) | Das Feld daneben war Fels 3, die Stelle ist umgezogen |
+| Felsband (Cho Oyu) | umgezogen auf das Felsfeld daneben, Fels 2 |
+| Headwall (Cerro Torre) | umgezogen auf Fels 7 |
+| Erstes Felsband (Denali) | umgezogen auf Fels 6 |
+| Gipfelturm des Ogers | umgezogen auf Fels 6 |
+| Summit Rocks (Aoraki) | umgezogen auf Fels 4 |
+| Schneefleck (Bugaboos) | Das Feld neben der Route ist jetzt Schnee, das einzige Feld mit neuem Untergrund |
+| Denali Pass, Windy Corner, Travesía (Aconcagua) | Firn, Gletscher und Geröll sind dort richtig. Die Erwartung war falsch, nichts geändert |
+
+### Regular Northwest Face, das Muster
+
+Der Einstieg liegt jetzt rund 60 m weiter links, dort geht es gerade hinauf. Die Robbins Traverse führt nach rechts, mit Hinüberpendeln. Dann Kamine, auf dem Band nach rechts, Riss zur Big Sandy Ledge, Zig-Zags nach links oben. Die Thank God Ledge ist rund 25 m lang und geht über drei Felder nach links, das Gehfeld in der Mitte und die Stücke davor sind als Band eingetragen. Darüber enger Kamin und Platten. Der Lagerplatz auf der Big Sandy Ledge ist mit umgezogen.
+
+### Punkt 8, Direttissima
+
+Die ganze Liste für alle Karten steht in `verfahren/DIRETTISSIMA.md` (Programm `direttissima_liste.py`, misst wie das Spiel, an Yosemite und den Drei Zinnen mit dem Spiel selbst verglichen, gleich).
+
+- **Große Zinne, Nordwand.** Jetzt gilt Hasse-Brandler von 1958 und nicht mehr Comici von 1933. Bei Hasse-Brandler war ein Knick am Wandfuß ein Fehler der Karte. Comici geht jetzt gerade durch die gelbe Wand und quert in der Mitte nach links. Dass Comici dort quert, weiß ich aus eigenem Wissen, im Projekt steht es nicht.
+- **Half Dome.** Es gilt keine mehr. Die Regular ist mit dem richtigen Verlauf nicht mehr gerade genug. Die Direct Northwest Face geht gerade hinauf, endet aber rund 100 m rechts vom höchsten Punkt, deshalb zählt sie nicht. Sie galt auch vorher nicht, es war die Regular.
+- **Lost Arrow.** Es gilt nur noch der Chimney von 1947, ein durchgehender Kamin. Lost Arrow Direct von 1968 liegt mit 36 m knapp über der Grenze von 30 m.
+- **Sentinel.** Steck-Salathé und West Face gelten weiter. Zu beiden steht im Projekt kein Quergang.
+- **Washington Column.** The Prow gilt, das passt zur Kante.
+- **Routen mit „Direttissima“ oder „Direct“ im Namen.** Es gibt 230, davon gelten 13. Die meisten enden an einem anderen Gipfelpunkt, sind lange Eisrouten mit weitem Anlauf oder die Wand ist unter 300 m. Sie stehen einzeln in der Liste, mit Grund. An der Karte ist dort nichts geändert.
+
+### Fragen an dich
+
+1. **Zählen Grate als Direttissima?** Heute gelten auch reine Gratwege, zum Beispiel der Stüdlgrat am Großglockner von 1864 und der Südgrat der Ulvetanna. Vorschlag: Ein Grat zählt nicht, nur eine Route durch die Wand. Nicht eingebaut, weil das eine Regel im Spiel ist und keine Karte.
+2. **Matterhorn-Nordwand.** Dort gilt die Schmid-Route von 1931, die in echt schräg durch die Wand geht. Die Karte hat sie als Falllinie, weil die Recherche keinen Verlauf nennt. Vorschlag: mit der nächsten Recherche den Verlauf holen, dann berichtige ich sie.
+3. **Die offenen Quergänge.** Für die Routen in der Tabelle „weil die Angabe fehlt“ reicht je Route ein Wort, links oder rechts. Vorschlag: ein kleiner Rechercheauftrag nur dafür, die wichtigen zuerst.
+
+### Was beim Umlegen gilt
+
+- Felder, über die schon andere Routen gehen, behalten ihre Schwierigkeit. Die schwerste Stelle jeder Route ist so schwer wie angegeben.
+- Ein Feld in der Wand ist rund 25 m breit. Ein Quergang, der kürzer ist, ist auf der Karte nur ein Feld.
+- Am Uli Biaho ist ein Feld von Eis auf Fels gewechselt, weil die Route dort jetzt durch Fels geht.
+- Die Verläufe stehen in `verfahren/verlauf/`, eine Zeile je Route. Eine neue Angabe trägt man dort ein und startet `linien_verlauf.py` mit dem Namen der Karte.
+
+### Prüfungen
+
+PRUEFUNGEN
+
+Bilder vorher (rot) und nachher (grün) in `verfahren/berichte/bilder_linien/`: alle wichtigen Routen in Yosemite, dazu Fitz Roy, Marmolada und Sass Maor, Civetta und Große Zinne, Mount Hooker, Laliderer, Meije und Kaiser.
+
+### Tabelle, berichtigte Routen
+
+Seitlich heißt, wie weit die Linie höchstens neben der geraden Verbindung von Einstieg und Ausstieg liegt.
+
+| Karte | Route | Wichtig | vorher | nachher | Grundlage | sicher oder geschätzt |
+|---|---|---|---|---|---|---|
+| 09 yosemite | Regular Northwest Face | A | 0 m | 53 m | Einstieg links im gegliederten Wandteil, Robbins Traverse nach rechts mit Hinüberpendeln, Kamine, auf dem großen Band nach rechts, Riss zur Big Sandy Ledge, Zig-Zags nach links oben, Thank God Ledge rund 25 m nach links, enger Kamin und Platten (Beschreibung im Auftrag). | Richtung nach der Angabe, Maße geschätzt |
+| 09 yosemite | Hockey Night in Canada | B | 15 m | 19 m | Erste Länge der Wall of Early Morning Light, nach links bis zum Ende des Blackhawk, dort rund 18 m nach rechts zurück, dann über die Mescalito in die alte Dawn Wall. | Richtung nach der Angabe, Maße geschätzt |
+| 09 yosemite | Gulf Stream | B | 10 m | 22 m | Eigene Linie am Ostrand der Nordamerikakarte, mündet in die Atlantic Ocean Wall und verlässt sie weiter oben wieder. | Richtung nach der Angabe, Maße geschätzt |
+| 03 k2 | Südpfeiler (Westwand), Speck 2013 | A | 6 m | 25 m | Zuletzt zwei Seillängen auf der Route von 1988, dann nach links auf gemischtem Gelände zum Schlussgrat. | Richtung nach der Angabe, Maße geschätzt |
+| 08 dolomiten marmolada | Ostwand, Solleder-Kummer-Route | A | 7 m | 41 m | Nach der großen Cengia eine Rampe rechts aufwärts (35 m), danach im Diedro weiter. | Richtung nach der Angabe, Maße geschätzt |
+| 08 tre cime | Philipp-Flamm durch die große Verschneidung zur Punta Tissi | A | 12 m | 36 m | Unten Risse an der rechten Wand der Hauptverschneidung, unter dem großen Dach in den Boden der breiten Verschneidung. | Richtung nach der Angabe, Maße geschätzt |
+| 08 tre cime | Hasse-Brandler (Direttissima) durch die Nordwand der Cima Grande | A | 31 m | 15 m | Geht als Direttissima gerade hinauf, der Knick nach links am Wandfuß war ein Fehler der Karte. | Richtung nach der Angabe, Maße geschätzt |
+| 08 tre cime | Comici-Dimai durch die Nordwand der Cima Grande | A | 22 m | 34 m | Gerade durch die gelbe untere Wand, in der Mitte Quergang nach links in den leichteren oberen Teil (eigenes Wissen, keine Quelle im Projekt). | geschätzt, bitte ansehen |
+| 10 fitz roy cerro torre | El Bastardo (Westwand und Südwand) | A | 8 m | 49 m | An der Scharte Quergang nach Osten (von vorn rechts) zum Fuß des großen Rissystems, dann gerade hinauf. | Richtung nach der Angabe, Maße geschätzt |
+| 10 fitz roy cerro torre | Historia sin Fin (Westwand) | A | 14 m | 72 m | Oben vereint mit der Supercanaleta, über 3000 m gemeinsam zum Gipfelhang. | Richtung nach der Angabe, Maße geschätzt |
+| 128 wadi rum | Inshallah Factor | A | 4 m | 25 m | Achte Seillänge Quergang nach links, neunte Seillänge Quergang nach rechts auf das große Band. | Richtung nach der Angabe, Maße geschätzt |
+| 16 wetterstein und karwendel | Gerade Nordwand Rebitsch und Spiegl | A | 11 m | 14 m | Oben Rampe hinüber zur Herzogkante und auf dieser zum Gipfel. | Richtung nach der Angabe, Maße geschätzt |
+| 16 wetterstein und karwendel | Herzogkante (Nordkante) | A | 11 m | 24 m | Bis zur 17. Seillänge an der Kante, in der 18. ausgesetzte Querung nach links in die Nordwand. | Richtung nach der Angabe, Maße geschätzt |
+| 173 guiana highlands | Great Northern Prow | A | 3 m | 8 m | Unten gemeinsam mit der britischen Route, oben Neuland links davon. | Richtung nach der Angabe, Maße geschätzt |
+| 188 wind river range wolfs head | Boissonneault-Larson | A | 5 m | 29 m | Hat bei 3466 m eine gemeinsame Stelle mit Third Eye (links daneben). | Richtung nach der Angabe, Maße geschätzt |
+| 188 wind river range wolfs head | Jaded Lady | A | 3 m | 51 m | Weicht rechts um die Wandnase aus, dann nach links zurück und in die Robbins-Route. | Richtung nach der Angabe, Maße geschätzt |
+| 188 wind river range wolfs head | Original Sin | A | 5 m | 51 m | Die ersten viereinhalb Seillängen auf der alten Route (Robbins), dann Hakenleiter um die Nase nach links, oben wie Jaded Lady. | Richtung nach der Angabe, Maße geschätzt |
+| 18 kaisergebirge | Piaz-Weg (Westwand) | A | 7 m | 26 m | Steil rechts los, über Bänder und die Piazwand, dann Seilzugquergang nach links (30 m) und Kamin zum Grat. | Richtung nach der Angabe, Maße geschätzt |
+| 204 black canyon of the gunnison | Dragon Route (The Dragon) | A | 5 m | 21 m | Über dem zweiten Schuttfeld nach links oben an den Hals des Ersten Drachen. | Richtung nach der Angabe, Maße geschätzt |
+| 68 hohe tatra | Obere Nordwand über den Nemecký rebrík (Weg von 1912) | A | 4 m | 40 m | Über dem schrägen Band eine Rampe nach links, dann gestufte Rinnen unter den Gipfel. | Richtung nach der Angabe, Maße geschätzt |
+| 72 katalonische berge pedraforca | Nordwand, Via Estasen | A | 4 m | 31 m | Links durch eine Rinne, Quergang zum Pitó de l'Estasen, dann leichte Rinne nach rechts. | Richtung nach der Angabe, Maße geschätzt |
+| 78 kanadische rockies mount robson | Emperor Face, House-Haley | A | 6 m | 88 m | Oben die letzte Seillänge von Logan-Stump (rechts daneben). | Richtung nach der Angabe, Maße geschätzt |
+| 08 dolomiten marmolada | Südostwand, Biasin-Scalet-Route | C | 9 m | 47 m | Die ersten 100 m gemeinsam mit der Solleder, dann nach links auf die eigene Linie. | Richtung nach der Angabe, Maße geschätzt |
+| 08 dolomiten marmolada | Vinatzer-Castiglioni, Südwand der Punta Rocca (Erstbegehung 1936) | B | 13 m | 34 m | Bis zur Terrasse dieselbe Linie wie Vinatzer-Messner, darüber links vom Messner-Ausstieg. | Richtung nach der Angabe, Maße geschätzt |
+| 106 qionglai mountains | Nordwestwand, russische Route Bloody Sunset zur Inside Line (2009) | C | 10 m | 20 m | Nach 14 Seillängen Querung nach links in die Rinne der Inside Line, darüber rechts ansteigende Schneerampe. | Richtung nach der Angabe, Maße geschätzt |
+| 10 fitz roy cerro torre | Versuche von Bonapace 1995 und 2000 (Westwand) | B | 6 m | 48 m | Zuerst in Richtung der Scharte, kurz davor Quergang nach links über steile Risse in die Westwand. | Richtung nach der Angabe, Maße geschätzt |
+| 18 kaisergebirge | Graspolsterplatten | C | 9 m | 44 m | Links am ersten Hufeisen vorbei, darüber in einer Schleife zurück unter den Dachriegel. | Richtung nach der Angabe, Maße geschätzt |
+| 29 bernina bergell | Ringo Star | B | 12 m | 41 m | Unten links am Dach vorbei, ab 2732 m rechts haltend und schräg rechts zu einem Riss. | Richtung nach der Angabe, Maße geschätzt |
+| 33 ecrins | Südwand des Doigt de Dieu (Pic Central) | B | 6 m | 87 m | Langer Quergang nach links, Sporn und noch ein Quergang nach links, vom großen Band nach rechts, langer steigender Quergang, oben zwei Seillängen nach links. | Richtung nach der Angabe, Maße geschätzt |
+| 36 cottische alpen | Ostwand, Via Motti | B | 5 m | 31 m | Seillängen 1 bis 3 nach links bis auf die Kante, dann zurück nach rechts, in der fünften Quergang rechts abwärts. | Richtung nach der Angabe, Maße geschätzt |
+| 39 tuolumne | Airstream | B | 2 m | 25 m | Unten querende Bänder nach rechts oben, in der neunten Seillänge nach rechts auf ein schräges Band. | Richtung nach der Angabe, Maße geschätzt |
+| 39 tuolumne | Beeline | C | 3 m | 18 m | Einstieg ganz rechts, am Grat oben nach links zum Gipfel. | Richtung nach der Angabe, Maße geschätzt |
+| 39 tuolumne | Polish Route | B | 4 m | 17 m | In der zweiten Seillänge nach links aufwärts, in der fünften nach links unter einer Schuppe hindurch. | Richtung nach der Angabe, Maße geschätzt |
+| 71 pyrenaeen mallos de riglos | El Puro, Weg der Erstbesteiger (Normalweg) | B | 3 m | 31 m | Diagonale nach links und am Gesims weiter nach links, dann Querung nach rechts zur Höhle. | Richtung nach der Angabe, Maße geschätzt |
+| 74 kaukasus ushba | Südgipfel, georgische Nordwestwand (Marr) | B | 11 m | 53 m | Vom Georgischen Band Querung der Wand nach links zum Sattel. | Richtung nach der Angabe, Maße geschätzt |
+| 78 kanadische rockies north twin peak | Andromeda Strain | B | 5 m | 42 m | Quergang nach rechts, Wandstufe, Quergang zurück. | Richtung nach der Angabe, Maße geschätzt |
+
+### Gerade geblieben, weil die Angabe fehlt (39)
+
+Hier ist ein Quergang belegt oder wahrscheinlich, aber die Seite oder das Maß steht nirgends, oder das Stück liegt nicht in der Wand der Karte. Unsicheres steht nur hier, nicht im Spiel. Mit der Seite (links oder rechts) ist jede davon schnell eingebaut.
+
+| Karte | Route | Wichtig | seitlich | Was fehlt |
+|---|---|---|---|---|
+| 09 yosemite | Chouinard-Herbert | A | 4 m | Dach und Afro-Cuban Flakes sind genannt, die Seite, zu der man ausweicht, nicht. |
+| 09 yosemite | East Buttress | A | 4 m | Umgehung der Hakenleiter möglich, Seite nicht belegt. |
+| 09 yosemite | Tangerine Trip | A | 4 m | Quergänge zwischen 1650 und 1850 m sind belegt, die Seite nicht. |
+| 09 yosemite | Zodiac | A | 6 m | Dach am Nipple und Mark of Zorro genannt, seitliche Maße nicht. |
+| 02 rolwaling cho oyu | Westwand (amerikanisch-nepalesische Expedition 1979), Erstbesteigung des Hauptgipfels | A | 9 m | Eisrippe quer durch die Wand belegt, Richtung nicht genannt. |
+| 03 k2 | Eternal Flame (Ewige Flamme), Südpfeiler | A | 14 m | Pendeln bei 5600 m genannt, Seite nicht. |
+| 03 k2 | Westgrat und Nordwestgrat, britische Erstbesteigung 1956 | A | 8 m | Umgehung der Felsstufe über die Südwand belegt, liegt nicht in diesem Wandstück. |
+| 10 fitz roy cerro torre | Anglo-Americana (Westwand) | A | 5 m | Schuppen rechts am Südgrat, dann Quergang nach links zurück. Die Linie läuft schon am rechten Rand des Wandstücks, weiter rechts hat die Karte keine Wand. |
+| 10 fitz roy cerro torre | Anglo-Americana, Variante directa | A | 4 m | Schuppen rechts am Südgrat, dann Quergang nach links zurück. Die Linie läuft schon am rechten Rand des Wandstücks, weiter rechts hat die Karte keine Wand. |
+| 10 fitz roy cerro torre | The Colorado Route (Südwand) | A | 3 m | Quergang in der vierten Seillänge belegt, Seite nicht genannt. |
+| 14 denali | North Buttress, Moonflower Buttress (Bibler und Klewin, 1983) | A | 17 m | Tamara's Traverse (rund 45 m) und Hinüberpendeln belegt, Seite nicht genannt. Das Pendeln steht schon in der Route. |
+| 163 cordillera huayhuash | Westwand, Simpson-Yates | A | 4 m | Diagonale Rampe belegt, Richtung nicht genannt. |
+| 165 pamir alai | Direkte Nordwand Rutschkin und Odinzow | A | 16 m | Quergang und Pendler zwischen 4209 und 4487 m belegt, Seite nicht genannt. |
+| 16 wetterstein und karwendel | Bayerischer Traum | A | 4 m | Quergang in den ersten vier Seillängen belegt, Seite nicht genannt. |
+| 173 guiana highlands | Cutting the Line | A | 4 m | Quergänge unter Dächern belegt, Seite nicht genannt. |
+| 179 high hindu kush noshaq | Nordwand, Pfeiler mit Eisquergang (King, Zawada 1977) | A | 7 m | Eisquergang belegt, Seite nicht genannt. |
+| 194 baffin island walker citadel | Südostwand, Superunknown | A | 5 m | Querung im oberen Teil belegt, Seite nicht genannt. |
+| 29 bernina bergell | Marinelli Couloir (Südwand) | A | 3 m | Rinne links, dann rechts, liegt über dem Wandstück der Karte. |
+| 33 ecrins | Voie Gamma | A | 16 m | Verschneidung nach rechts (40 m) liegt unter dem Wandstück der Karte. |
+| 45 totes gebirge | Prielüberschreitung über Kleinen Priel und Nordgrat | A | 3 m | Gratweg, das kurze Wandstück folgt dem eingezeichneten Steig. |
+| 45 totes gebirge | Schlossgespenst und Direkter Nordgrat | A | 4 m | Rüsselquergang belegt, Seite nicht genannt. |
+| 69 julische alpen | Nordwand: Slowenische Route | A | 5 m | Band und Querung unter dem Fenster liegen über dem Wandstück der Karte. |
+| 75 north cascades early winters spires | Südturm, Direct East Buttress | A | 4 m | Dachquergang und Hakenleiter um die Kante belegt, Seite nicht genannt. |
+| 78 banff und bow valley | Direttissima | A | 4 m | Langer Quergang unter dem Dach belegt, Seite nicht genannt. |
+| 05 mont blanc | Messner-Rampe, Nordwand | C | 16 m | Rampe zum Eisfeld belegt, Richtung nicht genannt. |
+| 08 tre cime | Agoge durch die Südwestwand | C | 4 m | Sockel links, Maße unklar (nur Suchtreffer). |
+| 08 tre cime | Hyperscotoni durch die Südwestwand | C | 6 m | Kreuzung mit der Lacedelli nach dem ersten Band, nur aus einem Suchtreffer. |
+| 128 wadi rum | I.B.M. (Inshallah, Bokra, Mumkin) | C | 3 m | Unten links im breiten Kamin, das bleibt im selben Feld. |
+| 128 wadi rum | Rock Empire | C | 4 m | Querung hinter den Pfeiler (20 m) belegt, Seite nicht genannt. |
+| 14 denali | Levitation and Hail Marys (Südwand, 2004) | C | 6 m | Pendeln belegt, Seite und Höhe nicht genannt. |
+| 164 bugaboos | South Tower – Pfeiler der Ostwand (Turk-Thompson) | B | 4 m | Quergang belegt, Seite nicht genannt. |
+| 16 wetterstein und karwendel | Inferno und Ekstase | B | 8 m | Abfallende Querung über dem Pfeilerkopf belegt, Seite nicht genannt. |
+| 18 kaisergebirge | Via Aqua | B | 11 m | Quergang belegt, Seite nicht genannt. |
+| 24 grossglockner zillertal | Mayerlrampe | B | 4 m | Rampe belegt, Richtung nicht genannt. |
+| 33 ecrins | La Barretasse | B | 12 m | Rampe oben belegt, Richtung nicht genannt. |
+| 56 neuseelaendische alpen aoraki mount cook | Mists of Avalon | B | 6 m | Mündet in den Left Buttress, die gemeinsame Strecke bis zum Gipfel müsste neu gelegt werden. Nicht eingebaut. |
+| 78 kanadische rockies north twin peak | House-Prezelj, Nordwand (Variante zu Lowe-Jones) | B | 6 m | Pendelquergang belegt, Seite nicht genannt. |
+| 78 kanadische rockies north twin peak | Nordwand (Lowe-Glidden) | B | 8 m | Ausstieg nach rechts liegt über dem Wandstück der Karte. |
+| 88 cordillera blanca huascaran sur | Ostwand, Camino del Enfermo | B | 4 m | Ausstieg rechts oben liegt über dem Wandstück der Karte. |
+
+### Gerade geprüft (219)
+
+Mit eigenem Grund:
+
+| Karte | Route | Wichtig | seitlich | Grund |
+|---|---|---|---|---|
+| 09 yosemite | Dihedral Wall | A | 6 m | Verschneidungen übereinander, die Linie lehnt schon rund 35 m nach links. |
+| 09 yosemite | Direct Northwest Face | A | 0 m | Direkte Linie rechts der Regular, keine Quergänge genannt. |
+| 09 yosemite | Lost Arrow Chimney | A | 0 m | Folgt einem durchgehenden Kamin. |
+| 09 yosemite | The Prow | A | 4 m | Folgt der Kante des Pfeilers, keine Quergänge genannt. |
+| 09 yosemite | Bad to the Bone | B | 10 m | Die gemeinsamen Seillängen liegen schon auf denselben Feldern. |
+| 09 yosemite | Highway to Hell | B | 11 m | Die gemeinsamen Seillängen liegen schon auf denselben Feldern. |
+| 09 yosemite | Lost Arrow Direct | B | 4 m | Direkte Linie, keine Quergänge genannt. |
+| 09 yosemite | The Secret Passage | B | 9 m | Der Übergang von Eagle's Way zur Bad to the Bone (rechts) steckt schon in der Linie, die Routen liegen dort dicht beieinander. |
+| 10 fitz roy cerro torre | Carril Rápido (Südwand rechts) | A | 8 m | Der gemeinsame Teil mit der Filo Este liegt über dem Wandstück. |
+| 10 fitz roy cerro torre | El Flaco con Domingo (Nordwand) | A | 13 m | Der gemeinsame Teil mit der Tehuelche liegt in einer anderen Wand unter diesem Stück. |
+| 10 fitz roy cerro torre | Gracias a la Vida (Westpfeiler, Westwand) | A | 10 m | Eine durchgehende Verschneidung. |
+| 10 fitz roy cerro torre | Yacaré (Ostwand) | A | 6 m | Eigene Spaltenrisse gerade hinauf, der gemeinsame Teil liegt an einer anderen Wand. |
+| 18 kaisergebirge | Plattendirettissima | A | 8 m | Direttissima, keine Quergänge genannt. |
+| 197 academy of sciences range | Südwand direkt (Waliew 1980) | A | 5 m | Direkte Linie, keine Quergänge genannt. |
+| 204 black canyon of the gunnison | Forrest-Walker | A | 10 m | Nach der Quelle gerade hoch. |
+| 75 north cascades early winters spires | Liberty Crack | A | 4 m | Folgt einem durchgehenden Risssystem. |
+| 78 banff und bow valley | Grillmair Chimneys | A | 3 m | Folgt einer Reihe von Kaminen. |
+| 05 mont blanc | Westwand (vom Plan de l’Aiguille am rechten Fuß der Charmoz-Grépon-Rinne) | B | 6 m | Riss und Kamin liegen nur 8 m auseinander. |
+| 06 eiger moench jungfrau | Nordwand, Renaissance | B | 14 m | Die gemeinsamen Seillängen mit Ghilini-Piola liegen schon auf derselben Linie. |
+| 08 dolomiten marmolada | Schmittkamin (Erstbesteigung der Fünffingerspitze 1890) | B | 4 m | Folgt einem durchgehenden Kamin. |
+| 197 academy of sciences range | Schräg durch die Südwestwand (Pelechow 1977, Versuch) | C | 5 m | Geht schräg durch die Wand und ist auch so eingezeichnet. |
+| 29 bernina bergell | Via Belica und Koller | B | 9 m | Nach der Quelle ein gerader Riss. |
+
+Bei den übrigen 197 steht in Abschnitten, Wegpunkten und Recherche kein Quergang und kein Ausweichen. Sie stehen mit diesem Vermerk in `verfahren/GERADE_LINIEN.md`.

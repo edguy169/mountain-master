@@ -246,3 +246,7 @@ Nur den Steinschlag neu rechnen: `python3 verfahren/stueck.py NN steine`, danach
 - **Haken.** Mit `--haken` gilt auf allen Feldern mit mehreren Routen der beste genannte Riss.
 - **Wechten.** `python3 verfahren/wechten_nachtragen.py NN` rechnet nur neu, was unter Wechten liegt. Nötig für Karten, deren Gefahren vor dem 24.12.2026 14:10 Uhr gerechnet sind. Braucht die Arbeitsdaten des Baus.
 - **Danach** einmal `pruefen.py` und `widerspruch.py`.
+
+## Verlauf einer Wandroute berichtigen (KARTEN-S 3, 31.12.2026)
+
+Ohne Neubau. In `verfahren/verlauf/` steht je Route eine Zeile mit Grundlage und Punkten (Höhe und seitlicher Abstand in Metern, von vorn gesehen rechts positiv, oder die Linie einer Nachbarroute). `python3 verfahren/linien_verlauf.py ORDNER` legt Linie, Felder, Abschnitte, Wegpunkte, berühmte Stellen, Lager und Pendel um, Gefahren und Feldnummern bleiben. Routen, die gerade bleiben, haben dort ihren Grund. Wird eine Karte neu gebaut, muss das Programm danach noch einmal laufen. `gerade_linien.py` zählt, was gerade ist, `direttissima_liste.py` misst, was als Direttissima gilt.
