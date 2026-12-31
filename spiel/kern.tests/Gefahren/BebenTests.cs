@@ -25,7 +25,7 @@ public static class BebenTests
     private static Beben Neu(Unterwegs u, int tag, double uhr, Bebenstaerke s) => new(u.Welt.Wetter.Zone(u.Welt.Zone).Lage, new DateOnly(u.Welt.Jahr.Jahr, 1, 1).AddDays(tag), uhr, s, false);
 
     /// <summary>Jeder Hang und jeder Eisabbruch bekommt genau einmal seine Chance, je Stufe und Stärke wie in den Daten.</summary>
-    [Pruefung("gegend")]
+    [Pruefung]
     public static void So_viele_gehen_ab_wie_in_den_Daten()
     {
         var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966, 3); var g = u.Rechnung.G; var v = u.Rechnung.V; int abbrueche = u.Bebt(Neu(u, 40, 1, Bebenstaerke.Mittel)).Eisabbrueche;
