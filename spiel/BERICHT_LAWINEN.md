@@ -82,7 +82,14 @@ Die kleinen Lawinen kosten bei einer Expedition 0 % mehr (Everest, je dreimal ge
 
 ## Gesamtlauf
 
-@@LAUF@@
+Ein Gesamtlauf am Ende, 1.157 grün, 2 rot.
+
+- `AlteSeileTests.Nie_droht_mehr_als_die_Grenze` kannte die kleinen Lawinen noch nicht. Sie haben ihren eigenen Wurf und brauchen diese Grenze nicht. Angepasst, wieder grün.
+- `KindheitSeitenTests.Alle_sieben_Regionen` war mit derselben Meldung schon vor diesem Auftrag rot (in Kalifornien kommt die Antwort „Säcke nachziehen“ nie vor). Gehört zum World Mode.
+
+Während des Laufs haben andere Chats weitergebaut. Auf dem neuesten Stand sind danach alle Prüfungen zu Schnee, Lawinen, Beben und Texten noch einmal gelaufen und grün.
+
+Aus Rücksicht auf neue Regeln geänderte Prüfungen: Mittellegigrat (oben), Schnee und Wetter mit neuen Vergleichszahlen, der Name neuer Routen in `FernTests` (seit den neuen Routennamen enden sie nicht mehr auf „Route“).
 
 ## Entscheidungen, um die ich bitte
 
