@@ -199,3 +199,58 @@
 1280-1301|V|Angebot im Laden je Region und Jahr nicht geprüft
 1302-1303|S|Text
 1304-1308|S|bewegung.json kann_kg, hoehe_mal als Stufen, schnee_mal (nachgerechnet)
+1309-1319|S|bewegung.json last, lager.json Gewichte; Flaschengewicht ab 1982 siehe F26
+1320-1321|S|Fixseil 4 kg, Beispiel
+1322-1323|S|Text Rettungsstufen
+1324-1333|S|notfall.json tragen, rettung; wenn_es_schiefgeht.json Helfer
+1334-1336|S|rettung_regionen.json alle Gegenden und Jahre
+1337-1339|S|werte_nach_jahr.json Hubschrauber, notfall.json Einsatz und Trupp
+1340-1343|S|Beispiele, folgen aus der Tabelle
+1344-1361|V|Versicherung und Alpenverein: Geld, kommt nur in der Karriere vor, nicht geprüft
+1362-1482|V|Aufbau der Welt und der anderen Kletterer: gehört nicht zu Tour, Expedition oder Abenteuer, nicht geprüft
+1483-1502|S|beziehungen.json schwere_tage und anlaesse
+1503-1503|S|Text
+1504-1510|V|Gruppen je Gegend und Jahr stecken in den Karten
+1511-1513|S|andere_teams.json andrang, hoechstens_m
+1514-1535|V|Frauen in Teams: gehört zur Welt, nicht geprüft
+1536-1614|V|Wie die anderen planen: gehört zur Welt, nicht geprüft
+1615-1619|V|Reisezeit der anderen, nicht geprüft
+1620-1623|S|jahreszeiten.json
+1624-1625|F27|Beim Planen sieht man nicht, ob der Gipfeltag als Winter zählt
+1626-1672|V|Planen, Sparen, Lernen der anderen: gehört zur Welt, nicht geprüft
+1673-1676|V|Erkunden der anderen: gehört zur Welt
+1677-1686|S|versuche.json, Nachrechnen
+1687-1758|V|Planen, Berufe, Geld und Familie der anderen: gehört zur Welt, nicht geprüft
+1759-1798|S|entscheiden_am_berg.json und Entscheidung.cs
+1799-1830|S|stimme, mitgehen, seilschaft, aufteilen
+1831-1831|S|ExpeditionSpaehen.cs alle 14 Tage
+1832-1845|S|Entscheidung.cs Zusammen, am_selben_berg.json (Teamspieler und Treue bleiben beim Schwächeren, siehe Zeile 15101)
+1846-1851|V|Probeergebnisse
+1852-1865|S|am_selben_berg.json, entscheiden_am_berg.json Helfen, Suchen, Verirren, Flasche; wissen_und_wege.json Felder je Stunde
+1866-1874|V|Proben zum Entscheiden
+1875-1875|S|Text
+1876-1878|S|lager.json, lager_und_huetten.json (128 von 309)
+1879-1882|S|Hütten: 40, 10, Winterraum 10, voll gibt Boden. Preis je Nacht ist Geld und kommt nur in der Karriere vor
+1883-1897|S|lager.json bauen und windschutz, koerper.json platz, ausruestung.json
+1898-1919|S|lager.json zelt, finden, vorraete, gletscher
+1920-1926|V|Proberechnung stehen gelassener Zelte
+1927-1947|V|Aufbau der Karten, nicht mit diesem Programm prüfbar
+1948-1949|S|schnee.json setzen, wetter.json
+1950-1966|S|wetter.json phasen, niederschlag, gewitter, licht, temperatur
+1967-1972|S|Wetter.cs Gefuehlt nachgerechnet
+1973-1983|V|Wetterprobe über zwölf Jahre nicht nachgerechnet
+1984-1997|V|Gefahrenstufen 1 bis 10 stecken als Zahlen in den Karten
+1998-2002|S|bewegung.json nass (Fels), schnee.json
+2003-2029|V|Schwierigkeit je Feld wird beim Bauen der Karten bestimmt
+2030-2030|S|ausruestung.json 60 und 95 Prozent
+2031-2042|V|Mixed und Probetabellen, Karten
+2043-2050|V|Probetabellen
+2051-2064|V|Gefahr und Griffe stecken in den Karten, Proberechnungen
+2065-2066|S|gefahren.json stein, lager.json Haken je 100 m
+2067-2068|S|Text
+2069-2074|S|ansicht/berg.js Farben und Muster
+2075-2078|S|ansicht_am_berg.json und Bergansicht.cs
+2079-2081|V|Arbeitsplanung
+2082-2093|V|Ergebnisse der Probe zum Kartenbau
+823-823|S|Text
+824-824|V|Aussage zu den Eichzeiten, nicht nachgerechnet

@@ -2,7 +2,7 @@
 
 ## Für den Auftraggeber in einfachen Worten
 
-Stand: Zwischenbericht. Liste 1 (angezeigte Zahlen), Liste 2 (Meldungen) und Liste 3 (Sätze) sind fertig. Liste 4 (Konzept gegen Spiel) läuft, die Liste 5 folgt.
+Stand: Zwischenbericht. Liste 1 (angezeigte Zahlen), Liste 2 (Meldungen) und Liste 3 (Sätze) sind fertig. Liste 4 (Konzept gegen Spiel) ist fertig, die Liste 5 läuft.
 
 Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Zahlen, die das Spiel selbst ausrechnet. Deutsch und Englisch zeigen dieselben Werte. Gefunden habe ich:
 
@@ -32,6 +32,9 @@ Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Za
 24. Im Abenteuer stehen an manchen Tagen bis zu 18 Sätze, vorgesehen sind vier.
 25. Lawinen, Spaltenstürze und brechende Wechten sind seltener als im Konzept.
 26. Sauerstoffflaschen wiegen auch ab 1982 noch 6 kg statt 3,8.
+27. Beim Planen sieht man nicht, ob der Gipfeltag als Winter zählt.
+28. Eine Regel, die noch nicht beschlossen ist, läuft schon: Wer an einem Tag einmal erschöpft war, verbraucht danach ein Zehntel mehr Kraft.
+29. Drei Notizen im Programm sind veraltet (ohne Folgen für das Spiel).
 
 **Noch eine Entscheidung für dich:** Waren die selteneren Gefahren (Nummer 25) Absicht? Mein Vorschlag: Wenn ja, die Zahlen ins Konzept übernehmen, sonst im Spiel zurückstellen.
 
@@ -211,7 +214,16 @@ Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Za
 - **Nachstellen:** `G_KG=1 massen expedition 0 30 aus.tsv`: Jahre 1963 bis 1996, jedes Mal 6,00 kg.
 - **Erwartet:** ab 1982 3,8 kg (Konzept und `daten/werte_nach_jahr.json`).
 - **Ursache:** `Weltjahr.SauerstoffflascheKg` liest nur eine Prüfung. Der Planer nimmt fest 6 (`Expeditionsplaner.Plane`, Aufruf in `SpielkernLeiten.cs`).
-- **Wo noch:** Alle Werte nach Jahr geprüft (`jahreswerte_genutzt.sh`). Die übrigen wirken, die Ödemmittel über einen zweiten Weg.
+- **Wo noch:** Auch die Notflaschen rechnen fest mit 6 kg (`Leiten/ExpeditionWeg.cs`, `MitNotflaschen`, nur gelesen). Alle Werte nach Jahr geprüft (`jahreswerte_genutzt.sh`), die übrigen wirken, die Ödemmittel über einen zweiten Weg.
+
+### F28 · Art 19 · Schwere B · Eine nicht beschlossene Regel ist eingeschaltet
+- **Erlebt:** Nach der ersten völligen Erschöpfung des Tages kostet jeder Schritt und jede Kletterstunde ein Zehntel mehr, auch nach einer Erholung.
+- **Nachstellen:** `dotnet run -c Release --project spiel/red5/g/ersch` (5 Ausdauerwerte, 3 Dauern).
+- **Erwartet:** Ohne Entscheidung kein Aufschlag. Die Notiz im Programm sagt selbst „noch nicht entschieden, im Standard aus“, im Konzept steht die Regel nicht (gesucht nach „erschöpft“, 9 Stellen).
+- **Bekommen:** Faktor 1,100 in 15 von 15 Fällen.
+- **Ursache:** `Koerper/Koerperregeln.cs`, `Nimm`, die Zeile hat keinen Schalter. Der Merker fällt erst am Tagesende weg.
+- **Wo noch:** Gesucht nach „Vorschlag“ und „aus“ in den Notizen: keine zweite Stelle. Der Merker wirkt auch auf die Lungenentzündung, das steht so im Konzept.
+- **Vorschlag:** Zeile ausschalten, oder die Regel beschließen und ins Konzept schreiben.
 
 ### F22 · Art 21 · Schwere C · „Fixseile ausgebessert“, obwohl nichts kaputt war
 - **Erlebt:** Nach jeder Kontrolle heißt es, die Seile seien ausgebessert.
@@ -227,6 +239,22 @@ Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Za
 - **Ursache:** `SpielwerteAbenteuer.cs` Zeile 244 zeigt alles.
 - **Wo noch:** Tour (994 Szenen) und Expedition (3753 Szenen) halten sich daran.
 
+### F27 · Art 26 · Schwere C · Planen zeigt nicht, ob der Gipfeltag als Winter zählt
+- **Erlebt:** Wer einen Wintergipfel will, erfährt es erst hinterher.
+- **Nachstellen:** In `spiel/texte/de.json` und `en.json` nach „Winter“ suchen: kein Text zum Planen, nur Vorliebe, Auszeichnung, Bericht und Karrierepunkte. In `kern/Seiten` wird Winter beim Planen nirgends bestimmt.
+- **Erwartet:** Konzept Zeile 14071: Man sieht es beim Planen.
+- **Ursache:** nicht gebaut.
+- **Wo noch:** Tour und Expedition. Die Karriere habe ich nicht geprüft.
+- **Vorschlag:** Beim gewählten Datum eine Zeile „zählt als Winter“ zeigen.
+
+### F29 · Art 3 · Schwere C · Drei veraltete Notizen
+- **Erlebt:** nichts.
+- **Nachstellen:** (a) `Notfall/SpielkernNotfall.cs` 22 sagt zur Liste der anderen Teams „bis dahin leer“ und wartet auf ein Paket. Die Liste wird nie gefüllt, die Helfer kommen inzwischen über `Teams/Gemeinschaft.cs` 59. (b) `Wert/Rekordbuch.cs` 49 sagt, die Karte vom Everest gebe es noch nicht, sie liegt im Kartenprojekt. (c) `Daten/DatenLader.cs` 48 sagt, Abenteuerkarten könne das Spiel noch nicht laden, Abenteuer werden aber gespielt.
+- **Erwartet:** Notiz und Spiel sagen dasselbe.
+- **Ursache:** Notiz nicht nachgezogen.
+- **Wo noch:** siehe Liste 4, zweiter Teil.
+- **Vorschlag:** Notizen streichen, leere Liste bei (a) entfernen.
+
 ## Verdacht (nicht nachgestellt)
 
 - **V1 (Art 26):** Der blasse Punkt „zuletzt gesehen um …“ am Berg kann nie erscheinen. Die einzige Stelle, die andere Leute anlegt (`SpielwerteTour.cs` 167), gibt nie einen Zeitpunkt mit. Nur gelesen.
@@ -237,6 +265,8 @@ Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Za
 - **V6 (Art 10):** Die Vorratstage am Berg zählen den, der am meisten hat (`SpielwerteTour.cs` 112), die Expeditionsseite den Schnitt. In 6 Probespielen kein Unterschied gesehen.
 - **V7:** „Everything is packed. You could leave around 12 am.“ erscheint sehr oft, die Touren beginnen dann wirklich um Mitternacht. Kein Anzeigefehler, Ursache offen.
 - V12: 88 Sätze setzen etwas voraus, das ihre Bedingung nicht verlangt, ich habe sie aber nicht in der falschen Lage gesehen oder konnte es aus dem Lauf nicht ablesen. 33 setzen einen Gegenstand oder eine Vorgeschichte voraus (Zelt, Seil, Stange, Kocher, Hängematte, Gewehr), 22 eine Tageszeit oder Dauer, 17 einen Ort („in der Wand“, „in der Rinne“), 8 ein Wetter, 6 Begleitung, 2 Sonstiges. Alle mit Grund in `red5/g/liste3.tsv`.
+
+- V13 (Art 11): `Leiten/Marsch.cs` 229 nimmt für die Nahrungssuche auf dem Anmarsch immer Dezember bis Februar als Winter, auch auf der Südhalbkugel. `SpielkernNotfall.cs` 49 und `AbenteuerTag.cs` 211 beachten den Süden. Nicht nachgestellt, weil es im Prototyp keinen Anmarsch zum Anklicken gibt.
 
 ## Liste 1: Anzeigen
 
@@ -264,6 +294,16 @@ Die Umrechnung zwischen Meter und Fuß, Celsius und Fahrenheit stimmt bei den Za
 Geprüft 3022 von 3022 (Berg 2311, Abenteuer 572, Szenentexte 139), jeden einzeln gelesen. Deutsche Sätze gibt es nur 36 (Pendel), auch die gelesen. Ergebnis je Satz in `red5/g/liste3.tsv`: stimmt, Fund (F13 bis F17) oder Verdacht mit Grund.
 
 „Stimmt“ heißt hier: Beim Lesen keine Voraussetzung gefunden, die die Bedingung offen lässt. Ob das Ereignis selbst immer zur richtigen Zeit ausgelöst wird, habe ich nicht für jeden Satz einzeln im Lauf geprüft. Gegenprobe für die verdächtigen Sätze: rund 4.300 Probespiele (`red5/g/liste3_belege.py`).
+
+## Liste 4: Konzept und Kommentare
+
+**Erster Teil, Zahlen und Tabellen aus den Kapiteln zum Berg, zur Expedition und zum Abenteuer:** geprüft 1150 von 2093 Zeilen. Davon 1111 stimmt, 39 Fund (F18 bis F26). 242 Zeilen gehören zur Karriere oder zum Aufbau der Welt. **701 Zeilen sind nicht geprüft**, vor allem Ergebnisse von Probeläufen, Werte, die in den Karten stecken, und Beispielrechnungen. Gründe je Zeile in `red5/g/liste4_zeilen.tsv`.
+
+**Zweiter Teil, Kapitel Fähigkeiten, Eigenschaften, Verletzungen und Anreise** (fehlten im ersten Teil): geprüft 151 von 314 Zeilen, alle stimmt. 162 gehören zur Karriere oder zur Welt, 1 nicht geprüft. Liste: `red5/g/liste4_zeilen_koerper.tsv`.
+
+„Stimmt“ heißt bei den meisten Zeilen: Die Zahl im Konzept steht so in den Spieldaten. Ob das Programm jeden dieser Werte auch benutzt, habe ich nur an einem Teil nachgestellt (Gefahren, Wetter, Sauerstoff, Gefühlte Kälte, Seile, Erschöpfung). F18 bis F26 zeigen, dass „steht in den Daten“ allein nicht reicht.
+
+**Kommentare:** 297 Notizen im Programm sagen, was gilt oder noch fehlt (`red5/g/liste4_kommentare.tsv`, gesucht nach den Wörtern in `red5/g/kommentare.py`). Gegen das Verhalten geprüft habe ich die, die etwas als ausgeschaltet, leer oder noch nicht gebaut bezeichnen (F28, F29). Bei 12 Notizen mit festen Regeln habe ich nur den Programmtext daneben gelesen, er passt. **Die übrigen sind nicht nachgestellt.**
 
 ## Nebenbei
 

@@ -1,0 +1,14 @@
+# Zweiter Lauf: liste4_zahlen.py <Konzept> koerper (Kapitel Fähigkeiten, Eigenschaften, Verletzungen, Anreise)
+1-24|S|Text und Grenzen der Fähigkeiten
+25-97|V|Lernen über Jahre: gehört zur Karriere, nicht geprüft
+98-106|S|koerper.json Körper-Eigenschaften
+107-144|V|Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft
+145-204|S|koerper.json heilen, dauerschaden, zustaende, unfall
+205-212|S|koerper.json krankheiten
+213-227|S|schlaganfall.json, koerper.json durst, hitze, schneeblind
+228-243|S|koerper.json tabletten, alter, alter_hoechstens
+244-282|V|Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft
+283-292|S|anmarsch.json Gehtage 1963
+293-301|S|anmarsch.json Flug, expedition.json anmarsch
+302-302|V|Probeergebnisse, nicht nachgerechnet
+303-314|V|Gepäck auf Reisen und Preise: gehört zur Karriere, nicht geprüft

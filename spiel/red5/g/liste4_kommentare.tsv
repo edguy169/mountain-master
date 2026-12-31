@@ -1,0 +1,297 @@
+1	spiel/kern/Abenteuer/Abenteuer.cs:169	<summary>Was sie einpacken würden, gerechnet vor der Tour (S8.2). Die Körper sind ausgeruht, gewürfelt wird nichts, und niemand geht los.</summary>
+2	spiel/kern/Abenteuer/AbenteuerEntscheiden.cs:9	Entscheiden wie am Berg (P170): schätzen, einigen, murren, sich trennen. Vor einer Frage an den Spieler wird nicht gewürfelt, darum kommt sie nach dem Laden genauso wieder.
+3	spiel/kern/Abenteuer/AbenteuerGefahren.cs:145	Was er zu jeder Möglichkeit sagt, gerechnet und gesagt wie am Berg. ANNAHME (Nachtrag zu S8.2): Kommt bei zweien derselbe Satz heraus, dann ist ihm die merklich gefährlichere eine Stufe weniger geheuer. Hilfe holen und dableiben zählt nicht als Vergleich.
+4	spiel/kern/Abenteuer/Abenteuererzaehler.cs:29	in der Wüste gilt der Nebel der Wüste und nicht der vom Berg
+5	spiel/kern/Abenteuer/Abenteuererzaehler.cs:37	<summary>Liest einen Satz vor. In einem englischen Satz heißen die Orte englisch, auch wenn das Spiel auf Deutsch steht und es den Satz noch nicht auf Deutsch gibt.</summary>
+6	spiel/kern/Abenteuer/Abenteuergruppe.cs:17	<summary>Einer liegt in einer Spalte und ist noch nicht heraus (P113).</summary>
+7	spiel/kern/Abenteuer/Abenteuerregeln.cs:68	<summary>Welche Regel für diese Gefahr gilt, null heißt, das Konzept hat noch keine.</summary>
+8	spiel/kern/Abenteuer/Gefahrregeln.cs:10	<summary>Etwas trifft jemanden, oder er rutscht. Ohne Folge gelten die vom Berg.</summary>
+9	spiel/kern/Abenteuer/Gefahrregeln.cs:44	<summary>Ab diesem Jahr kommt dort selten jemand geflogen, null wenn sonst die Tabelle der Rettung gilt.</summary>
+10	spiel/kern/Abenteuer/SpielkernAbenteuer.cs:37	<summary>Die Karte, die zuletzt gelesen wurde, leer wenn noch keine.</summary>
+11	spiel/kern/Abenteuer/SpielkernAbenteuer.cs:81	<summary>Was diese Leute einpacken würden (S8.2). Es wird nichts gewürfelt, und es läuft danach auch kein Abenteuer.</summary>
+12	spiel/kern/Bergtexte.cs:10	<param name="Wetter">Alles, was gerade gilt, etwa schneefall und wind.</param>
+13	spiel/kern/Bergtexte.cs:83	unter derselben Kennung und Nummer nur die Sätze, solange einer fehlt, gilt der englische. Gelesen wird nur beim Start.
+14	spiel/kern/Bergtexte.cs:155	leer heißt: noch nicht übersetzt
+15	spiel/kern/Bewegung/Bewegungsregeln.cs:36	<summary>Auf Firn und Eis bis Wert 4 zählt, wie steil es ist: Die Minuten der Tabelle gelten für einen richtigen Hang. Ist der Grat fast eben, geht man dort und hackt nicht Meter für Meter (EICHEN-C). Hinunter steckt ein Teil davon schon im Firn.</summary>
+16	spiel/kern/Bewegung/Bewegungsregeln.cs:242	<summary>Werte, die ab einem Jahr oder einer Höhe gelten, dazwischen bleibt der frühere.</summary>
+17	spiel/kern/Bewegung/Fixseile.cs:126	<summary>Ausgebessert ist es an diesem Tag wieder gut. Die Wochen bis dahin sind damit abgegolten und werden nicht später nachgeholt.</summary>
+18	spiel/kern/Bewegung/Fixseile.cs:140	<summary>Wie ein Riss ausgeht: Er fällt bis zum nächsten Anker unter sich. Hält der nicht, stürzt er ab, im Firn kann er sich noch fangen, im Flachen passiert nichts.</summary>
+19	spiel/kern/Bewegung/Fixseile.cs:171	ältere Spielstände kennen das Ausgraben noch nicht
+20	spiel/kern/Bewegung/Geher.cs:89	<summary>Das neueste Modell dieses Jahres von jedem genannten Teil. Was es noch nicht gibt, fehlt.</summary>
+21	spiel/kern/Bewegung/Geher.cs:118	<summary>Was er an einzelnen Routen eingeübt hat, nach Kennung der Route. Die Punkte gelten nur dort, mit und ohne Seil (P71).</summary>
+22	spiel/kern/Bewegung/Geher.cs:124	Ehrgeizig, abenteuerlustig und stur gelten nicht immer, deshalb setzt sie das Entscheiden am Berg (S4.1).
+23	spiel/kern/Bewegung/Geher.cs:133	<summary>Setzt den Wagemut nach dem Charakter, der immer gilt.</summary>
+24	spiel/kern/Bewegung/Seilschaften.cs:17	Der Spieler darf sich selbst trotzdem losschicken, dann warnt ihn seine Figur mit dem Grund. Für Touren, die allein geplant sind, gilt das alles nicht.
+25	spiel/kern/Bewegung/Sicherung.cs:111	Wie ein Sturz ins Seil ausgeht (P124). Er stürzt irgendwo in der Seillänge, es zählt nur, was bis dahin unter ihm steckt. Reißt ein Teil aus, fällt er auf das nächste, und die Chance auf schwer oder tot
+26	spiel/kern/Bewegung/SpielkernBewegung.cs:49	ältere Spielstände haben noch nichts davon
+27	spiel/kern/Bewegung/Steckend.cs:127	<param name="mitHaken">So wird gerade geklettert, das gilt, wenn das Feld noch zu keiner Linie gehört.</param>
+28	spiel/kern/Bewegung/Steckend.cs:151	<summary>Alle Plätze einer Route in diesem Jahr, von unten nach oben. Die Seilschaften des Jahres selbst zählen noch nicht, nur die Erstbegeher.</summary>
+29	spiel/kern/Bewegung/Steckend.cs:252	Eine echte Seilschaft hat diese Stelle geklettert und etwas stecken lassen. Auf einer Linie, die noch keine Route ist, wird die Stelle dabei angelegt.
+30	spiel/kern/Bewegung/Stellenrechnung.cs:46	<summary>Firn, der gerade noch Firn ist. Ist er bis aufs blanke Eis weggeschmolzen, gilt dort, was für Eis gilt.</summary>
+31	spiel/kern/Bewegung/Stellenrechnung.cs:301	Stunden am Fixseil (P2). Hinauf zählt es bis 60 Grad wie Gehen bergauf mit Wert 2, steiler gilt die Zeit ohne Seil der Stelle. Hinunter geht es halb so lang.
+32	spiel/kern/Bewegung/Stueck.cs:98	<summary>Gesichert geklettert, einer nach dem anderen. Dafür gilt die eigene Zeile bei der Energie (4,5 statt 6), sie gilt für das ganze Stück samt Stehen am Stand.</summary>
+33	spiel/kern/Bewegung/Unterwegs.cs:8	Jeder Aufruf ist ein Versuch. Klappt er nicht, stehen alle wieder am Anfang der Stelle, und man entscheidet neu. Für Spieler und alle anderen gilt dasselbe.
+34	spiel/kern/Bewegung/Unterwegs.cs:230	Noch nicht gewürfelt, ob sie die leichteste Linie finden: Dann zählt beides, so oft es vorkommt
+35	spiel/kern/Bewegung/Unterwegs.cs:281	<summary>In dieser Reihenfolge klettern die, die noch nicht oben sind: erst der Vorsteiger, dann die anderen. Beim Abklettern geht der Schwächere zuerst.</summary>
+36	spiel/kern/Bewegung/UnterwegsWurf.cs:218	<summary>Eine Lawine, die andere losgetreten haben, kommt auf sie herunter. Es gelten dieselben Folgen wie bei jeder anderen.</summary>
+37	spiel/kern/Bewegung/UnterwegsWurf.cs:375	<summary>Alle bleiben an einem Feld, warten, biwakieren oder bauen etwas. Gefahren von oben gelten dort wie überall.</summary>
+38	spiel/kern/Bewegung/Verhaeltnisse.cs:22	Schlägt Wetter, Nässe, Schnee und Licht nach und merkt sich, was in dieser Höhenstufe schon gerechnet ist. Es gelten dieselben Höhenstufen wie beim Schnee.
+39	spiel/kern/Bewegung/Verhaeltnisse.cs:23	Nässe und Vereisung ergeben sich aus dem Wetter der letzten Tage, gespeichert wird nichts.
+40	spiel/kern/Bewegung/Verhaeltnisse.cs:35	<summary>Wie nass der Fels nach einem Schritt ist. Rest: Stunden, bis er trocken ist, Ganz: so lange dauert es von ganz nass. Nach einem Schauer gilt Rest ab dem Ende des Schauers, davor steht der Fels noch wie am Ende des Schritts davor.</summary>
+41	spiel/kern/Bewegung/Verhaeltnisse.cs:52	ANNAHME (Auftrag S3): Schneegrenze je Monat. Im wärmsten Monat die der Karte, sonst dort, wo es in dem Monat genauso warm ist, also tiefer. Es gilt dieselbe Temperatur wie im Wetter, auch die am Boden gemessene (P302, FIX-W). Kennt die Karte keine, liegt sie im wärmsten Monat auf der Nullgradgrenze.
+42	spiel/kern/Bewegung/Verhaeltnisse.cs:66	<summary>Liegt hier ein Boden aus Firn oder Eis, auch wo die Karte Fels, Geröll oder Wiese hat? Gilt nur, wo man geht, und nicht im Steilen.</summary>
+43	spiel/kern/Bewegung/Verhaeltnisse.cs:118	Vor dem Beginn der Welt gilt wie beim Schnee dasselbe Datum ein Jahr später
+44	spiel/kern/Bewegung/Verhaeltnisse.cs:133	Ein kurzer Schauer zählt nicht als Dauerregen, und danach trocknet es schon wieder
+45	spiel/kern/Bewegung/Vorgehen.cs:50	<summary>Ein Versuch an einer Stelle, fertig durchgerechnet und noch nicht gewürfelt. Fragen und Würfeln gehen vom selben Plan aus, deshalb passen Chance und Ergebnis immer zusammen.</summary>
+46	spiel/kern/Bewegung/Vorgehen.cs:59	<summary>So lange dauert ein Versuch, der nicht klappt, wenn dafür eine eigene Zeit gilt (Pendeln), sonst null.</summary>
+47	spiel/kern/Bewegung/Vorgehen.cs:72	<summary>Haben sie die leichteste Linie verfehlt? Dann ist die Stelle einen Punkt schwerer. null heißt, noch nicht gewürfelt.</summary>
+48	spiel/kern/Bewegung/Weg.cs:25	<summary>Die Route oder die selbst gemalte Linie, zu der sie gehört. Ohne Angabe wird nicht gezählt, was dort stecken bleibt.</summary>
+49	spiel/kern/Bewegung/Weg.cs:138	<remarks>Führt er über ein Pendel, geht das nur, solange dort noch ein Seil hängt. Sonst gilt <see cref="Zurueck(int, Func{Stelle, bool}?)"/>.</remarks>
+50	spiel/kern/Bewegung/Weg.cs:262	Für die Einteilung gilt für alle dieselbe Zeit: gesichert, ein Punkt besser, heute
+51	spiel/kern/Daten/DatenLader.cs:48	eigene Kartenart (FORMAT.md, Abenteuer), das Spiel kann sie noch nicht laden
+52	spiel/kern/Daten/MassivTeile.cs:74	<summary>In dieser Welt noch nicht geklettert.</summary>
+53	spiel/kern/Daten/MassivTeile.cs:76	<summary>Sie gibt es auf keiner Karte, nur in dieser Welt, oder sie ist hier zum ersten Mal geklettert worden. Dann gilt ihr Name von hier und nicht der aus den Büchern (FIX-9).</summary>
+54	spiel/kern/Daten/MassivTeile.cs:144	Die feinste Stufe gibt es nur, wo es auf Einzelheiten ankommt. Dort liegt sie in Kacheln, und wo eine fehlt, gilt die nächstgröbere Stufe.
+55	spiel/kern/Daten/MassivTeile.cs:157	<param name="grob">Gilt, wo eine Kachel fehlt.</param>
+56	spiel/kern/Daten/MassivTeile.cs:171	Der letzte Punkt einer Kachel gehört auch der nächsten, am Rand gilt die davor
+57	spiel/kern/Daten/Packung.cs:88	Ganzzahlige Höhen einer Kachel (MMK1 oder MMK2), dazu Grundhöhe und Schritt. Die Feldkarte dahinter wird nicht ausgepackt.
+58	spiel/kern/Einstellungen.cs:7	Die Einstellungen des Spielers (P330), getrennt vom Spielstand, denn sie gelten für das Spiel und nicht für eine Tour.
+59	spiel/kern/Einstellungen.cs:27	<summary>Liest die Einstellungen aus dem Ordner. Ohne Ordner (Tests) werden sie nicht gespeichert. Ist die Datei kaputt, gelten die Grundwerte und es kommt ein Hinweis.</summary>
+60	spiel/kern/Einstellungen.cs:54	<summary>Schreibt die Einstellungen. Geht das nicht (Ordner gesperrt), gelten sie nur bis zum Ende des Spiels, das Ergebnis sagt es.</summary>
+61	spiel/kern/Entscheiden/Bergtour.cs:38	<summary>Ein schwerer Tag, an dem Leute zusammenwachsen oder sich zerstreiten (P94). Das gilt auf jeder Tour.</summary>
+62	spiel/kern/Entscheiden/Bergtour.cs:60	<summary>Länger dauert keine Tour. Danach stimmt etwas nicht, und sie gilt als festgesetzt.</summary>
+63	spiel/kern/Entscheiden/Bergtour.cs:81	der Tag vor der Tour zählt nicht, auch wenn sie nachts losgehen
+64	spiel/kern/Entscheiden/Bergtour.cs:134	<summary>Wer nicht oben war, kommt von einer gescheiterten Tour (P297). Eine Erkundung ist keine, und bei einer Expedition zählt nicht die einzelne Etappe.</summary>
+65	spiel/kern/Entscheiden/Bergtour.cs:241	heute kommen sie noch nicht hin, sie schlafen vorher
+66	spiel/kern/Entscheiden/Bergtour.cs:247	Umgekehrt wird zur ausgemachten Zeit, um vor der Dunkelheit zurück zu sein (P177). Dauert der Weg zurück länger als oben drüber und den üblichen Abstieg hinunter, etwa kurz unter dem Ausstieg einer großen Wand, hilft das nicht, und die Zeit gilt nicht (EICHEN-G). ANNAHME
+67	spiel/kern/Entscheiden/BergtourAndere.cs:73	Wer in Sicht- oder Rufweite ist, bekommt den Notfall auch ohne Funk mit (P116). Es gilt dieselbe Rechnung wie bei allen, die gerufen werden: Gefahr des Wegs gegen das, was jeder für diesen Menschen in Kauf nimmt.
+68	spiel/kern/Entscheiden/BergtourEntscheiden.cs:102	So viele Nächte bis sechs Uhr früh liegen in dieser Zeit, und so krank macht die Höhe hier bis dahin
+69	spiel/kern/Entscheiden/BergtourEntscheiden.cs:122	Mit Haken können sie jederzeit im Seil oder in der Hängematte bleiben und am nächsten Tag weitermachen
+70	spiel/kern/Entscheiden/BergtourEntscheiden.cs:256	Der Spieler wählt selbst, wenn er dabei ist und gefragt werden will. Im Sturm und bei Panik gilt für ihn dasselbe wie für alle
+71	spiel/kern/Entscheiden/BergtourEreignisse.cs:88	Geht in dieser Zeit gleich nebenan eine Lawine ab, oder schlägt dort der Blitz ein? Es gelten dieselben festen Würfe wie für jeden, der dort stünde. ANNAHME: Nah heißt auf einem Nachbarfeld.
+72	spiel/kern/Entscheiden/BergtourSchlafen.cs:99	In einer Wand, in der man schläft, gilt keine Umkehrzeit, solange alle Schlafzeug und Essen für die Nacht dabeihaben und das Wetter hält (EICHEN-D). Fehlt eines davon, gilt sie wie sonst.
+73	spiel/kern/Entscheiden/BergtourSpeicher.cs:9	Wartet gerade eine Frage auf den Spieler, steht sie nicht im Stand. Beim nächsten Schritt nach dem Laden kommt sie genauso wieder, denn beim Entscheiden wird nicht gewürfelt.
+74	spiel/kern/Entscheiden/BergtourZeit.cs:6	<summary>Wie lange sie bis zum Ziel wirklich noch brauchen, mit Rasten und Nächten (EICHEN-D, Punkt 8). Es wird nichts gewürfelt und nichts verändert.</summary>
+75	spiel/kern/Entscheiden/BergtourZeit.cs:17	Wie viel eine Nacht bringt, hängt an dem Platz, den sie bis dahin erreicht haben, und nicht daran, wo sie gerade im Seil hängen.
+76	spiel/kern/Entscheiden/Entscheidung.cs:142	<param name="spieler">Was der Spieler gewählt hat. Führt er, gilt seine Wahl als Plan.</param>
+77	spiel/kern/Entscheiden/Entscheidungsregeln.cs:148	<summary>Zwischen den Stufen der Tabelle steigt es gleichmäßig, in der Mitte jeder Stufe gilt genau ihr Wert. Sonst macht ein Hauch mehr Gefahr aus 35 Punkten auf einmal 55 (EICHEN-B).</summary>
+78	spiel/kern/Entscheiden/Gemuet.cs:199	Trägt in den Körper ein, was Panik und Schock gerade kosten. Bei Schock gelten bis zum Morgen die Abzüge der mittleren Panik, bei Panik die der jeweiligen Stärke. Solange er sich um jemanden kümmert, gelten sie nicht.
+79	spiel/kern/Entscheiden/Gemuet.cs:230	<summary>Wie die Trauer nachlässt, je Monat zu 30 Tagen. Passen mehrere, gilt, was am schnellsten hilft. Wer ehrgeizig oder abenteuerlustig ist, dem hilft nur die nächste Tour.</summary>
+80	spiel/kern/Entscheiden/Person.cs:4	Einer, der mitentscheidet, so wie es ihm gerade geht (P170). Gilt für den Spieler, seine Partner und alle anderen gleich.
+81	spiel/kern/Entscheiden/Schnellgang.cs:8	Alles läuft über die <see cref="Vorausschau"/>, darum gilt es so für Expeditionen, einzelne Touren und ferne Touren.
+82	spiel/kern/Entscheiden/SpielkernEntscheiden.cs:95	<summary>Ist ein Rivale am selben Berg? ANNAHME: Rivalen sind Teams, die dasselbe wollen (P285). Die Beziehung Rivale (P130) gibt es noch nicht.</summary>
+83	spiel/kern/Entscheiden/Vorausschau.cs:20	<param name="Bergwetter">Das schlimmste Wetter, das er bis dahin erwartet.</param>
+84	spiel/kern/Entscheiden/Vorausschau.cs:27	<summary>Nummern der Leute, für die er gilt, in der Reihenfolge von <see cref="EnergieAb"/>.</summary>
+85	spiel/kern/Entscheiden/Vorausschau.cs:38	Rechnet für eine Gruppe voraus, was wäre, wenn (P170, Schritt 2 und 3). Es gelten die normalen Regeln der Bewegung und der Gefahren, aber nur mit dem, was die Leute wissen (P168). Hier wird nie gewürfelt und nichts verändert.
+86	spiel/kern/Entscheiden/Vorausschau.cs:78	Das schlimmste Wetter, mit dem sie bis dahin rechnen. Einen Umschwung merkt der Beste ein paar Stunden vorher, danach glauben sie, dass es so bleibt.
+87	spiel/kern/Entscheiden/Vorausschau.cs:324	Er schaut sich die Felder vor ihm an, die er noch nicht kennt (P104). Bis 300 m sieht er alles aus der Nähe, weiter weg nur bei freier Sicht und nur einen Teil der Gefahren. Ein Wurf je Stelle, Platz und Tag.
+88	spiel/kern/Gefahren/Gefahrenlage.cs:159	Die Minute steht in einem zweiten festen Wurf und ändert sich nie, auch wenn die Gefahr in der Stunde steigt oder sinkt. Der Augenblick, in dem es losgeht, gehört noch zur Zeit davor.
+89	spiel/kern/Gefahren/Gefahrenlage.cs:203	Wievielmal so oft Lawine, Eis, Stein und Sturz jemanden treffen, der so gut einschätzt: Was er erkennt, dem weicht er aus (P104). Gemessen an dem, für den die Karten gelten.
+90	spiel/kern/Gefahren/Gefahrenlage.cs:219	<summary>Wie viel von der Gefahr er beim Entscheiden vor sich sieht, 1 bei dem, für den die Karten gelten. Wer schlecht einschätzt, hält es für harmloser (EICHEN-I Punkt 10). ANNAHME</summary>
+91	spiel/kern/Gefahren/Gefahrenlage.cs:293	Der Anfang des Wurfs gilt für einen Kletterer den ganzen Tag, ihn jedes Mal neu zu bauen ist teuer
+92	spiel/kern/Gefahren/Gefahrenregeln.cs:66	<summary>Erkannte Gefahr trifft nur so oft, und für welche Risikoeinschätzung die Werte der Karten gelten.</summary>
+93	spiel/kern/Kletterer/Eigenschaften.cs:5	<summary>Eine Eigenschaft oder Vorliebe. <see cref="Nr"/> gilt nur im laufenden Spiel, gespeichert wird <see cref="Code"/>.</summary>
+94	spiel/kern/Kletterer/Gesichter.cs:251	Alle Angaben für den Zeichner. Zuerst gilt die Vorlage aus der Zahl, darüber die Frisur, darüber die eigene Wahl
+95	spiel/kern/Kletterer/Hochtraeger.cs:11	<summary>Ist er als Hochträger angeheuert, seine Stufe, sonst null. Am Berg gilt für ihn alles wie für jeden anderen, nur zum Gipfel geht er nie (P163).</summary>
+96	spiel/kern/Kletterer/Hochtraeger.cs:67	<summary>Kann er einen Trupp von Lager zu Lager führen? Das gilt für Kletterer genauso (P163).</summary>
+97	spiel/kern/Kletterer/Startregeln.cs:7	jemand bekommt"). Gilt für den neuen Kletterer des Spielers und für die gewürfelten.
+98	spiel/kern/Kletterer/Startregeln.cs:46	Im Staatskader kein niedriges und normales Talent. Aus der Sowjetunion gilt das nur bis 23, darüber nur
+99	spiel/kern/Kletterer/Teamwahl.cs:17	dünne 6, kaum Risse 8. Stelle 0 heißt, es gibt dort keine Haken. An reinen Bohrhakenstellen (Hakenwert 4) gilt
+100	spiel/kern/Kletterer/Teamwahl.cs:63	Elite. Hat der Spieler selbst eine Stufe gewählt, gilt seine für alle.
+101	spiel/kern/Kletterer/Vorlagen.cs:34	1990 bis 2010 15 %, 2020 20 %). Zwischen zwei Spalten gilt die frühere.
+102	spiel/kern/Kletterer/Vorlagen.cs:38	<summary>Das Team zur Route (P334): Leute aus Vorlagen, Stufe nach <see cref="Teamwahl"/>. Die Figur des Spielers zählt nicht mit.</summary>
+103	spiel/kern/Koerper/Abzuege.cs:159	<summary>Kann er gehen oder klettern, und wie viel langsamer (P322)? Mehrere Faktoren werden malgenommen, geht nicht gilt immer.</summary>
+104	spiel/kern/Koerper/Koerper.cs:16	<summary>Kondition im Moment, 0 bis <see cref="Obergrenze"/>.</summary>
+105	spiel/kern/Koerper/Koerper.cs:46	<summary>Seine letzte Tour ist gescheitert (P297). Gilt bis zur nächsten, die klappt.</summary>
+106	spiel/kern/Koerper/Koerper.cs:50	<summary>Er ist erfroren und weiß es noch nicht, weil er nichts spürt.</summary>
+107	spiel/kern/Koerper/Koerperregeln.cs:210	Vorschlag, noch nicht entschieden, im Standard aus: Wer auf dieser Tour schon einmal erschöpft war, verbraucht danach ein Zehntel mehr
+108	spiel/kern/Koerper/SpielkernKoerper.cs:26	<summary>Der Körper eines Kletterers aus der Kartei. Wer noch keinen hat, ist gesund und ausgeruht.</summary>
+109	spiel/kern/Koerper/Umgebung.cs:41	<summary>Welche Spalte der Kältetabellen gilt.</summary>
+110	spiel/kern/Koerper/Verletzungen.cs:134	<summary>Trägt eine Verletzung ein. Ist derselbe Körperteil schon verletzt, gilt die schlimmere Stufe, und die Heilung beginnt von vorn.</summary>
+111	spiel/kern/Koerper/Zustaende.cs:34	<summary>So viel ist noch nicht verheilt, 1 bis 0.</summary>
+112	spiel/kern/Lager/Lagerplaner.cs:134	Für Lager 1 gilt dieselbe Regel auch bei engen Plätzen, sonst stünde es noch unter dem Eisbruch
+113	spiel/kern/Lager/Lagerregeln.cs:13	<summary>Was an einem Feld geht. <paramref name="Stunden"/> gilt für zwei Leute bei gutem Wetter, die Schneehöhle für mittleres Können.</summary>
+114	spiel/kern/Lager/Packliste.cs:73	<param name="frei">Der Schalter Frei: Es wird nicht mit Haken geklettert.</param>
+115	spiel/kern/Lager/SpielkernLager.cs:56	ältere Spielstände haben noch keine
+116	spiel/kern/Leiten/Beziehungen.cs:41	<summary>So viel vertraut er einem, den er noch nicht kennt.</summary>
+117	spiel/kern/Leiten/Beziehungen.cs:71	<summary>Wie jemand ist, den hier noch keiner vorgestellt hat.</summary>
+118	spiel/kern/Leiten/Beziehungen.cs:102	Ab jetzt lesen diese Leute ihr Vertrauen hier. Was sie bisher über einander dachten, kommt mit, wenn hier noch nichts steht.
+119	spiel/kern/Leiten/Expedition.cs:60	<summary>Teilt der Spieler selbst ein? Dann gilt nur, was er sagt, und wer keinen Auftrag hat, ist frei.</summary>
+120	spiel/kern/Leiten/Expedition.cs:101	Ab heute gilt ein anderer Plan, etwa eine andere Linie oder andere Lager. Was auf der neuen Linie schon steht, bleibt stehen. Wer in einem Lager sitzt, das nicht mehr gebraucht wird, geht ins nächste darunter, das bleibt, oder ganz hinunter.
+121	spiel/kern/Leiten/Expedition.cs:107	Wo unterwegs ein neuer Abschnitt dazwischenliegt, ist der Weg zu den Lagern darüber noch nicht vorbereitet
+122	spiel/kern/Leiten/Expedition.cs:182	<summary>Wie viel vom Weg eine Gruppe heute schafft, in Tagen aus dem Plan, und wie viele Stunden sie dafür hin und zurück unterwegs ist. Das gilt beim Einteilen, in der groben Rechnung und Feld für Feld.</summary>
+123	spiel/kern/Leiten/Expedition.cs:366	<summary>Rechnet einen Tag und den Morgen danach. Ohne Aufträge gilt der Vorschlag.</summary>
+124	spiel/kern/Leiten/ExpeditionGrund.cs:84	<summary>An welchem Tag der Leiter nach der Vorhersage zum Gipfel losgehen würde, null, wenn noch keiner in Sicht ist.</summary>
+125	spiel/kern/Leiten/ExpeditionLager.cs:34	<summary>So oft haben sich die zwei auf dieser Tour schon schwer gestritten und noch nicht vertragen.</summary>
+126	spiel/kern/Leiten/ExpeditionMorgen.cs:30	<summary>ANNAHME: Länger als 30 Tage wartet niemand. Wer dann noch oben liegt, gilt als vermisst.</summary>
+127	spiel/kern/Leiten/ExpeditionMorgen.cs:172	noch nicht angepasst, aber es ist noch Zeit
+128	spiel/kern/Leiten/ExpeditionMorgen.cs:197	<summary>Sitzen sie dort und das Fenster ist noch nicht da?</summary>
+129	spiel/kern/Leiten/ExpeditionMorgen.cs:209	<returns>Falsch, wenn es das letzte Lager noch nicht gibt oder jemand nicht da ist.</returns>
+130	spiel/kern/Leiten/ExpeditionNot.cs:37	Jeden Morgen: Mit Funk gelten sie nach zwei verpassten Meldungen als überfällig, ohne einen Tag nach der Verabredung. Dann gehen die aus den Lagern suchen, die sich den Weg für sie trauen, nie einer allein, und nur solange es Aussicht gibt.
+131	spiel/kern/Leiten/ExpeditionNot.cs:123	<summary>Er geht hinaus und sichert die Zelte, oder er bleibt drinnen. Gilt für heute.</summary>
+132	spiel/kern/Leiten/ExpeditionRollen.cs:25	<summary>Der Leiter gibt jemandem eine Rolle, das kann er jederzeit. null heißt, der Beste soll es machen. Falsch, wenn es die Rolle hier nicht gibt oder er nicht da ist.</summary>
+133	spiel/kern/Leiten/ExpeditionSpaehen.cs:94	<summary>Kann er ihm vom Berg etwas erzählen, was der andere noch nicht wusste?</summary>
+134	spiel/kern/Leiten/ExpeditionTag.cs:17	<param name="seile">Hängen dort schon Fixseile? Dann zählt nicht, ob er die Stelle selbst klettern könnte.</param>
+135	spiel/kern/Leiten/ExpeditionUmstand.cs:9	<summary>Ist es eine neue Route oder eine Erstbesteigung? Abenteuerlustige nehmen dann mehr in Kauf. ANNAHME: Neu ist sie nur, bis die Ersten aus dem eigenen Team oben waren, dasselbe gilt für den Rekord.</summary>
+136	spiel/kern/Leiten/ExpeditionWeg.cs:74	<summary>Wer ohne gehen will, bekommt eine für den Notfall (P176). ANNAHME: Das gilt für jeden, der zum Gipfel soll, wenn der über 7.500 m liegt, und sie liegt im letzten Lager.</summary>
+137	spiel/kern/Leiten/Expeditionskarte.cs:74	Angeschlagene Stücke auf dem Weg: Reißt eines, gilt die Regel wie am Berg (P99), meist fängt der nächste Anker. ANNAHME: Ganz kaputte merkt man beim ersten Zug und ersetzt sie
+138	spiel/kern/Leiten/Expeditionskarte.cs:134	<summary>So gut klettern die, deren Zeiten hier gelten.</summary>
+139	spiel/kern/Leiten/Expeditionskarte.cs:140	Gehstunden bis hinter die letzte Stelle, die gefroren sein sollte (P176). ANNAHME: Das gilt für eine Etappe, auf der Eisschlag, Lawinen und Steine hinauf zusammen 0,02 % ausmachen (vor EICHEN-B 0,3 %, vor EICHEN-C 0,15 %, seither ist weniger Eis und Schnee unterwegs, und der Khumbu-Eisbruch soll weiter dazugehören). Dahinter liegt, was weniger als ein Zehntel davon beiträgt.
+140	spiel/kern/Leiten/Expeditionsplaner.cs:5	<summary>Feste Aufgabe in einer Expedition (P98, Schritt 3). Sie wird nicht jeden Tag neu gewürfelt.</summary>
+141	spiel/kern/Leiten/Expeditionsteile.cs:155	<summary>Ein langer Zug mit leichtem Gepäck in schneller Gangart (Punkt 21). Die Zeiten gelten schon für genau diese Leute.</summary>
+142	spiel/kern/Leiten/Gipfelwahl.cs:62	<summary>Hat er Freunde genommen, obwohl Bessere da waren? Das gilt als unfaire Auswahl.</summary>
+143	spiel/kern/Leiten/Glaube.cs:33	<summary>Macht er bei etwas mit, das als unmöglich gilt? Können und Gefahr zählen danach trotzdem noch.</summary>
+144	spiel/kern/Leiten/Gruppenplan.cs:37	<summary>Gilt dieser Weg heute noch als unmöglich, wenn sie ihn mit oder ohne Haken gehen (P195, P242)?</summary>
+145	spiel/kern/Leiten/Gruppenplan.cs:51	Was als unmöglich gilt, macht nur mit, wer selbst visionär ist oder dem genug vertraut, der die Idee hat und daran glaubt (P195)
+146	spiel/kern/Leiten/Leiterregeln.cs:52	<summary>So oft wird eine Meldung über Funk versucht, bevor sie als verpasst gilt.</summary>
+147	spiel/kern/Leiten/Leiterregeln.cs:176	<summary>Bis dahin will man spätestens oben sein, und so früh geht man höchstens los.</summary>
+148	spiel/kern/Leiten/Leiterregeln.cs:356	Eine Gruppe einigt sich auf einen Plan. Der erste ist der Vorschlag, dahinter stehen Änderungen. Anders als am Berg zählt nicht das Schnellste, sondern was am nächsten an der Idee bleibt.
+149	spiel/kern/Leiten/Marsch.cs:83	<summary>Wo Ruhetage geplant sind, in Gehtagen. Der Spieler darf sie jederzeit ändern.</summary>
+150	spiel/kern/Leiten/SpielkernExpedition.cs:19	<summary>Wer wem vertraut und wen mag. Gilt über alle Touren hinweg.</summary>
+151	spiel/kern/Leiten/SpielkernExpedition.cs:126	<summary>Wer sich einer fremden Gruppe nur angeschlossen hat und keinen Namen hat, zählt nicht mit.</summary>
+152	spiel/kern/Leiten/SpielkernExpedition.cs:133	Auf einer Etappe gelten die Rollen der Expedition. Auf anderen Touren gibt es sie ab vier Leuten auch, dort bekommt sie der Beste, der Führer selbst keine.
+153	spiel/kern/Leiten/SpielkernHeimweg.cs:15	<summary>Wen die anderen bei der Etappe des Spielers für tot hielten und wer doch herunterkam. Bis dahin trauert die Expedition und plant ohne ihn.</summary>
+154	spiel/kern/Leiten/SpielkernUmstand.cs:22	Gilt es in diesem Jahr als unmöglich, auf dieser Linie so hinaufzugehen (P195, P242)? Was hier am Berg schon jemand geschafft hat, zählt mit, auch wenn es früher war als in echt.
+155	spiel/kern/Leiten/SpielkernUmstand.cs:23	ANNAHME: Was anderswo auf der Welt früher als in echt geschafft wird, erfährt die Szene erst mit der Karriere, bis dahin gelten dort die echten Jahre.
+156	spiel/kern/Leiten/Tourverlauf.cs:130	<summary>Wann sie wirklich losgingen. Wer unten wartet, ist noch nicht unterwegs. null, solange sie noch dort sind.</summary>
+157	spiel/kern/Leiten/Zusammenhalt.cs:7	Was auf einer Tour zwischen den Leuten geschieht (P94, P130): Schwere Tage schweißen zusammen oder bringen auseinander, jeder Anlass je Paar einmal, und wer oft im selben Trupp ist, arbeitet gut zusammen. Das gilt auf jeder Tour, auch auf einer Expedition.
+158	spiel/kern/Leiten/Zusammenhalt.cs:15	<summary>So oft haben sich die zwei auf dieser Tour schon schwer gestritten und noch nicht vertragen.</summary>
+159	spiel/kern/Leiten/Zusammenhalt.cs:20	<summary>Um diesen Toten ging es auf dieser Tour noch nicht.</summary>
+160	spiel/kern/Linien/Bergbild.cs:151	<summary>Was bei einer Suche gilt.</summary>
+161	spiel/kern/Linien/Bergbild.cs:164	<summary>Weiter wird nicht gesucht.</summary>
+162	spiel/kern/Linien/Bergbild.cs:317	Hat sie viel angesehen, lohnt es sich, stattdessen das zu behalten, was sie dabei gemessen hat, dann gilt Mindestens ab jetzt von der anderen Seite.
+163	spiel/kern/Linien/Bergbild.cs:365	<summary>Wie <see cref="Trage"/>, nur kommt zuerst dran, wo bisher und noch zusammen am wenigsten sind. Zwischen gleich guten Vorgängern gilt der nähere, so wie es ohne Leitung wäre.</summary>
+164	spiel/kern/Linien/Linie.cs:130	<summary>Der Weg zum Klettern, eingeteilt in Stellen und Etappen. Bei einer Route gelten ihre eigenen Angaben zu Länge und Abseilen.</summary>
+165	spiel/kern/Linien/Linienende.cs:42	Höhenmeter vom Einstieg bis zum Ende. Auf einen Gipfel ist der Einstieg die erste Stelle, an der man klettert, sonst der Fuß der Wand, durch die es geht (Annahme). Der Weg dorthin zählt nicht mit. Klettert man nirgends, zählt alles.
+166	spiel/kern/Linien/Linienmeinung.cs:56	<param name="Neu">Eine neue Route (P136), mindestens 30 % der Felder kennt noch keine. Ein Weg, auf dem man nirgends klettert, ist keine.</param>
+167	spiel/kern/Linien/Neuheit.cs:6	Wie viel an einer Linie neu ist (P136): ab 30 % neuen Feldern ist sie eine neue Route. Neu ist ein Feld, über das noch keine bekannte Route geht.
+168	spiel/kern/Linien/Neuheit.cs:27	<summary>Anteil der Felder, über die noch keine dieser Routen geht.</summary>
+169	spiel/kern/Linien/SpielkernLinien.cs:61	ältere Spielstände haben noch keine
+170	spiel/kern/Linien/Suchreihe.cs:21	Mit weniger Zuschlag kostet es nie mehr, und früher war alles höchstens so teuer wie jetzt. Alles, was schon bekannt ist, gilt also weiter als Mindestes
+171	spiel/kern/Linien/Umgehung.cs:11	<summary>ANNAHME: So schwer darf ein Stück neben dem Pendel höchstens sein. Ganz glatter Fels (10) zählt nicht als kletterbar.</summary>
+172	spiel/kern/Linien/Umgehung.cs:44	<summary>Der leichteste Weg über Nachbarfelder in der Nähe. Schweres kostet viel mehr als ein Umweg. Geradewegs hinüber zählt nicht, dort ist der Fels glatt, sonst müsste keiner pendeln.</summary>
+173	spiel/kern/Notfall/BergtourNotfall.cs:201	<summary>Der Anruf gilt, auch wenn dem Boten danach selbst etwas passiert ist, bevor die Gruppe oben so weit war.</summary>
+174	spiel/kern/Notfall/BergtourSuche.cs:22	<summary>Ab wann sie als vermisst gelten. Wer auf sie wartet, sucht nach drei Stunden, sonst gilt ein Tag nach der Verabredung (P170, P178).</summary>
+175	spiel/kern/Notfall/BergtourSuche.cs:103	Sind sie vom angesagten Weg abgewichen oder haben sie sich verirrt, bleibt nur die Richtung, und mit jedem Tag wird der Umkreis größer. ANNAHME: Ein kleiner Umweg zählt nicht, solange man sie vom angesagten Weg aus rufen hört. Heute heißt in den letzten 24 Stunden. Gar nichts weiß man nie, denn im Spiel geht niemand los, ohne zu sagen, wohin.
+176	spiel/kern/Notfall/BergtourSuche.cs:137	Die Tour ist zu Ende. Von wem weiß man, was ihm passiert ist? Wen niemand sterben sah, nach dem wird gesucht, und findet ihn keiner, gilt er als verschwunden (P308).
+177	spiel/kern/Notfall/Expeditionsnot.cs:21	<summary>ANNAHME: Wer müde (unter 45), krank oder mittel verletzt ist, wird nicht gefragt. Sie gehen im Hellen los und höchstens zehn Stunden am Tag.</summary>
+178	spiel/kern/Notfall/Heimweg.cs:37	<param name="berg">Name des Bergs wie in der Liste, sonst gilt der übliche Wert.</param>
+179	spiel/kern/Notfall/Notfallregeln.cs:90	<summary>Die Zeile aus P151, die für diese Karte gilt.</summary>
+180	spiel/kern/Notfall/Notfallregeln.cs:145	<param name="felder">Auf so vielen Feldern kann er sein. Sind es mehr, als sie schaffen, gilt nur der Anteil.</param>
+181	spiel/kern/Notfall/Notlage.cs:147	<summary>Seit wann sie als vermisst gelten.</summary>
+182	spiel/kern/Notfall/SpielkernNotfall.cs:22	<summary>Andere Teams am Berg, die helfen können. Füllt S4d, bis dahin leer.</summary>
+183	spiel/kern/Notfall/SpielkernNotfall.cs:24	<summary>Von welchem Land aus der Berg angegangen wird, wenn er auf einer Grenze steht, etwa China am Everest. Ohne Angabe gilt das erste der Karte.</summary>
+184	spiel/kern/Notfall/SpielkernNotfall.cs:70	<summary>Ältere Spielstände haben noch keinen Notfall.</summary>
+185	spiel/kern/Notfall/Verschollene.cs:8	Was über Tote am Berg gilt (P308, Vorlage verschollen.py, Zahlen in daten/verschollen.json): wo sie liegen, wer sie findet und was man dann erfährt.
+186	spiel/kern/Notfall/Verschollene.cs:57	<summary>Wo man ihn zuletzt gesehen hat. Für Verschwundene zählt nur der höchste Punkt bis dahin (P190).</summary>
+187	spiel/kern/Seiten/Berg/Bergansicht.cs:45	<summary>Betritt die Gegend, wenn man noch nicht dort ist. Nur hier werden dafür Dateien gelesen.</summary>
+188	spiel/kern/Seiten/Berg/BergansichtLinien.cs:32	<summary>Eine neue Tour beginnt. Was vorher am Berg war, gilt nicht mehr, die Karte selbst bleibt geladen.</summary>
+189	spiel/kern/Seiten/Berg/BergansichtLinien.cs:319	Angeboten wird nur, was wirklich noch keiner gegangen ist. Am liebsten etwas, das sie schaffen können
+190	spiel/kern/Seiten/Berg/Bergfrage.cs:12	<param name="Saat">Startzahl der Welt, falls noch keine gebaut ist.</param>
+191	spiel/kern/Seiten/Berg/Bergfrage.cs:32	<param name="NaechsterPlatz">Glied des nächsten Platzes, bis dahin zeigt die Kamera die Linie.</param>
+192	spiel/kern/Seiten/ISeitenwerte.cs:11	<summary>Einmal beim Start, wenn die Daten gelesen sind. Danach wird nichts mehr nachgeladen.</summary>
+193	spiel/kern/Seiten/ISeitenwerte.cs:15	<summary>Betritt die gewählte Gegend, wenn man noch nicht dort ist. Alles, was mit dem Gelände rechnet, geht danach sofort.</summary>
+194	spiel/kern/Seiten/ISeitenwerte.cs:137	<summary>Nein für einen Knopf, der auf einer festen Tour noch nicht dran war. Ohne Kindheit immer ja.</summary>
+195	spiel/kern/Seiten/ISeitenwerte.cs:160	<summary>Ort, Zeit und Figur für die 3D-Ansicht, null wenn es von diesem Berg noch keine Karte gibt.</summary>
+196	spiel/kern/Seiten/ISeitenwerte.cs:177	<summary>Es ist noch keine Route gewählt, man sieht sich den Berg erst an.</summary>
+197	spiel/kern/Seiten/SeitenHilfe.cs:156	<summary>Ein Spielstand ist geladen, was vorher zu sehen war, gilt nicht mehr.</summary>
+198	spiel/kern/Seiten/Spiel/Anschluesse.cs:10	<summary>Ab jetzt gilt der neue Weg. Dieselben Schritte wie bei einem Umweg, nur dass ihn der Spieler gezogen hat. Eine offene Frage fällt weg, denn sie galt dem alten Weg.</summary>
+199	spiel/kern/Seiten/Spiel/Kopfangaben.cs:102	Kantig ist ein Kind noch nicht, was sein Gesicht besonders macht, sieht man aber schon.
+200	spiel/kern/Seiten/Spiel/Reiseziele.cs:13	<param name="Kartenname">Wie die Karte in der Liste des Kartenprojekts heißt. Gilt, solange es für eine neue Karte noch keinen Text gibt.</param>
+201	spiel/kern/Seiten/Spiel/Reiseziele.cs:15	<param name="Region">Der Teil der Welt, leer bei einer Karte, die noch keinem zugeordnet ist.</param>
+202	spiel/kern/Seiten/Spiel/SpielwerteExpedition.cs:208	<summary>Teilt jemanden von Hand ein, ab jetzt gilt das statt des Vorschlags.</summary>
+203	spiel/kern/Seiten/Spiel/SpielwerteFrei.cs:10	<summary>Die Route ohne ihre Pendel, null, wenn sie keine hat, wenn es nicht außen herum geht oder die Karte noch nicht da ist.</summary>
+204	spiel/kern/Seiten/Spiel/SpielwerteNeu.cs:35	<summary>Was noch nicht passt. Der eigene Name darf bleiben, wenn man jemanden ändert.</summary>
+205	spiel/kern/Seiten/Spiel/SpielwerteNeu.cs:85	<summary>Die Heimat schlägt Namen und Aussehen vor (P311), dazu gelten je Land andere Punkte.</summary>
+206	spiel/kern/Seiten/Spiel/SpielwerteNeu.cs:125	<summary>Passt die Punktzahl nicht mehr zu Land und Alter, gilt die nächste, die geht. Zu hohe Werte kommen herunter.</summary>
+207	spiel/kern/Seiten/Spiel/SpielwertePackgrund.cs:14	<summary>Was die eigene Figur für nötig hält und was jetzt in keinem Rucksack mehr ist. Was für alle Fälle dabei war, zählt nicht.</summary>
+208	spiel/kern/Seiten/Spiel/SpielwerteRoute.cs:20	<summary>Die neue Linie steht fest. Bevor sie gilt, wird dafür gepackt.</summary>
+209	spiel/kern/Seiten/Spiel/SpielwerteRoute.cs:25	<summary>Gepackt ist, ab jetzt gilt die neue Linie. Was man vorher gesehen hat und wie es jedem geht, bleibt.</summary>
+210	spiel/kern/Seiten/Spiel/SpielwerteSchluss.cs:14	<summary>Der Mentor zeigt einem die Wand, die ihm im Kopf herumgeht. Mit dem Fernglas sucht man Linien, die noch keiner gegangen ist.</summary>
+211	spiel/kern/Seiten/Spiel/SpielwerteWand.cs:40	<param name="ohneLinie">Es ist noch keine Route gewählt, dann sieht man nur den Berg.</param>
+212	spiel/kern/Seiten/Spiel/SpielwerteZiel.cs:93	<summary>Alle Gegenden und Berge auf einem Blatt, nach Teilen der Welt. Wo man in diesem Jahr noch keine Route kennt, steht das Jahr dabei, ab dem es eine gibt.</summary>
+213	spiel/kern/Seiten/Spiel/SpielwerteZiel.cs:107	<summary>Eine Gegend vom Blatt. Kennt man dort in diesem Jahr noch nichts, springt das Jahr dahin, wo es losgeht.</summary>
+214	spiel/kern/Seiten/Spiel/SpielwerteZiel.cs:154	<summary>Geht es an Haken? Vor dem Packen gilt, was gewählt ist, danach, was wirklich im Rucksack steckt. Was am Ausgangspunkt bleibt, zählt nicht mit.</summary>
+215	spiel/kern/Seiten/Spiel/SpielwerteZiel.cs:166	<summary>Betritt die Gegend und baut die Welt, wenn das noch nicht geschehen ist. Nur hier und beim Laden werden dafür Dateien gelesen.</summary>
+216	spiel/kern/Seiten/Spiel/Titel.cs:8	Eigennamen kennt die Liste nicht, sie bleiben stehen. Sobald daten/namen_am_berg.json oder die Karte einen Namen hat, gilt der.
+217	spiel/kern/Seiten/Spiel/Zustand.cs:9	<summary>Wohin ein weiteres Team geht (P328). Beim eigenen leer, dort gilt die Auswahl der Tour.</summary>
+218	spiel/kern/Seiten/Spiel/Zustand.cs:68	<summary>Je Person ein Rucksack, zuletzt was am Ausgangspunkt bleibt. Null, solange noch keiner gepackt hat.</summary>
+219	spiel/kern/Seiten/Spiel/Zustand.cs:99	<summary>Sie sehen sich den Berg erst an und haben noch keine Route.</summary>
+220	spiel/kern/Seiten/Spiel/Zustand.cs:101	<summary>Unten wird gerade für diese neue Linie gepackt. Sie gilt erst, wenn das fertig ist.</summary>
+221	spiel/kern/Seiten/Spiel/Zustand.cs:121	<summary>Von Hand eingeteilt, sonst gilt der Vorschlag des Leiters.</summary>
+222	spiel/kern/Seiten/Spiel/Zustand.cs:125	<summary>Wie der Spieler Etappen spielen will, sobald er es einmal gesagt hat. Vorher gilt die Voreinstellung (P36).</summary>
+223	spiel/kern/Seiten/Spiel/Zustand.cs:134	<param name="Ruhig">Gilt an jedem ruhigen Tag, bis man es ändert.</param>
+224	spiel/kern/Seiten/SpielkernSeiten.cs:35	<summary>Welche laufende Tour in der Datei steht, einmal beim Start gelesen. Ist die Datei kaputt, gilt keine, das Laden meldet es dann.</summary>
+225	spiel/kern/Seiten/SpielkernSeiten.cs:73	ältere Spielstände haben noch keine, dann ist auch keine Tour begonnen
+226	spiel/kern/Seiten/SpielkernSeiten.cs:150	<summary>Solange ein Klick noch rechnet, wird nicht gespeichert, sonst stünde ein halber Schritt in der Datei. Danach fragt die Seite mit <see cref="NachDemKlick"/>.</summary>
+227	spiel/kern/Spielkern.cs:29	<param name="einstellungenOrdner">Ordner, in dem Einstellungen, Spielstand und gezeichnete Köpfe liegen, ohne Angabe wird nichts gespeichert.</param>
+228	spiel/kern/Spielkern.cs:132	Fehlen darf sonst ein Teil, ältere Spielstände haben ihn noch nicht. Steht da aber etwas anderes, ist die Datei beschädigt
+229	spiel/kern/Spielkern.cs:172	<summary>Neue Spielstände zählen ihre Teile auf. Fehlt einer davon, sagt der Kern es, statt ohne ihn weiterzumachen. Ältere haben keine Liste, dort gilt ein fehlender Teil weiter als leer.</summary>
+230	spiel/kern/Spielstand/SpielkernStaende.cs:108	<summary>Was die Datei über ihre Art sagt, muss zu dem passen, was darin steht. Ältere Stände sagen nichts und gelten als Tour.</summary>
+231	spiel/kern/Spielstand/SpielstandDatei.cs:87	zum bloßen Nachsehen wird nichts umgebaut
+232	spiel/kern/Szenen/Beobachter.cs:90	Beim ersten Mal gibt es noch kein Vorher
+233	spiel/kern/Szenen/Erzaehler.cs:26	Kurze englische Namen von Orten und Routen aus daten/namen_am_berg.json, bis die Karte selbst welche hat (K836). Zuerst gilt, was dort für diese Karte steht, dann das erste Muster, das passt.
+234	spiel/kern/Szenen/Lagerszenen.cs:16	wo jeder zuletzt schlief, und was der Spieler noch nicht weiß
+235	spiel/kern/Szenen/SpielkernSzenen.cs:18	<summary>Die Szenen der laufenden Tour, null ohne Tour oder wenn sie noch keiner begonnen hat.</summary>
+236	spiel/kern/Szenen/SpielkernSzenen.cs:21	<summary>Die Tour ist vorbereitet, und die Gruppe ist losgegangen. Ab hier läuft sie in Szenen. Gibt es noch keinen Spieler in der Gruppe, wird aus der Sicht des Ersten erzählt.</summary>
+237	spiel/kern/Szenen/SpielkernSzenen.cs:33	<summary>Was die Expedition jeden Tag meldet, null ohne Expedition oder wenn es noch keiner lesen will.</summary>
+238	spiel/kern/Szenen/Szenenfolge.cs:40	<summary>Wie der Spieler die Tour spielen will (P36). Umschalten geht jederzeit, auch mitten in der Tour.</summary>
+239	spiel/kern/Szenen/Szenenfolge.cs:292	<summary>Wie lange es noch bis zum Ziel dauert, wenn sie jetzt weitergehen (EICHEN-D, Punkt 9). Gehen sie ohnehin nicht weiter, gilt die schnellste Möglichkeit, die zum Ziel führt.</summary>
+240	spiel/kern/Szenen/Szenenregeln.cs:26	<summary>Kommt dafür eine eigene Szene? Sonst reicht ein Satz in der nächsten. Not am Berg ist auch dann eine, wenn sie noch nicht in der Liste steht.</summary>
+241	spiel/kern/Szenen/Szenenregeln.cs:32	<summary>Je kleiner, desto wichtiger. Was ein anderes Paket neu dazutut und noch nicht in der Liste steht, ist am unwichtigsten.</summary>
+242	spiel/kern/Teams/Firmen.cs:103	<summary>Ein Wurf für die ganze Gruppe: Trifft es jemanden? Die Gefahr der Etappe gilt für hin und zurück, jeder Weg ist die Hälfte.</summary>
+243	spiel/kern/Teams/Gemeinschaft.cs:21	<summary>Eine Frage der anderen an den Spieler. Bis zur <see cref="Antworte"/> steht die Uhr. Wer die Tour überspringt, wird nicht gefragt, dann entscheidet sein Kletterer selbst wie alle.</summary>
+244	spiel/kern/Teams/Gemeinschaft.cs:89	<param name="bis">Weiter wird nicht gerechnet.</param>
+245	spiel/kern/Teams/Gemeinschaft.cs:101	<summary>Wer weit weg vom Spieler ist und nicht am selben Berg, wird gröber gerechnet. Kommt er dazu, gilt, was bis dahin war, und ab da wird genau gerechnet (P93).</summary>
+246	spiel/kern/Teams/Gemeinschaft.cs:116	Ein Umweg kostet viel Rechenzeit. Deshalb gilt das Ergebnis am selben Tag weiter, bis sie an der Stelle vorbei sind, an der er abzweigt. Hat die Suche nichts gefunden, gäbe es weiter oben nur noch weniger. Neu gesucht wird, wenn ihnen jemand etwas über den Berg erzählt hat. Für den Spieler wird immer gesucht.
+247	spiel/kern/Teams/SpielkernTeams.cs:33	<summary>Beginnt oder endet die Tour des Spielers, etwa mit jeder Etappe einer Expedition, gilt ab da die neue.</summary>
+248	spiel/kern/Teams/Teamregeln.cs:59	<param name="inDerKarriere">In heißen Felsgebieten gelten dort die Monate von Hand, wie bei der Planung und auf der Weltkarte (FIX-9). Eine einzelne Tour rechnet wie bisher.</param>
+249	spiel/kern/Texte.cs:8	<summary>Ein Text, der noch nicht in eine Sprache gebracht ist: sein Schlüssel und die Werte für die Lücken wie {datei}.</summary>
+250	spiel/kern/Texte.cs:17	Englisch ist die Grundsprache (P40) und muss vollständig sein. Fehlt in der anderen Sprache ein Text oder ist er leer, gilt der englische.
+251	spiel/kern/Texte.cs:18	Ein Schlüssel hat die Form seite.name, die Seite vorn sagt, zu welcher Seite der Oberfläche der Text gehört (allgemein gilt für alle).
+252	spiel/kern/Texte.cs:63	leer heißt: noch nicht übersetzt
+253	spiel/kern/Texte.cs:111	Deutsch darf leer sein, dann gilt Englisch. Ohne Englisch gäbe es im ganzen Spiel keinen Text
+254	spiel/kern/Texte.cs:141	<summary>Stellt die Sprache ein. Unbekannte Kürzel gelten nicht, es bleibt bei der bisherigen.</summary>
+255	spiel/kern/Texte.cs:165	<summary>Steht dieser Satz gerade auf Englisch da? Im deutschen Spiel ist das so, solange es am Berg noch keinen deutschen gibt. Dann passen auch Namen und Uhrzeit darin.</summary>
+256	spiel/kern/Welt/EigeneKarte.cs:18	Was die ganze Szene über eine Gegend weiß (P168). Es liegt einmal da und gilt für alle: Die Wege der Landkarte und die bekannten Routen des Jahres sind ziemlich sicher, alles andere ist grau.
+257	spiel/kern/Welt/EigeneKarte.cs:100	<summary>Zählt weiter, sobald er etwas Neues über Schwierigkeit oder Gefahr weiß. Wer seine Karte schon eingelesen hat, sieht daran, ob das noch gilt.</summary>
+258	spiel/kern/Welt/EigeneKarte.cs:112	<summary>Eine neue Warnung löscht keine, die stärker ist oder länger gilt. Es zählt immer die stärkste, die noch gilt.</summary>
+259	spiel/kern/Welt/EigeneKarte.cs:132	<summary>Er kennt diese Felder jetzt mindestens so gut. Ohne eigene Angabe gilt die Stufe auch für die Gefahr. Verlernt wird nichts.</summary>
+260	spiel/kern/Welt/EigeneKarte.cs:140	<summary>Selbst gegangen: bekannt. Wie oft dort etwas kommt, weiß man davon noch nicht genau.</summary>
+261	spiel/kern/Welt/Gelaende.cs:26	<summary>Was seit 1963 in dieser Karriere geschah, null bei einer einzelnen Tour. Dann gilt die echte Geschichte.</summary>
+262	spiel/kern/Welt/Gelaende.cs:30	<summary>Was nur an den Feldern hängt, wird hier einmal gerechnet und gilt für alle, die sich diese Felder teilen.</summary>
+263	spiel/kern/Welt/Gelaende.cs:39	<summary>Was <see cref="Talwind"/> schon nachgesehen hat, 0 noch nicht, 1 nein, 2 ja.</summary>
+264	spiel/kern/Welt/Gelaende.cs:217	<summary>Kommt man mit einem Pendel von a nach b (P346)? Was in einer Route steht, gilt, sonst zählt das Gelände. Sonst null.</summary>
+265	spiel/kern/Welt/Schnee.cs:79	Genau in Windrichtung und genau dagegen gelten die Zahlen des Konzepts, quer zum Wind ändert sich nichts, dazwischen gleitet es
+266	spiel/kern/Welt/Schnee.cs:96	<summary>Die Höhe, deren Wetter für eine Höhenstufe gilt: ihre Mitte.</summary>
+267	spiel/kern/Welt/Schnee.cs:124	<param name="jetzt">Minute, zu der gefragt wird. Ein Hang, der seit der angegebenen Stunde bis dahin abging, ist schon leer. Ohne Angabe die Stunde selbst.</param>
+268	spiel/kern/Welt/Schnee.cs:214	<summary>Das Wetter eines Schritts (drei je Tag seit Weltbeginn). Vor dem ersten Tag der Welt gilt das Wetter vom selben Datum ein Jahr später.</summary>
+269	spiel/kern/Welt/SpielkernWelt.cs:43	Welche Routen und Rekorde hier gelten, steht dabei. Ohne Eintrag gilt die echte Geschichte
+270	spiel/kern/Welt/Talwind.cs:26	<summary>Nur nach den Höhen. Was jenseits der Karte liegt, zählt nicht als höher.</summary>
+271	spiel/kern/Welt/WeltAmBerg.cs:23	<summary>Das Wetter an einem Feld, tief im Tal mit weniger Wind. Ohne Höhe gilt die des Felds.</summary>
+272	spiel/kern/Welt/WeltAmBerg.cs:70	<summary>Die eigene Karte eines Kletterers, nach seiner Nummer in der Kartei. Wer noch keine hat, fängt mit dem Wissen der Szene an.</summary>
+273	spiel/kern/Welt/WeltAmBerg.cs:96	Spielstände von vor S1.5 haben noch keine Spuren
+274	spiel/kern/Welt/Weltgeschichte.cs:10	Was seit dem 1. Januar 1963 in der Karriere geschah und auf der Karte des Spielers gilt (P6, FIX-9): Routen, erste Besteigungen, vergebene Preise und Bestzeiten. Eine einzelne Tour hat keine, dort gilt die echte Geschichte.
+275	spiel/kern/Welt/Weltgeschichte.cs:35	<summary>Kannte man sie schon am 1. Januar 1963? Ohne Jahr gilt das nur für den leichtesten Weg.</summary>
+276	spiel/kern/Welt/Weltjahr.cs:8	<summary>Es gibt sie noch nicht.</summary>
+277	spiel/kern/Welt/Weltjahr.cs:14	<summary>Weder das Jahr noch "vor 1963" ist belegt, und es ist nicht der leichteste Weg oder übliche Abstieg. Sie gilt als unbekannt, bis die Recherche es klärt.</summary>
+278	spiel/kern/Welt/Weltjahr.cs:33	<summary>Alle Teile der Ausrüstung mit den Modellen dieses Jahres. Ein Teil ohne Modell gibt es noch nicht.</summary>
+279	spiel/kern/Welt/Weltjahr.cs:105	deshalb zählt sie ab dem 1. Januar danach (Annahme). Fehlt das Jahr, entscheidet "vor 1963". Ist beides offen, gilt sie als unbekannt.
+280	spiel/kern/Welt/Weltjahr.cs:127	<summary>Das neueste Modell, das es in diesem Jahr gibt, null wenn es das Teil noch nicht gibt.</summary>
+281	spiel/kern/Welt/Wetter.cs:29	<summary>Für diese Höhe gilt der Niederschlag der Zone, 0 wenn er nicht von der Höhe abhängt (EICHEN-I, werkzeug/wetter_chelsa.py).</summary>
+282	spiel/kern/Welt/Wetter.cs:152	<summary>Dieselbe Großwetterlage für eine andere Welt. Die Mittel der Gegenden sind schon gerechnet, gewürfelt ist noch nichts.</summary>
+283	spiel/kern/Welt/Wetter.cs:310	Temperatur im Mittel an diesem Tag. Über Eis und in engen kalten Tälern liegt die kälteste Luft am Boden, dort gelten die gemessenen Monatswerte der Zone, dazwischen gleichmäßig.
+284	spiel/kern/Wert/Leistung.cs:31	<param name="NeueRoute">Mindestens 30 % der Felder kannte noch keine Route.</param>
+285	spiel/kern/Wert/Rekordbuch.cs:51	<param name="statt">Nur für Prüfungen: ein anderer Berg an dieser Stelle, solange es die Karte vom Everest noch nicht gibt.</param>
+286	spiel/kern/Wert/Rekordbuch.cs:80	In der Karriere zählt, was in dieser Welt geschah. Eine Route aus demselben Jahr kennt die Szene noch nicht, gemacht ist sie trotzdem
+287	spiel/kern/Wert/Rekordbuch.cs:91	Was leichter als 7 ist, klettert jeder frei, der es kann. Nach der zweiten Begehung gilt so eine Route als frei gemacht, auch wenn die Ersten Haken nahmen (Annahme)
+288	spiel/kern/Wert/Rekordbuch.cs:107	<summary>In der Karriere, was seit 1963 in dieser Welt geschah. Bei einer einzelnen Tour nichts, dann gelten die echten Jahre.</summary>
+289	spiel/kern/Wert/Rekordbuch.cs:132	Stand Anfang dieses Jahres noch niemand auf diesem Gipfel? Das sagt die Liste der Erstbesteigungen. Kennt sie das Jahr nicht, zählt eine Route der Karte, die seit 1963 bis dahin jemand gemacht hat.
+290	spiel/kern/Wert/Rekordbuch.cs:173	<param name="schwerste">Schwerste Stelle der Verbindung. In erschlossenen Gebirgen gilt sie bis Wert 6 als gemacht.</param>
+291	spiel/kern/Wert/Tourwertung.cs:17	Hier wird nichts gewürfelt und nichts gemerkt. Wer die Tour in die Geschichte eintragen will, ruft danach <see cref="Merke"/> auf.
+292	spiel/kern/Wert/Tourwertung.cs:313	Rang: nicht auf unbestiegenen Bergen, bei einer neuen Route nur, wenn es ihn auf dem ganzen Berg noch nicht gab (P126)
+293	spiel/kern/Wert/Tourwertung.cs:448	<summary>Wer scheitert, bekommt einen Teil, wenn an diesem Berg oder auf dieser Route noch niemand oben war und keiner höher kam. Dasselbe gilt an Achttausendern für den Winter und ohne Flasche.</summary>
+294	spiel/kern/Wert/Wertregeln.cs:183	Die Liste der Bergwerte geht vor. Was darüber steht, gilt nur für Gipfel, die dort fehlen
+295	spiel/kern/Wert/Wertregeln.cs:188	Ein Nebengipfel in einem abgelegenen Gebirge, der noch in keiner Liste steht, gilt wie alle anderen dort als unbestiegen (P215)
+296	spiel/oberflaeche/bausteine.js:179	* Eine neue Seite steht. Köpfe, die niemand mehr sieht und die noch nicht angefangen sind, fallen weg. */
+297	spiel/oberflaeche/seiten_berg.js:9	* Platz für die 3D-Ansicht. Ist das Programm dafür noch nicht da, fragt es selbst nach, sobald es da ist. */

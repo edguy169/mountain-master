@@ -1,0 +1,314 @@
+1	67	Fähigkeiten	stimmt	Text und Grenzen der Fähigkeiten	Jeder Kletterer hat zehn Fähigkeiten von 1 bis 10 (§ 4 bis 6). Es sind Fels, Eis, Ausdauer, Kraft, Höhe, Überleben, Orientierung, Risikoeinschätzung, Nerven und Führung.
+2	72	Fähigkeiten	stimmt	Text und Grenzen der Fähigkeiten	1 | Praktisch untrainiert, sehr unsicher
+3	74	Fähigkeiten	stimmt	Text und Grenzen der Fähigkeiten	2 | Anfänger
+4	76	Fähigkeiten	stimmt	Text und Grenzen der Fähigkeiten	3 | Fortgeschrittener Anfänger
+5	78	Fähigkeiten	stimmt	Text und Grenzen der Fähigkeiten	4 | Solider Amateur
+6	80	Fähigkeiten	stimmt	Text und Grenzen der Fähigkeiten	5 | Erfahrener, guter Amateur, teils schon als Profi einsetzbar
+7	83	Fähigkeiten	stimmt	Text und Grenzen der Fähigkeiten	6 | Sehr guter Bergsteiger
+8	85	Fähigkeiten	stimmt	Text und Grenzen der Fähigkeiten	7 | National stark, ernstzunehmender Spezialist
+9	87	Fähigkeiten	stimmt	Text und Grenzen der Fähigkeiten	8 | Internationale Elite
+10	89	Fähigkeiten	stimmt	Text und Grenzen der Fähigkeiten	9 | Weltklasse
+11	91	Fähigkeiten	stimmt	Text und Grenzen der Fähigkeiten	10 | Historisches Ausnahmetalent
+12	93	Fähigkeiten	stimmt	Text und Grenzen der Fähigkeiten	• | Talent hat fünf Stufen und einen Schwerpunkt, zum Beispiel Höhe oder Big Wall. Es bestimmt, wie schnell jemand lernt. Bis Wert 8 kommt jeder mit genug Arbeit, 9 und 10 brauchen großes Talent (§ 7.5).
+13	105	Fähigkeiten	stimmt	Text und Grenzen der Fähigkeiten	Alle zehn Fähigkeiten bleiben (P5). Sie wirken an verschiedenen Stellen.
+14	123	Talent und Lernen	stimmt	Text und Grenzen der Fähigkeiten	Talent und aktuelles Können sind zwei getrennte Dinge (§ 7.5). Man kann sehr talentiert und noch unerfahren sein, oder wenig Talent haben und durch jahrelange Arbeit trotzdem sehr gut werden.
+15	128	Talent und Lernen	stimmt	Text und Grenzen der Fähigkeiten	Niedrig, normal, gut | Überall bis 8, nur unterschiedlich schnell
+16	130	Talent und Lernen	stimmt	Text und Grenzen der Fähigkeiten	Elite | Bis 9 in zwei bis drei zusammengehörigen Fähigkeiten
+17	133	Talent und Lernen	stimmt	Text und Grenzen der Fähigkeiten	Außergewöhnlich | Bis 10 in etwa zwei Fähigkeiten, bis 9 in wenigen verwandten
+18	136	Talent und Lernen	stimmt	Text und Grenzen der Fähigkeiten	Wo das Talent liegt, bestimmt ein Schwerpunkt. Zur Wahl stehen Allrounder, Fels und Big Wall, Eis und Mixed, Höhe, Ausdauer und Tempo, Überleben und Entdecken sowie Expeditionsleitung. Der Allrounder wird nirgends 10, kann dafür aber in mehr Fähigkeiten 9 erreichen.
+19	140	Talent und Lernen	stimmt	Text und Grenzen der Fähigkeiten	Schwerpunkt | Hauptfeld, mit | Verwandt | Außergewöhnlich | Außergewöhnlich Elite bis 9 | bis 10 | bis 9
+20	143	Talent und Lernen	stimmt	Text und Grenzen der Fähigkeiten	Allrounder | Keins, aber vier | Alle außer Kraft | Keine | Alle acht der verwandten | und Höhe | verwandten bis 9
+21	164	Talent und Lernen	stimmt	Text und Grenzen der Fähigkeiten	Schwerpunkt | Hauptfeld, mit | Verwandt | Außergewöhnlich | Außergewöhnlich Elite bis 9 | bis 10 | bis 9
+22	180	Talent und Lernen	stimmt	Text und Grenzen der Fähigkeiten	Alles andere geht bis 8. Die Einteilung stammt aus dem alten Stand.
+23	189	Talent und Lernen	stimmt	Text und Grenzen der Fähigkeiten	• | Außergewöhnliches Talent lernt in seinen Hauptfeldern etwa doppelt so schnell, braucht aber trotzdem schwere Touren.
+24	194	Talent und Lernen	stimmt	Text und Grenzen der Fähigkeiten	Nicht alles braucht gleich viel Zeit (P56). Ein Höhenbergsteiger klettert in seinem Leben Tausende Stunden, ist aber nur wenige Monate über 6.000 m. Deshalb zählt bei jeder Fähigkeit etwas anderes, und was selten vorkommt, bringt pro Tag viel mehr. Alles lässt sich mit Zeit und Talent lernen, aber nichts ist geschenkt.
+25	201	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Fels | Eine Stunde Klettern | 0,8 | Schwere der Stelle
+26	204	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Eis | Eine Stunde in Eis und Firn | 1,2 | Schwere der Stelle
+27	207	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Ausdauer | Eine Stunde unterwegs | 0,3 | Tage bis 6 Stunden 4, bis 10 Stunden 6, darüber 7,5
+28	212	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Kraft | Eine Stunde mit Gepäck | 0,3 | 10 kg 3, 20 kg 5, 25 kg 6, 30 kg 7
+29	221	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Höhe | Ein Tag über 3.000 m | 1 bis 300 | Siehe nächste Tabelle
+30	224	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Überleben | Eine Nacht in Zelt oder Biwak, unter | 1,5, 3 und 5 | 3, 5 und 7 5.000 m, bis 7.000 m und darüber
+31	227	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Überleben | Ungeplantes Biwak überstanden | 40 | 6
+32	229	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Überleben | Schwere Notlage überstanden | 120 | 8
+33	231	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Überleben | Einem anderen Team aus einer Notlage | 60 | 7 geholfen (P116)
+34	234	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Orientierung | Eine Stunde, in der man den Weg finden | 0,4 | Schwere der muss | Etappe
+35	237	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Risikoeinschätzung | Eine Stunde in gefährlichem Gelände | 0,4 | Schwere der Etappe
+36	240	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Nerven | Eine Stunde in ausgesetztem oder | 0,45 | Schwere der gefährlichem Gelände | Etappe
+37	243	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Führung | Ein Tag als Leiter eines kleinen Teams | 1,5 | 4
+38	245	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Führung | Ein Tag als Leiter einer großen Expedition | 3 | 7
+39	247	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Führung | Ein Team durch eine schwere Notlage | 80 | 8 geführt
+40	256	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	3.000 bis 4.000 m | 1 | 2 | 4
+41	258	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	4.000 bis 5.000 m | 2 | 3,5 | 5
+42	260	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	5.000 bis 6.000 m | 3 | 4,5 | 6
+43	262	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	6.000 bis 7.000 m | 10 | 5,5 | 7
+44	264	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	7.000 bis 8.000 m | 40 | 7 | 8
+45	266	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Über 8.000 m mit Flasche | 150 | 7,5 | 9
+46	268	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Über 8.000 m ohne Flasche | 300 | 8 | 10
+47	270	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	• | Ein Top-Alpinist, der nur in den Alpen war, hat eine 5. Hermann Buhl kannte vor dem Nanga Parbat auch keine ganz hohen Berge. Er kann es also schaffen, hat oben aber viel weniger Reserve.
+48	277	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	• | Ein guter Himalaya-Kletterer hat 8 oder 9. Für die 9 hat nicht jeder das Talent. Elite wie Habeler kommt bis 9, nur ein Ausnahmetalent wie Messner bis 10, und das nur ohne Flasche.
+49	279	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	• | Ohne Flasche lernt man schneller. Mit Flasche merkt der Körper weniger von der Höhe. Ein Tag mit Flasche bringt deshalb ab 7.000 m nur die Hälfte der Punkte, und die Schwere ist 0,5 niedriger. Ein Elite-Talent braucht mit Flasche 5 Achttausender für die 9, ohne 2.
+50	282	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	• | Für 6 muss man über 5.000 m, für 7 über 6.000 m, für 8 über 7.000 m und für 9 über 8.000 m.
+51	283	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	• | In Nepal wohnen reicht nicht. Wer 20 Jahre auf 3.500 m lebt, bleibt bei 4.
+52	284	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	• | Höhe 8 braucht bei normalem Talent 2 Achttausender ohne Flasche oder 4 mit Flasche. Ein Elite-Talent schafft sie ohne Flasche schon beim ersten. Wer immer unter 8.000 m umkehrt, braucht ohne Flasche 3 bis 5 solche Expeditionen.
+53	287	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	• | Höhe 10 braucht 4 Achttausender ohne Flasche und außergewöhnliches Talent. Die Probe an echten Leuten passt. Messner kommt nach seinen Gipfeln von 1970, 1972, 1975 und 1978 genau 1978 auf die 10. Habeler hat nach dem Hidden Peak 1975 eine 8 und nach dem Everest 1978 eine 9.
+54	291	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	• | Gerechnet wird ab Höhe 5 und je Expedition mit 35 Tagen Basislager, 12 Tagen über 6.000 m, 6 Tagen über 7.000 m und beim Gipfel anderthalb Tagen über 8.000 m.
+55	299	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	3 oder mehr darunter | 0%
+56	301	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	2 bis 3 darunter | 10 %
+57	303	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	1 bis 2 darunter | 60 %
+58	305	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Weniger als 1 darunter bis 0,5 darüber | 82 %
+59	307	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	0,5 bis 1,5 darüber | 100 %
+60	309	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	1,5 bis 2,5 darüber | 72 %
+61	311	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Noch schwerer | 32 %
+62	313	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	• | Talent ist 0,72, 1, 1,22, 1,46 oder 1,72, von niedrig bis außergewöhnlich.
+63	314	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	• | Schwerpunkt ist 1,18 im Hauptfeld, 1,08 in verwandten Feldern und sonst 1.
+64	315	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	• | Bremse ist 1 bis Können 4. Danach zieht jeder Punkt Können 4,5 % ab.
+65	316	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	• | Wer an einer Stelle scheitert, bekommt für die Zeit dort rund ein Viertel.
+66	320	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	1 auf 2 | 45
+67	322	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	2 auf 3 | 60
+68	324	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	3 auf 4 | 80
+69	326	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	4 auf 5 | 110
+70	328	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	5 auf 6 | 155
+71	330	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	6 auf 7 | 300
+72	336	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	7 auf 8 | 600
+73	338	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	8 auf 9 | 700
+74	340	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	9 auf 10 | 850
+75	342	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Was dabei herauskommt, gerechnet ab 18 ohne Verletzungen. Ehrgeizig heißt 40 Bergtage im Jahr und alle drei Jahre zwei Expeditionen, eine davon auf einen 8.000er. Wer dafür lebt, hat 100 Bergtage und fast zwei Expeditionen im Jahr. Elite und Außergewöhnlich stehen für das Hauptfeld.
+76	346	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Fähigkeit | Ehrgeizig, normales | Lebt dafür, Elite, Wert | Lebt dafür, Talent, Wert 8 | 9 | außergewöhnlich, Wert 10
+77	350	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Fels | 52 Jahre | 32 Jahre | 37 Jahre
+78	352	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Eis | 56 Jahre | 32 Jahre | 37 Jahre
+79	354	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Ausdauer | 30 Jahre | 24 Jahre | 27 Jahre
+80	356	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Kraft | 35 Jahre | 32 Jahre | 41 Jahre
+81	358	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Höhe | Nach 2 Achttausendern | Nach 2 | Nach 4 Achttausendern ohne Flasche | Achttausendern ohne | ohne Flasche Flasche
+82	362	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Überleben | 48 Jahre | 29 Jahre | 40 Jahre
+83	364	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Orientierung | 51 Jahre | 30 Jahre | 33 Jahre
+84	366	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Risikoeinschätzung | 52 Jahre | 30 Jahre | 34 Jahre
+85	368	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Nerven | 47 Jahre | 28 Jahre | 32 Jahre
+86	370	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Führung | Nie, bleibt bei 7 | 31 Jahre | 46 Jahre
+87	372	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	• | Nur leichte Sachen machen bringt einen nicht weit. Wer 20 Jahre lang nur leichten Fels klettert, im Wald zeltet oder einfache Wege führt, bleibt bei 5 oder 6 stehen.
+88	374	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	• | Ein Hobbykletterer mit 15 Bergtagen im Jahr hat mit 40 in den meisten Fähigkeiten eine 5 oder 6, bei Ausdauer und Kraft eine 7.
+89	377	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Lernen im Beruf bringt halb so viel wie im alten Stand, weil auch das Training weniger bringt. Die Werte gelten für eine normale Arbeitswoche in diesem Beruf.
+90	382	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Hilfsarbeit | Ausdauer 2, Kraft 1 | 4
+91	384	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Fabrik | Ausdauer 1,5, Kraft 1 | 4
+92	386	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Handwerk | Kraft 2, Ausdauer 1 | Kraft 5, Ausdauer 4
+93	388	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Skigebiet | Ausdauer 3,8, Kraft 2,3 | Ausdauer 5, Kraft 4
+94	394	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Waldarbeit | Kraft 4,5, Ausdauer 3 | 5
+95	396	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Bau | Kraft 3,1, Ausdauer 1,9 | Kraft 5, Ausdauer 4
+96	398	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Lehrer | Führung 1,5 | 5
+97	400	Talent und Lernen	gehört nicht dazu	Lernen über Jahre: gehört zur Karriere, nicht geprüft	Bergführer, bei 6 Tagen | Orientierung und Risikoeinschätzung je 5, | Orientierung und Führung 4, Ausdauer 2, Fels und Eis je 1 | Risikoeinschätzung 7, Führung und Ausdauer 6, Fels und Eis 5
+98	407	Eigenschaften	stimmt	koerper.json Körper-Eigenschaften	Es gibt 66 Eigenschaften, 50 für den Charakter und 16 für den Körper (P15). Höhentalent und schlechter Höhentyp aus dem alten Stand sind gestrichen, denn das steckt schon im Talent mit Schwerpunkt Höhe. Jeder Kletterer hat drei bis sechs vom Charakter und höchstens zwei vom Körper. Gegensätze wie geduldig und ungeduldig schließen sich aus, ebenso ängstlich und abenteuerlustig. Die ganze Liste steht in P206. Partner und Kinder haben dieselben Eigenschaften, dort bedeuten manche aber mehr. Ein ängstlicher Bergsteiger geht immer noch in die Berge (P198, P200).
+99	420	Eigenschaften	stimmt	koerper.json Körper-Eigenschaften	Kälteresistent, kälteempfindlich | Kühlt 12 % langsamer oder schneller aus
+100	422	Eigenschaften	stimmt	koerper.json Körper-Eigenschaften	Hitzeresistent, hitzeempfindlich | Hitze trifft ihn 12 % schwächer oder stärker
+101	424	Eigenschaften	stimmt	koerper.json Körper-Eigenschaften	Tiefe Reserven, flache Reserven | Funktioniert völlig erschöpft noch oder bricht früh ein. Abzüge bei wenig Energie sind 18 % kleiner oder größer
+102	428	Eigenschaften	stimmt	koerper.json Körper-Eigenschaften	Schnelle Erholung, langsame Erholung | Holt aus derselben Pause 12 % mehr oder weniger heraus
+103	431	Eigenschaften	stimmt	koerper.json Körper-Eigenschaften	Robust, verletzungsanfällig | Rückfälle beim Heilen (P121) und Dauerschäden kommen 12 % seltener oder 15 % öfter, beim Sturz selbst hilft es nicht
+104	435	Eigenschaften	stimmt	koerper.json Körper-Eigenschaften	Starker Magen, schwacher Magen | Verträgt Expeditionsessen gut oder schlecht. Durchfall kommt 25 % seltener oder 30 % öfter
+105	438	Eigenschaften	stimmt	koerper.json Körper-Eigenschaften	Appetit in der Höhe, kein Appetit in der Höhe | Isst oben weiter oder bekommt nichts mehr runter. Die Auszehrung (P60) geht 12 % langsamer oder schneller
+106	448	Eigenschaften	stimmt	koerper.json Körper-Eigenschaften	Leichter Schlaf, tiefer Schlaf | Wer leicht schläft, den stören Nächte 15 % mehr, er merkt Gefahren aber 20 % eher. Wer tief schläft, den stören sie 15 % weniger, und er merkt Gefahren 22 % seltener
+107	471	Wo man jede Eigenschaft merkt	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Die 16 körperlichen stehen oben. Hier sind die 50 vom Charakter mit den gedachten Wirkungen aus dem alten Stand. Keine davon macht jemanden zu einem besseren Kletterer. Sie ändern, was er will, was ihn belastet und wie er mit Leuten umgeht.
+108	589	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Mag | Alpinstil, Belagerung, allein, frei allein, Winter, | 2 bis 4, meist 3 Bigwall, neue Routen, Erstbesteigungen, große Höhe, angesehene Ziele, berühmte Ziele, Tempo
+109	593	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Mag eine Gegend | Alpen, Himalaya, Patagonien, Westküste der USA | 0 bis 2, oft keine
+110	595	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Macht er nicht | Winter, Bigwall, allein, frei allein | 0 bis 2, meist keine
+111	606	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	1. | Herkunft nach P82. 2. | Talent. Der Schwerpunkt hängt an der Region. 3. | Körper, 0, 1 oder 2 Eigenschaften mit 20, 60 und 20 %. 4. | Charakter, 3, 4, 5 oder 6 Eigenschaften mit 15, 35, 35 und 15 %. 5. | Was er nie macht, 0, 1 oder 2 mit 65, 30 und 5 %. 6. | Was er mag, 2, 3 oder 4 mit 35, 45 und 20 %. 7. | Welche Gegend er mag, 0, 1 oder 2 mit 50, 40 und 10 %.
+112	619	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Westeuropa | 21 % | 15 % | 15 % | 10 % | 15 % | 10 % | 15 %
+113	621	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Osteuropa | 15 % | 11 % | 22 % | 11 % | 15 % | 15 % | 11 %
+114	623	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Sowjetunion | 10 % | 6% | 20 % | 14 % | 14 % | 14 % | 20 %
+115	625	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	China | 8% | 8% | 12 % | 25 % | 12 % | 18 % | 18 %
+116	627	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Nepal, Indien | 10 % | 10 % | 14 % | 20 % | 14 % | 20 % | 10 %
+117	629	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Pakistan | 14 % | 10 % | 14 % | 20 % | 14 % | 20 % | 10 %
+118	631	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Japan, Südkorea | 19 % | 13 % | 19 % | 13 % | 13 % | 9% | 13 %
+119	633	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Australien, | 15 % | 15 % | 15 % | 15 % | 15 % | 15 % | 11 % Neuseeland
+120	636	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	USA, Kanada | 11 % | 23 % | 11 % | 11 % | 16 % | 16 % | 11 %
+121	638	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Südamerika | 14 % | 20 % | 14 % | 14 % | 14 % | 14 % | 10 %
+122	640	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Afrika | 14 % | 19 % | 8% | 14 % | 14 % | 19 % | 14 %
+123	649	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	58 % | 15 % | 10 % | 5% | 5% | 5% | 2%
+124	651	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	• | In Nepal sind zwei von drei Kletterern Sherpas, das ist geschätzt. 90 % von ihnen wohnen im Khumbu, der Rest in Kathmandu. Alle anderen Nepalesen gehören zu anderen Gruppen, für sie gilt die Zeile Nepal, Indien.
+125	654	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	• | In Indien wohnen die Sherpas in Darjeeling. Dort ist gut die Hälfte der Kletterer Sherpa, die anderen sind Nepalesen und Inder (P310).
+126	658	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	• | Vorlieben wie bei allen in Nepal. In der Probe mögen 68 % große Höhe, 34 % Belagerung und 3 % Bigwall.
+127	662	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Was das Talent wahrscheinlicher macht. Typisch heißt viermal so wahrscheinlich, öfter heißt 1,4- bis 2- mal, selten heißt ein Fünftel.
+128	698	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Was die Region dazu tut. Osteuropäer und Leute aus der Sowjetunion mögen doppelt so oft Winter. Nordamerikaner und Südamerikaner mögen doppelt so oft Bigwalls. In China, Nepal, Indien und Pakistan ist es doppelt so oft die große Höhe und selten Bigwall oder frei allein. Japaner mögen öfter die Alpen und den Himalaya. Sowjets und Pakistaner sind öfter kälteresistent, Afrikaner öfter hitzeresistent.
+129	703	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Was Körper und Charakter bei den Vorlieben tun (P208, Startwerte). Öfter heißt 1,4-mal so oft, seltener gut halb so oft, kaum ein Fünftel so oft. Die letzte Spalte sagt, was jemand eher oder seltener ganz meidet, also nie macht. Die Zahlen für das Programm stehen in eigenschaften_verteilung.json.
+130	707	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Körper | Mag | Mag öfter | Mag seltener | Mag | Meidet doppelt | kaum so oft | oder nie
+131	727	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Körper | Mag | Mag öfter | Mag seltener | Mag | Meidet doppelt | kaum so oft | oder nie
+132	755	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Charakter | Mag doppelt so oft | Mag öfter | Mag seltener | Mag kaum | Meidet oder nie
+133	788	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Charakter | Mag doppelt so oft | Mag öfter | Mag seltener | Mag kaum | Meidet oder nie
+134	854	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Charakter | Mag doppelt so oft | Mag öfter | Mag seltener | Mag kaum | Meidet oder nie
+135	921	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Auch Vorlieben ziehen sich an. Wer den Himalaya mag, mag doppelt so oft große Höhe, und wer allein mag, doppelt so oft frei allein. Wer Alpinstil oder allein mag, mag öfter Tempo, bei Belagerung kaum. Diese Paare stehen auch in der Datei.
+136	925	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Auch ohne all das sind nicht alle Vorlieben gleich häufig. Angesehene Ziele, berühmte Ziele, allein und Tempo sind gut halb so wahrscheinlich wie der Rest, frei allein nur ein Drittel so wahrscheinlich. Die 139 Vorgefertigten sind die Elite, von ihnen mögen 76 % neue Routen. Bei den gewürfelten Kletterern sind es rund 31 % (P219).
+137	945	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Mag neue Routen | 35 % | 26 % | 28 % | 25 % | 30 %
+138	947	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Mag Bigwall | 74 % | 11 % | 5% | 19 % | 21 %
+139	949	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Mag Winter | 12 % | 66 % | 20 % | 20 % | 21 %
+140	951	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Mag große Höhe | 5% | 23 % | 68 % | 23 % | 48 %
+141	953	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Mag Belagerung | 8% | 25 % | 46 % | 22 % | 70 %
+142	955	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Mag Tempo | 16 % | 13 % | 12 % | 44 % | 2%
+143	986	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Talente | Alter unter 25 | Nichts
+144	988	Vorlieben	gehört nicht dazu	Vorlieben und Aufbau der Welt: gehört zur Welt, nicht geprüft	Frauen, ab 1980 | Kletterin | Nichts
+145	994	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Verletzungen und Krankheiten verändern die Tour, die Saison und manchmal die ganze Karriere (P16). Alle 28 Zustände aus dem alten Stand bleiben, jeweils in mehreren Schweregraden. Krankheiten kommen dazu.
+146	998	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Am Berg zählen drei Fragen. Kann er noch gehen, kann er noch klettern, und muss er sofort runter? Die Antworten stehen bei „Verletzt unterwegs“ (P322). Wie schlimm es wirklich ist, weiß man nicht immer, auch der Betroffene kann sich täuschen (§ 10.1). Behandeln kann nur, wer da ist, es kann und Material hat (§ 10.2). Eine alte Verletzung kann durch neue Belastung schlimmer werden (§ 10.4).
+147	1007	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Leicht | 10 Tage | Nein
+148	1009	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Mittel | 5 Wochen | Nein
+149	1011	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Schwer | 90 Tage, bei Brüchen 115 | 5 Tage
+150	1013	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Sehr schwer | 180 Tage | 10 Tage
+151	1015	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Zu früh wieder losgehen (P121). Was eine Verletzung kostet, wird während der Heilung jeden Tag gleichmäßig weniger. Nach der halben Heilzeit fehlt noch die Hälfte. Losgehen darf man jederzeit, aber jeder Bergtag bringt einen Rückfall mit einem Zehntel von dem, was noch fehlt. Bei der Hälfte sind das 5 % am Tag, bei einem Viertel 2,5 % und bei einem Zehntel 1 %. Passiert es, wird die Verletzung eine Stufe schlimmer, und die Heilung beginnt von vorn. War sie schon auf der schlimmsten Stufe, beginnt nur die Heilung von vorn. Wer das nötige Krankenhaus auslässt, behält eher einen Dauerschaden.
+152	1042	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Jeder muss die Folge spüren, nicht nur die Elite. Was verlorene Zehen kosten, steht weiter unten (P121). Bei schweren Erfrierungen hängt viel von der Behandlung ab. Ohne gute Versorgung bleibt in über der Hälfte der Fälle ein Schaden, mit bester Versorgung bei etwa 12 %.
+153	1050	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Leicht, mittel, schwer, sehr schwer | 0, 2,5, 16 oder 42 %
+154	1052	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Schwer erfrorene Zehen oder Finger | 24 % mehr
+155	1054	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Bein, Knie, Handgelenk oder Hand ab schwer | 8 % mehr
+156	1056	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Nötiges Krankenhaus ausgelassen | 18 % mehr
+157	1058	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Im Krankenhaus ganz auskuriert | 6 % weniger
+158	1060	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Überleben dessen, der behandelt, ein Arzt zählt wie | Je Punkt 2,2 % weniger 9 (P120)
+159	1063	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Je Lebensjahr über 45 | 0,4 % mehr
+160	1065	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Höchstens sind es 95 %.
+161	1071	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	• | Schwer erfrorene Zehen kosten so dauerhaft je 1 Punkt bei Fels, Eis und Ausdauer, ein schwerer Beinbruch Ausdauer 2 und Fels und Eis je 1.
+162	1073	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	• | Bleiben kann nur etwas an Zehen, Fingern und Hand samt Handgelenk, Bein und Knie, Kopf und Rücken. Alles andere heilt ganz aus. Beim Herz kommt Ausdauer danach höchstens noch auf 7,5 (alter Stand).
+163	1076	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	• | Abzüge bei Fels und Eis zählen erst ab Feldwert 5. Im leichten Gelände merkt man fast nichts.
+164	1079	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	So eine Folge soll die Karriere umlenken und nicht nur Punkte kosten. Der Felskletterer ohne Zehen findet vielleicht in der Höhe seine zweite Karriere, so wie Messner nach 1970.
+165	1092	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Verstauchter | Ausdauer 0,5 | Ausdauer 1, Fels | Ausdauer 2, Fels 1 | Gibt es nicht Knöchel | 0,5
+166	1095	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Beinbruch | Gibt es nicht | Ausdauer 2, Fels | Ausdauer 4, Fels | Ausdauer 6, Fels und Eis je 1 | und Eis je 2 | und Eis je 3
+167	1098	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Knie | Ausdauer 0,5 | Ausdauer 1,5, Fels | Ausdauer 3, Fels | Gibt es nicht und Eis je 0,5 | und Eis je 1,5
+168	1101	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Gebrochenes | Gibt es nicht | Fels 2, Eis 1,5, | Fels 3,5, Eis 3, | Gibt es nicht Handgelenk | Kraft 1 | Kraft 2
+169	1104	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Hand oder Finger | Fels und Eis je 0,5 | Fels und Eis je 1,5, | Fels und Eis je 3, | Gibt es nicht Kraft 0,5 | Kraft 1,5
+170	1107	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Ausgekugelte | Fels, Eis und Kraft | Fels und Eis je 2,5, | Fels und Eis je 4, | Gibt es nicht Schulter | je 1 | Kraft 2 | Kraft 3
+171	1110	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Rippen | Ausdauer und | Ausdauer 1,5, | Ausdauer 2,5, | Gibt es nicht Kraft je 0,5 | Kraft 1 | Kraft 2
+172	1113	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Rücken | Kraft und | Kraft und | Kraft und | Kraft, Ausdauer, Ausdauer je 0,5 | Ausdauer je 2, | Ausdauer je 4, | Fels und Eis je 7 Fels 1 | Fels und Eis je 3
+173	1117	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Gehirnerschütteru | Orientierung, | Orientierung und | Orientierung und | Gibt es nicht ng | Risikoeinschätzun | Risikoeinschätzun | Risikoeinschätzun g und Nerven je | g je 1,5, Nerven 1 | g je 3, Nerven 2, 0,5 | benommen
+174	1122	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Gesicht oder Auge | Nerven 0,25 | Orientierung 1, | Orientierung 2,5, | Gibt es nicht Risikoeinschätzun | Risikoeinschätzun g und Nerven je | g 1,5, Nerven 1 0,5
+175	1127	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Innere Verletzung | Gibt es nicht | Ausdauer 2, Kraft | Ausdauer 4, Kraft | Ausdauer 7, Kraft 1 | 2,5 | 5
+176	1130	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Quetschung | Gibt es nicht | Ausdauer 2, Kraft | Ausdauer 4, Kraft | Ausdauer 6, Kraft 1,5 | 3, Fels und Eis je 2 | 5, Fels und Eis je 4
+177	1133	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Offene Wunde | Ausdauer 0,25 | Ausdauer 1, Kraft | Ausdauer 2,5, | Gibt es nicht 0,5 | Kraft 1,5
+178	1136	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Prellung | Ausdauer 0,25 | Ausdauer 0,75, | Ausdauer 1,5, | Gibt es nicht Kraft 0,5 | Kraft 1
+179	1145	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Blitzschlag | Ausdauer 1, | Ausdauer 2, Kraft | Ausdauer 4, Kraft | Ausdauer 7, Kraft Nerven 0,5 | 1,5 | 3, Nerven 2, | 5, Nerven 4 benommen
+180	1149	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Erfrorene Finger | Fels und Eis je 0,5 | Fels und Eis je 1,5 | Fels 3, Eis 2,5 | Gibt es nicht
+181	1151	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Erfrorene Zehen | Eis und Ausdauer | Fels, Eis und | Fels, Eis und | Gibt es nicht je 0,5, Fels 0,25 | Ausdauer je 1 | Ausdauer je 2
+182	1154	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Unterkühlung | Ausdauer und | Ausdauer und | Ausdauer und | Gibt es nicht Nerven je 0,5 | Nerven je 1,5, | Nerven je 3, Risikoeinschätzun | Risikoeinschätzun g1 | g 2, benommen
+183	1159	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Durst | Ausdauer 0,5 | Ausdauer 1,5, | Ausdauer 3, | Gibt es nicht Nerven 0,5 | Nerven 1,5
+184	1162	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Hitze | Ausdauer 1, | Ausdauer 2,5, | Ausdauer 5, | Gibt es nicht Nerven 0,5 | Nerven 1,5, Kraft | Nerven 4, Kraft 3, 1 | kaum ansprechbar
+185	1167	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Schneeblindheit | Orientierung 0,5, | Orientierung 2, | Orientierung 4, | Gibt es nicht Fels und Eis je | Fels und Eis je 1,5 | Fels und Eis je 3 0,25
+186	1171	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Lungenödem | Gibt es nicht | Gibt es nicht | Höhe und | Höhe und Ausdauer je 4, | Ausdauer je 6, Kraft 1,5 | Kraft 3
+187	1175	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Hirnödem | Gibt es nicht | Gibt es nicht | Höhe 4, | Höhe 6, Orientierung, | Orientierung, Risikoeinschätzun | Risikoeinschätzun g und Nerven je 3, | g und Nerven je 5 benommen
+188	1181	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Panik | Nerven 1, | Nerven 2, | Nerven 4, | Gibt es nicht Risikoeinschätzun | Risikoeinschätzun | Risikoeinschätzun g 0,5 | g 1, Orientierung | g 2, Orientierung 0,5 | 1,5
+189	1186	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Vergiftung durch | Nerven und | Nerven und | Nerven 3, | Nerven 6, Tabletten | Risikoeinschätzun | Risikoeinschätzun | Risikoeinschätzun | Risikoeinschätzun g je 0,5 | g je 1,5, Ausdauer | g 2,5, Ausdauer 2, | g und Ausdauer je 0,5 | Kraft 1, | 5, Kraft 3 benommen
+190	1192	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Das sind 26. Die beiden anderen, Höhenkrankheit und Hunger, haben ihre Werte in Kapitel 3.
+191	1200	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Beinbruch | 22 | 14 | 20 | 20 | 20
+192	1202	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Gehirnerschütterung | 18 | 24 | 15 | 18 | 15
+193	1204	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Rippen | 15 | 18 | 10 | 15 | 10
+194	1206	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Ausgekugelte Schulter | 12 | 8 | 0 | 12 | 15
+195	1208	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Rücken | 10 | 0 | 10 | 8 | 10
+196	1210	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Innere Verletzung | 10 | 8 | 20 | 8 | 0
+197	1212	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Gebrochenes Handgelenk | 8 | 10 | 0 | 0 | 10
+198	1214	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Verstauchter Knöchel | 5 | 0 | 0 | 0 | 20
+199	1216	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Offene Wunde | 0 | 18 | 0 | 0 | 0
+200	1218	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Quetschung | 0 | 0 | 25 | 12 | 0
+201	1220	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	Unterkühlung | 0 | 0 | 0 | 7 | 0
+202	1222	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	• | Leicht bringt eine Verletzung, mittel eine oder zwei, schwer eine bis drei, sehr schwer zwei bis vier. Die erste hat die gewürfelte Stufe, jede weitere eine weniger. Jede Art kommt nur einmal vor, und reicht die Liste nicht, bleibt es bei weniger.
+203	1225	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	• | Steht irgendwo nur „leicht verletzt“, ist es zur Hälfte leicht und zur Hälfte mittel. „Schwer verletzt“ ist zu zwei Dritteln schwer und zu einem Drittel sehr schwer. Das entspricht dem Steinschlag im alten Stand.
+204	1229	Verletzungen und Krankheiten	stimmt	koerper.json heilen, dauerschaden, zustaende, unfall	• | Prellung, Knie, Hand und Gesicht hatten bei Unfällen kein Gewicht. Sie teilen sich bei leichten und mittleren Verletzungen die Hälfte der Fälle, je 12,5 %, der Rest der Tabelle zählt halb. Wird mit Helm eine Gehirnerschütterung gezogen, wird zu 50 % neu gezogen (Startwerte).
+205	1233	Verletzungen und Krankheiten	stimmt	koerper.json krankheiten	Krankheiten (P65). Es gibt nur sechs, und die Zahlen sind Startwerte.
+206	1237	Verletzungen und Krankheiten	stimmt	koerper.json krankheiten	Durchfall | 8 % je Woche Anreise und | 3 bis 5 Tage, Erholung nur halb, die Anmarsch, 2 % je Woche im | Anpassung an die Höhe steht still Basislager
+207	1241	Verletzungen und Krankheiten	stimmt	koerper.json krankheiten	Höhenhusten | Je Woche über 5.000 m, ab der | Nächte bringen ein Viertel weniger. Bei 3 dritten. Mit Höhe 3 sind es 15 %, | % je Woche bricht eine Rippe. Geht eine mit 5 sind es 10 %, mit 8 sind es 4 | Woche unter 4.500 m weg % und mit 10 ist es 1 %
+208	1246	Verletzungen und Krankheiten	stimmt	koerper.json krankheiten	Lungenentzündung | 5 % nach völliger Erschöpfung | Ausdauer 3 Punkte weniger. Runter und oder starker Unterkühlung | behandeln, 2 bis 4 Wochen Pause. Wer oben bleibt, stirbt nach einer Woche jeden Tag mit 10 %
+209	1257	Verletzungen und Krankheiten	stimmt	koerper.json krankheiten	Entzündete Wunde | 10 % je offene Verletzung ohne | Wird jede Woche ohne Behandlung eine Versorgung, 2 % mit | Stufe schlimmer
+210	1260	Verletzungen und Krankheiten	stimmt	koerper.json krankheiten	Schlaganfall | Überall möglich, auch zuhause. | Notfall wie sehr schwer verletzt, also 10 Halb so oft wie ein Herzinfarkt, | Tage Krankenhaus und 180 Tage Pause. mit denselben Faktoren. Wer | Am Berg wirkt er wie ein schweres schon einen hatte, siehe unten | Hirnödem. Bei einem von drei bleibt für (P210) | immer, was bei der Gehirnerschütterung unter Mittel steht
+211	1267	Verletzungen und Krankheiten	stimmt	koerper.json krankheiten	Herzinfarkt | Je Jahr unter 40 fast null, mit 45 | Notfall, kein Soforttod (§ 10.7), sonst alles rund 0,015 %, mit 55 rund 0,055 | wie beim Schlaganfall. Bei einem von drei %, mit 65 rund 0,18 %. Beim | bleibt ein Herzschaden, dann kommt Klettern 2,25-mal, über 8.000 m | Ausdauer höchstens noch auf 7,5 noch einmal 3-mal so viel (alter Stand)
+212	1274	Verletzungen und Krankheiten	stimmt	koerper.json krankheiten	Beispiel mit zehn Leuten, alle mit Höhe 5, auf drei Monaten Himalaya. Drei bis vier haben einmal Durchfall, fast jeder Zweite bekommt den Höhenhusten, und bei etwa jeder vierten Expedition hat jemand eine Lungenentzündung. Sind alle bei Höhe 8, hustet nur gut jeder Fünfte.
+213	1284	Verletzungen und Krankheiten	stimmt	schlaganfall.json, koerper.json durst, hitze, schneeblind	Unter 4.300 m | Wie bei allen anderen
+214	1286	Verletzungen und Krankheiten	stimmt	schlaganfall.json, koerper.json durst, hitze, schneeblind	4.300 m | 0,5 %
+215	1288	Verletzungen und Krankheiten	stimmt	schlaganfall.json, koerper.json durst, hitze, schneeblind	5.300 m | 1%
+216	1290	Verletzungen und Krankheiten	stimmt	schlaganfall.json, koerper.json durst, hitze, schneeblind	6.300 m | 2%
+217	1292	Verletzungen und Krankheiten	stimmt	schlaganfall.json, koerper.json durst, hitze, schneeblind	7.300 m | 4%
+218	1294	Verletzungen und Krankheiten	stimmt	schlaganfall.json, koerper.json durst, hitze, schneeblind	8.300 m | 8%
+219	1296	Verletzungen und Krankheiten	stimmt	schlaganfall.json, koerper.json durst, hitze, schneeblind	Dazwischen geht es gleichmäßig weiter, je 1.000 m verdoppelt sich die Chance. Für ganze Touren heißt das ungefähr Folgendes.
+220	1301	Verletzungen und Krankheiten	stimmt	schlaganfall.json, koerper.json durst, hitze, schneeblind	Mont Blanc, ein Tag | 1%
+221	1303	Verletzungen und Krankheiten	stimmt	schlaganfall.json, koerper.json durst, hitze, schneeblind	Acht Tage Trekking auf 4.500 bis 5.000 m | 5%
+222	1305	Verletzungen und Krankheiten	stimmt	schlaganfall.json, koerper.json durst, hitze, schneeblind	Am Everest 45 Tage im Basislager leiten | 36 %
+223	1307	Verletzungen und Krankheiten	stimmt	schlaganfall.json, koerper.json durst, hitze, schneeblind	Everest mit Gipfel | 62 %
+224	1315	Verletzungen und Krankheiten	stimmt	schlaganfall.json, koerper.json durst, hitze, schneeblind	• | Zum Start betrifft das nur Edward Hilliard, der 1961 einen hatte (P209).
+225	1324	Verletzungen und Krankheiten	stimmt	schlaganfall.json, koerper.json durst, hitze, schneeblind	Durst | Gas zum Schneeschmelzen gehört zur | Nach 1, 2 und 3 Tagen ohne Wasser, ab Tagesration und ist kein eigenes Teil. | 5 Tagen tödlich. Über 35 Grad doppelt Ohne Ration gibt es im Schnee und in | so schnell der Wüste kein Wasser, im Tal schon
+226	1329	Verletzungen und Krankheiten	stimmt	schlaganfall.json, koerper.json durst, hitze, schneeblind	Hitze | Erst ab etwa 35 Grad, also vor allem in | Nach einem ganzen Tag Gehen leicht der Wüste | erschöpft, ab 40 Grad droht nach mehreren Tagen ein Hitzschlag. Schatten und Nachtmarsch helfen
+227	1334	Verletzungen und Krankheiten	stimmt	schlaganfall.json, koerper.json durst, hitze, schneeblind	Schneeblindheit | Nur ohne Brille in der Sonne auf | Nach 5 Stunden brennen die Augen, Schnee, zum Beispiel wenn sie | nach einem ganzen Tag sieht man 1 bis verloren geht. Eine Brille hat sonst | 3 Tage fast nichts jeder
+228	1348	Verletzungen und Krankheiten	stimmt	koerper.json tabletten, alter, alter_hoechstens	Eine | 20 | Keine
+229	1350	Verletzungen und Krankheiten	stimmt	koerper.json tabletten, alter, alter_hoechstens	Zwei | 28 | Leichte Vergiftung
+230	1352	Verletzungen und Krankheiten	stimmt	koerper.json tabletten, alter, alter_hoechstens	Drei | 30 | Schwere Vergiftung
+231	1362	Verletzungen und Krankheiten	stimmt	koerper.json tabletten, alter, alter_hoechstens	Eine | 30 % | Keine
+232	1364	Verletzungen und Krankheiten	stimmt	koerper.json tabletten, alter, alter_hoechstens	Zwei | 48 % | Leichte Vergiftung
+233	1371	Verletzungen und Krankheiten	stimmt	koerper.json tabletten, alter, alter_hoechstens	Drei | 58 % | Schwere Vergiftung
+234	1379	Verletzungen und Krankheiten	stimmt	koerper.json tabletten, alter, alter_hoechstens	Höhenkrankheit, Unterkühlung, Austrocknung, Hitze und Schneeblindheit gehören schon zu den 28 Zuständen.
+235	1382	Verletzungen und Krankheiten	stimmt	koerper.json tabletten, alter, alter_hoechstens	Das Alter nutzt dasselbe System (§ 10.6). Die Erholung lässt ab etwa 35 langsam nach, Kraft und Ausdauer in den Vierzigern, die Spitzenleistung in steilen Wänden ab Ende 40. Orientierung, Risikoeinschätzung und Führung altern nicht. Alte Verletzungen machen den Körper ein Stück älter.
+236	1392	Verletzungen und Krankheiten	stimmt	koerper.json tabletten, alter, alter_hoechstens	35 | 100 % | 10 | 10 | 10 | 10
+237	1394	Verletzungen und Krankheiten	stimmt	koerper.json tabletten, alter, alter_hoechstens	45 | 92 % | 9,9 | 10 | 10 | 10
+238	1396	Verletzungen und Krankheiten	stimmt	koerper.json tabletten, alter, alter_hoechstens	55 | 83 % | 9,5 | 9,8 | 9,8 | 9,9
+239	1398	Verletzungen und Krankheiten	stimmt	koerper.json tabletten, alter, alter_hoechstens	65 | 74 % | 8,9 | 9,6 | 8,9 | 9,6
+240	1400	Verletzungen und Krankheiten	stimmt	koerper.json tabletten, alter, alter_hoechstens	70 | 70 % | 8,5 | 9,2 | 8,2 | 9
+241	1402	Verletzungen und Krankheiten	stimmt	koerper.json tabletten, alter, alter_hoechstens	75 | 66 % | 8 | 8,8 | 7,6 | 8,4
+242	1404	Verletzungen und Krankheiten	stimmt	koerper.json tabletten, alter, alter_hoechstens	80 | 62 % | 7,6 | 8,4 | 6,9 | 7,9
+243	1406	Verletzungen und Krankheiten	stimmt	koerper.json tabletten, alter, alter_hoechstens	Dazwischen geht es gleichmäßig, und über 80 bleiben die Werte von 80. Jeder Dauerschaden macht den Körper 0,3 Jahre älter, zusammen höchstens 3 Jahre.
+244	2871	Planung und Anreise	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	• | Genehmigungen hängen von Land und Jahrzehnt ab. Nepal verlangt 1963 zwölf Monate Vorlauf, erlaubt nur Frühjahr und Herbst und vergibt einen Platz je Saison.
+245	2873	Planung und Anreise	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	• | Einzelne Berge können ganz gesperrt sein, zum Beispiel der Machapuchare (§ 61.5.12). Alle 20 stehen mit ihren Jahren in daten/genehmigungen.json.
+246	2875	Planung und Anreise	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	• | Fliegen ist 1963 teuer und schnell. Mit Bus, Bahn oder Schiff ist man viel billiger, aber viel länger unterwegs (P73).
+247	2885	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	Wie lange und wie teuer (P73). Jedes Gebirge, alle Wohnorte (P81, P82) und einige Häfen und Flugplätze sind Punkte mit Längen- und Breitengrad. Daraus rechnet das Spiel die Luftlinie. Über Land und mit dem Schiff kommen 30 % Umweg dazu. Preis und Tempo hängen nur am Verkehrsmittel.
+248	2889	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	Reiseart | Preis 1963 je 100 km | Am Tag | Was sich ändert
+249	2891	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	Trampen | Nichts | 250 km, außerhalb | Bleibt so Europas 200 km
+250	2894	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	Motorrad | 4M | 400 km | Tempo nach Jahr (P80)
+251	2896	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	Auto, für alle | 10 M | 500 km | Tempo nach Jahr (P80) zusammen
+252	2899	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	Bahn | 8M | 900 km | Tempo nach Jahr (P80)
+253	2901	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	Bus und Bahn in armen | 3M | 300 km | Tempo nach Jahr (P80) Ländern
+254	2904	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	Überlandbus von | 10 M mit Essen und | 250 km | Ab 1970 4,50 M, nach 1979 Europa nach Asien | Schlafplatz | vorbei
+255	2907	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	Schiff | 8M | 700 km | Nur bis 1975
+256	2909	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	Flugzeug | 100 M fest, dazu 15 | 1 bis 4 Tage für die | Siehe unten M, ab 6.000 km nur | ganze Reise noch 9 M
+257	2913	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	• | Flugpreise sinken gegenüber 1963 auf 80 % im Jahr 1970, 40 % (1980), 35 % (1990), 28 % (2000), 20 % (2010) und 15 % (2020). Dazwischen ändern sie sich jedes Jahr ein wenig.
+258	2915	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	• | Seltene Strecken kosten bis 1979 das 1,6-fache, danach das 1,2-fache. Selten ist alles außer Flügen in Europa, in Nordamerika und zwischen beiden.
+259	2917	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	• | Flugdauer 1963 sind 1 Tag bis 3.000 km, 2 Tage bis 6.500 km, 3 Tage bis 12.000 km und darüber 4. Ab 1970 ist es ein Tag weniger, aber nie unter 1, ab 2000 überall 1 Tag.
+260	2919	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	• | Über Land geht es nur auf derselben Landmasse. Inseln wie England, Korsika oder die Lofoten erreicht man mit der Fähre, das kostet 1 Tag und 30 M.
+261	2925	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	• | Von Juni 1967 bis Juni 1975 ist der Suezkanal zu. Schiffe von Europa nach Asien fahren um Afrika herum und brauchen doppelt so lange.
+262	2932	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	Beispiel 1963, einfache Strecke | Womit | Preis | Dauer
+263	2934	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	München bis Chamonix | Bahn | 45 M | 1 Tag
+264	2936	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	New York bis Yosemite | Auto | 510 M | 10,5 Tage
+265	2938	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	München bis New York | Flugzeug | 1.050 M | 2 Tage
+266	2940	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	Genua bis Bombay | Schiff | 660 M | 12 Tage
+267	2942	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	München bis Kathmandu | Flugzeug | 1.700 M | 3 Tage
+268	2944	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	München bis Kathmandu | Überlandbus | 860 M | 5 Wochen
+269	2946	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	München bis Kathmandu | Trampen | Nichts | 6 Wochen
+270	2952	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	Motorrad | 800 M | 10 M | 1
+271	2954	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	Kleines Auto | 4.000 M | 25 M | 2
+272	2956	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	Großes Auto | 8.000 M | 40 M | 4
+273	2958	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	• | Der Anmarsch ist zu Fuß (§ 61.5.4). Flugzeug oder Hubschrauber bis ans Basislager gibt es nur an manchen Orten und nur gegen Aufpreis, 1963 für 500 oder 1.000 M je Flug. Hinein passt so viel wie ins große Auto, also 4 Leute oder 400 kg, je leerem Platz 75 kg mehr. Dort kann man zum selben Preis auch nur Material hinfliegen lassen (P158). Abgeworfen wird nichts.
+274	2962	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	• | Verkaufen kann man Auto und Motorrad jederzeit für die Hälfte vom Kaufpreis (P138).
+275	2965	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	• | Jede Reise bekommt eine kleine Szene (§ 61.5.6). Ein Flug nach Japan liest sich anders als fünf Wochen Bus nach Nepal.
+276	2967	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	• | Verspätung (P158, Startwert). Auf jeder Reise gibt es eine Chance von 10 % auf eine Verspätung von einem halben Tag. In der Reiseszene steht dann nur ein Satz, etwa Anschluss verpasst oder Straße gesperrt. Anklicken muss man nichts.
+277	2983	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	Wo wohnt man? | Man nimmt sich ein Zimmer, so teuer wie eine kleine Wohnung in diesem Land (P160). In Nepal kosten Zimmer, Essen und Leben sparsam 80 M im Monat, in Deutschland 160 M
+278	3008	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	• | Alle anderen machen es genauso. Sie suchen sich das nächste Ziel wie immer aus (P219), nur dass jetzt alles in der Nähe billiger ist. Heim fährt, wer wieder arbeiten muss, zur Familie will, kein Geld mehr hat oder fertig ist (Verfassung unter 40).
+279	3012	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	Beispiel 1963, aus Bayern erst nach Nepal, dann in | Preis | Dauer den Hindukusch
+280	3015	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	Von Kathmandu direkt nach Kabul, mit dem Bus | 67 M | Gut 7 Tage
+281	3017	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	Von Kathmandu erst heim nach München und dann | 1.495 M | 60 Tage nach Kabul, mit dem Überlandbus
+282	3020	Reisen	gehört nicht dazu	Genehmigungen, Reisen und Wohnen: gehört zur Karriere, nicht geprüft	Für Afghanistan braucht man 1963 zwei Monate Vorlauf. Wer den Antrag schon in Nepal stellt, kann die Zeit dort absitzen oder kleine Touren machen.
+283	3027	Reisen	stimmt	anmarsch.json Gehtage 1963	Ziel | Start 1963 | Gehtage 1963 | Alter Stand
+284	3029	Reisen	stimmt	anmarsch.json Gehtage 1963	Everest, Lhotse | Banepa bei Kathmandu | 22 | 10
+285	3031	Reisen	stimmt	anmarsch.json Gehtage 1963	Makalu | Dharan | 22 | 10
+286	3033	Reisen	stimmt	anmarsch.json Gehtage 1963	Manaslu | Kathmandu | 16 | 17
+287	3037	Reisen	stimmt	anmarsch.json Gehtage 1963	Ziel | Start 1963 | Gehtage 1963 | Alter Stand
+288	3039	Reisen	stimmt	anmarsch.json Gehtage 1963	Kangchendzönga | Darjeeling | 14 | 10
+289	3041	Reisen	stimmt	anmarsch.json Gehtage 1963	Dhaulagiri | Pokhara | 12 | 17
+290	3043	Reisen	stimmt	anmarsch.json Gehtage 1963	Annapurna, Südseite | Pokhara | 7 | 17
+291	3045	Reisen	stimmt	anmarsch.json Gehtage 1963	K2 | Skardu | 14 | 24
+292	3047	Reisen	stimmt	anmarsch.json Gehtage 1963	Nanga Parbat | Straße am Indus | 2 | 3
+293	3049	Reisen	stimmt	anmarsch.json Flug, expedition.json anmarsch	• | Später wird es kürzer. Nach Lukla kann man ab 1964 fliegen, von dort sind es noch 7 Gehtage zum Everest. Zum K2 führt ab 1990 eine Straße bis Askole, dann sind es 7 statt 14.
+294	3051	Reisen	stimmt	anmarsch.json Flug, expedition.json anmarsch	• | Kleine, fitte Gruppen ohne Träger sind ein Drittel schneller. Klein heißt höchstens 4 Leute, fit heißt Ausdauer 5 oder mehr beim Schwächsten.
+295	3055	Reisen	stimmt	anmarsch.json Flug, expedition.json anmarsch	• | Das letzte Stück vom Rand der Region an geht man über die Felder. Es ist in den Gehtagen schon enthalten und wird nicht doppelt gezählt.
+296	3058	Reisen	stimmt	anmarsch.json Flug, expedition.json anmarsch	Welches Basislager wie lange braucht (P171). Die Liste daten/anmarsch.json hat 108 Einträge in 80 Gebirgen, je mit Startort, Höhe, Gehtagen und den Jahren, ab denen eine Straße oder ein Flugplatz den Weg verkürzt. Was nicht darin steht, erreicht man in höchstens einem Tag, und der gehört zur Tour. Die meisten Zeiten sind geschätzt und so markiert. Genauer werden sie, wenn das Massiv gebaut wird.
+297	3063	Reisen	stimmt	anmarsch.json Flug, expedition.json anmarsch	Tempo und Pausen, der Plan von zuhause. Schon beim Planen steht fest, wie viele Tage man geht, wo Ruhetage sind und wann man im Basislager sein will. Danach richten sich Essen, Träger und Geld. Der Vorschlag ist ein Ruhetag je 500 Meter, die das Basislager über 3.000 Metern liegt. Mutige Leiter planen halb so viele, vorsichtige anderthalbmal so viele.
+298	3080	Reisen	stimmt	anmarsch.json Flug, expedition.json anmarsch	Es eilt, oder das Essen wird knapp | Zwei Etappen an einem Tag, höchstens jeden zweiten Tag und nur unter 4.000 Metern. Träger bekommen dafür doppelten Lohn
+299	3098	Reisen	stimmt	anmarsch.json Flug, expedition.json anmarsch	Träger streiken | Ab 20 Trägern 1 % am Tag, im | Mehr zahlen (doppelter Lohn für diesen Karakorum 2 %, an den letzten | Tag, klappt immer), verhandeln (klappt mit beiden Tagen viermal so oft | 10 % je Punkt Führung) oder einen Tag warten
+300	3103	Reisen	stimmt	anmarsch.json Flug, expedition.json anmarsch	Brücke oder Weg | 0,5 % am Tag, in der Regenzeit 2 % | Umweg von 1 bis 2 Tagen oder riskant weg | hinüber, das ist eine Stelle mit Wert 4
+301	3112	Reisen	stimmt	anmarsch.json Flug, expedition.json anmarsch	Last verloren | 0,5 % am Tag | Nichts, eine zufällige Last von 30 kg fehlt
+302	3121	Reisen	nicht geprüft	Probeergebnisse, nicht nachgerechnet	• | Probe. 1963 dauert es mit Pausen zum Everest meistens 27 bis 29 Tage und zum K2 18 bis 19. Je Anmarsch passiert zwei- bis dreimal kurz etwas.
+303	3124	Reisen	gehört nicht dazu	Gepäck auf Reisen und Preise: gehört zur Karriere, nicht geprüft	Mitnehmen kann man so viel, wie man tragen oder ins Fahrzeug laden kann. Der Rest geht als Fracht oder wird vor Ort gekauft (§ 61.5.5c). Mit dem Schiff kostet ein Kilo 0,50 M und ist 6 bis 8 Wochen unterwegs, solange der Suezkanal zu ist doppelt so lange. Mit dem Flugzeug kostet es 1963 8 M, kommt mit der Gruppe an und wird billiger wie in P80. Frachtschiffe fahren auch nach 1975 noch.
+304	3134	Reisen	gehört nicht dazu	Gepäck auf Reisen und Preise: gehört zur Karriere, nicht geprüft	Trampen, Bahn, Bus | Was jeder tragen kann, mit Kraft 5 also 32 kg
+305	3136	Reisen	gehört nicht dazu	Gepäck auf Reisen und Preise: gehört zur Karriere, nicht geprüft	Motorrad | 30 kg
+306	3138	Reisen	gehört nicht dazu	Gepäck auf Reisen und Preise: gehört zur Karriere, nicht geprüft	Kleines Auto | 150 kg, je leerem Platz 75 kg mehr
+307	3140	Reisen	gehört nicht dazu	Gepäck auf Reisen und Preise: gehört zur Karriere, nicht geprüft	Großes Auto | 400 kg, je leerem Platz 75 kg mehr
+308	3142	Reisen	gehört nicht dazu	Gepäck auf Reisen und Preise: gehört zur Karriere, nicht geprüft	Flugzeug | 20 kg je Person frei, der Rest kostet Luftfracht
+309	3144	Reisen	gehört nicht dazu	Gepäck auf Reisen und Preise: gehört zur Karriere, nicht geprüft	Schiff | 100 kg je Person frei, der Rest kostet Schiffsfracht
+310	3150	Reisen	gehört nicht dazu	Gepäck auf Reisen und Preise: gehört zur Karriere, nicht geprüft	Vorrat | Preis 1963 | Preis 2020
+311	3152	Reisen	gehört nicht dazu	Gepäck auf Reisen und Preise: gehört zur Karriere, nicht geprüft	Essen für eine Person und einen Tag | 2M | 2M
+312	3154	Reisen	gehört nicht dazu	Gepäck auf Reisen und Preise: gehört zur Karriere, nicht geprüft	Material | 125 M | 75 M
+313	3156	Reisen	gehört nicht dazu	Gepäck auf Reisen und Preise: gehört zur Karriere, nicht geprüft	Medizin | 20 M | 17 M
+314	3158	Reisen	gehört nicht dazu	Gepäck auf Reisen und Preise: gehört zur Karriere, nicht geprüft	Volle Sauerstoffflasche | 100 M | 65 M
