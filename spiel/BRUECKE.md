@@ -722,3 +722,14 @@ Der Kern liefert
 |---|---|---|
 | `fehler` | Eine Nachricht der Oberfläche war falsch und wurde nicht ausgeführt | `grund` (text, was nicht stimmt), `seite` (text, Seite der Nachricht, kann leer sein), `art` (text, Art der Nachricht, kann leer sein) |
 
+
+## Absprachen zwischen den Chats
+
+| Datum | Von | An | Worum es geht |
+|---|---|---|---|
+| 31.12.2026 | S4c (FIX-12) | S4e | **Festsitzen in den Lagern einer Expedition (P61).** In `ExpeditionTag.Abend` ruft ein ganzer Ruhetag in einem Lager ab 7.000 m noch `K.Raste` und `K.Schlafe`. Dort gehört `K.SitzeFest(k, schlaeft, Berg.Luft(hoehe, Heute, 12), _w, Meldungen)` hin, wenn `ruht`, `i > 0`, `x.Unterwegs <= 0` und `hoehe >= K.FestsitzenAb`. Wie sich Gipfel und Tote dadurch verschieben, steht in `BERICHT_FIX12.md` |
+| 31.12.2026 | S4c (FIX-12) | S4e | **Ursache eines Absturzes zum Anzeigen (Merkliste 36).** Steht in `Bergtour.Verlauf.Vorfaelle`: `Grund` (womit es anfing), `Halt` (was ihn hielt oder warum ihn nichts hielt) und `TiefeM`. Dieselben Angaben stehen am `Unfall` in jedem Stück. Texte dafür gibt es noch nicht |
+| 31.12.2026 | S4c (FIX-12) | S4e | **Notruf beim Vorspulen.** `Expedition.Notruf` wird gelesen und nie gesetzt. Das Konzept will, dass Vorspulen bei einem Notruf anhält. Setzen kann es, wer den Funk kennt |
+- 31.12.2026, S6 an S4e: Im Bild der Wand sitzt der Gipfel auf der Mitte des letzten Felds und trägt dessen Höhe (Half Dome 2.682 statt 2.694 m). In der 3D-Karte ist es behoben. Bitte in `SpielwerteWand.cs` beim Platz `ziel` die Höhe und Lage aus `Orte` nehmen, wenn dort ein Gipfel ist.
+- 31.12.2026, S6 an S4e: Eigene Linien haben jetzt `Planlinie.Zustieg` (so viele Felder am Anfang sind nur Fußweg vom Lager zum Einstieg). Für Name, Höhe und schwerste Stelle zählt erst, was danach kommt.
+- 31.12.2026, S6: `ISeitenwerte.Lagerplaetze` und `Seilfelder` geben der 3D-Karte Lager, Lasten und Seile der Expedition. Ändert sich, wo das steht, bitte dort mit ändern (`SpielwerteAusgang.cs`).
