@@ -131,6 +131,8 @@ Als Prüfung nachgestellt mit fester Lage und je 2.000 Würfen. Im Spiel und in 
 - Vorher und nachher gemessen, Everest Süd, K2 Abruzzi, Broad Peak, Annapurna Nord, Eiger-Nordwand und Mont Blanc: Gipfel, Tote, Tote durch Lawinen, Wartetage, Lawinen je Stufe. Zahlen in den Bericht, **nichts eichen**.
 - Erwartet werden mehr gute Tage und mehr Tage der Stufen mäßig bis sehr groß. Steigen oder fallen die Toten an einem Berg um mehr als die Hälfte, steht es oben im Bericht.
 - Alles bleibt nach Speichern und Laden gleich, auch mitten in einem Beben.
+- Zwei Prüfungen sind schon vorher rot und gehören mit in Ordnung gebracht: `TeamTests.Die_genannten_Routen` (Mittellegigrat) und `FixTests.C4_Stunde_fuer_Stunde` (0,00001 Abweichung). Ursache suchen, nicht lockern.
+- G1 berichtigt gerade Eis und Steinschlag am K2. Für „vorher“ und „nachher“ dieselbe Fassung der Karten nehmen.
 - 30 eigene Stellen verdrehen, mindestens 26 müssen auffallen.
 - Nur betroffene Prüfungen, ein Gesamtlauf am Ende. Alte Prüfungen, die nur wegen des neuen Schnees andere Zahlen haben, mit Begründung anpassen, nicht lockern.
 - Bericht `spiel/BERICHT_LAWINEN.md`.
