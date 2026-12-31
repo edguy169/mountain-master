@@ -29,3 +29,23 @@ Will: leichter Berg, keine Fachwörter.
 
 ## Korrektur
 routenfelder.py und wege.py hatten felder.mmf falsch gelesen (ohne Byte-Ebenen). Jetzt mmf.py. Alte Zahlen (2208, 93) sind falsch.
+
+## Spiel 6 Ende (Saat 106)
+- Gipfelszene 7 Uhr früh beginnt mit Abendrot-Satz "You have dawdled" (berg.wird_dunkel 6). Art 29, C.
+- "Go on about 2 hours" um 20 Uhr -> nächstes Bild Gipfel 7 Uhr. Automatik prüft Dauern (zeitvergleich in vielspiel.py, art=dauer).
+- Abstieg wieder über The Nose selbst (Fund 3).
+
+## Spiel 7 (Saat 107), Entdecker 1. Ziel: eigene Linie an den El Capitan malen und später wiederholen
+- Linie gemalt (769 m), Save for later: keine Meldung, Sprung zur Expedition (Art 7). Route ändern: "Your line, 769 m" + Continue, kein Name möglich.
+- Planung: 12 Tage Essen, 11 Nächte, Gipfelweg "3 nights to the top", nur 1 Abseilhaken für 769 m mit Rückweg.
+- "Go on (No way.)" geklickt -> Spiel kehrt um: "You look up once more, and then you go down. It hurts, and it is right." Keine Rückfrage (Entscheidung.cs Aufloesen: AlleKehrenUm). = Fund 5, jetzt mit Ursache.
+- Kill/Neu laden gleich. Nach "New climb" ist die gemerkte Linie weg.
+
+## Spiel 8 (Saat 108), Entdecker 2. Ziel: kurze eigene Linie am Tryfan bis oben
+- Routenliste: North Ridge (leichter Grat, hardest 2 to 3) "too hard for now", Level 10, 1 Nacht, 1,679 m. Klettertouren 3 to 4 "you can do it". = Fund 7 (Art 12).
+- Vorschlag-Linie 3 genommen, "Standing among climbers about 0". Dreiecke auf der Linie ohne Erklärung.
+- "A storm is raging today" bei Kopf "8 °C, rain" (= Fund 14, 2. Fall).
+- Partner geht ohne Rückfrage heim ("You go on up, Arnold goes down") = Fund 5, 2. Art: Trennung.
+- Verirrt bei 405 m, Essen "Nothing left", Satz "Half portions. The soup is the same..." (Art 29).
+- "Bivouac until morning about 18/19 hours" um 8/9 Uhr früh (= Fund 10).
+- Kill/Neu laden gleich.

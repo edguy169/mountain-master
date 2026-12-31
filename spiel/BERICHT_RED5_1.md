@@ -1,15 +1,17 @@
 # Bericht RED5, Prüfer 1 (der Spieler)
 
-Stand: Zwischenbericht nach 4 von 24 Spielen. Geprüfter Stand: Zweig red5, 6e7076e.
+Stand: Zwischenbericht nach 8 von 24 Spielen. Geprüfter Stand: Zweig red5, 6e7076e.
 
 ## Eine Seite in einfachen Worten
 
-Die vier schwersten Punkte bisher:
+Die wichtigsten Punkte bisher:
 
 1. Wer unterwegs die Route kürzt, steigt beim "Abstieg" erst wieder nach oben, oft bis fast auf den Gipfel.
 2. Am El Capitan klettert die Figur schwere Stellen ohne Seil, obwohl niemand Free Solo gewählt hat.
-3. Vom El Capitan geht es über dieselbe schwere Wand zurück, obwohl es leichte Wege nach unten gibt.
-4. Ein Wanderweg auf die Zugspitze verlangt Klettern bis Stufe 7 und gilt als zu schwer.
+3. Ich klicke "Go on" und das Spiel kehrt um oder trennt die Seilschaft, ohne mich zu fragen.
+4. Am Knopf stehen ein paar Stunden, danach sind manchmal ein oder zwei Tage vergangen.
+5. Vom El Capitan geht es über dieselbe schwere Wand zurück, obwohl es leichte Wege nach unten gibt.
+6. Ein Wanderweg auf die Zugspitze verlangt Klettern bis Stufe 7 und gilt als zu schwer.
 
 ## Funde
 
@@ -47,18 +49,20 @@ Die vier schwersten Punkte bisher:
 - Wo noch: Skript spiel/red5/a/wege.py über 320 Karten: 217 Routen haben Wegabschnitte mit Feldern ab Fels 4, 17 davon ab Fels 6, 7 reine Wege-Routen (darunter Ben Nevis Mountain Track mit Fels 4).
 - Vorschlag: Auf Wegabschnitten die Feldwerte deckeln.
 
-### 5 (B, Art 6) Partner sagt nein, ich werde nicht gefragt
-- Erlebt: Partner sagt "We should go back", ich wähle "Go on". Danach ist die Tour zu Ende ("You turned back before you had really started") oder die Seilschaft trennt sich.
-- Nachstellen: Saat 102, Ben Nevis Mountain Track beziehungsweise Ledge Route.
+### 5 (B, Art 6 und 29) Partner sagt nein, ich werde nicht gefragt
+- Erlebt: Partner sagt "We should go back", ich wähle "Go on". Danach ist die Tour zu Ende ("You turned back before you had really started") oder die Seilschaft trennt sich. In einem Fall steht danach "You look up once more, and then you go down. It hurts, and it is right.", obwohl ich weiter wollte.
+- Nachstellen: Saat 102 (Ben Nevis Mountain Track, Ledge Route), Saat 107 (El Capitan, eigene Linie, Team wie vorgeschlagen, erstes "Go on"), Saat 108 (Tryfan, eigene Linie: "You go on up, Arnold goes down").
 - Erwartet: Konzept (Er führt): nachgeben, darauf bestehen oder teilen.
-- Ursache: offen.
-- Wo noch: wird noch gezählt.
+- Ursache: spiel/kern/Entscheiden/Entscheidung.cs, Aufloesen (etwa Zeile 233 bis 255). Weigert sich jemand, wird sofort geteilt, und geht das nicht, kehren alle um. Eine Rückfrage kommt dort nicht vor.
+- Wo noch: jede Tour zu zweit oder mehr, sobald sich jemand weigert.
+- Vorschlag: Vor dem Umkehren oder Teilen die drei Antworten zur Wahl stellen.
 
 ### 6 (C, Art 29) Nächte und Dauer widersprechen sich
 Routenseite 27 Nächte, Expedition 1 Nacht, am Berg "About 60 hours, 10 nights". Saat 101.
 
 ### 7 (C, Art 8 und 29) Einschätzung passt nicht zum Verlauf
 Llanberis Path "too hard for now", Level 10, 2 Nächte. Die Tour dauert 9 Stunden, Level 1. Saat 103. Ursache offen.
+Wo noch: Tryfan North Ridge (Saat 108), schwerste Stelle 2 bis 3, Level 10, 1 Nacht, "too hard for now". Daneben Milestone Buttress mit 3 bis 4 und "you can do it".
 
 ### 8 (C, Art 8) "Where and when" zeigt keine Schwierigkeit
 Weder Schwere noch Dauer noch Warnung vor dem Weiter. Erst in "See it in 3D" sichtbar.
@@ -67,7 +71,7 @@ Weder Schwere noch Dauer noch Warnung vor dem Weiter. Erst in "See it in 3D" sic
 Gleicher Name, einmal 15 Minuten, einmal eine Stunde. Saat 101, 103, 104, auf jedem Gipfel.
 
 ### 10 (C, Art 12) "Bivouac until morning" am Morgen
-Um 7 Uhr auf dem Gipfel wird "Bivouac until morning, about 21 hours" angeboten. Saat 104 und 202.
+Um 7 Uhr auf dem Gipfel wird "Bivouac until morning, about 21 hours" angeboten. Saat 104 und 202. Saat 108 um 8 und 9 Uhr früh: 19 und 18 Stunden.
 
 ### 11 (C, Art 29) Sonne um 2 Uhr nachts
 "The sun has gone behind the mountains" um 2 Uhr nachts auf der Nose. Saat 201.
@@ -79,24 +83,73 @@ Im Bericht steht "Why" ohne Frage davor, darunter "Around 8 am (Rush through). T
 Eine Szene ohne Text, nur "Come on. It won't get any easier". Saat 101, einmal gesehen.
 
 ### 14 (C, Art 29) "A storm is raging" bei Regen
-Expedition sagt Sturm, die Kopfzeile "3 °C, rain". Saat 102.
+Expedition sagt Sturm, die Kopfzeile "3 °C, rain". Saat 102. Ebenso Saat 108 mit "8 °C, rain".
+
+### 15 (B, Art 8 und 6) Ein Klick kostet Tage statt Stunden
+- Erlebt: "Go on, about 10 hours" geklickt, nächstes Bild 47 Stunden später. Dazwischen wurde nichts gefragt.
+- Nachstellen: `python3 spiel/red5/a/vielspiel.py aus.jsonl 3016 1` (Hanuman Tibba, Dezember). Ebenso Saat 2061 ("about 9 hours", 26 Stunden) und 4005 ("Look for the way, about an hour", 25 Stunden). Von Hand Saat 106: um 20 Uhr "Go on, about 2 hours", nächstes Bild der Gipfel um 7 Uhr.
+- Erwartet: Die Angabe am Knopf stimmt ungefähr, oder das Spiel hält an.
+- Bekommen: In 108 Automatikspielen waren 32 von 559 Klicks mit Dauerangabe mehr als doppelt so lang und über 5 Stunden länger, verteilt auf 13 Spiele.
+- Ursache: offen.
+- Vorschlag: Vor einer Nacht oder einer langen Pause anhalten und fragen.
+
+### 16 (B, Art 29 und 7) Route ansehen und zurück ändert die Planung
+- Erlebt: Ich sehe mir beim Ändern East Ledges an, tippe auf der Packseite "Back" und bleibe bei The Nose. Jetzt steht "Nights on the way: none" statt 3, und der Wettersatz klingt, als sei es ein Tagesausflug.
+- Nachstellen: Saat 106, allein, The Nose. "Change the route", East Ledges, "Plan East Ledges", "Back". Zweimal nachgestellt. Nur die Routenliste ansehen ändert nichts. Der Rucksack bleibt richtig.
+- Ursache: offen.
+
+### 17 (B, Art 6) Alleingang ohne Seil startet um Mitternacht
+"You could leave around 12 am", in 6 von 6 Saaten (105, 301 bis 305). Ich kann keine andere Zeit wählen und klettere im Dunkeln. Das Konzept erlaubt Nachtstarts. Frage an den Auftraggeber: Soll an Sommerwänden im Morgengrauen gestartet werden (mein Vorschlag)? Nebenbei: Startzeiten am Vorabend werden auf 0 Uhr geschoben (SpielkernTeams.cs Zeile 134).
+
+### 18 (C, Art 7) "Save for later" ohne Rückmeldung, Linie beim nächsten Ausflug weg
+Kein Hinweis, kein Name, Sprung zur Expedition. Nach "New climb" steht die Linie nicht mehr da. Saat 107.
+
+### 19 (C, Art 29) "Half portions" ohne Essen
+Kopf "Food: Nothing left", Text "Half portions. The soup is the same, only there is more water in it." Saat 108.
+
+### 20 (C, Art 29) Abendrot am Morgen
+Gipfel um 7 Uhr früh, erster Satz "The light turns yellow, then red, then thin. You have dawdled somewhere today." Saat 106. Text berg.wird_dunkel 6.
+
+### 21 (C, Art 29 und 8) Abseilhaken fehlen im Rucksack unterwegs
+Packseite 24 kg mit 21 Abseilhaken (3,1 kg), am Berg "Backpacks" 20,9 kg ohne sie. Saat 106. Ursache: SpielwertePacken.cs, Rucksaecke zeigt nur Ausrüstungsstücke und Essen. Ob die Haken zum Abseilen noch zählen, ist offen.
+
+### 22 (C, Art 21 und 29) "Take this way" ohne Änderung
+Danach "You go around it. It costs time", und die Route heißt "Your line" statt "The Nose". Saat 105.
+
+### 23 (C, Art 29) Einschätzung beim Routenwechsel passt nicht
+"I can climb this. It looks quiet to me." (schwerste Stelle 8 bis 9), während jede Wahl am Berg "That is too dangerous for me." sagt. Saat 105, zweiter Versuch.
+
+### 24 (C, Art 8) "Load" im Menü verwirft sofort
+Der laufende Stand ist ohne Rückfrage weg. Saat 106.
+
+### 25 (C, Art 29) Kleine Textfehler
+- "The hardest spot is then a 8." (Free Solo The Nose).
+- "Standing among climbers: about 0" (Saat 108).
+- "Wait for better weather, about 23 hours" bei 14 °C und klarem Himmel (Saat 105).
+- Bericht heißt vor dem Laden "The Nose, free", danach "The Nose" (Saat 105).
+- Routenseite "Nights on the way 2", Expedition 3 für The Nose (Saat 106).
+
+### 26 (C, Art 6) Profil ansehen macht älter
+"Profile", "Edit", ohne Änderung bis "Done": Alter 30 wird 31 (Saat 312), 29 wird 30 (Saat 105). Bei Saat 311 nicht.
 
 ### Verdacht
 - Alle gewürfelten Leute einer Klasse haben dieselben Werte (6 Würfe).
 - "New: First free ascent of the route", obwohl "Free climbing: No".
 - Zugspitze mit 2.941 m und 2.962 m.
+- Bericht nach Absturz: "Highest point 1,869 m" bei Todesszene "A spot at 1,920 m" (Saat 105).
+- Die Dreiecke auf einer gemalten Linie werden nirgends erklärt (Saat 107, 108).
 
 ## Zu meinen Arten (Zwischenstand)
 
 | Art | Was | Stand |
 |---|---|---|
-| 6 Entscheidung ohne den Spieler | Funde 1, 2, 3, 5 | weiter offen |
-| 7 Keine Rückmeldung | bisher nichts | Zahl der Klicks folgt am Ende |
-| 8 Folgen vorher unsichtbar | Funde 7, 8 | weiter offen |
-| 12 Läuft, ist aber Unsinn | Funde 3, 4, 10 | weiter offen |
+| 6 Entscheidung ohne den Spieler | Funde 1, 2, 3, 5, 15, 17, 26 | weiter offen |
+| 7 Keine Rückmeldung | Funde 16, 18 | Zahl der Klicks folgt am Ende |
+| 8 Folgen vorher unsichtbar | Funde 7, 8, 15, 21, 24 | 559 Klicks mit Dauerangabe verglichen |
+| 12 Läuft, ist aber Unsinn | Funde 3, 4, 7, 10 | weiter offen |
 | 16 Prüfung nach der Zusage | noch nicht fertig geprüft | weiter offen |
 | 20 Beschriftung falsch herum | Funde 1, 9 | Einstellungen folgen |
-| 21 Meldung ohne Zusammenhang | Funde 12, 13 | weiter offen |
-| 29 Text passt nicht zur Lage | Funde 2, 6, 11, 14 | 3.000 Sätze folgen |
+| 21 Meldung ohne Zusammenhang | Funde 12, 13, 22 | weiter offen |
+| 29 Text passt nicht zur Lage | Funde 2, 6, 11, 14, 16, 19, 20, 23, 25 | 3.000 Sätze folgen |
 
-Speichern und Laden: nach Neustart gleicher Bildschirm in 4 Fällen (Saat 101, 102, 103, 104).
+Speichern und Laden: nach Neustart gleicher Bildschirm in 7 Fällen (Saat 101 bis 105, 107, 108).
