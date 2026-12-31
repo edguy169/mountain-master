@@ -72,3 +72,24 @@ Zuerst drei Reste aus Teil A, gefunden bei der Abnahme an den Bildern:
 Danach die Punkte der Merkliste in dieser Reihenfolge: 1 (Listen zum Aufklappen), 2 (Alter der eigenen Figur bei einer einzelnen Tour), 11 (Geschlecht gleich sichtbar), 16 (eigene Route benennen, FIX-11 ist fertig), 37 (Spielstände mit lesbarem Namen, Knopf öffnet den Ordner), 19 (Firmengruppen am Berg und in 3D sehen), 18b (Tour auf Zeit).
 
 S4e arbeitet noch an Planung, Expedition und Am Berg. Dort nichts ändern, was gebraucht wird, kommt ans Ende von `spiel/BRUECKE.md`. Bericht `spiel/BERICHT_SPIELTEST2_C.md`.
+
+## Teil B, Rest (31.12.2026, freigegeben, Chat S4e)
+
+Abnahme: Was im Bericht als gebaut steht, ist in Ordnung. Der Auftrag ist aber nicht fertig, vor allem zwei Punkte, die dem Auftraggeber am wichtigsten sind (14 und 7). Fragen 1 bis 3 wie vorgeschlagen. Reihenfolge:
+
+1. **14 fertig.** Fehlt noch: warum es hinuntergeht, was morgen kommt, Abendbericht (heute gemacht, jetzt fertig, noch zu tun), im Lager oder am Ende der Seile die Möglichkeiten, die dort Sinn haben (Last ablegen, Zelt aufbauen, hier schlafen, weiter Seile legen, hinunter). Alle Buchstaben a bis f der Merkliste einzeln abhaken.
+2. **34.** Nach getaner Arbeit den Tag nutzen, Knopf „Weiterarbeiten“ vor dem Abstieg. Beim Vorspulen macht es die Figur von selbst, wenn Licht, Kraft und Wetter reichen, ebenso die anderen Teams.
+3. **7 fertig.** Lager auf der Karte setzen, verschieben, weglassen (die Karte in 3D hat S6 gebaut, Wegpunkte sind da). Anpassungsrunden sehen, ändern, weglassen, und „What now?“ schlägt sie Tag für Tag vor. Gilt genauso für Alpinstil und allein.
+4. **E8 richtig.** Gipfel, Route und Beides wirken gleich, das ist falsch. Die Regel steht schon im Konzept, P183, „Gipfel und Route sind zwei Ziele“, samt Tabelle, wann einer die Route wechselt. Keine neue Regel nötig. Zeile dazu in `ZAHLEN_OFFEN.md` streichen.
+5. **Wer leitet.** Im Team wählbar. Vorgabe bleibt der Spieler. Ist es ein anderer, gelten Auftrag ablehnen, heimgehen, für den Gipfel melden und Krankheit verschweigen wirklich im Spiel, einmal über die Knöpfe durchgespielt.
+6. **4 fertig.** Nach Gipfel oder Abbruch immer zurück ins Basislager und fragen, auch ohne Lager und bei Eintagestouren: noch ein Ziel in der Gegend, andere Route, noch einmal mit anderen, nach Hause. Der Bericht zählt alle Ziele.
+7. **8 fertig.** Am Gipfel den Weg hinunter noch ändern, und die Wahl auch bei Expeditionen.
+8. **Notruf.** Rufe fremder Gruppen erreichen eine Expedition und halten das Vorspulen an, wenn Funk da ist oder man sie hört.
+9. **E11.** Gruppe ohne Chef plant gemeinsam (P179, P182, `Leiten/Gruppenplan.cs` gibt es schon).
+10. **Festsitzen in hohen Lagern (P61).** Zuerst schickt der Leiter die Leute zum Ausruhen hinunter, dann die Regel einschalten, wie in `BERICHT_FIX12.md` beschrieben. Vorher und nachher messen. Ist der Everest danach noch deutlich schlechter, ausgeschaltet lassen und in den Bericht.
+11. **Eiger zu zweit:** Der Bericht nennt eine eigene Linie statt der Route von 1938. Ursache finden.
+12. **10, ohne festen Berg losziehen, zuletzt.** Die Seite „Wo und wann“ gehört bis zur Abgabe S6 (Teil C). Ist S6 noch dran, nur den Kern bauen und die Seite danach.
+
+35 Nachzug und Hängematte: nur nachsehen, ob beides in der Wand wirklich benutzt wird. Wenn nicht, in den Bericht.
+
+**Fertig heißt:** Keine Tabelle „noch offen“ mehr. Bericht `spiel/BERICHT_SPIELTEST2_B.md` ergänzen, je Punkt, wo der Spieler es sieht, und ein Bild.
