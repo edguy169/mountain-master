@@ -120,4 +120,25 @@ async def suche(neu,ok,ordner):
         t=await g.evaluate("document.getElementById('ueber').innerText");print('     '+t.replace('\n',' | '));await s.foto('suche_frage.jpg')
     ok('yourself' in t,'selbst gehen steht da');await s.irgendwohin(merk='antwort0');ok(await wo(s)=='berg','er geht los');await zeige(s,'los');z=await spiele(s,ok,'suche',('Everyone','Treat','Help bring','Stay with','Go on','Climb down'),4)
     ok(any('find' in x for x in z),'oben steht, dass er sie sucht');ok(await wo(s) in('expedition','frage','bericht'),'danach geht die Expedition weiter, '+await wo(s));await s.pruefe('Expedition danach');await s.foto('suche_danach.jpg');ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
-RETTUNG=[('rettung_helfer',helfer),('rettung_opfer',opfer),('rettung_abbrechen_unterwegs',abbrechen('reach')),('rettung_abbrechen_dort',abbrechen('bring')),('rettung_danach_bescheid',danach(True)),('rettung_danach_ohne',danach(False)),('rettung_suche',suche)]
+async def klein_de(neu,ok,ordner):
+    """Dieselben Seiten auf Deutsch in einem kleinen Fenster, dort ist am wenigsten Platz: Not, eigener Tod und was danach geschah."""
+    from probe_ablauf import sprache
+    s=await neu(1280,720,.5);g=s.g;await sprache(s,True);await zum_ziel(s,'Eiger','West',1985,'Juli','Alpinstil','Nein');await s.pruefe('de, Wo und wann');await s.klick(css=F,nach='team')
+    while await g.locator('[data-merk=weg1]').count():await s.klick(merk='weg1')
+    for _ in range(4):await s.klick(merk='aus_vorlage')
+    await s.klick(css=F,nach='packliste');await s.klick(css=F,nach='expedition');await s.malen(False);await bis_berg(s)
+    for _ in range(4):await waehle(s,'Weitergehen','Weiter')
+    s.kern.an('!not voraus');gesehen=set()
+    for i in range(12):
+        if await wo(s)!='berg':break
+        if await g.locator('.einsatzziel').count():
+            z=await s.text('.einsatzziel span')
+            if z not in gesehen:gesehen.add(z);await s.pruefe('de, '+z);await s.foto(f'de_einsatz_{len(gesehen)}.jpg')
+        if len(gesehen)>=5:break
+        await zeige(s,i);await waehle(s,'Hingehen und','Alle gehen')
+    ok(len(gesehen)>=3,'die Schritte stehen auf Deutsch da');s.kern.an('!not ich_tot')
+    for _ in range(8):
+        if await wo(s)!='berg':break
+        await waehle(s,'Weiter')
+    ok(await wo(s)=='bericht','der Bericht kommt');await s.klick(text='Was danach geschah');await g.wait_for_selector('#danach');print('     '+(await s.text('#danach')).replace('\n',' | '));await s.pruefe('de, was danach geschah');await s.foto('de_danach.jpg');ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
+RETTUNG=[('rettung_helfer',helfer),('rettung_opfer',opfer),('rettung_abbrechen_unterwegs',abbrechen('reach')),('rettung_abbrechen_dort',abbrechen('bring')),('rettung_danach_bescheid',danach(True)),('rettung_danach_ohne',danach(False)),('rettung_suche',suche),('rettung_klein',klein_de)]
